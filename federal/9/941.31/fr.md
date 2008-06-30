@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Loi fédérale du 20 juin 1933 sur le contrôle du commerce des métaux précieux et des ouvrages en métaux précieux (Loi sur le contrôle des métaux précieux, LCMP)"
 short: "LCMP"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080601-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ précieux et des ouvrages en métaux précieux
 941.31
 
 (Loi sur le contrôle des métaux précieux, LCMP)1
-du 20 juin 1933 (Etat le 1er juin 2008)
+du 20 juin 1933 (Etat le 1er juillet 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31sexies et 34ter, let. g, de la constitution2,3
@@ -573,13 +573,15 @@ sous la surveillance de la douane, mais ont été réexpédiés non acquittés �
 dépôt franc sous douane, les art. 20, 21 et 22, al. 2, sont applicables par
 analogie.32
 Art. 22a33
-Annonce
-d’envois
-suspects
+Dénonciation de
+marchandises
+suspectes
 
-Si le bureau central soupçonne qu’un poinçon de maître ou une marque de fondeur ou d’essayeur-juré34 ont été apposés indûment sur des
-marchandises importées, exportées ou en transit ou qu’ils ont été imités, ou qu’il y a violation des dispositions sur la protection de la propriété intellectuelle, il en informe le lésé. Il peut retenir l’envoi.
-Art. 2335
+Si le bureau central soupçonne qu’un poinçon de maître ou une marque de fondeur ou d’essayeur-juré ont été apposés indûment sur des
+marchandises importées, exportées ou en transit ou qu’ils ont été
+imités, ou qu’il y a violation des dispositions sur la protection de la
+propriété intellectuelle, il en informe le lésé. Il peut retenir les marchandises.
+Art. 2334
 
 Interdiction de
 colportage
@@ -587,12 +589,11 @@ colportage
 31
 32
 33
+
 34
-
 35
-36
 
-Le colportage d’ouvrages soumis à la présente loi36 est interdit. Cette
+Le colportage d’ouvrages soumis à la présente loi35 est interdit. Cette
 interdiction frappe également la prise de commandes par les voyageurs
 au détail.
 
@@ -601,10 +602,8 @@ marques, en vigueur depuis le 1er avril 1993 (RS 232.11).
 Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 Introduit par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques,
-en vigueur depuis le 1er avril 1993 (RS 232.11).
-Nouvelle désignation selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le
-1er août 1995 (RO 1995 3102 3110; FF 1993 II 997). Il a été tenu compte de cette
-modification dans toute la présente loi.
+(RS 232.11). Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 22 juin 2007, en
+vigueur depuis le 1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
@@ -616,8 +615,8 @@ Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO
 Commerce
 
 Chapitre IV
-Fabrication de produits de la fonte37
-Art. 2438
+Fabrication de produits de la fonte36
+Art. 2437
 Fabrication de
 produits de la
 fonte
@@ -627,13 +626,13 @@ fondeur
 Seul le titulaire d’une patente de fondeur peut faire métier de fabriquer
 des produits de la fonte.
 
-Art. 2539
+Art. 2538
 a. Conditions
 
 1 Peuvent acquérir la patente de fondeur les particuliers, les sociétés
 
 commerciales ou coopératives constituées conformément au code des
-obligations40 ainsi que les sociétés étrangères comparables.41
+obligations39 ainsi que les sociétés étrangères comparables.40
 2 Les particuliers doivent être inscrits au registre suisse du commerce
 
 et domiciliés en Suisse. Ils doivent jouir d’une bonne réputation et
@@ -653,20 +652,20 @@ Retrait
 1 Les patentes de fondeur sont octroyées, sur demande, par le bureau
 
 central pour une durée de quatre ans. A l’expiration de cette période,
-elles peuvent être renouvelées si les conditions légales sont remplies.42
+elles peuvent être renouvelées si les conditions légales sont remplies.41
 2 Si le titulaire ne satisfait plus complètement à ces conditions ou qu’il
 
 ait enfreint plusieurs fois ses engagements, la patente lui est retirée
 d’office, à titre définitif ou temporaire, par l’autorité qui l’a octroyée.
+36
+
 37
 
 38
-
 39
 40
-41
 
-42
+41
 
 10
 
@@ -693,19 +692,19 @@ Métaux précieux – LF
 3 L’octroi et le retrait de la patente sont publiés dans la Feuille offi-
 
 cielle suisse du commerce.
-4 …43
+4 …42
 
-Art. 2744
-Art. 2845
+Art. 2743
+Art. 2844
 2. …
 
-Art. 2946
+Art. 2945
 Fabrication de
 produits de la
 fonte
 a. …
 
-Art. 3047
+Art. 3046
 
 Art. 31
 b. Obligations du 1 Tout produit de la fonte doit porter la marque du titulaire de la
@@ -735,11 +734,11 @@ compétents pour déterminer le titre des produits de la fonte.
 
 Art. 33
 
+42
 43
 44
 45
 46
-47
 
 formément à l’art. 31. Les objets non marqués sont séquestrés; avis en
 est donné à celui qui a requis l’essai. En même temps, le cas est soumis au bureau central, qui invite le requérant à établir la provenance
@@ -778,7 +777,7 @@ et droits
 procédure à suivre pour l’octroi, le renouvellement et le retrait des
 patentes de fondeur, ainsi que pour la détermination du titre. Il pourra
 aussi régler la reconnaissance des déterminations officielles de titre
-effectuées à l’étranger.48
+effectuées à l’étranger.47
 2 Il fixera le montant des droits à percevoir pour les opérations men-
 
 tionnées à l’alinéa précédent. L’art. 18, al. 2, est applicable par analogie.
@@ -791,7 +790,7 @@ a. Incorporation
 
 1 Pour l’exécution de la présente loi, le bureau central est rattaché au
 
-Département fédéral des finances49. Il peut être incorporé à l’un des
+Département fédéral des finances48. Il peut être incorporé à l’un des
 services de ce dernier.
 2 Le Conseil fédéral déterminera l’organisation du bureau central.
 
@@ -804,12 +803,12 @@ ouvrages en métaux précieux.
 2 En particulier, il enregistre les poinçons de maître et surveille le
 
 contrôle et le poinçonnement officiels des ouvrages en métaux précieux. L’octroi des patentes de fondeur, ainsi que la surveillance du
-titrage des produits de la fonte sont de son ressort.50 Il surveille la
+titrage des produits de la fonte sont de son ressort.49 Il surveille la
 gestion des bureaux de contrôle, ainsi que celle des essayeurs du
-48
+47
 
+48
 49
-50
 
 12
 
@@ -897,7 +896,7 @@ a. Diplôme
 
 ouvrages en métaux précieux et des ouvrages multilatéraux destinés au
 poinçonnement officiel, ainsi que du titrage des produits de la fonte,
-doivent être titulaires du diplôme fédéral d’essayeur-juré.51 Ce
+doivent être titulaires du diplôme fédéral d’essayeur-juré.50 Ce
 diplôme est délivré par le bureau central à la suite d’un examen.
 L’essayeur-juré diplômé jure ou promet devant le bureau central de
 remplir fidèlement ses fonctions.
@@ -917,7 +916,7 @@ loi. L’art. 38, al. 3, est applicable par analogie.
 2 Le bureau central surveille l’activité des essayeurs-jurés. Lorsqu’un
 
 essayeur-juré manque gravement aux devoirs de sa charge ou que son
-incapacité est établie, ledit bureau peut lui retirer son diplôme. … 52
+incapacité est établie, ledit bureau peut lui retirer son diplôme. … 51
 3 Les essayeurs-jurés répondent de tout dommage causé par leur faute
 
 ou par leur négligence dans l’exercice de leur activité. L’art. 38, al. 4,
@@ -929,9 +928,9 @@ a. Autorisation
 d’exercer.
 Attributions
 
+50
 51
 52
-53
 
 14
 
@@ -939,7 +938,7 @@ L’exercice de la profession d’essayeur du commerce est subordonné à
 une autorisation du bureau central. Pour obtenir cette autorisation, il
 faut être titulaire d’un diplôme fédéral d’essayeur-juré, avoir domicile
 en Suisse et jouir d’une bonne réputation. Outre l’autorisation précitée,
-les essayeurs du commerce peuvent acquérir une patente de fondeur.53
+les essayeurs du commerce peuvent acquérir une patente de fondeur.52
 Les essayeurs du commerce jurent ou promettent devant le bureau
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
@@ -956,7 +955,8 @@ Métaux précieux – LF
 
 central de remplir fidèlement les devoirs de leur profession. Ils sont
 compétents pour déterminer le titre des produits de la fonte, mais ne
-sont pas autorisés à contrôler ni à poinçonner officiellement des ouvrages en métaux précieux. Ils touchent comme indemnité le produit
+sont pas autorisés à contrôler ni à poinçonner officiellement des
+ouvrages en métaux précieux. Ils touchent comme indemnité le produit
 des droits prévus par le Conseil fédéral.
 Art. 42
 b. Obligations.
@@ -974,21 +974,20 @@ inscriptions. Les prescriptions concernant la tenue des livres seront
 sayeur-juré entraîne celui de l’autorisation d’exercer.
 
 Chapitre VI Recours
-Art. 4354
+Art. 4353
 1 Les décisions rendues par les bureaux de contrôle et les essayeurs-
 
 jurés du commerce peuvent faire l’objet d’un recours au bureau central.
-2 et 3 …55
+2 et 3 …54
 
-Chapitre VII
-Dispositions pénales56
+Chapitre VII Dispositions pénales55
 Art. 44
 1. Infractions
 a. Fraude
 
+53
 54
 55
-56
 
 1 Celui qui, sous une désignation susceptible de tromper autrui ou
 
@@ -1016,15 +1015,15 @@ celui qui aura apposé sur des ouvrages en métaux précieux ou sur des
 ouvrages multimétaux un poinçon susceptible de faire croire que le
 titre est plus élevé qu’il ne l’est en réalité,
 sera puni, s’il a agi intentionnellement, de l’emprisonnement ou de
-l’amende jusqu’à 100 000 francs.57
+l’amende jusqu’à 100 000 francs.56
 2 S’il fait métier de la fraude, la peine d’emprisonnement sera d’un
 
 mois au moins.
 3 S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000
 
-francs.58 Les erreurs excusables qui peuvent se produire au cours de la
+francs.57 Les erreurs excusables qui peuvent se produire au cours de la
 fabrication ne sont pas considérées comme négligences.
-Art. 4559
+Art. 4558
 b. Contrefaçon
 et falsification
 de poinçons
@@ -1040,9 +1039,9 @@ l’amende jusqu’à 100 000 francs.
 2 S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000
 
 francs.
-3 L’art. 246 du code pénal60 n’est pas applicable.
+3 L’art. 246 du code pénal59 n’est pas applicable.
 
-Art. 4661
+Art. 4660
 c. Usage abusif
 de poinçons
 
@@ -1054,11 +1053,11 @@ l’emprisonnement ou de l’amende jusqu’à 100 000 francs.
 
 francs.
 
+56
 57
 58
 59
 60
-61
 
 16
 
@@ -1076,7 +1075,7 @@ Métaux précieux – LF
 
 941.31
 
-Art. 4762
+Art. 4761
 d. Prescriptions
 sur les poinçons,
 infractions;
@@ -1103,7 +1102,7 @@ l’amende jusqu’à 100 000 francs.
 2 Si l’auteur a agi par négligence, il sera puni de l’amende jusqu’à
 
 50 000 francs.
-Art. 4863
+Art. 4862
 e. Commerce
 illicite
 
@@ -1122,12 +1121,12 @@ Celui qui aura enfreint l’interdiction de colportage prévue aux art. 23
 et 28,
 celui qui aura contrevenu aux prescriptions concernant l’achat direct
 de matières pour la fonte,
-sera puni d’une amende …64 .
+sera puni d’une amende …63.
 
+61
 62
-63
 
-64
+63
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
@@ -1151,7 +1150,7 @@ d’ouvrages
 1 Tout fonctionnaire du bureau central ou d’un bureau de contrôle qui
 
 aura reproduit ou fait reproduire des ouvrages présentés au bureau sera
-puni d’une amende …65.
+puni d’une amende …64.
 2 L’art. 40, al. 2, demeure réservé.
 
 Art. 51
@@ -1179,21 +1178,21 @@ confisqués.
 le tribunal peut ordonner la confiscation des ouvrages qui ont servi à
 commettre l’infraction. Les objets doivent être brisés. Le produit de la
 vente du métal revient à la Confédération, sous réserve de l’application
-de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées66.67
+de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées65.66
 Art. 53
 4. Application du
 code pénal
 fédéral
 
+64
 65
 66
 67
-68
 
 18
 
 Sauf disposition contraire de la présente loi, les dispositions générales
-du code pénal fédéral du 4 février 185368 sont applicables.
+du code pénal fédéral du 4 février 185367 sont applicables.
 
 Montants abrogés par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques
 (RS 232.11).
@@ -1212,12 +1211,12 @@ Art. 54
 5. Procédure
 pénale
 
-1 et 2 …69
+1 et 2 …68
 3 Le bureau central et les bureaux de contrôle dénonceront les infrac-
 
 tions à l’autorité compétente pour engager les poursuites pénales. Au
-surplus, les art. 247 à 267 de la loi fédérale du 15 juin 1934 sur la procédure pénale70 sont applicables.71
-Art. 5572
+surplus, les art. 247 à 267 de la loi fédérale du 15 juin 1934 sur la procédure pénale69 sont applicables.70
+Art. 5571
 6. Inobservation
 de prescriptions
 d’ordre
@@ -1227,7 +1226,7 @@ la répression
 Celui qui, intentionnellement ou par négligence, contrevient à une disposition de la présente loi, à une ordonnance d’exécution, à des instructions générales arrêtées en vertu de ces prescriptions, ou à une
 décision prise à son endroit sous menace de la peine prévue au présent
 article, encourt une amende pouvant aller jusqu’à 2000 francs.
-Art. 5673
+Art. 5672
 
 b. Droit
 applicable et
@@ -1235,7 +1234,7 @@ compétence
 
 1 Les dispositions générales de la loi fédérale du 22 mars 1974 sur le
 
-droit pénal administratif74 (art. 2 à 13) sont applicables.
+droit pénal administratif73 (art. 2 à 13) sont applicables.
 2 Le bureau central est l’autorité administrative compétente pour pour-
 
 suivre et juger, selon la procédure prévue par la loi fédérale du 22 mars
@@ -1250,12 +1249,12 @@ Art. 57
 Disposition
 transitoire
 
+68
 69
 70
 71
 72
 73
-74
 
 1 Les ouvrages indigènes déjà fabriqués au moment de l’entrée en
 
@@ -1282,7 +1281,7 @@ Commerce
 marqués d’un poinçon de transition. Ce poinçon autorise le détenteur à
 mettre les ouvrages en circulation encore pendant trois ans. Le Conseil
 fédéral édictera les dispositions de détail à ce sujet.
-2 …75
+2 …74
 
 Art. 58
 Clause
@@ -1293,8 +1292,8 @@ abrogatoire
 son entrée en vigueur.
 2 Sont abrogées notamment la loi fédérale du 23 décembre 1880 con-
 
-cernant le contrôle et la garantie du titre des ouvrages d’or et d’argent76 et la loi additionnelle du 21 décembre 188677, ainsi que la loi
-fédérale du 17 juin 1886 sur le commerce des déchets d’or et d’argent78.
+cernant le contrôle et la garantie du titre des ouvrages d’or et d’argent75 et la loi additionnelle du 21 décembre 188676, ainsi que la loi
+fédérale du 17 juin 1886 sur le commerce des déchets d’or et d’argent77.
 Art. 59
 Entrée en
 vigueur et
@@ -1305,21 +1304,21 @@ exécution
 loi.
 2 Il édicte les prescriptions nécessaires à son exécution.
 
-Date de l’entrée en vigueur: 1er juillet 193479
+Date de l’entrée en vigueur: 1er juillet 193478
 
-Disposition finale de la modification du 17 juin 199480
+Disposition finale de la modification du 17 juin 199479
 Les ouvrages fabriqués avant l’entrée en vigueur de la modification du
 17 juin 1994 et qui sont conformes aux anciennes prescriptions, mais
 non aux nouvelles, peuvent être mis professionnellement dans le
 commerce dans un délai d’une année au plus après l’entrée en vigueur
 de cette modification.
 
+74
 75
 76
 77
 78
 79
-80
 
 20
 
@@ -1334,7 +1333,7 @@ RO 1995 3102
 Métaux précieux – LF
 
 941.31
-Annexe 181
+Annexe 180
 (art. 2, al. 2)
 
 Couches de métaux précieux pour les ouvrages
@@ -1361,7 +1360,7 @@ d’or de la qualité «coiffe or»: 200 micromètres.
 
 800 millièmes.
 
-81
+80
 
 Introduite par la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
@@ -1372,7 +1371,7 @@ Introduite par la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 
 Commerce
 
-Annexe 282
+Annexe 281
 (art. 3, al. 2)
 
 Titres légaux des ouvrages en métaux précieux
@@ -1435,7 +1434,7 @@ minimum
 
 999 millièmes
 
-82
+81
 
 22
 

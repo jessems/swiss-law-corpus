@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Bundesgesetz vom 20. Juni 1933 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollgesetz, EMKG)"
 short: "EMKG"
 lang: "de"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080601-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Edelmetallwaren
 941.31
 
 (Edelmetallkontrollgesetz, EMKG)1
-vom 20. Juni 1933 (Stand am 1. Juni 2008)
+vom 20. Juni 1933 (Stand am 1. Juli 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31sexies und 34ter Buchstabe g
@@ -250,33 +250,31 @@ rungen an Edelmetall-, Mehrmetall- und Plaquéwaren.
 2 Er kann das Zentralamt ermächtigen, technische Einzelheiten festzu-
 
 legen.
-Art. 9
-Verantwortlichkeitsmarke
-a. Obligatorium
+
 14
 15
 16
-17
 
 4
 
-1 Edelmetall-, Mehrmetall- und Plaquéwaren müssen ausser den vor-
-
-geschriebenen Bezeichnungen die Verantwortlichkeitsmarke tragen.17
-
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
 Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
 
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
+Art. 9
+Verantwortlichkeitsmarke
+a. Obligatorium
+
+1 Edelmetall-, Mehrmetall- und Plaquéwaren müssen ausser den vor-
+
+geschriebenen Bezeichnungen die Verantwortlichkeitsmarke tragen.17
 2 Fabrikanten, die die von ihnen verwendeten Waren nicht selbst her-
 
 stellen, können ihre Fabrikmarke als Verantwortlichkeitsmarke auf den
@@ -318,18 +316,13 @@ zur Sicherheitsleistung angehalten werden. Die Sicherheit haftet für
 alle Forderungen aus diesem Gesetz.
 3 Mit der Anmeldung ist die Eintragungsgebühr zu entrichten.
 
-Art. 12
-d. Eintragung
-
-1 Das Zentralamt führt ein Register zur Eintragung der Verantwort-
-
-lichkeitsmarken, die die gesetzlichen Voraussetzungen erfüllen. Der
-Entscheid über die Eintragung wird dem Anmeldenden durch eingeschriebenen Brief mitgeteilt, im Fall der Abweisung unter Angabe des
-Rechtsmittels gegen den Entscheid.
+17
 18
 19
 20
 
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
+(AS 1995 3102 3109; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
 Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
@@ -343,6 +336,14 @@ Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 
 Handel
 
+Art. 12
+d. Eintragung
+
+1 Das Zentralamt führt ein Register zur Eintragung der Verantwort-
+
+lichkeitsmarken, die die gesetzlichen Voraussetzungen erfüllen. Der
+Entscheid über die Eintragung wird dem Anmeldenden durch eingeschriebenen Brief mitgeteilt, im Fall der Abweisung unter Angabe des
+Rechtsmittels gegen den Entscheid.
 1bis Die Eintragungsdauer beträgt 20 Jahre vom Tag der Eintragung an.
 Sie kann vor Ablauf der Frist gegen Bezahlung einer Gebühr um
 jeweils 20 Jahre verlängert werden.21
@@ -355,7 +356,7 @@ Ebenso kann die Marke gestrichen werden, wenn der Inhaber sich ihrer
 zur Übertretung dieses Gesetzes bedient hat. Die Streichung wird
 durch das Zentralamt angeordnet und dem Markeninhaber, unter
 Angabe des Rechtsmittels, durch eingeschriebenen Brief mitgeteilt.
-3 ...23
+3 …23
 
 Art. 1324
 1 Uhrgehäuse aus Edelmetall müssen einer amtlichen Prüfung unterPrüfung und
@@ -371,28 +372,14 @@ Inhaber der Ware die amtliche Prüfung beantragen.
 Art. 14
 b. Gegenstand
 
-Die amtliche Prüfung erstreckt sich auf die Richtigkeit und die Zulässigkeit der auf den Waren angebrachten Bezeichnungen.
-
-c. Amtliche
-Stempel
-
-1 Die Richtigkeit der auf den Edelmetallwaren und Mehrmetallwaren
-
-Art. 1525
-angebrachten Feingehaltsangaben und Verantwortlichkeitsmarken
-wird durch Aufdrücken eines amtlichen Stempels (Garantiepunze
-bestätigt.
-2 Punzen tragen das besondere Kennzeichen des Kontrollamtes, das
-
-die amtliche Prüfung vornimmt.
-
 21
 22
 23
 24
-25
 
 6
+
+Die amtliche Prüfung erstreckt sich auf die Richtigkeit und die Zulässigkeit der auf den Waren angebrachten Bezeichnungen.
 
 Eingefügt durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
 in Kraft seit 1. April 1993 (SR 232.11).
@@ -402,13 +389,23 @@ Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
 
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
+Art. 1525
+c. Amtliche
+Stempel
+
+1 Die Richtigkeit der auf den Edelmetallwaren und Mehrmetallwaren
+
+angebrachten Feingehaltsangaben und Verantwortlichkeitsmarken
+wird durch Aufdrücken eines amtlichen Stempels (Garantiepunze
+bestätigt.
+2 Punzen tragen das besondere Kennzeichen des Kontrollamtes, das
+
+die amtliche Prüfung vornimmt.
 Art. 16
 d. Verfahren
 
@@ -448,17 +445,11 @@ ohne Rücksicht auf das Ergebnis der Prüfung eine Gebühr (Kontrolloder Punzier
 
 tionsrecht an den zur amtlichen Prüfung eingereichten Waren. Im
 Bestreitungsfalle stellt das Zentralamt die Forderungen fest. …26
-Art. 19
-g. Vollziehungsvorschriften
-
+25
 26
 
-Der Bundesrat regelt im einzelnen das durch die Kontrollämter zu
-beobachtende Verfahren, die Form und Beschaffenheit der amtlichen
-Stempel, die Massnahmen zur Bekanntmachung der amtlichen Stempel in der Schweiz und im Ausland, die Führung der Kontrollen sowie
-die Höhe der Gebühren; diese dürfen nicht fiskalischen Charakter
-haben.
-
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
+(AS 1995 3102 3109; BBl 1993 II 1033).
 Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom
 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
@@ -468,7 +459,16 @@ Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom
 
 Handel
 
+Art. 19
+g. Vollziehungsvorschriften
+
+Der Bundesrat regelt im einzelnen das durch die Kontrollämter zu
+beobachtende Verfahren, die Form und Beschaffenheit der amtlichen
+Stempel, die Massnahmen zur Bekanntmachung der amtlichen Stempel in der Schweiz und im Ausland, die Führung der Kontrollen sowie
+die Höhe der Gebühren; diese dürfen nicht fiskalischen Charakter
+haben.
 Art. 20
+
 Einfuhr
 
 1 Im Ausland hergestellte, diesem Gesetz unterstellte Waren dürfen
@@ -496,20 +496,12 @@ Bestimmungen des Bundesgesetzes vom 1. Oktober 192531 über das
 Zollwesen und der Handelsverträge eingeführt werden, aber nicht im
 Inlande verbleiben, können erleichternde Bestimmungen aufgestellt
 werden, wenn der Herkunftsstaat Gegenrecht hält.
-Art. 2132
-Ausfuhr
-
-1 Edelmetall-, Mehrmetall-, Plaqué- und Ersatzwaren, die ausgeführt
-
-werden, müssen die vorgeschriebenen Bezeichnungen tragen; Uhrgehäuse aus Edelmetall müssen überdies die vorgeschriebenen amtlichen Punzen aufweisen.
 
 27
 28
 29
 30
 31
-
-32
 
 8
 
@@ -527,13 +519,17 @@ Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6,
 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50.
 AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005
 (SR 631.0).
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
 
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
+Art. 2132
+Ausfuhr
+
+1 Edelmetall-, Mehrmetall-, Plaqué- und Ersatzwaren, die ausgeführt
+
+werden, müssen die vorgeschriebenen Bezeichnungen tragen; Uhrgehäuse aus Edelmetall müssen überdies die vorgeschriebenen amtlichen Punzen aufweisen.
 2 Diese Waren dürfen jedoch durch die inländischen Hersteller auf
 
 eigene Verantwortung hin mit den im Bestimmungsland vorgeschriebenen oder üblichen Bezeichnungen versehen werden.
@@ -560,38 +556,39 @@ gelten die Artikel 20, 21 und 22 Absatz 2 sinngemäss.34
 Art. 22a35
 Anzeige
 verdächtiger
-Sendungen
+Waren
 
-Hat das Zentralamt den Verdacht, dass auf ein-, aus- oder durchgeführten Waren unberechtigterweise die Verantwortlichkeitsmarke
-oder das Schmelzer- oder Prüferzeichen eines anderen verwendet oder
-nachgeahmt worden ist oder dass sonst ein Verstoss gegen die Bestimmungen zum Schutz des geistigen Eigentums vorliegt, so teilt es dies
-dem Geschädigten mit. Die Sendung kann zurückbehalten werden.
-Art. 2336
-
-Hausierverbot
-
+32
 33
 34
 35
-36
 
-Das Hausieren mit Waren, welche diesem Gesetz unterstellt sind, ist
-untersagt. Dies gilt auch für die Bestellungsaufnahme durch Kleinreisende.
+Hat das Zentralamt den Verdacht, dass auf ein-, aus- oder durchgeführten Waren unberechtigterweise die Verantwortlichkeitsmarke oder das
+Schmelzer- oder Prüferzeichen eines anderen verwendet oder nachgeahmt worden ist oder dass sonst ein Verstoss gegen die Bestimmungen
+zum Schutz des geistigen Eigentums vorliegt, so teilt es dies dem
+Geschädigten mit. Die Waren können zurückbehalten werden.
 
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
+(AS 1995 3102 3109; BBl 1993 II 1033).
 Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
 in Kraft seit 1. April 1993 (SR 232.11).
 Fassung gemäss Anhang Ziff. 19 des Zollgesetzes vom 18. März 2005, in Kraft seit
 1. Mai 2007 (SR 631.0).
-Eingefügt durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992,
-in Kraft seit 1. April 1993 (SR 232.11).
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
+Eingefügt durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992
+(SR 232.11). Fassung gemäss Anhang Ziff. 6 des BG vom 22. Juni 2007, in Kraft seit
+1. Juli 2008 (AS 2008 2551 2567; BBl 2006 1).
 
 9
 
 941.31
 
 Handel
+
+Art. 2336
+Hausierverbot
+
+Das Hausieren mit Waren, welche diesem Gesetz unterstellt sind, ist
+untersagt. Dies gilt auch für die Bestellungsaufnahme durch Kleinreisende.
 
 Vierter Abschnitt:
 Herstellung von Schmelzprodukten37
@@ -621,11 +618,8 @@ zerischen Zweigniederlassungen ausländischer Gesellschaften müssen
 im schweizerischen Handelsregister eingetragen sein. Die mit der
 Verwaltung und Geschäftsführung der Gesellschaften und Genossenschaften betrauten Personen müssen einen guten Ruf geniessen und
 Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
-Art. 26
-b. Erteilung.
-Erneuerung.
-Entzug
 
+36
 37
 
 38
@@ -634,16 +628,10 @@ Entzug
 40
 41
 
-42
-
 10
 
-1 Die Schmelzbewilligung wird auf Gesuch hin durch das Zentralamt
-
-für die Dauer von vier Jahren erteilt. Nach Ablauf dieser Frist kann die
-Bewilligung erneuert werden, sofern die gesetzlichen Voraussetzungen
-erfüllt sind.42
-
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
+(AS 1995 3102 3109; BBl 1993 II 1033).
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
 Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
 (AS 2008 2265 2268; BBl 2007 315).
@@ -656,14 +644,21 @@ SR 220
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
 Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
 (AS 2008 2265 2268; BBl 2007 315).
-Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
 
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
+Art. 26
+b. Erteilung.
+Erneuerung.
+Entzug
+
+1 Die Schmelzbewilligung wird auf Gesuch hin durch das Zentralamt
+
+für die Dauer von vier Jahren erteilt. Nach Ablauf dieser Frist kann die
+Bewilligung erneuert werden, sofern die gesetzlichen Voraussetzungen
+erfüllt sind.42
 2 Erfüllt
 
 der Inhaber der Bewilligung eine dieser Voraussetzungen
@@ -691,15 +686,7 @@ b. Pflichten
 des Inhabers.
 Stempelzeichen
 
-1 Jedes Schmelzprodukt muss das Stempelzeichen des Inhabers der
-
-Bewilligung tragen. Der Druckstock des Stempelzeichens ist beim
-Zentralamt zu hinterlegen und darf ohne Bewilligung dieser Amtsstelle
-nicht verändert werden. Die Hinterlegung ist im Schweizerischen
-Handelsamtsblatt zu veröffentlichen.
-2 Der Bundesrat setzt die Verpflichtungen des Inhabers der Schmelz-
-
-bewilligung fest.
+42
 
 43
 
@@ -711,6 +698,14 @@ bewilligung fest.
 47
 48
 
+1 Jedes Schmelzprodukt muss das Stempelzeichen des Inhabers der
+
+Bewilligung tragen. Der Druckstock des Stempelzeichens ist beim
+Zentralamt zu hinterlegen und darf ohne Bewilligung dieser Amtsstelle
+
+Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
+(AS 2008 2265 2268; BBl 2007 315).
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
 Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
 (AS 2008 2265 2268; BBl 2007 315).
@@ -733,6 +728,11 @@ Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
 
 Handel
 
+nicht verändert werden. Die Hinterlegung ist im Schweizerischen
+Handelsamtsblatt zu veröffentlichen.
+2 Der Bundesrat setzt die Verpflichtungen des Inhabers der Schmelz-
+
+bewilligung fest.
 Art. 32
 Feingehaltsbestimmung
 von Schmelzprodukten
@@ -777,35 +777,30 @@ aufstellen.49
 
 Amtshandlungen. Der Artikel 18 Absatz 2 findet sinngemäss Anwendung.
 
-Fünfter Abschnitt: Organisation
-Art. 35
-Zentralamt
-a. Zuteilung
-
 49
 
-50
-
 12
-
-1 Zur
-
-Durchführung dieses Gesetzes wird dem Eidgenössischen
-Finanzdepartement50 das Zentralamt beigegeben. Es kann einer bereits
 
 Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
 Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
 (AS 2008 2265 2268; BBl 2007 315).
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
-Departemente und Ämter. Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
+Fünfter Abschnitt: Organisation
+Art. 35
+Zentralamt
+a. Zuteilung
+
+1 Zur
+
+Durchführung dieses Gesetzes wird dem Eidgenössischen
+Finanzdepartement50 das Zentralamt beigegeben. Es kann einer bereits
 bestehenden Verwaltungsabteilung des Departements angegliedert
 werden.
+
 2 Der Bundesrat regelt die Organisation des Zentralamtes.
 
 Art. 36
@@ -833,20 +828,18 @@ oder ein Bedürfnis für den Weiterbestand nicht mehr besteht. Die
 Behörden oder Verbände, denen die Genehmigung zur Errichtung
 eines Kontrollamtes erteilt wurde, tragen die Kosten für die Errichtung
 und den Betrieb. Ihnen fallen die vom Kontrollamt bezogenen Gebühren zu.
-2 Das Departement kann im Einverständnis mit der zuständigen Kantonsregierung eidgenössische Kontrollämter errichten, sofern die wirtschaftlichen Interessen des Landes dies erfordern. In diesem Falle
-können die beteiligten Wirtschaftskreise zur Beitragsleistung an die
-Kosten der Errichtung und eines allfälligen Betriebsdefizites der Kontrollämter herangezogen werden. Diese Kontrollämter sind unmittelbar
-dem Zentralamt unterstellt. Die von ihnen bezogenen Gebühren fallen
-in die Bundeskasse.
-3 Die
+2 Das Departement kann im Einverständnis mit der zuständigen Kan-
 
-Organisation, die Gebühren, das Rechnungswesen und der
-Dienstbetrieb aller Kontrollämter werden durch den Bundesrat geregelt.
+tonsregierung eidgenössische Kontrollämter errichten, sofern die wirtschaftlichen Interessen des Landes dies erfordern. In diesem Falle
+50
 
 51
 
 52
 
+Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
+Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
+Departemente und Ämter. Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung des zweiten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die
 Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
 (AS 2008 2265 2268; BBl 2007 315).
@@ -859,12 +852,21 @@ Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 
 Handel
 
+können die beteiligten Wirtschaftskreise zur Beitragsleistung an die
+Kosten der Errichtung und eines allfälligen Betriebsdefizites der Kontrollämter herangezogen werden. Diese Kontrollämter sind unmittelbar
+dem Zentralamt unterstellt. Die von ihnen bezogenen Gebühren fallen
+in die Bundeskasse.
+3 Die
+
+Organisation, die Gebühren, das Rechnungswesen und der
+Dienstbetrieb aller Kontrollämter werden durch den Bundesrat geregelt.
 Art. 38
+
 b. Obliegenheiten
 
-1 Die Kontrollämter besorgen die amtliche Prüfung und Punzierung der
+1 Die Kontrollämter besorgen die amtliche Prüfung und Punzierung
 
-Edelmetallwaren. Sie können auch Feingehaltsbestimmungen von
+der Edelmetallwaren. Sie können auch Feingehaltsbestimmungen von
 Schmelzprodukten vornehmen. Es kann ihnen ein örtlich umschriebener Geschäftskreis zugeteilt werden. Sie sind zuständig zur Kontrolle über die in diesem Kreise hergestellten Edelmetallwaren und
 Schmelzprodukte. Beim Vorliegen besonderer Verhältnisse kann das
 Zentralamt Ausnahmen bewilligen. Der Handel mit Schmelzgut und
@@ -891,21 +893,16 @@ beeidigte
 Edelmetallprüfer
 a. Diplom
 
+53
+
+14
+
 1 Die Beamten der Kontrollämter, denen die Prüfung der zur amtlichen
 
 Stempelung bestimmten Edelmetallwaren und Mehrmetallwaren und
 die Feingehaltsbestimmung von Schmelzprodukten obliegt, müssen
 ein eidgenössisches Diplom als beeidigter Edelmetallprüfer besitzen.53
-Es wird nach erfolgreich bestandener Diplomprüfung durch das Zentralamt ausgestellt. Der diplomierte beeidigte Edelmetallprüfer leistet
-vor dem Zentralamte den Eid oder das Gelübde auf getreue Erfüllung
-seiner Amtspflichten.
-2 Die Voraussetzungen zur Erwerbung des eidgenössischen Diploms
-
-werden durch den Bundesrat bestimmt.
-
-53
-
-14
+Es wird nach erfolgreich bestandener Diplomprüfung durch das Zen-
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
@@ -914,6 +911,12 @@ Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
+tralamt ausgestellt. Der diplomierte beeidigte Edelmetallprüfer leistet
+vor dem Zentralamte den Eid oder das Gelübde auf getreue Erfüllung
+seiner Amtspflichten.
+2 Die Voraussetzungen zur Erwerbung des eidgenössischen Diploms
+
+werden durch den Bundesrat bestimmt.
 Art. 40
 b. Verpflichtungen. Verantwortlichkeit
 
@@ -941,6 +944,9 @@ Handelsprüfer
 a. Berufsbewilligung.
 Obliegenheiten
 
+54
+55
+
 Der Handelsprüfer bedarf einer Berufsbewilligung des Zentralamtes.
 Voraussetzung ihrer Erteilung ist der Besitz eines eidgenössischen
 Probiererdiploms, Wohnsitz in der Schweiz und guter Leumund. Die
@@ -948,8 +954,20 @@ Erwerbung einer Schmelzbewilligung ist den Handelsprüfern gestattet.55 Die Hand
 Gelübde auf getreue Erfüllung ihrer Berufspflichten. Sie sind befugt,
 die Feingehaltsbestimmung von Schmelzprodukten vorzunehmen und
 beziehen dafür als Entgelt die in der Vollziehungsverordnung vorgesehenen Gebühren. Die amtliche Prüfung und Punzierung von Edelmetallwaren ist ihnen untersagt.
-Art. 42
 
+Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Fassung des dritten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die
+Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
+(AS 2008 2265 2268; BBl 2007 315).
+
+15
+
+941.31
+
+Handel
+
+Art. 42
 b. Verpflichtungen. Verantwortlichkeit.
 
 1 Die
@@ -964,20 +982,6 @@ Bundesrat aufgestellt.
 2 Der Artikel 40 findet sinngemäss Anwendung. Mit dem Entzug des
 
 Probiererdiploms ist der Entzug der Berufsbewilligung verbunden.
-54
-55
-
-Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Fassung des dritten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die
-Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
-
-15
-
-941.31
-
-Handel
 
 Sechster Abschnitt: Beschwerden
 Art. 4356
@@ -991,6 +995,15 @@ Art. 44
 1. Widerhandlungen59
 a. Täuschung60
 
+56
+57
+58
+
+59
+60
+
+16
+
 1 Wer unter einer zur Täuschung geeigneten oder durch dieses Gesetz
 
 verbotenen Bezeichnung Waren, die den vorgeschriebenen Feingehalt
@@ -999,26 +1012,6 @@ dieses Gesetzes nicht entsprechen, als Mehrmetall-, Plaqué- oder
 Ersatzwaren zur Punzierung vorweist oder zum Zwecke der Veräusserung anfertigt, anfertigen lässt oder einführt, feilbietet oder verkauft,
 wer Edelmetallwaren oder Mehrmetallwaren mit einer Stempelung
 versieht, die auf einen höheren Feingehalt als den wirklich vorhandenen schliessen lässt,
-wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu
-100 000 Franken bestraft.61
-2 Handelt der Täter gewerbsmässig, so ist auf Gefängnis nicht unter
-
-einem Monat zu erkennen.
-3 Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000
-
-Franken bestraft.62 Entschuldbare Irrtümer, die im Herstellungsprozess
-unterlaufen, gelten nicht als Fahrlässigkeit.
-
-56
-57
-58
-
-59
-60
-61
-62
-
-16
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
@@ -1031,15 +1024,20 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
-Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
-(AS 1995 3102 3109; BBl 1993 II 1033).
 
 Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
+wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu
+100 000 Franken bestraft.61
+2 Handelt der Täter gewerbsmässig, so ist auf Gefängnis nicht unter
+
+einem Monat zu erkennen.
+3 Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000
+
+Franken bestraft.62 Entschuldbare Irrtümer, die im Herstellungsprozess
+unterlaufen, gelten nicht als Fahrlässigkeit.
 Art. 4563
 b. Fälschung und 1 Wer amtliche schweizerische, ausländische oder internationale StemVerfälschung
 pel (Punzen oder Stempelzeichen fälscht oder verfälscht,
@@ -1077,21 +1075,17 @@ Punzierung in Verkehr bringt,
 und Zeichen;
 Veränderung von
 Punzen
-wer Waren als Mehrmetallwaren oder Plaquéwaren ohne die vorgese-
-
-hene Bezeichnung oder ohne Verantwortlichkeitsmarke ausgibt oder in
-Verkehr bringt,
-wer unberechtigterweise die Verantwortlichkeitsmarke oder das
-Schmelzer- oder Prüferzeichen eines anderen nachahmt oder verwendet,
-wer Edelmetallwaren oder Schmelzprodukte in Verkehr bringt, auf
-denen die Feingehaltsangabe oder der Abdruck eines amtlichen Stempels verändert oder entfernt worden ist,
-wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu
-100 000 Franken bestraft.
+61
+62
 63
 64
 65
 66
 
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
+(AS 1995 3102 3109; BBl 1993 II 1033).
+Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
+(AS 1995 3102 3109; BBl 1993 II 1033).
 Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 (AS 1995 3102 3109; BBl 1993 II 1033).
 SR 311.0
@@ -1106,6 +1100,14 @@ Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995
 
 Handel
 
+wer Waren als Mehrmetallwaren oder Plaquéwaren ohne die vorgesehene Bezeichnung oder ohne Verantwortlichkeitsmarke ausgibt oder in
+Verkehr bringt,
+wer unberechtigterweise die Verantwortlichkeitsmarke oder das
+Schmelzer- oder Prüferzeichen eines anderen nachahmt oder verwendet,
+wer Edelmetallwaren oder Schmelzprodukte in Verkehr bringt, auf
+denen die Feingehaltsangabe oder der Abdruck eines amtlichen Stempels verändert oder entfernt worden ist,
+wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu
+100 000 Franken bestraft.
 2 Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000
 
 Franken bestraft.
@@ -1139,13 +1141,6 @@ von Waren
 beim Amte eingehenden Ware eine Wiedergabe anfertigen oder anfertigen lassen, werden mit einer Busse …70 bestraft.
 2 Vorbehalten bleibt der Artikel 40 Absatz 2.
 
-Art. 51
-2. Widerhandlungen im
-Geschäftsbetrieb
-juristischer
-Personen und
-Gesellschaften
-
 67
 
 68
@@ -1153,13 +1148,6 @@ Gesellschaften
 70
 
 18
-
-Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft begangen, so finden
-die Strafbestimmungen auf diejenigen Personen Anwendung, welche
-als Organe, als Gesellschafter oder als Angestellte gehandelt haben
-oder hätten handeln sollen. Die juristische Person oder Gesellschaft
-haftet jedoch solidarisch mit den verurteilten Einzelpersonen für den
-Betrag der verhängten Bussen und Kosten.
 
 Fassung des dritten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die
 Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
@@ -1175,10 +1163,25 @@ Verkehr mit Edelmetallen und Edelmetallwaren – BG
 
 941.31
 
-Art. 52
+Art. 51
+2. Widerhandlungen im
+Geschäftsbetrieb
+juristischer
+Personen und
+Gesellschaften
+
+Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft begangen, so finden
+die Strafbestimmungen auf diejenigen Personen Anwendung, welche
+als Organe, als Gesellschafter oder als Angestellte gehandelt haben
+oder hätten handeln sollen. Die juristische Person oder Gesellschaft
+haftet jedoch solidarisch mit den verurteilten Einzelpersonen für den
+Betrag der verhängten Bussen und Kosten.
+
 3. Einziehung
 
 1 Stempelgeräte, die zu Widerhandlungen dienten, sind einzuziehen.
+
+Art. 52
 2 Im Falle der Verurteilung wegen Täuschung nach Artikel 44 kann
 
 das Gericht die Einziehung der Waren verfügen, welche zur Begehung
@@ -1200,9 +1203,6 @@ Art. 54
 genommenen Widerhandlungen der zuständigen Strafverfolgungsbehörde anzuzeigen. Im Übrigen finden die Artikel 247–267 des
 Bundesgesetzes vom 15. Juni 193475 über die Bundesstrafrechtspflege
 Anwendung.76
-Art. 5577
-6. Ordnungswidrigkeiten
-a. Strafbarkeit
 
 71
 72
@@ -1211,12 +1211,6 @@ a. Strafbarkeit
 74
 75
 76
-77
-
-Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder
-einer Ausführungsverordnung oder einer auf Grund solcher Vorschriften erlassenen allgemeinen Weisung oder unter Hinweis auf die
-Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung
-zuwiderhandelt, wird mit Ordnungsbusse bis zu 2000 Franken bestraft.
 
 SR 312.4
 Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung
@@ -1229,7 +1223,6 @@ und 345 StGB (SR 311.0) und 264 BStP (SR 312.0).
 SR 312.0
 Fassung des Satzes gemäss Anhang Ziff. 14 des Bundesgerichtsgesetzes vom
 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110).
-Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 
 19
 
@@ -1237,7 +1230,16 @@ Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 3
 
 Handel
 
+Art. 5577
+6. Ordnungswidrigkeiten
+a. Strafbarkeit
+
+Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder
+einer Ausführungsverordnung oder einer auf Grund solcher Vorschriften erlassenen allgemeinen Weisung oder unter Hinweis auf die
+Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung
+zuwiderhandelt, wird mit Ordnungsbusse bis zu 2000 Franken bestraft.
 Art. 5678
+
 b. Anwendbares
 Recht und Strafverfolgungsbehörde
 
@@ -1266,39 +1268,34 @@ Aufhebung
 bestehender
 Erlasse
 
+77
+78
+79
+80
+
+20
+
 1 Mit dem Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle damit
 
 in Widerspruch stehenden frühern Erlasse aufgehoben.
+
+Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 313.0
+Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
+Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
+(AS 2008 2265 2268; BBl 2007 315).
+
+Verkehr mit Edelmetallen und Edelmetallwaren – BG
+
+941.31
+
 2 Aufgehoben sind insbesondere das Bundesgesetz vom 23. Dezember
 
 188081 betreffend Kontrollierung und Garantie des Feingehaltes der
 Gold- und Silberwaren mit Zusatzgesetz vom 21. Dezember 188682
 sowie das Bundesgesetz vom 17. Juni 188683 betreffend den Handel
 mit Gold- und Silberabfällen.
-
-78
-79
-80
-
-81
-82
-83
-
-20
-
-Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die
-Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
-(AS 2008 2265 2268; BBl 2007 315).
-[AS 5 363, 10 45]
-[AS 10 45]
-[AS 9 266]
-
-Verkehr mit Edelmetallen und Edelmetallwaren – BG
-
-941.31
-
 Art. 59
 Inkrafttreten und
 Vollzug
@@ -1317,9 +1314,15 @@ Waren, die vor Inkrafttreten der Änderung vom 17. Juni 1994 hergestellt wurden 
 entsprechen, dürfen gewerbsmässig längstens bis zu einem Jahr nach
 Inkrafttreten dieser Änderung in Verkehr gebracht werden.
 
+81
+82
+83
 84
 85
 
+[AS 5 363, 10 45]
+[AS 10 45]
+[AS 9 266]
 BRB vom 8. Mai 1934 (AS 50 362).
 AS 1995 3102
 
