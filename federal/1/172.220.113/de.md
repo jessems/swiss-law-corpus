@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH)"
 short: "PVO-ETH"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20070101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des ETH-Rates
 über das Personal im Bereich der Eidgenössischen
 Technischen Hochschulen
 (Personalverordnung ETH-Bereich, PVO-ETH)1
-vom 15. März 2001 (Stand am 27. Februar 2007)
+vom 15. März 2001 (Stand am 1. Juli 2008)
 vom Bundesrat genehmigt am 25. April 2001
 
 Der ETH-Rat,
@@ -65,12 +65,11 @@ SR 172.220.113.40
 172.220.113
 b.
 
+Art. 2
+
 Bundespersonal
 
 die Lehrlinge, die dem Bundesgesetz vom 19. April 19788 über die Berufsbildung unterstehen.
-
-Art. 2
-
 Zuständigkeiten
 (Art. 3 BPG)
 
@@ -88,28 +87,17 @@ die Mitarbeiterinnen und Mitarbeiter des ETH-Rates;
 c.9 die Mitarbeiterinnen und Mitarbeiter des Sekretariats der ETH-Beschwerdekommission; die Entscheide werden im Einvernehmen mit der Präsidentin
 oder dem Präsidenten der Kommission getroffen.
 2 Er kann die Befugnis nach Absatz 1 Buchstaben b und c an seine Präsidentin
-
 beziehungsweise seinen Präsidenten oder an seine Generalsekretärin beziehungsweise seinen Generalsekretär abtreten.10
-3 Die
-
-Schulleitungen der ETH und die Direktorinnen und Direktoren der Forschungsanstalten sind zuständig für die Begründung, Änderung und Beendigung der
+3 Die Schulleitungen der ETH und die Direktorinnen und Direktoren der Forschungsanstalten sind zuständig für die Begründung, Änderung und Beendigung der
 Arbeitsverhältnisse ihrer Mitarbeiterinnen und Mitarbeiter sowie für sämtliche mit
 diesen Arbeitsverhältnissen zusammenhängenden Entscheide.11
-
 4 Der ETH-Rat ist zuständig für den Vollzug dieser Verordnung für seine eigenen
-
 Mitarbeiterinnen und Mitarbeiter.
 5 ...12
-
 Art. 3
-
 Regelung von Einzelheiten
-
-1 Die beiden ETH und die Forschungsanstalten regeln soweit erforderlich die Ein-
-
-zelheiten für ihr Personal, wenn nicht eine andere Stelle mit deren Regelung beauftragt ist.
+1 Die beiden ETH und die Forschungsanstalten regeln soweit erforderlich die Einzelheiten für ihr Personal, wenn nicht eine andere Stelle mit deren Regelung beauftragt ist.
 2 Sie geben diese Regelungen den Mitarbeiterinnen und Mitarbeitern in geeigneter
-
 Weise bekannt.
 
 8
@@ -142,7 +130,6 @@ Personalverordnung ETH-Bereich
 1. Abschnitt: Grundsatz
 Art. 4
 1 Der ETH-Rat, die beiden ETH und die Forschungsanstalten sorgen für:
-
 a.
 
 eine fortschrittliche und soziale Personalpolitik;
@@ -163,9 +150,7 @@ die Gewinnung und Förderung geeigneter Mitarbeiterinnen und Mitarbeiter.
 
 Dienstleistungen, wie sie in der ETH-Gesetzgebung definiert sind. Sie orientiert sich
 an der Personalpolitik des Bundesrates sowie an der Vereinbarung der Sozialpartner.
-3 Die beiden ETH und die Forschungsanstalten sind für die Umsetzung der Perso-
-
-nalpolitik verantwortlich. Sie treffen die erforderlichen organisatorischen und personellen Massnahmen in ihrem Bereich.
+3 Die beiden ETH und die Forschungsanstalten sind für die Umsetzung der Personalpolitik verantwortlich. Sie treffen die erforderlichen organisatorischen und personellen Massnahmen in ihrem Bereich.
 
 2. Abschnitt: Personalentwicklung
 Art. 5
@@ -173,16 +158,15 @@ Art. 5
 Verantwortung
 (Art. 4 Abs. 2 Bst. b BPG)
 
-1 Die beiden ETH und die Forschungsanstalten fördern die Entwicklung aller Mitar-
+1 Die beiden ETH und die Forschungsanstalten fördern die Entwicklung aller Mit-
 
-beiterinnen und Mitarbeiter. Sie steigern damit die Qualität ihrer Leistungen, erweitern die Fachkompetenz der Mitarbeiterinnen und Mitarbeiter und verbessern deren
-Arbeitsmarktfähigkeit.
+arbeiterinnen und Mitarbeiter. Sie steigern damit die Qualität ihrer Leistungen,
+erweitern die Fachkompetenz der Mitarbeiterinnen und Mitarbeiter und verbessern
+deren Arbeitsmarktfähigkeit.
 2 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich ihren Fähigkeiten und
-
 den Anforderungen des Arbeitsmarktes entsprechend weiterzubilden und sich auf
 Veränderungen einzustellen.
 3 Die beiden ETH und die Forschungsanstalten beteiligen sich angemessen an den
-
 Aufwendungen für die Weiterbildung. Die gegenseitigen Rechte und Pflichten
 können in Ausbildungsvereinbarungen festgehalten werden.
 Art. 6
@@ -210,7 +194,6 @@ einmal jährlich ein Personalgespräch. Dieses dient der Standortbestimmung und
 Förderung der Mitarbeiterinnen und Mitarbeiter und der Beurteilung ihrer Leistung
 und bietet Gelegenheit für Rückmeldungen zum Führungsverhalten der Vorgesetzten.
 2 Gegenstand der Standortbestimmung und Förderung sind insbesondere:
-
 a.
 
 die Vereinbarung von Zielen und deren Überprüfung;
@@ -223,22 +206,14 @@ c.
 
 die Entwicklungsmöglichkeiten und -massnahmen;
 
-d.13
-
-die Einleitung angemessener Massnahmen bezüglich der Funktion oder des
+d.13 die Einleitung angemessener Massnahmen bezüglich der Funktion oder des
 Arbeitsverhältnisses.
-
 3 Die Leistung der Mitarbeiterinnen und Mitarbeiter wird nach festgelegten Kriterien
-
 beurteilt.
-4 Die
-
-Mitarbeiterinnen und Mitarbeiter äussern sich zum Führungsverhalten der
+4 Die Mitarbeiterinnen und Mitarbeiter äussern sich zum Führungsverhalten der
 Vorgesetzten. Die Rückmeldungen dienen den Vorgesetzten für die Entwicklung der
 Organisationseinheit.
-
-5 ...14
-
+5 …14
 Art. 8
 
 Managemententwicklung
@@ -259,14 +234,19 @@ chen Respekts und Vertrauens, das jede Diskriminierung ausschliesst.
 
 lichkeit der einzelnen Mitarbeiterinnen und Mitarbeiter, unabhängig davon, von
 welchen Personen diese ausgehen, insbesondere:
-a.
 
 13
 14
 
 4
 
+a.
+
 die systematische Erfassung von individuellen Leistungsdaten ohne Kenntnis der Betroffenen;
+
+b.
+
+das Ausüben oder Dulden von Angriffen oder Handlungen gegen die persönliche oder berufliche Würde.
 
 Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
@@ -275,11 +255,7 @@ am 23. Sept. 2005 und mit Wirkung seit 1. Jan. 2006 (AS 2005 4795).
 
 Personalverordnung ETH-Bereich
 
-b.
-
 172.220.113
-
-das Ausüben oder Dulden von Angriffen oder Handlungen gegen die persönliche oder berufliche Würde.
 
 3 Die beiden ETH und die Forschungsanstalten bestimmen eine Stelle, welche die
 
@@ -335,23 +311,18 @@ und Mitarbeiter.
 
 3. Abschnitt: Koordination und Berichterstattung
 Art. 12
-
 (Art. 5 BPG)
-
 1 Der ETH-Rat koordiniert im Rahmen seiner in Artikel 4 formulierten Grundsätze
-
 die von den beiden ETH und den Forschungsanstalten entwickelte Personalpolitik.
 2 Die beiden ETH und die Forschungsanstalten überprüfen periodisch, ob die Ziele
-
 des BPG und der Personalverordnung ETH-Bereich erreicht worden sind. Sie erstatten darüber dem ETH-Rat Bericht.
+3 Die Berichterstattung umfasst insbesondere:
 
 5
 
 172.220.113
 
 Bundespersonal
-
-3 Die Berichterstattung umfasst insbesondere:
 
 a.
 
@@ -376,22 +347,14 @@ Departement des Innern Bericht.
 
 4. Abschnitt: Mitwirkung und Sozialpartnerschaft
 Art. 13
-
 (Art. 33 BPG)
-
-1 Der ETH-Rat, die beiden ETH und die Forschungsanstalten treffen alle erforderli-
-
-chen Massnahmen zur Sicherung einer intakten Sozialpartnerschaft.
+1 Der ETH-Rat, die beiden ETH und die Forschungsanstalten treffen alle erforderlichen Massnahmen zur Sicherung einer intakten Sozialpartnerschaft.
 2 Der ETH-Rat, die beiden ETH und die Forschungsanstalten schliessen mit den
-
 Sozialpartnern periodisch eine Vereinbarung über die Zusammenarbeit und die
 personalpolitischen Ziele ab.
 3 Die Sozialpartner können gestützt auf die Vereinbarung eine Überprüfung dieser
-
 Verordnung verlangen.
-4 An den beiden ETH und an den Forschungsanstalten können Personalkommissio-
-
-nen gebildet werden, wenn die Mehrheit der Mitarbeiterinnen und Mitarbeiter dies
+4 An den beiden ETH und an den Forschungsanstalten können Personalkommissionen gebildet werden, wenn die Mehrheit der Mitarbeiterinnen und Mitarbeiter dies
 wünscht.
 
 3. Kapitel: Arbeitsverhältnis
@@ -404,13 +367,17 @@ Stellenausschreibung
 1 Offene Stellen werden in geeigneten Medien der Massenkommunikation ausge-
 
 schrieben.
-2 Wenn
-
-eine interne Ausschreibung eine ausreichende Wettbewerbssituation gewährleistet oder der rechtsgleiche Zugang zu einer Stelle nicht gefährdet ist, kann
+eine interne Ausschreibung eine ausreichende Wettbewerbssituation
+gewährleistet oder der rechtsgleiche Zugang zu einer Stelle nicht gefährdet ist, kann
 von einer öffentlichen Ausschreibung ausnahmsweise abgesehen werden. Die beiden
 ETH und die Forschungsanstalten regeln für ihren Bereich die Einzelheiten und die
 Kompetenzordnung.
 
+2 Wenn
+
+Art. 15
+Anstellungsvoraussetzungen
+Die Anstellung wird von sachgerechten Anforderungen abhängig gemacht.
 15
 
 6
@@ -420,14 +387,9 @@ Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt
 
 Personalverordnung ETH-Bereich
 
-Art. 15
+Art. 16
 
 172.220.113
-
-Anstellungsvoraussetzungen
-
-Die Anstellung wird von sachgerechten Anforderungen abhängig gemacht.
-Art. 16
 
 Arbeitsvertrag
 (Art. 8 BPG)
@@ -461,12 +423,8 @@ f.
 
 die berufliche Vorsorge;
 
-g.
-
-die Kündigungsfristen.
-
+g. die Kündigungsfristen.
 3 Zusätzlich zum Arbeitsvertrag erhalten die Mitarbeiterinnen und Mitarbeiter eine
-
 Stellenbeschreibung.
 Art. 17
 
@@ -486,18 +444,13 @@ Probezeit
 1 Die Probezeit beträgt für alle Arbeitsverhältnisse in der Regel drei Monate. Sie
 
 kann in begründeten Fällen bis auf sechs Monate verlängert werden.
-2 Bei
-
 einem Stellenwechsel innerhalb des ETH-Bereiches sowie bei befristeten
 Arbeitsverhältnissen kann auf eine Probezeit verzichtet oder eine kürzere Probezeit
 vereinbart werden.
 
-7
+2 Bei
 
-172.220.113
 Art. 19
-
-Bundespersonal
 
 Befristete Arbeitsverhältnisse
 (Art. 9 BPG)
@@ -521,14 +474,17 @@ d.
 
 wissenschaftliche Mitarbeiterinnen und Mitarbeiter, die in der Lehre und in
 Forschungsprojekten eingesetzt werden;
+7
+
+172.220.113
+
+Bundespersonal
 
 e.
 
 Mitarbeiterinnen und Mitarbeiter, die für befristete Infrastrukturaufgaben
 eingesetzt werden.
-
 3 Befristete Arbeitsverhältnisse dürfen nicht zur Umgehung des Kündigungsschutzes
-
 nach Artikel 14 BPG abgeschlossen werden.
 Art. 20
 
@@ -539,39 +495,17 @@ Dauer der befristeten Arbeitsverhältnisse
 
 Arbeitsverhältnisse werden nach den Bestimmungen von Artikel 9
 Absatz 2 BPG in unbefristete Arbeitsverhältnisse umgewandelt.
-
-2 Assistentinnen und Assistenten werden für höchstens sechs Jahre befristet ange-
-
-stellt.
+2 Assistentinnen und Assistenten werden für höchstens sechs Jahre befristet angestellt.
 3 Oberassistentinnen und Oberassistenten werden für höchstens sechs Jahre befristet
-
 angestellt.
-4 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter in der Lehre, in Forschungs-
-
-projekten sowie in wissenschaftlichen Grossprojekten können insgesamt höchstens
+4 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter in der Lehre, in Forschungsprojekten sowie in wissenschaftlichen Grossprojekten können insgesamt höchstens
 neun Jahre befristet angestellt werden.16
-5 ...17
+5 …17
 6 Befristete Arbeitsverhältnisse, die ausschliesslich Infrastrukturaufgaben beinhalten,
-
 dürfen insgesamt fünf Jahre nicht überschreiten.
 7 Mitarbeiterinnen und Mitarbeiter, die länger als fünf Jahre befristet angestellt sind,
-
 und ihre direkten Vorgesetzten arbeiten gemeinsam nach spätestens vier Jahren eine
 schriftliche Laufbahnplanung aus. Diese wird nach spätestens drei Jahren überarbeitet.
-
-16
-17
-
-8
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
-genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
-genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
-
-Personalverordnung ETH-Bereich
-
-172.220.113
 
 2. Abschnitt: Umstrukturierungen
 Art. 21
@@ -585,6 +519,11 @@ verträglich durch. Die Mitarbeiterinnen und Mitarbeiter tragen das Ihre zur erf
 Mitarbeit an den Massnahmen und das Entwickeln von Eigeninitiative.
 2 Gegenüber der Entlassung haben Vorrang:
 
+16
+17
+
+8
+
 a.
 
 die Weiterbeschäftigung der Mitarbeiterinnen und Mitarbeiter durch Massnahmen der Arbeitszeitgestaltung;
@@ -593,6 +532,15 @@ b.
 
 die Weiterbeschäftigung der Mitarbeiterinnen und Mitarbeiter auf einer
 andern zumutbaren Stelle im ETH-Bereich;
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
+genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
+genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
+
+Personalverordnung ETH-Bereich
+
+172.220.113
 
 c.
 
@@ -622,9 +570,7 @@ Leistungen bei vorzeitiger Pensionierung
 Rahmen von Umstrukturierungen können Mitarbeiterinnen und Mitarbeiter
 frühestens vom vollendeten 55. Altersjahr an vorzeitig pensioniert werden, sofern
 sie keine andere zumutbare Stelle abgelehnt haben.
-
 2 Für die vorzeitige Pensionierung muss eine der folgenden Voraussetzungen erfüllt
-
 sein:
 a.
 
@@ -632,30 +578,18 @@ Die Stelle wird aufgehoben.
 
 b.
 
-Das Aufgabengebiet der Mitarbeiterin oder des Mitarbeiters müsste in unzumutbarer Weise verändert werden.
+Das Aufgabengebiet der Mitarbeiterin oder des Mitarbeiters müsste in
+unzumutbarer Weise verändert werden.
 
 c.
 
 Die Stelle wird im Rahmen einer Solidaritätsaktion zugunsten jüngerer Mitarbeiterinnen und Mitarbeitern aufgehoben.
-
-3 Den Mitarbeiterinnen und Mitarbeitern wird eine Rente und die Überbrückungs-
-
-rente nach Artikel 5 Absätze 1, 2 und 6 des Bundesgesetzes vom 23. Juni 200018
-über die Pensionskasse des Bundes (PKB-Gesetz) ausgerichtet. Massgebend für die
-Rentenberechnung ist die Versicherungsdauer bis zum reglementarischen Altersrücktritt. Die Überbrückungsrente muss bei Erreichen des Rentenalters nicht zurückerstattet werden.
-18
-
-SR 172.222.0
-
-9
-
-172.220.113
-
-Bundespersonal
-
-4 Die
-
-beiden ETH und die Forschungsanstalten bezahlen der Pensionskasse des
+3 Den Mitarbeiterinnen und Mitarbeitern wird eine Rente von PUBLICA und eine
+nicht rückzahlbare Überbrückungsrente nach Artikel 64 des Vorsorgereglements des
+Vorsorgewerks ETH-Bereich vom 9. November 200718 für die Mitarbeiterinnen und
+Mitarbeiter des ETH-Bereichs (VR-ETH 1) ausgerichtet. Diese Altersrente wird wie
+eine Invalidenrente nach Artikel 57 VR-ETH 1 berechnet.19
+4 Die beiden ETH und die Forschungsanstalten bezahlen der Pensionskasse des
 Bundes die durch die vorzeitige Pensionierung entstandene Deckungslücke.
 Art. 23
 
@@ -664,10 +598,23 @@ Zusätzliche Leistungen des Arbeitgebers
 
 Zur Verhinderung von Härtefällen können die beiden ETH und die Forschungsanstalten weitere Leistungen erbringen.
 
+18
+19
+
+Noch nicht veröffentlicht.
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+
+9
+
+172.220.113
+
+Bundespersonal
+
 4. Kapitel: Leistungen
 1. Abschnitt: Lohn und Zulagen
-Art. 2419
-Art. 2520
+Art. 2420
+Art. 2521
 
 Funktionszuordnung
 (Art. 15 BPG)
@@ -678,10 +625,9 @@ terin oder eines Mitarbeiters bei der Begründung des Arbeitsverhältnisses oder
 einem Funktionswechsel einer Funktionsstufe im Funktionsraster nach Anhang 1 zu.
 Sie berücksichtigt dabei das Anforderungsprofil der Funktion.
 2 Mitarbeiterinnen und Mitarbeiter, die mit der Zuordnung nicht einverstanden sind,
-
 können die paritätische Überprüfungskommission für Funktionsbewertungen im
 ETH-Bereich anrufen.
-Art. 2621
+Art. 2622
 
 Anfangslohn
 (Art. 15 BPG)
@@ -691,39 +637,20 @@ Anfangslohn
 der Lohnskala nach Anhang 2 zwischen dem Minimal- und dem Maximalbetrag der
 Funktionsstufe fest.
 2 Bei der Festsetzung des Anfangslohns werden die Erfahrung und der Arbeitsmarkt
-
 angemessen berücksichtigt.
 3 Der ETH-Rat kann auf Antrag der zuständigen ETH oder Forschungsanstalt:
-
 a.
-
-19
-20
-21
-
-10
 
 Personalkategorien nach Artikel 19 Absatz 2 von den Absätzen 1 und 2 ausnehmen, wenn ein wesentlicher Zweck der Anstellung in der Ausbildung
 liegt; in diesem Fall wird der Anfangslohn nach Artikel 35 Absatz 1 festgelegt;
 
-Aufgehoben durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt
-am 23. Sept. 2005 und mit Wirkung seit 1. Jan. 2006 (AS 2005 4795).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-
-Personalverordnung ETH-Bereich
-
 b.
-
-172.220.113
 
 den Maximallohn der Funktionsstufe im Einzelfall um höchstens 10 Prozent
 überschreiten, um besonders qualifizierte Mitarbeiterinnen und Mitarbeiter
 zu gewinnen oder zu erhalten.
 
-Art. 2722
+Art. 2723
 
 Lohnentwicklung
 (Art. 4 Abs. 3 und Art. 15 BPG)
@@ -731,6 +658,26 @@ Lohnentwicklung
 1 Die Lohnentwicklung beruht im Rahmen der verfügbaren Mittel auf einer jähr-
 
 lichen Beurteilung der Leistung und auf der Erfahrung.
+20
+21
+22
+23
+
+10
+
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt
+am 23. Sept. 2005 und mit Wirkung seit 1. Jan. 2006 (AS 2005 4795).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+
+Personalverordnung ETH-Bereich
+
+172.220.113
+
 2 Die Leistungen der Mitarbeiterinnen und Mitarbeiter werden wie folgt beurteilt:
 
 a.
@@ -760,11 +707,8 @@ Beurteilung N: erfüllt die Anforderungen nicht.
 3 Liegt der individuelle Lohn tiefer als der Lohn, welcher der aktuellen Leistung der
 
 Mitarbeiterin oder des Mitarbeiters entspricht, so wird er im Rahmen der verfügbaren Mittel angehoben. Liegt er höher als dieser Lohn, so bleibt er unverändert.
-4 Bei Leistungen der Beurteilung N findet Artikel 7 Absatz 2 Buchstabe d Anwen-
-
-dung.
+4 Bei Leistungen der Beurteilung N findet Artikel 7 Absatz 2 Buchstabe d Anwendung.
 5 Der ETH-Rat kann auf Antrag der zuständigen ETH oder Forschungsanstalt:
-
 a.
 
 für ausgewählte Funktionsgruppen ein Bonussystem auf der Grundlage der
@@ -773,24 +717,12 @@ Leistungsbeurteilung vorsehen; der Maximalbetrag der jeweiligen Funktionsstufe d
 b.
 
 Personalkategorien nach Artikel 19 Absatz 2 von den Absätzen 1–3 ausnehmen, wenn ein wesentlicher Zweck der Anstellung in der Ausbildung
-liegt; in diesem Fall richtet sich die Lohnentwicklung nach Artikel 35 Absatz 1.
-
+liegt; in diesem Fall richtet sich die Lohnentwicklung nach Artikel 35
+Absatz 1.
 6 Die beiden ETH und die Forschungsanstalten bezeichnen ein internes Organ, an
-
 das sich die Mitarbeiterinnen und Mitarbeiter bei Meinungsverschiedenheiten über
 die Leistungsbeurteilung wenden können.
-
-22
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-
-11
-
-172.220.113
-Art. 2823
-
-Bundespersonal
+Art. 2824
 
 Anpassung der Lohnskala
 (Art. 16 BPG)
@@ -800,9 +732,8 @@ Anpassung der Lohnskala
 Abstufung der Lohnskala nach Anhang 2 und passt diese bei Bedarf im Rahmen der
 verfügbaren Mittel an.
 2 Bei einer Anpassung der Lohnskala werden insbesondere der Arbeitsmarkt und die
-
 Teuerung berücksichtigt.
-Art. 2924
+Art. 2925
 
 Funktionszulagen
 (Art. 15 BPG)
@@ -811,10 +742,24 @@ Funktionszulagen
 
 chungen, die keine Abgeltung über eine dauerhafte Einreihung auf einer höheren
 Funktionsstufe rechtfertigen, können Funktionszulagen ausgerichtet werden.
+24
+25
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+
+11
+
+172.220.113
+
+Bundespersonal
+
 2 Die Höhe der Zulage richtet sich nach der Funktionsstufe, die der besonderen
 
 Anforderung oder Beanspruchung entspricht.
-Art. 3025
+Art. 3026
 
 Sonderprämien
 (Art. 15 BPG)
@@ -826,34 +771,11 @@ oder von Arbeitsgruppen können Sonderprämien ausgerichtet werden.
 3 Ihr Wert darf 10 Prozent des Maximalbetrages der Funktionsstufe nach Anhang 2
 
 nicht übersteigen.
-Art. 3126
-
+Art. 3127
 Befristete Arbeitsmarktzulage
-
 Um besondere Verhältnisse auf dem Arbeitsmarkt zu berücksichtigen, kann der
 ETH-Rat für bestimmte Funktionen eine befristete Arbeitsmarktzulage von höchstens 10 Prozent des Maximalbetrages der Funktionsstufe festlegen.
-
-23
-24
-25
-26
-
-12
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-
-Personalverordnung ETH-Bereich
-
-172.220.113
-
-Art. 3227
+Art. 3228
 Art. 33
 
 Vergütungen
@@ -868,21 +790,39 @@ b.
 
 Schicht- und Pikettdienst.
 
-Art. 3428
+Art. 3429
 
 Teilzeitbeschäftigung
 (Art. 15 BPG)
 
 Bei teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern entsprechen der Lohn
 und die Zulagen unter Vorbehalt von Artikel 41 dem Beschäftigungsgrad.
+
+26
+27
+28
+29
+
+12
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt
+am 23. Sept. 2005 und mit Wirkung seit 1. Jan. 2006 (AS 2005 4795).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+
+Personalverordnung ETH-Bereich
+
+172.220.113
+
 Art. 35
-
 Sonderregelungen
-
 1 Ist eine Zuordnung zu einer Funktionsstufe nach Artikel 25 nicht möglich, so kann
-
 ein Pauschallohn bezahlt werden. Die Höhe des Pauschallohnes richtet sich nach den
-Normen der Mittelgeber und nach dem Anteil der effektiv für die Institution aufzuwendenden Arbeitszeit.29
+Normen der Mittelgeber und nach dem Anteil der effektiv für die Institution aufzuwendenden Arbeitszeit.30
 2 Bei unregelmässigem Einsatz können Tages- oder Stundenlöhne festgelegt werden.
 
 2. Abschnitt: Sozialleistungen
@@ -895,35 +835,12 @@ Lohnanspruch bei Krankheit oder Unfall
 
 Krankheit oder Unfall bis zur Wiedererlangung der Arbeitsfähigkeit während längstens 730 Tagen Anspruch auf Gehaltsfortzahlung in der Höhe von höchstens
 100 Prozent des vollen Lohnes. Leistungen von Versicherungen werden angerechnet.
-2 Der Lohnanspruch kann gekürzt werden, wenn eine Mitarbeiterin oder ein Mit-
-
-arbeiter eine Krankheit oder einen Unfall absichtlich oder grob fahrlässig herbeigeführt hat, sich bewusst einer aussergewöhnlichen Gefahr ausgesetzt hat oder ein
+2 Der Lohnanspruch kann gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter eine Krankheit oder einen Unfall absichtlich oder grob fahrlässig herbeigeführt hat, sich bewusst einer aussergewöhnlichen Gefahr ausgesetzt hat oder ein
 Wagnis eingegangen ist.
-
-27
-28
-29
-
-Aufgehoben durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt
-am 23. Sept. 2005 und mit Wirkung seit 1. Jan. 2006 (AS 2005 4795).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-
-13
-
-172.220.113
-
-Bundespersonal
-
-3 Die beiden ETH und die Forschungsanstalten können für ihr Personal Versiche-
-
-rungen abschliessen, um ihr finanzielles Risiko abzudecken. Sie können die Kosten
+3 Die beiden ETH und die Forschungsanstalten können für ihr Personal Versicherungen abschliessen, um ihr finanzielles Risiko abzudecken. Sie können die Kosten
 auf die Mitarbeiterinnen und Mitarbeiter übertragen, soweit diese als Privatperson
 von der Versicherung profitieren.
 4 Zur Beurteilung der Arbeitsfähigkeit kann eine vertrauensärztliche Untersuchung
-
 angeordnet werden.
 Art. 37
 
@@ -934,19 +851,26 @@ Lohnfortzahlung bei Schwangerschaft, Mutterschaft und Adoption
 
 haben bei Mutterschaft während vier Monaten Anspruch auf
 Arbeitsaussetzung bei voller Lohnfortzahlung.
-
 2 Auf Wunsch kann die Mitarbeiterin die Arbeit frühestens einen Monat vor der
-
 errechneten Geburt aussetzen.
 3 Die Hälfte des Mutterschaftsurlaubs kann nach Absprache mit der zuständigen
-
-Stelle in Form einer selbst gewählten Reduktion des vertraglich vereinbarten Beschäftigungsgrades bezogen werden. Arbeitet auch der Vater im ETH-Bereich, so
+Stelle in Form einer selbst gewählten Reduktion des vertraglich vereinbarten
+Beschäftigungsgrades bezogen werden. Arbeitet auch der Vater im ETH-Bereich, so
 können die Eltern diese Arbeitsaussetzung nach eigenem Ermessen aufteilen.
 4 Zur Aufnahme von Kindern bis zum sechsten Altersjahr und von behinderten
-
 Kindern zur späteren Adoption besteht Anspruch auf Arbeitsaussetzung bei voller
 Lohnfortzahlung während zwei Monaten. Absatz 3 ist sinngemäss anwendbar.
+30
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+
+13
+
+172.220.113
 Art. 38
+
+Bundespersonal
 
 Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst
 (Art. 29 Abs. 1 BPG)
@@ -955,13 +879,10 @@ Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst
 
 schutzdienstes und während der Dauer des zivilen Ersatzdienstes haben die Dienstpflichtigen Anspruch auf Fortzahlung des vollen Lohns.
 2 Bei freiwilliger Dienstleistung kann der Lohn während höchstens 10 Arbeitstagen
-
 pro Jahr fortgezahlt werden.
 3 Die gesetzlichen Erwerbsausfallentschädigungen bei Dienstleistungen nach Absatz
-
 1 und 2 gehen an die beiden ETH und die Forschungsanstalten.
 4 Die Sozialzulagen werden ungekürzt ausgerichtet.
-
 Art. 39
 
 Leistungen bei Berufsunfall
@@ -969,29 +890,66 @@ Leistungen bei Berufsunfall
 
 1 Bei Invalidität als Folge eines Berufsunfalls oder einer gleichzustellenden Berufs-
 
-krankheit besteht ein Anspruch auf:30
+krankheit besteht ein Anspruch auf:31
 a.
-
-30
-
-14
 
 100 Prozent des massgebenden Lohnes bei gänzlicher Erwerbsunfähigkeit
 bis zum Ableben;
 
-Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
-genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+b.
 
-Personalverordnung ETH-Bereich
+bei teilweiser Erwerbsunfähigkeit der dem Invaliditätsgrad gemäss Bundesgesetz vom 20. März 198132 über die Unfallversicherung (UVG) entsprechende Anteil.
+
+2 …33
+3 Versicherungsleistungen werden angerechnet.
+
+Art. 39a34
+
+Berufsinvalidität
+(Art. 32j Abs. 2 BPG)
+
+Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine Berufsinvalidenleistung
+nach dem VR-ETH 135, wenn:
+
+31
+32
+33
+34
+35
+
+14
+
+a.
+
+sie das 50. Altersjahr vollendet haben;
 
 b.
 
+der ärztliche Dienst auf Antrag der zuständigen Stelle nach Artikel 2 feststellt, dass sie aus gesundheitlichen Gründen nicht oder nur noch teilweise
+fähig sind, ihre bisherige oder eine andere zumutbare Beschäftigung auszuüben;
+
+c.
+
+ein rechtskräftiger Entscheid der zuständigen IV-Stelle vorliegt, wonach
+kein Anspruch oder nur ein Teilanspruch auf eine Rente besteht; und
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
+genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+SR 832.20
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
+genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
+Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+Noch nicht veröffentlicht.
+
+Personalverordnung ETH-Bereich
+
+d.
+
 172.220.113
 
-bei teilweiser Erwerbsunfähigkeit der dem Invaliditätsgrad gemäss Bundesgesetz vom 20. März 198131 über die Unfallversicherung (UVG) entsprechende Anteil.
-
-2 ...32
-3 Versicherungsleistungen werden angerechnet.
+Eingliederungsmassnahmen nach Artikel 47a ohne ihr Verschulden erfolglos
+geblieben sind.
 
 Art. 40
 
@@ -1000,20 +958,18 @@ Lohnfortzahlung im Todesfall
 
 Im Falle des Todes einer Mitarbeiterin oder eines Mitarbeiters erhalten die Hinterbliebenen, für deren Unterhalt die verstorbene Person nachweislich aufgekommen
 ist, einen Betrag in der Höhe von einem Sechstel des Jahreslohnes mit den entsprechenden Betreuungszulagen.
-Art. 4133
+Art. 4136
 
 Betreuungszulagen
 (Art. 31 Abs. 1–3 BPG)
 
 1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine Betreuungszulage
 
-nach Anhang 4 für jedes Kind, das in ihrer Obhut steht und zu dem ein Kindesverhältnis nach Artikel 252 des Zivilgesetzbuches34 besteht. Diesen Kindern sind Stiefund Pflegekinder gleichgestellt, die von einer Mitarbeiterin oder einem Mitarbeiter
+nach Anhang 4 für jedes Kind, das in ihrer Obhut steht und zu dem ein Kindesverhältnis nach Artikel 252 des Zivilgesetzbuches37 besteht. Diesen Kindern sind Stiefund Pflegekinder gleichgestellt, die von einer Mitarbeiterin oder einem Mitarbeiter
 finanziell abhängig sind.
 2 Die Zulage wird bis zum vollendeten 18. Altersjahr des Kindes ausgerichtet. Für
-
 Kinder in Ausbildung wird sie längstens bis zum vollendeten 25. Altersjahr ausgerichtet.
 3 Die halbe Zulage nach Anhang 4 kann ausgerichtet werden:
-
 a.
 
 für den Ehegatten, der wegen schwerer Krankheit an der Ausübung einer
@@ -1022,53 +978,55 @@ Erwerbstätigkeit dauernd gehindert ist;
 b.
 
 für nahe Verwandte, denen gegenüber eine Mitarbeiterin oder ein Mitarbeiter auf behördliche Anordnung eine Unterstützungspflicht erfüllt.
-
 4 Ab einem Beschäftigungsgrad von 50 Prozent werden die ganzen, bei tieferem
-
 Beschäftigungsgrad die halben Zulagen ausgerichtet.
-5 Bezieht die Mitarbeiterin oder der Mitarbeiter anderswo eine Kinder-, Familien-
-
-oder Betreuungszulage, so wird die Zulage für das entsprechende Kind nach diesem
+5 Bezieht die Mitarbeiterin oder der Mitarbeiter anderswo eine Kinder-, Familienoder Betreuungszulage, so wird die Zulage für das entsprechende Kind nach diesem
 Artikel nur so weit ausgerichtet, als diese zusammen mit der anderswo einforderbaren Zulage den Betrag nach Anhang 4 nicht übersteigt.
 6 Die Zulage wird an die Teuerung angepasst.
+Art. 4238
 
-31
-32
-33
-34
+Berufliche Vorsorge
+(Art. 32g Abs. 5 BPG)
 
-SR 832.20
-Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
-genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
+1 Die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs werden nach den Bestim-
+
+mungen über die berufliche Vorsorge des BPG39 und des PUBLICA-Gesetzes vom
+20. Dezember 200640 bei PUBLICA versichert.
+36
+37
+38
+
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
 SR 210
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
 
 15
 
 172.220.113
-Art. 42
 
 Bundespersonal
 
-Berufliche Vorsorge
+2 Der Lohn und die Lohnbestandteile nach den Artikeln 26, 27, 29, 31 und 35 gelten
 
-1 Die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs werden nach den Bestim-
+als massgebender Lohn und werden bei PUBLICA im Rahmen der reglementarischen Bestimmungen versichert.
+3 Die zuständige Stelle nach Artikel 2 kann sich am reglementarischen Einkauf
+beteiligen, sofern bei Neuanstellungen der Vorsorgeschutz gemessen an der Funktion und Qualifikation der anzustellenden Person als unangemessen gering erscheint.
+4 Im Übrigen gelten die Bestimmungen des VR-ETH 141.
+Art. 42a42
 
-mungen PKB-Gesetz35 bei der Pensionskasse des Bundes versichert.
-2 Der für die Versicherung massgebende Lohn nach Artikel 4 PKB-Gesetz entspricht
+Überbrückungsrente
+(Art. 32k Abs. 2 BPG)
 
-dem Lohn nach Artikel 24 zuzüglich Ortszuschlag.
-3 Die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs sind nach den Bestim-
+1 Bezieht
 
-mungen der Verordnung vom 25. April 200136 über die Versicherung im Kernplan
-der Pensionskasse des Bundes (PKBV 1; Kernplan) im Leistungsprimat und gegebenenfalls nach den Bestimmungen der Verordnung vom 25. April 200137 über die
-Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2; Ergänzungsplan) im Beitragsprimat versichert.
-4 Die Mitarbeiterinnen und Mitarbeiter, die nach Artikel 19 Absatz 2 befristet ange-
-
-stellt sind, können nach den Bestimmungen der PKBV 2 im Beitragsprimat versichert werden. Die Zuteilung zum Versicherungsplan ist im Arbeitsvertrag zu
-regeln.
-5 Im Übrigen gelten die Bestimmungen der Pensionskasse des Bundes.
+eine Person eine ganze oder halbe Überbrückungsrente nach dem
+VR-ETH 143, so übernimmt der Arbeitgeber einen Teil der Kosten zur Finanzierung
+der effektiv bezogenen Überbrückungsrente. Die Höhe der Arbeitgeberbeteiligung
+richtet sich nach Anhang 5.
+2 Kein Anspruch auf die Arbeitgeberbeteiligung besteht, wenn das Arbeitsverhältnis
+unmittelbar vor dem Altersrücktritt weniger als fünf Jahre gedauert hat.
 
 3. Abschnitt: Weitere Leistungen
 Art. 43
@@ -1084,7 +1042,6 @@ Schutzkleidern aus.
 Mitarbeiter eigene Geräte, Materialien und Schutzkleider verwenden. Es kann dafür
 eine Entschädigung vereinbart werden.
 3 Im Einvernehmen mit der zuständigen Stelle kann die Arbeitsleistung zu Hause
-
 erbracht werden. Infrastrukturkosten werden vergütet.
 Art. 44
 
@@ -1097,24 +1054,30 @@ lagen, welche ihnen aufgrund der beruflichen Tätigkeit entstehen.
 2 Der ETH-Rat stellt die Grundsätze über die Vergütungen von Mahlzeiten, Über-
 
 nachtungen, Transporten, Bewirtung von Gästen und weiteren Auslagen auf.
-3 Die Auslagen werden nach den Kriterien Angemessenheit, Sparsamkeit, Zeitauf-
 
-wand und Ökologie ersetzt.
-35
-36
-37
+39
+40
+41
+42
+43
 
 16
 
-SR 172.222.0
-SR 172.222.034.1
-SR 172.222.034.2
+SR 172.220.1
+SR 172.222.1
+Noch nicht veröffentlicht.
+Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+Noch nicht veröffentlicht.
 
 Personalverordnung ETH-Bereich
 
-Art. 45
-
 172.220.113
+
+3 Die Auslagen werden nach den Kriterien Angemessenheit, Sparsamkeit, Zeitauf-
+
+wand und Ökologie ersetzt.
+Art. 45
 
 Treueprämie
 (Art. 32 Bst. b BPG)
@@ -1125,7 +1088,6 @@ eines halben Monats bezahlten Urlaubs oder eines halben Monatslohns ausgerichtet
 Nach dem 20. Anstellungsjahr und nach je fünf weiteren Anstellungsjahren wird
 eine Treueprämie im Umfang eines Monats bezahlten Urlaubs oder eines Monatslohns ausgerichtet.
 2 Bei unbefristeten Anstellungsverhältnissen wird nach dem 5. Anstellungsjahr eine
-
 Treueprämie im Umfang einer Woche bezahlten Urlaubs ausgerichtet.
 Art. 46
 
@@ -1147,13 +1109,31 @@ c.
 Vergünstigungen auf Leistungen und Produkten.
 
 Art. 47
-
 Ärztlicher Dienst
-
 Die beiden ETH und die Forschungsanstalten stellen für medizinische Abklärungen
 und arbeitsmedizinische Massnahmen die Leistungen eines ärztlichen Dienstes
 sicher.
+Art. 47a44
+
+Eingliederungsmassnahmen
+(Art. 4 Abs. 2 Bst. g BPG)
+
+Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer Mitarbeiterin oder
+eines Mitarbeiters schöpft die zuständige Stelle nach Artikel 2 alle sinnvollen und
+zumutbaren Möglichkeiten aus, um die Mitarbeiterin oder den Mitarbeiter wieder in
+den Arbeitsprozess einzugliedern (Eingliederungsmassnahmen). Sie bezieht geeignete Fachstellen in ihre Abklärungen mit ein.
+
+44
+
+Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+
+17
+
+172.220.113
 Art. 48
+
+Bundespersonal
 
 Verfahrens- und Parteikosten
 (Art. 18 Abs. 2 BPG)
@@ -1170,9 +1150,7 @@ b.
 
 die Mitarbeiterinnen und Mitarbeiter die Handlung nicht grob fahrlässig oder
 vorsätzlich begangen haben.
-
 2 Solange der Entscheid offen ist, werden nur Kostengutsprachen geleistet.
-
 Art. 49
 
 Abgangsentschädigung
@@ -1182,13 +1160,6 @@ Abgangsentschädigung
 
 den gekündigt wird, erhalten eine Abgangsentschädigung, wenn eine der folgenden
 Bedingungen erfüllt ist:
-
-17
-
-172.220.113
-
-Bundespersonal
-
 a.
 
 Das Arbeitsverhältnis hat bei einem Arbeitgeber nach Artikel 3 BPG ununterbrochen mindestens 20 Jahre gedauert.
@@ -1201,13 +1172,9 @@ c.
 
 Die Mitarbeiterin oder der Mitarbeiter übt eine spezialisierte Funktion aus.
 
-d.
-
-Die Auflösung des Arbeitsvertrages erweist sich als nichtig.
-
+d. Die Auflösung des Arbeitsvertrages erweist sich als nichtig.
 2 Die Abgangsentschädigung beträgt höchstens zwei Jahreslöhne.
 3 Keine Abgangsentschädigung wird ausgerichtet:
-
 a.
 
 bei einer Weiterbeschäftigung bei einem Arbeitgeber nach Artikel 3 BPG;
@@ -1215,7 +1182,7 @@ Artikel 19 Absatz 4 BPG bleibt vorbehalten;
 
 b.
 
-wenn die betroffene Person eine Invaliden- oder Altersrente nach PKBGesetz38 bezieht;
+wenn die betroffene Person eine Invaliden- oder Altersrente nach PKBGesetz45 bezieht;
 
 c.
 
@@ -1227,10 +1194,20 @@ bei einem Arbeitgeber nach Artikel 3 BPG finden, müssen die Abgangsentschädigu
 
 4. Abschnitt: Ferien und Urlaub
 Art. 50
-
 Feiertage
-
 Die ortsüblichen Feiertage sind arbeitsfrei.
+
+45
+
+18
+
+[AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821. AS 2007 2239
+Art. 27]. Siehe heute: das PUBLICA-Gesetz vom 20. Dez. 2006 (SR 172.222.1).
+
+172.220.113
+
+Personalverordnung ETH-Bereich
+
 Art. 51
 
 Ferien
@@ -1250,28 +1227,13 @@ und Mitarbeitern nach Massgabe der betrieblichen Bedürfnisse.
 
 anspruch entsteht. Unter Berücksichtigung der Betriebsinteressen und mit dem
 Einverständnis des Vorgesetzten kann eine Abweichung vereinbart werden.
-6 Nicht
-
-bezogene Ferien dürfen nur nach Beendigung des Arbeitsverhältnisses
+6 Nicht bezogene Ferien dürfen nur nach Beendigung des Arbeitsverhältnisses
 ausbezahlt werden.
-
 7 Bei Absenzen, wegen Militärdienstes, Zivilschutzdienstes, zivilen Ersatzdienstes,
-
-Unfalls oder Krankheit, die innert eines Kalenderjahres gesamthaft länger als 3
-38
-
-18
-
-SR 172.222.0
-
-172.220.113
-
-Personalverordnung ETH-Bereich
-
-Monate dauern, wird der jährliche Ferienanspruch für jeden weiteren folgenden
+Unfalls oder Krankheit, die innert eines Kalenderjahres gesamthaft länger als
+3 Monate dauern, wird der jährliche Ferienanspruch für jeden weiteren folgenden
 vollen Absenzenmonat um 1/12 gekürzt. Bei unbezahltem Urlaub wird der Ferienanspruch vom zweiten Monat an gekürzt.
 8 Bei Teilzeitbeschäftigten entspricht der Ferienanspruch dem Beschäftigungsgrad.
-
 Art. 52
 
 Urlaub
@@ -1283,9 +1245,7 @@ und Mitarbeitern kann in besonderen Fällen auf begründetes
 Gesuch hin bezahlter, teilweise bezahlter oder unbezahlter Urlaub gewährt werden,
 sofern der betriebliche Ablauf nicht in unzumutbarer Weise beeinträchtigt wird. Die
 bezahlte Arbeitszeit richtet sich nach dem jeweiligen Beschäftigungsgrad.
-
 2 Als Arbeitszeit werden angerechnet:
-
 a.
 
 für die eigene Heirat
@@ -1336,6 +1296,12 @@ Rahmen von Jugend und Sport
 bis 5 Tage
 pro Kalenderjahr
 
+19
+
+172.220.113
+
+Bundespersonal
+
 h.
 
 für die militärische Aushebung, Inspektion und
@@ -1380,19 +1346,13 @@ m. für die Teilnahme an gewerkschaftlichen Bildungsveranstaltungen
 
 n.
 
+für Tätigkeiten in Personalverbänden des Bundespersonals
+
 bis 40 Tage nach
 Absprache mit den
 Sozialpartnern
 
-für Tätigkeiten in Personalverbänden des Bundespersonals
-
-19
-
-172.220.113
-
 o.
-
-Bundespersonal
 
 für die Ausübung öffentlicher Ämter
 
@@ -1405,19 +1365,48 @@ arbeitsfreien Zeit oder im Rahmen der flexiblen Arbeitszeit erfolgen kann. Dazu
 gehören: Arztbesuch, Therapien, Vorladungen einer Behörde in einer nicht privaten
 Angelegenheit.
 4 Für die Erledigung privater Angelegenheiten wird kein bezahlter Urlaub gewährt.
-5 Unbezahlter
+5 …46
+Art. 52a47
 
-Urlaub kann im Rahmen der betrieblichen und organisatorischen
-Möglichkeiten bewilligt werden. Er soll in der Regel ein Jahr nicht überschreiten.
-Bei unbezahltem Urlaub von mehr als einem Monat geht der Arbeitgeberbeitrag
-nach Artikel 6 des PKB-Gesetzes39 zu Lasten der beurlaubten Person. Im Übrigen
-gelten die Bestimmungen der Pensionskasse des Bundes PUBLICA.40
+Unbezahlter und teilweise bezahlter Urlaub
+(Art. 17 und 31 Abs. 5 BPG)
+
+1 Unbezahlter oder teilweise bezahlter Urlaub kann im Rahmen der betrieblichen
+
+und organisatorischen Möglichkeiten bewilligt werden. Er soll in der Regel ein Jahr
+nicht überschreiten.
+2 Während eines unbezahlten oder teilweise bezahlten Urlaubs bleibt der Vorsorgeschutz während eines Monats unverändert.
+3 Gewährt die zuständige Stelle nach Artikel 2 einen unbezahlten oder teilweise
+bezahlten Urlaub von mehr als einem Monat, so vereinbart sie mit der Mitarbeiterin
+oder dem Mitarbeiter vor Urlaubsantritt, ob und wie die Versicherung und die Beitragspflicht ab dem zweiten Urlaubsmonat weiter bestehen sollen.
+
+46
+47
+
+20
+
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2293).
+Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+
+Personalverordnung ETH-Bereich
+
+172.220.113
+
+4 Übernimmt die zuständige Stelle nach Artikel 2 ab dem zweiten Urlaubsmonat die
+
+Arbeitgeberbeiträge oder die Risikoprämie nicht mehr, so meldet sie den Urlaub
+PUBLICA. Die Mitarbeiterin oder der Mitarbeiter kann den bisherigen Versicherungsschutz aufrechterhalten, indem sie oder er nebst den eigenen Sparbeiträgen
+auch die Sparbeiträge des Arbeitgebers und die Risikoprämie bezahlt, oder die
+Versicherung auf die Risiken Tod und Invalidität beschränken.
+5 Die während des Urlaubs von der beurlaubten Mitarbeiterin oder dem beurlaubten
+Mitarbeiter geschuldeten Beiträge werden ihr oder ihm nach der Wiederaufnahme
+der Arbeit vom Lohn abgezogen.
 
 5. Kapitel: Pflichten
 Art. 53
-
 Aufgabenerfüllung
-
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, die im Arbeitsvertrag festgelegten Aufgaben kompetent und verantwortungsbewusst zu erfüllen, sich an die
 betrieblichen Weisungen und an die Anordnungen der Vorgesetzten zu halten und
 sich gegenüber den Kolleginnen und Kollegen kooperativ und loyal zu verhalten.
@@ -1430,61 +1419,44 @@ Arbeitszeit
 
 durchschnittliche Wochenarbeitszeit beträgt für vollzeitbeschäftigte Mitarbeiterinnen und Mitarbeiter 41 Stunden. Für teilzeitbeschäftigte Mitarbeiterinnen
 und Mitarbeiter entspricht sie dem vereinbarten Beschäftigungsgrad.
-
 2 Die zuständigen Stellen können mit den Mitarbeiterinnen und Mitarbeitern oder
-
 mit deren Personalvertretungen eine spezifische Gestaltung der Arbeitszeit vereinbaren.
-3 Reisezeiten bei Dienstreisen im Inland gelten als Arbeitszeit. Bei Auslanddienst-
-
-reisen wird die vereinbarte Arbeitszeit angerechnet.
+3 Reisezeiten bei Dienstreisen im Inland gelten als Arbeitszeit. Bei Auslanddienstreisen wird die vereinbarte Arbeitszeit angerechnet.
 4 Über Mittag muss die Arbeit für mindestens 30 Minuten unterbrochen werden. Als
-
 Arbeitszeit gelten hingegen eine Pause von je 15 Minuten am Vormittag und am
 Nachmittag.
 5 Die beiden ETH und die Forschungsanstalten regeln den Schicht- und Pikettdienst
-
 in Absprache mit den Personalvertretungen.
-
-39
-40
-
-20
-
-SR 172.222.0
-Satz eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
-genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-
-Personalverordnung ETH-Bereich
-
 Art. 55
-
-172.220.113
 
 Überstunden und Überzeit
 (Art. 17 BPG)
 
-1 Bei ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann die zu-
+1 Bei
 
-ständige Stelle unter Wahrung einer angemessenen Frist Überstunden oder Überzeit
-anordnen oder bewilligen. Die zuständige Stelle plant mit den Mitarbeiterinnen und
-Mitarbeitern den Abbau angeordneter oder bewilligter Überstunden oder Überzeit.
+ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann die
+zuständige Stelle unter Wahrung einer angemessenen Frist Überstunden oder Überzeit anordnen oder bewilligen. Die zuständige Stelle plant mit den Mitarbeiterinnen
+und Mitarbeitern den Abbau angeordneter oder bewilligter Überstunden oder Überzeit.
+
+21
+
+172.220.113
+
+Bundespersonal
+
 2 Überstunden sind geleistete Arbeitsstunden, die über das wöchentlich festgesetzte
 
 Pensum bei Vollzeit- oder Teilzeitbeschäftigten hinausgehen, jedoch die gesetzliche
 Höchstarbeitszeit von 45 Stunden pro Woche nicht überschreiten. Überzeit liegt
 dann vor, wenn die gesetzliche Höchstarbeitszeit von 45 Stunden pro Woche überschritten wird. Pro Jahr können höchstens 170 Stunden Überzeit geleistet werden.
 3 Geleistete Überstunden und Überzeit sind durch Freizeit von gleicher Dauer zu
-
 kompensieren.
 4 Können Überstunden nicht kompensiert werden, so hat der Arbeitgeber dafür den
-
 Normallohn ohne Zuschlag zu entrichten. Überzeit, die nicht kompensiert werden
 kann, wird mit einem Zuschlag von 25 Prozent, für Sonn- und Feiertage von 50 Prozent vergütet.
 5 Die beiden ETH und die Forschungsanstalten sorgen dafür, dass pro Kalenderjahr
-
 höchstens je 100 Stunden Überstunden und Überzeit ausbezahlt und auf das folgende Kalenderjahr höchstens 100 Stunden übertragen werden.
 6 Bei Angehörigen des Kaders kann die Auszahlung von Überstunden und Überzeit
-
 im Arbeitsvertrag wegbedungen werden.
 Art. 56
 
@@ -1496,9 +1468,7 @@ Tätigkeiten ausserhalb des Arbeitsverhältnisses
 serhalb ihres Arbeitsverhältnisses an einer ETH oder einer Forschungsanstalt ausüben, bedürfen einer Bewilligung durch die zuständige Stelle, wenn die Möglichkeit
 einer Interessenkollision mit den dienstlichen Interessen oder eine Beeinträchtigung
 in der Erfüllung der Aufgaben besteht.
-2 Die Mitarbeiterinnen und Mitarbeiter informieren in Zweifelsfällen ihre Vorgesetz-
-
-ten.
+2 Die Mitarbeiterinnen und Mitarbeiter informieren in Zweifelsfällen ihre Vorgesetzten.
 Art. 57
 
 Berufs-, Geschäfts- und Amtsgeheimnis
@@ -1508,35 +1478,32 @@ Berufs-, Geschäfts- und Amtsgeheimnis
 
 und geschäftliche Angelegenheiten verpflichtet, die nach ihrer Natur oder gemäss
 besonderer Vorschrift geheimzuhalten sind.
-2 Die Pflicht zur Verschwiegenheit bleibt auch nach Beendigung des Arbeitsver-
+2 Die Pflicht zur Verschwiegenheit bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
+3 Die Mitarbeiterinnen und Mitarbeiter dürfen sich bei Einvernahmen und in
+Gerichtsverfahren als Partei, Zeuge oder Sachverständiger über Wahrnehmungen,
+die sie aufgrund ihrer Aufgabe oder in Ausübung ihrer Funktion gemacht haben und
+die sich auf ihre dienstlichen Aufgaben beziehen, nur äussern, wenn sie von der
+zuständigen Stelle dazu ermächtigt worden sind.
 
-hältnisses bestehen.
-3 Die Mitarbeiterinnen und Mitarbeiter dürfen sich bei Einvernahmen und in Ge-
+22
 
-richtsverfahren als Partei, Zeuge oder Sachverständiger über Wahrnehmungen, die
-sie aufgrund ihrer Aufgabe oder in Ausübung ihrer Funktion gemacht haben und die
-21
+Personalverordnung ETH-Bereich
 
 172.220.113
 
-Bundespersonal
-
-sich auf ihre dienstlichen Aufgaben beziehen, nur äussern, wenn sie von der zuständigen Stelle dazu ermächtigt worden sind.
-
-5a. Kapitel: Verletzung arbeitsrechtlicher Pflichten41
+5a. Kapitel: Verletzung arbeitsrechtlicher Pflichten48
 Art. 58
 
-Administrativuntersuchung42
+Administrativuntersuchung49
 (Art. 25 BPG)
 
 1 Soll abgeklärt werden, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse
 
 ein Einschreiten von Amtes wegen erfordert, so führt die zuständige Stelle nach
-Artikel 2 eine Administrativuntersuchung durch. Sie kann die Untersuchung Personen ausserhalb des ETH-Bereichs übertragen.43
-2 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen.44
-3 und 4 ...45
-
-Art. 58a46
+Artikel 2 eine Administrativuntersuchung durch. Sie kann die Untersuchung Personen ausserhalb des ETH-Bereichs übertragen.50
+2 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen.51
+3 und 4 …52
+Art. 58a53
 
 Disziplinaruntersuchung
 (Art. 25 BPG)
@@ -1546,24 +1513,9 @@ Disziplinaruntersuchung
 zuständige Stelle nach Artikel 2 eröffnet die Disziplinaruntersuchung. Sie
 bezeichnet die Person, die sie mit der Untersuchung beauftragt. Sie kann Personen
 ausserhalb des ETH-Bereichs mit der Untersuchung beauftragen.
-
-2 Eine
-
-Beendigung des Arbeitsverhältnisses beendet auch die Disziplinaruntersuchung.
-
+2 Eine Beendigung des Arbeitsverhältnisses beendet auch die Disziplinaruntersuchung.
 3 Sofern kein Kündigungsgrund nach Artikel 12 BPG vorliegt, kann die zuständige
-
 Stelle nach Artikel 2 gestützt auf das Ergebnis des Verfahrens die folgenden Massnahmen verfügen:
-
-41
-42
-43
-44
-45
-46
-
-22
-
 a.
 
 bei fahrlässig begangenen Pflichtverletzungen: Verwarnung, Verweis oder
@@ -1572,7 +1524,20 @@ bei fahrlässig begangenen Pflichtverletzungen: Verwarnung, Verweis oder
 b.
 
 bei vorsätzlich oder grobfahrlässig begangenen Pflichtverletzungen: Massnahmen nach Buchstabe a und überdies eine Lohnkürzung bis zu 10 Prozent
-während längstens eines Jahres, eine Änderung der Arbeitszeit oder des Arbeitsortes.
+während längstens eines Jahres, eine Änderung der Arbeitszeit oder des
+Arbeitsortes.
+4 Führt der gleiche Sachverhalt zu einer Disziplinaruntersuchung und zu einem
+Strafverfahren, so kann der Entscheid über Massnahmen bis zur Beendigung des
+Strafverfahrens aufgeschoben werden.
+5 Nach Ablauf eines Jahres nach Entdeckung der Verletzung der arbeitsrechtlichen
+Pflichten, spätestens jedoch 3 Jahre nach der letzten Pflichtverletzung, können keine
+Massnahmen mehr angeordnet werden. Die Verjährung ruht, solange wegen des
+48
+49
+50
+51
+52
+53
 
 Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
 genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
@@ -1587,24 +1552,16 @@ genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
 Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
 genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
 
-Personalverordnung ETH-Bereich
+23
 
 172.220.113
 
-4 Führt
+Bundespersonal
 
-der gleiche Sachverhalt zu einer Disziplinaruntersuchung und zu einem
-Strafverfahren, so kann der Entscheid über Massnahmen bis zur Beendigung des
-Strafverfahrens aufgeschoben werden.
-
-5 Nach Ablauf eines Jahres nach Entdeckung der Verletzung der arbeitsrechtlichen
-
-Pflichten, spätestens jedoch 3 Jahre nach der letzten Pflichtverletzung, können keine
-Massnahmen mehr angeordnet werden. Die Verjährung ruht, solange wegen des
 gleichen Sachverhalts ein Strafverfahren durchgeführt wird oder solange über
 Rechtsmittel noch nicht entschieden ist, die in der Disziplinaruntersuchung ergriffen
 wurden.
-Art. 58b47
+Art. 58b54
 
 Überweisung der Akten an die Bundesanwaltschaft
 (Art. 25 BPG)
@@ -1618,22 +1575,12 @@ Betracht, so überweist die zuständige Stelle nach Artikel 2 die Akten mit den 
 (Art. 27, 28 Abs. 3 und 4 BPG)
 
 Art. 59
-
 Zuständigkeiten
-
-1 Die beiden ETH und die Forschungsanstalten sorgen für die Einhaltung der Be-
-
-stimmungen des Bundesgesetzes vom 19. Juni 199248 über den Datenschutz (DSG)
-und der Verordnung vom 14. Juni 199349 zum Bundesgesetz über den Datenschutz
-(VDSG).
+1 Die beiden ETH und die Forschungsanstalten sorgen für die Einhaltung der
+Bestimmungen des Bundesgesetzes vom 19. Juni 199255 über den Datenschutz
+(DSG) und der Verordnung vom 14. Juni 199356 zum Bundesgesetz über den Datenschutz (VDSG).
 2 Die beiden ETH und die Forschungsanstalten bestimmen für ihren Bereich die
-
 zuständigen Stellen für die Bearbeitung:
-
-47
-48
-49
-
 a.
 
 der allgemeinen Personaldossiers;
@@ -1658,46 +1605,42 @@ f.
 
 der Daten über administrative Massnahmen.
 
-Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
-genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-SR 235.1
-SR 235.11
-
-23
-
-172.220.113
-
-Bundespersonal
-
 3 Die Angestellten oder die Personalverbände, die sie vertreten, werden vorgängig
 
 zur Einführung oder zu einer Änderung eines Systems oder einer Datensammlung
 angehört.
-Die beiden ETH und die Forschungsanstalten melden sämtliche Datensammlungen vor deren Eröffnung selbständig beim Datenschutz- und Öffentlichkeitsbeauftragten50 zur Registrierung an (Art. 11 DSG, Art. 3 VDSG).
+4 Die beiden ETH und die Forschungsanstalten melden sämtliche Datensammlungen vor deren Eröffnung selbständig beim Datenschutz- und Öffentlichkeitsbeauftragten57 zur Registrierung an (Art. 11 DSG, Art. 3 VDSG).
 
-4
+54
+55
+56
+57
+
+24
+
+Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
+genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+SR 235.1
+SR 235.11
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+Personalverordnung ETH-Bereich
+
+172.220.113
 
 Art. 60
-
 Bearbeitungsgrundsätze
-
 1 Daten nach Artikel 59 Absatz 2 Buchstaben c–f dürfen nur bearbeitet werden,
-
 soweit dafür eine betriebliche Notwendigkeit besteht.
-2 Persönlichkeitsprofile dürfen nur bearbeitet werden, wenn sie für die Personal-
-
-entwicklung notwendig sind und die betroffenen Personen schriftlich zugestimmt
+2 Persönlichkeitsprofile dürfen nur bearbeitet werden, wenn sie für die Personalentwicklung notwendig sind und die betroffenen Personen schriftlich zugestimmt
 haben.
-3 Über die Daten nach Artikel 59 Absatz 2 Buchstaben b bis f hinaus dürfen beson-
-
-ders schützenswerte Personendaten nur in Ausnahmefällen bearbeitet werden, wenn
+3 Über die Daten nach Artikel 59 Absatz 2 Buchstaben b bis f hinaus dürfen besonders schützenswerte Personendaten nur in Ausnahmefällen bearbeitet werden, wenn
 sie für die Personalentwicklung notwendig sind und die betroffenen Personen
 schriftlich zugestimmt haben.
 4 Die Daten sind nur der zuständigen Stelle nach Artikel 59 Absatz 2 zugänglich.
-
 Datensammlungen in Papierform sind unter Verschluss zu halten.
 5 Für die Aufbewahrung der Daten gelten folgende Fristen:
-
 a.
 
 für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des
@@ -1717,28 +1660,13 @@ d.
 für Persönlichkeitsprofile: fünf Jahre nach Erhebung der Daten wenn die
 betroffene Person nicht einer längeren Aufbewahrung schriftlich zugestimmt
 hat.
-
-6 Nach Ablauf der Aufbewahrungsfrist ist nach den Artikeln 21 und 22 DSG51 zu
-
+6 Nach Ablauf der Aufbewahrungsfrist ist nach den Artikeln 21 und 22 DSG58 zu
 verfahren. In begründeten Einzelfällen kann der ETH-Rat auf Antrag der zuständigen Stelle die Fristen nach Absatz 5 verlängern.
-7 Die beiden ETH und die Forschungsanstalten regeln für ihr Personal die Einzelhei-
-
-ten. Sie legen die Sicherheitsmassnahmen für die elektronischen Datensammlungen
+7 Die beiden ETH und die Forschungsanstalten regeln für ihr Personal die Einzelheiten. Sie legen die Sicherheitsmassnahmen für die elektronischen Datensammlungen
 fest. Dabei kann mit Ausnahme von besonders schützenswerten Personendaten im
 Sinne von Artikel 3 Buchstabe c DSG und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d DSG der Datenzugriff im Abrufverfahren vorgesehen werden für:
 
-50
-51
-
-24
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-SR 235.1
-
-Personalverordnung ETH-Bereich
-
-172.220.113
+58
 
 a.
 
@@ -1757,31 +1685,31 @@ d.
 
 die Post zwecks Überweisung der Löhne des Personals.
 
+SR 235.1
+
+25
+
+172.220.113
+
+Bundespersonal
+
 Art. 61
-
 Gesundheitsdaten
-
 1 Die medizinischen Akten enthalten den Anstellungsfragebogen, die Arztberichte
-
 und -zeugnisse sowie die Beurteilungen des ärztlichen Dienstes, die für die Eignungsbeurteilung der Angestellten bei der Anstellung und während dem Arbeitsverhältnis notwendig sind. Die medizinischen Akten werden beim ärztlichen Dienst
 nach Artikel 47 aufbewahrt.
 2 Die medizinischen Akten werden in Papierform gesammelt. Gewisse Daten, wie
-
 beispielsweise der Name der angestellten Person und die Diagnose, können zwecks
 Fakturierung oder im Hinblick auf die Erhebung statistischer Daten in automatisierter Form bearbeitet werden.
-3 Das automatisierte Bearbeitungssystem medizinischer Daten muss ein geschlosse-
-
-nes System sein; es darf an kein anderes elektronisches Datenverarbeitungssystem
+3 Das automatisierte Bearbeitungssystem medizinischer Daten muss ein geschlossenes System sein; es darf an kein anderes elektronisches Datenverarbeitungssystem
 angeschlossen sein.
-4 Dem Personaldienst wird nur die Beurteilung des ärztlichen Dienstes weitergege-
-
-ben. Der Inhalt der medizinischen Akten wird dem Personaldienst oder Dritten nur
+4 Dem Personaldienst wird nur die Beurteilung des ärztlichen Dienstes weitergegeben. Der Inhalt der medizinischen Akten wird dem Personaldienst oder Dritten nur
 dann weitergegeben, wenn die Betroffenen ihre Einwilligung erteilt haben. Der
 ETH-Rat kann die Ermächtigung zur Weitergabe von Gesundheitsdaten erteilen,
 wenn keine Zustimmung der betroffenen Person vorliegt.
 
 2. Abschnitt: Beschwerden
-Art. 6252
+Art. 6259
 
 Interne Beschwerdeinstanz und Verfahren
 (Art. 35 Abs. 1 BPG)
@@ -1794,129 +1722,125 @@ Verjährung
 (Art. 34 BPG)
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 des Obligationenrechts53.
-52
-53
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
-genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-SR 220
-
-25
-
-172.220.113
-
-Bundespersonal
+den Artikeln 127 und 128 des Obligationenrechts60.
 
 3. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 64
-
 Aufhebung bisherigen Rechts
-
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 25. Februar 198754 über besondere Dienstverhältnisse an
-den Eidgenössischen Technischen Hochschulen und ihren Annexanstalten
-
-2.
-
-ETH-Assistenten-Verordnung vom 23. Januar 199155
-
-3.
-
-Reglement vom 14. November 196956 über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
-
-4.
-
-Verordnung vom 31. März 199357 über die Wahl der Bediensteten des ETHBereiches
-
-Art. 65
-Änderung bisherigen Rechts
-Die nachstehenden Erlasse werden wie folgt geändert:
-1. Organisationsverordnung ETHZ vom 14. Mai 199858
-Art. 4 Abs. 2 Bst. f
-...
-2. Organisationsverordnung ETHL vom 23. September 199359
-Art. 4 Abs. 2 Bst. e
-...
-3. Organisationsverordnung EAWAG vom 11. November 199960
-Art. 4 Bst. a
-...
-4. Organisationsverordnung WSL vom 19. März 199861
-Art. 3 Abs. 3
-...
-
-54
-55
-56
-57
-58
 59
 60
 61
 
 26
 
+Verordnung vom 25. Februar 198761 über besondere Dienstverhältnisse an
+den Eidgenössischen Technischen Hochschulen und ihren Annexanstalten
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
+genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+SR 220
 [AS 1987 812]
-[AS 1991 806]
-In der AS nicht veröffentlicht.
-[AS 1994 2262]
-[AS 1999 1178 2473, 2001 2447, 2002 4001, 2003 275. AS 2004 825]
-[AS 1993 2957, 2000 1159, 2001 1789 Art. 65 Ziff. 2. AS 2002 60 Art. 18]
-[AS 2001 2553. AS 2004 4245]
-[AS 1998 1786, 2001 1789 Art. 65 Ziff. 4. AS 2006 2399]
 
 Personalverordnung ETH-Bereich
 
 172.220.113
 
-5. Organisationsverordnung EMPA vom 23. September 199362
-Art. 3 Abs. 3
+2.
+
+ETH-Assistenten-Verordnung vom 23. Januar 199162
+
+3.
+
+Reglement vom 14. November 196963 über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
+
+4.
+
+Verordnung vom 31. März 199364 über die Wahl der Bediensteten des ETHBereiches
+
+5.65 Verordnung vom 19. September 200266 über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA.
+Art. 65
+Änderung bisherigen Rechts
+Die nachstehenden Erlasse werden wie folgt geändert:
+1. Organisationsverordnung ETHZ vom 14. Mai 199867
+Art. 4 Abs. 2 Bst. f
+…
+2. Organisationsverordnung ETHL vom 23. September 199368
+Art. 4 Abs. 2 Bst. e
 ...
-6. Organisationsverordnung PSI vom 17. September 199863
+3. Organisationsverordnung EAWAG vom 11. November 199969
+Art. 4 Bst. a
+…
+4. Organisationsverordnung WSL vom 19. März 199870
 Art. 3 Abs. 3
-...
+…
+5. Organisationsverordnung EMPA vom 23. September 199371
+Art. 3 Abs. 3
+…
+
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+
+[AS 1991 806]
+In der AS nicht veröffentlicht.
+[AS 1994 2262]
+Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+[AS 2002 4153, 2005 11 2163 4795 Ziff. II, 2007 463 Art. 6 Ziff. 3]
+[AS 1999 1178 2473, 2001 2447, 2002 4001, 2003 275. AS 2004 825]
+[AS 1993 2957, 2000 1159, 2001 1789 Art. 65 Ziff. 2. AS 2002 60 Art. 18]
+[AS 2001 2553. AS 2004 4245]
+[AS 1998 1786, 2001 1789 Art. 65 Ziff. 4. AS 2006 2399]
+[AS 1993 2908, 2001 1789 Art. 65 Ziff. 5. AS 2002 1355 Art. 6]
+
+27
+
+172.220.113
+
+Bundespersonal
+
+6. Organisationsverordnung PSI vom 17. September 199872
+Art. 3 Abs. 3
+…
 Art. 4 Abs. 2
 Aufgehoben
 
-3a. Abschnitt:64
+3a. Abschnitt:73
 Übergangsbestimmung zur Änderung vom 29. Juni 2005
 Art. 65a
-1 Die
-
-aktuellen Löhne, einschliesslich des Ortszuschlags, werden in ihrer Höhe
+1 Die aktuellen Löhne, einschliesslich des Ortszuschlags, werden in ihrer Höhe
 unverändert in das neue Lohnsystem überführt.
-
-2 Die Mitarbeiterin oder der Mitarbeiter wird auf Grund der Funktion einer Funkti-
-
-onsstufe zugeordnet und auf Grund der Erfahrung innerhalb des Lohnbandes dieser
+2 Die Mitarbeiterin oder der Mitarbeiter wird auf Grund der Funktion einer Funktionsstufe zugeordnet und auf Grund der Erfahrung innerhalb des Lohnbandes dieser
 Funktionsstufe eingereiht. Die Erfahrung berechnet sich nach Anhang 3; abweichende Berechnungsweisen sind nur in Einzelfällen möglich, wenn es die rechtliche
 Gleichbehandlung erfordert.
 3 Liegt der bisherige Lohn unterhalb des Lohnbandes nach Absatz 2, so wird der
-
 neue Lohn an den unteren Rand dieses Lohnbandes angepasst.
-4 Die Mitarbeiterinnen und Mitarbeiter werden schriftlich über die Zuordnung in-
-
-formiert.
+4 Die Mitarbeiterinnen und Mitarbeiter werden schriftlich über die Zuordnung informiert.
 5 Die beiden ETH und die Forschungsanstalten wenden Artikel 27 Absätze 1–3
-
 spätestens ab 1. Januar 2009 an. Bis zum Zeitpunkt der Anwendung ist die Beurteilung C die Grundlage für die Lohnentwicklung.
 
 4. Abschnitt: Inkrafttreten
 Art. 66
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-62
-63
-64
+72
+73
 
-[AS 1993 2908, 2001 1789 Art. 65 Ziff. 5. AS 2002 1355 Art. 6]
+28
+
 [AS 1999 863, 2001 1789 Art. 65 Ziff. 6, 2002 2545. AS 2004 1797]
 Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-
-27
 
 Funktionsstypen
 
@@ -1974,7 +1898,7 @@ Anforderungsprofil IV
 2043/3043/4043-09
 2044/3044/4044-10
 
-28
+29
 
 1
 
@@ -2038,7 +1962,7 @@ Funktionsstufen
 
 15
 
-Anhang 165
+Anhang 174
 (Art. 25 Abs. 1)
 
 172.220.113
@@ -2055,7 +1979,7 @@ Anforderungsprofil III
 2022/3022/4022-04
 2023/3023/4023-05
 
-65
+74
 
 Mitarbeitende Support
 Anforderungsprofil I
@@ -2093,7 +2017,7 @@ Code
 
 Funktionsraster ETH-Bereich
 
-Bundespersonal
+Personalverordnung ETH-Bereich
 
 Sachbereichsleitung
 Anforderungsprofil I
@@ -2141,7 +2065,7 @@ Anforderungsprofil III
 6032-14
 6033-15
 
-29
+30
 
 Fachspezialisten (mit Ltg-Fkt)
 Anforderungsprofil I
@@ -2171,7 +2095,7 @@ Code
 5012-05
 5013-06
 
-Personalverordnung ETH-Bereich
+Bundespersonal
 
 1
 
@@ -2237,9 +2161,9 @@ Funktionsstufen
 
 172.220.113
 
-30
+31
 
-66
+75
 
 0
 1
@@ -2256,268 +2180,281 @@ Funktionsstufen
 12
 13
 14
+15
 
-60 042
-61 242
-62 443
-63 644
-64 845
-66 046
-66 946
-67 847
-68 748
-69 648
-70 549
-71 149
-71 750
-72 350
-72 951
+62 864
+64 121
+65 378
+66 635
+67 893
+69 150
+70 093
+71 036
+71 979
+72 922
+73 865
+74 493
+75 122
+75 751
+76 379
+77 008
 
-65 026
-66 327
-67 627
-68 928
-70 228
-71 529
-72 504
-73 480
-74 455
-75 430
-76 406
-77 056
-77 706
-78 357
-79 007
+68 082
+69 444
+70 806
+72 167
+73 529
+74 891
+75 912
+76 933
+77 954
+78 976
+79 997
+80 678
+81 358
+82 039
+82 720
+83 401
 
 3
 
-70 455
-71 864
-73 273
-74 683
-76 092
-77 501
-78 558
-79 614
-80 671
-81 728
-82 785
-83 490
-84 194
-84 899
-85 603
+73 767
+75 242
+76 717
+78 193
+79 668
+81 143
+82 250
+83 356
+84 463
+85 569
+86 676
+87 414
+88 151
+88 889
+89 627
+90 364
 
 4
 
-76 373
-77 901
-79 428
-80 956
-82 483
-84 011
-85 156
-86 302
-87 447
-88 593
-89 739
-90 502
-91 266
-92 030
-92 793
+79 963
+81 562
+83 161
+84 761
+86 360
+87 959
+89 158
+90 358
+91 557
+92 757
+93 956
+94 756
+95 555
+96 355
+97 155
+97 954
 
 5
 
-82 980
-84 640
-86 299
-87 959
-89 619
-91 278
-92 523
-93 768
-95 012
-96 257
-97 502
-98 331
-99 161
-99 991
-100 821
+86 880
+88 618
+90 355
+92 093
+93 831
+95 568
+96 871
+98 175
+99 478
+100 781
+102 084
+102 953
+103 822
+104 691
+105 559
+106 428
 
 6
 
-90 531
-92 341
-94 152
-95 963
-97 773
-99 584
-100 942
-102 300
-103 658
-105 016
-106 374
-107 279
-108 184
-109 090
-109 995
+94 786
+96 682
+98 577
+100 473
+102 369
+104 264
+105 686
+107 108
+108 530
+109 952
+111 373
+112 321
+113 269
+114 217
+115 165
+116 113
 
 7
 
-99 358
-101 345
-103 333
-105 320
-107 307
-109 294
-110 784
-112 275
-113 765
-115 256
-116 746
-117 740
-118 733
-119 727
-120 720
+104 028
+106 109
+108 189
+110 270
+112 350
+114 431
+115 991
+117 552
+119 112
+120 673
+122 233
+123 273
+124 314
+125 354
+126 394
+127 434
 
 8
 
-109 889
-112 087
-114 285
-116 483
-118 681
-120 878
-122 527
-124 175
-125 823
-127 472
-129 120
-130 219
-131 318
-132 417
-133 516
+115 054
+117 355
+119 656
+121 958
+124 259
+126 560
+128 286
+130 011
+131 737
+133 463
+135 189
+136 339
+137 490
+138 640
+139 791
+140 942
 
 9
 
-123 022
-125 482
-127 943
-130 403
-132 864
-135 324
-137 169
-139 015
-140 860
-142 705
-144 551
-145 781
-147 011
-148 241
-149 471
+128 804
+131 380
+133 956
+136 532
+139 108
+141 684
+143 616
+145 548
+147 480
+149 412
+151 345
+152 633
+153 921
+155 209
+156 497
+157 785
 
 10
 
-139 998
-142 798
-145 598
-148 398
-151 198
-153 998
-156 098
-158 198
-160 298
-162 398
-164 498
-165 898
-167 298
-168 698
-170 098
+146 578
+149 510
+152 441
+155 373
+158 304
+161 236
+163 435
+165 633
+167 832
+170 031
+172 229
+173 695
+175 161
+176 627
+178 092
+179 558
 
 11
 
-162 608
-165 861
-169 113
-172 365
-175 617
-178 869
-181 308
-183 748
-186 187
-188 626
-191 065
-192 691
-194 317
-195 943
-197 569
+170 251
+173 656
+177 061
+180 466
+183 871
+187 276
+189 830
+192 384
+194 937
+197 491
+200 045
+201 748
+203 450
+205 153
+206 855
+208 558
 
 12
 
-193 504
-197 374
-201 244
-205 114
-208 984
-212 854
-215 757
-218 659
-221 562
-224 464
-227 367
-229 302
-231 237
-233 172
-235 107
+202 599
+206 651
+210 702
+214 754
+218 806
+222 858
+225 897
+228 936
+231 975
+235 014
+238 053
+240 079
+242 105
+244 131
+246 157
+248 183
 
 13
 
 15
 
-236 752
-241 487
-246 222
-250 957
-255 692 Diese
-260 427 Löhne
-werden
-263 978 durch
+247 879
+252 837
+257 794
+262 752
+267 710
+272 667 Diese
+Löhne
+276 385 werden
+280 103 durch
 den
-267 530
-Bundes271 081
-rat
-fest274 632
-gelegt
-278 183
-280 551
-282 918
-285 286
-287 653
+283 822 Bundesrat
+287 540 festgelegt
+291 258
+293 737
+296 216
+298 694
+301 173
+303 652
 
 14
 
-Anhang 266
+Anhang 275
 (Art. 26 Abs. 1, 28 Abs. 1, 30 Abs. 3)
 
 172.220.113
 
-Fassung gemäss Art. 6 Ziff. 1 der V des ETH-Rates vom 14. Dez. 2006 über eine Lohnzulage für das Personal des ETH-Bereichs im Jahr 2007, vom BR
-genehmigt am 14. Febr. 2007 und in Kraft bis 31. Dez. 2007 (SR 172.220.111.82).
+Fassung gemäss Art. 6 Ziff. 1 der V des ETH-Rates vom 3. April 2008 über eine Lohnzulage für das Personal des ETH-Bereichs im Jahr 2008, vom BR
+genehmigt am 7. Mai 2008 und in Kraft seit 1. Juli 2008 (SR 172.220.111.82).
 
-55 467
-56 576
-57 685
-58 795
-59 904
-61 013
-61 845
-62 677
-63 509
-64 341
-65 173
-65 728
-66 283
-66 837
-67 392
+58 074
+59 235
+60 397
+61 558
+62 720
+63 881
+64 752
+65 623
+66 494
+67 365
+68 237
+68 817
+69 398
+69 979
+70 559
+71 140
 
 Anzahl
 Funktionsstufe
@@ -2527,354 +2464,9 @@ Erfahrungsjahre
 
 Beurteilungslinie «A»
 
-Lohnskala ETH-Bereich 2007
-
-Bundespersonal
-
-67 947
-
-73 551
-
-31
-
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-
-51 849
-52 886
-53 923
-54 960
-55 997
-57 034
-57 812
-58 590
-59 367
-60 145
-60 923
-61 441
-61 960
-62 478
-62 997
-63 515
-
-56 126
-57 248
-58 371
-59 493
-60 616
-61 738
-62 580
-63 422
-64 264
-65 106
-65 948
-66 509
-67 070
-67 632
-68 193
-68 754
-
-Anzahl
-Funktionsstufe
-Erfahrungsjahre
-1
-2
-
-Beurteilungslinie «B»
-
-15
-
-Anzahl
-Funktionsstufe
-Erfahrungsjahre
-1
-2
-
-3
-
-60 785
-62 001
-63 217
-64 432
-65 648
-66 864
-67 776
-68 687
-69 599
-70 511
-71 423
-72 031
-72 638
-73 246
-73 854
-74 462
-
-3
-
-79 657
+Lohnskala ETH-Bereich 2008
 
 Personalverordnung ETH-Bereich
-
-65 860
-67 178
-68 495
-69 812
-71 129
-72 446
-73 434
-74 422
-75 410
-76 398
-77 386
-78 045
-78 703
-79 362
-80 020
-80 679
-
-4
-
-86 308
-
-4
-
-71 392
-72 820
-74 248
-75 676
-77 104
-78 532
-79 602
-80 673
-81 744
-82 815
-83 886
-84 600
-85 314
-86 028
-86 742
-87 456
-
-5
-
-93 557
-
-5
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-77 568
-79 120
-80 671
-82 222
-83 774
-85 325
-86 489
-87 652
-88 816
-89 979
-91 143
-91 919
-92 694
-93 470
-94 246
-95 021
-
-6
-
-84 627
-86 319
-88 012
-89 704
-91 397
-93 089
-94 359
-95 628
-96 898
-98 167
-99 436
-100 283
-101 129
-101 975
-102 821
-103 668
-
-7
-
-92 878
-94 736
-96 594
-98 451
-100 309
-102 166
-103 559
-104 953
-106 346
-107 739
-109 132
-110 061
-110 990
-111 918
-112 847
-113 776
-
-8
-
-102 723
-104 777
-106 832
-108 886
-110 941
-112 995
-114 536
-116 077
-117 618
-119 158
-120 699
-121 726
-122 754
-123 781
-124 808
-125 835
-
-9
-
-114 999
-117 299
-119 599
-121 899
-124 199
-126 499
-128 223
-129 948
-131 673
-133 398
-135 123
-136 273
-137 423
-138 573
-139 723
-140 873
-
-10
-
-130 868
-133 485
-136 103
-138 720
-141 337
-143 955
-145 918
-147 881
-149 844
-151 807
-153 770
-155 078
-156 387
-157 696
-159 004
-160 313
-
-11
-
-152 004
-155 044
-158 084
-161 124
-164 164
-167 204
-169 484
-171 764
-174 044
-176 324
-178 604
-180 124
-181 644
-183 164
-184 684
-186 204
-
-12
-
-180 884
-184 502
-188 119
-191 737
-195 355
-198 972
-201 686
-204 399
-207 112
-209 825
-212 539
-214 348
-216 156
-217 965
-219 774
-221 583
-
-13
-
-15
-
-15
-
-221 311
-225 738
-230 164
-234 590
-239 016 Diese
-243 443 Löhne
-werden
-246 762 durch
-den
-250 082
-Bundes253 402
-rat
-fest256 721
-gelegt
-260 041
-262 254
-264 467
-266 680
-268 893
-271 107
-
-14
-
-101 651 110 900 121 714 134 615 150 702 171 498 199 195 237 042 290 021
-
-6
-
-172.220.113
 
 32
 
@@ -2895,39 +2487,336 @@ gelegt
 14
 15
 
-48 232
-49 197
-50 161
-51 126
-52 090
-53 055
-53 779
-54 502
-55 226
-55 949
-56 673
-57 155
-57 637
-58 119
-58 602
-59 084
+54 286
+55 372
+56 458
+57 543
+58 629
+59 715
+60 529
+61 343
+62 158
+62 972
+63 786
+64 329
+64 872
+65 415
+65 958
+66 501
 
-52 210
-53 254
-54 298
-55 343
-56 387
-57 431
-58 214
-58 997
-59 781
-60 564
-61 347
-61 869
-62 391
-62 913
-63 435
-63 957
+58 764
+59 939
+61 114
+62 290
+63 465
+64 640
+65 522
+66 403
+67 285
+68 166
+69 047
+69 635
+70 223
+70 810
+71 398
+71 986
+
+Anzahl
+Funktionsstufe
+Erfahrungsjahre
+1
+2
+
+Beurteilungslinie «B»
+
+Bundespersonal
+
+3
+
+63 642
+64 915
+66 188
+67 461
+68 734
+70 006
+70 961
+71 916
+72 870
+73 825
+74 780
+75 416
+76 052
+76 689
+77 325
+77 962
+
+4
+
+68 956
+70 335
+71 714
+73 093
+74 472
+75 851
+76 886
+77 920
+78 954
+79 989
+81 023
+81 713
+82 402
+83 092
+83 781
+84 471
+
+5
+
+74 748
+76 243
+77 738
+79 233
+80 728
+82 223
+83 344
+84 465
+85 586
+86 707
+87 829
+88 576
+89 324
+90 071
+90 819
+91 566
+
+6
+
+81 214
+82 838
+84 463
+86 087
+87 711
+89 335
+90 554
+91 772
+92 990
+94 208
+95 427
+96 239
+97 051
+97 863
+98 675
+99 487
+
+7
+
+88 604
+90 376
+92 148
+93 920
+95 692
+97 465
+98 794
+100 123
+101 452
+102 781
+104 110
+104 996
+105 882
+106 768
+107 654
+108 540
+
+8
+
+97 244
+99 189
+101 133
+103 078
+105 023
+106 968
+108 427
+109 885
+111 344
+112 803
+114 261
+115 234
+116 206
+117 179
+118 151
+119 123
+
+9
+
+107 551
+109 702
+111 853
+114 004
+116 155
+118 306
+119 919
+121 532
+123 146
+124 759
+126 372
+127 448
+128 523
+129 599
+130 674
+131 750
+
+10
+
+120 404
+122 812
+125 220
+127 628
+130 036
+132 444
+134 250
+136 056
+137 862
+139 668
+141 474
+142 678
+143 882
+145 086
+146 290
+147 494
+
+11
+
+137 019
+139 759
+142 499
+145 240
+147 980
+150 720
+152 776
+154 831
+156 886
+158 942
+160 997
+162 367
+163 737
+165 107
+166 478
+167 848
+
+12
+
+159 148
+162 331
+165 514
+168 697
+171 880
+175 063
+177 450
+179 837
+182 224
+184 611
+186 999
+188 590
+190 182
+191 773
+193 364
+194 956
+
+13
+
+189 386
+193 173
+196 961
+200 749
+204 536
+208 324
+211 165
+214 006
+216 847
+219 687
+222 528
+224 422
+226 316
+228 210
+230 103
+231 997
+
+15
+
+231 713
+236 347
+240 982
+245 616
+250 250
+254 884 Diese
+Löhne
+258 360 werden
+261 836 durch
+den
+265 312 Bundesrat
+268 787 festgelegt
+272 263
+274 580
+276 897
+279 214
+281 531
+283 849
+
+14
+
+172.220.113
+
+33
+
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+50 499
+51 509
+52 519
+53 529
+54 539
+55 549
+56 306
+57 064
+57 821
+58 579
+59 336
+59 841
+60 346
+60 851
+61 356
+61 861
+
+54 664
+55 757
+56 851
+57 944
+59 037
+60 130
+60 950
+61 770
+62 590
+63 410
+64 230
+64 777
+65 323
+65 870
+66 417
+66 963
 
 Anzahl
 Funktionsstufe
@@ -2937,247 +2826,226 @@ Erfahrungsjahre
 
 Beurteilungslinie «C»
 
-Bundespersonal
-
 3
 
-56 544
-57 675
-58 806
-59 937
-61 068
-62 199
-63 047
-63 895
-64 743
-65 592
-66 440
-67 005
-67 571
-68 136
-68 702
-69 267
+59 202
+60 386
+61 570
+62 754
+63 938
+65 122
+66 010
+66 898
+67 786
+68 674
+69 562
+70 154
+70 746
+71 339
+71 931
+72 523
+
+Personalverordnung ETH-Bereich
 
 4
 
-61 265
-62 491
-63 716
-64 941
-66 167
-67 392
-68 311
-69 230
-70 149
-71 068
-71 987
-72 600
-73 212
-73 825
-74 438
-75 050
+64 145
+65 428
+66 711
+67 994
+69 277
+70 559
+71 522
+72 484
+73 446
+74 408
+75 370
+76 012
+76 653
+77 295
+77 936
+78 578
 
 5
 
-66 411
-67 740
-69 068
-70 396
-71 724
-73 053
-74 049
-75 045
-76 041
-77 037
-78 033
-78 698
-79 362
-80 026
-80 690
-81 354
+69 533
+70 923
+72 314
+73 705
+75 095
+76 486
+77 529
+78 572
+79 615
+80 658
+81 701
+82 396
+83 092
+83 787
+84 482
+85 178
 
 6
 
-72 157
-73 600
-75 043
-76 486
-77 929
-79 372
-80 455
-81 537
-82 619
-83 702
-84 784
-85 506
-86 227
-86 949
-87 670
-88 392
-
 7
 
-78 722
-80 297
-81 871
-83 446
-85 020
-86 595
-87 776
-88 956
-90 137
-91 318
-92 499
-93 286
-94 073
-94 861
-95 648
-96 435
+75 548 82 422
+77 059 84 071
+78 570 85 719
+80 081 87 368
+81 592 89 016
+83 103 90 665
+84 236 91 901
+85 369 93 137
+86 502 94 374
+87 636 95 610
+88 769 96 846
+89 524 97 671
+90 280 98 495
+91 035 99 319
+91 791 100 143
+92 546 100 967
 
 8
 
-86 398
-88 126
-89 854
-91 582
-93 310
-95 038
-96 334
-97 630
-98 926
-100 222
-101 518
-102 382
-103 246
-104 110
-104 974
-105 838
+90 459
+92 268
+94 078
+95 887
+97 696
+99 505
+100 862
+102 219
+103 576
+104 933
+106 290
+107 194
+108 099
+109 003
+109 908
+110 813
 
 9
 
-95 556
-97 467
-99 378
-101 289
-103 201
-105 112
-106 545
-107 978
-109 412
-110 845
-112 278
-113 234
-114 190
-115 145
-116 101
-117 056
+100 047
+102 048
+104 049
+106 050
+108 051
+110 052
+111 553
+113 053
+114 554
+116 055
+117 555
+118 556
+119 556
+120 557
+121 557
+122 558
 
 10
 
-106 975
-109 115
-111 255
-113 394
-115 534
-117 673
-119 278
-120 882
-122 487
-124 092
-125 696
-126 766
-127 836
-128 905
-129 975
-131 045
+112 003
+114 243
+116 483
+118 724
+120 964
+123 204
+124 884
+126 564
+128 244
+129 924
+131 604
+132 724
+133 844
+134 964
+136 084
+137 204
 
 11
 
-121 738
-124 172
-126 607
-129 042
-131 477
-133 911
-135 737
-137 563
-139 389
-141 216
-143 042
-144 259
-145 476
-146 694
-147 911
-149 128
+127 459
+130 008
+132 558
+135 107
+137 656
+140 205
+142 117
+144 029
+145 941
+147 853
+149 765
+151 039
+152 314
+153 588
+154 863
+156 138
 
 12
 
-141 399
-144 227
-147 055
-149 883
-152 711
-155 539
-157 660
-159 780
-161 901
-164 022
-166 143
-167 557
-168 971
-170 385
-171 799
-173 213
+148 044
+151 005
+153 966
+156 927
+159 888
+162 849
+165 070
+167 290
+169 511
+171 732
+173 952
+175 433
+176 913
+178 394
+179 874
+181 354
 
 13
 
-168 264
-171 630
-174 995
-178 360
-181 725
-185 091
-187 615
-190 139
-192 663
-195 187
-197 710
-199 393
-201 076
-202 758
-204 441
-206 124
+176 173
+179 696
+183 220
+186 743
+190 266
+193 790
+196 433
+199 075
+201 718
+204 360
+207 003
+208 765
+210 526
+212 288
+214 050
+215 811
 
 15
 
-205 871
-209 989
-214 106
-218 223
-222 341 Diese
-226 458 Löhne
-werden
-229 546 durch
+215 547
+219 858
+224 169
+228 480
+232 791
+237 102 Diese
+Löhne
+240 335 werden
+243 568 durch
 den
-232 634
-Bundes235 722
-rat
-fest238 811
-gelegt
-241 899
-243 957
-246 016
-248 075
-250 133
-252 192
+246 801 Bundesrat
+250 035 festgelegt
+253 268
+255 423
+257 579
+259 734
+261 890
+264 045
 
 14
 
 172.220.113
 
-33
-
-*
+34
 
 0
 1
@@ -3196,136 +3064,39 @@ gelegt
 14
 15
 
-48 294
-49 260
-50 226
-51 192
-52 158
-53 124
-53 848
-54 573
-55 297
-56 021
-56 746
-57 229
-57 712
-58 195
-58 678
-59 161
+46 711
+47 646
+48 580
+49 514
+50 448
+51 383
+52 083
+52 784
+53 485
+54 185
+54 886
+55 353
+55 820
+56 287
+56 754
+57 221
 
-3
-
-52 304
-53 350
-54 396
-55 442
-56 488
-57 534
-58 319
-59 103
-59 888
-60 672
-61 457
-61 980
-62 503
-63 026
-63 549
-64 072
-
-4
-
-56 671
-57 804
-58 937
-60 071
-61 204
-62 338
-63 188
-64 038
-64 888
-65 738
-66 588
-67 155
-67 721
-68 288
-68 855
-69 421
-
-5
-
-61 431
-62 659
-63 888
-65 116
-66 345
-67 574
-68 495
-69 417
-70 338
-71 260
-72 181
-72 795
-73 410
-74 024
-74 638
-75 253
-
-6
-
-66 745
-68 080
-69 415
-70 750
-72 084
-73 419
-74 421
-75 422
-76 423
-77 424
-78 425
-79 093
-79 760
-80 428
-81 095
-81 762
-
-7
-
-72 818
-74 275
-75 731
-77 187
-78 644
-80 100
-81 192
-82 285
-83 377
-84 469
-85 561
-86 290
-87 018
-87 746
-88 474
-89 202
-
-Rechnerische Systemlöhne, die im ETH-Bereich keine Anwendung finden.
-
-*
-*
-46 399
-47 291
-48 184
-49 076
-49 745
-50 414
-51 084
-51 753
-52 422
-52 868
-53 314
-53 761
-54 207
-54 653
+50 564
+51 575
+52 587
+53 598
+54 609
+55 621
+56 379
+57 138
+57 896
+58 654
+59 413
+59 919
+60 424
+60 930
+61 435
+61 941
 
 Anzahl
 Funktionsstufe
@@ -3335,150 +3106,209 @@ Erfahrungsjahre
 
 Beurteilungslinie «D»
 
-Personalverordnung ETH-Bereich
+Bundespersonal
+
+3
+
+54 762
+55 857
+56 952
+58 048
+59 143
+60 238
+61 060
+61 881
+62 702
+63 524
+64 345
+64 893
+65 440
+65 988
+66 536
+67 083
+
+4
+
+59 334
+60 521
+61 707
+62 894
+64 081
+65 267
+66 157
+67 048
+67 938
+68 828
+69 718
+70 311
+70 904
+71 498
+72 091
+72 684
+
+5
+
+64 318
+65 604
+66 891
+68 177
+69 463
+70 750
+71 714
+72 679
+73 644
+74 609
+75 573
+76 217
+76 860
+77 503
+78 146
+78 789
+
+6
+
+69 882
+71 280
+72 677
+74 075
+75 472
+76 870
+77 918
+78 967
+80 015
+81 063
+82 111
+82 810
+83 509
+84 208
+84 906
+85 605
+
+7
 
 8
 
-79 919
-81 517
-83 115
-84 714
-86 312
-87 910
-89 109
-90 308
-91 507
-92 706
-93 904
-94 704
-95 503
-96 302
-97 101
-97 900
-
 9
 
-88 389
-90 157
-91 925
-93 693
-95 461
-97 228
-98 554
-99 880
-101 206
-102 532
-103 858
-104 741
-105 625
-106 509
-107 393
-108 277
+76 241 83 675 92 544
+77 766 85 348 94 395
+79 290 87 022 96 245
+80 815 88 695 98 096
+82 340 90 369 99 947
+83 865 92 042 101 798
+85 008 93 297 103 186
+86 152 94 552 104 574
+87 296 95 808 105 963
+88 439 97 063 107 351
+89 583 98 318 108 739
+90 345 99 155 109 664
+91 108 99 991 110 590
+91 870 100 828 111 515
+92 633 101 665 112 441
+93 395 102 502 113 366
 
 10
 
-98 952
-100 931
-102 910
-104 889
-106 869
-108 848
-110 332
-111 816
-113 300
-114 785
-116 269
-117 259
-118 248
-119 238
-120 227
-121 217
+103 603
+105 675
+107 747
+109 819
+111 891
+113 963
+115 517
+117 071
+118 626
+120 180
+121 734
+122 770
+123 806
+124 842
+125 878
+126 914
 
 11
 
-112 607
-114 859
-117 112
-119 364
-121 616
-123 868
-125 557
-127 246
-128 935
-130 624
-132 313
-133 440
-134 566
-135 692
-136 818
-137 944
+117 900
+120 258
+122 616
+124 974
+127 332
+129 690
+131 458
+133 227
+134 995
+136 764
+138 532
+139 711
+140 890
+142 069
+143 248
+144 427
 
 12
 
-130 794
-133 410
-136 026
-138 641
-141 257
-143 873
-145 835
-147 797
-149 759
-151 721
-153 683
-154 991
-156 299
-157 606
-158 914
-160 222
+136 941
+139 680
+142 419
+145 158
+147 896
+150 635
+152 689
+154 743
+156 798
+158 852
+160 906
+162 275
+163 645
+165 014
+166 383
+167 753
 
 13
 
-155 644
-158 757
-161 870
-164 983
-168 096
-171 209
-173 544
-175 878
-178 213
-180 548
-182 882
-184 439
-185 995
-187 552
-189 108
-190 664
+162 960
+166 219
+169 478
+172 737
+175 996
+179 256
+181 700
+184 144
+186 589
+189 033
+191 478
+193 107
+194 737
+196 366
+197 996
+199 626
 
 15
 
-190 431
-194 239
-198 048
-201 857
-205 665 Diese
-209 474 Löhne
-werden
-212 330 durch
+199 381
+203 369
+207 356
+211 344
+215 332
+219 319 Diese
+Löhne
+222 310 werden
+225 301 durch
 den
-215 187
-Bundes218 043
-rat
-fest220 900
-gelegt
-223 756
-225 661
-227 565
-229 469
-231 373
-233 278
+228 291 Bundesrat
+231 282 festgelegt
+234 273
+236 267
+238 260
+240 254
+242 248
+244 242
 
 14
 
 172.220.113
 
-34
+35
 
 *
 
@@ -3499,117 +3329,117 @@ gelegt
 14
 15
 
-*
-*
-*
-47 041
-47 929
-48 816
-49 482
-50 148
-50 813
-51 479
-52 145
-52 589
-53 032
-53 476
-53 920
-54 364
+46 464
+47 394
+48 323
+49 252
+50 182
+51 111
+51 808
+52 505
+53 202
+53 899
+54 596
+55 060
+55 525
+55 990
+56 454
+56 919
 
 3
 
-48 063
-49 024
-49 985
-50 947
-51 908
-52 869
-53 590
-54 311
-55 032
-55 753
-56 474
-56 954
-57 435
-57 916
-58 396
-58 877
+50 322
+51 328
+52 335
+53 341
+54 348
+55 354
+56 109
+56 864
+57 618
+58 373
+59 128
+59 631
+60 135
+60 638
+61 141
+61 644
 
 4
 
-52 076
-53 117
-54 159
-55 200
-56 242
-57 283
-58 064
-58 845
-59 627
-60 408
-61 189
-61 710
-62 230
-62 751
-63 272
-63 793
+54 523
+55 614
+56 704
+57 795
+58 885
+59 976
+60 793
+61 611
+62 429
+63 247
+64 065
+64 610
+65 155
+65 700
+66 246
+66 791
 
 5
 
-56 450
-57 579
-58 708
-59 837
-60 966
-62 095
-62 941
-63 788
-64 635
-65 482
-66 328
-66 893
-67 457
-68 022
-68 586
-69 151
+59 103
+60 285
+61 467
+62 649
+63 831
+65 013
+65 900
+66 786
+67 673
+68 559
+69 446
+70 037
+70 628
+71 219
+71 810
+72 401
 
 6
 
-61 333
-62 560
-63 786
-65 013
-66 240
-67 466
-68 386
-69 306
-70 226
-71 146
-72 066
-72 680
-73 293
-73 906
-74 520
-75 133
+64 216
+65 500
+66 784
+68 069
+69 353
+70 637
+71 601
+72 564
+73 527
+74 490
+75 454
+76 096
+76 738
+77 380
+78 022
+78 664
 
 7
 
-66 914
-68 252
-69 591
-70 929
-72 267
-73 606
-74 609
-75 613
-76 617
-77 620
-78 624
-79 293
-79 962
-80 631
-81 301
-81 970
+70 059
+71 460
+72 861
+74 263
+75 664
+77 065
+78 116
+79 167
+80 218
+81 269
+82 319
+83 020
+83 721
+84 421
+85 122
+85 822
 
 Rechnerische Systemlöhne, die im ETH-Bereich keine Anwendung finden.
 
@@ -3617,18 +3447,18 @@ Rechnerische Systemlöhne, die im ETH-Bereich keine Anwendung finden.
 *
 *
 *
-*
-*
-*
-46 327
-46 942
-47 557
-48 172
-48 582
-48 992
-49 402
-49 812
-50 221
+46 358
+47 216
+47 860
+48 504
+49 148
+49 792
+50 436
+50 865
+51 294
+51 723
+52 153
+52 582
 
 Anzahl
 Funktionsstufe
@@ -3638,144 +3468,142 @@ Erfahrungsjahre
 
 Beurteilungslinie «E»
 
-Bundespersonal
+Personalverordnung ETH-Bereich
 
 8
 
-73 439
-74 907
-76 376
-77 845
-79 314
-80 783
-81 884
-82 986
-84 087
-85 189
-86 290
-87 025
-87 759
-88 494
-89 228
-89 962
+76 890
+78 428
+79 966
+81 504
+83 042
+84 579
+85 733
+86 886
+88 039
+89 193
+90 346
+91 115
+91 884
+92 653
+93 422
+94 191
 
 9
 
-81 223
-82 847
-84 472
-86 096
-87 720
-89 345
-90 563
-91 782
-93 000
-94 218
-95 437
-96 249
-97 061
-97 873
-98 686
-99 498
+85 040
+86 741
+88 442
+90 143
+91 843
+93 544
+94 820
+96 095
+97 371
+98 647
+99 922
+100 773
+101 623
+102 473
+103 324
+104 174
 
 10
 
-90 929
-92 748
-94 566
-96 385
-98 203
-100 022
-101 386
-102 750
-104 114
-105 478
-106 842
-107 751
-108 660
-109 570
-110 479
-111 388
+95 203
+97 107
+99 011
+100 915
+102 819
+104 723
+106 151
+107 579
+109 007
+110 435
+111 863
+112 815
+113 767
+114 719
+115 671
+116 623
 
 11
 
-103 477
-105 546
-107 616
-109 686
-111 755
-113 825
-115 377
-116 929
-118 481
-120 033
-121 585
-122 620
-123 655
-124 690
-125 724
-126 759
+108 340
+110 507
+112 674
+114 841
+117 008
+119 174
+120 799
+122 425
+124 050
+125 675
+127 300
+128 383
+129 467
+130 550
+131 633
+132 717
 
 12
 
-120 189
-122 593
-124 996
-127 400
-129 804
-132 208
-134 011
-135 813
-137 616
-139 419
-141 222
-142 424
-143 626
-144 828
-146 029
-147 231
+125 838
+128 354
+130 871
+133 388
+135 905
+138 422
+140 309
+142 197
+144 084
+145 972
+147 859
+149 118
+150 376
+151 634
+152 893
+154 151
 
 13
 
-143 025
-145 885
-148 746
-151 606
-154 467
-157 327
-159 472
-161 618
-163 763
-165 909
-168 054
-169 484
-170 914
-172 345
-173 775
-175 205
+149 747
+152 742
+155 737
+158 732
+161 726
+164 721
+166 968
+169 214
+171 460
+173 706
+175 952
+177 450
+178 947
+180 445
+181 942
+183 440
 
 15
 
-174 990
-178 490
-181 990
-185 490
-188 990 Diese
-192 490 Löhne
-werden
-195 114 durch
+183 215
+186 879
+190 544
+194 208
+197 872
+201 537 Diese
+Löhne
+204 285 werden
+207 033 durch
 den
-197 739
-Bundes200 364
-rat
-fest202 989
-gelegt
-205 614
-207 364
-209 114
-210 864
-212 613
-214 363
+209 781 Bundesrat
+212 529 festgelegt
+215 278
+217 110
+218 942
+220 774
+222 606
+224 438
 
 14
 
@@ -3783,9 +3611,9 @@ gelegt
 
 172.220.113
 
-Personalverordnung ETH-Bereich
+Bundespersonal
 
-Anhang 367
+Anhang 376
 (Art. 65a Abs. 2)
 
 Berechnung der nutzbaren Erfahrung
@@ -3871,7 +3699,9 @@ Profil-Nr.
 6032-14
 6033-15
 
-67
+76
+
+36
 
 Profil-Bezeichnung
 
@@ -4104,13 +3934,11 @@ Führungsfunktion (mehrere FB)
 Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
 
-35
+Personalverordnung ETH-Bereich
 
 172.220.113
-
-Bundespersonal
-
 Tabelle 2
+
 Umrechnung in nutzbare Erfahrung
 Berufsjahre*
 
@@ -4146,8 +3974,6 @@ Berufsjahre*
 29
 30
 *
-
-36
 
 nutzbare
 Erfahrung
@@ -4187,32 +4013,110 @@ Erfahrung
 Berechnung «Berufsjahre»:
 Aktuelles Lebensalter abzüglich kalkulatorisches Altersminimum
 
-Personalverordnung ETH-Bereich
+37
 
 172.220.113
-Anhang 468
+
+Bundespersonal
+
+Anhang 477
 (Art. 41)
 
 Betreuungszulage
 Die Betreuungszulage beträgt jährlich:
 
-68
+77
+
+38
 
 a.
 
-3950 Franken bei einem zulagenberechtigten Kind;
+4263 Franken bei einem zulagenberechtigten Kind;
 
 b.
 
-2550 Franken für jedes weitere zulagenberechtigte Kind.
+2752 Franken für jedes weitere zulagenberechtigte Kind.
 
 Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-
-37
+23. Sept. 2005 (AS 2005 4795). Fassung gemäss Art. 6 Ziff. 1 der V des ETH-Rates vom
+3. April 2008 über eine Lohnzulage für das Personal des ETH-Bereichs im Jahr 2008,
+vom BR genehmigt am 7. Mai 2008 und in Kraft seit 1. Juli 2008 (SR 172.220.111.82).
 
 172.220.113
 
-38
+Personalverordnung ETH-Bereich
+
+Anhang 578
+(Art. 42a)
+
+Beteiligung des Arbeitgebers an der Finanzierung
+der Überbrückungsrente
+Alter bei Rücktritt
+
+60
+61
+62
+63
+64
+
+78
+
+Standardplan
+(Funktionsstufen)
+
+Kaderplan 1
+(Funktionsstufen)
+
+Kaderplan 2
+(Funktionsstufen)
+
+1 bis 3
+
+4 bis 6
+
+7 bis 9
+
+10 bis 12
+
+13 bis 15
+
+80 %
+85 %
+90 %
+95 %
+100 %
+
+55 %
+60 %
+70 %
+75 %
+80 %
+
+50 %
+50 %
+50 %
+55 %
+60 %
+
+50 %
+50 %
+50 %
+50 %
+50 %
+
+50 %
+50 %
+50 %
+50 %
+50 %
+
+Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR
+genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+
+39
+
+172.220.113
+
+40
 
 Bundespersonal
