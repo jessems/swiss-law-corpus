@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi (OETV 1)"
 short: "OETV 1"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20070701-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di trasporto e i loro rimorchi
 741.412
 
 (OETV 1)
-del 19 giugno 1995 (Stato 1° luglio 2007)
+del 19 giugno 1995 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 9 capoverso 1, 25 e 106 della legge del 19 dicembre 19581 sulla
@@ -170,7 +170,7 @@ sono determinanti come parametri tecnici anche se divergono dalle prescrizioni s
 
 1.3
 
-...7
+…7
 
 1.4
 
@@ -184,7 +184,7 @@ comunicazioni9 (DATEC) è autorizzato a:
 
 1.4.1.1
 
-...10
+…10
 
 1.4.1.2
 
@@ -458,10 +458,11 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.5.1
 2.5.217
-2.5.318
+2.5.2a18
+2.5.319
 
 2.5.4
-2.5.519
+2.5.520
 2.5.6
 
 2.6
@@ -472,6 +473,10 @@ scappamento
 Emissioni
 70/220/CEE
 benzina/Diesel
+Emissioni/
+715/2007/CE
+Accesso alle
+informazioni
 Emissioni
 88/77/CEE
 Diesel
@@ -515,6 +520,14 @@ x
 x
 
 ECE-R 83
+
+x
+
+x
+
+x
+
+x
 
 x
 
@@ -580,14 +593,15 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.6.1
 
-2.6.220
-2.6.321
+2.6.221
+2.6.322
 
 17
 18
 19
 20
 21
+22
 
 6
 
@@ -595,7 +609,7 @@ Retromarcia/
 tachimetro
 (indicatore
 di velocità)
-...
+…
 Limitatore
 di velocità
 (congegno)
@@ -628,7 +642,9 @@ x
 
 ECE-R 89
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Nuovo testo giusta il n. I dell’O del 16 gen. 2008, in vigore dal 1° lug. 2008
+(RU 2008 369).
+Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 369).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2177).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
@@ -667,7 +683,7 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.8.122
+2.8.123
 
 Pneumatici
 
@@ -766,12 +782,12 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.10.123
-2.10.224
+2.10.124
+2.10.225
 
-22
 23
 24
+25
 
 Impianti
 di frenatura
@@ -834,7 +850,7 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.11.1
 
-2.11.225
+2.11.226
 2.11.3
 2.11.4
 2.11.5
@@ -842,43 +858,43 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.11.7
 2.11.8
 2.11.9
-2.11.1026
+2.11.1027
 
-2.11.1127
-2.11.1228
-2.11.1329
-2.11.1430
+2.11.1128
+2.11.1229
+2.11.1330
+2.11.1431
 
-25
 26
 27
 28
 29
 30
+31
 
 8
 
-Dispositivo
 70/221/CEE
+Dispositivo
 di protezione
 posteriore/
 serbatoio
 del carburante
-70/387/CEE
 Chiusura
+70/387/CEE
 di porte e
 cerniere
-Sporgenze
 74/483/CEE
+Sporgenze
 esterne
 Sporgenze
 92/114/CEE
 esterne
-77/649/CEE
 Campo
+77/649/CEE
 di visibilità
-Parafanghi
 78/549/CEE
+Parafanghi
 delle ruote
 89/297/CEE
 Protezione
@@ -887,8 +903,8 @@ laterale
 Sistemi di
 protezione
 da spruzzi
-92/22/CEE
 Vetri di
+92/22/CEE
 sicurezza
 Collisione
 96/27/CE
@@ -1042,7 +1058,7 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.11.1531
+2.11.1532
 
 Sistemi di
 protezione
@@ -1075,24 +1091,24 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.12.1
 2.12.2
 2.12.3
-2.12.432
+2.12.433
 
 2.12.5
-2.12.633
+2.12.634
 
-2.12.734
+2.12.735
 
-2.12.835
+2.12.836
 
-31
 32
 33
 34
 35
+36
 
 Finiture interne 74/60/CEE
-74/408/CEE
 Ancoraggio
+74/408/CEE
 dei sedili
 76/115/CEE
 Ancoraggio
@@ -1239,18 +1255,21 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.12.936
+2.12.937
 
 Comportamento alla
 combustione
 
-2.12.1037
+2.12.1038
 
 Emissioni
 2006/40/CE
 degli impianti
 di condizionamento
 d’aria
+*
+
+2.13
 
 95/28/CE
 
@@ -1263,9 +1282,7 @@ ECE-R
 
 x*
 
-* Solo per veicoli della classe I
-
-2.13
+Solo per veicoli della classe I
 
 Dispositivo d’illuminazione
 Direttiva
@@ -1279,20 +1296,20 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.13.1
 2.13.2
-2.13.338
+2.13.339
 
-2.13.439
+2.13.440
 2.13.5
 
-36
 37
 38
 39
+40
 
 10
 
-76/756/CEE
 Installazione
+76/756/CEE
 dei dispositivi
 Catarifrangenti 76/757/CEE
 Luci di
@@ -1301,8 +1318,8 @@ posizione, di
 coda, d’ingombro, di fermata,
 di circolazione
 diurna e d’ingombro laterali
-Indicatori
 76/759/CEE
+Indicatori
 di direzione
 lampeggianti
 Luci per illumi- 76/760/CEE
@@ -1421,7 +1438,7 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.13.640
+2.13.641
 
 2.13.7
 2.13.8
@@ -1553,23 +1570,23 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.14.141
+2.14.142
 
-2.14.242
+2.14.243
 
-2.14.344
+2.14.345
 2.14.4
 
-40
 41
 42
 43
 44
+45
 
 Soppressione 72/245/CEE x
 delle perturbazioni radioelettriche
 Specchio
-71/127/CEE43 x
+71/127/CEE44 x
 retrovisore
 Dispositivi
 2003/97/CE
@@ -1671,7 +1688,7 @@ Reg. ECE n.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.14.545
+2.14.546
 
 Dispositivo
 antifurto
@@ -1690,7 +1707,7 @@ x
 
 x
 
-2.14.646
+2.14.647
 
 Dispositivo di 94/20/CE
 collegamento
@@ -1736,30 +1753,32 @@ x
 x
 
 2.14.7
-2.14.847
+2.14.848
 
-2.14.948
+2.14.949
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 
 ECE-R 18
 ECE-R 97
 ECE-R 116
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+ECE-R 55
 
 x
 
@@ -1785,20 +1804,21 @@ Disposizioni transitorie
 
 I veicoli ammessi a circolare innanzi il 1° ottobre 1995 devono essere
 conformi alle esigenze del diritto previgente. Essi beneficiano delle facilitazioni accordate dalla presente ordinanza se soddisfano le condizioni e
-gli obblighi che potrebbero accompagnare queste facilitazioni. Conseguentemente, per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV49 vigono le disposizioni transitorie di detti regolamenti; tuttavia, la data dell’importazione o della costruzione in Svizzera è
+gli obblighi che potrebbero accompagnare queste facilitazioni. Conseguentemente, per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV50 vigono le disposizioni transitorie di detti regolamenti; tuttavia, la data dell’importazione o della costruzione in Svizzera è
 determinante per l’immatricolazione.
 
-45
 46
 47
 48
 49
+50
 
 12
 
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4177).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
+Nuovo testo giusta il n. I dell’O del 16 gen. 2008, in vigore dal 1° lug. 2008
+(RU 2008 369).
 Introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
 Introdotto dal n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2177).
 RS 741.41
@@ -1810,10 +1830,10 @@ Esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi
 3.3.2
 
 Le approvazioni generali CE, le approvazioni parziali CE, altre approvazioni e i marchi di conformità, rilasciati dagli Stati esteri secondo il diritto
-internazionale, menzionato in Allegato 2 OETV, come anche le dichiarazioni di conformità giusta gli articoli 2 lettera f50 e 14 OATV sono riconosciuti già dal 1° luglio 1995 nel quadro della procedura d’approvazione
+internazionale, menzionato in Allegato 2 OETV, come anche le dichiarazioni di conformità giusta gli articoli 2 lettera f51 e 14 OATV sono riconosciuti già dal 1° luglio 1995 nel quadro della procedura d’approvazione
 del tipo.
 
-3.3.351
+3.3.352
 
 Per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV vigono le disposizioni transitorie dei rispettivi regolamenti;
 tuttavia la data dell’importazione o della costruzione in Svizzera è determinante per l’immatricolazione.
@@ -1823,8 +1843,8 @@ tuttavia la data dell’importazione o della costruzione in Svizzera è determin
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-50
 51
+52
 
 Nuova espressione giusta il n. I dell’O del 2 set. 1998 (RU 1998 2447).
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
@@ -1835,9 +1855,9 @@ Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447).
 
 Circolazione stradale
 
-Allegato52
+Allegato53
 
-52
+53
 
 14
 
