@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/641"
 title: "Ordinanza del DATEC dell' 8 settembre 2004 concernente le indicazioni dell'etichetta Energia per le nuove automobili (OEEA)"
 short: "OEEA"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20060701-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per le nuove automobili
 730.011.1
 
 (OEEA)
-dell’8 settembre 2004 (Stato 27 giugno 2006)
+dell’8 settembre 2004 (Stato 1° luglio 2008)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -44,21 +44,22 @@ E
 F
 G
 
-< 26.54
-> 26.54 fino < 29.45
-> 29.45 fino < 32.36
-> 32.36 fino < 35.27
-> 37.27 fino < 38.18
-> 38.18 fino < 41.09
-> 41.09
+< 26.22
+> 26.22 fino a < 28.95
+> 28.95 fino a < 31.68
+> 31.68 fino a < 34.41
+> 34.41 fino a < 37.14
+> 37.14 fino a < 39.87
+> 39.87
 
 RU 2004 4269
 1
 RS 730.01
 2
-Nuovo testo giusta il n. I dell'O del DATEC del 12 giu. 2006 (RU 2006 2435).
+Nuovo testo giusta il n. I dell’O del DATEC del 12 giu. 2006 (RU 2006 2435).
 3
-Nuovo testo giusta il n. I dell'O del DATEC del 12 giu. 2006 (RU 2006 2435).
+Nuovo testo giusta il n. I dell’O del DATEC del 31 gen. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1721).
 
 1
 
@@ -66,32 +67,36 @@ Nuovo testo giusta il n. I dell'O del DATEC del 12 giu. 2006 (RU 2006 2435).
 
 Energia
 
+Art. 3a4
+La quota di emissioni di CO2 senza incidenza sul clima, derivanti dalla miscela di
+carburante E85 (85 % in volume di etanolo, 15 % in volume di benzina), è pari al
+75 per cento.
 Art. 4
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 18 maggio 19944 sulla procedura di omologazione energetica
+ordinanza del 18 maggio 19945 sulla procedura di omologazione energetica
 per apparecchi telefax;
 
 2.
 
-ordinanza del 29 agosto 19945 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19946 sulla procedura di omologazione energetica
 per le copiatrici con procedimento elettrostatico di riproduzione su carta
 normale;
 
 3.
 
-ordinanza del 29 agosto 19946 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19947 sulla procedura di omologazione energetica
 per le stampanti;
 
 4.
 
-ordinanza del 29 agosto 19947 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19948 sulla procedura di omologazione energetica
 per i televisori alimentati a rete;
 
 5.
 
-ordinanza del 29 agosto 19948 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19949 sulla procedura di omologazione energetica
 per i videoregistratori ad uso privato.
 
 Art. 5
@@ -102,9 +107,12 @@ La presente ordinanza entra in vigore il 1° ottobre 2004.
 6
 7
 8
+9
 
 2
 
+Introdotto dal n. I dell’O del DATEC del 31 gen. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1721).
 [RU 1994 1179]
 [RU 1994 2130]
 [RU 1994 2133]
