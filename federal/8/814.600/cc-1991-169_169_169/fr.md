@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordonnance du 10 décembre 1990 sur le traitement des déchets (OTD)"
 short: "OTD"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le traitement des déchets
 814.600
 
 (OTD)
-du 10 décembre 1990 (Etat le 1er janvier 2008)
+du 10 décembre 1990 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30b, 30c, 30d, 30h, al. 1, 39, al. 1, 45 et 46, al. 2, de la loi
@@ -1445,6 +1445,9 @@ Dispositions finales
 Exécution
 
 Art. 4634
+
+Compétences de la Confédération et des cantons35
+
 1 Les
 
 cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
@@ -1459,6 +1462,7 @@ légales sur l’obligation de garder le secret sont réservées.
 33
 
 34
+35
 
 RS 814.81
 Nouvelle teneur selon le ch. II 11 de l’O du 18 mai 2005 sur l’abrogation et la
@@ -1466,20 +1470,30 @@ modification du droit en vigueur du fait de la loi sur les produits chimiques, e
 depuis le 1er août 2005 (RO 2005 2695).
 Nouvelle teneur selon le ch. II 15 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
+Introduit par le ch. 10 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RS 510.620).
 
 19
 
 814.600
-
-Section 2
+Art. 46a36
 
 Protection de l'équilibre écologique
+
+Géoinformation
+
+L’office prescrit les modèles de géodonnées et les modèles de représentation
+minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
+est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
+l’ordonnance du 21 mai 2008 sur la géoinformation37.
+
+Section 2
 
 Modification du droit en vigueur
 
 Art. 47
 1. L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux
-(ODS)35 est modifiée comme il suit:
+(ODS)38 est modifiée comme il suit:
 Modification d’une expression
 Aux art. 1, al. 1, 3 et 30, al. 1, «annexe 3» est remplacé par «annexe 2».
 Art. 1, al. 4
@@ -1498,6 +1512,23 @@ Annexe 2
 Abrogée
 Annexe 3, ch. 21, catégorie 3, codes 1472 et 1473
 ...
+
+36
+37
+38
+
+20
+
+Introduit par le ch. 10 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
+[RO 1987 55, 1991 169 art. 47 ch. 1 1981 ch. II 1, 1992 1749 ch. II 5, 1995 5505 ch. II 1,
+1996 903, 2005 2695 ch. II 12. RO 2005 4199 annexe 3 ch. I]
+
+Traitement des déchets
+
+814.600
+
 Annexe 3, ch. 21, catégorie 6, tit.
 ...
 Annexe 3, ch. 21, catégorie 8, code 2240
@@ -1506,49 +1537,24 @@ Annexe 3, ch. 21, catégorie 11, code 2850
 ...
 Annexe 3, ch. 21, catégorie 12, codes 3020
 ...
-35
-
-20
-
-[RO 1987 55, 1991 169 art. 47 ch. 1 1981 ch. II 1, 1992 1749 ch. II 5, 1995 5505 ch. II 1,
-1996 903, 2005 2695 ch. II 12. RO 2005 4199 annexe 3 ch. I]
-
-Traitement des déchets
-
-814.600
-
 Annexe 3, ch. 21, catégorie 12, code 3043
 Abrogé
 Annexe 3, ch. 22, catégorie 13, codes 3210, 3212 et 3250
 ...
 L’annexe 3 devient l’annexe 2
-2. L’ordonnance du 9 juin 1986 sur les substances36 est modifiée comme il suit:
+2. L’ordonnance du 9 juin 1986 sur les substances39 est modifiée comme il suit:
 Annexe 4.3, ch. 3, al. 2, let. c
 ...
 Annexe 4.10, ch. 32, al. 2 et 3
 ...
 3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur
-l’environnement (OEIE)37 est modifiée comme il suit:
+l’environnement (OEIE)40 est modifiée comme il suit:
 Annexe, nos 40.4, 40.5 et 40.6
 ...
 
-Section 3
+39
 
-Dispositions transitoires
-
-Art. 48 à 5038
-Art. 51
-
-Nouvelles décharges contrôlées
-
-Une fois établi le plan de gestion des déchets, mais au plus tard à partir du 1er février
-1996, les cantons ne peuvent plus autoriser l’aménagement de nouvelles décharges
-contrôlées qu’à la condition que celles-ci y figurent déjà.
-
-36
-
-37
-38
+40
 
 [RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
 1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697, 1998 2009 2863
@@ -1557,16 +1563,26 @@ annexe 5 ch. 3, 1999 39 1362 2045 annexe 2 ch. 3, 2000 703 ch. II 9 1949 art. 22
 2004 3209 4037 ch I 7. RO 2005 2695 ch. I 1]
 RS 814.011. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-Abrogés par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 21
 
 814.600
 
+Section 3
+
 Protection de l'équilibre écologique
 
-Art. 5239
+Dispositions transitoires
+
+Art. 48 à 5041
+Art. 51
+
+Nouvelles décharges contrôlées
+
+Une fois établi le plan de gestion des déchets, mais au plus tard à partir du 1er février
+1996, les cantons ne peuvent plus autoriser l’aménagement de nouvelles décharges
+contrôlées qu’à la condition que celles-ci y figurent déjà.
+Art. 5242
 Art. 53
 
 Autorisation d’exploiter délivrée pour une décharge
@@ -1604,8 +1620,23 @@ la partie existante de la décharge contrôlée répond aux dispositions de l’
 
 l’autorisation d’exploiter, mais en imposant au détenteur un délai de trois ans au plus
 pour remplir les conditions au sens de l’al. 1, let. f.
-Art. 53a40
-Art. 54 à 5741
+
+41
+42
+
+22
+
+Abrogés par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Abrogé par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+Traitement des déchets
+
+814.600
+
+Art. 53a43
+Art. 54 à 5744
 
 Section 4
 
@@ -1614,26 +1645,23 @@ Entrée en vigueur
 Art. 58
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-39
-40
+43
 
-41
+44
 
-22
-
-Abrogé par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 14 fév. 1996 (RO 1996 905). Abrogé par le ch. IV 32 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
 Abrogés par le ch. IV 32 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
+23
+
 814.600
 
-Traitement des déchets
+Protection de l'équilibre écologique
 
-Annexe 142
+Annexe 145
 (art. 32)
 
 Déchets admissibles en décharge contrôlée
@@ -1662,8 +1690,10 @@ Matériaux inertes
 Sont considérés comme des matériaux inertes les déchets dont il a été prouvé à l’aide
 d’analyses chimiques que:
 
-42
-43
+45
+46
+
+24
 
 a.
 
@@ -1703,17 +1733,15 @@ d.
 l’analyse du lixiviat des déchets révèle que les valeurs limites applicables
 aux substances figurant dans les tableaux suivants ne sont pas dépassées.
 Cette analyse consiste en deux tests distincts. Pour effectuer le test no 1, on
-utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.43 Il n’est pas nécessaire de vérifier
+utilise comme agent de lixiviation de l’eau saturée en continu de gaz carbonique, pour le test no 2, de l’eau distillée.46 Il n’est pas nécessaire de vérifier
 
 Mise à jour par le ch. II de l’O du 14 fév. 1996 (RO 1996 905) et le ch. I de l’O du
 8 juin 2007 (RO 2007 2929).
 RO 1991 628
 
-23
-
 814.600
 
-Protection de l'équilibre écologique
+Traitement des déchets
 
 que sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au
 vu de la composition et de l’origine des déchets, que leur dépassement est
@@ -1780,13 +1808,13 @@ Solvants chlorés
 pH
 6–12
 
-24
+25
 
-Traitement des déchets
+814.600
 
 12
 
-814.600
+Protection de l'équilibre écologique
 
 Déchets de chantier
 
@@ -1818,6 +1846,9 @@ Résidus vitrifiés
 
 Le stockage définitif de résidus vitrifiés en décharge contrôlée pour matériaux inertes
 n’est autorisé que si:
+
+26
+
 a.
 
 les déchets vitrifiés résultent d’un processus qui produit une masse fondue
@@ -1847,12 +1878,11 @@ e.
 
 les métaux contenus dans les déchets sous forme de particules sont récupérés, conformément à l’état de la technique, avant, pendant ou après l’application du processus thermique;
 
-25
-
 814.600
-f.
 
-Protection de l'équilibre écologique
+Traitement des déchets
+
+f.
 
 la teneur en métaux lourds des résidus vitrifiés n’excède pas les valeurs limites suivantes:
 Métal lourd
@@ -1909,11 +1939,11 @@ test no 1, on utilise comme agent de lixiviation de l’eau saturée en continu 
 carbonique, pour le test no 2, de l’eau distillée. Il n’est pas nécessaire de vérifier que
 sont respectées les valeurs limites pour lesquelles il a pu être prouvé, au vu de la
 
-26
+27
 
 814.600
 
-Traitement des déchets
+Protection de l'équilibre écologique
 
 composition et de l’origine des déchets, que leur dépassement est impossible. L’office édicte des directives sur la manière d’effectuer les tests.
 Test no 1
@@ -1998,6 +2028,8 @@ mg O2/l
 
 5 Il doit être prouvé:
 
+28
+
 a.
 
 au moyen d’un test de toxicité bactérienne (p. ex. test de respiration, test des
@@ -2008,11 +2040,9 @@ b.
 au vu de la composition et de l’origine des déchets, que ceux-ci ne peuvent
 être toxiques.
 
-27
+Traitement des déchets
 
 814.600
-
-Protection de l'équilibre écologique
 
 6 L’autorité peut renforcer les valeurs limites au sens de l’al. 3, let. a et b, pour des
 
@@ -2048,7 +2078,7 @@ Décharges contrôlées bioactives
 
 a.
 
-déchets admissibles en décharge contrôlée pour matériaux inertes44 (ch. 1);
+déchets admissibles en décharge contrôlée pour matériaux inertes47 (ch. 1);
 
 b.
 
@@ -2072,9 +2102,7 @@ résidus stabilisés vers d’autres déchets et inversement.
 
 bioactive à stocker définitivement une quantité limitée d’un déchet spécial donné, si:
 
-44
-
-28
+47
 
 a.
 
@@ -2090,10 +2118,13 @@ il a été prouvé que sa composition, sa solubilité dans l’eau et son compor
 
 RO 1991 1370
 
-Traitement des déchets
+29
 
 814.600
-Annexe 245
+
+Protection de l'équilibre écologique
+
+Annexe 248
 (art. 30)
 
 Dispositions applicables au site, à l’aménagement
@@ -2119,7 +2150,7 @@ des risques de crue, de chute de pierres, de glissement de terrain, d’avalanch
 des risques d’érosion particulièrement importants.
 4 Il devra être prouvé que le site prévu se trouve hors du secteur Au de protection des
 eaux au sens de l’art. 29, al. 1, let. a, de l’ordonnance du 28 octobre 1998 sur la
-protection des eaux46, sous réserve de l’al. 5.
+protection des eaux49, sous réserve de l’al. 5.
 5 Les décharges contrôlées pour matériaux inertes peuvent être aménagées dans la
 
 zone attenante du secteur Au de protection des eaux dans les cas suivants:
@@ -2140,8 +2171,10 @@ de perméabilité moyen k de 1,0 × 10-8 m/s au plus).
 
 a.
 
-45
-46
+48
+49
+
+30
 
 qu’il existe une barrière géologique naturelle, pour une grande part homogène et d’une épaisseur d’au moins 7 m (coefficient de perméabilité moyen k
 de 1,0 × 10-7 m/s au plus dans toutes les directions); ou
@@ -2149,12 +2182,11 @@ de 1,0 × 10-7 m/s au plus dans toutes les directions); ou
 Mise à jour selon le ch. I de l’O du 8 juin 2007 (RO 2007 2929).
 RS 814.201
 
-29
+Traitement des déchets
 
-814.600
 b.
 
-Protection de l'équilibre écologique
+814.600
 
 qu’il existe une barrière géologique naturelle, pour une grande part homogène et d’une épaisseur d’au moins 2 m (coefficient de perméabilité moyen k
 de 1,0 × 10-7 m/s au plus dans toutes les directions) et qu’elle sera complétée
@@ -2205,14 +2237,14 @@ de drainage. En règle générale, l’une des étanchéifications suivantes ser
 
 a.
 
-30
-
 étanchéification minérale: elle doit avoir une épaisseur d’au moins 80 cm et
 un coefficient de perméabilité k inférieur ou égal à 1 × 10–9 m/s, et doit consister en trois couches au moins, chaque couche devant être compactée individuellement et protégée contre le risque de dessèchement;
 
-Traitement des déchets
+31
 
 814.600
+
+Protection de l'équilibre écologique
 
 b.
 
@@ -2279,11 +2311,11 @@ devront à tout moment pouvoir être contrôlés et faire l’objet de travaux d
 6 Les eaux de lixiviation qui ont été collectées et évacuées devront être déversées
 
 dans un exutoire ou dans une station d’épuration des eaux usées, après avoir fait si
-nécessaire l’objet d’un traitement approprié. Les eaux de lixiviation collectées à l’in31
+nécessaire l’objet d’un traitement approprié. Les eaux de lixiviation collectées à l’in32
+
+Traitement des déchets
 
 814.600
-
-Protection de l'équilibre écologique
 
 térieur même du corps de la décharge contrôlée devront être déversées à part. Les
 installations devront permettre pour chaque déversement le prélèvement d’échantillons et la réalisation de mesures de débit.
@@ -2297,8 +2329,8 @@ au plus tard une fois la décharge contrôlée définitivement fermée, déviés
 à contourner celle-ci à l’air libre.
 9 On créera dans les environs immédiats de la décharge contrôlée des possibilités de
 
-prélever des échantillons d’eaux souterraines, ce à trois endroits au moins en amont
-et à un endroit au moins en aval.
+prélever des échantillons d’eaux souterraines, ce à trois endroits au moins en aval et
+à un endroit au moins en amont.50
 
 24
 
@@ -2332,9 +2364,20 @@ superficielle devra par ailleurs être recouverte d’une couche de drainage app
 
 recouverte d’une couche de terre recultivable. Cette couche sera réalisée de façon
 que l’utilisation prévue ne puisse, même à long terme, endommager l’étanchéification superficielle.
+
+50
+
+RO 2008 2111
+
+33
+
+814.600
+
+Protection de l'équilibre écologique
+
 4 La surface d’une décharge contrôlée définitivement fermée devra s’intégrer à l’en-
 
 vironnement naturel et, si le site n’est pas destiné à l’agriculture, on y plantera une
 végétation aussi proche que possible de la végétation naturelle.
 
-32
+34
