@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.111"
 title: "Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/69379/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/69381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13573"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Art. 1
 
 Kantonale Koordinationsstelle
 
-Als kantonale Koordinationsstelle wird die Abteilung Baukoordination im
+Als kantonale Koordinationsstelle wird die Baukoordination im
 Departementssekretariat5 des Bau- und Raumentwicklungsdepartements
 bezeichnet.
 Art. 2
