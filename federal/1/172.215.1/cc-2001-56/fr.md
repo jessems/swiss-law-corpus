@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Ordonnance du 11 décembre 2000 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 11 décembre 2000 (Etat le 1er mai 2007)
+du 11 décembre 2000 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -399,7 +399,7 @@ d.
 
 l’Office AI pour les assurés résidant à l’étranger.
 
-RS 613.1, 613.11, 613.12, 613.13, 613.14
+Voir RS 613
 
 5
 
@@ -525,7 +525,7 @@ offrir un service de consultation sociale pour le personnel fédéral.
 
 Section 415
 
-...
+…
 
 Art. 14 à 16
 
@@ -719,7 +719,7 @@ g.
 prévenir les catastrophes et exploiter les centres de calcul de secours de
 haute et moyenne disponibilité pour l’ensemble de l’administration fédérale.
 
-Introduit par le ch. I de l'O du 14 fév. 2007, en vigueur depuis le 1er mai 2007
+Introduit par le ch. I de l’O du 14 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1409).
 Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
 dans l’administration fédérale (RS 172.010.58).
@@ -999,13 +999,15 @@ Section 422
 
 Caisse fédérale de pensions PUBLICA
 
-Art. 30a
-1 La caisse fédérale de pensions PUBLICA gère la prévoyance sociale de ses mem-
+Art. 30a23
+1 La
 
-bres selon la loi du 23 juin 2000 sur la CFP23.
-2 Elle remplit les tâches que lui confie le Conseil fédéral en vertu de l’art. 8, al. 4, de
+Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des
+employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA24.
 
-la loi du 23 juin 2000 sur la CFP.
+2 Elle remplit les tâches que lui confie le Conseil fédéral en vertu de l’art. 3, al. 2, de
+
+la loi du 20 décembre 2006 relative à PUBLICA.
 
 Chapitre 4
 
@@ -1022,9 +1024,14 @@ OLOGA.
 22
 23
 
+24
+
 RS 211.423.4, 951.31, 952.0, 954.1
 Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
-RS 172.222.0
+Nouvelle teneur selon le ch. II 1 de l’O du 21 mai 2008 modifiant le droit fédéral à la
+suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
+1er juillet 2008 (RO 2008 2181).
+RS 172.222.1
 
 13
 
@@ -1038,44 +1045,44 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-l’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices24;
+l’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices25;
 
 b.
 
-l’ordonnance du 16 février 1983 concernant les modifications d’actes législatifs en rapport avec la réorganisation de l’administration fédérale25;
+l’ordonnance du 16 février 1983 concernant les modifications d’actes législatifs en rapport avec la réorganisation de l’administration fédérale26;
 
 c.
 
-l’ordonnance du 28 mars 1990 sur la délégation de compétences26;
+l’ordonnance du 28 mars 1990 sur la délégation de compétences27;
 
 d.
 
 l’arrêté du Conseil fédéral du 13 octobre 1951 retirant aux services de
-l’administration la compétence d’édicter des dispositions ayant force obligatoire générale27;
+l’administration la compétence d’édicter des dispositions ayant force obligatoire générale28;
 
 e.
 
 l’arrêté du Conseil fédéral du 30 octobre 1975 concernant l’organisation de
 la Caisse fédérale d’assurance au sein du Département fédéral des finances
-et des douanes28;
+et des douanes29;
 
 f.
 
-l’arrêté du Conseil fédéral du 2 avril 1969 sur l’organisation de l’Administration fédérale des contributions29;
+l’arrêté du Conseil fédéral du 2 avril 1969 sur l’organisation de l’Administration fédérale des contributions30;
 
 g.
 
 l’ordonnance du 8 novembre 1946 sur l’organisation de l’Administration des
-douanes30;
+douanes31;
 
 h.
 
 l’ordonnance du 31 août 1994 relative à la répartition des arrondissements de
-douane31;
+douane32;
 
 i.
 
-l’ordonnance du 21 août 1962 sur les normes de construction32.
+l’ordonnance du 21 août 1962 sur les normes de construction33.
 
 Art. 33
 
@@ -1083,13 +1090,12 @@ Modification du droit en vigueur
 
 Les actes législatifs ci-après sont modifiés comme suit:
 1. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration33
+l’administration34
 Annexe
-...
-
-24
+…
 
 25
+
 26
 27
 28
@@ -1098,6 +1104,7 @@ Annexe
 31
 32
 33
+34
 
 14
 
@@ -1119,26 +1126,27 @@ Organisation du DFF
 
 172.215.1
 
-2. Ordonnance du 11 juin 1990 sur les finances de la Confédération34
+2. Ordonnance du 11 juin 1990 sur les finances de la Confédération35
 Art. 14, al. 2
-...
-3. Ordonnance du 10 juillet 1926 relative à la loi sur les douanes35
+…
+3. Ordonnance du 10 juillet 1926 relative à la loi sur les douanes36
 Art. 3, al. 2, 2bis et 2ter
-...
+…
 Art. 34
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2001.
 
-34
 35
+36
 
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2003 537, 2004 4471 art. 15. RO 2006 1295 art. 76]
 [RS 6 517; RO 1957 1016, 1960 272, 1961 1200, 1965 923, 1972 160, 1973 650,
-1974 1949, 1976 2086, 1993 1054, 1995 1818, 1997 1630 2779 ch. II 35, 1999 704 ch. II
-15, 2001 267 art. 33 ch. 3, 2002 326 328 annexe 2 ch. 1. RO 2007 1469 annexe 3 ch. 1]
+1974 1949, 1976 2086, 1993 1054, 1995 1818, 1997 1630 2779 ch. II 35, 1999 704
+ch. II 15, 2001 267 art. 33 ch. 3, 2002 326 328 annexe 2 ch. 1. RO 2007 1469 annexe 3
+ch. 1]
 
 15
 
