@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/29539/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/29543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
@@ -35,9 +35,18 @@ Maturitätsausweises vor.
 2 ...
 3 ...
 Art. 2
+
 Modalitäten
+
 Die Modalitäten und Bedingungen für die Maturitätsprüfungen werden in
 einem Reglement des Staatsrats festgelegt.
+Art. 3
+
+Organisation der Gymnasialausbildung
+
+1 Die Organisation der Gymnasialausbildung wird in einem Reglement des
+Staatsrates näher ausgeführt, das insbesondere die Aufnahmebedingungen
+und die Verteilung der Schüler auf die Kollegien, den Lehrplan, die
 
 1
 
@@ -45,59 +54,63 @@ Mittelschulunterricht – R
 
 412.0.11
 
-Art. 3
-Organisation der Gymnasialausbildung
-1 Die Organisation der Gymnasialausbildung wird in einem Reglement des
-Staatsrates näher ausgeführt, das insbesondere die Aufnahmebedingungen
-und die Verteilung der Schüler auf die Kollegien, den Lehrplan, die
 Beförderungsbedingungen und die Verhaltensregeln für die Schüler
 festlegt.
 2 Dieses Reglement ist subsidiär auf die Gymnasialausbildung anwendbar.
 Art. 4
+
 Dauer (Art. 17 MSG)
+
 Die an den kantonalen Kollegien erteilte Gymnasialausbildung dauert vier
 Jahre.
 2. Lehrerbildung
 (Art. 11–13 und 17 MSG)
 Art. 5
 
-Organisation des Kantonalen Lehrerseminars (Art. 12 Abs. 3
+Organisation der Pädagogischen Hochschule (Art. 12 Abs. 3
 MSG)
-Die Organisation des Kantonalen Lehrerseminars wird in einem
-besonderen Reglement des Staatsrates geregelt, das insbesondere die
-interne Gliederung der Schule, die Beförderungsbedingungen und die
+Die Organisation der Pädagogischen Hochschule wird in einem besonderen
+Reglement des Staatsrates geregelt, das insbesondere die interne
+Gliederung der Schule, die Beförderungsbedingungen und die
 Verhaltensregeln für die Schüler festlegt.
 Art. 6
 
 Dauer der Ausbildung (Art. 17 MSG)
 a) Diplom für den Kindergartenunterricht
 Das Diplom für den Kindergartenunterricht kann entweder nach einer
-vierjährigen Ausbildung im Anschluss an die Schulpflicht oder, für
-Inhaber eines Maturitätsausweises oder eines als gleichwertig anerkannten
+vierjährigen Ausbildung im Anschluss an die Schulpflicht oder, für Inhaber
+eines Maturitätsausweises oder eines als gleichwertig anerkannten
 Ausweises, nach einer besonderen zweijährigen Ausbildung erlangt
 werden.
 Art. 7
+
 b) Diplom für den Primarschulunterricht
+
 Das Diplom für den Primarschulunterricht kann entweder nach einer
-fünfjährigen Ausbildung im Anschluss an die Schulpflicht oder, für
-Inhaber eines Maturitätsausweises oder eines als gleichwertig anerkannten
+fünfjährigen Ausbildung im Anschluss an die Schulpflicht oder, für Inhaber
+eines Maturitätsausweises oder eines als gleichwertig anerkannten
 Ausweises, nach einer besonderen zweijährigen Ausbildung erlangt
 werden.
 Art. 8
+
 c) Diplom für den Hauswirtschaftsunterricht
+
 Das Diplom für den Hauswirtschafts- und den Handarbeitsunterricht kann
 entweder nach einer fünfjährigen Ausbildung im Anschluss an die
+Schulpflicht oder, für Inhaber eines Maturitätsausweises oder eines als
+gleichwertig anerkannten Ausweises, nach einer besonderen zweijährigen
+Ausbildung erlangt werden.
+
 2
 
 Mittelschulunterricht – R
 
+Art. 9
+
 412.0.11
 
-Schulpflicht oder, für Inhaber eines Maturitätsausweises oder eines als
-gleichwertig anerkannten Ausweises, nach einer besonderen zweijährigen
-Ausbildung erlangt werden.
-Art. 9
 d) Sonderfälle
+
 Während der Ausbildung können Schüler zur Lehrerbildung zugelassen
 werden, die einen anderen als den in den Artikeln 6, 7 und 8 erwähnten
 Mittelschulausweis besitzen oder die eine andere Vorbildung haben; ihre
@@ -107,17 +120,25 @@ Studiendirektor entsprechend dem Ergebnis festgelegt.
 3. Handelsausbildung
 (Art. 14 und 17 MSG)
 Art. 10
+
 Organisation der Ausbildung (Art. 14 MSG)
+
 Die Handelsausbildung wird entsprechend den Bestimmungen aufgebaut,
 die das Bundesamt für Berufsbildung und Technologie (BBT)in
 Anwendung des Bundesgesetzes über die Berufsbildung erlassen hat.
 Art. 11
+
 Dauer (Art. 17 MSG)
+
 Die Handelsausbildung dauert sowohl für das Handelsdiplom wie für die
 kaufmännische Berufsmaturität mindestens drei Jahre.
 Art. 12
+
 Handelsschulen
-1 Die Handelsdiplome und die Ausweise für die kaufmännische
+
+1
+
+Die Handelsdiplome und die Ausweise für die kaufmännische
 Berufsmaturität dürfen von den öffentlichen und vom BBT anerkannten
 Handelsschulen des Kollegiums Gambach und des Kollegiums des Südens
 ausgestellt werden.
@@ -128,13 +149,6 @@ anerkannt wurden.
 werden, wenn das BBT die Schlussprüfungen anerkannt hat. Wird diese
 Anerkennung nicht erteilt, so erhalten die Kandidaten ein Handelsdiplom
 zu den Bedingungen der Erlangung dieses Diploms.
-
-3
-
-Mittelschulunterricht – R
-
-412.0.11
-
 4. Allgemeine Vorbereitungsausbildung
 (Art. 15 und 17 MSG)
 Art. 13
@@ -142,11 +156,20 @@ Mittelschulausweis (Art. 15 MSG)
 Der Mittelschulausweis ist der Nachweis über eine abgeschlossene
 Ausbildung, die auf verschiedene weiterführende Bildungsgänge wie für
 Berufe im Gesundheitswesen und einige naturwissenschaftliche und sozialerzieherische Berufe vorbereitet.
+3
+
+Mittelschulunterricht – R
+
 Art. 14
+
+412.0.11
+
 Organisation der Ausbildung (Art. 15 Abs. 2 MSG)
-1 Die Organisation der allgemeinen Vorbereitungsausbildung wird in
-einem besonderen Reglement der EKSD geregelt, das insbesondere die
-interne Gliederung der Schule, die Beförderungsbedingungen und die
+
+1 Die Organisation der allgemeinen Vorbereitungsausbildung wird in einem
+
+besonderen Reglement der EKSD geregelt, das insbesondere die interne
+Gliederung der Schule, die Beförderungsbedingungen und die
 Verhaltensregeln für die Schüler festlegt.
 2 Die allgemeine Vorbereitungsausbildung wird aufgrund des Programms
 und der Anforderungen gemäss dem Reglement der Schweizerischen
@@ -159,7 +182,9 @@ Abs. 3 MSG)
 Die Fachmittelschulausbildung wird an der Kantonalen Fachmittelschule
 Freiburg (FMSF) und am Kollegium des Südens angeboten.
 Art. 16
+
 Dauer (Art. 17 MSG)
+
 Die allgemeine Vorbereitungsausbildung dauert drei Jahre.
 5. Weitere Befugnisse der Schulen, zusätzliche Bildungsgänge
 (Art. 8, 13, 16 und 17 MSG)
@@ -170,9 +195,18 @@ insbesondere der Erwachsenen, und der Anzahl interessierter Kandidaten
 angeboten werden, zum Beispiel in den Bereichen des Unterrichts und des
 Handels sowie in bestimmten sozialen Tätigkeiten und im medizinischtechnischen Sektor.
 Art. 18
-...
 
 Ausbildung zur Hauspflegerin (Art. 13 Abs. 2 und 17 MSG)
+
+...
+Art. 19
+
+Sekretariatskurs (Art. 16 und 17 MSG)
+
+Bei ausreichender Kandidatenzahl wird am Kollegium Gambach ein
+einjähriger Sekretariatskurs durchgeführt, der mit einem kantonalen
+Sekretariatsdiplom abschliesst. Dieser Bildungsgang wird durch besondere
+Bestimmungen des Staatsrats geregelt.
 
 4
 
@@ -180,19 +214,16 @@ Mittelschulunterricht – R
 
 412.0.11
 
-Art. 19
-Sekretariatskurs (Art. 16 und 17 MSG)
-Bei ausreichender Kandidatenzahl wird am Kollegium Gambach ein
-einjähriger Sekretariatskurs durchgeführt, der mit einem kantonalen
-Sekretariatsdiplom abschliesst. Dieser Bildungsgang wird durch besondere
-Bestimmungen des Staatsrats geregelt.
 6. Förderung der Zweisprachigkeit
 (Art. 5 und 7 MSG)
 Art. 20
+
 Anwendung
+
 1 Die Schuldirektion und die Lehrkräfte sorgen dafür, dass die Kenntnisse
-der beiden Amtssprachen des Kantons und das Interesse an der Kultur
-jedes Kantonsteils gefördert werden.
+
+der beiden Amtssprachen des Kantons und das Interesse an der Kultur jedes
+Kantonsteils gefördert werden.
 2 In den Schulen mit zwei sprachlichen Abteilungen fördern die
 Schuldirektion und die Lehrer den sprachlichen und kulturellen Austausch
 insbesondere durch gemeinsamen Unterricht, durch die Schaffung von
@@ -210,11 +241,22 @@ Schulferien und allfällige besondere Veranstaltungen festgelegt.
 Mittelschulen mit denjenigen der anderen Unterrichtsstufen gemäss den
 diesbezüglichen gesetzlichen und reglementarischen Bestimmungen.
 Art. 22
+
 Zahl und Dauer der Lektionen
-1 Die EKSD legt die Zahl der wöchentlichen Lektionen für jeden
+
+1
+
+Die EKSD legt die Zahl der wöchentlichen Lektionen für jeden
 Bildungsgang im Rahmen der Lehrpläne fest.
 2 Eine Lektion dauert 50 Minuten einschliesslich Klassenzimmerwechsel.
 Die EKSD kann Ausnahmen bewilligen.
+Art. 23
+
+Andere Unterrichtsformen
+
+Die Lehrpläne und der Schulkalender legen ausserdem die Zahl und die
+Dauer der Praktika sowie die Studienwochen und die Sportlager je nach
+den Anforderungen des jeweiligen Bildungsganges fest.
 
 5
 
@@ -222,25 +264,27 @@ Mittelschulunterricht – R
 
 412.0.11
 
-Art. 23
-Andere Unterrichtsformen
-Die Lehrpläne und der Schulkalender legen ausserdem die Zahl und die
-Dauer der Praktika sowie die Studienwochen und die Sportlager je nach
-den Anforderungen des jeweiligen Bildungsganges fest.
 2. Sonderurlaube und unvorhergesehene Absenzen
 (Art. 19 MSG)
 Art. 24
+
 Urlaub für eine Klasse
-1 Der Direktor kann einer Klasse einen Urlaub von bis zu einem Tag
+
+1 Der
+
+Direktor kann einer Klasse einen Urlaub von bis zu einem Tag
 gewähren, wenn ausserordentliche und unvorhergesehene Umstände dies
 rechtfertigen.
 2 Die Gewährung eines Klassenurlaubs aus einem anderen Grund oder für
-mehr als einen Tag sowie die Urlaubsgewährung für eine ganze Schule
-oder mehrere Schulen sind Sache der EKSD. Die EKSD entscheidet auf
-Antrag des Direktors.
+mehr als einen Tag sowie die Urlaubsgewährung für eine ganze Schule oder
+mehrere Schulen sind Sache der EKSD. Die EKSD entscheidet auf Antrag
+des Direktors.
 Art. 25
+
 Dispensierung und Beurlaubung eines Schülers
+
 1 Der Direktor kann den Schüler von der Pflicht, den Unterricht gemäss
+
 dem Lehrplan zu besuchen, entweder durch Dispensierungen oder
 Beurlaubungen befreien, jedoch nur so weit, als dies der Ausbildung des
 Schülers nicht schadet.
@@ -256,10 +300,18 @@ Unvorhergesehene Absenzen
 a) Im Allgemeinen
 1 Bei unvorhergesehener Absenz eines Schülers, insbesondere bei
 Krankheit oder Unfall, benachrichtigen die Eltern oder der Schüler sofort
-die Schuldirektion gemäss den Bestimmungen des internen Reglements
-und geben den Grund der Absenz an.
+die Schuldirektion gemäss den Bestimmungen des internen Reglements und
+geben den Grund der Absenz an.
 2 Der Fachlehrer oder der Klassenlehrer informiert die Direktion
 unverzüglich über eine nicht gemeldete Absenz.
+3 Im Falle einer nicht gemeldeten Absenz nimmt die Direktion sofort mit
+dem Schüler oder den Eltern Kontakt auf, um die Gründe der Absenz zu
+erfahren.
+Art. 27
+
+b) Schriftliche Entschuldigung
+
+1 Die Schuldirektion kann eine schriftliche Entschuldigung verlangen.
 
 6
 
@@ -267,19 +319,15 @@ Mittelschulunterricht – R
 
 412.0.11
 
-3 Im Falle einer nicht gemeldeten Absenz nimmt die Direktion sofort mit
+2
 
-dem Schüler oder den Eltern Kontakt auf, um die Gründe der Absenz zu
-erfahren.
-
-Art. 27
-b) Schriftliche Entschuldigung
-1 Die Schuldirektion kann eine schriftliche Entschuldigung verlangen.
-2 Die Eltern oder der volljährige Schüler müssen eine Absenz wegen
+Die Eltern oder der volljährige Schüler müssen eine Absenz wegen
 Krankheit oder Unfall durch ein Arztzeugnis belegen, wenn sie länger als
 fünf Schultage dauert.
 Art. 28
+
 Nachholpflicht
+
 Der Schüler muss im Einvernehmen mit den betreffenden Lehrern die
 nötigen Vorkehrungen treffen, um den durch die Absenzen entstandenen
 Rückstand aufzuholen.
@@ -300,28 +348,28 @@ Art. 30
 Grundsatz
 Eine Mittelschulklasse hat mindestens 14 und höchstes 27 Schüler.
 Art. 31
+
 Abweichungen
-Vom Mindest- oder Höchstbestand kann abgewichen werden, wenn
-besondere Umstände diese Massnahme rechtfertigen, insbesondere wenn:
-a) es sich um eine vorübergehende Situation für ein Schuljahr handelt;
 
 1
 
+Vom Mindest- oder Höchstbestand kann abgewichen werden, wenn
+besondere Umstände diese Massnahme rechtfertigen, insbesondere wenn:
+a) es sich um eine vorübergehende Situation für ein Schuljahr handelt;
+b) sich der Bestand einer Klasse im Laufe des Schuljahres in den üblichen
+Grenzen verändert.
+2 Im Weiteren kann vom Mindestbestand unter dem Vorbehalt von noch
+tolerierbaren Klassengrössen abgewichen werden, wenn:
+a) die betreffende Klasse auf ihrer Stufe die einzige des Bildungsgangs ist;
+b) die betreffende Klasse eine Klasse der obersten Stufe ist und soweit
+ihre Zusammensetzung wegen der Ausbildungsorganisation und den
+Schlussprüfungen die gleiche wie die des Vorjahres sein muss.
 7
 
 Mittelschulunterricht – R
 
 412.0.11
 
-b) sich der Bestand einer Klasse im Laufe des Schuljahres in den üblichen
-Grenzen verändert.
-2 Im Weiteren kann vom Mindestbestand unter dem Vorbehalt von noch
-tolerierbaren Klassengrössen abgewichen werden, wenn:
-a) die betreffende Klasse auf ihrer Stufe die einzige des Bildungsgangs
-ist;
-b) die betreffende Klasse eine Klasse der obersten Stufe ist und soweit
-ihre Zusammensetzung wegen der Ausbildungsorganisation und den
-Schlussprüfungen die gleiche wie die des Vorjahres sein muss.
 Art. 32
 
 Teilung oder Zusammenlegung von Klassen für bestimmte
@@ -331,8 +379,12 @@ werden. Zwei Klassen mit kleinem Bestand können zusammengelegt
 werden; die Grundzusammensetzung dieser Klassen ist jedoch
 beizubehalten.
 Art. 33
+
 Wahlfächer, Freifächer und spezifische Fächer
-1 Der Schülerbestand für die Wahlfächer, die Freifächer und die
+
+1
+
+Der Schülerbestand für die Wahlfächer, die Freifächer und die
 spezifischen Fächer muss mindestens 12 Schüler betragen. Insgesamt
 müssen sämtliche dieser an der Schule unterrichteten Fächer im
 Durchschnitt von 16 Schülern besucht werden.
@@ -350,24 +402,28 @@ der Bundesgesetzgebung über die Berufsbildung vorgesehen sind. In
 diesem Fall muss die Zahl der in der Stundentafel vorgesehenen
 wöchentlichen Lektionen entsprechend herabgesetzt werden.
 Art. 34
+
 Zuständigkeit
+
 1 Die EKSD entscheidet auf Stellungnahme des Direktors jeweils im Juni
+
 für das folgende Schuljahr über die Schaffung, die Zusammenlegung, die
+Teilung, die Aufhebung oder die Beibehaltung von Klassen. Der Direktor
+muss seine Stellungnahme bis zum 31. Mai an die EKSD richten.
+Fristverlängerungen aufgrund besonderer Umstände bleiben vorbehalten.
+2 Bei grösseren Veränderungen kann die Zusammensetzung der Klassen vor
+Schulbeginn und gegebenenfalls im Laufe des Schuljahres geändert
+werden.
+3 Der Direktor entscheidet über die Durchführung der Wahl- und der
+Freifachkurse; Abweichungen vom Mindestbestand müssen allerdings
+zuvor der EKSD zur Bewilligung vorgelegt werden.
+
 8
 
 Mittelschulunterricht – R
 
 412.0.11
 
-Teilung, die Aufhebung oder die Beibehaltung von Klassen. Der Direktor
-muss seine Stellungnahme bis zum 31. Mai an die EKSD richten.
-Fristverlängerungen aufgrund besonderer Umstände bleiben vorbehalten.
-2 Bei grösseren Veränderungen kann die Zusammensetzung der Klassen
-vor Schulbeginn und gegebenenfalls im Laufe des Schuljahres geändert
-werden.
-3 Der Direktor entscheidet über die Durchführung der Wahl- und der
-Freifachkurse; Abweichungen vom Mindestbestand müssen allerdings
-zuvor der EKSD zur Bewilligung vorgelegt werden.
 5. Schlussprüfungen
 (Art. 27 MSG)
 Art. 35
@@ -394,34 +450,43 @@ hauptsächlich für den Unterricht bestimmt.
 2 Sie können im Rahmen von kulturellen, sportlichen, Vereins- oder
 Privatanlässen Dritten zur Verfügung gestellt werden, wenn dies für die
 Schule keine Störung bedeutet.
-
-9
-
-Mittelschulunterricht – R
-
-412.0.11
-
 Art. 37
+
 Bedingungen für die Bewilligung
+
 1 Auf schriftliches Gesuch hin erteilt die Schuldirektion die Bewilligung,
+
 wenn die verfolgten Ziele dem Schulzweck nicht zuwiderlaufen und die
 Verantwortlichkeiten der Benützer klar definiert sind.
 2 Insbesondere wenn die Räumlichkeiten regelmässig benützt werden,
 können zwischen den Schuldirektionen und Dritten Vereinbarungen
 getroffen werden. Diese unterliegen der Bewilligung durch die EKSD.
 Art. 38
+
 Gebühren
+
 Für jede Benützung erhebt die Schuldirektion eine Gebühr, die jährlich der
 Teuerung angepasst wird.
+
+9
+
+Mittelschulunterricht – R
+
 Art. 39
+
+412.0.11
+
 Tarife und Weisungen
+
 Die EKSD legt zusammen mit dem Hochbauamt die Gebührentarife und
 Weisungen für die Benützung der Schulräumlichkeiten durch Dritte fest.
 3. KAPITEL
 Elternvereine
 (Art. 31 MSG)
 Art. 40
+
 Kenntnisse und Fähigkeiten
+
 Die Schuldirektionen unterhalten regelmässige Kontakte mit den
 Elternvereinen,
 insbesondere
@@ -439,13 +504,6 @@ Art. 41
 Die Ermittlung der Kenntnisse und Fähigkeiten stützt sich, je nach der
 Vorbildung des Schülers und dem angestrebten Bildungsgang:
 a) entweder allein auf die Beförderung in der Orientierungsschule,
-
-10
-
-Mittelschulunterricht – R
-
-412.0.11
-
 b) oder auf die in der Orientierungsschule und an der Aufnahmeprüfung
 erzielten Ergebnisse,
 c) oder nur auf die Ergebnisse der Aufnahmeprüfung,
@@ -462,7 +520,15 @@ für den Übertritt zwischen den einzelnen Bildungsgängen dieser Schulen.
 werden, wenn sie der Übertrittsbedingungen für die entsprechenden
 Klassen ihres Kantons erfüllen; allfällige Rückstände müssen aufgeholt
 werden.
-3 Schüler aus Privatschulen werden nach Artikel 41 Bst. c dieses
+10
+
+Mittelschulunterricht – R
+
+412.0.11
+
+3
+
+Schüler aus Privatschulen werden nach Artikel 41 Bst. c dieses
 Reglements aufgenommen. Besondere Abkommen bleiben vorbehalten.
 4 Schüler, deren Eltern nicht im Kanton wohnhaft sind, können nur
 aufgenommen werden, wenn dadurch nicht eine Klasse eröffnet werden
@@ -485,22 +551,21 @@ Veranstaltungen.
 3 Falls die Umstände oder der Gegenstand dies rechtfertigen, führt die
 Schuldirektion eine Schülerbefragung durch.
 Art. 44
+
 Gesuche und Vorschläge
+
 Die Schuldirektion ist gegenüber Gesuchen, Anregungen und Vorschlägen
 der Schüler offen. Sie prüft und bespricht sie mit den Betroffenen und
-11
-
-Mittelschulunterricht – R
-
-412.0.11
-
 informiert sie gegebenenfalls darüber, wie in ihrer Sache entschieden
 wurde.
 3. Bewertung der Schularbeit
 (Art. 36 MSG)
 Art. 45
+
 Noten- und Bewertungsskala
+
 1 Die Schularbeit der Schüler wird nach folgender Skala bewertet:
+
 6 = sehr gut
 5 = gut
 4 = genügend
@@ -508,7 +573,14 @@ Noten- und Bewertungsskala
 2 = schlecht
 1 = sehr schlecht
 2 Die Noten können in Bruchteilen erteilt werden.
+11
+
+Mittelschulunterricht – R
+
+412.0.11
+
 3 Die EKSD erlässt Bestimmungen über die Bewertung und über die Art,
+
 wie die Schulergebnisse den Eltern mitzuteilen sind.
 4. Beförderung
 (Art. 37 MSG)
@@ -520,8 +592,8 @@ Gesamtdurchschnitt sowie im Durchschnitt der Kernfachgruppe oder der
 Gruppe der spezifischen Fächer mindestens die Note 4 erreichen. Die
 besonderen Bestimmungen betreffend die Gymnasialausbildung bleiben
 vorbehalten.
-2 Die Kernfächer und die Kernfachgruppen, die spezifischen Fächer und
-die Gruppe der spezifischen Fächer, wie auch die Bedingungen sowie das
+2 Die Kernfächer und die Kernfachgruppen, die spezifischen Fächer und die
+Gruppe der spezifischen Fächer, wie auch die Bedingungen sowie das
 besondere Verfahren für die Beförderung werden in den Reglementen der
 einzelnen Bildungsgänge festgelegt. Für gewisse Bildungsgänge können
 bestimmte Durchschnittsnoten verlangt werden.
@@ -530,12 +602,6 @@ einmal wiederholen; er kann nicht zwei aufeinanderfolgende Stufen
 wiederholen. Dem Schüler kann jedoch gestattet werden, das letzte
 Ausbildungsjahr gemäss den Reglementen für die Schlussprüfungen zu
 wiederholen, falls er die Schlussprüfung nicht bestanden hat. Die
-12
-
-Mittelschulunterricht – R
-
-412.0.11
-
 besonderen Bestimmungen betreffend die Gymnasialausbildung bleiben
 vorbehalten.
 4 Der Schuldirektor kann Ausnahmen bewilligen, wenn ausserordentliche
@@ -550,12 +616,18 @@ Art. 47
 
 Körperliche und seelische Gesundheit der Schüler
 
-1 Die Direktoren, die Vorsteher und die Lehrer müssen der körperlichen
+1 Die Direktoren, die Vorsteher und die Lehrer müssen der körperlichen und
 
-und seelischen Gesundheit sowie den persönlichen Schwierigkeiten der
-Schüler grösste Aufmerksamkeit schenken.
+seelischen Gesundheit sowie den persönlichen Schwierigkeiten der Schüler
+grösste Aufmerksamkeit schenken.
 2 Die Direktoren treffen in Übereinstimmung mit der EKSD und in
 Zusammenarbeit mit der Direktion für Gesundheit und Soziales die nötigen
+12
+
+Mittelschulunterricht – R
+
+412.0.11
+
 Massnahmen, damit in den Klassen die Themen und Fragen im
 Zusammenhang mit der Umwelt, der Gesundheit der Schüler und der
 Vorbeugung gegen schädliches Verhalten behandelt werden.
@@ -570,18 +642,14 @@ Zustand der Schulräumlichkeiten
 Die Schuldirektion überprüft regelmässig, ob die Räume und das Mobiliar
 den Anforderungen von Artikel 38 Abs. 2 MSG entsprechen, und
 informiert die EKSD über allfällige Mängel.
-
-13
-
-Mittelschulunterricht – R
-
-412.0.11
-
 6. Erzieherische und disziplinarische Massnahmen
 (Art. 40 MSG)
 Art. 49
+
 Vorgängige erzieherische Massnahmen
+
 1 Ist das Verhalten eines Schülers unbefriedigend, so treffen die Lehrer und
+
 die Schuldirektion alle erzieherischen Massnahmen, die geeignet sind, das
 Verhalten oder die Arbeit des Schülers zu verbessern.
 2 Diese Massnahmen müssen den Umständen angemessen und auf die
@@ -589,7 +657,11 @@ Persönlichkeit des Schülers abgestimmt sein. Es kann sich dabei
 insbesondere um Gespräche, Ratschläge, Verweise, zusätzliche Arbeiten
 oder erzieherische Aufgaben handeln.
 Art. 50
+
 Strafen
+
+1
+
 Erweisen sich erzieherische Massnahmen als ungeeignet oder
 ungenügend,
 so
@@ -601,33 +673,36 @@ Gesetzesoder
 Reglementsbestimmungen verletzt hat, disziplinarisch bestraft.
 2 Bei einer obligatorischen Arbeit wird die Verweigerung, eine
 unentschuldigte Absenz oder ein Prüfungsbetrug mit der Note 1 bewertet.
-3 In den übrigen Fällen können folgende Strafen verhängt und allenfalls
-mit erzieherischen Massnahmen ergänzt werden:
+3 In den übrigen Fällen können folgende Strafen verhängt und allenfalls mit
+erzieherischen Massnahmen ergänzt werden:
 a) Nachsitzen;
 b) vorübergehender Ausschluss vom Unterricht bis zu zwei Wochen;
 c) Ausschlussandrohung;
 d) Ausschluss.
-4 Der vorübergehende Ausschluss vom Unterricht kann mit der
-Ausschlussandrohung verbunden werden.
-5 Der Ausschluss kann, ausser in ausserordentlich schweren Fällen, nur
-nach einer Ausschlussandrohung verfügt werden.
-1
-
-Art. 51
-Bestimmung der Strafe
-Die Art und das Mass der Strafe werden aufgrund des Vergehens, der
-Umstände und der Persönlichkeit des Schülers bestimmt.
-Art. 52
-Zuständige Behörden
-Zuständig für das Verhängen von Strafmassnahmen sind:
-a) der Schuldirektor für alle Strafen;
-
-14
+13
 
 Mittelschulunterricht – R
 
 412.0.11
 
+4
+
+Der vorübergehende Ausschluss vom Unterricht kann mit der
+Ausschlussandrohung verbunden werden.
+5 Der Ausschluss kann, ausser in ausserordentlich schweren Fällen, nur
+nach einer Ausschlussandrohung verfügt werden.
+Art. 51
+
+Bestimmung der Strafe
+
+Die Art und das Mass der Strafe werden aufgrund des Vergehens, der
+Umstände und der Persönlichkeit des Schülers bestimmt.
+Art. 52
+
+Zuständige Behörden
+
+Zuständig für das Verhängen von Strafmassnahmen sind:
+a) der Schuldirektor für alle Strafen;
 b) je
 nach
 Organisation
@@ -639,7 +714,11 @@ der
 Abteilungsverantwortliche oder der Klassenlehrer für das Nachsitzen;
 c) der betreffende Lehrer für die Strafe gemäss Artikel 50 Abs. 2.
 Art. 53
+
 Verfahren
+
+1
+
 Die zuständige Behörde ermittelt den Sachverhalt und sammelt die
 erheblichen Beweise.
 2 Bevor eine Strafe verhängt wird, muss der betroffene Schüler angehört
@@ -652,8 +731,6 @@ oder Ausschluss, müssen die Eltern oder der volljährige Schüler schriftlich
 über das Vergehen und die Strafe informiert werden. Die Eltern des
 volljährigen Schülers sind ebenfalls zu informieren, wenn eine
 Unterhaltspflicht besteht.
-1
-
 7. Form der Entscheide
 (Art. 42 MSG)
 Art. 54
@@ -663,19 +740,19 @@ beeinträchtigen können, müssen schriftlich mitgeteilt werden. Es handelt
 sich insbesondere um:
 a) den Entscheid, einen Schüler nicht aufzunehmen;
 b) den Entscheid über die Aufnahme in eine bestimmte Schule;
+
+14
+
+Mittelschulunterricht – R
+
+412.0.11
+
 c) den Entscheid, die Beförderung am Ende des Schuljahres zu
 verweigern;
 d) die Verhängung eines vorübergehenden Ausschlusses vom Unterricht,
 einer Ausschlussandrohung oder eines Ausschlusses;
 e) die Nichtzulassung an die Schlussprüfungen oder den Misserfolg an
 diesen Prüfungen.
-
-15
-
-Mittelschulunterricht – R
-
-412.0.11
-
 5. KAPITEL
 Lehrer
 1. Aufgaben
@@ -697,8 +774,12 @@ die Ziele seines Fachs zu informieren, sie anzuhören und sie im Lernen zu
 unterstützen. Dabei sind die Anforderungen in bezug auf die Arbeit wie
 auch auf das Verhalten einzuhalten.
 Art. 56
+
 b) Zusammenarbeit innerhalb der Schule
-1 Der Lehrer beteiligt sich am Schulleben im Geiste der Kollegialität
+
+1
+
+Der Lehrer beteiligt sich am Schulleben im Geiste der Kollegialität
 gegenüber der Schuldirektion und den anderen Lehrern. Er unterbreitet die
 nötigen Vorschläge betreffend seinen Unterricht und den Gang der Schule.
 2 Er arbeitet mit bei der Planung der Programme und der Koordination der
@@ -706,6 +787,13 @@ Ziele und der Bewertung innerhalb eines Fachs oder einer Fächergruppe.
 3 Er trägt zu guten Beziehungen zwischen Schule und Eltern bei.
 4 Er nimmt an den Sitzungen teil, die von der Schuldirektion einberufen
 werden.
+
+15
+
+Mittelschulunterricht – R
+
+412.0.11
+
 Art. 57
 
 Sonderaufgaben (Art 44 MSG)
@@ -715,12 +803,6 @@ administrative Leitung der ihm anvertrauten Klasse.
 2 In pädagogischer Hinsicht erfüllt er insbesondere folgende Aufgaben:
 a) Er ist der erste Gesprächspartner zwischen der Schule und den Eltern.
 b) Er muss seine Schüler, ihre Situation und ihre Schwierigkeiten kennen.
-16
-
-Mittelschulunterricht – R
-
-412.0.11
-
 c) Er sorgt dafür, dass in seiner Klasse eine Atmosphäre herrscht, die das
 Lernen und die persönliche Entfaltung der Schüler fördert, deren erster
 Gesprächspartner er ist.
@@ -749,33 +831,38 @@ d) die Verwaltung von Bibliotheken, Mediatheken und des
 Informatikmaterials;
 e) die kulturellen oder sportlichen Aktivitäten;
 f) die Koordination des Schüleraustauschs.
-Art. 59
-c) Lager, Studientage
-Die Lehrer können verpflichtet werden, an Veranstaltungen im Rahmen
-des Unterrichts, insbesondere an Studien- oder Sporttagen, Sportlagern und
-Exkursionen teilzunehmen.
-Art. 60
-d) Entlastung und Entschädigungen (Art. 50 MSG)
-1 Die Übertragung von ständigen Sonderaufgaben gibt Anrecht auf
-Entlastung gemäss den besonderen Bestimmungen des Staatsrats.
-17
+
+16
 
 Mittelschulunterricht – R
 
+Art. 59
+
 412.0.11
 
-2
+c) Lager, Studientage
 
-Gelegentliche Sonderaufgaben können Anrecht auf Entschädigungen
-geben, sofern die Aufgaben den Lehrauftrag und die der Schule
-geschuldete Verfügbarkeit überschreiten.
+Die Lehrer können verpflichtet werden, an Veranstaltungen im Rahmen des
+Unterrichts, insbesondere an Studien- oder Sporttagen, Sportlagern und
+Exkursionen teilzunehmen.
+Art. 60
+
+d) Entlastung und Entschädigungen (Art. 50 MSG)
+
+1
+
+Die Übertragung von ständigen Sonderaufgaben gibt Anrecht auf
+Entlastung gemäss den besonderen Bestimmungen des Staatsrats.
+2 Gelegentliche Sonderaufgaben können Anrecht auf Entschädigungen
+geben, sofern die Aufgaben den Lehrauftrag und die der Schule geschuldete
+Verfügbarkeit überschreiten.
 Art. 61
 
 Pflichtenheft
 
-1 Die EKSD erstellt zusammen mit der Schuldirektion Pflichtenhefte für
+1 Die EKSD erstellt zusammen mit der Schuldirektion Pflichtenhefte für die
 
-die Fachlehrer und für die Klassenlehrer. Dafür werden die Vorschläge der
+Fachlehrer und für die Klassenlehrer. Dafür werden die Vorschläge der
 anerkannten Berufsverbände eingeholt.
 2 Die Schuldirektion erstellt in Zusammenarbeit mit dem betreffenden
 Lehrer das Pflichtenheft für die verschiedenen Sonderaufgaben, die ihm
@@ -791,41 +878,43 @@ Erforderlicher Titel
 EKSD anerkannten Lehrdiploms sein, das ihm eine wissenschaftliche und
 pädagogische Ausbildung bescheinigt, die den Fächern und der
 Ausbildungsstufe entsprechen.
-2 Die entsprechenden, von anderen Kantonen ausgestellten Diplome
-können gemäss den interkantonalen Vereinbarungen anerkannt werden.
+2 Die entsprechenden, von anderen Kantonen ausgestellten Diplome können
+gemäss den interkantonalen Vereinbarungen anerkannt werden.
 3 Ein Bewerber mit einer anderen Ausbildung kann nur angestellt werden,
 wenn die EKSD anerkennt, dass seine Ausbildung im Vergleich zur
 verlangten Ausbildung gleichwertig ist. Die EKSD holt vorgängig die
 Stellungnahme der betreffenden Ausbildungsinstitute ein.
-3. Vollamt
-(Art. 50 MSG)
-Art. 63
-Wöchentlicher Stundenplan
-Der Stundenplan für ein volles Unterrichtspensum richtet sich nach Art. 20
-des Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion
-für Erziehung, Kultur und Sport untersteht.
 
-18
+17
 
 Mittelschulunterricht – R
 
 412.0.11
 
+3. Vollamt
+(Art. 50 MSG)
+Art. 63
+
+Wöchentlicher Stundenplan
+
+Der Stundenplan für ein volles Unterrichtspensum richtet sich nach Art. 20
+des Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion
+für Erziehung, Kultur und Sport untersteht.
 4. Fortbildungskurse
 (Art. 44 Abs. 2 und 52 MSG)
 Art. 64
+
 Grundsatz
+
 1 Der Lehrer besucht Fortbildungskurse, um seine wissenschaftlichen und
+
 pädagogischen Kenntnisse auf dem neuesten Stand zu halten.
 2 Die Fortbildung kann auch zu einem Bildungsurlaub Anlass geben; in
 diesem Fall kommt die Gesetzgebung über das Staatspersonal betreffend
 die längerdauernde Beurlaubung oder Ausbildung zur Anwendung.
 Art. 65
-
 Zeitpunkt der Kurse
-
 1 Die Fortbildungskurse, insbesondere die Kurse, die die EKSD organisiert,
-
 finden grundsätzlich ausserhalb der Schulzeit statt.
 2 Die EKSD legt von Fall zu Fall fest, ob ein Kurs während der Schulzeit
 stattfinden kann.
@@ -834,12 +923,10 @@ für die Organisation der Fortbildungskurse und die Möglichkeiten der
 Lehrer, diese Kurse zu besuchen.
 Art. 66
 Kurskosten
-Kosten der obligatorischen Fortbildungskurse werden vom Staat
+1 Die Kosten der obligatorischen Fortbildungskurse werden vom Staat
 übernommen.
 2 Die EKSD legt die Bedingungen für die Beteiligung des Staates an den
 Kosten des Besuchs von freiwilligen Kursen fest.
-1 Die
-
 5. Lehrerkonferenz
 (Art. 53 MSG)
 Art. 67
@@ -847,21 +934,21 @@ Einzelheiten und Zweck
 1 Der Direktor beruft die Lehrer seiner Schule mindestens einmal jährlich
 zur Vollversammlung ein. Je nach Bedarf beruft er sie auch nach Fächern
 oder nach Sonderaufgaben ein.
-2 Eine Lehrerkonferenz kann auch auf Antrag eines Drittels der öffentlichrechtlich angestellten Lehrer einberufen werden.
-3 An diesen Konferenzen werden die Lehrer über die wichtigen
-Angelegenheiten im Zusammenhang mit ihrer Schule oder ihrem
-Unterricht informiert und angehört. Sie können ihrerseits jeden Antrag
-vorbringen, der den Schulbetrieb zum Inhalt hat.
 
-19
+18
 
 Mittelschulunterricht – R
 
 412.0.11
 
-4 Die
+2 Eine Lehrerkonferenz kann auch auf Antrag eines Drittels der öffentlich-
 
-Lehrerkonferenzen finden grundsätzlich ausserhalb der Schulzeit
+rechtlich angestellten Lehrer einberufen werden.
+3 An diesen Konferenzen werden die Lehrer über die wichtigen
+Angelegenheiten im Zusammenhang mit ihrer Schule oder ihrem Unterricht
+informiert und angehört. Sie können ihrerseits jeden Antrag vorbringen, der
+den Schulbetrieb zum Inhalt hat.
+4 Die Lehrerkonferenzen finden grundsätzlich ausserhalb der Schulzeit
 statt; für Ausnahmen ist die EKSD zuständig.
 5 Jede Schule kann pro Jahr einen pädagogischen Fortbildungstag während
 der Schulzeit durchführen.
@@ -877,10 +964,12 @@ Arbeitsweise (Art. 57 Abs. 5 MSG)
 
 zweimal pro Jahr ein.
 2 Die Kommission wird ausserdem einberufen auf Antrag der EKSD, der
-Schuldirektion oder eines Drittels ihrer Mitglieder mit beschliessender
-oder beratender Stimme.
+Schuldirektion oder eines Drittels ihrer Mitglieder mit beschliessender oder
+beratender Stimme.
 Art. 69
+
 Befugnisse (Art. 58 MSG)
+
 Als beratendes Organ hat die Schulkommission folgende Befugnisse:
 a) Sie übt die Gesamtaufsicht über die Verwaltung der Schule aus.
 b) Sie nimmt Stellung zu den Anträgen für die Anstellung und die
@@ -893,7 +982,7 @@ Voranschlag und zur Rechnung.
 e) Sie formuliert geeignete Vorschläge zur Förderung der
 Unterrichtsqualität und des guten Schulbetriebs.
 
-20
+19
 
 Mittelschulunterricht – R
 
@@ -902,32 +991,40 @@ Mittelschulunterricht – R
 2. Direktoren
 (Art. 61–64 MSG)
 Art. 70
+
 Pflichtenheft (Art. 62 Abs. 2 MSG)
+
 Die EKSD erstellt für den Direktor ein Pflichtenheft, das den
 Besonderheiten der einzelnen Schule angepasst ist. Sie berücksichtigt
 dabei die allgemeinen Befugnisse nach Artikel 62 Abs. 2 MSG.
 Art. 71
+
 Lehrtätigkeit (Art. 62 Abs. 3 MSG)
-Die Aufteilung der Zeit, die der Direktor für die Verwaltung der Schule
-und für seine Lehrtätigkeit verwendet, wird in den besonderen
-Bestimmungen des Staatsrates festgelegt. Bei dieser Aufteilung werden die
-Anzahl Klassen, die Anzahl Bildungsgänge und die sprachlichen
-Abteilungen der Schule berücksichtigt.
+
+Die Aufteilung der Zeit, die der Direktor für die Verwaltung der Schule und
+für seine Lehrtätigkeit verwendet, wird in den besonderen Bestimmungen
+des Staatsrates festgelegt. Bei dieser Aufteilung werden die Anzahl
+Klassen, die Anzahl Bildungsgänge und die sprachlichen Abteilungen der
+Schule berücksichtigt.
 Art. 72
-Kantonales Lehrerseminar
-1 Der Direktor leitet das Kantonale Lehrerseminar und trägt die allgemeine
+
+Pädagogische Hochschule
+
+1 Der Direktor leitet die Pädagogische Hochschule und trägt die allgemeine
+
 Verantwortung; gleichzeitig ist er Studiendirektor einer sprachlichen
 Abteilung der Schule.
-2
-Der Studiendirektor der anderen sprachlichen Abteilung ist
-verantwortlich für die pädagogische Leitung der Abteilung. Er spricht sich
-dabei mit dem Direktor ab und unterstützt ihn im administrativen Bereich.
+2 Der Studiendirektor der anderen sprachlichen Abteilung ist verantwortlich
+für die pädagogische Leitung der Abteilung. Er spricht sich dabei mit dem
+Direktor ab und unterstützt ihn im administrativen Bereich.
 Art. 73
+
 Interne Zusammenarbeit
+
 Jeder Direktor beruft regelmässig die Vorsteher oder die Verantwortlichen
 der Abteilungen ein. Er kann je nach Bedarf oder auf Antrag einen
-Lehrervertreter oder den Verantwortlichen des administrativen Dienstes
-der Schule einberufen.
+Lehrervertreter oder den Verantwortlichen des administrativen Dienstes der
+Schule einberufen.
 Art. 74
 
 Kantonale Direktorenkonferenz (Art. 64 Abs. 1 MSG)
@@ -936,46 +1033,47 @@ Kantonale Direktorenkonferenz (Art. 64 Abs. 1 MSG)
 
 es die EKSD für nötig hält, mindestens jedoch einmal pro Jahr.
 2 Der Vertreter der EKSD hat den Vorsitz.
-
 Art. 75
-Kantonale Rektorenkonferenz (Art. 64 Abs. 3 MSG)
-1 Die kantonale Rektorenkonferenz organisiert sich selbst und tritt
-zusammen, sooft es ihr Präsident für nötig hält oder auf Antrag eines ihrer
-Mitglieder, mindestens jedoch einmal pro Quartal; auch die EKSD kann
-sie einberufen.
 
-21
+Kantonale Rektorenkonferenz (Art. 64 Abs. 3 MSG)
+
+1
+
+Die kantonale Rektorenkonferenz organisiert sich selbst und tritt
+zusammen, sooft es ihr Präsident für nötig hält oder auf Antrag eines ihrer
+Mitglieder, mindestens jedoch einmal pro Quartal; auch die EKSD kann sie
+einberufen.
+2 Der Vertreter der EKSD kann mit beratender Stimme an den Sitzungen
+der Konferenz teilnehmen.
+20
 
 Mittelschulunterricht – R
 
 412.0.11
 
-2 Der Vertreter der EKSD kann mit beratender Stimme an den Sitzungen
-
-der Konferenz teilnehmen.
 3. Vorsteher
 (Art. 65 und 66 MSG)
-
 Art. 76
+
 Allgemeine Befugnisse (Art. 66 Abs. 3 MSG)
+
 Der Vorsteher hat innerhalb seiner Abteilung insbesondere die folgenden
 allgemeinen Befugnisse:
 a) Er erstellt und unterhält in Zusammenarbeit mit den Klassenlehrern die
 nötigen Kontakte mit den Schülern und den Eltern; er unterstützt
 insbesondere die Schüler mit Schwierigkeiten.
 b) Er sorgt für die Koordination des Unterrichts, besucht die Klassen,
-unterstützt und berät die Lehrer in ihren Lehr- und
-Erziehungsaufgaben.
+unterstützt und berät die Lehrer in ihren Lehr- und Erziehungsaufgaben.
 c) Er übernimmt einen Lehrauftrag, der sich nach dem Umfang seiner
-hauptsächlichen Aufgaben richtet, jedoch mindestens acht
-wöchentliche Lektionen beträgt.
+hauptsächlichen Aufgaben richtet, jedoch mindestens acht wöchentliche
+Lektionen beträgt.
 4. Organisation der pädagogischen und administrativen Leitung der
 Schulen
 Art. 77
 Entlastungen und Verwaltungspersonal
-Die Entlastungsstunden für die Verwaltung einer Schule und die Anzahl
-der Verwaltungsstellen werden in besonderen Bestimmungen des
-Staatsrats festgelegt.
+Die Entlastungsstunden für die Verwaltung einer Schule und die Anzahl der
+Verwaltungsstellen werden in besonderen Bestimmungen des Staatsrats
+festgelegt.
 7. KAPITEL
 Finanzierung der Schulen
 (Art. 67 und 68 MSG)
@@ -984,17 +1082,19 @@ Individuelle Unterrichtskosten
 Die Kosten für Lehrbücher, persönliches Material, die Reisekosten und
 allfällige Verpflegungskosten gehen zu Lasten der Eltern oder, wenn die
 Eltern keine Unterhaltspflicht mehr haben, zu Lasten des Schülers.
+Art. 79
 
-22
+Schulgeld
+
+Der Betrag und die Einzelheiten für die Erhebung des Schulgeldes werden
+durch besondere Bestimmungen des Staatsrats festgesetzt.
+
+21
 
 Mittelschulunterricht – R
 
 412.0.11
 
-Art. 79
-Schulgeld
-Der Betrag und die Einzelheiten für die Erhebung des Schulgeldes werden
-durch besondere Bestimmungen des Staatsrats festgesetzt.
 Art. 80
 
 Gebühren für besondere Leistungen
@@ -1008,11 +1108,13 @@ Landschulwochen, Sportlager oder Schulreisen müssen von den Eltern
 haben, vom Schüler. Ausgenommen sind allfällige Kosten für die
 Vertretung von Lehrern.
 Art. 81
+
 b) Besondere Kurse aufgrund spezieller Interessen
-Auf Antrag eines oder mehrerer Schüler kann die Schuldirektion
-besondere, im Lehrplan nicht vorgesehene Kurse durchführen. Die daraus
-entstehenden Kosten gehen zu Lasten der Eltern oder, wenn die Eltern
-keine Unterhaltspflicht mehr haben, zu Lasten des Schülers.
+
+Auf Antrag eines oder mehrerer Schüler kann die Schuldirektion besondere,
+im Lehrplan nicht vorgesehene Kurse durchführen. Die daraus entstehenden
+Kosten gehen zu Lasten der Eltern oder, wenn die Eltern keine
+Unterhaltspflicht mehr haben, zu Lasten des Schülers.
 Art. 82
 c) Internate
 Die Kosten für Unterkunft und Verpflegung in einem öffentlichen Internat
@@ -1034,7 +1136,7 @@ Mässigung bei den Zielen auf das Nötige beschränkt werden.
 Schüler. Sie treffen die nötigen Massnahmen, um in Zusammenarbeit mit
 den zuständigen Stellen und Ämtern diskret zu helfen.
 
-23
+22
 
 Mittelschulunterricht – R
 
@@ -1047,19 +1149,25 @@ Art. 85
 Eröffnung einer Schule (Art. 69 MSG)
 Wird die Eröffnung einer Privatschule gemeldet, so versichert sich die
 EKSD, dass die angebotenen Bildungsgänge klar definiert sind und die
-ausgestellten Diplome der betreffenden Ausbildung entsprechen und
-keinen Anlass zu Verwechslungen mit anderen Diplomen bieten.
+ausgestellten Diplome der betreffenden Ausbildung entsprechen und keinen
+Anlass zu Verwechslungen mit anderen Diplomen bieten.
 Art. 86
+
 Aufsicht über die Privatschulen (Art. 70 MSG)
+
 Sofern nicht besondere Umstände Sofortmassnahmen erfordern, muss eine
 Privatschule gewarnt werden, bevor ein Verbot ausgesprochen wird.
 Art. 87
+
 Anerkennung eines Bildungsgangs (Art. 71 MSG)
+
 Ein von einer Privatschule angebotener Bildungsgang kann durch ein vom
 Staatsrat genehmigtes Abkommen mit der EKSD anerkannt werden. Diese
 Anerkennung kann unabhängig von Subventionen sein.
 Art. 88
+
 Bedingungen und Auflagen für Subventionen (Art. 71 MSG)
+
 Wenn eine Privatschule eine Subvention nach Artikel 71 MSG erhält, so
 muss sie folgende Bedingungen und Auflagen erfüllen:
 a) Kontrolle des Unterrichts durch die zuständigen Dienststellen des
@@ -1072,25 +1180,30 @@ Schuldienste
 Art. 89
 Psychologischer Beratungsdienst (Art. 73 MSG)
 Der psychologische Beratungsdienst ist dem Amt für Unterricht der
-Sekundarstufe 2 administrativ zugewiesen; sein interner Betrieb wird
-durch besondere Bestimmungen der EKSD geregelt.
+Sekundarstufe 2 administrativ zugewiesen; sein interner Betrieb wird durch
+besondere Bestimmungen der EKSD geregelt.
+Art. 90
 
-24
+Didaktisches Zentrum (Art. 74 MSG)
+
+1 Je nach den materiellen und finanziellen Möglichkeiten und dem Bedarf
+
+der Schulen stellt das Didaktische Zentrum der Pädagogischen Hochschule
+
+23
 
 Mittelschulunterricht – R
 
 412.0.11
 
-Art. 90
-Didaktisches Zentrum (Art. 74 MSG)
-1 Je nach den materiellen und finanziellen Möglichkeiten und dem Bedarf
-der Schulen stellt das Didaktische Zentrum der Pädagogischen Hochschule
 den Mittelschulen fachspezifisches Didaktik- und Informatikmaterial zur
 Verfügung.
 2 Es schlägt Massnahmen für einen vernünftigen Betrieb und eine gute
 Koordination der Mediatheken und Bibliotheken der Schulen vor.
 Art. 91
+
 Kantonale Lehrmittelverwaltung (Art. 75 MSG)
+
 Die Schulen wenden sich soweit möglich an die Kantonale
 Lehrmittelverwaltung, um den Erwerb von Unterrichtsmaterial und
 Lehrmitteln zu koordinieren und die entsprechenden Kosten zu begrenzen.
@@ -1118,13 +1231,6 @@ Rechtsmittelbelehrung (Art. 79 MSG)
 In schriftlichen Entscheiden, die die Stellung des Schülers beeinträchtigen,
 insbesondere in den Entscheiden nach Artikel 54, müssen der Rechtsweg
 und die Einsprache- oder Beschwerdefrist angegeben werden.
-
-25
-
-Mittelschulunterricht – R
-
-412.0.11
-
 Art. 94
 
 Einsprache und Beschwerde betreffend die Benützung der
@@ -1133,7 +1239,14 @@ Schulräumlichkeiten durch Drittpersonen
 Benützungsgebühren kann der Gesuchsteller innert zwanzig Tagen
 Einsprache erheben.
 2 Die Einsprache ist an die EKSD zu richten.
+24
+
+Mittelschulunterricht – R
+
+412.0.11
+
 3 Gegen den Entscheid der EKSD kann gemäss Verfahren, das im Gesetz
+
 über die Verwaltungsrechtspflege vorgesehen ist, beim Kantonsgericht
 Beschwerde eingereicht werden.
 Art. 95
@@ -1146,26 +1259,22 @@ Unterlassungen eines Lehrers oder eines Vorstehers richtet;
 b) die EKSD, wenn sich die Beschwerde gegen die Handlungen oder
 Unterlassungen eines Direktors richtet.
 Art. 96
+
 b) Beschwerdeverfahren
+
 1 Die Beschwerde ist bei der zuständigen Behörde schriftlich einzureichen.
 2 Die Beschwerdebehörde ermittelt den Sachverhalt; sie hört die Person an,
+
 gegen die sich die Beschwerde richtet. Sie kann den betroffenen Schüler
 und seine Eltern anhören, wenn die Umstände dies rechtfertigen.
 3 Der Beschwerdeentscheid ist schriftlich mitzuteilen; er ist kurz zu
 begründen.
 Art. 97
 c) Verfahrenskosten
-Als Verfahrenskosten gelten die Auslagen, die vor allem die Instruktion
-der Beschwerde verursacht hat, insbesondere die Kosten für die
+Als Verfahrenskosten gelten die Auslagen, die vor allem die Instruktion der
+Beschwerde verursacht hat, insbesondere die Kosten für die
 Beweiserhebung, die Reiseentschädigungen und die Honorare für
 Drittpersonen.
-
-26
-
-Mittelschulunterricht – R
-
-412.0.11
-
 11. KAPITEL
 Übergangs- und Schlussbestimmungen
 1. Übergangsbestimmungen
@@ -1178,6 +1287,12 @@ Kollegium des Südens (Art. 3 Abs. 2 und 15 MSG)
 2. Aufhebungen bisherigen Rechts
 Art. 99
 Aufgehoben werden:
+25
+
+Mittelschulunterricht – R
+
+412.0.11
+
 a) der Beschluss vom 1. Juli 1986 über die Klassenbestände der dem
 Erziehungsdepartement unterstellten Mittelschulen (SGF 412.0.12);
 b) das Reglement vom 17. August 1993 über die Benützung der
@@ -1205,13 +1320,6 @@ die
 Handelsdiplomabteilung am Kollegium des Südens (SGF 412.3.25);
 i) der Beschluss vom 28. Oktober 1986 über die Kantonale
 Diplommittelschule (SGF 412.4.21);
-
-27
-
-Mittelschulunterricht – R
-
-412.0.11
-
 j) der Beschluss vom 9. November 1993 über die Eröffnung einer
 Abteilung Diplommittelschule (DMS) am Kollegium des Südens (SGF
 412.4.32).
@@ -1220,15 +1328,31 @@ Art. 100 Schüler der kantonalen Kollegien
 Das Reglement vom 10. Juli 1987 für die Schüler der kantonalen Kollegien
 (SGF 412.1.13) wird wie folgt geändert:
 ...
-Art. 101 Kantonales Lehrerseminar
+Art. 101
+
+Kantonales Lehrerseminar
+
 Das Reglement vom 26. Juni 1990 des Kantonalen Lehrerseminars (SGF
 412.2.11) wird wie folgt geändert:
 ...
-Art. 102 Sekretariatskurs
+
+26
+
+Mittelschulunterricht – R
+
+Art. 102
+
+412.0.11
+
+Sekretariatskurs
+
 Der Beschluss vom 18. Februar 1991 über den Sekretariatskurs am
 Kollegium Gambach (SGF 412.3.31) wird wie folgt geändert:
 ...
-Art. 103 Schüler der KDMS
+Art. 103
+
+Schüler der KDMS
+
 Das Reglement vom 17. Januar 1989 für die Schüler der Kantonalen
 Diplommittelschule (SGF 412.4.23) wird wie folgt geändert:
 ...
@@ -1236,12 +1360,7 @@ Diplommittelschule (SGF 412.4.23) wird wie folgt geändert:
 Art. 104
 1 Dieses Reglement tritt am 1. September 1995 in Kraft.
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
-28
-
-Mittelschulunterricht – R
-
-412.0.11
-
-29
+27
