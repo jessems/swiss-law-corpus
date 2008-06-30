@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/885449d5-3730-4555-83ad-4c68a1a34f55/html"
+version: "2008-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2d33e882-101b-49d3-9c96-9f1646096764/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "portal-html"
 ---
@@ -206,7 +206,7 @@ arrête
 
 <sup>1</sup> La Chambre des tutelles est l'autorité de surveillance et de recours en matière de tutelle (art. 76 LOJV et 6 LVCC).
 
-<sup>2</sup> Par son président, elle sert d'intermédiaire pour les communications entre les autorités tutélaires du canton et celles d'un autre canton ou de l'étranger.
+<sup>2</sup> Par son président, elle sert d'intermédiaire pour les communications entre les autorités tutélaires du canton et celles de l'étranger.
 
 ###### Art. 23 Cour civile
 
