@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -985,7 +985,7 @@ Aggiornato dal n. I dell’O del DFE del 7 dic. 1998 (RU 1999 292), dal n. I cpv
 dell’O del DFE del 14 dic. 2000 (RU 2001 252), dall’art. 9 dell’O del DFE del 28 feb.
 2001 sul libro dei concimi (RU 2001 722), dal n. I dell’O del DFE del 13 mar. 2001
 (RU 2001 1322) e dall’all. 3 all’O DFE del 16 nov. 2007 sul libro dei concimi, in vigore
-dal 1° gen. 2008 (RS 916.171.1; RU 2008 4447).
+dal 1° gen. 2008 (RS 916.171.1).
 Sono salve le disposizioni dell’O del 10 gen. 2001 sui concimi (RS 916.171) e dell’O
 del 16 nov. 2007 sul libro dei concimi (RS 916.171.1).
 
@@ -1099,24 +1099,20 @@ vegetale come:
 Borlande ed estratti di borlande
 Alghe e prodotti a base di alghe*
 
-Segatura e trucioli di legno
 Composta di corteccia
 
 Concentrazione massima in mg/kg nella
 sostanza secca di cromo (IV): 0**
 
 Di provenienza svizzera, escluse le borlande con sali ammoniacali.
-Ottenuti direttamente e unicamente
-mediante:
+Ottenuti direttamente e unicamente mediante:
 a. trattamenti fisici, inclusi l’essiccazione,
 il congelamento e la macinazione; o
 b. estrazione con acqua o con soluzioni
 acquose acide e/o alcaline; o
 c. fermentazione.
-Risultante da legname non trattato
-chimicamente.
-Risultante da legname non trattato
-chimicamente.
+Risultante da legname non trattato chimicamente.
+
 17
 
 910.181
@@ -2366,7 +2362,7 @@ grufolare possono essere usati diversi materiali.
 34
 
 Introdotto dal n. II dell’O del DFE del 23 ago. 2000 (RU 2000 2508). Aggiornato dal
-n. II cpv. 1 dell’O del DFE del 9 nov. 2005 (RU 2005 5531) e dal n. I dell’O del DFE
+n. II cpv. 1 dell’O del DFE del 9 nov. 2005 (RU 2005 5531) e dal n. I dell'O del DFE
 del 26 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2907).
 RS 910.132.5
 
@@ -3103,7 +3099,7 @@ appropriata (chilogrammi, litri, ecc.)
 Introdotto dal n. II cpv. 3 dell’O del DFE del 25 nov. 2002 (RU 2002 4292). Nuovo
 testo giusta il n. II cpv. 2 dell’O del DFE del 9 nov. 2005 (RU 2005 5531). Aggiornato
 dall’art. 6 n. 1 dell’O del DFE del 16 mag. 2007 sul controllo dell’importazione e del
-transito di animali e prodotti animali (RS 916.443.106) e e dal n. I dell’O del DFE
+transito di animali e prodotti animali (RS 916.443.106) e e dal n. I dell'O del DFE
 del 26 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2907).
 Conformemente all’all. 4 dell’O del DFE del 22 set. 1997 sull’agricoltura biologica
 (RS 910.181).
