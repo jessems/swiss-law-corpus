@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/170636/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/170637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -91,8 +91,8 @@ plus tard 5 ans après la fin du mois pour lequel elles étaient dues.(3)
 financières sont modestes.
 3 Le droit de demander la restitution se prescrit par 2 ans à compter du moment où la caisse d’allocations familiales a eu connaissance des faits, mais au plus tard 5 ans après le
 paiement indu. Si ce droit naît d’un acte punissable pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est alors déterminant.(3)
-Art. 12A(6) Allocations pour cas spéciaux
 
+Art. 12A(6) Allocations pour cas spéciaux
 Le fonds de compensation des allocations familiales défini à l’article 31 verse des prestations aux personnes dans le besoin, qui ont des enfants à leur charge et qui n’ont aucun droit à
 des allocations familiales ou des prestations similaires.
 Art. 12B(6) Conditions d’octroi
@@ -175,8 +175,8 @@ Les caisses calculent et perçoivent les contributions dues par leurs affiliés,
 contrôlent que quiconque est soumis à la loi se conforme aux prescriptions.
 Art. 22 Dispositions particulières
 1 Les caisses professionnelles ou interprofessionnelles appliquent la présente loi aux employeurs, aux salariés et aux personnes exerçant une activité indépendante.
-2 La caisse d’allocations familiales des administrations et institutions cantonales applique la loi aux employeurs et aux salariés.
 
+2 La caisse d’allocations familiales des administrations et institutions cantonales applique la loi aux employeurs et aux salariés.
 3 La caisse d’allocations familiales pour personnes sans activité applique la loi aux personnes sans activité lucrative ainsi qu’au personnel de maison.
 4 Le service cantonal d’allocations familiales applique la loi aux employeurs, aux salariés et aux personnes exerçant une activité indépendante. Il veille en outre au respect de
 l’obligation de s’affilier à une caisse d’allocations familiales et tient un fichier central de tous les affiliés.
@@ -228,7 +228,7 @@ e) à l’approvisionnement du fonds de réserve.
 [Art. 28, 29] (6)
 Art. 30 Procédure de fixation et de perception des contributions
 1 Sous réserve des exceptions prévues par la présente loi et ses dispositions d'exécution, la loi fédérale sur l'assurance-vieillesse et survivants du 20 décembre 1946, ainsi que la loi
-fédérale sur la partie générale du droit des assurances sociales (LPGA) du 6 octobre 2000, s'appliquent par analogie à la procédure de fixation et de perception des contributions, à leur
+fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, s'appliquent par analogie à la procédure de fixation et de perception des contributions, à leur
 réduction, ainsi qu'à la péremption du droit de réclamer des contributions arriérées dues par les employeurs et les personnes visées à l'article 27, alinéa 2.(9)
 2 (6)
 Dommage causé par l’employeur
@@ -260,10 +260,10 @@ recettes, dont le montant correspond à trois mois au moins et six mois au plus 
 
 Titre VI Procédure et contentieux
 Chapitre I Procédure
-Art. 35 Exercice du droit à l’allocation
 
-1 Le droit de demander les allocations familiales appartient au bénéficiaire au sens de l’article 3 ou à son représentant légal, à son conjoint, à ses parents ou grands-parents ainsi qu’à
-la personne ou à l’autorité pouvant exiger, conformément à l’article 11, que les allocations familiales lui soient versées.
+Art. 35 Exercice du droit à l’allocation
+1 Le droit de demander les allocations familiales appartient au bénéficiaire au sens de l’article 3 ou à son représentant légal, à son conjoint ou à son partenaire enregistré, à ses parents
+ou grands-parents ainsi qu’à la personne ou à l’autorité pouvant exiger, conformément à l’article 11, que les allocations familiales lui soient versées. (12)
 2 La demande doit être faite par écrit, sur une formule officielle, auprès de la caisse compétente pour le bénéficiaire, soit :
 a) s’il est salarié, la caisse à laquelle est affilié son employeur;
 b) s’il est de condition indépendante ou salarié d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants, la caisse à laquelle il est affilié;
@@ -342,8 +342,8 @@ Art. 44 Droit transitoire
 2 Elles disposent d’un délai de 5 ans pour adapter leurs structure et organisation aux exigences de la présente loi, notamment de son article 14.
 3 Les dispenses de l’obligation de s’affilier accordées en vertu de l’article 11, alinéas 2 et 3, de la loi sur les allocations familiales aux salariés, du 24 juin 1961, restent valables même
 après l’entrée en vigueur de la présente loi.
-4 Les caisses d’allocations familiales dont les frais de gestion ne respectent pas les normes de la présente loi et de ses dispositions d’exécution disposent d’un délai de cinq ans, dès
 
+4 Les caisses d’allocations familiales dont les frais de gestion ne respectent pas les normes de la présente loi et de ses dispositions d’exécution disposent d’un délai de cinq ans, dès
 son entrée en vigueur, pour régulariser leur situation.
 5 Les caisses d’allocations familiales visées à l’article 32 disposent d’un délai de deux ans, dès l’entrée en vigueur de la présente loi, pour créer le fonds de réserve.
 Art. 45 Droit supplétif et dérogatoire
@@ -420,12 +420,14 @@ Entrée en vigueur
 24.06.2004
 14.11.2006
 17.11.2006
+24.01.2008
 
 01.08.2003
 01.08.2003
 01.10.2004
 14.11.2006
 27.01.2007
+01.07.2008
 
 Modifications et commentaires :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
@@ -442,3 +444,4 @@ a. : 19, 23/4, 24/4, 28-29, 30/2, 33-34
 9. n. : 38A-38D; n.t. : 30/1, 38, 45/1, 45/4
 10. n.t. : rectification selon 7C/1, B 2 05 (31)
 11. n.t. : 43
+12. n.t. : 35/1
