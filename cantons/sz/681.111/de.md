@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.111"
 title: "Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport"
 lang: "de"
-version: "1975-11-28"
-source: "https://www.lexfind.ch/tolv/81986/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/81988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16635"
 format: "pdf-layout"
 ---
@@ -19,38 +19,41 @@ gestützt auf das Bundesgesetz vom 17. März 1972 über die Förderung von Turne
 
 beschliesst:
 
-###### § 1
+###### § 1[^2]
 
-Die Aufsicht über den obligatorischen Turn- und Sportunterricht in den Schulen und über die Institution «Jugend und Sport» obliegt dem Erziehungsdepartement.
+Die Aufsicht über den obligatorischen Turn- und Sportunterricht in den Schulen und über die Institution „Jugend und Sport“ obliegt dem Bildungsdepartement.
 
 ###### § 2
 
 Der Erziehungsrat erlässt die für den Vollzug der Bundesgesetzgebung über Turnen und Sport erforderlichen Weisungen.
 
-###### § 3
+###### § 3[^3]
 
-<sup>1</sup> Im Sinne von Art. 17 Abs. 1 der Verordnung zum Bundesgesetz über die Förderung von Turnen und Sport obliegt dem kantonalen Turn- und Sportamt die Durchführung der Institution «Jugend und Sport».
+<sup>1</sup> Im Sinne von Art. 17 Abs. 1 der Verordnung zum Bundesgesetz über die Förderung von Turnen und Sport obliegt der Abteilung Sport die Durchführung der Institution „Jugend und Sport“.
 
-<sup>2</sup> Der Regierungsrat wählt eine beratende Kommission von höchstens 11 Mitgliedern, in der interessierte Verbände und Institutionen vertreten sind. Der Vorsteher des Turn- und Sportamtes ist Vorsitzender. Das Erziehungsdepartement erlässt Weisungen über den Geschäftsgang und Aufgabenbereich.
+<sup>2</sup> Der Regierungsrat wählt eine beratende Kommission von höchstens elf Mitgliedern, in der interessierte Verbände und Institutionen vertreten sind. Der Leiter der Abteilung Sport ist Vorsitzender. Das Bildungsdepartement erlässt Weisungen über den Geschäftsgang und Aufgabenbereich.
 
-<sup>3</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals. Für alle übrigen Entschädigungen gelten die Ansätze nach Bundesvorschrift.
+<sup>3</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder.
 
 ###### § 4
 
 Die kantonale Finanzverwaltung schliesst die für die Durchführung von «Jugend und Sport» bundesrechtlich vorgeschriebene Haftpflichtversicherung ab.
 
-###### § 5
+###### § 5[^4]
 
-Lagerung, Wartung und Versand des «Jugend und Sport»-Materials besorgt das kantonale Zeughaus. Es kontrolliert auch den Rückschub.
+Lagerung, Wartung und Versand des „Jugend und Sport“-Materials besorgt die Retablierungsstelle für Angehörige der Armee und des Zivilschutzes (AdA/AdZS). Sie kontrolliert auch den Rückschub.
 
 ###### § 6
 
 <sup>1</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^2]
+<sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^5]
 
-<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen, insbesondere der Regierungsratsbeschluss vom 18. Horner 1953 über die Durchführung des freiwilligen turnsportlichen Vorunterrichts im Kanton Schwyz,[^3] werden aufgehoben.
+<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen, insbesondere der Regierungsratsbeschluss vom 18. Horner 1953 über die Durchführung des freiwilligen turnsportlichen Vorunterrichts im Kanton Schwyz,[^6] werden aufgehoben.
 
-[^1]: GS 16-689.
-[^2]: 28. November 1975.
-[^3]: GS 13-452.
+[^1]: GS 16-689 mit Änderung vom 17. Juni 2008 (GS 22-16).
+[^2]: Fassung vom 17. Juni 2008.
+[^3]: Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
+[^4]: Fassung vom 17. Juni 2008.
+[^5]: 28. November 1975. Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1328) in Kraft getreten.
+[^6]: GS 13-452.
