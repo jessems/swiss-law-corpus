@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.711"
 title: "Verordnung über den Weinbau"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/82097/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16659"
 format: "pdf"
 ---
@@ -18,23 +18,18 @@ Verordnung über den Weinbau
 
 Der Regierungsrat des Kantons Schwyz,
 in Ausführung von Artikel 60 bis 69 und 178 Abs. 2 des Bundesgesetzes über
-2
-die Landwirtschaft und der Verordnung des Bundesrats über den Rebbau und
-3
-die Einfuhr von Wein (Weinverordnung),
+die Landwirtschaft2 und der Verordnung des Bundesrats über den Rebbau und
+die Einfuhr von Wein (Weinverordnung),3
 
 beschliesst:
 I. Zuständigkeiten
-§1
+§14
 
-Zentralstelle für Obst- und Weinbau
+Amt für Landwirtschaft
 
-1
-
-Die Zentralstelle für Obst- und Weinbau vollzieht die Bestimmungen über die
-Weinwirtschaft im Kanton.
+Das Amt für Landwirtschaft vollzieht die Bestimmungen über die Weinwirtschaft im Kanton.
 2
-Sie ist insbesondere zuständig:
+Es ist insbesondere zuständig:
 a) über die Bewilligung von Neuanpflanzungen zu entscheiden;
 b) meldepflichtige Sachverhalte entgegen zu nehmen;
 c) ein Rebbauverzeichnis und ein Verzeichnis der Ursprungs- und Herkunftsbezeichnungen zu führen;
@@ -43,45 +38,40 @@ e) die Weinlesekontrolle zu organisieren und überwachen;
 f) die Mengenbegrenzung zu regeln;
 g) die Traubenernte zu klassieren;
 h) die Beseitigung von widerrechtlich angepflanzten Reben anzuordnen;
-§2
+1
 
-Departement
+§25
 
-Das zuständige Departement übt die Aufsicht über den Weinbau aus.
+Volkswirtschaftsdepartement
+
+Das Volkswirtschaftsdepartement übt die Aufsicht über den Weinbau aus.
 II. Rebpflanzungen
 §3
 
 Bewilligungspflicht
 
-1
-
 Die der gewerblichen Weinerzeugung dienenden Neuanpflanzungen sind bewilligungspflichtig.
 2
 Ausgenommen von der Bewilligungspflicht sind Neuanpflanzungen für die
-2
-Weinerzeugung auf einer Fläche von höchstens 400 m für die Selbstversorgung.
-§4
+Weinerzeugung auf einer Fläche von höchstens 400 m2 für die Selbstversorgung.
+1
+
+§46
 
 Meldepflicht
 
 1
+Alle nicht bewilligungspflichtigen Neuanpflanzungen sind dem Amt für Landwirtschaft zu melden.
 
-Alle nicht bewilligungspflichtigen Neuanpflanzungen sind der Zentralstelle für
-Obst- und Weinbau zu melden.
-SRSZ 31.1.2002
-
-1
+SRSZ 1.2.2009
 
 312.711
+Die Erneuerung von bestehenden Rebflächen muss dem Amt für Landwirtschaft gemeldet werden.
 2
 
-Die Erneuerung von bestehenden Rebflächen muss der Zentralstelle gemeldet
-werden.
 §5
 
 Weinbaueignung
-
-1
 
 Die Eignung des Standorts für den Weinbau ist insbesondere nach den folgenden Kriterien zu beurteilen:
 a) Höhe: höchstens 500 m über Meer;
@@ -91,18 +81,19 @@ d) Lokalklima: Gute Sonneneinstrahlung, Schutz vor Bise, geringes Frostrisiko;
 2
 Bei besonderen kleinklimatischen Verhältnissen kann von den vorstehenden
 Kriterien abgewichen werden.
-§6
+1
+
+§67
 
 Verfahren
 
+Das Bewilligungsgesuch ist unter Beilage eines Grundbuchplanes spätestens
+bis am 30. September des Vorjahres dem Amt für Landwirtschaft einzureichen.
+2
+Das Amt für Landwirtschaft entscheidet über das Bewilligungsgesuch nach
+Anhörung des Amts für Raumplanung.
 1
 
-Das Bewilligungsgesuch ist unter Beilage eines Grundbuchplanes spätestens
-bis am 30. September des Vorjahres der Zentralstelle für Obst- und Weinbau
-einzureichen.
-2
-Die Zentralstelle entscheidet über das Bewilligungsgesuch nach Anhörung des
-Amts für Raumplanung.
 III. Kennzeichnung
 §7
 
@@ -118,7 +109,6 @@ b) Küssnacht
 Mischverhältnis
 
 1
-
 Der unter dem Namen einer Gemeinde in Verkehr gebrachte Wein muss aus
 mindestens 60 Prozent Trauben aus dieser Gemeinde hergestellt sein. Der Anteil
 aus der Gemeinde und dem betreffenden Produktionsgebiet muss zusammen
@@ -126,12 +116,12 @@ mindestens 90 % betragen.
 2
 Nach einer Lage benannte Weine dürfen nicht verschnitten werden. Vorbehalten bleibt der nach dem Lebensmittelrecht zulässige deklarationsfreie Verschnitt
 von 10 %.
+
 §9
 
 Ursprungs- und Herkunftsbezeichnungen
 
 Die Ursprungs- und Herkunftsbezeichnungen werden im Anhang zu dieser Verordnung genannt.
-
 2
 
 312.711
@@ -140,24 +130,22 @@ IV. Schlussbestimmungen
 
 Verfahren und Gebühren
 
-1
-
-Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechts4
-pflege.
+Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.8
 2
 Die Gebühren werden nach der Gebührenordnung für die Verwaltung und die
-5
-Rechtspflege erhoben.
+Rechtspflege9 erhoben.
+1
+
 § 11
 
 Inkrafttreten
 
 1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Januar 2002 in Kraft.
+Sie tritt am 1. Januar 2002 in Kraft.10
+
 Anhang
 
 Ursprungsbezeichnungen
@@ -198,29 +186,40 @@ Tal
 Wollerau*
 
 Studenbühl
-* Die Weine der Gemeinden Freienbach und
-Wollerau dürfen die Namen Leutschen oder
+* Die Weine der Gemeinden Freienbach und Wollerau dürfen die Namen Leutschen oder
 Leutschner tragen.
 
 Region Vierwaldstättersee
 - Produktionsgebiet 3:
+1
 
 Küssnacht
 
 Immensee „Sunnehof“
 
-1
-
-Abl 2001 1621.
+GS 20-161 mit Änderung vom 17. Juni 2008 (GS 22-22m).
 SR 910.1.
 3
 SR 916.140.
 4
-SRSZ 234.110.
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
 5
-SRSZ 173.111.
+Fassung vom 17. Juni 2008.
 2
 
-SRSZ 31.1.2002
+SRSZ 1.2.2009
 
-3
+312.711
+6
+
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+8
+SRSZ 234.110.
+9
+SRSZ 173.111.
+10
+Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+7
+
+4
