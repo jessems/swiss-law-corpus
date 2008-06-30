@@ -5,23 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/121"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 18. Dezember 2002 über die Verhinderung von Geldwäscherei und Terrorismusfinanzierung im Banken-, Effektenhändler- und Kollektivanlagenbereich (Geldwäschereiverordnung-FINMA 1, GwV-FINMA 1)"
 short: "GwV-FINMA"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20030701-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-der Eidgenössischen Bankenkommission
-zur Verhinderung von Geldwäscherei
+Verordnung der Eidgenössischen Bankenkommission zur Verhinderung von Geldwäscherei
+und Terrorismusfinanzierung
 
 955.022
 
-(EBK Geldwäschereiverordnung, GwV EBK)
-vom 18. Dezember 2002 (Stand am 1. April 2003)
+(EBK-Geldwäschereiverordnung, GwV-EBK)1
+vom 18. Dezember 2002 (Stand am 1. Juli 2008)
 
 Die Eidgenössische Bankenkommission,
 gestützt auf die Artikel 16 Absatz 1 und 41 des Geldwäschereigesetzes
-vom 10. Oktober 19971 (GwG),
+vom 10. Oktober 19972 (GwG),
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -41,40 +40,46 @@ Unternehmen von nationaler Bedeutung,
 
 b.
 
-professionelle Notenhändler: In- oder ausländische Nichtbanken (Unternehmen oder Personen), die Noten kaufen und verkaufen und damit einen
-wesentlichen Umsatz oder Ertrag erzielen;
+professionelle Notenhändler: In- oder ausländische Nichtbanken (Unternehmen oder Personen), die Noten kaufen und verkaufen und damit einen wesentlichen Umsatz oder Ertrag erzielen;
 
 c.
 
-terroristische Organisationen: Kriminelle Organisationen im Sinne von Artikel 260ter des Strafgesetzbuches2;
+terroristische Organisationen: Kriminelle Organisationen im Sinne von Artikel 260ter des Strafgesetzbuches3;
 
 d.
 
 Gruppengesellschaften: Gesellschaften, die ein Finanzintermediär nach Artikel 2 Absatz 1 nach den Eigenmittelvorschriften zu konsolidieren hat.
 
-Art. 2
-
-Geltungsbereich
-
-1 Diese Verordnung gilt für Finanzintermediäre nach Artikel 2 Absatz 2 Buchsta-
-
-ben a, b und d des GwG, ausser für Fondsleitungen, wenn die in dieser Verordnung
-und im GwG enthaltenen Pflichten von der Depotbank übernommen werden.
 AS 2003 554
 1
-SR 955.0
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
 2
+SR 955.0
+3
 SR 311.0
 
 1
 
 955.022
+Art. 24
 
 Geldwäscherei
 
-2 Die Bankenkommission kann eine inländische Gruppengesellschaft eines Finanzintermediärs nach Absatz 1 auf ihr Gesuch hin hinsichtlich der Einhaltung der
-Pflichten dieser Verordnung beaufsichtigen, sofern:
+Geltungsbereich
 
+1 Diese Verordnung gilt für Finanzintermediäre nach Artikel 2 Absatz 2 Buchsta-
+
+ben a, b, bbis und d des GwG.
+2 Die Bankenkommission trägt bei der Anwendung der Verordnung insbesondere bei
+
+Finanzintermediären nach Artikel 2 Absatz 2 Buchstaben b und bbis des GwG den
+Besonderheiten ihrer Geschäftstätigkeit Rechnung.
+3 Die Bankenkommission macht ihre Praxis öffentlich bekannt.
+4 Die Bankenkommission kann eine inländische Gruppengesellschaft eines Finanz-
+
+intermediärs nach Absatz 1 auf ihr Gesuch hin hinsichtlich der Einhaltung der
+Pflichten dieser Verordnung beaufsichtigen, sofern:
 a.
 
 sie eine Finanztätigkeit nach Artikel 2 Absatz 3 des GwG ausübt;
@@ -98,7 +103,7 @@ e.
 die Gruppe zusichert, ihre externe Revisionsstelle zu beauftragen, die Einhaltung dieser Verordnung zu prüfen und dazu im Revisionsbericht über die
 Gruppe für jede erfasste Gruppengesellschaft einzeln Stellung zu nehmen.
 
-3 Die Bankenkommission veröffentlicht eine Liste der von ihr nach Absatz 2 über-
+5 Die Bankenkommission veröffentlicht eine Liste der von ihr nach Absatz 2 über-
 
 wachten Gruppengesellschaften.
 Art. 3
@@ -108,7 +113,51 @@ Zweigniederlassungen und Gruppengesellschaften im Ausland
 1 Der
 
 Finanzintermediär sorgt dafür, dass seine Zweigniederlassungen oder im
-Finanzbereich tätige Gruppengesellschaften im Ausland die grundlegenden Prinzipien dieser Verordnung befolgen.
+Finanzbereich tätige Gruppengesellschaften im Ausland die folgenden Prinzipien
+des Geldwäschereigesetzes und dieser Verordnung einhalten:
+
+4
+5
+
+2
+
+a.
+
+das Verbot der Annahme von Vermögenswerten, die aus Verbrechen herrühren oder der Terrorismusfinanzierung dienen;
+
+b.
+
+das Verbot der Terrorismusfinanzierung und von Geschäftsbeziehungen mit
+kriminellen Organisationen;
+
+c.
+
+das Verbot von Geschäftsbeziehungen mit fiktiven Banken;
+
+d.
+
+die Identifikation des Vertragspartners;
+
+e.
+
+die Feststellung des wirtschaftlich Berechtigten;
+
+f.
+
+die Verwendung eines risikoorientierten Ansatzes;
+
+g.
+
+die besonderen Abklärungspflichten bei erhöhten Risiken.5
+
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+EBK-Geldwäschereiverordnung
+
+955.022
 
 2 Er informiert die Bankenkommission, wenn:
 
@@ -134,26 +183,29 @@ und anderen Verbrechen
 
 weiss oder annehmen muss, dass sie aus einem Verbrechen herrühren, auch wenn es
 im Ausland begangen wurde.
-2 Aus einem Verbrechen herrührende Vermögenswerte sind insbesondere auch sol-
+2 Aus
 
-che, welche aus Bestechung, Veruntreuung öffentlicher Vermögenswerte, Amtsmissbrauch oder ungetreuer Amtsführung stammen.
+einem Verbrechen herrührende Vermögenswerte sind insbesondere auch
+solche, welche aus Bestechung, Veruntreuung öffentlicher Vermögenswerte, Amtsmissbrauch oder ungetreuer Amtsführung stammen.
+
 3 Die fahrlässige Annahme aus einem Verbrechen herrührender Vermögenswerte
 
 kann die vom Finanzintermediär geforderte Gewähr für eine einwandfreie
 Geschäftstätigkeit in Frage stellen.
+Art. 56
 
-2
+Verbot der Terrorismusfinanzierung und von Geschäftsbeziehungen
+mit kriminellen Organisationen
 
-EBK Geldwäschereiverordnung
+Der Finanzintermediär darf keine Geschäftsbeziehungen mit Unternehmen und
+Personen unterhalten, von denen er weiss oder annehmen muss, dass sie den Terrorismus finanzieren oder eine kriminelle Organisation bilden, einer solchen Organisation angehören oder diese unterstützen.
+Art. 5bis7
 
-Art. 5
+Verbot von Geschäftsbeziehungen mit fiktiven Banken
 
-955.022
-
-Verbot von Geschäftsbeziehungen mit kriminellen und
-terroristischen Organisationen
-
-Der Finanzintermediär darf keine Geschäftsbeziehungen mit Unternehmen und Personen unterhalten, von denen er weiss oder annehmen muss, dass sie eine terroristische oder eine andere kriminelle Organisation bilden oder einer solchen Organisation angehören, sie unterstützen oder finanzieren.
+Der Finanzintermediär darf keine Geschäftsbeziehungen mit Banken führen, welche
+am Inkorporationsort keine physische Präsenz unterhalten (fiktive Banken), sofern
+sie nicht Teil einer angemessenen konsolidiert überwachten Finanzgruppe sind.
 Art. 6
 
 Korrespondenzbankbeziehungen
@@ -161,10 +213,24 @@ Korrespondenzbankbeziehungen
 1 Die Bestimmungen dieser Verordnung gelten auch für Korrespondenzbankbezie-
 
 hungen.
-2 Der Finanzintermediär darf keine Geschäftsbeziehungen mit Banken führen, wel-
+6
+7
 
-che am Inkorporationsort keine physische Präsenz unterhalten, sofern sie nicht Teil
-einer angemessen konsolidiert überwachten Finanzgruppe sind.
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Eingefügt durch Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+3
+
+955.022
+
+Geldwäscherei
+
+2 Ein Finanzintermediär, der für einen ausländischen Finanzintermediär Korrespon-
+
+denzbankgeschäfte abwickelt, versichert sich auf geeignete Weise, dass dieser keine
+Geschäftsbeziehungen mit fiktiven Banken eingehen darf.8
 
 3. Abschnitt: Organisatorische Massnahmen
 Art. 7
@@ -174,8 +240,9 @@ Geschäftsbeziehungen mit erhöhten Risiken
 1 Der Finanzintermediär entwickelt Kriterien, welche auf Geschäftsbeziehungen mit
 
 erhöhten Rechts- und Reputationsrisiken hinweisen.
-2 Als Kriterien kommen je nach Geschäftsaktivitäten des Finanzintermediärs insbesondere in Frage:
+2 Als Kriterien kommen je nach Geschäftsaktivitäten des Finanzintermediärs insbe-
 
+sondere in Frage:
 a.
 
 Sitz oder Wohnsitz der Vertragspartei und des wirtschaftlich Berechtigten
@@ -208,7 +275,8 @@ Herkunfts- oder Zielland häufiger Zahlungen.
 
 3 Als Geschäftsbeziehungen mit erhöhten Risiken gelten in jedem Fall diejenigen
 
-mit politisch exponierten Personen.
+mit politisch exponierten Personen sowie Geschäftsbeziehungen mit ausländischen
+Finanzintermediären, für die ein Schweizer Finanzintermediär Korrespondenzbankgeschäfte abwickelt.9
 4 Der Finanzintermediär ermittelt und kennzeichnet intern die Geschäftsbeziehungen
 
 mit erhöhten Risiken nach den Absätzen 2 und 3.
@@ -219,13 +287,23 @@ Transaktionen mit erhöhten Risiken
 1 Der Finanzintermediär entwickelt Kriterien zur Erkennung von Transaktionen mit
 
 erhöhten Rechts- und Reputationsrisiken.
-3
+2 Als Kriterien kommen je nach Geschäftsaktivitäten des Finanzintermediärs insbe-
+
+sondere in Frage:
+
+8
+9
+
+4
+
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+EBK-Geldwäschereiverordnung
 
 955.022
-
-Geldwäscherei
-
-2 Als Kriterien kommen je nach Geschäftsaktivitäten des Finanzintermediärs insbesondere in Frage:
 
 a.
 
@@ -271,25 +349,29 @@ die Gruppengesellschaften den zuständigen Organen der Gruppe die für die
 globale Überwachung der Rechts- und Reputationsrisiken wesentlichen
 Informationen zur Verfügung stellen.
 
-3 Stellt ein Finanzintermediär fest, dass der Zugang zu Informationen über Vertragsparteien und wirtschaftlich Berechtigte in bestimmten Ländern aus rechtlichen oder
+3 Stellt ein Finanzintermediär fest, dass der Zugang zu Informationen über Vertrags-
+
+parteien und wirtschaftlich Berechtigte in bestimmten Ländern aus rechtlichen oder
 praktischen Gründen ausgeschlossen oder ernsthaft behindert ist, so informiert er die
 Bankenkommission unverzüglich darüber.
 4 Der Finanzintermediär, welcher Teil einer in- oder ausländischen Finanzgruppe
 
 bildet, gewährt den internen Überwachungsorganen und der externen Revisionsstelle
 der Gruppe im Bedarfsfall Zugang zu Informationen über bestimmte Geschäftsbeziehungen, soweit dies zur globalen Überwachung von Rechts- und Reputationsrisiken notwendig ist.
+
+5
+
+955.022
 Art. 10
-1 Der
+
+Geldwäscherei
 
 Interne Weisungen zur Bekämpfung der Geldwäscherei
 
-Finanzintermediär erlässt interne Weisungen zur Bekämpfung der Geldwäscherei und gibt sie den Kundenbetreuerinnen und Kundenbetreuern und allen
-anderen betroffenen Mitarbeiterinnen und Mitarbeitern bekannt.
-4
+1 Der
 
-EBK Geldwäschereiverordnung
-
-955.022
+Finanzintermediär erlässt interne Weisungen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung und gibt sie den Kundenbetreuerinnen
+und Kundenbetreuern und allen anderen betroffenen Mitarbeiterinnen und Mitarbeitern bekannt.10
 
 2 Er regelt darin insbesondere:
 
@@ -335,20 +417,47 @@ die Betragsgrenzen nach Artikel 7 Absatz 2 Buchstaben e und f und Artikel 8 Absa
 3 Die Weisungen sind durch den Verwaltungsrat oder das oberste Geschäftsfüh-
 
 rungsorgan zu erlassen.
-Art. 11
+Art. 1111
 
-Ausbildung des Personals
+Integrität und Ausbildung des Personals
 
-Der Finanzintermediär sorgt für die regelmässige Ausbildung der Kundenbetreuerinnen und Kundenbetreuer und aller anderen betroffenen Mitarbeiterinnen und
-Mitarbeiter hinsichtlich der für sie wesentlichen Aspekte der Geldwäschereibekämpfung.
+Die Bekämpfung der Geldwäscherei und Terrorismusfinanzierung erfordert ein
+integres und angemessen ausgebildetes Personal. Der Finanzintermediär sorgt für
+die sorgfältige Auswahl des Personals und die regelmässige Ausbildung der Kundenbetreuerinnen und Kundenbetreuer und aller anderen betroffenen Mitarbeiterinnen und Mitarbeiter hinsichtlich der für sie wesentlichen Aspekte der Bekämpfung
+der Geldwäscherei und Terrorismusfinanzierung.
+Art. 11bis 12
+
+Neue Technologien
+
+Der Finanzintermediär stellt insbesondere bei der Abwicklung von Geschäften ohne
+persönlichen Kontakt zur Vertragspartei sicher, dass die Gefahren, die von der
+Verwendung neuer Technologien ausgehen, angemessen im Rahmen des Risikomanagements erfasst, begrenzt und überwacht werden.
+10
+11
+12
+
+6
+
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Eingefügt durch Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+EBK-Geldwäschereiverordnung
+
 Art. 12
+
+955.022
 
 Systeme zur Transaktionsüberwachung
 
 1 Der
 
 Finanzintermediär sorgt für eine wirksame Transaktionsüberwachung und
-betreibt ein informatikgestütztes System, das hilft, Transaktionen mit erhöhten Risiken nach Artikel 8 Absätze 1, 2 und 3 Buchstabe a zu ermitteln.
+betreibt ein informatikgestütztes System, das hilft, Transaktionen mit erhöhten
+Risiken nach Artikel 8 Absätze 1, 2 und 3 Buchstabe a zu ermitteln.
 
 2 Die durch das Überwachungssystem ermittelten Transaktionen sind innert angemessener Frist auszuwerten. Wenn nötig, sind zusätzliche Abklärungen nach Artikel 17 durchzuführen.
 3 Finanzintermediäre mit einer geringen Anzahl Vertragsparteien und wirtschaftlich
@@ -361,30 +470,16 @@ Interne Geldwäschereifachstelle
 
 1 Der
 
-Finanzintermediär hat eine oder mehrere qualifizierte Personen als Geldwäschereifachstelle zu bezeichnen. Diese unterstützt und berät die Linienverantwortlichen und die Geschäftsleitung bei der Umsetzung dieser Verordnung, ohne
-ihnen die Verantwortung dafür abzunehmen.
-
-5
-
-955.022
-
-Geldwäscherei
+Finanzintermediär hat eine oder mehrere qualifizierte Personen als Geldwäschereifachstelle zu bezeichnen. Diese unterstützt und berät die Linienverantwortlichen und die Geschäftsleitung bei der Umsetzung dieser Verordnung, ohne ihnen
+die Verantwortung dafür abzunehmen.
 
 2 Die Geldwäschereifachstelle:
 
-a.
-
-bereitet die internen Weisungen zur Bekämpfung der Geldwäscherei vor;
-
-b.
-
-überwacht in Absprache mit der internen und externen Revision und den
-Linienverantwortlichen den Vollzug der internen Weisungen zur Bekämpfung der Geldwäscherei;
-
-c.
-
-plant und überwacht die interne Ausbildung zur Bekämpfung der Geldwäscherei;
-
+a.13 bereitet die internen Weisungen zur Bekämpfung der Geldwäscherei und der
+Terrorismusfinanzierung vor;
+b.14 überwacht in Absprache mit der internen und externen Revision und den
+Linienverantwortlichen den Vollzug der internen Weisungen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung;
+c.15 plant und überwacht die interne Ausbildung zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung;
 d.
 
 legt die Parameter für das System zur Transaktionsüberwachung nach Artikel 12 fest;
@@ -405,7 +500,24 @@ stellt sicher, dass das verantwortliche Geschäftsführungsorgan die für seinen
 Entscheid über die Aufnahme oder Weiterführung von Geschäftsbeziehungen nach Artikel 22 Absatz 1 nötigen Entscheidgrundlagen erhält.
 
 3 Der Finanzintermediär kann unter seiner Verantwortung auch fachkundige externe
+
 Personen als Geldwäschereifachstelle bezeichnen, wenn:
+13
+14
+15
+
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+7
+
+955.022
+
+Geldwäscherei
 
 a.
 
@@ -417,32 +529,59 @@ b.
 die Einrichtung einer solchen unzweckmässig wäre.
 
 4. Abschnitt: Allgemeine Sorgfaltspflichten
-Art. 14
+Art. 1416
 
-Identifizierung der Vertragspartei und Feststellung des
-wirtschaftlich Berechtigten
+Identifizierung der Vertragspartei und Feststellung
+des wirtschaftlich Berechtigten
 
 1 Für die Identifizierung der Vertragsparteien und die Feststellung der wirtschaftlich
-Berechtigten gelten für alle Finanzintermediäre die Bestimmungen der von den
-Banken mit der Schweizerischen Bankiervereinigung abgeschlossenen «Vereinbarung über die Standesregeln zur Sorgfaltspflicht der Banken» vom 2. Dezember
-2002 (VSB 2003).
-2 Die Verletzung der VSB 2003 kann die vom Finanzintermediär geforderte Gewähr
 
-für eine einwandfreie Geschäftstätigkeit in Frage stellen.
-Art. 15
+Berechtigten gelten für alle Finanzintermediäre die Bestimmungen der von den
+Banken mit der Schweizerischen Bankiervereinigung abgeschlossenen «Vereinbarung über die Standesregeln zur Sorgfaltspflicht der Banken» vom 7. April 2008
+(VSB 2008).
+2 Die Bankenkommission kann Finanzintermediären nach Artikel 2 Absatz 2 Buch-
+
+stabe b, bbis und d des GwG gestatten, statt der VSB 2008 andere Selbstregulierungen anzuwenden, welche sie als gleichwertig anerkannt hat.
+3 Die Verletzung der VSB 2008 oder einer anderen gleichwertigen Selbstregulierung
+
+kann die vom Finanzintermediär geforderte Gewähr für eine einwandfreie
+Geschäftstätigkeit in Frage stellen.
+Art. 1517
 
 Angabe der Auftraggeber bei Zahlungsaufträgen
 
-1 Der Finanzintermediär gibt bei allen Zahlungsaufträgen ins Ausland den Namen,
+1 Der Finanzintermediär gibt bei allen Zahlungsaufträgen über mehr als 1500 Fran-
 
-die Kontonummer und das Domizil der auftraggebenden Vertragspartei oder den
-Namen und eine Identifizierungsnummer an.
-2 Der Finanzintermediär kann aus berechtigten Gründen, wie bei Daueraufträgen,
+ken den Namen, die Kontonummer und die Adresse der auftraggebenden Vertragspartei (Auftraggeber) an. Liegt keine Kontonummer des Auftraggebers vor, so muss
+er eine kundenbezogene Identifizierungsnummer angeben. Die Adresse kann durch
+das Geburtsdatum und den Geburtsort des Auftraggebers, seine Kundennummer
+oder seine nationale Identitätsnummer ersetzt werden.
+2
 
-von diesen Angaben absehen. Er klärt diese Gründe ab und dokumentiert sie.
-6
+Bei Zahlungsaufträgen im Inland kann der Finanzintermediär sich auf die Angabe
+der Kontonummer oder einer Identifizierungsnummer beschränken, sofern er die
+übrigen Angaben dem Finanzintermediär des Begünstigten auf dessen Anfrage hin
+innert drei Werktagen übermitteln kann.
 
-EBK Geldwäschereiverordnung
+3 Der Finanzintermediär informiert seine Kunden in angemessener Weise über die
+
+Weitergabe von Angaben zum Auftraggeber im Zahlungsverkehr.
+4 Der Finanzintermediär regelt das Vorgehen beim Erhalt von Zahlungsaufträgen,
+
+die unvollständige Angaben zum Auftraggeber im Sinne von Absatz 1 enthalten. Er
+geht dabei risikoorientiert vor.
+
+16
+17
+
+8
+
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+EBK-Geldwäschereiverordnung
 
 Art. 16
 
@@ -467,7 +606,7 @@ Weisungen, welche grundsätzlich vom obersten Geschäftsführungsorgan zu
 beschliessen sind.
 
 5. Abschnitt: Erhöhte Sorgfaltspflichten
-Art. 17
+Art. 1718
 
 Zusätzliche Abklärungen bei erhöhten Risiken
 
@@ -475,6 +614,7 @@ Zusätzliche Abklärungen bei erhöhten Risiken
 
 Geschäftsbeziehungen oder Transaktionen mit erhöhten Risiken trifft der
 Finanzintermediär mit angemessenem Aufwand zusätzliche Abklärungen.
+
 2 Abzuklären ist je nach den Umständen namentlich:
 
 a.
@@ -510,9 +650,28 @@ eine politisch exponierte Person handelt;
 
 h.
 
-bei juristischen Personen: wer diese beherrscht.
+bei juristischen Personen: wer diese beherrscht;
 
+i.
+
+bei Korrespondenzbankbeziehungen: die Kontrollen zur Bekämpfung der
+Geldwäscherei und Terrorismusfinanzierung, die die Vertragspartei vornimmt.
+
+3 Bei Korrespondenzbankbeziehungen für ausländische Finanzintermediäre ist zu
+
+berücksichtigen, ob diese einer angemessenen Aufsicht und Regelung in Bezug auf
+die Bekämpfung der Geldwäscherei und Terrorismusfinanzierung unterstehen.
+18
+
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+9
+
+955.022
 Art. 18
+
+Geldwäscherei
 
 Abklärungsmittel
 
@@ -527,12 +686,6 @@ b.
 
 Besuche am Ort der Geschäftstätigkeit der Vertragsparteien und wirtschaftlich Berechtigten;
 
-7
-
-955.022
-
-Geldwäscherei
-
 c.
 
 eine Konsultation allgemein zugänglicher öffentlicher Quellen und Datenbanken;
@@ -542,9 +695,9 @@ d.
 allenfalls Erkundigungen bei vertrauenswürdigen Personen.
 
 2 Die Abklärungen wahren die Privatsphäre der Betroffenen.
-3 Der Finanzintermediär überprüft die Ergebnisse der Abklärungen auf ihre Plausi-
+3 Der Finanzintermediär überprüft die Ergebnisse der Abklärungen auf ihre Plausibi-
 
-bilität hin und dokumentiert sie.
+lität hin und dokumentiert sie.
 Art. 19
 
 Delegation der zusätzlichen Abklärungen an Dritte
@@ -585,12 +738,19 @@ Aufnahme von Geschäftsbeziehungen mit erhöhten Risiken
 
 Die Aufnahme von Geschäftsbeziehungen mit erhöhten Risiken bedarf der Zustimmung einer vorgesetzten Person oder Stelle.
 Art. 22
+1 Das
 
 Verantwortung des obersten Geschäftsführungsorgans
 
-1 Das oberste Geschäftsführungsorgan oder mindestens eines seiner Mitglieder ent-
+oberste Geschäftsführungsorgan oder mindestens eines seiner Mitglieder
+entscheidet über:
 
-scheidet über:
+10
+
+EBK-Geldwäschereiverordnung
+
+955.022
+
 a.
 
 die Aufnahme von Geschäftsbeziehungen mit politisch exponierten Personen
@@ -602,22 +762,15 @@ die Anordnung regelmässiger Kontrollen aller Geschäftsbeziehungen mit
 erhöhten Risiken und ihrer Überwachung und Auswertung.
 
 2 Finanzintermediäre mit einem sehr umfangreichen Vermögensverwaltungsgeschäft
+
 und mehrstufigen hierarchischen Strukturen können diese Verantwortung der Leitung einer Unternehmenseinheit übertragen.
 
-8
-
-EBK Geldwäschereiverordnung
-
-955.022
-
 6. Abschnitt: Dokumentationspflichten
-Art. 23
-
-Verfügbarkeit von Informationen
-
+Art. 2319
 Der Finanzintermediär organisiert seine Dokumentation so, dass er in der Lage ist,
-den Strafverfolgungsbehörden oder anderen berechtigten Stellen innert angemessener Frist unter Beilage der nötigen Dokumente Auskunft darüber zu geben, ob ein
-Unternehmen oder eine Person:
+den Strafverfolgungsbehörden oder anderen berechtigten Stellen innert angemessener Frist unter Beilage der nötigen Dokumente Auskunft darüber zu geben, wer
+Auftraggeber eines ausgehenden Zahlungsauftrags ist, und ob ein Unternehmen oder
+eine Person:
 a.
 
 Vertragspartei oder wirtschaftlich Berechtigter ist;
@@ -633,45 +786,45 @@ eine dauernde Vollmacht über ein Konto oder Depot besitzt, soweit sie nicht
 bereits aus einem öffentlichen Register ersichtlich ist.
 
 7. Abschnitt:
-Verhalten bei Hinweisen auf Geldwäscherei und Verbindungen
-zu terroristischen Organisationen
-Art. 24
-
-Meldung bei Aufnahme von Geschäftsbeziehungen
-
-Bricht der Finanzintermediär Verhandlungen zur Aufnahme einer Geschäftsbeziehung wegen eines offensichtlich begründeten Verdachts auf Geldwäscherei oder auf
-eine Verbindung zu einer terroristischen oder anderen kriminellen Organisation ab,
-so erstattet er unverzüglich eine Meldung an die Meldestelle für Geldwäscherei.
-Art. 25
-
-Verbindungen zu einer terroristischen Organisation
-
-Weist die Abklärung des Hintergrundes ungewöhnlicher Transaktionen auf eine
-Verbindung zu einer terroristischen Organisation hin, so erstattet der Finanzintermediär unverzüglich eine Meldung an die Meldestelle für Geldwäscherei.
+Verhalten bei Hinweisen auf Geldwäscherei und
+Terrorismusfinanzierung20
+Art. 24 und 2521
 Art. 26
 
 Verhalten bei fehlender Behördenverfügung
 
 Erhält der Finanzintermediär nach einer Meldung von den Strafverfolgungsbehörden
 innerhalb der gesetzlichen Frist von fünf Bankwerktagen keine Verfügung, welche
-die Sperre der Vermögenswerte aufrechterhält, kann er nach eigenem Ermessen entscheiden, ob und in welchem Rahmen er die Geschäftsbeziehung weiterführen will.
-Art. 27
+die Sperre der Vermögenswerte aufrechterhält, kann er nach eigenem Ermessen
+entscheiden, ob und in welchem Rahmen er die Geschäftsbeziehung weiterführen
+will.
 
-Zweifelhafte Geschäftsbeziehungen und Melderecht
+19
+20
+21
 
-1 Hat ein Finanzintermediär keinen begründeten Verdacht auf Geldwäscherei, aber
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Aufgehoben durch Ziff. I der V der EBK vom 20. Dez. 2007, mit Wirkung seit
+1. Juli 2008 (AS 2008 2017).
 
-Wahrnehmungen gemacht, die darauf schliessen lassen, dass Vermögenswerte aus
-einem Verbrechen herrühren, so kann er diese gestützt auf das Melderecht von Arti-
-
-9
+11
 
 955.022
+Art. 27
 
 Geldwäscherei
 
-kel 305ter Absatz 2 des Strafgesetzbuches3 den Strafverfolgungsbehörden und der
-Meldestelle für Geldwäscherei melden.
+Zweifelhafte Geschäftsbeziehungen und Melderecht
+
+1 Hat ein Finanzintermediär keinen begründeten Verdacht auf Geldwäscherei oder
+
+Terrorismusfinanzierung, aber Wahrnehmungen gemacht, die darauf schliessen
+lassen, dass Vermögenswerte aus einem Verbrechen herrühren oder legale Gelder
+für einen kriminellen Zweck missbraucht werden, so kann er diese gestützt auf das
+Melderecht von Artikel 305ter Absatz 2 des Strafgesetzbuches22 den Strafverfolgungsbehörden und der Meldestelle für Geldwäscherei melden.23
 2 Der Finanzintermediär prüft die Ausübung seines Melderechts insbesondere bei
 
 Geschäftsbeziehungen mit bedeutenden Vermögenswerten und dokumentiert das
@@ -682,9 +835,10 @@ Abbruch zweifelhafter Geschäftsbeziehungen
 
 1 Bei zweifelhaften Geschäftsbeziehungen, die der Finanzintermediär mangels eines
 
-begründeten Verdachts auf Geldwäscherei ohne Meldung abbricht, darf er den
-Rückzug bedeutender Vermögenswerte nur in einer Form gestatten, welche allenfalls den Strafverfolgungsbehörden erlaubt, die Spur weiterzuverfolgen («paper
-trail»).
+begründeten Verdachts auf Geldwäscherei oder auf Terrorismusfinanzierung ohne
+Meldung abbricht, darf er den Rückzug bedeutender Vermögenswerte nur in einer
+Form gestatten, welche allenfalls den Strafverfolgungsbehörden erlaubt, die Spur
+weiterzuverfolgen («paper trail»).24
 2 Der Finanzintermediär darf eine zweifelhafte Geschäftsbeziehung nicht abbrechen
 
 oder den Abzug bedeutender Vermögenswerte nicht zulassen, wenn konkrete Anzeichen bestehen, dass behördliche Sicherstellungsmassnahmen unmittelbar bevorstehen.
@@ -700,22 +854,30 @@ Art. 30
 Information der Bankenkommission
 
 Der Finanzintermediär informiert die Bankenkommission über Meldungen an die
-Meldestelle, die Geschäftsbeziehungen mit bedeutenden Vermögenswerten betreffen, oder wenn auf Grund der Umstände anzunehmen ist, dass der Fall, der zur Meldung führte, Auswirkungen auf den Ruf des Finanzintermediärs oder des Finanzplatzes haben könnte.
+Meldestelle, die Geschäftsbeziehungen mit bedeutenden Vermögenswerten betreffen, oder wenn auf Grund der Umstände anzunehmen ist, dass der Fall, der zur
+Meldung führte, Auswirkungen auf den Ruf des Finanzintermediärs oder des
+Finanzplatzes haben könnte.
+
+22
+23
+24
+
+12
+
+SR 311.0
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+Fassung gemäss Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+EBK-Geldwäschereiverordnung
+
+955.022
 
 8. Abschnitt: Revision
 Art. 31
 Die externen Revisionsstellen der Finanzintermediäre sowie der von der Bankenkommission nach Artikel 2 Absatz 2 beaufsichtigten Gruppengesellschaften prüfen
 die Einhaltung dieser Verordnung und nehmen dazu im Revisionsbericht Stellung.
-
-3
-
-10
-
-SR 311.0
-
-EBK Geldwäschereiverordnung
-
-955.022
 
 9. Abschnitt: Schlussbestimmungen
 Art. 32
@@ -726,19 +888,24 @@ Art. 32
 
 6–13, 15 und 17–22 ergebenden Anforderungen nach dieser Verordnung erfüllen.
 Die Bankenkommission kann diese Frist auf begründetes Gesuch hin verlängern.
-2 Die Finanzintermediäre haben bis zum 30. Juni 2004 bestehende Geschäftsbeziehungen mit erhöhten Risiken zu ermitteln und intern zu kennzeichnen. Dazu dürfen
+2 Die Finanzintermediäre haben bis zum 30. Juni 2004 bestehende Geschäftsbezie-
+
+hungen mit erhöhten Risiken zu ermitteln und intern zu kennzeichnen. Dazu dürfen
 sie grundsätzlich auf aktuelle Daten abstellen und brauchen nicht rückwirkend
 Transaktionen zu analysieren.
-3 Die Systeme zur Transaktionsüberwachung nach Artikel 12 dieser Verordnung
+3 Die
+
+Systeme zur Transaktionsüberwachung nach Artikel 12 dieser Verordnung
 brauchen nur Transaktionen zu erfassen, welche nach dem 30. Juni 2004 getätigt
 werden.
+
 4 Die Finanzintermediäre haben die Massnahmen und den Zeitplan zur Umsetzung
+
 dieser Verordnung von ihren externen Revisionsstellen prüfen zu lassen und der
 Bankenkommission bis zum 30. September 2003 Bericht zu erstatten.
-5 Die
+5 Die externen Revisionsstellen haben in ihren Revisionsberichten für das Geschäfts-
 
-externen Revisionsstellen haben in ihren Revisionsberichten für das
-Geschäftsjahr 2004:
+jahr 2004:
 a.
 
 darzustellen, wie die Finanzintermediäre diese Verordnung umgesetzt
@@ -756,32 +923,49 @@ Verordnung der Aufsicht durch die Bankenkommission unterstellen wollen oder auf
 Grund des Rundschreibens 98/1 der Bankenkommission bereits unterstellt sind,
 haben bis zum 30. September 2003 der Bankenkommission ein begründetes Gesuch
 zu stellen. Die Gesuche können zentral durch die Finanzgruppe erfolgen.
+
+13
+
+955.022
+Art. 32a25
+
+Geldwäscherei
+
+Übergangsbestimmung zur Änderung vom 20. Dezember 2007
+
+Die Finanzintermediäre müssen die sich aus den Artikeln 7 und 15 ergebenden
+Anforderungen bis am 1. Januar 2009 erfüllen.
 Art. 33
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2003 in Kraft.
 
-11
+25
+
+14
+
+Eingefügt durch Ziff. I der V der EBK vom 20. Dez. 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2017).
+
+EBK-Geldwäschereiverordnung
 
 955.022
-
-Geldwäscherei
-
 Anhang
 
 Anhaltspunkte für Geldwäscherei
 I. Bedeutung der Anhaltspunkte
 A1
-Die nachfolgend aufgeführten Anhaltspunkte, die auf Geldwäscherei hindeuten können, dienen in erster Linie der Sensibilisierung der Finanzintermediäre. Sie geben
-Hinweise auf Geschäftsbeziehungen oder Transaktionen mit erhöhten Risiken. Die
-einzelnen Anhaltspunkte dürften jeweils für sich allein in der Regel noch keinen
-ausreichenden Verdacht für das Vorliegen einer strafbaren Geldwäschereitransaktion begründen, aber das Zusammentreffen mehrerer dieser Elemente kann auf
-Geldwäscherei hinweisen.
+Die nachfolgend aufgeführten Anhaltspunkte, die auf Geldwäscherei hindeuten
+können, dienen in erster Linie der Sensibilisierung der Finanzintermediäre. Sie
+geben Hinweise auf Geschäftsbeziehungen oder Transaktionen mit erhöhten Risiken. Die einzelnen Anhaltspunkte dürften jeweils für sich allein in der Regel noch
+keinen ausreichenden Verdacht für das Vorliegen einer strafbaren Geldwäschereitransaktion begründen, aber das Zusammentreffen mehrerer dieser Elemente kann
+auf Geldwäscherei hinweisen.
 A2
 Erklärungen des Kunden über die Hintergründe solcher Transaktionen sind auf ihre
 Plausibilität hin zu überprüfen. Wesentlich ist dabei, dass nicht jede Erklärung des
-Kunden (z.B. steuerliche oder devisenrechtliche Beweggründe) unbesehen akzeptiert werden kann.
+Kunden (z.B. steuerliche oder devisenrechtliche Beweggründe) unbesehen akzeptiert
+werden kann.
 
 II. Allgemeine Anhaltspunkte
 Besondere Risiken im Hinblick auf Geldwäscherei beinhalten Transaktionen:
@@ -796,15 +980,16 @@ oder diese Geschäftsstelle für seine Geschäfte ausgewählt hat;
 A6
 die dazu führen, dass ein bisher weitgehend inaktives Konto sehr aktiv wird, ohne
 dass hierfür ein plausibler Grund ersichtlich ist;
-A7
-die sich mit den Kenntnissen und Erfahrungen des Finanzintermediärs über den
-Kunden und über den Zweck der Geschäftsbeziehung nicht vereinbaren lassen.
-12
 
-EBK Geldwäschereiverordnung
+15
 
 955.022
 
+Geldwäscherei
+
+A7
+die sich mit den Kenntnissen und Erfahrungen des Finanzintermediärs über den
+Kunden und über den Zweck der Geschäftsbeziehung nicht vereinbaren lassen.
 A8
 Sodann ist grundsätzlich jeder Kunde verdächtig, welcher dem Finanzintermediär
 falsche oder irreführende Auskünfte erteilt oder ihm ohne plausiblen Grund für die
@@ -836,12 +1021,11 @@ A15
 Mehrmaliger Abschluss von Kassageschäften knapp unterhalb der Identifikationslimite;
 A16
 Erwerb von Inhaberpapieren mittels physischer Lieferung.
+16
 
-13
+EBK-Geldwäschereiverordnung
 
 955.022
-
-Geldwäscherei
 
 2. Bankkonti und -depots
 A17
@@ -855,7 +1039,8 @@ Konti mit starken Kontobewegungen, obwohl diese Konti normalerweise nicht oder
 nur wenig benützt werden;
 A20
 Wirtschaftlich unsinnige Struktur der Geschäftsbeziehungen eines Kunden zur Bank
-(grosse Anzahl Konti beim gleichen Institut, häufige Verschiebungen zwischen verschiedenen Konti, übertriebene Liquiditäten usw.);
+(grosse Anzahl Konti beim gleichen Institut, häufige Verschiebungen zwischen
+verschiedenen Konti, übertriebene Liquiditäten usw.);
 A21
 Stellung von Sicherheiten (Pfänder, Bürgschaften) durch der Bank unbekannte
 Dritte, welche in keiner erkennbar engen Beziehung zum Kunden stehen und für
@@ -875,14 +1060,14 @@ A27
 Bareinzahlungen einer grossen Anzahl verschiedener Personen auf ein einzelnes
 Konto;
 
-14
-
-EBK Geldwäschereiverordnung
+17
 
 955.022
 
+Geldwäscherei
+
 A28
-Unerwartete Rückzahlung eines notleidenden Kredites ohne glaubwürdige Erklärung;
+Unerwartete Rückzahlung eines Not leidenden Kredites ohne glaubwürdige Erklärung;
 A29
 Verwendung von Pseudonym- oder Nummernkonti für die Abwicklung kommerzieller Transaktionen von Handels-, Gewerbe- oder Industriebetrieben;
 A30
@@ -897,7 +1082,8 @@ Treuhänderisches Halten von Beteiligungen an nicht börsenkotierten Gesellschaf
 in deren Tätigkeit die Bank keinen Einblick nehmen kann.
 4. Andere
 A33
-Versuch des Kunden, den vom Finanzintermediär angestrebten persönlichen Kontakt zu vermeiden.
+Versuch des Kunden, den vom Finanzintermediär angestrebten persönlichen Kontakt
+zu vermeiden.
 
 IV. Besonders verdächtige Anhaltspunkte
 A34
@@ -909,11 +1095,11 @@ die Vermögenswerte sogleich wieder beim gleichen Institut hinterlegt wurden;
 A36
 Wunsch des Kunden, Zahlungsaufträge unter Angabe eines unzutreffenden Auftraggebers auszuführen;
 
-15
+18
+
+EBK-Geldwäschereiverordnung
 
 955.022
-
-Geldwäscherei
 
 A37
 Wunsch des Kunden, dass gewisse Zahlungen nicht über seine Konti, sondern über
@@ -923,4 +1109,10 @@ Wunsch des Kunden, der wirtschaftlichen Realität nicht entsprechende Kreditdeck
 A39
 Strafverfahren gegen den Kunden des Finanzintermediärs wegen Verbrechen, Korruption oder Missbrauches öffentlicher Gelder.
 
-16
+19
+
+955.022
+
+20
+
+Geldwäscherei
