@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.133"
 title: "Verordnung über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105161/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/105167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20112"
 format: "pdf"
 ---
@@ -31,52 +31,61 @@ Gesundheits- und Fürsorgedirektion.
 Art. 2
 Zusammensetzung
 1 Die Kommission besteht aus höchstens siebzehn Mitgliedern.
-2 Sie setzt sich wie folgt zusammen:
+2 Sie setzt sich wie folgt zusammen: [Absatz 2 Fassung vom 2. 4. 2008]
 
 a
 
-zwei Ärztinnen oder Ärzte,
+Gesundheits- und Fürsorgedirektorin oder Gesundheits- und Fürsorgedirektor als Präsidentin
+oder als Präsident,
 
 b
 
-eine Apothekerin oder ein Apotheker,
+zwei Ärztinnen oder Ärzte,
 
 c
 
-je eine Vertreterin oder ein Vertreter der Suchtprävention, der ambulanten und der stationären
-Betreuung und Behandlung Suchtkranker,
+eine Apothekerin oder ein Apotheker,
 
 d
 
-je eine Vertreterin oder ein Vertreter der Justiz-, Gemeinde- und Kirchendirektion und der Polizeiund Militärdirektion,
+je eine Vertreterin oder ein Vertreter der Gesundheitsförderung/ Suchtprävention, der
+ambulanten und der stationären Betreuung und Behandlung Suchtkranker,
 
 e
 
-vier Angehörige des Grossen Rates aus verschiedenen Parteien.
+je eine Vertreterin oder ein Vertreter der Justiz-, Gemeinde- und Kirchendirektion und der Polizeiund Militärdirektion,
+
+f
+
+vier Mitglieder des Grossen Rates aus verschiedenen Parteien,
+
+g
+
+Amtsvorsteherin oder Amtsvorsteher des Sozialamts.
 
 3 Die übrigen Mitglieder der Kommission sollen Kreisen angehören, die sich intensiv mit
 
 Gesundheitsförderungs- und Suchtfragen befassen.
-Art. 3
-Ernennung
-1 Der Regierungsrat ernennt die Präsidentin oder den Präsidenten und die Kommissionsmitglieder auf
+Art. 3 [Fassung vom 2. 4. 2008]
+Ernennung und Konstituierung
+1 Der Regierungsrat ernennt die Kommissionsmitglieder auf Antrag der Gesundheits- und
 
-Antrag der Gesundheits- und Fürsorgedirektion für eine Amtsdauer von vier Jahren.
-2 Das Präsidium kann auch als Kopräsidium ausgestaltet werden.
-3 Die Vizepräsidentin oder der Vizepräsident wird durch die Kommission bestimmt.
+Fürsorgedirektion für eine Amtsdauer von vier Jahren.
+2 Die Kommission konstituiert sich selbst.
+3 Das Vizepräsidium kann mit zwei Personen besetzt werden.
 
 Art. 4
 Sitzungen
 1 Die Präsidentin oder der Präsident beruft die Kommission zu Sitzungen ein, so oft es die Geschäfte
 
 erfordern, jedoch mindestens vier Mal pro Jahr.
+
 2 Dringende Geschäfte und Geschäfte von geringer Bedeutung können auf dem Zirkulationsweg erledigt
 
 werden.
 3 Die Gesundheits- und Fürsorgedirektion kann jederzeit die Durchführung einer Kommissionssitzung
 
 verlangen.
-
 Art. 5
 Arbeitsgruppen
 Die Kommission kann Arbeitsgruppen bilden und ihnen bestimmte Aufgaben zuteilen. Die Arbeitsgruppen
@@ -169,3 +178,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 19.9.2007 V
 BAG 07–98, in Kraft am 1. 1. 2008
+Änderungen
+2.4.2008 V
+BAG 08–41, in Kraft am 1. 7. 2008
