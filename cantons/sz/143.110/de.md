@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.110"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82912/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16795"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Der Regierungsrat stellt die rechtmässige, zweckmässige und leistungsfähige
 Tätigkeit der kantonalen Verwaltung sicher.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -126,7 +126,8 @@ Nach einer Ersatzwahl bestimmt der Regierungsrat den Amtsantritt des neugewählt
 
 Verteilung der Departemente
 
-Zu Beginn jeder Amtsperiode überträgt der Regierungsrat jedem seiner Mitglieder die Leitung eines Departementes und bezeichnet er für jeden Departementsvorsteher einen Stellvertreter.
+Zu Beginn jeder Amtsperiode überträgt der Regierungsrat jedem seiner Mitglieder die Leitung eines Departementes und bezeichnet er für jeden
+Departementsvorsteher einen Stellvertreter.
 1
 
 2
@@ -153,6 +154,7 @@ Die Sitzungen des Regierungsrates sind nicht öffentlich.
 
 Leitung
 
+1
 Der Landammann leitet die Verhandlungen des Regierungsrates und vertritt ihn
 nach aussen.
 2
@@ -162,7 +164,6 @@ genommen sowie zweckmässig und beförderlich erledigt werden.
 Ist der Landammann verhindert, tritt der Landesstatthalter, und wenn auch
 dieser verhindert ist, das amtsälteste Mitglied des Regierungsrates an seine
 Stelle.
-1
 
 § 13
 
@@ -199,7 +200,7 @@ Ausfertigung der Beschlüsse.
 Die Beschlüsse werden den Beteiligten durch Protokollauszug mitgeteilt. Die
 Öffentlichkeit wird über Beschlüsse von allgemeinem Interesse informiert.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -254,11 +255,11 @@ Bestand
 Es bestehen folgende Departemente:
 a) das Departement des Innern;
 b) das Volkswirtschaftsdepartement;
-c) das Erziehungsdepartement;
-d) das Justizdepartement;
-e) das Militär- und Polizeidepartement;
-f) das Finanzdepartement;
-g) das Baudepartement.
+c) das Bildungsdepartement;
+d) das Sicherheitsdepartement;
+e) das Finanzdepartement;
+f) das Baudepartement;
+g) das Umweltdepartement.
 4
 
 143.110
@@ -316,7 +317,7 @@ Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten
 oder an private Organisationen übertragen werden. Unselbständige Anstalten
 werden einem Departementsvorsteher unterstellt, selbständige Anstalten zugeordnet.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -392,7 +393,7 @@ Die Departementsvorsteher erlassen für die ihnen unterstellten Verwaltungseinhe
 Aufhebung bisherigen Rechts
 
 Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März
-1968 8 wird mit Inkrafttreten dieser Verordnung aufgehoben.
+19688 wird mit Inkrafttreten dieser Verordnung aufgehoben.
 § 31
 
 Inkrafttreten
@@ -406,7 +407,8 @@ Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.9
 
 1
 GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998
-(Geschäftsordnung KR, GS 19-323) und vom 28. März 2007 (Umsetzung NFA, GS 21-115a).
+(Geschäftsordnung KR, GS 19-323), vom 28. März 2007 (Umsetzung NFA, GS 21-115a) und
+vom 28. März 2007 (Departementsreform, GS 21-116).
 2
 Abs. 1 Bst. d neu eingefügt am 28. März 2007; bisherige Bst. d-f werden zu Bst. e-g.
 3
@@ -416,16 +418,17 @@ Neu eingefügt am 28. März 2007.
 5
 Abs. 1 in der Fassung vom 29. Januar 1992.
 6
-Bst. b in der Fassung vom 29. Januar 1992.
+Fassung vom 28. März 2007.
 7
 Abs. 2 in der Fassung vom 29. Januar 1992.
 8
 GS 15-477, 16-242.
 9
 1. Januar 1987 (GS 17-625). Änderungen vom 29. Januar 1992 sind am 1. Juli 1992, vom
-16. September 1998 am 1. Dezember 1998 (Abl 1998 1332) und vom 28. März 2007 am 1.
-Januar 2008 (Abl 2007 2398) in Kraft getreten.
+16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 28. März 2007 (Umsetzung
+NFA) am 1. Januar 2008 (Abl 2007 2398) und vom 28. März 2007 (Departementsreform) am 1.
+Juli 2008 (Abl. 2007 614) in Kraft getreten.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
