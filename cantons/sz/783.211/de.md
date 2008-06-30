@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "783.211"
 title: "Verordnung über den Bau und Betrieb von Luftseilbahnen"
 lang: "de"
-version: "1944-05-22"
-source: "https://www.lexfind.ch/tolv/82468/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16725"
 format: "pdf-layout"
 ---
@@ -105,9 +105,9 @@ Für den Personenverkehr sind Umlaufseilbahnen verboten.
 
 Die Kosten des Bewilligungsverfahrens trägt der Gesuchsteller.
 
-###### § 14 Aufsichtsbeamter
+###### § 14[^5] Aufsicht
 
-Aufsichtsbeamter für die Seilbahnen ist der Kantonsingenieur. Er kann nötigenfalls einen Fachmann für Luftseilbahnen beiziehen.
+Die Aufsicht für die Seilbahnen hat das Amt für öffentlichen Verkehr inne. Es kann nötigenfalls einen Fachmann für Luftseilbahnen beiziehen.
 
 ###### § 15 Haftung
 
@@ -121,9 +121,11 @@ Standseilbahnen, das sind Drahtseilbahnen auf Geleisen, unterstehen, sofern sie 
 
 ###### § 17 Veröffentlichung
 
-Diese Verordnung tritt sofort in Kraft. Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt sofort in Kraft.[^6] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 11-268 mit Abänderungen vom 18. Dezember 1939 (GS 12-139) und vom 22. Mai 1944 (GS 12-369).
+[^1]: GS 11-268 mit Abänderungen vom 18. Dezember 1939 (GS 12-139), vom 22. Mai 1944 (GS 12-369) und vom 17. Juni 2008 (GS 22-22ah).
 [^2]: Aufgehoben durch Regierungsratsbeschluss vom 22. Mai 1944.
 [^3]: Fassung vom 18. Dezember 1939.
 [^4]: Fassung vom 18. Dezember 1939.
+[^5]: Fassung vom 17. Juni 2008.
+[^6]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
