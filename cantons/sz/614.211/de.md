@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "614.211"
 title: "Reglement über die kantonalen Spezialdienste der Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83223/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16850"
 format: "pdf-layout"
 ---
@@ -21,53 +21,43 @@ beschliesst:
 
 # I. Allgemeines
 
-###### § 1 Unterstellung
+###### § 1[^4] Unterstellung
 
-<sup>1</sup> Der Schulpsychologische Beratungsdienst, der Dienst für Sonderschulung sowie der Logopädische Dienst sind dem Erziehungsdepartement zugeordnet und dem Amt für Schuldienste unterstellt.
+<sup>1</sup> Die Abteilung Schulpsychologie und die Abteilung Logopädie sind dem Bildungsdepartement zugeordnet und dem Amt für Volksschulen und Sport unterstellt.
 
 <sup>2</sup> Der Schulgesundheitsdienst ist dem Departement des Innern zugeordnet. Er ist administrativ und fachlich dem Kantonsärztlichen Dienst unterstellt.
 
-###### § 2 Anmeldung
+###### § 2[^5] Anmeldung
 
-<sup>1</sup> Zur Anmeldung beim Schulpsychologischen Beratungsdienst, beim Dienst für Sonderschulung oder beim Logopädischen Dienst berechtigt sind:
+<sup>1</sup> Zur Anmeldung bei der Abteilung Schulpsychologie oder bei der Abteilung Logopädie berechtigt sind:
 
-- − Erziehungsberechtigte;
-- − Lehrpersonen, Ärzte und Ärztinnen, Schul- und Vormundschaftsbehörden.
+- - Erziehungsberechtigte;
+- - Lehrpersonen, Ärzte und Ärztinnen, Schul- und Vormundschaftsbehörden.
 
 <sup>2</sup> Die Einwilligung der Erziehungsberechtigten ist Voraussetzung für die Anmeldung eines Kindes. Verweigern diese die Zustimmung, kann die Schulbehörde eine Begutachtung anordnen.
 
-###### § 3 Kosten
+###### § 3[^6] Kosten
 
-<sup>1</sup> Die Dienstleistungen der Spezialdienste sind unentgeltlich.
-
-<sup>2</sup> Beiträge der Invalidenversicherung an das Sprachheilwesen fallen an den Kanton.
+Die Dienstleistungen der Spezialdienste sind unentgeltlich.
 
 # II. Aufgaben
 
-###### § 4 Schulpsychologischer Beratungsdienst
+###### § 4[^7] Schulpsychologie
 
-Der Schulpsychologische Beratungsdienst erfüllt in Zusammenhang mit Kindern und Jugendlichen mit besonderen Bedürfnissen folgende Aufgaben:
+Die Abteilung Schulpsychologie erfüllt in Zusammenhang mit Kindern und Jugendlichen mit besonderen Bedürfnissen folgende Aufgaben:
 
-- a) Beratung von Schülerinnen und Schülern, Erziehungsberechtigten, Lehrpersonen, Schul- und Vormundschaftsbehörden, sowie weiteren an Entwicklung und Förderung beteiligten Fachpersonen und Institutionen;
+- a) Beratung von Schülerinnen und Schülern, Erziehungsberechtigten, Lehrpersonen, Schul- und Vormundschaftsbehörden, sowie weiteren an Entwicklung und Förderung beteiligten Fachpersonen und Institutionen in schulpsychologischen und behinderungsspezifischen Fragen;
 - b) Diagnostik, Begleitung und Koordination;
-- c) Schulpsychologische Abklärungen und schulische Standortbestimmungen;
+- c) schulpsychologische Abklärungen und schulische Standortbestimmungen; Abklärungen und Begutachtungen bei Kindern mit speziellem, behinderungsbedingtem Förderbedarf im Alter von vier bis zwanzig Jahren;
 - d) Empfehlungen betreffend schulische, sonderschulische, sonderpädagogische, sozialpädagogische und therapeutische Massnahmen
-- e) Antragstellung an Schulträger.
+- e) Einleitung und Begleitung von Sonderschulung;
+- f) Antragstellung an das Amt und an die Schulträger.
 
-###### § 5 Dienst für Sonderschulung
+###### § 5[^8]
 
-Der Dienst für Sonderschulung erfüllt folgende Aufgaben:
+###### § 6[^9] Logopädie
 
-- a) Abklärungen und Begutachtungen bei Kindern mit speziellem, behinderungsbedingtem Förderbedarf im Alter von vier bis zwanzig Jahren;
-- b) Beratung und Begleitung von Erziehungsberechtigten, Lehrpersonen, Schul- und Vormundschaftsbehörden und Institutionen bei behinderungsspezifischen schul- und entwicklungsbedingten Fragen;
-- c) Einleitung und Begleitung von Sonderschulung in inner- und ausserkantonalen, öffentlichen oder privaten Institutionen; interne oder externe Platzierungen;
-- d) Einleitung und Begleitung von integrierter Sonderschulung im Rahmen der Volksschule;
-- f) Empfehlung betreffend schulischer, sonderschulischer, sonderpädagogischer, sozialpädagogischer und therapeutischer Massnahmen;
-- g) Antragstellung an das Amt.
-
-###### § 6 Logopädischer Dienst
-
-<sup>1</sup> Der Logopädische Dienst erfüllt folgende Aufgaben:
+<sup>1</sup> Die Abteilung Logopädie erfüllt folgende Aufgaben:
 
 - a) Durchführung der Abklärung, Diagnose-Stellung und Therapie bei Kindern mit Sprach- Sprech- und Stimmstörungen, sowie Störungen der Schriftsprache;
 - b) Beratung von Erziehungsberechtigten, weiteren Bezugspersonen, Fachpersonen im Vorschul- und Schulbereich sowie Behörden und Institutionen bei Fragen zur Prävention und Rehabilitation der sprachlichen Kommunikationsfähigkeit;
@@ -94,13 +84,13 @@ Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig 
 
 # III. Personalrecht
 
-###### § 9 Grundsatz
+###### § 9[^10] Grundsatz
 
-<sup>1</sup> Für die Angestellten der Spezialdienste gilt das Personalrecht für das Kantonspersonal mit Ausnahme des Logopädischen Dienstes.
+<sup>1</sup> Für die Angestellten der Abteilung Schulpsychologie und des Schulgesundheitsdienstes gilt das Personalrecht für das Kantonspersonal.
 
-<sup>2</sup> Für die Angestellten des Logopädischen Dienstes und des Legasthenie- und Dyskalkulietherapeutischen Dienstes (Therapiepersonal) gilt das Personalrecht für die Lehrpersonen an der Volksschule, soweit dieses Reglement keine abweichenden Bestimmungen enthält.
+<sup>2</sup> Für die Angestellten der Abteilung Logopädie und des Legasthenie- und Dyskalkulietherapeutischen Dienstes (Therapiepersonal) sowie für das Therapiepersonal an den kantonalen Sonderschulen gilt das Personalrecht für die Lehrpersonen an der Volksschule, soweit dieses Reglement keine abweichenden Bestimmungen enthält.
 
-###### § 10[^4] Arbeitsverhältnis – a) Anstellungsbehörde
+###### § 10[^11] Arbeitsverhältnis – a) Anstellungsbehörde
 
 <sup>1</sup> Zwischen dem Kanton und den Therapeutinnen/Therapeuten wird ein öffentlich-rechtliches vertragliches Arbeitsverhältnis begründet. Es ist in der Regel unbefristet.
 
@@ -112,19 +102,19 @@ Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig 
 
 <sup>2</sup> Der Erziehungsrat entscheidet über die Anerkennung von Ausbildungsgängen und Diplomen; er berücksichtigt allfällige Richtlinien des Bundesamtes für Sozialversicherung.
 
-###### § 12 Beruflicher Auftrag – a) Legasthenietherapeutischer Dienst
+###### § 12[^12] Beruflicher Auftrag – a) Legasthenietherapeutischer Dienst
 
 Die Tätigkeit beim Legasthenietherapeutischen Dienst umfasst folgende Aufgaben:
 
-- a) Behandlung von Störungen der geschriebenen Sprache nach Zuweisung durch den Schulpsychologischen Beratungsdienst;
+- a) Behandlung von Störungen der geschriebenen Sprache nach Zuweisung durch die Abteilung Schulpsychologie;
 - b) Erteilen von Informationen über den Therapieverlauf an die zuweisende Stelle;
 - c) fachliche und persönliche Weiterbildung in allen relevanten Tätigkeitsbereichen.
 
-###### § 13 b) Dyskalkulietherapeutischer Dienst
+###### § 13[^13] b) Dyskalkulietherapeutischer Dienst
 
 Die Tätigkeit beim Dyskalkulietherapeutischen Dienst umfasst folgende Aufgaben:
 
-- a) Behandlung von Störungen des Rechnens nach Zuweisung durch den Schulpsychologischen Beratungsdienst;
+- a) Behandlung von Störungen des Rechnens nach Zuweisung durch die Abteilung Schulpsychologie;
 - b) Erteilen von Informationen über den Therapieverlauf an die zuweisende Stelle;
 - c) fachliche und persönliche Weiterbildung in allen relevanten Tätigkeitsbereichen.
 
@@ -147,9 +137,9 @@ Die Arbeitszeit des voll beschäftigten Therapiepersonals setzt sich zusammen au
 
 Die Therapeutinnen und Therapeuten werden bei der Anstellung in eine Lohnklasse (§ 35 Abs. 1 PBVL) eingereiht. Massgebend für die Einreihung sind die Richtpositionen im Anhang dieses Erlasses.
 
-###### § 17 Leitungsfunktion
+###### § 17[^14] Leitungsfunktion
 
-Für die Leitungsfunktion beim Logopädischen Dienst wird eine Zulage auf das Gehalt für Logopädietherapie (§ 35 Abs. 1 PBVL) ausgerichtet.
+Für die Leitungsfunktion bei der Abteilung Logopädie wird eine Zulage auf das Gehalt für Logopädietherapie (§ 35 Abs. 1 PBVL) ausgerichtet.
 
 ###### § 18 Arbeitsfreie Tage
 
@@ -173,17 +163,17 @@ Für das vom Kanton angestellte Therapiepersonal gilt die gleiche Spesenregelung
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 22 Dyskalkulie- und Legasthenietherapie
+###### § 22[^15] Dyskalkulie- und Legasthenietherapie
 
-Solange der Kanton die Dyskalkulie- und Legasthenietherapie im bisherigen Rahmen anbietet, unterstehen die Legasthenie- und Dyskalkulietherapeutinnen und -therapeuten dem Schulpsychologischen Beratungsdienst.
+Solange der Kanton die Dyskalkulie- und Legasthenietherapie im bisherigen Rahmen anbietet, unterstehen die Legasthenie- und Dyskalkulietherapeutinnen und -therapeuten der Abteilung Schulpsychologie.
 
 ###### § 23 Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantonalen Therapiedienste an den Volksschulen vom 10. Dezember 2002[^5] aufgehoben.
+Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantonalen Therapiedienste an den Volksschulen vom 10. Dezember 2002[^16] aufgehoben.
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2006 in Kraft.[^6]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2006 in Kraft.[^17]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -226,9 +216,20 @@ Ausbildung:
 - − Diplom für Psychomotorik-Therapie
 - − Diplom für Ergotherapie
 
-[^1]: GS 21-76 mit Änderung vom 4. Dezember 2007 (VVzPBV; GS 21-155c).
+[^1]: GS 21-76 mit Änderungen vom 4. Dezember 2007 (VVzPBV; GS 21-155c) und vom 17. Juni 2008 (GS 22-14).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 612.110.
-[^4]: Abs. 2 in der Fassung vom 4. Dezember 2007.
-[^5]: GS 20-348.
-[^6]: Abl 2006 1068. Änderung vom 4. Dezember 2007 ist am 1. Januar 2008 in Kraft getreten (Abl 2007 2387).
+[^4]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^5]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^6]: Abs. 2 aufgehoben am 17. Juni 2008.
+[^7]: Überschrift, Einleitung, Bst. a, c, e und f (neu) in der Fassung vom 17. Juni 2008.
+[^8]: Aufgehoben am 17. Juni 2008.
+[^9]: Überschrift und Einleitung von Abs. 1 in der Fassung vom 17. Juni 2008.
+[^10]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+[^11]: Abs. 2 in der Fassung vom 4. Dezember 2007.
+[^12]: Bst. a in der Fassung vom 17. Juni 2008.
+[^13]: Bst. a in der Fassung vom 17. Juni 2008.
+[^14]: Fassung vom 17. Juni 2008.
+[^15]: Fassung vom 17. Juni 2008.
+[^16]: GS 20-348.
+[^17]: Abl 2006 1068; Änderungen vom 4. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2387) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1327) in Kraft getreten.
