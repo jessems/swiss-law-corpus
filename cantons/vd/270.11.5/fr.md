@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires en matière civile"
 lang: "fr"
-version: "2008-04-15"
-source: "https://www.lexfind.ch/tolv/105347/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/105409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "pdf"
 ---
 
-Adopté le 04.12.1984, entrée en vigueur le 01.01.1985 - Etat au 01.09.2007 (en vigueur)
+Adopté le 04.12.1984, entrée en vigueur le 01.01.1985 - Etat au 01.07.2008 (en vigueur)
 
 TARIF
 des frais judiciaires en matière civile
@@ -84,9 +84,14 @@ Montant de l'émolument
 a) Selon la valeur
 aa) Principe
 1
-Lorsqu'un émolument est fixé d'après la valeur litigieuse, celle-ci se détermine, sous réserve de dispositions sp¿ciales :
-a. en première instance, pour toutes les parties, par l'addition de leurs conclusions, à moins que celles-ci ne s'excluent;
-b. en seconde instance, pour chaque recourant, par le montant de ses prétentions qui restent litigieuses.
+Lorsqu'un émolument est fixé d'après la valeur litigieuse, celle-ci se détermine, sous réserve de dispositions spéciales :
+a.
+b.
+
+en première instance, pour toutes les parties, par l'addition de leurs conclusions, à moins que celles-ci ne
+s'excluent ;
+en seconde instance, pour chaque recourant, par le montant de ses prétentions qui restent litigieuses.
+
 2
 
 Lorsqu'un recours ne porte que sur des dépens, le montant des dépens contesté, le cas échéant supputé, tient lieu de valeur
@@ -95,15 +100,15 @@ ab) Modification des conclusions
 Art. 7
 1
 Il est tenu compte de l'augmentation des conclusions.
-2
-
-Il n'est tenu compte de leur réduction que si celle-ci intervient avant l'audience préliminaire, la suppression de cette
-audience ou la première audience en procédure sommaire.
 
 270.11.5
 
 T. frais judiciaires en matière civile
 
+2
+
+Il n'est tenu compte de leur réduction que si celle-ci intervient avant l'audience préliminaire, la suppression de cette
+audience ou la première audience en procédure sommaire.
 ac) Appréciation de la valeur
 Art. 8
 1
@@ -379,11 +384,15 @@ Art. 38 5, 20
 …
 
 Art. 39
-Défaut de toutes les parties 22
+Défaut de toutes les parties 20, 22
 1
 Lorsque toutes les parties font défaut à une audience, celles-ci sont condamnées solidairement à payer :
-a. en procédure sommaire ou de mesures provisionnelles : 80 francs
-b. en procédure ordinaire ou de conciliation hors compétence : 200 francs.
+a.
+b.
+
+en procédure sommaire ou de mesures provisionnelles : 80 francs
+en procédure ordinaire ou de conciliation hors compétence : 200 francs.
+
 Art. 39a
 Cause perdant son objet 20
 1
@@ -399,15 +408,13 @@ Témoins 21
 1
 L'article 180 s'applique par analogie.
 
+JUSTICES DE PAIX 22
+
 SECTION II
+Art. 40 20
 
-JUSTICE DE PAIX
+…
 
-Art. 40
-Préavis 20
-1
-Pour un préavis ou une requête au juge du divorce en faveur du mineur sous autorité parentale (art. 156 et 157 CC) : 10 à
-20 francs.
 Art. 41
 Adoption 20
 1
@@ -417,11 +424,17 @@ Pour un préavis sur une demande d'adoption (art. 422, ch. 1 CC A) : 100 francs.
 Pour l'enregistrement d'un consentement à l'adoption ou pour une décision faisant abstraction de ce consentement (art.
 265a et 265c CC) : 50 francs.
 Art. 42
-Protection des mineurs et autorité parentale{15} 20, 22
 1
-a. Pour un prononcé en matière de protection de l’enfant (art. 307, 308, 310, al. 1 et 3, 313 et 325 CC A) ou proposant le
-retrait de l’autorité parentale (art. 311, al. 1 CC) : 200 à 500 francs ;
-b. pour
+
+a.
+b.
+c.
+d.
+
+Protection des mineurs et autorité parentale 15, 20, 22
+Pour un prononcé en matière de protection de l’enfant (art. 307, 308, 310, al. 1 et 3, 313 et 325 CC A) ou
+proposant le retrait de l’autorité parentale (art. 311, al. 1 CC) : 200 à 500 francs ;
+pour
 un
 prononcé
 selon
@@ -434,11 +447,17 @@ alinéa
 2,
 311,
 alinéa 2, 312, 318, 320 à 322 et 324 CC : 200 à 500 francs ;
-c. pour la fixation, la modification ou la suppression d’un droit aux relations personnelles, à l’information et aux
-renseignements (art. 134, al. 4, 179, al. 1, 274, 274a et 275a CC) : 200 à 500 francs ;
-d. pour un prononcé relatif à l’approbation d’une convention conférant l’autorité parentale conjointe, y compris le cas
-échéant la fixation de la contribution d’entretien envers un enfant (art. 134, al. 3, 287 et 298a, al. 1 CC), ainsi que
-pour un prononcé transférant l’autorité parentale (art.134, al. 3 et 298, al. 2 CC) : 200 à 500 francs.
+pour la fixation, la modification ou la suppression d’un droit aux relations personnelles, à l’information et
+aux renseignements (art. 134, al. 4, 179, al. 1, 274, 274a et 275a CC) : 200 à 500 francs ;
+pour un prononcé relatif à l’approbation d’une convention conférant l’autorité parentale conjointe, y compris
+le cas échéant la fixation de la contribution d’entretien envers un enfant (art. 134, al. 3, 287 et 298a,
+al. 1 CC), ainsi que pour un prononcé transférant l’autorité parentale (art.134, al. 3 et 298,
+al. 2 CC) : 200 à 500 francs.
+
+1
+
+…
+
 Art. 43
 Contribution d'entretien 20
 1
@@ -449,45 +468,50 @@ Biens des mineurs 20
 Pour l'examen et l'approbation des états de biens de mineurs établis par le détenteur de l'autorité parentale (art. 318, al. 2
 et 3 CC A) ou pour l'examen des comptes et rapports fournis en application de l'article 325 CC : 50 francs.
 Art. 45 20
+
+…
+
+Art. 46 4
+
+…
+
+Art. 47 4
+
+…
+
+Art. 48 4
+
+…
+
+Art. 49 4
+
+…
+
+Art. 50
+
+Curatelle, conseil légal et interdiction 20, 22
+Pour un prononcé en matière de curatelle (art. 392, 393 et 439 CC A), y compris la nomination ou la
+libération du curateur ;
+pour un prononcé sur une demande d'interdiction volontaire, de dation volontaire d'un conseil légal ou de
+curatelle volontaire ainsi que sur une demande de mainlevée d'une telle mesure (art. 394, 395,
+438 et 439 CC), y compris la nomination ou la libération du tuteur, conseil légal ou curateur ;
+pour un prononcé en matière d’interdiction ou de dation d’un conseil légal (art. 368 à 371, 395, 431, 433,
+436 et 437 CC), y compris la nomination ou la libération du tuteur ou du conseil légal : 300 à 2'000 francs.
+
 1
 
-Pour le contrôle des états de biens de mineurs, il est dû à l'assesseur délégué : 2 francs jusqu'à 10'000 francs d'avoir net,
-plus 1 franc par tranche ou fraction de 10 000 francs en sus, mais 25 francs au plus.
-Art. 46 4
-Art. 47 4
-Art. 48 4
-Art. 49 4
-Art. 50
-Curatelle, conseil légal et interdiction 20, 22
+a.
+b.
+c.
+
 1
-a. Pour un prononcé en matière de curatelle (art. 392, 393 et 439 CC A), y compris la nomination ou la libération du
-curateur ;
-b. pour un prononcé sur une demande d'interdiction volontaire, de dation volontaire d'un conseil légal ou de curatelle
-volontaire ainsi que sur une demande de mainlevée d'une telle mesure (art. 394, 395, 438 et 439 CC), y compris la
-nomination ou la libération du tuteur, conseil légal ou curateur ;
-c. pour
-un
-prononcé
-en
-matière
-d’interdiction
-ou
-de
-dation
-d’un
-conseil
-légal
-(art. 368 à 371, 395, 431, 433, 436 et 437 CC), y compris la nomination ou la libération du tuteur ou du conseil
-légal : 300 à 2'000 francs.
+
+…
+
 Art. 51
 Mesures provisoires 20
 1
 Pour toute mesure provisoire au sens de l'article 386 CC A: 100 à 500 francs.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
 Art. 52 20
 
 …
@@ -500,6 +524,10 @@ Art. 54 20
 1
 
 Pour la nomination d'un curateur au créancier gagiste inconnu (art. 823 CC A) : 300 francs.
+
+270.11.5
+
+T. frais judiciaires en matière civile
 
 Art. 55
 Changement de représentant du pupille 20, 22
@@ -523,29 +551,20 @@ Art. 58 20, 22
 Pour statuer sur une autre demande d’autorisation concernant la tutelle ou la curatelle, notamment dans les cas prévus aux
 articles 421 et 422 CC A : 100 à 500 francs.
 Art. 59
-Contrôle annuel 20
+Contrôle annuel 20, 24
 1
 Pour le contrôle annuel de la tutelle ou de la curatelle, y compris du rapport prescrit à l'article 103, alinéa 2 LVCC A, et
 pour l'examen et l'approbation des comptes de tutelle ou de curatelle : 1 franc par tranche ou fraction de 1'000 francs, mais
 100 francs au moins et 1'500 francs au plus.
-Art. 60 20
-1
-
-Il est dû à l'assesseur délégué (art. 25 et 30 du règlement concernant l'administration des tutelles et curatelles):
-– pour le contrôle annuel de la tutelle ou de la curatelle, y compris du rapport prescrit par le règlement
-– 2 francs jusqu'à 10'000 francs d'avoir net, plus 2 francs par tranche ou fraction de 10'000 francs en sus, mais 50
-francs au plus;
-– pour l'examen préalable des comptes de tutelles et curatelles
-– 5 francs jusqu'à 10'000 francs d'avoir net, plus 3 francs par tranche ou fraction de 10'000 francs en sus, mais 250
-francs au plus.
+Art. 60 20, 24 …
 Art. 61
-Privation de liberté 20
+Privation de liberté 20, 22
 1
 Pour une ordonnance de placement d'urgence à des fins d'assistance, y compris l'audition de l'intéressé (art. 398b CPC A) :
 150 francs.
 2
 
-Pour une décision en matière de privation de liberté à des fins d'assistance (art.398a CPC A) :150 à 500 francs.
+Pour une décision en matière de privation de liberté à des fins d'assistance (art.398a CPC) :150 à 500 francs.
 
 3
 
@@ -557,24 +576,21 @@ Succession 20
 
 1
 
-– Pour la nomination, la libération ou la révocation d'un administrateur d'office (art. 529 CPC A), suivant l'actif
+Pour la nomination, la libération ou la révocation d'un administrateur d'office (art. 529 CPC A), suivant l'actif
 successoral supputé,
-– pour la suspension ou la révocation d'un exécuteur testamentaire, ainsi que pour trancher les difficultés entre celui-ci et
-les héritiers (art. 530 CPC), suivant l'actif successoral supputé,
-– pour statuer sur une demande d'autorisation ou de directive concernant l'administration d'office, suivant le capital
-intéressé
-,1 franc par tranche ou fraction de 1'000 francs, mais 100 francs au moins et 1'500 francs au plus.
+– pour la suspension ou la révocation d'un exécuteur testamentaire, ainsi que pour trancher les difficultés entre
+celui-ci et les héritiers (art. 530 CPC), suivant l'actif successoral supputé,
+– pour statuer sur une demande d'autorisation ou de directive concernant l'administration d'office, suivant le
+capital intéressé
+1 franc par tranche ou fraction de 1'000 francs, mais 100 francs au moins et 1'500 francs au plus.
+–
+
 Art. 63 20
 1
 
 Pour l'examen et l'approbation des comptes d'une administration d'office : 1 franc par tranche ou fraction de 1'000 francs,
 mais 100 francs au moins et 1'500 francs au plus.
-
-Procédure civile en général
-
 Art. 64 20
-
-270.11.5
 
 …
 
@@ -593,8 +609,13 @@ Art. 65a 20
 Les opérations relatives à l'enquête, ainsi que les décisions ou autorisations en matière tutélaire ou en matière de mesures
 de protection des mineurs concernant des personnes dont les ressources ne suffisent pas pour leur entretien ou celui de leur
 famille, sont exonérées d'émoluments.
+
+Procédure civile en général
+
+270.11.5
+
 Art. 66 8, 15, 20 …
-Art. 67 20
+Art. 67 8, 20
 
 …
 
@@ -645,6 +666,7 @@ Dans les causes en procédure ordinaire, chaque partie paie pour chaque audience
 Pour le jugement :
 – si la valeur litigieuse est égale ou inférieure à 4'000 francs : 210 francs;
 – si la valeur litigieuse est de 4'001 à 7'999 francs 300 francs.
+
 3
 
 En cas d'instruction et de jugement séparé sur une question préjudicielle (art. 328, al. 3 CPC A), l'émolument de jugement
@@ -657,17 +679,17 @@ Art. 73d
 Jugement par défaut 20, 22
 1
 En cas de jugement par défaut, l’émolument de jugement dû par la partie qui a comparu est de :
-– en procédure sommaire : 60 francs ;
-– en procédure ordinaire :
-a. jusqu’à 4'000 francs : 150 francs ;
-b. de 4'001 à 7'999 francs : 210 francs.
+–
+–
+
 2
 
+en procédure sommaire : 60 francs ;
+en procédure ordinaire :
+a. jusqu’à 4'000 francs : 150 francs ;
+b. de 4'001 à 7'999 francs : 210 francs.
+
 L'article 12a est réservé.
-
-270.11.5
-
-T. frais judiciaires en matière civile
 
 Art. 74 1, 10, 16, 20
 …
@@ -675,10 +697,18 @@ Art. 75 20, 21, 22
 1
 
 La partie qui retire sa requête avant la première audience paie :
+a.
+b.
+c.
 
-a. en procédure sommaire ou provisionnelle, ainsi qu'en procédure d'expulsion ou d'exécution forcée : 50 francs ;
-b. en procédure ordinaire : 100 francs ;
-c. pour une requête de conciliation hors compétence ou d'expertise hors procès : 100 francs.
+en procédure sommaire ou provisionnelle, ainsi qu'en procédure d'expulsion ou d'exécution forcée : 50 francs ;
+en procédure ordinaire : 100 francs ;
+pour une requête de conciliation hors compétence ou d'expertise hors procès : 100 francs.
+
+270.11.5
+
+T. frais judiciaires en matière civile
+
 Art. 75a 20, 22
 1
 
@@ -687,6 +717,7 @@ Pour homologuer une transaction ou prendre acte d'un passé expédient, chaque p
 – en procédure ordinaire :
 a. jusqu'à 4'000 francs : 100 francs;
 b. de 4'001 à 7'999 francs : 150 francs.
+
 2
 
 L'émolument comprend le cas échéant la décision sur les dépens.
@@ -735,6 +766,7 @@ Art. 85 10, 16, 20
 Pour des mesures préprovisionnelles, le requérant paie :
 a. en procédure sommaire : 60 francs;
 b. en procédure ordinaire : 100 francs.
+
 Art. 86 20
 
 …
@@ -744,11 +776,6 @@ Art. 86a 20
 
 Il n'est pas dû d'émolument pour les incidents jugés sans motifs, ni dépens, ni recours (art. 151 CPC A), ni pour les
 incidents soulevés d'office par le juge (art. 152 CPC), sous réserve du déclinatoire.
-
-Procédure civile en général
-
-270.11.5
-
 Art. 86b
 Déclinatoire d'office 20, 21, 22
 1
@@ -761,6 +788,11 @@ Art. 87
 Expertise hors procès, constat 5, 10, 20, 22
 1
 Pour une ordonnance de constat d'urgence, le requérant paie : 150 francs.
+
+Procédure civile en général
+
+270.11.5
+
 2
 
 Pour une ordonnance d’expertise hors procès, y compris l’audience en nomination d’expert, le requérant paie :
@@ -831,11 +863,6 @@ Assurances complémentaires à l'assurance-maladie sociale 16, 17
 1
 Les émoluments et débours prévus par le présent tarif ne sont pas perçus auprès des parties dans les causes concernant les
 assurances complémentaires à l'assurance-maladie sociale, sauf à l'égard de la partie téméraire (art. 47, al. 3, LSA A).
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
 Art. 101
 Poursuite et séquestre 9, 17, 20
 1
@@ -843,6 +870,11 @@ Les émoluments et débours relatifs aux opérations accomplies par le juge de p
 poursuite (art. 36 LVLP A) ou comme autorité de séquestre (art. 39 LVLP ) sont fixés par l'ordonnance sur les émoluments
 perçus en application de la loi fédérale sur la poursuite pour dette et la faillite (OELP B) et par tarif cantonal des frais
 judiciaires en matière de poursuite et faillite C.
+
+270.11.5
+
+T. frais judiciaires en matière civile
+
 2
 
 …
@@ -1022,9 +1054,9 @@ Sous-section III
 
 Affaires successorales 20, 22
 
-Art. 124 5, 20
+Art. 124 5, 20 …
 Art. 124a
-Succession ab intestat 20
+Succession ab intestat 20, 22
 1
 Pour une procédure de dévolution successorale relative à des héritiers de la première parentèle, toutes les opérations
 comprises à l'exception des mesures de sûreté et de la remise du certificat d'héritier, l'émolument est de 200 à 400 francs.
@@ -1050,15 +1082,15 @@ la remise du certificat d'héritier, l'émolument est de 400 à 1'200 francs.
 
 T. frais judiciaires en matière civile
 
-Art. 125 5, 20
-Art. 125a 5, 20
+Art. 125 5, 20 …
+Art. 125a 5, 20 …
 Art. 125b
-Mesures de sûretés 20
+Mesures de sûretés 20, 22
 1
 Pour le blocage d’un compte bancaire, postal ou de même nature, il est dû un émolument de 100 francs.
 2
 
-Pour l'apposition de scellés, il est dû un émolument de 100 francs.
+Pour l'apposition de scellés, il est dû un émolument de 150 francs.
 
 3
 
@@ -1083,9 +1115,18 @@ n'est applicable que dans les cas où l'inventaire civil peut être facturé (ar
 Pour la désignation et la mise en oeuvre d'un expert chargé de l'estimation des biens successoraux, il est dû un émolument
 de 100 francs.
 Art. 127 20
+
+…
+
 Art. 128 20
-Art. 129 5, 20
+
+…
+
+Art. 129 5, 20 …
 Art. 130 20
+
+…
+
 Art. 131
 Certificat d'héritier 5, 20, 21
 1
@@ -1122,23 +1163,24 @@ Pour un prononcé sur une demande de restitution du délai pour accepter ou rép
 Art. 134 20, 22
 1
 
-Pour un prononcé constatant l’irrecevabilité d’une répudiation (art. 543 CPC) : 150 francs.
+Pour un prononcé constatant l’irrecevabilité d’une répudiation (art. 543 CPC A) : 150 francs.
 
-Art. 135 5, 20
+Art. 135 5, 20 …
 Art. 136
 1
 
 En cas de répudiation, l'émolument est à la charge de la masse en faillite.
-
-Procédure civile en général
-
-270.11.5
 
 Art. 136a
 Absence 20
 1
 Pour requérir une déclaration d'absence (art. 550 CC A), pour une décision relative aux biens d'un absent (art. 605 et 608
 CPC B) et pour la remise des biens d'un absent, l'émolument est fixé entre 30 et 200 francs par opération.
+
+Procédure civile en général
+
+270.11.5
+
 Art. 136b
 Bénéfice d'inventaire 20
 1
@@ -1181,10 +1223,9 @@ Art. 138 20
 
 Art. 139 10, 20 …
 
-SECTION V
-
 GREFFIERS 20
 
+SECTION V
 Art. 140 5, 10, 20, 22
 1
 
@@ -1202,11 +1243,6 @@ que 2 francs
 
 Pour des recherches dans les archives, nécessitant plus d’une demi-heure, il est perçu un émolument de 40 francs par
 demi-heure ou fraction ultérieure de demi-heure.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
 Art. 141 5, 20 …
 Art. 142 10, 20 …
 Art. 143 10, 20 …
@@ -1216,14 +1252,20 @@ Art. 146 20
 
 …
 
+SECTION VI
+
 HUISSIERS 20
 
-SECTION VI
 Art. 147 8, 20, 22
 1
 
 Pour une notification d’exploit par remise à la personne ou par affichage, ou pour une citation verbale, frais de
 déplacement non compris : 40 francs.
+
+270.11.5
+
+T. frais judiciaires en matière civile
+
 2
 
 …
@@ -1249,7 +1291,7 @@ Chapitre II
 
 Cour civile, tribunaux
 d'arrondissement, présidents, tribunaux d'expropriation,
-Tribunal des baux 5, 10
+Tribunal des baux 7, 16
 
 SECTION I
 
@@ -1298,10 +1340,6 @@ l'émolument de jugement.
 
 Si la transaction intervient à l'audience de jugement, l'émolument est fixé à la moitié de l'émolument de cette audience.
 
-Procédure civile en général
-
-270.11.5
-
 b) Sur une autre question 16
 Art. 156a
 1
@@ -1317,9 +1355,14 @@ d) Charge de l'émolument 16
 Art. 156c
 1
 L'émolument est payé :
-a. par chaque partie lorsque la transaction porte sur le fond ou sur des mesures provisionnelles requises dans un procès
-concernant l'état des personnes ou la modification d'un jugement de divorce;
+a. par chaque partie lorsque la transaction porte sur le fond ou sur des mesures provisionnelles requises dans un
+procès concernant l'état des personnes ou la modification d'un jugement de divorce;
 b. par la partie requérante pour les autres procédures provisionnelles et les procédures incidentes.
+
+Procédure civile en général
+
+270.11.5
+
 Art. 157
 Audience préliminaire après réforme 9, 12, 16, 19
 1
@@ -1368,7 +1411,8 @@ Déclinatoire d'office 8, 9, 12, 16
 1
 Lorsque le juge prononce le déclinatoire d'office,
 – avant l'ouverture de l'audience de jugement, l'émolument est le même qu'en matière d'incident;
-– après l'ouverture de l'audience de jugement, l'émolument est réduit à la moitié de celui qui est dû pour ladite audience.
+– après l'ouverture de l'audience de jugement, l'émolument est réduit à la moitié de celui qui est dû pour ladite
+audience.
 2
 
 L'émolument est dû par la partie demanderesse.
@@ -1390,10 +1434,6 @@ jugement.
 2
 
 L'article 12a est réservé.
-
-270.11.5
-
-T. frais judiciaires en matière civile
 
 Art. 165
 Jugements par défaut 16
@@ -1419,6 +1459,11 @@ Art. 167
 Péremption 12, 16
 1
 Aucun émolument n'est perçu pour un prononcé constatant la péremption de l'instance.
+
+270.11.5
+
+T. frais judiciaires en matière civile
+
 Art. 168
 Cause perdant son objet 9, 16
 1
@@ -1427,7 +1472,7 @@ l'état des personnes, de prestations alimentaires ou l'autorité parentale, par
 
 SECTION II
 
-COUR CIVILE
+COUR CIVILE 16
 
 Art. 169
 Demande ou réponse 16, 19
@@ -1506,10 +1551,6 @@ Pour l'audition de chaque témoin qu'elle requiert, la partie paie 80 francs.
 
 Les frais d'indemnisation du témoin s'ajoutent à ce montant.
 
-Procédure civile en général
-
-270.11.5
-
 3
 
 L'émolument est réduit à 40 francs si le témoin ne se présente pas.
@@ -1537,6 +1578,11 @@ l'article 169.
 Toutefois, l'émolument dû par la partie défenderesse qui conclut à libération ou, reconventionnellement, au paiement
 d'une somme n'excédant pas 30'000 francs, est augmenté du montant dû par la partie demanderesse lorsque les conclusions
 de cette dernière dépassent cette valeur litigieuse.
+
+Procédure civile en général
+
+270.11.5
+
 Art. 174
 Contrat de travail 6, 8, 11, 16
 1
@@ -1576,7 +1622,7 @@ Art. 177b 12, 16…
 
 SECTION III
 
-CHAMBRE DU CONTENTIEUX DES FONCTIONNAIRES
+CHAMBRE DU CONTENTIEUX DES FONCTIONNAIRES 16
 
 Art. 178 6, 8, 16
 1
@@ -1587,10 +1633,6 @@ pour les causes relevant de la Cour civile, réduits de moitié.
 
 Pour les causes engagées devant le président de ladite chambre, il n'est pas perçu d'émolument.
 
-270.11.5
-
-T. frais judiciaires en matière civile
-
 Art. 178a 8, 16 …
 Art. 178b 8, 16 …
 16
@@ -1600,7 +1642,7 @@ Art. 178d 12, 16…
 
 SECTION IV
 
-PRÉSIDENT DE LA COUR CIVILE, EN MATIÈRE D'ARBITRAGE
+PRÉSIDENT DE LA COUR CIVILE, EN MATIÈRE D'ARBITRAGE 16
 
 Art. 179 6, 8, 16, 19
 1
@@ -1616,7 +1658,9 @@ Cour civile ou l'un de ses juges s'y ajoute.
 
 SECTION V
 
-RÈGLES COMMUNES AUX TRIBUNAUX D'ARRONDISSEMENT, TRIBUNAUX D'EXPROPRIATION,
+RÈGLES COMMUNES AUX TRIBUNAUX D'ARRONDISSEMENT,16,TRIBUNAUX
+D'EXPROPRIATION,
+18
 PRÉSIDENTS ET TRIBUNAL DES BAUX (BAIL COMMERCIAL)
 
 Art. 180
@@ -1626,6 +1670,10 @@ Pour l'audition de chaque témoin qu'elle requiert, la partie paie 50 francs.
 2
 
 Lorsque le témoin est entendu avant l'audience de jugement (art. 340, al. 2, CPC) A, il est perçu 80 francs.
+
+270.11.5
+
+T. frais judiciaires en matière civile
 
 3
 
@@ -1647,17 +1695,22 @@ les parties.
 SECTION VI
 Sous-section I
 
-TRIBUNAUX D'ARRONDISSEMENT
-Causes patrimoniales
+TRIBUNAUX D'ARRONDISSEMENT 16
+Causes patrimoniales 16
 
 Art. 181
 En général 6, 7, 16, 19, 22
 1
 Pour les causes patrimoniales d’une valeur litigieuse inférieure ou égale à 100'000 francs, chaque partie paie :
-– un émolument de demande ou de réponse de 1'000 francs ;
-– un émolument d’audience préliminaire de 1'000 francs ;
-– un émolument d’audience de jugement de 1'500 francs, plus 750 francs par demi-journée supplémentaire si l’audience
-dure plus d’une demi-journée.
+–
+–
+–
+
+un émolument de demande ou de réponse de 1'000 francs ;
+un émolument d’audience préliminaire de 1'000 francs ;
+un émolument d’audience de jugement de 1'500 francs, plus 750 francs par demi-journée supplémentaire si
+l’audience dure plus d’une demi-journée.
+
 2
 
 Les émoluments dus par la partie dont les conclusions dépassent 100'000 francs sont ceux prévus devant la Cour civile.
@@ -1697,8 +1750,6 @@ Cet émolument est augmenté de 300 francs par demi-journée si l’audience dur
 En dérogation à l’article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
 des parties le permette, le juge peut augmenter l’émolument des mesures provisionnelles jusqu’à concurrence
 de 5'000 francs.
-
-Procédure civile en général
 3
 
 En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
@@ -1706,8 +1757,6 @@ En cas de retrait de la requête avant l'audience, l'émolument est réduit au q
 4
 
 L'article 12a est réservé.
-
-270.11.5
 
 Art. 182b
 Appel 16, 19, 22
@@ -1742,20 +1791,28 @@ Est réservée la gratuité de la procédure dans les causes relevant de la loi 
 2, LEg A) ou concernant les assurances complémentaires à l'assurance-maladie sociale (art. 47, al. 3, LSA B), sauf à l'égard
 de la partie téméraire.
 
+Procédure civile en général
+
 Sous-section II
 
-Etat des personnes
+270.11.5
+
+Etat des personnes 16
 
 a) En général 16, 22
 Art. 184
 1
 Dans les causes concernant l’état des personnes et dans les actions en modification de jugement de divorce ou de
 séparation de corps, chaque partie paie :
-– un émolument de demande ou de réponse de 250 francs ;
-– un émolument d’audience préliminaire de 250 francs ;
-– un émolument d’audience de jugement de 500 francs, plus 250 francs par demi-journée si l’audience dure plus d’une
-demi-journée.
+–
+–
+–
 2
+
+un émolument de demande ou de réponse de 250 francs ;
+un émolument d’audience préliminaire de 250 francs ;
+un émolument d’audience de jugement de 500 francs, plus 250 francs par demi-journée si l’audience dure plus
+d’une demi-journée.
 
 Si une nouvelle audience préliminaire est tenue après Réforme, il n'est pas perçu d'émolument pour cette audience.
 
@@ -1797,10 +1854,6 @@ de 3'000 francs.
 
 En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
 
-270.11.5
-
-T. frais judiciaires en matière civile
-
 Art. 186
 Appel 6, 16
 1
@@ -1818,18 +1871,20 @@ conjugale.
 Art. 187 6, 9, 16,…
 
 SECTION VII
-Art. 188
+
+TRIBUNAUX D'EXPROPRIATION 16
+
+Art. 188 6, 9, 15, 16, 19, 22
 1
 
-TRIBUNAUX D'EXPROPRIATION
-
-6, 9, 15, 16, 19, 22
-
 L’expropriant paie :
+–
+–
 
-– pour l’ouverture de la procédure : 600 francs ;
-– pour l’audience de jugement, y compris les incidents, un émolument de base de 600 francs et un émolument de ½ % de
-la valeur litigieuse mais au maximum 30'000 francs.
+pour l’ouverture de la procédure : 600 francs ;
+pour l’audience de jugement, y compris les incidents, un émolument de base de 600 francs et un émolument de
+½ % de la valeur litigieuse mais au maximum 30'000 francs.
+
 2
 
 Ces émoluments sont dus quel que soit le nombre des expropriés.
@@ -1847,7 +1902,10 @@ Art. 188a 16
 
 La valeur litigieuse est la somme des montants alloués à titre d'indemnité ou de contribution de plus-value.
 
+270.11.5
 2
+
+T. frais judiciaires en matière civile
 
 Les rétributions versées aux assesseurs et au secrétaire et les débours s'ajoutent aux émoluments.
 
@@ -1858,6 +1916,7 @@ En cas de transaction, l'émolument est fixé :
 – au quart de l'émolument de jugement, mais au moins à 150 francs si la transaction intervient avant l'audience de
 jugement;
 – à la moitié du même émolument, mais au moins à 300 francs si la transaction intervient ultérieurement.
+
 2
 
 L'émolument est calculé pour chaque transaction d'après la somme des prétentions reconnues à titre d'indemnité ou de
@@ -1874,14 +1933,16 @@ dépasser 9'000 francs.
 
 SECTION VIII
 
-PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT ASSISTÉ D'EXPERTS-ARBITRES
+PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT ASSISTÉ D'EXPERTS-ARBITRES 16
 
 Art. 189 6, 9, 15, 16, 19
 1
 
 Chaque partie paie :
 – un émolument de 150 francs pour le mémoire de demande ou de réponse;
-– un émolument d'audience de jugement de 300 francs plus ½ % de la valeur litigieuse mais au maximum 30'000 francs.
+– un émolument d'audience de jugement de 300 francs plus ½ % de la valeur litigieuse mais au maximum 30'000
+francs.
+
 2
 
 Les rétributions versées aux experts-arbitres et les débours s'ajoutent à ces émoluments.
@@ -1893,24 +1954,24 @@ L'article 12a est réservé.
 SECTION IX
 Sous-section I
 
-PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT
-Causes patrimoniales
+PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT 16
+Causes patrimoniales 16
 
 Art. 190
 En général 6, 9, 16, 22
 1
 Pour les causes patrimoniales d’une valeur litigieuse inférieure à 30'000 francs, chaque partie paie :
-– un émolument de demande ou de réponse de 300 francs ;
-– un émolument d’audience préliminaire de 300 francs ;
-– un émolument d’audience de jugement de 750 francs, plus 300 francs par demi-journée si l’audience dure plus d’une
-demi-journée.
+–
+–
+–
 2
 
+un émolument de demande ou de réponse de 300 francs ;
+un émolument d’audience préliminaire de 300 francs ;
+un émolument d’audience de jugement de 750 francs, plus 300 francs par demi-journée si l’audience dure plus
+d’une demi-journée.
+
 L’article 12a est réservé.
-
-Procédure civile en général
-
-270.11.5
 
 Art. 190a
 Jugement avec assesseurs 16
@@ -1943,16 +2004,25 @@ L'article 12a est réservé.
 
 Sous-section II
 
-Causes matrimoniales
+Causes matrimoniales 16
 
 Art. 192
 Modification de jugement de divorce 6, 16, 22
 1
 Pour la modification d’un jugement de divorce ou de séparation de corps (art. 376, al. 2, litt. a et b), chaque partie paie :
-– un émolument de demande ou de réponse de 250 francs ;
-– un émolument d’audience préliminaire de 250 francs ;
-– un émolument d’audience de jugement de 500 francs, plus 250 francs par demi-journée d’audience si l’audience dure
-plus d’une demi-journée.
+–
+–
+–
+
+un émolument de demande ou de réponse de 250 francs ;
+un émolument d’audience préliminaire de 250 francs ;
+un émolument d’audience de jugement de 500 francs, plus 250 francs par demi-journée d’audience si
+
+Procédure civile en général
+
+270.11.5
+
+l’audience dure plus d’une demi-journée.
 2
 
 Si une nouvelle audience préliminaire est tenue après réforme, il n'est pas perçu d'émolument pour cette audience.
@@ -1981,8 +2051,12 @@ a) Fond
 En cas d’accord complet au sens de l’article 111 CC A, chaque partie paie :
 Art. 194
 
-– un émolument de requête de 150 francs ;
-– un émolument d’audience de 200 francs.
+–
+–
+
+un émolument de requête de 150 francs ;
+un émolument d’audience de 200 francs.
+
 2
 
 En cas d'accord partiel au sens de l'article 112 CC, l'émolument d'audience est porté à 250 francs puis à 150 francs par
@@ -2009,12 +2083,9 @@ de 3'000 francs.
 
 En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
 
-270.11.5
 Sous-section III
 
-T. frais judiciaires en matière civile
-
-Autres procédures contentieuses
+Autres procédures contentieuses 16
 
 Art. 196
 Poursuite pour dettes et faillite 15, 16, 17
@@ -2050,36 +2121,52 @@ Pour les autres causes en procédure sommaire, l'émolument dû par le requéran
 
 Sous-section IV
 
-Procédures spéciales
+Procédures spéciales 16
 
 Art. 199
-Mesures protectrices de l'union conjugale 9, 16
+Mesures protectrices de l'union conjugale 9, 16, 22
 1
 Pour des mesures protectrices de l’union conjugale, l’émolument exceptionnel de l’article 368 CPC Aest fixé à 600 francs
 au maximum.
+
+270.11.5
 Art. 200
-Droit des personnes et de la famille 1, 9, 16
 1
 Pour
-a. la procédure d'absence, y compris la déclaration d'absence et l'envoi en possession (art. 4, ch. 1, LVCC A, 606 et ss,
-CPC B);
-b. un jugement en modification d'acte d'état civil sans opposition (art. 4, ch. 2, LVCC, 16 de la loi sur l'état civil);
-c. une ordonnance sur une requête d'autoriser un époux à représenter l'union conjugale au-delà des besoins courants de la
-famille (art. 4, ch. 6, LVCC);
-d. une ordonnance sur une requête d'autoriser un époux à un acte concernant le logement de la famille (art. 4, ch. 7,
-LVCC);
-e. une ordonnance sur une requête d'astreindre un époux ou un tiers à fournir des renseignements ou à produire des pièces
-(art. 4, ch. 8, LVCC);
-f. un prononcé sur une demande de séparation de biens judiciaire ou de rétablissement du régime matrimonial (art. 4, ch.
-10, LVCC);
-g. une décision sur inventaire authentique des biens des époux (art. 4, ch. 11, LVCC);
-h. une ordonnance sur une requête de délai pour le règlement d'une dette ou la restitution d'une chose entre époux (art. 4,
-ch. 12, LVCC);
-i. une décision sur le consentement d'un époux à la répudiation d'une succession qui entrerait dans les biens communs ou
-sur l'acceptation d'une succession insolvable, dans le régime de la communauté de biens (art. 4, ch. 13, LVCC);
-j. la ratification d'une convention instituant, après divorce, des mesures nouvelles concernant l'attribution ou l'entretien
-des enfants (art. 376, al. 2, lettre c, CPC);
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
 2
+
+T. frais judiciaires en matière civile
+
+Droit des personnes et de la famille 1, 9, 16
+la procédure d'absence, y compris la déclaration d'absence et l'envoi en possession (art. 4, ch. 1, LVCC A, 606
+et ss, CPC B);
+un jugement en modification d'acte d'état civil sans opposition (art. 4, ch. 2, LVCC, 16 de la loi sur l'état civil);
+une ordonnance sur une requête d'autoriser un époux à représenter l'union conjugale au-delà des besoins
+courants de la famille (art. 4, ch. 6, LVCC);
+une ordonnance sur une requête d'autoriser un époux à un acte concernant le logement de la famille (art. 4, ch.
+7, LVCC);
+une ordonnance sur une requête d'astreindre un époux ou un tiers à fournir des renseignements ou à produire
+des pièces (art. 4, ch. 8, LVCC);
+un prononcé sur une demande de séparation de biens judiciaire ou de rétablissement du régime matrimonial
+(art. 4, ch. 10, LVCC);
+une décision sur inventaire authentique des biens des époux (art. 4, ch. 11, LVCC);
+une ordonnance sur une requête de délai pour le règlement d'une dette ou la restitution d'une chose entre époux
+(art. 4, ch. 12, LVCC);
+une décision sur le consentement d'un époux à la répudiation d'une succession qui entrerait dans les biens
+communs ou sur l'acceptation d'une succession insolvable, dans le régime de la communauté de biens (art. 4,
+ch. 13, LVCC);
+la ratification d'une convention instituant, après divorce, des mesures nouvelles concernant l'attribution ou
+l'entretien des enfants (art. 376, al. 2, lettre c, CPC);
 
 l'émolument est fixé par le président entre 300 et 1'000 francs.
 
@@ -2098,20 +2185,21 @@ Art. 205
 1
 Pour les directives, autorisations et décisions relevant du contrôle d’un administrateur d’office ou d’un représentant de la
 communauté héréditaire, il est dû un émolument de 40 à 300 francs par opération
-
-Procédure civile en général
-
-270.11.5
-
 Art. 206 6, 16, 20…
 Art. 207 6, 16, 20…
 e) Action en partage 6, 16, 22
 Art. 208
 1
 Dans une action en partage, chaque partie paie :
-– pour l’audience préliminaire prévue à l’article 568 CPC A, y compris la décision sur l’opposition au partage, 250 francs ;
-– pour l’audience au fond, y compris toutes les opérations et décisions prévues aux articles 574 et ss CPC, 250 francs plus
-un montant correspondant à 1 % de sa part, l’émolument de cette audience ne pouvant dépasser 18'000 francs.
+–
+–
+
+pour l’audience préliminaire prévue à l’article 568 CPC A, y compris la décision sur l’opposition au
+partage, 250 francs ;
+pour l’audience au fond, y compris toutes les opérations et décisions prévues aux articles 574 et ss
+CPC, 250 francs plus un montant correspondant à 1 % de sa part, l’émolument de cette audience ne pouvant
+dépasser 18'000 francs.
+
 Art. 209 6, 16
 1
 
@@ -2134,6 +2222,11 @@ Art. 210 6, 16
 
 Les émoluments relatifs à l'action en partage sont applicables, le cas échéant par analogie, aux procédures successorales
 prévues à l'article 582 CPC A.
+
+Procédure civile en général
+
+270.11.5
+
 Art. 211
 Droits réels 9, 16, 19
 1
@@ -2183,11 +2276,6 @@ Perte et annulation de titres 6, 19
 Pour une procédure d'annulation en cas de perte d'un titre nominatif ou au porteur (art.1, ch.11, LVCO A, et 4, ch. 43,
 LVCC B), le requérant doit un émolument de 100 francs et, si l'annulation est ordonnée, un émolument supplémentaire
 correspondant à 1 % de la valeur du titre mais 2'000 francs au plus.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
 Art. 217
 Fonds de placement 6, 19
 1
@@ -2204,7 +2292,7 @@ L'article 12a est réservé.
 
 SECTION X
 
-TRIBUNAL DES BAUX (BAIL COMMERCIAL) 7
+TRIBUNAL DES BAUX (BAIL COMMERCIAL) 7, 16
 
 Art. 218a
 Avance de frais 7, 18
@@ -2226,6 +2314,11 @@ Pour le dépôt d’une requête, la partie paie un émolument de :
 
 un émolument de base de 2'000 francs, plus 0,5 % de la valeur litigieuse qui dépasse 500'000 francs, mais au
 maximum 50'000 francs lorsque la valeur litigieuse dépasse 500'000 francs.
+
+270.11.5
+
+T. frais judiciaires en matière civile
+
 Art. 218c
 Déclinatoire d'office et irrecevabilité 7, 18
 1
@@ -2292,10 +2385,6 @@ d'un tiers, sauf à l'égard de la partie téméraire.
 
 L'article 12a est réservé.
 
-Procédure civile en général
-
-270.11.5
-
 Art. 218h 7, 9, 16, 18
 1
 
@@ -2314,7 +2403,7 @@ Art. 218k 7, 18 …
 
 SECTION XI
 
-OPÉRATION DU GREFFIER
+OPÉRATIONS DU GREFFIER 16
 
 Art. 219 3, 6, 15, 19, 22
 1
@@ -2334,13 +2423,14 @@ que 2 francs.
 Pour les recherches dans les archives nécessitant plus d'une demi-heure, il peut être perçu un émolument de 40 francs par
 demi-heure ou fraction ultérieure de demi-heure.
 
+Procédure civile en général
+
+270.11.5
+
+OPÉRATIONS DE L'HUISSIER 13, 16
+
 SECTION XII
-Art. 219a
-
-OPÉRATION DE L'HUISSIER
-
-13, 19, 22
-
+Art. 219a 13, 19, 22
 1
 
 Pour l’exécution d’une ordonnance d’exécution forcée, pour un séquestre, pour un constat, pour une inspection locale ou
@@ -2391,11 +2481,6 @@ Recours irrecevable
 1
 Lorsqu'un recours est déclaré irrecevable sans autre opération que l'application de l'article 17, 464 ou 495 CPC A,
 l'émolument est réduit au tiers.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
 Art. 224
 Recours joint privé d'objet
 1
@@ -2432,6 +2517,10 @@ Art. 229 6, 7
 
 Pour un arrêt sur recours pour retard injustifié d'un tribunal arbitral, un émolument de 600 francs au maximum peut être
 perçu.
+
+270.11.5
+
+T. frais judiciaires en matière civile
 
 Chapitre III
 
@@ -2481,16 +2570,11 @@ Pour un arrêt sur recours contre un prononcé du juge de paix en matière de pa
 
 Il n'est pas perçu d'émolument si la procédure de recours perd son objet par suite du retrait de la dénonciation.
 
-Procédure civile en général
-
-270.11.5
-
-RECOURS CONTRE LES JUGEMENTS DES TRIBUNAUX D'ARRONDISSEMENT A, DES PRÉSIDENTS, DU
-TRIBUNAL DES BAUX, DES TRIBUNAUX DE PRUD'HOMMES, DE LA COUR CIVILE, DE LA CHAMBRE
-DU CONTENTIEUX DES FONCTIONNAIRES ET DU PRÉSIDENT DE CELLE-CI. RECOURS CONTRE LES
-
 SECTION II
 
+RECOURS CONTRE LES JUGEMENTS DES TRIBUNAUX D'ARRONDISSEMENT, DES PRÉSIDENTS, DU
+TRIBUNAL DES BAUX, DES TRIBUNAUX DE PRUD'HOMMES, DE LA COUR CIVILE, DE LA CHAMBRE
+DU CONTENTIEUX DES FONCTIONNAIRES ET DU PRÉSIDENT DE CELLE-CI. RECOURS CONTRE LES
 SENTENCES ARBITRALES
 
 Art. 232
@@ -2528,9 +2612,14 @@ sauf à l'égard du recourant téméraire (art. 343 CO A; 10, al. 2, LJT B).
 Art. 235a
 Procédures gratuites 17
 1
-Est réservée la gratuité de la procédure dans les causes relevant de la loi fédérale du 24 mars 1995 sur l'égalité (art. 12, al.
-2, Leg A) ou concernant les assurances complémentaires à l'assurance-maladie sociale (art. 47, al. 3, LSA B), sauf à l'égard
-du recourant téméraire.
+Est réservée la gratuité de la procédure dans les causes relevant de la loi fédérale du 24 mars 1995 sur l'égalité (art. 12,
+al. 2, Leg A) ou concernant les assurances complémentaires à l'assurance-maladie sociale (art. 47, al. 3, LSA B), sauf à
+l'égard du recourant téméraire.
+
+Procédure civile en général
+
+270.11.5
+
 Art. 235b
 Cour des poursuites et faillites 17
 1
@@ -2543,7 +2632,7 @@ poursuite et faillite C.
 SECTION III
 
 RECOURS NON CONTENTIEUX ET APPEL CONTRE DES DÉCISIONS DE TOUTES LES JURIDICTIONS.
-ARRÊTS EN MATIÈRE DE REGISTRES PUBLICS
+ARRÊTS EN MATIÈRE DE REGISTRES PUBLICS 9
 
 Art. 236
 En général 6, 17
@@ -2574,10 +2663,7 @@ Art. 238a 9, 17
 Pour un arrêt ou une décision en matière de registres publics (art. 30, al. 2, ROTC A), un émolument de 700 francs au
 maximum peut être perçu.
 
-270.11.5
 SECTION IV
-
-T. frais judiciaires en matière civile
 
 MESURES PROVISIONNELLES DEVANT LA JURIDICTION DE RECOURS
 
@@ -2614,10 +2700,12 @@ divorce ou pendantes devant la Chambre des tutelles, chaque partie paie 250 fran
 En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
 
 SECTION V
+Art. 241
 
 RECOURS CONTRE LES JUGEMENTS DES TRIBUNAUX D'EXPROPRIATION
 
-Art. 241 6
+6
+
 1
 
 Pour les arrêts sur un recours contre un jugement rendu par un tribunal d'expropriation, le recourant verse un émolument
@@ -2640,7 +2728,10 @@ Art. 242
 Pour les arrêts sur une demande de revision d'une sentence arbitrale, le requérant doit un émolument identique à celui qui
 serait perçu pour un recours.
 
+270.11.5
 SECTION VII
+
+T. frais judiciaires en matière civile
 
 DÉCISIONS ET CONSENTEMENTS DE LA CHAMBRE DES TUTELLES
 
@@ -2676,11 +2767,7 @@ Art. 248 7
 Pour un recours contre une décision sur l'exequatur d'un jugement rendu dans un pays étranger, le recourant paie un
 émolument égal à celui qui serait prélevé pour un recours contre un tel jugement s'il avait relevé d'une juridiction vaudoise.
 
-Procédure civile en général
-
 Chapitre V
-
-270.11.5
 
 Cour de modération
 
@@ -2735,9 +2822,14 @@ Pour le dépôt d'une sentence arbitrale, chaque partie paie un émolument de 50
 Pour la déclaration du caractère exécutoire de la sentence, la partie requérante paie un émolument de 1°/oo de la valeur
 litigieuse, mais de 50 francs au moins et de 2'000 francs au plus.
 
-TITRE IV 23
+Procédure civile en général
 
-…
+270.11.5
+
+... 23
+
+TITRE IV
+Art. 254 6, 23 …
 
 Partie III
 
@@ -2747,18 +2839,24 @@ En général 21
 a) Justices de paix
 1
 Sur le coupon ou la liste de frais sont portées comme débours :
-1. les indemnités et émoluments que l'office paie à des tiers ou à d'autres offices (art. 257 et ss);
-2. les indemnités de déplacement et de transport des juges, assesseurs, greffiers et huissiers depuis le lieu ordinaire des
-séances jusqu'au lieu de l'opération.
 Art. 255
+
+1.
+2.
+3.
+
+les indemnités et émoluments que l'office paie à des tiers ou à d'autres offices (art. 257 et ss) ;
+les indemnités de déplacement et de transport des juges, assesseurs, greffiers et huissiers depuis le lieu
+ordinaire des séances jusqu'au lieu de l'opération ;
+...
 
 b) Autres juridictions 13
 Art. 256
 1
 Sur le coupon ou la liste de frais sont portées comme débours :
 1. les indemnités et émoluments que l'office paie à des tiers ou à d'autres offices (art. 257 et ss);
-2. les indemnités de déplacement et de transport des magistrats et fonctionnaires judiciaires pour leurs déplacements à
-l'extérieur du canton.
+2. les indemnités de déplacement et de transport des magistrats et fonctionnaires judiciaires pour leurs
+déplacements à l'extérieur du canton.
 2
 
 Les autres frais de déplacement et de transport, ainsi que, sous réserve de l'article 153, alinéa 2, les taxes postales et
@@ -2779,10 +2877,6 @@ Les intéressés peuvent être requis de fournir une note détaillée de leurs o
 3
 
 L'application de tarifs officiels est réservée.
-
-270.11.5
-
-T. frais judiciaires en matière civile
 
 Art. 258
 
@@ -2836,6 +2930,10 @@ Est réservé le droit du témoin d'obtenir en outre une pleine indemnité selon
 
 Le témoin amené par une partie n'est pas indemnisé.
 
+270.11.5
+
+T. frais judiciaires en matière civile
+
 Art. 262
 Commissions rogatoires
 1
@@ -2861,9 +2959,6 @@ Pour les photocopies non certifiées conformes effectuées à la demande d'une p
 page. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées
 qu'un franc. Les photocopies effectuées par une partie, son conseil ou un tiers sur un appareil à la disposition du public sont
 comptées 30 centimes.
-2
-
-…
 
 Partie IV
 
@@ -2883,28 +2978,34 @@ Il s'applique à toutes les opérations accomplies dès cette date.
 Le présent tarif remplace le tarif des frais judiciaires civils du 16 juillet 1971 et abroge le règlement du 25 octobre 1983
 modifiant celui-ci.
 
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (TFJC)
+Tableau des modifications ( TFJC )
 
 270.11.5
 
 en vigueur
-Etat au 01.09.2007
-
-lien vers actes liés
+Etat au 01.07.2008
 
 Tarif des frais judiciaires en matière civile (TFJC)
-lien vers acte en vigueur
-(RA/FAO 1984 458)
+
+270.11.5-01
 
 du 04.12.1984
 
-270.11.5-01
+(RA/FAO 1984 458)
+
+ev le 01.01.1985
+
+(RA/FAO 1984 458)
+
+modif. en
+
+(RA/FAO 1985 645)
+
+ev le 01.02.1986
+
+(RA/FAO 1985 645)
+
+bloc le 24.12.1985
 Art.
 69
 73
@@ -2912,24 +3013,87 @@ Art.
 76
 200
 
-modif. en bloc le 24.12.1985
-
 Alinéa(s)
 
 270.11.5-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+
+(RA/FAO 1986 40)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 04.02.1986
+
+(RA/FAO 1986 40)
+
+bloc le 04.02.1986
 Art.
 15
 34
 
-modif. en bloc le 04.02.1986
+Alinéa(s)
+2
 
 270.11.5-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+Abrogation
+
+(RA/FAO 1987 14)
+
+historique article
+historique article
+
+ev le 01.04.1987
+
+(RA/FAO 1987 14)
+
+bloc le 27.01.1987
 Art.
 219
 264
 
-modif. en bloc le 27.01.1987
+Alinéa(s)
 
+270.11.5-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Modification
+
+(RA/FAO 1987 623)
+
+historique article
+historique article
+
+ev le 01.01.1988
+
+(RA/FAO 1987 632)
+
+bloc le 15.12.1987
 Art.
 46
 47
@@ -2944,108 +3108,28 @@ Art.
 
 Alinéa(s)
 
-(RA/FAO 1987 14)
-
 En vigueur le
-
-modif. en bloc le 02.05.1989
-
-Alinéa(s)
-
-1
-
-ev le 04.02.1986
-
-ev le 01.04.1987
-
-En vigueur le
-
-(RA/FAO 1987 14)
-
-historique article
-historique article
-
-ev le 01.01.1988
-
-Etat
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
-Modification
-Modification
-
-(RA/FAO 1989 151)
-
-(RA/FAO 1986 40)
-
-historique article
-historique article
-
-Etat
-Modification
-Modification
-
-(RA/FAO 1987 623)
-
-(RA/FAO 1985 645)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Etat
-Introduction
-Abrogation
 
 1 c-i, 2
-1 c-l
+1 j-l
 
 270.11.5-05
-Art.
-T2, P2, C2
-36
-38
 
-(RA/FAO 1986 40)
-
-En vigueur le
-
-modif. en bloc le 15.12.1987
-
-ev le 01.02.1986
+modif. en
 
 Etat
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
 Modification
+Introduction
+Introduction
 Modification
-Modification
-Modification
-Modification
+Introduction
 
-En vigueur le
-
-Alinéa(s)
-
-270.11.5-04
-
-(RA/FAO 1985 645)
-
-En vigueur le
-
-Alinéa(s)
-2
-
-(RA/FAO 1984 458)
-
-Entrée en vigueur le 01.01.1985
-
-(RA/FAO 1987 632)
+(RA/FAO 1989 151)
 
 historique article
 historique article
@@ -3060,16 +3144,12 @@ historique article
 
 ev le 01.06.1989
 
-Etat
-Modification
-Modification
-Modification
-
 (RA/FAO 1989 151)
 
-historique article
-historique article
-
+bloc le 02.05.1989
+Art.
+36
+38
 79
 87
 88
@@ -3077,6 +3157,33 @@ historique article
 106
 107
 110
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 122
 124
 125
@@ -3092,6 +3199,21 @@ historique article
 152
 
 1
+
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+
 2
 
 1
@@ -3101,6 +3223,30 @@ historique article
 1 ch.1
 
 270.11.5-06
+
+modif. en
+
+(RA/FAO 1990 556)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.1991
+
+(RA/FAO 1990 556)
+
+bloc le 30.10.1990
 Art.
 10
 29
@@ -3134,56 +3280,28 @@ Art.
 206
 207
 208
-
-modif. en bloc le 30.10.1990
+209
+210
+213
+214
+215
+216
+217
+218
+219
+227
+228
+229
+232
+233
+236
+237
+238
+239
 
 Alinéa(s)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-
 En vigueur le
-
-(RA/FAO 1990 556)
 
 Etat
 Modification
@@ -3218,47 +3336,127 @@ Modification
 Modification
 Modification
 Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
 
-ev le 01.01.1991
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
-(RA/FAO 1990 556)
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+240
+241
+243
+244
+245
+247
+249
+251
+253
+254
+261
 
 270.11.5-07
+
+modif. en
+
+(RA/FAO 1991 184)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.07.1991
+
+(RA/FAO 1991 184)
+
+bloc le 28.05.1991
 Art.
-T2, P2, C2, S10
+T2, P2, C2
+T2, P2, C2,
+S10
 3
 89a
 181
@@ -3279,151 +3477,64 @@ T2, P2, C2, S10
 248
 258
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-209
-210
-213
-214
-215
-216
-217
-218
-219
-227
-228
-229
-232
-233
-236
-237
-238
-239
-240
-241
-243
-244
-245
-247
-249
-251
-253
-254
-261
-
-modif. en bloc le 28.05.1991
-
 Alinéa(s)
-
-(RA/FAO 1991 184)
 
 En vigueur le
 
-ev le 01.07.1991
-
 Etat
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
 Modification
 Modification
 Modification
+Introduction
 Modification
-
-(RA/FAO 1991 184)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
 
 270.11.5-08
+
+modif. en
+
+(RA/FAO 1993 152)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.07.1993
+
+(RA/FAO 1993 152)
+
+bloc le 01.06.1993
 Art.
 36
 36
@@ -3449,6 +3560,67 @@ Art.
 163
 174
 175
+
+Alinéa(s)
+1,2
+3
+
+2
+1,3
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 176
 177
 177a
@@ -3458,19 +3630,41 @@ Art.
 178c
 179
 
-Alinéa(s)
-1,2
-3
-
-En vigueur le
-
-2
-1,3
 1,2
 1,2
 
 270.11.5-09
+
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+
+modif. en
+
+(RA/FAO 1993 271)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.09.1993
+
+(RA/FAO 1993 271)
+
+bloc le 27.07.1993
 Art.
+T3, P2, C3,
+S3
 12a
 73a
 78
@@ -3488,147 +3682,6 @@ Art.
 188
 189
 190
-
-modif. en bloc le 01.06.1993
-
-modif. en bloc le 27.07.1993
-
-Alinéa(s)
-
-2
-4
-3
-3
-3
-4
-2
-4
-2
-4
-4
-2
-4
-4
-4
-
-En vigueur le
-
-(RA/FAO 1993 152)
-
-Etat
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-
-(RA/FAO 1993 271)
-
-Etat
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-ev le 01.07.1993
-
-(RA/FAO 1993 152)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.09.1993
-
-(RA/FAO 1993 271)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 194
 195
 197
@@ -3649,61 +3702,27 @@ historique article
 239
 251
 
-3
-2
-4
-2
-2
-4
-2
-2
-2
-2
-2
-4
-4
-2
-2
+Alinéa(s)
 
-3
-2
+En vigueur le
 
-270.11.5-10
-Art.
-69
-70
-71
-72
-73
-74
-76
-77
-78
-79
-80
-81
-82
-83
-85
-87
-88
-89
-89a
-90
-91
-92
-93
-94
-95
-96
-97
-98
-102
-103
-104
-106
-107
-
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
 Introduction
 Introduction
 Introduction
@@ -3724,14 +3743,66 @@ Introduction
 Introduction
 Introduction
 
-modif. en bloc le 14.09.1993
+2
+4
+3
+3
+3
+4
+2
+4
+2
+4
+4
+2
+4
+4
+4
+3
+2
+4
+2
+2
+4
+2
+2
+2
+2
+2
+4
+4
+2
+2
 
-Alinéa(s)
+3
+2
 
-En vigueur le
+270.11.5-10
+
+Etat
+Modification
+
+modif. en
 
 (RA/FAO 1993 367)
 
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 historique article
 historique article
 historique article
@@ -3756,6 +3827,23 @@ ev le 01.11.1993
 
 (RA/FAO 1993 367)
 
+bloc le 14.09.1993
+Art.
+69
+70
+71
+72
+73
+74
+76
+77
+78
+79
+
+Alinéa(s)
+
+En vigueur le
+
 Etat
 Modification
 Modification
@@ -3763,35 +3851,7 @@ Modification
 Modification
 Modification
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 historique article
 historique article
 historique article
@@ -3803,30 +3863,35 @@ Modification
 Modification
 Modification
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
 
 historique article
 historique article
 historique article
 historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
+80
+81
+82
+83
+85
+87
+88
+89
+89a
+90
+91
+92
+93
+94
+95
+96
+97
+98
+102
+103
+104
+106
+107
 108
 120
 121
@@ -3841,61 +3906,117 @@ historique article
 149
 152
 
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
 1 ch.1
 
 270.11.5-11
+
+modif. en
+
+(RA/FAO 1994 261)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.07.1993
+
+(RA/FAO 1994 261)
+
+bloc le 02.08.1994
 Art.
 174
-
-105bis
-
-En vigueur le
-
-4
-2-4
-
-1
-
-modif. en bloc le 13.08.1996
-
-Alinéa(s)
-4
-
-En vigueur le
-
-3
-
-270.11.5-14
-Art.
-36
-105
-
-En vigueur le
-
-modif. en bloc le 06.12.1994
-
-Alinéa(s)
-2
-3
-3
-2
-1,2
-4,5
-3
-4
-
-270.11.5-13
-Art.
-13
-219a
-256
-
-modif. en bloc le 02.08.1994
 
 Alinéa(s)
 1
 
 270.11.5-12
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 1994 381)
+
+historique article
+
+ev le 01.01.1995
+
+(RA/FAO 1994 381)
+
+bloc le 06.12.1994
 Art.
 155
 156
@@ -3915,106 +4036,99 @@ Art.
 215
 215a
 
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+Alinéa(s)
+2
+3
+3
+2
+1,2
+4,5
+3
+4
 
-modif. en bloc le 15.07.1997
+4
+2-4
+
+1
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+270.11.5-13
+
+modif. en
+
+(RA/FAO 1996 284)
+
+ev le 13.08.1996
+
+(RA/FAO 1996 284)
+
+bloc le 13.08.1996
+
+Art.
+T2, P2, C2,
+S12
+13
+219a
+256
 
 Alinéa(s)
 
 En vigueur le
 
-(RA/FAO 1994 261)
+4
+
+Modification
+Modification
+Introduction
+
+3
+
+270.11.5-14
 
 Etat
-Modification
-
-(RA/FAO 1994 381)
-
-Etat
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Modification
 Introduction
 
-(RA/FAO 1996 284)
-
-Etat
-Modification
-Modification
-Introduction
+modif. en
 
 (RA/FAO 1997 368)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.07.1993
-
-(RA/FAO 1994 261)
-
-historique article
-
-ev le 01.01.1995
-
-(RA/FAO 1994 381)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 13.08.1996
-
-(RA/FAO 1996 284)
 
 historique article
 historique article
@@ -4024,18 +4138,36 @@ ev le 01.09.1997
 
 (RA/FAO 1997 368)
 
+bloc le 15.07.1997
+Art.
+36
+105
+105bis
+
+Alinéa(s)
+
+270.11.5-15
+
+En vigueur le
+
+modif. en
+
 Etat
 Modification
 Modification
-
-historique article
-historique article
-
 Introduction
 
+(RA/FAO 1999 711)
+
+historique article
+historique article
 historique article
 
-270.11.5-15
+ev le 01.01.2000
+
+(RA/FAO 1999 711)
+
+bloc le 23.11.1999
 Art.
 36
 37
@@ -4076,7 +4208,112 @@ En vigueur le
 4
 
 270.11.5-16
+
+modif. en
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Introduction
+Abrogation
+Modification
+
+(RA/FAO 2000 508)
+
+bloc le 15.08.2000
 Art.
+T2, P2, C2
+T2, P2, C2,
+S5
+T2, P2, C2,
+S2
+T2, P2, C2,
+S3
+T2, P2, C2,
+S4
+T2, P2, C2,
+S5
+T2, P2, C2,
+S6
+T2, P2, C2,
+S6, Ss1
+T2, P2, C2,
+S6, Ss2
+T2, P2, C2,
+S7
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.10.2000
+
+(RA/FAO 2000 508)
+
+T2, P2, C2,
+S8
+T2, P2, C2,
+S9
+T2, P2, C2,
+S9, Ss1
+T2, P2, C2,
+S9, Ss2
+T2, P2, C2,
+S9, Ss3
+T2, P2, C2,
+S9, Ss4
+T2, P2, C2,
+S10
+T2, P2, C2,
+S11
+T2, P2, C2,
+S12
 73
 73a
 74
@@ -4106,133 +4343,6 @@ Art.
 169
 170
 170a
-
-modif. en bloc le 23.11.1999
-
-modif. en bloc le 15.08.2000
-
-Alinéa(s)
-
-1
-
-1-3
-
-En vigueur le
-
-(RA/FAO 1999 711)
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-
-(RA/FAO 2000 508)
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-
-ev le 01.01.2000
-
-(RA/FAO 1999 711)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.10.2000
-
-(RA/FAO 2000 508)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 170b
 171
 172
@@ -4256,6 +4366,129 @@ historique article
 181
 181a
 182
+
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+
+1
+
+1-3
+
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Modification
+Introduction
+Modification
+
+historique article
+historique article
+historique article
+
 182a
 182b
 183
@@ -4290,126 +4523,86 @@ historique article
 202
 203
 204
-
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 205
 206
 207
+
+Introduction
+Introduction
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 208
 209
 210
@@ -4433,9 +4626,6 @@ Modification
 Modification
 Modification
 Modification
-Modification
-Modification
-Modification
 Abrogation
 Modification
 Modification
@@ -4446,6 +4636,23 @@ Modification
 Modification
 Modification
 Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 1,2
 1,2
@@ -4454,8 +4661,15 @@ Modification
 
 270.11.5-17
 
-modif. en bloc le 05.06.2001
+modif. en
 
+(RA/FAO 2001 258)
+
+ev le 01.10.2001
+
+(RA/FAO 2001 258)
+
+bloc le 05.06.2001
 Art.
 3
 21
@@ -4466,6 +4680,37 @@ Art.
 196
 197a
 225
+
+Alinéa(s)
+
+1
+
+1
+t
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 228
 230
 230a
@@ -4477,9 +4722,6 @@ Art.
 235
 235a
 235b
-
-Alinéa(s)
-
 236
 238
 238a
@@ -4493,17 +4735,38 @@ Alinéa(s)
 251
 253
 
-1,3
-
-1
-
-1
-t
 1
 1,2,4
+
+Modification
+Modification
+Introduction
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+
 3
 1
 2,3
+
+1,3
 
 1
 2bis
@@ -4512,105 +4775,44 @@ t
 
 1
 
-En vigueur le
-
-(RA/FAO 2001 258)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.10.2001
-
-(RA/FAO 2001 258)
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 270.11.5-18
+
+modif. en
+
+(RA/FAO 2003 494)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 08.07.2003
+
+(RA/FAO 2003 494)
+
+bloc le 08.07.2003
 Art.
+T2, P2, C2,
+S5
 180
 218a
 218b
@@ -4625,9 +4827,53 @@ Art.
 218k
 
 Alinéa(s)
+
+En vigueur le
+
 t
 
 270.11.5-19
+
+modif. en
+
+Etat
+Modification
+
+historique article
+
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 2003 669)
+
+ev le 01.01.2004
+
+(RA/FAO 2003 669)
+
+bloc le 04.11.2003
 Art.
 155
 157
@@ -4649,25 +4895,8 @@ Art.
 188
 188b
 189
-191
-211
-213
-214
-215
-216
-217
-219
-219a
-
-modif. en bloc le 08.07.2003
-
-En vigueur le
-
-modif. en bloc le 04.11.2003
 
 Alinéa(s)
-
-En vigueur le
 
 1,2
 1
@@ -4681,6 +4910,72 @@ En vigueur le
 1
 1
 1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+191
+211
+213
+214
+215
+216
+217
+219
+219a
+
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
 1
 1
 1
@@ -4690,102 +4985,10 @@ En vigueur le
 
 270.11.5-20
 
-modif. en bloc le 11.05.2004
-
-(RA/FAO 2003 494)
-
-ev le 08.07.2003
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-
-(RA/FAO 2003 669)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.2004
-
-Etat
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+modif. en
 
 (RA/FAO 2004 325)
 
-Alinéa(s)
-
-En vigueur le
-
-(RA/FAO 2003 669)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 historique article
 historique article
 historique article
@@ -4798,24 +5001,20 @@ historique article
 
 ev le 01.10.2004
 
-lien vers version 20
-
-Art.
-T2, P2, C1, S4, Ss3
-T2, P2, C1, S4, Ss4
-T2, P2, C1, S5
-
-(RA/FAO 2003 494)
-
-Etat
-Modification
-Modification
-Modification
-
 (RA/FAO 2004 325)
 
-T2, P2, C1, S6
-T2, P2, C1, S4
+bloc le 11.05.2004
+Art.
+T2, P2, C1,
+S4, Ss3
+T2, P2, C1,
+S4, Ss4
+T2, P2, C1,
+S5
+T2, P2, C1,
+S6
+T2, P2, C1,
+S4
 32
 33
 35
@@ -4860,6 +5059,109 @@ T2, P2, C1, S4
 73d
 73
 73a
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Introduction
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Abrogation
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Abrogation
+Abrogation
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 74
 75
 75a
@@ -4871,121 +5173,6 @@ T2, P2, C1, S4
 80
 81
 82
-
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 83
 84
 85
@@ -5043,6 +5230,7 @@ historique article
 136a
 136b
 136c
+136d
 
 2,3
 
@@ -5056,6 +5244,17 @@ historique article
 
 Abrogation
 Modification
+Introduction
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
 Modification
 Introduction
 Introduction
@@ -5108,6 +5307,7 @@ Modification
 Modification
 Modification
 Abrogation
+Introduction
 Introduction
 Introduction
 Introduction
@@ -5169,8 +5369,19 @@ historique article
 historique article
 historique article
 historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
-136d
 136e
 137
 137a
@@ -5198,77 +5409,74 @@ historique article
 206
 207
 
+Introduction
+Modification
+Introduction
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+
 1
 2
 
 270.11.5-21
 
-modif. en bloc le 08.03.2005
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Introduction
-Modification
-Introduction
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+modif. en
 
 (RA/FAO 15.03.2005)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 ev le 01.04.2005
 
 (RA/FAO 15.03.2005)
 
-lien vers version 21
-
+bloc le 08.03.2005
 Art.
 39b
 75
@@ -5290,33 +5498,7 @@ t,1 ch.2
 
 270.11.5-22
 
-modif. en bloc le 10.07.2007
-
-lien vers version 22
-
-Art.
-T2, P2, C1, S2
-T2, P2, C1, S4, Ss3
-4
-33
-39
-42
-50
-55
-58
-61
-71
-
-Alinéa(s)
-
-4
-
-1
-1c
-1
-1
-2-3
-t
+modif. en
 
 Etat
 Introduction
@@ -5328,9 +5510,6 @@ Modification
 Abrogation
 
 (RA/FAO 27.07.2007)
-lien vers texte FAO
-
-En vigueur le
 
 historique article
 historique article
@@ -5344,31 +5523,22 @@ ev le 01.09.2007
 
 (RA/FAO 27.07.2007)
 
-Etat
-Modification
-Modification
-Introduction
-Modification
-
-historique article
-historique article
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+bloc le 10.07.2007
+Actes liés
+Art.
+T2, P2, C1,
+S2
+T2, P2, C1,
+S4, Ss3
+4
+33
+39
+42
+50
+55
+58
+61
+71
 72
 73d
 75
@@ -5379,6 +5549,70 @@ historique article
 91
 92
 93
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+4
+
+1
+1c
+1
+1
+2-3
+t
+1
+1
+1c
+3
+1
+2
+
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 106
 106
 107
@@ -5397,14 +5631,6 @@ historique article
 180
 181
 181
-
-1
-1
-1c
-3
-1
-2
-
 181a
 182a
 182a
@@ -5434,19 +5660,57 @@ historique article
 239
 240
 
-3
-1-2
-2bis
-1-2
-2bis
-1
-1-2
-2bis
-
 1
 2
 4
 2
+
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
 
 4
 
@@ -5456,7 +5720,14 @@ historique article
 6
 1
 3
-
+3
+1-2
+2bis
+1-2
+2bis
+1
+1-2
+2bis
 1
 1
 2
@@ -5477,148 +5748,144 @@ historique article
 1
 1
 
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 270.11.5-23
 
-modif. en bloc le 27.05.2008
+modif. en
 
-lien vers version 23
+(RA/FAO 06.06.2008)
 
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 15.04.2008
+
+(RA/FAO 06.06.2008)
+
+bloc le 27.05.2008
+Actes liés
 Art.
 T4, P2
 254
 
 Alinéa(s)
 
+270.11.5-24
+
 En vigueur le
 
-(RA/FAO 06.06.2008)
-lien vers texte FAO
+caduc le 24.06.2008
 
 Etat
 Abrogation
 Abrogation
 
-ev le 15.04.2008
-
-(RA/FAO 06.06.2008)
+(RA/FAO 04.07.2008)
 
 historique article
+historique article
+
+ev le 01.07.2008
+
+(RA/FAO 04.07.2008)
+Actes liés
+
+Cette modiﬁcation a été abrogée par arrêté du 12 août 2008 (FAO 19.08.2008). En conséquence, les abrogations des articles 59 et 60 prévues par
+cette modification sont annulées.
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+Abrogation
+historique article
+59
+Abrogation
+historique article
+60
+
+270.11.5-25
+
+modif. en
+bloc le 10.03.2009
+
+(RA/FAO 24.03.2009)
+
+ev le 01.04.2009
+
+(RA/FAO 24.03.2009)
+
+Actes liés
+Art.
+T3, P2, C4
+T3, P2, C5
+T3, P2, C4,
+S8
+T3, P2, C5,
+S9
+50
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Abrogation
+Abrogation
+Introduction
+
+historique article
+historique article
+historique article
+
+Introduction
+
+historique article
+
+Modification
+
 historique article
 
 270.11.5
@@ -5634,10 +5901,6 @@ du 04.12.1984
 Préambule
 Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
 Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-T3, P2, C3,
-S2
-Comm. A :
 
 Art. 12a
 
@@ -5672,25 +5935,7 @@ lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-Art. 41
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
 Art. 42
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 42
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 43
 
 lien vers article
 
@@ -5708,37 +5953,14 @@ lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-Art. 44
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
 Art. 50
 
 lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 50
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. A : Code civil suisse du 10.12.1907 (RS 220)
 
 Art. 51
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 51
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 54
 
 lien vers article
 
@@ -5756,29 +5978,11 @@ lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-Art. 57
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
 Art. 58
 
 lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 58
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 59
-
-lien vers article
-
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
 
 Art. 59
 
@@ -5792,29 +5996,11 @@ lien vers article
 
 Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
-Art. 61
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
 Art. 62
 
 lien vers article
 
 Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 62
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 64a
-
-lien vers article
-
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
 
 Art. 64a
 
@@ -5848,7 +6034,7 @@ Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi féd�
 poursuite pour dettes et la faillite ( RSV 280.05)
 Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du
 11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-Comm. C :
+Comm. C : Tarif du 20.12.1983 des frais judiciaires en matière de poursuite et faillite ( RSV 280.31.1)
 
 Art. 107
 
@@ -5870,46 +6056,11 @@ lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
-Art. 126
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
 Art. 134
 
 lien vers article
 
 Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 134
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 136a
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 136c
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 136d lien vers article
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-
-Art. 136e
-
-lien vers article
-
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
 
 Art. 136a
 
@@ -6009,7 +6160,6 @@ Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi féd�
 dettes et la faillite ( RSV 280.05)
 Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du
 11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-
 Comm. C : Tarif du 20.12.1983 des frais judiciaires en matière de poursuite et faillite ( RSV 280.31.1)
 
 Art. 197
@@ -6124,7 +6274,7 @@ Art. 235a
 lien vers article
 
 Comm. A : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-Comm. B :
+Comm. B : Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
 
 Art. 235b lien vers article
 Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
@@ -6138,13 +6288,14 @@ Art. 238
 lien vers article
 
 Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B :
+Comm. B : Cette loi a été abrogée au 01.01.2009 par la loi du 28.10.2008 sur la procédure administrative
+(RSV 173.36)
 
 Art. 238a
 
 lien vers article
 
-Comm. A : Règlement du 07.07.1992 organique du Tribunal cantonal ( RSV 173.31.1)
+Comm. A : Règlement organique du Tribunal cantonal du 13.11.2007 ( RSV 173.31.1)
 
 Art. 251
 
