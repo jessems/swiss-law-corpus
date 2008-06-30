@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "771.110"
 title: "Kantonale Fischereiverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/83759/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16962"
 format: "pdf-layout"
 ---
@@ -79,7 +79,7 @@ Für die Fischerei in den Gewässern des Kantons Schwyz sind massgebend:
 - d) die Berücksichtigung der natürlichen Artenvielfalt und die Erhaltung lokaler Rassen;
 - e) die Gestaltung der Statistikformulare und die Auswertung der Fang- und Besatzstatistiken der natürlichen Gewässer;
 - f) die Erhebungen über die Zusammensetzung der Fischbestände und die Bezeichnung der Gewässerabschnitte mit gefährdeten Beständen;
-- g) die Erteilung der Bewilligung für technische Eingriffe in Gewässer (Art. 8 ff. des Bundesgesetzes).
+- g) die Stellungnahme zu technischen Eingriffen in Gewässern (Art. 8 ff. des Bundesgesetzes). Im Übrigen richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 ###### § 6[^11] Fischereikommission
 
@@ -363,7 +363,7 @@ Alle Rapporte sowie die richterlichen Verfügungen und Urteile sind dem zuständ
 
 <sup>3</sup> Die Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 16-789 mit Änderungen vom 27. April 1977 (GS 16-838; vom Eidg. Departement des Innern genehmigt am 18. August 1977), vom 30. Juni 1994 (GS 18-470) und vom 27. Oktober 2000 (Abl 2000 1709).
+[^1]: GS 16-789 mit Änderungen vom 27. April 1977 (GS 16-838; vom Eidg. Departement des Innern genehmigt am 18. August 1977), vom 30. Juni 1994 (GS 18-470), vom 25. Oktober 2000 (GS 19-640) und vom 19. September 2007 (PBG, GS 21-146e).
 [^2]: Ingress in der Fassung vom 30. Juni 1994.
 [^3]: SRSZ 100.000.
 [^4]: Buchstaben a und c in der Fassung vom 30. Juni 1994.
@@ -372,7 +372,7 @@ Alle Rapporte sowie die richterlichen Verfügungen und Urteile sind dem zuständ
 [^7]: SRSZ 771.100.
 [^8]: Abs. 1 Buchstaben a, c, f, g, h, i und n in der Fassung vom 27. April 1977; Randtitel, Abs. 1 Buchstaben b, d e, k, l, m und Abs. 2 in der Fassung vom 30. Juni 1994.
 [^9]: Fassung vom 30. Juni 1994.
-[^10]: Fassung vom 30. Juni 1994.
+[^10]: Abs. 2 Bst. g in der Fassung vom 19. September 2007.
 [^11]: Fassung vom 30. Juni 1994.
 [^12]: Abs. 1 und 2 in der Fassung vom 30. Juni 1994, Abs. 3 in der Fassung vom 25. Oktober 2000.
 [^13]: Aufgehoben am 30. Juni 1994.
@@ -397,5 +397,5 @@ Alle Rapporte sowie die richterlichen Verfügungen und Urteile sind dem zuständ
 [^32]: Abs. 1 in der Fassung vom 30. Juni 1994.
 [^33]: Fassung vom 30. Juni 1994.
 [^34]: Vom eidgenössischen Departement des Innern am 3. November 1976 genehmigt.
-[^35]: Am 1. Januar 1977 in Kraft getreten; Änderungen vom 30. Juni 1994 am 1. Januar 1995 (Abl 1994 1667), vom 25. Oktober 2000 am 1. Januar 2001 (Abl 2000 1983).
+[^35]: Am 1. Januar 1977 in Kraft getreten; Änderungen vom 30. Juni 1994 am 1. Januar 1995 (Abl 1994 1667), vom 25. Oktober 2000 am 1. Januar 2001 (Abl 2000 1983) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
 [^36]: GS 15-207.
