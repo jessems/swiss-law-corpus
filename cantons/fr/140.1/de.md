@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24290/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/24296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -117,11 +117,8 @@ Befugnisse
 
 1 Der Gemeindeversammlung stehen folgende Befugnisse zu:
 
-a) Sie beschliesst die Erteilung des Gemeindebürgerrechts und setzt die
-Höhe der Einbürgerungsgebühr gemäss dem Gesetz vom
-15. November 1996 über das freiburgische Bürgerrecht fest.
-bis
-a ) Sie beschliesst die Übertragung obligatorischer Gemeindeaufgaben.
+a) …
+abis) Sie beschliesst die Übertragung obligatorischer Gemeindeaufgaben.
 ater)
 Sie beschliesst die Änderung der Zahl der Gemeinderäte.
 b) Sie genehmigt den Voranschlag und die Jahresrechnung.
@@ -130,16 +127,15 @@ werden können und die diesbezüglichen Zusatzkredite, und beschliesst
 über die Deckung dieser Ausgaben.
 d) Sie bewilligt die im Voranschlag nicht vorgesehenen Ausgaben, mit
 Ausnahme jener, deren Betrag sich aus dem Gesetz ergibt.
-
+e) Sie beschliesst Steuern und andere öffentliche Abgaben, mit Ausnahme
+der Kanzleigebühren.
+f) Sie erlässt die allgemeinverbindlichen Reglemente.
 3
 
 Gemeinden – G
 
 140.1
 
-e) Sie beschliesst Steuern und andere öffentliche Abgaben, mit Ausnahme
-der Kanzleigebühren.
-f) Sie erlässt die allgemeinverbindlichen Reglemente.
 g) Sie beschliesst den Kauf, den Verkauf, den Tausch, die Schenkung
 oder die Teilung von Grundstücken, die Begründung beschränkter
 dinglicher Rechte und alle anderen Geschäfte, deren wirtschaftlicher
@@ -175,25 +171,22 @@ Amtsperiode.
 Steuern festzusetzen; sie selber hat dabei den Gegenstand der Abgabe, den
 Kreis der Abgabepflichtigen, die Berechnungskriterien und den
 Höchstbetrag der Abgabe festzulegen.
-4
-
-Gemeinden – G
-
-140.1
-
-4
-
-Die Gemeindeversammlung kann dem Gemeinderat die Befugnis
+4 Die Gemeindeversammlung kann dem Gemeinderat die Befugnis
 übertragen, innerhalb des von ihr gesetzten finanziellen Rahmens
 Ausgabeverpflichtungen
 einzugehen,
 die
 durch
 die
+4
+
+Gemeinden – G
+
+140.1
+
 Gemeindeübereinkünfte im Sinne von Artikel 108 dieses Gesetzes
 entstehen. Das Ausführungsreglement regelt die Modalitäten der
 Kompetenzdelegation. Diese erlischt am Ende der Amtsperiode.
-
 Art. 11
 Sitzungen
 1 Die Gemeindeversammlung wird vom Gemeinderat mindestens zweimal
@@ -230,22 +223,18 @@ Vorsitz
 1 Den Vorsitz der Gemeindeversammlungen führt der Gemeindeammann.
 Ist er verhindert, so wird er durch den Vizeammann oder durch ein anderes
 Mitglied des Gemeinderates ersetzt.
+2 Der Vorsitzende leitet die Verhandlungen und sorgt für die
+Aufrechterhaltung der Ordnung.
+
 5
 
 Gemeinden – G
 
 140.1
 
-2
-
-Der Vorsitzende leitet die Verhandlungen und sorgt für die
-Aufrechterhaltung der Ordnung.
 Art. 14
-
 Stimmenzähler
-
 1 Der Vorsitzende bezeichnet mindestens zwei Stimmenzähler, welche die
-
 Zahl der Aktivbürger festzustellen, die Stimmzettel auszuteilen und
 einzusammeln, sowie die Stimmen zu zählen haben.
 2…
@@ -280,6 +269,12 @@ Beratung stehenden Geschäften andere Anträge stellen. Das gleiche Recht
 steht im Rahmen ihrer Aufgaben den Kommissionen zu.
 3 Jeder Aktivbürger kann der Versammlung mit einem Ordnungsantrag
 vorschlagen, den Verlauf der Beratungen zu ändern.
+Art. 17
+b) Verschiedenes
+Nach Erledigung der Geschäfte der Tagesordnung kann jeder
+Aktivbürger zu anderen der Versammlung zustehenden Geschäften
+
+1
 
 6
 
@@ -287,10 +282,6 @@ Gemeinden – G
 
 140.1
 
-Art. 17
-b) Verschiedenes
-1 Nach Erledigung der Geschäfte der Tagesordnung kann jeder
-Aktivbürger zu anderen der Versammlung zustehenden Geschäften
 Anträge stellen. Die Versammlung entscheidet noch an der gleichen oder
 an der nächsten Sitzung, ob den Anträgen Folge gegeben werden soll; in
 diesem Fall werden sie dem Gemeinderat überwiesen, der dazu Stellung
@@ -327,14 +318,13 @@ wobei die Enthaltungen und die leeren Stimmzettel nicht gezählt werden.
 Im zweiten Wahlgang genügt das relative Mehr. Bei Stimmengleichheit
 nimmt der Vorsitzende die Entscheidung durch das Los vor.
 3…
+4…
 
 7
 
 Gemeinden – G
 
 140.1
-
-4…
 
 Art. 20
 Rückkommen
@@ -885,9 +875,8 @@ Bescheinigungen aus.
 i) Er spricht die in den Gemeindereglementen vorgesehenen Bussen aus.
 j) Er unterrichtet die Bevölkerung über Gemeindeangelegenheiten von
 allgemeinem Interesse.
-k) Er beschliesst die Aufnahme von Ausländern der zweiten Generation,
-von Schweizern und von Freiburgern in das Gemeindebürgerrecht und
-setzt die Einbürgerungsgebühr der Gemeinde fest.
+k) Er beschliesst gemäss dem Gesetz über das freiburgische Bürgerrecht
+über die Erteilung des Gemeindebürgerrechts.
 l) Er beantragt gegebenenfalls einen Gemeindezusammenschluss.
 Art. 61
 
