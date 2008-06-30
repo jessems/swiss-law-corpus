@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102"
 title: "Ordonnance du 29 juin 1988 concernant l'encouragement de l'instruction de jeunes Suisses et Suissesses de l'étranger (Ordonnance sur l'instruction des Suisses de l'étranger, OISE)"
 short: "OISE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ de jeunes Suisses et Suissesses de l’étranger
 418.01
 
 (Ordonnance sur l’instruction des Suisses de l’étranger, OISE)
-du 29 juin 1988 (Etat le 1er janvier 2008)
+du 29 juin 1988 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 14 de la loi du 9 octobre 19871 sur l’instruction des Suisses de l’étranger
+vu l’art. 14 de la loi du 9 octobre 1987 sur l’instruction des Suisses de l’étranger1
 (dénommée ci-après «loi»),
 arrête:
 
@@ -31,7 +31,8 @@ Définitions
 Art. 1
 1 Par classes secondaires du premier degré on entend celles qui correspondent à la
 
-période de scolarité obligatoire qui suit immédiatement l’école primaire. Par enseignement secondaire du deuxième degré on entend celui qui succède aux classes secondaires du premier degré et qui prépare à un métier ou à des études.
+période de scolarité obligatoire qui suit immédiatement l’école primaire. Par enseignement secondaire du deuxième degré on entend celui qui succède aux classes
+secondaires du premier degré et qui prépare à un métier ou à des études.
 2 Par enseignants suisses on entend les titulaires d’un certificat (brevet, diplôme)
 suisse d’enseignement. L’Office fédéral de la culture (office) peut, avec l’assentiment du canton de patronage, considérer comme enseignants suisses les membres du
 corps enseignant qui ne remplissent pas cette condition.2
@@ -75,16 +76,16 @@ remplit les conditions posées par la loi (art. 1 à 3 et, pour l’enseignement
 du deuxième degré, art. 4). On y joindra notamment:
 a.
 
-Un plan détaillé relatif au développement probable de l’école pendant les
+un plan détaillé relatif au développement probable de l’école pendant les
 quatre premières années;
 
 b.
 
-Un plan général de développement pour les trois années suivantes au moins;
+un plan général de développement pour les trois années suivantes au moins;
 
 c.
 
-Les statuts de l’école.
+les statuts de l’école.
 
 Art. 3
 
@@ -158,22 +159,22 @@ aux assurances AVS et AI est facultative, imposent contractuellement à ceux-ci
 l’obligation de s’affilier et prennent à leur charge la moitié des cotisations. La même
 réglementation s’applique à l’assurance-chômage lorsqu’elle est introduite à titre
 facultatif.
-Art. 7
+Art. 75
 
 Prévoyance professionnelle
 
-1 Les écoles doivent veiller à ce que le corps enseignant suisse bénéficie d’une pré-
+1 Les
 
-voyance professionnelle qui réponde aux exigences minimales de la loi fédérale du
-25 juin 19825 sur la prévoyance professionnelle vieillesse, survivants et invalidité
-(LPP). Les enseignants qui ne peuvent rester affiliés à la caisse de retraite de leur
-canton sont admis dans la Caisse fédérale d’assurance (CFA). Les écoles assument
-leurs obligations d’employeurs.
-2 Le département fixe, avec l’accord de la CFA, le gain assuré des enseignants cou-
+écoles doivent pourvoir à une prévoyance professionnelle des enseignants
+suisses qui respecte les exigences minimales de la loi du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité6.
 
-verts par cette caisse. En leur qualité d’organisations affiliées, les écoles prennent à
-leur charge les cotisations d’employeur qui sont prévues dans l’ordonnance du
-2 mars 19876 concernant la Caisse fédérale d’assurance.
+2 Les enseignants qui ne peuvent pas rester affiliés à une caisse de pensions canto-
+
+nale sont assurés auprès de PUBLICA. Les écoles sont des employeurs au sens de
+l’art. 4, al. 2, de la loi du 20 décembre 2006 relative à PUBLICA7 et elles sont tenues
+de remplir les obligations légales et réglementaires de l’employeur.
+3 Le département fixe le gain assuré des enseignants selon l’al. 2.
+
 Art. 8
 
 Assurance-accidents; assurance-maladie
@@ -194,10 +195,15 @@ celle qui est prévue aux art. 6 à 8. Les écoles doivent, en leur qualité d�
 verser des prestations au moins comparables.
 
 5
-6
 
+6
+7
+
+Nouvelle teneur selon le ch. II 7 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite
+du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
+1er juillet 2008 (RO 2008 2181).
 RS 831.40
-[RO 1987 1228. RO 1995 533 art. 70 al. 1].
+RS 172.222.1
 
 3
 
@@ -243,12 +249,12 @@ Fixation et versement des aides financières
 1 L’année comptable des écoles coïncide avec l’année scolaire.
 2 Par l’entremise de la représentation suisse compétente, les écoles remettent à l’of-
 
-fice un budget ainsi que le rapport, les comptes et le bilan de l’année scolaire écoulée, au plus tard trois mois après le début de l’année scolaire.7
+fice un budget ainsi que le rapport, les comptes et le bilan de l’année scolaire écoulée, au plus tard trois mois après le début de l’année scolaire.8
 3 L’office fixe le montant de l’aide financière en se fondant sur le budget qui lui a été
 
 remis, et le verse en deux tranches au cours de l’année scolaire.
 
-7
+8
 
 4
 
@@ -270,23 +276,24 @@ Demande d’aide financière
 
 1 Les associations de Suisses de l’étranger et les organisations suisses qui sollicitent
 
-une aide financière au sens de l’art. 10, al. 2, de la loi présentent à l’office une demande qui doit contenir en particulier les indications suivantes:
+une aide financière au sens de l’art. 10, al. 2, de la loi présentent à l’office une
+demande qui doit contenir en particulier les indications suivantes:
 a.
 
-Le montant de l’aide souhaitée, avec une justification détaillée;
+le montant de l’aide souhaitée, avec une justification détaillée;
 
 b.
 
-L’activité prévue;
+l’activité prévue;
 
 c.
 
-Le nombre, l’âge et le degré scolaire des élèves suisses intéressés (avec si
+le nombre, l’âge et le degré scolaire des élèves suisses intéressés (avec si
 possible une liste nominale);
 
 d.
 
-Le nom de l’organisme ou des personnes responsables ainsi que la contribution financière qu’ils entendent apporter.
+le nom de l’organisme ou des personnes responsables ainsi que la contribution financière qu’ils entendent apporter.
 
 2 Si les requérants se trouvent à l’étranger, la représentation suisse compétente donne
 
@@ -342,47 +349,46 @@ Commission
 pour l’application de la loi:
 a.
 
-L’administration fédérale, par trois délégués au plus;
+l’administration fédérale, par trois délégués au plus;
 
 b.
 
-La Conférence des directeurs cantonaux de l’instruction publique et
+la Conférence des directeurs cantonaux de l’instruction publique et
 l’Association des cantons de patronage, par un délégué chacune;
 
 c.
 
-L’ensemble des écoles suisses à l’étranger, par deux délégués, l’un représentant les comités d’écoles et l’autre, le corps enseignant;
+l’ensemble des écoles suisses à l’étranger, par deux délégués, l’un représentant les comités d’écoles et l’autre, le corps enseignant;
 
 d.
 
-La Conférence des associations suisses d’enseignants, par un délégué;
+la Conférence des associations suisses d’enseignants, par un délégué;
 
 e.
 
-Le Secrétariat des Suisses de l’étranger de la Nouvelle Société Helvétique,
+le Secrétariat des Suisses de l’étranger de la Nouvelle Société Helvétique,
 par un délégué;
 
 f.
 
-Le Comité des écoles suisses à l’étranger, par un délégué;
+le Comité des écoles suisses à l’étranger, par un délégué;
 
 g.
 
-La Fondation suisse pour la culture Pro Helvetia, par un délégué;
+la Fondation suisse pour la culture Pro Helvetia, par un délégué;
 
 h.
 
-L’Association pour la formation des jeunes Suisses de l’étranger, par un
-délégué;
+l’Association pour la formation des jeunes Suisses de l’étranger, par un délégué;
 
 i.
 
-La Fondation pour les cours préparatoires aux études universitaires en
-Suisse, par un délégué;
+la Fondation pour les cours préparatoires aux études universitaires en Suisse,
+par un délégué;
 
 k.
 
-Les organisations économiques suisses, par un délégué.
+les organisations économiques suisses, par un délégué.
 
 2 Le département nomme le président ou la présidente.
 3 L’office assure le secrétariat.
@@ -394,22 +400,23 @@ tâches suivantes:
 
 a.
 
-Donner des conseils sur les questions de principe touchant à l’application de
+donner des conseils sur les questions de principe touchant à l’application de
 la loi, particulièrement dans la préparation des décisions rendues en vertu de
 la loi;
 
 b.
 
-Donner son avis sur les demandes tendant à la reconnaissance d’écoles et à la
+donner son avis sur les demandes tendant à la reconnaissance d’écoles et à la
 reconnaissance spécifique de l’enseignement secondaire du deuxième degré;
 
 c.
 
-Donner son avis sur les propositions tendant à retirer à une école la reconnaissance, soit pour l’ensemble de son enseignement, soit pour l’enseignement secondaire du deuxième degré;
+donner son avis sur les propositions tendant à retirer à une école la reconnaissance, soit pour l’ensemble de son enseignement, soit pour l’enseignement
+secondaire du deuxième degré;
 
 d.
 
-Donner son avis sur les demandes de financement de l’instruction dispensée
+donner son avis sur les demandes de financement de l’instruction dispensée
 dans un cadre autre que les écoles suisses à l’étranger.
 
 Encouragement de l’instruction – O
@@ -421,12 +428,12 @@ Section 7
 Dispositions finales
 
 Art. 19
-1 L’ordonnance du 2 septembre 19818 concernant l’aide aux écoles suisses à l’étranger est abrogée.
-2 et 3 ...9
+1 L’ordonnance du 2 septembre 19819 concernant l’aide aux écoles suisses à l’étranger est abrogée.
+2 et 3 …10
 4 La présente ordonnance entre en vigueur le 1er juillet 1988.
 
-8
 9
+10
 
 [RO 1981 1606, 1987 438]
 Abrogés par le ch. IV 10 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
