@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26197/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/26201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
@@ -768,45 +768,22 @@ Art. 45
 Décisions de l’adjudicateur
 
 CHAPITRE 3
-Fichier central des adjudications
-Archivage
-Art. 46
-Tenue du fichier
-1 Les marchés de construction, de fournitures et de services adjugés selon
-l’accord intercantonal et le présent règlement sont enregistrés dans un
-fichier central des adjudications.
-
+Statistiques et archivage
+Art. 46 et 47
+…
+Art. 47a Statistiques (art. 4 al. 2 let. e AIMP)
+Sur demande de l’autorité intercantonale, la Direction de l’aménagement,
+de l’environnement et des constructions lui transmet, à l’intention de la
 17
 
 Marchés publics – R
 
 122.91.11
 
-2
-
-Le fichier est tenu par la Direction de l’aménagement, de
-l’environnement et des constructions.
-
-Art. 47
-Communication
-Les adjudicateurs communiquent immédiatement à la Direction de
-l’aménagement, de l’environnement et des constructions, aux fins
-d’enregistrement, une copie de chaque décision d’adjudication.
-2 La décision d’adjudication de marché de fournitures n’est communiquée
-à la Direction de l’aménagement, de l’environnement et des constructions
-que si la somme des commandes annuelles à une même entreprise dépasse
-10 000 francs.
-3 Les adjudications effectuées par un pool intercantonal ne sont pas
-enregistrées dans le fichier central des adjudications.
-1
-
-Art. 47a Statistiques (art. 4 al. 2 let. e AIMP)
-Sur demande de l’autorité intercantonale, la Direction de l’aménagement,
-de l’environnement et des constructions lui transmet, à l’intention de la
 Confédération, la statistique annuelle des marchés soumis aux traités
 internationaux.
 Art. 47b Archivage (art. 13 let. i AIMP)
-Sauf dispositions contraires, les dossiers relatifs aux marchés publics
+1 Sauf dispositions contraires, les dossiers relatifs aux marchés publics
 doivent être conservés au minimum trois ans après la fin de la procédure.
 2 Les dossiers comprennent :
 a) l’appel d’offres ;
@@ -817,18 +794,10 @@ e) les décisions prises ;
 f) l’offre retenue ;
 g) les rapports relatifs aux marchés soumis aux traités internationaux et
 adjugés selon la procédure de gré à gré (art. 9 al. 2).
-1
-
-18
-
-Marchés publics – R
-
-122.91.11
-
 CHAPITRE 4
 Concours
 Art. 48
-1 La construction d’un bâtiment ou d’un ouvrage d’art fait en principe
+construction d’un bâtiment ou d’un ouvrage d’art fait en principe
 l’objet d’un concours.
 2 L’adjudicateur peut toutefois renoncer au concours si la valeur est
 inférieure à :
@@ -841,6 +810,14 @@ présente une complexité particulière ou ne se prête pas à un concours.
 4 Les règlements des concours d’architecture et de génie civil établis par la
 Société suisse des ingénieurs et des architectes sont en principe
 applicables.
+1 La
+
+18
+
+122.91.11
+
+Marchés publics – R
+
 CHAPITRE 5
 Sanctions
 Art. 49
@@ -857,12 +834,6 @@ Dispositions finales
 Art. 50
 Abrogations
 Sont abrogés :
-19
-
-122.91.11
-
-Marchés publics – R
-
 a) le règlement du 16 avril 1974 concernant les soumissions et les
 adjudications des travaux et fournitures de l’Etat (RSF 122.91.41) ;
 b) l’arrêté du 27 janvier 1975 concernant la constitution d’un fichier
@@ -873,11 +844,21 @@ mandats aux architectes et aux ingénieurs et l’organisation de concours
 d) les articles 61 et 62 du règlement du 28 décembre 1981 d’exécution de
 la loi sur les communes (RSF 140.11).
 Art. 51
+
 Entrée en vigueur
+
 1 Le présent règlement entre en vigueur le 1er juillet 1998.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
+
 ———————
+
+19
+
+Marchés publics – R
+
+122.91.11
 
 Annexe 1
 Marchés de construction
@@ -912,12 +893,6 @@ compris
 517
 518
 
-20
-
-Marchés publics – R
-
-122.91.11
-
 Annexe 2
 Preuves
 1. Extrait du registre du commerce
@@ -930,6 +905,13 @@ techniques dont les entreprises disposent pour exécuter le travail prévu
 5. Diplômes et certificats attestant les capacités professionnelles des
 collaborateurs de l’entreprise et, voire ou, de ses cadres dirigeants,
 notamment des responsables prévus pour l’exécution du marché
+
+20
+
+Marchés publics – R
+
+122.91.11
+
 6. Déclaration concernant l’obligation de respecter les conditions de
 travail
 7. Listes des principaux travaux exécutés durant les cinq années qui ont
@@ -952,14 +934,8 @@ soumissionnaire en cas d’adjudication du marché
 14. Garantie bancaire
 15. Dernier rapport de l’organe de révision dans le cas des personnes
 morales
-21
-
-Marchés publics – R
-
-122.91.11
-
 16. Extrait du casier judiciaire des dirigeants et des responsables prévus
 pour l’exécution du marché
 17. Preuve du paiement des cotisations sociales et des impôts.
 
-22
+21
