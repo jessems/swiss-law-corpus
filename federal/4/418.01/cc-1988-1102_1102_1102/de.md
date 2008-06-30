@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102"
 title: "Verordnung vom 29. Juni 1988 über die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer (Auslandschweizer-Ausbildungsverordnung, AAV)"
 short: "AAV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Auslandschweizerinnen und Auslandschweizer
 418.01
 
 (Auslandschweizer-Ausbildungsverordnung, AAV)
-vom 29. Juni 1988 (Stand am 1. Januar 2008)
+vom 29. Juni 1988 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 14 des Auslandschweizer-Ausbildungsgesetzes vom
@@ -53,7 +53,8 @@ AS 1988 1102
 1
 SR 418.0
 2
-Fassung des zweiten Satzes gemäss Ziff. I 23 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit
+Fassung des zweiten Satzes gemäss Ziff. I 23 der V vom 26. Juni 1996 über die
+Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit
 1. Aug. 1996 (AS 1996 2243).
 
 1
@@ -148,20 +149,21 @@ damit verbundenen Versicherungszweigen (EO/ALV) zwingend unterstellt sind, gelte
 AHV/IV beitreten können, verpflichtet die Schule diese Lehrkräfte vertraglich zum
 Beitritt und erstattet ihnen die Hälfte der Beiträge an die Versicherung. Die gleiche
 Regelung gilt auch für eine allfällige künftige freiwillige ALV.
-Art. 7
+Art. 75
 
 Berufliche Vorsorge
 
 1 Die Schulen müssen für eine berufliche Vorsorge der Schweizer Lehrkräfte sorgen,
 
-die den Mindestanforderungen des Bundesgesetzes vom 25. Juni 19825 über die
-berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) entspricht. Lehrkräfte, die nicht einer kantonalen Pensionskasse angeschlossen bleiben können,
-werden in die Eidgenössische Versicherungskasse (EVK) aufgenommen. Die Schulen erfüllen die Arbeitgeberpflichten.
-2 Das Departement setzt im Einvernehmen mit der EVK die versicherten Verdienste
+die den Mindestanforderungen des Bundesgesetzes vom 25. Juni 19826 über die
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge entspricht.
+2 Lehrkräfte, die nicht einer kantonalen Pensionskasse angeschlossen bleiben kön-
 
-für die bei dieser Kasse versicherten Lehrkräfte fest. Die Schulen als angeschlossene
-Organisationen übernehmen alle Arbeitgeberbeiträge, die in der Verordnung vom
-2. März 19876 über die Eidgenössische Versicherungskasse vorgesehen sind.
+nen, werden bei PUBLICA versichert. Die Schulen sind Arbeitgeber nach Artikel 4
+Absatz 2 des PUBLICA-Gesetzes vom 20. Dezember 20067 und erfüllen die
+gesetzlichen und reglementarischen Arbeitgeberpflichten.
+3 Das Departement legt den versicherten Verdienst der Lehrkräfte nach Absatz 2 fest.
+
 Art. 8
 
 Unfallversicherung; Krankenversicherung
@@ -181,9 +183,12 @@ Artikeln 6–8 entspricht. Die Schulen erbringen mindestens vergleichbare Arbeit
 
 5
 6
+7
 
+Fassung gemäss Ziff. II 7 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
+infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
 SR 831.40
-[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+SR 172.222.1
 
 3
 
@@ -231,14 +236,14 @@ Festsetzung und Auszahlung der Finanzhilfen
 Schulen reichen dem Bundesamt über Kulturpflege (Bundesamt) über die
 zuständige schweizerische Vertretung spätestens drei Monate nach Beginn des
 Schuljahres den Voranschlag für das neue sowie Bericht, Rechnung und Bilanz für
-das abgelaufene Schuljahr ein.7
+das abgelaufene Schuljahr ein.8
 
 3 Das
 
 Bundesamt setzt aufgrund des eingereichten Voranschlags die Höhe der
 Finanzhilfen fest und zahlt diese im Verlaufe des Schuljahres in zwei Raten aus.
 
-7
+8
 
 4
 
@@ -400,14 +405,14 @@ Auslandschweizer – Ausbildungsverordnung
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
-1 Die Verordnung vom 2. September 19818 über die Unterstützung von Schweizer-
+1 Die Verordnung vom 2. September 19819 über die Unterstützung von Schweizer-
 
 schulen im Ausland wird aufgehoben.
-2 und 3 ...9
+2 und 3 …10
 4 Diese Verordnung tritt am 1. Juli 1988 in Kraft.
 
-8
 9
+10
 
 [AS 1981 1606, 1987 438]
 Aufgehoben durch Ziff. IV 10 der V vom 22. Aug. 2007 zur formellen Bereinigung des
