@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83527/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Es erfüllt die ihm nach der Gesetzgebung zustehenden Aufgaben und fördert
 die Zusammenarbeit der Departemente, Amtsstellen, Gemeinwesen untereinander und mit Privaten.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -190,7 +190,7 @@ Sonderbauwerke und Abwasserreinigungsanlagen.
 Alle Abwassersammelkanäle mit Ausnahme der Gebäude- und Grundstücksanschlussleitungen sind in der Regel öffentlich.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -316,7 +316,7 @@ Das zuständige Departement teilt das Kantonsgebiet in Gewässerschutzbereiche e
 2
 Der Regierungsrat regelt das Verfahren.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -400,7 +400,7 @@ Lieferanten von wassergefährdenden Flüssigkeiten und Revisionsunternehmen
 sind verpflichtet, die kantonale Gewässerschutzfachstelle über Anlagen mit
 Mängeln und mit abgelaufener Sanierungs- oder Revisionsfrist zu informieren.
 
-§ 28
+§ 28 9
 
 4. Erhaltung natürlicher Oberflächengewässer
 
@@ -411,7 +411,8 @@ Die Bezirke sind zuständig, ausnahmsweise Abweichungen vom natürlichen
 Gewässerverlauf in überbauten Gebieten (Art. 37 Abs. 3 GSchG) sowie das
 Überdecken oder Eindolen von Fliessgewässern (Art. 38 GSchG) zu bewilligen.
 3
-Vor der Verbauung von Oberflächengewässern sind die interessierten Amtsstellen und einspracheberechtigten Organisationen im Bewilligungsverfahren anzuhören.
+Im Übrigen gelten für bauliche Veränderungen oder technische Eingriffe an
+Bächen und Flüssen die Bestimmungen des Planungs- und Baugesetzes.
 1
 
 § 29
@@ -445,7 +446,7 @@ Bei allen neuen Wasserentnahmen legt die zuständige kantonale Behörde eine
 angemessene Restwassermenge fest (Art. 29 ff. GSchG).
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
 
@@ -573,7 +574,7 @@ nach fünf Jahren, sofern innert dieser Frist das Vorhaben nicht ausgeführt und
 die Abrechnung eingereicht wird.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 9
 
@@ -586,12 +587,13 @@ Die Ansprüche des Kantons aus Rückforderung verjähren zehn Jahre nach ihrer
 Entstehung.
 
 VI. Verfahrensbestimmungen
-§ 39
+§ 39 10
 
 1. Allgemeines
 
+1
 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich
-nach der Verordnung über die Verwaltungsrechtspflege.9
+nach der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 2
 Die für Gewässerschutzmassnahmen zuständigen Behörden koordinieren ihre
 Anordnungen mit anderen Behörden und interessierten Stellen.
@@ -599,7 +601,6 @@ Anordnungen mit anderen Behörden und interessierten Stellen.
 Verfügungen und Entscheide der Gemeinden und Bezirke, die sich auf das
 Gewässerschutzgesetz oder dessen Ausführungsrecht stützen, sind der kantonalen Gewässerschutzfachstelle gemäss deren Anordnung gleichzeitig wie den
 Betroffenen mitzuteilen.
-1
 
 § 40
 
@@ -611,12 +612,12 @@ dessen Ausführungsrecht stützen, die Rechtsmittel des kantonalen Rechts ergrei
 
 3. Sicherstellung
 
+1
 Zur Sicherstellung der Erfüllung der an eine Bewilligung geknüpften Bedingungen und Auflagen kann die zuständige Behörde eine angemessene Sicherheit
 (Abschluss einer Versicherung, Solidarbürgschaft, Kaution usw.) verlangen.
 2
 Zudem steht dem Gemeinwesen für alle Forderungen, die sich auf die Gewässerschutzgesetzgebung des Bundes und des Kantons sowie das Abwasserreglement der Gemeinde stützen und für die der Grundeigentümer haftet, ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes
 zum schweizerischen Zivilgesetzbuch zu.
-1
 
 § 42
 
@@ -695,7 +696,7 @@ a) wer bei privaten Abwasseranlagen den Schlamm nicht periodisch fachgerecht ent
 
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 11
 
@@ -767,10 +768,10 @@ dieser Verordnung widersprechen, vor.
 3. Aufhebung und Änderung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung
-zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 197310
+zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 197311
 aufgehoben.
 2
-Das Wasserrechtsgesetz11 wird wie folgt geändert:
+Das Wasserrechtsgesetz12 wird wie folgt geändert:
 1
 
 § 9 Abs. 3
@@ -806,19 +807,20 @@ Der bisherige Absatz wird zu Absatz 2.
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 13
 
 712.110
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.12
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.13
 2
 
 1
-
-GS 19-580 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115h).
+GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h) und vom 19.
+September 2007 (PBG, GS 21-146c).
+2
 SR 814.20.
 3
 SRSZ 100.000.
@@ -833,14 +835,16 @@ SRSZ 530.110.
 8
 SRSZ 513.111.
 9
-SRSZ 234.110.
+Abs. 3 in der Fassung vom 19. September 2007.
 10
-GS 16-347.
+Abs. 1 in der Fassung vom 19. September 2007.
 11
-SRSZ 451.100.
+GS 16-347.
 12
-1. Januar 2001 (Abl 2000 1900). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl
-2007 2398) in Kraft getreten.
-2
+SRSZ 451.100.
+13
+1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008
+(Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft
+getreten.
 
 14
