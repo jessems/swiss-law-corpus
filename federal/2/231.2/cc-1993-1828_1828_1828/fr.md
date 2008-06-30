@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Loi fédérale du 9 octobre 1992 sur la protection des topographies de produits semi-conducteurs (Loi sur les topographies, LTo)"
 short: "LTo"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20070101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de produits semi-conducteurs
 231.2
 
 (Loi sur les topographies, LTo)
-du 9 octobre 1992 (Etat le 13 juin 2006)
+du 9 octobre 1992 (Etat le 1er juillet 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64 et 64bis de la constitution1,
@@ -111,12 +111,9 @@ a.
 de copier la topographie par quelque moyen et sous quelque forme que ce
 soit;
 
-b.
-
-de proposer au public, d’aliéner, de louer, de prêter ou, de quelque autre
-manière, de mettre en circulation ou d’importer à ces fins la topographie ou
-des copies de celle-ci.
-
+b.3 de proposer au public, d’aliéner, de louer, de prêter ou de mettre de quelque
+autre manière en circulation, ou d’importer, d’exporter ou de faire transiter à
+ces fins la topographie ou des copies de celle-ci.
 Art. 6
 
 Epuisement de droits
@@ -143,8 +140,12 @@ bonne foi, mais qui contiennent des copies illicites de topographies.
 
 mine si le droit à rémunération est fondé et, dans l’affirmative, fixe le montant de
 celle-ci.
+3
 
 2
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
 
 Topographie – LF
 
@@ -179,43 +180,44 @@ Actions civiles
 
 1 Les actions civiles en matière de protection des topographies sont régies par les
 
-art. 61 à 66 de la loi du 9 octobre 1992 sur le droit d’auteur3.
+art. 61 à 66 de la loi du 9 octobre 1992 sur le droit d’auteur4.
 2 Les produits semi-conducteurs acquis de bonne foi (art. 8) ne tombent pas sous le
 
 coup de la confiscation d’exemplaires au sens de l’art. 63 de la loi susmentionnée.
-Art. 11
+Art. 115
 
-Dispositions pénales4
+Dispositions pénales
 
-1 Sur plainte du lésé, sera puni de l’emprisonnement pour un an au plus ou de
+1 Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou
 
-l’amende quiconque aura, intentionnellement et sans droit:
+d’une peine pécuniaire quiconque, intentionnellement et sans droit:
 a.
 
-copié une topographie, par n’importe quel moyen et sous quelque forme que
+copie une topographie, par n’importe quel moyen et sous quelque forme que
 ce soit;
 
 b.
 
-proposé au public, aliéné, loué, prêté ou, de quelque autre manière, mis en
-circulation une topographie ou l’aura importée à ces fins;
+propose au public, aliène, loue, prête ou, de quelque autre manière, met en
+circulation une topographie ou l’importe à ces fins;
 
 c.
 
-refusé de déclarer aux autorités compétentes la provenance des objets qui ont
+refuse de déclarer aux autorités compétentes la provenance des objets qui ont
 été produits ou mis en circulation de manière illicite et qui se trouvent en sa
 possession.
 
-2 Si l’auteur de l’infraction agit par métier, il sera poursuivi d’office. La peine sera
-l’emprisonnement et l’amende jusqu’à 100 000 francs.
+2 Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi
 
-3
+d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine
+pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également
+prononcée.
 4
+5
 
 RS 231.1
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
 
 3
 
@@ -223,12 +225,12 @@ de la LF du 13 déc. 2002 (RO 2006 3459).
 
 Droit d’auteur
 
-Art. 12
+Art. 126
 
 Intervention de l’Administration des douanes
 
-L’intervention de l’Administration des douanes est régie par les art. 75 à 77 de la loi
-du 9 octobre 1992 sur le droit d’auteur5.
+L’intervention de l’Administration des douanes est régie par les art. 75 à 77h de la
+loi du 9 octobre 1992 sur le droit d’auteur7.
 
 Chapitre 2
 
@@ -238,7 +240,7 @@ Art. 13
 
 Compétence
 
-L’Institut fédéral de la propriété intellectuelle (Institut)6 tient le registre des topographies.
+L’Institut fédéral de la propriété intellectuelle (Institut)8 tient le registre des topographies.
 Art. 14
 
 Dépôt de la demande d’inscription
@@ -290,11 +292,14 @@ Publicité du registre
 Contre émolument, chacun peut consulter le registre et les dossiers de demande et
 obtenir des renseignements sur le contenu de ces documents.
 
-5
 6
+7
+8
 
 4
 
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
 RS 231.1
 Nouvelle expression selon le ch. 3 de l’annexe à la loi du 19 déc. 2003 sur la signature
 électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03). Il a été tenu compte de
@@ -302,7 +307,7 @@ cette modification dans tout le présent texte.
 
 Topographie – LF
 
-Art. 16a7
+Art. 16a9
 
 231.2
 
@@ -319,7 +324,7 @@ exiger une rémunération pour ce service.
 5 Les publications de l’institut peuvent être présentées sous forme électronique; la
 
 version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
-Art. 178
+Art. 1710
 
 Chapitre 3
 Section 1
@@ -357,8 +362,8 @@ vigueur de la présente loi continuent de produire effet selon les règles du dr
 2 Sauf stipulation contraire, ces contrats ne s’appliquent pas aux droits instaurés par
 
 la présente loi.
-7
-8
+9
+10
 
 Introduit par le ch. 3 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
 en vigueur depuis le 1er janv. 2005 (RS 943.03).
@@ -379,12 +384,12 @@ Art. 21
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur à la même date que la loi du 9 octobre 1992 sur le droit
 
-d’auteur9.
-Date de l’entrée en vigueur:10 1er juillet 1993
+d’auteur11.
+Date de l’entrée en vigueur:12 1er juillet 1993
 Art. 17: 1er janvier 1994
 
-9
-10
+11
+12
 
 6
 

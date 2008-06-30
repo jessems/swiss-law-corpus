@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Legge federale del 9 ottobre 1992 sulla protezione delle topografie di prodotti a semiconduttori (Legge sulle topografie, LTo)"
 short: "LTo"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20070101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ a semiconduttori
 231.2
 
 (Legge sulle topografie LTo)
-del 9 ottobre 1992 (Stato 13 giugno 2006)
+del 9 ottobre 1992 (Stato 1° luglio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale1;
@@ -98,11 +98,8 @@ a.
 
 copiare la topografia con qualsiasi mezzo o in qualsivoglia forma;
 
-b.
-
-proporre al pubblico, alienare, locare, prestare o mettere in circolazione in
-qualsiasi altro modo o importare a tal fine la topografia o copie della stessa.
-
+b.3 immettere sul mercato, proporre al pubblico, alienare, locare, prestare o diffondere in qualsiasi altro modo oppure importare, esportare o far transitare a
+tal fine la topografia o copie della stessa.
 Art. 6
 
 Principio dell’esaurimento dei diritti
@@ -128,7 +125,12 @@ fede, ma che contengono copie illecite di topografie.
 
 determina se il diritto alla rimunerazione è fondato e, nell’affermativa, ne fissa l’ammontare.
 
+3
+
 2
+
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551 2567; FF 2006 1).
 
 231.2
 
@@ -159,17 +161,17 @@ Protezione di diritto civile
 
 1 La protezione di diritto civile delle topografie è retta dagli articoli 61 a 66 della
 
-legge del 9 ottobre 19923 sul diritto d’autore.
+legge del 9 ottobre 19924 sul diritto d’autore.
 2 I prodotti a semiconduttori acquistati in buona fede (art. 8) non sottostanno alla
 
 confisca di cui all’articolo 63 della legge summenzionata.
 Art. 11
 
-Disposizioni penali4
+Disposizioni penali
 
-1 A querela della parte lesa è punito con la detenzione sino a un anno o con la multa
+1 A querela della parte lesa è punito con una pena detentiva fino a un anno o con una
 
-chiunque intenzionalmente e illecitamente:
+pena pecuniaria chiunque intenzionalmente e illecitamente:5
 a.
 
 copia una topografia con qualsiasi mezzo o in qualsivoglia forma;
@@ -179,22 +181,24 @@ b.
 offre, aliena, dà in locazione, presta o mette altrimenti in circolazione oppure
 importa a tal fine topografie o copie delle stesse;
 
-c.
+c.6 si rifiuta d’indicare all’autorità competente la provenienza degli oggetti in
+suo possesso illecitamente fabbricati o immessi sul mercato.
+2 Chiunque commette a titolo commerciale un reato di cui al capoverso 1 è persegui-
 
-rifiuta di dichiarare alle autorità competenti la provenienza degli oggetti in
-suo possesso prodotti o messi in circolazione illecitamente.
-
-2 Se l’autore fa mestiere di tali atti, si procede d’ufficio. La pena è la detenzione e la
-
-multa fino a 100 000 franchi.
-
-3
+to d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena
+pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.7
 4
+5
+6
+7
 
 RS 231.1
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551 2567; FF 2006 1).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551 2567; FF 2006 1).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551 2567; FF 2006 1).
 
 3
 
@@ -203,17 +207,17 @@ Art. 12
 
 Proprietà intellettuale
 
-Intervento dell’Amministrazione delle dogane
+Intervento dell’Amministrazione delle dogane8
 
-L’intervento dell’Amministrazione delle dogane è retto dagli articoli 75 a 77 della
-legge del 9 ottobre 19925 sul diritto d’autore.
+L’intervento dell’Amministrazione delle dogane è retto dagli articoli 75–77h della
+legge del 9 ottobre 19929 sul diritto d’autore.
 
 Capitolo 2: Registro delle topografie
 Art. 13
 
 Competenza
 
-L’Istituto federale della proprietà intellettuale (Istituto)6 tiene il registro delle topografie.
+L’Istituto federale della proprietà intellettuale (Istituto)10 tiene il registro delle topografie.
 Art. 14
 
 Deposito della domanda d’iscrizione
@@ -264,11 +268,14 @@ Pubblicità del registro
 Ognuno può, versando una tassa, consultare il registro e i documenti della domanda
 ed informarsi del contenuto di tali documenti.
 
-5
-6
+8
+9
+10
 
 4
 
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551 2567; FF 2006 1).
 RS 231.1
 Nuova espr. giusta il n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
 dal 1° gen. 2005 (RS 943.03). Di detta modifica è stato tenuto conto in tutto il presente
@@ -278,7 +285,7 @@ testo.
 
 Topografie – LF
 
-Art. 16a7
+Art. 16a11
 
 Comunicazione elettronica con le autorità
 
@@ -296,7 +303,7 @@ servizio.
 
 elettronica è tuttavia determinante soltanto se i dati sono pubblicati esclusivamente
 in forma elettronica.
-Art. 178
+Art. 1712
 
 Capitolo 3: Disposizioni finali
 Sezione 1: Esecuzione
@@ -324,8 +331,8 @@ Contratti esistenti
 
 presente legge, nonché gli atti di disposizione effettuati sulla base di tali contratti
 permangono efficaci secondo le norme del diritto anteriore.
-7
-8
+11
+12
 
 Introdotto dal n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal
 1° gen. 2005 (RS 943.03).
@@ -344,15 +351,15 @@ presente legge.
 Sezione 3: Referendum ed entrata in vigore
 Art. 21
 1 La presente legge sottostà al referendum facoltativo.
-2 Essa entra in vigore simultaneamente alla legge del 9 ottobre 19929 sul diritto
+2 Essa entra in vigore simultaneamente alla legge del 9 ottobre 199213 sul diritto
 
 d’autore.
-Data dell’entrata in vigore: 1° luglio 199310
-Articolo 17: 1° gennaio 199411
+Data dell’entrata in vigore: 1° luglio 199314
+Articolo 17: 1° gennaio 199415
 
-9
-10
-11
+13
+14
+15
 
 6
 
