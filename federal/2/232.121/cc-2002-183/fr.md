@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.121
 
 (Ordonnance sur les designs, ODes)
-du 8 mars 2002 (Etat le 1er mai 2007)
+du 8 mars 2002 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi fédérale
@@ -302,7 +302,7 @@ b.
 
 la taxe de publication, si le design est publié;
 
-c. et d ...8.
+c. et d …8.
 7
 8
 
@@ -316,7 +316,7 @@ Abrogées par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (R
 
 Designs – O
 
-3 ...9
+3 …9
 4 Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant
 
 doit payer en plus la taxe de publication avant que le design ne soit publié.10
@@ -417,7 +417,7 @@ trement et toutes les inscriptions dans le registre.
 
 d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le
 dossier.14
-3 ...15
+3 …15
 
 Art. 23
 
@@ -462,7 +462,7 @@ dossier, à moins que l’ajournement de la publication n’ait été requis.
 4 La consultation des documents justificatifs classés à part (art. 21, al. 2) relève de la
 
 compétence de l’Institut, qui se prononce après avoir consulté le titulaire.
-5 ...16
+5 …16
 
 Art. 24
 
@@ -476,7 +476,7 @@ radiation.
 
 ou jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces
 pièces pendant cinq ans à compter du retrait, du rejet ou de l’irrecevabilité.
-3 ...17
+3 …17
 4 Sur requête, l’Institut rend au titulaire les représentations et les exemplaires des
 
 designs déposés après l’expiration du délai de conservation. La requête doit être
@@ -599,7 +599,7 @@ g.
 les modifications des inscriptions figurant dans le registre.
 
 4 L’Institut peut inscrire d’autres indications d’intérêt public.
-5 ...19
+5 …19
 
 Art. 26
 
@@ -611,7 +611,7 @@ publication a été ajournée.
 2 Sur requête, l’Institut fournit les informations figurant dans le registre et établit des
 
 extraits.
-3 ...20
+3 …20
 
 Section 3
 
@@ -723,8 +723,8 @@ Rectifications
 Propriété industrielle
 
 Art. 32
-1 ...21
-2 et 3 ...22
+1 …21
+2 et 3 …22
 
 Art. 3323
 
@@ -733,7 +733,7 @@ Section 4
 Radiation du design
 
 Art. 34
-1 ...24
+1 …24
 2 Si la requête de radiation du design se fonde sur un jugement, il faut y annexer une
 
 copie dudit jugement et un document attestant son entrée en force.25
@@ -807,33 +807,22 @@ Chapitre 5
 
 Intervention de l’Administration des douanes
 
-Art. 37
+Art. 3727
 
 Domaine d’application
 
-L’Administration fédérale des douanes est habilitée à intervenir:
-a.
-
-en cas d’importation, d’exportation ou de transit d’objets fabriqués illicitement;
-
-b.27 en cas de stockage de tels objets dans un entrepôt douanier ouvert, dans un
-entrepôt de marchandises de grande consommation ou dans un dépôt franc
-sous douane.
-Art. 38
+L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le
+territoire douanier suisse et de sortie dudit territoire d’objets fabriqués illicitement.
+Art. 3828
 
 Demande d’intervention
 
 1 Le
 
 titulaire ou le preneur de licence (requérant) doit présenter la demande
-d’intervention à la Direction générale des douanes. Dans les cas urgents, il peut la
-présenter directement au bureau de douane où les objets fabriqués illicitement seront
-importés ou exportés ou par laquelle ils transiteront.
+d’intervention à la Direction générale des douanes.
 
-2 Le requérant doit prouver son droit au moyen d’un extrait du registre et faire valoir
-
-son intérêt à le protéger.
-3 La demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité
+2 La demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité
 
 plus courte. Elle peut être renouvelée.
 Art. 39
@@ -843,32 +832,107 @@ Rétention des objets
 1 Si le bureau de douane retient des objets, il les garde en dépôt contre perception
 
 d’une taxe ou il les entrepose chez un tiers aux frais du requérant.
-2 Le requérant est habilité à inspecter les objets retenus. La personne habilitée à en
+2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
 
-disposer peut assister à l’inspection.
+propriétaire, une description précise et la quantité des objets retenus ainsi que le nom
+de l’expéditeur en Suisse ou à l’étranger desdits objets.29
 3 S’il s’avère, avant l’échéance des délais visés à l’art. 48, al. 2 ou 3, de la loi sur les
 
 designs, que le requérant ne pourra pas obtenir des mesures provisionnelles, les
 objets doivent être restitués sans délai.
+Art. 39a30
+
+Echantillons
+
+1 Le
+
+requérant peut présenter une demande pour solliciter la remise ou l’envoi
+d’échantillons à des fins d’examen ou encore l’inspection des objets retenus. Au lieu
+d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits objets si elles lui permettent d’effectuer cet examen.
 
 26
 27
+28
+29
+30
 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. 4 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
 
 11
 
 232.121
-Art. 40
 
 Propriété industrielle
 
-Taxes
+2 Le requérant peut présenter cette demande à la Direction générale des douanes en
 
-L’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes28 fixe
-les taxes de traitement de la demande d’intervention et de stockage des objets retenus.
+même temps que la demande d’intervention ou, pendant la rétention des objets,
+directement au bureau de douane qui retient les objets.
+Art. 39b31
+
+Protection des secrets de fabrication et d’affaires
+
+1 L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire
+
+des objets de la possibilité de refuser le prélèvement d’échantillons sur présentation
+d’une demande motivée. Elle lui impartit un délai raisonnable pour présenter cette
+demande.
+2 Si l’Administration des douanes autorise le requérant à inspecter les objets retenus,
+
+elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des
+intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du
+propriétaire, d’autre part.
+Art. 39c32
+
+Conservation des moyens de preuve en cas de destruction des objets
+
+1 L’Administration des douanes conserve les échantillons prélevés durant un an à
+
+compter de la communication adressée au déclarant, au possesseur ou au propriétaire
+conformément à l’art. 48, al. 1 de la loi sur les designs. Après expiration de ce délai,
+elle invite le déclarant, le possesseur ou le propriétaire à reprendre possession des
+échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le
+déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il
+ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes
+détruit les échantillons.
+2 Au lieu de prélever des échantillons, l’Administration des douanes peut faire des
+
+photographies des objets détruits pour autant que cette mesure permette de garantir
+la conservation des moyens de preuve.
+Art. 4033
+
+Emoluments
+
+Les émoluments perçus pour l’intervention de l’Administration des douanes sont
+fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
+fédérale des douanes34.
+
+31
+32
+33
+34
+
+12
+
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2549).
+RS 631.035
+
+232.121
+
+Designs – O
 
 Chapitre 6
 
@@ -878,7 +942,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels29 est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels35 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
@@ -890,66 +954,20 @@ Disposition transitoire pour les délais en cours
 
 Les délais impartis par l’Institut qui courent au moment de l’entrée en vigueur de la
 présente ordonnance restent inchangés.
-Art. 43a30
-
-Disposition transitoire de la modification du 18 octobre 2006
-
-Lorsque la consultation du dossier est demandée, l’Institut continue à procéder à un
-classement à part d’office des documents justificatifs contenant des secrets de fabrication ou d’affaires ainsi que d’autres informations, à la non-divulgation desquels le
-déposant a un intérêt légitime, jusqu’au 30 juin 2007.
+Art. 43a36
 Art. 44
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-28
-29
-30
+35
+36
 
-12
-
-[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avril 2007
-sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
 [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994,
 1978 20, 1995 1789 5161]
-Introduit par le le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4481).
-
-Designs – O
-
-232.121
-Annexe
-(art. 42)
-
-Modifications du droit en vigueur
-Les actes mentionnés ci-après sont modifiés comme suit:
-
-1. Ordonnance du 26 avril 1993 sur la protection des topographies de
-produits semi-conducteurs (Ordonnance sur les topographies, OTo)31
-Art. 7, let. g
-...
-Art. 11
-...
-
-2. Ordonnance du 19 octobre 1977 relative aux brevets d’invention
-(Ordonnance sur les brevets, OBI)32
-Art. 6
-...
-Art. 108, al. 1
-...
-Art. 109, al. 1, 2e phrase
-...
-Art. 121, al. 2, 2e phrase
-...
-
-31
-32
-
-RS 231.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 232.141. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de l’O
+du 14 mars 2008, avec effet au 1er juillet 2008 (RO 2008 1895).
 
 13
 
@@ -957,13 +975,57 @@ ordonnance.
 
 Propriété industrielle
 
-3. Ordonnance du 11 mai 1977 sur la protection des variétés33
-Art. 40, al. 1, phrase introductive, al. 2 et 3
-...
+Annexe
+(art. 42)
 
-33
+Modifications du droit en vigueur
+Les actes mentionnés ci-après sont modifiés comme suit:
+
+1. Ordonnance du 26 avril 1993 sur la protection des topographies de
+produits semi-conducteurs (Ordonnance sur les topographies, OTo)37
+Art. 7, let. g
+…
+Art. 11
+…
+
+2. Ordonnance du 19 octobre 1977 relative aux brevets d’invention
+(Ordonnance sur les brevets, OBI)38
+Art. 6
+…
+Art. 108, al. 1
+…
+Art. 109, al. 1, 2e phrase
+…
+Art. 121, al. 2, 2e phrase
+…
+
+37
+38
 
 14
 
+RS 231.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 232.141. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+Designs – O
+
+232.121
+
+3. Ordonnance du 11 mai 1977 sur la protection des variétés39
+Art. 40, al. 1, phrase introductive, al. 2 et 3
+…
+
+39
+
 RS 232.161. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
+
+15
+
+232.121
+
+16
+
+Propriété industrielle
