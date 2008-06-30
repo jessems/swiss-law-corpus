@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20070101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des ETH-Rates
 über die Professorinnen und Professoren
 der Eidgenössischen Technischen Hochschulen
 (Professorenverordnung ETH)
-vom 18. September 2003 (Stand am 27. Februar 2007)
+vom 18. September 2003 (Stand am 1. Juli 2008)
 Vom Bundesrat genehmigt am 26. November 2003
 
 Der ETH-Rat,
@@ -245,9 +245,9 @@ b.
 
 die Höhe des Anfangslohnes.
 
-3 Der Arbeitsvertrag regelt die allfällige Beteiligung des Arbeitgebers am Einkauf in
+3 Er regelt die allfällige Beteiligung des Arbeitgebers am Einkauf in die Pensions-
 
-die Pensionskasse des Bundes.
+kasse des Bundes (PUBLICA).6
 Art. 9
 
 Dauer der Anstellung
@@ -264,7 +264,18 @@ jeweils um höchstens ein Jahr verlängert.
 
 3 Es besteht keine Probezeit.
 
+6
+
+4
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
+
+Professorenverordnung ETH
+
 Art. 10
+
+172.220.113.40
 
 Assistenzprofessorinnen und Assistenzprofessoren mit Aussicht auf
 unbefristete Anstellung (Tenure Track)
@@ -273,12 +284,6 @@ unbefristete Anstellung (Tenure Track)
 
 Assistenzprofessorinnen und Assistenzprofessoren bei ihrer Ernennung die Überführung in eine unbefristete Anstellung zusichern (Tenure Track), unter der Bedingung,
 dass sie ein bestimmtes Leistungsziel erreichen.
-4
-
-Professorenverordnung ETH
-
-172.220.113.40
-
 2 Er ernennt eine Assistenzprofessorin oder einen Assistenzprofessor nach Absatz 1
 
 spätestens nach Ablauf der zweiten Anstellungsperiode zur ausserordentlichen
@@ -322,22 +327,24 @@ Empfehlung abgibt. Die Kommission besteht aus mindestens sechs Mitgliedern;
 davon dürfen drei der entsprechenden ETH nicht angehören. Drei der sechs Mitglieder werden von der Konferenz der Mitglieder des Lehrkörpers vorgeschlagen.
 3 Wird das Arbeitsverhältnis gekündigt, ohne dass die betroffene Person ein Ver-
 
-schulden trifft, und sind alle sinnvollen Möglichkeiten einer zumutbaren Weiterbeschäftigung ausgeschöpft, so hat die betroffene Person Anspruch auf Entschädigung. Diese beträgt bis zu zwei Bruttojahreslöhne. Die Entschädigung ist anteilsmässig zurückzuerstatten, wenn die betroffene Person innerhalb von zwei Jahren seit
-ihrer Entlassung bei einem Arbeitgeber nach Artikel 3 BPG angestellt wird.
-4 Professorinnen und Professoren, welche im Zeitpunkt der Wirksamkeit der Kündi-
-
-gung nach Absatz 3 das 58. Altersjahr vollendet haben und seit zehn Jahren im ETH
-
-5
+schulden trifft, und sind alle sinnvollen Möglichkeiten einer zumutbaren Weiterbeschäftigung ausgeschöpft, so hat die betroffene Person Anspruch auf Entschädi5
 
 172.220.113.40
 
 Bundespersonal
 
-Bereich angestellt waren, wird anstelle der Entschädigung nach Absatz 3 eine
-Altersrente der Pensionskasse des Bundes ausgerichtet.6 Bei der Berechnung der
-Rentenhöhe wird davon ausgegangen, die von der Kündigung betroffene Person
-habe im Zeitpunkt der Auflösung des Arbeitsverhältnisses das 65. Altersjahr vollendet. Die ETH vergüten der Pensionskasse des Bundes den im Zeitpunkt der Auflösung des Arbeitsverhältnisses nicht finanzierten Teil der Rente.
+gung. Diese beträgt bis zu zwei Bruttojahreslöhne. Die Entschädigung ist anteilsmässig zurückzuerstatten, wenn die betroffene Person innerhalb von zwei Jahren seit
+ihrer Entlassung bei einem Arbeitgeber nach Artikel 3 BPG angestellt wird.
+4 Professorinnen und Professoren, welche im Zeitpunkt der Wirksamkeit der Kündi-
+
+gung nach Absatz 3 das 58. Altersjahr vollendet haben und seit zehn Jahren im
+ETH-Bereich angestellt waren, wird anstelle der Entschädigung nach Absatz 3 eine
+Altersrente nach den Bestimmungen des Vorsorgereglements des Vorsorgewerks
+ETH-Bereich vom 9. November 20077 für die Professorinnen und Professoren der
+ETH (VR-ETH 2) ausgerichtet. Diese Altersrente wird wie eine Invalidenrente nach
+Artikel 57 VR-ETH 2 berechnet. Die ETH vergüten der Pensionskasse des Bundes
+den im Zeitpunkt der Auflösung des Arbeitsverhältnisses nicht finanzierten Teil der
+Rente.8
 Art. 14
 
 Ruhestand
@@ -348,7 +355,7 @@ dem:
 a.
 
 sie oder er die Altersgrenze nach Artikel 21 des Bundesgesetzes vom
-20. Dezember 19467 über die Alters- und Hinterlassenenversicherung
+20. Dezember 19469 über die Alters- und Hinterlassenenversicherung
 (AHVG) erreicht; oder
 
 b.
@@ -358,7 +365,7 @@ das Arbeitsverhältnis infolge von Invalidität aufgelöst wird.
 2 Die Professorin oder der Professor kann vorzeitig in den Ruhestand treten, sofern
 
 nach Auflösung des Arbeitsverhältnisses ein Anspruch auf eine Altersrente nach
-dem PKB-Gesetz vom 23. Juni 20008 besteht.
+dem VR-ETH 210 besteht.11
 3 Die Professorin oder der Professor und die Präsidentin oder der Präsident der ETH
 
 vereinbaren die zeitlichen und sachlichen Modalitäten des Rücktritts im Voraus.
@@ -373,7 +380,27 @@ halten und die allgemeinen Einrichtungen der ETH benützen. Die Präsidentin ode
 der Präsident der ETH kann ihnen Lehraufträge erteilen und andere Mandate übertragen sowie auf ihren Antrag hin Räume und weitere Einrichtungen zur Verfügung
 stellen.
 
+7
+8
+9
+10
+11
+
+6
+
+Noch nicht veröffentlicht.
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
+SR 831.10
+Noch nicht veröffentlicht.
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
+
+Professorenverordnung ETH
+
 Art. 15
+
+172.220.113.40
 
 Weiterführung des Professorentitels
 
@@ -388,44 +415,30 @@ von dieser Regel abweichen.
 
 nicht gestattet.
 
-6
-7
-8
-
-6
-
-AS 2004 725
-SR 831.10
-SR 172.222.0
-
-Professorenverordnung ETH
-
-172.220.113.40
-
 4. Abschnitt: Lohn und Zulagen
-Art. 169
+Art. 1612
 
 Lohn
 
 1 Bei der Anstellung wird der Anfangslohn zwischen dem Minimal- und dem Maxi-
 
 mallohn vereinbart, die für die betreffende Professorenkategorie massgebend sind.
-2 Die Minimal- und Maximallöhne betragen (Stand 2007):
+2 Die Minimal- und Maximallöhne betragen (Stand Juli 2008):
 
 a.
 
-für ordentliche Professorinnen und Professoren 190 192 Franken und
-250 251 Franken;
+für ordentliche Professorinnen und Professoren 199 131 Franken und
+262 013 Franken;
 
 b.
 
-für ausserordentliche Professorinnen und Professoren 162 675 Franken und
-222 734 Franken;
+für ausserordentliche Professorinnen und Professoren 170 321 Franken und
+233 202 Franken;
 
 c.
 
-für Assistenzprofessorinnen und Assistenzprofessoren 135 125 Franken und
-195 184 Franken.10
+für Assistenzprofessorinnen und Assistenzprofessoren 141 476 Franken und
+204 358 Franken.13
 
 3 Bei der Vereinbarung des Anfangslohnes werden die Berufserfahrung, die bishe-
 
@@ -434,13 +447,33 @@ rigen Leistungen sowie die Verhältnisse auf dem Arbeitsmarkt angemessen berück
 
 soren kann der ETH-Rat den Lohn im Einzelfall auf höchstens 115 Prozent des
 Maximallohns erhöhen.
-Art. 1711
+Art. 1714
 
 Lohnentwicklung
 
 1 Die Entwicklung des Lohnes der ordentlichen und ausserordentlichen Professorin-
 
 nen und Professoren beruht auf der Leistungsbeurteilung nach Artikel 4a.
+
+12
+13
+
+14
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
+Fassung gemäss Art. 6 Ziff. 2 der V des ETH-Rates vom 3. April 2008 über eine
+Lohnzulage für das Personal des ETH-Bereichs im Jahr 2008, vom BR genehmigt am
+7. Mai 2008 und in Kraft seit 1. Juli 2008 (SR 172.220.111.82).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
+
+7
+
+172.220.113.40
+
+Bundespersonal
+
 2 Über die Höhe der Lohnanpassung entscheidet die Präsidentin oder der Präsident
 
 der ETH im Rahmen der Minimal- und Maximallöhne nach Artikel 16 Absatz 2
@@ -457,33 +490,14 @@ b.
 höchstens 125 Prozent des Maximallohns zur Erhaltung besonders ausgewiesener ordentlicher Professorinnen und Professoren.
 
 4 Der ETH-Rat ist über Lohnerhöhungen nach Absatz 3 zu informieren.
-
-9
-10
-
-11
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
-Fassung gemäss Art. 6 Ziff. 2 der V des ETH-Rates vom 14. Dez. 2006 über eine Lohnzulage für das Personal des ETH-Bereichs im Jahr 2007, vom BR genehmigt am 14. Febr.
-2007 und in Kraft bis 31. Dez. 2007 (SR 172.220.111.82).
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
-
-7
-
-172.220.113.40
-
-Bundespersonal
-
 5 Der Lohn der Assistenzprofessorinnen und Assistenzprofessoren erhöht sich jähr-
 
 lich um einen Zwölftel der Differenz zwischen dem Minimal- und dem Maximallohn nach Artikel 16 Absatz 2 Buchstabe c.
-Art. 1812
+Art. 1815
 
 Anpassung der Lohnskala
 
-Für die Anpassung der Lohnskala gilt Artikel 28 der Personalverordnung ETHBereich vom 15. März 200113 sinngemäss.
+Für die Anpassung der Lohnskala gilt Artikel 28 der Personalverordnung ETHBereich vom 15. März 200116 sinngemäss.
 Art. 19
 
 Funktionszulagen
@@ -495,7 +509,7 @@ dürfen bis zu 15 Prozent des Höchstbetrages nach Artikel 16 Absatz 2 betragen.
 2 Die Präsidentin oder der Präsident der ETH kann Zulagen für Professorinnen und
 
 Professoren gewähren, welche zusätzliche Aufgaben wie die Leitung von Unterrichts- und Forschungseinheiten, die Leitung von Grossprojekten oder den Vorsitz
-von wichtigen Kommissionen innehaben.14 Die Zulagen dürfen die Funktionszulage
+von wichtigen Kommissionen innehaben.17 Die Zulagen dürfen die Funktionszulage
 für ein Vizepräsidium der ETH nicht übersteigen.
 3 Auf Funktionszulagen wird kein Teuerungsausgleich ausgerichtet.
 
@@ -505,23 +519,10 @@ Doppelprofessur
 
 Auf Antrag der Präsidentin oder des Präsidenten der ETH vereinbart der ETH-Rat
 mit den Professorinnen und Professoren, die gleichzeitig an mehreren Unterrichtsanstalten lehren, den Lohn und weitere Arbeitgeberleistungen unter Berücksichtigung ihrer ETH-externen Verpflichtungen.
-Art. 21
 
-Auslagenersatz
-
-1 Die Professorinnen und Professoren haben Anspruch auf Ersatz von Auslagen,
-
-welche ihnen auf Grund der beruflichen Tätigkeit entstanden sind. Die Verordnung
-des ETH-Rates vom 11. April 200215 über den Ersatz von Auslagen im ETHBereich ist anwendbar.
-2 Die ETH kann neu ernannten Professorinnen und Professoren bei einem aus beruf-
-
-lichen Gründen notwendigen Wohnortwechsel die Kosten für den Transport des
-persönlichen Mobiliars vergüten.
-
-12
-13
-14
 15
+16
+17
 
 8
 
@@ -530,13 +531,24 @@ Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt 
 SR 172.220.113
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
-SR 172.220.113.43
 
 Professorenverordnung ETH
 
-Art. 22
+Art. 21
 
 172.220.113.40
+
+Auslagenersatz
+
+1 Die Professorinnen und Professoren haben Anspruch auf Ersatz von Auslagen,
+
+welche ihnen auf Grund der beruflichen Tätigkeit entstanden sind. Die Verordnung
+des ETH-Rates vom 11. April 200218 über den Ersatz von Auslagen im ETHBereich ist anwendbar.
+2 Die ETH kann neu ernannten Professorinnen und Professoren bei einem aus beruf-
+
+lichen Gründen notwendigen Wohnortwechsel die Kosten für den Transport des
+persönlichen Mobiliars vergüten.
+Art. 22
 
 Verfahrens- und Parteikosten
 
@@ -577,7 +589,17 @@ Unbezahlter Urlaub
 Die Präsidentin oder der Präsident der ETH kann einer Professorin oder einem
 Professor einen unbezahlten Urlaub gewähren, sofern keine Interessen der ETH
 entgegenstehen.
+
+18
+
+SR 172.220.113.43
+
+9
+
+172.220.113.40
 Art. 25
+
+Bundespersonal
 
 Absenzen
 
@@ -588,12 +610,6 @@ Forschungseinheit, welcher die Professorin oder der Professor angehört, zu meld
 2 Eine Abwesenheit von mehr als einer Woche aus anderen Gründen bedarf während
 
 des Semesters der Bewilligung der Vorsteherin oder des Vorstehers der Unterrichtsund Forschungseinheit, welcher die Professorin oder der Professor angehört.
-
-9
-
-172.220.113.40
-
-Bundespersonal
 
 6. Abschnitt: Lohnfortzahlung und Betreuungszulagen
 Art. 26
@@ -646,26 +662,22 @@ Leistungen bei Berufsunfall
 krankheit besteht ein Anspruch:
 a.
 
-bei gänzlicher Erwerbsunfähigkeit: auf 100 Prozent des massgebenden Lohnes bis zum Ableben;
-
-b.
-
-bei teilweiser Erwerbsunfähigkeit: auf den dem Invaliditätsgrad gemäss
-Bundesgesetz vom 20. März 198116 über die Unfallversicherung (UVG) entsprechenden Anteil des massgebenden Lohnes bis zum Ableben.
-
-2 Die Leistungen der obligatorischen Versicherungen werden angerechnet.
-
-16
-
 10
 
-SR 832.20
+bei gänzlicher Erwerbsunfähigkeit: auf 100 Prozent des massgebenden Lohnes bis zum Ableben;
 
 Professorenverordnung ETH
 
-Art. 30
+b.
 
 172.220.113.40
+
+bei teilweiser Erwerbsunfähigkeit: auf den dem Invaliditätsgrad gemäss
+Bundesgesetz vom 20. März 198119 über die Unfallversicherung (UVG) entsprechenden Anteil des massgebenden Lohnes bis zum Ableben.
+
+2 Die Leistungen der obligatorischen Versicherungen werden angerechnet.
+
+Art. 30
 
 Lohnfortzahlung im Todesfall
 
@@ -677,8 +689,8 @@ Betreuungszulagen
 
 1 Die Professorinnen und Professoren haben Anspruch auf eine Betreuungszulage
 
-nach Artikel 41 der Personalverordnung ETH-Bereich vom 15. März 200117 für
-jedes Kind, das in ihrer Obhut steht und zu dem ein Kindesverhältnis nach Artikel 252 des Zivilgesetzbuchs18 besteht. Diesen Kindern sind Stief- und Pflegekinder
+nach Artikel 41 der Personalverordnung ETH-Bereich vom 15. März 200120 für
+jedes Kind, das in ihrer Obhut steht und zu dem ein Kindesverhältnis nach Artikel 252 des Zivilgesetzbuchs21 besteht. Diesen Kindern sind Stief- und Pflegekinder
 gleichgestellt, die von der Professorin oder dem Professor finanziell abhängig sind.
 2 Die Zulagen werden bis zum vollendeten 18. Altersjahr des Kindes ausgerichtet.
 
@@ -707,24 +719,13 @@ Betreuungszulage, so wird die Zulage für das entsprechende Kind nach diesem
 Artikel nur so weit ausgerichtet, als sie zusammen mit der gegenüber einem anderen
 Arbeitgeber einforderbaren Zulage den Betrag nach Anhang 2 der Personalverordnung ETH-Bereich vom 15. März 2001 nicht übersteigt.
 
-7. Abschnitt: Berufliche Vorsorge
-Art. 32
-1 Die Professorinnen und Professoren werden nach den Bestimmungen des PKB-
-
-Gesetzes19 obligatorisch bei der Pensionskasse des Bundes versichert.
-2 Sie haben offen zu legen:
-
-a.
-
-17
-18
 19
+20
+21
 
-Austrittsleistungen;
-
+SR 832.20
 SR 172.220.113
 SR 210
-SR 172.222.0
 
 11
 
@@ -732,28 +733,76 @@ SR 172.222.0
 
 Bundespersonal
 
+7. Abschnitt: Berufliche Vorsorge
+Art. 32
+1 Die Professorinnen und Professoren werden nach den Bestimmungen über die
+
+berufliche Vorsorge des BPG22 und des PUBLICA-Gesetzes vom 20. Dezember
+200623 bei PUBLICA versichert.24
+2 Sie haben offen zu legen:
+
+a.
+
+Austrittsleistungen;
+
 b.
 
-Vorbezüge nach der Verordnung vom 3. Oktober 199420 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge;
+Vorbezüge nach der Verordnung vom 3. Oktober 199425 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge;
 
 c.
 
 Leistungen wegen Ehescheidung (Art. 22 Bst. c. des Freizügigkeitsgesetzes
-vom 17. Dez. 199321);
+vom 17. Dez. 199326);
 
 d.
 
 erworbene Ansprüche namentlich bei Vorsorgeeinrichtungen des Auslands.
 
-3 Der für die Versicherung massgebende Lohn nach Artikel 4 des PKB-Gesetzes
+3 Der Lohn und die Lohnbestandteile nach den Artikeln 16–19 gelten als massge-
 
-vom 23. Juni 2000 entspricht den Lohnbestandteilen nach den Artikeln 16–19.
-4 Im Übrigen gelten die Bestimmungen der Pensionskasse des Bundes.
+bender Lohn und werden bei PUBLICA im Rahmen der reglementarischen Bestimmungen versichert.27
+4 Im Übrigen gelten die Bestimmungen des VR-ETH 228.
+5 Die Artikel 39a, 42a und 47a der Personalverordnung ETH-Bereich vom 15. März
+
+200129 (PVO-ETH) sind sinngemäss anwendbar. Die Höhe der Arbeitgeberbeteiligung an der Überbrückungsrente nach Anhang 5 der PVO-ETH entspricht dem für
+den Kaderplan 2 geltenden Prozentsatz. 30
 
 8. Abschnitt: Schutz von Personen- und Gesundheitsdaten
 Art. 33
 Für den Schutz von Personen- und Gesundheitsdaten sind die Artikel 59–61 der
-Personalverordnung ETH-Bereich vom 15. März 200122 anwendbar.
+Personalverordnung ETH-Bereich vom 15. März 200131 anwendbar.
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+12
+
+SR 172.220.1
+SR 172.222.1
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
+SR 831.411
+SR 831.42
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
+SR 172.220.113
+Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
+14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
+SR 172.220.113
+
+Professorenverordnung ETH
+
+172.220.113.40
 
 9. Abschnitt: Verfahrensbestimmungen
 Art. 34
@@ -761,7 +810,7 @@ Art. 34
 Verjährung
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 des Obligationenrechts23.
+den Artikeln 127 und 128 des Obligationenrechts32.
 Art. 35
 
 Interne Beschwerde
@@ -773,33 +822,14 @@ Beschwerdekommission.
 
 mission in Personalangelegenheiten kann Beschwerde bei der Eidgenössischen
 Personalrekurskommission geführt werden.
-3 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 196824 über
+3 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 196833 über
 
 das Verwaltungsverfahren.
-
-20
-21
-22
-23
-24
-
-12
-
-SR 831.411
-SR 831.42
-SR 172.220.113
-SR 220
-SR 172.021
-
-Professorenverordnung ETH
-
-Art. 3625
-
-172.220.113.40
+Art. 3634
 
 Verletzung arbeitsrechtlicher Pflichten
 
-Bei Verletzung arbeitsrechtlicher Pflichten finden die Artikel 58–58b der Personalverordnung ETH-Bereich vom 15. März 200126 Anwendung.
+Bei Verletzung arbeitsrechtlicher Pflichten finden die Artikel 58–58b der Personalverordnung ETH-Bereich vom 15. März 200135 Anwendung.
 
 10. Abschnitt: Übergangsbestimmungen
 Art. 37
@@ -821,8 +851,26 @@ eine Frist von mindestens zwei Monaten.
 
 Stande, so beendigt der ETH-Rat das Arbeitsverhältnis vor dem 31. Dezember 2004
 spätestens auf den 30. Juni 2005 durch schriftlichen Auflösungsvertrag oder durch
-Verfügung. Artikel 13 findet keine Anwendung.27
+Verfügung. Artikel 13 findet keine Anwendung.36
+32
+33
+34
+35
+36
+
+SR 220
+SR 172.021
+Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
+23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
+SR 172.220.113
+AS 2004 725
+
+13
+
+172.220.113.40
 Art. 38
+
+Bundespersonal
 
 Weitergeltung des alten Rechts
 
@@ -846,28 +894,13 @@ für altrechtliche Massnahmen und Ansprüche massgebenden Dienstjahre
 werden bei der Festlegung neurechtlicher Massnahmen und Ansprüche angerechnet,
 sofern das bestehende altrechtliche Dienstverhältnis unterbruchslos andauert oder
 ohne Unterbruch in ein neurechtliches Arbeitsverhältnis nach BPG überführt wird.
-
-25
-26
-27
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
-23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
-SR 172.220.113
-AS 2004 725
-
-13
-
-172.220.113.40
 Art. 40
-
-Bundespersonal
 
 Anrechnung der Dauer des bisherigen Dienstverhältnisses bei
 Assistenzprofessorinnen und Assistenzprofessoren
 
 Bei der Berechnung der erlaubten Maximaldauer der Anstellung der Assistenprofessorinnen und Assistenzprofessoren wird die Dauer des bisherigen Dienstverhältnisses angerechnet.
-Art. 40a28
+Art. 40a37
 
 Übergangsbestimmung zur Änderung vom 29. Juni 2005
 
@@ -884,7 +917,7 @@ Maximallohn erreicht ist.
 Art. 41
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-28
+37
 
 14
 
