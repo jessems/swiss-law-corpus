@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.100"
 title: "Gesetz über die Niederlassung und den Aufenthalt der Schweizer"
 lang: "de"
-version: "1984-05-01"
-source: "https://www.lexfind.ch/tolv/975/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/307"
 format: "pdf"
 ---
@@ -65,39 +65,49 @@ Die Einwohnerkontrolle kann den Schweizer Bürger bei der Anmeldung
 zur Person befragen, soweit die Angaben zur Erfüllung gesetzlicher Aufgaben notwendig sind.
 § 5
 1
-Jedermann kann in die ihn betreffenden Registerangaben Einsicht nehmen und in begründeten Fällen ihre Berichtigung oder Löschung verlangen.
+Jede Person kann in die sie betreffenden Registerangaben Einsicht nehmen und nach den Vorschriften des Gesetzes über die Information der
+Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
+24. Oktober 2006 1) deren Berichtigung, Ergänzung oder Löschung beantragen. 2)
 2
-Die Einwohnerkontrolle kann Daten über Name, Vorname, Alter, Bürgerort, Beruf und Adresse einer Person oder Personengruppe an Dritte
-weitergeben, wenn diese ein berechtigtes Interesse glaubhaft machen.
+Die Einwohnerkontrolle kann Daten über Name, Vorname, Alter, Bürgerort und Adresse einer Person oder Personengruppe nach den Vorschriften
+des Gesetzes über die Information der Öffentlichkeit, den Datenschutz
+und das Archivwesen (IDAG) an Dritte weitergeben (§ 16 IDAG). 3)
 3
-Jedermann kann aus wichtigen Gründen verlangen, dass die ihn betreffenden Registerangaben nicht weitergegeben werden.
+… 4)
 4
 Die systematisch geordnete Weitergabe von Daten zu kommerziellen
 Zwecken ist unzulässig.
 5
-Die Erteilung von Auskünften an Behörden und Amtsstellen bleibt
-vorbehalten.
+… 5)
 
-C. Schriften
-§ 6
-Heimatschein
+1) SAR 150.700
+2) Fassung gemäss Ziff. II./1. des Gesetzes über die Information der Öffentlichkeit,
 
-Jeder Schweizer hat nach Massgabe der einschlägigen Vorschriften 1)
-Anspruch auf einen Heimatschein.
-2
-Mit dem Heimatschein wird das Bürgerrecht des Schweizers nachgewiesen.
-1
-
-1) Bundesrätliche Verordnung über den Heimatschein vom 22. Dezember 1980
-
-(SR 143.12); Kantonale Verordnung über den Heimatschein vom 1. Juni 1981
-(SAR 123.131).
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 65).
+3) Fassung gemäss Ziff. II./1. des Gesetzes über die Information der Öffentlichkeit,
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 65).
+4) Aufgehoben durch Ziff. II./1. des Gesetzes über die Information der
+Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober
+2006, in Kraft seit 1. Juli 2008 (AGS 2008 S. 65).
+5) Aufgehoben durch Ziff. II./1. des Gesetzes über die Information der
+Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober
+2006, in Kraft seit 1. Juli 2008 (AGS 2008 S. 65).
 
 2
 
 G Niederlassung und den Aufenthalt der Schweizer
 
 122.100
+
+C. Schriften
+§ 6
+Jeder Schweizer hat nach Massgabe der einschlägigen Vorschriften 1) Heimatschein
+Anspruch auf einen Heimatschein.
+2
+Mit dem Heimatschein wird das Bürgerrecht des Schweizers nachgewiesen.
+1
 
 § 7
 1
@@ -119,7 +129,7 @@ zubringt, hat den Heimatausweis zu hinterlegen.
 Die Gemeinde bestätigt die Hinterlegung des Heimatscheines im Nieder- Empfangsbestätigung
 lassungsausweis, jene des Heimatausweises im Aufenthaltsausweis.
 § 11
-Der Bezug von Gebühren wird durch Dekret 1) geregelt.
+Der Bezug von Gebühren wird durch Dekret 2) geregelt.
 
 Gebührenbezug
 
@@ -127,27 +137,29 @@ Gebührenbezug
 Wer der Meldepflicht gemäss § 1 Abs. 1 und 2 nicht nachkommt oder die Strafen
 Schriften trotz Aufforderung nicht hinterlegt, wird vom Gemeinderat mit
 einer Busse bis Fr. 200.– bestraft.
-§ 13
-1
-Wer von einer Gemeinde wegzieht, hat Anspruch auf Rückgabe der Rückgabe
-hinterlegten Schriften.
-2
-Der Niederlassungs- bzw. Aufenthaltsausweis ist dabei zurückzugeben.
-3
-Die Schriftensperre im Strafverfahren 2) bleibt vorbehalten.
+1) Bundesrätliche Verordnung über den Heimatschein vom 22. Dezember 1980
 
-1) Dekret über Gebühren für Amtshandlungen und über Entschädigungsansätze
-
+(SR 143.12); Kantonale Verordnung über den Heimatschein vom 1. Juni 1981
+(SAR 123.131).
+2) Dekret über Gebühren für Amtshandlungen und über Entschädigungsansätze
 der Gemeinden vom 28. Oktober 1975 (SAR 661.710).
-2) § 83 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom
-
-11. November 1958 (SAR 251.100).
 
 3
 
 122.100
 
+Rückgabe
+
 G Niederlassung und den Aufenthalt der Schweizer
+
+§ 13
+1
+Wer von einer Gemeinde wegzieht, hat Anspruch auf Rückgabe der
+hinterlegten Schriften.
+2
+Der Niederlassungs- bzw. Aufenthaltsausweis ist dabei zurückzugeben.
+3
+Die Schriftensperre im Strafverfahren 1) bleibt vorbehalten.
 
 D. Schlussbestimmungen
 
@@ -160,29 +172,47 @@ Rechts
 Inkrafttreten,
 Publikation
 
-§ 14
-Der Regierungsrat erlässt die erforderlichen Vorschriften über die Führung der Kontrollen und Register, die Erhebung und den Schutz von
-Daten sowie die Ausgestaltung der Ausweise.
+§ 14 2)
+1
+Der Regierungsrat erlässt die erforderlichen Vorschriften über die Führung der Kontrollen und Register sowie die Ausgestaltung der Ausweise.
+2
+Für die Erhebung und den Schutz von Daten gelten die Vorschriften des
+Gesetzes über die Information der Öffentlichkeit, den Datenschutz und
+das Archivwesen (IDAG).
 § 15
 Durch dieses Gesetz sind aufgehoben:
-a) das Gesetz über die Niederlassung vom 13. Dezember 1907 1),
+a) das Gesetz über die Niederlassung vom 13. Dezember 1907 3),
 b) die Vollziehungsverordnung zum Gesetz über die Niederlassung vom
-30. Juni 1908 2),
+30. Juni 1908 4),
 c) die Verordnung über die Führung der Kontrolle der Niedergelassenen
-vom 31. Oktober 1930 3),
+vom 31. Oktober 1930 5),
 d) § 82 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli
-1968 4).
+1968 6).
 § 16
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat
 in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
 
-Angenommen in der Volksabstimmung vom 26. Juni 1983.
-Inkrafttreten: 1. Mai 1984 5)
+1) § 83 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom
 
-1) AGS Bd. 1 S. 571
-2) AGS Bd. 1 S. 584
-3) AGS Bd. 2 S. 428
-4) AGS Bd. 7 S. 221
-5) RRB vom 16. April 1983 (AGS Bd. 11 S. 191).
+11. November 1958 (SAR 251.100).
+2) Fassung gemäss Ziff. II./1. des Gesetzes über die Information der Öffentlichkeit,
+
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 65).
+3) AGS Bd. 1 S. 571
+4) AGS Bd. 1 S. 584
+5) AGS Bd. 2 S. 428
+6) AGS Bd. 7 S. 221
 
 4
+
+G Niederlassung und den Aufenthalt der Schweizer
+
+122.100
+
+Angenommen in der Volksabstimmung vom 26. Juni 1983.
+Inkrafttreten: 1. Mai 1984 1)
+
+1) RRB vom 16. April 1983 (AGS Bd. 11 S. 191).
+
+5
