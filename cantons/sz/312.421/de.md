@@ -3,40 +3,38 @@ jurisdiction: "SZ"
 number: "312.421"
 title: "Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/82023/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16642"
 format: "pdf"
 ---
 
 312.421
 Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die
-1
-Bekämpfung von Tierseuchen
+Bekämpfung von Tierseuchen 1
 (Vom 5. Februar 1992)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 27 der Kantonalen Vollzugsverordnung zum Bundesgesetz über
-2
-die Bekämpfung von Tierseuchen vom 28. November 1991,
+die Bekämpfung von Tierseuchen vom 28. November 1991, 2
 
 beschliesst:
 I. Organisation und Zuständigkeit
-§1
+§13
 
 Departement
 
-Das für den Vollzug zuständige Departement ist das Land- und Forstwirtschaftsdepartement.
+Das für den Vollzug zuständige Departement ist das Departement des Innern.
 §2
 
 Viehinspektoratskreise
-
-1
 
 Der Bezirk Einsiedeln wird in sieben und die Gemeinden Arth, Unteriberg,
 Schübelbach, Tuggen, Freienbach und Feusisberg werden in je zwei Viehinspektoratskreise aufgeteilt. Das Departement legt die Grenzen fest.
 2
 Alle übrigen Gemeinden bilden je einen einzigen Viehinspektoratskreis.
+1
+
 §3
 
 Bieneninspektoratskreise
@@ -52,7 +50,6 @@ II. Einrichtungen
 Notschlachtlokale
 
 1
-
 Regionale Notschlachtlokale bestehen in:
 a) Schwyz: für den Bezirk Schwyz ohne die Gemeinden Oberiberg, Unteriberg
 und Alpthal sowie die Bezirke Gersau und Küssnacht;
@@ -61,21 +58,20 @@ c) Schübelbach: für den Bezirk March;
 d) Samstagern: für den Bezirk Höfe.
 2
 Die Träger der Notschlachtlokale regeln die Benützung und setzen die Gebühren fest.
-SRSZ 31.1.2000
+
+SRSZ 1.2.2009
 
 1
 
 312.421
-3
-
 Die ungedeckten Betriebskosten sind unter Vorlage der Jahresrechnung beim
 Departement geltend zu machen. Sie werden übernommen, soweit angemessene
 Gebühren erhoben worden sind.
+3
+
 §5
 
 Regionale Sammelstellen
-
-1
 
 Regionale Sammelstellen, wo die Tierkörper aus den Gemeindesammelstellen
 nach Weisung des Departementes abzuliefern sind, bestehen in:
@@ -84,6 +80,8 @@ b) Altendorf.
 2
 Die Träger der regionalen Sammelstellen regeln die Benützung und erheben
 die Gebühren. Die ungedeckten Betriebskosten sind unter Vorlage der Jahresrechnung beim Departement geltend zu machen.
+1
+
 §6
 
 Direkte Entsorgung
@@ -96,18 +94,16 @@ Tierkörperbeseitigungsanlage vereinbart.
 
 Tierkörperbeseitigung
 
-1
-
 Die Tierkörperbeseitigungsanlage, wo die Tierkörper abzuliefern und zu beseitigen sind, ist die ECOREC SURSEE AG.
 2
 Der zuständige Kontrolltierarzt kann das Vergraben von Tierkörpern ausserhalb
 von Grundwasserschutzzonen und von Quelleneinzugsgebieten bewilligen, wenn
 die Bergung und der Transport der Tierkörper in die Beseitigungsanlage unzumutbar sind.
+1
+
 §8
 
 Besondere Abfälle
-
-1
 
 Das gewerbsmässige Einsammeln und Verwertung von Tierkörpern, Metzgerei-,
 Fleisch-, Fisch-, Küchen- und Speiseabfällen sowie von Rückständen aus der
@@ -117,6 +113,8 @@ Bewilligung erteilt hat.
 Die Verursacher von Schlachtnebenprodukten haben Metzgerei- und Fleischabfälle, Schlachtnebenprodukte sowie Stoffwechselprodukte auf eigene Kosten zu
 entsorgen. Sie haben dem Departement den Nachweis über eine langfristig
 gesicherte Entsorgung vorzulegen.
+1
+
 III. Beiträge
 §9
 
@@ -131,8 +129,6 @@ dem Kantonstierarzt ordnungsgemäss gemeldet worden ist.
 
 Tierverluste
 
-1
-
 Entschädigungen für Tierverluste werden unter Anrechnung eines allfälligen
 Verwertungserlöses nach folgenden Prozentsätzen des Schatzungswertes ausgerichtet:
 a) 90 Prozent bei folgenden Tierkrankheiten:
@@ -146,6 +142,8 @@ c) 70 Prozent bei folgenden Tierkrankheiten:
 Rotz, klassischer und afrikanischer Viruspest der Schweine, Vesikulärkrankheit der Schweine, Aujeszkyscher Krankheit der Schweine.
 2
 Bei Schafen, Ziegen und Schweinen wird die Entschädigung des Tiereigentümers auf jene Zahl der Tiere beschränkt, für die Ietztmals ein Tierseuchenbeitrag bezahlt wurde.
+1
+
 § 11
 
 Tiergesundheitsdienste
@@ -158,26 +156,28 @@ IV. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Die Weisung des Regierungsrates über das Rechnungswesen bei der Bekämp3
-fung von Tierseuchen vom 24. Horner 1954 wird aufgehoben.
+Die Weisung des Regierungsrates über das Rechnungswesen bei der Bekämpfung von Tierseuchen vom 24. Horner 1954 4 wird aufgehoben.
 § 13
 
 Inkrafttreten, Veröffentlichung
 
-1
-
-Diese Verordnung tritt rückwirkend auf 1. Januar 1992 in Kraft.
+Diese Verordnung tritt rückwirkend auf 1. Januar 1992 in Kraft.5
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+1
 2
 
 1
 
-GS 18-212.
+GS 18-212 mit Änderung vom 17. Juni 2008 (GS 22-22k).
 SRSZ 312.420.
 3
+Fassung vom 17. Juni 2008.
+4
 GS 13-504.
+5
+Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
 2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 3
