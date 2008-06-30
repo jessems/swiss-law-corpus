@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/127209/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/127211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -220,7 +220,11 @@ die Kantonale Jugendkommission (KJK),
 
 g
 
-die beratende Kommission für das Kinderzulagengesetz.
+die Kantonale Kindesschutzkommission (KSK), [Fassung vom 9. 4. 2008]
+
+h
+
+die beratende Kommission für das Kinderzulagengesetz. [Eingefügt am 9. 4. 2008]
 
 2 Die Kantonale Jugendkommission hat ein Antragsrecht betreffend alle jugendpolitisch massgebenden Fragen (Art. 4 Bst.
 
@@ -228,7 +232,6 @@ vom 19. Januar 1994 über Jugendhilfe und Koordination durch die Kantonale Jugen
 3 Der Regierungsrat und die Justiz-, Gemeinde- und Kirchendirektion können weitere beratende Kommissionen einsetzen oder
 
 externe Sachverständige beiziehen. Die Einsetzung ständiger Kommissionen erfolgt durch Verordnung.
-
 III. Führung
 Art. 6
 Direktorin oder Direktor
@@ -471,14 +474,13 @@ ist Bewilligungs- und Aufsichtsbehörde für das Pflegekinder- und Heimpflegebet
 d
 
 ist einzige kantonale Behörde gemäss Artikel 316 Absatz 1bis ZGB zur Bewilligung der Aufnahme von Pflegekindern zum
-Zweck der späteren Adoption und instruiert das Adoptionsverfahren; [Fassung vom 3. 12. 2003]
+Zweck der späteren Adoption, instruiert das Adoptionsverfahren und führt das Nachforschungsverfahren Adoptierter nach
+ihren leiblichen Eltern gemäss Artikel 268c ZGB; [Fassung vom 9. 4. 2008]
 
 e
 
-führt die Aufsicht über die Geschäftsführung der Jugendgerichte sowie über den Vollzug jugendgerichtlicher Sanktionen
-und genehmigt Unterhaltsverträge gemäss Artikel 88 Absatz 2 des Jugendrechtspflegegesetzes von 21. Januar 1993
-322.1] und bewilligt Auslandplazierungen gemäss Artikel 8 der Jugendrechtspflegeverordnung vom 1. September 1993
-[Aufgehoben durch V vom 20. 12. 2006 über die Jugendrechtspflege, BSG 322.111] ;
+führt die Aufsicht über die Geschäftsführung der Jugendgerichte sowie über den Vollzug jugendgerichtlicher Sanktionen;
+[Fassung vom 9. 4. 2008]
 
 f
 
@@ -498,8 +500,8 @@ i
 
 k
 
-führt die Sekretariate der Kantonalen Jugendkommission und des Vereins Kantonalbernische Arbeitsgemeinschaft für
-Elternbildung (VEB);
+führt die Sekretariate der Kantonalen Jugendkommission, der Kantonalen Kindesschutzkommission und des Vereins
+Elternbildung Bern (VEB); [Fassung vom 9. 4. 2008]
 
 l
 
@@ -685,3 +687,5 @@ zum BG vom 4.10.1991 über die Hilfe an Opfer von Straftaten, BAG 03–94 (II.),
 Pflegekinderverordnung, BAG 04–3 (II.), in Kraft am 1. 3. 2004
 25.5.2005 V
 BAG 05–58, in Kraft am 1. 8. 2005
+9.4.2008 V
+BAG 08–45, in Kraft am 1. 7. 2008
