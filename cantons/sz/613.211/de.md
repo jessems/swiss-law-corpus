@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.211"
 title: "Reglement über Schülerinnen- und Schülerbeurteilung, Promotion und Übertritte an der Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/82928/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16798"
 format: "pdf-layout"
 ---
@@ -65,11 +65,11 @@ beschliesst:
 
 <sup>4</sup> Werden eines oder mehrere der Lernziele voraussichtlich mit “nicht erreicht“ beurteilt, so hat die Lehrperson frühzeitig mit den Erziehungsberechtigten in Verbindung zu treten.
 
-###### § 5 Sonderfälle
+###### § 5[^3] Sonderfälle
 
 <sup>1</sup> Besucht eine Schülerin oder ein Schüler die Kleinklasse, die Werkschule oder die Stammklasse C, so soll dem Schulzeugnis ein Wortbericht beigelegt werden.
 
-<sup>2</sup> Anstelle von Zeugnisnoten werden die Erziehungsberechtigten von Schülerinnen und Schülern der Heilpädagogischen Tagesschulen jährlich mit einem Schulbericht orientiert. Der Besuch der Heilpädagogischen Tagesschule ist beim Schulaustritt auf besonderem Formular zu bestätigen.
+<sup>2</sup> Anstelle von Zeugnisnoten werden die Erziehungsberechtigten von Schülerinnen und Schülern der Sonderschulen jährlich mit einem Schulbericht orientiert. Der Besuch der Sonderschule ist beim Schulaustritt auf besonderem Formular zu bestätigen.
 
 <sup>3</sup> Am Ende der 1. Primar- und Kleinklasse, in den Einführungsklassen sowie nach dem 1. Semester der 2. Primar- und Kleinklasse wird anstelle von Zeugnisnoten mit den Erziehungsberechtigten ein Beurteilungsgespräch über den Lernerfolg und das Verhalten der Schülerin oder des Schülers geführt. Das Datum des Gespräches und der Schulbesuch sind im Zeugnis zu bestätigen.
 
@@ -179,9 +179,9 @@ Sekundarschule:
 
 <sup>3</sup> Eine Nichtpromotion am Ende der 1. Primarklasse setzt das Einverständnis der Erziehungsberechtigten voraus.
 
-###### § 14 Einmalige Repetition
+###### § 14[^4] Einmalige Repetition
 
-Eine Schülerin oder ein Schüler darf eine Klasse nur einmal repetieren. Müsste eine weitere Repetition der gleichen Klasse vorgenommen werden oder wurde bereits eine Klasse der gleichen Schulstufe wiederholt, so ist eine Abklärung durch den Schulpsychologischen Beratungsdienst erforderlich (vorbehältlich § 33 dieses Reglementes).
+Eine Schülerin oder ein Schüler darf eine Klasse nur einmal repetieren. Müsste eine weitere Repetition der gleichen Klasse vorgenommen werden oder wurde bereits eine Klasse der gleichen Schulstufe wiederholt, so ist eine Abklärung durch die Abteilung Schulpsychologie erforderlich (vorbehältlich § 33 dieses Reglementes).
 
 ###### § 15 Freiwillige Repetition
 
@@ -197,29 +197,29 @@ Der Schulrat kann auf begründetes Gesuch der Erziehungsberechtigten hin die fre
 
 ### a) Übertritte auf der Primarstufe
 
-###### § 17 Übertritte – - aus der Primarschule in die Kleinklasse oder in die Sonderschule
+###### § 17[^5] Übertritte – - aus der Primarschule in die Kleinklasse oder in die Sonderschule
 
-Über die Zuweisung in die Kleinklasse entscheidet die Schulleitung und über die Zuweisung in die Sonderschule das Amt für Schuldienste gemäss Vollzugsverordnung zur Verordnung über die Volksschule.
+Über die Zuweisung in die Kleinklasse entscheidet die Schulleitung und über die Zuweisung in die Sonderschule das Amt für Volksschulen und Sport gemäss Vollzugsverordnung zur Verordnung über die Volksschule.
 
-###### § 18 - aus der Kleinklasse in die Primarschule oder aus der Sonderschule in die Kleinklasse oder in die Primarschule
+###### § 18[^6] - aus der Kleinklasse in die Primarschule oder aus der Sonderschule in die Kleinklasse oder in die Primarschule
 
 <sup>1</sup> Übertritte von der Kleinklasse in die Primarschule oder von der Sonderschule in die Kleinklasse oder in die Primarschule sind möglich, sofern dafür die nötigen Voraussetzungen gegeben sind.
 
-<sup>2</sup> Über den Übertritt von der Kleinklasse in die Primarschule entscheidet die Schulleitung im gleichen Verfahren wie bei der Zuweisung. Sie kann bei der Entscheidung den Schulpsychologischen Beratungsdienst und die Fachstelle Schulaufsicht beiziehen.
+<sup>2</sup> Über den Übertritt von der Kleinklasse in die Primarschule entscheidet die Schulleitung im gleichen Verfahren wie bei der Zuweisung. Sie kann bei der Entscheidung die Abteilung Schulpsychologie und die Schulaufsicht beiziehen.
 
-<sup>3</sup> Über den Übertritt von der Sonderschule in die Kleinklasse oder in die Primarschule entscheidet das Amt für Schuldienste gemäss Vollzugsverordnung zur Verordnung über die Volksschule.
+<sup>3</sup> Über den Übertritt von der Sonderschule in die Kleinklasse oder in die Primarschule entscheidet das Amt für Volksschulen und Sport gemäss Vollzugsverordnung zur Verordnung über die Volksschule.
 
-# b) Übertritte von der Primarstufe in die Sekundarstufe I
+### b) Übertritte von der Primarstufe in die Sekundarstufe I
 
-###### § 19 Übertritt
+###### § 19[^7] Übertritt
 
-<sup>1</sup> Der Übertritt in die Sekundarstufe I ist generell prüfungsfrei. Er erfolgt in der Regel aus der 6. Primar- oder Kleinklasse. Ausnahmen bewilligt das Amt für Volksschulen.
+<sup>1</sup> Der Übertritt in die Sekundarstufe I ist generell prüfungsfrei. Er erfolgt in der Regel aus der 6. Primar- oder Kleinklasse. Ausnahmen bewilligt das Amt für Volksschulen und Sport.
 
 <sup>2</sup> Für die Aufnahmebedingungen im ungestuften Bildungsgang in die Untergymnasien der privaten Mittelschulen sind diejenigen, die solche führen, selbst zuständig.
 
 ###### § 20 Zuweisungsgrundsatz
 
-Ziel des prüfungsfreien Übertrittsverfahrens ist es, gemeinsam zwischen Lehrperson, Erziehungsberechtigten und Schülerinnen und Schülern am Ende der Primarstufe eine den Fähigkeiten, den Neigungen und Berufsabsichten sowie der mutmasslichen Entwicklung des Kindes entsprechende Schulart der Sekundarstufe I zu finden, die ihm möglichst gerecht wird.
+Ziel des prüfungsfreien Übertrittsverfahren ist es, gemeinsam zwischen Lehrperson, Erziehungsberechtigten und Schülerinnen und Schülern am Ende der Primarstufe eine den Fähigkeiten, den Neigungen und Berufsabsichten sowie der mutmasslichen Entwicklung des Kindes entsprechende Schulart der Sekundarstufe I zu finden, die ihm möglichst gerecht wird.
 
 ###### § 21 Zuweisungskriterien
 
@@ -249,27 +249,27 @@ Spätestens zu Beginn der 6. Klasse stellt die Lehrperson den Erziehungsberechti
 
 Der Zuweisungsentscheid ist von der Klassenlehrperson, von den Erziehungsberechtigten und von der Schulleitung zu unterzeichnen. Er ist den Erziehungsberechtigten und den Abnehmerschulen bis spätestens 5. April zuzustellen.
 
-###### § 25 Uneinigkeit
+###### § 25[^8] Uneinigkeit
 
-Kommt zwischen Erziehungsberechtigten und Klassenlehrperson für die geeignete Schulart keine Übereinstimmung zustande, so meldet die Klassenlehrperson die betreffende Schülerin oder den betreffenden Schüler der Schulleitung. Diese sucht in einem weiteren Gespräch zwischen Klassenlehrperson, Erziehungsberechtigten und Schülerin oder Schüler, allenfalls unter Beizug einer Lehrperson der Sekundarstufe I, die geeignete Lösung. Es ist ihr freigestellt, weitere Abklärungen anzuordnen und bei Bedarf die Fachstelle Schulaufsicht beizuziehen. Anschliessend erlässt der Schulrat auf Antrag der Schulleitung bis spätestens 30. April eine beschwerdefähige Verfügung.
+Kommt zwischen Erziehungsberechtigten und Klassenlehrperson für die geeignete Schulart keine Übereinstimmung zustande, so meldet die Klassenlehrperson die betreffende Schülerin oder den betreffenden Schüler der Schulleitung. Diese sucht in einem weiteren Gespräch zwischen Klassenlehrperson, Erziehungsberechtigten und Schülerin oder Schüler, allenfalls unter Beizug einer Lehrperson der Sekundarstufe I, die geeignete Lösung. Es ist ihr freigestellt, weitere Abklärungen anzuordnen und bei Bedarf die Schulaufsicht beizuziehen. Anschliessend erlässt der Schulrat auf Antrag der Schulleitung bis spätestens 30. April eine beschwerdefähige Verfügung.
 
-###### § 26 Besondere Fälle
+###### § 26[^9] Besondere Fälle
 
-In besonderen Fällen, das heisst wenn kein offizieller Zuweisungsentscheid vorliegt, hat die Schulleitung die Fachstelle Schulaufsicht als antragstellende Instanz für den Entscheid beizuziehen. Der Entscheid ist durch den Schulrat zu fällen.
+In besonderen Fällen, das heisst wenn kein offizieller Zuweisungsentscheid vorliegt, hat die Schulleitung die Schulaufsicht als antragstellende Instanz für den Entscheid beizuziehen. Der Entscheid ist durch den Schulrat zu fällen.
 
-###### § 27 Definitive Aufnahme
+###### § 27[^10] Definitive Aufnahme
 
-Grundsätzlich ist die Schülerin oder der Schüler berechtigt, während des ersten Semesters die ihm zugewiesene Stammklasse der Sekundarstufe I zu besuchen. Bei auftretenden Schwierigkeiten ist eine vorzeitige Versetzung im gegenseitigen Einvernehmen zwischen Lehrperson, Schülerin oder Schüler und Erziehungsberechtigten möglich. Bei fehlendem Einverständnis erlässt der Schulrat nach Rücksprache mit der Fachstelle Schulaufsicht eine beschwerdefähige Verfügung.
+Grundsätzlich ist die Schülerin oder der Schüler berechtigt, während des ersten Semesters die ihm zugewiesene Stammklasse der Sekundarstufe I zu besuchen. Bei auftretenden Schwierigkeiten ist eine vorzeitige Versetzung im gegenseitigen Einvernehmen zwischen Lehrperson, Schülerin oder Schüler und Erziehungsberechtigten möglich. Bei fehlendem Einverständnis erlässt der Schulrat nach Rücksprache mit der Schulaufsicht eine beschwerdefähige Verfügung.
 
 ###### § 28 Rückmeldungen
 
 Gegen Ende des ersten Halbjahres führen die Lehrpersonen der Abgeber- und der Abnehmerschule ein Gespräch über den bisherigen Entwicklungsverlauf der Schülerinnen oder Schüler in der Sekundarstufe I und über die Richtigkeit des Zuweisungsentscheides. Die Einladung erfolgt durch die Abnehmerschule.
 
-###### § 29 Zuweisungsquoten/Richtwerte
+###### § 29[^11] Zuweisungsquoten/Richtwerte
 
-<sup>1</sup> Die Sechstklasslehrperson teilt den Abnehmerschulen bis Ende Januar die voraussichtliche Zuweisungsquote ihrer Klasse mit. Bei auffallenden Abweichungen kann die Fachstelle Schulaufsicht zur Abklärung beigezogen werden.
+<sup>1</sup> Die Sechstklasslehrperson teilt den Abnehmerschulen bis Ende Januar die voraussichtliche Zuweisungsquote ihrer Klasse mit. Bei auffallenden Abweichungen kann die Schulaufsicht zur Abklärung beigezogen werden.
 
-<sup>2</sup> Die Ergebnisse des Übertrittsverfahrens sind von den betroffenen Schulen bis zum 31. Mai dem Amt für Volksschulen zu melden. Anhand kantonaler Erfahrungswerte wird die prozentuale Verteilung auf die verschiedenen Züge der Sekundarstufe I überprüft und analysiert. Allenfalls können bei gravierenden Abweichungen für das künftige Zuweisungsverhalten geeignete Massnahmen angeordnet werden.
+<sup>2</sup> Die Ergebnisse des Übertrittsverfahrens sind von den betroffenen Schulen bis zum 31. Mai dem Amt für Volksschulen und Sport zu melden. Anhand kantonaler Erfahrungswerte wird die prozentuale Verteilung auf die verschiedenen Züge der Sekundarstufe I überprüft und analysiert. Allenfalls können bei gravierenden Abweichungen für das künftige Zuweisungsverhalten geeignete Massnahmen angeordnet werden.
 
 ###### § 30 Unterstützung der Lehrpersonen
 
@@ -295,11 +295,11 @@ Für die Übertritte von der Realschule in die Sekundarschule gelten sinngemäss
 
 <sup>4</sup> Kann eine Schülerin oder ein Schüler der Sekundarstufe I trotz Repetition einer Klasse nicht befördert werden, so kann der Schulrat eine Versetzung gemäss Abs. 2 verfügen. Vorher hat er die Erziehungsberechtigten anzuhören.
 
-###### § 34 Weitere Übertritte
+###### § 34[^12] Weitere Übertritte
 
 <sup>1</sup> Schülerinnen und Schüler können bei entsprechenden Leistungen im Anschluss an den Besuch des Förderangebotes aus dem Förderpool im ersten Jahr der Sekundarstufe I ohne Zeitverlust von der Realklasse in die Sekundarklasse übertreten.
 
-<sup>2</sup> Weitere Übertritte innerhalb der Sekundarstufe I sind nur möglich, wenn die Voraussetzungen zum erfolgreichen Besuch der anspruchsvolleren Klasse gegeben sind. Die Schulleitung entscheidet nach Rücksprache mit der Fachstelle Schulaufsicht.
+<sup>2</sup> Weitere Übertritte innerhalb der Sekundarstufe I sind nur möglich, wenn die Voraussetzungen zum erfolgreichen Besuch der anspruchsvolleren Klasse gegeben sind. Die Schulleitung entscheidet nach Rücksprache mit der Schulaufsicht.
 
 ### d) Umstufungsverfahren innerhalb der kooperativen Sekundarstufe I
 
@@ -347,9 +347,9 @@ Die Zuteilung in die Niveaufächer findet analog des Übertrittsverfahrens am En
 
 <sup>3</sup> Bei ungenügenden Fachnoten und nicht erreichten Lernzielen im Lern- und Arbeitsverhalten erfolgt eine Abstufung.
 
-###### § 42 Weitere Umstufungen
+###### § 42[^13] Weitere Umstufungen
 
-Über Sonderfälle entscheidet die Schulleitung nach Rücksprache mit der Fachstelle Schulaufsicht. Sie kann allenfalls den Schulpsychologischen Beratungsdienst beiziehen.
+Über Sonderfälle entscheidet die Schulleitung nach Rücksprache mit der Schulaufsicht. Sie kann allenfalls die Abteilung Schulpsychologie beiziehen.
 
 ###### § 43 Freiwillige Umstufung
 
@@ -367,13 +367,24 @@ Die Zuteilung in die Niveaufächer findet analog des Übertrittsverfahrens am En
 
 ###### § 45 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt auf das Schuljahr 2006/2007 in Kraft.[^3]
+<sup>1</sup> Dieses Reglement tritt auf das Schuljahr 2006/2007 in Kraft.[^14]
 
-<sup>2</sup> Mit dem Inkrafttreten des Reglements werden die Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule vom 3. Februar 1988[^4] aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten des Reglements werden die Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule vom 3. Februar 1988[^15] aufgehoben.
 
 <sup>3</sup> Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen
 
-[^1]: GS 21-74.
+[^1]: GS 21-74 mit Änderung vom 2. Juli 2008 (GS 22-23b).
 [^2]: SRSZ 611.210.
-[^3]: 1. August 2006 (Abl 2006 1135).
-[^4]: GS 17-745.
+[^3]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^4]: Fassung vom 2. Juli 2008.
+[^5]: Fassung vom 2. Juli 2008.
+[^6]: Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
+[^7]: Abs. 1 in der Fassung vom 2. Juli 2008.
+[^8]: Fassung vom 2. Juli 2008.
+[^9]: Fassung vom 2. Juli 2008.
+[^10]: Fassung vom 2. Juli 2008.
+[^11]: Abs. 1 und 2 in der Fassung vom 2. Juli 2008.
+[^12]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^13]: Fassung vom 2. Juli 2008.
+[^14]: 1. August 2006 (Abl 2006 1135); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1512) in Kraft getreten.
+[^15]: GS 17-745.
