@@ -1,36 +1,50 @@
 ---
 jurisdiction: "TI"
 number: "5.1.8.3.1"
-title: "Decreto legislativo concernente la ratifica della Convenzione del 14 maggio 2002, rispettivamente del 30 aprile 2002, tra il Cantone Ticino e il Cantone dei Grigioni sulla frequenza delle scuole medie superiori e delle scuole professionali secondarie e superiori del Ticino da parte di allievi provenienti dal Moesano"
+title: "Decreto legislativo concernente la ratifica della Convenzione dell’11 dicembre 2007, rispettivamente del 18 dicembre 2007, tra il Cantone Ticino e il Cantone dei Grigioni, sulla frequenza delle scuole medie superiori e delle scuole professionali di base e specializzate superiori del Ticino da parte di allievi provenienti dal Grigioni Italiano"
 lang: "it"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/125642/it"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/125664/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22504"
 format: "pdf"
 ---
 
 5.1.8.3.1
 Decreto legislativo
-concernente la ratifica della Convenzione del 14 maggio 2002,
-rispettivamente del 30 aprile 2002, tra il Cantone Ticino e il Cantone
-dei Grigioni sulla frequenza delle scuole medie superiori e delle scuole
-professionali secondarie e superiori del Ticino da parte di allievi
-provenienti dal Moesano
-(del 7 ottobre 2002)
+concernente la ratifica della Convenzione dell’11 dicembre 2007,
+rispettivamente del 18 dicembre 2007, tra il Cantone Ticino e il Cantone
+dei Grigioni, sulla frequenza delle scuole medie superiori e delle scuole
+professionali di base e specializzate superiori del Ticino da parte di allievi
+provenienti dal Grigioni Italiano
+(del 5 maggio 2008)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 25 giugno 2002 n. 5277 del Consiglio di Stato,
-d e c r e t a :
+-
+
+visto il messaggio 29 gennaio 2008 n. 6027 del Consiglio di Stato;
+visto il rapporto 21 aprile 2008 n. 6027 R della Commissione speciale scolastica,
+decreta:
+
 Art. 1
-È ratiﬁcata la Convenzione del 14 maggio 2002, rispettivamente del 30 aprile 2002, tra il
-Cantone Ticino e il Cantone dei Grigioni sulla frequenza delle scuole medie superiori e delle scuole
-professionali secondarie e superiori del Ticino da parte di allievi provenienti dal Moesano.
+È ratificata la Convenzione dell’11 dicembre 2007, rispettivamente del 18 dicembre
+2007, tra il Cantone Ticino e il Cantone dei Grigioni, sulla frequenza delle scuole medie superiori e
+delle scuole professionali di base e specializzate superiori del Ticino da parte di allievi provenienti
+dal Grigioni Italiano.
 Art. 2
-
-È abrogato il precedente Decreto legislativo del 6 febbraio 1995.
-
+Il Consiglio di Stato presenterà entro un anno una proposta di modifica dell’art. 5 della
+Convenzione che permetta di adeguare i contributi per le scuole medie superiori e per la scuola
+specializzata per le professioni sanitarie e sociali al livello di quanto previsto dagli accordi
+intercantonali in materia.
 Art. 3
-Trascorsi i termini per l’ esercizio del diritto di referendum il presente Decreto legislativo è
-pubblicato sul bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° settembre 2002.
+Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo
+è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
+1
+vigore.
 
-Pubblicato nel BU 2002, 405.
+Pubblicato nel BU 2008, 357.
+
+1
+
+Entrata in vigore: 1° luglio 2008 - BU 2008, 357.
+
+1
