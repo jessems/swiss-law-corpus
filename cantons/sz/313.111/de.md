@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.111"
 title: "Vollzugsverordnung zum Kantonalen Waldgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/84745/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17184"
 format: "pdf-layout"
 ---
@@ -21,11 +21,11 @@ beschliesst:
 
 # I. Forstorganisation
 
-###### § 1 Kantonsforstamt
+###### § 1[^3] Amt für Wald und Naturgefahren
 
-Das Kantonsforstamt vollzieht die Waldgesetzgebung, soweit die Kantonale Verordnung zum Bundesgesetz über den Wald (KWaV) und diese Verordnung nichts anderes vorsehen.
+Das Amt für Wald und Naturgefahren vollzieht die Waldgesetzgebung, soweit die Kantonale Verordnung zum Bundesgesetz über den Wald (KWaV) und diese Verordnung nichts anderes vorsehen.
 
-###### § 2[^3] Forstkreise und Forstreviere
+###### § 2[^4] Forstkreise und Forstreviere
 
 Der Kanton ist eingeteilt in:
 
@@ -50,20 +50,20 @@ Der Staatswald ist in einer unternehmerischen Einheit zusammengefasst und wird n
 - a) die Behandlung von Einsprachen gegen Betriebspläne (§ 10 Abs. 4 KWaV ) und deren Erlass (§ 20 Abs. 2 Ziff. 1 KWaV);
 - b) die Bewilligung der Veräusserung und Teilung von Wald (§ 13 KWaV).
 
-###### § 5 Kantonsforstamt
+###### § 5[^5] Amt für Wald und Naturgefahren
 
-<sup>1</sup> Das Kantonsforstamt ist das zuständige Amt im Sinne der §§ 4, 9 Abs. 3, 11, 14, 21 und 24 KWaV .
+<sup>1</sup> Das Amt für Wald und Naturgefahren ist das zuständige Amt im Sinne der §§ 4, 9 Abs. 3, 11, 14, 21 und 24 KWaV .
 
 <sup>2</sup> Es ist namentlich zuständig für:
 
-- a) Waldfeststellungen (Art. 10 Abs. 2 und Art. 13 WaG[^4] in Verbindung mit Art. 12 der Verordnung über den Wald (WaV),[^5] § 4 KWaV und § 35 der Vollzugsverordnung zum Planungs- und Baugesetz);[^6]
-- b) Rodungen (Art. 6 WaG i. V. m. Art. 6 WaV und § 4 KWaV);
+- a) Waldfeststellungen (Art. 10 Abs. 2 und Art. 13 WaG[^6] in Verbindung mit Art. 12 der Verordnung über den Wald (WaV),[^7] § 4 KWaV und § 35 der Vollzugsverordnung zum Planungs- und Baugesetz);[^8]
+- b) Stellungnahmen zu Rodungen für Bauvorhaben (Art. 6 WaG i. V. m. Art. 6 WaV, § 4 KWaV und § 41 VVzPBG) sowie für die Bewilligung von Rodungen ausserhalb des Baubewilligungsverfahrens;
 - c) die Auswahl der Waldbestände für forstliches Vermehrungsgut, die Meldung der Erntebestände und die Ausstellung von Herkunftszeugnissen (Art. 21 Abs. 2 und 3 WaV);
 - d) die Grundlagenbeschaffung gemäss § 15 KWaV;
 - e) die Information gemäss Art. 34 WaG i. V. m. § 15 KWaV;
 - f) die Ausbildung der Waldarbeiter gemäss § 19 Abs. 2 Ziffer 6 KWaV und die Beratung der Waldeigentümer (Art. 30 WaG i. V. m. § 21 KWaV);
 - g) die Bewilligung von Veranstaltungen im Wald (Art. 14 Abs. 2 lit. b WaG);
-- h) die Bewilligung von nichtforstlichen Kleinbauten und –anlagen im Wald (Art. 14 Abs. 2 WaV);
+- h) Stellungnahmen im Bewilligungsverfahren für nichtforstliche Kleinbauten und -anlagen im Wald (Art. 14 Abs. 2 WaV);
 - i) die Ausarbeitung von Gefahrenkatastern und Gefahrenkarten zum Schutz vor Naturereignissen (Art. 19 WaG);
 - j) die Aufsicht über die Pflege und Nutzung der Wälder;
 - k) die Bewilligung von Kahlschlägen (Art. 22 Abs. 2 WaG );
@@ -92,27 +92,27 @@ Bewilligungspflichtige Veranstaltungen im Sinne von Art. 14 Abs. 2 lit. b WaG si
 - c) Veranstaltungen unter Verwendung von technischen Hilfsmitteln, wie Licht- oder Verstärkeranlagen;
 - d) Veranstaltungen in Naturschutzzonen oder Waldreservaten sowie in deren unmittelbarer Nähe.
 
-###### § 8 Motorfahrzeugverkehr
+###### § 8[^9] Motorfahrzeugverkehr
 
-<sup>1</sup> Wald und Waldstrassen dürfen nur zu forstlichen Zwecken mit Motorfahrzeugen befahren werden (Art. 15 Abs. 1 WaG).
+<sup>1</sup> Wald und Waldstrassen dürfen nur zu forstlichen und andern, gemäss Bundesrecht erlaubten Zwecken (Art. 15 Abs. 1 WaG, Art. 13 WaV) mit Motorfahrzeugen befahren werden.
 
-<sup>2</sup> Wenn keine öffentliche Interessen dagegen sprechen, dürfen Waldstrassen auch befahren werden:
+<sup>2</sup> Wenn nicht die Walderhaltung oder andere öffentliche Interessen dagegen sprechen, dürfen Waldstrassen überdies mit Motorfahrzeugen befahren werden:
 
-- a) für öffentliche Aufgaben gemäss Art. 13 Abs. 1 WaV;
+- a) zur Ausübung einer amtlichen Tätigkeit;
 - b) zu land- und alpwirtschaftlichen Zwecken;
-- c) zur Ausübung der Fischerei- und Jagdaufsicht;
-- d) zur Bergung von erlegtem Wild;
-- e) zum Unterhalt von Gewässern sowie von Ver- und Entsorgungsanlagen.
+- c) zum Unterhalt von Gewässern und öffentlichen Werken sowie zur Pflege von Naturschutzgebieten;
+- d) von gehbehinderten Personen (mit Behindertenausweis);
+- e) zur Bergung von erlegtem Wild sowie zur Ausübung der Jagd im Rahmen der jährlichen Jagdvorschriften (Zufahrt zu definierten Jagdausgangspunkten).
 
-<sup>3</sup> Das Kantonsforstamt kann das Befahren von Waldstrassen aus anderen wichtigen Gründen bewilligen.
+<sup>3</sup> Das Amt für Wald und Naturgefahren kann das Befahren von Waldstrassen aus anderen wich- tigen Gründen bewilligen.
 
-<sup>4</sup> Das Kantonsforstamt erlässt Weisungen zur Fahrverbotsregelung auf Waldstrassen.
+<sup>4</sup> Das Amt für Wald und Naturgefahren erlässt Weisungen zur Fahrverbotsregelung auf Waldstrassen.
 
-###### § 9 Nachteilige Nutzungen
+###### § 9[^10] Nachteilige Nutzungen
 
 <sup>1</sup> Unzulässige Nutzungen im Sinne von Art. 16 Abs. 1 WaG sind namentlich die Waldweide, das Niederhalten von Bäumen, das Reiten und Fahren abseits von Waldstrassen und -wegen, nichtforstliche Kleinbauten und -anlagen sowie Ablagerungen.
 
-<sup>2</sup> Das Kantonsforstamt kann solche Nutzungen aus wichtigen Gründen bewilligen (Art. 16 Abs. 2 WaG).
+<sup>2</sup> Das Amt für Wald und Naturgefahren kann solche Nutzungen aus wichtigen Gründen bewilligen (Art. 16 Abs. 2 WaG).
 
 ###### § 10 Naturnahe Bewirtschaftung
 
@@ -142,9 +142,9 @@ Die regionalen Waldpläne im Sinne von § 9 KWaV enthalten Angaben über:
 
 # V. Beiträge und Investitionskredite von Bund und Kanton
 
-###### § 13 Zuständigkeit
+###### § 13[^11] Zuständigkeit
 
-Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investitionskrediten nach §§ 16 und 17 KwaV, soweit diese Kompetenz im Rahmen der wirkungsorientierten Verwaltungsführung nicht an das Volkswirtschaftsdepartement oder das Kantonsforstamt übertragen ist.
+Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investitionskrediten nach §§ 16 und 17 KwaV, soweit diese Kompetenz im Rahmen der wirkungsorientierten Verwaltungsführung nicht an das Volkswirtschaftsdepartement oder das Amt für Wald und Naturgefahren übertragen ist.
 
 ###### § 14 Beitragsvoraussetzungen
 
@@ -196,21 +196,26 @@ Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investi
 
 Die folgenden Erlasse werden aufgehoben:
 
-- a) die Vollzugsverordnung zur Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^7]
-- b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^8]
+- a) die Vollzugsverordnung zur Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^12]
+- b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^13]
 
 ###### § 20 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 2002 in Kraft.[^9]
+<sup>2</sup> Sie tritt auf den 1. Januar 2002 in Kraft.[^14]
 
-[^1]: Abl 2002 3 mit Änderung vom 14. Dezember 2004 (Abl 2004 2157).
+[^1]: GS 20-181 mit Änderungen vom 14. Dezember 2004 (GS 20-605), vom 17. Juni 2008 (GS 22-20 und 22-22n) und 18. Juni 2008 (VVzPBG, GS 22-19c) .
 [^2]: SRSZ 313.110.
-[^3]: Fassung vom 14. Dezember 2004.
-[^4]: SR 921.
-[^5]: SR 921.01.
-[^6]: SRSZ 400.100.
-[^7]: GS 18-433.
-[^8]: GS 12-647.
-[^9]: Abl 2002 7; Änderung vom 14. Dezember 2004 ist am 1. Januar 2005 in Kraft getreten (Abl 2004 2158).
+[^3]: Fassung vom 17. Juni 2008.
+[^4]: Fassung vom 14. Dezember 2004.
+[^5]: Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008 und Abs. 2 Bst. b und h in der Fassung vom 18. Juni 2008.
+[^6]: SR 921.
+[^7]: SR 921.01.
+[^8]: SRSZ 400.100.
+[^9]: Abs. 1, 2, 3 und 4 in der Fassung vom 17. Juni 2008.
+[^10]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^11]: Fassung vom 17. Juni 2008.
+[^12]: GS 18-433.
+[^13]: GS 12-647.
+[^14]: Abl 2002 7; Änderungen vom 14. Dezember 2004 sind am 1. Januar 2005 (Abl 2004 2158), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339) in Kraft getreten).
