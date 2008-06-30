@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordinanza del 26 aprile 1993 sul diritto d'autore e sui diritti di protezione affini (Ordinanza sul diritto d'autore, ODAu)"
 short: "ODAu"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ sul diritto d’autore e sui diritti di protezione affini
 231.11
 
 (Ordinanza sul diritto d’autore, ODAu1)
-del 26 aprile 1993 (Stato 1° maggio 2007)
+del 26 aprile 1993 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
-visti gli articoli 52 capoverso 2, 55 capoverso 2 e 78 della legge del 9 ottobre 19922
-sul diritto d’autore (LDA);
-visto l’articolo 13 della legge federale del 24 marzo 19953 sullo statuto e sui compiti
-dell’Istituto federale della proprietà intellettuale (LIPI);
-visto l’articolo 4 della legge federale del 4 ottobre 19744 a sostegno di provvedimenti per migliorare le finanze federali,5
+visti gli articoli 39b, 55 capoverso 2 e 78 della legge del 9 ottobre 19922 sul diritto
+d’autore (LDA);
+visto l’articolo 2 capoverso 2 della legge federale del 24 marzo 19953 sullo statuto e
+sui compiti dell’Istituto federale della proprietà intellettuale (LIPI);
+visto l’articolo 46a della legge del 21 marzo 19974 sull’organizzazione del Governo
+e dell’Amministrazione (LOGA),5
 ordina:
 
 Capitolo 1: Commissione arbitrale federale per la gestione dei diritti
@@ -40,14 +41,15 @@ Consiglio federale assicurare una composizione equilibrata, che rappresenti in m
 equo gli ambienti interessati, le quattro comunità linguistiche, le regioni del Paese,
 nonché entrambi i sessi.
 2 Il Consiglio federale designa il presidente, gli assessori, i relativi supplenti, nonché
+
 gli altri membri. Il vicepresidente è scelto tra gli assessori.
 3 Il Dipartimento federale di giustizia e polizia (dipartimento) provvede alla pubbli-
 
 cazione sul Foglio federale di nome, cognome e domicilio dei membri nominati per
 la prima volta.
-4 Il dipartimento sottopone proposte al Consiglio federale nella misura in cui le no-
+4 Il dipartimento sottopone proposte al Consiglio federale nella misura in cui le
 
-mine e gli affari amministrativi siano di competenza di quest’ultimo.
+nomine e gli affari amministrativi siano di competenza di quest’ultimo.
 
 RU 1993 1821
 1
@@ -58,10 +60,10 @@ RS 231.1
 3
 RS 172.010.31
 4
-RS 611.010
+RS 172.010
 5
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2427).
 
 1
 
@@ -73,20 +75,19 @@ Art. 2
 
 Stato giuridico
 
-1 La durata del mandato e le modalità di dimissione dei membri della Commissione
+1 La durata del mandato, le modalità di dimissione e le indennità dei membri della
 
-arbitrale sono disciplinati nell’ordinanza del 2 marzo 19776 regolante le funzioni
-delle commissioni extraparlamentari, d’autorità e di delegazioni della Confederazione; le indennità sono calcolate conformemente all’ordinanza del 1° ottobre 19737
-sulle indennità ai membri delle commissioni, ai periti e agli incaricati.
+Commissione arbitrale sono disciplinate nell’ordinanza del 3 giugno 19966 sulle
+commissioni.7
 2 I membri della Commissione arbitrale devono osservare il segreto d’ufficio.
 
 Art. 3
 
 Direzione amministrativa
 
-1 La direzione amministrativa della Commissione arbitrale è affidata al presidente. In
+1 La direzione amministrativa della Commissione arbitrale è affidata al presidente.
 
-caso d’impedimento, egli è sostituito dal vicepresidente.
+In caso d’impedimento, egli è sostituito dal vicepresidente.
 2 Il segretariato (art. 4) può essere chiamato ad assistere il presidente nelle mansioni
 
 amministrative.
@@ -98,14 +99,13 @@ Segretariato
 
 presidente di detta Commissione. Il segretariato è diretto da un segretario- giurista. Il
 dipartimento mette a disposizione della Commissione arbitrale l’infrastruttura necessaria.8
-1bis I rapporti di servizio degli impiegati del segretariato sono retti dall’ordinamento
+1bis I I rapporti di lavoro degli impiegati del segretariato sono retti dalla legislazione
+sul personale della Confederazione.9
+2 Nell’esercizio
 
-dei funzionari del 30 giugno 19279 e dalle pertinenti ordinanze d’esecuzione.10
-2 Nell’esercizio delle sue funzioni, il segretariato è indipendente dalle autorità am-
-
-ministrative ed è vincolato unicamente alle direttive del presidente.
+delle sue funzioni, il segretariato è indipendente dalle autorità
+amministrative ed è vincolato unicamente alle direttive del presidente.
 3 Il segretario-giurista assolve segnatamente le seguenti mansioni:
-
 a.
 
 redazione di decisioni, osservazioni e comunicati alle parti e alle autorità;
@@ -122,11 +122,14 @@ rielaborazione redazionale delle decisioni destinate alla pubblicazione.
 4 Il segretario-giurista ha voto consultivo nei dibattiti in cui gli è stata affidata la ste-
 
 sura del verbale.
-Art. 5
+Art. 510
 
 Informazione
 
-La Commissione arbitrale informa il pubblico sulla sua giurisprudenza. Essa pubblica segnatamente le decisioni di rilievo nella «Giurisprudenza amministrativa delle
+1 La Commissione arbitrale pubblica le sue decisioni di rilievo in organi ufficiali o
+
+non ufficiali che diffondono informazioni relative alla giurisdizione amministrativa.
+2 Essa può pubblicare le sue decisioni in una banca dati o sul suo sito Internet.
 6
 7
 8
@@ -135,23 +138,21 @@ La Commissione arbitrale informa il pubblico sulla sua giurisprudenza. Essa pubb
 
 2
 
-[RU 1977 549, 1983 842. RU 1996 1651 art. 21 lett. a]. Vedi ora l’O del 3 giu. 1996 sulle
-commissioni (RS 172.31).
-[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora
-l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
+RS 172.31
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2427).
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5152).
-RS 172.221.10
-Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
+Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Nuovo testo giusta il n. I
+dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2427).
 
-Diritto d'autore – O
+Diritto d’autore – O
+
+Art. 6
 
 231.11
-
-autorità della Confederazione» oppure, d’intesa con la Cancelleria federale, in altri
-organi ufficiali o non ufficiali che diffondono informazioni relative alla giurisdizione
-amministrativa.
-Art. 6
 
 Sede
 
@@ -170,17 +171,17 @@ Art. 9
 
 Deposito della domanda
 
-1 Contemporaneamente alla richiesta di approvazione di un tariffa, le società di ge-
+1 Contemporaneamente alla richiesta di approvazione di un tariffa, le società di
 
-stione depositano i documenti richiesti nonché un breve resoconto sullo svolgimento
-delle trattative con le associazioni che rappresentano gli utenti (art. 46 cpv. 2 LDA).
+gestione depositano i documenti richiesti nonché un breve resoconto sullo svolgimento delle trattative con le associazioni che rappresentano gli utenti (art. 46 cpv. 2
+LDA).
 2 Le richieste di approvazione di una nuova tariffa vanno sottoposte alla Commis-
 
 sione arbitrale almeno sette mesi prima dell’entrata in vigore prevista. Il presidente
 può derogare a tale termine in casi motivati.
-3 Se le trattative non si sono svolte con la dovuta accuratezza, il presidente può re-
+3 Se le trattative non si sono svolte con la dovuta accuratezza, il presidente può
 
-spingere i documenti fissando un altro termine.
+respingere i documenti fissando un altro termine.
 Art. 10
 
 Avvio della procedura
@@ -246,9 +247,12 @@ Adeguamento dei progetti di tariffa
 
 1 Se la Camera arbitrale ritiene che una tariffa o singole disposizioni tariffali non
 
-siano atte ad essere approvate, essa offre alla società di gestione la possibilità di modificare i propri progetti di tariffa prima di adottare una decisione, in modo da rendere possibile l’approvazione.
-2 Qualora la società di gestione non si avvalesse di tale possibilità, la Camera arbitrale può operare le necessarie modifiche di moto proprio (art. 59 cpv. 2 LDA).
+siano atte ad essere approvate, essa offre alla società di gestione la possibilità di
+modificare i propri progetti di tariffa prima di adottare una decisione, in modo da
+rendere possibile l’approvazione.
+2 Qualora la società di gestione non si avvalesse di tale possibilità, la Camera arbi-
 
+trale può operare le necessarie modifiche di moto proprio (art. 59 cpv. 2 LDA).
 Art. 16
 
 Notifica della decisione
@@ -272,7 +276,7 @@ Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5152).
 
-Diritto d'autore – O
+Diritto d’autore – O
 
 231.11
 
@@ -284,10 +288,132 @@ sione motivata per scritto.16
 ché del segretario-giurista; il segretario-giurista appone la sua firma accanto a quella
 del presidente.
 
+Sezione 3:17 Tasse
+Art. 16a
+
+Tasse ed esborsi
+
+1 Le tasse per l’esame e l’approvazione delle tariffe delle società di gestione (art. 55–
+
+60 LDA) si fondano per analogia sugli articoli 1 lettera a, 2 e 14–18 dell’ordinanza
+del 10 settembre 196918 sulle tasse e spese nella procedura amministrativa.
+2 Per gli esborsi della Commissione arbitrale è allestito un conteggio separato. Sono
+
+esborsi segnatamente:
+a.
+
+le diarie e le indennità;
+
+b.
+
+i costi per l’acquisizione delle prove, per ricerche scientifiche, per esami particolari e per l’ottenimento delle informazioni e dei documenti necessari;
+
+c.
+
+i costi per lavori che la Commissione arbitrale fa eseguire a terzi;
+
+d.
+
+i costi di trasmissione e comunicazione.
+
+Art. 16b
+
+Obbligo di pagamento
+
+1 Le tasse e gli esborsi sono a carico della società di gestione che ha presentato la
+
+tariffa per approvazione.
+2 Se più società di gestione sono tenute a pagare i medesimi costi, esse rispondono
+
+solidalmente.
+3 In casi motivati, la Commissione arbitrale può porre una parte dei costi a carico di
+
+un’associazione di utenti che è parte alla procedura.
+Art. 16c
+
+Esigibilità
+
+Le tasse e gli esborsi sono esigibili a contare dalla notifica della decisione motivata
+per scritto.
+Art. 16d
+Applicabilità dell’ordinanza generale sugli emolumenti
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 200419 sugli emolumenti.
+16
+17
+18
+19
+
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
+Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+RS 172.041.0
+RS 172.041.1
+
+5
+
+231.11
+
+Proprietà intellettuale
+
+Capitolo 1a:20 Osservatorio dei provvedimenti tecnici
+Art. 16e
+
+Organizzazione
+
+1 L’osservatore
+
+delle misure tecniche adempie i compiti del servizio secondo
+l’articolo 39b capoverso 1 LDA. È nominato dal Consiglio federale.
+2 L’osservatore adempie i suoi compiti in maniera autonoma ed è aggregato amministrativamente all’Istituto Federale della Proprietà Intellettuale.
+3 L’osservatore dispone di una segreteria gestita dall’Istituto Federale della Proprietà
+
+Intellettuale. Quest’ultimo assume i costi del servizio.
+4 Il servizio non riscuote tasse per le attività svolte.
+
+Art. 16f
+
+Adempimento dei compiti
+
+1 Sulla base delle sue osservazioni (art. 39b cpv. 1 lett. a LDA) o delle notifiche
+
+ricevute (art. 16g), il servizio verifica la presenza di indizi di un utilizzo abusivo dei
+provvedimenti tecnici.
+2 Qualora rilevi tali indizi, nella sua funzione di organismo di collegamento (art. 39b
+cpv. 1 lett. b LDA) tra gli interessati, il servizio si adopera affinché le parti giungano
+a una soluzione concertata.
+3 Esso riferisce periodicamente al Consiglio federale e informa l’opinione pubblica
+
+in modo adeguato sulla propria attività; non dispone della facoltà di prendere decisioni o d’impartire istruzioni.
+4 Per esercitare le sue funzioni, può far capo a persone esterne all’Amministrazione
+
+federale; esse sono tenute al segreto.
+Art. 16g
+
+Notifiche
+
+1 Chi sospetta un utilizzo abusivo di provvedimenti tecnici può notificarlo al servizio
+
+per scritto.
+2 Il servizio conferma il ricevimento della notifica e la esamina ai sensi dell’articolo
+
+16f capoverso 1.
+3 Il servizio informa gli interessati del risultato delle sue verifiche.
+
 Capitolo 2: Protezione dei programmi per computer
 Art. 17
 1 L’uso di un programma per computer, ammesso giusta l’articolo 12 capoverso 2
+
 LDA, comprende:
+
+20
+
+6
+
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+
+Diritto d’autore – O
+
+231.11
 
 a.
 
@@ -310,61 +436,43 @@ colo 21 capoverso 2 LDA sussiste in particolare qualora le informazioni riguarda
 le interfacce, ottenute mediante decodificazione, siano utilizzate per lo sviluppo,
 l’elaborazione o la commercializzazione di un programma la cui espressione è fondamentalmente analoga.
 
-Capitolo 2a:17 Estensione della vigilanza della Confederazione
+Capitolo 2a:21 …
 Art. 17a
-1 A complemento dell’articolo 40 capoverso 1 della LDA sul diritto d’autore, la
 
-gestione dei diritti esclusivi di riproduzione e diffusione di opere letterarie, scientifiche e altre opere linguistiche è sottoposta alla vigilanza della Confederazione, per
-quanto:
+Capitolo 3: Intervento dell’Amministrazione delle dogane
+Art. 1822
 
-16
-17
+Campo d’applicazione
 
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
-Introdotto dal n. 3 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
-(RS 151.31).
+L’Amministrazione federale delle dogane è abilitata a intervenire in caso di introduzione sul territorio doganale o di asportazione da esso di merci in merito alle quali
+esiste il sospetto che la loro messa in circolazione violi la legislazione vigente in
+Svizzera in materia di diritto d’autore o dei diritti di protezione affini.
+Art. 19
 
-5
+Domanda d’intervento
+
+1 I titolari di diritti d’autore o di diritti di protezione affini o i titolari di una licenza
+
+legittimati ad agire (richiedenti) devono presentare la domanda d’intervento alla
+Direzione generale delle dogane.23
+
+21
+22
+23
+
+Introdotto dal n. 3 dell’all. 2 all’O del 19 nov. 2003 sui disabili (RS 151.31). Abrogato dal
+n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+
+7
 
 231.11
 
 Proprietà intellettuale
 
-a.
-
-la riproduzione e la diffusione servano esclusivamente a rendere l’opera
-accessibile ai disabili ai sensi della legge del 13 dicembre 200218 sui disabili;
-
-b.
-
-si tratti di opere pubblicate; e
-
-c.
-
-tali diritti non siano esercitati a scopo di lucro.
-
-2 Il capoverso 1 non è applicabile se l’opera è già disponibile a un prezzo equo in
-
-una forma accessibile ai disabili.
-
-Capitolo 3: Intervento dell’Amministrazione delle dogane
-Art. 1819
-
-Portata
-
-L’intervento dell’Amministrazione delle dogane è richiesto in caso di importazione
-ed esportazione di prodotti in merito ai quali esiste il sospetto che la messa in circolazione violi la legislazione vigente in Svizzera in materia di diritto d’autore o dei
-diritti affini, nonché in caso di immagazzinamento di siffatti prodotti in un deposito
-doganale aperto, in un deposito di merci di gran consumo o in un deposito franco
-doganale.
-Art. 19
-
-Domanda d’intervento
-
-1 Gli aventi diritto devono presentare domanda d’intervento alla Direzione generale
-
-delle dogane. In casi urgenti la domanda può essere presentata direttamente all’ufficio doganale attraverso il quale i prodotti sospetti verranno importati o esportati.20
 2 La domanda ha effetto per due anni a meno che, all’atto del deposito, sia stata fis-
 
 sata una durata inferiore. La domanda è rinnovabile.
@@ -375,177 +483,98 @@ Ritenzione di prodotti
 1 Se l’ufficio doganale trattiene prodotti, ne assume la custodia dietro pagamento di
 
 una tassa oppure li affida a terzi, a spese del richiedente.
-2 Il richiedente è autorizzato ad esaminare i prodotti trattenuti. Gli aventi diritto a di-
+2 L’Ufficio doganale comunica al richiedente il nome e l’indirizzo del depositante,
 
-sporre dei prodotti possono assistere all’esame.
+del detentore o del proprietario, una descrizione precisa, la quantità e il nome del
+mittente in Svizzera o all’estero della merce ritenuta.24
 3 Qualora fosse stabilito già prima della scadenza del termine previsto all’articolo 77
 
 capoversi 2 e 2bis LDA che al richiedente non è concesso ottenere provvedimenti
-cautelari, i prodotti sono sbloccati immediatamente.21
+cautelari, i prodotti sono sbloccati immediatamente.25
+Art. 20a26
 
-18
-19
-20
-21
+Campioni
 
-6
+1 Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame
 
-RS 151.3
-Nuovo testo giusta il n. 1 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1778).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1778).
+oppure può chiedere di ispezionare la merce ritenuta. Invece dei campioni l’Amministrazione delle dogane può trasmettere al richiedente fotografie della merce ritenuta, se queste ne consentono l’esame.
+2 La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione
 
-Diritto d'autore – O
+generale delle dogane o, durante la ritenzione della merce, direttamente all’ufficio
+doganale che trattiene la merce.
+Art. 20b27
 
-Art. 21
+Tutela dei segreti di fabbricazione e di affari
 
-231.11
+1 L’Amministrazione delle dogane informa il depositante, il detentore o il proprieta-
 
-Tasse
+rio della merce della possibilità di presentare una richiesta motivata per rifiutare il
+prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un termine adeguato.
+2 Qualora l’Amministrazione delle dogane consenta al richiedente di ispezionare la
 
-Le tasse riscosse per una domanda d’intervento nonché per la custodia dei prodotti
-trattenuti sono stabilite nell’ordinanza del 22 agosto 198422 sulle tasse dell’amministrazione delle dogane.
+merce ritenuta, per stabilire il momento dell’esame tiene conto in maniera adeguata
+degli interessi del richiedente e del depositante, del detentore o del proprietario.
+Art. 20c28
 
-Capitolo 4:23 Tasse
-Sezione 1: Tasse della Commissione arbitrale
-Art. 21a
+Conservazione dei mezzi di prova in caso di distruzione della merce
 
-Tasse e esborsi
+1 L’Amministrazione delle dogane trattiene i campioni prelevati per un periodo di un
 
-1 Le tasse di decisione e di scrittura per l’esame e l’approvazione delle tariffe delle
-
-società di gestione (art. 55 segg. LDA) si fondano per analogia sugli articoli 1–3 e le
-tasse di cancelleria sugli articoli 14–20 dell’ordinanza del 10 settembre 196924 sulle
-tasse e spese nella procedura amministrativa.
-2 Per gli esborsi della Commissione arbitrale è allestito un conteggio separato. Sono
-
-esborsi segnatamente:
-a.
-
-diarie e indennità giusta l’ordinanza del 1° ottobre 197325 sulle indennità ai
-membri delle commissioni, ai periti e agli incaricati;
-
-b.
-
-i costi per l’accertamento della prova, per ricerche scientifiche, per esami
-particolari o per la fornitura delle informazioni e dei documenti necessari:
-
-c.
-
-costi per lavori che la Commissione arbitrale fa eseguire a terzi;
-
-d.
-
-costi di comunicazione come costi di porto, telefono e telefax.
-
-Art. 21b
-
-Persone tenute a pagare
-
-Le tasse di decisione e di scrittura come anche l’indennità per spese sono pagate
-dalla società di gestione che ha presentato la tariffa per approvazione. Se più società
-di gestione sono tenute a pagare i medesimi costi, esse rispondono solidalmente. In
-casi motivati, la Commissione arbitrale può far partecipare ai costi un’associazione
-di utenti che prende parte alla procedura.
-Art. 21c
-
-Esigibilità e termine di pagamento
-
-1 Le tasse di decisione e di scrittura come anche l’indennità per spese sono esigibili a
-
-contare dalla notifica della decisione motivata per scritto.
-2 Il termine di pagamento è di 30 giorni dal momento dell’esigibilità.
-
-22
-23
-24
+anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 77 capoverso 1 LDA. Allo scadere di tale termine l’Amministrazione delle dogane invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depo24
 25
-
-[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi attualmente l’O del 4 apr. 2007 sugli
-emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
-Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5152).
-RS 172.221.10. Lo statuto é abrogato. Solo gli artt. 6 cpv. 3, 14a e 36 cpv. 2 restano in
-vigore. Attualmente la L del 24 mar. 2000 sul personale federale (RS 172.220.1).
-Vedi ora l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
-
-7
-
-231.11
-
-Proprietà intellettuale
-
-Sezione 2: Tasse dell’autorità di sorveglianza
-Art. 21d
-
-Principio
-
-1 Le
-
-società di gestione che beneficiano di un’autorizzazione a riscuotere diritti
-d’autore o diritti di protezione affini sottoposti alla sorveglianza della Confederazione devono pagare all’autorità di sorveglianza tasse calcolate in funzione del lavoro
-fornito.
-
-2 Le tasse sono calcolate in modo da coprire tutti i costi risultanti dall’attività di sorveglianza.
-
-Art. 21e
-
-Calcolo delle tasse e persone obbligate a pagare
-
-1 Per il rilascio, il rinnovo o la modifica di autorizzazioni, per l’esame e l’approva-
-
-zione di rapporti di gestione e regolamenti di ripartizione come anche per attività
-particolari delle autorità di sorveglianza l’ora di lavoro è fatturata tra 200 e 300 franchi secondo il grado di difficoltà.
-2 Le tasse sono pagate dalla società di gestione alla quale si riferisce una prestazione
-
-dell’autorità di sorveglianza. Se più società di gestione sono obbligate al pagamento
-per la medesima prestazione, esse rispondono solidalmente. In casi motivati, i terzi
-che prendono parte alla procedura possono essere costretti a partecipare ai costi.
-3 Per i costi risultanti dal ricorso a specialisti esterni, da esami particolari e dalla fornitura delle informazioni e dei documenti necessari è allestito un conteggio separato.
-
-Art. 21f Anticipazione delle spese e termine di pagamento
-1 Le persone che hanno l’obbligo di pagare tasse possono essere costrette a pagare
-
-un’adeguata anticipazione.
-2 Le
-
-tasse devono essere pagate entro il termine indicato dall’autorità di sorveglianza.
-
-Capitolo 5:26 Disposizioni finali
-Art. 22
-
-Diritto previgente: abrogazione
-
-Sono abrogati:
-
 26
 27
 28
 
 8
 
-a.
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
+(RU 1995 1778).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
 
-il regolamento d’esecuzione del 7 febbraio 194127 della legge federale concernente la riscossione dei diritti d’autore;
-
-b.
-
-l’ordinanza del DFGP dell’8 aprile 198228 concernente la concessione di autorizzazioni per la riscossione di diritti d’autore;
-
-Originario Cap. 4.
-[CS 2 820; RU 1956 1813, 1978 1692, 1982 523]
-[RU 1982 525]
-
-Diritto d'autore – O
+Diritto d’autore – O
 
 231.11
 
-il regolamento del 22 maggio 195829 concernente la Commissione arbitrale
-federale per la riscossione di diritti d’autore.
+sitante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime
+entro 30 giorni, l’Amministrazione delle dogane distrugge i campioni.
+2 Invece di prelevare campioni essa può fotografare la merce distrutta, a condizione
+
+che ciò consenta di garantire la conservazione dei mezzi di prova.
+Art. 2129
+
+Emolumenti
+
+Gli emolumenti per l’intervento dell’Amministrazione delle dogane sono retti
+dall’ordinanza del 4 aprile 200730 sugli emolumenti dell’Amministrazione federale
+delle dogane.
+
+Capitolo 4:31 …
+Art. 21a a 21f
+
+Capitolo 5:32 Disposizioni finali
+Art. 22
+
+Diritto previgente: abrogazione
+
+Sono abrogati:
+a.
+
+il regolamento d’esecuzione del 7 febbraio 194133 della legge federale concernente la riscossione dei diritti d’autore;
+
+b.
+
+l’ordinanza del DFGP dell’8 aprile 198234 concernente la concessione di
+autorizzazioni per la riscossione di diritti d’autore;
 
 c.
+
+il regolamento del 22 maggio 195835 concernente la Commissione arbitrale
+federale per la riscossione di diritti d’autore.
 
 Art. 23
 
@@ -554,7 +583,21 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° luglio 1993.
 
 29
+30
+31
+32
+33
+34
+35
 
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+RS 631.035
+Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Abrogato dal n. I dell’O del
+21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
+Originario Cap. 4.
+[CS 2 820; RU 1956 1813, 1978 1692, 1982 523]
+[RU 1982 525]
 [RU 1958 285]
 
 9
