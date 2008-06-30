@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108213/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/108219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -1324,6 +1324,9 @@ Kinderspielraum) nicht nach Norden orientiert sein.
 
 Geschäftshäusern, Spitälern und dergleichen, die nicht oder nur mit unverhältnismässigem Aufwand
 natürlich belichtet und belüftet werden könnten.
+4 Ausschankräume von Gastgewerbebetrieben sind mit einer ausreichenden mechanischen Be- und
+
+Entlüftungsanlage zu versehen. [Eingefügt am 9. 4. 2008]
 Art. 65
 3.2 Heizung und Wärmeisolation
 1 Wohn- und Arbeitsräume sind mit einer Heizeinrichtung oder -möglichkeit zu versehen. Sie müssen
@@ -1360,10 +1363,10 @@ Art. 67
 m2 betragen; Raumteile mit einer lichten Höhe unter 1,5 m werden nicht angerechnet.
 Art. 68
 4. Küchen
+
 1 Wohnungen mit zwei und mehr Zimmern sind mit eigenen Küchen auszurüsten. Vorbehalten bleiben
 
 einer Gemeinschaftsküche angeschlossene Wohnungen.
-
 2 Die Artikel 64 Absatz 1, 65, 66 und 67 Absätze 1 und 2 gelten auch für Küchen. Vorbehalten bleibt
 
 Absatz 3 hienach.
@@ -1375,13 +1378,24 @@ Raumes hinzuzurechnen.
 Art. 69
 5. Sanitäre Einrichtungen
 1 Jedes Gebäude mit Wohn- und Arbeitsräumen muss mit einwandfreiem Trinkwasser versehen sein.
-2 Für jede Wohnung, für selbständige Werkstätten und Ladenlokale sowie für mehr als zwei Einzelzimmer
+2 Für jede Wohnung, für mehr als zwei Einzelzimmer in Wohngebäuden sowie für Arbeitsstätten ist
 
-in Wohngebäuden ist ein besonderer, den hygienischen Anforderungen genügender Abort einzurichten.
-3 Badezimmer und Aborte dürfen ausschliesslich künstliche Beleuchtung und Belüftung haben. Die
+mindestens eine den hygienischen Anforderungen genügende Toilette einzurichten. [Fassung vom 9. 4.
+2008]
+3 Bei Gastgewerbebetrieben mit mehr als 50 Sitzplätzen müssen die Toiletten nach Geschlechtern
+
+getrennt sein. [Fassung vom 9. 4. 2008]
+4 Badezimmer und Toiletten dürfen ausschliesslich künstliche Beleuchtung und Belüftung haben. Die
 
 Bestimmungen für Wohnräume über Heizung und Isolation gegen Wärmeverluste und Feuchtigkeit sind
-anwendbar.
+anwendbar. [Eingefügt am 9. 4. 2008]
+Art. 69a [Eingefügt am 9. 4. 2008]
+6. Nachtlokale
+1 Nachtlokale müssen nach Geschlechtern getrennte Garderoben mit Toilette und Dusche für die
+
+Artistinnen und Artisten aufweisen.
+2 Von der Bühne muss ein direkter Abgang zur Garderobe bestehen.
+
 XI. Hygiene und Unfallverhütung auf Bauplätzen
 Art. 70
 1. Im allgemeinen
@@ -1415,6 +1429,7 @@ Bestimmungen über die Arbeitnehmerunterkünfte auf Baustellen gestatten.
 von Baumaterialien, Werkzeugen und dergleichen verwendet werden. Die darin aufbewahrten
 Gegenstände der Belegschaft sind gegen Feuer zu versichern.
 Art. 72
+
 2.2 Aufenthaltsräume
 1 Bei Hoch- und Tiefbauarbeiten, die länger als 15 Arbeitstage dauern, sind den Arbeitnehmern bei der
 
@@ -1506,6 +1521,7 @@ Wegen, Plätzen, Höfen oder an anderen allgemein zugänglichen Orten liegen, si
 Bauplatz auf Verlangen der Baupolizeibehörde auf eine Höhe von 2 m geschlossen abzuschranken. Die
 Abschrankung ist, wenn nötig, zum Schutze des Verkehrsraums vor herabfallenden Gegenständen in einer
 Höhe von mindestens 4,2 m durch ein wenigstens 1,2 m ausladendes, gegen den Bauplatz geneigtes
+
 Dach zu ergänzen.
 3 Das unbefugte Betreten von Baustellen ist untersagt. Dieses Verbot ist durch die nach den Umständen
 
@@ -1516,7 +1532,6 @@ Art. 76
 
 Gerüste, Bauplatzeinrichtungen, Materialablagerungen, ausschwenkende Baumaschinen und dergleichen
 bedarf einer Bewilligung des Strasseneigentümers.
-
 2 Die Bewilligung ist nur zu erteilen, wenn die Sicherheit aller Verkehrsteilnehmer gewährleistet bleibt und
 
 der Verkehr nicht in unzumutbarer Weise beeinträchtigt wird.
@@ -1587,6 +1602,7 @@ Kranen und dgl.), dürfen vor und während diesen Arbeiten keine alkoholhaltigen
 nehmen.
 Art. 79
 5.2 Verwendung von Baumaschinen
+
 1 Bei der Verwendung von Kranen, Hebezeugen und Baumaschinen ist dafür zu sorgen, dass sich
 
 möglichst keine Personen unter schwebenden Lasten aufhalten. Der Durchgang oder Aufenthalt von
@@ -1597,7 +1613,6 @@ dergleichen ausgeführt werden müssen, sind diese gegen ein Herunterfallen zu s
 3 Das Auf- und Abspringen auf fahrende oder drehende Maschinen ist verboten.
 
 Art. 80
-
 5.3 Gerüste, Schalungen, Geländer
 1 Alle Gerüste, Schalungen und Schalungsstützen (Stüpper) sind entsprechend der aufzunehmenden
 
@@ -1753,7 +1768,6 @@ Vorkehren getroffen werden.
 4 Im öffentlichen Verkehrsraum dürfen keine für Sehbehinderte gefährliche Einrichtungen, wie
 
 scharfkantige Schaukästen, Automaten, Signalstangen und -tafeln, angebracht werden. Für Geländer und
-
 Abschrankungen dürfen keine nachgebenden Materialien (Ketten und dgl.) verwendet werden.
 XIII. Immissionsschutz
 Art. 89
@@ -1809,6 +1823,7 @@ Art. 92
 [Berichtigung vom 29. 4. 1986] fehlen, durch die für das Baugrundstück geltenden baupolizeilichen Masse
 (Bauabstände, Gebäudedimensionen) festgelegt. Vorbehalten bleiben dieser Nutzung allenfalls
 entgegenstehende Bestimmungen, insbesondere Artikel 9 Absatz 2 des Baugesetzes [BSG 721.0] und
+
 Artikel 12 hievor.
 2 Die Gemeinden können das Mass der zulässigen baulichen Nutzung mit besonderen Vorschriften
 
@@ -1909,6 +1924,7 @@ einer anderen Nutzungsart zugewiesene Grundstückteile.
 
 Nutzungen, soweit diese der Freihaltung dienen, anzurechnen sind.
 Art. 94
+
 1.2.2 Nutzungsübertragung
 1 Die beteiligten Grundeigentümer können mit Dienstbarkeitsvertrag vereinbaren, dass die noch nicht
 
@@ -1918,7 +1934,6 @@ nur zulässig unter unmittelbar aneinander angrenzenden Grundstücken derselben 
 3 Die Gemeinde hat die Nutzungsübertragung im Ausnützungskataster (Art. 95) oder, wenn ein solcher
 
 nicht geführt wird, in einem besonderen Verzeichnis der Nutzungsübertragungen festzuhalten.
-
 4 Die Nutzungsübertragung nach Absatz 1 erfordert keine Ausnahmebewilligung.
 
 Art. 95
@@ -1980,6 +1995,7 @@ Aussenisolationen bis zur Aussenfläche des Isoliermaterials.
 Rohmauerwerk massgebend.
 Art. 99
 4. Zusätzlicher Wohnraum nach Artikel 81 Absatz 2 BauG
+
 ... [Aufgehoben am 26. 10. 1994]
 Art. 100
 5. Standortgebundene Bauvorhaben nach Artikel 86 Absatz 3 BauG; Begriff und Bedeutung
@@ -2051,6 +2067,7 @@ Regierungsstatthalter gemäss Artikel 49 des Dekretes über das Baubewilligungsv
 [Fassung vom 25. 5. 2005]
 
 Art. 103 [Fassung vom 29. 10. 1997]
+
 4. Zuständigkeit des Amtes für Geoinformation [Fassung vom 26. 1. 2005]
 Das Amt für Geoinformation [Fassung vom 26. 1. 2005] :
 a
@@ -2130,6 +2147,7 @@ benötigen, um die Einhaltung der Vorschriften dieser Verordnung zu prüfen.
 
 Bestimmungen dieser Verordnung zu überwachen und nötigenfalls durchzusetzen (Massnahmen gemäss
 Art. 45 ff. des Baugesetzes [BSG 721.0]).
+
 Art. 108
 9. Widerhandlungen, Strafen
 1 Widerhandlungen gegen die Bestimmungen dieser Verordnung werden mit Busse bis zu 10 000
@@ -2283,6 +2301,7 @@ vom 24. 10. 2007] kann abgewichen werden, wenn es veränderte Verhältnisse oder
 
 Einsprachen gegen die aufgrund der Richtpläne ausgearbeiteten Gemeindebauvorschriften oder kantonale
 oder regionale Überbauungsordnungen [Fassung vom 24. 10. 2007] erfordern.
+
 2 Die Richtpläne sind beschlossenen Abweichungen im Verfahren nach Artikel 112 beziehungsweise 113
 
 anzupassen.
@@ -2290,7 +2309,6 @@ anzupassen.
 
 Art. 116
 ... [Aufgehoben am 25. 5. 2005]
-
 Art. 117
 3. Richtplan nach Raumplanungsgesetz, Nachführung und Anpassung [Fassung vom 25. 5. 2005]
 1 Führt das Abstimmen der raumwirksamen Tätigkeiten zu neuen Ergebnissen, trägt die Justiz-,
@@ -2356,6 +2374,7 @@ Gelände auszustecken. Wo nötig, sind die Höhenkoten zu markieren.
 3 Die Baupolizeibehörde, bei Strassen die Strassenaufsichtsbehörde, kann für die Profilierung oder
 
 Aussteckung besondere Anordnungen oder Erleichterungen treffen, wenn wichtige Gründe dies erfordern.
+
 Die genügende Orientierung der Nachbarn und der Öffentlichkeit muss aber gewährleistet sein.
 Art. 120
 4.1.3 Pflichten der Gemeinde und des Regierungsstatthalters
@@ -2363,7 +2382,6 @@ Art. 120
 
 Regierungsstatthalter in der im Vorprüfungsbericht verlangten Anzahl zuhanden des Amtes für Gemeinden
 und Raumordnung einzureichen. [Fassung vom 26. 10. 1994]
-
 2 Der Präsident und der Sekretär des Organs, das für den Beschluss zuständig ist, bezeugen dessen
 
 Annahme unterschriftlich, der Sekretär überdies die ordnungsgemässe Durchführung des
@@ -2429,6 +2447,7 @@ Stellung.
 entscheidet über unerledigte Einsprachen. Die Artikel 61 f. BauG gelten sinngemäss.
 Art. 122
 4.4 Geringfügige Änderung von Nutzungsplänen [Fassung vom 24. 10. 2007]
+
 1 Der Gemeinderat kann die geringfügige Änderung von Vorschriften und Plänen ohne Vorprüfung und
 
 ohne öffentliche Auflage beschliessen.
@@ -2439,7 +2458,6 @@ Einreichung einer Einsprache anzusetzen.
 3 Die abgeänderten Vorschriften und Pläne sind dem Amt für Gemeinden und Raumordnung in der mit
 
 ihm abgesprochenen Anzahl Exemplaren zur Genehmigung und zum Entscheid über die unerledigten
-
 Einsprachen zuzustellen. [Fassung vom 26. 10. 1994]
 4 Für die geringfügige Änderung von kantonalen Überbauungsordnungen gelten die vorstehenden
 
@@ -2596,7 +2614,6 @@ Im Namen des Regierungsrats
 Der Präsident: Krähenbühl
 Der Staatsschreiber: Josi
 Anhang
-
 6.3.1985 V
 GS 1985/106, in Kraft am 1. 1. 1986
 Änderungen
@@ -2641,6 +2658,7 @@ Schlussbestimmungen
 Die Parkplatzverordnung für lufthygienische Massnahmengebiete vom 29. Juni 1994 wird
 aufgehoben
 20.9.2000 V
+
 BAG 00–82, in Kraft am 1. 12. 2000
 Übergangsbestimmung
 Gültige Beschneiungskonzepte, - sachpläne und -richtpläne gelten als solche im Sinne von Artikel 29a
@@ -2648,7 +2666,6 @@ Absatz 2.
 25.10.2000 V
 über die Denkmalpflege, BAG 00–113 (Art. 43), in Kraft am 1. 1. 2001
 Übergangsbestimmungen
-
 1. Anerkennung bestehender Bauinventare
 Inventare von Baudenkmälern, die vor dem 1. Januar 1995 erarbeitet worden sind, können nach
 ihrer Vorprüfung durch das kantonale Fachamt von diesem durch Verfügung als solche gemäss
@@ -2678,3 +2695,8 @@ BAG 05–59, in Kraft am 1. 8. 2005
 Kraft am 1. 1. 2006
 24.10.2007 V
 über die Regionalkonferenzen, BAG 07–119 (Art. 12), in Kraft am 1. 1. 2008
+9.4.2008 V
+Gastgewerbeverordnung, BAG 08–42 (II.), in Kraft am 1. 7. 2008
+Übergangsbestimmung
+Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemäss Artikel 3 Absatz 1
+Buchstabe g GGG bis zum 31. Dezember 2008 bei der Bewilligungsbehörde melden.
