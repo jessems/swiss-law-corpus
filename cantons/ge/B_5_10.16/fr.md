@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2007-10-11"
-source: "https://www.lexfind.ch/tolv/172494/fr"
+version: "2008-07-03"
+source: "https://www.lexfind.ch/tolv/172495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -456,7 +456,7 @@ Art. 41 Traitements applicables au corps professoral
 Les traitements applicables sont basés sur l’échelle des traitements selon les classifications suivantes :
 a) professeure ou professeur HES, avec qualifications didactiques certifiées ou attestées : classe 25;
 b) chargée ou chargé de cours HES, avec qualifications didactiques certifiées ou attestées : classe 23;
-c) chargée ou chargé d'enseignement HES, avec qualifications didactiques certifiées ou attestées : classe 23;(1)
+c) chargée ou chargé d'enseignement HES, avec qualifications didactiques certifiées ou attestées : classe 23; (1)
 d) professeure ou professeur invité HES : classe 25.(1)
 Art. 42 Traitements applicables au corps intermédiaire
 Les traitements applicables au corps intermédiaire sont basés sur l’échelle des traitements selon les classifications suivantes :
@@ -1079,7 +1079,8 @@ c) la formation pédagogique ou didactique manquante est initiée ou poursuivie 
 HES ou le transfert dans une autre fonction de l'Etat, comme annoncé par l'intéressé dès le début de la phase transitoire;
 d) la durée du travail demeure celle spécifiée par le statut antérieur du personnel des fondations;
 e) la durée des vacances demeure celle spécifiée par le statut antérieur du personnel des fondations;
-f) pour le surplus, le règlement fixant le statut du corps enseignant des écoles de professions de la santé et de la petite enfance, du 24 août 1992, s'applique par analogie.
+f) pour le surplus, le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002, s'applique
+par analogie. (10)
 4 Le membre du personnel enseignant de la Haute école de travail social et de la Haute école de santé qui est promu, au 1 er janvier 2005, à l'une des fonctions du corps professoral
 HES est mis au bénéfice des dispositions du présent règlement y relatives avec effet rétroactif au 1 er octobre 2004. Toutefois, en dérogation à l'article 39, alinéa 2, dernière phrase,
 seules les dispositions sur la promotion, à l'exception de celles de l'article 36 du présent règlement, lui sont applicables.
@@ -1135,6 +1136,7 @@ n.t. : 11/1-2, 33/3, 75/3, 82/3, 96/3, 97/1
 n.t. : 1/1
 9. n. : 52A, 63A, 67A;
 n.t. : 48, 49, 50 (note), 50/4, chap. IX du titre I, 52, 53, 64/3, 75/2b, 83
+10. n.t. : 106/3f
 
 11.05.2005 01.07.2005
 23.11.2005 01.01.2006
@@ -1143,3 +1145,4 @@ n.t. : 48, 49, 50 (note), 50/4, chap. IX du titre I, 52, 53, 64/3, 75/2b, 83
 27.06.2007 01.09.2007
 25.07.2007 01.09.2007
 03.10.2007 11.10.2007
+25.06.2008 03.07.2008
