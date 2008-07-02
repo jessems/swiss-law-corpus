@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.12"
 title: "Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Zug"
 lang: "de"
-version: "2005-07-04"
-source: "https://www.lexfind.ch/tolv/106437/de"
+version: "2008-07-03"
+source: "https://www.lexfind.ch/tolv/106440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20243"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Fassung gemäss Änderung vom 28. Juni 2005 (GS 28, 369); in Kraft am 4. Juli 20
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 842.12
 Kategorie
@@ -84,12 +84,12 @@ Schlussbestimmung
 Diese Verordnung tritt am Tage nach der Veröffentlichung im Amtsblatt
 in Kraft.2)
 2
-Sie gilt während der Geltungsdauer der bundesrätlichen Zulassungsverordnung, längstens aber bis zum 3. Juli 2008.1)
+Sie gilt während der Geltungsdauer der bundesrätlichen Zulassungsverordnung.1)
 
 1)
 2)
 
 2
 
-Fassung gemäss Änderung vom 28. Juni 2005 (GS 28, 369); in Kraft am 4. Juli 2005.
+Fassung gemäss Änderung vom 24. Juni 2008 (GS 29, 805); in Kraft am 3. Juli 2008.
 Inkrafttreten am 9. Nov. 2002
