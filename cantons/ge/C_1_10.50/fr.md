@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/171456/fr"
+version: "2008-07-03"
+source: "https://www.lexfind.ch/tolv/171457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
@@ -152,10 +152,8 @@ b) les contingents de candidats pouvant être admis en première année d’étu
 c) les programmes de développement pluriannuels;
 d) les règlements d’études des écoles. (13)
 Art. 7 (12) Direction des écoles
-1 Chaque école, à l'exception de l'école professionnelle romande de cuisiniers et cuisinières en diététique et sous réserve de l’article 5, alinéa 2, du présent règlement, est placée sous
-la responsabilité d’une directrice ou d’un directeur.(16)
-2 La directrice ou le directeur d’école ainsi que, le cas échéant, la responsable ou le responsable de filière sont soumis au règlement fixant le statut des membres du corps enseignant
-des écoles de professions de la santé et de la petite enfance, du 24 août 1992.
+Chaque école, à l'exception de l'école professionnelle romande de cuisiniers et cuisinières en diététique et sous réserve de l’article 5, alinéa 2, du présent règlement, est placée sous la
+responsabilité d’une directrice ou d’un directeur.(16)
 Art. 8 Tâches et attributions de la directrice ou du directeur d’école
 1 La directrice ou le directeur d’école est responsable de la gestion pédagogique et administrative de l’école qui lui est confiée : (12)
 a) il applique, le cas échéant, les règlements fédéraux et cantonaux, les règlements d’études ainsi que les directives des organismes reconnaissant les programmes
@@ -200,37 +198,40 @@ Art. 12 Organisation des commissions consultatives
 6 Le directeur du centre peut assister aux séances, avec voix consultative.
 Art. 13 Compétences des commissions consultatives
 1 Chaque commission consultative donne son avis sur les questions générales relatives notamment aux épreuves et à la procédure d’admission, au programme, au contenu et à
-
 l’organisation de l’enseignement théorique, clinique et pratique, ainsi qu’aux stages. Elle peut être consultée lors de l’engagement d’un maître enseignant une discipline professionnelle.
 2 Elle préavise le règlement d’études.
+
 3 Elle exerce le rôle de responsable scientifique dans les écoles où il n’en est point désigné.
 4 Elle exerce, le cas échéant, le rôle d’organe de surveillance imposé par l’organisme qui reconnaît le programme d’enseignement concerné. Ses attributions spécifiques sont alors
 précisées dans le règlement d’études de l’école.
 Art. 14(13)
 
 Chapitre III Corps enseignant
-Art. 15(3) Personnel enseignant
-Le personnel enseignant du centre est soumis au règlement fixant le statut des membres du corps enseignant des écoles de professions de la santé et de la petite enfance, du 24 août
-1992.
+Art. 15(19) Personnel enseignant
+1 Le personnel enseignant du centre est soumis au règlement fixant le statut du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.
+2 Lorsque les membres du personnel enseignant exercent une activité clinique, ils sont en outre soumis au secret professionnel des médecins au sens de l'article 321 du code pénal
+suisse.
 Art. 16(12) Mission de la maîtresse ou du maître de formation professionnelle
 1 La maîtresse ou le maître de formation professionnelle est responsable de l’enseignement qui lui est confié.
 2 Il participe à l’établissement des programmes d’études dans son domaine d’enseignement.
 3 Ses cours doivent être conformes au programme d’études et aux règlements en vigueur; en outre, la maîtresse ou le maître de formation professionnelle est tenu d’observer les
 directives administratives et pédagogiques qu’il reçoit de la direction d’école ainsi que celles contenues dans son cahier des charges.
 Art. 17(12) Participation des maîtresses et maîtres de formation professionnelle
-au niveau de l’école
-
 1 Dans chaque école, les maîtresses et maîtres de formation professionnelle sont réunis régulièrement par la directrice ou le directeur. Ils sont renseignés sur la vie générale de l’école
 et donnent des avis sur les questions intéressant l’école dans son ensemble.
 2 Les autres enseignantes et enseignants sont associés à la vie de l’école de manière adéquate.
-au niveau du centre
-
-3 Un conseil paritaire peut être institué au niveau du centre. Il réunit, sous la présidence de la directrice ou du directeur du centre, les représentantes et représentants du conseil de
-direction et les représentantes et représentants des maîtresses et maîtres de formation professionnelle, en nombre égal, la directrice ou le directeur du centre non compris.
-4 Le conseil paritaire est une commission consultative permanente d’étude de tous les problèmes que la direction du centre et les maîtresses et maîtres de formation professionnelle
-désirent aborder en commun.
-5 A la demande de leur présidente ou président ou de leur bureau, les associations représentatives des maîtresses et maîtres de formation professionnelle du centre, sont informées et
-consultées par la directrice ou le directeur du centre sur les problèmes qui touchent les deux parties.
+Art. 17A(19) Conseil paritaire
+1 Un conseil paritaire est institué au niveau du centre. Il réunit, sous la présidence de la directrice ou du directeur, en nombre égal, les représentantes et représentants du conseil de
+direction et les représentantes et représentants des maîtresses et maîtres de formation professionnelle.
+2 Le conseil paritaire veille à l'échange d'une information de qualité entre les écoles. Il constitue l'organe permanent d'étude de toutes les questions que la direction et le corps
+enseignant du centre souhaitent aborder en commun.
+3 Il est en outre compétent pour :
+a) négocier les modifications du cahier des charges des membres du corps enseignant du centre, conformément à l'article 7 du règlement fixant le statut des membres du corps
+enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002;
+b) examiner les questions relatives aux objectifs et aux modalités de la formation professionnelle initiale et continue du corps enseignant, dans la mesure où elles sont spécifiques
+au centre;
+c) élaborer l'accord définissant les modalités financières et d'organisation du perfectionnement professionnel, ainsi que la gestion de celui-ci, selon l'article 83 du règlement fixant
+le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.
 
 Chapitre IV(12) Dispositions générales relatives aux étudiantes et étudiants
 Art. 18(12) Définition
@@ -288,11 +289,11 @@ Tribunal administratif cités à l’article 24 du présent règlement, les déc
 motif d’illégalité ou d’arbitraire et ce, dans les cas suivants :
 a) non-promotion;
 b) attribution d’une note insuffisante, note annuelle ou note de promotion, reprise ultérieurement comme note de diplôme ou de certificat final. Le délai de recours courant dès la
+
 communication de la note doit être respecté sous peine d’irrecevabilité d’un recours ultérieur.
 Lorsque le recours porte sur le résultat de travaux écrits, les requérantes et requérants peuvent consulter les travaux qui font l’objet du recours.
 4 L’autorité qui a pris la décision doit la reconsidérer, en cas de fait nouveau déterminant, en cas d’erreur manifeste dans l’appréciation d’un fait ou dans l’application d’une prescription
 formelle. Lorsqu’un recours est introduit, cette reconsidération peut intervenir aussi longtemps que l’instruction du recours n’est pas close.
-
 Art. 24(12) Recours au Tribunal administratif
 1 Le recours au Tribunal administratif est ouvert contre les décisions de la conseillère d’Etat ou du conseiller d’Etat chargé du département portant sur :
 a) l’admission dans une filière de formation;
@@ -375,11 +376,11 @@ b) le responsable scientifique ou, à défaut, un délégué de la commission co
 c) un maître de formation professionnelle.
 4 Les autres membres sont choisis par le directeur d’école, d’entente avec la direction du centre.
 Art. 32(12) Tâches et attributions
+
 1 La commission d’admission récapitule, en séance plénière, les résultats des épreuves et classe les candidates et candidats.
 2 Elle examine les dossiers des candidates et candidats et les apprécie de façon à pouvoir :
 a) déceler les inaptitudes évidentes en relation avec la profession envisagée;
 b) établir un classement des candidates et candidats qui présentent les qualifications requises.
-
 3 La commission décide l’admission des candidates et candidats dans l’ordre du classement établi jusqu’à concurrence du contingent fixé. (13)
 Art. 32A(12) Participation aux frais
 Une participation aux frais d’élaboration des dossiers est demandée aux candidates et candidats conformément à la convention intercantonale concernant la formation aux professions
@@ -457,10 +458,10 @@ Art. 45(12) Examinatrices ou examinateurs
 désigné par la direction d’école.
 2 La note d’examen est la moyenne arrondie au demi-point des notes attribuées par l’enseignantes ou l’enseignant et le juré.
 3 Tout examen écrit est évalué par la maîtresse ou le maître responsable de l’enseignement.
+
 Art. 46 Absence au contrôle périodique et aux examens
 1 L’absence à un contrôle périodique ou à un examen est sanctionnée par la note 0, à l’exception de cas de force majeure dûment attesté.
 2 Lorsque le motif d’absence est reconnu valable, l’étudiant est autorisé à rattraper l’épreuve manquée ou à se représenter à l’examen lors de la prochaine session d’examens. (7)
-
 Art. 47 Fraude
 Toute fraude ou tentative de fraude lors d’un contrôle périodique ou lors d’un examen est sanctionnée par la note 0.
 
@@ -540,10 +541,10 @@ s’appliquent par analogie aux personnes en formation qui fréquentent des éco
 Art. 59(16) Gratuité de l’enseignement professionnel, taxes
 Sauf dispositions expresses de la loi fédérale sur la formation professionnelle, les dispositions de l’article 49 du présent règlement s’appliquent par analogie aux apprenties et apprentis
 des écoles professionnelles du centre.
+
 Art. 60 Absence aux contrôles périodiques
 1 L’absence à un contrôle périodique est sanctionnée par la note 1, hormis les cas de force majeure dûment attestés.
 2 Lorsque le motif d’absence est reconnu valable, l’apprenti est autorisé à rattraper l’épreuve manquée.
-
 Art. 61(15) Mesures en cours d’année
 1 Lorsqu’un apprenti obtient des résultats insuffisants ou de nature à compromettre sa promotion en fin d’année, la direction d’école transmet les résultats à l’office pour l’orientation, la
 formation professionnelle et continue et en informe le maître d’apprentissage, le commissaire d’apprentissage et, le cas échéant, le représentant légal.
@@ -631,9 +632,11 @@ R du centre de formation professionnelle santé-social
 
 22.08.2006
 17.03.2008
+25.06.2008
 
 01.09.2006
 01.04.2008
+03.07.2008
 
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
@@ -661,7 +664,9 @@ a. : 11/1 (sous-note), 14, 52/d
 16. n. : 10°-11°cons.;
 n.t. : intitulé du règlement, 1°, 3°, 6°, 8°, 9°cons., 1/1-3, 2, 3, 5/2, 7/1, 11/1, titre II, 25/1, 26/3, 26/5e, 27/1, 35/1, 37/1-2, 49/1, titre III, chap. I, 51-56, chap. II, 57-59;
 a. : 18/2 (d. : 18/3-5
+18/2-4), 20/3, 26/5g, 49/3
 17. n.t. : 9° cons., 62/3
 18. n.t. : 8°cons.
-
-18/2-4), 20/3, 26/5g, 49/3
+19. n. : 17A;
+n.t. : 15;
+a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
