@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.5"
 title: "Verordnung über die Ausnahmen der Zulassungseinschränkung von Leistungserbringerinnen und Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/103080/de"
+version: "2008-07-03"
+source: "https://www.lexfind.ch/tolv/103083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19914"
 format: "pdf"
 ---
@@ -129,7 +129,7 @@ Art. 8
 Inkrafttreten, Befristung, ausserordentliche Veröffentlichung
 1 Diese Verordnung tritt am 1. Januar 2003 in Kraft und gilt bis zum Ausserkrafttreten der Verordnung des
 
-Bundesrates vom 3. Juli 2002, längstens jedoch bis zum 3. Juli 2008 [Fassung vom 29. 6. 2005] .
+Bundesrates vom 3. Juli 2002. [Fassung vom 20. 8. 2008]
 2 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 [BSG
 
 103.1]amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
@@ -141,7 +141,9 @@ Der Staatsschreiber: Nuspliger
 Anhang
 18.12.2002 V
 BAG 03–11, in Kraft am 1. 1. 2003
-Änderung
+Änderungen
 
 29.6.2005 V
 BAG 05–66, in Kraft am 1. 7. 2005
+20.8.2008 V
+BAG 08–88, in Kraft am 3. 7. 2008

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.5"
 title: "Verordnung über die Ausnahmen der Zulassungseinschränkung von Leistungserbringerinnen und Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/103080/fr"
+version: "2008-07-03"
+source: "https://www.lexfind.ch/tolv/103083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19914"
 format: "pdf"
 ---
@@ -125,7 +125,7 @@ Art. 8
 Entrée en vigueur, limitation dans le temps, publication extraordinaire
 1 La présente ordonnance entre en vigueur le 1er janvier 2003 et reste valable jusqu'à l'abrogation de
 
-l'ordonnance fédérale, mais au plus jusqu'au 3 juillet 2008 [ [Teneur du 29. 6. 2005]].
+l'ordonnance fédérale. [ [Teneur du 20. 8. 2008]]
 2 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993 sur les publications
 
 officielles, LPO [RSB 103.1] (publication extraordinaire).
@@ -136,6 +136,8 @@ le chancelier: Nuspliger
 Appendice
 18.12.2002 O
 ROB 03–11; en vigueur dès le 1. 1. 2003
-Modification
+Modifications
 29.6.2005 O
 ROB 05–66; en vigueur dès le 1. 7. 2005
+20.8.2008 O
+ROB 08–88; en vigueur dès le 3. 7. 2008
