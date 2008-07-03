@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.15"
 title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25693/de"
+version: "2008-07-04"
+source: "https://www.lexfind.ch/tolv/25694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "pdf"
 ---
@@ -141,8 +141,11 @@ Die Verordnung vom 17. Dezember 2002 über die Anwendung von Artikel
 55a des Bundesgesetzes über die Krankenversicherung (842.1.15) wird
 aufgehoben.
 Art. 10
+
 Inkrafttreten
-Die Verordnung tritt am 4. Juli 2005 in Kraft und gilt längstens bis 3. Juli
+
+1 Die Verordnung tritt am 4. Juli 2005 in Kraft und gilt längstens bis 3. Juli
+
 2008.
 
 3
@@ -150,5 +153,9 @@ Die Verordnung tritt am 4. Juli 2005 in Kraft und gilt längstens bis 3. Juli
 Krankenversicherung, Anwendung von Art. 55a KVG – V
 
 842.1.15
+
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2009
+
+verlängert.
 
 4
