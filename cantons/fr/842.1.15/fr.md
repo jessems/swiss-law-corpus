@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.15"
 title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25693/fr"
+version: "2008-07-04"
+source: "https://www.lexfind.ch/tolv/25694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "pdf"
 ---
@@ -133,8 +133,19 @@ Abrogation
 L’ordonnance du 17 décembre 2002 d’application de l’article 55a de la loi
 fédérale sur l’assurance-maladie (RSF 842.1.15) est abrogée.
 Art. 10
+
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 4 juillet 2005 et échoit au plus
-tard le 3 juillet 2008.
+
+1 La présente ordonnance entre en vigueur le 4 juillet 2005 et échoit au
+
+plus tard le 3 juillet 2008.
+
+2 Elle est prorogée jusqu’au 31 décembre 2009.
 
 3
+
+Assurance-maladie, application de l'art. 55a de la loi fédérale – O
+
+842.1.15
+
+4
