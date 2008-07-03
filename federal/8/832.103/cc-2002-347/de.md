@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL)"
 short: "VEZL"
 lang: "de"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20060510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20060510-de-pdf-a.pdf"
+version: "2008-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20080704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20080704-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der obligatorischen Krankenpflegeversicherung
 
 832.103
 
-vom 3. Juli 2002 (Stand am 9. Mai 2006)
+vom 3. Juli 2002 (Stand am 4. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55a Absätze 1 und 4 des Bundesgesetzes vom 18. März 19941
@@ -138,22 +138,28 @@ sie ersetzenden Regelung im Bereich der Zulassung von Leistungserbringern zur
 Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung, längstens aber
 bis zum 3. Juli 2005.
 2 Die Geltungsdauer wird bis spätestens 3. Juli 2008 verlängert.7
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2009 verlän-
+
+gert.8
 
 6
+
 7
+8
 
 Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
 Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
-
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 4. Juli 2008
+(AS 2008 3165).
 3
 
 832.103
 
 Krankenversicherung
 
-Anhang 18
+Anhang 19
 (Art. 1 und 3)
 
 Maximale Anzahl Leistungserbringer
@@ -368,7 +374,7 @@ CH insgesamt
 
 378
 
-8
+9
 
 4
 
@@ -3283,7 +3289,7 @@ CH insgesamt
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
 
-Anhang 29
+Anhang 210
 (Art. 2)
 
 Versorgungsdichte pro 100 000 Einwohner und Einwohnerinnen
@@ -3497,7 +3503,7 @@ CH insgesamt
 
 0.6
 
-9
+10
 
 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1727).
 
