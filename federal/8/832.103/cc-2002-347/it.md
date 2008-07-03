@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF)"
 short: "OLNF"
 lang: "it"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20060510/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20060510-it-pdf-a.pdf"
+version: "2008-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20080704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20080704-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 che limita il numero di fornitori di prestazioni ammessi
 ad esercitare la propria attività a carico dell’assicurazione
 obbligatoria contro le malattie
-del 3 luglio 2002 (Stato 9 maggio 2006)
+del 3 luglio 2002 (Stato 4 luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55a capoversi 1 e 4 della legge federale del 18 marzo 19941
@@ -120,13 +120,11 @@ Entrata in vigore e durata di validità6
 vigore di una normativa sostitutiva in materia di ammissione di fornitori di
 prestazioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie,
 ma al più tardi sino al 3 luglio 2005.
-2 La durata di validità è prorogata al più tardi sino 3 luglio 2008.7
 
 3
 4
 5
 6
-7
 
 2
 
@@ -137,14 +135,30 @@ Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
 (RU 2005 2353).
 Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
 (RU 2005 2353).
-Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
-
-832.103
 
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
 
-Allegato 18
+832.103
+
+2 La durata di validità è prorogata al più tardi sino 3 luglio 2008.7
+3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2009.8
+
+7
+8
+
+Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 4 lug. 2008 (RU 2008 3165).
+
+3
+
+832.103
+
+Assicurazione contro le malattie
+
+Allegato 19
 (art. 1 e 3)
 
 Numero massimo di fornitori di prestazioni
@@ -360,15 +374,16 @@ Totale Svizzera
 
 378
 
-8
+9
+
+4
 
 Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
 
-3
-
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Angiologia
 
@@ -581,12 +596,11 @@ Totale Svizzera
 
 340
 
-4
+5
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Endocrinologiadiabetologia
 
@@ -798,11 +812,12 @@ Ticino
 
 Totale Svizzera
 
-5
+6
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Chirurgia del cuore Malattie infettive
 e dei vasi toracici
@@ -1013,12 +1028,11 @@ Totale Svizzera
 
 29
 
-6
+7
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Cardiologia
 
@@ -1233,11 +1247,12 @@ Totale Svizzera
 
 343
 
-7
+8
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Chirurgia
 pediatrica
@@ -1452,12 +1467,11 @@ Totale Svizzera
 
 117
 
-8
+9
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Nefrologia
 
@@ -1669,11 +1683,12 @@ Totale Svizzera
 
 16
 
-9
+10
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Oftalmologia
 
@@ -1888,12 +1903,11 @@ Totale Svizzera
 
 29
 
-10
+11
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Medicina
 farmacologica
@@ -2108,11 +2122,12 @@ Totale Svizzera
 
 170
 
-11
+12
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Medico generico
 
@@ -2325,12 +2340,11 @@ Ticino
 
 Totale Svizzera
 
-12
+13
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Radio-oncologia/
 radioterapia
@@ -2545,11 +2559,12 @@ Totale Svizzera
 
 25
 
-13
+14
+
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 832.103
-
-Assicurazione contro le malattie
 
 Urologia
 
@@ -2760,12 +2775,11 @@ Ticino
 
 Totale Svizzera
 
-14
-
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+15
 
 832.103
+
+Assicurazione contro le malattie
 
 Laboratori
 
@@ -2976,11 +2990,12 @@ Totale Svizzera
 
 1120
 
-15
+16
+
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 832.103
-
-Assicurazione contro le malattie
 
 Ergoterapisti
 
@@ -2988,6 +3003,11 @@ Organizzazioni
 d’ergoterapia
 
 Logopedisti
+
+Organizzazioni
+di cure e d’aiuto
+a domicilio
+(Spitex)
 
 Regione del Lemano
 Ginevra
@@ -3190,17 +3210,11 @@ Totale Svizzera
 
 1001
 
-16
-
-Organizzazioni
-di cure e d’aiuto
-a domicilio
-(Spitex)
-
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+17
 
 832.103
+
+Assicurazione contro le malattie
 
 Dietisti
 
@@ -3285,13 +3299,14 @@ Totale Svizzera
 
 373
 
-17
+18
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
-Allegato 29
+Allegato 210
 (art. 2)
 
 Densità della copertura sanitaria per ogni 100 000 abitanti
@@ -3494,7 +3509,17 @@ Ticino
 
 1.6
 
+10
+
+Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
+
+19
+
+832.103
+
 Totale Svizzera
+
+Assicurazione contro le malattie
 
 0.5
 
@@ -3503,17 +3528,6 @@ Totale Svizzera
 5.1
 
 0.6
-
-9
-
-18
-
-Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
-
-832.103
-
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
 
 Medicina
 del lavoro
@@ -3726,11 +3740,12 @@ Totale Svizzera
 
 1.4
 
-19
+20
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Gastroenterologia
 
@@ -3944,12 +3959,11 @@ Totale Svizzera
 
 0.3
 
-20
+21
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Malattie infettive
 
@@ -4160,11 +4174,12 @@ Totale Svizzera
 
 4.9
 
-21
+22
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Chirurgia mascello- Pediatria
 facciale
@@ -4378,12 +4393,11 @@ Totale Svizzera
 
 0.3
 
-22
+23
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Farmacologia
 clinica e
@@ -4596,11 +4610,12 @@ Totale Svizzera
 
 0.6
 
-23
+24
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Neurochirurgia
 
@@ -4811,12 +4826,11 @@ Totale Svizzera
 
 8.9
 
-24
+25
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Chirurgia
 ortopedica e
@@ -5032,11 +5046,12 @@ Totale Svizzera
 
 0.1
 
-25
+26
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Medicina fisica e
 riabilitazione
@@ -5250,12 +5265,11 @@ Totale Svizzera
 
 16.2
 
-26
+27
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Prevenzione e
 salute pubblica
@@ -5469,11 +5483,12 @@ Totale Svizzera
 
 0.1
 
-27
+28
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Medicina legale
 
@@ -5686,12 +5701,11 @@ Totale Svizzera
 
 2.1
 
-28
+29
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Dentisti
 
@@ -5902,11 +5916,12 @@ Totale Svizzera
 
 2.6
 
-29
+30
 
 832.103
 
-Assicurazione contro le malattie
+Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
+a carico dell’assicurazione obbligatoria contro le malattie
 
 Fisioterapisti
 
@@ -6117,12 +6132,11 @@ Totale Svizzera
 
 6.2
 
-30
+31
 
 832.103
 
-Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
-a carico dell’assicurazione obbligatoria contro le malattie
+Assicurazione contro le malattie
 
 Organizzazioni
 d’ergoterapia
@@ -6336,10 +6350,4 @@ Totale Svizzera
 
 5.0
 
-31
-
-832.103
-
 32
-
-Assicurazione contro le malattie
