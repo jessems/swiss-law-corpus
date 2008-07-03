@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.130"
 title: "Verordnung betreffend Vollzug der eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2005-07-04"
-source: "https://www.lexfind.ch/tolv/14041/de"
+version: "2008-07-04"
+source: "https://www.lexfind.ch/tolv/14044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3391"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ SG 310.100.
 SR 832.103.
 
 1
-1. 10. 2005 71
+1. 10. 2008 80
 
 310.130
 
@@ -144,7 +144,7 @@ gebracht. Diesen steht kein Rekursrecht zu.
 § 7 Abs. 1–5: Siehe Fussnote 4.
 
 3
-1. 10. 2005 71
+1. 10. 2008 80
 
 310.130
 
@@ -181,7 +181,7 @@ Zeitliche Geltungsdauer und Inkrafttreten
 
 7)
 
-§ 10. Diese Verordnung gilt längstens bis zum 3. Juli 2008.10)
+§ 10. Diese Verordnung gilt längstens bis zum 31. Dezember 2009.10)
 Diese Verordnung ist zu publizieren; sie wird sofort wirksam.11)
 
 § 9: Siehe Fussnote 4.
@@ -192,8 +192,8 @@ Inkrafttreten der Verordnung betreffend das Verfahren bei Erteilung von
 Bewilligungen zur selbstständigen Tätigkeit als Ärztin oder Arzt (Ärztliche
 Berufsausübungs-Verordnung) vom 27. 3. 2001 (SG 310.120) (Fussnote ist Bestandteil des Erlasses).
 10)
-§ 10 Abs. 1: Geltungsdauer verlängert durch RRB vom 5. 7. 2005 (wirksam seit
-4. 7. 2005; publiziert am 9. 7. 2005).
+§ 10 Abs. 1: Geltungsdauer zum zweiten Mal verlängert durch RRB vom 8. 7.
+2008 (wirksam seit 4. 7. 2008; publiziert am 12. 7. 2008; erstmalige Verlängerung durch RRB vom 5. 7. 2005).
 11)
 Wirksam seit 15. 12. 2002.
 8)
