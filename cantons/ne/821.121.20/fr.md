@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.20"
 title: "Arrêté d'application de l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à pratiquer à charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2005-07-04"
-source: "https://www.lexfind.ch/tolv/54236/fr"
+version: "2008-07-04"
+source: "https://www.lexfind.ch/tolv/54238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10196"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté d'application
 de l'ordonnance sur la limitation de l'admission des
 fournisseurs de prestations à pratiquer à charge de
 l'assurance-maladie obligatoire
+
+Etat au
+4 juillet 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 55a de la loi fédérale sur l'assurance-maladie, du 18 mars 19941);
@@ -58,7 +61,7 @@ k) les laboratoires.
 Exceptions
 a) conditions
 
-Art. 3 1Les autres fournisseurs de prestations (médecins, toutes spécialités
+Art. 33) 1Les autres fournisseurs de prestations (médecins, toutes spécialités
 confondues) sont en principe soumis à la limitation de l'admission à pratiquer à
 la charge de l'assurance-maladie obligatoire.
 FO 2005 No 49
@@ -66,21 +69,30 @@ FO 2005 No 49
 RS 832.10
 2)
 RS 832.103
+3)
+Teneur selon A du 2 juillet 2008 (FO 2008 N° 33)
 
 1
 
 821.121.20
 2
 
-Cette soumission ne concerne pas les fournisseurs de prestations qui sont
-titulaires d'une autorisation de pratiquer délivrée avant le 4 juillet 2002 ou qui
-ont demandé une telle autorisation avant cette date. L'article 5, alinéas 2 à 4,
-est réservé.
+Sont seuls concernés par cette limitation les médecins au sens de l'article 36,
+alinéas 1 et 2, LAMal, ou dispensant des soins dans les institutions au sens de
+l'article 36a LAMal, et qui exercent une activité à titre dépendant ou
+indépendant au sens de la législation en matière d'assurances sociales.
 3
+
+La limitation de l'admission à pratiquer à la charge de l'assurance-maladie
+obligatoire ne concerne pas les fournisseurs de prestations qui sont titulaires
+d'une autorisation de pratiquer délivrée avant le 4 juillet 2002 ou qui ont
+demandé une telle autorisation avant cette date. L'article 5, alinéas 2 à 4, est
+réservé.
+4
 
 Les fournisseurs de prestations soumis à la limitation de l'admission ne
 peuvent se prévaloir d'une exception (admission exceptionnelle) que s'ils
-pallient à l'insuffisance de la couverture des besoins de la population dans une
+pallient l'insuffisance de la couverture des besoins de la population dans une
 région et/ou dans une spécialité donnée; dans ce cas, l'autorisation de
 pratiquer à la charge de l'assurance obligatoire est limitée à la région et/ou la
 spécialité en question.
@@ -101,7 +113,7 @@ santésuisse section Neuchâtel-Jura.
 
 La décision peut faire l'objet d'un recours auprès du Tribunal administratif. La
 procédure et les voies de droit sont régies par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19793).
+juridiction administratives (LPJA), du 27 juin 19794).
 Expiration de
 l'admission
 
@@ -130,20 +142,31 @@ l'objet d'un recours selon les modalités prévues à l'article 4, alinéa 4.
 Abrogation
 
 Art. 6 Le présent arrêté abroge et remplace l'arrêté du même nom du
-18 décembre 20024).
-
-Entrée en vigueur
-
-Art. 7 1Le présent arrêté entre en vigueur le 4 juillet 2005 et échoit au plus
-tard le 3 juillet 2008.
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-3)
+18 décembre 20025).
 4)
+5)
 
 2
 
 RSN 152.130
 FO 2002 N° 97
+
+821.121.20
+Entrée en vigueur
+
+Art. 76) 1Le présent arrêté entre en vigueur le 4 juillet 2005 et échoit au plus
+tard le 3 juillet 2008.
+2
+
+Sa durée de validité est prolongée jusqu'au 31 décembre 2009 au plus tard.
+
+3
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+6)
+
+Teneur selon A du 2 juillet 2008 (FO 2008 N° 33)
+
+3
