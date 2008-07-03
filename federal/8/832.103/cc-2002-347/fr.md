@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF)"
 short: "OLAF"
 lang: "fr"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20060510/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20060510-fr-pdf-a.pdf"
+version: "2008-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20080704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20080704-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’assurance-maladie obligatoire
 
 832.103
 
-du 3 juillet 2002 (Etat le 9 mai 2006)
+du 3 juillet 2002 (Etat le 4 juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 55a, al. 1 et 4, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie1,2
@@ -114,12 +114,11 @@ Entrée en vigueur et durée de validité6
 
 en vigueur d’une réglementation en matière d’admission des fournisseurs de prestations à pratiquer à la charge de l’assurance-maladie obligatoire la remplaçant mais
 au plus jusqu’au 3 juillet 2005.
-2 La durée de validité est prolongée jusqu’au 3 juillet 2008 au plus tard.7
+
 3
 4
 5
 6
-7
 
 2
 
@@ -131,15 +130,30 @@ Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 j
 (RO 2005 2353).
 Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
-Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
-(RO 2005 2353).
-
-832.103
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-Annexe 18
+832.103
+
+2 La durée de validité est prolongée jusqu’au 3 juillet 2008 au plus tard.7
+3 Elle est prorogée jusqu’au 31 décembre 2009.8
+
+7
+8
+
+Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 4 juillet 2008
+(RO 2008 3165).
+
+3
+
+832.103
+
+Assurance-maladie
+
+Annexe 19
 (art. 1 et 3)
 
 Nombre maximum de fournisseurs de prestations
@@ -353,15 +367,16 @@ Total Suisse
 
 378
 
-8
+9
+
+4
 
 Nouvelle teneur selon le ch. I de l’O du 26 avril 2006 (RO 2006 1727).
 
-3
-
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Angiologie
 
@@ -570,12 +585,11 @@ Total Suisse
 
 340
 
-4
+5
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Endocrinologiediabétologie
 
@@ -786,11 +800,12 @@ Tessin
 
 Total Suisse
 
-5
+6
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Chirurgie cardiaque Infectiologie
 et vasculaire
@@ -1000,12 +1015,11 @@ Total Suisse
 
 29
 
-6
+7
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Cardiologie
 
@@ -1218,11 +1232,12 @@ Total Suisse
 
 343
 
-7
+8
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Chirurgie
 pédiatrique
@@ -1437,12 +1452,11 @@ Total Suisse
 
 117
 
-8
+9
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Néphrologie
 
@@ -1653,11 +1667,12 @@ Total Suisse
 
 16
 
-9
+10
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Ophtalmologie
 
@@ -1871,12 +1886,11 @@ Total Suisse
 
 29
 
-10
+11
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Médecine
 pharmaceutique
@@ -2086,11 +2100,12 @@ Total Suisse
 
 170
 
-11
+12
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Médecins praticiens Prévention et santé
 publique
@@ -2300,12 +2315,11 @@ Tessin
 
 Total Suisse
 
-12
+13
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Radio-oncologie/
 radiothérapie
@@ -2519,11 +2533,12 @@ Total Suisse
 
 25
 
-13
+14
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 832.103
-
-Assurance-maladie
 
 Urologie
 
@@ -2733,12 +2748,11 @@ Tessin
 
 Total Suisse
 
-14
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+15
 
 832.103
+
+Assurance-maladie
 
 Laboratoires
 
@@ -2949,11 +2963,12 @@ Total Suisse
 
 1120
 
-15
+16
+
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 832.103
-
-Assurance-maladie
 
 Ergothérapeutes
 
@@ -2961,6 +2976,10 @@ Organisations
 d’ergothérapie
 
 Logopédistes
+
+Organisations de
+soins et d’aide à
+domicile (Spitex)
 
 Région lémanique
 Genève
@@ -3162,16 +3181,11 @@ Total Suisse
 
 1001
 
-16
-
-Organisations de
-soins et d’aide à
-domicile (Spitex)
-
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+17
 
 832.103
+
+Assurance-maladie
 
 Diététiciens
 
@@ -3255,13 +3269,14 @@ Total Suisse
 
 373
 
-17
+18
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
-Annexe 29
+Annexe 210
 (art. 2)
 
 Densité pour 100 000 habitants
@@ -3476,16 +3491,15 @@ Total Suisse
 
 0.6
 
-9
-
-18
+10
 
 Nouvelle teneur selon le ch. I de l’O du 26 avril 2006 (RO 2006 1727).
 
+19
+
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Médecine du
 travail
@@ -3697,11 +3711,12 @@ Total Suisse
 
 1.4
 
-19
+20
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Gastro-entérologie
 
@@ -3915,12 +3930,11 @@ Total Suisse
 
 0.3
 
-20
+21
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Infectiologie
 
@@ -4130,11 +4144,12 @@ Total Suisse
 
 4.9
 
-21
+22
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Chirurgie
 maxillo-faciale
@@ -4349,12 +4364,11 @@ Total Suisse
 
 0.3
 
-22
+23
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Pharmacologie
 clinique et
@@ -4568,11 +4582,12 @@ Total Suisse
 
 0.6
 
-23
+24
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Neurochirurgie
 
@@ -4780,12 +4795,11 @@ Total Suisse
 
 8.9
 
-24
+25
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Chirurgie
 orthopédique et
@@ -4998,11 +5012,12 @@ Total Suisse
 
 0.1
 
-25
+26
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Médecine physique Chirurgie plastique, Pneumologie
 et réadaptation
@@ -5212,12 +5227,11 @@ Total Suisse
 
 16.2
 
-26
+27
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Prévention et
 santé publique
@@ -5430,11 +5444,12 @@ Total Suisse
 
 0.1
 
-27
+28
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Médecine légale
 
@@ -5644,12 +5659,11 @@ Total Suisse
 
 2.1
 
-28
+29
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Dentistes
 
@@ -5859,11 +5873,12 @@ Total Suisse
 
 2.6
 
-29
+30
 
 832.103
 
-Assurance-maladie
+Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
+de l'assurance-maladie obligatoire
 
 Physiothérapeutes
 
@@ -6072,12 +6087,11 @@ Total Suisse
 
 6.2
 
-30
+31
 
 832.103
 
-Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
-de l'assurance-maladie obligatoire
+Assurance-maladie
 
 Organisations
 d’ergothérapie
@@ -6290,10 +6304,4 @@ Total Suisse
 
 5.0
 
-31
-
-832.103
-
 32
-
-Assurance-maladie
