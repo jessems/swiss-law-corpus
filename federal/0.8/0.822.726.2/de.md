@@ -4,8 +4,8 @@ sr: "0.822.726.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758"
 title: "Übereinkommen Nr. 162 vom 24. Juni 1986 über Sicherheit bei der Verwendung von Asbest"
 lang: "de"
-version: "2004-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758/20041112/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1758_1758_1758-20041112-de-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1758_1758_1758-20080708-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 28. Januar 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juni 1992
 In Kraft getreten für die Schweiz am 16. Juni 1993
 
-(Stand am 19. April 2005)
+(Stand am 8. April 2009)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -28,16 +28,12 @@ wurde und am 4. Juni 1986 zu ihrer zweiundsiebzigsten Tagung zusammengetreten
 ist,
 verweist auf die einschlägigen internationalen Arbeitsübereinkommen und
 -empfehlungen, insbesondere auf das Übereinkommen und die Empfehlung über
-Berufskrebs, 19743 das Übereinkommen und die Empfehlung über die
-Arbeitsumwelt (Luftverunreinigung, Lärm und Vibrationen), 1977, das
-Übereinkommen und die Empfehlung über den Arbeitsschutz, 1981, das
-Übereinkommen und die Empfehlung über die betriebsärztlichen Dienste, 1985, die
-dem Übereinkommen über Leistungen bei Arbeitsunfällen und Berufskrankheiten,
-1964, beigefügte Liste der Berufskrankheiten in der 1980 abgeänderten Fassung
-sowie die vom Internationalen Arbeitsamt im Jahre 1984 veröffentlichte Sammlung
-praktischer Richtlinien über Sicherheit bei der Verwendung von Asbest, die die
-Grundsätze einer innerstaatlichen Politik und die Massnahmen auf nationaler Ebene
-festlegen,
+Berufskrebs, 19743 das Übereinkommen und die Empfehlung über die Arbeitsumwelt (Luftverunreinigung, Lärm und Vibrationen), 1977, das Übereinkommen
+und die Empfehlung über den Arbeitsschutz, 1981, das Übereinkommen und die
+Empfehlung über die betriebsärztlichen Dienste, 1985, die dem Übereinkommen
+über Leistungen bei Arbeitsunfällen und Berufskrankheiten, 1964, beigefügte Liste
+der Berufskrankheiten in der 1980 abgeänderten Fassung sowie die vom Internationalen Arbeitsamt im Jahre 1984 veröffentlichte Sammlung praktischer Richtlinien über Sicherheit bei der Verwendung von Asbest, die die Grundsätze einer
+innerstaatlichen Politik und die Massnahmen auf nationaler Ebene festlegen,
 hat beschlossen, verschiedene Anträge anzunehmen betreffend Sicherheit bei der
 Verwendung von Asbest, eine Frage, die den vierten Gegenstand ihrer Tagesordnung bildet, und
 dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkommens
@@ -83,12 +79,13 @@ a)
 
 bedeutet der Ausdruck «Asbest» die faserige Form der mineralischen Silikate, die zu den gesteinsbildenden Mineralien der Serpentingruppe, d. h.
 Chrysotil (Weissasbest), und der Amphibolgruppe, d. h. Aktinolith, Amosit
-(Braunasbest, Cummingtonit-Grünerit), Anthophyllit, Krokydolith (Blauasbest), Tremolit, gehören, oder jede Mischung, die eines oder mehrere
-davon enthält;
+(Braunasbest, Cummingtonit-Grünerit), Anthophyllit, Krokydolith (Blauasbest), Tremolit, gehören, oder jede Mischung, die eines oder mehrere davon
+enthält;
 
 b)
 
-bedeutet der Ausdruck «Asbeststaub» Schwebstoff-Asbestteilchen oder abgesetzte Asbestteilchen, die zu Schwebstoff in der Arbeitsumwelt werden
+bedeutet der Ausdruck «Asbeststaub» Schwebstoff-Asbestteilchen oder
+abgesetzte Asbestteilchen, die zu Schwebstoff in der Arbeitsumwelt werden
 können;
 
 c)
@@ -157,7 +154,8 @@ Arbeitnehmerschutz
 Arbeiten ausführen, haben sie zur Durchführung der vorgeschriebenen Massnahmen
 zusammenzuarbeiten, unbeschadet der Verantwortung des einzelnen Arbeitgebers
 für die Gesundheit und die Sicherheit der Arbeitnehmer, die er beschäftigt. Die
-zuständige Stelle hat erforderlichenfalls die allgemeinen Verfahren für diese Zusammenarbeit vorzuschreiben.
+zuständige Stelle hat erforderlichenfalls die allgemeinen Verfahren für diese
+Zusammenarbeit vorzuschreiben.
 3. Die Arbeitgeber haben in Zusammenarbeit mit den Arbeitsschutzdiensten und
 nach Beratung mit den in Betracht kommenden Arbeitnehmervertretern Verfahren
 für Notfälle festzulegen.
@@ -198,30 +196,28 @@ Sicherheit bei der Verwendung von Asbest
 a)
 
 Ersetzen von Asbest oder von bestimmten Asbestarten oder asbesthaltigen
-Erzeugnissen durch andere Materialien oder Erzeugnisse oder die Verwendung alternativer Technologien, die von der zuständigen Stelle wissenschaftlich als unschädlich oder weniger schädlich beurteilt worden sind, wann
-immer dies möglich ist;
+Erzeugnissen durch andere Materialien oder Erzeugnisse oder die Verwendung alternativer Technologien, die von der zuständigen Stelle wissenschaftlich als unschädlich oder weniger schädlich beurteilt worden sind,
+wann immer dies möglich ist;
 
 b)
 
 uneingeschränktes oder eingeschränktes Verbot der Verwendung von Asbest
-oder von bestimmten Asbestarten oder asbesthaltigen Erzeugnissen bei bestimmten Arbeitsverfahren.
+oder von bestimmten Asbestarten oder asbesthaltigen Erzeugnissen bei
+bestimmten Arbeitsverfahren.
 
 Art. 11
 1. Die Verwendung von Krokydolith und von Erzeugnissen, die diese Faser enthalten, ist zu verbieten.
 2. Die zuständige Stelle ist zu ermächtigen, nach Beratung mit den in Betracht
-kommenden massgebenden Verbänden der Arbeitgeber und der Arbeitnehmer
-Ausnahmen von dem in Absatz 1 dieses Artikels enthaltenen Verbot zuzulassen,
-wenn ein Ersetzen praktisch nicht durchführbar ist, vorausgesetzt, dass Massnahmen
+kommenden massgebenden Verbänden der Arbeitgeber und der Arbeitnehmer Ausnahmen von dem in Absatz 1 dieses Artikels enthaltenen Verbot zuzulassen, wenn
+ein Ersetzen praktisch nicht durchführbar ist, vorausgesetzt, dass Massnahmen
 getroffen werden, um zu gewährleisten, dass die Gesundheit der Arbeitnehmer nicht
 gefährdet wird.
 Art. 12
 1. Das Versprühen (Spritzen) von Asbest in jeglicher Form ist zu verbieten.
 2. Die zuständige Stelle ist zu ermächtigen, nach Beratung mit den in Betracht
-kommenden massgebenden Verbänden der Arbeitgeber und der Arbeitnehmer
-Ausnahmen von dem in Absatz 1 dieses Artikels enthaltenen Verbot zuzulassen,
-wenn andere Methoden praktisch nicht angewendet werden können, vorausgesetzt,
-dass Massnahmen getroffen werden, um zu gewährleisten, dass die Gesundheit der
-Arbeitnehmer nicht gefährdet wird.
+kommenden massgebenden Verbänden der Arbeitgeber und der Arbeitnehmer Ausnahmen von dem in Absatz 1 dieses Artikels enthaltenen Verbot zuzulassen, wenn
+andere Methoden praktisch nicht angewendet werden können, vorausgesetzt, dass
+Massnahmen getroffen werden, um zu gewährleisten, dass die Gesundheit der Arbeitnehmer nicht gefährdet wird.
 Art. 13
 Die innerstaatliche Gesetzgebung hat vorzusehen, dass die Arbeitgeber bestimmte
 Arten von Arbeiten, die mit einer Exposition gegenüber Asbest verbunden sind, der
@@ -241,23 +237,24 @@ den Vorschriften der zuständigen Stelle verantwortlich zu machen.
 Arbeitnehmerschutz
 
 Art. 15
-1. Die zuständige Stelle hat Grenzwerte für die Exposition der Arbeitnehmer gegenüber Asbest oder andere Expositionskriterien für die Bewertung der Arbeitsumwelt vorzuschreiben.
+1. Die zuständige Stelle hat Grenzwerte für die Exposition der Arbeitnehmer
+gegenüber Asbest oder andere Expositionskriterien für die Bewertung der Arbeitsumwelt vorzuschreiben.
 2. Die Expositionsgrenzwerte oder die anderen Expositionskriterien sind unter
 Berücksichtigung des technologischen Fortschritts und der neuesten technischen und
 wissenschaftlichen Erkenntnisse festzulegen und regelmässig zu überprüfen und auf
 den neuesten Stand zu bringen.
 3. In allen Arbeitsstätten, in denen Arbeitnehmer Asbest ausgesetzt sind, hat der
-Arbeitgeber alle geeigneten Massnahmen zu treffen, um die Freisetzung von Asbeststaub in die Luft zu verhindern oder zu begrenzen, um sicherzustellen, dass die
-Expositionsgrenzwerte oder die anderen Expositionskriterien eingehalten werden,
-und um die Exposition auf das niedrigste praktisch mögliche Niveau herabzusetzen.
+Arbeitgeber alle geeigneten Massnahmen zu treffen, um die Freisetzung von
+Asbeststaub in die Luft zu verhindern oder zu begrenzen, um sicherzustellen, dass
+die Expositionsgrenzwerte oder die anderen Expositionskriterien eingehalten werden, und um die Exposition auf das niedrigste praktisch mögliche Niveau herabzusetzen.
 4. Reichen die gemäss Absatz 3 dieses Artikels getroffenen Massnahmen nicht aus,
 um die Exposition gegenüber Asbest innerhalb der Grenzwerte zu halten oder um
 den anderen Expositionskriterien zu entsprechen, die in Absatz 1 dieses Artikels
 vorgeschrieben sind, hat der Arbeitgeber je nach den Umständen angemessene
 Atemschutzgeräte und Spezialschutzkleidung zur Verfügung zu stellen, instandzuhalten und erforderlichenfalls zu ersetzen, ohne dass den Arbeitnehmern dadurch
 Kosten entstehen. Die Atemschutzgeräte haben den von der zuständigen Stelle
-festgelegten Normen zu entsprechen, und ihre Verwendung darf nur eine ergänzende, vorübergehende, Not- oder aussergewöhnliche Massnahme und kein Ersatz für
-technische Verhütungsmassnahmen sein.
+festgelegten Normen zu entsprechen, und ihre Verwendung darf nur eine ergänzende, vorübergehende, Not- oder aussergewöhnliche Massnahme und kein Ersatz
+für technische Verhütungsmassnahmen sein.
 Art. 16
 Jeder Arbeitgeber ist für die Festlegung und Durchführung von praktischen Massnahmen zur Verhütung und Begrenzung der Exposition der von ihm beschäftigten
 Arbeitnehmer gegenüber Asbest und zu ihrem Schutz gegen die Gefahren infolge
@@ -269,8 +266,8 @@ voraussichtlich Asbest in die Luft freigesetzt wird, dürfen nur von Arbeitgeber
 Auftragnehmern durchgeführt werden, die von der zuständigen Stelle als befähigt
 anerkannt sind, solche Arbeiten gemäss den Bestimmungen dieses Übereinkommens
 auszuführen, und die zur Durchführung solcher Arbeiten ermächtigt worden sind.
-2. Der Arbeitgeber oder Auftragnehmer muss gehalten sein, vor Beginn der Abbrucharbeiten einen Arbeitsplan aufzustellen, in dem die zu treffenden Massnahmen
-aufgeführt werden, darunter Massnahmen, um:
+2. Der Arbeitgeber oder Auftragnehmer muss gehalten sein, vor Beginn der
+Abbrucharbeiten einen Arbeitsplan aufzustellen, in dem die zu treffenden Massnahmen aufgeführt werden, darunter Massnahmen, um:
 
 6
 
@@ -294,8 +291,9 @@ die Beseitigung von asbesthaltigen Abfällen gemäss Artikel 19 dieses Übereink
 erwähnten Arbeitsplan anzuhören.
 Art. 18
 1. Falls die persönliche Kleidung der Arbeitnehmer durch Asbeststaub verunreinigt
-werden kann, hat der Arbeitgeber im Einklang mit der innerstaatlichen Gesetzgebung und in Beratung mit den Arbeitnehmervertretern geeignete Arbeitskleidung zur
-Verfügung zu stellen, die nicht ausserhalb der Arbeitsstätte getragen werden darf.
+werden kann, hat der Arbeitgeber im Einklang mit der innerstaatlichen Gesetzgebung und in Beratung mit den Arbeitnehmervertretern geeignete Arbeitskleidung
+zur Verfügung zu stellen, die nicht ausserhalb der Arbeitsstätte getragen werden
+darf.
 2. Der Umgang mit benutzter Arbeitskleidung und Spezialschutzkleidung und deren
 Reinigung haben unter kontrollierten Bedingungen entsprechend den Vorschriften
 der zuständigen Stelle so zu erfolgen, dass die Freisetzung von Asbeststaub verhindert wird.
@@ -313,19 +311,18 @@ für die in der Nähe des Betriebs lebende Bevölkerung ein Gesundheitsrisiko da
 treffen, um die Verschmutzung der allgemeinen Umwelt durch aus der Arbeitsstätte
 freigesetzten Asbeststaub zu verhindern.
 
-Teil IV.
-Überwachung der Arbeitsumwelt und der Gesundheit
-der Arbeitnehmer
-Art. 20
-1. Soweit es zum Schutz der Gesundheit der Arbeitnehmer erforderlich ist, hat der
-Arbeitgeber in Zeitabständen und unter Verwendung von Methoden, die von der
-
 7
 
 0.822.726.2
 
 Arbeitnehmerschutz
 
+Teil IV.
+Überwachung der Arbeitsumwelt und der Gesundheit
+der Arbeitnehmer
+Art. 20
+1. Soweit es zum Schutz der Gesundheit der Arbeitnehmer erforderlich ist, hat der
+Arbeitgeber in Zeitabständen und unter Verwendung von Methoden, die von der
 zuständigen Stelle vorgeschrieben werden, die Asbeststaubkonzentrationen in der
 Luft der Arbeitsstätten zu messen und die Exposition der Arbeitnehmer gegenüber
 Asbest zu überwachen.
@@ -337,8 +334,9 @@ Zugang zu diesen Aufzeichnungen haben.
 der Arbeitsumwelt zu verlangen und sich hinsichtlich der Ergebnisse der Überwachung an die zuständige Stelle zu wenden.
 Art. 21
 1. Arbeitnehmer, die Asbest ausgesetzt sind oder ausgesetzt waren, müssen sich im
-Einklang mit der innerstaatlichen Gesetzgebung und Praxis den ärztlichen Untersuchungen unterziehen können, die erforderlich sind, um ihre Gesundheit im Zusammenhang mit der berufsbedingten Gefahr zu überwachen und um die durch eine
-Exposition gegenüber Asbest verursachten Berufskrankheiten zu diagnostizieren.
+Einklang mit der innerstaatlichen Gesetzgebung und Praxis den ärztlichen Untersuchungen unterziehen können, die erforderlich sind, um ihre Gesundheit im
+Zusammenhang mit der berufsbedingten Gefahr zu überwachen und um die durch
+eine Exposition gegenüber Asbest verursachten Berufskrankheiten zu diagnostizieren.
 2. Die Überwachung der Gesundheit der Arbeitnehmer im Zusammenhang mit der
 Verwendung von Asbest darf keinerlei Verdienstausfall für sie zur Folge haben. Sie
 muss unentgeltlich sein und nach Möglichkeit während der Arbeitszeit stattfinden.
@@ -352,19 +350,20 @@ betreffenden Arbeitnehmern andere Mittel zur Sicherung ihres Einkommens zur
 Verfügung zu stellen.
 5. Die zuständige Stelle hat ein System für die Meldung von durch Asbest verursachten Berufskrankheiten zu entwickeln.
 
-Teil V.
-Information und Aufklärung
-Art. 22
-1. Die zuständige Stelle hat in Beratung und Zusammenarbeit mit den in Betracht
-kommenden massgebenden Verbänden der Arbeitgeber und der Arbeitnehmer
-zweckentsprechende Vorkehrungen zu treffen, um die Verbreitung von Informationen und die Aufklärung aller Betroffenen über die Gesundheitsgefahren infolge der
-Exposition gegenüber Asbest und über die Methoden zu ihrer Verhütung und Begrenzung zu fördern.
 8
 
 Sicherheit bei der Verwendung von Asbest
 
 0.822.726.2
 
+Teil V.
+Information und Aufklärung
+Art. 22
+1. Die zuständige Stelle hat in Beratung und Zusammenarbeit mit den in Betracht
+kommenden massgebenden Verbänden der Arbeitgeber und der Arbeitnehmer
+zweckentsprechende Vorkehrungen zu treffen, um die Verbreitung von Informationen und die Aufklärung aller Betroffenen über die Gesundheitsgefahren infolge der
+Exposition gegenüber Asbest und über die Methoden zu ihrer Verhütung und
+Begrenzung zu fördern.
 2. Die zuständige Stelle hat sicherzustellen, dass die Arbeitgeber schriftlich eine
 Politik und Verfahren für Massnahmen zur Aufklärung und regelmässigen Ausbildung der Arbeitnehmer hinsichtlich der asbestbedingten Gefahren und der Methoden
 zu ihrer Verhütung und Begrenzung festgelegt haben.
@@ -390,6 +389,13 @@ Art. 25
 von zehn Jahren seit seinem erstmaligen Inkrafttreten durch förmliche Mitteilung an
 den Generaldirektor des Internationalen Arbeitsamtes kündigen. Die Kündigung
 wird von diesem eingetragen. Sie wird erst ein Jahr nach der Eintragung wirksam.
+
+9
+
+0.822.726.2
+
+Arbeitnehmerschutz
+
 2. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat und binnen eines Jahres
 nach Ablauf der in Absatz 1 genannten zehn Jahre von dem in diesem Artikel vorgesehenen Kündigungsrecht keinen Gebrauch macht, bleibt für weitere zehn Jahre
 gebunden. In der Folge kann es dieses Übereinkommen jeweils nach Ablauf von
@@ -398,13 +404,6 @@ Art. 26
 1. Der Generaldirektor des Internationalen Arbeitsamtes gibt allen Mitgliedern der
 Internationalen Arbeitsorganisation Kenntnis von der Eintragung aller Ratifikationen
 und Kündigungen, die ihm von den Mitgliedern der Organisation mitgeteilt werden.
-
-9
-
-0.822.726.2
-
-Arbeitnehmerschutz
-
 2. Der Generaldirektor wird die Mitglieder der Organisation, wenn er ihnen von der
 Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf den
 Zeitpunkt aufmerksam machen, zu dem dieses Übereinkommen in Kraft tritt.
@@ -431,9 +430,6 @@ kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert w
 
 2. In jedem Fall bleibt das vorliegende Übereinkommen nach Form und Inhalt für
 diejenigen Mitglieder in Kraft, die dieses, nicht jedoch das neugefasste Übereinkommen ratifiziert haben.
-Art. 30
-Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise verbindlich.
-
 4
 
 10
@@ -444,36 +440,50 @@ Sicherheit bei der Verwendung von Asbest
 
 0.822.726.2
 
-Geltungsbereich am 12. November 2004
+Art. 30
+Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise verbindlich.
+
+11
+
+0.822.726.2
+
+Arbeitnehmerschutz
+
+Geltungsbereich am 8. April 20095
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Belgien
 Bolivien
 Bosnien und Herzegowina
 Brasilien
 Chile
+Dänemark
 Deutschland
 Ecuador
 Finnland
 Guatemala
+Japan
 Kamerun
 Kanada
 Kolumbien
+Korea (Süd-)
 Kroatien
+Luxemburg
 Mazedonien
+Montenegro
 Niederlande
 Norwegen
 Portugal
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Simbabwe
 Slowenien
 Spanien
@@ -491,6 +501,7 @@ Zypern
 1990
 14. Oktober
 1994
+18. Dezember 2006
 18. November 1993
 11. April
 1990
@@ -498,15 +509,23 @@ Zypern
 1988
 18. April
 1989
+11. August
+2005
 20. Februar
 1989
 16. Juni
 1988
 25. Januar
 2001
+4. April
+2007
 8. Oktober
 1991 N
+8. April
+2008
 17. November 1991 N
+3. Juni
+2006
 15. September 1999
 4. Februar
 1992
@@ -539,6 +558,7 @@ Zypern
 1991
 14. Oktober
 1995
+18. Dezember 2007
 18. November 1994
 11. April
 1991
@@ -546,15 +566,23 @@ Zypern
 1989
 18. April
 1990
+11. August
+2006
 20. Februar
 1990
 16. Juni
 1989
 25. Januar
 2002
+4. April
+2008
 8. Oktober
 1991
+8. April
+2009
 17. November 1991
+6. Juni
+2007
 15. September 2000
 4. Februar
 1993
@@ -579,10 +607,9 @@ Zypern
 7. August
 1993
 
-11
-
-0.822.726.2
+5
 
 12
 
-Arbeitnehmerschutz
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
