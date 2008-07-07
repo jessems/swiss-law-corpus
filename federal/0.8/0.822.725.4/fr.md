@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convention n<sup>o</sup> 154 du 19 juin 1981 concernant la promotion de la négociation collective"
 lang: "fr"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20050216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20050216-fr-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20080708-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 19 septembre 19831
 Instrument de ratification déposé par la Suisse le 16 novembre 1983
 Entrée en vigueur pour la Suisse le 16 novembre 1984
 
-(Etat le 19 avril 2005)
+(Etat le 8 juillet 2008)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -135,8 +135,7 @@ que le développement de règles de procédure convenues entre les organisations
 d)
 
 que la négociation collective ne soit pas entravée par suite de l’inexistence
-de règles régissant son déroulement ou de l’insuffisance ou du caractère
-inapproprié de ces règles;
+de règles régissant son déroulement ou de l’insuffisance ou du caractère inapproprié de ces règles;
 
 e)
 
@@ -175,9 +174,8 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 12
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de dix années mentionnée au paragraphe précédent,
@@ -214,9 +212,8 @@ Art. 16
 dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’article 12 ci-dessus, dénonciation
-immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’article 12 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
+portant révision soit entrée en vigueur;
 
 b)
 
@@ -241,7 +238,7 @@ Art. 17
 Les versions française et anglaise du texte de la présente convention font également
 foi.
 
-Champ d’application le 16 février 2005
+Champ d'application le 8 juillet 20087
 Etats parties
 
 Ratification
@@ -249,6 +246,7 @@ Ratification
 Albanie
 Antigua-et-Barbuda
 Argentine
+Arménie
 Azerbaïdjan
 Bélarus
 Belgique
@@ -274,17 +272,16 @@ Pays-Bas
 Roumanie
 Sainte-Lucie
 Saint-Marin
+Sao Tomé-et-Principe
+Slovénie
 Suède
 Suisse
 Suriname
-Tanzanie
-Ukraine
-Uruguay
-Zambie
 
 24 juillet
 16 septembre
 29 janvier
+29 avril
 12 août
 8 septembre
 29 mars
@@ -310,13 +307,13 @@ Zambie
 15 décembre
 6 décembre
 1er février
+4 mai
+2 février
 11 août
 16 novembre
 5 juin
-14 août
-16 mai
-19 juin
-4 février
+
+7
 
 6
 
@@ -325,6 +322,7 @@ Entrée en vigueur
 2002
 2002
 1993
+2005
 1993
 1997
 1988
@@ -350,17 +348,16 @@ Entrée en vigueur
 1992
 2000
 1995
+2005
+2006
 1982
 1983
 1996
-1998
-1994
-1989
-1986
 
 24 juillet
 16 septembre
 29 janvier
+29 avril
 12 août
 8 septembre
 29 mars
@@ -386,17 +383,16 @@ Entrée en vigueur
 15 décembre
 6 décembre
 1er février
+4 mai
+2 février
 11 août
 16 novembre
 5 juin
-14 août
-16 mai
-19 juin
-4 février
 
 2003
 2003
 1994
+2006
 1994
 1998
 1989
@@ -422,10 +418,54 @@ Entrée en vigueur
 1993
 2001
 1996
+2006
+2007
 1983
 1984
 1997
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+0.822.725.4
+
+Promotion de la négociation collective
+
+Etats parties
+
+Ratification
+
+Tanzanie
+Ukraine
+Uruguay
+Zambie
+
+14 août
+16 mai
+19 juin
+4 février
+
+Entrée en vigueur
+
+1998
+1994
+1989
+1986
+
+14 août
+16 mai
+19 juin
+4 février
+
 1999
 1995
 1990
 1987
+
+7
+
+0.822.725.4
+
+8
+
+Protection des travailleurs
