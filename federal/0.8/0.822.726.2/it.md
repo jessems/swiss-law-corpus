@@ -4,8 +4,8 @@ sr: "0.822.726.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758"
 title: "Convenzione n. 162 del 24 giugno 1986 relativa alla sicurezza nell'utilizzazione dell'amianto"
 lang: "it"
-version: "2004-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758/20041112/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1758_1758_1758-20041112-it-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1758_1758_1758-20080708-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 28 gennaio 19922
 Ratificata dalla Svizzera con strumento depositato il 16 giugno 1992
 Entrata in vigore per la Svizzera il 16 giugno 1993
 
-(Stato 19 aprile 2005)
+(Stato 8 aprile 2009)
 
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
 convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio Internazionale
@@ -38,8 +38,7 @@ dell’amianto, questione che costituisce il quarto punto all’ordine del giorn
 sessione;
 avendo deciso che le proposte di cui sopra sarebbero formulate nel quadro di una
 Convenzione internazionale;
-adotta, questo 24 giugno 1986, la seguente Convenzione, che sarà denominata
-Convenzione sull’amianto, 1986:
+adotta, questo 24 giugno 1986, la seguente Convenzione, che sarà denominata Convenzione sull’amianto, 1986:
 
 Parte I.
 Campo d’applicazione e definizioni
@@ -91,8 +90,7 @@ messe in sospensione nell’aria dei luoghi di lavoro;
 c)
 
 i termini «polveri di amianto in sospensione nell’aria» indicano, ai fini della
-misurazione, le particelle di polvere misurate mediante una valutazione
-gravimetrica o altro metodo equivalente;
+misurazione, le particelle di polvere misurate mediante una valutazione gravimetrica o altro metodo equivalente;
 
 d)
 
@@ -211,8 +209,7 @@ Sicurezza nell’utilizzazione dell’amianto - Convenzione n.162
 0.822.726.2
 
 Art. 11
-1. Deve essere vietata l’utilizzazione della crocidolite e dei prodotti contenenti
-questa fibra.
+1. Deve essere vietata l’utilizzazione della crocidolite e dei prodotti contenenti questa fibra.
 2. L’autorità competente deve essere abilitata, dopo aver consultato gli organismi
 più rappresentativi dei datori di lavoro e dei lavoratori interessati, a concedere deroghe al divieto previsto al paragrafo 1 di cui sopra, qualora la sostituzione non sia
 ragionevole e realizzabile dal punto di vista pratico, alla condizione che siano prese
@@ -234,7 +231,8 @@ etichettatura dei recipienti, e se del caso, dei prodotti, in una lingua e in ma
 facilmente comprensibili per i lavoratori e gli utenti interessati, secondo le norme
 stabilite dall’Autorità competente.
 Art. 15
-1. L’autorità competente deve stabilire i limiti di esposizione dei lavoratori all’amianto, od altri criteri di esposizione per la valutazione dell’ambiente di lavoro.
+1. L’autorità competente deve stabilire i limiti di esposizione dei lavoratori
+all’amianto, od altri criteri di esposizione per la valutazione dell’ambiente di lavoro.
 2. I limiti di esposizione o gli altri criteri di esposizione devono essere fissati, riveduti e periodicamente aggiornati alla luce dei progressi tecnologici e dell’evoluzione
 delle conoscenze tecniche e scientifiche.
 3. In tutti i luoghi di lavoro ove i lavoratori sono esposti all’amianto, il datore di
@@ -343,8 +341,7 @@ Tutela dei lavoratori
 non deve comportare per essi nessuna perdita di guadagno; esso deve essere gratuito
 ed avvenire per quanto possibile nelle ore di lavoro.
 3. I lavoratori devono essere informati in maniera sufficiente ed adeguata delle
-risultanze degli esami medici da loro effettuati, a ricevere una consulenza
-individuale sul loro stato di salute in relazione al loro lavoro.
+risultanze degli esami medici da loro effettuati, a ricevere una consulenza individuale sul loro stato di salute in relazione al loro lavoro.
 4. Qualora un’assegnazione permanente ad un lavoro che implichi un’esposizione
 all’amianto sia sconsigliata per ragioni mediche, dovrà essere fatto tutto il possibile,
 compatibilmente alla prassi ed alle condizioni nazionali, per fornire ai lavoratori
@@ -406,9 +403,8 @@ Il Direttore Generale dell’Ufficio Internazionale del Lavoro comunicherà al S
 dell’articolo 102 della Carta delle Nazioni Unite4, informazioni esaurienti concernenti tutte le ratifiche e tutti gli atti di denuncia che avrà registrato, in conformità dei
 precedenti articoli.
 Art. 28
-Ogni qualvolta lo giudicherà necessario, il Consiglio di Amministrazione dell’Ufficio Internazionale del Lavoro presenterà alla Conferenza Generale un rapporto
-sull’applicazione della presente Convenzione ed esaminerà se sia opportuno iscrivere all’ordine del giorno della Conferenza la questione della sua revisione totale o
-parziale.
+Ogni qualvolta lo giudicherà necessario, il Consiglio di Amministrazione dell’Ufficio Internazionale del Lavoro presenterà alla Conferenza Generale un rapporto sull’applicazione della presente Convenzione ed esaminerà se sia opportuno iscrivere
+all’ordine del giorno della Conferenza la questione della sua revisione totale o parziale.
 
 4
 
@@ -447,7 +443,7 @@ Sicurezza nell’utilizzazione dell’amianto - Convenzione n.162
 
 0.822.726.2
 
-Campo d'applicazione il 12 novembre 2004
+Campo d’applicazione l’8 aprile 20095
 Stati partecipanti
 
 Belgio
@@ -459,17 +455,22 @@ Canada
 Cile
 Cipro
 Colombia
+Corea del Sud
 Croazia
+Danimarca
 Ecuador
 Finlandia
 Germania
+Giappone
 Guatemala
+Lussemburgo
 Macedonia
+Montenegro
 Norvegia
 Paesi Bassi
 Portogallo
 Russia
-Serbia e Montenegro
+Serbia
 Slovenia
 Spagna
 Svezia
@@ -477,6 +478,8 @@ Svizzera
 Uganda
 Uruguay
 Zimbabwe
+
+5
 
 Ratifica
 Dichiarazione di
@@ -491,12 +494,17 @@ successione (S)
 14 ottobre
 7 agosto
 25 gennaio
+4 aprile
 8 ottobre
+18 dicembre
 11 aprile
 20 giugno
 18 novembre
+11 agosto
 18 aprile
+8 aprile
 17 novembre
+3 giugno
 4 febbraio
 15 settembre
 3 maggio
@@ -521,12 +529,17 @@ Entrata in vigore
 1994
 1992
 2001
+2007
 1991 S
+2006
 1990
 1988
 1993
+2005
 1989
+2008
 1991 S
+2006
 1992
 1999
 1999
@@ -549,12 +562,17 @@ Entrata in vigore
 14 ottobre
 7 agosto
 25 gennaio
+4 aprile
 8 ottobre
+18 dicembre
 11 aprile
 20 giugno
 18 novembre
+11 agosto
 18 aprile
+8 aprile
 17 novembre
+6 giugno
 4 febbraio
 15 settembre
 3 maggio
@@ -577,12 +595,17 @@ Entrata in vigore
 1995
 1993
 2002
+2008
 1991
+2007
 1991
 1989
 1994
+2006
 1990
+2009
 1991
+2007
 1993
 2000
 2000
@@ -595,6 +618,9 @@ Entrata in vigore
 1991
 1996
 2004
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
