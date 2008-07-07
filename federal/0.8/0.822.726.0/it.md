@@ -4,8 +4,8 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Convenzione n. 160 del 25 giugno 1985 concernente le statistiche del lavoro"
 lang: "it"
-version: "2005-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20050324/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20050324-it-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20080708-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 17 dicembre 19862
 Ratificata con strumento depositato dalla Svizzera il 7 maggio 1987
 Entrata in vigore per la Svizzera il 7 maggio 1988
 
-(Stato 31 maggio 2005)
+(Stato 8 luglio 2008)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio di amministrazione dell’Ufficio internazionale
@@ -99,11 +99,9 @@ metodologia utilizzati per la raccolta, la compilazione e la pubblicazione delle
 considerazione le norme e le direttive più recenti stabilite sotto gli auspici dell’Organizzazione internazionale del lavoro.
 Art. 3
 All’atto dell’elaborazione o della revisione dei concetti, delle definizioni e della
-metodologia utilizzati per la raccolta, la compilazione e la pubblicazione delle
-statistiche richieste in virtù della presente convenzione, le organizzazioni
-rappresentative dei datori di lavoro e dei lavoratori, se esistono, devono essere
-consultate affinché i loro bisogni siano presi in considerazione e la loro
-collaborazione sia assicurata.
+metodologia utilizzati per la raccolta, la compilazione e la pubblicazione delle statistiche richieste in virtù della presente convenzione, le organizzazioni rappresentative
+dei datori di lavoro e dei lavoratori, se esistono, devono essere consultate affinché i
+loro bisogni siano presi in considerazione e la loro collaborazione sia assicurata.
 Art. 4
 Niente nella presente convenzione impone l’obbligo di pubblicare o di rivelare dati
 che comportassero, in qualsiasi modo, la divulgazione di informazioni concernenti
@@ -356,58 +354,54 @@ I testi francese e inglese della presente convenzione fanno parimente fede.
 
 Statistiche del lavoro - Convenzione n.160
 
-Campo d’applicazione il 24 marzo 2005
+Campo d’applicazione l’8 luglio 20087
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
-Australiaa
+Armeniaa
+Australiab
 Isola di Norfolk
-Austriaa
-Azerbaigianb
-Belarusb
-Beninc
-Boliviad
-Brasilee
-Canadaf
+Austriab
+Azerbaigianc
+Belarusc
+Benind
+Boliviae
+Brasilef
+Canadag
 Cina
 Hong Kong
-Ciproa
-Colombiag
-Corea (Sud)a
-Costa Ricaa
-Danimarcaa
-El Salvadora
-Finlandiaa
-Germaniaa
-Greciaa
-Guatemalaa
-Indiah
-Irlandai
-Italiaa
-Kirghizistanb
-Lettoniaj
-Lituaniaa
+Ciprob
+Colombiah
+Corea (Sud)b
+Costa Ricab
+Danimarcab
+El Salvadorb
+Finlandiab
+Germaniab
+Greciab
+Guatemalab
+Indiai
+Irlandaj
+Italiab
+Kirghizistanc
+Lettoniaa
+Lituaniab
 Mauriziok
 Messicol
-Norvegiaa
-Nuova Zelandaa
-Paesi Bassia
+Norvegiab
+Nuova Zelandab
+Paesi Bassib
 Panamak
-Poloniac
-Portogalloa
-Regno Unitoa
+Poloniad
+Portogallob
+Regno Unitob
 Gibilterra
 Isola di Manm
-Repubblica Cecan
-Russiab
-San Marinoa
-Slovacchian
 
+29 aprile
 15 maggio
 21 agosto
 3 giugno
@@ -418,6 +412,7 @@ Slovacchian
 2 luglio
 22 novembre
 
+2005
 1987
 1992
 1987
@@ -428,6 +423,7 @@ Slovacchian
 1990
 1995
 
+29 aprile
 15 maggio
 21 agosto
 3 giugno
@@ -438,6 +434,7 @@ Slovacchian
 2 luglio
 22 novembre
 
+2006
 1988
 1992
 1988
@@ -476,10 +473,6 @@ Slovacchian
 27 maggio
 7 luglio
 25 maggio
-1° gennaio
-27 agosto
-1° luglio
-1° gennaio
 
 1997
 1987
@@ -509,10 +502,6 @@ Slovacchian
 1987
 1988
 1993
-1993 S
-1990
-1988
-1993 S
 
 1° luglio
 1° dicembre
@@ -542,10 +531,6 @@ Slovacchian
 27 maggio
 7 luglio
 25 maggio
-1° gennaio
-27 agosto
-1° luglio
-1° gennaio
 
 1997
 1988
@@ -575,10 +560,14 @@ Slovacchian
 1988
 1988
 1993
-1993
-1991
-1989
-1993
+
+7
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 9
 
 0.822.726.0
@@ -591,15 +580,23 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Repubblica Cecan
+Russiac
+San Marinob
+Slovacchian
 Spagnao
 Sri Lankap
-Stati Unitia
+Stati Unitib
 Sveziaq
 Svizzeraq
 Swazilandr
-Tagikistanb
-Ucrainab
+Tagikistanc
+Ucrainac
 
+1° gennaio
+27 agosto
+1° luglio
+1° gennaio
 3 ottobre
 1° aprile
 11 giugno
@@ -632,6 +629,10 @@ r
 
 Entrata in vigore
 
+1993 S
+1990
+1988
+1993 S
 1989
 1993
 1990
@@ -641,6 +642,10 @@ Entrata in vigore
 1993 S
 1991
 
+1° gennaio
+27 agosto
+1° luglio
+1° gennaio
 3 ottobre
 1° aprile
 11 giugno
@@ -650,6 +655,7 @@ Entrata in vigore
 26 novembre
 15 agosto
 
+Questo Stato ha accettato gli art. 7, 12 e 13 della parte II.
 Questo Stato ha accettato tutti gli art. della parte II.
 Questo Stato ha accettato gli art. 7–10 della parte II.
 Questo Stato ha accettato gli art. 7, 8 e 12–15 della parte II.
@@ -659,16 +665,19 @@ Questo Stato ha accettato gli art. 7, 8, 9(1) e 10–15 della parte II.
 Questo Stato ha accettato gli art. 7, 8 e 10–15 della parte II.
 Questo Stato ha accettato l’art. 8 della parte II.
 Questo Stato ha accettato gli art. 7–9 e 11–15 della parte II.
-Questo Stato ha accettato gli art. 7, 12 e 13 della parte II.
 Questo Stato ha accettato gli art. 7–10 e 12–15 della parte II.
 Questo Stato ha accettato gli art. 7, 8, 9, 11, 12, 14 e 15 della parte II.
 Questo Stato ha accettato gli art. 8–10 e 12–15 della parte II.
 Questo Stato ha accettato gli art. 7–10 e 12–14 della parte II.
 Questo Stato ha accettato gli art. 7–9 e 12–15 della parte II.
 Questo Stato ha accettato gli art. 7, 8, 10, 12, 13 e 15 della parte II.
-Questo Stato ha accettato tutti gli articoli della parte II, escluso l'art. 11.
+Questo Stato ha accettato tutti gli articoli della parte II, escluso l’art. 11.
 Questo Stato ha accettato gli art. 7, 8, 10 e 12–15 della parte II.
 
+1993
+1991
+1989
+1993
 1990
 1994
 1991

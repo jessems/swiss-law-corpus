@@ -4,8 +4,8 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Übereinkommen Nr. 160 vom 25. Juni 1985 über Arbeitsstatistiken"
 lang: "de"
-version: "2005-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20050324/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20050324-de-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20080708-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 1987
 In Kraft getreten für die Schweiz am 7. Mai 1988
 
-(Stand am 31. Mai 2005)
+(Stand am 8. Juli 2008)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -110,7 +110,8 @@ oder mitzuteilen, die in irgendeiner Weise die Offenlegung von Informationen üb
 eine einzelne statistische Einheit, wie eine Person, einen Haushalt, einen Betrieb
 oder ein Unternehmen, zur Folge haben könnten.
 Art. 5
-Jedes Mitglied, das dieses Übereinkommen ratifiziert, verpflichtet sich, dem Internationalen Arbeitsamt so bald wie möglich die gemäss dem Übereinkommen zusammengestellten und veröffentlichten Statistiken und Informationen über ihre Veröffentlichung zu übermitteln, insbesondere
+Jedes Mitglied, das dieses Übereinkommen ratifiziert, verpflichtet sich, dem Internationalen Arbeitsamt so bald wie möglich die gemäss dem Übereinkommen zusammengestellten und veröffentlichten Statistiken und Informationen über ihre
+Veröffentlichung zu übermitteln, insbesondere
 
 2
 
@@ -300,7 +301,9 @@ Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsek
 Vereinten Nationen7 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 24
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Neufassung auf die Tagesordnung der Konferenz gesetzt werden soll.
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses
+Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder
+teilweisen Neufassung auf die Tagesordnung der Konferenz gesetzt werden soll.
 Art. 25
 1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
 Übereinkommen ganz oder teilweise neu fasst, und sieht das neue Übereinkommen
@@ -332,58 +335,57 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 24. März 2005
+Geltungsbereich am 8. Juli 20088
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Aserbaidschana
-Australienb
+Armeniena
+Aserbaidschanb
+Australienc
 Norfolk-Insel
-Belarusa
-Beninc
-Boliviend
+Belarusb
+Benind
+Bolivienf
 Brasiliene
 China
 Hongkong
-Costa Ricab
-Dänemarkb
-Deutschlandb
-El Salvadorb
-Finnlandb
-Griechenlandb
-Guatemalab
-Indienf
-Irlandg
-Italienb
-Kanadah
-Kirgisistana
-Kolumbieni
-Korea (Süd-)b
-Lettlandj
-Litauenb
+Costa Ricac
+Dänemarkc
+Deutschlandc
+El Salvadord
+Finnlandc
+Griechenlandc
+Guatemalac
+Indieng
+Irlandh
+Italienc
+Kanadai
+Kirgisistanb
+Kolumbienj
+Korea (Süd-)c
+Lettlanda
+Litauenc
 Mauritiusk
 Mexikol
-Neuseelandb
-Niederlandeb
-Norwegenb
-Österreichb
+Neuseelandc
+Niederlandec
+Norwegenc
+Österreichc
 Panamak
-Polenc
-Portugalb
-Russlanda
-San Marinob
+Polend
+Portugalc
+Russlandb
+San Marinoc
 Schwedenm
 Schweizm
-Slowakein
-Spanieno
-Sri Lankap
-Swasilandq
 
+29. April
+2005
 19. Mai
 1992 N
 15. Mai
@@ -398,6 +400,8 @@ Swasilandq
 2. Juli
 1990
 
+29. April
+2006
 19. Mai
 1992
 15. Mai
@@ -466,13 +470,6 @@ Swasilandq
 22. September 1986
 7. Mai
 1987
-1. Januar
-1993 N
-3. Oktober
-1989
-1. April
-1993
-22. September 1992
 
 1. Juli
 1997
@@ -529,15 +526,13 @@ Swasilandq
 1988
 7. Mai
 1988
-1. Januar
-1993
-3. Oktober
-1990
-1. April
-1994
-22. September 1993
 
 8
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.822.726.0
 
@@ -549,17 +544,28 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Tadschikistana
+Slowakein
+Spanieno
+Sri Lankap
+Swasilandq
+Tadschikistanb
 Tschechische Republikn
-Ukrainea
-Vereinigte Staatenb
-Vereinigtes Königreichb
+Ukraineb
+Vereinigte Staatenc
+Vereinigtes Königreichc
 Gibraltar
 Insel Manr
-Zypernb
+Zypernv
 
+1. Januar
+1993 N
+3. Oktober
+1989
+1. April
+1993
+22. September 1992
 26. November 1993 N
 1. Januar
 1993 N
@@ -575,6 +581,13 @@ Zypernb
 1993
 1. Dezember 1987
 
+1. Januar
+1993
+3. Oktober
+1990
+1. April
+1994
+22. September 1993
 26. November 1993
 1. Januar
 1993
@@ -609,6 +622,7 @@ p
 q
 r
 
+Dieser Staat hat die Art. 7, 12 und 13 von Teil II angenommen.
 Dieser Staat hat die Art. 7–10 von Teil II angenommen.
 Dieser Staat hat alle Art. von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8 und 12–15 von Teil II angenommen.
@@ -618,7 +632,6 @@ Dieser Staat hat Art. 8 von Teil II angenommen.
 Dieser Staat hat die Art. 7–9 und 11–15 von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8, 9 (1) und 10–15 von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8 und 10-15 von Teil II angenommen.
-Dieser Staat hat die Art. 7, 12 und 13 von Teil II angenommen.
 Dieser Staat hat die Art. 7–10 und 12–15 von Teil II angenommen.
 Dieser Staat hat die Art. 7, 8, 9, 11, 12, 14 und 15 von Teil II angenommen.
 Dieser Staat hat alle Art. von Teil II angenommen, ausgenommen Art. 11.
