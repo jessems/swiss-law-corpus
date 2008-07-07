@@ -4,8 +4,8 @@ sr: "0.822.726.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/887_887_887"
 title: "Convention n<sup>o</sup> 160 du 25 juin 1985 concernant les statistiques du travail"
 lang: "fr"
-version: "2005-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20050324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20050324-fr-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/887_887_887/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-887_887_887-20080708-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 19861
 Instrument de ratification déposé par la Suisse le 7 mai 1987
 Entrée en vigueur pour la Suisse le 7 mai 1988
 
-(Etat le 31 mai 2005)
+(Etat le 8 juillet 2008)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -77,13 +77,12 @@ Protection des travailleurs
 
 g)
 
-les dépenses des ménages ou, quand cela est approprié, les dépenses des
-familles et, si possible, les revenus des ménages ou, quand cela est approprié, les revenus des familles;
+les dépenses des ménages ou, quand cela est approprié, les dépenses des familles et, si possible, les revenus des ménages ou, quand cela est approprié,
+les revenus des familles;
 
 h)
 
-les lésions professionnelles et, autant que possible, les maladies
-professionnelles;
+les lésions professionnelles et, autant que possible, les maladies professionnelles;
 
 i)
 
@@ -255,9 +254,8 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 21
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de dix années mentionnée au paragraphe précédent,
@@ -306,8 +304,7 @@ Art. 25
 dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’art. 21 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 21 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
 portant révision soit entrée en vigueur;
 
 b)
@@ -340,43 +337,42 @@ foi
 
 Statistiques du travail
 
-Champ d’application le 24 mars 2005
+Champ d’application le 8 juillet 20088
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Allemagnea
+Arménieb
 Australiea
 Ile Norfolk
 Autrichea
-Azerbaïdjanb
-Bélarusb
-Béninc
-Bolivied
-Brésile
-Canadaf
+Azerbaïdjanc
+Bélarusc
+Bénind
+Boliviee
+Brésilf
+Canadag
 Chine
 Hong Kong
 Chyprea
-Colombieg
+Colombieh
 Corée (Sud)a
 Costa Ricaa
 Danemarka
 El Salvadora
-Espagneh
+Espagnei
 Etats-Unisa
 Finlandea
 Grècea
 Guatemalaa
-Indei
-Irlandej
+Indej
+Irlandek
 Italiea
-Kirghizistanb
-Lettoniek
+Kirghizistanc
+Lettonieb
 Lituaniea
 Mauricel
 Mexiquem
@@ -384,21 +380,12 @@ Norvègea
 Nouvelle-Zélandea
 Panamal
 Pays-Basa
-Polognec
+Pologned
 Portugala
-République tchèquen
-Royaume-Uni a
-Gibraltar
-Ile de Mano
 
 25 avril
-
-1991
-
-25 avril
-
-1992
-
+29 avril
+15 mai
 21 août
 3 juin
 19 mai
@@ -408,6 +395,13 @@ Ile de Mano
 2 juillet
 22 novembre
 
+8
+
+Entrée en vigueur
+
+1991
+2005
+1987
 1992
 1987
 1992 S
@@ -416,24 +410,6 @@ Ile de Mano
 1990
 1990
 1995
-
-21 août
-3 juin
-19 mai
-12 octobre
-6 avril
-14 novembre
-2 juillet
-22 novembre
-
-1992
-1988
-1992
-1991
-2001
-1991
-1991
-1996
 
 6 juin
 1997
@@ -482,8 +458,30 @@ Ile de Mano
 24 avril
 1991
 8 décembre 1993
-1er janvier
-1993 S
+
+25 avril
+29 avril
+15 mai
+21 août
+3 juin
+19 mai
+12 octobre
+6 avril
+14 novembre
+2 juillet
+22 novembre
+
+1992
+2006
+1988
+1992
+1988
+1992
+1991
+2001
+1991
+1991
+1996
 
 1er juillet
 1997
@@ -532,20 +530,10 @@ Ile de Mano
 24 avril
 1992
 8 décembre 1994
-1er janvier
-1993
 
-7 juillet
-25 mai
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
-7 juillet
-25 mai
-
-1988
-1993
-
-1988
-1993
 9
 
 0.822.726.0
@@ -558,16 +546,32 @@ Ratification
 Déclaration de
 succession (S)
 
-Russieb
+Entrée en vigueur
+
+République tchèquen
+Royaume-Uni a
+Gibraltar
+Ile de Mano
+Russiec
 Saint-Marina
 Slovaquien
 Sri Lankap
 Suèdeq
 Suisseq
 Swazilandr
-Tadjikistanb
-Ukraineb
+Tadjikistanc
+Ukrainec
 
+1er janvier
+
+1993 S
+
+1er janvier
+
+1993
+
+7 juillet
+25 mai
 27 août
 1er juillet
 1er janvier
@@ -578,8 +582,8 @@ Ukraineb
 26 novembre
 15 août
 
-Entrée en vigueur
-
+1988
+1993
 1990
 1988
 1993 S
@@ -590,27 +594,8 @@ Entrée en vigueur
 1993 S
 1991
 
-a Cet Etat a accepté tous les articles de la partie II.
-b Cet Etat a accepté les art. 7 à 10 de la partie II.
-c Cet Etat a accepté les art. 7, 8 et 12 à 15 de la partie II.
-d Cet Etat a accepté les art. 7, 8 et 15 de la partie II.
-e Cet Etat a accepté les art. 7 à 10, 12, 13 et 15 de la partie II.
-f Cet Etat a accepté les art. 7, 8, 9(1) et 10 à 15 de la partie II
-g Cet Etat a accepté les art. 7, 8 et 10 à 15 de la partie II
-h Cet Etat a accepté les art. 7 à 9 et 12 à 15 de la partie II.
-i Cet Etat a accepté l'art. 8 de la partie II.
-j Cet Etat a accepté les art. 7 à 9 et 11 à 15 de la partie II.
-k Cet Etat a accepté les art. 7, 12 et 13 de la partie II.
-l Cet Etat a accepté les art. 7 à 10 et 12 à 15 de la partie II.
-m Cet Etat a accepté les art. 7, 8, 9, 11, 12, 14 et 15 de la partie II
-n Cet Etat a accepté les art. 7 à 10 et 12 à 14 de la partie II.
-o Cet Etat a accepté les art. 8 à 10 et 12 à 15 de la partie II
-p Cet Etat a accepté les art. 7, 8, 10, 12, 13 et 15 de la partie II.
-q Cet Etat a accepté tous les articles de la partie II, excepté l'art. 11.
-r Cet Etat a accepté les art. 7, 8, 10 et 12 à 15 de la partie II.
-
-10
-
+7 juillet
+25 mai
 27 août
 1er juillet
 1er janvier
@@ -621,6 +606,8 @@ r Cet Etat a accepté les art. 7, 8, 10 et 12 à 15 de la partie II.
 26 novembre
 15 août
 
+1988
+1993
 1991
 1989
 1993
@@ -630,3 +617,24 @@ r Cet Etat a accepté les art. 7, 8, 10 et 12 à 15 de la partie II.
 1993
 1993
 1992
+
+a Cet Etat a accepté tous les articles de la partie II.
+b Cet Etat a accepté les art. 7, 12 et 13 de la partie II.
+c Cet Etat a accepté les art. 7 à 10 de la partie II.
+d Cet Etat a accepté les art. 7, 8 et 12 à 15 de la partie II.
+e Cet Etat a accepté les art. 7, 8 et 15 de la partie II.
+f Cet Etat a accepté les art. 7 à 10, 12, 13 et 15 de la partie II.
+g Cet Etat a accepté les art. 7, 8, 9(1) et 10 à 15 de la partie II
+h Cet Etat a accepté les art. 7, 8 et 10 à 15 de la partie II
+i Cet Etat a accepté les art. 7 à 9 et 12 à 15 de la partie II.
+j Cet Etat a accepté l’art. 8 de la partie II.
+k Cet Etat a accepté les art. 7 à 9 et 11 à 15 de la partie II.
+l Cet Etat a accepté les art. 7 à 10 et 12 à 15 de la partie II.
+m Cet Etat a accepté les art. 7, 8, 9, 11, 12, 14 et 15 de la partie II
+n Cet Etat a accepté les art. 7 à 10 et 12 à 14 de la partie II.
+o Cet Etat a accepté les art. 8 à 10 et 12 à 15 de la partie II
+p Cet Etat a accepté les art. 7, 8, 10, 12, 13 et 15 de la partie II.
+q Cet Etat a accepté tous les articles de la partie II, excepté l’art. 11.
+r Cet Etat a accepté les art. 7, 8, 10 et 12 à 15 de la partie II.
+
+10
