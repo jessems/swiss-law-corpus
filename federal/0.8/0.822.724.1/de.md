@@ -4,8 +4,8 @@ sr: "0.822.724.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/555_555_555"
 title: "Übereinkommen Nr. 141 vom 23. Juni 1975 über die Verbände ländlicher Arbeitskräfte und ihre Rolle in der wirtschaftlichen und sozialen Entwicklung"
 lang: "de"
-version: "2004-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/555_555_555/20041130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-555_555_555-20041130-de-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/555_555_555/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-555_555_555-20080708-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. März 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1977
 In Kraft getreten für die Schweiz am 23. Mai 1978
 
-(Stand am 19. April 2005)
+(Stand am 8. Juli 2008)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -232,7 +232,7 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 30. November 2004
+Geltungsbereich am 8. Juli 20088
 Vertragsstaaten
 
 Ratifikation
@@ -241,6 +241,7 @@ Nachfolgeerkl. (N)
 Inkrafttreten
 
 Afghanistan
+Albanien
 Belgien
 Belize
 Brasilien
@@ -250,7 +251,7 @@ Hongkong* a
 Costa Rica
 Dänemarkb
 Deutschland
-Ekuador
+Ecuador
 El Salvador
 Finnland
 Frankreich
@@ -272,19 +273,17 @@ Kuba
 Mali
 Malta
 Mexiko
-Moldova
+Moldau
 Nicaragua
 Niederlandec
 Norwegen
 Österreich
 Philippinen
-Polen
-Sambia
-Schweden
-Schweiz
 
 16. Mai
 1979
+18. August
+2004 B
 19. Dezember 2003
 22. Juni
 1999
@@ -294,6 +293,8 @@ Schweiz
 
 16. Mai
 1980
+18. August
+2005
 19. Dezember 2004
 22. Juni
 2000
@@ -360,12 +361,6 @@ Schweiz
 18. September 1978
 18. Juni
 1979
-29. November 1991
-4. Dezember 1978
-19. Juli
-1976
-23. Mai
-1977
 
 1. Juli
 1997
@@ -426,22 +421,30 @@ Schweiz
 18. September 1979
 18. Juni
 1980
-29. November 1992
-4. Dezember 1979
-24. November 1977
-23. Mai
-1978
+
+8
 
 6
 
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 Verbände ländlicher Arbeitskräfte und ihre Rolle in der wirtschaftlichen
 und sozialen Entwicklung
+
+0.822.724.1
 
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerkl. (N)
 
+Inkrafttreten
+
+Polen
+Sambia
+Schweden
+Schweiz
 Spanien
 Ungarn
 Uruguay
@@ -451,14 +454,50 @@ Falklandinseln*
 Guernsey*
 Zypern
 
+29. November 1991
+4. Dezember 1978
+19. Juli
+1976
+23. Mai
+1977
 28. April
+1978
 4. Januar
+1994
 19. Juni
+1989
 5. Juli
+1983
 15. Februar
+1977
 26. März
+1979
 10. Februar
+1979
 28. Juni
+1977
+
+29. November 1992
+4. Dezember 1979
+24. November 1977
+23. Mai
+1978
+28. April
+1979
+4. Januar
+1995
+19. Juni
+1990
+5. Juli
+1984
+15. Februar
+1978
+26. März
+1979
+20. Februar
+1979
+28. Juni
+1978
 
 *
 
@@ -466,37 +505,6 @@ a
 
 b
 c
-
-0.822.724.1
-
-Inkrafttreten
-
-1978
-1994
-1989
-1983
-1977
-1979
-1979
-1977
-
-28. April
-4. Januar
-19. Juni
-5. Juli
-15. Februar
-26. März
-20. Februar
-28. Juni
-
-1979
-1995
-1990
-1984
-1978
-1979
-1979
-1978
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
