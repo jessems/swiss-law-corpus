@@ -4,8 +4,8 @@ sr: "0.822.724.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/555_555_555"
 title: "Convention n<sup>o</sup> 141 du 23 juin 1975 concernant les organisations de travailleurs ruraux et leur rôle dans le développement économique et social"
 lang: "fr"
-version: "2004-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/555_555_555/20041130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-555_555_555-20041130-fr-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/555_555_555/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-555_555_555-20080708-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 mars 19771
 Instrument de ratification déposé le 23 mai 1977
 Entrée en vigueur pour la Suisse le 23 mai 1978
 
-(Etat le 19 avril 2005)
+(Etat le 8 juillet 2008)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -164,9 +164,8 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 9
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de dix années mentionnée au paragraphe précédent,
@@ -204,8 +203,7 @@ Art. 13
 dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’article 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’article 9 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
 portant révision soit entrée en vigueur;
 
 b)
@@ -230,7 +228,7 @@ RS 0.120
 
 Protection des travailleurs
 
-Champ d’application le 30 novembre 2004
+Champ d'application le 8 juillet 20087
 Etats parties
 
 Ratification
@@ -238,6 +236,7 @@ Déclaration de
 succession (S)
 
 Afghanistan
+Albanie
 Allemagne
 Autriche
 Belgique
@@ -275,12 +274,9 @@ Malte
 Mexique
 Moldova
 Nicaragua
-Norvège
-Pays-Bas c
-Philippines
-Pologne
 
 16 mai
+18 août
 5 décembre
 18 septembre
 19 décembre
@@ -289,6 +285,7 @@ Pologne
 25 août
 
 1979
+2004 A
 1978
 1978
 2003
@@ -297,6 +294,7 @@ Pologne
 1997
 
 16 mai
+18 août
 5 décembre
 18 septembre
 19 décembre
@@ -305,6 +303,7 @@ Pologne
 25 août
 
 1980
+2005
 1979
 1979
 2004
@@ -342,10 +341,6 @@ Pologne
 28 juin
 4 avril
 1er octobre
-24 novembre
-26 janvier
-18 juin
-29 novembre
 
 1997
 1977
@@ -377,10 +372,6 @@ Pologne
 1978
 2003
 1981
-1976
-1977
-1979
-1991
 
 1er juillet
 28 juin
@@ -412,10 +403,6 @@ Pologne
 28 juin
 4 avril
 1er octobre
-24 novembre
-26 janvier
-18 juin
-29 novembre
 
 1997
 1978
@@ -447,14 +434,15 @@ Pologne
 1979
 2004
 1982
-1977
-1978
-1980
-1992
+
+7
 
 6
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Organisations de travailleurs ruraux et leur rôle dans le développement
 économique et social
@@ -465,6 +453,10 @@ Ratification
 Déclaration de
 succession (S)
 
+Norvège
+Pays-Bas c
+Philippines
+Pologne
 Royaume-Uni
 Guernesey*
 Iles Falkland*
@@ -474,6 +466,10 @@ Uruguay
 Venezuela
 Zambie
 
+24 novembre
+26 janvier
+18 juin
+29 novembre
 15 février
 20 février
 26 mars
@@ -494,6 +490,10 @@ c
 
 Entrée en vigueur
 
+1976
+1977
+1979
+1991
 1977
 1979
 1979
@@ -503,6 +503,10 @@ Entrée en vigueur
 1983
 1978
 
+24 novembre
+26 janvier
+18 juin
+29 novembre
 15 février
 20 février
 26 mars
@@ -512,6 +516,10 @@ Entrée en vigueur
 5 juillet
 4 décembre
 
+1977
+1978
+1980
+1992
 1978
 1979
 1979
@@ -532,7 +540,7 @@ d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
 République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997,
 la conv. est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 La conv. n’est pas applicable aux Iles Féroé et Groenland.
-La convention n'est pas applicable à Aruba.
+La convention n’est pas applicable à Aruba.
 
 7
 
