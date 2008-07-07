@@ -4,8 +4,8 @@ sr: "0.822.724.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/555_555_555"
 title: "Convenzione n. 141 del 23 giugno 1975 concernente le organizzazioni dei lavoratori agricoli e la loro funzione nello sviluppo economico e sociale"
 lang: "it"
-version: "2004-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/555_555_555/20041130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-555_555_555-20041130-it-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/555_555_555/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-555_555_555-20080708-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 marzo 19772
 Ratificata dalla Svizzera con strumento depositato il 23 maggio 1977
 Entrata in vigore per la Svizzera il 23 maggio 1978
 
-(Stato 19 aprile 2005)
+(Stato 8 luglio 2008)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -108,7 +108,7 @@ organizzazioni, a condizione soltanto di conformarsi agli statuti di quest’ult
 2
 
 Organizzazioni dei lavoratori agricoli e la loro funzione
-nello sviluppo economico e sociale - Convenzione
+nello sviluppo economico e sociale. Conv.
 
 0.822.724.1
 
@@ -185,7 +185,7 @@ articoli precedenti.
 RS 0.120
 
 Organizzazioni dei lavoratori agricoli e la loro funzione
-nello sviluppo economico e sociale - Convenzione
+nello sviluppo economico e sociale. Conv.
 
 0.822.724.1
 
@@ -220,22 +220,22 @@ I testi francese e inglese della presente convenzione fanno parimente fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 30 novembre 2004
+Campo d'applicazione l'8 luglio 20088
 Stati partecipanti
 
 Ratifica
-Adesione (A)
 Dichiarazione di
 successione (S)
 
 Afghanistan
+Albania
 Austria
 Belgio
 Belize
 Brasile
 Burkina Faso
 Cina
-Hong Kong* a
+Hong Kong*a
 Cipro
 Costa Rica
 Cuba
@@ -266,90 +266,25 @@ Messico
 Moldova
 Nicaragua
 Norvegia
-Paesi Bassic
-Polonia
 
 16 maggio
+18 agosto
 18 settembre
 19 dicembre
 22 giugno
 27 settembre
 25 agosto
 
-6
-
-Entrata in vigore
-
 1979
+2004 A
 1978
 2003
 1999
 1994
 1997
 
-6 giugno
-1997
-28 giugno
-1977
-23 luglio
-1991
-14 aprile
-1977
-6 giugno
-1978
-26 ottobre
-1977
-15 giugno
-1995
-18 giugno
-1979
-14 settembre 1977
-10 settembre 1984
-9 maggio
-1986
-9 maggio
-1986
-9 maggio
-1986
-9 maggio
-1986
-9 maggio
-1986
-9 maggio
-1986
-9 maggio
-1986
-5 dicembre 1978
-17 ottobre
-1989
-13 giugno
-1989
-10 gennaio
-1983 S
-18 agosto
-1977
-21 giugno
-1979
-18 ottobre
-1979
-9 aprile
-1979
-12 giugno
-1995
-9 giugno
-1988
-28 giugno
-1978
-4 aprile
-2003
-1° ottobre
-1981
-24 novembre 1976
-26 gennaio
-1977
-29 novembre 1991
-
 16 maggio
+18 agosto
 18 settembre
 19 dicembre
 22 giugno
@@ -357,11 +292,76 @@ Entrata in vigore
 25 agosto
 
 1980
+2005
 1979
 2004
 2000
 1995
 1998
+
+6 giugno
+28 giugno
+23 luglio
+14 aprile
+6 giugno
+26 ottobre
+15 giugno
+18 giugno
+14 settembre
+10 settembre
+9 maggio
+9 maggio
+9 maggio
+9 maggio
+9 maggio
+9 maggio
+9 maggio
+5 dicembre
+17 ottobre
+13 giugno
+10 gennaio
+18 agosto
+21 giugno
+18 ottobre
+9 aprile
+12 giugno
+9 giugno
+28 giugno
+4 aprile
+1° ottobre
+24 novembre
+
+1997
+1977
+1991
+1977
+1978
+1977
+1995
+1979
+1977
+1984
+1986
+1986
+1986
+1986
+1986
+1986
+1986
+1978
+1989
+1989
+1983 S
+1977
+1979
+1979
+1979
+1995
+1988
+1978
+2003
+1981
+1976
 
 1° luglio
 28 giugno
@@ -394,8 +394,6 @@ Entrata in vigore
 4 aprile
 1° ottobre
 24 novembre
-26 gennaio
-29 novembre
 
 1997
 1978
@@ -428,16 +426,29 @@ Entrata in vigore
 2004
 1982
 1977
-1978
-1992
+
+8
+
+6
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.822.724.1
 
 Organizzazioni dei lavoratori agricoli e la loro funzione
-nello sviluppo economico e sociale - Convenzione
+nello sviluppo economico e sociale. Conv.
 
 Stati partecipanti
 
+Ratifica
+Dichiarazione di
+successione (S)
+
+Paesi Bassic
+Polonia
 Regno Unito
 Guernesey*
 Isole Falkland*
@@ -448,18 +459,10 @@ Ungheria
 Uruguay
 Venezuela
 Zambia
-*
 
-a
-
-b
-c
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
+26 gennaio
+29 novembre
+15 febbraio
 20 febbraio
 26 marzo
 28 aprile
@@ -470,8 +473,18 @@ successione (S)
 5 luglio
 4 dicembre
 
+*
+
+a
+
+b
+c
+
 Entrata in vigore
 
+1977
+1991
+1977
 1979
 1979
 1978
@@ -482,6 +495,9 @@ Entrata in vigore
 1983
 1978
 
+26 gennaio
+29 novembre
+15 febbraio
 20 febbraio
 26 marzo
 28 aprile
@@ -492,6 +508,9 @@ Entrata in vigore
 5 luglio
 4 dicembre
 
+1978
+1992
+1978
 1979
 1979
 1979
@@ -504,7 +523,7 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet dell’Organizzazione internazionale del lavoro:
+consultare sul sito Internet dell’Organizzazione internazionale del lavoro:
 http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 Dal 20 lug. 1979 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
@@ -512,8 +531,8 @@ dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Ho
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-La Conv. non si applica alle Isole Faeröer e alla Groenlandia.
-La Conv. non si applica ad Aruba.
+La Conv. non s'applica né alle Isole Faeröer né alla Groenlandia.
+La Conv. non s'applica ad Aruba.
 
 7
 
