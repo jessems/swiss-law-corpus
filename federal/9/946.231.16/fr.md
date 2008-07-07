@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20080617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20080617-fr-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20080708-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 17 juin 2008)
+du 19 janvier 2005 (Etat le 8 juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1463,7 +1463,7 @@ USA
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 juin 2008, en vigueur depuis le 17 juin 2008 (RO 2008 2651).
+Nouvelle teneur selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le 8 juillet 2008 (RO 2008 3187).
 
 Ammar M.
 Chichakli
@@ -1514,7 +1514,6 @@ decade. The UN identified
 Richard Chichakli as Viktor
 Bout’s Chief Financial Manager.
 Senior positions with several
-Bout-controlled companies. A
 
 Businessman.
 
@@ -1587,6 +1586,7 @@ Protocol. Chairman of
 Mohammad Group of
 Companies.
 
+Bout-controlled companies. A
 certified public accountant and
 certified fraud examiner with
 more than 12 years of
@@ -1617,7 +1617,6 @@ DENNIS
 
 Adolphus Saye
 (General)
-Montgomery
 Orhan
 
 Belle
@@ -1625,7 +1624,6 @@ Jenkins
 
 DOLO
 
-DOLO
 DRAGAS
 
 DUNBAR
@@ -2303,7 +2301,8 @@ POB: Tiaplay, Nimba
 County
 
 Former head of the Special
-Security Unit in Liberia. ExDirector, Special Security
+Security Unit in Liberia.
+Ex-Director, Special Security
 Services.
 
 Ex-Commissioner of Maritime
