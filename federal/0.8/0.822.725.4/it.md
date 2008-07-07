@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convenzione n. 154 del 19 giugno 1981 concernente la promozione della negoziazione collettiva"
 lang: "it"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20050216/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20050216-it-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20080708-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 19 settembre 19832
 Ratificata con strumento depositato dalla Svizzera il 16 novembre 1983
 Entrata in vigore per la Svizzera il 16 novembre 1984
 
-(Stato 19 aprile 2005)
+(Stato 8 luglio 2008)
 
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio Internazionale
@@ -261,7 +261,7 @@ Le versioni francese e inglese della presente Convenzione fanno egualmente fede.
 
 Promozione della negoziazione collettiva
 
-Campo d'applicazione il 16 febbraio 2005
+Campo d’applicazione l’8 luglio 20088
 Stati partecipanti
 
 Ratifica
@@ -269,6 +269,7 @@ Ratifica
 Albania
 Antigua e Barbuda
 Argentina
+Armenia
 Azerbaigian
 Belarus
 Belgio
@@ -290,6 +291,8 @@ Paesi Bassi
 Romania
 Saint Lucia
 San Marino
+São Tomé e Príncipe
+Slovenia
 Spagna
 Suriname
 Svezia
@@ -305,6 +308,7 @@ Zambia
 24 luglio
 16 settembre
 29 gennaio
+29 aprile
 12 agosto
 8 settembre
 29 marzo
@@ -326,6 +330,8 @@ Zambia
 15 dicembre
 6 dicembre
 1° febbraio
+4 maggio
+2 febbraio
 11 settembre
 5 giugno
 11 agosto
@@ -338,11 +344,14 @@ Zambia
 15 dicembre
 4 febbraio
 
+8
+
 Entrata in vigore
 
 2002
 2002
 1993
+2005
 1993
 1997
 1988
@@ -364,6 +373,8 @@ Entrata in vigore
 1992
 2000
 1995
+2005
+2006
 1985
 1996
 1982
@@ -379,6 +390,7 @@ Entrata in vigore
 24 luglio
 16 settembre
 29 gennaio
+29 aprile
 12 agosto
 8 settembre
 29 marzo
@@ -400,6 +412,8 @@ Entrata in vigore
 15 dicembre
 6 dicembre
 1° febbraio
+4 maggio
+2 febbraio
 11 settembre
 5 giugno
 11 agosto
@@ -415,6 +429,7 @@ Entrata in vigore
 2003
 2003
 1994
+2006
 1994
 1998
 1989
@@ -436,6 +451,8 @@ Entrata in vigore
 1993
 2001
 1996
+2006
+2007
 1986
 1997
 1983
@@ -447,6 +464,9 @@ Entrata in vigore
 1990
 1998
 1987
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
