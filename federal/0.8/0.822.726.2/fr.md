@@ -4,8 +4,8 @@ sr: "0.822.726.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758"
 title: "Convention n<sup>o</sup> 162 du 24 juin 1986 concernant la sécurité dans l'utilisation de l'amiante"
 lang: "fr"
-version: "2004-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758/20041112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1758_1758_1758-20041112-fr-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1758_1758_1758/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1758_1758_1758-20080708-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 28 janvier 19921
 Instrument de ratification déposé par la Suisse le 16 juin 1992
 Entrée en vigueur pour la Suisse le 16 juin 1993
 
-(Etat le 19 avril 2005)
+(Etat le 8 avril 2009)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -107,13 +107,11 @@ ou produits contenant de l’amiante;
 
 f)
 
-les termes «les travailleurs» incluent les membres des coopératives de
-production;
+les termes «les travailleurs» incluent les membres des coopératives de production;
 
 g)
 
-les termes «représentants des travailleurs» visent les représentants des
-travailleurs reconnus comme tels par la législation ou la pratique nationales,
+les termes «représentants des travailleurs» visent les représentants des travailleurs reconnus comme tels par la législation ou la pratique nationales,
 conformément à la convention concernant les représentants des travailleurs,
 1971.
 
@@ -127,20 +125,21 @@ Art. 3
 1. La législation nationale doit prescrire les mesures à prendre pour prévenir et
 contrôler les risques pour la santé dus à l’exposition professionnelle à l’amiante et
 pour protéger les travailleurs contre ces risques.
-2. La législation nationale adoptée en application du paragraphe 1 du présent article
-doit être revue périodiquement à la lumière des progrès techniques et du développement des connaissances scientifiques.
+2. La législation nationale adoptée en application du par. 1 du présent article doit
+être revue périodiquement à la lumière des progrès techniques et du développement
+des connaissances scientifiques.
 3. L’autorité compétente peut accorder des dérogations temporaires aux mesures
-prescrites en vertu du paragraphe 1 du présent article dans des conditions et des
-délais à fixer après consultation des organisations les plus représentatives
-d’employeurs et de travailleurs intéressées.
-4. Lorsqu’elle accorde des dérogations conformément au paragraphe 3 du présent
-article, l’autorité compétente doit veiller à ce que les précautions nécessaires soient
-prises pour protéger la santé des travailleurs.
+prescrites en vertu du par. 1 du présent article dans des conditions et des délais à
+fixer après consultation des organisations les plus représentatives d’employeurs et de
+travailleurs intéressées.
+4. Lorsqu’elle accorde des dérogations conformément au par. 3 du présent article,
+l’autorité compétente doit veiller à ce que les précautions nécessaires soient prises
+pour protéger la santé des travailleurs.
 Art. 4
 L’autorité compétente doit consulter les organisations les plus représentatives d’employeurs et de travailleurs intéressées sur les mesures à prendre pour donner effet
 aux dispositions de la présente convention.
 Art. 5
-1. L’application de la législation adoptée conformément à l’article 3 de la présente
+1. L’application de la législation adoptée conformément à l’art. 3 de la présente
 convention doit être assurée par un système d’inspection suffisant et approprié.
 2. La législation nationale doit prévoir les mesures nécessaires comprenant l’application des sanctions appropriées pour assurer la mise en œuvre effective et le respect
 des dispositions de la présente convention.
@@ -174,8 +173,9 @@ mesures prescrites conformément à la présente convention.
 Partie III.
 Mesures de protection et de prévention
 Art. 9
-La législation nationale adoptée conformément à l’article 3 de la présente convention doit prévoir que l’exposition à l’amiante doit être prévenue ou contrôlée par
-l’une ou plusieurs des mesures suivantes:
+La législation nationale adoptée conformément à l’art. 3 de la présente convention
+doit prévoir que l’exposition à l’amiante doit être prévenue ou contrôlée par l’une ou
+plusieurs des mesures suivantes:
 a)
 
 l’assujettissement du travail susceptible d’exposer le travailleur à l’amiante à
@@ -214,15 +214,14 @@ Sécurité dans l’utilisation de l’amiante
 Art. 11
 1. L’utilisation du crocidolite et de produits contenant cette fibre doit être interdite.
 2. L’autorité compétente doit être habilitée, après consultation des organisations les
-plus représentatives d’employeurs et de travailleurs intéressées, à accorder des dérogations à l’interdiction prévue au paragraphe 1 ci-dessus, lorsque le remplacement
-n’est pas raisonnable et pratiquement réalisable, à condition que des mesures soient
-prises pour garantir que la santé des travailleurs n’est pas menacée.
+plus représentatives d’employeurs et de travailleurs intéressées, à accorder des dérogations à l’interdiction prévue au par. 1 ci-dessus, lorsque le remplacement n’est pas
+raisonnable et pratiquement réalisable, à condition que des mesures soient prises
+pour garantir que la santé des travailleurs n’est pas menacée.
 Art. 12
 1. Le flocage de l’amiante quelle que soit sa forme doit être interdit.
 2. L’autorité compétente doit être habilitée, après consultation des organisations les
-plus représentatives d’employeurs et de travailleurs intéressées, à accorder des dérogations à l’interdiction prévue au paragraphe 1 ci-dessus, lorsque les méthodes de
-remplacement ne sont pas raisonnables et pratiquement réalisables, à condition que
-des mesures soient prises pour garantir que la santé des travailleurs n’est pas menacée.
+plus représentatives d’employeurs et de travailleurs intéressées, à accorder des dérogations à l’interdiction prévue au par. 1 ci-dessus, lorsque les méthodes de remplacement ne sont pas raisonnables et pratiquement réalisables, à condition que des
+mesures soient prises pour garantir que la santé des travailleurs n’est pas menacée.
 Art. 13
 La législation nationale doit prévoir que les employeurs doivent notifier à l’autorité
 compétente, selon les modalités et dans la mesure fixée par celle-ci, certains types de
@@ -235,7 +234,8 @@ dans une langue et d’une manière aisément comprises par les travailleurs et 
 Art. 15
 1. L’autorité compétente doit prescrire des limites d’exposition des travailleurs à
 l’amiante ou d’autres critères d’exposition pour l’évaluation du milieu de travail.
-2. Les limites d’exposition ou les autres critères d’exposition doivent être fixés, révisés et actualisés périodiquement à la lumière des progrès technologiques et de
+2. Les limites d’exposition ou les autres critères d’exposition doivent être fixés,
+révisés et actualisés périodiquement à la lumière des progrès technologiques et de
 l’évolution des connaissances techniques et scientifiques.
 3. Dans tous les lieux de travail où les travailleurs sont exposés à l’amiante,
 l’employeur doit prendre toutes les mesures appropriées pour y prévenir ou y
@@ -243,20 +243,19 @@ contrôler la libération de poussières d’amiante dans l’air, pour s’assu
 limites d’exposition ou les autres critères d’exposition sont observés ainsi que pour
 réduire l’exposition à un niveau aussi bas que cela est raisonnable et pratiquement
 réalisable.
-
+4. Lorsque les mesures prises en application du par. 3 du présent article ne parviennent pas à contenir l’exposition de l’amiante dans les limites d’exposition ou à se
 5
 
 0.822.726.2
 
 Protection des travailleurs
 
-4. Lorsque les mesures prises en application du paragraphe 3 du présent article ne
-parviennent pas à contenir l’exposition de l’amiante dans les limites d’exposition ou
-à se conformer aux autres critères d’exposition fixés en application du paragraphe 1
-du présent article, l’employeur doit fournir, entretenir et, si nécessaire, remplacer,
-sans frais pour les travailleurs, un équipement de protection respiratoire adéquat et
-des vêtements de protection spéciaux dans les cas appropriés. L’équipement de protection respiratoire doit être conforme aux normes établies par l’autorité compétente
-et n’être utilisé qu’en tant que mesure supplémentaire, temporaire, d’urgence ou exceptionnelle, et ne pas se substituer au contrôle technique.
+conformer aux autres critères d’exposition fixés en application du par. 1 du présent
+article, l’employeur doit fournir, entretenir et, si nécessaire, remplacer, sans frais
+pour les travailleurs, un équipement de protection respiratoire adéquat et des vêtements de protection spéciaux dans les cas appropriés. L’équipement de protection
+respiratoire doit être conforme aux normes établies par l’autorité compétente et
+n’être utilisé qu’en tant que mesure supplémentaire, temporaire, d’urgence ou
+exceptionnelle, et ne pas se substituer au contrôle technique.
 Art. 16
 Chaque employeur doit établir et mettre en oeuvre sous sa responsabilité des mesures pratiques pour la prévention et le contrôle de l’exposition à l’amiante des travailleurs qu’il emploie et pour leur protection contre les risques dus à l’amiante.
 Art. 17
@@ -279,10 +278,10 @@ limiter l’émission de poussières d’amiante dans l’air;
 c)
 
 pourvoir à l’élimination des déchets contenant de l’amiante, conformément à
-l’article 19 de la présente convention.
+l’art. 19 de la présente convention.
 
 3. Les travailleurs ou leurs représentants doivent être consultés au sujet du plan de
-travail visé au paragraphe 2 ci-dessus.
+travail visé au par. 2 ci-dessus.
 Art. 18
 1. Lorsque les vêtements personnels des travailleurs sont susceptibles d’être contaminés par des poussières d’amiante, l’employeur doit, conformément à la législation
 nationale et en consultation avec les représentants des travailleurs, fournir des vêtements de travail appropriés qui ne doivent pas être portés en dehors des lieux de travail.
@@ -290,14 +289,13 @@ nationale et en consultation avec les représentants des travailleurs, fournir d
 protection spéciaux après usage doivent s’effectuer dans des conditions sujettes à
 contrôle, conformément aux exigences de l’autorité compétente, afin de prévenir
 l’émission de poussières d’amiante.
-
+3. La législation nationale doit interdire d’emporter à domicile les vêtements de travail, les vêtements de protection spéciaux et l’équipement de protection individuelle.
 6
 
 Sécurité dans l’utilisation de l’amiante
 
 0.822.726.2
 
-3. La législation nationale doit interdire d’emporter à domicile les vêtements de travail, les vêtements de protection spéciaux et l’équipement de protection individuelle.
 4. L’employeur doit être responsable du nettoyage, de l’entretien et du rangement
 des vêtements de travail, des vêtements de protection spéciaux et de l’équipement de
 protection individuelle.
@@ -352,8 +350,7 @@ Information et éducation
 Art. 22
 1. L’autorité compétente doit, en consultation et en collaboration avec les organisations les plus représentatives d’employeurs et de travailleurs intéressées, prendre les
 dispositions appropriées pour promouvoir la diffusion des informations et l’éducation de toutes les personnes concernées au sujet des risques que l’exposition à
-l’amiante comporte pour la santé ainsi que des méthodes de prévention et de
-contrôle.
+l’amiante comporte pour la santé ainsi que des méthodes de prévention et de contrôle.
 2. L’autorité compétente doit veiller à ce que les employeurs aient arrêté par écrit
 une politique et des procédures relatives aux mesures d’éducation et de formation
 périodique des travailleurs sur les risques dus à l’amiante et les méthodes de prévention et de contrôle.
@@ -382,9 +379,8 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 25
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de dix années mentionnée au paragraphe précédent,
@@ -401,10 +397,9 @@ Membres de l’Organisation sur la date à laquelle la présente convention entr
 vigueur.
 Art. 27
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
-général des Nations Unies, aux fins d’enregistrement, conformément à l’article 102
-de la Charte des Nations Unies3, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
-aux articles précédents.
+général des Nations Unies, aux fins d’enregistrement, conformément à l’art. 102 de
+la Charte des Nations Unies3, des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux
+articles précédents.
 
 3
 
@@ -421,13 +416,12 @@ Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bure
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
 Conférence la question de sa révision totale ou partielle.
 Art. 29
-1. Au cas où la Conférence adopterait une nouvelle convention portant révision totale ou partielle de la présente convention, et à moins que la nouvelle convention ne
-dispose autrement:
+1. Au cas où la Conférence adopterait une nouvelle convention portant révision
+totale ou partielle de la présente convention, et à moins que la nouvelle convention
+ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’article 25 ci-dessus, dénonciation
-immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 25 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
 
 b)
 
@@ -435,8 +429,8 @@ b)
 révision, la présente convention cesserait d’être ouverte à la ratification des
 Membres.
 
-2. La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
-portant révision.
+2. La présente convention demeurerait en tout cas en vigueur dans sa forme et
+teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention portant révision.
 Art. 30
 Les versions française et anglaise du texte de la présente convention font également
 foi.
@@ -447,8 +441,12 @@ foi.
 
 Sécurité dans l’utilisation de l’amiante
 
-Champ d’application le 12 novembre 2004
+Champ d'application le 8 avril 20094
 Etats parties
+
+Ratification
+Déclaration de
+succession (S)
 
 Allemagne
 Belgique
@@ -460,27 +458,28 @@ Canada
 Chili
 Chypre
 Colombie
+Corée (Sud)
 Croatie
+Danemark
 Equateur
 Espagne
 Finlande
 Guatemala
+Japon
+Luxembourg
 Macédoine
+Monténégro
 Norvège
 Ouganda
 Pays-Bas
 Portugal
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovénie
 Suède
 Suisse
 Uruguay
 Zimbabwe
-
-Ratification
-Déclaration de
-succession (S)
 
 18 novembre
 11 octobre
@@ -492,12 +491,17 @@ succession (S)
 14 octobre
 7 août
 25 janvier
+4 avril
 8 octobre
+18 décembre
 11 avril
 2 août
 20 juin
 18 avril
+11 août
+8 avril
 17 novembre
+3 juin
 4 février
 27 mars
 15 septembre
@@ -509,6 +513,8 @@ succession (S)
 16 juin
 6 septembre
 9 avril
+
+4
 
 Entrée en vigueur
 
@@ -522,12 +528,17 @@ Entrée en vigueur
 1994
 1992
 2001
+2007
 1991 S
+2006
 1990
 1990
 1988
 1989
+2005
+2008
 1991 S
+2006
 1992
 1990
 1999
@@ -550,12 +561,17 @@ Entrée en vigueur
 14 octobre
 7 août
 25 janvier
+4 avril
 8 octobre
+18 décembre
 11 avril
 2 août
 20 juin
 18 avril
+11 août
+8 avril
 17 novembre
+6 juin
 4 février
 27 mars
 15 septembre
@@ -578,12 +594,17 @@ Entrée en vigueur
 1995
 1993
 2002
+2008
 1991
+2007
 1991
 1991
 1989
 1990
+2006
+2009
 1991
+2007
 1993
 1991
 2000
@@ -595,6 +616,9 @@ Entrée en vigueur
 1993
 1996
 2004
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 11
 
