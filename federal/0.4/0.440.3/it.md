@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuti del Centro internazionale di studi per la conservazione e il restauro di beni culturali del dicembre 1956"
 lang: "it"
-version: "2006-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20060613/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20060613-it-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20080708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20080708-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Istrumento d’adesione depositato dalla Svizzera il 27 marzo 1959
 Entrati in vigore per la Svizzera il 27 marzo 1959
 Emendati con decisione dell’Assemblea generale il 21 novembre 2003
 
-(Stato 22 agosto 2006)
+(Stato 8 luglio 2008)
 
 Art. 1
 
@@ -32,8 +32,7 @@ seguito «ICCROM») contribuisce a livello mondiale alla conservazione e al rest
 dei beni culturali; esso crea, sviluppa, promuove e facilita le condizioni necessarie a
 tale scopo. L’ICCROM esercita, in particolare, le seguenti funzioni:
 (a) raccogliere, studiare e diffondere le informazioni concernenti problemi
-scientifici, tecnici ed etici legati alla conservazione e al restauro dei beni
-culturali;
+scientifici, tecnici ed etici legati alla conservazione e al restauro dei beni culturali;
 (b) coordinare, stimolare o provocare la ricerca in questo settore mediante, in
 particolare, missioni affidate a enti o a esperti, incontri internazionali, pubblicazioni e scambi di specialisti;
 (c) fornire consulenze ed esprimere raccomandazioni su questioni generali o
@@ -98,8 +97,7 @@ settore della conservazione e del restauro dei beni culturali e, di preferenza, 
 i membri delle istituzioni specializzate in questo settore.
 (c) L’UNESCO, l’Istituto Centrale per il Restauro e i membri non votanti del
 Consiglio menzionati all’articolo 5.1 (j) hanno il diritto di partecipare alle
-sessioni dell’Assemblea generale con lo statuto di osservatore. Possono
-presentare proposte, ma non hanno diritto di voto.
+sessioni dell’Assemblea generale con lo statuto di osservatore. Possono presentare proposte, ma non hanno diritto di voto.
 2. Funzioni
 Le funzioni dell’Assemblea generale consistono nel:
 (a) determinare l’orientamento dell’ICCROM;
@@ -185,9 +183,8 @@ all’elezione in questione. Nel caso in cui il seggio non possa essere assegnat
 ad una persona candidatasi all’elezione in questione, esso resta vacante fino
 alla nuova elezione, che si terrà durante la sessione seguente dell’Assemblea
 generale.
-(h) I membri del Consiglio eletti dall’Assemblea generale sono eletti in base
-alla loro attitudine personale. Esercitano la loro funzione nell’interesse
-dell’ICCROM e non in qualità di rappresentante del proprio Stato.
+(h) I membri del Consiglio eletti dall’Assemblea generale sono eletti in base alla
+loro attitudine personale. Esercitano la loro funzione nell’interesse dell’ICCROM e non in qualità di rappresentante del proprio Stato.
 (i)
 
 I membri non votanti del Consiglio sono un rappresentante del Consiglio
@@ -308,8 +305,7 @@ Direttore generale.
 (f) Il Direttore generale formula proposte in vista di misure che devono essere prese
 dall’Assemblea generale e dal Consiglio, e prepara, per poi sottometterlo al Consiglio,
 un progetto di programma di attività e di bilancio. Conformemente alle decisioni
-dell’Assemblea generale e del Consiglio, il Direttore generale è responsabile
-dell’esecuzione efficace e razionale del programma di attività che è stato approvato. Il
+dell’Assemblea generale e del Consiglio, il Direttore generale è responsabile dell’esecuzione efficace e razionale del programma di attività che è stato approvato. Il
 6
 
 Conservazione e restauro dei beni culturali
@@ -425,7 +421,7 @@ Il testo francese e il testo inglese del presente statuto fanno parimenti fede.
 
 Conservazione e restauro dei beni culturali
 
-Campo d'applicazione il 13 giugno 20062
+Campo d'applicazione il 8 luglio 20082
 Stati partecipanti
 
 Ratifica
@@ -441,6 +437,7 @@ Australia
 Austria
 Azerbaigian
 Bahrein
+Bangladesh
 Barbados
 Belgio
 Benin
@@ -454,6 +451,7 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -462,14 +460,13 @@ Colombia
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
-Estonia
-Etiopia
 
 11 aprile
 18 gennaio
@@ -482,6 +479,7 @@ Etiopia
 20 maggio
 4 gennaio
 15 novembre
+18 settembre
 7 marzo
 7 luglio
 5 giugno
@@ -495,6 +493,7 @@ Etiopia
 13 giugno
 4 maggio
 7 novembre
+29 febbraio
 7 gennaio
 3 febbraio
 15 maggio
@@ -507,10 +506,9 @@ Etiopia
 18 ottobre
 25 giugno
 27 dicembre
+11 marzo
 21 aprile
 5 novembre
-10 gennaio
-5 dicembre
 
 2
 
@@ -527,6 +525,7 @@ Entrata in vigore
 1957
 2002 B
 2005 A
+2007 A
 1985 A
 1959
 1986
@@ -540,6 +539,7 @@ Entrata in vigore
 1961
 1995
 1978 A
+1996
 2000 A
 1981
 2000 A
@@ -552,10 +552,9 @@ Entrata in vigore
 1993
 1971
 1972
+1958
 1980
 1959
-2001 A
-1975
 
 11 aprile
 18 gennaio
@@ -568,6 +567,7 @@ Entrata in vigore
 10 maggio
 3 febbraio
 15 dicembre
+18 ottobre
 1° aprile
 7 luglio
 5 giugno
@@ -581,6 +581,7 @@ Entrata in vigore
 13 giugno
 4 maggio
 7 novembre
+30 marzo
 6 febbraio
 3 febbraio
 14 giugno
@@ -593,10 +594,9 @@ Entrata in vigore
 18 ottobre
 25 giugno
 1° gennaio
+10 maggio
 21 aprile
 5 novembre
-9 febbraio
-5 dicembre
 
 1962
 1973
@@ -609,6 +609,7 @@ Entrata in vigore
 1958
 2002
 2005
+2007
 1985
 1959
 1986
@@ -622,6 +623,7 @@ Entrata in vigore
 1961
 1995
 1978
+1996
 2000
 1981
 2000
@@ -634,13 +636,12 @@ Entrata in vigore
 1993
 1971
 1973
+1958
 1980
 1959
-2001
-1975
 
-Una versione del campo di applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 9
 
@@ -652,6 +653,8 @@ Stati partecipanti
 
 Ratifica
 
+Estonia
+Etiopia
 Filippine
 Finlandia
 Francia
@@ -675,6 +678,8 @@ Israele
 Italia
 Kenya
 Kuwait
+Laos
+Lesotho
 Libano
 Libia
 Lituania
@@ -687,17 +692,15 @@ Malta
 Marocco
 Maurizio
 Messico
+Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
-Nepal
-Nicaragua
-Nigeria
-Norvegia
-Nuova Zelanda
-Oman
 
+10 gennaio
+5 dicembre
 15 dicembre
 3 luglio
 29 settembre
@@ -721,6 +724,8 @@ Oman
 24 ottobre
 16 settembre
 27 marzo
+22 maggio
+1° giugno
 4 luglio
 1° settembre
 21 ottobre
@@ -733,21 +738,19 @@ Oman
 28 aprile
 29 giugno
 8 agosto
+13 novembre
 30 giugno
+17 agosto
 17 novembre
 5 ottobre
 2 novembre
-23 giugno
-30 agosto
-12 dicembre
-1° gennaio
-19 marzo
-13 novembre
 
 10
 
 Entrata in vigore
 
+2001 A
+1975
 1983
 1981 A
 1964
@@ -771,6 +774,8 @@ Entrata in vigore
 1960
 1998
 1962
+2006 A
+2007 A
 1958
 1959
 1991
@@ -783,17 +788,15 @@ Entrata in vigore
 1958
 1998 A
 1961
+2007 A
 2003 A
+2007 A
 2003 A
 1987
 1998
-1969
-1971
-1961
-1980
-1987
-2003 A
 
+9 febbraio
+5 dicembre
 15 dicembre
 3 luglio
 29 settembre
@@ -817,6 +820,8 @@ Entrata in vigore
 24 ottobre
 16 ottobre
 27 marzo
+21 giugno
+1° luglio
 4 luglio
 1° settembre
 21 ottobre
@@ -829,17 +834,15 @@ Entrata in vigore
 10 maggio
 29 luglio
 8 agosto
+13 dicembre
 30 luglio
+16 settembre
 17 dicembre
 5 ottobre
 2 dicembre
-23 giugno
-30 agosto
-12 dicembre
-1° gennaio
-19 marzo
-13 dicembre
 
+2001
+1975
 1983
 1981
 1964
@@ -863,6 +866,8 @@ Entrata in vigore
 1960
 1998
 1962
+2006
+2007
 1958
 1959
 1991
@@ -875,16 +880,12 @@ Entrata in vigore
 1958
 1998
 1961
+2007
 2003
+2007
 2003
 1987
 1998
-1969
-1971
-1961
-1980
-1987
-2003
 
 0.440.3
 
@@ -894,6 +895,12 @@ Stati partecipanti
 
 Ratifica
 
+Nepal
+Nicaragua
+Nigeria
+Norvegia
+Nuova Zelanda
+Oman
 Paesi Bassi
 Pakistan
 Paraguay
@@ -901,11 +908,10 @@ Perù
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
+Seicelle
 Senegal
 Serbia
 Siria
@@ -919,18 +925,27 @@ Sudafrica
 Sudan
 Svezia
 Svizzera
+Swaziland
 Tanzania
 Thailandia
 Togo
+Trinidad e Tobago
 Tunisia
 Turchia
 Ungheria
 Uruguay
 Venezuela
 Vietnam
+Yemen
 Zambia
 Zimbabwe
 
+23 giugno
+30 agosto
+12 dicembre
+1° gennaio
+19 marzo
+13 novembre
 16 aprile
 2 gennaio
 21 giugno
@@ -938,11 +953,10 @@ Zimbabwe
 10 maggio
 14 settembre
 4 gennaio
-29 febbraio
-11 marzo
 19 gennaio
 17 novembre
 2 aprile
+5 settembre
 16 dicembre
 17 giugno
 5 novembre
@@ -956,20 +970,29 @@ Zimbabwe
 10 novembre
 1° settembre
 27 marzo
+25 settembre
 22 marzo
 8 febbraio
 12 agosto
+19 ottobre
 21 maggio
 7 gennaio
 7 giugno
 7 febbraio
 29 novembre
 7 agosto
+19 maggio
 13 agosto
 19 novembre
 
 Entrata in vigore
 
+1969
+1971
+1961
+1980
+1987
+2003 A
 1959
 1964
 1973
@@ -977,11 +1000,10 @@ Entrata in vigore
 1958
 1967
 1968
-1996
-1958
 1960
 2004 A
 1991
+2006 A
 2005 A
 1959
 1959
@@ -995,18 +1017,27 @@ Entrata in vigore
 1960
 1969
 1959
+2007 A
 2004
 1967
 2005 A
+2007 A
 1969
 1969
 1993
 2002 A
 1989
 1972
+2008 A
 2003 A
 1993
 
+23 giugno
+30 agosto
+12 dicembre
+1° gennaio
+19 marzo
+13 dicembre
 16 aprile
 2 gennaio
 21 giugno
@@ -1014,11 +1045,10 @@ Entrata in vigore
 10 maggio
 14 settembre
 4 gennaio
-30 marzo
-10 maggio
 19 gennaio
 17 dicembre
 2 aprile
+5 ottobre
 15 gennaio
 17 giugno
 5 novembre
@@ -1032,18 +1062,27 @@ Entrata in vigore
 10 novembre
 1° settembre
 27 marzo
+25 ottobre
 21 aprile
 8 febbraio
 11 settembre
+18 novembre
 21 maggio
 7 gennaio
 7 giugno
 9 marzo
 29 novembre
 7 agosto
+18 giugno
 12 settembre
 19 novembre
 
+1969
+1971
+1961
+1980
+1987
+2003
 1959
 1964
 1973
@@ -1051,11 +1090,10 @@ Entrata in vigore
 1958
 1967
 1968
-1996
-1958
 1960
 2004
 1991
+2006
 2006
 1959
 1959
@@ -1069,15 +1107,18 @@ Entrata in vigore
 1960
 1969
 1959
+2007
 2004
 1967
 2005
+2007
 1969
 1969
 1993
 2002
 1989
 1972
+2008
 2003
 1993
 
