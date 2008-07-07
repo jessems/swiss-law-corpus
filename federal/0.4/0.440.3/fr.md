@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuts de décembre 1956 du Centre international d'études pour la conservation et la restauration des biens culturels"
 lang: "fr"
-version: "2006-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20060613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20060613-fr-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20080708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20080708-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Instrument d’adhésion déposé par la Suisse le 27 mars 1959
 Entrés en vigueur pour la Suisse le 27 mars 1959
 Amendés par décision de l’Assemblée générale le 21 novembre 2003
 
-(Etat le 22 août 2006)
+(Etat le 8 juillet 2008)
 
 Art. 1
 
@@ -100,7 +100,7 @@ pour l’exercice biennal qui suit, sur la base des propositions qui lui sont fa
 
 2
 
-Conservation et restauration des biens culturels - Statuts du
+Conservation et restauration des biens culturels – Statuts du
 Centre international d’études
 
 0.440.3
@@ -194,7 +194,7 @@ ordinaires de celle-ci, prendre toutes dispositions utiles au nom de l’Assembl
 
 4
 
-Conservation et restauration des biens culturels - Statuts du
+Conservation et restauration des biens culturels – Statuts du
 Centre international d’études
 
 0.440.3
@@ -240,9 +240,6 @@ iii) une fois dans l’intervalle entre les sessions mentionnées aux i) et ii) 
 (b) se réunit à Rome, en Italie, sauf si l’Assemblée générale ou lui-même en
 décide autrement;
 (c) adopte son Règlement intérieur;
-(d) au début de la première de ses sessions suivant une session ordinaire de
-l’Assemblée générale, élit son président et son bureau qui restent en fonction
-jusqu’à la clôture de la session ordinaire de l’Assemblée générale qui suit;
 
 5
 
@@ -250,6 +247,9 @@ jusqu’à la clôture de la session ordinaire de l’Assemblée générale qui 
 
 Arts. Culture
 
+(d) au début de la première de ses sessions suivant une session ordinaire de
+l’Assemblée générale, élit son président et son bureau qui restent en fonction
+jusqu’à la clôture de la session ordinaire de l’Assemblée générale qui suit;
 (e) institue les comités qui peuvent être nécessaires à l’exercice de ses fonctions.
 4. Vote
 Chaque membre élu du Conseil, le représentant du Directeur général de l’UNESCO,
@@ -261,7 +261,8 @@ Art. 6
 
 Le Secrétariat
 
-(a) Le Secrétariat se compose du Directeur général et du personnel qui peut être nécessaire à l’ICCROM.
+(a) Le Secrétariat se compose du Directeur général et du personnel qui peut être
+nécessaire à l’ICCROM.
 (b) Les responsabilités du Directeur général et du personnel ont un caractère international. Dans l’accomplissement de leurs devoirs, ils ne solliciteront ni ne recevront
 d’instructions d’aucun gouvernement ou d’aucune autorité étrangère à l’ICCROM.
 Ils s’abstiendront de toute action qui pourrait porter atteinte à leur statut de fonctionnaires internationaux. Tous les Etats membres s’engagent à respecter le caractère
@@ -283,27 +284,28 @@ contrat signé par le président du Conseil et le nouveau Directeur général.
 (f) Le Directeur général formule des propositions en vue des mesures à prendre par
 l’Assemblée générale et le Conseil, et prépare, afin de le soumettre au Conseil, un
 projet de programme d’activités et de budget. Conformément aux décisions de
-l’Assemblée générale et du Conseil, le Directeur général est responsable de
-l’exécution effective et rationnelle du programme d’activités qui a été approuvé. Il
-établit et communique aux Etats membres des rapports périodiques sur les activités
-de l’ICCROM.
+l’Assemblée générale et du Conseil, le Directeur général est responsable de l’exécu-
 
 6
 
-Conservation et restauration des biens culturels - Statuts du
+Conservation et restauration des biens culturels – Statuts du
 Centre international d’études
 
-Art. 7
-
 0.440.3
+
+tion effective et rationnelle du programme d’activités qui a été approuvé. Il établit et
+communique aux Etats membres des rapports périodiques sur les activités de
+l’ICCROM.
+Art. 7
 
 Procédures financières
 
 (a) Le budget de l’ICCROM est établi sur une base biennale. Chaque projet de budget pour le prochain exercice biennal est communiqué aux Etats membres, avec le
 programme d’activités, soixante jours mois au moins avant la session de
 l’Assemblée générale au cours de laquelle ils doivent être examinés.
-(b) La période d’exercice du budget de l’ICCROM s’étend sur les deux années civiles suivant la session ordinaire de l’Assemblée générale au cours de laquelle il est
-adopté, sauf décision contraire de ladite Assemblée.
+(b) La période d’exercice du budget de l’ICCROM s’étend sur les deux années
+civiles suivant la session ordinaire de l’Assemblée générale au cours de laquelle il
+est adopté, sauf décision contraire de ladite Assemblée.
 (c) Les contributions des Etats membres au titre d’un exercice sont payées sous
 forme de deux versements effectués chacune des deux années susmentionnées pour
 un montant égal, l’un étant dû au début de la première année civile, l’autre au début
@@ -328,11 +330,13 @@ l’ICCROM qui sont venues à échéance et qui n’ont pas été payées, indé
 de l’année ou des années civiles auxquelles ces contributions se rapportent, excède
 le montant des contributions qu’il doit verser au titre de l’année civile en cours et de
 l’année civile qui précède immédiatement. Un Etat membre qui n’a pas payé ses
-contributions pendant quatre années civiles consécutives perdra aussi le droit de bénéficier des services de l’ICCROM. Un Etat est considéré comme ayant renoncé à sa
-qualité d’Etat membre lorsqu’il s’est abstenu de verser ses contributions venues à
+contributions pendant quatre années civiles consécutives perdra aussi le droit de
+bénéficier des services de l’ICCROM. Un Etat est considéré comme ayant renoncé à
+sa qualité d’Etat membre lorsqu’il s’est abstenu de verser ses contributions venues à
 échéance durant six années civiles consécutives. L’Assemblée générale peut toutefois autoriser un Etat membre à exercer les droits susmentionnés y compris le droit
 de bénéficier des services de l’ICCROM, ou à conserver sa qualité d’Etat membre, si
-elle estime que la défaillance de cet Etat est due à des circonstances particulières indépendantes de sa volonté.
+elle estime que la défaillance de cet Etat est due à des circonstances particulières
+indépendantes de sa volonté.
 
 7
 
@@ -345,8 +349,10 @@ Retrait des Etats membres
 
 Tout Etat membre peut se retirer de l’ICCROM en adressant au Directeur général de
 l’ICCROM un préavis à tout moment après expiration d’une période de deux ans à
-compter de la date de son accession ou admission par l’Assemblée générale. Ce retrait prend effet le 31 décembre de l’année qui suit celle au cours de laquelle le préavis a été donné. Un tel retrait n’affecte pas les obligations financières encourues à
-l’égard de l’ ICCROM à la date à laquelle il prend effet. Le Directeur général de
+compter de la date de son accession ou admission par l’Assemblée générale. Ce
+retrait prend effet le 31 décembre de l’année qui suit celle au cours de laquelle le
+préavis a été donné. Un tel retrait n’affecte pas les obligations financières encourues
+à l’égard de l’ ICCROM à la date à laquelle il prend effet. Le Directeur général de
 l’ICCROM informe le Directeur général de l’UNESCO de la date à laquelle le retrait
 d’un Etat membre prend effet.
 Art. 11
@@ -388,10 +394,10 @@ Les textes français et anglais des présents Statuts font également foi.
 
 0.440.3
 
-Conservation et restauration des biens culturels - Statuts du
+Conservation et restauration des biens culturels – Statuts du
 Centre international d’études
 
-Champ d’application le 13 juin 20061
+Champ d'application le 8 juillet 20081
 Etats parties
 
 Ratification
@@ -408,8 +414,9 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
-Barbade
 Bahreïn
+Bangladesh
+Barbade
 Belgique
 Bénin
 Bolivie
@@ -448,8 +455,9 @@ Equateur
 26 juin
 20 mai
 4 janvier
-7 mars
 15 novembre
+18 septembre
+7 mars
 7 juillet
 5 juin
 17 novembre
@@ -492,8 +500,9 @@ Entrée en vigueur
 1975
 1957
 2002
-1985 A
 2005 A
+2007 A
+1985 A
 1959
 1986
 2004 A
@@ -532,8 +541,9 @@ Entrée en vigueur
 26 juin
 10 mai
 3 février
-1er avril
 15 décembre
+18 octobre
+1er avril
 7 juillet
 5 juin
 17 décembre
@@ -572,8 +582,9 @@ Entrée en vigueur
 1975
 1958
 2002
-1985
 2005
+2007
+1985
 1959
 1986
 2004
@@ -601,7 +612,7 @@ Entrée en vigueur
 1980
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 9
 
@@ -639,6 +650,8 @@ Japon
 Jordanie
 Kenya
 Koweït
+Laos
+Lesotho
 Liban
 Libye
 Lituanie
@@ -651,13 +664,11 @@ Malte
 Maroc
 Maurice
 Mexique
+Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
-Namibie
-Népal
-Nicaragua
-Nigéria
 
 23 avril
 10 janvier
@@ -685,6 +696,8 @@ Nigéria
 10 juillet
 16 septembre
 27 mars
+22 mai
+1er juin
 4 juillet
 1er septembre
 21 octobre
@@ -697,13 +710,11 @@ Nigéria
 28 avril
 29 juin
 8 août
+13 novembre
 30 juin
+17 août
 17 novembre
 5 octobre
-21 novembre
-23 juin
-30 août
-12 décembre
 
 10
 
@@ -735,6 +746,8 @@ Entrée en vigueur
 1958
 1998
 1962
+2006 A
+2007 A
 1958
 1959
 1991
@@ -747,13 +760,11 @@ Entrée en vigueur
 1958
 1998 A
 1961
+2007 A
 2003 A
+2007 A
 2003 A
 1987
-1998
-1969
-1971
-1961
 
 10 mai
 9 février
@@ -781,6 +792,8 @@ Entrée en vigueur
 10 juillet
 16 octobre
 27 mars
+21 juin
+1er juillet
 4 juillet
 1er septembre
 21 octobre
@@ -793,13 +806,11 @@ Entrée en vigueur
 10 mai
 29 juillet
 8 août
+13 décembre
 30 juillet
+16 septembre
 17 décembre
 5 octobre
-21 décembre
-23 juin
-30 août
-12 décembre
 
 1958
 2001
@@ -827,6 +838,8 @@ Entrée en vigueur
 1958
 1998
 1962
+2006
+2007
 1958
 1959
 1991
@@ -839,23 +852,25 @@ Entrée en vigueur
 1958
 1998
 1961
+2007
 2003
+2007
 2003
 1987
-1998
-1969
-1971
-1961
 
 0.440.3
 
-Conservation et restauration des biens culturels - Statuts du
+Conservation et restauration des biens culturels – Statuts du
 Centre international d’études
 
 Etats parties
 
 Ratification
 
+Namibie
+Népal
+Nicaragua
+Nigéria
 Norvège
 Nouvelle-Zélande
 Oman
@@ -874,6 +889,7 @@ Russie
 Rwanda
 Sénégal
 Serbie
+Seychelles
 Slovaquie
 Slovénie
 Somalie
@@ -881,19 +897,23 @@ Soudan
 Sri Lanka
 Suède
 Suisse
+Swaziland
 Syrie
 Tanzanie
 Tchad
 Thaïlande
 Togo
+Trinité-et-Tobago
 Tunisie
 Turquie
 Uruguay
 Venezuela
 Vietnam
-Zambie
-Zimbabwe
 
+21 novembre
+23 juin
+30 août
+12 décembre
 1er janvier
 19 mars
 13 novembre
@@ -912,6 +932,7 @@ Zimbabwe
 17 novembre
 16 décembre
 17 juin
+5 septembre
 29 novembre
 28 février
 2 mars
@@ -919,21 +940,25 @@ Zimbabwe
 9 septembre
 1er septembre
 27 mars
+25 septembre
 5 novembre
 22 mars
 7 janvier
 8 février
 12 août
+19 octobre
 21 mai
 7 janvier
 7 février
 29 novembre
 7 août
-13 août
-19 novembre
 
 Entrée en vigueur
 
+1998
+1969
+1971
+1961
 1980
 1987
 2003 A
@@ -952,6 +977,7 @@ Entrée en vigueur
 2004 A
 2005 A
 1959
+2006 A
 2000
 1996
 1979
@@ -959,19 +985,23 @@ Entrée en vigueur
 1958
 1969
 1959
+2007 A
 1959
 2004
 2000 A
 1967
 2005 A
+2007 A
 1969
 1969
 2002 A
 1989
 1972
-2003 A
-1993
 
+21 décembre
+23 juin
+30 août
+12 décembre
 1er janvier
 19 mars
 13 décembre
@@ -990,6 +1020,7 @@ Entrée en vigueur
 17 décembre
 15 janvier
 17 juin
+5 octobre
 29 décembre
 29 mars
 2 mars
@@ -997,19 +1028,23 @@ Entrée en vigueur
 9 septembre
 1er septembre
 27 mars
+25 octobre
 5 novembre
 21 avril
 6 février
 8 février
 11 septembre
+18 novembre
 21 mai
 7 janvier
 9 mars
 29 novembre
 7 août
-12 septembre
-19 novembre
 
+1998
+1969
+1971
+1961
 1980
 1987
 2003
@@ -1028,6 +1063,7 @@ Entrée en vigueur
 2004
 2006
 1959
+2006
 2000
 1996
 1979
@@ -1035,23 +1071,46 @@ Entrée en vigueur
 1958
 1969
 1959
+2007
 1959
 2004
 2000
 1967
 2005
+2007
 1969
 1969
 2002
 1989
 1972
-2003
-1993
 
 11
 
 0.440.3
 
+Arts. Culture
+
+Etats parties
+
+Ratification
+
+Yémen
+Zambie
+Zimbabwe
+
+19 mai
+13 août
+19 novembre
+
 12
 
-Arts. Culture
+Entrée en vigueur
+
+2008 A
+2003 A
+1993
+
+18 juin
+2008
+12 septembre 2003
+19 novembre 1993
