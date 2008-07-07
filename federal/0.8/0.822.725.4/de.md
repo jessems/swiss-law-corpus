@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Übereinkommen Nr. 154 vom 19. Juni 1981 über die Förderung der Kollektivverhandlungen"
 lang: "de"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20050216/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20050216-de-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20080708-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. September 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 16. November 1983
 In Kraft getreten für die Schweiz am 16. November 1984
 
-(Stand am 19. April 2005)
+(Stand am 8. Juli 2008)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -101,14 +101,15 @@ oder mehreren Arbeitnehmerverbänden zu regeln.
 Art. 3
 1. Wo die innerstaatliche Gesetzgebung oder Praxis das Vorhandensein von Arbeitnehmervertretern im Sinne von Artikel 3 Buchstabe b) des Übereinkommens über
 Arbeitnehmervertreter, 1971, anerkennt, kann durch die innerstaatliche Gesetzgebung oder Praxis bestimmt werden, inwieweit der Ausdruck «Kollektivverhandlungen» im Sinne dieses Übereinkommens auch Verhandlungen mit diesen Vertretern einschliesst.
-2. Schliesst der Ausdruck «Kollektivverhandlungen» gemäss Absatz 1 dieses Artikels auch Verhandlungen mit den darin erwähnten Arbeitnehmervertretern ein, so
-sind nötigenfalls geeignete Massnahmen zu treffen, um zu gewährleisten, dass das
+
 2
 
 Förderung von Kollektivverhandlungen
 
 0.822.725.4
 
+2. Schliesst der Ausdruck «Kollektivverhandlungen» gemäss Absatz 1 dieses Artikels auch Verhandlungen mit den darin erwähnten Arbeitnehmervertretern ein, so
+sind nötigenfalls geeignete Massnahmen zu treffen, um zu gewährleisten, dass das
 Vorhandensein solcher Vertreter nicht dazu benutzt wird, die Stellung der beteiligten
 Arbeitnehmerverbände zu untergraben.
 
@@ -148,17 +149,17 @@ e)
 die Organe und Verfahren für die Beilegung von Arbeitsstreitigkeiten sollen
 so beschaffen sein, dass sie zur Förderung von Kollektivverhandlungen beitragen.
 
-Art. 6
-Die Bestimmungen dieses Übereinkommens schliessen die Anwendung von
-Systemen der Arbeitsbeziehungen, bei denen Kollektivverhandlungen im Rahmen
-von Schlichtungs- und/oder Schiedsverfahren oder -einrichtungen stattfinden, an
-denen die Kollektivverhandlungsparteien freiwillig teilnehmen, nicht aus.
 3
 
 0.822.725.4
 
 Arbeitnehmerschutz
 
+Art. 6
+Die Bestimmungen dieses Übereinkommens schliessen die Anwendung von
+Systemen der Arbeitsbeziehungen, bei denen Kollektivverhandlungen im Rahmen
+von Schlichtungs- und/oder Schiedsverfahren oder -einrichtungen stattfinden, an
+denen die Kollektivverhandlungsparteien freiwillig teilnehmen, nicht aus.
 Art. 7
 Massnahmen, die von öffentlichen Stellen zur Ermutigung und Förderung der Entwicklung von Kollektivverhandlungen getroffen werden, müssen vorher Gegenstand
 von Beratungen und, wann immer möglich, von Vereinbarungen zwischen den
@@ -182,6 +183,13 @@ Arbeitsorganisation, deren Ratifikation durch den Generaldirektor eingetragen is
 durch den Generaldirektor eingetragen worden sind.
 3. In der Folge tritt dieses Übereinkommen für jedes Mitglied zwölf Monate nach
 der Eintragung seiner Ratifikation in Kraft.
+
+4
+
+Förderung von Kollektivverhandlungen
+
+0.822.725.4
+
 Art. 12
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann es nach Ablauf
 von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes
@@ -191,13 +199,6 @@ Jahr nach der Eintragung ein.
 Jahres nach Ablauf des im vorigen Absatz genannten Zeitraumes von zehn Jahren
 von dem in diesem Artikel vorgesehenen Kündigungsrecht keinen Gebrauch macht,
 bleibt für einen weiteren Zeitraum von zehn Jahren gebunden. In der Folge kann es
-
-4
-
-Förderung von Kollektivverhandlungen
-
-0.822.725.4
-
 dieses Übereinkommen jeweils nach Ablauf eines Zeitraumes von zehn Jahren nach
 Massgabe dieses Artikels kündigen.
 Art. 13
@@ -220,6 +221,17 @@ Art. 16
 1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
 Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen
 nichts anderes vor, so gelten folgende Bestimmungen:
+
+7
+
+SR 0.120
+
+5
+
+0.822.725.4
+
+Arbeitnehmerschutz
+
 a)
 
 Die Ratifikation des neugefassten Übereinkommens durch ein Mitglied
@@ -235,16 +247,6 @@ kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert w
 in Kraft für die Mitglieder, die dieses, aber nicht das neugefasste Übereinkommen
 ratifiziert haben.
 
-7
-
-SR 0.120
-
-5
-
-0.822.725.4
-
-Arbeitnehmerschutz
-
 Art. 17
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
@@ -254,16 +256,17 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Förderung von Kollektivverhandlungen
 
-Geltungsbereich am 16. Februar 2005
+Geltungsbereich am 8. Juli 20088
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Antigua und Barbuda
 Argentinien
+Armenien
 Aserbaidschan
 Belarus
 Belgien
@@ -284,8 +287,10 @@ Norwegen
 Rumänien
 Sambia
 San Marino
+São Tomé und Príncipe
 Schweden
 Schweiz
+Slowenien
 Spanien
 St. Lucia
 Suriname
@@ -302,6 +307,8 @@ Zypern
 16. September 2002
 29. Januar
 1993
+29. April
+2005
 12. August
 1993
 8. September 1997
@@ -334,9 +341,13 @@ Zypern
 1986
 1. Februar
 1995
+4. Mai
+2005
 11. August
 1982
 16. November 1983
+2. Februar
+2006
 11. September 1985
 6. Dezember 2000
 5. Juni
@@ -360,6 +371,8 @@ Zypern
 16. September 2003
 29. Januar
 1994
+29. April
+2006
 12. August
 1994
 8. September 1998
@@ -392,9 +405,13 @@ Zypern
 1987
 1. Februar
 1996
+4. Mai
+2006
 11. August
 1983
 16. November 1984
+2. Februar
+2007
 11. September 1986
 6. Dezember 2001
 5. Juni
@@ -412,6 +429,11 @@ Zypern
 15. Dezember 1998
 16. Januar
 1990
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 7
 
