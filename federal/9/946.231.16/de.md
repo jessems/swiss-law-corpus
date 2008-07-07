@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2008-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20080617/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20080617-de-pdf-a.pdf"
+version: "2008-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20080708/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20080708-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 17. Juni 2008)
+vom 19. Januar 2005 (Stand am 8. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -54,8 +54,8 @@ AS 2005 313
 SR 946.231
 2
 S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006),
-S/RES/1689 (2006) und S/RES/1753 (2007); abrufbar unter folgender Internet-Adresse
-der UNO: www.un.org/documents/scres.htm
+S/RES/1689 (2006) und S/RES/1753 (2007); abrufbar unter folgender Internetadresse:
+www.un.org/documents/scres.htm
 3
 Fassung gemäss Ziff. I der V vom 30. Mai 2007 (AS 2007 2425).
 4
@@ -225,11 +225,15 @@ Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 Fassung gemäss Ziff. I der V vom 30. Mai 2007 (AS 2007 2425).
 [AS 2001 1686, 2002 3964, 2003 2185 2186]
 
+Cyril
+
 Viktor
 Anatoljevitch
 
 Charles R.
 Richard Ammar
+
+ALLEN
 
 BOUT
 
@@ -237,6 +241,10 @@ BRIGHT
 CHICHAKLI
 
 5
+
+FIRST NAME
+
+LAST NAME
 
 Ammar M. Chichakli
 
@@ -280,18 +288,6 @@ Suite 210 Richardson, Texas
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Fassung gemäss Ziff. I der V des EVD vom 2. Juni 2008, in Kraft seit 17. Juni 2008 (AS 2008 2651).
-
-Cyril
-
-ALLEN
-
-13
-
-FIRST NAME
-
-LAST NAME
-
 Natürliche Personen, gegen die sich die Massnahmen nach Artikel 2 richten
 
 Massnahmen gegenüber Liberia
@@ -308,15 +304,15 @@ positions with several Boutcontrolled companies.
 A certified public accountant
 and certified fraud examiner
 with more than 12 years of
+experience. Richard
+Chichakli is an officer of San
+Air General Trading.
 
 Former Chairman, National
 Patriotic Party.
 Businessman.
 
 DESIGNATION/JUSTIFICATION
-
-Anhang 113
-(Art. 2 Abs. 1)
 
 946.231.16
 
@@ -327,11 +323,15 @@ Randolph
 
 Jenkins
 
+Martin
+
 CISSE
 
 COOPER
 
 DUNBAR
+
+GEORGE
 
 6
 
@@ -370,18 +370,8 @@ valid 01/08/99-30/08/01
 DOB: 24 DEC 1944
 POB: Ganta, Nimba County
 
-Liberian Ordinary Passport:
-0058070
-valid 10/01/00-09/01/05
-Name: Mamadee KAMARA
-DOB: 26 JUL 1946
-POB: Gbarnga, Bound County
-
-Liberian Diplomatic Passport:
-D001548-99
-
-PASSPORT/IDENTIFYING
-INFORMATION
+Ambassador of Liberia to the
+Federal Republic of Nigeria.
 
 Former Managing Director of
 Robertsfield International
@@ -389,30 +379,31 @@ Airport.
 Former Minister of Lands,
 Mines, and Energy.
 
-experience. Richard
-Chichakli is an officer of San
-Air General Trading.
 Former Chief of Presidential
 Protocol.
 Chairman of Mohammad
 Group of Companies.
 
+Liberian Diplomatic Passport:
+D001548-99
+Liberian Ordinary Passport:
+0058070
+valid 10/01/00-09/01/05
+Name: Mamadee KAMARA
+DOB: 26 JUL 1946
+POB: Gbarnga, Bound County
+
 DESIGNATION/JUSTIFICATION
 
+PASSPORT/IDENTIFYING
+INFORMATION
+
 946.231.16
-
-Joseph Wong
-
-Ali
 
 Gus
 
 Leonid
 Yukhimovich
-
-KIIA TAI
-
-KLEILAT
 
 KOUWENHOVEN
 (KOUVENHOVEN)
@@ -425,13 +416,9 @@ MININ
 14 DEC 1947 in
 Odessa, USSR
 
-Reginald B.
-(Senior)
-Baba
+Ali
 
-GOODRIDGE
-(GOODRICH)
-JOBE
+KLEILAT
 
 BLAVSTEIN,
 BLYUVSHTEIN,
@@ -443,36 +430,18 @@ BLYUFSHTEIN
 Beirut
 15 SEPT 1942
 
-Myrtle
+Joseph Wong
 
-GIBSON
+KIIA TAI
+
+(10 JUL NK)
 
 (18 OCT 1946)
 
-1959
-
-11 NOV 1952
-
-03 NOV 1952
-
-Martin
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-GEORGE
-
-ALIAS
-
-FIRST NAME
-
-LAST NAME
-
-Massnahmen gegenüber Liberia
-
 Forged German Passports:
 5280007248D
+18106739D
+(MININ)
 
 Bolivian Passport: 65118
 
@@ -481,9 +450,6 @@ Nationality: Israel
 Nationality: Lebanon
 
 Nationality: The Gambia
-
-PASSPORT/IDENTIFYING
-INFORMATION
 
 Owner of Exotic Tropical
 Timber Enterprises.
@@ -501,17 +467,47 @@ Executive of the Oriental
 Timber Company.
 Businessman.
 
-Ambassador of Liberia to the
-Federal Republic of Nigeria.
+11 NOV 1952
+1959
+
+Reginald B.
+(Senior)
+Baba
+
+GOODRIDGE
+(GOODRICH)
+JOBE
+
+DESIGNATION/JUSTIFICATION
+
 Ex-Senator. Advisor to
 former Liberian President
 Charles Taylor.
 Former Minister for Culture,
 Information and Tourism.
 
-DESIGNATION/JUSTIFICATION
+PASSPORT/IDENTIFYING
+INFORMATION
 
 946.231.16
+
+03 NOV 1952
+
+Myrtle
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+GIBSON
+
+ALIAS
+
+FIRST NAME
+
+LAST NAME
+
+Massnahmen gegenüber Liberia
 
 Valeriy
 
@@ -532,24 +528,29 @@ NAIDO, Valerii
 BRESLAN, Wulf
 (DOB: 10 JUL NK)
 
-POPILO-VESKI
-POPILOVESKI
-(POPELA/POPELO)
-Vladimir Abramovich
-(DOB: 18 OCT 1946)
-
-KERLER, Vladamir
-(Vladimir) Abramovich
-(DOB: 18 OCT 1946)
-
-ALIAS
-
 10 August 1957
 Citizenship:
 Ukrainian
 c/o CET Aviation, P.O. Box
 932-20C, Ajman,
 UAE
+
+(14 DEC 1947)
+
+KERLER, Vladamir
+(Vladimir) Abramovich
+(DOB: 18 OCT 1946)
+POPILO-VESKI
+POPILOVESKI
+(POPELA/POPELO)
+Vladimir Abramovich
+(DOB: 18 OCT 1946)
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+ALIAS
 
 AC251295, KC024178
 (Ukrainian)
@@ -565,18 +566,8 @@ Russian Passport: KI0861177
 
 Greek Passport: no details
 
-18106739D
-(MININ)
-
-(10 JUL NK)
-(14 DEC 1947)
-
 PASSPORT/IDENTIFYING
 INFORMATION
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
 
 A former pilot for Viktor
 Bout and one of the directors
@@ -588,6 +579,9 @@ firms as CET Aviation’s
 Chief Executive Officer. CET
 is a holding company Viktor
 Bout organized to incorporate
+two of his firms: Centrafrican
+Airlines and San Air General
+Trading.
 
 DESIGNATION/JUSTIFICATION
 
@@ -661,9 +655,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-two of his firms: Centrafrican
-Airlines and San Air General
-Trading.
 Businessman. Former Deputy
 Commissioner of the Bureau
 of Maritime Affairs.
@@ -862,8 +853,6 @@ AIRBAS TRANSPORTATION FZE
 
 12
 
-ATC, Ltd
-
 Air Zori
 Air Zori, Ltd.
 
@@ -888,8 +877,6 @@ ABIDJAN FREIGHT
 AIR CESS
 
 COMPANY NAME
-
-Gibraltar, U.K.
 
 54 G.M. Dimitrov Blvd., BG-1125,
 Sofia, Bulgaria
@@ -916,7 +903,6 @@ attorney for all transactions. According
 to a UN report, payments for Airbas
 are made to the accounts of Irbis, a
 Viktor Bout company.
-According to the UN, ATC, Ltd. is a
 
 Company set up by Sanjivan Ruprah
 Air Cess is the only firm in Viktor
@@ -924,10 +910,11 @@ Bout’s network that ever officially
 listed him as its head. In Swaziland,
 Viktor Bout entered into a joint
 venture with a South African company
-to form Air Pass. Air Cess had 90
-percent ownership of this joint venture. Records show that Viktor Bout
-owned 90 percent of the shares of Air
-Pass. According to NGO reporting,
+to form Air Pass. Air Cess had
+90 percent ownership of this joint
+venture. Records show that Viktor
+Bout owned 90 percent of the shares of
+Air Pass. According to NGO reporting,
 Viktor Bout transferred daily operational control of Air Cess to his brother,
 Sergei Bout, some time during the
 1990s. This entity can thus be considered to be owned or controlled by either
@@ -941,8 +928,6 @@ Unternehmen und Organisationen, gegen die sich die Massnahmen nach Artikel 2 ric
 
 Aussenhandel
 
-13
-
 P.O. Box 2760, Bangui, Central
 African Republic
 c/o Transavia Travel Agency, P.O.
@@ -953,6 +938,12 @@ Ras-al-Khaimah, UAE
 
 CENTRAFRICAN AIRLINES
 
+13
+
+Democratic Republic of the Congo
+
+BUSINESS AIR SERVICES
+
 Centrafricain Airlines
 Central African Airways
 Central African Air
@@ -960,20 +951,21 @@ Central African Airlines
 
 Democratic Republic of the Congo
 
-BUSINESS AIR SERVICES
+BUKAVU AVIATION TRANSPORT
 
 ADDRESS
 
-Democratic Republic of the Congo
+Gibraltar, U.K.
 
 ALIAS
 
-BUKAVU AVIATION TRANSPORT
+ATC, Ltd
 
 COMPANY NAME
 
 Massnahmen gegenüber Liberia
 
+According to the UN, ATC, Ltd. is a
 Viktor Bout-controlled firm and is a
 major shareholder in one of Viktor
 Bout’s companies, Centrafrican
@@ -1219,7 +1211,7 @@ Chief Financial Officer, as the sole
 director of this firm. Richard Chichakli
 identified himself in a 2004 filling as
 the firm’s president. The company is
-located at the same address in Ri-
+located at the same address in
 
 DESIGNATION/JUSTIFICATION
 
@@ -1288,7 +1280,8 @@ Air is owned by Viktor Bout and
 controlled by Viktor Bout, Serguei
 Denissenko and Richard Chichakli.
 
-chardson, Texas as Richard Chichakli’s accounting firm.
+Richardson, Texas as Richard
+Chichakli’s accounting firm.
 
 DESIGNATION/JUSTIFICATION
 
@@ -1406,7 +1399,7 @@ DESIGNATION/JUSTIFICATION
 
 20
 
-14
+13
 
 29 AUG 1948
 29 March 1959
@@ -1439,7 +1432,7 @@ USA
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Fassung gemäss Ziff. I der V des EVD vom 2. Juni 2008, in Kraft seit 17. Juni 2008 (AS 2008 2651).
+Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 8. Juli 2008 (AS 2008 3187).
 
 Ammar M.
 Chichakli
@@ -1490,7 +1483,7 @@ decade. The UN identified
 Richard Chichakli as Viktor
 Bout’s Chief Financial Manager.
 Senior positions with several
-Bout-controlled companies. A
+Bout-controlled companies.
 
 Businessman.
 
@@ -1499,7 +1492,7 @@ Patriotic Party.
 
 DESIGNATION/JUSTIFICATION
 
-Anhang 214
+Anhang 213
 (Art. 6 Abs. 1)
 
 946.231.16
@@ -1563,7 +1556,7 @@ Protocol. Chairman of
 Mohammad Group of
 Companies.
 
-certified public accountant and
+A certified public accountant and
 certified fraud examiner with
 more than 12 years of
 experience. Richard Chichakli is
@@ -1593,7 +1586,6 @@ DENNIS
 
 Adolphus Saye
 (General)
-Montgomery
 Orhan
 
 Belle
@@ -1601,7 +1593,6 @@ Jenkins
 
 DOLO
 
-DOLO
 DRAGAS
 
 DUNBAR
@@ -1904,7 +1895,8 @@ DESIGNATION/JUSTIFICATION
 946.231.16
 
 10 August 1957
-Citizenship: Ukrainian
+Citizenship:
+Ukrainian
 
 Valeriy
 
@@ -2278,7 +2270,8 @@ POB: Tiaplay, Nimba
 County
 
 Former head of the Special
-Security Unit in Liberia. ExDirector, Special Security
+Security Unit in Liberia.
+Ex-Director, Special Security
 Services.
 
 Ex-Commissioner of Maritime
