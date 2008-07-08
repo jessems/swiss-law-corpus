@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20061108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20061108-de-pdf-a.pdf"
+version: "2008-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20080709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20080709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 3. Januar 2007)
+(Stand am 10. September 2008)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -1609,7 +1609,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Landwirtschaft
 
-Geltungsbereich am 8. November 20065
+Geltungsbereich am 10. September 20085
 Vertragsstaaten
 
 Ratifikation
@@ -1626,6 +1626,8 @@ Belgien
 Belize
 Benin
 Bolivien
+Bosnien und Herzegowina
+Botsuana*
 Brasilien
 Bulgarien
 Burkina Faso
@@ -1650,13 +1652,11 @@ Finnland
 Frankreich
 Gabun
 Gambia
+Georgien
 Ghana
 Griechenland
 Guinea
-Indien
-Iran
-Irland
-Italien
+Guinea-Bissau
 
 7. Februar
 2003 B
@@ -1674,6 +1674,10 @@ Italien
 5. Januar
 2004
 18. Dezember 2003 B
+19. März
+2007 B
+5. Februar
+2008 B
 16. Juni
 2004
 25. Juli
@@ -1723,6 +1727,10 @@ Italien
 2004
 17. März
 2004
+17. Juni
+2007
+5. Mai
+2008
 14. September 2004
 24. Februar
 2004
@@ -1764,18 +1772,14 @@ Italien
 18. Dezember 2003 B
 26. Februar
 2002 B
+27. Februar
+2007 B
 30. Mai
 2003
 23. Dezember 2003
 7. September 2000 B
-24. Mai
-2005 B
-26. August
-2004
-10. Juni
-2005 B
-27. August
-2002
+12. Juni
+2008
 
 24. Februar
 2004
@@ -1786,25 +1790,22 @@ Italien
 2004
 24. Februar
 2004
+28. Mai
+2007
 24. Februar
 2004
 22. März
 2004
 24. Februar
 2004
-22. August
-2005
-24. November 2004
-8. September 2005
-24. Februar
-2004
+10. September 2008
 
 5
 
 32
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.916.21
 
@@ -1817,6 +1818,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guyana
+Indien
+Iran
+Irland
+Italien
 Jamaika
 Japan
 Jemen
@@ -1824,6 +1830,7 @@ Jordanien
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Katar
 Kenia
 Kirgisistan
@@ -1831,8 +1838,12 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
+Kroatien
+Kuba
 Kuwait
+Lesotho
 Lettland
+Libanon
 Liberia
 Libyen
 Liechtenstein
@@ -1849,20 +1860,20 @@ Mexiko
 Moldau*
 Mongolei
 Namibia
+Nepal
 Neuseelandb
 Niederlandec
-Niger
-Nigeria
-Norwegen*
-Oman
-Österreich*
-Pakistan
-Panama
-Paraguay
-Peru
-Philippinen
-Polen
 
+25. Juni
+2007 B
+24. Mai
+2005 B
+26. August
+2004
+10. Juni
+2005 B
+27. August
+2002
 20. August
 2002 B
 15. Juni
@@ -1877,6 +1888,7 @@ Polen
 2002 B
 1. März
 2006 B
+1. November 2007 B
 10. Dezember 2004 B
 3. Februar
 2005
@@ -1890,10 +1902,16 @@ Polen
 2004 B
 11. August
 2003
+16. November 2007 B
+22. Februar
+2008
 12. Mai
 2006
+30. Mai
+2008 B
 23. April
 2003 B
+13. November 2006 B
 22. September 2004 B
 9. Juli
 2002 B
@@ -1923,30 +1941,20 @@ Polen
 2001
 24. Juni
 2005
+9. Februar
+2007 B
 23. September 2003
 20. April
 2000
-16. Februar
-2006 B
-28. Juni
-2001 B
-25. Oktober
-2001
-31. Januar
-2000 B
-27. August
-2002
-14. Juli
-2005
-18. August
-2000
-18. August
-2003
-14. September 2005
-31. Juli
-2006
-14. September 2005 B
 
+29. August
+2007
+22. August
+2005
+24. November 2004
+8. September 2005
+24. Februar
+2004
 24. Februar
 2004
 13. September 2004
@@ -1960,6 +1968,8 @@ Polen
 2004
 30. Mai
 2006
+30. Januar
+2008
 10. März
 2005
 4. Mai
@@ -1974,10 +1984,18 @@ Polen
 2004
 24. Februar
 2004
+14. Februar
+2008
+22. Mai
+2008
 10. August
 2006
+28. August
+2008
 24. Februar
 2004
+11. Februar
+2007
 21. Dezember 2004
 24. Februar
 2004
@@ -2005,30 +2023,12 @@ Polen
 24. Februar
 2004
 22. September 2005
+10. Mai
+2007
 24. Februar
 2004
 24. Februar
 2004
-17. Mai
-2006
-24. Februar
-2004
-24. Februar
-2004
-24. Februar
-2004
-24. Februar
-2004
-12. Oktober
-2005
-24. Februar
-2004
-24. Februar
-2004
-13. Dezember 2005
-29. Oktober
-2006
-13. Dezember 2005
 33
 
 0.916.21
@@ -2042,6 +2042,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niger
+Nigeria
+Norwegen*
+Oman
+Österreich*
+Pakistan
+Panama
+Paraguay
+Peru
+Philippinen
+Polen
 Portugal
 Ruanda
 Rumänien
@@ -2051,6 +2062,7 @@ Schweden
 Schweiz
 Senegal
 Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -2069,8 +2081,28 @@ Uruguay
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
-Zypern
+Vietnam
 
+16. Februar
+2006 B
+28. Juni
+2001 B
+25. Oktober
+2001
+31. Januar
+2000 B
+27. August
+2002
+14. Juli
+2005
+18. August
+2000
+18. August
+2003
+14. September 2005
+31. Juli
+2006
+14. September 2005 B
 16. Februar
 2005
 7. Januar
@@ -2087,6 +2119,8 @@ Zypern
 2001
 24. Mai
 2005 B
+26. Januar
+2007 B
 17. November 1999
 2. März
 2004
@@ -2118,8 +2152,29 @@ Zypern
 10. September 2002 B
 17. Juni
 2004
-17. Dezember 2004
+7. Mai
+2007 B
 
+17. Mai
+2006
+24. Februar
+2004
+24. Februar
+2004
+24. Februar
+2004
+24. Februar
+2004
+12. Oktober
+2005
+24. Februar
+2004
+24. Februar
+2004
+13. Dezember 2005
+29. Oktober
+2006
+13. Dezember 2005
 17. Mai
 2005
 6. April
@@ -2138,6 +2193,8 @@ Zypern
 2004
 22. August
 2005
+26. April
+2007
 24. Februar
 2004
 31. Mai
@@ -2172,8 +2229,27 @@ Zypern
 24. Februar
 2004
 15. September 2004
+5. August
+2007
+
+34
+
+0.916.21
+
+Rotterdamer Übereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Zypern
+
+17. Dezember 2004
+
 17. März
-2005
 
 *
 
@@ -2181,7 +2257,7 @@ a
 b
 c
 
-34
+2005
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -2191,3 +2267,11 @@ Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
+
+35
+
+0.916.21
+
+36
+
+Landwirtschaft
