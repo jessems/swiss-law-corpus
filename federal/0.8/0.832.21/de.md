@@ -4,8 +4,8 @@ sr: "0.832.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/43/540_560_558"
 title: "Internationales Übereinkommen Nr. 18 vom 10. Juni 1925 über die Entschädigung aus Anlass von Berufskrankheiten"
 lang: "de"
-version: "2004-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20040820/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-540_560_558-20040820-de-pdf-a.pdf"
+version: "2008-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20080709/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-540_560_558-20080709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19273
 Ratifikationsurkunde von der Schweiz hinterlegt am 16. November 1927
 In Kraft getreten für die Schweiz am 16. November 1927
 
-(Stand am 26. April 2005)
+(Stand am 9. Juli 2008)
 
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufene
 und hier am 19. Mai 1925 zu ihrer siebenten Tagung versammelte Allgemeine
@@ -83,7 +83,8 @@ der Erkrankungen und Giftstoffe:
 der entsprechenden Gewerbe
 und Verfahren:
 
-Vergiftungen durch Blei, dessen Legierungen und Verbindungen
+Vergiftungen durch Blei, dessen
+Legierungen und Verbindungen
 sowie unmittelbare Folgen dieser
 Vergiftungen.
 
@@ -91,7 +92,8 @@ Behandlung bleihaltiger Erze, einschliesslich bleihaltiger Rückstände
 in Zinkwerken.
 Einschmelzen von altem Zink und Blei
 zu Barren.
-Herstellung von Gegenständen aus geschmolzenem Blei oder bleihaltigen
+Herstellung von Gegenständen aus
+geschmolzenem Blei oder bleihaltigen
 Legierungen.
 Polygraphische Gewerbe.
 Herstellung von Bleiverbindungen.
@@ -127,8 +129,10 @@ die Herstellung von Glühlampen.
 Herstellung von Knallquecksilberzündern.
 Ansteckung durch Milzbrand.
 
-Arbeiten bei milzbrandverseuchten Tieren.
-Behandlung von Tierleichen oder tierischen Abfällen.
+Arbeiten bei milzbrandverseuchten
+Tieren.
+Behandlung von Tierleichen oder
+tierischen Abfällen.
 Ein- und Ausladen sowie Beförderung
 solcher Waren.
 
@@ -187,19 +191,20 @@ BVers am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
 
 Entschädigung aus Anlass von Berufskrankheiten
 
-Geltungsbereich am 20. August 2004
+Geltungsbereich am 9. Juli 20086
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Algerien
 Angola
 Argentinien
+Armenien
 Australien
 Norfolk-Insela
 Bangladesch
@@ -234,10 +239,6 @@ Italien
 Japan
 Kolumbien
 Komoren
-Kongo (Kinshasa)
-Kroatien
-Kuba
-Lettland
 
 10. Mai
 1960
@@ -246,6 +247,8 @@ Lettland
 4. Juni
 1976 N
 24. September 1956
+18. Mai
+2006
 22. April
 1959
 8. Februar
@@ -269,6 +272,8 @@ Lettland
 4. Juni
 1976
 24. September 1956
+18. Mai
+2006
 22. April
 1959
 8. Februar
@@ -323,12 +328,6 @@ Lettland
 1933
 23. Oktober
 1978 N
-20. September 1960 N
-8. Oktober
-1991 N
-6. August
-1928
-29. November 1929
 
 20. Dezember 1999
 21. November 1960
@@ -368,12 +367,12 @@ Lettland
 1933
 23. Oktober
 1978
-20. September 1960
-8. Oktober
-1991
-6. August
-1928
-29. November 1929
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 5
 
 0.832.21
@@ -386,13 +385,18 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kongo (Kinshasa)
+Kroatien
+Kuba
+Lettland
 Luxemburg
 Mali
 Marokko
 Mauretanien
 Mazedonien
+Montenegro
 Mosambik
 Myanmar
 Nauru
@@ -403,12 +407,12 @@ Norwegen
 Pakistan
 Papua-Neuguinea
 Polen
-Portugal*
+Portugal
 Ruanda
 Sambia
 São Tomé und Príncipe
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
@@ -419,6 +423,12 @@ Tunesien
 Ungarn
 Zentralafrikanische Republik
 
+20. September 1960 N
+8. Oktober
+1991 N
+6. August
+1928
+29. November 1929
 16. April
 1928
 22. September 1960 N
@@ -426,6 +436,8 @@ Zentralafrikanische Republik
 20. Juni
 1961 N
 17. November 1991 N
+3. Juni
+2006
 6. Juni
 1977
 30. September 1927
@@ -468,6 +480,12 @@ Zentralafrikanische Republik
 9. Juni
 1964
 
+20. September 1960
+8. Oktober
+1991
+6. August
+1928
+29. November 1929
 16. April
 1928
 22. September 1960
@@ -475,6 +493,8 @@ Zentralafrikanische Republik
 20. Juni
 1961
 17. November 1991
+3. Juni
+2006
 6. Juni
 1977
 30. September 1927
@@ -517,12 +537,11 @@ Zentralafrikanische Republik
 9. Juni
 1964
 
-*
 a
-
 b
 
-Erklärung siehe hiernach.
+6
+
 Das Übereink. ist mit Ausnahme der Änderungen vom 9. Okt. 1946 und 26. Juni 1961 auf
 die Norfolk Insel und Macau anwendbar.
 Vom 4. Okt. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
@@ -530,8 +549,3 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bilde
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 13. Juli 1999 ist das Übereink. seit dem 20. Dez. 1999
 auch in der SAR Macau anwendbar.
-
-Erklärung
-Portugal
-Das Übereinkommen gilt nicht für die portugiesischen Kolonien.
-6

@@ -4,8 +4,8 @@ sr: "0.832.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/43/540_560_558"
 title: "Convenzione internazionale n. 18 del 10 giugno 1925 concernente la riparazione dei danni delle malattie professionali"
 lang: "it"
-version: "2004-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20040820/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-540_560_558-20040820-it-pdf-a.pdf"
+version: "2008-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20080709/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-540_560_558-20080709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 9 giugno 19273
 Ratificazione depositata dalla Svizzera il 16 novembre 1927
 Entrata in vigore per la Svizzera il 16 novembre 1927
 
-(Stato 26 aprile 2005)
+(Stato 9 luglio 2008)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -45,7 +45,7 @@ presente Raccolta.
 La Conv. è stata adottata nella settima sessione della Conferenza generale
 dell’Organizzazione internazionale del Lavoro e firmata dal Presidente di questa sessione e
 dal Direttore generale dell’Ufficio internazionale del Lavoro. I singoli Stati sono
-divenuti parte di questa Convenzione solo con il deposito del rispettivo strumento di
+divenuti parte di questa Conv. solo con il deposito del rispettivo strumento di
 ratificazione (art. 4).
 In seguito allo scioglimento della Società delle Nazioni e all’emendamento della
 Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie
@@ -54,7 +54,7 @@ cancelleria affidate in precedenza al Segretario generale della Società delle N
 presente testo si è tenuto conto di queste modificazioni, introdotte dalla Conv. 9 ott. 1946
 (RS 0.822.719.0).
 3
-N. I lett. a del DF del 9 giugno 1927 (CS 14 67).
+N. I lett. a del DF del 9 giu. 1927 (CS 14 67).
 
 1
 
@@ -159,8 +159,8 @@ in cui la sua ratificazione sarà stata registrata all’Ufficio internazionale 
 Art. 5
 Non appena le ratificazioni di due Membri dell’Organizzazione internazionale del
 Lavoro saranno state registrate all’Ufficio internazionale del Lavoro, il Direttore
-generale dell’Ufficio internazionale del Lavoro ne informerà tutti i Membri
-dell’Organizzazione internazionale del Lavoro. Egli notificherà loro pure la registrazione delle ratificazione che gli saranno comunicate più tardi da tutti gli altri Membri
+generale dell’Ufficio internazionale del Lavoro ne informerà tutti i Membri dell’Organizzazione internazionale del Lavoro. Egli notificherà loro pure la registrazione delle
+ratificazione che gli saranno comunicate più tardi da tutti gli altri Membri
 dell’Organizzazione.
 
 3
@@ -196,43 +196,43 @@ I testi francese e inglese della presente Convenzione faranno egualmente stato.
 
 4
 
-Nuovo testo giusta l’art. 1 della conv. n. 116 del 26 giu. 1961, approvata dall’As. fed.
+Nuovo testo giusta l’art. 1 della Conv. n. 116 del 26 giu. 1961, approvata dall’As. fed.
 il 2 ott. 1962 (RU 1962 1413 1411; FF 1962 947).
 
 0.832.21
 
 Riparazione dei danni delle malattie professionali
 
-Campo d’applicazione il 20 agosto 2004
+Campo d'applicazione il 9 luglio 20086
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Algeria
 Angola
 Argentina
+Armenia
 Australia
 Isola di Norfolka
 Austria
 Bangladesh
 Belgio
-Bosnia - Erzegovina
 Benin
+Bosnia e Erzegovina
 Bulgaria
 Burkina Faso
 Burundi
+Ceca, Repubblica
 Cina
-Macaob c
+Macaoa b
 Colombia
 Comore
 Congo (Kinshasa)
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d’Ivoire
 Danimarca
 Isole Faeröer
 Egitto
@@ -249,75 +249,78 @@ Germania
 Giappone
 Gibuti
 Guinea
-Guinea-Bissau
-India
-Iraq
-Italia
-Lettonia
 
 19 ottobre
 4 giugno
 24 settembre
+18 maggio
 22 aprile
 8 febbraio
 29 settembre
 22 giugno
 3 ottobre
-2 giugno
 12 dicembre
+2 giugno
 5 settembre
 21 novembre
 11 marzo
+1° gennaio
 
 1962 S
 1976 S
 1956
+2006
 1959
 1996
 1928
 1972 S
 1927
-1993 S
 1960 S
+1993 S
 1929
 1960 S
 1963 S
+1993 S
 
 19 ottobre
 4 giugno
 24 settembre
+18 maggio
 22 aprile
 8 febbraio
 29 settembre
 22 giugno
 3 ottobre
-2 giugno
 12 dicembre
+2 giugno
 5 settembre
 21 novembre
 11 marzo
+1° gennaio
 
 1962
 1976
 1956
+2006
 1959
 1996
 1928
 1972
 1927
-1993
 1960
+1993
 1929
 1960
 1963
+1993
 
 20 dicembre
 20 giugno
 23 ottobre
 20 settembre
+21 novembre
 8 ottobre
 6 agosto
-21 novembre
 18 giugno
 18 giugno
 10 maggio
@@ -334,19 +337,14 @@ Lettonia
 8 ottobre
 3 agosto
 21 gennaio
-21 febbraio
-30 settembre
-26 novembre
-22 gennaio
-29 novembre
 
 1999
 1933
 1978 S
 1960 S
+1960 S
 1991 S
 1928
-1960 S
 1934
 1934
 1960
@@ -363,19 +361,14 @@ Lettonia
 1928
 1978 S
 1959 S
-1977
-1927
-1938
-1934
-1929
 
 20 dicembre
 20 giugno
 23 ottobre
 20 settembre
+21 novembre
 8 ottobre
 6 agosto
-21 novembre
 18 giugno
 18 giugno
 10 maggio
@@ -392,19 +385,14 @@ Lettonia
 8 ottobre
 3 agosto
 21 gennaio
-21 febbraio
-30 settembre
-26 novembre
-22 gennaio
-29 novembre
 
 1999
 1933
 1978
 1960
+1960
 1991
 1928
-1960
 1934
 1934
 1960
@@ -421,11 +409,14 @@ Lettonia
 1928
 1978
 1959
-1977
-1927
-1938
-1934
-1929
+
+6
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
 5
 
 0.832.21
@@ -438,11 +429,17 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Guinea-Bissau
+India
+Iraq
+Italia
+Lettonia
 Lussemburgo
 Macedonia
 Mali
 Marocco
 Mauritania
+Montenegro
 Mozambico
 Myanmar
 Nauru
@@ -452,27 +449,32 @@ Norvegia
 Pakistan
 Papua Nuova Guinea
 Polonia
-Portogallo*
+Portogallo
 Rep. Centrafricana
-Repubblica Ceca
 Ruanda
-Serbia e Montenegro
+São Tomé e Príncipe
+Serbia
 Siria
 Slovacchia
 Slovenia
 Spagna
 Sri Lanka
 Svizzera
-São Tomé e Príncipe
 Tunisia
 Ungheria
 Zambia
 
+21 febbraio
+30 settembre
+26 novembre
+22 gennaio
+29 novembre
 16 aprile
 17 novembre
 22 settembre
 20 settembre
 20 giugno
+3 giugno
 6 giugno
 30 settembre
 5 settembre
@@ -484,8 +486,8 @@ Zambia
 3 novembre
 27 marzo
 9 giugno
-1° gennaio
 18 settembre
+1° giugno
 24 novembre
 10 maggio
 1° gennaio
@@ -493,20 +495,30 @@ Zambia
 29 settembre
 17 maggio
 16 novembre
-1° giugno
 12 gennaio
 19 aprile
 22 febbraio
 
+a
+b
+
+6
+
 Entrata in vigore
 
+1977
+1927
+1938
+1934
+1929
 1928
 1991 S
 1960 S
 1956
 1961 S
+2006
 1977
-1927
+1927 S
 1968 S
 1934
 1961 S
@@ -516,8 +528,8 @@ Entrata in vigore
 1937
 1929
 1964
-1993 S
 1962 S
+1982
 2000 S
 1960 S
 1993 S
@@ -525,16 +537,21 @@ Entrata in vigore
 1932
 1952
 1927
-1982
 1959
 1928
 1965
 
+21 febbraio
+30 settembre
+26 novembre
+22 gennaio
+29 novembre
 16 aprile
 17 novembre
 22 settembre
 20 settembre
 20 giugno
+3 giugno
 6 giugno
 30 settembre
 5 settembre
@@ -546,25 +563,30 @@ Entrata in vigore
 3 novembre
 27 marzo
 9 giugno
-1° gennaio
 18 settembre
-24 novembre
+1° giugno
+1° aprile
 10 maggio
 1° gennaio
 29 maggio
 29 settembre
 17 maggio
 16 novembre
-1° giugno
 12 gennaio
 19 aprile
 22 febbraio
 
+1977
+1927
+1938
+1934
+1929
 1928
 1991
 1960
 1956
 1961
+2006
 1977
 1927
 1968
@@ -576,32 +598,23 @@ Entrata in vigore
 1937
 1929
 1964
-1993
 1962
-2000
+1982
+1927
 1960
 1993
 1992
 1932
 1952
 1927
-1982
 1959
 1928
 1965
 
-La Conv. è applicabile all’isola di Norfolk, ad eccezione delle modifiche del 9 ott. 1946
-e del 26 giu. 1961.
-b Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
+La Conv. è applicabile all’isola di Norfolk ed a Macao, ad eccezione delle modifiche del
+9 ott. 1946 e del 26 giu. 1961.
+Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
 d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 13 luglio 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-c La Conv. è applicabile a Macao, ad eccezione delle modifiche del 9 ott. 1946 e del
-26 giu. 1961.
-a
-
-Dichiarazione
-Portogallo
-La convenzione non si applica all colonie portoghesi.
-
-6
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.
