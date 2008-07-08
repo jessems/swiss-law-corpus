@@ -4,8 +4,8 @@ sr: "0.832.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/43/540_560_558"
 title: "Convention internationale n<sup>o</sup> 18 du 10 juin 1925 concernant la réparation des maladies professionnelles"
 lang: "fr"
-version: "2004-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20040820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-43-540_560_558-20040820-fr-pdf-a.pdf"
+version: "2008-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/540_560_558/20080709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-43-540_560_558-20080709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 9 juin 19273
 Ratification déposée par la Suisse le 16 novembre 1927
 Entrée en vigueur pour la Suisse le 16 novembre 1927
 
-(Etat le 26 avril 2005)
+(Etat le 9 juillet 2008)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -38,6 +38,10 @@ Art. 1
 1. Tout membre de l’Organisation internationale du Travail ratifiant la présente
 convention s’engage à assurer aux victimes de maladies professionnelles ou à leurs
 ayants droit une réparation basée sur les principes généraux de sa législation nationale concernant la réparation des accidents du travail4.
+2. Le taux de cette réparation ne sera pas inférieur à celui qui prévoit la législation
+nationale pour les dommages résultant d’accidents du travail. Sous réserve de cette
+disposition, chaque membre sera libre, en déterminant dans sa législation nationale
+les conditions réglant le paiement de la réparation des maladies dont il s’agit, et en
 
 RO 43 560 et RS 14 66; FF 1926 I 851
 1
@@ -63,10 +67,6 @@ Voir l’art. 9 de la LAA (RS 832.20) et l’O du DFI du 26 déc. 1960 (RS 832.3
 
 Assurance-accidents
 
-2. Le taux de cette réparation ne sera pas inférieur à celui qui prévoit la législation
-nationale pour les dommages résultant d’accidents du travail. Sous réserve de cette
-disposition, chaque membre sera libre, en déterminant dans sa législation nationale
-les conditions réglant le paiement de la réparation des maladies dont il s’agit, et en
 appliquant à ces maladies sa législation relative à la réparation des accidents du
 travail, d’adopter les modifications et adaptations qui lui sembleraient expédientes.
 Art. 2
@@ -116,19 +116,19 @@ de laboratoire.
 Préparation des matières premières
 pour la chapellerie.
 Dorure au feu.
-
-2
-
-Réparation des maladies professionnelles
-
-0.832.21
 Emploi des pompes à mercure pour la
 fabrication des lampes à
 incandescence.
 Fabrication des amorces au fulminante
 de mercure.
 
+2
+
+Réparation des maladies professionnelles
+
 Infection charbonneuse.
+
+0.832.21
 
 Ouvriers en contact avec des animaux
 charbonneux.
@@ -156,6 +156,11 @@ Art. 6
 Sous réserve des dispositions de l’art. 4, tout membre qui ratifie la présente convention s’engage à appliquer les dispositions des art. 1 et 2 au plus tard le 1er janvier
 1927 et à prendre telles mesures qui seront nécessaires pour rendre effectives ces
 dispositions.
+Art. 7
+Tout membre de l’Organisation internationale du Travail qui ratifie la présente
+convention s’engage à l’appliquer à ses colonies, possessions et protectorats,
+conformément aux dispositions de l’art. 35 de la Constitution de l’Organisation
+internationale du Travail.
 
 3
 
@@ -163,11 +168,6 @@ dispositions.
 
 Assurance-accidents
 
-Art. 7
-Tout membre de l’Organisation internationale du Travail qui ratifie la présente
-convention s’engage à l’appliquer à ses colonies, possessions et protectorats,
-conformément aux dispositions de l’art. 35 de la Constitution de l’Organisation
-internationale du Travail.
 Art. 8
 Tout membre ayant ratifié la présente convention peut la dénoncer, à l’expiration
 d’une période de cinq années après la date de la mise en vigueur initiale de la
@@ -186,26 +186,25 @@ Les textes français et anglais de la présente convention feront foi l’un et 
 
 4
 
-Nouvelle teneur selon l’art. 1 de la Conv. n° 116 du 26 juin 1961, approuvée par
+Nouvelle teneur selon l’art. 1 de la Conv. no 116 du 26 juin 1961, approuvée par
 l’Ass. féd. le 2 oct. 1962 (RO 1962 1404 1403; FF 1962 I 1412).
 
 0.832.21
 
 Réparation des maladies professionnelles
 
-Champ d’application le 20 août 2004
+Champ d'application le 9 juillet 20086
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Algérie
 Allemagne
 Angola
 Argentine
+Arménie
 Australie
 Ile Norfolka
 Autriche
@@ -217,11 +216,11 @@ Bulgarie
 Burkina Faso
 Burundi
 Chine
-Macao a b
+Macaoa b
 Colombie
 Comores
 Congo (Kinshasa)
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 Cuba
 Danemark
@@ -230,8 +229,7 @@ Djibouti
 Egypte
 Espagne
 Finlande
-France
-Comores
+France*
 Guadeloupe
 Guyana (française)
 Martinique
@@ -241,14 +239,12 @@ Réunion
 Saint-Pierre-et-Miquelon
 Guinée
 Guinée-Bissau
-Hongrie
-Inde
-Iraq
 
 19 octobre
 18 septembre
 4 juin
 24 septembre
+18 mai
 22 avril
 8 février
 29 septembre
@@ -264,6 +260,7 @@ Iraq
 1928
 1976 S
 1956
+2006
 1959
 1996
 1928
@@ -279,6 +276,7 @@ Iraq
 18 septembre
 4 juin
 24 septembre
+18 mai
 22 avril
 8 février
 29 septembre
@@ -294,6 +292,7 @@ Iraq
 1928
 1976
 1956
+2006
 1959
 1996
 1928
@@ -319,7 +318,6 @@ Iraq
 29 septembre
 17 septembre
 13 août
-27 novembre
 15 mars
 15 mars
 15 mars
@@ -329,9 +327,6 @@ Iraq
 27 novembre
 21 janvier
 21 février
-19 avril
-30 septembre
-26 novembre
 
 1999
 1933
@@ -347,7 +342,6 @@ Iraq
 1932
 1927
 1931
-1974
 1938
 1938
 1938
@@ -357,9 +351,6 @@ Iraq
 1974
 1959 S
 1977
-1928
-1927
-1938
 
 20 décembre
 20 juin
@@ -375,7 +366,6 @@ Iraq
 29 septembre
 17 septembre
 13 août
-27 novembre
 15 mars
 15 mars
 15 mars
@@ -385,9 +375,6 @@ Iraq
 27 novembre
 21 janvier
 21 février
-19 avril
-30 septembre
-26 novembre
 
 1999
 1933
@@ -403,7 +390,6 @@ Iraq
 1932
 1927
 1931
-1974
 1938
 1938
 1938
@@ -413,9 +399,14 @@ Iraq
 1974
 1959
 1977
-1928
-1927
-1938
+
+6
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 5
 
 0.832.21
@@ -428,6 +419,9 @@ Ratification
 Déclaration de
 succession (S)
 
+Hongrie
+Inde
+Iraq
 Italie
 Japon
 Lettonie
@@ -436,6 +430,7 @@ Macédoine
 Mali
 Maroc
 Mauritanie
+Monténégro
 Mozambique
 Myanmar
 Nauru
@@ -445,12 +440,12 @@ Norvège
 Pakistan
 Papouasie-Nouvelle-Guinée
 Pologne
-Portugal*
+Portugal
 République centrafricaine
 République tchèque
 Rwanda
 Sao Tomé-et-Principe
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Sri Lanka
@@ -459,6 +454,9 @@ Syrie
 Tunisie
 Zambie
 
+19 avril
+30 septembre
+26 novembre
 22 janvier
 8 octobre
 29 novembre
@@ -467,6 +465,7 @@ Zambie
 22 septembre
 20 septembre
 20 juin
+3 juin
 6 juin
 30 septembre
 5 septembre
@@ -490,12 +489,16 @@ Zambie
 12 janvier
 22 février
 
-*
 a
 b
 
+6
+
 Entrée en vigueur
 
+1928
+1927
+1938
 1934
 1928
 1929
@@ -504,8 +507,9 @@ Entrée en vigueur
 1960 S
 1956
 1961 S
+2006
 1977
-1927
+1927 S
 1968 S
 1934
 1961 S
@@ -527,51 +531,9 @@ Entrée en vigueur
 1959
 1965
 
-1934
-1928
-1929
-1928
-1991
-1960
-1956
-1961
-1977
-1927
-1968
-1934
-1961
-1929
-1927
-1976
-1937
-1929
-1964
-1993
-1962
-1982
-2000
-1993
-1992
-1952
-1927
-1960
-1959
-1965
-
-Déclarations, voir ci-après.
-La convention est applicable à l’île Norfolk et à Macao, à l’exception des modifications
-du 9 oct. 1946 et du 26 juin 1961.
-Du 4 oct. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 juillet 1999, la convention est également
-applicable à la RAS Macao à partir du 20 déc. 1999.
-
-Déclarations
-Portugal
-La convention ne s’applique pas aux colonies portugaises.
-6
-
+19 avril
+30 septembre
+26 novembre
 22 janvier
 8 octobre
 29 novembre
@@ -580,6 +542,7 @@ La convention ne s’applique pas aux colonies portugaises.
 22 septembre
 20 septembre
 20 juin
+3 juin
 6 juin
 30 septembre
 5 septembre
@@ -594,7 +557,7 @@ La convention ne s’applique pas aux colonies portugaises.
 1er janvier
 18 septembre
 1er juin
-24 novembre
+1er avril
 1er janvier
 29 mai
 17 mai
@@ -602,3 +565,45 @@ La convention ne s’applique pas aux colonies portugaises.
 10 mai
 12 janvier
 22 février
+
+1928
+1927
+1938
+1934
+1928
+1929
+1928
+1991
+1960
+1956
+1961
+2006
+1977
+1927
+1968
+1934
+1961
+1929
+1927
+1976
+1937
+1929
+1964
+1993
+1962
+1982
+1927
+1993
+1992
+1952
+1927
+1960
+1959
+1965
+
+La convention est applicable à l’île Norfolk et à Macao, à l’exception des modifications
+du 9 oct. 1946 et du 26 juin 1961.
+Du 4 octobre 1999 au 19 décembre 1999, la Convention était applicable à Macao sur la
+base d'une déclaration d'extension territoriale du Portugal. A partir du 20 décembre 1999,
+Macao est devenue une Région administrative spéciale (RAS) de la République populaire
+de Chine. En vertu de la déclaration chinoise du 13 juillet 1999, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999.
