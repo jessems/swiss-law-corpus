@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20061108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20061108-fr-pdf-a.pdf"
+version: "2008-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20080709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20080709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 3 janvier 2007)
+(Etat le 10 septembre 2008)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -1617,7 +1617,7 @@ international. Procédure de consentement préalable
 
 0.916.21
 
-Champ d’application le 8 novembre 20064
+Champ d’application le 10 septembre 20084
 Etats parties
 
 Ratification
@@ -1634,6 +1634,8 @@ Belgique
 Belize
 Bénin
 Bolivie
+Bosnie et Herzégovine
+Botswana*
 Brésil
 Bulgarie
 Burkina Faso
@@ -1652,16 +1654,14 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Côte d’Ivoire
+Croatie
+Cuba
 Danemarka
 Djibouti
 Dominique
 El Salvador
 Emirats arabes unis
 Equateur
-Erythrée
-Espagne
-Estonie*
-Ethiopie
 
 4 septembre
 11 janvier
@@ -1674,6 +1674,8 @@ Ethiopie
 20 avril
 5 janvier
 18 décembre
+19 mars
+5 février
 16 juin
 25 juillet
 11 novembre
@@ -1698,6 +1700,8 @@ Ethiopie
 2005 A
 2004
 2003 A
+2007 A
+2008 A
 2004
 2000 A
 2002
@@ -1722,6 +1726,8 @@ Ethiopie
 19 juillet
 4 avril
 17 mars
+17 juin
+5 mai
 14 septembre
 24 février
 24 février
@@ -1746,6 +1752,8 @@ Ethiopie
 2005
 2004
 2004
+2007
+2008
 2004
 2004
 2004
@@ -1764,63 +1772,55 @@ Ethiopie
 6 février
 11 août
 20 janvier
+16 novembre
+22 février
 15 janvier
 10 novembre
 30 décembre
 8 septembre
 10 septembre
 4 mai
-10 mars
-2 mars
-13 juin
-9 janvier
 
 2006
 2005
 2004 A
 2003
 2004
+2007 A
+2008
 2004
 2004 A
 2005 A
 1999
 2002 A
 2004
-2005 A
-2004
-2006 A
-2003 A
 
 11 octobre
 21 juin
 6 mai
 24 février
 19 avril
+14 février
+22 mai
 14 avril
 8 février
 30 mars
 24 février
 24 février
 2 août
-8 juin
-31 mai
-11 septembre
-24 février
 
 2006
 2005
 2004
 2004
 2004
+2008
+2008
 2004
 2005
 2006
 2004
 2004
-2004
-2005
-2004
-2006
 2004
 
 4
@@ -1828,7 +1828,7 @@ Ethiopie
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html
+(http://www.dfae.admin.ch/traites).
 
 31
 
@@ -1841,14 +1841,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Erythrée
+Espagne
+Estonie*
+Ethiopie
 Finlande
 France
 Gabon
 Gambie
+Géorgie
 Ghana
 Grèce
 Guinée
+Guinée-Bissau
 Guinée équatoriale
+Guyana
 Hongrie
 Iles Cook
 Inde
@@ -1858,10 +1865,13 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Koweït
+Lesotho
 Lettonie
+Liban
 Libéria
 Libye
 Liechtenstein
@@ -1876,25 +1886,22 @@ Maurice
 Mauritanie
 Mexique
 Moldova*
-Mongolie
-Namibie
-Niger
-Nigéria
-Norvège*
-Nouvelle-Zélandeb
-Oman
-Pakistan
-Panama
-Paraguay
 
+10 mars
+2 mars
+13 juin
+9 janvier
 4 juin
 17 février
 18 décembre
 26 février
+27 février
 30 mai
 23 décembre
 7 septembre
+12 juin
 7 février
+25 juin
 31 octobre
 29 juin
 24 mai
@@ -1904,10 +1911,13 @@ Paraguay
 20 août
 15 juin
 22 juillet
+1er novembre
 3 février
 25 mai
 12 mai
+30 mai
 23 avril
+13 novembre
 22 septembre
 9 juillet
 18 juin
@@ -1922,29 +1932,26 @@ Paraguay
 22 juillet
 4 mai
 27 janvier
-8 mars
-24 juin
-16 février
-28 juin
-25 octobre
-23 septembre
-31 janvier
-14 juillet
-18 août
-18 août
 
 32
 
 Entrée en vigueur
 
+2005 A
+2004
+2006 A
+2003 A
 2004
 2004
 2003 A
 2002 A
+2007 A
 2003
 2003
 2000 A
+2008
 2003 A
+2007 A
 2000
 2004 A
 2005 A
@@ -1954,10 +1961,13 @@ Entrée en vigueur
 2002 A
 2004
 2002 A
+2007 A
 2005
 2000
 2006
+2008 A
 2003 A
+2006 A
 2004 A
 2002 A
 2004 A
@@ -1972,25 +1982,22 @@ Entrée en vigueur
 2005
 2005 A
 2005 A
-2001
-2005
-2006 A
-2001 A
-2001
-2003
-2000 A
-2005
-2000
-2003
 
+8 juin
+31 mai
+11 septembre
+24 février
 2 septembre
 17 mai
 17 mars
 24 février
+28 mai
 24 février
 22 mars
 24 février
+10 septembre
 24 février
+29 août
 24 février
 27 septembre
 22 août
@@ -2000,10 +2007,13 @@ Entrée en vigueur
 24 février
 13 septembre
 24 février
+30 janvier
 4 mai
 24 février
 10 août
+28 août
 24 février
+11 février
 21 décembre
 24 février
 16 septembre
@@ -2018,38 +2028,38 @@ Entrée en vigueur
 20 octobre
 2 août
 27 avril
-24 février
-22 septembre
-17 mai
-24 février
-24 février
-24 février
-24 février
-12 octobre
-24 février
-24 février
 
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2005
-2004
-2004
-2004
-2004
 2005
 2004
 2006
 2004
+2004
+2004
+2004
+2004
+2007
+2004
+2004
+2004
+2008
+2004
+2007
+2004
+2004
+2005
+2004
+2005
+2004
+2004
+2004
+2004
+2008
+2005
+2004
+2006
+2008
+2004
+2007
 2004
 2004
 2004
@@ -2064,16 +2074,6 @@ Entrée en vigueur
 2005
 2005
 2005
-2004
-2005
-2006
-2004
-2004
-2004
-2004
-2005
-2004
-2004
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
@@ -2083,6 +2083,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mongolie
+Namibie
+Népal
+Niger
+Nigéria
+Norvège*
+Nouvelle-Zélandeb
+Oman
+Pakistan
+Panama
+Paraguay
 Pays-Basc
 Pérou
 Philippines
@@ -2097,6 +2108,7 @@ Rwanda
 Samoa
 Sénégal
 Singapour
+Slovaquie
 Slovénie
 Soudan
 Sri Lanka
@@ -2110,9 +2122,18 @@ Thaïlande
 Togo
 Ukraine
 Uruguay
-Venezuela
-Yémen
 
+8 mars
+24 juin
+9 février
+16 février
+28 juin
+25 octobre
+23 septembre
+31 janvier
+14 juillet
+18 août
+18 août
 20 avril
 14 septembre
 31 juillet
@@ -2127,6 +2148,7 @@ Yémen
 30 mai
 20 juillet
 24 mai
+26 janvier
 17 novembre
 17 février
 19 janvier
@@ -2140,19 +2162,22 @@ Yémen
 23 juin
 6 décembre
 4 mars
-19 avril
-4 février
-
-*
-
-a
-b
-c
 
 0.916.21
 
 Entrée en vigueur
 
+2001
+2005
+2007 A
+2006 A
+2001 A
+2001
+2003
+2000 A
+2005
+2000
+2003
 2000
 2005
 2006
@@ -2167,6 +2192,7 @@ Entrée en vigueur
 2002 A
 2001
 2005 A
+2007 A
 1999
 2005 A
 2006 A
@@ -2180,9 +2206,18 @@ Entrée en vigueur
 2004
 2002 A
 2003
-2005 A
-2006 A
 
+24 février
+22 septembre
+10 mai
+17 mai
+24 février
+24 février
+24 février
+24 février
+12 octobre
+24 février
+24 février
 24 février
 13 décembre
 29 octobre
@@ -2197,6 +2232,7 @@ Entrée en vigueur
 24 février
 24 février
 22 août
+26 avril
 24 février
 18 mai
 19 avril
@@ -2210,11 +2246,20 @@ Entrée en vigueur
 21 septembre
 24 février
 24 février
-18 juillet
-5 mai
 
 2004
 2005
+2007
+2006
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2005
 2006
 2005
 2005
@@ -2227,6 +2272,7 @@ Entrée en vigueur
 2004
 2004
 2005
+2007
 2004
 2005
 2006
@@ -2240,7 +2286,46 @@ Entrée en vigueur
 2004
 2004
 2004
+
+33
+
+0.916.21
+
+Agriculture
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Venezuela
+Vietnam
+Yémen
+
+19 avril
+7 mai
+4 février
+
+*
+
+a
+b
+c
+
+34
+
+Entrée en vigueur
+
+2005 A
+2007 A
+2006 A
+
+18 juillet
+5 août
+5 mai
+
 2005
+2007
 2006
 
 Réserves et déclarations.
@@ -2252,11 +2337,3 @@ Exclusion territoriale à l’égard des îles Féroé et du Groenland.
 Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le
 Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
 Pour le Royaume en Europe
-
-33
-
-0.916.21
-
-34
-
-Agriculture
