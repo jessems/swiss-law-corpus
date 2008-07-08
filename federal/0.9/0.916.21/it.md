@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20061108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20061108-it-pdf-a.pdf"
+version: "2008-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20080709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20080709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 3 gennaio 2007)
+(Stato 10 settembre 2008)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -107,7 +107,7 @@ precedente, mediante un atto normativo definitivo, per motivi sanitari o
 ambientali. Comprende qualsiasi prodotto chimico cui sia stata rifiutata
 l’approvazione all’immissione sul mercato o che sia stato ritirato dal fabbricante, sia dal mercato interno, sia da ogni ulteriore esame nell’ambito della procedura nazionale di approvazione, ove sia chiaramente dimostrato che tali provvedimenti sono stati presi al fine di proteggere la salute umana o l’ambiente;
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 
@@ -254,7 +254,7 @@ Segretariato avvisa in merito la Parte che ha trasmesso la notifica.
 
 4
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 
@@ -357,7 +357,7 @@ dall’allegato III e ha approvato il relativo documento orientativo, il Segreta
 informa immediatamente tutte le Parti.
 6
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 Art. 10
 
@@ -489,7 +489,7 @@ b.
 si tratti di un prodotto chimico di cui sia comprovato che è già stato utilizzato o importato precedentemente nella Parte importatrice e il cui impiego non
 è stato vietato da alcun atto normativo;
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 c.
 
@@ -630,7 +630,7 @@ c.
 
 la data di scadenza del prodotto chimico;
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 
@@ -764,7 +764,7 @@ b.
 la Conferenza delle Parti delibera sullo statuto, sull’organizzazione e sul
 funzionamento del comitato;
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 c.
 
@@ -892,7 +892,7 @@ ai firmatari della presente Convenzione e, per informazione, al depositario.
 della presente Convenzione. Qualora, nonostante gli sforzi compiuti, l’unanimità
 14
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 
@@ -1017,7 +1017,7 @@ sostanziale del proprio ambito di competenza.
 
 16
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 Art. 26
 
@@ -1144,7 +1144,7 @@ specificando per ciascuna categoria:
 1. l’impiego o gli impieghi vietati dall’atto normativo definitivo,
 2. l’impiego o gli impieghi che rimangono ammessi,
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 3.
 
@@ -1218,7 +1218,7 @@ d.
 tenere conto del fatto che l’uso illecito intenzionale di un prodotto chimico
 non rappresenta di per sé motivo sufficiente per includere il prodotto nell’allegato III.
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 Allegato III3
@@ -1315,7 +1315,7 @@ g.
 
 altri formulati dell’antiparassitario considerato e gli incidenti da essi occasionati;
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 
@@ -1412,7 +1412,7 @@ importatrice.
 
 24
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 Allegato VI4
@@ -1500,7 +1500,7 @@ previo consenso del tribunale.
 
 26
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 
@@ -1567,7 +1567,7 @@ membri.
 
 28
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 0.916.21
 
@@ -1588,7 +1588,7 @@ ne fornisce un estratto finale alle Parti.
 
 Agricoltura
 
-Campo d’applicazione l’8 novembre 20065
+Campo d'applicazione il 10 settembre 20085
 Stati partecipanti
 
 Ratifica
@@ -1603,6 +1603,8 @@ Belgio
 Belize
 Benin
 Bolivia
+Bosnia e Erzegovina
+Botswana*
 Brasile
 Bulgaria
 Burkina Faso
@@ -1621,19 +1623,15 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
-Côte d’Ivoire
+Côte d'Ivoire
+Croazia
+Cuba
 Danimarcaa
 Dominica
 Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
-Eritrea
-Estonia*
-Etiopia
-Filippine
-Finlandia
-Francia
 
 7 settembre
 11 giugno
@@ -1644,6 +1642,8 @@ Francia
 20 aprile
 5 gennaio
 18 dicembre
+19 marzo
+5 febbraio
 16 giugno
 25 luglio
 11 novembre
@@ -1663,18 +1663,14 @@ Francia
 6 febbraio
 11 agosto
 20 gennaio
+16 novembre
+22 febbraio
 15 gennaio
 30 dicembre
 24 marzo
 4 maggio
 8 settembre
 10 settembre
-10 marzo
-13 giugno
-9 gennaio
-31 luglio
-4 giugno
-17 febbraio
 
 5
 
@@ -1691,6 +1687,8 @@ Entrata in vigore
 2005 A
 2004
 2003 A
+2007 A
+2008 A
 2004
 2000 A
 2002
@@ -1710,18 +1708,14 @@ Entrata in vigore
 2004 A
 2003
 2004
+2007 A
+2008
 2004
 2005 A
 2006 A
 2004
 1999
 2002 A
-2005 A
-2006 A
-2003 A
-2006
-2004
-2004
 
 24 febbraio
 9 settembre
@@ -1732,6 +1726,8 @@ Entrata in vigore
 19 luglio
 4 aprile
 17 marzo
+17 giugno
+5 maggio
 14 settembre
 24 febbraio
 24 febbraio
@@ -1751,21 +1747,17 @@ Entrata in vigore
 6 maggio
 24 febbraio
 19 aprile
+14 febbraio
+22 maggio
 14 aprile
 30 marzo
 22 giugno
 2 agosto
 24 febbraio
 24 febbraio
-8 giugno
-11 settembre
-24 febbraio
-29 ottobre
-2 settembre
-17 maggio
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 2004
 2004
@@ -1776,6 +1768,8 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 2005
 2004
 2004
+2007
+2008
 2004
 2004
 2004
@@ -1795,30 +1789,33 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 2004
 2004
 2004
+2008
+2008
 2004
 2006
 2006
 2004
-2004
-2004
-2005
-2006
-2004
-2006
 2004
 2004
 
 0.916.21
 
-Prodotti pericolosi nel commercio internazionale – Conv. di Rotterdam
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Eritrea
+Estonia*
+Etiopia
+Filippine
+Finlandia
+Francia
 Gabon
 Gambia
+Georgia
 Germania
 Ghana
 Giamaica
@@ -1828,16 +1825,21 @@ Giordania
 Grecia
 Guinea
 Guinea equatoriale
+Guinea-Bissau
+Guyana
 India
 Iran
 Irlanda
 Isole Cook
 Isole Marshall
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kuwait
+Lesotho
 Lettonia
+Libano
 Liberia
 Libia
 Liechtenstein
@@ -1848,23 +1850,16 @@ Malaysia
 Maldive
 Mali
 Mauritania
-Maurizio
-Messico
-Moldova*
-Mongolia
-Namibia
-Niger
-Nigeria
-Norvegia*
-Nuova Zelandab
-Oman
-Paesi Bassic
-Pakistan
-Panama
-Paraguay
 
+10 marzo
+13 giugno
+9 gennaio
+31 luglio
+4 giugno
+17 febbraio
 18 dicembre
 26 febbraio
+27 febbraio
 11 gennaio
 30 maggio
 20 agosto
@@ -1874,16 +1869,21 @@ Paraguay
 23 dicembre
 7 settembre
 7 febbraio
+12 giugno
+25 giugno
 24 maggio
 26 agosto
 10 giugno
 29 giugno
 27 gennaio
 27 agosto
+1° novembre
 3 febbraio
 25 maggio
 12 maggio
+30 maggio
 23 aprile
+13 novembre
 22 settembre
 9 luglio
 18 giugno
@@ -1894,25 +1894,18 @@ Paraguay
 17 ottobre
 5 giugno
 22 luglio
-5 agosto
-4 maggio
-27 gennaio
-8 marzo
-24 giugno
-16 febbraio
-28 giugno
-25 ottobre
-23 settembre
-31 gennaio
-20 aprile
-14 luglio
-18 agosto
-18 agosto
 
 Entrata in vigore
 
+2005 A
+2006 A
+2003 A
+2006
+2004
+2004
 2003 A
 2002 A
+2007 A
 2001
 2003
 2002 A
@@ -1922,16 +1915,21 @@ Entrata in vigore
 2003
 2000 A
 2003 A
+2008
+2007 A
 2005 A
 2004
 2005 A
 2004 A
 2003 A
 2002
+2007 A
 2005
 2000
 2006
+2008 A
 2003 A
+2006 A
 2004 A
 2002 A
 2004 A
@@ -1942,23 +1940,16 @@ Entrata in vigore
 2006 A
 2003
 2005
-2005 A
-2005 A
-2005 A
-2001
-2005
-2006 A
-2001 A
-2001
-2003
-2000 A
-2000
-2005
-2000
-2003
 
+8 giugno
+11 settembre
+24 febbraio
+29 ottobre
+2 settembre
+17 maggio
 17 marzo
 24 febbraio
+28 maggio
 24 febbraio
 24 febbraio
 24 febbraio
@@ -1968,16 +1959,21 @@ Entrata in vigore
 22 marzo
 24 febbraio
 24 febbraio
+10 settembre
+29 agosto
 22 agosto
 24 novembre
 8 settembre
 27 settembre
 24 febbraio
 24 febbraio
+30 gennaio
 4 maggio
 24 febbraio
 10 agosto
+28 agosto
 24 febbraio
+11 febbraio
 21 dicembre
 24 febbraio
 16 settembre
@@ -1988,42 +1984,40 @@ Entrata in vigore
 15 gennaio
 24 febbraio
 20 ottobre
-3 novembre
-2 agosto
-27 aprile
-24 febbraio
-22 settembre
-17 maggio
-24 febbraio
-24 febbraio
-24 febbraio
-24 febbraio
-24 febbraio
-12 ottobre
-24 febbraio
-24 febbraio
 
-2004
-2004
-2004
-2004
-2004
-2004
 2005
-2004
-2004
-2004
-2004
-2005
-2004
-2005
-2004
-2004
-2004
-2005
+2006
 2004
 2006
 2004
+2004
+2004
+2004
+2007
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2008
+2007
+2005
+2004
+2005
+2004
+2004
+2004
+2008
+2005
+2004
+2006
+2008
+2004
+2007
 2004
 2004
 2004
@@ -2034,20 +2028,7 @@ Entrata in vigore
 2007
 2004
 2005
-2005
-2005
-2005
-2004
-2005
-2006
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
+
 31
 
 0.916.21
@@ -2059,6 +2040,21 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Maurizio
+Messico
+Moldova*
+Mongolia
+Namibia
+Nepal
+Niger
+Nigeria
+Norvegia*
+Nuova Zelandab
+Oman
+Paesi Bassic
+Pakistan
+Panama
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -2070,6 +2066,7 @@ Samoa
 Senegal
 Singapore
 Siria*
+Slovacchia
 Slovenia
 Spagna
 Sri Lanka
@@ -2085,8 +2082,22 @@ Ucraina
 Ungheria
 Uruguay
 Venezuela
-Yemen
 
+5 agosto
+4 maggio
+27 gennaio
+8 marzo
+24 giugno
+9 febbraio
+16 febbraio
+28 giugno
+25 ottobre
+23 settembre
+31 gennaio
+20 aprile
+14 luglio
+18 agosto
+18 agosto
 14 settembre
 14 settembre
 16 febbraio
@@ -2098,6 +2109,7 @@ Yemen
 20 luglio
 24 maggio
 24 settembre
+26 gennaio
 17 novembre
 2 marzo
 19 gennaio
@@ -2113,18 +2125,26 @@ Yemen
 31 ottobre
 4 marzo
 19 aprile
-4 febbraio
-
-*
-
-a
-b
-c
 
 32
 
 Entrata in vigore
 
+2005 A
+2005 A
+2005 A
+2001
+2005
+2007 A
+2006 A
+2001 A
+2001
+2003
+2000 A
+2000
+2005
+2000
+2003
 2005
 2005 A
 2005
@@ -2136,6 +2156,7 @@ Entrata in vigore
 2001
 2005 A
 2003
+2007 A
 1999
 2004
 2006 A
@@ -2151,8 +2172,22 @@ Entrata in vigore
 2000
 2003
 2005 A
-2006 A
 
+3 novembre
+2 agosto
+27 aprile
+24 febbraio
+22 settembre
+10 maggio
+17 maggio
+24 febbraio
+24 febbraio
+24 febbraio
+24 febbraio
+24 febbraio
+12 ottobre
+24 febbraio
+24 febbraio
 13 dicembre
 13 dicembre
 17 maggio
@@ -2164,6 +2199,7 @@ Entrata in vigore
 24 febbraio
 22 agosto
 24 febbraio
+26 aprile
 24 febbraio
 31 maggio
 19 aprile
@@ -2179,11 +2215,25 @@ Entrata in vigore
 24 febbraio
 24 febbraio
 18 luglio
-5 maggio
 
 2005
 2005
 2005
+2004
+2005
+2007
+2006
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2005
+2005
 2005
 2004
 2004
@@ -2192,6 +2242,7 @@ Entrata in vigore
 2004
 2005
 2004
+2007
 2004
 2004
 2006
@@ -2207,15 +2258,52 @@ Entrata in vigore
 2004
 2004
 2005
+
+0.916.21
+
+Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Vietnam
+Yemen
+
+7 maggio
+4 febbraio
+
+*
+
+a
+b
+c
+
+Entrata in vigore
+
+2007 A
+2006 A
+
+5 agosto
+5 maggio
+
+2007
 2006
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet
-dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Esclusione territoriale nei confronti delle Isole Feroë e della Groenlandia.
-Esclusione territoriale; la presente ratifica non include le Isole Tokelau fintanto che il
-Governo della Nuova Zelanda non avrà depositato una dichiarazione a tale effetto.
+La Conv. non vale il Tokelau.
 Per il Regno in Europa.
+
+33
+
+0.916.21
+
+34
+
+Agricoltura
