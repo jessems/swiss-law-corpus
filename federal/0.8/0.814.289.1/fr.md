@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocole de 1973 du 2 novembre 1973 sur l'intervention en haute mer en cas de pollution par des substances autres que les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2007-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20070718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20070718-fr-pdf-a.pdf"
+version: "2008-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20080710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20080710-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 14 mars 1988
 
-(Etat le 18 juillet 2007)
+(Etat le 14 août 2008)
 
 Les Parties au présent protocole,
 étant parties à la Convention internationale sur l’intervention en haute mer en cas
@@ -181,7 +181,7 @@ en transmet une copie conforme au Secrétariat des Nations Unies en vue de son e
 Art. XI
 Le présent Protocole est établi en un seul exemplaire en langues anglaise, espagnole,
 française et russe, les quatre textes faisant également foi.
-En foi de quo,i les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 Fait à Londres ce deux novembre mil neuf cent soixante-treize.
 (Suivent les signatures)
 
@@ -195,7 +195,7 @@ RS 0.120
 
 Protection de l'équilibre écologique
 
-Champ d'application le 18 juillet 20075
+Champ d’application le 14 août 20085
 Etats parties
 
 Ratification
@@ -209,6 +209,8 @@ Australie*
 Bahamas
 Barbade
 Belgique
+Brésil
+Bulgarie
 Chili
 Chine
 Hong Konga
@@ -216,6 +218,7 @@ Croatie
 Danemark
 Egypte
 Espagne
+Estonie
 Etats-Unis
 Finlande
 France*
@@ -232,15 +235,12 @@ Maurice
 Mauritanie
 Mexique
 Monaco
+Monténégro
 Namibie
 Nicaragua
 Norvège
 Oman
 Pakistan
-Pays-Bas
-Antilles néerlandaises
-Arubab
-Pologne
 
 25 septembre
 21 août
@@ -248,6 +248,8 @@ Pologne
 5 mars
 6 mai
 9 septembre
+18 janvier
+21 novembre
 28 février
 23 février
 5 juin
@@ -255,6 +257,7 @@ Pologne
 9 mai
 3 février
 14 mars
+16 mai
 7 septembre
 4 août
 31 décembre
@@ -271,15 +274,12 @@ Pologne
 24 novembre
 11 avril
 31 mars
+3 juin
 12 mars
 15 novembre
 15 juillet
 24 janvier
 13 janvier
-10 septembre
-10 septembre
-24 décembre
-10 juillet
 
 5
 
@@ -293,6 +293,8 @@ Entrée en vigueur
 1981 A
 1994 A
 1982 A
+2008 A
+2006 A
 1995 A
 1990 A
 1997
@@ -300,6 +302,7 @@ Entrée en vigueur
 1983
 1989 A
 1994 A
+2008 A
 1978
 1986 A
 1985 A
@@ -316,15 +319,12 @@ Entrée en vigueur
 1997 A
 1980 A
 2005 A
+2006 S
 2004 A
 1994 A
 1980 A
 1985 A
 1995 A
-1980
-1980
-1985
-1981
 
 24 décembre
 19 novembre
@@ -332,6 +332,8 @@ Entrée en vigueur
 30 mars
 4 août
 30 mars
+17 avril
+19 février
 29 mai
 24 mai
 1er juillet
@@ -339,6 +341,7 @@ Entrée en vigueur
 7 août
 4 mai
 12 juin
+14 août
 30 mars
 2 novembre
 31 mars
@@ -355,15 +358,12 @@ Entrée en vigueur
 22 février
 30 mars
 29 juin
+3 juin
 10 juin
 13 février
 30 mars
 24 avril
 13 avril
-30 mars
-30 mars
-1er janvier
-30 mars
 
 1997
 1985
@@ -371,6 +371,8 @@ Entrée en vigueur
 1983
 1994
 1983
+2008
+2007
 1995
 1990
 1997
@@ -378,6 +380,7 @@ Entrée en vigueur
 1983
 1989
 1994
+2008
 1983
 1986
 1986
@@ -394,18 +397,15 @@ Entrée en vigueur
 1998
 1983
 2005
+2006
 2004
 1995
 1983
 1985
 1995
-1983
-1983
-1986
-1983
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.814.289.1
 
@@ -418,6 +418,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pays-Bas
+10 septembre
+Antilles néerlandaises
+10 septembre
+Arubab
+24 décembre
+Pologne
+10 juillet
 Portugal
 8 juillet
 Royaume-Uni
@@ -433,10 +441,12 @@ Ile de Man
 Iles Cayman
 9 septembre
 Iles Falkland et dépendances
-(Géorgie du Sud et îles Sandwich du Sud)
+(Géorgie du Sud et îles
+Sandwich du Sud)
 9 septembre
-Iles Pitcairn (Ducie, Oeno, Hen9 septembre
-derson et Pitcairn)
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+9 septembre
 Iles Turques et Caïques
 9 septembre
 Iles Vierges britanniques
@@ -444,7 +454,8 @@ Iles Vierges britanniques
 Montserrat
 9 septembre
 Sainte-Hélène et dépendances
-(Ascension et Tristan da Cunha)
+(Ascension et Tristan da
+Cunha)
 9 septembre
 Territoire antarctique britannique 9 septembre
 Russie
@@ -461,21 +472,19 @@ Suède
 28 juin
 Suisse
 15 décembre
+Tanzanie
+23 novembre
 Tonga
 1er février
 Tunisie
 4 mai
-Vanuatu
-14 septembre
-Yémen
-6 mars
-*
-a
-
-b
 
 Entrée en vigueur
 
+1980
+1980
+1985
+1981
 1987 A
 1979
 1982
@@ -484,6 +493,10 @@ Entrée en vigueur
 1995
 1982
 
+30 mars
+30 mars
+1er janvier
+30 mars
 6 octobre
 30 mars
 30 mars
@@ -492,6 +505,10 @@ Entrée en vigueur
 27 juin
 30 mars
 
+1983
+1983
+1986
+1983
 1987
 1983
 1983
@@ -530,10 +547,9 @@ Entrée en vigueur
 1992 S
 1976
 1987 A
+2006 A
 1996 A
 1976 A
-1992 A
-1979 A
 
 30 mars
 30 mars
@@ -544,9 +560,8 @@ Entrée en vigueur
 25 juin
 30 mars
 14 mars
+21 février
 1er mai
-30 mars
-13 décembre
 30 mars
 
 1983
@@ -558,8 +573,40 @@ Entrée en vigueur
 1991
 1983
 1988
+2007
 1996
 1983
+
+7
+
+0.814.289.1
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Vanuatu
+Yémen
+
+14 septembre 1992 A
+6 mars
+1979 A
+
+13 décembre
+30 mars
+
+*
+a
+
+b
+
 1992
 1983
 
@@ -570,15 +617,9 @@ d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
 République populaire de Chine. En vertu de la déclaration chinoise du
 5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du
 1er juillet 1997.
-Au 1er janv. 1986, l'île d'Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n'affecte que le
+Au 1er janv. 1986, l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
-
-7
-
-0.814.289.1
-
-Protection de l'équilibre écologique
 
 Réserves et déclarations
 Australie
@@ -636,8 +677,7 @@ ou B dans:
 de produits chimiques (Recueil IBC); ou
 2. les listes 1 à 4 des circulaires de la série MEPC.2 diffusées chaque
 année en décembre; ou
-2. dans la liste composite des profils de risques du GESAMP diffusées
-périodiquement sous forme de circulaire BLG, avec soit:
+2. dans la liste composite des profils de risques du GESAMP diffusées périodiquement sous forme de circulaire BLG, avec soit:
 1. un «2» dans la colonne B et «XX» dans la colonne E; soit
 2. «XXX» dans la colonne E;
 
