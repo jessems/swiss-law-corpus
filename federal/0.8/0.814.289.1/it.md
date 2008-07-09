@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocollo del 1973 del 2 novembre 1973 sull'intervento in alto mare in caso di inquinamento da sostanze diverse dagli idrocarburi (con All.)"
 lang: "it"
-version: "2007-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20070718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20070718-it-pdf-a.pdf"
+version: "2008-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20080710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20080710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 9 marzo 19872
 Ratificato dalla Svizzera con strumento depositato il 15 dicembre 1987
 Entrato in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 18 luglio 2007)
+(Stato 14 agosto 2008)
 
 Le Parti del presente Protocollo,
 Essendo Parti della Convenzione internazionale sull’intervento in alto mare in caso di
@@ -218,7 +218,7 @@ Fatto a Londra il 2 novembre 1973.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 18 luglio 20079
+Campo d’applicazione il 14 agosto 20089
 Stati partecipanti
 
 Ratifica
@@ -230,12 +230,15 @@ Australia*
 Bahamas
 Barbados
 Belgio
+Brasile
+Bulgaria
 Cile
 Cina
 Hong Konga
 Croazia
 Danimarca
 Egitto
+Estonia
 Finlandia
 Francia*
 Georgia
@@ -252,29 +255,25 @@ Mauritania
 Maurizio
 Messico
 Monaco
+Montenegro
 Namibia
 Nicaragua
 Norvegia
 Oman
-Paesi Bassi
-Antille olandesi
-Arubab
-Pakistan
-Polonia
-Portogallo
-Regno Unito
-Akrotiri e Dhekelia
 
 7 novembre
 5 marzo
 6 maggio
 9 settembre
+18 gennaio
+21 novembre
 28 febbraio
 23 febbraio
 5 giugno
 27 luglio
 9 maggio
 3 febbraio
+16 maggio
 4 agosto
 31 dicembre
 25 agosto
@@ -291,18 +290,11 @@ Akrotiri e Dhekelia
 6 novembre
 11 aprile
 31 marzo
+3 giugno
 12 marzo
 15 novembre
 15 luglio
 24 gennaio
-10 settembre
-10 settembre
-24 dicembre
-13 gennaio
-10 luglio
-8 luglio
-5 novembre
-9 settembre
 
 9
 
@@ -314,12 +306,15 @@ Entrata in vigore
 1981 A
 1994 A
 1982 A
+2008 A
+2006 A
 1995 A
 1990 A
 1997
 1992 S
 1983
 1989 A
+2008 A
 1986 A
 1985 A
 1995 A
@@ -336,29 +331,25 @@ Entrata in vigore
 2003 A
 1980 A
 2005 A
+2006 S
 2004 A
 1994 A
 1980 A
 1985 A
-1980
-1980
-1985
-1995 A
-1981
-1987 A
-1979
-1982
 
 5 febbraio
 30 marzo
 4 agosto
 30 marzo
+17 aprile
+19 febbraio
 29 maggio
 24 maggio
 1° luglio
 8 ottobre
 7 agosto
 4 maggio
+14 agosto
 2 novembre
 31 marzo
 23 novembre
@@ -375,29 +366,28 @@ Entrata in vigore
 4 febbraio
 30 marzo
 29 giugno
+3 giugno
 10 giugno
 13 febbraio
 30 marzo
 24 aprile
-30 marzo
-30 marzo
-1° gennaio
-13 aprile
-30 marzo
-6 ottobre
-30 marzo
-30 marzo
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 1984
 1983
 1994
 1983
+2008
+2007
 1995
 1990
 1997
 1991
 1983
 1989
+2008
 1986
 1986
 1995
@@ -414,21 +404,11 @@ Entrata in vigore
 2003
 1983
 2005
+2006
 2004
 1995
 1983
 1985
-1983
-1983
-1986
-1995
-1983
-1987
-1983
-1983
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.814.289.1
 
@@ -441,6 +421,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassi
+10 settembre
+Antille olandesi
+10 settembre
+Arubab
+24 dicembre
+Pakistan
+13 gennaio
+Polonia
+10 luglio
+Portogallo
+8 luglio
+Regno Unito
+5 novembre
+Akrotiri e Dhekelia
+9 settembre
 Anguilla
 9 settembre
 Bermuda
@@ -465,7 +461,10 @@ Cunha)
 9 settembre
 Terra antartica britannica
 9 settembre
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 9 settembre
+gruppo Pitcairn (Ducie,
+Oeno, Henderson e
+Pitcairn)
+9 settembre
 Russia
 30 dicembre
 Saint Lucia
@@ -486,17 +485,23 @@ Svezia
 28 giugno
 Svizzera
 15 dicembre
+Tanzania
+23 novembre
 Tonga
 1° febbraio
 Tunisia
 4 maggio
-Vanuatu
-14 settembre
-Yemen
-6 marzo
 
 Entrata in vigore
 
+1980
+1980
+1985
+1995 A
+1981
+1987 A
+1979
+1982
 1982
 1981
 1995
@@ -504,9 +509,25 @@ Entrata in vigore
 
 30 marzo
 30 marzo
+1° gennaio
+13 aprile
+30 marzo
+6 ottobre
+30 marzo
+30 marzo
+30 marzo
+30 marzo
 27 giugno
 30 marzo
 
+1983
+1983
+1986
+1995
+1983
+1987
+1983
+1983
 1983
 1983
 1995
@@ -547,10 +568,9 @@ Entrata in vigore
 1997 A
 1976
 1987 A
+2006 A
 1996 A
 1976 A
-1992 A
-1979 A
 
 30 marzo
 30 marzo
@@ -563,9 +583,8 @@ Entrata in vigore
 24 dicembre
 30 marzo
 14 marzo
+21 febbraio
 1° maggio
-30 marzo
-13 dicembre
 30 marzo
 
 1983
@@ -579,8 +598,37 @@ Entrata in vigore
 1997
 1983
 1988
+2007
 1996
 1983
+
+7
+
+0.814.289.1
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vanuatu
+Yemen
+
+14 settembre
+6 marzo
+
+Entrata in vigore
+
+1992 A
+1979 A
+
+13 dicembre
+30 marzo
+
 1992
 1983
 
@@ -590,14 +638,8 @@ dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Ho
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong
 Kong dal 1° lug. 1997.
-b Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
+b Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
 sulle relazioni di diritto costituzionale interne al Regno.
-
-7
-
-0.814.289.1
-
-Protezione dell’equilibrio ecologico
 
 Riserve e dichiarazioni
 Australia
