@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protokoll von 1973 vom 2. November 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch andere Stoffe als Öl (mit Anlage)"
 lang: "de"
-version: "2007-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20070718/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20070718-de-pdf-a.pdf"
+version: "2008-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20080710/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20080710-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,13 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 18. Juli 2007)
+(Stand am 14. August 2008)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 29. November 19693 in Brüssel beschlossenen Internationalen Übereinkommens über Massnahmen auf Hoher See bei Ölverschmutzungs-Unfällen,
 unter Berücksichtigung der von der Internationalen Juristischen Konferenz von 1969
-über Meeresverschmutzungsschäden angenommenen Entschliessung über internationale Zusammenarbeit in bezug auf andere Schmutzstoffe als Öl,
-sowie mit Rücksicht darauf, dass die Zwischenstaatliche beratende SeeschiffahrtsOrganisation4 auf Grund der genannten Entschliessung im Zusammenwirken mit
+über Meeresverschmutzungsschäden angenommenen Entschliessung über internationale Zusammenarbeit in Bezug auf andere Schmutzstoffe als Öl,
+sowie mit Rücksicht darauf, dass die Zwischenstaatliche beratende SeeschifffahrtsOrganisation4 auf Grund der genannten Entschliessung im Zusammenwirken mit
 allen beteiligten internationalen Organisationen ihre Arbeit über alle Aspekte der
 Verschmutzung durch andere Stoffe als Öl verstärkt hat,
 sind wie folgt übereingekommen:
@@ -35,7 +35,7 @@ Art. I
 1. Die Vertragsparteien dieses Protokolls können die erforderlichen Massnahmen
 auf hoher See zur Verhütung, Verringerung oder Beseitigung unmittelbarer, ernster
 Gefahren treffen, die für ihre Küsten oder verwandte Interessen aus einer tatsächlichen oder drohenden Verschmutzung durch andere Stoffe als Öl infolge eines Seeunfalls oder damit verbundener Handlungen erwachsen, welche aller Wahrscheinlichkeit nach schwerwiegende schädliche Auswirkungen haben werden.
-2. «Andere Stoffe als Öl» im Sinne des Absatzes 1 sind
+2. «Andere Stoffe als Öl» im Sinne des Absatzes 1 sind:
 a)
 
 Stoffe gemäss einer Liste, die von einem von der Organisation bestimmten
@@ -50,7 +50,7 @@ Art. 3 Bst. b des BB vom 9. März 1987 (AS 1988 1240).
 3
 SR 0.814.289
 4
-Die Organisation führt ab 22. Mai 1982 den Namen «Internationale SeeschiffahrtsOrganisation».
+Die Organisation führt ab 22. Mai 1982 den Namen «Internationale SeeschifffahrtsOrganisation».
 
 1
 
@@ -199,7 +199,7 @@ Geschehen zu London am 2. November 1973.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 18. Juli 20079
+Geltungsbereich am 14. August 20089
 Vertragsstaaten
 
 Ratifikation
@@ -214,11 +214,14 @@ Australien*
 Bahamas
 Barbados
 Belgien
+Brasilien
+Bulgarien
 Chile
 China
-Hongkonga
+Hongkong a
 Dänemark
 Deutschland
+Estland
 Finnland
 Frankreich*
 Georgien
@@ -236,17 +239,14 @@ Mauretanien
 Mauritius
 Mexiko
 Monaco
+Montenegro
 Namibia
 Nicaragua
 Niederlande
-Arubab
+Aruba b
 Niederländische Antillen
 Norwegen
 Oman
-Pakistan
-Polen
-Portugal
-Russland
 
 3. Februar
 1989 B
@@ -256,6 +256,9 @@ Russland
 6. Mai
 1994 B
 9. September 1982 B
+18. Januar
+2008 B
+21. November 2006 B
 28. Februar
 1995 B
 23. Februar
@@ -266,6 +269,8 @@ Russland
 1983
 21. August
 1985
+16. Mai
+2008 B
 4. August
 1986 B
 31. Dezember 1985 B
@@ -297,6 +302,8 @@ Russland
 1980 B
 31. März
 2005 B
+3. Juni
+2006 N
 12. März
 2004 B
 15. November 1994 B
@@ -307,13 +314,6 @@ Russland
 1980 B
 24. Januar
 1985 B
-13. Januar
-1995 B
-10. Juli
-1981
-8. Juli
-1987 B
-30. Dezember 1982
 
 4. Mai
 1989
@@ -325,6 +325,10 @@ Russland
 1994
 30. März
 1983
+17. April
+2008
+19. Februar
+2007
 29. Mai
 1995
 24. Mai
@@ -334,6 +338,8 @@ Russland
 7. August
 1983
 19. November 1985
+14. August
+2008
 2. November 1986
 31. März
 1986
@@ -365,6 +371,8 @@ Russland
 1983
 29. Juni
 2005
+3. Juni
+2006
 10. Juni
 2004
 13. Februar
@@ -379,21 +387,13 @@ Russland
 1983
 24. April
 1985
-13. April
-1995
-30. März
-1983
-6. Oktober
-1987
-30. März
-1983
 
 9
 
 6
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.814.289.1
 
@@ -406,6 +406,17 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Pakistan
+13. Januar
+1995 B
+Polen
+10. Juli
+1981
+Portugal
+8. Juli
+1987 B
+Russland
+30. Dezember 1982
 Schweden
 28. Juni
 1976
@@ -427,6 +438,8 @@ St. Vincent und die Grenadinen
 1999 B
 Südafrika
 25. September 1997 B
+Tansania
+23. November 2006 B
 Tonga
 1. Februar
 1996 B
@@ -466,15 +479,17 @@ St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 9. September 1982
-Turks- und Caicosinseln
-9. September 1982
-*
-a
-
-b
 
 Inkrafttreten
 
+13. April
+1995
+30. März
+1983
+6. Oktober
+1987
+30. März
+1983
 30. März
 1983
 14. März
@@ -490,6 +505,8 @@ Inkrafttreten
 10. August
 1999
 24. Dezember 1997
+21. Februar
+2007
 1. Mai
 1996
 30. März
@@ -524,9 +541,34 @@ Inkrafttreten
 1983
 
 30. März
-30. März
 
 1983
+
+7
+
+0.814.289.1
+
+Vertragsstaaten
+
+Turks- und Caicosinseln
+*
+a
+
+b
+
+Schutz des ökologischen Gleichgewichts
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+9. September 1982
+
+30. März
+
 1983
 
 Vorbehalte und Erklärungen siehe hiernach.
@@ -539,12 +581,6 @@ Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen An
 die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
 nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
 Niederlande.
-
-7
-
-0.814.289.1
-
-Schutz des ökologischen Gleichgewichts
 
 Vorbehalte und Erklärungen
 Australien
@@ -628,7 +664,6 @@ SR 0.814.289
 Schutz des ökologischen Gleichgewichts
 
 verflüssigte Gase, die in Kapitel 19 des Internationalen Code von 1983 für
-den Bau und die Ausrüstung von Schiffen zur Beförderung verflüssigter
-Gase als Massengut (IGC-Code), in der jeweils geltenden Fassung, bezeichnet sind, wenn sie als Massengut befördert werden, und die Produkte, für die
-geeignete Vorbedingungen für die Beförderung von der Verwaltung und den
+den Bau und die Ausrüstung von Schiffen zur Beförderung verflüssigter Gase als Massengut (IGC-Code), in der jeweils geltenden Fassung, bezeichnet
+sind, wenn sie als Massengut befördert werden, und die Produkte, für die geeignete Vorbedingungen für die Beförderung von der Verwaltung und den
 beteiligten Hafenbehörden in Übereinstimmung mit Absatz 1.1.6 des IGCCode vorgeschrieben wurden.
