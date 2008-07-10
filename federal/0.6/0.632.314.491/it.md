@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Accordo del 17 settembre 1992 tra gli Stati dell'AELS e Israele (con Protocollo, Conclusioni e all.)"
 lang: "it"
-version: "2006-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20060829/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20060829-it-pdf-a.pdf"
+version: "2008-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20080711/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20080711-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ Traduzione1
 0.632.314.491
 
 Accordo
-tra gli Stati dell’AELS e Israele
+tra gli Stati dell’AELS e Israele2
 Concluso a Ginevra il 17 settembre 1992
-Approvato dall’Assemblea federale il 17 marzo 19932
+Approvato dall’Assemblea federale il 17 marzo 19933
 Ratificato dalla Svizzera con strumento depositato l’11 maggio 1993
 Entrato in vigore per la Svizzera il 1° luglio 1993
 
@@ -42,17 +42,20 @@ modo da creare un quadro globale e un ambiente stimolante, basati sulla parità 
 trattamento, la non discriminazione e un insieme equilibrato di diritti e obblighi;
 Richiamato l’interesse reciproco che gli Stati dell’AELS e Israele ripongono nel
 consolidamento permanente del sistema multilaterale di scambi nonché nella loro
-qualità di Parti contraenti all’Accordo generale sulle tariffe doganali3 e il commercio, le cui clausole e strumenti costituiscono il fondamento della loro politica commerciale esterna;
+qualità di Parti contraenti all’Accordo generale sulle tariffe doganali4 e il commercio, le cui clausole e strumenti costituiscono il fondamento della loro politica commerciale esterna;
 Risoluti ad adottare a tal fine disposizioni volte ad abolire progressivamente gli
-ostacoli agli scambi tra gli Stati dell’AELS e Israele, conformemente alle prescrizioni dell’Accordo generale sulle tariffe doganali e il commercio, in particolare alle
-clausole relative alla creazione di zone di libero scambio;
+ostacoli agli scambi tra gli Stati dell’AELS e Israele, conformemente alle prescrizio-
 
 RU 1993 2477; FF 1993 I 354
 1
 Traduzione dal testo originale inglese.
 2
-Art. 1 cpv. 1 lett. a – c del DF del 17 mar. 1993 (RU 1993 2476).
+Gli All. ed i Prot. del'Acc. non sono pubblicati nella RU. Possono essere ottenuti presso
+l’UFCL, vendita di pubblicazioni federali, 3003 Berna, e consultati in lingua inglese nel
+sito Internet dell’AELS: http://www.efta.int/search?SearchableText=Israel
 3
+Art. 1 cpv. 1 lett. a del DF del 17 mar. 1993 (RU 1993 2476).
+4
 RS 0.632.21
 
 1
@@ -61,6 +64,8 @@ RS 0.632.21
 
 Ordinamento tariffale AELS
 
+ni dell’Accordo generale sulle tariffe doganali e il commercio, in particolare alle
+clausole relative alla creazione di zone di libero scambio;
 Desiderosi di assumere una parte sempre più attiva nel processo d’integrazione
 economica;
 Constatato che nessun disposto del presente Accordo potrebbe essere interpretato al
@@ -119,17 +124,16 @@ Regole d’origine
 1. Il protocollo B stabilisce le regole d’origine e i metodi di cooperazione amministrativa.
 2. Le Parti adottano i provvedimenti, ivi compresi gli esami periodici e gli accordi
 di cooperazione amministrativa, atti a garantire l’applicazione effettiva e armonica
-dei disposti degli articoli 4–7, 12 e 21, considerando la necessità di ridurre per
-
 2
+
+Accordo con Israele
 
 0.632.314.491
 
-Acc. con Israele
-
+dei disposti degli articoli 4–7, 12 e 21, considerando la necessità di ridurre per
 quanto possibile le formalità che ostacolano gli scambi, e trovare soluzioni mutuamente soddisfacenti a tutte le difficoltà insite nell’applicazione di questi disposti.
 3. Il Protocollo E stabilisce le regole dell’assistenza amministrativa reciproca in
-materia doganale.4
+materia doganale.5
 Art. 4
 
 Dazi d’importazione e gravami con effetti equivalenti
@@ -167,11 +171,10 @@ Stati dell’AELS e Israele.
 fatte salve le disposizioni dell’allegato IV.
 3. Ai fini del presente Accordo, l’espressione «restrizioni quantitative e provvedimenti con effetto equivalente» designa i divieti o le limitazioni delle importazioni o
 delle esportazioni, in uno Stato dell’AELS in provenienza d’Israele o in Israele in
-provenienza da uno Stato dell’AELS, sotto forma di contingenti, di licenze
-4
+5
 
 Introdotto dalla Dec. 3/2005 del Comitato misto AELS-Israele del 15 giu. 2005, approvata
-dall’AF il 15 mar. 2006 ed in vigore per la Svizzera dall'11 lug. 2008 (RU 2008 396 3759;
+dall’AF il15 mar. 2006 ed in vigore per la Svizzera dall'11 lug. 2008 (RU 2008 396 3759;
 FF 2006 1647).
 
 3
@@ -180,6 +183,7 @@ FF 2006 1647).
 
 Ordinamento tariffale AELS
 
+provenienza da uno Stato dell’AELS, sotto forma di contingenti, di licenze
 d’importazione o d’esportazione, o altre misure e prescrizioni amministrative tali da
 ostacolare gli scambi.
 Art. 8
@@ -210,7 +214,7 @@ Regolamenti tecnici
 
 1. Le Parti riconoscono l’importanza delle norme e dei regolamenti tecnici internazionali armonizzati per lo sviluppo degli scambi commerciali.
 2. Ribadiscono la loro adesione all’accordo generale del GATT relativo agli ostacoli
-tecnici al commercio e alle sue procedure5.
+tecnici al commercio e alle sue procedure6.
 3. Le Parti potranno tenere consultazioni nell’ambito del Comitato misto, se una
 Parte riterrà che un’altra Parte non abbia adempiuto i propri obblighi in modo soddisfacente, in particolare se una Parte giudicherà che un’altra Parte abbia adottato
 misure suscettibili di creare, o che hanno creato, un ostacolo agli scambi.
@@ -223,15 +227,15 @@ Scambi di prodotti agricoli
 
 1. Le Parti si dichiarano pronte a favorire, nel rispetto delle rispettive politiche
 agricole, lo sviluppo armonico degli scambi di prodotti agricoli.
-5
+6
 
 4
 
 RS 0.632.231.41
 
-0.632.314.491
+Accordo con Israele
 
-Acc. con Israele
+0.632.314.491
 
 2. Per raggiungere tale obiettivo, i singoli Stati dell’AELS e Israele hanno stipulato
 un accordo bilaterale che prevede misure atte a facilitare gli scambi di prodotti
@@ -270,12 +274,12 @@ Mercati pubblici
 
 1. Le Parti considerano la liberalizzazione effettiva dei loro mercati pubblici rispettivi parte integrante degli obiettivi dell’Accordo.
 2. All’entrata in vigore del presente Accordo, ognuna delle Parti accorda alle imprese delle altre Parti l’accesso alle procedure di partecipazione ai suoi mercati pubblici, su una base di reciprocità, conformemente all’Accordo sugli appalti pubblici del
-12 aprile 19796, modificato dal Protocollo del 2 febbraio 1987, negoziato nel quadro
-dell’Accordo generale sulle tariffe doganali e il commercio7.
+12 aprile 19797, modificato dal Protocollo del 2 febbraio 1987, negoziato nel quadro
+dell’Accordo generale sulle tariffe doganali e il commercio8.
 3. Tenendo conto delle norme e discipline convenute nel quadro dell’Accordo
 generale sulle tariffe doganali e il commercio come pure con Stati terzi in questo
-6
 7
+8
 
 RS 0.632.231.42
 RS 0.632.21
@@ -304,7 +308,8 @@ conto della necessità di mantenere un equilibrio rigoroso dei diritti e degli
 obblighi delle Parti.
 
 4. Appena ragionevolmente possibile dopo l’entrata in vigore del presente Accordo,
-il Comitato misto intavolerà discussioni al fine di giungere a un’intesa sull’estensione progressiva dell’elenco delle imprese pubbliche nonché delle imprese di approvvigionamento coperte dalle presenti disposizioni per quel che riguarda i loro
+il Comitato misto intavolerà discussioni al fine di giungere a un’intesa sull’estensione progressiva dell’elenco delle imprese pubbliche nonché delle imprese di
+approvvigionamento coperte dalle presenti disposizioni per quel che riguarda i loro
 acquisti di merci che superano le soglie richieste.
 Art. 15
 
@@ -335,9 +340,9 @@ d’applicazione del presente Accordo e dell’Allegato V, per quanto tali accor
 
 6
 
-0.632.314.491
+Accordo con Israele
 
-Acc. con Israele
+0.632.314.491
 
 accessibili a tutte le altre Parti a condizioni equivalenti, e che queste Parti siano
 disposte a partecipare in buona fede ai relativi negoziati.
@@ -399,9 +404,10 @@ Ordinamento tariffale AELS
 
 2. Tutte le pratiche contrarie ai disposti del paragrafo 1 sono valutate secondo i
 criteri esposti nell’Allegato VI.
-3. Le Parti garantiscono la trasparenza dei provvedimenti d’aiuto governativo mediante lo scambio di informazioni secondo le condizioni previste nell’Allegato VII.
-Il Comitato misto, entro un anno dall’entrata in vigore del presente Accordo, adotta
-le norme necessarie all’applicazione del presente paragrafo.
+3. Le Parti garantiscono la trasparenza dei provvedimenti d’aiuto governativo
+mediante lo scambio di informazioni secondo le condizioni previste nell’Allegato
+VII. Il Comitato misto, entro un anno dall’entrata in vigore del presente Accordo,
+adotta le norme necessarie all’applicazione del presente paragrafo.
 4. Qualora una Parte ritenga che una determinata pratica sia incompatibile con il
 paragrafo 1, può adottare provvedimenti adeguati secondo le condizioni e le procedure previste nell’articolo 23.
 Art. 19
@@ -410,7 +416,7 @@ Anti-dumping
 
 Qualora una Parte constati pratiche di dumping nelle relazioni commerciali sottoposte al presente Accordo, può adottare contro tali pratiche i provvedimenti adeguati
 conformemente all’articolo VI dell’Accordo generale su le tariffe doganali e il
-commercio8, nonché alle regole stabilite dagli accordi relativi a tale articolo, secondo le condizioni e le procedure previste nell’articolo 23.
+commercio9, nonché alle regole stabilite dagli accordi relativi a tale articolo, secondo le condizioni e le procedure previste nell’articolo 23.
 Art. 20
 
 Misure urgenti applicabili all’importazione di taluni prodotti
@@ -436,26 +442,29 @@ Riesportazione e penuria grave
 Qualora l’applicazione dei disposti degli articoli 6 e 7 renda possibile:
 a)
 
-la riesportazione verso un Paese terzo, nei confronti del quale la Parte esportatrice mantiene per tali prodotti restrizioni quantitative all’esportazione, dazi d’esportazione, o provvedimenti o gravami con effetto equivalente, oppure
+la riesportazione verso un Paese terzo, nei confronti del quale la Parte esportatrice mantiene per tali prodotti restrizioni quantitative all’esportazione,
+dazi d’esportazione, o provvedimenti o gravami con effetto equivalente,
+oppure
 
 b)
 
-una penuria grave di un prodotto essenziale per la Parte esportatrice, o minacci una simile penuria,
+una penuria grave di un prodotto essenziale per la Parte esportatrice, o
+minacci una simile penuria,
 
 e qualora le situazioni citate causino o rischino di causare gravi difficoltà alla Parte
 esportatrice, quest’ultima può adottare i provvedimenti adeguati secondo le condizioni e le procedure previste nell’articolo 23.
 
-8
+9
 
 8
 
 RS 0.632.21
 
+Accordo con Israele
+
+Art. 2210
+
 0.632.314.491
-
-Acc. con Israele
-
-Art. 229
 
 Difficoltà nella bilancia dei pagamenti
 
@@ -463,7 +472,7 @@ Difficoltà nella bilancia dei pagamenti
 proprie difficoltà in materia di bilancia dei pagamenti.
 2. La Parte che incontra o rischia di incontrare a breve termine gravi difficoltà nella
 bilancia dei pagamenti può adottare, conformemente alle disposizioni previste dal
-GATT 199410 e dall’Intesa sulle disposizioni relative alla bilancia dei pagamenti
+GATT 199411 e dall’Intesa sulle disposizioni relative alla bilancia dei pagamenti
 dell’OMC, provvedimenti restrittivi per gli scambi che abbiano una durata limitata,
 che non siano discriminatori e che non oltrepassino la misura necessaria per far
 fronte ai problemi della bilancia dei pagamenti. Le disposizioni pertinenti del GATT
@@ -496,13 +505,14 @@ b)
 
 Per quel che concerne gli articoli 19, 20, 21, 22 e l’articolo 5A lettera b) ii)
 dell’Allegato II, il Comitato misto esamina la situazione e può prendere ogni
-decisione atta a porre fine alle difficoltà notificate dalla Parte in causa. In assenza di una tale decisione entro trenta giorni dalla notificazione del caso al
-Comitato misto, la Parte in causa può adottare i provvedimenti adeguati per
-rimediare alla situazione.
-
-9
+decisione atta a porre fine alle difficoltà notificate dalla Parte in causa. In
+assenza di una tale decisione entro trenta giorni dalla notificazione del caso
+al Comitato misto, la Parte in causa può adottare i provvedimenti adeguati
+per rimediare alla situazione.
 
 10
+
+11
 
 Nuovo testo giusta la Dec. 4/2005 del Comitato misto AELS-Israele del 15 giu. 2005,
 approvata dall’AF il 15 mar. 2006 ed in vigore per la Svizzera dall’11 lug. 2008
@@ -542,7 +552,8 @@ per impedire la divulgazione di informazioni contrarie agli interessi essenziali
 
 b)
 
-per proteggere interessi essenziali della sua sicurezza, adempiere i suoi obblighi a livello internazionale o avviare politiche nazionali
+per proteggere interessi essenziali della sua sicurezza, adempiere i suoi
+obblighi a livello internazionale o avviare politiche nazionali
 i) relativamente al commercio d’armi, di munizioni o materiale bellico, al
 commercio di altre merci, materiali o servizi praticato direttamente o
 indirettamente per l’approvvigionamento di uno stabilimento militare;
@@ -552,41 +563,27 @@ iii) in tempo di guerra o in altra situazione di grave tensione internazionale.
 
 Art. 25
 
-Non discriminazione
+Non discriminazione Nei settori coperti dal presente Accordo:
 
-Nei settori coperti dal presente Accordo:
 a)
-
-10
 
 le prescrizioni applicate da Israele nei confronti degli Stati dell’AELS non
 devono dar luogo a nessuna discriminazione tra questi Stati, i loro cittadini,
 o le loro imprese o aziende;
 
-0.632.314.491
-
-Acc. con Israele
-
 b)
 
 le prescrizioni applicate dagli Stati dell’AELS nei confronti di Israele non
-devono dar luogo a nessuna discriminazione tra i cittadini, le imprese o le aziende d’Israele.
+devono dar luogo a nessuna discriminazione tra i cittadini, le imprese o le
+aziende d’Israele.
 
-Art. 25bis11
+10
 
-Procedura arbitrale
+Accordo con Israele
 
-1. Qualora una controversia tra Stati Parte al presente Accordo riguardo all’interpretazione dei propri diritti e obblighi non sia stata composta, entro sei mesi,
-mediante consultazioni o nel quadro del Comitato misto, ogni Stato Parte alla controversia può ricorrere all’arbitrato indirizzando una notifica scritta all’altro Stato
-Parte alla controversia. Una copia di tale notifica è fatta pervenire a tutti gli Stati
-Parte al presente Accordo.
-2. La costituzione e il funzionamento del tribunale arbitrale sono disciplinati
-nell’allegatoVIII.
-3. Il tribunale arbitrale compone la controversia secondo le disposizioni del presente
-Accordo e conformemente alle norme e ai principi applicabili del diritto internazionale.
-4. La sentenza del tribunale arbitrale è definitiva e obbligatoria per gli Stati Parte
-alla controversia.
 Art. 26
+
+0.632.314.491
 
 Istituzione di un Comitato misto
 
@@ -610,18 +607,6 @@ all’anno. Ogni Parte può chiederne la convocazione.
 2. Il Comitato misto si pronuncia all’unanimità.
 3. Qualora un rappresentante di una Parte in seno al Comitato misto accetti una
 decisione, con riserva di compimento delle formalità costituzionali, la decisione
-
-11
-
-Introdotto dalla Dec. n. 5/1997 del Comitato misto AELS-Israele del 12 nov. 1997, in
-vigore per la Svizzera dal 29 ago. 2006 (RU 2010 4527).
-
-11
-
-0.632.314.491
-
-Ordinamento tariffale AELS
-
 stessa entra in vigore, se non menziona esplicitamente una data ulteriore, il giorno in
 cui è notificato lo scadere di tale riserva.
 4. Ai fini del presente Accordo, il Comitato misto adotta il proprio regolamento
@@ -647,6 +632,13 @@ Servizi e investimenti
 dei servizi e degli investimenti. Nei loro sforzi volti ad approfondire e estendere
 progressivamente la loro cooperazione, esse agiscono congiuntamente allo scopo di
 pervenire a una liberalizzazione graduale e a un’apertura reciproca dei loro mercati
+
+11
+
+0.632.314.491
+
+Ordinamento tariffale AELS
+
 degli investimenti e dei loro scambi di servizi, considerando i relativi lavori del
 GATT. Esse si sforzano di accordarsi reciprocamente un trattamento non meno
 favorevole di quello riservato alle imprese nazionali e estere sul loro territorio, a
@@ -670,12 +662,6 @@ Il presente Accordo non pregiudica il mantenimento o l’attuazione di unioni do
 quanto gli stessi non abbiano conseguenze negative sul regime degli scambi e in
 particolare sulle disposizioni concernenti le regole d’origine previste nel presente
 Accordo.
-12
-
-0.632.314.491
-
-Acc. con Israele
-
 Art. 32
 
 Applicazione territoriale
@@ -696,7 +682,14 @@ Israele sia tra gli Stati che hanno depositato il loro strumento di ratifica o
 d’accettazione.
 3. Già al momento della firma dell’Accordo, qualsiasi Stato firmatario può dichiarare che, durante una fase iniziale, applicherà l’Accordo provvisoriamente se
 quest’ultimo non può entrare in vigore il 1° gennaio 1993 per questo Stato, a condizione che sia entrato in vigore nei confronti di Israele.
+
+12
+
+Accordo con Israele
+
 Art. 34
+
+0.632.314.491
 
 Emendamenti
 
@@ -723,13 +716,6 @@ notifica al Governo depositario.
 2. Se Israele si ritira, l’Accordo scade al termine del periodo di preavviso e, se tutti
 gli Stati dell’AELS si ritirano, scade al termine del periodo dell’ultimo preavviso
 ricevuto.
-
-13
-
-0.632.314.491
-
-Ordinamento tariffale AELS
-
 3. Qualsiasi Stato membro dell’AELS che si ritira dalla Convenzione istitutiva
 dell’Associazione europea di libero scambio12 cessa ipso facto di essere Parte al
 presente Accordo il giorno stesso in cui il suo ritiro diviene effettivo.
@@ -737,28 +723,29 @@ Art. 37
 
 Governo depositario
 
-Il Governo di Norvegia13, in qualità di Governo depositario, notifica a tutti gli Stati
-che hanno firmato il presente Accordo o che vi hanno aderito, il deposito di ogni
-strumento di ratifica, d’accettazione o d’adesione, l’entrata in vigore del presente
+Il Governo di Svezia, in qualità di Governo depositario, notifica a tutti gli Stati che
+hanno firmato il presente Accordo o che vi hanno aderito, il deposito di ogni strumento di ratifica, d’accettazione o d’adesione, l’entrata in vigore del presente
 Accordo, la sua scadenza o la sua denuncia.
 In fede di che, i plenipotenziari sottoscritti, debitamente autorizzati, hanno firmato il
 presente Accordo.
 Fatto a Ginevra il 17 settembre 1992, in un solo esemplare in lingua inglese depositato presso il Governo di Svezia. Il Governo depositario ne trasmetterà copia certificata conforme a tutti gli Stati firmatari e aderenti.
 
 12
-13
-
-14
 
 RS 0.632.31
-Nuova locuzione giusta la Dec. n. 5/1996 del Comitato misto AELS-Israele del
-14 feb. 1996, in vigore per la Svizzera dal 13 mag. 2004 (RU 2010 4525).
+
+13
 
 0.632.314.491
 
-Acc. con Israele
+Ordinamento tariffale AELS
 
 Protocollo d’intesa
+Concluso a Ginevra il 17 settembre 1992
+Approvato dall’Assemblea federale il 17 marzo 199313
+Ratificato dalla Svizzera con strumento depositato l’11 maggio 1993
+Entrato in vigore per la Svizzera il 1° luglio 1993
+
 Diritti all’importazione
 1. Israele rinnova il suo impegno, nei confronti del GATT, di ridurre i diritti
 all’importazione dal 2 all’1% al più tardi il 31 dicembre 1994.
@@ -787,12 +774,22 @@ egli sollecita lo statuto. Questo valore limite ammonta per ogni anno a:
 1994
 1995 e anni seguenti
 
-b.
+13
+
+14
 
 300 000 dollari
 200 000 dollari
 100 000 dollari
 50 000 dollari
+
+Art. 1 cpv. 1 lett. b del DF del 17 mar. 1993 (RU 1993 2476).
+
+Accordo con Israele
+
+b.
+
+0.632.314.491
 
 Nel corso dei cinque anni precedenti, l’importatore non ha commesso infrazioni di natura fiscale passibili di una pena di detenzione e di una multa che
 lo espongono, se è recidivo, al divieto di vendere merci del tipo per il quale
@@ -802,19 +799,14 @@ l’infrazione è stata commessa.
 esserne privato soltanto se:
 a.
 
-è stato dimostrato colpevole di un’infrazione di natura fiscale ai sensi del paragrafo 5 lettera b); o,
+è stato dimostrato colpevole di un’infrazione di natura fiscale ai sensi del
+paragrafo 5 lettera b); o,
 
 b.
 
 durante l’anno civile precedente e durante almeno un altro anno dei cinque
 precedenti, non è riuscito a importare merci per un valore totale superiore al
 valore limite applicabile per l’anno in corso.
-
-15
-
-0.632.314.491
-
-Ordinamento tariffale AELS
 
 7. I moduli di richiesta di statuto devono essere semplici e chiari e contenere una
 disposizione che indica la scelta fatta dal richiedente tra il valore reale del prezzo
@@ -845,19 +837,19 @@ TAMA applicabili e, se gli Stati dell’AELS lo richiedono per determinati prodo
 una spiegazione della metodologia applicata al calcolo dei tassi di maggiorazione
 TAMA per tali prodotti. Nello stesso modo, Israele notifica agli Stati dell’AELS tutti
 i cambiamenti dei coefficienti TAMA.
+
+15
+
+0.632.314.491
+
+Ordinamento tariffale AELS
+
 Licenze d’importazione e d’esportazione
 12. Le licenze automatiche dovrebbero essere concesse in modo tale che non comportino restrizioni degli scambi. Tali licenze dovrebbero in ogni caso essere rilasciate entro quattordici giorni. All’entrata in vigore dell’Accordo, le Parti hanno convenuto inoltre di comunicarsi reciprocamente un elenco degli articoli che sono oggetto
 di licenze automatiche d’importazione.
 Regole d’origine
 13. In merito alla nota 7 dell’Allegato I al Protocollo B, è stato convenuto che fino
 al momento in cui Israele diventerà Parte all’Accordo relativo all’attuazione
-
-16
-
-Acc. con Israele
-
-0.632.314.491
-
 dell’Articolo VII del GATT14, questo Paese definirà il «valore in dogana» in conformità della Convezione sul valore in dogana delle merci.
 14. Israele intende aderire all’accordo relativo all’applicazione dell’articolo VII del
 GATT al più tardi cinque anni dopo l’entrata in vigore del presente Accordo.
@@ -881,28 +873,29 @@ Diritti di proprietà intellettuale
 19. In applicazione dell’articolo 15 dell’Accordo, le Parti provvedono:
 a.
 
-alla ratifica, il 1° gennaio 1995, della Convenzione internazionale del 26 ottobre 1961 per la protezione degli artisti, interpreti o esecutori, dei produttori
-di fonogrammi e di organismi di radiodiffusione (Convenzione di Roma), alla sua adesione e al suo rispetto nonché ad emanare la legislazione necessaria per rendere effettivo l’atto citato;
+14
 
+16
+
+alla ratifica, il 1° gennaio 1995, della Convenzione internazionale del 26 ottobre 1961 per la protezione degli artisti, interpreti o esecutori, dei produttori
+di fonogrammi e di organismi di radiodiffusione (Convenzione di Roma),
+RS 0.632.231.3
+
+Accordo con Israele
+
+0.632.314.491
+
+alla sua adesione e al suo rispetto nonché ad emanare la legislazione necessaria per rendere effettivo l’atto citato;
 b.
 
-affinché, nei cinque anni successivi all’entrata in vigore dell’Accordo, le licenze rilasciate per motivi di non applicazione siano utilizzate nella misura
+affinché, nei cinque anni successivi all’entrata in vigore dell’Accordo, le
+licenze rilasciate per motivi di non applicazione siano utilizzate nella misura
 necessaria per approvvigionare in modo preponderante il mercato interno a
 condizioni commerciali ragionevoli.
 
 Aiuti pubblici
 20. Le norme applicabili agli aiuti pubblici e la loro esecuzione saranno riesaminate
-prima della fine del 1995, segnatamente per adeguarle ai cambiamenti che potrebbe14
-
-RS 0.632.231.3
-
-17
-
-0.632.314.491
-
-Ordinamento tariffale AELS
-
-ro intervenire nelle relazioni tra le Parti e le Comunità europee per quel che concerne
+prima della fine del 1995, segnatamente per adeguarle ai cambiamenti che potrebbero intervenire nelle relazioni tra le Parti e le Comunità europee per quel che concerne
 gli aiuti pubblici.
 Procedura d’arbitrato
 21. Gli Stati dell’AELS e Israele considerano che una procedura d’arbitrato potrebbe essere presa in esame per le vertenze che non possono essere regolate tramite
@@ -912,14 +905,19 @@ Cooperazione
 22. Il Comitato misto può discutere le possibilità e le modalità per promuovere le
 relazioni commerciali, mediante la cooperazione nell’ambito degli scambi.
 
-18
-
-Acc. con Israele
+17
 
 0.632.314.491
 
+Ordinamento tariffale AELS
+
 Conclusioni congiunte AELS/Israele
 sulle esportazioni provenienti dai Territori
+Firmate a Ginevra il 17 settembre 1992
+Approvate dall’Assemblea federale il 17 marzo 199315
+Ratificate dalla Svizzera con strumento depositato l’11 maggio 1993
+Entrate in vigore per la Svizzera il 1° luglio 1993
+
 È stato concluso un accordo che permetterà l’esportazione di prodotti industriali e
 agricoli provenienti dai Territori, da parte d’Israele, verso gli Stati dell’AELS.
 Secondo questo accordo, Israele adotterà disposizioni adeguate affinché tali esportazioni possano svolgersi senza scontrarsi con difficoltà amministrative. Alle esportazioni verso gli Stati dell’AELS provenienti da produttori ed esportatori arabi dei
@@ -928,255 +926,882 @@ verso la Comunità europea.
 I produttori e gli esportatori arabi dei Territori possono instaurare liberamente relazioni e negoziare con compratori degli Stati dell’AELS per promuovere i loro interessi commerciali.
 Nei Territori, le Camere di commercio arabe locali sono abilitate a rilasciare certificati d’origine.
 
+15
+
+18
+
+Art. 1 cpv. 1 lett. c del DF del 17 mar. 1993 (RU 1993 2476).
+
+0.632.314.491
+
+Accordo con Israele
+
+Accordo
+in forma di scambio di lettere
+tra la Confederazione Svizzera e Israele
+relativo al commercio di prodotti agricoli
+Concluso a Ginevra il 17 settembre 1992
+Approvato dall’Assemblea federale il 17 marzo 199316
+Ratificato dalla Svizzera con strumento depositato l’11 maggio 1993
+Entrato in vigore per la Svizzera il 1° luglio 1993
+
+Ministero degli affari esterni
+Gerusalemme
+
+Ginevra, 17 settembre 1992
+A Sua Eccellenza l’Ambasciatore
+William Rossier
+Missione permanente della Svizzera
+Ginevra
+
+Eccellenza,
+Mi pregio di dichiarare ricevuta la Sua lettera in data odierna, del seguente tenore:
+«Mi pregio riferirmi alle trattative sugli accordi relativi al commercio di prodotti agricoli tra la Confederazione Svizzera (dappresso: Svizzera) e lo Stato
+d’Israele (dappresso: Israele), svoltisi nel quadro dei negoziati per la conclusione di un Accordo di libero scambio tra gli Stati dell’AELS e Israele.
+Con la presente Le comunico i risultati di dette trattative:
+I. Viste le eccellenti relazioni commerciali intrattenute dai nostri due Paesi, il Consiglio federale svizzero è disposto a continuare ad accordare a
+Israele su una base autonoma, per un periodo iniziale di due anni, i vantaggi tariffali del Sistema svizzero generalizzato di preferenze tariffali
+riguardante i capitoli 1–24 della Tariffa doganale. Alla fine di questo
+periodo, la possibilità di una nuova proroga sarà esaminata con uno spirito costruttivo alla luce dell’evoluzione delle relazioni tra i nostri due
+Paesi nel loro insieme.
+II. Concessioni tariffali accordate dalla Svizzera a Israele alle condizioni
+enunciate nell’Allegato 1 alla presente lettera.
+III. Ai fini dell’applicazione delle concessioni tariffali secondo i numeri I e
+II sopra indicati, l’Allegato II alla presente lettera definisce le regole
+d’origine e le modalità di cooperazione amministrativa.
+16
+
+Art. 1 cpv. 1 lett. d del DF del 17 mar. 1993 (RU 1993 2476).
+
 19
 
 0.632.314.491
 
 Ordinamento tariffale AELS
 
-Indice
-Obiettivi .........................................................................................Art. 1
-Campo d’applicazione ...................................................................Art. 2
-Regole d’origine ............................................................................Art. 3
-Dazi d’importazione e gravami con effetti equivalenti ..................Art. 4
-Dazi fiscali .....................................................................................Art. 5
-Dazi d’esportazione e gravami con effetti equivalenti ...................Art. 6
-Restrizioni quantitative e provvedimenti con effetti equivalenti ............................................................................................Art. 7
-Motivazioni non economiche delle restrizioni ...............................Art. 8
-Monopoli di Stato ..........................................................................Art. 9
-Regolamenti tecnici .....................................................................Art. 10
-Scambi di prodotti agricoli ..........................................................Art. 11
-Imposizioni interne ......................................................................Art. 12
-Pagamenti ....................................................................................Art. 13
-Mercati pubblici...........................................................................Art. 14
-Protezione della proprietà intellettuale ........................................Art. 15
-Attuazione degli obblighi ............................................................Art. 16
-Regole di concorrenza tra imprese ...............................................Art. 17
-Aiuti governativi ..........................................................................Art. 18
-Anti-dumping ..............................................................................Art. 19
-Misure urgenti applicabili all’importazione di taluni prodotti..............................................................................................Art. 20
-Riesportazione e penuria grave ....................................................Art. 21
-Difficoltà nella bilancia dei pagamenti ........................................Art. 22
-Procedure d’applicazione dei provvedimenti di
-salvaguardia .................................................................................Art. 23
-Deroghe per ragioni di sicurezza .................................................Art. 24
-Non discriminazion......................................................................Art. 25
-Procedura arbitrale ................................................................... Art. 25bis
-Istituzione di un Comitato misto ..................................................Art. 26
-Procedure del Comitato misto......................................................Art. 27
-Clausola evolutiva .......................................................................Art. 28
-Servizi e investimenti ..................................................................Art. 29
-Protocolli e allegati ......................................................................Art. 30
-Unioni doganali, zone di libero scambio e commercio
-frontaliero ....................................................................................Art. 31
-Applicazione territoriale ..............................................................Art. 32
+IV. Gli Allegati I e II citati sono parte integrante dell’Accordo.
+Il presente Accordo si applica anche al Principato del Liechtenstein fintanto
+che rimarrà in vigore il Trattato del 29 marzo 192317 tra la Confederazione
+Svizzera e il Principato del Liechtenstein.
+Il presente scambio di lettere sarà approvato dalle Parti contraenti secondo le
+proprie procedure. Esso entrerà in vigore simultaneamente all’Accordo tra
+gli Stati dell’AELS e Israele e resterà valido fino a che Svizzera e Israele
+rimarranno Parti contraenti dell’Accordo.
+Le sarei grato se mi volesse confermare l’accordo del Suo Governo in merito
+al contenuto della presente lettera.»
+Mi pregio confermarle l’Accordo del Governo d’Israele in merito al contenuto di
+questa lettera.
+Gradisca, Eccellenza, l’espressione della mia alta considerazione.
+
+Per il Governo dello Stato d’Israele:
+Yaacov Cohen
+Ambasciatore
+
+17
+
 20
 
-Acc. con Israele
+RS 0.631.112.514
+
+Accordo con Israele
 
 0.632.314.491
+Allegato I
 
-Entrata in vigore ......................................................................... Art. 33
-Emendamenti .............................................................................. Art. 34
-Adesione ..................................................................................... Art. 35
-Ritiro e scadenza ......................................................................... Art. 36
-Governo depositario.................................................................... Art. 37
+Concessioni tariffali accordate dalla Confederazione svizzera allo
+Stato di Israele
+A contare dalla data d’entrata in vigore dell’Accordo di libero scambio tra gli Stati
+dell’AELS e Israele, la Svizzera18 accorderà a quest’ultimo, su base autonoma, le
+seguenti19 concessioni tariffali per i prodotti originari d’Israele.
 
-Protocollo d’intesa
-Conclusioni congiunte AELS/Israele sulle esportazioni
-provenienti dai Territori
+A. Soppressione del dazio
+Voce della tariffa
+doganale svizzera20
+
+0603.1011
+0603.1012
+0603.9010
+0713.3190
+0713.3310
+0809.4010
+0809.4090
+0810.1000
+ex 0810.9000
+0813.1000
+0814.0000
+
+0904.2010
+0904.2090
+0909.2000
+0910.4000
+
+18
+19
+
+20
+
+Designazione delle merci
+
+Garofani importati nel periodo dal 1° maggio al 25 ottobre
+Rose importate nel periodo dal 1° maggio al 25 ottobre
+Fiori, recisi, essiccati, allo stato naturale
+Fagioli delle specie Vigna mungo (L.) Hepper o Vigna radiata (L.) Wilczek
+secchi, sgranati, anche decorticati o spezzati
+Fagioli comuni (Phaseolus vulgaris), secchi, in grani intieri, non lavorati
+Prugne e prugnole, fresche, alla rinfusa o in imballaggio aperto
+Prugne e prugnole, fresche, in altro imballaggio
+Fragole, fresche
+Cachi, melagrane, freschi
+Albicocche, secche
+Scorze di agrumi o di meloni (comprese quelle di cocomeri), fresche,
+congelate, presentate in acqua salata, solforata o con aggiunta di altre
+sostanze atte ad assicurarne temporaneamente la conservazione, oppure
+secche
+Pimenti del genere «Capsicum» o del genere «Pimenta», essiccati o tritati o
+polverizzati:
+– non lavorati
+– altri
+Semi di coriandolo
+Timo; foglie di alloro
+
+Le concessioni verranno pure accordate dal Principato del Liechtenstein finché rimarrà in
+vigore il Trattato del 29 mar. 1923 (RS 0.631.112.514).
+Per le voci assoggettate a provvedimenti non tariffali, la Svizzera si riserva il diritto di
+adeguare le concessioni allo scopo di tener conto di eventuali modifiche del regime
+svizzero d’importazione per i prodotti agricoli e, in particolare, di quelle stabilite nel
+corso di negoziati (ad es. i negoziati dell’Uruguay Round). Qualora sia introdotto un
+nuovo regime, i margini d’azione risultanti dall’allegato I del presente Acc. saranno
+valevoli alle condizioni d’accesso allora stipulate.
+RS 632.10, All.
 
 21
 
 0.632.314.491
 
-Ordinamento tariffale AELS
+Voce della tariffa
+doganale svizzera
 
-Lista degli allegati15
-Record of
-Relating to the Agreement between the EFTA States and Israel;
-Understandings protocollo d’intesa
-Agreed Minutes Minutes agreed on signing the Free Trade Agreement between the EFTA
-States and Israel
-Joint
-Conclusions
+ex 1211.9010
+ex 1211.9090
+1302.1200
+ex 1302.1900
+1515.6000
+1602.2010
+ex 2001.9029
+2002.9021
 
-Joint EFTA-Israel Conclusions on exports from the territories;
-conclusioni congiunte AELS/Israele sulle esportazioni provenienti dai territori
+2004.9012
+2004.9022
+2005.7010
+2005.7090
+ex 2009.3011
 
-Declarations
-
-by Israel and EFTA States concerning Article 18 of the Agreement
-
-Annex I
-
-Referred to in Sub-Paragraph (a) of Article 2 – Products not covered by the
-Agreement
-Referred to in Sub-Paragraph 1(b) of Article 2 – Processed agricultural
-products
-Table I to Protocol A
-Norway
-Table IV to Protocol A
-Table VI to Protocol A
-Liechtenstein, Switzerland
-Table VII to Protocol A
-Iceland – List 1
-Table VII to Protocol A
-Iceland – List 2
-Table VIII to Protocol A
-Israel
-Referred to in Sub-Paragraph 1(c) of Article 2 – Fish and other marine
-products
-Concerning the definition of the concept of «originating products» and
-methods of administrative co-operation
-Annex I to Protocol B
-Introductory notes to the list in Annex II
-Annex II to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Annex III A to Protocol B Specimens of movement certificate EUR 1 and
-application for a movement certificate EUR 1
-Annex III B to Protocol B Specimens of movement certificate EUR-MED
-and application for a movement certificate
-EUR-MED
-Annex IV A to Protocol B Text of the invoice declaration
-Annex IV B to Protocol B Text of the invoice declaration EUR-MED
-Referred to in Paragraph 1 of Article 5 (deleted) – Customs duties of a fiscal
-nature
-
-Protocol A
-
-Annex II
-Protocol B
-
-Protocol C
-
-15
+2205.1020
+2205.9020
+2207.1000
+2207.2000
 
 22
 
-Questi all., prot. e dichiarazioni (con l’eccezione del Prot. d’intesa e dei conclusioni
-congiunte AELS/Israele sulle esportazioni provenienti dai territori) non sono pubblicati né
-nella RU né nella RS. Sono disponibili solo in inglese e possono essere consultati sul sito
-internet dell’AELS, all’indirizzo seguente:
-http://www.efta.int/legal-texts/free-trade-relations/israel/
+Ordinamento tariffale AELS
 
-Acc. con Israele
+Designazione delle merci
 
-Annex III
-Annex IV
-Annex V
-Annex VI
-Annex VII
-Protocol D
-Annex VIII
+Basilico, melissa, salvia, rosmarino, menta, borrana, maggiorana volgare e
+citronella, freschi o secchi:
+– intieri, non lavorati
+– altri
+Succhi e estratti vegetali di liquirizia
+Altri succhi e estratti vegetali, per la preparazione di bevande
+Olio di ioioba e sue frazioni, anche raffinato, ma non modificato
+chimicamente
+Preparazioni di fegato di qualsiasi animale, a base di fegato d’oca
+Olive, preparate o conservate nell’aceto o nell’acido acetico:
+Polpe, puree e concentrati di pomodori, in recipienti ermeticamente chiusi,
+aventi tenore, in peso, di estratto secco di 25 % o più, composti di pomodori
+e acqua, con o senza aggiunta di sale o altre sostanze di conservazione o di
+condimento, in recipienti non eccedenti 5 kg
+Olive, preparate o conservate, ma non nell’aceto o nell’acido acetico,
+congelate:
+– in recipienti eccedenti 5 kg
+– in recipienti non eccedenti 5 kg
+Olive, preparate o conservate, ma non nell’aceto o nell’acido acetico, non
+congelate:
+– in recipienti eccedenti 5 kg
+– in recipienti non eccedenti 5 kg
+Succo di limone, greggio (anche stabilizzato), senza aggiunta di zuccheri o
+di altri dolcificanti, concentrato
+Vermut e altri vini di uve fresche aromatizzati con piante o con sostanze
+aromatiche, con titolo alcolometrico volumico non eccedente 18 % vol:
+– in recipienti di capacità non eccedente 2 l
+– altri
+Alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol
+o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo:
+– alcole etilico non denaturato con titolo alcolometrico volumico di
+80 % vol o più
+– alcole etilico e acquaviti, denaturati, di qualsiasi titolo
+
+Accordo con Israele
 
 0.632.314.491
 
-Referred to in Paragraph 2 of Article 6 (deleted) – Customs duties on exports
-and charges having equivalent effect
-Referred to in Paragraph 2 of Article 7 (deleted) – Quantitative restrictions
-and measures having equivalent effect
-Referred to in Article 15 – Protection of intellectual property
-Referred to in Paragraph 2 of Article 18 (deleted) – Criteria for assessment in
-the application of Article 18
-Referred to in Paragraph 3 of Article 18 (deleted) – Transparency of State
-Aid measures
-Concerning the treatment that may be applied by Liechtenstein and Switzerland to imports of certain products subject to the scheme for building up
-compulsory reserves
-Referred to in Article 25bis – Constitution and functioning of the Arbitral
-Tribunal
+B. Riduzione tariffale del 50 %
+Voce della tariffa
+doganale svizzera
 
-Joint Committee
-Decisions
-No 1-06
-Amendments to Articles 18 and 23 and Annex II, and deletion of Annexes VI
-and VIII – State Aid
-No 4-05
-Amendment to Article 22 concerning balance of payments difficulties
-No 3-05
-Mutual administrative assistance in customs matters
-No 2-05
-Amendments to Protocol B
-No 1-05
-Administrative Arrangement
-No 1-05
-Administrative arrangement concerning the implementation of Protocol B
-and Annex II of the bilateral agricultural agreements
-No 2-03
-Annex II
-No 1-03
-Annex I
-No 2-99
-Deletion Annex IV
-No 1-99
-Amendment to Annex II
-No 6-97
-Amendment to Annex VI to Protocol B
-No 5-97
-Introduction of a new Article 25bis and Annex VIII on arbitration procedure
-No 4-97
-Amendment to Annex IV (deleted by 2-99)
-No 3-97
-Deletion of Annex III
-No 2-97
-Deletion of Protocol C
-No 1-97
-Amendment to Annex I
-No 5-96
-Amendment to Article 37 – Depositary
-No 4-96
-Amendment of Annex IV
-No 3-96
-Amendment of Annex III (deleted by 3-97)
-No 2-96
-Amendment to Protocol C (deleted by 2-97)
-No 1-96
-Amendment to Protocol A
-No 4-93
-Amendment to and corrections of technical errors in annexes and protocols to
-the Agreement
-No 3-93
-Amendment to Protocol A
-No 2-93
-Sub-committee on customs and origin matters
-No 1-93
-Rules of procedure Joint Committee
+0603.9090
+0604.9990
+
+ex 0704.9090
+ex 0705.1110
+0707.0000
+ex 0709.3000
+0709.4000
+0709.6012
+ex 0709.9090
+0711.2000
+ex 0711.9000
+
+ex 0712.9010
+ex 0712.9090
+ex 0712.9090
+0713.2090
+0805.1000
+0805.2000
+0805.4000
+0807.1000
+ex 0812.9000
+
+ex 1509.1000
+ex 1509.9000
+21
+
+Designazione delle merci
+
+Aliquota di dazio
+Fr./100 kg lordi
+
+Fiori recisi, diversi da quelli allo stato naturale
+Fogliame, foglie, rami e altre parti di piante, senza fiori né
+boccioli di fiori, e erbe, muschi e licheni, per mazzi o per
+ornamento, freschi, essiccati, imbianchiti tinti, impregnati o
+altrimenti preparati
+Cavoli cinesi, importati nel periodo dal 1° gennaio al 31 maggio
+Insalata iceberg, fresca o refrigerata, importata nel periodo dal
+1° novembre al 31 marzo
+Cetrioli e cetriolini, freschi o refrigerati
+Melanzane, fresche o refrigerate, importate nel periodo dal
+1° aprile al 31 ottobre
+Sedani, esclusi i sedani-rapa, freschi o refrigerati
+Peperoni, freschi o refrigerati, importati nel periodo
+dal 1° aprile al 31 ottobre
+Olive, zucchine, aneto, maggiorana coltivata, acetosa, cerfoglio,
+coriandolo, satureia, levistico, prezzemolo, crescione di fontana,
+rucola, estragone e sedano, freschi o refrigerati
+Olive, temporaneamente conservate ma non atte per
+l’alimentazione nello stato in cui sono presentate
+Pimenti del genere capsicum o del genere pimenta, temporaneamente conservati ma non atti per l’alimentazione nello stato
+in cui sono presentati
+Cerfoglio, rucola, estragone, prezzemolo, anche tagliati in pezzi
+o a fette oppure tritati o polverizzati, ma non altrimenti preparati
+– in recipienti eccedenti 5 kg
+– altri
+Granturco dolce, secco, anche tagliato in pezzi o a fette oppure
+tritato o polverizzato, ma non altrimenti preparato in recipienti
+non eccedenti 5 kg
+Ceci, secchi, sgranati, anche decorticati o spezzati
+Arance, fresche o secche
+Mandarini, freschi o secchi
+Pompelmi e pomeli, freschi o secchi
+Meloni (compresi i cocomeri) e papaie, freschi
+Agrumi temporaneamente conservati (per esempio, con anidride
+solforosa o in acqua salata, solforata o con aggiunta di altre
+sostanze atte ad assicurarne temporaneamente la
+conservazione), ma non atti per l’alimentazione nello stato in
+cui sono presentati
+Olio d’oliva, vergine, diverso da quello per usi tecnici
+Olio d’oliva, non vergine, diverso da quello per usi tecnici
+
+125.—
+
+50.—
+5.—
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+10.—
+20.—
+25.–21
+2.25
+5.—
+5.—
+1.50
+5.—
+
+5.—
+5.50
+5.50
+
+Riduzione di Fr. 15.– per 100 kg peso lordo, alfine di adattare l’aliquota a quella valida
+per il granturco dolce di altre voci di tariffa.
 
 23
 
 0.632.314.491
 
+Voce della tariffa
+doganale svizzera
+
+1602.1000
+1602.3100
+ex 1602.3900
+ex 2001.9029
+
+2002.1010
+2002.1020
+2002.9010
+2002.9029
+ex 2005.9010
+ex 2005.9090
+ex 2006.0090
+2008.1190
+ex 2008.1900
+2008.3010
+ex 2008.9200
+ex 2009.1110
+ex 2009.1910
+ex 2009.2010
+ex 2009.3019
+2009.50
+2009.6020
+2204.2120
+2204.2920
+
+22
+
+24
+
 Ordinamento tariffale AELS
 
-Campo d’applicazione il l° luglio 1993
+Designazione delle merci
+
+Aliquota di dazio
+Fr./100 kg lordi
+
+Preparazioni omogeneizzate, di carni, di frattaglie o di sangue
+Preparazioni e conserve (diverse da quelle della voce 1601), di
+carni, di frattaglie o di sangue, di tacchina
+Petti d’oca, affumicati
+Pimenti del genere Capsicum o del genere Pimenta, preparati o
+conservati nell’aceto o nell’acido acetico
+Pomodori preparati o conservati, ma non nell’aceto o nell’acido
+acetico:
+– pomodori, interi o in pezzi:
+– – in recipienti eccedenti 5 kg
+– – in recipienti non eccedenti 5 kg
+– altri:
+– – in recipienti eccedenti 5 kg
+– – in recipienti non eccedenti 5 kg
+Pimenti del genere Capsicum o del genere Pimenta, capperi,
+carciofi, preparati o conservati, ma non nell’aceto o nell’acido
+acetico, in recipienti eccedenti 5 kg
+Pimenti del genere Capsicum o del genere Pimenta, capperi,
+carciofi, preparati o conservati, ma non nell’aceto o nell’acido
+acetico, in recipienti non eccedenti 5 kg
+Agrumi, confettati allo zucchero (sgocciolati, diacciati o cristallizzati)
+Arachidi, altrimenti preparate o conservate
+Nocciole, pistacchi, altrimenti preparate o conservate
+Polpe di agrumi, senza aggiunta di zuccheri o di altri dolcificanti
+Miscugli, esclusi quelli della voce 2008.19 e quelli a base di
+cereali
+Succhi d’arancia, congelati, senza aggiunta di zuccheri o di altri
+dolcificanti, concentrati
+Succhi d’arancia, diversi da quelli congelati, senza aggiunta di
+zuccheri o di altri dolcificanti, concentrati
+Succhi di pompelmo o di pomelo, senza aggiunta di zuccheri o
+di altri dolcificanti, concentrati
+Succhi di altri agrumi (escluso H succo di limone, greggio
+anche stabilizzato), senza aggiunta di zuccheri o di altri dolcificanti, concentrati
+Succhi di pomodoro
+Succhi di uva (compresi i mosti di uva), concentrati
+Vini dolci, specialità e mistelle, in recipienti di capacità non
+eccedente 2 l
+Vini dolci, specialità e mistelle, in recipienti di capacità
+eccedente 2 l
+
+42.50
+25.—
+25.—
+25.—
+
+6.50
+11.50
+6.50
+11.50
+25.—
+35.—
+22.50
+6.–22
+7.50
+12.50
+20.—
+14.—
+14.—
+14.—
+14.—
+10.—
+50.—
+17.50
+15.—
+
+Riduzione del 50 % sull’attuale alöiquota preferenziale accordata ai Paesi in sviluppo.
+
+Accordo con Israele
+
+0.632.314.491
+
+C. Riduzione tariffale del 20 %
+Voce della tariffa
+doganale svizzera
+
+0603.1019
+ex 2009.1120
+ex 2009.1920
+ex 2009.2020
+2204.1000
+
+Designazione delle merci
+
+Aliquota di dazio
+Fr./100 kg lordi
+
+Altri fiori (diversi dai garofani e dalle rose), freschi, recisi,
+importati nel periodo dal 1° maggio al 25 ottobre
+Succhi d’arancia:
+– congelati, con aggiunta di zuccheri o di altri dolcificanti,
+concentrati
+– non congelati, con aggiunta di zuccheri o di altri dolcificanti,
+concentrati
+Succhi di pompelmo o di pomelo, con aggiunta di zuccheri o di
+altri dolcificanti, concentrati
+Vini spumanti, di uve fresche
+
+20.—
+56.—
+56.—
+56.—
+104.—
+
+D. Altri prodotti d’esportazione dai quali lo Stato di Israele trae
+un interesse23
+Voce della tariffa
+doganale svizzera
+
+Designazione delle merci
+
+ex 0602
+0603.1021
+0603.1022
+0603.1029
+
+Altre piante vive (comprese le loro radici), talee e marze
+Tulipani, recisi, freschi, importati nel periodo dal 26 ottobre al 30 aprile
+Rose, recise, fresche, importate nel periodo dal 26 ottobre al 30 aprile
+Altri fiori (diversi dai tulipani e dalle rose), recisi, freschi, importati nel
+periodo dal 26 ottobre al 30 aprile
+Pectina, solida
+Pectina, liquida
+Confetture, gelatine, marmellate, puree e paste di frutta, ottenute mediante
+cottura, con o senza aggiunta di zuccheri o di altri dolcificanti (diverse dalle
+preparazioni omogeneizzate):
+– di agrumi:
+– – senza aggiunta di zuccheri o di altri dolcificanti
+– – con aggiunta di zuccheri odi altri dolcificanti
+– altre:
+– – senza aggiunta di zuccheri o di altri dolcificanti:
+– – – frutta tropicali
+– – – altre
+– – con aggiunta di zuccheri odi altri dolcificanti:
+– – – frutta tropicali
+– – – altre
+Acquaviti di vino o di vinacce, ancora da specificare:
+– in recipienti di capacità eccedente 2 l
+– altre
+
+1302.2010
+1302.2020
+
+2007.9110
+2007.9120
+2007.9911
+2007.9919
+2007.9921
+2007.9929
+ex 2208.2011
+ex 2208.2021
+
+23
+
+Per il momento su questi prodotti non sono accordate concesioni tariffali. Questa
+possibilità sarà esaminata al più tardi entro 2 anni a contare dalla data d’entrata in vigore
+di questo Acc.
+
+25
+
+0.632.314.491
+
+Ordinamento tariffale AELS
+
+Allegato II
+
+Regole d’origine e modalità di cooperazione amministrativa
+applicabili ai prodotti menzionati nel presente Accordo
+1. (1) Per l’applicazione dell’Accordo, un prodotto è considerato originario
+d’Israele qualora sia stato interamente ottenuto in questo Paese.
+(2) Sono considerati interamente ottenuti in Israele:
+a) i prodotti del regno vegetale ivi raccolti;
+b) gli animali viventi ivi nati e allevati;
+c) i prodotti provenienti da animali viventi che ivi fanno parte di un allevamento;
+d) le merci ivi fabbricate esclusivamente a partire da prodotti sotto le lettere (a)–(c).
+(3) I materiali d’imballaggio e i recipienti da condizionamento che contengono
+un prodotto non vanno presi in considerazione per stabilire se quest’ultimo
+sia stato o meno interamente fabbricato sul posto e non è neppure necessario
+stabilire se i materiali d’imballaggio o i recipienti per il condizionamento
+siano o meno originari.
+2. In deroga al paragrafo 1, sono considerati prodotti originari quelli menzionati
+nelle colonne 1 e 2 dell’elenco che figura nell’appendice al presente Allegato, ottenuti in Israele e contenenti materie non necessariamente originarie del luogo, con
+riserva che siano adempiute le condizioni definite nella colonna 3 relative alle lavorazioni e trasformazioni.
+3. (1) Il trattamento preferenziale previsto nell’Accordo sarà concesso unicamente
+ai prodotti che da Israele sono trasportati direttamente in Svizzera senza passare attraverso un altro territorio. Tuttavia, i prodotti originari d’Israele che
+costituiscono un solo invio, non frammentato, possono essere trasportati
+attraverso altri territori, all’occorrenza con trasbordo o deposito temporaneo
+su detti territori, sempreché l’attraversamento di questi sia giustificato da
+questioni geografiche e che i prodotti in questione rimangano sotto la sorveglianza delle autorità doganali dei Paesi di transito o di deposito, non vengano commerciati o consumati e non abbiano subito altre operazioni se non
+quelle di scarico e carico oppure ogni altra operazione destinata a garantirne
+la conservazione.
+(2) Alle autorità doganali del Paese d’importazione deve essere fornita la prova
+dell’avvenuta osservanza delle condizioni di cui al paragrafo (1) qui innanzi
+in conformità delle disposizioni dell’articolo 12 capoverso 6 del Protocollo
+B all’Accordo tra gli Stati dell’AELS e Israele.
+4. I prodotti originari, ai sensi del presente Accordo, sono importati in Svizzera
+conformemente all’Accordo su presentazione sia di un certificato di circolazione
+delle merci EUR. 1 sia di una fattura corredata di una dichiarazione dell’esportatore,
+rilasciata o redatta secondo le disposizioni del Protocollo B all’Accordo tra gli Stati
+dell’AELS e Israele.
+26
+
+Accordo con Israele
+
+0.632.314.491
+
+5. Le disposizioni contenute nel Protocollo B all’Accordo tra gli Stati dell’AELS e
+Israele relative al rimborso o all’esenzione dei dazi, i certificati d’origine e la cooperazione amministrativa si applicano mutatis mutandis, restando inteso che il divieto
+del rimborso o dell’esenzione dei dazi che contengono queste disposizioni diviene
+esecutivo soltanto in caso di prodotti del tipo di quelli cui si applica l’Accordo tra gli
+Stati dell’AELS e Israele.
+
+27
+
+0.632.314.491
+
+Ordinamento tariffale AELS
+
+Appendice all’Allegato II
+Lista dei prodotti citati alla cifra 2 per i quali sono applicabili altre condizioni diverse dal criterio dell’ottenimento integrale.
+Voce di
+tariffa24
+
+Designazione delle merci
+
+1
+
+2
+
+ex 0603
+
+Fiori, recisi, essiccati, diversi da quelli
+allo stato naturale
+Fogliame, foglie, rami e altre parti di
+piante, senza fiori né boccioli di fiori,
+e erbe, muschi e licheni, per mazzi o
+per ornamento, freschi, essiccati,
+imbianchiti, tinti, impregnati o
+altrimenti preparati
+Olive, pimenti del genere Capsicum e
+del genere Pimenta temporaneamente
+conservati (per esempio, con anidride
+solforosa o in acqua salata, solforata o
+con aggiunta di altre sostanze atte ad
+assicurarne temporaneamente la
+conservazione) ma non atti per
+l’alimentazione nello stato in cui sono
+presentati
+Agrumi temporaneamente conservati
+(per esempio, con anidride solforosa o
+in acqua salata, solforata o con
+aggiunta di altre sostanze atte ad
+assicurarne temporaneamente la
+conservazione), ma non atti per
+l’alimentazione nello stato in cui sono
+presentati
+Scorze di agrumi o di meloni
+(comprese quelle di cocomeri),
+fresche, congelate, presentate in acqua
+salata, solforata o con aggiunta di altre
+sostanze atte ad assicurarne temporaneamente la conservazione, oppure
+secche
+Succhi e estratti vegetali di liquirizia e
+altri succhi e estratti vegetali, per la
+preparazione di bevande (diversi da
+quelli di luzppolo)
+Olio di oliva
+
+ex 0604
+
+ex 0711
+
+ex 0812
+
+0814
+
+ex 1302
+
+1509
+ex 1515
+
+24
+
+28
+
+Olio di ioioba e sue frazioni, anche
+raffinato, ma non modificato
+chimicamente
+
+RS 630.10, All.
+
+Lavorazione o trasformazione di materiali non
+originari che conferisce il carattere di prodotti
+originari
+3
+
+Fabbricazione in cui tutti i fiori utilizzati
+devono essere già prodotti originari
+Fabbricazione in cui tutti i materiali
+vegetali utilizzati devono essere già
+prodotti originari
+
+Fabbricazione in cui le olive e i pimenti
+del genere Capsicum e del genere
+Pimenta utilizzati devono essere già
+originari
+
+Fabbricazione in cui tutti i frutta utilizzati devono essere già prodotti originari
+
+Fabbricazione in cui tutte le scorze
+utilizzate devono essere già prodotti
+originari
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 50% del
+prezzo franco fabbrica del prodotto
+Fabbricazione in cui tutte le olive utilizzate devono essere già prodotti originari
+Fabbricazione in cui tutti i materiali
+vegetali utilizzati devono essere già
+prodotti originari
+
+Accordo con Israele
+
+Voce di
+tariffa
+
+Designazione delle merci
+
+1
+
+2
+
+ex 1602
+
+Preparazioni di fegato di qualsiasi
+animale, a base di fegato d’oca;
+preparazioni omogeneizzate, di carni,
+di frattaglie o di sangue; preparazioni
+e conserve, di carni, di frattaglie o di
+sangue, di tacchina; petti d’oca,
+affumicati
+Olive e pimenti del genere Capsicum
+o del genere Pimenta, preparati o
+conservati nell’aceto o nell’acido
+acetico
+Pomodori preparati o conservati, ma
+non nell’aceto o nell’acido acetico
+
+ex 2201
+
+2002
+ex 2004
+
+ex 2204
+
+Olive, preparate o conservate, ma non
+nell’aceto o nell’acido acetico,
+congelate
+Olive, pimenti del genere Capsicum o
+del genere Pimenta, preparati o conservati, ma non nell’aceto o nell’acido
+acetico, non congelati
+Agrumi, confettati allo zucchero
+(sgocciolati, diacciati o cristallizzati)
+Arachidi, nocciole, pistacchi e
+miscugli, esclusi quelli della voce
+2008.19 e quelli a base di cereali,
+altrimenti preparati o conservati; polpe
+di agrumi, senza aggiunta di zuccheri
+o di altri dolcificanti
+Succhi d’arancia e di pompelmo o di
+pomelo, anche con aggiunta di
+zuccheri o di altri dolcificanti,
+concentrati; succo di limone, greggio e
+succhi di altri agrumi, senza aggiunta
+di zuccheri o di altri dolcificanti,
+concentrati; succhi di uva (compresi i
+mosti di uva), concentrati
+Vini spumanti di uve fresche
+
+ex 2204
+
+Vini dolci, specialità e mistelle
+
+ex 2205
+
+Vermut e altri vini di uve fresche
+aromatizzati con piante o con sostanze
+aromatiche, con titolo alcolometrico
+volumico non eccedente 18 % vol:
+
+ex 2005
+
+ex 2006
+ex 2008
+
+ex 2009
+
+0.632.314.491
+
+Lavorazione o trasformazione di materiali non
+originari che conferisce il carattere di prodotti
+originari
+3
+
+Fabbricazione in cui tutti i materiali del
+capitolo 2 utilizzati devono essere già
+originari
+
+Fabbricazione in cui tutti i materiali del
+capitolo 7 utilizzati devono essere già
+originari
+Fabbricazione in cui tutti i materiali del
+capitolo 7 utilizzati devono essere già
+originari
+Fabbricazione in cui tutti i materiali del
+capitolo 7 utilizzati devono essere già
+originari
+Fabbricazione in cui tutti i materiali del
+capitolo 7 utilizzati devono essere già
+originari
+Fabbricazione in cui tutti i frutta utilizzati devono essere già prodotti originari
+Fabbricazione in cui tutti i materiali dei
+capitoli 7, 8 e 12, utilizzati devono essere
+già originari
+
+Fabbricazione in cui tutti i materiali dei
+capitoli 7 e 8, utilizzati devono essere già
+originari
+
+Fabbricazione in cui tutte le uve
+utilizzate devono essere prodotti
+originari interamente ottenuti
+Fabbricazione in cui tutte le uve o
+qualsiasi materiale ricavato dall’uva
+utilizzati devono essere prodotti originari
+interamente ottenuti
+Fabbricazione in cui tutte le uve o
+qualsiasi materiale ricavato dall’uva
+utilizzati devono essere prodotti originari
+interamente ottenuti
+
+29
+
+0.632.314.491
+
+Voce di
+tariffa
+
+Designazione delle merci
+
+1
+
+2
+
+ex 2207
+
+Alcole etilico non denaturato con
+titolo alcolometrico volumico di 80 %
+vol o più; alcole etilico e acquaviti,
+denaturati, di qualsiasi titolo
+
+30
+
+Ordinamento tariffale AELS
+
+Lavorazione o trasformazione di materiali non
+originari che conferisce il carattere di prodotti
+originari
+3
+
+Fabbricazione a partire da materiali di
+qualsiasi voce, escluse le voci 2207 e
+2208
+
+0.632.314.491
+
+Accordo con Israele
+
+Campo d’applicazione dell’accordo il l° luglio 1993
 Stati partecipanti
 
 Ratificazione
 
+Austria
+Finlandia
 Israele
-Liechtensteina
 Norvegia
 Svezia
 Svizzera
 
+30 dicembre
+23 dicembre
 28 dicembre
-
-1992
-
-1° gennaio
-
-1993
-
 22 dicembre
 10 dicembre
 11 maggio
 
+Entrata in vigore
+
+1992
+1992
+1992
 1992
 1992
 1993
 
+1° gennaio
+1° gennaio
+1° gennaio
 1° gennaio
 1° gennaio
 1° luglio
@@ -1184,9 +1809,14 @@ Svizzera
 1993
 1993
 1993
+1993
+1993
+1993
 
-a Applicazione provvisoria dal 1° mar. 1993.
+31
 
-24
+0.632.314.491
 
-Entrata in vigore
+32
+
+Ordinamento tariffale AELS
