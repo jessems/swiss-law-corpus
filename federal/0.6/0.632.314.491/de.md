@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Abkommen vom 17. September 1992 zwischen den EFTA-Staaten und Israel (mit Verständigungsprotokoll, Erkl. und Anhängen)"
 lang: "de"
-version: "2006-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20060829/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20060829-de-pdf-a.pdf"
+version: "2008-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20080711/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20080711-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ format: "pdf"
 0.632.314.491
 
 Abkommen
-zwischen den EFTA-Staaten und Israel
+zwischen den EFTA-Staaten und Israel2
 Abgeschlossen in Genf am 17. September 1992
-Von der Bundesversammlung genehmigt am 17. März 19932
+Von der Bundesversammlung genehmigt am 17. März 19933
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1993
 In Kraft getreten für die Schweiz am 1. Juli 1993
 
@@ -38,19 +38,21 @@ Ihre Bereitschaft bekundend, Massnahmen zu treffen, um eine harmonische Entwickl
 dieses Abkommen fallen, zu vertiefen und zu diversifizieren und auf diese Weise
 einen Rahmen sowie ein geeignetes Umfeld auf der Grundlage der Gleichberechtigung und der Nichtdiskriminierung zu schaffen;
 Eingedenk des gegenseitigen Interesses der EFTA-Staaten und Israels an der fortwährenden Stärkung des multilateralen Handelssystems und in der Erwägung des
-Umstandes, dass sie Parteien des Allgemeinen Zoll- und Handelsabkommens3 sind,
+Umstandes, dass sie Parteien des Allgemeinen Zoll- und Handelsabkommens4 sind,
 dessen Bestimmungen und Instrumente eine Grundlage ihrer Aussenhandelspolitik
 bilden;
-Entschlossen, zu diesem Zweck Massnahmen zu treffen, die auf eine schrittweise
-Beseitigung der Handelsschranken zwischen den EFTA-Staaten und Israel im Einklang mit den Bestimmungen jenes Abkommens, insbesondere derjenigen, über die
-Errichtung von Freihandelszonen, abzielen;
 
 AS 1993 2477; BBl 1993 I 320
 1
 Übersetzung des englischen Originaltextes
 2
-Art. 1 Abs. 1 Bst. a–c des BB vom 17. März 1993 (AS 1993 2476).
+Die Anhänge und Prot. zum Abk. sind in der AS nicht veröffentlicht. Sie können beim
+BBL, Verkauf Bundespublikationen, 3003 Bern bezogen oder auf der Internetseite der
+EFTA in englischer Sprache konsultiert werden:
+http://www.efta.int/search?SearchableText=Israel
 3
+Art. 1 Abs. 1 Bst. a des BB vom 17. März 1993 (AS 1993 2476).
+4
 SR 0.632.21
 
 1
@@ -59,6 +61,9 @@ SR 0.632.21
 
 Zollbehandlung EFTA
 
+Entschlossen, zu diesem Zweck Massnahmen zu treffen, die auf eine schrittweise
+Beseitigung der Handelsschranken zwischen den EFTA-Staaten und Israel im Einklang mit den Bestimmungen jenes Abkommens, insbesondere derjenigen, über die
+Errichtung von Freihandelszonen, abzielen;
 In Bestätigung ihres gemeinsamen Wunsches, sich am Prozess der wirtschaftlichen
 Integration schrittweise und dauerhaft zu beteiligen,
 In der Erwägung, dass keine Bestimmung dieses Abkommens dahin ausgelegt
@@ -113,24 +118,24 @@ mit Ursprung in einem EFTA-Staat oder in Israel.
 fallen, richtet sich nach Artikel 11.
 3. Dieses Abkommen findet auf die Handelsbeziehungen zwischen den einzelnen
 EFTA-Staaten einerseits und Israel anderseits Anwendung. Für die Handelsbeziehungen zwischen den EFTA-Staaten gilt dieses Abkommen nur, wenn es dies ausdrücklich vorsieht.
-Art. 3
-
-Ursprungsregeln
-
-1. Das Protokoll B legt die Ursprungsregeln und die Verfahren für die administrative Zusammenarbeit fest.
 
 2
 
 Abk. zwischen den EFTA-Staaten und Israel
 
+Art. 3
+
 0.632.314.491
 
+Ursprungsregeln
+
+1. Das Protokoll B legt die Ursprungsregeln und die Verfahren für die administrative Zusammenarbeit fest.
 2. Die Parteien treffen geeignete Massnahmen, unter Einschluss regelmässiger
 Überprüfungen und Vorkehrungen für die administrative Zusammenarbeit, um zu
 gewährleisten, dass die Bestimmungen von Artikel 4 bis 7, 12 und 21 wirksam und
 aufeinander abgestimmt angewandt werden. Dabei berücksichtigen sie die Notwendigkeit, die dem Handel auferlegten Formalitäten soweit als möglich abzubauen und
 beidseitig zufriedenstellende Lösungen aller sich aus der Anwendung dieser Bestimmungen ergebenden Schwierigkeiten herbeizuführen.
-3. Protokoll E legt die Regeln für gegenseitige Amtshilfe im Zollbereich fest.4
+3. Protokoll E legt die Regeln für gegenseitige Amtshilfe im Zollbereich fest.5
 Art. 4
 
 Einfuhrzölle und Abgaben gleicher Wirkung
@@ -162,13 +167,11 @@ Mengenmässige Beschränkungen und Massnahmen gleicher Wirkung
 1. Im Warenverkehr zwischen den EFTA-Staaten und Israel werden keine neuen
 mengenmässigen Einfuhr- oder Ausfuhrbeschränkungen oder Massnahmen gleicher
 Wirkung eingeführt.
-2. Vorbehältlich der Bestimmungen gemäss Anhang IV werden mit dem Inkrafttreten dieses Abkommens die mengenmässigen Einfuhr- oder Ausfuhrbeschränkungen
-und Massnahmen gleicher Wirkung beseitigt.
 
-4
+5
 
 Eingefügt durch Beschluss 3/2005 vom 15. Juni 2005 des Gemischten Ausschusses
-EFTA–Israel, von der BVers genehmigt am 15. März 2008 und in Kraft getreten für die
+EFTA-Israel, von der BVers genehmigt am 15. März 2008 und in Kraft getreten für die
 Schweiz am 11. Juli 2008 (AS 2008 3967 3759; BBl 2006 1767).
 
 3
@@ -177,6 +180,8 @@ Schweiz am 11. Juli 2008 (AS 2008 3967 3759; BBl 2006 1767).
 
 Zollbehandlung EFTA
 
+2. Vorbehältlich der Bestimmungen gemäss Anhang IV werden mit dem Inkrafttreten dieses Abkommens die mengenmässigen Einfuhr- oder Ausfuhrbeschränkungen
+und Massnahmen gleicher Wirkung beseitigt.
 3. Im Sinne dieses Abkommens sind unter «mengenmässigen Beschränkungen und
 Massnahmen gleicher Wirkung» Verbote oder Beschränkungen von Ein- oder Ausfuhren in einen EFTA-Staat aus Israel oder in Israel aus einem EFTA-Staat zu
 verstehen, die durch Kontingente, Ein- oder Ausfuhrbewilligungen oder andere den
@@ -210,14 +215,12 @@ Technische Vorschriften
 
 1. Die Parteien anerkennen die wichtige Rolle, welche harmonisierte internationale
 Normen und technische Vorschriften für die Entwicklung des Handels spielen.
-2. Sie bekräftigen erneut ihre Zugehörigkeit zum GATT-Abkommen über technische Handelshemmnisse5 und dessen Verfahren.
+2. Sie bekräftigen erneut ihre Zugehörigkeit zum GATT-Abkommen über technische Handelshemmnisse6 und dessen Verfahren.
 3. Ist eine Partei der Auffassung, dass eine andere Partei ihre Verpflichtungen in
 unbefriedigender Weise erfüllt hat, und ist insbesondere eine Partei der Auffassung,
 dass eine andere Partei Massnahmen getroffen hat, welche geeignet sind, Handelshemmnisse zu schaffen oder haben diese Massnahmen solche geschaffen, können
 die Parteien im Rahmen des Gemischten Ausschusses Konsultationen abhalten.
-4. Die Parteien vereinbaren, zum Zweck einer weiteren Erleichterung des Handels
-Gespräche über Möglichkeiten einer engeren Zusammenarbeit im Bereich der Prüfung und Zertifizierung aufzunehmen.
-5
+6
 
 4
 
@@ -225,9 +228,11 @@ SR 0.632.231.41
 
 Abk. zwischen den EFTA-Staaten und Israel
 
-Art. 11
-
 0.632.314.491
+
+4. Die Parteien vereinbaren, zum Zweck einer weiteren Erleichterung des Handels
+Gespräche über Möglichkeiten einer engeren Zusammenarbeit im Bereich der Prüfung und Zertifizierung aufzunehmen.
+Art. 11
 
 Handel mit landwirtschaftlichen Erzeugnissen
 
@@ -265,22 +270,21 @@ soweit der Status Israels unter dem IWF solche Beschränkungen gestattet und vor
 derart angewendet, dass sie dieses Abkommen möglichst wenig beeinträchtigen.
 Israel unterrichtet den Gemischten Ausschuss unverzüglich über die Einführung und
 über jede Änderung derartiger Massnahmen.
-Art. 14
-
-Öffentliches Beschaffungswesen
-
-1. Die Parteien betrachten die wirksame Liberalisierung des öffentlichen Beschaffungswesens als vollwertiges Ziel dieses Abkommens.
 
 5
 
 0.632.314.491
+Art. 14
 
 Zollbehandlung EFTA
 
+Öffentliches Beschaffungswesen
+
+1. Die Parteien betrachten die wirksame Liberalisierung des öffentlichen Beschaffungswesens als vollwertiges Ziel dieses Abkommens.
 2. Mit dem Inkrafttreten dieses Abkommens gewähren die Parteien gemäss dem im
-Rahmen des Allgemeinen Zoll- und Handelsabkommens6 ausgehandelten und durch
+Rahmen des Allgemeinen Zoll- und Handelsabkommens7 ausgehandelten und durch
 das Protokoll vom 2. Februar 1987 abgeänderten Abkommen über das öffentliche
-Beschaffungswesen vom 12. April 19797 ihren Unternehmen auf der Grundlage der
+Beschaffungswesen vom 12. April 19798 ihren Unternehmen auf der Grundlage der
 Gegenseitigkeit Zugang zu den Verfahren für den Abschluss von Verträgen betreffend das öffentliche Beschaffungswesen.
 3. Unter Berücksichtigung der im Rahmen des Allgemeinen Zoll- und Handelsabkommens sowie mit Drittstaaten in diesem Bereich vereinbarten Regeln und
 Bestimmungen sehen die Parteien vor, den Anwendungsbereich von Absatz 2 dieses
@@ -310,12 +314,8 @@ Anhang V aufgeführt sind. Sie treffen geeignete, wirksame und nichtdiskriminier
 Anhang V enthalten.
 2. Die Parteien vereinbaren, den wesentlichen Bestimmungen der in Artikel 2 von
 Anhang V aufgeführten multilateralen Vereinbarungen nachzukommen und alles in
-ihren Kräften stehende zu tun, um diesen Vereinbarungen sowie multilateralen
-Abkommen, welche die Zusammenarbeit im Bereich des Schutzes der Rechte des
-geistigen Eigentums fördern, beizutreten.
-
-6
 7
+8
 
 6
 
@@ -326,6 +326,9 @@ Abk. zwischen den EFTA-Staaten und Israel
 
 0.632.314.491
 
+ihren Kräften stehende zu tun, um diesen Vereinbarungen sowie multilateralen
+Abkommen, welche die Zusammenarbeit im Bereich des Schutzes der Rechte des
+geistigen Eigentums fördern, beizutreten.
 3. Die Parteien behandeln auf dem Gebiet des geistigen Eigentums ihre Angehörigen gegenseitig nicht ungünstiger als die Angehörigen irgendeines anderen Staates.
 Alle Vorteile, Vergünstigungen, Privilegien oder besondere Rechte aus
 a)
@@ -365,19 +368,18 @@ Ziele dieses Abkommens und die Erfüllung ihrer Verpflichtungen aus dem Abkommen
 dass ein EFTA-Staat eine Verpflichtung aus diesem Abkommen nicht erfüllt hat,
 kann die betroffene Partei gemäss den in Artikel 23 festgelegten Voraussetzungen
 und Verfahren geeignete Massnahmen treffen.
+
+7
+
+0.632.314.491
 Art. 17
+
+Zollbehandlung EFTA
 
 Wettbewerbsregeln für Unternehmen
 
 1. Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie
 geeignet sind, den Warenverkehr zwischen einem EFTA-Staat und Israel zu beeinträchtigen:
-
-7
-
-0.632.314.491
-
-Zollbehandlung EFTA
-
 a)
 
 alle Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und aufeinander abgestimmte Verhaltensweisen zwischen Unternehmen, die eine Verhinderung, Einschränkung oder Verfälschung des Wettbewerbs bezwecken oder bewirken;
@@ -415,11 +417,10 @@ Art. 19
 Anti-Dumping
 
 Stellt eine Partei in den diesem Abkommen unterstellten Handelsbeziehungen Dumping-Praktiken fest, kann sie im Einklang mit Artikel VI des Allgemeinen Zoll und
-Handelsabkommens8 und mit den Regeln der Abkommen, die mit diesem Artikel im
+Handelsabkommens9 und mit den Regeln der Abkommen, die mit diesem Artikel im
 Zusammenhang stehen, gemäss den in Artikel 23 festgelegten Voraussetzungen und
 Verfahren geeignete Massnahmen gegen diese Praktiken treffen.
-
-8
+9
 
 8
 
@@ -464,25 +465,25 @@ b)
 im Zusammenhang mit einem für die ausführende Partei wichtigen Erzeugnis ein ernster Versorgungsengpass entsteht oder zu entstehen droht,
 
 und wenn der ausführenden Partei in den vorgenannten Situationen ernste Schwierigkeiten entstehen oder zu entstehen drohen, kann diese Partei nach den Voraussetzungen und Verfahren des Artikels 23 geeignete Massnahmen treffen.
-Art. 229
+Art. 2210
 
 Zahlungsbilanzschwierigkeiten
 
 1. Die Parteien bemühen sich, restriktive Massnahmen aus Zahlungsbilanzgründen
 zu vermeiden.
 2. Befindet sich eine Partei in ernsthaften Zahlungsbilanzschwierigkeiten oder ist sie
-unmittelbar davon bedroht, kann sie, in Übereinstimmung mit den im GATT 199410
+unmittelbar davon bedroht, kann sie, in Übereinstimmung mit den im GATT 199411
 und in der WTO-Vereinbarung über Zahlungsbilanzbestimmungen festgelegten
 Bedingungen, zeitlich beschränkte und nichtdiskriminierende handelsbeschränkende
 Massnahmen ergreifen, welche nicht über das für die Bereinigung der Zahlungsbilanzsituation Notwendige hinausgehen. Die relevanten Bestimmungen des GATT
 1994 und die WTO-Vereinbarung über Zahlungsbilanzbestimmungen werden zum
 Bestandteil dieses Abkommens erklärt.
 
-9
-
 10
 
-Fassung gemäss Beschluss 4/2005 des Gemischten Ausschusses EFTA–Israel vom
+11
+
+Fassung gemäss Beschluss 4/2005 des Gemischten Ausschusses EFTA-Israel vom
 15. Juni 2005, von der BVers genehmigt am 15. März 2006 und für die Schweiz in Kraft
 seit 11. Juli 2008 (AS 2008 3761 3759; BBl 2006 1767).
 SR 0.632.20 Anhang 1A.1
@@ -586,32 +587,6 @@ b)
 
 sollen die von den EFTA-Staaten gegenüber Israel angewandten Vorschriften keine Diskriminierung zwischen den israelischen Staatsangehörigen, Unternehmen oder Firmen schaffen.
 
-Art. 25bis11
-
-Schiedsverfahren
-
-l. Bei Streitfällen zwischen Vertragsstaaten, die sich auf die Interpretation der
-Rechte und Pflichten der Vertragsstaaten beziehen und die nicht innerhalb von sechs
-Monaten mittels Konsultationen oder im Gemischten Ausschuss geregelt werden
-konnten, kann ein vom Streitfall betroffener Vertragsstaat mittels einer schriftlichen
-11
-
-Eingefügt durch Beschluss 5/1997 des Gemischten Ausschusses EFTA–Israel vom
-12. Nov. 1997, in Kraft für die Schweiz seit 29. Aug. 2006 (AS 2010 4527).
-
-11
-
-0.632.314.491
-
-Zollbehandlung EFTA
-
-Notifikation an den anderen vom Streitfall betroffenen Vertragsstaat das Schiedsgerichtsverfahren einleiten. Eine Kopie dieser Notifikation wird allen Vertragsstaaten
-zugesandt.
-2. Die Zusammensetzung und Arbeitsweise des Schiedsgerichtes ist im Anhang
-VIII geregelt.
-3. Das Schiedsgericht entscheidet den Streitfall in Übereinstimmung mit den Bestimmungen dieses Abkommens und den anwendbaren Regeln und Prinzipien des
-internationalen Rechts.
-4. Der Urteilsspruch des Schiedsgerichtes ist endgültig und bindet die Streitparteien.
 Art. 26
 
 Einsetzung des Gemischten Ausschusses
@@ -621,6 +596,13 @@ Der Gemischte Ausschuss ist mit der Verwaltung des Abkommens betraut und sorgt
 für dessen ordnungsgemässe Durchführung.
 2. Zur ordnungsgemässen Durchführung dieses Abkommens tauschen die Parteien
 Informationen aus und halten auf Antrag einer Partei im Gemischten Ausschuss
+
+11
+
+0.632.314.491
+
+Zollbehandlung EFTA
+
 Konsultationen ab. Der Ausschuss prüft laufend die Möglichkeit, die Handelsschranken zwischen den EFTA-Staaten und Israel weiter abzubauen.
 3. Der Gemischte Ausschuss kann gemäss den Voraussetzungen in Artikel 27
 Absatz 3 in den in diesem Abkommen vorgesehenen Fällen Beschlüsse fassen. In
@@ -642,14 +624,7 @@ Geschäftsordnung, die unter anderem Bestimmungen über die Einberufung von
 Sitzungen und über die Ernennung und die Amtsdauer des Vorsitzenden enthält.
 5. Der Gemischte Ausschuss kann die Einsetzung von Unterausschüssen und Arbeitsgruppen beschliessen, die ihm bei der Erfüllung seiner Aufgaben zur Seite
 stehen.
-
-12
-
-Abk. zwischen den EFTA-Staaten und Israel
-
 Art. 28
-
-0.632.314.491
 
 Evolutivklausel
 
@@ -671,6 +646,13 @@ jener der Dienstleistungen und der Investitionen. Im Rahmen ihrer Bemühungen um
 eine schrittweise Vertiefung und Ausweitung ihrer Kooperation arbeiten sie zusammen, um eine schrittweise Liberalisierung und eine gegenseitige Marktöffnung für
 Investitionen und für den Handel mit Dienstleistungen zu erreichen. Sie berücksichtigen dabei die einschlägigen Arbeiten des GATT. Sie trachten danach, einander
 eine nicht ungünstigere Behandlung einzuräumen als den auf ihren Staatsgebieten
+
+12
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+0.632.314.491
+
 tätigen einheimischen und ausländischen Unternehmen, vorausgesetzt, dass ein
 Gleichgewicht der Rechte und Pflichten zwischen den Parteien besteht.
 2. Die Modalitäten dieser Zusammenarbeit werden im Gemischten Ausschuss
@@ -694,13 +676,7 @@ Art. 32
 Räumlicher Anwendungsbereich
 
 Dieses Abkommen findet im Gebiet der Parteien Anwendung.
-
-13
-
-0.632.314.491
 Art. 33
-
-Zollbehandlung EFTA
 
 Inkrafttreten
 
@@ -724,7 +700,13 @@ Sofern es sich nicht um Änderungen im Sinne von Artikel 30 handelt, die vom
 Gemischten Ausschuss zu beschliessen sind, werden Änderungen dieses Abkommens den Parteien zur Ratifikation oder Genehmigung unterbreitet; sie treten in
 Kraft, sobald sie von allen Parteien ratifiziert oder genehmigt worden sind. Die
 Ratifikations- oder Genehmigungsurkunden werden beim Depositarstaat hinterlegt.
+
+13
+
+0.632.314.491
 Art. 35
+
+Zollbehandlung EFTA
 
 Beitritt
 
@@ -743,6 +725,18 @@ treten alle EFTA-Staaten zurück, erlischt es nach Ablauf der letzten Kündigung
 3. Jeder EFTA-Staat, der vom Übereinkommen zur Errichtung der Europäischen
 Freihandelsassoziation12 zurücktritt, hört ipso facto am selben Tag auf, Partei dieses
 Abkommens zu sein.
+Art. 37
+
+Depositar
+
+Die Regierung Schwedens, die als Depositar handelt, notifiziert allen Staaten, welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttreten
+dieses Abkommens, seine Erlöschung oder jeden Rücktritt vom Abkommen.
+Zu Urkund dessen haben die Unterzeichner, die hiezu gebührend bevollmächtigt
+sind, das vorliegende Abkommen unterzeichnet.
+Geschehen zu Genf, am 17. September 1992, in einer einzigen verbindlichen Ausfertigung in englischer Sprache, die bei der Regierung Schwedens hinterlegt wird. Der
+Depositar wird allen Signatarstaaten und Staaten, die diesem Abkommen beitreten,
+eine beglaubigte Abschrift übermitteln.
+
 12
 
 14
@@ -751,32 +745,14 @@ SR 0.632.31
 
 Abk. zwischen den EFTA-Staaten und Israel
 
-Art. 37
-
 0.632.314.491
-
-Depositar
-
-Die Regierung Norwegens13, die als Depositar handelt, notifiziert allen Staaten,
-welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttreten dieses Abkommens, seine Erlöschung oder jeden Rücktritt vom Abkommen.
-Zu Urkund dessen haben die Unterzeichner, die hiezu gebührend bevollmächtigt
-sind, das vorliegende Abkommen unterzeichnet.
-Geschehen zu Genf, am 17. September 1992, in einer einzigen verbindlichen Ausfertigung in englischer Sprache, die bei der Regierung Schwedens hinterlegt wird. Der
-Depositar wird allen Signatarstaaten und Staaten, die diesem Abkommen beitreten,
-eine beglaubigte Abschrift übermitteln.
-
-13
-
-Formulierung gemäss Beschluss 5/1996 des Gemischten Ausschusses EFTA-Israel vom
-14. Febr. 1996, für die Schweiz in Kraft seit 13. Mai 2004 (AS 2010 4525).
-
-15
-
-0.632.314.491
-
-Zollbehandlung EFTA
 
 Verständigungsprotokoll
+Abgeschlossen in Genf am 17. September 1992
+Von der Bundesversammlung genehmigt am 17. März 199313
+Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1993
+In Kraft getreten für die Schweiz am 1. Juli 1993
+
 Einfuhrabgabe
 1. Israel bekräftigt seine gegenüber dem GATT eingegangene Verpflichtung, die
 Einfuhrabgabe spätestens am 31. Dezember 1994 von 2 auf 1 % zu senken.
@@ -796,6 +772,8 @@ aufgrund der Berechnung mit TAMA-Zuschlag.
 das folgende:
 a)
 
+13
+
 Der Importeur hat während des Jahres, das dem Kalenderjahr vorausgeht, in
 welchem er den Status als registrierter Importeur beantragt, Waren beliebigen Ursprungs in Israel eingeführt, deren Gesamtwert den Schwellenwert für
 das Jahr, in dem der Status beantragt wird, übersteigt. Der Schwellenwert für
@@ -809,7 +787,14 @@ jedes Jahr beträgt:
 1995 und die folgenden Jahre
 = 50 000 Dollar
 
+Art. 1 Abs. 1 Bst. b des BB vom 17. März 1993 (AS 1993 2476).
+
+15
+
+0.632.314.491
 b)
+
+Zollbehandlung EFTA
 
 Der Importeur hat innerhalb der fünf letzten Jahre keine Steuerdelikte begangen, wofür er mit Gefängnis und Busse bestraft und, sofern er rückfällig
 geworden ist, mit einem Verkaufsverbot für jene Waren belegt werden kann,
@@ -819,15 +804,9 @@ bezüglich welcher das Vergehen begangen wurde.
 Status verlieren, wenn er:
 a)
 
-16
-
 eines Steuerdeliktes gemäss Absatz 5 Buchstabe b) überführt wurde oder
 
-Abk. zwischen den EFTA-Staaten und Israel
-
 b)
-
-0.632.314.491
 
 während des vorangegangenen Kalenderjahres und während mindestens eines zusätzlichen Jahres innerhalb der vorangegangenen fünf Jahre Einfuhren
 getätigt hat, deren Gesamtwert den für das laufende Jahr geltenden Schwellenwert nicht übersteigt.
@@ -859,17 +838,17 @@ TAMA-Koeffizienten und (sofern von den EFTA-Staaten für bestimmte Erzeugnisse
 verlangt) eine erklärende Darstellung der Methodologie, gemäss welcher die
 TAMA-Ansätze auf diesen Erzeugnissen berechnet wurden. Auf Ersuchen notifiziert
 Israel den EFTA-Staaten ferner jede Änderung der TAMA-Koeffizienten.
+
+16
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+0.632.314.491
+
 Einfuhr- und Ausfuhrbewilligungen
 12. Allfällige automatische Bewilligungen sollten in einer den Handel nicht einschränkenden Weise erteilt werden. Derartige Bewilligungen sollten in jedem Fall
 innert 14 Tagen erteilt werden. Die Parteien vereinbaren zudem, sich mit dem Inkrafttreten des Abkommens gegenseitig eine Liste von Erzeugnissen zu unterbreiten,
 für welche die Einfuhrbewilligungen automatisch erteilt werden.
-
-17
-
-0.632.314.491
-
-Zollbehandlung EFTA
-
 Ursprungsregeln
 13. Was die erklärende Notiz Nr. 7 in Anhang 1 von Protokoll B anbetrifft, so
 besteht Einvernehmen darüber, dass Israel bis zu seinem Beitritt zum Abkommen
@@ -895,27 +874,28 @@ Handelsbeschränkungen aus religiösen oder rituellen Gründen
 18. Die Parteien vereinbaren, dass Einfuhr-, Ausfuhr- oder Durchfuhrbeschränkungen aus religiösen oder rituellen Gründen mit dem Abkommen vereinbar sind, sofern
 sie im Einklang mit dem Grundsatz der Inländerbehandlung und gemäss den in
 Artikel 8 des Abkommens festgelegten Voraussetzungen und Bestimmungen angewandt werden.
+
+14
+
+SR 0.632.231.3
+
+17
+
+0.632.314.491
+
+Zollbehandlung EFTA
+
 Rechte am geistigen Eigentum
 19. Die Parteien unternehmen im Einklang mit Artikel 15 des Abkommens Schritte,
 um
 a)
-
-14
-
-18
 
 bis zum 1. Januar 1995 bezüglich des internationalen Abkommens vom
 26. Oktober 1961 zum Schutz der ausübenden Künstler, der Hersteller von
 Tonträgern und der Sendeunternehmen (Rom Abkommen) die Ratifikation,
 den Beitritt sowie die Einhaltung sicherzustellen und alle Gesetze zu erlassen, welche notwendig sind, um dies zu ermöglichen;
 
-SR 0.632.231.3
-
-Abk. zwischen den EFTA-Staaten und Israel
-
 b)
-
-0.632.314.491
 
 während eines Zeitraums von fünf Jahren nach dem Inkrafttreten des Abkommens sicherzustellen, dass aufgrund unterlassener Ausübung erteilte Lizenzen in dem Masse verwendet werden, als sie zur Belieferung des einheimischen Marktes zu angemessenen Handelsbedingungen notwendig sind.
 
@@ -933,14 +913,19 @@ Zusammenarbeit
 der Handelsbeziehungen durch Zusammenarbeit besprechen in Bereichen, welche
 mit dem Handel verbunden sind.
 
-19
+18
+
+Abk. zwischen den EFTA-Staaten und Israel
 
 0.632.314.491
 
-Zollbehandlung EFTA
-
 Gemeinsame Erklärung EFTA/Israel
 über Ausfuhren aus den Territorien
+Abgeschlossen in Genf am 17. September 1992
+Von der Bundesversammlung genehmigt am 17. März 199315
+Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1993
+In Kraft getreten für die Schweiz am 1. Juli 1993
+
 Es wurde eine Vereinbarung getroffen, welche die Ausfuhr von Industriegütern und
 landwirtschaftlichen Erzeugnissen aus den Gebieten über Israel in die EFTA-Staaten
 ermöglichen wird. Gemäss dieser Vereinbarung trifft Israel geeignete Massnahmen,
@@ -952,265 +937,944 @@ Zur Förderung ihrer Handelsinteressen bleibt es arabischen Produzenten und Expo
 Lokale arabische Handelskammern in den Gebieten sind befugt, Ursprungszeugnisse
 auszustellen.
 
-20
+15
 
-Abk. zwischen den EFTA-Staaten und Israel
+Art. 1 Abs. 1 Bst. c des BB vom 17. März 1993 (AS 1993 2476).
+
+19
 
 0.632.314.491
 
-Inhaltsverzeichnis
-Zielsetzung.................................................................................... Art. 1
-Geltungsbereich ............................................................................ Art. 2
-Ursprungsregeln............................................................................ Art. 3
-Einfuhrzölle und Abgaben gleicher Wirkung ............................... Art. 4
-Fiskalzölle..................................................................................... Art. 5
-Ausfuhrzölle und Abgaben gleicher Wirkung .............................. Art. 6
-Mengenmässige Beschränkungen und Massnahmen gleicher Wirkung ................................................................................ Art. 7
-Nichtwirtschaftliche Gründe für Beschränkungen ........................ Art. 8
-Staatsmonopole ............................................................................. Art. 9
-Technische Vorschriften ............................................................. Art. 10
-Handel mit landwirtschaftlichen Erzeugnissen ........................... Art. 11
-Interne Steuern ............................................................................ Art. 12
-Zahlungen ................................................................................... Art. 13
-Öffentliches Beschaffungswesen ................................................ Art. 14
-Schutz des geistigen Eigentums .................................................. Art. 15
-Erfüllung von Verpflichtungen ................................................... Art. 16
-Wettbewerbsregeln für Unternehmen ......................................... Art. 17
-Staatliche Beihilfen ..................................................................... Art. 18
-Anti-Dumping ............................................................................. Art. 19
-Dringlichkeitsmassnahmen bei Einfuhren bestimmter Erzeugnisse..................................................................................... Art. 20
-Wiederausfuhr und ernster Versorgungsengpass ........................ Art. 21
-Zahlungsbilanzschwierigkeiten................................................... Art. 22
-Verfahren für die Anwendung von Schutzmassnahmen ............. Art. 23
-Ausnahmen aus Gründen der Sicherheit ..................................... Art. 24
-Nichtdiskriminierung .................................................................. Art. 25
-Schiedsverfahren...................................................................... Art. 25bis
-Einsetzung des Gemischten Ausschusses ................................... Art. 26
-Verfahren des Gemischten Ausschusses ..................................... Art. 27
-Evolutivklausel ........................................................................... Art. 28
-Dienstleistungen und Investitionen ............................................. Art. 29
-Protokolle und Anhänge ............................................................. Art. 30
-Zollunionen, Freihandelszonen und Grenzverkehr ..................... Art. 31
-Räumlicher Anwendungsbereich ................................................ Art. 32
-Inkrafttreten ................................................................................ Art. 33
-Änderungen ................................................................................ Art. 34
+Zollbehandlung EFTA
+
+Vereinbarung
+in Form eines Briefwechsels zwischen
+der Schweiz und Israel über den Handel
+mit landwirtschaftlichen Erzeugnissen
+Abgeschlossen in Genf am 17. September 1992
+Von der Bundesversammlung genehmigt am 17. März 1993
+Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1993
+In Kraft getreten für die Schweiz am 1. Juli 1993
+
+Aussenministerium Jerusalem
+
+Genf, 17. September 1992
+Herrn Botschafter
+William Rossier
+Ständige Mission der Schweiz
+Genf
+
+Herr Botschafter
+Ich beehre mich, Ihnen den Empfang Ihres heutigen Schreibens folgenden Wortlauts
+zu bestätigen:
+«Ich beehre mich, Bezug zu nehmen auf die Beratungen betreffend Handelsvereinbarungen für landwirtschaftliche Erzeugnisse zwischen der Schweizerischen Eidgenossenschaft (im folgenden Schweiz genannt) und dem Staate Israel (im folgenden Israel genannt), die im Rahmen der Verhandlungen
+über ein Freihandelsabkommen zwischen den EFTA-Staaten und Israel
+stattgefunden haben.
+Ich bestätige hiermit die Ergebnisse dieser Beratungen wie folgt:
+I. In Anerkennung der ausgezeichneten Handelsbeziehungen zwischen
+unseren Ländern ist der Schweizerische Bundesrat bereit, Israel auf autonomer Basis die Zollvergünstigungen des Allgemeinen schweizerischen Präferenzenschemas, welche die Kapitel 1 bis 24 des Zolltarifes
+betreffen, vorerst für weitere zwei Jahre zu gewähren; nach Ablauf dieser Frist wird, in konstruktivem Sinn, die Möglichkeit einer weiteren
+zeitlichen Erstreckung unter Berücksichtigung der dannzumaligen Gesamtbeziehungen zwischen den beiden Ländern geprüft werden.
+II. Zollkonzessionen gemäss Anhang I zu diesem Brief, welche die
+Schweiz Israel unilateral gewährt.
+III. Zum Zwecke der Anwendung Zollkonzessionen gemäss Ziffern I und II
+hiervor legt der Anhang II zu diesem Brief die Ursprungsregeln und die
+Verfahren für die administrative Zusammenarbeit fest.
+
+20
+
+0.632.314.491
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+IV. Die obgenannten Anhänge I und II bilden einen integrierenden Bestandteil dieser Vereinbarung.
+Diese Vereinbarung findet auch auf das Fürstentum Liechtenstein Anwendung, solange der Vertrag vom 29. März 192316 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein in Kraft steht.
+Dieser Briefwechsel wird von den Vertragsparteien gemäss ihren eigenen
+Verfahren genehmigt. Er tritt gleichzeitig mit dem Abkommen zwischen den
+EFTA-Staaten und Israel in Kraft und bleibt gültig, solange die Schweiz und
+Israel Vertragsparteien dieses Abkommens sind.
+Ich wäre Ihnen verbunden, wenn Sie bestätigen wollten, dass die Regierung
+Israels dem Inhalt dieses Briefes zustimmt.»
+Ich beehre mich, zu bestätigen, dass meine Regierung dem Inhalt dieses Briefes
+zustimmt.
+Genehmigen Sie, Herr Botschafter, die Versicherung meiner ausgezeichneten Hochachtung.
+
+Für die Regierung des Staates Israel:
+Yaacov Cohen
+Botschafter
+
+16
+
+SR 0.631.112.514
+
 21
 
 0.632.314.491
 
 Zollbehandlung EFTA
 
-Beitritt..........................................................................................Art. 35
-Rücktritt und Beendigung ............................................................Art. 36
-Depositar .....................................................................................Art. 37
+Anhang I
 
-Verständigungsprotokoll
-Gemeinsame Erklärung EFTA/Israel über Ausfuhren
-aus den Territorien
+Zollkonzessionen, welche die Schweizerische Eidgenossenschaft
+dem Staate Israel gewährt
+Mit dem Inkrafttreten des Freihandelsabkommens zwischen den EFTA-Staaten und
+Israel gewährt die Schweiz17 Israel folgende Zollkonzessionen18 auf Ursprungserzeugnissen aus Israel.
+
+A. Totaler Abbau der Zölle
+Nummer des
+schweizerischen
+Zolltarifs19
+
+0603.1011
+0603.1012
+0603.9010
+0713.3190
+0713.3310
+0809.4010
+0809.4090
+0810.1000
+ex 0810.9000
+0813.1000
+0814.0000
+
+0904.2010
+0904.2090
+0909.2000
+0910.4000
+17
+
+18
+
+19
 
 22
 
+Warenbeschreibung
+
+Nelken, geschnitten, frisch, eingeführt vom 1. Mai bis 25. Oktober
+Rosen, geschnitten, frisch, eingeführt vom 1. Mai bis 25. Oktober
+Blumen, geschnitten, getrocknet, im Naturzustand
+Bohnen der Arten Vigna mungo (L.) Hepper, oder Vigna radiata (L.)
+Wilczek, getrocknet, ausgelöst, geschält oder zerkleinert
+Gartenbohnen (Phaseolus vulgaris), getrocknet, ganz, unbearbeitet
+Pflaumen (einschliesslich Zwetschgen) und Schlehen, frisch, in offener
+Packung
+Pflaumen (einschliesslich Zwetschgen) und Schlehen, frisch, in anderer
+Packung
+Erdbeeren, frisch
+Kakifrüchte und Granatäpfel, frisch
+Aprikosen, getrocknet
+Schalen von Zitrusfrüchten oder von Melonen (einschliesslich Wassermelonen), frisch, gefroren, in Wasser mit Zusatz von Salz, Schwefeldioxid
+oder anderen vorläufig konservierenden Stoffen oder getrocknet
+Früchte der Gattungen Capsicum oder Pimenta, getrocknet oder zerrieben
+oder in Pulverform:
+– nicht verarbeitet
+– andere
+Korianderfrüchte
+Thymian; Lorbeerblätter
+
+Diese Konzessionen werden auch durch das Fürstentum Liechtenstein gewährt, solange
+der Vertrag vom 29. März 1923 zwischen der Schweizerischen Eidgenossenschaft und
+dem Fürstentum Liechtenstein (SR 0.631.112.514) in Kraft steht.
+Bezüglich der Positionen, die Gegenstand nichttarifärer Massnahmen sind, behält sich die
+Schweiz das Recht vor, die Konzessionen anzupassen, um allfälligen künftigen
+Änderungen des schweizerischen Einfuhrregimes für landwirtschaftliche Erzeugnisse,
+die sich unter anderem aus Verhandlungen (z. B. der Uruguay-Runde) ergeben, Rechnung
+zu tragen. Die sich aus diesem Anhang ergebenden präferenziellen Margen werden für die
+bisherigen Marktzutrittsmöglichkeiten beibehalten, wenn ein neues Regime eingeführt
+wird.
+Siehe SR 632.10 Anhang
+
 Abk. zwischen den EFTA-Staaten und Israel
+
+Nummer des
+schweizerischen
+Zolltarifs
+
+ex 1211.9010
+ex 1211.9090
+1302.1200
+ex 1302.1900
+1515.6000
+1602.2010
+ex 2001.9029
+2002.9021
+
+2004.9012
+2004.9022
+2005.7010
+2005.7090
+ex 2009.3011
+
+2205.1020
+2205.9020
+
+2207.1000
+2207.2000
 
 0.632.314.491
 
-Liste der Anhänge15
-Record of
-Relating to the Agreement between the EFTA States and Israel;
-Understandings Verständigungsprotokoll
-Agreed Minutes Minutes agreed on signing the Free Trade Agreement between the EFTA
-States and Israel
-Joint
-Conclusions
+Warenbeschreibung
 
-Joint EFTA-Israel Conclusions on exports from the territories;
-Gemeinsame Erklärung EFTA/Israel über Ausfuhren aus den Territorien
-
-Declarations
-
-by Israel and EFTA States concerning Article 18 of the Agreement
-
-Annex I
-
-Referred to in Sub-Paragraph (a) of Article 2 – Products not covered by the
-Agreement
-Referred to in Sub-Paragraph 1(b) of Article 2 – Processed agricultural
-products
-Table I to Protocol A
-Norway
-Table IV to Protocol A
-Table VI to Protocol A
-Liechtenstein, Switzerland
-Table VII to Protocol A
-Iceland – List 1
-Table VII to Protocol A
-Iceland – List 2
-Table VIII to Protocol A
-Israel
-Referred to in Sub-Paragraph 1(c) of Article 2 – Fish and other marine
-products
-Concerning the definition of the concept of «originating products» and
-methods of administrative co-operation
-Annex I to Protocol B
-Introductory notes to the list in Annex II
-Annex II to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Annex III A to Protocol B Specimens of movement certificate EUR 1 and
-application for a movement certificate EUR 1
-Annex III B to Protocol B Specimens of movement certificate EUR-MED
-and application for a movement certificate
-EUR-MED
-Annex IV A to Protocol B Text of the invoice declaration
-Annex IV B to Protocol B Text of the invoice declaration EUR-MED
-Referred to in Paragraph 1 of Article 5 (deleted) – Customs duties of a fiscal
-nature
-Referred to in Paragraph 2 of Article 6 (deleted) – Customs duties on exports
-and charges having equivalent effect
-
-Protocol A
-
-Annex II
-Protocol B
-
-Protocol C
-Annex III
-
-15
-
-Die Anhänge, Protokolle und Erklärungen werden (mit Ausnahme des Verständigungsprotokolls und der gemeinsamen Erklärung über Ausfuhren aus den Territorien) weder in
-der AS noch der SR veröffentlicht. Sie sind nur in englischer Originalsprache verfügbar
-und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
-http://www.efta.int/legal-texts/free-trade-relations/israel/
+Basilikum, Melisse, Salbei, Rosmarin, Minzen, Borretsch, wilder Majoran,
+syrischer Majoran und Zitronengras, frisch oder getrocknet:
+– ganz, unverarbeitet
+– andere
+Säfte und Auszüge von Süssholz
+Andere Pflanzensäfte und -auszüge, für die Zubereitung von Getränken
+Jojoba-Oel und seine Fraktionen, auch raffiniert, aber nicht chemisch
+modifiziert
+Zubereitungen aus Lebern aller Tierarten, auf der Grundlage von
+Gänseleber
+Oliven, mit Essig oder Essigsäure zubereitet oder haltbar gemacht:
+Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht
+verschlossenen Behältnissen mit einem Gehalt an Trockensubstanz von
+25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch
+mit Salz oder anderen Würzzusätzen, in Behältnissen von nicht mehr
+als 5 kg
+Oliven, in anderer Weise als mit Essig oder Essigsäure zubereitet oder
+haltbar gemacht, gefroren:
+– in Behältnissen von mehr als 5 kg
+– in Behältnissen von nicht mehr als 5 kg
+Oliven, in anderer Weise als mit Essig oder Essigsäure zubereitet oder
+haltbar gemacht, nicht gefroren:
+– in Behältnissen von mehr als 5 kg
+– in Behältnissen von nicht mehr als 5 kg
+Zitronensaft, roh (auch stabilisiert), ohne Zusatz von Zucker oder anderen
+Süssstoffen, eingedickt
+Wermutwein und andere Weine aus frischen Weintrauben, mit Pflanzen
+oder anderen Stoffen aromatisiert, mit einem Alkoholgehalt von mehr als
+18% Vol:
+– in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l
+– andere
+Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol
+oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem
+Alkoholgehalt:
+– Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol
+oder mehr
+– Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt
 
 23
 
 0.632.314.491
 
-Annex IV
-Annex V
-Annex VI
-Annex VII
-Protocol D
-Annex VIII
-
 Zollbehandlung EFTA
 
-Referred to in Paragraph 2 of Article 7 (deleted) – Quantitative restrictions
-and measures having equivalent effect
-Referred to in Article 15 – Protection of intellectual property
-Referred to in Paragraph 2 of Article 18 (deleted) – Criteria for assessment in
-the application of Article 18
-Referred to in Paragraph 3 of Article 18 (deleted) – Transparency of State
-Aid measures
-Concerning the treatment that may be applied by Liechtenstein and Switzerland to imports of certain products subject to the scheme for building up
-compulsory reserves
-Referred to in Article 25bis – Constitution and functioning of the Arbitral
-Tribunal
+B. Zollabbau um 50 %
+Tarifnummer des
+schweizerischen
+Zolltarifs
 
-Joint Committee
-Decisions
-No 1-06
-Amendments to Articles 18 and 23 and Annex II, and deletion of Annexes VI
-and VIII – State Aid
-No 4-05
-Amendment to Article 22 concerning balance of payments difficulties
-No 3-05
-Mutual administrative assistance in customs matters
-No 2-05
-Amendments to Protocol B
-No 1-05
-Administrative Arrangement
-No 1-05
-Administrative arrangement concerning the implementation of Protocol B
-and Annex II of the bilateral agricultural agreements
-No 2-03
-Annex II
-No 1-03
-Annex I
-No 2-99
-Deletion Annex IV
-No 1-99
-Amendment to Annex II
-No 6-97
-Amendment to Annex VI to Protocol B
-No 5-97
-Introduction of a new Article 25bis and Annex VIII on arbitration procedure
-No 4-97
-Amendment to Annex IV (deleted by 2-99)
-No 3-97
-Deletion of Annex III
-No 2-97
-Deletion of Protocol C
-No 1-97
-Amendment to Annex I
-No 5-96
-Amendment to Article 37 – Depositary
-No 4-96
-Amendment of Annex IV
-No 3-96
-Amendment of Annex III (deleted by 3-97)
-No 2-96
-Amendment to Protocol C (deleted by 2-97)
-No 1-96
-Amendment to Protocol A
-No 4-93
-Amendment to and corrections of technical errors in annexes and protocols to
-the Agreement
-No 3-93
-Amendment to Protocol A
-No 2-93
-Sub-committee on customs and origin matters
-No 1-93
-Rules of procedure Joint Committee
+0603.9090
+0604.9990
+
+ex 0704.9090
+ex 0705.1110
+0707.0000
+ex 0709.3000
+0709.4000
+0709.6012
+ex 0709.9090
+0711.2000
+ex 0711.9000
+
+ex 0712.9010
+ex 0712.9090
+ex 0712.9090
+0713.2090
+0805.1000
+0805.2000
+0805.4000
+0807.1000
+ex 0812.9000
+
+20
 
 24
 
-0.632.314.491
+Bezeichnung der Ware
+
+Blumen, geschnitten, andere als im Naturzustand
+Blattwerk, Blätter, Zweige und andere Pflanzenteile, ohne
+Blüten oder Blütenknospen, und Gräser, zu Binde- oder Zierzwecken, getrocknet, gebleicht, gefärbt, imprägniert oder anders
+behandelt
+Chinakohl, frisch oder gekühlt, eingeführt in der Zeit von
+1. Januar bis 31. Mai
+Eisbergsalat. frisch oder gekühlt, eingeführt in der Zeit von
+1. November bis 31. März
+Gurken und Cornichons, frisch oder gekühlt
+Auberginen, frisch oder gekühlt, eingeführt in der Zeit von
+1. April bis 31. Oktober
+Sellerie, ausgenommen Knollensellerie, frisch oder gekühlt
+Peperoni. frisch oder gekühlt, eingeführt in der Zeit von 1. April
+bis 31. Oktober
+Oliven, Zucchetti, Dill, Gartenmajoran, Sauerampfer, Kerbel,
+Koriander, Bohnenkraut, Liebstöckel, Petersilie, BrunnenKresse, Rauke, Estragon und Sellerie, frisch oder gekühlt
+Oliven, vorläufig haltbar gemacht, jedoch in diesem Zustand
+zum unmittelbaren Genuss nicht geeignet
+Früchte der Gattungen Capsicum oder Pimenta, vorläufig
+haltbar gemacht, jedoch in diesem Zustand zum unmittelbaren
+Genuss nicht geeignet
+Kerbel, Rauke, Estragon und Petersilie, getrocknet, auch in
+Stücke oder Scheiben geschnitten, oder anders zerkleinert oder
+in Pulverform, aber nicht weiter zubereitet:
+– in Behältnissen von mehr als 5 kg
+– andere
+Zuckermais, getrocknet, auch in Stücke oder Scheiben
+geschnitten, oder anders zerkleinert oder in Pulverform, aber
+nicht weiter zubereitet, in Behältnissen von 5 kg oder weniger
+Trockene Kichererbsen, ausgelöste, auch geschält oder
+zerkleinert
+Orangen, frisch oder getrocknet
+Mandarinen, frisch oder getrocknet
+Pampelmusen und Grapefruits, frisch oder getrocknet
+Melonen (einschl. Wassermelonen), frisch
+Zitrusfrüchte, vorläufig haltbar gemacht (z. B. durch Schwefeldioxid oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder
+anderen vorläufig konservierenden Stoffen), jedoch in
+diesem Zustand zum unmittelbaren Genuss nicht geeignet
+
+Zollansatz
+Fr./100 kg
+brutto
+
+125.—
+
+50.—
+5.—
+3.50
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+
+10.—
+20.—
+25.–20
+2.25
+5.—
+5.—
+1.50
+5.—
+
+5.—
+
+Abbau um Fr. 15.– je 100 kg brutto zur Anpassung an den Zollsansatz, der für Zuckermais anderer Tarifnummern angewendet wird.
 
 Abk. zwischen den EFTA-Staaten und Israel
 
-Geltungsbereich am 1. Juli 1993
-Vertragsstaaten
+0.632.314.491
 
-Ratifikation
+Tarifnummer des
+schweizerischen
+Zolltarifs
 
-Inkrafttreten
+Bezeichnung der Ware
 
-Israel
-Norwegen
-Liechtensteina
-Schweden
-Schweiz
+ex 1509.1000
+ex 1509.9000
+1602.1000
 
-28. Dezember 1992
-22. Dezember 1992
+Olivenöl, nicht behandelt, andere als zu technischen Zwecken
+Olivenöl. behandelt, andere als zu technischen Zwecken
+Homogenisierte Zubereitungen aus Fleisch, Schlachtnebenprodukten oder Blut
+Zubereitungen und Konserven (andere als die von der Nr. 1601)
+aus Fleisch, Schlachtnebenprodukten oder Blut, von Truthühnern
+Gänsebrüste, geräuchert
+Früchte der Gattung Capsicum, mit Essig oder Essigsäure
+haltbar gemacht
+Tomaten, in anderer Weise als mit Essig oder Essigsäure
+zubereitet oder haftbar gemacht:
+– Tomaten, ganz oder in Stücken:
+– – in Behältnissen von mehr als 5 kg
+– – in Behältnissen von nicht mehr als 5 kg
+– andere:
+– – in Behältnissen von mehr als 5 kg
+– – in Behältnissen von nicht mehr als 5 kg
+Früchte der Gattung Capsicum, Kapern und Artischocken,
+in anderer Weise als mit Essig oder Essigsäure haftbar gemacht,
+in Behältnissen von mehr als 5 kg
+Früchte der Gattung Capsicum, Kapern und Artischocken,
+in anderer Weise als mit Essig oder Essigsäure haftbar gemacht,
+in Behältnissen von nicht mehr als 5 kg
+Zitrusfrüchte, mit Zucker haftbar gemacht (durchtränkt und
+abgetropft, glasiert oder kandiert)
+Erdnüsse, in anderer Weise zubereitet oder haltbar gemacht
+Haselnüsse und Pistazien, in anderer Weise zubereitet oder
+haltbar gemacht
+Pulpe von Zitrusfrüchten, ohne Zusatz von Zucker oder anderen
+Süssstoffen
+Mischungen, ausgenommen solche der Nr. 2008.19 und solche
+auf der Grundlage von Getreide
+Orangensaft, gefroren, ohne Zusatz von Zucker oder anderen
+Süssstoffen, eingedickt
+Orangensaft, anderer als gefroren, ohne Zusatz von Zucker oder
+anderen Süssstoffen, eingedickt
+Pampelmusen- oder Grapefruitsaft, ohne Zusatz von Zucker
+oder anderen Süssstoffen, eingedickt
+Saft anderer Zitrusfrüchte (ausgenommen Zitronensaft, roh auch
+stabilisiert), ohne Zusatz von Zucker oder anderen Süssstoffen,
+eingedickt
+Tomatensaft
+Traubensaft (einschliesslich Traubenmost), eingedickt
 
-1. Januar
-1. Januar
+1602.3100
+ex 1602.3900
+ex 2001.9029
 
-1993
-1993
+2002.1010
+2002.1020
+2002.9010
+2002.9029
+ex 2005.9010
+ex 2005.9090
+ex 2006.0090
+2008.1190
+ex 2008.1900
+2008.3010
+ex 2008.9200
+ex 2009.1110
+ex 2009.1910
+ex 2009.2010
+ex 2009.3019
+2009.50
+2009.6020
 
-10. Dezember 1992
-11. Mai
-1993
+21
 
-1. Januar
-1. Juli
+Zollansatz
+Fr./100 kg
+brutto
 
-1993
-1993
+5.50
+5.50
+42.50
+25.—
+25.—
+25.—
 
-a
+6.50
+11.50
+6.50
+11.50
+25.—
+35.—
+22.50
+6.–21
+7.50
+12.50
+20.—
+14.—
+14.—
+14.00
+14.00
+10.—
+50.—
 
-Vorläufige Anwendung seit dem 1. März 1993.
+50 %-Abbau auf den heutigen EL-Präferenzansatz.
 
 25
 
 0.632.314.491
 
+Tarifnummer des
+schweizerischen
+Zolltarifs
+
+2204.2120
+2204.2920
+
+Zollbehandlung EFTA
+
+Bezeichnung der Ware
+
+Süssweine, Weinspezialitäten und Mistellen, in Behältnissen
+mit einem Fassungsvermögen von nicht mehr als 2 l
+Süssweine. Weinspezialitäten und Mistellen, in Behältnissen
+mit einem Fassungsvermögen von mehr als 2 l
+
+Zollansatz
+Fr./100 kg
+brutto
+
+17.50
+15.–
+
+C. Zollabbau um 20 %
+Tarifnummer des
+schweizerischen
+Zolltarifs
+
+0603.1019
+ex 2009.1120
+ex 2009.1920
+ex 2009.2020
+2204.1000
+
+Bezeichnung der Ware
+
+Andere Blumen (als Nelken oder Rosen), frisch, geschnitten,
+eingeführt in der Zeit von 1. Mai bis 25. Oktober
+Orangensaft:
+– gefroren, mit Zusatz von Zucker oder anderen Süssstoffen,
+eingedickt
+– nicht gefroren, mit Zusatz von Zucker oder anderen Süssstoffen, eingedickt
+Pampelmusen- oder Grapefruitsaft, mit Zusatz von Zucker oder
+anderen Süssstoffen, eingedickt
+Schaumwein, aus frischen Weintrauben
+
+Zollansatz
+Fr. / 100 kg
+brutto
+
+20.—
+56.—
+56.—
+56.—
+104.—
+
+D. Andere Erzeugnisse, an deren Israel interessiert ist22
+Tarifnummer des
+schweizerischen
+Zolltarifs
+
+Bezeichnung der Ware
+
+ex 0602
+
+Andere lebende Pflanzen (einschl. ihrer Wurzel), Stecklinge und
+Pfropfreiser
+Tulpen, geschnitten, frisch, eingeführt in der Zeit vom 26. Oktober
+bis 30. April
+Rosen, geschnitten, frisch, eingeführt in der Zeit vom 26. Oktober
+bis 30. April
+Andere Blumen (als Tulpen und Rosen), geschnitten, frisch, eingeführt in
+der Zeit vom 26. Oktober bis 30. April
+Pektin, fest
+Pektin, flüssig
+Konfitüren, Fruchtgelees, Marmeladen, Fruchtmus und Fruchtpasten, durch
+Kochen hergestellt, auch mit Zusatz von Zucker oder anderen Süssstoffen
+(andere als homogenisierte Zubereitungen):
+
+0603.1021
+0603.1022
+0603.1029
+1302.2010
+1302.2020
+
+22
+
 26
+
+Es wurden vorläufig keine Zollkonzessionen gewährt. Die Möglichkeit von
+Zollkonzessionen für diese Erzeugnisse wird nicht später als 2 Jahre nach Inkrafttreten
+dieses Abkommens geprüft.
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+Tarifnummer des
+schweizerischen
+Zolltarifs
+
+2007.9110
+2007.9120
+2007.9911
+2007.9919
+2007.9921
+2007.9929
+ex 2208.2011
+ex 2208.2021
+
+0.632.314.491
+
+Bezeichnung der Ware
+
+– von Zitrusfrüchten:
+– – ohne Zusatz von Zucker oder anderen Süssstoffen
+– – mit Zusatz von Zucker oder anderen Süssstoffen
+– andere:
+– – ohne Zusatz von Zucker oder anderen Süssstoffen:
+– – – tropische Früchte
+– – – andere
+– – mit Zusatz von Zucker oder anderen Süssstoffen:
+– – – tropische Früchte
+– – – andere
+Weinbrand zu spezifizieren:
+– in Behältnissen mit einem Fassungsvermögen von mehr als 2 l
+– anderer
+
+27
+
+0.632.314.491
+
+Zollbehandlung EFTA
+
+Anhang II
+
+Ursprungsregeln und Methoden der Verwaltungszusammenarbeit bezüglich der in dieser Vereinbarung
+erwähnten landwirtschaftlichen Erzeugnisse
+1. (1) Zur Anwendung dieses Abkommens gilt als Ursprungserzeugnis Israels ein
+Produkt, das in diesem Land vollständig erzeugt worden ist.
+(2) Im folgenden gelten als in Israel vollständig erzeugt:
+a) pflanzliche Erzeugnisse, die dort geerntet worden sind;
+b) lebende Tiere, die dort geboren worden oder ausgeschlüpft sind und
+dort aufgezogen wurden;
+c) Erzeugnisse, die von dort gehaltenen lebenden Tieren gewonnen worden sind;
+d) Waren, die dort ausschliesslich aus den unter den Buchstaben (a) bis (c)
+genannten Erzeugnissen hergestellt worden sind.
+(3) Verpackungsmaterialien und Einzelverkaufspackungen, die ein Produkt umschliessen, sollen zur Ermittlung, ob dieses Produkt vollständig erzeugt worden ist, nicht berücksichtigt werden und es ist nicht notwendig festzustellen,
+ob solche Verpackungsmaterialien und Einzelverkaufspackungen Ursprungserzeugnisse sind oder nicht.
+2. Unbeschadet des Paragraphs 1 gelten ebenfalls als Ursprungserzeugnisse die in
+der Liste der Beilage zu diesem Anhang in den Kolonnen 1 und 2 enthaltenen Produkte, die in Israel unter Beifügung von Vormaterialien hergestellt worden sind, die
+dort nicht vollständig erzeugt wurden, vorausgesetzt, dass die Bedingungen in Kolonne 3 bezüglich der ausreichenden Be- oder Verarbeitung solcher Vormaterialien
+erfüllt worden sind.
+3. (1) Die in diesem Abkommen vorgesehene Präferenzbehandlung kann nur
+Produkten gewährt werden, die direkt aus Israel in die Schweiz transportiert
+werden, ohne das Gebiet eines Drittstaates zu berühren. Gleichwohl können
+Ursprungserzeugnisse Israels, die eine einzige Sendung bilden, die nicht
+aufgeteilt wird, unter Durchfuhr durch andere Gebiete als die der Schweiz
+oder Israels, gegebenenfalls auch mit einer Umladung oder vorübergehenden
+Einlagerung in diesen Gebieten, transportiert werden, wenn die Durchfuhr
+durch diese Gebiete aus geographischen Gründen gerechtfertigt ist und die
+Produkte im Durchfuhr- oder Einlagerungsland unter zollamtlicher Überwachung geblieben, dort nicht in den Handel oder freien Verkehr gelangt
+und dort nur ent- oder verladen worden sind und nur eine auf die Erhaltung
+ihres Zustandes gerichtete Behandlung erfahren haben.
+(2) Der Nachweis, dass die in Subparagraph (1) niedergelegten Bedingungen
+erfüllt worden sind, soll den Zollbehörden des Einfuhrstaates vorgelegt werden, gemäss den Bestimmungen in Artikel 12, Absatz 6 des Protokolls B
+zum Abkommen zwischen den EFTA-Staaten und Israel.
+
+28
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+0.632.314.491
+
+4. Auf Ursprungserzeugnisse im Sinne dieses Abkommens ist das Abkommen bei
+der Einfuhr in die Schweiz anzuwenden bei Vorlage entweder einer Warenverkehrsbescheinigung EUR. 1 oder einer Rechnungserklärung, erteilt oder ausgestellt gemäss den Vorschriften des Protokolls B zum Abkommen zwischen den EFTAStaaten und Israel.
+5. Die Vorschriften bezüglich Zollrückvergütung oder Nichterhebung von Zöllen,
+Ursprungsnachweisen und Vorkehrungen für die Verwaltungszusammenarbeit, die
+im Protokoll B zum Abkommen zwischen’ den EFTA-Staaten und Israel enthalten
+sind, gelten mutatis mutandis. Dabei versteht sich, dass das in diesen Vorschriften
+enthaltene Verbot der Zollrückvergütung oder der Nichterhebung von Zöllen nur auf
+Vormaterialien anzuwenden ist, die von der Art sind, auf welche das Abkommen
+zwischen den EFTA-Staaten und Israel anzuwenden ist.
+
+29
+
+0.632.314.491
+
+Zollbehandlung EFTA
+
+Beilage zu Anhang II
+Liste von Waren, auf die in Ziffer 2 des Anhangs II verwiesen wird und für die
+andere Bedingungen als die vollständige Erzeugung gelten
+Tarif-Nr.23
+
+Warenbezeichnung
+
+1
+
+2
+
+ex 0603
+
+Blumen, geschnitten, getrocknet,
+anders als im Naturzustand
+
+ex 0604
+
+Blattwerk, Blätter, Zweige und andere
+Pflanzenteile, ohne Blüten oder
+Blütenknospen, und Gräser, zu Bindeoder Zierzwecken, getrocknet,
+gebleicht, gefärbt, imprägniert oder
+anders behandelt
+Oliven, Früchte der Gattungen Capsicum und Pimenta, vorläufig haltbar
+gemacht (z.B. durch Schwefeldioxid
+oder in Wasser mit Zusatz von Salz,
+Schwefeldioxid oder anderen vorläufig konservierenden Stoffen),
+jedoch in diesem Zustand zum
+unmittelbaren Genuss nicht geeignet
+Zitrusfrüchte, vorläufig haltbar
+gemacht (z. B. durch Schwefeldioxid
+oder in Wasser mit Zusatz von Salz.
+Schwefeldioxid oder anderen vorläufig konservierenden Stoffen),
+jedoch in diesem Zustand zum
+unmittelbaren Genuss nicht geeignet
+Schalen von Zitrusfrüchten oder von
+Melonen (einschliesslich Wassermelonen), frisch, gefroren, in Wasser mit
+Zusatz von Satz, Schwefeldioxid oder
+anderen vorläufig konservierenden
+Stoffen oder getrocknet
+Säfte und Auszüge von Süssholz und
+andere Pflanzensäfte und -auszüge, für
+die Zubereitung von Getränken
+(andere als solche von Hopfen)
+Olivenöl
+
+ex 0711
+
+ex 0812
+
+0814
+
+ex 1302
+
+1509
+ex 1515
+
+23
+
+30
+
+Jojoba-Oel und seine Fraktionen, auch
+raffiniert, aber nicht chemisch
+modifiziert
+
+Siehe SR 632.10 Anhang
+
+Be- oder Verarbeitung von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+3
+
+Herstellen, bei dem alle verwendeten
+Blumen bereits Ursprungserzeugnisse
+sein müssen
+Herstellen, bei dem alle verwendeten
+pflanzlichen Vormaterialien bereits
+Ursprungserzeugnisse sein müssen
+
+Herstellen, bei dem die verwendeten
+Oliven, und Früchte der Gattungen
+Capsicum und Pimenta bereits
+Ursprungserzeugnisse sein müssen
+
+Herstellen, bei dem alle verwendeten
+Früchte bereits Ursprungserzeugnisse
+sein müssen
+
+Herstellen, bei dem alle verwendeten
+Schalen bereits Ursprungserzeugnisse
+sein müssen
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 50 % des
+ab-Werk-Preises der hergestellten Ware
+nicht überschreitet
+Herstellen, bei dem alle verwendeten
+Oliven bereits Ursprungserzeugnisse sein
+müssen
+Herstellen, bei dem alle verwendeten
+pflanzlichen Vormaterialien bereits
+Ursprungserzeugnisse sein müssen
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+Tarif-Nr.24
+
+Warenbezeichnung
+
+1
+
+2
+
+ex 1602
+
+Zubereitungen aus Lebern aller
+Tierarten, auf der Grundlage von
+Gänseleber; homogenisierte Zubereitungen aus Fleisch, Schlachtnebenprodukten oder Blut: Zubereitungen
+und Konserven aus Fleisch, Schlachtnebenprodukten oder Blut, von Truthühnern; Gänsebrüste, geräuchert
+Oliven und Früchte der Gattung
+Capsicum, mit Essig oder Essigsäure
+haltbar gemacht
+Tomaten, in anderer Weise als mit
+Essig oder Essigsäure zubereitet oder
+haftbar gemacht
+Oliven, in anderer Weise als mit
+Essig oder Essigsäure zubereitet oder
+haltbar gemacht, gefroren
+Oliven, Früchte der Gattung
+Capsicum, Kapern und Artischocken,
+in anderer Weise als mit Essig oder
+Essigsäure haftbar gemacht, nicht
+gefroren
+Zitrusfrüchte, mit Zucker haltbar
+gemacht (durchtränkt und abgetropft,
+glasiert oder kandiert)
+Erdnüsse, Haselnüsse, Pistazien und
+Mischungen, ausgenommen solche der
+Nr. 2008.19 und solche auf der Grundlage von Getreide, in anderer Weise
+zubereitet oder haltbar
+gemacht; Pulpe von Zitrusfrüchten,
+ohne Zusatz von Zucker oder anderen
+Süssstoffen
+Orangensaft und Pampelmusen- oder
+Grapefruitsaft, auch mit Zusatz von
+Zucker oder anderen Süssstoffen,
+eingedickt; Zitronensaft, roh und Saft
+anderer Zitrusfrüchte, ohne Zusatz von
+Zucker oder anderen Süssstoffen,
+eingedickt; Tomatensaft; Traubensaft
+(einschliesslich Traubenmost),
+eingedickt
+Schaumwein, aus frischen Weintrauben
+
+ex 2201
+2002
+ex 2004
+ex 2005
+
+ex 2006
+ex 2008
+
+ex 2009
+
+ex 2204
+
+24
+
+0.632.314.491
+
+Be- oder Verarbeitung von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+3
+
+Herstellen, bei dem alle verwendeten
+Vormaterialien des Kapitels 2 bereits
+Ursprungserzeugnisse sein müssen
+
+Herstellen, bei dem alle verwendeten
+Vormaterialien des Kapitels 7 bereits
+Ursprungserzeugnisse sein müssen
+Herstellen, bei dem alle verwendeten
+Vormaterialien des Kapitels 7 bereits
+Ursprungserzeugnisse sein müssen
+Herstellen, bei dem alle verwendeten
+Vormaterialien des Kapitels 7 bereits
+Ursprungserzeugnisse sein müssen
+Herstellen, bei dem alle verwendeten
+Vormaterialien des Kapitels 7 bereits
+Ursprungserzeugnisse sein müssen
+Herstellen, bei dem alle verwendeten
+Früchte bereits Ursprungserzeugnisse
+sein müssen
+Herstellen, bei dem alle verwendeten
+Vormaterialien der Kapitel 7, 8 und 12
+bereits Ursprungserzeugnisse sein
+müssen
+
+Herstellen, bei dem alle verwendeten
+Vormaterialien der Kapitel 7 und 8
+bereits Ursprungserzeugnisse sein
+müssen
+
+Herstellen, bei dem alle verwendeten
+Weintrauben bereits Ursprungserzeugnisse sein müssen
+
+Siehe SR 632.10 Anhang
+
+31
+
+0.632.314.491
+
+Tarif-Nr.
+
+Warenbezeichnung
+
+1
+
+2
+
+ex 2204
+
+Süssweine, Weinspezialitäten und
+Mistellen
+
+ex 2205
+
+Wermutwein und andere Weine aus
+frischen Weintrauben, mit Pflanzen
+oder anderen Stoffen aromatisiert, mit
+einem Alkoholgehalt von nicht mehr
+als 18 % Vol
+Ethylalkohol, nicht denaturiert, mit
+einem Alkoholgehalt von 80 % Vol
+oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem
+Alkoholgehalt
+
+ex 2207
+
+32
+
+Zollbehandlung EFTA
+
+Be- oder Verarbeitung von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+3
+
+Herstellen, bei dem alle verwendeten
+Weintrauben und deren Folgeprodukte
+bereits Ursprungserzeugnisse sein
+müssen
+Herstellen, bei dem alle verwendeten
+Weintrauben und deren Folgeprodukte
+bereits Ursprungserzeugnisse sein
+müssen
+Herstellen aus Vormaterialien, die nicht
+in die Nrn. 2207 oder 2208 einzureihen
+sind
+
+0.632.314.491
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+Geltungsbereich des Abkommens am 1. Juli 1993
+Vertragsstaaten
+
+Ratifikation
+
+Finnland
+Israel
+Norwegen
+Österreich
+Schweden
+Schweiz
+
+23. Dezember
+28. Dezember
+22. Dezember
+30. Dezember
+10. Dezember
+11. Mai
+
+Inkrafttreten
+
+1992
+1992
+1992
+1992
+1992
+1993
+
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Juli
+
+1993
+1993
+1993
+1993
+1993
+1993
+
+33
+
+0.632.314.491
+
+34
 
 Zollbehandlung EFTA
