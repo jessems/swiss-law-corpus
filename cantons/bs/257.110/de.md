@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/12107/de"
+version: "2008-07-13"
+source: "https://www.lexfind.ch/tolv/12108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ SG 257.100.
 lit. sbis eingefügt durch RRB vom 16. 2 1999 (wirksam seit 21. 2. 1999).
 
 1
-1. 5. 2008 79
+1. 10. 2008 80
 
 257.110
 
@@ -69,7 +69,7 @@ u) Art. 289 (Bruch amtlicher Beschlagnahme)
 v) Art. 290 (Siegelbruch)
 w) Art. 291 (Verweisungsbruch)
 2.3) aus dem Nebenstrafrecht des Bundes
-a) Bundesgesetz über die Ausländerinnen und Ausländer (AuA)
+a) Bundesgesetz über die Ausländerinnen und Ausländer (AuG)
 vom 16. Dezember 2005 (SR 142.20):
 Art. 115 Abs. 1, Art. 115 Abs. 2, Art. 116 Abs. 1, Art. 117 Abs. 1,
 Art. 118 Abs. 1, Art. 118 Abs. 2, Art. 119 Abs. 1;
@@ -95,13 +95,14 @@ alle Vergehen (Art. 90 ff.);
 l) Bundesgesetz über die Binnenschiffahrt vom 3. Oktober 1975 (SR
 747.201):
 Art. 40 Abs. 2, 41, 42 Abs. 2, 43 Abs. 1, 44 Abs. 1;
-m) Bundesgesetz über die Betäubungsmittel und die psychotropen
-Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951
-(SR 812.121):
-Art. 19 Ziff. 1 und 3, 20 Ziff. 1, 21 Ziff. 1;
-mbis) Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz) (HMG) vom 15. Dezember 2000 (SR 812.21):
-Art. 86;
-
+lbis. Bundesgesetz über die medizinisch unterstützte Fortpflanzung
+(Fortpflanzungsmedizingesetz) (FMedG)
+vom 18. Dezember 1998 (SR 810.11):
+Art. 29–36;
+lter. Bundesgesetz über die Transplantation von Organen, Geweben
+und Zellen (Transplantationsgesetz)
+vom 8. Oktober 2004 (SR 810.21):
+Art. 69;
 3)
 
 2
@@ -110,12 +111,23 @@ Art. 86;
 2008); lit. d in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999);
 lit. e, f und g gestrichen und lit. vbis eingefügt durch den vorgenannten RRB vom
 16. 2. 1999; lit. c, h, k, mbis, mter, p, qbis, sbis, tbis sowie z in der Fassung des resp. eingefügt resp. gestrichen resp. geändert durch RRB vom 29. 8. 2006 (wirksam seit
-7. 9. 2006).
+7. 9. 2006); lit. lbis, lter und lquater beigefügt durch RRB vom 8. 7. 2008 (wirksam seit
+13. 7. 2008).
 
 Strafverfolgung im Verzeigungsverfahren: V
 
 257.110
 
+lquater. Bundesgesetz über die Forschung an embryonalen Stammzellen
+(Stammzellenforschungsgesetz) (StFG)
+vom 19. Dezember 2003 (SR 810.31):
+Art. 24;
+m) Bundesgesetz über die Betäubungsmittel und die psychotropen
+Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951
+(SR 812.121):
+Art. 19 Ziff. 1 und 3, 20 Ziff. 1, 21 Ziff. 1;
+mbis) Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz) (HMG) vom 15. Dezember 2000 (SR 812.21):
+Art. 86;
 mter) Bundesgesetz über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz) (ChemG) vom 15. Dezember 2000
 (SR 813.1):
 Art. 49;
@@ -149,6 +161,14 @@ Art. 112;
 u) Bundesgesetz über die obligatorische Arbeitslosenversicherung
 und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982 (SR 837.0):
 Art. 105;
+
+3
+1. 10. 2008 80
+
+257.110
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 v) Tierseuchengesetz (TSG) vom 1. Juli 1966 (SR 916.40):
 Art. 47;
 vbis) Bundesgesetz über den Wald (Waldgesetz, WaG)
@@ -162,13 +182,6 @@ Art. 16;
 y) Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
 Wetten vom 8. Juni 1923 (SR 935.51):
 Art. 39, 42;
-3
-1. 5. 2008 79
-
-257.110
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 z) Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 (SR. 941.41):
 Art. 37 Ziff. 1.
 Zuständigkeiten zur Untersuchung und Verzeigung von Übertretungen
@@ -184,6 +197,19 @@ und verzeigt, in deren Aufgabenbereich sie fallen. Die einzelnen Zuständigkeite
 3
 Übertretungen, welche weder in den Aufgabenbereich der Staatsanwaltschaft noch in den einer anderen im Anhang aufgeführten Behörde
 fallen, sind von der Kantonspolizei zu untersuchen und zu verzeigen.
+
+4)
+
+4
+
+§ 2 Abs. 1 lit. a in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2.
+1999); Abs. 2 Satz 1 in der Fassung des RRB vom 29. 8. 2006 (wirksam seit 7. 9.
+2006).
+
+Strafverfolgung im Verzeigungsverfahren: V
+
+257.110
+
 Zuständigkeiten zur Untersuchung und Verzeigung
 von Vergehen und Verbrechen
 § 3.5) Für die Verfolgung der in § 1 aufgezählten Vergehen im Verzeigungsverfahren sind zuständig:
@@ -198,25 +224,6 @@ Art. 118 Abs. 1, Art. 118 Abs. 2, Art. 119 Abs. 1 AuG,
 – Binnenschifffahrtsgesetz,
 – Art. 49 Chemikaliengesetz (Tränengas),
 – Art. 60 Abs. 1 lit. n und p Umweltschutzgesetz,
-4)
-
-§ 2 Abs. 1 lit. a in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2.
-1999); Abs. 2 Satz 1 in der Fassung des RRB vom 29. 8. 2006 (wirksam seit 7. 9.
-2006).
-5)
-§ 3: Titel in der Fassung des RRB vom 3. 6. 2003 (wirksam seit 13. 7. 2003); lit. a
-in der Fassung des RRB vom 20. 2. 2001 (wirksam seit 25. 2. 2001); lit a geändert
-durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006) und vom 11. 12. 2007 (wirksam seit 1. 1. 2008); lit b, d und f in der Fassung des RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006); lit. b geändert durch RRB vom 11. 12. 2007 (wirksam seit
-1. 1. 2008); lit. e in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2.
-1999); lit. g in der Fassung des RRB vom 20. 2. 2001 (wirksam seit 25. 2. 2001)
-und geändert durch RRB vom 11. 12. 2007 (wirksam seit 1. 1. 2008); lit. h (beigefügt durch den vorgenannten RRB vom 20. 2. 2001) in der Fassung des erstgenannten RRB vom 3. 6. 2003.
-
-4
-
-Strafverfolgung im Verzeigungsverfahren: V
-
-257.110
-
 – Art. 47 Tierseuchengesetz,
 – Art. 17 Jagdgesetz,
 – Art. 37 Ziff. 1 Sprengstoffgesetz;
@@ -229,8 +236,31 @@ Art. 118 Abs. 1, Art. 118 Abs. 2, Art. 119 Abs. 1 AuG,
 – Art. 16 Fischereigesetz;
 c) die Transportunternehmungen der öffentlichen Hand für das Vergehen gemäss:
 – Art. 150 StGB, soweit es die Benützung öffentlicher Transportunternehmungen betrifft;
+
+5)
+
+§ 3: Titel in der Fassung des RRB vom 3. 6. 2003 (wirksam seit 13. 7. 2003); lit. a
+in der Fassung des RRB vom 20. 2. 2001 (wirksam seit 25. 2. 2001); lit a geändert
+durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006) und vom 11. 12. 2007 (wirksam seit 1. 1. 2008); lit b, d und f in der Fassung des RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006); lit. b geändert durch RRB vom 11. 12. 2007 (wirksam seit
+1. 1. 2008); lit. d geändert durch RRB vom 8. 7. 2008 (wirksam seit 13. 7. 2008);
+lit. e in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999); lit. g in
+der Fassung des RRB vom 20. 2. 2001 (wirksam seit 25. 2. 2001) und geändert
+durch RRB vom 11. 12. 2007 (wirksam seit 1. 1. 2008); lit. h (beigefügt durch den
+vorgenannten RRB vom 20. 2. 2001) in der Fassung des erstgenannten RRB
+vom 3. 6. 2003.
+
+5
+1. 10. 2008 80
+
+257.110
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 d) das Gesundheitsdepartement für die Vergehen gemäss:
 – Art. 27 und 28 Tierschutzgesetz,
+– Art. 29–36 Fortpflanzungsmedizingesetz,
+– Art. 69 Transplantationsgesetz,
+– Art. 24 Stammzellenforschungsgesetz
 – Art. 86 Heilmittelgesetz,
 – Art. 49 Chemikaliengesetz,
 – Art. 47 Lebensmittelgesetz,
@@ -252,32 +282,11 @@ StGB,
 Art. 118 Abs. 1, Art. 118 Abs. 2, Art. 119 Abs. 1 AuG,
 – Art. 33 Waffengesetz.
 h) die Staatsanwaltschaft für die übrigen Vergehen und Verbrechen.
-
-5
-1. 5. 2008 79
-
-257.110
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 Befugnisse innerhalb der untersuchenden und verzeigenden Behörden
 § 4. Die Vorsteherinnen und die Vorsteher der Departemente regeln
 die Befugnisse der untersuchenden und verzeigenden Behörden in
 einem Reglement. Diese Reglemente bedürfen der Genehmigung des
 Regierungsrates.6)
-Aufhebung bisherigen Rechts
-§ 5. Durch diese Verordnung werden aufgehoben:
-a) die Verordnung über die Gerichtszuständigkeit in Bundesstrafsachen vom 9. Juni 1981;
-b) der Beschluss des Regierungsrates betreffend Zuständigkeit zur
-Verzeigung von Übertretungen gemäss Art. 94 des Bundesgesetzes über den Strassenverkehr vom 21. Dezember 1962;
-c) der Beschluss des Regierungsrates betreffend Verzeigungsermächtigung der Basler Verkehrs-Betriebe vom 8. Februar 1972.
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit der
-Strafprozessordnung vom 8. Januar 1997 auf den 1. Januar 1998 wirksam.
-
-Verzeichnis der Verzeigungsbehörden
-Anhang zu § 2 Abs. 2 der Verordnung über die Verfolgung von Straftaten durch Verwaltungsbehörden im Verzeigungsverfahren
-(Verordnung zu § 5 StPO)
-Die folgenden Behörden untersuchen und verzeigen im Verzeigungsverfahren aus dem eidgenössischen, kantonalen und kommunalen Recht die folgenden Übertretungen:
 
 6)
 
@@ -292,9 +301,29 @@ untersuchenden und verzeigenden Abteilungen Einwohnerdienste, Administrative Die
 
 Strafverfolgung im Verzeigungsverfahren: V
 
-1.7)
+257.110
+
+Aufhebung bisherigen Rechts
+§ 5. Durch diese Verordnung werden aufgehoben:
+a) die Verordnung über die Gerichtszuständigkeit in Bundesstrafsachen vom 9. Juni 1981;
+b) der Beschluss des Regierungsrates betreffend Zuständigkeit zur
+Verzeigung von Übertretungen gemäss Art. 94 des Bundesgesetzes über den Strassenverkehr vom 21. Dezember 1962;
+c) der Beschluss des Regierungsrates betreffend Verzeigungsermächtigung der Basler Verkehrs-Betriebe vom 8. Februar 1972.
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit der
+Strafprozessordnung vom 8. Januar 1997 auf den 1. Januar 1998 wirksam.
+
+Verzeichnis der Verzeigungsbehörden
+Anhang zu § 2 Abs. 2 der Verordnung über die Verfolgung von Straftaten durch Verwaltungsbehörden im Verzeigungsverfahren
+(Verordnung zu § 5 StPO)
+Die folgenden Behörden untersuchen und verzeigen im Verzeigungsverfahren aus dem eidgenössischen, kantonalen und kommunalen Recht die folgenden Übertretungen:
+
+7
+1. 10. 2008 80
 
 257.110
+1.7)
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 Das Baudepartement
 
@@ -354,16 +383,15 @@ vom 15. Juni 1978 (253.100):
 
 7)
 
+8
+
 Ziff. 1.1.6. aufgehoben durch RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999);
 Ziff. 1.2.1. geändert durch RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999);
 Ziff. 1.2.1., 1.2.3., 1.2.4.bis, 1.2.6., 1.2.7., 1.2.8., 1.2.9., 1.2.11. sowie 1.2.12. in der
 Fassung des resp. eingefügt resp. gestrichen resp. geändert durch RRB vom
 29. 8. 2006 (wirksam seit 7. 9. 2006).
 
-7
-1. 5. 2008 79
-
-257.110
+Strafverfolgung im Verzeigungsverfahren: V
 
 1.2.2.
 1.2.3.
@@ -377,7 +405,7 @@ Fassung des resp. eingefügt resp. gestrichen resp. geändert durch RRB vom
 1.2.9.
 1.2.10.
 
-Strafprozess · Rechtshilfe · Opferhilfe
+257.110
 
 § 86 über baupolizeiliche Bestimmungen und Sicherungsmassnahmen, bei Bauten,
 § 91 über Natur- und Landschaftsschutz; Schädlingsbekämpfung,
@@ -433,11 +461,12 @@ Ziff. 1.2.2.: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betr
 9)
 Ziff. 2.1.3. in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999).
 
-8
-
-Strafverfolgung im Verzeigungsverfahren: V
+9
+1. 10. 2008 80
 
 257.110
+
+Strafprozess · Rechtshilfe · Opferhilfe
 
 2.1.4.
 
@@ -491,12 +520,27 @@ Badeanstalten,
 § 68 über berufliche Leistungsfähigkeit,
 § 81 über Berufsbildung,
 § 84 über Pflegekinder.
-aus der Absenzen- und Disziplinarverordnung der Berufsschulen vom 25. Februar 198610a) (420.220):
+aus der Absenzen- und Disziplinarverordnung der Berufsschulen vom 25. Februar 198611) (420.220):
 §§ 7 und 8.
 
 3.2.2.
 
+10)
+
+Ziff. 3.2.1. in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999);
+Ziff. 3.1.2., 3.2.1. sowie 3.2.2. in der Fassung des resp. eingefügt resp. geändert
+durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006).
+11)
+Ziff. 3.2.2. Diese V ist aufgehoben. Massgebend ist jetzt die Absenzen- und
+Disziplinarverordnung vom 19. 2. 2008.
+
+10
+
+Strafverfolgung im Verzeigungsverfahren: V
+
 4.
+
+257.110
 
 Das Finanzdepartement
 
@@ -510,22 +554,6 @@ aus dem Schweizerischen Strafgesetzbuch (StGB)
 vom 21. Dezember 1937 (SR 311.0):
 Art. 292;
 
-10)
-
-Ziff. 3.2.1. in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999);
-Ziff. 3.1.2., 3.2.1. sowie 3.2.2. in der Fassung des resp. eingefügt resp. geändert
-durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006).
-10a)
-Ziff. 3.2.2. Diese V ist aufgehoben. Massgebend ist jetzt die Absenzen- und
-Disziplinarverordnung vom 19. 2. 2008.
-
-9
-1. 5. 2008 79
-
-257.110
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 4.2.
 
 aus kantonalen Erlassen:
@@ -537,9 +565,9 @@ vom 15. Juni 1978 (253.100):
 § 52 über Steuerpflicht,
 § 54 über Salzregal.
 
-5.11)
+5.12)
 
-Das Sicherheitsdepartement12)
+Das Sicherheitsdepartement13)
 
 5.1.
 
@@ -547,7 +575,7 @@ aus Bundeserlassen:
 
 5.1.1.
 
-aus dem Bundesgesetz über die Ausländerinnen und Ausländer (AuA) vom 16. Dezember 2005 (SR 142.20)
+aus dem Bundesgesetz über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005 (SR 142.20)
 Art. 115 Abs. 3,
 Art. 116 Abs. 2,
 Art. 120;
@@ -559,12 +587,6 @@ Art. 120;
 5.1.5.
 5.1.6.
 5.1.6.bis
-
-5.1.7.
-
-5.1.8.
-
-11)
 
 aus dem Bundesgesetz gegen den unlauteren Wettbewerb
 (UWG) vom 19. Dezember 1986 (SR 241):
@@ -580,13 +602,8 @@ aus dem Bundesgesetz über Waffen, Waffenzubehör und
 Munition (Waffengesetz, WG) vom 20. Juni 1997 (SR
 514.54):
 Art. 34;
-aus dem Bundesgesetz über den Bevölkerungsschutz und
-den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz)
-(BZG) vom 4. Oktober 2002 (SR 520.1):
-Art. 68 Abs. 3 und 4 und Art. 69;
-aus dem Bundesgesetz über die gebrannten Wasser
-(Alkoholgesetz) vom 21. Juni 1932 (SR 680):
-Art. 57 Abs. 3;
+
+12)
 
 Ziff. 5.1.1. in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 1. 1. 2008);
 Ziff. 5.1.5., 5.1.7., 5.1.8., 5.1.8.bis, 5.1.10., 5.1.11., 5.1.11.bis, 5.1.16., 5.1.20., 5.2.2.,
@@ -597,15 +614,18 @@ seit 1. 1. 2008); Ziff. 5.1.4. in der Fassung des RRB vom 16. 2. 1999 (wirksam
 seit 21. 2. 1999); Ziff. 5.1.6.bis eingefügt durch den vorgenannten RRB vom
 16. 2. 1999; Ziff 5.2.15. aufgehoben durch RRB vom 15. 6. 1999 (wirksam seit
 20. 6. 1999).
-12)
+13)
 Titel Ziff. 5: Umbenennung «Polizei- und Militärdepartement des Kantons
 Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
 RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
 
-10
+11
+1. 10. 2008 80
 
-Strafverfolgung im Verzeigungsverfahren: V
+257.110
+5.1.7.
 
+5.1.8.
 5.1.8.bis
 5.1.9.
 
@@ -626,12 +646,17 @@ Strafverfolgung im Verzeigungsverfahren: V
 
 5.1.18.
 
-5.1.19.
+12
 
-5.1.20.
+Strafprozess · Rechtshilfe · Opferhilfe
 
-257.110
-
+aus dem Bundesgesetz über den Bevölkerungsschutz und
+den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz)
+(BZG) vom 4. Oktober 2002 (SR 520.1):
+Art. 68 Abs. 3 und 4 und Art. 69;
+aus dem Bundesgesetz über die gebrannten Wasser
+(Alkoholgesetz) vom 21. Juni 1932 (SR 680):
+Art. 57 Abs. 3;
 aus dem Bundesgesetz über die Binnenschifffahrt vom
 3. Oktober 1975 (SR 747.201):
 die Übertretungen;
@@ -671,6 +696,15 @@ aus dem Bundesgesetz über explosionsgefährliche Stoffe
 (Sprengstoffgesetz) vom 25. März 1977 (SR 941.41):
 Art. 37 Ziff. 1 (die Übertretungen) und Ziff. 2,
 Art. 38;
+
+Strafverfolgung im Verzeigungsverfahren: V
+
+5.1.19.
+
+5.1.20.
+
+257.110
+
 aus der Verordnung über die Bekanntgabe von Preisen
 (Preisbekanntgabeverordnung, PBV)
 vom 11. Dezember 1978 (SR 942.211):
@@ -678,13 +712,6 @@ Art. 21;
 aus dem Bundesgesetz über das Gewerbe der Reisenden
 vom 23. März 2001 (SR 943.1):
 Art. 14;
-
-11
-1. 5. 2008 79
-
-257.110
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 5.2.
 
@@ -727,19 +754,13 @@ Dienstuniform tragenden Angehörigen der Kantonspolizei berechtigt sind, für di
 § 42 über Fasnacht,
 § 47 über Niederlassung und Aufenthalt,
 § 48 über amtliche Ausweise,
-§ 50 über Feuerwehrdienstpflicht,
-§ 54b (*) über Umweltschutz,
-§ 55 über Schutz von öffentlichem und privatem Eigentum,
-§ 56 (*) über Schutz der Allmend und der öffentlichen Anlagen,
-§ 58 über Schutz- und Rettungseinrichtungen,
-§ 59 über Alarmeinrichtungen,
-§ 63 über Parkieren auf Privatboden,
 
 5.2.2.
 
-12
+13
+1. 10. 2008 80
 
-Strafverfolgung im Verzeigungsverfahren: V
+257.110
 
 5.2.3.
 5.2.4.
@@ -753,11 +774,20 @@ Strafverfolgung im Verzeigungsverfahren: V
 5.2.11.
 
 5.2.12.
-5.2.13.
-5.2.14.
 
-257.110
+14)
 
+14
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
+§ 50 über Feuerwehrdienstpflicht,
+§ 54b (*) über Umweltschutz,
+§ 55 über Schutz von öffentlichem und privatem Eigentum,
+§ 56 (*) über Schutz der Allmend und der öffentlichen Anlagen,
+§ 58 über Schutz- und Rettungseinrichtungen,
+§ 59 über Alarmeinrichtungen,
+§ 63 über Parkieren auf Privatboden,
 § 69 über Gewerbebetriebe,
 § 71 über Preisangaben,
 § 73 über Märkte und Messen,
@@ -770,7 +800,7 @@ Strafverfolgung im Verzeigungsverfahren: V
 § 89 (*) über Halten von Hunden,
 § 90 (*) über Fischerei,
 § 93 über Schiessen und Feuerwerk;
-aus dem Gesetz betreffend das Halten von Hunden (Hundegesetz) vom 21. Januar 198213) (365.100):
+aus dem Gesetz betreffend das Halten von Hunden (Hundegesetz) vom 21. Januar 198214) (365.100):
 § 11;
 
 aus der Verordnung über die Durchführung von Lottoveranstaltungen im Kanton Basel-Stadt (Lottoverordnung)
@@ -790,30 +820,27 @@ den zeitweiligen Gewerbebetrieb, die öffentlichen Aufführungen und Schaustellu
 § 43;
 aus den polizeilichen Vorschriften betreffend Hausierwagen vom 16. November 1967 (562.550):
 § 5;
-aus dem Gesetz über das Gastgewerbe (Gastgewerbegesetz) vom 15. September 2004 (563.100):
-§ 41;
-aus dem Gesetz über den Betrieb von Taxis (Taxigesetz)
-vom 17. Januar 1996 (563.200):
-§ 23;
-
-5.2.15.
-
-13)
 
 Ziff. 5.2.3.: Siehe Fussnote 8.
 
-13
-1. 5. 2008 79
+Strafverfolgung im Verzeigungsverfahren: V
 
-257.110
+5.2.13.
+5.2.14.
+5.2.15.
 5.2.16.
 5.2.17.
 
 5.2.18.
 5.2.19.
 
-Strafprozess · Rechtshilfe · Opferhilfe
+257.110
 
+aus dem Gesetz über das Gastgewerbe (Gastgewerbegesetz) vom 15. September 2004 (563.100):
+§ 41;
+aus dem Gesetz über den Betrieb von Taxis (Taxigesetz)
+vom 17. Januar 1996 (563.200):
+§ 23;
 aus dem Gesetz betreffend Vorführung von Filmen
 vom 11. Februar 1971 (569.200):
 § 8;
@@ -832,7 +859,7 @@ zum Bundesgesetz über die Binnenschifffahrt vom 3. Oktober 1975 (Kleinschifffah
 alle im Zusammenhang mit der Kleinschifffahrt und den
 Fähren stehenden Übertretungen (§ 6);
 
-6.14)
+6.15)
 
 Das Gesundheitsdepartement
 
@@ -847,6 +874,55 @@ vom 21. Dezember 1937 (SR 311.0):
 Art. 292;
 aus dem Tierschutzgesetz vom 9. Mai 1978 (SR 455):
 die Übertretungen;
+aus dem Bundesgesetz über die medizinisch unterstützte
+Fortpflanzung (Fortpflanzungsmedizingesetz) (FMedG)
+vom 18. Dezember 1998 (SR 810.11):
+Art. 37;
+aus dem Bundesgesetz über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)
+vom 8. Oktober 2004 (SR 810.21):
+Art. 70;
+
+6.1.2.
+6.1.2.bis
+
+6.1.2.ter
+
+15)
+
+Ziff. 6 Titel sowie Ziff. 6.1.3., 6.1.4.bis, 6.2.19., 6.2.22., 6.2.23 in der Fassung des
+resp. eingefügt resp. gestrichen resp. geändert durch RRB vom 29. 8. 2006
+(wirksam seit 7. 9. 2006); Ziff. 6.1.2.bis, 6.1.2.ter, 6.1.2.quater und 6.1.2.quinquies beigefügt durch RRB vom 8. 7. 2008 (wirksam seit 13. 7. 2008); dadurch wurde
+Ziff. 6.1.2.bis (eingefügt durch RRB vom 29. 8. 2006) zu Ziff. 6.1.2.sexies; Ziff. 6.2.1.
+geändert durch vorerwähnten RRB vom 8. 7. 2008; Ziff. 6.2.2. in der Fassung
+und Ziff. 6.2.5., 6.2.7. und 6.2.8. aufgehoben durch RRB vom 15. 6. 1999 (wirksam seit 20. 6. 1999).
+
+15
+1. 10. 2008 80
+
+257.110
+6.1.2.quater
+
+6.1.2.quinquies
+
+6.1.2.sexies
+
+6.1.3.
+
+6.1.4.
+
+6.1.4.bis
+
+6.1.5.
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
+aus dem Bundesgesetz über die Forschung an embryonalen
+Stammzellen (Stammzellenforschungsgesetz) (StFG)
+vom 19. Dezember 2003 (SR 810.31):
+Art. 25;
+aus dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) (MedBG)
+vom 23. Juni 2006 (SR 811.11):
+Art. 58;
 aus dem Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz) (HMG) vom 15. Dezember 2000
 (SR 812.21):
 Art. 87;
@@ -864,30 +940,6 @@ Art. 48;
 aus dem Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom
 18. Dezember 1970 (SR 818.101):
 Art. 35 Abs. 2;
-
-6.1.2.
-6.1.2.bis
-
-6.1.3.
-
-6.1.4.
-
-6.1.4.bis
-
-14)
-
-14
-
-Ziff. 6 Titel sowie Ziff. 6.1.2.bis, 6.1.3., 6.1.4.bis, 6.2.19., 6.2.22., 6.2.23 in der Fassung des resp. eingefügt resp. gestrichen resp. geändert durch RRB vom 29. 8.
-2006 (wirksam seit 7. 9. 2006); Ziff. 6.2.2. in der Fassung und Ziff. 6.2.5., 6.2.7.
-und 6.2.8. aufgehoben durch RRB vom 15. 6. 1999 (wirksam seit 20. 6. 1999).
-
-Strafverfolgung im Verzeigungsverfahren: V
-
-257.110
-
-6.1.5.
-
 aus dem Tierseuchengesetz (TSG) vom 1. Juli 1966
 (SR 916.40):
 Art. 47 (die Übertretungen),
@@ -901,6 +953,7 @@ aus kantonalen Erlassen:
 
 aus dem kantonalen Übertretungsstrafgesetz
 vom 15. Juni 1978 (253.100):
+§ 22a über Plakatwerbung für Alkohol und Tabak auf privatem Grund,
 § 27 Abs. 1 über öffentliches Baden,
 § 53 über öffentliche Versicherungen,
 § 66 über Medizinalberufe,
@@ -913,13 +966,14 @@ vom 5. Januar 1999 (310.150):
 aus dem Reglement betreffend die Stellvertretung und Assistenz von Ärzten, Zahnärzten und Tierärzten
 vom 15. November 1968 (310.220):
 § 11;
-aus der Verordnung betreffend die Zahnärzte
-vom 27. Juni 1945 (310.240):
-§ 15;
 
 6.2.2.
 
 6.2.3.
+
+16
+
+Strafverfolgung im Verzeigungsverfahren: V
 
 6.2.4.
 6.2.5.
@@ -931,31 +985,6 @@ vom 27. Juni 1945 (310.240):
 6.2.10.
 6.2.11.
 6.2.12.
-
-aus der Verordnung betreffend die selbständige Berufsausübung der Psychotherapeuten vom 22. November 1977
-(310.400):
-§ 14 Abs. 2;
-aus der Verordnung betreffend Massnahmen gegen die Tuberkulose vom 17. Februar 1931 (321.900):
-§ 33;
-aus der Verordnung über den Verkehr mit Heilmitteln
-vom 27. Dezember 1960 (340.100):
-§ 18;15)
-aus der Verordnung über den Verkehr mit Giften
-vom 14. Juni 1977 (340.800):
-§ 8;16)
-aus der Verordnung über die Apotheken (Apothekenverordnung) vom 18. Mai 1982 (349.100):
-§ 30;
-
-15)
-
-Ziff. 6.2.10.: Diese V ist aufgehoben. Massgebend ist jetzt die Arzneimittelverordnung vom 7. 9. 2004, § 12.
-16)
-Ziff. 6.2.11.: Diese V ist aufgehoben. Massgebend ist jetzt die V über Chemikalien (Chemikalienverordnung) vom 19. 12. 2006, § 8;
-
-15
-1. 5. 2008 79
-
-257.110
 6.2.13.
 
 6.2.14.
@@ -964,24 +993,28 @@ Ziff. 6.2.11.: Diese V ist aufgehoben. Massgebend ist jetzt die V über Chemikal
 6.2.17.
 
 6.2.18.
-6.2.19.
-6.2.20.
 
-6.2.21.
+257.110
 
-6.2.22.
-
-6.2.23.
-
-17)
-
-16
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
+aus der Verordnung betreffend die Zahnärzte
+vom 27. Juni 1945 (310.240):
+§ 15;
+aus der Verordnung betreffend die selbständige Berufsausübung der Psychotherapeuten vom 22. November 1977
+(310.400):
+§ 14 Abs. 2;
+aus der Verordnung betreffend Massnahmen gegen die Tuberkulose vom 17. Februar 1931 (321.900):
+§ 33;
+aus der Verordnung über den Verkehr mit Heilmitteln
+vom 27. Dezember 1960 (340.100):
+§ 18;16)
+aus der Verordnung über den Verkehr mit Giften
+vom 14. Juni 1977 (340.800):
+§ 8;17)
+aus der Verordnung über die Apotheken (Apothekenverordnung) vom 18. Mai 1982 (349.100):
+§ 30;
 aus der Vollziehungsverordnung zum Bundesgesetz über
 Lebensmittel und Gebrauchsgegenstände vom 12. März
-1996
+199618)
 (351.100):
 § 12;
 aus der Verordnung betreffend die Bekämpfung von Tierseuchen vom 26. März 1980 (361.300):
@@ -995,8 +1028,37 @@ aus dem Viehversicherungsgesetz vom 14. Oktober 1971
 aus der Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) vom 13. September 1943
 (362.110):
 § 26;
-aus dem Gesetz betreffend das Halten von Hunden (Hundegesetz) vom 21. Januar 198217) (365.100):
+aus dem Gesetz betreffend das Halten von Hunden (Hundegesetz) vom 21. Januar 198219) (365.100):
 § 11;
+
+16)
+
+Ziff. 6.2.10.: Diese V ist aufgehoben. Massgebend ist jetzt die Arzneimittelverordnung vom 7. 9. 2004, § 12.
+Ziff. 6.2.11.: Diese V ist aufgehoben. Massgebend ist jetzt die V über Chemikalien (Chemikalienverordnung) vom 19. 12. 2006, § 8.
+18)
+Ziff. 6.2.13.: Diese V ist aufgehoben. Massgebend ist jetzt die VV zum BG über
+Lebensmittel und Gebrauchsgegenstände vom 8. 7. 2008.
+19)
+Ziff. 6.2.18.: Siehe Fussnote 8.
+17)
+
+17
+1. 10. 2008 80
+
+257.110
+6.2.19.
+6.2.20.
+
+6.2.21.
+
+6.2.22.
+
+6.2.23.
+
+7.20)
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 aus der Verordnung betreffend den Tierschutz und das
 Halten gefährlicher Tiere (Tierschutzverordnung)
 vom 22. Dezember 1981 (365.500):
@@ -1009,15 +1071,6 @@ aus dem Reglement für den Betrieb der Tierkörperverwertungsanlage (TKV) des Ka
 § 19;
 aus dem Gesetz über das Gastgewerbe (Gastgewerbegesetz) vom 15. September 2004 (563.100):
 § 41.
-
-Ziff. 6.2.18.: Siehe Fussnote 8.
-
-Strafverfolgung im Verzeigungsverfahren: V
-
-7.18)
-
-257.110
-
 Das Wirtschafts- und Sozialdepartement
 
 7.1.
@@ -1043,14 +1096,9 @@ Art. 292;
 
 7.1.8.
 
-7.1.9.
-7.1.10.
+20)
 
-7.1.11.
-
-7.1.11.bis
-
-18)
+18
 
 aus dem Bundesgesetz über die Binnenschiffahrt
 vom 3. Oktober 1975 (SR 747.201):
@@ -1065,6 +1113,34 @@ aus dem Bundesgesetz über die Arbeit in Unternehmen
 des öffentlichen Verkehrs (Arbeitszeitgesetz, AZG)
 vom 8. Oktober 1971 (SR 822.21):
 Art. 24;
+
+Ziff. 7.1.3., 7.1.11.bis, 7.2.1., 7.2.2., 7.2.3. und 7.2.8.bis in der Fassung des resp. eingefügt resp. gestrichen resp. geändert durch RRB vom 29. 8. 2006 (wirksam
+seit 7. 9. 2006); Ziff. 7.1.4. aufgehoben durch RRB vom 22. 12. 1998 (wirksam
+seit 1. 1. 1999); Ziff. 7.1.14. eingefügt durch RRB vom 16. 2. 1999 (wirksam seit
+21. 2. 1999); Ziff. 7.1.15. eingefügt durch § 11 des RRB vom 2. 12. 2003 (wirksam seit 1. 6. 2004); Ziff. 7.3.2. eingefügt durch RRB vom 15. 6. 1999 (wirksam
+seit 20. 6. 1999).
+
+Strafverfolgung im Verzeigungsverfahren: V
+
+7.1.9.
+7.1.10.
+
+7.1.11.
+
+7.1.11.bis
+7.1.12.
+
+7.1.13.
+
+7.1.14.
+7.1.15.
+
+7.2.
+7.2.1.
+7.2.2.
+
+257.110
+
 aus dem Bundesgesetz über die Heimarbeit
 vom 20. März 1981 (SR 822.31):
 Art. 12;
@@ -1078,39 +1154,6 @@ Art. 88;
 aus dem Bundesgesetz über die Krankenversicherung
 (KVG) vom 18. März 1994 (SR 832.10):
 Art. 93;
-
-Ziff. 7.1.3., 7.1.11.bis, 7.2.1., 7.2.2., 7.2.3. und 7.2.8.bis in der Fassung des resp. eingefügt resp. gestrichen resp. geändert durch RRB vom 29. 8. 2006 (wirksam
-seit 7. 9. 2006); Ziff. 7.1.4. aufgehoben durch RRB vom 22. 12. 1998 (wirksam
-seit 1. 1. 1999); Ziff. 7.1.14. eingefügt durch RRB vom 16. 2. 1999 (wirksam seit
-21. 2. 1999); Ziff. 7.1.15. eingefügt durch § 11 des RRB vom 2. 12. 2003 (wirksam seit 1. 6. 2004); Ziff. 7.3.2. eingefügt durch RRB vom 15. 6. 1999 (wirksam
-seit 20. 6. 1999).
-
-17
-1. 5. 2008 79
-
-257.110
-7.1.12.
-
-7.1.13.
-
-7.1.14.
-7.1.15.
-
-7.2.
-7.2.1.
-7.2.2.
-
-7.2.3.
-7.2.4.
-
-7.2.5.
-7.2.6.
-7.2.7.
-
-18
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
 aus dem Bundesgesetz über die Unfallversicherung
 (UVG)
 vom 20. März 1981 (SR 832.20):
@@ -1137,6 +1180,24 @@ Verkaufslokale,
 § 76 über Wertpapierhandel,
 § 82 über jugendliche Arbeitnehmer;
 § 91 Abs. 2 über Natur- und Landschaftsschutz; Schädlingsbekämpfung.
+
+7.2.3.
+
+19
+1. 10. 2008 80
+
+257.110
+7.2.4.
+
+7.2.5.
+7.2.6.
+7.2.7.
+7.2.8.
+7.2.8.bis
+7.2.9.
+
+Strafprozess · Rechtshilfe · Opferhilfe
+
 aus dem Einführungsgesetz zum Bundesgesetz über die
 Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)
 vom 29. Juni 1967 (812.100):
@@ -1148,15 +1209,6 @@ aus dem Gesetz betreffend das ständige staatliche Einigungsamt vom 9. November 
 aus dem Gesetz über Kinderzulagen für Arbeitnehmer
 vom 12. April 1962 (820.100):
 § 23;
-
-Strafverfolgung im Verzeigungsverfahren: V
-
-7.2.8.
-7.2.8.bis
-7.2.9.
-
-257.110
-
 aus dem Gesetz über Abbruch und Zweckentfremdung
 von Wohnhäusern vom 20. November 1975 (861.500):
 § 8;
@@ -1186,9 +1238,8 @@ Art. 10 Abs. 2 lit. d.
 8.
 
 Das Appellationsgericht
-19)
 
-8.1.
+8.1.21)
 
 aus Bundeserlassen:
 
@@ -1197,6 +1248,16 @@ aus Bundeserlassen:
 aus dem Schweizerischen Strafgesetzbuch (StGB)
 vom 21. Dezember 1937 (SR 311.0):
 Art. 323 (Verfolgung durch das Betreibungs- und Konkursamt);
+
+21)
+
+20
+
+Ziff. 8.1. in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999).
+
+Strafverfolgung im Verzeigungsverfahren: V
+
+257.110
 
 8.2.
 
@@ -1208,18 +1269,7 @@ aus dem kantonalen Übertretungsstrafgesetz
 vom 15. Juni 1978 (253.100):
 § 74 über Ganten (Verfolgung durch die Zivilgerichtsschreiberei).
 
-19)
-
-Ziff. 8.1. in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999).
-
-19
-1. 5. 2008 79
-
-257.110
-
-Strafprozess · Rechtshilfe · Opferhilfe
-
-9.20)
+9.22)
 
 Die Landgemeinden Riehen und Bettingen
 
@@ -1237,7 +1287,7 @@ aus dem kantonalen Übertretungsstrafgesetz vom 15. Juni
 1978 (253.100):
 § 47 über Niederlassung und Aufenthalt,
 § 48 über amtliche Ausweise,
-aus dem Gesetz betreffend das Halten von Hunden (Hundegesetz) vom 21. Januar 198221) (365.100):
+aus dem Gesetz betreffend das Halten von Hunden (Hundegesetz) vom 21. Januar 198223) (365.100):
 § 11;
 
 9.2.1.
@@ -1279,20 +1329,21 @@ Riehen vom 27. Januar 1993 (RiE 786.100):
 
 9.3.7.
 
-20)
+22)
 
 Ziff. 9.2.0., 9.2.2. und 9.3.3. in der Fassung des resp. eingefügt resp. geändert
 durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006).
-21)
+23)
 Ziff. 9.2.1.: Siehe Fussnote 8.
 
-20
-
-Strafverfolgung im Verzeigungsverfahren: V
+21
+1. 10. 2008 80
 
 257.110
 
-10.22)
+Strafprozess · Rechtshilfe · Opferhilfe
+
+10.24)
 
 Die Transportunternehmungen der öffentlichen Hand
 (wie die Basler Verkehrs-Betriebe und die Schweizerischen Bundesbahnen SBB)
@@ -1308,7 +1359,7 @@ Verkehr (Transportgesetz, TG) vom 4. Oktober 1985
 (SR 742.40):
 Art. 51.
 
-11.23)
+11.25)
 
 Das Grenzwachtkorps I
 
@@ -1318,7 +1369,7 @@ aus Bundeserlassen:
 
 11.1.1.
 
-aus dem Bundesgesetz über die Ausländerinnen und Ausländer (AuA) vom 16. Dezember 2005 (SR 142.20)
+aus dem Bundesgesetz über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005 (SR 142.20)
 Art. 115 Abs. 3,
 Art. 116 Abs. 2,
 Art. 120;
@@ -1346,20 +1397,20 @@ vom 27. Oktober 1976 (SR 741.51).
 
 11.1.3.
 
-22)
-23)
+24)
+25)
+
+22
 
 Ziff. 10. beigefügt durch RRB vom 22. 12. 1998 (wirksam seit 1. 1. 1999).
 Ziff. 11. beigefügt durch RRB vom 20. 2. 2001 (wirksam seit 25. 2. 2001);
 Ziff. 11.1.1. in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 1. 1. 2008).
 
-21
-1. 5. 2008 79
+Strafverfolgung im Verzeigungsverfahren: V
+
+12.26)
 
 257.110
-12.24)
-
-Strafprozess · Rechtshilfe · Opferhilfe
 
 Die Gebäudeversicherung des Kantons Basel-Stadt,
 Abteilung Feuerpolizei
@@ -1386,8 +1437,9 @@ aus dem kantonalen Übertretungsstrafgesetz vom 15. Juni
 § 93 über Schiessen und Feuerwerk,
 § 94 über Feuergefahr.
 
-24)
-
-22
+26)
 
 Ziff. 12. beigefügt durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006).
+
+23
+1. 10. 2008 80
