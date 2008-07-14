@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947"
 title: "Strahlenschutzverordnung vom 22. Juni 1994 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20080101-de-pdf-a.pdf"
+version: "2008-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20080715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20080715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strahlenschutzverordnung
 814.501
 
 (StSV)
-vom 22. Juni 1994 (Stand am 1. Januar 2008)
+vom 22. Juni 1994 (Stand am 15. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 1 des Strahlenschutzgesetzes (StSG)
@@ -208,7 +208,7 @@ Interpretation und den daraus für die Bevölkerung resultierenden Strahlendosen
 3 Sie orientiert die Öffentlichkeit regelmässig über die Situation des Strahlenschut-
 
 zes in der Schweiz.
-4 Sie ist administrativ dem Bundesamt für Gesundheit (BAG) angegliedert.
+
 7
 8
 
@@ -223,6 +223,7 @@ Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 
 Strahlenschutz
 
+4 Sie ist administrativ dem Bundesamt für Gesundheit (BAG) angegliedert.
 5 Das EDI erlässt das Kommissionsreglement.
 
 2. Kapitel: Sachkunde, Sachverständige, Aus- und Fortbildung
@@ -278,7 +279,6 @@ zusätzlich ein entsprechender eidgenössischer Weiterbildungstitel, ein als gle
 3 Als Nachweis der notwendigen Sachkunde für diagnostische Anwendungen von
 
 Anlagen zu zahnärztlichen Zwecken gilt:
-
 9
 
 4
@@ -454,7 +454,7 @@ Sachkunde für Tätigkeiten in Notfallorganisationen
 
 rungsstäbe oder Sanitätsdienste angehören, und die bei einem radiologischen Störfall
 Strahlenschutzaufgaben wahrnehmen, müssen ihrer Funktion und Tätigkeit entsprechend ausgebildet werden.
-2 Die Eidgenössische Kommission für AC-Schutz koordiniert die Ausbildung.
+2 Das Bundesamt für Bevölkerungsschutz koordiniert die Ausbildung.15
 
 4. Abschnitt: Sachverständige
 Art. 18
@@ -465,28 +465,24 @@ Strahlenschutz mit Prüfung sowie über Kenntnisse in der Strahlenschutzgesetzge
 2 Ärzte, Tierärzte sowie Chiropraktoren, die über eine Ausbildung nach den Arti-
 
 keln 11–14 verfügen und die Sachverständigenfunktion ausüben, müssen über eine
-vom BAG anerkannte und mit einer Prüfung abgeschlossene Ausbildung in Strahlenschutz und medizinischen Anwendungstechniken ionisierender Strahlung verfügen.15
+vom BAG anerkannte und mit einer Prüfung abgeschlossene Ausbildung in Strahlenschutz und medizinischen Anwendungstechniken ionisierender Strahlung verfügen.16
 3 Wird der Inhalt der Ausbildung nach Absatz 1 oder 2 bereits im Rahmen einer
 
-Aus- oder Weiterbildung nach den Artikeln 11–16 vermittelt, so kann die Aufsichtsbehörde die Person von einer zusätzlichen Ausbildung dispensieren.16
+Aus- oder Weiterbildung nach den Artikeln 11–16 vermittelt, so kann die Aufsichtsbehörde die Person von einer zusätzlichen Ausbildung dispensieren.17
 4 Die Aufsichtsbehörde kann im Einzelfall von einer Prüfung absehen, wenn die mit
 
 einer Tätigkeit verbundene Gefährdung gering ist.
 5 Zahnärzte und kantonal approbierte Zahnärzte, die über eine Ausbildung nach
 
-Artikel 11 Absatz 3 verfügen, gelten in ihrem Tätigkeitsbereich als Sachverständige.17
-
-5. Abschnitt: Aus- und Fortbildungskurse; Finanzhilfen
-Art. 19
-
-Aus- und Fortbildungskurse
-
-1 Die Aufsichtsbehörden und das PSI führen bei Bedarf Strahlenschutzkurse durch.
+Artikel 11 Absatz 3 verfügen, gelten in ihrem Tätigkeitsbereich als Sachverständige.18
 
 15
 16
 17
+18
 
+Fassung gemäss Art. 10 Ziff. 2 der V vom 18. Juni 2008 über die Kommission für
+ABC-Schutz, in Kraft seit 15. Juli 2008 (SR 528.11).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -500,10 +496,16 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 
 Strahlenschutz
 
+5. Abschnitt: Aus- und Fortbildungskurse; Finanzhilfen
+Art. 19
+
+Aus- und Fortbildungskurse
+
+1 Die Aufsichtsbehörden und das PSI führen bei Bedarf Strahlenschutzkurse durch.
 2 Das EDI und das UVEK können im Rahmen ihrer Zuständigkeit andere Stellen
 
-oder Institutionen mit der Durchführung von Strahlenschutzkursen beauftragen.18
-Art. 19a19
+oder Institutionen mit der Durchführung von Strahlenschutzkursen beauftragen.19
+Art. 19a20
 
 Aus- und Fortbildungsregister
 
@@ -558,8 +560,8 @@ hörde anerkannt worden ist.
 
 nahmen des Kursveranstalters dessen nachgewiesene Kosten nicht übersteigen.
 
-18
 19
+20
 
 8
 
@@ -588,7 +590,7 @@ die Bedingungen für Tätigkeiten in Notfallorganisationen nach Artikel 17.
 2 Sie können den Inhalt der Prüfungen und das Prüfungsverfahren regeln.
 3 Sie legen fest, zu welchen Tätigkeiten sachkundige Personen berechtigt sind.
 
-Art. 2220
+Art. 2221
 
 Anerkennung einer ausländischen Ausbildung
 
@@ -617,7 +619,7 @@ Registrierung
 Der Bewilligungsinhaber muss therapeutische oder dosisintensive oder interventionelle diagnostische Strahlenanwendungen so registrieren, dass die Strahlendosis des
 Patienten auch im Nachhinein ermittelt werden kann.
 
-20
+21
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
@@ -653,14 +655,14 @@ medizinisch und epidemiologisch gerechtfertigt sind.
 2 Reihenuntersuchungen mittels Durchleuchtung oder mittels Schirmbildverfahren
 
 sind unzulässig.
-Art. 2821
+Art. 2822
 
 Physiologische Untersuchungen mit radioaktiven Strahlenquellen
 
 1 Die Applikation offener oder geschlossener radioaktiver Strahlenquellen am Men-
 
 schen für physiologische Untersuchungen, die nicht in den Geltungsbereich der
-Verordnung vom 17. Oktober 200122 über klinische Versuche mit Heilmitteln
+Verordnung vom 17. Oktober 200123 über klinische Versuche mit Heilmitteln
 (VKlin) fallen, bedarf einer Bewilligung des BAG.
 2 Keine Bewilligung ist erforderlich, wenn:
 
@@ -682,8 +684,8 @@ zugelassenen Radiopharmazeutika im Rahmen von physiologischen Untersuchungen an 
 betragen, sofern die Summendosis der letzten fünf Jahre einschliesslich des laufenden Jahres unter 5 mSv liegt.
 4 Dem Gesuch um Erteilung der Bewilligung sind beizulegen:
 
-21
 22
+23
 
 10
 
@@ -719,12 +721,12 @@ e.
 
 Angaben betreffend Vorliegen der erforderlichen Bewilligungen gemäss
 Artikel 28 StSG und Artikel 5 des Heilmittelgesetzes vom 15. Dezember
-200023 (HMG);
+200024 (HMG);
 
 f.
 
 ein ausgefülltes Formular des BAG für physiologische Untersuchungen mit
-Radiopharmazeutika oder mit radioaktiv markierten Stoffen24.
+Radiopharmazeutika oder mit radioaktiv markierten Stoffen25.
 
 5 Mit Ausnahme der Routineuntersuchungen nach Absatz 2 Buchstabe c ist für jedes
 
@@ -732,14 +734,14 @@ Forschungsprojekt dem BAG innerhalb von 180 Tagen nach Projektabschluss ein
 Bericht mit allen für den Strahlenschutz relevanten Angaben, insbesondere der
 effektiven Dosis, einzureichen.
 
-3. Abschnitt: Besondere Bestimmungen für Radiopharmazeutika25
-Art. 2926
+3. Abschnitt: Besondere Bestimmungen für Radiopharmazeutika26
+Art. 2927
 
 Klinische Versuche mit radioaktiven Strahlenquellen
 
 1 Klinische Versuche mit offenen oder geschlossenen radioaktiven Strahlenquellen
 
-müssen nach der VKlin27 durchgeführt werden.
+müssen nach der VKlin28 durchgeführt werden.
 2 Für gesunde Probanden darf die effektive Dosis den Grenzwert von 1 mSv nicht
 
 überschreiten. Der Grenzwert kann bis 5 mSv betragen, sofern die Summendosis der
@@ -748,12 +750,12 @@ letzten fünf Jahre einschliesslich des laufenden Jahres unter 5 mSv liegt.
 
 nach Artikel 14 VKlin zusätzlich Folgendes enthalten:
 
-23
 24
-
 25
+
 26
 27
+28
 
 a.
 
@@ -783,7 +785,7 @@ c.
 Strahlenschutz
 
 Angaben betreffend Vorliegen der erforderlichen Bewilligungen gemäss
-Artikel 28 StSG und Artikel 5 HMG28.
+Artikel 28 StSG und Artikel 5 HMG29.
 
 4 Das Schweizerische Heilmittelinstitut leitet die Meldung an das BAG weiter und
 
@@ -803,13 +805,13 @@ Schweiz zugelassenen Radiopharmazeutika im Rahmen von klinischen Versuchen oder 
 
 5 Im Übrigen gilt Artikel 28 Absatz 5 sinngemäss.
 
-Art. 3029
+Art. 3030
 
 Inverkehrbringen und Anwenden von Radiopharmazeutika
 
 1 Radiopharmazeutika dürfen erst dann in Verkehr gebracht oder am Menschen
 
-angewendet werden, wenn sie die Anforderungen des HMG30 erfüllen. Eine Zustimmung des BAG ist erforderlich für:
+angewendet werden, wenn sie die Anforderungen des HMG31 erfüllen. Eine Zustimmung des BAG ist erforderlich für:
 a.
 
 die Zulassung von Radiopharmazeutika gemäss Artikel 9 Absatz 1 HMG;
@@ -832,9 +834,9 @@ werden.
 
 gende Angaben enthalten:
 
-28
 29
 30
+31
 
 12
 
@@ -882,22 +884,22 @@ Qualitätskontrolle
 Qualitätskontrollen durchführen.
 2 Das BAG kann jederzeit von Radiopharmazeutika Proben erheben, um festzustel-
 
-len, ob die Voraussetzungen nach Artikel 30 noch gegeben sind.31 Es kann dafür
+len, ob die Voraussetzungen nach Artikel 30 noch gegeben sind.32 Es kann dafür
 spezialisierte Laboratorien beiziehen.
-Art. 31a32
+Art. 31a33
 
 Zubereitung und Synthese von Radiopharmazeutika
 
 1 Zubereitung und Synthese von radiopharmazeutischen Endprodukten haben nach
 
-der Richtlinie cGRPP33 vom März 2007 der EANM34 zu erfolgen.
+der Richtlinie cGRPP34 vom März 2007 der EANM35 zu erfolgen.
 2 Zubereitung und Synthese von Radiopharmazeutika mit erhöhtem Risikopotenzial
 
 müssen unter der Leitung einer fachtechnisch verantwortlichen Person erfolgen, die
-die beruflichen Anforderungen nach Artikel 5 Absatz 4 Buchstabe d der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200135 erfüllt oder eine äquivalente Ausbildung abgeschlossen hat. In der Schweiz zugelassene Radiotherapeutika
+die beruflichen Anforderungen nach Artikel 5 Absatz 4 Buchstabe d der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200136 erfüllt oder eine äquivalente Ausbildung abgeschlossen hat. In der Schweiz zugelassene Radiotherapeutika
 aus Markierbestecken können unter der Leitung einer Person zubereitet werden, die
 diese Anforderungen selbst nicht erfüllt, aber von einer fachtechnisch verantwortlichen Person geschult wurde und überwacht wird.
-Art. 3236
+Art. 3237
 
 Fachkommission für Radiopharmazeutika
 
@@ -909,13 +911,13 @@ im Rahmen der Zulassung von Radiopharmazeutika als beratendes Organ anzuhören.
 
 2 Das EDI legt die Aufgaben der Fachkommission fest und ernennt die Mitglieder.
 
-31
 32
 33
 34
-
 35
+
 36
+37
 
 Fassung gemäss Ziff. II 7 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3294).
@@ -1005,14 +1007,16 @@ des laufenden Jahres unter 100 mSv liegt.
 3 Für beruflich strahlenexponierte Personen darf die Äquivalentdosis die folgenden
 
 Grenzwerte nicht übersteigen:
-a.
-14
 
-für die Augenlinse 150 mSv pro Jahr;
+14
 
 814.501
 
 Verordnung
+
+a.
+
+für die Augenlinse 150 mSv pro Jahr;
 
 b.
 
@@ -1037,7 +1041,7 @@ Art. 37
 Dosisgrenzwert für nichtberuflich strahlenexponierte Personen
 
 Für nichtberuflich strahlenexponierte Personen darf die effektive Dosis den Grenzwert von 1 mSv pro Jahr nicht überschreiten.
-Art. 37a37
+Art. 37a38
 
 Diagnostische Dosis-Referenzwerte
 
@@ -1078,8 +1082,7 @@ Massnahmen bei einer Überschreitung von Dosisgrenzwerten
 sofort der Aufsichtsbehörde melden.
 2 Der Bewilligungsinhaber muss eine Untersuchung nach Artikel 99 veranlassen.
 3 Die Aufsichtsbehörde trifft die erforderlichen Massnahmen.
-
-37
+38
 
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
@@ -1106,7 +1109,7 @@ ist sie unter ärztliche Kontrolle zu stellen.
 2 Der Arzt teilt das Ergebnis seiner Untersuchung mit einem Antrag über die zu tref-
 
 fenden Massnahmen dem Betroffenen und der Aufsichtsbehörde mit. Er informiert
-die Suva38, wenn es sich um einen Arbeitnehmer handelt.
+die Suva39, wenn es sich um einen Arbeitnehmer handelt.
 3 Der Arzt gibt der Aufsichtsbehörde dabei bekannt:
 
 a.
@@ -1148,7 +1151,7 @@ Flugpersonal
 triebsinhaber über die bei der Berufsausübung auftretende Strahlenexposition zu informieren.
 2 Schwangere Frauen können verlangen, dass sie vom Flugdienst befreit werden.
 
-38
+39
 
 16
 
@@ -1191,7 +1194,7 @@ gen beruflich strahlenexponierten Personen von anerkannten Personendosimetrieste
 notwendigen Betriebs-, Personen- und Dosimetriedaten zur Verfügung stellen.
 Art. 44
 
-Dosimetrie bei nichtberuflich strahlenexponierten Personen39
+Dosimetrie bei nichtberuflich strahlenexponierten Personen40
 
 1 Die Strahlenexposition von nichtberuflich strahlenexponierten Personen wird im
 
@@ -1201,10 +1204,10 @@ Modellrechnungen ermittelt. In Einzelfällen kann die Strahlenexposition auch in
 
 Aufsichtsbehörde die Methode zur Ermittlung der Strahlenexposition im Einzelfall
 fest.
-3 Die Strahlenexposition ist nach den Anhängen 3, 4, 5 und 7 zu ermitteln.40
+3 Die Strahlenexposition ist nach den Anhängen 3, 4, 5 und 7 zu ermitteln.41
 
-39
 40
+41
 
 Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
@@ -1238,7 +1241,7 @@ Die Personendosimetriestelle muss in der Schweiz liegen, über eine geeignete Or
 c.
 
 Das Messsystem muss dem Stand der Technik entsprechen und an nationale
-oder internationale Normale angeschlossen sein (Rückverfolgbarkeit41).
+oder internationale Normale angeschlossen sein (Rückverfolgbarkeit42).
 
 3 Ist eine Personendosimetriestelle für diese Tätigkeit akkreditiert, so gilt die Ver-
 
@@ -1253,7 +1256,7 @@ fung fest, ob die Voraussetzungen für eine Anerkennung erfüllt sind. Sie kann 
 damit beauftragen.
 2 Die Rückverfolgbarkeit nach Artikel 45 Absatz 2 Buchstabe c wird im Einzelfall
 
-durch das Bundesamt für Metrologie (METAS)42 festgelegt und durch eine von ihm
+durch das Bundesamt für Metrologie (METAS)43 festgelegt und durch eine von ihm
 anerkannte Stelle überprüft.
 3 Die Anerkennung ist fünf Jahre gültig.
 
@@ -1262,6 +1265,11 @@ Art. 47
 Anerkennende Behörden
 
 1 Zuständig für die Anerkennung sind:
+
+42
+43
+
+18
 
 a.
 
@@ -1273,15 +1281,6 @@ b.
 die HSK, wenn eine Personendosimetriestelle ganz oder zum grösseren Teil
 in ihrem Aufsichtsbereich tätig sein will.
 
-2 Will eine Personendosimetriestelle in verschiedenen Aufsichtsbereichen tätig sein,
-
-so sprechen sich die anerkennenden Behörden darüber ab, welche von ihnen für die
-Anerkennung zuständig ist.
-41
-42
-
-18
-
 Ausdruck gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit. 1. Jan. 2000
 (AS 2000 107). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -1291,6 +1290,10 @@ Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 
 Verordnung
 
+2 Will eine Personendosimetriestelle in verschiedenen Aufsichtsbereichen tätig sein,
+
+so sprechen sich die anerkennenden Behörden darüber ab, welche von ihnen für die
+Anerkennung zuständig ist.
 3 Die anerkennenden Behörden dürfen keine Personendosimetriestelle betreiben.
 
 Art. 48
@@ -1338,17 +1341,18 @@ Schweigepflicht und Datenschutz
 1 Die Personendosimetriestelle darf Personalien und Dosiswerte der dosimetrierten
 
 Personen nur diesen selbst, ihrem Auftraggeber, der Aufsichtsbehörde, der Bewilligungsbehörde und dem zentralen Dosisregister bekanntgeben.
-2 Die mit der Durchführung der Dosimetrie betrauten Personen unterstehen hin-
-
-sichtlich ihrer Schweigepflicht und des Datenschutzes den für die Bundesbeamten
-geltenden Vorschriften.
 
 19
 
 814.501
-Art. 52
 
 Strahlenschutz
+
+2 Die mit der Durchführung der Dosimetrie betrauten Personen unterstehen hin-
+
+sichtlich ihrer Schweigepflicht und des Datenschutzes den für die Bundesbeamten
+geltenden Vorschriften.
+Art. 52
 
 Technische Bestimmungen
 
@@ -1434,16 +1438,15 @@ Berufsgruppe.
 2 Bei nur vorübergehend in der Schweiz tätigen Personen werden die in der Schweiz
 
 akkumulierten Dosen registriert. Bei den übrigen beruflich strahlenexponierten Personen werden auch die im Ausland akkumulierten Dosen registriert.
-3 Die Aufsichtsbehörden und der arbeitsärztliche Dienst der Suva haben direkten
-
-Zugriff auf die Daten aus ihrem Aufsichtsbereich.
-
 20
 
 814.501
 
 Verordnung
 
+3 Die Aufsichtsbehörden und der arbeitsärztliche Dienst der Suva haben direkten
+
+Zugriff auf die Daten aus ihrem Aufsichtsbereich.
 Art. 55
 
 Aufbewahrung und Veröffentlichung der Daten
@@ -1519,11 +1522,11 @@ nen.
 unter Kontrolle halten.
 4 Das EDI und das UVEK erlassen im Rahmen ihrer Zuständigkeit die erforder-
 
-lichen Vorschriften für das Verhalten in kontrollierten Zonen.43
+lichen Vorschriften für das Verhalten in kontrollierten Zonen.44
 
 2. Abschnitt: Abschirmung und Standort von Anlagen und
 radioaktiven Strahlenquellen
-Art. 5944
+Art. 5945
 
 Abschirmung
 
@@ -1546,8 +1549,8 @@ halb von kontrollierten Zonen innerhalb eines ständig überwachten Betriebsarea
 wo eine Überschreitung des Dosisgrenzwerts nach Artikel 37 durch geeignete Massnahmen unterbunden wird, die Ortsdosisleistung bis zu 0,0025 mSv pro Stunde
 betragen.
 
-43
 44
+45
 
 22
 
@@ -1692,7 +1695,7 @@ Bauart
 
 1 Geschlossene radioaktive Strahlenquellen müssen bezüglich Bauart dem Stand von
 
-Wissenschaft und Technik entsprechen.45
+Wissenschaft und Technik entsprechen.46
 2 Für geschlossene radioaktive Strahlenquellen sind Radionuklide in einer chemisch
 
 möglichst stabilen Form zu wählen.
@@ -1710,8 +1713,8 @@ zeichnen, dass die Identifikation der Quelle jederzeit möglich ist. Die Aufsich
 lässt.
 2 Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Mess-
 
-datum und Klassifikation gemäss ISO46-Norm 291947 ersichtlich oder ableitbar
-sein.48
+datum und Klassifikation gemäss ISO47-Norm 291948 ersichtlich oder ableitbar
+sein.49
 Art. 67
 
 Prüfung
@@ -1724,16 +1727,16 @@ Kontaminationsfreiheit geprüft werden.
 
 dertfachen Werts der Bewilligungsgrenze nach Anhang 3 Spalte 10 liegt, muss einer
 den anerkannten Regeln der Technik entsprechenden Typenprüfung unterzogen
-werden und entsprechend klassifiziert sein.49
+werden und entsprechend klassifiziert sein.50
 3 Die Aufsichtsbehörde kann in begründeten Fällen Ausnahmen von den Absätzen 1
 
 und 2 zulassen oder zusätzliche Qualitätsprüfungen verlangen.
-45
 46
-
 47
+
 48
 49
+50
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
@@ -1799,7 +1802,7 @@ den Typ des Arbeitsbereiches unter Berücksichtigung des Inkorporationsrisikos
 festlegen.
 5 Das EDI und das UVEK erlassen die erforderlichen Vorschriften über Schutz-
 
-massnahmen für den Umgang mit offenen radioaktiven Strahlenquellen.50
+massnahmen für den Umgang mit offenen radioaktiven Strahlenquellen.51
 Art. 70
 
 Ausnahmen
@@ -1808,7 +1811,7 @@ Ausnahmen
 
 betriebstechnische Gründe vorliegen und der Strahlenschutz gewährleistet ist.
 
-50
+51
 
 26
 
@@ -1827,7 +1830,7 @@ in Ausnahmefällen die Werte nach Artikel 69 Absatz 3 bis zu einem Faktor 10 erh
 tor 100 erhöhen, wenn ein Arbeitsbereich nur der Lagerung von radioaktiven Strahlenquellen dient.
 4 Die Aufsichtsbehörde kann in Anlagen mit einem Zonenkonzept Ausnahmen von
 
-Artikel 69 Absatz 1 gestatten.51
+Artikel 69 Absatz 1 gestatten.52
 Art. 71
 
 Richtwerte für Kontaminationen
@@ -1860,7 +1863,7 @@ durchgeführten Massnahmen einen Bericht erstatten.
 
 hörde zu anderen Zwecken verwenden.
 
-51
+52
 
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
@@ -1872,7 +1875,7 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 Strahlenschutz
 
 6. Abschnitt:
-Betrieb und Unterhalt von Anlagen und radioaktiven Strahlenquellen52
+Betrieb und Unterhalt von Anlagen und radioaktiven Strahlenquellen53
 Art. 73
 
 Grundsatz
@@ -1900,12 +1903,12 @@ richtung mit geschlossenen radioaktiven Strahlenquellen regelmässig ein Qualit�
 
 mit geschlossenen radioaktiven Strahlenquellen muss mindestens alle sechs Jahre,
 der von Therapieanlagen über 100 Kilovolt und der von Bestrahlungseinheiten
-mindestens jährlich im Rahmen einer Wartung geprüft werden.53
+mindestens jährlich im Rahmen einer Wartung geprüft werden.54
 4 Bei Therapieanlagen oder Bestrahlungseinheiten müssen die sicherheitsrelevanten
 
 und die dosisbestimmenden Elemente mindestens jährlich sowie nach jeder Änderung einer Komponente, welche die Dosisleistung beeinflussen kann, überprüft werden. Die Überprüfung der dosisbestimmenden Elemente muss unter Aufsicht eines
 Medizinphysikers mit Fachanerkennung in medizinischer Strahlenphysik der
-Schweizerischen Gesellschaft für Strahlenbiologie und medizinische Physik oder einer anderen gleichwertigen Ausbildung erfolgen.54
+Schweizerischen Gesellschaft für Strahlenbiologie und medizinische Physik oder einer anderen gleichwertigen Ausbildung erfolgen.55
 5 Der Bewilligungsinhaber muss für den Betrieb von medizinischen Beschleuniger-
 
 anlagen und medizinischen Bestrahlungseinheiten sowie für die Dosimetrie bei der
@@ -1913,9 +1916,9 @@ Bestrahlungsplanung einen oder mehrere Medizinphysiker nach Absatz 4 zur Verfüg
 6 Das EDI legt den Mindestumfang der Abnahmeprüfung und des Qualitätssiche-
 
 rungsprogramms fest. Es berücksichtigt dabei internationale Qualitätssicherungsnormen.
-52
 53
 54
+55
 
 28
 
@@ -1933,7 +1936,7 @@ Verordnung
 7 Für nuklearmedizinische Anwendungen und durchleuchtungsgestützte interventio-
 
 nelle Radiologie sowie die Computertomographie muss der Bewilligungsinhaber
-periodisch einen Medizinphysiker nach Absatz 4 beiziehen.55
+periodisch einen Medizinphysiker nach Absatz 4 beiziehen.56
 
 7. Abschnitt: Lagerung, Transport, Ein-, Aus- und Durchfuhr von
 radioaktiven Strahlenquellen
@@ -1946,7 +1949,7 @@ Lagerung
 Anhang 3 Spalte 10 liegt, müssen so gelagert werden, dass sie nur Personen zugänglich sind, die zu ihrer Benützung befugt sind.
 2 Das EDI und das UVEK regeln im Rahmen ihrer Zuständigkeit die Art der Lage-
 
-rung und die Anforderungen an die Lagerstellen.56
+rung und die Anforderungen an die Lagerstellen.57
 Art. 76
 
 Transport ausserhalb des Betriebsareals
@@ -1972,8 +1975,8 @@ gewartet werden.
 
 Bewilligung für den Transport von radioaktiven Strahlenquellen besitzt.
 
-55
 56
+57
 
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
@@ -1983,7 +1986,7 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 29
 
 814.501
-Art. 7757
+Art. 7758
 
 Strahlenschutz
 
@@ -1991,7 +1994,7 @@ Transport innerhalb des Betriebsareals
 
 Das EDI und das UVEK legen im Rahmen ihrer Zuständigkeit fest, welchen Anforderungen die Transportverpackung von radioaktiven Strahlenquellen genügen muss,
 die innerhalb des Betriebsareals transportiert werden.
-Art. 7858
+Art. 7859
 
 Ein-, Aus- und Durchfuhr
 
@@ -2002,7 +2005,7 @@ bezeichneten Zollstellen ein-, aus- oder durchgeführt werden.
 
 2 In der Zollanmeldung für die Ein- und Ausfuhr müssen folgende Angaben enthal-
 
-ten sein:59
+ten sein:60
 a.
 
 die genaue Warenbezeichnung;
@@ -2047,9 +2050,9 @@ Atmosphäre oder über das Abwasser an Oberflächengewässer abgegeben werden.
 
 Abgaberaten und gegebenenfalls Abgabekonzentrationen fest.
 
-57
 58
 59
+60
 
 30
 
@@ -2083,7 +2086,7 @@ ziehen, wenn diese von der Aufsichtsbehörde anerkannt sind.
 
 aufnahme meteorologische Gutachten erstellt und Nullpegelmessungen durchgeführt
 werden.
-Art. 8260
+Art. 8261
 
 Abgabe fester Abfälle
 
@@ -2123,28 +2126,30 @@ Verbrennung von Abfällen in Betrieben
 
 mit Zustimmung der Bewilligungsbehörde auch in anderen Betrieben verbrannt
 werden, wenn:
-a.
 
-60
+61
 
-der Betrieb über eine Abfallverbrennungsanlage verfügt, die den Vorschriften der Luftreinhalteverordnung vom 16. Dezember 198561 und der Technischen Verordnung vom 10. Dezember 199062 über Abfälle entspricht; und
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
 
 31
 
 814.501
-b.
 
 Strahlenschutz
 
-ein entsprechendes Überwachungsprogramm besteht.63
+a.
 
-2 Die
+der Betrieb über eine Abfallverbrennungsanlage verfügt, die den Vorschriften der Luftreinhalteverordnung vom 16. Dezember 198562 und der Technischen Verordnung vom 10. Dezember 199063 über Abfälle entspricht; und
 
-Abfälle dürfen nur die Radionuklide H-3, C-14 oder S-35 enthalten. In
-begründeten Fällen können Abfälle, die andere Radionuklide enthalten, mit Zustimmung der Bewilligungsbehörde verbrannt werden.64
+b.
 
+ein entsprechendes Überwachungsprogramm besteht.64
+
+2 Die Abfälle dürfen nur die Radionuklide H-3, C-14 oder S-35 enthalten. In begrün-
+
+deten Fällen können Abfälle, die andere Radionuklide enthalten, mit Zustimmung
+der Bewilligungsbehörde verbrannt werden.65
 3 Die wöchentlich zur Verbrennung zugelassene Aktivität darf die tausendfache Be-
 
 willigungsgrenze nach Anhang 3 Spalte 10 nicht überschreiten.
@@ -2172,21 +2177,7 @@ weniger enthalten, müssen in den Betrieben, in welchen sie anfallen, gelagert w
 Zerfalls aus dem Geltungsbereich nach Artikel 1 fallen, sind von den radioaktiven
 Abfällen zu trennen, wenn keine gesamthaft günstigere Alternative für Mensch und
 Umwelt zur Verfügung steht. Im Falle einer Trennung sind sie:
-a.
 
-so zu verpacken und aufzubewahren, dass ein unkontrollierter Austritt radioaktiver Stoffe verhindert und eine Brandgefahr vermieden wird;
-
-b.
-
-zu kennzeichnen und mit einer Dokumentation zu versehen, die über Art und
-Aktivitätsinhalt Auskunft gibt.65
-
-3 Die
-
-Aktivität muss unmittelbar vor der Beseitigung der Abfälle in geeigneter
-Weise kontrolliert werden.66
-
-61
 62
 63
 64
@@ -2194,6 +2185,15 @@ Weise kontrolliert werden.66
 66
 
 32
+
+a.
+
+so zu verpacken und aufzubewahren, dass ein unkontrollierter Austritt radioaktiver Stoffe verhindert und eine Brandgefahr vermieden wird;
+
+b.
+
+zu kennzeichnen und mit einer Dokumentation zu versehen, die über Art und
+Aktivitätsinhalt Auskunft gibt.66
 
 SR 814.318.142.1
 SR 814.600
@@ -2203,16 +2203,20 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
 Eingefügt durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004,
 in Kraft seit 1. Febr. 2005 (SR 732.11).
-Ursprünglich Abs. 2.
 
 814.501
 
 Verordnung
 
+3 Die
+
+Aktivität muss unmittelbar vor der Beseitigung der Abfälle in geeigneter
+Weise kontrolliert werden.67
+
 4 Der Bewilligungsinhaber muss dafür sorgen, dass Etiketten, Gefahrenzeichen oder
 
 sonstige Aufschriften, die auf Radioaktivität hinweisen, nach dem Abklingen der
-Aktivität, aber vor der Beseitigung als inaktive Abfälle entfernt werden.67
+Aktivität, aber vor der Beseitigung als inaktive Abfälle entfernt werden.68
 Art. 86
 
 Gase, Staub, Aerosole und Flüssigkeiten
@@ -2227,7 +2231,7 @@ b.
 flüssige radioaktive Abfälle in feste Form überzuführen.
 
 3. Abschnitt: Ablieferung
-Art. 8768
+Art. 8769
 
 Ablieferungspflichtige radioaktive Abfälle
 
@@ -2249,13 +2253,32 @@ radioaktive Abfälle mit kurzer Halbwertszeit nach Artikel 85.
 
 pflichtigen radioaktiven Abfälle bis zu ihrer Entgegennahme durch die Sammelstelle
 des Bundes.
-Art. 87a 69
+Art. 87a 70
 
 Aufgaben des PSI
 
 Das PSI nimmt die ablieferungspflichtigen radioaktiven Abfälle entgegen und sorgt
 für die Stapelung, die Behandlung und die Zwischenlagerung.
-Art. 87b 70
+
+67
+68
+69
+70
+
+Ursprünglich Abs. 2.
+Ursprünglich Abs. 3.
+Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
+Kraft seit 1. Febr. 2005 (SR 732.11).
+Eingefügt durch Ziff. I der V vom 3. Juni 1996 (AS 1996 2129). Fassung gemäss
+Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in Kraft seit 1. Febr.
+2005 (SR 732.11).
+
+33
+
+814.501
+Art. 87b 71
+
+Strahlenschutz
 
 Koordinationskommission
 
@@ -2263,32 +2286,12 @@ Eine Koordinationskommission aus Vertretern des BAG, der HSK und des PSI gibt
 zuhanden der Aufsichts- und Bewilligungsbehörden Empfehlungen über das weitere
 Vorgehen ab, falls neue oder zusätzliche Bewilligungen oder Freigaben notwendig
 sind.
-67
-68
-69
-
-70
-
-Ursprünglich Abs. 3.
-Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
-Kraft seit 1. Febr. 2005 (SR 732.11).
-Eingefügt durch Ziff. I der V vom 3. Juni 1996 (AS 1996 2129). Fassung gemäss
-Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in Kraft seit 1. Febr.
-2005 (SR 732.11).
-Eingefügt durch Ziff. I der V vom 3. Juni 1996, in Kraft seit 1. Aug. 1996
-(AS 1996 2129).
-
-33
-
-814.501
-
-Strahlenschutz
 
 4. Abschnitt: ...
-Art. 88–9271
+Art. 88–9272
 
 5. Abschnitt: ...
-Art. 9372
+Art. 9373
 
 7. Kapitel: Störfälle
 1. Abschnitt: Störfallvorsorge
@@ -2309,13 +2312,7 @@ jährlichen Dosisrichtwert zur Folge hat.
 
 ten sind, muss der Betrieb so ausgelegt sein, dass die aus einem einzelnen Störfall
 resultierende Dosis für nichtberuflich strahlenexponierte Personen höchstens 1 mSv
-beträgt.73
-5 Bei Störfällen, die mit einer Häufigkeit zwischen 10-4 und 10-6 pro Jahr zu erwar-
-
-ten sind, muss der Betrieb so ausgelegt sein, dass die aus einem einzelnen Störfall
-resultierende Dosis für nichtberuflich strahlenexponierte Personen höchstens
-100 mSv beträgt. Die Bewilligungsbehörde kann im Einzelfall eine tiefere Dosis
-festlegen.74
+beträgt.74
 
 71
 72
@@ -2324,12 +2321,12 @@ festlegen.74
 
 34
 
+Eingefügt durch Ziff. I der V vom 3. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2129).
 Aufgehoben durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, mit
 Wirkung seit 1. Febr. 2005 (SR 732.11).
 Aufgehoben durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, mit
 Wirkung seit 1. Febr. 2005 (SR 732.11).
-Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
-Kraft seit 1. Febr. 2005 (SR 732.11).
 Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
 Kraft seit 1. Febr. 2005 (SR 732.11).
 
@@ -2337,18 +2334,20 @@ Kraft seit 1. Febr. 2005 (SR 732.11).
 
 Verordnung
 
+5 Bei Störfällen, die mit einer Häufigkeit zwischen 10-4 und 10-6 pro Jahr zu erwarten sind, muss der Betrieb so ausgelegt sein, dass die aus einem einzelnen Störfall
+resultierende Dosis für nichtberuflich strahlenexponierte Personen höchstens
+100 mSv beträgt. Die Bewilligungsbehörde kann im Einzelfall eine tiefere Dosis
+festlegen.75
 6 Der Betrieb muss so ausgelegt sein, dass nur wenige Störfälle nach den Absätzen 4
 
-und 5 auftreten können.75
-7 Für Störfälle nach den Absätzen 4 und 5 sowie für Störfälle, deren Eintretenshäu-
-
-figkeit kleiner ist als 10-6 pro Jahr, deren Auswirkungen aber gross sein können,
-verlangt die Aufsichtsbehörde die erforderlichen vorsorglichen Massnahmen.76
+und 5 auftreten können.76
+7 Für Störfälle nach den Absätzen 4 und 5 sowie für Störfälle, deren Eintretenshäufigkeit kleiner ist als 10-6 pro Jahr, deren Auswirkungen aber gross sein können,
+verlangt die Aufsichtsbehörde die erforderlichen vorsorglichen Massnahmen.77
 8 Die Aufsichtsbehörde legt im Einzelfall die Methodik und die Randbedingungen
 
 für die Störfallanalyse sowie für die Einordnung der Störfälle in die Häufigkeitskategorien der Absätze 3–5 fest. Die effektive Dosis oder die Organdosen durch
 störfallbedingte Bestrahlung von Personen sind mit den Beurteilungsgrössen und
-Dosisfaktoren der Anhänge 3, 4 und 7 nach dem Stand von Wissenschaft und Technik zu ermitteln.77
+Dosisfaktoren der Anhänge 3, 4 und 7 nach dem Stand von Wissenschaft und Technik zu ermitteln.78
 Art. 95
 
 Sicherheitsbericht
@@ -2391,15 +2390,13 @@ Vorsorgliche Massnahmen
 1 Der Bewilligungsinhaber muss die notwendigen betriebsinternen Vorbereitungen
 
 treffen, damit Störfälle bewältigt werden können.
-2 Er erlässt Weisungen über die zu treffenden Sofortmassnahmen.
-3 Der Bewilligungsinhaber muss dafür sorgen, dass für die Bewältigung von Störfäl-
-
-len jederzeit geeignete Mittel verfügbar sind; in Räumen, in welchen mit radioaktiven Stoffen umgegangen wird, gilt dies auch für die Brandbekämpfung.
-
 75
 76
 77
+78
 
+Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
+Kraft seit 1. Febr. 2005 (SR 732.11).
 Eingefügt durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
 Kraft seit 1. Febr. 2005 (SR 732.11).
 Eingefügt durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
@@ -2413,13 +2410,17 @@ Ursprünglich Abs. 6. Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft 
 
 Strahlenschutz
 
+2 Er erlässt Weisungen über die zu treffenden Sofortmassnahmen.
+3 Der Bewilligungsinhaber muss dafür sorgen, dass für die Bewältigung von Störfäl-
+
+len jederzeit geeignete Mittel verfügbar sind; in Räumen, in welchen mit radioaktiven Stoffen umgegangen wird, gilt dies auch für die Brandbekämpfung.
 4 Er muss dafür sorgen, dass das Personal regelmässig über die Verhaltensregeln in-
 
 struiert, in den Sofortmassnahmen ausgebildet und mit dem Standort und dem Gebrauch der Mittel vertraut gemacht wird.
 5 Er muss durch geeignete Massnahmen dafür sorgen, dass das zur Beherrschung
 
 von Störfällen eingesetzte Personal im ersten Jahr nach dem Ereignis keine effektive
-Dosis von mehr als 50 mSv, für Tätigkeiten zum Schutz der Bevölkerung und insbesondere zur Rettung von Menschenleben von mehr als 250 mSv erhält.78
+Dosis von mehr als 50 mSv, für Tätigkeiten zum Schutz der Bevölkerung und insbesondere zur Rettung von Menschenleben von mehr als 250 mSv erhält.79
 5bis Die Aufsichtsbehörde kann bei Betrieben, bei denen Störfälle nach Artikel 94
 Absatz 5 eintreten können, verlangen, dass:
 
@@ -2431,7 +2432,7 @@ die Bevölkerung notwendig sind, erfasst werden;
 
 b.
 
-diese Anlageparameter über ein störfallsicheres Übermittlungsnetz permanent an die Aufsichtsbehörden übertragen werden.79
+diese Anlageparameter über ein störfallsicheres Übermittlungsnetz permanent an die Aufsichtsbehörden übertragen werden.80
 
 6 Die Aufsichtsbehörde kann verlangen, dass die Meldewege, die Funktionstüchtig-
 
@@ -2451,6 +2452,11 @@ Sofortmassnahmen
 bewältigen.
 2 Insbesondere muss er unverzüglich:
 
+79
+80
+
+36
+
 a.
 
 eine weitere Ausbreitung des Störfalls verhindern, insbesondere mit Massnahmen an der Quelle;
@@ -2464,20 +2470,6 @@ c.
 
 Schutzmassnahmen für das Einsatzpersonal treffen, wie Dosisüberwachung
 und Instruktion;
-
-d.
-
-alle Beteiligten erfassen und auf Kontaminationen und Inkorporationen kontrollieren sowie nötigenfalls dekontaminieren.
-
-3 Der Bewilligungsinhaber muss baldmöglichst:
-
-a.
-78
-79
-
-36
-
-entstandene Kontaminationen beseitigen;
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
 Eingefügt durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
@@ -2486,6 +2478,16 @@ Kraft seit 1. Febr. 2005 (SR 732.11).
 814.501
 
 Verordnung
+
+d.
+
+alle Beteiligten erfassen und auf Kontaminationen und Inkorporationen kontrollieren sowie nötigenfalls dekontaminieren.
+
+3 Der Bewilligungsinhaber muss baldmöglichst:
+
+a.
+
+entstandene Kontaminationen beseitigen;
 
 b.
 
@@ -2532,17 +2534,9 @@ Information über den Störfall
 
 Die Aufsichtsbehörde sorgt dafür, dass die betroffenen Personen und Kantone sowie
 die Bevölkerung über radiologische oder technische Störfälle rechtzeitig informiert
-werden. Artikel 16 der Verordnung vom 26. Juni 199180 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR) bleibt vorbehalten.
+werden. Artikel 16 der Verordnung vom 26. Juni 199181 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR) bleibt vorbehalten.
 
-3. Abschnitt: Notfallschutz in der Umgebung von Betrieben
-Art. 101
-1 Die Bewilligungsbehörde legt für Betriebe, bei denen infolge eines Störfalls der
-
-Dosisgrenzwert nach Artikel 37 überschritten werden kann, im Einzelfall fest, in
-welchem Umfang sie sich an der Vorbereitung und Durchführung von Notfallschutzmassnahmen in ihrer Umgebung beteiligen oder solche Massnahmen selber
-treffen müssen.
-
-80
+81
 
 SR 732.32
 
@@ -2552,13 +2546,20 @@ SR 732.32
 
 Strahlenschutz
 
+3. Abschnitt: Notfallschutz in der Umgebung von Betrieben
+Art. 101
+1 Die Bewilligungsbehörde legt für Betriebe, bei denen infolge eines Störfalls der
+
+Dosisgrenzwert nach Artikel 37 überschritten werden kann, im Einzelfall fest, in
+welchem Umfang sie sich an der Vorbereitung und Durchführung von Notfallschutzmassnahmen in ihrer Umgebung beteiligen oder solche Massnahmen selber
+treffen müssen.
 2 Die Bewilligungsbehörde zieht die zuständigen kantonalen Stellen und Ereignisdienste bei der Vorbereitung von Notfallschutzmassnahmen bei und informiert sie
 über die getroffenen Massnahmen.
 3 Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von
 
 Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von
-Kernanlagen gelten die Notfallschutzverordnung vom 28. November 198381 sowie
-die Alarmierungsverordnung vom 5. Dezember 200382.83
+Kernanlagen gelten die Notfallschutzverordnung vom 28. November 198382 sowie
+die Alarmierungsverordnung vom 5. Dezember 200383.84
 
 8. Kapitel: Überwachung der Umwelt und der Lebensmittel
 1. Abschnitt: Überwachung der Umwelt
@@ -2587,6 +2588,22 @@ Immissionen radioaktiver Stoffe und die Direktstrahlung aus seinem Betrieb messt
 2 Der Bewilligungsinhaber kann für Überwachungsmessungen externe Stellen bei-
 
 ziehen, wenn diese von der Aufsichtsbehörde anerkannt sind.
+
+82
+83
+84
+
+38
+
+SR 732.33
+SR 520.12
+Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
+Kraft seit 1. Febr. 2005 (SR 732.11).
+
+814.501
+
+Verordnung
+
 Art. 104
 
 Überwachung der Umweltradioaktivität
@@ -2600,21 +2617,6 @@ der Umgebung der Kernanlagen und des PSI.
 3 Bei der Überwachung der Radioaktivität in Lebensmitteln arbeitet das BAG mit
 
 den Kantonen zusammen.
-81
-82
-83
-
-38
-
-SR 732.33
-SR 520.12
-Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
-Kraft seit 1. Febr. 2005 (SR 732.11).
-
-814.501
-
-Verordnung
-
 Art. 105
 
 Probenahme- und Messprogramm
@@ -2638,14 +2640,14 @@ zur Verfügung.
 
 der Überwachung und die daraus für die Bevölkerung resultierenden Strahlendosen.
 Es veröffentlicht den Bericht.
-Art. 10784
+Art. 10785
 
 2. Abschnitt: Überwachung der Lebensmittel
 Art. 108
 
 Grenz- und Toleranzwerte für Radionuklide in Lebensmitteln
 
-Für Radionuklide in Lebensmitteln gelten die in der Fremd- und Inhaltsstoffverordnung vom 27. Februar 198685 festgelegten Grenz- und Toleranzwerte.
+Für Radionuklide in Lebensmitteln gelten die in der Fremd- und Inhaltsstoffverordnung vom 27. Februar 198686 festgelegten Grenz- und Toleranzwerte.
 Art. 109
 
 Information
@@ -2653,12 +2655,8 @@ Information
 1 Stellen die Kontrollorgane eine Überschreitung eines Grenz- oder Toleranzwerts
 
 fest, so informieren sie das BAG.
-2 Das BAG informiert die Kontrollorgane über die bei ihm eingehenden Meldungen
-
-nach Absatz 1.
-
-84
 85
+86
 
 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2894).
 [AS 1986 647, 1987 1288, 1988 1235 1342, 1989 1197, 1990 1094, 1991 1878,
@@ -2670,6 +2668,10 @@ Fremd- und Inhaltsstoffe in Lebensmitteln (SR 817.021.23).
 814.501
 
 Strahlenschutz
+
+2 Das BAG informiert die Kontrollorgane über die bei ihm eingehenden Meldungen
+
+nach Absatz 1.
 
 3. Abschnitt: Erhöhte Radonkonzentrationen
 Art. 110
@@ -2696,7 +2698,7 @@ Messungen
 
 1 Die Radongaskonzentration muss durch anerkannte Messstellen ermittelt werden.
 1bis Die Messdauer in Wohn- und Aufenthaltsräumen muss mindestens einen Monat
-betragen.86
+betragen.87
 2 Messungen können durch den Eigentümer oder jede andere betroffene Person ver-
 
 anlasst werden.
@@ -2716,27 +2718,27 @@ chen.
 6 Die Kosten der durch die Kantone angeordneten Messungen gehen zu Lasten des
 
 Eigentümers.
-Art. 11287
+
+87
+
+40
+
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
+
+814.501
+
+Verordnung
+
+Art. 11288
 
 Anerkennung und Pflichten der Messstellen
 
 1 Das BAG anerkennt eine Messstelle für Radongasmessungen, wenn sie:
 
 a.
-86
-87
-
-40
 
 über das zur ordnungsgemässen Erfüllung der Aufgaben nötige Fachpersonal und Messsystem verfügt;
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-
-814.501
-
-Verordnung
 
 b.
 
@@ -2766,7 +2768,7 @@ Sanierungen eine Frist von längstens drei Jahren nach der Dringlichkeit des Ein
 3 Die Kosten der Sanierungen gehen zu Lasten des Eigentümers.
 4 Vorbehalten bleiben Sanierungsmassnahmen, welche durch die Suva nach dem
 
-Bundesgesetz vom 20. März 198188 über die Unfallversicherung getroffen werden.
+Bundesgesetz vom 20. März 198189 über die Unfallversicherung getroffen werden.
 Art. 114
 
 Bauvorschriften
@@ -2786,15 +2788,11 @@ Radongebiete
 1 Die Kantone sorgen dafür, dass auf ihrem Gebiet eine genügende Anzahl von Mes-
 
 sungen durchgeführt wird.
-2 Sie bestimmen die Gebiete mit erhöhten Radongaskonzentrationen und passen
-
-diese aufgrund der Daten der Messungen laufend an.
-3 Die Kantone sorgen dafür, dass in Gebieten mit erhöhten Radongaskonzentratio-
-
-nen in einer genügenden Anzahl von Wohn-, Aufenthalts- und Arbeitsräumen in öffentlichen Gebäuden Messungen durchgeführt werden.
-
 88
+89
 
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
 SR 832.20
 
 41
@@ -2803,6 +2801,12 @@ SR 832.20
 
 Strahlenschutz
 
+2 Sie bestimmen die Gebiete mit erhöhten Radongaskonzentrationen und passen
+
+diese aufgrund der Daten der Messungen laufend an.
+3 Die Kantone sorgen dafür, dass in Gebieten mit erhöhten Radongaskonzentratio-
+
+nen in einer genügenden Anzahl von Wohn-, Aufenthalts- und Arbeitsräumen in öffentlichen Gebäuden Messungen durchgeführt werden.
 4 Die Pläne der Gebiete mit erhöhten Radongaskonzentrationen können von jeder
 
 Person eingesehen werden.
@@ -2829,7 +2833,7 @@ Information
 
 1 Die Kantone übergeben dem BAG regelmässig die aktualisierten Pläne mit den
 
-Radongebieten.89
+Radongebieten.90
 2 Sie informieren das BAG regelmässig über den Stand der Sanierungen.
 
 Art. 118
@@ -2839,7 +2843,7 @@ Fach- und Informationsstelle Radon
 1 Das BAG betreibt eine Fach- und Informationsstelle Radon.
 2 Es nimmt dabei folgende Aufgaben wahr:
 
-89
+90
 
 42
 
@@ -2865,6 +2869,13 @@ e.
 
 es evaluiert regelmässig die Auswirkungen der Massnahmen;
 
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
+
+814.501
+
+Verordnung
+
 f.
 
 es kann Untersuchungen über die Herkunft und Wirkung des Radons durchführen;
@@ -2874,17 +2885,10 @@ g.
 es gibt den Kantonen regelmässig einen Überblick über die ihm nach Artikel
 115 gemeldeten Radongebiete.
 
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-
-814.501
-
-Verordnung
-
-3 Das BAG stellt den Kantonen die Messdaten im Abrufverfahren zur Verfügung.90
+3 Das BAG stellt den Kantonen die Messdaten im Abrufverfahren zur Verfügung.91
 4 Das BAG kann Ausbildungskurse durchführen.
 
-Art. 118a91
+Art. 118a92
 
 Radondatenbank
 
@@ -2932,14 +2936,8 @@ Gebäudedaten nehmen und sind befugt Angaben über die Messung und Sanierung
 einzutragen. Zu diesem Zweck können ihnen die gesammelten Daten im Abrufverfahren zur Verfügung gestellt werden.
 6 Die in der Datenbank erfassten Daten werden nach 100 Jahren gelöscht.
 
-9. Kapitel: Schutz der Bevölkerung bei erhöhter Radioaktivität
-1. Abschnitt: Einsatzorganisation
-Art. 119
-Für Ereignisse, die eine Gefährdung der Bevölkerung durch erhöhte Radioaktivität
-hervorrufen können, gilt zusätzlich zu den Bestimmungen dieser Verordnung die
-VEOR92.
-90
 91
+92
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
@@ -2951,6 +2949,13 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 814.501
 
 Strahlenschutz
+
+9. Kapitel: Schutz der Bevölkerung bei erhöhter Radioaktivität
+1. Abschnitt: Einsatzorganisation
+Art. 119
+Für Ereignisse, die eine Gefährdung der Bevölkerung durch erhöhte Radioaktivität
+hervorrufen können, gilt zusätzlich zu den Bestimmungen dieser Verordnung die
+VEOR93.
 
 2. Abschnitt: Verpflichtete Personen und Unternehmungen
 Art. 120
@@ -3000,6 +3005,17 @@ von mehr als 50 mSv, beim Einsatz zur Rettung von Menschenleben von mehr als
 so ist sie unter ärztliche Kontrolle zu stellen. Der untersuchende Arzt teilt das Ergebnis der Untersuchung mit Antrag bezüglich der zu treffenden Massnahmen der
 betroffenen Person und dem BAG mit. Er informiert die Suva, wenn es sich um einen Arbeitnehmer handelt.
 3 Die Bekanntgabe der Daten durch den Arzt richtet sich nach Artikel 39 Absatz 3.
+
+93
+
+44
+
+SR 732.32
+
+814.501
+
+Verordnung
+
 4 Die Strahlenexposition der verpflichteten Personen ist in angemessenen Zeitab-
 
 ständen und durch geeignete Messungen zu ermitteln.
@@ -3012,20 +3028,8 @@ Ausrüstung
 
 1 Die Einsatzorganisation bei erhöhter Radioaktivität (EOR) sowie die nach Arti-
 
-kel 2 der VEOR93 zur Zusammenarbeit verpflichteten Organe des Bundes und der
-Kantone veranlassen, dass die verpflichteten Personen über die für die Wahrneh92
-93
-
-44
-
-SR 732.32
-SR 732.32
-
-814.501
-
-Verordnung
-
-mung ihrer Aufgabe und zum Schutz ihrer Gesundheit erforderliche Ausrüstung
+kel 2 der VEOR94 zur Zusammenarbeit verpflichteten Organe des Bundes und der
+Kantone veranlassen, dass die verpflichteten Personen über die für die Wahrnehmung ihrer Aufgabe und zum Schutz ihrer Gesundheit erforderliche Ausrüstung
 verfügen.
 2 Zur erforderlichen Ausrüstung gehören insbesondere:
 
@@ -3041,7 +3045,7 @@ Art. 123
 
 Instruktion und Ausbildung
 
-1 Die EOR sowie die nach Artikel 2 der VEOR94 zur Zusammenarbeit verpflichteten
+1 Die EOR sowie die nach Artikel 2 der VEOR95 zur Zusammenarbeit verpflichteten
 
 Organe des Bundes und der Kantone veranlassen, dass die verpflichteten Personen
 vor der Ausübung ihrer Aufgabe angemessen instruiert und über die Gefahren, die
@@ -3070,16 +3074,14 @@ Versicherungsschutz und Entschädigung
 
 Krankheit versichert. Sofern die obligatorische Unfallversicherung und die bisherigen privaten Versicherungen keine genügende Deckung gewährleisten, garantiert
 der Bund die Leistungen entsprechend den Bestimmungen des Bundesgesetzes vom
-19. Juni 199295 über die Militärversicherung. Für den Vollzug kann soweit erforderlich die Militärversicherung beigezogen werden.96
-2 Entstehen den verpflichteten Personen und Unternehmungen aus ihrer Tätigkeit
-
-ungedeckte Kosten, so werden sie dafür durch den Bund entschädigt. Das EDI legt
-die finanzielle Abwicklung fest.
+19. Juni 199296 über die Militärversicherung. Für den Vollzug kann soweit erforderlich die Militärversicherung beigezogen werden.97
 
 94
 95
 96
+97
 
+SR 732.32
 SR 732.32
 SR 833.1
 Fassung des Satzes gemäss Anhang Ziff. 7 der V vom 27. April 2005, in Kraft seit
@@ -3091,6 +3093,11 @@ Fassung des Satzes gemäss Anhang Ziff. 7 der V vom 27. April 2005, in Kraft sei
 
 Strahlenschutz
 
+2 Entstehen den verpflichteten Personen und Unternehmungen aus ihrer Tätigkeit
+
+ungedeckte Kosten, so werden sie dafür durch den Bund entschädigt. Das EDI legt
+die finanzielle Abwicklung fest.
+
 10. Kapitel: Bewilligungen und Aufsicht
 1. Abschnitt: Bewilligungspflicht und -verfahren
 Art. 125
@@ -3100,38 +3107,29 @@ Bewilligungspflicht
 1 Die Bewilligungspflicht richtet sich nach Artikel 28 StSG.
 2 Der Bewilligungspflicht untersteht auch, wer Personen in einem anderen Betrieb
 
-als seinem eigenen als beruflich strahlenexponierte Personen einsetzt.97
+als seinem eigenen als beruflich strahlenexponierte Personen einsetzt.98
 3 Von der Bewilligungspflicht sind ausgenommen:
 
-a.98 Tätigkeiten mit radioaktiven Stoffen, deren gehandhabte oder täglich umgesetzte Aktivität die Bewilligungsgrenze nach Anhang 3 Spalte 10 nicht überschreitet;
+a.99 Tätigkeiten mit radioaktiven Stoffen, deren gehandhabte oder täglich umgesetzte Aktivität die Bewilligungsgrenze nach Anhang 3 Spalte 10 nicht überschreitet;
 b.
 
 der Umgang mit Strahlenquellen, die nach Artikel 128 zugelassen worden
 sind, mit Ausnahme des Vertreibens;
 
-c.99 das Vertreiben, Verwenden, Lagern, Transportieren, Entsorgen, Ein-, Ausund Durchführen von fertigen Uhren mit radioaktiven Stoffen, wenn sie den
-ISO-Normen100 3157101 und 4168102 entsprechen, sowie von höchstens
+c.100 das Vertreiben, Verwenden, Lagern, Transportieren, Entsorgen, Ein-, Ausund Durchführen von fertigen Uhren mit radioaktiven Stoffen, wenn sie den
+ISO-Normen101 3157102 und 4168103 entsprechen, sowie von höchstens
 1000 Uhrenbestandteilen mit radioaktiver Leuchtfarbe;
-d.103 das Transportieren von radioaktiven Stoffen als freigestellte Versandstücke
+d.104 das Transportieren von radioaktiven Stoffen als freigestellte Versandstücke
 (UN-Nummern 2908, 2909, 2910 und 2911 gemäss Anhang A, Abschnitt
-3.2.1, Tabelle A ADR104/SDR105, RID/RSD106, LTrR107, Verordnung vom
-10. Januar 1973108 über Beförderung gefährlicher Güter zur See, ADNR109);
 
-97
 98
 99
 100
-
 101
+
 102
 103
-
 104
-105
-106
-107
-108
-109
 
 46
 
@@ -3151,21 +3149,17 @@ von Kontrollen an Radiolumineszenzbeschichtungen.
 Eingefügt durch Ziff. I der V vom 17. Nov. 1999 (AS 2000 107). Fassung gemäss
 Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in Kraft seit
 1. Febr. 2005 (SR 732.11).
-SR 0.741.621
-SR 741.621
-SR 742.401.6
-SR 748.411
-SR 747.354.3
-SR 747.224.141.1
 
 814.501
 
 Verordnung
 
-e.110 das Transportieren von radioaktiven Stoffen in der Luft (UN-Nummern
+3.2.1, Tabelle A ADR105/SDR106, RID/RSD107, LTrR108, Verordnung vom
+10. Januar 1973109 über Beförderung gefährlicher Güter zur See, ADNR110);
+e.111 das Transportieren von radioaktiven Stoffen in der Luft (UN-Nummern
 2912, 2915, 2916, 3321 und 3332 gemäss Anhang 18 zum Übereink. vom
-7. Dez. 1944111 über die Internationale Zivilluftfahrt und den zugehörigen
-technischen Vorschriften112).
+7. Dez. 1944112 über die Internationale Zivilluftfahrt und den zugehörigen
+technischen Vorschriften113).
 Art. 126
 
 Erteilung und Befristung der Bewilligung
@@ -3180,13 +3174,28 @@ Aktivität die Bewilligungsgrenze um mehr als das 10 000 000-fache übersteigt, 
 nur für die einzelne Ein- oder Ausfuhr erteilt.
 4 Die Bewilligungsbehörde teilt ihren Entscheid den betroffenen Kantonen, der Auf-
 
-sichtsbehörde und bei Betrieben, die dem Arbeitsgesetz vom 13. März 1964113
+sichtsbehörde und bei Betrieben, die dem Arbeitsgesetz vom 13. März 1964114
 unterstehen, auch dem zuständigen Eidgenössischen Arbeitsinspektorat mit.
 Art. 127
 
 Bewilligungsbehörden
 
-1 Das Bundesamt für Energie (BFE) ist Bewilligungsbehörde für:114
+1 Das Bundesamt für Energie (BFE) ist Bewilligungsbehörde für:115
+
+105
+106
+107
+108
+109
+110
+111
+112
+113
+
+114
+115
+116
+117
 
 a.
 
@@ -3194,29 +3203,18 @@ Tätigkeiten in Kernanlagen;
 
 b.
 
-...115
+...116
 
 c.
 
-...116
+...117
 
-d.117 Versuche mit radioaktiven Stoffen im Rahmen von erdwissenschaftlichen
-Untersuchungen nach Artikel 35 des Kernenergiegesetzes vom 21. März
-2003118;
-e.119 die Ein- bzw. Ausfuhr radioaktiver Stoffe für oder aus Kernanlagen;
-
-110
-111
-112
-
-113
-114
-115
-116
-117
-118
-119
-
+SR 0.741.621
+SR 741.621
+SR 742.401.6
+SR 748.411
+SR 747.354.3
+SR 747.224.141.1
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
 SR 0.748.0. Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Er kann
@@ -3231,11 +3229,6 @@ Kraft seit 1. Febr. 2005 (SR 732.11).
 Aufgehoben durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, mit
 Wirkung seit 1. Febr. 2005 (SR 732.11).
 Aufgehoben durch Ziff. II 2 der V vom 15. Nov. 1995 (AS 1995 4959).
-Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
-Kraft seit 1. Febr. 2005 (SR 732.11).
-SR 732.1
-Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 107).
 
 47
 
@@ -3243,7 +3236,11 @@ Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 
 Strahlenschutz
 
-f.120 den Transport radioaktiver Stoffe von und zu Kernanlagen.
+d.118 Versuche mit radioaktiven Stoffen im Rahmen von erdwissenschaftlichen
+Untersuchungen nach Artikel 35 des Kernenergiegesetzes vom 21. März
+2003119;
+e.120 die Ein- bzw. Ausfuhr radioaktiver Stoffe für oder aus Kernanlagen;
+f.121 den Transport radioaktiver Stoffe von und zu Kernanlagen.
 2 In allen übrigen Fällen ist das BAG die Bewilligungsbehörde.
 
 2. Abschnitt: Zulassungen
@@ -3259,7 +3256,7 @@ a.
 durch konstruktive Massnahmen verhindert wird, dass Personen unzulässig
 strahlenexponiert oder radioaktiv kontaminiert werden;
 
-b.121 die gegebenenfalls notwendige Ablieferung an die Sammelstelle des Bundes
+b.122 die gegebenenfalls notwendige Ablieferung an die Sammelstelle des Bundes
 als radioaktiver Abfall nach Ende der Gebrauchsdauer gewährleistet ist;
 c.
 
@@ -3286,9 +3283,31 @@ hiefür mit Ausnahme des Vertreibens keine Bewilligung.
 
 a.
 
+118
+119
+120
+121
+122
+
+48
+
 unter welchen Bedingungen mit radioaktiven Strahlenquellen wie mit inaktiven Stoffen umgegangen werden kann;
 
-b.122 wie radioaktive Strahlenquellen nach Ende der Gebrauchsdauer gegebenenfalls als radioaktiver Abfall an die Sammelstelle des Bundes abgeliefert
+Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
+Kraft seit 1. Febr. 2005 (SR 732.11).
+SR 732.1
+Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 107).
+Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 107).
+Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
+Kraft seit 1. Febr. 2005 (SR 732.11).
+
+814.501
+
+Verordnung
+
+b.123 wie radioaktive Strahlenquellen nach Ende der Gebrauchsdauer gegebenenfalls als radioaktiver Abfall an die Sammelstelle des Bundes abgeliefert
 werden müssen;
 c.
 
@@ -3296,21 +3315,6 @@ welche Anlagen und radioaktiven Strahlenquellen über eine Warnaufschrift
 verfügen müssen.
 
 3 Es befristet die Zulassung auf maximal zehn Jahre.
-
-120
-
-Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 107).
-121 Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
-Kraft seit 1. Febr. 2005 (SR 732.11).
-122 Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
-Kraft seit 1. Febr. 2005 (SR 732.11).
-
-48
-
-814.501
-
-Verordnung
 
 Art. 131
 
@@ -3354,11 +3358,22 @@ Meldepflicht
 nahme melden, insbesondere:
 a.
 
+123
+
 Änderungen der Anlageleistung, der baulichen und konstruktiven Gegebenheiten und der Strahlrichtung;
+
+Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
+Kraft seit 1. Febr. 2005 (SR 732.11).
+
+49
+
+814.501
+
+Strahlenschutz
 
 b.
 
-...123
+...124
 
 c.
 
@@ -3367,21 +3382,7 @@ Wechsel des Sachverständigen für den Strahlenschutz.
 2 Er muss der Aufsichtsbehörde jährlich den genauen Standort jeder Strahlenquelle
 
 melden, deren Aktivität grösser ist als der 100 000-fache Wert der Bewilligungsgrenze nach Anhang 3 Spalte 10 oder deren Dosisleistung unabgeschirmt in einem
-Meter Abstand 1 mSv/h übersteigt.124
-
-123
-
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5651).
-124 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-
-49
-
-814.501
-
-Strahlenschutz
-
+Meter Abstand 1 mSv/h übersteigt.125
 3 Der Verlust einer radioaktiven Strahlenquelle, deren Aktivität die Bewilligungs-
 
 grenze nach Anhang 3 Spalte 10 überschreitet, ist unverzüglich der Aufsichtsbehörde zu melden.
@@ -3397,7 +3398,7 @@ grenze nach Anhang 3 Spalte 10 überschreitet, muss darüber ein Inventar führe
 gungsgrenze nach Anhang 3 Spalte 10 überschreitet, muss darüber Buch führen.
 3 Wer Strahlenquellen vertreibt, muss der Aufsichtsbehörde auf Verlangen wie folgt
 
-Bericht erstatten:125
+Bericht erstatten:126
 a.
 
 die Bezeichnung der Radionuklide sowie ihrer chemischen und physikalischen Form;
@@ -3420,13 +3421,30 @@ die Adressen der inländischen Bezüger sowie die Aktivität der einzelnen bezog
 
 4 Für alle anderen Formen des Umgangs kann die Buchführung und Berichterstat-
 
-tung im Einzelfall in der Bewilligung geregelt werden.126
+tung im Einzelfall in der Bewilligung geregelt werden.127
 Art. 135
 
 Sorgfaltspflicht des Vertreibers
 
 Der Vertreiber darf Anlagen oder radioaktive Strahlenquellen, deren Aktivität die
 Bewilligungsgrenze nach Anhang 3 Spalte 10 überschreitet, im Inland nur an Betriebe oder Personen weitergeben, die eine entsprechende Bewilligung besitzen.
+
+124
+
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5651).
+125 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
+126 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
+127 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
+
+50
+
+814.501
+
+Verordnung
 
 4. Abschnitt: Aufsicht
 Art. 136
@@ -3440,20 +3458,6 @@ Suva und die HSK zuständig.
 
 schützt werden muss, insbesondere die medizinischen Betriebe und die Institute für
 Forschung und Lehre an Hochschulen.
-
-125
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-126 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-
-50
-
-814.501
-
-Verordnung
-
 3 Die Suva beaufsichtigt die Betriebe, in denen vor allem die Arbeitnehmer ge-
 
 schützt werden müssen, insbesondere die Industrie- und Gewerbebetriebe.
@@ -3463,16 +3467,16 @@ a.
 
 die Kernanlagen;
 
-b.127 die erdwissenschaftlichen Untersuchungen nach Artikel 35 des Kernenergiegesetzes vom 21. März 2003128;
+b.128 die erdwissenschaftlichen Untersuchungen nach Artikel 35 des Kernenergiegesetzes vom 21. März 2003129;
 c.
-
-...129
-
-d.
 
 ...130
 
-e.131 den Empfang bzw. Versand radioaktiver Stoffe in oder aus Kernanlagen.
+d.
+
+...131
+
+e.132 den Empfang bzw. Versand radioaktiver Stoffe in oder aus Kernanlagen.
 5 Bei Unklarheit über die Zuständigkeit sprechen sich die Aufsichtsbehörden gegen-
 
 seitig ab.
@@ -3480,7 +3484,7 @@ seitig ab.
 
 ber seine organisatorischen Pflichten nach Artikel 132 einhält, wenn er über ein von
 einer akkreditierten Stelle zertifiziertes Qualitätssicherungssystem verfügt.
-Art. 137132
+Art. 137133
 
 Kontrolle von medizinischen Anlagen und medizinischen
 Einrichtungen mit geschlossenen radioaktiven Strahlenquellen
@@ -3493,16 +3497,7 @@ radioaktiven Strahlenquellen durch.
 
 praxen sowie Praxen von Chiropraktoren und kantonal approbierten Zahnärzten eine
 Wartung nach Artikel 74 Absatz 3 durchführen, mit einer Kontrolle beauftragen.
-Art. 138
 
-Kontrolle von Ein-, Aus- und Durchfuhr
-
-1 Für die Kontrolle der Ein-, Aus- und Durchfuhr von radioaktiven Strahlenquellen
-
-erlässt die Oberzolldirektion im Einvernehmen mit dem BAG und dem BFE
-Weisungen.133
-
-127
 128
 129
 130
@@ -3520,25 +3515,30 @@ Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
-Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
-Kraft seit 1. Febr. 2005 (SR 732.11).
 
 51
 
 814.501
+Art. 138
 
 Strahlenschutz
 
+Kontrolle von Ein-, Aus- und Durchfuhr
+
+1 Für die Kontrolle der Ein-, Aus- und Durchfuhr von radioaktiven Strahlenquellen
+
+erlässt die Oberzolldirektion im Einvernehmen mit dem BAG und dem BFE
+Weisungen.134
 2 Die Eidgenössische Zollverwaltung räumt dem BAG den Zugriff auf die Daten-
 
 bank ein, in der die Zollanmeldungen mit den Angaben nach Artikel 78 Absatz 2
-gespeichert sind.134 Bei der Einlagerung in ein offenes Zolllager oder in ein Zollfreilager löschen sie die Einzelbewilligung und stellen sie dem BAG zu.135
+gespeichert sind.135 Bei der Einlagerung in ein offenes Zolllager oder in ein Zollfreilager löschen sie die Einzelbewilligung und stellen sie dem BAG zu.136
 3 Die Zollstellen überprüfen im Rahmen ihrer Kontrollen bei der Ein- und Durch-
 
-fuhr, ob für den Transport eine Bewilligung des BAG vorliegt.136
+fuhr, ob für den Transport eine Bewilligung des BAG vorliegt.137
 4 Das BAG entscheidet über die Zustimmung zur Vereinbarung über die Rücknahme
 
-von radioaktiven Abfällen nach Artikel 25 Absatz 3 Buchstabe d StSG.137
+von radioaktiven Abfällen nach Artikel 25 Absatz 3 Buchstabe d StSG.138
 
 11. Kapitel: Straf- und Schlussbestimmungen
 Art. 139
@@ -3554,9 +3554,19 @@ ohne Zustimmung der Aufsichtsbehörde radioaktive Stoffe mit inaktiven
 Materialien mischt einzig zum Zweck, diese Verordnung nicht anwendbar
 zu machen (Art. 3 Abs. 1);
 
-b.138 eine Tätigkeit ausübt, die eine Gefährdung durch ionisierende Strahlen mit
+b.139 eine Tätigkeit ausübt, die eine Gefährdung durch ionisierende Strahlen mit
 sich bringen kann, ohne dafür über die nach den Artikeln 10–18 geforderte
 Ausbildung zu verfügen;
+
+134
+135
+136
+137
+138
+139
+
+52
+
 c.
 
 Radiopharmazeutika ohne Zulassung des BAG in den Verkehr bringt oder
@@ -3574,21 +3584,8 @@ f.
 
 eine Personendosimetriestelle betreibt und die dieser auferlegten Pflichten
 nach den Artikeln 49–51 verletzt;
-
-g.139 in der Zollanmeldung nicht die in Artikel 78 Absatz 2 geforderten Angaben
-macht;
-h.
-134
-135
-136
-137
-138
-139
-
-52
-
-bei der Ausübung einer Tätigkeit einen Störfall verursacht.
-
+Fassung gemäss Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, in
+Kraft seit 1. Febr. 2005 (SR 732.11).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
 Fassung gemäss Anhang 4 Ziff. 44 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
@@ -3599,14 +3596,18 @@ Eingefügt durch Anhang 7 Ziff. 3 der Kernenergieverordnung vom 10. Dez. 2004, i
 Kraft seit 1. Febr. 2005 (SR 732.11).
 Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
-Fassung gemäss Anhang 4 Ziff. 44 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
 
 814.501
 
 Verordnung
 
-2 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:140
+g.140 in der Zollanmeldung nicht die in Artikel 78 Absatz 2 geforderten Angaben
+macht;
+h.
+
+bei der Ausübung einer Tätigkeit einen Störfall verursacht.
+
+2 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:141
 
 a.
 
@@ -3626,18 +3627,18 @@ Aufhebung und Änderung bisherigen Rechts
 
 1.
 
-die Verordnung vom 30. Juni 1976141 über den Strahlenschutz;
+die Verordnung vom 30. Juni 1976142 über den Strahlenschutz;
 
 2.
 
-die Dosimetrieverordnung vom 11. November 1981142;
+die Dosimetrieverordnung vom 11. November 1981143;
 
 3.
 
-die Verordnung vom 30. August 1978143 über Aus- und Weiterbildung im
+die Verordnung vom 30. August 1978144 über Aus- und Weiterbildung im
 Strahlenschutz.
 
-2 Die Verordnung vom 19. Dezember 1983144 über die Unfallverhütung wird wie
+2 Die Verordnung vom 19. Dezember 1983145 über die Unfallverhütung wird wie
 folgt geändert:
 
 Art. 78 Abs. 3
@@ -3649,6 +3650,14 @@ Art. 141
 1 Ärzte, Zahnärzte und Tierärzte gelten ohne eine Ausbildung nach Artikel 18 Ab-
 
 satz 2 als Sachverständige:
+
+140
+141
+142
+143
+144
+145
+
 a.
 
 längstens bis zum 30. September 2004, wenn sie beim Inkrafttreten dieser
@@ -3660,20 +3669,8 @@ b.
 längstens bis zum 30. September 1997, wenn sie nach dem Inkrafttreten dieser Verordnung eine Bewilligung für Anwendungen nach den Artikeln 11
 und 14 erhalten.
 
-2 Ärzte und Tierärzte, die beim Inkrafttreten dieser Verordnung Anwendungen nach
-
-den Artikeln 11 Absatz 2 sowie 12–14 durchführen und dafür nicht über die in diesen Bestimmungen verlangte Sachkunde verfügen, müssen diese bis zum
-30. September 2004 nachweisen.
-3 Nach bisherigem Recht erteilte Zulassungen von Radiopharmazeutika bleiben gül-
-
-tig bis zum 30. September 1999.
-
-140
-141
-142
-143
-144
-
+Fassung gemäss Anhang 4 Ziff. 44 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5651).
 [AS 1976 1573, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 Art. 21 Ziff. 4,
@@ -3688,6 +3685,13 @@ SR 832.30
 
 Strahlenschutz
 
+2 Ärzte und Tierärzte, die beim Inkrafttreten dieser Verordnung Anwendungen nach
+
+den Artikeln 11 Absatz 2 sowie 12–14 durchführen und dafür nicht über die in diesen Bestimmungen verlangte Sachkunde verfügen, müssen diese bis zum
+30. September 2004 nachweisen.
+3 Nach bisherigem Recht erteilte Zulassungen von Radiopharmazeutika bleiben gül-
+
+tig bis zum 30. September 1999.
 4 Die Dosisgrenzwerte nach Artikel 35 Absätze 1 und 2 gelten erst ab dem 1. Januar
 
 1995.
@@ -3703,7 +3707,7 @@ durchgeführt werden.
 
 ohne Bildverstärker bis längstens zum 30. September 1999 durchgeführt werden.
 Für Thorax-Reihenuntersuchungen mit Bildverstärker- und Speicherfoliensystemen
-gilt Artikel 27 Absatz 1.145
+gilt Artikel 27 Absatz 1.146
 8 Nach bisherigem Recht erteilte unbefristete Bewilligungen, Anerkennungen nach
 
 Artikel 45 oder Zulassungen nach Artikel 128 bleiben gültig bis zum 30. September
@@ -3712,6 +3716,10 @@ Artikel 45 oder Zulassungen nach Artikel 128 bleiben gültig bis zum 30. Septemb
 neue Recht Anwendung.
 10 Wenn Mensch und Umwelt nicht gefährdet sind und wenn nicht berechtigte Interessen der Betroffenen entgegenstehen, kann die Aufsichtsbehörde im Einzelfall bis
 zum 30. September 1997 nach dem alten Recht beurteilen:
+
+146
+
+54
 
 a.
 
@@ -3731,7 +3739,14 @@ d.
 der Transport von radioaktiven Strahlenquellen innerhalb des Betriebsareals
 (Art. 77).
 
-Art. 141a146
+Fassung gemäss Ziff. I der V vom 3. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2129).
+
+814.501
+
+Verordnung
+
+Art. 141a147
 
 Übergangsbestimmungen zur Änderung vom 24. Oktober 2007
 
@@ -3741,25 +3756,16 @@ dem Artikel 31a spätestens ab dem 1. Januar 2012 entsprechen.
 2 Der Medizinphysiker nach Artikel 74 Absatz 7 muss spätestens ab dem 1. Januar
 
 2012 beigezogen werden.
-
-145
-
-Fassung gemäss Ziff. I der V vom 3. Juni 1996, in Kraft seit 1. Aug. 1996
-(AS 1996 2129).
-146 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5651).
-
-54
-
-814.501
-
-Verordnung
-
 Art. 142
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1994 in Kraft.
+
+147
+
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
 
 55
 
@@ -3767,7 +3773,7 @@ Diese Verordnung tritt am 1. Oktober 1994 in Kraft.
 
 Strahlenschutz
 
-Anhang 1147
+Anhang 1148
 (Art. 4)
 
 Begriffsbestimmungen
@@ -3793,7 +3799,7 @@ Einrichtungen und Apparate, die zur Erzeugung von Photonen- oder Korpuskularstra
 Becquerel (Bq)
 Einheit für die Aktivität eines Radionuklids. 1 Bq = 1 Zerfall pro Sekunde. Das
 Becquerel ersetzt die frühere Einheit Curie (Ci). (1 Ci = 3,7×1010 Bq).
-147
+148
 
 56
 
@@ -4191,7 +4197,7 @@ Erfüllung vorgegebener Erfordernisse.
 
 Verordnung
 
-Anhang 2148
+Anhang 2149
 (Art. 1 Abs. 1 und 2 Abs. 1)
 
 Geltungsbereich
@@ -4257,7 +4263,7 @@ Lebensmittel
 Toleranz-, respektive
 Grenzwerte nach der
 Verordnung des EDI
-vom 26. Juni 1995149
+vom 26. Juni 1995150
 über Fremd- und Inhaltsstoffe in Lebensmitteln
 
 Gegenstände des
@@ -4268,11 +4274,11 @@ Freigrenze nach
 nach Anhang 3 Spalte 9Anhang 3 Spalte 9
 für künstlich hergestellte Radionuklide
 
-148
+149
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
-149 SR 817.021.23
+150 SR 817.021.23
 
 65
 
@@ -4596,7 +4602,7 @@ Bq/m3
 Freigrenze Bewilligungs- Richtwerte
 grenze
 
-Anhang 3150
+Anhang 3151
 
 814.501
 
@@ -4631,7 +4637,7 @@ Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 2000 107). Bereinigt gemäs
 
 1
 
-150
+151
 
 Halbwertszeit
 
@@ -5475,7 +5481,7 @@ AS 2000 934
 
 1
 
-151
+152
 
 Halbwertszeit
 
@@ -5681,7 +5687,7 @@ Beurteilungsgrössen
 
 1 E+04 3 E+06
 4 E+05 3 E+08
-1 E+03151 9 E+04
+1 E+03152 9 E+04
 6 E+06 4 E+09
 1 E+05 7 E+07
 2 E+05 1 E+08
@@ -16627,7 +16633,7 @@ Anhang 1.
 
 100
 
-152
+153
 
 4.8 E-11
 1.1 E-10
@@ -16866,7 +16872,7 @@ ET
 
 Organ
 
-Anhang 4152
+Anhang 4153
 (Art. 44 Abs. 3)
 
 814.501
@@ -18498,7 +18504,7 @@ Kleinkind (1a)
 
 Strahlenschutz
 
-Anhang 5153
+Anhang 5154
 (Art. 1 Abs. 2, 42 und 44)
 
 Methode für die Ermittlung der Strahlendosis
@@ -18539,7 +18545,7 @@ der effektiven Folgedosis E50.
 Liegen die nach Ziffer 3 ermittelten Dosiswerte über den entsprechenden Grenzwerten, so sind von einem Sachverständigen in Zusammenarbeit mit der Aufsichtsbehörde die effektive Dosis oder die Organdosen für die betroffene Person mit Berechnungsmethoden und Dosisfaktoren nach dem Stand von Wissenschaft und
 Technik individuell zu ermitteln. Der so ermittelte Wert ist entscheidend, ob tatsächlich ein Dosisgrenzwert überschritten ist.
 
-153
+154
 
 106
 
@@ -18568,7 +18574,7 @@ Eindringtiefe.
 
 Strahlenschutz
 
-Anhang 6154
+Anhang 6155
 (Art. 30 und 58)
 
 Kennzeichnung von kontrollierten Zonen
@@ -18635,7 +18641,7 @@ Gefahrenzeichen:
 
 Verhältnis der Radien: 1:1, 5:5
 
-154
+155
 
 108
 
