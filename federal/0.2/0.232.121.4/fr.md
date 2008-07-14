@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2007-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20070502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20070502-fr-pdf-a.pdf"
+version: "2008-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20080715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20080715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 11 juin 20011
 Instrument de ratification déposé par la Suisse le 11 septembre 2002
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 2 mai 2007)
+(Etat le 7 octobre 2008)
 
 Dispositions liminaires
 Art. 1
@@ -117,7 +117,8 @@ Enregistrement international des dessins et modèles industriels Acte de Genève
 
 0.232.121.4
 
-xxiii) «Acte complémentaire de 1967», l’Acte complémentaire signé à Stockholm le 14 juillet 19677, tel que modifié, de l’Arrangement de La Haye;
+xxiii) «Acte complémentaire de 1967», l’Acte complémentaire signé à Stockholm
+le 14 juillet 19677, tel que modifié, de l’Arrangement de La Haye;
 xxiv) «Union», l’Union de La Haye créée par l’Arrangement de La Haye du
 6 novembre 19258 et maintenue par les Actes de 1934 et de 1960, l’Acte
 additionnel de 1961, l’Acte complémentaire de 1967 et le présent Acte;
@@ -136,7 +137,8 @@ et de certains traités internationaux
 1) [Lois des Parties contractantes et certains traités internationaux] Les dispositions du présent Arrangement n’affectent pas l’application de toute protection plus
 large pouvant être accordée par la législation d’une Partie contractante et n’affectent
 en aucune manière la protection accordée aux œuvres artistiques et aux œuvres d’art
-appliqué par des traités et conventions internationaux sur le droit d’auteur ni la protection accordée aux dessins et modèles industriels en vertu de l’Accord sur les aspects des droits de propriété intellectuelle qui touchent au commerce9 annexé à
+appliqué par des traités et conventions internationaux sur le droit d’auteur ni la protection accordée aux dessins et modèles industriels en vertu de l’Accord sur les
+aspects des droits de propriété intellectuelle qui touchent au commerce9 annexé à
 l’Accord instituant l’Organisation mondiale du commerce.
 2) [Obligation de se conformer à la Convention de Paris] Chaque Partie contractante se conforme aux dispositions de la Convention de Paris qui concernent les dessins et modèles industriels.
 
@@ -178,7 +180,8 @@ l’office de la Partie contractante du déposant.
 
 b)
 
-Nonobstant le sous-al. a), toute Partie contractante peut, dans une déclaration, notifier au Directeur général le fait qu’il ne peut pas être déposé de demandes internationales par l’intermédiaire de son office.
+Nonobstant le sous-al. a), toute Partie contractante peut, dans une déclaration, notifier au Directeur général le fait qu’il ne peut pas être déposé de
+demandes internationales par l’intermédiaire de son office.
 
 2) [Taxe de transmission en cas de dépôt indirect] L’office de toute Partie contractante peut exiger que le déposant lui verse, pour son propre compte, une taxe de
 transmission pour toute demande internationale déposée par son intermédiaire.
@@ -289,9 +292,10 @@ taxe de désignation individuelle dont le montant est indiqué dans la déclarat
 peut être modifié dans des déclarations ultérieures. Ce montant peut être fixé par
 ladite Partie contractante pour la période initiale de protection et pour chaque
 période de renouvellement ou pour la durée maximale de protection qu’elle autorise.
-Cependant, il ne peut pas dépasser le montant équivalant à celui que l’office de ladite Partie contractante aurait le droit de recevoir du déposant pour une protection
-accordée, pour une durée équivalente, au même nombre de dessins et modèles industriels, le montant en question étant diminué du montant des économies résultant
-de la procédure internationale.
+Cependant, il ne peut pas dépasser le montant équivalant à celui que l’office de
+ladite Partie contractante aurait le droit de recevoir du déposant pour une protection
+accordée, pour une durée équivalente, au même nombre de dessins et modèles
+industriels, le montant en question étant diminué du montant des économies résultant de la procédure internationale.
 3) [Transfert des taxes de désignation] Les taxes de désignation visées aux al. 1) et
 2) sont transférées par le Bureau international aux Parties contractantes à l’égard
 desquelles elles ont été payées.
@@ -300,7 +304,8 @@ Art. 8
 Régularisation
 
 1) [Examen de la demande internationale] Si le Bureau international constate que la
-demande internationale ne remplit pas, au moment de sa réception par le Bureau international, les conditions du présent Acte et du règlement d’exécution, il invite le
+demande internationale ne remplit pas, au moment de sa réception par le Bureau
+international, les conditions du présent Acte et du règlement d’exécution, il invite le
 déposant à la régulariser dans le délai prescrit.
 2) [Défaut de régularisation]
 a)
@@ -369,11 +374,11 @@ publicité suffisante, et aucune autre publicité ne peut être exigée du titul
 
 b)
 
-Le Bureau international envoie un exemplaire de la publication de
-l’enregistrement international à chaque office désigné.
+Le Bureau international envoie un exemplaire de la publication de l’enregistrement international à chaque office désigné.
 
-4) [Maintien du secret avant la publication] Sous réserve de l’al. 5) et de l’art.
-11.4)b), le Bureau international tient secrets chaque demande internationale et chaque enregistrement international jusqu’à la publication.
+4) [Maintien du secret avant la publication] Sous réserve de l’al. 5) et de
+l’art. 11.4)b), le Bureau international tient secrets chaque demande internationale et
+chaque enregistrement international jusqu’à la publication.
 5) [Copies confidentielles]
 a)
 
@@ -515,13 +520,14 @@ Refus
 conditions auxquelles la législation de cette Partie contractante subordonne la protection ne sont pas réunies en ce qui concerne un, plusieurs ou la totalité des dessins
 ou modèles industriels faisant l’objet d’un enregistrement international, refuser, partiellement ou totalement, les effets de l’enregistrement international sur le territoire
 de ladite Partie contractante; toutefois, aucun office ne peut refuser, partiellement ou
-totalement, les effets d’un enregistrement international au motif que la demande internationale ne satisfait pas, quant à sa forme ou son contenu, en vertu de la législa9
+totalement, les effets d’un enregistrement international au motif que la demande
+internationale ne satisfait pas, quant à sa forme ou son contenu, en vertu de la légi9
 
 0.232.121.4
 
 Propriété industrielle
 
-tion de la Partie contractante intéressée, à des exigences qui sont énoncées dans le
+slation de la Partie contractante intéressée, à des exigences qui sont énoncées dans le
 présent Acte ou le règlement d’exécution ou à des exigences qui s’y ajoutent ou en
 diffèrent.
 2) [Notification de refus]
@@ -556,7 +562,8 @@ Art. 13
 
 Exigences spéciales concernant l’unité de dessin ou modèle
 
-1) [Notification des exigences spéciales] Toute Partie contractante dont la législation, au moment où elle devient partie au présent Acte, exige que les dessins ou modèles faisant l’objet d’une même demande satisfassent à une règle d’unité de
+1) [Notification des exigences spéciales] Toute Partie contractante dont la législation, au moment où elle devient partie au présent Acte, exige que les dessins ou
+modèles faisant l’objet d’une même demande satisfassent à une règle d’unité de
 conception, d’unité de production ou d’unité d’utilisation ou appartiennent au même
 ensemble d’articles ou à la même composition d’articles, ou qu’un seul dessin ou
 modèle indépendant et distinct puisse être revendiqué dans une même demande, peut
@@ -569,7 +576,9 @@ contractante.
 3) [Taxes supplémentaires dues en cas de division d’un enregistrement] Si, à la
 suite d’une notification de refus en vertu de l’al. 2), un enregistrement international
 est divisé auprès de l’office concerné pour remédier à un motif de refus indiqué dans
-la notification, cet office a le droit de percevoir une taxe pour chaque demande internationale supplémentaire qui aurait été nécessaire afin d’éviter ce motif de refus.
+la notification, cet office a le droit de percevoir une taxe pour chaque demande
+internationale supplémentaire qui aurait été nécessaire afin d’éviter ce motif de
+refus.
 
 10
 
@@ -683,9 +692,10 @@ industriels faisant l’objet de l’enregistrement international.
 2) [Effets de l’inscription au registre international] Toute inscription visée aux
 points i), ii), iv), v), vi) et vii) de l’al. 1) produit les mêmes effets que si elle avait été
 faite au registre de l’office de chacune des Parties contractantes concernées, si ce
-n’est qu’une Partie contractante peut, dans une déclaration, notifier au Directeur général qu’une inscription visée au point i) de l’al. 1) ne produit pas lesdits effets dans
-cette Partie contractante tant que l’office de cette Partie contractante n’a pas reçu les
-déclarations ou les documents précisés dans la déclaration susmentionnée.
+n’est qu’une Partie contractante peut, dans une déclaration, notifier au Directeur
+général qu’une inscription visée au point i) de l’al. 1) ne produit pas lesdits effets
+dans cette Partie contractante tant que l’office de cette Partie contractante n’a pas
+reçu les déclarations ou les documents précisés dans la déclaration susmentionnée.
 3) [Taxes] Toute inscription faite en vertu de l’al. 1) peut donner lieu au paiement
 d’une taxe.
 
@@ -724,7 +734,8 @@ c)
 
 Chaque Partie contractante notifie au Directeur général, dans une déclaration, la durée maximale de protection prévue dans sa législation.
 
-4) [Possibilité de renouvellement limité] Le renouvellement de l’enregistrement international peut être effectué pour une, plusieurs ou la totalité des Parties contractantes désignées et pour un, plusieurs ou la totalité des dessins ou modèles industriels faisant l’objet de l’enregistrement international.
+4) [Possibilité de renouvellement limité] Le renouvellement de l’enregistrement
+international peut être effectué pour une, plusieurs ou la totalité des Parties contractantes désignées et pour un, plusieurs ou la totalité des dessins ou modèles industriels faisant l’objet de l’enregistrement international.
 5) [Inscription et publication du renouvellement] Le Bureau international inscrit les
 renouvellements dans le registre international et publie un avis à ce sujet. Il envoie
 un exemplaire de la publication de l’avis à l’office de chacune des Parties contractantes concernées.
@@ -736,7 +747,9 @@ Informations relatives aux enregistrements internationaux publiés
 fait la demande, moyennant le paiement de la taxe prescrite, des extraits du registre
 international, ou des informations sur le contenu du registre international, pour ce
 qui concerne tout enregistrement international publié.
-2) [Dispense de légalisation] Les extraits du registre international fournis par le Bureau international sont dispensés de toute exigence de légalisation dans chaque Partie contractante.
+2) [Dispense de légalisation] Les extraits du registre international fournis par le
+Bureau international sont dispensés de toute exigence de légalisation dans chaque
+Partie contractante.
 
 13
 
@@ -1071,7 +1084,8 @@ Enregistrement international des dessins et modèles industriels Acte de Genève
 
 0.232.121.4
 
-7) [Vérification des comptes] La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs Etats membres de
+7) [Vérification des comptes] La vérification des comptes est assurée, selon les
+modalités prévues par le règlement financier, par un ou plusieurs Etats membres de
 l’Union ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés
 par l’Assemblée.
 Art. 24
@@ -1229,8 +1243,9 @@ du groupe d’Etats ayant fait ladite notification.
 
 d)
 
-Tout instrument de ratification ou d’adhésion d’un Etat peut contenir une déclaration, ou être accompagné d’une déclaration, aux termes de laquelle il ne
-doit être considéré comme déposé que si l’instrument d’un autre Etat ou
+Tout instrument de ratification ou d’adhésion d’un Etat peut contenir une
+déclaration, ou être accompagné d’une déclaration, aux termes de laquelle il
+ne doit être considéré comme déposé que si l’instrument d’un autre Etat ou
 d’une organisation intergouvernementale, ou ceux de deux autres Etats, ou
 ceux d’un autre Etat et d’une organisation intergouvernementale, dont les
 noms sont spécifiés et qui remplissent les conditions nécessaires pour devenir parties au présent Acte, sont aussi déposés. L’instrument contenant une
@@ -1313,16 +1328,15 @@ elle a pris effet.
 ou plusieurs autres Etats, notifié au Directeur général, en vertu de l’art. 19.1), la
 substitution d’un office commun à leurs offices nationaux ne prend effet que si cet
 autre Etat ou ces autres Etats font une déclaration correspondante.
-
+3) [Retrait de déclarations] Toute déclaration visée à l’al. 1) peut être retirée en tout
+temps par notification adressée au Directeur général. Un tel retrait prend effet trois
+mois après la date de réception de la notification par le Directeur général ou à toute
 22
 
 Enregistrement international des dessins et modèles industriels Acte de Genève
 
 0.232.121.4
 
-3) [Retrait de déclarations] Toute déclaration visée à l’al. 1) peut être retirée en tout
-temps par notification adressée au Directeur général. Un tel retrait prend effet trois
-mois après la date de réception de la notification par le Directeur général ou à toute
 date ultérieure indiquée dans la notification. Dans le cas d’une déclaration selon
 l’art. 7.2), le retrait n’a pas d’incidence sur les demandes internationales déposées
 avant la prise d’effet dudit retrait.
@@ -1363,13 +1377,7 @@ Dénonciation du présent Acte
 internationales qui sont en instance et aux enregistrements internationaux qui sont en
 vigueur, en ce qui concerne la Partie contractante en cause, au moment de la prise
 d’effet de la dénonciation.
-
-23
-
-0.232.121.4
 Art. 33
-
-Propriété industrielle
 
 Langues du présent Acte; signature
 
@@ -1384,6 +1392,11 @@ b)
 Des textes officiels sont établis par le Directeur général, après consultation
 des gouvernements intéressés, dans les autres langues que l’Assemblée peut
 indiquer.
+23
+
+0.232.121.4
+
+Propriété industrielle
 
 2) [Délai pour la signature] Le présent Acte reste ouvert à la signature au siège de
 l’Organisation pendant un an après son adoption.
@@ -1400,131 +1413,172 @@ Enregistrement international des dessins et modèles industriels Acte de Genève
 
 0.232.121.4
 
-Champ d'application le 2 mai 200710
+Champ d’application le 7 octobre 200810
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
 Albanie
 Arménie
 Botswana
+Bulgarie
+Communauté européenne
 Croatie
 Egypte
 Espagne*
 Estonie
 France
 Géorgie
+Ghana
 Hongrie
 Islande
 Kirghizistan
 Lettonie
 Liechtenstein*
+Lituanie
 Macédoine
 Moldova*
+Mongolie
 Namibie
+Organisation africaine de la
+propriété intellectuelle
+(OAPI)
 Roumanie
 Singapour
 Slovénie
 Suisse
+Syrie
 Turquie
 Ukraine
 
 19 février
 13 avril
 5 septembre
+7 juillet
+24 septembre
 12 janvier
 27 mai
 23 septembre
 21 mars
 18 décembre
 6 mai
+16 juin
 1er février
 6 juillet
 17 février
 26 avril
 11 août
+26 juin
 22 décembre
 19 décembre
+19 octobre
 31 mars
-11 mai
-17 janvier
-8 mai
-11 septembre
-1er octobre
-28 mai
-
-Entrée en vigueur
 
 2007 A
 2007 A
 2006 A
+2008
+2007 A
 2004
 2004 A
 2003
 2002
 2006
 2003
+2008 A
 2004
 2001 A
 2003 A
 2005
 2003 A
+2008 A
 2005 A
 2001
+2007 A
 2004 A
-2001
-2005 A
-2002
-2002
-2004
-2002 A
 
 19 mai
 13 juillet
 5 décembre
+7 octobre
+1er janvier
 12 avril
 27 août
 23 décembre
 23 décembre
 18 mars
 23 décembre
+16 septembre
 1er mai
 23 décembre
 23 décembre
 26 juillet
 23 décembre
+26 septembre
 22 mars
 23 décembre
+19 janvier
 30 juin
-23 décembre
-17 avril
-23 décembre
-23 décembre
-1er janvier
-23 décembre
 
 2007
 2007
 2006
+2008
+2008
 2004
 2004
 2003
 2003
 2007
 2003
+2008
 2004
 2003
 2003
 2005
 2003
+2008
 2006
 2003
+2008
 2004
+
+16 juin
+11 mai
+17 janvier
+8 mai
+11 septembre
+7 février
+1er octobre
+28 mai
+
+2008 A
+2001
+2005 A
+2002
+2002
+2008 A
+2004
+2002 A
+
+16 septembre
+23 décembre
+17 avril
+23 décembre
+23 décembre
+7 mai
+1er janvier
+23 décembre
+
+2008
 2003
 2005
 2003
 2003
+2008
 2005
 2003
 
@@ -1533,13 +1587,13 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+la propriété intellectuelle: http://www.wipo.int/treaties/fr/ ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 10
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 25
 

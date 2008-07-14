@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2007-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20070502/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20070502-it-pdf-a.pdf"
+version: "2008-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20080715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20080715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’11 giugno 20012
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 2 maggio 2007)
+(Stato 7 ottobre 2008)
 
 Disposizioni preliminari
 Art. 1
@@ -116,7 +116,7 @@ RS 0.232.121.1
 RS 0.232.121.2
 RS 0.232.121.11
 
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
@@ -141,9 +141,8 @@ delle Parti contraenti e determinati trattati internazionali
 ampia accordata in virtù della legislazione di una Parte contraente né tantomeno
 della protezione accordata alle opere artistiche e alle opere d’arte in virtù di trattati e
 convenzioni internazionali sul diritto d’autore né della protezione accordata ai
-disegni e ai modelli industriali in virtù dell’Accordo sugli aspetti dei diritti di
-proprietà intellettuale attinenti al commercio10 (Accordo TRIPS), allegato
-all’Accordo che istituisce l’Organizzazione mondiale del commercio.
+disegni e ai modelli industriali in virtù dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio10 (Accordo TRIPS), allegato all’Accordo
+che istituisce l’Organizzazione mondiale del commercio.
 2) [Obbligazione di conformarsi alla Convenzione di Parigi] Ogni Parte contraente
 si conforma alle disposizioni della Convenzione di Parigi relative ai disegni e
 modelli industriali.
@@ -231,7 +230,7 @@ più elementi specificati nel capoverso b) per l’assegnazione, in virtù di ta
 diritto, della data di deposito della domanda, può notificare tali elementi al
 Direttore generale mediante una dichiarazione.
 
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
@@ -278,8 +277,7 @@ termine entro il quale tale dichiarazione può essere presentata.
 
 2) [Domanda internazionale come base per la rivendicazione della priorità] A
 partire dalla data di deposito, la domanda internazionale ha il valore di un deposito
-regolare ai sensi dell’articolo 4 della Convenzione di Parigi, indipendentemente
-dall’esito della domanda stessa.
+regolare ai sensi dell’articolo 4 della Convenzione di Parigi, indipendentemente dall’esito della domanda stessa.
 Art. 7
 
 Emolumenti di designazione
@@ -339,7 +337,7 @@ secondo le regole comporta il rinvio della data di deposito della domanda intern
 
 6
 
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 Art. 10
@@ -390,18 +388,20 @@ designato nella domanda internazionale.
 b)
 
 Fino alla pubblicazione della registrazione internazionale da parte dell’Ufficio internazionale, l’ufficio tiene segreta ogni registrazione internazionale di
-cui gli è stata trasmessa una copia dall’Ufficio internazionale e può impiegare tale copia unicamente per esaminare registrazioni internazionali e domande di protezione di disegni o modelli industriali depositati nella Parte contraente della quale è competente o per detta Parte contraente. In particolare non
-può divulgare il contenuto di una tale registrazione internazionale ad alcuna
-persona estranea ai suoi servizi che non sia il titolare stesso della registrazione internazionale, salvo in caso di procedura amministrativa o giudiziaria
-concernente il diritto di depositare la domanda internazionale sulla quale si
-fonda la registrazione internazionale. In caso di una tale procedura amministrativa o giudiziaria il contenuto della registrazione internazionale può esse7
+cui gli è stata trasmessa una copia dall’Ufficio internazionale e può impiegare tale copia unicamente per esaminare registrazioni internazionali e
+domande di protezione di disegni o modelli industriali depositati nella Parte
+contraente della quale è competente o per detta Parte contraente. In particolare non può divulgare il contenuto di una tale registrazione internazionale
+ad alcuna persona estranea ai suoi servizi che non sia il titolare stesso della
+registrazione internazionale, salvo in caso di procedura amministrativa o
+giudiziaria concernente il diritto di depositare la domanda internazionale sulla quale si fonda la registrazione internazionale. In caso di una tale procedura amministrativa o giudiziaria il contenuto della registrazione internazionale
+7
 
 0.232.121.4
 
 Proprietà industriale
 
-re divulgato a titolo confidenziale soltanto alle parti in causa che sono tenute
-a rispettare il carattere confidenziale della divulgazione.
+può essere divulgato a titolo confidenziale soltanto alle parti in causa che
+sono tenute a rispettare il carattere confidenziale della divulgazione.
 Art. 11
 
 Differimento della pubblicazione
@@ -457,7 +457,7 @@ Durante il periodo di differimento applicabile in virtù del capoverso 2), il
 titolare può in ogni momento chiedere la pubblicazione di uno, di più o della
 totalità dei disegni o modelli industriali oggetto della registrazione internazionale; in tal caso il periodo di differimento della pubblicazione di tale o
 
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
@@ -527,9 +527,8 @@ Proprietà industriale
 2) [Notifica del rifiuto]
 a)
 
-Il rifiuto degli effetti di una registrazione internazionale è comunicato
-dall’ufficio, entro il termine prescritto, all’Ufficio internazionale mediante
-una notifica del rifiuto.
+Il rifiuto degli effetti di una registrazione internazionale è comunicato dall’ufficio, entro il termine prescritto, all’Ufficio internazionale mediante una
+notifica del rifiuto.
 
 b)
 
@@ -580,7 +579,7 @@ Effetti della registrazione internazionale
 dalla data della registrazione internazionale, la registrazione internazionale produce
 in ogni Parte contraente designata almeno gli stessi effetti di una domanda regolar10
 
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
@@ -694,7 +693,7 @@ e durata della protezione
 registrazione internazionale.
 12
 
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
@@ -734,8 +733,7 @@ Informazioni sulle registrazioni internazionali pubblicate
 faccia domanda e previo pagamento dell’emolumento prescritto estratti del registro
 internazionale o informazioni sul contenuto del registro internazionale relativi alle
 registrazioni internazionali pubblicate.
-2) [Dispensa dall’autenticazione] Gli estratti del registro internazionale forniti
-dall’Ufficio internazionale sono dispensati dall’esigenza dell’autenticazione in ogni
+2) [Dispensa dall’autenticazione] Gli estratti del registro internazionale forniti dall’Ufficio internazionale sono dispensati dall’esigenza dell’autenticazione in ogni
 Parte contraente.
 
 Capitolo II: Disposizioni amministrative
@@ -746,16 +744,18 @@ Ufficio comune fra più Stati
 1) [Notifica relativa a un ufficio comune] Se più Stati che sono Parte al presente
 Atto o che intendono diventarlo convengono di attuare o hanno attuato l’unificazione delle loro leggi nazionali sui disegni e modelli industriali, possono notificare
 al Direttore generale:
-i)
-
-che un ufficio comune sostituisce i loro rispettivi uffici nazionali e
 
 13
 
 0.232.121.4
-ii)
 
 Proprietà industriale
+
+i)
+
+che un ufficio comune sostituisce i loro rispettivi uffici nazionali e
+
+ii)
 
 che l’insieme dei loro rispettivi territori ai quali si applica la legge unificata
 va considerato come un’unica Parte contraente ai fini dell’applicazione degli
@@ -823,17 +823,15 @@ dell’Unione nonché all’applicazione del presente Atto;
 ii) esercita i diritti che le sono specialmente conferiti e adempie i compiti
 che le sono specialmente assegnati secondo il presente Atto o secondo
 l’Atto complementare del 1967;
-iii) impartisce al Direttore generale direttive sulla preparazione delle conferenze di revisione e decide della convocazione di tali conferenze;
-iv) modifica il regolamento d’esecuzione;
 
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
 
-v)
-
-esamina e approva i rapporti e l’attività del Direttore generale concernenti l’Unione e gli impartisce istruzioni utili relative a questioni di
+iii) impartisce al Direttore generale direttive sulla preparazione delle conferenze di revisione e decide della convocazione di tali conferenze;
+iv) modifica il regolamento d’esecuzione;
+v) esamina e approva i rapporti e l’attività del Direttore generale concernenti l’Unione e gli impartisce istruzioni utili relative a questioni di
 competenza dell’Unione;
 vi) definisce il programma, adotta il preventivo biennale dell’Unione e
 approva le sue chiusure dei conti;
@@ -874,6 +872,12 @@ pari al numero dei membri che mancava per raggiungere il quorum al
 momento della sessione, tali decisioni diventano esecutive, salvo restando
 che nel contempo resti acquisita la necessaria maggioranza.
 
+15
+
+0.232.121.4
+
+Proprietà industriale
+
 4) [Deliberazione nell’Assemblea]
 a)
 
@@ -883,20 +887,12 @@ b)
 
 Se non si perviene a una decisione per consensus, la decisione sulla questione in esame è messa ai voti. In tal caso:
 i) ogni Parte contraente che è uno Stato dispone di un voto e vota unicamente a proprio titolo e
-15
-
-0.232.121.4
-ii)
-
-c)
-
-Proprietà industriale
-
-ogni Parte contraente che è un’organizzazione intergovernativa può
-partecipare alla votazione al posto dei suoi Stati membri con un numero
-di voti pari al numero dei suoi Stati membri che sono Parte al presente
+ii) ogni Parte contraente che è un’organizzazione intergovernativa può partecipare alla votazione al posto dei suoi Stati membri con un numero di
+voti pari al numero dei suoi Stati membri che sono Parte al presente
 Atto; nessuna organizzazione intergovernativa può partecipare alla
 votazione se uno dei suoi Stati esercita il proprio diritto di voto e viceversa.
+
+c)
 
 Sulle questioni che concernono unicamente gli Stati vincolati dall’articolo 2
 dell’Atto complementare del 1967, le Parti contraenti non vincolate da detto
@@ -947,23 +943,23 @@ istituire.
 
 2) [Direttore generale] Il Direttore generale è il più alto funzionario dell’Unione e
 la rappresenta.
-3) [Riunioni diverse dalle sessioni dell’Assemblea] Il Direttore generale convoca i
-comitati o gruppi di lavoro istituiti dall’Assemblea nonché ogni altra riunione
-chiamata a trattare questioni che interessano l’Unione.
-4) [Funzione dell’Ufficio internazionale nell’Assemblea e nelle altre riunioni]
-a)
 
 16
 
-Il Direttore generale e le persone da lui designate partecipano, senza diritto
-di voto, alle riunioni dell’Assemblea e dei comitati e gruppi di lavoro istituiti
-
-Registrazione internazionale dei disegni e modelli industriali –
+Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
 
+3) [Riunioni diverse dalle sessioni dell’Assemblea] Il Direttore generale convoca i
+comitati o gruppi di lavoro istituiti dall’Assemblea nonché ogni altra riunione chiamata a trattare questioni che interessano l’Unione.
+4) [Funzione dell’Ufficio internazionale nell’Assemblea e nelle altre riunioni]
+a)
+
+Il Direttore generale e le persone da lui designate partecipano, senza diritto
+di voto, alle riunioni dell’Assemblea e dei comitati e gruppi di lavoro istituiti
 dall’Assemblea nonché a ogni altra riunione convocata dal Direttore generale sotto l’egida dell’Unione.
+
 b)
 
 Il Direttore generale o un collaboratore da lui designato è d’ufficio segretario
@@ -1022,6 +1018,11 @@ gli emolumenti sulle registrazioni internazionali;
 ii)
 
 le somme dovute per altre prestazioni di servizio fornite dall’Ufficio internazionale in nome dell’Unione;
+17
+
+0.232.121.4
+
+Proprietà industriale
 
 iii) il ricavato dalla vendita delle pubblicazioni dell’Ufficio internazionale
 riguardanti l’Unione e i diritti relativi a tali pubblicazioni;
@@ -1029,12 +1030,6 @@ iv) le donazioni, i lasciti e le sovvenzioni;
 v)
 
 gli affitti, gli interessi e altre entrate diverse.
-
-17
-
-0.232.121.4
-
-Proprietà industriale
 
 4) [Emolumenti e somme dovute; ammontare del bilancio preventivo]
 a)
@@ -1081,23 +1076,22 @@ Regolamento d’esecuzione
 presente Atto. Vi figurano in particolare disposizioni relative:
 i)
 
+18
+
 alle questioni che secondo il presente Atto devono essere oggetto di prescrizioni;
 
+Registrazione internazionale dei disegni e modelli industriali.
+Atto di Ginevra
+
 ii)
+
+0.232.121.4
 
 ad aspetti particolari destinati a precisare le disposizioni del presente Atto o
 utili alla loro applicazione;
 
 iii) alle esigenze, questioni o procedure d’ordine amministrativo.
 2) [Modifica di determinate regole del regolamento d’esecuzione]
-
-18
-
-Registrazione internazionale dei disegni e modelli industriali –
-Atto di Ginevra
-
-0.232.121.4
-
 a)
 
 Il regolamento d’esecuzione può prescrivere che sue singole regole possono
@@ -1150,22 +1144,22 @@ a)
 
 Salvo in caso di applicazione della lettera b), qualsiasi modifica degli articoli
 di cui al capoverso 1) entra in vigore un mese dopo che il Direttore generale
-ha ricevuto, da parte di almeno i tre quarti delle Parti contraenti che erano
-membri dell’Assemblea al momento in cui la modifica è stata adottata e che
-avevano il diritto di voto su tale modifica, le notifiche scritte attestanti
-l’accettazione della modifica conformemente alle loro rispettive norme
-costituzionali.
 19
 
 0.232.121.4
 
 Proprietà industriale
 
+ha ricevuto, da parte di almeno i tre quarti delle Parti contraenti che erano
+membri dell’Assemblea al momento in cui la modifica è stata adottata e che
+avevano il diritto di voto su tale modifica, le notifiche scritte attestanti
+l’accettazione della modifica conformemente alle loro rispettive norme
+costituzionali.
 b)
 
-Una modifica dell’articolo 21.3) o 4) o del presente capoverso non entra
-in vigore se, entro i sei mesi che seguono l’adozione da parte dell’Assemblea, una Parte contraente notifica al Direttore generale di non accettare la
-modifica.
+Una modifica dell’articolo 21.3) o 4) o del presente capoverso non entra in
+vigore se, entro i sei mesi che seguono l’adozione da parte dell’Assemblea,
+una Parte contraente notifica al Direttore generale di non accettare la modifica.
 
 c)
 
@@ -1219,15 +1213,15 @@ unicamente per il tramite dell’ufficio gestito da un’organizzazione intergov
 l’organizzazione intergovernativa ha depositato lo strumento, se tale data è
 posteriore a quella in cui lo strumento è stato depositato dallo Stato in questione.
 
+Registrazione internazionale dei disegni e modelli industriali.
+Atto di Ginevra
+
+0.232.121.4
+
 c)
 
 Il deposito di uno strumento di ratifica o di adesione che contiene una notifica giusta l’articolo 19 o al quale è allegata una tale notifica ha effetto a partire dalla data in cui ha luogo il deposito dello strumento dell’ultimo Stato
 membro del gruppo di Stati che ha presentato la notifica.
-
-Registrazione internazionale dei disegni e modelli industriali –
-Atto di Ginevra
-
-0.232.121.4
 
 d)
 
@@ -1279,18 +1273,17 @@ b)
 
 Gli altri Stati e le altre organizzazioni intergovernative sono vincolati dal
 presente Atto dopo tre mesi dalla data di deposito del loro strumento di ratifica o di adesione oppure a qualsiasi data posteriore indicata in tale strumento.
+21
 
+0.232.121.4
 Art. 29
+
+Proprietà industriale
 
 Divieto di riserve
 
 Non sono ammesse riserve al presente Atto.
-21
-
-0.232.121.4
 Art. 30
-
-Proprietà industriale
 
 Dichiarazioni presentate dalle Parti contraenti
 
@@ -1331,30 +1324,28 @@ del 1960 quando i disegni o modelli sono stati depositati presso l’Ufficio int
 2) [Relazioni fra gli Stati che sono nel contempo Parte contraente al presente Atto e
 all’Atto del 1934 o a quello del 1960 e gli Stati che sono Parte contraente all’Atto
 del 1934 o a quello del 1960, ma non al presente Atto]
+a)
 
 22
-
-a)
 
 Gli Stati che sono nel contempo Parte contraente al presente Atto e all’Atto
 del 1934 sono tenuti ad applicare le disposizioni dell’Atto del 1934 nelle
 loro relazioni con gli Stati che sono Parte all’Atto del 1934, senza essere nel
 contempo Parte all’Atto del 1960 o al presente Atto.
 
+Registrazione internazionale dei disegni e modelli industriali.
+Atto di Ginevra
+
 b)
 
-Gli Stati che sono nel contempo Parte contraente al presente Atto e all’Atto
-del 1960 sono tenuti ad applicare le disposizioni dell’Atto del 1960 nelle
-
-Registrazione internazionale dei disegni e modelli industriali –
-Atto di Ginevra
+Art. 32
 
 0.232.121.4
 
+Gli Stati che sono nel contempo Parte contraente al presente Atto e all’Atto
+del 1960 sono tenuti ad applicare le disposizioni dell’Atto del 1960 nelle
 loro relazioni con gli Stati che sono Parte all’Atto del 1960, senza essere nel
 contempo Parte al presente Atto.
-Art. 32
-
 Denuncia del presente Atto
 
 1) [Notifica] Ogni Parte contraente può denunciare il presente Atto mediante una
@@ -1395,58 +1386,71 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d'applicazione il 2 maggio 200711
+Campo d’applicazione il 7 ottobre 200811
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
-Armenia
-Botswana
-Croazia
-Egitto
-Estonia
-Francia
-Georgia
-Islanda
-Kirghizistan
-Lettonia
-Liechtenstein*
-Macedonia
-Moldova*
-Namibia
-Romania
-Singapore
-Slovenia
-Spagna*
-Svizzera
-Turchia
-Ucraina
-Ungheria
-
 19 febbraio
+Armenia
 13 aprile
+Botswana
 5 settembre
+Bulgaria
+7 luglio
+Comunità europea
+24 settembre
+Croazia
 12 gennaio
+Egitto
 27 maggio
+Estonia
 21 marzo
+Francia
 18 dicembre
+Georgia
 6 maggio
+Ghana
+16 giugno
+Islanda
 6 luglio
+Kirghizistan
 17 febbraio
+Lettonia
 26 aprile
+Liechtenstein*
 11 agosto
+Lituania
+26 giugno
+Macedonia
 22 dicembre
+Moldova*
 19 dicembre
+Mongolia
+19 ottobre
+Namibia
 31 marzo
+Organisation africaine de
+la propriété intellectuelle (OAPI) 16 giugno
+Romania
 11 maggio
+Singapore
 17 gennaio
+Siria
+7 febbraio
+Slovenia
 8 maggio
+Spagna*
 23 settembre
+Svizzera
 11 settembre
+Turchia
 1° ottobre
+Ucraina
 28 maggio
+Ungheria
 1° febbraio
 
 Entrata in vigore
@@ -1454,20 +1458,70 @@ Entrata in vigore
 2007 A
 2007 A
 2006 A
+2008
+2007 A
 2004
 2004 A
 2002
 2006
 2003
+2008 A
 2001 A
 2003 A
 2005
 2003 A
+2008 A
 2005 A
 2001
+2007 A
 2004 A
+
+19 maggio
+13 luglio
+5 dicembre
+7 ottobre
+1° gennaio
+12 aprile
+27 agosto
+23 dicembre
+18 marzo
+23 dicembre
+16 settembre
+23 dicembre
+23 dicembre
+26 luglio
+23 dicembre
+26 settembre
+22 marzo
+23 dicembre
+19 gennaio
+30 giugno
+
+2007
+2007
+2006
+2008
+2008
+2004
+2004
+2003
+2007
+2003
+2008
+2003
+2003
+2005
+2003
+2008
+2006
+2003
+2008
+2004
+
+2008 A
 2001
 2005 A
+2008 A
 2002
 2003
 2002
@@ -1475,23 +1529,10 @@ Entrata in vigore
 2002 A
 2004
 
-19 maggio
-13 luglio
-5 dicembre
-12 aprile
-27 agosto
-23 dicembre
-18 marzo
-23 dicembre
-23 dicembre
-23 dicembre
-26 luglio
-23 dicembre
-22 marzo
-23 dicembre
-30 giugno
+16 settembre
 23 dicembre
 17 aprile
+7 maggio
 23 dicembre
 23 dicembre
 23 dicembre
@@ -1499,23 +1540,10 @@ Entrata in vigore
 23 dicembre
 1° maggio
 
-2007
-2007
-2006
-2004
-2004
-2003
-2007
-2003
-2003
+2008
 2003
 2005
-2003
-2006
-2003
-2004
-2003
-2005
+2008
 2003
 2003
 2003
@@ -1528,12 +1556,11 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
 possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà
-intellettuale: http://www.wipo.org/treaties/documents/french/pdf/h-lahaye.pdf o ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+intellettuale: http://www.wipo.int/treaties o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 11
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 24
