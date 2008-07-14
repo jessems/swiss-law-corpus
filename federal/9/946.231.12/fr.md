@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2008-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20080610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20080610-fr-pdf-a.pdf"
+version: "2008-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20080715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20080715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 10 juin 2008)
+du 22 juin 2005 (Etat le 15 juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-vu les résolutions 1493 (2003) et 1596 (2005)2 du Conseil de sécurité des
-Nations Unies,
+en exécution des résolutions 1493 (2003), 1596 (2005) et 1807 (2008)2
+du Conseil de sécurité des Nations Unies,3
 arrête:
 
 Section 1
@@ -39,43 +39,49 @@ compris d’armes et de munitions, de véhicules et d’équipement militaires, 
 d’assistance, y compris le financement et l’aide financière, liés à la fourniture, à la
 production, à l’entretien et à l’utilisation des biens visés par l’al. 1 ou se rapportant à
 des activités militaires en République démocratique du Congo sont interdits.
-3 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des offices
+3 Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas:
 
-compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
-exceptions aux interdictions prévues aux al. 1 et 2:
 a.
 
-pour des fournitures destinées exclusivement à la Mission de l’Organisation
+à la fourniture de biens et services destinés à la Mission de l’Organisation
 des Nations Unies en République démocratique du Congo (MONUC);
 
 b.
 
-pour la fourniture de matériel militaire non létal destiné exclusivement à un
-usage humanitaire ou de protection;
+à la fourniture de matériel militaire non létal destiné exclusivement à un
+usage humanitaire ou de protection, et assistance technique ou formation
+connexes;
 
 c.
 
-pour des fournitures destinées exclusivement aux unités de l’armée et de la
-police de la République démocratique du Congo qui ont achevé le processus
-de leur intégration. Tout envoi doit se faire exclusivement vers les sites de
-destination désignés par le Gouvernement d’unité nationale et de transition,
-en coordination avec la MONUC, et notifiés à l’avance au comité de sanctions compétent du Conseil de sécurité des Nations Unies.
+à la fourniture de biens et services destinés aux organes étatiques de la République démocratique du Congo;
 
 RO 2005 2551
 1
 RS 946.231
 2
-www.un.org/french/documents/scres.htm
+S/RES/1493 (2003), S/RES/1596 (2005) et S/RES/1807 (2008); accessibles sur le site de
+l’ONU à l’adresse: www.un.org/french/documents/scres.htm.
+3
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15 juillet 2008
+(RO 2008 3185).
 
 1
 
 946.231.12
+d.
 
 Commerce extérieur
 
-4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
+à l’exportation temporaire de vêtements de protection, y compris les gilets et
+casques pare-balles, par le personnel des Nations Unies et de la Suisse, les
+représentants des médias et les agents humanitaires, pour leur usage personnel.4
 
-loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
+3bis La fourniture de biens et services prévue à l’al. 3, let. b et c, doit être notifiée au
+Secrétariat d'Etat à l'économie (SECO) au moins 30 jours à l’avance.5
+4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens6 et de la
+
+loi fédérale du 13 décembre 1996 sur le matériel de guerre7 sont réservées.
 Art. 2
 
 Gel des avoirs et des ressources économiques
@@ -88,18 +94,20 @@ sonnes physiques, entreprises et entités citées à l’annexe sont gelés.
 visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
 3 Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du
 
-DFAE et du Département fédéral des finances, autoriser des versements prélevés sur
-des comptes bloqués, des transferts de biens en capital gelés et le déblocage de
-ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir
-des cas de rigueur.
+Département fédéral des affaires étrangères et du Département fédéral des finances,
+autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en
+capital gelés et le déblocage de ressources économiques gelées afin de protéger des
+intérêts suisses ou de prévenir des cas de rigueur.
 Art. 3
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-3
 4
+5
+6
+7
 
 2
 
@@ -119,6 +127,17 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15 juillet 2008
+(RO 2008 3185).
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15 juillet 2008
+(RO 2008 3185).
+RS 946.202
+RS 514.51
+
+Mesures à l'encontre du Congo
+
+946.231.12
+
 c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
@@ -127,14 +146,7 @@ d.
 
 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
-RS 946.202
-RS 514.51
-
-Mesures à l'encontre du Congo
-
 Art. 4
-
-946.231.12
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -155,6 +167,10 @@ Art. 5
 Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
+
+Conformément à la résolution 1807 (2008), il notifie préalablement au Comité
+compétent du Conseil de sécurité de l’ONU la fourniture de biens et services prévue
+à l’art 1, al. 3, let. b et c.8
 2 L’Office fédéral des migrations surveille l’exécution de l’interdiction d’entrée et
 
 de transit prévue à l’art. 4.
@@ -174,7 +190,18 @@ coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15 juillet 2008
+(RO 2008 3185).
+
+3
+
+946.231.12
 Art. 7
+
+Commerce extérieur
 
 Dispositions pénales
 
@@ -195,11 +222,11 @@ Entrée en vigueur
 Art. 8
 La présente ordonnance entre en vigueur le 23 juin 2005.
 
-3
-
 4
 
 5
+
+9
 
 Frank Kakolele
 
@@ -241,7 +268,7 @@ A. Personnes physiques
 Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues
 aux art. 2 et 4
 
-Commerce extérieur
+Mesures à l'encontre du Congo
 
 Former RCD-ML leader,
 exercising influence over
@@ -262,16 +289,15 @@ arms flows. As President of
 the FAPC, he exercises
 influence over policies and
 maintains command and
-control over the activities of
 
 FONCTION/JUSTIFICATION
 
-Annexe5
+Annexe9
 (art. 2, al. 1, et 4, al. 1)
 
 946.231.12
 
-5
+6
 
 PRÉNOM
 
@@ -289,7 +315,7 @@ LUBANGA
 
 MANDRO
 
-Mesures à l'encontre du Congo
+Commerce extérieur
 
 Kawa Mandro
 
@@ -346,7 +372,9 @@ militias referred to in
 paragraph 20 of Res. 1493
 (2003) involved in arms
 trafficking, in violation of the
+arms embargo. In prison in
 
+control over the activities of
 FAPC forces, which have
 been involved in arms
 trafficking and, consequently,
@@ -365,7 +393,7 @@ FONCTION/JUSTIFICATION
 
 946.231.12
 
-6
+7
 
 PRÉNOM
 
@@ -383,7 +411,7 @@ MUDACUMURA
 
 MURWANASHYAKA
 
-Commerce extérieur
+Mesures à l'encontre du Congo
 
 Ignace
 
@@ -397,8 +425,6 @@ Yves Andoul Karim
 Mandro Panga Kahwa
 
 ALIAS
-
-Ngoma, Butare
 
 14 May 1963,
 Butera
@@ -464,9 +490,7 @@ President of FDLR,
 exercising influence over
 policies, and maintaining
 command and control over
-the activities of FDLR forces,
 
-arms embargo. In prison in
 Bunia since 04/05 for
 sabotage of the Ituri peace
 process.
@@ -475,7 +499,7 @@ FONCTION/JUSTIFICATION
 
 946.231.12
 
-7
+8
 
 PRÉNOM
 
@@ -489,7 +513,7 @@ MUSONI
 
 MUTEBUTSI
 
-Mesures à l'encontre du Congo
+Commerce extérieur
 
 Jules Mutebuzi
 
@@ -506,6 +530,7 @@ South Kivu
 1961), Mugambazi, Kigali,
 Rwanda
 
+Ngoma, Butare
 (Rwanda)
 
 DATE/LIEU DE
@@ -526,6 +551,7 @@ Rwandan passport expired on
 PASSEPORT/INFORMATIONS
 D’IDENTIFICATION
 
+the activities of FDLR forces,
 one of the armed groups and
 militias referred to in
 paragraph 20 of Res. 1493
@@ -562,7 +588,7 @@ FONCTION/JUSTIFICATION
 
 946.231.12
 
-8
+9
 
 PRÉNOM
 
@@ -580,7 +606,7 @@ NJABU
 
 NKUNDA
 
-Commerce extérieur
+Mesures à l'encontre du Congo
 
 2 February 1967
 
@@ -661,21 +687,21 @@ FONCTION/JUSTIFICATION
 
 946.231.12
 
-9
-
-PRÉNOM
-
 James
 
 Dieudonné
-
-NOM
 
 NYAKUNI
 
 OZIA MAZIO
 
-Mesures à l'encontre du Congo
+10
+
+PRÉNOM
+
+NOM
+
+Commerce extérieur
 
 Ozia Mazio
 
@@ -738,13 +764,13 @@ Bosco
 
 TAGANDA
 
-10
+11
 
 PRÉNOM
 
 NOM
 
-Commerce extérieur
+Mesures à l'encontre du Congo
 
 Known as:
 «Terminator»
@@ -791,11 +817,18 @@ Butembo, DRC
 Butembo, DRC,
 Tel.: +253 (0) 99 983 784
 
+CAGL, Avenue Président Mobutu,
+Goma, DRC (CAGL also has an
+office in Gisenyi, Rwanda)
+
 BUTEMBO AIRLINES (BAL)
 
 CONGOCOM TRADING HOUSE
 
-11
+COMPAGNIE AERIENNE DES
+GRANDS LACS (CAGL)
+
+12
 
 ADRESSE
 
@@ -803,7 +836,7 @@ NOM
 
 B. Entreprises et entités
 
-Mesures à l'encontre du Congo
+Commerce extérieur
 
 Gold trading house in Butembo
 
@@ -833,46 +866,53 @@ acquired almost all the gold production in the Mongbwalu district, which
 is controlled by the FNI. The FNI
 derive substantial income from taxes
 imposed on this production. This
-constitutes
-«provision of assistance» to illegal
-armed groups in breach of the arms
-embargo of resolutions 1493 (2003)
-and 1596 (2005).
+constitutes «provision of assistance»
+to illegal armed groups in breach of
+the arms embargo of resolutions 1493
+(2003) and 1596 (2005).
+CAGL is a company owned by
+Douglas Mpamo. CAGL was used to
+transport arms and ammunition in
+violation of the arms embargo of
 
 JUSTIFICATION
 
 946.231.12
 
-CAGL, Avenue Président Mobutu,
-Goma, DRC (CAGL also has an
-office in Gisenyi, Rwanda)
-
-GLBC, PO Box 315, Goma, DRC
-(GLBC also has an office in Gisenyi,
-Rwanda)
-
 Kampala, Uganda
 
 Goma, North Kivu
 
-COMPAGNIE AERIENNE DES
-GRANDS LACS (CAGL)
-
-GREAT LAKES BUSINESS
-COMPANY (GLBC)
+Kajoka Street, Kisemente, Kampala,
+Uganda; Tel.: +256 41 533 578/9
 
 MACHANGA
 
 TOUS POUR LA PAIX ET LE
 DEVELOPPEMENT (TPD)
 
-12
+UGANDA COMMERCIAL IMPEX
+(UCI) LTD
+
+13
+
+GLBC, PO Box 315, Goma, DRC
+(GLBC also has an office in Gisenyi,
+Rwanda)
+
+GREAT LAKES BUSINESS
+COMPANY (GLBC)
+
+Alternative address: PO Box 22709,
+Kampala, Uganda
 
 ADRESSE
 
 NOM
 
-Commerce extérieur
+Mesures à l'encontre du Congo
+
+Gold export company in Kampala
 
 Gold export company in Kampala
 (Director: Mr. Rajua)
@@ -881,10 +921,6 @@ INFORMATIONS D’IDENTIFICATION
 
 JUSTIFICATION
 
-CAGL is a company owned by
-Douglas Mpamo. CAGL was used to
-transport arms and ammunition in
-violation of the arms embargo of
 resolutions 1493 (2003) and 1596
 (2005).
 GLBC is a company owned by
@@ -909,11 +945,21 @@ and troops, and also by transporting
 weapons to be distributed to parts of
 the population in Masisi and
 Rutshuru, North Kivu, in early 2005.
+UCI bought gold through a regular
+commercial relationship with traders
+in the DRC tightly linked to militias.
+This constitutes «provision of assistance» to illegal armed groups in
+breach of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
 
 946.231.12
 
-13
+946.231.12
 
+Commerce extérieur
+
+Abréviations:
 CAGL
 DRC
 FAPC
@@ -934,17 +980,7 @@ UCD
 UCI
 UPC/L
 
-Abréviations:
-
-Kajoka Street, Kisemente, Kampala,
-Uganda; Tel.: +256 41 533 578/9
-
-UGANDA COMMERCIAL IMPEX
-(UCI) LTD
-
-INFORMATIONS D’IDENTIFICATION
-
-Gold export company in Kampala
+14
 
 Compagnie aérienne des Grands Lacs
 Democratic Republic of the Congo
@@ -965,30 +1001,3 @@ Tous pour la paix et le développement
 Union des Congolais pour la démocratie
 Uganda Commercial Impex
 Union des patriotes congolais/faction Lubanga
-
-Alternative address: PO Box 22709,
-Kampala, Uganda
-
-ADRESSE
-
-NOM
-
-Mesures à l'encontre du Congo
-
-JUSTIFICATION
-
-UCI bought gold through a regular
-commercial relationship with traders
-in the DRC tightly linked to militias.
-This constitutes «provision of assistance» to illegal armed groups in
-breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-
-946.231.12
-
-946.231.12
-
-14
-
-Commerce extérieur
