@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2007-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20070502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20070502-de-pdf-a.pdf"
+version: "2008-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20080715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20080715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 2. Mai 2007)
+(Stand am 7. Oktober 2008)
 
 Einleitende Bestimmungen
 Art. 1
@@ -85,7 +85,8 @@ xiii) «Vertragspartei» jeden Staat oder jede zwischenstaatliche Organisation, 
 Vertragspartei dieses Abkommens ist;
 xiv) «Vertragspartei des Anmelders» die Vertragspartei oder eine der Vertragsparteien, von der der Anmelder seine Berechtigung zur Hinterlegung einer
 internationalen Anmeldung herleitet, da er mindestens eine in Artikel 3
-erläuterte Bedingung bezüglich dieser Vertragspartei erfüllt; kann der Anmelder seine Berechtigung zur Hinterlegung einer internationalen Anmeldung nach Artikel 3 von mehr als einer Vertragspartei herleiten, so bedeutet
+erläuterte Bedingung bezüglich dieser Vertragspartei erfüllt; kann der
+Anmelder seine Berechtigung zur Hinterlegung einer internationalen Anmeldung nach Artikel 3 von mehr als einer Vertragspartei herleiten, so bedeutet
 «Vertragspartei des Anmelders» diejenige dieser Vertragsparteien, die als
 solche in der internationalen Anmeldung angegeben ist;
 xv) «Gebiet einer Vertragspartei» das Gebiet eines Staates, sofern es sich bei
@@ -118,7 +119,8 @@ SR 0.232.121.1
 SR 0.232.121.2
 SR 0.232.121.11
 
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
 
 0.232.121.4
 
@@ -129,7 +131,7 @@ xxiv) «Union» den durch das Haager Abkommen vom 6. November 19259
 errichtete und durch die Fassungen von 1934 und 1960 sowie durch die
 Zusatzvereinbarung von 1961, die Ergänzungsvereinbarung von 1967 und
 diesem Abkommen aufrechterhaltene Haager Union;
-xxv) «Versammlung" die in Artikel 21 Absatz 1 Buchstabe a genannte Versammlung oder jedes Organ, das an die Stelle dieser Versammlung tritt;
+xxv) «Versammlung» die in Artikel 21 Absatz 1 Buchstabe a genannte Versammlung oder jedes Organ, das an die Stelle dieser Versammlung tritt;
 xxvi) «Organisation» die Weltorganisation für geistiges Eigentum;
 xxvii) «Generaldirektor» den Generaldirektor der Weltorganisation für geistiges
 Eigentum;
@@ -191,7 +193,8 @@ b)
 Unbeschadet des Buchstabens a kann jede Vertragspartei dem Generaldirektor in einer Erklärung mitteilen, dass internationale Anmeldungen nicht
 durch ihr Amt eingereicht werden können.
 
-2) [Übermittlungsgebühr im Falle indirekter Hinterlegung] Das Amt jeder Vertragspartei kann verlangen, dass der Anmelder eine diesem Amt verbleibende Übermittlungsgebühr für jede durch dieses Amt eingereichte internationale Anmeldung entrichtet.
+2) [Übermittlungsgebühr im Falle indirekter Hinterlegung] Das Amt jeder Vertragspartei kann verlangen, dass der Anmelder eine diesem Amt verbleibende
+Übermittlungsgebühr für jede durch dieses Amt eingereichte internationale Anmeldung entrichtet.
 Art. 5
 
 Inhalt der internationalen Anmeldung
@@ -230,7 +233,8 @@ Jede Vertragspartei, deren Amt ein Prüfendes Amt ist und bei der am Tag,
 an dem sie Vertragspartei dieses Abkommens wird, gesetzlich vorgesehen
 ist, dass ein Gesuch um Schutzerteilung für ein gewerbliches Muster oder
 
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
 
 0.232.121.4
 
@@ -334,7 +338,8 @@ mitgeteilt wurde, der Aufforderung nicht innerhalb der vorgeschriebenen
 Frist nach, so gilt die internationale Anmeldung als ohne die Bestimmung
 dieser Vertragspartei eingereicht.
 
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
 
 Art. 9
 
@@ -389,14 +394,13 @@ b)
 Das Internationale Büro übermittelt eine Kopie der Veröffentlichung der
 internationalen Eintragung an jedes Bestimmungsamt.
 
-4) [Vertrauliche Behandlung vor der Veröffentlichung] Vorbehaltlich des Absatzes 5 und des Artikels 11 Absatz 4 Buchstabe b behandelt das Internationale Büro
-
 7
 
 0.232.121.4
 
 Gewerblicher Rechtsschutz
 
+4) [Vertrauliche Behandlung vor der Veröffentlichung] Vorbehaltlich des Absatzes 5 und des Artikels 11 Absatz 4 Buchstabe b behandelt das Internationale Büro
 jede internationale Anmeldung und jede internationale Eintragung bis zur Veröffentlichung vertraulich.
 5) [Vertrauliche Kopien]
 a)
@@ -404,8 +408,8 @@ a)
 Das Internationale Büro übermittelt unverzüglich nach der vorgenommenen
 Registrierung eine Kopie der internationalen Eintragung zusammen mit allen
 massgeblichen Erklärungen, Unterlagen oder Musterabschnitten, die der
-internationalen Anmeldung beigefügt sind, an jedes Amt, das in der internationalen Anmeldung bestimmt worden ist und das dem Internationalen
-Büro mitgeteilt hat, dass es eine entsprechende Kopie zu erhalten wünscht.
+internationalen Anmeldung beigefügt sind, an jedes Amt, das in der internationalen Anmeldung bestimmt worden ist und das dem Internationalen Büro
+mitgeteilt hat, dass es eine entsprechende Kopie zu erhalten wünscht.
 
 b)
 
@@ -437,24 +441,24 @@ eines gewerblichen Musters oder Modells vor, so notifiziert die Vertragspartei d
 
 2) [Aufschub der Veröffentlichung] Enthält die internationale Anmeldung ein
 Gesuch um Aufschub der Veröffentlichung, so findet die Veröffentlichung statt:
+i)
 
 8
 
-i)
-
 wenn keine der in der internationalen Anmeldung bestimmten Vertragsparteien eine Erklärung nach Absatz 1 abgegeben hat, bei Ablauf der vorgeschriebenen Frist,
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
 
 ii)
 
-wenn eine der in der internationalen Anmeldung bestimmten Vertragsparteien eine Erklärung nach Absatz 1 Buchstabe a abgegeben hat, bei Ablauf der
-in dieser Erklärung angegebenen Frist oder, sofern es mehr als eine
-
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
 0.232.121.4
 
+wenn eine der in der internationalen Anmeldung bestimmten Vertragsparteien eine Erklärung nach Absatz 1 Buchstabe a abgegeben hat, bei Ablauf
+der in dieser Erklärung angegebenen Frist oder, sofern es mehr als eine
 bestimmte Vertragspartei gibt, bei Ablauf des kürzesten Zeitraums, der in
 den Erklärungen der Vertragsparteien angegeben ist.
+
 3) [Handhabung von Gesuchen um Aufschub, bei denen ein Aufschub nach geltendem Recht nicht möglich ist] Ist der Aufschub der Veröffentlichung beantragt worden und hat eine der in der internationalen Anmeldung bestimmten Vertragsparteien
 eine Erklärung nach Absatz 1 Buchstabe b abgegeben, wonach ein Aufschub der
 Veröffentlichung nach ihrem Recht nicht möglich ist,
@@ -467,8 +471,9 @@ innerhalb der vorgeschriebenen Frist schriftlich zurück, so lässt das Internat
 ii)
 
 so lässt das Internationale Büro die Bestimmung dieser Vertragspartei ausser
-Acht und unterrichtet den Anmelder hierüber, wenn die internationale Anmeldung anstelle von Abbildungen des gewerblichen Musters oder Modells
-Exemplare des Musters enthält.
+Acht und unterrichtet den Anmelder hierüber, wenn die internationale
+Anmeldung anstelle von Abbildungen des gewerblichen Musters oder
+Modells Exemplare des Musters enthält.
 
 4) [Gesuch um vorzeitige Veröffentlichung oder auf besondere Einsichtnahme in
 diese internationale Eintragung]
@@ -499,14 +504,14 @@ b)
 
 Beschränkt der Inhaber zu irgendeinem Zeitpunkt innerhalb des nach
 Absatz 2 massgeblichen Zeitraums des Aufschubs die internationale Eintragung hinsichtlich aller bestimmten Vertragsparteien auf ein oder mehrere
-gewerbliche Muster oder Modelle, die Gegenstand der internationalen Eintragung sind, so erfolgt keine Veröffentlichung des oder der anderen
-gewerblichen Muster und Modelle, die Gegenstand der internationalen Eintragung sind.
-9
+gewerbliche Muster oder Modelle, die Gegenstand der internationalen Ein9
 
 0.232.121.4
 
 Gewerblicher Rechtsschutz
 
+tragung sind, so erfolgt keine Veröffentlichung des oder der anderen
+gewerblichen Muster und Modelle, die Gegenstand der internationalen Eintragung sind.
 6) [Veröffentlichung und Vorlage von Abbildungen]
 a)
 
@@ -561,12 +566,13 @@ internationalen Eintragung ist, hat Anspruch auf dieselben Rechtsmittel wie
 der Inhaber eines gewerblichen Musters oder Modells, das Gegenstand eines
 Antrags auf Schutzerteilung nach dem geltenden Recht bei dem Amt ist, das
 die Mitteilung der Schutzverweigerung vorgenommen hat. Der Inhaber hat
-zumindest Anspruch auf folgende Rechtsmittel: Nachprüfung oder Überprüfung der Schutzverweigerung oder Beschwerde gegen die Schutzverweigerung.
 
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
 
 0.232.121.4
 
+zumindest Anspruch auf folgende Rechtsmittel: Nachprüfung oder Überprüfung der Schutzverweigerung oder Beschwerde gegen die Schutzverweigerung.
 4) [Zurücknahme der Schutzverweigerung] Jede Schutzverweigerung kann jederzeit
 vom Amt, das die Mitteilung hierüber vorgenommen hat, ganz oder teilweise
 zurückgenommen werden.
@@ -579,11 +585,12 @@ oder Modells
 zum Zeitpunkt ihres Beitritts zu diesem Abkommen verlangt, dass für Muster oder
 Modelle, die Gegenstand derselben Anmeldung sind, eine Einheitlichkeit des Musters oder Modells, eine einheitliche Herstellung oder eine einheitliche Nutzung
 gewährleistet ist, oder verlangt, dass die Muster oder Modelle, die Gegenstand
-derselben Anmeldung sind, zu derselben Serie oder Zusammensetzung von Gegenständen gehören, oder verlangt, dass nur ein einziges gesondertes und klar zu unterscheidendes Muster oder Modell in einer einzigen Anmeldung beansprucht werden
-kann, so kann die Vertragspartei den Generaldirektor in einer entsprechenden Notifikation hiervon unterrichten. Eine solche Notifikation hat jedoch keine Auswirkung
-auf das Recht des Anmelders, mehr als ein gewerbliches Muster oder Modell in
-Übereinstimmung mit Artikel 5 Absatz 4 in eine internationale Anmeldung aufzunehmen, selbst wenn die Vertragspartei, die die Erklärung abgegeben hat, in der
-Anmeldung bestimmt wird.
+derselben Anmeldung sind, zu derselben Serie oder Zusammensetzung von Gegenständen gehören, oder verlangt, dass nur ein einziges gesondertes und klar zu
+unterscheidendes Muster oder Modell in einer einzigen Anmeldung beansprucht
+werden kann, so kann die Vertragspartei den Generaldirektor in einer entsprechenden Notifikation hiervon unterrichten. Eine solche Notifikation hat jedoch keine
+Auswirkung auf das Recht des Anmelders, mehr als ein gewerbliches Muster oder
+Modell in Übereinstimmung mit Artikel 5 Absatz 4 in eine internationale Anmeldung aufzunehmen, selbst wenn die Vertragspartei, die die Erklärung abgegeben hat,
+in der Anmeldung bestimmt wird.
 2) [Wirkung der Erklärung] Eine solche Erklärung berechtigt das Amt der Vertragspartei, die sie abgegeben hat, die Wirkungen der internationalen Eintragung
 nach Artikel 12 Absatz 1 bis zur Erfüllung der Erfordernisse, die von dieser Vertragspartei mitgeteilt worden sind, zu verweigern.
 3) [Weitere bei Teilung der Eintragung zahlbare Gebühren] Wird eine internationale Eintragung nach einer Mitteilung der Schutzverweigerung gemäss Absatz 2 vor
@@ -594,26 +601,27 @@ Art. 14
 Wirkungen der internationalen Eintragung
 
 1) [Wirkung wie bei einer Anmeldung nach geltendem Recht] Vom Zeitpunkt der
-internationalen Registrierung an hat die internationale Eintragung zumindest dieselbe Wirkung für jede bestimmte Vertragspartei wie ein nach dem Recht dieser Vertragspartei vorschriftsmässig eingereichtes Gesuch um Schutzerteilung für ein
+internationalen Registrierung an hat die internationale Eintragung zumindest dieselbe Wirkung für jede bestimmte Vertragspartei wie ein nach dem Recht dieser
+Vertragspartei vorschriftsmässig eingereichtes Gesuch um Schutzerteilung für ein
 gewerbliches Muster oder Modell.
 2) [Identische Wirkung wie bei Schutzerteilung nach dem anwendbaren Recht]
 a)
 
-Für jede Vertragspartei, deren Amt keine Mitteilung der Schutzverweigerung in Übereinstimmung mit Artikel 12 vorgenommen hat, hat die internationale Eintragung spätestens mit Ablauf der zulässigen Frist für die Mitteilung der Schutzverweigerung oder, falls eine Vertragspartei eine entsprechende Erklärung nach der Ausführungsordnung abgegeben hat, spätestens
-11
+Für jede Vertragspartei, deren Amt keine Mitteilung der Schutzverweigerung in Übereinstimmung mit Artikel 12 vorgenommen hat, hat die interna11
 
 0.232.121.4
 
 Gewerblicher Rechtsschutz
 
+tionale Eintragung spätestens mit Ablauf der zulässigen Frist für die Mitteilung der Schutzverweigerung oder, falls eine Vertragspartei eine entsprechende Erklärung nach der Ausführungsordnung abgegeben hat, spätestens
 mit dem in der Erklärung angegebenen Zeitpunkt dieselbe Wirkung wie ein
 Schutzrecht, das nach dem Recht der Vertragspartei für ein gewerbliches
 Muster oder Modell erteilt wird.
 b)
 
 Hat das Amt einer Vertragspartei eine Schutzverweigerung mitgeteilt und
-diese Schutzverweigerung dann nachträglich ganz oder teilweise zurückgenommen, so hat die internationale Eintragung, soweit die Schutzverweigerung zurückgenommen wurde, spätestens ab dem Zeitpunkt der Zurücknahme der Schutzverweigerung dieselbe Wirkung für diese Vertragspartei wie
-ein nach dem Recht dieser Vertragspartei erteiltes Schutzrecht für ein
+diese Schutzverweigerung dann nachträglich ganz oder teilweise zurückgenommen, so hat die internationale Eintragung, soweit die Schutzverweigerung zurückgenommen wurde, spätestens ab dem Zeitpunkt der Zurücknahme der Schutzverweigerung dieselbe Wirkung für diese Vertragspartei
+wie ein nach dem Recht dieser Vertragspartei erteiltes Schutzrecht für ein
 gewerbliches Muster oder Modell.
 
 c)
@@ -648,7 +656,15 @@ rechtzeitig die Möglichkeit zu geben, seine Rechte zu verteidigen.
 2) [Mitteilung der Ungültigkeit] Das Amt der Vertragspartei, auf deren Gebiet die
 Wirkungen der internationalen Eintragung für ungültig erklärt worden sind, benachrichtigt das Internationale Büro hiervon, falls es Kenntnis von der Ungültigerklärung
 erlangt hat.
+
+12
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
+
 Art. 16
+
+0.232.121.4
 
 Eintragung von Änderungen und sonstigen Angaben hinsichtlich
 internationaler Eintragungen
@@ -657,17 +673,11 @@ internationaler Eintragungen
 trägt, wie vorgeschrieben, folgende Angaben in das internationale Register ein:
 i)
 
-12
-
 jede Änderung des Inhabers der internationalen Eintragung hinsichtlich einer
 oder aller bestimmten Vertragsparteien und hinsichtlich einer oder aller
-
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
-0.232.121.4
-
 gewerblichen Muster und Modelle, die Gegenstand der internationalen Eintragung sind, sofern der neue Inhaber berechtigt ist, eine internationale
 Anmeldung nach Artikel 3 einzureichen;
+
 ii)
 
 jede Änderung des Namens oder der Anschrift des Inhabers,
@@ -696,9 +706,15 @@ Absatz 1 Ziffer i genannte Eintragung keine Wirkung innerhalb dieser Vertragspar
 oder Unterlagen noch nicht erhalten hat.
 3) [Gebühren] Für jede nach Absatz 1 vorgenommene Eintragung können Gebühren
 erhoben werden.
-4) [Veröffentlichung] Das Internationale Büro veröffentlicht einen Hinweis hinsichtlich jeder nach Absatz 1 vorgenommenen Eintragung. Es übermittelt dem Amt jeder
-der betroffenen Vertragsparteien eine Kopie der Veröffentlichung des Hinweises.
+4) [Veröffentlichung] Das Internationale Büro veröffentlicht einen Hinweis hinsichtlich jeder nach Absatz 1 vorgenommenen Eintragung. Es übermittelt dem Amt
+jeder der betroffenen Vertragsparteien eine Kopie der Veröffentlichung des Hinweises.
+
+13
+
+0.232.121.4
 Art. 17
+
+Gewerblicher Rechtsschutz
 
 Erste Schutzfrist sowie Verlängerung der internationalen Eintragung
 und Schutzdauer
@@ -709,13 +725,6 @@ internationalen Eintragung, vorgenommen.
 2) [Verlängerung der internationalen Eintragung] Die internationale Eintragung
 kann nach dem vorgeschriebenen Verfahren und vorbehaltlich der Zahlung der
 vorgeschriebenen Gebühren um weitere Zeiträume von fünf Jahren verlängert werden.
-
-13
-
-0.232.121.4
-
-Gewerblicher Rechtsschutz
-
 3) [Schutzdauer in bestimmten Vertragsparteien]
 a)
 
@@ -751,6 +760,11 @@ internationalen Eintragung Auszüge aus dem internationalen Register oder Inform
 gestellten Auszüge aus dem internationalen Register sind in jeder Vertragspartei
 vom Erfordernis der Beglaubigung freigestellt.
 
+14
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
+
 Kapitel II
 
 Verwaltungsbestimmungen
@@ -759,22 +773,18 @@ Art. 19
 
 Gemeinsames Amt mehrerer Staaten
 
+0.232.121.4
+
 1) [Notifikation eines gemeinsamen Amts] Haben mehrere Staaten, die beabsichtigen, Mitglied dieses Abkommens zu werden, ihre Landesgesetze über gewerbliche
 Muster und Modelle vereinheitlicht oder kommen mehrere Mitgliedstaaten dieses
 Abkommens überein, ihre Landesgesetze über gewerbliche Muster und Modelle zu
 vereinheitlichen, so können sie dem Generaldirektor notifizieren:
 i)
 
-14
-
 dass ein gemeinsames Amt an die Stelle des nationalen Amts jedes dieser
 Staaten tritt und
 
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
 ii)
-
-0.232.121.4
 
 dass die Gesamtheit ihrer Hoheitsgebiete, auf die die vereinheitlichten
 Gesetze Anwendung finden, für die Anwendung der Artikel 1, 3 bis 18 und
@@ -819,6 +829,12 @@ a)
 Die Vertragsparteien sind Mitglieder derselben Versammlung wie die Staaten, die durch Artikel 2 der Ergänzungsvereinbarung von 1967 gebunden
 sind.
 
+15
+
+0.232.121.4
+
+Gewerblicher Rechtsschutz
+
 b)
 
 Jedes Mitglied der Versammlung wird in der Versammlung durch einen
@@ -836,16 +852,7 @@ a)
 Die Versammlung
 i) behandelt alle Fragen betreffend die Erhaltung und die Entwicklung des
 Verbands sowie die Umsetzung dieses Abkommens;
-
-15
-
-0.232.121.4
-
-Gewerblicher Rechtsschutz
-
-ii)
-
-übt die Rechte aus und nimmt die Aufgaben wahr, die ihr nach diesem
+ii) übt die Rechte aus und nimmt die Aufgaben wahr, die ihr nach diesem
 Abkommen oder nach der Ergänzungsvereinbarung von 1967 ausdrücklich verliehen oder zugeteilt werden;
 iii) erteilt dem Generaldirektor Weisungen für die Vorbereitung der Revisionskonferenzen und beschließt die Einberufung jeder dieser Konferenzen;
 iv) ändert die Ausführungsordnung;
@@ -861,6 +868,7 @@ ix) bestimmt, vorbehaltlich Absatz 1 Buchstabe c, welche Staaten, zwischenstaatl
 ihren Sitzungen als Beobachter zugelassen werden;
 x) nimmt jede andere Handlung vor, die zur Erreichung der Ziele der Union geeignet ist und nimmt alle anderen Aufgaben wahr, die sich aus
 diesem Abkommen ergeben.
+
 b)
 
 Über Fragen, die auch für andere von der Organisation verwaltete Verbände
@@ -879,7 +887,14 @@ b)
 
 Ungeachtet des Buchstabens a kann die Versammlung Beschlüsse fassen,
 wenn während einer Tagung die Anzahl der vertretenen Mitglieder der Versammlung, bei denen es sich um Staaten mit Stimmrecht in einer bestimmten Angelegenheit handelt, zwar weniger als die Hälfte, aber mindestens ein
-Drittel der in dieser Angelegenheit stimmberechtigten Mitglieder der Versammlung, bei denen es sich um Staaten handelt, beträgt; jedoch werden
+Drittel der in dieser Angelegenheit stimmberechtigten Mitglieder der Ver-
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
+
+0.232.121.4
+
+sammlung, bei denen es sich um Staaten handelt, beträgt; jedoch werden
 diese Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Versammlung nur dann wirksam, wenn die nachfolgend aufgeführten Bedingungen erfüllt sind. Das internationale Büro benachrichtigt die Mitglieder
 der Versammlung, bei denen es sich um Staaten mit Stimmrecht in der
 genannten Angelegenheit handelt und die nicht vertreten waren, über diese
@@ -888,11 +903,6 @@ Zeitpunkt der Benachrichtigung an ihre Stimmabgabe oder Stimmenthaltung
 schriftlich bekannt zu geben. Entspricht nach Ablauf der Frist die Anzahl der
 Mitglieder, die auf diese Weise ihre Stimmabgabe oder Stimmenthaltung
 bekanntgegeben haben, mindestens der Anzahl der Mitglieder, die für die
-
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
-0.232.121.4
-
 Erreichung des Quorums während der Tagung gefehlt hatte, so werden die
 Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch
 vorhanden ist.
@@ -908,11 +918,9 @@ die Beschlussfassung über die fragliche Angelegenheit per Abstimmung. In
 einem solchen Fall
 i) verfügt jede Vertragspartei, bei der es sich um einen Staat handelt, über
 eine Stimme und stimmt nur in eigenem Namen ab;
-ii) kann jede Vertragspartei, bei der es sich um eine zwischenstaatliche
-Organisation handelt, für ihre Mitgliedstaaten abstimmen, wobei sie
-über eine der Anzahl ihrer Mitgliedstaaten, die Vertragsparteien dieses
-Abkommens sind, entsprechende Anzahl an Stimmen verfügt; zwischenstaatliche Organisationen können jedoch nicht an der Abstimmung teilnehmen, wenn einer ihrer Mitgliedstaaten sein Stimmrecht
-ausübt und umgekehrt.
+ii) kann jede Vertragspartei, bei der es sich um eine zwischenstaatliche Organisation handelt, für ihre Mitgliedstaaten abstimmen, wobei sie über
+eine der Anzahl ihrer Mitgliedstaaten, die Vertragsparteien dieses Abkommens sind, entsprechende Anzahl an Stimmen verfügt; zwischenstaatliche Organisationen können jedoch nicht an der Abstimmung teilnehmen, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt und
+umgekehrt.
 
 c)
 
@@ -935,6 +943,11 @@ a)
 Die Versammlung tritt nach Einberufung durch den Generaldirektor alle
 zwei Jahre einmal zu einer ordentlichen Tagung zusammen, und zwar, abgesehen von aussergewöhnlichen Fällen, zu derselben Zeit und an demselben
 Ort wie die Generalversammlung der Organisation.
+17
+
+0.232.121.4
+
+Gewerblicher Rechtsschutz
 
 b)
 
@@ -947,13 +960,7 @@ c)
 Die Tagesordnung jeder Tagung wird vom Generaldirektor vorbereitet.
 
 7) [Geschäftsordnung] Die Versammlung gibt sich eine Geschäftsordnung.
-
-17
-
-0.232.121.4
 Art. 22
-
-Gewerblicher Rechtsschutz
 
 Internationales Büro
 
@@ -1007,14 +1014,19 @@ Stimmrecht an den Beratungen der Revisionskonferenzen teil.
 
 6) [Andere Aufgaben] Das Internationale Büro nimmt alle anderen Aufgaben wahr,
 die ihm hinsichtlich dieses Abkommens übertragen werden.
+
+18
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
+
 Art. 23
+
+0.232.121.4
 
 Finanzen
 
 1) [Haushalt]
-
-18
-
 a)
 
 Die Union hat einen Haushaltsplan.
@@ -1024,17 +1036,10 @@ b)
 Der Haushaltsplan der Union umfasst die eigenen Einnahmen und Ausgaben
 der Union und dessen Beitrag zum Haushaltsplan der gemeinsamen Ausgaben der von der Organisation verwalteten Verbände.
 
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
 c)
 
-0.232.121.4
-
-Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht
-ausschliesslich der Union, sondern auch einem oder mehreren anderen von
-der Organisation verwalteten Verbänden zuzurechnen sind. Der Anteil der
-Union an diesen gemeinsamen Ausgaben entspricht dem Interesse, das der
-Verband an ihnen hat.
+Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht ausschliesslich der Union, sondern auch einem oder mehreren anderen von der
+Organisation verwalteten Verbänden zuzurechnen sind. Der Anteil der Union an diesen gemeinsamen Ausgaben entspricht dem Interesse, das der Verband an ihnen hat.
 
 2) [Abstimmung mit den Haushaltsplänen anderer Verbände] Der Haushaltsplan der
 Union wird unter Berücksichtigung der Notwendigkeit seiner Abstimmung mit den
@@ -1079,6 +1084,12 @@ Finanzvorschriften übernommen.
 Einnahmenüberschüsse und, wenn diese Einnahmenüberschüsse nicht genügen,
 durch eine einmalige Zahlung jedes Verbandsmitglieds gebildet wird. Reicht der
 Fonds nicht mehr aus, so beschliesst die Versammlung seine Erhöhung. Dieses
+19
+
+0.232.121.4
+
+Gewerblicher Rechtsschutz
+
 Verhältnis und die Zahlungsbedingungen werden von der Konferenz auf Vorschlag
 des Generaldirektors festgesetzt.
 6) [Vorschüsse des Gastgeberstaates]
@@ -1086,14 +1097,9 @@ a)
 
 Das Abkommen über den Sitz, das mit dem Staat geschlossen wird, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses Land
 Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die
-Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt
-19
+Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
+diesem Staat und der Organisation.
 
-0.232.121.4
-
-Gewerblicher Rechtsschutz
-
-werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen diesem Staat und der Organisation.
 b)
 
 Der unter Buchstabe a bezeichnete Staat und die Organisation sind berechtigt, die Verpflichtung zur Gewährung von Vorschüssen durch schriftliche
@@ -1139,6 +1145,11 @@ zu unterstellen, ist eine Mehrheit von vier Fünfteln erforderlich.
 3) [Mangelnde Übereinstimmung zwischen diesem Abkommen und der Ausführungsordnung] Im Falle mangelnder Übereinstimmung zwischen den Bestimmungen
 diese Abkommens und den Regeln der Ausführungsordnung haben die Bestimmungen des Abkommens Vorrang.
 
+20
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
+
 Kapitel III
 
 Revision und Änderung
@@ -1147,14 +1158,9 @@ Art. 25
 
 Revision dieses Abkommens
 
-1) [Revisionskonferenzen] Dieses Abkommen kann von einer Konferenz der Vertragsstaaten revidiert werden.
-
-20
-
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
 0.232.121.4
 
+1) [Revisionskonferenzen] Dieses Abkommen kann von einer Konferenz der Vertragsstaaten revidiert werden.
 2) [Revision oder Änderung bestimmter Artikel] Artikel 21, 22, 23 und 26 können
 entweder durch eine Revisionskonferenz oder nach den Bestimmungen des Artikels 26 durch die Versammlung geändert werden.
 Art. 26
@@ -1199,6 +1205,12 @@ Jede Änderung, die in Übereinstimmung mit den Bestimmungen dieses
 Absatzes in Kraft tritt, bindet alle Staaten und zwischenstaatlichen Organisationen, die im Zeitpunkt des Inkrafttretens der Änderung Vertragsparteien
 sind oder später werden.
 
+21
+
+0.232.121.4
+
+Gewerblicher Rechtsschutz
+
 Kapitel IV
 
 Schlussbestimmungen
@@ -1208,13 +1220,6 @@ Art. 27
 Voraussetzung um Mitglied dieses Abkommens zu werden
 
 1) [Voraussetzungen] Vorbehaltlich der Absätze 2 und 3 und des Artikels 28 können dieses Abkommen unterzeichnen und Vertragspartei dieses Abkommens werden:
-
-21
-
-0.232.121.4
-
-Gewerblicher Rechtsschutz
-
 i)
 
 jeder Mitgliedstaat der Organisation;
@@ -1269,16 +1274,17 @@ in der zur Bedingung gemacht wird, dass die Urkunde erst dann als hinterlegt gil
 Urkunden eines anderen Staats und einer zwischenstaatlichen Organisation,
 die namentlich genannt und zum Beitritt zu diesem Abkommen berechtigt
 sind, ebenfalls hinterlegt sind. Die Urkunde, die eine derartige Erklärung
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
+
+0.232.121.4
+
 enthält oder der eine derartige Erklärung beigefügt ist, gilt als an dem Tag
 hinterlegt, an dem die in der Erklärung genannte Bedingung erfüllt ist. Enthält eine in der Erklärung bezeichnete Urkunde jedoch selbst eine Erklärung
 dieser Art oder ist dieser Urkunde selbst eine Erklärung dieser Art beigefügt,
 so gilt diese Urkunde als an dem Tag hinterlegt, an dem die in der letzteren
 Erklärung genannte Bedingung erfüllt ist.
-
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
-0.232.121.4
-
 e)
 
 Jede nach Buchstabe d abgegebene Erklärung kann jederzeit ganz oder teilweise zurückgenommen werden. Eine Rücknahme wird an dem Tag wirksam, an dem die Notifikation der Rücknahme beim Generaldirektor eingeht.
@@ -1326,7 +1332,13 @@ Art. 29
 Verbot von Vorbehalten
 
 Vorbehalte zu diesem Abkommen sind nicht gestattet.
+
+23
+
+0.232.121.4
 Art. 30
+
+Gewerblicher Rechtsschutz
 
 Erklärungen der Vertragsparteien
 
@@ -1338,21 +1350,15 @@ i)
 
 zum Zeitpunkt der Hinterlegung der in Artikel 27 Absatz 2 genannten
 Urkunde, wobei sie in diesem Fall an dem Tag wirksam wird, an dem der
-
-23
-
-0.232.121.4
-
-Gewerblicher Rechtsschutz
-
 Staat oder die zwischenstaatliche Organisation, die die Erklärung abgegeben
 hat, an dieses Abkommen gebunden wird, oder
+
 ii)
 
 nach der Hinterlegung einer in Artikel 27 Absatz 2 genannten Urkunde,
 wobei sie in diesem Fall drei Monate nach dem Tag ihres Eingangs dem
-Generaldirektor oder zu einem späteren in der Erklärung angegebenen Zeitpunkt wirksam wird; sie findet jedoch nur Anwendung auf eine internationale Eintragung, bei der das Datum der internationalen Eintragung das Datum
-des Tages des Wirksamwerdens der Erklärung oder ein späteres Datum ist.
+Generaldirektor oder zu einem späteren in der Erklärung angegebenen Zeitpunkt wirksam wird; sie findet jedoch nur Anwendung auf eine internationale Eintragung, bei der das Datum der internationalen Eintragung das
+Datum des Tages des Wirksamwerdens der Erklärung oder ein späteres Datum ist.
 
 2) [Erklärungen von Staaten mit einem gemeinsamen Amt] Unbeschadet des Absatzes 1 wird eine in Absatz 1 genannte Erklärung, die von einem Staat abgegeben
 wurde, der zusammen mit einem anderen Staat oder mit anderen Staaten dem Generaldirektor nach Artikel 19 Absatz 1 notifiziert hat, dass ein gemeinsames Amt an
@@ -1376,13 +1382,19 @@ Beziehungen verpflichtet, die Bestimmungen in der Fassung von 1934 oder der
 Fassung von 1960 anzuwenden, wenn die Muster oder Modelle beim Internationalen
 Büro vor dem Zeitpunkt hinterlegt worden sind, an dem dieses Abkommen für die
 gegenseitigen Beziehungen verbindlich geworden ist.
+
+24
+
+Internationale Eintragung gewerblicher Muster und Modelle.
+Genfer Akte
+
+0.232.121.4
+
 2) [Beziehungen zwischen Staaten, die gleichzeitig diesem Abkommen und dem
 Abkommen in den Fassungen von 1934 oder 1960 angehören und Staaten, die dem
 Abkommen in den Fassungen von 1934 oder 1960 und nicht diesem Abkommen
 angehören]
 a)
-
-24
 
 Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen in der
 Fassung von 1934 angehört, ist in seinen Beziehungen zu Staaten, die nur
@@ -1390,19 +1402,16 @@ dem Abkommen in der Fassung von 1934 angehören, aber weder diesem
 Abkommen noch dem Abkommen in der Fassung von 1960, weiterhin an
 die Bestimmungen des Abkommens von 1934 gebunden.
 
-Internationale Eintragung gewerblicher Muster und Modelle Genfer Akte
-
 b)
-
-Art. 32
-
-0.232.121.4
 
 Jeder Staat, der gleichzeitig diesem Abkommen und dem Abkommen in der
 Fassung von 1960 angehört, ist in seinen Beziehungen zu Staaten, die nur
 dem Abkommen in der Fassung von 1960 und nicht diesem Abkommen
 angehören, weiterhin an die Bestimmungen des Abkommens von 1960
 gebunden.
+
+Art. 32
+
 Kündigung dieses Abkommens
 
 1) [Notifikation] Jede Vertragspartei kann dieses Abkommen durch eine an den
@@ -1442,78 +1451,97 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 2. Mai 200711
+Geltungsbereich am 7. Oktober 200811
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Inkrafttreten
-
 Ägypten
-Albanien
-Armenien
-Botsuana
-Estland
-Frankreich
-Georgien
-Island
-Kirgisistan
-Kroatien
-Lettland
-Liechtenstein*
-Mazedonien
-Moldau*
-Namibia
-Rumänien
-Schweiz
-Singapur
-Slowenien
-Spanien*
-Türkei
-Ukraine
-Ungarn
-
 27. Mai
 2004 B
+Albanien
 19. Februar
 2007 B
+Armenien
 13. April
 2007 B
+Botsuana
 5. September 2006 B
+Bulgarien
+7. Juli
+2008
+Estland
 21. März
 2002
+Europäische Gemeinschaft
+24. September 2007 B
+Frankreich
 18. Dezember 2006
+Georgien
 6. Mai
 2003
+Ghana
+16. Juni
+2008 B
+Island
 6. Juli
 2001 B
+Kirgisistan
 17. Februar
 2003 B
+Kroatien
 12. Januar
 2004
+Lettland
 26. April
 2005
+Liechtenstein*
 11. August
 2003 B
+Litauen
+26. Juni
+2008 B
+Mazedonien
 22. Dezember 2005 B
+Moldau*
 19. Dezember 2001
+Mongolei
+19. Oktober
+2007 B
+Namibia
 31. März
 2004 B
+Organisation africaine de la proprié- 16. Juni
+2008 B
+té intellectuelle (OAPI)
+Rumänien
 11. Mai
 2001
+Schweiz
 11. September 2002
+Singapur
 17. Januar
 2005 B
+Slowenien
 8. Mai
 2002
+Spanien*
 23. September 2003
+Syrien
+7. Februar
+2008 B
+Türkei
 1. Oktober
 2004
+Ukraine
 28. Mai
 2002 B
+Ungarn
 1. Februar
 2004
+
+Inkrafttreten
 
 27. August
 2004
@@ -1522,10 +1550,15 @@ Ungarn
 13. Juli
 2007
 5. Dezember 2006
+7. Oktober
+2008
 23. Dezember 2003
+1. Januar
+2008
 18. März
 2007
 23. Dezember 2003
+16. September 2008
 23. Dezember 2003
 23. Dezember 2003
 12. April
@@ -1533,17 +1566,23 @@ Ungarn
 26. Juli
 2005
 23. Dezember 2003
+26. September 2008
 22. März
 2006
 23. Dezember 2003
+19. Januar
+2008
 30. Juni
 2004
+16. September 2008
 23. Dezember 2003
 23. Dezember 2003
 17. April
 2005
 23. Dezember 2003
 23. Dezember 2003
+7. Mai
+2008
 1. Januar
 2005
 23. Dezember 2003
@@ -1555,12 +1594,11 @@ Ungarn
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
-Eigentum: http://www.wipo.org/treaties/documents/french/pdf/h-lahaye.pdf gesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Eigentum: http://www.wipo.int/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 11
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 26
