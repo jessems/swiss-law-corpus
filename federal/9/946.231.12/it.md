@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2008-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20080610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20080610-it-pdf-a.pdf"
+version: "2008-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20080715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20080715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 10 giugno 2008)
+del 22 giugno 2005 (Stato 15 luglio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
-in esecuzione delle risoluzioni 1493 (2003) e 1596 (2005)2 del Consiglio di
-sicurezza delle Nazioni Unite,
+visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
+in esecuzione delle risoluzioni 1493 (2003), 1596 (2005) e 1807 (2008)2
+del Consiglio di sicurezza delle Nazioni Unite,3
 ordina:
 
 Sezione 1: Misure coercitive
@@ -39,47 +39,51 @@ assistenza, compresi il finanziamento e l’assistenza finanziaria, connessi con
 fornitura, la produzione, la manutenzione o l’utilizzazione del materiale d’armamento
 di cui al capoverso 1 nonché con attività militari nella Repubblica democratica del
 Congo.
-3 La Segreteria di Stato dell’economia (SECO)3 può, d’intesa con i competenti uffici
+3 Sono esclusi dai divieti elencati nei capoversi 1 e 2:
 
-del Dipartimento federale degli affari esteri (DFAE), autorizzare deroghe ai divieti di
-cui ai capoversi 1 e 2 per:
 a.
 
-l’utilizzazione esclusiva da parte della missione delle Nazioni Unite nella
-Repubblica democratica del Congo (MONUC);
+la fornitura di beni e servizi destinati alla missione dell’Organizzazione delle
+Nazioni Unite nella Repubblica democratica del Congo (MONUC);
 
 b.
 
-la fornitura di materiale militare non letale esclusivamente destinato a scopi
-umanitari o di protezione;
+la fornitura di materiale militare non letale destinato esclusivamente a scopi
+umanitari o di protezione, nonché l’assistenza tecnica e la formazione con
+essa connesse;
+
+c.
+
+la fornitura di beni e servizi per organi statali della Repubblica democratica
+del Congo;
 
 RU 2005 2551
 1
 RS 946.231
 2
-www.un.org/documents/scres.htm
+S/RES/1493 (2003), S/RES/1596 (2005) e S/RES/1807 (2008); consultabile al
+seguente indirizzo Internet dell’ONU: www.un.org/documents/scres.htm
 3
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
+(RU 2008 3185).
 
 1
 
 946.231.12
-c.
+d.
 
 Commercio con l'estero
 
-l’utilizzazione esclusiva da parte di unità dell’esercito e della polizia della
-Repubblica democratica del Congo che hanno portato a termine il processo
-della loro integrazione; le forniture sono destinate esclusivamente alle località
-designate dal Governo d’unità nazionale e di transizione d’intesa con la
-MONUC e sono notificate preliminarmente al competente comitato ONU per
-le sanzioni.
+l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti
+antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni Unite
+e della Svizzera, dei rappresentanti dei mass media e del personale umanitario.4
 
-4 Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei
+3bis La fornitura di beni e servizi di cui al capoverso 3 lettere b e c deve essere noti-
 
-beni a duplice impiego e della legge federale del 13 dicembre 19965 sul materiale
+ficata alla Segreteria di Stato dell'economia (SECO) con almeno 30 giorni di anticipo.5
+4 Sono fatte salve le disposizioni della legge del 13 dicembre 19966 sul controllo dei
+
+beni a duplice impiego e della legge federale del 13 dicembre 19967 sul materiale
 bellico.
 Art. 2
 
@@ -91,10 +95,12 @@ fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bl
 2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
 
 sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
-3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle
+3 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del
 
-finanze, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche
-bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
+Dipartimento federale delle finanze, la SECO può eccezionalmente autorizzare
+prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la
+liberazione delle risorse economiche bloccate per tutelare interessi svizzeri o per
+prevenire casi di rigore.
 Art. 3
 
 Definizioni
@@ -103,6 +109,8 @@ Nella presente ordinanza si intende per:
 
 4
 5
+6
+7
 
 2
 
@@ -121,20 +129,24 @@ blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
 istituti finanziari.
 
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
+(RU 2008 3185).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
+(RU 2008 3185).
+RS 946.202
+RS 514.51
+
+Provvedimenti nei confronti del Congo
+
+946.231.12
+
 c.
 
 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
 
-RS 946.202
-RS 514.51
-
-Provvedimenti nei confronti del Congo
-
 d.
-
-946.231.12
 
 blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
@@ -158,6 +170,10 @@ Art. 5
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+
+Conformemente alla risoluzione 1807 (2008) essa notifica in via preliminare al
+Comitato competente del Consiglio di sicurezza dell’ONU la fornitura di beni e
+servizi di cui all’articolo 1 capoverso 3 lettere b e c.8
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
 transito di cui all’articolo 4.
@@ -178,7 +194,18 @@ indugio alla SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
+
+8
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
+(RU 2008 3185).
+
+3
+
+946.231.12
 Art. 7
+
+Commercio con l'estero
 
 Disposizioni penali
 
@@ -194,19 +221,13 @@ all’articolo 10 LEmb.
 
 SECO; esso può ordinare sequestri o confische.
 
-3
-
-946.231.12
-
 Sezione 3: Entrata in vigore
 Art. 8
 La presente ordinanza entra in vigore il 23 giugno 2005.
 
 4
 
-Commercio con l'estero
-
-6
+9
 
 Frank Kakolele
 
@@ -253,7 +274,7 @@ GIUSTIFICAZIONE
 
 5
 
-Allegato6
+Allegato9
 (art. 2 cpv. 1 e 4 cpv. 1)
 
 946.231.12
