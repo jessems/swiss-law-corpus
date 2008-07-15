@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20061108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20061108-de-pdf-a.pdf"
+version: "2008-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20080716/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20080716-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. März 19652
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965
 In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 3. Januar 2007)
+(Stand am 16. Juli 2008)
 
 Art. I
 1. Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Schiedssprüchen anzuwenden, die in Rechtsstreitigkeiten zwischen natürlichen oder juristischen Personen in dem Hoheitsgebiet eines anderen Staates als desjenigen ergangen
@@ -289,12 +289,15 @@ Vereinten Nationen hinterlegt.
 Anerkennung und Vollstreckung ausländischer Schiedssprüche –
 Übereinkommen von New York
 
-Geltungsbereich am 8. November 20066
+Geltungsbereich am 16. Juli 20086
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan*
 Ägypten
@@ -304,7 +307,8 @@ Antigua und Barbuda*
 Argentinien*
 Armenien*
 Aserbaidschan
-Australien
+Australien*
+Bahamas
 Bahrain*
 Bangladesch
 Barbados*
@@ -323,7 +327,7 @@ China*
 Hongkong
 Macau
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Dänemark*
 Färöer
 Grönland
@@ -332,412 +336,359 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
-El Salvador
-Estland
 
-30. November
+30. November 2004 B
 9. März
+1959 B
 27. Juni
+2001 B
 7. Februar
+1989 B
 2. Februar
+1989 B
 14. März
-29. Dezember
+1989
+29. Dezember 1997 B
 29. Februar
+2000 B
 26. März
+1975 B
+20. Dezember 2006 B
 6. April
+1988 B
 6. Mai
+1992 B
 16. März
-15. November
+1993 B
+15. November 1960
 18. August
+1975
 16. Mai
+1974 B
 28. April
-1. September
-20. Dezember
+1995 B
+1. September 1993 N
+20. Dezember 1971 B
 7. Juni
+2002 B
 25. Juli
+1996 B
 10. Oktober
+1961
 23. März
-4. September
+1987 B
+4. September 1975 B
 22. Januar
+1987
 6. Juni
+1997
 19. Juli
+2005
 26. Oktober
+1987
 1. Februar
-22. Dezember
-12. November
-12. November
+1991 B
+22. Dezember 1972 B
+12. November 1975 B
+12. November 1975 B
 30. Juni
+1961
 28. Oktober
+1988 B
 11. April
+2002 B
 14. Juni
+1983 N
 3. Januar
-26. Februar
-30. August
+1962
+
+28. Februar
+2005
+7. Juni
+1959
+25. September 2001
+8. Mai
+1989
+3. Mai
+1989
+12. Juni
+1989
+29. März
+1998
+29. Mai
+2000
+24. Juni
+1975
+20. März
+2007
+5. Juli
+1988
+4. August
+1992
+14. Juni
+1993
+13. Februar
+1961
+16. November 1975
+14. August
+1974
+27. Juli
+1995
+6. März
+1992
+19. März
+1972
+5. September 2002
+23. Oktober
+1996
+8. Januar
+1962
+21. Juni
+1987
+3. Dezember 1975
+22. April
+1987
+1. Juli
+1997
+19. Juli
+2005
+24. Januar
+1988
+2. Mai
+1991
+22. März
+1973
+10. Februar
+1976
+10. Februar
+1976
+28. September 1961
+26. Januar
+1989
+10. Juli
+2002
+27. Juni
+1977
+3. April
+1962
 
 6
 
-Inkrafttreten
-
-2004 B
-1959 B
-2001 B
-1989 B
-1989 B
-1989
-1997 B
-2000 B
-1975 B
-1988 B
-1992 B
-1993 B
-1960
-1975
-1974 B
-1995 B
-1993 N
-1971 B
-2002 B
-1996 B
-1961
-1987 B
-1975 B
-1987 B
-1997
-2005
-1987
-1991 B
-1972 B
-1975 B
-1975 B
-1961
-1988 B
-2002 B
-1983 N
-1962
-1998
-1993 B
-
-28. Februar
-7. Juni
-25. September
-8. Mai
-3. Mai
-12. Juni
-29. März
-29. Mai
-24. Juni
-5. Juli
-4. August
-14. Juni
-13. Februar
-16. November
-14. August
-27. Juli
-6. März
-19. März
-5. September
-23. Oktober
-8. Januar
-21. Juni
-3. Dezember
-22. April
-1. Juli
-19. Juli
-24. Januar
-2. Mai
-22. März
-10. Februar
-10. Februar
-28. September
-26. Januar
-10. Juli
-27. Juni
-3. April
-27. Mai
-28. November
-
-2005
-1959
-2001
-1989
-1989
-1989
-1998
-2000
-1975
-1988
-1992
-1993
-1961
-1975
-1974
-1995
-1992
-1972
-2002
-1996
-1962
-1987
-1975
-1987
-1997
-2005
-1988
-1991
-1973
-1976
-1976
-1961
-1989
-2002
-1977
-1962
-1998
-1993
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 7
 
 0.277.12
 
-Zivilrechtspflege
-
 Vertragsstaaten
+
+Zivilrechtspflege
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+El Salvador
+26. Februar
+1998
+Estland
+30. August
+1993 B
 Finnland
+19. Januar
+1962
 Frankreich*
-Alle Hoheitsgebiete der
-Französischen Republik
+26. Juni
+1959
+Alle Hoheitsgebiete der Französi26. Juni
+1959
+schen Republik
+Gabun
+15. Dezember 2006 B
 Georgien
+2. Juni
+1994 B
 Ghana
+9. April
+1968 B
 Griechenland*
+16. Juli
+1962 B
 Guatemala*
+21. März
+1984 B
 Guinea
+23. Januar
+1991 B
 Haiti
+5. Dezember 1983 B
 Heiliger Stuhl*
+14. Mai
+1975 B
 Honduras
+3. Oktober
+2000 B
 Indien*
+13. Juli
+1960
 Indonesien*
+7. Oktober
+1981 B
 Iran*
+15. Oktober
+2001 B
+12. Mai
+1981 B
 Irland*
 Island
+24. Januar
+2002 B
 Israel
+5. Januar
+1959
 Italien
+31. Januar
+1969 B
 Jamaika*
+10. Juli
+2002 B
 Japan*
+20. Juni
+1961 B
 Jordanien*
+15. November 1979
 Kambodscha
+5. Januar
+1960 B
 Kamerun
+19. Februar
+1988 B
 Kanada*
+12. Mai
+1986 B
 Kasachstan
+20. November 1995 B
 Katar
+30. Dezember 2002 B
 Kenia*
+10. Februar
+1989 B
 Kirgisistan
+18. Dezember 1996 B
 Kolumbien
+25. September 1979 B
 Korea (Süd-)*
+8. Februar
+1973 B
 Kroatien
+26. Juli
+1993 N
 Kuba*
+30. Dezember 1974 B
+28. April
+1978 B
 Kuwait*
 Laos
-Lesotho
-Lettland
-Libanon*
-Liberia
-Litauen*
-Luxemburg*
-Madagaskar*
-Malaysia*
-Mali
-
-19. Januar
-26. Juni
-
-1962
-1959
-
-19. April
-24. September
-
-1962
-1959
-
-26. Juni
-2. Juni
-9. April
-16. Juli
-21. März
-23. Januar
-5. Dezember
-14. Mai
-3. Oktober
-13. Juli
-7. Oktober
-15. Oktober
-12. Mai
-24. Januar
-5. Januar
-31. Januar
-10. Juli
-20. Juni
-15. November
-5. Januar
-19. Februar
-12. Mai
-20. November
-30. Dezember
-10. Februar
-18. Dezember
-25. September
-8. Februar
-26. Juli
-30. Dezember
-28. April
 17. Juni
+1998 B
+Lesotho
 13. Juni
+1989 B
+Lettland
 14. April
-11. August
-16. September
-14. März
-9. September
-16. Juli
-5. November
-8. September
-
-1959
-1994 B
-1968 B
-1962 B
-1984 B
-1991 B
-1983 B
-1975 B
-2000 B
-1960
-1981 B
-2001 B
-1981 B
-2002 B
-1959
-1969 B
-2002 B
-1961 B
-1979
-1960 B
-1988 B
-1986 B
-1995 B
-2002 B
-1989 B
-1996 B
-1979 B
-1973 B
-1993 N
-1974 B
-1978 B
-1998 B
-1989 B
 1992 B
+Libanon*
+11. August
 1998 B
-2005 B
+Liberia
+16. September 2005 B
+Litauen*
+14. März
 1995 B
-1983
-1962 B
-1985 B
-1994 B
-
-24. September
-31. August
-8. Juli
-14. Oktober
-19. Juni
-23. April
-4. März
-12. August
-1. Januar
-11. Oktober
-5. Januar
-13. Januar
-10. August
-24. April
-7. Juni
-1. Mai
-8. Oktober
-18. September
-13. Februar
-4. April
-19. Mai
-10. August
-18. Februar
-30. März
-11. Mai
-18. März
-24. Dezember
-9. Mai
-8. Oktober
-30. März
-27. Juli
-15. September
-11. September
-13. Juli
-9. November
-15. Dezember
-12. Juni
-8. Dezember
-14. Oktober
-3. Februar
-7. Dezember
-
-1959
-1994
-1968
-1962
-1984
-1991
-1984
-1975
-2001
-1960
-1982
-2002
-1981
-2002
-1959
-1969
-2002
-1961
-1980
-1960
-1988
-1986
-1996
-2003
-1989
-1997
-1979
-1973
-1991
-1975
-1978
-1998
-1989
-1992
-1998
-2005
-1995
-1983
-1962
-1986
-1994
-
+Luxemburg*
+9. September 1983
 8
 
 Inkrafttreten
+
+27. Mai
+1998
+28. November 1993
+19. April
+1962
+24. September 1959
+24. September 1959
+15. März
+2007
+31. August
+1994
+8. Juli
+1968
+14. Oktober
+1962
+19. Juni
+1984
+23. April
+1991
+4. März
+1984
+12. August
+1975
+1. Januar
+2001
+11. Oktober
+1960
+5. Januar
+1982
+13. Januar
+2002
+10. August
+1981
+24. April
+2002
+7. Juni
+1959
+1. Mai
+1969
+8. Oktober
+2002
+18. September 1961
+13. Februar
+1980
+4. April
+1960
+19. Mai
+1988
+10. August
+1986
+18. Februar
+1996
+30. März
+2003
+11. Mai
+1989
+18. März
+1997
+24. Dezember 1979
+9. Mai
+1973
+8. Oktober
+1991
+30. März
+1975
+27. Juli
+1978
+15. September 1998
+11. September 1989
+13. Juli
+1992
+9. November 1998
+15. Dezember 2005
+12. Juni
+1995
+8. Dezember 1983
 
 0.277.12
 
@@ -748,10 +699,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Madagaskar*
+Malaysia*
+Mali
 Malta*
 Marokko*
+Marshallinseln
 Mauretanien
 Mauritius*
 Mazedonien
@@ -789,369 +747,334 @@ Schweiz
 Senegal
 Serbien*
 Simbabwe
-Singapur*
-Slowakei
-Slowenien*
-Spanien
 
+16. Juli
+1962 B
+5. November 1985 B
+8. September 1994 B
 22. Juni
-12. Februar
-30. Januar
-19. Juni
-10. März
-14. April
-18. September
-2. Juni
-24. Oktober
-23. Oktober
-11. Juni
-4. März
-6. Januar
-24. September
-24. April
-24. April
-24. April
-14. Oktober
-17. März
-14. März
-25. Februar
-2. Mai
-14. Juli
-10. Oktober
-8. Oktober
-7. Juli
-6. Juli
-3. Oktober
-18. Oktober
-13. September
-24. August
-14. März
-17. Mai
-19. April
-28. Januar
-1. Juni
-17. Oktober
-12. März
-29. September
-21. August
-28. Mai
-6. Juli
-12. Mai
-
-Inkrafttreten
-
 2000 B
+12. Februar
 1959 B
+21. Dezember 2006 B
+30. Januar
 1997 B
+19. Juni
 1996 B
+10. März
 1994 N
+14. April
 1971 B
-1998 B
-1982
-1994 B
-2006 N
-1998 B
-1998 B
-1983 B
-2003 B
-1964
-1964
-1964
-1964 B
-1970 B
-1961 B
-1999 B
-1961 B
-2005
-1984 B
-1997 B
-1988 B
-1967
-1961
-1994 B
-1961 B
-1960
-2002 B
-1979 B
-1994 B
-1972
-1965
-1994 B
-2001 N
-1994 B
-1986 B
-1993 N
-1992 N
-1977 B
-
-20. September
-7. Juni
-30. April
-17. September
-17. September
-13. Juli
-17. Dezember
-31. August
-22. Januar
-3. Juni
-9. September
+18. September 1998 B
 2. Juni
-6. April
-23. Dezember
-23. Juli
-23. Juni
-23. Juli
-12. Januar
-15. Juni
-12. Juni
-26. Mai
-31. Juli
-12. Oktober
-8. Januar
-6. Januar
-5. Oktober
-4. Oktober
-1. Januar
-16. Januar
-12. Dezember
-22. November
-12. Juni
-15. August
-18. Juli
-27. April
-30. August
-15. Januar
-27. April
-28. Dezember
-19. November
-1. Januar
-25. Juni
-10. August
-
-2000
-1959
-1997
-1996
-1991
-1971
-1998
 1982
-1995
-2006
-1998
-1998
-1983
-2003
+24. Oktober
+1994 B
+23. Oktober
+2006 N
+11. Juni
+1998 B
+4. März
+1998 B
+6. Januar
+1983 B
+24. September 2003 B
+24. April
 1964
+24. April
 1964
+24. April
 1964
-1965
-1970
-1961
-1999
-1961
+14. Oktober
+1964 B
+17. März
+1970 B
+14. März
+1961 B
+25. Februar
+1999 B
+2. Mai
+1961 B
+14. Juli
 2005
-1985
-1998
-1988
+10. Oktober
+1984 B
+8. Oktober
+1997 B
+7. Juli
+1988 B
+6. Juli
 1967
-1962
-1995
+3. Oktober
 1961
+18. Oktober
+1994 B
+13. September 1961 B
+24. August
 1960
-2002
-1979
-1994
+14. März
+2002 B
+17. Mai
+1979 B
+19. April
+1994 B
+28. Januar
 1972
+1. Juni
 1965
-1995
-1992
-1994
+17. Oktober
+1994 B
+12. März
+2001 N
+29. September 1994 B
+
+14. Oktober
+1962
+3. Februar
 1986
-1993
-1991
-1977
+7. Dezember 1994
+20. September 2000
+7. Juni
+1959
+21. März
+2007
+30. April
+1997
+17. September 1996
+17. November 1991
+13. Juli
+1971
+17. Dezember 1998
+31. August
+1982
+22. Januar
+1995
+3. Juni
+2006
+9. September 1998
+2. Juni
+1998
+6. April
+1983
+23. Dezember 2003
+23. Juli
+1964
+23. Juni
+1964
+23. Juli
+1964
+12. Januar
+1965
+15. Juni
+1970
+12. Juni
+1961
+26. Mai
+1999
+31. Juli
+1961
+12. Oktober
+2005
+8. Januar
+1985
+6. Januar
+1998
+5. Oktober
+1988
+4. Oktober
+1967
+1. Januar
+1962
+16. Januar
+1995
+12. Dezember 1961
+22. November 1960
+12. Juni
+2002
+15. August
+1979
+18. Juli
+1994
+27. April
+1972
+30. August
+1965
+15. Januar
+1995
+27. April
+1992
+28. Dezember 1994
 9
 
 0.277.12
 
-Zivilrechtspflege
-
 Vertragsstaaten
+
+Zivilrechtspflege
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Singapur*
+21. August
+1986 B
+Slowakei*
+28. Mai
+1993 N
+Slowenien*
+6. Juli
+1992 N
+Spanien
+12. Mai
+1977 B
 Sri Lanka
-St. Vincent und die
-Grenadinen*
+9. April
+1962
+St. Vincent und die Grenadinen*
+12. September 2000 B
 Südafrika
+3. Mai
+1976 B
 Syrien
+9. März
+1959 B
 Tansania*
+13. Oktober
+1964 B
 Thailand
+21. Dezember 1959 B
+14. Februar
+1966 B
 Trinidad und Tobago*
 Tschechische Republik*
+30. September 1993 N
+17. Juli
+1967 B
 Tunesien*
 Türkei*
+2. Juli
+1992 B
 Uganda*
+12. Februar
+1992 B
+10. Oktober
+1960
 Ukraine*
 Ungarn*
-Uruguay
-Usbekistan
-Venezuela*
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Alle Gebiete, deren internationale Beziehungen von
-den Vereinigten Staaten
-wahrgenommen werden
-Vereinigtes Königreich*
-Bermudas*
-Gibraltar*
-Guernsey*
-Insel Man*
-Jersey
-Kaimaninseln*
-Vietnam*
-Zentralafrikanische Republik*
-Zypern*
-
-9. April
-
-1962
-
-8. Juli
-
-1962
-
-12. September
-3. Mai
-9. März
-13. Oktober
-21. Dezember
-14. Februar
-30. September
-17. Juli
-2. Juli
-12. Februar
-10. Oktober
 5. März
+1962 B
+Uruguay
 30. März
-7. Februar
-8. Februar
-21. August
-30. September
-
-2000 B
-1976 B
-1959 B
-1964 B
-1959 B
-1966 B
-1993 N
-1967 B
-1992 B
-1992 B
-1960
-1962 B
 1983 B
+Usbekistan
+7. Februar
 1996 B
+Venezuela*
+8. Februar
 1995 B
+Vereinigte Arabische Emirate
+21. August
 2006 B
-1970 B
-
-11. Dezember
-1. August
-7. Juni
-11. Januar
-20. März
-15. Mai
-1. Januar
-15. Oktober
-30. September
-12. Mai
-8. Januar
-3. Juni
-28. Juni
-7. Mai
-9. Mai
-19. November
-29. Dezember
-
-2000
-1976
-1959
-1965
-1960
-1966
-1993
-1967
-1992
-1992
-1961
-1962
-1983
-1996
-1995
-2006
-1970
-
-3. November
-24. September
-14. November
-24. September
+Vereinigte Staaten*
+30. September 1970 B
+Alle Gebiete, deren internationale
+Beziehungen von den Vereinigten
+Staaten wahrgenommen werden 3. November 1970 B
+Vereinigtes Königreich*
+24. September 1975 B
+Bermudas*
+14. November 1979 B
+Gibraltar*
+24. September 1975 B
+Guernsey*
 19. April
-22. Februar
-28. Mai
-26. November
-12. September
-15. Oktober
-29. Dezember
-
-1970 B
-1975 B
-1979 B
-1975 B
 1985 B
+Insel Man*
+22. Februar
 1979 B
-2002
-1980 B
-1995 B
-1962 B
-1980 B
-
-1. Februar
-23. Dezember
-12. Februar
-23. Dezember
-18. Juli
-23. Mai
+Jersey
 28. Mai
-24. Februar
-11. Dezember
-13. Januar
-29. März
-
-1971
-1975
-1980
-1975
-1985
-1979
 2002
-1981
-1995
-1963
-1981
-
+Kaimaninseln*
+26. November 1980 B
+Vietnam*
+12. September 1995 B
+Zentralafrikanische Republik*
+15. Oktober
+1962 B
+Zypern*
+29. Dezember 1980 B
 *
+**
 
 10
 
 Inkrafttreten
 
+19. November 1986
+1. Januar
+1993
+25. Juni
+1991
+10. August
+1977
+8. Juli
+1962
+11. Dezember 2000
+1. August
+1976
+7. Juni
+1959
+11. Januar
+1965
+20. März
+1960
+15. Mai
+1966
+1. Januar
+1993
+15. Oktober
+1967
+30. September 1992
+12. Mai
+1992
+8. Januar
+1961
+3. Juni
+1962
+28. Juni
+1983
+7. Mai
+1996
+9. Mai
+1995
+19. November 2006
+29. Dezember 1970
+1. Februar
+1971
+23. Dezember 1975
+12. Februar
+1980
+23. Dezember 1975
+18. Juli
+1985
+23. Mai
+1979
+28. Mai
+2002
+24. Februar
+1981
+11. Dezember 1995
+13. Januar
+1963
+29. März
+1981
+
 Vorbehalte und Erklärungen
 Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der
-Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://untreaty.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+bezogen werden.
