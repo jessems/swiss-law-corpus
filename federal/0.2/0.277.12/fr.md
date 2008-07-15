@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20061108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20061108-fr-pdf-a.pdf"
+version: "2008-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20080716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20080716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 mars 19651
 Instrument de ratification déposé par la Suisse le 1er juin 1965
 Entrée en vigueur pour la Suisse le 30 août 1965
 
-(Etat le 3 janvier 2007)
+(Etat le 16 juillet 2008)
 
 Art. I
 1. La présente Convention s’applique à la reconnaissance et à l’exécution des sentences arbitrales rendues sur le territoire d’un Etat autre que celui où la reconnaissance et l’exécution des sentences sont demandées, et issues de différends entre personnes physiques ou morales. Elle s’applique également aux sentences arbitrales qui
@@ -284,7 +284,7 @@ Reconnaissance et exécution des sentences arbitrales
 
 0.277.12
 
-Champ d’application le 8 novembre 20065
+Champ d’application le 16 juillet 20085
 Etats parties
 
 Ratification
@@ -306,6 +306,7 @@ Arménie*
 Australie
 Autriche
 Azerbaïdjan
+Bahamas
 Bahreïn*
 Bangladesh
 Barbade*
@@ -330,7 +331,6 @@ Chypre*
 Colombie
 Corée (Sud)*
 Costa Rica
-Côte d’Ivoire
 
 30 novembre 2004 A
 3 mai
@@ -354,6 +354,7 @@ Côte d’Ivoire
 1961 A
 29 février
 2000 A
+20 décembre 2006 A
 6 avril
 1988 A
 6 mai
@@ -396,8 +397,6 @@ Côte d’Ivoire
 1973 A
 26 octobre
 1987
-1er février
-1991 A
 
 28 février
 1er août
@@ -411,6 +410,7 @@ Côte d’Ivoire
 24 juin
 31 juillet
 29 mai
+20 mars
 5 juillet
 4 août
 14 juin
@@ -435,7 +435,6 @@ Côte d’Ivoire
 24 décembre
 9 mai
 24 janvier
-2 mai
 
 5
 
@@ -451,6 +450,7 @@ Côte d’Ivoire
 1975
 1961
 2000
+2007
 1988
 1992
 1993
@@ -475,10 +475,9 @@ Côte d’Ivoire
 1979
 1973
 1988
-1991
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 7
 
@@ -493,12 +492,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Côte d’Ivoire
+1er février
 Croatie
 26 juillet
 Cuba*
 30 décembre
-Danemark*
 22 décembre
+Danemark*
 Groenland
 12 novembre
 Iles Féroé
@@ -527,8 +528,10 @@ Finlande
 19 janvier
 26 juin
 France*
-Tous les territoires de la Républi26 juin
-que française
+Tous les territoires de la République française
+26 juin
+Gabon
+15 décembre
 Géorgie
 2 juin
 Ghana
@@ -545,6 +548,8 @@ Honduras
 3 octobre
 Hongrie*
 5 mars
+Iles Marshall
+21 décembre
 Inde*
 13 juillet
 Indonésie*
@@ -559,8 +564,8 @@ Israël
 5 janvier
 Italie
 31 janvier
-10 juillet
 Jamaïque*
+10 juillet
 Japon*
 20 juin
 Jordanie*
@@ -569,16 +574,11 @@ Kazakhstan
 20 novembre
 Kenya*
 10 février
-Kirghizistan
-18 décembre
-Koweït*
-28 avril
-Laos
-17 juin
 8
 
 Entrée en vigueur
 
+1991 A
 1993 S
 1974 A
 1972 A
@@ -594,6 +594,7 @@ Entrée en vigueur
 1993 A
 1970 A
 
+2 mai
 8 octobre
 30 mars
 22 mars
@@ -609,6 +610,7 @@ Entrée en vigueur
 28 novembre
 29 décembre
 
+1991
 1991
 1975
 1973
@@ -635,6 +637,7 @@ Entrée en vigueur
 24 septembre 1959
 
 1959
+2006 A
 1994 A
 1968 A
 1962 A
@@ -643,6 +646,7 @@ Entrée en vigueur
 1983 A
 2000 A
 1962 A
+2006 A
 1960
 1981 A
 2001 A
@@ -655,11 +659,9 @@ Entrée en vigueur
 1979
 1995 A
 1989 A
-1996 A
-1978 A
-1998 A
 
 24 septembre
+15 mars
 31 août
 8 juillet
 14 octobre
@@ -668,6 +670,7 @@ Entrée en vigueur
 4 mars
 1er janvier
 3 juin
+21 mars
 11 octobre
 5 janvier
 13 janvier
@@ -680,11 +683,9 @@ Entrée en vigueur
 13 février
 18 février
 11 mai
-18 mars
-27 juillet
-15 septembre
 
 1959
+2007
 1994
 1968
 1962
@@ -693,6 +694,7 @@ Entrée en vigueur
 1984
 2001
 1962
+2007
 1960
 1982
 2002
@@ -705,9 +707,6 @@ Entrée en vigueur
 1980
 1996
 1989
-1997
-1978
-1998
 
 0.277.12
 
@@ -721,6 +720,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kirghizistan
+Koweït*
+Laos
 Lesotho
 Lettonie
 Liban*
@@ -761,10 +763,10 @@ Philippines*
 Pologne*
 Portugal*
 Qatar
-République centrafricaine*
-République dominicaine
-République tchèque
 
+18 décembre
+28 avril
+17 juin
 13 juin
 14 avril
 11 août
@@ -805,12 +807,12 @@ République tchèque
 3 octobre
 18 octobre
 30 décembre
-15 octobre
-11 avril
-30 septembre
 
 Entrée en vigueur
 
+1996 A
+1978 A
+1998 A
 1989 A
 1992 A
 1998 A
@@ -851,17 +853,17 @@ Entrée en vigueur
 1961
 1994 A
 2002 A
-1962 A
-2002 A
-1993 S
 
+18 mars
+27 juillet
+15 septembre
 11 septembre
 13 juillet
 9 novembre
 15 décembre
 12 juin
 8 décembre
-17 septembre
+17 novembre
 14 octobre
 3 février
 7 décembre
@@ -895,10 +897,10 @@ Entrée en vigueur
 1er janvier
 16 janvier
 30 mars
-13 janvier
-10 juillet
-1er janvier
 
+1997
+1978
+1998
 1989
 1992
 1998
@@ -939,9 +941,6 @@ Entrée en vigueur
 1962
 1995
 2003
-1963
-2002
-1993
 9
 
 0.277.12
@@ -955,6 +954,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République centrafricaine*
+République dominicaine
+République tchèque
 Roumanie*
 Royaume-Uni*
 Bermudes
@@ -971,7 +973,7 @@ Sénégal
 Serbie*
 Singapour*
 Slovaquie
-Slovénie*
+Slovénie
 Sri Lanka
 Suède
 Suisse
@@ -988,6 +990,9 @@ Vietnam*
 Zambie
 Zimbabwe
 
+15 octobre
+11 avril
+30 septembre
 13 septembre
 24 septembre
 14 novembre
@@ -1028,6 +1033,9 @@ Zimbabwe
 
 Entrée en vigueur
 
+1962 A
+2002 A
+1993 S
 1961 A
 1975 A
 1979 A
@@ -1061,6 +1069,9 @@ Entrée en vigueur
 2002 A
 1994 A
 
+13 janvier
+10 juillet
+1er janvier
 12 décembre
 23 décembre
 12 février
@@ -1094,6 +1105,9 @@ Entrée en vigueur
 12 juin
 28 décembre
 
+1963
+2002
+1993
 1961
 1975
 1980

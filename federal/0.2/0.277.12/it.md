@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2006-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20061108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20061108-it-pdf-a.pdf"
+version: "2008-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20080716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20080716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 marzo 19652
 Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965
 Entrata in vigore per la Svizzera il 30 agosto 1965
 
-(Stato 3 gennaio 2007)
+(Stato 16 luglio 2008)
 
 Art. I
 1. La presente Convenzione si applica al riconoscimento e all’esecuzione delle sentenze arbitrali emesse, sul territorio di uno Stato diverso da quello dove sono domandati il riconoscimento e l’esecuzione, in controversie tra persone fisiche e giuridiche. Essa è parimente applicabile alle sentenze arbitrali non considerate nazionali
@@ -106,7 +106,7 @@ b.
 la parte contro la quale è invocata la sentenza non è stata debitamente informata della designazione dell’arbitro o della procedura d’arbitrato, oppure
 non sia stata in grado per altro motivo, di far valere i suoi mezzi; o
 
-Esecuzione delle sentenze artibrali estere –
+Esecuzione delle sentenze artibrali estere.
 Conv. di Nuova York
 
 0.277.12
@@ -212,7 +212,7 @@ siano tenuti a prendere delle misure legislative, il governo federale indicherà
 
 RS 0.193.501
 
-Esecuzione delle sentenze artibrali estere –
+Esecuzione delle sentenze artibrali estere.
 Conv. di Nuova York
 
 0.277.12
@@ -285,10 +285,10 @@ Stati, di cui all’articolo VIII, una copia, certificata conforme, della presen
 
 0.277.12
 
-Esecuzione delle sentenze artibrali estere –
+Esecuzione delle sentenze artibrali estere.
 Conv. di Nuova York
 
-Campo d’applicazione l’8 novembre 20067
+Campo d’applicazione il 16 luglio 20087
 Stati partecipanti
 
 Ratifica
@@ -306,6 +306,7 @@ Armenia*
 Australia
 Austria
 Azerbaigian
+Bahamas
 Bahrein*
 Bangladesh
 Barbados*
@@ -330,10 +331,6 @@ Macao
 Cipro*
 Colombia
 Corea (Sud)*
-Costa Rica
-Côte d’Ivoire
-Croazia
-Cuba*
 
 30 novembre
 27 giugno
@@ -345,6 +342,7 @@ Cuba*
 26 marzo
 2 maggio
 29 febbraio
+20 dicembre
 6 aprile
 6 maggio
 16 marzo
@@ -369,10 +367,6 @@ Cuba*
 29 dicembre
 25 settembre
 8 febbraio
-26 ottobre
-1° febbraio
-26 luglio
-30 dicembre
 
 7
 
@@ -388,6 +382,7 @@ Entrata in vigore
 1975 A
 1961 A
 2000 A
+2006 A
 1988 A
 1992 A
 1993 A
@@ -412,10 +407,6 @@ Entrata in vigore
 1980 A
 1979 A
 1973 A
-1987
-1991 A
-1993 S
-1974 A
 
 28 febbraio
 25 settembre
@@ -427,6 +418,7 @@ Entrata in vigore
 24 giugno
 31 luglio
 29 maggio
+20 marzo
 5 luglio
 4 agosto
 14 giugno
@@ -451,10 +443,6 @@ Entrata in vigore
 29 marzo
 24 dicembre
 9 maggio
-24 gennaio
-2 maggio
-8 ottobre
-30 marzo
 
 2005
 2001
@@ -466,6 +454,7 @@ Entrata in vigore
 1975
 1961
 2000
+2007
 1988
 1992
 1993
@@ -490,13 +479,9 @@ Entrata in vigore
 1981
 1979
 1973
-1988
-1991
-1991
-1975
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -511,6 +496,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Costa Rica
+Côte d’Ivoire
+Croazia
+Cuba*
 Danimarca*
 Groenlandia
 Isole Faeröer
@@ -526,6 +515,7 @@ Finlandia
 Francia*
 Tutti i territori della Repubblica
 francese
+Gabon
 Georgia
 Germania* **
 Ghana
@@ -543,19 +533,15 @@ Indonesia*
 Iran*
 Irlanda*
 Islanda
+Isole Marshall
 Israele
 Italia
 Kazakstan
-Kenya*
-Kirghizistan
-Kuwait*
-Laos
-Lesotho
-Lettonia
-Libano*
-Liberia
-Lituania*
 
+26 ottobre
+1° febbraio
+26 luglio
+30 dicembre
 22 dicembre
 12 novembre
 12 novembre
@@ -570,6 +556,10 @@ Lituania*
 19 gennaio
 26 giugno
 
+1987
+1991 A
+1993 S
+1974 A
 1972 A
 1975 A
 1975 A
@@ -584,6 +574,10 @@ Lituania*
 1962
 1959
 
+24 gennaio
+2 maggio
+8 ottobre
+30 marzo
 22 marzo
 10 febbraio
 10 febbraio
@@ -598,6 +592,10 @@ Lituania*
 19 aprile
 24 settembre
 
+1988
+1991
+1991
+1975
 1973
 1976
 1976
@@ -613,6 +611,7 @@ Lituania*
 1959
 
 26 giugno
+15 dicembre
 2 giugno
 30 giugno
 9 aprile
@@ -630,20 +629,13 @@ Lituania*
 15 ottobre
 12 maggio
 24 gennaio
+21 dicembre
 5 gennaio
 31 gennaio
 20 novembre
-10 febbraio
-18 dicembre
-28 aprile
-17 giugno
-13 giugno
-14 aprile
-11 agosto
-16 settembre
-14 marzo
 
 1959
+2006 A
 1994 A
 1961
 1968 A
@@ -661,20 +653,13 @@ Lituania*
 2001 A
 1981 A
 2002 A
+2006 A
 1959
 1969 A
 1995 A
-1989 A
-1996 A
-1978 A
-1998 A
-1989 A
-1992 A
-1998 A
-2005 A
-1995 A
 
 24 settembre
+15 marzo
 31 agosto
 28 settembre
 8 luglio
@@ -692,20 +677,13 @@ Lituania*
 13 gennaio
 10 agosto
 24 aprile
+21 marzo
 7 giugno
 1° maggio
 18 febbraio
-11 maggio
-18 marzo
-27 luglio
-15 settembre
-11 settembre
-13 luglio
-9 novembre
-15 dicembre
-12 giugno
 
 1959
+2007
 1994
 1961
 1968
@@ -723,18 +701,10 @@ Lituania*
 2002
 1981
 2002
+2007
 1959
 1969
 1996
-1989
-1997
-1978
-1998
-1989
-1992
-1998
-2005
-1995
 
 8
 
@@ -742,7 +712,7 @@ Entrata in vigore
 
 0.277.12
 
-Esecuzione delle sentenze artibrali estere –
+Esecuzione delle sentenze artibrali estere.
 Conv. di Nuova York
 
 Stati partecipanti
@@ -752,6 +722,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kenya*
+Kirghizistan
+Kuwait*
+Laos
+Lesotho
+Lettonia
+Libano*
+Liberia
+Lituania*
 Lussemburgo*
 Macedonia
 Madagascar*
@@ -783,19 +762,16 @@ Paraguay
 Perù
 Polonia*
 Portogallo*
-Qatar
-Regno Unito*
-Bermuda*
-Gibilterra*
-Guernesey*
-Isola di Man*
-Isole Caimane*
-Jersey
-Rep. Centrafricana*
-Romania*
-Russia*
-Saint Vincent e Grenadine*
 
+10 febbraio
+18 dicembre
+28 aprile
+17 giugno
+13 giugno
+14 aprile
+11 agosto
+16 settembre
+14 marzo
 9 settembre
 10 marzo
 16 luglio
@@ -827,21 +803,18 @@ Saint Vincent e Grenadine*
 7 luglio
 3 ottobre
 18 ottobre
-30 dicembre
-24 settembre
-14 novembre
-24 settembre
-19 aprile
-22 febbraio
-26 novembre
-28 maggio
-15 ottobre
-13 settembre
-24 agosto
-12 settembre
 
 Entrata in vigore
 
+1989 A
+1996 A
+1978 A
+1998 A
+1989 A
+1992 A
+1998 A
+2005 A
+1995 A
 1983
 1994 S
 1962 A
@@ -873,21 +846,18 @@ Entrata in vigore
 1988 A
 1961
 1994 A
-2002 A
-1975 A
-1979 A
-1975 A
-1985 A
-1979 A
-1980 A
-2002
-1962 A
-1961 A
-1960
-2000 A
 
+11 maggio
+18 marzo
+27 luglio
+15 settembre
+11 settembre
+13 luglio
+9 novembre
+15 dicembre
+12 giugno
 8 dicembre
-17 settembre
+17 novembre
 14 ottobre
 3 febbraio
 7 dicembre
@@ -917,19 +887,16 @@ Entrata in vigore
 5 ottobre
 1° gennaio
 16 gennaio
-30 marzo
-23 dicembre
-12 febbraio
-23 dicembre
-18 luglio
-23 maggio
-24 febbraio
-28 maggio
-13 gennaio
-12 dicembre
-22 novembre
-11 dicembre
 
+1989
+1997
+1978
+1998
+1989
+1992
+1998
+2005
+1995
 1983
 1991
 1962
@@ -961,18 +928,7 @@ Entrata in vigore
 1988
 1962
 1995
-2003
-1975
-1980
-1975
-1985
-1979
-1981
-2002
-1963
-1961
-1960
-2000
+
 9
 
 0.277.12
@@ -986,10 +942,34 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Qatar
+30 dicembre
+Regno Unito*
+24 settembre
+Bermuda*
+14 novembre
+24 settembre
+Gibilterra*
+Guernesey*
+19 aprile
+Isola di Man*
+22 febbraio
+26 novembre
+Isole Caimane*
+Jersey
+28 maggio
+Rep. Centrafricana*
+15 ottobre
+13 settembre
+Romania*
+Russia*
+24 agosto
+Saint Vincent e Grenadine*
+12 settembre
 San Marino
 17 maggio
-Santa Sede*
 14 maggio
+Santa Sede*
 Senegal
 17 ottobre
 Serbia*
@@ -1000,7 +980,7 @@ Siria
 9 marzo
 Slovacchia
 28 maggio
-Slovenia*
+Slovenia
 6 luglio
 Spagna
 12 maggio
@@ -1022,18 +1002,18 @@ Tanzania*
 13 ottobre
 Thailandia
 21 dicembre
-14 febbraio
 Trinidad e Tobago*
+14 febbraio
 Tunisia*
 17 luglio
-2 luglio
 Turchia*
+2 luglio
 Ucraina*
 10 ottobre
 Uganda*
 12 febbraio
-Ungheria*
 5 marzo
+Ungheria*
 Uruguay
 30 marzo
 Uzbekistan
@@ -1042,17 +1022,23 @@ Venezuela*
 8 febbraio
 Vietnam*
 12 settembre
-Zambia
-14 marzo
-Zimbabwe
-29 settembre
-*
-**
 
 10
 
 Entrata in vigore
 
+2002 A
+1975 A
+1979 A
+1975 A
+1985 A
+1979 A
+1980 A
+2002
+1962 A
+1961 A
+1960
+2000 A
 1979 A
 1975 A
 1994 A
@@ -1065,6 +1051,18 @@ Entrata in vigore
 1962
 1970 A
 
+30 marzo
+23 dicembre
+12 febbraio
+23 dicembre
+18 luglio
+23 maggio
+24 febbraio
+28 maggio
+13 gennaio
+12 dicembre
+22 novembre
+11 dicembre
 15 agosto
 12 agosto
 15 gennaio
@@ -1077,6 +1075,18 @@ Entrata in vigore
 8 luglio
 29 dicembre
 
+2003
+1975
+1980
+1975
+1985
+1979
+1981
+2002
+1963
+1961
+1960
+2000
 1979
 1975
 1995
@@ -1105,8 +1115,6 @@ Entrata in vigore
 1996 A
 1995 A
 1995 A
-2002 A
-1994 A
 
 1° febbraio
 1° agosto
@@ -1124,8 +1132,6 @@ Entrata in vigore
 7 maggio
 9 maggio
 11 dicembre
-12 giugno
-28 dicembre
 
 1971
 1976
@@ -1143,6 +1149,36 @@ Entrata in vigore
 1996
 1995
 1995
+
+0.277.12
+
+Esecuzione delle sentenze artibrali estere.
+Conv. di Nuova York
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+14 marzo
+29 settembre
+
+*
+**
+
+Entrata in vigore
+
+2002 A
+1994 A
+
+12 giugno
+28 dicembre
+
 2002
 1994
 
@@ -1153,3 +1189,11 @@ quelle della Svizzera. I testi francesi e inglesi si possono consultare sul sito
 dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
 3003 Berna.
+
+11
+
+0.277.12
+
+12
+
+Procedura civile
