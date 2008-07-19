@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convention douanière du 2 décembre 1972 relative aux conteneurs 1972 (avec annexes et protocole de signature)"
 lang: "fr"
-version: "2007-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20070209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20070209-fr-pdf-a.pdf"
+version: "2008-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20080720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20080720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 mars 19761
 Instrument de ratification déposé par la Suisse le 12 octobre 1976
 Entrée en vigueur pour la Suisse le 12 avril 1977
 
-(Etat le 9 février 2007)
+(Etat le 20 juillet 2008)
 
 Préambule
 Les Parties contractantes,
@@ -46,8 +46,7 @@ charge de réexportation;
 
 c)
 
-par «conteneur», un engin de transport (cadre, citerne amovible ou autre
-engin analogue):
+par «conteneur», un engin de transport (cadre, citerne amovible ou autre engin analogue):
 i) constituant un compartiment, totalement ou partiellement clos, destiné à
 contenir des marchandises;
 ii) ayant un caractère permanent et étant de ce fait suffisamment résistant
@@ -371,8 +370,7 @@ Nations Unies notifiera la demande à toutes les Parties Contractantes et convoq
 une conférence de revision si, dans un délai de quatre mois après la date de sa notification, un tiers au moins des Parties Contractantes lui ont fait connaître qu’elles
 approuvent la demande. Le Secrétaire général de l’Organisation des Nations Unies
 convoquera également une telle conférence sur notification d’une demande du
-Comité de gestion. Le Comité de gestion fera une telle demande si celle-ci est
-approuvée par la majorité des présents et votants. Si une conférence est convoquée
+Comité de gestion. Le Comité de gestion fera une telle demande si celle-ci est approuvée par la majorité des présents et votants. Si une conférence est convoquée
 conformément au présent paragraphe, le Secrétaire général de l’Organisation des
 Nations Unies invitera tous les Etats visés à l’art. 18 à y participer.
 Art. 22
@@ -446,8 +444,7 @@ Unies de procéder à la nomination de l’arbitre ou du président du tribunal 
 2. La décision du tribunal arbitral constitué conformément aux dispositions du
 par. 1 aura force obligatoire pour les parties au différend.
 3. Le tribunal arbitral arrêtera son propre règlement intérieur.
-4. Les décisions du tribunal arbitral concernant tant la procédure et le lieu de
-réunion que toute controverse dont il serait saisi seront prises à la majorité.
+4. Les décisions du tribunal arbitral concernant tant la procédure et le lieu de réunion que toute controverse dont il serait saisi seront prises à la majorité.
 5. Toute controverse qui pourrait surgir entre les parties au différend au sujet de
 l’interprétation et de l’exécution de la sentence arbitrale pourra être portée par l’une
 des parties devant le tribunal arbitral qui a rendu la sentence pour être jugée par lui.
@@ -530,33 +527,21 @@ Fait à Genève, le deux décembre mil neuf cent soixante-douze.
 
 Régime général
 
-Annexe 1
+Annexe 15
 
 Dispositions relatives au marquage des conteneurs
 1. Les indications suivantes, inscrites de façon durable, devront être apposées en un
-endroit approprié et bien visible, sur les conteneurs:
+endroit approprié et bien visible sur les conteneurs, conformément à la Norme internationale ISO 6346:
 a)
 
-identification du propriétaire ou de l’exploitant principal;
+identification du propriétaire ou de l’exploitant principal et numéro individuel et chiffre de contrôle du conteneur ainsi que prévu dans la norme ISO
+6346 et ses annexes;
 
 b)
 
-marques et numéros d’identification du conteneur adoptés par le propriétaire
-ou l’exploitant; et
-
-c)
-
 tare du conteneur, y compris tous les équipements fixés à demeure.
 
-2. Le pays auquel le conteneur est rattaché pourra être indiqué soit en toutes lettres,
-soit au moyen du code de pays ISO alpha-2 prévu dans la norme internationale ISO
-3166, soit encore au moyen du signe distinctif utilisé pour indiquer le pays
-d’immatriculation des véhicules automobiles en circulation routière internationale.5
-Chaque pays pourra subordonner l’emploi sur les conteneurs de son nom ou de son
-signe au respect des dispositions de sa législation nationale. L’identification du propriétaire ou de l’exploitant pourra être assurée soit par l’indication de son nom, soit
-par un sigle consacré par l’usage, à l’exclusion des symboles tels qu’emblèmes ou
-drapeaux.6
-3. Les conteneurs agréés pour le transport sous scellement douanier devront en outre
+2. Les conteneurs agréés pour le transport sous scellement douanier devront en outre
 porter les indications ci-après, qui figureront également sur la plaque d’agrément
 conformément aux prescriptions de l’Annexe 5:
 a)
@@ -567,16 +552,13 @@ et
 b)
 
 5
-6
 
 12
 
 s’ils sont agréés par type de construction, les numéros ou lettres d’identification du type.
 
-Nouvelle teneur de la phrase selon la modification adoptée par le Conseil fédéral
-le 4 mars 1985, en vigueur depuis le 18 sept. 1985 (RO 1985 1088).
-Nouvelle teneur de la phrase selon la modification adoptée par le Conseil fédéral
-le 4 mars 1985, en vigueur depuis le 18 sept. 1985 (RO 1985 1088).
+Mise à jour selon la modification approuvée par le DFF le 21 avril 2008, en vigueur pour
+la Suisse depuis le 20 juillet 2008 (RO 2008 4863).
 
 Conteneurs – Conv. de 1972
 
@@ -628,7 +610,7 @@ b) le conteneur ne sera utilisé qu’une seule fois en trafic interne avant sa 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
-Annexe 47
+Annexe 46
 
 Règlement sur les conditions techniques applicables aux
 conteneurs pouvant être admis au transport international sous
@@ -661,15 +643,15 @@ Structure des conteneurs
 
 1. Pour répondre aux prescriptions de l’article premier du présent Règlement:
 
-7
+6
 
 a)
 
 les éléments constitutifs du conteneur (parois, plancher, portes, toit, montants, cadres, traverses, etc.) seront assemblés soit au moyen de dispositifs ne
-pouvant être enlevés et remis en place de l’extérieur sans laisser de traces
-visibles, soit selon des méthodes ayant pour effet de constituer un ensemble
-ne pouvant être modifié sans laisser de traces visibles. Si les parois, le plancher, les portes et le toit sont constitués d’éléments divers, ces éléments
-devront répondre aux mêmes prescriptions et être suffisamment résistants;
+pouvant être enlevés et remis en place de l’extérieur sans laisser de traces visibles, soit selon des méthodes ayant pour effet de constituer un ensemble ne
+pouvant être modifié sans laisser de traces visibles. Si les parois, le plancher,
+les portes et le toit sont constitués d’éléments divers, ces éléments devront
+répondre aux mêmes prescriptions et être suffisamment résistants;
 
 b)
 
@@ -687,9 +669,9 @@ empêchant d’avoir accès à l’intérieur du conteneur. Ce dispositif ne dev
 pas pouvoir être enlevé et remis en place de l’extérieur sans laisser de traces
 visibles.
 
-Mise à jour selon les modifications adoptée par le Conseil fédéral le 11 août 1982
-(RO 1983 336). approuvée par le Conseil fédéral le 13 mars 1995, en vigueur depuis le
-10 juin 1995 (RO 1997 738).
+Mise à jour selon les modifications adoptées par le CF le 11 août 1982 (RO 1983 336),
+approuvées par le CF le 13 mars 1995 (RO 1997 738) et approuvées par le DFF le 21 avril
+2008, en vigueur pour la Suisse depuis le 20 juillet 2008 (RO 2008 4863).
 
 15
 
@@ -739,7 +721,7 @@ avoir accès au chargement sans laisser de traces visibles.
 dans l’autre et assemblés au moyen de deux coutures éloignées d’au moins 15 mm.
 Ces coutures seront faites conformément au croquis No 1 joint au présent Règlement; toutefois, lorsque, pour certaines parties de la bâche (telles que rabats et
 angles renforcés), il n’est pas possible d’assembler les pièces de cette façon, il
-suffira de replier le bord de la partie supérieure et de faire les coutures conformément au croquis No 2 ou 2a)joints au présent Règlement. L’une des coutures ne sera
+suffira de replier le bord de la partie supérieure et de faire les coutures conformément au croquis No 2 ou 2a) joints au présent Règlement. L’une des coutures ne sera
 visible que de l’intérieur et la couleur du fil utilisé pour cette couture devra être de
 couleur nettement différente de la couleur de la bâche ainsi que de la couleur du fil
 utilisé pour l’autre couture. Toutes les coutures seront faites à la machine.
@@ -794,7 +776,7 @@ c)
 
 Lorsqu’un système de verrouillage de bâche est utilisé, il doit, en position
 verrouillée, raccorder la bâche de façon étanche à l’extérieur du conteneur (à
-titre d’exemple, voir le croquis no 6).
+titre d’exemple, voir le croquis No 6).
 
 7. La bâche sera supportée par une superstructure adéquate (montants, parois,
 arceaux, lattes, etc.).
@@ -817,11 +799,10 @@ b)
 
 des cordes de chanvre ou de sisal d’un diamètre d’au moins 8 mm, entourées
 d’une gaine en matière plastique transparente non extensible. Les câbles
-pourront être entourés d’une gaine en matière plastique transparente non
-extensible.
+pourront être entourés d’une gaine en matière plastique transparente non extensible.
 Dans les cas où la bâche doit être fixée à l’armature dans un système de
 construction qui, par ailleurs, est conforme aux dispositions du par. 6 a) du
-présent article, on peut utiliser une lanière comme moyen de fixation (le croquis no 7, joint au présent Règlement, montre un exemple de système de
+présent article, on peut utiliser une lanière comme moyen de fixation (le croquis No 7, joint au présent Règlement, montre un exemple de système de
 construction de ce type). La lanière doit être conforme aux prescriptions stipulées au par. 11 c) en ce qui concerne sa matière, ses dimensions et sa
 forme.
 
@@ -844,10 +825,10 @@ dans les anneaux et retenant ensemble les deux bords de la bâche ainsi
 que le rabat; cette lanière sera fixée à l’intérieur de la bâche et pourvue:
 – soit d’un œillet pour recevoir le câble ou la corde visé au par. 9 du
 présent article,
-– soit d’un œillet qui puisse être appliqué sur l’anneau métallique
-visé au par. 9 du présent article.
+– soit d’un œillet qui puisse être appliqué sur l’anneau métallique visé au par. 9 du présent article.
 Lorsqu’il existe un dispositif spécial (chicane, etc.) empêchant d’avoir accès
 au conteneur sans laisser de traces visibles, un rabat ne sera pas exigé.
+Il ne sera pas non plus exigé de rabats pour les conteneurs à bâches coulissantes.
 
 b)
 
@@ -856,22 +837,63 @@ b)
 Un système spécial de verrouillage tenant les bords des bâches étroitement
 serrés lorsque le conteneur est fermé et scellé. Ce système sera muni d’une
 ouverture travers laquelle l’anneau de métal visé au par. 6 du présent article
-pourra passer et être assujetti par la corde ou le câble visé au par. 9 du présent article (voir le croquis no 8 joint au présent Règlement).
 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
 
+pourra passer et être assujetti par la corde ou le câble visé au par. 9 du présent article (voir le croquis No 8 joint au présent Règlement).
 12. Les marques d’identification devant figurer sur le conteneur en vertu de
 l’Annexe 1, ainsi que la plaque d’agrément prévue à l’Annexe 5, ne devront en
 aucun cas être recouvertes par la bâche.
 Art. 5
 
-Dispositions transitoires
+Conteneurs à bâches coulissantes
 
-Seront autorisés jusqu’au 1er janvier 1977 les embouts qui sont conformes au croquis
-No 5 joint au présent Règlement, même si leur rivet creux, d’un modèle agréé antérieurement, a une ouverture dont les dimensions sont inférieures à celles qui sont
-indiquées sur ledit croquis.
+1. Lorsqu’il y a lieu, les dispositions des art. 1, 2, 3 et 4 du présent Règlement
+s’appliquent aux conteneurs à bâches coulissantes. En outre, ces conteneurs doivent
+être conformes aux dispositions du présent article.
+2. Les bâches coulissantes, plancher, portes et autres éléments constitutifs du conteneur doivent être conformes soit aux prescriptions des par. 6, 8, 9 et 11 de l’art. 4 de
+ce Règlement, soit à celles des al. a) à f) ci-après:
+a)
+
+Les bâches coulissantes, plancher, portes et autres éléments constitutifs du
+conteneur seront assemblés de manière à ne pas pouvoir être ouverts ou fermés sans laisser de traces visibles.
+
+b)
+
+La bâche recouvrira les éléments solides du haut du conteneur d’au moins ¼
+de la distance effective entre les sangles de tension. La bâche recouvrira d’au
+moins 50 mm les éléments solides du bas du conteneur. L’ouverture horizontale entre la bâche et les éléments solides du conteneur ne pourra dépasser
+10 mm perpendiculairement à l’axe longitudinal du conteneur, une fois ce
+dernier fermé et scellé pour la douane.
+
+c)
+
+Le système de guidage de la bâche coulissante et les autres parties mobiles
+seront assemblés de manière que les portes fermées et scellées pour la douane et les autres parties mobiles ne puissent être ni ouvertes ni fermées de
+l’extérieur sans laisser de traces visibles. Le système de guidage de la bâche
+coulissante et les autres parties mobiles seront assemblés de manière qu’il
+soit impossible d’accéder au conteneur sans laisser de traces visibles. Le système est décrit par le croquis No 9 figurant en appendice au présent Règlement.
+
+d)
+
+La distance horizontale entre les anneaux, utilisés à des fins douanières, sur
+les éléments solides du conteneur ne dépassera pas 200 mm. L’écart peut
+toutefois être plus grand mais il ne doit pas y avoir plus de 300 mm entre les
+anneaux de part et d’autre du montant si la conception du conteneur et des
+bâches est propre à empêcher tout accès au conteneur. Dans tous les cas, les
+conditions définies en b) ci-dessus doivent être respectées.
+
+e)
+
+L’écart entre les sangles de tension ne doit pas dépasser 600 mm.
+
+f)
+
+Les liens de fermeture utilisés pour assujettir les bâches aux éléments solides
+du conteneur seront conformes aux prescriptions du par. 9 de l’art. 4 de ce
+Règlement.
 
 19
 
@@ -925,7 +947,13 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
+28
+
 Régime général
+
+Conteneurs – Conv. de 1972
+
+0.631.250.112
 
 Description
 Avec ce système de verrouillage, les deux bords des ouvertures de la bâche utilisées
@@ -946,12 +974,105 @@ verrouillage pour laisser passer l’anneau. Cette ouverture est ovale et permet
 juste le passage de l’anneau (voir croquis 8.4). La corde ou le câble de fermeture
 sont passés dans cet anneau pour bloquer la tige de verrouillage.
 
-28
+29
+
+0.631.250.112
+
+Régime général
+
+Croquis No 9
+
+Modèle de construction d’un conteneur à bâches coulissantes
+Croquis No.9.1
+Croquis No.9.2
+
+Plancher du
+compartiment
+de charge
+
+Bandeau
+
+Bâche
+
+Sangle de tension
+
+Corde ou
+câble
+de fermeture
+
+Anneau de fixation
+
+Corde ou
+câble de
+fermeture
+
+Croquis No.9.1
+Croquis No.9.3
+Distance entre les
+sangles de tension
+
+Croquis No.9.2
+
+Croquis No.9.3
+
+GUIDAGE DE LA BÂCHE ET
+CHEVAUCHEMENT-HAUT
+
+Toit
+Tendeur de sangle
+
+CHEVAUCHEMENT DE LA BÂCHE-BAS
+
+Dispositif
+de tension
+
+Longrine supérieure
+Bandeau
+
+Montant
+
+Bâche
+coulissante
+
+Tendeur de
+montant
+Bâche
+coulissante
+
+30
+
+Le chevauchement de
+bâche doit être d’au
+moins ¼ de la distance
+entre les sangles
+de tension
+
+Montant
+
+Sangle de tension
+
+Plancher du
+compartiment
+de charge
+
+Le chevauchement de
+bâche doit être d’au
+moins 50mm
+Œillet de rideau
+Corde ou câble
+de fermeture
+Anneau sur
+longrine inférieure
+
+Longrine inférieure
+
+Crochet de sangle
+de tension
 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
-Annexe 5
+Annexe 57
 
 Procédures relatives à l’agrément des conteneurs satisfaisant aux
 conditions techniques prévues à l’annexe 4
@@ -978,23 +1099,26 @@ présente Annexe, sera constituée par une plaque de métal mesurant au moins 20
 sur 10 cm. Elle portera, sur sa surface, gravées en creux ou en relief, ou autrement
 inscrites de manière à être lisibles en permanence, les indications ci-après exprimées
 au moins en français ou en anglais:
+
+7
+
 a)
 
 la mention «Agréé pour le transport sous scellement douanier»;
 
-b)8 le nom du pays où le conteneur a été agréé soit en toutes lettres, soit au
+b)
+
+le nom du pays où le conteneur a été agréé soit en toutes lettres, soit au
 moyen du code de pays ISO alpha-2 prévu dans la norme internationale ISO
 3166, soit du signe distinctif utilisé pour indiquer le pays d’immatriculation
 des véhicules automobiles en circulation routière internationale et le numéro
 du certificat d’agrément (chiffres, lettres, etc.), ainsi que l’année de l’agrément (par exemple «NL/26/73» signifie: Pays-Bas, certificat d’agrément
-no 26, délivré en 1973);
+No 26, délivré en 1973);
 
-8
-
-Nouvelle teneur selon la modification adoptée par le Conseil fédéral le 4 mars 1985,
+Mise à jour selon la modification adoptée par le Conseil fédéral le 4 mars 1985,
 en vigueur depuis le 18 sept. 1985 (RO 1985 1088).
 
-29
+31
 
 0.631.250.112
 
@@ -1002,8 +1126,7 @@ Régime général
 
 c)
 
-le numéro d’ordre du conteneur, attribué par le constructeur (numéro de
-fabrication);
+le numéro d’ordre du conteneur, attribué par le constructeur (numéro de fabrication);
 
 d)
 
@@ -1034,8 +1157,7 @@ qu’elle désire examiner;
 
 b)
 
-à permettre à l’autorité compétente d’examiner d’autres unités à tout
-moment au cours de la production de la série du type considéré;
+à permettre à l’autorité compétente d’examiner d’autres unités à tout moment au cours de la production de la série du type considéré;
 
 c)
 
@@ -1058,7 +1180,7 @@ type de construction prévu pour pouvoir accorder l’agrément.
 compétente ait constaté, par l’examen d’un conteneur ou de plusieurs conteneurs
 fabriqués selon ce type de construction, que les conteneurs de ce type satisfont aux
 conditions techniques prescrites à l’Annexe 4.
-30
+32
 
 Conteneurs – Conv. de 1972
 
@@ -1085,11 +1207,11 @@ qui portera le numéro ou les numéros d’ordre du constructeur du conteneur ou
 conteneurs auxquels il se rapporte, autorisera le demandeur à apposer sur chaque
 conteneur agréé la plaque d’agrément prévue au par. 5 de la présente Annexe.
 
-31
+33
 
 0.631.250.112
 
-32
+34
 
 Régime général
 
@@ -1097,7 +1219,7 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-33
+35
 
 0.631.250.112
 
@@ -1105,11 +1227,11 @@ Régime général
 
 Appendice 2 de l’Annexe 5
 
-Modèle No II9
+Modèle No II8
 
-9
+8
 
-34
+36
 
 Ce certificat, publié au RO 1977 647, n’est pas reproduit dans le présent recueil.
 
@@ -1118,19 +1240,19 @@ Conteneurs – Conv. de 1972
 0.631.250.112
 Appendice 3 de l’Annexe 5
 
-Modèle No III10
+Modèle No III9
 
-10
+9
 
 Ce certificat, publié au RO 1977 647, n’est pas reproduit dans le présent recueil.
 
-35
+37
 
 0.631.250.112
 
 Régime général
 
-Annexe 611
+Annexe 610
 
 Notes explicatives
 Introduction
@@ -1164,9 +1286,9 @@ Al. c) i) – Conteneurs «partiellement clos»
 
 0.1.c)i)-1
 
-11
+10
 
-36
+38
 
 On entend par «conteneurs constituant un compartiment partiellement
 clos» au sens de l’alinéa c) i) de l’article premier, des engins généralement constitués par un plancher et une superstructure délimitant un
@@ -1233,10 +1355,10 @@ bande sur une bande déjà collée est proscrite.
 1.1-2
 
 Les spécifications concernant l’utilisation d’une feuille en matière plastique pour le marquage des conteneurs énoncées dans le sous-paragraphe
-1.1-1 de la présente Note explicative n,excluent pas la possibilité
+1.1-1 de la présente Note explicative n’excluent pas la possibilité
 d’utiliser d’autres méthodes de marquage durable.
 
-37
+39
 
 0.631.250.112
 
@@ -1283,7 +1405,7 @@ visés à l’alinéa c) de la présente note, à condition que le dispositif de
 fixation utilisé sur la face intérieure de la paroi ne soit pas accessible
 de l’extérieur.
 
-38
+40
 
 Conteneurs – Conv. de 1972
 
@@ -1306,7 +1428,7 @@ portes, etc., devront être fixés conformément aux prescriptions de
 l’al. a) i) et ii) de la présente note. De plus, les différentes parties
 constitutives des dispositifs d’attache (axes ou tiges des charnières
 ou des gonds, par exemple), pour autant qu’elles soient indispensables pour garantir la sécurité douanière du conteneur (voir croquis
-no 7 joint à la présente annexe) seront agencées de manière à ne pas
+No 7 joint à la présente annexe) seront agencées de manière à ne pas
 pouvoir être enlevées ou démontées sans laisser de traces visibles
 lorsque le conteneur est fermé et scellé. Toutefois, lorsque le dispositif d’attache n’est pas accessible de l’extérieur, il suffira que la
 porte, etc., une fois fermée et scellée, ne puisse en être retirée sans
@@ -1328,10 +1450,10 @@ derrière le panneau extérieur de la porte; et
 que les têtes d’un nombre approprié de ces boulons ou de ces vis
 de fixation soient soudées au dispositif de scellement douanier,
 aux charnières, etc., de telle manière qu’elles soient complètement déformées et que l’on ne puisse enlever les boulons ou les
-vis de fixation sans laisser de traces visibles (voir croquis no 4
+vis de fixation sans laisser de traces visibles (voir croquis No 4
 joint à la présente annexe).
 
-39
+41
 
 0.631.250.112
 
@@ -1345,7 +1467,7 @@ inséré entre le revêtement extérieur de la porte et l’isolant; et
 que la tête de la tige de fixation ne soit pas accessible de
 l’intérieur du conteneur; et
 qu’un nombre suffisant de colliers de blocage et de tiges de fixation soient soudés ensemble et qu’il ne soit pas possible d’enlever les dispositifs sans laisser de traces visibles (voir croquis
-no 8 joint à la présente annexe).
+No 8 joint à la présente annexe).
 Le terme «conteneur calorifugé» doit être interprété comme
 s’appliquant aux conteneurs frigorifiques et isothermes.
 d) Les conteneurs comportant un nombre important de fermetures telles
@@ -1375,7 +1497,7 @@ d) Lorsque des ouvertures seront pratiquées dans des bâches, les dispositifs m
 exigés. Cependant, les systèmes d’obturation constitués par une plaque métallique perforée placée à l’extérieur et une toile de métal ou
 d’une autre matière, fixée à l’intérieur, seront admis.
 
-40
+42
 
 Conteneurs – Conv. de 1972
 
@@ -1419,12 +1541,12 @@ exemples de dispositif de fixation de la bâche d’un conteneur et de système 
 acceptables par la douane.
 4.4.6.a)-2 Des anneaux de fixation en métal coulissant sur les barres métalliques
 fixées aux conteneurs sont acceptables aux fins du présent paragraphe
-(voir croquis no 5 joint à la présente annexe) à condition:
+(voir croquis No 5 joint à la présente annexe) à condition:
 a) que les barres soient fixées au conteneur à des intervalles maximaux
 de 60 cm, de telle manière qu’on ne puisse les enlever et les remettre
 en place sans laisser de traces visibles;
 
-41
+43
 
 0.631.250.112
 
@@ -1436,7 +1558,7 @@ c) que la bâche soit fixée au conteneur d’une façon qui satisfasse strictem
 l’annexe 4 à la présente Convention.
 Par. 6, al. a) – Conteneurs bâchés munis de pontets-tourniquets
 4.4.6.a)-3 Des pontets-tourniquets métalliques, dont chacun pivote dans un étrier
-métallique fixé au conteneur, sont acceptables aux fins du présent paragraphe (voir le croquis no 6 ci-joint), à condition:
+métallique fixé au conteneur, sont acceptables aux fins du présent paragraphe (voir le croquis No 6 ci-joint), à condition:
 a) que chaque étrier soit fixé au conteneur de telle manière qu’on ne
 puisse l’enlever et le remettre en place sans laisser de traces visibles;
 b) que le ressort de chaque étrier soit complètement enfermé dans un
@@ -1467,10 +1589,8 @@ Par. 11, al. a) i – Rabat de tension des bâches
 horizontal percé d’oeillets s’étendant le long de la paroi latérale du
 conteneur. Ces rabats, appelés rabats de tension, sont destinés à permettre de tendre la bâche à l’aide de cordes ou de dispositifs semblables.
 Ces rabats ont été utilisés pour cacher des entailles horizontales pratiquées dans les bâches, qui permettaient d’accéder de manière illicite aux
-marchandises transportées dans le conteneur. C’est pourquoi il est
-recommandé de ne pas autoriser l’utilisation de rabats de ce type. Ils
-peuvent être remplacés par les dispositifs suivants:
-42
+marchandises transportées dans le conteneur. C’est pourquoi il est recommandé de ne pas autoriser l’utilisation de rabats de ce type. Ils peuvent être remplacés par les dispositifs suivants:
+44
 
 Conteneurs – Conv. de 1972
 
@@ -1511,11 +1631,11 @@ conteneur recouvert d’une seule bâche et satisfaisant aux conditions de
 transport sous scellement douanier, il ne sera pas exigé de certificat
 d’agréent distinct ou de plaque d’agrément distincte pour cet ensemble.
 
-43
+45
 
 0.631.250.112
 
-44
+46
 
 Régime général
 
@@ -1523,7 +1643,7 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-45
+47
 
 0.631.250.112
 
@@ -1536,19 +1656,7 @@ Le dispositif reproduit ci-dessous répond aux prescriptions de la dernière par
 par. 11.a) de l’art. 4 de l’Annexe 4. Il répond aussi aux prescriptions du par. 6 de
 l’art. 4 de l’Annexe 4.
 
-46
-
-Conteneurs – Conv. de 1972
-
-0.631.250.112
-
-47
-
-0.631.250.112
-
 48
-
-Régime général
 
 Conteneurs – Conv. de 1972
 
@@ -1570,9 +1678,21 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
+52
+
 Régime général
 
-Annexe 7
+Conteneurs – Conv. de 1972
+
+0.631.250.112
+
+53
+
+0.631.250.112
+
+Régime général
+
+Annexe 711
 
 Composition et règlement intérieur du Comité de gestion
 Art. 1
@@ -1595,16 +1715,16 @@ Contractantes.
 Art. 5
 1. Le Conseil de coopération douanière convoque le Comité à une date fixée par ce
 dernier, mais au moins une fois tous les deux ans et également sur demande des
-administrations compétentes d’au moins cinq Parties contractantes.12 Il distribue le
+administrations compétentes d’au moins cinq Parties contractantes. Il distribue le
 projet d’ordre du jour aux administrations compétentes des Parties Contractantes et
 de ceux des Etats visés à l’art. 18 de la présente Convention qui ne sont pas Parties
 Contractantes six semaines au moins avant la session du Comité.
 
-12
+11
 
-52
+54
 
-Nouvelle teneur selon la modification adoptée par le Conseil fédéral le 4 mars 1985,
+Mise à jour selon la modification adoptée par le Conseil fédéral le 4 mars 1985,
 en vigueur depuis le 18 sept. 1985 (RO 1985 1088).
 
 Conteneurs – Conv. de 1972
@@ -1629,7 +1749,7 @@ Art. 8
 En l’absence de dispositions pertinentes dans la présente Annexe, le Règlement intérieur du Conseil de coopération douanière sera applicable dans les cas appropriés,
 sauf si le Comité en décide autrement.
 
-53
+55
 
 0.631.250.112
 
@@ -1655,13 +1775,13 @@ garanties d’ordre douanier leur permettrait d’atteindre l’un des objectifs
 de la présente Convention et elles s’efforceront de parvenir à ce résultat.
 (Suivent les signatures)
 
-54
+56
 
 0.631.250.112
 
 Conteneurs – Conv. de 1972
 
-Champ d'application le 9 février 200713
+Champ d’application le 9 février 200712
 Etats parties
 
 Ratification
@@ -1791,7 +1911,7 @@ Suisse*
 1er janvier
 12 avril
 
-13
+12
 
 1979
 2006
@@ -1829,7 +1949,7 @@ Suisse*
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
-55
+57
 
 0.631.250.112
 
@@ -1882,10 +2002,10 @@ b) L’utilisation en trafic interne des conteneurs placés en admission tempora
 prévue à l’art. 9 de la convention, est autorisée aux deux conditions énoncées à
 l’annexe 3 de la convention;
 c) La convention étend ses effets à la Principauté de Liechtenstein aussi longtemps
-que celle-ci est liée à la Suisse par un traité d’union douanière14.
+que celle-ci est liée à la Suisse par un traité d’union douanière13.
 
-14
+13
 
-56
+58
 
 RS 0.631.112.514
