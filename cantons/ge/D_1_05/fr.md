@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat de Genève"
 lang: "fr"
-version: "2008-05-15"
-source: "https://www.lexfind.ch/tolv/178460/fr"
+version: "2008-07-29"
+source: "https://www.lexfind.ch/tolv/178462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -57,20 +57,17 @@ Toute dépense ou toute contribution publique doit avoir sa justification dans u
 Art. 6 Emploi judicieux et économique des moyens
 1 Les dépenses doivent être nécessaires et supportables.
 2 Toute autorité qui élabore un projet de loi doit en apprécier l’incidence et la portée financières selon un ordre de priorité.
-Art. 7 Equilibre budgétaire
-1 Le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève doit être équilibré. (14)
-2 Toutefois, le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des
-amortissements du patrimoine administratif et de la variation nette des provisions.(14)
-3 Lorsque le budget de fonctionnement relatif aux opérations courantes de l'Etat de Genève prévoit un excédent de charges dans les limites prévues à l'alinéa 2, le Conseil d'Etat doit
-soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre dans un délai de quatre ans au maximum. Le plan financier doit prévoir un excédent de
-charges en diminution régulière chaque année.(14)
-4 Lorsque le compte de fonctionnement relatif aux opérations courantes de l’Etat de Genève affiche un excédent de charges supérieur à la limite prévue à l’alinéa 2, le prochain budget
-de fonctionnement en cours d’élaboration (année N+1) doit inclure l’amortissement du découvert du bilan correspondant à la différence entre l’excédent de charges observé lors des
-comptes de l’exercice N-1 et la limite prévue à l’alinéa 2. Par ailleurs, le Conseil d’Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l’équilibre
-dans un délai de quatre ans au maximum tel que prévu à l’alinéa 3. (14)
-5 Si le compte de fonctionnement relatif aux opérations courantes de l’Etat de Genève n’est pas équilibré au bout d'une période maximale de quatre ans, des modifications de rang
-législatif sont soumises au vote du Conseil général. Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation
-d'impôts d'effet équivalent. Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.(14)
+Art. 7 (17) Equilibre budgétaire
+1 Le budget de fonctionnement de l'Etat de Genève doit être équilibré.
+2 Toutefois, le budget de fonctionnement de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine
+administratif et de la variation nette des provisions.
+3 Lorsque le budget de fonctionnement de l'Etat de Genève prévoit un excédent de charges, dans la limite prévue à l'alinéa 2, le Conseil d'Etat doit soumettre au Grand Conseil les
+mesures assurant le retour à l'équilibre pour l'exercice suivant.
+4 Si le compte de fonctionnement de l'Etat de Genève n'est pas équilibré deux années consécutives, des modifications de rang législatif sont soumises au vote du Conseil général.
+Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. Le Conseil général doit faire un
+choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.
+5 Le Grand Conseil, sur proposition du Conseil d'Etat, peut, à la majorité absolue des membres le composant, déroger à la mise en œuvre du mécanisme, prévu à l'alinéa 4, s'il
+apparaît très probable que l'exercice qui suit les deux exercices déficitaires présentera un compte de fonctionnement équilibré.
 Art. 8 Non-affectation des impôts
 Les impôts ne peuvent pas en règle générale être attribués à la couverture d’un type particulier de tâches.
 Art. 9 Paiement par l’utilisateur
@@ -89,10 +86,10 @@ IFRS.
 3 Le respect des normes IPSAS ou IFRS doit garantir la transparence à travers une information immédiatement compréhensible et complète et fournir une présentation fidèle de la
 situation financière, afin de faciliter la prise de décision.
 4 Les caractéristiques qualitatives de la planification financière, du budget et des comptes, tenus conformément aux normes IPSAS ou IFRS, sont notamment l’intelligibilité, la
-
 pertinence, la comparabilité et la fiabilité qui se basent sur les principes de l’image fidèle, de la prééminence de la substance sur la forme, de la neutralité, de la prudence et de
 l’exhaustivité.
 5 Pour le surplus, les principes de l’annualité, de l’antériorité du vote, de la publicité, des spécialités qualitatives, quantitatives et temporelles et de l’échéance sont applicables.
+
 Art. 12 Annualité
 Le budget et les comptes sont établis pour l’année civile.
 Art. 13 Antériorité
@@ -116,11 +113,11 @@ Délimitation des exercices
 
 3 L’usage des comptes transitoires doit assurer une délimitation correcte des exercices comptables. (13)
 
-Titre III La planification financière et le budget
-Chapitre I Les modalités de la planification financière
+Titre III Le plan financier quadriennal et le budget(18)
+Chapitre I Les modalités du plan financier quadriennal(18)
 Art. 24 Définition
-1 La planification financière pluriannuelle comprend une estimation des besoins financiers, établis selon un ordre de priorités et une évaluation des moyens financiers y relatifs.
-2 Actualisée tous les deux ans, la planification financière sert de cadre à l’élaboration des projets de budgets annuels.
+1 Le plan financier quadriennal comprend une estimation des besoins financiers, établis selon un ordre de priorités et une évaluation des moyens financiers y relatifs. (18)
+2 Actualisé chaque année, le plan financier quadriennal sert de cadre à l'élaboration des projets de budgets annuels. (18)
 3 Son établissement suit les mêmes règles que celles de l’élaboration du budget.
 
 Chapitre II Les principes et les modalités d’établissement du budget
@@ -166,10 +163,10 @@ contrôle.
 Art. 33(13)
 Art. 34 Remboursement des dettes
 1 Dans la mesure où la situation financière et la conjoncture le permettent, des réserves doivent être constituées.
-
 2 La trésorerie qu’elles dégagent doit être utilisée au remboursement de la dette.
 
 Section 3 Les subventions
+
 Art. 35 Définition
 1 Les subventions sont des aides financières, des indemnités, des allocations accordées à des tiers.
 2 Les allocations à des tiers sont soumises à la présente loi. Les indemnités et les aides financières sont régies par la loi sur les indemnités et les aides financières, du 15 décembre
@@ -243,10 +240,10 @@ f) aux éléments d’ajustements. (16)
 7 Les dépassements de crédits concernant les lettres c à f de l’alinéa 6 sont présentés et régularisés par le Grand Conseil dans le cadre de la loi de bouclement des comptes. (16)
 8 Les tranches annuelles d’investissement votées par le Grand Conseil doivent être respectées. La commission des finances est informée des dépassements prévus, avant que de
 nouvelles dépenses ne puissent être engagées.(16)
-
 Art. 50 Crédit cadre
 1 Un crédit cadre est une dotation budgétaire générale pour un ou plusieurs exercices, en vue de fournir une ou plusieurs prestations publiques, dans le cadre d’un acte d’engagement
 pluriannuel.
+
 2 Un crédit cadre peut varier selon l’évolution de la production des quatre impôts de base :
 a) impôt sur le revenu de la personne physique;
 b) impôt sur la fortune de la personne physique;
@@ -290,8 +287,8 @@ nouvel engagement contractuel.
 qu’après l’octroi par le Grand Conseil d’un crédit complémentaire demandé dans les formes prévues au présent chapitre.
 3 Si un crédit d’investissement contient une clause d’indexation des prix, les dépenses liées au renchérissement sont approuvées avec les comptes. En cas de baisse de prix, le crédit
 est réduit d’autant.
-4 La commission des travaux peut accorder un seul crédit complémentaire par objet lorsque celui-ci est inférieur ou égal à 20% du crédit initial voté, mais au maximum pour 1 000 000
-F. Au-delà de cette limite, le crédit complémentaire est soumis au Grand Conseil.(3)
+4 La commission des travaux peut accorder un seul crédit complémentaire par objet lorsque celui-ci est inférieur ou égal à 20% du crédit initial voté, mais au maximum pour
+1 000 000 F. Au-delà de cette limite, le crédit complémentaire est soumis au Grand Conseil.(3)
 5 La commission des travaux est également compétente pour accepter une modification importante du projet qui n’entraîne pas de dépense supérieure au montant voté, notamment
 lorsque le coût des nouveaux aménagements proposés est compensé par des économies conjoncturelles ou des moins-values réalisées sur le projet initial.(6)
 Art. 55A(3) Contrôle parlementaire
@@ -311,12 +308,12 @@ Titre IV Les comptes et le bilan
 Chapitre 1 Les comptes
 Art. 58(13) Comptes
 1 Les comptes comprennent au minimum :
-a) un bilan ;
-b) un compte de fonctionnement ;
-c) un compte d'investissement ;
-d) un tableau de financement
-e) un tableau de variation des capitaux propres ;
-f) un tableau de flux de trésorerie ;
+a) un bilan;
+b) un compte de fonctionnement;
+c) un compte d'investissement;
+d) un tableau de financement;
+e) un tableau de variation des capitaux propres;
+f) un tableau de flux de trésorerie;
 g) les notes annexes.
 2 Les annexes aux comptes de l'Etat de Genève comprennent :
 a) la liste et la justification des crédits supplémentaires;
@@ -330,12 +327,13 @@ Art. 59 Clôture
 Lors du bouclement des comptes, il convient de présenter les soldes suivants :
 a) compte de fonctionnement : excédent de revenus ou de charges;
 b) compte d’investissement :
-
 1° accroissement ou diminution de l’investissement net,
 2° besoin ou excédent de financement,
 3° variation de la fortune nette ou du découvert.
-Art. 60(16) Délai
-Les comptes révisés, accompagnés du rapport de gestion sont transmis par le Conseil d'Etat au Grand Conseil au plus tard le 31 mars de l’année suivante.
+
+Art. 60(18) Délai
+1 Les comptes, accompagnés du rapport de gestion, sont présentés par les départements au Conseil d'Etat au plus tard à la fin du mois de février de l'année suivante.
+2 Le Conseil d'Etat transmet ces documents au Grand Conseil au plus tard le 31 mars.
 
 Chapitre II Le bilan
 Art. 61 Définition
@@ -365,7 +363,7 @@ Art. 65 Engagements conditionnels
 2 Le Conseil d’Etat est autorisé à facturer les garanties inscrites en pied de bilan de l’Etat de Genève. Les taux sont inscrits dans la loi établissant le budget administratif de l’Etat de
 Genève.(9)
 [Art. 66, 67] (16)
-Art. 67A(13) Réserve conjoncturelle(16)
+Art. 67A(13) Réserve conjoncturelle (16)
 1 Il peut être créé une réserve conjoncturelle.
 2 L'attribution à la réserve ou l'utilisation de la réserve se fait après détermination du résultat et doit faire l'objet d'une loi.
 
@@ -416,9 +414,9 @@ Art. 72(13) Dispositions transitoires
 2 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, appliquent les normes IAS/IFRS ou d’autres normes, restent soumises aux dites normes, jusqu’à
 l’application par celles-ci des normes IPSAS ou IFRS.
 3 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, n’appliquent pas encore les normes IAS/IFRS, sont soumises aux dispositions constitutionnelles
-
 légales et réglementaires en vigueur, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS.
 4 A des fins de comparaison, le budget ainsi que les comptes de l'année précédente doivent également être établis selon les normes IPSAS ou IFRS.
+
 Art. 73 Abrogation
 La loi générale sur le financement des travaux d’utilité publique, du 11 janvier 1964, est abrogée.
 Art. 74 Entrée en vigueur
@@ -473,11 +471,19 @@ Entrée en vigueur
 04.08.2005
 
 16.09.2005
+15.12.2005
+14.03.2008
 
 22.11.2005
 07.09.2006
 01.01.2006
 15.05.2008
+
+29.04.2008
+23.05.2008
+
+01.07.2008
+29.07.2008
 
 Modifications :
 1. n.t. : dénomination du département (44/1-2, 71 note, 71 phr. 1)
@@ -494,22 +500,16 @@ n.t. : 1/2, 32/1-2, titre VI
 10. n. : 70/3
 11. n.t. : 66/1
 12. n. : 71/e
-13. n. : (d. : 23/1-2
-23/2-3) 23/1;
+13. n. : (d. : 23/1-2 >> 23/2-3) 23/1;
 n.t. : 1, 1A, 11, 32/1-2, 43/1, 58, 66/1, 67A, 72;
 a. : 15-19, 33
 14. n.t. : 7/1-4;
 n.t. : 7/5
 15. n. : 35/3; n.t. : 35/2, 36, 37, 39, 40, 41, 42
-16. n. : (d. : 49/7
+16. n. : (d. : 49/7 >> 49/8) 49/7, 63/4;
 n.t. : 27/1, 49/6, 51, 60, 62/1, 63/1,
 67A (note);
 a. : 25/3, 57, 62/4, 64/2, 64/3, 64/5
-(d. : 64/4, 64/6
-
-49/8) 49/7, 63/4;
-
-64/2-3), 66, 67
-
-15.12.2005
-14.03.2008
+(d. : 64/4, 64/6 >> 64/2-3), 66, 67
+17. n.t. : 7
+18. n.t. : titre III, chap. I du titre III, 24/1, 24/2, 60
