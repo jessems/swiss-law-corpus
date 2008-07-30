@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/169596/fr"
+version: "2008-07-31"
+source: "https://www.lexfind.ch/tolv/169597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -173,11 +173,23 @@ c) de veiller à la réalisation des tâches incombant à leur service;
 d) d’assurer l’exécution ou la transmission des décisions qui leur sont notifiées;
 e) d’informer leurs subordonnés du fonctionnement de l’administration et du service;
 f) de veiller à la protection de la personnalité des membres du personnel. (2)
+Art. 23A(13) Utilisation des ressources informatiques
+1 Le personnel de la fonction publique qui dispose de l'accès à un poste de travail informatique, à Internet ou à un compte de messagerie électronique doit utiliser ces ressources
+informatiques à des fins professionnelles.
+2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
+
+compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
+décence.
+3 Toute propagande politique ou religieuse est interdite.
+4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
+5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
+un accès au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département, son secrétaire général ou toute autorité judiciaire. Ces
+mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.
+6 Le collège des secrétaires généraux précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives.
 Art. 24 Absences
 1 Un membre du personnel empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
 2 Tout accident doit être signalé dans le plus bref délai à l’office des assurances de l’Etat.
 3 La production d’un certificat médical peut être exigée.
-
 4 L’office du personnel effectue le contrôle des absences sur la base des rapports de service ou d’enquêtes particulières.
 Art. 25 Interdiction d’accepter des dons
 Il est interdit aux membres du personnel de solliciter ou d’accepter pour eux-mêmes, ou pour autrui, des dons ou d’autres avantages en raison de leur situation officielle.
@@ -257,10 +269,13 @@ c)
 naissance d’un enfant
 
 5
+jours (4)
 
 d)
 
 dècès du conjoint ou partenaire enregistré
+
+5
 
 e)
 
@@ -292,13 +307,6 @@ décès d’un frère ou d’une sœur
 
 2 jours
 
-jours (4)
-5
-jours (9)
-
-jours (9)
-jour (9)
-
 j)
 
 décès d’un beau-frère ou d’une belle-sœur
@@ -327,8 +335,13 @@ n)
 
 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
 obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
-6 ans)
 
+jours (9)
+
+jours (9)
+jour (9)
+
+6 ans)
 ou
 
 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
@@ -391,6 +404,7 @@ devait être mis abusivement à contribution en payant le traitement entier.
 cette période.
 
 Chapitre III Assurances
+
 Art. 42(7)
 Art. 43 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
@@ -400,7 +414,6 @@ aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 
 
 Chapitre IV Entretien de service – résiliation(11)
 Art. 44(11) Entretien de service
-
 1 Un entretien de service entre le membre du personnel et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 10 jours ouvrables avant l’entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du
@@ -469,6 +482,7 @@ Art. 51 Concours
 1 Un concours ou des examens auxquels la totalité ou une partie seulement des candidats inscrits sont appelés peuvent être organisés même après la clôture de l’inscription. Si de tels
 examens ont lieu, les candidats qui y sont soumis sont informés des résultats et peuvent demander à consulter leurs travaux annotés.
 2 L’office du personnel organise ces concours en collaboration avec les départements intéressés. Il peut déléguer cette compétence à une commission d’experts.
+
 Art. 52 Choix
 1 A compétences et qualités égales, la préférence est donnée aux candidats qui sont déjà fonctionnaires ou employés.
 2 Les candidats sont informés de la décision du Conseil d’Etat ou du chef du département intéressé.
@@ -479,7 +493,6 @@ Art. 53 Principe
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
 Art. 54 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
-
 2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2 e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
 3 Lorsqu’une absence a dépassé 30 jours civils sur une période d’observation de 3 mois, le médecin-conseil de l’Etat peut prendre contact avec le médecin traitant du fonctionnaire et
 décide de toute mesure pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat. Le médecin-conseil remet à l’intéressé, à l’office du personnel et au chef de service
@@ -553,6 +566,7 @@ Art. 63 Rémunération
 2 Il n’est dû que pour autant que l’auxiliaire soit présent à son travail et est supprimé en cas d’absence.
 3 Le barème des salaires est fixé par l’office du personnel.
 Art. 64 Absences
+
 1 En cas d’absence pour cause de maladie ou d’accident, attestée par un certificat médical, ou pour cause de service militaire, de service civil, ou de protection civile, seul l’auxiliaire
 exerçant une activité régulière faisant l’objet d’une rétribution mensuelle a droit à une indemnité remplaçant le salaire.
 2 Dans ce cas, les articles 41 et 59 s’appliquent.
@@ -562,7 +576,6 @@ Art. 65(7)
 
 Titre IX Dispositions relatives aux apprentis
 Chapitre I Dispositions générales
-
 Art. 66 Dispositions générales
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et la loi sur la formation
 professionnelle du 15 juin 2007.(12)
@@ -757,8 +770,10 @@ vigueur
 11.10.2007
 
 17.03.2008
+23.07.2008
 
 01.04.2008
+31.07.2008
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -780,5 +795,6 @@ a. : 34/2c
 11. n. : (d. : 44
 n.t. : chap. IV du titre V
 12. n.t. : 66/1, 77/2
+13. n. : 23A
 
 44A) 44, 46A;
