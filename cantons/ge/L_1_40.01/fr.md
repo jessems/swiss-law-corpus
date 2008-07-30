@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40.01"
 title: "Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2006-12-21"
-source: "https://www.lexfind.ch/tolv/171616/fr"
+version: "2008-07-31"
+source: "https://www.lexfind.ch/tolv/171617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31052"
 format: "pdf"
 ---
@@ -66,6 +66,8 @@ Art. 12 Accessibilité des cours et squares
 Les squares et les cours doivent être accessibles pour les services publics (notamment nettoiement, incendie) par des passages réservés soit au travers des constructions ellesmêmes, soit le long de celles-ci. Ces passages doivent avoir au moins 3 m de largeur et 3,25 m de hauteur.
 Art. 13 Bâtiments publics
 L’emplacement de tout bâtiment public doit faire l’objet d’une étude de quartier approuvée par le département. (16)
+Art. 13A(18) Garages et stationnement
+En matière de garage et de stationnement, les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 23 juillet 2008, sont applicables.
 
 Section 2(4) Exécution des travaux
 Art. 14 Plan de zone et tableau de contribution
@@ -85,10 +87,10 @@ Art. 18 Avis aux propriétaires
 1 Les conclusions du rapport de l’expert sont communiquées par les services du département des constructions et des technologies de l'information (16) et par lettre recommandée à
 chaque propriétaire intéressé. Ces documents sont accompagnés d’un bordereau indiquant la contribution de plus-value demandée.
 2 Pour l’envoi de l’extrait du rapport d’expertise et du bordereau de contribution, il est procédé conformément aux prescriptions du présent règlement en matière d’enquête publique.
+
 Art. 19(13) Recours
 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Une
 fois le délai de recours écoulé, les dispositions des articles 21 et 24 de la loi sur l’extension sont appliquées.
-
 Art. 20 Accord en cas de cession de terrain
 Lorsque l’exécution d’un travail nécessite l’acquisition d’un terrain, la contribution de plus-value due par le propriétaire qui cède le terrain peut être fixée d’un commun accord entre celuici et le département des constructions et des technologies de l'information, (16) sans qu’il soit nécessaire de recourir aux formalités ci-dessus. Dans ce cas, il y a compensation, à due
 concurrence, entre le prix d’achat et la contribution de plus-value due par le propriétaire.
@@ -248,10 +250,12 @@ ou localités
 15.11.1995
 30.05.2006
 13.12.2006
+23.07.2008
 
 23.11.1995
 30.05.2006
 21.12.2006
+31.07.2008
 
 Modifications :
 1. n.t. : 28
@@ -278,3 +282,4 @@ Création du RSG
 15. n.t. : annexe
 16. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 5, 9, 10, 13, 14, 17, 18, 20, 21, 23, 33)
 17. n.t. : annexe ch. 9
+18. n. : 13A
