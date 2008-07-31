@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della sicurezza interna
 120
 
 (LMSI)
-del 21 marzo 1997 (Stato 1° gennaio 2008)
+del 21 marzo 1997 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 54 capoverso 1 e 57 capoverso 2 della Costituzione federale1,
@@ -47,7 +47,6 @@ illecito di armi e materiali radioattivi nonché al trasferimento illegale di te
 3 La Confederazione assiste le autorità di polizia e di perseguimento penale compe-
 
 tenti, trasmettendo loro informazioni relative alla criminalità organizzata, in particolare quando si tratta di collaborare con autorità di sicurezza estere.
-4 Sono misure preventive:
 
 RU 1998 1546
 1
@@ -66,6 +65,8 @@ Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 
 120
 
 Sicurezza della Confederazione
+
+4 Sono misure preventive:
 
 a.
 
@@ -122,7 +123,6 @@ Principio
 1 Della sicurezza interna del proprio territorio è responsabile in primo luogo ogni
 
 singolo Cantone.
-
 5
 6
 
@@ -195,7 +195,7 @@ l’Ufficio federale può assumere la direzione.
 8
 9
 
-Nuovo testo giusta il n. II 1 dell'all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore
+Nuovo testo giusta il n. II 1 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore
 dal 1° gen. 2008 (RS 192.12).
 RS 192.12
 Nuovo testo giusta il n. n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
@@ -580,7 +580,7 @@ la comunicazione è indispensabile alla salvaguardia di interessi considerevoli 
 4 La comunicazione all’estero non può avvenire se la persona interessata dovesse, in
 
 ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione
-europea dei diritti dell’uomo del 4 novembre 195015.
+del 4 novembre 195015 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali.
 5 Se i dati personali sono richiesti nel quadro di una procedura, si applicano le dispo-
 
 sizioni determinanti in materia di assistenza giudiziaria.
@@ -771,9 +771,9 @@ RS 235.1
 
 Sicurezza della Confederazione
 
-3 Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la per-
+3 Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la
 
-sona interessata può ricorrere a un’istanza ricorsuale indipendente dall’amministrazione.
+persona interessata può ricorrere al Tribunale amministrativo federale.23
 4 Il servizio specializzato sottopone per scritto la valutazione del rischio per la sicu-
 
 rezza all’autorità competente in merito alla nomina o al conferimento della funzione.
@@ -783,7 +783,7 @@ capoverso 1 lettera d.
 5 Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i
 
 diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la
-conservazione, l’ulteriore utilizzazione e la distruzione dei dati. Esso nomina l’autorità di ricorso e ne disciplina la procedura.
+conservazione, l’ulteriore utilizzazione e la distruzione dei dati. …24
 
 Sezione 5: Compiti relativi alla protezione di persone ed edifici
 Art. 22
@@ -821,14 +821,21 @@ gli edifici e le manifestazioni per la cui protezione vengono impiegati altri
 servizi.
 
 2 Per tutti gli edifici in cui sono sistemate autorità federali, l’immediata polizia
-(art. 14 della LF del 26 mar. 193423 sulle garanzie politiche e di polizia in favore
+(art. 14 della LF del 26 mar. 193425 sulle garanzie politiche e di polizia in favore
 della Confederazione) è esercitata dai capi dei Dipartimenti, gruppi, uffici o altre
-autorità federali che vi sono sistemati. Essi prendono le misure di protezione adeguate, d’intesa con l’Ufficio federale.
 
 23
 
+24
+25
+
 12
 
+Nuovo testo giusta il n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
+Per. abrogato dal n. II 1 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I
 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi ora la L del 13 dic. 2002 sul
 Parlamento (RS 171.10).
@@ -837,6 +844,7 @@ Misure per la salvaguardia della sicurezza interna
 
 120
 
+autorità federali che vi sono sistemati. Essi prendono le misure di protezione adeguate, d’intesa con l’Ufficio federale.
 3I
 
 Cantoni assicurano la protezione degli altri beni della Confederazione nella
@@ -860,7 +868,7 @@ D’intesa con l’Ufficio federale, i Cantoni prendono sul loro territorio le m
 necessarie all’adempimento degli obblighi di protezione che incombono alla Svizzera in virtù del diritto internazionale pubblico; se necessario, collaborano con i servizi
 di sicurezza delle organizzazioni internazionali o delle missioni diplomatiche stabilite sul loro territorio nonché con le autorità di polizia estere competenti per le questioni di sicurezza nelle regioni di frontiera.
 
-Sezione 5a:24
+Sezione 5a:26
 Misure contro la violenza in occasione di manifestazioni sportive
 Art. 24a
 
@@ -875,6 +883,8 @@ di manifestazioni sportive in Svizzera e all’estero.
 contro cui sono state prese misure quali divieti di accedere a stadi o misure ai sensi
 degli articoli 24b–24e, se la misura:
 
+26
+
 a.
 
 è stata pronunciata o confermata da un’autorità giudiziaria;
@@ -888,13 +898,6 @@ c.
 
 è necessaria per la salvaguardia della sicurezza di persone o della manifestazione sportiva considerata e si può rendere verosimile che è giustificata.
 
-3 Il sistema d’informazione elettronico può contenere i dati seguenti: fotografia,
-
-cognome, nome, data e luogo di nascita, luogo d’origine, indirizzo, tipo di misura e
-motivo della misura, come condanna, inchiesta penale, comunicazioni della polizia,
-
-24
-
 Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007
 RU 2006 3703 3709; FF 2005 5009).
 
@@ -904,6 +907,10 @@ RU 2006 3703 3709; FF 2005 5009).
 
 Sicurezza della Confederazione
 
+3 Il sistema d’informazione elettronico può contenere i dati seguenti: fotografia,
+
+cognome, nome, data e luogo di nascita, luogo d’origine, indirizzo, tipo di misura e
+motivo della misura, come condanna, inchiesta penale, comunicazioni della polizia,
 riprese video, nonché autorità che ha disposto la misura, violazioni di misure, organizzazioni, eventi.
 4 Le autorità e i servizi di cui all’articolo 13 che dispongono di informazioni ai sensi
 del capoverso 1 sono tenuti a trasmetterle all’Ufficio federale.
@@ -932,10 +939,10 @@ impedire atti di violenza in occasione di manifestazioni sportive. La protezione
 fonte va garantita.
 10 Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’infor-
 
-mazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 199225 sulla protezione dei dati. L’Ufficio federale comunica alla
+mazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 199227 sulla protezione dei dati. L’Ufficio federale comunica alla
 persona interessata la registrazione e la cancellazione dei dati che la riguardano nel
 sistema d’informazione.
-Art. 24b26
+Art. 24b28
 
 Aree vietate
 
@@ -943,21 +950,21 @@ Aree vietate
 
 orari, a un’area esattamente delimitata in prossimità di una manifestazione sportiva
 (area vietata), se è provato che in occasione di manifestazioni sportive ha partecipato
-ad atti violenti contro persone o cose. L’autorità cantonale competente definisce i
-confini delle singole aree vietate.
-2 Il divieto è valido per la durata massima di un anno.
-25
-26
+27
+28
 
 14
 
-RS 235.1; FF 2005 5009
+RS 235.1
 Questo art. è applicabile fino al 31 dic. 2009.
 
 Misure per la salvaguardia della sicurezza interna
 
 120
 
+ad atti violenti contro persone o cose. L’autorità cantonale competente definisce i
+confini delle singole aree vietate.
+2 Il divieto è valido per la durata massima di un anno.
 3 Il divieto è pronunciato mediante decisione formale dalle autorità del Cantone in
 
 cui la persona risiede o in cui ha partecipato agli atti violenti. Le autorità del Cantone in cui si sono verificati gli atti violenti hanno la precedenza. Il Servizio centrale
@@ -995,16 +1002,16 @@ Servizio centrale possono presentare la relativa richiesta.
 6 Il
 
 divieto è segnalato nel Sistema di ricerca informatizzato di polizia RIPOL
-(art. 351bis CP27).
+(art. 351bis CP29).
 
-Art. 24d28
+Art. 24d30
 
 Obbligo di presentarsi alla polizia
 
 1 Una persona può essere obbligata a presentarsi alla polizia in determinati orari se:
 
-27
-28
+29
+30
 
 a.
 
@@ -1017,11 +1024,6 @@ in base a elementi concreti e attuali si deve presumere che altre misure non
 la distolgono dal commettere atti violenti in occasione di manifestazioni
 sportive; oppure
 
-c.
-
-l’obbligo di presentarsi alla polizia rappresenta nel caso particolare la misura
-meno severa.
-
 RS 311.0. Con l’entrata in vigore della revisione del Codice penale del 13 dic. 2002
 (FF 2002 7351) l’art. 351bis diventa art. 349.
 Questo art. è applicabile fino al 31 dic. 2009.
@@ -1032,6 +1034,11 @@ Questo art. è applicabile fino al 31 dic. 2009.
 
 Sicurezza della Confederazione
 
+c.
+
+l’obbligo di presentarsi alla polizia rappresenta nel caso particolare la misura
+meno severa.
+
 2 La persona interessata deve presentarsi al posto di polizia designato nella deci-
 
 sione, negli orari indicati. Di principio si tratta di un posto di polizia nel luogo di
@@ -1039,7 +1046,7 @@ residenza. Nel designare luogo e orari, l’autorità tiene conto della situazio
 3 L’obbligo di presentarsi alla polizia è imposto con decisione formale dall’autorità
 
 del Cantone di residenza della persona interessata. Il Servizio centrale può presentare la relativa richiesta.
-Art. 24e29
+Art. 24e31
 
 Fermo preventivo di polizia
 
@@ -1084,8 +1091,7 @@ Effetto sospensivo
 Il ricorso contro le misure secondo gli articoli 24b–24e ha effetto sospensivo solo se
 non ne risulta pregiudicato lo scopo della misura e se l’autorità di ricorso o il giudice
 lo accorda espressamente in una decisione incidentale.
-
-29
+31
 
 16
 
@@ -1104,7 +1110,7 @@ Competenza e procedura
 24d e 24e.
 2 Per l’esecuzione delle misure di cui alla presente sezione, l’autorità competente
 
-rinvia alla comminatoria dell’articolo 292 del Codice penale30.
+rinvia alla comminatoria dell’articolo 292 del Codice penale32.
 3 I Cantoni comunicano all’Ufficio federale:
 
 a.
@@ -1126,7 +1132,7 @@ Art. 25
 Controllo parlamentare
 
 Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni della
-gestione conformemente alla legge 23 marzo 196231 sui rapporti fra i Consigli.
+gestione conformemente alla legge 23 marzo 196233 sui rapporti fra i Consigli.
 Art. 26
 
 Controllo amministrativo
@@ -1151,8 +1157,8 @@ Rapporti
 rale, i Cantoni e l’opinione pubblica sulla valutazione che fa dello stato della minaccia nonché sulle attività degli organi di sicurezza della Confederazione.
 2 Il Dipartimento informa i governi cantonali sull’evoluzione della minaccia.
 
-30
-31
+32
+33
 
 RS 311.0
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I
@@ -1200,7 +1206,7 @@ Art. 31
 
 Modifica del diritto vigente
 
-La legge federale del 19 giugno 199232 sulla protezione dei dati è modificata come
+La legge federale del 19 giugno 199234 sulla protezione dei dati è modificata come
 segue:
 Art. 24
 Abrogato
@@ -1211,11 +1217,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:33
+Data dell’entrata in vigore:35
 Sezione 4: 1o gennaio 1999
 Rimanenti disposizioni: 1o luglio 1998
-32
-33
+34
+35
 
 18
 
