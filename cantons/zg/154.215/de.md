@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.215"
 title: "Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals"
 lang: "de"
-version: "2005-12-17"
-source: "https://www.lexfind.ch/tolv/110877/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/110879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20675"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ BGS 154.211
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 154.215
 §2
@@ -52,6 +52,17 @@ Das Gleiche gilt für Kurse im Rahmen der Zentralschweizer Verwaltungsweiterbild
 3
 Die in die Arbeitszeit fallende Abwesenheit gilt als bezahlter Urlaub. Der
 Kanton übernimmt die Kosten für eine allfällige Stellvertretung.
+4
+Lehrpersonen an Zuger Berufsfachschulen werden an ihre obligatorische Ausbildung zu Berufsfachschullehrpersonen an eidgenössisch anerkannten Lehrerbildungsstätten für Berufsfachschullehrpersonen folgende
+Beiträge in Form von anrechenbaren Lektionen geleistet:1)
+a) Bei einem Vollpensum insgesamt höchstens 15 Jahreslektionen, bezogen
+auf die ganze Ausbildungszeit, wobei die Aufteilung auf mehrere Semester zulässig ist;
+b) Bei einem Teilpensum entsprechend anteilsmässig, wobei die Aufteilung
+auf mehrere Semester zulässig ist und in der Regel dem Durchschnitt des
+vorhergehenden Berufsfachschulunterrichtsumfangs entspricht;
+c) Für Lehrpersonen mit einem Pensum von unter 50 % kann die Volkswirtschaftsdirektion je nach Interessenlage von Bst. b abweichen, sofern die
+Lehrperson eine Rückzahlungsverpflichtung gemäss § 4 Abs. 3 dieses
+Reglements eingeht.
 §3
 Freiwillige Weiter- oder Zusatzbildung
 Kostenübernahme und Auflagen
@@ -63,11 +74,17 @@ vollen Zeitaufwand. Ab einer Kostenübernahme von total CHF 4000.– ist die
 Bewilligung an die Verpflichtungszeit und die Rückzahlungsbedingungen
 gemäss § 4 geknüpft.
 2
-An freiwillige Weiter- oder Zusatzbildung gemäss § 28 Abs. 2 der Personalverordnung, welche nur teilweise im Interesse des Kantons liegt, wird
-ein entsprechender prozentualer Anteil (maximal 50 %) sowohl bezüglich
-Kursgeld und Kursspesen als auch bezüglich Zeitaufwand vom Kanton übernommen. Ab einer Kostenübernahme von total CHF 2000.– ist die Bewilligung an die Verpflichtungszeit und die Rückzahlungsbedingungen gemäss
-§ 4 geknüpft. Sofern die Weiter- oder Zusatzausbildung zu Lohnerhöhungen
-führt, wird in der Regel kein Beitrag geleistet und keine arbeitsfreie Zeit gewährt.
+An freiwillige Weiter- oder Zusatzbildung gemäss § 28 Abs. 2 der Personalverordnung, welche nur teilweise im Interesse des Kantons liegt, wird ein
+entsprechender prozentualer Anteil (maximal 50 %) sowohl bezüglich Kurs1)
+
+2
+
+Fassung gemäss Änderung vom 22. Jan. 2008 (GS 29, 641); in Kraft am 1. Aug. 2008.
+
+154.215
+geld und Kursspesen als auch bezüglich Zeitaufwand vom Kanton übernommen. Ab einer Kostenübernahme von total CHF 2000.– ist die Bewilligung an
+die Verpflichtungszeit und die Rückzahlungsbedingungen gemäss § 4 geknüpft. Sofern die Weiter- oder Zusatzausbildung zu Lohnerhöhungen führt,
+wird in der Regel kein Beitrag geleistet und keine arbeitsfreie Zeit gewährt.
 3
 An freiwillige Weiter- und Zusatzbildung, die ausschliesslich im Interesse der oder des Mitarbeitenden liegt, wird kein Beitrag geleistet. Sie ist
 während der arbeitsfreien Zeit zu absolvieren oder während bewilligtem unbezahltem Urlaub.
@@ -76,10 +93,7 @@ Verpflichtungszeit und Rückzahlungsverpflichtung
 1
 Bei einem von der oder dem Mitarbeitenden verursachten Abbruch
 der Weiter- oder Zusatzbildung sowie bei Austritt aus dem Staatsdienst vor
-Beendigung derselben sind die während der Weiter- oder Zusatzbildung be2
-
-154.215
-zahlten Kursgelder und Kursspesen sowie die Lohn- und Sozialkosten dem
+Beendigung derselben sind die während der Weiter- oder Zusatzbildung bezahlten Kursgelder und Kursspesen sowie die Lohn- und Sozialkosten dem
 Kanton voll zurückzuerstatten.
 2
 Bei unverschuldetem Abbruch der Weiter- oder Zusatzbildung seitens
@@ -97,14 +111,16 @@ Der Regierungsrat kann auf die Rückerstattung ausnahmsweise ganz
 oder teilweise verzichten.
 5
 Die Verpflichtungszeit und Rückzahlungsverpflichtung werden entweder verfügt oder vertraglich vereinbart.
-
 §5
 Studienurlaub
 a) Geltungsbereich
 Ein ganz oder teilweise bezahlter Studienurlaub kann den Amts- und Abteilungsleiterinnen und -leitern sowie Mitarbeitenden der Verwaltung mit
 Hochschulabschluss, Fachhochschulabschluss und höherem Fachschulabschluss sowie dem Lehrpersonal aller kantonalen Schulen gewährt werden.
 Als kantonale Schulen gelten jene, die am Tage des Erlasses dieses Reglements als solche bestanden.
+3
+2. A. – 1. 8. 2008 – 5
 
+154.215
 §6
 b) Voraussetzungen
 1
@@ -113,14 +129,12 @@ Erfüllung von zehn Dienstjahren in der kantonalen Verwaltung bzw. an kantonalen
 Gesuchstellende durchschnittlich zu mindestens 50 % angestellt war und in
 dieser Zeit stets eine gute Qualifikation erhalten hat. An kantonalen Schulen
 werden auch frühere Dienstjahre an den Zuger Lehrerinnen- und Lehrerseminaren sowie an der Teilschule Zug der Pädagogischen Hochschule Zentralschweiz angerechnet.
-3
-2. A. – 1. 1. 2007 – 0
-
-154.215
 2
 An den kantonalen Schulen kann pro Schuljahr Studienurlaub im Umfang einer Personaleinheit gewährt werden (Ausnahmen: Kantonsschule 3,
 Gewerblich-industrielle Berufsschule 2 Personaleinheiten). Der Regierungsrat kann aus wichtigen Gründen davon abweichen.1)
-
+3
+Die zuständigen Direktionen können nicht beanspruchte Studienurlaube
+einer Schule einer anderen Schule zuteilen.2)
 §7
 c) Dauer
 Ein ganz oder teilweise bezahlter Studienurlaub kann einmal für höchstens sechs Monate bewilligt werden. Der Urlaub kann auch in zweimal drei
@@ -137,6 +151,16 @@ Kursgeld und Kursspesen gehen in jedem Fall zu Lasten der oder des Beurlaubten.
 3
 Nach Abschluss des Studienurlaubs ist der entsprechenden Direktion ein
 Bericht einzureichen.
+
+1)
+2)
+
+4
+
+Fassung gemäss Änderung vom 6. Dez. 2005 (GS 28, 569); in Kraft am 17. Dez. 2005.
+Fassung gemäss Änderung vom 1. Juli. 2008 (GS 29, 819); in Kraft am 1. Aug. 2008.
+
+154.215
 §9
 e) Dienstverhältnis
 Durch den Urlaub wird das Dienstverhältnis nicht unterbrochen. Im betreffenden Jahr kann der Ferienanspruch bei einer Urlaubsdauer von mehr als
@@ -149,13 +173,6 @@ Studienurlaubs sowie bei Austritt aus dem Staatsdienst vor Beendigung desselben 
 2
 Bei unverschuldetem Abbruch des Studienurlaubs seitens der oder des
 Mitarbeitenden besteht keine Rückzahlungspflicht.
-1)
-
-4
-
-Fassung gemäss Änderung vom 6. Dez. 2005 (GS 28, 569); in Kraft am 17. Dez. 2005.
-
-154.215
 3
 Bei Austritt aus dem Staatsdienst innerhalb von drei Jahren nach Beendigung des Studienurlaubs ist das während des Urlaubs bezogene Gehalt inkl.
 Sozialkosten anteilmässig wie folgt zurückzuerstatten:
@@ -166,7 +183,6 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der
 Verpflichtungszeit besteht keine Rückzahlungspflicht.
 4
 Die Verpflichtungszeit und Rückzahlungsverpflichtung werden entweder verfügt oder vertraglich vereinbart.
-
 § 11
 g) Stellvertretungskosten
 Die Kosten für eine allfällige Stellvertretung der oder des Beurlaubten
@@ -176,40 +192,27 @@ Amtes zu belasten.
 Aufhebung bisherigen Rechts
 Die Richtlinien betreffend Fort- und Weiterbildung des hauptamtlichen
 Staatspersonals vom 10. Juli 19901) werden aufgehoben.
-§ 13
-Änderung bisherigen Rechts
-Folgende Verordnungen werden geändert:
-a) Verordnung über die Kantonsschule vom 26. August 19972):
-§ 15 Abs. 2 Bst. b) und Abs. 3 aufgehoben;
-b) Verordnung über das kantonalen Gymnasium Menzingen vom 9. Juli
-20023):
-§ 14 Abs. 2 Bst. b) und Abs. 3 aufgehoben;
-c) Verordnung über die Berufsvorbereitungsschule vom 10. Juli 20014):
-§ 11 aufgehoben;
-d) Verordnung über die Diplommittelschule vom 19. Mai 19985):
-§ 11 Abs. 1 Bst. b) und Abs. 2 aufgehoben.
-nicht in GS
-GS 25, 681 (BGS 414.111)
-3)
-GS 27, 441 (BGS 414.112)
-4)
-GS 27, 147 (BGS 414.18)
-5)
-GS 26, 31 (BGS 414.19)
+
 1)
-2)
+
+nicht in GS
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 154.215
+§ 13
+Änderung bisherigen Rechts
+Folgende Verordnungen werden geändert:1)
 § 14
 Inkrafttreten
 Dieses Reglement tritt am Tage nach der Veröffentlichung im Amtsblatt in
-Kraft1) und wird in die Gesetzessammlung aufgenommen.
+Kraft2) und wird in die Gesetzessammlung aufgenommen.
 
 1)
+2)
 
 6
 
+Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
 Inkrafttreten am 28. Mai 2005
