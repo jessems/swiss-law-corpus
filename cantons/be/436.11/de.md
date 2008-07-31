@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114389/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/114394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -129,7 +129,7 @@ Wirtschaft und Verwaltung,
 
 d
 
-Maturitätsschulen.
+Gymnasien. [Fassung vom 27. 3. 2007]
 
 2 Sie arbeitet zusammen mit
 
@@ -392,7 +392,9 @@ c
 eine Aufnahmeprüfung bestanden hat. Eine abgeschlossene Berufsmaturität wird angemessen
 berücksichtigt.
 
-2 Der Regierungsrat legt die Zulassungsbedingungen fest.
+2 Der Regierungsrat legt die Zulassungsbedingungen fest und regelt die Aufnahmeprüfungen. [Fassung
+
+vom 27. 3. 2007]
 3 Das Universitätsstatut regelt das Verfahren der Zulassung, insbesondere die Voranmeldung und die
 
 Immatrikulation, und das Verfahren der Exmatrikulation.
@@ -1252,3 +1254,5 @@ BAG 01–43, in Kraft am 1. 9. 2001
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+27.3.2007 G
+Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
