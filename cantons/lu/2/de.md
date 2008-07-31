@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "2"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56277/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/56281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10593"
 format: "pdf"
 ---
@@ -13,9 +13,7 @@ Bürgerrechtsgesetz
 vom 21. November 1994 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf § 48 der Staatsverfassung 1 und auf die Artikel 6 Absatz 2 und 29 Absatz 2 des Bundesgesetzes
-über Erwerb und Verlust des Schweizer Bürgerrechts 2 ,
-nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994 3 ,
+nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom 3. Mai 1994 1 , 2
 
 beschliesst:
 
@@ -29,13 +27,12 @@ a.
 
 Kantonsbürgerrecht: Bürgerrecht des Kantons Luzern,
 
-b. Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Bürgergemeinde oder, wo diese aufgelöst ist, in
-einer luzernischen Einwohnergemeinde, 4
+b. Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Einwohnergemeinde, 4
 c.
 
 Korporationsbürgerrecht: Bürgerrecht in einer luzernischen Personalkorporationsgemeinde,
 
-d. Gemeinden sind die Bürgergemeinden oder, wo diese aufgelöst sind, die Einwohnergemeinden, 4
+d. Gemeinden sind die Einwohnergemeinden, 4
 e. Bundesgesetz: Bundesgesetz über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September
 1952 5 .
 §2
@@ -357,7 +354,7 @@ Zuständigkeiten
 
 a. die Gemeindeversammlung für die Zusicherung des Gemeindebürgerrechts an ausländische
 Gesuchsteller und Gesuchstellerinnen gemäss § 13;
-b. der Gemeinde- oder der Bürgerrat für die
+b. der Gemeinderat für die
 – Erteilung des Gemeindebürgerrechts an schweizerische Gesuchsteller und Gesuchstellerinnen
 gemäss § 12,
 – Entlassung aus dem Gemeindebürgerrecht, soweit damit nicht der Verlust des Schweizer
@@ -392,9 +389,8 @@ Nichtigerklärung nach Artikel 41 Absatz 2 des Bundesgesetzes.
 
 2 Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts gemäss den
 
-Unterabsätzen 1a und b ganz oder teilweise dem Gemeinde- oder dem Bürgerrat, der
-Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission
-übertragen.
+Unterabsätzen 1a und b ganz oder teilweise dem Gemeinderat, der Gemeindeversammlung, dem
+Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission übertragen. 17
 
 3 Die Stimmberechtigten können das Recht auf Erteilung des Korporationsbürgerrechts gemäss Unterabsatz
 
@@ -449,10 +445,10 @@ Familienangehörigen haben Anspruch auf Akteneinsicht.
 
 Verfahrensordnung
 
-1 Soweit das Justiz- und Sicherheitsdepartement, der Gemeinderat, der Bürgerrat, der Korporationsrat oder
+1 Soweit das Justiz- und Sicherheitsdepartement, der Gemeinderat, der Korporationsrat oder eine
 
-eine Kommission gemäss § 30 Absätze 2 und 3 gestützt auf dieses Gesetz entscheiden, ist das
-Verwaltungsrechtspflegegesetz sinngemäss anwendbar.
+Kommission gemäss § 30 Absätze 2 und 3 gestützt auf dieses Gesetz entscheiden, ist das
+Verwaltungsrechtspflegegesetz sinngemäss anwendbar. 19
 
 2 Gegen Entscheide aufgrund dieses Gesetzes ist die Verwaltungsgerichtsbeschwerde ausgeschlossen.
 
@@ -468,14 +464,15 @@ V. Schlussbestimmungen
 Aufhebung von Erlassen
 
 Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember
-1922 19 und die sich darauf beziehende Verordnung 20 , sowie das Gesetz über die Einführung des
-Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 21 werden
+1922 20 und die sich darauf beziehende Verordnung 21 , sowie das Gesetz über die Einführung des
+Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 9. Oktober 1956 22 werden
 aufgehoben.
+
 § 38
 
 Änderung des Gemeindegesetzes
 
-Das Gemeindegesetz vom 9. Oktober 1962 22 wird wie folgt geändert:
+Das Gemeindegesetz vom 9. Oktober 1962 23 wird wie folgt geändert:
 
 § 40 Unterabsatz 1d
 
@@ -496,7 +493,7 @@ diesem Gesetz beurteilt.
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 23 .
+Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 24 .
 
 Luzern, 21. November 1994
 
@@ -505,10 +502,9 @@ Der Präsident: Anton F. Steffen
 Der Staatsschreiber: Viktor Baumeler
 
 * K 1994 3261 und G 1995 21
-1 SRL Nr. 1
-2 SR 141.0
-3 GR 1993 98 und 1994 765
-4 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+1 GR 1993 98 und 1994 765
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+4 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 5 SR 141.0
 6 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 7 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 10, 16,
@@ -523,13 +519,14 @@ Der Staatsschreiber: Viktor Baumeler
 14 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-17 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+17 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 18 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
-19G X 487 (SRL Nr. 2)
-20 V XV 647 (SRL Nr. 3)
-21 G XV 164 (SRL Nr. 4)
-22 SRL Nr. 150
-23 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325).
+19 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+20 G X 487 (SRL Nr. 2)
+21 V XV 647 (SRL Nr. 3)
+22 G XV 164 (SRL Nr. 4)
+23 SRL Nr. 150
+24 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325).
 
 Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
 Nr. der
@@ -577,15 +574,35 @@ K 2007 740
 
 G 2007 108
 
-§1
-Titel vor § 18, § 18
-§§ 30, 33
-§§ 11, 14, 16, 17, 19,
-20, 27, 28
-
 geändert
 aufgehoben
 geändert
 geändert
 
+4.
+5.
+
+Änderung
+Änderung
+
+28. 4. 08
+28. 4. 08
+
+K 2008 1145
+K 2008 1187
+
+G 2008 256
+G 2008 294
+
+§1
+Titel vor § 18, § 18
+§§ 30, 33
+§§ 11, 14, 16, 17, 19,
+20, 27, 28
+Ingress
+§§ 1, 30, 35
+
 1
+
+geändert
+geändert
