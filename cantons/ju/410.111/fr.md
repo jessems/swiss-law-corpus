@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47126/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/47129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -2506,13 +2506,14 @@ une appréciation pour le français et la mathématique.
 Dans les deuxième et troisième cycles de l'enseignement primaire, les
 résultats scolaires sont appréciés de la manière suivante :
 a) au moyen de notes chiffrées dans les disciplines de français, de
-mathématique, d'environnement et également d'allemand en sixième
-année;
+mathématique, d'environnement et également d'allemand dès la
+cinquième année;
 b) au moyen d'appréciations dans toutes les autres disciplines du plan
 d'études, à l'exception de l'histoire biblique, de l'éducation générale et
 sociale et des cours facultatifs;
-c) au moyen de la mention "suivi" ou "non suivi" pour l'histoire biblique et les
-cours facultatifs.
+c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
+semestre de la troisième année, pour l'histoire biblique et les cours
+facultatifs.38)
 
 3
 
@@ -4754,6 +4755,9 @@ Nouvelle teneur du titre selon le ch. l de l'ordonnance du 7 mars 2006, en vigue
 37)
 Nouvelle teneur selon l'article 10 de l'ordonnance du 24 octobre 2006 fixant les conditions
 cadres pour les transports scolaires (RSJU 410.113), en vigueur depuis le 1er janvier 2007
+38)
+Nouvelle teneur selon le ch. l de l'ordonnance du 17 juin 2008, en vigueur depuis le
+1er août 2008
 2)
 
 76
