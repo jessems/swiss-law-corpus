@@ -4,8 +4,8 @@ sr: "232.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355"
 title: "Loi fédérale du 25 mars 1954 concernant la protection de l'emblème et du nom de la Croix-Rouge"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1297_1327_1355-20070201-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1297_1327_1355-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et du nom de la Croix-Rouge
 
 232.22
 
-du 25 mars 1954 (Etat le 23 janvier 2007)
+du 25 mars 1954 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les conventions de Genève du 12 août 1949 pour la protection des victimes
@@ -26,8 +26,8 @@ arrête:
 Art. 1
 1 L’emblème de la croix rouge sur fond blanc et les mots «croix rouge» ou «croix de
 
-Genève» ne pourront, mis à part les cas visés dans les articles suivants, être employés, soit en temps de paix, soit en temps de guerre, que pour signaler le personnel
-et le matériel protégés par:
+Genève» ne pourront, mis à part les cas visés dans les articles suivants, être
+employés, soit en temps de paix, soit en temps de guerre, que pour signaler le personnel et le matériel protégés par:
 a.
 
 la Convention de Genève du 12 août 1949 pour l’amélioration du sort des
@@ -41,13 +41,14 @@ blessés, des malades et des naufragés des forces armées sur mer5;
 à savoir le personnel, les formations, les transports, les établissements et le matériel
 du service de santé de l’armée, y compris les secours sanitaires volontaires de la
 Croix-Rouge suisse, ainsi que les aumôniers attachés aux forces armées.
-2 L’emblème du troisième Protocole du 8 décembre 2005 aux Conventions de Ge-
+2 L’emblème du troisième Protocole du 8 décembre 2005 aux Conventions de
+Genève6 peut être employé à titre temporaire à la place de l’emblème mentionné à
+l’al. 1 et aux mêmes conditions si cet emploi:
 
-nève6 peut être employé à titre temporaire à la place de l’emblème mentionné à l’al.
-1 et aux mêmes conditions si cet emploi:
 a.
 
-renforce la protection du personnel, des formations, des transports, des établissements et du matériel du service de santé de l’armée ainsi que des aumôniers attachés aux forces armées qui sont ainsi signalés;
+renforce la protection du personnel, des formations, des transports, des établissements et du matériel du service de santé de l’armée ainsi que des
+aumôniers attachés aux forces armées qui sont ainsi signalés;
 
 b.
 
@@ -86,8 +87,8 @@ guerre8, à savoir le personnel, les bâtiments et le matériel des hôpitaux ci
 que les transports de blessés et de malades civils, d’infirmes et de femmes en couches.
 Art. 3
 L’emblème de la croix rouge sur fond blanc pourra être employé pour signaler, en
-temps de guerre, les zones et localités sanitaires exclusivement réservées à des blessés et malades et créées conformément à l’art. 23 de la Convention de Genève du 12
-août 1949 pour l’amélioration du sort des blessés et des malades dans les forces
+temps de guerre, les zones et localités sanitaires exclusivement réservées à des blessés et malades et créées conformément à l’art. 23 de la Convention de Genève du
+12 août 1949 pour l’amélioration du sort des blessés et des malades dans les forces
 armées en campagne9 ou à l’art. 14 de la Convention de Genève du 12 août 1949
 relative à la protection des personnes civiles en temps de guerre10.
 Art. 4
@@ -118,7 +119,7 @@ du troisième prot. add. du 8 déc. 2005 aux conv. de Genève de 1949, relatif �
 d’un signe distinctif additionnel, en vigueur depuis le 1er fév. 2007 (RO 2007 185 187;
 FF 2006 1889).
 
-Protection de l'emblème et du nom de la Croix-Rouge
+Protection de l’emblème et du nom de la Croix-Rouge
 
 232.22
 
@@ -187,9 +188,8 @@ l’amende jusqu’à 1000 francs.16
 2 Les dispositions générales du code pénal suisse17 sont applicables aux infractions
 
 prévues par la présente loi; sont d’autre part réservées les dispositions plus rigoureuses de la partie spéciale dudit code.
-3 Les dispositions du code pénal militaire18 concernant les infractions commises en
+3 Les dispositions du code pénal militaire du 13 juin 192718 concernant les infractions commises en temps de guerre contre le droit des gens sont réservées.
 
-temps de guerre contre le droit des gens sont réservées.
 Art. 9
 1 Si l’une des infractions prévues à l’art. 8 est commise dans la gestion d’une per-
 
@@ -205,35 +205,40 @@ qui auront commis l’infraction.
 
 des frais.
 Art. 10
-1 La poursuite et le jugement des infractions incombent aux cantons.
+1 …19
 2 Les jugements, prononcés administratifs ayant un caractère pénal et ordonnances
 
 de non-lieu doivent être communiqués immédiatement et sans frais en expédition
 complète au Ministère public de la Confédération.
-3 La juridiction militaire est réservée pour les cas de l’art. 8, al. 3.
-
-Art. 11
-1 L’autorité compétente prend les mesures conservatoires nécessaires; elle peut en
-
-particulier ordonner la saisie des marchandises et des emballages marqués contrairement à la présente loi.
+3 …20
 
 16
 
 17
 18
+19
+20
 
 4
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 RS 311.0
 RS 321.0
+Abrogé par le ch. II 14 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. II 14 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
-Protection de l'emblème et du nom de la Croix-Rouge
+Protection de l’emblème et du nom de la Croix-Rouge
 
 232.22
 
+Art. 11
+1 L’autorité compétente prend les mesures conservatoires nécessaires; elle peut en
+
+particulier ordonner la saisie des marchandises et des emballages marqués contrairement à la présente loi.
 2 Alors même qu’aucune personne déterminée ne peut être poursuivie ou condam-
 
 née, le juge ordonnera l’enlèvement des signes illégaux de même que la confiscation
@@ -242,29 +247,29 @@ l’apposition de ces signes.
 3 Une fois les signes enlevés, les marchandises et emballages saisis seront restitués à
 
 leur propriétaire, contre paiement de l’amende éventuelle et des frais.
-Art. 1219
+Art. 1221
 1 Les art. 5 et 7 à 11 s’appliquent par analogie aux emblèmes du croissant rouge, du
 
-lion et du soleil rouges sur fond blanc, à l’emblème du troisième Protocole additionnel aux Conventions de Genève20 et aux mots «croissant rouge», «lion et soleil
+lion et du soleil rouges sur fond blanc, à l’emblème du troisième Protocole additionnel aux Conventions de Genève22 et aux mots «croissant rouge», «lion et soleil
 rouges» et «emblème du troisième Protocole» ou «cristal rouge».
 2 Sont réservés les droits de ceux qui font usage de ces emblèmes ou mots depuis
 
 une date antérieure au 1er avril 1950 ou au 8 décembre 2005 dans le cas de l’emblème du troisième Protocole aux Conventions de Genève, pour autant qu’ils aient
 acquis ces droits avant ces dates et pour autant que cet usage ne puisse pas apparaître, en temps de conflit armé, comme visant à conférer la protection des Conventions
-de Genève et, le cas échéant, des Protocoles additionnels de 197721.
+de Genève et, le cas échéant, des Protocoles additionnels de 197723.
 Art. 13
 1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 2 Sera abrogée, à cette date, la loi fédérale du 14 avril 1910 concernant la protection
 
-de l’emblème et du nom de la Croix-Rouge22.
-Date de l’entrée en vigueur: 1er janvier 195523
+de l’emblème et du nom de la Croix-Rouge24.
+Date de l’entrée en vigueur: 1er janvier 195525
 
-19
-
-20
 21
+
 22
 23
+24
+25
 
 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 24 mars 2006 portant approbation et mise
 en oeuvre du troisième prot. add. du 8 déc. 2005 aux conv. de Genève de 1949, relatif à
