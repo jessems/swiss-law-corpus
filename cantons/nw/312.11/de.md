@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/181166/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/181168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
@@ -489,6 +489,8 @@ Gestalten / Musik / Bewegung
 
 3
 
+Lektionen je Woche
+
 24
 
 24
@@ -501,8 +503,10 @@ Gestalten / Musik / Bewegung
 
 28
 
-zusätzliche individuelle Förderung gemäss § 2
+zusätzliche individuelle Förderung gemäss §
 28 maximal
+
+2
 
 2
 
@@ -513,19 +517,17 @@ zusätzliche individuelle Förderung gemäss § 2
 zusätzliche konfessioneller
 Religionsunterricht gemäss § 10 maximal
 
-2
-
-2
-
-2
-
-2
-
-2
-
-Lektionen je Woche
-
 1
+
+2
+
+2
+
+2
+
+2
+
+2
 
 2 Die Grundausbildung des Schreibens geschieht in den ersten Schuljahren hauptsächlich im Rahmen des Faches
 Deutsch. Die Pflege der Handschrift findet im Rahmen aller Unterrichtsfächer statt, insbesondere in den Fächern
@@ -591,9 +593,12 @@ Fachbereich
 
 2. Klasse
 
-3. Klasse
+Pflichtfach
 
-Pflichtfach Pflichtfach Wahlfach
+Pflichtfach
+
+3. Klasse
+Wahlfach
 
 Pflichtfach Wahlfach
 
@@ -603,8 +608,8 @@ Mensch und Umwelt
 
 -
 
-Lebenskunde, Beruf und
-Wirtschaft,
+Lebenskunde, Beruf
+und Wirtschaft,
 Klassenstunde
 
 2
@@ -615,8 +620,9 @@ Klassenstunde
 
 -
 
-Geographie, Geschichte
-und Naturlehre
+Geographie,
+Geschichte und
+Naturlehre
 
 6
 
@@ -639,6 +645,7 @@ Informatik
 4
 
 2
+
 4
 
 1
@@ -653,8 +660,6 @@ Sprachen:
 -
 
 Deutsch
-
-4
 
 4
 
@@ -692,6 +697,8 @@ B: 3*
 
 Italienisch
 
+4
+
 3
 
 Gestalten, Musik und Sport
@@ -710,7 +717,8 @@ Musik
 
 -
 
-Bildnerisches Gestalten
+Bildnerisches
+Gestalten
 
 2
 
@@ -776,35 +784,32 @@ B: 20
 
 B: 9
 
-konfessioneller Religionsunterricht
+konfessioneller Religionsunterricht 2
 gemäss § 10, zusätzlich bis zu
-
-2
-
-2
-
 *
+1
 
-Wahlpflicht gemäss § 34 Abs. 1
-
-***
+Wahlpflicht gemäss § 34 Abs. ***
 
 **
 
-Wahlpflicht gemäss § 34 Abs. 2 A / B: Unterricht in Stammklasse oder Niveaugruppe A
-beziehungsweise B
+Wahlpflicht gemäss § 34 Abs. 2
 
 § 33
 
 2
 
+2
+
 Anrechnung zusätzlicher Sportangebote gemäss § 36
+
+A / B: Unterricht in Stammklasse oder Niveaugruppe A
+beziehungsweise B
 
 Förder- und Stützangebote
 
 1 In den Fächern Deutsch, Französisch, Englisch und Mathematik werden bei Bedarf Förder- und Stützangebote
 geschaffen.
-
 2 Diese Angebote stehen Schülerinnen und Schülern offen, die sich auf einen Unterricht mit höheren
 Leistungsanforderungen vorbereiten wollen oder die aus besonderen Gründen vorübergehend spezieller Förderung
 bedürfen.
@@ -976,8 +981,8 @@ angewendet werden.
 3.
 
 Grundanforderungen: Die Lehrplanziele wurden knapp erreicht. Die Anforderungen des Lehrplans sind in weiten
-Teilen erfüllt. In der Anwendung bestehen noch Unsicherheiten, und häufig sind Hilfestellungen nötig.
 
+Teilen erfüllt. In der Anwendung bestehen noch Unsicherheiten, und häufig sind Hilfestellungen nötig.
 4.
 
 Grundanforderungen noch nicht erreicht: Die Lehrplanziele sind noch nicht erreicht; die Anforderungen des
@@ -1171,8 +1176,8 @@ im Promotionsbereich Deutsch eine genügende Beurteilung erreicht werden;
 2.
 
 im Promotionsbereich Fremdsprachen mindestens in einer obligatorischen Fremdsprache eine genügende
-
 Beurteilung vorliegen;
+
 3.
 
 im Promotionsbereich Mathematik in den Teilfächern Arithmetik / Algebra und Geometrie im Durchschnitt eine
@@ -1264,8 +1269,8 @@ sie berät die zuständige Schulleitung;
 4.
 
 sie prüft jährlich die anteilsmässige Verteilung auf die verschiedenen Schultypen. Bei starken Veränderungen klärt
-sie im Gespräch mit den betroffenen Lehrpersonen die Ursachen ab.
 
+sie im Gespräch mit den betroffenen Lehrpersonen die Ursachen ab.
 § 66
 
 Zuweisungskriterien
@@ -1350,8 +1355,8 @@ Zuweisung zu den Stammklassen der Kooperativen Orientierungsschule
 
 1 Für den Eintritt in die Stammklasse A ist in den drei Leistungsbereichen Deutsch mündlich, Deutsch schriftlich sowie
 Mensch und Umwelt im Durchschnitt eine gute Beurteilung erforderlich, wobei der Durchschnitt auf halbe Noten zu
-runden ist.
 
+runden ist.
 2 Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in die Stammklasse B ein. Vorbehalten bleibt §
 
 74.
@@ -1448,8 +1453,8 @@ erfüllt, wird dem Niveau B zugewiesen.
 Rückmeldegespräche
 
 Gegen Ende des 1. Semesters führen die Lehrpersonen der 1. Klasse der Orientierungsschule mit den im
-vorangegangenen Schuljahr unterrichtenden Lehrpersonen ein Gespräch über die schulische Entwicklung der
 
+vorangegangenen Schuljahr unterrichtenden Lehrpersonen ein Gespräch über die schulische Entwicklung der
 Schülerinnen und Schüler.
 D.
 § 85
@@ -1527,358 +1532,9 @@ IV.
 
 LEHRPERSONEN
 
-A.
+§ 93 -113
 
-Weiterbildung
-
-1.
-
-Allgemeine Bestimmungen
-
-§ 93
-
-Zweck
-
-1 Die Weiterbildung ist sowohl Recht wie Pflicht der Lehrpersonen und bewahrt die Fähigkeit der Lehrpersonen, den
-
-beruflichen Auftrag gemäss Art. 22 des Bildungsgesetzes 3 wahrzunehmen.
-2 Ferner dient die Weiterbildung der Lehrpersonen der Entwicklung der Schule im Allgemeinen.
-
-§ 94
-
-Umfang
-
-1 Die Weiterbildung umfasst zirka fünf Prozent der Arbeitszeit einer Lehrperson und fällt je nach Angebot in die
-Unterrichtszeit oder in die unterrichtsfreie Zeit.
-2 Die Weiterbildung soll zu etwa gleichen Teilen auf institutionalisierte und nichtinstitutionalisierte Aktivitäten gemäss §
-95 und § 96 verteilt werden.
-3 Jede Lehrperson weist sich gegenüber der Schulleitung periodisch über die Erfüllung der Weiterbildungspflicht aus.
-
-§ 95
-
-Institutionalisierte Weiterbildung
-
-Die institutionalisierte Weiterbildung umfasst unter anderem:
-1.
-
-berufsbegleitende Kurse;
-
-2.
-
-schulinterne Weiterbildung;
-
-3.
-
-Langzeitweiterbildung, insbesondere Vollzeitweiterbildung, Kaderkurse und Zusatzqualifikationen;
-
-4.
-
-individuelle Vollzeitweiterbildung, insbesondere Wirtschafts- und Sozialpraktika sowie Nachdiplomstudiengänge;
-
-5.
-
-Hospitationen;
-
-6.
-
-interkantonalen und internationalen Austausch von Lehrpersonen.
-
-§ 96
-
-Nichtinstitutionalisierte Weiterbildung
-
-Die nichtinstitutionalisierte Weiterbildung ausserhalb der Unterrichtszeit umfasst die individuelle Auseinandersetzung mit
-fach- und berufsbezogenen Fragen im Rahmen von Stufenkonferenzen, Kommissionen, Fachgremien oder
-Arbeitsgruppen, das Studium von Fachliteratur und den Besuch von Weiterbildungstagungen.
-§ 97
-
-Weiterbildung während der Unterrichtszeit
-
-1 Die Bildungsdirektion regelt in Absprache mit der Schulpräsidentenkonferenz die Langzeitweiterbildung, welche die
-Unterrichtszeit betrifft.
-2 Die Schulbehörden können je Schuljahr für schulinterne Weiterbildungen höchstens vier, für Hospitationen höchstens
-zwei Halbtage festlegen, welche in die Unterrichtszeit fallen.
-
-§ 98
-
-Vollzeitweiterbildung
-
-1 Eine länger dauernde Vollzeitweiterbildung wird in der Regel frühestens nach zehn Jahren Unterrichtstätigkeit und
-spätestens fünf Jahre vor Erreichen des ordentlichen Pensionsalters bewilligt.
-2 Die Bildungsdirektion regelt in Absprache mit der Schulpräsidentenkonferenz die Vollzeitweiterbildung.
-
-2.
-
-Organisation und Finanzierung
-
-§ 99
-
-Bildungsdirektion
-
-Der Bildungsdirektion obliegt:
-1.
-
-die Genehmigung des Jahresprogramms der Lehrerinnen- und Lehrerweiterbildung;
-
-2.
-
-die Festlegung der obligatorischen Weiterbildungsveranstaltungen;
-
-3.
-
-der Erlass von Honorar- und Spesenrichtlinien.
-
-§ 100
-
-Fachstelle für Lehrerinnen- und Lehrerweiterbildung
-
-1 Die Fachstelle für Lehrerinnen- und Lehrerweiterbildung plant und organisiert die Weiterbildung der Lehrpersonen.
-
-2 Sie hat insbesondere folgende Aufgaben:
-
-1.
-
-die Ermittlung der Weiterbildungserfordernisse in Zusammenarbeit mit der Pädagogischen Fachkommission, den
-zuständigen Stellen der Bildungsdirektion und den Nachbarkantonen sowie der Pädagogischen Hochschule
-Zentralschweiz;
-
-2.
-
-die Erarbeitung des Jahresprogramms;
-
-3.
-
-die Planung, Durchführung und Evaluation von Kursen;
-
-4.
-
-die Erarbeitung des Voranschlags;
-
-5.
-
-die Beratung von Lehrpersonen, Schulleitung und Schulbehörden in Weiterbildungsfragen;
-
-6.
-
-die Zusammenarbeit mit Ausbildungs- und anderen Weiterbildungsinstitutionen.
-
-§ 101
-
-Abteilung für Sport
-
-1 Für die Organisation und Durchführung der Sportkurse ist die kantonale Abteilung für Sport zuständig.
-2 Sie koordiniert ihr Kursangebot mit der Fachstelle für Lehrerinnen- und Lehrerweiterbildung.
-
-§ 102
-
-Kostentragung
-1. Kanton und Gemeinden
-
-1 Der Kanton trägt die Kosten für:
-
-1.
-
-die Fachstelle für Lehrerinnen- und Lehrerweiterbildung;
-
-2.
-
-die von der Fachstelle und von der Abteilung für Sport organisierten Kurse;
-
-3.
-
-Kurse anderer Kantone, anderer Institutionen und der Pädagogischen Hochschule Zentralschweiz, sofern diese
-Kurse dem kantonalen Programmangebot gleichgestellt werden;
-
-4.
-
-Veranstaltungen und Kurse für Berufseinsteigerinnen und Berufseinsteiger;
-
-5.
-
-Weiterbildungsveranstaltungen der kantonalen Stufenkonferenzen;
-
-6.
-
-Kaderbildung, soweit diese im Auftrag des Kantons stattfindet;
-
-7.
-
-Weiterbildungsveranstaltungen, die im Zusammenhang mit einer Tätigkeit im Auftrag des Kantons besucht werden.
-2 Die Gemeinden tragen die Kosten für:
-
-1.
-
-die schulinterne Weiterbildung;
-
-2.
-
-die Spesen der Kursteilnehmenden nach Massgabe der Honorar- und Spesenrichtlinien;
-
-3.
-
-die der Lehrperson auf Gesuch hin bewilligten Beiträge an den Besuch weiterer Weiterbildungsveranstaltungen;
-
-4.
-
-die Vollzeitweiterbildung gemäss Richtlinien;
-
-5.
-
-die Kaderbildung im Auftrage der Gemeinden.
-
-§ 103
-
-2. Lehrpersonen
-
-1 Lehrpersonen tragen einen Kostenanteil für:
-
-1.
-
-freiwillige Weiterbildungsveranstaltungen, die neben berufsbezogenen Inhalten auch ein privates Interesse der
-Teilnehmenden ansprechen sowie
-
-2.
-
-für freiwillige Kurse mit grossem Materialaufwand.
-2 Der Kostenanteil ist in der Ausschreibung anzugeben.
-
-§ 104
-
-3. Personen, die keinen Unterricht erteilen
-
-1 Lehrpersonen, die vorübergehend keinen Unterricht erteilen und Schulbehörden können die Angebote der
-Weiterbildung grundsätzlich unentgeltlich nutzen, soweit Plätze vorhanden sind.
-2 Personen, die nicht im öffentlichen Dienst einer Schulgemeinde oder einer kantonalen Schule stehen, tragen die
-Kurskosten selber.
-
-3 Für Kursteilnehmende aus anderen Kantonen werden die Kurskosten über die betreffenden kantonalen Fachstellen
-erhoben.
-
-B.
-
-Berufseinführung und Beratung
-
-§ 105
-
-Geltungsbereich
-
-1 Die Bestimmungen dieses Abschnitts sind anwendbar für die Beratung von:
-
-1.
-
-Lehrpersonen während der Berufseinführung;
-
-2.
-
-Lehramtskandidatinnen und -kandidaten während ihrer Tätigkeit im Praktikum und der Übungsschule;
-
-3.
-
-neu in den Schuldienst einer Gemeinde oder des Kantons eintretenden Lehrpersonen nach Abschluss der
-Berufseinführung, insbesondere auch für Stellvertreterinnen und Stellvertreter.
-
-2 Für die Beratung von Lehramtskandidatinnen und -kandidaten gelten ergänzend die Weisungen der betreffenden
-Ausbildungsstätten.
-
-§ 106
-
-Mentorinnen und Mentoren
-
-1 Als Mentorinnen und Mentoren werden von der Schulleitung erfahrene Lehrpersonen eingesetzt, die in der Regel
-über mindestens drei Jahre Schulpraxis und beraterische Fähigkeiten verfügen.
-2 Sie besuchen eine ihrer Funktion und den persönlichen Voraussetzungen entsprechende Weiterbildung.
-3 Mentorinnen und Mentoren können ein bis zwei Lehrpersonen betreuen. Sie arbeiten in der Regel im gleichen
-Schulhaus wie die zu beratende Lehrperson.
-
-§ 107
-
-Berufseinführung
-1. Grundsatz
-
-1 Lehrpersonen werden in den ersten beiden Schuljahren nach Abschluss ihrer Grundausbildung in den Beruf
-eingeführt.
-2 Die Berufseinführung umfasst insgesamt 80 bis 100 Stunden.
-3 Der Vollzug obliegt den einzelnen Schulen sowie der Fachstelle für Lehrerinnen- und Lehrerweiterbildung.
-4 Die Mentorinnen und Mentoren werden von der Schulleitung eingesetzt.
-
-§ 108
-
-2. Inhalt
-
-1 Die Einführung bezieht sich auf alle Aufgabenbereiche der Lehrperson.
-2 Sie umfasst:
-
-1.
-
-den Unterricht, insbesondere Unterrichtsorganisation und -planung, Methodik und Didaktik, Schülerinnen- und
-Schülerbeurteilung, Umgang mit Lehrmitteln und Schulmaterial, Arbeit mit technischen Hilfsmitteln, Hausaufgaben;
-
-2.
-
-die Erziehung, insbesondere Klassenführung und Unterrichtsklima;
-
-3.
-
-eine Einführung in die lokalen Schulverhältnisse, in die Teamarbeit und die Qualitätsentwicklung;
-
-4.
-
-die Zusammenarbeit mit Eltern und Behörden;
-
-5.
-
-eine Einführung in die kantonalen Rahmenbedingungen und die Bildungsgesetzgebung.
-3 Sie beinhaltet auch gegenseitige Schulbesuche.
-
-§ 109
-
-3. Praxisgruppe
-
-1 Ergänzend zur individuellen Beratung können Lehrpersonen während der Berufseinführung in einer Praxisgruppe
-mitarbeiten.
-2 Die Praxisgruppe wird von der Fachstelle für Lehrerinnen- und Lehrerweiterbildung organisiert.
-
-§ 110
-
-4. Entschädigung
-
-Die Entschädigung der Mentorinnen und Mentoren für die Berufseinführung richtet sich nach den Bestimmungen der
-Lehrpersonalverordnung 8 .
-
-§ 111
-
-Beratung von Lehramtskandidatinnen und –kandidaten
-1. Einsetzung
-
-Die Mentorinnen und Mentoren von Lehramtskandidatinnen und –kandidaten werden durch das Amt für Volksschulen
-nach Rücksprache mit der Schulleitung und in Zusammenarbeit mit den entsprechenden Ausbildungsstätten eingesetzt.
-§ 112
-
-2. Entschädigung
-
-1 Der Kanton entschädigt die Mentorinnen und Mentoren von Lehramtskandidatinnen und -kandidaten mit Fr. 150.— je
-Praktikumswoche.
-2 Die Abrechnung erfolgt über das Amt für Volksschulen.
-
-§ 113
-
-Beratung neu eintretender Lehrpersonen nach Abschluss der Berufseinführung
-
-1 Für die Einführung neu eintretender Lehrpersonen nach Abschluss der Berufseinführung, insbesondere auch von
-Stellvertreterinnen und Stellvertretern, ist die Schulleitung zuständig.
-2 Die Einführung kann folgende Bereiche beinhalten:
-
-1.
-
-eine Einführung in die Schulverhältnisse der Gemeinde;
-
-2.
-
-eine Einführung in die kantonalen Rahmenbedingungen;
-
-3.
-
-einen oder mehrere Schulbesuche.
+... 21
 
 V.
 
@@ -1953,7 +1609,6 @@ Schulärztlicher Dienst
 Bezeichnung und Unterstellung
 
 1 Die Schulbehörde bezeichnet eine oder mehrere Schulärztinnen oder Schulärzte.
-
 2 Der schulärztliche Dienst ist der Schulbehörde unterstellt.
 
 § 119
@@ -1989,6 +1644,7 @@ führen Reihenimpfungen gemäss § 125 durch;
 6.
 
 bilden sich weiter. 18
+
 3 Therapeutische Massnahmen gehören nicht zum Arbeitsbereich des schulärztlichen Dienstes.
 
 § 120
@@ -2085,6 +1741,7 @@ kostenpflichtig.
 4. Kontrolle 18
 
 1 Die Schulleitung kontrolliert anhand der eingegangenen Gutscheine, ob alle Schülerinnen und Schüler fristgerecht
+
 untersucht worden sind.
 2 Ist die ärztliche Untersuchung bis zum 30. April nicht durchgeführt worden, ordnet die Schulleitung die Untersuchung
 bei der Schulärztin oder beim Schularzt an.
@@ -2239,7 +1896,6 @@ Untersuchungen und Impfungen 18
 1 Die durch den schulärztlichen und schulzahnärztlichen Dienst durchgeführten Untersuchungen sowie die
 schulärztlichen Impfungen sind für die Schülerinnen und Schüler unentgeltlich.
 2 Die Kosten für die Untersuchungen tragen die Schulgemeinden.
-
 3 Die Gesundheits- und Sozialdirektion vereinbart mit den Krankenkassen die Entschädigung für die Reihenimpfungen
 gemäss § 125.
 
@@ -2251,16 +1907,17 @@ Zahnbehandlung
 2 ... 18
 3 ... 18
 
+§ 138
+
 Tarife 18
 1. ärztliche und schulärztliche Aufgaben
-
-§ 138
 
 1 Die Vergütung einer halbstündigen ärztlichen Untersuchung im 1. Schuljahr über das Gutschein-System beträgt je
 Schülerin oder Schüler 89 Franken.
 2 Die Vergütung für die klassenweise schulärztliche Gesundheitsberatung im 9. Schuljahr im Umfang einer
 Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrperson beträgt 400 Franken.
 3 Die Vergütung eines ärztlichen Individualgesprächs im 9. Schuljahr über das Gutschein-System beträgt 65 Franken.
+
 4 Für die Durchführung von Reihenimpfungen gelten die zwischen dem Zentralschweizer Krankenversicherer-Verband
 "santésuisse Zentralschweiz" und der Gesundheits- und Sozialdirektion vertraglich vereinbarten Entschädigungen.
 
@@ -2274,25 +1931,19 @@ Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrpers
 
 Reihenuntersuchung in der Schule
 
-je ¼ Std.:
-
-20 TP;
+je ¼ Std.: 20 TP;
 
 2.
 
 Reihenuntersuchung in der Praxis
 
-je ¼ Std.:
-
-23 TP;
+je ¼ Std.: 23 TP;
 
 3.
 
 Reihenuntersuchung in der Praxis
 
-je Schülerin bzw. Schüler:
-
-6 TP.
+je Schülerin bzw. Schüler: 6 TP.
 
 2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif nach Zeitaufwand verrechnet. 18
 3 Der Wert eines Taxpunktes beträgt Fr. 3.10. 18
@@ -2320,28 +1971,27 @@ Die Gemeinden führen die Blockzeit gemäss § 17 bis spätestens auf den Beginn
 Promotion
 
 Promotionsentscheide mit Wirkung für das Schuljahr 2004/05 richten sich nach den neuen Bestimmungen gemäss den
-Paragraphen 53 - 62.
+Paragraphen 53-62.
 § 143
 
 Übertritt in die Orientierungsschule
 
 Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das Schuljahr 2005 / 2006 richten sich nach den
-Bestimmungen gemäss den Paragraphen 70 - 84.
+Bestimmungen gemäss den Paragraphen 70-84.
 § 144
 
 Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
 
 Entscheide über den Wechsel der Stammklasse und des Niveaus in der Orientierungsschule mit Wirkung für das
-Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den Paragraphen 85 - 92.
+Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den Paragraphen 85-92.
 § 144a
 
 Stundentafel 20
 
 § 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr 2007/08 für die 6. Klasse.
+§ 144b
 
 Ärztliche Untersuchung im 1. Schuljahr 18
-
-§ 144b
 
 Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122 - § 122c wird erst wirksam ab dem Schuljahr 2006/07.
 § 145
@@ -2464,3 +2114,7 @@ Fassung gemäss Regierungsratsbeschluss vom 16. August 2005, A 2005, 1296; in Kr
 20
 
 Fassung gemäss Regierungsratsbeschluss vom 27. März 2007, A 2007, 501; in Kraft seit 1. August 2007
+
+21
+
+Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraft seit: 1. August 2008
