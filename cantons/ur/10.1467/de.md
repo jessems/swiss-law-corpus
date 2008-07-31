@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1467"
 title: "REGLEMENT über die Absenzen und Beurlaubungen für Schülerinnen und Schüler"
 lang: "de"
-version: "2000-08-01"
-source: "https://www.lexfind.ch/tolv/86550/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/86552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17599"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 10.1467
 REGLEMENT
 über die Absenzen und Beurlaubungen für Schülerinnen und Schüler
-(vom 28. Juni 20001; Stand am 1. Januar 2007)
+(vom 28. Juni 2000 1 ; Stand am 1. August 2008)
 
 Der Erziehungsrat des Kantons Uri,
-gestützt auf Artikel 24 Absatz 4 und 25 Absatz 5 der Schulverordnung2,
+gestützt auf Artikel 24 Absatz 4 und 25 Absatz 5 der Schulverordnung 2 ,
 beschliesst:
 1. Kapitel:
 
@@ -28,11 +28,9 @@ Gegenstand
 1 Dieses Reglement regelt die Absenzen und Beurlaubungen für alle Schü-
 
 lerinnen und Schüler, die der Schulgesetzgebung unterstehen.
-
 2 Die besonderen Bestimmungen der Schulgesetzgebung bleiben vorbehal-
 
 ten.
-
 2. Kapitel:
 
 ABSENZEN
@@ -44,7 +42,6 @@ Verfahren
 1 Die Eltern melden die Absenzen unverzüglich der zuständigen Lehrperson
 
 und begründen sie.
-
 2 Die Meldung kann mündlich oder schriftlich erfolgen.
 3 Bei Absenzen von mehr als fünf Schultagen legen die Eltern der zuständi-
 
@@ -54,17 +51,20 @@ werden, gelten als unentschuldigt. Vorbehalten bleiben triftige Gründe für
 die Unterlassung.
 5 Die zuständige Lehrperson meldet unentschuldigte Absenzen den Eltern
 und dem Schulratspräsidium, sofern der Schulrat nichts anderes bestimmt.
-6 Jede Lehrperson führt Kontrolle über die Absenzen. Sie trägt die entschuldigten und unentschuldigten Absenzen ins Zeugnis ein.
+
 ___________
 1
 2
 
-AB vom 11. August 2000.
+AB vom 11. August 2000
 RB 10.1115
 
 1
 
 10.1467
+6 Jede Lehrperson führt Kontrolle über die Absenzen. Sie trägt die entschul-
+
+digten und unentschuldigten Absenzen als entschuldigte und unentschuldigte Abwesenheit ins Zeugnis ein. 3
 3. Kapitel:
 
 BEURLAUBUNGEN
@@ -113,21 +113,34 @@ Gründen entscheiden:
 a) die zuständige Lehrperson, wenn die Befreiung längstens sechs Monate
 dauert;
 b) der Schulrat, in den übrigen Fällen.
-2 Die Eltern legen dem Gesuch die zur Prüfung der Gründe notwendigen
-Unterlagen bei.
-3 Die Befreiung ist zu befristen; sie wird in der Regel höchstens für die Dauer des laufenden Schuljahres bewilligt.
+___________
+3
+
+Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 23. Mai 2008).
 
 2
 
 10.1467
-Artikel 8
+2 Die Eltern legen dem Gesuch die zur Prüfung der Gründe notwendigen
 
-b) Bibel- und Religionsunterricht
+Unterlagen bei.
+3 Die Befreiung ist zu befristen; sie wird in der Regel höchstens für die Dau-
 
-Für die Befreiung vom Bibel- und Religionsunterricht reichen die Eltern vor
-Beginn des Schuljahres eine schriftliche Erklärung ein, und zwar:
-a) für den Bibelunterricht beim Schulrat;
-b) für den Religionsunterricht beim zuständigen Pfarramt.
+er des laufenden Schuljahres bewilligt.
+Artikel 8 4
+
+b) Unterricht in heimatlicher Sprache und Kultur
+
+1 Schülerinnen und Schüler ausländischer Nationalität können den Unter-
+
+richt in heimatlicher Sprache und Kultur besuchen. Der Entscheid über den
+Besuch steht den Eltern zu. Sie teilen ihren Entscheid der Klassenlehrperson mit.
+2 Überschneidet sich der Unterricht in heimatlicher Sprache und Kultur mit
+dem Klassenunterricht, sind die Schülerinnen und Schüler vom Klassenunterricht befreit.
+3 Die Befreiung umfasst höchstens einen halben Tag pro Woche.
+4 Der Unterrichtsbesuch und allfällige Noten sind im Zeugnis einzutragen.
+Die Abwesenheit hingegen nicht.
 Artikel 9
 
 Weitere Fälle
@@ -151,12 +164,22 @@ Verfahren
 1 Die Eltern reichen der zuständigen Lehrperson frühzeitig ein schriftliches
 
 Beurlaubungsgesuch ein und begründen es.
-
 2 Die zuständige Lehrperson beziehungsweise der Schulrat teilt den Eltern
 
 den Entscheid schriftlich mit.
 
-3 Jede Lehrperson führt Kontrolle über die erteilten Beurlaubungen.
+___________
+4
+
+Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 23. Mai 2008).
+
+3
+
+10.1467
+3 Jede Lehrperson führt Kontrolle über die erteilten Beurlaubungen und trägt
+
+sie als entschuldigte Abwesenheit ins Zeugnis ein. 5
 
 4. Kapitel:
 
@@ -167,7 +190,7 @@ Artikel 11
 Grundsatz
 
 Der Schulrat der zuständigen Gemeinde oder Kreisschule entscheidet über
-die Einführung der Selbstdispensation durch die Eltern nach Artikel 25 Absatz 4 der Schulverordnung3.
+die Einführung der Selbstdispensation durch die Eltern nach Artikel 25 Absatz 4 der Schulverordnung.
 Artikel 12
 
 Verfahren
@@ -176,22 +199,13 @@ Verfahren
 
 Eltern zeigen der zuständigen Lehrperson die Selbstdispensation
 rechtzeitig an. Die Selbstdispensation muss nicht begründet werden.
-___________
-
-3
-
-RB 10.1115
-
-3
-
-10.1467
-2 Die
-
-in Selbstdispensation einziehbaren Schulhalbtage können einzeln
+2 Die in Selbstdispensation einziehbaren Schulhalbtage können einzeln
 oder zusammenhängend bezogen werden. Die Übertragung nicht bezogener Schulhalbtage auf das folgende Schuljahr ist nicht zulässig.
 3 Die Selbstdispensation für den Schuljahresanfang ist unzulässig. Der
 Schulrat kann weitere Einschränkungen der Selbstdispensation beschliessen.
-4 Die zuständige Lehrperson führt Kontrolle über in Selbstdispensation bezogenen Schulhalbtage.
+4 Die zuständige Lehrperson führt Kontrolle über die in Selbstdispensation
+bezogenen Schulhalbtage und trägt sie als entschuldigte Abwesenheit ins
+Zeugnis ein. 6
 5. Kapitel:
 
 RECHTSSCHUTZ
@@ -200,7 +214,7 @@ Artikel 13
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz4.
+Der Rechtsschutz richtet sich nach dem Schulgesetz 7 .
 6. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -212,6 +226,20 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse des Erziehungsrates werden aufgehoben:
 a) Richtlinien vom 29. September 1983 für die Erteilung von Dispensen für
 die Mithilfe in Landwirtschaftsbetrieben;
+___________
+5
+
+Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 23. Mai 2008).
+6
+Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 23. Mai 2008).
+7
+RB 10.1111
+
+4
+
+10.1467
 b) Richtlinien vom 14. November 1980 zur Schuldispensation von Schülern
 in Sportkadern.
 Artikel 15
@@ -219,22 +247,21 @@ Artikel 15
 
 Änderung bisherigen Rechts
 
-5
+8
 
 Artikel 16
 
 Inkrafttreten
 
 Dieses Reglement tritt rückwirkend auf den 1. August 2000 in Kraft.
+
 Im Namen des Erziehungsrates
 Der Präsident: Josef Arnold
 Der Sekretär: Dr. Peter Horat
 
 ___________
-4
-5
+8
 
-RB 10.1111
 Die Änderungen wurden in den entsprechenden Erlass eingefügt.
 
-4
+5
