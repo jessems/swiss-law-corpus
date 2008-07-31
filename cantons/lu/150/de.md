@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56811/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/56815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ Gemeindegesetz
 vom 4. Mai 2004 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf die §§ 87–89 der Staatsverfassung vom 29. Januar 1875 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 2 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 1 , 2
 
 beschliesst:
 
@@ -29,7 +28,7 @@ Gemeinden sowie die kantonale Aufsicht über die Gemeinden.
 
 Geltungsbereich
 
-1 Das Gesetz ist anwendbar auf die Einwohnergemeinden und die Bürgergemeinden des Kantons Luzern.
+1 Das Gesetz ist anwendbar auf die Einwohnergemeinden des Kantons Luzern. 2a
 
 2 Für die römisch-katholischen und die evangelisch-reformierten Kirchgemeinden, die ihren Landeskirchen
 
@@ -167,6 +166,7 @@ vom 25. Oktober 1988 3 durchzuführen.
 Wahlen und Sachgeschäfte
 
 Die Stimmberechtigten haben bei Wahlen und Sachgeschäften mindestens folgende Befugnisse:
+
 a.
 
 Wahl
@@ -220,7 +220,6 @@ a.
 Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
 
 b. Kenntnisnahme von den Berichten des Rechnungsprüfungsorgans und der allfälligen ControllingKommission,
-
 c.
 
 Kenntnisnahme vom Jahresbericht des Gemeinderates,
@@ -343,6 +342,7 @@ bleibt § 63.
 2 Die Gemeinde kann in der Gemeindeordnung eine Amtszeitbeschränkung und das Verhältniswahlverfahren
 
 vorsehen.
+
 § 17
 
 Politische Führung
@@ -510,6 +510,7 @@ einer externen Revisionsstelle übertragen werden.
 
 a. Aufgaben
 § 29
+
 Die Gemeindeverwaltung erfüllt die Aufgaben, die ihr durch die Rechtsordnung oder durch einen besondern
 Auftrag übertragen sind, und erbringt die verlangten Dienstleistungen. Sie bereitet die Geschäfte des
 Gemeinderates vor und führt dessen Beschlüsse aus.
@@ -559,6 +560,7 @@ Grundsätze
 Beitrag leisten zur Rechtssicherheit, zu einer kontinuierlichen und rationellen Verwaltungsführung, zur
 Schaffung von Transparenz und Nachvollziehbarkeit staatlichen Handelns sowie zur Bereitstellung von
 Grundlagen für die Forschung.
+
 § 33
 
 Sicherung und Benutzung des Archivguts
@@ -583,9 +585,9 @@ in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Absatz
 
 d. im Gemeindeparlament mit einem Amt im Gemeinderat.
 
-2 Die Unvereinbarkeiten gemäss Staatsverfassung wegen Verwandtschaft und Schwägerschaft gelten auch im
+2 Die Unvereinbarkeiten gemäss Staatsverfassung 5a wegen Verwandtschaft und Schwägerschaft gelten auch
 
-Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
+im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
 
 3 Die Gemeinde kann in einem rechtsetzenden Erlass weitere Unvereinbarkeitsgründe vorsehen.
 
@@ -618,6 +620,7 @@ Ausstand
 1 Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die
 
 Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 7 auch für
+
 a.
 
 das Gemeindeparlament,
@@ -725,7 +728,6 @@ wie über entsprechende Vorlagen des Gemeinderates.
 Vorgehen in Gemeinden mit Gemeindeparlament
 
 In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen
-
 (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das
 Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des
 Grossratsgesetzes vom 28. Juni 1976 8 .
@@ -781,7 +783,6 @@ a.
 Rechtssätze,
 
 b. die Übertragung von hoheitlichen Befugnissen, insbesondere die Befugnisse zur Rechtsetzung oder zum
-
 Erlass von Entscheiden im Sinn des Gesetzes über die Verwaltungsrechtspflege.
 § 47
 
@@ -835,7 +836,6 @@ a. Delegiertenversammlung, bestehend aus mindestens einer delegierten Person pro
 (Gemeindevertretung); die Delegiertenversammlung tagt öffentlich,
 b. Verbandsleitung, bestehend aus mindestens einer Person; diese darf nicht der Delegiertenversammlung
 angehören,
-
 c.
 
 Kontrollstelle mit den in diesem Gesetz umschriebenen Aufgaben des Rechnungsprüfungsorgans.
@@ -906,7 +906,6 @@ a.
 den Willen, den Gemeindeverband zu gründen und als öffentlich-rechtliche Körperschaft zu bestehen,
 
 b. die Annahme der Statuten,
-
 c.
 
 die Bestellung der Verbandsleitung und der Kontrollstelle,
@@ -967,7 +966,6 @@ dieses keine ausreichende Deckung, haften die Verbandsgemeinden gegenüber den G
 sofern die Statuten nichts anderes bestimmen.
 
 b. Zweckverband
-
 § 56
 
 Begriff
@@ -1027,7 +1025,6 @@ der Stimmberechtigten.
 2 Wird eine Gemeinde in mehrere neue Gemeinden aufgeteilt, beschliessen die Stimmberechtigten die
 
 Ausgestaltung und die Nebenfolgen der Teilung in einem rechtsetzenden Erlass.
-
 § 61
 
 Mitwirkung des Kantons
@@ -1141,8 +1138,8 @@ Rechnung zu tragen.
 5 Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden,
 
 beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom
-
 Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
+
 § 70
 
 Verbände, Anstalten und Körperschaften
@@ -1820,17 +1817,7 @@ Gesetz anzupassen. Der Regierungsrat kann in begründeten Fällen die Frist erst
 
 gesetzlichen Grundlagen noch nicht angepasst und in Kraft gesetzt haben, gelten die Bestimmungen des
 Gemeindegesetzes vom 9. Oktober 1962.
-§ 112
-
-Bürgergemeinden
-
-1 Für die Vereinigung der Bürger- mit der Einwohnergemeinde und deren Folgen gelten die Bestimmungen
-
-der §§ 24a und 24b des Gemeindegesetzes vom 9. Oktober 1962.
-
-2 Wo eine Bürgergemeinde ohne eigene Behördenorganisation besteht, verwaltet ein Gemeinderatsmitglied
-
-unter Aufsicht des Gemeinderates das Vermögen der Bürgergemeinde.
+§ 112 11a
 § 113
 
 Statuten der Gemeinde- und der Zweckverbände
@@ -1868,10 +1855,7 @@ c.
 Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 16 ,
 
 d. Gemeindegesetz vom 9. Oktober 1962 17 ,
-e.
-
-Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21.
-
+e. Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21.
 Dezember 1964 18 ,
 f.
 
@@ -1882,6 +1866,7 @@ g.
 Gesetz über die Gerichtsorganisation vom 28. Januar 1913 20 ,
 
 h. Gesetz über die Volksschulbildung vom 22. März 1999 21 ,
+
 i.
 
 Gesetz über die Schulzahnpflege vom 15. Mai 1946 22 ,
@@ -1910,12 +1895,15 @@ Der Präsident: Hans Lustenberger
 Der Staatsschreiber: Viktor Baumeler
 
 * K 2004 1205 und G 2004 381
-1 SRL Nr. 1
-2 GR 2004 403
+1 GR 2004 403
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+3a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 3a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 4 SRL Nr. 400a
 5 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5a § 17 der Staatsverfassung von 1875 (G VI 79 und Z I 41, SRL Nr. 1 alt) gilt übergangsrechtlich weiter (§ 84 Abs. 6 Kantonsverfassung
+vom 17. Juni 2007, SRL Nr. 1).
 6 SRL Nr. 585
 7 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 8 SRL Nr. 30
@@ -1925,6 +1913,7 @@ Der Staatsschreiber: Viktor Baumeler
 dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
 10b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+11a Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 12 G 2003 265 (SRL Nr. 156)
 13 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116
 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der
@@ -1936,10 +1925,10 @@ Erlassänderungen verzichtet.
 17 G XVI 273 (SRL Nr. 150)
 18 SRL Nr. 187
 19 SRL Nr. 255
+
 20 SRL Nr. 260
 21 SRL Nr. 400a
 22 SRL Nr. 546
-
 23 SRL Nr. 770
 24 SRL Nr. 775
 25 SRL Nr. 892
@@ -2114,6 +2103,12 @@ Hohenrain und Lieli
 Änderung
 19. 3. 07
 K 2007 740
+Änderung
+28. 4. 08
+K 2008 1145
+Änderung
+28. 4. 08
+K 2008 1187
 
 2.
 
@@ -2126,6 +2121,8 @@ K 2007 740
 6.
 
 7.
+8.
+9.
 
 Datum
 
@@ -2181,7 +2178,15 @@ Anhang
 geändert
 
 G 2007 108
+G 2008 256
+G 2008 294
 
 §§ 17, 101
+Ingress
+§ 112
+§2
 
+geändert
+geändert
+aufgehoben
 geändert
