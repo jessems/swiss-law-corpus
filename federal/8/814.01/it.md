@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb)"
 short: "LPAmb"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20080601-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dell’ambiente
 814.01
 
 (Legge sulla protezione dell’ambiente, LPAmb1)
-del 7 ottobre 1983 (Stato 1° giugno 2008)
+del 7 ottobre 1983 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies e 24novies capoversi 1 e 3 della Costituzione federale2,3
@@ -2882,23 +2882,23 @@ nistrativo sono applicabili ai reati secondo la presente legge.
 altre disposizioni della legge federale del 22 marzo 1974 sul diritto penale amministrativo.140
 
 Titolo sesto:141 Disposizioni finali
-Art. 63
-
-Disposizione transitoria concernente il controllo autonomo
-di sostanze
-
-1 Dopo tre anni dall’entrata in vigore della presente legge, le sostanze con nuove
-
-componenti possono essere messe in commercio solo se hanno subìto il controllo
-autonomo (art. 26).
-2 Il Consiglio federale stabilisce il termine transitorio per le altre sostanze.
-
+Art. 63142
 Art. 64
 
 Adattamento di ordinanze federali
 
 Le prescrizioni concernenti l’ambiente, emanate in virtù di altre leggi federali, se
 non sono conformi a quelle della presente legge, devono essere adeguate o completate secondo un piano stabilito dal Consiglio federale.
+Art. 65
+
+Diritto cantonale sulla protezione dell’ambiente
+
+1 Fintanto che il Consiglio federale non fa espressamente uso della sua facoltà di
+
+emanare ordinanze, i Cantoni, udito il Dipartimento federale dell’interno, possono
+emanare, nei limiti della presente legge, disposizioni proprie.
+2 I Cantoni non possono stabilire nuovi valori limite delle immissioni, nuovi valori
+d’allarme o nuovi valori di pianificazione, né emanare nuove disposizioni concer-
 
 136
 
@@ -2907,6 +2907,7 @@ non sono conformi a quelle della presente legge, devono essere adeguate o comple
 139
 140
 141
+142
 
 42
 
@@ -2922,37 +2923,29 @@ RS 313.0
 Introdotto dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
 Originario Tit. 5
+Abrogato dal n. II 32 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 814.01
 
 Legge federale
 
-Art. 65
-
-Diritto cantonale sulla protezione dell’ambiente
-
-1 Fintanto che il Consiglio federale non fa espressamente uso della sua facoltà di
-
-emanare ordinanze, i Cantoni, udito il Dipartimento federale dell’interno, possono
-emanare, nei limiti della presente legge, disposizioni proprie.
-2 I Cantoni non possono stabilire nuovi valori limite delle immissioni, nuovi valori
-d’allarme o nuovi valori di pianificazione, né emanare nuove disposizioni concernenti la valutazione di conformità di impianti fabbricati in serie e l’utilizzazione di
-sostanze o organismi.142 Le prescrizioni cantonali esistenti rimangono in vigore
+nenti la valutazione di conformità di impianti fabbricati in serie e l’utilizzazione di
+sostanze o organismi.143 Le prescrizioni cantonali esistenti rimangono in vigore
 finché il Consiglio federale non emani le pertinenti prescrizioni.
-
 Art. 66
 
 Modificazione di leggi federali
 
-1. La legge federale del 1° luglio 1966143 sulla protezione della natura e
+1. La legge federale del 1° luglio 1966144 sulla protezione della natura e
 del paesaggio è modificata come segue:
 Art. 18 cpv. 1bis e 1ter
 …
 Art. 21
 …
-Art. 24 cpv. 1144
+Art. 24 cpv. 1145
 …
-2. Il decreto federale del 23 dicembre 1959145 concernente l’uso della quota del
+2. Il decreto federale del 23 dicembre 1959146 concernente l’uso della quota del
 prodotto dei dazi d’entrata sui carburanti per motori destinata alle costruzioni
 stradali è modificato come segue:
 Art. 1
@@ -2963,14 +2956,24 @@ Art. 10
 …
 Art. 15 cpv. 1 lett. b
 …
+3. La legge dell’8 ottobre 1971147 contro l’inquinamento delle acque è
+modificata come segue:
+Art. 3 cpv. 1bis
+…
 
-142
+143
+144
+145
+146
+147
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RS 814.91).
-143 RS 451. Le modifiche qui appresso sono inserite nella LF menzionata.
-144 Questa disposizione ha ora un nuovo testo.
-145 [RU 1960 382, 1962 7 art. 4, 1972 528, 1977 2249 n. I 822. RU 1985 834 art. 39]
+RS 451. Le modifiche qui appresso sono inserite nella LF menzionata.
+Questa disposizione ha ora un nuovo testo.
+[RU 1960 382, 1962 7 art. 4, 1972 528, 1977 2249 n. I 822. RU 1985 834 art. 39]
+[RU 1972 1120, 1979 1573 art. 38, 1980 1796, 1982 1961, 1985 660 n. I 51,
+1991 362 n. II 402 857 all. n. 19, 1992 288 all. n. 32. RU 1992 1860 art. 74]
 
 43
 
@@ -2978,20 +2981,16 @@ in vigore dal 1° gen. 2004 (RS 814.91).
 
 Protezione dell'ambiente
 
-3. La legge dell’8 ottobre 1971146 contro l’inquinamento delle acque è
-modificata come segue:
-Art. 3 cpv. 1bis
-…
 Art. 5 cpv. 1
 …
 Art. 23 cpv. 3
 …
 Art. 27 cpv. 2
 Abrogato
-4. La legge del 21 marzo 1969147 sui veleni è modificata come segue:
+4. La legge del 21 marzo 1969148 sui veleni è modificata come segue:
 Art. 16
 …
-5. La legge del 13 marzo 1974148 sul lavoro è modificata come segue:
+5. La legge del 13 marzo 1974149 sul lavoro è modificata come segue:
 Art. 6 cpv. 1
 …
 Art. 67
@@ -3001,15 +3000,13 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1985149
+Data dell’entrata in vigore: 1° gennaio 1985150
 
-146
+148
 
-[RU 1972 1120, 1979 1573 art. 38, 1980 1796, 1982 1961, 1985 660 n. I 51,
-1991 362 n. II 402 857 all. n. 19, 1992 288 all. n. 32. RU 1992 1860 art. 74]
-147 [RU 1972 360, 1977 2249 I 541, 1982 1676 all. n. 10, 1985 660 I 41, 1991 362 II 403,
+[RU 1972 360, 1977 2249 I 541, 1982 1676 all. n. 10, 1985 660 I 41, 1991 362 II 403,
 1997 1155 all n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n. I].
-148 RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
-149 DCF del 12 set. 1984 (RU 1984 1143).
+149 RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
+150 DCF del 12 set. 1984 (RU 1984 1143).
 
 44
