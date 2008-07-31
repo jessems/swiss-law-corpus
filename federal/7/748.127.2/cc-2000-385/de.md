@@ -5,698 +5,337 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/385"
 title: "Verordnung des UVEK vom 25. August 2000 über das Luftfahrzeug-Instandhaltungspersonal (VLIp)"
 short: "VLIp"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/385/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-385-20001001-de-pdf-a.pdf"
-format: "pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/385/20080801/de/xml/fedlex-data-admin-ch-eli-cc-2000-385-20080801-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über das Luftfahrzeug-Unterhaltspersonal
-
 748.127.2
 
-(VUP)
-vom 25. August 2000 (Stand am 10. Oktober 2000)
+Verordnung des UVEK <br>über das Luftfahrzeug-Instandhaltungspersonal
+
+(VLIp)**[^1]**
+
+vom 25. August 2000 (Stand am 1. August 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation,
-gestützt auf die Artikel 6a und 57 des Luftfahrtgesetzes vom 21. Dezember
-19481 (LFG)
-und Artikel 138a der Luftfahrtverordnung vom 14. November 19732 (LFV),
+
+gestützt auf die Artikel 6*a* und 57 des Luftfahrtgesetzes vom<br>21. Dezember 1948[^2] (LFG) <br>und Artikel 138*a* der Luftfahrtverordnung vom 14. November 1973[^3] (LFV),
+
 verordnet:
 
-1. Kapitel: Geltungsbereich und Begriffe
-Art. 1
+# 1. Kapitel: Geltungsbereich und Begriffe
 
-Materieller und persönlicher Geltungsbereich
+###### Art. 1[^4] Geltungsbereich und anwendbares Recht
 
-1 Diese Verordnung gilt für Personen, welche an Luftfahrzeugen mit einer höchst-
+<sup>1</sup> Diese Verordnung regelt die Ausweise und die persönlichen Ermächtigungen von Personen, die an Luftfahrzeugen oder an Komponenten von Luftfahrzeugen Instandhaltungsarbeiten durchführen, überwachen, bescheinigen oder besondere Arbeitsverfahren anwenden.
 
-zulässigen Abflugmasse von weniger als 5 700 kg oder an Luftfahrzeugteilen Unterhaltsarbeiten durchführen, überwachen, bescheinigen oder selbständig besondere
-Arbeitsverfahren anwenden.
-2 Für Personen, die Unterhaltsarbeiten an Luftfahrzeugen mit einer höchstzulässigen
-Abflugmasse von 5 700 kg und mehr bescheinigen, gelten die Bestimmungen der
-Verordnung vom 25. August 20003 über das Lizenzwesen für LuftfahrzeugUnterhaltspersonal (VJAR-66).
+<sup>2</sup>
 
-Art. 2
+Sie gilt nur, soweit nicht gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999[^5] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr eine der folgenden EG-Verordnungen in der für die Schweiz jeweils verbindlichen Fassung anwendbar ist:
 
-Räumlicher Geltungsbereich
+- a. Verordnung (EG) Nr. 1592/2002;
+- b. Verordnung (EG) Nr. 2042/2003.
 
-Diese Verordnung gilt für Personen, die einen schweizerischen Ausweis oder eine
-schweizerische persönliche Ermächtigung für die Ausübung der Tätigkeiten nach
-Artikel 1 Absatz 1 besitzen, sofern sie diese:
-a.
+<sup>3</sup>
 
-in der Schweiz oder auf dem Flughafen Basel-Mülhausen ausüben;
+Sie gilt für Personen, die einen schweizerischen Ausweis oder eine schweizerische persönliche Ermächtigung für die Ausübung der in Artikel 1 aufgeführten Tätigkeiten besitzen, sofern sie diese ausüben:
 
-b.
+- a. in der Schweiz oder auf dem Flughafen Basel-Mülhausen;
+- b. im Ausland, soweit dies unter ausländischem Recht zulässig ist und dort nicht strengere ausländische Vorschriften anwendbar sind.
 
-im Ausland ausüben, soweit dafür nicht strengere ausländische Vorschriften
-anwendbar sind.
+###### Art. 2[^6]
 
-Art. 3
-
-Begriffe
+###### Art. 3[^7] Begriffe
 
 In dieser Verordnung bedeuten:
-Bescheinigungsberechtigte Personen (Certifying Staff): Unterhaltspersonal, das vom
-Bundesamt für Zivilluftfahrt (Bundesamt) oder von einem Unterhaltsbetrieb nach
-AS 2000 2412
-1
-SR 748.0
-2
-SR 748.01
-3
-SR 748.127.22
 
-1
+- a. *freigabeberechtigtes Personal*: Instandhaltungspersonal, das vom Bundesamt für Zivilluftfahrt (BAZL) ermächtigt worden ist, Freigabebescheinigungen auszustellen;
+- b. *Komponenten*: Triebwerke, Propeller, Luftfahrzeugteile, Baugruppen, Bauelemente und Ausrüstungen einschliesslich Notausrüstungen; abwerfbare Aussenlasten bei Helikoptern, die ausschliesslich dem Materialtransport dienen, gelten nicht als Komponenten;
+- c. *persönliche Ermächtigung*: vom BAZL ausgestelltes Dokument, das den Inhaber oder die Inhaberin ermächtigt, Instandhaltungsarbeiten nur an ausgewählten Komponenten oder nur ausgewählte Tätigkeiten zu bescheinigen;
+- d. *Instandhaltungsarbeiten*: Kontroll-, Überholungs-, Änderungs-, Austausch- und Reparaturarbeiten an Luftfahrzeugen und Komponenten;
+- e. *komplexe und nicht komplexe Instandhaltungsarbeiten*: Instandhaltungsarbeiten im Sinne der Richtlinien des BAZL (Technische Mitteilung, Art. 29);
+- f. *Freigabebescheinigung*: Bestätigung, dass die an einem Luftfahrzeug oder an einer Komponente vorgenommenen Instandhaltungsarbeiten nach den massgebenden Instandhaltungsunterlagen durchgeführt und abgeschlossen worden sind;
+- g. *Instandhaltungsunterlagen*: Alle Angaben, die notwendig sind, um ein Luftfahrzeug oder eine Komponente so instand zu halten, dass dessen Lufttüchtigkeit gewährleistet ist.
 
-748.127.2
+# 2. Kapitel: Allgemeine Bestimmungen zu den Ausweisen und persönlichen <br>Ermächtigungen
 
-Luftfahrt
+## 1. Abschnitt: Ausweispflicht
 
-einem vom Bundesamt als geeignet erachteten Verfahren ermächtigt worden ist,
-Unterhaltbescheinigungen auszustellen.
-Luftfahrzeugteile (Aircraft Parts, Aircraft Components): Teile wie Triebwerke, Propeller, Baugruppen, Bauelemente, Bauteile und Ausrüstungen einschliesslich Notausrüstungen. Abwerfbare Aussenlasten bei Helikoptern, die ausschliesslich dem
-Materialtransport dienen, gelten nicht als Luftfahrzeugteile.
-Persönliche Ermächtigung: vom Bundesamt ausgestelltes Dokument, das den Inhaber ermächtigt, Unterhaltsarbeiten nur an ausgewählten Luftfahrzeugteilen oder nur
-ausgewählte Tätigkeiten zu bescheinigen.
-Unterhaltsarbeiten (Maintenance): Kontroll-, Überholungs-, Änderungs- und Reparaturarbeiten sowie die Behebung von Störungen und das Auswechseln von Luftfahrzeugteilen.
-Für die Unterscheidung zwischen grossen und kleinen Unterhaltsarbeiten im Sinne
-der Artikel 22 und 25 dieser Verordnung sind die Richtlinien des Bundesamtes
-massgebend.
-Unterhaltsbescheinigung (Certificate of Release to Service): Bestätigung, dass die
-an einem Luftfahrzeug oder an einem Luftfahrzeugteil vorgenommenen Unterhaltsarbeiten nach den massgebenden Unterhaltsunterlagen durchgeführt und abgeschlossen worden sind.
-Unterhaltsunterlagen (Maintenance Data): alle Angaben, die notwendig sind, um
-ein Luftfahrzeug oder ein Luftfahrzeugteil so zu erhalten, dass dessen Lufttüchtigkeit gewährleistet ist.
+###### Art. 4 Grundsatz
 
-2. Kapitel:
-Allgemeine Bestimmungen zu den Ausweisen und persönlichen
-Ermächtigungen
-1. Abschnitt: Ausweispflicht
-Art. 4
+<sup>1</sup> Wer nach dieser Verordnung Instandhaltungsarbeiten durchführen, überwachen, bescheinigen oder selbständig besondere Arbeitsverfahren anwenden will, bedarf eines vom BAZL[^8] ausgestellten oder anerkannten Ausweises oder einer von ihm ausgestellten persönlichen Ermächtigung.
 
-Grundsatz
+<sup>2</sup> Personen ohne Ausweis oder persönliche Ermächtigung für Instandhaltungspersonal dürfen nur unter unmittelbarer Aufsicht eines Trägers oder einer Trägerin eines Ausweises, einer persönlichen Ermächtigung nach dieser Verordnung oder einer Lizenz gemäss Anhang III der Verordnung (EG) Nr. 2042/2003[^9] Instandhaltungsarbeiten durchführen.[^10]
 
-1 Wer
+<sup>3</sup> Vorbehalten bleiben die Artikel 33 und 34 der Verordnung des UVEK vom 18. September 1995[^11] über die Lufttüchtigkeit von Luftfahrzeugen (VLL).[^12]
 
-nach dieser Verordnung Unterhaltsarbeiten durchführen, überwachen, bescheinigen oder selbständig besondere Arbeitsverfahren anwenden will, bedarf eines
-vom Bundesamt ausgestellten oder anerkannten Ausweises oder einer von ihm ausgestellten persönlichen Ermächtigung.
+###### Art. 5 Ausländische Ausweise
 
-2 Personen
+<sup>1</sup> Für die dauernde Ausübung einer ausweispflichtigen Tätigkeit ist die schriftliche Anerkennung der ausländischen Berechtigung durch das BAZL erforderlich. Diese Anerkennung wird für eine Dauer von höchstens zwei Jahren ausgestellt, sofern vom beteiligten Drittstaat Gegenrecht gewährt wird.[^13]
 
-ohne Ausweis oder persönliche Ermächtigung für Unterhaltspersonal
-dürfen nur unter unmittelbarer Aufsicht eines Trägers eines schweizerischen Ausweises, einer persönlichen Ermächtigung oder einer Lizenz gemäss JAR-66 Unterhaltsarbeiten durchführen.
+<sup>2</sup> Das BAZL kann Personen, die einen ausländischen Ausweis oder eine ausländische Berechtigung für Instandhaltungspersonal besitzen, in begründeten Ausnahmefällen eine ausweispflichtige Tätigkeit vorübergehend gestatten, sofern diese Personen über entsprechende Kenntnisse und Erfahrung verfügen.
 
-3 Vorbehalten bleibt Artikel 33 der Verordnung vom 18. September 19954 über die
-Lufttüchtigkeit von Luftfahrzeugen (VLL).
+###### Art. 6 Art der Ausweise und persönliche Ermächtigung
 
-4
+<sup>1</sup>
 
-2
+Das BAZL stellt folgende Ausweise für Instandhaltungspersonal aus:[^14]
 
-SR 748.215.1
+- a. Luftfahrzeugmechaniker;
+- b. ... [^15]
+- c. Fachspezialist.
 
-Luftfahrzeug-Unterhaltspersonal
+<sup>2</sup> Anstelle eines Ausweises für Fachspezialisten kann das BAZL eine persönliche Ermächtigung ausstellen, wenn die Tätigkeit des Bewerbers oder der Bewerberin sich nur auf ausgewählte Komponenten[^16] oder eingeschränkte Fachgebiete erstreckt.
 
-Art. 5
+<sup>3</sup> Die Ausweise und persönlichen Ermächtigungen können mit Auflagen oder Einschränkungen verbunden werden.
 
-748.127.2
+###### Art. 7 Eintragungen
 
-Ausländische Ausweise
+<sup>1</sup> Im Ausweis oder in der persönlichen Ermächtigung wird eingetragen, auf welche Luftfahrzeuge, Komponenten oder Tätigkeitsgebiete sich die Berechtigung erstreckt.
 
-1 Für die dauernde Ausübung einer ausweispflichtigen Tätigkeit ist die schriftliche
+<sup>2</sup> Das BAZL erlässt Richtlinien über die möglichen Eintragungen (Art. 29).
 
-Anerkennung der ausländischen Berechtigung durch das Bundesamt erforderlich.
-Diese Anerkennung wird für eine Dauer von höchstens zwei Jahren ausgestellt.
-2 Das Bundesamt kann Personen, die einen ausländischen Ausweis oder eine ausländische Berechtigung für Unterhaltspersonal besitzen, in begründeten Ausnahmefällen eine ausweispflichtige Tätigkeit vorübergehend gestatten, sofern diese Personen
-über entsprechende Kenntnisse und Erfahrung verfügen.
+## 2. Abschnitt: Voraussetzungen für die Erteilung oder Erweiterung
 
-Art. 6
+###### Art. 8 Persönliche Eignung
 
-Art der Ausweise und persönliche Ermächtigung
+Das BAZL kann ein Gesuch um Erteilung eines Ausweises oder einer persönlichen Ermächtigung ablehnen, wenn zu befürchten ist, dass der Bewerber oder die Bewerberin bei der Ausübung seiner oder ihrer Tätigkeit die Sicherheit gefährden würde. Es kann den Bewerber oder die Bewerberin verpflichten, zusätzliche Angaben zu machen, namentlich über seinen oder ihren Gesundheitszustand oder erlittene Vorstrafen.
 
-1 Das Bundesamt stellt folgende Ausweise für Unterhaltspersonal aus:
+###### Art. 9 Vorbildung
 
-a.
+<sup>1</sup> Das BAZL kann ausländische Ausweise und Berechtigungen oder im Ausland abgelegte Prüfungen als Grundlage für den Erwerb eines Ausweises oder einer persönlichen Ermächtigung ganz oder teilweise anerkennen, sofern sie mindestens den Anforderungen dieser Verordnung entsprechen.[^17]
 
-Luftfahrzeugmechaniker;
+<sup>2</sup>
 
-b.
+In besonderen Fällen, namentlich wenn es die Vorbildung des Bewerbers oder der Bewerberin rechtfertigt, kann das BAZL:
 
-Luftfahrzeugkontrolleur;
+- a. eine verkürzte Ausbildungszeit zulassen;
+- b. eine abgekürzte Prüfung anordnen;
+- c. von einer Prüfung absehen.
 
-c.
+## 3. Abschnitt: Fähigkeitsprüfung
 
-Fachspezialist.
+###### Art. 10 Durchführung
 
-2 Anstelle eines Ausweises für Fachspezialisten kann das Bundesamt eine persön-
+<sup>1</sup> Das BAZL bestimmt Programm, Ort und Zeit der Fähigkeitsprüfung.
 
-liche Ermächtigung ausstellen, wenn die Tätigkeit des Bewerbers oder der Bewerberin sich nur auf ausgewählte Luftfahrzeugteile oder eingeschränkte Fachgebiete
-erstreckt.
-3 Die Ausweise und persönlichen Ermächtigungen können mit Auflagen oder Einschränkungen verbunden werden.
+<sup>2</sup> Es kann gestatten, dass eine Fähigkeitsprüfung in Teilprüfungen abgelegt wird. Die Prüfung muss innerhalb von fünf Jahren abgeschlossen werden.
 
-Art. 7
+<sup>3</sup> Wird diese Frist nicht eingehalten, so legt das BAZL fest, welche der bereits abgelegten Teilprüfungen wiederholt werden müssen.
 
-Eintragungen
+###### Art. 11 Anmeldung
 
-1 Im Ausweis oder in der persönlichen Ermächtigung wird eingetragen, auf welche
+Die Anmeldung für die Fähigkeitsprüfung ist an das BAZL oder eine vom BAZL bezeichnete Stelle zu richten.
 
-Luftfahrzeuge, Luftfahrzeugteile oder Tätigkeitsgebiete sich die Berechtigung erstreckt.
-2 Das Bundesamt erlässt Richtlinien über die möglichen Eintragungen (Art. 29).
+###### Art. 12 Externe Sachverständige
 
-2. Abschnitt: Voraussetzungen für die Erteilung oder Erweiterung
-Art. 8
+<sup>1</sup> Das BAZL kann externe Sachverständige beiziehen, welche die Prüfungen abnehmen.
 
-Persönliche Eignung
+<sup>2</sup> Es kann die Abnahme von Prüfungen ganz oder teilweise an geeignete Stellen übertragen.
 
-Das Bundesamt kann ein Gesuch um Erteilung eines Ausweises oder einer persönlichen Ermächtigung ablehnen, wenn zu befürchten ist, dass der Bewerber oder die
-Bewerberin bei der Ausübung seiner oder ihrer Tätigkeit die Sicherheit gefährden
-würde. Es kann den Bewerber oder die Bewerberin verpflichten, zusätzliche Angaben zu machen, namentlich über seinen oder ihren Gesundheitszustand oder erlittene
-Vorstrafen.
-Art. 9
+###### Art. 13 Ergebnis
 
-Vorbildung
+<sup>1</sup> Über den Verlauf der Prüfung führt der oder die Sachverständige ein Protokoll, das innert fünf Tagen an das BAZL weiterzuleiten ist.
 
-1 Das Bundesamt kann ausländische Ausweise und Berechtigungen oder im Ausland
+<sup>2</sup> Nicht bestandene Prüfungen können zweimal wiederholt werden. Die zweite und die dritte Prüfung beschränken sich auf diejenigen Fächer, in welchen der Bewerber oder die Bewerberin in der ersten Prüfung nicht mindestens 75 % der Prüfungsfragen richtig beantwortet hat.[^18]
 
-abgelegte Prüfungen als Grundlage für den Erwerb eines schweizerischen Ausweises
-3
+<sup>3</sup> Das BAZL bestimmt die Frist, innert welcher sich der Bewerber oder die Bewerberin wieder zur Prüfung melden kann. In der Regel beträgt die Wartefrist mindestens drei Monate.
 
-748.127.2
+###### Art. 14[^19] Richtlinien
 
-Luftfahrt
+Das BAZL erlässt über die Durchführung von Fähigkeitsprüfungen Richtlinien in Form eines Prüfungsregelements (Technische Mitteilung, Art. 29).
 
-oder einer persönlichen Ermächtigung ganz oder teilweise anerkennen, sofern sie
-mindestens den schweizerischen Anforderungen entsprechen.
-2 In besonderen Fällen, namentlich wenn es die Vorbildung des Bewerbers oder der
-Bewerberin rechtfertigt, kann das Bundesamt:
+## 4. Abschnitt: Gültigkeit des Ausweises und der persönlichen Ermächtigung
 
-a.
+###### Art. 15 Genügender Erfahrungsstand
 
-eine verkürzte Ausbildungszeit zulassen;
+<sup>1</sup> Der Träger oder die Trägerin eines Ausweises oder einer persönlichen Ermächtigung darf eine Tätigkeit, zu der er oder sie berechtigt ist, nur so lange ausüben, als er oder sie über die erforderlichen Kenntnisse und Fähigkeiten verfügt.
 
-b.
+<sup>2</sup> War der Träger oder die Trägerin während längerer Zeit auf einem gewissen Gebiet nicht mehr tätig oder bestehen aus anderen Gründen berechtigte Zweifel an seinen oder ihren Kenntnissen und Fähigkeiten, so kann das BAZL verlangen, dass er oder sie an einem Wiederholungs- oder Fachkurs teilnimmt oder eine entsprechende Prüfung besteht.
 
-eine abgekürzte Prüfung anordnen;
+###### Art. 16 Genügende Leistungsfähigkeit
 
-c.
+Der Träger oder die Trägerin eines Ausweises oder einer persönlichen Ermächtigung darf die Tätigkeit, zu der er oder sie berechtigt ist, nicht ausüben, wenn seine oder ihre Leistungsfähigkeit durch Krankheit oder Übermüdung oder durch Einfluss von alkoholischen Getränken, Betäubungsmitteln oder Medikamenten beeinträchtigt ist.
 
-von einer Prüfung absehen.
+###### Art. 17 Gültigkeitsdauer des Ausweises und der persönlichen Ermächtigung
 
-3. Abschnitt: Fähigkeitsprüfung
-Art. 10
+<sup>1</sup> Der Ausweis und die persönliche Ermächtigung sind fünf Jahre gültig.
 
-Durchführung
+<sup>2</sup> Sie werden auf Gesuch hin jeweils um fünf Jahre verlängert, wenn der Träger oder die Trägerin nachweist, dass er oder sie in den letzten zwei Jahren während mindestens eines halben Jahres auf den entsprechenden Gebieten tätig gewesen ist.[^20]
 
-1 Das Bundesamt bestimmt Programm, Ort und Zeit der Fähigkeitsprüfung.
-2 Es kann gestatten, dass eine Fähigkeitsprüfung in Teilprüfungen abgelegt wird. Die
+<sup>3</sup> Über die Erneuerung verfallener Ausweise oder persönlicher Ermächtigungen von Personen, welche die für die Erneuerung vorgeschriebene praktische Tätigkeit nicht nachweisen können, entscheidet das BAZL im Einzelfall.
 
-Prüfung muss innerhalb von fünf Jahren abgeschlossen werden.
-3 Wird diese Frist nicht eingehalten, so legt das Bundesamt fest, welche der bereits
+<sup>4</sup> Das BAZL kann die Erneuerung des Ausweises oder der persönlichen Ermächtigung davon abhängig machen, dass der Bewerber oder die Bewerberin an einem Wiederholungs- oder Fachkurs teilgenommen oder eine entsprechende Prüfung bestanden hat.
 
-abgelegten Teilprüfungen wiederholt werden müssen.
-Art. 11
+###### Art. 18 Entzug des Ausweises oder der persönlichen Ermächtigung und <br>Einschränkung des Geltungsbereiches
 
-Anmeldung
+Das BAZL kann in Anwendung von Artikel 92 LFG den befristeten oder dauernden Entzug eines Ausweises oder einer persönlichen Ermächtigung verfügen oder deren Geltungsbereich und die damit verbundenen Rechte beschränken, namentlich wenn:
 
-Die Anmeldung für die Fähigkeitsprüfung ist an das Bundesamt oder eine vom Bundesamt bezeichnete Stelle zu richten.
-Art. 12
+- a. die für die Erteilung des Ausweises oder der persönlichen Ermächtigung massgebenden Voraussetzungen nicht mehr erfüllt sind;
+- b. die massgebenden Vorschriften in schwerwiegender Weise oder wiederholt verletzt wurden;
+- c. ihm die Unterlagen vorenthalten werden, die zur Überprüfung der Befolgung dieser Vorschriften notwendig sind.
 
-Externe Sachverständige
+## 5. Abschnitt: Besondere Arbeitsverfahren
 
-1 Das Bundesamt kann externe Sachverständige beiziehen, welche die Prüfungen
+###### Art. 19
 
-abnehmen.
-2 Es kann die Abnahme von Prüfungen ganz oder teilweise an geeignete Stellen
+<sup>1</sup> Das BAZL bestimmt die besonderen Arbeitsverfahren, für welche ein Ausweis für Fachspezialisten (Art. 26) oder eine von ihm anerkannte persönliche Ermächtigung erforderlich ist. Es kann die Erteilung eines Ausweises oder einer Ermächtigung von der Erfüllung bestimmter Auflagen abhängig machen.
 
-übertragen.
-Art. 13
+<sup>2</sup> Das BAZL erlässt Richtlinien über die besonderen Arbeitsverfahren (Technische Mitteilung, Art. 29).[^21]
 
-Ergebnis
+# 3. Kapitel: Besondere Bestimmungen zu den Ausweisen und persönlichen <br>Ermächtigungen
 
-1 Über den Verlauf der Prüfung führt der oder die Sachverständige ein Protokoll, das
+## 1. Abschnitt: Ausweis für Luftfahrzeugmechaniker
 
-innert fünf Tagen an das Bundesamt weiterzuleiten ist.
-2 Besteht der Bewerber oder die Bewerberin eine Fähigkeitsprüfung in mehr als der
+###### Art. 20 Voraussetzungen für den Erwerb
 
-Hälfte der Prüfungsfächer nicht, so ist die gesamte Prüfung zu wiederholen.
-3 Das Bundesamt bestimmt die Frist, innert welcher sich der Bewerber oder die Bewerberin wieder zur Prüfung melden kann. In der Regel beträgt die Wartefrist mindestens drei Monate.
+<sup>1</sup>
 
-4
+Eine Person, die sich um einen Ausweis für Luftfahrzeugmechaniker bewirbt, muss die Anforderungen der Artikel 8 und 9 erfüllen sowie:
 
-Luftfahrzeug-Unterhaltspersonal
+- a. mindestens 21 Jahre alt sein;
+- b. sich über eine Berufslehre oder eine gleichwertige Ausbildung ausweisen, die für die Tätigkeit als Luftfahrzeugmechaniker zweckmässig ist;
+- c. nachweisen können, dass sie während dreier Jahre in der Instandhaltung[^22] von Luftfahrzeugen tätig war, wovon zwei Jahre auf dem beantragten Tätigkeitsgebiet, oder dass sie an einem vom BAZL anerkannten Kurs teilgenommen hat und während zweier Jahre in der Instandhaltung von Luftfahrzeugen auf dem beantragten Tätigkeitsgebiet tätig war; die letztmalige praktische Tätigkeit darf in beiden Fällen nicht mehr als zwölf Monate zurückliegen;
+- d. die Fähigkeitsprüfung bestanden haben;
+- e.[^23] über die für das Verstehen von Instandhaltungsunterlagen erforderlichen Fremdsprachenkenntnisse verfügen.
 
-Art. 14
+<sup>2</sup> Das BAZL entscheidet im Einzelfall, ob die Tätigkeit in einem Herstellerbetrieb oder an militärischen Luftfahrzeugen an die geforderte praktische Erfahrung angerechnet werden kann.
 
-748.127.2
-
-Weisungen
-
-Das Bundesamt kann Weisungen für die Durchführung der Fähigkeitsprüfungen erlassen (Art. 29).
-
-4. Abschnitt:
-Gültigkeit des Ausweises und der persönlichen Ermächtigung
-Art. 15
-
-Genügender Erfahrungsstand
-
-1 Der Träger oder die Trägerin eines Ausweises oder einer persönlichen Ermächti-
-
-gung darf eine Tätigkeit, zu der er oder sie berechtigt ist, nur so lange ausüben, als
-er oder sie über die erforderlichen Kenntnisse und Fähigkeiten verfügt.
-2 War der Träger oder die Trägerin während längerer Zeit auf einem gewissen Gebiet
-nicht mehr tätig oder bestehen aus anderen Gründen berechtigte Zweifel an seinen
-oder ihren Kenntnissen und Fähigkeiten, so kann das Bundesamt verlangen, dass er
-oder sie an einem Wiederholungs- oder Fachkurs teilnimmt oder eine entsprechende
-Prüfung besteht.
-
-Art. 16
-
-Genügende Leistungsfähigkeit
-
-Der Träger oder die Trägerin eines Ausweises oder einer persönlichen Ermächtigung
-darf die Tätigkeit, zu der er oder sie berechtigt ist, nicht ausüben, wenn seine oder
-ihre Leistungsfähigkeit durch Krankheit oder Übermüdung oder durch Einfluss von
-alkoholischen Getränken, Betäubungsmitteln oder Medikamenten beeinträchtigt ist.
-Art. 17
-
-Gültigkeitsdauer des Ausweises und der persönlichen Ermächtigung
-
-1 Der Ausweis und die persönliche Ermächtigung sind fünf Jahre gültig.
-2 Sie werden auf Gesuch hin jeweils um fünf Jahre verlängert, wenn der Träger oder
-
-die Trägerin nachweist, dass er oder sie in den letzten zwei Jahren während mindestens eines Jahres auf den entsprechenden Gebieten tätig gewesen ist.
-3 Über die Erneuerung verfallener Ausweise oder persönlicher Ermächtigungen von
-Personen, welche die für die Erneuerung vorgeschriebene praktische Tätigkeit nicht
-nachweisen können, entscheidet das Bundesamt im Einzelfall.
-4 Das Bundesamt kann die Erneuerung des Ausweises oder der persönlichen Er-
-
-mächtigung davon abhängig machen, dass der Bewerber oder die Bewerberin an einem Wiederholungs- oder Fachkurs teilgenommen oder eine entsprechende Prüfung
-bestanden hat.
-Art. 18
-
-Entzug des Ausweises oder der persönlichen Ermächtigung und
-Einschränkung des Geltungsbereiches
-
-Das Bundesamt kann in Anwendung von Artikel 92 LFG den befristeten oder
-dauernden Entzug eines Ausweises oder einer persönlichen Ermächtigung verfügen
-
-5
-
-748.127.2
-
-Luftfahrt
-
-oder deren Geltungsbereich und die damit verbundenen Rechte beschränken,
-namentlich wenn:
-a.
-
-die für die Erteilung des Ausweises oder der persönlichen Ermächtigung
-massgebenden Voraussetzungen nicht mehr erfüllt sind;
-
-b.
-
-die massgebenden Vorschriften in schwerwiegender Weise oder wiederholt
-verletzt wurden;
-
-c.
-
-ihm die Unterlagen vorenthalten werden, die zur Überprüfung der Befolgung
-dieser Vorschriften notwendig sind.
-
-5. Abschnitt: Besondere Arbeitsverfahren
-Art. 19
-1 Das Bundesamt bestimmt die besonderen Arbeitsverfahren, für welche ein Ausweis
-
-für Fachspezialisten (Art. 26) oder eine von ihm anerkannte persönliche Ermächtigung erforderlich ist. Es kann die Erteilung eines Ausweises oder einer Ermächtigung von der Erfüllung bestimmter Auflagen abhängig machen.
-2 Als besondere Arbeitsverfahren gelten insbesondere:
-
-a.
-
-Schweissarbeiten;
-
-b.
-
-zerstörungsfreie Werkstoffprüfung;
-
-c.
-
-Metallkleben;
-
-d.
-
-Galvanotechnik;
-
-e.
-
-Beschichten;
-
-f.
-
-Kunststoffbearbeitung.
-
-3. Kapitel:
-Besondere Bestimmungen zu den Ausweisen und persönlichen
-Ermächtigungen
-1. Abschnitt: Ausweis für Luftfahrzeugmechaniker
-Art. 20
-
-Voraussetzungen für den Erwerb
-
-1 Eine Person, die sich um einen Ausweis für Luftfahrzeugmechaniker bewirbt, muss
-
-die Anforderungen der Artikel 8 und 9 erfüllen sowie:
-
-6
-
-a.
-
-mindestens 21 Jahre alt sein;
-
-b.
-
-sich über eine Berufslehre oder eine gleichwertige Ausbildung ausweisen,
-die für die Tätigkeit als Luftfahrzeugmechaniker zweckmässig ist;
-
-c.
-
-nachweisen können, dass sie während dreier Jahre im Unterhalt von Luftfahrzeugen tätig war, wovon zwei Jahre auf dem beantragten Tätigkeitsgebiet, oder dass sie an einem vom Bundesamt anerkannten Kurs teilgenommen hat und während zweier Jahre im Unterhalt von Luftfahrzeugen auf dem
-
-Luftfahrzeug-Unterhaltspersonal
-
-748.127.2
-
-beantragten Tätigkeitsgebiet tätig war; die letztmalige praktische Tätigkeit
-darf in beiden Fällen nicht mehr als zwölf Monate zurückliegen;
-d.
-
-die Fähigkeitsprüfung bestanden haben.
-
-2 Das Bundesamt entscheidet im Einzelfall, ob die Tätigkeit in einem Herstellerbe-
-
-trieb oder an militärischen Luftfahrzeugen an die geforderte praktische Erfahrung
-angerechnet werden kann.
-Art. 21
-
-Fähigkeitsprüfung
+###### Art. 21 Fähigkeitsprüfung
 
 Die Fähigkeitsprüfung umfasst eine theoretische und eine praktische Prüfung über:
-a.
 
-die luftrechtlichen Vorschriften über den Unterhalt von Luftfahrzeugen;
+- a. die luftrechtlichen Vorschriften über die Instandhaltung von Luftfahrzeugen;
+- b. Material- und Normenkenntnisse;
+- c. allgemeine Kenntnisse der Luftfahrzeuge;
+- d.[^24] Kenntnisse der Komponenten und der Luftfahrzeugsysteme aus dem Bereich der von der Gesuchstellerin oder vom Gesuchsteller beantragten Tätigkeitsgebiete;
+- e. die Anwendung von Instandhaltungsunterlagen[^25];
+- f. Arbeits- und Prüfverfahren, einschliesslich Kenntnisse der erforderlichen administrativen Arbeiten;
+- g. englische Sprachkenntnisse, soweit sie für das Verstehen der Instandhaltungsunterlagen erforderlich sind.
 
-b.
+###### Art. 22 Rechte des Trägers oder der Trägerin eines Ausweises
 
-Material- und Normenkenntnisse;
+<sup>1</sup>
 
-c.
+Der Träger oder die Trägerin eines Ausweises für Luftfahrzeugmechaniker ist berechtigt:
 
-allgemeine Kenntnisse der Luftfahrzeuge;
+- a. selbstständig nicht komplexe Instandhaltungsarbeiten an den in seinem oder ihrem Ausweis eingetragenen Luftfahrzeugen durchzuführen, zu überwachen und zu bescheinigen;
+- b. komplexe Instandhaltungsarbeiten an Luftfahrzeugen unter Aufsicht eines entsprechend berechtigten Instandhaltungsbetriebes durchzuführen, zu überwachen und zu bescheinigen.[^26]
 
-d.
+<sup>2</sup> Das BAZL kann einem Träger oder einer Trägerin eines Ausweises für Luftfahrzeugmechaniker im Einzelfall bewilligen, an den in seinem oder ihrem Ausweis eingetragenen Luftfahrzeugen bestimmte komplexe Instandhaltungsarbeiten selbstständig durchzuführen und zu bescheinigen.[^27]
 
-Kenntnisse der Luftfahrzeugteile und -systeme aus dem Bereich der vom
-Gesuchsteller beantragten Tätigkeitsgebiete;
+<sup>3</sup>
 
-e.
+Unter Vorbehalt der zusätzlichen Anforderungen der zuständigen Flugplatzorgane ist ein Träger oder eine Trägerin eines Ausweises für Luftfahrzeugmechaniker ausserdem berechtigt:
 
-die Anwendung von Unterhaltsunterlagen;
+- a. mit einem Luftfahrzeug zu rollen, sofern er oder sie eine entsprechende Einweisung erhalten hat und in die Flugplatzverfahren eingeführt worden ist;
+- b. mit den Verkehrsdienststellen der Flugsicherung in radiotelefonische Verbindung zu treten, sofern er oder sie eine Einführung in die Verfahren des radiotelefonischen Verkehrs erhalten hat und die beim Rollen gebräuchlichen Redewendungen kennt.
 
-f.
+## 2. Abschnitt:[^28] ...
 
-Arbeits- und Prüfverfahren, einschliesslich Kenntnisse der erforderlichen
-administrativen Arbeiten;
+###### Art. 23–25
 
-g.
+## 3. Abschnitt: Ausweis für Fachspezialisten oder persönliche Ermächtigung
 
-englische Sprachkenntnisse, soweit sie für das Verstehen der Unterhaltsunterlagen erforderlich sind.
+###### Art. 26 Voraussetzungen für den Erwerb
 
-Art. 22
+<sup>1</sup>
 
-Rechte des Trägers oder der Trägerin eines Ausweises
+Eine Person, die sich um einen Ausweis für Fachspezialisten oder eine persönliche Ermächtigung bewirbt, muss die Anforderungen der Artikel 8 und 9 erfüllen sowie:
 
-1 Der Träger oder die Trägerin eines Ausweises für Luftfahrzeugmechaniker ist be-
+- a. mindestens 21 Jahre alt sein;
+- b. sich über eine Berufslehre oder eine gleichwertige Ausbildung ausweisen, die für die Tätigkeit eines Fachspezialisten im beantragten Tätigkeitsgebiet zweckmässig ist;
+- c. nachweisen, dass sie während zweier Jahre auf ihrem Fachgebiet in der Instandhaltung von Luftfahrzeugen oder Komponenten tätig war, davon mindestens ein Jahr auf dem beantragten Tätigkeitsgebiet; die letztmalige praktische Tätigkeit darf nicht mehr als zwölf Monate zurückliegen;
+- d. die Fähigkeitsprüfung bestanden haben oder eine persönliche Berechtigung einer vom BAZL anerkannten Fachorganisation vorlegen;
+- e.[^29] über die für das Verstehen von Instandhaltungsunterlagen erforderlichen Fremdsprachenkenntnisse verfügen.
 
-rechtigt:
-a.
+<sup>2</sup> Das BAZL kann im Einzelfall von der Erfüllung bestimmter Voraussetzungen nach Absatz 1 Buchstabe c teilweise absehen, sofern der Bewerber oder die Bewerberin eine gleichwertige praktische Tätigkeit nachweist.
 
-selbständig kleine Unterhaltsarbeiten an den in seinem oder ihrem Ausweis
-eingetragenen Luftfahrzeugen durchzuführen, zu überwachen und zu bescheinigen;
-
-b.
-
-unter der unmittelbaren Aufsicht eines Luftfahrzeugkontrolleurs grosse Unterhaltsarbeiten durchzuführen.
-
-2 Das Bundesamt kann einem Träger oder einer Trägerin eines Ausweises für Luft-
-
-fahrzeugmechaniker im Einzelfall bewilligen, an den in seinem oder ihrem Ausweis
-eingetragenen Luftfahrzeugen bestimmte grosse Unterhaltsarbeiten selbständig
-durchzuführen und zu bescheinigen.
-3 Unter Vorbehalt der zusätzlichen Anforderungen der zuständigen Flugplatzorgane
-
-ist ein Träger oder eine Trägerin eines Ausweises für Luftfahrzeugmechaniker ausserdem berechtigt:
-a.
-
-mit einem Luftfahrzeug zu rollen, sofern er oder sie eine entsprechende
-Einweisung erhalten hat und in die Flugplatzverfahren eingeführt worden
-ist;
-
-b.
-
-mit den Verkehrsdienststellen der Flugsicherung in radiotelefonische Verbindung zu treten, sofern er oder sie eine Einführung in die Verfahren des
-7
-
-748.127.2
-
-Luftfahrt
-
-radiotelefonischen Verkehrs erhalten hat und die beim Rollen gebräuchlichen Redewendungen kennt.
-
-2. Abschnitt: Ausweis für Luftfahrzeugkontrolleure
-Art. 23
-
-Voraussetzungen für den Erwerb
-
-Wer sich um einen Ausweis für Luftfahrzeugkontrolleure bewirbt, muss die Anforderungen der Artikel 8 und 9 erfüllen sowie:
-a.
-
-seit mindestens drei Jahren Träger eines Ausweises für Luftfahrzeugmechaniker sein und diese Tätigkeit während der letzten zwei Jahre ausgeübt haben;
-
-b.
-
-die Fähigkeitsprüfung bestanden haben.
-
-Art. 24
-
-Fähigkeitsprüfung
-
-Die Fähigkeitsprüfung umfasst eine theoretische Prüfung über:
-a.
-
-die luftrechtlichen Vorschriften über den Unterhalt von Luftfahrzeugen, insbesondere über Vorschriften, die für den Luftfahrzeugkontrolleur gelten;
-
-b.
-
-die Anwendung der Unterhaltsunterlagen für die Durchführung von grossen
-Unterhaltsarbeiten;
-
-c.
-
-die Verfahren, mit denen bei grossen Unterhaltsarbeiten die Einhaltung der
-Lufttüchtigkeitsanforderungen geprüft werden;
-
-d.
-
-das Durchführen von Standläufen und das Erstellen von Standlaufprotokollen;
-
-e.
-
-administrative Arbeiten, insbesondere:
-1. das Erstellen oder Auswerten von Kontrollflugrapporten,
-2. das Führen der Technischen Akten,
-3. das Abfassen von Arbeitsberichten;
-
-f.
-
-englische Sprachkenntnisse, soweit sie für das Verstehen der Unterhaltsunterlagen erforderlich sind.
-
-Art. 25
-
-Rechte des Trägers oder der Trägerin eines Ausweises
-
-Der Träger oder die Trägerin eines Ausweises für Luftfahrzeugkontrolleure ist berechtigt, an den in seinem oder ihrem Ausweis eingetragenen Luftfahrzeugen:
-
-8
-
-a.
-
-die Tätigkeit eines Luftfahrzeugmechanikers auszuüben;
-
-b.
-
-grosse Unterhaltsarbeiten zu überwachen und zu bescheinigen.
-
-Luftfahrzeug-Unterhaltspersonal
-
-748.127.2
-
-3. Abschnitt:
-Ausweis für Fachspezialisten oder persönliche Ermächtigung
-Art. 26
-
-Voraussetzungen für den Erwerb
-
-1 Eine Person, die sich um einen Ausweis für Fachspezialisten oder eine persönliche
-
-Ermächtigung bewirbt, muss die Anforderungen der Artikel 8 und 9 erfüllen sowie:
-a.
-
-mindestens 21 Jahre alt sein;
-
-b.
-
-sich über eine Berufslehre oder eine gleichwertige Ausbildung ausweisen,
-die für die Tätigkeit eines Fachspezialisten im beantragten Tätigkeitsgebiet
-zweckmässig ist;
-
-c.
-
-nachweisen, dass sie während zweier Jahre auf ihrem Fachgebiet im Unterhalt von Luftfahrzeugen oder Luftfahrzeugteilen tätig war, davon mindestens
-ein Jahr auf dem beantragten Tätigkeitsgebiet; die letztmalige praktische Tätigkeit darf nicht mehr als zwölf Monate zurückliegen;
-
-d.
-
-die Fähigkeitsprüfung bestanden haben oder eine persönliche Berechtigung
-einer vom Bundesamt anerkannten Fachorganisation vorlegen.
-
-2 Das Bundesamt kann im Einzelfall von der Erfüllung bestimmter Voraussetzungen
-
-nach Absatz 1 Buchstabe c teilweise absehen, soferrn der Bewerber oder die Bewerberin eine gleichwertige praktische Tätigkeit nachweist.
-Art. 27
-
-Fähigkeitsprüfung
+###### Art. 27 Fähigkeitsprüfung
 
 Die Fähigkeitsprüfung umfasst eine theoretische und eine praktische Prüfung über:
-a.
 
-die luftrechtlichen Vorschriften über den Unterhalt von Luftfahrzeugen und
-Luftfahrzeugteilen;
+- a. die luftrechtlichen Vorschriften über die Instandhaltung von Luftfahrzeugen und Komponenten;
+- b. die Anwendung der Instandhaltungsunterlagen;
+- c. die Lufttüchtigkeitsanforderungen für das Tätigkeitsgebiet;
+- d.[^30] Material- und Normenkenntnisse sowie Kenntnisse der Komponenten und der Luftfahrzeugsysteme aus dem Bereich des Tätigkeitsgebietes;
+- e. Arbeits- und Prüfverfahren, einschliesslich über Kenntnisse der erforderlichen administrativen Arbeiten;
+- f. englische Sprachkenntnisse, soweit sie für das Verstehen der Instandhaltungsunterlagen erforderlich sind.
 
-b.
+###### Art. 28 Rechte des Trägers oder der Trägerin eines Ausweises
 
-die Anwendung der Unterhaltsunterlagen;
+<sup>1</sup> Der Träger oder die Trägerin eines Ausweises für Fachspezialisten oder einer persönlichen Ermächtigung ist berechtigt, für die in seinem oder ihrem Ausweis oder seiner oder ihrer persönlichen Ermächtigung eingetragenen Tätigkeitsgebiete Instandhaltungsarbeiten an Luftfahrzeugen und Komponenten durchzuführen oder zu überwachen und zu bescheinigen.[^31]
 
-c.
+<sup>2</sup> Für das Rollen mit Luftfahrzeugen gilt Artikel 22 Absatz 3 sinngemäss.
 
-die Lufttüchtigkeitsanforderungen für das Tätigkeitsgebiet;
+# 4. Kapitel: Technische Mitteilungen
 
-d.
+###### Art. 29[^32]
 
-Material- und Normenkenntnisse sowie Kenntnisse der Luftfahrzeugteile
-und -systeme aus dem Bereich des Tätigkeitsgebietes;
+<sup>1</sup> Das BAZL kann ergänzende Richtlinien und Mitteilungen über das Instandhaltungspersonal als Technische Mitteilungen erlassen.
 
-e.
+<sup>2</sup> Es veröffentlicht die Technischen Mitteilungen.
 
-Arbeits- und Prüfverfahren, einschliesslich über Kenntnisse der erforderlichen administrativen Arbeiten;
+<sup>3</sup> Eine Kopie der Technischen Mitteilungen kann beim BAZL gegen Entgelt bezogen werden[^33].
 
-f.
+# 5. Kapitel: Schlussbestimmungen
 
-englische Sprachkenntnisse, soweit sie für das Verstehen der Unterhaltsunterlagen erforderlich sind.
+###### Art. 30 Aufhebung bisherigen Rechts
 
-Art. 28
+Die Verordnung vom 8. Juli 1985[^34] über das Luftfahrzeug-Unterhaltspersonal (VUP) wird aufgehoben.
 
-Rechte des Trägers oder der Trägerin eines Ausweises
+###### Art. 31 Übergangsbestimmungen
 
-1 Der Träger oder die Trägerin eines Ausweises für Fachspezialisten oder einer per-
+<sup>1</sup> Bisherige Ausweise für Luftfahrzeug-Instandhaltungspersonal werden nach dem Inkrafttreten dieser Verordnung gemäss Artikel 17 erneuert.
 
-sönlichen Ermächtigung ist berechtigt, für die in seinem oder ihrem Ausweis oder
-seiner oder ihrer persönlichen Ermächtigung eingetragenen Tätigkeitsgebiete:
-a.
+<sup>2</sup> Die Erweiterung eines nationalen Ausweises auf eine Lizenz gemäss JAR-66 richtet sich nach der VJAR-66[^35].
 
-selbständig Unterhaltsarbeiten an Luftfahrzeugen und Luftfahrzeugteilen
-durchzuführen oder zu überwachen;
+###### Art. 31a[^36] Übergangsbestimmungen zur Änderung vom 14. Juli 2008
 
-9
+<sup>1</sup> Die nach bisherigem Recht ausgestellten Ausweise für Luftfahrzeugkontrolleure behalten nach Inkrafttreten der Änderung vom 14. Juli 2008 dieser Verordnung ihre Gültigkeit.
 
-748.127.2
+<sup>2</sup> Das BAZL kann sie unter den Voraussetzungen von Artikel 17 erneuern.
 
-b.
-
-Luftfahrt
-
-nach solchen Unterhaltsarbeiten die entsprechenden Bescheinigungen auszustellen.
-
-2 Für das Rollen mit Luftfahrzeugen gilt Artikel 22 Absatz 3 sinngemäss.
-
-4. Kapitel: Technische Mitteilungen
-Art. 29
-1 Das Bundesamt kann ergänzende Weisungen, Richtlinien und Mitteilungen über
-das Unterhaltspersonal als Technische Mitteilungen erlassen.
-2 Eine Sammlung der Technischen Mitteilungen wird den schweizerischen Unterhalts- und Herstellerbetrieben, den Ausbildungsbetrieben gemäss JAR-147, den
-Sachverständigen sowie den Flugbetriebsunternehmen und Flugschulen von Amtes
-wegen kostenlos zugestellt. Die übrigen Interessenten können die Sammlung beim
-Bundesamt gegen Entgelt erwerben. Einzelne Weisungen werden gratis abgegeben.
-3 Ein Verzeichnis der in den Technischen Mitteilungen enthaltenen Weisungen ist
-im Anhang zu dieser Verordnung aufgeführt. Es wird vom Bundesamt periodisch
-nachgeführt.
-
-5. Kapitel: Schlussbestimmungen
-Art. 30
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 8. Juli 19855 über das Luftfahrzeug-Unterhaltspersonal (VUP)
-wird aufgehoben.
-Art. 31
-
-Übergangsbestimmungen
-
-1 Bisherige
-
-Ausweise für Luftfahrzeug-Unterhaltspersonal werden nach dem Inkrafttreten dieser Verordnung gemäss Artikel 17 erneuert.
-2 Die Erweiterung eines nationalen Ausweises auf eine Lizenz gemäss JAR-66 richtet sich nach der VJAR-666.
-
-Art. 32
-
-Inkrafttreten
+###### Art. 32 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-5
-6
-
-10
-
-[AS 1985 1548, 1993 2311, 1995 123 4892 Art. 9]
-SR 748.127.22
-
-Luftfahrzeug-Unterhaltspersonal
-
-748.127.2
-
 Anhang
-(Art. 29)
 
-Verzeichnis der Weisungen (TM-W)
-(Stand: 1. Oktober 2000)
-Nummer der
-Veröffentlichung
-
-Inhalt
-
-Datum
-der Ausgabe
-
-90.200-10
-
-Fähigkeitsprüfungen für Unterhaltspersonal
-
-31.08.2000
-
-11
-
-748.127.2
-
-12
-
-Luftfahrt
+[^1]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^2]: SR 748.0
+[^3]: SR 748.01
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^5]: SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden. Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+[^6]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3611).
+[^7]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^8]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^11]: SR 748.215.1; AS 2008 3629
+[^12]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^13]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^14]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^15]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3611).
+[^16]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^17]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^18]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^19]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^20]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^21]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^22]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^23]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^24]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^25]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^26]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^27]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^28]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3611).
+[^29]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^30]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^31]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^32]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).
+[^33]: Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+[^34]: [AS 1985 1548, 1993 2311, 1995 123 4892 Art. 9]
+[^35]: [AS 2000 2407. AS 2008 3611 Ziff. III 1]
+[^36]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3611).

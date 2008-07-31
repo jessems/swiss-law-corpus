@@ -5,678 +5,337 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/385"
 title: "Ordinanza del DATEC del 25 agosto 2000 concernente il personale di manutenzione d'aeromobili (OPMA)"
 short: "OPMA"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/385/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-385-20001001-it-pdf-a.pdf"
-format: "pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/385/20080801/it/xml/fedlex-data-admin-ch-eli-cc-2000-385-20080801-it-xml-2.xml"
+format: "akn"
 ---
 
 748.127.2
-Ordinanza
-concernente il personale di manutenzione d’aeromobili
-(OPMA)
-del 25 agosto 2000 (Stato 10 ottobre 2000)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni,
-visti gli articoli 6a e 57 della legge federale del 21 dicembre 19481 sulla navigazione
-aerea (LNA);
-visto l’articolo 138a dell’ordinanza del 14 novembre 19732 sulla navigazione aerea
-(ONA),
+Ordinanza del DATEC <br>concernente il personale di manutenzione d’aeromobili
+
+(OPMA)
+
+del 25 agosto 2000 (Stato 1° agosto 2008)
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia<br>e delle comunicazioni,
+
+visti gli articoli 6*a* e 57 della legge federale del 21 dicembre 1948[^1] <br>sulla navigazione aerea (LNA);<br>visto l’articolo 138*a* dell’ordinanza del 14 novembre 1973[^2] <br>sulla navigazione aerea (ONA),
+
 ordina:
 
-Capitolo 1: Campo d’applicazione e definizioni
-Art. 1
+# Capitolo 1: Campo d’applicazione e definizioni
 
-Campo d’applicazione personale e materiale
+###### Art. 1[^3] Campo d’applicazione e diritto applicabile
 
-1 La presente ordinanza si applica alle persone che eseguono, sorvegliano e certifi-
+<sup>1</sup> La presente ordinanza disciplina il rilascio di licenze e di autorizzazioni personali a persone che eseguono, sorvegliano e certificano lavori di manutenzione su aeromobili o loro componenti o che applicano procedure particolari.
 
-cano lavori di manutenzione su parti di aeromobili o aeromobili la cui massa massima al decollo è inferiore a 5700 kg o al personale che, in modo autonomo, applica
-procedure particolari.
-2 Alle persone che certificano lavori di manutenzione su aeromobili la cui massa
+<sup>2</sup>
 
-massima al decollo è pari o superiore a 5700 kg si applicano le disposizioni
-dell’ordinanza del 25 agosto 20003 sulle licenze per il personale di manutenzione
-d’aeromobili (OJAR-66).
-Art. 2
+Essa si applica nella misura in cui non sia applicabile, conformemente al numero 3 dell’allegato all’Accordo del 21 giugno 1999[^4] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo, uno dei seguenti regolamenti CE nella versione vincolante per la Svizzera:
 
-Campo d’applicazione territoriale
+- a. regolamento (CE) n. 1592/2002;
+- b. regolamento (CE) n. 2042/2003.
 
-La presente ordinanza si applica ai titolari di una licenza svizzera o di un’autorizzazione personale svizzera che li abilita a svolgere le attività di cui all’articolo 1 capoverso 1, a condizione che:
-a.
+<sup>3</sup>
 
-le attività siano svolte in Svizzera o presso l’aeroporto di Basilea-Mulhouse;
+Essa si applica ai titolari di una licenza svizzera o di un’autorizzazione personale svizzera che li abilita a svolgere le attività di cui all’articolo 1, purché tali attività siano svolte:
 
-b.
+- a. in Svizzera o presso l’aeroporto di Basilea-Mulhouse;
+- b. all’estero, nella misura in cui siano ammissibili secondo la legislazione estera e non siano applicabili prescrizioni estere più severe.
 
-le attività siano svolte all’estero, nella misura in cui non siano applicabili
-prescrizioni estere più severe.
+###### Art. 2[^5]
 
-RU 2000 2412
-1
-RS 748.0
-2
-RS 748.01
-3
-RS 748.127.22
+###### Art. 3[^6] Definizioni
 
-1
+Nella presente ordinanza s’intende per:
 
-748.127.2
+- a. *personale autorizzato a certificare*: personale addetto alla manutenzione, abilitato dall’Ufficio federale dell’aviazione civile (UFAC) a rilasciare certificati di riammissione in servizio;
+- b. *componenti*: motori, eliche, componenti, gruppi, elementi costruttivi ed equipaggiamenti, compresi quelli di emergenza; i carichi esterni sganciabili degli elicotteri che servono esclusivamente al trasporto di materiale non sono considerati come componenti;
+- c. *autorizzazione personale*: documento rilasciato dall’UFAC che abilita il titolare a certificare lavori di manutenzione soltanto su determinate componenti o determinate attività;
+- d. *lavori di manutenzione*: lavori di controllo, revisione, modifica, sostituzione e riparazione su aeromobili e loro componenti;
+- e. *lavori di manutenzione complessi e non complessi*: lavori di manutenzione ai sensi delle direttive dell’UFAC (Comunicazioni tecniche, art. 29);
+- f. *certificato di riammissione in servizio*: documento attestante che i lavori di manutenzione effettuati su un aeromobile o su una componente sono stati eseguiti e terminati conformemente ai pertinenti documenti di manutenzione;
+- g. *documenti di manutenzione*: tutte le informazioni necessarie affinché un aeromobile o una componente siano mantenuti in uno stato tale da garantirne l’aeronavigabilità.
 
-Art. 3
+# Capitolo 2: Disposizioni generali concernenti le licenze e le autorizzazioni personali
 
-Aviazione
+## Sezione 1: Obbligo di chiedere la licenza
 
-Definizioni
+###### Art. 4 Principio
 
-Le espressioni citate nella presente ordinanza hanno il significato seguente:
-Autorizzazione personale: documento rilasciato dall’Ufficio federale dell’aviazione
-civile (Ufficio) che abilita il titolare a certificare lavori di manutenzione soltanto su
-certe parti di aeromobili o soltanto certe attività.
-Certificato di manutenzione (Certificate of Release to Service): attesta che i lavori di
-manutenzione effettuati su un aeromobile o su una parte di aeromobile sono stati
-eseguiti e terminati conformemente agli specifici documenti di manutenzione.
-Documenti di manutenzione (Maintenance Data): tutte le informazioni necessarie
-affinché un aeromobile o una parte di aeromobile siano mantenuti in uno stato tale
-da garantirne l’aeronavigabilità.
-Lavori di manutenzione (Maintenance): i lavori di controllo, revisione, modificazione e di riparazione nonché l’eliminazione di difetti e la sostituzione di parti di
-aeromobile.
-Le direttive emanate dall’Ufficio permettono di distinguere i grossi lavori di manutenzione da quelli piccoli ai sensi degli articoli 22 e 25 della presente ordinanza.
-Parti di aeromobile (Aircraft Parts, Aircraft Components): parti come motori, eliche, elementi costruttivi, componenti, parti costruttive e equipaggiamenti, compresi
-quelli di emergenza. I carichi esterni sganciabili degli elicotteri che servono esclusivamente al trasporto di materiale non sono considerati come parti d’aeromobile.
-Personale abilitato a certificare (Certifying Staff): personale abilitato dall’Ufficio o
-da un’impresa di manutenzione a rilasciare i certificati di manutenzione conformemente a una procedura riconosciuta dall’Ufficio.
+<sup>1</sup> Chiunque, in virtù della presente ordinanza, intende eseguire, sorvegliare e certificare lavori di manutenzione o applicare, in modo autonomo, procedure particolari, deve essere titolare di una licenza personale rilasciata o riconosciuta dall’UFAC[^7] o di un’autorizzazione personale rilasciata da quest’ultimo.
 
-Capitolo 2:
-Disposizioni generali concernenti le licenze e le autorizzazioni personali
-Sezione 1: Obbligo di chiedere la licenza
-Art. 4
+<sup>2</sup> Le persone non titolari di una licenza o di un’autorizzazione personale pertinente sono autorizzate a eseguire lavori di manutenzione unicamente sotto la sorveglianza diretta di un titolare di una licenza, di un’autorizzazione personale conformemente alla presente ordinanza o di una licenza di cui all’allegato III al regolamento (CE) n. 2042/2003[^8].[^9]
 
-Principio
+<sup>3</sup> Sono fatti salvi gli articoli 33 e 34 dell’ordinanza del DATEC del 18 settembre 1995[^10] concernente la navigabilità degli aeromobili (ODNA).[^11]
 
-1 Chiunque, in virtù della presente ordinanza, intende eseguire, sorvegliare e certifi-
+###### Art. 5 Licenze estere
 
-care lavori di manutenzione o applicare, in modo autonomo, procedure particolari,
-deve essere titolare di una licenza personale rilasciata o riconosciuta dall’Ufficio o
-di un’autorizzazione personale rilasciata da quest’ultimo.
-2 Le persone non titolari di una licenza del personale di manutenzione o di un’auto-
+<sup>1</sup> Chiunque intende esercitare in modo duraturo un’attività soggetta a licenza deve chiedere una convalida scritta dell’autorizzazione estera all’UFAC. Questa convalida è rilasciata per due anni al massimo, purché lo Stato terzo interessato conceda la reciprocità.[^12]
 
-rizzazione personale sono autorizzate a eseguire lavori di manutenzione unicamente
-se si trovano sotto la sorveglianza diretta di un titolare di una licenza svizzera, di
-un’autorizzazione personale o di una licenza conforme al regolamento JAR-66.
-3 Rimane salvo l’articolo 33 dell’ordinanza del 18 settembre 19954 concernente la
+<sup>2</sup> In casi motivati, l’UFAC può eccezionalmente autorizzare i titolari di una licenza estera o di un’autorizzazione estera di personale di manutenzione a esercitare temporaneamente un’attività soggetta a licenza, a condizione che queste persone dispongano delle conoscenze e dell’esperienza richieste.
 
-navigabilità degli aeromobili (ODNA).
-4
+###### Art. 6 Genere di licenze e autorizzazione personale
 
-2
+<sup>1</sup>
 
-RS 748.215.1
+L’UFAC rilascia le seguenti licenze di personale di manutenzione:[^13]
 
-Personale di manutenzione d’aeromobili
+- a. meccanico d’aeromobili;
+- b. ...[^14]
+- c. specialista.
 
-Art. 5
+<sup>2</sup> Al posto di una licenza di specialista, l’UFAC può rilasciare un’autorizzazione personale se il campo di attività del richiedente si estende unicamente a determinate componenti[^15] o a un settore limitato.
 
-748.127.2
+<sup>3</sup> Le licenze e le autorizzazioni personali possono essere vincolate a obblighi o restrizioni.
 
-Licenze estere
+###### Art. 7 Iscrizioni
 
-1 Chiunque intende esercitare in modo duraturo un’attività soggetta a licenza deve
+<sup>1</sup> La licenza o l’autorizzazione personale indicheranno a quali aeromobili, componenti o campi di attività si estendono.
 
-chiedere una convalida scritta dell’autorizzazione estera all’Ufficio. Questa convalida è rilasciata per due anni al massimo.
-2 In casi motivati, l’Ufficio può eccezionalmente autorizzare i titolari di una licenza
+<sup>2</sup> L’UFAC rilascia direttive concernenti le iscrizioni possibili (art. 29).
 
-estera o di un’autorizzazione estera di personale di manutenzione a esercitare temporaneamente un’attività soggetta a licenza, a condizione che queste persone dispongano delle conoscenze e dell’esperienza richieste.
-Art. 6
+## Sezione 2: Condizioni per il conseguimento o l’estensione
 
-Genere di licenze e autorizzazione personale
+###### Art. 8 Idoneità personale
 
-1 L’Ufficio rilascia le seguenti licenze di personale di manutenzione:
+L’UFAC può rifiutare il rilascio di una licenza o di un’autorizzazione personale se vi è motivo di temere che il richiedente, nello svolgere la propria attività, comprometta la sicurezza. Esso può obbligare il richiedente a fornire indicazioni complementari, in particolare circa il suo stato di salute o eventuali precedenti penali.
 
-a.
+###### Art. 9 Formazione preliminare
 
-meccanico d’aeromobili;
+<sup>1</sup> Come base per il conseguimento di una licenza o di un’autorizzazione personale, l’UFAC può riconoscere integralmente o parzialmente licenze e autorizzazioni estere, come pure esami superati all’estero, a condizione che corrispondano almeno alle esigenze della presente ordinanza.[^16]
 
-b.
+<sup>2</sup>
 
-controllore d’aeromobili;
+In casi speciali, segnatamente quando la formazione preliminare del richiedente lo giustifica, l’UFAC può:
 
-c.
+- a. autorizzare una riduzione del tempo di formazione;
+- b. ordinare un esame ridotto;
+- c. dispensare dall’esame.
 
-specialista.
+## Sezione 3: Esami di capacità
 
-2 Al posto di una licenza di specialista, l’Ufficio può rilasciare un’autorizzazione
+###### Art. 10 Esecuzione
 
-personale se il campo di attività del richiedente si estende unicamente a determinate
-parti di aeromobile o a un settore limitato.
-3 Le licenze e le autorizzazioni personali possono essere vincolate a obblighi o re-
+<sup>1</sup> L’UFAC determina il programma, il luogo e la data degli esami.
 
-strizioni.
-Art. 7
+<sup>2</sup> Può accettare che un esame sia suddiviso in esami parziali. L’esame dev’essere concluso entro cinque anni.
 
-Iscrizioni
+<sup>3</sup> Se non è osservato questo termine, l’UFAC stabilisce quali esami parziali devono essere ripetuti.
 
-1 La licenza o l’autorizzazione personale indicheranno a quali aeromobili, parti d’ae-
+###### Art. 11 Iscrizione
 
-romobile o campi di attività si estendono.
-2 L’Ufficio rilascia direttive concernenti le iscrizioni possibili (art. 29).
+L’iscrizione agli esami di capacità dev’essere indirizzata all’UFAC o a un organo designato da quest’ultimo.
 
-Sezione 2: Condizioni per il conseguimento o l’estensione
-Art. 8
+###### Art. 12 Esperti esterni
 
-Idoneità personale
+<sup>1</sup> L’UFAC può ricorrere a esperti esterni per lo svolgimento degli esami.
 
-L’Ufficio può rifiutare il rilascio di una licenza o di un’autorizzazione personale se
-vi è motivo di temere che il richiedente, nello svolgere la propria attività, comprometta la sicurezza. Esso può obbligare il richiedente a fornire indicazioni complementari, in particolare circa il suo stato di salute o eventuali precedenti penali.
-Art. 9
+<sup>2</sup> Può delegare parzialmente o interamente lo svolgimento degli esami a un organo qualificato.
 
-Formazione preliminare
+###### Art. 13 Risultato
 
-1 Come base per il conseguimento di una licenza svizzera o di un’autorizzazione
+<sup>1</sup> L’esperto stila un verbale sullo svolgimento dell’esame. Quest’ultimo dev’essere trasmesso all’UFAC entro cinque giorni.
 
-personale, l’Ufficio può riconoscere integralmente o parzialmente licenze e autorizzazioni estere, o anche esami superati all’estero, a condizione che corrispondano
-almeno alle esigenze svizzere.
+<sup>2</sup> Gli esami non superati possono essere ripetuti due volte. La seconda e la terza prova d’esame si limitano alle materie in cui il candidato non ha risposto correttamente ad almeno il 75 per cento delle domande della prima prova d’esame.[^17]
 
-3
+<sup>3</sup> L’UFAC fissa il termine entro il quale il candidato potrà ripresentarsi all’esame. Di norma, questo termine è di almeno tre mesi.
 
-748.127.2
+###### Art. 14[^18] Direttive
 
-Aviazione
+L’UFAC emana, sotto forma di un regolamento d’esame, direttive concernenti l’esecuzione degli esami di capacità (Comunicazioni tecniche, art. 29).
 
-2 In casi speciali, segnatamente quando la formazione preliminare del richiedente lo
-giustifica, l’Ufficio può:
+## Sezione 4: Validità della licenza e dell’autorizzazione personale
 
-a.
+###### Art. 15 Grado d’esperienza sufficiente
 
-autorizzare una riduzione del tempo di formazione;
+<sup>1</sup> Il titolare di una licenza o di un’autorizzazione personale può esercitare un’attività alla quale è abilitato unicamente se dispone delle conoscenze e capacità necessarie.
 
-b.
+<sup>2</sup> Se non ha più esercitato la sua attività in un certo campo durante un periodo prolungato o se, per altre ragioni, vi è motivo di dubitare seriamente delle sue conoscenze e capacità, l’UFAC può esigere che segua un corso di ripetizione, un corso specializzato o superi un esame di controllo.
 
-ordinare un esame ridotto;
+###### Art. 16 Attitudini sufficienti
 
-c.
+Il titolare di una licenza o di un’autorizzazione personale non può esercitare l’attività alla quale è abilitato se le sue attitudini risultano compromesse da una malattia o sovraffaticamento, o se si trova sotto l’influsso di bevande alcooliche, stupefacenti o medicinali.
 
-dispensare dall’esame.
+###### Art. 17 Durata di validità della licenza e dell’autorizzazione personale
 
-Sezione 3: Esami di capacità
-Art. 10
+<sup>1</sup> La durata di validità della licenza e dell’autorizzazione personale è di cinque anni.
 
-Esecuzione
+<sup>2</sup> Su richiesta, esse sono di volta in volta prolungate di cinque anni se il titolare dimostra che nel corso dei due anni precedenti ha esercitato un’attività nei settori corrispondenti durante almeno sei mesi.[^19]
 
-1 L’Ufficio determina il programma, il luogo e la data degli esami.
-2 Può accettare che un esame sia suddiviso in esami parziali. L’esame dev’essere
+<sup>3</sup> L’UFAC decide, caso per caso, del rinnovo di licenze o autorizzazioni personali scadute, detenute da persone che non possono provare di avere svolto l’attività pratica prescritta per il rinnovo.
 
-concluso entro cinque anni.
-3 Se non è osservato questo termine, l’Ufficio stabilisce quali esami parziali devono
+<sup>4</sup> Può far dipendere il rinnovo della licenza o dell’autorizzazione personale dalla condizione che il candidato abbia seguito un corso di ripetizione, un corso specializzato o superato un esame di controllo.
 
-essere ripetuti.
-Art. 11
+###### Art. 18 Revoca della licenza o dell’autorizzazione personale e limitazione<br>del campo d’applicazione
 
-Iscrizione
+In applicazione dell’articolo 92 LNA, l’UFAC può pronunciare la revoca temporanea o definitiva di una licenza o di un’autorizzazione personale o limitarne il campo d’applicazione e i relativi diritti, in particolare se:
 
-L’iscrizione agli esami di capacità dev’essere indirizzata all’Ufficio o a un organo
-designato da quest’ultimo.
-Art. 12
+- a. non sono più adempiute le condizioni determinanti per il conseguimento di questi due documenti;
+- b. le prescrizioni determinanti sono state violate ripetutamente e in modo grave;
+- c. il titolare rifiuta di mettere a disposizione dell’UFAC i documenti necessari per controllare l’applicazione di dette prescrizioni.
 
-Esperti esterni
+## Sezione 5: Procedure di lavoro speciali
 
-1 L’Ufficio può ricorrere a esperti esterni per lo svolgimento degli esami.
-2 Può delegare parzialmente o interamente lo svolgimento degli esami a un organo
-qualificato.
+###### Art. 19
 
-Art. 13
+<sup>1</sup> L’UFAC determina le procedure di lavoro speciali per le quali sono necessarie una licenza di specialista (art. 26) o un’autorizzazione personale da esso riconosciuta. Può vincolare il rilascio della licenza o dell’autorizzazione all’adempimento di determinate condizioni.
 
-Risultato
+<sup>2</sup> L’UFAC emana direttive concernenti le procedure di lavoro speciali (Comunicazioni tecniche, art. 29).[^20]
 
-1 L’esperto stila un verbale sullo svolgimento dell’esame. Quest’ultimo dev’essere
+# Capitolo 3: Disposizioni particolari concernenti le licenze e le autorizzazioni<br>personali
 
-trasmesso all’Ufficio entro cinque giorni.
-2 Se un candidato non supera l’esame di capacità in più della metà delle discipline
+## Sezione 1: Licenza di meccanico d’aeromobili
 
-deve ripeterlo integralmente.
-3 L’Ufficio fissa il termine entro il quale il candidato potrà ripresentarsi all’esame.
+###### Art. 20 Condizioni per il conseguimento
 
-Di norma, questo termine è di almeno tre mesi.
-Art. 14
+<sup>1</sup>
 
-Istruzioni
+Chiunque intende conseguire una licenza di meccanico d’aeromobili deve adempiere le esigenze degli articoli 8 e 9 nonché:
 
-L’Ufficio può emanare istruzioni relative all’esecuzione degli esami di capacità
-(art. 29).
+- a. aver compiuto almeno 21 anni;
+- b. dimostrare di aver seguito un apprendistato o una formazione equivalente in un campo adeguato all’attività di meccanico d’aeromobili;
+- c. poter provare che ha esercitato durante tre anni un’attività nella manutenzione degli aeromobili, di cui due anni nel campo in questione, o che ha seguito un corso riconosciuto dall’UFAC ed esercitato durante due anni un’attività di manutenzione di aeromobili nel campo in questione; in entrambi i casi, l’ultima attività pratica non deve risalire a più di dodici mesi prima;
+- d. aver superato l’esame di capacità;
+- e.[^21] disporre di una conoscenza delle lingue estere sufficiente per comprendere i documenti di manutenzione.
 
-4
+<sup>2</sup> L’UFAC decide caso per caso se l’attività in seno a un’impresa di costruzione o su velivoli militari può essere computata sull’attività pratica richiesta.
 
-Personale di manutenzione d’aeromobili
-
-748.127.2
-
-Sezione 4: Validità della licenza e dell’autorizzazione personale
-Art. 15
-
-Grado d’esperienza sufficiente
-
-1 Il titolare di una licenza o di un’autorizzazione personale può esercitare un’attività
-
-alla quale è abilitato unicamente se dispone delle conoscenze e capacità necessarie.
-2 Se non ha più esercitato la sua attività in un certo campo durante un periodo pro-
-
-lungato o se, per altre ragioni, vi è motivo di dubitare seriamente delle sue conoscenze e capacità, l’Ufficio può esigere che segua un corso di ripetizione, un corso
-specializzato o superi un esame di controllo.
-Art. 16
-
-Attitudini sufficienti
-
-Il titolare di una licenza o di un’autorizzazione personale non può esercitare l’attività alla quale è abilitato se le sue attitudini risultano compromesse da una malattia o
-sovraffaticamento, o se si trova sotto l’influsso di bevande alcooliche, stupefacenti o
-medicinali.
-Art. 17
-
-Durata di validità della licenza e dell’autorizzazione personale
-
-1 La durata di validità della licenza e dell’autorizzazione personale è di cinque anni.
-2 Su richiesta, esse sono di volta in volta prolungate di cinque anni se il titolare di-
-
-mostra che nel corso dei due anni precedenti ha esercitato un’attività nei settori corrispondenti durante almeno un anno.
-3 L’Ufficio decide, caso per caso, del rinnovo di licenze o autorizzazioni personali
-scadute, detenute da persone che non possono provare di avere svolto l’attività pratica prescritta per il rinnovo.
-4 Può far dipendere il rinnovo della licenza o dell’autorizzazione personale dalla
-condizione che il candidato abbia seguito un corso di ripetizione, un corso specializzato o superato un esame di controllo.
-
-Art. 18
-
-Revoca della licenza o dell’autorizzazione personale e limitazione
-del campo d’applicazione
-
-In applicazione dell’articolo 92 LNA, l’Ufficio può pronunciare la revoca temporanea o definitiva di una licenza o di un’autorizzazione personale o limitarne il campo
-d’applicazione e i relativi diritti, in particolare se:
-a.
-
-non sono più adempiute le condizioni determinanti per il conseguimento di
-questi due documenti;
-
-b.
-
-le prescrizioni determinanti sono state violate ripetutamente e in modo
-grave;
-
-c.
-
-il titolare rifiuta di mettere a disposizione dell’Ufficio i documenti necessari
-per controllare l’applicazione di dette prescrizioni.
-
-5
-
-748.127.2
-
-Aviazione
-
-Sezione 5: Procedure di lavoro speciali
-Art. 19
-1 L’Ufficio determina le procedure di lavoro speciali per le quali sono necessarie
-una licenza di specialista (art. 26) o un’autorizzazione personale da esso riconosciuta. Può vincolare il rilascio della licenza o dell’autorizzazione all’adempimento
-di determinate condizioni.
-2 Sono considerate procedure di lavoro speciali:
-
-a.
-
-i lavori di saldatura;
-
-b.
-
-l’esame non distruttivo dei materiali;
-
-c.
-
-l’incollatura dei materiali;
-
-d.
-
-la galvanizzazione;
-
-e.
-
-la placcatura;
-
-f.
-
-la lavorazione di materie sintetiche.
-
-Capitolo 3:
-Disposizioni particolari concernenti le licenze e le autorizzazioni
-personali
-Sezione 1: Licenza di meccanico d’aeromobili
-Art. 20
-
-Condizioni per il conseguimento
-
-1 Chiunque intende conseguire una licenza di meccanico d’aeromobili deve adem-
-
-piere le esigenze degli articoli 8 e 9 nonché:
-a.
-
-aver compiuto almeno 21 anni;
-
-b.
-
-dimostrare di aver seguito un apprendistato o una formazione equivalente in
-un campo adeguato all’attività di meccanico d’aeromobili;
-
-c.
-
-poter provare che ha esercitato durante tre anni un’attività nella manutenzione degli aeromobili, di cui due anni nel campo in questione, o che ha seguito un corso riconosciuto dall’Ufficio ed esercitato durante due anni
-un’attività di manutenzione di aeromobili nel campo in questione; in entrambi i casi, l’ultima attività pratica non deve risalire a più di dodici mesi
-prima;
-
-d.
-
-aver superato l’esame di capacità.
-
-2 L’Ufficio decide caso per caso se l’attività in seno a un’impresa di costruzione o su
-
-velivoli militari può essere computata sull’attività pratica richiesta.
-
-6
-
-Personale di manutenzione d’aeromobili
-
-Art. 21
-
-748.127.2
-
-Esame di capacità
+###### Art. 21 Esame di capacità
 
 L’esame di capacità comprende un esame teorico e un esame pratico in materia di:
-a.
 
-prescrizioni di diritto aereo applicabili alla manutenzione degli aeromobili;
+- a. prescrizioni di diritto aereo applicabili alla manutenzione degli aeromobili;
+- b. conoscenze dei materiali e delle norme;
+- c. conoscenze generali degli aeromobili;
+- d.[^22] conoscenze delle componenti e dei sistemi di aeromobili nel campo d’attività sollecitato dal richiedente;
+- e. utilizzazione dei documenti di manutenzione;
+- f. procedure di lavoro e di controllo, compresa la conoscenza dei lavori amministrativi necessari;
+- g. conoscenze della lingua inglese, nella misura in cui siano necessarie per la comprensione dei documenti di manutenzione.
 
-b.
+###### Art. 22 Diritti del titolare della licenza
 
-conoscenze dei materiali e delle norme;
+<sup>1</sup>
 
-c.
+Il titolare di una licenza di meccanico d’aeromobili è autorizzato a:
 
-conoscenze generali degli aeromobili;
+- a. eseguire, sorvegliare e certificare in modo autonomo lavori di manutenzione non complessi sugli aeromobili iscritti nella sua licenza;
+- b. eseguire, sorvegliare e certificare lavori di manutenzione complessi su aeromobili sotto la sorveglianza di un’impresa di manutenzione titolare dell’autorizzazione corrispondente.[^23]
 
-d.
+<sup>2</sup> In singoli casi, l’UFAC può autorizzare il titolare di una licenza di meccanico d’aeromobili a eseguire in modo autonomo e a certificare lavori di manutenzione complessi sugli aeromobili iscritti nella sua licenza.[^24]
 
-conoscenze delle parti e dei sistemi di aeromobili nel campo d’attività sollecitato dal richiedente;
+<sup>3</sup>
 
-e.
+Fatti salvi eventuali requisiti complementari posti dagli organi competenti dell’aeroporto, il titolare della licenza di meccanico d’aeromobili è inoltre abilitato a:
 
-utilizzazione dei documenti di manutenzione;
+- a. rullare con un aeromobile, a condizione di essere stato introdotto a quest’operazione e alle procedure applicate presso l’aerodromo;
+- b. entrare in contatto radiotelefonico con i servizi della sicurezza aerea, a condizione di essere stato introdotto alle procedure applicate per le comunicazioni radiotelefoniche e di conoscere le espressioni convenzionali per il rullaggio.
 
-f.
+## Sezione 2:[^25] ...
 
-procedure di lavoro e di controllo, compresa la conoscenza dei lavori amministrativi necessari;
+###### Art. 23 a 25
 
-g.
+## Sezione 3: Licenza di specialista o autorizzazione personale
 
-conoscenze della lingua inglese, nella misura in cui siano necessarie per la
-comprensione dei documenti di manutenzione.
+###### Art. 26 Condizioni per il conseguimento
 
-Art. 22
+<sup>1</sup>
 
-Diritti del titolare della licenza
+Chiunque intende conseguire una licenza di specialista o un’autorizzazione personale deve adempiere le esigenze degli articoli 8 e 9 nonché:
 
-1 Il titolare di una licenza di meccanico d’aeromobili è autorizzato a:
+- a. aver compiuto almeno 21 anni;
+- b. dimostrare di aver seguito un apprendistato o una formazione equivalente in un campo adeguato all’attività di specialista;
+- c. poter provare che durante due anni ha esercitato la sua attività nella manutenzione degli aeromobili o componenti[^26], di cui almeno un anno nel campo di attività richiesto; l’ultima attività pratica non deve risalire a più di dodici mesi prima;
+- d. aver superato l’esame di capacità o presentare un’autorizzazione personale rilasciata da un’organizzazione specializzata riconosciuta dall’UFAC;
+- e.[^27] disporre di una conoscenza delle lingue estere sufficiente per comprendere i documenti di manutenzione.
 
-a.
+<sup>2</sup> In singoli casi l’UFAC può dispensare parzialmente o completamente il richiedente da determinate condizioni giusta il capoverso 1 lettera c, a condizione che esso provi di aver seguito una formazione pratica equivalente.
 
-eseguire, sorvegliare e certificare in modo autonomo piccoli lavori di manutenzione sugli aeromobili iscritti nella sua licenza;
-
-b.
-
-eseguire grossi lavori di manutenzione sotto la sorveglianza diretta di un
-controllore d’aeromobili.
-
-2 In singoli casi, l’Ufficio può autorizzare il titolare di una licenza di meccanico
-
-d’aeromobili ad eseguire in modo autonomo e certificare grossi lavori di manutenzione sugli aeromobili iscritti nella sua licenza.
-3 Fatti salvi eventuali requisiti complementari posti dagli organi competenti dell’ae-
-
-roporto, il titolare della licenza di meccanico d’aeromobili è inoltre abilitato a:
-a.
-
-rullare con un aeromobile, a condizione di essere stato introdotto a quest’operazione e alle procedure applicate presso l’aerodromo;
-
-b.
-
-entrare in contatto radiotelefonico con i servizi della sicurezza aerea, a condizione di essere stato introdotto alle procedure applicate per le comunicazioni radiotelefoniche e di conoscere le espressioni convenzionali per il rullaggio.
-
-Sezione 2: Licenza di controllore d’aeromobili
-Art. 23
-
-Condizioni per il conseguimento
-
-Chiunque intende conseguire una licenza di controllore d’aeromobili deve adempiere le esigenze degli articoli 8 e 9 nonché:
-a.
-
-essere titolare da almeno tre anni di una licenza di meccanico d’aeromobile e
-aver esercitato questa attività durante gli ultimi due anni;
-
-b.
-
-aver superato l’esame di capacità.
-7
-
-748.127.2
-
-Art. 24
-
-Aviazione
-
-Esame di capacità
-
-L’esame di capacità comprende un esame teorico in materia di:
-a.
-
-prescrizioni di diritto aereo applicabili alla manutenzione degli aeromobili,
-segnatamente quelle che riguardano il controllore d’aeromobili;
-
-b.
-
-applicazione dei documenti di manutenzione per l’esecuzione di grossi lavori di manutenzione;
-
-c.
-
-procedure di verifica della conformità dei grossi lavori di manutenzione alle
-esigenze di navigabilità;
-
-d.
-
-esecuzione delle prove motori e allestimento dei relativi rapporti;
-
-e.
-
-lavori amministrativi, segnatamente:
-1. allestimento o valutazione dei rapporti dei voli di controllo,
-2. tenuta dei documenti tecnici,
-3. redazione di rapporti di lavoro;
-
-f.
-
-conoscenze della lingua inglese, nella misura in cui siano necessarie per la
-comprensione dei documenti di manutenzione.
-
-Art. 25
-
-Diritti del titolare della licenza
-
-Il titolare di una licenza di controllore d’aeromobili è autorizzato, sugli aeromobili
-iscritti nella sua licenza, a:
-a.
-
-esercitare l’attività di meccanico d’aeromobili;
-
-b.
-
-sorvegliare e certificare grossi lavori di manutenzione.
-
-Sezione 3: Licenza di specialista o autorizzazione personale
-Art. 26
-
-Condizioni per il conseguimento
-
-1 Chiunque intende conseguire una licenza di specialista o un’autorizzazione perso-
-
-nale deve adempiere le esigenze degli articoli 8 e 9 nonché:
-a.
-
-aver compiuto almeno 21 anni;
-
-b.
-
-dimostrare di aver seguito un apprendistato o una formazione equivalente in
-un campo adeguato all’attività di specialista;
-
-c.
-
-poter provare che durante due anni ha esercitato la sua attività nella manutenzione degli aeromobili o parti di aeromobili, di cui almeno un anno nel
-campo di attività richiesto; l’ultima attività pratica non deve risalire a più di
-dodici mesi prima;
-
-d.
-
-aver superato l’esame di capacità o presentare un’autorizzazione personale
-rilasciata da un’organizzazione specializzata riconosciuta dall’Ufficio.
-
-2 In singoli casi l’Ufficio può dispensare parzialmente o completamente il richiedente da determinate condizioni giusta il capoverso 1 lettera c, a condizione che esso
-provi di aver seguito una formazione pratica equivalente.
-
-8
-
-Personale di manutenzione d’aeromobili
-
-Art. 27
-
-748.127.2
-
-Esame di capacità
+###### Art. 27 Esame di capacità
 
 L’esame di capacità comprende un esame teorico e un esame pratico in materia di:
-a.
 
-prescrizioni di diritto aereo applicabili alla manutenzione degli aeromobili e
-parti di aeromobile;
+- a. prescrizioni di diritto aereo applicabili alla manutenzione degli aeromobili e componenti;
+- b. applicazione dei documenti di manutenzione;
+- c. esigenze di navigabilità per il campo in questione;
+- d.[^28] conoscenze dei materiali e delle norme nonché delle componenti e dei sistemi di aeromobili nel pertinente campo di attività;
+- e. procedure di lavoro e di controllo, compresa la conoscenza dei necessari lavori amministrativi;
+- f. conoscenze della lingua inglese, nella misura in cui siano necessarie per la comprensione dei documenti di manutenzione.
 
-b.
+###### Art. 28 Diritti del titolare della licenza
 
-applicazione dei documenti di manutenzione;
+<sup>1</sup> Il titolare di una licenza di specialista o di un’autorizzazione personale è autorizzato, per i campi d’attività iscritti nella sua licenza o nella sua autorizzazione personale, a eseguire, sorvegliare e certificare lavori di manutenzione su aeromobili e loro componenti.[^29]
 
-c.
+<sup>2</sup> L’articolo 22 capoverso 3 si applica per analogia al rullaggio degli aeromobili.
 
-esigenze di navigabilità per il campo in questione;
+# Capitolo 4: Comunicazioni tecniche
 
-d.
+###### Art. 29[^30]
 
-conoscenze dei materiali e delle norme nonché delle parti e dei sistemi di aeromobili nel pertinente campo di attività;
+<sup>1</sup> L’UFAC può emanare, sotto forma di comunicazioni tecniche, direttive e comunicazioni complementari concernenti il personale di manutenzione.
 
-e.
+<sup>2</sup> L’UFAC pubblica le comunicazioni tecniche.
 
-procedure di lavoro e di controllo, compresa la conoscenza dei necessari lavori amministrativi;
+<sup>3</sup> Una copia delle comunicazioni tecniche può essere ottenuta, dietro pagamento, presso l’UFAC[^31].
 
-f.
+# Capitolo 5: Disposizioni finali
 
-conoscenze della lingua inglese, nella misura in cui siano necessarie per la
-comprensione dei documenti di manutenzione.
+###### Art. 30 Diritto previgente: abrogazione
 
-Art. 28
+L’ordinanza dell’8 luglio 1985[^32] concernente il personale di manutenzione d’aeromobili (OPMA) è abrogata.
 
-Diritti del titolare della licenza
+###### Art. 31 Disposizioni transitorie
 
-1 Il titolare di una licenza di specialista o di un’autorizzazione personale è autoriz-
+<sup>1</sup> Le vecchie licenze per il personale di manutenzione d’aeromobili sono rinnovate dopo l’entrata in vigore della presente ordinanza conformemente alle disposizioni dell’articolo 17.
 
-zato, per i campi d’attività iscritti nella sua licenza a:
-a.
+<sup>2</sup> L’estensione di una licenza nazionale a una licenza secondo il regolamento JAR-66 è disciplinata dall’OJAR-66[^33].
 
-eseguire o sorvegliare in modo autonomo lavori di manutenzione su aeromobili e parti d’aeromobile;
+###### Art. 31a[^34] Disposizioni transitorie della modifica del 14 luglio 2008
 
-b.
+<sup>1</sup> Le licenze di controllore d’aeromobili rilasciate secondo il diritto anteriore rimangono valide dopo l’entrata in vigore della modifica del 14 luglio 2008 della presente ordinanza.
 
-rilasciare le relative attestazioni alla fine dei lavori.
+<sup>2</sup> L’UFAC può rinnovarle purché siano adempiute le condizioni di cui all’articolo 17.
 
-2 L’articolo 22 capoverso 3 si applica per analogia al rullaggio degli aeromobili.
-
-Capitolo 4: Comunicazioni tecniche
-Art. 29
-1 L’Ufficio può emanare, sotto forma di comunicazioni tecniche, istruzioni, direttive
-
-e comunicazioni complementari concernenti il personale di manutenzione.
-2 Le imprese svizzere di manutenzione e di costruzione, gli istituti di formazione ai
-
-sensi del regolamento JAR-147, gli esperti nonché le imprese di trasporto aereo e le
-scuole di volo ricevono d’ufficio e gratuitamente una raccolta delle comunicazioni
-tecniche. Gli altri interessati possono acquistarle presso l’Ufficio. Singole istruzioni
-sono messe a disposizione gratuitamente.
-3 Un elenco delle istruzioni contenute nelle comunicazioni tecniche è allegato alla
-
-presente ordinanza. Esso viene aggiornato periodicamente dall’Ufficio.
-
-9
-
-748.127.2
-
-Aviazione
-
-Capitolo 5: Disposizioni finali
-Art. 30
-
-Diritto previgente: abrogazione
-
-L’ordinanza dell’8 luglio 19855 concernente il personale di manutenzione d’aeromobili (OPMA) è abrogata.
-Art. 31
-
-Disposizioni transitorie
-
-1 Le vecchie licenze per il personale di manutenzione d’aeromobili sono rinnovate
-
-dopo l’entrata in vigore della presente ordinanza conformemente alle disposizioni
-dell’articolo 17.
-2 L’estensione di una licenza nazionale a una licenza secondo il regolamento JAR66 è disciplinata dall’OJAR-666.
-
-Art. 32
-
-Entrata in vigore
+###### Art. 32 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2000.
 
-5
-6
-
-10
-
-[RU 1985 1548, 1993 2311, 1995 123 4892 art. 9]
-RS 748.127.22
-
-Personale di manutenzione d’aeromobili
-
-748.127.2
-
 Allegato
+
 (art. 29)
 
-Elenco delle istruzioni (CT-I)
-(Stato: 1° ottobre 2000)
-
-N. della pubblicazione
-
-Contenuto
-
-Data d’edizione
-
-90.200-10
-
-Esami di capacità per il personale
-di manutenzione
-
-31.08.2000
-
-11
-
-748.127.2
-
-12
-
-Aviazione
+[^1]: RS 748.0
+[^2]: RS 748.01
+[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^4]: RS 0.748.127.192.68. La versione vincolante per la Svizzera è riportata nell’allegato all’Accordo e può essere consultata o richiesta all’UFAC. Indirizzo: Ufficio federale dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
+[^5]: Abrogato dal n. I dell’O del DATEC del 14 lug. 2008, con effetto dal 1° ago. 2008 (RU 2008 3611).
+[^6]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^7]: Nuova espr. giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611). Di detta modifica è tenuto conto in tutto il presente testo.
+[^8]: Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo (RS 0.748.127.192.68).
+[^9]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^10]: RS 748.215.1
+[^11]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^12]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^13]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^14]: Abrogata dal n. I dell’O del DATEC del 14 lug. 2008, con effetto dal 1° ago. 2008 (RU 2008 3611).
+[^15]: Nuova espr. giusta il n. I dell’O del DATEC del 14 lug. 2008, con effetto dal 1° ago. 2008 (RU 2008 3611 4075). Di detta modifica é stato tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^17]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^18]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^19]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^20]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^21]: Introdotta dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^22]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^23]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^24]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^25]: Abrogata dal n. I dell’O del DATEC del 14 lug. 2008, con effetto dal 1° ago. 2008 (RU 2008 3611).
+[^26]: Nuova espr. giusta il n. I dell’O del DATEC del 14 lug. 2008, con effetto dal 1° ago. 2008 (RU 2008 3611 4075). Di detta modifica é stato tenuto conto in tutto il presente testo.
+[^27]: Introdotta dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^28]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^29]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^30]: Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
+[^31]: Indirizzo: Ufficio federale dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
+[^32]: [RU 1985 1548, 1993 2311, 1995 123 4892 art. 9]
+[^33]: [RU 2000 2407]
+[^34]: Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3611).
