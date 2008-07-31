@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG)"
 short: "BStatG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesstatistikgesetz
 431.01
 
 (BStatG)
-vom 9. Oktober 1992 (Stand am 1. Januar 2008)
+vom 9. Oktober 1992 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27sexies, 31quinquies Absatz 5 und 85 Ziffer 1
@@ -249,7 +249,8 @@ die Auskünfte wahrheitsgetreu, fristgemäss, unentgeltlich und in der vorgeschr
 administrative Umtriebe auferlegt.
 3 Wer für eine Erhebung freiwillig Auskunft gibt, muss diese wahrheitsgetreu und
 
-nach bestem Wissen erteilen. Für freiwillige Auskünfte, die für die Befragten mit aussergewöhnlich grossem Aufwand verbunden sind, kann der Bundesrat eine Entschädigung vorsehen.
+nach bestem Wissen erteilen. Für freiwillige Auskünfte, die für die Befragten mit
+aussergewöhnlich grossem Aufwand verbunden sind, kann der Bundesrat eine Entschädigung vorsehen.
 Art. 7
 
 Mitwirkung der Kantone und Gemeinden
@@ -350,7 +351,7 @@ verwaltungstechnischen und rechtlichen Interessen nach Massgabe der Interkantona
 10
 
 Eingefügt durch Art. 10 des BG vom 26. Juni 1998 über die eidgenössische Volkszählung,
-in Kraft seit 1. März 1999 (SR 431.112).
+in Kraft seit 1. März 1999 (AS 1999 917).
 AS 1999 1503
 
 5
@@ -669,12 +670,7 @@ Bundesrat wird mit dem Vollzug beauftragt und erlässt die Ausführungsbestimmun
 2 Er kann in eigener Zuständigkeit Abkommen über die internationale Zusammen-
 
 arbeit abschliessen.
-Art. 26
-
-Anhörung
-
-Vor Erlass der Ausführungsbestimmungen und dem Abschluss internationaler
-Abkommen werden die betroffenen Kreise angehört.
+Art. 2622
 Art. 27
 
 Referendum und Inkrafttreten
@@ -682,10 +678,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 199322
+Datum des Inkrafttretens: 1. August 199323
 
 22
+23
 
+Aufgehoben durch Ziff. II 20 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 30. Juni 1993 (AS 1993 2089).
 
 11
@@ -697,35 +696,36 @@ Statistik
 Anhang
 
 Aufhebung und Änderung von anderen Erlassen
-1. Bundesgesetz vom 23. Juli 187023 betreffend die amtlichen
+1. Bundesgesetz vom 23. Juli 187024 betreffend die amtlichen
 statistischen Aufnahmen in der Schweiz
 Aufgehoben
 
-2. Bundesbeschluss vom 17. September 187524 betreffend die statistische
+2. Bundesbeschluss vom 17. September 187525 betreffend die statistische
 Zusammenstellung der in der Schweiz vorkommenden Geburten,
 Sterbefälle, Trauungen, Scheidungen und Nichtigerklärung von Ehen
 Aufgehoben
 
-3. Bundesgesetz vom 27. Juni 197325 über schulstatistische Erhebungen
+3. Bundesgesetz vom 27. Juni 197326 über schulstatistische Erhebungen
 Aufgehoben
 
-4. Bundesbeschluss vom 30. November 196426 über die periodische
+4. Bundesbeschluss vom 30. November 196427 über die periodische
 Durchführung von Strassenverkehrszählungen
 Aufgehoben
-5. Beschluss der Bundesversammlung vom 14. Juni 195427 über die periodische
-Durchführung von Betriebszählungen
+
+5. Beschluss der Bundesversammlung vom 14. Juni 195428 über die
+periodische Durchführung von Betriebszählungen
 Aufgehoben
 
-6. Beschluss der Bundesversammlung vom 12. April 193328
+6. Beschluss der Bundesversammlung vom 12. April 193329
 über die Einführung einer eidgenössischen Fremdenverkehrsstatistik
 Aufgehoben
 
-23
 24
 25
 26
 27
 28
+29
 
 12
 
@@ -740,34 +740,34 @@ Bundesgesetz
 
 431.01
 
-7. Bundesgesetz vom 3. Februar 186029 über die eidgenössische
+7. Bundesgesetz vom 3. Februar 186030 über die eidgenössische
 Volkszählung
 Art. 5
-...
+…
 
-8. Hochschulförderungsgesetz vom 22. März 199130
+8. Hochschulförderungsgesetz vom 22. März 199131
 über die Hochschulförderung
 Art. 17
 Aufgehoben
 
-9. Forschungsgesetz vom 7. Oktober 198331 (FG)
+9. Forschungsgesetz vom 7. Oktober 198332 (FG)
 Art. 30 Abs. 3
 Aufgehoben
 
-10. Bundesgesetz vom 25. Juni 198232 über die berufliche
+10. Bundesgesetz vom 25. Juni 198233 über die berufliche
 Alters- und Hinterlassenen- und Invalidenvorsorge (BVG)
 Art. 89
 Aufgehoben
 
-11. Landwirtschaftsgesetz33
+11. Landwirtschaftsgesetz34
 Art. 32 Randtitel
-...
+…
 
-29
 30
 31
 32
 33
+34
 
 [BS 4 283; AS 1988 1912. AS 1999 917 Art. 9]
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565,
@@ -788,29 +788,29 @@ Ziff. 4 1571, 1994 28, 1995 1469 Art. 59 1837 3517 Ziff. I 2, 1996 2588 Anhang Z
 Statistik
 
 Art. 33
-...
+…
 Art. 34–37
 Aufgehoben
 Art. 111 zweitletzter Absatz
-...
+…
 
-12. Bundesgesetz vom 21. Juni 199134 über die Fischerei
+12. Bundesgesetz vom 21. Juni 199135 über die Fischerei
 Art. 11
-...
+…
 
-13. Bundesgesetz vom 20. Juni 198035 über Konjunkturbeobachtung
+13. Bundesgesetz vom 20. Juni 198036 über Konjunkturbeobachtung
 und Konjunkturerhebungen
 Titel
-...
+…
 Art. 1 Abs. 2
-...
+…
 Art. 3
-...
+…
 Art. 5–13
 Aufgehoben
 
-34
 35
+36
 
 14
 
@@ -821,12 +821,12 @@ Bundesgesetz
 
 431.01
 
-14. Bundesgesetz vom 6. Oktober 198936 über die Arbeitsvermittlung
+14. Bundesgesetz vom 6. Oktober 198937 über die Arbeitsvermittlung
 und den Personalverleih
 Art. 36 Abs. 1 und 3
-...
+…
 
-36
+37
 
 SR 823.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
