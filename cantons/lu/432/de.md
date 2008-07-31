@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2008-05-15"
-source: "https://www.lexfind.ch/tolv/53668/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/53672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -413,18 +413,7 @@ c. Berufsmittelschulen
 
 Februar 1997 8 .
 
-2 Für die Vorbereitung, Durchführung und Überwachung der Berufsmaturität und der Fachmaturität sowie
-
-für weitere übertragene Aufgaben im Berufs- und Fachmittelschulbereich wählt der Regierungsrat eine
-Berufs- und Fachmaturitätskommission mit neun bis dreizehn Mitgliedern und bezeichnet deren Präsidenten
-oder Präsidentin. Eine Vertretung der Dienststelle Berufs- und Weiterbildung gehört der Kommission von
-Amtes wegen an.
-
-3 Die Berufs- und Fachmaturitätskommission bildet aus ihrer Mitte einen leitenden Ausschuss von fünf
-
-Mitgliedern, der insbesondere über die Aufnahme, die Schlussprüfungen sowie über Einsprachen
-entscheidet. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin.
-Die Vertretung der Dienststelle Berufs- und Weiterbildung gehört dem Ausschuss an.
+Absätze 2 und 3 8a
 
 d. Fachmittelschulen
 § 26 9
@@ -517,6 +506,7 @@ Berufs- und Weiterbildung einzuholen.
 nicht einigen, entscheidet die Dienststelle Berufs- und Weiterbildung.
 
 b. Betriebliche Bestimmungen
+
 § 33
 
 Lehrmittel und Schulmaterial
@@ -694,6 +684,7 @@ Wegweisung vom Unterricht für mehrere Tage oder Wochen,
 
 f. Androhung, bei der Dienststelle Berufs- und Weiterbildung eine Auflösung des Lehrverhältnisses zu
 beantragen (Ultimatum),
+
 g.
 
 Antrag bei der Dienststelle Berufs- und Weiterbildung auf Auflösung des Lehrverhältnisses.
@@ -807,6 +798,7 @@ Kantonales Angebot
 a. Höhere Fachschule für Tourismus, eingegliedert in die Hochschule für Wirtschaft Luzern, geregelt in der
 Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern vom 17.
 September 2002 15 ,
+
 b. Höhere Fachschule Gesundheit Zentralschweiz Luzern, eingegliedert in das Ausbildungszentrum für
 Gesundheitsberufe Luzern, geregelt in der Verordnung für das Ausbildungszentrum für Gesundheitsberufe
 des Kantons Luzern vom 5. Dezember 2000 16 .
@@ -891,7 +883,6 @@ c. Stellungnahme zu Gesuchen um Anrechnung von Lernleistungen und Gleichwertigke
 zuhanden der Dienststelle Berufs- und Weiterbildung,
 d. Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und
 Weiterbildung,
-
 e.
 
 Validierung von Prüfungsaufgaben.
@@ -908,6 +899,7 @@ Kantonale Kommission für Qualifikationsverfahren
 1 Für die Aufsicht über die Qualifikationsverfahren wählt der Regierungsrat eine kantonale Kommission für
 
 Qualifikationsverfahren mit maximal 17 Mitgliedern. In der Kommission sind die Organisationen der
+
 Arbeitswelt, das Kompetenzzentrum, die Berufsfachschulen und die Dienststelle Berufs- und Weiterbildung
 vertreten. Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
 
@@ -952,7 +944,6 @@ behandelt Einsprachen,
 d. genehmigt jährlich das Prüfungsprogramm,
 e. stellt Antrag für die Ernennung von Expertinnen und Experten und sorgt für deren Ausbildung und
 Instruktion,
-
 f.
 
 erfüllt weitere ihm übertragene Aufgaben.
@@ -970,6 +961,7 @@ den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und d
 
 Präsidenten oder der Präsidentin der Kommission für Qualifikationsverfahren die Fähigkeitszeugnisse und
 Berufsatteste.
+
 § 61
 
 Benutzung der Infrastruktur
@@ -1241,7 +1233,6 @@ Betriebsbeiträge an private Berufsfachschulen
 
 Bei privaten Berufsfachschulen richtet sich die Gewährung von Betriebsbeiträgen nach der mit dem Träger
 abgeschlossenen Leistungsvereinbarung. Die vom Kanton ausgerichteten Pauschalen decken höchstens 90
-
 Prozent der Kosten. Mindestens 10 Prozent der Kosten sind vom privaten Träger zu übernehmen.
 § 81
 
@@ -1368,6 +1359,7 @@ Luzern, 6. Juni 2006
 
 Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
+
 Der Staatsschreiber: Viktor Baumeler
 
 * G 2006 116
@@ -1381,6 +1373,8 @@ Berufs- und Weiterbildung» ersetzt.
 6 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 7 Eingefügt durch Änderung vom 6. Mai 2008, in Kraft seit dem 15. Mai 2008 (G 2008 175).
 8 SRL Nr. 444
+8a Aufgehoben durch Änderung des Reglements über die Berufsmaturität im Kanton Luzern vom 1. Juli 2008, in Kraft seit dem 1. August
+2008 (G 2008 326).
 9 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
 10 SRL Nr. 438
 11 SRL Nr. 440
@@ -1399,8 +1393,7 @@ Berufs- und Weiterbildung» ersetzt.
 24 G 1998 62 (SRL Nr. 411)
 25 G 1994 69 (SRL Nr. 450)
 
-Tabelle der Änderungen der Verordnung zum Gesetz über die Berufsbildung und Weiterbildung
-vom 6. Juni 2006 (G 2006 116)
+Tabelle der Änderungen der Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 2006 (G 2006 116)
 Nr. der
 Änderung
 
@@ -1432,21 +1425,30 @@ Art der
 G 2008 10
 
 2.
+3.
 
 Änderung
-
 6. 5. 08
+Änderung des
+1. 7. 08
+Reglements über
+die Berufsmaturität
+im Kanton Luzern
 
+—
 —
 
 G 2008 175
+G 2008 326
 
 §§ 1, 21, 26, 27, 37, 76
 § 74a
 § 22a
+§ 25
 
 geändert
 eingefügt
 eingefügt
+geändert
 
 1
