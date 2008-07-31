@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies)"
 short: "LEp"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’homme
 818.101
 
 (Loi sur les épidémies)
-du 18 décembre 1970 (Etat le 1er janvier 2007)
+du 18 décembre 1970 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 118, al. 2, 119, 120 et 123 de la Constitution1,2
@@ -889,11 +889,9 @@ k.
 
 ...50
 
-l.51
+l.
 
-désigne ou recommande, sans autorisation, des produits ou
-appareils en tant que moyens de désinfection ou de désinfestation pour lutter contre les maladies transmissibles
-(art. 31).52
+... 51. 52
 
 2 Est passible de l’amende quiconque contrevient intentionnellement
 
@@ -926,6 +924,8 @@ Art. 2 à 5
 Abrogés
 Art. 8
 Abrogé
+Art. 13
+Abrogé
 
 49
 50
@@ -941,8 +941,8 @@ Abrogée par le ch. 7 de l’annexe à la loi du 21 mars 2003 sur le génie gén
 effet au 1er janv. 2004 (RS 814.91).
 Abrogée par le ch. II 6 de l’annexe à la loi du 15 déc. 2000 sur les produits
 thérapeutiques (RS 812.21).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Abrogée par le ch. II 34 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
@@ -955,8 +955,6 @@ RS 818.102. Les modifications mentionnées ci-dessous sont insérées dans ladit
 
 Epidémies
 
-Art. 13
-Abrogé
 Art. 14, al. 1, let. a
 Abrogé
 Art. 16

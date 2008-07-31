@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)"
 short: "EpG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Menschen
 818.101
 
 (Epidemiengesetz)
-vom 18. Dezember 1970 (Stand am 1. Januar 2007)
+vom 18. Dezember 1970 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 118 Absatz 2, 119, 120 und 123 der
@@ -549,7 +549,7 @@ b.
 so anweisen, dass dieser beim vorschriftsgemässen Umgang
 mit den Erregern den Menschen nicht gefährden kann.
 
-2 ...23
+2 …23
 
 Art. 29c24
 Einschliessungsmassnahmen
@@ -632,7 +632,7 @@ VI. Finanzielle Leistungen des Bundes
 Art. 32
 Bundesbeiträge
 
-1 ...31
+1 …31
 2 Der Bund gewährt Beiträge an die als nationale Zentren bezeichne-
 
 ten Laboratorien (Art. 5 Abs. 3) für die Ausgaben, die ihnen im Rahmen ihrer Sonderaufgaben erwachsen.
@@ -768,7 +768,7 @@ Der Bund trägt die Kosten für die von seinen Organen angeordnete
 Untersuchung, Überwachung, Absonderung, Impfung und Behandlung
 von Reisenden im internationalen Verkehr.
 
-VII. ...
+VII. …
 Art. 3438
 
 VIII. Strafbestimmungen
@@ -823,7 +823,7 @@ Erreger in Verkehr bringt, ohne den Abnehmer so zu informieren und anzuweisen, d
 
 i.
 
-...41
+…41
 
 Aufgehoben durch Anhang Ziff. 95 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
@@ -839,19 +839,17 @@ Epidemiengesetz
 
 k.
 
-...42
+…42
 
 l.
 
-Mittel und Apparate ohne Bewilligung als Desinfektions- oder
-Entwesungsmittel zur Bekämpfung übertragbarer Krankheiten
-bezeichnet oder anpreist (Art. 31).43
+…43.44
 
-2 Mit Busse wird bestraft,44 wer vorsätzlich oder fahrlässig den Be-
+2 Mit Busse wird bestraft,45 wer vorsätzlich oder fahrlässig den Be-
 
 stimmungen der Artikel 5 Absätze 1bis und 1ter, 7 Absatz 1, 10, 11, 21
 Absätze 1 und 2, 23 Absatz 2, 24, 27, 28, 29 und 29d oder den auf
-diese Bestimmungen abgestützten und mit entsprechender Strafdrohung versehenen Massnahmen oder Ausführungserlassen zuwiderhandelt.45
+diese Bestimmungen abgestützten und mit entsprechender Strafdrohung versehenen Massnahmen oder Ausführungserlassen zuwiderhandelt.46
 3 Die Strafverfolgung ist Sache der Kantone.
 
 Art. 36
@@ -868,7 +866,7 @@ Art. 37
 Änderung
 des Tuberkulosegesetzes
 
-Das Bundesgesetz vom 13. Juni 192846 betreffend Massnahmen gegen
+Das Bundesgesetz vom 13. Juni 192847 betreffend Massnahmen gegen
 die Tuberkulose wird wie folgt geändert:
 Art. 2–5
 Aufgehoben
@@ -884,9 +882,12 @@ Aufgehoben
 44
 45
 46
+47
 
 Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
 (SR 812.21).
+Aufgehoben durch Ziff. II 34 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155 1174; BBl 1993 II 1445).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
@@ -902,9 +903,9 @@ SR 818.102. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Krankheitsbekämpfung
 
 Art. 16
-...
+…
 Art. 17
-...
+…
 Art. 20
 Aufgehoben
 Art. 38
@@ -915,8 +916,8 @@ Ausführungsbestimmungen
 nach Anhören der Kantone und der zuständigen Fachkreise.
 2 Die Kantone erlassen die Ausführungsbestimmungen für ihr Gebiet;
 
-...47.
-Art. 38a48
+…48.
+Art. 38a49
 Art. 39
 Inkrafttreten,
 Aufhebung bisherigen Rechts
@@ -928,15 +929,15 @@ Gesetzes.
 
 2 Auf diesen Zeitpunkt werden die mit dem Gesetz in Widerspruch
 
-stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188649 betreffend Massnahmen
+stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188650 betreffend Massnahmen
 gegen gemeingefährliche Epidemien, aufgehoben.
-Datum des Inkrafttretens: 1. Juli 197450
+Datum des Inkrafttretens: 1. Juli 197451
 
-47
 48
-
 49
+
 50
+51
 
 14
 

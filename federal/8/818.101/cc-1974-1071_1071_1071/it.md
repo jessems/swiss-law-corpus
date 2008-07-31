@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Legge federale del 18 dicembre 1970 per la lotta contro le malattie trasmissibili dell'uomo (Legge sulle epidemie)"
 short: "LEp"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’uomo
 818.101
 
 (Legge sulle epidemie)
-del 18 dicembre 1970 (Stato 1° gennaio 2007)
+del 18 dicembre 1970 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 118 capoverso 2, 119, 120 e 123
@@ -816,18 +816,17 @@ l’uomo (art. 29b cpv. 1);
 i.41 ...
 k.42 ...
 l.
-
 38
 39
 40
 41
 42
 43
+44
 
 12
 
-senza autorizzazione, designa o offre come mezzi di disinfezione o disinfestazione nella lotta contro le malattie trasmissibili
-prodotti e apparecchi (art. 31).43
+... 43. 44
 
 Abrogato dal n. 95 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
@@ -837,6 +836,8 @@ del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 Abrogata dal n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, con effetto dal
 1° gen. 2004 (RS 814.91).
 Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
+Abrogata dal n. II 34 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
 
@@ -844,11 +845,11 @@ Epidemie – LF
 
 818.101
 
-2 È punito con la multa chiunque, intenzionalmente o per negligenza,44
+2 È punito con la multa chiunque, intenzionalmente o per negligenza,45
 contravviene alle disposizioni degli articoli 5 capoversi 1bis e 1ter, 7
 capoverso 1, 10, 11, 21 capoversi 1 e 2, 23 capoverso 2, 24, 27, 28, 29 e
 29d o a provvedimenti e a disposizioni di esecuzione emanati in virtù
-degli stessi sotto comminatoria della pena prevista.45
+degli stessi sotto comminatoria della pena prevista.46
 3 Il perseguimento penale spetta ai Cantoni.
 
 Art. 36
@@ -868,7 +869,7 @@ Modificazione
 della legge sulla
 tubercolosi
 
-La legge federale del 13 giugno 192846 per la lotta contro la tubercolosi
+La legge federale del 13 giugno 192847 per la lotta contro la tubercolosi
 (detta qui di seguito «legge sulla tubercolosi») è modificata come segue:
 Art. 2 a 5
 Abrogati
@@ -883,9 +884,9 @@ Art. 16
 Art. 17
 ...
 
-44
 45
 46
+47
 
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
@@ -910,8 +911,8 @@ d’esecuzione
 dopo aver sentito i Cantoni e le cerchie specializzate competenti.
 2 I Cantoni emanano le disposizioni d’esecuzione per il loro territorio:
 
-...47
-Art. 38a48
+...48
+Art. 38a49
 Art. 39
 Entrata in vigore, 1 Il Consiglio federale stabilisce la data dell’entrata in vigore della preabrogazione del
 sente legge.
@@ -919,14 +920,14 @@ diritto anteriore
 2 Alla stessa data sono abrogate le disposizioni federali e cantonali con-
 
 trarie alla presente legge e segnatamente la legge federale del 2 luglio
-188649 sulle misure da prendersi contro le epidemie di pericolo generale.
-Data dell’entrata in vigore: 1° luglio 197450
+188650 sulle misure da prendersi contro le epidemie di pericolo generale.
+Data dell’entrata in vigore: 1° luglio 197451
 
-47
 48
-
 49
+
 50
+51
 
 14
 
