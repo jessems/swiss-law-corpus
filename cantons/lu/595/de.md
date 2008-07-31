@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "595"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/52176/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/52180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9832"
 format: "pdf"
 ---
@@ -14,15 +14,12 @@ Gesetz
 vom 8. März 1960 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf die Artikel 6, 702, 723 und 724 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907
-1 2
-,
-auf den Vorschlag des Regierungsrates 3 und den Bericht einer Kommission,
+auf den Vorschlag des Regierungsrates 1 und den Bericht einer Kommission, 2
 
 beschliesst:
 §1
 
-A. Begriff 4
+A. Begriff 3
 
 Kulturdenkmäler sind Werke menschlicher Tätigkeit, die ihres wissenschaftlichen, künstlerischen,
 historischen oder heimatkundlichen Interesses wegen zu erhalten sind, insbesondere:
@@ -64,9 +61,8 @@ I. Im allgemeinen
 heimatkundlichem Wert, die besonders schutzwürdig sind, werden in das kantonale Denkmalverzeichnis
 eingetragen. Über die Eintragung entscheidet das Bildungs- und Kulturdepartement auf den Antrag der
 Denkmalkommission und nach Anhörung der Gemeinden, auf deren Gebiet sich das Denkmal befindet. Den
-
 Gemeinden steht das Recht zu, von sich aus beim Bildungs- und Kulturdepartement die Aufnahme von
-Kulturdenkmälern ins Denkmalverzeichnis zu beantragen. 5
+Kulturdenkmälern ins Denkmalverzeichnis zu beantragen. 4
 
 2 Der Eigentümer ist vor der Beschlussfassung über die Eintragung anzuhören. Er erhält Gelegenheit zur
 
@@ -83,14 +79,14 @@ vorheriger Benachrichtigung des Eigentümers und des Besitzers zu besichtigen.
 
 2. Vorsorgliche Verfügungen
 
-1 Das Bildungs- und Kulturdepartement 6 kann schon vor der Eintragung ins Denkmalverzeichnis die zum
+1 Das Bildungs- und Kulturdepartement 5 kann schon vor der Eintragung ins Denkmalverzeichnis die zum
 
 Schutze eines gefährdeten Denkmals notwendigen vorsorglichen Verfügungen treffen.
 
 2 Die Gemeinden können derartige vorsorgliche Massnahmen beim Bildungs- und Kulturdepartement
 
 beantragen oder sie in ausserordentlich dringenden Fällen unter Meldung an das Bildungs- und
-Kulturdepartement selber treffen. 7
+Kulturdepartement selber treffen. 6
 
 3 Sind vorsorgliche Verfügungen getroffen worden, so hat das Bildungs- und Kulturdepartement innert 30
 
@@ -128,7 +124,7 @@ Arbeiten zu kontrollieren.
 3 Unter Denkmalschutz gestellte Bauten und Anlagen des Staates und der Gemeinden können, wenn ihre
 
 besondere Bedeutung es rechtfertigt, der Allgemeinheit zugänglich gemacht werden. Hierzu bedarf es eines
-Beschlusses des Regierungsrates oder, bei den einer Gemeinde gehörenden Objekten, der Gemeinde. 8
+Beschlusses des Regierungsrates oder, bei den einer Gemeinde gehörenden Objekten, der Gemeinde. 7
 
 4 Im Denkmalverzeichnis eingetragene Bauten und Anlagen, die im privaten Eigentum stehen, können durch
 
@@ -150,13 +146,13 @@ Mehraufwendungen entstehen.
 
 3 Die Beiträge nach Absatz 2 werden vom Regierungsrat nach Anhören des Eigentümers und der
 
-Denkmalkommission festgesetzt. 9
+Denkmalkommission festgesetzt. 8
 
 4 Wenn der Eigentümer eine Entschädigung nach Absatz 1 fordert, unterbreitet ihm der Regierungsrat einen
 
 Vorschlag. Wenn keine Einigung zustande kommt, wird die Entschädigung unter Berücksichtigung der
-Beiträge nach Absatz 2 im Schätzungsverfahren nach dem Enteignungsgesetz 10 festgesetzt. 9
-§ 7 11
+Beiträge nach Absatz 2 im Schätzungsverfahren nach dem Enteignungsgesetz 9 festgesetzt. 8
+§ 7 10
 §8
 
 5. Berücksichtigung bei der Katasterschatzung
@@ -194,7 +190,7 @@ hiezu nach den gegebenen Verhältnissen nicht in der Lage, so hat das Bildungs- 
 Recht, die Aufbewahrung des Gegenstandes an einem geeigneten, wenn möglich allgemein zugänglichen
 Orte anzuordnen und zu seiner Erhaltung die erforderlichen Vorkehren zu treffen.
 
-2 An die Kosten der Erhaltung solcher Objekte leistet der Staat Beiträge, wie sie in § 6 vorgesehen sind. 12
+2 An die Kosten der Erhaltung solcher Objekte leistet der Staat Beiträge, wie sie in § 6 vorgesehen sind. 11
 
 3 An die Stelle der in Absatz 1 genannten Massnahmen tritt auf Verlangen des Eigentümers der Erwerb der
 
@@ -210,13 +206,13 @@ erwerben. Ausgenommen ist die Veräusserung an den Ehegatten oder an den eingetr
 Verwandten, an Verschwägerte oder an Geschwister des eingetragenen Partners des Veräusserers, sofern
 diese im Kanton Luzern Wohnsitz haben. Der Veräusserer hat das Bildungs- und Kulturdepartement zu
 benachrichtigen. Kommt mit dem Veräusserer keine Einigung zustande, so wird die vom Staat zu leistende
-Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. 13
+Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. 12
 
-2 Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Ortsbürger- 14 , Korporations-
+2 Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Korporations- oder
 
-oder Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am
-Gegenstand ein besonderes Interesse hat und Gewähr für zweckentsprechende Aufbewahrung und Erhaltung
-bietet. Das Bildungs- und Kulturdepartement beschliesst hierüber auf den Antrag der Denkmalkommission.
+Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am Gegenstand
+ein besonderes Interesse hat und Gewähr für zweckentsprechende Aufbewahrung und Erhaltung bietet. Das
+Bildungs- und Kulturdepartement beschliesst hierüber auf den Antrag der Denkmalkommission. 13
 
 3 Machen die berechtigten Gemeinwesen, nachdem sie von der beabsichtigten Veräusserung Kenntnis
 
@@ -237,11 +233,11 @@ IV. Bodenaltertümer
 
 1 Für Bodenfunde (Schätze und wissenschaftliche Gegenstände) gelten die Vorschriften der Artikel 723 und
 
-724 ZGB 15 .
+724 ZGB 14 .
 
 2 Der Finder oder Entdecker hat den Fund unverzüglich der Gemeinde anzuzeigen, die den
 
-Kantonsarchäologen benachrichtigt. 16
+Kantonsarchäologen benachrichtigt. 15
 
 3 Behörden und Beamte des Staates und der Gemeinden, besonders die Polizei, haben alle Wahrnehmungen
 
@@ -252,7 +248,7 @@ Kantonsarchäologen benachrichtigt. 16
 
 1 Stösst man bei Bau- und Grabarbeiten auf Bodenaltertümer, so haben Entdecker, Bauherr, Bauleiter und
 
-Unternehmer sofort die Gemeinde und diese den Kantonsarchäologen zu benachrichtigen. 17
+Unternehmer sofort die Gemeinde und diese den Kantonsarchäologen zu benachrichtigen. 16
 
 2 Die Arbeiten an der eigentlichen Fundstelle sind sofort einzustellen, und der Fund ist bis zum Eintreffen
 
@@ -277,7 +273,6 @@ sie vom Kantonsarchäologen freigegeben werden.
 4 Hat der Staat binnen einer Schutzzeit von einem Jahr nicht das Enteignungsverfahren eingeleitet, so fällt
 
 die Eigentumsbeschränkung dahin, sofern nicht auf dem Verhandlungswege eine längere Frist vereinbart
-
 wurde.
 § 16
 
@@ -290,8 +285,8 @@ Kulturdepartementes.
 2 Eigentümer von Grundstücken, in denen sich Bodenaltertümer befinden, sind verpflichtet, Ausgrabungen
 
 unter Leitung des Kantonsarchäologen oder des kantonalen Denkmalpflegers gegen Ersatz des dadurch
-verursachten Schadens zu gestatten. Dabei finden die Artikel 723 und 724 ZGB 18 sowie § 100 des
-Einführungsgesetzes zum ZGB 19 Anwendung 20 .
+verursachten Schadens zu gestatten. Dabei finden die Artikel 723 und 724 ZGB 17 sowie § 100 des
+Einführungsgesetzes zum ZGB 18 Anwendung 19 .
 § 17
 
 5. Aufbewahrung der Funde
@@ -328,7 +323,7 @@ c.
 
 die Gemeinderäte, sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben;
 
-21
+20
 
 d. die Denkmalkommission;
 e.
@@ -339,15 +334,15 @@ f.
 
 der kantonale Denkmalpfleger.
 
-§ 19 22
+§ 19 21
 
 1. Gemeinden
 
 Die Gemeinden haben neben den Aufgaben und Befugnissen gemäss den §§ 2, 3, 5 und 13 die Pflicht, beim
-
 Vollzug dieses Gesetzes mitzuwirken, indem sie Verhältnisse und Vorgänge, die Massnahmen zum Schutz
 von Kulturdenkmälern als notwendig erscheinen lassen, sowie Widerhandlungen gegen dieses Gesetz
 unverzüglich dem Bildungs- und Kulturdepartement zur Kenntnis bringen.
+
 § 20
 
 2. Denkmalkommission
@@ -388,23 +383,23 @@ Sachgebiete festgelegt.
 II. Finanzierung
 1. Sachausgaben
 
-1 Nach Massgabe der vom Grossen Rat bewilligten Mittel unterstützt der Staat die Erhaltung und Pflege von
+1 Nach Massgabe der vom Kantonsrat 22 bewilligten Mittel unterstützt der Staat die Erhaltung und Pflege
 
-Kulturdenkmälern und die Durchführung wissenschaftlicher Ausgrabungen.
+von Kulturdenkmälern und die Durchführung wissenschaftlicher Ausgrabungen.
 
 2 An die Restauration von Kulturdenkmälern kann der Staat Beiträge leisten, deren Höhe sich nach der
 
 künstlerischen, wissenschaftlichen und typologischen Bedeutung des Objektes sowie nach der Art der
 Arbeiten richtet.
 
-Absatz 3 23
+3 ... 23
+
 § 23 24
 
 2. Beratung
 
 Die Beratung der Bauherren, Architekten, Restauratoren, Unternehmer und Handwerker durch den
 Kantonsarchäologen und den kantonalen Denkmalpfleger ist unentgeltlich.
-
 § 24 25
 § 25
 
@@ -426,37 +421,36 @@ Der Präsident: Dr. Hans Studer
 Die Sekretäre: P. Brünisholz, F. Birrer
 
 * G XVI 1
-1 SR 210
-2 Fassung des Ingresses gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1.
-Januar 2002 (G 2001 1).
-3 GR 1958 376
-4 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
-5 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-6 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 3–5, 10–
+1 GR 1958 376
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+3 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+4 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+5 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 3–5, 10–
 13 und 16–21 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+6 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 7 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-9 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-10 SRL Nr. 730
-11 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-12 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-13 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
-14 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Ortsbürgergemeinde» überholt; neue Bezeichnung:
-«Bürgergemeinde».
-15 SR 210
+8 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+9 SRL Nr. 730
+10 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+11 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+12 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+13 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+14 SR 210
+15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-17 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-18 SR 210
-19 SRL Nr. 200
-20 Dieser Hinweis bezieht sich auf § 100 des EGZGB vom 21. März 1911, der am 20. November 2000 mit der Totalrevision des EGZGB
+17 SR 210
+18 SRL Nr. 200
+19 Dieser Hinweis bezieht sich auf § 100 des EGZGB vom 21. März 1911, der am 20. November 2000 mit der Totalrevision des EGZGB
 auf den 1. Januar 2002 ersatzlos aufgehoben worden ist (vgl. GR 2000 1179).
+20 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 21 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-22 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+22 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch
+«Kantonsrat» ersetzt.
 23 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 24 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 25 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-
 26 Dieses Gesetz wurde am 12. März 1960 im Kantonsblatt veröffentlicht (K 1960 236). Die Referendumsfrist lief am 21. April 1960
+
 unbenützt ab (K 1960 430).
 
 Tabelle der Änderungen des Gesetzes über den Schutz der Kulturdenkmäler vom 8. März 1960 (G
@@ -516,6 +510,21 @@ G 2006 316
 G 2007 108
 G 2007 342
 
+6.
+7.
+
+Änderung
+Änderung
+
+28. 4. 08
+28. 4. 08
+
+K 2008 1145
+K 2008 1187
+
+G 2008 256
+G 2008 294
+
 § 24
 §§ 6, 7, 11
 Ingress
@@ -523,6 +532,8 @@ Ingress
 §§ 2, 3, 5, 13, 14, 18, 19
 §7
 §§ 10, 22, 23
+Ingress
+§ 11
 
 aufgehoben
 geändert
@@ -530,6 +541,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 
 1
