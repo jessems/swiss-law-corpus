@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA)"
 short: "ONA"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20070801-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.01
 
 (ONA)
-del 14 novembre 1973 (Stato 1° agosto 2007)
+del 14 novembre 1973 (Stato 1° agosto 2008)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 dicembre 19481 sulla navigazione aerea (detta qui di
@@ -109,18 +109,7 @@ Immatricolazione
 
 ali rotanti, i motoveleggiatori, gli alianti, i palloni liberi con occupanti e i dirigibili
 se:
-a.
 
-adempiono le condizioni richieste segnatamente per quanto concerne la proprietà (art. 4 e 5);
-
-b.
-
-sono destinati a circolare con insegne di nazionalità e immatricolazione svizzere.
-
-2 L’UFAC può autorizzare la registrazione nella matricola svizzera di un aeromobile
-
-che non adempie le esigenze sulla proprietà, se quest’ultimo deve essere usato per
-parecchio tempo da un’impresa svizzera di aerotrasporti commerciali.14
 8
 9
 10
@@ -130,18 +119,30 @@ parecchio tempo da un’impresa svizzera di aerotrasporti commerciali.14
 
 2
 
+a.
+
+adempiono le condizioni richieste segnatamente per quanto concerne la proprietà (art. 4 e 5);
+
+b.
+
+sono destinati a circolare con insegne di nazionalità e immatricolazione svizzere.
+
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3645).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3645).
 Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
-Nuova espr. giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3645). Di detta modificazione è
-stato tenuto conto in tutto il presente testo.
+Nuova espressione giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3645). Di detta modifica
+è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 14 mar. 1994 (RU 1994 735).
 
 748.01
 
 ONA
 
+2 L’UFAC può autorizzare la registrazione nella matricola svizzera di un aeromobile
+
+che non adempie le esigenze sulla proprietà, se quest’ultimo deve essere usato per
+parecchio tempo da un’impresa svizzera di aerotrasporti commerciali.14
 3 Gli aeromobili svizzeri di Stato possono essere registrati nella matricola.
 4 L’immatricolazione può essere rifiutata quando l’aeromobile non risponde in modo
 
@@ -373,7 +374,8 @@ Nuovo testo del per. 2 giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1
 (RU 1994 3028).
 Nuovo testo giusta il n. 36 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-RS 748.112.11
+[RU 1989 2216, 1993 2749, 1995 5219, 1997 2779 n. II 53, 2003 1195, 2005 2695 n. II 5.
+RU 2007 5101 art. 52]. Vedi ora l'O del 28 set. 2007 sugli emolumenti dell’Ufficio federale dell’aviazione civile (RS 748.112.11).
 
 5
 
@@ -391,76 +393,86 @@ degli aeromobili svizzeri.
 
 15
 
-Procedura d’ammissione
+Navigabilità e ammissione alla circolazione26
 
-Art. 13
+Art. 1327
 
-In generale
+Riserva di applicabilità del diritto internazionale
 
-1 Il DATEC26 fissa, secondo lo stato della tecnica, le esigenze in materia:
-
+Le disposizioni concernenti la navigabilità e la procedura d’ammissione (n. 15) sono
+applicabili nella misura in cui non sia applicabile, conformemente al numero 3
+dell’allegato all’Accordo del 21 giugno 199928 tra la Confederazione Svizzera e la
+Comunità europea sul trasporto aereo, uno dei seguenti regolamenti CE nella versione vincolante per la Svizzera:
 a.
 
-di attitudine al volo;
+regolamento (CE) n. 1592/2002;
 
-b.27 della lotta contro il rumore e le altre immissioni, d’intesa con il Dipartimento
-federale dell’interno.
-2 e 3 ...28
+b.
 
-Art. 14
+regolamento (CE) n. 2042/2003;
 
-Regolamento per il controllo
+c.
 
-L’UFAC fissa in un regolamento la natura e l’estensione dei controlli.
+regolamento (CE) n. 1702/2003.
+
+Art. 1429
 Art. 15
 
 Responsabilità durante i controlli
 
 1 Quando un aeromobile o i suoi accessori subiscono danni nel corso di un controllo,
 
-la Confederazione ne risponde ai sensi della legge del 14 marzo 195829 sulla responsabilità.
+la Confederazione ne risponde ai sensi della legge del 14 marzo 195830 sulla responsabilità.
 2 Con il permesso dell’UFAC il richiedente, a suo rischio e pericolo, può fare ese-
 
 guire i voli di controllo da un pilota di sua scelta.
 3 La garanzia della responsabilità civile verso i terzi a terra deve essere prestata
 
 durante ogni volo di controllo.
-Art. 1630
-
-Certificato di navigabilità, certificato di rumore e di emissione
-di sostanze tossiche
-
-La navigabilità degli aeromobili immatricolati è attestata nel certificato di navigabilità e il livello del rumore e l’emissione di sostanze tossiche degli aeromobili a
-motore nel certificato di rumore e di emissione di sostanze tossiche.
 
 26
 27
 28
+
 29
 30
 
 6
 
-Nuova espr. giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3645). Di detta modificazione è
-stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
-Abrogati dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+RS 0.748.127.192.68. La versione vincolante per la Svizzera è riportata nell’allegato
+all’Accordo e può essere consultata o richiesta all’UFAC. Indirizzo: Ufficio federale
+dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
+Abrogato dal n. I dell'O del 18 giu. 2008, con effetto dal 1° ago. 2008 (RU 2008 3607).
 RS 170.32
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
 
 748.01
 
 ONA
 
-Art. 1731
+Art. 1631
 
-Certificati esteri di navigabilità nonché di rumore e di sostanze
-tossiche32
+Certificato di navigabilità, certificato di navigabilità limitato,
+autorizzazione di volo, certificato di rumore e di emissione
+di sostanze tossiche
 
-1 I certificati stranieri di navigabilità possono essere riconosciuti dall’UFAC a con-
+1 L’UFAC attesta la navigabilità degli aeromobili immatricolati nel certificato di
+navigabilità, nel certificato di navigabilità limitato o nell’autorizzazione di volo.
+2 Il livello del rumore e il livello di emissione di sostanze tossiche degli aeromobili a
+motore sono attestati nel certificato di rumore e di emissione di sostanze tossiche.
 
-dizione che siano stati rilasciati:
+Art. 1732
+
+Certificati di navigabilità, certificati di navigabilità limitati,
+autorizzazioni di volo e certificati di rumore e di emissione
+di sostanze tossiche esteri 33
+
+1 L’UFAC può riconoscere i certificati di navigabilità, i certificati di navigabilità
+
+limitati e le autorizzazioni di volo esteri a condizione che siano stati rilasciati:34
 a.
 
 secondo le disposizioni vigenti in Svizzera;
@@ -483,34 +495,17 @@ secondo norme che soddisfano almeno le esigenze minime svizzere, o
 
 b.
 
-secondo norme internazionali, vincolanti anche per la Svizzera.33
+secondo norme internazionali, vincolanti anche per la Svizzera.35
 
 3 È fatto salvo il controllo supplementare destinato a verificare se l’aeromobile è atto
 
-al volo e se soddisfa le esigenze riguardanti la limitazione dei rumori e dell’emissione di sostanze tossiche.34
+al volo e se soddisfa le esigenze riguardanti la limitazione dei rumori e dell’emissione di sostanze tossiche.36
 Art. 18
 
-Ammissione alla circolazione35
+Ammissione alla circolazione37
 
 1 Un aeromobile immatricolato è ammesso alla circolazione:
 
-a.
-
-se è atto al volo;
-
-b.36 se soddisfa alle esigenze della lotta contro i rumori e le altre immissioni;
-c.
-
-se è prestata la garanzia della responsabilità civile verso i terzi a terra;
-
-d.37 se, nel caso di un aeromobile importato, è fornita la prova che è stato oggetto
-d’imposizione doganale o che beneficia provvisoriamente di una franchigia
-doganale.
-2 ...38
-3 L’ammissione alla circolazione è attestata con il rilascio del certificato di naviga-
-
-bilità. In questo certificato o nei rispettivi allegati l’UFAC può stabilire le condizioni
-d’esercizio.39
 31
 32
 33
@@ -519,11 +514,22 @@ d’esercizio.39
 36
 37
 38
-39
 
+a.
+
+se è atto al volo;
+
+b.38
+
+se soddisfa alle esigenze della lotta contro i rumori e le altre immissioni;
+
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
 Nuovo testo giusta il n. I dell’O del 6 dic. 1982 (RU 1982 2277).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
@@ -531,11 +537,6 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
 (RU 1994 3028).
 Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
-Nuovo testo giusta il n. 36 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
 
 7
 
@@ -543,47 +544,45 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 199
 
 Aviazione
 
+c.39 se è garantita la responsabilità civile verso i terzi a terra e verso i passeggeri,
+nella misura prescritta;
+d.40 se, nel caso di un aeromobile importato, è fornita la prova che è stato oggetto
+d’imposizione doganale o che beneficia provvisoriamente di una franchigia
+doganale.
+2 ...41
+3 L’ammissione alla circolazione è attestata con il rilascio del certificato di naviga-
+
+bilità, del certificato di navigabilità limitato o dell’autorizzazione di volo. In questi
+certificati o nei rispettivi allegati l’UFAC può stabilire oneri, condizioni o limitazioni d’esercizio.42
 4 In
 
 casi particolari, specialmente durante la procedura d’ammissione, l’UFAC
-rilascia un certificato di navigabilità provvisorio. In ogni caso deve essere garantita
-la responsabilità civile verso i terzi a terra.40
+rilascia un’autorizzazione di volo provvisoria. In ogni caso deve essere garantita la
+responsabilità civile verso i terzi a terra e verso i passeggeri.43
 
-5 ...41
+5 ...44
 
-Art. 19
+Art. 1945
 
-Durata di validità e rinnovo del certificato di navigabilità42
+Durata di validità del certificato di navigabilità,
+del certificato di navigabilità limitato e dell’autorizzazione di volo
 
-1 La durata di validità del certificato di navigabilità è stabilita dall’UFAC ed è limi-
+1 I certificati di navigabilità, i certificati di navigabilità limitati e le autorizzazioni di
 
-tata al periodo durante il quale è garantita la responsabilità civile verso i terzi a
-terra.43
-2 Il certificato di navigabilità è rinnovato:44
+volo hanno, di norma, validità illimitata. L’UFAC può eccezionalmente limitare la
+durata di validità.
+2 In casi particolari, segnatamente durante la procedura di ammissione o per sorvoli
 
-a.
-
-se l’aeromobile è atto al volo;
-
-b.45 se soddisfa alle esigenze di lotta contro i rumori e le altre immissioni;
-c.
-
-se è prestata la garanzia della responsabilità civile verso i terzi a terra.
-
-3 ...46
-
+tecnici, l’UFAC rilascia autorizzazioni di volo con validità limitata.
 Art. 20
 
-Ritiro del certificato di navigabilità47
+Ritiro del certificato di navigabilità, del certificato di navigabilità
+limitato o dell’autorizzazione di volo 46
 
-1 Il certificato di navigabilità è ritirato:48
+1 Il certificato di navigabilità, il certificato di navigabilità limitato o l’autorizzazione
+di volo viene ritirato:47
 
-a.49 se l’aeromobile non è più atto al volo e se i difetti non sono stati eliminati
-nel tempo stabilito dall’UFAC;
-b.50 se l’aeromobile non soddisfa più alle esigenze della lotta contro i rumori e le
-altre immissioni e se i difetti non sono stati eliminati nel tempo stabilito
-dall’UFAC;
-
+39
 40
 41
 42
@@ -592,12 +591,35 @@ dall’UFAC;
 45
 46
 47
-48
-49
-50
 
 8
 
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+Nuovo testo giusta il n. 36 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+Abrogato dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+
+748.01
+
+ONA
+
+a.48 se l’aeromobile non è più atto al volo e se i difetti non sono stati eliminati
+nel tempo stabilito dall’UFAC;
+b.49 se l’aeromobile non soddisfa più alle esigenze della lotta contro i rumori e le
+altre immissioni e se i difetti non sono stati eliminati nel tempo stabilito
+dall’UFAC;
 c.
 
 se la garanzia della responsabilità civile verso terzi a terra non è più prestata
@@ -607,43 +629,53 @@ d.
 
 se allo spirare della franchigia doganale non è fornita la prova dello sdoganamento.
 
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Abrogato dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
-Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 6 dic. 1982 (RU 1982 2277).
-Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
+2 Il certificato di navigabilità può inoltre essere ritirato:
 
-748.01
+a.
 
-ONA
+se la necessaria verifica periodica della navigabilità non viene eseguita e
+confermata entro il termine prescritto; oppure
 
-2 Il certificato di navigabilità51 può inoltre essere ritirato se i rapporti di proprietà
-non sono stati stabiliti chiaramente.
+b.
+
+se i rapporti di proprietà non sono chiari.50
+
 3 È riservato il ritiro conformemente all’articolo 92 della legge sulla navigazione
 
-aerea52.
+aerea51.
 
 16
 
 Regole speciali e altre misure
 
-Art. 2153
+Art. 2152
 Nei limiti fissati dagli articoli 108 e 109 della legge sulla navigazione aerea il
-DATEC può emanare disposizioni speciali e adottare altre misure per aeromobili di
-categorie speciali o in caso di innovazioni tecniche. Esso prende in considerazione
+DATEC53 può emanare disposizioni speciali e adottare altre misure per aeromobili
+di categorie speciali o in caso di innovazioni tecniche. Esso prende in considerazione
 anche le esigenze della protezione della natura, del paesaggio e dell’ambiente.
+
+48
+49
+50
+51
+52
+53
+
+Nuovo testo giusta il n. I dell’O del 6 dic. 1982 (RU 1982 2277).
+Nuovo testo giusta il n. I dell’O del 5 mar. 1984 (RU 1984 318).
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3607).
+RU 1974 447
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+Nuova espressione giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3645). Di detta
+modifica è tenuto conto in tutto il testo.
+
+9
+
+748.01
+
+Aviazione
 
 2
 
@@ -665,30 +697,6 @@ condizioni per l’ammissione e per l’esercizio.
 
 nonché della classe E nell’ambito dei tratti-ATS. La direzione del traffico aereo
 competente può autorizzare deroghe.
-
-51
-52
-53
-54
-55
-56
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-RU 1974 447
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-
-9
-
-748.01
-
-Aviazione
 
 3
 31
@@ -714,7 +722,25 @@ Art. 25
 disciplinano in particolare:
 a.
 
+54
+55
+56
+57
+
+10
+
 la natura, la portata e la durata di validità;
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+Introdotto dal n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988 (RU 1988 534).
+
+748.01
+
+ONA
 
 b.
 
@@ -757,19 +783,6 @@ Autorizzazione obbligatoria
 
 L’istruzione del personale aeronautico che necessita di una licenza ufficiale può
 avvenire soltanto in una scuola, sotto riserva delle eccezioni che il DATEC stabilisce
-
-57
-58
-
-10
-
-Introdotto dal n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988 (RU 1988 534).
-Nuovo testo giusta il n. I dell’O del 4 apr. 2001 (RU 2001 1067).
-
-748.01
-
-ONA
-
 per certe categorie. La gestione di una tale scuola necessita di un’autorizzazione
 dell’UFAC.
 Art. 27
@@ -790,6 +803,21 @@ aeromobili, l’UFAC accorda l’autorizzazione soltanto previa intesa con la Di
 generale delle dogane e lo Stato nel quale l’aeromobile è registrato. L’UFAC richiede le relative conferme.60
 3 L’UFAC può emanare direttive sulle esigenze speciali alle quali certi generi
 d’istruzione debbono soddisfare.
+
+58
+59
+60
+
+Nuovo testo giusta il n. I dell’O del 4 apr. 2001 (RU 2001 1067).
+Nuovo testo giusta il n. I dell’O del 10 set. 2003 (RU 2003 3384).
+Introdotto dal n. I dell’O del 10 set. 2003 (RU 2003 3384).
+
+11
+
+748.01
+
+Aviazione
+
 4 L’organizzazione,
 
 i programmi d’istruzione e il regolamento di gestione della
@@ -814,7 +842,7 @@ commissione federale di vigilanza. Nella sua attività di vigilanza, la Commissi
 coadiuvata da ispettori dell’UFAC, delle Forze aeree e, nell’ambito della formazione
 dei piloti militari e professionisti, anche da ispettori esterni nominati dall’UFAC.61
 
-4 L’ufficio sorveglia gli altri settori della formazione e del perfezionamento aeronau-
+4 L’UFAC sorveglia gli altri settori della formazione e del perfezionamento aeronau-
 
 tici sostenuti dalla Confederazione.62
 Art. 29
@@ -825,27 +853,10 @@ Ritiro dell’autorizzazione
 
 può revocare provvisoriamente o per un periodo indeterminato
 l’autorizzazione all’istruzione del personale aeronautico, quando non sono più
-
-59
-60
-61
-62
-
-Nuovo testo giusta il n. I dell’O del 10 set. 2003 (RU 2003 3384).
-Introdotto dal n. I dell’O del 10 set. 2003 (RU 2003 3384).
-Introdotto dal n. I dell’O del 23 nov. 1994 (RU 1994 3028). Nuovo testo giusta
-il n. I dell’O del 28 ott. 1998 (RU 1998 2570).
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
-
-11
-
-748.01
-
-Aviazione
-
 adempite le condizioni richieste per una gestione sicura e regolamentare della scuola
 o la direzione della stessa infrange le prescrizioni o i doveri che derivano
 dall’autorizzazione.
+
 2 L’UFAC può inoltre ordinare che istruttori o personale tecnico della scuola siano
 
 sospesi provvisoriamente o per un periodo indeterminato quando infrangono le
@@ -854,6 +865,21 @@ iscrivendo agli esami allievi insufficientemente preparati.
 
 4 ...63
 Art. 30 a 76
+
+61
+62
+63
+
+12
+
+Introdotto dal n. I dell’O del 23 nov. 1994 (RU 1994 3028). Nuovo testo giusta
+il n. I dell’O del 28 ott. 1998 (RU 1998 2570).
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
+
+ONA
+
+748.01
 
 5
 5164
@@ -871,11 +897,6 @@ sicurezza della navigazione aerea.
 2 Sono fatti salvi gli altri obblighi di dichiarazione previsti dal diritto federale.
 
 Art. 77a
-
-63
-64
-
-12
 
 Definizioni
 
@@ -904,12 +925,6 @@ e.
 
 analisi: elaborazione ulteriore delle segnalazioni; in particolare, l’accertamento supplementare dei fatti e il confronto con le segnalazioni pervenute
 fino a quel momento come pure le relative analisi volte a individuare tempestivamente evoluzioni pericolose.
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 917).
-
-748.01
-
-ONA
 
 Art. 77b
 
@@ -925,19 +940,31 @@ versione della direttiva più aggiornata e valida per la Svizzera66.
 disposizioni dell’ordinanza del 23 novembre 199467 concernente le inchieste sugli
 infortuni e incidenti aeronautici.
 
+64
+65
+66
+
+67
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 917).
+GU L 167 del 4 luglio 2003, pag. 23 segg.
+La versione della direttiva più aggiornata e valida per la Svizzera è indicata nell’all.
+all’acc. tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo
+(RS 0.748.127.192.68).
+RS 748.126.3
+
+13
+
+748.01
+
+Aviazione
+
 Art. 77c
 
 Persone soggette all’obbligo di segnalazione
 
 Per gli eventi che si verificano nel loro ambito di attività, sono soggetti all’obbligo
 di segnalazione:
-
-65
-66
-
-67
-68
-
 a.
 
 l’esercente o il comandante di un aeromobile a turbina o di trasporto pubblico usato da un esercente per il quale la Svizzera, o uno Stato equiparato sotto
@@ -976,19 +1003,7 @@ g.
 
 le persone che svolgono una funzione connessa con l’installazione, la manutenzione, la modifica, la riparazione, la revisione, le prove di volo o l’ispezione di strutture della navigazione aerea sotto la responsabilità della Svizzera o di uno Stato equiparato sotto questo punto di vista alla Svizzera;
 
-GU L 167 del 4 luglio 2003, pag. 23 segg.
-La versione della direttiva più aggiornata e valida per la Svizzera è indicata nell’all.
-all’acc. tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo
-(RS 0.748.127.192.68).
-RS 748.126.3
-Un elenco di questi Stati può essere consultato presso l’Ufficio federale.
-
-13
-
-748.01
 h.
-
-Aviazione
 
 le persone che, in un aerodromo svizzero, svolgono una funzione connessa
 con le manovre a terra, in particolare il rifornimento di combustibile, la
@@ -1008,6 +1023,17 @@ Centro segnalazioni è separato dal punto di vista organizzativo dalle unità
 dell’UFAC che svolgono attività di vigilanza.
 
 3 Il Centro segnalazioni tratta le segnalazioni in modo confidenziale.
+
+68
+
+14
+
+Un elenco di questi Stati può essere consultato presso l’Ufficio federale.
+
+748.01
+
+ONA
+
 4 I dipendenti del Centro segnalazioni incaricati della registrazione e dell’analisi
 
 delle segnalazioni sono esentati, nel quadro di questa attività, dall’obbligo di denuncia e di persecuzione penale.
@@ -1048,12 +1074,6 @@ penale
 
 Se conclude che si tratta di una violazione volontaria o dovuta a grave negligenza di
 disposizioni legali, il Centro segnalazioni trasmette la segnalazione all’unità organizzativa dell’UFAC competente in materia di perseguimento penale.
-14
-
-748.01
-
-ONA
-
 Art. 77g
 
 Protezione dei dati e loro trasmissione a terzi
@@ -1066,6 +1086,17 @@ anonimizzata.
 nute nella banca dati agli organismi svizzeri competenti in materia di vigilanza sulla
 sicurezza o di inchiesta sugli incidenti e sugli inconvenienti nel settore dell’aviazione civile o ai corrispondenti organismi esteri, a condizione che siano equiparati a
 quelli svizzeri in virtù di un accordo internazionale69.
+
+69
+
+Un elenco di questi organismi può essere consultato presso l’Ufficio federale.
+
+15
+
+748.01
+
+Aviazione
+
 3 Il Centro segnalazioni trasmette soltanto dati in forma anonimizzata. La trasmis-
 
 sione si limita alle informazioni necessarie per il miglioramento della sicurezza della
@@ -1098,20 +1129,6 @@ Art. 81
 È proibito lanciare oggetti da un aeromobile in volo, sotto riserva delle eccezioni
 fissate dal DATEC.
 
-69
-70
-71
-
-Un elenco di questi organismi può essere consultato presso l’Ufficio federale.
-Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 917).
-Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
-
-15
-
-748.01
-
-Aviazione
-
 56
 
 Pubblicità
@@ -1127,6 +1144,23 @@ messa con riserva delle disposizioni della rimanente legislazione federale.72
 
 ramente riconoscibili.
 3 ...73
+
+70
+71
+72
+73
+
+16
+
+Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 917).
+Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
+Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
+
+748.01
+
+ONA
 
 Art. 83
 
@@ -1162,24 +1196,6 @@ Autorizzazione obbligatoria
 occorre udire il parere dell’Ufficio federale dell’ambiente74.75
 2 Non necessitano di alcuna autorizzazione:
 
-72
-73
-74
-75
-
-16
-
-Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
-Abrogato dal n. I dell’O del 27 gen. 1988 (RU 1988 534).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
-
-ONA
-
-748.01
-
 a.
 
 le manifestazioni aeronautiche pubbliche sugli aerodromi se sono ridotte a
@@ -1188,6 +1204,12 @@ d’aviazione locale, con partecipazione di singoli invitati;
 
 b.76 le manifestazioni aeronautiche pubbliche al di fuori degli aerodromi se vi
 partecipano al massimo due palloni liberi;
+
+74
+75
+76
+77
+
 c.
 
 le manifestazioni aeronautiche pubbliche al di fuori degli aerodromi se vi
@@ -1198,7 +1220,19 @@ d.
 
 ...77
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
+(RU 1996 1536).
+Abrogata dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
+
+17
+
+748.01
 Art. 87
+
+Aviazione
 
 Domanda
 
@@ -1253,19 +1287,6 @@ Esame
 
 L’UFAC esamina la documentazione e fa una perizia in modo particolare del terreno
 scelto.
-76
-77
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
-(RU 1996 1536).
-Abrogata dal n. I dell’O del 25 ago. 1976 (RU 1976 1921).
-
-17
-
-748.01
-
-Aviazione
-
 Art. 89
 
 Autorizzazione
@@ -1285,6 +1306,13 @@ Direzione della manifestazione
 1 Il direttore della manifestazione, oltre alla direzione dell’esercizio aereo, ha in par-
 
 ticolare i compiti seguenti:
+
+18
+
+ONA
+
+748.01
+
 a.
 
 controllare le licenze del personale navigante e i certificati degli aeromobili
@@ -1327,16 +1355,6 @@ Art. 99
 Le autorizzazioni possono essere ritirate o limitate se non sono più adempiute le
 condizioni alle quali erano state rilasciate.
 
-78
-
-18
-
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
-
-748.01
-
-ONA
-
 679
 61
 
@@ -1349,6 +1367,9 @@ Voli commerciali
 
 1 I voli sono commerciali quando:
 
+78
+79
+
 a.
 
 implicano, sotto una forma qualsiasi, una rimunerazione volta a coprire più
@@ -1358,6 +1379,15 @@ tasse aeroportuali e la sicurezza aerea; e
 b.
 
 sono accessibili a una cerchia indeterminata di persone.
+
+Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
+Nuovo testo giusta il n. I dell’O del 28 ott. 1998 (RU 1998 2570).
+
+19
+
+748.01
+
+Aviazione
 
 2 I voli di un’impresa titolare di un’autorizzazione di esercizio sono presunti com-
 
@@ -1402,7 +1432,10 @@ Condizioni generali per il rilascio dell’autorizzazione
 
 trasporto commerciale di persone e merci (art. 27 LNA) se:
 
-79
+80
+81
+
+20
 
 a.
 
@@ -1411,18 +1444,9 @@ l’impresa è iscritta in Svizzera nel registro di commercio allo scopo di eser
 b.
 
 l’impresa si trova sotto il controllo effettivo di cittadini svizzeri e per la
-maggior parte è di proprietà di cittadini svizzeri; è fatto salvo il caso di stra-
-
-Nuovo testo giusta il n. I dell’O del 28 ott. 1998 (RU 1998 2570).
-
-19
-
-748.01
-
-Aviazione
-
-nieri o di società straniere parificati a cittadini svizzeri e a società svizzere in
+maggior parte è di proprietà di cittadini svizzeri; è fatto salvo il caso di stranieri o di società straniere parificati a cittadini svizzeri e a società svizzere in
 virtù di accordi internazionali80;
+
 c.
 
 inoltre, nel caso di una società anonima, più della metà del capitale azionario
@@ -1433,6 +1457,15 @@ d.
 
 l’impresa ha una licenza per trasporti aerei che regola in particolare
 l’organizzazione dell’esercizio e della manutenzione;
+
+La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
+civile.
+La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
+civile.
+
+ONA
+
+748.01
 
 e.
 
@@ -1472,27 +1505,7 @@ previsioni realistiche.
 zera, un’impresa titolare di un’autorizzazione di esercizio o una società di partecipazione che detiene direttamente o indirettamente una partecipazione maggioritaria in
 un’altra impresa deve disporre di un diritto di compera sulle quote di capitale quotate in borsa che sono state acquistate da stranieri. Il diritto di compera deve essere
 esercitato entro dieci giorni dalla dichiarazione di acquisto all’impresa, allorché la
-partecipazione straniera al capitale sociale iscritta nel registro delle azioni ha rag80
-81
-82
-83
-
-20
-
-La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
-civile.
-La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
-civile.
-La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
-civile.
-La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
-civile.
-
-748.01
-
-ONA
-
-giunto il 40 per cento dell’insieme del capitale sociale o allorché detta partecipazione ha superato la partecipazione svizzera iscritta nel registro in questione. Il
+partecipazione straniera al capitale sociale iscritta nel registro delle azioni ha raggiunto il 40 per cento dell’insieme del capitale sociale o allorché detta partecipazione ha superato la partecipazione svizzera iscritta nel registro in questione. Il
 prezzo d’acquisto corrisponde al corso della borsa al momento dell’esercizio del
 diritto di compera. L’impresa pubblica periodicamente il tasso di partecipazione
 straniera al capitale sociale. È fatto salvo il caso di stranieri o di società straniere
@@ -1500,6 +1513,24 @@ parificati a cittadini svizzeri o a società svizzere in virtù di accordi inter
 3 In casi debitamente motivati, l’UFAC, d’intesa con la Direzione generale delle
 
 dogane, può autorizzare per un periodo determinato l’uso di un aeromobile iscritto
+
+82
+83
+84
+
+La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
+civile.
+La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
+civile.
+La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
+civile.
+
+21
+
+748.01
+
+Aviazione
+
 nella matricola di uno Stato con il quale non è stato concluso alcun accordo internazionale85 che prevede questa possibilità.
 4 In casi debitamente motivati, l’UFAC può consentire deroghe alle condizioni di cui
 
@@ -1529,9 +1560,6 @@ Somma della responsabilità civile e obbligo di assicurarsi
 
 1 L’autorizzazione è rilasciata soltanto se il richiedente:
 
-84
-85
-
 a.
 
 dispone, a titolo di responsabilità civile, di una copertura minima di 250 000
@@ -1546,17 +1574,7 @@ c.
 dispone, a titolo di responsabilità civile, di una copertura minima di 17 diritti
 speciali di prelievo per chilogrammo in caso di danni alle merci;
 
-La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
-civile.
-La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
-civile.
-
-21
-
-748.01
 d.
-
-Aviazione
 
 prova che è assicurato, fino a concorrenza di queste somme, contro i rischi
 legati alla sua responsabilità civile presso una compagnia d’assicurazione
@@ -1567,6 +1585,21 @@ autorizzata ad esercitare l’attività in Svizzera in questo settore.86
 scade prima del momento indicato nel certificato di garanzia, la compagnia di assicurazione si impegna a coprire le pretese di risarcimento alle condizioni definite nel
 contratto, fino al momento della revoca dell’autorizzazione, ma al massimo durante
 quindici giorni dopo che l’UFAC è stato informato della scadenza del contratto; è
+
+85
+86
+
+22
+
+La lista di questi accordi può essere consultata presso l’Ufficio federale dell’aviazione
+civile.
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
+
+748.01
+
+ONA
+
 considerato momento della revoca il giorno in cui la decisione di revoca passa in
 giudicato.
 Art. 107
@@ -1599,11 +1632,6 @@ Condizioni generali dell’autorizzazione d’esercizio
 1 L’autorizzazione d’esercizio per il trasporto commerciale di persone e di merci
 
 (art. 29 LNA) è rilasciata a un’impresa con sede all’estero se:
-
-86
-
-22
-
 a.
 
 l’impresa è abilitata nel suo Stato d’origine a effettuare il trasporto commerciale di persone e di merci nel traffico aereo internazionale;
@@ -1625,15 +1653,11 @@ e.
 
 la responsabilità civile verso terzi al suolo è coperta (art. 125); e
 
-Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
-(RS 748.411).
+f.87
 
-748.01
-
-ONA
-
-f.87 prova che dispone, a titolo di responsabilità civile, di una copertura minima
+prova che dispone, a titolo di responsabilità civile, di una copertura minima
 identica a quella richiesta dall’articolo 106 capoverso 1 lettere a–c.
+
 2 Se non vi è alcun motivo manifesto di supporre che le condizioni prescritte nel
 
 capoverso 1 lettere a e b non siano adempiute, si può rinunciare ai controlli tecnici e
@@ -1642,6 +1666,17 @@ momento.
 3 In casi debitamente motivati, si può rinunciare all’esigenza di cui nel capoverso 1
 
 lettera d.
+87
+
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
+
+23
+
+748.01
+
+Aviazione
+
 Art. 109
 
 Obbligo d’informazione e di notifica
@@ -1694,19 +1729,7 @@ Obblighi legati alla concessione
 Essa deve renderli accessibili al pubblico in maniera appropriata. Inoltre è tenuta a
 garantire il rispetto degli orari e delle tariffe così resi pubblici. Il genere e l’entità
 degli obblighi di esercizio e di trasporto sono disciplinati nella concessione.
-
-87
-
-Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
-(RS 748.411).
-
-23
-
-748.01
-
-Aviazione
-
-2 L’UFAC88, segnatamente in caso di emergenza o di modifica della situazione, può
+2 L’UFAC, segnatamente in caso di emergenza o di modifica della situazione, può
 
 dispensare l’impresa concessionaria, su domanda debitamente motivata, da tutti i
 suoi obblighi o da alcuni di essi o accordarle altre facilitazioni.
@@ -1721,7 +1744,14 @@ l’impresa concessionaria contravviene gravemente e ripetutamente ai suoi obbli
 2 Può inoltre revocare la concessione se le condizioni richieste per il rilascio non
 
 sono più adempiute.
-Art. 11389
+
+24
+
+748.01
+
+ONA
+
+Art. 11388
 
 621
 
@@ -1762,27 +1792,13 @@ i dati sulla redditività della linea richiesta.
 
 Cantoni interessati, gli aerodromi interessati e le imprese di trasporti pubblici interessate. Inoltre, informa le altre imprese con sede in Svizzera che fossero pure in
 grado di assicurare l’esercizio della linea in questione.
-3 Nei 14 giorni dopo la comunicazione da parte dell’Ufficio, le altre imprese posso-
+3 Nei 14 giorni dopo la comunicazione da parte dell’UFAC, le altre imprese possono
 
-no manifestare il loro interesse per l’esercizio della linea. Esse dispongono in seguito di 45 giorni per depositare una domanda di concessione.
+manifestare il loro interesse per l’esercizio della linea. Esse dispongono in seguito di
+45 giorni per depositare una domanda di concessione.
 4 I capoversi 2 e 3 non sono applicabili se vi è un diritto al rilascio di una concessio-
 
 ne di rotta conferito da un disciplinamento internazionale.
-
-88
-89
-
-24
-
-Nuova espr. negli art. 111 cpv. 2, 112 cpv. 1, 115, 117 cpv. 1, 118 cpv. 2, 120 cpv. 2 e 3,
-giusta il n. I dell’O del 9 mar. 2007 (RU 2007 917).
-Abrogato dall’art. 10 dell’O del 17 ago. 2005 sul coordinamento delle bande orarie,
-con effetto dal 1° ott. 2005 al 31 dic. 2009 (RS 748.131.2).
-
-748.01
-
-ONA
-
 Art. 115
 
 Decisione
@@ -1795,6 +1811,9 @@ avvicinamento strumentale.
 2 Se sono depositate parecchie domande per la stessa linea e se il rilascio di parec-
 
 chie concessioni non è possibile in casi debitamente motivati, l’UFAC decide tenendo conto dei criteri seguenti:
+
+88
+
 a.
 
 la capacità dell’impresa di assicurare l’esercizio della linea durante almeno
@@ -1807,6 +1826,15 @@ le prestazioni che l’impresa si impegna a offrire al pubblico (qualità del pr
 c.
 
 gli effetti sulla concorrenza nei mercati previsti;
+
+Abrogato dall’art. 10 dell’O del 17 ago. 2005 sul coordinamento delle bande orarie,
+con effetto dal 1° ott. 2005 al 31 dic. 2009 (RS 748.131.2).
+
+25
+
+748.01
+
+Aviazione
 
 d.
 
@@ -1866,12 +1894,6 @@ il pubblico è informato del trasferimento.
 3 L’UFAC può autorizzare la delega di determinati compiti di esercizio a altre im-
 
 prese svizzere o estere.
-25
-
-748.01
-
-Aviazione
-
 Art. 118
 
 Decadenza della concessione di rotta
@@ -1883,6 +1905,12 @@ qualsiasi altra impresa può fare domanda per esercitarli.
 
 quale essa deve riprendere l’esercizio della linea. Questo termine può essere prorogato in casi debitamente motivati. La concessione decade se l’esercizio non è ripreso
 entro il termine fissato.
+
+26
+
+748.01
+
+ONA
 
 622
 
@@ -1932,13 +1960,7 @@ d’origine dell’impresa accordi la reciprocità.
 Art. 121 e 122
 ...
 
-26
-
-748.01
-
-ONA
-
-6a90
+6a89
 Sezione 1:
 
 Misure di sicurezza
@@ -1948,19 +1970,28 @@ Art. 122a
 
 Misure di sicurezza negli aerodromi
 
-1 L’esercente di un aerodromo con traffico aereo internazionale commerciale stabi-
+1 L’esercente di un aerodromo con traffico aereo internazionale commerciale stabili-
 
-lisce in un programma di sicurezza le misure che, secondo la gravità della minaccia,
+sce in un programma di sicurezza le misure che, secondo la gravità della minaccia,
 intende adottare per prevenire attentati alla sicurezza dell’aviazione civile.
 2 Il programma di sicurezza sottostà all’approvazione dell’UFAC.
 3 Sono considerate misure di sicurezza segnatamente:
 
 a.
 
+89
+
 i controlli dei passeggeri, dei bagagli a mano non registrati, dei bagagli
 registrati, del carico, della posta e degli aeromobili incentrati su aspetti relativi alla sicurezza;
+Introdotto dal n. I dell’O del 27 gen. 1988 (RU 1988 534). Nuovo testo giusta il n. I
+dell’O del 4 lug. 2007 (RU 2007 3645).
 
+27
+
+748.01
 b.
+
+Aviazione
 
 altre misure intese a garantire che nessun oggetto vietato che potrebbe essere
 impiegato per compiere atti illeciti contro la sicurezza dell’aviazione civile
@@ -1980,7 +2011,7 @@ di trasporti aerei che impiega aeromobili nel traffico commerciale
 internazionale è tenuta a garantire l’esercizio sicuro dei suoi apparecchi, conformemente alle esigenze fissate dal DATEC. Essa deve esporre le proprie misure in un
 programma di sicurezza.
 
-2 Il programma di sicurezza sottostà all'approvazione dell’UFAC.
+2 Il programma di sicurezza sottostà all’approvazione dell’UFAC.
 
 Art. 122c
 
@@ -1989,39 +2020,22 @@ Disposizioni applicabili
 1 Per quanto nella presente sezione sulle misure di sicurezza come pure nelle relative
 
 prescrizioni d’esecuzione non sia contenuta alcuna disposizione speciale, si applicano:
-
-90
-91
-
 a.
 
 le disposizioni direttamente applicabili dell’allegato 17 alla Convenzione del
-7 dicembre 194491 relativa all’aviazione civile internazionale, nella versione
+7 dicembre 194490 relativa all’aviazione civile internazionale, nella versione
 vincolante per la Svizzera; e
 
 b.
 
 le disposizioni del diritto della Comunità europea applicabili alla Svizzera.
 
-Introdotto dal n. I dell’O del 27 gen. 1988 (RU 1988 534). Nuovo testo giusta il n. I
-dell’O del 4 lug. 2007 (RU 2007 3645).
-RS 0.748.0. L’all. 17 non è pubblicato nella RU. Può essere consultato presso l’Ufficio
-federale dell’aviazione civile o ottenuto presso l’Organisation de l’Aviation Civile
-Internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal,
-Québec, Canada H3C 5H7.
+2 Per il resto, è determinante il livello attuale della tecnica, come risulta segnatamen-
 
-27
-
-748.01
-
-Aviazione
-
-2 Per il resto, è determinante il livello attuale della tecnica, come risulta segnata-
-
-mente dalle raccomandazioni dell’allegato 17 alla Convenzione del 7 dicembre 1944
+te dalle raccomandazioni dell’allegato 17 alla Convenzione del 7 dicembre 1944
 relativa all’aviazione civile internazionale.
 3 L’UFAC emana le prescrizioni necessarie, in particolare il Programma nazionale di
-sicurezza nell’aviazione92.
+sicurezza nell’aviazione91.
 
 Art. 122d
 
@@ -2030,6 +2044,13 @@ Esecuzione
 1 Il DATEC, d’intesa con il Dipartimento federale di giustizia e polizia, emana
 
 prescrizioni riguardanti:
+
+90
+
+91
+
+28
+
 a.
 
 l’impostazione delle misure di sicurezza;
@@ -2040,8 +2061,18 @@ il concorso dei servizi interessati;
 
 c.
 
-la ripartizione dei costi tra l'UFAC, gli esercenti degli aerodromi e le
+la ripartizione dei costi tra l’UFAC, gli esercenti degli aerodromi e le
 imprese di trasporti aerei.
+
+RS 0.748.0. L’all. 17 non è pubblicato nella RU. Può essere consultato presso l’Ufficio
+federale dell’aviazione civile o ottenuto presso l’Organisation de l’Aviation Civile
+Internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal,
+Québec, Canada H3C 5H7.
+Il Programma nazionale di sicurezza nell’aviazione è redatto in inglese. Non è pubblicato.
+
+748.01
+
+ONA
 
 2 In casi particolari, l’UFAC può, secondo la gravità della minaccia e d’intesa con
 
@@ -2091,15 +2122,6 @@ Art. 122f
 Compiti e competenze
 
 1 Le guardie di sicurezza hanno in particolare i compiti e le competenze seguenti:
-92
-
-28
-
-Il Programma nazionale di sicurezza nell’aviazione è redatto in inglese. Non è pubblicato.
-
-ONA
-
-748.01
 
 a.
 
@@ -2126,6 +2148,12 @@ Formazione
 1 Come guardia di sicurezza può essere designata unicamente una persona che ha
 
 seguito un programma di formazione specifico e ha superato l’esame finale.
+29
+
+748.01
+
+Aviazione
+
 2 L’Ufficio federale di polizia:
 
 a.
@@ -2144,10 +2172,10 @@ d.
 
 effettua i corsi di formazione e perfezionamento corrispondenti.
 
-3 L'Ufficio di polizia può fare capo a terzi, segnatamente alle imprese di trasporti
+3 L’Ufficio federale di polizia può fare capo a terzi, segnatamente alle imprese di
 
-aerei e alle istituzioni della polizia e dell’esercito per l’esecuzione dei corsi nonché
-per l’allestimento e la manutenzione dell’infrastruttura per i corsi.
+trasporti aerei e alle istituzioni della polizia e dell’esercito per l’esecuzione dei corsi
+nonché per l’allestimento e la manutenzione dell’infrastruttura per i corsi.
 Art. 122h
 
 Impiego
@@ -2172,13 +2200,6 @@ aerei, all’equipaggiamento necessario per le guardie di sicurezza.
 2 Per equipaggiamento s’intende in particolare le uniformi, le armi e i mezzi ausi-
 
 liari.
-
-29
-
-748.01
-
-Aviazione
-
 Art. 122j
 
 Assoggettamento
@@ -2204,6 +2225,13 @@ Manutenzione e custodia di armi da fuoco
 1 L’Ufficio federale di polizia è competente, d’intesa con l’UFAC, per la manuten-
 
 zione e la custodia delle armi delle guardie di sicurezza.
+
+30
+
+748.01
+
+ONA
+
 2 A tal fine, esso può fare capo alla polizia aeroportuale o ad altri organi che avrà
 
 designato in particolare per la custodia delle armi di guardie di sicurezza estere nel
@@ -2235,7 +2263,7 @@ tenere corsi su temi specifici alla navigazione aerea nell’ambito della formaz
 b.
 
 prenotare i posti a sedere per le guardie di sicurezza conformemente alle
-istruzioni dell'Ufficio federale di polizia;
+istruzioni dell’Ufficio federale di polizia;
 
 c.
 
@@ -2243,13 +2271,13 @@ provvedere ai documenti aeronautici necessari per le guardie di sicurezza;
 
 d.
 
-approntare il materiale specifico per gli impieghi nell'ambito della navigazione aerea;
+approntare il materiale specifico per gli impieghi nell’ambito della navigazione aerea;
 
 e.
 
 trasmettere all’Ufficio federale di polizia le informazioni in materia di sicurezza importanti per l’analisi dei rischi e delle minacce.
 
-3 L’UFAC definisce nell’autorizzazione d'esercizio gli obblighi delle imprese di
+3 L’UFAC definisce nell’autorizzazione d’esercizio gli obblighi delle imprese di
 
 trasporti aerei per quanto riguarda le guardie di sicurezza.
 Art. 122n
@@ -2257,12 +2285,6 @@ Art. 122n
 Spese
 
 1 In relazione con l’impiego delle guardie di sicurezza l’UFAC rimborsa:
-
-30
-
-ONA
-
-748.01
 
 a.
 
@@ -2286,23 +2308,27 @@ al corpo di polizia i salari e i costi salariali accessori per le guardie di sic
 d.
 
 alle guardie di sicurezza le spese per la formazione e il perfezionamento
-nonché per l'impiego;
+nonché per l’impiego;
 
 e.
 
 all’Ufficio federale di polizia e alle imprese di trasporti aerei le spese per
 l’equipaggiamento delle guardie di sicurezza;
+31
 
+748.01
 f.
+
+Aviazione
 
 all’Ufficio federale di polizia e alle polizie aeroportuali le spese per la gestione delle armi da fuoco delle guardie di sicurezza.
 
 2 L’Ufficio federale di polizia controlla i costi per le prestazioni fornite da terzi e li
 
-trasmette all’UFAC. Quest'ultimo salda direttamente le fatture.
-3 L’Ufficio federale di polizia prepara ogni anno all'indirizzo dell’UFAC determinati
+trasmette all’UFAC. Quest’ultimo salda direttamente le fatture.
+3 L’Ufficio federale di polizia prepara ogni anno all’indirizzo dell’UFAC determina-
 
-dati statistici come le spese di personale e le spese materiali, il numero di voli
+ti dati statistici come le spese di personale e le spese materiali, il numero di voli
 accompagnati da guardie di sicurezza, le destinazioni degli impieghi o gli interventi
 a bordo.
 Art. 122o
@@ -2311,9 +2337,9 @@ Responsabilità della Confederazione
 
 La responsabilità della Confederazione per i danni che una guardia di sicurezza
 arreca illecitamente a terzi nell’esercizio delle sue attività è retta dalla legge del
-14 marzo 195893 sulla responsabilità.
+14 marzo 195892 sulla responsabilità.
 
-6b94
+6b93
 
 Facilitazioni nella navigazione aerea
 
@@ -2324,31 +2350,34 @@ Art. 122p
 1 Per l’esecuzione di misure di facilitazione nella navigazione aerea (facilitation)
 
 vigono le disposizioni direttamente applicabili dell’allegato 9 alla Convenzione del
-7 dicembre 194495 relativa all’aviazione civile internazionale, nella versione vincolante per la Svizzera.
+7 dicembre 194494 relativa all’aviazione civile internazionale, nella versione vincolante per la Svizzera.
+2 L’allegato menzionato nel capoverso 1 può essere consultato, in francese e in
+
+inglese, presso l’UFAC e presso i servizi d’informazione degli aeroporti nazionali o
+ottenuto dietro pagamento presso il servizio competente dell’Organizzazione
+dell’aviazione civile internazionale (OACI)95.
+3 Le
+
+modifiche dell’allegato sono segnalate nella Pubblicazione d’informazione
+aeronautica (AIC), edita dall’UFAC, e nel quadro di comunicazioni tecniche.
+
+92
 93
 94
 95
+
+32
 
 RS 170.32
 Introdotto dal n. I dell’O del 27 gen. 1988 (RU 1988 534). Nuovo testo giusta il n. I
 dell’O del 4 lug. 2007 (RU 2007 3645).
 RS 0.748.0
-
-31
+Organisation de l’aviation civile internationale, Groupe de la vente des documents,
+999, rue University, Montréal, Québec, Canada H3C 5H7.
 
 748.01
 
-Aviazione
-
-2 L’allegato menzionato nel capoverso 1 può essere consultato, in francese e in
-
-inglese, presso l’UFAC e presso i servizi d’informazione degli aeroporti nazionali o
-ottenuto dietro pagamento presso il servizio competente dell’Organizzazione
-dell’aviazione civile internazionale (OACI)96.
-3 Le
-
-modifiche dell’allegato sono segnalate nella Pubblicazione d’informazione
-aeronautica (AIC), edita dall’UFAC, e nel quadro di comunicazioni tecniche.
+ONA
 
 7
 71
@@ -2377,27 +2406,13 @@ Art. 124
 dell’aeromobile deve produrre un certificato d’assicurazione, un certificato di deposito o una dichiarazione di fideiussione.
 2 L’UFAC può rivolgersi al richiedente, all’assicuratore, al depositario o al fideius-
 
-sore per maggiori ragguagli circa la garanzia. Esso può differire il rilascio del certificato di navigabilità finché non dispone di tali informazioni.97
-
-96
-97
-
-32
-
-Organisation de l’aviation civile internationale, Groupe de la vente des documents,
-999, rue University, Montréal, Québec, Canada H3C 5H7.
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-
-748.01
-
-ONA
+sore per maggiori ragguagli circa la garanzia. Esso può differire il rilascio del certificato di navigabilità finché non dispone di tali informazioni.96
 
 713
 
 Importo della garanzia
 
-Art. 12598
+Art. 12597
 1 La responsabilità civile verso i terzi a terra deve essere coperta almeno come segue
 
 per un sinistro (danni alle persone e danni materiali assieme):
@@ -2413,6 +2428,26 @@ b. aeroplani con peso al decollo uguale o superiore
 a 500 kg ma inferiore a 1000 kg
 
 1,5
+
+96
+97
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° apr. 1995
+(RU 1994 3028). Il cpv. 1 entra in vigore il 1° apr. 1995 per nuove iscrizioni nella
+matricola degli aeromobili ed il 1° apr. 1996 per gli aeromobili in quel momento
+immatricolati e per gli aeromobili stranieri (n. III cpv. 3 di detta modificazione).
+
+33
+
+748.01
+
+Aviazione
+
+Copertura minima
+(milioni di diritti
+speciali di prelievo)
 
 c. aeroplani con peso al decollo uguale o superiore
 a 1000 kg ma inferiore a 2700 kg
@@ -2452,33 +2487,15 @@ a 200 000 kg ma inferiore a 500 000 kg
 j. aeroplani con peso al decollo uguale o superiore
 a 500 000 kg
 
-700. 99
+700. 98
 
 2 Il capoverso 1 non si applica ai palloni frenati, agli alianti da pendio, ai paracadute,
 
-ai cervi volanti e ai paracadute ascensionali. Per questi aeromobili il DATEC stabilisce l’importo di garanzia.100
+ai cervi volanti e ai paracadute ascensionali. Per questi aeromobili il DATEC stabilisce l’importo di garanzia.99
 3 Per voli che costituiscono un pericolo particolare, segnatamente a causa della
 
-natura delle merci trasportate, l’UFAC può subordinare il rilascio dell’autoriz98
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° apr. 1995
-(RU 1994 3028). Il cpv. 1 entra in vigore il 1° apr. 1995 per nuove iscrizioni nella
-matricola degli aeromobili ed il 1° apr. 1996 per gli aeromobili in quel momento
-immatricolati e per gli aeromobili stranieri (n. III cpv. 3 di detta modificazione).
-99
-Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
-(RS 748.411).
-100 Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
-(RS 748.411).
-
-33
-
-748.01
-
-Aviazione
-
-zazione d’esercizio alla prova di una copertura supplementare della responsabilità
-civile verso terzi al suolo.101
+natura delle merci trasportate, l’UFAC può subordinare il rilascio dell’autorizzazione d’esercizio alla prova di una copertura supplementare della responsabilità
+civile verso terzi al suolo.100
 
 714
 
@@ -2492,8 +2509,23 @@ Cambiamento del titolare e ritiro
 
 a.
 
+98
+
 che in caso di cambiamento d’esercente durante la validità del contratto, le
 pretese fatte valere nei confronti del nuovo esercente siano parimenti coperte;
+
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
+99
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
+100 Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570).
+
+34
+
+ONA
+
+748.01
 
 b.
 
@@ -2512,7 +2544,7 @@ quattordici giorni a decorrere dal momento in cui ha avuto notizia del cambiamen
 2 In caso di ritiro la garanzia cessa al momento indicato dall’articolo 128 lettera b.
 3 Se, prima di quel momento, non è stata fornita all’UFAC la prova di una nuova
 
-garanzia, il certificato di navigabilità deve essere ritirato.102
+garanzia, il certificato di navigabilità deve essere ritirato.101
 4 Se, nei quattordici giorni che seguono il cambiamento d’esercente, il nuovo eser-
 
 cente fornisce la prova di aver prestato una nuova garanzia, il contratto d’assicurazione anteriore è abrogato.
@@ -2536,31 +2568,31 @@ Art. 128
 Durata della garanzia e limiti territoriali
 
 Il contratto d’assicurazione deve contenere le seguenti disposizioni:
-101
-102
-
-34
-
-Introdotto dal n. I dell’O del 28 ott. 1998 (RU 1998 2570).
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-
-ONA
-
-748.01
-
 a.
 
 se il contratto si estingue mentre l’aeromobile si trova in volo l’assicuratore
 resta obbligato verso i terzi a terra fino al prossimo atterramento che consenta un controllo ufficiale dei documenti di bordo, però al massimo durante
 ventiquattro ore;
 
-b.103 se il contratto si estingue prima del momento indicato nel certificato
+b.102 se il contratto si estingue prima del momento indicato nel certificato
 d’assicurazione, la compagnia d’assicurazione s’impegna ciononostante a
 garantire, a norma delle disposizioni contrattuali, le pretese di risarcimento
 fino al ritiro del certificato di navigabilità, al massimo però durante quindici
 giorni a decorrere dal momento in cui l’UFAC è stato informato della cessazione del contratto. Il ritiro si considera effettuato il giorno in cui la decisione di ritiro passa in giudicato.
+
+101
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+102 Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
+(RU 1996 1536).
+
+35
+
+748.01
 c.
+
+Aviazione
 
 se un aeromobile oltrepassa i limiti di garanzia territoriali indicati nel certificato d’assicurazione, l’assicurazione è ciononostante valida nei confronti dei
 terzi danneggiati a terra, se il volo oltre tali limiti è imputabile a forza maggiore, ad una prestazione di assistenza giustificata dalle circostanze o a errori
@@ -2571,7 +2603,7 @@ Art. 129
 Rapporto tra il certificato d’assicurazione e la garanzia
 
 Il contratto d’assicurazione deve prevedere che per i terzi danneggiati sono determinanti le condizioni risultanti dal certificato d’assicurazione, anche se esse non concordano col contenuto del contratto.
-Art. 130104
+Art. 130103
 
 715
 
@@ -2588,18 +2620,6 @@ valere nei confronti dell’assicuratore.
 
 curatore, bensì ha il diritto di pegno, per l’importo che gli è dovuto quale indennizzo, sulle pretese dell’esercente nei riguardi dell’assicuratore.
 
-103
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
-(RU 1996 1536).
-104 Abrogato dal n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
-
-35
-
-748.01
-
-Aviazione
-
 716
 
 Certificato di garanzia
@@ -2608,7 +2628,17 @@ Art. 132
 Il certificato di garanzia indica l’importo della garanzia, la durata della stessa e la
 validità territoriale.
 
-71a105 Responsabilità dell’esercente di aeromobili nei confronti
+103
+
+36
+
+Abrogato dal n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+
+748.01
+
+ONA
+
+71a104 Responsabilità dell’esercente di aeromobili nei confronti
 dei passeggeri
 Art. 132a
 1 La copertura minima a titolo di responsabilità civile verso i passeggeri ammonta a
@@ -2642,10 +2672,6 @@ minimi (danni alle persone e danni alle cose assieme):
 Importo della garanzia
 Fr.
 
-105
-
-36
-
 a.
 
 manifestazioni aeronautiche pubbliche senza voli acrobatici
@@ -2660,12 +2686,6 @@ di pattuglia, ma con voli acrobatici a bassa quota
 
 4 000 000
 
-Introdotto dal n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
-
-748.01
-
-ONA
-
 c.
 
 manifestazioni aeronautiche pubbliche senza voli acrobatici
@@ -2678,17 +2698,30 @@ d.
 manifestazioni aeronautiche pubbliche con voli acrobatici
 di pattuglia e con voli acrobatici a bassa quota
 
-10 000 000.106
+10 000 000.105
 
 3 Per manifestazioni aeronautiche pubbliche che presentano un pericolo maggiore
 
 l’UFAC può aumentare l’importo della garanzia.
 
+104
+105
+
+Introdotto dal n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
+Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
+(RU 1994 3028).
+
+37
+
+748.01
+
 722
+
+Aviazione
 
 Garanzia delle pretese contro gli esercenti
 
-Art. 134107
+Art. 134106
 La garanzia prescritta dall’articolo 133 deve parimenti coprire le pretese di responsabilità civile fatte valere contro gli esercenti degli aeromobili partecipanti alla
 manifestazione, per quanto la garanzia prevista nell’articolo 125 non sia sufficiente.
 
@@ -2696,9 +2729,9 @@ manifestazione, per quanto la garanzia prevista nell’articolo 125 non sia suff
 731
 
 Aeromobili stranieri
-Copertura e prova obbligatoria108
+Copertura e prova obbligatoria107
 
-Art. 135109
+Art. 135108
 1 L’esercente di un aeromobile estero, prima di utilizzarlo nello spazio aereo svizze-
 
 ro, deve assicurarsi che le pretese dei terzi relative alla responsabilità civile siano
@@ -2715,28 +2748,11 @@ taminazione radioattiva.
 4 Può rinunciare alla copertura rispetto a Stati esercenti d’aeromobili.
 5 Può esigere dagli interessati le informazioni necessarie.
 
-106
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995
-(RU 1994 3028).
-107 Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
-(RU 1996 1536).
-108 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
-109 Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
-
-37
-
-748.01
-
-Aviazione
-
 732
 
-Decisione110
+Decisione109
 
-Art. 136111
+Art. 136110
 1 L’UFAC decide se la copertura fornita è sufficiente. Nel traffico aereo non com-
 
 merciale esamina la copertura soltanto mediante campionatura.
@@ -2745,6 +2761,28 @@ merciale esamina la copertura soltanto mediante campionatura.
 sto genere di affari, secondo la quale essa copre le pretese dei terzi relative alla
 responsabilità civile nei confronti dell’esercente di un aeromobile estero nel quadro
 della presente ordinanza, è sufficiente come prova della copertura.
+106
+107
+108
+109
+110
+
+38
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 1996, in vigore dal 1° lug. 1996
+(RU 1996 1536).
+Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
+(RU 1988 534).
+
+748.01
+
+ONA
 
 74
 
@@ -2755,12 +2793,12 @@ Art. 137
 
 i trasporti a pagamento con aeromobili e i trasporti gratuiti eseguiti da
 un’impresa di trasporto aereo che beneficia di una concessione o di un’autorizzazione d’esercizio sono applicabili le speciali disposizioni sulla responsabilità
-contenute nell’ordinanza del 17 agosto 2005112 sul trasporto aereo e le condizioni
-previste agli articoli 106 e 108.113
+contenute nell’ordinanza del 17 agosto 2005111 sul trasporto aereo e le condizioni
+previste agli articoli 106 e 108.112
 
 2 Per gli altri trasporti con aeromobili valgono le disposizioni del diritto svizzero
 
-delle obbligazioni114 sulla responsabilità.
+delle obbligazioni113 sulla responsabilità.
 
 8
 
@@ -2768,19 +2806,9 @@ Informazioni aeronautiche
 
 Art. 138
 L’UFAC pubblica le seguenti informazioni aeronautiche:
-
-110
-111
-112
-113
-114
-115
-
-38
-
 a.
 
-il Manuale d’informazione aeronautica (AIP – Svizzera)115 che contiene
+il Manuale d’informazione aeronautica (AIP – Svizzera)114 che contiene
 informazioni di carattere duraturo che sono essenziali per la sicurezza della
 navigazione aerea;
 
@@ -2788,24 +2816,9 @@ b.
 
 le notizie per il personale incaricato delle operazioni aeree (NOTAM) e le
 circolari d’informazione aeronautica (AIC) nelle quali vengono date informazioni, importanti per il personale aeronautico se tempestive, sulla costruzione, lo stato o la modificazione d’installazioni per la navigazione aerea,
-
-Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
-Nuovo testo giusta il n. I dell’O del 27 gen. 1988, in vigore dal 1° apr. 1988
-(RU 1988 534).
-RS 748.411
-Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
-(RS 748.411).
-RS 220
-RU 1974 447
-
-748.01
-
-ONA
-
 nonché sui servizi della circolazione, le procedure e i pericoli per la navigazione aerea.
 
-8a116
+8a115
 
 Prescrizioni tecniche internazionali
 
@@ -2813,13 +2826,35 @@ Art. 138a
 1 Nell’ambito delle proprie competenze legislative il DATEC può in via eccezionale
 
 dichiarare direttamente applicabili singoli allegati, incluse le prescrizioni tecniche
-pertinenti, alla Convenzione del 7 dicembre 1944117 sull’aviazione civile internazionale, nonché prescrizioni tecniche stabilite nell’ambito della cooperazione tra autorità aeronautiche europee.
+pertinenti, alla Convenzione del 7 dicembre 1944116 sull’aviazione civile internazionale, nonché prescrizioni tecniche stabilite nell’ambito della cooperazione tra autorità aeronautiche europee.
+
+111
+112
+113
+114
+115
+116
+
+RS 748.411
+Nuovo testo giusta il n. II dell’all. all’O del 17 ago. 2005 sul trasporto aereo
+(RS 748.411).
+RS 220
+RU 1974 447
+Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
+RS 0.748.0. Gli all. non sono pubblicati nella RU.
+
+39
+
+748.01
+
+Aviazione
+
 2 D’intesa con la Cancelleria federale, esso può prescrivere un tipo particolare di
 
 pubblicazione di tali disposizioni e disporre di rinunciare totalmente o parzialmente
 alla traduzione.
 3 Decide circa il rifiuto degli allegati o degli emendamenti d’allegati di cui nell’articolo 90 lettera a secondo periodo della Convenzione del 7 dicembre 1944 relativa
-all’aviazione civile internazionale.118
+all’aviazione civile internazionale.117
 
 9
 
@@ -2843,29 +2878,12 @@ Tasse
 
 Per le operazioni ufficiali delle autorità di vigilanza sono riscosse le tasse fissate dal
 corrispondente regolamento delle tasse riscosse in applicazione della legge federale
-del 19 ottobre 1983119 sulla navigazione aerea.
+del 19 ottobre 1983118 sulla navigazione aerea.
 Art. 141
 
 Statistica
 
 1 L’UFAC allestisce e pubblica la statistica del traffico aereo.
-116
-117
-118
-119
-
-Introdotto dal n. I dell’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028).
-RS 0.748.0. Gli all. non sono pubblicati nella RU.
-Introdotto dal n. I dell’O del 29 mag. 1996, in vigore dal 1° apr. 1997 (RU 1996 1536).
-[RU 1976 668, 1979 778. RU 1983 1526 art. 35 lett. a]. Ora: dall’O del 25 set. 1989 sulle
-tasse dell’Ufficio federale dell’aviazione civile (RS 748.112.11).
-
-39
-
-748.01
-
-Aviazione
-
 2 I titolari di concessioni, autorizzazioni o licenze sono tenuti a fornire all’UFAC i
 
 dati necessari all’allestimento della statistica.
@@ -2874,7 +2892,22 @@ dati necessari all’allestimento della statistica.
 
 Disposizioni transitorie e finali
 
-Art. 142120
+Art. 142119
+
+117
+118
+
+Introdotto dal n. I dell’O del 29 mag. 1996, in vigore dal 1° apr. 1997 (RU 1996 1536).
+[RU 1976 668, 1979 778. RU 1983 1526 art. 35 lett. a]. Vedi ora l'O del 28 set. 2007 sugli
+emolumenti dell’Ufficio federale dell’aviazione civile (RS 748.112.11).
+119 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
+
+40
+
+748.01
+
+ONA
+
 Art. 143
 
 Abrogazione delle disposizioni anteriori
@@ -2883,11 +2916,11 @@ Sono abrogate:
 a.
 
 l’ordinanza d’esecuzione della legge sulla navigazione aerea, del 5 giugno
-1950121;
+1950120;
 
 b.
 
-l’ordinanza del 22 novembre 1966122 concernente la presa di vedute aeree.
+l’ordinanza del 22 novembre 1966121 concernente la presa di vedute aeree.
 
 Art. 144
 
@@ -2896,17 +2929,17 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 1974.
 
 120
-121
 
-Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 3028).
 [RU 1950 I 505, 1951 996 art. 15, 1958 720, 1960 374 art. 37 cpv. 2 1297 art. 45 1331,
 1964 321, 1966 1544 art. 5 cpv. 2, 1967 906 935 art. 33 n. 1, 1968 888 art. 8 cpv. 2 1305,
 1969 1161, 1972 1244]
-122 [RU 1966 1544]
+121 [RU 1966 1544]
 
-40
+41
 
-123
+42
+
+122
 
 eliplani
 
@@ -2956,12 +2989,10 @@ Razzi
 
 paracadute
 
-748.01
+Aviazione
 
 paracadute
 ascendenti
-
-41
 
 (ad es. zaino
 propulsore ma non i
@@ -2970,7 +3001,7 @@ cuscino d’aria)
 
 Altri
 
-Allegato123
+Allegato122
 (art. 2 cpv. 1 e 23 cpv. 1)
 
 (per uso civile,
@@ -2988,10 +3019,16 @@ Introdotto dall’O del 23 nov. 1994, in vigore dal 1° gen. 1995 (RU 1994 3028)
 
 frenati
 
+748.01
+
 Aviazione
 
 748.01
 
-42
+43
+
+748.01
+
+44
 
 Aviazione
