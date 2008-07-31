@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Loi fédérale du 6 octobre 1995 sur le service civil (LSC)"
 short: "LSC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service civil
 824.0
 
 (LSC)
-du 6 octobre 1995 (Etat le 27 décembre 2006)
+du 6 octobre 1995 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 18, al. 1, de la constitution1,2
@@ -186,8 +186,8 @@ La personne astreinte au service civil (personne astreinte) ne peut être affect
 a.
 
 à une institution:
-1. où elle exerce ou, durant l’année qui précède, a exercé une activité
-lucrative ou pris part à une formation de base ou à une formation continue ou encore
+1. où elle exerce ou, durant l’année qui précède, a exercé une activité lucrative ou pris part à une formation de base ou à une formation continue
+ou encore
 2. avec laquelle elle entretient une autre relation particulièrement étroite,
 notamment en raison d’une collaboration bénévole intense ou de longue
 durée ou d’une position dirigeante à titre honorifique;
@@ -450,8 +450,7 @@ l’organe d’exécution; les art. 41 à 43 ne sont pas applicables;
 
 d.
 
-les dispositions de la législation militaire sur la responsabilité civile sont
-applicables par analogie.
+les dispositions de la législation militaire sur la responsabilité civile sont applicables par analogie.
 
 4 Le Conseil fédéral règle les conséquences financières des affectations extraordinai-
 
@@ -823,8 +822,7 @@ spirituel, psychologique ou social.
 2 Le Conseil fédéral prend les mesures nécessaires.
 3 La loi fédérale du 24 juin 1977 sur la compétence en matière d’assistance des
 
-personnes dans le besoin42 s’applique par analogie au conseil et à l’assistance
-sociale des personnes effectuant leur service civil.
+personnes dans le besoin42 s’applique par analogie au conseil et à l’assistance sociale des personnes effectuant leur service civil.
 4 La Confédération rembourse au canton de séjour ou de domicile les frais d’assis-
 
 tance nécessaires occasionnés durant une période d’affectation ou durant les trois
@@ -1026,9 +1024,9 @@ d’exécution.
 2 L’établissement d’affectation veille à ce que la personne astreinte soit initiée à sa
 
 tâche.
-3 Les personnes astreintes appelées à dispenser des soins dans le cadre de leur
+3 Les personnes astreintes appelées à dispenser des soins dans le cadre de leur affec-
 
-affectation sont tenues de suivre un cours de formation. Le département fixe les exigences minimales auxquelles le cours doit satisfaire. Le Conseil fédéral règle les
+tation sont tenues de suivre un cours de formation. Le département fixe les exigences minimales auxquelles le cours doit satisfaire. Le Conseil fédéral règle les
 dérogations à la participation au cours de formation.
 4 L’organe d’exécution peut organiser des cours de formation supplémentaires et
 
@@ -1677,9 +1675,8 @@ Procédure
 
 1 L’organe d’exécution ouvre une procédure disciplinaire d’office ou73 lorsque l’éta-
 
-blissement d’affectation dénonce une violation des obligations de la personne
-astreinte. Il lui notifie par écrit l’ouverture de la procédure. Il peut ordonner
-l’interruption immédiate de l’affectation si les intérêts de l’établissement d’affectation ou les besoins de l’enquête l’exigent.
+blissement d’affectation dénonce une violation des obligations de la personne astreinte. Il lui notifie par écrit l’ouverture de la procédure. Il peut ordonner l’interruption immédiate de l’affectation si les intérêts de l’établissement d’affectation ou les
+besoins de l’enquête l’exigent.
 2 L’organe d’exécution instruit la procédure dans les 30 jours et la clôt par une déci-
 
 sion.74
@@ -1712,7 +1709,7 @@ Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
@@ -1899,19 +1896,9 @@ loi.87
 
 2 Peuvent être raccordés en ligne au système d’information:88
 
-a.89 les services compétents du Département fédéral de la défense, de la protection de la population et des sports, pour la transmission de données dans le
+a.89 les services compétents du DDPS, pour la transmission de données dans le
 cadre du traitement des demandes d’admission et de l’extinction de
 l’obligation de servir dans l’armée;
-
-87
-
-88
-89
-90
-91
-
-26
-
 b.
 
 ...90
@@ -1934,6 +1921,19 @@ f.
 les tiers auxquels ont été confiées des tâches d’exécution incombant à
 l’organe d’exécution, pour l’accomplissement de ces tâches.
 
+3 L’organe d’exécution et les services raccordés en vertu de l’al. 2 ne peuvent com-
+
+muniquer que les données personnelles dont le bénéficiaire a un besoin impérieux
+pour accomplir une tâche découlant de la présente loi.
+87
+
+88
+89
+90
+91
+
+26
+
 Introduit par le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
@@ -1951,10 +1951,6 @@ Service civil – LF
 
 824.0
 
-3 L’organe d’exécution et les services raccordés en vertu de l’al. 2 ne peuvent com-
-
-muniquer que les données personnelles dont le bénéficiaire a un besoin impérieux
-pour accomplir une tâche découlant de la présente loi.
 4 Le Conseil fédéral règle notamment:
 
 a.
@@ -2024,6 +2020,9 @@ Pour les personnes visées à l’al. 1, let. e et f, les pièces comprennent no
 dossier de candidature et l’appréciation du niveau des connaissances.
 2bis La commission d’admission peut traiter les données sensibles visées à l’art. 80,
 al. 1bis, let. a et b.95
+3 Les pièces relatives à la procédure d’admission sont conservées séparément jus-
+
+qu’à l’archivage des dossiers.
 92
 
 93
@@ -2048,9 +2047,6 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 
 
 Travail d’intérêt général
 
-3 Les pièces relatives à la procédure d’admission sont conservées séparément jus-
-
-qu’à l’archivage des dossiers.
 4 Le Conseil fédéral règle la communication des données personnelles aux institu-
 
 tions et aux personnes qui participent à l’exécution de la loi ou qui accomplissent
@@ -2058,8 +2054,7 @@ des tâches présentant un lien avec le service civil.
 5 L’organe d’exécution transmet aux Archives fédérales les pièces de la procédure
 
 d’admission concernant:
-a.96 les personnes astreintes au service civil, lorsqu’elles sont libérées de leur
-astreinte au service civil ou exclues du service civil;
+a.96 les personnes astreintes au service civil, lorsqu’elles sont libérées de leur astreinte au service civil ou exclues du service civil;
 b.
 
 les personnes dont la demande d’admission au service civil a été rejetée,
@@ -2067,28 +2062,19 @@ lorsqu’elles sont libérées de leur obligation de servir.
 
 Section 297
 Dispositions transitoires relatives à la modification du 21 mars 2003
-Art. 81
+Art. 81 et 8298
+Art. 83
 
-Adaptation de la durée du service civil ordinaire
+Personnes ayant été astreintes au travail
 
-1 L’organe d’exécution réduit le nombre des jours de service civil qui n’ont pas
+1 ... 99
+2 Les astreintes au travail d’intérêt public prononcées avant l’entrée en vigueur de la
 
-encore été accomplis à l’entrée en vigueur de la modification du 21 mars 200398 en
-multipliant par 1,5 le nombre de jours de service militaire qui est soustrait en vertu
-de la législation militaire révisée.
-2 Si les nombres obtenus ne sont pas entiers, ils sont arrondis à l’entier inférieur.
+modification du 21 mars 2003100 pour cause d’objection de conscience seront accomplies au titre du service civil selon la présente loi.
+3 Le Conseil fédéral règle la manière de procéder si la personne concernée a dépassé
 
-Art. 82
-
-Libération du service civil
-
-1 Quiconque a atteint à l’entrée en vigueur de la modification du 21 mars 200399 la
-
-limite d’âge prescrite à l’art. 13 de la loi du 3 février 1995 sur l’armée100 dans sa
-version du 4 octobre 2002101 est libéré du service civil.
-2 Les personnes astreintes qui auraient dû occuper un grade de la troupe au service
-militaire sont libérées, qu’elles aient accompli ou non leur service civil ordinaire en
-entier.
+la limite d’âge prescrite à l’art. 11, al. 2, ou n’a pas été exclue de l’armée.
+Art. 83a101
 
 96
 
@@ -2098,41 +2084,22 @@ Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 98
-RO 2003 4843
+Abrogés par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 99
-RO 2003 4843
-100 RS 510.10
-101 RO 2003 3957
+Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+100 RO 2003 4843
+101 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 28
 
 Service civil – LF
 
-Art. 83
+Section 3
 
 824.0
-
-Personnes ayant été astreintes au travail
-
-1 L’art. 81 n’est pas applicable aux personnes qui ont été astreintes au travail après le
-
-1er octobre 1996.
-2 Les astreintes au travail d’intérêt public prononcées avant l’entrée en vigueur de la
-
-modification du 21 mars 2003102 pour cause d’objection de conscience seront
-accomplies au titre du service civil selon la présente loi.
-3 Le Conseil fédéral règle la manière de procéder si la personne concernée a dépassé
-
-la limite d’âge prescrite à l’art. 11, al. 2, ou n’a pas été exclue de l’armée.
-Art. 83a
-
-Extinction de la reconnaissance en qualité d’établissement
-d’affectation
-
-La reconnaissance des établissements d’affectation du domaine de la recherche
-prend fin à l’entrée en vigueur de la présente modification103.
-
-Section 3
 
 Référendum et entrée en vigueur
 
@@ -2140,18 +2107,14 @@ Art. 84
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 1996104
-Art. 18, 42, 43, 79 et 80: 1er juin 1996105
-Annexe, ch. 9: 1er janvier 1997106
+Date de l’entrée en vigueur: 1er octobre 1996102
+Art. 18, 42, 43, 79 et 80: 1er juin 1996103
+Annexe, ch. 9: 1er janvier 1997104
 
 102
 103
 104
-105
-106
 
-RO 2003 4843
-RO 2003 4843
 ACF du 8 mai 1996 (RO 1996 1465)
 ACF du 8 mai 1996 (RO 1996 1465)
 ACF du 8 mai 1996 (RO 1996 1465)
@@ -2165,26 +2128,25 @@ Travail d’intérêt général
 Annexe
 
 Modification du droit en vigueur
-1. Statut des fonctionnaires du 30 juin 1927107 (StF)
+1. Statut des fonctionnaires du 30 juin 1927105
 Art. 50, al. 2, let. b
 ...
 
-2. Loi fédérale d’organisation judiciaire du 16 décembre 1943108
-(Organisation judiciaire, OJ)
+2. Loi fédérale d’organisation judiciaire du 16 décembre 1943106
 Art. 100, al. 1, let. d, phrase introductive et ch. 4
 ...
 
-3. Code des obligations109 (CO)
+3. Code des obligations107
 Art. 336, al. 1, let. e
 ...
 Art. 336c, al. 1, let. a
 ...
 
-107
+105
 
-RS 172.221.10. Le statut est abrogé. Seuls les art. 6 al. 3, 14a et 36 al. 2 restent en
-vigueur.
-108 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
+2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1]
+106 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
@@ -2197,7 +2159,7 @@ ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 
 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
 ch. III. RO 2006 1205 art. 131 al. 1].
-109 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+107 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
 30
 
@@ -2206,14 +2168,14 @@ Service civil – LF
 824.0
 
 4. Loi fédérale du 11 avril 1881 sur la poursuite pour dettes et
-la faillite110 (LP)
+la faillite108
 Aux art. 57, titre marginal et al. 1, 57a, al. 1, 57b, al. 1, 57c, al. 1, 57e, titre marginal
 et al. 1, l’expression «service militaire ou de protection civile» est remplacée par
 «service militaire, service civil ou protection civile».
 Art. 92, al. 1, ch. 6
 ...
 
-5. Code pénal militaire111 (CPM)
+5. Code pénal militaire109 du 13 juin 1927
 Art. 81
 ...
 Art. 81a
@@ -2228,12 +2190,12 @@ Art. 226
 ...
 
 6. Loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire (LAAM)112
+militaire110
 Art. 16, al. 1
 ...
+108
+109
 110
-111
-112
 
 RS 281.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 321.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
@@ -2245,8 +2207,7 @@ RS 510.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Travail d’intérêt général
 
-7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct
-(LIFD)113
+7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct111
 Art. 24, let. f
 ...
 Art. 124, al. 4
@@ -2255,12 +2216,12 @@ Art. 133, al. 3
 ...
 
 8. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes (LHID)114
+directs des cantons et des communes112
 Art. 7, al. 4, let. h
 ...
 
 9. Loi fédérale du 12 juin 1959 sur la taxe d’exemption du service
-militaire (LTEM)115
+militaire113
 Titre:
 ...
 Art. 1
@@ -2270,9 +2231,9 @@ Art. 2, al. 1, let. a et c
 Art. 4, al. 1, let. b et c, et al. 2bis
 ...
 
+111
+112
 113
-114
-115
 
 32
 
@@ -2328,11 +2289,11 @@ Art. 47, al. 2
 ...
 
 10. Loi fédérale du 8 octobre 1971 sur le travail dans les entreprises
-de transports publics (Loi sur la durée du travail, LDT)116
+de transports publics114
 Art. 14, al. 4
 ...
 
-11. Loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)117
+11. Loi fédérale du 19 juin 1992 sur l’assurance militaire115
 Art. 1, al. 1, phrase introductive, ainsi que let. n, o et p
 ...
 Art. 4, al. 2
@@ -2341,8 +2302,8 @@ Art. 8, let. v
 ...
 Art. 9, al. 3
 ...
-116
-117
+114
+115
 
 34
 
@@ -2360,7 +2321,7 @@ Art. 67, al. 2
 
 12. Loi fédérale du 25 septembre 1952 sur le régime des allocations
 pour perte de gain en faveur des personnes servant dans l’armée ou
-dans la protection civile (LAPG)118
+dans la protection civile116
 Titre:
 ...
 Art. 1, al. 1bis et 4
@@ -2368,22 +2329,22 @@ Art. 1, al. 1bis et 4
 Art. 9, al. 2bis
 ...
 
-13. Loi du 25 juin 1982 sur l’assurance-chômage (LACI)119
+13. Loi du 25 juin 1982 sur l’assurance-chômage117
 Art. 13, al. 2, let. b
 ...
 Art. 26
 ...
 
-14. Loi fédérale du 17 juin 1994 sur la protection civile (LPCi)120
+14. Loi fédérale du 17 juin 1994 sur la protection civile118
 Art. 20, al. 2
 ...
 
-118
+116
 
 RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
 maternité». Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-119 RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-120 [RO 1994 2626, 1995 1227 annexe ch. 9. RO 2003 4187 art. 76 ch. 1]
+117 RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+118 [RO 1994 2626, 1995 1227 annexe ch. 9. RO 2003 4187 art. 76 ch. 1]
 
 35
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC)"
 short: "LSC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul servizio civile sostitutivo
 824.0
 
 (Legge sul servizio civile, LSC)
-del 6 ottobre 1995 (Stato 27 dicembre 2006)
+del 6 ottobre 1995 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 18 capoverso 1 della Costituzione federale1;2
@@ -2004,40 +2004,21 @@ persone la cui domanda è stata respinta, dopo il proscioglimento dall’obbligo
 di prestare servizio militare.
 
 Sezione 2:96 Disposizioni transitorie della modifica del 21 marzo 2003
-Art. 81
-
-Adeguamento della durata del servizio civile ordinario
-
-1 L’organo d’esecuzione riduce il numero dei giorni di servizio civile che non sono
-
-ancora stati prestati il giorno dell’entrata in vigore della modifica della presente
-legge del 21 marzo 200397 moltiplicando per 1,5 il numero di giorni di servizio
-militare che sarà dedotto secondo la legislazione militare riveduta.
-2 Se i numeri ottenuti non sono interi, si arrotonda al numero intero inferiore.
-
-Art. 82
-
-Proscioglimento dal servizio civile
-
-1 Chi, al momento dell’entrata in vigore della modifica della presente legge del
-
-21 marzo 200398, ha raggiunto il limite d’età di cui all’articolo 13 della legge militare del 3 febbraio 199599, nel tenore del 4 ottobre 2002100, è prosciolto dal servizio
-civile.
-2 Le persone tenute a prestare servizio civile che nel servizio militare avrebbero
-occupato un grado della truppa sono prosciolte senza tener conto se hanno prestato
-per intero il loro servizio civile ordinario.
-
+Art. 81 e 8297
 Art. 83
 
 Persone condannate a una prestazione di lavoro
 
-1 L’articolo 81 non è applicabile alle persone che sono state condannate a una
-
-prestazione di lavoro dopo il 1° ottobre 1996.
+1 ...98
 2 Le prestazioni di lavoro di pubblico interesse inflitte prima dell’entrata in vigore
 
-della modifica della presente legge del 21 marzo 2003101 per obiezione di coscienza
+della modifica della presente legge del 21 marzo 200399 per obiezione di coscienza
 vengono eseguite come servizio civile secondo le disposizioni della presente legge.
+3 Il Consiglio federale disciplina la procedura da adottare se la persona interessata ha
+
+già superato il limite d’età di cui all’articolo 11 capoverso 2 o non è stata esclusa
+dall’esercito.
+Art. 83a100
 
 95
 
@@ -2047,13 +2028,15 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4843 4854; FF 2001 5451).
 97
-RU 2003 4843
+Abrogati dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 98
-RU 2003 4843
+Abrogato dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 99
-RS 510.10
-100 RU 2003 3957
-101 RU 2003 4843
+RU 2003 4843
+100 Abrogato dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 29
 
@@ -2061,34 +2044,21 @@ RS 510.10
 
 Prestazioni di lavoro di pubblico interesse
 
-3 Il Consiglio federale disciplina la procedura da adottare se la persona interessata ha
-
-già superato il limite d’età di cui all’articolo 11 capoverso 2 o non è stata esclusa
-dall’esercito.
-Art. 83a
-
-Estinzione del riconoscimento quale istituto d’impiego
-
-I riconoscimenti quali istituti d’impiego in ambito di attività di ricerca si estinguono
-all’entrata in vigore della modifica della presente legge102.
-
 Sezione 3: Referendum ed entrata in vigore
 Art. 84
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1996103
-Articoli 18, 42, 43, 79 e 80: 1° giugno 1996104
-Numero 9 dell’allegato: 1° gennaio 1997105
+Data dell’entrata in vigore: 1° ottobre 1996101
+Articoli 18, 42, 43, 79 e 80: 1° giugno 1996102
+Numero 9 dell’allegato: 1° gennaio 1997103
 
+101
 102
 103
-104
-105
 
 30
 
-RU 2003 4843
 DCF dell’8 mag. 1996 (RU 1996 1465).
 DCF dell’8 mag. 1996 (RU 1996 1465).
 DCF dell’8 mag. 1996 (RU 1996 1465).
@@ -2099,26 +2069,26 @@ Servizio civile sostitutivo – LF
 Allegato
 
 Modificazione del diritto vigente
-1. Ordinamento dei funzionari del 30 giugno 1927106 (OF)
+1. Ordinamento dei funzionari del 30 giugno 1927104 (OF)
 Art. 50 cpv. 2 lett. b
 ...
 
-2. Legge federale del 16 dicembre 1943107 sull’organizzazione
+2. Legge federale del 16 dicembre 1943105 sull’organizzazione
 giudiziaria (OG)
 Art. 100 cpv. 1 lett. d frase introduttiva e n. 4
 ...
 
-3. Codice delle obbligazioni (CO)108
+3. Codice delle obbligazioni (CO)106
 Art. 336 cpv. 1 lett. e
 ...
 Art. 336c cpv. 1 lett. a
 ...
 
-106
+104
 
-RS 172.221.10. L’ordinamento è abrogato. Restano in vigore unicamente gli art. 6 cpv. 3,
-14a e 36 cpv. 2.
-107 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+[CS 1 453; RU 1958 1489 art. 27 lett. c 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001
+834 art. 39 cpv. 12197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
+105 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36
 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504
@@ -2129,7 +2099,7 @@ all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 
 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-108 RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
+106 RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
 
 31
 
@@ -2137,7 +2107,7 @@ all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 47
 
 Prestazioni di lavoro di pubblico interesse
 
-4. Legge federale dell’11 aprile 1889109 sulla esecuzione e sul fallimento
+4. Legge federale dell’11 aprile 1889107 sulla esecuzione e sul fallimento
 (LEF)
 Negli articoli 57 marginale e cpv. 1, art. 57a cpv. 1, art. 57b cpv. 1, art. 57c cpv. 1 e
 art. 57e marginale e cpv. 1, l’espressione «servizio militare o di protezione civile» è
@@ -2145,7 +2115,7 @@ sostituita con ...
 Art. 92 cpv. 1 n. 6
 ...
 
-5. Codice penale militare (CPM)110
+5. Codice penale militare del 13 giugno 1927108 (CPM)
 Art. 81
 ...
 Art. 81a
@@ -2159,8 +2129,8 @@ Art. 84
 Art. 226
 ...
 
-109
-110
+107
+108
 
 32
 
@@ -2171,12 +2141,12 @@ Servizio civile sostitutivo – LF
 
 824.0
 
-6. Legge federale del 3 febbraio 1995111 sull’esercito e
+6. Legge federale del 3 febbraio 1995109 sull’esercito e
 sull’amministrazione militare (Legge militare, LM)
 Art. 16 cpv. 1
 ...
 
-7. Legge federale del 14 dicembre 1990112 sull’imposta federale diretta
+7. Legge federale del 14 dicembre 1990110 sull’imposta federale diretta
 (LIFD)
 Art. 24 lett. f
 ...
@@ -2185,22 +2155,22 @@ Art. 124 cpv. 4
 Art. 133 cpv. 3
 ...
 
-8. Legge federale del 14 dicembre 1990113 sull’armonizzazione delle
+8. Legge federale del 14 dicembre 1990111 sull’armonizzazione delle
 imposte dirette dei Cantoni e dei Comuni (LAID)
 Art, 7 cpv. 4 lett. h
 ...
 
-9. Legge federale del 12 giugno 1959114 sulla tassa d’esenzione dal
+9. Legge federale del 12 giugno 1959112 sulla tassa d’esenzione dal
 servizio militare (LTM)
 Titolo:
 ...
 Art. 1
 ...
 
+109
+110
 111
 112
-113
-114
 
 RS 510.10. La modifica qui appresso è inserita nella L menzionata.
 RS 642.11. Le modifiche qui appresso sono inserite nella L menzionata.
@@ -2258,18 +2228,18 @@ Art. 45 cpv. 1
 Art. 47 cpv. 2
 ...
 
-10. Legge dell’8 ottobre 1971115 sulla durata del lavoro (LDL)
+10. Legge dell’8 ottobre 1971113 sulla durata del lavoro (LDL)
 Art. 14 cpv. 4
 ...
 
-11. Legge federale del 19 giugno 1992116 sull’assicurazione militare
+11. Legge federale del 19 giugno 1992114 sull’assicurazione militare
 (LAM)
 Art. 1 cpv. 1 frase introduttiva e lett. n, o e p
 ...
 Art. 4 cpv. 2
 ...
-115
-116
+113
+114
 
 RS 822.21. La modifica qui appresso è inserita nella L menzionata.
 RS 833.1. Le modifiche qui appresso sono inserite nella L menzionata.
@@ -2289,7 +2259,7 @@ Art. 63
 Art. 67 cpv. 2
 ...
 
-12. Legge federale del 25 settembre 1952117 sulle indennità di perdita di
+12. Legge federale del 25 settembre 1952115 sulle indennità di perdita di
 guadagno in caso di servizio militare o di protezione civile (LIPG)
 Titolo
 ...
@@ -2298,19 +2268,19 @@ Art. 1 cpv. 1bis e 4
 Art. 9 cpv. 2bis
 ...
 
-13. Legge del 25 giugno 1982118 sull’assicurazione contro la
+13. Legge del 25 giugno 1982116 sull’assicurazione contro la
 disoccupazione (LADI)
 Art. 13 cpv. 2 lett. b
 ...
 Art. 26
 ...
 
-117
+115
 
 RS 834.1. Attualmente la «LF del 25 set. 1952 sulle indennità di perdita di guadagno per
 chi presta servizio e in caso di maternità». Le modifiche qui appresso sono inserite nella L
 menzionata.
-118 RS 837.0. Le modifiche qui appresso sono inserite nella L menzionata.
+116 RS 837.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 36
 
@@ -2318,11 +2288,11 @@ Servizio civile sostitutivo – LF
 
 824.0
 
-14. Legge federale del 17 giugno 1994119 sulla protezione civile (LPCi)
+14. Legge federale del 17 giugno 1994117 sulla protezione civile (LPCi)
 Art. 20 cpv. 2
 ...
 
-119
+117
 
 [RU 1994 2626, 1995 1227 allegato n. 9. RU 2003 4187 art. 76 n. 1 ]. Vedi ora la LF del
 4 ott. 2002 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
