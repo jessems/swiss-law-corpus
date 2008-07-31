@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119"
 title: "Bundesgesetz vom 29. September 1952 über Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG)"
 short: "BüG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 141.0
 
 (Bürgerrechtsgesetz [BüG])1
-vom 29. September 1952 (Stand am 13. Juni 2006)
+vom 29. September 1952 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 43 Absatz 1, 44 und 68 der Bundesverfassung2,3
@@ -485,7 +485,7 @@ wenn er oder sie mit der Schweiz eng verbunden ist.42
 Art. 2443
 Wirkung
 
-Durch die Wiedereinbürgerung wird das Kantons– und Gemeindebürgerrecht, das der Gesuchsteller zuletzt besessen hat, erworben.
+Durch die Wiedereinbürgerung wird das Kantons-und Gemeindebürgerrecht, das der Gesuchsteller zuletzt besessen hat, erworben.
 Art. 2544
 
 Zuständigkeit
@@ -568,7 +568,7 @@ c.
 seit drei Jahren in ehelicher Gemeinschaft mit dem Schweizer
 Bürger lebt.
 
-2 Der Bewerber erhält das Kantons– und Gemeindebürgerrecht seines
+2 Der Bewerber erhält das Kantons- und Gemeindebürgerrecht seines
 
 schweizerischen Ehegatten.
 Art. 2848
@@ -587,7 +587,7 @@ b.
 
 mit der Schweiz eng verbunden ist.
 
-2 Der Bewerber erhält das Kantons– und Gemeindebürgerrecht seines
+2 Der Bewerber erhält das Kantons- und Gemeindebürgerrecht seines
 
 schweizerischen Ehegatten.
 Art. 29
@@ -984,14 +984,15 @@ Datenbekanntgabe
 
 des Bundes, der Kantone und der Gemeinden, die mit Aufgaben im
 Zusammenhang mit dem Erwerb und Verlust des Schweizer Bürgerrechts betraut sind, alle Personendaten bekannt geben, die zur Erfüllung dieser Aufgaben notwendig sind.
-2 Es macht dem Beschwerdedienst des Eidgenössischen Justiz- und
+2 Es macht dem Bundesverwaltungsgericht diejenigen Personendaten
 
-Polizeidepartements diejenigen Personendaten durch ein Abrufverfahren zugänglich, die für die Instruktion von Beschwerden notwendig
-sind. Der Bundesrat regelt den Umfang dieser Daten.
+durch ein Abrufverfahren zugänglich, die für die Instruktion von
+Beschwerden notwendig sind. Der Bundesrat regelt den Umfang dieser
+Daten.66
 
-V. Rechtsschutz66
-Art. 5067
-Art. 5168
+V. Rechtsschutz67
+Art. 5068
+Art. 5169
 Beschwerde
 
 1 Beschwerden gegen letztinstanzliche Verfügungen der Kantone und
@@ -1000,15 +1001,17 @@ gegen Entscheide der Verwaltungsbehörden des Bundes richten sich
 nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 2 Zur Beschwerde berechtigt sind auch die betroffenen Kantone und
 
-Gemeinden.69
-3 ...70
-
+Gemeinden.70
+3 …71
 66
 67
 68
 69
 70
+71
 
+Fassung gemäss Ziff. II 2 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 (AS 1991 1034 1043; BBl 1987 III 293). Ursprünglich IV. Titel.
 Aufgehoben durch Anhang Ziff. 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -1026,9 +1029,9 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Art. 52–5371
+Art. 52–5372
 
-VI.72 Schluss- und Übergangsbestimmungen
+VI.73 Schluss- und Übergangsbestimmungen
 Art. 54
 Vollzug
 
@@ -1041,55 +1044,47 @@ Aufhebung von
 Bestimmungen
 
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, namentlich:
-das Bundesgesetz vom 3. Dezember 185073 betreffend die Heimatlosigkeit;
-das Bundesgesetz vom 25. Juni 190374 betreffend die Erwerbung des
+das Bundesgesetz vom 3. Dezember 185074 betreffend die Heimatlosigkeit;
+das Bundesgesetz vom 25. Juni 190375 betreffend die Erwerbung des
 Schweizer Bürgerrechts und den Verzicht auf dasselbe.
-Art. 56
+Art. 5676
 
-Änderung von
-Bestimmungen
-des ZGB
+…
 
-1 Artikel 120 des Zivilgesetzbuches75 wird durch folgende Ziffer 476
-ergänzt:
-...
-2 Artikel 121 des Zivilgesetzbuches erhält folgende Fassung:
-
-...
-3 Artikel 122 Absatz 1 des Zivilgesetzbuches erhält folgende Fassung:
-
-...
 Art. 5777
 Nichtrückwirkung
 
-71
+Erwerb und Verlust des Schweizer Bürgerrechts richten sich nach dem
+Recht, das bei Eintritt des massgebenden Tatbestandes in Kraft steht.
+Vorbehalten bleiben die nachfolgenden Bestimmungen.
+Art. 57a78
+
 72
 73
 74
 75
 76
 77
+78
 
 16
-
-Erwerb und Verlust des Schweizer Bürgerrechts richten sich nach dem
-Recht, das bei Eintritt des massgebenden Tatbestandes in Kraft steht.
-Vorbehalten bleiben die nachfolgenden Bestimmungen.
 
 Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
 Ursprünglich V. Titel
 [BS 1 99]
 [BS 1 101]
-SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Diese Ziff. ist heute aufgehoben.
+Aufgehoben durch Ziff. II 2 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 (AS 1991 1034 1043; BBl 1987 III 293).
+Eingefügt durch Ziff. I des BG vom 23. März 1990, (AS 1991 1034 1043;
+BBl 1987 III 293). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen schweizerischer Herkunft und Gebühren), mit Wirkung seit
+1. Jan. 2006 (AS 2005 5233 5237; BBl 2002 1911).
 
 Bürgerrechtsgesetz
 
 141.0
 
-Art. 57a78
 Art. 57b79
 Ungültigerklärung der
 Ehe einer
@@ -1130,8 +1125,11 @@ stellen, wenn es mit der Schweiz eng verbunden ist.
 2 Das Kind erwirbt das Kantons- und Gemeindebürgerrecht, das die
 
 Mutter besitzt oder zuletzt besass, und damit das Schweizer Bürgerrecht.
+3 Hat das Kind eigene Kinder, so können diese ebenfalls ein Gesuch
 
-78
+um erleichterte Einbürgerung stellen, wenn sie eng mit der Schweiz
+verbunden sind.
+4 Die Artikel 26 und 32–41 gelten sinngemäss.
 
 79
 80
@@ -1140,9 +1138,6 @@ Mutter besitzt oder zuletzt besass, und damit das Schweizer Bürgerrecht.
 82
 83
 
-Eingefügt durch Ziff. I des BG vom 23. März 1990, (AS 1991 1034 1043;
-BBl 1987 III 293). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen schweizerischer Herkunft und Gebühren), mit Wirkung seit
-1. Jan. 2006 (AS 2005 5233 5237; BBl 2002 1911).
 Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 (AS 1991 1034 1043; BBl 1987 III 293).
 Art. 3 Abs. 1 in der Fassung vom 29. Sept. 1952 lautet: «Die ausländische Frau erwirbt
@@ -1161,12 +1156,6 @@ von Personen schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006
 141.0
 
 Bürgerrecht. Niederlassung. Aufenthalt
-
-3 Hat das Kind eigene Kinder, so können diese ebenfalls ein Gesuch
-
-um erleichterte Einbürgerung stellen, wenn sie eng mit der Schweiz
-verbunden sind.
-4 Die Artikel 26 und 32–41 gelten sinngemäss.
 
 Art. 58b84
 Art. 58c85
