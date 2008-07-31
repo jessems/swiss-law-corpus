@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Loi fédérale du 18 mars 1988 sur les moyens alloués aux membres de l'Assemblée fédérale et sur les contributions allouées aux groupes (Loi sur les moyens alloués aux parlementaires, LMAP)"
 short: "LMAP"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080401-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 sur les moyens alloués aux membres de l’Assemblée
 fédérale et sur les contributions allouées aux groupes
 (Loi sur les moyens alloués aux parlementaires, LMAP)1
-du 18 mars 1988 (Etat le 1er avril 2008)
+du 18 mars 1988 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 79 et 83 de la constitution2,3
@@ -60,8 +60,8 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3629 3631; FF 2002 3715 3737). Voir toutefois l’art. 15a ci-après.
 7
-Nouveau montant selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008 (RO 2008 1217
-1218; FF 2008 117 129).
+Nouveau montant selon le ch. I de l’O de l’Ass. féd. du 20 mars 2008
+(RO 2008 1217 1218; FF 2008 117 129).
 
 1
 
@@ -88,7 +88,7 @@ Art. 3a13
 
 Contribution annuelle aux dépenses de personnel et de matériel
 
-Les députés perçoivent un montant annuel de 31 250 francs14 à titre de contribution
+Les députés perçoivent un montant annuel de 31 750 francs14 à titre de contribution
 aux dépenses de personnel et de matériel liées à l’exercice de leur mandat parlementaire.
 Art. 415
 
@@ -109,6 +109,7 @@ parlementaire.
 11
 12
 13
+
 14
 15
 16
@@ -117,17 +118,18 @@ parlementaire.
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3629 3631; FF 2002 3715 3737).
-Nouveau montant selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008 (RO 2008 1217
-1218; FF 2008 117 129).
+Nouveau montant selon le ch. I de l’O de l’Ass. féd. du 20 mars 2008
+(RO 2008 1217 1218; FF 2008 117 129).
 Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003
 (RO 2003 3661 3663; FF 2002 6597 6617).
 RS 822.11
 Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003
 (RO 2003 3661 3663; FF 2002 6597 6617).
-Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
-(RO 2002 3629 3631; FF 2002 3715 3737).
-Nouveau montant selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008 (RO 2008 1217
-1218; FF 2008 117 129).
+Introduit par le ch. I de la LF du 21 juin 2002 (RO 2002 3629; FF 2002 3715 3737).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3459 3460; FF 2008 117 129).
+Nouveau montant selon le ch. I de l’O de l’Ass. féd. du 20 mars 2008
+(RO 2008 1217 1218; FF 2008 117 129).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3629 3631; FF 2002 3715 3737).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
@@ -253,9 +255,9 @@ Indemnité spéciale
 
 ciale pour le compte du président du conseil, des bureaux ou d’une commission
 (examen de questions particulières, de dossiers volumineux, etc.).
-2 Le Bureau du conseil dont fait partie le député se prononce sur l’octroi de l’in-
+2 La Délégation administrative de l’Assemblée fédérale se prononce sur l’octroi de
 
-demnité spéciale et en fixe le montant.
+l’indemnité spéciale et en fixe le montant. 24
 Art. 11
 
 Supplément pour les présidents et les vice-présidents
@@ -265,12 +267,15 @@ annuel.
 
 22
 23
+24
 
 4
 
 RS 171.211
 Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er déc. 2003
 (RO 2003 3661 3663; FF 2002 6597 6617).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3459 3460; FF 2008 117 129).
 
 Loi sur les moyens alloués aux parlementaires
 
@@ -282,7 +287,6 @@ Contributions allouées aux groupes
 
 Les groupes reçoivent une contribution annuelle destinée à couvrir les frais de leur
 secrétariat; elle est composée d’un montant de base et d’un montant fixe par député.
-
 Art. 13
 
 Frais de représentation et rétribution d’experts
@@ -290,7 +294,7 @@ Frais de représentation et rétribution d’experts
 Les frais de représentation des conseils, des présidents des conseils et des commissions et les dépenses occasionnées par les relations avec les parlements étrangers et
 par la participation aux travaux d’organisations parlementaires internationales, ainsi
 que les frais de rétribution d’experts et d’autres personnes consultées par les commissions sont couverts par des crédits inscrits au budget.
-Art. 1424
+Art. 1425
 
 Exécution de la loi
 
@@ -310,20 +314,27 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 17 mars 197225 sur les indemnités dues aux membres des conseils
-législatifs et l’arrêté fédéral du 28 juin 197226 relatif à la loi sur les indemnités sont
+La loi fédérale du 17 mars 197226 sur les indemnités dues aux membres des conseils
+législatifs et l’arrêté fédéral du 28 juin 197227 relatif à la loi sur les indemnités sont
 abrogés.
-Art. 15a27
+Art. 15a28
 
 Dispositions transitoires relatives à l’art. 2
 
 En raison de restrictions budgétaires, l’indemnité annuelle versée aux députés au titre
 de la préparation des travaux parlementaires est réduite de 3000 francs entre 2004 et
 2007.
-24
+Art. 16
+
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Elle entre en vigueur le 1er juillet 1988.
+
 25
 26
 27
+28
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3629 3631; FF 2002 3715 3737).
@@ -335,26 +346,20 @@ Introduit par le ch. I de la LF du 19 déc. 2003, en vigueur jusqu’au 31 déc.
 5
 
 171.21
-Art. 16
 
 Assemblée fédérale
 
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Elle entre en vigueur le 1er juillet 1988.
-
-Disposition transitoire de la modification du 13 décembre 200228
-Les députés qui, conformément à l’art. 729 de la loi du 18 mars 1988 sur les moyens
-alloués aux parlementaires (version du 4 octobre 1996)30, ont droit à une contribution au titre de la prévoyance professionnelle privée, continuent de percevoir cette
+Disposition transitoire de la modification du 13 décembre 200229
+Les députés qui, conformément à l’art. 730 de la loi du 18 mars 1988 sur les moyens
+alloués aux parlementaires (version du 4 octobre 1996)31, ont droit à une contribution au titre de la prévoyance professionnelle privée, continuent de percevoir cette
 contribution jusqu’à la fin de leur activité parlementaire même après l’entrée en
 vigueur de la présente modification, pour autant qu’ils aient exercé ce mandat de
 manière ininterrompue et qu’ils aient atteint l’âge de 65 ans. Les sommes perçues
 sont assimilées à un revenu et sont à ce titre imposables.
 
-28
 29
 30
+31
 
 6
 
