@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP)"
 short: "LPP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i superstiti e l’invalidità
 831.40
 
 (LPP)
-del 25 giugno 1982 (Stato 1° gennaio 2008)
+del 25 giugno 1982 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti l’articolo 34quater della Costituzione federale1 e l’articolo 11 delle disposizioni
@@ -773,7 +773,7 @@ quale era affiliato da ultimo è tenuto ad anticipargliele. Se è stabilito qual
 Ora: 64 anni per le donne (art. 62a cpv. 2 lett. c dell’O del 18 apr. 1984 sulla previdenza
 professionale per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 –
 RS 831.441.1).
-RS 831.20
+RS 831.20. Ora: art. 28 cpv. 1 e 29 cpv. 1−3 LAI.
 Nuovo testo giusta il n. II 3 della LF del 9 ott. 1986 (2a revisione dell’AI), in vigore dal
 1° gen. 1988 (RU 1987 447 455; FF 1985 I 17).
 L’art. 2 ha ora un nuovo testo.
@@ -1491,18 +1491,13 @@ solo fino all’età del pensionamento.
 2 Se un istituto di previdenza concede prestazioni superiori a quelle minime, alla
 
 previdenza più estesa si applicano le prescrizioni concernenti:100
+1.
 
 95
 
-1.
-
 la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1),
 
-2.
-
-gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13a cpv. 8101),
-
-Nuovo testo giusta il n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+Nuovo testo giusta il n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 96
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
@@ -1510,14 +1505,14 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in
 97
 RS 831.10
 98
-Introdotto dal n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+Introdotto dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 99
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 per il cpv. 2 n. 7 a 9, 12 a 14, 16 (ad accezione dell’art. 66, cpv. 4), 17, 19 a
 23 e 26, dal 1° gen. 2005 per i cpv. 1 e 2 n. 3 a 6, 10, 11, 15, 16 (art. 66 cpv. 4), 18,
 dal 1° gen. 2006 per il cpv. 2 n. 1, 24 e 25 (RU 2004 1677 1699; FF 2000 2431).
-100 Nuovo testo giusta il n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+100 Nuovo testo giusta il n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 
 22
@@ -1525,6 +1520,10 @@ dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 831.40
 
 Legge federale
+
+2.
+
+gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13a cpv. 8101),
 
 3.
 
@@ -1574,8 +1573,6 @@ periodo, e b, 65e, 66 cpv. 4, 67 e 69),
 22. il contenzioso (art. 73 e 74),
 23. le disposizioni penali (art. 75–79),
 24. il riscatto (art. 79b),
-25. il salario assicurabile e il reddito assicurabile (art. 79c),
-
 101
 102
 103
@@ -1586,7 +1583,7 @@ L’art. 13a entra in vigore con la modifica della LAVS del 3 ott. 2003 (11a rev
 dell’AVS – FF 2003 5781).
 Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
-Introdotto dal n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+Introdotto dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 Nuovo testo giusta il n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di
 previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803 1805; FF 2005 5283 5295).
@@ -1599,6 +1596,7 @@ Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 200
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
+25. il salario assicurabile e il reddito assicurabile (art. 79c),
 25a.106 il trattamento dei dati per assegnare o verificare il numero d’assicurato
 dell’AVS (art. 85a lett. f),
 25b.107 la comunicazione dei dati per assegnare o verificare il numero
@@ -1646,8 +1644,8 @@ Amministrazione paritetica
 
 rappresentanti nell’organo supremo dell’istituto di previdenza.108
 2 L’istituto di previdenza deve garantire il buon funzionamento dell’amministrazione
-
 paritetica. Devono essere in particolare disciplinate:
+
 a.
 
 la designazione dei rappresentanti degli assicurati;
@@ -1667,13 +1665,11 @@ la procedura in caso di parità di voti.
 3 Gli assicurati designano i loro rappresentanti direttamente o mediante delegati. Se
 
 la struttura dell’istituto di previdenza, in particolare in caso di fondazioni collettive,
-non lo consente, l’autorità di vigilanza può ammettere altre forme di rappresentanza.
-La presidenza dell’organo paritetico è assunta a turno da un rappresentante dei
 106
 
-Introdotto dal n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+Introdotto dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
-107 Introdotto dal n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+107 Introdotto dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 108 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
@@ -1684,6 +1680,8 @@ dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 
 Legge federale
 
+non lo consente, l’autorità di vigilanza può ammettere altre forme di rappresentanza.
+La presidenza dell’organo paritetico è assunta a turno da un rappresentante dei
 lavoratori e dei datori di lavoro. L’organo paritetico può tuttavia disciplinare diversamente l’attribuzione della presidenza.109
 4 Se la procedura applicabile in caso di parità di voti non è ancora disciplinata, la
 
@@ -1725,7 +1723,6 @@ gestione, della contabilità e dell’investimento patrimoniale.
 1bis Le disposizioni del diritto della società anonima concernenti l’ufficio di revisione
 
 si applicano per analogia alla responsabilità dell’ufficio di controllo.113
-
 109
 110
 111
@@ -2073,8 +2070,7 @@ risultante dall’applicazione di tale legge;
 
 RS 172.021
 Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3067 3070; FF 1996 I 493 509). Vedi anche il cpv. 1 delle disp. trans. di detta
-modificazione alla fine del presente testo.
+(RU 1996 3067 3070; FF 1996 I 493 509).
 126 Nuovo testo giusta il n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1384 1387; FF 1998 4409).
 127 RS 831.42
@@ -2203,9 +2199,7 @@ Finanziamento
 
 1 Il fondo di garanzia è finanziato dagli istituti di previdenza ad esso affiliati.
 2 IL Consiglio federale disciplina i dettagli.
-3 Il Consiglio federale disciplina il finanziamento dei compiti assunti dal fondo di
 
-garanzia conformemente all’articolo 56 capoverso 1 lettera f.139
 136
 
 Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997
@@ -2220,6 +2214,9 @@ Legge federale
 
 831.40
 
+3 Il Consiglio federale disciplina il finanziamento dei compiti assunti dal fondo di
+
+garanzia conformemente all’articolo 56 capoverso 1 lettera f.139
 4 In caso di mancanza di liquidità per finanziare le prestazioni d’insolvibilità ai sensi
 
 dell’articolo 56 capoverso 1 lettere b, c e d, la Confederazione può concedere al
@@ -2247,17 +2244,16 @@ d.
 
 a effettuare le prestazioni previste nell’articolo 12.
 
-e.141 ad affiliare l’assicurazione contro la disoccupazione e ad attuare l’assicurazione obbligatoria per i beneficiari d’indennità giornaliere annunciati dall’assicurazione.142
+e.141 ad affiliare l’assicurazione contro la disoccupazione e ad attuare l’assicurazione obbligatoria per i beneficiari d’indennità giornaliere annunciati dall’assicurazione.
 2bis L’istituto collettore può emanare decisioni per adempiere i compiti di cui al
 capoverso 2 lettere a e b e all’articolo 12 capoverso 2. Tali decisioni sono parificate
 alle sentenze esecutive di cui all’articolo 80 della legge federale dell’11 aprile
-1889143 sulla esecuzione e sul fallimento.144
+1889142 sulla esecuzione e sul fallimento.143
 3 All’istituto collettore non possono essere concesse facilitazioni che falsino la con-
 
 correnza.
 4 L’istituto collettore istituisce agenzie regionali.
-5 L’istituto collettore gestisce conti di libero passaggio giusta l’articolo 4 capoverso 2 della LFLP145. Tiene una contabilità separata per quanto concerne detta attività.146
-6 L’istituto collettore non è tenuto a riprendere obblighi relativi a rendite in corso.147
+5 L’istituto collettore gestisce conti di libero passaggio giusta l’articolo 4 capoverso 2 della LFLP144. Tiene una contabilità separata per quanto concerne detta attività.145
 
 139
 140
@@ -2266,7 +2262,6 @@ correnza.
 143
 144
 145
-146
 
 Introdotto dal n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1384 1387; FF 1998 4409).
@@ -2274,7 +2269,6 @@ Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 Introdotta dall’art. 117a della LF del 25 giu. 1982 sull’assicurazione contro
 la disoccupazione, in vigore dal 1° lug. 1997 (RS 837.0).
-Vedi anche le disp. trans. della modificazione del 26 giu. 1996 alla fine del presente testo.
 RS 281.1
 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
@@ -2288,6 +2282,8 @@ Introdotto dal n. 3 dell’all. alla L sul libero passaggio del 17 dic. 1993, in
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
+6 L’istituto collettore non è tenuto a riprendere obblighi relativi a rendite in corso.146
+
 Titolo terzo: Vigilanza
 Art. 61
 
@@ -2295,10 +2291,10 @@ Autorità di vigilanza
 
 1 Ogni Cantone designa un’autorità che vigila sugli istituti di previdenza e sugli
 
-istituti dediti alla previdenza professionale, con sede sul suo territorio.148
+istituti dediti alla previdenza professionale, con sede sul suo territorio.147
 2 Il Consiglio federale determina a quali condizioni gli istituti di previdenza e gli
 
-istituti dediti alla previdenza professionale sono sottoposti alla vigilanza della Confederazione.149
+istituti dediti alla previdenza professionale sono sottoposti alla vigilanza della Confederazione.148
 3 La legislazione sulla sorveglianza in materia di assicurazioni è riservata.
 
 Art. 62
@@ -2307,13 +2303,13 @@ Compiti dell’autorità di vigilanza
 
 1 L’autorità di vigilanza veglia all’osservanza delle prescrizioni legali da parte degli
 
-istituti di previdenza e degli istituti dediti alla previdenza professionale; in particolare:150
+istituti di previdenza e degli istituti dediti alla previdenza professionale; in particolare:149
 a.
 
 verifica se le disposizioni regolamentari sono conformi alle prescrizioni
 legali;
 
-b.151 esige dagli istituti di previdenza e dagli istituti dediti alla previdenza professionale un rapporto annuale, segnatamente sulla loro attività;
+b.150 esige dagli istituti di previdenza e dagli istituti dediti alla previdenza professionale un rapporto annuale, segnatamente sulla loro attività;
 c.
 
 prende visione dei rapporti dell’organo di controllo e del perito in materia di
@@ -2323,18 +2319,18 @@ d.
 
 prende provvedimenti per eliminare i difetti accertati;
 
-e.152 giudica le controversie relative al diritto dell’assicurato di essere informato
+e.151 giudica le controversie relative al diritto dell’assicurato di essere informato
 conformemente agli articoli 65a e 86b capoverso 2; di norma, tale procedimento è gratuito per gli assicurati.
 2 Trattandosi di fondazioni, essa assume anche i compiti designati negli articoli 84
-capoverso 2, 85 e 86 del Codice civile svizzero153.
+capoverso 2, 85 e 86 del Codice civile svizzero152.
 
+146
 147
 148
 149
 150
 151
 152
-153
 
 34
 
@@ -2359,7 +2355,7 @@ Legge federale
 3 Il Consiglio federale può emanare disposizioni sull’approvazione di fusioni, scis-
 
 sioni e trasformazioni di istituti di previdenza da parte delle autorità di vigilanza,
-nonché sull’esercizio della vigilanza in caso di liquidazione e di liquidazione parziale.154
+nonché sull’esercizio della vigilanza in caso di liquidazione e di liquidazione parziale.153
 Art. 63
 
 Vigilanza sul fondo di garanzia e sull’istituto collettore
@@ -2371,9 +2367,9 @@ federazione.
 
 Consiglio federale. Il rapporto e il conto di esercizio annuali gli devono essere
 comunicati.
-3 ...155
+3 ...154
 
-Art. 63a156
+Art. 63a155
 
 Emolumenti
 
@@ -2391,7 +2387,7 @@ emolumenti per le decisioni e le prestazioni di servizi.
 2 Per gli istituti di previdenza, l’emolumento di vigilanza è calcolato sulla base della
 
 somma delle prestazioni di uscita regolamentari di tutti gli assicurati, calcolate al
-31 dicembre conformemente all’articolo 2 LFLP157; per gli istituti annessi, sulla
+31 dicembre conformemente all’articolo 2 LFLP156; per gli istituti annessi, sulla
 base del patrimonio e, se del caso, del numero di patrimoni speciali.
 3 Il Consiglio federale determina i costi di vigilanza imputabili e fissa la tariffa degli
 
@@ -2411,14 +2407,14 @@ Principio
 1 Gli istituti di previdenza devono offrire in ogni tempo garanzia di potere adempiere
 
 gli impegni assunti.
-154
+153
 
 Introdotto dal n. 10 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RS 221.301).
-155 Abrogato dal n. II della LF del 9 ott. 1987 (RU 1988 414; FF 1986 III 109).
-156 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+154 Abrogato dal n. II della LF del 9 ott. 1987 (RU 1988 414; FF 1986 III 109).
+155 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-157 RS 831.42
+156 RS 831.42
 
 35
 
@@ -2432,8 +2428,8 @@ zioni nell’ambito della presente legge possano essere effettuate quando sono e
 3 Le spese di amministrazione devono essere iscritte nel conto d’esercizio. Il Consi-
 
 glio federale emana le disposizioni relative alle spese di amministrazione e alle
-modalità di scritturazione.158
-Art. 65a159
+modalità di scritturazione.157
+Art. 65a158
 
 Trasparenza
 
@@ -2472,13 +2468,13 @@ cassa pensioni affiliata.
 
 essere garantita. Emana a tal fine disposizioni contabili e definisce le esigenze per la
 trasparenza a livello di costi e di rendimento.
-Art. 65b160
+Art. 65b159
 
 Disposizioni d’esecuzione del Consiglio federale
 
 Il Consiglio federale emana disposizioni minime concernenti la costituzione:
 
-158
+157
 
 a.
 
@@ -2494,9 +2490,9 @@ delle riserve di fluttuazione.
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
-159 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+158 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
-160 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+159 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 
 36
@@ -2505,7 +2501,7 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in
 
 Legge federale
 
-Art. 65c161
+Art. 65c160
 
 Copertura insufficiente temporanea
 
@@ -2526,7 +2522,7 @@ entro un termine adeguato.
 
 di vigilanza, il datore di lavoro, gli assicurati e i beneficiari di rendite in merito
 all’entità e alle cause di tale insufficienza e alle misure prese.
-Art. 65d162
+Art. 65d161
 
 Misure in caso di copertura insufficiente
 
@@ -2561,11 +2557,11 @@ di quelle della previdenza obbligatoria può essere prelevato soltanto in virtù
 di una pertinente disposizione regolamentare; l’importo delle rendite nel
 momento in cui sorge il diritto alla rendita rimane in ogni caso garantito.
 
-161
+160
 
 Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
-162 Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
+161 Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
 
 37
@@ -2579,7 +2575,7 @@ Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 previdenza può, durante il periodo di copertura insufficiente, ma per cinque anni al
 massimo, applicare un tasso d’interesse inferiore a quello minimo previsto nell’articolo 15 capoverso 2. La riduzione del tasso d’interesse non può essere di oltre lo
 0,5 per cento.
-Art. 65e163
+Art. 65e162
 
 Riserva dei contributi del datore di lavoro con rinuncia
 all’utilizzazione in caso di copertura insufficiente
@@ -2626,13 +2622,13 @@ zioni regolamentari dell’istituto di previdenza.
 4 Il datore di lavoro versa all’istituto di previdenza i contributi del lavoratore e i suoi
 
 propri contributi al più tardi alla fine del primo mese seguente l’anno civile o l’anno
-assicurativo per il quale i contributi sono dovuti.164
+assicurativo per il quale i contributi sono dovuti.163
 
-163
+162
 
 Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
-164 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+163 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 
 38
@@ -2662,10 +2658,10 @@ di assicurazione
 tuti di previdenza registrati secondo la presente legge devono includere nelle loro
 offerte tariffe che coprano soltanto i rischi morte e invalidità legalmente prescritti. Il
 Consiglio federale disciplina i particolari.
-2 ...165
+2 ...164
 3 Gli istituti di assicurazione devono fornire agli istituti di previdenza le indicazioni
 
-necessarie affinché questi ultimi possano garantire la trasparenza richiesta dall’articolo 65a.166
+necessarie affinché questi ultimi possano garantire la trasparenza richiesta dall’articolo 65a.165
 4 Rientrano in particolare in queste indicazioni anche:
 
 a.
@@ -2675,9 +2671,9 @@ un conteggio annuo comprensibile concernente la partecipazione alle eccedenze; i
 b.
 
 una distinta delle spese di amministrazione; il Consiglio federale emana le
-disposizioni relative alle modalità di scritturazione.167
+disposizioni relative alle modalità di scritturazione.166
 
-Art. 68a168
+Art. 68a167
 
 Partecipazione alle eccedenze risultanti dai contratti d’assicurazione
 
@@ -2691,15 +2687,15 @@ a.
 nelle casse pensioni affiliate a fondazioni collettive, la commissione di previdenza della cassa pensioni decide espressamente altrimenti e comunica
 questa decisione alla fondazione collettiva;
 
-165
+164
 
 Abrogato dal n. II 3 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
 con effetto dal 1° gen. 2006 (RS 961.01).
+165 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
 166 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
 167 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
-168 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
 
 39
@@ -2724,7 +2720,7 @@ chiusa).
 
 zare gli istituti di previdenza delle corporazioni di diritto pubblico a derogare al
 principio del bilancio in cassa chiusa.
-Art. 70169
+Art. 70168
 Art. 71
 
 Amministrazione del patrimonio
@@ -2736,7 +2732,7 @@ rischi, come pure la copertura del prevedibile fabbisogno di liquidità.
 2 L’istituto di previdenza non può costituire in pegno né gravare altrimenti i suoi
 
 diritti derivanti da un contratto collettivo di assicurazione sulla vita o da un contratto
-di riassicurazione.170
+di riassicurazione.169
 Art. 72
 
 Finanziamento dell’istituto collettore
@@ -2750,17 +2746,17 @@ del fondo di garanzia giusta l’articolo 56 capoverso 1 lettera b.
 3 Le spese che insorgono all’istituto collettore in seguito alla sua attività giusta l’arti-
 
 colo 60 capoverso 2 della presente legge nonché l’articolo 4 capoverso 2 della
-LFLP171 e che non possono essere addossate a chi le ha causate, sono a carico del
-fondo di garanzia.172
+LFLP170 e che non possono essere addossate a chi le ha causate, sono a carico del
+fondo di garanzia.171
 
-169
+168
 
 Abrogato dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), con effetto dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-170 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+169 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-171 RS 831.42
-172 Introdotto dal n. 3 dell’all. alla L sul libero passaggio del 17 dic. 1993 (RS 831.42).
+170 RS 831.42
+171 Introdotto dal n. 3 dell’all. alla L sul libero passaggio del 17 dic. 1993 (RS 831.42).
 Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3067 3070; FF 1996 I 493 509).
 
@@ -2774,14 +2770,14 @@ Parte quinta: Contenzioso e disposizioni penali
 Titolo primo: Contenzioso
 Art. 73
 
-Controversie e pretese in materia di responsabilità 173
+Controversie e pretese in materia di responsabilità 172
 
 Ogni Cantone designa un tribunale che, in ultima istanza cantonale, decide sulle
 controversie tra istituti di previdenza, datori di lavoro e aventi diritto. Tale tribunale
 è pure competente per:
 a.
 
-le controversie con gli istituti che garantiscono il mantenimento della previdenza ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 LFLP174;
+le controversie con gli istituti che garantiscono il mantenimento della previdenza ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 LFLP173;
 
 b.
 
@@ -2794,7 +2790,7 @@ le pretese fondate sulla responsabilità secondo l’articolo 52;
 
 d.
 
-il regresso di cui all’articolo 56a capoverso 1.175
+il regresso di cui all’articolo 56a capoverso 1.174
 
 2 I Cantoni prevedono una procedura semplice, spedita e di regola gratuita; il giudice
 
@@ -2802,9 +2798,9 @@ accerta d’ufficio i fatti.
 3 Il foro è nella sede o nel domicilio svizzeri del convenuto o nel luogo dell’azienda
 
 presso la quale l’assicurato fu assunto.
-4 ...176
+4 ...175
 
-Art. 74177
+Art. 74176
 
 Particolarità dei rimedi giuridici
 
@@ -2815,11 +2811,11 @@ al Tribunale amministrativo federale.
 
 e è gratuita per gli assicurati salvo che essi procedano in modo temerario o sconsiderato.
 
+172
 173
 174
 175
 176
-177
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
@@ -2838,7 +2834,7 @@ amministrativo federale (RU 2006 5599; FF 2006 7109).
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-Titolo secondo: Disposizioni penali178
+Titolo secondo: Disposizioni penali177
 Art. 75
 
 Contravvenzioni
@@ -2848,7 +2844,7 @@ chiunque si oppone a un controllo ordinato dall’autorità competente, o lo imp
 altrimenti,
 chiunque non riempie i moduli prescritti, o li riempie in modo non conforme al vero,
 è punito con l’arresto o con la multa fino 10 000 franchi se non si tratta di un delitto
-per il quale il Codice penale179 commina una pena più grave.180
+per il quale il Codice penale178 commina una pena più grave.179
 2. In casi di lieve entità, si può prescindere dal procedimento penale.
 Art. 76
 
@@ -2860,23 +2856,23 @@ chiunque, mediante indicazioni inveritiere o incomplete, oppure in altro modo, s
 sottrae all’obbligo di pagare i contributi a un istituto di previdenza o al fondo di
 garanzia,
 chiunque, nella sua qualità di datore di lavoro, deduce i contributi dal salario di un
-lavoratore e li destina a uno scopo diverso da quello per cui sono previsti,181
+lavoratore e li destina a uno scopo diverso da quello per cui sono previsti,180
 chiunque viola l’obbligo del segreto oppure, nell’applicazione della presente legge,
 abusa della sua posizione di organo o funzionario a danno di terzi o a suo vantaggio,
 chiunque, nella sua qualità di titolare o membro di un ufficio di controllo oppure di
 perito riconosciuto in materia di previdenza professionale, viola in modo grave i
 doveri secondo l’articolo 53,
 è punito con la detenzione fino a sei mesi o con la multa fino a 30 000 franchi se non
-si tratta di un delitto o di un crimine per cui il Codice penale182 commina una pena
-più grave.183
+si tratta di un delitto o di un crimine per cui il Codice penale181 commina una pena
+più grave.182
+
+177
 
 178
-
 179
 180
 181
 182
-183
 
 42
 
@@ -2920,12 +2916,12 @@ applica agli organi, ai membri degli organi, ai soci preposti alla gestione, all
 
 persone punibili secondo i capoversi 1–3 esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette
 persone e, in loro vece, condannare al pagamento della multa la persona giuridica, la
-società in nome collettivo o in accomandita o la ditta individuale.184
+società in nome collettivo o in accomandita o la ditta individuale.183
 Art. 78
 
 Procedura
 
-Il procedimento e il giudizio incombono ai Cantoni. L’articolo 258 della legge federale 15 giugno 1934185 sulla procedura penale è applicabile.
+Il procedimento e il giudizio incombono ai Cantoni. L’articolo 258 della legge federale 15 giugno 1934184 sulla procedura penale è applicabile.
 Art. 79
 
 Inosservanza di prescrizioni d’ordine
@@ -2933,19 +2929,19 @@ Inosservanza di prescrizioni d’ordine
 1 Chiunque, nonostante diffida con comminatoria della pena prevista nel presente
 
 articolo, non ottempera in tempo utile a una decisione della competente autorità di
-vigilanza è da questa punito con una multa disciplinare fino a 4000 franchi.186 Le
+vigilanza è da questa punito con una multa disciplinare fino a 4000 franchi.185 Le
 infrazioni di poca entità possono formare oggetto di ammonimento.
 2 Le decisioni in materia di multe possono essere impugnate con ricorso al Tribunale
-amministrativo federale.187
+amministrativo federale.186
 
-184
+183
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-185 RS 312.0
-186 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+184 RS 312.0
+185 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-187 Nuovo testo giusta il n. 109 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+186 Nuovo testo giusta il n. 109 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 43
@@ -2955,15 +2951,15 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Parte sesta: Entità delle prestazioni, diritto fiscale e disposizioni
-particolari188
-Titolo primo: Entità delle prestazioni189
-Art. 79a190
+particolari187
+Titolo primo: Entità delle prestazioni188
+Art. 79a189
 
 Campo d’applicazione
 
 Le disposizioni del presente titolo si applicano a tutti i rapporti di previdenza indipendentemente dal fatto che l’istituto di previdenza sia iscritto o no nel registro della
 previdenza professionale.
-Art. 79b191
+Art. 79b190
 
 Riscatto
 
@@ -2982,8 +2978,8 @@ versamenti anticipati.
 4 La limitazione di cui al capoverso 2 non si applica agli acquisti in caso di divorzio
 
 o di scioglimento giudiziale dell’unione domestica registrata secondo l’articolo 22c
-LFLP192.193
-Art. 79c194
+LFLP191.192
+Art. 79c193
 
 Salario assicurabile e reddito assicurabile
 
@@ -2991,14 +2987,14 @@ Il salario assicurabile del lavoratore o il reddito assicurabile dell’indipend
 secondo il regolamento dell’istituto di previdenza è limitato al decuplo dell’importo
 limite superiore secondo l’articolo 8 capoverso 1.
 
+187
 188
 189
-190
 
+190
 191
 192
 193
-194
 
 44
 
@@ -3021,7 +3017,7 @@ Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore
 
 Legge federale
 
-Titolo secondo: Trattamento fiscale della previdenza195
+Titolo secondo: Trattamento fiscale della previdenza194
 Art. 80
 
 Istituti di previdenza
@@ -3049,7 +3045,7 @@ Deduzione dei contributi
 1 I contributi dei datori di lavoro agli istituti di previdenza e i versamenti nelle riser-
 
 ve dei contributi del datore di lavoro, compresi quelli di cui all’articolo 65e, sono
-considerati oneri dell’azienda per quanto concerne le imposte dirette federali, cantonali e comunali.196
+considerati oneri dell’azienda per quanto concerne le imposte dirette federali, cantonali e comunali.195
 2 I contributi dei salariati e degli indipendenti agli istituti di previdenza, secondo la
 
 legge o le disposizioni regolamentari, possono essere dedotti per le imposte dirette
@@ -3057,7 +3053,7 @@ federali, cantonali e comunali.
 3 I contributi dedotti dal salario dei lavoratori assicurati devono essere indicati nel
 
 certificato di salario; gli altri contributi devono essere attestati dall’istituto di previdenza.
-Art. 81a197
+Art. 81a196
 
 Deduzione del contributo dei beneficiari di rendite
 
@@ -3065,13 +3061,13 @@ Il contributo dei beneficiari di rendite destinato a sanare la copertura insuffi
 cui all’articolo 65d capoverso 3 lettera b è deducibile dalle imposte dirette federali,
 cantonali e comunali.
 
-195
+194
 
 Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
 in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-196 Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
+195 Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
-197 Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
+196 Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
 
 45
@@ -3096,7 +3092,7 @@ Imposizione delle prestazioni
 Le prestazioni degli istituti di previdenza e delle forme previdenziali secondo gli
 articoli 80 e 82 sono imponibili totalmente come reddito per le imposte dirette
 federali, cantonali e comunali.
-Art. 83a198
+Art. 83a197
 
 Trattamento fiscale della promozione della proprietà d’abitazioni
 
@@ -3124,7 +3120,7 @@ Prima di essere esigibili, le pretese verso istituti di previdenza e forme previ
 giusta gli articoli 80 e 82 sono esenti dalle imposte dirette federali, cantonali e
 comunali.
 
-198
+197
 
 46
 
@@ -3136,7 +3132,7 @@ mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995
 
 Legge federale
 
-Titolo terzo: Disposizioni particolari199
+Titolo terzo: Disposizioni particolari198
 Art. 85
 
 Commissione federale della previdenza professionale
@@ -3147,14 +3143,14 @@ sionale, con al massimo 21 membri. Essa è composta di rappresentanti della Conf
 istituti di previdenza.
 2 La commissione dà parere al Consiglio federale sulle questioni relative all’attuazione e all’ulteriore sviluppo della previdenza professionale.
 
-Art. 85a200
+Art. 85a199
 
 Trattamento di dati personali
 
 Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne
 l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di
 particolare protezione e profili della personalità, di cui necessitano per adempiere i
-compiti conferiti loro dalla presente legge, segnatamente per:201
+compiti conferiti loro dalla presente legge, segnatamente per:200
 a.
 
 calcolare e riscuotere i contributi assicurativi;
@@ -3176,8 +3172,8 @@ e.
 
 allestire statistiche;
 
-f.202 assegnare o verificare il numero d’assicurato dell’AVS.
-Art. 85b203
+f.201 assegnare o verificare il numero d’assicurato dell’AVS.
+Art. 85b202
 
 Consultazione degli atti
 
@@ -3198,17 +3194,17 @@ c.
 
 le persone e le istituzioni che possono impugnare decisioni prese in virtù della presente legge, per i dati necessari all’esercizio di tale diritto;
 
+198
 199
-200
 
 Originario titolo secondo.
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2689; FF 2000 205).
-201 Nuovo testo giusta il n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+200 Nuovo testo giusta il n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
-202 Introdotta dal n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+201 Introdotta dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
-203 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+202 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2689; FF 2000 205).
 
 47
@@ -3231,12 +3227,12 @@ una pretesa di regresso della previdenza professionale.
 
 negativamente sulla salute della persona autorizzata a consultare gli atti, questa può
 essere tenuta a designare un medico che glieli comunichi.
-Art. 86204
+Art. 86203
 
 Obbligo del segreto
 
 Le persone incaricate di applicare la presente legge nonché di controllarne e sorvegliarne l’esecuzione devono mantenere il segreto nei confronti di terzi.
-Art. 86a205
+Art. 86a204
 
 Comunicazione di dati
 
@@ -3260,7 +3256,7 @@ accertare un crimine o un delitto;
 
 d.
 
-agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della legge federale dell’11 aprile 1889206 sulla esecuzione e sul fallimento;
+agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della legge federale dell’11 aprile 1889205 sulla esecuzione e sul fallimento;
 
 e.
 
@@ -3271,7 +3267,7 @@ materia fiscale.
 
 comunicati:
 
-204
+203
 
 a.
 
@@ -3285,9 +3281,9 @@ sia sancito da una legge federale;
 
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2689; FF 2000 205).
-205 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+204 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2689; FF 2000 205).
-206 RS 281.1
+205 RS 281.1
 
 48
 
@@ -3295,29 +3291,29 @@ Legge federale
 
 831.40
 
-bbis.207 agli organi di un’altra assicurazione sociale per assegnare o verificare il
+bbis.206 agli organi di un’altra assicurazione sociale per assegnare o verificare il
 numero d’assicurato dell’AVS;
 c.
 
-alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990208 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
+alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990207 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
 
 d.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 1992209 sulla statistica federale;
+9 ottobre 1992208 sulla statistica federale;
 
 e.
 
 alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
 
-f.210 all’ufficio AI competente per il rilevamento tempestivo conformemente
-all’articolo 3b LAI211 o nell’ambito della collaborazione interistituzionale
+f.209 all’ufficio AI competente per il rilevamento tempestivo conformemente
+all’articolo 3b LAI210 o nell’ambito della collaborazione interistituzionale
 secondo l’articolo 68bis LAI e agli istituti d’assicurazione privati secondo
 l’articolo 68bis capoverso 1 lettera b LAI.
 3 I dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito
 
 della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre
-1965212 sull’imposta preventiva.
+1965211 sull’imposta preventiva.
 4 I dati d’interesse generale in relazione all’applicazione della presente legge pos-
 
 sono essere pubblicati. L’anonimato degli assicurati è garantito.
@@ -3344,14 +3340,14 @@ della persona interessata.
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
 dispendio di lavoro.
 
+206
 207
 208
 209
 210
 211
-212
 
-Introdotta dal n. 9 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+Introdotta dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 RS 642.11
 RS 431.01
@@ -3366,7 +3362,7 @@ RS 642.21
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-Art. 86b213
+Art. 86b212
 
 Informazione degli assicurati
 
@@ -3392,10 +3388,10 @@ riserve e sul grado di copertura.
 3 Su domanda, gli istituti collettivi e comuni devono informare l’organo paritetico
 sui contributi arretrati del datore di lavoro. L’istituto di previdenza deve, di moto
 proprio, informare l’organo paritetico qualora i contributi regolamentari non siano
-ancora stati versati entro tre mesi dal termine di scadenza convenuto.214
-4 L’articolo 75 è applicabile.215
+ancora stati versati entro tre mesi dal termine di scadenza convenuto.213
+4 L’articolo 75 è applicabile.214
 
-Art. 87216
+Art. 87215
 
 Assistenza amministrativa
 
@@ -3403,6 +3399,9 @@ Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, dei
 distretti, dei circoli e dei Comuni, nonché gli organi delle altre assicurazioni sociali
 forniscono nel singolo caso gratuitamente agli organi incaricati dell’esecuzione della
 presente legge, su richiesta scritta e motivata, i dati necessari per:
+
+212
+
 a.
 
 controllare l’assoggettamento dei datori di lavoro;
@@ -3423,22 +3422,13 @@ e.
 
 intraprendere azioni di regresso contro terzi responsabili.
 
-Art. 88
-
-Previdenza professionale nell’agricoltura
-
-Il Consiglio federale può affidare alle casse cantonali di compensazione dell’AVS,
-dietro retribuzione, la riscossione dei contributi e altri compiti nell’ambito della previdenza professionale nell’agricoltura.
-
-213
-
 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 e dal 1° apr. 2004 per il cpv. 2 (RU 2004 1677 1699; FF 2000 2431).
+213 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 214 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-215 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-216 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+215 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2689; FF 2000 205).
 
 50
@@ -3447,6 +3437,7 @@ Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore
 
 Legge federale
 
+Art. 88216
 Art. 89217
 
 Parte settima:218 Relazione con il diritto europeo
@@ -3477,9 +3468,7 @@ del 21 giugno 2001222 di emendamento della Convenzione del 4 gennaio 1960
 istitutiva dell’Associazione europea di libero scambio (Accordo AELS emendato)
 concernenti la coordinazione dei sistemi di sicurezza sociale.
 
-3 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
-membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.223
-
+216
 217
 218
 
@@ -3488,8 +3477,9 @@ membri della Comunità europea», questa espressione è riferita agli Stati cui 
 221
 
 222
-223
 
+Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Abrogato dal n. 10 dell’all. della LF del 9 ott. 1992 sulla statistica federale ( RS 431.01).
 Introdotta dal n. I 7 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
@@ -3504,17 +3494,15 @@ Stati membri relativo all’estensione dell’Acc. sulla libera circolazione del
 nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
 FF 2004 5203 5863).
 RS 0.632.31
-Introdotto dall’ art. 2 n. 9 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
-Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
-FF 2004 5203 5863).
 
 51
 
 831.40
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+3 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.223
 
 Art. 89b
 
@@ -3551,6 +3539,29 @@ Calcolo delle prestazioni
 
 Le prestazioni comprese nel campo d’applicazione della presente legge sono calcolate esclusivamente secondo le disposizioni della medesima.
 
+223
+
+224
+225
+226
+227
+
+52
+
+Introdotto dall’ art. 2 n. 9 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
+RS 0.142.112.681
+RS 0.632.31
+RS 0.142.112.681
+RS 0.632.31
+
+831.40
+
+Legge federale
+
 Parte ottava:228 Disposizioni finali
 Titolo primo: Modificazione di leggi federali
 Art. 90
@@ -3564,48 +3575,7 @@ Garanzia dei diritti acquisiti
 
 La presente legge non tocca i diritti acquisiti dagli assicurati prima della sua entrata
 in vigore.
-224
-225
-226
-227
-228
-
-52
-
-RS 0.142.112.681
-RS 0.632.31
-RS 0.142.112.681
-RS 0.632.31
-Originaria parte settima.
-
-831.40
-
-Legge federale
-
-Art. 92
-
-Fondazioni di previdenza esistenti
-
-A richiesta di almeno la metà dei membri del consiglio di fondazione, le fondazioni
-di previdenza esistenti all’entrata in vigore della legge partecipano all’attuazione
-dell’assicurazione obbligatoria. A tal fine, si fanno iscrivere nel registro della previdenza professionale o trasferiscono il loro patrimonio a un istituto di previdenza
-registrato.
-Art. 93
-
-Registrazione provvisoria degli istituti di previdenza
-
-1 Gli istituti di previdenza che intendono partecipare all’attuazione dell’assicura-
-
-zione obbligatoria possono farsi iscrivere provvisoriamente nel registro della previdenza professionale durante il periodo d’introduzione della legge.
-2 Essi devono comprovare che saranno in grado di soddisfare le esigenze legali entro
-
-il termine fissato dal Consiglio federale.
-Art. 94
-
-Affiliazione provvisoria del datore di lavoro
-
-Durante il periodo d’introduzione, il datore di lavoro può affiliarsi provvisoriamente
-a un istituto di previdenza.
+Art. 92 a 94229
 Art. 95
 
 Ordinamento transitorio per gli accrediti di vecchiaia
@@ -3631,27 +3601,26 @@ Donne
 42–51
 52–62
 
-Art. 96
-
-Assicurazione facoltativa degli indipendenti
-
 7
 10
 11
 13
 
-La riserva prevista nell’articolo 45 capoverso 1 è inammissibile nei confronti dell’indipendente, assicuratosi facoltativamente nell’anno successivo all’entrata in vigore
-della legge.
-Art. 96a229
+Art. 96230
+Art. 96a231
 
-Rendite secondo il diritto anteriore
-
-Le presenti disposizioni non si applicano alle rendite di vecchiaia, per superstiti e di
-invalidità il cui diritto è sorto prima dell’entrata in vigore dell’articolo 79a.
+228
 229
 
-Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+Originaria parte settima.
+Abrogati dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+230 Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+231 Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998
+(RU 1999 2374; FF 1999 3). Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437
+3453; FF 2007 5575).
 
 53
 
@@ -3671,13 +3640,11 @@ tuazione della previdenza professionale.
 
 blicazione di informazioni utili ai fini del controllo dell’applicazione e della valutazione degli effetti della presente legge. In particolare vanno analizzati l’organizzazione e il finanziamento degli istituti di previdenza, le prestazioni e i rispettivi
 beneficiari nonché il contributo della previdenza professionale al mantenimento del
-tenore di vita usuale.230
-2 I Cantoni emanano le disposizioni esecutive. Sino alla loro emanazione, i governi
-
-cantonali possono prevedere un disciplinamento provvisorio.
+tenore di vita usuale.232
+2 I Cantoni emanano le disposizioni esecutive. ...233
 3 I Cantoni comunicano le loro disposizioni esecutive al Dipartimento federale del-
 
-l’interno.231
+l’interno.234
 Art. 98
 
 Entrata in vigore
@@ -3703,39 +3670,31 @@ decorrono o divengono esigibili entro quindici anni dall’entrata in vigore
 dell’articolo 83 e poggiano su un rapporto di previdenza già esistente al
 momento dell’entrata in vigore.
 
-Data dell’entrata in vigore: 232 1° gennaio 1985
+Data dell’entrata in vigore: 235 1° gennaio 1985
 Art. 54, 55, 61, 63, 64, 97: 1° luglio 1983
 Art. 48, 93: 1° gennaio 1984
 Art. 60: 1° luglio 1984
 Art. 81 cpv. 2 e 3, 82, 83: 1° gennaio 1987
-230
+232
 
 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-231 Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti
+233 Per. abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+234 Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
 (RU 1991 362 369; FF 1988 II 1149).
-232 Art. 1 dell’O del 29 giu. 1983 (RS 831.401).
+235 Art. 1 dell’O del 29 giu. 1983 [RU 1983 827].
 
 54
 
-Legge federale
-
 831.40
 
-Disposizioni transitorie della modifica del 21 giugno 1996233
-1 Il fondo di garanzia fornisce le prestazioni in base all’articolo 56 capoverso 1 lettera c nel caso di istituti di previdenza divenuti insolvibili, purché al momento dell’entrata in vigore della presente modifica legislativa la procedura di liquidazione
-non si sia già conclusa con decisione passata in giudicato. Esso fornisce inoltre le
-prestazioni in base all’articolo 56 capoverso 1 lettera c in relazione con l’articolo 56
-capoverso 3, quando l’insolvenza deriva da una procedura di fallimento o da una
-procedura analoga nei confronti del datore di lavoro, avviata dopo l’entrata in vigore
-della presente modifica legislativa.
-2 Il fondo di garanzia indennizza l’istituto collettore per le spese insorte a contare dal
-1° gennaio 1995 in seguito alla sua attività giusta l’articolo 60 capoverso 2 e che non
-gli sono state altrimenti rimborsate.
+Legge federale
 
+Disposizioni transitorie della modifica del 21 giugno 1996236
 Disposizioni transitorie della modifica del 3 ottobre 2003
-(1a revisione della LPP)234
+(1a revisione della LPP)237
 a. Rendite di vecchiaia, per i superstiti e d’invalidità in corso
 1 Per quanto concerne l’aliquota di conversione delle rendite di vecchiaia, per i
 
@@ -3760,9 +3719,6 @@ riduce l’aliquota fino a raggiungere il 6,8 per cento.
 l’aliquota minima di conversione potrà essere diversa per classe di età.
 3 Per le rendite d’invalidità il Consiglio federale disciplina:
 
-233
-234
-
 a.
 
 il calcolo degli accrediti di vecchiaia e del salario coordinato per gli anni
@@ -3772,18 +3728,9 @@ b.
 
 l’aliquota minima di conversione.
 
-RU 1996 3067; FF 1996 I 493 509
-RU 2004 1677; FF 2000 2431
-
-55
-
-831.40
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 c. Accrediti di vecchiaia
 Per il calcolo degli accrediti di vecchiaia, l’aliquota del 18 per cento è applicabile
-per le seguenti età di pensionamento delle donne235:
+per le seguenti età di pensionamento delle donne238:
 Anni dopo l’entrata in vigore
 
 Età di pensionamento della donna
@@ -3796,9 +3743,24 @@ da 6
 64
 65
 
+236
+
+RU 1996 3067. Abrogate dal n. II 41 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
+(RU 2008 3437 3453; FF 2007 5575).
+237 RU 2004 1677; FF 2000 2431
+238 Ora: 64 anni (art. 62a cpv. 2 lett. b dell’O del 18 apr. 1984 sulla previdenza professionale
+per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 – RS 831.441.1).
+
+55
+
+831.40
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 d. Lacune nella copertura
 Entro cinque anni dall’entrata in vigore della presente modifica, il fondo di garanzia
-colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP236, la
+colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP239, la
 lacuna di copertura che risulti dall’applicazione della presente modifica e che non
 possa essere colmata in altro modo a causa delle struttura finanziaria particolare dell’istituto di previdenza.
 e. Coordinamento con l’11a revisione dell’AVS
@@ -3813,27 +3775,28 @@ sono rette dal diritto anteriore.
 2 Per un periodo di due anni dall’entrata in vigore della presente modifica le rendite
 
 d’invalidità saranno fondate sul diritto che era in vigore secondo l’articolo 24 nel
-tenore del 25 giugno 1982237.
+tenore del 25 giugno 1982240.
 3 Se il grado d’invalidità diminuisce con la revisione di una rendita in corso, a
 
 quest’ultima è applicabile il diritto anteriore.
 4 I tre quarti di rendita d’invalidità saranno introdotti soltanto dopo l’entrata in
 
-vigore della 4a revisione della LAI del 21 marzo 2003238.
+vigore della 4a revisione della LAI del 21 marzo 2003241.
 5 Le rendite sorte dopo due anni dall’entrata in vigore della presente modifica e che
 
 sono ancora rendite intere sulla base del capoverso 4 saranno trasformate in tre
 quarti di rendita al momento dell’entrata in vigore della 4a revisione della LAI se vi
 sarà trasformazione in tre quarti di rendita anche nell’assicurazione invalidità.
-235
 
-Ora: 64 anni (art. 62a cpv. 2 lett. b dell’O del 18 apr. 1984 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 – RS 831.441.1).
-236 RS 831.42
-237 RU 1983 797
-238 RS 831.20
+239
+240
+241
 
 56
+
+RS 831.42
+RU 1983 797
+RS 831.20
 
 Legge federale
 
@@ -3841,35 +3804,35 @@ Legge federale
 Allegato
 
 Modifica di leggi federali
-1. Codice civile svizzero239
-Art. 89bis cpv. 4 e 6240
+1. Codice civile svizzero242
+Art. 89bis cpv. 4 e 6243
 ...
 
-2. Codice delle obbligazioni241
+2. Codice delle obbligazioni244
 Art. 331 cpv. 3
 ...
-Art. 331a cpv. 3bis 242
+Art. 331a cpv. 3bis 245
 ...
-Art. 331b cpv. 3bis 243
+Art. 331b cpv. 3bis 246
 ...
-Art. 331c cpv. 1244
+Art. 331c cpv. 1247
 ...
 Art. 339d cpv. 1
 ...
-Art. 342 cpv. 1 lett. a245
+Art. 342 cpv. 1 lett. a248
 ...
 
-239
-240
-241
 242
 243
 244
 245
+246
+247
+248
 
-RS 210
+RS 210. Le modifiche qui appresso sono inserite nel codice menzionato.
 Questo art. ha ora un nuovo testo.
-RS 220. Le modifiche qui appresso sono state inserite nel codice menzionato.
+RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
 Questo art. ha ora un nuovo testo.
 Questo art. ha ora un nuovo testo.
 Questo art. ha ora un nuovo testo.
@@ -3881,17 +3844,17 @@ Questo art. ha ora un nuovo testo.
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-3. Legge federale del 2 aprile 1908246 sul contratto d’assicurazione
+3. Legge federale del 2 aprile 1908249 sul contratto d’assicurazione
 Art. 46 cpv. 1
 ...
 
-4. Legge federale dell’11 aprile 1889247 sulla esecuzione e sul fallimento
-Art. 92 n. 13248
+4. Legge federale dell’11 aprile 1889250 sulla esecuzione e sul fallimento
+Art. 92 n. 13251
 ...
 
-5. Legge federale del 20 dicembre 1946249 sull’assicurazione
+5. Legge federale del 20 dicembre 1946252 sull’assicurazione
 per la vecchiaia e per i superstiti
-Art. 43quinquies 250
+Art. 43quinquies 253
 Abrogato
 Art. 49
 La locuzione «dagli istituti di assicurazione riconosciuti» è soppressa.
@@ -3902,11 +3865,11 @@ Abrogati
 Art. 109 cpv. 1
 Il termine «riconosciuti» è soppresso.
 
-246
-247
-248
 249
 250
+251
+252
+253
 
 58
 
@@ -3920,33 +3883,31 @@ Legge federale
 
 831.40
 
-6. Legge federale del 19 giugno 1959251 sull’assicurazione
+6. Legge federale del 19 giugno 1959254 sull’assicurazione
 per l’invalidità
-Art. 68252
+Art. 68255
 Abrogato
 
-7. Legge federale del 19 marzo 1965253 su prestazioni complementari
+7. Legge federale del 19 marzo 1965256 su prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità
-Art. 3 cpv. 4 lett. d254
+Art. 3 cpv. 4 lett. d
 
-8. Legge federale del 20 marzo 1981255 sull’assicurazione contro gli
+8. Legge federale del 20 marzo 1981257 sull’assicurazione contro gli
 infortuni
-Art. 40256
+Art. 40258
 ...
 
-251
-252
-253
 254
 255
 256
 
 RS 831.20
 Questo art. ha ora un nuovo testo.
-RS 831.30
-Questo art. ha ora un nuovo testo.
-RS 832.20
-Questo art. è ora abrogato.
+[RU 1965 535, 1972 2314 n. III, 1974 1589 n. II, 1978 n. II 2, 1985 2017, 1986 699, 1996
+2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all.
+n. 4, 2006 979 art. 2 n. 8, 2007 5259 all. n. 8. RU 2007 6055 art. 35]
+257 RS 832.20
+258 Questo art. è ora abrogato.
 
 59
 
