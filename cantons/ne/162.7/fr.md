@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.7"
 title: "Loi instituant un Conseil de la magistrature"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63277/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/63278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12061"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Loi
 instituant un Conseil de la magistrature (LCM)
+
+Etat au
+er
+1 août 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 83 de la Constitution de la République et Canton de Neuchâtel (Cst.
@@ -375,8 +379,8 @@ Dispositions transitoires et finales
 Section 1: Dispositions transitoires
 Première élection
 
-Art. 33 1A l'entrée en vigueur de la loi, les membres du Conseil sont désignés
-pour la fin de la période de fonction des autorités judiciaires.
+Art. 333) 1A l'entrée en vigueur de la loi, les membres du Conseil sont
+désignés pour la fin de la législature.
 2
 
 Il n’est pas tenu compte de cette période de fonction dans l’application de
@@ -417,6 +421,10 @@ Il pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 14 novembre 2007.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2008.
 
+3)
+
+Teneur selon L du 28 mai 2008 (FO 2008 N° 29)
+
 5
 
 162.7
@@ -427,29 +435,27 @@ Modification du droit en vigueur
 Le droit en vigueur est modifié comme suit:
 1. Loi sur la haute surveillance de la gestion du Tribunal cantonal et
 l'exercice des autres compétences du Grand Conseil en matière
-judiciaire (loi sur la haute surveillance, LHS), du 27 janvier 20043)
-Titre4)
-Article premier, al. 2, let. a5)
-Titre précédant l’article 56)
+judiciaire (loi sur la haute surveillance, LHS), du 27 janvier 20044)
+Titre5)
+Article premier, al. 2, let. a6)
+Titre précédant l’article 57)
 CHAPITRE 2
-Art. 5, al. 1 à 37)
+Art. 5, al. 1 à 38)
 Art. 6
 Abrogé
 Art. 7
 Abrogé
-Art. 8, al. 18)
+Art. 8, al. 19)
 Art. 9
 Abrogé
-Art. 109)
-Art. 11, al. 310)
-Art. 20a (nouveau)11)
-Art. 21, note marginale, al. 212)
+Art. 1010)
+Art. 11, al. 311)
+Art. 20a (nouveau)12)
+Art. 21, note marginale, al. 213)
 
-3)
+4)
 
 RSN 151.110
-Texte inséré dans ladite L
-5)
 Texte inséré dans ladite L
 6)
 Texte inséré dans ladite L
@@ -465,27 +471,27 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 12)
 Texte inséré dans ladite L
-4)
+13)
+Texte inséré dans ladite L
+5)
 
 6
 
 162.7
-2. Loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197913)
-CHAPITRE 314)
-Art. 30a (nouveau)15)
-Art. 3616)
-Art. 3717)
+2. Loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197914)
+CHAPITRE 315)
+Art. 30a (nouveau)16)
+Art. 3617)
+Art. 3718)
 Art. 38
 Abrogé
 Art. 39
 Abrogé
-Art. 40, al. 318)
+Art. 40, al. 319)
 
-13)
+14)
 
 RSN 161.1
-Texte inséré dans ladite L
-15)
 Texte inséré dans ladite L
 16)
 Texte inséré dans ladite L
@@ -493,6 +499,8 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 18)
 Texte inséré dans ladite L
-14)
+19)
+Texte inséré dans ladite L
+15)
 
 7
