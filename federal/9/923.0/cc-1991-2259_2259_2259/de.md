@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)"
 short: "BGF"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 923.0
 
 (BGF)1
-vom 21. Juni 1991 (Stand am 1. Januar 2008)
+vom 21. Juni 1991 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24sexies und 25 der Bundesverfassung2,3
@@ -683,11 +683,7 @@ Art. 1 Abs. 3
 3. Das Bundesrechtspflegegesetz vom 16. Dezember 194327 wird wie folgt geändert:
 Art. 99 Bst. d
 ...
-Art. 28
-
-Übergangsbestimmung
-
-Kann die kantonale Gesetzgebung nicht bis zum Inkrafttreten dieses Gesetzes angepasst werden, so erlässt die Kantonsregierung vorläufig die nötigen Vorschriften.
+Art. 2828
 Art. 29
 
 Referendum und Inkrafttreten
@@ -699,6 +695,8 @@ Referendum und Inkrafttreten
 26
 
 27
+
+28
 
 10
 
@@ -729,6 +727,8 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
 AS 2006 1205 Art. 131 Abs. 1]
+Aufgehoben durch Ziff. II 51 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 Bundesgesetz
 
@@ -737,9 +737,9 @@ Bundesgesetz
 3 Artikel 6 tritt nach dem unbenützten Ablauf der Referendumsfrist oder mit der
 
 Gutheissung des Gesetzes durch das Volk in Kraft.
-Datum des Inkrafttretens: 1. Januar 199428
+Datum des Inkrafttretens: 1. Januar 199429
 
-28
+29
 
 BRB vom 1. Okt. 1991 (AS 1991 2268).
 
