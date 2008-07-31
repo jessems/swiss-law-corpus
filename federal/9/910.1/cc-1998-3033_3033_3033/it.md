@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr)"
 short: "LAgr"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agricoltura
 910.1
 
 (Legge sull’agricoltura, LAgr)
-del 29 aprile 1998 (Stato 1° gennaio 2008)
+del 29 aprile 1998 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 31octies, 32 e 64bis della Costituzione federale1;2
@@ -4424,17 +4424,7 @@ Art. 187a221
 Disposizioni transitorie concernenti l’abrogazione della legge
 sui cereali
 
-1 I mulini commerciali ancora riconosciuti il 1° gennaio 2001 sono tenuti a ritirare,
-
-fino al 15 settembre 2001, tutti i cereali indigeni provenienti dalle scorte libere della
-Confederazione, proporzionalmente alla loro macinazione. L’obbligo di ritiro si basa
-sulla quantità di cereali panificabili indigeni ed esteri (eccettuato il grano duro)
-trasformati nell’anno cerealicolo 2000/2001. Se non si trovano nel mulino, i cereali
-sono forniti franco stazione del mulino.
-2 I prezzi di vendita dei cereali indigeni da ritirare sono fissati dal Consiglio federale
-secondo le classi di qualità convenute con gli attori sul mercato. A tale proposito,
-esso si basa sul prezzo di costo dei cereali stranieri di qualità equivalente e sui prezzi
-di mercato previsti per il raccolto indigeno del 2001.
+1 e 2 ...222
 3 L’obbligo di fornire garanzie è mantenuto fino al conteggio finale con il mulino.
 4 L’Ufficio sbriga gli affari connessi con l’abrogazione dell’attuale disciplinamento
 
@@ -4444,7 +4434,7 @@ uffici. Emana le decisioni in relazione all’abrogazione.
 
 contingentamento dello smercio di farina panificabile per fornire informazioni e
 spiegazioni sul pane quale alimento di base sano e importante.
-Art. 187b222
+Art. 187b223
 
 Disposizioni transitorie relative alla modifica
 del 20 giugno 2003
@@ -4463,13 +4453,22 @@ contingentamento 2006.
 
 delle specie bovina, senza muscoli di manzo preparati, e ovina sono assegnate nella
 misura del 10 per cento negli anni di contingentamento 2005 e 2006 secondo il
+numero di animali acquistati all’asta sui mercati pubblici sorvegliati. Le restanti
+quote di contingente sono assegnate in base al numero di macellazioni ispezionate di
+animali del Paese, sempreché non siano messe all’asta conformemente al capoverso 1.
+4 Le quote di contingente doganale per le carni koscher e halal sono messe all’asta a
+
+partire dall’anno di contingentamento 2005.
+
 220
 221
 
 Questa L è abrogata dal 1° lug. 2001.
 Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui
 cereali, in vigore dal 1° lug. 2001 (RU 2001 1539 1541; FF 1999 8173).
-222 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+222 Abrogati dal n. II 49 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+223 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
 
 64
@@ -4478,15 +4477,9 @@ cereali, in vigore dal 1° lug. 2001 (RU 2001 1539 1541; FF 1999 8173).
 
 Legge federale
 
-numero di animali acquistati all’asta sui mercati pubblici sorvegliati. Le restanti
-quote di contingente sono assegnate in base al numero di macellazioni ispezionate di
-animali del Paese, sempreché non siano messe all’asta conformemente al capoverso 1.
-4 Le quote di contingente doganale per le carni koscher e halal sono messe all’asta a
-
-partire dall’anno di contingentamento 2005.
 5 L’articolo 138 entra in vigore soltanto con l’entrata in vigore della legge del
 
-13 dicembre 2002223 sulla formazione professionale.
+13 dicembre 2002224 sulla formazione professionale.
 6 L’articolo 139 rimane in vigore sino all’entrata in vigore della legge del 13 dicem-
 
 bre 2002 sulla formazione professionale.
@@ -4494,9 +4487,9 @@ bre 2002 sulla formazione professionale.
 
 ganizzazione del mercato lattiero e delle misure collaterali dopo l’abolizione del
 contingentamento lattiero.
-8 ...224
+8 ...225
 
-Art. 187c225
+Art. 187c226
 
 Disposizioni transitorie relative alla modifica del 22 giugno 2007
 
@@ -4512,24 +4505,24 @@ Capitolo 3: Referendum ed entrata in vigore
 Art. 188
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
-3 Gli articoli 40–42 si applicano fino al 31 dicembre 2008.226
+3 Gli articoli 40–42 si applicano fino al 31 dicembre 2008.227
 
-Data dell’entrata in vigore: 227 1° gennaio 1999
+Data dell’entrata in vigore: 228 1° gennaio 1999
 Art. 28 a 45 e lett. l-n dell’all.: 1° maggio 1999
 Art. 160 cpv. 7 e n. 7 dell’all: 1° agosto 1999
 
-223
 224
+225
 
 RS 412.10
 Introdotto dal n. I 15 della LF del 19 dic. 2003 sul programma di sgravio 2003
 (RU 2004 1633; FF 2003 4857). Abrogato dal n. I della LF del 22 giu. 2007, con effetto
 dal 1° gen. 2008 (RU 2007 6095 6107; FF 2006 5815).
-225 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
+226 Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6095 6107; FF 2006 5815).
-226 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
+227 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6095 6107; FF 2006 5815).
-227 DCF del 7 dic. 1998 (RU 1998 3082).
+228 DCF del 7 dic. 1998 (RU 1998 3082).
 
 65
 
@@ -4543,61 +4536,61 @@ Abrogazione e modifica del diritto vigente
 Diritto previgente: abrogazione
 Sono abrogati:
 
-228
 229
 230
-
 231
+
 232
 233
 234
 235
 236
+237
 
 66
 
 a.
 
-il decreto federale del 20 giugno 1939228 che accorda un sussidio ai Cantoni
+il decreto federale del 20 giugno 1939229 che accorda un sussidio ai Cantoni
 di Svitto e di Glarona per la costruzione della strada del Pragel tra Hintertal
 e Vorauen;
 
 b.
 
-il decreto federale del 25 settembre 1941229 che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
+il decreto federale del 25 settembre 1941230 che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
 
 c.
 
-la legge sull’agricoltura del 3 ottobre 1951230; è fatto salvo l’articolo 187
+la legge sull’agricoltura del 3 ottobre 1951231; è fatto salvo l’articolo 187
 capoverso 7 della presente legge;
 
 d.
 
-la legge federale del 14 dicembre 1979231 istituente contributi per la gestione
+la legge federale del 14 dicembre 1979232 istituente contributi per la gestione
 del suolo agricolo in condizioni difficili;
 
 e.
 
-il decreto federale del 28 marzo 1952232 che assegna sussidi per i lavori di
+il decreto federale del 28 marzo 1952233 che assegna sussidi per i lavori di
 bonifica fondiaria resi necessari dalle devastazioni cagionate dalle forze
 della natura;
 
 f.
 
-la legge federale del 23 marzo 1962233 sui crediti agricoli di investimento e
+la legge federale del 23 marzo 1962234 sui crediti agricoli di investimento e
 gli aiuti per la conduzione aziendale agricola;
 
 g.
 
-il decreto sullo zucchero del 23 giugno 1989234;
+il decreto sullo zucchero del 23 giugno 1989235;
 
 h.
 
-il decreto federale del 19 giugno 1992235 sulla viticoltura;
+il decreto federale del 19 giugno 1992236 sulla viticoltura;
 
 i.
 
-la legge federale del 15 giugno 1962236 sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
+la legge federale del 15 giugno 1962237 sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
 
 [CS 4 1068]
 [CS 4 1017]
@@ -4622,41 +4615,41 @@ Legge federale
 
 k.
 
-la legge federale del 28 giugno 1974237 sui contributi ai tenutari di bestiame
+la legge federale del 28 giugno 1974238 sui contributi ai tenutari di bestiame
 nella regione di montagna e nella zona prealpina collinare;
 
 l.
 
-il decreto del 29 settembre 1953238 sullo statuto del latte;
+il decreto del 29 settembre 1953239 sullo statuto del latte;
 
-m. il decreto federale del 16 dicembre 1988239 sull’economia lattiera;
+m. il decreto federale del 16 dicembre 1988240 sull’economia lattiera;
 n.
 
-il disciplinamento del mercato caseario del 27 giugno 1969240;
+il disciplinamento del mercato caseario del 27 giugno 1969241;
 
 o.
 
-la legge federale del 21 dicembre 1960241 sui prezzi delle merci protette e la
+la legge federale del 21 dicembre 1960242 sui prezzi delle merci protette e la
 cassa di compensazione dei prezzi delle uova e dei prodotti di uova.
 
 Modifica del diritto vigente
-1. La legge federale del 20 dicembre 1968242 sulla procedura
+1. La legge federale del 20 dicembre 1968243 sulla procedura
 amministrativa è modificata come segue:
 Art. 71 d lett. h
 ...
 
-2. La legge federale del 16 dicembre 1943243 sull’organizzazione
+2. La legge federale del 16 dicembre 1943244 sull’organizzazione
 giudiziaria è modificata come segue:
 Art. 100 cpv. 1 lett. m n. 2
 ...
 
-237
 238
 239
 240
 241
 242
 243
+244
 
 [RU 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 all. n. 30, 1992 2104 II 2,
 1997 1190 II 3]
@@ -4685,33 +4678,33 @@ all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 47
 
 Agricoltura
 
-3. La legge sulla tariffa delle dogane del 9 ottobre 1986244
+3. La legge sulla tariffa delle dogane del 9 ottobre 1986245
 è modificata come segue:
 Art. 4 cpv. 3 lett. c
 ...
 Art. 10 cpv. 3 e 4
 ...
 
-4. La legge 21 giugno 1932245 sull’alcool è modificata come segue:
+4. La legge 21 giugno 1932246 sull’alcool è modificata come segue:
 Art. 24 a 24quater
 Abrogati
 
-5. La legge 9 ottobre 1992246 sulle derrate alimentari è modificata
+5. La legge 9 ottobre 1992247 sulle derrate alimentari è modificata
 come segue:
 Art. 9 lett. a
 ...
 
-6. La legge federale del 24 gennaio 1991247 sulla protezione delle acque
+6. La legge federale del 24 gennaio 1991248 sulla protezione delle acque
 è modificata come segue:
 Art. 62a
 ...
 Art. 67 secondo per.
 ...
 
-244
 245
 246
 247
+248
 
 68
 
@@ -4724,14 +4717,14 @@ Legge federale
 
 910.1
 
-7. La legge federale del 21 marzo 1969248 sul commercio dei veleni
+7. La legge federale del 21 marzo 1969249 sul commercio dei veleni
 è modificata come segue:
 Art. 3a
 ...
 Art. 32 n. 1, nuovo comma tra il comma 2 e il comma 3
 ...
 
-248
+249
 
 [RU 1972 4360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
 1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. ch. 4. RU 2004 4763 all. n. I].
