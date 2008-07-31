@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/127841/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/127847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -99,6 +99,7 @@ e
 2 Das Generalsekretariat und die Ämter gliedern sich je nach Bedarf in Stäbe, Abteilungen,
 
 Unterabteilungen und Dienststellen.
+
 3 Für die folgenden Sachgebiete werden dezentralisierte Zweigstellen der Zentralverwaltung gebildet:
 
 a
@@ -450,51 +451,57 @@ und der Technologie,
 
 b
 
-des Tourismus wie der Förderung der touristischen Infrastruktur und Regelung touristischer
-Berufe,
+der wirtschaftlichen Aussenbeziehungen und des Vollzugs von wirtschaftspolizeilichen
+Vorschriften im Zusammenhang mit dem Ausland, [Fassung vom 14. 5. 2008]
 
 c
 
-der Marktaufsicht im allgemeinen Gewerberecht, namentlich in den Bereichen Ladenöffnung,
-Konsumkredit, Messwesen, Preisbekanntgabe und Gastgewerbe,
+des Tourismus wie der Förderung der touristischen Infrastruktur und Regelung touristischer
+Berufe, [Die Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
 
 d
 
-der Wohnbau- und Eigentumsförderung, [Fassung vom 21. 2. 2001]
+der Marktaufsicht im allgemeinen Gewerberecht, namentlich in den Bereichen Ladenöffnung,
+Konsumkredit, Messwesen, Preisbekanntgabe und Gastgewerbe, [Die Buchstaben c bis k
+entsprechen den bisherigen Buchstaben b bis i]
 
 e
+
+der Wohnbau- und Eigentumsförderung, [Die Buchstaben c bis k entsprechen den bisherigen
+Buchstaben b bis i]
+
+f
 
 des Arbeitsmarktes wie Zulassung ausländischer Erwerbstätiger, Vollzug der flankierenden
 Massnahmen zur Personenfreizügigkeit, Bewilligung zur Arbeitsvermittlung und zum
 Personalverleih, Bekämpfung der Schwarzarbeit, Aufsicht über die Einigungsämter sowie Vollzug
 der eidgenössischen Arbeitslosenversicherung und der ergänzenden kantonalen Massnahmen,
-[Fassung vom 22. 10. 2003]
-
-f
-
-des Vollzugs der Vorschriften zur Reinhaltung der Luft und des Schutzes vor nichtionisierenden
-Strahlen sowie der Bereiche Lärmschutz und Störfallvorsorge bei Industrie- und
-Gewerbebetrieben,
+[Die Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
 
 g
 
-der Arbeitsaufsicht wie Vollzug des Arbeitsrechts, Sicherheit und Gesundheit am Arbeitsplatz,
-Sicherheit von technischen Einrichtungen und Geräten sowie Heimarbeit, [Fassung vom 22. 10.
-2003]
+des Vollzugs der Vorschriften zur Reinhaltung der Luft und des Schutzes vor nichtionisierenden
+Strahlen sowie der Bereiche Lärmschutz und Störfallvorsorge bei Industrie- und
+Gewerbebetrieben, [Die Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
 
 h
 
-der Statistik und Beobachtung der Entwicklungen in seinem Zuständigkeitsbereich, [Fassung vom
-22. 10. 2003]
+der Arbeitsaufsicht wie Vollzug des Arbeitsrechts, Sicherheit und Gesundheit am Arbeitsplatz,
+Sicherheit von technischen Einrichtungen und Geräten sowie Heimarbeit, [Die Buchstaben c bis k
+entsprechen den bisherigen Buchstaben b bis i]
 
 i
 
+der Statistik und Beobachtung der Entwicklungen in seinem Zuständigkeitsbereich, [Die
+Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
+
+k
+
 des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren
-Querschnittsaufgaben in seinem Zuständigkeitsbereich.
+Querschnittsaufgaben in seinem Zuständigkeitsbereich. [Die Buchstaben c bis k entsprechen den
+bisherigen Buchstaben b bis i]
 
-2 Dem Amt für Berner Wirtschaft ist die Geschäftsstelle der Gesellschaft zur Förderung der bernischen
-
-Wirtschaft administrativ angegliedert.
+2 ... [Aufgehoben am 14. 5. 2008]
 3 Das Amt für Berner Wirtschaft führt die Regionalen Arbeitsvermittlungszentren (RAV), die Logistikstelle
 
 für arbeitsmarktliche Massnahmen (LAM), die kantonale Arbeitslosenkasse und das
@@ -542,6 +549,7 @@ Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 Anhang I:
+(Artikel 2) [Fassung vom 8. 11. 2006]
 
 Anhang II
 18.10.1995 V
@@ -557,6 +565,7 @@ BAG 97–104, in Kraft am 1. 1. 1998
 BAG 00–85, in Kraft am 1. 12. 2000
 21.2.2001 V
 BAG 01–25, in Kraft am 1. 5. 2001
+
 Übergangsbestimmung
 Geschäfte, für welche vor dem 1. Januar 2001 Beiträge gestützt auf das Bundesgesetz vom 20. März
 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten [SR 844] zugesprochen wurden,
@@ -566,7 +575,9 @@ BAG 03–31, in Kraft am 1. 5. 2003
 22.10.2003 V
 BAG 03–97, in Kraft am 1. 1. 2004
 27.10.2004 V
-
 Kantonale Verordnung über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
 8.11.2006 V
 BAG 07–8, in Kraft am 1. 2. 2007
+14.5.2008 V
+über die Organisation und die Aufgaben der Polizei- und Militärdirektion, BAG 08–60 (II.), in Kraft am 1. 8.
+2008
