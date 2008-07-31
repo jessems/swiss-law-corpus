@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)"
 short: "WEG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Wohnbau- und Eigentumsförderungsgesetz
 843
 
 (WEG)1
-vom 4. Oktober 1974 (Stand am 13. Juni 2006)
+vom 4. Oktober 1974 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34sexies der Bundesverfassung2,3
@@ -857,21 +857,21 @@ ist.
 3 Das Bundesamt stimmt die Vollzugstätigkeit des Bundes und der Kantone aufein-
 
 ander ab.
-Art. 55
+Art. 5523
+Art. 56
 
-Eidgenössische Wohnbaukommission
+Zuständigkeit und Verfahren bei der Kredithilfe
 
-1 Als beratendes Organ des Bundes für Fragen des Wohnungswesens besteht die
+1 Gesuche
 
-Eidgenössische Wohnbaukommission.
-2 Die Kommission überwacht die Auswirkungen dieses Gesetzes, beobachtet die
-
-Entwicklung des Wohnungsmarktes und unterbreitet dem Bundesrat und den zuständigen Departementen Vorschläge für Gesetzesänderungen und für die Vollzugstätigkeit.
+um Kredithilfe sind dem Bundesamt einzureichen. Dieses trifft nach
+Abklärung der Voraussetzungen und der finanziellen Möglichkeiten eine Verfügung.
 
 19
 20
 21
 22
+23
 
 Sollte «Verpflichtungskrediten» heissen (siehe die französische und italienische Fassung
 dieses Abs.).
@@ -881,26 +881,14 @@ Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000
 (AS 2000 618 619; BBl 1999 3330).
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000
 (AS 2000 618 619; BBl 1999 3330).
+Aufgehoben durch Ziff. II 47 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 15
 
 843
 
 Wohnverhältnisse
-
-3 Der Kommission gehören 15–21 vom Bundesrat gewählte Mitglieder aus Kreisen
-
-der Kantone, Wirtschaft, Wissenschaft, Mieter und Vermieter an.
-4 Das Sekretariat der Kommission wird durch das Bundesamt geführt.
-
-Art. 56
-
-Zuständigkeit und Verfahren bei der Kredithilfe
-
-1 Gesuche
-
-um Kredithilfe sind dem Bundesamt einzureichen. Dieses trifft nach
-Abklärung der Voraussetzungen und der finanziellen Möglichkeiten eine Verfügung.
 
 2 Die zur Verwirklichung der Kreditzusicherung vom Bund mit den Gesuchstellern
 
@@ -938,25 +926,29 @@ Rechtsanspruch auf Bundeshilfe
 
 Ein Rechtsanspruch auf Bundeshilfe entsteht erst mit der rechtskräftigen Verfügung
 über ihre Zusicherung.
-Art. 5923
+Art. 5924
 Art. 60
 
 Ergänzendes Recht
 
 Soweit dieses Gesetz oder die gestützt darauf zu erlassenden Ausführungsvorschriften Rechtsfragen hinsichtlich der Ordnung der vom Bund mit Gesuchstellern und
-Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfand23
+Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfandbestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des
+Zivilrechts (ZGB25 und OR26) Anwendung.
+
+24
+25
+26
 
 16
 
 Aufgehoben durch Anhang Ziff. 117 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+SR 210
+SR 220
 
 Wohnbau- und Eigentumsförderungsgesetz
 
 843
-
-bestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des
-Zivilrechts (ZGB24 und OR25) Anwendung.
 
 6. Teil: Schlussbestimmungen
 Art. 61
@@ -983,9 +975,9 @@ Personen, Organe oder Vertreter von Unternehmen.
 
 rung oder Ausrichtung von Bundeshilfe ablehnen oder bereits erbrachte Leistungen
 zurückfordern.
-4 Artikel 292 des Strafgesetzbuches26 bleibt vorbehalten.
+4 Artikel 292 des Strafgesetzbuches27 bleibt vorbehalten.
 
-Art. 62a27
+Art. 62a28
 
 Datenbearbeitung
 
@@ -1002,13 +994,15 @@ gegeben werden.
 
 Abrufverfahren zugänglich gemacht werden.
 
-24
-25
-26
-27
+4 Der Bundesrat regelt insbesondere den Betrieb des Informationssystems, die Ver-
 
-SR 210
-SR 220
+antwortung für die Datenbearbeitung, die Kategorien der zu erfassenden Daten
+sowie deren Aufbewahrungsdauer, die Zugriffs- und Bearbeitungsberechtigung und
+die Datensicherheit.
+
+27
+28
+
 SR 311.0
 Eingefügt durch Ziff. VII 2 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
@@ -1020,11 +1014,6 @@ Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kra
 
 Wohnverhältnisse
 
-4 Der Bundesrat regelt insbesondere den Betrieb des Informationssystems, die Ver-
-
-antwortung für die Datenbearbeitung, die Kategorien der zu erfassenden Daten
-sowie deren Aufbewahrungsdauer, die Zugriffs- und Bearbeitungsberechtigung und
-die Datensicherheit.
 Art. 63
 
 Irreführung
@@ -1060,19 +1049,25 @@ Art. 65
 1 Die Bundeshilfe nach diesem Gesetz kann auf Gesuch hin auch für begonnene oder
 
 ausgeführte Wohnbauten gewährt werden, an die seit dem 1. Januar 1972 Beiträge
-und Leistungen nach dem Bundesgesetz vom 19. März 196528 über Massnahmen zur
+und Leistungen nach dem Bundesgesetz vom 19. März 196529 über Massnahmen zur
 Förderung des Wohnungsbaues zugesichert wurden.
 2 Das gleiche gilt für Wohnbauvorhaben, an die auf Grund des genannten Gesetzes
 
 Bundeshilfe zugesichert wurde.
-3 Bis zum Inkrafttreten des Raumplanungsgesetzes vom 22. Juni 197929 gewährt der
+3 Bis zum Inkrafttreten des Raumplanungsgesetzes vom 22. Juni 197930 gewährt der
 
 Bund auf Grund dieses Gesetzes Beiträge an die Kosten der Landesplanung und der
 Regional- und Ortsplanungen, soweit sie der Förderung einer auf längere Sicht
 zweckmässigen Besiedlung dienen.
-28
+4 Solange die Kantone über Mittel zur Förderung des Wohnungsbaues nach dem
 
+Bundesgesetz vom 19. März 1965 verfügen, längstens jedoch bis 31. Dezember
+1976, kann Bundeshilfe auf Grund jenes Gesetzes zugesichert werden. Zu diesem
+Zweck werden für Beiträge nach Artikel 7 Absätze 1–3 und Artikel 9 Absatz 3 des
+genannten Gesetzes weitere 50 Millionen Franken zur Verfügung gestellt.
 29
+
+30
 
 18
 
@@ -1084,12 +1079,6 @@ Wohnbau- und Eigentumsförderungsgesetz
 
 843
 
-4 Solange die Kantone über Mittel zur Förderung des Wohnungsbaues nach dem
-
-Bundesgesetz vom 19. März 1965 verfügen, längstens jedoch bis 31. Dezember
-1976, kann Bundeshilfe auf Grund jenes Gesetzes zugesichert werden. Zu diesem
-Zweck werden für Beiträge nach Artikel 7 Absätze 1–330 und Artikel 9 Absatz 3 des
-genannten Gesetzes weitere 50 Millionen Franken zur Verfügung gestellt.
 5 Mit Inkrafttreten des Wohnraumförderungsgesetzes vom 21. März 200331 wird
 Bundeshilfe nur noch nach neuem Recht zugesichert.32
 
@@ -1114,13 +1103,11 @@ Referendum und Inkrafttreten
 
 Datum des Inkrafttretens: 1. Januar 197534
 
-30
 31
 32
 33
 34
 
-Abs. 3 ist aufgehoben.
 SR 842
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003
 (AS 2003 3098 3099; BBl 2002 2829).
