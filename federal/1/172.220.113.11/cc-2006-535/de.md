@@ -4,8 +4,8 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/535"
 title: "Verordnung vom 12. Dezember 2005 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20060101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das wissenschaftliche Personal
 der Eidgenössischen Technischen Hochschule Zürich
-vom 12. Dezember 2005 (Stand am 29. August 2006)
+vom 12. Dezember 2005 (Stand am 1. August 2008)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Zürich,
 gestützt auf Artikel 3 Absatz 1 der Personalverordnung ETH-Bereich
@@ -113,8 +113,7 @@ Lohn
 
 a.
 
-Doktorandinnen und Doktoranden: fixe Ansätze im 1. bis 3. Jahr
-(Anhang B);
+Doktorandinnen und Doktoranden: fixe Ansätze im 1. bis 3. Jahr (Anhang B);
 
 b.
 
@@ -197,25 +196,28 @@ ben in Vorbereitung, Organisation und Durchführung von Forschungsprojekten im
 Verantwortungsbereich der oder des Vorgesetzten wahr. Sie übernehmen zudem
 administrative und infrastrukturelle Aufgaben und sie verfügen über eine anerkannte
 akademische Ausstrahlung im nationalen und internationalen Umfeld.
+5 Das wissenschaftliche Personal ist verantwortlich für die wenn immer rechtlich
+mögliche Abgabe ihrer wissenschaftlichen Publikationen gemäss der Open-AccessPolicy der ETH Zürich an den hochschuleigenen Dokumentenserver (Selbstarchivierung).3
+
+3
+
+Eingefügt durch Ziff. I der V der Schulleitung vom 1. Juli 2008, in Kraft seit 1. Aug.
+2008 (AS 2008 4297).
+
+3
+
+172.220.113.11
 Art. 10
 
+Bundespersonal
+
 Selbständige wissenschaftliche Tätigkeit und Weiterbildung
-(Art. 15 Abs. 1 ETH-Gesetz vom 4. Okt. 19913)
+(Art. 15 Abs. 1 ETH-Gesetz vom 4. Okt. 19914)
 
 1 Die Assistentinnen und Assistenten gemäss Artikel 5 Absätze 2–4 können Doktor-
 
 oder Habilitationsarbeiten ausführen, an wissenschaftlichen Projekten mitarbeiten
 und an Veranstaltungen der universitären Weiterbildung teilnehmen.
-3
-
-SR 414.110
-
-3
-
-172.220.113.11
-
-Bundespersonal
-
 2 Sie vereinbaren ihre selbständige wissenschaftliche Tätigkeit und ihre Weiterbil-
 
 dung mit ihrer oder ihrem Vorgesetzten.
@@ -274,14 +276,21 @@ Berufserfahrung angestellt werden.
 
 schaftlichen Mitarbeiterinnen und Mitarbeitern gelten die Artikel 4 und 9 dieser
 Verordnung sinngemäss.
+4
+
+4
+
+SR 414.110
+
+Wissenschaftliches Personal der ETH Zürich
+
 Art. 13
+
+172.220.113.11
 
 Lohn
 
 Der Lohn wird wie folgt festgesetzt:
-
-4
-
 a.
 
 wissenschaftliche Assistenz I: fixe Ansätze im 1. bis 3. Jahr (Anhang B);
@@ -290,11 +299,7 @@ b.
 
 wissenschaftliche Assistenz II: fixe Ansätze im 1. bis 3. Jahr (Anhang B);
 
-Wissenschaftliches Personal der ETH Zürich
-
 c.
-
-172.220.113.11
 
 wissenschaftliche Mitarbeitende I: individueller Lohn unter Berücksichtigung der nutzbaren Erfahrung gemäss Artikel 27 PVO-ETH mit jährlicher
 Anpassung aufgrund der Leistungsbeurteilung.
@@ -350,6 +355,12 @@ die Senior Scientists I und II.
 3 Die Senior Scientists II sind Personen, die zusätzlich zur Qualifikation gemäss
 
 Absatz 1:
+5
+
+172.220.113.11
+
+Bundespersonal
+
 a.
 
 international anerkannt sind und gemäss internationalem Massstab für eine
@@ -358,12 +369,8 @@ Professur in Frage kommen; oder
 b.
 
 Titularprofessorin oder Titularprofessor der ETH Zürich sind.
-5
 
-172.220.113.11
 Art. 17
-
-Bundespersonal
 
 Funktionszuordnung und Aufgaben
 
@@ -388,7 +395,7 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 4. Dezember 20014 über das wissenschaftliche Personal der
+Die Verordnung vom 4. Dezember 20015 über das wissenschaftliche Personal der
 Eidgenössischen Technischen Hochschule Zürich wird aufgehoben.
 Art. 20
 
@@ -396,7 +403,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-4
+5
 
 6
 
@@ -409,8 +416,8 @@ Wiss. Mitarbeiter/-in
 
 7
 
-5
 6
+7
 
 Höhere wiss. Mitarbeitende
 Höhere wiss. Mitarbeitende
@@ -457,9 +464,9 @@ Assistent/-in
 
 Wiss. Gruppenleitung
 
-Funktionsraster ETH-Bereich6
+Funktionsraster ETH-Bereich7
 
-ETHZ-ETHL-Verordnung5
+ETHZ-ETHL-Verordnung6
 
 Funktionsbezeichnungen
 
@@ -548,8 +555,8 @@ Code
 12
 13
 
-Code als VorgeFunktionsstufe
-setzter/Vorgesetzte
+Code als Vorgesetz- Funktionsstufe
+ter/Vorgesetzte
 
 172.220.113.11
 
