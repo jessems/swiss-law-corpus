@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080701-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er juillet 2008)
+du 9 novembre 2001 (Etat le 1er août 2008)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -33,13 +33,9 @@ Pharmacopée
 Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
-Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, Supplément
-6.1 à la Pharmacopoea Europaea de mars 20077 et Supplément 6.2 à la
-Pharmacopoea Europaea de mars 20077;
-
-b.
-
-Pharmacopoea Helvetica, 10e édition (Ph. Helv. 10), de mai 20068 et supplément 10.1 à la Pharmacopoea Helvetica de juin 20078.
+Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, supplément
+6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la Pharmacopoea Europaea de mars 20077 et la modification urgente des monographies Heparinum calcicum et Heparinum natricum à la Pharmacopoea
+Europaea de juillet 20088;
 
 RO 2001 3008
 1
@@ -57,8 +53,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RS 812.212.24).
 6
-Nouvelle teneur selon le ch. I de l’O de l’institut du 15 fév. 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 783).
+Nouvelle teneur selon le ch. I de l’O de l’institut du 7 juillet 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3229).
 7
 Original publié par le Conseil de l’Europe. On peut obtenir l’édition originale française
 à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par l’O du
@@ -67,16 +63,19 @@ de la version allemande, les épreuves des textes en langue allemande peuvent ê
 obtenues auprès de la division Pharmacopée de Swissmedic, Institut suisse des produits
 thérapeutiques.
 8
-Publiée par Swissmedic, Institut suisse des produits thérapeutiques; on peut l’obtenir
-à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées
-par l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
+Les textes intégraux peuvent être obtenus auprès de la division Pharmacopée de Swissmedic, Institut suisse des produits thérapeutiques, ou téléchargés à l’adresse
+http://www.swissmedic.ch
 
 1
 
 812.214.11
-Art. 1a9
+b.
 
 Substances thérapeutiques
+
+Pharmacopoea Helvetica, 10e édition (Ph. Helv. 10), de mai 20069 et supplément 10.1 à la Pharmacopoea Helvetica de juin 20079.
+
+Art. 1a10
 
 Pharmacopées reconnues
 
@@ -90,8 +89,13 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 9
 
+10
+
 2
 
+Publiée par Swissmedic, Institut suisse des produits thérapeutiques; on peut l’obtenir
+à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées
+par l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RS 812.212.24).
@@ -99,45 +103,45 @@ complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 Edition de la pharmacopée et reconnaissance d'autres pharmacopées
 
 812.214.11
-Annexe10
+Annexe11
 (art. 1a)
 
 Pharmacopées reconnues
 Les ouvrages suivants sont reconnus au titre de pharmacopées ou parties d’entre
 elles spécialement délimitées:
 
-10
-
 11
 
 12
+
 13
+14
 
 a.
 
 de l’Allemagne: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche
 Ausgabe, publié par le deutsches Bundesministerium für Gesundheit und
-Soziale Sicherheit11;
+Soziale Sicherheit12;
 
 b.
 
 de la France: Pharmacopée Française, 10e édition (Ph.F) d’octobre 2005,
-Edition Collection Afssaps; partie «Monographies de souches pour préparations homéopathiques»12;
+Edition Collection Afssaps; partie «Monographies de souches pour préparations homéopathiques»13;
 
 c.
 
 de Grande-Bretagne: British Homoeopathic Pharmacopoeia 1999
 (B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés
-de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1213.
+de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1214.
 
 Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RS 812.212.24).
 Cette pharmacopée peut être commandée auprès du Deutschen Apotheker Verlag
 Stuttgart à l’adresse http://www.dav-buchhandlung.de ou auprès de Govi-Verlag –
-Pharmazeutischer Verlag GmbH Eschborn à l’adresse http://www.govi.de.
+Pharmazeutischer Verlag GmbH Eschborn à l’adresse http://www.govi.de
 Cette pharmacopée peut être commandée auprès de Le moniteur des pharmacies et des
-laboratoires à l’adresse http://www.moniteurpharmacies.com/librairie.
+laboratoires à l’adresse http://www.moniteurpharmacies.com/librairie
 Cette pharmacopée peut être commandée auprès de la British Association of
 Homoeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham,
 Rutland LE157JE, Grande-Bretagne sous le code ISBN 0-9521708-1-7.
