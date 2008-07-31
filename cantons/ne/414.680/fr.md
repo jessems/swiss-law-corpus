@@ -1,105 +1,68 @@
 ---
 jurisdiction: "NE"
 number: "414.680"
-title: "Arrêté fixant les émoluments perçus par le département de l'instruction publique pour l'établissement de documents relatifs à la formation professionnelle"
+title: "Arrêté fixant les émoluments perçus par le Département de l'éducation, de la culture et des sports pour l'établissement de documents et de l'offre de prestations relatifs à la formation professionnelle"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53479/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/53480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10062"
 format: "pdf"
 ---
 
 414.680
-30
-novembre
-1992
+2
+juin
+2008
 
 Arrêté
-fixant les émoluments perçus par le département
-de l'instruction publique pour l'établissement de
-documents relatifs à la formation professionnelle
-
-Etat au
-24 mai 2006
+fixant les émoluments perçus par le
+Département de l'éducation, de la culture et des sports
+pour l'établissement de documents et de l'offre de
+prestations relatifs à la formation professionnelle
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
-vu la loi sur la formation professionnelle (LC), du 23 juin 19812);
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+vu la loi sur la formation professionnelle (LFP), du 22 février 20052);
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation, de la culture et des sports,
 arrête:
 
-Article premier3) 1Le service de la formation professionnelle perçoit les
-émoluments suivants:
+Article premier Le service de la formation professionnelle et des lycées
+perçoit les émoluments suivants:
 Fr.
-
-a) enregistrement ou notification d'un contrat d'apprentissage
-
-80.–
-
-b) enregistrement d'un avenant au contrat d'apprentissage ................
-
-20.–
-
-c) inscription à l'examen de fin d'apprentissage (cas prévu par la loi
-fédérale sur la formation professionnelle, article 41) .......................
-
-250.–
-
-d) inscription à l'examen de fin d'apprentissage (cas prévu par la loi
-fédérale sur la formation professionnelle, article 44) .......................
-
-125.–
-
-e) établissement de duplicata (certificat fédéral de capacité et
-attestation de notes de fin d'apprentissage) ....................................
-
-40.–
-
-f) remise d'épreuves d'examens finals ................................................
+a) inscription à l'examen de fin d'apprentissage (cas prévu par
+l'ordonnance fédérale sur la formation professionnelle3), article 39) .. 250.–
+b) inscription à l'examen de fin d'apprentissage (cas prévu par
+l'ordonnance fédérale sur la formation professionnelle, article 39) .... 125.–
+c) établissement de duplicata (certificat fédéral de capacité et
+attestation de notes de fin d'apprentissage) ...................................... 100.–
+d) remise d'épreuves d'examens finals ..................................................
 
 50.–
 
-g) état nominatif des maîtres d'apprentissage
-– liste par profession ......................................................................
-– liste complète ..............................................................................
+e) listes diverses à l'heure ...................................................................... 120.–
+f) taxe d'auditeur à la période ................................................................
 
-20.–
-150.–
+6.–
 
-2
-
-Ces émoluments comprennent les centimes additionnels prévus par la loi
-concernant les mesures destinées à améliorer la situation financière de l'Etat,
-du 9 février 19354).
 Art. 2 Le présent arrêté abroge l'arrêté fixant les émoluments perçus par le
-département de l'instruction publique pour l'établissement de documents
-relatifs à la formation professionnelle, du 25 novembre 19815).
-
-RLN XVI 628
-1)
-RSN 152.150
-2)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-4)
-RLN I 630; abrogée par L du 24 juin 1996 (FO 1996 No 49)
-5)
-RLN VIII 112
-
-1
-
-414.680
-Art. 36) 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'exécution du présent arrêté qui entrera en vigueur le 1er janvier 1993.
+Département de l'instruction publique pour l'établissement de documents
+relatifs à la formation professionnelle, du 30 novembre 19924).
+Art. 3 1Le Département de l'éducation, de la culture et des sports est chargé
+de l'exécution du présent arrêté qui entrera en vigueur le 1er août 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
+FO 2008 No 29
+1)
+RSN 152.150
+2)
+RSN 414.10
+3)
+RS 412.101
+4)
+RLN XVI 628
 
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1
