@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110757/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/110758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -277,11 +277,12 @@ conformément au registre des habitants des communes.
 compensation des charges ou édicte les instructions nécessaires à l'intention des services compétents des
 autres Directions.
 Art. 24
-Traitements du corps enseignant [Teneur du 25. 9. 2005] des jardins d'enfants et de l'école obligatoire
-1 Les coûts déterminants pour la compensation des charges conformément à l'article 24, 1er alinéa de la
+Traitements du corps enseignant à l’école enfantine et à l’école obligatoire [Teneur du 29. 1. 2008]
+1 Les coûts déterminants pour la compensation des charges conformément à l’article 24, alinéa 1 de la loi
 
-loi du 20 janvier 1993 sur le statut du corps enseignant [Teneur du 25. 9. 2005] (LSE) [RSB 430.250] sont
-financés à hauteur de 25 à 35 pour cent par l'ensemble des communes.
+du 20 janvier 1993 sur le statut du corps enseignant (LSE) [RSB 430.250] et à l’article 14e, alinéa 1 de la
+loi du 19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210] sont financés à hauteur de 25 à 35 pour
+cent par l’ensemble des communes. [Teneur du 29. 1. 2008]
 2 La part de chaque commune est déterminée
 
 a
@@ -330,6 +331,7 @@ Transports publics
 aux mesures tarifaires et aux transports touristiques conformément aux articles 4, 5, 6, 8 et 9 de la loi du
 16 septembre 1993 sur les transports publics [RSB 762.4] sont financées pour un tiers par l'ensemble des
 communes.
+
 2 La part de chaque commune est déterminée pour deux tiers en fonction de l'offre de transports publics
 
 et pour un tiers en fonction de la population résidante.
@@ -936,3 +938,5 @@ en vigueur dès le 1. 1. 2008
 28.11.2006 Li
 ROB 07–85 (II.); L portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI); en vigueur dès le
 1. 1. 2008
+29.1.2008 L
+ROB 08–75 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2008
