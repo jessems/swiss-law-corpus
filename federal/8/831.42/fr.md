@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Loi sur le libre passage, LFLP)"
 short: "LFLP"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20071201-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnelle vieillesse, survivants et invalidité
 831.42
 
 (Loi sur le libre passage, LFLP)
-du 17 décembre 1993 (Etat le 1er décembre 2007)
+du 17 décembre 1993 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34quater et 64 de la constitution1,2
@@ -219,10 +219,10 @@ Art. 8
 
 Décompte et information
 
-1 En cas de libre passage, l’institution de prévoyance doit établir à l’assuré un
+1 En cas de libre passage, l’institution de prévoyance doit établir à l’assuré un dé-
 
-décompte de la prestation de sortie. Ce décompte doit comprendre les indications sur
-le calcul de la prestation de sortie, et mentionner le montant minimum (art. 17) et le
+compte de la prestation de sortie. Ce décompte doit comprendre les indications sur le
+calcul de la prestation de sortie, et mentionner le montant minimum (art. 17) et le
 montant de l’avoir de vieillesse (art. 15 LPP13).
 2 L’institution de prévoyance doit indiquer à l’assuré toutes les possibilités législa-
 
@@ -698,9 +698,7 @@ Obligation d’annoncer
 1 Les institutions de prévoyance et les institutions qui gèrent des comptes ou polices
 
 de libre passage doivent maintenir un contact périodique avec leurs assurés.
-2 Si elles ne peuvent établir ces contacts, elles doivent l’annoncer à la Centrale du
 
-2e pilier.
 32
 33
 34
@@ -735,6 +733,9 @@ Voir aussi les disp. fin. mod. 18.12.1998, à la fin de la présente loi.
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
+2 Si elles ne peuvent établir ces contacts, elles doivent l’annoncer à la Centrale du
+
+2e pilier.
 3 En lieu et place, elles peuvent transmettre périodiquement à la Centrale du 2e pilier
 
 les données de tous les assurés.
@@ -868,8 +869,8 @@ depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 RS 831.40
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2693; FF 2000 219).
-Nouvelle teneur selon le ch. 10 de l'annexe à la LF du 23 juin 2006 ((Nouveau numéro
-d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 23 juin 2006 ((Nouveau numéro
+d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 RS 831.40
 Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
@@ -994,6 +995,13 @@ de la CE, en Islande, en Norvège et au Liechtenstein
 
 l’art. 5, al. 1, let a, qu’il a acquis selon l’art. 15 LPP60, au moment de sa sortie de
 l’institution de prévoyance:
+
+56
+57
+58
+59
+60
+
 a.
 
 s’il continue à être obligatoirement assuré contre les risques vieillesse, décès
@@ -1008,22 +1016,11 @@ c.
 
 s’il réside au Liechtenstein.
 
-2 L’al. 1, let. a, entre en vigueur cinq ans après la date de l’entrée en vigueur de
-
-l’accord sur la libre circulation des personnes61.
-56
-57
-58
-59
-60
-61
-
 RS 0.142.112.681
 RS 0.632.31
 RS 0.142.112.681
 RS 0.632.31
 RS 831.40
-RS 0.142.112.681
 
 15
 
@@ -1031,6 +1028,9 @@ RS 0.142.112.681
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
+2 L’al. 1, let. a, entre en vigueur cinq ans après la date de l’entrée en vigueur de
+
+l’accord sur la libre circulation des personnes61.
 3 L’al. 1, let. b, entre en vigueur cinq ans après la date de l’entrée en vigueur de la
 
 convention AELE révisée62.
@@ -1062,12 +1062,8 @@ Dispositions transitoires
 1 Les prestations d’entrée et de sortie sont déterminées selon le droit en vigueur au
 
 moment de l’entrée dans une institution de prévoyance ou de la sortie d’une institution.
-2 Les contrats et règlements doivent être adaptés formellement au plus tard cinq ans
+2 et 3 ...65
 
-après l’entrée en vigueur de la présente loi.
-3 Les découverts techniques résultant de l’adoption de la présente loi doivent être
-
-assainis au plus tard dix ans après l’entrée en vigueur de cette loi.
 Art. 28
 
 Référendum et entrée en vigueur
@@ -1075,44 +1071,49 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199565
+Date de l’entrée en vigueur: 1er janvier 199566
 
+61
 62
 63
 64
 65
+66
 
 16
 
+RS 0.142.112.681
 RS 0.632.31
 Anciennement Section 8.
 Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+Abrogés par le ch. II 42 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 3 oct. 1994 (RO 1994 2394).
 
 Loi sur le libre passage
 
 831.42
 
-Dispositions finales de la modification du 18 décembre 199866
+Dispositions finales de la modification du 18 décembre 199867
 Les art. 24a et 24b s’appliquent également aux institutions qui gèrent des avoirs de
 prévoyance ou de libre passage générés avant l’entrée en vigueur de la présente
-modification de la loi du 17 décembre 199367 sur le libre passage.
+modification de la loi du 17 décembre 199368 sur le libre passage.
 
-Dispositions finales de la modification du 14 décembre 200168
+Dispositions finales de la modification du 14 décembre 200169
 1 L’art. 5a, let. a et b, ch. 1, entre en vigueur cinq ans après l’entrée en vigueur de
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part,
-la Communauté européenne et ses Etats membres sur la libre circulation des personnes69.
+la Communauté européenne et ses Etats membres sur la libre circulation des personnes70.
 2 L’art. 5a, let. a et b, ch. 2, entre en vigueur cinq ans après l’entrée en vigueur de
 
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange70.
+l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange71.
 
-66
 67
 68
 69
 70
+71
 
 RO 1999 1384; FF 1998 4873
 RS 831.42
@@ -1129,12 +1130,12 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 Annexe
 
 Modifications du droit en vigueur
-1. Le code civil71 est modifié comme suit:
-Art. 89bis, al. 472
+1. Le code civil72 est modifié comme suit:
+Art. 89bis, al. 473
 ...
 
-2. Le code des obligations73 est modifié comme suit:
-Art. 331, titre marginal, al. 1, 3 et 4
+2. Le code des obligations74 est modifié comme suit:
+Art. 331, titre marginal, al. 1, 3 (ne concernent que le texte allemand) et 4
 ...
 Art. 331a
 ...
@@ -1147,9 +1148,9 @@ Art. 361, al. 1
 Art. 362, al. 1
 ...
 
-71
 72
 73
+74
 
 18
 
@@ -1162,38 +1163,41 @@ Loi sur le libre passage
 831.42
 
 3. La loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité74 est modifiée comme suit:
-Art. 5, al. 2, deuxième phrase75
+vieillesse, survivants et invalidité75 est modifiée comme suit:
+Art. 5, al. 2, deuxième phrase76
 ...
 Art. 10, al. 3, première phrase
 ...
-Art. 15, al. 1, let. b
+Art. 15, al. 1, let. b77
 ...
 Art. 27
 ...
 Art. 28 à 30
 Abrogés
-Art. 5676, al. 1, let. c et d
+Art. 5678, al. 1, let. c et d
 ...
-Art. 59, al. 277
+Art. 59, al. 279
 ...
 Art. 60, al. 5
 ...
-Art. 70, al. 3
+Art. 70, al. 380
 ...
-Art. 72, al. 378
+Art. 72, al. 381
 ...
-
-74
 75
 76
 77
 78
+79
+80
+81
 
 RS 831.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 Cette disposition a actuellement une nouvelle teneur.
 Cette disposition a actuellement une nouvelle teneur.
 Cette disposition a actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+Cette disposition est abrogée.
 Cette disposition a actuellement une nouvelle teneur.
 
 19

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP)"
 short: "LFLP"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20071201-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.42
 
 (Legge sul libero passaggio)
-del 17 dicembre 1993 (Stato 1° dicembre 2007)
+del 17 dicembre 1993 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34quater e 64 della Costituzione federale1;2
@@ -1024,12 +1024,8 @@ Disposizioni transitorie
 1 Le prestazioni d’entrata e d’uscita sono fissate in base al diritto vigente al momen-
 
 to dell’affiliazione ad un istituto di previdenza o dell’uscita da un istituto.
-2 I contratti e i regolamenti devono essere adattati nella forma al più tardi entro cin-
+2 e 3 ...64
 
-que anni dall’entrata in vigore della presente legge.
-3 I disavanzi tecnici che si producono quale conseguenza della presente legge devo-
-
-no essere colmati al più tardi entro dieci anni della sua entrata in vigore.
 Art. 28
 
 Referendum ed entrata in vigore
@@ -1037,20 +1033,20 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199564
+Data dell’entrata in vigore: 1° gennaio 199565
 
-Disposizione finale della modifica del 18 dicembre 199865
-Gli articoli 24a e 24b della legge del 17 dicembre 199366 sul libero passaggio si
+Disposizione finale della modifica del 18 dicembre 199866
+Gli articoli 24a e 24b della legge del 17 dicembre 199367 sul libero passaggio si
 applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o
 di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
 
-Disposizioni finali della modifica del 14 dicembre 2001 67
+Disposizioni finali della modifica del 14 dicembre 2001 68
 1 L’articolo 5a lettere a e b numero 1 entra in vigore 5 anni dopo l’entrata in vigore
-dell’Accordo del 21 giugno 199968 tra la Comunità europea e i suoi Stati membri, da
+dell’Accordo del 21 giugno 199969 tra la Comunità europea e i suoi Stati membri, da
 una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle
 persone.
 2 L’articolo 5a lettere a e b numero 2 entra in vigore 5 anni dopo l’entrata in vigore
-dell’Accordo del 21 giugno 200169 di emendamento della Convenzione istitutiva
+dell’Accordo del 21 giugno 200170 di emendamento della Convenzione istitutiva
 dell’Associazione europea di libero scambio.
 
 63
@@ -1060,11 +1056,14 @@ dell’Associazione europea di libero scambio.
 67
 68
 69
+70
 
 16
 
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118 1142; FF 1996 I 1).
+Abrogati dal n. II 42 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 3 ott. 1994 (RU 1994 2394).
 RU 1999 1384
 RS 831.42
@@ -1078,11 +1077,11 @@ Libero passaggio – LF
 Allegato
 
 Modifica del diritto vigente
-1. Il Codice civile70 è modificato come segue:
-Art. 89bis cpv. 471
+1. Il Codice civile71 è modificato come segue:
+Art. 89bis cpv. 472
 ...
 
-2. Il Codice delle obbligazioni72 è modificato come segue:
+2. Il Codice delle obbligazioni73 è modificato come segue:
 Art. 331, marginale, cpv. 1, 3 e 4
 Non concerne il testo italiano.
 Art. 331a
@@ -1096,9 +1095,9 @@ Art. 361 cpv. 1
 Art. 362 cpv. 1
 ...
 
-70
 71
 72
+73
 
 RS 210
 Questo disp. è ora abrogata.
@@ -1110,38 +1109,40 @@ RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
 
 Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
-3. La legge federale del 25 giugno 198273 sulla previdenza professionale
+3. La legge federale del 25 giugno 198274 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità è modificata come segue:
-Art. 5 cpv. 2 secondo periodo74
+Art. 5 cpv. 2 secondo periodo75
 ...
 Art. 10 cpv. 3 primo periodo
 ...
-Art. 15 cpv. 1 lett. b
+Art. 15 cpv. 1 lett. b76
 ...
 Art. 27
 ...
 Art. 28–30
 Abrogati
-Art. 56 cpv. 1 lett. c e d75
+Art. 56 cpv. 1 lett. c e d77
 ...
-Art. 59 cpv. 276
+Art. 59 cpv. 278
 ...
 Art. 60 cpv. 5
 ...
 Art. 70 cpv. 3
 ...
-Art. 72 cpv. 377
+Art. 72 cpv. 379
 ...
 
-73
 74
 75
 76
 77
+78
+79
 
 18
 
 RS 831.40. Le modifiche qui appresso sono inserite nella L menzionata.
+Questa disp. ha ora un nuovo testo.
 Questa disp. ha ora un nuovo testo.
 Questa disp. ha ora un nuovo testo.
 Questa disp. ha ora un nuovo testo.
