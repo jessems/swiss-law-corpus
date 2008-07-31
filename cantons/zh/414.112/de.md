@@ -3,466 +3,446 @@ jurisdiction: "ZH"
 number: "414.112"
 title: "Personalverordnung der Zürcher Fachhochschule"
 lang: "de"
-version: "2001-12-01"
-source: "https://www.lexfind.ch/tolv/128522/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/128526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22905"
 format: "pdf"
 ---
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
 Personalverordnung
-der Zürcher Fachhochschule
-(vom 29. August 2000)1
-Der Regierungsrat beschliesst:
+der Zürcher Fachhochschule (PVF)
+(vom 16. Juli 2008)1
+Der Regierungsrat,
+gestützt auf §§ 14, 15 und 16 des Fachhochschulgesetzes vom 2. April
+20074,
+beschliesst:
 
 1. Teil: Grundlagen
-§ 1. Dieser Verordnung untersteht das Personal der staatlichen Geltungsbereich
-Hochschulen der Zürcher Fachhochschule im öffentlichrechtlichen
-Arbeitsverhältnis.
-§ 2. Soweit diese Verordnung keine abweichenden Regelungen Verhältnis zum
-allgemeinen
-trifft, ist das allgemeine kantonale Personalrecht3 anwendbar.
-Personalrecht
+§ 1. Diese Verordnung gilt für das Personal der staatlichen Hoch- Geltungsbereich
+schulen der Zürcher Fachhochschule im öffentlichrechtlichen Arbeitsverhältnis.
+§ 2. 1 Die Hochschulleitung ist für alle Personalangelegenheiten Hochschulder Hochschule zuständig, die nicht durch Gesetze oder Verordnungen leitung
+anderen Organen übertragen sind.
+2 Sie legt den Stellenplan fest.
+§ 3. 1 Dem Fachhochschulrat obliegt die Schaffung neuer Stellen Fachhochschulrat
+ab Lohnklasse 25.
+2 Er übt die der Hochschulleitung zugewiesenen Kompetenzen aus,
+wenn Mitglieder der Hochschulleitung vom Entscheid persönlich
+betroffen sind.
+§ 4. Die Bildungsdirektion führt das strategische Personalcont- Bildungsdirektion
+rolling durch.
 
-§ 3. Dem Fachhochschulrat obliegt:
-Fachhochschulrat
-1. die Festsetzung eines Rahmenstellenplans,
-2. die Schaffung neuer oder die Aufhebung bestehender Stellen ab
-Lohnklasse 25,
-3. die Schaffung neuer Stellen, für die das allgemeine Personalrecht3
-keine Richtpositionen vorsieht.
-Einzelfälle, die gemäss allgemeinem Personalrecht3 das Einvernehmen des Personalamts erfordern, entscheidet der Fachhochschulrat in
-abschliessender Zuständigkeit.
-§ 4. Die Schulleitung setzt sich aus der Rektorin oder dem Rek- Schulleitung,
-tor, den Prorektorinnen oder Prorektoren und der Verwaltungsdirek- Zusammenund
-torin oder dem Verwaltungsdirektor zusammen. Der Fachhochschul- setzung
-Kompetenzen
-rat bestimmt die Anzahl der Prorektorinnen oder Prorektoren.
-Die Schulleitung ist unter Vorbehalt von § 3 Abs. 1 für die Festsetzung und Änderung von Stellenplänen der Hochschule zuständig.
-Sie ist für alle Personalangelegenheiten der Hochschule zuständig,
-die nicht durch Gesetze oder Verordnungen anderen Organen übertragen sind.
-Die der Schulleitung zugewiesenen Kompetenzen werden vom
-Schulrat ausgeübt, wenn Mitglieder der Schulleitung vom Entscheid
-persönlich betroffen sind.
+2. Teil: Arbeitsverhältnis
+A. Allgemeines
+§ 5. 1 Das Arbeitsverhältnis ist in der Regel öffentlichrechtlich. Rechtsnatur
+2 Die privatrechtliche Anstellung ist insbesondere zulässig für des Arbeitsverhältnisses
+Personal, dessen Lohn durch Drittmittel finanziert wird.
 
-1. 1. 02 - 35
+1. 10. 08 - 62
 
 1
 
 414.112
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
-Delegation von
-Zuständigkeiten
+Befristete
+Anstellung
 
-§ 5. Die Bildungsdirektion kann die ihr gemäss allgemeinem Personalrecht3 zugewiesenen Zuständigkeiten ganz oder teilweise an den
-Schulrat oder die Schulleitung delegieren.
-Die Schulleitung kann ihre Zuständigkeiten ganz oder teilweise an
-ihr nachgeordnete Stellen delegieren, soweit das Fachhochschulgesetz6
-und diese Verordnung nichts anderes vorsehen.
-
-Abfindung
-
-§ 6. Das Anstellungsorgan legt die Abfindung im Einzelfall gemäss § 26 Personalgesetz2 fest.
-
-2. Teil: Arbeitsverhältnis
-A. Allgemeines
-Rechtsnatur
-des Arbeitsverhältnisses
-
-§ 7. Das Arbeitsverhältnis ist in der Regel öffentlichrechtlich und
-wird durch Verfügung begründet.
-Die privatrechtliche Anstellung ist in Ausnahmefällen zulässig,
-namentlich für Personal, dessen Lohn durch Drittmittel finanziert
-wird.
-Das Arbeitsverhältnis ist privatrechtlich, wenn es durch einen
-privatrechtlichen Vertrag begründet wird.
-
-Dauer
-
-§ 8. Das Arbeitsverhältnis wird in der Regel unbefristet begründet.
-Die Anstellung erfolgt insbesondere befristet, wenn Dozierende
-ihre Ausbildung noch nicht abgeschlossen haben oder wenn das Ende
-des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Die befristete Anstellung ist längstens für sechs Jahre zulässig.
-
-Kündigung
-
-§ 9. Für Dozierende mit unbefristeter Anstellung gilt eine Probezeit von sechs Monaten. Innerhalb der Probezeit kann das Arbeitsverhältnis mit einer Frist von einem Monat auf das Ende des Semesters
-gekündigt werden.
-Nach Ablauf der Probezeit ist die Kündigung auf das Ende eines
-Semesters möglich. Die Fristen richten sich nach dem allgemeinen
-Personalrecht3.
+§ 6. Ein Arbeitsverhältnis kann befristet begründet werden, wenn
+a. sein Ende bei der Anstellung absehbar ist,
+b. es nach Massgabe der Bestimmungen von Abschnitt B zulässig ist.
 
 Versicherungskasse
 
-§ 10. Das Personal der Hochschulen wird in der Regel bei der
-Versicherungskasse des Staatspersonals4 versichert.
+§ 7. Das Personal der Hochschulen wird bei der Versicherungskasse für das Staatspersonal3 versichert.
 
-Sexuelle
-Belästigung
+Sozialplan
 
-§ 11. Die Hochschulen sorgen durch geeignete präventive Massnahmen für den Schutz der Angestellten gegen sexuelle Belästigung.
-Der Fachhochschulrat erlässt ein Reglement über Schutz und Verfahren bei sexueller Belästigung.
+§ 8. Die Hochschulleitung arbeitet unter Beizug der Personalverbände den Sozialplan gemäss § 27 des Personalgesetzes vom
+27. September 19982 aus. Sie stellt dem Fachhochschulrat Antrag auf
+Genehmigung.
+
+Diskriminierung
+
+§ 9. 1 Die Hochschulleitung trifft geeignete präventive Massnahmen zum Schutz der Angestellten vor sexueller Belästigung und Diskriminierung.
+2 Sie erlässt ein Reglement zum Schutz vor sexueller Belästigung
+und Diskriminierung und zum Verfahren.
+
+B. Besondere Bestimmungen
+1. Dozierende
+Befristete
+Anstellung
+
+§ 10. Dozierende werden befristet angestellt, wenn sie ihre Ausbildung noch nicht abgeschlossen haben. Befristete Anstellungen sind
+längstens für sechs Jahre zulässig.
+
+Leistungsvereinbarung
+
+§ 11. 1 Die Hochschulleitung schliesst mit der oder dem Dozierenden für eine bestimmte Periode eine Leistungsvereinbarung ab.
+Darin werden die Anteile festgelegt:
+a. der Lehrtätigkeit in der Aus- und Weiterbildung,
+b. der Tätigkeiten im Bereich der anwendungsorientierten Forschung
+und Entwicklung sowie der Dienstleistungen,
+c. von Spezialaufgaben und Leitungsfunktionen,
+d. der persönlichen Weiterbildung.
+2 Zu den Aufgaben der Dozierenden gehören die Teilnahme an
+Konferenzen und Veranstaltungen der Hochschule sowie die sich aus
+der Lehre ergebenden Pflichten wie die Mitwirkung an Prüfungen.
+§ 12. Für die Dozierenden gilt die Jahresarbeitszeit.
+
+Jahresarbeitszeit
+
 2
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-B. Hochschulpersonal
-§ 12. Das Personal der Hochschulen setzt sich zusammen aus:
-Personalkategorien
-a) den Dozierenden mit unbefristeter Anstellung,
-b) den Dozierenden mit befristeter Anstellung,
-c) dem Mittelbau, bestehend aus wissenschaftlichen Mitarbeitenden
-und Assistierenden,
-d) dem administrativen und technischen Personal.
-Die Schulordnung kann, soweit es die schulischen Verhältnisse erfordern, besondere Personalkategorien schaffen. Die entsprechenden
-Bestimmungen unterliegen der Genehmigung durch den Regierungsrat.
-§ 13. Der Berufsauftrag der Dozierenden umfasst:
-Berufsauftrag
-der
-a) die Lehre in der Aus- und Weiterbildung,
-Dozierenden
-b) die Tätigkeit im Bereich der anwendungsorientierten Forschung
-und Entwicklung sowie der Dienstleistungen im Rahmen des Leistungsauftrags der Hochschule,
-c) die Übernahme von Funktionen und Spezialaufgaben für die
-Hochschule,
-d) die persönliche Weiterbildung.
-Die Teilnahme an Konferenzen und Veranstaltungen der Hochschule sowie die sich aus der Lehre ergebenden Pflichten wie das Mitwirken bei Aufnahme- oder Abschlussprüfungen gehören zum Berufsauftrag.
-§ 14. Dozierende müssen eine abgeschlossene Hochschulbildung Anforderungen
-im zu unterrichtenden Fachbereich sowie didaktische Qualifikationen an die
-aufweisen. Die Lehre in den richtungsspezifischen Fächern setzt zu- Dozierenden
-dem eine mehrjährige entsprechende Berufserfahrung voraus.
-In Fächern, in denen kein Hochschulabschluss möglich ist, müssen
-Dozierende einen beruflichen Abschluss sowie eine erfolgreiche praktische Tätigkeit aufweisen, die eine gleichwertige fachliche Eignung
-gewährleisten.
-§ 15. Die Schulleitung legt in Absprache mit den Dozierenden für Leistungseine bestimmte Periode die individuelle Leistungsvereinbarung fest. vereinbarung
-und JahresDie Jahresarbeitszeit richtet sich nach dem allgemeinen Personal- arbeitszeit
-3
-recht .
-Der Fachhochschulrat erlässt für einzelne Fachbereiche oder
-Unterrichtsfächer verbindliche Richtlinien für die Umrechnung von
-Lektionen in Arbeitsstunden.
+§ 13. 1 Die Lehrverpflichtung der Dozierenden beträgt mindes- Lehrverpflichtung
+tens 25% des individuellen Beschäftigungsgrades.
+2 Die Mitglieder der Hochschulleitung unterstehen dieser Regelung nicht.
+§ 14. 1 Die Hochschulleitung legt fest, wie viele Arbeitsstunden Umrechnungsfür eine Lektion im Rahmen der Aus- und Weiterbildung angerechnet faktor
+werden (Umrechnungsfaktor). Sie berücksichtigt dabei den Aufwand
+für Planung, Vor- und Nachbereitung des Unterrichts, Aktualisierung
+des Unterrichtsstoffes und Durchführung von Leistungsnachweisen.
+2 Der Umrechnungsfaktor liegt in der Regel zwischen 1,5 und 2,5.
+Für besondere Lehr- und Betreuungsformen ist die Hochschulleitung
+nicht an diesen Rahmen gebunden.
+3 Der Umrechnungsfaktor der Hochschule darf im Durchschnitt
+2,3 Arbeitsstunden für eine Lektion nicht übersteigen.
+§ 15. 1 Der Arbeitszeitsaldo ergibt sich aus der geleisteten an- Arbeitszeitsaldo
+rechenbaren Arbeitszeit abzüglich der Sollzeit gemäss Beschäftigungsgrad.
+2 Beim Wechsel des Studienjahrs darf bei vollem Beschäftigungsgrad ein positiver oder negativer Arbeitszeitsaldo im Umfang von
+höchstens 84 Stunden übertragen werden. Bei einem Teilzeitpensum
+bemisst sich der Arbeitszeitsaldo nach dem Beschäftigungsgrad.
+§ 16. 1 Als Überzeit gilt Arbeitszeit, die Dozierende auf Anord- Überzeit
+nung der Vorgesetzten für bestimmte, klar abgegrenzte Aufgaben
+zusätzlich zur Arbeitszeit gemäss Leistungsvereinbarung erbringen.
+2 Die Anordnung von Überzeit ist nur ausnahmsweise gestattet.
+§ 17. 1 Dozierende bis Lohnklasse 23 bauen Überzeit nach Mög- Abbau von
+lichkeit während des Studienjahrs, in der sie geleistet wurde, durch Überzeit
+Zeitausgleich ab. Ist ein Zeitausgleich bis Ende des Studienjahrs nicht
+möglich, wird die Überzeit vergütet.
+2 Dozierenden ab Lohnklasse 24 steht bei erheblicher Überzeitleistung nach Massgabe des allgemeinen Personalrechts ein Zeitausgleich
+zu. In Ausnahmefällen bewilligt der Fachhochschulrat die Vergütung
+von Überzeit und legt deren Höhe fest.
+§ 18. Die Hochschulleitung sorgt für die Einhaltung der Bestim- Überzeitkontrolle
+mungen über die Überzeit und deren Abbau.
 
-1. 1. 02 - 35
+1. 10. 08 - 62
 
 3
 
 414.112
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
-Lehrverpflichtung
+Weiterbildungsoder
+Forschungssemester
 
-§ 16. Die Lehrverpflichtung für vollbeschäftigte Dozierende beträgt mindestens acht Lektionen pro Woche. Bei einem Teilpensum
-wird die Lehrverpflichtung entsprechend dem Beschäftigungsgrad
-festgelegt.
-Die Schulleitung kann unbefristet angestellten Dozierenden mit
-einem Teilpensum mit deren Einwilligung jeweils auf Semesterbeginn
-Zusatzlektionen zuteilen.
-Der Fachhochschulrat legt die Lehrverpflichtung der Schulleitung
-fest.
-
-Überzeit
-
-§ 17. Die angeordnete Überzeit wird durch Zeitausgleich oder
-Auszahlung kompensiert.
-Dozierenden bis Lohnklasse 23 kann pro Jahr insgesamt höchstens
-5% ihres Jahreslohns ausbezahlt werden. Über eine ausnahmsweise
-Erhöhung des Prozentsatzes entscheidet der Fachhochschulrat.
-Dozierenden ab Lohnklasse 24 steht bei erheblicher Überzeitleistung nach Massgabe des allgemeinen Personalrechts3 ein Zeitausgleich zu. Über eine ausnahmsweise Vergütung entscheidet der
-Fachhochschulrat.
+§ 19. 1 Unbefristet angestellte Dozierende können erstmals nach
+zehn Jahren und danach jeweils nach frühestens acht Jahren für
+begründete Vorhaben ein bezahltes Weiterbildungs- oder Forschungssemester beziehen, soweit der Hochschulbetrieb es gestattet.
+2 Es werden höchstens drei Weiterbildungs- oder Forschungssemester gewährt. Sie sind bis zur Vollendung des 58. Altersjahrs zu
+beziehen.
 
 Professorinnenund
 Professorentitel
 
-§ 18. Der Fachhochschulrat kann Dozierenden den Titel einer
-Professorin oder eines Professors verleihen. In der Regel wird hierfür
-ein Hochschulabschluss und eine unbefristete Anstellung vorausgesetzt.8
-Der Fachhochschulrat kann den Titel einer Professorin oder eines
-Professors entziehen, sofern die Voraussetzungen zu dessen Verleihung weggefallen sind.
-Der Fachhochschulrat regelt die Einzelheiten.7
+§ 20. Der Fachhochschulrat regelt die Voraussetzungen für die
+Verleihung und den Verlust des Titels einer Professorin oder eines
+Professors der Zürcher Fachhochschule.
 
-Mittelbau
+2. Lehrbeauftragte
+Anforderungen
 
-§ 19. Wissenschaftliche Mitarbeitende müssen eine abgeschlossene Hochschulbildung aufweisen.
-Assistierende müssen in der Regel eine abgeschlossene Hochschulbildung aufweisen. Die Anstellung ist befristet und dauert höchstens
-drei Jahre. Die Schulleitung kann eine Verlängerung der Anstellung
+§ 21. Für die Lehrbeauftragten gelten bei der Anstellung die
+gleichen Anforderungen wie für Dozierende.
+
+Wiederholte
+Anstellung
+
+§ 22. 1 Lehrbeauftragte können wiederholt befristet angestellt
+werden.
+2 Ohne Unterbruch können Lehrbeauftragte längstens sechs Jahre
+angestellt werden.
+
+Aufgaben
+
+§ 23. Die Lehrbeauftragten sind in der Aus- und Weiterbildung
+tätig und wirken in den weiteren Leistungsbereichen der Hochschule
+mit. Ihr gesamtes Pensum an der Hochschule darf 20% einer Vollzeitanstellung nicht übersteigen.
+
+Anwendbare
+Bestimmungen
+
+§ 24. Für Lehrbeauftragte finden §§ 11, 12 und 14 sinngemäss
+Anwendung.
+
+3. Mittelbau
+Anforderungen
+
+§ 25. 1 Wissenschaftliche Mitarbeitende müssen über eine abgeschlossene Hochschulbildung verfügen.
+2 Assistierende müssen in der Regel eine abgeschlossene Hochschulbildung aufweisen.
+
+Befristete
+Anstellung
+
+§ 26. Die Hochschulleitung stellt Assistierende befristet auf
+höchstens drei Jahre an. Sie kann eine Verlängerung der Anstellung
 um höchstens zwei Jahre bewilligen.
 
-C. Lohn
-Schulleitung
+Aufgaben
 
-§ 20. Die Rektorin oder der Rektor wird in die Lohnklassen 25
-oder 26 eingereiht.
-Die Prorektorinnen oder Prorektoren werden in die Lohnklassen
-24 oder 25 eingereiht.
+§ 27. Wissenschaftliche Mitarbeitende und Assistierende unterstützen den Lehrkörper in seinen Aufgaben.
 
 4
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-Die Verwaltungsdirektorin oder der Verwaltungsdirektor wird in
-die Lohnklassen 22 bis 24 eingereiht.
-§ 21. Dozierende werden in die Lohnklassen 22 bis 24 eingereiht. Dozierende
-In Ausnahmefällen, insbesondere bei hervorragenden wissenschaftlichen Leistungen, kann eine Einreihung in die Lohnklasse 25
-oder in die frankenmässig gleiche Leistungsklasse erfolgen.
-§ 22. Wissenschaftliche Mitarbeitende werden in die Lohnklas- Mittelbau
-sen 17 bis 20 eingereiht.
-Assistierende mit einem Abschluss auf Hochschulstufe werden in
-die Lohnklasse 17 eingereiht.
-Assistierende ohne solchen Abschluss werden in die Lohnklassen
-8 bis 10 eingereiht.
-§ 23. Der Fachhochschulrat erlässt verbindliche Richtlinien für Richtlinien
-die Einreihung und die regelmässige Beurteilung der Dozierenden und des Fachhochschulrats
-des Mittelbaus.
-§ 24. Der Fachhochschulrat regelt die ständigen Funktionszulagen Ständige
-für die Mitglieder der Schulleitung, für die Vorsteherinnen und Vor- Funktionssteher von Departementen, Instituten und weiteren Organisations- zulagen
-einheiten. Die jährliche Funktionszulage beträgt höchstens 20% eines
-Jahreslohns von Erfahrungsstufe 2 der Lohnklasse 26.
-Die Verwaltungsdirektorin oder der Verwaltungsdirektor erhält
-keine Funktionszulage.
+C. Lohn
+§ 28. Die Mitglieder der Hochschulleitung werden wie folgt ein- Hochschulleitung
+gereiht:
+a. die Rektorin oder der Rektor in die Lohnklassen 25 und 26,
+b. die Departementsleiterinnen und Departementsleiter in die Lohnklassen 24 und 25,
+c. die Verwaltungsdirektorin oder der Verwaltungsdirektor in die
+Lohnklassen 24 und 25.
+§ 29. 1 Dozierende werden entsprechend ihrer Tätigkeit in den Dozierende
+Leistungsbereichen wie folgt eingereiht:
+a. bei Tätigkeit in einem der Leistungsbereiche in Lohnklasse 22,
+b. bei mehrjähriger Bewährung in einem der Leistungsbereiche und
+Übernahme erweiterter Aufgaben und Verantwortungen oder bei
+Tätigkeit in verschiedenen Leistungsbereichen in Lohnklasse 23,
+c. bei Tätigkeit in verschiedenen Leistungsbereichen, Erfolgsnachweis in Wissenstransfer sowie Übernahme erweiterter Aufgaben
+und Verantwortungen in Lohnklasse 24.
+2 Dozierende gemäss Abs. 1 lit. a, die besondere wissenschaftliche
+oder richtungsspezifische Qualifikationen nachweisen, können frühestens nach einem Jahr in die Lohnklasse 23 aufsteigen.
+3 In Ausnahmefällen, insbesondere bei hervorragenden wissenschaftlichen oder künstlerischen Leistungen, kann eine Einreihung in
+Lohnklasse 25 erfolgen.
+§ 30. 1 Lehrbeauftragte werden in die Lohnklassen 20 bis 22 ein- Lehrbeauftragte
+gereiht.
+2 Sie können bei besonderen wissenschaftlichen oder beruflichen
+Qualifikationen ausnahmsweise gemäss § 29 eingereiht werden.
+§ 31. 1 Wissenschaftliche Mitarbeitende werden in die Lohnklas- Mittelbau
+sen 17 bis 20, wissenschaftliche Mitarbeitende mit besonderen Aufgaben in die Lohnklassen 21 bis 23 eingereiht.
+2 Assistierende mit einem Abschluss auf Hochschulstufe werden in
+die Lohnklassen 15 bis 17, Assistierende ohne Hochschulabschluss in
+die Lohnklassen 8 bis 10 eingereiht.
+§ 32. 1 Die Hochschulleitung regelt System und Verfahren zur BeurteilungsBeurteilung der Dozierenden, der Lehrbeauftragten und des Mittel- system
+baus. Der Fachhochschulrat genehmigt die Regelungen.
+2 Er legt das Vorgehen für die Beurteilung der Mitglieder der
+Hochschulleitung fest.
 
-3. Teil: Weiterbildung
-§ 25. Die Weiterbildung hat nach Möglichkeit in der unterrichts- Weiterbildung
-freien Zeit zu erfolgen.
-Alle unbefristet angestellten Dozierenden sind berechtigt und verpflichtet, nach dem 10. Dienstjahr einen in der Regel ununterbrochenen bezahlten Weiterbildungsurlaub von sechs Monaten zu absolvieren.
-Weiterbildungsurlaube werden längstens bis zum Erreichen des
-58. Altersjahrs gewährt.
-§ 26. Dozierende, die regelmässig in der Forschung tätig sind, Forschungshaben in der Regel alle acht Jahre für begründete Vorhaben Anspruch semester
-auf ein bezahltes Forschungssemester.
-Bewilligungen für Forschungssemester erteilt die Schulleitung.
-
-1. 1. 02 - 35
+1. 10. 08 - 62
 
 5
 
 414.112
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
-Forschungssemester werden längstens bis zum Erreichen des
-58. Altersjahrs gewährt.
+Ständige Funktionszulagen
 
-4. Teil: Nebenbeschäftigungen, Erfindungen und urheberrechtlich
-geschützte Werke
-A. Allgemeines
+§ 33. 1 Der Fachhochschulrat legt für jede Hochschule auf Antrag
+der Hochschulleitung die ständigen Funktionszulagen fest.
+2 Die jährliche Funktionszulage beträgt, bezogen auf einen Jahresgrundlohn von Erfahrungsstufe 2 der Lohnklasse 26, höchstens:
+a. Rektorin/Rektor
+20%,
+b. Departementsleiterin/Departementsleiter 15%,
+c. übrige Funktionen
+10%.
+3 Die Verwaltungsdirektorin oder der Verwaltungsdirektor erhält
+keine Funktionszulage.
+
+Erfolgsbeteiligung
+
+§ 34.5 1 Der Ertrag aus Forschungs-, Entwicklungs- und Dienstleistungsaufträgen steht der Hochschule zu. Die Hochschulleitung
+kann Angestellten eine Erfolgsbeteiligung von höchstens 10% eines
+Jahresgrundlohns von Erfahrungsstufe 8 der Lohnklasse 22 ausrichten.
+2 Der Fachhochschulrat regelt die Einzelheiten.
+3 Vorbehalten bleiben die Bestimmungen betreffend Immaterialgüterrechte.
+
+3. Teil: Nebentätigkeiten, öffentliche Ämter
+A. Nebentätigkeiten
 Grundsatz
 
-§ 27. Die Hochschulen anerkennen die Bedeutung von schulnahen Nebenbeschäftigungen und von praxisbezogener Zusammenarbeit des Hochschulpersonals mit Dritten.
-Sie unterstützen die Entwicklung und Verwertung von Erfindungen und setzen sich für den Schutz des geistigen Eigentums ein.
+§ 35. Die Hochschulen anerkennen die Bedeutung von schulnahen Nebentätigkeiten und praxisbezogener Zusammenarbeit des
+Hochschulpersonals mit Dritten.
 
-B. Nebenbeschäftigungen
-Geltungsbereich
+Begriff
 
-§ 28. Den Bestimmungen dieses Abschnitts untersteht das vollzeitlich angestellte wissenschaftliche Hochschulpersonal.
-Teilzeitbeschäftigte unterstehen den Bestimmungen nur, sofern
-1. Arbeitszeit oder Infrastruktur der Hochschule beansprucht wird
-oder
-2. Personal gemäss § 33 in Anspruch genommen wird oder
-3. Verwaltungsratsmandate übernommen werden.
-
-Definition
-der Nebenbeschäftigungen
-
-§ 29. Als Nebenbeschäftigungen gelten Beratungstätigkeiten,
-externe Lehrverpflichtungen, Verwaltungsratsmandate und andere
-Dienstleistungen oder arbeitsvertragliche Leistungen, die von Angestellten der Hochschule im eigenen Namen, das heisst nicht im Rahmen ihrer schulischen Aufgaben, erbracht werden.
+§ 36. Als Nebentätigkeiten gelten insbesondere Beratungstätigkeiten, externe Lehrverpflichtungen, Verwaltungsratsmandate und
+andere Dienstleistungen, die nicht im Rahmen der schulischen Aufgaben erbracht werden.
 
 Zulässigkeit
+a. Im
+Allgemeinen
 
-§ 30. Nebenbeschäftigungen sind zulässig, wenn sie
+a.
+b.
+c.
+d.
+
+6
+
+§ 37. Nebentätigkeiten sind zulässig, wenn sie
 die schulische Aufgabenerfüllung nicht beeinträchtigen,
 mit der Stellung an der Hochschule vereinbar sind,
 die Hochschule nicht direkt konkurrenzieren,
 die Interessen der Hochschule und ihre Rechte als Arbeitgeberin
-sowie die Interessen der Hochschulangehörigen nicht beeinträchtigen,
-5. im Jahresmittel einen Tag je Kalenderwoche nicht überschreiten.
-Die Schulleitung kann in begründeten Fällen Ausnahmen bewilligen.
-1.
-2.
-3.
-4.
+sowie die Interessen der Hochschulangehörigen nicht beeinträchtigen.
 
-6
-
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-§ 31. Die Dozierenden deklarieren der Schulleitung auf Ende Deklarationsjedes Kalenderjahres die Ausübung der Nebenbeschäftigungen, deren pflicht der
-Umfang, die damit verbundene Beanspruchung der Infrastruktur der Dozierenden
-Hochschule sowie die daraus erzielten Einnahmen.
-§ 32. Eine Bewilligung der Schulleitung ist erforderlich, wenn
-Bewilligungs1. die gesamten Nebenbeschäftigungen im Durchschnitt eines Jahres pflicht
-mehr als einen halben Tag je Kalenderwoche beanspruchen oder
-2. aus den Nebenbeschäftigungen und damit zusammenhängenden
-finanziellen Beteiligungen der oder des Dozierenden voraussichtlich Bruttoeinnahmen von über 20% des Jahreslohns pro Jahr
-zufliessen oder
-3. Arbeitszeit oder Infrastruktur der Hochschule beansprucht oder
-4. ein Verwaltungsratsmandat übernommen wird.
-Bestehen Zweifel, ob eine Nebenbeschäftigung mit den Vorschriften dieser Verordnung vereinbar ist, so ist vor deren Übernahme die
-Schulleitung zu informieren.
-§ 33. Die Beanspruchung von Personal der Hochschule zur Aus- Beanspruchung
-übung von Nebenbeschäftigungen von Dozierenden ist nur ausnahms- von Personal
-weise zulässig und erfordert eine Bewilligung der Schulleitung.
-§ 34. Das Bewilligungsgesuch ist rechtzeitig vor Beginn der Bewilligungsgesuch
-Nebenbeschäftigung einzureichen.
-Das Gesuch gibt Auskunft über
-1. die Art der Nebenbeschäftigung,
-2. die mutmassliche zeitliche Belastung,
-3. die voraussichtlichen Bruttoeinnahmen,
-4. den Umfang der Inanspruchnahme von Personal und Infrastruktur
+§ 38. 1 Für Nebentätigkeiten von Dozierenden und Angehörigen b. Zusätzliche
+des Mittelbaus mit vollem Beschäftigungsgrad gelten zusätzlich die Bestimmungen
+Bestimmungen gemäss §§ 39–44.
+2 Für Teilzeitbeschäftigte gelten diese Bestimmungen, wenn
+a. Arbeitszeit oder Infrastruktur der Hochschule beansprucht wird,
+b. Personal gemäss § 43 in Anspruch genommen wird oder
+c. Verwaltungsratsmandate übernommen werden.
+§ 39. 1 Dozierende und Angehörige des Mittelbaus informieren Informationspflicht
+die Hochschulleitung vor der Übernahme einer Nebentätigkeit.
+2 Sie melden der Hochschulleitung auf Ende jedes Kalenderjahrs
+ihre Nebentätigkeiten, deren Umfang, die damit verbundene Beanspruchung der Infrastruktur der Hochschule sowie die daraus erzielten
+Einnahmen.
+§ 40. 1 Eine Bewilligung der Hochschulleitung ist erforderlich, Bewilligungspflicht
+wenn
+a. die Nebentätigkeiten im Durchschnitt eines Jahres gesamthaft
+mehr als einen halben Tag je Kalenderwoche beanspruchen,
+b. aus den Nebentätigkeiten und damit zusammenhängenden finanziellen Beteiligungen pro Jahr voraussichtlich Bruttoeinnahmen
+von über 20% des Jahreslohns erzielt werden,
+c. Arbeitszeit oder Infrastruktur der Hochschule beansprucht wird
+oder
+d. ein Verwaltungsratsmandat übernommen wird.
+2 Die Beanspruchung von Personal der Hochschule zur Ausübung
+von Nebentätigkeiten wird nur ausnahmsweise bewilligt.
+§ 41. 1 Dozierende und Angehörige des Mittelbaus reichen das Bewilligungsgesuch
+Bewilligungsgesuch rechtzeitig vor Beginn der Nebentätigkeit ein.
+2 Es enthält Angaben über:
+a. die Art der Nebenbeschäftigung,
+b. die mutmassliche zeitliche Belastung,
+c. die voraussichtlichen Bruttoeinnahmen,
+d. den Umfang der Inanspruchnahme von Personal und Infrastruktur
 der Hochschule,
-5. die Entstehung weiterer Kosten für die Hochschule.
-§ 35. Die Schulleitung kann die Bewilligung entziehen, wenn die Entzug
-Voraussetzungen für ihre Erteilung dahinfallen oder wenn im Be- der Bewilligung
-willigungsgesuch unzutreffende Angaben gemacht wurden.
-§ 36. Die Bewilligung kann mit Auflagen zur Kompensation be- Abgabepflicht
-anspruchter Arbeitszeit oder zur Abgabe von Nebeneinnahmen erteilt und Auflagen
-werden.
+e. die Entstehung weiterer Kosten für die Hochschule.
 
-1. 1. 02 - 35
+1. 10. 08 - 62
 
 7
 
 414.112
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
-In Fällen, in denen die Nebenbeschäftigungen von Dozierenden im
-Jahresmittel einen halben Tag je Kalenderwoche und die erzielten
-Bruttoeinnahmen 20% des Jahreslohns überschreiten, wird eine
-entsprechende Reduktion des Beschäftigungsgrades oder die Abgabe
-eines angemessenen Teils der Nebeneinnahmen durch die Schulleitung
-festgelegt.
-Abgeltung von
-Personal- und
-Infrastrukturkosten
+Inhalt der
+Bewilligung
+a. Ausgleich
 
-§ 37. Die Inanspruchnahme von Personal und Infrastruktur der
-Hochschule für die Ausübung von Nebenbeschäftigungen ist abzugelten. Die Schulleitung entscheidet über die Höhe der Abgaben.
+§ 42. 1 Die Hochschulleitung kann die Bewilligung mit Auflagen
+zur Kompensation beanspruchter Arbeitszeit erteilen. In Ausnahmefällen kann sie die Herabsetzung des Beschäftigungsgrades anordnen.
+2 Ist eine Kompensation nicht oder nur teilweise möglich, legt die
+Hochschulleitung einen angemessenen Betrag als Ausgleich fest.
 
-C. Erfindungen
-Eigentum
-und Gewinnbeteiligung
+b. Abgeltung
 
-§ 38. Erfindungen, die das Hochschulpersonal in Ausübung
-seiner dienstlichen Tätigkeit macht, stehen – vorbehältlich der in
-Forschungsaufträgen getroffenen Vereinbarungen – im Eigentum der
-Hochschule.
-Die Erfinderin oder der Erfinder wird angemessen am Gewinn
-beteiligt.
-Die Gewinnbeteiligung wird von der Schulleitung festgelegt; dabei
-sind die Inanspruchnahme von Personal und Infrastruktur der Hochschule im Zusammenhang mit der Entstehung der Erfindung sowie
-weitere Kosten anzurechnen.
+§ 43. Die Beanspruchung von Personal und Infrastruktur der
+Hochschule für die Ausübung von Nebentätigkeiten ist abzugelten.
+Die Hochschulleitung legt die Höhe der Entschädigung fest.
 
-Übertragung
-des
-Nutzungsrechts
+Entzug der
+Bewilligung
 
-§ 39. Überträgt die Hochschule das Nutzungsrecht auf die Erfinderin oder den Erfinder, hat sie oder er auf den Einnahmen aus der
-Verwertung eine angemessene Abgabe zu leisten, die von der Schulleitung festgelegt wird.
-Dabei sind die Inanspruchnahme von Personal und Infrastruktur
-der Hochschule im Zusammenhang mit der Entstehung der Erfindung
-sowie weitere Kosten zu berücksichtigen.
-Jeweils auf Ende eines Jahres sind die aus der Verwertung erzielten
-Einnahmen der Schulleitung zu melden.
+§ 44. Die Hochschulleitung kann die Bewilligung insbesondere
+entziehen, wenn
+a. die Voraussetzungen für ihre Erteilung dahinfallen oder
+b. im Bewilligungsgesuch unzutreffende Angaben gemacht wurden.
 
-D. Urheberrechtlich geschützte Werke
+B. Öffentliche Ämter
+Zuständigkeit
+
+§ 45. 1 Der Fachhochschulrat bewilligt die Übernahme eines
+Mandats als Mitglied der Bundesversammlung oder des Kantonsrates.
+Die übrigen Bewilligungen erteilt die Hochschulleitung.
+2 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit verbunden werden. Ausnahmsweise kann die
+Herabsetzung des Beschäftigungsgrades oder die Abgabe eines angemessenen Teils der Nebeneinkünfte verlangt werden.
+
+4. Teil: Immaterialgüterrechte und Preisgelder
+A. Erfindungen, Designs und urheberrechtlich geschützte Werke
 Grundsatz
 
-§ 40. Die Verwertungsrechte an einem urheberrechtlich geschützten Werk, das in Ausübung der dienstlichen oder arbeitsvertraglichen Verpflichtungen geschaffen wurde, bleiben bei der Urheberin
-oder beim Urheber, soweit keine anders lautenden Vereinbarungen
-getroffen wurden.
+§ 46. Die Hochschulen unterstützen die Entwicklung und Verwertung von Immaterialgütern und setzen sich für den Schutz des
+geistigen Eigentums ein.
+
+Gewinnbeteiligung
+
+§ 47. 1 Die Hochschulleitung legt die Gewinnbeteiligung der Angestellten an Erfindungen, Designs und urheberrechtlich geschützten
+Werken fest.
+2 Sie berücksichtigt bei der Berechnung des Gewinns die Beanspruchung von Personal und Infrastruktur der Hochschule sowie weitere Kosten im Zusammenhang mit der Entstehung, dem Schutz und
+der Verwertung der Erfindung, des Designs oder des urheberrechtlich
+geschützten Werks.
 
 8
 
-Personalverordnung der Zürcher Fachhochschule
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-§ 41. Wenn aus der Nutzung von urheberrechtlich geschützten Abgabepflicht
-Werken, welche die oder der Angestellte in Ausübung ihrer oder
-seiner dienstlichen oder arbeitsvertraglichen Tätigkeit geschaffen hat,
-Nettoeinnahmen von insgesamt mehr als Fr. 30 000 pro Werk erzielt
-werden, entsteht eine Abgabepflicht.
-Die oder der Abgabepflichtige setzt die Schulleitung darüber in
-Kenntnis und erteilt ihr über die Inanspruchnahme von Personal und
-Infrastruktur der Hochschule Auskunft.
-§ 42. Die Abgabe wird von der Schulleitung festgelegt.
-Höhe
-Sie beträgt in der Regel 10% der Fr. 30 000 übersteigenden Netto- der Abgabe
-einnahmen.
-In besonderen Fällen kann sie bis auf 30% erhöht werden.
+§ 48. 1 Angestellte, denen die Hochschule das Nutzungsrecht an Rechtseiner Erfindung, das Designrecht oder die Verwertungsrechte aus übertragung
+urheberrechtlich geschützten Werken überträgt, leisten auf den Einnahmen der Verwertung eine angemessene Abgabe.
+2 Sie melden die Einnahmen der Hochschulleitung jeweils auf
+Ende eines Jahres.
+3 Die Hochschulleitung legt die Abgabe fest. Sie berücksichtigt
+dabei die Beanspruchung von Personal und Infrastruktur der Hochschule sowie weitere Kosten im Zusammenhang mit der Entstehung
+des übertragenen Nutzungsrechts.
 
-E. Gemeinsame Bestimmungen
-§ 43. Die gemäss dem 4. Teil festgesetzten Abgaben werden Vollzug
-durch die Finanzabteilung der Hochschule erhoben.
+B. Preisgelder
+§ 49. Preisgelder, die Angestellte für Leistungen im Rahmen Preisgelder
+ihrer Tätigkeit an der Hochschule erhalten, stehen ihnen persönlich
+zu.
 
 5. Teil: Schluss- und Übergangsbestimmungen
-§ 44. Diese Verordnung gilt auch für die Lehrpersonen an Semi- Dozierende
-naren, die gemäss Mittelschullehrerverordnung vom 7. Dezember an Seminaren
-19885 in Verbindung mit den Überführungsbestimmungen für die
-Anstellungsverhältnisse der Lehrpersonen an Seminaren und der
-Zürcher Hochschule Winterthur vom 29. September 1999 angestellt
-sind. Der Regierungsrat erlässt die besonderen Übergangsbestimmungen.
-§ 45. Ab Beginn des Wintersemesters 2001/2002 gilt die Jahres- Umstellung
-arbeitszeit. Die zuständigen Organe der Hochschulen legen bis zu auf Jahresdiesem Zeitpunkt die Leistungsvereinbarungen in Absprache mit den arbeitszeit
-Dozierenden fest.
-Bis Ende Sommersemester 2001 gelten die Lektionenverpflichtungen nach bisherigem Recht. Für Forschungsaufträge kann die Schulleitung die Lehrverpflichtung nach Massgabe von § 16 ausnahmsweise
-reduzieren.
+§ 50. 1 Die Hochschulen sorgen für den vollständigen Abbau oder KontokorrentAusgleich eines positiven oder negativen Saldos von Kontokorrent- und
+Überzeitstunden
+und Überzeitstunden, die am 31. Juli 2008 ausgewiesen werden.
+2 Der Abbau oder Ausgleich hat bis spätestens 31. Juli 2010 zu
+erfolgen. Ist dies aus zwingenden Gründen nicht möglich, erfolgt eine
+finanzielle Abgeltung.
+§ 51. Ansprüche auf ein Weiterbildungs- oder Forschungssemes- Weiterbildungster nach bisherigem Recht können bis Ende des Studienjahrs 2009/10 oder
+Forschungsgeltend gemacht werden.
+semester
+§ 52. Assistierende, die am 31. Juli 2008 in Lohnklasse 17 einge- Assistierende
+reiht sind, verbleiben für die Dauer ihrer Anstellung als Assistierende
+in dieser Lohnklasse.
 
-1. 1. 02 - 35
+1. 10. 08 - 62
 
 9
 
 414.112
-
-Personalverordnung der Zürcher Fachhochschule
-
-Neueinreihung
-und Altersentlastung
-
-§ 46. Bis Ende Sommersemester 2001 richten sich Einreihung,
-Entlöhnung und Altersentlastung nach bisherigem Recht. An der
-Hochschule für Gestaltung und Kunst Zürich gilt für die Entlöhnung
-die städtische Verordnung über die Lehrkräfte an der Schule für
-Gestaltung und der Schule für Haushalt und Lebensgestaltung.
-Auf Beginn des Wintersemesters 2001/2002 nehmen die zuständigen Organe der Hochschulen die Neueinreihung der Dozierenden
-gemäss den Richtlinien des Fachhochschulrates vor.
-Dozierende, die in ihrer Lohnklasse verbleiben, werden in die frankenmässig gleiche Stufe gemäss Lohnskala des allgemeinen Personal–
-rechts3 eingereiht. Soweit die bisherige Einreihung das 2. Maximum
-der Lohnskala gemäss Personalrecht3 überschreitet, erfolgt die Einreihung in die frankenmässig nächsthöhere Stufe der ersten Leistungsklasse.
-Dozierende, die in eine höhere Lohnklasse versetzt werden, werden nach Überführung in die gemäss Abs. 3 massgebende Stufe und
-Lohnklasse des allgemeinen Personalrechts3 für jede zusätzliche Lohnklasse um je eine Stufe zurückversetzt. Dabei darf die individuelle
-Lohnverbesserung 10% des bisherigen Bruttolohnes nicht überschreiten, sofern mindestens die Erfahrungsstufe 0 der Einreihungsklasse
-erreicht wird.
-Mit der Neueinreihung entfällt die Altersentlastung ohne Besitzstandswahrung.
-
 Inkrafttreten
 
-§ 47. Diese Verordnung tritt auf das Wintersemester 2000/2001 in
-Kraft.
+Personalverordnung der Zürcher Fachhochschule (PVF)
+
+§ 53. 1 Diese Verordnung, ausgenommen § 34, tritt am 1. August
+2008 in Kraft.
+2 § 34 tritt am 1. August 2009 in Kraft.
 
 1
 
-OS 56, 293.
-177.10.
-3 177.10, 177.11, 177.111.
-4 177.21.
-5 Aufgehoben; OS 50, 602.
-6 414.11.
-7 Eingefügt durch RRB vom 17. Oktober 2001 (OS 56, 807). In Kraft seit
-1. Dezember 2001.
-8 Fassung gemäss RRB vom 17. Oktober 2001 (OS 56, 807). In Kraft seit 1. Dezember 2001.
+OS 63, 428; Begründung siehe ABl 2008, 1327. Inkrafttreten: 1. August 2008.
+LS 177.10.
+3 LS 177.201, LS 177.21.
+4 LS 414.20.
+5 Inkrafttreten von § 34: 1. August 2009.
 2
 
 10
