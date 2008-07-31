@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/57152/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/57154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10820"
 format: "pdf"
 ---
@@ -462,12 +462,12 @@ c.
 am 1. August,
 
 d. an Silvester,
-e. an Sonntagen der Erneuerungswahlen des Grossen Rates, der Gemeinderäte sowie des National- und des
-Ständerates.
+e. an Sonntagen der Erneuerungswahlen des Kantonsrates 2c , der Gemeinderäte sowie des National- und
+des Ständerates.
 
 2 Die Gemeinde kann zwischen dem Schmutzigen Donnerstag und dem Güdismontag für die
 
-gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen. 2c
+gastgewerblichen Betriebe gemäss Absatz 1 weitere Freinächte bewilligen. 2d
 
 VI. Abgaben
 § 27
@@ -574,16 +574,16 @@ Bewilligungsabgabe anteilsmässig.
 
 VII. Zuständigkeit
 § 31
-1 Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei 2d zuständig.
+1 Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei 2e zuständig.
 
 2 Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die für das
 
-Gastgewerbewesen zuständige Stelle der Gemeinderat. 2e
+Gastgewerbewesen zuständige Stelle der Gemeinderat. 2f
 
 VIII. Strafbestimmungen
 § 32
 
-Strafe 2f
+Strafe 2g
 
 1 Mit Busse bis 5000 Franken werden bestraft
 
@@ -591,7 +591,7 @@ a. vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 5, 8, 12 Absat
 Absätze 1 und 2, 18, 19, 20, 21 Absätze 1 und 2, 22, 23, 24 Absatz 1 und 25 Absatz 2,
 b. vorsätzliches oder fahrlässiges Nichtbeachten von Auflagen und Bedingungen in Bewilligungen.
 
-2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis 1 0 000 Franken erkannt werden. 2f
+2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis 1 0 000 Franken erkannt werden. 2g
 
 3 Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -681,10 +681,12 @@ Der Staatsschreiber: Viktor Baumeler
 2 SR 680
 2a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 2b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-2c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-2d Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
-2e Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-2f Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277),
+2c Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch
+«Kantonsrat» ersetzt.
+2d Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+2e Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+2f Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+2g Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277),
 wurden die Sachüberschrift und der Absatz 2 neu gefasst.
 3 SRL Nr. 40
 4 SRL Nr. 650
