@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 13 juin 2006)
+du 25 septembre 1952 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -119,8 +119,7 @@ RS 824.0
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187 art. 76
-ch. 1]. Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la
-protection civile (RS 520.1).
+ch. 1]. Voir actuellement l’art. 22, al. 1, de la LF du 4 oct. 2002 sur la protection de la population et sur la protection civile (RS 520.1).
 RS 415.0
 RS 510.10
 Abrogés par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juillet 2005
@@ -176,12 +175,12 @@ salariée un revenu supérieur à celui de leur activité indépendante, les per
 font du service et qui dirigent une entreprise en qualité de propriétaires, de fermiers
 ou d’usufruitiers, ou qui participent activement à la direction d’une entreprise
 comme associés d’une société en nom collectif, associés indéfiniment responsables
-
+d’une société en commandite ou membres d’une autre communauté de personnes
+visant un but lucratif et ne possédant pas la personnalité juridique.
 21
 22
 23
 24
-
 25
 26
 
@@ -189,8 +188,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le
 1er juillet 1999 (RO 1999 1571 1576; FF 1998 3013).
 Abrogé par le ch. I de la LF du 18 déc. 1998 (RO 1999 1571; FF 1998 3013).
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
-Voir aussi les disp. fin. de cette modification, à la fin de la présente loi.
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20; RO 1982 1724 art. 1 al. 1).
 Nouvelle teneur selon le ch. I de la LF du 18 déc. 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1571 1576; FF 1998 3013).
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
@@ -202,8 +200,6 @@ Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
 
 Allocations pour perte de gain
 
-d’une société en commandite ou membres d’une autre communauté de personnes
-visant un but lucratif et ne possédant pas la personnalité juridique.
 2 Les personnes qui font du service et qui travaillent dans une exploitation agricole
 
 comme membres de la famille de l’exploitant peuvent prétendre à l’allocation d’exploitation s’il faut engager un remplaçant pendant qu’elles accomplissent un service
@@ -1026,14 +1022,6 @@ l’art. 24 de ladite loi.
 2 Au surplus, l’art. 50a LAVS109, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
-Art. 30110
-Art. 31
-
-Modification d’autres lois fédérales
-
-1 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite111 est
-
-modifiée comme il suit:
 
 101
 102
@@ -1045,8 +1033,6 @@ modifiée comme il suit:
 107
 108
 109
-110
-111
 
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 RS 0.632.31
@@ -1060,8 +1046,6 @@ le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 RS 830.1
 RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir».
 RS 831.10
-Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
-RS 281.1. Les dispositions mentionnées ci-dessous ont actuellement une nouvelle teneur.
 
 15
 
@@ -1069,25 +1053,9 @@ RS 281.1. Les dispositions mentionnées ci-dessous ont actuellement une nouvelle
 
 Allocations pour perte de gain
 
-a.
-
-à l’art. 93, l’expression «les allocations aux militaires» est remplacée par
-«les allocations pour perte de gain en faveur des personnes astreintes au service militaire ou à la protection civile»;
-
-b.
-
-art. 219, 2e classe, let. i.
-... .112
-
-2 L’art. 15 de l’Organisation militaire113, est abrogé.
-3 A l’art. 20 LAVS114 115 et aux art. 23 et 24 de la loi fédérale du 19 juin 1959 sur
-l’assurance-invalidité116, l’expression «loi fédérale du 25 septembre 1952 sur les
-allocations pour perte de gain en faveur des militaires et des personnes astreintes à la
-protection civile» est remplacée par «loi fédérale du 25 septembre 1952 sur le
-régime des allocations pour perte de gain en faveur des personnes astreintes au
-service militaire ou à la protection civile».117
-
-Art. 32118
+Art. 30110
+Art. 31111
+Art. 32112
 Art. 33
 
 Adaptation des décrets cantonaux et des règlements des caisses
@@ -1099,49 +1067,11 @@ Art. 34
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
-2 ...119
+2 ...113
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-112
-113
-
-114
-115
-116
-117
-118
-119
-
-16
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57 62; FF 1975 I 1209).
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2,
-1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3,
-1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
-1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
-annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
-RS 831.10
-L’art. 20 al. 2 a actuellement une nouvelle teneur.
-RS 831.20
-Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57 62; FF 1975 I 1209).
-Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du
-CO (contrat de travail) (RS 220 in fine, disp. fin. et trans. tit. X).
-Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
-
-Loi fédérale
-
-834.1
-
-Dispositions finales de la modification du 20 mars 1981120
-Si la personne qui fait du service a été condamnée par jugement ou s’est engagée par
-transaction extrajudiciaire à contribuer aux frais d’entretien d’un enfant naturel au
-sens du Code civil suisse121 dans sa teneur valable avant le 1er janvier 1978, pour
-l’octroi des allocations pour enfants au sens de l’art. 6 LAPG, cet enfant est réputé
-enfant de la personne qui fait du service.
-
-Dispositions finales de la modification du 3 octobre 2003122
+Dispositions finales de la modification du 20 mars 1981114
+Dispositions finales de la modification du 3 octobre 2003115
 1. Allocations aux personnes faisant du service
 1 Les nouvelles dispositions s’appliquent à tous les services accomplis après l’entrée
 
@@ -1151,6 +1081,32 @@ en vigueur de la présente modification.
 termine qu’après l’entrée en vigueur de la présente modification, seuls les nouveaux
 taux des allocations sont applicables. La période décomptée par le comptable est
 déterminante.
+
+110
+111
+112
+113
+114
+
+115
+
+16
+
+Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
+Abrogé par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du
+CO (contrat de travail) (RS 220 in fine, disp. fin. et trans. tit. X).
+Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
+RS 832.20 annexe ch. 3. Abrogées par le ch. II 45 de la LF du 20 mars 2008 relative à la
+mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+RO 2005 1429; FF 2002 6998, 2003 1032 2595
+
+Loi fédérale
+
+834.1
+
 2. Allocation de maternité
 Les nouvelles dispositions s’appliquent également si l’accouchement est intervenu
 dans les 98 jours précédant l’entrée en vigueur de la présente modification. L’octroi
@@ -1165,14 +1121,6 @@ de cette date sont remboursées.
 2 Le droit à l’indemnité journalière pour un accouchement qui a eu lieu auparavant
 
 est réservé.
-
-120
-121
-122
-
-RS 832.20 annexe ch. 3
-RS 210
-RO 2005 1429; FF 2002 6998, 2003 1032 2595
 
 17
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 13. Juni 2006)
+vom 25. September 1952 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -119,8 +119,7 @@ SR 824.0
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
 [AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14. AS 2003 4187
-Art. 76 Ziff. 1]. Heute: das BG vom 4. Okt. 2002 über den Bevölkerungsschutz und den
-Zivilschutz (SR 520.1).
+Art. 76 Ziff. 1]. Heute: Art. 22 Abs. 1 des BG vom 4. Okt. 2002 über den Bevölkerungsschutz und den Zivilschutz (SR 520.1).
 SR 415.0
 SR 510.10
 Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2005
@@ -176,6 +175,7 @@ Betriebszulagen
 
 auf Betriebszulagen haben die Dienstleistenden, die als Eigentümer,
 Pächter oder Nutzniesser einen Betrieb führen oder als Teilhaber einer Kollektivgesellschaft, als unbeschränkt haftende Teilhaber einer Kommanditgesellschaft oder
+als Teilhaber einer andern auf einen Erwerbszweck gerichteten Personengesamtheit
 
 21
 22
@@ -183,7 +183,6 @@ Pächter oder Nutzniesser einen Betrieb führen oder als Teilhaber einer Kollekt
 24
 
 25
-
 26
 27
 
@@ -195,8 +194,7 @@ Ausdruck gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1393 1396; BBl 1985 I 797). Diese Änderung ist im ganzen Erlass
 berücksichtigt.
 Fassung gemäss Anhang Ziff. 3 des Unfallversicherungsgesetzes, in Kraft seit
-1. Jan. 1984 (SR 832.20, 832.201 Art. 1 Abs. 1). Siehe auch die SchlB dieser Änderung
-am Schluss des vorliegenden BG.
+1. Jan. 1984 (SR 832.20; AS 1982 1724 Art. 1 Abs. 1).
 Fassung gemäss Ziff. I des BG vom 18. Dez. 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1571 1576; BBl 1998 3418).
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
@@ -208,7 +206,6 @@ Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 
 Erwerbsersatz
 
-als Teilhaber einer andern auf einen Erwerbszweck gerichteten Personengesamtheit
 ohne juristische Persönlichkeit an der Führung eines Betriebes aktiv beteiligt sind,
 sofern sie nicht aus unselbständiger Erwerbstätigkeit ein höheres Einkommen erzielen.
 2 Dienstleistende, die als mitarbeitende Familienglieder in einem Landwirtschafts-
@@ -253,6 +250,7 @@ Vorbehalten bleibt Artikel 16 Absätze 1–3.
 
 entspricht die tägliche Grundentschädigung den Mindestbeträgen gemäss Artikel 16
 Absätze 1–3.
+
 28
 29
 30
@@ -381,10 +379,10 @@ c.
 4 Die Grundentschädigung wird gekürzt, soweit sie 80 Prozent des Höchstbetrages
 
 gemäss Artikel 16a übersteigt.
-5 Die Gesamtentschädigung wird gekürzt, soweit sie das durchschnittliche vordienst-
+5 Die
 
-liche Einkommen oder den Höchstbetrag gemäss Artikel 16a übersteigt, jedoch nur
-bis auf die Mindestbeträge nach den Absätzen 1–3.
+Gesamtentschädigung wird gekürzt, soweit sie das durchschnittliche vordienstliche Einkommen oder den Höchstbetrag gemäss Artikel 16a übersteigt, jedoch nur bis auf die Mindestbeträge nach den Absätzen 1–3.
+
 6 Die Gesamtentschädigung umfasst die Grundentschädigung nach Artikel 4 sowie
 
 die nach Artikel 6 geschuldeten Kinderzulagen. Zulagen für Betreuungskosten und
@@ -660,13 +658,11 @@ SR 830.1
 
 Erwerbsersatz
 
-2 Die
+2 Die Entschädigung wird von der Ausgleichskasse, bei welcher der Anspruch gel-
 
-Entschädigung wird von der Ausgleichskasse, bei welcher der Anspruch
-geltend zu machen ist, ausgerichtet. Haben Leistungsberechtigte vor dem Beginn des
+tend zu machen ist, ausgerichtet. Haben Leistungsberechtigte vor dem Beginn des
 Anspruchs eine unselbständige Erwerbstätigkeit ausgeübt, so wird die Entschädigung durch den Arbeitgeber ausbezahlt, falls keine besonderen Gründe für eine
 Auszahlung durch die Ausgleichskasse vorliegen.
-
 3 Die Entschädigung wird nur ausbezahlt, wenn sie vorschriftsgemäss geltend ge-
 
 macht wird und der Nachweis erbracht wird, dass die Leistungsvoraussetzungen
@@ -794,8 +790,8 @@ Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan.
 (AS 2002 3453 3471; BBl 2002 803).
 SR 510.10
 [AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14. AS 2003 4187
-Art. 76 Ziff. 1]. Heute: das BG vom 4. Okt. 2002 über den Bevölkerungsschutz und den
-Zivilschutz (SR 520.1).
+Art. 76 Ziff. 1]. Siehe heute: das BG vom 4. Okt. 2002 über den Bevölkerungsschutz und
+den Zivilschutz (SR 520.1).
 Eingefügt durch Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
@@ -1065,27 +1061,8 @@ SR 831.10
 Erwerbsersatz
 
 Art. 30111
-Art. 31
-
-Abänderung anderer Bundesgesetze
-
-1 Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889112 wird wie folgt
-
-abgeändert:
-a.
-
-In Artikel 93 wird der Ausdruck «Erwerbsausfallentschädigungen an Dienstpflichtige» ersetzt durch «Erwerbsausfallentschädigungen an Wehr- und Zivilschutzpflichtige».
-
-b.
-
-Artikel 219, zweite Klasse, Buchstabe i:
-...113
-
-2 Artikel 15 der Militärorganisation114 wird aufgehoben.
-3 In Artikel 20 des AHVG115 sowie in den Artikeln 23 und 24 des Bundesgesetzes
-
-vom 19. Juni 1959116 über die Invalidenversicherung wird der Ausdruck «Bundesgesetz vom 25. September 1952 über die Erwerbsausfallentschädigungen an Wehrund Zivilschutzpflichtige» ersetzt durch ...117.118
-Art. 32119
+Art. 31112
+Art. 32113
 Art. 33
 
 Anpassung der kantonalen Erlasse und der Kassenreglemente
@@ -1093,68 +1070,55 @@ Anpassung der kantonalen Erlasse und der Kassenreglemente
 In die kantonalen Erlasse betreffend die Errichtung der kantonalen Ausgleichskassen
 und in die Reglemente der Verbandsausgleichskassen sind die für die Durchführung
 dieses Gesetzes notwendigen Bestimmungen aufzunehmen.
-
-111
-112
-113
-114
-
-115
-116
-117
-118
-119
-
-16
-
-Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968 (AS 1969 310; BBl 1968 II 85).
-SR 281.1. Diese unten stehenden Art. haben heute eine neue Fassung.
-Fassung gemäss Ziff. I des BG vom 3. Okt. 1975, in Kraft seit 1. Jan. 1976
-(AS 1976 57 62; BBl 1975 I 1193).
-[BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
-Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
-1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412,
-1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 901 Anhang Ziff. 5
-3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7]
-SR 831.10. Art. 20 Abs. 2 hat heute eine neue Fassung.
-SR 831.20
-Text eingefügt in den genannten BG.
-Eingefügt durch Ziff. I des BG vom 3. Okt. 1975, in Kraft seit 1. Jan. 1976
-(AS 1976 57 62; BBl 1975 I 1193).
-Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des
-Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag)
-(SR 220 am Schluss, Schl- und UeB zum X. Tit.).
-
-834.1
-
-Bundesgesetz
-
 Art. 34
 
 Inkrafttreten und Vollzug
 
 1 Dieses Gesetz tritt am 1. Januar 1953 in Kraft.
-2 ...120
+2 ...114
 3 Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen
 
 Vorschriften.
 
-Schlussbestimmung der Änderung vom 20. März 1981121
-Ist der Dienstleistende durch Gerichtsurteil oder aussergerichtlichen Vergleich zur
-Zahlung von Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Zivilgesetzbuches122 in der vor dem 1. Januar 1978 geltenden Fassung verpflichtet, so
-gilt dieses Kind für die Gewährung von Kinderzulagen nach Artikel 6 EOG als Kind
-des Dienstleistenden.
-
-Schlussbestimmungen der Änderung vom 3. Oktober 2003123
+Schlussbestimmung der Änderung vom 20. März 1981115
+Schlussbestimmungen der Änderung vom 3. Oktober 2003116
 1. Entschädigung für Dienstleistende
-1 Die neuen Bestimmungen gelten für alle Dienstleistungen, die nach dem Inkrafttre-
+1 Die neuen Bestimmungen gelten für alle Dienstleistungen, die nach dem Inkraft-
 
-ten dieser Änderung geleistet werden.
+treten dieser Änderung geleistet werden.
 2 Beginnt die mit einer Meldekarte ausgewiesene Dienstperiode vor dem Inkrafttre-
 
 ten dieser Änderung und endet sie erst danach, so werden ausschliesslich die neuen
 Entschädigungsansätze angewendet. Massgebend ist die vom Rechnungsführer
 ausgewiesene Abrechnungsperiode.
+
+111
+112
+113
+
+114
+115
+
+116
+
+16
+
+Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968 (AS 1969 310; BBl 1968 II 85).
+Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des
+Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag)
+(SR 220 am Schluss, Schl- und UeB zum X. Tit.).
+Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968 (AS 1969 310; BBl 1968 II 85).
+SR 832.20 Anhang Ziff. 3. Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur
+formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437
+3452; BBl 2007 6121).
+AS 2005 1429; BBl 2002 7522, 2003 1112 2923
+
+Bundesgesetz
+
+834.1
+
 2. Mutterschaftsentschädigung
 Die neuen Bestimmungen gelten auch, wenn die Geburt höchstens 98 Tage vor dem
 Inkrafttreten dieser Änderung erfolgt ist. Die Entschädigungen werden jedoch frühestens ab dem Inkrafttreten dieser Änderung ausgerichtet und ausschliesslich für
@@ -1168,15 +1132,6 @@ zurückerstattet.
 2 Der Taggeldanspruch für eine Niederkunft, die vorher erfolgt ist, bleibt vorbehal-
 
 ten.
-120
-121
-122
-123
-
-Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968 (AS 1969 310; BBl 1968 II 85).
-SR 832.20 Anhang Ziff. 3
-SR 210
-AS 2005 1429; BBl 2002 7522, 2003 1112 2923
 
 17
 

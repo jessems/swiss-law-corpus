@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 13 giugno 2006)
+del 25 settembre 1952 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -118,8 +118,8 @@ RS 824.0
 Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437;
 FF 2002 6713, 2003 1014 2529).
 [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76 n. 1].
-Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione civile
-(RS 520.1).
+Vedi ora l’art. 22 cpv. 1 della LF del 4 ott. 2002 sulla protezione della popolazione e sulla
+protezione civile (RS 520.1).
 RS 415.0
 RS 510.10
 Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429 1437;
@@ -177,12 +177,13 @@ alla direzione di un’azienda in qualità di soci di una società in nome colle
 illimitatamente responsabili di una società in accomandita o di membri di un’altra
 unione di persone senza personalità giuridica che si prefigge uno scopo lucrativo, in
 quanto non conseguano un reddito superiore da un’attività dipendente.
+2 Le persone prestanti servizio che lavorano in un’azienda agricola in qualità di
 
+familiari possono pretendere l’assegno per l’azienda se, a causa del loro periodo di
 20
 21
 22
 23
-
 24
 25
 
@@ -191,8 +192,7 @@ Nuovo testo giusta il n. I della LF del 18 dic. 1998, in vigore dal 1° lug. 199
 Abrogato dal n. I della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695).
 Nuovo testo giusta il n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
 Nuovo testo giusta il n. III dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1). Vedi anche la disp.
-fin. di questa modifica alla fine del presente testo.
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
 Nuovo testo giusta il n. I della LF del 18 dic. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1571 1576; FF 1998 2695).
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
@@ -204,9 +204,6 @@ Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 
 Indennità per perdita di guadagno
 
-2 Le persone prestanti servizio che lavorano in un’azienda agricola in qualità di
-
-familiari possono pretendere l’assegno per l’azienda se, a causa del loro periodo di
 servizio di una certa durata, nell’azienda deve essere assunto un sostituto. Il Consiglio
 federale emana le prescrizioni particolari.26
 
@@ -931,9 +928,9 @@ Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 198
 (RU 1987 1393 1396; FF 1985 I 653).
 RS 831.10
 RS 830.1
-Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del
-diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1). Introdotto dal
-n. VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120;
+Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale
+del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1). Introdotto
+dal n. VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120;
 FF 1968 I 671).
 
 13
@@ -1037,15 +1034,6 @@ legge.
 2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS108, incluse
 le deroghe alla LPGA.
 
-Art. 30109
-Art. 31
-
-Modificazione di altre leggi federali
-
-1 La legge federale dell’11 aprile 1889110 sulla esecuzione e sul fallimento è modifi-
-
-cata come segue:
-
 100
 101
 102
@@ -1056,8 +1044,6 @@ cata come segue:
 106
 107
 108
-109
-110
 
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
@@ -1065,14 +1051,12 @@ Originario Capo quinto.
 Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
 RS 831.10
-Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2770; FF 2000 205). Nuovo testo
-giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
+Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2770; FF 2000 205). Nuovo
+testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
 RS 830.1
 RS 661
 RS 831.10
-Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-RS 281.1. Gli art. menzionati qui di seguito hanno ora un nuovo testo.
 
 15
 
@@ -1080,23 +1064,9 @@ RS 281.1. Gli art. menzionati qui di seguito hanno ora un nuovo testo.
 
 Indennità per perdita di guadagno
 
-a.
-
-nell’articolo 93, la locuzione «le indennità agli obbligati al servizio per perdita
-di guadagno» è sostituita da «le indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile»;
-
-b.
-
-l’articolo 219 seconda classe lettera i è modificato come segue:
-... .111
-
-2 L’articolo 15 dell’Organizzazione militare112, è abrogato.
-3 Nell’articolo 20 della legge sull’AVS113 e negli articoli 23 e 24 della legge federale
-
-del 19 giugno 1959114 su l’assicurazione per l’invalidità, l’espressione «legge federale
-del 25 settembre 1952 sulle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile» è sostituita da «legge federale del 25 settembre
-1952 sull’ordinamento delle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile».115
-Art. 32116
+Art. 30109
+Art. 31110
+Art. 32111
 Art. 33
 
 Adattamento dei decreti cantonali e dei regolamenti delle casse
@@ -1108,48 +1078,13 @@ Art. 34
 Entrata in vigore ed esecuzione
 
 1 La presente legge entra in vigore il 1° gennaio 1953.
-2 ...117
+2 ...112
 3 Il Consiglio federale è incaricato di eseguire la presente legge ed emana le dispo-
 
 sizioni necessarie.
 
-111
-112
-
-113
-114
-115
-116
-117
-
-16
-
-Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
-(RU 1976 57 62; FF 1975 I 1185).
-[CS 5 3; RU 1948 365, 1949 1525 art. 1 a 3, 5 lett. a a d, 1952 339 346 art. 2, ,
-1959 2125 art. 48 cpv. 2 lett. d, 1961 241, 1968 74 n. I, III, 1970 46, 1972 1069 art. 15 n. 3,
-1979 114 art. 72 lett. e, 1975 11, 1984 1324, 1990 1882, 1991 857 all. n. 10 1412,
-1992 288 all. n. 20 2392 n. I 2 2521 art. 55 n. 3, 1993 901 all. n. 5, 1994 1622 art. 22 cpv. 2.
-RU 1995 4093 all. n. 7].
-L’art. 20 cpv. ha ora un nuovo testo.
-RS 831.20
-Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57 62;
-FF 1975 I 1185).
-Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
-CO (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
-Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-
-834.1
-
-LF
-
-Disposizione finale della modifica del 20 marzo 1981118
-Se la persona prestante servizio è tenuta per sentenza giudiziale o per convenzione
-extragiudiziale a contribuire alle spese di mantenimento di un figlio naturale a tenore
-del Codice civile svizzero119 nel testo vigente innanzi il 1° gennaio 1978, per la concessione degli assegni per i figli giusta l’articolo 6 LIPG tale figlio è considerato figlio
-della persona prestante servizio.
-
-Disposizioni finali della modifica del 3 ottobre 2003120
+Disposizione finale della modifica del 20 marzo 1981113
+Disposizioni finali della modifica del 3 ottobre 2003114
 1. Indennità per chi presta servizio
 1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
 della presente modifica.
@@ -1161,6 +1096,31 @@ aliquote delle indennità. È determinante il periodo di servizio attestato dal 
 
 Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durante i 98
 giorni precedenti l’entrata in vigore della presente modifica. In questi casi tuttavia le
+109
+110
+111
+112
+113
+
+114
+
+16
+
+Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
+Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
+CO (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
+Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
+RS 832.20 all. n. 3. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437
+3453; FF 2007 5575).
+RU 2005 1429
+
+LF
+
+834.1
+
 indennità sono pagate soltanto a partire dall’entrata in vigore e soltanto per il periodo
 restante del diritto all’indennità secondo l’articolo 16d.
 3. Contratti d’assicurazione
@@ -1169,14 +1129,6 @@ di maternità decadono con l’entrata in vigore dell’ordinamento relativo all
 di maternità contemplato dalla presente legge. I premi pagati anticipatamente dopo
 tale momento vanno restituiti.
 2 Rimane salvo il diritto a indennità giornaliere inerenti a un parto avvenuto prima.
-
-118
-119
-120
-
-RS 832.20 all. n. 3.
-RS 210
-RU 2005 1429
 
 17
 
