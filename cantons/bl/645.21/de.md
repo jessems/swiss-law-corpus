@@ -1,88 +1,83 @@
 ---
 jurisdiction: "BL"
 number: "645.21"
-title: "Verordnung über die Tätigkeit des Schulpsychologischen Dienstes"
+title: "Verordnung über den Schulpsychologischen Dienst"
 lang: "de"
-version: "1991-04-01"
-source: "https://www.lexfind.ch/tolv/7170/de"
+version: "2008-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/645.21/versions/257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1989"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 645.21
 
-Verordnung
-über die Tätigkeit des Schulpsychologischen Dienstes
+Verordnung<br>über den Schulpsychologischen Dienst
 
-2
+Vom 22.04.2008 (Stand 01.08.2008)
 
-645.21
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:
 
-i.
-k.
+###### § 1 Zuständigkeit
 
-Informations- und Aufklärungsarbeit in der Öffentlichkeit;
-fachliche Fortbildung und Auseinandersetzung mit sich verändernden schulischen und gesellschaftlichen Fragen;
-Prophylaxe bezüglich der genannten Tätigkeitsbereiche.
+<sup>1</sup> Der Schulpsychologische Dienst ist Ansprechpartner für Eltern und ihre Kinder mit Wohnsitz im Kanton Basel-Landschaft einerseits, für Lehrpersonen und Schulbehörden andererseits.
 
-l.
-Vom 23. April 1991
+<sup>2</sup> Er unterstützt die Volksschule (Regel- und Sonderschulen) und die Sekundarstufe II in ihrem Bildungsauftrag.
 
-GS 30.572
+###### § 2 Auftrag
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 66 Absatz 2 des
-Schulgesetzes vom 26. April 19791, beschliesst:
-§1
-Eltern, Lehrerinnen und Lehrer, Schülerinnen und Schüler sowie Schulbehörden
-haben die Möglichkeit, sich in Erziehungs-, Schul- und Lernfragen beraten zu
-lassen.
-§2
-1
-Die Schulpsychologinnen und Schulpsychologen arbeiten fachlich selbständig.
-2
-Sie entscheiden über die zur Beratung notwendigen Abklärungen.
-§3
-Der Schulpsychologische Dienst hat insbesondere folgende Aufgaben:
-a. Beratung im Zusammenhang mit dem Schuleintritt;
-b. Beratung von Eltern oder Lehrkräften in Erziehungs- und Schulfragen der
-Kinder, u.a. bei Lernstörungen, Leistungsschwächen oder Verhaltensauffälligkeiten;
-c. Beratung im Zusammenhang mit der Aufnahme von Massnahmen der Sonderschulung;
-d. Beratung beim Übertritt in andere Schultypen;
-e. Beratung von Jugendlichen nach der obligatorischen Schulzeit in Lehre,
-Gymnasium oder Seminar;
-f. Beratung von Lehrerinnen und Lehrern;
-g. Mitarbeit in der Lehrerinnen- und Lehrerausbildung und -fortbildung;
-h. Zusammenarbeit mit anderen inner- und ausserkantonalen Dienst- und
-Fachstellen;
+<sup>1</sup> Der Schulpsychologische Dienst berät und unterstützt Schülerinnen und Schüler sowie deren Erziehungsberechtigte in Fragen des Lernens, des Verhaltens und der Entwicklung.
 
-1
+<sup>2</sup> Er berät Schulleitungen oder Behörden in schulpsychologischen Fragestellungen mit fachlichem Rat.
 
-GS 26.179, SGS 640
+<sup>3</sup> Er vermittelt zwischen individuellen Bildungsbedürfnissen und schulischen Angeboten dort, wo die subjektive Situation einer Schülerin oder eines Schülers dies erfordert.
 
-46 - 1.9.1991
+<sup>4</sup> Er stellt seine Bemühungen in den Dienst positiver Schullaufbahnen und beantragt mit Zustimmung der Inhaber der elterlichen Sorge bei den zuständigen Behörden die notwendigen Massnahmen.
 
-§4
-1
-Kinder und Jugendliche können dem Schulpsychologischen Dienst nur mit dem
-Einverständnis der Inhaberinnen und Inhaber elterlicher Verantwortung angemeldet werden. Eltern oder urteilsfähige Jugendliche können sich auch selbst anmelden.
-2
-Die schulpsychologischen Beratungen sind freiwillig und kostenlos.
-3
-Die Schulpsychologin oder der Schulpsychologe beantragt mit Zustimmung der
-Inhaber elterlicher Verantwortung die notwendigen Massnahmen bei den zuständigen Behörden.
-4
-Die Schulpsychologinnen und Schulpsychologen unterstehen im Zusammenhang mit ihrer psychologischen Beratungstätigkeit der Schweigepflicht.
-§5
-Die Organisation des Schulpsychologischen Dienstes wird in der Dienstordnung
-festgelegt.
-§6
-Die Regierungsratsverordnung vom 29. Juli 1980 über den Schulpsychologischen
-Dienst und die Erziehungsberater1 wird aufgehoben.
-§7
-Diese Verordnung tritt am 1. April 1991 in Kraft.
+<sup>5</sup> Er gewährleistet als kantonale Fachstelle eine kantonsweit einheitliche Anwendung der Indikationsstellungen.
 
-1
+###### § 3 Grundsätze der Tätigkeit
 
-GS 27.513
+<sup>1</sup> Die Schulpsychologinnen und Schulpsychologen arbeiten fachlich selbständig.
+
+<sup>2</sup> Sie entscheiden über die zur Beratung notwendigen psychologischen Abklärungen und Methoden.
+
+<sup>3</sup> Die Inanspruchnahme schulpsychologischer Leistungen ist freiwillig und kostenlos.
+
+<sup>4</sup> Die Anmeldung einer Schülerin oder eines Schülers erfolgt durch die Erziehungsberechtigten, mit deren Einwilligung durch die Lehrperson oder Dritte.
+
+<sup>5</sup> Urteilsfähige Jugendliche können sich auch selbst anmelden.
+
+<sup>6</sup> Über den Umgang mit persönlichen Daten gelten die kantonalen Bestimmungen des Datenschutzes.
+
+###### § 4 Qualitätssicherung
+
+<sup>1</sup> Die interne Qualitätssicherung wird durch regelmässigen fachlichen Austausch sichergestellt.
+
+<sup>2</sup> Die externe Qualitätssicherung geschieht durch Supervision und Fortbildung.
+
+<sup>3</sup> Der Schulpsychologische Dienst arbeitet nach ethischen und fachlichen Richtlinien der Föderation Schweizer Psychologinnen und Psychologen (FSP)
+
+###### § 5 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung 23. April 1991[^2] über die Tätigkeit des Schulpsychologischen Dienstes vom wird aufgehoben.
+
+###### § 6 In-Kraft-Treten
+
+<sup>1</sup> Diese Verordnung tritt am 1 August 2008 in Kraft.
+
+GS 36.0636
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 22.04.2008 | 01.08.2008 | Erlass | Erstfassung | GS 36.0636 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 22.04.2008 | 01.08.2008 | Erstfassung | GS 36.0636 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: GS 30.572, SGS 645.21
