@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.21"
 title: "Rahmenordnung für den Bachelor of Science (BSc) in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/130255/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/130260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23155"
 format: "pdf"
 ---
@@ -21,15 +21,18 @@ der Universität Zürich
 Der Universitätsrat beschliesst:
 
 A. Allgemeine Bestimmungen
-§ 1. 1 Das Bachelorstudium ist auf die Vermittlung einer grund- Zweck und Titel
+§ 1.3 1 Das Bachelorstudium ist auf die Vermittlung einer grund- Zweck und Titel
 legenden wissenschaftlichen Bildung und eines methodischen wissenschaftlichen Denkens ausgerichtet. Es befähigt zum wissenschaftlichen
 Weiterstudium auf der Masterstufe oder zum Übertritt in wissenschaftlich orientierte Berufsfelder.
 2 Die Fakultät verleiht für ein bestandenes Bachelorstudium den
-akademischen Grad eines Bachelor of Science in Informatik. Der
-Bachelorabschluss erfolgt in Richtung Wirtschaftsinformatik.
-3 Der Titel «Bachelor of Science» wird mit «BSc» abgekürzt. Er
-kann mit dem Zusatz «Universität Zürich» bzw. «University of
-Zurich» geführt werden.
+akademischen Grad eines Bachelor of Science in Informatik. Die
+Fakultät kann diesen Titel mit zusätzlichen Angaben zur gewählten
+Studienrichtung versehen.
+3 Der Studienabschluss erfolgt in einer der in der Studienordnung
+aufgeführten Studienrichtungen. Die Studienordnung regelt die Einzelheiten.
+4 Der Titel «Bachelor of Science» wird mit «BSc» abgekürzt. Er
+kann mit dem Zusatz «Universität Zürich» bzw. «University of Zurich»
+geführt werden.
 § 2. Die Fakultät erlässt eine Studienordnung, in der insbeson- Studienordnung
 dere die Anforderungen für den Bachelorabschluss sowie die Modalitäten der Prüfungen und Leistungsnachweise geregelt werden.
 § 3. 1 Zur Behandlung von Anträgen im Zusammenhang mit der PrüfungsErbringung oder Anerkennung von Prüfungsleistungen bestimmt der delegierte oder
@@ -37,12 +40,7 @@ Lehrbereich eine Prüfungsdelegierte oder einen Prüfungsdelegierten. Prüfungsd
 2 Die Fakultät überträgt der oder dem Prüfungsdelegierten die
 notwendigen Entscheidungsbefugnisse.
 
-B. Das Punktesystem
-§ 4. 1 Zur Messung aller Studienleistungen dient das Europäische ECTS und
-Module
-Punktetransfer- und -akkumulierungssystem ECTS.
-
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 1
 
@@ -50,6 +48,12 @@ Punktetransfer- und -akkumulierungssystem ECTS.
 
 Rahmenordnung für den Bachelor of Science (BSc)
 
+B. Das Punktesystem
+ECTS und
+Module
+
+§ 4. 1 Zur Messung aller Studienleistungen dient das Europäische
+Punktetransfer- und -akkumulierungssystem ECTS.
 2 Der Stoff wird in inhaltlich und zeitlich kohärente Einheiten, die
 so genannten Module, gegliedert. Für jedes bestandene Modul wird
 eine Anzahl von Punkten vergeben, die dem für das Bestehen des
@@ -117,16 +121,15 @@ werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren
 solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen
 entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von
 Modulen, insbesondere im Zusammenhang mit § 11.
-§ 10. 1 Nach Ende jedes Semesters wird den Studierenden eine Datenabschrift
-Datenabschrift («Transcript of Records») ihrer bisherigen Studienleistungen bereitgestellt. Diese enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und
-Noten. Sie weist sowohl die bestandenen wie auch die nicht bestandenen Module aus.
-2 Die Studierenden sind verpflichtet, allfällige Unstimmigkeiten
-innerhalb von 30 Tagen dem Lehrbereichssekretariat schriftlich anzuzeigen.
-3 Der Rekurs richtet sich nach der Verordnung über Organisation
-und Verfahren der Rekurskommission der Zürcher Hochschulen vom
-19. Oktober 19982.
+§ 10.3 1 Nach Ende jedes Semesters erhalten die Studierenden Leistungseinen Leistungsausweis («Transcript of Records») ihrer bisherigen ausweis
+Studienleistungen. Dieser enthält eine Aufstellung über alle bisher
+absolvierten Module mit den dafür vergebenen Punkten und Noten.
+Er weist sowohl die bestandenen wie auch die nicht bestandenen
+Module aus.
+2 Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die
+Rekurskommission der Zürcher Hochschulen.
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 3
 
@@ -154,8 +157,9 @@ Studiendauer von drei Jahren.
 Gliederung
 
 § 13. 1 Das Bachelorstudium ist gegliedert in eine Assessmentstufe und eine Bachelorstufe.
-2 In der Assessmentstufe müssen 60 Punkte erworben werden; diese
-umfassen den Stoff des ersten Studienjahrs. Das endgültige Nichtbestehen der Assessmentstufe führt zum Ausschluss vom Bachelorstudium der Informatik in Richtung Wirtschaftsinformatik.
+2 In der Assessmentstufe müssen 60 Punkte erworben werden;
+diese umfassen den Stoff des ersten Studienjahrs. Das endgültige
+Nichtbestehen der Assessmentstufe führt zum Ausschluss vom Bachelorstudium der Informatik in allen Studienrichtungen.3
 3 In der Bachelorstufe müssen mindestens 120 Punkte erworben
 werden. Die Möglichkeiten des Punkteerwerbs in der Bachelorstufe
 sind eingeschränkt, solange die Assessmentstufe nicht bestanden ist.
@@ -213,7 +217,7 @@ zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung von Deut
 vorgesehenen Sprache ist mit Zustimmung der Dozentin oder des
 Dozenten des betreffenden Moduls erlaubt.
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 5
 
@@ -230,38 +234,33 @@ Notengebung
 wobei 6 die beste und 1 die geringste Leistung bezeichnet. Noten unter
 4 sind ungenügend. Viertelnoten sind zulässig.
 
-Betrug
+Betrugshandlungen
 
-§ 21. Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte
-Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit
-Dritten kommuniziert, die Bachelorarbeit nicht selbstständig verfasst
-hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, ist durch Beschluss des Fakultätsausschusses die
-Prüfung für nicht bestanden und sind allenfalls ausgestellte Ausweise
-und Datenabschriften für ungültig zu erklären. Wurde auf Grund der
-für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind
-einzuziehen.
+§ 21.3 1 Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer
+Prüfung unerlaubterweise mit Dritten kommuniziert, Plagiate einreicht, die Bachelorarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen
+hat, erklärt die Fakultät den Leistungsausweis als nicht bestanden.
+2 Der Fakultätsausschuss beschliesst, ob ein Disziplinarverfahren
+beantragt werden soll.
+3 In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt.
+Abhängig von der Schwere des Falls sind leichtere oder weitergehende
+Sanktionen möglich.
+4 Wurde aufgrund einer für ungültig erklärten Prüfung ein Titel
+gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
 
 E. Die Assessmentstufe
 Zweck
 
-§ 22. Das erste Studienjahr des Bachelorstudiums ist eine so
-genannte Assessmentstufe. In der Assessmentstufe erwerben die Studierenden Grundkenntnisse in Informatik sowie in Wirtschaftswissenschaften, Mathematik und Statistik und erbringen den Nachweis, dass
-sie sich für das Studium der Informatik in Richtung Wirtschaftsinformatik eignen.
+§ 22.3 Das erste Studienjahr des Bachelorstudiums ist eine sogenannte Assessmentstufe. In der Assessmentstufe erwerben die Studierenden Grundkenntnisse in Informatik sowie in weiteren Gebieten
+entsprechend der gewählten Studienrichtung und erbringen den Nachweis, dass sie sich für das gewählte Studium eignen.
 
 Beginn und
 Dauer
 
-§ 23. 1 Die Assessmentstufe beginnt im Wintersemester und erstreckt sich über zwei Semester. Insgesamt sind 60 Punkte aus folgenden Gebieten zu erwerben: Informatik, Betriebswirtschaftslehre,
-Mathematik, Statistik sowie Formen und Methoden des wissenschaftlichen Arbeitens.
+§ 23. 1 Die Assessmentstufe beginnt im Herbstsemester und erstreckt sich über zwei Semester.3
 2 Bis zum vollständigen oder bedingten Bestehen der Assessmentstufe (vgl. § 24) dürfen die Studierenden nur Punkte in Modulen der
 Assessmentstufe sowie in geeigneten Modulen anderer Studiengänge
 erwerben.
 3 Die Studienordnung regelt die Einzelheiten.
-
-Zulassung
-
-§ 24. 1 Wer in den Veranstaltungen der Assessmentstufe 60 Punkte
-erworben hat, hat die Assessmentstufe bestanden und ist ohne Einschränkungen zur Bachelorstufe zugelassen.
 
 6
 
@@ -269,19 +268,22 @@ Rahmenordnung für den Bachelor of Science (BSc)
 
 415.423.21
 
+§ 24.3 1 Wer die gemäss § 13 Abs. 2 bzw. Abs. 3 geforderte Punkt- Bestehen
+zahl in den Veranstaltungen der Assessmentstufe erworben hat, hat
+die Assessmentstufe bestanden und ist ohne Einschränkungen zur
+Bachelorstufe zugelassen.
 2 Wer im ersten Studienjahr mindestens die in der Studienordnung
-geforderte Punktzahl erreicht, hat die Assessmentstufe bedingt bestanden und darf Punkte aus den Veranstaltungen der Bachelorstufe
-erwerben. Sie oder er muss jedoch die fehlenden Punkte der Assessmentstufe innerhalb des zweiten Studienjahrs erwerben.4
+für die gewählte Studienrichtung geforderte Punktzahl erreicht, hat
+die Assessmentstufe bedingt bestanden und darf Punkte aus den Veranstaltungen der Bachelorstufe erwerben. Sie oder er muss jedoch die
+fehlenden Punkte der Assessmentstufe innerhalb des zweiten Studienjahrs erwerben.
 3 Wer die Leistungen der Assessmentstufe zwei Jahre nach Studienbeginn noch nicht erbracht hat oder in Modulen der Assessmentstufe
 insgesamt mehr als sechs Fehlversuche gemäss § 8 unternommen hat,
 hat die Assessmentstufe endgültig nicht bestanden und wird vom
-Bachelorstudium der Informatik in Richtung Wirtschaftsinformatik
-ausgeschlossen.
-
+Bachelorstudium der Informatik in allen Studienrichtungen ausgeschlossen.
 § 25. Das Bestehen der Assessmentstufe wird schriftlich bestätigt. Bestätigung und
 Die Punkte der bestandenen Assessmentstufe sind unbefristet für den Geltungsdauer
 Bachelorabschluss anrechenbar (vgl. § 30).
-§ 26. In begründeten Ausnahmefällen kann die oder der Prüfungs- Fristverlängedelegierte eine Fristverlängerung für das Bestehen der Assessment- rung
+§ 26. In begründeten Ausnahmefällen kann die oder der Prüfungs- Fristdelegierte eine Fristverlängerung für das Bestehen der Assessment- verlängerung
 stufe über zwei Jahre hinaus bewilligen.
 
 F. Die Bachelorstufe
@@ -295,11 +297,7 @@ sie äquivalente Leistungen erbracht haben. Über die Äquivalenz entscheidet di
 Modulen der Bachelorstufe sowie in ausgewählten, im kommentierten
 Vorlesungsverzeichnis entsprechend gekennzeichneten Vertiefungsmodulen der Masterstufe zu erwerben.
 4 Bereits während der Assessmentstufe erworbene Punkte in Modulen anderer Studiengänge gemäss § 23 Abs. 2 werden angerechnet. Allfällige nicht bestandene Leistungsnachweise zu solchen Modulen werden auf die Summe der Fehlversuche in der Bachelorstufe übertragen.
-§ 28. 1 Die Bachelorstufe umfasst überwiegend Module aus Ge- Punkteanzahl
-bieten der Informatik. Hinzu kommen Module aus Gebieten der Wirtschaftswissenschaften, der Mathematik und der Statistik sowie des
-wissenschaftlichen Arbeitens. Ferner können in begrenztem Umfang
-Module ausserhalb der vorgenannten Gebiete absolviert werden.
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 7
 
@@ -307,6 +305,10 @@ Module ausserhalb der vorgenannten Gebiete absolviert werden.
 
 Rahmenordnung für den Bachelor of Science (BSc)
 
+Punkteanzahl
+
+§ 28. 1 Die Module der Bachelorstufe richten sich nach der gewählten Studienrichtung. Die Studienordnung legt entsprechende Gebiete
+und Veranstaltungsformen fest.3
 2 Die Studienordnung regelt die Einzelheiten, insbesondere legt sie
 inhaltliche Bedingungen für den Erwerb von Punkten in bestimmten
 Gebieten und Veranstaltungsformen fest.
@@ -339,16 +341,12 @@ anderseits.
 Anrechnung von Punkten, die zu einem früheren Zeitpunkt erworben
 worden sind, bewilligen.
 
-Abschluss,
-Notenberechnung
-und Prädikate
+Abschluss
 
-§ 31. 1 Das Bachelor-Studium ist erfolgreich abgeschlossen, wenn
+§ 31. 1 Das Bachelorstudium ist erfolgreich abgeschlossen, wenn
 unter Einhaltung der in der Studienordnung genannten Bedingungen
-insgesamt mindestens 180 Punkte erworben worden sind (davon 60 in
-der Assessmentstufe), die gemäss § 30 Abs. 2 anrechenbar sind.
-2 Darüber hinaus können bis zu 30 weitere Punkte für den Bachelorabschluss angerechnet werden, sofern die in dieser Rahmenordnung
-und der Studienordnung genannten Bedingungen erfüllt sind.
+insgesamt mindestens 180 Punkte erworben worden sind, die gemäss
+§ 30 Abs. 2 anrechenbar sind.3
 
 8
 
@@ -356,6 +354,8 @@ Rahmenordnung für den Bachelor of Science (BSc)
 
 415.423.21
 
+2 Darüber hinaus können bis zu 30 weitere Punkte für den Bachelorabschluss angerechnet werden, sofern die in dieser Rahmenordnung
+und der Studienordnung genannten Bedingungen erfüllt sind.
 3 Der Notendurchschnitt ergibt sich aus dem mit der jeweiligen
 Punktzahl gewichteten Durchschnitt der Einzelnoten aller bestandenen
 benoteten Module der Bachelorstufe, die gemäss Abs. 1 und 2 anrechenbar sind. Die Berechnung des Notendurchschnitts erfolgt exakt,
@@ -365,11 +365,10 @@ Notendurchschnitte folgende Prädikate verliehen:
 5,5 bis 6: summa cum laude (mit Auszeichnung)
 5 bis unter 5,5: magna cum laude (sehr gut).
 
-§ 32. Wird die Bachelorarbeit auch im Wiederholungsfall als Ausschluss
+§ 32.3 Wird die Bachelorarbeit auch im Wiederholungsfall als Ausschluss
 ungenügend bewertet oder sind in anderen Modulen, die für den
 Bachelorabschluss anrechenbar sind (und die nicht zur Assessmentstufe gehören) insgesamt mehr als acht Fehlversuche gemäss § 8 unternommen worden, so hat die betreffende Kandidatin oder der betreffende Kandidat die geforderten Studienleistungen endgültig nicht
-erbracht und wird vom Bachelorstudium der Informatik in Richtung
-Wirtschaftsinformatik ausgeschlossen.
+erbracht und wird vom Bachelorstudium der Informatik in allen Studienrichtungen ausgeschlossen.
 § 33. Auf der Bachelorstufe gelten für die Anerkennung von Anrechnung
 Punkten, die an einer anderen anerkannten Hochschule, einem ande- externer
 ren Lehrbereich oder einer anderen Fakultät erworben worden sind, Studienleistungen
@@ -386,7 +385,7 @@ G. Zeugnis, Urkunde und Diplomzusatz
 § 34. Die Absolventinnen und Absolventen des Bachelorstudiums Abschlusserhalten drei Dokumente: das Zeugnis, die Urkunde und den Diplom- dokumente
 zusatz.
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 9
 
@@ -394,15 +393,13 @@ zusatz.
 
 Rahmenordnung für den Bachelor of Science (BSc)
 
-Datenabschrift
+Zeugnis
 
 § 35. 1 Nach der Promotionssitzung des Fakultätsausschusses wird
-der Kandidatin oder dem Kandidaten eine Datenabschrift als Zeugnis
-zugestellt. Dieses Zeugnis enthält die Ergebnisse sämtlicher gemäss
+der Kandidatin oder dem Kandidaten ein Leistungsausweis als Zeugnis zugestellt. Dieses Zeugnis enthält die Ergebnisse sämtlicher gemäss
 § 31 für den Bachelorabschluss anrechenbaren Module sowie den dabei erzielten Notendurchschnitt. Ferner werden mit entsprechenden
-Kennzeichnungen alle nicht bestandenen Module sowie alle an der
-Universität Zürich bestandenen, aber nicht für den Bachelorabschluss
-angerechneten Module ausgewiesen.
+Kennzeichnungen alle an der Universität Zürich bestandenen, aber
+nicht für den Bachelorabschluss angerechneten Module ausgewiesen.3
 2 Das Zeugnis gilt als Ausweis über den bestandenen Studienabschluss.
 
 Ernennung und
@@ -434,7 +431,7 @@ werden durch Beschluss des Lehrbereichs geordnet.
 § 39. 1 Studierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem Wintersemester 2004/05 aufgenommen
 haben, können das Diplom nach PPO 2001 der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik
 an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
-vom 26. Februar 2001 (PPO 2001)3 noch wie folgt erwerben:
+vom 26. Februar 2001 (PPO 2001)2 noch wie folgt erwerben:
 2 Die Teilprüfungen der Vorprüfung (einschliesslich möglicher Verschiebungen oder Wiederholungen) können noch wie folgt absolviert
 werden:
 – Mathematik I, Statistik und Volkswirtschaftslehre I bis zum
@@ -457,31 +454,30 @@ Mathematik II und Grundlagen des Operations Research bis zum
 3 Das Diplom nach alter Ordnung muss bis spätestens 30. April
 2010 abgeschlossen sein.
 4 Studierenden, welche die Vorprüfung nach den Bestimmungen
-der PPO 20013 begonnen, aber nicht abgeschlossen haben oder die
+der PPO 20012 begonnen, aber nicht abgeschlossen haben oder die
 einen Vorprüfungsausweis nach anderen, aufgehobenen Prüfungsordnungen der Wirtschaftswissenschaftlichen Fakultät vorlegen, anerkennt die oder der Prüfungsdelegierte auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen der Assessmentbzw. der Bachelorstufe. Nicht bestandene Teilprüfungen werden dabei
 auf die Summe der Fehlversuche der jeweiligen Stufe angerechnet.
-5 Studierende, welche die Vorprüfung nach PPO 20013 abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der
+5 Studierende, welche die Vorprüfung nach PPO 20012 abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der
 vorliegenden Rahmenordnung erwerben. Die Anerkennung bereits
 erbrachter Studienleistungen erfolgt analog zu Abs. 4 durch die Prüfungsdelegierte oder den Prüfungsdelegierten. Wer von dieser Möglichkeit Gebrauch macht, verliert das Recht auf einen Diplomabschluss nach alter Ordnung gemäss Abs. 3.
 § 40. 1 Die vorliegende Rahmenordnung tritt auf Beginn des Win- Inkraftsetzung
 tersemesters 2004/05 (1. September 2004) in Kraft. Auf den gleichen
 Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001
-(PPO 2001)3 grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Diplom
+(PPO 2001)2 grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Diplom
 gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens
 30. April 2010 weiter.
 2 Bis zum Erlass einer neuen Promotionsordnung für das Doktorat
-in Informatik gelten ferner die Bestimmungen der PPO 20013 für das
+in Informatik gelten ferner die Bestimmungen der PPO 20012 für das
 Doktorat in Informatik weiter.
 
 1
 
 OS 59, 209.
-LS 415.111.7.
-3 LS 415.423.2.
-4 Fassung gemäss URB vom 18. September 2006 (OS 61, 358). In Kraft seit
-1. Oktober 2006.
+LS 415.423.2.
+3 Fassung gemäss URB vom 6. April 2009 (OS 64, 174). In Kraft seit 1. August
+2008.
 2
 
-1. 1. 07 - 55
+1. 7. 09 - 65
 
 11
