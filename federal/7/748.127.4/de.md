@@ -5,809 +5,401 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/206"
 title: "Verordnung des UVEK vom 19. März 2004 über Luftfahrzeug-Instandhaltungsbetriebe (VLIb)"
 short: "VLIb"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/206/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-206-20040401-de-pdf-a.pdf"
-format: "pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/206/20080801/de/xml/fedlex-data-admin-ch-eli-cc-2004-206-20080801-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung 2
-über Luftfahrzeug-Unterhaltsbetriebe
-
 748.127.4
 
-(V 2 LUb)
-vom 19. März 2004 (Stand am 6. April 2004)
+Verordnung des UVEK <br>über Luftfahrzeug-Instandhaltungsbetriebe
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation,
-gestützt auf die Artikel 57 und 58 des Luftfahrtgesetzes vom 21. Dezember 19481
-(LFG),
+(VLIb)**[^1]**
+
+vom 19. März 2004 (Stand am 1. August 2008)
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation,
+
+gestützt auf die Artikel 57 Absätze 1 und 2 sowie 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 1948[^2] (LFG),[^3]
+
 verordnet:
 
-1. Abschnitt: Allgemeines
-Art. 1
+# 1. Abschnitt: Allgemeines
 
-Sachlicher Geltungsbereich
+###### Art. 1[^4] Gegenstand, Geltungsbereich und anwendbares Recht
 
-Diese Verordnung gilt für Unternehmen, die Unterhaltsarbeiten nach der Verordnung vom 18. September 19952 über die Lufttüchtigkeit von Luftfahrzeugen (VLL)
-durchführen oder bescheinigen an:
-a.
+<sup>1</sup> Diese Verordnung gilt für Unternehmen, die Instandhaltungsarbeiten nach der Verordnung des UVEK vom 18. September 1995[^5] über die Lufttüchtigkeit von Luftfahrzeugen (VLL) durchführen und bescheinigen.
 
-Luftfahrzeugen, ausgenommen Helikoptern, die nicht im gewerbsmässigen
-Lufttransport gemäss der Verordnung vom 8. September 19973 über den
-Betrieb von Flugzeugen im gewerbsmässigen Lufttransport (VJAR-OPS 1)
-eingesetzt werden und eine maximale Abflugmasse von 5700 kg oder weniger aufweisen;
+<sup>2</sup>
 
-b.
+Sie gilt nur, soweit nicht gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999[^6] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen) eine der folgenden EG-Verordnungen in der für die Schweiz jeweils verbindlichen Fassung anwendbar ist:
 
-Helikoptern, die nicht im gewerbsmässigen Lufttransport gemäss der
-Verordnung vom 23. November 19734 über die Betriebsregeln im gewerbsmässigen Luftverkehr (VBR 1) eingesetzt werden und eine maximale
-Abflugmasse von 3175 kg oder weniger aufweisen;
+- a. Verordnung (EG) Nr. 1592/2002;
+- b. Verordnung (EG) Nr. 2042/2003.
 
-c.
+<sup>3</sup> Sie gilt für Unternehmen, die in der Schweiz Instandhaltungsarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen durchführen oder bescheinigen, und für schweizerische Unternehmen dieser Art auf dem Flughafen Basel-Mülhausen.
 
-Luftfahrzeugen der Sonderkategorie, die der Unterkategorie «Historisch»
-zugeteilt sind;
+<sup>4</sup>
 
-d.
+Soweit nicht strengere ausländische Vorschriften anwendbar sind, gilt die Verordnung sinngemäss auch für schweizerische Unternehmen, die Instandhaltungsarbeiten durchführen oder bescheinigen:
 
-Luftfahrzeugteilen, die in die Luftfahrzeuge nach Buchstaben a–c eingebaut
-werden.
+- a. in der Schweiz an ausländischen Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen;
+- b. im Ausland an schweizerischen Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen;
+- c. im Ausland an ausländischen Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen.
 
-Art. 2
+<sup>5</sup> Zwischenstaatliche Vereinbarungen über die Instandhaltung von Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen bleiben vorbehalten.
 
-Örtlicher Geltungsbereich
+###### Art. 2[^7]
 
-1 Die Verordnung gilt für Unternehmen, die in der Schweiz Unterhaltsarbeiten an
-
-Luftfahrzeugen oder Luftfahrzeugteilen durchführen oder bescheinigen und für
-schweizerische Unternehmen auf dem Flughafen Basel-Mülhausen.
-AS 2004 1661
-1
-SR 748.0
-2
-SR 748.215.1
-3
-SR 748.127.8
-4
-SR 748.127.1
-
-1
-
-748.127.4
-
-Luftfahrt
-
-2 Soweit nicht strengere ausländische Vorschriften anwendbar sind, gilt die Verord-
-
-nung sinngemäss auch für schweizerische Unternehmen, die Unterhaltsarbeiten
-durchführen oder bescheinigen:
-a.
-
-in der Schweiz an ausländischen Luftfahrzeugen oder Luftfahrzeugteilen;
-
-b.
-
-im Ausland an schweizerischen Luftfahrzeugen oder Luftfahrtzeugteilen;
-
-c.
-
-im Ausland an ausländischen Luftfahrzeugen oder Luftfahrzeugteilen.
-
-3 Zwischenstaatliche Vereinbarungen über den Unterhalt von Luftfahrzeugen und
-
-Luftfahrzeugteilen bleiben vorbehalten.
-Art. 3
-
-Begriffe
+###### Art. 3 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
 
-Unterhaltsbetrieb: ein für die Durchführung von Luftfahrzeug-Unterhaltsarbeiten zugelassenes Unternehmen;
+- a. *Instandhaltungs**b**e**trieb*[^8]*:* ein für die Durchführung von Luftfahrzeug-Instandhaltungsarbeiten[^9] zugelassenes Unternehmen;
+- b. *Verantwortlicher Geschäftsführer:* im Luftfahrzeug- Instandhaltungsbetrieb mit umfassender Weisungsbefugnis versehene Person, die auch über die Mittel verfügen kann, um alle zur Durchführung der vorgesehenen Instandhaltungsarbeiten notwendigen Anschaffungen finanzieren und die Instandhaltungsarbeiten nach den behördlich geforderten Normen durchführen zu können;
+- c.[^10] *freigabeberechtigte Person:*Person, die vom Bundesamt für Zivilluftfahrt (BAZL) nach der Verordnung vom 25. August 2000[^11] über das Luftfahrzeug-Instandhaltungspersonal (VLIp) oder nach dem Anhang III der Verordnung (EG) Nr. 2042/2003[^12] ermächtigt worden ist, Freigabebescheinigungen auszustellen;
+- d. *Instandhaltungsbetriebshandbuch*[^13]*:*zusammengestellte Unterlagen, in denen der Instandhaltungsbetrieb seine Organisation, Verfahren und die Durchführung, Überwachung und Bescheinigung von Instandhaltungsarbeiten regelt;
+- e. *Instandhaltungsaufzeichnungen*[^14]*:*Unterlagen wie Technische Akten, Arbeitsberichte, Freigabebescheinigungen[^15], Prüfberichte oder Prüfnachweise;
+- f.[^16] *Instandhaltungsarbeiten*: Kontroll-, Überholungs‑, Änderungs-, Austausch- und Reparaturarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen.
 
-b.
+# 2. Abschnitt: Instandhaltungsbetriebsausweis[^17]
 
-Verantwortlicher Geschäftsführer: im Luftfahrzeug-Unterhaltsbetrieb mit
-umfassender Weisungsbefugnis versehene Person, die auch über die Mittel
-verfügen kann, um alle zur Durchführung der vorgesehenen Unterhaltsarbeiten notwendigen Anschaffungen finanzieren und die Unterhaltsarbeiten nach
-den behördlich geforderten Normen durchführen zu können;
+###### Art. 4 Ausweispflicht
 
-c.
+<sup>1</sup> Betriebe, die nach Artikel 1 Instandhaltungsarbeiten durchführen oder bescheinigen, müssen einen Ausweis für Luftfahrzeug- Instandhaltungsbetriebe (Instandhaltungsbetriebsausweis) haben.
 
-Bescheinigungsberechtigte Personen: Personen, die vom Bundesamt für
-Zivilluftfahrt (Bundesamt) nach der Verordnung vom 25. August 20005 über
-das Luftfahrzeug-Unterhaltspersonal (VUP) ermächtigt worden sind, Unterhaltsbescheinigungen auszustellen;
+<sup>2</sup> Keinen Ausweis benötigen Betriebe, die im Unterauftrag Instandhaltungsarbeiten durchführen, welche durch den auftraggebenden Instandhaltungsbetrieb nach Artikel 20 Absatz 2 überwacht und bescheinigt werden.
 
-d.
+###### Art. 5 Instandhaltungsbetriebe im Ausland
 
-Unterhaltsbetriebshandbuch: zusammengestellte Unterlagen, in denen der
-Unterhaltsbetrieb seine Organisation, Verfahren und die Durchführung,
-Überwachung und Bescheinigung von Unterhaltsarbeiten regelt;
+An Instandhaltungsbetriebe im Ausland werden keine Instandhaltungsbetriebsausweise abgegeben.
 
-e.
+###### Art. 6 Tätigkeitsgebiete
 
-Unterhaltsaufzeichnungen: Unterlagen wie Technische Akten, Arbeitsberichte, Unterhaltsbescheinigungen, Prüfberichte oder Prüfnachweise.
+Im Instandhaltungsbetriebsausweis sind die Tätigkeitsgebiete eingetragen, für die der Betrieb eine Berechtigung hat. Das BAZL[^18] erlässt Richtlinien über die möglichen Tätigkeitsgebiete, für die ein Instandhaltungsbetriebsausweis erworben werden kann.
 
-2. Abschnitt: Unterhaltsbetriebsausweis
-Art. 4
+###### Art. 7 Ausnahmen
 
-Ausweispflicht
+Das BAZL kann auf begründetes Gesuch hin einen Instandhaltungsbetrieb von der Einhaltung einzelner Vorschriften dieser Verordnung befreien oder zur Durchführung von Instandhaltungsarbeiten ermächtigen, welche nicht im Instandhaltungsbetriebsausweis eingetragen sind. Die Ausnahmebewilligung kann mit Auflagen oder Bedingungen versehen werden.
 
-1 Betriebe, die nach Artikel 1 Unterhaltsarbeiten durchführen oder bescheinigen,
+# 3. Abschnitt: Voraussetzungen für die Erteilung eines Instandhaltungsbetriebsausweises
 
-müssen einen Ausweis für Luftfahrzeug-Unterhaltsbetriebe (Unterhaltsbetriebsausweis) haben.
-2 Keinen
+###### Art. 8 Gesuch
 
-Ausweis benötigen Betriebe, die im Unterauftrag Unterhaltsarbeiten
-durchführen, welche durch den auftraggebenden Unterhaltsbetrieb nach Artikel 20
-Absatz 2 überwacht und bescheinigt werden.
+Das Gesuch um Erteilung eines Instandhaltungsbetriebsausweises ist dem BAZL auf den dafür vorgesehenen Formularen zusammen mit den vollständigen Unterlagen spätestens drei Monate vor der geplanten Betriebsaufnahme einzureichen.
 
-5
-
-2
-
-SR 748.127.2
-
-Luftfahrzeug-Unterhaltsbetriebe – V2
-
-Art. 5
-
-748.127.4
-
-Unterhaltsbetriebe im Ausland
-
-An Unterhaltsbetriebe im Ausland werden keine Unterhaltsbetriebsausweise abgegeben.
-Art. 6
-
-Tätigkeitsgebiete
-
-Im Unterhaltsbetriebsausweis sind die Tätigkeitsgebiete eingetragen, für die der
-Betrieb eine Berechtigung hat. Das Bundesamt erlässt Richtlinien über die möglichen Tätigkeitsgebiete, für die ein Unterhaltsbetriebsausweis erworben werden
-kann.
-Art. 7
-
-Ausnahmen
-
-Das Bundesamt kann auf begründetes Gesuch hin einen Unterhaltsbetrieb von der
-Einhaltung einzelner Vorschriften dieser Verordnung befreien oder zur Durchführung von Unterhaltsarbeiten ermächtigen, welche nicht im Unterhaltsbetriebsausweis eingetragen sind. Die Ausnahmebewilligung kann mit Auflagen oder Bedingungen versehen werden.
-
-3. Abschnitt:
-Voraussetzungen für die Erteilung eines Unterhaltsbetriebsausweises
-Art. 8
-
-Gesuch
-
-Das Gesuch um Erteilung eines Unterhaltsbetriebsausweises ist dem Bundesamt auf
-den dafür vorgesehenen Formularen zusammen mit den vollständigen Unterlagen
-spätestens drei Monate vor der geplanten Betriebsaufnahme einzureichen.
-Art. 9
-
-Inhalt des Gesuches
+###### Art. 9 Inhalt des Gesuches
 
 Der Gesuchsteller hat nachzuweisen, dass:
-a.
 
-das Unternehmen in der Schweiz im Handelsregister eingetragen ist oder
-nicht unter die Handelsregisterpflicht fällt;
+- a. das Unternehmen in der Schweiz im Handelsregister eingetragen ist oder nicht unter die Handelsregisterpflicht fällt;
+- b. ein Instandhaltungsbetriebshandbuch vorliegt (Art. 10);
+- c. geeignete Räumlichkeiten und Anlagen vorhanden sind, die dem Instandhaltungspersonal[^19] ein fachgerechtes Arbeiten ermöglichen (Art. 11);
+- d. betriebseigenes Personal zur Verfügung steht (Art. 12);
+- e. er über die erforderlichen Ausrüstungen, Werkzeuge und das erforderliche Material verfügt (Art. 13);
+- f. die zur Ausführung der Instandhaltungsarbeiten erforderlichen Instandhaltungsunterlagen vorhanden und nachgeführt sind (Art. 14).
 
-b.
+###### Art. 10 Instandhaltungsbetriebshandbuch
 
-ein Unterhaltsbetriebshandbuch vorliegt (Art. 10);
+<sup>1</sup> Der Gesuchsteller muss in einer der drei Amtssprachen oder in englischer Sprache ein Instandhaltungsbetriebshandbuch ausarbeiten und dem BAZL zur Genehmigung einreichen.
 
-c.
+<sup>2</sup> Das Instandhaltungsbetriebshandbuch muss die Angaben und Verfahren nach Anhang 1 enthalten. Das BAZL kann den Anhang 1 ändern. Für die Form und den Aufbau des Instandhaltungsbetriebshandbuches erlässt das BAZL Richtlinien.
 
-geeignete Räumlichkeiten und Anlagen vorhanden sind, die dem Unterhaltspersonal ein fachgerechtes Arbeiten ermöglichen (Art. 11);
+<sup>3</sup> ... [^20]
 
-d.
+<sup>4</sup> Das Instandhaltungsbetriebshandbuch oder massgebliche Teile davon müssen den Personen, die im Instandhaltungsbetriebshandbuch aufgeführt sind, zugänglich sein. Der Instandhaltungsbetrieb hat dafür zu sorgen, dass das Instandhaltungsbetriebshandbuch stets nachgeführt ist.
 
-betriebseigenes Personal zur Verfügung steht (Art. 12);
+<sup>5</sup> Das BAZL kann Änderungen vorschreiben, die es zur Sicherstellung einer ordnungsgemässen Luftfahrzeuginstandhaltung[^21] als notwendig erachtet. Das Instandhaltungsbetriebshandbuch wird entsprechend geändert.
 
-e.
+<sup>6</sup> Änderungen des Instandhaltungsbetriebshandbuches nach Anhang 1 sind vom BAZL genehmigen zu lassen.
 
-er über die erforderlichen Ausrüstungen, Werkzeuge und das erforderliche
-Material verfügt (Art. 13);
+###### Art. 11 Räumlichkeiten
 
-f.
+<sup>1</sup> Der Instandhaltungsbetrieb muss für alle vorgesehenen Arbeiten über geeignete Räumlichkeiten und Anlagen verfügen. Diese müssen insbesondere die für die auszuführenden Arbeiten erforderlichen Arbeitsbedingungen sowie Schutz vor Witterungseinflüssen und Arbeitsplatzverunreinigungen bieten.
 
-die zur Ausführung der Unterhaltsarbeiten erforderlichen Unterhaltsunterlagen vorhanden und nachgeführt sind (Art. 14).
+<sup>2</sup> Für die Planung und die Leitung der vorgesehenen Arbeiten sowie für die Verwaltung von Instandhaltungsaufzeichnungen müssen geeignete Büroräumlichkeiten zur Verfügung stehen.
 
-3
+<sup>3</sup> Die Arbeitsplatzgestaltung hat auf die Besonderheiten der durchzuführenden Arbeiten Rücksicht zu nehmen.
 
-748.127.4
-Art. 10
+<sup>4</sup> Triebwerke, Propeller, Luftfahrzeugteile, Ausrüstungen sowie Werkzeuge, Material und Prüfgeräte sind in geeigneten Räumen zu lagern.[^22] Verwendbare Teile sind von nicht verwendbaren getrennt aufzubewahren. Durch die Lagerung dürfen die Teile weder beschädigt noch sonst in ihrer Qualität beeinträchtigt werden.
 
-Luftfahrt
+###### Art. 12 Personal
 
-Unterhaltsbetriebshandbuch
+<sup>1</sup>
 
-1 Der Gesuchsteller muss in einer der drei Amtssprachen oder in englischer Sprache
+Dem BAZL sind zur Genehmigung zu melden:
 
-ein Unterhaltsbetriebshandbuch ausarbeiten und dem Bundesamt zur Genehmigung
-einreichen.
-2 Das Unterhaltsbetriebshandbuch muss die Angaben und Verfahren nach Anhang 1
+- a. ein vom Gesuchsteller als geeignet erachteter verantwortlicher Geschäftsführer;
+- b. die dem verantwortlichen Geschäftsführer unterstellten leitenden Personen.
 
-enthalten. Das Bundesamt kann den Anhang 1 ändern. Für die Form und den Aufbau
-des Unterhaltsbetriebshandbuches erlässt das Bundesamt Richtlinien.
-3 Bei Unterhaltsbetrieben, die im Besitz eines Unterhaltsbetriebsausweises gemäss
+<sup>2</sup> Diese Personen sind nach Massgabe des Instandhaltungsbetriebshandbuches für die Einhaltung der Vorschriften dieser Verordnung verantwortlich.
 
-der Verordnung 1 vom 20. Oktober 19956 über die Luftfahrzeug-Unterhaltsbetriebe
-(VJAR-145) sind, kann sich das Unterhaltsbetriebshandbuch für alle übereinstimmenden Bestimmungen auf das Handbuch nach JAR-1457 (MOE) beziehen.
-4 Das
+<sup>3</sup> Der Instandhaltungsbetrieb muss genügend Personal beschäftigen, um die vorgesehenen oder vertraglich zugesicherten Arbeiten planen, durchführen, überwachen und überprüfen zu können. Bei über die Planung hinausreichendem Arbeitsaufwand kann der Betrieb vorübergehend zusätzliches Personal einsetzen, welches jedoch keine Freigabebescheinigungen ausstellen darf; Absatz 7 bleibt vorbehalten.
 
-Unterhaltsbetriebshandbuch oder massgebliche Teile davon müssen den
-Personen, die im Unterhaltsbetriebshandbuch aufgeführt sind, zugänglich sein. Der
-Unterhaltsbetrieb hat dafür zu sorgen, dass das Unterhaltsbetriebshandbuch stets
-nachgeführt ist.
+<sup>4</sup> Ein angemessener Anteil des betriebseigenen Instandhaltungspersonals muss gemäss der VLIp[^23] oder gemäss Anhang III der Verordnung (EG) Nr. 2042/2003[^24] berechtigt sein, Freigabebescheinigungen auszustellen. Das BAZL kann die Anzahl der freigabeberechtigten Personen unter Berücksichtigung der vorgesehenen Instandhaltungsarbeiten im Einzelfall festlegen.[^25]
 
-5 Das Bundesamt kann Änderungen vorschreiben, die es zur Sicherstellung eines
+<sup>5</sup>
 
-ordnungsgemässen Luftfahrzeugunterhalts als notwendig erachtet. Das Unterhaltsbetriebshandbuch wird entsprechend geändert.
-6 Änderungen des Unterhaltsbetriebshandbuches nach Anhang 1 sind vom Bundes-
+Instandhaltungsbetriebe, die Instandhaltungsarbeiten an Luftfahrzeugen, ausgenommen an Segelflugzeugen, Ballonen sowie Segelflugzeugen mit Klapptriebwerk, durchführen und bescheinigen, müssen über mindestens eine Person verfügen, die:
 
-amt genehmigen zu lassen.
-Art. 11
+- a. geeignete Lizenzträgerin nach Anhang III der Verordnung (EG) Nr. 2042/2003 oder nach Artikel 20 VLIp ist;
+- b. mindestens drei Jahre Trägerin der Lizenz ist;
+- c. die entsprechenden Tätigkeiten in den letzten zwei Jahren ausgeübt hat;
+- d. vollzeitlich beschäftigt ist;
+- e.
+  über Kenntnisse verfügt über:
+  - 1. die Anwendung der Instandhaltungsunterlagen[^26] für die Durchführung von komplexen Instandhaltungsarbeiten,
+  - 2. Verfahren, mit denen bei komplexen Instandhaltungsarbeiten die Einhaltung der Lufttüchtigkeitsanforderungen geprüft werden,
+  - 3. administrative Arbeiten, insbesondere das Erstellen oder Auswerten von Kontrollflugrapporten, das Führen von technischen Akten sowie das Abfassen von Arbeits- und Wägungsberichten.[^27]
 
-Räumlichkeiten
+<sup>6</sup>
 
-1 Der Unterhaltsbetrieb muss für alle vorgesehenen Arbeiten über geeignete Räum-
+Der Instandhaltungsbetrieb muss:
 
-lichkeiten und Anlagen verfügen. Diese müssen insbesondere die für die auszuführenden Arbeiten erforderlichen Arbeitsbedingungen sowie Schutz vor Witterungseinflüssen und Arbeitsplatzverunreinigungen bieten.
-2 Für die Planung und die Leitung der vorgesehenen Arbeiten sowie für die Verwal-
+- a. Aufzeichnungen über die freigabeberechtigten[^28] Personen führen, welche Einzelheiten zum Umfang der Berechtigungen enthalten;
+- b. eine Kopie der Aufzeichnungen über die freigabeberechtigten Personen während zweier Jahre nach Beendigung des Arbeitsverhältnisses oder Aufgabe der entsprechenden Tätigkeit aufbewahren.
 
-tung von Unterhaltsaufzeichnungen müssen geeignete Büroräumlichkeiten zur
-Verfügung stehen.
-3 Die
+<sup>7</sup> Er kann für fachspezifische Instandhaltungsarbeiten externe Fachspezialisten nach Artikel 6 VLIp beiziehen.
 
-Arbeitsplatzgestaltung hat auf die Besonderheiten der durchzuführenden
-Arbeiten Rücksicht zu nehmen.
+###### Art. 13 Werkzeuge, Material und Prüfgeräte[^29]
 
-4 Luftfahrzeugteile,
+<sup>1</sup> Der Instandhaltungsbetrieb muss zum Zeitpunkt der Ausführung der Instandhaltungsarbeiten über die notwendigen Werkzeuge, das erforderliche Material und die erforderlichen Prüfgeräte verfügen.[^30]
 
-Ausrüstungen, Werkzeuge und Material sind in geeigneten
-Räumen zu lagern. Verwendbare Teile sind von nicht verwendbaren getrennt aufzubewahren. Durch die Lagerung dürfen die Teile weder beschädigt noch sonst in ihrer
-Qualität beeinträchtigt werden.
+<sup>2</sup> Prüfgeräte sind regelmässig nach den vom BAZL anerkannten Normen zu kontrollieren oder zu eichen. Über die Kontrollen und die dabei verwendeten Normen hat der Instandhaltungsbetrieb Aufzeichnungen zu führen.
 
-6
-7
+###### Art. 14 Instandhaltungsunterlagen
 
-4
+<sup>1</sup> Der Instandhaltungsbetrieb muss zum Zeitpunkt der Instandhaltungsarbeiten über die notwendigen Instandhaltungsunterlagen nach Artikel 25 VLL[^31] verfügen.
 
-SR 748.127.3
-Joint Aviation Requirements on Approved Maintenance Organisation; JAR-145 kann
-beim Bundesamt unentgeltlich eingesehen werden.
+<sup>2</sup> Erstellt der Betrieb zusätzlich eigene Instandhaltungsunterlagen, hat dies nach einem im Instandhaltungsbetriebshandbuch festgelegten Verfahren zu erfolgen.
 
-Luftfahrzeug-Unterhaltsbetriebe – V2
+<sup>3</sup> Die Instandhaltungsunterlagen sind auf dem neuesten Stand zu halten und haben dem Personal bei der Erledigung der entsprechenden Arbeiten in geeigneter Form zur Verfügung zu stehen.
 
-Art. 12
+# 4. Abschnitt: Betriebsprüfung und Instandhaltungsbetriebsausweis
 
-748.127.4
+###### Art. 15 Betriebsprüfung
 
-Personal
+<sup>1</sup> Das BAZL führt nach Eingang der Unterlagen nach Artikel 8 und ihrer Überprüfung in Anwesenheit eines Vertreters oder einer Vertreterin des Instandhaltungsbetriebes eine Betriebsprüfung durch.
 
-1 Dem Bundesamt sind zur Genehmigung zu melden:
+<sup>2</sup> Es bestimmt den Zeitpunkt der Prüfung.
 
-a.
+<sup>3</sup> Es kann für die Prüfung aussenstehende Sachverständige beiziehen.
 
-ein vom Gesuchsteller als geeignet erachteter verantwortlicher Geschäftsführer;
+<sup>4</sup> Das Ergebnis der Prüfung wird in einem Prüfungsprotokoll festgehalten und dem Gesuchsteller mitgeteilt.
 
-b.
+<sup>5</sup> Ergibt die Prüfung, dass nicht alle Voraussetzungen für die Erteilung eines Instandhaltungsbetriebsausweises erfüllt sind, so teilt das BAZL dem Gesuchsteller mit, welche ergänzenden Massnahmen er noch zu treffen hat, und setzt ihm dafür eine angemessene Frist.
 
-die dem verantwortlichen Geschäftsführer unterstellten leitenden Personen.
+<sup>6</sup> Nimmt der Gesuchsteller die erforderlichen Massnahmen nicht fristgerecht vor, so gilt die Betriebsprüfung als nicht bestanden.
 
-2 Diese
+###### Art. 16 Instandhaltungsbetriebsausweis
 
-Personen sind nach Massgabe des Unterhaltsbetriebshandbuches für die
-Einhaltung der Vorschriften dieser Verordnung verantwortlich.
+<sup>1</sup> Sind alle Voraussetzungen erfüllt, erteilt das BAZL dem Gesuchsteller den Instandhaltungsbetriebsausweis, auf dem in Übereinstimmung mit dem Instandhaltungsbetriebshandbuch das oder die zulässigen Tätigkeitsgebiete eingetragen sind.
 
-3 Der Unterhaltsbetrieb muss genügend Personal beschäftigen, um die vorgesehenen
+<sup>2</sup> Der Instandhaltungsbetriebsausweis ist unbeschränkt gültig. In besonderen Fällen kann das BAZL eine Gültigkeitsdauer festlegen.[^32]
 
-oder vertraglich zugesicherten Arbeiten planen, durchführen, überwachen und
-überprüfen zu können. Bei über die Planung hinausreichendem Arbeitsaufwand
-kann der Betrieb vorübergehend zusätzliches Personal einsetzen, welches jedoch
-keine Unterhaltsbescheinigungen ausstellen darf; Absatz 7 bleibt vorbehalten.
-4 Ein angemessener Anteil des betriebseigenen Unterhaltspersonals muss gemäss
+<sup>3</sup> Das BAZL führt in jedem Betrieb mindestens alle 24 Monate eine Betriebsprüfung im Sinne von Artikel 15 durch, um die Einhaltung der Vorschriften zu überprüfen.[^33]
 
-VUP8 berechtigt sein, Unterhaltsbescheinigungen auszustellen. Das Bundesamt kann
-die Anzahl der bescheinigungsberechtigten Personen unter Berücksichtigung der
-vorgesehenen Unterhaltsarbeiten im Einzelfall festlegen.
-5 Unterhaltsbetriebe,
+<sup>4</sup> ... [^34]
 
-die Unterhaltsarbeiten an Luftfahrzeugen, ausgenommen an
-Segelflugzeugen, Ballonen und Motorseglern, durchführen und bescheinigen, müssen über mindestens einen nach Artikel 25 VUP berechtigten Luftfahrzeugkontrolleur verfügen und diesen vollzeitlich beschäftigen.
+###### Art. 17 Erweiterung des Instandhaltungsbetriebsausweises
 
-6 Der Unterhaltsbetrieb muss:
+<sup>1</sup> Beantragt der Instandhaltungsbetrieb eine Erweiterung des oder der in seinem Ausweis eingetragenen Tätigkeitsgebiete, so hat er dafür eine Prüfung zu bestehen.
 
-a.
+<sup>2</sup> Für die Prüfungen zur Erweiterung gelten die Artikel 8–15 sinngemäss.
 
-Aufzeichnungen über die bescheinigungsberechtigten Personen führen, welche Einzelheiten zum Umfang der Berechtigungen enthalten;
+###### Art. 18 Änderungen im Instandhaltungsbetrieb
 
-b.
+<sup>1</sup> Grundlegende Änderungen wie die Änderung der Firmenbezeichnung, Betriebsverlegungen, die Eröffnung oder Schliessung von Zweigniederlassungen, der Wechsel des verantwortlichen Geschäftsführers oder der leitenden Personen sowie Änderungen bezüglich Betriebsstätten, Verfahren, Tätigkeitsgebiete und freigabeberechtigte Personen sind dem BAZL unverzüglich zu melden und bedürfen seiner Genehmigung.
 
-eine Kopie der Aufzeichnungen über die bescheinigungsberechtigten Personen während zweier Jahre nach Beendigung des Arbeitsverhältnisses oder
-Aufgabe der entsprechenden Tätigkeit aufbewahren.
+<sup>2</sup> Sind die Voraussetzungen zur Aufrechterhaltung des Instandhaltungsbetriebsausweises wegen einer der in Absatz 1 genannten Tatsachen kurzfristig nicht erfüllt, kann das BAZL Bedingungen oder Auflagen festlegen, unter denen der Instandhaltungsbetrieb seine Tätigkeit dennoch fortsetzen kann. Gegebenenfalls passt es den Instandhaltungsbetriebsausweis den neuen Verhältnissen an.
 
-7 Er
+###### Art. 19 Entzug oder Einschränkung
 
-kann für fachspezifische Unterhaltsarbeiten externe Fachspezialisten nach
-Artikel 6 VUP beiziehen.
-Art. 13
+Das BAZL kann in Anwendung von Artikel 92 LFG den befristeten oder dauernden Entzug eines Instandhaltungsbetriebsausweises verfügen oder das Tätigkeitsgebiet eines Instandhaltungsbetriebes einschränken, wenn es feststellt, dass:
 
-Ausrüstungen, Werkzeuge, Material und Prüfgeräte
+- a. die für die Erteilung des Ausweises massgebenden Voraussetzungen nicht mehr erfüllt sind;
+- b. Instandhaltungsarbeiten in schwerwiegender Art oder wiederholt mangelhaft ausgeführt worden sind;
+- c. ihm der Zugang zum Instandhaltungsbetrieb verwehrt wird oder ihm die zur Überprüfung der Befolgung dieser Vorschriften notwendigen Unterlagen vorenthalten werden;
+- d. der Instandhaltungsbetrieb die ihm auferlegten Gebühren nicht bezahlt.
 
-1 Der Unterhaltsbetrieb muss zum Zeitpunkt der Ausführung der Unterhaltsarbeiten
+# 5. Abschnitt: Rechte des Instandhaltungsbetriebes
 
-über die notwendigen Ausrüstungen, Werkzeuge und das erforderliche Material
-verfügen.
-2 Prüfgeräte sind regelmässig nach den vom Bundesamt anerkannten Normen zu
+###### Art. 20
 
-kontrollieren oder zu eichen. Über die Kontrollen und die dabei verwendeten Normen hat der Unterhaltsbetrieb Aufzeichnungen zu führen.
+<sup>1</sup>
 
-8
+Der Instandhaltungsbetrieb ist im Rahmen des im Instandhaltungsbetriebsausweis und im Instandhaltungsbetriebshandbuch geregelten Tätigkeitsbereiches berechtigt, Instandhaltungsarbeiten an Luftfahrzeugen, Triebwerken, Propellern, Luftfahrzeugteilen und Ausrüstungen nach den Artikeln 24–40 VLL[^35] an folgenden Orten durchzuführen und zu bescheinigen:[^36]
 
-SR 748.127.2
+- a. an den im Instandhaltungsbetriebsausweis genannten Betriebsstandorten;
+- b. im Einzelfall an jedem beliebigen Ort, sofern das betreffende Luftfahrzeug nicht einsatzfähig ist;
+- c.[^37] an jedem beliebigen Ort, sofern es sich um gelegentliche und nicht komplexe Instandhaltungsarbeiten handelt und deren Durchführung im Instandhaltungsbetriebshandbuch vorgesehen ist.
 
-5
+<sup>2</sup> Der Instandhaltungsbetrieb kann Instandhaltungsarbeiten an Unternehmen übertragen, die im Unterauftrag Instandhaltungsarbeiten durchführen, sofern er in der Lage ist, die Konformität zu gewährleisten und die Ausführung vorschriftsgemäss zu bescheinigen.
 
-748.127.4
-Art. 14
+# 6. Abschnitt: Pflichten des Instandhaltungsbetriebes
 
-Luftfahrt
+###### Art. 21 Betriebsverfahren
 
-Unterhaltsunterlagen
+Der Instandhaltungsbetrieb muss vom BAZL als geeignet erachtete Betriebsverfahren festlegen, um die fachgerechte Durchführung und den Abschluss der Instandhaltungsarbeiten nach den Artikeln 23–40 VLL[^38] und die Einhaltung der Bestimmungen dieser Verordnung zu gewährleisten.
 
-1 Der Unterhaltsbetrieb muss zum Zeitpunkt der Unterhaltsarbeiten über die not-
+###### Art. 22 Aufzeichnung der Instandhaltungsarbeiten
 
-wendigen Unterhaltsunterlagen nach Artikel 25 VLL9 verfügen.
-2 Erstellt der Betrieb zusätzlich eigene Unterhaltsunterlagen, hat dies nach einem im
-Unterhaltsbetriebshandbuch festgelegten Verfahren zu erfolgen.
-3 Die Unterhaltsunterlagen sind auf dem neuesten Stand zu halten und haben dem
+<sup>1</sup>
 
-Personal bei der Erledigung der entsprechenden Arbeiten in geeigneter Form zur
-Verfügung zu stehen.
+Der Instandhaltungsbetrieb muss:
 
-4. Abschnitt: Betriebsprüfung und Unterhaltsbetriebsausweis
-Art. 15
+- a. die Einzelheiten der durchgeführten Arbeiten aufzeichnen;
+- b. eine Kopie der Instandhaltungsaufzeichnungen während zweier Jahre seit der Ausstellung der Freigabebescheinigung aufbewahren.
 
-Betriebsprüfung
+<sup>2</sup> Das BAZL kann für die Aufzeichnung bestimmter Instandhaltungsarbeiten eine längere Aufbewahrungsdauer vorschreiben.
 
-1 Das Bundesamt führt nach Eingang der Unterlagen nach Artikel 8 und ihrer Über-
+###### Art. 23 Form und Inhalt der Freigabebescheinigung
 
-prüfung in Anwesenheit eines Vertreters oder einer Vertreterin des Unterhaltsbetriebes eine Betriebsprüfung durch.
-2 Es bestimmt den Zeitpunkt der Prüfung.
-3 Es kann für die Prüfung aussenstehende Sachverständige beiziehen.
-4 Das Ergebnis der Prüfung wird in einem Prüfungsprotokoll festgehalten und dem
+<sup>1</sup> Die Freigabebescheinigung muss allgemeine Angaben über die durchgeführten Arbeiten sowie die Referenz der angewendeten Instandhaltungsunterlagen, das Datum und den Ort des Abschlusses der Instandhaltungsarbeiten, den Namen und die Ausweisnummer des Instandhaltungsbetriebes und der freigabeberechtigten Person sowie deren Unterschrift enthalten.
 
-Gesuchsteller mitgeteilt.
-5 Ergibt die Prüfung, dass nicht alle Voraussetzungen für die Erteilung eines Unter-
+<sup>2</sup> Das BAZL kann Richtlinien über die Form der Freigabebescheinigung erlassen.
 
-haltsbetriebsausweises erfüllt sind, so teilt das Bundesamt dem Gesuchsteller mit,
-welche ergänzenden Massnahmen er noch zu treffen hat, und setzt ihm dafür eine
-angemessene Frist.
-6 Nimmt der Gesuchsteller die erforderlichen Massnahmen nicht fristgerecht vor, so
+###### Art. 24 Meldepflicht
 
-gilt die Betriebsprüfung als nicht bestanden.
-Art. 16
+<sup>1</sup> Der Instandhaltungsbetrieb hat spätestens innerhalb von 72 Stunden alle an einem Luftfahrzeug, einem Triebwerk, einem Propeller, einem Luftfahrzeugteil oder einer Ausrüstung festgestellten technischen Störungen, Mängel oder anormalen Beanspruchungen, die eine Gefährdung der Sicherheit darstellen, dem BAZL und dem Luftfahrzeughalter oder der Luftfahrzeughalterin zu melden.[^39]
 
-Unterhaltsbetriebsausweis
+<sup>2</sup> Die Meldung hat auf einem vom BAZL anerkannten Formular zu erfolgen und muss alle bekannten sachdienlichen Informationen enthalten.
 
-1 Sind alle Voraussetzungen erfüllt, erteilt das Bundesamt dem Gesuchsteller den
+<sup>3</sup> Das BAZL regelt das Nähere über die Meldepflicht in einer Richtlinie.
 
-Unterhaltsbetriebsausweis, auf dem in Übereinstimmung mit dem Unterhaltsbetriebshandbuch das oder die zulässigen Tätigkeitsgebiete eingetragen sind.
-2 Der Unterhaltsbetriebsausweis ist zwei Jahre gültig. In besonderen Fällen kann das
+###### Art. 25[^40] Technische Mitteilungen
 
-Bundesamt eine kürzere Gültigkeitsdauer festlegen.
-3 Das Bundesamt kann eine oder mehrere Betriebsprüfungen durchführen, um die
+<sup>1</sup> Das BAZL erlässt Richtlinien und Mitteilungen über die Instandhaltungsbetriebe sowie über die Unterscheidung von komplexen und nicht komplexen Instandhaltungsarbeiten als Technische Mitteilungen.
 
-Einhaltung der Vorschriften zu überprüfen.
-4 Soweit die Voraussetzungen, die für die Erteilung des Unterhaltsbetriebsausweises
+<sup>2</sup> Es veröffentlicht die Technischen Mitteilungen.
 
-massgebend waren, erfüllt sind, wird der Ausweis auf Gesuch hin um höchstens
-zwei Jahre verlängert. Das entsprechende Gesuch ist dem Bundesamt spätestens
-zwei Monate vor Ablauf der Gültigkeitsdauer des Ausweises einzureichen.
-9
+<sup>3</sup> Eine Kopie der Technischen Mitteilungen kann beim BAZL gegen Entgelt bezogen werden[^41].
 
-6
+# 7. Abschnitt: Schlussbestimmungen
 
-SR 748.215.1
-
-Luftfahrzeug-Unterhaltsbetriebe – V2
-
-Art. 17
-
-748.127.4
-
-Erweiterung des Unterhaltsbetriebsausweises
-
-1 Beantragt der Unterhaltsbetrieb eine Erweiterung des oder der in seinem Ausweis
-
-eingetragenen Tätigkeitsgebiete, so hat er dafür eine Prüfung zu bestehen.
-2 Für die Prüfungen zur Erweiterung gelten die Artikel 8–15 sinngemäss.
-
-Art. 18
-
-Änderungen im Unterhaltsbetrieb
-
-1 Grundlegende Änderungen wie die Änderung der Firmenbezeichnung, Betriebs-
-
-verlegungen, die Eröffnung oder Schliessung von Zweigniederlassungen, der
-Wechsel des verantwortlichen Geschäftsführers oder der leitenden Personen sowie
-Änderungen bezüglich Betriebsstätten, Verfahren, Tätigkeitsgebiete und bescheinigungsberechtigte Personen sind dem Bundesamt unverzüglich zu melden und bedürfen seiner Genehmigung.
-2 Sind die Voraussetzungen zur Aufrechterhaltung des Unterhaltsbetriebsausweises
-
-wegen einer der in Absatz 1 genannten Tatsachen kurzfristig nicht erfüllt, kann das
-Bundesamt Bedingungen oder Auflagen festlegen, unter denen der Unterhaltsbetrieb
-seine Tätigkeit dennoch fortsetzen kann. Gegebenenfalls passt es den Unterhaltsbetriebsausweis den neuen Verhältnissen an.
-Art. 19
-
-Entzug oder Einschränkung
-
-Das Bundesamt kann in Anwendung von Artikel 92 LFG den befristeten oder dauernden Entzug eines Unterhaltsbetriebsausweises verfügen oder das Tätigkeitsgebiet
-eines Unterhaltsbetriebes einschränken, wenn es feststellt, dass:
-a.
-
-die für die Erteilung des Ausweises massgebenden Voraussetzungen nicht
-mehr erfüllt sind;
-
-b.
-
-Unterhaltsarbeiten in schwerwiegender Art oder wiederholt mangelhaft ausgeführt worden sind;
-
-c.
-
-ihm der Zugang zum Unterhaltsbetrieb verwehrt wird oder ihm die zur
-Überprüfung der Befolgung dieser Vorschriften notwendigen Unterlagen
-vorenthalten werden;
-
-d.
-
-der Unterhaltsbetrieb die ihm auferlegten Gebühren nicht bezahlt.
-
-5. Abschnitt: Rechte des Unterhaltsbetriebes
-Art. 20
-1 Der Unterhaltsbetrieb ist im Rahmen des im Unterhaltsbetriebsausweis und im
-
-Unterhaltsbetriebshandbuch geregelten Tätigkeitsbereiches berechtigt, Unterhaltsarbeiten an Luftfahrzeugen und Luftfahrzeugteilen nach Art. 23–40 VLL10 an folgenden Orten durchzuführen und zu bescheinigen:
-
-10
-
-SR 748.215.1
-
-7
-
-748.127.4
-
-Luftfahrt
-
-a.
-
-an den im Unterhaltsbetriebsausweis genannten Betriebsstandorten;
-
-b.
-
-im Einzelfall an jedem beliebigen Ort, sofern das betreffende Luftfahrzeug
-nicht einsatzfähig ist;
-
-c.
-
-an jedem beliebigen Ort, sofern es sich um gelegentliche kleine Unterhaltsarbeiten handelt und deren Durchführung im Unterhaltsbetriebshandbuch
-vorgesehen ist.
-2 Der Unterhaltsbetrieb kann Unterhaltsarbeiten an Unternehmen übertragen, die im
-Unterauftrag Unterhaltsarbeiten durchführen, sofern er in der Lage ist, die Konformität zu gewährleisten und die Ausführung vorschriftsgemäss zu bescheinigen.
-
-6. Abschnitt: Pflichten des Unterhaltsbetriebes
-Art. 21
-
-Betriebsverfahren
-
-Der Unterhaltsbetrieb muss vom Bundesamt als geeignet erachtete Betriebsverfahren festlegen, um die fachgerechte Durchführung und den Abschluss der Unterhaltsarbeiten nach den Artikeln 23–40 VLL11 und die Einhaltung der Bestimmungen
-dieser Verordnung zu gewährleisten.
-Art. 22
-
-Aufzeichnung der Unterhaltsarbeiten
-
-1 Der Unterhaltsbetrieb muss:
-
-a.
-
-die Einzelheiten der durchgeführten Arbeiten aufzeichnen;
-
-b.
-
-eine Kopie der Unterhaltsaufzeichnungen während zweier Jahre seit der
-Ausstellung der Unterhaltsbescheinigung aufbewahren.
-
-2 Das Bundesamt kann für die Aufzeichnung bestimmter Unterhaltsarbeiten eine
-
-längere Aufbewahrungsdauer vorschreiben.
-Art. 23
-
-Form und Inhalt der Unterhaltsbescheinigung
-
-1 Die Unterhaltsbescheinigung muss allgemeine Angaben über die durchgeführten
-
-Arbeiten sowie die Referenz der angewendeten Unterhaltsunterlagen, das Datum
-und den Ort des Abschlusses der Unterhaltsarbeiten, den Namen und die Ausweisnummer des Unterhaltsbetriebes und der bescheinigungsberechtigten Person sowie
-deren Unterschrift enthalten.
-2 Das
-
-Bundesamt kann Richtlinien über die Form der Unterhaltsbescheinigung
-erlassen.
-Art. 24
-
-Meldepflicht
-
-1 Der Unterhaltsbetrieb hat spätestens innerhalb von drei Arbeitstagen alle an einem
-
-Luftfahrzeug oder Luftfahrzeugteil festgestellten technischen Störungen, Mängel
-oder anormalen Beanspruchungen, die eine Gefährdung der Sicherheit darstellen,
-11
-
-8
-
-SR 748.215.1
-
-Luftfahrzeug-Unterhaltsbetriebe – V2
-
-748.127.4
-
-dem Bundesamt und dem Luftfahrzeughalter oder der Luftfahrzeughalterin zu melden.
-2 Die Meldung hat auf einem vom Bundesamt anerkannten Formular zu erfolgen und
-
-muss alle bekannten sachdienlichen Informationen enthalten.
-3 Das Bundesamt regelt das Nähere über die Meldepflicht in einer Richtlinie.
-
-Art. 25
-
-Technische Mitteilungen
-
-1 Das Bundesamt erlässt Richtlinien und Mitteilungen über die Unterhaltsbetriebe
-
-als Technische Mitteilungen.
-2 Die Technischen Mitteilungen können beim Bundesamt eingesehen oder bezogen
-
-werden.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 26
-
-Änderungen bisherigen Rechts
+###### Art. 26 Änderungen bisherigen Rechts
 
 Die Änderungen bisherigen Rechts werden im Anhang 2 geregelt.
-Art. 27
 
-Übergangsbestimmungen
+###### Art. 27 Übergangsbestimmungen
 
-1 Gesuche um Erteilung eines Unterhaltsbetriebsausweises nach VJAR-14512, die
+<sup>1</sup> Gesuche um Erteilung eines Instandhaltungsbetriebsausweises nach VJAR-145[^42], die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden grundsätzlich nach den Bestimmungen von VJAR-145 weiterbehandelt. Solche hängigen Gesuche, deren beantragte Tätigkeitsbereiche in den Geltungsbereich dieser Verordnung fallen, werden auf Gesuch hin, nach den Bestimmungen dieser Verordnung weiterbehandelt.
 
-zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden grundsätzlich nach den Bestimmungen von VJAR-145 weiterbehandelt. Solche hängigen
-Gesuche, deren beantragte Tätigkeitsbereiche in den Geltungsbereich dieser Verordnung fallen, werden auf Gesuch hin, nach den Bestimmungen dieser Verordnung
-weiterbehandelt.
-2 Betriebe, die einen Unterhaltsbetriebsausweis nach VJAR-145 besitzen und an
+<sup>2</sup> Betriebe, die einen Instandhaltungsbetriebsausweis nach VJAR-145 besitzen und an Luftfahrzeugen Instandhaltungsarbeiten durchführen oder bescheinigen, für welche zwingend ein Instandhaltungsbetriebsausweis nach dieser Verordnung verlangt wird, müssen bis am 1. April 2005 im Besitz eines Instandhaltungsbetriebsausweises nach dieser Verordnung sein. Bis zum Ablauf dieser Frist bleiben die Bestimmungen von VJAR-145 anwendbar.
 
-Luftfahrzeugen Unterhaltsarbeiten durchführen oder bescheinigen, für welche zwingend ein Unterhaltsbetriebsausweis nach dieser Verordnung verlangt wird, müssen
-bis am 1. April 2005 im Besitz eines Unterhaltsbetriebsausweises nach dieser Verordnung sein. Bis zum Ablauf dieser Frist bleiben die Bestimmungen von VJAR145 anwendbar.
-Art. 28
+###### Art. 27a[^43] Übergangsbestimmung zur Änderung vom 14. Juli 2008
 
-Inkrafttreten
+Personen, die nach Artikel 12 Absatz 5 in der Fassung vor der Änderung vom 14. Juli 2008 dieser Verordnung berechtigt sind, erfüllen weiterhin die Voraussetzungen von Artikel 12 Absatz 5.
+
+###### Art. 28 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2004 in Kraft.
 
-12
-
-SR 748.127.3
-
-9
-
-748.127.4
-
-Luftfahrt
-
 Anhang 1
+
 (Art. 10 Abs. 2)
 
-Inhalt des Unterhaltsbetriebshandbuches
-Der Unterhaltsbetrieb hat dem Bundesamt ein Unterhaltsbetriebshandbuch vorzulegen, das Angaben über folgende Tätigkeiten und Verfahren enthält:
+# Inhalt des Instandhaltungsbetriebshandbuches
+
+Der Instandhaltungsbetrieb hat dem BAZL ein Instandhaltungsbetriebshandbuch vorzulegen, das Angaben über folgende Tätigkeiten und Verfahren enthält:
+
 A. Allgemeine Angaben über den Betrieb und das Personal;
-1.
 
-eine vom verantwortlichen Geschäftsführer unterzeichnete Erklärung, in der
-er zusichert, dass das Unterhaltsbetriebshandbuch und alle dazugehörenden
-Anhänge in Übereinstimmung mit dieser Verordnung stehen und deren
-Bestimmungen eingehalten werden (Verpflichtungserklärung);
+- 1. eine vom verantwortlichen Geschäftsführer unterzeichnete Erklärung, in der er zusichert, dass das Instandhaltungsbetriebshandbuch und alle dazugehörenden Anhänge in Übereinstimmung mit dieser Verordnung stehen und deren Bestimmungen eingehalten werden (Verpflichtungserklärung);
+- 2. Tätigkeitsgebiete des Instandhaltungsbetriebes;
+- 3. allgemeine Angaben über die Betriebsräumlichkeiten;
+- 4. Sauberkeitsstandards von Instandhaltungsräumlichkeiten;
+- 5. allgemeine Angaben über den Personalbestand;
+- 6. die Funktionen und Namen der leitenden Personen nach Art. 12;
+- 7. die Pflichten und Verantwortlichkeiten der leitenden Personen;
+- 8. ein Organigramm, das die Gliederung der Zuständigkeiten der leitenden Personen darstellt;
+- 9. Anforderungen an freigabeberechtigtes Personal;
+- 10. Verwaltung der Aufzeichnungen über das freigabeberechtigte Personal;
+- 11. eine Liste der freigabeberechtigten Personen (ausgenommen sind Fachspezialisten nach Art. 12 Abs. 7);
+- 12. Verfahren für den zeitlich begrenzten Einsatz von Fachspezialisten nach Artikel 6 VLIp[^44] (freigabeberechtigtes temporäres Personal);
+- 13. Anforderungen an Personal für spezialisierte Arbeiten, wie NDT, Schweissen etc;
+- 14. Überwachung der fachlichen Fähigkeiten des Instandhaltungspersonals;
 
-2.
-
-Tätigkeitsgebiete des Unterhaltsbetriebes;
-
-3.
-
-allgemeine Angaben über die Betriebsräumlichkeiten;
-
-4.
-
-Sauberkeitsstandards von Unterhaltsräumlichkeiten;
-
-5.
-
-allgemeine Angaben über den Personalbestand;
-
-6.
-
-die Funktionen und Namen der leitenden Personen nach Art. 12;
-
-7.
-
-die Pflichten und Verantwortlichkeiten der leitenden Personen;
-
-8.
-
-ein Organigramm, das die Gliederung der Zuständigkeiten der leitenden Personen darstellt;
-
-9.
-
-Anforderungen an bescheinigungsberechtigtes Personal;
-
-10. Verwaltung der Aufzeichnungen über das bescheinigungsberechtigte Personal;
-11. eine Liste der bescheinigungsberechtigten Personen (ausgenommen sind
-Fachspezialisten nach Art. 12 Abs. 7);
-12. Verfahren für den zeitlich begrenzten Einsatz von Fachspezialisten nach
-Artikel 6 VUP13 (bescheinigungsberechtigtes temporäres Personal);
-13. Anforderungen an Personal für spezialisierte Arbeiten, wie NDT, Schweissen etc;
-14. Überwachung der fachlichen Fähigkeiten des Unterhaltspersonals;
 B. Beschreibung der Logistik;
 
-13
+- 1. Verfahren zur Auswahl von Lieferanten;
+- 2. Wareneingangskontrollverfahren für Luftfahrzeugteile und sonstiges Material von Lieferanten;
+- 3. Lagerung, Bezeichnung und Ausgabeverfahren von Luftfahrzeugteilen und Material;
+- 4. Rückschubverfahren von defekten Teilen an das Lager;
+- 5. Verzeichnis der Prüf- und Messgeräte;
+- 6. Kalibrier- und Überwachungsverfahren für Prüf- und Messgeräte;
+- 7. Verfahren für Unterauftragnehmer;
+- 8. Verfahren über den Versand von defekten Teilen an Lieferanten und Unterauftragnehmer;
 
-10
+C. Beschreibung der Instandhaltungs- und Änderungsverfahren;
 
-1.
-
-Verfahren zur Auswahl von Lieferanten;
-
-2.
-
-Wareneingangskontrollverfahren für Luftfahrzeugteile und sonstiges Material von Lieferanten;
-
-3.
-
-Lagerung, Bezeichnung und Ausgabeverfahren von Luftfahrzeugteilen und
-Material;
-
-SR 748.127.2
-
-Luftfahrzeug-Unterhaltsbetriebe – V2
-
-748.127.4
-
-4.
-
-Rückschubverfahren von defekten Teilen an das Lager;
-
-5.
-
-Verzeichnis der Prüf- und Messgeräte;
-
-6.
-
-Kalibrier- und Überwachungsverfahren für Prüf- und Messgeräte;
-
-7.
-
-Verfahren für Unterauftragnehmer;
-
-8.
-
-Verfahren über den Versand von defekten Teilen an Lieferanten und Unterauftragnehmer;
-
-C. Beschreibung der Unterhalts- und Änderungsverfahren;
-1.
-
-Verfahren für Reparaturarbeiten;
-
-2.
-
-Verfahren über die Verwendung von Werkzeugen und Ausrüstungen durch
-das Personal;
-
-3.
-
-Unterhaltsunterlagen, Nachträge und Verfügbarkeit für das Personal;
-
-4.
-
-Verfahren für Lufttüchtigkeitsanweisungen;
-
-5.
-
-Verfahren für nicht obligatorische Änderungen;
-
-6.
-
-Verwaltung der Unterhaltsaufzeichnungen;
-
-7.
-
-Verfahren bei festgestellten Störungen;
-
-8.
-
-Verfahren für die Ausstellung der Unterhaltsbescheinigung;
-
-9.
-
-Verfahren über elektronische Verarbeitung von Unterhaltsaufzeichnungen;
-
-10. Verfahren über besondere Unterhaltsarbeitsvorgänge;
-11. Verfahren über Luftfahrzeugteile, die zur sofortigen Verwendung aus einem
-in Betrieb stehenden Luftfahrzeug ausgebaut werden;
-12. Verfahren bei Änderungen des Unterhaltsbetriebshandbuches;
-13. Verfahren zur Orientierung der Behörde über Änderungen im Unterhaltsbetrieb nach Art. 18;
-14. Verfahren über die Benachrichtigung der Behörden und Halter über technische Störungen und anormale Beanspruchungen.
-
-11
-
-748.127.4
-
-Luftfahrt
+- 1. Verfahren für Reparaturarbeiten;
+- 2. Verfahren über die Verwendung von Werkzeugen und Ausrüstungen durch das Personal;
+- 3. Instandhaltungsunterlagen, Nachträge und Verfügbarkeit für das Personal;
+- 4. Verfahren für Lufttüchtigkeitsanweisungen;
+- 5. Verfahren für nicht obligatorische Änderungen;
+- 6. Verwaltung der Instandhaltungsaufzeichnungen;
+- 7. Verfahren bei festgestellten Störungen;
+- 8. Verfahren für die Ausstellung der Freigabebescheinigung;
+- 9. Verfahren über elektronische Verarbeitung von Instandhaltungsaufzeichnungen;
+- 10. Verfahren über besondere Instandhaltungsarbeitsvorgänge;
+- 11. Verfahren über Luftfahrzeugteile, die zur sofortigen Verwendung aus einem in Betrieb stehenden Luftfahrzeug ausgebaut werden;
+- 12. Verfahren bei Änderungen des Instandhaltungsbetriebshandbuches;
+- 13. Verfahren zur Orientierung der Behörde über Änderungen im Instandhaltungsbetrieb nach Art. 18;
+- 14. Verfahren über die Benachrichtigung der Behörden und Halter über technische Störungen und anormale Beanspruchungen.
 
 Anhang 2
+
 (Art. 26)
 
-Änderungen bisherigen Rechts
+# Änderungen bisherigen Rechts
+
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Die Verordnung vom 23. November 197314 über die Betriebsregeln
-im gewerbsmässigen Luftverkehr (VBR I)
-Kapitel 8.1.2
-...
+...[^45]
 
-2. Verordnung vom 20. Oktober 199515 über die LuftfahrzeugUnterhaltsbetriebe (VJAR-145)
-Titel
-...
-
-3. Verordnung vom 18. September 199516 über die Lufttüchtigkeit
-von Luftfahrzeugen
-Art. 30
-...
-Gliederungstitel vor Art. 31
-...
-Art. 31
-...
-Gliederungstitel vor Art. 32
-...
-
-14
-15
-16
-
-12
-
-SR 748.127.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 748.127.3. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 748.215.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Luftfahrzeug-Unterhaltsbetriebe – V2
-
-748.127.4
-
-Art. 32–33
-...
-Gliederungstitel vor Art. 34
-Aufgehoben
-Art. 34
-...
-Gliederungstitel vor Art. 35
-Aufgehoben
-Art. 35
-...
-Art. 37 Abs. 5
-...
-
-13
-
-748.127.4
-
-14
-
-Luftfahrt
+[^1]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^2]: SR 748.0
+[^3]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^5]: SR 748.215.1
+[^6]: SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch ).
+[^7]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
+[^8]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^9]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^11]: SR 748.127.2
+[^12]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^13]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^14]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^15]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^16]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^17]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^18]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^19]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^20]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
+[^21]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^22]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^23]: SR 748.127.2
+[^24]: Gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68).
+[^25]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^26]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^27]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^28]: Ausdruck gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^29]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^30]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^31]: SR 748.215.1
+[^32]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^33]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^34]: Aufgehoben durch Ziff. I der V des UVEK vom 14. Juli 2008, mit Wirkung seit 1. Aug. 2008 (AS 2008 3617).
+[^35]: SR 748.215.1
+[^36]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^37]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^38]: SR 748.215.1
+[^39]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^40]: Fassung gemäss Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^41]: Bezugsadresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+[^42]: [AS 1995 4892, 2000 2407 Art. 7 Ziff. 1, 2004 1661 Anhang 2 Ziff. 2. AS 2008 3617 Ziff. II]
+[^43]: Eingefügt durch Ziff. I der V des UVEK vom 14. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3617).
+[^44]: SR 748.127.2
+[^45]: Die Änderungen können unter AS 2004 1661 konsultiert werden.
