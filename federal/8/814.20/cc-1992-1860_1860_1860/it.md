@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Legge federale del 24 gennaio 1991 sulla protezione delle acque (LPAc)"
 short: "LPAc"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20080601-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione delle acque
 814.20
 
 (LPAc)
-del 24 gennaio 1991 (Stato 1° giugno 2008)
+del 24 gennaio 1991 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24bis della Costituzione federale1;2
@@ -1490,10 +1490,7 @@ d.
 
 la costruzione inizia prima del 1° novembre 2006.27
 
-3 Entro i limiti dei crediti stanziati, la Confederazione può assegnare ai Cantoni
-
-indennità per i costi della pianificazione dello smaltimento dei rifiuti che si estenda
-oltre i confini cantonali, se la domanda è presentata prima del 1° novembre 2002.
+3 ...28
 4 Le indennità ammontano:
 
 a.
@@ -1503,9 +1500,9 @@ apparecchiature giusta i capoversi 1 e 2;
 
 b.
 
-al 35 per cento dei costi computabili per la pianificazione giusta il capoverso 3.
+... 29
 
-Art. 62a28
+Art. 62a30
 
 Provvedimenti presi dall’agricoltura
 
@@ -1529,17 +1526,23 @@ i provvedimenti non sono economicamente sostenibili.
 2 Le indennità sono stabilite in funzione delle proprietà e della quantità di sostanze
 
 di cui si previene il convogliamento e il dilavamento, nonché dei costi dei provvedimenti che non sono indennizzati mediante i contributi secondo la legge del
-29 aprile 199829 sull’agricoltura o secondo la legge federale del 1° luglio 196630
-sulla protezione della natura e del paesaggio.31
+29 aprile 199831 sull’agricoltura o secondo la legge federale del 1° luglio 196632
+sulla protezione della natura e del paesaggio.33
 
 27
 28
 29
 30
 31
+32
+33
 
 Introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° ott. 2006
 (RU 2006 3859 3860; FF 2003 6957 6977).
+Abrogato dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogata dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Introdotto dal n. 6 dell’all. alla LF del 29 apr. 1998 sull’agricoltura, in vigore dal
 1° gen. 1999 (RS 910.1).
 RS 910.1
@@ -1554,13 +1557,13 @@ in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 Protezione dell'equilibrio ecologico
 
-3 …32
+3 …34
 4 L’Ufficio federale dell’agricoltura accorda le indennità come contributi globali sul-
 
 la base di accordi di programma conclusi con i Cantoni per ogni zona in cui sono
 necessari provvedimenti. Per valutare se i programmi previsti assicurano un’adeguata protezione delle acque, consulta l’Ufficio federale. I Cantoni attribuiscono le
-indennità ai singoli aventi diritto. 33
-Art. 6334
+indennità ai singoli aventi diritto. 35
+Art. 6336
 
 Condizioni generali per la concessione di indennità
 
@@ -1573,7 +1576,7 @@ Studi di base, formazione e informazione
 1 Entro i limiti dei crediti stanziati, la Confederazione può assegnare ai Cantoni
 
 indennità per ricerche sulle cause della insufficiente qualità di acque importanti, al
-fine di stabilire le misure di risanamento necessarie.35
+fine di stabilire le misure di risanamento necessarie.37
 2 Essa può assegnare aiuti finanziari per la formazione di personale specializzato e
 
 per l’informazione della popolazione.
@@ -1587,22 +1590,22 @@ gli inventari siano allestiti conformemente alle direttive federali; e
 
 b.
 
-le domande siano presentate prima del 1° novembre 2010.36
+le domande siano presentate prima del 1° novembre 2010.38
 
 4 Le prestazioni della Confederazione ammontano al massimo al 40 per cento dei
 
-costi.37
-
-32
-
-33
+costi.39
 
 34
+
 35
 
 36
-
 37
+
+38
+
+39
 
 22
 
@@ -1625,7 +1628,7 @@ Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 199
 
 Protezione delle acque – LF
 
-Art. 64a38
+Art. 64a40
 
 814.20
 
@@ -1634,17 +1637,17 @@ Garanzia contro i rischi
 La Confederazione può assumere una garanzia contro i rischi per gli impianti, le
 installazioni e le apparecchiature promettenti e innovativi. La garanzia non deve
 superare il 60 per cento dei costi computabili.
-Art. 6539
+Art. 6541
 
 Finanziamento
 
 1 L’Assemblea federale stanzia mediante decreto federale semplice un credito qua-
 
-dro limitato nel tempo per l’assegnazione dei contributi.40
+dro limitato nel tempo per l’assegnazione dei contributi.42
 2 Essa stanzia di volta in volta per quattro anni, con decreto federale semplice, i
 
 mezzi destinati al pagamento delle indennità per le quali è stata assegnata una prestazione di massima in applicazione dell’articolo 13 capoverso 6 della legge del
-5 ottobre 199041 sui sussidi.
+5 ottobre 199043 sui sussidi.
 3 Essa stanzia un credito d’impegno pluriennale fino a concorrenza del quale la Confederazione può assumere garanzie contro i rischi giusta l’articolo 64a.
 
 Art. 66
@@ -1658,21 +1661,21 @@ anche se un impianto o un’installazione viene distolto dal suo scopo.
 
 dal giorno in cui è sorto.
 
-Capitolo 5:42 Procedura
-Art. 6743
+Capitolo 5:44 Procedura
+Art. 6745
 
 Rimedi giuridici
 
 La procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della
 giustizia federale.
 
-38
-39
 40
-
 41
 42
+
 43
+44
+45
 
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997
 (RU 1997 2243 2248; FF 1996 IV 1041).
@@ -1692,14 +1695,14 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Protezione dell'equilibrio ecologico
 
-Art. 67a44
+Art. 67a46
 
 Diritto di ricorso delle autorità
 
 1 L’Ufficio federale può impugnare le decisioni delle autorità cantonali in applica-
 
 zione della presente legge e delle sue disposizioni d’esecuzione con i rimedi giuridici del diritto federale e del diritto cantonale.
-2 …45
+2 …47
 
 Art. 68
 
@@ -1710,7 +1713,7 @@ Espropriazione
 no esercitare il diritto d’espropriazione o delegarlo a terzi.
 2 Nelle loro prescrizioni esecutive, i Cantoni possono dichiarare applicabile la legge
 
-federale del 20 giugno 193046 sull’espropriazione. Essi prevedono che:
+federale del 20 giugno 193048 sull’espropriazione. Essi prevedono che:
 a.
 
 il governo cantonale decida sulle opposizioni rimaste controverse;
@@ -1722,19 +1725,19 @@ essere esattamente determinate.
 
 3 La legislazione federale sull’espropriazione è applicabile alle opere situate sul ter-
 
-ritorio di più Cantoni.47 Il Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni48 decide sulle espropriazioni.
+ritorio di più Cantoni.49 Il Dipartimento federale dell’ambiente, dei trasporti,
+dell’energia e delle comunicazioni50 decide sulle espropriazioni.
 
 Titolo quarto: …
-Art. 6949
+Art. 6951
 
-44
-
-45
 46
+
 47
 48
 49
+50
+51
 
 24
 
@@ -1754,7 +1757,7 @@ Protezione delle acque – LF
 
 814.20
 
-Titolo quinto: Disposizioni penali50
+Titolo quinto: Disposizioni penali52
 Art. 70
 
 Delitti
@@ -1821,7 +1824,7 @@ pene previste nel presente articolo.
 3 La complicità è punibile.
 4 L’azione penale si prescrive in un anno, la pena in due anni.
 
-50
+52
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
@@ -1838,14 +1841,14 @@ Protezione dell'equilibrio ecologico
 Applicazione del Codice penale svizzero
 
 Se un’infrazione alla presente legge adempie contemporaneamente la fattispecie
-dell’articolo 234 del Codice penale svizzero51, soltanto quest’ultima disposizione è
+dell’articolo 234 del Codice penale svizzero53, soltanto quest’ultima disposizione è
 applicabile. Del rimanente, le disposizioni penali della presente legge si applicano
 accanto a quelle del Codice penale svizzero.
 Art. 73
 
 Applicazione del diritto penale amministrativo
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 197452 sul diritto penale amministrativo sono applicabili per analogia ai reati secondo la presente legge.
+Gli articoli 6 e 7 della legge federale del 22 marzo 197454 sul diritto penale amministrativo sono applicabili per analogia ai reati secondo la presente legge.
 
 Titolo sesto: Disposizioni finali
 Capitolo 1: Diritto previgente: abrogazione e modificazione
@@ -1853,29 +1856,29 @@ Art. 74
 
 Abrogazione della legge contro l’inquinamento delle acque
 
-La legge federale dell’8 ottobre 197153 contro l’inquinamento delle acque è abrogata.
+La legge federale dell’8 ottobre 197155 contro l’inquinamento delle acque è abrogata.
 Art. 75
 
 Modifica di leggi federali
 
-1. La legge federale del 14 dicembre 197354 sulla pesca è modificata come segue:
+1. La legge federale del 14 dicembre 197356 sulla pesca è modificata come segue:
 Art. 24
 …
 Art. 48
 …
-2. La legge federale del 1° luglio 196655 sulla protezione della natura
+2. La legge federale del 1° luglio 196657 sulla protezione della natura
 e del paesaggio è modificata come segue:
 Art. 21 cpv. 2
 …
 Art. 22 cpv. 2
 …
 
-51
-52
 53
-
 54
 55
+
+56
+57
 
 26
 
@@ -1891,20 +1894,20 @@ Protezione delle acque – LF
 
 814.20
 
-3. La legge federale del 22 giugno 187756 sulla polizia delle acque
+3. La legge federale del 22 giugno 187758 sulla polizia delle acque
 è modificata come segue:
 Art. 5 cpv. 1, cpv. 1bis, 2bis, 2ter, 2quater
 …
-4. La legge federale del 7 ottobre 198357 sulla protezione dell’ambiente
+4. La legge federale del 7 ottobre 198359 sulla protezione dell’ambiente
 è modificata come segue:
 Art. 30 cpv. 5
 …
 Art. 32 cpv. 4 lett. h
 …
-5. La legge del 3 ottobre 195158 sull’agricoltura è modificata come segue:
+5. La legge del 3 ottobre 195160 sull’agricoltura è modificata come segue:
 Art. 19g
 …
-6. La legge federale del 22 dicembre 191659 sull’utilizzazione delle forze idriche è
+6. La legge federale del 22 dicembre 191661 sull’utilizzazione delle forze idriche è
 modificata come segue
 Art. 22 cpv. 3–5
 …
@@ -1921,11 +1924,11 @@ Eliminazione delle acque di scarico non inquinate
 I Cantoni provvedono affinché, entro 15 anni a contare dall’entrata in vigore dalla
 presente legge, non pervengano più in stazioni di depurazione acque di scarico non
 inquinate con afflusso permanente (art. 12 cpv. 3) che ne pregiudicano l’efficacia.
-56
-57
 58
-
 59
+60
+
+61
 
 RS 721.10. L’art. 5 è ora abrogato. Vedi ora l’art. 3 cpv. 2 della LF del 21 giu. 1991 sulla
 sistemazione dei corsi d’acqua (RS 721.100).
@@ -1942,9 +1945,9 @@ RS 721.80. Le modifiche sono inserite nella LF menzionata.
 
 814.20
 
-Art. 77
-
 Protezione dell'equilibrio ecologico
+
+Art. 77
 
 Impianti di deposito per concime di fattoria
 
@@ -1952,18 +1955,7 @@ I Cantoni stabiliscono il termine per l’adattamento della capacità degli impi
 deposito di concime di fattoria tenendo conto dell’urgenza di ogni singolo caso. Essi
 vegliano affinché tutti gli impianti di deposito siano risanati entro 15 anni a contare
 dall’entrata in vigore della presente legge.
-Art. 78
-I Cantoni stabiliscono il termine d’adeguamento delle massime quantità di concime
-autorizzate per le superfici utili determinanti, in funzione dell’urgenza del singolo
-caso. Provvedono affinché gli adeguamenti necessari siano attuati entro cinque anni
-dall’entrata in vigore della presente legge.
-Art. 79
-
-Detriti fluttuanti presso impianti di ritenuta
-
-I detentori degli impianti di ritenuta sono tenuti a prendere le misure edili necessarie
-per la raccolta dei detriti fluttuanti entro 5 anni a contare dall’entrata in vigore della
-presente legge.
+Art. 78 e 7962
 
 Sezione 2: Prelievi di acqua
 Art. 80
@@ -1976,7 +1968,7 @@ valle deve essere risanato, conformemente alle prescrizioni dell’autorità, ne
 tale da giustificare il versamento di un’indennità.
 2 L’autorità ordina misure di risanamento supplementari per i corsi d’acqua che
 
-attraversano paesaggi o biotopi inclusi in un inventario nazionale o cantonale, ovvero qualora altri interessi pubblici preponderanti lo esigano. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193060 sull’espropriazione.
+attraversano paesaggi o biotopi inclusi in un inventario nazionale o cantonale, ovvero qualora altri interessi pubblici preponderanti lo esigano. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193063 sull’espropriazione.
 Art. 81
 
 Termini per il risanamento
@@ -1986,28 +1978,21 @@ Termini per il risanamento
 conto dell’urgenza di ogni singolo caso.
 2 Essa provvede affinché le misure di risanamento siano concluse entro la fine del
 
-2012.61
-
-60
-61
-
-28
-
-RS 711
-Nuovo testo giusta il n. I 11 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° dic. 2005 (RU 2004 1633 1647; FF 2003 4857).
-
-Protezione delle acque – LF
-
+2012.64
 Art. 82
-
-814.20
 
 Criteri per il risanamento
 
 1 I Cantoni compilano l’inventario dei prelievi d’acqua esistenti definiti nell’arti-
 
 colo 29; l’inventario indica per ogni prelievo:
+
+62
+63
+64
+
+28
+
 a.
 
 la quantità d’acqua prelevata;
@@ -2023,6 +2008,16 @@ la portata di dotazione;
 d.
 
 la situazione giuridica.
+
+Abrogati dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+RS 711
+Nuovo testo giusta il n. I 11 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° dic. 2005 (RU 2004 1633 1647; FF 2003 4857).
+
+Protezione delle acque – LF
+
+814.20
 
 2 I Cantoni valutano i prelievi d’acqua elencati nell’inventario e decidono se e in
 
@@ -2042,7 +2037,7 @@ da provvedimenti secondo la presente legge, nella misura in cui non si arrechi a
 diritti esistenti di sfruttamento delle acque un pregiudizio tale da giustificare il versamento di un’indennità. Le misure giusta l’articolo 31 non danno luogo ad indennizzo, sempreché la concessione sia stata accordata dopo il 1° giugno 1987.
 2 Se interessi pubblici preponderanti esigono una protezione supplementare, l’auto-
 
-rità ordina le misure necessarie secondo la presente legge. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193062 sull’espropriazione.
+rità ordina le misure necessarie secondo la presente legge. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 193065 sull’espropriazione.
 3 L’autorità ordina le misure al più tardi prima dell’inizio dei lavori di costruzione
 
 degli impianti destinati al prelievo d’acqua.
@@ -2053,10 +2048,16 @@ Art. 84
 
 prima dell’entrata in vigore della presente legge sono decise secondo il diritto previgente. L’indennità è calcolata secondo la capacità finanziaria del Cantone nel
 momento in cui è assegnata.
-2 …63
+2 …66
 
-62
-63
+Capitolo 3: Referendum e entrata in vigore
+Art. 85
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° novembre 199267
+65
+66
 
 RS 711
 Abrogato dal n. I della LF del 20 giu. 1997 (RU 1997 2243; FF 1996 IV 1041).
@@ -2067,34 +2068,27 @@ Abrogato dal n. I della LF del 20 giu. 1997 (RU 1997 2243; FF 1996 IV 1041).
 
 Protezione dell'equilibrio ecologico
 
-Capitolo 3: Referendum e entrata in vigore
-Art. 85
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° novembre 199264
-
-Disposizioni finali della modifica del 20 giugno 199765
+Disposizioni finali della modifica del 20 giugno 199768
 1 Le domande di indennità giusta l’articolo 61 capoverso 2 lettere a, b, c, e ed f della
 
-legge sulla protezione delle acque nella versione del 24 gennaio 199166 sono decise
+legge sulla protezione delle acque nella versione del 24 gennaio 199169 sono decise
 secondo questo diritto se sono presentate prima del 1° gennaio 1995. Al posto della
 condizione ivi contenuta, secondo la quale i lavori di costruzione dovevano incominciare entro cinque anni dall’entrata in vigore della legge, subentra la condizione
 secondo cui la decisione di prima istanza sulla costruzione dell’impianto deve essere
 presa prima del 1° novembre 1997.
 2 Le domande di indennità giusta l’articolo 61 capoverso 1 lettera c della legge sulla
 
-protezione delle acque nella versione del 18 marzo 199467 sono decise secondo questo diritto se sono presentate prima del 1° novembre 2002 e se i provvedimenti sono
+protezione delle acque nella versione del 18 marzo 199470 sono decise secondo questo diritto se sono presentate prima del 1° novembre 2002 e se i provvedimenti sono
 presi e conteggiati prima di tale data.
 3 Le domande di indennità giusta l’articolo 61 capoverso 2 della legge sulla prote-
 
 zione delle acque nella versione del 18 marzo 1994, presentate prima dell’entrata in
 vigore della presente modifica, sono decise secondo il nuovo diritto.
 
-64
-65
-66
 67
+68
+69
+70
 
 30
 
