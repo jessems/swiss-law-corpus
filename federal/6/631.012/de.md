@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080701-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juli 2008)
+vom 4. April 2007 (Stand am 1. August 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -740,8 +740,8 @@ der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
 2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
 vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
-vom 30. Juni 2008 (AS 2008 3157) und der V der OZD vom 30. Juni 2008, in Kraft seit
-1. Juli 2008 (AS 2008 3219).
+vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219)
+und vom 28. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3677).
 SR 632.10 Anhang
 
 631.012
@@ -1113,7 +1113,7 @@ Futtermittelanfall
 frei
 6. ––
 4.––
-2.50
+3.50
 
 13
 
@@ -2801,7 +2801,7 @@ Stearinsäure
 Zubereitungen auf der Basis von Kaolin
 90 98 (Slurry)
 3906.
-Acrylnitril-Methacrylat90 90 Pfropfcopolymer auf Butadien/Acrylnitril-Elastomer
+Acrylnitril-Methacrylat-Pfropfcopoly90 90 mer auf Butadien/Acrylnitril-Elastomer
 3920.
 Fasermasse aus Polyethylenfibrillen,
 10 00 in Form von rechteckigen, mit Wasser
@@ -2856,13 +2856,10 @@ frei
 
 zur Herstellung von
 Verpackungsfolien
-
-––.10
-
 zur Herstellung von
 Faserzement
 
-3.80
+––.10
 
 zur Herstellung von
 fotografischen Filmen,
@@ -2874,6 +2871,8 @@ oder Beschriften
 zum Gerben
 
 10.—
+
+3.80
 
 —.30
 
@@ -2998,8 +2997,9 @@ nach Mullen von 393 kPa
 Karton aus Zellulose, in Rollen,
 zur Herstellung von
 mit einem Quadratmetergewicht
-Zigarettenvon mehr als 150 g
-VerpackungsZuschnitten, sog.
+Zigaretten-Verpavon mehr als 150 g
+ckungs-Zuschnitten,
+sog.
 hinge lid (HL)
 
 ––.10

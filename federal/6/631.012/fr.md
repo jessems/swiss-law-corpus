@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080701-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2008)
+du 4 avril 2007 (Etat le 1er août 2008)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -781,8 +781,8 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 (RO 2007 4311), du DFF du 27 sept. 2007 (RO 2007 4643), de la DGD du 28 sept. 2007
 (RO 2007 4645), du 31 oct. 2007 (RO 2007 5257), du DFF du 17 déc. 2007
 (RO 2008 3), de la DGD du 27 fév. 2008 (RO 2008 687), de la DGD du 29 mai 2008
-(RO 2008 2625), du DFF du 30 juin 2008 (RO 2008 3157) et de la DGD du 30 juin 2008,
-en vigueur depuis le 1er juillet 2008 (RO 2008 3219).
+(RO 2008 2625), du DFF du 30 juin 2008 (RO 2008 3157), de la DGD du 30 juin 2008,
+(RO 2008 3219) et du 28 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3677).
 RS 632.10 annexe
 
 11
@@ -817,7 +817,6 @@ Lactosérum en poudre, déminéralisé
 0407.
 
 0408.
-
 0511.
 
 12
@@ -828,7 +827,6 @@ Lactosérum en poudre, déminéralisé
 00 10
 
 19 10
-
 91 10
 99 19
 
@@ -838,7 +836,6 @@ Oeufs d’oiseaux, en coquilles, frais
 Oeufs d’oiseaux, en coquilles, frais
 
 Jaunes d’œufs liquides
-
 Marchandises de ces numéros
 
 Emploi
@@ -887,9 +884,6 @@ tarif 2103.9000
 pour la fabrication de
 produits du numéro de
 tarif 2103.9000
-
-50.—
-
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -902,7 +896,7 @@ caprine, ainsi que les
 lapins et les volailles
 domestiques)
 
-—.10
+50.—
 
 2.40
 
@@ -912,6 +906,7 @@ domestiques)
 1.—
 
 1.—
+—.10
 
 631.012
 
@@ -1266,7 +1261,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-2.50
+3.50
 
 20.—
 20.—
@@ -1443,7 +1438,7 @@ No du tarif
 
 Désignation de la marchandise
 
-29 13 – – – d'épeautre, mondé ou perlé
+29 13 – – – d’épeautre, mondé ou perlé
 29 18 – – – de froment (blé), de seigle,
 de méteil ou de triticale,
 mondés ou perlés
