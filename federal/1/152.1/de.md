@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Bundesgesetz vom 26. Juni 1998 über die Archivierung (Archivierungsgesetz, BGA)"
 short: "BGA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 152.1
 
 (Archivierungsgesetz, BGA)
-vom 26. Juni 1998 (Stand am 13. Juni 2006)
+vom 26. Juni 1998 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -44,7 +44,7 @@ c.
 der schweizerischen diplomatischen und konsularischen Vertretungen im
 Ausland;
 
-d.4 des Bundesstrafgerichts und des Bundesverwaltungsgerichts;
+d.4 des Bundesstrafgerichts, des Bundesverwaltungsgerichts und der eidgenössischen Rekurs- und Schiedskommissionen;
 e.
 
 der autonomen Anstalten des Bundes;
@@ -78,8 +78,8 @@ BBl 1997 II 941
 3
 SR 172.010
 4
-Fassung gemäss Anhang Ziff. 6 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 1
 
@@ -87,10 +87,9 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Grundrechte
 
-3 Das Bundesgericht und das Eidgenössische Versicherungsgericht regeln die Archi-
+3 Das Bundesgericht regelt die Archivierung seiner Unterlagen nach den Grundsät-
 
-vierung ihrer Unterlagen nach den Grundsätzen dieses Gesetzes und nach Anhörung
-des Schweizerischen Bundesarchivs (Bundesarchiv).
+zen dieses Gesetzes und nach Anhörung des Schweizerischen Bundesarchivs (Bundesarchiv).5
 Art. 2
 
 Grundsatz
@@ -133,23 +132,28 @@ nichts anderes vorschreibt.
 
 men Anstalten sorgen selber für eine Archivierung ihrer Unterlagen nach den
 Grundsätzen dieses Gesetzes.
-4 Das Bundesstrafgericht und das Bundesverwaltungsgericht bieten ihre Unterlagen
+4 Das Bundesstrafgericht, das Bundesverwaltungsgericht und die eidgenössischen
 
-dem Bundesarchiv zur Übernahme an, sofern sie nicht selbständig nach den Grundsätzen dieses Gesetzes für die Archivierung sorgen können.5
-5 Weitere Personen des öffentlichen oder privaten Rechts sorgen, soweit sie ihnen
-
-übertragene Vollzugsaufgaben des Bundes erfüllen, selbständig für die Archivierung
+Rekurs- und Schiedskommissionen bieten ihre Unterlagen dem Bundesarchiv zur
+Übernahme an, sofern sie nicht selbstständig nach den Grundsätzen dieses Gesetzes
+für die Archivierung sorgen können.6
 5
+6
 
 2
 
-Fassung gemäss Anhang Ziff. 6 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Fassung gemäss Ziff. II 3 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 Archivierungsgesetz
 
 152.1
 
+5 Weitere Personen des öffentlichen oder privaten Rechts sorgen, soweit sie ihnen
+
+übertragene Vollzugsaufgaben des Bundes erfüllen, selbständig für die Archivierung
 ihrer diesbezüglichen Unterlagen nach den Grundsätzen dieses Gesetzes oder bieten
 diese dem Bundesarchiv zur Übernahme an. Der Bundesrat erlässt eine entsprechende Verordnung.
 Art. 5
@@ -324,7 +328,7 @@ Auskunft an betroffene Personen; Bestreitungsvermerk
 
 1 Die Auskunfterteilung und Einsichtgewährung an die betroffenen Personen richten
 
-sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 19926 über den
+sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 19927 über den
 Datenschutz. Auskunftverweigerungen werden durch die abliefernden Stellen verfügt.
 2 Das Bundesarchiv kann zudem die Auskunfterteilung aufschieben oder einschrän-
 
@@ -342,7 +346,7 @@ Einsichtnahme in Nachlässe und Depositen
 Personen richtet sich nach den Bestimmungen der Übernahmeverträge.
 2 Fehlen solche Bestimmungen, so gelten diejenigen für das Archivgut des Bundes.
 
-6
+7
 
 SR 235.1
 
@@ -428,8 +432,8 @@ Bundesarchivs beruhen, ist diesem unentgeltlich ein Belegexemplar abzugeben.
 5. Abschnitt: Strafbestimmung
 Art. 23
 Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder auf
-andere Weise ausdrücklich der Veröffentlichung entzogen ist, wird mit Haft oder
-Busse bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.7
+andere Weise ausdrücklich der Veröffentlichung entzogen ist, wird mit Busse
+bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.8
 
 6. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -444,7 +448,7 @@ Art. 25
 
 Änderung bisherigen Rechts
 
-Das Bundesgesetz vom 19. Juni 19928 über den Datenschutz wird wie folgt
+Das Bundesgesetz vom 19. Juni 19929 über den Datenschutz wird wie folgt
 geändert:
 Art. 36 Abs. 2
 Aufgehoben
@@ -452,22 +456,19 @@ Art. 26
 
 Übergangsbestimmung
 
-1 Nach Ablauf der Geltungsdauer des Bundesbeschlusses vom 9. Oktober 19929 über
+1 Nach Ablauf der Geltungsdauer des Bundesbeschlusses vom 9. Oktober 199210
 
-die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die
-Bestimmungen dieses Gesetzes Anwendung.
+über die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die Bestimmungen dieses Gesetzes Anwendung.
 2 Die Unterlagen gemäss dem Bundesbeschluss bleiben während 50 Jahren ab dem
 
 Datum des jüngsten Dokuments eines Geschäftes oder eines Dossiers für die Einsichtnahme durch die Verwaltung gesperrt.
 
-7
-
 8
 9
+10
 
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 SR 235.1
 [AS 1993 375, 1995 4093 Anhang Ziff. 3. AS 2001 189 Art. 1]
 
@@ -483,9 +484,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199910
+Datum des Inkrafttretens: 1. Oktober 199911
 
-10
+11
 
 8
 

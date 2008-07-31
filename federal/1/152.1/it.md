@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Legge federale del 26 giugno 1998 sull'archiviazione (Legge sull'archiviazione, LAr)"
 short: "LAr"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’archiviazione
 152.1
 
 (Legge sull’archiviazione, LAr)
-del 26 giugno 1998 (Stato 13 giugno 2006)
+del 26 giugno 1998 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -43,7 +43,8 @@ c.
 
 delle rappresentanze diplomatiche e consolari svizzere all’estero;
 
-d.4 del Tribunale penale federale e del Tribunale amministrativo federale;
+d.4 del Tribunale penale federale, del Tribunale amministrativo federale e delle
+commissioni federali di ricorso e d’arbitrato;
 e.
 
 degli istituti federali autonomi;
@@ -68,10 +69,6 @@ di servizi federali che sono stati sciolti.
 2 La presente legge si applica inoltre all’utilizzazione degli archivi della Confedera-
 
 zione da parte di organi della Confederazione stessa e da parte di terzi.
-3 Il Tribunale federale e il Tribunale federale delle assicurazioni disciplinano l’archi-
-
-viazione dei loro documenti conformemente ai principi della presente legge e dopo
-aver consultato l’Archivio federale.
 
 RU 1999 2243
 1
@@ -81,15 +78,20 @@ FF 1997 II 753
 3
 RS 172.010
 4
-Nuovo testo giusta il n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. II 3 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
 
 1
 
 152.1
-Art. 2
 
 Diritti fondamentali
+
+3 Il Tribunale federale disciplina l’archiviazione dei suoi documenti conformemente
+
+ai principi della presente legge e dopo aver consultato l’Archivio federale.5
+Art. 2
 
 Principio
 
@@ -127,27 +129,27 @@ legge federale non disponga altrimenti.
 3 La Banca nazionale svizzera nonché gli istituti autonomi designati dal Consiglio
 
 federale si occupano essi stessi dell’archiviazione dei loro documenti conformemente ai principi della presente legge.
-4 Il Tribunale penale federale e il Tribunale amministrativo federale offrono all’Ar-
-
-chivio federale di archiviare i loro documenti, sempre che non siano in grado di
-occuparsi autonomamente dell’archiviazione conformemente ai principi della presente legge.5
-5 Le altre persone di diritto pubblico o privato che adempiono compiti federali
-
-d’esecuzione a loro affidati si occupano in maniera autonoma dell’archiviazione dei
-relativi documenti conformemente ai principi della presente legge o offrono all’Archivio federale di riprenderli. Il Consiglio federale emana un’ordinanza in tal senso.
+4 Il Tribunale penale federale, il Tribunale amministrativo federale e le commissioni
+federali di ricorso e d’arbitrato offrono all’Archivio federale di archiviare i loro
 
 5
 
 2
 
-Nuovo testo giusta il n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. II 3 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
 
 Archiviazione - LF
 
-Art. 5
-
 152.1
+
+documenti, sempre che non siano in grado di occuparsi autonomamente dell’archiviazione conformemente ai principi della presente legge.6
+5 Le altre persone di diritto pubblico o privato che adempiono compiti federali
+
+d’esecuzione a loro affidati si occupano in maniera autonoma dell’archiviazione dei
+relativi documenti conformemente ai principi della presente legge o offrono all’Archivio federale di riprenderli. Il Consiglio federale emana un’ordinanza in tal senso.
+Art. 5
 
 Gestione dell’informazione e degli atti
 
@@ -196,6 +198,19 @@ Distruzione di documenti
 1 I documenti che devono essere offerti non possono essere distrutti senza l’auto-
 
 rizzazione dell’Archivio federale.
+
+6
+
+Nuovo testo giusta il n. II 3 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
+
+3
+
+152.1
+
+Diritti fondamentali
+
 2 L’Archivio federale non distrugge alcun documento senza l’autorizzazione del ser-
 
 vizio che versa documenti (servizio mittente).
@@ -209,13 +224,6 @@ Principio della libera consultazione e termine di protezione
 
 dopo la scadenza di un termine di protezione di 30 anni, fatti salvi gli articoli 11 e
 12.
-
-3
-
-152.1
-
-Diritti fondamentali
-
 2I
 
 documenti che erano accessibili al pubblico già prima del loro versamento
@@ -254,7 +262,14 @@ durata limitata dopo la scadenza del termine di protezione.
 caso particolare alla consultazione di archivi da parte di terzi, il servizio mittente o
 l’Archivio federale può limitarne o vietarne la consultazione per una durata limitata
 dopo la scadenza del termine di protezione.
+
+4
+
+Archiviazione - LF
+
 Art. 13
+
+152.1
 
 Consultazione durante il termine di protezione
 
@@ -275,13 +290,6 @@ alcun interesse pubblico o privato preponderante degno di protezione.
 
 consultazione può essere subordinata a oneri e condizioni; segnatamente può essere
 stabilito che i dati personali vengano resi anonimi.
-
-4
-
-Archiviazione - LF
-
-152.1
-
 4 Il Consiglio federale disciplina i dettagli della procedura d’autorizzazione e le
 
 condizioni relative alla consultazione, sempre che non siano applicabili le disposizioni generali della procedura amministrativa.
@@ -322,13 +330,23 @@ Informazioni destinate alle persone interessate; contestazione
 1 La comunicazione di informazioni e la concessione della consultazione alle per-
 
 sone interessate sono disciplinate dalle disposizioni della legge federale del
-19 giugno 19926 sulla protezione dei dati. I servizi mittenti decidono in merito al
+19 giugno 19927 sulla protezione dei dati. I servizi mittenti decidono in merito al
 rifiuto di fornire informazioni.
 2 L’Archivio federale può inoltre differire o limitare la comunicazione di informazioni qualora essa sia incompatibile con una gestione amministrativa razionale.
 3 Le persone interessate non possono esigere la distruzione o la rettifica di dati;
 
 devono limitarsi a segnalarne il carattere litigioso o l’inesattezza.
+
+7
+
+RS 235.1
+
+5
+
+152.1
 Art. 16
+
+Diritti fondamentali
 
 Consultazione di lasciti e depositi
 
@@ -338,16 +356,6 @@ dalle disposizioni dei contratti di cessione.
 2 In assenza di siffatte disposizioni, si applicano quelle relative agli archivi della
 
 Confederazione.
-
-6
-
-RS 235.1
-
-5
-
-152.1
-
-Diritti fondamentali
 
 Sezione 4: Organizzazione e utilizzazione
 Art. 17
@@ -394,7 +402,14 @@ agli utili.
 
 l’autorizzazione e la conclusione del contratto relativo all’utilizzazione degli archivi
 a fini commerciali.
+
+6
+
+Archiviazione - LF
+
 Art. 20
+
+152.1
 
 Inalienabilità e imprescrittibilità
 
@@ -403,13 +418,7 @@ Inalienabilità e imprescrittibilità
 vedere eccezioni per via d’ordinanza.
 2 Terzi non possono acquisire gli archivi nemmeno per prescrizione.
 
-6
-
-Archiviazione - LF
-
 Art. 21
-
-152.1
 
 Regolamento relativo all’utilizzazione; provvedimenti amministrativi
 
@@ -425,10 +434,9 @@ Un esemplare giustificativo di tutti i lavori e di tutte le pubblicazioni che si
 interamente o parzialmente sugli archivi dell’Archivio federale deve essere consegnato gratuitamente a quest’ultimo.
 
 Sezione 5: Disposizione penale
-Art. 237
-Chiunque rende note informazioni provenienti da archivi soggetti al termine di protezione o in altro modo espressamente sottratti alla pubblicazione è punito con
-l’arresto o con la multa, sempre che non si sia in presenza di una fattispecie penale
-più grave.
+Art. 23
+Chiunque rende note informazioni provenienti da archivi soggetti al termine di protezione o in altro modo espressamente sottratti alla pubblicazione è punito con una
+multa, sempre che non si sia in presenza di una fattispecie penale più grave.8
 
 Sezione 6: Disposizioni finali
 Art. 24
@@ -440,36 +448,32 @@ Esecuzione
 
 persone che, in virtù di un mandato, esercitano un’attività di diritto privato per conto
 della Confederazione.
-Art. 25
-
-Modifica del diritto vigente
-
-La legge federale del 19 giugno 19928 sulla protezione dei dati è modificata come
-segue:
-Art. 36 cpv. 2
-Abrogato
-
-7
 
 8
 
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-RS 235.1. La modifica qui appresso è stata inserita nella LF menzionata.
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 
 7
 
 152.1
-Art. 26
+Art. 25
 
 Diritti fondamentali
+
+Modifica del diritto vigente
+
+La legge federale del 19 giugno 19929 sulla protezione dei dati è modificata come
+segue:
+Art. 36 cpv. 2
+Abrogato
+Art. 26
 
 Disposizione transitoria
 
 1 Le disposizioni della presente legge sostituiscono quelle del decreto federale del
 
-9 ottobre 19929 concernente la consultazione dei documenti del Ministero pubblico
+9 ottobre 199210 concernente la consultazione dei documenti del Ministero pubblico
 della Confederazione, una volta scaduta la durata di validità di detto decreto.
 2 I documenti di cui nel citato decreto non possono essere consultati dall’ammini-
 
@@ -482,12 +486,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199910
+Data dell’entrata in vigore: 1° ottobre 199911
 
 9
 10
+11
 
 8
 
+RS 235.1. La modifica qui appresso è stata inserita nella LF menzionata.
 [RU 1993 375, 1995 4093 all. n. 3. RU 2001 189 art. 1]
 DF dell’8 sett. 1999 (RU 1999 2250).
