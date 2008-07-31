@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080701-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er juillet 2008)
+du 7 décembre 1998 (Etat le 1er août 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -945,36 +945,62 @@ Abrogé par le ch. I de l’O du 23 juin 2004, avec effet au 1er oct. 2004 (RO 2
 Agriculture
 
 Annexe 149
-(art. 5)
+(art. 5 et 5a)
 
 Liste des droits de douane applicables lors de l’importation
 de produits agricoles de même que des exceptions au régime
 de l’autorisation
 1. Organisation de marché: animaux de l’espèce chevaline
-Numéro du
-tarif
+Numéro du tarif
 
 Droit de
 douane par
-unité
-[1]
+unité [1]
 
 Texte complémentaire
 
 (Fr.)
+par unité
 
-0101. 9097
+0101. 1011
+1019
+1021
+1029
+9021
+9029
+9095
+9096
+9097
 9098
 
+120.00
+3834.00
+3.00
+1281.00
+3.00
+1281.00
+120.00
+3834.00
 2250.00
 900.00
 
-[1] Les droits de douane qui s’écartent du tarif général sont imprimés
-en caractères italiques gras
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+
+[1]
+
+Les droits de douane qui s’écartent du tarif général sont
+imprimés en caractères italiques gras.
 
 49
-
-16
 
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 1999 3628). Mise à jour selon
 le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II, al. 1 de l’O du 1er nov. 2000
@@ -991,7 +1017,11 @@ produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O du 23 no
 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995), le
 ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. II al. 1 de l’O du 16 mai 2007
 (RO 2007 2327), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225), le ch. I de l’O du
-DFE du 22 fév. 2008 (RO 2008 711) et le ch. I de l’O de l’OFAG du 23 juin 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 3167).
+DFE du 22 fév. 2008 (RO 2008 711), le ch. I de l'O du 25 juin 2008 (RO 2008 355), le
+ch. IV al. 1 de l'O du 25 juin 2008 (RO 2008 3559) et le ch. I de l'O de l'OFAG du
+22 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3689).
+
+16
 
 916.01
 
@@ -2295,11 +2325,11 @@ douane
 45.90
 0.00
 0.00
-3.00 *
+3.00
 0.25
 0.95
 28.35
-5.00 *
+7.00 *
 
 Numéro
 du tarif
@@ -2355,13 +2385,13 @@ douane
 0.00
 0.35
 0.00
-3.00 *
+3.00
 0.00
 0.00
 4.00
 10.00
-5.00 *
-5.00 *
+7.00 *
+7.00 *
 6.00
 3.00
 6.00
@@ -2370,11 +2400,11 @@ douane
 1.00
 0.95
 3.35
-0.10 *
+0.10
 0.95
 12.00
 8.00
-0.15 *
+0.20 *
 
 Numéro
 du tarif
@@ -2435,8 +2465,8 @@ douane
 8.00
 10.00
 0.00
-0.50 *
-0.50 *
+0.70 *
+0.70 *
 0.60
 0.20
 0.90
@@ -2449,7 +2479,7 @@ douane
 0.00
 0.35
 0.80
-10.00 *
+12.00 *
 
 Numéro
 du tarif
@@ -2524,7 +2554,7 @@ douane
 0.00
 57.00
 0.95
-7.00 *
+9.00 *
 
 27
 
@@ -2720,20 +2750,20 @@ douane
 [1]
 
 9.00
-10.00 *
-10.00 *
+12.00 *
+12.00 *
 12.00
 1.00
-10.00 *
 12.00 *
-10.00 *
-16.00 *
+14.00 *
+12.00 *
+18.00 *
 0.00
 2.00
-15.00 *
+17.00 *
 82.70
 0.00
-6.00 *
+6.00
 0.00
 0.00
 10.35
@@ -2895,7 +2925,7 @@ douane
 6.00
 14.00
 4.00
-3.00 *
+0.00 *
 
 Numéro
 du tarif
@@ -2962,15 +2992,15 @@ douane
 [1]
 
 11.00
-10.00 *
+12.00 *
 6.00
 10.00
-12.00 *
+14.00 *
 12.00
 13.00
 14.00
 13.00
-9.00 *
+11.00 *
 14.00
 60.90
 10.00
@@ -3066,7 +3096,7 @@ douane
 15.00
 0.00
 0.00
-3.00 *
+0.00 *
 0.00
 0.00
 34.00
@@ -3077,7 +3107,7 @@ douane
 0.00
 0.00
 0.00
-0.00
+5.00 *
 0.00
 7.00
 0.00
@@ -3141,14 +3171,14 @@ douane
 0.00
 0.00
 14.00
-0.00
-0.00
+5.00 *
+5.00 *
 0.00
 1.00
 0.00
 2.00
 0.00
-163.95 *
+164.05 *
 18.00
 0.00
 
@@ -3205,14 +3235,14 @@ douane
 0.00
 0.00
 23.00
-0.00
+5.00 *
 0.00
 0.00
 0.00
 0.00
 6.00
 0.00
-2.75 *
+3.50 *
 24.00
 
 Numéro
@@ -3250,7 +3280,7 @@ Droit de
 douane
 [1]
 
-3.00 *
+0.00 *
 0.00
 0.00
 9.00
@@ -3268,15 +3298,15 @@ douane
 5.00
 0.00
 24.00
-1.00
+9.00 *
 0.00
 0.00
 0.00
 0.00
 3.00
-2.75 *
-2.75 *
-0.00 *
+3.50 *
+3.50 *
+0.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
 
@@ -3495,42 +3525,40 @@ Texte complémentaire
 65.00
 65.00
 
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
 
 916.01
 
@@ -3556,38 +3584,38 @@ Texte complémentaire
 1202. 2099
 1203. 0090
 1204. 0099
-1205. 1031
+1205. 1031,
 9031
-1205. 1039
+1039,
 9039
-1205. 1061
+1061,
 9061
-1205. 1069,
+1069,
 9069
 1206. 0031
-1206. 0039
-1206. 0061
-1206. 0069
+0039
+0061
+0069
 1207. 2091
-1207. 2099
-1207. 4091
-1207. 4099
-1207. 5091
-1207. 5099
-1207. 9118
-1207. 9119
-1207. 9927
-1207. 9929
-1207. 9937
-1207. 9939
-1207. 9947
-1207. 9949
-1207. 9957
-1207. 9959
-1207. 9998
-1207. 9999
+2099
+4091
+4099
+5091
+5099
+9118
+9119
+9927
+9929
+9937
+9939
+9947
+9949
+9957
+9959
+9998
+9999
 1212. 9190
-1212. 9919
+9919
 
 65.00
 65.00
@@ -3599,9 +3627,9 @@ Texte complémentaire
 –.10
 –.10
 
-pas de PGI requis
-pas de PGI requis
-pas de PGI requis
+pas de PGI exigé
+pas de PGI exigé
+pas de PGI exigé
 PGI exigé pour les semences
 pas de PGI exigé
 pas de PGI exigé
