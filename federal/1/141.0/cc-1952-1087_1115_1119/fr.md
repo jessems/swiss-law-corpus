@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119"
 title: "Loi fédérale du 29 septembre 1952 sur l'acquisition et la perte de la nationalité suisse (Loi sur la nationalité, LN)"
 short: "LN"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’acquisition et la perte de la nationalité suisse
 141.0
 
 (Loi sur la nationalité, LN)1
-du 29 septembre 1952 (Etat le 13 juin 2006)
+du 29 septembre 1952 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 43, al. 1, 44 et 68 de la constitution2,3
@@ -124,12 +124,12 @@ acquis s’il est encore mineur et ne devient pas apatride.
 10
 11
 
+2
+
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
 Abrogé par le ch. I de la LF du 14 déc. 1984 (RO 1985 420; FF 1984 II 214).
-
-2
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -255,6 +255,8 @@ naturalisation
 
 22
 
+4
+
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1984, en vigueur depuis le
 1er juillet 1985 (RO 1985 420 423; FF 1984 II 214).
 Office fédéral des migrations.
@@ -267,8 +269,6 @@ des dispositions du droit fédéral en matière d’organisation, en vigueur dep
 modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285)
-
-4
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -398,6 +398,8 @@ Art. 19 et 2035
 
 35
 
+6
+
 Introduit par le ch. 1 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
 depuis le 1er janv. 2007 (RS 211.231).
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
@@ -413,8 +415,6 @@ Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité p
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
 (RO 2005 5233 5236; FF 2002 1815).
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
-
-6
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -574,6 +574,8 @@ conjoint suisse.
 
 47
 
+8
+
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
 (RO 2005 5233 5236; FF 2002 1815).
@@ -582,8 +584,6 @@ teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1
 (RO 1991 1034 1043; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
-
-8
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -714,6 +714,8 @@ séjour hors de Suisse avec l’intention d’y revenir.
 54
 55
 
+10
+
 Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
 (RO 2005 5233 5236; FF 2002 1815).
@@ -721,8 +723,6 @@ Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
 Anciennement avant l’art. 32
 RS 210
-
-10
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -847,11 +847,11 @@ paiement de l’émolument.
 60
 61
 
+12
+
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
-
-12
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -951,13 +951,16 @@ tâches.
 2 Il
 
 rend les données personnelles nécessaires à l’instruction des
-recours accessibles au Service des recours du Département fédéral de
-justice et police par une procédure d’appel. Le Conseil fédéral définit
-quelles données peuvent être rendues accessibles.
+recours accessibles au Tribunal administratif fédéral par une procédure d’appel. Le Conseil fédéral définit quelles données peuvent être
+rendues accessibles.65
 
 63
 
 64
+
+65
+
+14
 
 Introduit par le ch. IV 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
@@ -965,17 +968,18 @@ légales concernant le traitement de données personnelles, en vigueur depuis le
 Nouvelle expression selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur l’adaptation
 des dispositions du droit fédéral en matière d’organisation (RO 2003 187; FF 2001 3657).
 Il a été tenu compte de cette modification dans tout le présent texte.
-
-14
+Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
 
 Acquisition et perte de la nationalité suisse – LF
 
 141.0
 
-V.65 Voies de recours66
-Art. 5067
-Art. 5168
-Recours69
+V.66 Voies de recours67
+Art. 5068
+Art. 5169
+Recours70
 
 1 Les recours contre les décisions cantonales de dernière instance et
 
@@ -984,13 +988,13 @@ sont régis par les dispositions générales de la procédure fédérale.
 2 Les
 
 cantons et communes concernés ont également qualité pour
-recourir.70
+recourir.71
 
-3 ...71
+3 …72
 
-Art. 52 et 5372
+Art. 52 et 5373
 
-VI.73 Dispositions finales et transitoires
+VI.74 Dispositions finales et transitoires
 Art. 54
 Exécution
 
@@ -998,21 +1002,13 @@ Exécution
 2 Il est autorisé à établir des prescriptions concernant les papiers de
 
 légitimation des ressortissants suisses.
-Art. 55
-Abrogation de
-dispositions
 
-Toutes les dispositions contraires à la présente loi sont abrogées,
-notamment:
-La loi fédérale du 3 décembre 1850 sur l’heimatlosat74;
-
-65
 66
 67
 68
 69
-
 70
+
 71
 72
 73
@@ -1034,7 +1030,6 @@ Abrogé par le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal adm
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Anciennement ch. V
-[RS 1 91]
 
 15
 
@@ -1042,29 +1037,24 @@ Anciennement ch. V
 
 Droit de cité. Etablissement. Séjour
 
+Art. 55
+Abrogation de
+dispositions
+
+Toutes les dispositions contraires à la présente loi sont abrogées,
+notamment:
+La loi fédérale du 3 décembre 1850 sur l’heimatlosat75;
 la loi fédérale du 25 juin 1903 sur la naturalisation des étrangers et la
-renonciation à la nationalité suisse75.
-Art. 56
-Modification
-de dispositions
-du code civil
+renonciation à la nationalité suisse76.
+Art. 5677
+Art. 5778
 
-1 L’art. 120 du code civil suisse76 est complété par le ch. 4 suivant:
-
-...
-2 L’art. 121 du code civil suisse est rédigé comme il suit:
-
-...
-3 L’art. 122, al. 1, du code civil suisse est rédigé comme il suit:
-
-...
-Art. 5777
 Non rétroactivité
 
 L’acquisition et la perte de la nationalité suisse sont régies par le droit
 en vigueur au moment où le fait déterminant s’est produit. Les dispositions qui suivent sont réservées.
-Art. 57a78
-Art. 57b79
+Art. 57a79
+Art. 57b80
 
 Annulation du
 mariage d’une
@@ -1073,7 +1063,7 @@ mariage
 
 1 La femme qui a acquis la nationalité suisse par mariage en vertu de
 
-l’art. 3, al. 1, de la présente loi dans la teneur du 29 septembre 195280
+l’art. 3, al. 1, de la présente loi dans la teneur du 29 septembre 195281
 conserve la nationalité suisse après l’annulation du mariage si elle a
 contracté le mariage de bonne foi.
 2 Les enfants issus du mariage déclaré nul restent suisses même si
@@ -1084,13 +1074,17 @@ leurs père et mère n’avaient pas contracté mariage de bonne foi.
 76
 77
 78
-
 79
-80
 
+80
+81
+
+16
+
+[RS 1 91]
 [RS 1 93]
-RS 210. L’art. 120 ch. 4 est abrogé. Les modifications des art. 121 et 122, al. 1
-mentionnées ci-dessous sont insérées dans ledit code.
+Abrogé par le ch. II 2 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043: FF 1987 III 285).
 Introduit par le ch. I de la LF du 23 mars 1990, (RO 1991 1034; FF 1987 III 285). Abrogé
@@ -1102,13 +1096,11 @@ Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 
 Art. 3 al. 1 dans la teneur du 29 sept. 1952: «1 La femme étrangère acquiert la nationalité
 suisse par son mariage avec un Suisse.»
 
-16
-
 Acquisition et perte de la nationalité suisse – LF
 
 141.0
 
-Art. 5881
+Art. 5882
 Réintégration
 d’anciennes
 Suissesses
@@ -1116,13 +1108,13 @@ Suissesses
 1 La
 
 femme qui, avant l’entrée en vigueur de la modification du
-3 octobre 200382, a perdu la nationalité suisse par mariage ou par
+3 octobre 200383, a perdu la nationalité suisse par mariage ou par
 inclusion dans la libération de son mari peut former une demande de
 réintégration.
 
 2 Les art. 18, 24, 25 et 33 à 41 sont applicables par analogie.
 
-Art. 58a83
+Art. 58a84
 Naturalisation
 facilitée des
 enfants de
@@ -1141,29 +1133,29 @@ une demande de naturalisation facilitée s’ils ont des liens étroits avec
 la Suisse.
 4 Les art. 26 et 32 à 41 sont applicables par analogie.
 
-Art. 58b84
-Art. 58c85
+Art. 58b85
+Art. 58c86
 Naturalisation
 facilitée des
 enfants de père
 suisse
 
-81
-
 82
-83
 
+83
 84
 
 85
 
 86
 
+87
+
 1 Un enfant de père suisse peut former une demande de naturalisation
 
 facilitée avant l’âge de 22 ans si les conditions de l’art. 1, al. 2, sont
 réunies et s’il est né avant l’entrée en vigueur de la modification du
-3 octobre 200386.
+3 octobre 200387.
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
@@ -1197,10 +1189,10 @@ vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
 loi.
-Date de l’entrée en vigueur: 1er janvier 195387
+Date de l’entrée en vigueur: 1er janvier 195388
 
-87
-
-ACF du 30 déc. 1952 (RO 1952 1129)
+88
 
 18
+
+ACF du 30 déc. 1952 (RO 1952 1129)

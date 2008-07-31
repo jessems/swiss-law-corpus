@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119"
 title: "Legge federale del 29 settembre 1952 su l'acquisto e la perdita della cittadinanza svizzera (Legge sulla cittadinanza, LCit)"
 short: "LCit"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’acquisto e la perdita della cittadinanza svizzera
 141.0
 
 (Legge sulla cittadinanza [LCit])1
-del 29 settembre 1952 (Stato 13 giugno 2006)
+del 29 settembre 1952 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 43 capoverso 1, 44 e 68 della Costituzione federale2;3
@@ -336,10 +336,10 @@ Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
 Introdotto dal n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
-Introdotto dal n. 1 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in
-vigore dal 1° gen. 2007 (RS 211.231).
-Introdotto dal n. 1 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in
-vigore dal 1° gen. 2007 (RS 211.231).
+Introdotto dal n. 1 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
+Introdotto dal n. 1 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
 
 5
 
@@ -935,15 +935,14 @@ dei dati
 
 autorità federali, cantonali e comunali che svolgono compiti legati
 all’acquisto e alla perdita della cittadinanza svizzera tutti i dati necessari per adempiere tali compiti.
-2 Rende accessibili per il Servizio dei ricorsi del Dipartimento federale
+2 Rende accessibili per il Tribunale amministrativo federale, mediante
 
-di giustizia e polizia, mediante procedura di richiamo, i dati personali
-necessari all’istruzione dei ricorsi. Il Consiglio federale disciplina il
-volume di tali dati.
+procedura di richiamo, i dati personali necessari all’istruzione dei
+ricorsi. Il Consiglio federale disciplina il volume di tali dati.62
 
-V. Rimedi giuridici62
-Art. 5063
-Art. 5164
+V. Rimedi giuridici63
+Art. 5064
+Art. 5165
 Ricorsi
 
 1 I ricorsi contro le decisioni cantonali di ultima istanza e contro le
@@ -951,17 +950,21 @@ decisioni delle autorità amministrative della Confederazione sono disciplinati 
 federale.
 2 Sono parimenti legittimati a ricorrere i Cantoni e i Comuni diretta-
 
-mente interessati.65
-3 ...66
-
+mente interessati.66
+3 …67
 62
+
 63
 64
 65
 66
+67
 
 14
 
+Nuovo testo giusta il n. II 2 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245). Originario IV.
 Abrogato dal n. 2 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
@@ -977,9 +980,9 @@ Acquisto e perdita della cittadinanza svizzera – LF
 
 141.0
 
-Art. 52 e 5367
+Art. 52 e 5368
 
-VI.68 Disposizioni finali e transitorie
+VI.69 Disposizioni finali e transitorie
 Art. 54
 Esenzione
 
@@ -995,33 +998,19 @@ disposizioni
 
 Tutte le disposizioni contrarie alla presente legge sono abrogate, in
 particolare:
-la legge federale del 3 dicembre 185069 sui privi di patria;
-la legge federale del 25 giugno 190370 sull’acquisto della cittadinanza
+la legge federale del 3 dicembre 185070 sui privi di patria;
+la legge federale del 25 giugno 190371 sull’acquisto della cittadinanza
 svizzera e sulla rinunzia alla stessa.
-Art. 56
+Art. 5672
+Art. 5773
 
-Modificazione
-di disposizioni
-del Codice civile
-svizzero
-
-1 L’articolo
-
-120 del Codice civile71 è completato dal numero 4
-
-seguente:
-...
-2 L’articolo 121 del Codice civile è sostituito dal seguente nuovo testo:
-
-...72
-3 L’articolo 122 capoverso 1 del Codice civile è sostituito dal seguente
-
-nuovo testo:
-...73
-Art. 5774
 Irretroattività
 
-67
+L’acquisto e la perdita della cittadinanza svizzera sono retti dal diritto
+vigente nel momento in cui è avvenuto il fatto determinante. Sono
+salvi gli articoli seguenti.
+Art. 57a74
+
 68
 69
 70
@@ -1030,19 +1019,18 @@ Irretroattività
 73
 74
 
-L’acquisto e la perdita della cittadinanza svizzera sono retti dal diritto
-vigente nel momento in cui è avvenuto il fatto determinante. Sono
-salvi gli articoli seguenti.
-
 Abrogati dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 Originario V.
 [CS 1 95]
 [CS 1 97]
-RS 210. L’art. 120 n. 4 è abrogato.
-Testo inserito nel CC (RS 210).
-Testo inserito nel CC (RS 210).
+Abgrogato dal n. II 2 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
+Introdotto dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
+Abrogato dal n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle persone di
+origine svizzera e tasse), con effetto dal 1° gen. 2006 (RU 2005 5233 5237;
+FF 2002 1736).
 
 15
 
@@ -1050,8 +1038,7 @@ Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 
 Cittadinanza. Domicilio. Dimora
 
-Art. 57a75
-Art. 57b76
+Art. 57b75
 Annullamento
 del matrimonio
 di una svizzera
@@ -1060,23 +1047,23 @@ per matrimonio
 1 La donna che ha acquistato la cittadinanza svizzera per matrimonio
 
 secondo l’articolo 3 capoverso 1 della presente legge nel tenore del
-29 settembre 195277 conserva la cittadinanza svizzera dopo l’annullamento del matrimonio se al momento della celebrazione era in buona
+29 settembre 195276 conserva la cittadinanza svizzera dopo l’annullamento del matrimonio se al momento della celebrazione era in buona
 fede.
 2 I figli nati da un matrimonio dichiarato nullo rimangono cittadini
 
 svizzeri anche se i genitori avevano contratto matrimonio in malafede.
-Art. 5878
+Art. 5877
 Reintegrazione
 di ex svizzere
 
 1 La
 
 donna che, prima dell’entrata in vigore della modifica del
-3 ottobre 200379 della presente legge, ha perso la cittadinanza svizzera
+3 ottobre 200378 della presente legge, ha perso la cittadinanza svizzera
 per matrimonio o per inclusione nello svincolo del marito può presentare una domanda di reintegrazione.
 2 Si applicano per analogia gli articoli 18, 24, 25 e 33–41.
 
-Art. 58a80
+Art. 58a79
 Naturalizzazione
 agevolata dei
 figli di svizzere
@@ -1092,24 +1079,19 @@ aveva da ultimo, e con ciò la cittadinanza svizzera.
 
 ra, questi possono anch’essi presentare una domanda di naturalizzazione agevolata.
 4 Si applicano per analogia gli articoli 26 e 32–41.
-75
 
+75
 76
 77
-78
 
+78
 79
-80
 
 16
 
-Introdotto dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
-Abrogato dal n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle persone di
-origine svizzera e tasse), con effetto dal 1° gen. 2006 (RU 2005 5233 5237;
-FF 2002 1736).
 Introdotto dal n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
-Art. 3 cpv. 1 nel tenore del 29 set. 1952: «1 La donna straniera acquista la cittadinanza
+Art. 3 cpv. 1 nel tenore del 29 set. 1952: « La donna straniera acquista la cittadinanza
 svizzera per il fatto del suo matrimonio con un cittadino svizzero.»
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle
 persone di origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237;
@@ -1124,8 +1106,8 @@ Acquisto e perdita della cittadinanza svizzera – LF
 
 141.0
 
-Art. 58b81
-Art. 58c82
+Art. 58b80
+Art. 58c81
 Naturalizzazione
 agevolata del
 figlio di padre
@@ -1133,7 +1115,7 @@ svizzero
 
 1 Il figlio di padre svizzero, se adempie le condizioni di cui all’arti-
 
-colo 1 capoverso 2 ed è nato prima dell’entrata in vigore della modifica del 3 ottobre 200383 della presente legge, può presentare una
+colo 1 capoverso 2 ed è nato prima dell’entrata in vigore della modifica del 3 ottobre 200382 della presente legge, può presentare una
 domanda di naturalizzazione agevolata prima del compimento del
 ventiduesimo anno d’età.
 2 Compiuti i ventidue anni, può presentare una domanda di naturaliz-
@@ -1145,13 +1127,13 @@ Art. 59
 Entrata in vigore
 
 Il Consiglio federale fissa l’entrata in vigore della presente legge.
-Data dell’entrata in vigore: 1° gennaio 195384
+Data dell’entrata in vigore: 1° gennaio 195383
+
+80
 
 81
-
 82
 83
-84
 
 Introdotto dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 Abrogato dal n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle persone di
