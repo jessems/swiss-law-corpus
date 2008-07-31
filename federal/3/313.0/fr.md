@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)"
 short: "DPA"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20070501-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le droit pénal administratif
 313.0
 
 (DPA)
-du 22 mars 1974 (Etat le 1er mai 2007)
+du 22 mars 1974 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64bis, 106 et 114 de la constitution1,2
@@ -194,14 +194,12 @@ ans.
 mise en péril de contributions ou en l’obtention illicite d’un remboursement, d’une réduction ou d’une remise de contributions, le délai de
 prescription est de cinq ans; si la prescription est interrompue, elle sera
 en tout cas acquise lorsque le délai sera dépassé de moitié.
-3 En matière de délits et de contraventions, la prescription est suspen-
 
-due pendant la durée d’une procédure de réclamation, de recours ou
 6
 7
 
-RS 311.0. Actuellement "l’art. 49".
-RS 311.0. Actuellement "l’art. 42".
+RS 311.0. Actuellement «l’art. 49».
+RS 311.0. Actuellement «l’art. 42».
 
 3
 
@@ -209,6 +207,9 @@ RS 311.0. Actuellement "l’art. 42".
 
 Droit pénal administratif
 
+3 En matière de délits et de contraventions, la prescription est suspen-
+
+due pendant la durée d’une procédure de réclamation, de recours ou
 d’une procédure judiciaire concernant l’assujettissement à la prestation
 ou à la restitution ou sur une autre question préjudicielle à trancher
 selon la loi administrative spéciale ou tant que l’auteur subit à
@@ -416,7 +417,8 @@ une maison.
 4 La
 
 personne arrêtée provisoirement sera amenée immédiatement
-devant le fonctionnaire enquêteur de l’administration; les objets séquestrés seront remis sans délai.
+devant le fonctionnaire enquêteur de l’administration; les objets
+séquestrés seront remis sans délai.
 Art. 20
 
 II. Enquête
@@ -510,8 +512,8 @@ sont applicables.15
 Nouvelle expression selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
 pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). Il a été tenu compte de cette
 modification dans tout le présent texte.
-RS 311.0. Actuellement "les art. 340 à 344a".
-Actuellement "l’art. 345".
+RS 311.0. Actuellement «les art. 340 à 344a».
+Actuellement «l’art. 345».
 Nouvelle expression selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
 pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
 Nouvelle teneur selon l’art. 44 ch. 2 du droit pénal des mineurs du 20 juin 2003,
@@ -586,7 +588,8 @@ l’administration;
 
 b.
 
-auprès du directeur ou du chef de l’administration dans les autres cas.
+auprès du directeur ou du chef de l’administration dans les
+autres cas.
 
 RS 311.1
 Nouvelle teneur selon l’art. 44 ch. 2 du droit pénal des mineurs du 20 juin 2003,
@@ -654,18 +657,18 @@ ou reçu notification de la décision; si le plaignant est détenu, il suffit
 qu’il dépose la plainte à la direction de la prison, qui est tenue de la
 transmettre immédiatement.
 
-4 La
-
-plainte déposée auprès d’une autorité incompétente doit être
-transmise immédiatement à l’autorité compétente; le délai est réputé
-
 10
 
 313.0
 
 Droit pénal administratif
 
+4 La
+
+plainte déposée auprès d’une autorité incompétente doit être
+transmise immédiatement à l’autorité compétente; le délai est réputé
 observé si le plaignant s’adresse en temps utile à une autorité incompétente.
+
 5 Sauf disposition contraire de la loi, la plainte n’a pas d’effet suspensif, à moins que cet effet ne lui soit attribué par une décision provisionnelle de l’autorité saisie ou de son président.
 
 Art. 29
@@ -713,7 +716,6 @@ ont besoin et leur permettre de consulter les pièces officielles qui peuvent av
 
 importants s’y opposent, en particulier la sûreté intérieure ou extérieure de la Confédération ou des cantons, ou si cette entraide doit
 entraver considérablement l’autorité requise dans l’accomplissement
-
 21
 22
 
@@ -791,7 +793,7 @@ produisant une procuration écrite.
 12
 
 RS 312.0
-RS 311.0. Actuellement "les art. 356 à 360".
+RS 311.0. Actuellement «les art. 356 à 360».
 RS 172.021
 
 313.0
@@ -1530,8 +1532,8 @@ est notifiée aux personnes qui sont directement concernées.
 
 37
 
-Nouvelle teneur selon le ch. 3 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.0).
+Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 23
 
@@ -1832,18 +1834,8 @@ Sauf disposition contraire des art. 73 à 81, les dispositions du droit
 cantonal sont applicables à la procédure devant les tribunaux cantonaux et les dispositions correspondantes de la loi fédérale du 15 juin
 1934 sur la procédure pénale40 à la procédure devant la cour des affaires pénales.
 Art. 83
-
-D. Pourvoi en
-nullité au
-Tribunal fédéral
-
-1 Conformément aux art. 269 à 278bis de la loi fédérale du 15 juin 1934
-sur la procédure pénale41, le pourvoi en nullité à la Cour de cassation
-du Tribunal fédéral est recevable contre les jugements des tribunaux
-cantonaux qui ne peuvent pas donner lieu à un recours de droit cantonal pour violation du droit fédéral et contre les ordonnances de nonlieu rendues en dernière instance cantonale; le procureur général de la
-Confédération et l’administration concernée peuvent aussi se pourvoir
-en nullité de façon indépendante.42
-2 ...43
+1 …41
+2 …42
 
 Chapitre quatrième: Révision
 Art. 84
@@ -1851,34 +1843,20 @@ A. Décisions de
 l’administration
 I. Motifs
 
+39
+40
+41
+42
+
+28
+
 1 Une procédure pénale terminée par un mandat de répression, un pro-
 
 noncé pénal ou une ordonnance de non-lieu passée en force peut, sur
 demande ou d’office, être l’objet d’une révision:
 a.
 
-39
-40
-41
-42
-43
-
-28
-
 si des faits et moyens de preuve importants n’étaient pas connus de l’administration lors de la procédure antérieure;
-
-Introduit par le ch. II de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
-(RO 2001 3308 3314; FF 1998 1253).
-RS 312.0
-RS 312.0
-Nouvelle teneur selon le ch. II de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Abrogé par le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
-(RS 173.71).
-
-313.0
-
-Droit pénal administratif
 
 b.
 
@@ -1888,6 +1866,18 @@ c.
 
 si la décision de l’administration a été influencée par un acte
 punissable.
+
+Introduit par le ch. II de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
+(RO 2001 3308 3314; FF 1998 1253).
+RS 312.0
+Abrogé par le ch. II 17 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
+(RS 173.71).
+
+Droit pénal administratif
+
+313.0
 
 2 La révision dans l’intérêt de l’inculpé est admissible en tout temps.
 
@@ -1908,7 +1898,7 @@ la procédure
 1 La révision peut être demandée par le condamné et, s’il est décédé,
 
 par son conjoint, son partenaire enregistré, ses parents en ligne directe
-et ses frères et sœurs.44
+et ses frères et sœurs.43
 2 La demande en revision doit être déposée par écrit, avec indication
 
 des motifs et preuves à l’appui, auprès de l’administration qui a rendu
@@ -1935,10 +1925,14 @@ antérieure
 1 S’il existe un motif de revision, l’administration annule la décision
 
 Art. 87
-
-44
-
 antérieure et ordonne un non-lieu, ou rend un prononcé pénal ou un
+prononcé de confiscation; elle statue en même temps sur la restitution
+des amendes, des frais et des valeurs confisquées. Le renvoi au tribunal pour jugement est réservé (art. 21, al. 1 et 3).
+2 La décision doit être motivée; au surplus, l’art. 64 sur le contenu et la
+
+notification du mandat de répression est applicable par analogie.
+
+43
 
 Nouvelle teneur selon le ch. 21 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur depuis le 1er janv. 2007 (RS 211.231).
@@ -1949,11 +1943,6 @@ en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 Droit pénal administratif
 
-prononcé de confiscation; elle statue en même temps sur la restitution
-des amendes, des frais et des valeurs confisquées. Le renvoi au tribunal pour jugement est réservé (art. 21, al. 1 et 3).
-2 La décision doit être motivée; au surplus, l’art. 64 sur le contenu et la
-
-notification du mandat de répression est applicable par analogie.
 3 Le
 
 jugement par le tribunal peut être demandé, conformément à
@@ -1985,22 +1974,12 @@ B. Jugements des 1 Sont applicables, pour la réouverture de la procédure devan
 
 bunaux cantonaux, les dispositions du droit cantonal et, pour la revision d’un jugement exécutoire rendu par la cour des affaires pénales,
 les art. 229 à 238 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale45.
+pénale44.
 
 2 Lorsque l’accusateur public peut, en vertu du droit cantonal, demander la réouverture de la procédure, le procureur général de la Confédération a le même pouvoir.
 3 Celui qui est touché par la confiscation peut, comme le condamné,
 
 demander la réouverture de la procédure.
-
-45
-
-30
-
-RS 312.0
-
-Droit pénal administratif
-
-313.0
 
 Chapitre cinquième: Exécution
 Art. 90
@@ -2013,6 +1992,17 @@ privatives de liberté, sont exécutés par l’administration.
 2 Les cantons exécutent les peines et mesures privatives de liberté; la
 
 Confédération exerce la haute surveillance.
+
+44
+
+30
+
+RS 312.0
+
+Droit pénal administratif
+
+313.0
+
 Art. 91
 B. Recouvrement des
 amendes
@@ -2046,25 +2036,35 @@ cinq ans après la publication officielle.
 
 ou son produit remis, l’administration peut se libérer par une consignation en justice.
 Art. 93
-1 Sauf disposition contraire, les amendes, les objets, valeurs, dons et
 D. Emploi des
 amendes, valeurs
-confisquées, etc. autres avantages confisqués, les versements en espèces imposés au
+confisquées, etc.
 
+1 Sauf disposition contraire, les amendes, les objets, valeurs, dons et
+
+autres avantages confisqués, les versements en espèces imposés au
 titre de mesure spéciale et le produit des objets confisqués ou réalisés
 conformément à l’art. 92 sont dévolus à la Confédération.
+2 Si l’administration rejette la prétention d’un tiers fondée sur l’art. 59,
+
+ch. 1, al. 2, du code pénal45 au produit de la réalisation d’un objet ou
+d’une valeur confisqués, elle rend une décision en application de la loi
+fédérale du 20 décembre 1968 sur la procédure administrative46.47
+
+45
+46
+47
+
+RS 311.0. Actuellement «l’art. 70 al. 2».
+RS 172.021
+Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
 
 31
 
 313.0
 
 Droit pénal administratif
-
-2 Si l’administration rejette la prétention d’un tiers fondée sur l’art. 59,
-
-ch. 1, al. 2, du code pénal46 au produit de la réalisation d’un objet ou
-d’une valeur confisqués, elle rend une décision en application de la loi
-fédérale du 20 décembre 1968 sur la procédure administrative47.48
 
 Chapitre sixième:
 Frais, indemnité et recours contre un tiers
@@ -2111,22 +2111,6 @@ al. 1); les dispositions de procédure de l’art. 28, al. 2 à 5, sont applicab
 2 Si la plainte est rejetée ou si aucune plainte n’est présentée dans le
 
 délai légal, la décision sur les frais est assimilée à un jugement.
-
-46
-47
-48
-
-32
-
-RS 311.0. Actuellement "l’art. 70 al. 2".
-RS 172.021
-Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-
-Droit pénal administratif
-
-313.0
-
 Art. 97
 II. Dans la
 Procédure
@@ -2138,6 +2122,13 @@ leur répartition sont fixés d’après le droit fédéral ou cantonal applicab
 2 Les frais de la procédure administrative peuvent être fixés dans le
 
 jugement comme ceux de la procédure judiciaire.
+
+32
+
+Droit pénal administratif
+
+313.0
+
 Art. 98
 III. Remboursement des frais au
 canton
@@ -2150,7 +2141,7 @@ les traitements et indemnités journalières des fonctionnaires, ainsi que
 les émoluments et les droits de timbre.
 1bis Lorsque des frais extraordinaires sont occasionnés par la jonction
 des procédures ordonnée en vertu de l’art. 20, al. 3, la Confédération
-peut, sur requête des cantons, les rembourser en tout ou en partie.49
+peut, sur requête des cantons, les rembourser en tout ou en partie.48
 2 La cour des plaintes du Tribunal pénal fédéral statue sur les diffé-
 
 rends entre la Confédération et le canton relatifs au remboursement des
@@ -2182,18 +2173,6 @@ Art. 100
 
 le délai d’une année après la notification du non-lieu ou après l’entrée
 en force de la décision.
-
-49
-
-Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000
-(RO 2000 2141 2142; FF 1998 1253).
-
-33
-
-313.0
-
-Droit pénal administratif
-
 2 Le droit à une indemnité selon l’art. 99, al. 2, s’éteint si l’intéressé ne
 
 le fait pas valoir dans le délai d’une année dès la perquisition ou, en
@@ -2207,6 +2186,17 @@ doit contenir des conclusions précises, avec motifs à l’appui.
 Dans les trente jours suivant la notification, la décision peut être attaquée par la voie de la plainte à la cour des plaintes du Tribunal pénal
 fédéral (art. 25, al. 1); les dispositions de procédure de l’art. 28, al. 2 à
 5, sont applicables par analogie.
+48
+
+Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000
+(RO 2000 2141 2142; FF 1998 1253).
+
+33
+
+313.0
+
+Droit pénal administratif
+
 Art. 101
 II. Dans la
 procédure
@@ -2240,12 +2230,6 @@ décision est assimilée à un jugement passé en force.
 suivant l’entrée en force de la décision ou du jugement concernant le
 droit à l’indemnité.
 
-34
-
-Droit pénal administratif
-
-313.0
-
 Chapitre septième: Procédure contre les absents
 Art. 103
 1 Lorsque l’inculpé n’a pas de domicile élu en Suisse et que le lieu où
@@ -2262,6 +2246,12 @@ appliquée.
 
 et de conversion d’amendes en peines privatives de liberté.
 
+34
+
+Droit pénal administratif
+
+313.0
+
 Titre quatrième: Dispositions finales
 Art. 104
 A. Modification 1 Le droit fédéral en vigueur est modifié selon les dispositions reprod’actes législatifs
@@ -2270,7 +2260,7 @@ duites dans l’annexe, qui fait partie intégrante de la présente loi.
 
 2 Le Conseil fédéral est chargé d’adapter le règlement d’exécution du
 
-27 novembre 1934 concernant un impôt fédéral sur les boissons50 à la
+27 novembre 1934 concernant un impôt fédéral sur les boissons49 à la
 présente loi.
 Art. 105
 B. Nouvelle
@@ -2286,23 +2276,9 @@ transitoires
 1 Seront poursuivies selon l’ancien droit les procédures dans lesquelles
 
 Art. 106
-
-50
-51
-
 le prononcé de l’administration aura été rendu, avant l’entrée en
 vigueur des dispositions nouvelles, en application des art. 293 ou 324
-de la loi fédérale du 15 juin 1934 sur la procédure pénale51.
-
-RS 641.411.1
-RS 312.0
-
-35
-
-313.0
-
-Droit pénal administratif
-
+de la loi fédérale du 15 juin 1934 sur la procédure pénale50.
 2 Sont régies exclusivement par l’ancien droit la punissabilité et la co-
 
 responsabilité du représenté, du mandant ou du chef d’entreprise en
@@ -2316,83 +2292,86 @@ vigueur
 1 Le Conseil fédéral arrête les dispositions d’exécution nécessaires.
 2 Il fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1er janvier 197552
+Date de l’entrée en vigueur: 1er janvier 197551
 
-52
+49
+50
+51
 
-36
-
+[RS 6 285; RO 1974 1955, 2007 1469 annexe 4 ch. 27. RO 2007 2909 art. 23 ch. 1]. Voir
+actuellement l’O du 15 juin 2007 sur l’imposition de la bière (RS 641.411.1).
+RS 312.0
 ACF du 25 nov. 1974 (RO 1974 1938)
 
-Droit pénal administratif
+35
 
 313.0
+
+Droit pénal administratif
 
 Annexe
 
 Modification d’actes législatifs
-1. Code pénal suisse53
+1. Code pénal suisse52
 Art. 58 et 58bis
-...
+…
 Art. 59, al. 2
-...
+…
 Art. 60, al. 1
-...
+…
 
-2. Procédure pénale fédérale du 15 juin 193454
+2. Procédure pénale fédérale du 15 juin 193453
 Art. 1, al. 2
-...
+…
 Art. 10, ch. 2
-...
+…
 Art. 15
-...
-Art. 16, al. 1 et 255
-...
+…
+Art. 16, al. 1 et 254
+…
 Art. 52, al. 2
-...
+…
 
+52
 53
 54
-55
+
+36
 
 RS 311.0 Ces dispositions ont actuellement une nouvelle teneur.
 RS 312.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 Cet article a actuellement une nouvelle teneur.
 
-37
+Droit pénal administratif
 
 313.0
 
-Droit pénal administratif
-
-Art. 66 et 7356
-...
+Art. 66 et 7355
+…
 Art. 279 à 326 et 339
 Abrogés
 
-3. Loi du 25 juin 1930 sur l’émission des lettres de gage57
-Art. 45 à 4758
-...
+3. Loi du 25 juin 1930 sur l’émission des lettres de gage56
+Art. 45 à 4757
+…
 Art. 48 et 49
 Abrogés
 
-4. Loi du 28 septembre 1962 sur le cinéma59
+4. Loi du 28 septembre 1962 sur le cinéma58
 Art. 21, 22, 22a, 23
-...
+…
 
-5. Régale des poudres du 30 avril 184960
+5. Régale des poudres du 30 avril 184959
 Art. 1, al. 2
-...
+…
 Art. 6
 
+55
 56
 57
 58
+
 59
-
-60
-
-38
 
 L’art. 73 a actuellement une nouvelle teneur.
 RS 211.423.4. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2402,36 +2381,40 @@ L’art. 47 al. 2 a actuellement une nouvelle teneur.
 art. 35]
 [RS 5 696. RO 1980 522 art. 45]
 
-Droit pénal administratif
+37
 
 313.0
 
+Droit pénal administratif
+
 6. Loi fédérale du 30 avril 1849 explicative de la loi sur le droit régalien
-de la poudre à canon61
+de la poudre à canon60
 Abrogée
 
-7. Loi du 1er octobre 1925 sur les douanes62
+7. Loi du 1er octobre 1925 sur les douanes61
 Art. 7, al. 2
-...
+…
 Art. 9, al. 4
 Abrogé
 Art. 31, al. 3
-...
+…
 Art. 64
-...
+…
 Art. 69, al. 2
-...
+…
 I. Infractions douanières
 1. Enumération
 Art. 73
-...
+…
 Art. 74, ch. 8 et 14 à 16
-...
+…
 Art. 75, al. 3
-...
+…
 
+60
 61
-62
+
+38
 
 [RS 5 696]
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
@@ -2439,139 +2422,173 @@ Art. 75, al. 3
 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41,
 2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
 
-39
+Droit pénal administratif
 
 313.0
 
 Art. 76
-...
+…
 Art. 77, al. 1. 2 et 4
-...
+…
 Art. 79, al. 1
-...
+…
 6. Dispositions pénales communes
 a. Droit applicable; tentative
 Art. 80
-...
+…
 Art. 81
 Abrogé
 Art. 82, ch. 1 et 2
-...
+…
 Art. 82, ch. 5
 Abrogé
 d. Prescription de l’action pénale
 Art. 83
-...
+…
 Art. 84
 Abrogé
 Art. 85 et 86
-...
+…
 7. Poursuite pénale et exécution des peines
 a. Droit applicable; autorité compétente
 Art. 87
-...
-40
+…
+39
+
+313.0
 
 Droit pénal administratif
+
+b. Perquisition dans les locaux des chemins de fer et de la poste
+Art. 88
+…
+Art. 89, al. 1 et 2
+…
+Art. 90 à 100
+Abrogés
+9. Paiement du droit
+Art. 101
+…
+Art. 102, al. 1 et 2
+…
+11. Emploi des amendes, etc.
+Art. 103
+…
+II. Inobservation de prescriptions d’ordre
+Art. 104
+…
+Art. 105 à 108
+Abrogés
+Art. 109, al. 4
+…
+Art. 117, al. 2 et 3
+Abrogés
+Art. 118
+…
+40
 
 Droit pénal administratif
 
 313.0
 
-b. Perquisition dans les locaux des chemins de fer et de la poste
-Art. 88
-...
-Art. 89, al. 1 et 2
-...
-Art. 90 à 100
+Art. 120, al. 2, ch. 2 et 5
+…
+Art. 122, al. 2
+…
+Art. 123, al. 3
+…
+Art. 138, al. 2
+…
+
+8. Loi du 27 juin 1973 sur les droits de timbre62
+I. Soustraction d’impôt
+Art. 45, al. 1
+…
+Art. 45, al. 2 à 4
+Abrogé
+Art. 46, al. 1, let. c, et dernière ligne
+…
+Art. 48 et 49
 Abrogés
-9. Paiement du droit
-Art. 101
-...
-Art. 102, al. 1 et 2
-...
-11. Emploi des amendes, etc.
-Art. 103
-...
-II. Inobservation de prescriptions d’ordre
-Art. 104
-...
-Art. 105 à 108
-Abrogés
-Art. 109, al. 4
-...
-Art. 117, al. 2 et 3
-Abrogés
-Art. 118
-...
+B. Relation avec la loi sur le droit pénal administratif
+Art. 50, al. 1
+…
+
+62
+
+RS 641.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
 41
 
 313.0
 
 Droit pénal administratif
 
-Art. 120, al. 2, ch. 2 et 5
-...
-Art. 122, al. 2
-...
-Art. 123, al. 3
-...
-Art. 138, al. 2
-...
-
-8. Loi du 27 juin 1973 sur les droits de timbre63
-I. Soustraction d’impôt
-Art. 45, al. 1
-...
-Art. 45, al. 2 à 4
-Abrogé
-Art. 46, al. 1, let. c, et dernière ligne
-...
-Art. 48 et 49
-Abrogés
-B. Relation avec la loi sur le droit pénal administratif
-Art. 50, al. 1
-...
-
-63
-
-42
-
-RS 641.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Droit pénal administratif
-
-313.0
-
-9. Loi du 21 mars 1969 sur l’imposition du tabac64
+9. Loi du 21 mars 1969 sur l’imposition du tabac63
 Art. 35
-...
+…
 Art. 36, al. 1, let. c, et dernière ligne
-...
+…
 Art. 37
-...
+…
 Art. 38, al. 1
-...
+…
 Art. 38, al. 3
 Abrogé
 Art. 40 et 41
 Abrogés
 Art. 42, note marginale
-...
+…
 Art. 43
-...
+…
 
-10. Loi du 13 octobre 1965 sur l’impôt anticipé65
+10. Loi du 13 octobre 1965 sur l’impôt anticipé64
 Art. 61
-...
+…
 Art. 62, al. 1, let. d, et dernière ligne
-...
+…
 
+63
 64
-65
+
+42
 
 RS 641.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Droit pénal administratif
+
+313.0
+
+Art. 65 et 66
+Abrogés
+Art. 67, note marginale, et al. 1
+…
+
+11. Loi du 21 juin 1932 sur l’alcool65
+Art. 47, al. 266
+Abrogé
+Chapitre VIII. Dispositions pénales
+Art. 52 à 6367
+…
+Art. 64
+Abrogé
+Art. 65, al. 2
+Abrogé
+Art. 66, note marginale
+…
+Art. 66, al. 3
+Abrogé
+Art. 68
+Abrogé
+
+65
+66
+67
+
+RS 680. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Cet article a actuellement une nouvelle teneur.
+L’art. 55 est abrogé et l’art. 61 a actuellement une nouvelle teneur.
 
 43
 
@@ -2579,70 +2596,36 @@ RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Droit pénal administratif
 
-Art. 65 et 66
-Abrogés
-Art. 67, note marginale, et al. 1
-...
-
-11. Loi du 21 juin 1932 sur l’alcool66
-Art. 47, al. 267
-Abrogé
-Chapitre VIII. Dispositions pénales
-Art. 52 à 6368
-...
-Art. 64
-Abrogé
-Art. 65, al. 2
-Abrogé
-Art. 66, note marginale
-...
-Art. 66, al. 3
-Abrogé
-Art. 68
-Abrogé
-
-66
-67
-68
-
-44
-
-RS 680. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-Cet article a actuellement une nouvelle teneur.
-L’art. 55 est abrogé et l’art. 61 a actuellement une nouvelle teneur.
-
-Droit pénal administratif
-
-313.0
-
-12. Loi du 24 juin 1902 sur les installations électriques69
+12. Loi du 24 juin 1902 sur les installations électriques68
 Art. 55 à 57
-...
+…
 Art. 60
 Abrogé
 
-13. Loi du 20 décembre 1957 sur les chemins de fer70
+13. Loi du 20 décembre 1957 sur les chemins de fer69
 Art. 88, al. 5
-...
+…
 
 14. Loi du 4 octobre 1963 sur les installations de transport par
-conduites71
+conduites70
 Art. 45, ch. 4
 Abrogé
 Art. 45a, 46, 46a
-...
+…
 
-15. Loi du 21 décembre 1948 sur la navigation aérienne72
+15. Loi du 21 décembre 1948 sur la navigation aérienne71
 Art. 91bis
-...
+…
 Art. 94
 Abrogé
 Art. 95
-...
+…
+68
 69
 70
 71
-72
+
+44
 
 RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2650,74 +2633,74 @@ RS 746.1. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 RS 748.0. Actuellement «LF sur l’aviation». Les modifications mentionnées ci-dessous
 sont insérées dans ladite loi.
 
-45
+Droit pénal administratif
 
 313.0
 
-Droit pénal administratif
-
 Art. 98, al. 2 et 3
-...
+…
 Art. 99, al. 2 à 5
-...
+…
 
-16. Loi du 7 octobre 1959 sur le registre des aéronefs73
+16. Loi du 7 octobre 1959 sur le registre des aéronefs72
 Art. 64
 Abrogé
 Art. 65
-...
+…
 
-17. Loi du 2 octobre 1924 sur le service des postes74
+17. Loi du 2 octobre 1924 sur le service des postes73
 Art. 56, titre marginal et al. 2
 Abrogés
 Art. 57, titre marginal, al. 1, dernière ligne
-...
+…
 Art. 57, al. 2
 Abrogé
 Art. 58 à 66
-...
+…
 
+72
 73
-74
-
-46
 
 RS 748.217.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [RS 7 752; RO 1949 849 art. 1er, 1967 1533 ch. I et II, 1969 1137 ch. II, 1972 2720,
 1975 2027, 1977 2117 ch. II, 1979 1170 ch. VI, 1986 1974 art. 54 ch. 4, 1993 901
 annexe ch. 17 3128 art. 22, 1995 5489. RO 1997 2452 annexe ch. 1].
 
-Droit pénal administratif
+45
 
 313.0
 
+Droit pénal administratif
+
 18. Loi du 14 octobre 1922 réglant la correspondance télégraphique et
-téléphonique75
+téléphonique74
 Art. 38
 Abrogé
 Art. 39, titre marginal, fin de l’al. 1
-...
+…
 Art. 39, al. 2
 Abrogé
 Art. 40 à 43, 43a, 44, 45
-...
+…
 
-19. Loi du 20 mars 1959 sur le blé76
+19. Loi du 20 mars 1959 sur le blé75
 Art. 46 à 50
-...
+…
 Art. 51 et 52
 Abrogés
 Art. 54, 55, 57
-...
+…
 
-20. Loi du 20 juin 1933 sur les métaux précieux77
+20. Loi du 20 juin 1933 sur les métaux précieux76
 Art. 55 et 56
-...
+…
 
+74
 75
+
 76
 
-77
+46
 
 [RS 7 872; RO 1970 706 ch. II 2, 1979 1170 ch. V, 1992 601 art. 75 ch. 1 let. a et 2.
 RO 1992 581 art. 62 ch. 1]
@@ -2728,43 +2711,39 @@ RO 1992 581 art. 62 ch. 1]
 RS 941.31. Actuellement «Loi sur le contrôle des métaux précieux». Les modifications
 mentionnées ci-dessous sont inséréres dans ladite loi.
 
-47
+Droit pénal administratif
 
 313.0
 
-Droit pénal administratif
-
-21. Loi du 1er juillet 1966 sur les fonds de placement78
+21. Loi du 1er juillet 1966 sur les fonds de placement77
 Art. 51
 Abrogé
 Art. 52
-...
+…
 
-22. Loi du 8 novembre 1934 sur les banques79
+22. Loi du 8 novembre 1934 sur les banques78
 Art. 50, 50bis, 51, 51bis
-...
+…
 
 23. Loi fédérale du 25 juin 1885 concernant la surveillance des
-entreprises privées en matière d’assurance80
+entreprises privées en matière d’assurance79
 Art. 10
-...
+…
 
-24. Loi du 4 février 1919 sur les cautionnements81
+24. Loi du 4 février 1919 sur les cautionnements80
 Art. 19
-...
+…
 
 25. Loi du 25 juin 1930 sur la garantie des obligations assumées par les
-sociétés suisses d’assurances sur la vie82
+sociétés suisses d’assurances sur la vie81
 Art. 31
-...
+…
 
+77
 78
 79
 80
 81
-82
-
-48
 
 [RO 1967 125, 1971 808 ch. III 3, 1974 annexe ch. 21. RO 1994 2523 art. 73 let. a]
 RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2774,40 +2753,44 @@ RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 [RS 10 293; RO 1978 1836 annexe ch. 2, 1992 288 annexe ch. 67 2363 annexe ch. 4,
 1993 3211, 1995 1227 annexe ch. 19. RO 2005 5269 annexe ch. I 2]
 
-Droit pénal administratif
+47
 
 313.0
 
+Droit pénal administratif
+
 26. Arrêté de l’Assemblée fédérale du 14 juin 1954 concernant
-l’exécution périodique de recensements des entreprises83
+l’exécution périodique de recensements des entreprises82
 Art. 2
-...
+…
 
 27. Arrêté de l’Assemblée fédérale du 12 avril 1933 instituant une
-statistique fédérale du tourisme84
+statistique fédérale du tourisme83
 Art. 4
-...
+…
 
 28. Arrêté du Conseil fédéral du 29 juillet 1941 instituant un impôt sur
-le chiffre d’affaires85
+le chiffre d’affaires84
 Chapitre septième: Dispositions pénales
 Art. 36 à 41
-...
+…
 Art. 42 et 43
 Abrogés
 Art. 52 et 53
-...
+…
 
 29. Arrêté de l’Assemblée fédérale du 29 septembre 1953 concernant le
-lait, les produits laitiers et les graisses comestibles86
+lait, les produits laitiers et les graisses comestibles85
 Art. 17, al. 3, dernière phrase
-...
+…
 
+82
 83
 84
+
 85
 
-86
+48
 
 [RO 1954 666. RO 1993 2080 annexe ch. 5]
 [RS 4 296. RO 1993 2080 annexe ch. 6].
@@ -2818,26 +2801,30 @@ ch. 27. RO 1994 1464 art. 82].
 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 1648, 1995 2075. RO 1998 3033
 annexe let. l]
 
+Droit pénal administratif
+
+313.0
+
+Art. 36 à 38, 41, 42
+…
+
+30. Arrêté fédéral du 25 juin 1971 sur les mesures complémentaires
+d’ordre économique et financier applicables à l’économie laitière86
+Art. 17,.al. 1 à 3
+…
+Art. 17, al. 4
+Abrogé
+Art. 21, al. 2
+…
+
+86
+
+[RO 1971 1549, 1975 671, 1978 489. RO 1979 269 art. 1 al. 1]
+
 49
 
 313.0
 
-Droit pénal administratif
-
-Art. 36 à 38, 41, 42
-...
-
-30. Arrêté fédéral du 25 juin 1971 sur les mesures complémentaires
-d’ordre économique et financier applicables à l’économie laitière87
-Art. 17,.al. 1 à 3
-...
-Art. 17, al. 4
-Abrogé
-Art. 21, al. 2
-...
-
-87
-
 50
 
-[RO 1971 1549, 1975 671, 1978 489. RO 1979 269 art. 1 al. 1]
+Droit pénal administratif
