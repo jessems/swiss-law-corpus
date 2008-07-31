@@ -4,8 +4,8 @@ sr: "232.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/1_1_1"
 title: "Bundesgesetz vom 5. Juni 1931 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/1_1_1/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-1_1_1-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/1_1_1/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-1_1_1-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ anderer öffentlicher Zeichen
 
 232.21
 
-vom 5. Juni 1931 (Stand am 13. Juni 2006)
+vom 5. Juni 1931 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,
@@ -76,7 +76,8 @@ Nachmachungen oder Nachahmungen von Kontroll- oder Garantie- Zeichen
 und -Stempeln.
 
 II. Tatsächlicher Gebrauch
-1. Wappen und andere Zeichen der Eidgenossenschaft und der Kantone
+1. Wappen und andere Zeichen der Eidgenossenschaft und
+der Kantone
 Art. 2
 1 Es ist untersagt, die nachgenannten Zeichen zu geschäftlichen Zwecken, nament-
 
@@ -119,21 +120,22 @@ Art. 3
 schildern, Anzeigen, Prospekten oder Geschäftspapieren angebracht oder in anderer
 nicht unter Artikel 2 Absatz 1 fallender Weise benutzt werden, sofern die Benutzung
 nicht gegen die guten Sitten verstösst.
-2 Als Verstoss gegen die guten Sitten ist namentlich anzusehen die Benutzung:
-
-a.
 
 2
-
-die geeignet ist zur Täuschung über geographische Herkunft, Wert oder
-andere Eigenschaften von Erzeugnissen, über die Nationalität des Geschäftes
 
 Schutz der Wappen und anderer öffentlicher Zeichen – BG
 
 232.21
 
+2 Als Verstoss gegen die guten Sitten ist namentlich anzusehen die Benutzung:
+
+a.
+
+die geeignet ist zur Täuschung über geographische Herkunft, Wert oder
+andere Eigenschaften von Erzeugnissen, über die Nationalität des Geschäftes
 oder über geschäftliche Verhältnisse des Benutzers, wie namentlich über
 angebliche amtliche Beziehungen zur Eidgenossenschaft oder zu einem Kanton;
+
 b.
 
 die eine Missachtung der in Artikel 2 Absatz 1 genannten Zeichen darstellt;
@@ -179,6 +181,12 @@ andere Eigenschaften von Erzeugnissen, über die Nationalität des Geschäftes, 
 angebliche amtliche Beziehungen zu einem Bezirk oder Kreis oder zu einer
 Gemeinde;
 
+3
+
+232.21
+
+Gewerblicher Rechtsschutz
+
 b.
 
 die eine Missachtung der in Absatz 1 genannten Zeichen darstellt;
@@ -190,12 +198,6 @@ durch einen im Ausland niedergelassenen Ausländer.
 3 Von den Bestimmungen der Absätze 1 und 2 ausgenommen sind Nachmachungen
 
 oder Nachahmungen von Kontroll- oder Garantie-Zeichen und -Stempeln, wenn sie
-3
-
-232.21
-
-Gewerblicher Rechtsschutz
-
 zur Bezeichnung von Erzeugnissen dienen, die von denen sich gänzlich unterscheiden, für welche die wirklichen Kontroll- oder Garantie- Zeichen und -Stempel
 bestimmt sind. Enthalten diese ein eidgenössisches oder kantonales Hoheitszeichen
 oder ein Bezirks-, Kreis- oder Gemeindewappen, so bleiben vorbehalten die Verbotsbestimmungen der Artikel 2, 3, 4 Absatz 1 sowie der Absätze 1 und 2 hievor.
@@ -218,6 +220,8 @@ Art. 7
 nicht gegen die guten Sitten verstösst.
 2 Als Verstoss gegen die guten Sitten ist namentlich anzusehen die Benutzung:
 
+4
+
 a.
 
 die geeignet ist zur Täuschung über geographische Herkunft, Wert oder
@@ -232,18 +236,15 @@ c.
 
 durch einen im Ausland niedergelassenen Ausländer.
 
+Schutz der Wappen und anderer öffentlicher Zeichen – BG
+
+232.21
+
 D. Gemeinsame Bestimmungen
 Art. 8
 Soweit die Benutzung der in den Artikeln 6 und 7 genannten Bild- und Wortzeichen
 unzulässig ist, dürfen diese Zeichen auch nicht als Fabrik- oder Handelsmarken oder
 als Bestandteile solcher eingetragen werden.
-
-4
-
-Schutz der Wappen und anderer öffentlicher Zeichen – BG
-
-232.21
-
 Art. 9
 Gegenstände, die entgegen den Artikeln 2-7 mit Bild- oder Wortzeichen versehen
 sind, dürfen weder verkauft oder feilgehalten, noch sonst in Verkehr gebracht, noch
@@ -284,9 +285,14 @@ b. staatliche Hoheitszeichen anderer Art oder amtliche Kontroll- oder
 Garantie-Zeichen oder -Stempel des Auslandes,
 c. Zeichen, die mit den genannten verwechselt werden können,
 in einer Weise zu benutzen, die geeignet ist zur Täuschung über geographische Herkunft, Wert oder andere Eigenschaften von Erzeugnissen, oder über geschäftliche Verhältnisse des Benutzers, namentlich
+5
+
+232.21
+
+Gewerblicher Rechtsschutz
+
 über angebliche amtliche Beziehungen zu dem Gemeinwesen, dessen
 Zeichen er benutzt;
-
 2.
 
 Gegenstände, deren Bezeichnung gegen Ziffer 1 verstösst, zu verkaufen,
@@ -296,15 +302,8 @@ feilzuhalten oder sonst in Verkehr zu bringen.
 
 können sie auch nicht als Fabrik- oder Handelsmarken oder als Bestandteile solcher
 eingetragen werden.
-
-5
-
-232.21
-
-Gewerblicher Rechtsschutz
-
 Art. 12
-Soweit öffentliche Wappen und Fahnen, amtliche Kontroll- oder Garantie- Zeichen
+Soweit öffentliche Wappen und Fahnen, amtliche Kontroll- oder Garantie-Zeichen
 und -Stempel oder andere öffentliche Zeichen des Inlandes nach diesem Gesetz
 benutzt werden können, darf die Benutzung auch nicht wegen Ähnlichkeit des Zeichens mit einem öffentlichen Zeichen des Auslandes untersagt werden.
 
@@ -316,7 +315,8 @@ Wappen, Fahnen oder andere Hoheitszeichen, Kontroll- und Garantie-Zeichen und
 -Stempel oder andere Bild- oder Wortzeichen benutzt, nachmacht oder nachahmt,
 Gegenstände verkauft, feilhält oder sonst in Verkehr bringt oder durch die Schweiz
 durchführt,
-wird mit Busse bis zu 5000 Franken oder mit Gefängnis bis zu zwei Monaten bestraft. Die beiden Strafen können verbunden und gegen Rückfällige bis auf das
+wird mit Busse bis zu 5000 Franken oder mit Gefängnis bis zu zwei Monaten
+bestraft. Die beiden Strafen können verbunden und gegen Rückfällige bis auf das
 Doppelte erhöht werden.
 2 Rückfällig ist, wer vor Ablauf von drei Jahren nach Vollzug oder Erlass einer Stra-
 
@@ -324,19 +324,11 @@ fe neuerdings auf Grund dieses Gesetzes verurteilt wird.
 3 Erfüllt eine Zuwiderhandlung gegen dieses Gesetz einen Tatbestand, für den die
 
 eidgenössische oder kantonale Gesetzgebung eine schwerere Strafbestimmung enthält, so wird diese angewendet.
-Art. 14
-Die allgemeinen Bestimmungen des Bundesgesetzes vom 4. Februar 18534 über das
-Bundesstrafrecht der Schweizerischen Eidgenossenschaft finden Anwendung, soweit
-das gegenwärtige Gesetz nicht Abweichendes bestimmt.
+Art. 144
 Art. 15
 1 Die Verfolgung und Beurteilung von Zuwiderhandlungen gegen dieses Gesetz liegt
 
 den Kantonen ob.
-2 Zuständig sind die Gerichte des Begehungsortes und diejenigen des Wohnortes des
-
-Angeschuldigten oder, im Falle mehrerer Angeschuldigter, des Wohnortes eines von
-ihnen.
-
 3
 
 4
@@ -346,20 +338,22 @@ ihnen.
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-[AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6, 50 658 Art. 342 Abs. 2
-Ziff. 3. AS 54 757 Art. 398 Abs. 2 Bst.a]. Heute: die allgemeinen Bestimmungen des
-StGB (Art. 334 StGB - SR 311.0).
+Aufgehoben durch Ziff. II 13 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 Schutz der Wappen und anderer öffentlicher Zeichen – BG
 
 232.21
 
+2 Zuständig sind die Gerichte des Begehungsortes und diejenigen des Wohnortes des
+
+Angeschuldigten oder, im Falle mehrerer Angeschuldigter, des Wohnortes eines von
+ihnen.
 3 Ist der Begehungsort unbekannt oder im Ausland gelegen, so sind die Gerichte des
 
 inländischen Ortes zuständig, wo der Erfolg eingetreten ist.
-4 Das Verfahren ist dort durchzuführen, wo die Strafuntersuchung zuerst angehoben
+4 …5
 
-wurde.
 Art. 16
 1 Die zuständige Behörde trifft die erforderlichen vorsorglichen Massnahmen; sie
 
@@ -390,13 +384,11 @@ Justiz- und Polizeidepartement ihre Löschung anordnen.
 2 Eintragungen im Handelsregister, die diesem Gesetz zuwiderlaufen, sind nach dem
 
 für dieses Register geltenden Berichtigungsverfahren abzuändern oder zu löschen.
-Art. 19
-1 Geschäftsfirmen sowie Vereins- und Anstaltsnamen, deren Benutzung nach dem
 
-31. Dezember 1928 begonnen hat, müssen, sofern sie mit diesem Gesetz in Widerspruch stehen, innert fünf Jahren nach seinem Inkrafttreten abgeändert werden.
-2 Die Registerbehörden haben auf den Ablauf dieser Frist die eingetragenen Namen
+5
 
-und Firmen zu löschen oder ihre Änderungen zu veranlassen.
+Aufgehoben durch Ziff. II 13 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 7
 
@@ -404,19 +396,10 @@ und Firmen zu löschen oder ihre Änderungen zu veranlassen.
 
 Gewerblicher Rechtsschutz
 
+Art. 196
 Art. 20
-1 Die vor dem Inkrafttreten dieses Gesetzes erfolgten Eintragungen von Fabrik- oder
-
-Handelsmarken und Hinterlegungen gewerblicher Muster oder Modelle, die diesem
-Gesetz zuwider sind, gelten nach Ablauf von fünf Jahren seit dem Inkrafttreten dieses Gesetzes als erloschen, wenn sie nicht bis dahin mit dem Gesetz in Einklang
-gebracht worden sind. Die Markeneintragungen werden vom Eidgenössischen Amt
-für geistiges Eigentum gelöscht.
-2 Gesetzwidrige Markeneintragungen dürfen auch während der in Absatz 1 fest-
-
-gesetzten Frist weder übertragen noch erneuert werden. Das gleiche gilt für die
-Übertragung oder Schutzverlängerung offener oder entsiegelter Muster- und
-Modellhinterlegungen.
-3 ...5
+1 und 2 …7
+3 …8
 
 Art. 21
 1 Liegen besondere Umstände vor, so kann der Bundesrat die Weiterführung einer
@@ -432,13 +415,19 @@ eidgenössischen und der kantonalen Gesetzgebung ausser Kraft.
 Art. 23
 Der Bundesrat trifft die zur Ausführung dieses Gesetzes nötigen Massnahmen und
 bestimmt den Zeitpunkt seines Inkrafttretens.
-Datum des Inkrafttretens: 1. Februar 19326
+Datum des Inkrafttretens: 1. Februar 19329
 
-5
 6
+7
+8
+9
 
 8
 
+Aufgehoben durch Ziff. II 13 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 13 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Aufgehoben durch Anhang Ziff. 25 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 BRB vom 5. Juni 1932 (AS 48 8)
