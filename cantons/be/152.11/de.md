@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/127976/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/127984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -135,11 +135,13 @@ Art. 11
 Information der Öffentlichkeit
 
 1 Der Regierungsrat informiert die Öffentlichkeit regelmässig über seine Beschlüsse und Beratungen.
-2 Der Regierungsrat zieht in der Regel die Vorsteherin oder den Vorsteher des Amts für Information zu
+2 Der Regierungsrat zieht in der Regel die Vorsteherin oder den Vorsteher des Amts für Kommunikation
 
-seinen Sitzungen bei. Das Amt für Information unterbreitet dem Regierungsrat Vorschläge für die
-Durchführung von Medienkonferenzen und die Abgabe von schriftlichen Informationen. Die Information
-erfolgt den Umständen entsprechend rasch, umfassend, sachgerecht und klar.
+[Fassung vom 2. 7. 2008] zu seinen Sitzungen bei. Das Amt für Kommunikation [Fassung vom 2. 7. 2008]
+unterbreitet dem Regierungsrat Vorschläge für die Durchführung von Medienkonferenzen und die Abgabe
+von schriftlichen Informationen. Die Information erfolgt den Umständen entsprechend rasch, umfassend,
+sachgerecht und klar.
+
 Art. 12
 Beizug von Dritten
 Der Regierungsrat kann Personen aus der Verwaltung sowie aussenstehende Dritte zur Anhörung an
@@ -184,6 +186,7 @@ Art. 19
 
 seiner Mitglieder und bestimmt deren Präsidien. Die Ausschüsse können Personen aus der Verwaltung
 sowie aussenstehende Dritte zur Teilnahme an den Beratungen einladen.
+
 2 Die Ausschüsse bereiten die Dossiers vor, die dem Kollegium zur Beschlussfassung vorgelegt werden.
 
 Sie verfügen über keine eigene Entscheidungsbefugnis.
@@ -254,3 +257,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 18.10.1995 V
 BAG 95–82, in Kraft am 1. 1. 1996.
+Änderungen
+2.7.2008 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008

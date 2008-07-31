@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/127976/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/127984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -131,11 +131,12 @@ dernière les notifie aux destinataires.
 Art. 11
 Information du public
 1 Le Conseil-exécutif informe régulièrement le public sur ses décisions et ses délibérations.
-2 En règle générale, le ou la chef de l'Office d'information participe aux séances du Conseil-exécutif.
+2 En règle générale, le ou la chef de l'Office de la communication [Teneur du 2. 7. 2008] participe aux
 
-L'Office d'information soumet au Conseil-exécutif des propositions relatives à l'organisation de
-conférences de presse et à la communication d'informations écrites. L'information est donnée en fonction
-des circonstances rapidement, de manière complète, en conformité aux faits et de façon claire.
+séances du Conseil-exécutif. L'Office d'information soumet au Conseil-exécutif des propositions relatives à
+l'organisation de conférences de presse et à la communication d'informations écrites. L'information est
+donnée en fonction des circonstances rapidement, de manière complète, en conformité aux faits et de
+façon claire.
 Art. 12
 Participation de tiers
 Le Conseil-exécutif peut inviter des agents de l'administration ou des tiers à participer à ses séances pour
@@ -184,8 +185,8 @@ pas d'un pouvoir de décision propre.
 3 Les procès-verbaux et les documents de travail des cellules de réflexion sont à la disposition de tous les
 
 membres du Conseil-exécutif ainsi que du chancelier ou de la chancelière.
-VII. Rapports avec les Directions
 
+VII. Rapports avec les Directions
 Art. 20
 Délai pour l'attribution des Directions; suppléance
 1 Après chaque élection de renouvellement général, le Conseil-exécutif procède à l'attribution des
@@ -250,3 +251,7 @@ le chancelier: Nuspliger
 Appendice
 18.10.1995 O
 ROB 95–82; en vigueur dès le 1. 1. 1996
+Modification
+2.7.2008 O
+ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 8. 2008
