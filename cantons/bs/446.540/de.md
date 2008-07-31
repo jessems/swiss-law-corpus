@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.540"
 title: "Ordnung der Philosophisch-Historischen Fakultät für die Promotion zum Doktor der Philosophie"
 lang: "de"
-version: "2003-12-21"
-source: "https://www.lexfind.ch/tolv/13182/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/13183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3218"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Ordnung der Philosophisch-Historischen Fakultät
 für die Promotion zum Doktor der Philosophie
 Vom 19. Mai 1988
 Vom Erziehungsrat genehmigt am 21. November 1988
-Die Philosophisch-Historische Fakultät der Universität Basel erlässt,
-gestützt auf das Gesetz über die Universität Basel (Universitätsgesetz)
-vom 8. November 19951), folgende Ordnung für die Erlangung des
-Titels eines Doktors der Philosophie:2)
+Die Philosophisch-Historische Fakultät der Universität Basel erlässt
+unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt
+auf § 16 lit. d des Universitätsstatuts vom 12. Dezember 20071), folgende
+Promotionsordnung.2)
 A. Allgemeines und Prüfungsfächer
 § 1. Die Philosophisch-Historische Fakultät der Universität Basel
 verleiht den Titel eines «Doctor philosophiae» (Dr. phil.) aufgrund
@@ -44,31 +44,32 @@ Promotionsfächer sind:4)
 10. Nordische Philologie
 11. Vergleichende romanische Sprachwissenschaft
 12. Französische Sprachwissenschaft
-13. Französische Literaturwissenschaft
-
 1)
 
 SG 440.100.
-Ingress in der Fassung des Fakultätsbeschlusses vom 8. 9. 2000 (wirksam seit
-5. 10. 2000).
+Ingress in der Fassung des Fakultätsbeschlusses vom 15. 5. 2008 (wirksam seit
+1. 8. 2008).
 3)
-§ 1 Abs. 2: Diese O ist aufgehoben. Massgebend sind jetzt das Universitätsgesetz vom 8. 11. 1995, § 5 (SG 440.100), das Universitätsstatut vom 6. 3. 1996, § 15
-(SG 440.110) sowie das Organisationsreglement der Phil.-Hist. Fakultät (einzusehen auf dem Dekanat der Phil.-Hist. Fakultät).
+§ 1 Abs. 2: Diese O ist aufgehoben. Massgebend sind jetzt das Universitätsgesetz vom 8. 11. 1995, § 5 (SG 440.100), das Universitätsstatut vom 12. 12. 2007,
+§ 15 (SG 440.110) sowie das Organisationsreglement der Phil.-Hist. Fakultät
+(einzusehen auf dem Dekanat der Phil.-Hist. Fakultät).
 4)
 § 2 Abs. 2: Ziff. 2 und 3 aufgehoben durch Fakultätsbeschluss vom 19. 9. 2003
 (wirksam seit 21. 12. 2003); Ziff. 28 eingefügt durch Fakultätsbeschluss vom
 3. 12. 1993 (wirksam seit 14. 7. 1994); dadurch wurden die bisherigen Ziff. 28–35
-zu 29–36; Ziff. 37, 38 und 39 beigefügt durch Fakultätsbeschluss vom 18. 4. 2002
-(wirksam seit 1. 4. 2003; publiziert am 21. 9. 2005).
+zu 29–36; Ziff. 34 in der Fassung des Fakultätsbeschlusses vom 15. 5. 2008 (wirksam seit 1. 8. 2008;. Ziff. 37–39 beigefügt durch Fakultätsbeschluss vom 18. 4.
+2002 (wirksam seit 1. 4. 2003; publiziert am 21. 9. 2005); Ziff. 40–43 beigefügt
+durch den vorgenannten Fakultätsbeschluss vom 15. 5. 2008.
 2)
 
 1
-1. 10. 2007 77
+1. 10. 2008 80
 
 446.540
 
 Fakultäten
 
+13. Französische Literaturwissenschaft
 14. Italienische Sprachwissenschaft
 15. Italienische Literaturwissenschaft
 16. Iberoromanische Sprachwissenschaft
@@ -89,12 +90,16 @@ Fakultäten
 31. Musikwissenschaft
 32. Ur- und Frühgeschichte
 33. Ethnologie
-34. Volkskunde
+34. Kulturanthropologie
 35. Soziologie
 36. Geographie
 37. Medienwissenschaft
 38. Jüdische Studien
 39. Gender Studies
+40. Allgemeine Sprachwissenschaft
+41. Religionswissenschaft
+42. Nachhaltigkeitsforschung
+43. Politikwissenschaft
 § 3. Über die Zulassung eines Fachs, das in § 2 nicht aufgeführt ist,
 entscheidet die Fakultät.
 B. Voraussetzungen für die Zulassung zur Promotion
@@ -105,13 +110,6 @@ sein.
 2
 Als ausreichende Schulbildung gilt ein eidgenössisch anerkanntes
 Maturitätszeugnis unter Berücksichtigung allfälliger besonderer Anforderungen, die in der Studienordnung des Promotionsfachs festgehalten sind.
-3
-Der Nachweis ausreichender Hochschulstudien wird erbracht durch
-die Testatbücher der Universität Basel oder ihnen gleichwertige Dokumente anderer Universitäten; daraus muss ein Studium von mindestens
-zehn Semestern im Promotionsfach und mindestens acht Semestern in
-zwei Nebenfächern oder eine vergleichbare Studienleistung ersichtlich
-sein. Inhalt, Umfang und weitere Bedingungen des Studiums sind in
-den Studienordnungen festgelegt.
 
 2
 
@@ -119,15 +117,22 @@ Phil.-Hist. Fakultät: Promotionsordnung für das Doktorat
 
 446.540
 
+3
+Der Nachweis ausreichender Hochschulstudien wird erbracht durch
+die Testatbücher der Universität Basel oder ihnen gleichwertige Dokumente anderer Universitäten; daraus muss ein Studium von mindestens
+zehn Semestern im Promotionsfach und mindestens acht Semestern in
+zwei Nebenfächern oder von mindestens 140 Kreditpunkten im Promotionsfach und mindestens 110 Kreditpunkten in einem weiteren Fach
+oder eine vergleichbare Studienleistung ersichtlich sein. Inhalt, Umfang und weitere Bedingungen des Studiums sind in den Studienordnungen festgelegt.5)
 4
-
 Als Abschlussexamen im Sinne von Abschn. 1 gelten:
 a) das Lizentiatsexamen der Philosophisch-Historischen Fakultät
 der Universität Basel gemäss Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für die Erlangung des Titels
-eines Lizentiaten der Philosophie vom 16. Januar 1981;5)
+eines Lizentiaten der Philosophie vom 16. Januar 1981;6)
 b) die fachwissenschaftliche Oberlehrerprüfung gemäss Ordnung
 über die Ausbildung und Prüfung von Mittel- bzw. Oberlehrern
-des Kantons Basel-Stadt vom 10. Januar 1979 bzw. vom 16. Dezember 1987.6)
+des Kantons Basel-Stadt vom 10. Januar 1979 bzw. vom 16. Dezember 1987;7)
+c) der Masterabschluss der Philosophisch-Historischen Fakultät der
+Universität Basel gemäss Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Masterstudium.
 5
 Über die Gleichwertigkeit anderer Ausbildungsgänge an Schule und
 Hochschule sowie anderer Abschlussexamina entscheidet die Fakultät
@@ -135,6 +140,7 @@ nach Anhörung der Fachvertreter; Studien- und Prüfungsleistungen
 müssen denjenigen, die in Basel für das Lizentiat gefordert werden,
 mindestens gleichwertig sein und dort, wo sie erbracht wurden, zur Promotion berechtigen. Ist das nicht der Fall, kann die Fakultät zusätzliche
 Anforderungen stellen, die die Gleichwertigkeit herbeiführen.
+
 § 5. Das Thema der Dissertation kann (nach bestandenem Abschlussexamen, vgl. § 4 Abs. 1) zwischen dem Kandidaten und einem
 habilitierten Dozenten der Philosophisch-Historischen Fakultät vereinbart werden, der damit die Betreuung der Arbeit übernimmt. Das
 vereinbarte Thema und das Datum des Arbeitsbeginns werden dem
@@ -145,28 +151,30 @@ von vier Jahren abgeschlossen, so steht es dem Dozenten frei, die Vereinbarung z
 Sofern die in § 4 genannten Voraussetzungen erfüllt sind, kann ein
 Kandidat auch eine Abhandlung, die nicht unter der Leitung eines Dozenten der Fakultät entstanden ist, dem Dekan als Dissertation einreichen. Über die Eröffnung des Promotionsverfahrens entscheidet der
 Dekan mit den in Aussicht genommenen Referenten.
+
+5)
+
+§ 4: Abs. 3 in der Fassung des Fakultätsbeschlusses vom 15. 5. 2008 (wirksam
+seit 1. 8. 2008); Abs. 4 lit. c beigefügt durch denselben Beschluss.
+6)
+§ 4 Abs. 4 lit. a: Jetzt PrüfungsO vom 9. 2. 1995.
+7)
+§ 4 Abs. 4 lit b: Diese O ist aufgehoben.
+
+3
+1. 10. 2008 80
+
+446.540
+
+Fakultäten
+
 3
 Die Dissertation soll zeigen, dass der Kandidat in selbständiger wissenschaftlicher Forschung an einem – im Vergleich zu demjenigen einer
 Lizentiatsarbeit – umfassenderen bzw. schwierigeren Gegenstand zu
 neuen Erkenntnissen gelangt ist, dass er seine Gedanken klar entwikkeln und sie sprachlich korrekt darlegen kann.
 4
 Die Dissertation ist in deutscher Sprache abzufassen, in der Romanistik und Anglistik in der Sprache des Fachs; mit Zustimmung des Dekans und der Referenten ist auch eine andere Sprache zulässig.
-
-5)
-6)
-
-§ 4 Abs. 4 lit. a: Jetzt PrüfungsO vom 9. 2. 1995.
-§ 4 Abs. 4 lit b: Diese O ist aufgehoben.
-
-3
-1. 10. 2007 77
-
-446.540
-
-Fakultäten
-
 5
-
 Auf begründetes Gesuch kann die Fakultät eine bereits gedruckte
 Arbeit annehmen.
 6
@@ -181,29 +189,21 @@ Schriftstückes ist wörtlich die Erklärung abzugeben: «Ich bezeuge mit
 meiner Unterschrift, dass meine Angaben über die bei der Abfassung
 meiner Dissertation benützten Hilfsmittel, über die mir zuteil gewordene Hilfe sowie über eine allfällige frühere Begutachtung meiner Dissertation in jeder Hinsicht der Wahrheit entsprechen und vollständig
 sind.»
+
 C. Prüfungsverfahren
 § 6. Prüfungsleiter ist der Dekan; er kann diese Funktion an einen seiner Vorgänger delegieren.
 2
 Bei der Anmeldung zur Prüfung hat der Kandidat dem Dekan folgende Schriftstücke vorzulegen:
 1. ein Gesuch mit Angabe des Titels der Dissertation, des Promotionsfachs und der gewünschten Referenten und Examinatoren
-(vgl. §§ 7 Abs. 1, 8 Abs. 5, 8 Abs. 6);7)
+(vgl. §§ 7 Abs. 1, 8 Abs. 5, 8 Abs. 6);8)
 2. einen Lebenslauf;
 3. die in § 4 genannten Dokumente;
 4. ein vollständiges, chronologisch geordnetes Verzeichnis aller
 Lehrveranstaltungen, an denen der Bewerber nach seinem Abschlussexamen teilgenommen hat;
 5. die Dissertation in zwei Exemplaren mit der in § 5 Abs. 7 genannten Erklärung;
 6. die Quittung der Universitätsquästur über die Einzahlung der Prüfungsgebühr (vgl. § 18).
-§ 7. Sind die Prüfungsvoraussetzungen erfüllt, so ernennt der Dekan
-nach Anhörung des Kandidaten einen Referenten und einen Korreferenten; Referent ist in der Regel derjenige Dozent, unter dessen Leitung die Dissertation entstanden ist. Ist der Referent nicht Ordinarius
-oder vollamtlicher Extraordinarius, so muss der Korreferent es sein;
-über Ausnahmen in begründeten Fällen entscheidet die Fakultät.
-2
-Über den Beizug von habilitierten Dozenten, die nicht an der Philosophisch-Historischen Fakultät der Universität Basel lehren, als Referenten oder Korreferenten entscheidet die Fakultät. Nicht habilitierte
-Dozenten können nur als Korreferenten tätig werden; sofern sie an der
-Fakultät lehren, entscheidet der Dekan über ihren Beizug, andernfalls
-die Fakultät.
 
-7)
+8)
 
 4
 
@@ -213,8 +213,16 @@ Phil.-Hist. Fakultät: Promotionsordnung für das Doktorat
 
 446.540
 
+§ 7. Sind die Prüfungsvoraussetzungen erfüllt, so ernennt der Dekan
+nach Anhörung des Kandidaten einen Referenten und einen Korreferenten; Referent ist in der Regel derjenige Dozent, unter dessen Leitung die Dissertation entstanden ist. Ist der Referent nicht Ordinarius
+oder vollamtlicher Extraordinarius, so muss der Korreferent es sein;
+über Ausnahmen in begründeten Fällen entscheidet die Fakultät.
+2
+Über den Beizug von habilitierten Dozenten, die nicht an der Philosophisch-Historischen Fakultät der Universität Basel lehren, als Referenten oder Korreferenten entscheidet die Fakultät. Nicht habilitierte
+Dozenten können nur als Korreferenten tätig werden; sofern sie an der
+Fakultät lehren, entscheidet der Dekan über ihren Beizug, andernfalls
+die Fakultät.
 3
-
 Zur Dissertation können auch alle übrigen habilitierten Dozenten
 der Fakultät Stellung nehmen. Sie liegt zusammen mit den Gutachten
 zehn Tage vor dem Examen im Dekanat zur Einsicht auf.
@@ -246,6 +254,14 @@ Die Prüfung besteht aus einem mündlichen Examen von 90 Minuten
 Dauer im Promotionsfach.
 6
 Die Prüfung wird in der Regel vom Referenten der Dissertation abgenommen; der Korreferent kann sich an ihr beteiligen. Einer der Prüfenden muss Ordinarius oder vollamtlicher Extraordinarius sein.
+
+5
+1. 10. 2008 80
+
+446.540
+
+Fakultäten
+
 § 9. Die Prüfung soll zeigen, dass der Kandidat die wesentlichen Bereiche seines Promotionsfachs überblickt, mit der Forschung vertraut
 ist und in den vereinbarten Spezialgebieten über vertieftes Wissen verfügt; auch die Dissertation ist Gegenstand des Prüfungsgesprächs.
 2
@@ -255,17 +271,8 @@ anwesend sein.
 Der Prüfungsleiter darf nicht Examinator sein.
 4
 Zur mündlichen Prüfung werden alle habilitierten Dozenten der Fakultät eingeladen.
-
-5
-1. 10. 2007 77
-
-446.540
-
-Fakultäten
-
 § 10. Für die mündliche Prüfung wird eine ganze oder halbe Note
 zwischen 6 und 1 erteilt.
-2
 Besteht die mündliche Prüfung aus mehreren einzeln benoteten Teilen, so ist aus diesen eine ganze oder halbe Durchschnittsnote zu ermitteln.
 3
 Nach Ende der mündlichen Prüfung bestimmen die Examinatoren
@@ -285,12 +292,21 @@ rite (4).
 5
 Eine Prüfung ist nicht bestanden, wenn die Note für die mündliche
 Prüfung unter 4,0 liegt.
+2
+
 § 11. Hat ein Kandidat die Prüfung nicht bestanden, so kann er sie
 einmal, frühestens nach sechs Monaten und spätestens nach zwei Jahren, wiederholen.
 § 12. Die Promotion wird erst durch die Ausstellung des Doktordiploms und die Publikation im Kantonsblatt Basel-Stadt rechtskräftig.
 Das Diplom wird nach Ablieferung der Pflichtexemplare (vgl.
 §§ 13–15) ausgestellt. Vorher darf der Doktortitel nur in der Form «Dr.
 phil. des.» (Doctor philosophiae designatus) geführt werden. Zuwiderhandlungen können strafrechtlich verfolgt werden.
+
+6
+
+Phil.-Hist. Fakultät: Promotionsordnung für das Doktorat
+
+446.540
+
 2
 Bei der vorläufigen Promotion nimmt der Dekan dem Bewerber das
 folgende Versprechen ab: «Indem ich, N. N., unter Vorbehalt der Erfüllung der mir noch obliegenden Verpflichtungen, von der PhilosophischHistorischen Fakultät der Universität Basel den Titel eines Doktors der
@@ -299,12 +315,6 @@ betrachten, dieses Ziel, soviel in meinen Kräften steht, zu fördern und
 bei jeder wissenschaftlichen Tätigkeit stets verantwortungsvoll, gewissenhaft und unparteiisch zu handeln. – Dies verspreche ich.»
 3
 Nach Abschluss der Prüfung kann der Kandidat die Gutachten einsehen.
-
-6
-
-Phil.-Hist. Fakultät: Promotionsordnung für das Doktorat
-
-446.540
 
 D. Drucklegung und Pflichtexemplare
 § 13. Der Bewerber ist verpflichtet, die Dissertation in der von der
@@ -333,6 +343,14 @@ des Teildrucks vier fest geheftete Exemplare in Maschinenschrift beizufügen.
 3
 Liegen besondere Umstände vor, so kann die Fakultät die Drucklegung erlassen. In diesem Falle sind vier fest geheftete Exemplare der
 vollständigen Dissertation in Maschinenschrift der Universitätsbibliothek abzuliefern.
+
+7
+1. 10. 2008 80
+
+446.540
+
+Fakultäten
+
 § 15. Die Frist zur Ablieferung der Pflichtexemplare beträgt vom Tag
 der mündlichen Prüfung an zwei Jahre. Kann diese Frist nicht eingehalten werden, so hat der Bewerber vor ihrem Ablauf ein begründetes Gesuch um Fristverlängerung an den Dekan zu richten, der eine weitere
 Frist von zwei Jahren und auf erneutes Gesuch hin eine dritte von
@@ -340,28 +358,18 @@ einem Jahr gewähren kann. Danach kann die Fakultät die Frist höchstens um zwe
 2
 Kommt der Bewerber seiner Druckpflicht nicht innerhalb der gesetzten Frist nach, so wird die vorläufige Promotion widerrufen. Dies hat
 die Aberkennung des Titels (Dr. phil. des.) zur Folge.
-
-7
-1. 10. 2007 77
-
-446.540
-
-Fakultäten
-
 E. Ausführungsbestimmungen und Rekursweg
 § 16. In allen Fragen, für welche diese Ordnung keine Bestimmungen
 enthält, entscheidet der Dekan.
 2
 Ausführungsbestimmungen, die sich auf Termine und andere Einzelfragen beziehen, erlässt der Dekan mit Zustimmung der Fakultät; sie
 sind auf dem Dekanat einzusehen.
-§ 17. Gegen die Entscheide des Dekans kann nach den Vorschriften
-des Organisationsgesetzes vom 22. April 1976 an die Fakultät rekurriert werden.
-2
-Die Prüfungsentscheide (§ 10) sowie die Entscheide der Fakultät
-können nach § 27 Abs. 1 des Universitätsgesetzes vom 8. November
-1995 an die vom Universitätsrat gewählte Rekurskommission weitergezogen werden.8)
+§ 17.9) Prüfungsentscheide und Entscheide bzw. Verfügungen der Fakultät gemäss dieser Ordnung sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen
+mitzuteilen. Sie können gemäss dem Vertrag zwischen den Kantonen
+Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft
+der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 F. Gebühren
-§ 18. Die Prüfungsgebühr ist in der Verordnung9) betreffend Erhebung von Gebühren an der Universität Basel vom 4. August 1980 festgelegt.
+§ 18. Die Prüfungsgebühr ist in der Verordnung10) betreffend Erhebung von Gebühren an der Universität Basel vom 4. August 1980 festgelegt.
 2
 Wird die Dissertation als unzureichend zurückgewiesen, so erhält der
 Kandidat zwei Drittel der Prüfungsgebühr zurück.
@@ -375,11 +383,11 @@ Promotion zum Doktor der Philosophie.
 Innerhalb dreier Jahre nach dem Inkrafttreten dieser Ordnung steht
 es den Studierenden frei, sich nach der alten Ordnung prüfen zu lassen.
 
-8)
-
-§ 17 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 8. 9. 2000 (wirksam seit
-5. 10. 2000).
 9)
+
+§ 17 in der Fassung des Fakultätsbeschlusses vom 15. 5. 2008 (wirksam seit 1. 8.
+2008).
+10)
 § 18: Jetzt Ordnung.
 
 8
