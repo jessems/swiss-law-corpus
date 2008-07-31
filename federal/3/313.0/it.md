@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Legge federale del 22 marzo 1974 sul diritto penale amministrativo (DPA)"
 short: "DPA"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20070501-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto penale amministrativo
 313.0
 
 (DPA)
-del 22 marzo 1974 (Stato 1° maggio 2007)
+del 22 marzo 1974 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64bis, 106 e 114 della Costituzione federale1;2
@@ -429,8 +429,8 @@ dere di essere giudicata da un tribunale.
 10
 
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000 (RU 2000 2141
-2142;FF 1998 1095).
+Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000
+(RU 2000 2141 2142;FF 1998 1095).
 
 7
 
@@ -1109,8 +1109,8 @@ o un funzionario cantonale, distrettuale o comunale, il quale dovrà
 vigilare a che l’operazione non esorbiti dal suo scopo. Se vi è pericolo nel
 ritardo o se la persona che occupa i locali vi consente, si può rinunziare all’assistenza di agenti ufficiali, di abitanti della casa o congiunti.
 3 Di domenica, nei giorni festivi generali e di notte, la perquisizione
-può di regola essere compiuta soltanto in casi importanti e se vi è pericolo imminente.
 
+può di regola essere compiuta soltanto in casi importanti e se vi è pericolo imminente.
 35
 
 Nuovo testo giusta il n. 8 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle poste,
@@ -1251,6 +1251,13 @@ cui viene simultaneamente rimessa una copia dell’ordine d’arresto.
 3 Se non è possibile eseguire l’ordine d’arresto, si ordinerà la ricerca
 
 dell’imputato. L’ordine d’arresto può essere pubblicato.
+
+19
+
+313.0
+
+Diritto penale amministrativo
+
 Art. 55
 c.
 Interrogatorio
@@ -1259,12 +1266,6 @@ dell’arrestato
 1 L’autorità che ha emesso l’ordine d’arresto deve interrogare l’im-
 
 putato, se non è già stato udito (art. 51 cpv. 4), al più tardi il primo
-19
-
-313.0
-
-Diritto penale amministrativo
-
 giorno feriale successivo all’arresto per accertare se sussiste un motivo
 d’arresto; il funzionario inquirente dev’essere udito.
 2 Se l’arresto è mantenuto, l’imputato dev’essere informato dei motivi
@@ -1320,10 +1321,6 @@ libertà
 
 siano cessati i motivi dell’arresto.
 2 L’arrestato può chiedere in ogni tempo di essere messo in libertà.
-3 Sempreché gli atti non siano già stati trasmessi al tribunale per il
-
-giudizio, su tale richiesta decide l’autorità che ha emesso l’ordine
-d’arresto. Questa deve interpellare in merito il funzionario inquirente
 
 20
 
@@ -1331,6 +1328,10 @@ Disposizioni generali
 
 313.0
 
+3 Sempreché gli atti non siano già stati trasmessi al tribunale per il
+
+giudizio, su tale richiesta decide l’autorità che ha emesso l’ordine
+d’arresto. Questa deve interpellare in merito il funzionario inquirente
 o l’ufficio presso cui la causa è pendente; le prescrizioni dell’articolo
 51 capoversi 5 e 6 si applicano per analogia.
 Art. 60
@@ -1527,9 +1528,7 @@ che ha emanato il decreto o l’ordine impugnato.
 
 che le giustificano; i mezzi di prova vanno menzionati e, in quanto
 possibile, allegati.
-3 Se l’opposizione non soddisfa le condizioni di cui al capoverso 2 o
 
-se le conclusioni o i motivi dell’opponente non sono sufficientemente
 37
 
 Nuovo testo giusta il n. 3 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
@@ -1541,6 +1540,9 @@ Nuovo testo giusta il n. 3 dell’all. alla L del 18 mar. 2005 sulle dogane, in 
 
 Diritto penale amministrativo
 
+3 Se l’opposizione non soddisfa le condizioni di cui al capoverso 2 o
+
+se le conclusioni o i motivi dell’opponente non sono sufficientemente
 chiari, e l’opposizione non sembra manifestamente inammissibile,
 all’opponente è assegnato un breve termine suppletivo per rimediarvi.
 4 L’amministrazione assegna questo termine con la comminatoria che,
@@ -1597,7 +1599,6 @@ ha emanato la decisione penale o di confisca.
 3 Se il giudizio del tribunale non è chiesto entro il termine legale, la
 
 decisione penale o di confisca è equiparata a una sentenza esecutiva.
-
 24
 
 Disposizioni generali
@@ -1812,19 +1813,9 @@ In quanto gli articoli 73 a 81 non dispongano altrimenti, per la procedura davan
 diritto cantonale, per quella davanti alla Corte penale le pertinenti
 disposizioni della legge federale del 15 giugno 193440 sulla procedura
 penale.
-
-D. Ricorso per
-cassazione
-al Tribunale
-federale
-
-1 Le sentenze dei tribunali cantonali non impugnabili mediante rime-
-
 Art. 83
-dio di diritto cantonale per violazione del diritto federale e le dichiarazioni di non doversi procedere emesse in ultima istanza cantonale possono essere impugnate con ricorso alla Corte di cassazione del Tribunale federale conformemente agli articoli 269–278bis della legge federale del 15 giugno 193441 sulla procedura penale; il diritto di ricorrere
-in cassazione spetta parimenti, a titolo indipendente, sia al procuratore
-generale sia all’amministrazione interessata.42
-2 ...43
+1 …41
+2 …42
 
 Capo quarto: Revisione
 Art. 84
@@ -1858,17 +1849,21 @@ contestata sia cresciuta in giudicato non si oppone a una nuova condanna.
 3 La revisione a pregiudizio dell’imputato è unicamente ammissibile
 
 in base al capoverso 1 lettere a e c e fintanto che l’azione penale non
+sia prescritta. La prescrizione decorre dal momento dell’infrazione; la
+decisione precedente non è motivo d’interruzione.
+4 I disposti degli articoli 84 a 88 si applicano per analogia all’ordine e
+
+alla decisione di confisca.
+
 40
 41
 42
-43
 
 28
 
 RS 312.0
-RS 312.0
-Nuovo testo giusta il n. II della LF del 22 dic. 1999, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
+Abgrogato dal n. II 17 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Abrogato dal n. 10 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
 (RS 173.71).
 
@@ -1876,11 +1871,6 @@ Disposizioni generali
 
 313.0
 
-sia prescritta. La prescrizione decorre dal momento dell’infrazione; la
-decisione precedente non è motivo d’interruzione.
-4 I disposti degli articoli 84 a 88 si applicano per analogia all’ordine e
-
-alla decisione di confisca.
 Art. 85
 II. Apertura del
 procedimento
@@ -1890,7 +1880,7 @@ procedimento
 
 revisione può essere domandata dall’imputato e, se questi è
 deceduto, dal suo coniuge o dal suo partner registrato, dai suoi parenti
-in linea retta e dai suoi fratelli e sorelle.44
+in linea retta e dai suoi fratelli e sorelle.43
 
 2 La domanda di revisione, con i motivi e le prove che la giustificano,
 
@@ -1930,18 +1920,6 @@ zio di un tribunale conformemente all’articolo 72.
 4 Il giudice esamina parimente se vi è un motivo di revisione a tenore
 
 dell’articolo 84.
-
-44
-
-Nuovo testo giusta il n. 21 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-
-29
-
-313.0
-
-Diritto penale amministrativo
-
 Art. 88
 2. Rigetto del
 motivo
@@ -1956,6 +1934,17 @@ essere messe a carico del richiedente.
 3 La decisione dev’essere motivata e notificata con lettera raccoman-
 
 data agli interessati alla procedura di revisione.
+43
+
+Nuovo testo giusta il n. 21 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+
+29
+
+313.0
+
+Diritto penale amministrativo
+
 4 Contro la decisione di rigetto, il richiedente può, entro 30 giorni
 
 dalla notificazione, interporre reclamo alla Corte dei reclami penali
@@ -1972,7 +1961,7 @@ penali
 revisione del procedimento davanti ai tribunali cantonali si
 applicano le disposizioni del diritto cantonale, alla revisione di una
 sentenza esecutiva della Corte penale quelle degli articoli 229 a 238
-della legge federale del 15 giugno 193445 sulla procedura penale.
+della legge federale del 15 giugno 193444 sulla procedura penale.
 
 2 In quanto l’accusatore pubblico possa, in virtù del diritto cantonale,
 
@@ -1999,16 +1988,6 @@ Art. 91
 zione, commutata in arresto o in carcerazione conformemente
 all’articolo 10.
 
-45
-
-30
-
-RS 312.0
-
-Disposizioni generali
-
-313.0
-
 2 Della commutazione è competente il giudice che ha giudicato sull’in-
 
 frazione o che ne avrebbe avuto la competenza (art. 22 e 23 cpv. 2).
@@ -2018,10 +1997,21 @@ degli oggetti
 sequestrati;
 realizzazione
 
+44
+
+30
+
+RS 312.0
+
 1 Gli oggetti e i beni sequestrati che non sono né confiscati né devoluti
 
 allo Stato né gravati da un diritto di pegno legale devono essere restituiti all’avente diritto. Se questi è ignoto e il valore degli oggetti lo
 giustifica, si ricorrerà alla pubblicazione.
+
+Disposizioni generali
+
+313.0
+
 2 Se
 
 entro 30 giorni non si annuncia nessun avente diritto, l’amministrazione può far vendere gli oggetti all’asta pubblica. Se l’avente
@@ -2047,8 +2037,8 @@ beni, i doni e gli altri profitti confiscati, i pagamenti in contanti
 imposti come misura speciale e il ricavo degli oggetti confiscati o realizzati secondo l’articolo 92 sono devoluti alla Confederazione.
 2 Se respinge una pretesa di attribuzione del ricavo della realizzazione
 
-di un oggetto o di un bene confiscato, fondata sull’articolo 59 numero 1 secondo comma del Codice penale46, l’amministrazione in causa
-emana una decisione in applicazione della legge federale del 20 dicembre 196847 sulla procedura amministrativa.48
+di un oggetto o di un bene confiscato, fondata sull’articolo 59 numero 1 secondo comma del Codice penale45, l’amministrazione in causa
+emana una decisione in applicazione della legge federale del 20 dicembre 196846 sulla procedura amministrativa.47
 
 Capo sesto: Spese, indennità e regresso
 Art. 94
@@ -2065,9 +2055,20 @@ la tassa di decisione e le tasse di stesura.
 2 L’ammontare delle tasse di decisione e di stesura è determinato da
 
 una tariffa emanata dal Consiglio federale.
+Art. 95
+1 Nella decisione dell’amministrazione, le spese sono di regola addos2.
+Assoggettamento
+
+sate al condannato; per motivi d’equità, questi può esserne liberato in
+tutto o in parte.
+
+2 Se il procedimento è tolto, le spese possono essere, in tutto o in
+
+parte, addossate all’imputato, s’egli abbia determinato per sua colpa
+
+45
 46
 47
-48
 
 RS 311.0. Ora: art. 70 cpv. 1.
 RS 172.021
@@ -2080,16 +2081,6 @@ in vigore dal 1° apr. 2004 (RS 173.71).
 
 Diritto penale amministrativo
 
-Art. 95
-1 Nella decisione dell’amministrazione, le spese sono di regola addos2.
-Assoggettamento
-
-sate al condannato; per motivi d’equità, questi può esserne liberato in
-tutto o in parte.
-
-2 Se il procedimento è tolto, le spese possono essere, in tutto o in
-
-parte, addossate all’imputato, s’egli abbia determinato per sua colpa
 l’apertura dell’inchiesta o abbia con temerarietà intralciato o prolungato notevolmente il procedimento.
 3 I coimputati rispondono solidalmente delle spese, salvo che il decre-
 
@@ -2130,9 +2121,13 @@ processuali e d’esecuzione alle quali l’imputato non è stato condannato o c
 onorari e le diarie dei funzionari, come anche gli emolumenti e le tasse
 di bollo.
 1bis A richiesta, la Confederazione può rimborsare ai Cantoni interamente o in parte le spese straordinarie causate dalla rimessione dei
-procedimenti giusta l’articolo 20 capoverso 3.49
+procedimenti giusta l’articolo 20 capoverso 3.48
+2 Le contestazioni fra Confederazione e Cantone quanto al rimborso
 
-49
+delle spese sono decise dalla Corte dei reclami penali del Tribunale
+penale federale (art. 25 cpv. 1).
+
+48
 
 32
 
@@ -2143,10 +2138,6 @@ Disposizioni generali
 
 313.0
 
-2 Le contestazioni fra Confederazione e Cantone quanto al rimborso
-
-delle spese sono decise dalla Corte dei reclami penali del Tribunale
-penale federale (art. 25 cpv. 1).
 Art. 99
 B. Indennità
 I. Nel
@@ -2203,14 +2194,8 @@ sofferti nel procedimento amministrativo.
 
 di stabilire l’indennità, il tribunale deve dare all’amministrazione in causa la possibilità di esprimersi su il diritto all’indennità
 e l’ammontare della medesima, e di presentare proposte.
-
-33
-
-313.0
-
-Diritto penale amministrativo
-
 Art. 102
+
 III. Diritto di
 regresso
 
@@ -2219,6 +2204,11 @@ regresso
 persona che ha provocato dolosamente il procedimento può
 essere obbligata a rimborsare alla Confederazione, in tutto o in parte,
 le indennità pagate in virtù degli articoli 99 o 101.
+33
+
+313.0
+
+Diritto penale amministrativo
 
 2 L’amministrazione in causa decide circa il diritto di regresso.
 3 La decisione può, entro 30 giorni dalla notificazione, essere impu-
@@ -2259,33 +2249,33 @@ vigore sono date
 
 2 Il Consiglio federale è autorizzato ad adattare alla presente legge il
 
-regolamento esecutivo del decreto del Consiglio federale del 27 novembre 193450 concernente un’imposta sulle bevande.
+regolamento esecutivo del decreto del Consiglio federale del 27 novembre 193449 concernente un’imposta sulle bevande.
+Art. 105
+B. Nuove
+competenze
 
-50
+49
 
 34
 
-RS 641.411.1
+Nei casi in cui il diritto previgente affida al Consiglio federale la competenza a emanare decisioni penali, competenza siffatta è deferita ai
+
+[CS 6 289; RU 1974 1955, 2007 1469 all. 4 n. 27. RU 2007 2909 art. 23 Ziff. 1]. Vedi
+ora: l’O sull’imposizione della birra del 15 giugno 2007 (RS 641.411.1).
 
 Disposizioni generali
 
 313.0
 
-Art. 105
-B. Nuove
-competenze
-
-Nei casi in cui il diritto previgente affida al Consiglio federale la competenza a emanare decisioni penali, competenza siffatta è deferita ai
 Dipartimenti; il Consiglio federale può delegarla ai servizi direttamente loro subordinati.
 Art. 106
-
 C. Disposizioni
 transitorie
 
 1 I procedimenti penali in cui la decisione penale dell’amministra-
 
 zione, a tenore degli articoli 293 o 324 della legge federale del
-15 giugno 193451 sulla procedura penale, è stata presa prima
+15 giugno 193450 sulla procedura penale, è stata presa prima
 dell’entrata in vigore delle nuove disposizioni, sono continuati secondo il diritto previgente.
 2 La punibilità e la corresponsabilità del rappresentato, del mandante o
 
@@ -2299,10 +2289,10 @@ Entrata in vigore
 1 Il Consiglio federale emana le necessarie disposizioni esecutive.
 2 Esso determina l’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 197552
+Data dell’entrata in vigore: 1° gennaio 197551
 
+50
 51
-52
 
 RS 312.0
 DCF del 25 novembre 1974 (RU 1974 1938).
@@ -2316,30 +2306,30 @@ Diritto penale amministrativo
 Allegato
 
 Modifica di atti legislativi
-1. Codice penale svizzero53
+1. Codice penale svizzero52
 Art. 58 e 58bis
-...
+…
 Art. 59 cpv. 2
-...
+…
 Art. 60 cpv. 1
-...
+…
 
-2. Legge federale del 15 giugno 193454 sulla procedura penale
+2. Legge federale del 15 giugno 193453 sulla procedura penale
 Art. 1 cpv. 2
-...
+…
 Art. 10 n. 2
-...
+…
 Art. 15
-...
+…
 Art. 16 cpv. 1 e 2
-...
+…
 Art. 52 cpv. 2
-...
+…
 Art. 66 e 73
-...
+…
 
+52
 53
-54
 
 36
 
@@ -2353,31 +2343,31 @@ Disposizioni generali
 Art. 279 a 326 e 339
 Abrogati
 
-3. Legge del 25 giugno 193055 sull’emissione di obbligazioni fondiarie
+3. Legge del 25 giugno 193054 sull’emissione di obbligazioni fondiarie
 Art. 45 a 47
-...
+…
 Art. 48 e 49
 Abrogati
 
-4. Legge del 28 settembre 196256 sulla cinematografia
+4. Legge del 28 settembre 196255 sulla cinematografia
 Art. 21, 22, 22a e 23
-...
+…
 
-5. Legge del 30 aprile 184957 concernente il diritto regale della polvere
+5. Legge del 30 aprile 184956 concernente il diritto regale della polvere
 da fuoco
 Art. 1 cpv. 2
-...
+…
 Art. 6
-...
+…
 
-6. Legge federale del 30 aprile 184958 in complemento alla legge sulla
+6. Legge federale del 30 aprile 184957 in complemento alla legge sulla
 regalìa delle polveri
 Abrogata
 
+54
 55
 56
 57
-58
 
 RS 211.423.4. Ora: L sulle obbligazioni fondiarie. Le modifiche qui appresso sono
 inserite nella LF.
@@ -2392,31 +2382,31 @@ inserite nella LF.
 
 Diritto penale amministrativo
 
-7. Legge del 1° ottobre 192559 sulle dogane
+7. Legge del 1° ottobre 192558 sulle dogane
 Art. 7 cpv. 2
-...
+…
 Art. 9 cpv. 4
 Abrogato
 Art. 31 cpv. 3
-...
+…
 Art. 64
-...
+…
 Art. 69 cpv. 2
-...
+…
 I. Infrazioni doganali
 1. Enumerazione
 Art. 73
-...
+…
 Art. 74 n. 8 e 14 a 16
-...
+…
 Art. 75 cpv. 3
-...
+…
 Art. 76
-...
+…
 Art. 77 cpv. 1, 2 e 4
-...
+…
 
-59
+58
 
 38
 
@@ -2430,62 +2420,61 @@ Disposizioni generali
 313.0
 
 Art. 79 cpv. 1
-...
+…
 6. Disposizioni penali comuni
 a. Diritto applicabile; tentativo
 Art. 80
-...
+…
 Art. 81
 Abrogato
 Art. 82 n. 1, 2, 4
-...
+…
 Art. 82 n. 5
 Abrogato
 d. Prescrizioni dell’azione penale
 Art. 83
-...
+…
 Art. 84
 Abrogato
 e. Concorso di disposizioni penali
 Art. 85
-...
+…
 Art. 86
-...
+…
 7. Azione penale e esecuzione della pena
 a. Diritto applicabile; competenza
 Art. 87
-...
-b. Perquisizione di aree ferroviarie e postali
+…
 
 39
 
 313.0
+b. Perquisizione di aree ferroviarie e postali
 Art. 88
-...
+…
 Art. 89 cpv. 1 e 2
-...
+…
 Art. 90 a 100
 Abrogati
 9. Obbligo di pagamento del dazio
 Art. 101
-...
+…
 Art. 102 cpv. 1 e 2
-...
+…
 11. Devoluzione delle multe
 Art. 103
-...
+…
 II. Inosservanza delle prescrizioni d’ordine
 Art. 104
-...
+…
 Art. 105 a 108
 Abrogati
 Art. 109 cpv. 4
-...
+…
 Art. 117 cpv. 2 e 3
 Abrogati
 Art. 118
-...
-
+…
 40
 
 Diritto penale amministrativo
@@ -2495,29 +2484,29 @@ Disposizioni generali
 313.0
 
 Art. 120 cpv. 2 n. 2 e 5
-...
+…
 Art. 122 cpv. 2
-...
+…
 Art. 123 cpv. 3
-...
+…
 Art. 138 cpv. 2
 ..
 
-8. Legge del 27 giugno 197360 sulle tasse di bollo
+8. Legge del 27 giugno 197359 sulle tasse di bollo
 I. Sottrazione d’imposta
 Art. 45 cpv. 1
-...
+…
 Art. 45 cpv. 2 a 4
 Abrogato
 Art. 46 cpv. 1 lett. c e ultima riga
-...
+…
 Art. 48 e 49
 Abrogati
 B. Rapporto con la legge federale sul diritto penale amministrativo
 Art. 50 cpv. 1
-...
+…
 
-60
+59
 
 RS 641.10. Le modifiche qui appresso sono inserite nella LF menzionata.
 
@@ -2527,32 +2516,32 @@ RS 641.10. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Diritto penale amministrativo
 
-9. Legge del 21 marzo 196961 sull’imposizione del tabacco
+9. Legge del 21 marzo 196960 sull’imposizione del tabacco
 Art. 35
-...
+…
 Art. 36 cpv. 1 lett. c e ultima riga
-...
+…
 Art. 37
-...
+…
 Art. 38 cpv. 1
-...
+…
 Art. 38 cpv. 3
 Abrogato
 Art. 40 e 41
 Abrogati
 Art. 42 marg
-...
+…
 Art. 43
-...
+…
 
-10. Legge del 13 ottobre 196562 sull’imposta preventiva
+10. Legge del 13 ottobre 196561 sull’imposta preventiva
 Art. 61
-...
+…
 Art. 62 cpv. 1 lett. d e ultima riga
-...
+…
 
+60
 61
-62
 
 42
 
@@ -2566,14 +2555,14 @@ Disposizioni generali
 Art. 65 e 66
 Abrogati
 Art. 67 marg. e cpv. 1
-...
+…
 
-11. Legge del 21 giugno 193263 sull’alcool
+11. Legge del 21 giugno 193262 sull’alcool
 Art. 47 cpv. 2
 Abrogato
 Capo ottavo: Disposizioni penali
 Art. 52 a 63
-...
+…
 Art. 64
 Abrogato
 Art. 65 cpv. 2
@@ -2581,11 +2570,11 @@ Abrogato
 Art. 66 marg.
 Abrogato
 Art. 66 cpv. 3
-...
+…
 Art. 68
 Abrogato
 
-63
+62
 
 RS 680. Le modifiche qui appresso sono inserite nella LF menzionata.
 
@@ -2595,35 +2584,35 @@ RS 680. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Diritto penale amministrativo
 
-12. Legge del 24 giugno 190264 concernente gl’impianti elettrici a
+12. Legge del 24 giugno 190263 concernente gl’impianti elettrici a
 corrente forte e a corrente debole
 Art. 55 a 57
-...
+…
 Art. 60
 Abrogato
 
-13. Legge del 20 dicembre 195765 sulle ferrovie
+13. Legge del 20 dicembre 195764 sulle ferrovie
 Art. 88 cpv. 5
-...
+…
 
-14. Legge del 4 ottobre 196366 sugli impianti di trasporto in condotta
+14. Legge del 4 ottobre 196365 sugli impianti di trasporto in condotta
 Art. 45 n. 4
 Abrogato
 Art. 45a, 46 e 46a
-...
+…
 
-15. Legge del 21 dicembre 194867 sulla navigazione aerea
+15. Legge del 21 dicembre 194866 sulla navigazione aerea
 Art. 91bis
-...
+…
 Art. 94
 Abrogato
 Art. 95
-...
+…
 
+63
 64
 65
 66
-67
 
 44
 
@@ -2637,28 +2626,28 @@ Disposizioni generali
 313.0
 
 Art. 98 cpv. 2 e 3
-...
+…
 Art. 99 cpv. 2 a 5
-...
+…
 
-16. Legge del 7 ottobre 195968 sul registro aeronautico
+16. Legge del 7 ottobre 195967 sul registro aeronautico
 Art. 64
 Abrogato
 Art. 65
-...
+…
 
-17. Legge del 2 ottobre 192469 sul servizio delle poste
+17. Legge del 2 ottobre 192468 sul servizio delle poste
 Art. 56 marg. e cpv. 2
 Abrogati
 Art. 57 marg., cpv. 1 ultima riga
-...
+…
 Art. 57 cpv. 2
 Abrogato
 Art. 58 a 66
-...
+…
 
+67
 68
-69
 
 RS 748.217.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 [CS 7 698; RU 1949 851 art. 1, 1967 1527 n. I e II, 1969 1139 n. II, 1972 2500,
@@ -2671,33 +2660,33 @@ RS 748.217.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Diritto penale amministrativo
 
-18. Legge del 14 ottobre 192270 sui telegrafi e sui telefoni
+18. Legge del 14 ottobre 192269 sui telegrafi e sui telefoni
 Art. 38
 Abrogato
 Art. 39 marg., cpv. 1 ultima riga
-...
+…
 Art. 39 cpv. 2
 Abrogato
 Art. 40 a 43, 43a, 44 e 45
-...
+…
 
-19. Legge del 20 marzo 195971 sui cereali
+19. Legge del 20 marzo 195970 sui cereali
 Art. 46 a 50
-...
+…
 Art. 51 e 52
 Abrogati
 Art. 54, 55 e 57
-...
+…
 
-20. Legge del 20 giugno 193372 sul controllo del commercio in metalli
+20. Legge del 20 giugno 193371 sul controllo del commercio in metalli
 preziosi e in lavori di metalli preziosi
 Art. 55 e 56
-...
+…
 
+69
 70
-71
 
-72
+71
 
 46
 
@@ -2713,36 +2702,36 @@ Disposizioni generali
 
 313.0
 
-21. Legge del 1° luglio 196673 sui fondi d’investimento
+21. Legge del 1° luglio 196672 sui fondi d’investimento
 Art. 51
 Abrogato
 Art. 52
-...
+…
 
-22. Legge dell’8 novembre 193474 su le banche e le casse di risparmio
+22. Legge dell’8 novembre 193473 su le banche e le casse di risparmio
 Art. 50, 50bis, 51 e 51bis
-...
+…
 
-23. Legge del 25 giugno 188575 sulla sorveglianza delle imprese private
+23. Legge del 25 giugno 188574 sulla sorveglianza delle imprese private
 in materia di assicurazione
 Art. 10
-...
+…
 
-24. Legge del 4 febbraio 191976 sulle cauzioni delle società
+24. Legge del 4 febbraio 191975 sulle cauzioni delle società
 d’assicurazioni
 Art. 19
-...
+…
 
-25. Legge del 25 giugno 193077 concernente la garanzia degli obblighi
+25. Legge del 25 giugno 193076 concernente la garanzia degli obblighi
 assunti dalle società svizzere d’assicurazione sulla vita
 Art. 31
-...
+…
 
+72
 73
 74
 75
 76
-77
 
 [RU 1967 117, 1971 809 n. III 3. RU 1994 2523 art. 73 lett. a]
 RS 952.0. Le modifiche qui appresso sono inserite nella LF menzionata.
@@ -2758,35 +2747,35 @@ all. n. 18. RU 2005 5269 all. n. I 1]
 
 Diritto penale amministrativo
 
-26. Decreto dell’Assemblea federale del 14 giugno 195478 concernente
+26. Decreto dell’Assemblea federale del 14 giugno 195477 concernente
 l’esecuzione periodica di un censimento delle aziende
 Art. 2
-...
+…
 
-27. Decreto dell’Assemblea federale del 12 aprile 193379 che istituisce
+27. Decreto dell’Assemblea federale del 12 aprile 193378 che istituisce
 una statistica federale del turismo
 Art. 4
-...
+…
 
-28. Decreto del Consiglio federale del 29 luglio 194180 che istituisce
+28. Decreto del Consiglio federale del 29 luglio 194179 che istituisce
 un’imposta sulla cifra d’affari
 Capo settimo: Disposizioni penali
 Art. 36 a 41
-...
+…
 Art. 42 e 43
 Abrogati
 Art. 52 e 53
-...
+…
 
-29. Decreto del 29 settembre 195381 sullo statuto del latte
+29. Decreto del 29 settembre 195380 sullo statuto del latte
 Art. 17 cpv. 3 ultimo periodo
-...
+…
 
+77
 78
 79
-80
 
-81
+80
 
 48
 
@@ -2804,17 +2793,17 @@ Disposizioni generali
 313.0
 
 Art. 36 a 38, 41 e 42
-...
+…
 
-30. Decreto del 25 giugno 197182 sull’economia lattiera
+30. Decreto del 25 giugno 197181 sull’economia lattiera
 Art. 17 cpv. 1 a 3
-...
+…
 Art. 17 cpv. 4
 Abrogato
 Art. 21 cpv. 2
-...
+…
 
-82
+81
 
 [RU 1971 1549, 1973 1530, 1975 671, 1978 489. RU 1979 269 art. 1 cpv. 1]
 
