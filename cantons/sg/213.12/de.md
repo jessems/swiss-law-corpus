@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75726/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/75728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "pdf"
 ---
@@ -39,30 +39,37 @@ keine Jahrgangsklassen gebildet werden können.5
 Art. 3.
 1 Der Schulrat kann fremdsprachige Schüler aus sprachlichen Gründen für
 beschränkte Zeit Übergangsklassen zuteilen.
+Kindergarten
+Art. 3bis.6
+1 Die Schülerzahl einer Kindergartenklasse beträgt 16 bis 24 Schüler.
+2 Abweichungen bedürfen der Bewilligung des Amtes für Volksschule, wenn
+die Schülerzahl nach Abs. 1 dieser Bestimmung im Durchschnitt aller
+Kindergartenklassen der Schuleinheit nicht erreicht wird.
 
 II. Schülerbeurteilung
 Zeugnis
 Art. 4.
-1
-Im Zeugnis wird je Unterrichtsbereich:
+1 Im Zeugnis wird je Unterrichtsbereich:
 a) die Leistung mit den Noten 6 (sehr gut), 5 (gut), 4 (genügend), 3
 (ungenügend), 2 (schwach) und 1 (sehr schwach) bewertet. Halbe Noten
 sind zulässig;
 b) die Arbeitshaltung ohne Note (normal) oder mit den Noten 6
 (ausserordentlich gut), 4 (nicht immer befriedigend) oder 3 (mangelhaft)
 bewertet. Halbe Noten sind nicht zulässig.
-2 Das Betragen kann durch Anmerkung einer schriftlichen Beanstandung 6 im
+2
+Das Betragen kann durch Anmerkung einer schriftlichen Beanstandung 7 im
 Zeugnis bewertet werden.
 Ausnahmen
 Art. 5.
-1
-Ordnet der Erziehungsrat Ausnahmen von der Ausstellung eines Zeugnisses
-an,7 regelt er die Schülerbeurteilung und die Information der Eltern.
+1 Ordnet der Erziehungsrat Ausnahmen von der Ausstellung eines Zeugnisses
+an,8 regelt er die Schülerbeurteilung und die Information der Eltern.
 
 III. Fördernde Massnahmen
 Therapien und Stützunterricht
-Art. 6.8
+Art. 6.9
+
 1 Zulässige Therapien und zulässiger Stützunterricht sind:
+
 a) Logopädie;
 b) Legasthenie- und Diskalkulietherapie;
 c) Psychomotorik und Rhythmik;
@@ -70,22 +77,23 @@ d) Nachhilfeunterricht;
 e) Deutschunterricht für Schüler mit Migrationshintergrund;
 f) schulische Heilpädagogik als integrierte Schülerförderung.
 2 Therapien und Stützunterricht werden gruppenweise durchgeführt, wenn
-
 nicht wichtige Gründe entgegenstehen. Logopädie und Psychomotorik
 werden in der Regel im Einzelunterricht erteilt.
 3 Die Schulgemeinde trägt die Kosten. Die Eltern tragen die Kosten, soweit
 sie Beiträge Dritter beanspruchen können.
 
 Integration und Separation
-Art. 7.9
-1 Erlaubt es der besondere Förderbedarf, wird während oder in Ergänzung des
+Art. 7.10
+1
+Erlaubt es der besondere Förderbedarf, wird während oder in Ergänzung des
 Unterrichts in der Regelklasse eine Therapie oder Stützunterricht verfügt.
 2 Erfordert es der besondere Förderbedarf, wird an Stelle des Unterrichts in
 der Regelklasse der Besuch einer Kleinklasse oder die Sonderschulung
 verfügt.
 Abklärungsstelle
-Art. 8.10
-1 Der Schulrat holt einen Bericht der Abklärungsstelle ein, wenn:
+Art. 8.11
+1
+Der Schulrat holt einen Bericht der Abklärungsstelle ein, wenn:
 a) absehbar ist, dass eine Therapie oder Stützunterricht länger als 40
 Lektionen dauert;
 b) der Besuch einer Kleinklasse oder die Sonderschulung in Frage kommt.
@@ -97,16 +105,18 @@ Kantons St.Gallen einen Leistungsauftrag als Abklärungsstelle und bestimmt
 die Kosten der Abklärung.
 Einführungsklasse
 Art. 9.
-1 Die Einführungsklasse vermittelt in zwei Jahren den Unterrichtsstoff der
+1
+Die Einführungsklasse vermittelt in zwei Jahren den Unterrichtsstoff der
 ersten Primarklasse und bereitet auf die zweite Regelklasse vor.
 2 Ist der Übertritt in die zweite Regelklasse nicht möglich, erfolgt er in die
 zweite Kleinklasse.
 Kleinklassen
-Art. 10.11
+Art. 10.12
 1
 Werden mehrere Kleinklassen je Jahrgang geführt, können sie nach der
 Leistungsfähigkeit der Schüler gebildet werden.
-2 In Kleinklassen mit leistungsfähigeren Schülern werden die Bildungs- und
+2
+In Kleinklassen mit leistungsfähigeren Schülern werden die Bildungs- und
 Lernziele der Regelklasse angestrebt.
 3 Das Amt für Volksschule kann für Schüler der Mittel- und Oberstufe mit
 erheblichen Schwierigkeiten in der Selbst- und Sozialkompetenz Kleinklassen
@@ -116,13 +126,14 @@ Rückversetzung
 Art. 11.
 1
 Eltern und Lehrer können verlangen, dass die Rückversetzung geprüft
-wird.12
+wird.13
 
-IIIbis. Besuch einer Schule für Hochbegabte13
+IIIbis. Besuch einer Schule für Hochbegabte14
 Grundsatz
 a) Sport
-Art. 11bis.14
-1 Der Schulrat gestattet den Besuch einer Sportschule, wenn:
+Art. 11bis.15
+1
+Der Schulrat gestattet den Besuch einer Sportschule, wenn:
 a) der Schüler eine Talents Card National von Swiss Olympic Association
 oder eine Empfehlung des nationalen Verbandes besitzt und die
 Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht für den
@@ -130,46 +141,49 @@ Schultyp erfüllt, dem der besuchte Schultyp entspricht;
 b) die Schule ein Label oder eine Empfehlung von Swiss Olympic
 Association besitzt und vom Bildungsdepartement im Rahmen der
 Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten
-Angeboten für Hochbegabte vom 20. Februar 200315 anerkannt ist.
-2
-Das Bildungsdepartement kann eine Schule im Kanton St.Gallen
+Angeboten für Hochbegabte vom 20. Februar 200316 anerkannt ist.
+
+2 Das Bildungsdepartement kann eine Schule im Kanton St.Gallen
+
 unabhängig von Label und Empfehlung anerkennen, wenn das sportliche
 Angebot gleichwertig ist.
-3 Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom
+3
+Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom
 Bildungsdepartement im besonderen Fall festgesetzten Beitrag an das
 Schulgeld.
-b) Kunst
 
-Art. 11ter.16
-1 Der Schulrat gestattet den Besuch einer Kunstschule, wenn:
+b) Kunst
+Art. 11ter.17
+1
+Der Schulrat gestattet den Besuch einer Kunstschule, wenn:
 a) der Schüler die Empfehlung einer vom Bildungsdepartement bezeichneten
 Fachstelle besitzt und die Aufnahme- oder Promotionsbedingungen nach
 st.gallischem Recht für den Schultyp erfüllt, dem der besuchte Schultyp
 entspricht;
 b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen
 Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für
-Hochbegabte vom 20. Februar 200317 anerkannt ist.
-2 Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der
+Hochbegabte vom 20. Februar 200318 anerkannt ist.
+2
+Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der
 Vereinbarung anerkennen.
-3
-Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom
+3 Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom
 Bildungsdepartement im besonderen Fall festgesetzten Beitrag an das
 Schulgeld.
 Besonderer Fall
-Art. 11quater.18
+Art. 11quater.19
 1
 Das Bildungsdepartement kann im besonderen Fall den Schulrat
 ermächtigen oder verpflichten, einem Schüler den Besuch einer Schule für
 Hochbegabte, insbesondere im sportlichen oder künstlerischen Bereich, zu
 gestatten.
-2 Es bestimmt den Beitrag der Schulgemeinde an das Schulgeld.
+2
+Es bestimmt den Beitrag der Schulgemeinde an das Schulgeld.
 
 IV. Disziplinarordnung
 Disziplinarmassnahmen des Lehrers
 a) allgemein
-Art. 12.19
-1
-Der Lehrer kann als Disziplinarmassnahmen verfügen:
+Art. 12.20
+1 Der Lehrer kann als Disziplinarmassnahmen verfügen:
 a) zusätzliche Hausaufgaben oder Arbeit in der Schule ausserhalb der
 Unterrichtszeit;
 b) Wegweisen aus der Lektion oder aus der besonderen Veranstaltung;
@@ -179,17 +193,17 @@ d) schriftliche Beanstandung an die Eltern mit Kopie an den Schulrat. Die
 Beanstandung kann mit Zustimmung des Schulrates im Zeugnis
 angemerkt werden.
 b) Ausschluss vom Unterricht
-Art. 12bis.20
-1 Der Klassenlehrer kann als Disziplinarmassnahmen verfügen:
+Art. 12bis.21
+1
+Der Klassenlehrer kann als Disziplinarmassnahmen verfügen:
 a) Ausschluss vom Unterricht für den laufenden Tag;
 b) mit Zustimmung des Präsidenten des Schulrates Ausschluss vom
 Unterricht bis drei Tage, längstens bis zum Wochenende.
 2
 Er erstattet dem Schulrat einen schriftlichen Bericht.
 Disziplinarmassnahmen des Schulrates
-Art. 13.21
-1
-Der Schulrat kann als Disziplinarmassnahmen verfügen:
+Art. 13.22
+1 Der Schulrat kann als Disziplinarmassnahmen verfügen:
 a) schriftliche Beanstandung an die Eltern auf Antrag des Lehrers. Er kann
 anordnen, dass die Beanstandung im Zeugnis angemerkt wird;
 b) Ausschluss von einer mehrtägigen besonderen Veranstaltung;
@@ -200,40 +214,37 @@ d) Ausschluss von der Schule mit Benachrichtigung der
 Vormundschaftsbehörde und des Bildungsdepartementes.
 2
 An Stelle einer Disziplinarmassnahme kann er den Schüler einer
-Kleinklasse mit einer beschränkten Aufenthaltszeit22 zuweisen. Das
+Kleinklasse mit einer beschränkten Aufenthaltszeit23 zuweisen. Das
 Verfahren richtet sich nach den Vorschriften des Volksschulgesetzes vom
-13. Januar 198323 über die Zuweisung zur Kleinklasse. 24
+13. Januar 198324 über die Zuweisung zur Kleinklasse. 25
+
 Verfahren
 a) Grundsatz
-Art. 13bis.25
-1 Zusätzliche Hausaufgaben, Arbeit in der Schule ausserhalb der
+Art. 13bis.26
+1
+Zusätzliche Hausaufgaben, Arbeit in der Schule ausserhalb der
 Unterrichtszeit, Wegweisen aus der Lektion oder aus der besonderen
 Veranstaltung, Ausschluss von einer besonderen Veranstaltung, die nicht
 länger als einen Tag dauert, und Ausschluss vom Unterricht durch den
 Klassenlehrer werden mündlich angeordnet. Die Eltern werden benachrichtigt.
-
 2
-
 Eine andere Disziplinarmassnahme wird den Eltern durch Verfügung
 schriftlich eröffnet.
-
 b) Beaufsichtigung und Transport
-Art. 13ter.26
-1
-Wird der Schüler zu Arbeit ausserhalb der Unterrichtszeit verpflichtet, aus
+Art. 13ter.27
+1 Wird der Schüler zu Arbeit ausserhalb der Unterrichtszeit verpflichtet, aus
 der Lektion oder aus der besonderen Veranstaltung weggewiesen oder für den
 laufenden Tag vom Unterricht ausgeschlossen, richten sich Beaufsichtigung
-und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983 27.
+und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983 28.
 c) Ausschluss von der Schule
-Art. 14.28
+Art. 14.29
 1
 Vor dem Ausschluss von der Schule oder vor dessen Androhung führt ein
 Beauftragter des Schulrates eine Untersuchung durch. Er erstattet einen
 schriftlichen Bericht mit Antrag.
-2
-Die Eltern können zu Bericht und Antrag schriftlich Stellung nehmen.
+2 Die Eltern können zu Bericht und Antrag schriftlich Stellung nehmen.
 d) vorsorgliche Massnahmen
-Art. 15.29
+Art. 15.30
 1
 Der Präsident des Schulrates kann zur Gewährleistung eines
 ordnungsgemässen Unterrichts vorsorgliche Massnahmen verfügen.
@@ -246,24 +257,25 @@ Art. 16.
 1
 Voraussehbare Abwesenheit bedarf der vorgängigen Bewilligung.
 Vorbehalten bleibt die Befreiung vom Unterricht nach Art. 96 Abs. 2 des
-Volksschulgesetzes30.
-2 Nicht voraussehbare Abwesenheit ist durch die Eltern nachträglich zu
+Volksschulgesetzes31.
+2
+Nicht voraussehbare Abwesenheit ist durch die Eltern nachträglich zu
 begründen.
 3
 Der Schulrat regelt das Verfahren für:
 a) vorgängige Bewilligung von Abwesenheit;
-b) Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes 31;
+b) Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes 32;
 c) nachträgliche Begründung nicht voraussehbarer Abwesenheit.
 Anmerkung im Zeugnis
 Art. 17.
-1 Im Zeugnis werden angemerkt:
+1
+Im Zeugnis werden angemerkt:
 a) nicht bewilligte oder unzureichend begründete Abwesenheit;
 b) bewilligte oder zureichend begründete längere oder häufige Abwesenheit,
 die sich nachteilig auf die Schulleistungen ausgewirkt hat.
 Besondere Fälle
 Art. 18.
-1
-Die Eltern können den Schüler durch schriftliche Erklärung an die
+1 Die Eltern können den Schüler durch schriftliche Erklärung an die
 kirchliche Stelle vom Religionsunterricht abmelden.
 2
 Der Erziehungsrat regelt die Freistellung der fremdsprachigen Schüler für
@@ -280,17 +292,17 @@ Der Unterricht wird in der Regel vor- oder nachgeholt, soweit im Schuljahr
 mehr als drei Tage oder sechs Halbtage für schulfrei erklärt werden.
 Hausaufgaben
 Art. 20.
-1
-Über die Ferien werden keine Hausaufgaben erteilt.
+
+1 Über die Ferien werden keine Hausaufgaben erteilt.
+
 Besondere Veranstaltungen
 Art. 21.
-1
-Besondere Veranstaltungen können sich auf öffentliche Ruhetage
+1 Besondere Veranstaltungen können sich auf öffentliche Ruhetage
 erstrecken.
 2
 Die Teilnahme ist an diesen Tagen freiwillig.
 
-VII. Eltern32
+VII. Eltern33
 Information
 a) Lehrer an die Eltern
 Art. 22.
@@ -302,20 +314,19 @@ Art. 23.
 Die Eltern informieren den Lehrer über besondere Umstände, welche die
 schulische Situation des Schülers beeinflussen.
 
-VIIbis. Besuch des Unterrichts durch den Schulrat33
+VIIbis. Besuch des Unterrichts durch den Schulrat34
 Grundsatz
-Art. 23bis.34
+Art. 23bis.35
 1
 Vorsitzende und Mitglieder des Schulrates besuchen wenigstens einmal
 jährlich eine Lehrkraft im Unterricht.
-2
-Die Verpflichtung ist nicht übertragbar.
+2 Die Verpflichtung ist nicht übertragbar.
 
 VIII. Schlussbestimmungen
 Änderung und Aufhebung bisherigen Rechts
 a) Kindergartenverordnung
 Art. 24.
-Die Kindergartenverordnung vom 3. Dezember 1974 35 wird wie folgt
+Die Kindergartenverordnung vom 3. Dezember 1974 36 wird wie folgt
 geändert:
 
 Art. 4bis wird aufgehoben.
@@ -323,12 +334,12 @@ b) RRB über den Vollzug des Volksschulgesetzes
 Art. 25.
 1
 Der Regierungsratsbeschluss über den Vollzug des Volksschulgesetzes vom
-8. März 198336 wird aufgehoben.
+8. März 198337 wird aufgehoben.
 c) Volksschulverordnung
-Art. 26. 37
+Art. 26. 38
 d) VV zum Finanzausgleichsgesetz
 Art. 27.
-Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 1985 38
+Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 1985 39
 wird wie folgt geändert:
 
 In Art. 4ter Abs. 1 wird in lit. c «Legasthenietherapie» durch
@@ -346,48 +357,60 @@ Art. 28.
 1
 Diese Verordnung wird ab 1. August 1996 angewendet.
 
-1 nGS 31-73; nGS 40-35. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl
-1996, 1547; in Vollzug ab 1. August1996. Geändert durch Nachtrag vom
-20. November 2001, nGS 37-4; Abschnitt II des II. Nachtrags zur VDL vom
-28. September 2004, nGS 39-105 (sGS 213.14); II. Nachtrag vom 1. März
-2005, nGS 40-34; III. Nachtrag vom 23. Mai 2006, nGS 41-46; IV. Nachtrag
-vom 19. Dezember 2006, nGS 42-7; Abschnitt II Ziff. 7 des VI. Nachtrags
-zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
+Schlussbestimmungen des V. Nachtrags vom 30. Oktober 200740
+II.
+
+Wer im Schuljahr 2007/08 das fünfte Altersjahr vollendet und den
+Kindergarten nicht besucht, besucht im Schuljahr 2008/09 nach der Wahl der
+Eltern das erste oder das zweite Schuljahr im Kindergarten.
+Wählen die Eltern das erste Schuljahr, besucht das Kind im Schuljahr
+2009/10 das zweite Schuljahr im Kindergarten. Vorbehalten sind die
+Vorschriften über die Beförderung und das Überspringen einer Klasse.
+
+1 nGS 31-73; nGS 40-35; nGS 42-106. Im Amtsblatt veröffentlicht am
+8. Juli 1996, ABl 1996, 1547; in Vollzug ab 1. August 1996. Geändert durch
+Nachtrag vom 20. November 2001, nGS 37-4; Abschnitt II des II. Nachtrags
+zur VDL vom 28. September 2004, nGS 39-105 (sGS 213.14); II. Nachtrag
+vom 1. März 2005, nGS 40-34; III. Nachtrag vom 23. Mai 2006, nGS 41-46;
+IV. Nachtrag vom 19. Dezember 2006, nGS 42-7; Abschnitt II Ziff. 7 des VI.
+Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3); V.
+Nachtrag vom 30. Oktober 2007, nGS 43-87.
 2 sGS 213.1.
 3 Art. 28 Abs. 1 VSG, sGS 213.1.
 4 Art. 28 Abs. 1 VSG, sGS 213.1.
-
 5 Art. 29 Abs. 1 VSG, sGS 213.1.
-6 Art. 12 lit. d zweiter Satz und Art. 13 lit. a zweiter Satz dieser V.
-7 Art. 30 Abs. 1 zweiter Satz VSG, sGS 213.1.
-8 Fassung gemäss III. Nachtrag.
+6 Eingefügt durch V. Nachtrag.
+7 Art. 12 lit. d zweiter Satz und Art. 13 lit. a zweiter Satz dieser V.
+8 Art. 30 Abs. 1 zweiter Satz VSG, sGS 213.1.
 9 Fassung gemäss III. Nachtrag.
-10 Geändert durch VI. Nachtrag zum GeschR.
-11 Fassung gemäss II. Nachtrag.
-12 Vgl. Art. 40 VSG, sGS 213.1.
-13 Eingefügt durch IV. Nachtrag.
-14 Geändert durch VI. Nachtrag zum GeschR.
-15 sGS 211.83.
-16 Geändert durch VI. Nachtrag zum GeschR.
-17 sGS 213.12.
-18 Geändert durch VI. Nachtrag zum GeschR.
-19 Fassung gemäss Nachtrag.
-20 Eingefügt durch Nachtrag.
-21 Geändert durch VI. Nachtrag zum GeschR.
-22 Art. 10 Abs. 3 dieses Erlasses.
-23 sGS 213.1.
-24 Art. 36 VSG, sGS 213.1.
-25 Eingefügt durch Nachtag.
-26 Eingefügt durch Nachtrag.
-27 sGS 213.1.
-28 Fassung gemäss Nachtrag.
+10 Fassung gemäss III. Nachtrag.
+11 Geändert durch VI. Nachtrag zum GeschR.
+12 Fassung gemäss II. Nachtrag.
+13 Vgl. Art. 40 VSG, sGS 213.1.
+14 Eingefügt durch IV. Nachtrag.
+15 Geändert durch VI. Nachtrag zum GeschR.
+16 sGS 211.83.
+17 Geändert durch VI. Nachtrag zum GeschR.
+18 sGS 213.12.
+19 Geändert durch VI. Nachtrag zum GeschR.
+20 Fassung gemäss Nachtrag.
+21 Eingefügt durch Nachtrag.
+22 Geändert durch VI. Nachtrag zum GeschR.
+23 Art. 10 Abs. 3 dieses Erlasses.
+24 sGS 213.1.
+25 Art. 36 VSG, sGS 213.1.
+26 Eingefügt durch Nachtag.
+27 Eingefügt durch Nachtrag.
+28 sGS 213.1.
 29 Fassung gemäss Nachtrag.
-30 sGS 213.1.
+30 Fassung gemäss Nachtrag.
 31 sGS 213.1.
-32 Art. 92 ff. VSG, sGS 213.1.
-33 Eingefügt durch II. Nachtrag zur VDL.
+32 sGS 213.1.
+33 Art. 92 ff. VSG, sGS 213.1.
 34 Eingefügt durch II. Nachtrag zur VDL.
-35 sGS 212.11.
-36 nGS 18-31 (sGS 213.10).
-37 Überholt durch Art. 45 Bst. a VDL, sGS 213.14.
-38 sGS 813.11.
+35 Eingefügt durch II. Nachtrag zur VDL.
+36 sGS 212.11.
+37 nGS 18-31 (sGS 213.10).
+38 Überholt durch Art. 45 Bst. a VDL, sGS 213.14.
+39 sGS 813.11.
+40 nGS 43-87.
