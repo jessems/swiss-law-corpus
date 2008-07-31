@@ -4,8 +4,8 @@ sr: "232.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/1_1_1"
 title: "Legge federale del 5 giugno 1931 per la protezione degli stemmi pubblici e di altri segni pubblici"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/1_1_1/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-1_1_1-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/1_1_1/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-1_1_1-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e di altri segni pubblici
 
 232.21
 
-del 5 giugno 1931 (Stato 13 giugno 2006)
+del 5 giugno 1931 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 in virtù degli articoli 64 e 64bis della Costituzione federale1;
@@ -126,8 +126,7 @@ la Confederazione o con un Cantone;
 
 b.
 
-quando costituisca un atto di dispregio verso i segni menzionati nell’articolo
-2 capoverso 1;
+quando costituisca un atto di dispregio verso i segni menzionati nell’articolo 2 capoverso 1;
 
 c.
 
@@ -254,7 +253,8 @@ Art. 10
 cantonali dello stesso genere, è vietato:
 1.
 
-registrare come marche di fabbrica o di commercio o come elementi di siffatte marche, oppure usare per scopi commerciali od altri gli stemmi, le bandiere ed altri emblemi, i contrassegni e punzoni ufficiali di controllo e di garanzia o i segni nazionali, figurativi o verbali, di altri Stati o i segni che si
+registrare come marche di fabbrica o di commercio o come elementi di siffatte marche, oppure usare per scopi commerciali od altri gli stemmi, le bandiere ed altri emblemi, i contrassegni e punzoni ufficiali di controllo e di
+garanzia o i segni nazionali, figurativi o verbali, di altri Stati o i segni che si
 possono facilmente confondere con i suddetti;
 
 2.
@@ -320,9 +320,7 @@ nuova condanna.
 3 Se un’infrazione alla presente legge costituisce un reato punito con pena più grave
 
 dalla legislazione federale o cantonale, è applicabile questa pena.
-Art. 14
-Salvo disposizione diversa della presente legge, si applicheranno le disposizioni
-generali del Codice penale federale del 4 febbraio 18533.
+Art. 143
 Art. 15
 1 Le infrazioni alla presente legge sono perseguite e giudicate dai Cantoni.
 2 Sono competenti i tribunali del luogo dove fu commessa l’infrazione e quelli del
@@ -332,35 +330,36 @@ luogo di domicilio di uno di essi.
 3 Se il luogo dove fu commessa l’infrazione è sconosciuto o si trova all’estero, sono
 
 competenti i tribunali del luogo dove si sono prodotti gli effetti in Isvizzera.
-4 Il procedimento è eseguito nel luogo in cui l’inchiesta penale è stata dapprima ini-
+4 …4
 
-ziata.
 Art. 16
 1 L’autorità competente prende i provvedimenti conservativi necessari; essa può,
 
 particolarmente, ordinare il sequestro di oggetti muniti di segni contrari alla legge.
+2 La confisca di oggetti o la soppressione, a spese del proprietario, di denominazioni
+
+non permesse, potrà essere ordinata anche in caso di abbandono del procedimento o
+di assoluzione.
 
 2
 
 3
+4
 
 6
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
-[RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6, 50 769 art. 342 cpv. 2 n. 3,
-54 799 art. 398 cpv. 2 lett. a]. Ora: le disposizioni generali del CP (art. 334 CP –
-RS 311.0).
+Abgrogato dal n. II 13 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abgrogato dal n. II 13 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 Protezione degli stemmi e altri segni pubblici – LF
 
 232.21
 
-2 La confisca di oggetti o la soppressione, a spese del proprietario, di denominazioni
-
-non permesse, potrà essere ordinata anche in caso di abbandono del procedimento o
-di assoluzione.
 3 Se il tribunale ordina la soppressione di denominazioni non permesse, gli oggetti
 
 dovranno essere restituiti, a soppressione avvenuta, al loro proprietario, verso pagamento della multa e di tutte le spese addossategli.
@@ -381,34 +380,10 @@ commercio non ammessa dalla presente legge, il Dipartimento federale di giustizi
 polizia può ordinare la radiazione.
 2 Le iscrizioni nel registro di commercio contrarie alla presente legge vanno modificate o cancellate seguendo la procedura prescritta per questo registro.
 
-Art. 19
-1 Le denominazioni di ditte, di associazioni o di stabilimenti, adottate dopo il 31 di-
-
-cembre 1928, devono, se non siano conformi alla presente legge, essere modificate
-entro cinque anni dalla sua entrata in vigore.
-2 Le autorità preposte ai registri devono, entro questo termine, radiare o far modifi-
-
-care i nomi e le ditte iscritti.
+Art. 195
 Art. 20
-1 Le registrazioni di marche di fabbrica o di commercio e i depositi di disegni o
-
-modelli industriali, avvenuti prima dell’attuazione della presente legge e contrari ad
-essa, saranno considerati come annullati cinque anni dopo la sua entrata in vigore se
-nel frattempo non siano stati conformati alla legge stessa. Le registrazioni di marche
-saranno cancellate dall’Ufficio federale della proprietà intellettuale.
-
-7
-
-232.21
-
-Proprietà intellettuale
-
-2 Le registrazioni di marche non conformi alla legge non potranno essere trasferite
-
-nè rinnovate neppure durante il termine fissato nel capoverso precedente. Altrettanto
-dicasi del trasferimento del deposito di disegni o modelli aperti o dissuggellati e
-della proroga della loro protezione.
-3 ...4
+1 e 2 …6
+3 …7
 
 Art. 21
 1 In circostanze speciali, il Consiglio federale potrà permettere che si continui a
@@ -419,6 +394,23 @@ marca di fabbrica o di commercio oltre il termine stabilito negli articoli 19 e 
 
 cazione o la sostituzione di un nome di una ditta o di una marca non potrebbe succedere senza svantaggi sproporzionati per il titolare. Di ciascuna marca il titolare
 deve inoltre provare ch’essa è già stata usata da lui o dal suo predecessore da almeno
+5
+6
+7
+
+Abgrogato dal n. II 13 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abgrogati dal n. II 13 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogato dal n. 25 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+7
+
+232.21
+
+Proprietà intellettuale
+
 dieci anni prima ch’entrasse in vigore la presente legge e che ha acquistato notorietà
 nel commercio come contrassegno dei prodotti su cui figura.
 Art. 22
@@ -426,13 +418,10 @@ Con l’entrata in vigore della presente legge sono abrogate le disposizioni ad 
 contrarie della legislazione federale e cantonale.
 Art. 23
 Il Consiglio federale prenderà i provvedimenti necessari per l’esecuzione della presente legge e fisserà la data a cui questa deve andare in vigore.
-Data dell’entrata in vigore: 1° febbraio 19325
-
-4
-5
+Data dell’entrata in vigore: 1° febbraio 19328
 
 8
 
-Abrogato dal n. 25 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+8
+
 DCF del 5 gen. 1932 (RU 48 10).

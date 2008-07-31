@@ -4,8 +4,8 @@ sr: "232.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/1_1_1"
 title: "Loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/1_1_1/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-1_1_1-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/1_1_1/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-1_1_1-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ et autres signes publics
 
 232.21
 
-du 5 juin 1931 (Etat le 13 juin 2006)
+du 5 juin 1931 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64 et 64bis de la constitution1,
 vu le message du Conseil fédéral du 16 décembre 19292,
 arrête:
 
-Chapitre premier: Armoiries et autres signes suisses
+Chapitre 1 Armoiries et autres signes suisses
 A. Armoiries et autres signes de la Confédération, des cantons,
 districts, cercles et communes
 I. Enregistrement comme marque de fabrique ou de commerce
@@ -66,10 +66,9 @@ FF 1929 III 627
 
 1
 
-232.21
-b.
-
 Propriété industrielle
+
+b.
 
 D’une manière générale les contrefaçons ou imitations des signes et poinçons de contrôle ou de garantie qui sont permises par les art. 4, al. 2, et 5,
 al. 3.
@@ -119,25 +118,23 @@ employés d’une autre manière ne tombant pas sous le coup de l’art. 2, al. 
 que l’emploi ne soit pas contraire aux bonnes moeurs.
 2 Est réputé, en particulier, contraire aux bonnes moeurs l’emploi:
 
-a.
-
 2
+
+a.
 
 qui est de nature à tromper sur la provenance géographique, la valeur ou
 d’autres qualités de produits, sur la nationalité de l’entreprise ou sur la situation commerciale de celui qui emploie le signe, notamment sur de prétendus
 rapports avec la Confédération ou un canton;
 
-Protection des armoiries et autres signes publics – LF
-
 b.
 
 qui déconsidère les signes mentionnés à l’art. 2, al. 1;
 
+Protection des armoiries et autres signes publics. LF
+
 c.
 
 qui est fait par un étranger établi à l’étranger.
-
-232.21
 
 Art. 4
 1 Les emblèmes autres que ceux qui sont mentionnés à l’art. 2, al. 1, ch. 1, ainsi que
@@ -194,8 +191,6 @@ ou les armoiries d’un district, d’un cercle ou d’une commune, les interdic
 
 3
 
-232.21
-
 Propriété industrielle
 
 B. Désignations officielles
@@ -236,11 +231,12 @@ traverser la Suisse en transit.
 
 4
 
-Protection des armoiries et autres signes publics – LF
+Protection des armoiries et autres signes publics. LF
 
-232.21
+Chapitre 2
 
-Chapitre II. Armoiries et autres Signes étrangers
+Armoiries et autres Signes étrangers
+
 Art. 10
 1 Dans la mesure où la réciprocité est accordée à la Suisse pour des signes fédéraux
 
@@ -294,11 +290,12 @@ ne doit pas être interdit, même si le signe est semblable à un signe public �
 
 5
 
-232.21
-
 Propriété industrielle
 
-Chapitre III. Dispositions pénales3
+Chapitre 3
+
+Dispositions pénales3
+
 Art. 13
 1 Celui qui, intentionnellement, en violation des dispositions de la présente loi,
 emploie, contrefait ou imite des armoiries, drapeaux ou autres emblèmes, des signes
@@ -312,9 +309,7 @@ la remise d’une peine, est condamné à nouveau en vertu de la présente loi.
 3 Si une infraction à la présente loi est frappée d’une peine plus sévère par la légis-
 
 lation fédérale ou cantonale, c’est cette dernière peine qui est applicable.
-Art. 14
-Sauf prescriptions contraires de la présente loi, les dispositions générales du code
-pénal fédéral du 4 février 18534 sont applicables.
+Art. 144
 Art. 15
 1 La poursuite et le jugement des infractions à la présente loi incombent aux cantons.
 2 Sont compétents les tribunaux du lieu où l’infraction a été commise ou ceux du
@@ -323,9 +318,8 @@ domicile de l’inculpé ou d’un des inculpés, s’il y en a plusieurs.
 3 Si le lieu de commission est inconnu ou s’il se trouve à l’étranger, la compétence
 
 appartient aux tribunaux du lieu où le résultat s’est produit en Suisse.
-4 La procédure se poursuit au lieu où l’instruction pénale a été ouverte en premier
+4 …5
 
-lieu.
 Art. 16
 1 L’autorité compétente prend les mesures conservatoires nécessaires; elle peut en
 
@@ -333,29 +327,28 @@ particulier ordonner la saisie des objets portant des signes contraires à la lo
 2 La confiscation d’objets ou la suppression, aux frais du propriétaire, des signes
 
 interdits peut aussi être ordonnée en cas de non-lieu ou d’acquittement.
+3 Si le tribunal ordonne la suppression des signes interdits, les objets doivent être
 
+rendus au propriétaire, après la suppression, contre paiement de l’amende et des
+frais.
 3
 
 4
+5
 
 6
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
-[RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2
-ch. 3. RS 3 193 art. 398 al. 2 let. a]. Actuellement «les dispositions générales du CP»
-(art. 334 CP – RS 311.0).
+Abrogé par le ch. II 13 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. II 13 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
-Protection des armoiries et autres signes publics – LF
+Protection des armoiries et autres signes publics. LF
 
-232.21
-
-3 Si le tribunal ordonne la suppression des signes interdits, les objets doivent être
-rendus au propriétaire, après la suppression, contre paiement de l’amende et des
-frais.
-
-Chapitre IV.
+Chapitre 4
 Dispositions concernant les registres, dispositions transitoires et finales
 Art. 17
 1 Les raisons de commerce et les noms d’associations ou d’établissements qui sont
@@ -373,35 +366,10 @@ fédéral de justice et police peut en ordonner la radiation.
 2 Les inscriptions au registre du commerce qui sont contraires à la présente loi doi-
 
 vent être modifiées ou radiées conformément à la procédure de rectification applicable à ce registre.
-Art. 19
-1 Les raisons de commerce et les noms d’associations et d’établissements dont l’em-
-
-ploi a commencé postérieurement au 31 décembre 1928 doivent, s’ils sont contraires
-à la présente loi, être modifiés dans les cinq ans à compter de son entrée en vigueur.
-2 Les autorités préposées à la tenue des registres doivent dans ce délai radier ou faire
-
-modifier les noms et firmes enregistrés.
+Art. 196
 Art. 20
-1 Les enregistrements de marques de fabrique ou de commerce et les dépôts de des-
-
-sins ou modèles industriels effectués avant l’entrée en vigueur de la présente loi et
-qui lui sont contraires deviennent caducs à l’expiration d’un délai de cinq ans à
-compter de son entrée en vigueur, à moins que, dans l’intervalle, ils n’aient été mis
-en harmonie avec la loi. Les enregistrements de marques seront radiés par le Bureau
-fédéral de la propriété intellectuelle.
-2 Pendant le délai prévu à l’al. 1, les enregistrements de marques contraires à la loi
-
-ne doivent être ni transmis, ni renouvelés. Il en est de même de la transmission de
-dépôts de dessins et modèles ouverts ou décachetés et de la prolongation de leur
-protection.
-
-7
-
-232.21
-
-Propriété industrielle
-
-3 ...5
+1 et 2 …7
+3 …8
 
 Art. 21
 1 Dans des circonstances spéciales, le Conseil fédéral peut autoriser le maintien
@@ -415,18 +383,31 @@ un préjudice excessif. Pour une marque, le titulaire doit en outre établir que
 son prédécesseur en a fait usage depuis dix ans au moins avant l’entrée en vigueur
 de la présente loi et qu’elle est connue dans le commerce comme signe distinctif des
 produits sur lesquels elle figure.
+
+6
+7
+8
+
+Abrogé par le ch. II 13 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogés par le ch. II 13 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. 25 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+7
+
+Propriété industrielle
+
 Art. 22
 La présente loi abroge les dispositions contraires de la législation fédérale ou cantonale.
 Art. 23
 Le Conseil fédéral prend les mesures nécessaires à l’exécution de la présente loi et
 fixe la date de son entrée en vigueur.
-Date de l’entrée en vigueur: 1er février 19326
+Date de l’entrée en vigueur: 1er février 19329
 
-5
-6
+9
 
 8
 
-Abrogé par le ch. 25 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 ACF du 5 janv. 1932 (RO 48 9)
