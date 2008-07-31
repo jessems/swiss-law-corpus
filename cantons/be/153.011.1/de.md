@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/125791/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/125812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -1110,7 +1110,7 @@ Art. 80
 1 Für die mindestens drei Monate dauernde, befristete Übernahme von zusätzlichen Aufgaben kann eine
 
 einmalige oder monatliche Funktionszulage nach Massgabe der Richtwerte gemäss Artikel 81 Absatz 1
-ausgerichtet werden. [Fassung vom 27. 11. 2007]
+ausgerichtet werden. [Fassung vom 28. 11. 2007]
 2 Die Zulage wird durch die vorgesetzte Direktion oder die Staatskanzlei im Einvernehmen mit dem
 
 Personalamt festgesetzt.
@@ -2827,7 +2827,7 @@ GK Stellenbezeichnung
 27 Untersuchungsrichter(in)
 27 Ausserordentliche(r) Professor(in)
 27 Vorsteher(in) Alters- und Behindertenamt
-27 Vorsteher(in) Amt für Information
+27 Vorsteher(in) Amt für Kommunikation [Fassung vom 2. 7. 2008]
 27 Vorsteher(in) Amt für Kultur
 27 Vorsteher(in) Amt für zentrale Dienste der Erziehungsdirektion
 27 Vorsteher(in) Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005]
@@ -4093,3 +4093,5 @@ abschliessend fest, auf welche Art der Abbau zu erfolgen hat.
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 07–61 (II.), in Kraft am 1. 8. 2007
 28.11.2007 V
 BAG 08–10, in Kraft am 1. 3. 2008
+2.7.2008 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008

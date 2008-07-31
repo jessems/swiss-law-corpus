@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/125791/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/125812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -479,7 +479,7 @@ Classement des fonctions
 
 exigences et des charges de ces fonctions, ainsi que de l’évolution des salaires dans les secteurs public et
 privé.
-2 Le classement des fonctions est définie à l’annexe I.
+2 Le classement des fonctions est défini à l’annexe I.
 3 Le Conseil-exécutif institue une commission d’évaluation chargée de préparer à son intention les
 
 modifications de l’annexe.
@@ -2900,7 +2900,7 @@ CT Intitulé du poste
 27 Juge d’instruction
 27 Professeur(e) extraordinaire
 27 Chef(fe) de l’Office des personnes âgées et handicapées
-27 Chef(fe) de l’Office d’information
+27 Chef(fe) de l’Office de la communication [Teneur du 2. 7. 2008]
 27 Chef(fe) de l’Office de la culture
 27 Chef(fe) de l’Office des services centralisés de la Direction de l’instruction publique
 27 Chef(fe) de l’Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
@@ -3607,3 +3607,6 @@ ROB 07–61 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat
 CHA); en vigueur dès le 1. 8. 2007
 28.11.2007 O
 ROB 08–10; en vigueur dès le 1. 3. 2008
+2.7.2008 O
+ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 8. 2008
