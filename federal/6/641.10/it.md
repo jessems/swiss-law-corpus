@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB)"
 short: "LTB"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse di bollo
 641.10
 
 (LTB)
-del 27 giugno 1973 (Stato 1° gennaio 2008)
+del 27 giugno 1973 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 41bis capoversi 1 lettera a, 2 e 3 della Costituzione federale1;2
@@ -174,8 +174,7 @@ Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
 RS 951.31
 Abrogato dal n. I della LF del 18 mar. 2005, con effetto dal 1° gen. 2006 (RU 2005 3577;
 FF 2004 4329). Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli
-investimenti collettivi, in vigore dal 1° gen. 2007
-(RS 951.31).
+investimenti collettivi, in vigore dal 1° gen. 2007 (RS 951.31).
 RS 210
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222 227; FF 1991 IV 425 434).
@@ -212,7 +211,7 @@ diritto pubblico;20
 
 b.
 
-...21
+…21
 
 2 Alla costituzione di diritti di partecipazione giusta il capoverso 1 lettera a sono
 
@@ -229,7 +228,7 @@ svizzera economicamente liquidata o i cui attivi sono stati convertiti in
 mezzi liquidi;
 c.
 
-...23
+…23
 
 Art. 5a24
 
@@ -335,7 +334,7 @@ e.
 
 Imposte
 
-...29
+…29
 
 f.30 i versamenti suppletivi eseguiti dagli azionisti o dai soci mediante il trasferimento di riserve di crisi secondo l’articolo 12 della legge federale del 20 dicembre 198531 sulla costituzione di riserve di crisi beneficianti di sgravi
 fiscali.
@@ -357,7 +356,7 @@ Art. 7
 a.37 quanto alle azioni, buoni di partecipazione e quote sociali di società a garanzia limitata: con l’iscrizione nel registro di commercio della costituzione o
 dell’aumento dei diritti di partecipazione;
 a.bis 38 quanto ai diritti di partecipazione costituiti nella procedura d’aumento condizionale del capitale: all’atto dell’emissione;
-b.
+
 29
 30
 31
@@ -371,8 +370,6 @@ b.
 38
 
 6
-
-...39
 
 Abrogata dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 Introdotta dall’art. 24 della LF del 20 dic. 1985 sulla costituzione di riserve di crisi
@@ -393,9 +390,13 @@ Nuovo testo giusta l’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lu
 Introdotta dall’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992
 (RS 220 in fine).
 
+641.10
+
 LTB
 
-641.10
+b.
+
+…39
 
 c.
 
@@ -412,7 +413,7 @@ quanto ai versamenti suppletivi e ai trasferimenti della maggioranza dei
 diritti di partecipazione: all’atto del versamento o del trasferimento.
 
 f.40 quanto alle obbligazioni e ai titoli del mercato monetario: all’atto dell’emissione.
-2...41
+2…41
 
 III. Aliquote e calcolo della tassa
 Art. 8
@@ -435,7 +436,7 @@ quanto al trasferimento della maggioranza dei diritti di partecipazione: su la
 sostanza netta di cui dispone la società, all’atto del trasferimento, ma almeno
 sul valore nominale di tutti i diritti di partecipazione esistenti.
 
-2 ...44
+2 …44
 3 Cose e diritti sono valutati al valore venale all’atto del conferimento.
 
 Art. 9
@@ -455,11 +456,11 @@ Casi speciali
 
 a.
 
-...45
+…45
 
 b.
 
-...46
+…46
 
 Abrogata dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
 imprese (RU 1998 669; FF 1997 II 963).
@@ -482,7 +483,7 @@ c.
 
 Imposte
 
-...47
+…47
 
 d.48 quanto ai buoni di godimento emessi gratuitamente: di 3 franchi per buono
 di godimento;
@@ -514,13 +515,6 @@ c.
 per i titoli del mercato monetario: allo 0,6 per mille, calcolato in ragione di
 1/360 di questa aliquota per ogni giorno della durata contrattuale.
 
-IV. Obbligo fiscale
-Art. 10
-1 Per i diritti di partecipazione l’obbligo fiscale incombe alla società.51 In caso di
-
-trasferimento della maggioranza dei diritti di partecipazione (art. 5 cpv. 2 lett. b)
-l’alienante è responsabile solidalmente.
-
 47
 48
 49
@@ -544,7 +538,13 @@ Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 
 LTB
 
-2 ...52
+IV. Obbligo fiscale
+Art. 10
+1 Per i diritti di partecipazione l’obbligo fiscale incombe alla società.51 In caso di
+
+trasferimento della maggioranza dei diritti di partecipazione (art. 5 cpv. 2 lett. b)
+l’alienante è responsabile solidalmente.
+2 …52
 3 Per le obbligazioni e i titoli del mercato monetario l’obbligo fiscale incombe al
 
 debitore svizzero che li emette. Le banche che collaborano all’emissione sono solidalmente responsabili del pagamento della tassa.53
@@ -571,7 +571,6 @@ Art. 12
 Se, in occasione del risanamento aperto o tacito di società anonima, società in accomandita per azioni, società a garanzia limitata o società cooperativa, la riscossione
 della tassa di bollo d’emissione dovesse avere conseguenze particolarmente gravose,
 la riscossione va prorogata o la tassa condonata.
-
 51
 52
 53
@@ -668,7 +667,7 @@ LTB
 
 c.
 
-...63
+…63
 
 d.64 le società anonime, società in accomandita per azioni, società a garanzia
 limitata e società cooperative svizzere nonché gli istituti svizzeri di previdenza professionale e di previdenza vincolata che non rientrano nella definizione delle lettere a e b e i cui attivi, secondo l’ultimo bilancio, sono composti per oltre 10 milioni di franchi da documenti imponibili giusta il capoverso 2;
@@ -765,7 +764,7 @@ società a garanzia limitata e in società cooperative, buoni di partecipazione 
 quote in fondi di investimento svizzeri;
 c.
 
-...77
+…77
 
 d.
 
@@ -826,7 +825,7 @@ federale del 14 dicembre 199083 sull’imposta federale diretta, nonché nel
 caso in cui partecipazioni di almeno il 20 per cento al capitale azionario o
 sociale di altre società vengano trasferite a una società svizzera o estera del
 gruppo.
-2 ...84
+2 …84
 3 Il negoziatore professionale di titoli giusta l’articolo 13 capoverso 3 lettere a e b
 
 numero 1 è esentato dalla quota di tassa che lo concerne quando aliena titoli facenti
@@ -1378,8 +1377,7 @@ tenere regolarmente i libri di commercio e, su richiesta dell’autorità, prese
 nire informazioni.
 3 Se l’obbligo di fornire informazioni è contestato, l’Amministrazione federale delle
 
-contribuzioni prende una decisione, la quale può essere impugnata con reclamo e
-ricorso di diritto amministrativo (art. 39 e 40).
+contribuzioni prende una decisione.109
 Art. 36
 
 Informazioni di terzi
@@ -1408,19 +1406,22 @@ rgli data la possibilità di spiegarsi in merito ai fatti contestatigli.
 4 Se la controversia non può essere composta, l’Amministrazione federale delle con-
 
 tribuzioni prende una decisione.
-
 108
+109
 
 22
 
 O del 3 dic. 1973 concernente le tasse di bollo (RS 641.101).
+Nuovo testo giusta il n. II 26 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007
+5575).
 
 641.10
 
 LTB
 
 5 Le constatazioni fatte in occasione di un controllo secondo il capoverso 1 o 2 presso una banca o una cassa di risparmio ai sensi della legge federale dell’8 novembre
-1934109 su le banche e le casse di risparmio, o presso la Banca nazionale svizzera
+1934110 su le banche e le casse di risparmio, o presso la Banca nazionale svizzera
 oppure presso una centrale d’emissione di obbligazioni fondiarie possono essere
 utilizzate soltanto per l’applicazione delle tasse di bollo. Il segreto bancario va
 rispettato.
@@ -1442,10 +1443,10 @@ c.
 il contribuente o la persona responsabile in solido non paga la tassa dovuta
 secondo il rendiconto.
 
-III. Reclamo110
+III. Reclamo111
 Art. 39
 
-...111
+…112
 
 1 Le
 
@@ -1461,15 +1462,13 @@ fondato.
 indizi che la decisione impugnata non è conforme alla legge.
 5 La decisione su reclamo deve essere motivata e indicare i rimedi giuridici.
 
-Art. 39a112
-
-109
 110
+111
 
 RS 952.0
 Nuovo testo giusta il n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
-111 Abrogata dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+112 Abrogata dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
 
 23
@@ -1478,7 +1477,8 @@ con effetto dal 1° gen. 2007 (RS 173.32).
 
 Imposte
 
-Art. 40113
+Art. 39a113
+Art. 40114
 
 IV. Spese
 Art. 41
@@ -1523,19 +1523,15 @@ il debitore è in mora con il pagamento della tassa o lo è stato a più riprese
 
 e l’ufficio incaricato di riceverle. Se la richiesta di garanzie si fonda sul capoverso 1
 lettere a o b, essa vale come decreto di sequestro, di cui all’articolo 274 della legge
-federale dell’11 aprile 1889114 sulla esecuzione e sul fallimento. L’opposizione al
-decreto di sequestro non è ammessa.115
-112
+
+113
 
 Introdotto dal n. 26 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
 Abrogato dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
-113 Nuovo testo giusta il n. 26 dell’all. alla LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413).
+114 Nuovo testo giusta il n. 26 dell’all. alla LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413).
 Abrogato dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
-114 RS 281.1
-115 Nuovo testo giusta il n. 10 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
 
 24
 
@@ -1543,45 +1539,48 @@ con effetto dal 1° gen. 2007 (RS 173.32).
 
 LTB
 
+federale dell’11 aprile 1889115 sulla esecuzione e sul fallimento. L’opposizione al
+decreto di sequestro non è ammessa.116
 3 Le richieste di garanzia dell’Amministrazione federale delle contribuzioni possono
 
-essere impugnate mediante ricorso al Tribunale amministrativo federale.116
-4 Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.117
-5 ...118
+essere impugnate mediante ricorso al Tribunale amministrativo federale.117
+4 Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.118
+5 …119
 
 C. Revisione e interpretazione delle decisioni
 Art. 44
-1 Gli articoli 66 a 69 della legge federale del 20 dicembre 1968119 sulla procedura
+1 Gli articoli 66 a 69 della legge federale del 20 dicembre 1968120 sulla procedura
 
 amministrativa sono applicabili per analogia alla revisione e all’interpretazione delle
 decisioni dell’Amministrazione federale delle contribuzioni.
-2 ...120
+2 …121
 
 Capo sesto: Disposizioni penali
 A. Infrazioni
-I. Sottrazione d’imposta121
+I. Sottrazione d’imposta122
 Art. 45
 1 Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé
 
 o a un terzo, sottrae le tasse di bollo alla Confederazione od ottiene in altro modo,
 per sé o per un terzo, un profitto fiscale illecito, è, in quanto non si applichi l’articolo
-14 della legge federale del 22 marzo 1974122 sul diritto penale amministrativo,
+14 della legge federale del 22 marzo 1974123 sul diritto penale amministrativo,
 punito a titolo di sottrazione d’imposta con la multa fino a 30 000 franchi o fino al
-triplo della tassa sottratta o del profitto illecito, se tale triplo supera 30 000 franchi.123
-2 a 4 ...124
 
+115
 116
 117
-
 118
 
 119
+
 120
 121
 122
 123
-124
 
+RS 281.1
+Nuovo testo giusta il n. 10 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227 1307; FF 1991 III 1).
 Nuovo testo giusta il n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. 26 dell’all. alla LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Nuovo
@@ -1595,14 +1594,15 @@ Abrogato dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrat
 con effetto dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 RS 313.0
-Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-Abrogati dal n. 8 dell’all. al DPA (RS 313.0).
 
 25
 
 641.10
 
 Imposte
+
+triplo della tassa sottratta o del profitto illecito, se tale triplo supera 30 000 franchi.124
+2 a 4 …125
 
 II. Messa in pericolo della tassa
 Art. 46
@@ -1621,7 +1621,7 @@ fornisce dati falsi o tace fatti rilevanti in una notifica, in una distinta o in
 rendiconto, in un’istanza di esenzione, di rimborso, di proroga della riscossione o di condono di tasse, o presenta a tale occasione documenti inesatti su
 fatti rilevanti;
 
-c.125 fornisce informazioni inesatte come contribuente o terza persona tenuta a
+c.126 fornisce informazioni inesatte come contribuente o terza persona tenuta a
 dare informazioni;
 d.
 
@@ -1639,21 +1639,25 @@ si dichiara, contrariamente alla verità, negoziatore di titoli o omette di revo
 titoli
 
 è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16
-della legge federale del 22 marzo 1974126 sul diritto penale amministrativo, con la
-multa fino a 20 000 franchi.127
+della legge federale del 22 marzo 1974127 sul diritto penale amministrativo, con la
+multa fino a 20 000 franchi.128
 2 È riservata l’azione penale conformemente all’articolo 285 del Codice penale sviz-
 
-zero128, quando trattasi di un’infrazione nel senso del capoverso 1 lettera e.
+zero129, quando trattasi di un’infrazione nel senso del capoverso 1 lettera e.
 
+124
 125
 126
 127
+128
 
+Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+Abrogati dal n. 8 dell’all. al DPA (RS 313.0).
 Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 RS 313.0
 Nuovo testo dell’ultimo comma giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975
 (RS 313.0).
-128 RS 311.0
+129 RS 311.0
 
 26
 
@@ -1672,24 +1676,24 @@ notificatagli con la comminatoria della pena contemplata nel presente articolo,
 2 È punito anche chi agisce per negligenza.
 
 IV. Disposizioni generali
-Art. 48 e 49129
+Art. 48 e 49130
 
-B. Rapporto con la legge federale sul diritto penale amministrativo130
+B. Rapporto con la legge federale sul diritto penale amministrativo131
 Art. 50
-1 La legge federale del 22 marzo 1974131 sul diritto penale amministrativo è applicabile; l’autorità amministrativa incaricata del procedimento e del giudizio a tenore
-di quella legge è l’Amministrazione federale delle contribuzioni.132
-2 ...133
+1 La legge federale del 22 marzo 1974132 sul diritto penale amministrativo è applicabile; l’autorità amministrativa incaricata del procedimento e del giudizio a tenore
+di quella legge è l’Amministrazione federale delle contribuzioni.133
+2 …134
 
 Capo settimo: Disposizioni finali e transitorie
 I. Computo delle tasse d’emissione pagate
-Art. 51134
+Art. 51135
 
-129
 130
 131
 132
 133
 134
+135
 
 Abrogati dal n. 8 dell’all. al DPA (RS 313.0).
 Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
@@ -1707,12 +1711,12 @@ Imposte
 
 II. Modificazione della legge federale su l’imposta preventiva
 Art. 52
-La legge federale del 13 ottobre 1965135 su l’imposta preventiva è modificata come
+La legge federale del 13 ottobre 1965136 su l’imposta preventiva è modificata come
 segue:
 Art. 59
-...
+…
 Art. 60 tit. marg. e cpv. 1
-...
+…
 
 III. Abrogazione del diritto anteriore
 Art. 53
@@ -1720,16 +1724,16 @@ Art. 53
 
 a.
 
-la legge federale del 4 ottobre 1917136 sulle tasse di bollo;
+la legge federale del 4 ottobre 1917137 sulle tasse di bollo;
 
 b.
 
-la legge federale del 15 febbraio 1921137 concernente il condono della tassa
+la legge federale del 15 febbraio 1921138 concernente il condono della tassa
 di bollo e la proroga alla riscossione della tassa;
 
 c.
 
-la legge federale del 24 giugno 1937138 che completa e modifica la legislazione federale sulle tassa di bollo.
+la legge federale del 24 giugno 1937139 che completa e modifica la legislazione federale sulle tassa di bollo.
 
 2 Le disposizioni abrogate rimangono applicabili, anche dopo l’entrata in vigore
 
@@ -1739,10 +1743,10 @@ IV. Esecuzione
 Art. 54
 Il Consiglio federale emana le disposizioni di esecuzione.
 
-135
 136
 137
 138
+139
 
 28
 
@@ -1758,11 +1762,11 @@ LTB
 V. Entrata in vigore
 Art. 55
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
-Data dell’entrata in vigore: 1° luglio 1974139
-Art. 21 a 26: 1° gennaio 1975140
+Data dell’entrata in vigore: 1° luglio 1974140
+Art. 21 a 26: 1° gennaio 1975141
 
-139
 140
+141
 
 DCF del 30 ott. 1973 (RU 1974 32).
 DCF del 30 ott. 1973 (RU 1974 32).

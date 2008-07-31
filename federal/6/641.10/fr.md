@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Loi fédérale du 27 juin 1973 sur les droits de timbre (LT)"
 short: "LT"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les droits de timbre
 641.10
 
 (LT)
-du 27 juin 1973 (Etat le 1er janvier 2008)
+du 27 juin 1973 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 41bis, al. 1, let. a, et al. 2 et 3, de la constitution1,2
@@ -219,7 +219,7 @@ bénéfice net ou au résultat de la liquidation;
 
 b.
 
-...22
+…22
 
 2 Sont assimilés à la création de droits de participation, au sens de l’al. 1, let. a:
 
@@ -244,7 +244,7 @@ c.
 
 4
 
-...24
+…24
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222 227; FF 1991 IV 481 505).
@@ -335,7 +335,7 @@ société prouve qu’elle a payé le droit d’émission sur ces agios et verse
 
 e.
 
-...30
+…30
 
 f.31
 
@@ -403,7 +403,7 @@ création ou de l’augmentation des droits de participation;
 a.bis39 pour les droits de participation créés sous forme d’augmentation conditionnelle: lors de leur émission;
 b.
 
-...40
+…40
 
 c.
 
@@ -420,7 +420,7 @@ pour les versements supplémentaires et pour le transfert de la majorité des
 droits de participation: lors du versement ou du transfert;
 
 f.41 pour les obligations et les papiers monétaires: lors de leur émission;
-2 ...42
+2 …42
 
 III. Taux et base de calcul du droit
 Art. 8
@@ -474,7 +474,7 @@ pour le transfert de la majorité des droits de participation: sur la fortune ne
 de la société lors du transfert, mais au moins sur la valeur nominale de tous
 les droits de participation existants.
 
-2 ...45
+2 …45
 3 Les choses et les droits doivent être estimés à leur valeur vénale au moment de
 
 l’apport.
@@ -486,15 +486,15 @@ Cas spéciaux
 
 a.
 
-...46
+…46
 
 b.
 
-...47
+…47
 
 c.
 
-...48
+…48
 
 d.49
 
@@ -534,7 +534,7 @@ Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
 Nouvelle teneur selon l’art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis
 le 1er juillet 1992 (RS 220 in fine).
 Introduite par le ch. 6 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RS 221.301).
-Nouvelle teneur selon le ch. 6 de l'annexe à la LF du 16 déc. 2005 (Droit de la société
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 16 déc. 2005 (Droit de la société
 à responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
@@ -566,7 +566,7 @@ Art. 10
 1 Pour les droits de participation l’obligation fiscale incombe à la société52. En cas
 de transfert de la majorité des droits de participation (art. 5, al. 2, let. b), l’aliénateur
 est responsable solidairement.
-2 ...53
+2 …53
 3 Pour les obligations et les papiers monétaires, l’obligation fiscale incombe au débi-
 
 teur domicilié en Suisse qui émet les titres. Les banques qui ont coopéré à l’émission
@@ -693,7 +693,7 @@ dans l’achat et la vente de documents imposables (intermédiaires);
 
 c.
 
-...64
+…64
 
 d.65 les sociétés anonymes, les sociétés en commandites par actions, les sociétés
 à responsabilité limitée et les sociétés coopératives suisses ainsi que les institutions suisses de prévoyance professionnelle et de prévoyance liée qui ne
@@ -827,7 +827,7 @@ de bons de participation et de parts de placements collectifs au sens de la
 LPCC;
 c.
 
-...78
+…78
 
 d.
 
@@ -850,7 +850,7 @@ particulier d’une fusion, d’une scission ou d’une transformation, est effe
 par l’entreprise qui est reprise, qui se scinde ou qui se transforme au profit
 de la société reprenante ou transformée;
 j.83 l’acquisition ou l’aliénation de documents imposables en cas de restructurations au sens des art. 61, al. 3, et 64, al. 1bis, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct84 ainsi qu’en cas de transfert de participations d’au moins 20 % du capital-actions ou du capital social d’autres sociétés à une société suisse ou étrangère du groupe.
-2 ...85
+2 …85
 
 77
 78
@@ -1432,7 +1432,7 @@ a.
 remplir complètement et exactement les relevés et déclarations d’impôt,
 ainsi que les questionnaires;
 
-Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
+Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
 offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
 111 O du 3 déc. 1973 sur les droits de timbre (RS 641.101).
@@ -1453,8 +1453,7 @@ pièces justificatives et autres documents.
 renseignements.
 3 Si l’obligation de donner des renseignements est contestée, l’Administration fédé-
 
-rale des contributions rend une décision qui peut être attaquée par la voie de la
-réclamation et du recours de droit administratif (art. 39 et 40).
+rale des contributions rend une décision.112
 Art. 36
 
 Renseignements de tiers
@@ -1486,13 +1485,16 @@ une décision.
 5 Les constatations faites à l’occasion d’un contrôle selon l’al. 1 ou 2 auprès d’une
 
 banque ou caisse d’épargne au sens de la loi fédérale du 8 novembre 1934 sur les
-banques et les caisses d’épargne112, auprès de la Banque nationale suisse ou auprès
+banques et les caisses d’épargne113, auprès de la Banque nationale suisse ou auprès
 d’une centrale des lettres de gage ne doivent être utilisées que pour l’application des
 droits de timbre. Le secret bancaire doit être respecté.
 
 112
 
-RS 952.0
+Nouvelle teneur selon le ch. II 26 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+113 RS 952.0
 
 23
 
@@ -1517,10 +1519,10 @@ c.
 lorsque le contribuable ou la personne solidairement responsable ne paie pas
 le droit dû selon le relevé.
 
-III. Réclamation113
+III. Réclamation114
 Art. 39
 
-...114
+…115
 
 1 Les décisions de l’Administration fédérale des contributions peuvent faire l’objet
 
@@ -1535,19 +1537,19 @@ tions revoit sa décision sans être liée par les conclusions présentées.
 s’il y a des indices que la décision attaquée n’est pas conforme à la loi.
 5 La décision sur réclamation doit être motivée et indiquer la voie de recours.
 
-Art. 39a115
-Art. 40116
+Art. 39a116
+Art. 40117
 
-113
+114
 
 Nouvelle teneur selon le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-114 Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+115 Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-115 Introduit par le ch. 26 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+116 Introduit par le ch. 26 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
 Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-116 Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+117 Abrogé par le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 24
@@ -1599,19 +1601,19 @@ lorsque le débiteur du droit est en demeure ou qu’il a été en demeure à pl
 
 garantir, ainsi que l’office qui reçoit les sûretés. Si la demande de sûretés se fonde
 sur le l’al. 1, let. a ou b, elle vaut ordonnance de séquestre au sens de l’art. 274 de la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite117; l’opposition
-à l’ordonnance de séquestre est exclue.118
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite118; l’opposition
+à l’ordonnance de séquestre est exclue.119
 3 Les demandes de sûretés de l’Administration fédérale des contributions peuvent
 
-faire l’objet d’un recours devant le Tribunal administratif fédéral.119
+faire l’objet d’un recours devant le Tribunal administratif fédéral.120
 
-117
 118
+119
 
 RS 281.1
 Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis
 le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-119 Nouvelle teneur selon le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+120 Nouvelle teneur selon le ch. 51 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 25
@@ -1620,40 +1622,40 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Impôts
 
-4 Le recours contre les demandes de sûretés n’a pas d’effet suspensif.120
-5 ...121
+4 Le recours contre les demandes de sûretés n’a pas d’effet suspensif.121
+5 …122
 
 C. Révision et interprétation de décisions
 Art. 44
 1 Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procédure adminis-
 
-trative122 sont applicables par analogie à la révision et à l’interprétation des décisions de l’Administration fédérale des contributions.
-2 ...123
+trative123 sont applicables par analogie à la révision et à l’interprétation des décisions de l’Administration fédérale des contributions.
+2 …124
 
 Chapitre 6 Dispositions pénales
 A. Infractions
-I. Soustraction d’impôt124
+I. Soustraction d’impôt125
 Art. 45
 1 Celui qui, intentionnellement ou par négligence, à son propre avantage ou à celui
 
 d’un tiers, soustrait des droits de timbre à la Confédération ou obtient d’une autre
 manière, pour lui-même ou pour un tiers, un avantage fiscal illicite, encourt pour
 soustraction d’impôt, si la disposition pénale de l’art. 14 de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif125 n’est pas applicable, une amende
+22 mars 1974 sur le droit pénal administratif126 n’est pas applicable, une amende
 pouvant aller jusqu’à 30 000 francs ou jusqu’au triple du droit soustrait ou de
-l’avantage illicite, si ce triple dépasse 30 000 francs.126
-2 à 4 ...127
-
-120
+l’avantage illicite, si ce triple dépasse 30 000 francs.127
+2 à 4 …128
 
 121
 
 122
+
 123
 124
 125
 126
 127
+128
 
 26
 
@@ -1694,7 +1696,7 @@ en donnant des indications inexactes ou en celant des faits importants dans
 une déclaration, un état ou relevé, dans une demande d’exonération, de restitution, de sursis à la perception ou de remise de droits, ou en présentant des
 pièces justificatives inexactes à l’appui de faits importants;
 
-c.128 en donnant des renseignements inexacts en qualité de contribuable ou de
+c.129 en donnant des renseignements inexacts en qualité de contribuable ou de
 tiers astreint à donner des renseignements;
 d.
 
@@ -1712,11 +1714,11 @@ en déclarant, contrairement à la vérité, qu’il est un commerçant de titre
 en omettant de retirer sa déclaration après avoir été radié du registre des
 commerçants de titres,
 encourt une amende pouvant aller jusqu’à 20 000 francs, si l’une des dispositions pénales des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif129 n’est pas applicable.130
+pénal administratif130 n’est pas applicable.131
 
 2 Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. e, la poursuite pénale selon
 
-l’art. 285 du code pénal suisse131 est réservée.
+l’art. 285 du code pénal suisse132 est réservée.
 
 III. Inobservation de prescriptions d’ordre
 Art. 47
@@ -1724,14 +1726,14 @@ Art. 47
 
 ticulière,
 
-128
+129
 
 Nouvelle teneur selon le ch. 8 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
-129 RS 313.0
-130 Nouvelle teneur de la dernière phrase selon le ch. 8 de l’annexe au DPA, en vigueur
+130 RS 313.0
+131 Nouvelle teneur de la dernière phrase selon le ch. 8 de l’annexe au DPA, en vigueur
 depuis le 1er janv. 1975 (RS 313.0).
-131 RS 311.0
+132 RS 311.0
 
 27
 
@@ -1746,25 +1748,25 @@ encourt une amende pouvant aller jusqu’à 5000 francs.
 2 Est aussi punissable celui qui aura agi par négligence.
 
 IV. Dispositions générales
-Art. 48 et 49132
+Art. 48 et 49133
 
-B. Relation avec la loi sur le droit pénal administratif133
+B. Relation avec la loi sur le droit pénal administratif134
 Art. 50
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif134 est applicable;
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif135 est applicable;
 l’Administration fédérale des contributions est l’autorité administrative compétente
-pour poursuivre et juger.135
-2 ...136
+pour poursuivre et juger.136
+2 …137
 
 Chapitre 7 Dispositions finales et transitoires
 I. Imputation des droits d’émission acquittés
-Art. 51137
+Art. 51138
 
-132
 133
 134
 135
 136
 137
+138
 
 28
 
@@ -1784,12 +1786,12 @@ LT
 
 II. Modification de la loi sur l’impôt anticipé
 Art. 52
-La loi fédérale du 13 octobre 1965 sur l’impôt anticipé138 est modifiée comme il
+La loi fédérale du 13 octobre 1965 sur l’impôt anticipé139 est modifiée comme il
 suit:
 Art. 59
-...
+…
 Art. 60, tit. marginal et al. 1
-...
+…
 
 III. Abrogation du droit ancien
 Art. 53
@@ -1797,17 +1799,17 @@ Art. 53
 
 a.
 
-la loi fédérale du 4 octobre 1917 sur les droits de timbre139;
+la loi fédérale du 4 octobre 1917 sur les droits de timbre140;
 
 b.
 
 la loi fédérale du 15 février 1921 concernant la remise de droits de timbre et
-le sursis à leur perception140;
+le sursis à leur perception141;
 
 c.
 
 la loi fédérale du 24 juin 1937 complétant et modifiant la législation fédérale
-sur les droits de timbre141.
+sur les droits de timbre142.
 
 2 Les dispositions qui ont cessé d’être en vigueur restent applicables, même après
 
@@ -1818,10 +1820,10 @@ IV. Exécution
 Art. 54
 Le Conseil fédéral édicte les dispositions d’exécution nécessaires.
 
-138
 139
 140
 141
+142
 
 RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [RS 6 103; RO 1966 385 art. 68 ch. I]
@@ -1835,11 +1837,11 @@ RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
 V. Entrée en vigueur
 Art. 55
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-Date de l’entrée en vigueur: 1er juillet 1974142
-Art. 21 à 26: 1er janvier 1975143
+Date de l’entrée en vigueur: 1er juillet 1974143
+Art. 21 à 26: 1er janvier 1975144
 
-142
 143
+144
 
 30
 
