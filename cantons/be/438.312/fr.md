@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/113186/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/113190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ préparation professionnelle,
 
 b
 
-d’une école de maturité, d’une école de maturité professionnelle ou d’une école de maturité
-spécialisée avec ou sans maturité spécialisée,
+d’un gymnase, d’une école de maturité professionnelle ou d’une école de culture générale,
+[Teneur du 7. 11. 2007]
 
 c
 
@@ -107,6 +107,11 @@ l’octroi de subsides ou non.
 2 N’est pas prise en compte la période de formation précédant un changement de formation si celui-ci est
 
 intervenu pour des raisons de santé qu’il convient de justifier par une expertise médicale.
+3 Pour la fréquentation d’années scolaires de préparation professionnelle ou de préapprentissage
+
+conformément à l’article 1, alinéa 1, lettre a, le montant des bourses est limité à 3000 francs par an.
+[Introduit le 14. 5. 2008]
+
 4. Conditions d’octroi des prêts
 Art. 9
 Majorité
@@ -126,6 +131,7 @@ l’instruction publique (SSF).
 la bénéficiaire.
 Art. 12
 Remboursement et paiement des intérêts
+
 1 En règle générale, les prêts sont exempts d'intérêts et non remboursables pendant la durée ordinaire de
 
 la formation.
@@ -173,9 +179,10 @@ Revenus
 2000 sur les impôts (LI) [RSB 661.11].
 2 Est pris en compte dans le calcul du budget de la famille le total des revenus déterminants pour la
 
-taxation fiscale entrée en force. Les revenus pris en compte sont établis sur la base de la taxation fiscale
-entrée en force de l’année précédant l’année de formation pour le calcul des impôts cantonaux et
-communaux.
+taxation fiscale entrée en force. Les prestations complémentaires sont ajoutées au total des revenus dans
+la mesure où elles ne servent pas à couvrir des frais de maladie ou d’invalidité. Les revenus pris en
+compte sont établis en fonction de la taxation fiscale entrée en force de l’année précédant l’année de
+formation, qui sert de base au calcul des impôts cantonaux et communaux. [Teneur du 14. 5. 2008]
 3 Si la taxation fiscale déterminante n’est pas entrée en force, les revenus pris en compte sont établis sur
 
 la base de la taxation provisoire ou de la dernière taxation entrée en force.
@@ -183,16 +190,37 @@ la base de la taxation provisoire ou de la dernière taxation entrée en force.
 5 Sur présentation de la taxation fiscale entrée en force et déterminante pour l’année de formation, le droit
 
 aux subsides et le montant du subside sont réexaminés et la décision est adaptée.
-6 Toute valeur locative d’immeuble affecté à l’usage personnel ainsi que les contributions d’entretien
+6 Sont déduites du montant total des revenus [Teneur du 14. 5. 2008]
 
-destinées à la personne en formation sont déduites du montant total des revenus.
+a
+
+toute valeur locative d’immeuble affecté à l’usage personnel,
+
+b
+
+les contributions d’entretien destinées à la personne en formation,
+
+c
+
+les cotisations versées par des personnes exerçant une activité lucrative indépendante à des
+institutions de prévoyance professionnelle (2e pilier), dans la mesure où ces cotisations ne sont
+pas contenues dans le compte de résultat,
+
+d
+
+les contributions versées par des personnes exerçant une activité lucrative indépendante en vue
+de l’acquisition de droits à des prestations dans les formes reconnues de la prévoyance
+individuelle liée (pilier 3a), dans la mesure où ces contributions dépassent huit pour cent du
+plafond fixé à l’article 8, alinéa 1 LPP [RS 831.40].
+
 Art. 16
 Fortune
 1 Les revenus pris en compte dans le budget de la famille sont majorés de quinze pour cent de la fortune
 
-imposable conformément à la taxation fiscale entrée en force précédant l’année de formation pour le calcul
-des impôts cantonaux et communaux.
-
+imposable conformément à la taxation fiscale entrée en force de l’année précédant l’année de formation,
+qui sert de base au calcul des impôts cantonaux et communaux. La franchise sur la fortune imposable
+mentionnée en annexe est octroyée aux personnes exerçant une activité lucrative indépendante. [Teneur
+du 14. 5. 2008]
 2 En l’absence de taxation fiscale entrée en force, il est procédé conformément à l’article 15, alinéas 3 à
 
 5.
@@ -219,13 +247,19 @@ Les frais médicaux de base sont calculés à partir des primes de l’assurance
 (assurance de base), des frais de contrôles dentaires annuels et d’hygiène dentaire ainsi que des frais de
 traitement dentaire dans la limite des montants forfaitaires définis en annexe. La réduction des primes
 d’assurancemaladie est prise en compte de manière appropriée.
-Art. 21
-Supplément d’intégration
-Le supplément d’intégration est calculé à partir du montant forfaitaire mentionné en annexe. Il est octroyé
-dans le budget de la famille pour chaque personne qui suit une formation reconnue.
+Art. 21 [Teneur du 14. 5. 2008]
+Supplément d’intégration et franchise sur les revenus [Teneur du 14. 5. 2008]
+1 Le supplément d’intégration est calculé à partir du montant forfaitaire mentionné en annexe. Il est
+
+octroyé dans le budget de la famille pour chaque personne qui suit une formation reconnue.
+2 La franchise sur le revenu est octroyée en fonction du montant forfaitaire mentionné en annexe.
+3 Le supplément d’intégration et la franchise sur les revenus ne peuvent pas dépasser 12 000 francs par
+
+an et par ménage.
 Art. 22
 Frais circonstanciels
 1 Sont pris en compte à titre de frais circonstanciels les impôts dus et les frais professionnels.
+
 2 Sont considérés comme des frais professionnels reconnus les frais de déplacement fiscalement
 
 reconnus entre le domicile et le lieu de travail ainsi que les frais supplémentaires nécessaires pour les
@@ -265,6 +299,9 @@ travail de droit privé ou public, y compris les revenus accessoires, les presta
 contributions d’entretien fixées par décision judiciaire ou les contributions fondées sur un contrat
 d’entretien approuvé, les rentes de tous types, les prestations complémentaires ainsi que les contributions
 de communes ou d’autres institutions.
+3 La franchise mentionnée en annexe est octroyée aux personnes en formation du degré tertiaire sur le
+
+revenu provenant d’une activité lucrative réalisé durant l’année de formation. [Introduit le 14. 5. 2008]
 Art. 27
 Fortune
 1 Dans le budget personnel, quinze pour cent de la fortune imposable conformément à la taxation fiscale
@@ -283,17 +320,14 @@ facturés par les établissements de formation publics.
 2 Ne sont pas prises en compte les dépenses liées aux cours facultatifs, à la location ou à l’achat d’outils,
 
 d’instruments ou d’appareils de toute nature ainsi qu’à toute autre acquisition.
+
 3 Les frais de formation donnant droit à une bourse ne peuvent dépasser les montants définis en annexe.
 
 Si les frais de formation réels sont inférieurs, ce sont eux qui sont pris en compte.
-Art. 29
+Art. 29 [Teneur du 14. 5. 2008]
 Frais d’entretien des personnes en formation qui vivent chez leurs parents
-1 1 La part du découvert du budget de la famille définie à l’article 24 est prise en compte à titre de frais
-
+La part du découvert du budget de la famille définie à l’article 24 est prise en compte à titre de frais
 d’entretien dans le budget des personnes en formation qui vivent dans le ménage de leurs parents.
-2 Seuls les frais de formation reconnus sont pris en compte pour les années scolaires de préparation
-
-professionnelle et les préapprentissages.
 Art. 30
 Personnes en formation gérant un ménage individuel
 1 Les frais découlant de la gestion d’un ménage individuel ne sont pris en compte que lorsque la personne
@@ -306,13 +340,17 @@ personne en formation ou son conjoint ou sa conjointe.
 Art. 31
 Frais d’entretien des personnes gérant un ménage individuel
 Les frais d’entretien à prendre en compte pour les personnes gérant un ménage individuel sont régis par
-
 les articles 18 à 20 et conformément aux montants maximaux définis en annexe.
-Art. 32
+Art. 32 [Teneur du 14. 5. 2008]
 Part individuelle
-Si le budget personnel de la personne en formation mariée ou en partenariat enregistré se solde par un
+1 Si le budget personnel de la personne en formation mariée ou en partenariat enregistré se solde par un
+
 découvert, celui-ci est divisé par le nombre de personnes prises en compte dans le budget personnel (part
 individuelle).
+2 Les personnes menant de fait une vie de couple sont considérées comme des personnes en formation
+
+mariées si la vie de couple dure depuis au moins deux ans ou si au moins un enfant commun aux deux
+personnes du couple vit dans le ménage.
 Art. 33
 Frais circonstanciels
 1 Les frais circonstanciels sont calculés à partir des dépenses nécessaires pour les déplacements entre le
@@ -345,6 +383,7 @@ l’octroi d’un prêt constituerait une rigueur excesssive.
 
 ordinaires et sur demande spéciale.
 7. Procédure de demande
+
 Art. 35
 Demande
 Quiconque souhaite demander l’octroi d’un subside de formation doit remettre pour chaque année de
@@ -371,7 +410,6 @@ communiquer conformément à la vérité tout élément pertinent pour l’exame
 le versement d’un subside de formation et de fournir les justificatifs nécessaires.
 Art. 38
 Fixation des subsides
-
 1 Le montant des subsides octroyés pour une année de formation reste en principe inchangé. L’article 19,
 
 alinéa 1 LSF est réservé.
@@ -403,6 +441,7 @@ Abandon et interruption de la formation
 remboursées, pour autant que cela ne soit pas dû à des raisons de santé impérieuses ou si la formation ne
 peut être poursuivie en raison de dispositions régissant la promotion.
 2 Les semestres de congé autorisés ne sont pas considérés comme une interruption de formation.
+
 3 La demande de remboursement porte sur les bourses perçues depuis l’obtention du dernier diplôme
 
 intermédiaire (certificat intermédiaire, points ECTS acquis).
@@ -426,7 +465,6 @@ Art. 45
 Suppression de la commission spéciale
 La commission spéciale chargée d’examiner les voies et établissements de formation pouvant donner
 droit à l’obtention de subsides est supprimée au 31 juillet 2006.
-
 Art. 46
 Abrogation d’un acte législatif
 L’ordonnance du 6 juillet 1988 concernant l’octroi de subsides de formation (ordonnance sur les bourses)
@@ -452,6 +490,7 @@ Abrogation d’un règlement
 Le règlement du Fonds pour les cas de rigueur (financement spécial) du 7 novembre 1990 est abrogé.
 Art. 49
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er août 2006.
 Berne, 5 avril 2006
 Au nom du Conseil-exécutif,
@@ -498,7 +537,6 @@ par personne supplémentaire
 CHF 3 228.–
 
 2. Frais de logement (budget de la famille)
-
 Taille du ménage
 
 par année
@@ -523,10 +561,10 @@ CHF 16 416.–
 
 CHF 21 144.–
 
-3. Supplément d’intégration (budget de la famille)
+3. Supplément d’intégration (budget de la famille) [Teneur du 14. 5. 2008]
 Par personne en formation et par année
 
-CHF 1 200.–
+CHF 2 400.–
 
 4. Frais de formation (budget personnel)
 Degré de formation
@@ -574,6 +612,7 @@ CHF 21 144.–
 2006]
 
 7. Frais médicaux de base (budget de la famille et budget personnel)
+
 par année
 Adultes (à partir de 26 ans)
 
@@ -587,9 +626,28 @@ Enfants (0–18 ans)
 
 CHF 1 100.–
 
+8. Franchise sur les revenus (budget de la famille) [Introduit le 14. 5. 2008]
+Par famille et par année
+
+CHF 4 800.–
+
+9. Franchise sur la fortune (budget de la famille) [Introduit le 14. 5. 2008]
+Franchise sur la fortune imposable pour les
+personnes exerçant une activité lucrative
+indépendante
+
+CHF 30 000.–
+
+10. Franchise sur le revenu provenant d’une activité lucrative (budget personnel) [Introduit le 14. 5. 2008]
+Pour les étudiants et étudiantes du degré tertiaire, CHF 4 800.–
+par année
 Appendice
 5.4.2006 O
 ROB 06–44; en vigueur dès le 1. 8. 2006
-Modification
+Modifications
 6.9.2006 O
 ROB 06–86; en vigueur dès le 25. 9. 2006
+7.11.2007 O
+ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
+14.5.2008 O
+ROB 08–61; en vigueur dès le 1. 8. 2008

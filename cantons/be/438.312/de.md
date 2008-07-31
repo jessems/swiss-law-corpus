@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/113186/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/113190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ eines berufsvorbereitenden Schuljahrs oder einer Vorlehre an einer Berufsvorbere
 
 b
 
-einer Maturitätsschule, einer Berufsmaturitätsschule oder einer Fachmittelschule mit oder ohne
-Fachmaturität,
+b eines Gymnasiums, einer Berufsmaturitätsschule oder einer Fachmittelschule, [Fassung vom 7.
+11. 2007]
 
 c
 
@@ -105,6 +105,9 @@ worden sind oder nicht.
 2 Nicht angerechnet wird die Ausbildungszeit vor einem Ausbildungswechsel, wenn er aus
 
 gesundheitlichen Gründen erfolgt, die durch ein ärztliches Gutachten zu belegen sind.
+3 Für den Besuch von berufsvorbereitenden Schuljahren oder Vorlehren gemäss Artikel 1 Absatz 1
+
+Buchstabe a ist der Stipendienbeitrag auf 3000 Franken pro Jahr beschränkt. [Eingefügt am 14. 5. 2008]
 4. Darlehensbedingungen
 Art. 9
 Volljährigkeit
@@ -126,10 +129,10 @@ Rückzahlung und Verzinsung
 1 Darlehen sind in der Regel während des ordentlichen Besuchs der Ausbildung zins- und
 
 rückzahlungsfrei.
+
 2 Das Darlehen ist ab Beginn der Rückzahlungs- und Zinspflicht in gleichmässigen, jährlichen Raten
 
 innert spätestens zehn Jahren vollständig zurückzuzahlen.
-
 3 Die Darlehensnehmerin oder der Darlehensnehmer hat das Darlehen ab dem 1. Januar des zweiten
 
 Jahres, das dem Abschluss der Ausbildung folgt, zurückzuzahlen und zu verzinsen. In begründeten Fällen
@@ -172,9 +175,10 @@ Einkommen
 Mai 2000 (StG [BSG 611.11]).
 2 Als anrechenbares Einkommen wird im Familienbudget das Total der für die rechtskräftige
 
-Steuerveranlagung massgeblichen Einkünfte eingesetzt. Es wird auf die dem Ausbildungsjahr
-vorangehenden, rechtskräftigen Steuerveranlagung für die Berechnung der Kantons- und
-Gemeindesteuern abgestellt.
+Steuerveranlagung massgeblichen Einkünfte eingesetzt. Ergänzungsleistungen werden zum Total der
+Einkünfte hinzugerechnet, sofern diese nicht zur Deckung von Krankheits- und Behinderungskosten
+dienen. Es wird auf die dem Ausbildungsjahr vorangehende, rechtskräftige Steuerveranlagung für die
+Berechnung der Kantons- und Gemeindesteuern abgestellt. [Fassung vom 14. 5. 2008]
 3 Ist die massgebliche Steuerveranlagung nicht rechtskräftig, wird auf die provisorische oder die letzte,
 
 rechtskräftige Steuerveranlagung abgestellt.
@@ -182,15 +186,34 @@ rechtskräftige Steuerveranlagung abgestellt.
 5 Bei Vorlage der für das Ausbildungsjahr massgeblichen rechtskräftigen Steuerveranlagung werden
 
 Berechtigung und Höhe des bewilligten Beitrags überprüft und die Beitragsverfügung angepasst.
-6 Vom Total der Einkünfte werden ein allfällig darin enthaltener Eigenmietwert sowie Unterhaltsbeiträge,
+6 Vom Total der Einkünfte werden abgezogen [Fassung vom 14. 5. 2008]
 
-die für die in Ausbildung stehende Person bestimmt sind, abgezogen.
+a
+
+ein allfällig darin enthaltener Eigenmietwert
+
+b
+
+Unterhaltsbeiträge, die für die in Ausbildung stehende Person bestimmt sind
+
+c
+
+Beiträge von Selbständigerwerbenden an Einrichtungen der beruflichen Vorsorge (2. Säule),
+soweit diese Beiträge nicht in der Erfolgsrechnung enthalten sind
+
+d
+
+Beiträge von Selbständigerwerbenden zum Erwerb von Ansprüchen aus anerkannten Formen
+der gebundenen Selbstvorsorge (Säule 3a), soweit sie 8 Prozent des oberen Grenzbetrags nach
+Artikel 8 Absatz 1 BVG [SR 831.40] überschreiten.
+
 Art. 16
 Vermögen
 1 Im Familienbudget werden 15 Prozent des steuerbaren Vermögens gemäss der dem Ausbildungsjahr
 
 vorangehenden, rechtskräftigen Steuerveranlagung für die Berechnung der Kantons- und
-Gemeindesteuern zu den Einkünften hinzugerechnet.
+Gemeindesteuern zu den Einkünften hinzugerechnet. Bei Selbständigerwerbenden wird auf dem
+steuerbaren Vermögen der im Anhang aufgeführte Freibetrag gewährt. [Fassung vom 14. 5. 2008]
 2 Liegt keine rechtskräftige Steuerveranlagung vor, wird gemäss Artikel 15 Absätze 3 bis 5 vorgegangen.
 
 Art. 17
@@ -216,10 +239,15 @@ Als medizinische Grundversorgungskosten werden die Prämien der obligatorischen
 Krankenpflegeversicherung (Grundversicherung) und die Kosten jährlicher Zahnkontrollen und
 Dentalhygiene sowie Zahnbehandlungskosten im Rahmen der im Anhang aufgeführten Pauschalen
 angerechnet. Die Krankenkassen-Prämienverbilligung wird dabei angemessen berücksichtigt.
-Art. 21
-Integrationszulage
-Als Integrationszulage wird der im Anhang aufgeführte Pauschalbetrag angerechnet. Die Zulage wird im
+Art. 21 [Fassung vom 14. 5. 2008]
+Integrationszulage und Einkommensfreibetrag
+1 Als Integrationszulage wird der im Anhang aufgeführte Pauschalbetrag angerechnet. Die Zulage wird im
+
 Familienbudget pro Person, die in einer anerkannten Ausbildung steht, gewährt.
+2 Als Einkommensfreibetrag wird der im Anhang aufgeführte Pauschalbetrag gewährt.
+3 Integrationszulage und Einkommensfreibetrag dürfen pro Haushalt 12'000 Franken pro Jahr nicht
+
+übersteigen.
 Art. 22
 Situationsbedingte Kosten
 1 Als situationsbedingte Kosten werden die zu bezahlenden Steuern und die Berufskosten angerechnet.
@@ -245,7 +273,6 @@ Fehlbetrag durch die Anzahl der im Familienbudget berücksichtigten Personen get
 5.3 Persönliches Budget
 Art. 25
 Budget
-
 Im persönlichen Budget werden die Verhältnisse der oder des Auszubildenden, der Ehegattin oder des
 Ehegatten, der gemeinsamen Kinder und der eingetragenen Partnerin oder des eingetragenen Partners
 erfasst.
@@ -260,6 +287,9 @@ oder der Partnerin eingesetzt.
 Arbeitsverhältnis einschliesslich der Nebeneinkünfte, Erwerbsersatzleistungen, gerichtlich festgelegte
 Unterhaltsbeiträge oder Beiträge auf Grund eines genehmigten Unterhaltsvertrags, Renten aller Art,
 Ergänzungsleistungen sowie Beiträge von Gemeinden oder anderen Institutionen.
+3 Für Auszubildende auf der Tertiärstufe wird auf dem realisierten Erwerbseinkommen während des
+
+Ausbildungsjahrs der im Anhang aufgeführte Freibetrag gewährt. [Eingefügt am 14. 5. 2008]
 Art. 27
 Vermögen
 1 Im persönlichen Budget werden fünfzehn Prozent des steuerbaren Vermögens gemäss der dem
@@ -279,16 +309,13 @@ Instrumenten und Geräten aller Art sowie für weitere Anschaffungen.
 3 Die stipendienberechtigten Ausbildungskosten sind auf die im Anhang aufgeführten Höchstbeträge
 
 limitiert. Sind die tatsächlichen Ausbildungskosten tiefer, werden diese angerechnet.
-Art. 29
+Art. 29 [Fassung vom 14. 5. 2008]
 Lebenshaltungskosten für Auszubildende, die im elterlichen Haushalt leben
-1 Auszubildenden, die im elterlichen Haushalt wohnen, wird der anteilmässige Fehlbetrag aus dem
-
+Auszubildenden, die im elterlichen Haushalt wohnen, wird der anteilmässige Fehlbetrag aus dem
 Familienbudget gemäss Artikel 24 als Lebenshaltungskosten angerechnet.
-2 Bei berufsvorbereitenden Schuljahren und Vorlehren werden nur die anerkannten Ausbildungskosten
-
-angerechnet.
 Art. 30
 Eigener Haushalt der Auszubildenden
+
 1 Die Kosten für einen eigenen Haushalt werden nur berücksichtigt, wenn die Auszubildenden das 20.
 
 Lebensjahr vollendet haben oder aus zwingenden Gründen nicht bei den Eltern wohnen können.
@@ -300,12 +327,16 @@ Art. 31
 Lebenshaltungskosten für Auszubildende mit eigenem Haushalt
 Die anrechenbaren Lebenshaltungskosten für Auszubildende mit eigenem Haushalt richten sich nach den
 Artikeln 18 bis 20 und den im Anhang aufgeführten Höchstbeträgen.
-Art. 32
+Art. 32 [Fassung vom 14. 5. 2008]
 Pro-Kopf-Anteil
-Bei verheirateten oder in eingetragener Partnerschaft lebenden Auszubildenden wird ein im persönlichen
-Budget ausgewiesener Fehlbetrag durch die Anzahl der im persönlichen Budget berücksichtigten
-Personen geteilt (Pro-Kopf-Anteil).
+1 Bei verheirateten oder in eingetragener Partnerschaft lebenden Auszubildenden wird ein im
 
+persönlichen Budget ausgewiesener Fehlbetrag durch die Anzahl der im persönlichen Budget
+berücksichtigten Personen geteilt (Pro-Kopf-Anteil).
+2 Paare, die eine faktische Lebensgemeinschaft bilden, werden verheirateten Auszubildenden
+
+gleichgestellt, wenn die Lebensgemeinschaft seit zwei Jahren andauert oder mindestens ein gemeinsames
+Kind im gleichen Haushalt lebt.
 Art. 33
 Situationsbedingte Kosten
 1 Als situationsbedingte Kosten werden die notwendigen Fahrkosten zwischen Wohn- und
@@ -371,7 +402,6 @@ Art. 39
 Beitragsverfügungen
 Die Sachbearbeiterinnen und Sachbearbeiter der AAB erlassen die Beitragsverfügungen ungeachtet der
 Höhe des Betrags.
-
 Art. 40
 Auszahlung
 1 Bewilligte Stipendien werden in der Regel in zwei Teilen ausbezahlt.
@@ -407,6 +437,7 @@ zurückzuerstattende Stipendien mit diesen Ansprüchen verrechnet.
 4 In Härtefällen kann die AAB teilweise oder ganz auf eine Rückerstattung verzichten.
 
 Art. 44
+
 Schuldner
 Als Schuldnerin haftet diejenige Person oder Institution, an die der Ausbildungsbeitrag ausbezahlt worden
 ist.
@@ -423,7 +454,6 @@ Art. 47
 Aufhebung von Regierungsratsbeschlüssen
 Folgende Regierungsratsbeschlüsse werden aufgehoben:
 1. Regierungsratsbeschluss 1123 vom 20. März 1991 über Darlehen zu Ausbildungszwecken,
-
 2. Regierungsratsbeschluss 2394 vom 17. Juni 1992 über die Anpassung der Normkosten für die
 Stipendienberechnung im Ausbildungsjahr 1992/93,
 3. Regierungsratsbeschluss 2205 vom 16. Juni 1993 über die Anpassung der Normkosten für die
@@ -512,10 +542,10 @@ Fr. 21 144.–
 
 3. Integrationszulage (Familienbudget)
 Pro Person in Ausbildung und pro Jahr
+
+Fr. 2 400.– [Fassung vom 14. 5. 2008]
+
 4. Ausbildungskosten (persönliches Budget)
-
-Fr. 1 200.–
-
 Ausbildungsstufe
 
 pro Jahr
@@ -572,6 +602,27 @@ Kinder (0–18 Jahre)
 
 Fr. 1 100.–
 
+8. Einkommensfreibetrag (Familienbudget) [Eingefügt am 14. 5. 2008]
+Pro Familie und pro Jahr
+
+Fr. 4 800.–
+
+9. Vermögensfreibetrag (Familienbudget) [Eingefügt am 14. 5. 2008]
+Freibetrag auf dem steuerbaren Vermögen für
+Selbständigerwerbende
+
+Fr. 30 000.–
+
+10. Freibetrag auf Erwerbseinkommen (persönliches Budget) [Eingefügt am 14. 5. 2008]
+Für Studierende auf der Tertiärstufe pro Jahr
 Anhang 2
+
+Fr. 4 800.–
+
 5.4.2006 V
 BAG 06–44, in Kraft am 1. 8. 2006
+Änderungen
+7.11.2007 V
+Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
+14.5.2008 V
+BAG 08–61, in Kraft am 1. 8. 2008
