@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)"
 short: "LAMal"
 lang: "it"
-version: "2008-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20080614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20080614-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione malattie
 832.10
 
 (LAMal)
-del 18 marzo 1994 (Stato 14 giugno 2008)
+del 18 marzo 1994 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34bis della Costituzione federale1;2
@@ -2911,10 +2911,11 @@ Assicurazione contro le malattie
 ...169
 Art. 92
 
-Delitti170
+Delitti
 
-È punito con la detenzione sino a sei mesi o con la multa, salvo si tratti di un crimine
-o di un delitto passibile di una pena più grave secondo il Codice penale171, chiunque:
+È punito con una pena pecuniaria sino a 180 aliquote giornaliere, salvo si tratti di un
+crimine o di un delitto passibile di una pena più grave secondo il Codice penale170,
+chiunque:171
 a.
 
 mediante indicazioni false o incomplete, oppure altrimenti, si sottrae in tutto
@@ -2935,24 +2936,23 @@ Art. 93
 
 Contravvenzioni173
 
-È punito con l’arresto o con la multa chiunque intenzionalmente:
+È punito con una pena pecuniaria chiunque intenzionalmente:174
 a.
 
 violando l’obbligo d’informare, dà informazioni inveritiere o rifiuta di dare
 informazioni;
 
-b.174 si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi
-dell’articolo 32 LPGA175 e dell’articolo 82 della presente legge;
+b.175 si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi
+dell’articolo 32 LPGA176 e dell’articolo 82 della presente legge;
 c.
 
 si oppone a un controllo ordinato dall’autorità di sorveglianza o lo rende
 altrimenti impossibile;
 
-d.176 infrange il divieto di cui all’articolo 62 capoverso 2bis o 64 capoverso 8.
+d.177 infrange il divieto di cui all’articolo 62 capoverso 2bis o 64 capoverso 8.
 
 169
 170
-
 171
 172
 173
@@ -2960,19 +2960,21 @@ d.176 infrange il divieto di cui all’articolo 62 capoverso 2bis o 64 capoverso
 174
 175
 176
+177
 
 44
 
 Tit. privo di oggetto.
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
 RS 311.0
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 Introdotta dal n. II 8 dell’all. della LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 Nuovo testo giusta il n. 11 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
@@ -2983,9 +2985,9 @@ Introdotta dal n. I della LF del 24 mar. 2000, in vigore dal 1° ott. 2000
 
 LF
 
-Art. 93a177
+Art. 93a178
 
-Inosservanza di prescrizioni d’ordine178
+Inosservanza di prescrizioni d’ordine179
 
 1 Sono puniti con una multa fino a 5000 franchi gli assicuratori, i riassicuratori e
 
@@ -3016,25 +3018,25 @@ f.
 compromettono l’esecuzione di convenzioni internazionali di sicurezza
 sociale.
 
-2 In deroga all’articolo 79 LPGA179, l’Ufficio federale persegue e giudica dette
-infrazioni secondo la legge federale del 22 marzo 1974180 sul diritto penale amministrativo.181
+2 In deroga all’articolo 79 LPGA180, l’Ufficio federale persegue e giudica dette
+infrazioni secondo la legge federale del 22 marzo 1974181 sul diritto penale amministrativo.182
 
 Art. 94
 
 Infrazioni commesse nella gestione degli affari
 
-Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974182 sul
+Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974183 sul
 diritto penale amministrativo.
-Art. 95183
+Art. 95184
 
-177
 178
-
 179
+
 180
 181
 182
 183
+184
 
 Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° ott. 2000
 (RU 2000 2305 2311; FF 1999 687).
@@ -3055,36 +3057,36 @@ assicurazioni sociali (RS 830.1).
 
 Assicurazione contro le malattie
 
-Titolo 6:184 Relazione con il diritto europeo
-Art. 95a185
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71186 e in relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
+Titolo 6:185 Relazione con il diritto europeo
+Art. 95a186
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71187 e in relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
 comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 
 a.
 
-l’Accordo del 21 giugno 1999187 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004188
+l’Accordo del 21 giugno 1999188 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004189
 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72189 nella loro
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72190 nella loro
 versione aggiornata;
 
-b.190 la Convenzione del 4 gennaio 1960191 istitutiva dell’Associazione europea
+b.191 la Convenzione del 4 gennaio 1960192 istitutiva dell’Associazione europea
 di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
-
-184
 
 185
 
 186
 
 187
+
 188
 189
-
 190
+
 191
+192
 
 46
 
@@ -3115,7 +3117,7 @@ RS 0.632.31
 
 LF
 
-Titolo 7:192 Disposizioni finali
+Titolo 7:193 Disposizioni finali
 Capitolo 1: Esecuzione
 Art. 96
 Il Consiglio federale è incaricato dell’esecuzione della presente legge. Esso emana le
@@ -3138,11 +3140,11 @@ Art. 98
 Continuazione dell’assicurazione da parte delle casse malati
 riconosciute
 
-1 Le casse malati riconosciute ai sensi della legge federale del 13 giugno 1911193 che
+1 Le casse malati riconosciute ai sensi della legge federale del 13 giugno 1911194 che
 intendono continuare l’assicurazione malattie conformemente alla presente legge,
 devono dichiararlo all’Ufficio federale al più tardi sei mesi prima dell’entrata in
 vigore di questa legge. Esse devono al contempo inviargli per approvazione, giusta
-gli articoli 61 capoverso 4 e 76 capoverso 4194 della presente legge, le tariffe dei
+gli articoli 61 capoverso 4 e 76 capoverso 4195 della presente legge, le tariffe dei
 premi dell’assicurazione obbligatoria delle cure medico-sanitarie e dell’assicurazione facoltativa d’indennità giornaliera.
 2 Le casse il cui raggio d’attività era, secondo il diritto previgente, circoscritto a
 
@@ -3162,9 +3164,9 @@ presente legge cessano di essere riconosciute a decorrere dalla sua entrata in v
 Devono informarne per scritto i propri membri e l’Ufficio federale al più tardi sei
 mesi prima dell’entrata in vigore della presente legge.
 
-192
 193
 194
+195
 
 Originario tit. 6.
 [CS 8 273]
@@ -3178,19 +3180,13 @@ Assicurazione contro le malattie
 
 2 Queste casse devono sciogliersi se all’entrata in vigore della presente legge non
 
-sono state autorizzate all’esercizio di assicurazioni ai sensi della LSA195 sulla sorveglianza degli assicuratori. È salvo l’esercizio dell’assicurazione d’indennità giornaliera limitato a un’impresa o a un’associazione professionale. Sentito l’Ufficio
+sono state autorizzate all’esercizio di assicurazioni ai sensi della LSA196 sulla sorveglianza degli assicuratori. È salvo l’esercizio dell’assicurazione d’indennità giornaliera limitato a un’impresa o a un’associazione professionale. Sentito l’Ufficio
 federale delle assicurazioni private, l’Ufficio federale decide l’entità della destinazione del patrimonio delle casse malati ai sensi del capoverso 3.
 3 Se, a seguito di una fusione, il patrimonio della cassa scioltasi non è trasferito a un
 altro assicuratore ai sensi dell’articolo 11, l’eventuale saldo attivo delle casse organizzate secondo il diritto privato è accreditato al fondo in caso d’insolvenza
 dell’istituzione comune (art. 18).
 
-Art. 100
-
-Altri assicuratori
-
-Gli assicuratori ai sensi dell’articolo 11 lettera b che intendono esercitare l’assicurazione sociale malattie all’entrata in vigore della presente legge devono inoltrare la
-domanda d’autorizzazione, corredata dei documenti necessari, all’Ufficio federale al
-più tardi sei mesi prima.
+Art. 100197
 Art. 101
 
 Fornitori di prestazioni e medici di fiducia
@@ -3222,24 +3218,27 @@ quelle menzionate all’articolo 34 capoverso 1 (prestazioni statutarie, assicur
 complementari) devono essere adeguate al nuovo diritto entro un anno a decorrere
 dall’entrata in vigore della presente legge. I diritti e gli obblighi degli assicurati sono
 retti dal previgente diritto sino all’effettuazione dell’adeguamento. La cassa malati
+deve offrire ai propri assicurati contratti di almeno pari copertura assicurativa
+riguardo quella di cui beneficiavano prima. I periodi d’assicurazione compiuti
+secondo il previgente diritto sono computati per la determinazione dei premi.
 
-195
+196
+197
 
 48
 
 RS 961.01
+Abrogato dal n. II 43 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 832.10
 
 LF
 
-deve offrire ai propri assicurati contratti di almeno pari copertura assicurativa
-riguardo quella di cui beneficiavano prima. I periodi d’assicurazione compiuti
-secondo il previgente diritto sono computati per la determinazione dei premi.
 3 I rapporti assicurativi stipulati secondo il previgente diritto con le casse malati che
 
 perdono il riconoscimento e continuano a esercitare l’assicurazione quali istituti
-d’assicurazione ai sensi della LSA196 (art. 99) decadono all’entrata in vigore della
+d’assicurazione ai sensi della LSA198 (art. 99) decadono all’entrata in vigore della
 presente legge. L’assicurato può tuttavia domandare la continuazione del rapporto
 assicurativo se l’istituto d’assicurazione gli offre un’assicurazione corrispondente.
 4 I contratti stipulati secondo il previgente diritto con assicuratori che non fossero
@@ -3280,7 +3279,7 @@ casse malati secondo il previgente diritto (art. 46 cpv. 2).
 
 devono soddisfare i requisiti di cui all’articolo 49 capoversi 6 e 7.
 
-196
+198
 
 Vedi attualmente la LF del 17 dic. 2004 (RS 961.01).
 
@@ -3290,7 +3289,7 @@ Vedi attualmente la LF del 17 dic. 2004 (RS 961.01).
 
 Assicurazione contro le malattie
 
-Art. 104a197
+Art. 104a199
 
 Assunzione dei costi per le cure ambulatoriali, le cure a domicilio
 o in una casa di cura
@@ -3321,10 +3320,10 @@ singolo Cantone.
 
 re della presente legge. Il Consiglio federale emana le disposizioni per la compensazione dei rischi, salvaguardando l’incentivo per gli assicuratori di perseguire l’economicità dei costi.
 4bis La durata di validità della compensazione dei rischi è prorogata di cinque anni a
-decorrere dalla scadenza del termine di cui al capoverso 4.198
+decorrere dalla scadenza del termine di cui al capoverso 4.200
 5 Il Consiglio federale disciplina inoltre:
 
-197
+199
 
 a.
 
@@ -3337,13 +3336,13 @@ il risarcimento del danno;
 c.
 
 il termine scaduto il quale l’istituzione comune può rifiutare di ricalcolare la
-compensazione dei rischi.199
+compensazione dei rischi.201
 
 Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° ott. 2000
 (RU 2000 2305 2311; FF 1999 687).
-198 Introdotto dal n. I della LF dell’8 ott. 2004 (Strategia globale e compensazione dei rischi),
+200 Introdotto dal n. I della LF dell’8 ott. 2004 (Strategia globale e compensazione dei rischi),
 in vigore dal 1° gen. 2005 (RU 2005 1071; FF 2004 3803).
-199 Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° ott. 2000
+201 Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° ott. 2000
 (RU 2000 2305 2311; FF 1999 687).
 
 50
@@ -3352,7 +3351,7 @@ in vigore dal 1° gen. 2005 (RU 2005 1071; FF 2004 3803).
 
 LF
 
-Art. 105a200
+Art. 105a202
 
 Effettivo degli assicurati nella compensazione dei rischi
 
@@ -3369,67 +3368,7 @@ capoverso 1.
 3 Al fine di adempiere i suoi compiti secondo la presente legge, l’Ufficio federale
 
 può esigere dagli assicuratori i dati concernenti gli assicurati secondo il capoverso 1.
-Art. 106
-
-Sussidi federali
-
-1 Per i primi quattro anni successivi all’entrata in vigore della presente legge, ma al
-
-massimo fino al 1999, i sussidi federali giusta l’articolo 66 ammontano a:
-a.
-
-1830 milioni di franchi per il primo anno;
-
-b.
-
-1940 milioni di franchi per il secondo anno;
-
-c.
-
-2050 milioni di franchi per il terzo anno;
-
-d.
-
-2180 milioni di franchi per il quarto anno.
-
-2 Per i primi quattro anni successivi all’entrata in vigore della presente legge, ma al
-
-massimo fino al 1999, l’importo globale che i Cantoni devono fornire per integrare il
-sussidio federale rappresenta:
-a.
-
-il 35 per cento per il primo anno;
-
-b.
-
-il 40 per cento per il secondo anno;
-
-c.
-
-il 45 per cento per il terzo anno;
-
-d.
-
-il 50 per cento per il quarto anno.
-
-3 Per i primi sei anni successivi all’entrata in vigore della presente legge, il Consiglio
-
-federale può determinare le quote dei Cantoni di cui all’articolo 66 capoverso 3
-prendendo in considerazione anche il premio medio dell’assicurazione obbligatoria
-delle cure medico-sanitarie di ciascun Cantone.201
-
-200
-
-Introdotto dal n. I della LF del 16 dic. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4823 4825; FF 2002 6087).
-201 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° lug. 1999
-(RU 1999 2043 2044; FF 1997 III 1093 IV 685).
-
-51
-
-832.10
-
-Assicurazione contro le malattie
+Art. 106203
 
 Capitolo 3: Referendum ed entrata in vigore
 Art. 107
@@ -3437,47 +3376,43 @@ Art. 107
 2 Il Consiglio federale ne determina l’entrata in vigore. Esso può ridurre i termini
 
 previsti agli articoli 98 capoverso 1, 99 capoverso 1 e 100.
-Data dell’entrata in vigore: 1° gennaio 1996202
-Art. 11 a 14, 18, 61 cpv. 4, 76 cpv. 4, 97 a 104, 107 cpv. 2: 1° giugno 1995203
+Data dell’entrata in vigore: 1° gennaio 1996204
+Art. 11 a 14, 18, 61 cpv. 4, 76 cpv. 4, 97 a 104, 107 cpv. 2: 1° giugno 1995205
 
-Disposizioni finali della modifica del 24 marzo 2000204
+Disposizioni finali della modifica del 24 marzo 2000206
 1 Contratti, accordi o diritti statutari menzionati negli articoli 7 capoverso 7, 62
 capoverso 2bis (non ancora in vigore) e 64 capoverso 8 (non ancora in vigore) decadono all’entrata in vigore della presente modifica nella misura in cui ne siano toccati.
 2 Fino all’entrata in vigore della presente modifica i Cantoni emanano le disposizioni
 d’esecuzione definitive per l’articolo 65. Se non è possibile emanare il disciplinamento definitivo relativo all’articolo 65, il governo cantonale può emanarne
 uno provvisorio.
 
-Disposizione transitoria della modifica dell’8 ottobre 2004205
-...
-
-Disposizione finale della modifica del 18 marzo 2005 (Riduzione dei
-premi)206
-Il sistema di riduzione dei premi per i minorenni e i giovani adulti in periodo di formazione, previsto nell’articolo 65 capoverso 1bis, va attuato dai Cantoni entro un
-anno207 dall’entrata in vigore della presente modifica.
-
 202
 203
 204
 205
+206
 
-Art. 1 dell’O del 12 apr. 1995 (RS 832.101).
-Art. 1 dell’O del 12 apr. 1995 (RS 832.101).
+Introdotto dal n. I della LF del 16 dic. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4823 4825; FF 2002 6087).
+Abrogato dal n. II 43 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Art. 1 dell’O del 12 apr. 1995 [RU 1995 1367].
+Art. 1 dell’O del 12 apr. 1995 [RU 1995 1367].
 RU 2000 2305; FF 1999 687
-Introdotta dal n. I della LF dell’8 ott. 2004 (RU 2004 4375; FF 2004 3803). Abrogata dal
-n. I della LF del 20 dic. 2006 (Tariffe delle cure) (RU 2006 5767, 2007 385; FF 2006
-6925 6933).
-206 Introdotte dal n. I della LF del 20 dic. 2006 (Tariffe delle cure), in vigore fino
-al 31 dic. 2008 (RU 2006 5767; FF 2006 6925 6933).
-207 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
-RS 171.10).
 
-52
+51
 
 832.10
 
-LF
+Assicurazione contro le malattie
 
-Disposizioni transitorie della modifica del 20 dicembre 2006208
+Disposizione transitoria della modifica dell’8 ottobre 2004207
+Disposizione finale della modifica del 18 marzo 2005 (Riduzione dei
+premi)208
+Il sistema di riduzione dei premi per i minorenni e i giovani adulti in periodo di formazione, previsto nell’articolo 65 capoverso 1bis, va attuato dai Cantoni entro un
+anno209 dall’entrata in vigore della presente modifica.
+
+Disposizioni transitorie della modifica del 20 dicembre 2006210
 1 In deroga all’articolo 25 capoverso 2 lettera a e fino all’entrata in vigore di un nuo-
 
 vo disciplinamento, per l’assunzione dei costi delle prestazioni delle cure dispensate
@@ -3489,23 +3424,29 @@ tariffe limite. Esse sono limitate all’importo in vigore il 1° gennaio 2004. 
 
 to ogni anno.
 
-208
+207
 
-Introdotte dal n. I della LF del 20 dic. 2006 (Tariffe delle cure), in vigore dal 31 dic. 2008
+Introdotta dal n. I della LF dell’8 ott. 2004 (RU 2004 4375; FF 2004 3803). Abrogata dal
+n. I della LF del 20 dic. 2006 (Tariffe delle cure) (RU 2006 5767, 2007 385; FF 2006
+6925 6933).
+208 Introdotte dal n. I della LF del 20 dic. 2006 (Tariffe delle cure), in vigore fino
+al 31 dic. 2008 (RU 2006 5767; FF 2006 6925 6933).
+209 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
+RS 171.10).
+210 Introdotte dal n. I della LF del 20 dic. 2006 (Tariffe delle cure), in vigore dal 31 dic. 2008
 (RU 2006 5767, 2007 385; FF 2006 6925 6933).
 
-53
+52
+
+LF
 
 832.10
-
-Assicurazione contro le malattie
-
 Allegato
 
 Abrogazione e modifica di leggi federali
-1. La legge federale del 13 giugno 1911209 sull’assicurazione contro
+1. La legge federale del 13 giugno 1911211 sull’assicurazione contro
 le malattie è abrogata.
-2. La legge federale del 23 giugno 1978210 sulla sorveglianza degli istituti
+2. La legge federale del 23 giugno 1978212 sulla sorveglianza degli istituti
 d’assicurazione privati è modificata come segue:
 Art. 4 cpv. 1 lett. f e g
 ...
@@ -3514,35 +3455,35 @@ Abrogato
 Art. 47 cpv. 2–4
 ...
 
-3. La legge federale del 2 aprile 1908211 sul contratto d’assicurazione
+3. La legge federale del 2 aprile 1908213 sul contratto d’assicurazione
 è modificata come segue:
 Art. 100 cpv. 2
 ...
 Art. 101 cpv. 1 n. 2
 ...
 
-209
+211
 
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1971 1461 n. II art. 6 n. 2,
 1977 2249 n. I 611, 1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114,
 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511]
-210 [RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
+212 [RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
 1993 3204, 1995 1328 all. n. 2 3517 n. I 12 5679, 2000 2355 all. n. 28, 2003 232,
 2004 1677 all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3].
-211 RS 221.229.1. Le modifiche qui appresso sono inserite nel testo menzionato.
+213 RS 221.229.1. Le modifiche qui appresso sono inserite nel testo menzionato.
 
-54
+53
 
 832.10
 
-LF
+Assicurazione contro le malattie
 
-4. La legge federale del 20 marzo 1981212 sull’assicurazione contro
+4. La legge federale del 20 marzo 1981214 sull’assicurazione contro
 gli infortuni è modificata come segue:
 Art. 68 cpv. 1 lett. c
 ...
 
-5. La legge federale del 19 marzo 1965213 sulle prestazioni
+5. La legge federale del 19 marzo 1965215 sulle prestazioni
 complementari all’assicurazione per la vecchiaia, i superstiti e
 l’invalidità è modificata come segue:
 Art. 3 cpv. 4 lett. d e 4bis
@@ -3550,23 +3491,18 @@ Art. 3 cpv. 4 lett. d e 4bis
 Disposizione transitoria
 ...
 
-6. La legge federale del 24 giugno 1977214 sulla competenza ad assistere
+6. La legge federale del 24 giugno 1977216 sulla competenza ad assistere
 le persone nel bisogno (LAS) è modificata come segue:
 Art. 3 cpv. 2 lett. b
 ...
 
-212
-213
 214
+215
 
 RS 832.20. Le modifiche qui appresso sono inserite nel testo menzionato.
-RS 831.30. Le modifiche qui appresso sono inserite nel testo menzionato.
-RS 851.1. Le modifiche qui appresso sono inserite nel testo menzionato.
+[RU 1965 535, 1972 2314 n. III, 1974 1589 n. II, 1978 n. II 2, 1985 2017, 1986 699, 1996
+2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all.
+n. 4, 2006 979 art. 2 n. 8, 2007 5259 all. n. 8. RU 2007 6055 art. 35]
+216 RS 851.1. Le modifiche qui appresso sono inserite nel testo menzionato.
 
-55
-
-832.10
-
-56
-
-Assicurazione contro le malattie
+54
