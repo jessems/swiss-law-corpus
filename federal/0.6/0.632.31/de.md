@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (mit Anhängen, Schlussakte und Erkl.)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -170,17 +170,17 @@ gleicher Wirkung
 
 Mengenmässige Ein- und Ausfuhrbeschränkungen sowie Massnahmen mit gleicher
 Wirkung zwischen den Mitgliedstaaten sind verboten.
-
-3
-
-0.632.31
 Art. 8
-
-Zollbehandlung EFTA
 
 Landwirtschaftliche Erzeugnisse
 
 1. Im Hinblick auf die besonderen für die Landwirtschaft massgebenden Erwägungen gelten für die im Anhang C aufgeführten landwirtschaftlichen Erzeugnisse und
+3
+
+0.632.31
+
+Zollbehandlung EFTA
+
 die aus landwirtschaftlichen Rohstoffen verarbeiteten Erzeugnisse folgende Regelungen:
 a)
 
@@ -216,13 +216,6 @@ Erzeugnisse von Teil I und Teil II des Anhangs C
 wie sie in Teil I des Anhangs C aufgeführt sind, einfliessen und auf die in Buchstabe
 a des Artikels 8 verwiesen wird, zu berücksichtigen, schliesst das Übereinkommen
 für solche Erzeugnisse nicht aus:
-
-5
-6
-7
-
-4
-
 a)
 
 die Erhebung eines Einfuhrzolls;
@@ -235,6 +228,18 @@ c)
 
 die Anwendung von Massnahmen bei der Ausfuhr.
 
+2. Die bei der Einfuhr auf Erzeugnissen des Teils I des Anhangs C erhobenen Zölle
+basieren auf dem Unterschied zwischen dem Inlandpreis und dem Weltmarktpreis
+der in diesen Erzeugnissen verarbeiteten landwirtschaftlichen Rohstoffe, dürfen
+diesen aber nicht übersteigen.
+3. Unter Berücksichtigung von Absatz 2 darf kein Mitgliedstaat Einfuhren von im
+Teil I oder im Teil II des Anhangs C aufgeführten Erzeugnissen aus dem Gebiet
+5
+6
+7
+
+4
+
 Dies findet auch auf das Fürstentum Liechtenstein Anwendung, solange der Zollunionsvertrag vom 29. März 1923 mit der Schweiz (SR 0.631.112.514) in Kraft bleibt.
 Siehe Fussnote 5
 Siehe Fussnote 5
@@ -243,12 +248,6 @@ Siehe Fussnote 5
 
 EFTA-Übereink.
 
-2. Die bei der Einfuhr auf Erzeugnissen des Teils I des Anhangs C erhobenen Zölle
-basieren auf dem Unterschied zwischen dem Inlandpreis und dem Weltmarktpreis
-der in diesen Erzeugnissen verarbeiteten landwirtschaftlichen Rohstoffe, dürfen
-diesen aber nicht übersteigen.
-3. Unter Berücksichtigung von Absatz 2 darf kein Mitgliedstaat Einfuhren von im
-Teil I oder im Teil II des Anhangs C aufgeführten Erzeugnissen aus dem Gebiet
 eines anderen Mitgliedstaates eine weniger günstige Behandlung gewähren, als
 gleichartigen Einfuhren aus dem Gebiet der Europäischen Gemeinschaft oder eines
 anderen Freihandelspartners.
@@ -286,12 +285,6 @@ oder archäologischem Wert; oder zum Schutz des Eigentums gerechtfertigt sind.
 Solche Verbote oder Beschränkungen dürfen weder ein Mittel zur willkürlichen
 Diskriminierung noch eine versteckte Beschränkung des Handels zwischen Mitgliedstaaten darstellen.
 
-5
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Kapitel III: Technische Handelshemmnisse
 Art. 14
 
@@ -300,7 +293,13 @@ Notifikation der Entwürfe von technischen Vorschriften
 1. Die Mitgliedstaaten notifizieren dem Rat so frühzeitig wie möglich im Vorbereitungsstadium alle Entwürfe von technischen Vorschriften und Änderungen solcher
 Vorschriften.
 2. Die Einzelheiten des Notifikationsverfahrens sind im Anhang H festgelegt.
+
+5
+
+0.632.31
 Art. 15
+
+Zollbehandlung EFTA
 
 Gegenseitige Anerkennung von Konformitätsbewertungen
 
@@ -328,19 +327,6 @@ Art. 17
 Öffentliche Unternehmen und Monopolrechte
 
 1. Die Mitgliedstaaten sorgen dafür, dass sich öffentliche Unternehmen der folgenden Praktiken enthalten:
-
-8
-9
-
-6
-
-SR 0.632.20, Anhang 1 A.1
-SR 0.632.20, Anhang 1 A.13
-
-0.632.31
-
-EFTA-Übereink.
-
 a)
 
 Massnahmen, die für die einheimische Produktion einen Schutz bewirken,
@@ -355,6 +341,18 @@ die vom Abbau oder Fehlen der Zölle und mengenmässigen Beschränkungen
 im Handel zwischen den Mitgliedstaaten erwarteten Vorteile vereitelt werden.
 
 2. Im Sinne dieses Artikels sind unter «öffentlichen Unternehmen» zentrale, regionale oder lokale Behörden, öffentliche Betriebe und jede sonstige Organisation zu
+8
+9
+
+6
+
+SR 0.632.20, Anhang 1 A.1
+SR 0.632.20, Anhang 1 A.13
+
+0.632.31
+
+EFTA-Übereink.
+
 verstehen, durch die ein Mitgliedstaat rechtlich oder tatsächlich die Einfuhr aus oder
 die Ausfuhr nach dem Gebiet eines anderen Mitgliedstaates kontrolliert oder merklich beeinflusst.
 3. Die Bestimmungen von Absatz 1 des Artikels 18 sind auch auf die Tätigkeit
@@ -381,12 +379,7 @@ a)
 alle Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und aufeinander abgestimmte Verhaltensweisen von Unternehmen, welche eine Verhinderung, Einschränkung oder Verfälschung
 des Wettbewerbs bezwecken oder bewirken;
 
-7
-
-0.632.31
 b)
-
-Zollbehandlung EFTA
 
 die missbräuchliche Ausnutzung einer beherrschenden Stellung auf dem gesamten Gebiet der Vertragsparteien oder auf einem wesentlichen Teil desselben durch ein oder mehrere Unternehmen.
 
@@ -394,6 +387,12 @@ die missbräuchliche Ausnutzung einer beherrschenden Stellung auf dem gesamten G
 unvereinbar ist, so kann sie gemäss dem in Artikel 47 festgelegten Verfahren Beratungen verlangen und unter den Voraussetzungen von Absatz 2 von Artikel 40
 geeignete Massnahmen treffen im Hinblick auf Schwierigkeiten, die sich auf Grund
 der fraglichen Praktik ergeben.
+
+7
+
+0.632.31
+
+Zollbehandlung EFTA
 
 Kapitel VII: Schutz des Geistigen Eigentums
 Art. 19
@@ -422,18 +421,13 @@ Personenverkehr
 1. Der freie Personenverkehr soll unter den Mitgliedstaaten sichergestellt werden
 gemäss den Bestimmungen in Anhang K und im Protokoll zu Anhang K über die
 Freizügigkeit zwischen der Schweiz und Liechtenstein.
+2. Ziel dieses Artikels zu Gunsten der Staatsangehörigen der Mitgliedstaaten ist
+Folgendes:
+
 10
 
 8
 
-SR 0.632.20, Anhang 1 C
-
-0.632.31
-
-EFTA-Übereink.
-
-2. Ziel dieses Artikels zu Gunsten der Staatsangehörigen der Mitgliedstaaten ist
-Folgendes:
 a)
 
 Einräumung eines Rechts auf Einreise, Aufenthalt, Zugang zu einer unselbständigen Erwerbstätigkeit und Niederlassung als Selbständiger sowie des
@@ -443,6 +437,12 @@ b)
 
 Erleichterung der Erbringung von Dienstleistungen im Hoheitsgebiet der
 Mitgliedstaaten, insbesondere die Liberalisierung kurzfristiger Dienstleistungen;
+
+SR 0.632.20, Anhang 1 C
+
+0.632.31
+
+EFTA-Übereink.
 
 c)
 
@@ -495,12 +495,6 @@ und im Protokoll zu Anhang K über die Personenfreizügigkeit zwischen Liechtens
 Zeugnissen und anderen formalen Fähigkeitsnachweisen, sowie die Koordination
 von Gesetzen, Verordnungen oder Verwaltungsmassnahmen betreffend die Aufnahme und Fortführung von Aktivitäten durch angestellte und selbständigerwerbende Personen.
 
-9
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Kapitel IX: Investitionen
 Teil 1: Niederlassung
 Art. 23
@@ -508,7 +502,13 @@ Art. 23
 Grundsätze und Anwendungsbereich
 
 1. Im Rahmen und unter Vorbehalt dieses Abkommens unterliegt das Niederlassungsrecht von Gesellschaften, die nach den Rechtsvorschriften eines Mitgliedstaates gegründet wurden und ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder
-ihre Hauptniederlassung im Hoheitsgebiet der Mitgliedstaaten haben, keinen Beschränkungen. Dies gilt gleichermassen für die Gründung von Agenturen, Zweigniederlassungen oder Tochtergesellschaften durch Gesellschaften eines Mitgliedstaates, die im Hoheitsgebiet eines anderen Mitgliedstaates errichtet wurden.
+ihre Hauptniederlassung im Hoheitsgebiet der Mitgliedstaaten haben, keinen Beschränkungen. Dies gilt gleichermassen für die Gründung von Agenturen, Zweig9
+
+0.632.31
+
+Zollbehandlung EFTA
+
+niederlassungen oder Tochtergesellschaften durch Gesellschaften eines Mitgliedstaates, die im Hoheitsgebiet eines anderen Mitgliedstaates errichtet wurden.
 Das Niederlassungsrecht beinhaltet das Recht zur Gründung, zum Erwerb und zur
 Leitung von Unternehmen, insbesondere von Gesellschaften im Sinne von Absatz 2,
 unter den gleichen Voraussetzungen, die das Recht des Mitgliedstaates, in dem die
@@ -539,6 +539,14 @@ gewährt jeder Mitgliedstaat den Gesellschaften eines anderen Mitgliedstaates ei
 nicht weniger günstige Behandlung, als er Drittländern ausserhalb der Europäischen
 Gemeinschaft gewährt. Vorbehaltlich einer Entscheidung durch den Rat verpflichten
 sich die Mitgliedstaaten ferner gegenseitig, die Vorteile aus Abkommen, welche ein
+Mitgliedstaat neu mit der Europäischen Gemeinschaft geschlossen hat, auf den
+anderen Mitgliedstaat auszudehnen.
+6. Vorbehaltlich der besonderen Bestimmungen und Ausnahmen in den Anhängen
+L und M wird das Niederlassungsrecht in den Bereichen Strassen-, Eisenbahn- und
+Luftverkehr durch die Bestimmungen des Artikels 35 und der Anhänge P und Q
+geregelt.
+7. Das Niederlassungsrecht der natürlichen Personen bestimmt sich nach den Bestimmungen des Artikels 20, Anhang K und des Protokolls zum Anhang K über den
+Personenverkehr zwischen Liechtenstein und der Schweiz.
 
 10
 
@@ -546,14 +554,6 @@ sich die Mitgliedstaaten ferner gegenseitig, die Vorteile aus Abkommen, welche e
 
 EFTA-Übereink.
 
-Mitgliedstaat neu mit der Europäischen Gemeinschaft geschlossen hat, auf den
-anderen Mitgliedstaat auszudehnen.
-6. Vorbehaltlich der besonderen Bestimmungen und Ausnahmen in den Anhängen L
-und M wird das Niederlassungsrecht in den Bereichen Strassen-, Eisenbahn- und
-Luftverkehr durch die Bestimmungen des Artikels 35 und der Anhänge P und Q
-geregelt.
-7. Das Niederlassungsrecht der natürlichen Personen bestimmt sich nach den Bestimmungen des Artikels 20, Anhang K und des Protokolls zum Anhang K über den
-Personenverkehr zwischen Liechtenstein und der Schweiz.
 Art. 24
 
 Inländerbehandlung
@@ -592,13 +592,7 @@ Mitgliedstaaten gegenüber den eigenen Gesellschaften nicht benachteiligen.
 Offenlegung von Angaben über die Geschäfte und Rechnungsunterlagen einzelner
 Kunden oder sonstiger vertraulicher oder geschützter Informationen, die sich im
 Besitz öffentlicher Stellen befinden.
-
-11
-
-0.632.31
 Art. 26
-
-Zollbehandlung EFTA
 
 Anerkennung
 
@@ -609,6 +603,13 @@ den Beitritt zu einer solchen Übereinkunft oder Vereinbarung zu verhandeln oder
 ähnliche mit ihm auszuhandeln.
 2. Sofern ein Mitgliedstaat einseitig eine Anerkennung nach Absatz 1 gewährt, gibt
 er jedem anderen Mitgliedstaat angemessene Gelegenheit nachzuweisen, dass die
+
+11
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Berufserfahrung, Zulassungen oder Bescheinungen im Hoheitsgebiet des anderen
 Mitgliedstaates erworben oder erfüllt sind. Diese sind anzuerkennen.
 3. Ein Mitgliedstaat darf die Anerkennung nicht in einer Weise gewähren, die bei
@@ -619,14 +620,11 @@ Art. 27
 
 Ausnahmen
 
-1. Auf Tätigkeiten, die im Hoheitsgebiet eines Mitgliedstaates dauernd oder zeitweise mit der Ausübung öffentlicher Gewalt verbunden sind, findet dieses Kapitel im
-Hoheitsgebiet des betreffenden Mitgliedstaates keine Anwendung.
+1. Auf Tätigkeiten, die im Hoheitsgebiet eines Mitgliedstaates dauernd oder zeitweise mit der Ausübung öffentlicher Gewalt verbunden sind, findet dieses Kapitel
+im Hoheitsgebiet des betreffenden Mitgliedstaates keine Anwendung.
 2. Dieses Kapitel und die auf Grund desselben getroffenen Massnahmen beeinträchtigen nicht die Anwendbarkeit der Rechts- und Verwaltungsvorschriften, die eine
 besondere Regelung für ausländische Gesellschaften vorsehen und aus Gründen der
 öffentlichen Ordnung, Sicherheit, Gesundheit oder des Umweltschutzes gerechtfertigt sind.
-3. Unter der Voraussetzung, dass Massnahmen nicht in einer Weise angewendet
-werden, die ein Mittel zu willkürlicher oder ungerechtfertigter Diskriminierung unter
-Ländern, in denen gleiche Bedingungen herrschen, oder eine verdeckte Beschränkung für den Dienstleistungsverkehr darstellen würde, hindert dieses Übereinkommen nicht die Annahme oder Durchsetzung von Massnahmen eines Mitgliedstaates:
 
 12
 
@@ -634,6 +632,9 @@ EFTA-Übereink.
 
 0.632.31
 
+3. Unter der Voraussetzung, dass Massnahmen nicht in einer Weise angewendet
+werden, die ein Mittel zu willkürlicher oder ungerechtfertigter Diskriminierung unter
+Ländern, in denen gleiche Bedingungen herrschen, oder eine verdeckte Beschränkung für den Dienstleistungsverkehr darstellen würde, hindert dieses Übereinkommen nicht die Annahme oder Durchsetzung von Massnahmen eines Mitgliedstaates:
 a)
 
 die mit Artikel 24 unvereinbar sind, sofern die unterschiedliche Behandlung
@@ -649,10 +650,7 @@ Behandlung aus einem Doppelbesteuerungsabkommen oder aus Bestimmungen zur Vermei
 Teil 2: Kapitalverkehr
 Art. 28
 1. Im Rahmen dieses Kapitels bestehen für den Kapitalverkehr zwischen den Mitgliedstaaten bezüglich Niederlassung auf dem Hoheitsgebiet eines anderen Mitgliedstaates keine Beschränkungen für eine Gesellschaft dieses Mitgliedstaates.
-2. Der Kapitalverkehr zwischen den Mitgliedstaaten, welcher sich nicht auf die
-Niederlassung bezieht, wird in Übereinstimmung mit den internationalen Abkommen, zu deren Mitgliedern sie zählen, gewährleistet.
-3. Die Mitgliedstaaten vereinbaren, die vorliegende Bestimmung binnen zweier
-Jahre nach dem Inkrafttreten dieses Abkommens, welches das EFTA-Über11
+11
 
 Massnahmen, die auf eine gerechte oder tatsächlich wirksame Festsetzung oder Erhebung
 direkter Steuern abzielen, umfassen Massnahmen eines Mitgliedstaates im Rahmen seines
@@ -686,7 +684,10 @@ Mitglieds, das die Massnahme trifft, ausgelegt.
 
 Zollbehandlung EFTA
 
-einkommen vom 21. Juni 2001 ergänzt, zu überprüfen mit dem Ziel, den Anwendungsbereich für den Kapitalverkehr auszudehnen und schliesslich die noch verbleibenden Beschränkungen des Kapitalverkehrs zu beseitigen.
+2. Der Kapitalverkehr zwischen den Mitgliedstaaten, welcher sich nicht auf die
+Niederlassung bezieht, wird in Übereinstimmung mit den internationalen Abkommen, zu deren Mitgliedern sie zählen, gewährleistet.
+3. Die Mitgliedstaaten vereinbaren, die vorliegende Bestimmung binnen zweier
+Jahre nach dem Inkrafttreten dieses Abkommens, welches das EFTA-Übereinkommen vom 21. Juni 2001 ergänzt, zu überprüfen mit dem Ziel, den Anwendungsbereich für den Kapitalverkehr auszudehnen und schliesslich die noch verbleibenden Beschränkungen des Kapitalverkehrs zu beseitigen.
 
 Kapitel X: Dienstleistungshandel
 Art. 29
@@ -694,9 +695,7 @@ Art. 29
 Grundsätze und Anwendungsbereich
 
 1. Im Rahmen und unter Vorbehalt dieses Abkommens unterliegt das Recht für die
-Erbringung von Dienstleistungen im Hoheitsgebiet der Mitgliedstaaten für natürliche
-Personen und Gesellschaften der Mitgliedstaaten, die in einem anderen Mitgliedstaat
-als demjenigen des Dienstleistungserbringers ansässig sind, keinen Beschränkungen.
+Erbringung von Dienstleistungen im Hoheitsgebiet der Mitgliedstaaten für natürliche Personen und Gesellschaften der Mitgliedstaaten, die in einem anderen Mitgliedstaat als demjenigen des Dienstleistungserbringers ansässig sind, keinen Beschränkungen.
 2. Im Sinne dieses Kapitels bedeutet der Ausdruck Dienstleistungen «Dienstleistungen» im Rahmen dieses Übereinkommens, die normalerweise gegen Entgelt erbracht
 werden
 a)
@@ -724,19 +723,18 @@ Hinblick auf Reduktion und vollständige Beseitigung der noch verbleibenden Eins
 Mitgliedstaates einführen.
 5. Abgesehen von den Bereichen, welche in den Anhängen L bis O enthalten sind,
 gewährt jeder Mitgliedstaat den Dienstleistungen und Dienstleistungserbringern
-eines anderen Mitgliedstaates eine nicht weniger günstige Behandlung, als er unter
-gleichen Umständen Dienstleistungen und Dienstleistungserbringern von Drittländern ausserhalb der Europäischen Gemeinschaft gewährt. Vorbehaltlich einer Entscheidung durch den Rat verpflichten sich die Mitgliedstaaten ferner gegenseitig, die
-Vorteile aus Abkommen, welche ein Mitgliedstaat neu mit der Europäischen Gemeinschaft geschlossen hat, auf die anderen Mitgliedstaaten auszudehnen.
-
 14
 
 0.632.31
 
 EFTA-Übereink.
 
-6. Vorbehaltlich der besonderen Bestimmungen und Ausnahmen in Anhang M, wird
-das Recht zur Erbringung von Dienstleistungen in den Bereichen Strassen-, Eisenbahn- und Luftverkehr durch die Bestimmungen des Artikels 35 und der Anhänge P
-und Q geregelt.
+eines anderen Mitgliedstaates eine nicht weniger günstige Behandlung, als er unter
+gleichen Umständen Dienstleistungen und Dienstleistungserbringern von Drittländern ausserhalb der Europäischen Gemeinschaft gewährt. Vorbehaltlich einer Entscheidung durch den Rat verpflichten sich die Mitgliedstaaten ferner gegenseitig, die
+Vorteile aus Abkommen, welche ein Mitgliedstaat neu mit der Europäischen Gemeinschaft geschlossen hat, auf die anderen Mitgliedstaaten auszudehnen.
+6. Vorbehaltlich der besonderen Bestimmungen und Ausnahmen in Anhang M,
+wird das Recht zur Erbringung von Dienstleistungen in den Bereichen Strassen-,
+Eisenbahn- und Luftverkehr durch die Bestimmungen des Artikels 35 und der Anhänge P und Q geregelt.
 7. Die Erbringung und der Konsum von Dienstleistungen von natürlichen Personen
 nach Absatz 2 b) und c) werden durch die relevanten Bestimmungen von Artikel 20,
 Anhang K und das Protokoll zum Anhang K über den Personenverkehr zwischen
@@ -772,7 +770,13 @@ und Gesellschaften nicht benachteiligen.
 Offenlegung von Angaben über die Geschäfte und Rechnungsunterlagen einzelner
 Kunden oder sonstiger vertraulicher oder geschützter Informationen, die sich im
 Besitz öffentlicher Stellen befinden.
+
+15
+
+0.632.31
 Art. 32
+
+Zollbehandlung EFTA
 
 Anerkennung
 
@@ -782,13 +786,6 @@ Koordination von Bestimmungen über die Aufnahme und Ausübung von Tätigkeiten
 durch natürliche Personen, welche durch Gesetz, Verordnung oder Verwaltungsakt
 in den Mitgliedstaaten festgelegt sind, bestimmt sich nach den relevanten Bestimmungen von Artikel 22, dessen Anhang K, dessen Anlage 3 und des Protokolls über
 den Personenverkehr zwischen Liechtenstein und der Schweiz.
-
-15
-
-0.632.31
-
-Zollbehandlung EFTA
-
 2. Ein Mitgliedstaat, der einem bestehenden Vertrag oder einer Übereinkunft mit
 einem bestimmten Land zwecks Erfüllung der Anerkennung von Normen oder
 Kriterien für Zulassung, Genehmigung oder Bescheinigung von Dienstleistungserbringern beitritt, gibt einem anderen Mitgliedstaat angemessene Gelegenheit, über
@@ -805,8 +802,8 @@ Art. 33
 
 Ausnahmen
 
-1. Auf Tätigkeiten, die im Hoheitsgebiet eines Mitgliedstaates dauernd oder zeitweise mit der Ausübung öffentlicher Gewalt verbunden sind, findet dieses Kapitel im
-Hoheitsgebiet des betreffenden Mitgliedstaates keine Anwendung.
+1. Auf Tätigkeiten, die im Hoheitsgebiet eines Mitgliedstaates dauernd oder zeitweise mit der Ausübung öffentlicher Gewalt verbunden sind, findet dieses Kapitel
+im Hoheitsgebiet des betreffenden Mitgliedstaates keine Anwendung.
 2. Dieses Kapitel und die auf Grund desselben getroffenen Massnahmen beeinträchtigen nicht die Anwendbarkeit der Rechts- und Verwaltungsvorschriften, die eine
 besondere Regelung für ausländische Dienstleistungserbringer vorsehen und aus
 Gründen der öffentlichen Ordnung, Sicherheit, Gesundheit oder des Umweltschutzes
@@ -814,22 +811,16 @@ gerechtfertigt sind.
 3. Sofern diese Massnahmen nicht so angewendet werden, dass sie zu einer willkürlichen oder ungerechtfertigten Diskriminierung, soweit gleiche Umstände gegeben
 sind, oder zu einer versteckten Beschränkung des Dienstleistungsverkehrs zwischen
 den Mitgliedstaaten führen, steht das Übereinkommen der Einführung oder Beibehaltung von Massnahmen durch einen Mitgliedstaat nicht entgegen:
+a)
 
 12
 
 16
 
-a)
-
 die mit Artikel 30 unvereinbar sind, sofern die unterschiedliche Behandlung
 hinsichtlich der Dienstleistungen oder Dienstleistungserbringer der anderen
 Mitgliedstaaten zur Sicherung von gerechter oder effizienter12 Festsetzung
 oder Erhebung von direkten Steuern dient oder
-
-b)
-
-die mit Artikel 29 Absatz 5 unvereinbar sind, sofern die unterschiedliche
-Behandlung aus einem Doppelbesteuerungsabkommen oder aus Bestimmungen zur Vermeidung der Doppelbesteuerung in einer anderen internationalen Übereinkunft, durch die das Mitgliedstaat gebunden ist, resultiert.
 
 Siehe Fussnote zu Art. 27 Ziff. 3 Bst. a)
 
@@ -837,8 +828,12 @@ Siehe Fussnote zu Art. 27 Ziff. 3 Bst. a)
 
 EFTA-Übereink.
 
+b)
+
 Art. 34
 
+die mit Artikel 29 Absatz 5 unvereinbar sind, sofern die unterschiedliche
+Behandlung aus einem Doppelbesteuerungsabkommen oder aus Bestimmungen zur Vermeidung der Doppelbesteuerung in einer anderen internationalen Übereinkunft, durch die das Mitgliedstaat gebunden ist, resultiert.
 Öffentliches Beschaffungswesen
 
 Dieses Kapitel ist nicht so auszulegen, als auferlege es den Mitgliedstaaten Verpflichtungen in Bezug auf das öffentliche Beschaffungswesen.
@@ -865,11 +860,6 @@ gemäss Anhang R fortzusetzen.
 transparenten und gegenseitigen Zutritt zu den eigenen Beschaffungsmärkten zu
 sowie einen auf dem Grundsatz der Gleichbehandlung gestützten offenen und effektiven Wettbewerb.
 
-Kapitel XIII: Laufende Zahlungen
-Art. 38
-Laufende Zahlungen im Zusammenhang mit dem Waren-, Personen-, Dienstleistungs- oder Kapitalverkehr gemäss der Definition in Artikel 28 zwischen Mitgliedstaaten im Rahmen der Bestimmungen dieses Übereinkommens sind von allen
-Beschränkungen befreit.
-
 13
 
 SR 0.632.231.422
@@ -879,6 +869,11 @@ SR 0.632.231.422
 0.632.31
 
 Zollbehandlung EFTA
+
+Kapitel XIII: Laufende Zahlungen
+Art. 38
+Laufende Zahlungen im Zusammenhang mit dem Waren-, Personen-, Dienstleistungs- oder Kapitalverkehr gemäss der Definition in Artikel 28 zwischen Mitgliedstaaten im Rahmen der Bestimmungen dieses Übereinkommens sind von allen
+Beschränkungen befreit.
 
 Kapitel XIV: Ausnahmen und Schutzmassnahmen
 Art. 39
@@ -919,23 +914,19 @@ Behebung der aufgetretenen Schwierigkeiten erforderliche Mass hinausgehen. Bei
 der Wahl der Schutzmassnahmen ist solchen Massnahmen Vorrang einzuräumen,
 welche die Bestimmungen dieses Übereinkommens am wenigsten beeinträchtigen.
 3. Die Schutzmassnahmen sind gegen alle Mitgliedstaaten zu richten.
+
+18
+
+EFTA-Übereink.
+
+0.632.31
+
 4. Dieser Artikel beeinträchtigt nicht die Anwendung besonderer Schutzklauseln
 gemäss Anhänge dieses Übereinkommens oder spezifischer Schutzklauseln nach
 Artikel 5 des WTO-Übereinkommens über die Landwirtschaft14.
 Art. 41
 1. Ein Mitgliedstaat, der nach Artikel 40 Schutzmassnahmen ergreifen will, unterrichtet umgehend die anderen Mitgliedstaaten durch den Rat und übermittelt alle
 zweckdienlichen Informationen.
-
-14
-
-18
-
-SR 632.20 Anhang 1 A.3
-
-0.632.31
-
-EFTA-Übereink.
-
 2. Der Mitgliedstaat führt unverzüglich mit dem Rat Verhandlungen, um eine für
 alle annehmbare Lösung zu finden.
 3. Der betroffene Mitgliedstaat wendet die Schutzmassnahmen erst nach Ablauf
@@ -953,6 +944,16 @@ Zusammenarbeit im Rahmen der Wirtschafts- und Geldpolitik
 Art. 42
 Die Mitgliedstaaten tauschen Meinungen und Informationen bezüglich der Implementierung dieses Übereinkommens und dem Einfluss der Integration auf das wirtschaftliche Geschehen in den Staaten sowie auf deren Wirtschafts- und Geldpolitiken aus. Zudem können sie makro-ökonomische Zustände, Politiken und Ansichten
 besprechen. Der Meinungs- und Informationsaustausch findet auf nicht verbindlicher Basis statt.
+
+14
+
+SR 632.20 Anhang 1 A.3
+
+19
+
+0.632.31
+
+Zollbehandlung EFTA
 
 Kapitel XVI: Institutionelle Bestimmungen
 Art. 43
@@ -976,11 +977,6 @@ d)
 
 zu prüfen, ob die Mitgliedstaaten weitere Massnahmen treffen sollten, um
 die Verwirklichung der Ziele der Assoziation zu fördern;
-19
-
-0.632.31
-
-Zollbehandlung EFTA
 
 e)
 
@@ -1020,14 +1016,18 @@ Beschlüsse und Empfehlungen, für die Stimmenmehrheit vorgesehen ist, erfordern
 die bejahende Stimme von drei Mitgliedstaaten.
 6. Ändert sich die Zahl der Mitgliedstaaten, so kann der Rat beschliessen, die Zahl
 der erforderlichen Stimmen für Beschlüsse und Empfehlungen, für welche Stimmenmehrheit vorgesehen ist, neu festzusetzen.
+
+20
+
+0.632.31
+
+EFTA-Übereink.
+
 Art. 44
 
 Administrative Vorkehrungen der Assoziation
 
 Der Rat fasst Beschlüsse, um
-
-20
-
 a)
 
 die Verfahrensregeln des Rates und aller anderen Organe der Assoziation
@@ -1043,10 +1043,6 @@ c)
 die erforderlichen finanziellen Vorkehrungen für die Verwaltungsausgaben
 der Assoziation, das Verfahren für die Aufstellung des Budgets sowie die
 Aufteilung dieser Ausgaben auf die Mitgliedstaaten zu treffen.
-
-0.632.31
-
-EFTA-Übereink.
 
 Art. 45
 
@@ -1082,7 +1078,12 @@ eine vertiefte Überprüfung der Angelegenheit bezüglich einer zufrieden stelle
 Lösung nötig sind. Zu diesem Zweck überprüft der Rat alle Möglichkeiten für das
 gute Funktionieren dieses Übereinkommens.
 3. Ein Treffen des Rates wird innerhalb von 30 Tagen ab Erhalt des Konsultationsantrags stattfinden.
+21
+
+0.632.31
 Art. 48
+
+Zollbehandlung EFTA
 
 Schiedsgerichtsbarkeit
 
@@ -1093,13 +1094,6 @@ beigelegt, so kann die Streitigkeit von einem oder mehreren Vertragsstaaten, wel
 an ihr beteiligt sind, durch schriftliche Notifikation an die fehlbare Partei zum Gegenstand eines Schiedsgerichtsverfahrens gemacht werden. Eine Kopie dieser Notifikation wird allen Mitgliedstaaten zugestellt, damit diese entscheiden können, ob
 die Angelegenheit ihre Interessen erheblich berühre. Wird die Unterbreitung von
 Streitigkeiten über die gleiche Frage mit demselben Vertragsstaat von mehr als
-
-21
-
-0.632.31
-
-Zollbehandlung EFTA
-
 einem Mitgliedstaat beantragt, so entscheidet, sofern dies machbar ist, ein einziges
 Schiedsgericht über alle Streitigkeiten.
 2. Einem an der Streitsache unbeteiligten Mitgliedstaat ist es durch Zustellung einer
@@ -1129,17 +1123,7 @@ Rechte und Pflichten der Mitgliedstaaten
 Die Mitgliedstaaten treffen alle geeigneten Massnahmen allgemeiner oder besonderer Art zur Sicherstellung der Erfüllung derjenigen Verpflichtungen, die sich aus
 diesem Übereinkommen ergeben. Sie enthalten sich aller Massnahmen, welche die
 Verwirklichung der Ziele dieses Abkommens gefährden könnten.
-Art. 51
 
-Transparenz
-
-1. Die Mitgliedstaaten veröffentlichen ihre Rechtsvorschriften oder machen ihre
-Rechts-, Verwaltungs- und Verfahrensvorschriften sowie ihre gerichtlichen Urteile
-allgemeiner Anwendung auf andere Weise öffentlich zugänglich. Das Gleiche gilt
-auch für die internationalen Abkommen, welche das Funktionieren dieses Übereinkommens beeinflussen könnten.
-2. Die Mitgliedstaaten beantworten spezifische Fragen unverzüglich und informieren
-einander auf Wunsch über Angelegenheiten, auf die im Absatz 1 Bezug genommen
-wird.
 15
 16
 
@@ -1152,6 +1136,15 @@ SR 0.631.112.514
 
 EFTA-Übereink.
 
+Art. 51
+
+Transparenz
+
+1. Die Mitgliedstaaten veröffentlichen ihre Rechtsvorschriften oder machen ihre
+Rechts-, Verwaltungs- und Verfahrensvorschriften sowie ihre gerichtlichen Urteile
+allgemeiner Anwendung auf andere Weise öffentlich zugänglich. Das Gleiche gilt
+auch für die internationalen Abkommen, welche das Funktionieren dieses Übereinkommens beeinflussen könnten.
+2. Die Mitgliedstaaten beantworten spezifische Fragen unverzüglich und informieren einander auf Wunsch über Angelegenheiten, auf die im Absatz 1 Bezug genommen wird.
 Art. 52
 
 Geheimhaltung
@@ -1182,13 +1175,6 @@ Anhang K
 Anhang L
 Anhang M
 Anhang N
-Anhang O
-Anhang P
-Anhang Q
-Anhang R
-Anhang S
-Anhang T
-Anhang U
 
 Ursprungsregeln
 Gegenseitige Amtshilfe im Zollbereich
@@ -1206,6 +1192,21 @@ Freizügigkeit
 Vorbehalte von Island betreffend Investitionen und Dienstleistungen
 Vorbehalte von Liechtenstein betreffend Investitionen und Dienstleistungen
 Vorbehalte von Norwegen betreffend Investitionen und Dienstleistungen
+
+23
+
+0.632.31
+
+Anhang O
+Anhang P
+Anhang Q
+Anhang R
+Anhang S
+Anhang T
+Anhang U
+
+Zollbehandlung EFTA
+
 Vorbehalte der Schweiz betreffend Investitionen und Dienstleistungen
 Landverkehr
 Luftverkehr
@@ -1215,19 +1216,10 @@ Schiedsgerichtsbarkeit
 Territoriale Anwendung
 
 Der Rat ist befugt, die Bestimmungen dieses Absatzes zu ändern.
-
-23
-
-0.632.31
-
-Zollbehandlung EFTA
-
 3. Der Rat ist befugt, die Anhänge A, C, H, S und T sowie die Anlagen zu den
 Anhängen E, F, K, P, Q und R zu ändern, sofern in den Anhängen nichts anderes
 bestimmt wurde.
-4. Der Ausschuss über die gegenseitige Anerkennung von Konformitätsbewertungen
-ist befugt, Artikel 4 und die Anlagen 1 und 2 von Anhang I zu ändern. Er informiert
-den Rat über seine Beschlussfassung.
+4. Der Ausschuss über die gegenseitige Anerkennung von Konformitätsbewertungen ist befugt, Artikel 4 und die Anlagen 1 und 2 von Anhang I zu ändern. Er informiert den Rat über seine Beschlussfassung.
 Art. 54
 
 Ratifikation
@@ -1257,19 +1249,18 @@ angemessen erachtet werden. Solche Übereinkommen werden den Mitgliedstaaten
 zur Annahme unterbreitet und treten in Kraft, sofern sie von allen Mitgliedstaaten
 angenommen werden. Die Annahmeurkunden werden beim Depositar hinterlegt, der
 allen andern Mitgliedstaaten eine entsprechende Notifikation übermittelt.
-3. Jeder diesem Übereinkommen beitretende Staat bemüht sich darum, Vertragspartei der zwischen den Mitgliedstaaten mit Drittstaaten, Staatenverbänden oder internationalen Organisationen abgeschlossenen Freihandelsabkommen zu werden.
-Art. 57
-
-Rücktritt
-
-1. Jeder Mitgliedstaat kann von diesem Übereinkommen zurücktreten, vorausgesetzt, dass er seinen Rücktritt zwölf Monate vorher schriftlich dem Hinterlegungsstaat mitteilt. Dieser hat die anderen Mitgliedstaaten davon zu unterrichten.
-
 24
 
 0.632.31
 
 EFTA-Übereink.
 
+3. Jeder diesem Übereinkommen beitretende Staat bemüht sich darum, Vertragspartei der zwischen den Mitgliedstaaten mit Drittstaaten, Staatenverbänden oder internationalen Organisationen abgeschlossenen Freihandelsabkommen zu werden.
+Art. 57
+
+Rücktritt
+
+1. Jeder Mitgliedstaat kann von diesem Übereinkommen zurücktreten, vorausgesetzt, dass er seinen Rücktritt zwölf Monate vorher schriftlich dem Hinterlegungsstaat mitteilt. Dieser hat die anderen Mitgliedstaaten davon zu unterrichten.
 2. Bevor der Rücktritt in Kraft tritt, einigen sich die Mitgliedstaaten über geeignete
 Vorkehrungen und eine gerechte Aufteilung der mit dem Rücktritt in Verbindung
 stehenden Kosten.
@@ -1357,9 +1348,8 @@ Sachlicher Geltungsbereich
 (1) Die Mitgliedstaaten leisten einander in den unter ihre Zuständigkeit fallenden
 Bereichen in der Form und unter den Voraussetzungen, die in diesem Anhang vorgesehen sind, Amtshilfe bei der Sicherstellung der ordnungsgemässen Anwendung
 des Zollrechts, insbesondere bei der Verhütung und der Aufdeckung von Zuwiderhandlungen gegen das Zollrecht und bei Ermittlungen im Zollbereich.
-(2) Die Amtshilfe im Zollbereich im Sinne dieses Anhangs betrifft alle Verwaltungsbehörden der Mitgliedstaaten, die für die Anwendung dieses Anhangs zuständig
-sind. Sie berührt nicht die Vorschriften über die gegenseitige Amtshilfe in Strafsachen. Sie betrifft ferner nicht Informationen, die bei der Ausübung von Befugnissen
-auf Antrag der Justizbehörden erlangt werden, es sei denn, dass Letztere der Weitergabe dieser Informationen zustimmen.
+(2) Die Amtshilfe im Zollbereich im Sinne dieses Anhangs betrifft alle Verwaltungsbehörden der Mitgliedstaaten, die für die Anwendung dieses Anhangs zuständig sind. Sie berührt nicht die Vorschriften über die gegenseitige Amtshilfe in Strafsachen. Sie betrifft ferner nicht Informationen, die bei der Ausübung von
+Befugnissen auf Antrag der Justizbehörden erlangt werden, es sei denn, dass Letztere der Weitergabe dieser Informationen zustimmen.
 Art. 3
 
 Amtshilfe auf Ersuchen
@@ -1554,9 +1544,10 @@ Datenschutz
 für den Dienstgebrauch bestimmt, gleichgültig, in welcher Form sie erteilt werden.
 Sie unterliegen dem Dienstgeheimnis und geniessen den Schutz der für derartige
 Auskünfte geltenden Rechtsvorschriften des Mitgliedstaats, der sie erhalten hat.
-(2) Personenbezogene Daten, d.h. alle Auskünfte, die sich auf eine identifizierte oder
-identifizierbare Person beziehen, dürfen nur ausgetauscht werden, wenn der empfangende Mitgliedstaat sich verpflichtet, für einen Schutz dieser Daten zu sorgen,
-der dem in diesem Fall im übermittelnden Mitgliedstaat geltenden Schutz mindestens gleichwertig ist.
+(2) Personenbezogene Daten, d.h. alle Auskünfte, die sich auf eine identifizierte
+oder identifizierbare Person beziehen, dürfen nur ausgetauscht werden, wenn der
+empfangende Mitgliedstaat sich verpflichtet, für einen Schutz dieser Daten zu sorgen, der dem in diesem Fall im übermittelnden Mitgliedstaat geltenden Schutz
+mindestens gleichwertig ist.
 Art. 11
 
 Verwendung der Auskünfte
@@ -1574,7 +1565,8 @@ EFTA-Übereink.
 
 auferlegten Beschränkungen. In derartigen Fällen können Auskünfte an die für die
 Bekämpfung des unerlaubten Drogenhandels unmittelbar zuständigen Stellen weitergegeben werden.
-(2) Absatz 1 steht der Verwendung von Auskünften bei Gerichts- oder Verwaltungsverfahren wegen Zuwiderhandlungen gegen das Zollrecht nicht entgegen. Die zuständige Behörde, welche diese Auskünfte erteilt hat, wird von einer derartigen
+(2) Absatz 1 steht der Verwendung von Auskünften bei Gerichts- oder Verwaltungsverfahren wegen Zuwiderhandlungen gegen das Zollrecht nicht entgegen. Die
+zuständige Behörde, welche diese Auskünfte erteilt hat, wird von einer derartigen
 Verwendung unverzüglich unterrichtet.
 (3) Die Mitgliedstaaten können die nach Massgabe dieses Anhangs erhaltenen
 Auskünfte und eingesehenen Schriftstücke als Beweismittel in Protokollen, Berichten und für Zeugenvernehmungen sowie in gerichtlichen Verfahren und Ermittlungen verwenden.
@@ -1598,9 +1590,7 @@ Art. 14
 
 Durchführung
 
-(1) Die Durchführung dieses Anhangs wird den Zolldienststellen der Mitgliedstaaten
-übertragen. Sie beschliessen alle zu seiner Durchführung notwendigen praktischen
-Massnahmen und Vereinbarungen und tragen dabei den geltenden Datenschutzbestimmungen Rechnung.
+(1) Die Durchführung dieses Anhangs wird den Zolldienststellen der Mitgliedstaaten übertragen. Sie beschliessen alle zu seiner Durchführung notwendigen praktischen Massnahmen und Vereinbarungen und tragen dabei den geltenden Datenschutzbestimmungen Rechnung.
 (2) Die Mitgliedstaaten konsultieren und unterrichten einander über die Einzelheiten
 der Durchführungsbestimmungen, die sie nach diesem Anhang erlassen. Sie tauschen durch das EFTA-Sekretariat insbesondere die Liste der zuständigen Behörden
 aus, die ermächtigt sind, im Sinne dieses Anhangs tätig zu werden.
@@ -2788,37 +2778,43 @@ Zollansatz für EFTA
 MFN
 angewendet
 
+ex 1106.
+
+3000
+2008.
+
+2009.
+
+ex 2309
+1000
+9003
+
+21
+
 Mehl, Griess und Pulver von trockenen Hülsenfrüchten der Nr. 0713, von Sagomark oder von Wurzeln
 oder Knollen der Nr. 0714 und von
 Erzeugnissen des Kapitels 8:
-3000 – von Erzeugnissen des Kapitels 8
+– von Erzeugnissen des Kapitels 8
 0
-2008.
 Früchte und andere geniessbare Pflanzenteile, in
 0
 anderer Weise zubereitet oder haltbar gemacht, auch
 mit Zusatz von Zucker oder anderen Süssstoffen
 oder von Alkohol, anderweit weder genannt noch
 inbegriffen:
-2009.
 Fruchtsäfte (einschliesslich Traubenmost) oder
 20%
 Gemüsesäfte, nicht gegoren, ohne Zusatz von
 Alkohol, auch mit Zusatz von Zucker oder anderen
 Süssstoffen:
-ex 2309
 Zubereitungen der für die Tierfütterung
 verwendeten Art:
-1000 – Hunde- oder Katzenfutter, in Aufmachungen für 0
+– Hunde- oder Katzenfutter, in Aufmachungen für 0
 den Einzelverkauf
-9003 – – Vormischungen für die Tierfütterung
+– – Vormischungen für die Tierfütterung
 0
 
 Konzession
-
-ex 1106.
-
-21
 
 frei
 frei
@@ -2891,7 +2887,7 @@ geeignet.
 – andere:
 0511. 99
 – – andere:
-– Blutmehl, nicht zur menschlichen Ernährung
+Blutmehl, nicht zur menschlichen Ernährung
 geeignet:
 0511. 99 11 – – – – zu Futterzwecken
 3,53
@@ -3113,8 +3109,8 @@ ex 1209. 19
 – – andere:
 1209. 19 02 – – – Samen von Mangold
 29,06
-1209. 19 09 – – – andere (andere als Samen von Weissrüben und 29,06
-Kohlrüben)
+1209. 19 09 – – – andere (andere als Samen von Weissrüben 29,06
+und Kohlrüben)
 – Samen von Futterpflanzen, ausgenommen Samen
 von Rüben:
 ex 1209. 22
@@ -3350,8 +3346,7 @@ weniger als 1,5 Gewichtsprozente Milchfett,
 oder Mate und Zubereitungen auf der Grundlage solcher Auszüge, Essenzen oder
 Konzentrate oder auf der Grundlage von Tee
 oder Mate:
-– – Auszüge, Essenzen und Konzentrate aus Tee
-frei
+– – Auszüge, Essenzen und Konzentrate aus Tee frei
 – – Zubereitungen auf der Grundlage von Tee oder 3 %
 Mate
 – – andere:
@@ -3653,8 +3648,7 @@ behandelt:
 – frisch:
 – – vom 1. Mai bis 25. Oktober:
 – – – Nelken:
-10 31 – – – – innerhalb des Zollkontingents (K–Nr. 13)
-25.–
+10 31 – – – – innerhalb des Zollkontingents (K–Nr. 13) 25.–
 – – – Rosen:
 24
 
@@ -3701,8 +3695,7 @@ Meistbegünsti- Konzession
 gungsansatz
 (MFN)
 
-10 41 – – – – innerhalb des Zollkontingents (K–Nr. 13)
-12.50
+10 41 – – – – innerhalb des Zollkontingents (K–Nr. 13) 12.50
 Blattwerk, Blätter, Zweige und andere Pflanzenteile,
 ohne Blüten oder Blütenknospen, sowie Gräser,
 Moose und Flechten, zu Binde- oder Zierzwecken,
@@ -3714,8 +3707,7 @@ frei
 – andere:
 – – frisch:
 – – – verholzend:
-91 11 – – – – Weihnachtsbäume und Nadelholzzweige
-frei
+91 11 – – – – Weihnachtsbäume und Nadelholzzweige frei
 91 19 – – – – andere
 5.–
 91 90 – – – andere
@@ -3747,29 +3739,25 @@ gekühlt:
 10 11 – – – vom 1. Mai bis 30. Juni
 –.20
 – – – vom 1. Juli bis 30. April:
-10 13 – – – – innerhalb des Zollkontingents (K–Nr. 15)
-–.20
+10 13 – – – – innerhalb des Zollkontingents (K–Nr. 15) –.20
 – – andere Speisezwiebeln und Schalotten:
 – – – weisse Speisezwiebeln, mit grünem Rohr
 (Cipollotte):
 10 20 – – – – vom 31. Oktober bis 31. März
 2.90
 – – – – vom 1. April bis 30. Oktober:
-10 21 – – – – innerhalb des Zollkontingents (K–Nr. 15)
-2.90
+10 21 – – – – innerhalb des Zollkontingents (K–Nr. 15) 2.90
 – – – weisse, flache Speisezwiebeln, mit einem
 Durchmesser von 35 mm oder weniger:
 10 30 – – – – vom 31. Oktober bis 31. März
 2.90
 – – – – vom 1. April bis 30. Oktober:
-10 31 – – – – – innerhalb des Zollkontingents (K–Nr. 15)
-2.90
+10 31 – – – – – innerhalb des Zollkontingents (K–Nr. 15) 2.90
 – – – Wildzwiebeln (Lampagioni):
 10 40 – – – – vom 16. Mai bis 29. Mai
 2.90
 – – – – vom 30. Mai bis 15. Mai:
-10 41 – – – – – innerhalb des Zollkontingents (K–Nr. 15)
-2.90
+10 41 – – – – – innerhalb des Zollkontingents (K–Nr. 15) 2.90
 – – – Speisezwiebeln mit einem Durchmesser von
 70 mm oder mehr:
 10 50 – – – – vom 16. Mai bis 29. Mai
@@ -3819,22 +3807,19 @@ gungsansatz
 (MFN)
 
 – – – – vom 30. Mai bis 15. Mai:
-10 51 – – – – – innerhalb des Zollkontingents (K-Nr. 15)
-2.90
+10 51 – – – – – innerhalb des Zollkontingents (K-Nr. 15) 2.90
 – – – Speisezwiebeln mit einem Durchmesser von
 weniger als 70 mm, rote und weisse Sorten,
 andere als solche der Nrn. 0703.1030/1039:
 10 60 – – – – vom 16. Mai bis 29. Mai
 2.90
 – – – – vom 30. Mai bis 15. Mai:
-10 61 – – – – – innerhalb des Zollkontingents (K-Nr. 15)
-2.90
+10 61 – – – – – innerhalb des Zollkontingents (K-Nr. 15) 2.90
 – – – andere Speisezwiebeln:
 10 70 – – – – vom 16. Mai bis 29. Mai
 2.90
 – – – – vom 30. Mai bis 15. Mai:
-10 71 – – – – – innerhalb des Zollkontingents (K-Nr. 15)
-2.90
+10 71 – – – – – innerhalb des Zollkontingents (K-Nr. 15) 2.90
 10 80 – – – Schalotten
 2.90
 0705.
@@ -4196,17 +4181,14 @@ verwendeten Art:
 – Hunde- oder Katzenfutter, in Aufmachungen für
 den Einzelverkauf:
 10 10 – – Backfutter
+5.90
 – – in luftdicht verschlossenen Behältnissen:
 10 21 – – – Milch- oder Molkepulver enthaltend
-10 29 – – – andere
-
-5.90
-
-frei
-
 12.80
+10 29 – – – andere
 11.–
 
+frei
 frei
 frei
 
@@ -4253,9 +4235,9 @@ Art. 4
 
 Angleichung der Gesetze
 
-1. Die Mitgliedstaaten sorgen für die Angleichung ihrer Gesetze und Regelungen für
-den Verkehr mit Saatgut der in den Rechtserlassen gemäss Anlage 1 Teil 2 genannten und der in den Rechtserlassen gemäss Anlage 1 Teile 1 und 2 nicht genannten
-Kulturarten.
+1. Die Mitgliedstaaten sorgen für die Angleichung ihrer Gesetze und Regelungen
+für den Verkehr mit Saatgut der in den Rechtserlassen gemäss Anlage 1 Teil 2
+genannten und der in den Rechtserlassen gemäss Anlage 1 Teile 1 und 2 nicht genannten Kulturarten.
 2. Die Mitgliedstaaten verpflichten sich, bei Erlass einer neuen Rechtsvorschrift die
 Möglichkeit zu prüfen, diesen neuen Bereich in den vorliegenden Anhang einzubeziehen.
 3. Die Mitgliedstaaten verpflichten sich, bei Änderung einer Rechtsvorschrift für
@@ -4713,7 +4695,8 @@ Ausschuss für ökologische Erzeugnisse
 1. Der Rat setzt einen Ausschuss für ökologische Erzeugnisse ein, nachfolgend
 «Ausschuss» genannt, der alle Fragen im Zusammenhang mit diesem Anhang und
 seiner Durchführung prüft.
-2. Der Ausschuss prüft regelmässig die Entwicklung der unter diesen Anhang fallenden Rechtserlasse der Mitgliedstaaten. Er ist insbesondere dafür zuständig,
+2. Der Ausschuss prüft regelmässig die Entwicklung der unter diesen Anhang
+fallenden Rechtserlasse der Mitgliedstaaten. Er ist insbesondere dafür zuständig,
 (a) die Gleichwertigkeit der Rechtserlasse der Mitgliedstaaten im Hinblick auf
 ihre Aufnahme in Anlage 1 zu prüfen;
 
@@ -4836,8 +4819,8 @@ Hörfunkdienste;
 
 Fernsehdienste.
 
-3. «Technische Spezifikation»: Spezifikation, die in einem Schriftstück enthalten ist,
-das Merkmale für ein Erzeugnis vorschreibt, wie Qualitätsstufen, Gebrauchstauglichkeit, Sicherheit oder Abmessungen, einschliesslich der Vorschriften über
+3. «Technische Spezifikation»: Spezifikation, die in einem Schriftstück enthalten
+ist, das Merkmale für ein Erzeugnis vorschreibt, wie Qualitätsstufen, Gebrauchstauglichkeit, Sicherheit oder Abmessungen, einschliesslich der Vorschriften über
 Verkaufsbezeichnung, Terminologie, Symbole, Prüfungen und Prüfverfahren, Verpackung, Kennzeichnung und Beschriftung des Erzeugnisses sowie über Konformitätsbewertungsverfahren.
 Unter den Begriff «technische Spezifikation» fallen ferner die Herstellungsmethoden
 und -verfahren für die Erzeugnisse, die zur menschlichen und tierischen Ernährung
@@ -4879,9 +4862,8 @@ dieser Dienste abstellt;
 
 ist eine Vorschrift nicht als speziell auf die Dienste der Informationsgesellschaft abzielend zu betrachten, wenn sie sich lediglich indirekt oder im Sinne eines Nebeneffekts auf diese Dienste auswirkt.
 
-6. «Norm»: technische Spezifikation, die von einem anerkannten Normungsgremium
-zur wiederholten oder ständigen Anwendung angenommen wurde, deren Einhaltung
-jedoch nicht zwingend vorgeschrieben ist und die unter eine der nachstehend genannten Kategorien fällt:
+6. «Norm»: technische Spezifikation, die von einem anerkannten Normungsgremium zur wiederholten oder ständigen Anwendung angenommen wurde, deren
+Einhaltung jedoch nicht zwingend vorgeschrieben ist und die unter eine der nachstehend genannten Kategorien fällt:
 –
 
 internationale Norm: Norm, die von einer internationalen Normungsorganisation angenommen wird und der Öffentlichkeit zugänglich ist;
@@ -4987,8 +4969,9 @@ EFTA-Übereink.
 
 0.632.31
 
-2. Die Mitgliedstaaten können bei dem Mitgliedstaat, der einen Entwurf einer technischen Vorschrift unterbreitet hat, Bemerkungen vorbringen, die dieser Mitgliedstaat bei der weiteren Ausarbeitung der technischen Vorschrift so weit wie möglich
-berücksichtigt.
+2. Die Mitgliedstaaten können bei dem Mitgliedstaat, der einen Entwurf einer
+technischen Vorschrift unterbreitet hat, Bemerkungen vorbringen, die dieser Mitgliedstaat bei der weiteren Ausarbeitung der technischen Vorschrift so weit wie
+möglich berücksichtigt.
 3. Die Mitgliedstaaten teilen dem Rat unverzüglich den endgültigen Wortlaut einer
 technischen Vorschrift mit.
 4. Die auf Grund dieses Artikels übermittelten Informationen gelten nicht als vertraulich, es sei denn, dies wird von dem notifizierenden Mitgliedstaat ausdrücklich
@@ -5026,8 +5009,8 @@ Vorschriften betreffend Dienste dürfen nicht die kulturpolitischen Massnahmen,
 insbesondere im Bereich der audiovisuellen Medien, berühren, die gegebenenfalls
 von den Mitgliedstaaten im Einklang mit den internationalen Verpflichtungen unter
 Berücksichtigung ihrer sprachlichen Vielfalt, der nationalen und regionalen Besonderheiten sowie ihres Kulturerbes getroffen werden.
-4. Der betroffene Mitgliedstaat unterrichtet den Rat über die Massnahmen, die er auf
-Grund der ausführlichen Stellungnahmen zu ergreifen beabsichtigt.
+4. Der betroffene Mitgliedstaat unterrichtet den Rat über die Massnahmen, die er
+auf Grund der ausführlichen Stellungnahmen zu ergreifen beabsichtigt.
 5. Im Hinblick auf die Vorschriften betreffend Dienste nennt der betreffende Mitgliedstaat gegebenenfalls die Gründe, aus denen die ausführlichen Stellungnahmen
 nicht berücksichtigt werden können.
 
@@ -5055,8 +5038,8 @@ Mitgliedstaaten oder für freiwillige Vereinbarungen, durch die die Mitgliedstaa
 die Verpflichtungen aus einem internationalen Übereinkommen erfüllen, wodurch
 gemeinsame technische Spezifikationen oder Vorschriften betreffend Dienste in
 Kraft gesetzt werden.
-2. Artikel 3 gilt nicht für Rechts- und Verwaltungsvorschriften, die die Mitgliedstaaten in Bezug auf ein Herstellungsverbot erlassen, sofern diese Bestimmungen den
-freien Warenverkehr nicht behindern.
+2. Artikel 3 gilt nicht für Rechts- und Verwaltungsvorschriften, die die Mitgliedstaaten in Bezug auf ein Herstellungsverbot erlassen, sofern diese Bestimmungen
+den freien Warenverkehr nicht behindern.
 3. Artikel 3 gilt nicht für technische Spezifikationen oder sonstige Vorschriften oder
 für Vorschriften betreffend Dienste im Sinne des Artikels 1 Ziffer 7 dritter Gedankenstrich.
 Art. 5
@@ -5133,32 +5116,22 @@ Anlage 1 verbindlich vorgeschriebenen Konformitätsbewertungsverfahren.
 Anlage ist in sektorale Kapitel gegliedert, die grundsätzlich wiederum wie folgt
 unterteilt sind:
 Abschnitt I:
-
 Rechts- und Verwaltungsvorschriften,
-
 Abschnitt II:
-
 Konformitätsbewertungsstellen,
-
 Abschnitt III:
-
 benennende Behörden,
-
 Abschnitt IV:
-
 besondere Grundsätze für die Benennung der Konformitätsbewertungsstellen,
-
 Abschnitt V:
-
 gegebenenfalls zusätzliche Bestimmungen.
-
 3. Anlage 2 enthält die allgemeinen Grundsätze für die Benennung der Konformitätsbewertungsstellen.
 Art. 4
 
 Ursprung
 
-1. Dieser Anhang gilt, vorbehaltlich besonderer Bestimmungen der Anlage 1, für die
-Ursprungswaren der Mitgliedstaaten30.
+1. Dieser Anhang gilt, vorbehaltlich besonderer Bestimmungen der Anlage 1, für
+die Ursprungswaren der Mitgliedstaaten30.
 2. Sofern diese Waren auch unter das Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen zwischen der Schweiz und der Europäischen
 Gemeinschaft fallen, findet dieser Anhang ebenfalls Anwendung auf die Waren der
 Europäischen Gemeinschaft.
@@ -5213,7 +5186,8 @@ nach Anlage 2 vorbehaltlich der Bestimmungen des Abschnitts IV der Anlage 1
 entsprechen. Die in den Gebieten der Mitgliedstaaten bestehenden Systeme zur
 Akkreditierung von Konformitätsbewertungsstellen können für diesen Vergleich
 herangezogen werden.
-3. Die Überprüfung erfolgt nach dem Verfahren, das vom Ausschuss festgelegt wird.
+3. Die Überprüfung erfolgt nach dem Verfahren, das vom Ausschuss festgelegt
+wird.
 
 81
 
@@ -5280,7 +5254,8 @@ die Prüfung der Rechts- und Verwaltungsvorschriften, die einer der
 Mitgliedstaaten nach Artikel 12 notifiziert, zwecks Bewertung der Auswirkungen auf den Anhang und Änderung der betroffenen Abschnitte
 der Anlage 1.
 
-5. Der Ausschuss kann auf Vorschlag eines Mitgliedstaats die Anlagen dieses Anhangs ändern.
+5. Der Ausschuss kann auf Vorschlag eines Mitgliedstaats die Anlagen dieses
+Anhangs ändern.
 6. Der Vorsitzende des Ausschusses informiert den Rat unverzüglich über alle
 gefassten Beschlüsse.
 Art. 11
@@ -5333,8 +5308,8 @@ Informationen von einer in ihrem Gebiet ansässigen Person für die zuständige 
 auch an die zuständige Behörde der anderen Mitgliedstaaten oder direkt an den
 Hersteller oder gegebenenfalls an seinen im Gebiet der anderen Mitgliedstaaten
 ansässigen Bevollmächtigten wenden, um diese Informationen zu erhalten.
-4. Jeder Mitgliedstaat unterrichtet unverzüglich die anderen Mitgliedstaaten über die
-in ihrem Gebiet getroffenen Schutzmassnahmen.
+4. Jeder Mitgliedstaat unterrichtet unverzüglich die anderen Mitgliedstaaten über
+die in ihrem Gebiet getroffenen Schutzmassnahmen.
 Art. 13
 
 Streitbeilegung
@@ -6117,8 +6092,8 @@ EFTA-Übereink.
 Entscheidung der Kommission vom 16. September 1998
 über eine gemeinsame technische Vorschrift für allgemeine
 Anschaltebedingungen für den europaweiten, öffentlichen,
-zellularen, terrestrischen Digital-Mobilfunk, Phase II
-(2. Ausgabe) (Bekanntgegeben unter Aktenzeichen K(1998)
+zellularen, terrestrischen Digital-Mobilfunk, Phase II (2.
+Ausgabe) (Bekanntgegeben unter Aktenzeichen K(1998)
 2720) (98/574/EG) (ABl. L 278 vom 15.10.1998, S. 30)
 Entscheidung der Kommission vom 16. September 1998
 über eine gemeinsame technische Vorschrift für allgemeine
@@ -6769,10 +6744,10 @@ Schweiz
 Bundesgesetz vom 9. Juni 1977 über das Messwesen
 (AS 1977 2394), zuletzt geändert am 18. Juni 1993
 (AS 1993 3149)
-Einheiten-Verordnung vom 23. November 1994
-(AS 1994 3109)
-Längenmessmittel-Verordnung vom 8. April 1991
-(AS 1991 1306)
+Einheiten-Verordnung vom 23. November 1994 (AS 1994
+3109)
+Längenmessmittel-Verordnung vom 8. April 1991 (AS 1991
+1306)
 Verordnung vom 1. Dezember 1986 über Messapparate für
 Flüssigkeiten ausser Wasser (AS 1987 216)
 Gewichtsstücke-Verordnung vom 15. August 1986 (AS 1986
@@ -7611,15 +7586,11 @@ Die Liste der für die Erteilung der Betriebserlaubnis zuständigen Behörden, d
 technischen Überwachungsdienste und der Begutachtungsstellen wird vom Ausschuss nach dem Verfahren des Artikels 11 dieses Anhangs aufgestellt und fortgeschrieben.
 EWR-EFTA-Staaten
 Island
-
-Justizministerium
-
 Liechtenstein
-
-Die Regierung von Liechtenstein66
-
 Norwegen
 
+Justizministerium
+Die Regierung von Liechtenstein66
 Transport- und Kommunikationsministerium
 
 Schweiz
@@ -7649,7 +7620,7 @@ Scheibenwischer, die Lenkanlage, die Funkentstörung von
 Fremdzündungsmotoren, Bremsanlagen, Massnahmen gegen
 die Emission verunreinigender Stoffe aus Dieselmotoren,
 den Anbau der Beleuchtungs- und Lichtsignaleinrichtungen,
-die Bauartgenehmigung der Beleuchtungs- und Lichtsgnal-
+die Bauartgenehmigung der Beleuchtungs- und Lichtsgnaleinrichtungen, die Abschleppeinrichtung und den
 
 Die Regierung von Liechtenstein ist befugt, künftig die geeigneten nationalen
 Verwaltungsgremien als Konformitätsbewertungsstellen zu bezeichnen.
@@ -7662,7 +7633,6 @@ EFTA-Übereink.
 
 Schweiz
 
-einrichtungen, die Abschleppeinrichtung und den
 Rückwärtsgang, Einbau, Position, Funktionsweise und
 Kennzeichnung der Betätigungseinrichtungen, bestimmte
 Bauteile und Merkmale von Zugmaschinen auf Rädern:
@@ -7723,8 +7693,6 @@ Teile der folgenden Rechts- und Verwaltungsvorschriften.
 Bestimmungen des Artikels 1 Absatz 1
 EWR-EFTA-Staaten
 
-134
-
 Futterzusatzstoffe:
 Richtlinie des Rates vom 18. April 1983 über Leitlinien zur
 Beurteilung bestimmter Erzeugnisse für die Tierernährung
@@ -7745,12 +7713,14 @@ Richtlinie des Rates vom 29. Oktober 1993 über zusätzliche
 Massnahmen im Bereich der amtlichen Lebensmittelüberwachung (93/99/EWG) (ABl. L 290 vom 24.11.1993, S. 14)
 mit späteren in das EWR-Abkommen übernommenen
 Änderungen.
+Kosmetika:
+
+134
 
 0.632.31
 
 EFTA-Übereink.
 
-Kosmetika:
 Richtlinie des Rates vom 14. Juni 1993 zur sechsten
 Änderung der Richtlinie 76/768/EWG zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über kosmetische
@@ -7795,17 +7765,13 @@ der Richtlinie 65/65/EWG zur Angleichung der Rechts- und
 Verwaltungsvorschriften über Arzneispezialitäten
 (87/21/EWG) (ABl. L 15 vom 17.1.1987, S. 36)
 
+Richtlinie der Kommission vom 19. Juli 1991 zur Änderung
 135
 
 0.632.31
 
-Schweiz
-
-136
-
 Zollbehandlung EFTA
 
-Richtlinie der Kommission vom 19. Juli 1991 zur Änderung
 des Anhangs der Richtlinie 75/318/EWG des Rates zur
 Angleichung der Rechts- und Verwaltungsvorschriften der
 Mitgliedstaaten über die analytischen, toxikologischpharmakologischen und ärztlichen oder klinischen Vorschriften und Nachweise über Versuche mit Arzneimitteln
@@ -7814,6 +7780,11 @@ Tierarzneimittel:
 Richtlinie des Rates vom 22. Dezember 1986 zur Änderung
 der Richtlinie 81/852/EWG über die analytischen, toxikologisch-pharmakologischen und tierärztlichen oder klinischen
 Vorschriften und Nachweise über Versuche mit Tierarzneimitteln (87/20/EWG) (ABl. L 15 vom 17.1.1987, S. 34)
+
+Schweiz
+
+136
+
 Richtlinie der Kommission vom 20. März 1992 zur
 Änderung des Anhangs der Richtlinie 81/852/EWG des
 Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die analytischen, toxikologisch- pharmakologischen und tierärztlichen oder klinischen Vorschriften und
@@ -8312,13 +8283,13 @@ Anhang I – Anlage 2
 Allgemeine Grundsätze für die Benennung
 der Konformitätsbewertungsstellen
 A. Allgemeine Bedingungen und Anforderungen
-1. Im Rahmen dieses Anhangs tragen die benennenden Behörden die alleinige Verantwortung für die fachliche Kompetenz und Leistungsfähigkeit der von ihnen
+1. Im Rahmen dieses Anhangs tragen die benennenden Behörden die alleinige
+Verantwortung für die fachliche Kompetenz und Leistungsfähigkeit der von ihnen
 benannten Stellen und benennen nur solche Stellen, die ihrer Zuständigkeit unterstellt sind und Rechtspersönlichkeit besitzen.
-2. Die benennenden Behörden benennen Konformitätsbewertungsstellen, die anhand
-objektiver Beweise darlegen können, dass sie die Anforderungen und die Zertifizierungsverfahren, die in den Rechts- und Verwaltungsvorschriften nach Anlage 1 für
-das jeweilige Produkt, die Produktkategorie oder den Sektor, für die sie benannt
-werden, vorgesehen sind, verstehen und die für deren Anwendung erforderliche
-Erfahrung und fachliche Kompetenz besitzen.
+2. Die benennenden Behörden benennen Konformitätsbewertungsstellen, die anhand objektiver Beweise darlegen können, dass sie die Anforderungen und die
+Zertifizierungsverfahren, die in den Rechts- und Verwaltungsvorschriften nach
+Anlage 1 für das jeweilige Produkt, die Produktkategorie oder den Sektor, für die sie
+benannt werden, vorgesehen sind, verstehen und die für deren Anwendung erforderliche Erfahrung und fachliche Kompetenz besitzen.
 3. Der Nachweis der fachlichen Kompetenz umfasst:
 –
 
@@ -8410,7 +8381,8 @@ durchgeführt werden;
 – Vergleiche zwischen Konformitätsbewertungsstellen.
 
 C. Bewertung des Überprüfungssystems
-7. Nach Festlegung eines Überprüfungssystems zur Bewertung der fachlichen Kompetenz der Konformitätsbewertungsstellen werden die anderen Mitgliedstaaten
+7. Nach Festlegung eines Überprüfungssystems zur Bewertung der fachlichen
+Kompetenz der Konformitätsbewertungsstellen werden die anderen Mitgliedstaaten
 aufgefordert zu überprüfen, dass dieses System die Übereinstimmung des Benennungsverfahrens mit ihren eigenen Rechtsvorschriften gewährleistet. Diese Überprüfung gilt im Wesentlichen der Relevanz und Effizienz des Überprüfungssystems viel
 mehr als den Konformitätsbewertungsstellen selbst.
 
@@ -8654,8 +8626,8 @@ des Artikels 10 nach Massgabe der Anlage 1 eingeräumt.
 
 154
 
-Bereinigt gemäss den am 13. Juli 2004 angenommenen Änd. (AS 2005 1525), den am 19.
-April 2007 angenommenen Änd. (AS 2007 4553) und den am 27. Nov. 2007 angenommenen Änd., in Kraft seit 1. Jan. 2008 (AS 2009 605).
+Bereinigt gemäss den am 13. Juli 2004 angenommenen Änd. (AS 2005 1525) und den am
+19. April 2007 angenommenen Änd. (AS 2007 4553).
 
 0.632.31
 
@@ -8671,7 +8643,8 @@ Beschaffungswesen76, sofern es die Erbringung von Dienstleistungen umfasst) wird
 einem Dienstleistungserbringer einschliesslich Gesellschaften gemäss Anlage 1 das
 Recht eingeräumt, Dienstleistungen im Hoheitsgebiet des anderen Mitgliedstaates zu
 erbringen, deren tatsächliche Dauer 90 Arbeitstage pro Kalenderjahr nicht überschreitet.
-2. Einem Dienstleistungserbringer wird das Einreise- und Aufenthaltsrecht im Hoheitsgebiet des anderen Mitgliedstaates eingeräumt, sofern
+2. Einem Dienstleistungserbringer wird das Einreise- und Aufenthaltsrecht im
+Hoheitsgebiet des anderen Mitgliedstaates eingeräumt, sofern
 a)
 
 er gemäss Absatz 1 oder auf Grund eines in Absatz 1 genannten Abkommens zur Erbringung einer Dienstleistung berechtigt ist, oder
@@ -8818,8 +8791,8 @@ Höchstzahlen nicht ausreichen, wird der Rat Massnahmen treffen.
 der Mitgliedstaaten für Aufenthalte als Arbeitnehmer oder selbständig Erwerbstätige
 mit einer Gültigkeitsdauer von einem Jahr oder mehr ausstellt, darf nicht auf weniger als 300 pro Jahr, bzw. die Zahl der Aufenthaltserlaubnisse mit einer Gültigkeitsdauer von mehr als vier Monaten und weniger als einem Jahr für Arbeitnehmer und
 Selbständige darf nicht auf weniger als 200 pro Jahr begrenzt werden.
-5. Die Übergangsbestimmungen der Absätze 1 bis 4, insbesondere die des Absatzes 2 über den Vorrang der in den regulären Arbeitsmarkt integrierten Arbeitnehmer
-und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten nicht für Ar77
+
+77
 78
 
 Die Übergangsfristen sollten im gleichen Zeitpunkt ablaufen wie diejenigen, die im
@@ -8832,15 +8805,15 @@ SR 0.142.112.681
 
 Zollbehandlung EFTA
 
-beitnehmer und Selbständige, die zum Zeitpunkt des Inkrafttretens des Freizügigkeitsabkommens Schweiz–EG zur Ausübung einer Erwerbstätigkeit im Gebiet
+5. Die Übergangsbestimmungen der Absätze 1 bis 4, insbesondere die des Absatzes 2 über den Vorrang der in den regulären Arbeitsmarkt integrierten Arbeitnehmer
+und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten nicht für Arbeitnehmer und Selbständige, die zum Zeitpunkt des Inkrafttretens des Freizügigkeitsabkommens Schweiz–EG zur Ausübung einer Erwerbstätigkeit im Gebiet
 der Mitgliedstaaten berechtigt sind. Sie haben insbesondere ein Recht auf geografische und berufliche Mobilität. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr haben ein Recht auf Erneuerung ihrer Aufenthaltserlaubnis; die Ausschöpfung der Höchstzahlen kann ihnen gegenüber nicht
 geltend gemacht werden. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von einem Jahr oder mehr haben automatisch ein Recht auf Verlängerung
 ihrer Aufenthaltserlaubnis; diesen Arbeitnehmern und Selbständigen werden folglich
 die mit der Freizügigkeit verbundenen Rechte, die in den Grundbestimmungen
 dieses Anhangs, insbesondere in Artikel 7, festgelegt sind, ab Inkrafttreten dieses
 Übereinkommens eingeräumt.
-6. Die Schweiz teilt dem Rat die erforderlichen Statistiken und Angaben einschliesslich der zur Durchführung des Absatzes 2 getroffenen Massnahmen regelmässig und
-umgehend mit. Jeder Mitgliedstaat kann eine Prüfung der Lage beantragen.
+6. Die Schweiz teilt dem Rat die erforderlichen Statistiken und Angaben einschliesslich der zur Durchführung des Absatzes 2 getroffenen Massnahmen regelmässig und umgehend mit. Jeder Mitgliedstaat kann eine Prüfung der Lage beantragen.
 7. Grenzgänger unterliegen keiner zahlenmässigen Beschränkung.
 8. Die Übergangsbestimmungen über die soziale Sicherheit und die Rückerstattung
 der Beiträge zur Arbeitslosenversicherung sind in den Protokollen 1, 2 und 3 zu
@@ -8862,12 +8835,6 @@ Günstigere Bestimmungen
 
 Dieser Anhang steht günstigeren innerstaatlichen Bestimmungen, die den Staatsangehörigen der Mitgliedstaaten bzw. ihren Familienangehörigen eingeräumt werden,
 nicht entgegen.
-Art. 13
-
-Stand still
-
-Die Mitgliedstaaten verpflichten sich, in den unter diesen Anhang fallenden Bereichen keine neuen Beschränkungen für Staatsangehörige der anderen Mitgliedstaaten
-einzuführen.
 
 158
 
@@ -8875,6 +8842,12 @@ einzuführen.
 
 EFTA-Übereink.
 
+Art. 13
+
+Stand still
+
+Die Mitgliedstaaten verpflichten sich, in den unter diesen Anhang fallenden Bereichen keine neuen Beschränkungen für Staatsangehörige der anderen Mitgliedstaaten
+einzuführen.
 Art. 14
 
 Ausschuss für den freien Personenverkehr
@@ -8899,21 +8872,12 @@ Art. 16
 
 Bezugnahme auf das Gemeinschaftsrecht
 
-1. Zur Erreichung der Ziele dieses Anhangs treffen die Mitgliedstaaten alle erforderlichen Massnahmen, damit in ihren Beziehungen gleichwertige Rechte und Pflichten
-wie in den Rechtsakten der Europäischen Gemeinschaft, auf die Bezug genommen
-wird, Anwendung finden, so wie sie in den EWR und in das Freizügigkeitsabkommen Schweiz–EG79 aufgenommen wurden.
+1. Zur Erreichung der Ziele dieses Anhangs treffen die Mitgliedstaaten alle erforderlichen Massnahmen, damit in ihren Beziehungen gleichwertige Rechte und
+Pflichten wie in den Rechtsakten der Europäischen Gemeinschaft, auf die Bezug
+genommen wird, Anwendung finden, so wie sie in den EWR und in das Freizügigkeitsabkommen Schweiz–EG79 aufgenommen wurden.
 2. Soweit für die Anwendung dieses Anhangs Begriffe des Gemeinschaftsrechts
 herangezogen werden, wird hierfür die einschlägige Rechtsprechung vor dem
 21. Juni 1999 berücksichtigt. Um das ordnungsgemässe Funktionieren dieses Anhangs sicherzustellen, stellt der Rat auf Antrag eines Mitgliedstaates die Auswirkungen der nach dem 21. Juni 1999 ergangenen Rechtsprechung fest.
-Art. 17
-
-Entwicklung des Rechts
-
-1. Sobald ein Mitgliedstaat das Verfahren zur Annahme eines Entwurfs zur Änderung seiner innerstaatlichen Rechtsvorschriften einleitet oder eine Änderung in der
-Rechtsprechung der Instanzen, deren Entscheidungen nicht mehr mit Rechtsmitteln
-des innerstaatlichen Rechts angefochten werden können, in einem unter diesen
-Anhang fallenden Bereich eintritt, unterrichtet der betroffene Mitgliedstaat die
-anderen Mitgliedstaaten im Rahmen des Ausschusses hiervon.
 
 79
 
@@ -8922,9 +8886,17 @@ SR 0.142.112.681
 159
 
 0.632.31
+Art. 17
 
 Zollbehandlung EFTA
 
+Entwicklung des Rechts
+
+1. Sobald ein Mitgliedstaat das Verfahren zur Annahme eines Entwurfs zur Änderung seiner innerstaatlichen Rechtsvorschriften einleitet oder eine Änderung in der
+Rechtsprechung der Instanzen, deren Entscheidungen nicht mehr mit Rechtsmitteln
+des innerstaatlichen Rechts angefochten werden können, in einem unter diesen
+Anhang fallenden Bereich eintritt, unterrichtet der betroffene Mitgliedstaat die
+anderen Mitgliedstaaten im Rahmen des Ausschusses hiervon.
 2. Der Ausschuss führt einen Meinungsaustausch über die Auswirkungen einer
 solchen Änderung auf das ordnungsgemässe Funktionieren dieses Anhangs.
 Art. 18
@@ -8960,6 +8932,13 @@ die grenzüberschreitende Zusammenarbeit oder den kleinen Grenzverkehr, insoweit
 unberührt, als sie mit diesem Anhang vereinbar sind.
 2. Sind die betreffenden Abkommen nicht mit diesem Anhang vereinbar, so ist
 letzterer massgebend.
+
+160
+
+0.632.31
+
+EFTA-Übereink.
+
 Art. 21
 
 Erworbene Ansprüche
@@ -8967,11 +8946,11 @@ Erworbene Ansprüche
 Im Falle der Kündigung oder der Nichtverlängerung bleiben die erworbenen Ansprüche von Einzelnen unberührt. Die Mitgliedstaaten treffen im gegenseitigen
 Einvernehmen eine Regelung für die Anwartschaften.
 
-160
+161
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang K – Anlage 1
 
@@ -9007,20 +8986,20 @@ eine Sonderbescheinigung für Grenzgänger ausgestellt.
 Die Staatsangehörigen der Mitgliedstaaten haben ferner das Recht, sich in das Hoheitsgebiet eines anderen Mitgliedstaates zu begeben oder nach Beendigung eines
 Arbeitsverhältnisses mit einer Dauer von weniger als einem Jahr dort zu bleiben, um
 sich eine Beschäftigung zu suchen, und sich während eines angemessenen Zeitraums
-von bis zu sechs Monaten dort aufzuhalten, sofern dies erforderlich ist, um von den
-161
+162
 
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
+von bis zu sechs Monaten dort aufzuhalten, sofern dies erforderlich ist, um von den
 ihrer beruflichen Befähigung entsprechenden Stellenangeboten Kenntnis zu nehmen
 und gegebenenfalls die erforderlichen Massnahmen im Hinblick auf ihre Einstellung
 zu treffen. Die Arbeitsuchenden haben im Hoheitsgebiet des betreffenden Mitgliedstaates Anspruch auf die gleiche Hilfe, wie sie die Arbeitsämter dieses Staates
 eigenen Staatsangehörigen leisten. Sie können während der Dauer dieses Aufenthalts
 von der Sozialhilfe ausgeschlossen werden.
-2. Den Staatsangehörigen der Mitgliedstaaten, die im Aufnahmestaat keine Erwerbstätigkeit ausüben und kein Aufenthaltsrecht auf Grund anderer Bestimmungen dieses
-Anhangs haben, wird das Aufenthaltsrecht eingeräumt, sofern sie die Voraussetzungen des Kapitels V erfüllen. Zum Nachweis dieses Rechts wird eine Aufenthaltserlaubnis erteilt.
+2. Den Staatsangehörigen der Mitgliedstaaten, die im Aufnahmestaat keine Erwerbstätigkeit ausüben und kein Aufenthaltsrecht auf Grund anderer Bestimmungen
+dieses Anhangs haben, wird das Aufenthaltsrecht eingeräumt, sofern sie die Voraussetzungen des Kapitels V erfüllen. Zum Nachweis dieses Rechts wird eine Aufenthaltserlaubnis erteilt.
 3. Die Erteilung und Verlängerung der Aufenthaltserlaubnis oder Sonderbescheinigung für die Staatsangehörigen der Mitgliedstaaten erfolgen kostenlos oder gegen
 Entrichtung eines Betrags, der die Ausstellungsgebühr für Personalausweise von
 Inländern nicht übersteigen darf. Die Mitgliedstaaten treffen alle erforderlichen
@@ -9030,9 +9009,8 @@ Art. 3
 
 Familienangehörige
 
-1. Die Familienangehörigen einer Person, die Staatsangehörige eines Mitgliedstaates
-ist und ein Aufenthaltsrecht hat, haben das Recht, bei ihr Wohnung zu nehmen. Der
-Arbeitnehmer muss für seine Familie über eine Wohnung verfügen, die in dem
+1. Die Familienangehörigen einer Person, die Staatsangehörige eines Mitgliedstaates ist und ein Aufenthaltsrecht hat, haben das Recht, bei ihr Wohnung zu nehmen.
+Der Arbeitnehmer muss für seine Familie über eine Wohnung verfügen, die in dem
 Gebiet, in dem er beschäftigt ist, den für die inländischen Arbeitnehmer geltenden
 normalen Anforderungen entspricht; diese Bestimmung darf jedoch nicht zu Diskriminierungen zwischen inländischen Arbeitnehmern und Arbeitnehmern aus dem
 anderen Mitgliedstaat führen.
@@ -9054,15 +9032,14 @@ im Fall von Studierenden der Ehegatte und die unterhaltsberechtigten Kinder.
 Die Mitgliedstaaten begünstigen die Aufnahme aller nicht unter den Buchstaben a, b
 und c genannten Familienangehörigen, denen der Staatsangehörige eines Mitgliedstaates Unterhalt gewährt oder mit denen er im Herkunftsland in einer häuslichen
 Gemeinschaft lebt.
-3. Für die Erteilung der Aufenthaltserlaubnis für Familienangehörige eines Staatsangehörigen eines Mitgliedstaates dürfen die Mitgliedstaaten nur folgende Unterlagen
-verlangen:
 
-162
+163
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
+3. Für die Erteilung der Aufenthaltserlaubnis für Familienangehörige eines Staatsangehörigen eines Mitgliedstaates dürfen die Mitgliedstaaten nur folgende Unterlagen verlangen:
 a)
 
 die Ausweise, mit denen sie in ihr Hoheitsgebiet eingereist sind;
@@ -9107,22 +9084,22 @@ Art. 5
 
 1. Die auf Grund dieses Abkommens eingeräumten Rechte dürfen nur durch Massnahmen, die aus Gründen der öffentlichen Ordnung, Sicherheit und Gesundheit
 gerechtfertigt sind, eingeschränkt werden.
+
+80
+
+164
+
+SR 0.142.112.681
+
+0.632.31
+
+EFTA-Übereink.
+
 2. Gemäss Artikel 16 des Anhangs wird auf die Richtlinien 64/221/EWG (ABl.
 Nr. 56, 1964, S. 850) 72/194/EWG (ABI. Nr. L 121, 1972, S. 32) und 75/35/EWG
 (ABl. Nr. L 14, 1975, S. 10) Bezug genommen, so wie sie in das EWR-Abkommen
 und in das Freizügigkeitsabkommen Schweiz-EG81 aufgenommen wurden und am
 21. Juni 1999 gültig waren.
-80
-81
-
-SR 0.142.112.681
-SR 0.142.112.681
-
-163
-
-0.632.31
-
-Zollbehandlung EFTA
 
 II. Arbeitnehmer
 Art. 6
@@ -9156,6 +9133,17 @@ die Gültigkeit der Aufenthaltserlaubnis.
 entzogen werden, weil er keine Beschäftigung mehr hat, entweder weil er infolge
 von Krankheit oder Unfall vorübergehend arbeitsunfähig ist oder weil er unfreiwillig
 arbeitslos geworden ist, sofern Letzteres vom zuständigen Arbeitsamt ordnungsgemäss bestätigt wird.
+
+81
+
+SR 0.142.112.681
+
+165
+
+0.632.31
+
+Zollbehandlung EFTA
+
 7. Die Erledigung der Formalitäten für die Erteilung der Aufenthaltserlaubnis darf
 die fristgerechte Erfüllung der von den Antragstellern geschlossenen Arbeitsverträge
 nicht behindern.
@@ -9165,13 +9153,6 @@ Abhängig beschäftigte Grenzgänger
 
 1. Ein abhängig beschäftigter Grenzgänger ist ein Staatsangehöriger eines Mitgliedstaates mit Wohnsitz im Hoheitsgebiet eines Mitgliedstaates, der eine Erwerbstätigkeit als Arbeitnehmer im Hoheitsgebiet des anderen Mitgliedstaates ausübt und in
 der Regel täglich oder mindestens einmal in der Woche an seinen Wohnort zurückkehrt.
-
-164
-
-0.632.31
-
-EFTA-Übereink.
-
 2. Die Grenzgänger benötigen keine Aufenthaltserlaubnis.
 Die zuständige Behörde des beschäftigenden Staates kann dem abhängig beschäftigten Grenzgänger jedoch eine Sonderbescheinigung mit einer Gültigkeitsdauer von
 mindestens fünf Jahren oder mit einer der Dauer der Beschäftigung entsprechenden
@@ -9203,6 +9184,12 @@ inländischen Arbeitnehmer.
 inländischen Arbeitnehmer und ihre Familienangehörigen.
 3. Er kann mit dem gleichen Recht und unter den gleichen Bedingungen wie die
 inländischen Arbeitnehmer am Unterricht der Berufsschulen und der Umschulungszentren teilnehmen.
+166
+
+0.632.31
+
+EFTA-Übereink.
+
 4. Alle Bestimmungen in Tarif- oder Einzelarbeitsverträgen oder sonstigen Kollektivvereinbarungen betreffend den Zugang zur Beschäftigung, die Beschäftigung, die
 Entlohnung und alle übrigen Arbeits- und Kündigungsbedingungen sind von Rechts
 wegen insoweit nichtig, als sie für ausländische Arbeitnehmer, die Staatsangehörige
@@ -9212,13 +9199,6 @@ im Hoheitsgebiet des anderen Mitgliedstaates beschäftigt ist, hat Anspruch auf
 gleiche Behandlung hinsichtlich der Zugehörigkeit zu Gewerkschaften und der
 Ausübung gewerkschaftlicher Rechte, einschliesslich des Wahlrechts und des Zugangs zu Verwaltungs- oder Führungsämtern in einer Gewerkschaft; er kann von der
 Teilnahme an der Verwaltung von Körperschaften des öffentlichen Rechts und der
-
-165
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Ausübung eines öffentlich-rechtlichen Amtes ausgeschlossen werden. Er hat ferner
 das Recht auf Wählbarkeit zu den Arbeitnehmervertretungen in den Betrieben.
 Diese Bestimmungen berühren nicht die Rechts- oder Verwaltungsvorschriften,
@@ -9248,6 +9228,12 @@ Aufenthaltsregelung
 
 1. Ein Staatsangehöriger eines Mitgliedstaats, der sich zwecks Ausübung einer
 selbständigen Erwerbstätigkeit im Hoheitsgebiet eines anderen Mitgliedstaates
+167
+
+0.632.31
+
+Zollbehandlung EFTA
+
 niederlassen will (im Folgenden «Selbständiger» genannt), erhält eine Aufenthaltserlaubnis mit einer Gültigkeitsdauer von mindestens fünf Jahren, gerechnet ab dem
 Zeitpunkt der Erteilung, sofern er den zuständigen nationalen Behörden nachweist,
 dass er zu diesem Zweck niedergelassen ist oder sich niederlassen will.
@@ -9263,12 +9249,6 @@ den Ausweis, mit dem er in ihr Hoheitsgebiet eingereist ist;
 b)
 
 den in den Absätzen 1 und 2 genannten Nachweis.
-
-166
-
-0.632.31
-
-EFTA-Übereink.
 
 4. Die Aufenthaltserlaubnis gilt für das gesamte Hoheitsgebiet des Staates, der sie
 erteilt hat.
@@ -9295,6 +9275,13 @@ Berufliche und geografische Mobilität
 
 1. Der Selbständige hat das Recht auf berufliche und geografische Mobilität im
 gesamten Hoheitsgebiet des Aufnahmestaates.
+
+168
+
+0.632.31
+
+EFTA-Übereink.
+
 2. Die berufliche Mobilität umfasst den Wechsel des Berufs und den Übergang von
 einer selbständigen zu einer unselbständigen Erwerbstätigkeit. Die geografische
 Mobilität umfasst den Wechsel des Arbeits- und des Aufenthaltsortes.
@@ -9307,13 +9294,7 @@ selbständigen Erwerbstätigkeit und deren Ausübung eine Behandlung gewährt, d
 nicht weniger günstig ist als die den eigenen Staatsangehörigen gewährte Behandlung.
 2. Artikel 9 dieser Anlage gilt sinngemäss für die in diesem Kapitel genannten
 Selbständigen.
-
-167
-
-0.632.31
 Art. 15
-
-Zollbehandlung EFTA
 
 Ausübung hoheitlicher Befugnisse
 
@@ -9342,6 +9323,12 @@ ii) Arbeitnehmer eines Dienstleistungserbringers – unabhängig von ihrer
 Staatsangehörigkeit –, die in den regulären Arbeitsmarkt eines Mitgliedstaates integriert sind und zwecks Erbringung einer Dienstleistung
 in das Gebiet eines anderen Mitgliedstaates entsandt werden, unbeschadet des Artikels 1.
 
+169
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Art. 17
 Artikel 16 dieser Anlage gilt für die Gesellschaften, die nach dem Recht eines Mitgliedstaats gegründet wurden und ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung im Gebiet eines Mitgliedstaates haben.
 Art. 18
@@ -9352,12 +9339,6 @@ sie für seine eigenen Staatsangehörigen vorschreibt.
 Art. 19
 1. Die Personen nach Artikel 16 Buchstabe b dieser Anlage, die zur Erbringung von
 Dienstleistungen berechtigt sind, benötigen für Aufenthalte von höchstens 90 Tagen
-168
-
-EFTA-Übereink.
-
-0.632.31
-
 keine Aufenthaltserlaubnis. Der Ausweis nach Artikel 1, mit dem sie eingereist sind,
 ist auch für ihren Aufenthalt gültig.
 2. Die Personen nach Artikel 16 Buchstabe b dieser Anlage, die zur Erbringung von
@@ -9377,12 +9358,18 @@ den Nachweis dafür, dass sie eine Dienstleistung erbringen oder erbringen
 wollen.
 
 Art. 20
-1. Die Gesamtdauer einer Dienstleistung nach Artikel 16 Buchstabe a dieser Anlage,
-unabhängig davon, ob es sich um eine ununterbrochene Dienstleistung oder um
+1. Die Gesamtdauer einer Dienstleistung nach Artikel 16 Buchstabe a dieser Anlage, unabhängig davon, ob es sich um eine ununterbrochene Dienstleistung oder um
 aufeinander folgende Dienstleistungen handelt, darf 90 tatsächliche Arbeitstage pro
 Kalenderjahr nicht überschreiten.
 2. Absatz 1 lässt die Erfüllung der gesetzlichen Verpflichtungen des Dienstleistungserbringers hinsichtlich der Gewährleistungspflicht gegenüber dem Empfänger
 der Dienstleistung unberührt und gilt nicht im Falle höherer Gewalt.
+
+170
+
+0.632.31
+
+EFTA-Übereink.
+
 Art. 21
 1. Von der Anwendung der Bestimmungen der Artikel 16 und 18 dieser Anlage
 ausgenommen sind die Tätigkeiten, die auch nur gelegentlich die Ausübung hoheitlicher Befugnisse im Gebiet des betroffenen Mitgliedstaates umfassen.
@@ -9390,19 +9377,9 @@ ausgenommen sind die Tätigkeiten, die auch nur gelegentlich die Ausübung hohei
 auf die Richtlinie 96/71/EG vom 16. Dezember 1996 (ABl. Nr. L 18, 1997, S. 1)
 über die Entsendung von Arbeitnehmern im Rahmen der Erbringung von Dienstleistungen Bezug genommen, so wie sie in das EWR-Abkommen und in das Freizügigkeitsabkommen Schweiz–EG82 aufgenommen wurden und am 21. Juni 1999 gültig
 war.
-3. Artikel 16 Buchstabe a und Artikel 18 dieser Anlage lassen die zum Zeitpunkt des
-Inkrafttretens des Anhangs bestehenden Rechts- und Verwaltungsvorschriften jedes
-Mitgliedstaates in folgenden Bereichen unberührt:
-82
-
-SR 0.142.112.681
-
-169
-
-0.632.31
-
-Zollbehandlung EFTA
-
+3. Artikel 16 Buchstabe a und Artikel 18 dieser Anlage lassen die zum Zeitpunkt
+des Inkrafttretens des Anhangs bestehenden Rechts- und Verwaltungsvorschriften
+jedes Mitgliedstaates in folgenden Bereichen unberührt:
 i)
 
 Tätigkeiten der Arbeitsvermittlungs- und -verleihunternehmen;
@@ -9421,10 +9398,20 @@ Art. 22
 
 Dienstleistungsempfänger
 
-1. Für Aufenthalte von höchstens drei Monaten benötigt der Dienstleistungsempfänger nach Artikel 5 Absatz 3 des Anhangs keine Aufenthaltserlaubnis. Für Aufenthalte von mehr als drei Monaten erhält er eine Aufenthaltserlaubnis, deren Gültigkeitsdauer der Dauer der Dienstleistung entspricht. Der Dienstleistungsempfänger kann
-während der Dauer seines Aufenthalts von der Sozialhilfe ausgeschlossen werden.
+1. Für Aufenthalte von höchstens drei Monaten benötigt der Dienstleistungsempfänger nach Artikel 5 Absatz 3 des Anhangs keine Aufenthaltserlaubnis. Für Aufenthalte von mehr als drei Monaten erhält er eine Aufenthaltserlaubnis, deren Gültigkeitsdauer der Dauer der Dienstleistung entspricht. Der Dienstleistungsempfänger
+kann während der Dauer seines Aufenthalts von der Sozialhilfe ausgeschlossen werden.
 2. Die Aufenthaltserlaubnis gilt für das gesamte Hoheitsgebiet des Staates, der sie
 erteilt hat.
+
+82
+
+SR 0.142.112.681
+
+171
+
+0.632.31
+
+Zollbehandlung EFTA
 
 V. Personen, die keine Erwerbstätigkeit ausüben
 Art. 23
@@ -9451,17 +9438,6 @@ der beiden ersten Jahre des Aufenthalts eine Erneuerung der Aufenthaltserlaubnis
 verlangen.
 (2) Die finanziellen Mittel gelten als ausreichend, wenn sie den Betrag übersteigen,
 unterhalb dessen die eigenen Staatsangehörigen auf Grund ihrer persönlichen Situation und gegebenenfalls derjenigen ihrer Familienangehörigen Anspruch auf Fürsorgeleistungen haben. Ist diese Bedingung nicht anwendbar, so gelten die finanziellen
-83
-
-170
-
-In der Schweiz muss die Krankenversicherung für Personen, die ihren Wohnsitz nicht dort
-wählen, auch Leistungen bei Unfall und Mutterschaft abdecken.
-
-EFTA-Übereink.
-
-0.632.31
-
 Mittel des Antragstellers als ausreichend, wenn sie die von der Sozialversicherung
 des Aufnahmestaates gezahlte Mindestrente übersteigen.
 3. Die Personen, die ein Arbeitsverhältnis mit einer Dauer von weniger als einem
@@ -9481,6 +9457,18 @@ Aufnahmestaates in Anspruch nehmen müssen; dies gilt unter der Bedingung, dass
 er in einer anerkannten Lehranstalt zur Hauptsache zum Erwerb einer beruflichen
 Bildung eingeschrieben ist und dass er über einen Krankenversicherungsschutz
 verfügt, der sämtliche Risiken abdeckt. Der Anhang regelt weder den Zugang zur
+
+83
+
+172
+
+In der Schweiz muss die Krankenversicherung für Personen, die ihren Wohnsitz nicht dort
+wählen, auch Leistungen bei Unfall und Mutterschaft abdecken.
+
+EFTA-Übereink.
+
+0.632.31
+
 Ausbildung noch die Unterhaltsbeihilfen für die unter diesen Artikel fallenden
 Studierenden.
 5. Die Aufenthaltserlaubnis wird automatisch um mindestens fünf Jahre verlängert,
@@ -9501,12 +9489,6 @@ seinen Hauptwohnsitz im Aufnahmestaat nimmt, hat hinsichtlich des Erwerbs von
 Immobilien die gleichen Rechte wie die Inländer. Er kann unabhängig von der
 Dauer seiner Beschäftigung jederzeit nach den geltenden innerstaatlichen Regeln
 seinen Hauptwohnsitz im Aufnahmestaat nehmen. Das Verlassen des Aufnahmestaates bedingt keine Veräusserungspflicht.
-171
-
-0.632.31
-
-Zollbehandlung EFTA
-
 2. Der Staatsangehörige eines Mitgliedstaates, der ein Aufenthaltsrecht hat und
 seinen Hauptwohnsitz nicht im Aufnahmestaat nimmt, hat hinsichtlich des Erwerbs
 der für die Ausübung einer Erwerbstätigkeit dienenden Immobilien die gleichen
@@ -9514,11 +9496,18 @@ Rechte wie die Inländer; diese Rechte bedingen keine Veräusserungspflicht beim
 Verlassen des Aufnahmestaates. Ferner kann ihm der Erwerb einer Zweitwohnung
 oder einer Ferienwohnung bewilligt werden. Für diese Kategorie von Staatsangehörigen lässt dieses Abkommen die geltenden Regeln für die blosse Kapitalanlage und
 den Handel mit unbebauten Grundstücken und Wohnungen unberührt.
-3. Ein Grenzgänger hat hinsichtlich des Erwerbs einer für die Ausübung einer Erwerbstätigkeit dienenden Immobilie und einer Zweitwohnung die gleichen Rechte
+3. Ein Grenzgänger hat hinsichtlich des Erwerbs einer für die Ausübung einer
+Erwerbstätigkeit dienenden Immobilie und einer Zweitwohnung die gleichen Rechte
 wie die Inländer; diese Rechte bedingen keine Veräusserungspflicht beim Verlassen
 des Aufnahmestaates. Ferner kann ihm der Erwerb einer Ferienwohnung gestattet
 werden. Für diese Kategorie von Staatsangehörigen lässt dieser Anhang die geltenden Regeln des Aufnahmestaates für die blosse Kapitalanlage und den Handel mit
 unbebauten Grundstücken und Wohnungen unberührt.
+
+173
+
+0.632.31
+
+Zollbehandlung EFTA
 
 VII. Übergangsbestimmungen und Weiterentwicklung des Abkommens
 Art. 25
@@ -9544,30 +9533,35 @@ ein Mitgliedstaat für die Erteilung einer Aufenthaltserlaubnis die Vorlage eine
 schriftlichen Arbeitsvertrags oder einer Einstellungszusage verlangen.
 3. a)
 
-172
-
 Die Personen, die zuvor im Hoheitsgebiet des Aufnahmestaates befristete
-Arbeitsverhältnisse während mindestens 30 Monaten innehatten, haben au-
-
-0.632.31
-
-EFTA-Übereink.
-
-tomatisch das Recht, ein unbefristetes Arbeitsverhältnis einzugehen.84 Eine
+Arbeitsverhältnisse während mindestens 30 Monaten innehatten, haben automatisch das Recht, ein unbefristetes Arbeitsverhältnis einzugehen.84 Eine
 etwaige Ausschöpfung der garantierten Anzahl Aufenthaltserlaubnisse kann
 ihnen gegenüber nicht geltend gemacht werden.
-b)
 
-Art. 27
+b)
 
 Die Personen, die zuvor im Hoheitsgebiet des Aufnahmestaates saisonale
 Arbeitsverhältnisse während einer Gesamtdauer von mindestens 50 Monaten
 in den letzten 15 Jahren innehatten und die Voraussetzungen für die Erteilung einer Aufenthaltserlaubnis gemäss Buchstabe a nicht erfüllen, haben
 automatisch das Recht, ein unbefristetes Arbeitsverhältnis einzugehen.
+
+Art. 27
+
 Abhängig beschäftigte Grenzgänger
 
 1. Ein abhängig beschäftigter Grenzgänger ist ein Staatsangehöriger eines Mitgliedstaates mit rechtmässigem Wohnsitz im Grenzgebiet der Schweiz oder ihrer Nachbarstaaten, der im Grenzgebiet der Schweiz oder ihrer Nachbarstaaten eine unselbständige Erwerbstätigkeit ausübt und in der Regel täglich oder mindestens einmal in
 der Woche an seinen Hauptwohnsitz zurückkehrt. Als Grenzgebiete im Sinne des
+84
+
+174
+
+Sie unterliegen weder dem Vorrang der inländischen Erwerbstätigen noch der Kontrolle
+der Einhaltung der branchen- und ortsüblichen Arbeits- und Entlohnungsbedingungen.
+
+0.632.31
+
+EFTA-Übereink.
+
 Anhangs gelten die Gebiete, die in den Abkommen zwischen der Schweiz und ihren
 Nachbarstaaten über den kleinen Grenzverkehr festgelegt sind.
 2. Die Sonderbescheinigung gilt für das gesamte Grenzgebiet des Staates, der sie
@@ -9588,18 +9582,7 @@ Behörden nachweist, dass er eine Erwerbstätigkeit ausüben kann.
 von mindestens fünf Jahren vor Vollendung ihres 21. Lebensjahres verlassen, haben
 innerhalb einer Frist von vier Jahren ein Anrecht auf Rückkehr und Ausübung einer
 Erwerbstätigkeit.
-
-84
-
-Sie unterliegen weder dem Vorrang der inländischen Erwerbstätigen noch der Kontrolle
-der Einhaltung der branchen- und ortsüblichen Arbeits- und Entlohnungsbedingungen.
-
-173
-
-0.632.31
 Art. 29
-
-Zollbehandlung EFTA
 
 Geografische und berufliche Mobilität der Arbeitnehmer
 
@@ -9616,6 +9599,13 @@ Aufenthaltsregelung für Selbständige
 Ein Staatsangehöriger eines Mitgliedstaates, der sich zwecks Ausübung einer selbständigen Erwerbstätigkeit (im Folgenden «Selbständiger» genannt) im Hoheitsgebiet des anderen Mitgliedstaates niederlassen will, erhält eine Aufenthaltserlaubnis mit einer Gültigkeitsdauer von sechs Monaten. Er erhält eine Aufenthaltserlaubnis mit einer Gültigkeitsdauer von mindestens fünf Jahren, sofern er den
 zuständigen nationalen Behörden vor Ablauf des Sechsmonatszeitraums nachweist,
 dass er eine selbständige Erwerbstätigkeit ausübt. Dieser Sechsmonatszeitraum kann
+
+175
+
+0.632.31
+
+Zollbehandlung EFTA
+
 bei Bedarf um höchstens zwei Monate verlängert werden, wenn echte Aussichten
 auf Erbringung dieses Nachweises bestehen.
 Art. 31
@@ -9636,13 +9626,6 @@ zuständigen nationalen Behörden nachweist, dass er eine selbständige Erwerbst
 Monate verlängert werden, wenn echte Aussichten auf die Erbringung dieses Nachweises bestehen.
 3. Die Sonderbescheinigung gilt für das gesamte Grenzgebiet des Staates, der sie
 ausgestellt hat.
-
-174
-
-0.632.31
-
-EFTA-Übereink.
-
 Art. 32
 
 Rückkehrrecht der Selbständigen
@@ -9663,11 +9646,17 @@ Art. 33
 Geografische und berufliche Mobilität der Selbständigen
 
 Die den selbständigen Grenzgängern ausgestellten Sonderbescheinigungen berechtigen zur beruflichen und geografischen Mobilität innerhalb des Grenzgebiets der
+176
+
+EFTA-Übereink.
+
+0.632.31
+
 Schweiz und ihrer Nachbarstaaten. Die im Voraus erteilte Aufenthaltserlaubnis
 (bzw. Sonderbescheinigung für Grenzgänger) mit einer Gültigkeitsdauer von sechs
 Monaten berechtigt nur zur geografischen Mobilität.
 
-175
+177
 
 0.632.31
 
@@ -9689,11 +9678,12 @@ Art. 2
 die gemeinschaftlichen Rechtsakte berücksichtigen, auf welche in Abschnitt B dieser
 Anlage Bezug genommen wird oder welche geändert werden, so wie sie ins EWRAbkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG86
 aufgenommen worden sind, in der am 21. Juni 1999 geltenden Fassung.
-2. Bei der Anwendung der Bestimmungen dieser Anlage nehmen die Mitgliedstaaten
-die gemeinschaftlichen Rechtsakte zur Kenntnis, auf die in Abschnitt C dieser Anlage Bezug genommen wird, so wie sie ins EWR-Abkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG aufgenommen worden sind, in der am
-21. Juni 1999 geltenden Fassung.
+2. Bei der Anwendung der Bestimmungen dieser Anlage nehmen die Mitgliedstaaten die gemeinschaftlichen Rechtsakte zur Kenntnis, auf die in Abschnitt C dieser
+Anlage Bezug genommen wird, so wie sie ins EWR-Abkommen und ins Freizügigkeitsabkommen zwischen der Schweiz und der EG aufgenommen worden sind, in
+der am 21. Juni 1999 geltenden Fassung.
 Art. 3
-1. Die Bestimmungen zur Arbeitslosenversicherung für die Arbeitnehmer aus anderen Mitgliedstaaten als der Schweiz, die eine schweizerische Aufenthaltsgenehmigung für einen Zeitraum von weniger als einem Jahr besitzen, finden sich in
+1. Die Bestimmungen zur Arbeitslosenversicherung für die Arbeitnehmer aus
+anderen Mitgliedstaaten als der Schweiz, die eine schweizerische Aufenthaltsgenehmigung für einen Zeitraum von weniger als einem Jahr besitzen, finden sich in
 Protokoll 1 zu dieser Anlage.
 2. Die Abschnitte A und B sind in den Beziehungen zwischen Liechtenstein und der
 Schweiz unter den in Protokoll 2 zu dieser Anlage dargelegten Voraussetzungen
@@ -9705,7 +9695,7 @@ anwendbar.
 85
 86
 
-176
+178
 
 SR 0.142.112.681
 SR 0.142.112.681
@@ -9715,9 +9705,9 @@ EFTA-Übereink.
 0.632.31
 
 Abschnitt A: Rechtsakte, auf die Bezug genommen wird
-1. 371 R 140887: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 über
-die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
-abwandern,
+1. 371 R 140887: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
+über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
+Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern,
 geändert und aktualisiert durch:
 397 R 118: Verordnung (EG) Nr. 118/97 des Rates vom 2. Dezember 1996
 (ABl. L 28 vom 30.1.1997, S. 1) zur Änderung und Aktualisierung der Verordnung
@@ -9734,21 +9724,25 @@ Erbringung dieser Leistung im Land der letzten Beschäftigung werden unabhängig
 der Dauer der Beschäftigung angewandt.
 Personen, die eine Beschäftigung von weniger als einem Jahr im Gebiet eines Mitgliedstaates ausgeübt haben, können dort nach Beendigung ihres Beschäftigungsverhältnisses
 zwecks Arbeitssuche noch während eines vertretbaren Zeitraums (der bis zu Monaten
-betragen kann) bleiben, um die ihren beruflichen Fähigkeiten entsprechenden Stellenangebote zur Kenntnis zu nehmen und gegebenenfalls die für ihre Einstellung erforderlichen
-Schritte zu unternehmen. Sie können sich dort nach Beendigung ihres Beschäftigungsverhältnisses auch weiterhin aufhalten, wenn sie für sich und ihre Familienangehörigen über
-genügend finanzielle Mittel verfügen, um während ihres Aufenthalts keine Sozialhilfe in
-Anspruch nehmen zu müssen, und eine Krankenversicherung haben, die alle Risiken abdeckt. Die Leistungen der Arbeitslosenversicherung, auf die sie gemäss den nationalen
-Rechtsvorschriften, gegebenenfalls ergänzt durch die Regeln für die Zusammenrechnung,
-Anspruch haben, sind als finanzielle Mittel in diesem Sinne zu betrachten. Als ausreichend gelten die finanziellen Mittel, die den Mindestbetrag übersteigen, der den eigenen
-Staatsangehörigen unter Berücksichtigung ihrer persönlichen Situation und gegebenenfalls der ihrer Familienangehörigen Anspruch auf Fürsorgeleistungen einräumt. Ist diese
-Bedingung nicht anwendbar, so gelten die finanziellen Mittel des Antragstellers als ausreichend, wenn sie die von der Sozialversicherung des Aufnahmestaates gezahlte Mindestrente übersteigen.
-Saisonarbeiter können ihren Anspruch auf Arbeitslosengeld im Land ihrer letzten Beschäftigung unabhängig vom Ende der Saison geltend machen. Sie können dort nach Ablauf ihres Beschäftigungsverhältnisses bleiben, sofern sie die im vorstehenden Absatz genannten Voraussetzungen erfüllen. Stellen sie sich in ihrem Wohnland dem Arbeitsmarkt
-zur Verfügung, so haben sie in diesem Land Anspruch auf Leistungen der Arbeitslosenversicherung nach den Bestimmungen von Artikel 71 der Verordnung (EWG)
-Nr. 1408/71.
-Grenzgänger können sich dem Arbeitsmarkt ihres Wohnlandes oder des Landes ihrer letzten Beschäftigung zur Verfügung stellen, falls sie dort weiterhin persönliche und berufliche Bindungen solcher Art aufrechterhalten, dass sie dort über die besten Voraussetzungen für eine berufliche Wiedereingliederung verfügen. Sie erhalten Arbeitslosengeld in
-dem Staat, in dem sie sich dem Arbeitsmarkt zur Verfügung stellen.
+betragen kann) bleiben, um die ihren beruflichen Fähigkeiten entsprechenden Stellenangebote zur Kenntnis zu nehmen und gegebenenfalls die für ihre Einstellung erforderlichen Schritte zu unternehmen. Sie können sich dort nach Beendigung ihres
+Beschäftigungsverhältnisses auch weiterhin aufhalten, wenn sie für sich und ihre
+Familienangehörigen über genügend finanzielle Mittel verfügen, um während ihres Aufenthalts keine Sozialhilfe in Anspruch nehmen zu müssen, und eine Krankenversicherung
+haben, die alle Risiken abdeckt. Die Leistungen der Arbeitslosenversicherung, auf die sie
+gemäss den nationalen Rechtsvorschriften, gegebenenfalls ergänzt durch die Regeln für
+die Zusammenrechnung, Anspruch haben, sind als finanzielle Mittel in diesem Sinne zu
+betrachten. Als ausreichend gelten die finanziellen Mittel, die den Mindestbetrag übersteigen, der den eigenen Staatsangehörigen unter Berücksichtigung ihrer persönlichen
+Situation und gegebenenfalls der ihrer Familienangehörigen Anspruch auf Fürsorgeleistungen einräumt. Ist diese Bedingung nicht anwendbar, so gelten die finanziellen Mittel des Antragstellers als ausreichend, wenn sie die von der Sozialversicherung des Aufnahmestaates gezahlte Mindestrente übersteigen.
+Saisonarbeiter können ihren Anspruch auf Arbeitslosengeld im Land ihrer letzten
+Beschäftigung unabhängig vom Ende der Saison geltend machen. Sie können dort nach
+Ablauf ihres Beschäftigungsverhältnisses bleiben, sofern sie die im vorstehenden Absatz
+genannten Voraussetzungen erfüllen. Stellen sie sich in ihrem Wohnland dem Arbeitsmarkt zur Verfügung, so haben sie in diesem Land Anspruch auf Leistungen der
+Arbeitslosenversicherung nach den Bestimmungen von Artikel 71 der Verordnung
+(EWG) Nr. 1408/71.
+Grenzgänger können sich dem Arbeitsmarkt ihres Wohnlandes oder des Landes ihrer
+letzten Beschäftigung zur Verfügung stellen, falls sie dort weiterhin persönliche und
+berufliche Bindungen solcher Art aufrechterhalten, dass sie dort über die besten Voraussetzungen für eine berufliche Wiedereingliederung verfügen. Sie erhalten Arbeitslosengeld in dem Staat, in dem sie sich dem Arbeitsmarkt zur Verfügung stellen.
 
-177
+179
 
 0.632.31
 
@@ -9781,15 +9775,8 @@ Rates vom 5. Juni 2001 zur Änderung der Verordnung (EWG) Nr. 1408/71 des
 Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
 Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 (ABl. L 187 vom 10.7.2001, S. 1).
-32004 R 0631: Verordnung (EG) Nr. 631/2004 des Europäischen Parlaments und
-des Rates vom 31. März 2004 zur Änderung der Verordnung (EWG) Nr. 1408/71
-des Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer
-und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft
-zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 des Rates über die
-Durchführung der Verordnung (EWG) Nr. 1408/71 bezüglich der Angleichung der
-Ansprüche und Vereinfachung der Verfahren (ABl. L 100 vom 6.4.2004, S. 1).
 
-178
+180
 
 EFTA-Übereink.
 
@@ -9802,18 +9789,18 @@ Die Verordnung gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 4. Artikel 95b findet keine Anwendung;
 5. Artikel 96 findet keine Anwendung;
 6. Anhang I (I) wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Als Arbeitnehmer oder Selbständiger im Sinne von Artikel 1 Buchstabe a Ziffer ii
 der Verordnung gilt jede Person, die Arbeitnehmer oder Selbständiger im Sinne der
 Bestimmungen in Bezug auf die berufliche Unfallversicherung des Gesetzes über die
 soziale Sicherheit ist.
-ZB. Liechtenstein
+Q. Liechtenstein
 Findet keine Anwendung.
-ZC. Norwegen
+R. Norwegen
 Als Arbeitnehmer oder Selbständiger im Sinne von Artikel 1 Buchstabe a Ziffer ii
 der Verordnung gilt jede Person, die Arbeitnehmer oder Selbständiger im Sinne des
 Gesetzes über nationale Versicherungen ist.
-ZD. Schweiz
+S. Schweiz
 Wenn ein schweizerischer Träger zuständiger Träger für die Gewährung von Leistungen im Falle von Krankheit und Mutterschaft nach Titel III Kapitel 1 der Verordnung ist:
 a)
 
@@ -9826,7 +9813,7 @@ Als Selbständiger im Sinne des Artikel 1 Buchstabe a Ziffer ii der Verordnung g
 Hinterlassenenversicherung eine selbständige Erwerbstätigkeit ausübt.»
 
 7. Anhang I (II) wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
 Verordnung bezeichnet der Ausdruck ’Familienangehöriger’ den Ehegatten oder ein
 Kind unter 25 Jahren.
@@ -9835,40 +9822,40 @@ Kind unter 25 Jahren.
 
 SR 831.10
 
-179
+181
 
 0.632.31
 
 Zollbehandlung EFTA
 
-ZB. Liechtenstein
+Q. Liechtenstein
 Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
 Verordnung bezeichnet der Ausdruck ’Familienangehöriger’ den Ehegatten oder ein
 unterhaltsberechtigtes Kind unter 25 Jahren.
-ZC. Norwegen
+R. Norwegen
 Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
 Verordnung bezeichnet der Ausdruck ’Familienangehöriger’ den Ehegatten oder ein
 Kind unter 25 Jahren.
-ZD. Schweiz
+S. Schweiz
 Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
 Verordnung gilt als «Familienangehöriger» der Ehegatte sowie Kinder unter
 18 Jahren und Kinder unter 25 Jahren, die eine Schule besuchen, ein Studium betreiben oder eine Lehre absolvieren.»
 8. Anhang II (I) wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Findet keine Anwendung.
-ZB. Liechtenstein
+Q. Liechtenstein
 Findet keine Anwendung.
-ZC. Norwegen
+R. Norwegen
 Findet keine Anwendung.
-ZD. Schweiz
+S. Schweiz
 Die Familienzulagen für Selbständigerwerbende nach den einschlägigen kantonalen
 Rechtsvorschriften (Graubünden, Luzern und St. Gallen).»
 9. Anhang II (II) wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Keine.
-ZB. Liechtenstein
+Q. Liechtenstein
 Keine.
-ZC. Norwegen
+R. Norwegen
 a)
 
 Pauschale, zahlbar bei Geburt eines Kindes, gemäss nationalem Versicherungsgesetz.
@@ -9877,28 +9864,28 @@ b)
 
 Pauschale, zahlbar bei Adoption eines Kindes, gemäss nationalem Versicherungsgesetz.
 
-180
+182
 
 EFTA-Übereink.
 
 0.632.31
 
-ZD. Schweiz
+S. Schweiz
 Die Geburtszulagen und die Adoptionszulagen nach den einschlägigen kantonalen
 Rechtsvorschriften über Familienleistungen (Freiburg, Genf, Jura, Luzern, Neuenburg, Schaffhausen, Schwyz, Solothurn, Uri, Wallis, Waadt).»
 10. Anhang II (III) wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Keine.
-ZB. Liechtenstein
+Q. Liechtenstein
 Keine.
-ZC. Norwegen
+R. Norwegen
 Keine.
-ZD. Schweiz
+S. Schweiz
 Findet keine Anwendung.»
 11. Anhang IIa wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Keine.
-ZB. Liechtenstein
+Q. Liechtenstein
 a)
 
 Blindenbeihilfen (Gesetz über die Gewährung von Blindenbeihilfen vom
@@ -9917,7 +9904,7 @@ d)
 
 Hilflosenentschädigung (Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 10. Dezember 1965 in der Fassung vom 12. November 1992).
 
-ZC. Norwegen
+R. Norwegen
 a)
 
 Grundbeihilfe und Pflegebeihilfe gemäss den Artikeln 6–1 bis 6–8 des nationalen Versicherungsgesetzes vom 28. Februar 1997 Nr. 19 zur Deckung ausserordentlicher Ausgaben für besondere Betreuung, Pflege oder Hilfe im
@@ -9925,7 +9912,7 @@ Haushalt auf Grund der Behinderung, mit Ausnahmen der Fälle, in denen
 der Begünstigte Alters-, Invaliden- oder Hinterlassenenrenten der nationalen
 Versicherung erhält.
 
-181
+183
 
 0.632.31
 
@@ -9942,7 +9929,7 @@ c)
 Kinderbetreuungs- und Erziehungsbeihilfe für Witwen gemäss Artikel 17–9
 des nationalen Versicherungsgesetzes vom 28. Februar 1997 Nr. 19.
 
-ZD. Schweiz
+S. Schweiz
 a)
 
 Ergänzungsleistungen (Bundesgesetz über die Ergänzungsleistungen vom
@@ -9977,7 +9964,7 @@ a)
 93
 94
 
-182
+184
 
 Artikel 4 des Abkommens vom 8. März 198993 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 9. Februar 199694 und Nr. 2
 
@@ -9994,6 +9981,8 @@ EFTA-Übereink.
 
 vom 29. November 200095 in Bezug auf die Zahlung von Geldleistungen an
 Personen, die in einem Drittstaat wohnen,
+Artikel 5 Absätze 1 und 2 sowie die Artikel 6 bis 8a des genannten Abkommens in Bezug auf die durch Artikel 4 Absatz 1 der Verordnung erfassten
+Rechtsvorschriften beider Staaten,
 Artikel 14 Absatz 1 des genannten Abkommens, mit der Massgabe, dass die
 Eingliederungsmassnahmen nach der Gesetzgebung des letzten Beschäftigungslandes längstens für die Dauer von drei Jahren gewährt werden; hernach führt die Versicherung des Wohnsitzstaates die Massnahmen so weiter,
 als wäre der Anspruch auf die Massnahmen nach seiner Gesetzgebung entstanden,
@@ -10024,25 +10013,24 @@ a)
 97
 98
 99
-100
 
 Artikel 4 des Abkommens vom 8. März 198998 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 9. Februar 199699 und Nr. 2
-vom 29. November 2000100 in Bezug auf die Zahlung von Geldleistungen an
-Personen, die in einem Drittstaat wohnen.
 
 SR 0.831.109.514.13
 SR 0.837.951.4
 SR 0.831.109.598.1
 SR 0.831.109.514.1
 SR 0.831.109.514.11
-SR 0.831.109.514.13
 
-183
+185
 
 0.632.31
-b)
 
 Zollbehandlung EFTA
+
+vom 29. November 2000100 in Bezug auf die Zahlung von Geldleistungen an
+Personen, die in einem Drittstaat wohnen.
+b)
 
 Artikel 6 des Abkommens über Arbeitslosenversicherung vom 15. Januar
 1979101.
@@ -10050,33 +10038,31 @@ Artikel 6 des Abkommens über Arbeitslosenversicherung vom 15. Januar
 111. Norwegen–Schweiz
 Artikel 6 Absatz 2 des Abkommens vom 21. Februar 1979102 über soziale Sicherheit.»
 14. Anhang IV (A) wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Keine.
-ZB. Liechtenstein
+Q. Liechtenstein
 Keine.
-ZC. Norwegen
+R. Norwegen
 Keine.
-ZD. Schweiz
+S. Schweiz
 Keine.»
 15. Anhang IV (B) wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Keine.
-ZB. Liechtenstein
+Q. Liechtenstein
 Keine.
-ZC. Norwegen
+R. Norwegen
 Keine.
-ZD. Schweiz
+S. Schweiz
 Keine.»
-16. Anhang IV (C) wird wie folgt ergänzt:
-«ZA. Island
-Alle Anträge auf Altersgrund- und -zusatzrenten sowie Ruhegelder im Rahmen eines
-Sondersystems für Beamte.
 
+100
 101
 102
 
-184
+186
 
+SR 0.831.109.514.13
 SR 0.837.951.4
 SR 0.831.109.598.1
 
@@ -10084,14 +10070,18 @@ EFTA-Übereink.
 
 0.632.31
 
-ZB. Liechtenstein
+16. Anhang IV (C) wird wie folgt ergänzt:
+«P. Island
+Alle Anträge auf Altersgrund- und -zusatzrenten sowie Ruhegelder im Rahmen eines
+Sondersystems für Beamte.
+Q. Liechtenstein
 Alle Anträge auf ordentliche Renten der Alters-, Hinterlassenen- und Invalidenversicherung als auch auf Alters-, Hinterlassenen- und Invalidenrenten der betrieblichen
 Personalvorsorge, sofern die Reglemente der betreffenden Vorsorgeeinrichtung
 keine Kürzungsbestimmungen enthalten.
-ZC. Norwegen
+R. Norwegen
 Alle Anträge auf Altersrenten mit Ausnahme der in Anhang IV (D) genannten
 Renten.
-ZD. Schweiz
+S. Schweiz
 Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems
 sowie auf Altersrenten des Systems der beruflichen Vorsorge.»
 17. Anhang IV (D2) wird wie folgt ergänzt:
@@ -10101,13 +10091,24 @@ beruhen.
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
 25. Juni 1982103.»
 18. Anhang VI wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 1. Ist eine Beschäftigung oder selbständige Erwerbstätigkeit in Island beendet und
 tritt der Versicherungsfall während einer Beschäftigung oder selbständigen Erwerbstätigkeit in einem anderen Staat, für den diese Verordnung gilt, ein und schliesst die
 Erwerbsunfähigkeitsrente der Sozialversicherung wie auch der Zusatzversicherungssysteme (Rentenkassen) in Island den Zeitraum zwischen dem Eintritt des Versicherungsfalls und dem Rentenalter (künftiger Zeitraum) nicht mehr ein, so werden die
 unter den Rechtsvorschriften eines anderen Staates, für den diese Verordnung gilt,
 zurückgelegten Versicherungszeiten für die Forderung des künftigen Zeitraums so
 berücksichtigt, als handle es sich um in Island zurückgelegte Versicherungszeiten.
+
+103
+
+SR 831.40
+
+187
+
+0.632.31
+
+Zollbehandlung EFTA
+
 2. Eine von einem Sondersystem für Beamte erfasste Person mit Wohnsitz in Island,
 a)
 
@@ -10121,23 +10122,13 @@ die keinen Anspruch auf eine isländische Rente hat,
 hat für die Kosten der ihr oder ihren Familienangehörigen in Island gewährten
 Sachleistungen aufzukommen, sofern diese Leistungen durch das Sondersystem für
 Beamte bzw. eine private Zusatzversicherung erfasst werden.
-103
-
-SR 831.40
-
-185
-
-0.632.31
-
-Zollbehandlung EFTA
-
 3. In Island versicherte Personen, die im Nationalen Register erfasst sind, ihren
 Wohnsitz in Island haben und ein Studium in einem anderen Staat aufnehmen, für
 den diese Verordnung gilt, erhalten Leistungen aus dem isländischen Sozialversicherungssystem. Der Versicherungsschutz des Studierenden ist unabhängig von der
 Dauer des Studiums. Gibt der Studierende seinen Wohnsitz in Island auf oder nimmt
 er eine Beschäftigung in einem anderen Staat auf, für den diese Verordnung gilt, so
 geniesst er keinen Versicherungsschutz mehr.
-ZB. Liechtenstein
+Q. Liechtenstein
 Ein Arbeitnehmer oder Selbständiger, der den liechtensteinischen Rechtsvorschriften
 nicht mehr unterliegt, gilt bei Anwendung des Kapitels 3 des Titels III der Verordnung in Bezug auf die ordentlichen Invalidenrenten als in dieser Versicherung
 versichert, wenn:
@@ -10162,23 +10153,23 @@ b)
 oder in Liechtenstein als Grenzgänger erwerbstätig war und in den drei Jahren, die dem Zeitpunkt des Versicherungsfalls gemäss den liechtensteinischen Rechtsvorschriften unmittelbar vorangehen, für mindestens zwölf
 Monate Beiträge gemäss diesen Rechtsvorschriften entrichtet hat; oder
 
+188
+
+EFTA-Übereink.
+
 c)
+
+0.632.31
 
 wenn er seine Beschäftigung als Arbeitnehmer oder seine selbständige Erwerbstätigkeit in Liechtenstein infolge Unfall oder Erkrankung aufgeben
 muss, solange er in Liechtenstein verbleibt; dabei muss er Beiträge auf der
 gleichen Grundlage entrichten wie eine nicht erwerbstätige Person.
 
-ZC. Norwegen
+R. Norwegen
 1. Die Übergangsbestimmungen der norwegischen Rechtsvorschriften, die eine
 Minderung der Versicherungszeit, die bei Personen, die vor 1937 geboren sind, für
 eine volle Zusatzrente erforderlich ist, beinhalten, sind auf alle dieser Verordnung
 unterliegenden Personen anwendbar, sofern sie für die erforderliche Anzahl von
-186
-
-EFTA-Übereink.
-
-0.632.31
-
 Jahren nach ihrem sechzehnten Geburtstag und vor dem 1. Januar 1967 einen Wohnsitz in Norwegen hatten oder dort als Beschäftigte oder Selbständige einer Erwerbstätigkeit nachgingen. Die erforderliche Anzahl beträgt jeweils ein Jahr für jedes vor
 1937 liegende Lebensjahr der betreffenden Person.
 2. Eine auf Grund des norwegischen Versicherungsgesetzes versicherte Person, die
@@ -10199,9 +10190,21 @@ nationalen Versicherungssystem. Wird das Studium in Dänemark, Finnland, Island
 oder Schweden absolviert, so muss der Studierende auch im norwegischen Melderegister eingetragen sein. Der Versicherungsschutz des Studierenden ist unabhängig
 von der Dauer des Studiums. Nimmt der Studierende eine Beschäftigung in einem
 anderen Staat auf, für den diese Verordnung gilt, so geniesst er keinen Versicherungsschutz mehr.
-ZD. Schweiz
+S. Schweiz
 1. Artikel 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung104
 sowie Artikel 1 des Bundesgesetzes über die Invalidenversicherung105, die die
+104
+105
+
+SR 831.10
+SR 831.20
+
+189
+
+0.632.31
+
+Zollbehandlung EFTA
+
 freiwillige Versicherung in diesen Versicherungszweigen regeln, sind anwendbar
 auf Staatsangehörige der anderen Mitgliedstaaten, die ausserhalb der Schweiz, des
 Gebiets der anderen Mitgliedstaaten sowie des Gebiets der Mitgliedstaaten der
@@ -10210,18 +10213,6 @@ Jahr nach dem Tag, ab dem sie nach einer ununterbrochenen Versicherungszeit von
 mindestens fünf Jahren nicht mehr in der schweizerischen Alters-, Hinterlassenenund Invalidenversicherung versichert sind, ihren Beitritt zur freiwilligen Versicherung erklären.
 2. Ist eine Person nach einer ununterbrochenen Versicherungszeit von mindestens
 fünf Jahren nicht mehr in der Alters-, Hinterlassenen- und Invalidenversicherung
-104
-105
-
-SR 831.10
-SR 831.20
-
-187
-
-0.632.31
-
-Zollbehandlung EFTA
-
 versichert, ist sie berechtigt, die Versicherung mit Zustimmung des Arbeitgebers
 weiterzuführen, wenn sie ausserhalb des Gebiets der Mitgliedstaaten und der Mitgliedstaaten der Europäischen Gemeinschaft wohnt, für einen Arbeitgeber in der
 Schweiz tätig ist und den Antrag innerhalb von sechs Monaten nach Beendigung des
@@ -10256,20 +10247,22 @@ Selbständigen, der in der Schweiz wohnt und in der schweizerischen Krankenversi
 übernimmt der schweizerische Versicherer den Gesamtbetrag der in Rechnung
 gestellten Kosten.
 6. Die bei der Versicherung eines anderen Mitgliedstaates zurückgelegten Krankengeldversicherungszeiten werden berücksichtigt, um einen etwaigen Vorbehalt in der
-Krankengeldversicherung bei Mutterschaft oder Krankheit zu verringern oder aufzuheben, wenn sich die betreffende Person innerhalb von drei Monaten nach Beendigung des ausländischen Versicherungsverhältnisses bei einem schweizerischen
+Krankengeldversicherung bei Mutterschaft oder Krankheit zu verringern oder aufzuheben, wenn sich die betreffende Person innerhalb von drei Monaten nach Beendi-
+
+190
+
+EFTA-Übereink.
+
+0.632.31
+
+gung des ausländischen Versicherungsverhältnisses bei einem schweizerischen
 Versicherer versichert.
 7. Ein Arbeitnehmer oder Selbständige, der den schweizerischen Rechtsvorschriften
 über die Invalidenversicherung nicht mehr unterliegt, gilt in dieser Versicherung
 versichert für die Dauer eines Jahres ab dem Zeitpunkt der Arbeitsunterbrechung mit
 nachfolgender Invalidität, wenn er seine Erwerbstätigkeit in der Schweiz infolge
 Unfalls oder Krankheit aufgeben musste und die Invalidität in diesem Lande festgestellt worden ist; er muss Beiträge zur Alters-, Hinterlassenen- und Invalidenversicherung entrichten, als hätte er Wohnsitz in der Schweiz;
-8. Ein Arbeitnehmer oder Selbständiger, der den schweizerischen Rechtsvorschriften über die Invalidenversicherung nicht mehr unterliegt, weil er seine exis188
-
-EFTA-Übereink.
-
-0.632.31
-
-tenzsichernde Erwerbstätigkeit in der Schweiz infolge Unfalls oder Krankheit aufgeben musste, gilt in dieser Versicherung versichert für den Erwerb des Anspruchs
+8. Ein Arbeitnehmer oder Selbständiger, der den schweizerischen Rechtsvorschriften über die Invalidenversicherung nicht mehr unterliegt, weil er seine existenzsichernde Erwerbstätigkeit in der Schweiz infolge Unfalls oder Krankheit aufgeben musste, gilt in dieser Versicherung versichert für den Erwerb des Anspruchs
 auf Eingliederungsmassnahmen und während der Durchführung dieser Massnahmen,
 sofern er keine anderweitige Erwerbstätigkeit ausserhalb der Schweiz aufnimmt.»
 19. Anhang VII wird wie folgt ergänzt:
@@ -10284,28 +10277,30 @@ gilt, durch eine Person mit Wohnsitz in Norwegen.
 im Lohn- oder Gehaltsverhältnis in einem anderen Staat, für den dieses Abkommen
 gilt.»
 20. Anhang VIII wird wie folgt geändert:
-«ZA. Island
+«P. Island
 Keine.
-ZB. Liechtenstein
+Q. Liechtenstein
 Keine.
-ZC. Norwegen
+R. Norwegen
 Keine.
-ZD. Schweiz
+S. Schweiz
 Keine.»
-2. 372 R 574: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die
-Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
-Geändert und aktualisiert durch:
-397 R 118: Verordnung (EG) Nr. 118/97 des Rates vom 2. Dezember 1996
-(ABl. L 28 vom 30.1.97, S. 1) zur Änderung und Aktualisierung der Verordnung
-(EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die
-Durchführung der Verordnung (EWG) Nr. 1408/71.
 
-189
+191
 
 0.632.31
 
 Zollbehandlung EFTA
 
+2. 372 R 574: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über
+die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der
+Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren
+Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
+Geändert und aktualisiert durch:
+397 R 118: Verordnung (EG) Nr. 118/97 des Rates vom 2. Dezember 1996
+(ABl. L 28 vom 30.1.97, S. 1) zur Änderung und Aktualisierung der Verordnung
+(EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die
+Durchführung der Verordnung (EWG) Nr. 1408/71.
 397 R 1290: Verordnung (EG) Nr. 1290/97 des Rates vom 27. Juni 1997
 (ABl. L 176 vom 4.7.98, S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71
 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
@@ -10333,6 +10328,13 @@ Verordnung (EWG) Nr. 1408/71 mit dem Ziel der Ausdehnung ihrer Anwendungsbereich
 sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung
 (EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71
 (ABl. L 164 vom 30.6.1999, S. 1).
+
+192
+
+EFTA-Übereink.
+
+0.632.31
+
 32001 R 1386: Verordnung (EG) Nr. 1386/2001 des Europäischen Parlaments und
 des Rates vom 5. Juni 2001 zur Änderung der Verordnung (EWG) Nr. 1408/71 des
 Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
@@ -10344,74 +10346,56 @@ der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen
 Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige,
 die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 14 vom 18.1.2001,
 S. 16).
-
-190
-
-EFTA-Übereink.
-
-0.632.31
-
 32002 R 0410: Verordnung (EG) Nr. 410/2002 der Kommission vom 27. Februar
 2002 zur Änderung der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der
 sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 62 vom
 5.3.2002, S. 17).
-32003 R 1851: Verordnung (EG) Nr. 1851/2003 der Kommission vom 17. Oktober
-2003 zur Änderung der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der
-sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 271 vom
-22.10.2003 S. 3).
-32004 R 0631: Verordnung (EG) Nr. 631/2004 vom 31. März 2004 des Europäischen Parlaments und des Rates zur Änderung der Verordnung (EWG) Nr. 1408/71
-des Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer
-und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft
-zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 des Rates über die
-Durchführung der Verordnung (EWG) Nr. 1408/71 bezüglich der Angleichung der
-Ansprüche und Vereinfachung der Verfahren (ABl. L 100 vom 6.4.2004, S. 1).
 Die Verordnung gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. Anhang 1 wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Heilbrigðis- og tryggingamálaráðherra (Minister für Volksgesundheit und Soziale
 Sicherheit), Reykjavík
 2. Félagsmálaráðherra (Minister für Soziale Angelegenheiten), Reykjavík
 3. Fjármálaráðherra (Minister der Finanzen), Reykjavík.
-ZB. Liechtenstein
+Q. Liechtenstein
 Die Regierung des Fürstentums Liechtenstein, Vaduz
-ZC. Norwegen
+R. Norwegen
 1. Sosialdepartementet (Ministerium für Soziale Angelegenheiten), Oslo
 2. Helsedepartementet (Ministerium für Gesundheit), Oslo
 3. Arbeids- og administrasjonsdepartementet (Ministerium für Arbeit und Allgemeine Verwaltung), Oslo
 4. Barne- og familiedepartementet (Ministerium für Kinder- und Familienangelegenheiten), Oslo
-
-191
+5. Justisdepartementet (Justizministerium), Oslo
+6. Utenriksdepartementet (Aussenministerium) Oslo
+193
 
 0.632.31
 
 Zollbehandlung EFTA
 
-5. Justisdepartementet (Justizministerium), Oslo
-6. Utenriksdepartementet (Aussenministerium) Oslo
-ZD. Schweiz
+S. Schweiz
 1. Bundesamt für Sozialversicherungen106, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna (Federal Social
 Insurance Office, Berne).
 2. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
 l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna.»
 2. Anhang 2 wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 1. Krankheit und Mutterschaft:
 a)
 
 Krankheit:
-Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
+Tryggingastofnun ríkisins (Staatliches Institut für soziale Sicherheit), Reykjavík
 
 b)
 
 Mutterschaft:
-Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
+Tryggingastofnun ríkisins (Staatliches Institut für soziale Sicherheit), Reykjavík
 
 2. Invalidität, Alter und Tod (Renten):
 a)
 
 Renten im Rahmen des Gesetzes über soziale Sicherheit:
-Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
+Tryggingastofnun ríkisins (Staatliches Institut für soziale Sicherheit), Reykjavík
 
 b)
 
@@ -10419,11 +10403,11 @@ Renten im Rahmen des Gesetzes über die Rentenpflichtversicherung und
 über Rentenkassen:
 Rentenkasse, in die eingezahlt wurde.
 Die Verbindungsstelle für die Rentenkasse ist Tryggingastofnun ríkisins
-(Sozialversicherungsverwaltung), Reykjavík
+(Staatliches Institut für soziale Sicherheit), Reykjavík
 
 3. Berufsunfälle und Berufskrankheiten:
 (a) Sachleistungen und Renten im Rahmen des Gesetzes über die soziale Sicherheit:
-Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
+Tryggingastofnun ríkisins (Staatliches Institut für soziale Sicherheit), Reykjavík
 b)
 
 Renten im Rahmen des Gesetzes über die Rentenpflichtversicherung und
@@ -10432,7 +10416,7 @@ Rentenkasse, in die eingezahlt wurde.
 
 106
 
-192
+194
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
@@ -10443,21 +10427,21 @@ EFTA-Übereink.
 0.632.31
 
 Die Verbindungsstelle für die Rentenkasse ist Tryggingastofnun ríkisins
-(Sozialversicherungsverwaltung), Reykjavík
+(Staatliches Institut für soziale Sicherheit), Reykjavík
 4. Arbeitslosigkeit:
 Vinnumálastofnun (Direktion für Arbeit), Reykjavík
 5. Familienleistungen:
 a)
 
 Familienleistungen mit Ausnahme von Kinderzulage:
+Tryggingastofnun ríkisins (Staatliches Institut für soziale Sicherheit), Reykjavík
 
 b)
 
 Kinderzulage und ergänzende Kinderzulage:
-
-Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
 Ríkisskattstjóri (Leiter der Finanzbehörde), Reykjavík.
-ZB. Liechtenstein
+
+Q. Liechtenstein
 1. Krankheit und Mutterschaft:
 –
 
@@ -10466,7 +10450,7 @@ oder
 
 –
 
-das Amt für Gesundheit
+das Amt für Volkswirtschaft
 
 2. Invalidität:
 a)
@@ -10497,20 +10481,20 @@ die Unfallversicherung, bei der die betreffende Person versichert ist, oder
 
 –
 
-das Amt für Gesundheit
+das Amt für Volkswirtschaft
 
 5. Arbeitslosigkeit:
 Amt für Volkswirtschaft
 6. Familienleistungen:
 Liechtensteinische Familienausgleichskasse
 
-193
+195
 
 0.632.31
 
 Zollbehandlung EFTA
 
-ZC. Norwegen
+R. Norwegen
 1. Für Leistungen bei Arbeitslosigkeit:
 Arbeidsdirektoratet, Oslo, fylkesarbeidskontorene og de lokale arbeidskontor paa
 bostedet eller oppholdsstedet (staatliches Arbeitsamt, Oslo, die regionalen Arbeitsämter und die örtlichen Arbeitsämter am Wohn- oder Aufenthaltsort).
@@ -10532,7 +10516,7 @@ Der Versicherer, bei dem der Arbeitgeber versichert ist.
 7. Leistungen gemäss dem Gesetz Nr. 26 vom 28. Juli 1949 über die norwegische
 staatliche Pensionskasse (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse):
 Statens Pensjonskasse (die norwegische staatliche Pensionskasse).
-ZD. Schweiz
+S. Schweiz
 1. Krankheit und Mutterschaft:
 Versicherer – Assureur – Assicuratore nach dem Bundesgesetz über die Krankenversicherung107, bei dem die betreffende Person versichert ist.
 2. Invalidität
@@ -10540,7 +10524,7 @@ a)
 
 107
 
-194
+196
 
 Invalidenversicherung:
 i) Personen, die in der Schweiz wohnen:
@@ -10615,14 +10599,14 @@ compensazione familiale, der der Arbeitnehmer angeschlossen ist, oder
 der Arbeitgeber.
 ii) Selbständige:
 Vom Kanton bestimmter Träger.»
-195
+197
 
 0.632.31
 
 Zollbehandlung EFTA
 
 3. Am Ende von Anhang 3 wird Folgendes eingefügt:
-ZA. Island
+«P. Island
 1. Krankheit, Mutterschaft, Invalidität, Alter, Tod, Arbeitsunfälle und Berufskrankheiten:
 Tryggingastofnun ríkisins (staatliche Sozialversicherungsanstalt), Reykjavík
 2. Arbeitslosigkeit:
@@ -10638,9 +10622,9 @@ b)
 Kinderzulage und ergänzende Kinderzulage:
 Ríkisskattstjóri (Leiter der Finanzbehörde), Reykjavík
 
-ZB. Liechtenstein
-1. Krankheit, Mutterschaft, Arbeitsunfälle und Berufskrankheitent:
-Amt für Gesundheit
+Q. Liechtenstein
+1. Krankheit, Mutterschaft, Arbeitsunfälle und Berufskrankheiten, Arbeitslosigkeit:
+Amt für Volkswirtschaft
 2. Alter und Tod:
 a)
 
@@ -10650,7 +10634,7 @@ Liechtensteinische Alters- und Hinterlassenenversicherung.
 b)
 
 Betriebliche Personalvorsorge:
-FMA Finanzmarktaufsicht Liechtenstein
+Amt für Volkswirtschaft
 
 c)
 
@@ -10666,7 +10650,7 @@ Liechtensteinische Invalidenversicherung
 b)
 
 Betriebliche Personalvorsorge:
-FMA Finanzmarktaufsicht Liechtenstein
+Amt für Volkswirtschaft
 
 c)
 
@@ -10676,15 +10660,13 @@ Stiftungsrat der Pensionskasse für das Staatspersonal
 4. Familienleistungen:
 Liechtensteinische Familienausgleichskasse
 
-196
+198
 
 EFTA-Übereink.
 
 0.632.31
 
-5. Arbeitslosigkeit:
-Amt für Volkswirtschaft
-ZC. Norwegen
+R. Norwegen
 1. De lokale arbeidskontor og trygdekontor på bostedet eller oppholdsstedet
 (die örtlichen Arbeitsämter oder Versicherungsbüros am Wohn- oder Aufenthaltsort).
 2. Gesetz vom 16. Juni 1989 über die Arbeitsunfallversicherung
@@ -10699,7 +10681,7 @@ Arbeitgeber wenden. Vom Wohn- oder Aufenthaltsort aus muss sich der Arbeitnehmer
 4. Leistungen gemäss dem Gesetz Nr. 26 vom 28. Juli 1949 über die norwegische
 staatliche Pensionskasse (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse):
 Statens Pensjonskasse (Norwegische staatliche Pensionskasse).
-ZD. Schweiz
+S. Schweiz
 1. Krankheit und Mutterschaft:
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
 Istituzione commune LaMal, Soletta.
@@ -10726,7 +10708,8 @@ b)
 
 Berufliche Vorsorge:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-197
+
+199
 
 0.632.31
 
@@ -10749,9 +10732,9 @@ Vom Arbeitgeber gewählte Arbeitslosenkasse.
 6. Familienleistungen:
 Vom Wohn- oder Aufenthaltskanton bestimmter Träger.»
 4. Anhang 4 wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 1. Krankheit, Mutterschaft, Invalidität, Alter, Tod, Arbeitsunfälle und Berufskrankheiten:
-Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavík
+Tryggingastofnun ríkisins (staatliches Institut für soziale Sicherheit), Reykjavík
 2. Arbeitslosigkeit:
 Vinnumálastofnun (Direktion für Arbeit), Reykjavík
 3. Familienleistungen:
@@ -10766,28 +10749,28 @@ b)
 Kinderzulage und ergänzende Kinderzulage:
 Ríkisskattstjóri (der Leiter der Finanzbehörde), Reykjavík
 
-ZB. Liechtenstein
-1. Krankheit, Mutterschaft, Arbeitsunfälle und Berufskrankheiten:
-Amt für Gesundheit
+Q. Liechtenstein
+1. Krankheit, Mutterschaft, Arbeitsunfälle und Berufskrankheiten, Arbeitslosigkeit:
+Amt für Volkswirtschaft
 2. Alter und Tod:
 a) Alters- und Hinterlassenenversicherung:
 b)
 
 Liechtensteinische Alters- und Hinterlassenenversicherung.
 Betriebliche Personalvorsorge:
-Amt für Gesundheit.
-
-198
-
-EFTA-Übereink.
 
 c)
 
+Amt für Volkswirtschaft.
+Pensionskasse für das Staatspersonal:
+
+200
+
+EFTA-Übereink.
+
 0.632.31
 
-Pensionskasse für das Staatspersonal:
 Geschäftsleitung der Pensionsversicherung für das Staatspersonal.
-
 3. Invalidität:
 a) Invalidenversicherung:
 b)
@@ -10797,15 +10780,13 @@ Betriebliche Personalvorsorge:
 
 c)
 
-Amt für Gesundheit.
+Amt für Volkswirtschaft.
 Pensionskasse für das Staatspersonal:
 Geschäftsleitung der Pensionsversicherung für das Staatspersonal.
 
 4. Familienleistungen:
 Liechtensteinische Familienausgleichskasse
-5. Arbeitslosigkeit:
-Amt für Volkswirtschaft
-ZC. Norwegen
+R. Norwegen
 1. Leistungen bei Arbeitslosigkeit:
 Arbeidsdirektoratet (Arbeitsdirektion), Oslo
 1a. Leistungen gemäss dem Gesetz Nr. 26 vom 28. Juli 1949 über die norwegische
@@ -10813,7 +10794,7 @@ staatliche Pensionskasse (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse):
 Statens Pensjonskasse (Norwegische staatliche Pensionskasse).
 2. In allen übrigen Fällen:
 Rikstrygdeverket (staatliche Versicherungsverwaltung), Oslo
-ZD. Schweiz
+S. Schweiz
 1. Krankheit und Mutterschaft:
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
 Istituzione commune LaMal, Soletta.
@@ -10829,12 +10810,6 @@ b)
 Berufliche Vorsorge:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 
-199
-
-0.632.31
-
-Zollbehandlung EFTA
-
 3. Alter und Tod:
 a)
 
@@ -10846,6 +10821,11 @@ b)
 
 Berufliche Vorsorge:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
+201
+
+0.632.31
+
+Zollbehandlung EFTA
 
 4. Arbeitsunfälle und Berufskrankheiten:
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
@@ -10874,64 +10854,63 @@ Gegenstandslos.
 Gegenstandslos.
 110. Liechtenstein–Schweiz
 Gegenstandslos.
+111. Norwegen–Schweiz
+Gegenstandslos.»
+6. Anhang 6 wird wie folgt ergänzt:
+«P. Island
+Direktzahlung.
 
-200
+202
 
 EFTA-Übereink.
 
 0.632.31
 
-111. Norwegen–Schweiz
-Gegenstandslos.»
-6. Anhang 6 wird wie folgt ergänzt:
-«ZA. Island
+Q. Liechtenstein
 Direktzahlung.
-ZB. Liechtenstein
+R. Norwegen
 Direktzahlung.
-ZC. Norwegen
-Direktzahlung.
-ZD. Schweiz
+S. Schweiz
 Direktzahlung.»
 7. Anhang 7 wird wie folgt ergänzt:
-«ZA. Island:
+«P. Island:
 Keine.
-ZB. Liechtenstein:
+Q. Liechtenstein:
 Liechtensteinische Landesbank, Vaduz.
-ZC. Norwegen:
+R. Norwegen:
 Sparbanken NOR (Unionsbank von Norwegen), Oslo.
-ZD. Schweiz
+S. Schweiz
 UBS S.A., Genf – Genève – Ginevra – Geneva.»
 8. Anhang 8 wird wie folgt ergänzt, am Ende von Punkt A. (a):
 «Island und Liechtenstein
 Island und Norwegen
 Liechtenstein und Norwegen»
 9. Anhang 9 wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der Leistungen der allgemeinen Systeme der sozialen Sicherheit in Island berechnet.
-
-201
+Q. Liechtenstein
+Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
+der Leistungen anerkannter Krankenversicherer gemäss den Bestimmungen der
+nationalen Rechtsvorschriften über die Krankenversicherung berechnet.
+R. Norwegen
+Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
+der Leistungen berechnet, die im Kapitel 5 des nationalen Versicherungsgesetzes
+(Gesetz vom 28. Februar 1997), im Gesetz vom 19. November 1982 über lokale
+Gesundheitspflege, im Gesetz vom 2. Juli 1999 über spezialisierte Gesundheitsleistungen usw. vorgesehen sind.
+203
 
 0.632.31
 
 Zollbehandlung EFTA
 
-ZB. Liechtenstein
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Leistungen anerkannter Krankenversicherer gemäss den Bestimmungen der
-nationalen Rechtsvorschriften über die Krankenversicherung berechnet.
-ZC. Norwegen
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Leistungen berechnet, die im Kapitel 5 des nationalen Versicherungsgesetzes
-(Gesetz vom 28. Februar 1997), im Gesetz vom 19. November 1982 über lokale
-Gesundheitspflege, im Gesetz vom 2. Juli 1999 über spezialisierte Gesundheitsleistungen usw. vorgesehen sind.
-ZD. Schweiz
+S. Schweiz
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der Leistungen berechnet, die die Versicherer gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung108 gewähren.»
 10. Anhang 10 wird wie folgt ergänzt:
-«ZA. Island
-1. Für die Zwecke der Anwendung der Artikel 13 Absatz 2 Buchstabe d), 14 Absatz 1
-Buchstabe a), 14 Absatz 2 Buchstabe b), 14a Absatz 1 Buchstabe a), 14a Absatz 2,
+«P. Island
+1. Für die Zwecke der Anwendung der Artikel 13 Absatz 2 Buchstabe d), 14 Absatz
+1 Buchstabe a), 14 Absatz 2 Buchstabe b), 14a Absatz 1 Buchstabe a), 14a Absatz 2,
 14a Absatz 4, 14b Absatz 1, 14b Absatz 2, 14b Absatz 4, 14c Buchstabe a) und 14e
 der Verordnung und die Artikel 11, 11a, 12a Absatz 2 Buchstabe a), 12a Absatz 5
 Buchstabe c), 12a Absatz 7 Buchstabe a) und 12b der Durchführungsverordnung:
@@ -10939,7 +10918,8 @@ AlÞjóðadeild Trygging-astofnunar ríkisins (Auslandsabteilung der staatlichen
 2. Für die Zwecke der Anwendung des Artikels 17 der Verordnung:
 Heilbrigðis- og tryggingamálaráðuneytið (Ministerium für Volksgesundheit und
 soziale Sicherheit), Reykjavik.
-3. Für die Zwecke der Anwendung des Titels III Kapitel 1, 2, 3, 4, 5 und 8 der Verordnung und der damit verbundenen Bestimmungen der Durchführungsverordnung:
+3. Für die Zwecke der Anwendung des Titels III Kapitel 1, 2, 3, 4, 5 und 8 der
+Verordnung und der damit verbundenen Bestimmungen der Durchführungsverordnung:
 Tryggingastofnun ríkisins (Staatliche Sozialversicherungsanstalt), Reykjavik.
 4. Für die Zwecke der Anwendung des Titels III Kapitel 6 der Verordnung und der
 damit verbundenen Bestimmungen der Durchführungsverordnung:
@@ -10947,17 +10927,7 @@ Vinnumálastofnun (Direktion für Arbeit), Reykjavík.
 5. Für die Zwecke der Anwendung des Titels III Kapitel 7 der Verordnung und der
 damit verbundenen Bestimmungen der Durchführungsverordnung:
 Ríkisskattstjóri (Leiter der Finanzbehörde), Reykjavik.
-108
-
-202
-
-SR 832.10
-
-EFTA-Übereink.
-
-0.632.31
-
-ZB. Liechtenstein
+Q. Liechtenstein
 1. Für die Anwendung des Artikels 11 Absatz 1 der Durchführungsverordnung:
 a)
 
@@ -10967,7 +10937,17 @@ Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung.
 b)
 
 In Bezug auf Artikel 17 der Verordnung:
-Amt für Gesundheit
+Amt für Volkswirtschaft
+
+108
+
+204
+
+SR 832.10
+
+EFTA-Übereink.
+
+0.632.31
 
 2. Für die Anwendung von Artikel 11a Absatz 1 der Durchführungsverordnung:
 a)
@@ -10978,34 +10958,27 @@ Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
 b)
 
 In Bezug auf Artikel 17 der Verordnung:
-Amt für Gesundheit.
+Amt für Volkswirtschaft.
 
 3. Für die Anwendung von Artikel 13 Absätze 2 und 3 sowie Artikel 14 Absätze 1
 und 2 der Durchführungsverordnung:
-Amt für Gesundheit und Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung.
-4. Für die Anwendung von Artikel 38 Absatz 1, Artikel 70 Absatz 1, Artikel 82 Absatz
-2 und Artikel 86 Absatz 2 der Durchführungsverordnung:
+Amt für Volkswirtschaft und Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung.
+4. Für die Anwendung von Artikel 38 Absatz 1, Artikel 70 Absatz 1, Artikel 82
+Absatz 2 und Artikel 86 Absatz 2 der Durchführungsverordnung:
 Gemeindeverwaltung des Wohnortes.
 5. Für die Anwendung von Artikel 80 Absatz 2 und Artikel 81 der Durchführungsverordnung:
-Amt für Gesundheit.
+Amt für Volkswirtschaft.
 6. Für die Anwendung von Artikel 102 Absatz 2 der Durchführungsverordnung in
 Bezug auf die Artikel 36, 63 und 70 der Verordnung:
-Amt für Gesundheit.
+Amt für Volkswirtschaft.
 7. Für die Anwendung von Artikel 113 Absatz 2 der Durchführungsverordnung:
-Amt für Gesundheit.
-ZC. Norwegen
+Amt für Volkswirtschaft.
+R. Norwegen
 1. Für die Anwendung von Artikel 14 Absatz 1 Buchstaben a und b der Verordnung,
 Artikel 11 Absatz 1 Buchstabe a und Absatz 2 der Durchführungsverordnung, wenn
 die Tätigkeit ausserhalb Norwegens ausgeführt wurde, und Artikel 14a Absatz 1
 Buchstabe b der Verordnung:
 Folketrygdkontoret for utenlandssaker (staatliche Versicherungsanstalt für Sozialversicherungen im Ausland), Oslo.
-
-203
-
-0.632.31
-
-Zollbehandlung EFTA
-
 2. Für die Anwendung von Artikel 14a Absatz 1 Buchstabe a) der Verordnung, wenn
 die Tätigkeit in Norwegen ausgeübt wird:
 das örtliche Versicherungsbüro in der Gemeinde, in der die Person ihren Wohnsitz
@@ -11013,6 +10986,13 @@ hat.
 3. Für die Anwendung von Artikel 14 Absatz 1 Buchstaben a) und b) der Verordnung, wenn die betreffende Person nach Norwegen entsandt ist:
 das örtliche Versicherungsbüro in der Gemeinde, in der der Arbeitgeber registriert
 ist, oder, wenn der Arbeitgeber in Norwegen nicht registriert ist, Stavanger trygdekontor (das örtliche Versicherungsbüro Stavanger), Stavanger.
+
+205
+
+0.632.31
+
+Zollbehandlung EFTA
+
 4. Für die Anwendung von Artikel 14 Absatz 2 und Artikel 14 Absatz 3
 der Verordnung:
 das örtliche Versicherungsbüro in der Gemeinde, in der die betreffende Person ihren
@@ -11041,13 +11021,6 @@ Rikstrygdeverket (staatliche Versicherungsverwaltung), Oslo.
 Rikstrygdeverket (staatliche Versicherungsverwaltung), Oslo, und nachgeordnete
 Stellen (Folketrygdkontoret for utenlandssaker, Oslo (die staatliche Versicherungsanstalt für Sozialversicherungen im Ausland), Regionalverwaltungen und örtliche
 Versicherungsbüros).
-
-204
-
-EFTA-Übereink.
-
-0.632.31
-
 10. Für die Anwendung des Titels III Kapitel 6 der Verordnung und der
 entsprechenden Bestimmungen der Durchführungsverordnung:
 Arbeidsdirektoratet (Arbeitsdirektion), Oslo, und nachgeordnete Stellen.
@@ -11057,10 +11030,16 @@ Folketrygdkontoret for utenlandssaker (die staatliche Versicherungsanstalt für 
 12. Für das Rentenversicherungssystem für Seeleute:
 a)
 
+206
+
 das örtliche Versicherungsbüro am Wohnort, wenn die betreffende Person
 einen Wohnsitz in Norwegen hat,
 
+EFTA-Übereink.
+
 b)
+
+0.632.31
 
 Folketrygdkontoret for utenlandssaker (die staatliche Versicherungsanstalt für
 Sozialversicherungen im Ausland), Oslo, in Bezug auf die Auszahlung von
@@ -11069,7 +11048,7 @@ Leistungen im Rahmen des Systems an Personen mit Wohnsitz im Ausland.
 13. Leistungen gemäss dem Gesetz Nr. 26 vom 28. Juli 1949 über die norwegische
 staatliche Pensionskasse (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse):
 Statens Pensjonskasse (Norwegische staatliche Pensionskasse).
-ZD. Schweiz
+S. Schweiz
 1. Für die Anwendung von Artikel 11 Absatz 1 der Durchführungsverordnung:
 a)
 
@@ -11097,23 +11076,24 @@ b)
 in Verbindung mit Artikel 17 der Verordnung:
 Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurancessociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
 
-205
-
-0.632.31
-
-Zollbehandlung EFTA
-
 3. Für die Anwendung von Artikel 12a der Durchführungsverordnung:
 zuständige Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung
 – Caisse de compensation de l’assurance-vieillesse, survivants et invalidité – Cassa
 di compensazione dell’assicurazione vecchiaia, superstiti e invalidità.
-4. Für die Anwendung von Artikel 13 Absätze 2 und 3 und Artikel 14 Absätze 1 und 2
-der Durchführungsverordnung:
+4. Für die Anwendung von Artikel 13 Absätze 2 und 3 und Artikel 14 Absätze 1 und
+2 der Durchführungsverordnung:
 Eidgenössische Ausgleichskasse, Bern – Caisse fédérale de compensation, Berne –
 Cassa federale di compensazione, Berna.
 5. Für die Anwendung von Artikel 38 Absatz 1, von Artikel 70 Absatz 1,
 von Artikel 82 Absatz 2 und von Artikel 86 Absatz 2 der Durchführungsverordnung:
 Gemeindeverwaltung – Administration communale – Amministrazione comunale.
+
+207
+
+0.632.31
+
+Zollbehandlung EFTA
+
 6. Für die Anwendung von Artikel 80 Absatz 2 und Artikel 81 der Durchführungsverordnung:
 Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
 l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna.
@@ -11150,21 +11130,22 @@ in Verbindung mit Artikel 62 Absatz 1 der Durchführungsverordnung:
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
 d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione contro gli incidenti, Lucerna.»
 
-206
+11. Anhang 11 wird wie folgt ergänzt:
+«P. Island
+Keine.
+Q. Liechtenstein
+Keine.
+R. Norwegen
+Keine.
+S. Schweiz
+Keine.»
+
+208
 
 EFTA-Übereink.
 
 0.632.31
 
-11. Anhang 11 wird wie folgt ergänzt:
-«ZA. Island
-Keine.
-ZB. Liechtenstein
-Keine.
-ZC. Norwegen
-Keine.
-ZD. Schweiz
-Keine.»
 3. 398 L 49 Richtlinie 98/49/EG des Rates vom 29. Juni 1998 (ABl. L 209 vom
 25.7.98, S. 46) zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und
 Selbständigen, die innerhalb der Europäischen Gemeinschaft zu- und abwandern.
@@ -11210,14 +11191,9 @@ Nr. 1408/71 (ABl. C 75 vom 19.9.1973, S. 11).
 
 373 Y 0919(11): Beschluss Nr. 83 vom 22. Februar 1973 zur Auslegung des
 Artikels 68 Absatz 2 der Verordnung (EWG) Nr. 1408/71 und des Artikels 82
-207
-
-0.632.31
-
-Zollbehandlung EFTA
-
 der Verordnung (EWG) Nr. 574/72 bezüglich der Familienzuschläge zu den
 Leistungen bei Arbeitslosigkeit (ABl. C 75 vom 19.9.1973, S. 14).
+
 4.7
 
 373 Y 0919(13): Beschluss Nr. 85 vom 22. Februar 1973 zur Auslegung des
@@ -11229,11 +11205,16 @@ der Leistungen bei Berufskrankheiten (ABl. C 75 vom 19.9.1973, S. 17).
 4.8
 
 373 Y 1113(02): Beschluss Nr. 86 vom 24. September 1973 über die Arbeitsweise und die Zusammensetzung des Rechnungsausschusses bei der Verwaltungskommission der Europäischen Gemeinschaften für die soziale
+209
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Sicherheit der Wanderarbeitnehmer (ABl. C 96 vom 13.11.1973, S. 2),
 geändert durch:
 395 D 0512: Beschluss Nr. 159 vom 3. Oktober 1995 (ABl. L 294 vom
 8.12.95, S. 38).
-
 4.9
 
 374 Y 0720(06): Beschluss Nr. 89 vom 20. März 1973 zur Auslegung des
@@ -11260,16 +11241,7 @@ der Erstattung dieser Leistungen (ABl. C 150 vom 5.7.1975, S.3).
 4.15 376 Y 0526(03): Beschluss Nr. 105 vom 19. Dezember 1975 zur Anwendung
 des Artikels 50 der Verordnung (EWG) Nr. 1408/71 (ABl. C 117 vom
 26.5.1976, S. 3).
-4.16
-
-208
-
-…
-
-EFTA-Übereink.
-
-0.632.31
-
+4.16 ...
 4.17 383 Y 0115: Beschluss Nr. 115 vom 15. Dezember 1982 über die Gewährung
 von Körperersatzstücken, grösseren Hilfsmitteln und anderen Sachleistungen
 von erheblicher Bedeutung, die unter Artikel 24 Absatz 2 der Verordnung
@@ -11277,6 +11249,28 @@ von erheblicher Bedeutung, die unter Artikel 24 Absatz 2 der Verordnung
 4.18 383 Y 0117: Beschluss Nr. 117 vom 7. Juli 1982 über die Durchführung des
 Artikels 50 Absatz 1 Buchstabe a der Verordnung (EWG) Nr. 574/72 des
 Rates vom 21. März 1972 (ABl. C 238 vom 7.9.1983, S. 3).
+Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender
+Anpassung:
+Artikel 2, Absatz 2 wird wie folgt ergänzt:
+Island
+
+210
+
+EFTA-Übereink.
+
+0.632.31
+
+Tryggingastofnun ríkisins (staatliche Sozialversicherungsanstalt), Reykjavík.
+Liechtenstein
+Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung, Vaduz.
+Norwegen
+Rikstrygdeverket (staatliche Versicherungsverwaltung), Oslo.
+
+Schweiz
+Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
+Genève – Cassa svizzera di compensazione, Ginevra.
+4.19 383 Y 1112(02): Beschluss Nr. 118 vom 20. April 1983 über die Durchführung des Artikels 50 Absatz 1 Buchstabe b der Verordnung (EWG)
+Nr. 574/72 des Rates vom 21. März 1972 (ABl. C 306 vom 12.11.1983, S. 2).
 Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender
 Anpassung:
 Artikel 2, Absatz 2 wird wie folgt ergänzt:
@@ -11289,7 +11283,6 @@ Rikstrygdeverket (staatliche Versicherungsverwaltung), Oslo.
 Schweiz
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
-4.19 …
 4.20 383 Y 1102(03): Beschluss Nr. 119 vom 24. Februar 1983 zur Auslegung des
 Artikels 76 und des Artikels 79 Absatz 3 der Verordnung (EWG) Nr. 1408/71
 sowie des Artikels 10 Absatz 1 der Verordnung (EWG) Nr. 574/72 bezüglich
@@ -11303,18 +11296,17 @@ von erheblicher Bedeutung (ABl. C 193 vom 20.7.1983, S. 10).
 Artikels 14 Absatz 1 Buchstabe a, des Artikels 14a Absatz 1 Buchstabe a), des
 Artikels14b Absätze 1 und 2 der Verordnung (EWG) Nr. 1408/71
 (ABl. C 141 vom 7.6.1986, S.3).
-4.23 387 Y 1009(01): Beschluss Nr. 132 vom 23. April 1987 zur Auslegung von
-Artikel 40 Absatz 3 Buchstabe a Unterabsatz ii der Verordnung (EWG)
-Nr. 1408/71 des Rates vom 14. Juni 1971 (ABl. C 271 vom 9.10.1987, S. 3).
-4.24 387 Y 1022(01): Beschluss Nr. 133 vom 2. Juli 1987 über die Anwendung des
-Artikels 17 Absatz 7 und des Artikels 60 Absatz 6 der Verordnung (EWG)
-
-209
+211
 
 0.632.31
 
 Zollbehandlung EFTA
 
+4.23 387 Y 1009(01): Beschluss Nr. 132 vom 23. April 1987 zur Auslegung von
+Artikel 40 Absatz 3 Buchstabe a Unterabsatz ii der Verordnung (EWG)
+Nr. 1408/71 des Rates vom 14. Juni 1971 (ABl. C 271 vom 9.10.1987, S. 3).
+4.24 387 Y 1022(01): Beschluss Nr. 133 vom 2. Juli 1987 über die Anwendung des
+Artikels 17 Absatz 7 und des Artikels 60 Absatz 6 der Verordnung (EWG)
 Nr. 574/72 des Rates (ABl. C 284 vom 22.10.1987, S. 3 und
 ABl. C 64 vom 9.3.1988, S. 13).
 4.25 388 Y 0309(01): Beschluss Nr. 134 vom 1. Juli 1987 zur Auslegung des
@@ -11343,22 +11335,22 @@ Leistungsanspruchs (ABl. C 64 vom 9.3.1988, S. 7).
 Der Beschluss gilt für die Zwecke dieses Abkommens
 mit folgender Anpassung:
 Der Anhang wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Keine.
-ZB. Liechtenstein
+Q. Liechtenstein
 Keine.
-ZD. Norwegen
+R. Norwegen
 Keine.
-ZC. Schweiz
-Keine.»
-4.28 389 Y 0606(01): Beschluss Nr. 137 vom 15. Dezember 1988 über die Durchführung des Artikels 15 Absatz 3 der Verordnung (EWG) Nr. 574/72 des
-Rates (ABl. C 140 vom 6.6.1989, S. 3).
-210
+212
 
 EFTA-Übereink.
 
 0.632.31
 
+S. Schweiz
+Keine.»
+4.28 389 Y 0606(01): Beschluss Nr. 137 vom 15. Dezember 1988 über die Durchführung des Artikels 15 Absatz 3 der Verordnung (EWG) Nr. 574/72 des
+Rates (ABl. C 140 vom 6.6.1989, S. 3).
 4.29 389 Y 1115(01): Beschluss Nr. 138 vom 17. Februar 1989 zur Auslegung des
 Artikels 22 Absatz 1 Buchstabe c Ziffer i der Verordnung (EWG) Nr. 1408/71
 des Rates bei Organtransplantationen oder sonstigen operativen Massnahmen,
@@ -11375,7 +11367,11 @@ vorgesehenen Umrechnungskurse massgebend ist
 Umrechnungskurs, der von dem Träger des Wohnorts eines voll arbeitslosen
 Grenzgängers auf das letzte von diesem Arbeitnehmer in dem zuständigen
 Staat bezogene Entgelt anzuwenden ist (ABl. C 94 vom 12.4.1990, S. 4).
-4.32 …
+4.32 390 Y 0412(03): Beschluss Nr. 141 vom 17. Oktober 1989 zur Änderung des
+Beschlusses Nr. 127 vom 17. Oktober 1985 über die Aufstellung der in
+Artikel 94 Absatz 4 und Artikel 95 Absatz 4 der Verordnung (EWG)
+Nr. 574/72 des Rates vom 21. März 1972 vorgesehenen Verzeichnisse
+(ABl. C 94 vom 12.4.1990, S. 5).
 4.33 390 Y 0330(01): Beschluss Nr. 142 vom 13. Februar 1990 zur Durchführung
 der Artikel 73, 74 und 75 der Verordnung (EWG) Nr. 1408/71 des Rates
 (ABl. C 80 vom 30.3.1990, S. 7).
@@ -11396,36 +11392,36 @@ erforderlichen Vordrucke (E 401–E 410 F) (ABl. L 71 vom 18.3.1991, S. 1).
 Artikels 76 der Verordnung (EWG) Nr. 1408/71 (ABl. L 235 vom 23.8.1991,
 S.21), geändert durch:
 395 D 2353: Beschluss Nr. 155 vom 6. Juli 1994 (E 401 bis E 411)
-(ABl. L 209 vom 5.9.1995, S. 1).
-4.36 393 D 0068: Beschluss Nr. 148 vom 25. Juni 1992 über die Verwendung der
-Bescheinigung über die geltenden Rechtsvorschriften (E 101) bei Entsendung
-bis zu drei Monaten (ABl. L 22 vom 30.1.1993, S. 124).
-4.37 393 D 0825: Beschluss Nr. 150 vom 26. Juni 1992 zur Anwendung des
-Artikels 77, des Artikels 78 und des Artikels 79 Absatz 3 der Verordnung
-(EWG) Nr. 1408/71 und des Artikel 10 Absatz 1 Buchstabe b) Ziffer ii) der
-Verordnung (EWG) Nr. 574/72 (ABl. C 229 vom 25.8.1993, S. 5)
-
-211
+213
 
 0.632.31
 
 Zollbehandlung EFTA
 
+(ABl. L 209 vom 5.9.1995, S. 1).
+4.36 393 D 0068: Beschluss Nr. 148 vom 25. Juni 1992 über die Verwendung der
+Bescheinigung über die geltenden Rechtsvorschriften (E 101) bei Entsendung
+bis zu drei Monaten (ABl. L 22 vom 30.1.1993, S. 124).
+
+4.37 393 D 0825: Beschluss Nr. 150 vom 26. Juni 1992 zur Anwendung des
+Artikels 77, des Artikels 78 und des Artikels 79 Absatz 3 der Verordnung
+(EWG) Nr. 1408/71 und des Artikel 10 Absatz 1 Buchstabe b) Ziffer ii) der
+Verordnung (EWG) Nr. 574/72 (ABl. C 229 vom 25.8.1993, S. 5)
 Der Beschluss gilt für die Zwecke dieses Abkommens
 mit folgender Anpassung:
 Der Anhang wird wie folgt ergänzt:
-«ZA. Island
+«P. Island
 Tryggingastofnun ríkisins (staatliche Sozialversicherungsanstalt), Laugavegur
 114, 150 Reykjavík.
-ZB. Liechtenstein
+Q. Liechtenstein
 1. Familienleistungen:
 Liechtensteinische Familienausgleichskasse.
 2. Waisenrenten:
 Liechtensteinische Alters- und Hinterlassenenversicherung.
-ZC. Norwegen
+R. Norwegen
 Folketrygdkontoret for Utenlandssaker (staatliche Versicherungsanstalt für
 Sozialversicherungen im Ausland), Oslo.
-ZD. Schweiz
+S. Schweiz
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.»
 4.38 394 D 0602: Beschluss Nr. 151 vom 22. April 1993 zur Anwendung des
@@ -11436,28 +11432,28 @@ mit folgender Anpassung:
 Der Anhang wird wie folgt ergänzt:
 «13. Island:
 Tryggingastofnun ríkisins (staatliche Sozialversicherungsanstalt), Laugavegur
+214
+
+EFTA-Übereink.
+
+0.632.31
+
 114, 150 Reykjavík.
 14. Norwegen:
 Folketrygdkontoret for Utenlandssaker (staatliche Versicherungsanstalt für
 Sozialversicherungen im Ausland), Oslo.
+
 15. Liechtenstein:
-
-212
-
 –
 
-Amt für Gesundheit (Mutterschaftszulagen),
+Amt für Volkswirtschaft (Mutterschaftszulagen),
 
 –
 
 Liechtensteinische Alters- und Hinterlassenenversicherung (Witwerbeihilfen, Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung, Hilflosenentschädigung),
 
-EFTA-Übereink.
-
 –
-
-0.632.31
 
 Liechtensteinische Invalidenversicherung (Blindenbeihilfen).
 
@@ -11489,6 +11485,12 @@ Rates erforderlichen Vordrucke (E 301, E 302, E 303) (ABl. L 244 vom
 der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates
 erforderlichen Vordrucke (E 401–E 411) (ABl. L 244 vom 5.9.1995, S. 1).
 4.42 395 D 0419: Beschluss Nr. 156 vom 7. April 1995 über die Prioritätsregeln im
+215
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Zusammenhang mit dem Anspruch auf Kranken- und Mutterschaftsversicherung (ABl. L 249 vom 17.10.1995, S. 41).
 4.43 396 D 0732: Beschluss Nr. 158 vom 27. November 1995 über die Muster der
 zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
@@ -11498,18 +11500,17 @@ vom 27.12.1996, S. 1).
 Beschlusses Nr. 86 vom 24. September 1973 über die Arbeitsweise und die
 Zusammensetzung des Rechnungsausschusses bei der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der
 Wanderarbeitnehmer (ABl. L 294 vom 8.12.1995, S.38).
-4.45 396 D 0172: Beschluss Nr. 160 vom 28. November 1995 zum Geltungsbe213
-
-0.632.31
-
-Zollbehandlung EFTA
-
-reich des Artikel 71 Absatz 1 Buchstabe b) Ziffer ii) der Verordnung (EWG)
+4.45 396 D 0172: Beschluss Nr. 160 vom 28. November 1995 zum Geltungsbereich des Artikel 71 Absatz 1 Buchstabe b) Ziffer ii) der Verordnung (EWG)
 Nr. 1408/71 des Rates im Zusammenhang mit dem Anspruch auf Leistungen
 wegen Arbeitslosigkeit bei anderen Arbeitnehmern als Grenzgängern, die
 während ihrer letzten Beschäftigung im Gebiet eines anderen als des
 zuständigen Mitgliedstaats gewohnt haben (ABl. C 49 vom 28.2.1996, S. 31).
-4.46 bis 4.48 …
+4.46 ...
+4.47 ...
+4.48 396 D 0555: Beschluss Nr. 163 vom 31. Mai 1996 zur Auslegung des
+Artikels 22 Absatz 1 Buchstabe a) der Verordnung (EWG) Nr. 1408/71 des
+Rates betreffend Personen, die Nierendialyse oder Sauerstofftherapie
+benötigen (ABl. L 241 vom 21.9.1996, S. 31).
 4.49 397 D 0533: Beschluss Nr. 164 vom 27. November 1996 über die Muster der
 zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
 Nr. 574/72 des Rates erforderlichen Vordrucke (E 101 und E 102)
@@ -11526,8 +11527,15 @@ Wanderarbeitnehmer zur Änderung des Beschlusses Nr. 146 vom
 4.53 398 D 0443: Beschluss Nr. 168 vom 11. Juni 1998 der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Änderung der Vordrucke E 121 et E 127 und die Aufhebung
 des Vordrucks E 122 (ABl. L 195 vom 11.7.1998, S. 37).
 4.54 398 D 0444: Beschluss Nr. 169 vom 11. Juni 1998 über die Arbeitsweise und
+216
+
+EFTA-Übereink.
+
+0.632.31
+
 Zusammensetzung des bei der Verwaltungskommission für die soziale
 Sicherheit der Wanderarbeitnehmer eingesetzten Fachausschusses für Datenverarbeitung (ABl. L 195 vom 11.7.1998, S. 46).
+
 4.55 398 D 0565: Beschluss Nr. 170 vom 11. Juni 1998 zur Änderung des
 Beschlusses Nr. 141 vom 17. Oktober 1989 über die Aufstellung der in
 Artikel 94 Absatz 4 und Artikel 95 Absatz 4 der Verordnung (EWG)
@@ -11541,15 +11549,8 @@ Sinne des Artikels 17 Absatz 7 und des Artikels 60 Absatz 6 der Verordnung
 (EWG) Nr. 574/72 (ABl. L 143 vom 8.6.1999, S. 11).
 4.57 399 D 0371: Beschluss Nr. 172 vom 9. Dezember 1998 über die Muster der
 zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-
-214
-
-EFTA-Übereink.
-
-0.632.31
-
 Nr. 574/72 des Rates erforderlichen Vordrucke (E 101) (ABl. L 143 vom
-8.6.1999, S. 13), berichtigt im ABl. L 159 vom 25.6.1999, S. 67.
+8.6.1999, S. 13).
 4.58 32000 D 0129(01): Beschluss Nr. 173 vom 9. Dezember 1998 über die nach
 Einführung des Euro von den Mitgliedstaaten für die Erstattungen zwischen
 Trägern angenommenen gemeinsamen Verfahren (ABl. C 27 vom 29.1.2000,
@@ -11572,6 +11573,13 @@ der Verordnung (EWG) Nr. 574/72 angegebenen Verfahren 96/249/EG
 (ABl. L 243 vom 28.9.2000, S. 42).
 4.62 32000 D 0748: Beschluss Nr. 177 vom 5. Oktober 1999 über die Muster
 der zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
+
+217
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 574/72 des Rates erforderlichen Vordrucke (E 128 und E 128 B)
 (ABl. L 302 vom 1.12.2000, S. 65).
 4.63 32000 D 0749: Beschluss Nr. 178 vom 9. Dezember 1999 über die Auslegung
@@ -11591,95 +11599,12 @@ Absätze 1 und 2 der Verordnung (EWG) Nr. 1408/71 des Rates hinsichtlich
 der auf entsandte Arbeitnehmer sowie auf Selbstständige, die vorübergehend
 eine Tätigkeit in einem anderen als dem zuständigen Mitgliedstaat ausüben,
 anzuwendenden Rechtsvorschriften (ABl. L 329 vom 14.12.2001, S. 73).
-
-215
-
-0.632.31
-
-Zollbehandlung EFTA
-
 4.67 32001 D 0655: Beschluss Nr. 182 vom 13. Dezember 2000 über die Festlegung eines gemeinsamen Rahmens für die Erfassung von Daten über die
 Bearbeitung von Rentenanträgen (ABl. L 230 vom 28.8.2001, S. 20).
-4.68 …
-4.69 32002 D 0864: Beschluss Nr. 184 vom 10. Dezember 2001 über die Muster
-der zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr.
-574/72 des Rates erforderlichen Vordrucke (E 201 bis E 207, E 210, E 213
-und E 215) (ABl. L 304 vom 6.11.2002, S.1), berichtigt im ABl L 315 vom
-19.11.2002, S. 22.
-4.70 32003 D 0148: Beschluss Nr. 185 vom 27. Juni 2002 (ABl. L 55 vom
-1.3.2003, S.74), berichtigt im ABl L 173 vom 11.7.2003, S. 44.
-4.71 32003 D 0149: Beschluss Nr. 186 vom 27. Juni 2002 über die Muster der zur
-Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72
-des Rates erforderlichen Vordrucke (E 101) (ABl. L 55, 1.3.2003, S.80).
-4.72 32003 D 0251: Beschluss Nr. 187 vom 27. Juni 2002 über die Muster der zur
-Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72
-des Rates erforderlichen Vordrucke (E 111 und E 111B) (ABl. L 93 vom
-10.4.2003, S. 40).
-4.73 32003 D 0306: Beschluss Nr. 188 vom 10. Dezember 2002 über die Muster
-der zur Durchführung der Verordnungen (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 210 und
-E 211) (ABl. L 112 vom 6.5.2003, S. 12).
-4.74 32003 D 0751: Beschluss Nr. 189 vom 18. Juni 2003 zur
-Ersetzung der zur Durchführung der Verordnungen (EWG)
-Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke für
-den Zugang zu Sachleistungen bei einem vorübergehenden Aufenthalt in
-einem anderen Mitgliedstaat als dem zuständigen Staat oder Wohnstaat durch
-die Europäische
-Krankenversicherungskarte (ABl. L 276 vom 27.10.2003, S. 1).
-4.75 32003 D 0752: Beschluss Nr. 190 vom 18. Juni 2003 betreffend die technischen Merkmale der Europäischen Krankenversicherungskarte (ABl. L 276
-vom 27.10.2003, S. 4).
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-Gemäss Punkt 3.3.2 des Anhangs zu dem Beschluss werden die in den EWRund EFTA-Mitgliedstaaten ausgestellten europäischen Krankenversicherungskarten nicht mit den europäischen Sternen versehen sein. Ein EWR- oder
-EFTA-Mitgliedstaat sollte jedoch die Möglichkeit haben, gegebenenfalls zu
-einem späteren Zeitpunkt die Sterne hinzuzufügen.
-4.76 32003 D 0753: Beschluss Nr. 191 vom 18. Juni 2003 betreffend die Ersetzung
-der Vordrucke E 111 und E 111 B durch die
-Europäische Krankenversicherungskarte (ABl. L 276 vom 27.10.2003, S. 19).
-
-216
-
-EFTA-Übereink.
-
-0.632.31
-
-4.77 32004 D 0324: Beschluss Nr. 192 vom 29. Oktober 2003 über die Durchführung des Artikels 50 Absatz 1 Buchstabe b der
-Verordnung (EWG) Nr. 574/72 des Rates (ABl. L 104 vom 8.4.2004, S. 114).
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-Ziffer 2.4 wird wie folgt ergänzt
-«Island:
-Tryggingastofnun ríkisins (Sozialversicherungsverwaltung), Reykjavik.
-Liechtenstein:
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung, Vaduz.
-Norwegen:
-Arbeids- og velferdsdirektoratet (Direktion für Arbeit und Wohlfahrt), Oslo.
-Schweiz:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de
-compensation, Genève – Cassa svizzera di compensazione, Ginevra.».
-4.78 32004 D 0325: Beschluss Nr. 193 vom 29. Oktober 2003 über die Bearbeitung
-von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 123).
-4.79 32004 D 0327: Beschluss Nr. 194 vom 17. Dezember 2003 zur einheitlichen
-Anwendung von Artikel 22 Absatz 1 Buchstabe a Ziffer i der Verordnung
-(EWG) Nr. 1408/71 im Aufenthaltsmitgliedstaat (ABl. L 104 vom 8.4.2004,
-S.127).
-4.80 32004 D 0481: Beschluss Nr. 195 vom 23. März 2004 über die einheitliche
-Anwendung von Artikel 22 Absatz 1 Buchstabe a Ziffer i der Verordnung
-(EWG) Nr. 1408/71 im Zusammenhang mit Sachleistungen bei Schwangerschaft und Entbindung (ABl. L 160 vom 30.4.2004, S. 134, berichtigt im ABl
-L 212 vom 12.6.2004, S. 82.
-4.81 32004 D 0482: Beschluss Nr. 196 vom 23. März 2004 in Anwendung von
-Artikel 22 Absatz 1a der Verordnung (EWG) Nr. 1408/71 (ABl. L 160 vom
-30.4.2004, S.136), berichtigt im ABl L 212 vom 12.6.2004, S. 83.
-4.82 32004 D 0777: Beschluss Nr. 197 vom 23. März 2004 zu den Übergangszeiten für die Einführung der Europäischen Krankenversicherungskarte gemäß
-Artikel 5 des Beschlusses Nr. 191 (ABl. L 343 vom 19.11.2004, S. 28).
-4.83 32004 D 0562: Beschluss Nr. 198 vom 23. März 2004 über den Ersatz und die
-Aufhebung der Muster der zur Durchführung der Verordnungen (EWG) Nr.
-1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 110, E
-111, E 111 B, E 113, E 114, E 119, E 128 und E 128 B) (ABl. L 259 vom
-5.8.2004, S. 1).
-
-217
-
-0.632.31
-
-Zollbehandlung EFTA
+4.68 32002 D 0155: Beschluss Nr. 183 vom 27. Juni 2001 über die Auslegung des
+Artikels 22 Absatz 1 Buchstabe a) der Verordnung (EWG) Nr. 1408/71 im
+Zusammenhang mit Sachleistungen bei Schwangerschaft und Entbindung
+(ABl. L 54 vom 25.2.2002, S. 39).
 
 Abschnitt C:
 Rechtsakte, welche die Mitgliedstaaten zur Kenntnis nehmen
@@ -11702,7 +11627,16 @@ Nr. 1408/71 des Rates (ABl. C 273 vom 24.10.1985, S. 3).
 
 5.4
 
-385 Y 0017: Empfehlung Nr. 17 vom 12. Dezember 1984 bezüglich der statistischen Angaben, die alljährlich für die Berichte der Verwaltungskommission zur Verfügung gestellt werden sollen (ABl. C 273 vom 24.10.1985, S. 3).
+385 Y 0017: Empfehlung Nr. 17 vom 12. Dezember 1984 bezüglich der
+
+218
+
+EFTA-Übereink.
+
+0.632.31
+
+sta-tistischen Angaben, die alljährlich für die Berichte der Verwaltungskommission zur Verfügung gestellt werden sollen (ABl. C 273 vom 24.10.1985, S.
+3).
 
 5.5
 
@@ -11746,16 +11680,10 @@ S. 1).
 
 380 Y 0609(01): Aktualisierung der Erklärungen der Mitgliedstaaten zu
 Artikel 5 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
-
-218
-
-EFTA-Übereink.
-
-0.632.31
-
 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
 deren Familien, die innerhalb der Gemeinschaft zu- und abwandern
 (ABl. C 338 vom 31.12.1986, S. 1).
+
 6.2
 
 C/107/87/S. 1: Erklärungen der Mitgliedstaaten zu Artikel 5 der Verordnung
@@ -11770,11 +11698,16 @@ C/323/80/S. 1: Notifizierungen seitens der Regierungen der Bundesrepublik
 Deutschland und des Grossherzogtums Luxemburg an den Rat betreffend den
 Abschluss eines Abkommens zwischen diesen beiden Regierungen über
 verschiedene Fragen der sozialen Sicherheit gemäss Artikel 8 Absatz 2 und
+219
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Artikel 96 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
 deren Familien, die innerhalb der Gemeinschaft zu- und abwandern
 (ABl. C 323 vom 11.12.1980, S. 1).
-
 6.4
 
 L/90/87/S. 39: Erklärung der Französischen Republik nach Artikel 1 Buchstabe j der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 über
@@ -11782,15 +11715,11 @@ die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
 Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft
 zu- und abwandern (ABl. L 90 vom 2.4.1987, S. 39).
 
-6.5
-
-32003 H 0023: Empfehlung Nr. 23 vom 29. Oktober 2003 über die Bearbeitung von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 125).
-
 Protokoll 1 zu Anlage 2
 Arbeitslosenversicherung
 1. Betreffend die Arbeitslosenversicherung der Arbeitnehmer mit einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr gilt folgende Regelung:
-1.1 Nur die Arbeitnehmer, die während des vom schweizerischen Bundesgesetz über
-die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
+1.1 Nur die Arbeitnehmer, die während des vom schweizerischen Bundesgesetz
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
 (AVIG)109 vorgesehenen Mindestzeitraums in der Schweiz Beiträge entrichtet haben
 und auch die übrigen Voraussetzungen für den Anspruch auf Arbeitslosenentschädigung erfüllen, haben gemäss den gesetzlichen Vorschriften Anspruch auf die Leistungen der Arbeitslosenversicherung.
 1.2 Ein Teil aller eingenommenen Beiträge für die Arbeitnehmer, die während eines
@@ -11799,26 +11728,26 @@ auf Arbeitslosenentschädigung in der Schweiz zu haben, wird ihren Heimatstaaten
 gemäss dem unter Nummer 1.3 vorgesehenen Verfahren als Beitrag zu den Kosten
 für die Leistungen erstattet, die diese Arbeitnehmer bei Vollarbeitslosigkeit erhalten;
 somit haben diese Arbeitnehmer bei Vollarbeitslosigkeit in der Schweiz keinen
-109
-
-SR 837.0. Derzeit 6 Monate, 12 Monate bei wiederholter Arbeitslosigkeit.
-
-219
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Anspruch auf Leistungen der Arbeitslosenversicherung. Dagegen haben sie Anspruch auf Schlechtwetterentschädigung und auf Entschädigung bei Zahlungsunfähigkeit des Arbeitgebers. Die Leistungen bei Vollarbeitslosigkeit übernimmt der
 Heimatstaat unter der Voraussetzung, dass sich die betreffenden Arbeitnehmer dort
 den Arbeitsämtern zur Verfügung stellen. Die in der Schweiz zurückgelegten Versicherungszeiten werden dabei so angerechnet, als ob sie im Herkunftsland zurückgelegt worden wären.
 1.3 Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen Beiträge wird jedes Jahr gemäss den nachfolgenden Bestimmungen erstattet.
 a)
 
+109
+
+220
+
 Der Gesamtbetrag der Beiträge dieser Arbeitnehmer wird für jedes Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und der für jeden
+
+SR 837.0. Derzeit 6 Monate, 12 Monate bei wiederholter Arbeitslosigkeit.
+
+EFTA-Übereink.
+
+0.632.31
+
 Arbeitnehmer durchschnittlich entrichteten jährlichen Beiträge (Beiträge der
 Arbeitgeber und der Arbeitnehmer) berechnet.
-
 b)
 
 Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der Arbeitslosenentschädigung verglichen mit allen übrigen unter Nummer 1.2 genannten Entschädigung entspricht, den Heimatstaaten der Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine Rücklage
@@ -11841,21 +11770,6 @@ so kann die in Artikel 14 des Anhangs erwähnte Arbeitsgruppe über Soziale Sich
 
 Hilflosenentschädigung
 Die Hilflosenentschädigungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung112 sowie des Bundesgesetzes über die Invalidenversicherung113
-110
-
-Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
-Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie –
-während mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren, mindestens
-sechs Monate lang Beiträge bezahlt haben.
-111 SR 0.837.951.4
-112 SR 831.10
-
-220
-
-EFTA-Übereink.
-
-0.632.31
-
 werden mit Beschluss des Rates in die Anlage 2 zum Anhang über die Freizügigkeit,
 in Anhang IIa zur Verordnung (EWG) Nr. 1408/71, aufgenommen, sobald eine
 Änderung dieser Gesetze in Kraft tritt, wonach diese Leistungen ausschliesslich
@@ -11865,6 +11779,22 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die
 Austrittsleistung nach dem schweizerischen Bundesgesetz über die Freizügigkeit in
 der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 17. Dezember
+110
+
+Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
+Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie –
+während mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren, mindestens
+sechs Monate lang Beiträge bezahlt haben.
+111 SR 0.837.951.4
+112 SR 831.10
+113 SR 831.20
+
+221
+
+0.632.31
+
+Zollbehandlung EFTA
+
 1993114 auf Antrag einem Arbeitnehmer oder Selbständigen, der beabsichtigt, die
 Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften
 nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
@@ -11902,24 +11832,23 @@ Rechtsvorschriften, denen die Person auf Grund ihrer Erwerbstätigkeit unterlieg
 1.3 Arbeitnehmer, die nach Ziffer 1.1 Buchstabe a) den schweizerischen und in
 Bezug auf Ziffer 1.2 den liechtensteinischen Rechtsvorschriften unterliegen, haben
 gegenüber ihrem liechtensteinischen Arbeitgeber Anspruch auf einen Zuschuss in
-113
-114
-
-SR 831.20
-SR 831.42
-
-221
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Höhe des Arbeitgeberbeitrages für die in der liechtensteinischen Krankenpflegeversicherung obligatorisch versicherten Arbeitnehmer.
 1.4 Auf Grenzgänger, die nach Ziffer 1.1 Buchstabe a) der obligatorischen Krankenversicherung in ihrem Wohnstaat unterliegen, findet Artikel 20 der Verordnung
 analog Anwendung.
 2. Kinder- und Waisenrenten der Alters-, Hinterlassenen- und
 Invalidenversicherung
 Titel III Kapitel 3 der Verordnung ist anwendbar auf:
+
+114
+
+222
+
+SR 831.42
+
+EFTA-Übereink.
+
+0.632.31
+
 a)
 
 Kinderbeihilfen und -zuschüsse zu Renten, wenn der Rentner Alters- oder
@@ -11952,11 +11881,11 @@ b)
 Waisenrenten, mit Ausnahme von Waisenrenten aus der Versicherung bei
 Arbeitsunfällen und Berufskrankheiten, wenn für den verstorbenen Arbeitnehmer oder Selbständigen ausschliesslich die schweizerischen und die norwegischen Rechtsvorschriften gegolten haben.
 
-222
+223
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Anhang K – Anlage 3
 
@@ -11985,6 +11914,8 @@ dreijährige Berufsausbildung abschliessen (ABl. L 19 vom 24.1.1989, S. 16), ge�
 
 115
 
+224
+
 32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
 Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG,
@@ -11997,14 +11928,13 @@ und des Arztes (ABl. L 206 vom 31.7.2001, S. 1)
 
 SR 0.142.112.681
 
-223
+EFTA-Übereink.
 
 0.632.31
 
-Zollbehandlung EFTA
-
-2. 392 L 0051: Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite
-allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 209 vom 24.7.1992, S. 25), geändert durch:
+2. 392 L 0051: Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in
+Ergänzung zur Richtlinie 89/48/EWG (ABl. L 209 vom 24.7.1992, S. 25), geändert
+durch:
 –
 
 394 L 0038: Richtlinie 94/38/EG der Kommission vom 26. Juli 1994 zur
@@ -12056,11 +11986,11 @@ Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassu
 in Punkt (ii) der zweiten Einrückung des ersten Unterparagraphen von Artikel 1[a]
 genannt) ist wie folgt zu ergänzen:
 
-224
-
-EFTA-Übereink.
+225
 
 0.632.31
+
+Zollbehandlung EFTA
 
 (a) Unter dem Titel «2. Sektor Handwerksmeister («Mester/Meister/Maître»),
 welcher Ausbildungsgänge betreffend Fertigkeiten darstellt, die durch die
@@ -12102,11 +12032,11 @@ einem Grundkurs und Dienst auf See von drei Jahren Dauer (für
 Ingenieuroffizier zweieinhalb Jahre), ergänzt durch
 – für Wachthabende Offiziere, ein Jahr Fachausbildung
 
-225
+226
+
+EFTA-Übereink.
 
 0.632.31
-
-Zollbehandlung EFTA
 
 –
 
@@ -12140,6 +12070,13 @@ von einem zweijährigen Grundkurs und ergänzt durch einen mindestens
 einjährigen Dienst «off-shore» und
 – für den Kontrollraumoperateur, ein Jahr Fachausbildung,
 – für die andern, zweieinhalb Jahre Fachausbildung.»
+
+227
+
+0.632.31
+
+Zollbehandlung EFTA
+
 (c) Unter dem Titel «4. Technischer Bereich» ist Folgendes einzufügen:
 «In Liechtenstein
 Ausbildung für:
@@ -12147,15 +12084,7 @@ Ausbildung für:
 Dauer, Niveau und Anforderungen:
 Die Ausbildung beruht auf einer neunjährigen obligatorischen Schulzeit
 und – ausser wenn ein Maturitätszeugnis erworben wurde – auf einer
-dreijährigen kaufmännischen Lehre mit Schulung der praktischen Fer226
-
-EFTA-Übereink.
-
-–
-
-0.632.31
-
-tigkeiten in einem Lehrbetrieb, während die erforderlichen theoretischen Berufskenntnisse sowie Allgemeinbildung in einer Berufsschule
+dreijährigen kaufmännischen Lehre mit Schulung der praktischen Fertigkeiten in einem Lehrbetrieb, während die erforderlichen theoretischen Berufskenntnisse sowie Allgemeinbildung in einer Berufsschule
 vermittelt werden; die Ausbildung wird abgeschlossen mit einem staatlichen Examen («Lehrabschlussprüfung»), deren erfolgreiches Bestehen
 zum eidgenössischen Fähigkeitszeugnis für kaufmännische Angestellte
 führt.
@@ -12168,7 +12097,7 @@ Vorschriften:
 Der Beruf ist durch die staatliche Gesetzgebung geregelt. Es ist jedem
 Kandidaten freigestellt, wie er sich auf die Berufsprüfung vorbereiten
 will (Berufsschulen, private Schulen, Fernunterricht),
-Wirtschaftsprüfer («auditing expert»)
+– Wirtschaftsprüfer («auditing expert»)
 Dauer, Niveau und Anforderungen:
 Die Ausbildung beruht auf einer neunjährigen obligatorischen Schulzeit, gefolgt von einer dreijährigen kaufmännischen Lehre mit Schulung
 der praktischen Fertigkeiten in einem Lehrbetrieb, während die erforderlichen theoretischen Berufskenntnisse sowie Allgemeinbildung in
@@ -12181,6 +12110,12 @@ haben, müssen lediglich den Nachweis eines zusätzlichen Jahres beruflicher Pra
 Vorschriften:
 Der Beruf ist durch die staatliche Gesetzgebung geregelt.»
 
+228
+
+EFTA-Übereink.
+
+0.632.31
+
 (II) Die in der Anpassung I aufgeführten Zusätze zu Anhang C gelten in Verbindung mit der in Anhang II zur Richtlinie 95/43/EG der Kommission enthaltenen
 Liste, so wie diese durch die Richtlinie 97/38//EG der Kommission revidiert wurde
 und so wie sie im Abkommen über den EWR und im Abkommen über die Freizügigkeit Schweiz–EG enthalten sind.
@@ -12188,13 +12123,7 @@ und so wie sie im Abkommen über den EWR und im Abkommen über die Freizügigkei
 Abkommens erstellt werden.
 2a. 399 L 0042: Richtlinie 1999/42/EG des Europäischen Parlaments und des Rates
 vom 7. Juni 1999 über ein Verfahren zur Anerkennung der Befähigungsnachweise
-für die unter die Liberalisierungs- und Übergangsrichtlinien fallenden Berufstätig227
-
-0.632.31
-
-Zollbehandlung EFTA
-
-keiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77).
+für die unter die Liberalisierungs- und Übergangsrichtlinien fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77).
 Die Richtlinie gilt für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
 Artikel 1 Absatz 1 erhält folgende Fassung:
 Diese Richtlinie gilt für die Niederlassung der folgenden natürlichen Personen und
@@ -12218,18 +12147,18 @@ nach dem Recht eines EG-Mitgliedstaates oder eines EFTA-Staates gegründet
 wurden und ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung im Europäischen Wirtschaftsraum haben; dies gilt für die Niederlassung
 mit dem Ziel, in einem EG-Mitgliedstaat oder einem EFTA-Staat eine selbständige
 Erwerbstätigkeit auszuüben;
+
+229
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Angehörige der EG-Mitgliedstaaten und der EFTA-Staaten, die in einem EGMitgliedstaat oder einem EFTA-Staat ansässig sind, und die genannten Gesellschaften; hat die Gesellschaft nur ihren satzungsmässigen Sitz im Europäischen Wirtschaftsraum, so muss ihre Geschäftstätigkeit eine echte und kontinuierliche Verbindung mit der Wirtschaft eines EG-Mitgliedstaates oder eines EFTA-Staates
 aufweisen; für diese Verbindung ist die Staatsangehörigkeit der Gesellschafter,
 Geschäftsführer, Aufsichtsratmitglieder und Kapitaleigner unerheblich; dies gilt für
 die Gründung von Agenturen, Zweigniederlassungen oder Tochtergesellschaften in
 einem EG-Mitgliedstaat oder einem EFTA-Staat.
-
-228
-
-0.632.31
-
-EFTA-Übereink.
-
 B. Rechtsberufe
 3. 377 L 0249: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur Erleichterung der tatsächlichen Ausübung des freien Dienstleistungsverkehrs der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17), geändert durch:
 –
@@ -12270,11 +12199,17 @@ In Liechtenstein:
 In Norwegen:
 In der Schweiz:
 
+230
+
 «Lögmaður»,
 «Rechtsanwalt»,
 «Advokat»,
 «Avocat, Advokat, Rechtsanwalt, Anwalt,
 Fürsprecher, Fürsprech, Avvocato».
+
+EFTA-Übereink.
+
+0.632.31
 
 C. Medizinische und paramedizinische Tätigkeiten
 4. 381 L 1057: Richtlinie 81/1057/EWG des Rates vom 14. Dezember 1981 zur
@@ -12282,13 +12217,6 @@ Ergänzung der Richtlinien 75/362/EWG, 77/452/EWG, 78/686/EWG und 78/1026/
 EWG über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und
 sonstigen Befähigungsnachweise der Ärzte, der Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind, der Zahnärzte und der
 Tierärzte hinsichtlich der erworbenen Rechte (ABl. L 385 vom 31.12.1981, S. 25).
-
-229
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Ärzte
 5. 393 L 0016: Richtlinie 93/16/EWG des Rates vom 5. April 1993 zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Diplome,
 Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. L 165 vom 7.7.1993,
@@ -12330,11 +12258,11 @@ mit folgenden Anpassungen:
 (I) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen des Arztes in
 den EFTA-Staaten, werden Anhang A der Richtlinie angefügt:
 
-230
+231
 
 0.632.31
 
-EFTA-Übereink.
+Zollbehandlung EFTA
 
 Land
 
@@ -12437,6 +12365,8 @@ spécialiste
 Diploma di medico
 specilista
 
+232
+
 Zusätzliche Bescheinigung
 
 Heilbrigðis- og tryggingamálaráðuneyti
@@ -12444,11 +12374,9 @@ Certificate on the completed practical training
 issued by the competent
 authorities
 
-231
-
 0.632.31
 
-Zollbehandlung EFTA
+EFTA-Übereink.
 
 (III) Die in der folgenden Tabelle aufgeführten Titel der fachärztlichen Weiterbildungen in den EFTA-Staaten, werden Anhang C der Richtlinie
 angefügt:
@@ -12498,6 +12426,8 @@ Land
 
 Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
 Neurochirurgie
 Mindestdauer der fachärztlichen Weiterbildung:
 5 Jahre
@@ -12505,21 +12435,19 @@ Island
 Liechtenstein
 Norwegen
 
-232
-
 Taugaskurðlækningar
 Neurochirurgie
 Nevrokirurgi
 Neurochirurgie
 Neurochirurgia
 
-Ausstellende Stelle
+233
 
 0.632.31
 
-EFTA-Übereink.
-
 Land
+
+Zollbehandlung EFTA
 
 Titel des Befähigungsnachweises
 
@@ -12565,8 +12493,6 @@ Land
 
 Titel des Befähigungsnachweises
 
-Ausstellende Stelle
-
 Augenheilkunde
 Mindestdauer der fachärztlichen Weiterbildung:
 3 Jahre
@@ -12575,6 +12501,8 @@ Liechtenstein
 Norwegen
 Schweiz
 
+234
+
 Augnlækningar
 Augenheilkunde
 Øyesykdommer
@@ -12582,13 +12510,13 @@ Ophtalmologie
 Ophtalmologie
 Oftalmologia
 
-233
+Ausstellende Stelle
 
 0.632.31
 
-Land
+EFTA-Übereink.
 
-Zollbehandlung EFTA
+Land
 
 Titel des Befähigungsnachweises
 
@@ -12634,6 +12562,8 @@ Land
 
 Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
 Lungen- und Bronchialheilkunde
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -12642,8 +12572,6 @@ Liechtenstein
 Norwegen
 Schweiz
 
-234
-
 Lungnalækningar
 Pneumologie
 Lungesykdommer
@@ -12651,13 +12579,13 @@ Pneumologie
 Pneumologie
 Pneumologia
 
-Ausstellende Stelle
+235
 
 0.632.31
 
-EFTA-Übereink.
-
 Land
+
+Zollbehandlung EFTA
 
 Titel des Befähigungsnachweises
 
@@ -12704,8 +12632,6 @@ Land
 
 Titel des Befähigungsnachweises
 
-Ausstellende Stelle
-
 Pathologie
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -12714,6 +12640,8 @@ Liechtenstein
 Norwegen
 Schweiz
 
+236
+
 Vefjameinafræði
 Pathologie
 Patologi
@@ -12721,13 +12649,13 @@ Pathologie
 Pathologie
 Patologia
 
-235
+Ausstellende Stelle
 
 0.632.31
 
-Land
+EFTA-Übereink.
 
-Zollbehandlung EFTA
+Land
 
 Titel des Befähigungsnachweises
 
@@ -12773,6 +12701,8 @@ Land
 
 Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
 Diagnostische Radiologie
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -12781,8 +12711,6 @@ Liechtenstein
 Norwegen
 Schweiz
 
-236
-
 Geislagreining
 Medizinische Radiologie/Radiodiagnostik
 Radiologi
@@ -12790,13 +12718,13 @@ Radiologie
 Radiologie
 Radiologia
 
-Ausstellende Stelle
+237
 
 0.632.31
 
-EFTA-Übereink.
-
 Land
+
+Zollbehandlung EFTA
 
 Titel des Befähigungsnachweises
 
@@ -12854,8 +12782,6 @@ Titel des Befähigungsnachweises
 
 Medisinsk biokjemi
 
-Ausstellende Stelle
-
 Immunologie
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -12864,17 +12790,19 @@ Liechtenstein
 Norwegen
 Schweiz
 
+238
+
 Ónæmisfræði
 Allergologie und klinische Immunologie
 Immunologi og transfusjonsmedisin
 
-237
+Ausstellende Stelle
 
 0.632.31
 
-Land
+EFTA-Übereink.
 
-Zollbehandlung EFTA
+Land
 
 Titel des Befähigungsnachweises
 
@@ -12920,6 +12848,8 @@ Land
 
 Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
 Kinderchirurgie
 Mindestdauer der fachärztlichen Weiterbildung:
 5 Jahre
@@ -12928,8 +12858,6 @@ Liechtenstein
 Norwegen
 Schweiz
 
-238
-
 Barnaskurðlækningar
 Kinderchirurgie
 Barnekirurgi
@@ -12937,13 +12865,13 @@ Kinderchirurgie
 Chirurgie pédiatrique
 Chirurgia pediatrica
 
-Ausstellende Stelle
+239
 
 0.632.31
 
-EFTA-Übereink.
-
 Land
+
+Zollbehandlung EFTA
 
 Titel des Befähigungsnachweises
 
@@ -12986,8 +12914,6 @@ Land
 
 Titel des Befähigungsnachweises
 
-Ausstellende Stelle
-
 Gastroenterologie
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -12996,6 +12922,8 @@ Liechtenstein
 Norwegen
 Schweiz
 
+240
+
 Meltingarlækningar
 Gastroenterologie
 Fordøyelsessykdommer
@@ -13003,13 +12931,13 @@ Gastroenterologie
 Gastro-entérologie
 Gastroenterologia
 
-239
+Ausstellende Stelle
 
 0.632.31
 
-Land
+EFTA-Übereink.
 
-Zollbehandlung EFTA
+Land
 
 Titel des Befähigungsnachweises
 
@@ -13055,6 +12983,8 @@ Land
 
 Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
 Endokrinologie
 Mindestdauer der fachärztlichen Weiterbildung:
 3 Jahre
@@ -13063,8 +12993,6 @@ Liechtenstein
 Norwegen
 Schweiz
 
-240
-
 Efnaskipta- og innkirtlalækningar
 Endokrinologie-Diabetologie
 Endokrinologi
@@ -13072,13 +13000,13 @@ Endokrinologie-Diabetologie
 Endocrinologie-diabétologie
 Endocrinologia-diabetologia
 
-Ausstellende Stelle
+241
 
 0.632.31
 
-EFTA-Übereink.
-
 Land
+
+Zollbehandlung EFTA
 
 Titel des Befähigungsnachweises
 
@@ -13124,8 +13052,6 @@ Land
 
 Titel des Befähigungsnachweises
 
-Ausstellende Stelle
-
 Radiologie
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -13134,15 +13060,17 @@ Liechtenstein
 Norwegen
 Schweiz
 
+242
+
 Geislalækningar
 
-241
+Ausstellende Stelle
 
 0.632.31
 
-Land
+EFTA-Übereink.
 
-Zollbehandlung EFTA
+Land
 
 Titel des Befähigungsnachweises
 
@@ -13186,6 +13114,8 @@ Land
 
 Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
 Geriatrie
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -13194,19 +13124,17 @@ Liechtenstein
 Norwegen
 Schweiz
 
-242
-
 Öldrunarlækningar
 Geriatrie
 Geriatri
 
-Ausstellende Stelle
+243
 
 0.632.31
 
-EFTA-Übereink.
-
 Land
+
+Zollbehandlung EFTA
 
 Titel des Befähigungsnachweises
 
@@ -13249,8 +13177,6 @@ Land
 
 Titel des Befähigungsnachweises
 
-Ausstellende Stelle
-
 Öffentliches Gesundheitswesen und Sozialmedizin
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -13259,6 +13185,8 @@ Liechtenstein
 Norwegen
 Schweiz
 
+244
+
 Félagslækningar
 Prävention und Gesundheitswesen
 Samfunnsmedisin
@@ -13266,13 +13194,13 @@ Prävention und Gesundheitswesen
 Prévention et santé publique
 Prevenzione e salute pubblica
 
-243
+Ausstellende Stelle
 
 0.632.31
 
-Land
+EFTA-Übereink.
 
-Zollbehandlung EFTA
+Land
 
 Titel des Befähigungsnachweises
 
@@ -13318,6 +13246,8 @@ Land
 
 Titel des Befähigungsnachweises
 
+Ausstellende Stelle
+
 Allergologie
 Mindestdauer der fachärztlichen Weiterbildung:
 3 Jahre
@@ -13326,21 +13256,19 @@ Liechtenstein
 Norwegen
 Schweiz
 
-244
-
 Ofnæmislækningar
 Allergologie und klinische Immunologie
 Allergologie und klinische Immunologie
 Allergologie et immunologie clinique
 Allergologia e immunologia clinica
 
-Ausstellende Stelle
+245
 
 0.632.31
 
-EFTA-Übereink.
-
 Land
+
+Zollbehandlung EFTA
 
 Titel des Befähigungsnachweises
 
@@ -13381,8 +13309,6 @@ Land
 
 Titel des Befähigungsnachweises
 
-Ausstellende Stelle
-
 Klinische Neurophysiologie
 Mindestdauer der fachärztlichen Weiterbildung:
 4 Jahre
@@ -13391,16 +13317,18 @@ Liechtenstein
 Norwegen
 Schweiz
 
+246
+
 Klínísk taugalífeðlisfræði
 Klinisk nevrofysiologi
 
-245
+Ausstellende Stelle
 
 0.632.31
 
-Land
+EFTA-Übereink.
 
-Zollbehandlung EFTA
+Land
 
 Titel des Befähigungsnachweises
 
@@ -13422,8 +13350,9 @@ Chirurgie maxillo-faciale
 Chirurgia mascello-facciale
 
 Krankenpflegepersonal
-6. 377 L 0452: Richtlinie 77/452/EWG des Rates vom 27. Juni 1977 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die für die allgemeine
-Pflege verantwortlich sind, und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 176 vom 15.7.1977, S. 1), geändert durch:
+6. 377 L 0452: Richtlinie 77/452/EWG des Rates vom 27. Juni 1977 über die
+gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, und über Massnahmen zur Erleichterung der
+tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 176 vom 15.7.1977, S. 1), geändert durch:
 –
 
 1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland
@@ -13456,7 +13385,12 @@ L 341 vom 23.11.1989, S. 30),
 den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
 1.1.1995).
 
+247
+
+0.632.31
 –
+
+Zollbehandlung EFTA
 
 32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
 Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
@@ -13465,13 +13399,6 @@ Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
 80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
 93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
 Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
-
-246
-
-0.632.31
-
-EFTA-Übereink.
-
 Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
 und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
@@ -13488,6 +13415,7 @@ Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens
 «infermiera, infermiere».»
 (b) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, in den EFTA-Staaten, werden zum Anhang der
 Richtlinie angefügt:
+
 Land
 
 Titel des Befähigungsnachweises
@@ -13519,6 +13447,21 @@ danning
 2. Vitnemål for fullført grad
 bachelor i sykepleie
 
+248
+
+Zusätzliche
+Bescheinigung
+
+0.632.31
+
+EFTA-Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
+
 Schweiz
 
 diplomierte Pflegefachfrau HF,
@@ -13528,9 +13471,6 @@ infirmier diplômé ES
 infermiera diplomata SSS,
 infermiere diplomato SSS
 
-Zusätzliche
-Bescheinigung
-
 Höhere Fachschulen
 für Gesundheit
 Ecoles supérieures
@@ -13539,14 +13479,11 @@ Scuole specializzate
 superiori per le
 professioni sanitarie
 
+Zusätzliche
+Bescheinigung
+
 7. 377 L 0453: Richtlinie 77/453/EWG des Rates vom 27. Juni 1977 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich
 sind (ABl. L 176 vom 15.7.1977, S. 8), geändert durch:
-247
-
-0.632.31
-
-Zollbehandlung EFTA
-
 –
 
 389 L 0595: Richtlinie 89/595/EWG des Rates vom 30. Oktober 1989 (ABl.
@@ -13588,6 +13525,12 @@ L 341 vom 23.11.1989, S. 19),
 390 L 0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
 (ABl. L 353 vom 17.12.1990, S. 73),
 
+249
+
+0.632.31
+
+Zollbehandlung EFTA
+
 –
 
 395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
@@ -13606,13 +13549,6 @@ Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
 Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
 und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
-
-248
-
-0.632.31
-
-EFTA-Übereink.
-
 (a) Artikel 1 wird wie folgt ergänzt:
 «In Island:
 «tannlæknir»,
@@ -13626,6 +13562,7 @@ In der Schweiz:
 «medico-dentista».»
 ‹(b) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen des Zahnarztes
 in den EWR und EFTA-Staaten, werden Anhang A der Richtlinie angefügt:
+
 Land
 
 Titel des Befähigungsnachweises
@@ -13647,6 +13584,21 @@ other titles awarded in another State
 to which this Directive applies and
 listed in the present Annex, accompanied by a certificate on the completed practical training issued by
 the competent authorities
+
+250
+
+Zusätzliche
+Bescheinigung
+
+0.632.31
+
+EFTA-Übereink.
+
+Land
+
+Titel des Befähigungsnachweises
+
+Ausstellende Stelle
 
 Norwegen
 
@@ -13675,13 +13627,6 @@ Zusätzliche
 Bescheinigung
 
 (c) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen des Fachzahnarztes in den EFTA-Staaten, werden Anhang B der Richtlinie angefügt:
-
-249
-
-0.632.31
-
-Zollbehandlung EFTA
-
 1. Kieferorthopädie
 Land
 
@@ -13722,6 +13667,12 @@ Diplôme fédéral d’orthodontiste
 
 Diploma di ortodontista
 
+251
+
+0.632.31
+
+Zollbehandlung EFTA
+
 2. Oralchirurgie/Mundchirurgie
 Land
 
@@ -13757,13 +13708,6 @@ Diploma di chirurgia orale
 
 9. 378 L 0687: Richtlinie 78/687/EWG des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des Zahnarztes
 (ABl. L 233 vom 24.8.1978, S. 10), geändert durch:
-
-250
-
-EFTA-Übereink.
-
-0.632.31
-
 –
 
 395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
@@ -13782,9 +13726,15 @@ Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
 Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
 und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
+252
+
+EFTA-Übereink.
+
+0.632.31
+
 Tierärzte
-10. 378 L 1026: Richtlinie 78/1026/EWG des Rates vom 18. Dezember 1978 für die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 362 vom 23.12.1978, S. 1), geändert durch:
+10. 378 L 1026: Richtlinie 78/1026/EWG des Rates vom 18. Dezember 1978 für
+die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 362 vom 23.12.1978, S. 1), geändert durch:
 –
 
 1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland
@@ -13821,20 +13771,21 @@ Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
 80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
 93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
 Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
-
-251
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
 und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+
 Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens
 mit folgenden Anpassungen:
 Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen
 und sonstigen Befähigungsnachweisen des Tierarztes in den EFTA-Staaten, werden
 zum Anhang der Richtlinie angefügt:
+
+253
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Land
 
 Titel des Befähigungsnachweises
@@ -13896,15 +13847,14 @@ Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
 80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
 93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
 Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
+Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
+und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
-252
+254
 
 EFTA-Übereink.
 
 0.632.31
-
-Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
-und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
 Hebammen
 12. 380 L 0154: Richtlinie 80/154/EWG des Rates vom 21. Januar 1980 über die
@@ -13957,17 +13907,17 @@ In Liechtenstein:
 «Hebamme»
 In Norwegen:
 «jordmor»,
+In der Schweiz:
+«sage-femme»,
+«Hebamme»,
+«levatrice».».
 
-253
+255
 
 0.632.31
 
 Zollbehandlung EFTA
 
-In der Schweiz:
-«sage-femme»,
-«Hebamme»,
-«levatrice».».
 (b) Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen und sonstigen Befähigungsnachweisen der Hebamme in den
 EFTA-Staaten, werden zum Anhang der Richtlinie angefügt:
 Land
@@ -14038,7 +13988,7 @@ Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
 Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
 und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
-254
+256
 
 EFTA-Übereink.
 
@@ -14096,7 +14046,7 @@ mit folgenden Anpassungen:
 Die in der folgenden Tabelle aufgeführten Titel von Diplomen, Prüfungszeugnissen
 und sonstigen Befähigungsnachweisen des Apothekers in den EFTA-Staaten, werden zum Anhang der Richtlinie angefügt:
 
-255
+257
 
 0.632.31
 
@@ -14144,8 +14094,7 @@ Eidgenössisches Apothekerdiplom
 Diploma federale di farmacista
 
 D. Architektur
-16. 385 L 0384: Richtlinie 85/384/EWG des Rates vom 10. Juni 1985 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise auf dem Gebiet der Architektur und für Massnahmen zur Erleichterung
-der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien
+16. 385 L 0384: Richtlinie 85/384/EWG des Rates vom 10. Juni 1985 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise auf dem Gebiet der Architektur und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien
 Dienstleistungsverkehr (ABl. L 223 vom 21.8.1985, S. 15), geändert durch:
 –
 
@@ -14168,7 +14117,13 @@ L 27 vom 1.2.1986, S. 71),
 den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
 1.1.1995).
 
+258
+
+EFTA-Übereink.
+
 –
+
+0.632.31
 
 32001 L 0019: Richtlinie 2001/19/EG des Europäischen Parlaments und des
 Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
@@ -14177,13 +14132,6 @@ Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und
 80/154/EWG, 80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und
 93/16/EWG des Rates über die Tätigkeiten der Krankenschwester und des
 Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des
-
-256
-
-EFTA-Übereink.
-
-0.632.31
-
 Zahnarztes, des Tierarztes, der Hebamme, des Architekten, des Apothekers
 und des Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 Die Vorschriften dieser Richtlinie gelten für die Zwecke dieses Übereinkommens mit folgenden Anpassungen:
@@ -14213,6 +14161,13 @@ Schweizerischen Register der Ingenieure, der Architekten und
 der Techniker, Fondazione dei Registri svizzeri degli ingegneri, degli architetti e dei tecnici (REG): architecte REG
 A, Architekt REG A, architetto REG A.»
 (b) Artikel 15 findet keine Anwendung.
+
+259
+
+0.632.31
+
+Zollbehandlung EFTA
+
 16a. 98/C/217: Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise auf
 dem Gebiet der Architektur, die von den Mitgliedstaaten gegenseitig anerkannt
 werden (neue Fassung der Mitteilung 96/C 205/05 vom 16. Juli 1996) (ABl. C 217
@@ -14221,12 +14176,6 @@ vom 11.7.1998) (neu gefasst durch die Mitteilungen 99/C/351/10 vom 4. Dezember
 (ABl. C 333 vom 28. November 2001), 2002/C 214/03 vom 10. September 2002 mit
 der Berichtigung im ABl. C 80 vom 3.4.2003 und 2003/C/294/02 vom 4. Dezember
 2003, mit der Berechtigung im Abl. C 297 vom 9. Dezember 2003.
-257
-
-0.632.31
-
-Zollbehandlung EFTA
-
 In die neue Fassung 2003/C 294/02 vom 4. Dezember 2003, AB1. C 294 vom 4.
 Dezember 2003 (mit der Berichtigung im AB1 C 297 vom 9. Dezember 2003) wird
 für die Zwecke dieses Abkommens Folgendes eingefügt:
@@ -14238,12 +14187,14 @@ Italiana: diploma di architettura (arch. dipl. USI).
 
 E. Handels- und Vermittlungstätigkeiten
 Handel mit und Verteilung von Giftstoffen
-17. 374 L 0556: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels
-mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten (ABl. L
-307 vom 18.11.1974, S. 1).
-18. 374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für
-die selbständigen Tätigkeiten und die Vermittlertätigkeiten des Handels mit und der
-Verteilung von Giftstoffen (ABl. L 307 vom 18.11.1974, S. 5), geändert durch:
+17. 374 L 0556: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die
+Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die berufliche
+Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten (ABl.
+L 307 vom 18.11.1974, S. 1).
+18. 374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die
+Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs
+für die selbständigen Tätigkeiten und die Vermittlertätigkeiten des Handels mit und
+der Verteilung von Giftstoffen (ABl. L 307 vom 18.11.1974, S. 5), geändert durch:
 –
 
 395 D 0001: 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
@@ -14256,17 +14207,11 @@ Der Anhang wird wie folgt ergänzt:
 2. Alle Giftstoffe und Produkte gemäss Artikel 2 des Giftstoffgesetzes
 (SR 814.80116), insbesondere diejenigen, die in dem Verzeichnis der
 Giftstoffe oder Produkte, Teil 1, 2 und 3 gemäss Artikel 3 der Verordnung über Giftstoffe (SR 814.801117) aufgeführt sind (anwendbar gemäss Customs Treaty, Public Notice Nr. 47 vom 28. August 1979).
-In Norwegen:
-1. Pestizide, die unter die Akte über Pestizide vom 5. April 1963 und deren Verordnungen fallen;
-2. Chemikalien, die unter die Verordnung vom 1. Juni 1990 über die
-Kennzeichnung von und den Handel mit Chemikalien fallen, welche für
-die Gesundheit des Menschen eine Gefahr darstellen können, mit der
-entsprechenden Verordnung über die Liste von Chemikalien.
 
 116
 117
 
-258
+260
 
 Heute: SR 813.0
 Heute: SR 813.01
@@ -14275,6 +14220,12 @@ EFTA-Übereink.
 
 0.632.31
 
+In Norwegen:
+1. Pestizide, die unter die Akte über Pestizide vom 5. April 1963 und deren Verordnungen fallen;
+2. Chemikalien, die unter die Verordnung vom 1. Juni 1990 über die
+Kennzeichnung von und den Handel mit Chemikalien fallen, welche für
+die Gesundheit des Menschen eine Gefahr darstellen können, mit der
+entsprechenden Verordnung über die Liste von Chemikalien.
 In der Schweiz:
 Alle Produkte und Giftstoffe gemäss Artikel 2 des Giftstoffgesetzes
 (SR 814.80118), insbesondere diejenigen, die in dem Verzeichnis der Giftstoffe oder Produkte, Teil 1, 2 und 3 gemäss Artikel 3 der Verordnung über
@@ -14291,17 +14242,12 @@ Abschnitt B:
 Rechtsakte, die die Mitgliedstaaten zur Kenntnis nehmen
 Die Mitgliedstaaten nehmen folgende Rechtsakte zur Kenntnis:
 Allgemein
-21. …
+21. ...
 22. 374 Y 0820(01): Entschliessung des Rates vom 6. Juni 1974 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. C 98 vom 20.8.1974, S. 1).
 Allgemeine Regelung
 23. 389 L 0048: Erklärung des Rates und der Kommission zur Richtlinie 89/48/EWG
 des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung
 der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschliessen (ABl. L 19 vom 24.1.1989, S. 23).
-Ärzte
-24. 375 X 0366: 75/366/EWG: Empfehlung des Rates vom 16. Juni 1975 betreffend
-die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber eines in einem
-Drittland ausgestellten ärztlichen Diploms sind (ABl. L 167 vom 30.6.1975, S. 20).
-25. 375 X 0367: 75/367/EWG: Empfehlung des Rates vom 16. Juni 1975 zur klinischen Ausbildung des Arztes (ABl. L 167 vom 30.6.1975, S. 21).
 
 118
 119
@@ -14309,12 +14255,17 @@ Drittland ausgestellten ärztlichen Diploms sind (ABl. L 167 vom 30.6.1975, S. 2
 Heute: SR 813.0
 Heute: SR 813.01
 
-259
+261
 
 0.632.31
 
 Zollbehandlung EFTA
 
+Ärzte
+24. 375 X 0366: 75/366/EWG: Empfehlung des Rates vom 16. Juni 1975 betreffend
+die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber eines in einem
+Drittland ausgestellten ärztlichen Diploms sind (ABl. L 167 vom 30.6.1975, S. 20).
+25. 375 X 0367: 75/367/EWG: Empfehlung des Rates vom 16. Juni 1975 zur klinischen Ausbildung des Arztes (ABl. L 167 vom 30.6.1975, S. 21).
 26. 375 Y 0701(01): Erklärungen des Rates bei der Annahme der Texte über die
 Niederlassungsfreiheit und den freien Dienstleistungsverkehr für Ärzte in der Gemeinschaft (ABl. C 146 vom 1.7.1975, S. 1).
 27. 386 X 0458: 86/458/EWG: Empfehlung des Rates vom 15. September 1986
@@ -14346,7 +14297,7 @@ Architektur
 33. 385 X 0386: 85/386/EWG: Empfehlung des Rates vom 10. Juni 1985 betreffend
 die Inhaber eines in einem Drittland erteilten Diploms auf dem Gebiet der Architektur (ABl. L 223 vom 21.8.1985, S. 28).
 
-260
+262
 
 EFTA-Übereink.
 
@@ -14396,7 +14347,7 @@ zur Änderung des EFTA-Übereinkommens unterzeichneten Erklärung der
 Delegationen Liechtensteins und der Schweiz über den freien Personenverkehr;
 sind wie folgt übereingekommen:
 
-261
+263
 
 0.632.31
 
@@ -14432,7 +14383,7 @@ Partei gegenüber der anderen angemessene Ausgleichsmassnahmen treffen, die für
 die Behebung des Ungleichgewichts unbedingt erforderlich sind. Es sind vorzugsweise Massnahmen zu wählen, die das Funktionieren dieses Abkommens so wenig
 wie möglich stören.
 
-262
+264
 
 EFTA-Übereink.
 
@@ -14444,8 +14395,9 @@ des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation die
 Gleichstellung der bereits in Liechtenstein wohnhaften Schweizer Staatsangehörigen
 mit den in Liechtenstein wohnhaften EWR-Staatsangehörigen zur Anwendung
 bringen.
-2.2. Die Schweiz wird ab diesem Zeitpunkt gemäss Artikel 10 Absatz 5 Anhang VIII
-des Abkommens zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation (Anhang K konsolidierte Fassung des EFTA-Übereinkommens) den bereits in der Schweiz wohnhaften liechtensteinischen Staatsangehörigen die Freizügigkeit gewähren.
+2.2. Die Schweiz wird ab diesem Zeitpunkt gemäss Artikel 10 Absatz 5 Anhang
+VIII des Abkommens zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation (Anhang K konsolidierte Fassung des EFTAÜbereinkommens) den bereits in der Schweiz wohnhaften liechtensteinischen
+Staatsangehörigen die Freizügigkeit gewähren.
 2.3. Liechtenstein und die Schweiz regeln bis ein Jahr nach Inkrafttreten des Abkommens zur Änderung des Übereinkommens zur Errichtung der Europäischen
 Freihandelsassoziation die grenzüberschreitende Dienstleistungserbringung im
 Bereich des Gewerbes.
@@ -14466,7 +14418,7 @@ In den Beziehungen zwischen der Schweiz und Liechtenstein finden die Bestimmunge
 EFTA-Übereinkommens) des Abkommens zur Änderung des Übereinkommens zur
 Errichtung der Europäischen Freihandelsassoziation Anwendung.
 
-263
+265
 
 0.632.31
 
@@ -14480,9 +14432,8 @@ des EFTA-Übereinkommens):
 Die Bestimmungen von Anhang VIII (Anhang K konsolidierte Fassung des EFTAÜbereinkommens) und Anlage 3 zu Anhang VIII (Anhang K konsolidierte Fassung
 des EFTA-Übereinkommens) des Abkommens zur Änderung des Übereinkommens
 zur Errichtung der Europäischen Freihandelsassoziation finden in den Beziehungen
-zwischen der Schweiz und Liechtenstein
-nach Massgabe der zwischen den Parteien vereinbarten Vorschriften über den
-Personenverkehr Anwendung.
+zwischen der Schweiz und Liechtenstein nach Massgabe der zwischen den Parteien
+vereinbarten Vorschriften über den Personenverkehr Anwendung.
 Dieses Protokoll bildet integrierenden Bestandteil des Abkommens zur Änderung
 des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation und
 tritt gleichzeitig in Kraft.
@@ -14498,7 +14449,7 @@ Pascal Couchepin
 
 Ernst Walch
 
-264
+266
 
 0.632.31
 
@@ -14526,7 +14477,7 @@ Pascal Couchepin
 
 Ernst Walch
 
-265
+267
 
 0.632.31
 
@@ -14555,15 +14506,15 @@ und Dienstleistungen
 120
 
 Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
-bezogen werden beim SECO, 3003 Bern.
+bezogen werden beim seco, 3003 Bern.
 121 Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
-bezogen werden beim SECO, 3003 Bern.
+bezogen werden beim seco, 3003 Bern.
 122 Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
-bezogen werden beim SECO, 3003 Bern.
+bezogen werden beim seco, 3003 Bern.
 123 Von einer Veröffentlichung dieses Anhangs wird abgesehen. Separatdrucke können
-bezogen werden beim SECO, 3003 Bern.
+bezogen werden beim seco, 3003 Bern.
 
-266
+268
 
 0.632.31
 
@@ -14595,9 +14546,8 @@ Art. 2
 
 Geltungsbereich
 
-1. Dieser Anhang gilt für den bilateralen Güter- und Personenverkehr auf der Strasse
-zwischen den Mitgliedstaaten, für den Transit durch das Gebiet der Mitgliedstaaten
-vorbehaltlich Artikel 7 Absatz 3 sowie für den Güter- und Personenverkehr im Dreiländerverkehr
+1. Dieser Anhang gilt für den bilateralen Güter- und Personenverkehr auf der Strasse zwischen den Mitgliedstaaten, für den Transit durch das Gebiet der Mitgliedstaaten vorbehaltlich Artikel 7 Absatz 3 sowie für den Güter- und Personenverkehr im
+Dreiländerverkehr
 2. Dieser Anhang gilt für den grenzüberschreitenden Eisenbahngüter- und
 -personenverkehr sowie den grenzüberschreitenden kombinierten Verkehr. Es gilt
 nicht für die Eisenbahnunternehmen, deren Betrieb auf den Stadt-, Vorort- oder
@@ -14610,7 +14560,7 @@ sind.
 
 SR 0.740.72
 
-267
+269
 
 0.632.31
 Art. 3
@@ -14665,15 +14615,14 @@ durch das Gebiet des Zulassungsstaates fährt oder nicht;
 Genehmigung: eine Genehmigung, Lizenz oder Konzession, die nach den
 Rechtsvorschriften des Mitgliedstaates erforderlich ist.
 
-2. Eisenbahnverkehr
-Im Sinne dieses Anhangs gilt als:
-
-268
+270
 
 0.632.31
 
 EFTA-Übereink.
 
+2. Eisenbahnverkehr
+Im Sinne dieses Anhangs gilt als:
 –
 
 Eisenbahnunternehmen: jedes private oder öffentlich-rechtliche Unternehmen, dessen Haupttätigkeit im Erbringen von Eisenbahnverkehrsleistungen
@@ -14735,15 +14684,15 @@ Bestehende bilaterale Abkommen
 1. Vorbehaltlich der in diesem Anhang enthaltenen Ausnahmen sind die Rechte und
 Verpflichtungen der Mitgliedstaaten, die aus den bilateralen Abkommen zwischen
 ihnen hervorgehen, von den Bestimmungen dieses Anhangs nicht betroffen.
-2. Die zwischen Liechtenstein und der Schweiz bestehenden bilateralen Abkommen,
-die in der Beilage 9 aufgelistet sind, sind in den Bereichen des internationalen
-Transports, der Kabotage und des Dreiländerverkehrs vorrangig.
-269
+
+271
 
 0.632.31
 
 Zollbehandlung EFTA
 
+2. Die zwischen Liechtenstein und der Schweiz bestehenden bilateralen Abkommen, die in der Beilage 9 aufgelistet sind, sind in den Bereichen des internationalen
+Transports, der Kabotage und des Dreiländerverkehrs vorrangig.
 3. Die in Absatz 1 erwähnten Abkommen sind in der Beilage 9 dieses Anhangs
 aufgelistet.
 
@@ -14781,8 +14730,8 @@ Art. 7
 Technische Normen
 
 1. Die Bestimmungen über die technischen Normen, die in diesem Gebiet anwendbar sind, stehen in Abschnitt 3 der Beilage 1.
-2. Die Mitgliedstaaten verpflichten sich, Fahrzeuge, denen eine Betriebserlaubnis im
-anderen Mitgliedstaat erteilt wurde, keinen strengeren als den in ihrem eigenen
+2. Die Mitgliedstaaten verpflichten sich, Fahrzeuge, denen eine Betriebserlaubnis
+im anderen Mitgliedstaat erteilt wurde, keinen strengeren als den in ihrem eigenen
 Gebiet geltenden Vorschriften zu unterwerfen.
 3. Hinsichtlich der Grundsätze der Nichtdiskriminierung, der Verhältnismässigkeit
 der Territorialität und der Transparenz wenden die Mitgliedstaaten für die Fahrzeuge
@@ -14790,6 +14739,13 @@ der anderen Mitgliedstaaten hinsichtlich Gewichtsgrenze, Strassenabgaben und
 gegebenenfalls Nacht- und Sonntagsfahrverbot die gleichen Regeln an, die für ihre
 eigenen Fahrzeuge gelten.
 4. Die Ausnahmen bezüglich der Schweizer Bestimmungen über die Gewichtsbegrenzung und das Nacht- und Sonntagsfahrverbot sind in der Beilage 6 aufgelistet.
+
+272
+
+0.632.31
+
+EFTA-Übereink.
+
 Art. 8
 
 Übergangsregelung für das Fahrzeuggewicht
@@ -14799,12 +14755,6 @@ der schweizerischen Grenzzone, wie sie in Beilage 10 definiert ist (und umgekehr
 oder im Transit durch die Schweiz mit Fahrzeugen erfolgt, deren tatsächliches
 Gesamtgewicht in beladenem Zustand (zwischen dem 1.1.2001 und dem
 31.12.2004) 34 t überschreitet, jedoch nicht mehr als 40 t beträgt, wird gemäss den
-270
-
-0.632.31
-
-EFTA-Übereink.
-
 Bestimmungen der unten stehenden Absätze 2 und 3 einer Kontingentierung mit
 Erhebung einer Gebühr für die Benutzung der Infrastruktur unterworfen.
 2. Island erhält sowohl für das Jahr 2001 wie für das Jahr 2002 ein Kontingent von
@@ -14813,8 +14763,7 @@ Norwegen ein Kontingent von 900 Genehmigungen.
 3. Island erhält sowohl für das Jahr 2003 wie für das Jahr 2004 ein Kontingent von
 7 Genehmigungen, Liechtenstein ein Kontingent von 5000 Genehmigungen und
 Norwegen ein Kontingent von 1200 Genehmigungen.
-4. Jeder Betreiber muss für die Verwendung der in den Absätzen 2 und 3 vorgesehenen Genehmigungen eine Gebühr für die Nutzung der schweizerischen Infrastruktur
-entrichten, die gemäss den in Beilage 2 aufgeführten Modalitäten berechnet und
+4. Jeder Betreiber muss für die Verwendung der in den Absätzen 2 und 3 vorgesehenen Genehmigungen eine Gebühr für die Nutzung der schweizerischen Infrastruktur entrichten, die gemäss den in Beilage 2 aufgeführten Modalitäten berechnet und
 erhoben wird.
 5. Ab dem 1. Januar 2005 sind Fahrzeuge, die den technischen Normen gemäss der
 Schweizer Gesetzgebung über die zulässigen Höchstgewichtsgrenzen für Fahrzeuge
@@ -14836,28 +14785,27 @@ sonstigen Genehmigungspflichten im Verkehrsbereich befreit.
 Genehmigungen sowie die Amtshilfeverfahren unterliegen den Bestimmungen der
 Verordnung (EWG) Nr. 881/92, wie im EWR-Abkommen und im Abkommen
 Schweiz–EG vereinbart ist, sowie gleichwertigen schweizerischen Bestimmungen.
+
+273
+
+0.632.31
 Art. 10
+
+Zollbehandlung EFTA
 
 Güterverkehr im Transit durch das Gebiet der Mitgliedstaaten
 
 1. Der grenzüberschreitende gewerbliche Strassengüterverkehr sowie die Leerfahrten im Transit durch das Gebiet der Mitgliedstaaten sind liberalisiert. Diese Beförderungen werden durch die Genehmigungen gemäss Artikel 9 abgedeckt.
 2. Es gelten die Bestimmungen des Artikels 9 Absätze 2 und 3.
-
-271
-
-0.632.31
 Art. 11
-
-Zollbehandlung EFTA
 
 Dreiländerverkehr mit Drittländern
 
 1. Die Regelung für den Dreiländerverkehr mit Drittländern wird im gegenseitigen
 Einvernehmen nach dem Abschluss des jeweils erforderlichen Abkommens zwischen irgendeinem Mitgliedstaat einerseits und dem betreffenden Drittland andererseits festgelegt. Diese Abkommen sind dazu bestimmt, für diesen Dreiländerverkehr
 eine auf Gegenseitigkeit beruhende Behandlung zwischen den Betreibern der Mitgliedstaaten zu gewährleisten.
-2. Bis zum Abschluss von Abkommen zwischen den Mitgliedstaaten und den betroffenen Drittländern bleiben die in den bilateralen Abkommen zwischen den Mitgliedstaaten enthaltenen Bestimmungen über den Dreiländerverkehr mit Drittländern von
-diesem Anhang unberührt. Beilage 5 dieses Anhangs enthält eine Aufstellung dieser
-Rechte.
+2. Bis zum Abschluss von Abkommen zwischen den Mitgliedstaaten und den betroffenen Drittländern bleiben die in den bilateralen Abkommen zwischen den
+Mitgliedstaaten enthaltenen Bestimmungen über den Dreiländerverkehr mit Drittländern von diesem Anhang unberührt. Beilage 5 dieses Anhangs enthält eine Aufstellung dieser Rechte.
 Art. 12
 
 Beförderungen zwischen zwei Orten in einem Mitgliedstaat
@@ -14887,6 +14835,12 @@ hat und
 die Rechtsvorschriften über die Sicherheit im Strassenverkehr für Fahrer und
 Fahrzeuge erfüllt.
 
+274
+
+0.632.31
+
+EFTA-Übereink.
+
 2. Jeder im Werkverkehr tätige Verkehrsunternehmer ist ohne Diskriminierung auf
 Grund seiner Staatsangehörigkeit oder seines Niederlassungsortes zur Erbringung
 von Verkehrsdiensten gemäss Beilage 7 Artikel 1 Punkt 3 unter der Voraussetzung
@@ -14899,12 +14853,6 @@ in dem Mitgliedstaat, in dem er niedergelassen ist, gemäss den in den einzelsta
 
 die Rechtsvorschriften über die Sicherheit im Strassenverkehr für Fahrer und
 Fahrzeuge erfüllt.
-
-272
-
-0.632.31
-
-EFTA-Übereink.
 
 3. Zur Durchführung des grenzüberschreitenden Personenverkehrs mit Kraftomnibussen muss jeder Verkehrsunternehmer, der die Kriterien in Absatz 1 erfüllt, eine
 geeignete Genehmigung besitzen. Die Muster sowie die Verfahren zur Erteilung,
@@ -14933,17 +14881,17 @@ Dreiländerverkehr mit Drittländern
 1. Die Regelung für den Dreiländerverkehr mit Drittländern wird im gegenseitigen
 Einvernehmen nach dem Abschluss des jeweils erforderlichen Abkommens zwischen irgendeinem Mitgliedstaat einerseits und dem betreffenden Drittland andererseits festgelegt. Diese Abkommen sind dazu bestimmt, für diesen Dreiländerverkehr
 eine auf Gegenseitigkeit beruhende Behandlung zwischen den Betreibern der Mitgliedstaaten zu gewährleisten.
-2. Bis zum Abschluss von Abkommen zwischen den Mitgliedstaaten und den betroffenen Drittländern bleiben die in den bilateralen Abkommen über den Verkehr mit
-Drittländern zwischen den Mitgliedstaaten enthaltenen Bestimmungen über die
-genannten Beförderungen von diesem Anhang unberührt. Beilage 8 dieses Anhangs
-enthält eine Aufstellung dieser Rechte.
-
-273
+275
 
 0.632.31
-Art. 16
 
 Zollbehandlung EFTA
+
+2. Bis zum Abschluss von Abkommen zwischen den Mitgliedstaaten und den betroffenen Drittländern bleiben die in den bilateralen Abkommen über den Verkehr
+mit Drittländern zwischen den Mitgliedstaaten enthaltenen Bestimmungen über die
+genannten Beförderungen von diesem Anhang unberührt. Beilage 8 dieses Anhangs
+enthält eine Aufstellung dieser Rechte.
+Art. 16
 
 Beförderungen zwischen zwei im Gebiet eines Mitgliedstaates
 liegenden Orten
@@ -14990,25 +14938,21 @@ führen;
 den Betrieb des Eisenbahnfahrwegs und die Erbringung von Verkehrsleistungen durch die Eisenbahnunternehmen zumindest im Bereich der Rechnungsführung voneinander zu trennen; die für einen dieser beiden Tätigkeitsbereiche gewährten Beihilfen können nicht auf den anderen Bereich
 übertragen werden.
 
-Art. 20
-
-Zugangsrechte zum Eisenbahnfahrweg und Transitrechte
-
-1. Eisenbahnunternehmen und internationale Gruppierungen haben die Zugangsund Transitrechte, die in den in Beilage 1 Abschnitt 4 aufgeführten Rechtsvorschrif-
-
-274
+276
 
 0.632.31
 
 EFTA-Übereink.
 
-ten der Gemeinschaft festgelegt sind, wie dies im EWR-Abkommen und im Abkommen Schweiz–EG vereinbart ist.
+Art. 20
+
+Zugangsrechte zum Eisenbahnfahrweg und Transitrechte
+
+1. Eisenbahnunternehmen und internationale Gruppierungen haben die Zugangsund Transitrechte, die in den in Beilage 1 Abschnitt 4 aufgeführten Rechtsvorschriften der Gemeinschaft festgelegt sind, wie dies im EWR-Abkommen und im Abkommen Schweiz–EG vereinbart ist.
 2. Die im Gebiet eines Mitgliedstaates niedergelassenen Eisenbahnunternehmen
 erhalten für das Erbringen von Verkehrsleistungen im grenzüberschreitenden kombinierten Verkehr Zugangsrechte zum Fahrweg im Gebiet der anderen Mitgliedstaaten.
-3. Eisenbahnunternehmen und internationale Gruppierungen, die ihre Zugangs- bzw.
-Transitrechte ausüben, treffen mit den Betreibern des benutzten Eisenbahnfahrwegs
-die erforderlichen administrativen, technischen und finanziellen Vereinbarungen, um
-die Fragen der Verkehrsregelung und der Verkehrssicherheit im grenzüberschreitenden Verkehr gemäss Absatz 1 und 2 zu regeln.
+3. Eisenbahnunternehmen und internationale Gruppierungen, die ihre Zugangsbzw. Transitrechte ausüben, treffen mit den Betreibern des benutzten Eisenbahnfahrwegs die erforderlichen administrativen, technischen und finanziellen Vereinbarungen, um die Fragen der Verkehrsregelung und der Verkehrssicherheit im
+grenzüberschreitenden Verkehr gemäss Absatz 1 und 2 zu regeln.
 Art. 21
 
 Genehmigungen für Eisenbahnunternehmen
@@ -15020,8 +14964,8 @@ jedoch nicht zum Zugang zum Eisenbahnfahrweg.
 2. Ein Eisenbahnunternehmen kann eine Genehmigung in dem Mitgliedstaat beantragen, in dem es niedergelassen ist. Die Mitgliedstaaten dürfen Genehmigungen
 nicht erteilen oder verlängern, wenn die Anforderungen dieses Anhangs nicht erfüllt
 werden.
-3. Die Genehmigungen werden unter der Verantwortlichkeit der Mitgliedstaaten von
-der besonders bezeichneten Genehmigungsbehörde an schon bestehende und an
+3. Die Genehmigungen werden unter der Verantwortlichkeit der Mitgliedstaaten
+von der besonders bezeichneten Genehmigungsbehörde an schon bestehende und an
 neue Unternehmen erteilt.
 4. Die Genehmigungen werden in den Mitgliedstaaten auf der Grundlage der Gegenseitigkeit anerkannt.
 5. Sie unterliegen während ihrer gesamten Geltungsdauer den von den Mitgliedstaaten festgelegten Anforderungen an die Zuverlässigkeit, die finanzielle Leistungsfähigkeit und die fachliche Eignung sowie die Deckung der Haftpflicht. Die
@@ -15029,7 +14973,13 @@ hierfür geltenden Vorschriften sind in Abschnitt 4 der Beilage 1 aufgeführt.
 6. Die Genehmigungen gelten so lange, wie das Eisenbahnunternehmen die Verpflichtungen aus oben genannten Rechtsvorschriften erfüllt. Die Genehmigungsbehörde kann jedoch die Überprüfungen in regelmässigen Abständen vorschreiben.
 7. Die Verfahren für die Überprüfung, Änderung, Aussetzung oder den Entzug einer
 Genehmigung unterliegen den oben erwähnten Rechtsvorschriften.
+
+277
+
+0.632.31
 Art. 22
+
+Zollbehandlung EFTA
 
 Erteilung der Sicherheitsbescheinigung
 
@@ -15037,19 +14987,12 @@ Erteilung der Sicherheitsbescheinigung
 Sicherheitsbescheinigung vorzulegen, in der die Sicherheitsanforderungen an die
 Eisenbahnunternehmen zur Gewährleistung eines gefahrlosen Verkehrsdienstes auf
 den betroffenen Strecken festgelegt sind.
-
-275
-
-0.632.31
-
-Zollbehandlung EFTA
-
 2. Das Eisenbahnunternehmen kann die Sicherheitsbescheinigung bei der Stelle
 beantragen, die vom Mitgliedstaat, in dessen Gebiet sich der benutzte Fahrweg
 befindet, hierfür benannt wurde.
-3. Das Eisenbahnunternehmen muss zur Erlangung der Sicherheitsbescheinigung die
-einschlägigen Rechtsvorschriften des Mitgliedstaates für den benutzten Fahrweg im
-Gebiet dieses Mitgliedstaates einhalten.
+3. Das Eisenbahnunternehmen muss zur Erlangung der Sicherheitsbescheinigung
+die einschlägigen Rechtsvorschriften des Mitgliedstaates für den benutzten Fahrweg
+im Gebiet dieses Mitgliedstaates einhalten.
 Art. 23
 
 Zuweisung der Zugtrasse
@@ -15084,21 +15027,18 @@ Verkehrsdiensten, die ganz oder teilweise auf einem speziell für diese Verkehrs
 
 4. Die Mitgliedstaaten können die Zuweisungsstelle beauftragen, den Eisenbahnunternehmen, die bestimmte Arten von Verkehrsdiensten erbringen oder diese in
 bestimmten Gebieten erbringen, bei der Zuweisung von Fahrwegkapazität auf der
-Grundlage der Nichtdiskriminierung besondere Rechte zu gewähren, wenn diese zur
-Sicherstellung eines angemessenen öffentlichen Verkehrsdienstes oder einer effizienten Nutzung der Fahrwegkapazität oder zur Finanzierung neuer Fahrwege unentbehrlich sind.
-
-276
+278
 
 0.632.31
 
 EFTA-Übereink.
 
+Grundlage der Nichtdiskriminierung besondere Rechte zu gewähren, wenn diese zur
+Sicherstellung eines angemessenen öffentlichen Verkehrsdienstes oder einer effizienten Nutzung der Fahrwegkapazität oder zur Finanzierung neuer Fahrwege unentbehrlich sind.
 5. Die Mitgliedstaaten können die Möglichkeit vorsehen, dass bei Anträgen auf
 Fahrwegzugang eine Kaution zu hinterlegen oder eine vergleichbare Sicherheit zu
 leisten ist.
-6. Die Mitgliedstaaten erlassen und veröffentlichen die Verfahren für die Zuweisung
-von Fahrwegkapazität. Sie unterrichten ausserdem den mit Artikel 29 eingesetzten
-Ausschuss hiervon.
+6. Die Mitgliedstaaten erlassen und veröffentlichen die Verfahren für die Zuweisung von Fahrwegkapazität. Sie unterrichten ausserdem den mit Artikel 29 eingesetzten Ausschuss hiervon.
 Art. 24
 
 Rechnungswesen und Wegeentgelt
@@ -15106,15 +15046,16 @@ Rechnungswesen und Wegeentgelt
 1. Im Rechnungswesen des Fahrwegbetreibers muss über einen angemessenen
 Zeitraum hinweg zumindest ein ausgeglichener Saldo zwischen den Einnahmen aus
 Wegeentgelten und etwaigen staatlichen Beihilfen einerseits und den Fahrwegausgaben andererseits ausgewiesen werden.
-2. Der Fahrwegbetreiber erhebt für den Betrieb seines Eisenbahnfahrwegs ein Wegeentgelt, das von den Eisenbahnunternehmen oder internationalen Gruppierungen,
-die diesen Fahrweg nutzen, zu entrichten ist.
+2. Der Fahrwegbetreiber erhebt für den Betrieb seines Eisenbahnfahrwegs ein
+Wegeentgelt, das von den Eisenbahnunternehmen oder internationalen Gruppierungen, die diesen Fahrweg nutzen, zu entrichten ist.
 3. Die Entgelte für die Benutzung des Fahrwegs werden insbesondere je nach Art
 und Zeit des Verkehrsdienstes, der Marktlage sowie Art und Abnutzung des Fahrwegs festgelegt.
 4. Die Entgelte sind an den/die Fahrwegbetreiber zu zahlen.
 5. Jeder Mitgliedstaat setzt die Modalitäten für die Festlegung der Entgelte nach
 Beratung mit dem Fahrwegbetreiber fest. Innerhalb des gleichen Marktes werden die
 für gleichwertige Dienste erhobenen Entgelte diskriminierungsfrei angewendet.
-6. Der Fahrwegbetreiber teilt den Eisenbahnunternehmen oder internationalen Gruppierungen, die seinen Fahrweg für die in Artikel 20 erwähnten Dienste nutzen,
+6. Der Fahrwegbetreiber teilt den Eisenbahnunternehmen oder internationalen
+Gruppierungen, die seinen Fahrweg für die in Artikel 20 erwähnten Dienste nutzen,
 rechtzeitig alle wichtigen Veränderungen der Qualität oder Kapazität des betreffenden Fahrwegs mit.
 Art. 25
 
@@ -15128,7 +15069,7 @@ sachdienlichen Angaben.
 2. Die Mitgliedstaaten treffen die erforderlichen Massnahmen, um sicherzustellen,
 dass die Entscheidungen nach oben stehendem Absatz 1 und nach Artikel 21 Absatz 3 der richterlichen Überprüfung unterliegen.
 
-277
+279
 
 0.632.31
 
@@ -15168,13 +15109,14 @@ Art. 29
 
 Ausschuss
 
-1. Der Rat errichtet einen Landverkehrsausschuss, der für die Verwaltung und ordnungsgemässe Anwendung dieses Anhangs verantwortlich ist.
+1. Der Rat errichtet einen Landverkehrsausschuss, der für die Verwaltung und
+ordnungsgemässe Anwendung dieses Anhangs verantwortlich ist.
 2. Zu diesem Zweck gibt der Ausschuss Empfehlungen ab und trifft Entscheidungen
 in den in diesem Anhang vorgesehenen Fällen.
 3. Er kann dem Rat insbesondere empfehlen, die Bestimmungen in den Beilagen 1
 und 3 bis 9 dieses Anhangs zu ändern.
 
-278
+280
 
 EFTA-Übereink.
 
@@ -15213,17 +15155,16 @@ das Kontrollgerät im Strassenverkehr (ABl. Nr. L 370 vom 31.12.1985,
 S. 8), zuletzt geändert durch die Verordnung (EG) Nr. 2135/98 des Rates
 vom 24. September 1998 (ABl. Nr. L 274 vom 9.10.1998 S. 1).
 
-Die Bestimmungen der Verordnung müssen mit den folgenden Anpassungen gelesen
-werden:
-(a) In Kapitel IV.A. von Anhang IB, sollen bei Punkt 3(a) die folgenden Zeilen
-betreffend Seite 1 der Fahrerkarte hinzugefügt werden.
-
-279
+281
 
 0.632.31
 
 Zollbehandlung EFTA
 
+Die Bestimmungen der Verordnung müssen mit den folgenden Anpassungen gelesen
+werden:
+(a) In Kapitel IV.A. von Anhang IB, sollen bei Punkt 3(a) die folgenden Zeilen
+betreffend Seite 1 der Fahrerkarte hinzugefügt werden.
 «ch: Fahrerkarte
 Carte de conducteur
 Carta del conducente»
@@ -15260,18 +15201,18 @@ vom 9.10.1998 S. 1).
 
 Richtlinie 76/914/EWG des Rates vom 16. Dezember 1976 über das Mindestniveau der Ausbildung für Fahrer von Transportfahrzeugen im Strassenverkehr (ABl. Nr. L 357 vom 29.12.1976, S. 36).
 
-Abschnitt 3:
-–
-
-280
-
-Richtlinie 96/53/EG des Rates vom 25. Juli 1996 zur Festlegung der höchstzulässigen Abmessungen für bestimmte Strassenfahrzeuge im innerstaatlichen und grenzüberschreitenden Verkehr in der Gemeinschaft sowie zur
+282
 
 EFTA-Übereink.
 
 0.632.31
 
+Abschnitt 3:
+–
+
+Richtlinie 96/53/EG des Rates vom 25. Juli 1996 zur Festlegung der höchstzulässigen Abmessungen für bestimmte Strassenfahrzeuge im innerstaatlichen und grenzüberschreitenden Verkehr in der Gemeinschaft sowie zur
 Festlegung der höchstzulässigen Gewichte im grenzüberschreitenden Verkehr (ABl. Nr. L 235 vom 17.9.1996, S. 59).
+
 –
 
 Richtlinie 96/96/EG des Rates vom 20. Dezember 1996 zur Angleichung der
@@ -15324,17 +15265,18 @@ Richtlinie 96/86/EG der Kommission vom 13. Dezember 1996 zur Anpassung der Richt
 auf der Strasse an den technischen Fortschritt (ABl. Nr. L 335 vom
 24.12.1996, S. 43).
 
+283
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Abschnitt 4:
 –
 
 Richtlinie 95/18/EG des Rates vom 19. Juni 1995 über die Erteilung von
 Genehmigungen an Eisenbahnunternehmen (ABl. Nr. L 143 vom 27.6.1995,
 S. 70).
-281
-
-0.632.31
-
-Zollbehandlung EFTA
 
 –
 
@@ -15358,7 +15300,7 @@ Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlic
 
 Richtlinie 96/87/EG der Kommission vom 13. Dezember 1996 zur Anpassung der Richtlinie 96/49/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter an den technischen Fortschritt (ABl. Nr. L 335 vom 24.12.1996, S. 45).
 
-282
+284
 
 EFTA-Übereink.
 
@@ -15377,7 +15319,7 @@ alpenquerende Strecke von 300 km zurücklegen, beträgt 300 SFR, wenn die Fahrze
 EURO-Norm I entsprechen und 210 SFR, wenn die Fahrzeuge der EURO-Norm II
 entsprechen.
 
-283
+285
 
 0.632.31
 
@@ -15390,58 +15332,47 @@ Genehmigungsmodell
 (Erste Seite der Genehmigung)
 (Wortlaut in der [den] oder einer der Amtssprache[n] des EFTA-Mitgliedstaates,
 der die Genehmigung erteilt)
-Staat,
-der
-die
-Genehmigung
+Staat, der die Genehmigung erteilt
 Nationalitätszeichen125
 
-der
-erteiltBezeichnung
+Bezeichnung der zuständigen
 Behörde oder Stelle
 
-zuständigen
-
-Genehmigung Nr. … … …
+Genehmigung Nr. .........
 für den grenzüberschreitenden gewerblichen Güterkraftverkehr
-Diese Genehmigung berechtigt … … … … … … … … … … … … … … … … …
-… … … … … … … … … … … … … … … … … … … … … … … … … … …..
-………………………………………………………………………
-… … … … … … … … … … … … … … … … …..
-………………………………………………………………………
-… … … … … … … … … … … … … … … … …..
+Diese Genehmigung berechtigt
+......................................................................................................................................
+......................................................................................................................................
+......................................................................................................................................
 auf allen Verkehrsverbindungen für die Wegstrecken oder Teile von Wegstrecken in
 der Europäischen Gemeinschaft, Island, Liechtenstein und Norwegen126 zum grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne der Verordnung (EWG)
 Nr. 881/92 des Rates vom 26. März 1992, gemäss dem Zweck des Abkommens über
 den Europäischen Wirtschaftsaum (EWR-Abkommen) und den allgemeinen Bestimmungen dieser Genehmigung.
 Besondere Bemerkungen:
-………………………………………………………………………
-… … … … … … … … … … … … … … … … …..
-………………………………………………………………………
-… … … … … … … … … … … … … … … … …..
-………………………………………………………………………
-… … … … … … … … … … … … … … … … …..
-………………………………………………………………………
-… … … … … … … … … … … … … … … … …..
-Diese Genehmigung gilt vom … … … … … … … … … … … … … ….. bis zum
-… … … … … … … … ….
+......................................................................................................................................
+......................................................................................................................................
+......................................................................................................................................
+......................................................................................................................................
+Diese Genehmigung gilt vom ............................................ bis zum ............................
+Erteilt in ...................................................................., am............................................
+...................................................................................................................................127
+(Zweite Seite der Genehmigung)
+
 125
 126
+127
 
-284
+286
 
 Nationalitätszeichen: IS (Island), FL (Liechtenstein), N (Norwegen).
 Im Folgenden «die EFTA-Staaten» genannt.
+Unterschrift und Dienststempel der zuständigen Behörde oder Stelle, welche die
+Genehmigung erteilt.
 
 EFTA-Übereink.
 
 0.632.31
 
-Erteilt in … … … … … … … … … … … … … … … … … … … … … ….., am
-… … … … … … … … … … … … … …..
-………………………………………………………………………
-… … … … … … … … … … … … … … … …..127
-(Zweite Seite der Genehmigung)
 Diese Genehmigung wird gemäss der Verordnung (EWG) Nr. 881/92 des Rates vom
 26. März 1992, dem Zweck des EWR-Abkommens angepasst, erteilt.
 Sie berechtigt auf allen Verkehrsverbindungen für die Wegstrecken oder Teile von
@@ -15480,31 +15411,29 @@ zu Tatsachen, die für die Erteilung bzw. Erneuerung der Genehmigung wesentlich 
 
 Das Original der Genehmigung ist vom Transportunternehmen aufzubewahren.
 Eine beglaubigte Abschrift der Genehmigung ist im Fahrzeug mitzuführen128.
+Bei Fahrzeugkombinationen ist sie im Kraftfahrzeug mitzuführen. Sie gilt für die
+gesamte Fahrzeugkombination auch dann, wenn der Anhänger oder Sattelanhänger
+nicht auf den Namen des Genehmigungsinhabers amtlich zugelassen oder zum
+Verkehr zugelassen ist oder wenn er in einem EG- oder einem anderen EFTAMitgliedstaat amtlich zugelassen oder zum Verkehr zugelassen ist.
 
-127
+128
 
-Unterschrift und Dienststempel der zuständigen Behörde oder Stelle, welche die
-Genehmigung erteilt.
-128 Unter «Fahrzeug» ist ein in einem EFTA-Staat amtlich zugelassenes Kraftfahrzeug oder
+Unter «Fahrzeug» ist ein in einem EFTA-Staat amtlich zugelassenes Kraftfahrzeug oder
 eine Fahrzeugkombination zu verstehen, bei der zumindest das Kraftfahrzeug in einem
 EFTA-Staat amtlich zugelassen ist, sofern sie ausschließlich für die Güterbeförderung
 bestimmt sind.
 
-285
+287
 
 0.632.31
 
 Zollbehandlung EFTA
 
-Bei Fahrzeugkombinationen ist sie im Kraftfahrzeug mitzuführen. Sie gilt für die
-gesamte Fahrzeugkombination auch dann, wenn der Anhänger oder Sattelanhänger
-nicht auf den Namen des Genehmigungsinhabers amtlich zugelassen oder zum
-Verkehr zugelassen ist oder wenn er in einem EG- oder einem anderen EFTAMitgliedstaat amtlich zugelassen oder zum Verkehr zugelassen ist.
 Die Genehmigung ist den Kontrollberechtigten auf Verlangen vorzuzeigen.
 Der Genehmigungsinhaber ist verpflichtet, im Gebiet eines jeden EG- und EFTAMitgliedstaates dessen Rechts- und Verwaltungsvorschriften insbesondere für die
 Durchführung von Beförderungen und für den Strassenverkehr einzuhalten.
 
-286
+288
 
 EFTA-Übereink.
 
@@ -15552,7 +15481,7 @@ die Beförderung darf nur eine Hilfstätigkeit im Rahmen der gesamten Tätigkeit
 5. Die Beförderung von Medikamenten, medizinischen Geräten und Ausrüstungen
 sowie anderen zur Hilfsleistung in dringenden Notfällen (insbesondere bei Naturkatastrophen) bestimmten Gütern.
 
-287
+289
 
 0.632.31
 
@@ -15572,7 +15501,7 @@ Art. 4: Güterverkehr.
 
 129
 
-288
+290
 
 SR 0.741.619.598
 
@@ -15634,7 +15563,7 @@ die Beförderungen von Gütern, die auf Grund ihrer Beschaffenheit Nachtfahrten 
 Gemüse, Pflanzen [einschliesslich Schnittblumen] und frisch gepresste
 Obstsäfte) während des gesamten Kalenderjahrs,
 – Schlachtschweine und Geflügel,
-289
+291
 
 0.632.31
 
@@ -15657,7 +15586,7 @@ werden, sofern alle diese Fahrten gleichartig sind.
 genehmigt und von einem einzigen Amt gewährt. Sie werden gegen Bezahlung einer
 Gebühr für Verwaltungskosten gewährt.
 
-290
+292
 
 0.632.31
 
@@ -15710,14 +15639,13 @@ Die Durchführung von parallelen oder zeitlich befristeten Verkehrsdiensten, die
 bestehenden Liniendiensten vergleichbar und auf deren Benutzer ausgerichtet sind,
 unterliegt der Pflicht zur Genehmigung nach dem in Abschnitt I festlegten Verfahren.
 
-291
+293
 
 0.632.31
 
 Zollbehandlung EFTA
 
-2.2 Die in diesem Punkt 2 genannten Fahrten verlieren die Eigenschaft des Gelegenheitsverkehrs auch dann nicht, wenn sie mit einer gewissen Häufigkeit ausgeführt
-werden.
+2.2 Die in diesem Punkt 2 genannten Fahrten verlieren die Eigenschaft des Gelegenheitsverkehrs auch dann nicht, wenn sie mit einer gewissen Häufigkeit ausgeführt werden.
 2.3 Gelegenheitsverkehr kann von einer Gruppe von Beförderungsunternehmen
 betrieben werden, die für Rechnung desselben Auftraggebers tätig sind. Die Namen
 dieser Beförderungsunternehmen sowie die Anschlussverbindungen auf der Strecke
@@ -15744,8 +15672,8 @@ Art. 2
 
 Art der Genehmigung
 
-1. Die Genehmigung wird auf den Namen des Verkehrsunternehmens ausgestellt; sie
-ist nicht übertragbar. Das Unternehmen, das die Genehmigung erhalten hat, kann
+1. Die Genehmigung wird auf den Namen des Verkehrsunternehmens ausgestellt;
+sie ist nicht übertragbar. Das Unternehmen, das die Genehmigung erhalten hat, kann
 den Verkehrsdienst jedoch mit Einverständnis der in Artikel 3 Absatz 1 dieser Beilage genannten Behörde durch einen Unterauftragnehmer durchführen lassen. In
 diesem Fall müssen der Name dieses Unternehmens und seine Stellung als Unterauftragnehmer in der Genehmigung angegeben werden. Der Unterauftragnehmer muss
 den Anforderungen des Artikels 13 des Anhangs genügen.
@@ -15769,7 +15697,7 @@ d)
 
 die Haltestellen und die Fahrpläne.
 
-292
+294
 
 0.632.31
 
@@ -15823,7 +15751,7 @@ Schweizer Lizenz, die dem Betreiber des Liniendienstes erteilt wird, vorzeigen.
 
 SR 744.11
 
-293
+295
 
 0.632.31
 Art. 4
@@ -15880,7 +15808,7 @@ eingehenden Analyse, dass der genannte Verkehrsdienst die Funktionsfähigkeit ei
 Teilstrecken ernsthaft beeinträchtigen würde. Jede auf Grund dieser Bestimmung getroffene Entscheidung wird zusammen mit ihrer Begründung
 den betroffenen Verkehrsunternehmern mitgeteilt. Ab dem 1. Januar 2000
 
-294
+296
 
 0.632.31
 
@@ -15906,9 +15834,7 @@ Erteilung und Erneuerung der Genehmigung
 
 1. Gemäss dem in Artikel 4 dieses Anhangs beschriebenen Verfahren erteilt die
 Genehmigungsbehörde die Genehmigung oder lehnt den Antrag offiziell ab.
-2. Die Ablehnung eines Antrags ist zu begründen. Die Mitgliedstaaten gewährleisten
-den Verkehrsunternehmen die Möglichkeit, im Fall einer Ablehnung ihres Antrags
-ihre Rechte geltend zu machen.
+2. Die Ablehnung eines Antrags ist zu begründen. Die Mitgliedstaaten gewährleisten den Verkehrsunternehmen die Möglichkeit, im Fall einer Ablehnung ihres Antrags ihre Rechte geltend zu machen.
 3. Artikel 4 dieser Beilage gilt sinngemäss für Anträge auf Erneuerung einer Genehmigung oder auf Änderung der Bedingungen für den Betrieb genehmigungspflichtiger Verkehrsdienste. Bei geringfügigen Änderungen der Beförderungsbedingungen, insbesondere bei Anpassungen der Fahrpreise und der Fahrpläne, genügt
 eine Unterrichtung der zuständigen Behörden des anderen Mitgliedstaates durch die
 Genehmigungsbehörde.
@@ -15927,7 +15853,7 @@ Pflichten des Beförderungsunternehmens
 – während der Geltungsdauer der Genehmigung alle Massnahmen zur Sicherstellung
 einer Verkehrsbedienung treffen, die den Regeln der Regelmässigkeit, Pünktlichkeit
 
-295
+297
 
 0.632.31
 
@@ -15983,7 +15909,7 @@ die Gültigkeitsdauer des Fahrausweises,
 
 den Beförderungspreis.
 
-296
+298
 
 0.632.31
 
@@ -16008,8 +15934,7 @@ Art. 12
 
 Gegenseitige Amtshilfe
 
-1. Die zuständigen Behörden der Mitgliedstaaten unterrichten einander auf Ersuchen
-über:
+1. Die zuständigen Behörden der Mitgliedstaaten unterrichten einander auf Ersuchen über:
 –
 
 Verstösse gegen diese Beilage und alle anderen Vorschriften über den
@@ -16022,8 +15947,8 @@ die Ahndung dieser Verstösse,
 
 die Ahndung von Verstössen, die ihre eigenen Verkehrsunternehmen im Hoheitsgebiet des anderen Mitgliedstaates begangen haben.
 
-2. Die zuständigen Behörden des Mitgliedstaates, in dessen Land der Verkehrsunternehmer ansässig ist, widerrufen die durch einen Mitgliedstaat erteilte Lizenz, wenn
-der Lizenzinhaber:
+2. Die zuständigen Behörden des Mitgliedstaates, in dessen Land der Verkehrsunternehmer ansässig ist, widerrufen die durch einen Mitgliedstaat erteilte Lizenz,
+wenn der Lizenzinhaber:
 –
 
 die Voraussetzungen gemäss Artikel 13 Absatz 1 des Anhangs nicht mehr
@@ -16041,7 +15966,7 @@ deren Land der Verkehrsunternehmer ansässig ist. Sie unterrichtet davon unverz�
 4. Bei einem schwerwiegenden Verstoss oder wiederholten geringfügigen Verstössen gegen die Vorschriften über die Sicherheit im Strassenverkehr, insbesondere die
 Bestimmungen betreffend die Fahrzeuge, die Lenk- und Ruhezeiten der Fahrer
 sowie die Durchführung von parallelen oder zeitlich befristeten Verkehrsdiensten
-297
+299
 
 0.632.31
 
@@ -16056,7 +15981,7 @@ erteilten Genehmigung verfügen.
 Diese Sanktionen bestimmen sich nach der Schwere des vom Inhaber der Genehmigung begangenen Verstosses und nach der Gesamtzahl der beglaubigten Kopien,
 über die dieser für seine grenzüberschreitenden Verkehrsdienste verfügt.
 
-298
+300
 
 0.632.31
 
@@ -16091,7 +16016,7 @@ SR 0.741.619.514.1
 Kabotagerechte; im englischen Text wird dies mit “international transport” ausgedrückt.
 SR 0.741.619.598
 
-299
+301
 
 0.632.31
 
@@ -16122,7 +16047,7 @@ und der Regierung des Fürstentums Liechtenstein über den grenzüberschreitende
 135
 136
 
-300
+302
 
 SR 0.741.619.598
 SR 0.631.112.514
@@ -16144,7 +16069,7 @@ Gebiet im Umkreis von 10 km einer Zollstelle137.
 Dieses Dokument ist bei den Verkehrsministerien der einzelnen Staaten erhältlich.
 (in der Schweiz: Bundesamt für Verkehr, 3003 Bern)
 
-301
+303
 
 0.632.31
 
@@ -16189,28 +16114,25 @@ Gesellschaften
 natürlichen Personen gleich, die Staatsangehörige eines Mitgliedstaats sind.
 2. Als Gesellschaften gelten die Gesellschaften des bürgerlichen Rechts und des
 Handelsrechts einschliesslich der Genossenschaften und die sonstigen juristischen
-
+Personen des öffentlichen und privaten Rechts mit Ausnahme derjenigen, die keinen
+Erwerbszweck verfolgen.
 138
 
-302
+304
 
-Bereinigt durch die Beschlüsse Nr. 3/2004 des Rates vom 5. Nov. 2004
-(AS 2005 1639 2201), Nr. 1/2006 des Rates vom 3. Febr. 2006 (AS 2009 297) und
-Nr. 5/2007 des Rates vom 13. Dez. 2007, in Kraft seit 13. Dez. 2007 (AS 2009 590).
+Bereinigt durch Beschluss Nr. 3/2004 des Rates vom 5. Nov. 2004
+(AS 2005 1639 2201).
 
 0.632.31
 
 EFTA-Übereink.
 
-Personen des öffentlichen und privaten Rechts mit Ausnahme derjenigen, die keinen
-Erwerbszweck verfolgen.
 Art. 5
 
 Ausnahmen
 
-1. Auf Tätigkeiten, die im Hoheitsgebiet eines Mitgliedstaats dauernd oder zeitweise
-mit der Ausübung öffentlicher Gewalt verbunden sind, finden die Artikel 3 und 4 im
-Hoheitsgebiet des betreffenden Mitgliedstaats keine Anwendung.
+1. Auf Tätigkeiten, die im Hoheitsgebiet eines Mitgliedstaats dauernd oder zeitweise mit der Ausübung öffentlicher Gewalt verbunden sind, finden die Artikel 3 und 4
+im Hoheitsgebiet des betreffenden Mitgliedstaats keine Anwendung.
 2. Die Artikel 3 und 4 und die auf Grund derselben getroffenen Massnahmen beeinträchtigen nicht die Anwendbarkeit der Rechts- und Verwaltungsvorschriften, die
 eine besondere Regelung für Ausländer vorsehen und aus Gründen der öffentlichen
 Ordnung, Sicherheit oder Gesundheit gerechtfertigt sind.
@@ -16259,16 +16181,15 @@ Die zuständigen Behörden werden alle im betreffenden Mitgliedstaat bestehenden
 Beihilferegelungen fortlaufend prüfen. Jeder Mitgliedstaat trägt Sorge, dass die
 anderen Mitgliedstaaten über Verfahren in Kenntnis gesetzt werden, mit denen die
 Einhaltung der Regeln von Artikel 6 sichergestellt werden soll, und sich gegebenenfalls vor einer endgültigen Entscheidung äussern können. Auf Verlangen eines
-
-303
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Mitgliedstaats erörtert der Rat alle geeigneten Massnahmen, die im Hinblick auf den
 Zweck und das Funktionieren dieses Anhangs erforderlich sind.
+
+305
+
+0.632.31
 Art. 8
+
+Zollbehandlung EFTA
 
 Geltende zweiseitige Vereinbarungen
 
@@ -16282,7 +16203,8 @@ Art. 9
 
 Ausschuss
 
-1. Der Rat setzt einen Luftverkehrsausschuss ein, der für die Handhabung und ordnungsgemässe Anwendung dieses Anhangs zuständig ist.
+1. Der Rat setzt einen Luftverkehrsausschuss ein, der für die Handhabung und
+ordnungsgemässe Anwendung dieses Anhangs zuständig ist.
 2. Zu diesem Zweck gibt der Ausschuss Empfehlungen ab.
 3. Er kann dem Rat insbesondere die Änderung der Bestimmungen der Anlage
 empfehlen.
@@ -16301,7 +16223,7 @@ wie sie in der Anlage zu diesem Anhang angeführt ist, erworben wurden, bleiben
 vom Ausserkrafttreten dieses Abkommens oder vom Rücktritt eines Mitgliedstaats
 unberührt.
 
-304
+306
 
 EFTA-Übereink.
 
@@ -16340,12 +16262,16 @@ Nr. 2409/92
 Verordnung des Rates vom 23. Juli 1992 über Flugpreise und Luftfrachtraten
 (Art. 1–11)
 
-305
+307
 
 0.632.31
 
 Zollbehandlung EFTA
 
+Nr. 295/91
+Verordnung des Rates vom 4. Februar 1991 über eine gemeinsame Regelung für ein
+System von Ausgleichsleistungen bei Nichtbeförderung im Linienluftverkehr
+(Art. 1–9)
 Nr. 2299/89
 Verordnung des Rates vom 24. Juli 1989 über einen Verhaltenskodex im Zusammenhang mit computergesteuerten Buchungssystemen, geändert durch die Verordnung (EWG) Nr. 3089/93 des Rates und durch die Verordnung Nr. 323/1999 des
 Rates vom 8. Februar 1999
@@ -16371,16 +16297,19 @@ Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitsze
 Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
 Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
 ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde, das heisst ab 22. April 2004.
-Nr. 89/629
-Richtlinie des Rates vom 4. Dezember 1989 zur Begrenzung der Schallemission von
-zivilen Unterschallstrahlflugzeugen
-(Art. 1–8)
-306
+308
 
 EFTA-Übereink.
 
 0.632.31
 
+Nr. 80/51
+Richtlinie des Rates vom 20. Dezember 1979 zur Verringerung der Schallemissionen von Unterschallluftfahrzeugen, geändert durch die Richtlinie 83/206/EWG
+(Art. 1–9)
+Nr. 89/629
+Richtlinie des Rates vom 4. Dezember 1989 zur Begrenzung der Schallemission von
+zivilen Unterschallstrahlflugzeugen
+(Art. 1–8)
 Nr. 92/14
 Richtlinie des Rates vom 2. März 1992 zur Einschränkung des Betriebs von Flugzeugen des Teils II Kapitel 2 Band 1 des Anhangs 16 zum Abkommen über die
 Internationale Zivilluftfahrt, 2. Ausgabe (1988)
@@ -16392,235 +16321,49 @@ Erlaubnissen für Luftfahrtpersonal zur Ausübung von Tätigkeiten in der Zivill
 Nr. 95/93
 Verordnung des Rates vom 18. Januar 1993 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft
 (Art. 1–12)
-Nr. 793/2004
-Verordnung des Europäischen Parlaments und des Rates vom 21. April 2004 zur
-Änderung der Verordnung 95/93 über gemeinsame Regeln für die Zuweisung von
-Zeitnischen auf Flughäfen in der Gemeinschaft. (Art. 1–2)
 Nr. 96/67
 Richtlinie des Rates vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft
 (Art. 1–9, 11–23, 25)
 Nr. 2027/97
 Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen
 (Art. 1–8)
-Nr. 889/2002
-Verordnung des Europäischen Parlaments und des Rates vom 13. Mai 2002 zur
-Änderung der Verordnung (EG) Nr. 2027/97 des Rates über die Haftung von Luftfahrtunternehmen bei Unfällen. (Art. 1–2)
 2. Technische Harmonisierung
 Nr. 3922/91
 Verordnung des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen
 Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt
 (Art. 1–3, 4 Absätze 2, 5–11, 13)
-
-307
+309
 
 0.632.31
 
 Zollbehandlung EFTA
 
+Nr. 93/65
+Richtlinie des Rates über die Aufstellung und Anwendung kompatibler technischer
+Spezifikationen für die Beschaffung von Ausrüstungen und Systemen für das Flugverkehrsmanagement
+(Art. 1–5, 7–10)
+Im Sinne dieser Konvention sind die Bestimmungen der Richtlinie folgendermassen
+zu verstehen:
+Der Anhang sollte ergänzt werden und Organisationen gemäss Artikel 5 in den
+EFTA-Staaten beinhalten.
+Nr. 97/15
+Richtlinie der Kommission vom 25. März 1997 zur Übernahme von EurocontrolNormen und zur Änderung der Richtlinie 93/65/EWG des Rates über die Aufstellung und Anwendung kompatibler technischer Spezifikationen für die Beschaffung
+von Ausrüstungen und Systemen für das Flugverkehrsmanagement
+(Art. 1–4, 6)
 3. Flugsicherheit
 Nr. 94/56
 Richtlinie des Rates vom 21. November 1994 über Grundsätze für die Untersuchung
 von Unfällen und Störungen in der Zivilluftfahrt
 (Art. 1–13)
-Nr. 1592/2002
-Verordnung (EG) des Europäischen Parlaments und des Rates vom 15. Juli 2002 zur
-Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer
-Europäischen Agentur für Flugsicherheit.
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-a)
-
-In Artikel 9 Absatz 1 und 2, Ziffer a, wird der Ausdruck ‹der Europäischen
-Gemeinschaft oder der EFTA› hinter dem Begriff ‹Mitgliedstaat› eingefügt.
-
-b)
-
-Artikel 9 Absatz 2 Ziffer b und c ist nicht anzuwenden.
-
-c)
-
-Die Schweiz betreffend wird der Annex II der Verordnung in Bezug auf Artikel 2, Absatz 3, Ziffer a, Punkt ii) der Verordnung (EG) Nr. 1702/2003 auf
-folgende Luftfahrzeuge ausgedehnt:
-– A/c – [HB IDJ] – Typ CL600-2B19
-– A/c – [HB-IGM] – Typ Gulfstream G-V-SP
-– A/c – [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – Typ
-Gulfstream G-V
-– A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – Typ
-Gulfstream G-IV
-– A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – Typ MD 900
-
-Nr. 1643/2003
-Verordnung des Europäischen Parlaments und des Rates vom 22. Juli 2003 zur
-Änderung der Verordnung (EG) Nr. 1592/2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für
-Flugsicherheit.
-Nr. 1701/2003
-Verordnung der Kommission vom 24. September 2003 zur Anpassung von Artikel 6
-der Verordnung (EG) Nr. 1592/2002 vom 15. Juli 2002 zur Festlegung gemeinsamer
-Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur
-für Flugsicherheit.
-Nr. 104/2004
-Verordnung der Kommission vom 22. Januar 2004 zur Festlegung von Vorschriften
-für Organisation und Besetzung der Beschwerdekammer der Europäischen Agentur
-für Flugsicherheit.
-
-308
-
-EFTA-Übereink.
-
-0.632.31
-
-Nr. 488/2005
-Verordnung der Kommission vom 21. März 2005 über die von der Europäischen
-Agentur für Flugsicherheit erhobenen Gebühren und Entgelte.
-Nr. 1702/2003
-Verordnung der Kommission vom 24. September 2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie
-für die Zulassung von Entwicklungs- und Herstellungsbetrieben.
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-Soweit es die Schweiz betrifft wird das Datum ‹28. September 2008›, auf welches in
-Artikel 2 Absatz 3, 4, 6, 8, 10, 11, 13 und 14 mit ‹1. Dezember 2006› ersetzt.
-Nr. 381/2005
-Verordnung der Kommission vom 7. März 2005 zur Änderung der Verordnung (EG)
-Nr. 1702/2003 vom 24. September 2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrtzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die
-Zulassung von Entwicklungs- und Herstellungsbetrieben.
-Nr. 2042/2003
-Verordnung der Kommission vom 20. November 2003 über die Aufrechterhaltung
-der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen,
-Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen
-und Personen, die diese Tätigkeiten ausführen.
-Nr. 2003/42
-Richtlinie des Europäischen Parlaments und des Rates vom 13. Juni 2003 über die
-Meldung von Ereignissen in der Zivilluftfahrt. (Art. 1–12)
-4. Luftsicherheit
-Nr. 2320/2002
-Verordnung des Europäischen Parlaments und des Rates vom 16. Dezember 2002
-zur Festlegung gemeinsamer Vorschriften für die Sicherheit in der Zivilluftfahrt,
-geändert durch der Verordnung Nr. 849/2004 des Europäischen Parlaments und des
-Rates vom 29. April 2004. (Art. 1–8, 10–13)
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-a)
-
-Die in dieser Verordnung beschlossenen Massnahmen sind nicht anwendbar
-für stationäre Dienstleistungen der Luftfahrt in den Flughäfen auf dem Territorium Liechtensteins.
-
-309
-
-0.632.31
-b)
-
-Zollbehandlung EFTA
-
-Die in dieser Verordnung beschlossenen Massnahmen sind nicht anwendbar
-für die Infrastruktur der zivilen Luftfahrt auf dem Territorium Liechtensteins.
-
-Nr. 622/2003
-Verordnung der Kommission vom 4. April 2003 zur Festlegung von Massnahmen
-für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit,
-geändert durch der Verordnung Nr. 8/2004 der Kommission vom 15. Januar 2004.
-Nr. 781/2005
-Verordnung der Kommission vom 24. Mai 2005 zur Änderung der Verordnung (EG)
-Nr. 622/2003 zur Festlegung von Massnahmen für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit. (Art. 1–2)
-Nr. 857/2005
-Verordnung der Kommission vom 24. Mai 2005 zur Änderung der Verordnung (EG)
-Nr. 622/2003 zur Festlegung von Massnahmen für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit. (Art. 1–2)
-Nr. 1217/2003
-Verordnung der Kommission vom 4. April 2003 zur Festlegung gemeinsamer Spezifikationen für nationale Qualitätskontrollprogramme für die Sicherheit der Zivilluftfahrt.
-Nr. 1486/2003
-Verordnung der Kommission vom 22. August 2003 zur Festlegung von Verfahren
-für die Durchführung von Luftsicherheitsinspektionen der Kommission im Bereich
-der Zivilluftfahrt. (Art. 1–13, 15–18)
-Nr. 1138/2004
-Verordnung der Kommission vom 21. Juni 2004 zur Festlegung einer gemeinsamen
-Definition sensiblen Teile der Sicherheitsbereiche auf Flughäfen.
-5. Flugverkehrsmanagement
-Nr. 549/2004
-Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 zur
-Festlegung des Rahmens für die Schaffung eines einheitlichen europäischen Luftraums (Rahmenverordnung).
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-Diese Verordnung findet keine Anwendung auf Liechtenstein.
-
-310
-
-EFTA-Übereink.
-
-0.632.31
-
-Nr. 550/2004
-Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
-die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftraum
-(Flugsicherungsdienste-Verordnung).
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-a)
-
-In den Artikel 3, Absatz 2, 7, Absatz 1 und 6, 8 Absatz 1 und 10, Absatz 1
-wird der Ausdruck ‹und die EFTA-Mitgliedstaaten› hinter den Begriff ‹Gemeinschaft› eingefügt.
-
-b)
-
-Betreffend Island wird der letzte Satz von Artikel 14 wie folgt gelesen:
-‹Dieses System ist kompatibel mit Artikel 15 der Chicago Konvention139
-betreffend der zivilen Luftfahrt und mit dem Abgabesystem der Eurocontrol
-in Bezug auf das von der ICAO verwaltete Abgabesystem der Nord-Atlantik
-Vereinbarung.›
-
-c)
-
-Betreffend Island wird folgende Ergänzung am Ende des ersten Satzes von
-Artikel 15, Absatz 2, Ziffer b angefügt:
-
-d)
-
-Diese Verordnung findet keine Anwendung auf Liechtenstein.
-
-‹oder die Region Nord-Atlantik›
-Nr. 551/2004
-Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
-die Ordnung und Nutzung des Luftraums im einheitlichen europäischen Luftraum
-(Luftraum-Verordnung).
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-Diese Verordnung findet keine Anwendung auf Liechtenstein.
-Nr. 552/2004
-Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
-die Interoperabilität des europäischen Flugverkehrsmanagementnetzes (Interoperabilitäts-Verordnung).
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-
-139
-
-a)
-
-In den Artikel 5, Absatz 2 und 7, Absatz 4 sowie nach dem ersten und letzen
-Gedankenstrich der Sektion 3 von Anhang III wird der Ausdruck ‹und die
-EFTA-Mitgliedstaaten› hinter den Begriff ‹Gemeinschaft› eingefügt.
-
-b)
-
-Diese Verordnung findet keine Anwendung auf Liechtenstein.
-
-SR 0.748.0
-
-311
-
-0.632.31
-
-Zollbehandlung EFTA
-
-Nr. 2096/2005
-Verordnung der Kommission vom 20. Dezember 2005 zur Festlegung gemeinsamer
-Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten.
-Nr. 2150/2005
-Verordnung (EG) Nr. 2150/2005 der Kommission vom 23. Dezember 2005 über
-gemeinsame Regeln für die flexible Luftraumnutzung.
-6. Sonstiges
+4. Sonstiges
 Nr. 90/314
 Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen
 (Art. 1–10)
 Nr. 93/13
 Richtlinie des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen
 (Art. 1–11)
-Nr. 261/2004
-Verordnung des Europäischen Parlaments und des Rates vom 11. Februar 2004 über
-eine gemeinsame Regelung für Ausgleichs und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung oder großer Verspätung
-von Flügen und zur Aufhebung der Verordnung Nr. 295/91. (Art. 1–18)
 
-312
+310
 
 0.632.31
 
@@ -16654,15 +16397,15 @@ Tätigkeit von einer zuständigen Behörde eines Mitgliedstaates gewährt wurden
 Verteilung von Gas oder Wärme oder die Versorgung dieser Netze mit
 Gas oder Wärme;
 
-313
+311
 
 0.632.31
 
 Zollbehandlung EFTA
 
 (ii) Nutzung eines geografisch abgegrenzten Gebietes zum Zwecke der Suche
-oder Förderung von Erdöl, Gas, Kohle oder anderen Festbrennstoffen140;
-(c) «private Vergabestellen, die öffentliche Dienstleistungen erbringen»: Vergabestellen, die nicht unter das GPA141 fallen, jedoch mit ausschliesslichen
+oder Förderung von Erdöl, Gas, Kohle oder anderen Festbrennstoffen139;
+(c) «private Vergabestellen, die öffentliche Dienstleistungen erbringen»: Vergabestellen, die nicht unter das GPA140 fallen, jedoch mit ausschliesslichen
 oder besonderen Rechten ausgestattet sind, die ihnen für die Ausübung dieser Tätigkeit von einer zuständigen Behörde eines Mitgliedstaates verliehen
 wurden und zu deren Tätigkeiten eine oder mehrere der unter den Ziffern i
 bis v genannten Tätigkeiten gehören:
@@ -16686,7 +16429,7 @@ Art. 3
 Wettbewerb
 
 Dieser Anhang gilt nicht für Aufträge, die Anbieter im Bereich des Schienenverkehrs, im Bereich der Energieversorgung mit Ausnahme der Stromversorgung sowie
-140
+139
 
 Infolge von Änderungen der nationalen Regeln für Beschaffungen durch private Vergabestellen in Norwegen und nach Festlegung alternativer Regeln, die sicherstellen,
 dass Beschaffungsstellen, die in der Nutzung von Erdöl oder Gas tätig sind,
@@ -16697,9 +16440,9 @@ Förderung von Erdöl oder Gas nutzen. Die Ausnahme wurde auf Gesuch Norwegens
 erteilt, nachdem die EFTA-Überwachungsbehörde zum Schluss gekommen war, dass
 Norwegen die Ratsrichtlinie 94/22/EG korrekt umgesetzt hatte, was eine Voraussetzung
 für die Erteilung dieser Ausnahme ist.
-141 SR 0.632.231.422. Wie in Kraft am 21. Juni 2001
+140 SR 0.632.231.422. Wie in Kraft am 21. Juni 2001
 
-314
+312
 
 0.632.31
 
@@ -16747,15 +16490,15 @@ unter den in Artikel 5 festgesetzten Schwellenwerten liegt, anbelangt, so verpfl
 sich die Mitgliedstaaten, ihre Vergabestellen aufzufordern, die Lieferanten und
 Dienstleistungserbringer der anderen Mitgliedstaaten gemäss den Bestimmungen
 von Artikel 37 Absatz 2 der Konvention zu behandeln. Dieser Grundsatz berührt
-nicht Massnahmen, die durch die Entwicklung des Binnenmarktes142 der Schweiz
+nicht Massnahmen, die durch die Entwicklung des Binnenmarktes141 der Schweiz
 
-142
+141
 
 Diese Ausnahme deckt nur Rechtsmittelverfahren ab, die durch das BG vom 6. Okt. 1995
 über den Binnenmarkt (SR 943.02) für Beschaffungen unterhalb der Schwellenwerte eingeführt worden sind. Das Gesetz behandelt die Entwicklung des Binnenmarkts Schweiz,
 unter Berücksichtigung des bundsstaatlichen Aufbaus der Schweiz.
 
-315
+313
 
 0.632.31
 
@@ -16794,7 +16537,7 @@ Anhangs sicherstellen soll.
 Anlagen vorschlagen.
 3. Der Rat kann Artikel 5 dieses Anhangs und die dazugehörigen Anlagen ändern.
 
-316
+314
 
 0.632.31
 
@@ -16817,7 +16560,7 @@ oder lokalem Recht oder auf Grund von Vereinbarungen, die in Übereinstimmung
 mit diesem Recht stehen, tätig sind.
 Beispiele: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-317
+315
 
 0.632.31
 
@@ -16843,22 +16586,22 @@ erverv av vannfall, bergverk og annen fast eiendom m.v., kap. I, if. kap. V (LOV
 Vassdragsreguleringsloven (LOV 1917-12-14 17) oder Energiloven (LOV 1990-0629 50).
 Schweiz
 Stellen, die Elektrizität fortleiten und verteilen und denen gemäss Bundesgesetz vom
-24. Juni 1902143 betreffend die elektrischen Schwach- und Starkstromanlagen das
+24. Juni 1902142 betreffend die elektrischen Schwach- und Starkstromanlagen das
 Enteignungsrecht erteilt werden kann.
-Stellen, die Elektrizität erzeugen gemäss Bundesgesetz vom 22. Dezember 1916144
+Stellen, die Elektrizität erzeugen gemäss Bundesgesetz vom 22. Dezember 1916143
 über die Nutzbarmachung der Wasserkräfte und Bundesgesetz vom 23. Dezember
-1959145 über die friedliche Verwendung der Atomenergie.
+1959144 über die friedliche Verwendung der Atomenergie.
 Beispiele: CKW, ATEL, EGL.
 
+142
 143
 144
-145
 
-318
+316
 
 SR 734.0
 SR 721.80
-[AS 1979 816, 2001 283. AS 2004 4719 Anhang Ziff. I 2]. Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
+SR 732.0
 
 0.632.31
 
@@ -16878,17 +16621,17 @@ Stellen, die Wärme transportieren oder verteilen gemäss Lov om produksjon, omf
 (Energiloven).
 Schweiz
 Stellen, die gestützt auf eine Konzession gemäss Artikel 2 des Rohrleitungsgesetzes
-vom 4. Oktober 1963146 Gas befördern oder verteilen.
+vom 4. Oktober 1963145 Gas befördern oder verteilen.
 Stellen, die gestützt auf eine kantonale Konzession Fernwärme befördern oder
 verteilen.
 Beispiele: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-146
+145
 
 SR 746.1
 
-319
+317
 
 0.632.31
 
@@ -16905,14 +16648,14 @@ Norwegen
 Stellen gemäss Lov om petroleumsvirksomhet (LOV 1996-11-29 72) (Erdölgesetz)
 und Vorschriften gemäss dem Erdölgesetz oder Lov om undersøkelse etter og utvinning av petroleum i grunnen under norsk landområde (LOV 1973-05-04 21).
 Schweiz
-Stellen, die gestützt auf das Interkantonale Konkordat vom 24. September 1955147
+Stellen, die gestützt auf das Interkantonale Konkordat vom 24. September 1955146
 betreffend die Schürfung und Ausbeutung von Erdöl zwischen den Kantonen Zürich,
 Schwyz, Glarus, Zug, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Aargau und Thurgau Öl und Gas gewinnen.
 Beispiel: Seag AG.
 
-147
+146
 
-320
+318
 
 SR 931.1
 
@@ -16933,7 +16676,7 @@ Norwegen
 Schweiz
 –
 
-321
+319
 
 0.632.31
 
@@ -16952,13 +16695,13 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 (Jernbaneloven).
 Schweiz
 Schweizerische Bundesbahnen (SBB)
-Stellen im Sinn von Artikel 1 Absatz 2 und Artikel 2 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957148 (EBG), soweit sie öffentliche Transportdienstleistungen auf normalspurigen Bahnen und Schmalspurbahnen anbieten.149
+Stellen im Sinn von Artikel 1 Absatz 2 und Artikel 2 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957147 (EBG), soweit sie öffentliche Transportdienstleistungen auf normalspurigen Bahnen und Schmalspurbahnen anbieten.148
 Beispiele: BLS, MthB, chemin de fer du Jura, RhB, FO, TPF.
 
+147
 148
-149
 
-322
+320
 
 SR 742.101
 Ausgenommen sind Finanzbeteiligungen und Beteiligungen an Unternehmen, die nicht
@@ -16984,25 +16727,25 @@ Norwegen
 NSB BA und Stellen, die Landtransporte tätigen auf Grund von Lov om anlegg og
 drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-0611 100) (Jernbaneloven).
 Schweiz
-Stellen, die Strassenbahnen gemäss Artikel 2 Absatz 1 Eisenbahngesetz vom 20. Dezember 1957150 (EBG) betreiben.
-Stellen, die öffentliche Verkehrsleistungen gemäss Artikel 4 Absatz 1 des Bundesgesetzes vom 29. März 1950151 über die Trolleybusunternehmungen bereitstellen.
+Stellen, die Strassenbahnen gemäss Artikel 2 Absatz 1 Eisenbahngesetz vom 20. Dezember 1957149 (EBG) betreiben.
+Stellen, die öffentliche Verkehrsleistungen gemäss Artikel 4 Absatz 1 des Bundesgesetzes vom 29. März 1950150 über die Trolleybusunternehmungen bereitstellen.
 Stellen, die gewerbsmässig mit regelmässigen Fahrten nach Fahrplan Reisende
 befördern auf Grund einer Konzession gemäss Artikel 4 des Bundesgesetzes vom
-18. Juni 1993152 über die Personenbeförderung und die Zulassung als Strassentransportunterneh-mung, wenn für deren Linien eine Erschliessungsfunktion nach Artikel
-5 Absatz 3 der Verordnung vom 18. Dezember 1995153 über Abgeltungen, Darlehen
+18. Juni 1993151 über die Personenbeförderung und die Zulassung als Strassentransportunterneh-mung, wenn für deren Linien eine Erschliessungsfunktion nach Artikel
+5 Absatz 3 der Verordnung vom 18. Dezember 1995152 über Abgeltungen, Darlehen
 und Finanzhilfen nach Eisenbahngesetz gegeben ist.
 
+149
 150
 151
 152
-153
 
 SR 742.101
 SR 744.21
 SR 744.10
 SR 742.101.1
 
-323
+321
 
 0.632.31
 
@@ -17018,12 +16761,12 @@ Liechtenstein
 Norwegen
 Flughäfen gemäss Luftfartsloven (LOV 1993-06-11 101).
 Schweiz
-Stellen, die auf Grund einer Konzession gemäss Artikel 37 Absatz 1 des Bundesgesetzes vom 21. Dezember 1948154 über die Luftfahrt Flughäfen betreiben.
+Stellen, die auf Grund einer Konzession gemäss Artikel 37 Absatz 1 des Bundesgesetzes vom 21. Dezember 1948153 über die Luftfahrt Flughäfen betreiben.
 Beispiele: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-154
+153
 
-324
+322
 
 SR 748.0
 
@@ -17045,7 +16788,7 @@ Stellen gemäss Havneloven (LOV 1984-06-08 51).
 Schweiz
 –
 
-325
+323
 
 0.632.31
 
@@ -17063,7 +16806,7 @@ Codes der CPC
 
 Instandhaltung und Reparatur
 6112, 6122, 633, 886
-Landverkehr155 einschliesslich Geldtransport
+Landverkehr154 einschliesslich Geldtransport
 712 (ohne 71235) 7512,
 und Kurierdienste,
 87304
@@ -17075,19 +16818,19 @@ Postbeförderung im Landverkehr
 71235, 7321
 (ohne Eisenbahnverkehr) sowie Luftpostbeförderung
 Fernmeldewesen
-752156
+752155
 Finanzdienstleistungen:
 ex 81
 a) Versicherungsleistungen
 812, 814
-b) Bankleistungen und Wertpapiergeschäfte157
+b) Bankleistungen und Wertpapiergeschäfte156
 Datenverarbeitung und verbundene Dienstleistungen
 84
 Buchführung und Buchprüfung
 862
 Markt- und Meinungsforschung
 864
-Unternehmensberatung und verbundene Dienstleistungen 865, 866158
+Unternehmensberatung und verbundene Dienstleistungen 865, 866157
 Dienstleistungen von Architektur- und Ingenieurbüros; 867
 Stadt- und Landschaftsplanung; zugehörige wissenschaftliche und technische Beratung;
 technische Versuche und Analysen
@@ -17101,18 +16844,18 @@ vertraglicher Grundlage
 Abwasser- und Abfallbeseitigung sowie sonstige Ent94
 sorgung
 
+154
 155
 156
-157
 
 Ohne Eisenbahnverkehr.
 Ohne Fernsprech-, Telex-, Sprechfunk-, Funkruf- und Satellitenkommunikationsdienste.
 Ohne Verträge über Finanzdienstleistungen im Zusammenhang mit Ausgabe, Ankauf,
 Verkauf und Übertragung von Wertpapieren oder anderen Finanzinstrumenten sowie
 Dienstleistungen der Zentralbanken.
-158 Ohne Schiedsgerichts- und Schlichtungsleistungen.
+157 Ohne Schiedsgerichts- und Schlichtungsleistungen.
 
-326
+324
 
 EFTA-Übereink.
 
@@ -17121,15 +16864,15 @@ EFTA-Übereink.
 Die im Rahmen dieses Anhangs von den Mitgliedstaaten im Dienstleistungsbereich
 eingegangenen Verpflichtungen beschränken sich auf die anfänglichen Verpflichtungen, spezifiziert in den Verpflichtungslisten vom 15. April 1994, die von den
 Mitgliedstaaten im Rahmen des allgemeinen Abkommens über den Handel mit
-Dienstleistungen (GATS)159 unterbreitet worden sind.
+Dienstleistungen (GATS)158 unterbreitet worden sind.
 Dieser Anhang gilt nicht für:
 
+158
 159
-160
 
 1.
 
-die Vergabe von öffentlichen Dienstleistungsaufträgen an eine Stelle, die ihrerseits öffentlicher Auftraggeber im Sinne dieses Abkommens und der Anhänge 1, 2 oder 3 des GPA160 ist und diese Aufträge auf Grund eines ausschliesslichen Rechts erhält, das sie gemäss veröffentlichter Rechts- oder
+die Vergabe von öffentlichen Dienstleistungsaufträgen an eine Stelle, die ihrerseits öffentlicher Auftraggeber im Sinne dieses Abkommens und der Anhänge 1, 2 oder 3 des GPA159 ist und diese Aufträge auf Grund eines ausschliesslichen Rechts erhält, das sie gemäss veröffentlichter Rechts- oder
 Verwaltungsvorschriften innehat;
 
 2.
@@ -17159,7 +16902,7 @@ Programmelementen durch Sendeanstalten sowie Verträge über Sendezeiten.
 SR 0.632.20 Anhang 1B
 SR 0.632.231.422
 
-327
+325
 
 0.632.31
 
@@ -17191,11 +16934,11 @@ Sonstige Bauleistungen
 Die im Rahmen dieses Anhangs von den Mitgliedstaaten in den Bauleistungen
 eingegangenen Verpflichtungen beschränken sich auf die anfänglichen Verpflichtungen, spezifiziert in den Verpflichtungslisten vom 15. April 1994, die von den
 Mitgliedstaaten im Rahmen des Allgemeinen Abkommens über den Handel mit
-Dienstleistungen (GATS)161 unterbreitet worden sind.
+Dienstleistungen (GATS)160 unterbreitet worden sind.
 
-161
+160
 
-328
+326
 
 SR 0.632.20 Anhang 1B
 
@@ -17209,15 +16952,15 @@ Von den Mitgliedstaaten notifizierte Massnahmen
 Von der Schweiz notifizierte Massnahmen:
 –
 
-162
+161
 
 Die Rechtsmittel gemäss Artikel 9 des Anhangs, die auf der Grundlage des
-Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995162 in den Kantonen und Gemeinden für Aufträge unterhalb der Schwellenwerte eingeführt
+Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995161 in den Kantonen und Gemeinden für Aufträge unterhalb der Schwellenwerte eingeführt
 wurden.
 
 SR 943.02
 
-329
+327
 
 0.632.31
 
@@ -17253,7 +16996,7 @@ Die Bestimmungen des Anhangs finden keine Anwendung auf Verträge oder Wettbewer
 Tätigkeiten gemäss Artikel 2 des Anhangs oder zu deren Ausübung ausserhalb jedes
 Mitgliedstaates vergeben, falls kein Netz oder das geografische Gebiet des entsprechenden Mitgliedstaates nicht benützt wird.
 
-330
+328
 
 EFTA-Übereink.
 
@@ -17288,7 +17031,7 @@ Besondere Bedeutung für Anbieter im Bereich des Schienenverkehrs
 Die Bestimmungen dieses Anhangs sind nicht anwendbar auf Verträge von Beschaffungsstellen, die eine Tätigkeit gemäss Artikel 2(a) des Anhangs ausüben, falls der
 Vertrag die Refinanzierung mittels «sale and lease back» eines gemäss den Bestimmungen dieses Abkommens vergebenen Lieferauftrages zum Gegenstand hat.
 
-331
+329
 
 0.632.31
 
@@ -17297,7 +17040,7 @@ Zollbehandlung EFTA
 Anhang R – Anlage 14
 
 Beschaffungs- und Beschwerdeverfahren
-Die folgenden Bestimmungen des GPA163 sind auf den Anhang anwendbar:
+Die folgenden Bestimmungen des GPA162 sind auf den Anhang anwendbar:
 Art. II
 Auftragsbewertung
 Art. III
@@ -17336,9 +17079,9 @@ Art. XXIII
 Ausnahmebestimmungen zum Übereinkommen
 Art. XXIV(6)(a & b) Schlussbestimmungen (Berichtigungen oder Änderungen)
 
-163
+162
 
-332
+330
 
 SR 0.632.231.422
 
@@ -17351,18 +17094,18 @@ Organe, Ausschüsse und andere Gremien,
 die den Rat unterstützen
 (Artikel 43 Absatz 3 des Übereinkommens)
 Ausschüsse
-1. Ausschuss der Handelssachverständigen164
-2. Ausschuss für technische Handelshemmnisse165
-3. Ausschuss für Ursprungsbezeichnung und Zollsachverständige166
-4. Ausschuss für Fischerei und Landwirtschaft167
-5. Ausschuss für Wirtschaftsfragen168
-6. Ausschuss für Wirtschaftliche Entwicklung169
-7. Ausschuss für die Abgeordneten des Parlamentes170
-8. Konsultativer Ausschuss171
-9. Budgetausschuss172
-10. Rechnungsprüfungsausschuss173
-11. Lenkungsausschuss für den portugiesischen Fonds174
-12. Ausschuss für Drittlandbeziehungen175
+1. Ausschuss der Handelssachverständigen163
+2. Ausschuss für technische Handelshemmnisse164
+3. Ausschuss für Ursprungsbezeichnung und Zollsachverständige165
+4. Ausschuss für Fischerei und Landwirtschaft166
+5. Ausschuss für Wirtschaftsfragen167
+6. Ausschuss für Wirtschaftliche Entwicklung168
+7. Ausschuss für die Abgeordneten des Parlamentes169
+8. Konsultativer Ausschuss170
+9. Budgetausschuss171
+10. Rechnungsprüfungsausschuss172
+11. Lenkungsausschuss für den portugiesischen Fonds173
+12. Ausschuss für Drittlandbeziehungen174
 13. Saatgutausschuss (Anhang E)
 14. Ausschuss für ökologischer Landbau (Anhang F)
 15. Unter Annex I geschaffener Ausschuss
@@ -17371,6 +17114,7 @@ Ausschüsse
 18. Ausschuss für Luftverkehr (Anhang Q)
 19. Ausschuss für öffentliches Beschaffungswesen (Anhang R)
 
+163
 164
 165
 166
@@ -17382,7 +17126,6 @@ Ausschüsse
 172
 173
 174
-175
 
 Ratsentscheid Nr. 18/60, ergänzt durch die Ratsentscheide Nr. 9/47 und 11/84.
 Ratsentscheid Nr. 10/84, ergänzt durch die Ratsentscheide Nr. 8/88 und 4/94.
@@ -17398,22 +17141,23 @@ EFTA/C.SR 14/92 (EFTA/EEA 46/92 Abs. 14) und Ratsentscheid Nr. 6/98.
 Ratsentscheid Nr. 4/76.
 Ratsentscheid Nr. 2/96.
 
-333
+331
 
 0.632.31
 
 Zollbehandlung EFTA
 
 Expertengruppen
-1. Gruppe der Rechtssachverständigen176
+1. Gruppe der Rechtssachverständigen175
 2. Gruppe von Sachverständigen zu den Themen Staatshilfen, Wettbewerb und
-Anti-Dumping177 178
-3. Gruppe von Sachverständigen über Preiskompensationen179
-4. Gruppe von Sachverständigen über öffentliches Beschaffungswesen180
+Anti-Dumping176 177
+3. Gruppe von Sachverständigen über Preiskompensationen178
+4. Gruppe von Sachverständigen über öffentliches Beschaffungswesen179
 5. Gruppe von Sachverständigen zu den Themen Dienstleistungen, Unternehmen
-und Kapitalverkehr181 182
-6. Gruppe von Sachverständigen über geistiges Eigentum183
+und Kapitalverkehr180 181
+6. Gruppe von Sachverständigen über geistiges Eigentum182
 
+175
 176
 177
 178
@@ -17421,9 +17165,8 @@ und Kapitalverkehr181 182
 180
 181
 182
-183
 
-334
+332
 
 Ratsentscheid Nr. 6/87.
 Ratsentscheid Nr. 6/96.
@@ -17472,24 +17215,24 @@ allen Anhörungen beizuwohnen und mündliche Eingaben vorzunehmen.
 9. Sechs Monate nach Ernennung des Präsidenten des Schiedsgerichts muss der
 Schiedsspruch vorliegen. Mit Zustimmung der Streitparteien kann diese Frist um
 höchstens drei Monate verlängert werden.
-10. Die Ausgaben des Schiedsgerichts inklusive die Entschädigung seiner Mitglieder
-werden von den Streitparteien zu gleichen Teilen getragen. An die Mitglieder eines
-unter diesen Artikeln eingesetzten Schiedsgerichtes ausgerichtete Honorare und
-335
+10. Die Ausgaben des Schiedsgerichts inklusive die Entschädigung seiner Mitglieder werden von den Streitparteien zu gleichen Teilen getragen. An die Mitglieder
+eines unter diesen Artikeln eingesetzten Schiedsgerichtes ausgerichtete Honorare
+333
 
 0.632.31
 
 Zollbehandlung EFTA
 
-Spesen werden gemäss den im Zeitpunkt der Einsetzung des Schiedsgerichtes massgebenden Tabellen des Rates geregelt.
+und Spesen werden gemäss den im Zeitpunkt der Einsetzung des Schiedsgerichtes
+massgebenden Tabellen des Rates geregelt.
 Art. 2
 
 Umsetzung des Schiedsspruchs
 
 1. Bei Erhalt des Schiedsspruchs einigen sich die Streitparteien über dessen Umsetzung. Diese entspricht, falls nicht einvernehmlich anders vereinbart, den Erwägungen und Empfehlungen des Schiedsgerichts. Die Streitparteien unterrichten die
 anderen Mitgliedstaaten über jede Lösung der Streitsache.
-2. Wenn immer möglich hat diese Lösung aus Nicht-Umsetzung oder Rückzug einer
-mit diesem Übereinkommen nicht vereinbaren Massnahme oder, falls undurchführbar, aus einer Entschädigung zu bestehen.
+2. Wenn immer möglich hat diese Lösung aus Nicht-Umsetzung oder Rückzug
+einer mit diesem Übereinkommen nicht vereinbaren Massnahme oder, falls undurchführbar, aus einer Entschädigung zu bestehen.
 3. Differenzen betreffend Vorhandensein oder Vereinbarkeit einer Massnahme zur
 Umsetzung des Schiedsspruchs mit den Empfehlungen des Schiedsgerichts müssen
 vom selben Schiedsgericht beurteilt werden, bevor eine Entschädigung beantragt
@@ -17519,7 +17262,7 @@ gemäss Absatz 1 von gleichem Umfang sind.
 Ersuchen um Schiedsgerichtsbarkeit gemäss Absatz 2 oder innerhalb einer von den
 Streitparteien vereinbarten Frist bekannt.
 
-336
+334
 
 EFTA-Übereink.
 
@@ -17565,7 +17308,7 @@ Anhang H des Übereinkommens – Notifikationsverfahren für
 Entwürfe von technischen Vorschriften und Vorschriften betreffend
 Dienste der Informationsgesellschaft
 
-337
+335
 
 0.632.31
 
@@ -17580,7 +17323,7 @@ Anhang XI
 Anhang XII
 Anhang XIII
 
-338
+336
 
 Zollbehandlung EFTA
 
@@ -17709,7 +17452,7 @@ Gegenseitige Anerkennung der Konformitätsbewertungen;
 Gleichzeitige Anwendung des Anhangs I (konsolidierte Fassung) über die
 gegenseitige Anerkennung der Konformitätsbewertungen und des Abkommens über die gegenseitige Anerkennung zwischen der Schweiz und der EG;
 
-339
+337
 
 0.632.31
 5.
@@ -17750,7 +17493,7 @@ Schweiz
 8. März
 12. April
 
-340
+338
 
 In-Kraft-Treten
 
@@ -17784,7 +17527,7 @@ vom 21. Juni 2001 zur Ergänzung des EFTA-Übereinkommens das Übereinkommen
 mit den gemeinsamen Entwicklungen des EWR-Abkommens und der sektoriellen
 Abkommen Schweiz–EG in Übereinstimmung bringen.
 
-341
+339
 
 0.632.31
 
@@ -17801,7 +17544,7 @@ Austausch von Informationen für die Erleichterung der wirksamen Umsetzung von
 Artikel 18 (ex-Artikel 15) des Übereinkommens. Soweit wünschbar kommt es zum
 Abschluss von Kooperationsabkommen.
 
-342
+340
 
 0.632.31
 
@@ -17815,7 +17558,7 @@ von Konformitätsbewertungen in das Übereinkommen aufzunehmen. Sie stimmen
 darin überein, dass die in Artikel 53 und 59 des Übereinkommens (konsolidierte
 Fassung) und Artikel 10 des Anhangs I getroffenen Lösungen das gute Funktionieren der Zusammenarbeit auf diesem Gebiet, einschliesslich derjenigen mit der Europäischen Gemeinschaft, nicht behindern wird. Bei Bedarf werden die Mitgliedstaaten diese Bestimmungen überprüfen.
 
-343
+341
 
 0.632.31
 
@@ -17829,7 +17572,7 @@ Anerkennung zwischen der Schweiz und
 der Europäischen Gemeinschaft
 Es besteht Einigkeit zwischen den Mitgliedstaaten, dass dieser Anhang parallel zum
 Abkommen zwischen der Schweiz und der Europäischen Gemeinschaft über die
-gegenseitige Anerkennung von Konformitätsbewertungen184 angewendet wird.
+gegenseitige Anerkennung von Konformitätsbewertungen183 angewendet wird.
 Die Mitgliedstaaten verpflichten sich, die Anlagen des Anhangs I (konsolidierte
 Fassung) spätestens einen Monat nach dessen Inkrafttreten zu aktualisieren.
 Um allfällige Zweifel zu vermeiden, bestätigen die Mitgliedstaaten, dass Berichte,
@@ -17838,9 +17581,9 @@ Abkommens über die gegenseitige Anerkennung zwischen der Schweiz und der
 Europäischen Gemeinschaft anerkannten Stellen unter diesem Anhang anerkannt
 werden.
 
-184
+183
 
-344
+342
 
 SR 0.946.526.81
 
@@ -17862,7 +17605,7 @@ bald als möglich detaillierte Vereinbarungen über die gegenseitige Anerkennung
 amtlichen Überwachung dieser Prüfungen erwogen und die praktischen Modalitäten
 in einem besonderen Kapitel festgelegt werden.
 
-345
+343
 
 0.632.31
 
@@ -17877,7 +17620,7 @@ dass ihre Vereinbarungen im Lichte ihrer Erfahrungen und Bedürfnisse nochmals
 überdacht werden. Die Schweiz wird dem Rat regelmässig entsprechende Statistiken
 und Informationen über die tatsächliche Verwendung solcher Kontingente zukommen lassen.
 
-346
+344
 
 0.632.31
 
@@ -17889,7 +17632,7 @@ Investitionsschutz in Beziehung zu Drittländern
 Die Mitgliedstaaten sind bestrebt, sich auf gemeinsame Leitlinien zu einigen, um die
 Kapitalanlagen ihrer jeweiligen Investoren in Drittstaaten zu schützen.
 
-347
+345
 
 0.632.31
 
@@ -17904,4 +17647,4 @@ Die in den Ziffern 1.2 und 1.3 des Protokolls zur Anlage 2 zu Anhang K des EFTA�
 der Beiträge an die Arbeitslosenversicherung sollen vor Inkrafttreten des Abkommens vom 21. Juni 2001 zur Änderung des Übereinkommens zur Errichtung der
 Europäischen Freihandelsassoziation zwischen den Arbeitsmarktbehörden Norwegens und der Schweiz festgelegt werden.
 
-348
+346
