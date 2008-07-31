@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)"
 short: "KMG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20070501-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 514.51
 
 (Kriegsmaterialgesetz, KMG)
-vom 13. Dezember 1996 (Stand am 1. Mai 2007)
+vom 13. Dezember 1996 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 41 Absätze 2 und 3 sowie 64bis der Bundesverfassung1
@@ -103,8 +103,7 @@ Waffen, Waffensysteme, Munition sowie militärische Sprengmittel;
 b.
 
 Ausrüstungsgegenstände, die spezifisch für den Kampfeinsatz oder für die
-Gefechtsführung konzipiert oder abgeändert worden sind und die in der
-Regel für zivile Zwecke nicht verwendet werden.
+Gefechtsführung konzipiert oder abgeändert worden sind und die in der Regel für zivile Zwecke nicht verwendet werden.
 
 2 Als Kriegsmaterial gelten zudem Einzelteile und Baugruppen, auch teilweise bear-
 
@@ -187,8 +186,7 @@ Wirkungen.
 Ausland begangen werden, wenn:
 a.
 
-sie völkerrechtliche Vereinbarungen verletzen, an welche die Schweiz
-gebunden ist; und
+sie völkerrechtliche Vereinbarungen verletzen, an welche die Schweiz gebunden ist; und
 
 b.
 
@@ -273,8 +271,7 @@ Aufträge des Bundes für Kriegsmaterial der schweizerischen Armee ausführt;
 c.
 
 Hand- und Faustfeuerwaffen gemäss Waffengesetzgebung, deren Bestandteile oder Zubehör oder deren Munition oder Munitionsbestandteile herstellt,
-damit handelt oder diese gewerbsmässig ins Ausland vermittelt und dafür
-eine Waffenhandelsbewilligung nach der Waffengesetzgebung hat;
+damit handelt oder diese gewerbsmässig ins Ausland vermittelt und dafür eine Waffenhandelsbewilligung nach der Waffengesetzgebung hat;
 
 d.
 
@@ -445,11 +442,9 @@ Art. 16b
 
 Geltung
 
-1 Die
+1 Die Handelsbewilligung kann befristet sowie an Bedingungen und Auflagen ge-
 
-Handelsbewilligung kann befristet sowie an Bedingungen und Auflagen
-geknüpft werden.
-
+knüpft werden.
 2 Wenn ausserordentliche Umstände es erfordern, kann die Handelsbewilligung sus-
 
 pendiert oder widerrufen werden.
@@ -529,10 +524,9 @@ Art. 19
 Geltung
 
 1 Die Ein-, Aus- und Durchfuhrbewilligungen sind befristet.
-2 Wenn
+2 Wenn ausserordentliche Umstände es erfordern, können sie suspendiert oder wi-
 
-ausserordentliche Umstände es erfordern, können sie suspendiert oder
-widerrufen werden.
+derrufen werden.
 
 5. Abschnitt:
 Bewilligung für die Übertragung von Immaterialgütern oder die
@@ -645,9 +639,8 @@ Befugnisse der Kontrollorgane
 1 Die Kontrollorgane sind befugt, die Geschäftsräume der auskunftspflichtigen Per-
 
 sonen während der üblichen Arbeitszeit ohne Voranmeldung zu betreten und zu
-besichtigen sowie in die einschlägigen Unterlagen Einsicht zu nehmen. Sie
-beschlagnahmen belastendes Material. Bei Verdacht auf strafbare Handlungen
-bleiben weitergehende Bestimmungen des Verfahrens- und Prozessrechts vorbehalten.
+besichtigen sowie in die einschlägigen Unterlagen Einsicht zu nehmen. Sie beschlagnahmen belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben
+weitergehende Bestimmungen des Verfahrens- und Prozessrechts vorbehalten.
 2 Soweit notwendig können sie bei ihren Kontrollen die Polizeiorgane der Kantone
 
 und der Gemeinden, die Untersuchungsorgane der Zollverwaltung sowie die Bundespolizei beiziehen.
@@ -725,24 +718,20 @@ ohne entsprechende Bewilligung oder entgegen den in einer Bewilligung
 festgesetzten Bedingungen oder Auflagen Kriegsmaterial herstellt, einführt,
 durchführt, ausführt, damit handelt, es vermittelt oder Verträge betreffend
 die Übertragung von Immaterialgütern einschliesslich Know-how, die sich
-auf Kriegsmaterial beziehen, oder die Einräumung von Rechten daran
-abschliesst;
+auf Kriegsmaterial beziehen, oder die Einräumung von Rechten daran abschliesst;
 
 b.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-c.25 Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr
-anmeldet;
+c.25 Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
 d.
 
-an einen anderen als den in der Bewilligung genannten Empfänger oder
-Bestimmungsort Kriegsmaterial liefert, überträgt oder vermittelt;
+an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Kriegsmaterial liefert, überträgt oder vermittelt;
 
 e.
 
-an einen anderen als den in der Bewilligung genannten Empfänger oder
-Bestimmungsort Immaterialgüter, einschliesslich Know-how, überträgt oder
+an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Immaterialgüter, einschliesslich Know-how, überträgt oder
 Rechte daran einräumt;
 
 f.
@@ -849,9 +838,8 @@ Art. 36
 
 a.
 
-die Auskünfte, die Vorlage von Unterlagen oder den Zutritt zu den
-Geschäftsräumen gemäss den Artikeln 27 und 28 Absatz 1 verweigert oder
-in diesem Zusammenhang falsche Angaben macht;
+die Auskünfte, die Vorlage von Unterlagen oder den Zutritt zu den Geschäftsräumen gemäss den Artikeln 27 und 28 Absatz 1 verweigert oder in
+diesem Zusammenhang falsche Angaben macht;
 
 b.
 
@@ -928,9 +916,8 @@ Amtshilfe zwischen schweizerischen und ausländischen Behörden
 
 1 Die für den Vollzug, die Kontrolle, die Deliktsverhütung oder die Strafverfolgung
 
-zuständigen Behörden des Bundes können mit den zuständigen ausländischen
-Behörden sowie internationalen Organisationen oder Gremien zusammenarbeiten
-und die Erhebungen koordinieren, soweit:
+zuständigen Behörden des Bundes können mit den zuständigen ausländischen Behörden sowie internationalen Organisationen oder Gremien zusammenarbeiten und
+die Erhebungen koordinieren, soweit:
 a.
 
 dies zum Vollzug dieses Gesetzes oder entsprechender ausländischer Vorschriften erforderlich ist; und
@@ -940,8 +927,7 @@ b.
 die ausländischen Behörden oder internationalen Organisationen oder Gremien an das Amtsgeheimnis oder eine entsprechende Verschwiegenheitspflicht gebunden sind und in ihrem Bereich Schutz vor Wirtschaftsspionage
 garantieren.
 
-2 Sie können ausländische Behörden sowie internationale Organisationen oder Gremien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren
-Erlangung können sie ihnen Daten bekanntgeben über:
+2 Sie können ausländische Behörden sowie internationale Organisationen oder Gremien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren Erlangung können sie ihnen Daten bekanntgeben über:
 
 a.
 
@@ -973,8 +959,7 @@ b.
 514.51
 
 nur dann in einem gerichtlichen Strafverfahren verwendet werden, wenn sie
-nachträglich nach den Bestimmungen über die internationale Rechtshilfe
-beschafft worden sind.
+nachträglich nach den Bestimmungen über die internationale Rechtshilfe beschafft worden sind.
 
 4 Sie können die Daten auch internationalen Organisationen oder Gremien unter den
 
@@ -1026,11 +1011,7 @@ Ausrüstung
 
 Übergangsbestimmungen
 
-1 Tätigkeiten, die nach der bisherigen Kriegsmaterialgesetzgebung keine Bewilli-
-
-gung benötigten und die vor dem Inkrafttreten dieses Gesetzes vertraglich vereinbart
-wurden, bedürfen nach seinem Inkrafttreten während einer Übergangsfrist von fünf
-Jahren keiner Bewilligung nach diesem Gesetz. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes vom 25. Juni 198234 über aussenwirtschaftliche Massnahmen.
+1 ...34
 2 Verträge über die Übertragung von Immaterialgütern, einschliesslich Know-how,
 
 oder der Einräumung von Rechten daran, die vor dem Inkrafttreten dieses Gesetzes
@@ -1054,5 +1035,6 @@ Datum des Inkrafttretens: 1. April 199835
 
 16
 
-SR 946.201
+Aufgehoben durch Ziff. II 23 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 25. Febr. 1998 (AS 1998 806)
