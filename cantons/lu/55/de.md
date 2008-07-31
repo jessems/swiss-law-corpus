@@ -1,49 +1,76 @@
 ---
 jurisdiction: "LU"
 number: "55"
-title: "Dekret betreffend die Abänderung der Amtseide"
+title: "Verordnung über die Eides- und Gelübdeformel"
 lang: "de"
-version: "1920-03-16"
-source: "https://www.lexfind.ch/tolv/52297/de"
+version: "2008-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/55/versions/2651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9847"
-format: "pdf"
+format: "lexwork"
 ---
 
-Dekret
-betreffend die Abänderung der Amtseide
-vom 16. März 1920 *
-Der Grosse Rat des Kantons Luzern,
-nach Kenntnisnahme von einer Botschaft des Regierungsrates vom 17. Dezember 1919 1,
-auf Bericht und Antrag einer niedergesetzten Kommission,
+55
+
+Verordnung<br>über die Eides- und Gelübdeformel
+
+vom 28.04.2008 (Stand 01.08.2008)
+
+Der Kantonsrat des Kantons Luzern,
+
+gestützt auf § 11 Absatz 2 des Kantonsratsgesetzes vom 28. Juni 1976[^1] und auf § 8 Absatz 2 des Beurkundungsgesetzes vom 18. September 1973[^2],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 27. November 2007[^3],
 
 beschliesst:
 
-1. Sämtliche im Organisationsgesetze 2 und im Dekrete über die Abänderung der Amtseide vom 16. April 1848
-3 enthaltenen Amtseide seien in ihrer gegenwärtigen Fassung aufgehoben und durch folgende, für die
+###### § 1 Zweck
 
-Mitglieder aller Behörden und alle Beamten einheitliche Formel ersetzt:
-«Ich schwöre, die Rechte und Freiheiten des Volkes und der Bürger zu achten, die Verfassung und verfassungsmässigen Gesetze streng zu
-befolgen und die Pflichten meines Amtes getreu und gewissenhaft zu erfüllen, so wahr mir Gott helfe.»
-2. Diejenigen, welche statt des Eides ein Gelübde ablegen wollen, haben dies in folgender Form zu tun:
-«Ich gelobe, die Rechte und Freiheiten des Volkes und der Bürger zu achten, die Verfassung und verfassungsmässigen Gesetze streng zu
-befolgen und die Pflichten meines Amtes getreu und gewissenhaft zu erfüllen.»
-3. An Stelle dieses mündlichen Gelübdes kann eine gleichlautende schriftliche Erklärung abgegeben werden.
-4. Die Anwesenden haben der Leistung des Eides oder Gelübdes stehend und entblössten Hauptes beizuwohnen.
-5. Ein Mitglied einer Behörde, welches sich weigert, den vorgeschriebenen Eid oder das Gelübde zu leisten, kann an den Verhandlungen
-dieser Behörde nicht teilnehmen.
-Ein Beamter, welcher sich weigert, den vorgeschriebenen Eid oder das Gelübde zu leisten, kann sein Amt nicht antreten.
-6. Gegenwärtiges Dekret soll dem Regierungsrate zur Bekanntmachung behufs allgemeiner Nachachtung mitgeteilt und urschriftlich ins
-Staatsarchiv niedergelegt werden.
+<sup>1</sup> Die Verordnung regelt die Ablegung des Eides und des Gelübdes.
 
-Luzern, 16. März 1920
+###### § 2 Eid
 
-Namens des Grossen Rates
-Der Präsident: Felber
-Die Sekretäre: Xaver Brunner, Andr. Zimmermann
+<sup>1</sup> Der Vorsprecher oder die Vorsprecherin verliest die folgende Eidesformel:
 
-* G X 300. Dieser Erlass ist durch § 11 des Beamtengesetzes (SRL Nr. 51) und die gestützt darauf erlassene Verordnung über die
-Beeidigung von Behörden und Beamten (SRL Nr. 56) sowie verschiedene weitere Erlasse (SRL Nrn. 30, 31, 43, 50, 150, 225, 260 und
-266) weitgehend überholt.
-1 GR 1919 316
-2 SRL Nr. 20
-3 G I 45
+«Sie schwören, die Rechte und Freiheiten des Volkes zu achten, die Verfassung und die Gesetze zu befolgen und die Pflichten Ihres Amtes gewissenhaft zu erfüllen.»
+
+<sup>2</sup> Wer den Eid ablegt, spricht nach dem Verlesen der Eidesformel mit den erhobenen Schwurfingern der rechten Hand:
+
+«Das alles schwöre ich, so wahr mir Gott helfe.»
+
+###### § 3 Gelübde
+
+<sup>1</sup> Der Vorsprecher oder die Vorsprecherin verliest die folgende Gelübdeformel:
+
+«Sie geloben, die Rechte und Freiheiten des Volkes zu achten, die Verfassung und die Gesetze zu befolgen und die Pflichten Ihres Amtes gewissenhaft zu erfüllen.»
+
+<sup>2</sup> Wer das Gelübde ablegt, spricht nach dem Verlesen der Gelübdeformel:
+
+«Das alles gelobe ich.»
+
+###### § 4 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Dekret betreffend die Abänderung der Amtseide vom 16. März 1920[^4] wird aufgehoben.
+
+###### § 5 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt gleichzeitig mit der Änderung des Grossratsgesetzes vom 28. April 2008[^5] in Kraft. Sie ist zu veröffentlichen.
+
+K 2008 1160 | G 2008 272
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 28.04.2008 | 01.08.2008 | Erstfassung | K 2008 1160 \| G 2008 272 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.04.2008 | 01.08.2008 | Erlass | Erstfassung | K 2008 1160 \| G 2008 272 |
+
+[^1]: SRL Nr. 30
+[^2]: SRL Nr. 255
+[^3]: KR 2008 132
+[^4]: G X 300 (SRL Nr. 55)
+[^5]: Diese Änderung trat am 1. August 2008 in Kraft (G 2008 256).
