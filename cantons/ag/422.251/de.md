@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.251"
 title: "Verordnung über die Berufsmaturität an Berufsmittelschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/4855/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/4856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1333"
 format: "pdf"
 ---
@@ -30,11 +30,11 @@ I.
 § 1
 1
 In das erste Semester einer lehrbegleitenden Berufsmittelschule wird Lehrbegleitende
-prüfungsfrei aufgenommen, wer an der Abschlussprüfung der aargaui- Berufsmittelschulen
-schen Bezirksschule eine Abschlussnote von mindestens 4,4 erreicht hat
-oder über einen gleichwertigen Schulabschluss verfügt.
-2
-Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung gemäss §§ 5 ff. zu bestehen.
+definitiv aufgenommen, wer an der Abschlussprüfung der aargauischen Berufsmittelschulen
+Bezirksschule die Übertrittberechtigung erlangt hat oder über einen
+gleichwertigen Schulabschluss verfügt. Mit einer Probezeit von einem
+Semester wird aufgenommen, wer im Zeugnis für das erste Semester der
+4. Klasse der Bezirksschule in denjenigen Fächern, die bei der Abschlussprüfung den Erfahrungsteil bilden, einen Notendurchschnitt von
 
 1) SAR 422.200
 2) SR 412.103.1
@@ -45,21 +45,23 @@ Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung g
 
 V Berufsmaturität BMS
 
+mindestens 4,4 erzielt hat. Die Zeugnisnoten in den Fächern Musik und
+Zeichnen werden dabei zu einer Note zusammengefasst. 1)
+2
+Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung gemäss §§ 5 ff. zu bestehen.
+
 Lehrgänge für
 gelernte
 Berufsleute
 (BM II)
 
-1
-
 Laufende
 Lehrgänge
-
-1
 
 Aufnahmeentscheid
 
 § 2
+1
 In das erste Semester eines Lehrgangs für gelernte Berufsleute wird
 aufgenommen, wer eine Aufnahmeprüfung gemäss den §§ 5 ff. bestanden
 hat und über ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetzgebung des Bunds oder einen gleichwertigen Ausbildungsabschluss verfügt.
@@ -81,24 +83,29 @@ Voraussetzung für die Aufnahme in einen laufenden Berufsmaturitätslehrgang ist
 Soweit der Nachweis nicht mit Studienleistungen an einer Berufsmaturitätsschule gleicher Richtung erbracht wird, kann die Schulleitung eine
 Aufnahmeprüfung anordnen. Inhalt und Umfang richten sich nach den
 Besonderheiten des Einzelfalls.
+1
+
 § 4
 Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
 
-1.2. Aufnahmeprüfung
+1) Fassung
 
-Leitung der
-Aufnahmeprüfun
-g
+gemäss Ziff. II./2. der Verordnung über die Mittelschulen
+(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
+(AGS 2008 S. 100).
 
 2
-
-§ 5
-Die Aufnahmeprüfung steht unter der Leitung der Abteilung Berufsbildung und Mittelschule.
 
 422.251
 
 V Berufsmaturität BMS
 
+1.2. Aufnahmeprüfung
+§ 5
+Die Aufnahmeprüfung steht unter der Leitung der Abteilung Berufsbil- Leitung der
+Aufnahmeprüfun
+dung und Mittelschule.
+g
 § 6
 Die Prüfungsaufgaben für die lehrbegleitenden Berufsmittelschulen wer- Ausarbeitung
 den durch die Berufsbildungskommission ausgearbeitet und der Abteilung der Aufgaben
@@ -167,21 +174,15 @@ Schriftlich
 70 Minuten
 60 Minuten
 
-§ 9
-1
-Die Aufnahmeprüfung ist bestanden, wenn in den geprüften Fächern ein Bestehensnormen
-Notendurchschnitt von mindestens 4 erreicht wird und nicht mehr als eine
-Prüfungsnote unter 4 liegt.
-2
-Die Noten werden auf halbe Noten gerundet.
-3
-Die Fächer Französisch und Englisch werden einfach, die übrigen
-Fächer doppelt gewichtet.
 3
 
 422.251
 
 V Berufsmaturität BMS
+
+Bestehensnormen
+
+1
 
 Gültigkeit
 
@@ -189,18 +190,28 @@ Gültigkeit
 Eine bestandene Aufnahmeprüfung berechtigt zum Eintritt auf Beginn
 eines der beiden auf die Aufnahmeprüfung folgenden Schuljahrs.
 
+§ 9
+Die Aufnahmeprüfung ist bestanden, wenn in den geprüften Fächern ein
+Notendurchschnitt von mindestens 4 erreicht wird und nicht mehr als eine
+Prüfungsnote unter 4 liegt. Die Prüfungsnoten von Französisch und Englisch werden zu einer Note verrechnet. 1)
+2
+Die Noten werden auf halbe Noten gerundet.
+3
+Die Fächer Französisch und Englisch werden einfach, die übrigen
+Fächer doppelt gewichtet.
+
 2. Unterricht und Promotion
-§ 11
-Grundlagenfächer Folgende Sprachen sind Grundlagenfächer für sämtliche AusbildungsSprachen
-richtungen:
-a) Deutsch (erste Landessprache),
-b) Französisch (zweite Landessprache),
-c) Englisch (dritte Sprache).
+
+Grundlagenfächer
+Sprachen
 
 Dispensationen
 
-Promotionsentscheid
-
+§ 11
+Folgende Sprachen sind Grundlagenfächer für sämtliche Ausbildungsrichtungen:
+a) Deutsch (erste Landessprache),
+b) Französisch (zweite Landessprache),
+c) Englisch (dritte Sprache).
 § 12
 1
 Wer in einem Fach über die Kenntnisse gemäss Rahmenlehrplan des
@@ -208,25 +219,17 @@ Bunds verfügt, wird in lehrbegleitenden Berufsmittelschulen auf Gesuch
 hin von der Schulleitung vom Unterricht in diesem Fach dispensiert.
 2
 Wer in den Grundlagenfächern Französisch und Englisch über ein externes Sprachdiplom gemäss der jeweils aktuellen Evaluationstabelle der
-Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission 1)
+Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission 2)
 verfügt, wird in den Lehrgängen für gelernte Berufsleute auf Gesuch hin
 von der Schulleitung vom Unterricht, von den Prüfungen und vom
 Berufsmaturitätsabschluss dispensiert. Im Notenausweis wird der Vermerk «dispensiert» eingetragen.
-§ 13
-Die Schulleitung entscheidet über die Promotion.
 
-3. Berufsmaturitätsabschluss
-3.1. Allgemeine Bestimmungen
+1) Fassung
 
-Leitung und
-Durchführung
-
-§ 14
-1
-Das Qualifikationsverfahren steht unter der Leitung der Abteilung
-Berufsbildung und Mittelschule.
-1) Die Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission kann
-
+gemäss Ziff. II./2. der Verordnung über die Mittelschulen
+(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
+(AGS 2008 S. 100).
+2) Die Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission kann
 bei der Abteilung Berufsbildung und Mittelschule des Departements Bildung,
 Kultur und Sport bezogen werden.
 
@@ -236,10 +239,21 @@ Kultur und Sport bezogen werden.
 
 V Berufsmaturität BMS
 
+§ 13
+Die Schulleitung entscheidet über die Promotion.
+
+Promotionsentscheid
+
+3. Berufsmaturitätsabschluss
+3.1. Allgemeine Bestimmungen
+§ 14
+1
+Das Qualifikationsverfahren steht unter der Leitung der Abteilung Leitung und
+Durchführung
+Berufsbildung und Mittelschule.
 2
 Für die Durchführung des Qualifikationsverfahrens ist die Schulleitung
 zuständig.
-
 § 15
 1
 Die Abteilung Berufsbildung und Mittelschule kann zur Qualitätssiche- Expertinnen
@@ -267,17 +281,14 @@ teilnehmen.
 Der Notenkonvent stellt der Abteilung Berufsbildung und Mittelschule
 Antrag auf Erteilung oder Verweigerung des Berufsmaturitätsausweises.
 Er entscheidet mit einfachem Mehr.
-§ 18
-Die Abteilung Berufsbildung und Mittelschule entscheidet über Erteilung Qualifikationsentscheid
-oder Verweigerung des Berufsmaturitätsausweises.
-§ 19
-Wer zur Vorbereitung der Prüfungswiederholung den ordentlichen PrüfungsBerufsmaturitätsunterricht nicht mehr besucht, hat sich bis spätestens wiederholung
-sechs Monate vor Prüfungsbeginn bei der Schule zur Wiederholungsprüfung anzumelden. Wer sich verspätet anmeldet, kann die Prüfung am
-darauf folgenden Prüfungstermin ablegen.
 
 5
 
 422.251
+
+Qualifikationsentscheid
+
+Prüfungswiederholung
 
 Aktenaufbewahrung
 
@@ -285,6 +296,14 @@ Subsidiäres Recht
 
 V Berufsmaturität BMS
 
+§ 18
+Die Abteilung Berufsbildung und Mittelschule entscheidet über Erteilung
+oder Verweigerung des Berufsmaturitätsausweises.
+§ 19
+Wer zur Vorbereitung der Prüfungswiederholung den ordentlichen
+Berufsmaturitätsunterricht nicht mehr besucht, hat sich bis spätestens
+sechs Monate vor Prüfungsbeginn bei der Schule zur Wiederholungsprüfung anzumelden. Wer sich verspätet anmeldet, kann die Prüfung am
+darauf folgenden Prüfungstermin ablegen.
 § 20
 Die Schulen haben die schriftlichen Prüfungsarbeiten sowie die Prüfungsprotokolle während der Schulzeit und mindestens eines weiteren Jahrs
 oder bis zur rechtskräftigen Erledigung eines Rechtsmittelverfahrens
@@ -419,8 +438,6 @@ Physik/Chemie
 3
 
 120 Minuten
-
-120 Minuten
 20 Minuten
 
 120 Minuten
@@ -443,6 +460,9 @@ Schwerpunktfach
 Physik
 oder
 Chemie
+4
+
+120 Minuten
 
 Schriftlich
 Mündlich
@@ -479,23 +499,24 @@ Schriftlich
 15 Minuten
 240 Minuten
 
-Die Schulleitung bestimmt Form und Dauer der Prüfung der Ergänzungsfächer.
+… 1)
 
-4
+1) Aufgehoben
 
-Mündliche
-Prüfungen
+durch Ziff. II./2. der Verordnung über die Mittelschulen
+(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
+(AGS 2008 S. 101).
 
 8
-
-§ 25
-Mündliche Prüfungen können in Gruppen durchgeführt werden. Die
-Prüfungszeit ist angemessen zu verlängern.
 
 V Berufsmaturität BMS
 
 422.251
 
+§ 25
+Mündliche Prüfungen können in Gruppen durchgeführt werden. Die Mündliche
+Prüfungen
+Prüfungszeit ist angemessen zu verlängern.
 § 26
 Eine allfällige vorzeitige Abschlussprüfung in einzelnen Fächern findet Vorzeitige
 jeweils im letzten Semester statt, in welchem das entsprechende Fach Prüfung
