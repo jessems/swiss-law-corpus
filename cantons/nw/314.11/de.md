@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66165/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/66166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ Aufnahmeempfehlung der Klassenlehrperson.
 
 2. Leistungsbeurteilung
 
-1 Massgebend für die Aufnahme sind die gemittelten Noten des zweiten Semesters der 5. Klasse der Primarschule und
-des ersten Semesters der 6. Klasse in den Bereichen Deutsch, Mathematik und Fremdsprachen (Französisch und
-Englisch).
+1 Massgebend für die Aufnahme sind die gemittelten Noten der beiden letzten vor dem Aufnahmeentscheid
+ausgestellten Semesterzeugnisse in den Bereichen Deutsch, Mathematik und Fremdsprachen (Französisch und
+Englisch). 15
 2 Der Durchschnitt aus der doppelt gewichteten Mathematiknote und den Noten der anderen beiden Bereiche muss
 folgenden Wert erreichen:
 
@@ -572,8 +572,8 @@ werden.
 
 Öffentlichkeit von Wahlpflichtfächern
 
-Wahlpflichtfächer, die aufgrund der Schülerzahl zustande gekommen sind, können im Rahmen der
-Erwachsenenbildung öffentlich ausgeschrieben werden.
+Wahlpflichtfächer, die aufgrund der Schülerzahl zustande gekommen sind, können im Rahmen der Erwachsenenbildung
+öffentlich ausgeschrieben werden.
 § 44
 
 Instrumental- und Gesangsunterricht
@@ -598,10 +598,12 @@ E.
 § 46
 
 Maturaarbeit
-Grundsatz
+Grundsatz 15
 
-Die Schülerinnen und Schüler verfassen während des 2. Semesters der 5. Klasse und des 1. Semesters der 6. Klasse
-eine Maturaarbeit.
+1 Die Schülerinnen und Schüler verfassen während des 2. Semesters der 5. Klasse und des 1. Semesters der 6.
+Klasse allein oder in einer Gruppe eine eigenständige schriftliche Maturaarbeit.
+2 Die Note der Maturaarbeit ist Bestandteil des Maturitätsabschlusses.
+
 § 47
 
 Repetition
@@ -616,19 +618,18 @@ werden.
 
 § 48
 
-Ausführungsbestimmungen
+Ausführungsbestimmungen 15
 
-Die Schulleitung erlässt die Ausführungsbestimmungen.
+Der Mittelschulrat erlässt die Ausführungsbestimmungen.
 F.
-
-Séjour linguistique et culturel
-
 § 49
 
+Séjour linguistique et culturel
 Grundsatz
 
 1 Der Séjour linguistique et culturel ist ein obligatorischer Aufenthalt in der französischen Schweiz oder der übrigen
 Frankophonie.
+
 2 Er bietet den Schülerinnen und Schülern die Möglichkeit:
 
 1.
@@ -752,10 +753,6 @@ Promotion
 
 Fächer
 
-§ 58
-
-Fächer
-
 1 Folgende Fächer werden für die Promotion berücksichtigt:
 
 1.
@@ -866,18 +863,13 @@ Ausschluss
 
 Wer die Voraussetzungen für die Repetition einer Klasse nicht erfüllt, wird vom weiteren Besuch der Mittelschule
 ausgeschlossen.
-
 V.
-§ 63
 
 LEHRPERSONEN
-Beruflicher Auftrag
 
-1 Der berufliche Auftrag richtet sich nach Art. 22 des Bildungsgesetzes 3 .
-2 Die Lehrpersonen sind verpflichtet, an Lehrerkonferenzen sowie schulinternen Weiterbildungen teilzunehmen und
-sich für die Übernahme von Schulämtern zur Verfügung zu stellen, insbesondere als Klassenlehrperson, als Mitglied in
-einer Kommission oder Arbeitsgruppe wie auch für die Durchführung von Sonderwochen, Sporttagen und anderen
-schulbezogenen Veranstaltungen.
+§ 63
+
+... 14
 
 § 64
 
@@ -898,93 +890,11 @@ Fachberatung
 Hinsicht zu sichern und kontinuierlich weiterzuentwickeln.
 2 Das Verfahren und die Aufgaben der Fachberatung werden im Qualitätskonzept geregelt.
 
-§ 66
-
-Mentorat
-
-1 Das Mentorat bezweckt:
-
-1.
-
-Lehrpersonen ohne Unterrichtserfahrung auf der Gymnasialstufe in den Beruf einzuführen;
-
-2.
-
-neue Lehrpersonen in den Schulbetrieb zu integrieren.
-2 Das Verfahren und die Aufgaben des Mentorats werden im Qualitätskonzept geregelt.
-
-§ 67
-
-Weiterbildung
-1. Zweck
-
-1 Die Weiterbildung ist sowohl Recht als auch Pflicht der Lehrpersonen und bewahrt deren Fähigkeit, den beruflichen
-Auftrag gemäss Art. 22 des Bildungsgesetzes wahrzunehmen.
-2 Ferner dient die Weiterbildung der Lehrpersonen der Entwicklung der Schule im Allgemeinen.
-
-§ 68
-
-2. Umfang
-
-1 Die Weiterbildung umfasst zirka fünf Prozent der Arbeitszeit einer Lehrperson und fällt je nach Angebot in die
-Unterrichtszeit oder in die unterrichtsfreie Zeit.
-2 Die Weiterbildung soll zu etwa gleichen Teilen auf institutionalisierte und nichtinstitutionalisierte Aktivitäten verteilt
-werden.
-3 Jede Lehrperson weist sich gegenüber der Schulleitung periodisch über die Erfüllung der Weiterbildungspflicht aus.
-
-§ 69
-
-3. institutionalisierte Weiterbildung
-
-Die institutionalisierte Weiterbildung umfasst unter anderem:
-1.
-
-berufsbegleitende Kurse;
-
-2.
-
-schulinterne Weiterbildung;
-
-3.
-
-Langzeitweiterbildung, insbesondere Kaderkurse und Zusatzqualifikationen;
-
-4.
-
-Vollzeitweiterbildung, insbesondere Bildungsurlaub;
-
-5.
-
-interkantonalen und internationalen Austausch von Lehrpersonen.
-
-§ 70
-
-4. nichtinstitutionalisierte Weiterbildung
-
-Die nichtinstitutionalisierte Weiterbildung ausserhalb der Unterrichtszeit umfasst die individuelle Auseinandersetzung mit
-fach- und berufsbezogenen Fragen im Rahmen von Konferenzen, Kommissionen, Fachgremien oder Arbeitsgruppen
-und das Studium von Fachliteratur.
-§ 71
-
-5. schulinterne Weiterbildung
-
-Die Schulleitung kann schulinterne Weiterbildungen auch ausserhalb der Unterrichtszeit ansetzen.
-§ 72
-
-6. Vollzeitweiterbildung
-
-1 Die Schulleitung kann eine länger dauernde Vollzeitweiterbildung bewilligen.
-2 Eine solche kann in der Regel frühestens nach zehn Jahren Unterrichtstätigkeit und spätestens fünf Jahre vor
-Erreichen des ordentlichen Pensionierungsalters absolviert werden.
-3 Es besteht kein Anspruch auf eine Vollzeitweiterbildung.
-
-§ 73
-
-7. Kostenübernahme
-
-Die Kostenübernahme richtet sich nach der Weiterbildungsverordnung 7 .
+§ 66 -73
 VI.
 § 74
+
+... 14
 
 LEHRERKONFERENZ
 Aufgaben
@@ -1037,10 +947,10 @@ SCHULÄRZTLICHER DIENST
 Bezeichnung und Aufgabe
 
 1 Die Schulleitung bezeichnet die Schulärztinnen oder Schulärzte.
+
 2 Die Schulärztinnen oder Schulärzte führen unter Beizug der Fachstelle für Gesundheitsförderung und Prävention und
 in Zusammenarbeit mit der Schulleitung und den Lehrpersonen gesundheitsfördernde sowie präventive Massnahmen für
 die Schülerinnen und Schüler durch.
-
 3 Sie beraten die Schulleitung und die Lehrpersonen in allen schulärztlichen Fragen.
 4 Sie werden ihrerseits vom Kantonsarzt beraten.
 
@@ -1118,12 +1028,12 @@ zur periodischen Überprüfung der Schulorganisation und des Schulbetriebs.
 Organisation
 
 Im Konzept werden die Aufgaben und Zuständigkeiten für die Qualitätssicherung und -entwicklung geregelt.
+
 § 86
 
 Dokumentation
 
 1 Die Aktivitäten im Bereich der Qualitätssicherung und -entwicklung werden dokumentiert.
-
 2 Das Konzept regelt den Zugang zu den Dokumenten.
 
 X.
@@ -1241,3 +1151,11 @@ A 1997,995; 2001,1527; 2003, 845
 13
 
 A 2005, 1020
+
+14
+
+Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraft seit 1. August 2008
+
+15
+
+Fassung gemäss Regierungsratsbeschluss vom 8. Juli 2008, A 2008, 1621; in Kraft seit 1. August 2008
