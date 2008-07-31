@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114515/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/114521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -107,10 +107,12 @@ Lebensgrundlagen des Menschen zu übernehmen.
 4 Sie ergänzt die Studiengänge durch ein Angebot an Weiterbildungsveranstaltungen [Fassung vom 8. 9.
 
 2004].
-5 Sie führt anwendungsorientierte Forschungs- und Entwicklungsarbeiten durch. Sie sichert damit die
+5 Sie kann Vorbereitungskurse für ihre Studiengänge anbieten. [Fassung vom 27. 3. 2007]
+6 Sie führt anwendungsorientierte Forschungs- und Entwicklungsarbeiten durch. Sie sichert damit die
 
-Verbindung zu Wissenschaft und Praxis und integriert die Ergebnisse in die Lehre.
-6 Sie erbringt Dienstleistungen für Dritte.
+Verbindung zu Wissenschaft und Praxis und integriert die Ergebnisse in die Lehre. [Die Absätze 6 und 7
+entsprechen den bisherigen Absätzen 5 und 6]
+7 Sie erbringt Dienstleistungen für Dritte. [Die Absätze 6 und 7 entsprechen den bisherigen Absätzen 5 und 6]
 
 Art. 5
 Zusammenarbeit
@@ -159,8 +161,8 @@ Beziehungen zur Öffentlichkeit
 Die Berner Fachhochschule informiert die Öffentlichkeit regelmässig über ihre Tätigkeit.
 Art. 9
 Statut, Leitbild, Reglemente
-1 Die Berner Fachhochschule gibt sich ein Statut und ein Leitbild.
 
+1 Die Berner Fachhochschule gibt sich ein Statut und ein Leitbild.
 2 Sie erlässt die zur Erfüllung ihrer Aufgaben erforderlichen Reglemente.
 
 3. Die Angehörigen der Berner Fachhochschule
@@ -238,6 +240,7 @@ Art. 15
 Unterrichtssprachen
 1 Die Unterrichtssprachen sind Deutsch oder Französisch.
 2 Es können auch Veranstaltungen in anderen Sprachen durchgeführt werden.
+
 3 Das Statut kann weitere Bestimmungen zu den Unterrichtssprachen enthalten.
 
 Art. 16
@@ -299,9 +302,9 @@ entsprechenden Weiterbildung [Fassung vom 8. 9. 2004] verpflichtet.
 3 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 Art. 21
+
 Hochschuldidaktik
 Die Berner Fachhochschule fördert die methodisch-didaktischen Fähigkeiten ihrer in der Lehre tätigen
-
 Dozentinnen und Dozenten.
 Art. 22
 Forschungs- und Bildungsurlaube
@@ -371,8 +374,8 @@ können unter Anrechnung ihrer Vorbildung zugelassen werden.
 4 Der Regierungsrat regelt das Nähere durch Verordnung. Die Berner Fachhochschule regelt die
 
 Zulassung für ihre Weiterbildungsangebote [Fassung vom 8. 9. 2004] .
-Art. 26
 
+Art. 26
 Zulassungsbeschränkung
 1 Der Regierungsrat kann auf Antrag des Schulrates für einzelne Departemente oder für einzelne
 
@@ -562,7 +565,6 @@ l
 ernennt die Rektorin oder den Rektor,
 
 m ernennt die Departementsleiterinnen und -leiter,
-
 n
 
 erlässt die Studien- und Prüfungsreglemente,
@@ -662,7 +664,6 @@ Art. 37
 1 Ständige Kommissionen bestehen für Geschäftsbereiche, die für die Berner Fachhochschule als
 
 Gesamtheit oder für ein Departement von Bedeutung sind, sowie für fächerübergreifende Fragen.
-
 2 Das Statut bezeichnet die ständigen Kommissionen und regelt deren Zusammensetzung und Aufgaben
 
 sowie die Wahl und Amtsdauer der Mitglieder.
@@ -715,6 +716,7 @@ Fachhochschulplanung, Zielportfolio
 2 Sie bestimmt im Rahmen eines Zielportfolios die mittel- und langfristigen Schwerpunkte sowie die
 
 Fachgebiete mit Aus- und Abbaubedarf.
+
 3 Sie erfolgt nach dem Grundsatz der rollenden Planung.
 
 Art. 45
@@ -763,14 +765,19 @@ zu entrichten.
 3 Die Berner Fachhochschule erhebt für ihre Leistungen in der Weiterbildung [Fassung vom 8. 9. 2004]
 
 Kursgebühren. Diese sind grundsätzlich kostendeckend und marktgerecht festzulegen.
-4 Sie erhebt für die öffentlich-rechtlichen Dienstleistungen Gebühren. Diese sind grundsätzlich
+4 Sie erhebt für die Vorbereitungskurse Gebühren. Diese decken höchstens 50 Prozent der gesamten
 
-kostendeckend und marktgerecht festzulegen.
-5 Der Regierungsrat regelt das Nähere durch Verordnung. Er kann die Zuständigkeit zur Genehmigung
+Kosten. [Fassung vom 27. 3. 2007]
+5 Sie erhebt für die öffentlich-rechtlichen Dienstleistungen Gebühren. Diese sind grundsätzlich
 
-der Tarife für die öffentlich-rechtlichen Dienstleistungen der Erziehungsdirektion übertragen.
+kostendeckend und marktgerecht festzulegen. [Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4
+und 5]
+6 Der Regierungsrat regelt das Nähere durch Verordnung. Er kann die Zuständigkeit zur Genehmigung
+
+der Tarife für die öffentlich-rechtlichen Dienstleistungen der Erziehungsdirektion übertragen. [Die Absätze 5
+und 6 entsprechen den bisherigen Absätzen 4 und 5]
+
 Art. 53 [Fassung vom 8. 9. 2004]
-
 Gebühren für soziale und kulturelle Einrichtungen
 1 Die Berner Fachhochschule kann für die sozialen und kulturellen Einrichtungen sowie den Sport jährlich
 
@@ -914,12 +921,12 @@ Berner Fachhochschule.
 Lauterkeit der Wissenschaft verstossen, können vom Studium an der Berner Fachhochschule
 ausgeschlossen werden.
 8. Übergangs- und Schlussbestimmungen
+
 Art. 62
 Kantonalisierung
 1 Die nachfolgenden Bestimmungen gelten für die Kantonalisierung von massgeblich kantonal
 
 subventionierten Bildungsinstitutionen der Berner Fachhochschule mit privater Trägerschaft.
-
 2 Der Regierungsrat führt mit den privaten Trägerschaften der Hochschule für Wirtschaft und Verwaltung
 
 sowie der Hochschule für Sozialarbeit Verhandlungen über eine Kantonalisierung bis spätestens Ende
@@ -979,6 +986,7 @@ Besitzstandsgarantie gewährt.
 3 Die Besitzstandsgarantie gilt so lange, bis die Differenz zwischen dem Maximum der neuen
 
 Gehaltsklasse und dem bisher ausgerichteten Bruttogehalt durch Nichtausrichten des
+
 Teuerungsausgleichs kompensiert ist.
 4 Mitarbeiterinnen und Mitarbeiter von kantonalisierten und zu kantonalisierenden Bildungsinstitutionen
 
@@ -986,7 +994,6 @@ sind den überführten Mitarbeiterinnen und Mitarbeitern gleichgestellt.
 5 Im Zusammenhang mit der Neustrukturierung der Berner Fachhochschule stehende unverschuldete
 
 Stellenverluste werden mit sozialen Massnahmen abgefedert.
-
 Art. 67
 BEJUNE
 1 Bis zum Entscheid über den Beitritt des Kantons Bern zu der in Ausarbeitung begriffenen
@@ -1029,4 +1036,7 @@ BAG 03–114; in Kraft am 1. 1. 2004
 8.9.2004 G
 über die deutschsprachige Pädagogische Hochschule, BAG 05–65 (Art. 81), in Kraft am 1. 9. 2005
 14.12.2004 G
+
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+27.3.2007 G
+Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
