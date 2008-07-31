@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)"
 short: "LPGA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la partie générale du droit des assurances sociales
 830.1
 
 (LPGA)
-du 6 octobre 2000 (Etat le 1er janvier 2008)
+du 6 octobre 2000 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112, al. 1, 114, al. 1, et 117, al. 1, de la Constitution1,
@@ -199,11 +199,11 @@ avoir la qualité de salarié si elle reçoit un salaire correspondant.
 13
 14
 
-Introduit par le ch. 2 de l'annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-Phrase introduite par le ch. 2 de l'annexe à la LF du 6 oct. 2006 (5e révision AI), en
+Phrase introduite par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
@@ -533,10 +533,10 @@ donner les renseignements requis.
 
 8
 
-Introduit par le ch. 2 de l'annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-Introduit par le ch. 2 de l'annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 
 Partie générale du droit des assurances sociales – LF
 
@@ -1310,7 +1310,7 @@ l’assurance-chômage, pour les prestations dont la prise en charge par
 l’assurance-chômage, l’assurance-maladie, l’assurance-accidents ou l’AI est
 contestée;
 
-Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 6 oct. 2006 (5e révision AI),
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI),
 en vigueur depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 
 19
@@ -1458,8 +1458,8 @@ travailleurs de son entreprise.
 personne contre laquelle le recours est formé est couverte par une assurance responsabilité civile obligatoire.36
 36
 
-Introduit par le ch. 2 de l'annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
 
 21
 
@@ -1567,18 +1567,18 @@ tions en cours et aux créances fixées avant son entrée en vigueur. Sur demand
 rentes d’invalidité ou de survivants réduites ou refusées en raison d’une faute de
 l’assuré seront cependant réexaminées et, si nécessaire, fixées à nouveau conformément à l’art. 21, al. 1 et 2, au plus tôt à compter de l’entrée en vigueur de la présente
 loi.
-2 Les cantons doivent adapter leur législation à la présente loi dans un délai de cinq
-
-ans à partir de son entrée en vigueur. Dans l’intervalle, les dispositions cantonales en
-vigueur restent applicables.
+2 ...42
 
 39
 40
 41
+42
 
 RS 311.0
 RS 313.0
 RS 312.0
+Abrogé par le ch. II 38 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 23
 
@@ -1605,10 +1605,10 @@ Référendum et entrée en vigueur
 
 deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
 jour de l’acceptation de la présente loi par le peuple.
-Date de l’entrée en vigueur:42 1er janvier 2003
+Date de l’entrée en vigueur:43 1er janvier 2003
 Art. 83, al. 2: 1er mars 2001
 
-42
+43
 
 24
 
@@ -1618,19 +1618,19 @@ ACF du 11 sept. 2002 (RO 2002 3392).
 
 Partie générale du droit des assurances sociales – LF
 
-Annexe43
+Annexe44
 
 Modification du droit en vigueur
 Les actes législatifs suivants sont modifiés comme suit:
 
-1. Loi du 23 mars 1962 sur les rapports entre les conseils (LREC)44
+1. Loi du 23 mars 1962 sur les rapports entre les conseils (LREC)45
 Préambule
 ...
 Art. 43, al. 3, let. g
 ...
 
 2. Loi fédérale du 20 décembre 1968 sur la procédure administrative
-(PA)45
+(PA)46
 Préambule
 ...
 Art. 1, al. 3, 2e phrase
@@ -1638,10 +1638,10 @@ Art. 1, al. 3, 2e phrase
 Art. 3, let. dbis
 ...
 
-43
 44
-
 45
+
+46
 
 Mise à jour par le ch. I des O de l’Ass. féd. du 21 juin 2002 et de la LF du 21 juin 2002,
 en vigueur depuis le 1er janv. 2003 (RO 2002 3453 3472 3475; FF 2002 763).
@@ -1660,34 +1660,34 @@ RS 172.021. Les modifications mentionnées ci-dessous sont insérées dans ladit
 Assurance sociale
 
 3. Loi fédérale du 18 mars 1983 sur la responsabilité civile en matière
-nucléaire (LRCN)46
+nucléaire (LRCN)47
 Préambule
 ...
 Art. 9, al. 1
 ...
 
-4. Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)47
+4. Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)48
 Préambule
 ...
 Art. 80
 ...
 
-5. Loi fédérale du 21 décembre 1948 sur l’aviation (LA)48
+5. Loi fédérale du 21 décembre 1948 sur l’aviation (LA)49
 Préambule
 ...
 Art. 77, al. 1
 ...
 
-6. Loi fédérale du 6 octobre 1995 sur le service civil (LSC)49
+6. Loi fédérale du 6 octobre 1995 sur le service civil (LSC)50
 Préambule
 ...
 Art. 53, al. 2, let. b
 Abrogée
 
-46
 47
 48
 49
+50
 
 26
 
@@ -1701,7 +1701,7 @@ Partie générale du droit des assurances sociales – LF
 830.1
 
 7. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants (LAVS)50
+survivants (LAVS)51
 Préambule
 ...
 Titre précédant l’art. 1
@@ -1732,7 +1732,7 @@ Art. 20, titre médian et al. 1
 Art. 22bis, al. 2 et 3
 ...
 
-50
+51
 
 RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -1838,7 +1838,7 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
-8. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)51
+8. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)52
 Préambule
 ...
 Titre précédant l’art. 1
@@ -1862,7 +1862,7 @@ Art. 7
 Art. 8, al. 4
 ...
 
-51
+52
 
 RS 831.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -1975,7 +1975,7 @@ Let. e
 ...
 
 9. Loi fédérale du 19 mars 1965 sur les prestations complémentaires
-à l’assurance-vieillesse, survivants et invalidité (LPC)52
+à l’assurance-vieillesse, survivants et invalidité (LPC)53
 Préambule
 ...
 Titre précédant l’art. 1
@@ -1992,12 +1992,13 @@ Art. 3, al. 2
 ...
 Art. 3a, al. 7, let. f
 ...
-Art. 3d, al. 5
-...
 
-52
+53
 
-RS 831.30. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
+1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 701 ch. I 6 3371
+annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
+RO 2007 6055 art. 35]
 
 35
 
@@ -2005,6 +2006,8 @@ RS 831.30. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Assurance sociale
 
+Art. 3d, al. 5
+...
 Art. 6, al. 2 et 3
 ...
 Art. 6a
@@ -2025,13 +2028,11 @@ Art. 15a
 ...
 
 10. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle,
-vieillesse, survivants et invalidité (LPP)53
+vieillesse, survivants et invalidité (LPP)54
 Préambule
 ...
-Art. 34, al. 2
-Abrogé
 
-53
+54
 
 36
 
@@ -2041,10 +2042,12 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 34, al. 2
+Abrogé
 Art. 34a
 ...
 
-11. Loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)54
+11. Loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)55
 Préambule
 ...
 Titre précédant l’art. 1
@@ -2063,16 +2066,16 @@ Art. 16 et 17
 Abrogés
 Art. 18, al. 7, 2e phrase
 ...
-Art. 21
-...
 
-54
+55
 
 RS 832.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 37
 
 830.1
+Art. 21
+...
 Art. 27
 ...
 Art. 41, al. 3, 2e phrase
@@ -2095,8 +2098,6 @@ Titre précédant l’art. 78
 ...
 Art. 78
 ...
-Art. 78a
-...
 
 38
 
@@ -2106,6 +2107,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 78a
+...
 Titre précédant l’art. 79
 Abrogé
 Art. 79
@@ -2131,8 +2134,6 @@ Titre précédant l’art. 85
 Abrogé
 Art. 85
 ...
-Art. 86
-...
 
 39
 
@@ -2140,6 +2141,8 @@ Art. 86
 
 Assurance sociale
 
+Art. 86
+...
 Art. 87
 ...
 Art. 88
@@ -2155,17 +2158,15 @@ Art. 93a, al. 2
 Art. 95
 Abrogé
 
-12. Loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)55
+12. Loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)56
 Préambule
 ...
 Titre précédant l’art. 1
 ...
 Art. 1
 ...
-Titre précédant l’art. 1a
-...
 
-55
+56
 
 40
 
@@ -2175,6 +2176,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Titre précédant l’art. 1a
+...
 Art. 1a
 Ancien art. 1
 Art. 7, al. 1, phrase introductive
@@ -2199,12 +2202,12 @@ Art. 20, al. 2, 1re phrase
 ...
 Art. 21, al. 2, 2e phrase
 Abrogée
-Art. 22
-...
 
 41
 
 830.1
+Art. 22
+...
 Art. 26, al. 1 et 2
 1 ...
 2 Abrogé
@@ -2231,8 +2234,6 @@ Art. 38
 Abrogé
 Titre précédant l’art. 39
 Abrogé
-Art. 39
-...
 42
 
 Assurance sociale
@@ -2241,6 +2242,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 39
+...
 Titre précédant l’art. 40
 Abrogé
 Art. 40
@@ -2263,12 +2266,12 @@ Art. 48, al. 2
 Abrogé
 Art. 49
 ...
-Art. 50
-...
 
 43
 
 830.1
+Art. 50
+...
 Titre précédant l’art. 51
 Abrogé
 Art. 51 et 52
@@ -2291,8 +2294,6 @@ Titre précédant l’art. 96
 ...
 Art. 96
 Ancien art. 97a
-Art. 97
-...
 
 44
 
@@ -2302,6 +2303,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 97
+...
 Art. 97a
 Abrogé
 Art. 98
@@ -2324,8 +2327,6 @@ Titre précédant l’art. 105
 ...
 Art. 105
 ...
-Art. 105a
-...
 
 45
 
@@ -2333,6 +2334,8 @@ Art. 105a
 
 Assurance sociale
 
+Art. 105a
+...
 Art. 106
 ...
 Art. 107 et 108
@@ -2344,7 +2347,7 @@ Art. 110
 Art. 114 et 115
 Abrogés
 
-13. Loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)56
+13. Loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)57
 Préambule
 ...
 Titre précédant l’art. 1
@@ -2355,10 +2358,8 @@ Titre précédant l’art. 1a
 ...
 Art. 1a
 Ancien art. 1
-Art. 2, al. 1, 1re phrase, et al. 2
-...
 
-56
+57
 
 46
 
@@ -2368,6 +2369,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 2, al. 1, 1re phrase, et al. 2
+...
 Art. 3, al. 1 et 2
 ...
 Art. 9, al. 2
@@ -2395,12 +2398,12 @@ Art. 18, al. 1, 2 et 5
 
 Art. 20, al. 1
 ...
-Art. 28, al. 3, 1re phrase, et 4
-...
 
 47
 
 830.1
+Art. 28, al. 3, 1re phrase, et 4
+...
 Art. 29, al. 2, 1re phrase
 ...
 Art. 31
@@ -2428,8 +2431,6 @@ Art. 65, titre médian et al. 1 et 2
 
 Art. 66, phrase introductive
 ...
-Art. 67
-...
 
 48
 
@@ -2439,6 +2440,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 67
+...
 Art. 68 et 69
 Abrogés
 Art. 70, 2e phrase
@@ -2461,13 +2464,14 @@ Art. 82a
 ...
 Titre précédant l’art. 83
 ...
-Art. 83, al. 3 et 4
-3 Abrogé
-4 ...
 
 49
 
 830.1
+Art. 83, al. 3 et 4
+3 Abrogé
+4 ...
+
 Titre précédant l’art. 85
 ...
 Art. 85 à 87
@@ -2491,10 +2495,7 @@ Art. 96 à 103
 Abrogés
 Titre précédant l’art. 104
 ...
-Art. 104
-...
-Art. 105
-...
+
 50
 
 Assurance sociale
@@ -2503,6 +2504,10 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 104
+...
+Art. 105
+...
 Art. 106
 Abrogé
 Titre précédant l’art. 107
@@ -2514,7 +2519,7 @@ Art. 112, al. 1
 
 14. Loi fédérale du 25 septembre 1952 sur le régime des allocations
 pour perte de gain en faveur des personnes servant dans l’armée,
-dans le service civil ou dans la protection civile57
+dans le service civil ou dans la protection civile58
 Préambule
 ...
 Titre précédant l’art. 1
@@ -2523,12 +2528,8 @@ Art. 1
 ...
 Titre précédant l’art. 1a
 ...
-Art. 1a
-...
-Art.2
-...
 
-57
+58
 
 RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et
 de maternité». Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2536,6 +2537,10 @@ de maternité». Les modifications mentionnées ci-dessous sont insérées dans 
 51
 
 830.1
+Art. 1a
+...
+Art.2
+...
 Art. 3
 ...
 Art. 17, al. 2, 2e phrase
@@ -2561,9 +2566,6 @@ Art. 27, al. 3, 2e phrase
 ...
 Art. 29
 ...
-Art. 29a
-...
-
 52
 
 Assurance sociale
@@ -2572,8 +2574,11 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 29a
+...
+
 15. Loi fédérale du 20 juin 1952 sur les allocations familiales dans
-l’agriculture (LFA)58
+l’agriculture (LFA)59
 Préambule
 ...
 Titre précédant l’art. 1
@@ -2594,10 +2599,8 @@ Art. 18, al. 3
 ...
 Art. 22
 ....
-Art. 25
-...
 
-58
+59
 
 RS 836.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -2607,7 +2610,10 @@ RS 836.1. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 
 Assurance sociale
 
-16. Loi du 25 juin 1982 sur l’assurance-chômage (LACI)59
+Art. 25
+...
+
+16. Loi du 25 juin 1982 sur l’assurance-chômage (LACI)60
 Préambule
 ...
 Titre précédant l’art. 1
@@ -2628,10 +2634,8 @@ Art. 13, al. 2, let. c et d
 ...
 Art. 14, al. 1 et 2, 1re phrase
 ...
-Art. 20, al. 4
-Abrogé
 
-59
+60
 
 54
 
@@ -2641,6 +2645,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Art. 20, al. 4
+Abrogé
 Art. 20, al. 4
 Abrogé
 Art. 22, al. 2, let. c
@@ -2663,12 +2669,12 @@ Art. 85a
 Abrogé
 Art. 85d
 ...
-Art. 85e
-...
 
 55
 
 830.1
+Art. 85e
+...
 Art. 88, al. 1, let. d, et 3 à 5
 ...
 Art. 89a
@@ -2694,8 +2700,6 @@ Art. 97a, al. 1 à 3 et 4, phrase introductive
 
 Art. 98 et 99
 Abrogés
-Titre précédant l’art. 100
-...
 56
 
 Assurance sociale
@@ -2704,6 +2708,8 @@ Partie générale du droit des assurances sociales – LF
 
 830.1
 
+Titre précédant l’art. 100
+...
 Art. 100
 ...
 Art. 101
