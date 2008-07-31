@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.1"
 title: "Règlement d'études et d'examens de la Faculté des lettres et sciences humaines"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/60851/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/60852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11516"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Règlement
 d'études et d'examens du Baccalauréat universitaire
 en lettres et sciences humaines (Bachelor of Arts)
+
+Etat au
+1er août 2008
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la Loi sur l'Université (LU), du 5
@@ -167,7 +170,7 @@ Durée des études
 nombre de crédits
 ECTS
 
-Art. 7 1Le Baccalauréat universitaire comporte 180 crédits et s’obtient en
+Art. 75) 1Le Baccalauréat universitaire comporte 180 crédits et s’obtient en
 satisfaisant les exigences de la filière au sens de l’article 2, alinéa 1.
 2
 
@@ -179,7 +182,7 @@ pour de justes motifs, le décanat peut prolonger ce délai.
 
 Le nombre de crédits prévu par les plans d’études des piliers peut être
 dépassé sur l’initiative de l’étudiant. Le cas échéant, le nombre de crédits
-prévu pour l’obtention du Baccalauréat universitaire sera dépassé.
+prévu pour l’obtention du Baccalauréat universitaire sera augmenté d'autant.
 Etudes à temps
 partiel
 
@@ -235,13 +238,18 @@ pilier principal, renforcé ou non, est prévu sur six semestres.
 Le pilier secondaire comporte 40 crédits. Les enseignements du pilier
 secondaire sont en principe suivis dès le troisième semestre. Le plan d’études
 du pilier secondaire est prévu sur quatre semestres.
+
+5)
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+
+3
+
+416.310.1
 3
 
 La faculté établit la liste des piliers principaux, principaux renforcés et
 secondaires.
-3
-
-416.310.1
 4
 
 La faculté peut prévoir aussi pour la filière une structure intégrée qui fait l’objet
@@ -250,20 +258,7 @@ Baccalauréat
 universitaire par
 piliers successifs
 
-Art. 12 1Moyennant la conclusion d'un contrat pédagogique entre l'étudiant et
-la faculté au début des études, le Baccalauréat universitaire peut être obtenu
-en suivant les piliers successivement. Cette offre est en principe limitée aux
-personnes étant dans l’impossibilité d’étudier à plein temps.
-2
-
-Le contrat pédagogique fixe une durée maximale pour valider les 180 crédits
-nécessaires à l'obtention du Baccalauréat universitaire, selon les exigences de
-la filière. Un dépassement entraîne l'élimination de la filière.
-3
-
-L’étudiant qui réussit un seul pilier reçoit une attestation reconnaissant les
-prestations pour lesquelles il a obtenu des crédits. L'attestation mentionne
-notamment les crédits et les notes obtenues.
+Art. 126)
 
 Section 2: Plans d’études et programmes d'études
 Plans d'études
@@ -309,10 +304,6 @@ A chaque module sont attribués 5, 10, 15 ou, au maximum, 20 crédits.
 
 Les enseignements d'un même module doivent dans tous les cas être offerts
 sur une année académique au plus.
-
-4
-
-416.310.1
 Latin
 
 Art. 16 1Un module de 10 crédits d’initiation au latin est prévu dans la
@@ -326,6 +317,13 @@ Si deux piliers principaux prévoient le latin, les crédits sont répartis à r
 
 Si les deux piliers principaux et le pilier secondaire prévoient le latin, les
 crédits sont répartis à raison de 5 crédits dans chacun des piliers principaux.
+6)
+
+4
+
+Abrogé par A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+
+416.310.1
 4
 
 Si l’un des piliers principaux choisis par l’étudiant est "Civilisations et langues
@@ -359,34 +357,28 @@ correspondante.
 CHAPITRE 3
 Modes d'évaluation, inscription aux évaluations, systèmes de
 notation, acquisition des crédits ECTS, sessions d'examens
-Section 1: Modes d'évaluation, inscription aux évaluations, systèmes de
-notation et acquisition des crédits ECTS
+Section 1: modes d'évaluation, systèmes de notation et acquisition de
+crédits ECTS7)
 Modes
 d'évaluation
 
-Art. 19 1Pour chacun des enseignements prévus par les plans d'études, les
-connaissances et les compétences font l'objet d'une évaluation. Plusieurs
-enseignements, regroupés en module, peuvent, ensemble, faire l'objet d'une
-seule évaluation. Les évaluations peuvent consister en:
-a) un examen oral ou écrit;
-b) un test oral ou écrit;
-c) un contrôle continu;
-d) une présentation orale;
-e) un travail écrit.
+Art. 198) 1Chaque enseignement fait l’objet d’une évaluation dont la forme est
+précisée dans les plans d’études. Il peut s’agir:
+a) d’un examen oral ou écrit, organisé par la faculté durant les sessions
+d’examens;
+b) d’une évaluation interne, organisée par le ou les responsables de
+l’enseignement concerné en cours de semestre, telle que des exercices,
+des tests oraux et/ou écrits (contrôle continu), une présentation orale ou un
+travail écrit.
 2
 
-Tout examen est sanctionné par une note conformément à l'article 21,
-alinéa 1. Les autres modes d'évaluation peuvent être appréciés par la mention
-"réussi" ou "échec".
+Plusieurs enseignements, regroupés en module, peuvent, ensemble, faire
+l’objet d’une seule évaluation.
 3
 
-Les évaluations sous forme d’examen, oral ou écrit, sont organisées par la
-faculté ("examens"). Les autres modes d’évaluation sont organisés dans le
-5
-
-416.310.1
-cadre d’un enseignement par le ou les responsables de l’enseignement
-concerné ("évaluations internes").
+Tout examen est sanctionné par une note conformément à l’article 21. Les
+évaluations internes peuvent être appréciées par la mention "réussi" ou
+"échec".
 4
 
 Chaque pilier doit comprendre au minimum un examen écrit ou oral.
@@ -395,14 +387,19 @@ Inscription et
 présentation aux
 évaluations
 
-Art. 20 1L'étudiant ne peut se présenter à une évaluation qu’après s’y être
-préalablement inscrit.
-2
+Art. 209)
 
-A l’exception des examens écrits et oraux selon l’article 19, alinéa 1, lettre a,
-l'inscription à un enseignement vaut inscription à l’évaluation de cet
-enseignement.
+7)
+8)
+9)
 
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Abrogé par A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+
+5
+
+416.310.1
 Notes
 
 Art. 21 1L'échelle de notation va de 1 à 6, 6 étant la meilleure note et 1 la plus
@@ -426,7 +423,7 @@ d'examens et
 autres modes
 d'évaluation
 
-Art. 23 1Les sessions d'examens ont lieu deux fois par année, au terme des
+Art. 2310) 1Les sessions d'examens ont lieu deux fois par année, au terme des
 semestres d’automne et de printemps. En outre, une session de rattrapage est
 organisée en septembre-octobre. Les trois sessions sont organisées par la
 faculté.
@@ -440,13 +437,16 @@ En début d'année universitaire, le décanat annonce les dates des sessions
 d'examens, ainsi que les délais d'inscription.
 4
 
-Les autres modes d'évaluation sont organisés dans le cadre d'un
-enseignement par le ou les responsables de l'enseignement concerné, qui
-annoncent clairement la date d'évaluation au début du semestre.
+Les évaluations internes sont organisées dans le cadre d'un enseignement
+par le ou les responsables de l'enseignement concerné, qui annoncent
+clairement les modalités (dates, délais, etc.) de l’évaluation au début du
+semestre.
 Inscription aux
-examens
+examens et aux
+évaluations
+internes
 
-Art. 24 1Conformément à l’article 18, alinéa 1, l'étudiant ne peut s'inscrire à
+Art. 2411) 1Conformément à l’article 18, alinéa 1, l'étudiant ne peut s'inscrire à
 un examen qu'à la condition de s’être inscrit aux enseignements sur lesquels
 porte l’examen.
 2
@@ -457,16 +457,21 @@ enseignement(s) concerné(s). Les dérogations pour justes motifs sont
 accordées par le décanat. Une période d’une semaine spécifiquement
 consacrée à la préparation des examens est prévue à la fin du semestre de
 printemps.
+3
+
+Pour les évaluations internes, l’inscription à l’enseignement vaut inscription au
+mode d’évaluation concerné.
+
 Retrait à un
 examen
 
-Art. 25 1Une fois inscrit à un examen, l'étudiant peut se retirer de l’examen au
-plus tard 21 jours avant le premier jour de la session.
+Art. 2512) 1Une fois inscrit à un examen, l'étudiant peut s’en retirer,
+moyennant un avis écrit qui doit parvenir au secrétariat de la faculté au plus
+tard 21 jours avant le premier jour de la session.
 2
 
 L'inscription est alors caduque
 l’enseignement en question.
-6
 
 pour
 
@@ -476,15 +481,26 @@ examen
 
 ainsi
 
+3
+
 que
 
 pour
 
-416.310.1
-3
-
 Cette disposition ne s’applique pas aux étudiants qui répètent un examen au
 sens de l’article 38.
+
+10)
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+12)
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+11)
+
+6
+
+416.310.1
 Retrait avant le
 premier examen
 
@@ -521,13 +537,12 @@ de se présenter aux examens ultérieurs de la session.
 L'alinéa 1 de l'article 26 est applicable par analogie au retrait ou à l’absence
 en cours de session.
 Absence aux
-autres modes
-d'évaluation
+évaluations
+internes
 
-Art. 28 1L'étudiant qui ne peut se présenter à une évaluation organisée dans
-le cadre d'un enseignement au sens de l'article 23, alinéa 4, pour de justes
-motifs (par exemple, maladie, accident, décès d'un proche) adresse sans délai
-une demande de retrait au décanat, accompagnée des justificatifs
+Art. 2813) 1L'étudiant qui ne peut se présenter à une évaluation interne pour
+de justes motifs (par exemple, maladie, accident, décès d'un proche) adresse
+sans délai une demande de retrait au décanat, accompagnée des justificatifs
 nécessaires.
 2
 
@@ -540,17 +555,19 @@ motifs, ne se présente pas à une évaluation dûment annoncée, est réputé
 avoir échoué.
 Fraude
 
-Art. 29 1En cas de fraude à un examen, l'étudiant est réputé avoir échoué à
+Art. 2914) 1En cas de fraude à un examen, l'étudiant est réputé avoir échoué à
 tous les examens de la session auxquels il est inscrit, y compris les examens
 auxquels il s'est déjà présenté, quel que soit leur résultat.
 2
 
-En cas de fraude à un autre mode d’évaluation, l’étudiant est réputé avoir
-échoué à l’évaluation.
+En cas de fraude à une évaluation interne, l’étudiant est réputé avoir échoué à
+l’évaluation.
 3
 
-En cas de fraude, une procédure disciplinaire est réservée.
-
+En cas de fraude, une procédure disciplinaire est réservée. Des sanctions
+allant jusqu'à l'exclusion peuvent être proposées par la faculté et décidées par
+le rectorat. Le plagiat est considéré comme un cas de fraude et doit être
+signalé au rectorat.
 Examens oraux
 
 Art. 30
@@ -568,6 +585,11 @@ autre langue avec l’accord du titulaire de l’enseignement.
 L'examen est évalué par un jury de 2 membres au moins, dont la ou les
 personne(s) titulaire(s) de l'enseignement ou des enseignements concerné(s).
 Une des deux personnes au moins est titulaire d’un doctorat.
+13)
+14)
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
 
 7
 
@@ -620,10 +642,13 @@ des résultats,
 procès-verbal
 d'examens
 
-Art. 33 Chaque étudiant reçoit communication de ses résultats sous forme
-d'un procès-verbal signé par un membre du décanat, qui contient le résultat de
-l’évaluation de chaque enseignement, ainsi que le nombre de crédits acquis.
-Seul ce procès-verbal fait foi.
+Art. 3315) 1Chaque étudiant reçoit communication de ses résultats par voie
+électronique.
+2
+
+Les décisions d’échecs définitifs sont communiquées sous forme d’un procèsverbal d’examens, au sens de l’article 47, alinéa 2. Sur demande de l’étudiant,
+les autres résultats peuvent aussi faire l’objet d’un procès-verbal d’examens au
+sens de l’article 47, alinéa 2.
 
 CHAPITRE 4
 Modalités et conditions de réussite, échec et élimination, calcul de
@@ -633,7 +658,7 @@ Modalités
 
 Art. 34 L’étudiant suit en principe le plan d’études d’un pilier donné dans un
 ordre chronologique. Pour un cours avancé, l’enseignant peut exiger un certain
-nombre de prérequis.
+nombre de pré-requis.
 
 Réussite du
 Baccalauréat
@@ -645,21 +670,20 @@ a) avoir acquis 180 crédits au moins, conformément aux articles 8 à 12;
 b) avoir obtenu une moyenne générale de 4 au moins;
 c) avoir acquis 60 crédits au moins à la faculté en cas d'équivalences
 accordées selon l'article 45, alinéa 6.
+15)
+
+8
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+
+416.310.1
 2
 
 En outre, le Baccalauréat universitaire en lettres et sciences humaines est
 décerné aux étudiants concernés par l'article 47, alinéas 1 à 5, qui remplissent
 les conditions du présent règlement.
-
-8
-
-416.310.1
 Réussite d'un
 module
-
-Réussite d'une
-évaluation et
-compensation
 
 Art. 36
 
@@ -670,6 +694,10 @@ Un module est réussi lorsque sa note est de 4 au moins.
 2
 
 Toute compensation entre modules est exclue.
+
+Réussite d'une
+évaluation et
+compensation
 
 Art. 37 1Une évaluation est réussie lorsque sa note, conformément à l’article
 21, alinéa 1, est égale ou supérieure à 4. Une note inférieure à 4 représente
@@ -685,12 +713,15 @@ comme acquise.
 Répétition d’une
 évaluation
 
-Art. 38 1La répétition d’un examen doit avoir lieu impérativement à la session
-suivante, sous peine d’échec.
+Art. 3816) 1La répétition d’un examen doit avoir lieu impérativement à la
+session suivante, sous peine d’échec.
 2
 
 La répétition de toute autre forme d’évaluation doit avoir lieu au plus tard
 durant le semestre suivant, d’entente avec les candidats.
+3
+
+Une évaluation ne peut être répétée plus de deux fois.
 
 Section 2 : Calcul des moyennes
 Moyenne d'un
@@ -735,17 +766,19 @@ le décanat a pouvoir de décision.
 
 La moyenne générale du Baccalauréat universitaire est calculée au centième
 et n'est pas arrondie.
+16)
 
-Section 3: Elimination
-Elimination d'un
-pilier
-
-Art. 41 1Est éliminé d'un pilier conduisant au Baccalauréat universitaire,
-l'étudiant qui échoue trois fois au même module ou enseignement obligatoire.
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
 
 9
 
 416.310.1
+Section 3: Elimination
+Elimination d'un
+pilier
+
+Art. 4117) 1Est éliminé d'un pilier conduisant au Baccalauréat universitaire,
+l'étudiant qui échoue trois fois au même module obligatoire.
 2
 
 L'étudiant éliminé d'un pilier peut changer de pilier au sens de l’article 10, pour
@@ -798,10 +831,20 @@ CHAPITRE 5
 Equivalences et mobilité
 Equivalences
 
-Art. 45 1Le décanat décide des équivalences à accorder pour des prestations
-d'études déjà effectuées auprès d'une institution d'enseignement supérieure
-suisse ou étrangère, en s'inspirant, dans la mesure du possible, des principes
-applicables en cas de mobilité.
+Art. 4518) 1Le décanat décide des équivalences à accorder pour des
+prestations d'études déjà effectuées auprès d'une institution d'enseignement
+supérieure suisse ou étrangère, en s'inspirant, dans la mesure du possible,
+des principes applicables en cas de mobilité.
+
+17)
+18)
+
+10
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+
+416.310.1
 2
 
 La demande d'équivalence est faite après l'immatriculation à l'Université et au
@@ -812,9 +855,6 @@ d'origine pour lesquelles une équivalence est demandée;
 b) les crédits obtenus et, s'il y a lieu, la note obtenue;
 c) l'indication de l'échelle des notes et de la limite de suffisance dans
 l'établissement d'origine;
-10
-
-416.310.1
 d) l’indication des prestations d'études correspondant, dans la faculté, à celles
 pour lesquelles l'étudiant souhaite faire valoir une équivalence;
 e) une attestation officielle de l'établissement d'origine certifiant les
@@ -828,10 +868,8 @@ que ces prestations soient notées dans la faculté d’origine).
 
 Les étudiants titulaires du Diplôme pour l’enseignement du français langue
 étrangère délivré par l’Institut de langue et civilisation françaises de l’Université
-obtiennent, pour autant qu’ils en fassent la demande, une équivalence de 70
-crédits, à faire valoir comme pilier principal, au sens de l’article 11. Moyennant
-des crédits de renforcement en langue et littérature françaises, l’équivalence
-peut se monter à 90 crédits.
+obtiennent, pour autant qu’ils en fassent la demande, une équivalence de 90
+crédits, à faire valoir comme pilier principal, au sens de l’article 11.
 5
 
 Les étudiants titulaires du Certificat d’études françaises délivré par l’Institut de
@@ -875,20 +913,16 @@ sciences humaines, conformément à l'alinéa 4 du présent article.
 
 Les étudiants N-1 doivent, malgré la transition, passer tous les examens de la
 première série d'examens, conformément au règlement d'examens de la
-faculté des lettres et sciences humaines, du 1er juillet 19995), notamment dans
+11
+
+416.310.1
+faculté des lettres et sciences humaines, du 1er juillet 199919), notamment dans
 les délais prescrits par ce règlement, sous peine d'échec.
 3
 
 Les étudiants N-1 conservent, en principe, les 3 disciplines (piliers) choisies
 en première année de licence. Ils peuvent modifier l'organisation de celles-ci.
 L’abandon d’un pilier ne donne pas droit à la reconnaissance automatique des
-5)
-
-RSN 416.310
-
-11
-
-416.310.1
 crédits acquis dans le cadre de ce pilier. Ces crédits peuvent faire l’objet d’une
 demande d'équivalence auprès du décanat de la faculté.
 4
@@ -910,15 +944,41 @@ restent soumis au règlement des examens de la faculté des lettres et sciences
 humaines, du 1er juillet 1999, en vue de l'obtention d'une licence ès lettres et
 sciences humaines, quel que soit l'état d'avancement de leurs études à la
 rentrée universitaire 2005.
+Procédure et voies Art. 47a20)
+de recours
+
+1
+
+Les mesures prises en application du présent règlement font
+l’objet d’une décision du décanat.
+2
+
+Les procès-verbaux d’examens valent dans tous les cas décision.
+
+3
+
+Au surplus, sont applicables les règles de procédure de la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 197921).
+4
+
+Les décisions prises en application du présent règlement peuvent faire l’objet
+d’un recours au rectorat, conformément à l’article 80 de la loi sur l’Université,
+du 5 novembre 2002.
 Entrée en vigueur
 
 Art. 48 Le présent règlement entre en vigueur le 1er octobre 2006. Il annule et
-remplace celui du 21 janvier 20056).
+remplace celui du 21 janvier 200522).
 
 Règlement ratifié par le rectorat le 8 janvier 2007.
 
-6)
+19)
+
+RSN 416.310
+Introduit par A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+21)
+RSN 152.130
+22)
+FO 2005 N° 63
+20)
 
 12
-
-FO 2005 N° 63
