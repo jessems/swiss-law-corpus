@@ -3,46 +3,48 @@ jurisdiction: "NE"
 number: "410.316"
 title: "Arrêté modifiant le plan d'études de l'enseignement secondaire inférieur"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56770/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/56774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10754"
 format: "pdf"
 ---
 
 410.316
-16
-février
-2005
+3
+juillet
+2008
 
 Arrêté
-modifiant le plan d'études de l'enseignement secondaire
-inférieur
-
-Etat au
-24 mai 2006
+modifiant le plan d'études
+de l'enseignement secondaire inférieur
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires, du 18 octobre 19831);
 vu les exigences de la nouvelle maturité gymnasiale, du 15 février 19952);
-vu le décret concernant la réorganisation de l'enseignement secondaire
-supérieur, du 11 février 19973);
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+vu le décret concernant la réorganisation de l’enseignement secondaire
+supérieur, du 11 février 19973),
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l’éducation, de la culture et des sports,
 arrête:
 
-Article premier Le plan d'études (charge horaire des élèves et répartition des
-disciplines dans l'enseignement secondaire, degré inférieur), du 24 janvier
-2001, est modifié selon la grille horaire figurant en annexe du présent arrêté.
-Art. 2 Le plan d'études entrera en vigueur dès l'année scolaire 2005-2006,
-pour le degré 8 MA.
-Art. 34) 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté, qui abroge celui du 24 janvier 20015).
+Article premier La grille horaire (charge horaire des élèves et répartition des
+disciplines dans l’enseignement secondaire 1), du 16 février 2005, est modifiée
+selon le tableau figurant en annexe du présent arrêté.
+Art. 2 La grille horaire entrera en vigueur dès l’année scolaire 2008-2009.
+Art. 3 Le Département de l’éducation, de la culture et des sports est chargé
+de l’application du présent arrêté qui abroge celui du 16 février 20054).
+Art. 4
+
+1
+
+Cet arrêté annule et remplace l'arrêté de ratification du 2 juin 20085).
+
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2005 No 15
+FO 2008 No 34
 1)
 RSN 410.23
 2)
@@ -50,207 +52,172 @@ RSN 410.132.1
 3)
 RSN 410.131.0
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+FO 2005 N° 15
 5)
-FO 2001 N° 8
+FO 2008 N° 29
 
 1
 
 410.316
 GRILLE HORAIRE
 Charge horaire des élèves et répartition des disciplines dans l'enseignement
-secondaire inférieur
+secondaire 1.
+La grille horaire est définie par arrêté du Conseil d'Etat, du 3 juillet 2008.
+6e
 
 Disciplines
 
-6e
-
 7e
 
-OR
-
-MA
-
-8e
-MO
-
-PP
-
-MA
-
-9e
-MO
-
-PP
-
-MA
-
-MO
-
-PP
+OR1) MA
 
 Français
-
 FRA
-
-6
-
-5
-
-6
-
-6
-
-5
-
-6
-
-6
-
-5
-
-6
-
-6
-
 Allemand
-
 ALL
-
-3
-
-3
-
-4
-
-4
-
-4
-
-4
-
-3
-
-4
-
-4
-
-3
-
-Anglais
-
+Anglais2)
 ANG
-
-3
-
-3
-
-5
-
-5
-
-2
-
 Mathématiques
-
 MAT
-
-5
-
-5
-
-5
-
-6
-
+Mathématiques
+MAT+
+niveau 23)
+Sciences de la nature SCN
 Biologie
-
 BIO
-
-2
-
-2
-
-2
-
-2
-
 Sciences
-
 SCE
-
 Histoire
-
 HIS
-
-2
-
-2
-
-2
-
-2
-
 Géographie
-
 GEO
-
-2
-
-2
-
-1
-
-1
-
-Langues et cultures de
+Langues et cultures de LCA
 l'Antiquité
-Séminaire éducation
-civique
+Monde contemporain MCC
+et citoyenneté
 Informatique
-
-LCA
-
-Education visuelle et
+INF
+Education visuelle et EVA
 artistique
 Activités manuelles
+AMB/AMT
+Education musicale
+EMU
+Economie familiale
+EFA
+Education physique et EPS
+sportive
+Options tronc commun OTC
+Répétitoire
+REP
+Activité complémenACO
+taire à option
+CHOIX
+4)
+OS
+Langues anciennes
+OLA
+5)
+Langues modernes
+OLM
 
+6
+3
+5
+
+5
+3
+2
+5
+
+2
+
+2
+
+2
+2
+
+2
+2
 3
 
-2
+8e
 
-2
+9e
 
-2
+MO
 
-2
+PP
 
-1
+MA
 
-1
+MO
 
-2
+PP
 
-2
+MA
 
-2
+MO
 
+PP
+
+6
 4
 
+6
+4
+
+6
+
+5
+4
+3
+4
+1
+
+6
+4
+3
+5
+
+6
+3
+
+6
+
+6
+4
+3
+5
+
+6
+3
+
+5
+
+5
+4
+3
 5
 
 6
 
-1
+2
 
-1
-
-1
+2
 
 2
 
 2
 
+2
+1
+2
+
+1
+2
+
+1
 2
 
 3
@@ -266,10 +233,10 @@ Activités manuelles
 2
 
 2
+1
 
-SEC
-INF
-EVA
+2
+1
 
 2
 
@@ -279,37 +246,17 @@ EVA
 
 2
 
-AMB/AMT
-
 2
-
-2
-
-2
-
-2
-
-Education musicale
-
-EMU
-
-1
-
 1
 
 2
+1
 
 2
+2
 
-Economie familiale
-
-EFA
-
-Education physique et
-sportive
-Options tronc commun
-
-EPS
+2
+2
 
 3
 
@@ -319,27 +266,29 @@ EPS
 
 3
 
-OTC
+2
 
 2
 
-Répétitoire
-
-REP
 2
-
+2
 2
 
 1
-
-1
-
-1
-
 2
 
+3
+
+1
 2
 
+1
+2
+
+1
+2
+
+1
 2
 
 2
@@ -347,78 +296,35 @@ REP
 4
 
 3
+
+3
+
+3
 1
-
-3
-
-3
-
-3
-
+2
 2
 
 2
-
 2
 
 2
-
 2
 
 2
+1
 
 1
 
-Activité complémentaire à ACO
-option
-Mathématiques niveau 2
-(1)
-
-6
-
-MATH+
-
-1
-
-(1)
-
-CHOIX DF
-(2)
-Grec
-
-GRE
-
+4
 4
 
-ou anglais ou italien (3)
-
-ANG/ITA
-
-3
-
-3
-
-CHOIX OS
-(2)
-Latin
-
-LAT
-
-4
-
-Langue moderne
-
-OLM
-
-4
-
-Sciences exp. et math.
+Sciences
+expérimentales
+Sciences humaines
 
 OSE
 
-4
-
-Sciences humaines
+3
 
 OSH
 
@@ -432,10 +338,9 @@ ACO
 30
 
 31
+2
 
 31
-
-2
 
 32
 
@@ -446,24 +351,28 @@ ACO
 
 31
 
-32/34
+32/33 30
+2
 
-30
+1)
+
+2
 
 31
-
 2
 
-2
-
-2
-
-(1) Mathématiques niveau 2 est compris dans l'OSE.
-Il est offert, en plus, avec les options Latin, OLM et OSH.
-(2) Pour le total, ne considérer qu'une ligne de la zone grisée.
-(3) Une des deux langues.
-
-Le plan d'études entrera en vigueur dès l'année scolaire 2005-2006, pour le degré
-8 MA.
+Le programme de référence des classes de transition (TR) correspond à celui des
+classes d'orientation (OR) à l'exception des 2 périodes d'options.
+2)
+Les élèves de 9MO ont le choix entre l'anglais et l'italien.
+3)
+Le niveau 2 de mathématiques (MAT+) est obligatoire lors du choix de l'OSE. Il est
+offert, en plus, avec les options OLA, OLM et OSH.
+4)
+Concernant les options spécifiques (OS) ne considérer qu'une ligne de la zone grisée
+pour le total.
+5)
+OLM: italien ou espagnol.
+La nouvelle grille horaire entrera en vigueur dès l'année scolaire 2008-2009.
 
 2
