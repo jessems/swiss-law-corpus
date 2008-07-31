@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Archivierung
 152.11
 
 (Archivierungsverordnung, VBGA)
-vom 8. September 1999 (Stand am 1. Januar 2008)
+vom 8. September 1999 (Stand am 1. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Archivierungsgesetzes vom 26. Juni 19981
@@ -49,13 +49,17 @@ Bundesorgane nach Artikel 1 Absatz 1 Buchstaben b–d und g des Gesetzes.
 2 Die dieser Verordnung unterstellten autonomen Anstalten des Bundes und ähn-
 
 lichen bundeseigenen Institutionen nach Artikel 1 Absatz 1 Buchstabe e des Gesetzes sind in Anhang 2 aufgeführt.
-3 Als Personen des öffentlichen oder privaten Rechts im Sinne von Artikel 1 Ab-
+3 Als
 
-satz 1 Buchstabe h des Gesetzes gelten insbesondere diejenigen Personen oder
+Personen des öffentlichen oder privaten Rechts im Sinne von Artikel 1
+Absatz 1 Buchstabe h des Gesetzes gelten insbesondere diejenigen Personen oder
 Institutionen, denen hoheitliche Kompetenzen, namentlich Verfügungskompetenzen,
 übertragen sind oder die für ihre Vollzugsaufgaben der unmittelbaren und umfassenden Aufsicht des Bundes unterstehen. Das Eidgenössische Departement des
 Innern bezeichnet in einer Verordnung die entsprechenden Personen und Institutionen.
 
+4 Das Eidgenössische Departement des Innern kann die Anhänge 1 und 2 nach
+
+Anhörung der betroffenen Stellen ändern oder ergänzen.
 AS 1999 2424
 1
 SR 152.1
@@ -63,13 +67,9 @@ SR 152.1
 1
 
 152.11
+Art. 3
 
 Grundrechte
-
-4 Das Eidgenössische Departement des Innern kann die Anhänge 1 und 2 nach
-
-Anhörung der betroffenen Stellen ändern oder ergänzen.
-Art. 3
 
 Nachvollziehbarkeit
 (Art. 2 Abs. 2 sowie 5 Abs. 2 und 3 BGA)
@@ -118,6 +118,9 @@ administrativer Sicht archivwürdig sind.
 nach besonderen Schutzfristen nach Artikel 12 des Gesetzes sind
 bereits beim Anbieten anzugeben.
 
+4 Das Bundesarchiv regelt die Einzelheiten der Anbietepflicht und der Ablieferung
+in Weisungen.
+
 2
 
 2
@@ -126,12 +129,9 @@ BBl 1999 5428
 
 Archivierungsverordnung
 
-152.11
-
-4 Das Bundesarchiv regelt die Einzelheiten der Anbietepflicht und der Ablieferung
-in Weisungen.
-
 Art. 6
+
+152.11
 
 Ermittlung der Archivwürdigkeit
 (Art. 7 und 8 BGA)
@@ -160,11 +160,14 @@ Selbstständige Archivierung
 
 Anstalten und ähnlichen bundeseigenen Institutionen archivieren ihre Unterlagen
 selbstständig.
-2 Die weiteren Personen des öffentlichen oder privaten Rechts nach Artikel 1 Ab-
+2 Die
 
-satz 1 Buchstabe h des Gesetzes und nach Artikel 2 Absatz 3 der Verordnung, soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, das Bundesstrafgericht sowie die Eidgenössischen Rekurs- und Schiedskommissionen nach
-Artikel 1 Absatz 1 Buchstabe d des Gesetzes (Anhang 1) teilen dem Bundesarchiv
-mit, ob sie ihre Unterlagen selbstständig archivieren wollen.3
+weiteren Personen des öffentlichen oder privaten Rechts nach Artikel 1
+Absatz 1 Buchstabe h des Gesetzes und nach Artikel 2 Absatz 3 der Verordnung,
+soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, das Bundesstrafgericht, das Bundesverwaltungsgericht sowie die Eidgenössischen Rekurs- und
+Schiedskommissionen nach Artikel 1 Absatz 1 Buchstabe d des Gesetzes
+(Anhang 1) teilen dem Bundesarchiv mit, ob sie ihre Unterlagen selbstständig archivieren wollen.3
+
 3 Das Bundesarchiv stimmt der selbstständigen Archivierung im Sinne von Absatz 2
 
 zu, wenn die Voraussetzungen nach Artikel 8 Absatz 1 gegeben sind.
@@ -179,9 +182,8 @@ Bundesstellen für die Nachvollziehbarkeit und Nachweisbarkeit ihrer Geschäftst
 
 3
 
-Fassung gemäss Anhang Ziff. 1 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals des Bundesstrafgerichts und des Bundesverwaltungsgerichts, in Kraft seit
-1. Nov. 2003 (SR 172.220.117).
+Fassung gemäss Ziff. IV 2 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 
 3
 
@@ -378,8 +380,8 @@ werden.
 3 Bei
 
 Gesuchen um Einsichtnahme in Unterlagen, welche noch der Schutzfrist
-unterliegen, ist gegebenenfalls der Nachweis zu erbringen, dass sie bereits der Öffentlichkeit zugänglich waren, sofern die öffentliche Zugänglichkeit nicht gesetzlich
-geregelt ist.
+unterliegen, ist gegebenenfalls der Nachweis zu erbringen, dass sie bereits der
+Öffentlichkeit zugänglich waren, sofern die öffentliche Zugänglichkeit nicht gesetzlich geregelt ist.
 
 6
 
@@ -511,10 +513,12 @@ Art. 22
 Verfahren bei Verweigerung der Einsichtnahme und Auskunft
 (Art. 9 Abs. 1, 11, 13 Abs. 1 und 15 BGA)
 
-1 Vor einem abweisenden oder nur teilweise gutheissenden Entscheid ist dem Ge-
+1 Vor
 
-suchsteller oder der Gesuchstellerin das rechtliche Gehör zu gewähren. Auf Wunsch
-wird eine beschwerdefähige Verfügung erlassen.
+einem abweisenden oder nur teilweise gutheissenden Entscheid ist dem
+Gesuchsteller oder der Gesuchstellerin das rechtliche Gehör zu gewähren. Auf
+Wunsch wird eine beschwerdefähige Verfügung erlassen.
+
 8
 
 Archivierungsverordnung
@@ -548,7 +552,8 @@ gut durch eine Bewilligung übertragen. Grundlage der Bewilligung ist ein schrif
 
 a.
 
-eine Vereinbarung über Nutzungsumfang und Höhe der Entschädigung zustande gekommen ist;
+eine Vereinbarung über Nutzungsumfang und Höhe der Entschädigung
+zustande gekommen ist;
 
 b.
 
@@ -604,17 +609,18 @@ Art. 27
 Änderungen bisherigen Rechts
 
 1. Die Verordnung vom 10. Dezember 19909 über die Klassifizierung und
-Behandlung von Informationen im zivilen Verwaltungsbereich wird wie folgt geändert:
+Behandlung von Informationen im zivilen Verwaltungsbereich wird wie folgt
+geändert:
 Art. 20
-...
+…
 2. Die Verordnung vom 14. Juni 199310 zum Bundesgesetz über den Datenschutz
 wird wie folgt geändert:
 Art. 27
-...
+…
 3. Die Informationsschutzverordnung vom 1. Mai 199011
 wird wie folgt geändert:
 Art. 15
-...
+…
 Art. 28
 
 Inkrafttreten
@@ -634,9 +640,9 @@ SR 235.11
 [AS 1991 44, 1999 2424 Art. 27 Ziff. 1. AS 2007 3401 Art. 22 Abs. 1 Bst. a]. Siehe heute
 die V vom 4. Juli 2007 über den Schutz von Informationen des Bundes (SR 510.411).
 SR 235.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-[AS 1990 887, 1999 2424 Art. 27 Ziff. 3. AS 2007 3401 Art. 22 Abs. 1 Bst. b]. Siehe
-heute die V vom 4. Juli 2007 über den Schutz von Informationen des Bundes (SR
-510.411).
+[AS 1990 887, 1999 2424 Art. 27 Ziff. 3. AS 2007 3401 Art. 22 Abs. 1 Bst. b].
+Siehe heute die V vom 4. Juli 2007 über den Schutz von Informationen des Bundes
+(SR 510.411).
 
 152.11
 
@@ -691,6 +697,7 @@ Wettbewerbskommission
 Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
 
 12
+
 13
 14
 
@@ -714,8 +721,9 @@ Eidgenössische Flugunfallkommission
 
 Eidgenössische Kommunikationskommission
 
-Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4525).
+Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2003 (AS 2003 4525). Bereinigt
+durch Ziff. IV 2 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
+in Kraft seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 SR 172.010.1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
@@ -745,149 +753,13 @@ Truppeneinheiten
 
 d. Schweizerische diplomatische und konsularische Vertretungen
 e. Eidgenössische Rekurs- und Schiedskommissionen
-Die Bundeskanzlei
-–
-
-Eidgenössische Datenschutz- und Öffentlichkeitskommission15
-
-Eidgenössisches Departement für auswärtige Angelegenheiten
-–
-
-Rekurskommission für ausländische Entschädigungen
-
-Eidgenössisches Departement des Innern
-–
-
-ETH-Rekurskommission
-
-–
-
-Eidgenössische Rekurskommission für Forschungsförderung
-
-–
-
-Eidgenössische Rekurskommission für die Stiftung Pro Helvetia
-
-–
-
-Eidgenössische Rekurskommission der Alters-, Hinterlassenen- und Invalidenversicherung für die im Ausland wohnenden Personen
-
-–
-
-Eidgenössische Beschwerdekommission der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
-
-–
-
-Eidgenössische Rekurskommission für die kollektiven Leistungen der Alters- und Invalidenversicherung
-
-–
-
-Eidgenössische Rekurskommission für die Spezialitätenliste in der Krankenversicherung
-
-–
-
-Eidgenössische Rekurskommission für die Unfallversicherung
-
-–
-
-Eidgenössische Rekurskommission für Heilmittel
-
-–
-
-Eidgenössische Rekurskommission für die medizinische Aus- und Weiterbildung
-
-Eidgenössisches Justiz- und Polizeidepartement
-
-15
 
 12
 
 –
 
-Eidgenössische Rekurskommission für geistiges Eigentum
-
-–
-
-Eidgenössische Rekurskommission für die Aufsicht über die Privatversicherung
-
-–
-
-Schweizerische Asylrekurskommission16
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-Archivierungsverordnung
-
-152.11
-
-–
-
 Eidgenössische Schiedskommission für die Verwertung von Urheberrechten
 und verwandten Schutzrechten
-
-–
-
-Eidgenössische Rekurskommission für Spielbanken
-
-–
-
-Rekurskommission für die Adoptionsvermittlung
-
-Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
-–
-
-Rekurskommission VBS
-
-–
-
-Eidgenössische Rekurskommission für Zivilschutzangelegenheiten
-
-Eidgenössisches Finanzdepartement
-–
-
-Eidgenössische Personalrekurskommission
-
-–
-
-Eidgenössische Steuerrekurskommission
-
-–
-
-Eidgenössische Zollrekurskommission
-
-–
-
-Eidgenössische Alkoholrekurskommission
-
-–
-
-Eidgenössische Rekurskommission für das öffentliche Beschaffungswesen
-
-–
-
-Eidgenössische Rekurskommission für Bauprodukte
-
-–
-
-Rekurskommission für die Staatshaftung
-
-Eidgenössisches Volkswirtschaftsdepartement
-–
-
-Rekurskommission EVD
-
-–
-
-Rekurskommission für Wettbewerbsfragen
-
-Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
-
-16
-
-–
-
-Rekurskommission UVEK
 
 –
 
@@ -897,16 +769,11 @@ Schiedskommission im Eisenbahnverkehr
 
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen (UBI)
 
-Unter Vorbehalt von Art. 21 der V vom 11. Aug. 1999 über die Schweizerische
-Asylrekurskommission [AS 1999 2413].
-
-13
-
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
-Anhang 217
+Anhang 215
 (Art. 2 Abs. 2)
 
 Liste der autonomen Anstalten und ähnlichen
@@ -919,7 +786,8 @@ Die Schweizerische Post
 
 –
 
-Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz
+Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
+Gewässerschutz
 
 –
 
@@ -955,9 +823,7 @@ Swissmedic, Schweizerisches Heilmittelinstitut
 
 b. Anbietepflichtige Stellen:
 
-17
-
-14
+15
 
 –
 
@@ -970,11 +836,13 @@ Pensionskasse des Bundes PUBLICA
 Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2003 2).
 
+13
+
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
-Anhang 318
+Anhang 316
 (Art. 14 Abs. 5)
 
 Liste von Archivgut mit verlängerter Schutzfrist
@@ -1017,9 +885,9 @@ der eidg. Räte: Zentrale Ablage
 1969–1994
 
 Unbegrenzte Schutzfrist; gilt
-nur für Unterschriftenbögen19.
+nur für Unterschriftenbögen17.
 Unbegrenzte Schutzfrist; gilt
-nur für Unterschriftenbögen20.
+nur für Unterschriftenbögen18.
 
 E 1003 (–)
 E 1005 (–)
@@ -1042,9 +910,11 @@ ab 1995
 Hauptgruppe 7
 (Aufsichtseingaben)
 
+16
+17
 18
-19
-20
+
+14
 
 50 Jahre; Kohärenz zu den
 Zugangsbestimmungen zu den
@@ -1061,11 +931,9 @@ Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2007, in Kraft seit 1. Jan. 2
 Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1).
 Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1).
 
-15
-
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -1075,7 +943,7 @@ Bemerkungen
 
 E 1050.8 (–)
 
-Militärkommissionen der eidg. Räte21:
+Militärkommissionen der eidg. Räte19:
 Zentrale Ablage 1946–1991
 
 50 Jahre; gilt nur, soweit die
@@ -1093,11 +961,11 @@ kommission für das Eidg. Militärdepar- Zugangsbestimmungen zu den
 tement: Zentrale Ablage 1990–1991
 Unterlagen der PUK EJPD
 wird gewahrt.
-Bundesversammlung: Sicherheitspoliti- 50 Jahre
-sche Kommissionen 1991–
+Bundesversammlung: Sicherheits50 Jahre
+politische Kommissionen 1991–
 Abteilung für politische
-50 Jahre; gilt nur für UnterlaAngelegenheiten und politische
-gen aus Mandaten zur VertreDirektion:
+50 Jahre; gilt nur für UnterAngelegenheiten und politische
+lagen aus Mandaten zur VertreDirektion:
 tung Fremder Interessen (Az.
 Zentrale Ablage 1946–1979
 B.24), mit Ausnahme jener
@@ -1142,9 +1010,7 @@ E 2001 (E)–01
 
 E 2001 (E)–01
 
-21
-
-16
+19
 
 Vorbehältlich Art. 7 Abs. 1 der Parlamentsverwaltungsverordnung vom 3. Okt. 2003
 (SR 171.115), d.h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse nach
@@ -1152,9 +1018,11 @@ der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder der
 Volksabstimmung, für wissenschaftliche Zwecke und für die Rechtsanwendung
 zur Verfügung stehen.
 
+15
+
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -1253,11 +1121,11 @@ Vereinbarung mit Japan betr.
 Bestände aus dem Zweiten
 Weltkrieg.
 
-17
+16
 
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -1331,8 +1199,6 @@ E 2200.35 (–)
 Schweizer Vertretung, Johannesburg:
 Zentrale Ablage
 
-18
-
 50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (seit
 1966 unter Az 82 und weiteren
 Aktenzeichen), mit Ausnahme
@@ -1357,9 +1223,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
+17
+
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -1472,11 +1340,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-19
+18
 
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -1568,16 +1436,19 @@ Bundesratsbeschlusses
 vom 16.4.2003
 50 Jahre; gilt für Unterlagen,
 die noch in Betrieb stehende
-Gebäude und Anlagen betreffen.
+Gebäude und Anlagen
+betreffen.
+50 Jahre; gilt für Unterlagen,
+die noch in Betrieb stehende
+Gebäude und Anlagen
+betreffen.
 50 Jahre; gilt für Unterlagen,
 die noch in Betrieb stehende
 Gebäude und Anlagen betreffen.
 50 Jahre; gilt für Unterlagen,
 die noch in Betrieb stehende
-Gebäude und Anlagen betreffen.
-50 Jahre; gilt für Unterlagen,
-die noch in Betrieb stehende
-Gebäude und Anlagen betreffen.
+Gebäude und Anlagen
+betreffen.
 50 Jahre; gilt nur für Unterlagen unter der Planposition 006
 (Bundesanwaltschaft).
 Az. 014.04 in 1973/126
@@ -1587,11 +1458,11 @@ vom 16.4.2003
 50 Jahre; gilt nur für Unterlagen unter der Planposition
 0006 (Bundesanwaltschaft).
 
-20
+19
 
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -1615,8 +1486,8 @@ Eidgenössisches Amt für das Zivilstandswesen: Zentrale Ablage 1964
 
 50 Jahre; gilt für die Akzessionen 1995/41, 1995/44,
 1995/304, 1995/305
-50 Jahre; gilt nur für Unterlagen unter der Planposition 405
-(Bundesanwaltschaft).
+50 Jahre; gilt nur für Unterlagen unter der Planposition
+405 (Bundesanwaltschaft).
 
 E 4113 (A)
 1982/54
@@ -1673,11 +1544,13 @@ E 4323 (A)
 E 4324 (A)
 E 4326 (A)
 
+20
+
 50 Jahre; gilt für die Akzession
 2002/56
-120 Jahre; gilt für die Akzession 1994/263 und für Unterlagen in der Aktzession 2002/56
-unter der Planposition D 12
-(Adoptionsunterlagen).
+120 Jahre; gilt für die Akzession 1994/263 und für Unterlagen in der Aktzession
+2002/56 unter der Planposition
+D 12 (Adoptionsunterlagen).
 120 Jahre; gilt für Akzession
 1994/184 (Kartei zu Adoptionsmitteilungen).
 
@@ -1692,11 +1565,9 @@ unter der Planposition D 12
 50 Jahre
 50 Jahre
 
-21
-
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -1760,8 +1631,6 @@ E 5001 (G)
 Direktion der Eidgenössischen
 Militärverwaltung: Zentrale Ablage
 
-22
-
 50 Jahre
 Az. 013.3 in 1986/106;
 1992/71; 1992/72; 1993/173
@@ -1803,9 +1672,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
+21
+
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -1916,11 +1787,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-23
+22
 
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -1990,7 +1861,7 @@ vom 16.4.2003
 50 Jahre; gilt nur für speziell
 bezeichnete klassifizierte
 Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 199022 Art. 15 Abs. 2.
+1. Mai 199020 Art. 15 Abs. 2.
 50 Jahre; nur Position 446.12.
 
 E 5460–01
@@ -2013,32 +1884,32 @@ E 5462 (A)
 
 Flieger- und Fliegerabwehrnachrichtendienst: Zentrale Ablage
 
-22
+20
 
-24
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2.
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2.
 
 SR 510.411
 
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
+23
 
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -2132,17 +2003,17 @@ E 5560 (C)
 E 5560 (D)
 E 5560 (D)
 
+24
+
 50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
 über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
 50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
 über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
 50 Jahre
 
-25
-
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -2187,8 +2058,6 @@ E 7001 (C)
 E 7001 (C)
 
 E 7001 (C)
-
-26
 
 Az. 2240.2 in 1972/96
 Bis zur Aufhebung des
@@ -2249,9 +2118,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
+25
+
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -2361,11 +2232,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-27
+26
 
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -2481,11 +2352,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-28
+27
 
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -2594,11 +2465,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-29
+28
 
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -2706,11 +2577,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-30
+29
 
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -2796,11 +2667,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-31
+30
 
 152.11
 
-Grundrechte
+Archivierungsverordnung
 
 Bestandessignatur
 
@@ -2894,11 +2765,11 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 
-32
+31
 
 152.11
 
-Archivierungsverordnung
+Grundrechte
 
 Bestandessignatur
 
@@ -2942,6 +2813,8 @@ E 9500.52 (–)
 E 9500.222
 E 9500.235 (–)
 
+32
+
 Arbeitsausschuss für Atomfragen:
 Zentrale Ablage ab 1969, 1945–1996
 
@@ -2950,11 +2823,3 @@ Zentrale Ablage ab 1969, 1945–1996
 allgemeinen Akten der Akzession 1993/116, Band 1–6.
 85 Jahre; gilt für Akzession
 2000/172.
-
-33
-
-152.11
-
-34
-
-Grundrechte
