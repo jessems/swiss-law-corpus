@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "50"
 title: "Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/53437/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/53441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10054"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ Gesetz
 vom 17. November1 970 *
 
 Der Grosse Rat des Kantons Luzern,
-in Ausführung von § 16 der Staatsverfassung 1 ;
-nach Einsicht in die Botschaft des Regierungsrates vom 13. Juli 197 0 2 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 13. Juli 197 0 1 , 2
 
 beschliesst:
 §1 3
@@ -39,7 +38,7 @@ ist das Personalgesetz 5 anwendbar. 3b
 Vollamt, Beschäftigungsgrad
 
 Die Regierungsräte stehen im vollamtlichen Staatsdienst. Der Beschäftigungsgrad der Oberrichter sowie der
-Verwaltungsrichter wird durch den Grossen Rat festgelegt.
+Verwaltungsrichter wird durch den Kantonsrat 4a festgelegt.
 1
 
 Die Behördenmitglieder übernehmen keine anderen Aufgaben, die mit der Arbeitslast oder Stellung ihres
@@ -55,9 +54,8 @@ a. Andere Erwerbstätigkeit
 
 Die Behördenmitglieder dürfen keine andere Erwerbstätigkeit ausüben.
 
-Vorbehalten bleiben die Unvereinbarkeitsgründe nach den §§ 20 Absatz 2, 65 Absatz 1 und 75 der
-Staatsverfassung sowie § 2 bis des Gesetzes über die Gerichtsorganisation (GOG) 7 und § 5 des Gesetzes über
-die Organisation des Verwaltungsgerichts 8 .
+Vorbehalten bleiben die Unvereinbarkeitsgründe gemäss der Verfassung sowie § 2 bis des Gesetzes über die
+Gerichtsorganisation 7 und § 5 des Gesetzes über die Organisation des Verwaltungsgerichts 8 . 8a
 2
 
 §4
@@ -70,7 +68,7 @@ privatrechtlichen Unternehmungen angehören, die einen Erwerb bezwecken.
 
 Wenn es im öffentlichen Interesse liegt, kann der Regierungsrat Behördenmitglieder ermächtigen, Organen
 privatrechtlicher Unternehmungen anzugehören; er meldet diese Fälle der Aufsichts- und
-Kontrollkommission 8a des Grossen Rates. 9
+Kontrollkommission 8b des Kantonsrates. 9
 2
 
 § 5 10
@@ -78,7 +76,7 @@ Kontrollkommission 8a des Grossen Rates. 9
 c. Bundesversammlung
 
 Der Schweizerischen Bundesversammlung dürfen nicht mehr als zwei Regierungsräte, zwei Oberrichter
-und zwei Verwaltungsrichter angehören (§§ 65 Abs. 2 und 75 der Staatsverfassung).
+und zwei Verwaltungsrichter angehören. 10a
 1
 
 Werden gleichzeitig mehr als zwei Regierungsräte, zwei Oberrichter oder zwei Verwaltungsrichter in die
@@ -86,11 +84,11 @@ Bundesversammlung gewählt, entscheidet nötigenfalls das Los, wer die Wahl anne
 Regierungsrat, im Obergericht oder im Verwaltungsgericht verbleiben kann.
 2
 
-§ 6 10a
+§ 6 10b
 
 d. Behandlung von Unvereinbarkeitsfällen
 
-Der Grosse Rat ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Mitgliedern des
+Der Kantonsrat ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Mitgliedern des
 Regierungsrates.
 1
 
@@ -99,7 +97,7 @@ und Verwaltungsrichtern. § 2 bis des Gesetzes über die Gerichtsorganisation un
 Organisation des Verwaltungsgerichts sind anwendbar.
 2
 
-Die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988 10b über die Behandlung von
+Die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988 10c über die Behandlung von
 Unvereinbarkeitsfällen sind sinngemäss anwendbar.
 3
 
@@ -107,8 +105,14 @@ Unvereinbarkeitsfällen sind sinngemäss anwendbar.
 
 Amtseid, Amtsgelübde
 
-Die Behördenmitglieder leisten vor dem Grossen Rat spätestens an der ersten Session nach ihrem Amtsantritt
+Die Behördenmitglieder leisten vor dem Kantonsrat spätestens an der ersten Session nach ihrem Amtsantritt
 den Amtseid oder das Amtsgelübde.
+1
+
+Wer den Amtseid oder das Amtsgelübde nicht leistet, verzichtet auf das Amt (§ 32 Abs. 2 der
+Kantonsverfassung 10d ). 10e
+2
+
 §8
 
 Ausübung des Amtes
@@ -168,11 +172,12 @@ ausgeschlossen.
 4
 
 § 13
-1
 
 Besoldung, Nebenansprüche
 
-Der Grosse Rat ordnet die Besoldung und die Nebenansprüche der Behördenmitglieder durch Dekre t 14 .
+Der Kantonsrat ordnet die Besoldung und die Nebenansprüche der Behördenmitglieder durch
+Kantonsratsbeschluss. 14
+1
 
 Die Berechnung und Anerkennung der Ansprüche obliegt dem Regierungsrat. Im Streitfall werden sie nach
 dem Verwaltungsrechtspflegegesetz im Klageverfahren beurteilt. 15
@@ -200,7 +205,7 @@ Für alle Ansprüche aus der Pensionsordnung gilt sinngemäss § 13 Absatz 2. 17
 
 5
 
-Alles Weitere ordnet der Grosse Rat durch Dekret 18 . 17
+Alles Weitere ordnet der Kantonsrat durch Kantonsratsbeschluss. 18
 
 § 15
 1
@@ -237,41 +242,45 @@ Der Präsident: Josef Egli
 Die Sekretäre: Peter Schäli, Josef Frei
 
 * G XVII 711
-1 SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-2 GR 1970 326
+1 GR 1970 326
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 3 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
 173).
 3b Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 4 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
 173).
+4a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 4, 6 und 7 die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
 5 SRL Nr. 51
 6 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
 173).
 7 SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 8 SRL Nr. 41. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-8a Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die
+8a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
+8b Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die
 Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt.
 9 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
 173).
 10 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
 173).
-10a Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+10a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
+10b Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
 173).
-10b SRL Nr. 10
+10c SRL Nr. 10
+10d SRL Nr. 1
+10e Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
 11 Aufgehoben durch Haftungsgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 157).
 12 Aufgehoben durch Haftungsgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 157).
 13 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193).
 13a Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
 173).
-14 Die Besoldung und die Nebenansprüche werden durch Grossratsbeschluss im Sinn von § 47 des Grossratsgesetzes (SRL Nr. 30)
-geordnet.
+
+14 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
 15 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193).
 16 Letzter Satz von Absatz 1 in der Fassung gemäss Änderung vom 1. Februar 1982, in Kraft seit dem 1. Mai 1982 (G 1982 109).
 16a Aufgehoben durch Änderung vom 11. März 1991, in Kraft seit dem 1. Juli 1991 (G 1991 123).
 17 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193), wurde Absatz 4 neu gefasst und Absatz 5 eingefügt.
-
-18 Die Bestimmungen über die Pensionsordnung werden durch Grossratsbeschluss im Sinn von § 47 des Grossratsgesetzes (SRL Nr. 30)
-geordnet.
+18 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 270).
 19 SRL Nr. 20
 20 G IX 175
 21 G III 147 und Z I 261
@@ -337,6 +346,8 @@ Gesetz über
 die Gerichtsorganisation
 (GOG)
 Personalgesetz
+Änderung
+Änderung
 
 13. 9. 88
 11. 3. 91
@@ -373,17 +384,29 @@ G 1996 173
 geändert
 
 26. 6. 01
+28. 4. 08
+28. 4. 08
 
 K 2001 1707
+K 2008 1145
+K 2008 1158
 
 G 2002 305
+G 2008 256
+G 2008 270
 
 §1
+Ingress
+§§ 3, 5, 7, 13, 14
 
+geändert
+geändert
 geändert
 
 6.
 
 7.
+8.
+9.
 
 1
