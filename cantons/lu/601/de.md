@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "601"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/52037/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/52038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9818"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ vom 17. September 1996 *
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996 1 ,
+
 beschliesst:
 
 I. Zweck, Geltungsbereich und Begriffe
@@ -118,7 +119,6 @@ a.
 Die Ziele sind im Erlass zu umschreiben.
 
 b. Die Lenkung der Ausgaben für Staatsbeiträge ist durch Kreditvorbehalte und Höchstsätze in den
-
 Beitragserlassen sicherzustellen.
 c.
 
@@ -280,6 +280,7 @@ aufgeteilt und anteilsmässig ausgerichtet.
 
 durchschnittlicher Beitragssatz oder derjenige Beitragssatz angewendet, für den ein überwiegendes Interesse
 besteht. In besonderen Fällen können Beiträge Dritter oder Staatsbeiträge aufgrund anderer kantonaler
+
 Erlasse in Abzug gebracht werden.
 
 3 Sprechen mehrere Behörden Staatsbeiträge zu, koordiniert in der Regel jene Behörde das Vorgehen, die
@@ -397,6 +398,7 @@ Aufgabe gesetzmässig, sachgerecht und nach den auferlegten Auflagen und Bedingu
 a. schon andere Instanzen, namentlich Bundes- oder Gemeindebehörden, eine Überprüfung unter
 massgeblichen Gesichtspunkten vorgenommen haben oder
 b. es sich um periodisch wiederkehrende, globale oder geringe Staatsbeiträge handelt.
+
 § 25
 
 Nichterfüllung oder mangelhafte Erfüllung
@@ -536,15 +538,15 @@ einer Erfolgskontrolle.
 
 3 Sie unterbreiten die Ergebnisse der Erfolgskontrollen mit ihren Anträgen dem Regierungsrat. Dieser trifft
 
-die notwendigen Massnahmen und erstattet dem Grossen Rat periodisch Bericht über das Ergebnis der
+die notwendigen Massnahmen und erstattet dem Kantonsrat 2 periodisch Bericht über das Ergebnis der
 Prüfung.
 § 33
 
 Kürzung von Staatsbeiträgen
 
-1 Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der Grosse
+1 Damit sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben, kann der
 
-Rat in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
+Kantonsrat in Gesetzen oder Dekreten festgelegte Beitragssätze mit Dekret bis zu 20 Prozent kürzen.
 
 2 Den Kürzungen gehen in der Regel Erfolgskontrollen voraus.
 
@@ -558,7 +560,7 @@ Staatsbeitrags zu überprüfen.
 
 6 Der Regierungsrat kann die im Rahmen einer Programmvereinbarung zugesicherten Beiträge maximal im
 
-gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt. 2
+gleichen Umfang kürzen, wie der Bund seine Beiträge an den Kanton kürzt. 3
 
 V. Zuständigkeit, Rechtsschutz und Strafen
 § 34
@@ -566,18 +568,18 @@ V. Zuständigkeit, Rechtsschutz und Strafen
 Zuständigkeit
 
 Über Gesuche um Staatsbeiträge entscheidet der Regierungsrat, soweit nicht aufgrund von § 36 Absatz 4 des
-Finanzhaushaltgesetzes vom 13. September 1977 3 eine andere Zuständigkeit festgelegt ist.
+Finanzhaushaltgesetzes vom 13. September 1977 4 eine andere Zuständigkeit festgelegt ist.
 § 35
 
 Rechtsschutz
 
 1 Entscheide können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
 
-1972 4 angefochten werden.
+1972 5 angefochten werden.
 
 2 Für Streitigkeiten aus Verträgen ist die verwaltungsgerichtliche Klage nach den Bestimmungen des
 
-Gesetzes über die Verwaltungsrechtspflege 4 gegeben.
+Gesetzes über die Verwaltungsrechtspflege 5 gegeben.
 § 36
 
 Strafbestimmung
@@ -604,7 +606,8 @@ VI. Schlussbestimmungen
 
 Folgende Erlasse werden geändert:
 
-a. Finanzhaushaltgesetz vom 13. September 1977 5
+a. Finanzhaushaltgesetz vom 13. September 1977 6
+
 § 14 Absatz 2f (neu)
 2 Die Staatsrechnung enthält namentlich:
 
@@ -619,11 +622,11 @@ September 1996.
 §§ 31–33
 werden aufgehoben.
 
-b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 6
+b. Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 7
 § 35 Absatz 2
 2 Das Nähere regelt das Staatsbeitragsgesetz vom 17. September 1996.
 
-c. Sozialhilfegesetz vom 24. Oktober 1989 7
+c. Sozialhilfegesetz vom 24. Oktober 1989 8
 § 68 Verjährung
 Der Anspruch auf Rückerstattung der Baukostenbeiträge verjährt nach den Vorschriften des
 Staatsbeitragsgesetzes vom 17. September 1996.
@@ -638,23 +641,26 @@ entscheiden sind.
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum 8 .
+Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum 9 .
 
 Luzern, 17. September 1996
 
 Im Namen des Grossen Rates
+
 Der Präsident: Oswin Bättig
 Der Staatsschreiber: Viktor Baumeler
 
 * K 1996 2542 und G 1996 275
 1 GR 1996 466
-2 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-3 SRL Nr. 600
-4 SRL Nr. 40
-5 SRL Nr. 600
-6 SRL Nr. 709a
-7 SRL Nr. 892
-8 Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207).
+2 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 33 die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
+3 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+4 SRL Nr. 600
+5 SRL Nr. 40
+6 SRL Nr. 600
+7 SRL Nr. 709a
+8 SRL Nr. 892
+9 Die Referendumsfrist lief am 20. November 1996 unbenützt ab (K 1996 3207).
 
 Tabelle der Änderungen des Staatsbeitragsgesetzes vom 17. September 1996 (G 1996 275)
 Nr. der
