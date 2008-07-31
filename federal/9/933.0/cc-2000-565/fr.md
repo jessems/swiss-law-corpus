@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/565"
 title: "Loi fédérale du 8 octobre 1999 sur les produits de construction (LPCo)"
 short: "LPCo"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20010101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les produits de construction
 933.0
 
 (LPCo)
-du 8 octobre 1999 (Etat le 28 décembre 2000)
+du 8 octobre 1999 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 94, al. 2, 95, 97 et 101, de la Constitution1,
@@ -51,7 +51,8 @@ Définitions
 Dans la présente loi, on entend par:
 a.
 
-produit de construction: un produit fabriqué en vue d’être incorporé de façon durable dans des constructions, qu’il s’agisse de bâtiments ou
+produit de construction: un produit fabriqué en vue d’être incorporé de
+façon durable dans des constructions, qu’il s’agisse de bâtiments ou
 d’ouvrages de génie civil;
 
 b.
@@ -75,7 +76,7 @@ RS 819.1
 
 933.0
 
-Industrie
+Industrie de la construction
 
 Section 2
 
@@ -121,7 +122,9 @@ d’utilisation économe et rationnelle de l’énergie.
 
 ces essentielles que doivent remplir les ouvrages sont fixées par le Conseil fédéral,
 qui tient compte du droit international.
-4 Lorsqu’un produit de construction est fabriqué conformément aux normes techniques visées à l’art. 4, il est présumé remplir les exigences énoncées à l’al. 2.
+4 Lorsqu’un produit de construction est fabriqué conformément aux normes techni-
+
+ques visées à l’art. 4, il est présumé remplir les exigences énoncées à l’al. 2.
 5 Les produits de construction qui ne sont pas fabriqués conformément à des spécifi-
 
 cations techniques, mais qui le sont dans les règles de l’art peuvent continuer à être
@@ -134,12 +137,17 @@ Normes techniques
 1 L’autorité fédérale compétente désigne, après consultation des autres offices fédé-
 
 raux intéressés et de la commission des produits de construction (art. 10) et
-d’entente avec l’office fédéral chargé des affaires économiques extérieures, les normes techniques propres à concrétiser les exigences essentielles au sens de l’art. 3, al.
-3.
-2 Dans la mesure du possible, les normes désignées seront des normes internationales harmonisées.
-3 Des organismes suisses de normalisation indépendants peuvent être chargés
+d’entente avec l’office fédéral chargé des affaires économiques extérieures, les normes techniques propres à concrétiser les exigences essentielles au sens de l’art. 3,
+al. 3.
+2 Dans la mesure du possible, les normes désignées seront des normes internationa-
+
+les harmonisées.
+3 Des
+
+organismes suisses de normalisation indépendants peuvent être chargés
 d’élaborer des normes techniques, lorsqu’aucune norme technique harmonisée sur le
 plan international n’est applicable ou en cours d’élaboration.
+
 4 Le titre et la source des normes techniques désignées sont publiés dans la Feuille
 
 fédérale.
@@ -159,8 +167,8 @@ Agrément technique
 fournisseur déterminé eu égard aux exigences essentielles posées aux ouvrages dans
 lesquels ce produit est incorporé.
 2 Un organisme d’agrément (art. 9) peut délivrer un agrément technique pour un
-produit de construction lorsque:
 
+produit de construction lorsque:
 a.
 
 pour un produit, il n’existe ni norme technique ni mandat d’élaborer une
@@ -195,8 +203,6 @@ ques se fonde sur une évaluation de ladite conformité; elle est fournie par la
 conformité établie par un organisme d’évaluation de la conformité visé à l’art. 8.
 2 L’évaluation de la conformité ne peut avoir lieu que si le fabricant:
 
-3
-
 a.
 
 dispose de son propre système de contrôle de la production en usine;
@@ -207,8 +213,7 @@ fait procéder en plus, pour les produits particuliers mentionnés dans les spé
 produit par un organisme d’évaluation de la conformité accrédité ou reconnu
 conformément à l’art. 8.
 
-Le Conseil fédéral règle les modalités de l’évaluation de la conformité.
-
+3 Le Conseil fédéral règle les modalités de l’évaluation de la conformité.
 4 La preuve de la conformité n’est pas nécessaire pour les produits visés à l’art. 3,
 
 al. 5.
@@ -221,7 +226,7 @@ RS 946.51
 
 933.0
 
-Industrie
+Industrie de la construction
 
 Art. 7
 
@@ -233,6 +238,7 @@ technique prévoyant à la fois une déclaration de conformité établie sur la 
 contrôle de la production opéré par le fabricant et un premier examen du produit
 opéré soit par le fabricant soit par un laboratoire reconnu, la déclaration de conformité doit en tout état de cause être établie sur la base d’un premier examen du produit effectué par un laboratoire accrédité ou reconnu selon l’art. 8.
 2 Les produits de construction qui jouent un rôle mineur en matière de santé et de
+
 sécurité peuvent être mis sur le marché lorsque le fabricant fournit une déclaration
 attestant leur conformité aux règles de l’art généralement reconnues et lorsque les
 conditions posées par les autres dispositions fédérales sont remplies. L’office fédéral
@@ -242,7 +248,8 @@ concernés et après consultation de la commission des produits de construction 
 3 Les produits de construction qui ne sont pas fabriqués en série peuvent, pour autant
 
 que les spécifications techniques n’en disposent pas autrement et que les autres dispositions fédérales soient respectées, être mis sur le marché si le fabricant fournit
-une déclaration de conformité après avoir effectué des essais sur des prototypes, assortis d’un contrôle de la production en usine.
+une déclaration de conformité après avoir effectué des essais sur des prototypes,
+assortis d’un contrôle de la production en usine.
 
 Section 3
 Laboratoires de contrôle, organismes d’évaluation de la conformité et
@@ -268,15 +275,16 @@ c.
 
 2 Le Conseil fédéral peut fixer d’autres exigences.
 3 La reconnaissance de rapports d’essai et d’attestations de conformité établis par
-des organismes étrangers est régie par l’art. 18, al. 2 et 3, LETC5.
 
+des organismes étrangers est régie par l’art. 18, al. 2 et 3, LETC5.
 Art. 9
 
 Organismes d’agrément
 
 1 Le Conseil fédéral charge un organisme officiel de délivrer les agréments techni-
 
-ques. Il délègue en outre cette compétence à des organismes privés appropriés, notamment pour certains domaines spécialisés.
+ques. Il délègue en outre cette compétence à des organismes privés appropriés,
+notamment pour certains domaines spécialisés.
 
 5
 
@@ -296,9 +304,9 @@ Section 4
 Commission des produits de construction
 
 Art. 10
-1 Le Conseil fédéral nomme une commission des produits de construction; il en dé-
+1 Le Conseil fédéral nomme une commission des produits de construction; il en
 
-termine les tâches et l’organisation.
+détermine les tâches et l’organisation.
 2 La commission conseille les autorités et les organes chargés d’exécuter la présente
 
 loi et exécute les tâches qui lui sont confiées par le Conseil fédéral.
@@ -345,7 +353,7 @@ RS 235.1
 
 933.0
 
-Industrie
+Industrie de la construction
 
 Section 6
 
@@ -368,12 +376,7 @@ Voies de droit
 1 La procédure est régie par les dispositions générales de la procédure administrative
 
 fédérale.
-2 Les décisions des
-
-organismes d’agrément ainsi que les dispositions prises par
-les organes de contrôle de la Confédération peuvent faire l’objet d’un recours auprès
-de l’une des commissions fédérales de recours prévues par la loi fédérale du
-20 décembre 1968 sur la procédure administrative7.
+2 ...7
 
 Art. 16
 
@@ -420,7 +423,8 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 6
 
-RS 172.021
+Abrogé par le ch. II 52 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 RS 313.0
 RS 946.51
 
@@ -447,4 +451,4 @@ ACF du 27 nov. 2000 (RO 2000 3110)
 
 8
 
-Industrie
+Industrie de la construction
