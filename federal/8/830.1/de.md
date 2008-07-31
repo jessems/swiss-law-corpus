@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Sozialversicherungsrechts
 830.1
 
 (ATSG)
-vom 6. Oktober 2000 (Stand am 1. Januar 2008)
+vom 6. Oktober 2000 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 112 Absatz 1, 114 Absatz 1 und 117 Absatz 1
@@ -1573,11 +1573,8 @@ laufenden Leistungen und festgesetzten Forderungen nicht anwendbar. Wegen
 Selbstverschulden gekürzte oder verweigerte Invaliden- oder Hinterlassenenrenten
 werden jedoch auf Antrag überprüft und gegebenenfalls frühestens vom Inkrafttreten
 dieses Gesetzes an auf Grund von Artikel 21 Absatz 1 und 2 neu festgesetzt.
-2 Die
+2 ...39
 
-Kantone haben ihre Bestimmungen über die Rechtspflege diesem Gesetz
-innerhalb von fünf Jahren nach seinem Inkrafttreten anzupassen. Bis dahin gelten
-die bisherigen kantonalen Vorschriften.
 Art. 83
 
 Änderung bisherigen Rechts
@@ -1598,31 +1595,34 @@ Referendum und Inkrafttreten
 
 Ablauf der Referendumsfrist oder mit seiner Annahme in der Volksabstimmung in
 Kraft.
-Datum des Inkrafttretens:39 1. Januar 2003
+Datum des Inkrafttretens:40 1. Januar 2003
 Art. 83 Abs. 2: 1. März 2001
 
 39
+40
 
 24
 
+Aufgehoben durch Ziff. II 38 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 11. Sept. 2002 (AS 2002 3393).
 
 830.1
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
-Anhang40
+Anhang41
 
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Geschäftsverkehrsgesetz vom 23. März 196241 (GVG)
+1. Geschäftsverkehrsgesetz vom 23. März 196242 (GVG)
 Ingress
 ...
 Art. 43 Abs. 3 Bst. g
 ...
 
-2. Verwaltungsverfahrensgesetz vom 20. Dezember 196842 (VwVG)
+2. Verwaltungsverfahrensgesetz vom 20. Dezember 196843 (VwVG)
 Ingress
 ...
 Art. 1 Abs. 3 zweiter Satz
@@ -1630,14 +1630,14 @@ Art. 1 Abs. 3 zweiter Satz
 Art. 3 Bst. dbis
 ...
 
-3. Kernenergiehaftpflichtgesetz vom 18. März 198343 (KHG)
+3. Kernenergiehaftpflichtgesetz vom 18. März 198344 (KHG)
 Ingress
 ...
-40
 41
-
 42
+
 43
+44
 
 Bereinigt gemäss Ziff. I der V der BVers vom 21. Juni 2002 und des BG vom
 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453 3472 3475; BBl 2002 803).
@@ -1659,32 +1659,32 @@ Sozialversicherung
 Art. 9 Abs. 1
 ...
 
-4. Strassenverkehrsgesetz vom 19. Dezember 195844 (SVG)
+4. Strassenverkehrsgesetz vom 19. Dezember 195845 (SVG)
 Ingress
 ...
 Art. 80
 ...
 
-5. Luftfahrtgesetz vom 21. Dezember 1948 45 (LFG)
+5. Luftfahrtgesetz vom 21. Dezember 1948 46 (LFG)
 Ingress
 ...
 Art. 77 Abs. 1
 ...
 
-6. Zivildienstgesetz vom 6. Oktober 199546 (ZDG)
+6. Zivildienstgesetz vom 6. Oktober 199547 (ZDG)
 Ingress
 ...
 Art. 53 Abs. 2 Bst. b
 Aufgehoben
 
-7. Bundesgesetz vom 20. Dezember 194647 über die Alters- und
+7. Bundesgesetz vom 20. Dezember 194648 über die Alters- und
 Hinterlassenenversicherung (AHVG)
 Ingress
 ...
-44
 45
 46
 47
+48
 
 26
 
@@ -1834,7 +1834,7 @@ Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
-8. Bundesgesetz vom 19. Juni 195948 über die Invalidenversicherung
+8. Bundesgesetz vom 19. Juni 195949 über die Invalidenversicherung
 (IVG)
 Ingress
 ...
@@ -1859,7 +1859,7 @@ Art. 7
 Art. 8 Abs. 4
 ...
 
-48
+49
 
 SR 831.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -1967,7 +1967,7 @@ Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
-9. Bundesgesetz vom 19. März 196549 über Ergänzungsleistungen
+9. Bundesgesetz vom 19. März 196550 über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)
 Ingress
 ...
@@ -1989,12 +1989,13 @@ Art. 3d Abs. 5
 ...
 Art. 6 Abs. 2 und 3
 ...
-Art. 6a
-...
 
-49
+50
 
-SR 831.30. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985
+2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6
+3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007
+6055 Art. 35].
 
 35
 
@@ -2002,6 +2003,8 @@ SR 831.30. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Sozialversicherung
 
+Art. 6a
+...
 Art. 7, 8 und 9a
 Aufgehoben
 Art. 9b
@@ -2017,7 +2020,7 @@ Art. 14 Abs. 1
 Art. 15a
 ...
 
-10. Bundesgesetz vom 25. Juni 198250 über die berufliche
+10. Bundesgesetz vom 25. Juni 198251 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
 Ingress
 ...
@@ -2026,7 +2029,7 @@ Aufgehoben
 Art. 34a
 ...
 
-50
+51
 
 36
 
@@ -2036,7 +2039,7 @@ Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
-11. Bundesgesetz vom 18. März 199451 über die Krankenversicherung
+11. Bundesgesetz vom 18. März 199452 über die Krankenversicherung
 (KVG)
 Ingress
 ...
@@ -2061,7 +2064,7 @@ Art. 21
 Art. 27
 ...
 
-51
+52
 
 SR 832.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -2149,7 +2152,7 @@ Art. 93a Abs. 2
 Art. 95
 Aufgehoben
 
-12. Bundesgesetz vom 20. März 198152 über die Unfallversicherung
+12. Bundesgesetz vom 20. März 198153 über die Unfallversicherung
 (UVG)
 Ingress
 ...
@@ -2162,7 +2165,7 @@ Gliederungstitel vor Art. 1a
 Art. 1a
 Bisheriger Art. 1
 
-52
+53
 
 40
 
@@ -2343,7 +2346,7 @@ Art. 110
 Art. 114 und 115
 Aufgehoben
 
-13. Bundesgesetz vom 19. Juni 199253 über die Militärversicherung
+13. Bundesgesetz vom 19. Juni 199254 über die Militärversicherung
 (MVG)
 Ingress
 ...
@@ -2356,7 +2359,7 @@ Gliederungstitel vor Art. 1a
 Art. 1a
 bisheriger Art. 1
 
-53
+54
 
 46
 
@@ -2510,7 +2513,7 @@ Art. 107
 Art. 112 Abs. 1
 ...
 
-14. Erwerbsersatzgesetz vom 25. September 195254 (EOG)
+14. Erwerbsersatzgesetz vom 25. September 195255 (EOG)
 Ingress
 ...
 Gliederungstitel vor Art. 1
@@ -2528,7 +2531,7 @@ Art. 3
 Art. 17 Abs. 2 zweiter Satz
 ...
 
-54
+55
 
 SR 834.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -2567,11 +2570,11 @@ Art. 29
 Art. 29a
 ...
 
-15. Bundesgesetz vom 20. Juni 195255 über die Familienzulagen
+15. Bundesgesetz vom 20. Juni 195256 über die Familienzulagen
 in der Landwirtschaft (FLG)
 Ingress
 ...
-55
+56
 
 52
 
@@ -2602,11 +2605,11 @@ Art. 22
 Art. 25
 ...
 
-16. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 56 (AVIG)
+16. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 57 (AVIG)
 Ingress
 ...
 
-56
+57
 
 SR 837.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
