@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative aux émoluments liés au trafic des animaux
 (OEmol-TA)
-du 16 juin 2006 (Etat le 1er janvier 2008)
+du 16 juin 2006 (Etat le 1er août 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 15b de la loi du 1er juillet 1966 sur les épizooties1,
@@ -24,12 +24,7 @@ Art. 12
 Champ d’application
 
 La présente ordonnance régit les émoluments perçus:
-a.
-
-auprès des détenteurs d’animaux pour l’identification et l’enregistrement des
-animaux à onglons et pour l’enregistrement du trafic des animaux dans la
-banque de données sur le trafic des animaux;
-
+a.3 auprès des détenteurs d’animaux visés aux ch. 1 à 7 de l’annexe;
 b.
 
 par les services administratifs en vertu du ch. 9 de l’annexe, pour les extraits
@@ -37,13 +32,15 @@ de données ou pour leur évaluation;
 
 c.
 
-auprès de tiers pour la consultation des données visées au ch. 8 de l’annexe.
+auprès de tiers pour la consultation des données visées au ch. 8 de l’annexe;
 
+d.4 auprès des organisations d’élevage, de producteurs, de production sous label
+ou des services sanitaires visés au ch. 8 de l’annexe.
 Art. 2
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments3 s’applique, sauf
+L’ordonnance générale du 8 septembre 2004 sur les émoluments5 s’applique, sauf
 disposition particulière de la présente ordonnance.
 Art. 3
 
@@ -64,17 +61,20 @@ b.
 les rappels de factures non payées.
 
 3 Les frais d’expédition des marques auriculaires sont facturés séparément.
-4 L’exploitant de la banque de données sur le trafic des animaux mentionné dans
-
-l’ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic
 
 RO 2006 2705
 1
 RS 916.40
 2
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6437).
 3
+Nouvelle teneur selon le ch. II de l'O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3579).
+4
+Introduite par le ch. II de l'O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3579).
+5
 RS 172.041.1
 
 1
@@ -83,7 +83,10 @@ RS 172.041.1
 
 Agriculture
 
-des animaux4 facture les émoluments aux détenteurs d’animaux sur mandat de
+4 L’exploitant de la banque de données sur le trafic des animaux mentionné dans
+
+l’ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic
+des animaux6 facture les émoluments aux détenteurs d’animaux sur mandat de
 l’Office fédéral de l’agriculture.
 Art. 4
 
@@ -95,15 +98,15 @@ Art. 5
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux5 est abrogée.
+L’ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux7 est abrogée.
 Art. 6
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2006.
 
-4
-5
+6
+7
 
 2
 
@@ -114,7 +117,7 @@ RS 916.404
 
 Emoluments liés au trafic des animaux
 
-Annexe6
+Annexe8
 (art. 3)
 
 Emoluments liés au trafic des animaux
@@ -176,7 +179,7 @@ de remplacement dans un délai de 24 heures
 
 6. Emolument de traitement selon l’art. 3, al. 2, lors:
 
-6
+8
 
 a.
 
@@ -203,8 +206,8 @@ d’avertissements en raison de factures non payées
 
 20.–
 
-Mise à jour selon le ch. II de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6437).
+Mise à jour selon le ch. II des O du 14 nov. 2007 (RO 2007 6437) et du 25 juin 2008,
+en vigueur depuis le 1er août 2008 (RO 2008 3579) .
 
 3
 
@@ -217,10 +220,12 @@ Agriculture
 
 1.50
 
-8. Emoluments pour les consultations non gratuites visées à l’art.
-6, al. 2, de l’ordonnance du 23 novembre 2005 sur la BDTA7:
+8. Emoluments pour les consultations non gratuites visées à l’art. 6,
+al. 2, de l’ordonnance du 23 novembre 2005 sur la BTDA9 et pour
+l’acquisition et l’utilisation des données selon l’art. 8 de
+l’ordonnance du 23 novembre 2005 sur la BDTA:
 
-7
+9
 
 4
 
