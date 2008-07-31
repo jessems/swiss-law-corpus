@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/39/353_361_363"
 title: "Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten"
 short: "LG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Bundesgesetz
 betreffend die Lotterien
 und die gewerbsmässigen Wetten
-vom 8. Juni 1923 (Stand am 13. Juni 2006)
+vom 8. Juni 1923 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 35 Absatz 3, 34ter, 36 und 64bis der Bundesverfassung1,
@@ -220,155 +220,17 @@ kantonales Recht
 Die Kantone sind berechtigt, die gemeinnützigen oder wohltätigen
 Zwecken dienenden Lotterien in weitergehendem Masse einzuschränken oder ganz auszuschliessen.
 
-2. Prämienanleihen
-Art. 17
-A. Inländische
-Prämienanleihen
-I. Bewilligung
-
-1 Die
-
-Ausgabe von Prämienanleihen im Gebiete der Schweiz ist,
-soweit sie nicht durch den Bund erfolgt, nur mit Bewilligung des Bundesrates gestattet.
-
-2 Das Eidgenössische Finanzdepartement4 hat den Anleihensplan zu
-prüfen und die erforderlichen Bedingungen festzusetzen. Insbesondere
+2. ...
+Art. 17–264
+Art. 275
 
 4
-
-4
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-
-Lotterien und gewerbsmässige Wetten – BG
-
-935.51
-
-kann es die Laufzeit des Anleihens begrenzen, Zahl und Höhe der
-Gewinne und deren Verteilung auf die Laufzeit bestimmen und vorschreiben, zu welchem Zinsfuss das Anleihen verzinslich sein soll.
-Das Unternehmen muss Gewähr bieten für richtige Durchführung.
-3 Für Prämienanleihen, die von einer Gemeinde organisiert werden,
-
-muss auch die Zustimmung der Kantonsregierung eingeholt werden.
-Art. 18
-II. Ausschluss
-der Bewilligung
-
-Prämienanleihen, die Erwerbszwecken dienen und nicht vom Bund,
-einem Kanton oder einer Gemeinde ausgegeben werden, sind von der
-Bewilligung ausgeschlossen.
-Art. 19
-
-III. Veröffentlichung
-
-Die Bewilligung ist samt den an sie geknüpften Bedingungen im
-Schweizerischen Handelsamtsblatt zu veröffentlichen.
-Art. 20
-
-IV. Wirkung
-
-Die Bewilligung hat Wirkung für das ganze Gebiet der Schweiz.
-
-V. Gebühr und
-Kosten
-
-1 Das Eidgenössische Finanzdepartement setzt die Bewilligungsgebühr
-
-Art. 21
-von Fall zu Fall fest.
-2 Die Kosten des Bewilligungsverfahrens trägt der Gesuchsteller.
-
-Art. 22
-VI. Aufsicht
-
-1 Das Eidgenössische Finanzdepartement ist berechtigt, der Unterneh-
-
-mung die nötigen Weisungen zu erteilen. Es überwacht die Befolgung
-dieser Weisungen und der Bedingungen des Anleihens und trifft bei
-Nichtbefolgung die erforderlichen Massnahmen.
-2 Die Unternehmung ist verpflichtet, der Bewilligungsbehörde alle zur
-
-Ausübung der Aufsicht erforderlichen Auskünfte zu geben.
-Art. 235
-VII. Stempel
-
-1 Die Prämienanleihen unterliegen nach Massgabe der eidgenössischen
-
-Stempelgesetzgebung der Stempelabgabe des Bundes.
-2 Soweit die eidgenössische Stempelgesetzgebung ein Prämienanlei-
-
-hen als abgabefrei erklärt, sind seine Lose nach durchgeführtem Bewilligungsverfahren der Eidgenössischen Steuerverwaltung zur An5
-
-Die nach dem 30. Juni 1974 ausgegebenen Prämienanleihen unterliegen nicht mehr der
-Stempelabgabe (BG vom 27. Juni 1973 über die Stempelabgaben – SR 641.10).
-
 5
 
-935.51
+4
 
-Dienstleistungsgewerbe
-
-bringung eines Kontrollstempels
-abstempelung erfolgt unentgeltlich.
-
-einzureichen.
-
-Die
-
-Kontroll-
-
-Art. 24
-B. Ausländische
-Prämienanleihen
-I. Bewilligung
-
-1 Im Auslande ausgegebene Prämienanleihen dürfen in der Schweiz
-
-nur mit Bewilligung des Eidgenössischen Finanzdepartements durchgeführt werden. Sie sollen wenigstens den Anforderungen entsprechen, die an inländische Prämienanleihen gestellt werden.
-2 Die Bewilligung soll nur ausnahmsweise erteilt werden.
-3 Sie ist im Schweizerischen Handelsamtsblatt bekannt zu machen.
-4 Der Gesuchsteller trägt die Kosten des Bewilligungsverfahrens.
-
-Art. 25
-II. Abstempelung
-
-1 Das
-
-einzelne Los der ausländischen Prämienanleihe darf in der
-Schweiz nur dann, wenn es gestempelt ist, verkauft, gekauft oder
-angenommen werden.
-
-2 Die Abstempelung der Lose erfolgt nach Bekanntmachung der Be-
-
-willigung auf Vorweisung hin durch die Eidgenössische Steuerverwaltung.
-3 Die Vorlegung zur Abstempelung kann nur durch Einzelpersonen
-
-oder Firmen erfolgen, die in der Schweiz niedergelassen sind.
-4 Für die Abstempelung ist eine Gebühr zu entrichten, deren Höhe für
-
-jedes Prämienanleihen durch das Eidgenössische Finanzdepartement
-festgesetzt wird und in der öffentlichen Bekanntmachung der Bewilligung mitzuteilen ist.
-Art. 26
-III. Aufsicht
-
-1 Das
-
-Eidgenössische Finanzdepartement ist jederzeit befugt, die
-erforderlichen Massnahmen zur Sicherung der richtigen Durchführung
-der ausländischen Prämienanleihen anzuordnen.
-
-2 Es kann auch die Bewilligung entziehen.
-3 Macht es von dieser Massnahme Gebrauch, so bleibt der Handel mit
-
-vorher abgestempelten Losen dieses Anleihens zulässig.
-Art. 276
-C. ...
-
-6
-
-6
-
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Aufgehoben durch Anhang Ziff. 132 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
@@ -376,74 +238,7 @@ Lotterien und gewerbsmässige Wetten – BG
 
 935.51
 
-Art. 28
-D. Gewerbsmässiger
-Prämienloshandel
-I. Bewilligung
-
-1 Der gewerbsmässige Handel mit Prämienlosen darf nur gestützt auf
-
-eine Bewilligung der zuständigen kantonalen Behörde ausgeübt werden. Die Bewilligungsbehörde sowie Voraussetzungen, Verfahren und
-Gültigkeitsdauer der Bewilligung werden durch das kantonale Recht
-bestimmt.
-2 Die Bewilligung hat auf eine bestimmte Person oder Firma zu lauten,
-
-die im Kanton niedergelassen und im Handelsregister eingetragen sein
-muss. Die Kantone können die Erteilung der Bewilligung an bestimmte Bedingungen knüpfen namentlich an die Leistung einer angemessenen Kaution und an die Bezahlung einer jährlichen Konzessionsgebühr.
-3 Gehilfen und Agenten, die im Dienste des Inhabers einer Bewilli-
-
-gung arbeiten, bedürfen ihrerseits einer besonderen Bewilligung.
-4 Die Erteilung von Bewilligungen an Geschäftsinhaber, Gehilfen und
-
-Agenten ist dem Eidgenössischen Finanzdepartement mitzuteilen und
-in geeigneter Weise öffentlich bekannt zu machen.
-Art. 29
-II. Kontrollmassnahmen
-
-1 Wer gewerbsmässig mit Prämienlosen Handel treibt, hat ein Journal
-
-zu führen, worin jeder Kaufabschluss unter Angabe des Datums, des
-Käufers und der Kaufbedingungen fortlaufend einzutragen ist.
-2 Über jedes Kaufgeschäft ist ein Abschlussdokument in zwei Doppeln
-
-auszufertigen, wovon das eine dem Käufer zu übergeben, das andere
-vom Verkäufer während zehn Jahren aufzubewahren ist.
-3 Journale und Abschlussdokumente sind auf Verlangen den Polizei-
-
-behörden und Gerichten sowie der Eidgenössischen Steuerverwaltung
-zur Einsicht vorzulegen.
-Art. 30
-III. Verbot des
-Verbindens von
-Rechtsgeschäften
-
-Wer den Prämienloshandel gewerbsmässig betreibt, darf nicht Veräusserungsgeschäfte über Prämienlose mit andern Rechtsgeschäften verbinden.
-Art. 31
-
-IV. Entzug der
-Bewilligung
-
-Macht sich der Inhaber der Bewilligung wiederholter Verletzung bundesrechtlicher oder kantonaler Vorschriften schuldig, so kann ihm die
-Bewilligung entzogen werden.
-
-7
-
-935.51
-
-Dienstleistungsgewerbe
-
-Art. 32
-E. Verbotene
-Geschäfte
-
-Untersagt sind:
-der Verkauf auf Abzahlung von Prämienlosen (Ratenloshandel);
-die Veräusserung von Gewinnaussichten aus Prämienanleihen in
-irgendeiner Form, namentlich in Gestalt von so genannten Promessen
-(Heuergeschäft, Kauf über Ziehung u. dgl.) oder durch Bildung so
-genannter Serienlosgesellschaften (Lossyndikate);
-der Hausierhandel mit Losen und das Aufsuchen von Bestellungen auf
-Lose bewilligter Prämienanleihen.
+Art. 28–326
 
 B. Gewerbsmässige Wetten
 Art. 33
@@ -475,22 +270,29 @@ A. Lotterien
 I. Sendung von
 Losen usw.
 
-8
-
 1 Offene Sendungen von Lotterieanzeigen sowie von Losen, Coupons
 
 oder Ziehungslisten von Lotterien und geschlossene Sendungen, bei
 denen aus äusserlichen Anzeichen hervorgeht, dass sie einen derartigen Inhalt haben, werden durch die Post nur dann befördert, wenn der
-
-Lotterien und gewerbsmässige Wetten – BG
-
-935.51
-
 Absender nachweist. dass die Lotterie von der zuständigen Behörde
 bewilligt worden ist.
 2 Bewilligung und deren Entzug sind von der Bewilligungsbehörde
 
 unverzüglich und von Amtes wegen der Generaldirektion der PTTBetriebe7 mitzuteilen.
+6
+7
+
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bezeichnung gemäss Anhang Ziff. 1 des Fernmeldegesetzes vom 21. Juni 1991, in Kraft
+seit 1. Mai 1992 [AS 1992 581]. Heute: «Die Post».
+
+5
+
+935.51
+
+Dienstleistungsgewerbe
+
 Art. 36
 II. Sendung von
 Zeitungen und
@@ -520,62 +322,54 @@ führt, wird mit Gefängnis oder mit Haft bis zu drei Monaten oder mit
 Busse bis zu 10 000 Franken bestraft. Die beiden Strafen können verbunden werden.
 2 Straffrei ist das Einlegen in eine Lotterie.
 
-Art. 39
-2. Verbotener
-Prämienloshandel
+Art. 399
+2. ...
 
-7
+Art. 4010
+3. Hausierhandel
+
+Wer Lose bewilligter Lotterien gewerbsmässig im Hausierverkehr
+verkauft, wird mit Busse bis zu 1000 Franken bestraft.
+Art. 41
+
+1 ...11
+4. Ungehorsam
+gegen Ordnungswer
+den
+vorschriften
+
 8
 
-Wer ohne Bewilligung der zuständigen Behörde gewerbsmässig mit
-Prämienlosen Handel treibt oder von andern treiben lässt,
-wer, ohne die behördliche Bewilligung zu besitzen, sich als Gehilfe
-oder Agent eines andern beim gewerbsmässigen Handel mit Prämienlosen betätigt,
-wer Prämienlose auf Abzahlung verkauft, Gewinnaussichten veräussert, Serienlosgesellschaften bildet,
+9
+10
+11
 
-Bezeichnung gemäss Anhang Ziff. 1 des Fernmeldegesetzes vom 21. Juni 1991, in Kraft
-seit 1. Mai 1992 [AS 1992 581]. Heute: «Die Post».
+6
+
+durch Gesetze, Verordnungen oder durch Verfügung der
+
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Fassung gemäss Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Erstes Lemma aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452;
+BBl 2007 6121).
 
-9
+Lotterien und gewerbsmässige Wetten – BG
 
 935.51
 
-Dienstleistungsgewerbe
-
-wird mit Gefängnis oder Haft bis zu zwei Monaten oder mit Busse bis
-zu 5000 Franken bestraft. Die beiden Strafen können verbunden werden.
-Art. 40
-3. Hausierhandel
-
-Wer Lose bewilligter Prämienanleihen im Hausierverkehr verkauft
-oder Bestellungen auf solche Lose aufsucht,
-wer Lose anderer bewilligter Lotterien gewerbsmässig im Hausierverkehr verkauft,
-wird mit Busse bis zu 1000 Franken bestraft.
-Art. 41
-
-1 Wer bei dem gewerbsmässigen Prämienloshandel den Vorschriften
-4. Ungehorsam
-gegen Ordnungsüber Führung des Journals, über die Abschlussdokumente oder andern
-vorschriften
-
-Kontrollmassnahmen nicht nachkommt,
-wer den durch Gesetze, Verordnungen oder durch Verfügung der
 zuständigen Behörden für Ausgabe und Durchführung von Lotterien
 aufgestellten Vorschriften zuwiderhandelt,
-wer nach Bundesrecht der Abstempelung unterworfene, aber nicht
-abgestempelte Lose eines bewilligten Prämienanleihens verkauft,
-feilbietet oder vermittelt,
+...12
 wird mit Busse bis zu 1000 Franken bestraft.
+2 ...13
 
-2 Die
-
-Strafvorschriften der eidgenössischen Stempelgesetzgebung
-bleiben vorbehalten.
 Art. 42
-
 II. Gewerbsmässige Wetten
 
 Wer verbotene Wetten gewerbsmässig eingeht oder vermittelt oder zu
@@ -590,17 +384,11 @@ III. Gemeinsame
 Bestimmungen
 1. Konfiskation
 
-10
-
 Mit der Bestrafung wegen der in den Artikeln 38, 39, 41 und 42 vorgesehenen Handlungen kann die Konfiskation der vorgefundenen
 Lose, Coupons und Ziehungslisten, des für solche Gegenstände bezogenen Kaufpreises, soweit er noch vorhanden ist, sowie der für das
 verbotene Unternehmen hergestellten Druckschriften und Publikationsmittel verbunden werden.
-
-Lotterien und gewerbsmässige Wetten – BG
-
-935.51
-
 Art. 44
+
 2. Rückfall
 
 Wenn jemand, der wegen Widerhandlung gegen dieses Gesetz bestraft
@@ -614,39 +402,42 @@ Art. 45
 Personen und
 Gesellschaften
 
+12
+
+13
+
 Werden Widerhandlungen gegen die Artikel 38–42 im Geschäftsbetriebe einer juristischen Person oder Gesellschaft begangen, so sind
 die handelnden Organe oder Gesellschafter strafbar.
-Art. 46
 
-4. Anwendung
-des Bundesstrafrechtes
+Drittes Lemma aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452;
+BBl 2007 6121).
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
-Soweit dieses Gesetz nichts Abweichendes bestimmt, findet bei der
-Beurteilung der Widerhandlungen der erste Abschnitt des Bundesgesetzes vom 4. Februar 18539 über das Bundesstrafrecht Anwendung.
+7
+
+935.51
+
+Dienstleistungsgewerbe
+
+Art. 4614
 Art. 47
-
 B. Verfahren
 I. Gerichtsbarkeit
 
 Die Verfolgung und Beurteilung der Widerhandlungen gegen dieses
 Gesetz liegt den Kantonen ob.
-Art. 48
+Art. 4815
 
-II. Gerichtsstand.
-Verbot mehrfacher Strafverfolgung
+II. ...
 
-Für die Verfolgung und Beurteilung der Widerhandlungen gegen dieses Gesetz sind die Behörden des Kantons zuständig, in dem die Tat
-begangen wurde, und diejenigen des Kantons, in welchem der Täter
-wohnt. Das Verfahren ist an dem Orte durchzuführen, an dem es zuerst
-eröffnet wurde. Für die gleiche Widerhandlung dürfen nicht mehrere
-Strafverfolgungen stattfinden.
 Art. 49
-
 III. Gerichtsstand bei
 mehreren
 Teilnehmern
 
-9
+IV. und V. ...
 
 Wird eine Widerhandlung gegen dieses Gesetz von mehreren Personen
 an verschiedenen Orten begangen, so sind die Behörden des Ortes,
@@ -654,37 +445,9 @@ denen die Verfolgung und Beurteilung des Täters obliegt, auch für die
 Verfolgung der Anstifter, Gehilfen und Begünstiger zuständig. Sind an
 der Tat mehrere als Mittäter beteiligt, so sind die Behörden des Ortes
 zuständig, wo die Untersuchung zuerst angehoben wurde.
+Art. 50 und 5116
 
-[AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342
-Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48. BS 3 203 Art. 398 Abs. 2
-Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
-
-11
-
-935.51
-
-Dienstleistungsgewerbe
-
-Art. 50
-IV. Gerichtsstand beim
-Zusammentreffen mehrerer
-Widerhandlungen
-
-Ist jemand wegen mehrerer, zusammenhängender, an verschiedenen
-Orten begangener Widerhandlungen gegen dieses Gesetz verfolgt, so
-sind die Behörden des Ortes, wo er die mit der schwersten Strafe
-bedrohte Tat begangen hat, und die Behörden des Wohnortes des
-Täters auch für die Verfolgung und Beurteilung der übrigen Widerhandlungen zuständig.
-Art. 5110
-
-V. Streitiger
-Gerichtsstand
-
-Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so
-entscheidet die Beschwerdekammer des Bundesstrafgerichts sowohl
-über die Berechtigung als auch über die Pflicht zur Strafverfolgung.
 Art. 52
-
 VI. Kassationsbeschwerde
 
 1 Die Kantonsregierungen haben in diesen Strafsachen sämtliche in
@@ -692,48 +455,39 @@ VI. Kassationsbeschwerde
 ihrem Gebiete ergehenden Gerichtsurteile und Entscheide von Überweisungsbehörden sofort nach dem Erlass in vollständiger Ausfertigung dem Eidgenössischen Justiz- und Polizeidepartement mitzuteilen.
 2 Gegen
 
-Endurteile der kantonalen Gerichte sowie gegen die Entscheide der kantonalen Überweisungsbehörden kann das Eidgenössische Justiz- und Polizeidepartement11 nach Massgabe der Bestimmungen der Artikel 160 ff des Bundesgesetzes vom 22. März 189312
+Endurteile der kantonalen Gerichte sowie gegen die Entscheide der kantonalen Überweisungsbehörden kann das Eidgenössische Justiz- und Polizeidepartement17 nach Massgabe der Bestimmungen der Artikel 160 ff des Bundesgesetzes vom 22. März 189318
 betreffend die Organisation der Bundesrechtspflege beim Bundesgericht Kassationsbeschwerde erheben.
 
-E. Übergangs- und Schlussbestimmungen
-A. Übergangsbestimmungen
-I. ...
-II. Ausländische
-Prämienanleihen
+14
+15
+16
+17
+18
 
-10
-11
-12
+8
 
-13
-
-12
-
-Art. 5313
-Art. 54
-1 Ausnahmsweise können Lose im Auslande ausgegebener Prämien-
-
-anleihen, auch wenn für sie eine Bewilligung gemäss Artikel 24 nicht
-erteilt werden kann, zum Handel in der Schweiz zugelassen werden,
-sofern sie sich zur Zeit des Inkrafttretens dieses Gesetzes als Eigentum
-
-Fassung gemäss Anhang Ziff. 20 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Heute kann der Bundesanwalt die Nichtigkeitsbeschwerde erheben (Art. 268 ff. BStP –
 SR 312.0).
 [AS 28 129 408, 37 716, 43 439 Art. 80 Abs. 2, 44 711; BS 1 152 Art. 16 Bst. c und am
 Schluss, SchlB. Änd. vom 20. Juni 1947, 3 303 Art. 342 Abs. 2 Ziff. 4. BS 3 531 Art.
 169]. Den genannten Bestimmungen entsprechen heute die Art. 268 ff. BStP (SR 312.0).
-Gegenstandslose UeB.
 
 Lotterien und gewerbsmässige Wetten – BG
 
 935.51
 
-oder Pfand im Besitz einer in der Schweiz niedergelassenen Einzelperson oder Firma befanden.
-2 Voraussetzungen und Verfahren der Zulassung werden durch Ver-
+E. Übergangs- und Schlussbestimmungen
+A. Übergangsbestimmungen
 
-ordnung des Bundesrates festgesetzt.
+Art. 5319
+
+Art. 5420
 Art. 55
 B. Schlussbestimmungen
 I. Inkrafttreten
@@ -755,16 +509,21 @@ lichen Vorschriften und trifft die nötigen Massnahmen.
 2 Er ist befugt, auf dem Verordnungswege lotterieähnliche Unterneh-
 
 mungen den in diesem Gesetz über die Lotterien enthaltenen Bestimmungen zu unterwerfen.
-Datum des Inkrafttretens: 1. Juli 192414
+Datum des Inkrafttretens: 1. Juli 192421
 
-14
+19
+20
+21
 
+Gegenstandslose UeB.
+Aufgehoben durch Ziff. II 54 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 30. Okt. 1923 (AS 39 366).
 
-13
+9
 
 935.51
 
-14
+10
 
 Dienstleistungsgewerbe
