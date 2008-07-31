@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096"
 title: "Legge federale del 9 ottobre 1987 concernente il promovimento del l'istruzione dei giovani Svizzeri all'estero (LISE)"
 short: "LISE"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei giovani Svizzeri all’estero
 418.0
 
 (LISE)
-del 9 ottobre 1987 (Stato 13 giugno 2006)
+del 9 ottobre 1987 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 45bis della Costituzione federale1;
@@ -296,20 +296,7 @@ Diritto previgente: abrogazione
 
 La legge federale del 4 ottobre 19744 concernente l’aiuto alle scuole svizzere
 all’estero è abrogata.
-Art. 16
-
-Disposizioni transitorie
-
-1 Le scuole riconosciute giusta il diritto previgente devono adeguarsi alla presente
-
-legge entro tre anni. A quelle che disattendessero il termine il Consiglio federale può
-revocare il riconoscimento.
-2 Il passaggio dal vecchio al nuovo regime d’aiuto finanziario avverrà progressiva-
-
-mente sull’arco dei tre anni. Durante questo triennio, il nuovo ammontare dell’aiuto
-verrà ogni volta comparato con l’ultimo sussidio versato giusta il diritto previgente, e
-la differenza fra gli ammontari verrà compensata, il primo anno in ragione di un
-terzo, il secondo anno in ragione dei due terzi.
+Art. 165
 Art. 17
 
 Referendum ed entrata in vigore
@@ -317,12 +304,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 19885.
+Data dell’entrata in vigore: 1° luglio 19886.
 
 4
 5
+6
 
 [RU 1975 2385]
+Abgrogato dal n. II 19 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 29 giu. 1988 (RU 1988 1100)
 
 5

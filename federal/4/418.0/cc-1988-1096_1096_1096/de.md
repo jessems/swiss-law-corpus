@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096"
 title: "Bundesgesetz vom 9. Oktober 1987 über die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer (Auslandschweizer-Ausbildungsgesetz, AAG)"
 short: "AAG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ junger Auslandschweizerinnen und Auslandschweizer
 418.0
 
 (Auslandschweizer-Ausbildungsgesetz, AAG)
-vom 9. Oktober 1987 (Stand am 13. Juni 2006)
+vom 9. Oktober 1987 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 45bis der Bundesverfassung1,
@@ -278,7 +278,8 @@ Art. 12
 
 Vorbehalt ausländischen Rechts
 
-Das Departement kann Abweichungen von diesem Gesetz zulassen, wenn dies wegen zwingender Vorschriften des Gastlandes notwendig ist.
+Das Departement kann Abweichungen von diesem Gesetz zulassen, wenn dies
+wegen zwingender Vorschriften des Gastlandes notwendig ist.
 
 4
 
@@ -299,20 +300,7 @@ Art. 15
 Aufhebung bisherigen Rechts
 
 Das Bundesgesetz vom 4. Oktober 19744 über die Unterstützung von Schweizerschulen im Ausland wird aufgehoben.
-Art. 16
-
-Übergangsbestimmungen
-
-1 Die nach altem Recht anerkannten Schulen müssen sich innert dreier Jahre den
-
-Vorschriften dieses Gesetzes anpassen. Halten sie diese Frist nicht ein, so kann der
-Bundesrat die Anerkennung entziehen.
-2 Der Übergang von den Beiträgen nach altem Recht zur Finanzhilfe nach diesem
-
-Gesetz wird schrittweise in drei Jahren vollzogen. Dabei wird jeweils die Höhe der
-nach diesem Gesetz errechneten Finanzhilfe dem letzten Beitrag nach altem Recht
-gegenübergestellt. Die Differenz wird innerhalb von drei Jahren in drei gleichen
-Schritten ausgeglichen.
+Art. 165
 Art. 17
 
 Referendum und Inkrafttreten
@@ -320,15 +308,18 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 19885
+Datum des Inkrafttretens: 1. Juli 19886
 
 3
 4
 5
+6
 
 Aufgehoben durch Anhang Ziff. 38 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 [AS 1975 2385]
+Aufgehoben durch Ziff. II 19 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 29. Juni 1988 (AS 1988 1101)
 
 5
