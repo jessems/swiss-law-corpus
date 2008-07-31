@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/116569/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/116591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -42,23 +42,35 @@ Die Regelungen für Lehrkräfte gelten unter Vorbehalt abweichender Bestimmungen
 Personen gemäss Artikel 2 Absatz 2 LAG.
 2. Anstellungsverhältnis
 2.1 Entstehung und Dauer des Anstellungsverhältnisses
-Art. 5
+Art. 5 [Fassung vom 7. 11. 2007]
 Anstellungsbehörde
-1 Anstellungsbehörde ist die Schulkommission. Für Lehrkräfte der Volksschulen und Kindergärten bleibt
+1 Anstellungsbehörde für die Lehrkräfte und die Schulleitungen an den Kindergärten und Volksschulen ist
 
-Artikel 7 Absatz 2 LAG vorbehalten.
-2 In Schulen, die nach dem Gesetz vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die
+die Behörde nach Artikel 7 Absatz 2 LAG.
+2 Das Mittelschul- und Berufsbildungsamt stellt an kantonalen Schulen der Sekundarstufe II und an den
 
-Berufsberatung (BerG [BSG 435.11]) geführt werden, stellt die Schulleitung die Lehrkräfte an. Das
-Mittelschul- und Berufsbildungsamt stellt die Schulleitung von kantonalen Schulen an. In vom Kanton
-subventionierten Schulen bestimmt die Trägerschaft die Anstellungsbehörde der Schulleitung.
-3 Das zuständige Amt der Erziehungsdirektion stellt jene Lehrkräfte befristet an, die eine Aufgabe im
+höheren Fachschulen die gesamtverantwortlichen Schulleitungsmitglieder an.
+3 Die Schulleitungen von kantonalen Schulen der Sekundarstufe II und der höheren Fachschulen stellen
+
+die weiteren Schulleitungsmitglieder und die Lehrkräfte an.
+4 An subventionierten Schulen, die nach dem Gesetz vom 14. Juni 2005 über die Berufsbildung, die
+
+Weiterbildung und die Berufsberatung (BerG [BSG 435.11])
+geführt werden,
+a
+
+bestimmt die Trägerschaft die Anstellungsbehörde der Schulleitung,
+
+b
+
+stellt die Schulleitung die Lehrkräfte an.
+
+5 Das zuständige Amt der Erziehungsdirektion stellt jene Lehrkräfte befristet an, die eine Aufgabe im
 
 Rahmen von schulbezogenen Projekten übernehmen.
 Art. 6
 Ausschreibung
 1 Die Anstellungsbehörde schreibt Funktionen aus, die für länger als ein Jahr besetzt werden sollen.
-
 2 Wird eine Funktion durch eine bereits angestellte Lehrkraft übernommen, kann auf die Ausschreibung
 
 verzichtet werden.
@@ -141,7 +153,6 @@ wenn die Voraussetzungen nach Artikel 9 nicht erfüllt sind.
 
 Anstellungen für Einzellektionen und für Stellvertretungen durch Verordnung.
 Art. 11
-
 Probezeit
 Für die Probezeit gilt Artikel 22 des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01].
 2.2 Auflösung eines Anstellungsverhältnisses infolge von Reorganisation
@@ -203,6 +214,7 @@ Meldung an die Stellenvermittlung
 
 und Beratung oder das Mittelschul- und Berufsbildungsamt die Anstellungsbehörde sowie die betroffenen
 Lehrkräfte und meldet diese der Stellenvermittlung.
+
 2 Die Meldung und Information erfolgt in der Regel neun Monate vor der Auflösung.
 3 Sind die Voraussetzungen der Artikel 14 und 15 nicht erfüllt, erlässt das Amt für Kindergarten,
 
@@ -210,7 +222,6 @@ Volksschule und Beratung oder das Mittelschul- und Berufsbildungsamt auf Gesuch 
 Verfügung.
 2.2.2 Stellenvermittlung
 Art. 17
-
 Stellenvermittlung, Aufgaben
 1 Das Generalsekretariat der Erziehungsdirektion führt die Stellenvermittlung.
 2 Die Stellenvermittlung berät und betreut in Zusammenarbeit mit der Schulleitung die gemeldeten
@@ -261,6 +272,7 @@ Delegation der Aufgaben
 Die Aufgaben gemäss Artikel 19 und 20 Absatz 1 können im Einverständnis mit der bisherigen
 Schulleitung an diese übertragen werden. Sie weist ihre Bemühungen zur Stellenvermittlung schriftlich
 nach.
+
 2.2.3 Mitwirkung der Lehrkraft
 Art. 23
 1 Die Suche nach einer neuen Arbeitsstelle hat Vorrang vor allen anderen Massnahmen und Ansprüchen.
@@ -320,6 +332,7 @@ anrechenbaren Gehalts- oder Vorstufen.
 
 sicher. Ihr steht die dafür erforderliche Akteneinsicht zu.
 3.2 Festlegung des Anfangsgehalts
+
 Art. 29
 Nicht erfüllte Ausbildungsanforderungen
 1 Der Abzug vom Grundgehalt bei nicht erfüllten Ausbildungsanforderungen erfolgt gemäss Anhang 1.
@@ -399,6 +412,7 @@ hin über die Anrechnung zusätzlicher Gehaltsstufen.
 
 Personaldienstleistungen des Amtes für zentrale Dienste der Erziehungsdirektion nach Anhören des
 zuständigen Amtes über die Anrechnung zusätzlicher Gehaltsstufen.
+
 3.3 Individueller Gehaltsaufstieg
 Art. 32
 1 Ein individueller Gehaltsaufstieg nach Artikel 14 LAG wird jeweils auf den folgenden 1. August
@@ -407,7 +421,6 @@ gehaltswirksam, wenn die Lehrkraft zu diesem Zeitpunkt über ein zusätzliches g
 2 Ein Anspruch auf Ausrichtung von zusätzlichen Gehaltsstufen besteht nicht.
 
 3.4 Gehaltsausrichtung bei Krankheit und Unfall
-
 Art. 33
 Gehaltsfortzahlung
 1 Die Gehaltsausrichtung bei Krankheit und Unfall richtet sich für unbefristet angestellte Lehrkräfte nach
@@ -464,13 +477,13 @@ diese Massnahmen einleiten.
 
 kooperativ und aktiv, insbesondere auch indem sie die vereinbarten Massnahmen umsetzen.
 4. Besondere Leistungen
+
 4.1 Zulagen und Prämien
 Art. 36
 Allgemeines
 Die Gewährung von Natural-, Gemeinde-, Funktions- und Arbeitsmarktzulagen sowie von Leistungs- und
 Innovationsprämien ist nicht zulässig.
 Art. 37
-
 Treueprämie
 1 Die Lehrkräfte haben Anspruch auf Treueprämie. Die volle Prämie entspricht einem bezahlten Urlaub
 
@@ -527,7 +540,6 @@ Abweichung bewilligen.
 4 Die bewilligten Abweichungen, welche nicht im gleichen Semester kompensiert werden können, sind in
 
 einer individuellen Pensenbuchhaltung auszuweisen. Negative Saldi können auch ohne Zustimmung der
-
 Lehrkraft ins nächste Schuljahr übertragen werden.
 5 Bei Beendigung der Anstellung wird der aktuelle Saldo der individuellen Pensenbuchhaltung mit dem
 
@@ -577,6 +589,7 @@ Maximaler Beschäftigungsgrad
 Gründen durch Verordnung höher oder tiefer ansetzen.
 5.3 Altersentlastung
 Art. 48
+
 1 Lehrkräfte erhalten nach zurückgelegtem 50., 54. und 58. Altersjahr auf Beginn des nächsten Semesters
 
 eine Altersentlastung. Diese beträgt je vier Prozent des individuellen Beschäftigungsgrads.
@@ -664,7 +677,6 @@ nicht Anstellungsbehörde ist, verfügt sie über Urlaubsgesuche der Lehrkräfte
 6. Berufsauftrag
 6.1 Unterrichten, Erziehen, Beraten, Begleiten
 Art. 52
-
 Allgemeines
 1 Die Lehrkräfte tragen während des Unterrichts und während besonderer Schulveranstaltungen die
 
@@ -716,6 +728,7 @@ nach Anweisung der Schulleitung mit.
 3 Sie arbeiten sowohl fachlich, methodisch-didaktisch wie auch bezüglich der Schulkultur aktiv an der
 
 Qualitätsentwicklung mit.
+
 Art. 58
 Zusammenarbeit
 1 Die Lehrkräfte arbeiten mit den Schülerinnen und Schülern und den Lernenden, den
@@ -770,6 +783,7 @@ eingegangen worden ist, periodisch eine Standortbestimmung in Form eines Mitarbe
 
 Standortbestimmung in Form eines Mitarbeitergesprächs durch.
 Art. 64
+
 Gesprächsinhalt
 1 Das Mitarbeitergespräch ist ein Führungs- und Qualitätsentwicklungsinstrument.
 2 Kernpunkte des Mitarbeitergesprächs sind insbesondere
@@ -842,6 +856,7 @@ Nachweis der Weiterbildung
 Weiterbildung der Lehrkräfte der Volksschule und des Kindergartens.
 Art. 70
 Bewilligungspflicht
+
 1 Die Lehrkräfte müssen für Weiterbildungsveranstaltungen, die während der Unterrichtszeit besucht
 
 werden, ein Urlaubsgesuch bei der Schulleitung einreichen.
@@ -851,7 +866,6 @@ insgesamt höchstens sechs Arbeitstage gewährt werden.
 3 Für Weiterbildungsveranstaltungen gemäss Absatz 1, die von der Erziehungsdirektion als obligatorisch
 
 erklärt werden, muss keine Bewilligung eingeholt werden.
-
 7.2.2 Finanzierung
 Art. 71
 Obligatorische Weiterbildungsveranstaltungen
@@ -912,6 +926,7 @@ spätestens acht Jahre vor der gesetzlichen Pensionierung gewährt.
 4 Ein höchstens dreimonatiger Bildungsurlaub kann bis vier Jahre vor dem Zeitpunkt der gesetzlichen
 
 Pensionierung gewährt werden.
+
 Art. 74
 Gesuchseinreichung
 1 Lehrkräfte stellen der zuständigen Kommission für Bildungsurlaube Gesuche um Bildungsurlaube in der
@@ -919,9 +934,7 @@ Gesuchseinreichung
 Regel mindestens ein Jahr zum Voraus zu.
 2 Lehrkräfte der Sekundarstufe II und der höheren Fachschulen, die im deutschsprachigen Kantonsteil
 
-unterrichten, unterbreiten ihre Gesuche um Bildungsurlaube der zuständigen Abteilung des Mittelschul-
-
-und Berufsbildungsamtes.
+unterrichten, unterbreiten ihre Gesuche um Bildungsurlaube der zuständigen Abteilung des Mittelschulund Berufsbildungsamtes.
 3 Dem Urlaubsgesuch sind die Stellungnahmen der Schulleitung und der Anstellungsbehörde beizulegen.
 
 Die weiteren Beilagen werden durch die Kommission für Bildungsurlaube bzw. durch die zuständige
@@ -971,6 +984,7 @@ Anstellungsbehörde.
 den Rückerstattungsanspruch mit der Lohnforderung verrechnen, soweit dadurch nicht ins
 betreibungsrechtliche Existenzminimum eingegriffen wird.
 Art. 80
+
 Kommissionen für die Beurteilung von Bildungsurlauben
 1. Zusammensetzung
 1 Die Erziehungsdirektion ernennt für die Beurteilung von Bildungsurlauben je eine Kommission für den
@@ -1063,7 +1077,6 @@ des Kalenderjahrs in Rechnung gestellt.
 3 Die Artikel 200 und 201 PV kommen sinngemäss zur Anwendung.
 
 8.2 Nebenbeschäftigung
-
 Art. 85
 Grundsatz
 1 Die Lehrkräfte dürfen keine ehrenamtlichen oder entschädigten Nebenbeschäftigungen ausüben, die
@@ -1137,7 +1150,6 @@ die Informations- und Öffentlichkeitsarbeit.
 geregelt.
 9.2 Pools
 Art. 90
-
 Schuladministration
 1 Die Schuladministration erfüllt Spezialaufgaben im Interesse der gesamten Schule, die nicht Bestandteil
 
@@ -1219,10 +1231,10 @@ für die Sekundarstufe II und die höheren Fachschulen in der besonderen Gesetzg
 
 9.3 Gehalt
 Art. 94
+
 Sonderpool
 Für Aufgaben, die nicht dem Schulleitungspool, dem Schulpool oder dem Informatikpool zugeordnet
 werden können, kann zeitlich befristet ein Sonderpool in Beschäftigungsgradprozenten bewilligt werden
-
 a
 
 für die Volksschule und den Kindergarten durch die Erziehungsdirektion,
@@ -1280,6 +1292,7 @@ Regelung bis zur Pensionierung.
 2 Im Übrigen gilt Artikel 48 Absätze 2, 3, 4 und 5.
 
 Art. 101
+
 Überführung ins neue Gehaltssystem
 1 Lehrkräfte, die mit Inkrafttreten dieser Verordnung nach Anhang 1 oder 2 in eine andere Gehaltsklasse
 
@@ -1335,10 +1348,10 @@ Bern, 28. März 2007
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
+
 Anhang 1
 Zu Artikel 27
 Einstufung der Lehrkräftekategorien in Gehaltsklassen und Bestimmung des Vorstufenabzugs in
-
 Prozent
 
 Anhang 2
@@ -1435,18 +1448,16 @@ Informations- und Weiterbildungsmöglichkeiten für Schülerinnen, Schüler und 
 
 3.3 Der Schulpool wird in Beschäftigungsgradprozenten festgelegt. Er macht 35 Prozent des
 Schulleitungspools gemäss Ziffer 1.3 aus.
-3.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulpool bei zweisprachigen
-Schulen vergrössern, wenn diese durch die Erziehungsdirektion bewilligte «projets
-d’enseignement par immersion» durchführen:
+3.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulpool bei Schulen
+vergrössern, wenn diese Unterricht in der anderen Landessprache als Unterrichtssprache in
+einzelnen Fächern durchführen: [Fassung vom 28. 5. 2008]
 –
 
-bis neun an «projets d’enseignement par immersion» beteiligte Klassen um 3,5 Prozent
-pro Schule,
+bis neun beteiligte Klassen um 3,5 Prozent pro Schule,
 
 –
 
-ab zehn an «projets d’enseignement par immersion» beteiligte Klassen um 7 Prozent
-pro Schule.
+- ab zehn beteiligte Klassen um 7 Prozent pro Schule.
 
 3.5 Die Umwandlung der Beschäftigungsgradprozente des Schulpools in
 Beschäftigungsgradprozente des Schulleitungspools ist ausgeschlossen.
@@ -1467,3 +1478,7 @@ BAG 07–57, in Kraft am 1. 8. 2007
 19.9.2007 V
 über die besonderen Massnahmen im Kindergarten und in der Volksschule, BAG 07–99 (Art. 25), in Kraft
 am 1. 1. 2008
+7.11.2007 V
+Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
+28.5.2008 V
+Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
