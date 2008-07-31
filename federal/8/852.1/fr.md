@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Loi fédérale du 21 mars 1973 sur l'aide sociale et les prêts alloués aux ressortissants suisses à l'étranger (LAPE)"
 short: "LAPE"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur l’assistance des Suisses de l’étranger
 
 852.1
 
-du 21 mars 1973 (Etat le 13 juin 2006)
+du 21 mars 1973 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 45bis de la constitution fédérale1;2
@@ -323,43 +323,26 @@ Chapitre 8
 
 Dispositions transitoires et finales
 
-Art. 23
-
-Dispositions transitoires
-
-1 Dès la date d’entrée en vigueur de la présente loi, la Confédération se charge des
-
-cas d’assistance pendants, sous réserve de l’art. 21, al. 2.
-2 Les instructions et garanties données précédemment et encore valables demeurent
-
-en vigueur; elles seront toutefois adaptées le plus tôt possible aux dispositions de la
-présente loi.
+Art. 238
 
 7
+8
 
 Nouvelle teneur selon le ch. 120 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. II 48 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 5
 
 852.1
+Art. 24
 
 Assistance
 
-3 Les prestations d’assistance déjà accordées au moment de l’entrée en vigueur de la
-
-présente loi sont à la charge de la collectivité à laquelle il incombait jusque-là de les
-assumer.
-4 Les prestations d’assistance accordées avant l’abaissement de l’âge de la majorité
-
-civile à des personnes âgées de 18 à 20 ans ne doivent pas être remboursées.8
-Art. 24
-
 Aide extraordinaire
 
-1 La présente loi ne porte pas atteinte aux dispositions de l’arrêté fédéral du 13 juin
-
-19579 concernant une aide extraordinaire aux Suisses à l’étranger et rapatriés victimes de la guerre de 1939–1945.
+1 ...9
 2 Si des groupes importants de Suisses de l’étranger tombent dans le besoin par suite
 
 de circonstances extraordinaires, le Conseil fédéral est autorisé à déroger aux délais
@@ -379,13 +362,11 @@ Entrée en vigueur
 
 Date de l’entrée en vigueur: 1er janvier 197410
 
-8
 9
 10
 
 6
 
-Introduit par le ch. II 7 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
-(RO 1995 1126 1132; FF 1993 I 1093).
-RS 983.1
+Abrogé par le ch. II 48 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 26 nov. 1973 (RO 1973 1982)

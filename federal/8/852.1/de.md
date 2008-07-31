@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Bundesgesetz vom 21. März 1973 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (BSDA)"
 short: "BSDA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 852.1
 
-vom 21. März 1973 (Stand am 13. Juni 2006)
+vom 21. März 1973 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 45bis der Bundesverfassung1,2
@@ -300,45 +300,12 @@ Verfügungen schweizerischer Vertretungen unterliegen der Beschwerde an das
 Bundesamt.
 
 8. Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 23
-
-Übergangsbestimmungen
-
-1 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes übernimmt der Bund unter
-
-Vorbehalt von Artikel 21 Absatz 2 die hängigen Fürsorgefälle.
-2 Früher erteilte, noch wirksame Anordnungen und Kostengutsprachen bleiben in
-
-Kraft; sie sind jedoch möglichst bald diesem Gesetz anzupassen.
-3 Beim Inkrafttreten dieses Gesetzes bereits gewährte Fürsorgeleistungen werden
-
-dem bisher pflichtigen Gemeinwesen belastet.
-4 Fürsorgeleistungen, die vor der Herabsetzung des zivilrechtlichen Mündigkeitsal-
-
-ters auf 18 Jahre 18–20 jährigen Personen ausgerichtet worden sind, müssen nicht
-zurückerstattet werden.8
-
-7
-8
-
-Fassung gemäss Anhang Ziff. 120 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Eingefügt durch Ziff. II 7 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-
-5
-
-852.1
+Art. 238
 Art. 24
-
-Auslandschweizer
 
 Ausserordentliche Hilfeleistungen
 
-1 Der Bundesbeschluss vom 13. Juni 19579 über eine ausserordentliche Hilfe an
-
-Auslandschweizer und Rückwanderer, die infolge des Krieges von 1939 bis 1945
-Schäden erlitten haben, wird durch dieses Gesetz nicht berührt.
+1 ...9
 2 Geraten
 
 grössere Gruppen von Auslandschweizern durch ausserordentliche
@@ -348,7 +315,23 @@ Art. 25
 Vollzug
 
 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die erforderlichen Ausführungsbestimmungen.
+7
+8
+9
+
+Fassung gemäss Anhang Ziff. 120 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+
+5
+
+852.1
 Art. 26
+
+Auslandschweizer
 
 Schlussbestimmung
 
@@ -357,10 +340,8 @@ Schlussbestimmung
 
 Datum des Inkrafttretens: 1. Januar 197410
 
-9
 10
 
 6
 
-SR 983.1
 BRB vom 26. Nov. 1973 (AS 1973 1982).
