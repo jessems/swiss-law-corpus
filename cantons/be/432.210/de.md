@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/115724/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -66,19 +66,15 @@ Gemeindeverbänden zusammenschliessen.
 3 Die Träger der Volksschule werden im weiteren als Gemeinden bezeichnet.
 
 Art. 6
-Kantonale Schule französischer Sprache
-1 Der Kanton führt im Raum Bern unter Vorbehalt einer angemessenen finanziellen Beteiligung des
-
-Bundes und der Stadt Bern eine Schule französischer Sprache.
-2 Der Grosse Rat regelt durch Dekret ihre Aufgabe und Organisation sowie die Aufnahme von
-
-Schülerinnen und Schülern.
-3 Der Regierungsrat regelt das Weitere durch Verordnung.
-
-Art. 6a [Eingefügt am 12. 9. 1995]
+... [Aufgehoben am 29. 1. 2008]
+Art. 6a [Fassung vom 27. 3. 2007]
 Kantonale Klassen
-1 Der Kanton kann an seinen Maturitätsschulen neunte Schuljahre mit gymnasialem Unterricht führen.
-2 Der Regierungsrat regelt das Weitere durch Verordnung.
+1 Der Kanton kann an seinen Gymnasien neunte Schuljahre mit gymnasialem Unterricht führen.
+2 Wird der gymnasiale Unterricht im neunten Schuljahr an kantonalen Gymnasien angeboten, obliegen
+
+Aufsicht, Führung und Entscheidbefugnisse den zuständigen Behörden gemäss der
+Mittelschulgesetzgebung.
+3 Der Regierungsrat regelt das Weitere durch Verordnung.
 
 Art. 7
 Schulungsort [Fassung vom 12. 9. 1995]
@@ -98,42 +94,42 @@ Erziehungsdirektion auf Gesuch hin über die Zuweisung oder über die Einführun
 Unterrichtsangebotes.
 4 Die Trägergemeinden regeln die Organisation des gymnasialen Unterrichts im neunten Schuljahr. Bietet
 
-eine Gemeinde diesen Unterricht nicht an, regelt sie den Besuch einer andern Sekundarschule oder einer
-Maturitätsschule durch Vertrag. [Fassung vom 12. 9. 1995]
-5 Der Kanton verechnet bei von ihm an Maturitätsschulen geführten neunten Schuljahren grundsätzlich
+eine Gemeinde diesen Unterricht nicht an, regelt sie den Besuch einer andern Sekundarschule oder eines
+kantonalen Gymnasiums durch Vertrag. [Fassung vom 27. 3. 2007]
+5 Wird der gymnasiale Unterricht im neunten Schuljahr an einem kantonalen Gymnasium angeboten,
 
-die fixen und variablen Kosten (ohne Kapitalkosten). [Eingefügt am 12. 9. 1995]
-6 In strittigen Fällen entscheidet die Erziehungsdirektion endgültig. [Entspricht dem bisherigen Absatz 4]
+richtet sich die Kostenaufteilung nach der Mittelschulgesetzgebung. [Fassung vom 27. 3. 2007]
+6 Können sich die Gemeinden nicht über die Höhe der Schulkostenbeiträge gemäss Absatz 2 einigen,
 
+verfügt die zuständige Stelle der Erziehungsdirektion auf Gesuch hin. [Fassung vom 29. 1. 2008]
+Art. 7a [Eingefügt am 29. 1. 2008]
+Spezifischstrukturierte Ausbildungsgänge für Hochbegabte
+1 In einen spezifischstrukturierten Ausbildungsgang für Hochbegabte nach den Bestimmungen der
+
+Interkantonalen Vereinbarung vom 20. Februar 2003 für Schulen mit spezifischstrukturierten Angeboten für
+Hochbegabte [BSG 439.38] kann nur aufgenommen werden, wer über eine Kostengutsprache derjenigen
+bernischen Gemeinde verfügt, in der sie oder er den zivilrechtlichen Wohnsitz hat.
+2 Die Wohnsitzgemeinde leistet eine Kostengutsprache, wenn der spezifischstrukturierte Ausbildungsgang
+
+die Vereinbarkeit von schulischer Ausbildung und Hochbegabungsförderung besser erlaubt als die
+ordentliche öffentliche Schule am Aufenthaltsort und wenn die Schülerin oder der Schüler eine qualifizierte
+Bestätigung ihrer oder seiner Hochbegabung vorweist.
+3 Der Schulkostenbeitrag richtet sich nach den durchschnittlichen Kosten der Gemeinden für den
+
+Schulbetrieb und die Schulinfrastruktur der Volksschule; der Kanton erhebt diese Kosten periodisch neu.
 Art. 8
-Schuljahr, Unterrichtszeit, Ferien
+Schuljahr, Schulzeit und Ferien [Fassung vom 29. 1. 2008]
 1 Das Schuljahr beginnt administrativ am 1. August.
-2 Die Schulzeit beträgt im Jahr
+2 Die Schulzeit beträgt 38 bis 39 Wochen pro Jahr. [Fassung vom 29. 1. 2008]
+3 Die Erziehungsdirektion legt unter Berücksichtigung der regionalen Unterschiede die Ferienzeiten fest.
 
-a
+[Fassung vom 29. 1. 2008]
+4 Im Übrigen ist die Schulkommission im Rahmen der Bestimmungen dieses Gesetzes, der Lehrpläne
 
-an der Primarstufe und an Klassen gemäss Artikel 46 Absatz 2 36–39 Schulwochen;
+und der Ferienfestlegung in der Verteilung der Schul- und der Ferienzeit frei. [Fassung vom 29. 1. 2008]
 
-b
-
-an den übrigen Klassen der Sekundarstufe I 39 Schulwochen; die zuständige Stelle der
-Erziehungsdirektion kann beim Vorliegen besonderer örtlicher Verhältnisse für reine Realklassen
-ausnahmsweise eine abweichende Ferienordnung bewilligen. [Fassung vom 16. 6. 1997]
-Das Nähere regelt der Lehrplan.
-
-3 Die Schulzeit ist zwischen Schuljahresbeginn und Neujahr durch wenigstens eine, im Frühling durch
-
-wenigstens zwei Wochen Ferien zu unterbrechen. Vor dem Unterrichtsbeginn im neuen Schuljahr sind
-ebenfalls wenigstens zwei Wochen Ferien anzusetzen.
-4 Im übrigen ist die Schulkommission im Rahmen der Bestimmungen dieses Gesetzes und der Lehrpläne
-
-in der Verteilung der Schul- und Unterrichtszeit frei. Sie kann Blockzeiten einführen.
-Art. 8a [Eingefügt am 5. 9. 2001]
-Tagesschulen
-1 Die Gemeinden können Tagesschulen führen. Der Besuch ist freiwillig.
-2 Die Gemeinden können vorsehen, dass an die zusätzlichen Kosten der Tagesschule Beiträge zu leisten
-
-sind.
+Art. 8a
+... [Aufgehoben am 29. 1. 2008]
 Art. 9
 Unterrichtsformen und -anforderungen
 1 An der Volksschule werden obligatorische und fakultative Fächer unterrichtet. Der Unterricht umfasst
@@ -141,15 +137,40 @@ Unterrichtsformen und -anforderungen
 auch fächerübergreifende Inhalte und Unterrichtsformen.
 2 Die Unterrichtsinhalte sind im Hinblick auf die Übertritte von der Primarstufe in die Sekundarstufe I und
 
-von der Sekundarstufe I in die höheren Mittelschulen und die Berufsbildung zwischen den beteiligten
-Schulstufen abzustimmen.
+von der Sekundarstufe I in die Mittelschulen [Fassung vom 27. 3. 2007] und die Berufsbildung zwischen den
+beteiligten Schulstufen abzustimmen.
 3 Mit geeigneten Lernformen ist anzustreben, dass Schülerinnen und Schüler die Fähigkeit zu
 
 selbständigem Arbeiten und Lernen sowie zur Zusammenarbeit erwerben.
-Art. 10
-Obligatorischer und fakultativer Unterricht
-1 Der obligatorische Unterricht an der Volksschule umfasst Inhalte aus den Bereichen
+Art. 9a [Eingefügt am 29. 1. 2008]
+Unterrichtssprache
+1 Unterrichtssprache ist
 
+a
+
+Französisch in den Gemeinden des französischsprachigen Kantonsteils und in der kantonalen
+Schule französischer Sprache,
+
+b
+
+Französisch oder Deutsch in den Gemeinden Biel-Bienne und Leubringen,
+
+c
+
+Deutsch in den übrigen Gemeinden.
+
+2 Die Erziehungsdirektion kann Ausnahmen aus historischen Gründen bewilligen.
+3 Die Schulkommissionen können die andere Landessprache als Unterrichtssprache in einzelnen Fächern
+
+zulassen, wenn die Lehrkräfte über die notwendigen Qualifikationen verfügen.
+4 Die Erziehungsdirektion legt die Rahmenbedingungen für den Unterricht in der anderen Landessprache
+
+im Lehrplan fest.
+Art. 10 [Fassung vom 29. 1. 2008]
+Obligatorischer und fakultativer Unterricht
+1 Im deutschsprachigen Kantonsteil umfasst der obligatorische Unterricht an der Volksschule Inhalte aus
+
+den Bereichen
 a
 
 Mensch/Gesellschaft/Religion/Ethik,
@@ -166,10 +187,41 @@ d
 
 Gestalten/Handarbeiten/Werken/Musik/Sport.
 
-2 Zur Vertiefung und Erweiterung sind zusätzliche Angebote als fakultative Unterrichtsgebiete mit Inhalten
+2 Im französischsprachigen Kantonsteil umfasst der obligatorische Unterricht an der Volksschule Inhalte
 
-aus den in Absatz 1 genannten Bereichen vorzusehen.
-3 Der Regierungsrat bestimmt durch Verordnung die obligatorischen und fakultativen Fächer.
+aus den Bereichen
+a
+
+Künste,
+
+b
+
+Körper und Bewegung,
+
+c
+
+allgemein bildender Unterricht,
+
+d
+
+Sprache und Kommunikation,
+
+e
+
+Mathematik und Naturwissenschaften,
+
+f
+
+Mensch und Gesellschaft.
+
+3 In den Gemeinden Biel-Bienne und Leubringen richtet sich der obligatorische Unterricht an
+
+deutschsprachigen Schulen nach Absatz 1, an französischsprachigen Schulen nach Absatz 2.
+4 Zur Vertiefung und Erweiterung sind im deutschsprachigen Kantonsteil fakultative Unterrichtsgebiete mit
+
+Inhalten aus den in Absatz 1, im französischsprachigen Kantonsteil mit Inhalten aus den in Absatz 2
+genannten Bereichen vorzusehen.
+5 Der Regierungsrat bestimmt durch Verordnung die obligatorischen und fakultativen Fächer.
 
 Art. 11
 Niveau- und Förderunterricht
@@ -185,6 +237,30 @@ b
 Förderunterricht für Schülerinnen und Schüler, die fähig sind, in einen höhern Leistungskurs oder
 von der Realschule in die Sekundarschule bzw. von einer Realklasse in eine Sekundarklasse
 überzutreten.
+
+Art. 11a [Eingefügt am 29. 1. 2008]
+Blockzeiten
+1 Der Unterricht findet von Montag bis Freitag statt.
+2 Der Unterricht findet soweit als möglich in Blockzeiten statt.
+3 Die Blockzeiten umfassen mindestens vier Lektionen an den Vormittagen.
+4 Innerhalb einer Gemeinde gelten die gleichen Blockzeiten.
+5 Die Schulkommission kann Abweichungen von den Blockzeiten in folgenden Fällen zulassen:
+
+a
+
+für lokale Feiertage oder zur Verlängerung von Feiertagswochenenden,
+
+b
+
+für besondere Anlässe wie Weiterbildung des Lehrerkollegiums,
+
+c
+
+wenn die Schülertransporte es erfordern,
+
+d
+
+auf der Sekundarstufe I.
 
 Art. 12
 Lehrpläne
@@ -221,7 +297,7 @@ zum Niveau- und Förderunterricht an der Sekundarstufe I,
 
 g
 
-zum gymnasialen Unterricht innerhalb der Schulpflicht,
+... [Aufgehoben am 27. 3. 2007]
 
 h
 
@@ -242,8 +318,12 @@ l
 
 zu den Hausaufgaben. [Die Buchstaben k undl entsprechen den bisherigen Buchstaben j und k]
 
+3 Der Lehrplan für den gymnasialen Unterricht im neunten Schuljahr richtet sich nach der
+
+Mittelschulgesetzgebung. [Eingefügt am 27. 3. 2007]
 Art. 13
 Unentgeltlichkeit
+
 1 An der öffentlichen Volksschule ist der Unterricht unentgeltlich.
 2 Die Gemeinde gibt den Schülerinnen und Schülern die individuellen Lehrmittel und Schulmaterialien
 
@@ -290,34 +370,111 @@ Kommission für Lehrplan- und Lehrmittelfragen.
 2 Die Kommissionen beraten die Erziehungsdirektion in Lehrplan- und Lehrmittelfragen.
 3 Die Erziehungsdirektion ernennt die Mitglieder und bestimmt die Aufgaben.
 
-Art. 14d
-... [Aufgehoben am 6. 6. 2002]
+Art. 14d [Fassung vom 29. 1. 2008]
+Tagesschule
+1. Angebot
+1 Tagesschulangebote tragen zur Erfüllung der Aufgaben der Volksschule bei.
+2 Als Tagesschulangebote gelten:
+
+a
+
+Morgenbetreuung,
+
+b
+
+Mittagsbetreuung mit Verpflegung,
+
+c
+
+Aufgabenbetreuung,
+
+d
+
+Nachmittagsbetreuung.
+
+3 Die Gemeinden haben mindestens diejenigen Tagesschulangebote zu führen, für die eine genügende
+
+Nachfrage besteht.
+4 Sie können die Führung der Tagesschulangebote ganz oder teilweise an Private übertragen, sofern die
+
+Aufsicht durch die Schulkommission und die Zusammenarbeit mit der Schulleitung gewährleistet sind.
+5 Der Regierungsrat regelt durch Verordnung, ab wann die Nachfrage im Sinne von Absatz 3 genügend
+
+ist. Er erlässt zudem Minimalvorschriften über die Qualitätsstandards, insbesondere über die Ausbildung
+des Personals und die Räume, sowie das Qualitätsmanagement.
+
+Art. 14e [Eingefügt am 29. 1. 2008]
+2. Kosten
+1 Die Normlohnkosten abzüglich der anrechenbaren Erträge werden gemäss dem Lastenausgleich
+
+Lehrergehälter vom Kanton und von den Gemeinden getragen.
+2 Der Regierungsrat legt die Normlohnkosten und die anrechenbaren Erträge durch Verordnung fest. Er
+
+kann für Tagesschulen mit tiefem pädagogischem Anspruch andere Ansätze festlegen.
+3 Zur Erhaltung eines ausgeglichenen Finanzhaushalts kann der Regierungsrat den maximalen Umfang
+
+des Tagesschulangebots festlegen, das die Gemeinden anzubieten haben und das gemäss dem
+Lastenausgleich finanziert wird. Er berücksichtigt dabei eine wirksame und optimale Aufgabenerfüllung
+und Organisation der Volksschule.
+Art. 14f [Eingefügt am 29. 1. 2008]
+3. Beschränkung des Angebots
+1 Übersteigt die Nachfrage das gemäss dem Lastenausgleich finanzierte Tagesschulangebot (Art. 14e
+
+Abs. 3), kann die Gemeinde die Zulassung beschränken.
+2 Ist die Zulassung beschränkt, werden Kinder bevorzugt, deren Integration in die Volksschule durch den
+
+Besuch des Tagesschulangebots nachweislich unterstützt werden kann oder deren Eltern
+a
+
+zur Existenzsicherung auf ein Tagesschulangebot angewiesen sind oder
+
+b
+
+berufstätig sind oder
+
+c
+
+in einer Erstausbildung stehen.
+
+3 Der Regierungsrat regelt die Zulassung im Weiteren durch Verordnung.
+
+Art. 14g [Eingefügt am 29. 1. 2008]
+4. Freiwilligkeit der Nutzung
+Es steht den Eltern frei, das Tagesschulangebot zu nutzen.
+Art. 14h [Eingefügt am 29. 1. 2008]
+5. Gebühren
+1 Für die Nutzung des Tagesschulangebots erheben die Gemeinden Gebühren von den Eltern.
+2 Die Gebühren bemessen sich nach dem Aufwand und berücksichtigen die Einkommens- und die
+
+Vermögenssituation der Eltern sowie die Familiengrösse.
+3 Der Regierungsrat regelt die Gebühren durch Verordnung.
+
 Art. 15
 Fürsorgemassnahmen, Berufswahlvorbereitung
 Der Regierungsrat kann die Mitwirkung der Schule bei Fürsorgemassnahmen und die Zusammenarbeit
 der Schule mit der Berufsberatung durch Verordnung regeln.
 Art. 16
-
 Kirchlicher Unterricht
 1 Im Abschlussjahr des kirchlichen Unterrichts ist der Stundenplan so zu gestalten, dass für diesen
 
 Unterricht zwei Lektionen pro Woche während der ordentlichen Schulzeit frei bleiben. Die obligatorische
 Lektionenzahl pro Woche gemäss Lehrplan darf für die einzelnen Schülerinnen und Schüler jedoch nicht
 unterschritten werden.
-2 Zwischen den örtlichen Kirchen- und Schulbehörden kann unter Beizug der Lehrerschaft eine andere
+2 Zwischen den örtlichen Kirchenbehörden und der Schulleitung kann eine andere Ordnung getroffen
 
-Ordnung getroffen werden, wobei die von der Schule freizuhaltende Unterrichtszeit gemäss Absatz 1
-insgesamt nicht überschritten werden darf. Wenn keine Einigung erreicht wird, entscheidet die
-Erziehungsdirektion endgültig.
+werden, wobei die von der Schule freizuhaltende Unterrichtszeit gemäss Absatz 1 insgesamt nicht
+überschritten werden darf. Wenn keine Einigung erreicht wird, entscheidet die zuständige Stelle der
+Erziehungsdirektion. [Fassung vom 29. 1. 2008]
 3 Die Gemeinden stellen den anerkannten Landeskirchen für deren kirchlichen Unterricht nötigenfalls
 
-Schulräume zur Verfügung. Bei Meinungsverschiedenheiten entscheidet die Erziehungsdirektion
-endgültig.
-4 Auf Gesuch der zuständigen kirchlichen Instanzen gibt die Schulkommission den Schülerinnen und
+Schulräume zur Verfügung. Bei Meinungsverschiedenheiten entscheidet die zuständige Stelle der
+Erziehungsdirektion. [Fassung vom 29. 1. 2008]
+4 Auf Gesuch der zuständigen kirchlichen Instanzen gibt die Schulleitung [Fassung vom 29. 1. 2008] den
 
-Schülern im Rahmen des kirchlichen Unterrichts an der Primarstufe insgesamt bis zu zwei Tagen, an der
-Sekundarstufe I insgesamt bis zu drei Tagen frei. Die auf der Primarstufe unbeanspruchten Tage sind
-nicht übertragbar. Auf die schulorganisatorischen Verhältnisse ist angemessen Rücksicht zu nehmen.
+Schülerinnen und Schülern im Rahmen des kirchlichen Unterrichts an der Primarstufe insgesamt bis zu
+zwei Tagen, an der Sekundarstufe I insgesamt bis zu drei Tagen frei. Die auf der Primarstufe
+unbeanspruchten Tage sind nicht übertragbar. Auf die schulorganisatorischen Verhältnisse ist
+angemessen Rücksicht zu nehmen.
 5 ... [Aufgehoben am 16. 6. 1997]
 
 III. ... [Titel aufgehoben am 5. 9. 2001]
@@ -360,16 +517,15 @@ Andere Schulung
 
 Sonderschulen oder Heimen geschult werden oder erhalten auf andere Weise Pflege, Erziehung,
 Förderung und angemessene Ausbildung.
-2 Das Schulinspektorat bewilligt eine anderweitige Schulung oder Förderung nach Anhören der Eltern, der
+2 Das regionale Schulinspektorat bewilligt eine anderweitige Schulung oder Förderung nach Anhören der
 
-Lehrerschaft und der Schulkommission sowie auf Grund eines begründeten Antrages einer kantonalen
-Erziehungsberatungsstelle, gegebenenfalls des Kinder- und Jugendpsychiatrischen Dienstes oder des
-schulärztlichen Dienstes. [Fassung vom 5. 9. 2001]
+Eltern, der Lehrerschaft und der Schulleitung sowie auf Grund eines begründeten Antrages einer
+kantonalen Erziehungsberatungsstelle, gegebenenfalls des Kinder- und Jugendpsychiatrischen Dienstes
+oder des schulärztlichen Dienstes. [Fassung vom 29. 1. 2008]
 3 Die Schulkommission wacht darüber, dass die Eltern des Kindes innert nützlicher Frist das Nötige
 
 anordnen. Sind diese säumig, benachrichtigt sie die Vormundschaftsbehörde.
 Art. 19
-
 Besondere Vorschriften, Fürsorgegesetzgebung
 Über den Unterricht an Sonderschulen und in Heimen, die Wählbarkeit der Lehrkräfte und die Aufsicht
 über die Sonderschulen und Heime erlässt der Regierungsrat die nötigen Verordnungen. Im übrigen
@@ -383,6 +539,7 @@ besonderen Verhältnissen angepassten Unterricht zu sorgen.
 
 Kosten dieses Unterrichtes.
 IV. Weiterbildungsklassen [Titel aufgehoben am 7. 6. 2000]
+
 Art. 21
 ... [Aufgehoben am 7. 6. 2000]
 V. Die Schülerinnen und Schüler
@@ -390,35 +547,38 @@ Art. 22
 Schulpflicht, Rückstellung, Zuweisung
 1 Jedes Kind, das vor dem 1. Mai das sechste Altersjahr zurückgelegt hat, wird auf diesen Zeitpunkt
 
-schulpflichtig. In begründeten Fällen kann die Schulkommission, gestützt auf ein Gesuch der Eltern sowie
-auf den begründeten Antrag einer kantonalen Erziehungsberatungsstelle, einen früheren Eintritt gestatten.
+schulpflichtig. In begründeten Fällen kann die Schulleitung [Fassung vom 29. 1. 2008] , gestützt auf ein
+Gesuch der Eltern sowie auf den begründeten Antrag einer kantonalen Erziehungsberatungsstelle, einen
+früheren Eintritt gestatten.
 2 Im Interesse ihrer seelischen, geistigen oder körperlichen Entwicklung können Kinder von der
 
-Schulkommission bei Schuleintritt oder bis sechs Monate danach um ein Jahr zurückgestellt oder einer
-besondern Klasse nach Artikel 17 Absatz 2 zugewiesen werden. Vor einer solchen Verfügung sind neben
-den Eltern und der Lehrerschaft eine kantonale Erziehungsberatungsstelle, der Kinder- und
-Jugendpsychiatrische Dienst oder der schulärztliche Dienst anzuhören. [Fassung vom 5. 9. 2001]
+Schulleitung [Fassung vom 29. 1. 2008] bei Schuleintritt oder bis sechs Monate danach um ein Jahr
+zurückgestellt oder einer besonderen Klasse nach Artikel 17 Absatz 2 zugewiesen werden. Vor einer
+solchen Verfügung sind neben den Eltern und der Lehrerschaft eine kantonale Erziehungsberatungsstelle,
+der Kinder- und Jugendpsychiatrische Dienst oder der schulärztliche Dienst anzuhören. [Fassung vom 5. 9.
+2001]
+
 Art. 23 [Fassung vom 5. 9. 2001]
 Überspringen von Schuljahren
 Schülerinnen und Schülern mit besonderen Fähigkeiten und fortgeschrittener Entwicklung kann die
-Schulkommission auf Gesuch der Eltern und auf Antrag einer kantonalen Erziehungsberatungsstelle das
-Überspringen von Schuljahren gestatten. Die Lehrerschaft ist vorher anzuhören.
+Schulleitung [Fassung vom 29. 1. 2008] auf Gesuch der Eltern und auf Antrag einer kantonalen
+Erziehungsberatungsstelle das Überspringen von Schuljahren gestatten. Die Lehrerschaft ist vorher
+anzuhören.
 Art. 24
 Vorzeitige Entlassung, zusätzliches Schuljahr
-1 Liegen zwingende Gründe vor, kann das Schulinspektorat auf Gesuch der Eltern oder auf Antrag der
+1 Liegen zwingende Gründe vor, kann die Schulkommission auf Gesuch der Eltern oder auf Antrag der
 
-Schulkommission und nach Anhören der Eltern Schülerinnen und Schüler vom Abschluss des achten
+Schulleitung und nach Anhören der Eltern Schülerinnen und Schüler vom Abschluss des achten
 Schuljahres hinweg aus der Schulpflicht entlassen. Die Lehrerschaft und in der Regel eine kantonale
-Erziehungsberatungsstelle sind vorgängig anzuhören.
+Erziehungsberatungsstelle sind vorgängig anzuhören. [Fassung vom 29. 1. 2008]
 2 Zur Erlangung einer abgeschlossenen Volksschulbildung können bildungswillige Schülerinnen und
 
 Schüler auf Gesuch der Eltern die neunte Klasse als zehntes Schuljahr unentgeltlich an der bisherigen
 Schule besuchen. Vermögen sie dem Unterricht nicht zu folgen oder bereiten sie durch ihr Verhalten
 besondere Schwierigkeiten, kann die Schulkommission den Besuch verweigern oder sie vom Besuch
 ausschliessen.
-3 Eine freiwillige Wiederholung des neunten Schuljahres an der bisherigen oder an einer anderen Schule
+3 ... [Aufgehoben am 29. 1. 2008]
 
-ist nur ausnahmsweise und mit Bewilligung des Schulinspektorates möglich.
 Art. 25
 Schülerbeurteilung
 1 Den Schülerinnen und Schülern werden periodisch Berichte oder Zeugnisse ausgestellt, ab dem dritten
@@ -447,39 +607,43 @@ der Ergebnisse des Übertrittsverfahrens.
 2 In eine Sekundarklasse werden Schülerinnen und Schüler aufgenommen, bei denen sich begründet
 
 annehmen lässt, dass sie den erhöhten Anforderungen des Unterrichts genügen werden.
+
 3 Für den ganzen Kanton gilt ein einheitlich gestaltetes Übertrittsverfahren. Das Nähere, insbesondere
 
 den Beizug der Eltern, die Mitwirkung der Lehrerschaft der vorbereitenden und der weiterführenden
 Klassen oder Schulen bei den Eignungsabklärungen sowie das Vorgehen beim Übertrittsentscheid, regelt
 der Regierungsrat [Fassung vom 16.6.1997] .
-4 Der Regierungsrat [Fassung vom 16. 6. 1997] regelt den Schultypenwechsel und die Zulassung zum
+4 Der Regierungsrat regelt den Schultypenwechsel und die Zulassung zum Vorbereitungsunterricht für
 
-Vorbereitungsunterricht für den Übertritt in die Sekundarstufe II.
+den Übertritt in die Sekundarstufe II. Die Mittelschulgesetzgebung bleibt vorbehalten. [Fassung vom 27. 3.
+2007]
+
 Art. 27
 Absenzen, Dispensation
 1 Die Schülerinnen und Schüler haben den Unterricht im zeitlichen Rahmen des Stundenplans zu
 
 besuchen.
-2 In jeder Schulklasse ist eine Kontrolle der Absenzen zu führen. Das Nähere, insbesondere die
-
-Entschuldigungsgründe, regelt der Regierungsrat [Fassung vom 16. 6. 1997] .
+2 In jeder Schulklasse ist eine Kontrolle der Absenzen zu führen. [Fassung vom 29. 1. 2008]
 3 Die Eltern sind berechtigt, ihre Kinder nach vorgängiger Benachrichtigung der Schule an höchstens fünf
 
 Halbtagen pro Schuljahr nicht zur Schule zu schicken.
-4 Zusätzlich können in begründeten Fällen Schülerinnen und Schüler teilweise oder vorübergehend ganz
+4 Zusätzlich kann die Schulleitung in begründeten Fällen Schülerinnen und Schüler teilweise oder
 
-vom Schulbesuch befreit werden. Für Dispensationen bis zu insgesamt einer Schulwoche pro Schuljahr ist
-die Schulkommission, für längerdauernde das Schulinspektorat zuständig. Der Regierungsrat [Fassung
-vom 16 .6. 1997] erlässt Vorschriften.
+vorübergehend ganz vom Schulbesuch befreien. [Fassung vom 29. 1. 2008]
+5 Der Regierungsrat regelt die Absenzen und Dispensationen durch Verordnung. [Eingefügt am 29. 1.
+
+2008]
+
 Art. 28
 Disziplin, Massnahmen
 1 Die Schule sorgt für einen geordneten Schulbetrieb und ein förderliches Lernklima. Die Schülerinnen
 
 und Schüler haben die Regeln der Schule für das Zusammenleben einzuhalten sowie die Anordnungen
-der Lehrerschaft und der Schulbehörde zu befolgen. [Fassung vom 5. 9. 2001]
-2 Die Lehrerschaft ist ermächtigt, gegenüber fehlbaren Schülerinnen und Schülern diejenigen
+der Lehrerschaft und der Schulleitung [Fassung vom 29. 1. 2008] zu befolgen. [Fassung vom 5. 9. 2001]
+2 Die Lehrerschaft und die Schulleitung [Fassung vom 29. 1. 2008] sind ermächtigt, gegenüber fehlbaren
 
-Massnahmen zu ergreifen, die zur Aufrechterhaltung des geordneten Schulbetriebes nötig sind.
+Schülerinnen und Schülern diejenigen Massnahmen zu ergreifen, die zur Aufrechterhaltung des
+geordneten Schulbetriebes nötig sind.
 3 Die Schule orientiert frühzeitig die Schulkommission und zieht Fachstellen bei, nötigenfalls werden
 
 Massnahmen wie Versetzung in eine andere Klasse, in ein anderes Schulhaus oder an eine Schule einer
@@ -492,10 +656,10 @@ vom 5. 9. 2001]
 
 beeinträchtigen, können von der Schulkommission während höchstens zwölf Schulwochen pro Schuljahr
 teilweise oder vollständig vom Unterricht ausgeschlossen werden. [Eingefügt am 5. 9. 2001]
-6 Bei einem Ausschluss sorgen die Eltern nötigenfalls unter Beizug von Fachstellen und mit Hilfe der
+6 Bei einem Ausschluss sorgt die von der Gemeinde beauftragte Fachstelle in Zusammenarbeit mit den
 
-Schulbehörde für eine angemessene Beschäftigung. Die Schule plant rechtzeitig die Wiedereingliederung.
-[Eingefügt am 5. 9. 2001]
+Eltern und mit Hilfe der Lehrerschaft und der Schulleitung für eine angemessene Beschäftigung. Die
+Schule plant rechtzeitig die Wiedereingliederung. [Fassung vom 29. 1. 2008]
 7 Die betroffenen Schülerinnen und Schüler sowie ihre Eltern sind vor einer Verfügung gemäss den
 
 Absätzen 3 bis 5 anzuhören. Die Schulkommission kann allfälligen Beschwerden die aufschiebende
@@ -508,13 +672,14 @@ Art. 29
 Mängel in Erziehung und Pflege
 1 Sind Anzeichen für Mängel in der Erziehung oder Pflege oder für eine anderweitige Gefährdung der
 
-Schülerinnen und Schüler vorhanden, informiert die Lehrerschaft die Eltern direkt oder über die
-Schulkommission.
+Schülerinnen und Schüler vorhanden, informiert die Lehrerschaft oder die Schulleitung die Eltern.
+[Fassung vom 29. 1. 2008]
 2 Nötigenfalls benachrichtigt die Schulkommission die Vormundschaftsbehörde. Zum Schutz des Kindes
 
 kann in Ausnahmefällen die Benachrichtigung der Vormundschaftsbehörde ohne vorgängige Information
 der Eltern erfolgen.
 Art. 30
+
 ... [Aufgehoben am 16. 6. 1997]
 VI. Die Eltern
 Art. 31
@@ -522,7 +687,9 @@ Zusammenarbeit, Elternmitsprache
 1 Die in diesem Gesetz den Eltern übertragenen Rechte und Pflichten werden durch die im
 
 Zivilgesetzbuch [SR 210] bezeichneten Personen und nach dessen Bestimmungen ausgeübt.
-2 Schulkommission, Lehrerschaft und Eltern sind gegenseitig zur Zusammenarbeit verpflichtet.
+2 Schulkommission, Schulleitung, Lehrerschaft und Eltern sind gegenseitig zur Zusammenarbeit
+
+verpflichtet. [Fassung vom 29. 1. 2008]
 3 Die Eltern sind von der Schule regelmässig und in angemessener Weise über die schulische
 
 Entwicklung und das Verhalten ihrer Kinder sowie über wichtige Geschehnisse und Vorhaben im
@@ -548,72 +715,72 @@ Strafe bei Schulversäumnis, Massnahmen
 
 der allgemeinen Strafzumessungsgrundsätze insbesondere die versäumte Unterrichtszeit. [Fassung vom
 14. 12. 2004]
-2 Die Urteile sind nach Eintritt der Rechtskraft unverzüglich dem Schulinspektorat und der
+2 Die Urteile sind nach Eintritt der Rechtskraft unverzüglich der Schulkommission und der Schulleitung
 
-Schulkommission zuzustellen. Die eingegangenen Bussen sind den Gemeinden zu überweisen.
+zuzustellen. [Fassung vom 29. 1. 2008] Die eingegangenen Bussen sind den Gemeinden zu überweisen.
 3 Stellt das Gericht fest, dass eine Schülerin oder ein Schüler gefährdet oder verwahrlost ist,
 
-benachrichtigt es die zuständige Vormundschaftsbehörde; hievon gibt es der zuständigen Schulbehörde
-Kenntnis.
-VII. Die Lehrerinnen und Lehrer
-Art. 34
-... [Aufgehoben am 25. 9. 2005]
-Art. 35 [Fassung vom 5. 9. 2001]
-Teilnahme an Schulkommissionssitzungen
-1 Eine durch die Lehrerkonferenz gewählte Abordnung der Lehrerschaft nimmt mit beratender Stimme
+benachrichtigt es die zuständige Vormundschaftsbehörde; hievon gibt es der zuständigen
+Schulkommission und der Schulleitung [Fassung vom 29. 1. 2008] Kenntnis.
+VII. Organisation und Führung der Schulen [Titel Fassung vom 29. 1. 2008]
+Art. 34 [Fassung vom 29. 1. 2008]
+Organisation
+1 Die Gemeinden legen die Schulen als die Organisationseinheiten fest, die die Aufgaben der Volksschule
 
-und Antragsrecht an den Verhandlungen der Schulkommission teil. Die Kommission kann die Anwesenheit
-der gesamten Lehrerschaft oder einzelner Lehrerinnen und Lehrer verlangen. Jede Lehrkraft ist berechtigt,
-ihre persönlichen Anliegen vor der Kommission zu vertreten. Werden Befugnisse einer zentralen Behörde
-zugewiesen, gilt die Regelung sinngemäss.
-2 Die Lehrerinnen und Lehrer treten in den Ausstand bei Verhandlungen, die sie, eine Kollegin oder einen
+erfüllen.
+2 Die Schulen werden von Schulkommissionen beaufsichtigt und von Schulleitungen geführt. Vorbehalten
 
-Kollegen persönlich betreffen, sowie bei Anstellungen, wenn die Schulkommission ihre Anwesenheit nicht
-ausdrücklich wünscht.
-3 Auf Verlangen der Mehrheit ihrer Mitglieder kann die Schulkommission, nach Anhören der Lehrerschaft,
+bleibt Absatz 3.
+3 Die Gemeinden können Aufgaben und Befugnisse, die die Volksschulgesetzgebung oder die
 
-einzelne Geschäfte ohne die Lehrerschaft behandeln.
-4 Die Schulleitung wohnt allen Sitzungen der Schulkommission mit beratender Stimme und Antragsrecht
+Lehreranstellungsgesetzgebung den Schulkommissionen zuweist, der Schulleitung oder anderen
+Gemeindebehörden übertragen. Die Trennung zwischen der Aufsicht durch politische Gemeindebehörden
+und der pädagogischen und betrieblichen Führung der Schulen durch die Schulleitungen ist jedoch zu
+beachten.
+Art. 35 [Fassung vom 29. 1. 2008]
+Schulkommissionen
+1 Die Schulkommissionen stellen die gute Führung der Schulen sicher.
 
-bei, soweit sie nicht persönlich betroffen ist.
-5 Im Übrigen gilt die Ausstandsregelung des Gemeindegesetzes vom 16. März 1998 [BSG 170.11] (GG).
+2 Die Schulkommissionen
 
-Art. 36 [Fassung vom 20. 1. 1993]
-Anstellung und Gehalt
-Anstellung und Gehalt der Lehrkräfte werden in der Lehreranstellungsgesetzgebung geregelt.
+a
+
+sorgen dafür, dass jedes Kind die Volksschule gemäss der kantonalen Gesetzgebung besucht,
+
+b
+
+sorgen für die Verankerung der Schulen in der Gemeinde,
+
+c
+
+legen die strategische Ausrichtung der Schulen fest,
+
+d
+
+nehmen die übrigen Aufgaben und Befugnisse gemäss der Volksschulgesetzgebung, der
+Lehreranstellungsgesetzgebung und den Bestimmungen der Gemeinde wahr.
+
+Art. 36 [Fassung vom 29. 1. 2008]
+Schulleitungen
+Den Schulleitungen obliegt die pädagogische und die betriebliche Führung der Schulen.
 Art. 37–42
 ... [Aufgehoben am 20. 1. 1993]
-Art. 43
-Schulleitung
-1 Die Schulkommission stellt nach Anhören der Lehrerkonferenz die Schulleitung an. [Fassung vom 20. 1.
+Art. 43 [Fassung vom 29. 1. 2008]
+Lehrkräfte
+1 Die Lehrkräfte tragen mit ihrer Tätigkeit massgeblich dazu bei, dass die Aufgaben der Volksschule erfüllt
 
-1993]
-2 Die Aufgaben der Schulleitung sowie ihre Befugnisse werden durch Verordnung des Regierungsrates
+werden.
+2 Die Mitwirkung und die Information der Lehrkräfte werden mit Gemeindeerlass gewährleistet.
 
-und ergänzend durch die Gemeinde [Fassung vom 23. 6. 2004] geregelt. Für die Entschädigung gelten die
-entsprechenden Vorschriften.
-3 ... [Aufgehoben am 5. 9. 2001]
+Art. 44 [Fassung vom 29. 1. 2008]
+Lehrerkonferenzen
+1 Die Lehrerkonferenzen beraten und unterstützen die Schulleitungen.
+2 Sie befassen sich insbesondere mit pädagogischen Fragen und mit Fragen der Schulentwicklung.
+3 Sie können Stellung nehmen zu den Anträgen der Schulleitung an die Schulkommission.
 
-Art. 44
-Lehrerkonferenz
-1 Die Lehrerkonferenz setzt sich aus allen an einer Schule unterrichtenden Lehrkräften zusammen.
-2 Die Lehrerkonferenz befasst sich mit Fragen der Erziehung und des Unterrichts sowie mit weiteren
-
-Angelegenheiten, die sich auf die Schule als Ganzes beziehen.
-3 Das Nähere, insbesondere das Antrags- und das Stimmrecht, wird vom Regierungsrat durch
-
-Verordnung geregelt.
-VIII. Organisation
-Art. 45 [Fassung vom 23. 6. 2004]
-Gemeindeerlasse, Vorprüfung
-1 Die Gemeinden ordnen das Schulwesen im Rahmen der gesetzlichen Bestimmungen und bestimmen
-
-insbesondere die für die einzelnen Schulen zuständigen Schulkommissionen.
-2 Sie können die Gemeindeerlasse der zuständigen Stelle der Erziehungsdirektion zur Vorprüfung
-
-unterbreiten.
-3 Die zuständige Stelle der Erziehungsdirektion erhebt für die Vorprüfung eine Gebühr nach Zeitaufwand.
-
+VIII. ... [Titel aufgehoben am 29. 1. 2008]
+Art. 45
+... [Aufgehoben am 29. 1. 2008]
 Art. 46
 Primar-, Real- und Sekundarklassen
 1 Die Schülerinnen und Schüler werden in Primarklassen sowie in Real- und Sekundarklassen
@@ -622,14 +789,14 @@ unterrichtet.
 2 Wo die örtlichen Verhältnisse dies erfordern, können Schülerinnen und Schüler der Primar- und der
 
 Realklassen gemeinsam unterrichtet werden.
-
 3 Die Gemeinden können durch Reglement bestimmen, dass Schülerinnen und Schüler der
 
 Sekundarstufe I teilweise oder durchwegs gemeinsam unterrichtet werden. Dabei sind besondere
 unterrichtliche Massnahmen zu treffen. Das Nähere regelt der Regierungsrat [Fassung vom 16. 6. 1997] .
 4 Die Vorbereitung innerhalb der Sekundarstufe I auf weiterführende Schulen erfolgt in speziellen Klassen
 
-oder durch zusätzlichen Unterricht.
+oder durch zusätzlichen Unterricht. Die Organisation des gymnasialen Unterrichts im neunten Schuljahr
+richtet sich nach der Mittelschulgesetzgebung. [Fassung vom 27. 3. 2007]
 Art. 47
 Gemeindebeschlüsse
 1 Die Gemeinden beschliessen über [Absatz 1 Fassung vom 5. 9. 2001]
@@ -640,7 +807,7 @@ die Schaffung oder Aufhebung von Primar-, Real- und Sekundarklassen,
 
 b
 
-.die Einführung und Aufhebung von fakultativem Unterricht,
+die Einführung und Aufhebung von fakultativem Unterricht,
 
 c
 
@@ -660,22 +827,27 @@ erlassen, insbesondere auch für die Schülerzahlen.
 5 Die zuständige Stelle der Erziehungsdirektion entscheidet auf Antrag der Gemeinde über die Einführung
 
 und Aufhebung von Förder- und Niveauunterricht an der Sekundarstufe I.
-6 Schulen können nur mit Genehmigung des Regierungsrates errichtet oder aufgehoben werden.
+6 ... [Aufgehoben am 29. 1. 2008]
 
 Art. 48
 Schulanlagen
 1 Die Gemeinden sorgen für Erstellung, Unterhalt und Betrieb der Schulanlagen und deren Ausrüstung.
 
 Für den Turn- und Sportunterricht der Schulen sollen geeignete Anlagen zur Verfügung stehen.
-2 Das Schulinspektorat steht den Gemeinden beratend zur Verfügung. [Fassung vom 5. 9. 2001]
+2 Die regionalen Schulinspektorate stehen den Gemeinden beratend zur Verfügung. [Fassung vom 29. 1.
+
+2008]
 3 Zur Sicherstellung des Unterrichts erlässt der Regierungsrat Minimalvorschriften für den Neu- und
 
 Umbau von Schul- und Schulsportanlagen. [Fassung vom 5. 9. 2001]
 4 Schul- und Schulsportanlagen sind in angemessener Weise auch für ausserschulische Zwecke zur
 
 Verfügung zu stellen.
+5 Die Schulgebäude sind rauchfrei. [Eingefügt am 29. 1. 2008]
+
 IX. Kantonsbeiträge
 Art. 49
+Schulbibliotheken und Schulmediatheken [Fassung vom 29. 1. 2008]
 1 Der Kanton kann den Gemeinden Beiträge an ihre Schulbibliotheken und -mediotheken ausrichten. Das
 
 Nähere regelt der Regierungsrat durch Verordnung. [Fassung vom 5. 9. 2001]
@@ -685,96 +857,208 @@ abschliessend. [Fassung vom 5. 9. 2001]
 3 ... [Aufgehoben am 16. 6. 1997]
 4 ... [Aufgehoben am 5. 9. 2001]
 
-X. Behörden
-1. Gemeindebehörden
-Art. 50
-Schulkommission
-1 Unmittelbare Aufsichts- und Verwaltungsbehörden der Schulen sind die Schulkommissionen. Jede
+Art. 49a [Eingefügt am 29. 1. 2008]
+Schülertransportkosten
+1 Der Kanton kann Beiträge leisten an Gemeinden, die durch Schülertransportkosten erheblich belastet
 
-Schulkommission besteht aus mindestens fünf Mitgliedern, welche auf eine Amtsdauer von vier Jahren
-gewählt werden. Die Wählbarkeit richtet sich nach den Bestimmungen des Gemeindegesetzes.
+sind. Er berücksichtigt dabei insbesondere den Anteil der Schülerinnen und Schüler mit unzumutbaren
+Schulwegen, die topographischen Voraussetzungen und die Siedlungsstruktur.
+2 Die Beiträge betragen 30 bis 50 Prozent der Kosten von effizient durchgeführten Schülertransporten.
+3 In Einzelfällen kann die zuständige Stelle der Erziehungsdirektion die Beiträge erhöhen oder den Kreis
 
-2 Werden in einer Gemeinde auch Schülerinnen und Schüler aus andern Gemeinden unterrichtet, wird
-
-deren Vertretung in der Schulkommission oder die Teilnahme an deren Sitzungen mit beratender Stimme
-und Antragsrecht durch Gemeindeerlass [Fassung vom 23. 6. 2004] oder Vertrag geordnet.
-3 Der Gemeindeerlass [Fassung vom 23. 6. 2004] ordnet die Teilnahme von Mitgliedern des Gemeinderates
-
-an den Sitzungen der Schulkommission.
-4 Die Schulkommission wacht über die Erfüllung der Pflichten der Gemeinde im Volksschulwesen, so
-
-insbesondere auch über die vollständige Erfassung aller schulpflichtigen Kinder und die Bereitstellung, den
-Unterhalt und die zweckentsprechende Benützung der Schulanlagen.
-5 Der Regierungsrat regelt das Nähere durch Verordnung.
-
-Art. 51
-Zentrale Behörde
-1 In Gemeinden mit mehreren Schulkommissionen können im Interesse einer einheitlichen Ordnung
-
-gewisse Befugnisse einer zentralen Behörde (Schuldirektion, Zentralschulkommission) übertragen werden.
-[Fassung vom 23. 6. 2004]
-2 Die Zentralschulkommission setzt sich aus Mitgliedern von Schulkommissionen zusammen.
-3 Der Gemeindeerlass [Fassung vom 23. 6. 2004] ordnet die Teilnahme eines Mitgliedes des
-
-Gemeinderates und der Schulleitung an den Sitzungen der Zentralschulkommission; die Teilnahme der
-Lehrerschaft richtet sich nach Artikel 35.
-2. Kantonale Behörden
-Art. 52
-Kantonale Schulinspektorate und Beratung
-1 Den regionalen Schulinspektoraten obliegen die Beratung und die kantonale Aufsicht über die
-
-Volksschule. Für einzelne Bereiche werden Beraterinnen und Berater eingesetzt.
-2 Der Regierungsrat regelt durch Verordnung die Zahl der Schulinspektorate. Der französischsprachige
-
-Kantonsteil wird angemessen berücksichtigt. [Fassung vom 16. 6. 1997]
-3 Der Regierungsrat wählt die Schulinspektorinnen und -inspektoren. Er regelt das Nähere durch
-
-Verordnung, insbesondere
+der berechtigten Gemeinden ausweiten, wenn
 a
 
-die Inspektoratsregionen, [Fassung vom 5. 9. 2001]
+eine Anpassung der Schulstruktur Einsparungen für den Kanton zur Folge hat oder
 
 b
 
-die fachlichen und persönlichen Voraussetzungen für die Anstellung, [Fassung vom 5. 9. 2001]
+extreme Verhältnisse bezüglich der Kriterien nach Absatz 1 vorliegen.
+
+4 Der Kanton kann die Beiträge zur Erhaltung eines ausgeglichenen Finanzhaushalts plafonieren. Eine
+
+allfällige Priorisierung richtet sich nach den Kriterien gemäss Absatz 1.
+5 Der Regierungsrat bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der
+
+Erziehungsdirektion abschliessend.
+6 Er regelt die Berechtigung für Beiträge, die Beitragsbemessung und den Vollzug durch Verordnung.
+
+IXa. Kantonale Schule französischer Sprache [Eingefügt am 29. 1. 2008]
+
+Art. 49b [Eingefügt am 29. 1. 2008]
+Grundsatz
+Der Kanton führt die kantonale Schule französischer Sprache in Bern.
+Art. 49c [Eingefügt am 29. 1. 2008]
+Zweck
+1 Die kantonale Schule französischer Sprache trägt zur Stärkung der Zweisprachigkeit des Kantons und
+
+der Mehrsprachigkeit des Bundes bei.
+2 Sie ermöglicht den französischsprachigen Schülerinnen und Schülern, ihre Identität zu bewahren sowie
+
+ihre sprachliche und kulturelle Eigenart zu erhalten.
+3 Sie ermöglicht den Mitarbeiterinnen und Mitarbeitern des Kantons und des Bundes sowie den
+
+Mitarbeiterinnen und Mitarbeitern der Organisationen im Interesse des Bundes, ihre Kinder eine
+französischsprachige Volksschule besuchen zu lassen.
+Art. 49d [Eingefügt am 29. 1. 2008]
+Aufgaben
+1 Die kantonale Schule französischer Sprache gewährleistet ein französischsprachiges
+
+Volksschulangebot und einen französischsprachigen Kindergarten gemäss der
+Kindergartengesetzgebung.
+2 Sie erbringt weitere Dienstleistungen, die diese Aufgaben unterstützen.
+
+Art. 49e [Eingefügt am 29. 1. 2008]
+Aufnahme
+1 Die kantonale Schule französischer Sprache nimmt Kinder französisch-, italienisch- oder
+
+romanischsprachiger Eltern auf, sofern genügend Plätze vorhanden sind. Sie kann ausnahmsweise von
+der Voraussetzung der Sprache der Eltern abweichen.
+2 Der Regierungsrat regelt durch Verordnung, nach welchen Kriterien Kinder aufgenommen werden, wenn
+
+nicht genügend Plätze vorhanden sind. Er berücksichtigt insbesondere das Arbeitsverhältnis der Eltern mit
+dem Kanton oder dem Bund sowie die Verankerung der Kinder in der französischen Sprache und ihrer
+kulturellen Eigenart.
+Art. 49f [Eingefügt am 29. 1. 2008]
+Organisation
+1 Der Regierungsrat regelt die Grundsätze der Organisation der kantonalen Schule französischer Sprache
+
+durch Verordnung. Er berücksichtigt eine angemessene Selbständigkeit der kantonalen Schule
+französischer Sprache.
+2 Die nähere Organisation sowie die Aufgaben und Befugnisse der Schulorgane werden in einem
+
+Schulreglement geregelt, das von der Erziehungsdirektion genehmigt wird.
+Art. 49g [Eingefügt am 29. 1. 2008]
+Schulkommission
+1 Die Erziehungsdirektion setzt eine Schulkommission ein, wobei die Interessen des Bundes angemessen
+
+zu berücksichtigen sind.
+2 Die Schulkommission stellt die gute Führung der kantonalen Schule französischer Sprache sicher. Sie
+
+a
+
+nimmt die Schülerinnen und Schüler auf,
+
+b
+
+sorgt für die Verankerung der Schule in der französischsprachigen Bevölkerung,
 
 c
 
-die Aus- und Fortbildung,
+erlässt unter Vorbehalt der Genehmigung durch die Erziehungsdirektion das Schulreglement,
 
 d
 
-die Beratung,
+legt die strategische Ausrichtung fest und genehmigt insbesondere das Leitbild,
 
 e
 
-die Unterstellung von Sonderformen der Volksschule,
+ernennt und führt die Schulleitung,
 
 f
 
-die Art und Weise der Zusammenarbeit zwischen den Inspektoraten und den Beraterinnen und
-Beratern,
+stellt den Steuerungskreislauf sicher,
 
 g
 
-die Koordinationsfunktion der Schulinspektorate in bestimmten Bereichen und
+nimmt die übrigen Aufgaben und Befugnisse gemäss dem Schulreglement wahr.
 
-h
+Art. 49h [Eingefügt am 29. 1. 2008]
+Schulleitung
+Der Schulleitung obliegt die pädagogische und die betriebliche Führung der Schule.
+Art. 49i [Eingefügt am 29. 1. 2008]
+Bedarfserhebung, Planung und Angebot
+1 Die zuständige Stelle der Erziehungsdirektion erhebt und analysiert regelmässig den Bedarf an
 
-die Unterstellung von Sonderschulen und Heimen unter die Aufsicht anderer Direktionen.
+Ausbildungsplätzen.
+2 Die Erziehungsdirektion beschliesst, wie viele Ausbildungsplätze angeboten werden.
 
-4 Bei der Anstellung der Schulinspektorinnen und -inspektoren sowie der Beraterinnen und Berater ist ein
+Art. 49k [Eingefügt am 29. 1. 2008]
+Leistungsvereinbarung
+1 Die zuständige Stelle der Erziehungsdirektion schliesst mit der kantonalen Schule französischer
 
-ausgewogenes Verhältnis der Geschlechter anzustreben. [Fassung vom 5. 9. 2001]
-Art. 53
-Oberaufsicht
-1 Die Erziehungsdirektion führt die Oberaufsicht über die Volksschule und die Weiterbildungsklassen.
-2 Sie wacht über die Erfüllung der Gemeindeaufgaben.
+Sprache eine Leistungsvereinbarung ab und sorgt für eine regelmässige Berichterstattung und das
+Controlling.
+2 Die Leistungsvereinbarung regelt die zu erbringenden Ausbildungsangebote, die damit verbundenen
 
-Art. 54
-Amtliches Publikationsorgan
-Die Erziehungsdirektion gibt ein amtliches Publikationsorgan für das Bildungswesen heraus und bestimmt
-über die unentgeltliche Abgabe.
+Qualitätsvorgaben und finanziellen Mittel sowie die Verantwortlichkeiten.
+Art. 49l [Eingefügt am 29. 1. 2008]
+Finanzierung
+1 Die Lehrergehaltskosten werden, nach Abzug der Beiträge des Bundes, gemäss dem Lastenausgleich
+
+Lehrergehälter vom Kanton und von den Gemeinden getragen.
+2 Die übrigen Kosten der kantonalen Schule französischer Sprache werden vom Kanton getragen.
+3 Die allfälligen Schülertransportkosten werden von den Eltern getragen.
+
+X. Steuerung, Zuständigkeiten, Aufsicht und Kommunikation [Titel Fassung vom 29. 1. 2008]
+1. Steuerung [Titel Fassung vom 29. 1. 2008]
+Art. 50 [Fassung vom 29. 1. 2008]
+Kanton
+Der Kanton legt die Inhalte, die Ziele und die Rahmenbedingungen der Volksschule fest und sorgt für ein
+in allen Gemeinden vergleichbares Volksschulangebot.
+Art. 51 [Fassung vom 29. 1. 2008]
+Gemeinde
+1 Die Gemeinde stellt das Volksschulangebot nach der Gesetzgebung bereit.
+2 Die Gemeinde
+
+a
+
+konkretisiert die Inhalte und die Ziele,
+
+b
+
+ergänzt und konkretisiert die Rahmenbedingungen,
+
+c
+
+ist verantwortlich für die Umsetzung,
+
+d
+
+überprüft die Ergebnisse und trifft die erforderlichen Massnahmen.
+
+3 Sie erstattet dem Kanton regelmässig strukturiert Bericht über die Ergebnisprüfung und die getroffenen
+
+Massnahmen.
+Art. 51a [Eingefügt am 29. 1. 2008]
+Qualitätssicherung
+1 Der Kanton beurteilt die Ergebnisse aus der Berichterstattung der Gemeinde und gibt dieser eine
+
+Rückmeldung über die Beurteilung.
+
+2 Er kann Massnahmen zur Verbesserung der Qualität vorschlagen. Im Übrigen gilt Artikel 52a.
+3 Er kann Datenerhebungen in den Gemeinden durchführen oder auf Daten der Gemeinden greifen.
+
+Art. 51b [Eingefügt am 29. 1. 2008]
+Kantonale Evaluation
+1 Der Kanton kann die Qualität der Erfüllung der Aufgaben durch die Gemeinde und die einzelnen
+
+Schulen beurteilen.
+2 Er erstattet der Gemeinde Bericht über das Ergebnis der Beurteilung und schlägt gegebenenfalls
+
+Massnahmen vor zur Verbesserung der Aufgabenerfüllung.
+2. Zuständigkeiten, Aufsicht und Kommunikation [Titel Fassung vom 29. 1. 2008]
+Art. 52 [Fassung vom 29. 1. 2008]
+Beratung und Qualitätssicherung
+Den regionalen Schulinspektoraten obliegen die Beratung der Gemeinden und der Vollzug der
+Qualitätssicherung.
+Art. 52a [Eingefügt am 29. 1. 2008]
+Kantonale Aufsicht
+1 Die regionalen Schulinspektorate nehmen die kantonale Aufsicht über die Gemeinden im
+
+Volksschulwesen wahr.
+2 Im Übrigen gelten die Artikel 85 bis 91 des Gemeindegesetzes vom 16. März 1998 (GG [BSG 170.11]).
+
+Art. 53 [Fassung vom 29. 1. 2008]
+Vollzug
+Die zuständige Stelle der Erziehungsdirektion vollzieht die Volksschulgesetzgebung, soweit dieses
+Gesetz nichts anderes bestimmt.
+Art. 54 [Fassung vom 29. 1. 2008]
+Kommunikation und amtliches Publikationsorgan
+1 Der Kanton informiert die Gemeinden und die Schulen regelmässig, insbesondere über aktuelle
+
+Entwicklungen in der Volksschule und kantonale Unterstützungsangebote.
+2 Er kann ein amtliches Publikationsorgan für das Bildungswesen herausgeben.
 
 Art. 55
 ... [Aufgehoben am 8. 9. 2004]
@@ -855,8 +1139,9 @@ Erziehungsberatung, Kinder- und jugendpsychiatrischer Dienst
 Jugendpsychiatrischen Dienstes ist Aufgabe des Kantons.
 2 Die Erziehungsberatung stellt die kinder- und jugendpsychologische sowie die schulpsychologische
 
-Versorgung sicher. Sie fördert alle Massnahmen zur Verbesserung der Erziehungs-, Schulungs- und
-Entwicklungsverhältnisse.
+Versorgung im Kindergarten, in den Volksschulen, in den Berufsfachschulen und den Mittelschulen sicher.
+Sie fördert alle Massnahmen zur Verbesserung der Erziehungs-, Schulungs- und
+Entwicklungsverhältnisse. [Fassung vom 27. 3. 2007]
 3 Der Kinder- und Jugendpsychiatrische Dienst ergänzt die private kinder- und jugendpsychiatrische
 
 Versorgung.
@@ -909,44 +1194,129 @@ Sprachgebiets im französischsprachigen und umgekehrt. [Fassung vom 5. 9. 2001]
 5. Schweizerschulen im Ausland
 Art. 63
 Der Kanton kann Schweizerschulen im Ausland, für die er das Patronat übernommen hat, unterstützen,
-
 insbesondere mit Beiträgen und Beratung.
 XII. Private Schulung
 1. Grundsatz
 Art. 64
 Die Schulpflicht kann auch im Rahmen einer Privatschule oder durch Privatunterricht erfüllt werden.
 2. Privatschulen
-Art. 65
+Art. 65 [Fassung vom 29. 1. 2008]
 Bewilligung
-1 Privatschulen, in welchen Kinder ihre Schulpflicht erfüllen, können nur mit Bewilligung der zuständigen
+Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen einer Bewilligung der
+Erziehungsdirektion.
+Art. 66 [Fassung vom 29. 1. 2008]
+Bewilligungsvoraussetzungen
+1 Die Bewilligung wird erteilt, wenn die Privatschule gewährleistet, dass
 
-Stelle der Erziehungsdirektion geführt werden. Sie stehen unter der gleichen kantonalen Aufsicht wie die
-öffentlichen Schulen.
-2 Die Bewilligung wird erteilt, wenn die Bewerberin oder der Bewerber einen unbescholtenen Ruf
+a
 
-geniesst, das Lehrpersonal sich über die nötige Befähigung ausweist, genügende Schuleinrichtungen
-vorhanden sind und wenn die für die öffentlichen Primar- oder Realklassen vorgesehenen Unterrichtsziele
-und -inhalte im Rahmen der Schulstufen gewährleistet werden.
-3 Sind die Bewilligungsvoraussetzungen nicht mehr gegeben, wird nach erfolgloser Mahnung die
+die Aufgaben gemäss Artikel 2 erfüllt werden,
 
-Bewilligung widerrufen.
-Art. 66
-Unterrichtssprache
-1 Für die Unterrichtssprache an Privatschulen der Volksschulstufe gilt das Sprachenprinzip der
+b
 
-Staatsverfassung. In Ausnahmefällen kann der Unterricht in der anderen Amtssprache gestattet werden.
-2 Der Unterricht in einer andern Sprache oder mit anderem Lehrplan kann von der Erziehungsdirektion
+pädagogisch ausgebildete Personen diejenigen Personen anleiten und überwachen, die den
+Unterricht erteilen,
 
-gestattet werden für Privatschulen, in denen fremdsprachige Kinder unterrichtet werden, die keiner
-Integration bedürfen und die sich bloss vorübergehend im Kanton Bern aufhalten (z.B. Kinder von
-Diplomaten oder von Angestellten international tätiger Firmen), sofern der Bund die Schule mit Beiträgen
-unterstützt.
-Art. 67
+c
+
+genügende Schuleinrichtungen vorhanden sind,
+
+d
+
+die für die öffentlichen Primar- und Realklassen geltenden Unterrichtsinhalte und -ziele im
+Rahmen der Schulstufen erreicht werden und
+
+e
+
+die Unterrichtssprache sich unter Vorbehalt von Absatz 2 nach der Amtssprache der Region
+richtet.
+
+2 Eine andere Unterrichtssprache in einzelnen Fächern kann bewilligt werden, wenn die Privatschule
+
+gewährleistet, dass die unterrichtenden Personen über die notwendigen Qualifikationen verfügen.
+Art. 66a [Eingefügt am 29. 1. 2008]
+Bewilligungsvoraussetzungen für spezielle Privatschulen
+Privatschulen mit einer internationalen Ausrichtung, in denen Kinder unterrichtet werden, die keiner
+Integration bedürfen, wird die Bewilligung erteilt, wenn die Privatschule gewährleistet, dass
+a
+
+die Aufgaben gemäss Artikel 2 erfüllt werden,
+
+b
+
+pädagogisch ausgebildetes Personal den Unterricht verantwortet,
+
+c
+
+genügende Schuleinrichtungen vorhanden sind und
+
+d
+
+die Unterrichtsinhalte und -ziele den Übertritt in die öffentlichen Ausbildungsgänge anderer
+Staaten ermöglichen.
+
+Art. 66b [Eingefügt am 29. 1. 2008]
+Aufsicht und Entzug
+1 Die zuständige Stelle der Erziehungsdirektion beaufsichtigt die Privatschulen.
+2 Privatschulen erstatten der Aufsichtsbehörde periodisch Bericht über das Einhalten der
+
+Bewilligungsvoraussetzungen.
+3 Sie sind verpflichtet, der Aufsichtsbehörde Auskünfte zu erteilen, Einsicht in Akten zu gewähren, Zutritt
+
+zu den Schuleinrichtungen zu verschaffen und sie in allen Belangen zu unterstützen, soweit dies für die
+Wahrnehmung der Aufsicht erforderlich ist. Sie können sich gegenüber der Aufsichtsbehörde nicht auf
+gesetzliche Geheimhaltungspflichten berufen.
+4 Werden die Bewilligungsvoraussetzungen nicht eingehalten oder die Auskunfts- und Mitteilungspflichten
+
+verletzt, entzieht die Erziehungsdirektion die Bewilligung.
+Art. 67 [Fassung vom 29. 1. 2008]
 Beiträge
-1 Der Kanton kann die Erfüllung öffentlicher Aufgaben im Bildungswesen an Privatschulen übertragen.
-2 Er kann Privatschulen, die einen von ihm erteilten Auftrag erfüllen oder die in seinem und im Interesse
+1 Der Kanton kann Beiträge an Privatschulen leisten, sofern diese
 
-des Bundes geführt werden, durch Beiträge unterstützen.
+a
+
+Schülerinnen und Schüler aufnehmen, ohne sie namentlich aufgrund ihrer kulturellen oder
+religiösen Herkunft auszugrenzen,
+
+b
+
+nicht gewinnorientiert sind,
+
+c
+
+das Einhalten von Qualitätsvorgaben gewährleisten und
+
+d
+
+die Voraussetzungen gemäss Absatz 2 erfüllen.
+
+2 Beiträge werden nur an Privatschulen gewährt, die
+
+a
+
+die Attraktivität des Kantons als Standort internationaler Unternehmen massgeblich unterstützen
+oder
+
+b
+
+eine angemessene Grösse aufweisen sowie seit längerem bestehen und damit eine nachhaltige
+Nachfrage dokumentieren.
+
+3 Die Beiträge sind Finanzhilfen im Sinne der Staatsbeitragsgesetzgebung.
+4 Sie werden pauschal pro Schülerin und Schüler ausgerichtet und betragen höchstens 20 Prozent der
+
+entsprechenden Kosten der öffentlichen Schule.
+5 Der Regierungsrat bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der
+
+Erziehungsdirektion abschliessend.
+Art. 67a [Eingefügt am 29. 1. 2008]
+Leistungsverträge
+1 Die zuständige Stelle der Erziehungsdirektion schliesst mit den beitragsberechtigten Privatschulen
+
+Leistungsverträge ab.
+2 Die Leistungsverträge regeln die zu erbringenden Leistungen, die damit verbundenen Qualitätsvorgaben
+
+sowie die Berichterstattung und das Controlling.
 Art. 68
 Kontrolle des Schulbesuches
 Der Schulbesuch ist in der Privatschule von der Schulleitung wie in der öffentlichen Schule zu
@@ -965,54 +1335,93 @@ innert einer Woche der betreffenden Schulkommission schriftlich mitzuteilen.
 3 Die Inhaber der Privatschulen sind für die Folgen der Nichtbeachtung dieser Vorschriften verantwortlich.
 
 Art. 70
-
 Führung und Besuch einer nicht bewilligten Schule
-1 Wer ohne Bewilligung eine Privatschule führt, wird mit Busse bis zu 20 000 Franken bestraft. [Fassung
+1 Wer ohne Bewilligung eine Privatschule führt, wird mit Busse bis 40 000 Franken bestraft. [Fassung vom
 
-vom 14. 12. 2004]
+29. 1. 2008]
 2 Eltern, welche ihre Kinder schuldhaft in eine nicht bewilligte Schule oder Klasse schicken, werden
 
 gemäss den Artikeln 32 und 33 bestraft.
 3. Privatunterricht
-Art. 71
-1 Eltern, die ihre Kinder selbst unterrichten oder privat unterrichten lassen, haben dies jährlich der
+Art. 71 [Fassung vom 29. 1. 2008]
+Bewilligung
+Eltern, die ihre Kinder selbst oder privat unterrichten lassen, bedürfen einer Bewilligung der zuständigen
+Stelle der Erziehungsdirektion.
+Art. 71a [Eingefügt am 29. 1. 2008]
+Bewilligungsvoraussetzungen
+1 Die Bewilligung wird erteilt, wenn die Eltern gewährleisten, dass
 
-Schulkommission zuhanden des Schulinspektorates zu melden. Hiebei ist anzugeben, wer diesen
-Unterricht erteilt. Unterrichtssprache ist eine der beiden Amtssprachen.
-2 Das Schulinspektorat hat das Recht, die Kinder zu prüfen oder durch eine Lehrkraft prüfen zu lassen.
+a
 
-Erweist sich der Unterricht auch nach erfolgloser Mahnung als ungenügend, so werden die Eltern gemäss
-den Artikeln 32 und 33 bestraft; das Gericht meldet solche Fälle der Vormundschaftsbehörde.
-XIII. Rechtspflege
-Art. 72
-Verwaltungsbeschwerde
-1 Gegen Verfügungen der Schulkommission kann beim Schulinspektorat Beschwerde geführt werden.
-2 Gegen Verfügungen des Schulinspektorates und der Amtsstellen der Erziehungsdirektion kann bei der
+die Aufgaben gemäss Artikel 2 erfüllt werden,
 
-Erziehungsdirektion Beschwerde geführt werden.
+b
+
+pädagogisch ausgebildete Personen diejenigen Personen anleiten, die den Unterricht erteilen,
+
+c
+
+genügende Einrichtungen für den Unterricht vorhanden sind,
+
+d
+
+die für die öffentlichen Primar- und Realklassen geltenden Unterrichtsinhalte und -ziele im
+Rahmen der Schulstufen erreicht werden und
+
+e
+
+die Unterrichtssprache sich unter Vorbehalt von Absatz 2 nach der Amtssprache der Region
+richtet.
+
+2 Eine andere Unterrichtssprache kann bewilligt werden, wenn die Eltern gewährleisten, dass die
+
+unterrichtenden Personen über die notwendigen Qualifikationen verfügen.
+Art. 71b [Eingefügt am 29. 1. 2008]
+
+Aufsicht und Entzug
+Für die Aufsicht über den Privatunterricht und den Entzug der Bewilligung gilt Artikel 66b sinngemäss.
+XIII. Rechtspflege und Datenschutz [Titel Fassung vom 29. 1. 2008]
+Art. 72 [Fassung vom 29. 1. 2008]
+Rechtspflege
+1 Die regionalen Schulinspektorate beurteilen Beschwerden gegen Verfügungen, die Gemeindebehörden
+
+aufgrund dieses Gesetzes erlassen.
+2 Die Erziehungsdirektion beurteilt Beschwerden gegen Verfügungen und Beschwerdeentscheide der
+
+regionalen Schulinspektorate.
 3 Über Beschwerden, die den Übertritt in die Sekundarstufe I betreffen, entscheidet das Schulinspektorat
 
 ohne Verzug. [Fassung vom 5. 9. 2001]
-4 Beschwerdeentscheide des Schulinspektorates sowie Verfügungen und nicht endgültige
+4 Mit Beschwerde gegen Zeugnisnoten und Prüfungsergebnisse können nur Rechtsfehler gerügt werden.
+5 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 
-Beschwerdeentscheide der Erziehungsdirektion können an den Regierungsrat weitergezogen werden,
-soweit nicht die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht möglich ist. [Die Absätze 4 und
-5 entsprechen den bisherigen Absätzen 3 und 4]
-5 Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. [Die Absätze 4 und 5
+Art. 73 [Fassung vom 29. 1. 2008]
+Datenschutz
+1 Zur Qualitätssicherung der Übertrittsentscheide dürfen die Zeugnisnoten der Schülerinnen und Schüler
 
-entsprechen den bisherigen Absätzen 3 und 4]
+am Ende des ersten Semesters der Sekundarstufe I den Schulleitungen der vorher besuchten Schulen
+mitgeteilt werden.
+2 Die Datenbekanntgabe richtet sich nach der Datenschutzgesetzgebung.
+3 Zusätzlich dürfen die Gesundheits- und Beratungsdienste, die Lehrkräfte, die weiteren betreuenden
 
-Art. 73
-... [Aufgehoben am 20. 1. 1993]
+Mitarbeiterinnen und Mitarbeiter, die Schulleitungen, die Schulkommissionen und die kantonalen
+Aufsichtsbehörden von sich aus im Einzelfall Personendaten einschliesslich besonders schützenswerter
+Personendaten über Schülerinnen und Schüler bekannt geben, wenn der Empfänger ebenfalls eine der
+aufgeführten Funktionen im Rahmen von Artikel 2 ausübt und die Daten für den Empfänger zur Erfüllung
+seiner gesetzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben
+vorbehalten.
+4 Der Regierungsrat regelt die Bearbeitung nicht besonders schützenswerter Personendaten durch
+
+Verordnung.
 XIV. Übergangs- und Schlussbestimmungen
 Art. 74
 Vollzug
 1 Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 2 Der Regierungsrat kann seine Befugnisse gemäss Artikel 12 Absatz 1, Artikel 17 Absatz 3, Artikel 25
 
-Absatz 2, Artikel 26 Absätze 3 und 4, Artikel 27 Absätze 2 und 4, Artikel 46 Absatz 3, Artikel 47 Absätze 2
-und 3, Artikel 55a Absatz 4, Artikel 58 Absatz 2 sowie Artikel 61 Absatz 7 ganz oder teilweise an die
-Erziehungsdirektion übertragen. [Fassung vom 5. 9. 2001]
+Absatz 2, Artikel 26 Absätze 3 und 4, Artikel 27 Absatz 5, Artikel 46 Absatz 3, Artikel 47 Absätze 2 und 3,
+Artikel 49a Absatz 6, Artikel 49f Absatz 1, Artikel 58 Absatz 2 sowie Artikel 61 Absatz 7 ganz oder teilweise
+der Erziehungsdirektion übertragen. [Fassung vom 29. 1. 2008]
 Art. 75
 Übergangsbestimmungen
 1 Der Regierungsrat erlässt die notwendigen Übergangsbestimmungen. Dabei gilt insbesondere:
@@ -1058,8 +1467,8 @@ ihre weitere Beschäftigung treffen.
 Art. 76
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 3. März 1957 über die Mittelschulen [Aufgehoben durch G vom 12. 9.1995 über die
-Maturitätsschulen; BSG 433.11]:
+1. Gesetz vom 3. März 1957 über die Mittelschulen [ [Aufgehoben; jetzt Mittelschulgesetz vom 27. 3.
+2007, BSG 433.12]]:
 2. Kindergartengesetz vom 23. November 1983 [BSG 432.11]:
 Art. 77
 Aufhebung von Erlassen
@@ -1153,10 +1562,10 @@ Inkraftsetzung:
 Artikel 8, 12 Absatz 1, 16, 25 Absatz 2, 26 Absätze 3 und 4, 27 Absätze 2 und 4, 30, 46 Absatz
 3, 47 Absatz 2. 2. Satz und Absatz 3, 48, 49 Absätze 2 bis 4, 52, 57, 58, 61a, 62 und 74 VSG;
 Artikel 2 des Gesetzes über die Förderung von Turnen und Sport; Artikel 201 StrV;
+
 2. Auf den 1. Mai 1998:
 Artikel 14, 14a, 14b, 14c und 14d VSG sowie die Aufhebung des Dekretes vom 14. November
 1995 über den Bernischen Lehrmittel- und Medienverlag (BLMV).
-
 3. Auf den 1. August 1998:
 Artikel 49 Absatz 1 VSG; Artikel 3 des Gesetzes über die Förderung von Turnen und Sport.
 4. Spätere Inkraftsetzung:
@@ -1203,3 +1612,43 @@ Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 25.9.2005 G
 über die Anstellung der Lehrkräfte, BAG 07–53 (II.), in Kraft am 1. 8. 2007
+27.3.2007 G
+Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
+29.1.2008 G
+betr. den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für
+Hochbegabte, BAG 08–74 (Art. 10), in Kraft am 1. 8. 2008
+29.1.2008 G
+
+BAG 08–75, in Kraft am 1. 8. 2008
+Übergangsbestimmungen
+1. Die Amtsdauer der Mitglieder der Schulkommission der kantonalen Schule französischer
+Sprache endet am 31. Juli 2008.
+Die Erziehungsdirektion wählt die Schulkommission nach dieser Änderung erstmals auf den 1.
+August 2008. Schülerinnen und Schüler, die am 31. Juli 2008 die kantonale französischsprachige
+Schule besuchen, können diese weiterhin besuchen.
+2. Die Erziehungsdirektion legt die Ferienzeiten erstmals für das Schuljahr 2010/2011 fest.
+3. Die Gemeinden führen die Blockzeiten nach dieser Änderung auf den 1. August 2009 ein.
+4. Die Gemeinden passen ihre Bestimmungen spätestens auf den 1. August 2010 dieser Änderung
+an. Vorbehalten bleibt Ziffer 5.
+5. Ab Inkrafttreten dieser Änderung können die Gemeinden Tagesschulangebote nach der
+Volksschulgesetzgebung führen. Die Gemeinden führen die Tagesschulangebote nach der
+Volksschulgesetzgebung spätestens ab dem 1. August 2010.
+Die Gemeinden, die bei Inkrafttreten dieser Änderung eine Tagesschule, einen Mittagstisch oder
+einen Tageshort nach den Bestimmungen der Sozialhilfegesetzgebung führen, führen
+Tagesschulangebote nach der Volksschulgesetzgebung auf den Beginn eines Schuljahres ein,
+frühestens aber auf den 1. August 2009. Die bei Inkrafttreten dieser Änderung geltenden, von der
+Gesundheits- und Fürsorgedirektion ausgestellten Ermächtigungen können jeweils nur auf das
+Ende eines Schuljahres beendet werden. Die Beendigung ist der Gesundheits- und
+Fürsorgedirektion sechs Monate im Voraus anzukündigen. Werden die Ermächtigungen nicht
+vorher beendet, so gelten sie bis am 31. Juli 2010.
+Neueröffnungen oder Ausbau von Tagesschulen, Mittagstischen und Tageshorten nach der
+Sozialhilfegesetzgebung werden ab Inkrafttreten dieser Änderung nicht mehr bewilligt.
+6. Privatschulen mit einer Bewilligung nach bisherigem Recht haben bis am 31. Juli 2009 eine
+Bewilligung gemäss diesem Gesetz einzuholen. Beiträge können frühestens ab dem 1. August
+2009 und nur an Privatschulen ausgerichtet werden, die über eine Bewilligung gemäss dieser
+Änderung verfügen.
+7. Hängige Verfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt. Die
+Rechtsmittel richten sich nach dieser Änderung.
+8. Gegen Beschwerdeentscheide der regionalen Schulinspektorate, die vor dem 1. Januar 2009
+ergehen, kann beim Regierungsrat Verwaltungsbeschwerde geführt werden, soweit nicht die
+Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht möglich ist.
