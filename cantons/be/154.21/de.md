@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/124497/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/124513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -1030,11 +1030,11 @@ Daten bei externen Unternehmen
 
 Information und
 Öffentlichkeitsarbeit
-Verrichtungen des Amtes für
-Information und
-Öffentlichkeitsarbeit im Rahmen
-des Informationsauftrages und
-des Dienstleistungsauftrages im
+Verrichtungen des Amts für
+Kommunikation [Fassung vom 2.
+7. 2008] im Rahmen des
+Informationsauftrages und des
+Dienstleistungsauftrages im
 Bereich Öffentlichkeitsarbeit
 
 gebührenfrei
@@ -7411,6 +7411,46 @@ Generalsekretariat
 Kirchlich-theologische
 Maturitätsprüfung
 
+1.2
+
+Dokumentationszentrum des
+Interregionalen
+Fortbildungszentrums Tramelan
+
+200
+
+[Eingefügt am 7. 11. 2007]
+
+1.2.1
+
+Jährliche Benützungskarte
+
+20
+
+[Eingefügt am 7. 11. 2007]
+
+1.2.2
+
+Jährliche Benützungskarte für
+10
+AHV-Berechtigte und Personen in
+Ausbildung [Eingefügt am 7. 11.
+2007]
+
+1.2.3
+
+Einzelausleihen an Private (Nicht- 2
+Lehrkräfte) [Eingefügt am 7. 11.
+2007]
+
+1.2.4
+
+Mahnungen [Eingefügt am 7. 11.
+
+10 bis 50
+
+2007]
+
 2.
 
 Amt für Kindergarten,
@@ -7428,8 +7468,6 @@ und Erziehungsberater
 2.2.1
 
 Abschlusskolloquium [Fassung
-
-200
 
 600 bis 2400
 
@@ -7455,27 +7493,42 @@ Berufsbildungsamt
 
 3.1
 
-Fachmittelschule mit
-Fachmaturität [Fassung vom 5. 4.
-2005]
+Fachmittelschulbildungsgänge
+[Fassung vom 7. 11. 2007]
 
 3.1.1
 
-Abschlussprüfung für den
-200
-Fachmittelschulausweis [Fassung
-vom 5. 4. 2005]
+Fachmittelschulausweisprüfung
 
+200
+
+[Fassung vom 7. 5. 2008]
 3.1.2
 
-Verteidigung Fachmaturitätsarbeit 50
-[Fassung vom 5. 4. 2005]
+Fachmaturitätsprüfung [Fassung
+
+200
+
+vom 7. 5. 2008]
 
 3.2
 
-Maturitätsprüfung
+Gymnasiale Bildungsgänge
+[Fassung vom 7. 5. 2008]
 
-200
+3.2.1
+
+Maturitätsprüfung [Eingefügt am 7. 200
+5. 2008]
+
+3.2.2
+
+Einschreibung in gymnasiale
+100
+Bildungsgänge, die spezifisch auf
+die Bedürfnisse Erwachsener
+ausgerichtet sind [Eingefügt am 7.
+5. 2008]
 
 3.3
 
@@ -7503,11 +7556,12 @@ Abschlussprüfung
 
 3.5
 
-Lehrabschlussprüfungen für
-100
-Personen ohne Berufslehre und
-Schülerinnen und Schüler privater
-Fachschulen
+Duplikate von Diplomen und
+Ausweisen [Fassung vom 7. 11.
+
+50
+
+2007]
 
 3.6
 
@@ -7542,38 +7596,11 @@ Abschlussprüfung
 
 3.9
 
-Dokumentationszentrum des
-Interregionalen
-Fortbildungszentrums Tramelan
-
-3.9.1
-
-Jährliche Benützungskarte
-
-3.9.2
-
-Jährliche Benützungskarte für
-10
-AHV-Berechtigte und Personen in
-Ausbildung
-
-3.9.3
-
-Einzelausleihen an Private (Nicht- 2
-Lehrkräfte)
-
-3.9.4
-
-Mahnungen
+... [Aufgehoben am 7. 11. 2007]
 
 4.
 
 Amt für Hochschulen
-
-20
-
-10 bis 50
-
 In den Gebühren unter Ziff. 4.1
 und 4.2 sind die Kosten für die
 Ausfertigung des Diploms oder
@@ -7581,6 +7608,7 @@ des Patents sowie der
 Äquivalenz- oder
 Anerkennungserklärung
 inbegriffen
+
 4.1
 
 Patent Sekundarlehrerinnen und lehrer
@@ -7686,8 +7714,10 @@ Kursbestätigung
 
 4.3.3
 
-Nichterfüllen eines Kurses ohne 200
+Nichterfüllen eines Kurses ohne
 vorherige schriftliche Abmeldung
+
+200
 
 4.4
 
@@ -7784,6 +7814,7 @@ der nachfolgenden Zusammenstellung nicht einzeln aufgeführte Gebührentatbestä
 nach dem effektiv entstehenden Aufwand berechnet.
 Die Gebühren der nicht aufgeführten Ämter der Bau-, Verkehrs- und Energiedirektion richten sich nach
 dem allgemeinen Teil der Gebührenverordnung.
+
 Taxpunkte
 1.
 
@@ -7960,6 +7991,10 @@ Informationsebene Höhen
 
 gemäss Tarif des Bundesamtes für
 Landestopografie (swisstopo)
+2.1.2
+
+für den grafischen Datenbezug je
+Plan und Grösse
 
 8
 2
@@ -7973,12 +8008,8 @@ Landestopografie (swisstopo)
 4
 1
 
-2.1.2
-
 2.1.3
 
-für den grafischen Datenbezug je
-Plan und Grösse
 a
 
 bis A3 (297x420 mm)
@@ -8068,6 +8099,9 @@ d
 
 Informationsebene Höhen
 
+gemäss Tarif des Bundesamtes für
+Landestopografie (swisstopo)
+
 1.2
 0.4
 0.1
@@ -8080,8 +8114,6 @@ Informationsebene Höhen
 0.8
 0.2
 
-gemäss Tarif des Bundesamtes für
-Landestopografie (swisstopo)
 2.1.4
 
 Nur die Bearbeitungsgebühren der
@@ -8568,9 +8600,6 @@ zusätzlicher Aufwand während
 der Arbeitszeit pro Stunde (8
 bis 17 Uhr)
 
-150
-120
-
 c
 
 zusätzlicher Aufwand
@@ -8578,13 +8607,16 @@ ausserhalb der Arbeitszeit pro
 Stunde (17 bis 22 Uhr und 6
 bis 8 Uhr)
 
+150
+120
+
+150
+
 d
 
 zusätzlicher Aufwand während
 der Nacht pro Stunde (22 bis 6
 Uhr)
-
-150
 
 200
 
@@ -8659,17 +8691,16 @@ Störungsdiagnose und behebung
 Die Gebühren für
 Laboruntersuchungen richten sich
 nach Ziffer 4.9
-
-200 bis 500
-200 bis 800
-300 bis 800
-100 bis 800
-
 4.3
 
 Abteilung Stoffe und Bodenschutz
 Gewässerschutzbewilligungen vgl.
 4.1
+
+200 bis 500
+200 bis 800
+300 bis 800
+100 bis 800
 
 4.4
 
@@ -8814,6 +8845,7 @@ Tarif pro Stunde oder Tag
 50 bis 2000
 
 Strassenfahrzeuge
+
 –
 
 Öl-Chemiewehrfahrzeug gross,
@@ -8853,7 +8885,6 @@ Mobile Ölabscheider, pro Tag
 150 bis 500
 
 150 bis 500
-
 50 bis 100
 
 100 bis 300
@@ -9177,7 +9208,6 @@ Nationalstrassen [SR
 Umgestaltungen im
 Bereiche von
 Nationalstrassen
-
 120
 –
 
@@ -9227,7 +9257,6 @@ auf Grund von Art. 55
 Abs. 2 SBG, Benützung
 des Luftraumes über
 einer Strasse
-
 120
 –
 
@@ -9355,7 +9384,6 @@ Gewässern
 200 bis 2000
 
 Anhang IX
-
 Gebührentarif für die Regierungsstatthalterämter
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
@@ -9365,9 +9393,9 @@ Taxpunkte
 
 Landwirtschaftliches
 Bodenrecht
+
 Bewilligungen und andere
 Verfügungen
-
 2.
 
 Erwerb von Grundstücken
@@ -9450,13 +9478,14 @@ eines Berichtes, Passation und
 Eintragung von jedem
 erwerbsfähigen Mündel
 
-20
-
 3.4.1
 
 Jedes Mündel bezahlt zudem
 einen Zuschlag bei einem reinen
 Vermögen
+
+20
+
 von über Fr. 10 000.– bis Fr. 20
 000.–
 
@@ -9592,8 +9621,6 @@ Bewilligung eines
 Rechnungsrufes ausserhalb
 eines öffentlichen Inventars
 
-50
-
 4.8
 
 Anordnung eines Steuerinventars
@@ -9602,6 +9629,9 @@ Anordnung eines Steuerinventars
 Inventars [BSG 214.431.1])
 [Fassung vom 19. 10. 2005] bei
 einem Rohvermögen:
+
+50
+
 von über Fr. 25 000.– bis Fr. 200 100
 000.–
 von über Fr. 200 000.– bis Fr.
@@ -9651,15 +9681,14 @@ von über Fr. 1 000 000.– bis Fr. 2 150
 von über Fr. 2 000 000.–
 4.10
 
+250
+
 Anordnung des öffentlichen
 Inventars, Entgegennahme und
 Kontrolle der Eingaben sowie die
 Überweisung der Akten an die
 Notarin oder den Notar bei einem
 Rohvermögen
-
-250
-
 bis Fr. 75 000.–
 
 100
@@ -9678,6 +9707,7 @@ von über Fr. 500 000.– bis Fr. 1
 
 von über Fr. 1 000 000.– bis Fr. 2 450
 000 000.–
+
 von über Fr. 2 000 000.–
 4.11
 
@@ -9771,8 +9801,6 @@ Abs. 1 Lotteriegesetz [BSG
 
 Handel und Gewerbe
 
-nach Zeitaufwand
-
 8.1
 
 Automatenbewilligungen je Jahr
@@ -9791,10 +9819,11 @@ Dienstleistungsautomaten)
 
 Spielsalons und Jetonsapparat in
 Gastgewerbebetrieben [Eingefügt
+am 20. 12. 1995]
+
+nach Zeitaufwand
 
 20 bis 400
-
-am 20. 12. 1995]
 
 8.3.1
 
@@ -9984,7 +10013,6 @@ BAG 95–86, in Kraft am 1. 1. 1996
 II.
 Diese Änderung tritt am 1. Januar 1996 in Kraft. Die neuen Gebührensätze (Ziffer 2.4) gelten für alle
 Teilungspläne ab Steuerjahr 1995, die zu diesem Zeitpunkt nicht bereits eröffnet worden sind.
-
 25.10.1995 V
 betr. die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 95–101 (II.), in Kraft am 1. 1.
 1996
@@ -9995,6 +10023,7 @@ obligatorischen Krankenpflegeversicherung, BAG 95–102 (Art. 30), in Kraft am 1
 Spielapparateverordnung, BAG 96–11 (Art. 23), in Kraft am 1. 3. 1996
 20.12.1995 V
 BAG 96–10, in Kraft am 1. 3. 1996
+
 24.4.1996 V
 BAG 96–35, in Kraft am 1. 7. 1996
 29.5.1996 V
@@ -10036,7 +10065,6 @@ Die jährliche Gebühr nach Ziffer 2.1 Buchstabe cAnhang VIII der Verordnung vom
 die Gebühren der Kantonsverwaltung gilt auch für Verträge betreffend den Datenbezug im Abonnement,
 die vor dem Inkrafttreten dieser Änderung abgeschlossen worden sind.
 14.10.1998 V
-
 Kantonale Rohrleitungsverordnung, BAG 98–74 (Art. 15), in Kraft am 28. 12. 1998
 21.10.1998 V
 BAG 98–75, in Kraft:
@@ -10047,6 +10075,7 @@ Die Ziffer 1.6 des Anhanges IIB tritt auf den 1. April 1999 in Kraft.
 18.11.1998 V
 BAG 99–1, in Kraft am 1. 2. 1999
 28.4.1999 V
+
 über den Vollzug des eidgenössischen Waffenrechts, BAG 99–42 (Art. 24), in Kraft am 1. 7. 1999
 12.5.1999 V
 BAG 99–51, in Kraft am 1. 8. 1999
@@ -10088,7 +10117,6 @@ gebührenfrei.
 Inkrafttreten
 Diese Änderung tritt mit Ausnahme der Ziffern 1.1.1, 1.1.5 und 1.2.2 des Anhanges II B am 1. Januar 2002
 in Kraft. Die Ziffern 1.1.5 und 1.2.2 des Anhanges II B treten rückwirkend auf den 1. August 2001 in Kraft.
-
 Die Ziffer 1.1.1 des Anhanges II B tritt rückwirkend auf den 1. Januar 2001 in Kraft.
 24.10.2001 V
 Gesundheitsverordnung, BAG 01–79 (Art. 90), in Kraft am 1. 1. 2002
@@ -10099,6 +10127,7 @@ BAG 02–40, in Kraft am 1. 9. 2002
 22.8.2002 V
 BAG 02–58, in Kraft am 22. 8. 2002
 23.10.2002 EV
+
 zur eidgenössischen Ausweisweisverordnung, BAG 02–78 (Art. 7), in Kraft am 1. 10. 2002
 23.10.2002 V
 BAG 02–86, in Kraft am 1. 1. 2003
@@ -10140,7 +10169,6 @@ BAG 04–24, in Kraft am 1. 7. 2004
 54 (Art. 27), in Kraft am 1. 8. 2004
 16.6.2004 V
 BAG 04–53, in Kraft am 1. 10. 2004
-
 20.10.2004 V
 BAG 04–77, in Kraft am 1. 1. 2005
 20.10.2004 V
@@ -10151,6 +10179,7 @@ Strassenverkehrsverordnung, BAG 04–84 (Art. 71), in Kraft am 1. 1. 2005
 BAG 04–86, in Kraft am 1. 1. 2005
 26.1.2005 V
 Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
+
 23.3.2005 V
 BAG 05–25, in Kraft am 1. 6. 2005
 27.4.2005 V
@@ -10192,7 +10221,6 @@ BAG 07–13, in Kraft am 1. 2. 2007
 23.5.2007 EV
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
 20.6.2007 V
-
 über das Grundstückdateninformationssystem, BAG 07–75 (II.), in Kraft am 1. 9. 2007
 Übergangsbestimmung
 Die Jahresgebühr 2007 der Gemeinden für den Zugriff auf das Grundstückdateninformationssystem
@@ -10203,3 +10231,10 @@ dem Inkrafttreten dieser Änderung erteilt worden ist.
 BAG 07–93, in Kraft am 1. 11. 2007
 17.10.2007 V
 BAG 07–108, in Kraft am 1. 1. 2008
+7.11.2007 V
+Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
+
+7.5.2008 V
+Mittelschulverordnung, BAG 08–57 (II.), in Kraft am 1. 8. 2008
+2.7.2008 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
