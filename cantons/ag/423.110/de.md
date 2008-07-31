@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.110"
 title: "Dekret über die Organisation der Mittelschulen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/2647/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/2649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/867"
 format: "pdf"
 ---
@@ -21,36 +21,23 @@ gestützt auf § 33 des Schulgesetzes vom 17. März 1981 2),
 beschliesst:
 
 A. Allgemeine Bestimmungen
-§ 1
-Das vorliegende Dekret gilt für die folgenden Mittelschulen:
-Alte Kantonsschule Aarau
-Neue Kantonsschule Aarau
-Kantonsschule Baden
-Kantonsschule Wettingen
-Kantonsschule Wohlen
-Kantonsschule Zofingen.
-
-Geltungsbereich
-
-§ 2 3)
-1
-An den einzelnen Schulen werden nach Massgabe der Bedürfnisse Lehrgänge;
-AbteilungsMaturitäts- und Berufsmaturitätslehrgänge geführt. 4)
-bildung und
-2
-Der Regierungsrat entscheidet über die Anzahl der an den einzelnen Zuteilungen
-Schulen zu führenden Abteilungen pro Klasse.
+§ 1 3)
+Das vorliegende Dekret gilt für die Gymnasien, Handels- und Informatik- Geltungsbereich
+mittelschulen an den folgenden Schulen:
+a) Alte Kantonsschule Aarau,
+b) Neue Kantonsschule Aarau,
+c) Kantonsschule Baden,
+d) Kantonsschule Wettingen,
+e) Kantonsschule Wohlen,
+f) Kantonsschule Zofingen.
 
 1) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
 2) SAR 401.100
-3) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
+3) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. August 2008
 
-(AGS 1999 S. 129).
-4) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
-
-2002 S. 85).
+(AGS 2008 S. S. 87).
 
 1
 
@@ -58,62 +45,67 @@ Schulen zu führenden Abteilungen pro Klasse.
 
 Mittelschuldekret
 
-Ergeben sich auf Grund der Anmeldungen an einer Schule schulorganisatorische Probleme, kann das Departement Bildung, Kultur und Sport
-Schülerinnen und Schüler anderen Schulen zuteilen. 1)
-3
+Lehrgänge;
+Abteilungsbildung und
+Zuteilungen
+
+1
 
 Gymnasium:
-a) Aufgabe 2)
+a) Aufgabe 4)
 
 b) Dauer,
-Gliederung 6)
+Gliederung 8)
 
-c) Promotion,
-Maturitätsprüfung 8)
-
+§ 2 1)
+An den einzelnen Schulen werden nach Massgabe der Bedürfnisse
+Maturitäts- und Berufsmaturitätslehrgänge geführt. 2)
+2
+Der Regierungsrat entscheidet über die Anzahl der an den einzelnen
+Schulen zu führenden Abteilungen pro Klasse.
+3
+Ergeben sich auf Grund der Anmeldungen an einer Schule schulorganisatorische Probleme, kann das Departement Bildung, Kultur und Sport
+Schülerinnen und Schüler anderen Schulen zuteilen. 3)
 § 3
 1
 Das Gymnasium bereitet auf das Studium an Hochschulen und Lehrerbildungsanstalten sowie an höheren Fachschulen vor. Der Bildungsauftrag
 wird durch die eidgenössischen Vorschriften über die Anerkennung von
-Maturitätsausweisen 3) umschrieben. 4)
+Maturitätsausweisen 5) umschrieben. 6)
 2
-... 5)
+... 7)
 3
 Der Regierungsrat legt die Lehrpläne und Stundentafeln fest.
 § 4
 1
 Die Ausbildung an den Gymnasien dauert vier Jahre.
 2
-Sie gliedert sich in eine zweijährige Grund- und eine zweijährige Vertiefungsstufe. 7)
-§ 5
-Die Ausbildung schliesst mit der Maturitätsprüfung ab.
-2
-Der Regierungsrat ordnet die Promotionen, die Zulassung zur Maturitätsprüfung und das Prüfungsverfahren. 9)
-1
+Sie gliedert sich in eine zweijährige Grund- und eine zweijährige Vertiefungsstufe. 9)
 
-1) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+1) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
+
+(AGS 1999 S. 129).
+2) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
-2) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
+3) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+
+2002 S. 85).
+4) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
 
 (AGS 1999 S. 129).
 über die Anerkennung von gymnasialen Maturitätsausweisen
 (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR
 413.11) und Reglement über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsreglement, MAR) vom 16. Januar 1995
 (SAR 400.710)
-4) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
-(AGS 1999 S. 129).
-5) Aufgehoben durch Dekret vom 18. August 1998, in Kraft seit 1. August 1999
-(AGS 1999 S. 129).
 6) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
 (AGS 1999 S. 129).
-7) Eingefügt durch Dekret vom 18. August 1998, in Kraft seit 1. August 1999
+7) Aufgehoben durch Dekret vom 18. August 1998, in Kraft seit 1. August 1999
 (AGS 1999 S. 129).
 8) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
 (AGS 1999 S. 129).
-9) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
+9) Eingefügt durch Dekret vom 18. August 1998, in Kraft seit 1. August 1999
 (AGS 1999 S. 129).
-3) Verordnung
+5) Verordnung
 
 2
 
@@ -121,15 +113,23 @@ Mittelschuldekret
 
 423.110
 
-§ 6
+§ 5
 1
-Die Handelsmittelschule bereitet auf eine berufliche Tätigkeit im kauf- Handelsmittelmännischen Bereich vor, vermittelt eine erweiterte Allgemeinbildung und schule:
-a) Aufgabe 1)
-führt mit der Berufsmaturität zur Fachhochschulreife; sie ist eine Handelsmittelschule im Sinne des Bundesgesetzes über die Berufsbildung (BBG)
-vom 19. April 1978 2). 3)
+c) Promotion,
+Die Ausbildung schliesst mit der Maturitätsprüfung ab.
+Maturitäts2
+Der Regierungsrat ordnet die Promotionen, die Zulassung zur Maturi- prüfung 1)
+tätsprüfung und das Prüfungsverfahren. 2)
+§ 6
+Die Handelsmittelschule vermittelt im kaufmännischen Bereich eine Handelsmittelberufliche Grundbildung gemäss Bundesgesetz über die Berufsbildung schule:
+a) Aufgabe 3)
+(Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 4) und führt mit der
+Berufsmaturität zur Fachhochschulreife. 5)
 2
 Der Regierungsrat legt den Lehrplan und die Stundentafel fest.
-§ 7 4)
+1
+
+§ 7 6)
 Die Ausbildung an der Handelsmittelschule dauert vier Jahre.
 
 b) Dauer
@@ -137,127 +137,193 @@ b) Dauer
 § 8
 1
 Der erste Teil der Ausbildung schliesst nach drei Jahren Vollzeitschule c) Promotion,
-Diplomprüfung 5)
-mit der Diplomprüfung ab. 6)
+Diplomprüfung 7)
+mit der Diplomprüfung ab. 8)
 2
-Der Regierungsrat ordnet die Promotionen, die Zulassung zur Diplomprüfung und das Prüfungsverfahren. 7)
-§ 8a 8)
-1
-Nach dem Handelsdiplom kann mit einem betrieblichen Praxisaufenthalt d) Erlangung der
-von mindestens 39 Wochen und einer anschliessenden berufspraktischen Berufsmaturität
-Prüfung die Berufsmaturität kaufmännischer Richtung erlangt werden.
-2
-Der Regierungsrat regelt den betrieblichen Praxisaufenthalt, die Zulassung zur berufspraktischen Prüfung und das Prüfungsverfahren.
+Der Regierungsrat ordnet die Promotionen, die Zulassung zur Diplomprüfung und das Prüfungsverfahren. 9)
 
-1) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+1) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
 
-2002 S. 85).
-2) SR 412.10
+(AGS 1999 S. 129).
+2) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
+
+(AGS 1999 S. 129).
 3) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
-4) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+4) SR 412.10
+5) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. August 2008
 
-2002 S. 85).
-5) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
-
-(AGS 1999 S. 129).
+(AGS 2008 S. S. 87).
 6) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
 7) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
 
 (AGS 1999 S. 129).
-8) Eingefügt durch Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+8) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
+9) Fassung gemäss Dekret vom 18. August 1998, in Kraft seit 1. August 1999
+
+(AGS 1999 S. 129).
 
 3
 
 423.110
 
-Konfessioneller
-Religionsunterricht
+Mittelschuldekret
+
+d) Erlangung der
+Berufsmaturität
+
+1
+
+Informatikmittelschule:
+a) Aufgabe
+
+b) Dauer
+
+c) Struktur,
+Prüfungen
+
+d) Abschluss
+
+§ 8a 1)
+Nach dem Handelsdiplom kann mit einem betrieblichen Praxisaufenthalt
+von mindestens 39 Wochen und einer anschliessenden berufspraktischen
+Prüfung die Berufsmaturität kaufmännischer Richtung erlangt werden.
+2
+Der Regierungsrat regelt den betrieblichen Praxisaufenthalt, die Zulassung zur berufspraktischen Prüfung und das Prüfungsverfahren.
+§ 8b 2)
+1
+Die Informatikmittelschule vermittelt im Bereich der Informationstechnologie (IT) eine berufliche Grundbildung gemäss BBG und führt mit der
+Berufsmaturität zur Fachhochschulreife.
+2
+Der Regierungsrat legt den Lehrplan und die Stundentafel fest.
+§ 8c 3)
+Die Ausbildung an der Informatikmittelschule dauert vier Jahre.
+§ 8d 4)
+1
+Der erste Teil der Ausbildung schliesst nach drei Jahren Vollzeitschule
+mit der Zwischenprüfung ab.
+2
+Der zweite Teil der Ausbildung schliesst nach einem betrieblichen
+Praxisaufenthalt von mindestens 39 Wochen mit der berufspraktischen
+Prüfung ab.
+3
+Der Regierungsrat ordnet die Promotionen, die Zulassung zu den Prüfungen, das Prüfungsverfahren und den betrieblichen Praxisaufenthalt.
+§ 8e 5)
+Wer die Prüfungen bestanden hat, erhält die Berufsmaturität kaufmännischer Richtung und das eidgenössische Fähigkeitszeugnis Informatikerin
+beziehungsweise Informatiker.
+
+1) Eingefügt durch Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+
+2002 S. 85).
+2) Eingefügt durch Dekret vom 20. November 2007, in Kraft seit 1. August 2008
+
+(AGS 2008 S. S. 87).
+3) Eingefügt durch Dekret vom 20. November 2007, in Kraft seit 1. August 2008
+
+(AGS 2008 S. S. 87).
+4) Eingefügt durch Dekret vom 20. November 2007, in Kraft seit 1. August 2008
+
+(AGS 2008 S. S. 87).
+5) Eingefügt durch Dekret vom 20. November 2007, in Kraft seit 1. August 2008
+
+(AGS 2008 S. S. 87).
+
+4
 
 Mittelschuldekret
 
+423.110
+
 § 9
-Den Landeskirchen werden zur Erteilung des konfessionellen Religionsunterrichtes an den Mittelschulen innerhalb der ordentlichen Schulzeit bis
+Den Landeskirchen werden zur Erteilung des konfessionellen Religions- Konfessioneller
+unterrichtes an den Mittelschulen innerhalb der ordentlichen Schulzeit bis Religionsunterricht
 zwei Stunden je Woche und Unterrichtsabteilung eingeräumt und geeignete Unterrichtszimmer unentgeltlich zur Verfügung gestellt. Die Kosten
 dieses Unterrichtes tragen die Landeskirchen.
 § 10 1)
 
 B. Schüler und Schülerinnen
-
-Aufnahme
-
 § 11
 1
-Für die Aufnahme in die erste Klasse müssen die Schülerinnen und
+Für die Aufnahme in die erste Klasse müssen die Schülerinnen und Aufnahme
 Schüler über eine Vorbildung verfügen, wie sie von der vierten Klasse der
 aargauischen Bezirksschule oder der entsprechenden Stufe einer anderen,
-gleichwertigen Schule vermittelt wird. In die erste Klasse der Handelsmittelschule können auch gut qualifizierte Sekundarschülerinnen und
--schüler aufgenommen werden. 2)
+gleichwertigen Schule vermittelt wird. In die erste Klasse der Handelsmittelschule und der Informatikmittelschule können auch gut qualifizierte
+Sekundarschülerinnen und -schüler aufgenommen werden. 2)
 2
 Für die Aufnahme in höhere Klassen ist die entsprechende Vorbildung
 nötig.
 3
-Schülerinnen und Schüler anderer eidgenössisch anerkannter Maturitätsschulen und vom Bundesamt für Berufsbildung und Technologie (BBT)
-anerkannter Handelsmittelschulen werden ohne Aufnahmeprüfung in die
-entsprechende Klasse des gleichen Lehrganges aufgenommen, sofern der
-Eintritt spätestens auf Beginn der letzten Klasse vor der Maturitäts- bzw.
-Diplomprüfung erfolgt. 3)
+Schülerinnen und Schüler anderer eidgenössisch anerkannter Maturitätsschulen und vom Bundesamt für Berufsbildung und Technologie
+(BBT) anerkannter Handelsmittelschulen und Informatikmittelschulen
+werden ohne Aufnahmeprüfung in die entsprechende Klasse des gleichen
+Lehrganges aufgenommen, sofern der Eintritt spätestens auf Beginn der
+letzten Klasse vor der Maturitäts-, Diplom- oder Zwischenprüfung
+erfolgt. 3)
 4
 Der Regierungsrat regelt die Aufnahmebedingungen, die Aufnahmeprüfungen und das Verfahren. 4)
 
 1) Aufgehoben durch Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002
 
 (AGS 2002 S. 85).
-2) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+2) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. August 2008
 
-2002 S. 85).
-3) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+(AGS 2008 S. S. 87).
+3) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. August 2008
 
-2002 S. 85).
+(AGS 2008 S. S. 87).
 4) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
 
-4
-
-Mittelschuldekret
+5
 
 423.110
 
-§ 12 1)
-Der Regierungsrat regelt den Übertritt von der Handelsmittelschule ans Übertritt ans
+Übertritt ans
 Gymnasium
-Gymnasium.
-§ 13 2)
-1
-Für Schülerinnen und Schüler mit Aufenthalt im Kanton ist der Unter- Unentgeltlichkeit
+
+Unentgeltlichkeit
 des Unterrichts;
-richt unentgeltlich.
 Schulgeld für
+Ausserkantonale
+
+Verpflegung
+und Unterkunft
+
+Schülermitsprache
+
+Mittelschuldekret
+
+§ 12 1)
+Der Regierungsrat regelt den Übertritt von der Handelsmittelschule und
+von der Informatikmittelschule ans Gymnasium.
+§ 13 2)
+Für Schülerinnen und Schüler mit Aufenthalt im Kanton ist der Unterricht unentgeltlich.
 2
-Schülerinnen und Schüler mit ausserkantonalem Wohnsitz zahlen in der Ausserkantonale
+Schülerinnen und Schüler mit ausserkantonalem Wohnsitz zahlen in der
 Regel ein Schulgeld, dessen Höhe vom Regierungsrat festgelegt wird.
 Vorbehalten bleiben interkantonale Schulgeldabkommen.
+1
+
 § 14
 1
-Der Kanton kann eine kostengünstige Verpflegung an den Schulen Verpflegung
-und Unterkunft
+Der Kanton kann eine kostengünstige Verpflegung an den Schulen
 ermöglichen.
 2
 Sofern ein Bedürfnis ausgewiesen ist, können Schülerunterkünfte zur
 Verfügung gestellt werden.
 § 15 3)
-Der Regierungsrat regelt in den Grundzügen die Mitsprache der Schülermitsprache
+Der Regierungsrat regelt in den Grundzügen die Mitsprache der
 Schülerschaft.
 
-1) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+1) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. August 2008
 
-2002 S. 85).
+(AGS 2008 S. S. 87).
 2) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
@@ -267,40 +333,33 @@ Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 
 3) Fassung
 
-5
-
-423.110
+6
 
 Mittelschuldekret
+
+423.110
 
 C. Lehrkräfte
 §§ 16 und 17 1)
 
 D. Organe der Schulen
-
-Schulleitung
-
-Konferenzen
-
-Schulkommission
-
 § 18
 1
-Die Schulleitung besteht aus einer Rektorin oder einem Rektor, einer
+Die Schulleitung besteht aus einer Rektorin oder einem Rektor, einer Schulleitung
 Stellvertreterin oder einem Stellvertreter sowie mindestens einem
 weiteren Mitglied. 2)
 2
 Der Regierungsrat regelt die Aufgaben und Befugnisse der Schulleitung.
 § 18a 3)
+1
+Konferenzen
 Die Lehrpersonen einer Kantonsschule bilden die Gesamtkonferenz.
 2
 Der Regierungsrat regelt deren Aufgaben und Befugnisse. Er kann
 weitere Konferenzen einsetzen.
-1
-
 § 19 4)
 1
-Das Departement Bildung, Kultur und Sport wählt auf eine Amtsdauer
+Das Departement Bildung, Kultur und Sport wählt auf eine Amtsdauer Schulkommission
 von vier Jahren für jede Schule eine Schulkommission von 7–9
 Mitgliedern, davon eine Präsidentin oder einen Präsidenten.
 2
@@ -327,11 +386,11 @@ Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 2004 S. 213).
 
-6
-
-Mittelschuldekret
+7
 
 423.110
+
+Mittelschuldekret
 
 Lehrpersonen, Schülerinnen und Schülern sowie deren Eltern behandeln.
 Die Schulkommission kann in wichtigen Geschäften zum Schulbereich
@@ -339,9 +398,14 @@ beigezogen werden und hat das Recht, Anträge an das Departement
 Bildung, Kultur und Sport zu stellen. Der Regierungsrat regelt die Aufgaben und Befugnisse der Schulkommission.
 4
 Der Regierungsrat kann eine Amtszeitbeschränkung vorsehen.
+
+Rektorenkonferenz
+
+Kantonale
+Mittelschulkommission
+
 § 20
-1
-Die Rektorinnen und Rektoren der aargauischen Mittelschulen bilden die Rektorenkonferenz
+Die Rektorinnen und Rektoren der aargauischen Mittelschulen bilden die
 Rektorenkonferenz. 1)
 2
 Sie konstituiert sich selbst. 2)
@@ -351,10 +415,12 @@ betreffen.
 4
 Der Regierungsrat regelt im Einzelnen die Aufgaben und Befugnisse der
 Rektorenkonferenz.
+1
+
 § 21 3)
 1
-Die Präsidentinnen und Präsidenten der Schulkommission bilden unter Kantonale
-dem Vorsitz einer Mitarbeiterin oder eines Mitarbeiters des Departements Mittelschulkommission
+Die Präsidentinnen und Präsidenten der Schulkommission bilden unter
+dem Vorsitz einer Mitarbeiterin oder eines Mitarbeiters des Departements
 Bildung, Kultur und Sport die kantonale Mittelschulkommission.
 2
 Die Präsidentin oder der Präsident der Rektorenkonferenz gehört der
@@ -382,27 +448,23 @@ Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 2004 S. 214).
 2) Fassung
 
-7
-
-423.110
+8
 
 Mittelschuldekret
 
+423.110
+
 E. Disziplinarwesen und Rechtsmittel
-
-Disziplinarmassnahmen
-
-Rechtsmittel
-
 § 22 1)
-Gegen fehlbare Schülerinnen und Schüler kommen folgende Disziplinarmassnahmen zur Anwendung:
+Gegen fehlbare Schülerinnen und Schüler kommen folgende Diszi- Disziplinarmassnahmen
+plinarmassnahmen zur Anwendung:
 a) Schriftlicher Verweis durch die Rektorin oder den Rektor;
 b) Androhung der Wegweisung durch die Schulleitung;
 c) Wegweisung aus der Schule durch das Departement Bildung, Kultur
 und Sport auf Antrag der Schulleitung.
 § 23 2)
 1
-Gegen Disziplinar- und Promotionsentscheide kann innert 20 Tagen seit
+Gegen Disziplinar- und Promotionsentscheide kann innert 20 Tagen seit Rechtsmittel
 der Zustellung beim Departement Bildung, Kultur und Sport Beschwerde
 geführt werden.
 2
@@ -415,25 +477,19 @@ Erziehungsrats sind innert 20 Tagen seit der Zustellung mit Beschwerde
 an den Regierungsrat weiterziehbar.
 
 F. Schlussbestimmungen
-
-Vollzug
-
 § 24
-Der Regierungsrat erlässt die zum Vollzug dieses Dekretes nötigen Vorschriften.
-
-Inkrafttreten,
-Aufhebung
-bisherigen
-Rechts,
-Übergangsbestimmungen 3)
-
+Der Regierungsrat erlässt die zum Vollzug dieses Dekretes nötigen Vor- Vollzug
+schriften.
 § 25
 1
-Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es wird vom
+Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es wird vom Inkrafttreten,
+Aufhebung
 Regierungsrat in Kraft gesetzt.
+bisherigen
 2
+Rechts,
 Mit dem Inkrafttreten des Dekretes sind aufgehoben:
-a) das Dekret über die Organisation der Kantonsschulen vom
+Übergangsa) das Dekret über die Organisation der Kantonsschulen vom bestimmungen 3)
 11. Oktober 1960 4);
 1) Fassung
 
@@ -447,11 +503,11 @@ Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 2002 S. 85).
 4) AGS Bd. 5 S. 51; Bd. 6 S. 1; Bd. 8 S. 684, 727; Bd. 9 S. 265
 
-8
-
-Mittelschuldekret
+9
 
 423.110
+
+Mittelschuldekret
 
 b)
 
@@ -484,4 +540,4 @@ Inkrafttreten: 12. August 1991 6)
 2002 S. 85).
 6) RRB vom 16. September 1991 (AGS Bd. 13 S. 588).
 
-9
+10
