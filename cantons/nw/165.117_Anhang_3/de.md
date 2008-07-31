@@ -1,16 +1,15 @@
 ---
 jurisdiction: "NW"
 number: "165.117_Anhang_3"
-title: "Vollzugsverordnung über die Unterrichtsverpflichtung und die Entlöhnung der Lehrpersonen (Anhang 3: Lohnentwicklungsindex)"
+title: "Vollzugsverordnung betreffend die Lehrpersonen (Anhang 3: Lohnentwicklungsindex)"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/67526/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/67527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13164"
 format: "pdf"
 ---
 
-165.117_Anhang_3
-Lohnentwicklungsindex
+165.117_Anhang_3 Lohnentwicklungsindex
 Bandposition
 
 a
@@ -23,8 +22,8 @@ d
 
 e
 
-sofern erreichbarer Maximallohn 200
-noch nicht erreicht
+sofern erreichbarer Maximallohn noch 200
+nicht erreicht
 
 150
 
