@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.131"
 title: "Promotionsordnung für das Kantonale Gymnasium Menzingen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105398/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/105402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ GS 27, 451
 BGS 414.11
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2008 – 5
 
 414.131
 §2
@@ -61,31 +61,30 @@ von der Schulleitung festgelegt.
 Promotionsfächer
 Promotionsfächer sind:
 1. Klasse:
-Deutsch, Französisch, Englisch (bzw. Latein oder Italienisch), Geschichte,
-Geografie, Mathematik, Chemie, Biologie, Bildnerisches Gestalten oder
-Musik, Schwerpunktfach
+Deutsch, Französisch, dritte Sprache (Englisch, Latein oder Italienisch),
+Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches
+Gestalten oder Musik, Schwerpunktfach
 2. Klasse
-Deutsch, Französisch, Englisch (bzw. Italienisch oder Latein), Geschichte,
-Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie (ein Semester),
+Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein),
+Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie,
 Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach
 3. Klasse
-Deutsch, Französisch, dritte Sprache (Latein, Italienisch oder Englisch),
-Geschichte, Geografie, Mathematik, Physik, Chemie (ein Semester), Biologie
-(ein Semester), Bildnerisches Gestalten oder Musik, Schwerpunktfach,
-Ergänzungsfach
+Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein),
+Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches
+Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach
 4. Klasse
-Deutsch, Französisch, dritte Sprache (Latein, Italienisch oder Englisch),
-Geistes- und Sozialwissenschaften, Mathematik, Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach, Maturaarbeit
+Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein),
+Geistes- und Sozialwissenschaften, Mathematik, Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach, Maturaarbeit (1. Semester)
 §4
 Provisorische Promotion
 Schülerinnen und Schüler werden nur provisorisch promoviert,
 a) wenn in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-b) wenn mehr als drei Noten unter 4,00 erteilt wurden.
+b) wenn mehr als vier Noten unter 4,00 erteilt wurden.1)
 1)
 
 2
 
-Fassung gemäss Änderung vom 24. Sept. 2007 (GS 29, 655); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 12. Juni 2008 (GS 29, 789); in Kraft am 1. Aug. 2008.
 
 414.131
 §5
@@ -132,7 +131,7 @@ Schule aufgrund der Bestimmungen dieses Reglementes.
 Fassung gemäss Änderung vom 13. Jan. 2003 (GS 27, 623); in Kraft am 1. Jan. 2003.
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2008 – 5
 
 414.131
 2
