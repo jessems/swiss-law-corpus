@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/113608/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/113614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -769,9 +769,14 @@ Taxes pour la formation de base et les cours préparatoires aux formations de ba
 1 La Haute école pédagogique prélève des taxes auprès des étudiants et des étudiantes pour la formation
 
 de base et les cours préparatoires aux formations de base qu’elle dispense.
-2 Le montant des taxes d’études est de 500 à 1000 francs par semestre.
-3 Le montant des taxes d’examens est de 150 à 500 francs.
-4 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
+2 Le montant des taxes d’études pour les formations de base est de 500 à 1000 francs par semestre.
+
+[Teneur du 27. 3. 2007]
+3 Les taxes d’études pour les cours de préparation couvrent au plus 50 pour cent des coûts totaux.
+
+[Teneur du 27. 3. 2007]
+4 Le montant des taxes d’examens est de 150 à 500 francs. [Anciens alinéas 3 et 4]
+5 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. [Anciens alinéas 3 et 4]
 
 Art. 54
 Taxes pour la formation continue du corps enseignant
@@ -987,9 +992,9 @@ Le Grand Conseil peut rattacher à la Haute école pédagogique des institutions
 enseignant régies par le droit privé, dont les filières de formation conduisent à des diplômes reconnus au
 niveau fédéral.
 Art. 68
+
 Aides financières
 1 Le canton accorde des aides financières aux institutions affiliées de formation du corps enseignant.
-
 2 Les aides financières accordées par étudiant ou étudiante correspondent en principe aux contributions
 
 prévues aux articles 8 à 10 de l’accord intercantonal du 4 juin 1998 sur les hautes écoles spécialisées
@@ -1057,10 +1062,10 @@ direction de la Haute école pédagogique.
 
 Art. 74
 Personnel
+
 1 Les exigences requises en matière de qualifications pour le personnel des institutions affiliées de
 
 formation du corps enseignant sont réglées dans les accords sur les prestations conclus entre les
-
 institutions et la Haute école pédagogique.
 2 Au surplus, le personnel des institutions affiliées de formation du corps enseignant n’est pas tenu aux
 
@@ -1127,10 +1132,10 @@ Examens du brevet d’enseignement secondaire
 
 Sekundarlehramt de l’Université de Berne peuvent passer les examens conformément à l’ancien droit
 jusqu’au 31 août 2006 au plus tard.
+
 2 La commission des examens du brevet d’enseignement secondaire est responsable de l’organisation et
 
 du déroulement des épreuves et des leçons probatoires.
-
 3 La période de fonction de la commission des examens du brevet d’enseignement secondaire se termine
 
 le 31 août 2006.
@@ -1174,12 +1179,15 @@ Art. 83
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 Berne, le 8 septembre 2004
+
 Au nom du Grand Conseil,
 le président: Dätwyler
 le chancelier: Nuspliger
 ACE no 1906 du 8 juin 2005:
-
 entrée en vigueur le 1er septembre 2005
 Appendice
 8. 9.2004 L
 ROB 05–65; en vigueur dès le 1. 9. 2005
+Modification
+27.3.2007 L
+ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
