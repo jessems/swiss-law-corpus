@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/66283/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/66285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "pdf"
 ---
@@ -752,10 +752,10 @@ Kostentragung im Qualifikationsverfahren
 
 1
 
-Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für
-die Infrastrukturbenützung, das Werkzeug und das Material für die
-Qualifikationsverfahren. In begründeten Einzelfällen kann das Amt für
-Berufsbildung diese Kosten den Lehrbetrieben ganz oder teilweise erlassen.
+In der Regel verzichtet der Kanton auf die Weiterverrechnung der Kosten
+für Prüfungsmaterial und für Prüfungsräume an die Lehrbetriebe. In
+begründeten Fällen, insbesondere bei hohen Beträgen, kann das Amt für
+Berufsbildung von diesem Grundsatz abweichen.7
 2
 
 Die Entschädigung der Kommission für Qualifikationsverfahren und der
@@ -798,22 +798,22 @@ Durch diese Ausführungsbestimmungen werden im Sinne von Art. 132
 Abs. 3 Bst. b BiG und Art. 25 Abs. 2 BiV folgende Erlasse abgelöst und
 ausser Kraft gesetzt:
 a. die Vollziehungsverordnung zur Bundesgesetzgebung über die
-Berufsbildung (Berufsbildungsverordnung) vom 8. September 19957,
+Berufsbildung (Berufsbildungsverordnung) vom 8. September 19958,
 b. die Verordnung über die Berufsbildung des Landwirts und der Bäuerin
-vom 30. Juni 19788,
+vom 30. Juni 19789,
 c. die Verordnung über die hauswirtschaftliche Weiterbildung vom
-13. November 19879.
+13. November 198710.
 2
 
 Es werden aufgehoben:
 a. die Ausführungsbestimmungen über die Berufsbildung (übergangsrechtliche Bestimmungen über die Organe der Berufsbildung und die
-Zuständigkeiten) vom 4. Juli 200610,
+Zuständigkeiten) vom 4. Juli 200611,
 b. die Ausführungsbestimmungen über Gebühren und Entschädigungen im
-Berufsbildungsbereich vom 14. Oktober 199711,
+Berufsbildungsbereich vom 14. Oktober 199712,
 c. die Ausführungsbestimmungen über die Kostgelder an der
-landwirtschaftlichen Schule in Giswil vom 15. September 199212,
+landwirtschaftlichen Schule in Giswil vom 15. September 199213,
 d. die Ausführungsbestimmungen über Kurs- und Schulgelder an der
-hauswirtschaftlichen Fachschule vom 28. Juni 199413.
+hauswirtschaftlichen Fachschule vom 28. Juni 199414.
 Art. 53
 
 Inkrafttreten
@@ -833,13 +833,16 @@ Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 11
 12
 13
+14
 
-ABl 2007, 492
+ABl 2007, 492; geändert durch Nachtrag vom 19. August 2008, in Kraft rückwirkend
+seit 1. August 2008 (ABl 2008, 1360)
 SR 412.10
 GDB 410.1
 GDB 410.11
 GDB 416.211
 GDB 416.212
+Geändert durch Nachtrag vom 19. August 2008
 LB XXIII 427, XXV, 309, XXV, 381, ABl 2001, Anhang S. 48, ABl 2006, 1014
 LB XVI, 180, XXII, 235, XXV, 309, ABl 2001, 109
 LB XX, 97, XXIII, 427
