@@ -4,22 +4,22 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Verordnung des ETH-Rates vom 31. Mai 1995 über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich)"
 lang: "de"
-version: "2006-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20061023/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20061023-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des ETH-Rates
 über die Gebühren im Bereich
 der Eidgenössischen Technischen Hochschulen
 
 414.131.7
 
-(Gebührenverordnung ETH-Bereich)
-vom 31. Mai 1995 (Stand am 25. Juli 2006)
+(Gebührenverordnung ETH-Bereich)1
+vom 31. Mai 1995 (Stand am 1. August 2008)
 
-Der Rat der Eidgenössischen Technischen Hochschulen,
-gestützt auf Artikel 36 des ETH-Gesetzes vom 4. Oktober 19911,
+Der ETH-Rat,2
+gestützt auf Artikel 34d Absatz 3 des ETH-Gesetzes vom 4. Oktober 19913,4
 nach Anhören des Eidgenössischen Finanzdepartementes,
 verordnet:
 
@@ -53,6 +53,26 @@ das Ablegen von Prüfungen.
 2 Sofern das Diplomsemester in der ersten Semesterhälfte beendet wird, entrichten
 
 die Studierenden dafür das halbe Schulgeld.
+
+AS 1995 3853
+1
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
+1. Aug. 2008 (AS 2008 2263).
+2
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
+1. Aug. 2008 (AS 2008 2263).
+3
+SR 414.110
+4
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
+1. Aug. 2008 (AS 2008 2263).
+
+1
+
+414.131.7
+
+Hochschule
+
 3 Beurlaubte Studierende, Gaststudierende sowie Hörerinnen und Hörer entrichten
 
 für jede belegte Semesterwochenstunde ein Schulgeld, höchstens jedoch das für die
@@ -60,17 +80,7 @@ Studierenden geltende (Anhang 1).
 4 Mobilitätsstudierende anderer Hochschulen sind längstens für zwei Semester von
 
 der Bezahlung des Schulgeldes befreit.
-
-AS 1995 3853
-1
-SR 414.110
-
-1
-
-414.131.7
 Art. 3
-
-Hochschule
 
 Schulgeld für besondere Lehrveranstaltungen der ETHZ
 
@@ -129,6 +139,12 @@ entspricht.
 2 Wer an Nachdiplomkursen teilnimmt, entrichtet für den ganzen Kurs ein Schul-
 
 geld, das dem Semesterschulgeld für das Diplomstudium entspricht.
+2
+
+Gebührenverordnung ETH-Bereich
+
+414.131.7
+
 3 Werden nur Teile eines Nachdiplomstudiengangs oder Nachdiplomkurses besucht,
 
 so wird eine Hörer-Gebühr erhoben.
@@ -136,12 +152,6 @@ so wird eine Hörer-Gebühr erhoben.
 
 zur Deckung des Mehraufwandes wie Unterrichtsmaterial, Exkursionen und zusätzliches Personal zu leisten. Werden nur Teile eines Nachdiplomstudiengangs oder
 Nachdiplomkurses besucht, so ist der Kostenbeitrag anteilsmässig zu entrichten.
-2
-
-Gebührenverordnung ETH-Bereich
-
-414.131.7
-
 5 Für die Teilnahme an Fortbildungskursen setzen die Anstaltsleitungen Gebühren
 
 fest, welche die entstehenden Kosten decken, und ziehen sie ein. Diese Gebühren
@@ -156,16 +166,11 @@ Gebühren für die Benutzung besonderer Einrichtungen
 
 Für die Benutzung von besonderen Einrichtungen wie Bibliotheken, Rechenzentren,
 Sprachzentren und Räumlichkeiten können die Anstaltsleitungen Gebühren festsetzen und einziehen, soweit die Benutzung nicht bereits durch andere Gebühren abgegolten ist.
-Art. 8
+Art. 85
 
 Erlass von Schulgeld und anderen Benutzungsgebühren
 
-1 Personen, die von einer ETH oder einem Kanton ein Stipendium oder die ein ETH-
-
-Studiendarlehen erhalten, wird das Schulgeld erlassen. In besonderen Fällen können
-auch andere Gebühren ganz oder teilweise erlassen werden.
-2 Anderen Bedürftigen können die Anstaltsleitungen auf Gesuch hin das Schulgeld
-
+Die Anstaltsleitungen können bedürftigen Personen auf Gesuch hin das Schulgeld
 und andere Benutzungsgebühren ganz oder teilweise erlassen.
 Art. 9
 
@@ -177,6 +182,8 @@ von den Vorgesetzten bewilligt worden ist.
 3. Abschnitt: Verwaltungsgebühren
 Art. 10
 1 Verwaltungsgebühren (Anhang 1) sind zu entrichten für:
+
+5
 
 a.
 
@@ -194,6 +201,15 @@ d.
 
 die Nichtbeachtung einer vorgeschriebenen Frist;
 
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
+1. Aug. 2008 (AS 2008 2263).
+
+3
+
+414.131.7
+
+Hochschule
+
 e.
 
 den Ersatz bei Verlust der Legitimationskarte, des Studienbelegs, des Einschreibebogens und des Personalien-Datenblattes;
@@ -205,12 +221,6 @@ die Wiederaufnahme nach einer Exmatrikulation;
 g.
 
 die nicht termingerechte Abmeldung nach erfolgter Zulassung zum Nachdiplomstudium;
-
-3
-
-414.131.7
-
-Hochschule
 
 h.
 
@@ -274,6 +284,10 @@ tung zu berücksichtigen.
 
 4
 
+Gebührenverordnung ETH-Bereich
+
+414.131.7
+
 a.
 
 die Kosten für den Arbeitsaufwand des aus Mitteln des Bundes besoldeten
@@ -283,10 +297,6 @@ b.
 
 die Kosten für den Arbeitsaufwand des zusätzlichen Personals, das für die
 Erbringung der Dienstleistung eingesetzt wird, einschliesslich der Sozialversicherungsbeiträge;
-
-Gebührenverordnung ETH-Bereich
-
-414.131.7
 
 c.
 
@@ -325,11 +335,11 @@ Auslagen
 
 Zu den Gebühren werden zusätzlich die Auslagen in Rechnung gestellt. Als Auslagen gelten Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, namentlich:
 
-2
+6
 
 a.
 
-Honorare nach der Verordnung vom 1. Oktober 19732 über Entschädigungen
+Honorare nach der Verordnung vom 1. Oktober 19736 über Entschädigungen
 für Kommissionsmitglieder, Experten und Beauftragte;
 
 b.
@@ -355,6 +365,14 @@ f.
 
 Beschaffungs- oder Mietkosten von speziellen Maschinen oder Geräten, die
 zur Erfüllung der Dienstleistung eingesetzt werden müssen;
+[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
+Siehe heute die Kommissionsverordnung vom 3. Juni 1996 (SR 172.31).
+
+5
+
+414.131.7
+
+Hochschule
 
 g.
 
@@ -364,15 +382,7 @@ h.
 
 Übersetzungskosten.
 
-[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
-Siehe heute die Kommissionsverordnung vom 3. Juni 1996 (SR 172.31).
-
-5
-
-414.131.7
 Art. 16
-
-Hochschule
 
 Gebührenerlass und Gebührenfreiheit
 
@@ -417,9 +427,9 @@ Gebührenverfügung; Rechtsmittel
 1 Wird die erhobene Gebühr nicht fristgerecht bezahlt, so erlässt die Anstaltsleitung
 
 eine Verfügung.
-2 Gegen die Verfügung kann innert 30 Tagen Verwaltungsbeschwerde an den ETH-
+2 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen der
 
-Rat erhoben werden. Es gelten die Bestimmungen über die Bundesverwaltungsrechtspflege.
+Bundesverwaltungsrechtspflege.7
 Art. 20
 
 Verjährung
@@ -428,6 +438,17 @@ Verjährung
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
 
 Gebührenforderung bei den Pflichtigen geltend gemacht wird.
+
+7
+
+6
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 3. April 2008, in Kraft seit
+1. Aug. 2008 (AS 2008 2263).
+
+Gebührenverordnung ETH-Bereich
+
+414.131.7
 
 5. Abschnitt:
 Beiträge für Dienstleistungen von Organisationen
@@ -438,13 +459,7 @@ Zuständigkeit
 
 Der ETH-Rat entscheidet auf Antrag der Schulleitungen über die Art und die Höhe
 der Beiträge.
-6
-
-Gebührenverordnung ETH-Bereich
-
 Art. 22
-
-414.131.7
 
 Höhe der Beiträge
 
@@ -458,12 +473,12 @@ Zuständigkeit und anwendbare Bestimmungen
 1 Die Anstaltsleitungen erlassen für ihren Bereich eigene Parkordnungen.
 2 Soweit die Bestimmungen dieses Abschnittes nichts anderes vorschreiben, gilt die
 
-Verordnung vom 20. Mai 19923 über die Zuteilung von Parkplätzen in der Bundesverwaltung (Parkverordnung).
+Verordnung vom 20. Mai 19928 über die Zuteilung von Parkplätzen in der Bundesverwaltung (Parkverordnung).
 Art. 24
 
 Zuteilungskriterien
 
-1 Die Zuteilungskriterien nach Artikel 3 der Parkverordnung4 gelten sinngemäss.
+1 Die Zuteilungskriterien nach Artikel 3 der Parkverordnung9 gelten sinngemäss.
 
 Artikel 3 Absatz 3 Buchstabe a gilt auch für körperbehinderte Anstaltsangehörige
 ohne Dienstverhältnis, namentlich Studierende.
@@ -481,28 +496,16 @@ Abweichungen bei den Gebührenansätzen
 1 Die Anstalten können in begründeten Fällen, namentlich mit Rücksicht auf ört-
 
 liche, betriebliche und bauliche Gegebenheiten, von den in Artikel 5 Absatz 2 der
-Parkverordnung5 genannten Ansätzen abweichen.
+Parkverordnung10 genannten Ansätzen abweichen.
 2 Massgebende Kriterien für solche Abweichungen sind insbesondere:
 
 a.
+8
+9
+10
 
 die ungenügende Erschliessung des Arbeits- bzw. des Studienortes durch
 öffentliche Verkehrsmittel;
-
-b.
-
-der Zeitaufwand für den Standortwechsel mit öffentlichen oder privaten Verkehrsmitteln, wenn sich der Arbeits- bzw. der Studienort an mehreren
-Standorten befindet.
-
-3 Bei
-
-besonderen Veranstaltungen können Parkflächen gegen Gebühr vermietet
-werden.
-
-3
-4
-5
-
 SR 172.058.41
 SR 172.058.41
 SR 172.058.41
@@ -510,8 +513,16 @@ SR 172.058.41
 7
 
 414.131.7
+b.
 
 Hochschule
+
+der Zeitaufwand für den Standortwechsel mit öffentlichen oder privaten Verkehrsmitteln, wenn sich der Arbeits- bzw. der Studienort an mehreren Standorten befindet.
+
+3 Bei
+
+besonderen Veranstaltungen können Parkflächen gegen Gebühr vermietet
+werden.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 26
@@ -526,12 +537,12 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 12. September 19846 über die Schulgelder der Hörer
+die Verordnung vom 12. September 198411 über die Schulgelder der Hörer
 und übrigen Benützer der Eidgenössischen Technischen Hochschulen;
 
 b.
 
-die Übergangsverordnung vom 31. März 19937 über das Schulgeld der Eidgenössischen Technischen Hochschulen.
+die Übergangsverordnung vom 31. März 199312 über das Schulgeld der Eidgenössischen Technischen Hochschulen.
 
 Art. 28
 
@@ -545,8 +556,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-6
-7
+11
+12
 
 8
 
@@ -557,7 +568,7 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
 Gebührenverordnung ETH-Bereich
 
-Anhang 18
+Anhang 113
 (Art. 2 Abs. 1 und 3, Art. 10 Abs. 1)
 
 Benutzungs- und Verwaltungsgebühren
@@ -633,7 +644,7 @@ Nachdiplomkurs
 – Schulgeld
 – Kostenbeitrag
 
-8
+13
 
 1160
 1160
@@ -777,7 +788,7 @@ Zulassung zum Nachdiplomstudium
 
 Hochschule
 
-Anhang 29
+Anhang 214
 (Art. 22)
 
 Beiträge für Dienstleistungen von Organisationen
@@ -812,7 +823,7 @@ Solidaritätsfonds für ausländische Studierende
 
 5
 
-9
+14
 
 12
 
