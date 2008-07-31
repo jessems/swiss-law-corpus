@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/127048/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/127062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -26,20 +26,20 @@ Article premier
 1 La Direction de la police et des affaires militaires accomplit les tâches qui lui incombent dans le domaine
 
 de la protection des biens et des personnes et du maintien de la sécurité.
-2 Elle coordonne les mesures de politique de la sécurité prises dans le canton, s'occupe notamment des
+2 Elle coordonne les mesures de politique de sécurité dans le canton, s’occupe notamment des affaires de
 
-affaires de police ayant trait aux personnes et aux objets, des domaines de la circulation routière et de la
-navigation, du droit des étrangers et du droit d'asile, de l'état civil et du droit de cité, de la privation de
-liberté, des affaires militaires, de la protection de la population et des secours en cas de catastrophe, et est
-responsable de la mise en place des organes de conduite et des moyens d'interventions nécessaires à la
-gestion des situations extraordinaires. Elle assume les tâches liées au sport, à l'exception du sport
-scolaire. [Teneur du 17. 9. 2003]
+police ayant trait aux personnes et aux objets, des domaines de la circulation routière et de la navigation,
+du droit des étrangers et du droit d’asile, de l’état civil et du droit de cité, de la privation de liberté, des
+affaires militaires, de la protection de la population et des secours en cas de catastrophe, et est
+responsable de la mise en place des organes de conduite et des moyens d’interventions nécessaires à la
+gestion des catastrophes et situations d’urgence. Elle assume les tâches liées au sport, à l’exception de
+celles relevant de la compétence de la Direction de l’instruction publique. [Teneur du 14. 5. 2008]
 II. Structure
 Art. 2
 Secrétariat général et autres unités administratives
 1 La Direction de la police et des affaires militaires comprend le Secrétariat général (SG POM) et les
 
-unités administratives suivantes figurant en annexe:
+unités administratives suivantes figurant dans l’organigramme en annexe: [Teneur du 14. 5. 2008]
 a
 
 la Police cantonale (POCA),
@@ -54,7 +54,7 @@ l'Office de la privation de liberté et des mesures d'encadrement (OPLE),
 
 d
 
-l'Office de la population et des migrations, [Teneur du 20. 12. 2000]
+l’Office de la population et des migrations (OPM), [Teneur du 14. 5. 208]
 
 e
 
@@ -84,7 +84,7 @@ application des peines et des mesures,
 
 d
 
-état civil,
+état civil et documents d’identité, [Teneur du 14. 5. 2008]
 
 e
 
@@ -98,11 +98,12 @@ Commissions
 militaires:
 a
 
-la Commission cantonale du film pour la jeunesse,
+le Groupe sécurité canton–communes, [Teneur du 14. 5. 2008]
 
 b
 
-la Commission cantonale pour la protection des biens culturels,
+la Commission d’experts pour la gymnastique et les sports (CEGS), [Teneur du 14. 5. 2008; la
+désignation correcte est Commission d'experts pour le sport (CES), RSB 437.121]
 
 c
 
@@ -181,6 +182,7 @@ IV. Tâches des unités administratives
 Art. 7
 Secrétariat général (SG POM)
 Le Secrétariat général
+
 a
 
 conseille et seconde le directeur ou la directrice dans la conduite et l'accomplissement des
@@ -231,11 +233,28 @@ l
 
 est responsable des questions touchant au bilinguisme;
 
-m assure le secrétariat de la Commission des recours en matière de mesures à l'égard des
-conducteurs de véhicules. [Teneur du 31. 5. 2000]
+m assure le secrétariat de la Commission de recours contre les mesures LCR; [Teneur du 14. 5.
+2008]
+
 n
 
-... [Abrogée le 31. 5. 2000]
+assure le secrétariat du Service de lutte contre la violence domestique (SLVD); [Teneur du 14. 5.
+2008]
+
+o
+
+assume et coordonne les tâches relevant de l’informatique, pour autant que ces fonctions ne
+ressortissent pas aux seules unités administratives; [Introduit le 14. 5. 2008]
+
+p
+
+applique la loi sur la loterie et administre le Fonds de loterie et le Fonds du sport; [Introduit le 14.
+5. 2008]
+
+q
+
+conseille les communes dans les affaires de police communale et de police industrielle. [Introduit
+le 14. 5. 2008]
 
 Art. 8
 Police cantonale (POCA)
@@ -256,8 +275,9 @@ exerce la police judiciaire;
 
 d
 
-prend lors de catastrophes ou d'accidents les mesures d'urgence prévues dans la législation sur
-les secours en cas de catastrophe et la défense générale;
+prend lors de catastrophes, de situations d’urgence ou d’accidents les mesures d’urgence
+prévues dans la législation sur la protection de la population et la protection civile; [Teneur du 14.
+5. 2008]
 
 e
 
@@ -267,8 +287,9 @@ nécessaire à l'exécution de l'ordre juridique;
 
 f
 
-est chargée de réunir des informations en cas de situation extraordinaire, et en fonction de
-l'évolution de celle-ci, à l'échelon du canton, des régions et des districts;
+est chargée de réunir des informations en cas de catastrophe ou en situation d’urgence, et en
+fonction de l’évolution de celles-ci, à l’échelon du canton, des régions et des arrondissements;
+[Teneur du 14. 5. 2008]
 
 g
 
@@ -285,8 +306,8 @@ tient une garde d'honneur;
 
 k
 
-gère un parc de véhicules à moteur et fournit des prestations de transport à l'administration
-centrale. [Introduite le 19. 1. 2000]
+gère un parc de véhicules à moteur et fournit des prestations de transport à l’administration
+centrale; elle édicte les directives nécessaires à cet effet. [Teneur du 14. 5. 2008]
 
 2 La Police cantonale s'occupe des finances, de la comptabilité, du personnel, de l'informatique, du
 
@@ -314,9 +335,7 @@ des détenteurs et détentrices de véhicules routiers et de bateaux;
 
 d
 
-décide et applique les mesures techniques de signalisation et de circulation, en particulier les
-signaux, marques et installations de signaux lumineux sur les voies d'eau publiques; [Teneur du
-20. 10. 2004]
+... [Abrogée le 14. 5. 2008]
 
 e
 
@@ -358,7 +377,7 @@ l'application des peines et des mesures. [Teneur du 1. 12. 1999]
 
 ainsi que d'autres tâches inter-offices dans son domaine de compétences.
 Art. 11
-Office de la population et des migrations [Teneur du 20. 12. 2000]
+Office de la population et des migrations (OPM) [Teneur du 14. 5. 2008]
 1 L'Office de la population et des migrations [Teneur du 20. 12. 2000]
 
 a
@@ -384,26 +403,26 @@ incombant à l'autorité cantonale de surveillance en vertu de l'ordonnance féd
 
 e
 
-délivre les autorisations générales en matière de réclame; [Teneur du 17. 11. 1999]
+... [Abrogée le 14. 5. 2008]
 
 f
 
-applique d'autres prescriptions fédérales et cantonales de police industrielle et de police
-communale qui sont du ressort de la Direction et rend les décisions requises;
+... [Abrogée le 14. 5. 2008]
 
 g
 
-gère le service des passeports du canton;
+gère le service des passeports du canton et les centres de documents d’identité; [Teneur du 14.
+5. 2008]
 
 h
 
-exécute la loi sur les loteries et administre le Fonds de loterie. [Teneur du 31. 5. 2000]
+... [Abrogée le 14. 5. 2008]
 
 2 L'office s'occupe des finances, de la comptabilité, du personnel, de l'informatique, du contrôle de gestion
 
 ainsi que d'autres tâches inter-offices dans son domaine de compétences.
 Art. 12
-Office de la sécurité civile, du sport et des affaires militaires [Teneur du 17. 9. 2003]
+Office de la sécurité civile, du sport et des affaires militaires (OSSM) [Teneur du 14. 5. 2008]
 1 L'Office de la sécurité civile, du sport et des affaires militaires [Teneur du 17. 9. 2003]
 
 a
@@ -434,8 +453,7 @@ du 17. 9. 2003]
 
 f
 
-prépare les mesures de mobilisation à l'échelon cantonal et exerce la surveillance sur celles des
-communes; [Teneur du 19. 1. 2000]
+... [Abrogée le 14. 5. 2008]
 
 g
 
@@ -450,6 +468,16 @@ i
 
 se charge des tâches d'approvisionnement économique, sous réserve de celles qui relèvent de la
 compétence d'autres Directions. [Introduite le 27. 10. 2004]
+
+k
+
+assume les tâches liées au sport, à l’exception de celles relevant de la compétence de la
+Direction de l’instruction publique; [Introduite le 14. 5. 2008]
+
+l
+
+assure le secrétariat de l’organe de conduite cantonal (OCCant) et de Polycom. [Introduite le 14.
+5. 2008]
 
 2 L'office s'occupe des finances, de la comptabilité, du personnel, de l'informatique, du contrôle de gestion
 
@@ -480,6 +508,7 @@ quatre chefs ou cheffes d'office. [Teneur du 19. 1. 2000]
 
 VI. Dispositions finales
 Art. 15
+
 Modification de textes législatifs
 Les actes législatifs suivants sont modifiés:
 1. loi du 11 septembre 1985 sur les secours en cas de catastrophe et la défense générale dans le
@@ -510,6 +539,7 @@ Appendice
 18.10.1995 O
 ROB 95–88; en vigueur dès le 1. 1. 1996
 Modifications
+
 9.6.1999 O
 ROB 99–57; en vigueur dès le 1. 8. 1999
 12.5.1999 O
@@ -522,7 +552,6 @@ des affaires ecclésiastiques; en vigueur dès le 1. 4. 2000
 19.1.2000 O
 ROB 00–15; O sur la modification de l'organisation de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2001
-
 31.5.2000 O
 ROB 00–49; en vigueur dès le 1. 8. 2000
 20.12.2000 O
@@ -539,3 +568,5 @@ ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compét
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
 27.10.2004 O
 ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
+14.5.2008 O
+ROB 08–60; en vigueur dès le 1. 8. 2008

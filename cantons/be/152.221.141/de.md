@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/127048/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/127062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -30,9 +30,8 @@ sachbezogene polizeiliche Angelegenheiten, die Belange des Fahrzeug- und Schiffs
 Ausländer- und des Asylrechts, des Personenstands- und des Bürgerrechtswesens, des Freiheitsentzugs,
 des Militärs sowie des Bevölkerungsschutzes und der Katastrophenhilfe und ist federführend in der
 Bereitstellung der Führungsorgane und Einsatzmittel für die Bewältigung von Katastrophen und Notlagen.
-Ihr obliegt die Wahrnehmung der Aufgaben im Bereich des Sports, mit Ausnahme des Schulsports.
-[Fassung vom 17. 9. 2003]
-
+Ihr obliegt die Wahrnehmung der Aufgaben im Bereich des Sports, unter Vorbehalt der Zuständigkeiten
+der Erziehungsdirektion. [Fassung vom 14. 5. 2008]
 II. Gliederung
 Art. 2
 Generalsekretariat und übrige Organisationseinheiten
@@ -53,7 +52,7 @@ Amt für Freiheitsentzug und Betreuung (FB),
 
 d
 
-Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] ,
+Amt für Migration und Personenstand (MIP), [Fassung vom 14. 5. 2008]
 
 e
 
@@ -78,7 +77,7 @@ Straf- und Massnahmenvollzug,
 
 d
 
-Zivilstandswesen,
+Zivilstands- und Ausweiswesen, [Fassung vom 14. 5. 2008]
 
 e
 
@@ -90,11 +89,11 @@ Kommissionen
 
 a
 
-Kantonale Jugendfilmkommission,
+Kontaktgremium Sicherheit Kanton - Gemeinden, [Fassung vom 14. 5. 2008]
 
 b
 
-Kantonale Kulturgüterschutzkommission,
+Fachkommission für Sport, [Fassung vom 14. 5. 2008]
 
 c
 
@@ -230,7 +229,23 @@ m führt die Geschäftsstelle der Rekurskommission für Massnahmen gegenüber Fa
 
 n
 
-... [Aufgehoben am 31. 5. 2000]
+führt die Geschäftsstelle der Berner Interventionsstelle gegen häusliche Gewalt (big); [Fassung
+vom 14. 5. 2008]
+
+o
+
+besorgt und koordiniert sämtliche Belange der Informatik, soweit die Organisationseinheiten nicht
+allein zuständig sind; [Eingefügt am 14. 5. 2008]
+
+p
+
+vollzieht das Lotteriegesetz und verwaltet den Lotterie- und den Sportfonds; [Eingefügt am 14. 5.
+2008]
+
+q
+
+berät die Gemeinden in gemeinde- und gewerbepolizeilichen Angelegenheiten. [Eingefügt am 14.
+5. 2008]
 
 Art. 8
 Kantonspolizei (KAPO)
@@ -251,8 +266,8 @@ ist zuständig für die gerichtliche Polizei;
 
 d
 
-trifft bei Katastrophen und Unfällen nach den Vorschriften der Gesetzgebung über die
-Katastrophenhilfe und Gesamtverteidigung Sofortmassnahmen;
+trifft bei Katastrophen, in Notlagen und bei Unfällen Sofortmassnahmen nach den Vorschriften
+der Gesetzgebung über den Bevölkerungsschutz und Zivilschutz; [Fassung vom 14. 5. 2008]
 
 e
 
@@ -261,8 +276,8 @@ Mithilfe in der Gesetzgebung vorgesehen oder zum Vollzug der Rechtsordnung erfor
 
 f
 
-ist verantwortlich für die Nachrichtenbeschaffung je nach Entwicklung der ausserordentlichen
-Lage auf Stufe Kanton, Region und Bezirk;
+ist verantwortlich für die Nachrichtenbeschaffung je nach Entwicklung der Katastrophe oder der
+Notlage auf Stufe Kanton, Region und Kreis; [Fassung vom 14. 5. 2008]
 
 g
 
@@ -280,12 +295,13 @@ stellt eine Ehrengarde;
 k
 
 führt einen Motorfahrzeugbetrieb und erbringt für die Zentralverwaltung Dienstleistungen im
-Transportwesen. [Eingefügt am 19. 1. 2000]
+Transportwesen. Sie erlässt die dafür erforderlichen Weisungen. [Fassung vom 14. 5. 2008]
 
 2 Die Kantonspolizei besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling
 
 sowie weitere Querschnittsaufgaben in ihrem Zuständigkeitsbereich.
 Art. 9
+
 Strassenverkehrs- und Schiffahrtsamt (SVSA)
 1 Das Strassenverkehrs- und Schiffahrtsamt
 
@@ -307,9 +323,7 @@ Strassenfahrzeugen und Schiffen;
 
 d
 
-verfügt und vollzieht signalisations- und verkehrstechnische Massnahmen, insbesondere Signale,
-Markierungen und Lichtsignalanlagen auf den öffentlichen Gewässern; [Fassung vom 20. 10.
-2004]
+... [Aufgehoben am 14. 5. 2008]
 
 e
 
@@ -350,7 +364,7 @@ besorgt die Vollzugsadministration und führt ein Vollzugsregister. [Fassung vom
 
 weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 Art. 11
-Das Amt Migration und Personenstand [Fassung von 20. 12. 2000]
+Amt für Migration und Personenstand (MIP) [Fassung vom 14. 5. 2008]
 1 Das Amt für Migration und Personenstand [Fassung von 20. 12. 2000]
 
 a
@@ -377,28 +391,26 @@ Aufgaben; [Fassung vom 12. 5. 1999]
 
 e
 
-erteilt im Bereich Aussenwerbung die Sammelbewilligungen; [Fassung vom 17. 11. 1999]
+... [Aufgehoben am 14. 5. 2008]
 
 f
 
-vollzieht weitere gewerbepolizeiliche und gemeindepolizeiliche eidgenössische und kantonale
-Vorschriften im Zuständigkeitsbereich der Direktion und erlässt die entsprechenden
-Verfügungen;
+... [Aufgehoben am 14. 5. 2008]
 
 g
 
-ist Passstelle des Kantons;
+ist Passstelle des Kantons und führt die Ausweiszentren; [Fassung vom 14. 5. 2008]
 
 h
 
-vollzieht das Lotteriegesetz und verwaltet den Lotteriefonds. [Fassung vom 31. 5. 2000]
+... [Aufgehoben am 14. 5. 2008]
 
 2 Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling sowie
 
 weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 Art. 12
-Amt für Bevölkerungsschutz, Sport und Militär (BSM) [Fassung vom 17. 9. 2003]
 
+Amt für Bevölkerungsschutz, Sport und Militär (BSM) [Fassung vom 17. 9. 2003]
 1 Das Amt für Bevölkerungsschutz, Sport und Militär [Fassung vom 17. 9. 2003]
 
 a
@@ -428,8 +440,7 @@ unterstützt die zivilen Führungsorgane bei der Bewältigung von Katastrophen u
 
 f
 
-bereitet kantonale Mobilmachungsmassnahmen vor und überwacht jene der Gemeinden;
-[Fassung vom 19. 1. 2000]
+... [Aufgehoben am 14. 5. 2008]
 
 g
 
@@ -443,7 +454,17 @@ verwaltet und bewirtschaftet die bernischen Militäranlagen; [Eingefügt am 19. 
 i
 
 nimmt unter Vorbehalt der Zuständigkeit anderer Direktionen die Aufgaben im Bereich der
-wirtschaftlichen Landesversorgung wahr. [Eingefügt am 27. 10. 2004]
+wirtschaftlichen Landesversorgung wahr; [Eingefügt am 27. 10. 2004]
+
+k
+
+nimmt die Belange des Sports wahr, unter Vorbehalt der Zuständigkeiten der
+Erziehungsdirektion; [Eingefügt am 14. 5. 2008]
+
+l
+
+führt die Geschäftsstelle des kantonalen Führungsorgans (KFO) und von Polycom. [Eingefügt am
+14. 5. 2008]
 
 2 Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling sowie
 
@@ -484,10 +505,10 @@ im Kanton Bern (VKG) [Aufgehoben, jetzt V vom 27. 10. 2004 über den Bevölkerun
 521.10]:
 3. Verordnung vom 15. Mai 1970 über die kantonale Kommission für Zivilschutz [Aufgehoben,
 jetzt Kantonale V vom 27. 10. 2004 über den Zivilschutz; BSG 521.11]:
+
 4. Verordnung vom 2. September 1987 über den Zivilschutz im Kanton Bern (KZSV)
 [Aufgehoben, jetzt Kantonale V vom 27. 10. 20 04 über den Zivilschutz; BSG 521.11] :
 5. Feuerschutz- und Wehrdienstverordnung (FWV) vom 11. Mai 1994 [BSG 871.111]:
-
 Art. 16
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
@@ -514,14 +535,16 @@ Kraft am 1. 4. 2000
 BAG 00–15, in Kraft am 1. 1. 2001
 31.5.2000 V
 BAG 00–49, in Kraft am 1. 8. 2000
+
 20.12.2000 V
 BAG 01–9. in Kraft am 1. 1. 2001
 25.4.2001 V
 BAG 01–32, in Kraft am 1. 5. 2001
 17.9.2003 V
 BAG 03–88, in Kraft am 1. 1. 2004
-
 20.10.2004 V
 BAG 04–86, in Kraft am 1. 1. 2005
 27.10.2004 V
 Kantonale Verordnung über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
+14.5.2008 V
+BAG 08–60, in Kraft am 1. 8. 2008
