@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Loi fédérale du 26 juin 1998 sur l'archivage (LAr)"
 short: "LAr"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’archivage
 152.1
 
 (LAr)
-du 26 juin 1998 (Etat le 13 juin 2006)
+du 26 juin 1998 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1,
@@ -46,7 +46,7 @@ c.
 
 des représentations diplomatiques et consulaires suisses;
 
-d.4 du Tribunal pénal fédéral et du Tribunal administratif fédéral;
+d.4 du Tribunal pénal fédéral, du Tribunal administratif fédéral et des commissions fédérales de recours ou d’arbitrage;
 e.
 
 des établissements fédéraux autonomes;
@@ -57,7 +57,7 @@ de la Banque nationale suisse;
 
 g.
 
-des commissions extra-parlementaires;
+des commissions extraparlementaires;
 
 h.
 
@@ -70,10 +70,7 @@ des services fédéraux qui ont été dissous.
 2 Elle règle en outre l’utilisation des archives de la Confédération par les organes de
 
 la Confédération ou par des tiers.
-3 Le Tribunal fédéral et le Tribunal fédéral des assurances règlent l’archivage de
 
-leurs documents conformément aux principes de la présente loi et après consultation
-des Archives fédérales.
 RO 1999 2243
 1
 [RS 1 3]
@@ -82,15 +79,20 @@ FF 1997 II 829
 3
 RS 172.010
 4
-Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. II 3 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
 
 1
 
 152.1
-Art. 2
 
 Droits fondamentaux
+
+3 Le Tribunal fédéral règle l’archivage de ses documents conformément aux princi-
+
+pes de la présente loi et après consultation des Archives fédérales.5
+Art. 2
 
 Principes
 
@@ -135,30 +137,29 @@ loi fédérale n’en dispose autrement.
 
 gnés par le Conseil fédéral archivent eux-mêmes leurs documents conformément aux
 principes de la présente loi.
-4 Le
 
-Tribunal pénal fédéral et le Tribunal administratif fédéral proposent leurs
-documents aux Archives fédérales s’ils ne peuvent pas les archiver eux-mêmes
-conformément aux principes de la présente loi.5
+5
 
+2
+
+Nouvelle teneur selon le ch. II 3 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+
+152.1
+
+Archivage – LF
+
+4 Le Tribunal pénal fédéral, le Tribunal administratif fédéral et les commissions
+
+fédérales de recours ou d’arbitrage proposent leurs documents aux Archives fédérales s’ils ne peuvent pas les archiver eux-mêmes conformément aux principes de la
+présente loi. 6
 5 Les autres personnes de droit public ou de droit privé, dans la mesure où elles
 
 effectuent des tâches d’exécution que la Confédération leur a déléguées, archivent
 elles-mêmes leurs documents conformément aux principes de la présente loi ou les
 proposent aux Archives fédérales. Le Conseil fédéral règle les modalités dans une
 ordonnance.
-
-5
-
-2
-
-Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-152.1
-
-Archivage – LF
-
 Art. 5
 
 Gestion de l’information et tenue des dossiers
@@ -204,7 +205,19 @@ services assurent eux-mêmes l’archivage de leurs documents.
 
 Archives fédérales peuvent conserver provisoirement des documents sans
 valeur archivistique lorsque la législation fédérale le prévoit.
+
+6
+
+Nouvelle teneur selon le ch. II 3 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+
+3
+
+152.1
 Art. 8
+
+Droits fondamentaux
 
 Destruction de documents
 
@@ -227,13 +240,6 @@ Principe de la libre consultation et délai de protection
 
 par le public après l’expiration d’un délai de protection de 30 ans, sous réserve des
 art. 11 et 12.
-
-3
-
-152.1
-
-Droits fondamentaux
-
 2 Les documents consultables par le public avant d’être versés aux Archives fédé-
 
 rales le restent par la suite.
@@ -272,6 +278,13 @@ durée limitée après l’expiration du délai de protection.
 cas particulier à ce que des archives soient consultées par des tiers, le service versant
 ou les Archives fédérales peuvent en limiter ou en interdire la consultation pour une
 durée limitée après l’expiration du délai de protection.
+
+4
+
+152.1
+
+Archivage – LF
+
 Art. 13
 
 Consultation pendant le délai de protection
@@ -296,13 +309,6 @@ font la demande.
 
 tion peut être assortie de charges et de conditions; il peut en particulier être exigé
 que les données personnelles soient rendues anonymes.
-
-4
-
-152.1
-
-Archivage – LF
-
 4 Le Conseil fédéral règle les modalités de la procédure d’autorisation et les condi-
 
 tions posées à la consultation des archives à moins que les dispositions générales du
@@ -345,8 +351,19 @@ Renseignements donnés aux personnes concernées et contestation
 1 La communication de renseignements aux personnes concernées et le droit d’accès
 
 de celles-ci aux archives sont régis par les dispositions de la loi fédérale du 19 juin
-1992 sur la protection des données6. Il appartient au service versant de prononcer la
+1992 sur la protection des données7. Il appartient au service versant de prononcer la
 décision de refus.
+
+7
+
+RS 235.1
+
+5
+
+152.1
+
+Droits fondamentaux
+
 2 Les Archives fédérales peuvent en outre différer ou restreindre la communication
 
 de renseignements lorsqu’elle est incompatible avec une gestion administrative
@@ -364,16 +381,6 @@ morales est régie par les contrats de reprise.
 2 Si un tel contrat fait défaut, la législation relative aux archives de la Confédération
 
 est applicable.
-
-6
-
-RS 235.1
-
-5
-
-152.1
-
-Droits fondamentaux
 
 Section 4
 
@@ -410,6 +417,13 @@ l’information. Ces prestations sont réglées par des contrats de droit privé
 2 Ces prestations peuvent être fournies à titre d’activité accessoire lors de l’accom-
 
 plissement des tâches légales et ne peuvent être offertes en dessous du prix coûtant.
+
+6
+
+152.1
+
+Archivage – LF
+
 Art. 19
 
 Utilisation des archives à des fins commerciales
@@ -431,12 +445,6 @@ Inaliénabilité et imprescriptibilité
 des exceptions dans une ordonnance.
 2 Les tiers ne peuvent acquérir les archives par prescription.
 
-6
-
-152.1
-
-Archivage – LF
-
 Art. 21
 
 Règlement d’utilisation et mesures administratives
@@ -453,12 +461,22 @@ Archives fédérales.
 
 Section 5
 
-Disposition pénale7
+Disposition pénale
 
-Art. 23
-Quiconque aura dévoilé des informations tirées des archives soumises au délai de
-protection ou dont la publication a été expressément interdite sera puni des arrêts ou
-d’une amende, s’il n’a pas commis d’infraction plus grave.
+Art. 238
+Quiconque dévoile des informations tirées des archives soumises au délai de protection ou dont la publication a été expressément interdite est puni de l’amende, s’il n’a
+pas commis d’infraction plus grave.
+
+8
+
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+
+7
+
+152.1
+
+Droits fondamentaux
 
 Section 6
 
@@ -477,7 +495,7 @@ Art. 25
 
 Modifications du droit en vigueur
 
-La loi fédérale du 19 juin 1992 sur la protection des données8 est modifiée
+La loi fédérale du 19 juin 1992 sur la protection des données9 est modifiée
 comme suit:
 Art. 36, al. 2
 Abrogé
@@ -487,24 +505,7 @@ Dispositions transitoires
 
 1 La présente loi remplace l’arrêté fédéral du 9 octobre 1992 sur la consultation des
 
-documents du Ministère public de la Confédération9, après expiration de ce dernier.
-7
-
-8
-9
-
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-RS 235.1
-[RO 1993 375, 1995 4093 annexe ch. 3. RO 2001 189 art. 1].
-
-7
-
-152.1
-
-Droits fondamentaux
-
+documents du Ministère public de la Confédération10, après expiration de ce dernier.
 2 Les documents au sens de l’arrêté ne peuvent plus être consultés par l’administra-
 
 tion pendant 50 ans à partir de la date du dernier document d’une affaire ou d’un
@@ -516,10 +517,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199910
+Date de l’entrée en vigueur: 1er octobre 199911
 
+9
 10
+11
 
 8
 
+RS 235.1
+[RO 1993 375, 1995 4093 annexe ch. 3. RO 2001 189 art. 1].
 ACF du 8 sept. 1999 (RO 1999 2250)
