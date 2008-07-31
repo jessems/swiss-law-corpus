@@ -4,8 +4,8 @@ sr: "232.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/862_862_862"
 title: "Legge federale del 20 marzo 1975 sulla protezione delle novità vegetali"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla protezione delle novità vegetali1
 
 232.16
 
-del 20 marzo 1975 (Stato 13 giugno 2006)
+del 20 marzo 1975 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale2;3
@@ -194,13 +194,13 @@ Posizione del depositante
 
 Il depositante di una varietà è, fino a prova del contrario, legittimato a chiedere la
 protezione.
-
 8
 9
 
 RS 220
-RS 172.221.10. Questa disposizione è abrogata, vedi ora la L del 24 mar. 2000
-sul personale federale (RS 172.220.1).
+[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853,
+2001 894 art. 39 cpv. 1 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]. Vedi ora la L del
+24 mar. 2000 sul personale federale (RS 172.220.1).
 
 3
 
@@ -370,7 +370,7 @@ Espropriazione
 l’espropriazione totale o parziale del titolo di protezione.
 2 L’espropriato ha diritto a indennità piena. In caso di contestazione, essa è stabilita
 
-dal Tribunale federale. Il capo II della legge federale del 20 giugno 193010 sull’ espropriazione è applicabile per analogia.
+dal Tribunale federale. Il capo II della legge federale del 20 giugno 193010 sull’espropriazione è applicabile per analogia.
 
 Sezione VII. Licenze
 Art. 21
@@ -716,9 +716,7 @@ Istanza cantonale unica
 1 Ciascun Cantone designa un tribunale incaricato di pronunciarsi, come istanza
 
 cantonale unica, sulle azioni previste dalla presente legge.
-2 Il ricorso per riforma al Tribunale federale è ammissibile senza riguardo al valore
-
-litigioso.
+2 …16
 
 Sezione II. Provvedimenti d’urgenza
 Art. 43
@@ -731,8 +729,11 @@ ordinati provvedimenti d’urgenza segnatamente al fine di assicurare le prove, 
 conservare lo stato di fatto o di permettere l’esercizio provvisorio di diritti concernenti la cessazione dell’atto o la soppressione dello stato di fatto.
 
 15
+16
 
 Abrogato dal n. 12 dell’all. della L del 24 mar. 2000 sul foro (RS 272).
+Abgrogato dal n. II 12 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 11
 
@@ -776,7 +777,7 @@ provvedimenti d’urgenza sono divenuti caduchi.
 
 risarcimento di danni; in caso d’incertezza, il giudice può, anche senza proposta del
 richiedente, fissare un termine per promuovere l’azione.
-Art. 4716
+Art. 4717
 
 Capitolo IV. Protezione di diritto pende
 Art. 48
@@ -786,9 +787,10 @@ Violazione della protezione delle varietà
 Chiunque, senza averne diritto,
 produce a scopo commerciale, offre o commercializza materiale di riproduzione o moltiplicazione di una varietà protetta,
 usa reiteratamente materiale di riproduzione o moltiplicazione di una varietà
-protetta per produrre materiale di riproduzione o moltiplicazione di una nuova varietà,
+protetta per produrre materiale di riproduzione o moltiplicazione di una
+nuova varietà,
 
-16
+17
 
 12
 
@@ -803,7 +805,7 @@ commercializza piante ornamentali o fiori recisi, appartenenti alle specie per
 le quali la portata della protezione, conformemente all’articolo 13 capoverso
 2, è stata estesa al prodotto commercializzato,
 è punito, se ha agito intenzionalmente e a querela di chi è stato leso nei suoi
-diritti, con la detenzione fino ad un anno o con la multa.
+diritti, con una pena detentiva sino a un anno o con una pena pecuniaria.18
 2.
 
 Se l’autore ha agito per negligenza, la pena è della multa.
@@ -841,6 +843,11 @@ Procedimento penale
 
 Il procedimento penale incombe ai Cantoni.
 
+18
+
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+
 13
 
 232.16
@@ -852,14 +859,14 @@ Art. 52
 
 Modifica del diritto vigente
 
-1. La legge federale dell’11 aprile 188917 sull’esecuzione e sul fallimento
+1. La legge federale dell’11 aprile 188919 sull’esecuzione e sul fallimento
 è modificata come segue:
 Art. 132 cpv. 2
-...
-2. La legge federale del 16 dicembre 194318 sull’organizzazione giudiziaria
+…
+2. La legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria
 è modificata come segue:
 Art. 100 lett. n
-...
+…
 Art. 53
 
 Protezione di varietà note
@@ -879,12 +886,12 @@ Esecuzione
 
 Il Consiglio federale emana le necessarie disposizioni esecutive.
 
-17
-18
+19
+20
 
 14
 
-RS 281.1. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 281.1. La modifica qui appresso è inserita nella LF menzionata.
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718
 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926
@@ -915,9 +922,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 197719
+Data dell’entrata in vigore: 1° giugno 197721
 
-19
+21
 
 Cpv. 2 del DCF dell’11 mag. 1977 (RU 1977 879).
 

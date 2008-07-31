@@ -4,8 +4,8 @@ sr: "232.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/862_862_862"
 title: "Bundesgesetz vom 20. März 1975 über den Schutz von Pflanzenzüchtungen (Sortenschutzgesetz)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 232.16
 
 (Sortenschutzgesetz)
-vom 20. März 1975 (Stand am 13. Juni 2006)
+vom 20. März 1975 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,2
@@ -71,7 +71,8 @@ SR 0.232.161. Siehe auch das in Genf am 10. Nov. 1972 und 23. Okt. 1978 revidier
 
 Gewerblicher Rechtsschutz
 
-der Liste nach Artikel 4 Absatz 3 des Übereinkommens5 genannten Art gehört.
+der Liste nach Artikel 4 Absatz 3 des Übereinkommens5 genannten Art
+gehört.
 2 Den Verbandsstaaten gleichgestellt sind die Staaten, die der Schweiz Gegenrecht
 
 halten. Personen mit Wohnsitz oder Sitz in solchen Staaten werden gleich behandelt
@@ -191,8 +192,9 @@ zu.
 8
 
 SR 220
-SR 172.221.10. Diese Bestimmung ist aufgehoben, siehe heute das Bundespersonalgesetz
-vom 24. März 2000 (SR 172.220.1).
+[BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
+1853, 2001 894 Art. 39 Abs. 1 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]. Siehe
+heute: das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1).
 
 3
 
@@ -316,7 +318,9 @@ Aufhebung
 
 a.
 
-wenn der Schutzinhaber kein Material liefern kann zur Vermehrung der Sorte mit den bei der Schutzerteilung festgelegten morphologischen oder physiologischen Merkmalen;
+wenn der Schutzinhaber kein Material liefern kann zur Vermehrung der
+Sorte mit den bei der Schutzerteilung festgelegten morphologischen oder
+physiologischen Merkmalen;
 
 b.
 
@@ -331,9 +335,9 @@ zur Erhaltung der Sorte getroffenen Massnahmen nicht gestattet.
 
 Gewerblicher Rechtsschutz
 
-2 Die Aufhebung des Sortenschutzes wird mit der Eintragung im Sortenschutzregi-
+2 Die Aufhebung des Sortenschutzes wird mit der Eintragung im Sortenschutzregis-
 
-ster wirksam.
+ter wirksam.
 
 6. Abschnitt: Änderung im Recht auf Sortenschutz und im Recht
 am Sortenschutz
@@ -716,12 +720,15 @@ Einzige kantonale Instanz
 1 Jeder Kanton bezeichnet für Klagen aus dem Gesetz ein kantonales Gericht als ein-
 
 zige Instanz.
-2 Die Berufung an das Bundesgericht ist ohne Rücksicht auf den Streitwert zulässig.
+2 …13
 
 12
+13
 
 Aufgehoben durch Anhang Ziff. 12 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
+Aufgehoben durch Ziff. II 12 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 11
 
@@ -776,9 +783,9 @@ lichen Massnahme.
 
 ben wird; bei Ungewissheit kann der Richter auch ohne Antrag des Gesuchstellers
 Frist zur Klage ansetzen.
-Art. 4713
+Art. 4714
 
-13
+14
 
 12
 
@@ -800,7 +807,7 @@ wer unberechtigt Pflanzen oder Pflanzenteile einer geschützten Sorte, die
 üblicherweise nicht zu Vermehrungszwecken vertrieben werden, gewerbsmässig zur Erzeugung von Zierpflanzen oder Schnittblumen verwendet,
 wer unberechtigt Zierpflanzen oder Schnittblumen von Arten, für die der
 Schutzumfang gestützt auf Artikel 13 Absatz 2 auf das gewerbsmässig vertriebene Erzeugnis ausgedehnt worden ist, gewerbsmässig vertreibt,
-wird, wenn er vorsätzlich handelt, auf Antrag des in seinen Rechten Verletzten mit Gefängnis bis zu einem Jahr oder mit Busse bestraft.
+wird, wenn er vorsätzlich handelt, auf Antrag des in seinen Rechten Verletzten mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.15
 
 2.
 
@@ -832,31 +839,36 @@ Einziehung von Gegenständen
 
 Der Richter kann ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die
 Einziehung von widerrechtlich hergestellten Erzeugnissen verfügen.
-Art. 51
 
-Strafverfolgung
+15
 
-Die Strafverfolgung obliegt den Kantonen.
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
 13
 
 232.16
+Art. 51
 
 Gewerblicher Rechtsschutz
+
+Strafverfolgung
+
+Die Strafverfolgung obliegt den Kantonen.
 
 5. Kapitel: Schlussbestimmungen
 Art. 52
 
 Änderung bisherigen Rechts
 
-1. Das Bundesgesetz vom 11. April 188914 über Schuldbetreibung und Konkurs wird
+1. Das Bundesgesetz vom 11. April 188916 über Schuldbetreibung und Konkurs wird
 wie folgt geändert:
 Art. 132 Abs. 2
-...
-2. Das Bundesgesetz vom 16. Dezember 194315 über die Organisation
+…
+2. Das Bundesgesetz vom 16. Dezember 194317 über die Organisation
 der Bundesrechtspflege wird wie folgt geändert:
 Art. 100 Bst. n
-...
+…
 Art. 53
 
 Schutz bekannter Sorten
@@ -871,14 +883,9 @@ sind.
 2 Die gleiche Regelung gilt sinngemäss für Sorten einer Art, die nach Inkrafttreten
 
 dieses Gesetzes neu in das Artenverzeichnis aufgenommen wird.
-Art. 54
 
-Vollzug
-
-Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen.
-
-14
-15
+16
+17
 
 14
 
@@ -887,8 +894,8 @@ SR 281.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 767, 1977 237 Ziff. II 3 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42,
 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13,
 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II,
-1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
-288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
 Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
@@ -900,9 +907,14 @@ AS 2006 1205 Art. 131 Abs. 1]
 
 Sortenschutzgesetz
 
-Art. 55
+Art. 54
 
 232.16
+
+Vollzug
+
+Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen.
+Art. 55
 
 Fachausschuss für Sortenschutz
 
@@ -915,9 +927,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juni 197716
+Datum des Inkrafttretens: 1. Juni 197718
 
-16
+18
 
 Abs. 2 des BRB vom 11. Mai 1977 (AS 1977 879)
 
