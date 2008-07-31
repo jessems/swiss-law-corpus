@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Verordnung vom 23. November 2005 über die Tierverkehr-Datenbank (TVD-Verordnung)"
 lang: "de"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080601-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,21 +15,34 @@ Verordnung
 916.404
 
 (TVD-Verordnung)
-vom 23. November 2005 (Stand am 1. Juni 2008)
+vom 23. November 2005 (Stand am 1. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15a Absatz 4 und 53 Absatz 1 des Tierseuchengesetzes
-vom 1. Juli 19661,
+vom 1. Juli 19661
+sowie die Artikel 177 Absatz 1 und 185 Absätze 2 und 3 des Landwirtschaftsgesetzes
+vom 29. April 19982,3
 verordnet:
 
 1. Abschnitt: Gegenstand und Begriffe
-Art. 1
+Art. 14
 
-Gegenstand
+Gegenstand und Geltungsbereich
 
-Diese Verordnung regelt das Bearbeiten von Daten über den Verkehr von Tieren der
-Rinder-, Schaf-, Ziegen- und Schweinegattung in einer zentralen Datenbank sowie
-den Betrieb dieser Datenbank.
+1 Diese Verordnung regelt das Bearbeiten von Daten in einer zentralen Datenbank
+
+und den Betrieb dieser Datenbank.
+2 Sie gilt beim Vollzug:
+
+a.
+
+der Tierseuchengesetzgebung für Tiere der Rinder-, Schaf-, Ziegen- und
+Schweinegattung einschliesslich Büffel und Bisons, ausgenommen Zootiere;
+
+b.
+
+der Landwirtschaftsgesetzgebung für Tiere der Rindergattung und für Wasserbüffel.
+
 Art. 2
 
 Begriffe
@@ -45,6 +58,24 @@ b.
 
 Bekanntgeben von Daten: das Zugänglichmachen von Daten wie das Einsichtgewähren, Weitergeben oder Veröffentlichen;
 
+AS 2005 5573
+1
+SR 916.40
+2
+SR 910.1
+3
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579).
+4
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579).
+
+1
+
+916.404
+
+Landwirtschaft
+
 c.
 
 Tierhalter: natürliche oder juristische Person oder Personengesellschaft, die
@@ -52,7 +83,7 @@ eine Tierhaltung auf eigene Rechnung und Gefahr führt;
 
 d.
 
-Tierhaltung: Tierhaltung nach Artikel 6 Buchstabe o der Tierseuchenverordnung vom 27. Juni 19952;
+Tierhaltung: Tierhaltung nach Artikel 6 Buchstabe o der Tierseuchenverordnung vom 27. Juni 19955;
 
 e.
 
@@ -65,26 +96,13 @@ Tiergeschichte: Gesamtheit folgender Daten zu einem einzelnen Tier:
 1. Identifikationsnummer des Tieres (Ohrmarkennummer),
 2. Nummer der einzelnen Tierhaltungen, bei welchen das Tier steht oder
 gestanden ist,
-
-AS 2005 5573
-1
-SR 916.40
-2
-SR 916.401
-
-1
-
-916.404
-3.
-4.
-
-Landwirtschaft
-
-Name und Adresse der einzelnen Tierhalter, die das Tier halten oder
+3. Name und Adresse der einzelnen Tierhalter, die das Tier halten oder
 gehalten haben,
-Datum und Art der Bestandesveränderung nach Artikel 4 Absatz 1
+4. Datum und Art der Bestandesveränderung nach Artikel 4 Absatz 1
 Buchstaben a–g in den einzelnen Tierhaltungen, bei denen das Tier steht
-oder gestanden ist.
+oder gestanden ist,
+5.6 Standort der einzelnen Tierhaltungen, bei welchen das Tier steht oder
+gestanden ist.
 
 2. Abschnitt: Inhalt der Datenbank und Meldepflichten
 Art. 3
@@ -93,10 +111,17 @@ Von den Kantonen zu meldende Daten
 
 1 Die folgenden Daten werden in die Datenbank aufgenommen:
 
+5
+6
+7
+8
+
+2
+
 a.
 
 kantonale Identifikationsnummer der Tierhaltung nach Artikel 7 Absatz 2 der
-Tierseuchenverordnung vom 27. Juni 19953;
+Tierseuchenverordnung vom 27. Juni 19957;
 
 b.
 
@@ -117,57 +142,47 @@ gehaltene Klauentiergattungen;
 
 f.
 
-Gemeindenummer nach der Verordnung vom 30. Dezember 19704 über Orts-,
+Gemeindenummer nach der Verordnung vom 30. Dezember 19708 über Orts-,
 Gemeinde- und Stationsnamen;
+
+SR 916.401
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
+SR 916.401
+[AS 1970 1651, 1991 370 Anhang Ziff. 3, 1997 2779 Ziff. II 28, 1999 704 Ziff. II 14.
+AS 2008 2861 Art. 38]. Siehe heute: die V vom 21. Mai 2008 über die geografischen
+Namen (SR 510.625).
+
+TVD-Verordnung
 
 g.
 
+916.404
+
 die Ergebnisse der Schlachttier- und Fleischuntersuchung nach Artikel 60
-Absatz 2 der Verordnung vom 23. November 20055 über das Schlachten und
+Absatz 2 der Verordnung vom 23. November 20059 über das Schlachten und
 die Fleischkontrolle;
 
-h.6 BVD-Status von Tieren der Rindergattung und von Tierhaltungen mit Tieren
+h.10 BVD-Status von Tieren der Rindergattung und von Tierhaltungen mit Tieren
 der Rindergattung;
-i.7
-
-Impfstatus bezüglich Blauzungenkrankheit bei Tieren der Rindergattung.
-
+i.11 Impfstatus bezüglich Blauzungenkrankheit bei Tieren der Rindergattung.
 2 Die Daten nach Absatz 1 Buchstaben a–f und deren Mutationen sind von den
 
 Kantonen dem Bundesamt für Landwirtschaft (Bundesamt) zu melden. Sie werden
 vom Bundesamt dem Betreiber übermittelt.
-
-3
-4
-5
-6
-7
-
-2
-
-SR 916.401
-SR 510.625
-SR 817.190
-Eingefügt durch Ziff. II der V vom 12. Sept. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 4659).
-Eingefügt durch Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
-(AS 2008 2275).
-
-TVD-Verordnung
-
-916.404
-
 3 Die Daten nach Absatz 1 Buchstaben g–i sind von den Kantonen dem Betreiber zu
 
 melden. Die Daten nach Absatz 1 Buchstabe h sind innert einer Woche nach Vorliegen der Laborergebnisse und die Daten nach Absatz 1 Buchstabe i innert einer
-Woche nach der Impfung zu melden.8
+Woche nach der Impfung zu melden.12
 Art. 4
 
 Von den Tierhaltern zu meldende Daten
 
 1 Die folgenden Daten werden in die Datenbank aufgenommen:
 
-8
+9
+10
+11
+12
 
 a.
 
@@ -192,6 +207,20 @@ Ursprungsland,
 6. das Einfuhrdatum,
 7. das Datum der Meldung;
 
+SR 817.190
+Eingefügt durch Ziff. II der V vom 12. Sept. 2007, in Kraft seit. 1. Jan. 2008
+(AS 2007 4659).
+Eingefügt durch Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+
+3
+
+916.404
+
+Landwirtschaft
+
 c.
 
 beim Zugang eines Tieres von einer anderen Tierhaltung im Inland:
@@ -209,15 +238,6 @@ beim Abgang eines Tieres:
 3. das Abgangsdatum,
 4. die Abgangsart,
 5. das Datum der Meldung;
-
-Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
-(AS 2008 2275).
-
-3
-
-916.404
-
-Landwirtschaft
 
 e.
 
@@ -245,6 +265,26 @@ bei der Ausfuhr eines Tieres:
 4. das Ausfuhrdatum,
 5. das Datum der Meldung;
 
+gbis.13 bei der ersten Abkalbung, bei der Einfuhr und beim Zugang sowie bei der
+Änderung der Nutzungsart eines Muttertieres:
+1. die Nummer der Tierhaltung,
+2. die Identifikationsnummer des Muttertieres,
+3. die Nutzungsart des Muttertieres; als Nutzungsarten gelten:
+– Milchkuh
+– andere Kuh,
+4. das Datum, ab welchem die Nutzungsart gilt,
+5. das Datum der Meldung;
+13
+
+4
+
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
+
+TVD-Verordnung
+
+916.404
+
+gter.14 die Nutzungsart der Tierhaltung;
 h.
 
 die Telefonnummer und die Korrespondenzsprache des Tierhalters;
@@ -254,13 +294,90 @@ i.
 die Post- oder Bankverbindung des Tierhalters.
 
 2 Die Daten nach Absatz 1 sind von den Tierhaltern dem Betreiber zu melden.
+3 Die Änderung der Nutzungsart eines Muttertieres oder der Tierhaltung nach Absatz
 
+1 Buchstaben gbis und gter ist innert drei Arbeitstagen zu melden.15
+Art. 4a16
+
+Daten zum Vollzug der Landwirtschaftsgesetzgebung
+
+1 Die folgenden Daten werden in die Datenbank aufgenommen:
+
+a.
+
+der nach Artikel 29 der Direktzahlungsverordnung vom 7. Dezember 199817
+berechnete massgebende Bestand an Tieren der Rindergattung und an Wasserbüffeln pro Tierhaltung mit Auflistung aller Einzeltiere;
+
+b.
+
+die Bestände an Tieren der Rindergattung und an Wasserbüffeln nach Tierkategorien pro Tierhaltung am Stichtag nach Artikel 5 Absatz 1 der landwirtschaftlichen Datenverordnung vom 7. Dezember 199818;
+
+c.
+
+die Bestände an Tieren der Rindergattung und an Wasserbüffeln nach Tierkategorien pro Tierhaltung auf Sömmerungs-, Gemeinschaftsweide- und
+Hirtenbetrieben nach Artikel 24 Absatz 3 der Sömmerungsbeitragsverordnung vom 14. November 200719;
+
+d.
+
+die Entwicklung des Bestandes an Tieren der Rindergattung und an Wasserbüffeln nach Tierkategorien pro Tierhaltung während der Referenzzeit
+nach Artikel 29 Absatz 1 Buchstabe a der Direktzahlungsverordnung vom
+7. Dezember 1998.
+2 Die Daten nach Absatz 1 sind vom Betreiber aus den Daten nach Artikel 4 jährlich
+zu berechnen oder zu ermitteln und in der Datenbank zu speichern.
+Art. 4b20
+
+Berichtigung von Daten
+
+1 Der Tierhalter kann jederzeit eine Berichtigung der von ihm gemeldeten Daten beim
+
+Betreiber der Datenbank beantragen.
+2 Soll eine Datenberichtigung für Direktzahlungen berücksichtigt werden, so muss
+
+der Tierhalter diese Berichtigung innerhalb von 20 Tagen nach Erhalt der Meldung
+nach Artikel 12a Absatz 1 beim Betreiber der Datenbank mit schriftlicher Begründung beantragen.
+
+14
+15
+16
+17
+18
+19
+20
+
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3579).
+SR 910.13
+SR 919.117.71
+SR 910.133
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
+
+5
+
+916.404
+
+Landwirtschaft
+
+3 Den Anträgen zur Berichtigung von Daten nach Artikel 4 Absatz 1 Buchstaben c–e
+
+sind die Begleitdokumente nach Artikel 12 der Tierseuchenverordnung vom 27. Juni
+199521 beizulegen.
 Art. 5
 
 Einschränkung der Meldepflicht
 
-Für Tiere der Schweine-, Ziegen- und Schafgattung müssen die Daten nach Artikel 4
+1 Für Tiere der Schweine-, Ziegen- und Schafgattung müssen die Daten nach Artikel 4
+
 Absatz 1 Buchstaben a–g nicht gemeldet werden.
+2 Für Tiere der Rindergattung müssen beim Abgang aus Sömmerungs- und Gemein-
+
+schaftsweidebetrieben die Daten nach Artikel 4 Absatz 1 Buchstabe d nicht gemeldet
+werden, sofern die Tiere auf eine im schweizerischen Zollgebiet liegende Tierhaltung
+verbracht werden.22
+3 Für
+
+Tiere der Rindergattung muss die Nutzungsart eines Muttertieres bei der
+Abkalbung, bei der Einfuhr und beim Zugang nicht gemeldet werden.23
 
 3. Abschnitt: Zugriffsberechtigungen
 Art. 6
@@ -270,44 +387,53 @@ Allgemeine Berechtigung
 1 In die Tiergeschichte, den BVD-Status und den Impfstatus bezüglich Blauzungen-
 
 krankheit eines einzelnen Tieres sowie in den BVD-Status der Tierhaltung darf
-jedermann Einsicht nehmen.9
+jedermann Einsicht nehmen.24
 2 Bis zu 30 Abfragen je Person und Tag sind kostenlos.
 3 Die Nummer der Tierhaltung oder die Identifikationsnummer des Tieres dient als
 
 Schlüssel für die Einsichtnahme in die Daten. Der Anwender beschafft die Schlüssel
 selber.
-
-9
-
-4
-
-Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
-(AS 2008 2275).
-
-TVD-Verordnung
-
 Art. 7
-
-916.404
 
 Amtsstellen
 
 1 Das Bundesamt darf die Daten nach den Artikeln 3 und 4 bearbeiten.
 2 Die Bundesämter für Veterinärwesen, für Statistik, für Gesundheit und für wirt-
 
-schaftliche Landesversorgung sowie das Eidgenössische Büro für Konsumentenfragen und Swissmedic dürfen die Daten nach Artikeln 3 und 4 verwenden, die sie zur
-Erfüllung ihrer Aufgaben benötigen.
-3 Die zuständigen kantonalen Organe dürfen die Daten nach Artikeln 3 und 4 ver-
+schaftliche Landesversorgung sowie das Eidgenössische Büro für Konsumentenfragen und Swissmedic dürfen die Daten nach Artikeln 3 und 4 beim Betreiber
+beschaffen und verwenden25, die sie zur Erfüllung ihrer Aufgaben benötigen.
+3 Die zuständigen kantonalen Organe dürfen die Daten nach Artikeln 3 und 4 beim
 
-wenden, die sie für den Vollzug der Tierseuchen-, Tierschutz-, Lebensmittel-, Heilmittel- und Landwirtschaftsgesetzgebung benötigen.
+Betreiber beschaffen und verwenden, die sie für den Vollzug der Tierseuchen-,
+Tierschutz-, Lebensmittel-, Heilmittel- und Landwirtschaftsgesetzgebung benötigen.
+21
+22
+23
+24
+25
+
+6
+
+SR 916.401
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
+Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+Ausdruck gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+TVD-Verordnung
+
 Art. 8
+
+916.404
 
 Zucht-, Produzenten- und Labelorganisationen
 sowie Tiergesundheitsdienste
 
 1 Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste
 
-können folgende Daten ihrer Mitglieder verwenden:
+können folgende Daten ihrer Mitglieder beim Betreiber beschaffen und verwenden:
 a.
 
 Nummer der Tierhaltung und Auflistung des Tierbestandes;
@@ -322,8 +448,8 @@ Tiergeschichte sämtlicher Tiere, die sich auf ihren Tierhaltungen befinden.
 
 2 Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste
 
-können folgende Daten ihrer Mitglieder verwenden, sofern diese ihre schriftliche
-Zustimmung gegeben haben:
+können folgende Daten ihrer Mitglieder beim Betreiber beschaffen und verwenden,
+sofern diese ihre schriftliche Zustimmung gegeben haben:
 a.
 
 Standort der Tierhaltung und der Bestände mit den dazugehörenden Koordinaten nach Artikel 3 Absatz 1 Buchstabe d;
@@ -338,39 +464,45 @@ die Post- oder Bankverbindung nach Artikel 4 Absatz 1 Buchstabe i.
 
 3 Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste
 
-können die übrigen Daten nach Artikel 3 und 4 ihrer Mitglieder verwenden, sofern
-diese das nicht schriftlich verboten haben.
-Art. 9
+können die übrigen Daten nach Artikel 3 und 4 ihrer Mitglieder beim Betreiber
+beschaffen und verwenden, sofern diese das nicht schriftlich verboten haben.
+Art. 926
 
 Tierhalter
 
 1 Die Tierhalter dürfen unbeschränkt und ohne Kostenfolge Einsicht nehmen in die
 
 Daten betreffend die eigene Person, die eigene Tierhaltung, die Tiere, die sich bei
-ihnen befinden oder befunden haben, sowie deren Tiergeschichte, deren BVD-Status
-und deren Impfstatus bezüglich Blauzungenkrankheit.10
-2 Sie dürfen unbeschränkt Einsicht nehmen in die Auflistung des eigenen Tier-
+ihnen befinden oder befunden haben, deren Tiergeschichte sowie deren BVD-Status.
+Diese Daten dürfen sie unbeschränkt und ohne Kostenfolge beim Betreiber beschaffen und verwenden.
+2 Sie dürfen unbeschränkt und ohne Kostenfolge Einsicht nehmen in die Auflistung
 
-bestandes zum aktuellen oder zu einem früheren Zeitpunkt.
+des eigenen Tierbestandes zum aktuellen oder zu einem früheren Zeitpunkt. Diese
+Daten dürfen sie unbeschränkt und ohne Kostenfolge beim Betreiber beschaffen und
+verwenden.
+Art. 1027
 
-10
+Einsichtnahme für Zuchtzwecke oder wissenschaftliche
+Untersuchungszwecke
 
-Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
-(AS 2008 2275).
+Das Bundesamt kann auf Gesuch hin Dritten die Erlaubnis geben, für Zuchtzwecke
+oder wissenschaftliche Untersuchungszwecke ohne Kostenfolge in Daten über die
+Tiergeschichte hinaus Einblick zu nehmen, sofern der Abnehmer sich schriftlich für
+die Einhaltung der Datenschutzbestimmungen verpflichtet.
 
-5
+26
+27
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579).
+
+7
 
 916.404
-Art. 10
 
 Landwirtschaft
-
-Einsichtnahme Dritter
-
-Das Bundesamt kann auf Gesuch hin Dritten die Erlaubnis geben, für Zucht- oder
-wissenschaftliche Untersuchungszwecke in Daten über die Tiergeschichte hinaus
-Einblick zu nehmen, sofern der Abnehmer sich schriftlich für die Einhaltung der
-Datenschutzbestimmungen verpflichtet.
 
 4. Abschnitt: Betrieb der Datenbank
 Art. 11
@@ -408,7 +540,32 @@ aktuellen Daten zu.
 
 Tiere. Dabei werden die Daten so aggregiert, dass keinerlei Rückschlüsse auf einzelne
 Tierhaltungen, Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste möglich sind. Entsprechende Publikationen müssen allgemein zugänglich sein.
+Art. 12a28
+
+Aufgaben des Betreibers zum Vollzug
+der Landwirtschaftsgesetzgebung
+
+1 Der Betreiber stellt dem Tierhalter, der einen Anspruch auf Direktzahlungen hat,
+
+zwischen dem 15. Mai und dem 7. Juni ein Verzeichnis seiner Tiere der Rindergattung und seiner Wasserbüffel mitsamt den Angaben nach Artikel 4a Absatz 1 Bst. a
+und b zu.
+2 Er stellt die Daten nach Artikel 4a den zuständigen Stellen der Kantone, dem
+Bundesamt für Statistik und dem Bundesamt gemäss den Vorgaben des Bundesamtes
+zur Verfügung.
+3 Er bestimmt die Nutzungsart der Muttertiere bei der ersten Abkalbung, bei der
+
+Einfuhr und beim Zugang aufgrund der Nutzungsart der Tierhaltung.
+28
+
+8
+
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3579).
+
+TVD-Verordnung
+
 Art. 13
+
+916.404
 
 Aufgaben des Betreibers ausserhalb des Datenbankbetriebs
 
@@ -418,13 +575,6 @@ der Betreiber der zuständigen kantonalen Stelle Meldung.
 2 Der Betreiber nimmt die Bestellung von Ohrmarken entgegen und beliefert die
 
 Tierhalter mit Ohrmarken.
-
-6
-
-TVD-Verordnung
-
-916.404
-
 3 Er bereitet Tierpässe für Tiere der Rindergattung vor, die für die Ausfuhr bestimmt
 
 sind.
@@ -485,31 +635,26 @@ Amtliche Kontrolle
 1 Das Bundesamt kann beim Betreiber ohne Voranmeldung Kontrollen durchführen.
 2 Das Bundesamt für Veterinärwesen legt die Art der Inspektionen bei den Tierhal-
 
-tungen durch die Vollzugsorgane der Tierseuchengesetzgebung fest.11
-3 Die Inspektionsfrequenz richtet sich nach der Inspektionskoordinationsverordnung
+tungen durch die Vollzugsorgane der Tierseuchengesetzgebung fest.29
 
-vom 14. November 200712.13
-
-11
-12
-13
+29
 
 Fassung gemäss Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
-SR 910.15
-Eingefügt durch Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
-14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
 
-7
+9
 
 916.404
 
 Landwirtschaft
 
+3 Die Inspektionsfrequenz richtet sich nach der Inspektionskoordinationsverordnung
+
+vom 14. November 200730.31
 4 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
 
-Norm ISO/IEC 1702014 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199615 akkreditiert sind.16
+Norm ISO/IEC 1702032 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199633 akkreditiert sind.34
 
 5. Abschnitt: Schlussbestimmungen
 Art. 17
@@ -521,23 +666,40 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. August 199917 über die Tierverkehr-Datenbank wird aufgehoben.
-Art. 19 und 2018
+Die Verordnung vom 18. August 199935 über die Tierverkehr-Datenbank wird aufgehoben.
+Art. 19 und 2036
+Art. 20a37
+
+Übergangsbestimmung zur Änderung vom 25. Juni 2008
+
+1 Der Betreiber übernimmt die Daten zur ersten Bestimmung der Nutzungsart der
+
+Muttertiere und der Tierhaltungen aus dem Informationssystem des Bundesamtes. Er
+leitet das Bereinigungsverfahren nach Absatz 2 bis zum 31. Dezember 2008 ein.
+2 Der Tierhalter bereinigt die Nutzungsart seiner Tierhaltung und seiner Muttertiere
+
+und meldet dem Betreiber bis zum 28. Februar 2009 die Korrekturen und den Zeitpunkt des Eintretens der Änderungen seit dem 1. Mai 2008.
 Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-14
+30
+31
+32
 
-15
-16
-17
-18
+33
+34
+35
+36
+37
 
-8
+10
 
+SR 910.15
+Eingefügt durch Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
+14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
 Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
 Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
 Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
@@ -547,3 +709,4 @@ Eingefügt durch Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
 [AS 1999 2622, 2001 1349 Art. 7, 2002 4321]
 Aufgehoben durch Ziff. IV 75 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3579).
