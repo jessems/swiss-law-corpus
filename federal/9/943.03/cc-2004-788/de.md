@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/788"
 title: "Bundesgesetz vom 19. Dezember 2003 über Zertifizierungsdienste im Bereich der elektronischen Signatur (Bundesgesetz über die elektronische Signatur, ZertES)"
 short: "ZertES"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/788/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-788-20050101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/788/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-788-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der elektronischen Signatur
 943.03
 
 (Bundesgesetz über die elektronische Signatur, ZertES)
-vom 19. Dezember 2003 (Stand am 21. Dezember 2004)
+vom 19. Dezember 2003 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 122 Absatz 1 der Bundesverfassung1,
@@ -81,16 +81,14 @@ b.
 fortgeschrittene elektronische Signatur: eine elektronische Signatur, die folgende Anforderungen erfüllt:
 1. Sie ist ausschliesslich der Inhaberin oder dem Inhaber zugeordnet.
 2. Sie ermöglicht die Identifizierung der Inhaberin oder des Inhabers.
-3. Sie wird mit Mitteln erzeugt, welche die Inhaberin oder der Inhaber
-unter ihrer oder seiner alleinigen Kontrolle halten kann.
+3. Sie wird mit Mitteln erzeugt, welche die Inhaberin oder der Inhaber unter ihrer oder seiner alleinigen Kontrolle halten kann.
 4. Sie ist mit den Daten, auf die sie sich bezieht, so verknüpft, dass eine
 nachträgliche Veränderung der Daten erkannt werden kann;
 
 c.
 
-qualifizierte elektronische Signatur: eine fortgeschrittene elektronische
-Signatur, die auf einer sicheren Signaturerstellungseinheit nach Artikel 6
-Absätze 1 und 2 und auf einem qualifizierten und zum Zeitpunkt der Erzeugung gültigen Zertifikat beruht;
+qualifizierte elektronische Signatur: eine fortgeschrittene elektronische Signatur, die auf einer sicheren Signaturerstellungseinheit nach Artikel 6 Absätze 1 und 2 und auf einem qualifizierten und zum Zeitpunkt der Erzeugung
+gültigen Zertifikat beruht;
 
 d.
 
@@ -115,8 +113,7 @@ ausstellt;
 
 h.
 
-Anerkennungsstelle: Stelle, die nach dem Akkreditierungsrecht3 für die
-Anerkennung und die Überwachung der Anbieterinnen von Zertifizierungsdiensten akkreditiert ist.
+Anerkennungsstelle: Stelle, die nach dem Akkreditierungsrecht3 für die Anerkennung und die Überwachung der Anbieterinnen von Zertifizierungsdiensten akkreditiert ist.
 
 2. Abschnitt:
 Anerkennung der Anbieterinnen von Zertifizierungsdiensten
@@ -188,9 +185,7 @@ Rechts den schweizerischen Vorschriften gleichwertig sind;
 
 c.
 
-die ausländische Anerkennungsstelle über Qualifikationen verfügt, die
-denen, die von schweizerischen Anerkennungsstellen gefordert werden,
-gleichwertig sind;
+die ausländische Anerkennungsstelle über Qualifikationen verfügt, die denen, die von schweizerischen Anerkennungsstellen gefordert werden, gleichwertig sind;
 
 d.
 
@@ -264,8 +259,7 @@ gende Anforderungen mit hinreichender Sicherheit gewährleistet sind:
 
 a.
 
-Die zur Überprüfung der Signatur verwendeten Daten entsprechen den
-Daten, die der Überprüferin oder dem Überprüfer angezeigt werden.
+Die zur Überprüfung der Signatur verwendeten Daten entsprechen den Daten, die der Überprüferin oder dem Überprüfer angezeigt werden.
 
 b.
 
@@ -311,8 +305,7 @@ den Hinweis, dass es sich um ein qualifiziertes Zertifikat handelt;
 
 c.
 
-den Namen oder das Pseudonym der natürlichen Person, die den Signaturprüfschlüssel innehat; im Falle einer Verwechslungsmöglichkeit ist der
-Name mit einem unterscheidenden Zusatz zu versehen;
+den Namen oder das Pseudonym der natürlichen Person, die den Signaturprüfschlüssel innehat; im Falle einer Verwechslungsmöglichkeit ist der Name mit einem unterscheidenden Zusatz zu versehen;
 
 d.
 
@@ -324,8 +317,7 @@ die Gültigkeitsdauer;
 
 f.
 
-den Namen, den Niederlassungsstaat und die qualifizierte elektronische
-Signatur der Anbieterin von Zertifizierungsdiensten, die das Zertifikat ausstellt;
+den Namen, den Niederlassungsstaat und die qualifizierte elektronische Signatur der Anbieterin von Zertifizierungsdiensten, die das Zertifikat ausstellt;
 
 g.
 
@@ -341,11 +333,11 @@ wie die Tatsache, dass sie oder er zur Vertretung einer bestimmten juristischen 
 
 b.
 
-den Geltungsbereich des Zertifikats;
+der Geltungsbereich des Zertifikats;
 
 c.
 
-den Wert der Transaktionen, für die das Zertifikat verwendet werden kann.
+der Wert der Transaktionen, für die das Zertifikat verwendet werden kann.
 
 3 Der Bundesrat regelt das Format der Zertifikate.
 
@@ -392,8 +384,7 @@ Informations- und Dokumentationspflicht
 nen Vertragsbedingungen sowie Informationen über ihre Zertifizierungspolitik allgemein zugänglich machen.
 2 Sie müssen ihre Kundinnen und Kunden spätestens bei der Ausstellung der qualifi-
 
-zierten Zertifikate auf die Folgen eines möglichen Missbrauchs des Signaturschlüssels und auf die nach den Umständen notwendigen Vorkehrungen zur
-Geheimhaltung des Signaturschlüssels aufmerksam machen.
+zierten Zertifikate auf die Folgen eines möglichen Missbrauchs des Signaturschlüssels und auf die nach den Umständen notwendigen Vorkehrungen zur Geheimhaltung des Signaturschlüssels aufmerksam machen.
 3 Sie führen ein Tätigkeitsjournal. Der Bundesrat regelt, wie lange das Tätigkeits-
 
 journal und die dazugehörenden Belege aufzubewahren sind.
@@ -406,8 +397,7 @@ Ungültigerklärung qualifizierter Zertifikate
 ziertes Zertifikat unverzüglich für ungültig, wenn:
 a.
 
-die Inhaberin oder der Inhaber oder die Person, die sie oder ihn vertritt,
-einen entsprechenden Antrag stellt;
+die Inhaberin oder der Inhaber oder die Person, die sie oder ihn vertritt, einen entsprechenden Antrag stellt;
 
 b.
 
@@ -449,9 +439,7 @@ Art. 12
 
 Zeitstempel
 
-Auf entsprechendes Begehren müssen die anerkannten Anbieterinnen von Zertifizierungsdiensten eine mit ihrer qualifizierten elektronischen Signatur versehene
-Bescheinigung abgeben, wonach bestimmte digitale Daten zu einem bestimmten
-Zeitpunkt vorliegen.
+Auf entsprechendes Begehren müssen die anerkannten Anbieterinnen von Zertifizierungsdiensten eine mit ihrer qualifizierten elektronischen Signatur versehene Bescheinigung abgeben, wonach bestimmte digitale Daten zu einem bestimmten Zeitpunkt vorliegen.
 Art. 13
 
 Einstellung der Geschäftstätigkeit
@@ -612,20 +600,10 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 9
 
 943.03
-Art. 22
 
 Ausübung des Handels
 
-Übergangsbestimmung
-
-1 Die Anerkennung einer Anbieterin von Zertifizierungsdiensten nach der Verord-
-
-nung vom 12. April 20005 über Dienste der elektronischen Zertifizierung behält ihre
-Gültigkeit auch nach diesem Gesetz.
-2 Soweit die nach dieser Verordnung ausgestellten Zertifikate nicht den Anforderun-
-
-gen von Artikel 7 entsprechen, müssen sie innert Jahresfrist an die neue Rechtslage
-angepasst werden.
+Art. 225
 Art. 23
 
 Referendum und Inkrafttreten
@@ -640,7 +618,8 @@ Datum des Inkrafttretens: 1. Januar 20056
 
 10
 
-[AS 2000 1257. AS 2004 5101 Art. 14]
+Aufgehoben durch Ziff. II 55 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 3. Dez. 2004 (AS 2004 5094)
 
 Bundesgesetz über die elektronische Signatur
@@ -651,100 +630,16 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-
-1. Zivilgesetzbuch7
-Art. 942 Abs. 3 und 4
-...
-Art. 949 Randtitel
-...
-Art. 949a
-...
-Art. 970
-...
-Art. 970a
-...
-
-2. Obligationenrecht8
-Art. 13 Abs. 2
-Aufgehoben
-Art. 14 Abs. 2bis
-...
-Art. 59a
-...
+…7
 
 7
-8
 
-SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Die Änderungen können unter AS 2004 5085 konsultiert werden
 
 11
 
 943.03
 
-Ausübung des Handels
-
-Art. 60 Randtitel
-...
-Art. 61 Randtitel
-...
-Art. 929 Randtitel
-...
-Art. 929a
-...
-Art. 931 Abs. 2bis
-...
-
-3. Topographiengesetz vom 9. Oktober 19929
-Ersatz eines Ausdrucks10
-In Artikel 13 wird der Ausdruck «Bundesamt für geistiges Eigentum (Bundesamt)»
-durch «Eidgenössisches Institut für Geistiges Eigentum (Institut)» ersetzt.
-In den Artikeln 15 Absatz 1 und 17 wird der Ausdruck «Bundesamt» durch «Institut» ersetzt; die damit zusammenhängenden grammatikalischen Änderungen sind
-vorzunehmen.
-Art. 16a
-...
-
-4. Markenschutzgesetz vom 28. August 199211
-Gliederungstitel vor Art. 37
-...
-Art. 40
-...
-9
-10
-11
-
 12
-
-SR 231.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Bundesgesetz über die elektronische Signatur
-
-943.03
-
-5. Designgesetz vom 5. Oktober 200112
-Gliederungstitel vor Art. 24
-...
-Art. 26a
-...
-
-6. Patentgesetz vom 25. Juni 195413
-Gliederungstitel vor Art. 60
-...
-Art. 65a
-...
-
-12
-13
-
-SR 232.12. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-13
-
-943.03
-
-14
 
 Ausübung des Handels

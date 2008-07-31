@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/788"
 title: "Legge federale del 19 dicembre 2003 sui servizi di certificazione nel campo della firma elettronica (Legge sulla firma elettronica, FiEle)"
 short: "FiEle"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/788/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-788-20050101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/788/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-788-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della firma elettronica
 943.03
 
 (Legge sulla firma elettronica, FiEle)
-del 19 dicembre 2003 (Stato 21 dicembre 2004)
+del 19 dicembre 2003 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articolo 95 capoverso 1 e 122 capoverso 1 della Costituzione federale1;
@@ -69,7 +69,6 @@ b.
 firma elettronica avanzata: firma elettronica che soddisfa i seguenti requisiti:
 1. essere connessa esclusivamente al titolare,
 2. essere idonea a identificare il titolare,
-3. essere creata con mezzi sui quali il titolare può conservare il suo controllo esclusivo,
 
 RU 2004 5085
 1
@@ -83,8 +82,10 @@ FF 2001 5109
 
 Commercio
 
+3.
 4.
 
+essere creata con mezzi sui quali il titolare può conservare il suo controllo esclusivo,
 essere connessa ai dati ai quali si riferisce in modo tale che una successiva modifica dei dati sia riconoscibile;
 
 c.
@@ -163,7 +164,7 @@ legge e delle relative disposizioni d’esecuzione.
 LF del 6 ott. 1995 sugli ostacoli tecnici al commercio, LOTC (RS 946.51)
 e relative disposizioni d’esecuzione.
 
-Legge sulla firma elettronica
+L sulla firma elettronica
 
 943.03
 
@@ -318,7 +319,7 @@ g.
 la specificazione se si tratta di un prestatore riconosciuto oppure no e, nel
 primo caso, il nome dell’organismo di riconoscimento.
 
-Legge sulla firma elettronica
+L sulla firma elettronica
 
 943.03
 
@@ -456,7 +457,7 @@ si assume le spese che ne risultano.
 certificazione riconosciuto.
 6
 
-Legge sulla firma elettronica
+L sulla firma elettronica
 
 Art. 14
 
@@ -585,7 +586,7 @@ emanare prescrizioni amministrative e tecniche.
 
 8
 
-Legge sulla firma elettronica
+L sulla firma elettronica
 
 943.03
 
@@ -598,16 +599,7 @@ Art. 21
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 22
-
-Disposizioni transitorie
-
-1 Il riconoscimento di un prestatore di servizi di certificazione in base alle disposizioni
-
-dell’ordinanza del 12 aprile 20005 sui servizi di certificazione elettronica mantiene la
-sua validità anche dopo l’entrata in vigore della presente legge.
-2 I certificati rilasciati in base a detta ordinanza, se non adempiono i requisiti dell’articolo 7, devono essere adattati alla nuova situazione giuridica entro un anno.
-
+Art. 225
 Art. 23
 
 Referendum ed entrata in vigore
@@ -620,8 +612,9 @@ Data dell’entrata in vigore: 1° gennaio 20056
 5
 6
 
-[RU 2000 1257. RU 2004 5101 art. 14]
-DCF del 3 dic. 2004 (RU 2004 5094).
+Abrogato dal n. II 55 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+DCF del 3 dic. 2004.
 
 9
 
@@ -633,94 +626,10 @@ Allegato
 (art. 21)
 
 Modifica del diritto vigente
-Le leggi federali qui appresso sono modificate come segue:
-
-1. Codice civile 7
-Art. 942 cpv. 3 e 4
-...
-Art. 949, titolo marginale
-...
-Art. 949a
-...
-Art. 970
-...
-Art. 970a
-...
-
-2. Codice delle obbligazioni 8
-Art. 13 cpv. 2
-Abrogato
-Art. 14 cpv. 2bis
-...
-Art. 59a
-...
+...7
 
 7
-8
 
 10
 
-RS 210. Le modificazioni qui appresso sono state inserite nella L menzionata.
-RS 220. Le modificazioni qui appresso sono state inserite nella L menzionata.
-
-Legge sulla firma elettronica
-
-943.03
-
-Art. 60, titolo marginale
-....
-Art. 61, titolo marginale
-....
-Art. 929, titolo marginale
-...
-Art. 929a
-...
-Art. 931 cpv. 2bis
-...
-
-3. Legge del 9 ottobre 1992 9 sulle topografie
-Modifica terminologica10 negli art. 13, 15 e 17
-...
-Art. 16a
-...
-
-4. Legge federale del 28 agosto 199211 sulla protezione dei marchi
-Titolo prima dell’art. 37
-...
-Art. 40
-...
-
-9
-10
-11
-
-RS 231.2. Le modificazioni qui appresso sono state inserite nella L menzionata.
-Modifica inserita dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
-RS 171.10).
-RS 232.11. Le modificazioni qui appresso sono state inserite nella L menzionata.
-
-11
-
-943.03
-
-Commercio
-
-5. Legge del 5 ottobre 200112 sul design
-Titolo prima dell’art. 24
-...
-Art. 26a
-...
-
-6. Legge del 25 giugno 1954 13 sui brevetti
-Titolo prima dell’art. 60
-...
-Art. 65a
-...
-
-12
-13
-
-12
-
-RS 232.12. Le modificazioni qui appresso sono state inserite nella L menzionata.
-RS 232.14. Le modificazioni qui appresso sono state inserite nella L menzionata.
+Le mod. possono essere consultate alla RU 2004 5085.

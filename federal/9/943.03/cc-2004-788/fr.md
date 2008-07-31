@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/788"
 title: "Loi fédérale du 19 décembre 2003 sur les services de certification dans le domaine de la signature électronique (Loi sur la signature électronique, SCSE)"
 short: "SCSE"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/788/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-788-20050101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/788/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-788-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la signature électronique
 943.03
 
 (Loi sur la signature électronique, SCSE)
-du 19 décembre 2003 (Etat le 21 décembre 2004)
+du 19 décembre 2003 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 122, al. 1, de la Constitution1,
@@ -159,7 +159,7 @@ possèdent des ressources ou des garanties financières suffisantes;
 LF du 6 oct. 1995 sur les entraves techniques au commerce, LETC (RS 946.51)
 et les dispositions d’exécution pertinentes.
 
-Loi sur la signature électronique
+L sur la signature électronique
 
 943.03
 
@@ -194,8 +194,7 @@ l’organisme de reconnaissance étranger possède des qualifications équivalen
 
 d.
 
-l’organisme de reconnaissance étranger garantit sa collaboration à l’organisme de reconnaissance suisse pour la surveillance du fournisseur en
-Suisse.
+l’organisme de reconnaissance étranger garantit sa collaboration à l’organisme de reconnaissance suisse pour la surveillance du fournisseur en Suisse.
 
 3 Les unités administratives de la Confédération, des cantons et des communes peu-
 
@@ -209,8 +208,7 @@ Désignation de l’organisme d’accréditation
 naissance (organisme d’accréditation).
 2 Si aucun organisme n’a été accrédité pour effectuer des reconnaissances, le Conseil
 
-fédéral désigne l’organisme d’accréditation ou un autre organisme compétent
-comme organisme de reconnaissance.
+fédéral désigne l’organisme d’accréditation ou un autre organisme compétent comme organisme de reconnaissance.
 Art. 5
 
 Liste des fournisseurs
@@ -297,7 +295,7 @@ g.
 
 tout changement ayant une influence sur la sécurité peut être détecté.
 
-Loi sur la signature électronique
+L sur la signature électronique
 
 Section 4
 
@@ -452,7 +450,7 @@ signature électronique qualifiée aux fins d’établir l’existence de donné
 
 6
 
-Loi sur la signature électronique
+L sur la signature électronique
 
 Art. 13
 
@@ -587,7 +585,7 @@ nales portant sur les domaines énumérés à l’al. 1.
 
 8
 
-Loi sur la signature électronique
+L sur la signature électronique
 
 943.03
 
@@ -620,17 +618,7 @@ Art. 21
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 22
-
-Disposition transitoire
-
-1 La reconnaissance d’un fournisseur selon l’ordonnance du 12 avril 2000 sur les
-
-services de certification électronique5 conserve sa validité après l’entrée en vigueur
-de la présente loi.
-2 Si les certificats délivrés selon cette ordonnance ne répondent pas aux exigences de
-l’art. 7, ils doivent être adaptés à la nouvelle situation juridique dans le délai d’un an.
-
+Art. 225
 Art. 23
 
 Référendum et entrée en vigueur
@@ -643,7 +631,8 @@ Date de l’entrée en vigueur: 1er janvier 20056
 5
 6
 
-[RO 2000 1257. RO 2004 5101 art. 14]
+Abrogé par le ch. II 55 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 3 déc. 2004 (RO 2004 5094).
 
 9
@@ -657,94 +646,10 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
-
-1. Code civil7
-Art. 942, al. 3 et 4
-...
-Art. 949, titre marginal
-...
-Art. 949a
-...
-Art. 970
-...
-Art. 970a
-...
-
-2. Code des obligations8
-Art. 13, al. 2
-Abrogé
-Art. 14, al. 2bis
-...
-Art. 59a
-...
+…7
 
 7
-8
 
 10
 
-RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-
-Loi sur la signature électronique
-
-943.03
-
-Art. 60, titre marginal
-...
-Art. 61, titre marginal
-...
-Art. 929, titre marginal
-...
-Art. 929a
-...
-Art. 931, al. 2bis
-...
-
-3. Loi du 9 octobre 1992 sur les topographies9
-Remplacement d’une expression10
-Dans l’art. 13 l’expression «Office fédéral de la propriété intellectuelle (office)» est
-remplacée par «Institut Fédéral de la Propriété Intellectuelle (Institut)».
-Dans les art. 15, al. 1 et 17 l’expression «office» est remplacée par «Institut».
-Art. 16a
-...
-
-4. Loi du 28 août 1992 sur la protection des marques11
-Titre précédant l’art. 37
-...
-Art. 40
-...
-
-9
-10
-11
-
-RS 231.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
-RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-11
-
-943.03
-
-Commerce
-
-5. Loi fédérale du 5 octobre 2001 sur les designs12
-Titre précédant l’art. 24
-...
-Art. 26a
-...
-
-6. Loi fédérale du 25 juin 1954 sur les brevets13
-Titre précédant l’art. 60
-...
-Art. 65a
-...
-
-12
-13
-
-12
-
-RS 232.12. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 232.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Les mod. peuvent être consultées au RO 2004 5085.
