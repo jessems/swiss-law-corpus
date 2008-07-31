@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2008-04-16"
-source: "https://www.lexfind.ch/tolv/3234/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/3235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ vorgesehenen Kinder spätestens bis Ende März beim Schulrat an.
 2
 
 Die Lehrkraft der ersten Primarklasse hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen Sorge, beim Schulrat ein Kind bis Ende November zur Einteilung in die Einführungsklasse anzumelden.
-1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007, 28.
-November 2007, 16. Januar 2008 und 16. April 2008.
+1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
+28. November 2007, 16. Januar 2008, 16. April 2008 und 18. Juni 2008.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Verfahren zur
@@ -1149,7 +1149,7 @@ Die Lehrkräfte der abnehmenden Stufe:
 – führen in der Probezeit einen Elternabend durch;
 – leiten die Schüler zu stufengerechten Lerntechniken und zur Selbständigkeit an;
 
-1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006.
+1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 3 und 6) und Abs. 7 aufgehoben durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
 Aufgaben und
 Zuständigkeiten
@@ -1170,10 +1170,10 @@ Lehrkräfte mit der Dokumentation über die bisherigen Leistungen.
 
 3
 
-Die Aufnahmekommissionen von Appenzell und Oberegg entscheiden aufgrund der
+Die Aufnahmekommissionen des inneren Landesteils entscheidet aufgrund der
 Empfehlungen durch die abgebenden Lehrkräfte formell:
 – über die Zuteilung in die einzelnen Abteilungen der Sekundarstufe l
-– sowie aufgrund der Notendurchschnitte und der Beurteilung durch die Lehrkräfte in der Probezeit über eine allfällige Umteilung in eine andere Abteilung.
+– sowie aufgrund der Notendurchschnitte und der Beurteilung durch die Lehrkräfte während der Probezeit über eine allfällige Umteilung in eine andere Abteilung.
 4
 
 Das Schulamt:
@@ -1194,39 +1194,30 @@ Die Landesschulkommission:
 – behandelt abschliessend die Rekurse gegen Entscheide der Aufnahmekommission.
 6
 
-Die Aufnahmekommission von Appenzell besteht aus:
-– je einer Vertretung der Stufenkonferenz der Primarschulstufe der 5./6. Klasse,
+Die Aufnahmekommission des inneren Landesteils besteht aus:
+– je einer Vertretung der Stufenkonferenz der Primarschulstufe der 5./6. Klassen,
 der Realschule, der Sekundarschule und des Gymnasiums;
 – je zwei Vertretern der Schulgemeinde Appenzell und der Schulrätekonferenz
 der Landschulgemeinden des inneren Landesteils;
 – sowie einem Vertreter des Erziehungsdepartementes (nachfolgend Departement genannt).
-7
+Art. 68
+Probezeit
 
-Die Aufnahmekommission von Oberegg besteht aus:
-– je einer Vertretung der Stufenkonferenz der Primarschulstufe der 5./6. Klasse
-und der Sekundarstufe I;
-– zwei Vertretern des Schulrates von Oberegg;
-– einem Vertreter des Departementes und
-– zwei Vertretern der Schulbehörde von Reute.
+1
+
+Wer aufgrund der Prüfungsergebnisse und der Empfehlung durch die abgebende
+Lehrkraft in eine Abteilung mit erhöhten Anforderungen aufgenommen wurde, hat
+eine Probezeit von einem Semester zu absolvieren.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2009
 21
 
 411.012
 
-Art. 68
-1
-
-Wer aufgrund der Prüfungsergebnisse und der Empfehlung durch die abgebende
-Lehrkraft in eine Abteilung mit erhöhten Anforderungen aufgenommen wurde, hat
-eine Probezeit von einem Semester zu absolvieren.
 Die Probezeit gilt als bestanden, wenn der Schüler im Durchschnitt der Prüfungsfächer die Note 4 erreicht hat.
 Die Durchschnittsnote wird ermittelt:
 Schnitt von (3 x Deutsch + 2 x Französisch + 2 x Englisch + 3 x Arithmetik + 2 x
 Geometrie + Geschichte + Geografie + Biologie + Physik/Chemie)
-
-Probezeit
-
 2
 
 Über alle aufgenommenen Schüler, welche den zum Bestehen der Probezeit nötigen Durchschnitt nicht erreichen, erstatten die Lehrkräfte Bericht an die Aufnahmekommission, welche anhand dieses Berichtes den Schüler in der Regel unter Mitteilung an die betreffenden Lehrkräfte und die Inhaber der elterlichen Sorge auf den
@@ -1275,7 +1266,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 22
 
-Art. 69c
+Art. 69c 1
 Zuteilungen in
 die Stammklassen
 
@@ -1287,35 +1278,33 @@ a) Ausgewogenheit der Klassen betreffend Leistungsvermögen;
 b) ausgeglichene Verteilung von Mädchen und Knaben.
 2
 
-Die Sekundarlehrkräfte erstellen zuhanden der Aufnahmekommission einen Einteilungsvorschlag unter Berücksichtigung der Vorschläge der Primarlehrkräfte, sowie
-der folgenden zusätzlichen Kriterien:
+Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorschlag unter Berücksichtigung der Vorschläge der Primarlehrkräfte, sowie der folgenden zusätzlichen Kriterien:
 a) Belegung von Wahlfächern;
 b) Machbarkeit des Stundenplanes.
-Art. 69d
+Art. 69d 2
 Zuteilungen in
 die Leistungsniveaus
 
-Die Primarlehrkräfte reichen der Aufnahmekommission nach Rücksprache mit den
-Inhabern der elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in
-die Leistungsniveaus ein. Dabei berücksichtigen sie:
+Die Primarlehrkräfte reichen dem Schulrat nach Rücksprache mit den Inhabern der
+elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in die Leistungsniveaus ein. Dabei berücksichtigen sie:
 a) das gesamte Leistungsvermögen während der vergangenen zwei Semester im
 betreffenden Fach;
 b) das voraussichtliche Leistungsvermögen auf der Sekundarschulstufe (in Französisch auf Grund bisheriger Leistungen im Fremdsprachenerwerb);
 c) den Lernwillen und das Durchhaltevermögen;
 d) das Lerntempo und
 e) die geistige Beweglichkeit.
-Art. 69e
+Art. 69e 3
 
 Entscheid
 
-Die Aufnahmekommission nimmt die Einteilung in die Stammklassen und Niveaugruppen vor und teilt den Entscheid den Inhabern der elterlichen Sorge schriftlich
-mit.
-Art. 69f
+Der Schulrat nimmt die Einteilung in die Stammklassen und Niveaugruppen vor und
+teilt den Entscheid den Inhabern der elterlichen Sorge schriftlich mit.
 
 Umstufungen
 
 1
 
+Art. 69f
 Der Wechsel der Niveaugruppe ist grundsätzlich während der gesamten Schulzeit
 durch die Sekundarlehrkräfte möglich. Sie entscheiden:
 a) auf begründetes Gesuch der Inhaber der elterlichen Sorge oder
@@ -1326,18 +1315,20 @@ Ein Wechsel in ein höheres Niveau setzt gute bis sehr gute Leistungen über lä
 3
 
 Ein Wechsel in ein tieferes Niveau kann nur bei ungenügenden Leistungen im aktuellen Niveau über längere Zeit trotz guter Arbeitshaltung vorgenommen werden.
-Der Wechsel erfolgt grundsätzlich nur um eine Niveaustufe pro Umstufungstermin.
-Als Umstufungstermine gelten:
-Mitte November
-Ende des ersten Schulsemesters
+
+1 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
+2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
+3 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2009
 23
 
--
-
 411.012
 
+Der Wechsel erfolgt grundsätzlich nur um eine Niveaustufe pro Umstufungstermin.
+Als Umstufungstermine gelten:
+Mitte November
+Ende des ersten Schulsemesters
 Ende des Schuljahres.
 Schulversuche 1
 
@@ -1383,11 +1374,6 @@ Art. 73
 
 Die Lehrkräfte reichen die Stundenpläne für das neue Schuljahr spätestens bis zum
 10. Juni an das Schulamt zur Prüfung ein.
-2
-
-Die Inhaber der elterlichen Sorge erhalten die Stundenpläne für das neue Schuljahr
-spätestens zusammen mit dem Zeugnis des abgelaufenen zweiten Schulsemesters
-durch die Lehrkraft.
 
 1 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember
 2005.
@@ -1402,6 +1388,11 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 24
 
+2
+
+Die Inhaber der elterlichen Sorge erhalten die Stundenpläne für das neue Schuljahr
+spätestens zusammen mit dem Zeugnis des abgelaufenen zweiten Schulsemesters
+durch die Lehrkraft.
 Art. 74
 Wohnsitzwechsel
 
@@ -1459,18 +1450,22 @@ Lehrmittelverwaltung.
 
 Folgende Drucksachen werden an Lehrkräfte und Schulbehörden zu Lasten des
 Kantons abgegeben:
-– Zeugnisse,
-– Schülerausweise bei Wohnortswechsel,
-– Formulare und Merkblätter der Schuldienste,
-– gesetzliche Erlasse,
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2009
 25
 
 –
+–
+–
+–
+–
 
 411.012
 
+Zeugnisse,
+Schülerausweise bei Wohnortswechsel,
+Formulare und Merkblätter der Schuldienste,
+gesetzliche Erlasse,
 Lehrpläne.
 
 4
@@ -1511,24 +1506,21 @@ Erleben seine Vorstellungen von einem bestimmten Beruf bzw. einer bestimmten
 Lehrstelle zu überprüfen, andererseits gibt sie dem Lehrbetrieb Gelegenheit, den
 Jugendlichen, seine Arbeitsweise und sein Verhalten kennen zu lernen.
 
-Ziel der Schnupperlehre
-
-Art. 82
-Die Schnupperlehre kommt zustande:
-
 1 Eingefügt durch LdsKB vom 30. August 2006.
 
-Anstoss zur
-Schnupperlehre
+Ziel der Schnupperlehre
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 411.012
 
--
-
 26
 
+Art. 82
+Anstoss zur
+Schnupperlehre
+
+Die Schnupperlehre kommt zustande:
 auf Initiative des Schülers bzw. des Inhabers der elterlichen Sorge in Zusammenarbeit mit dem Klassenlehrer evtl. mit der Berufsberatung und/oder
 auf Wunsch des Lehrbetriebes.
 Art. 83
