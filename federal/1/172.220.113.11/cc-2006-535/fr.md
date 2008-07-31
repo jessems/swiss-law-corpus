@@ -4,8 +4,8 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/535"
 title: "Ordonnance du 12 décembre 2005 sur le personnel scientifique de l'Ecole polytechnique fédérale de Zurich"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20060101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ l’Ecole polytechnique fédérale de Zurich
 
 172.220.113.11
 
-du 12 décembre 2005 (Etat le 29 août 2006)
+du 12 décembre 2005 (Etat le 1er août 2008)
 
 La Direction de l’Ecole polytechnique fédérale de Zurich,
 vu l’art. 3, al. 1, de l’ordonnance du 15 mars 2001 sur le personnel du domaine
@@ -135,6 +135,15 @@ sur l’appréciation des prestations.
 3 Les montants au sens de l’al. 2, let. a et b, sont déterminés par la direction de
 
 l’école.
+Art. 7
+
+Durée de l’engagement
+(art. 20 OPers-EPF)
+
+1 Les assistants visés à l’art. 5, al. 2, sont engagés pour une période de six ans au
+
+maximum.
+2 Les premiers assistants sont engagés pour une période de six ans au maximum.
 
 2
 
@@ -144,17 +153,8 @@ RS 414.133.1
 
 Personnel scientifique de l'Ecole polytechnique fédérale de Zurich
 
-Art. 7
-
 172.220.113.11
 
-Durée de l’engagement
-(art. 20 OPers-EPF)
-
-1 Les assistants visés à l’art. 5, al. 2, sont engagés pour une période de six ans au
-
-maximum.
-2 Les premiers assistants sont engagés pour une période de six ans au maximum.
 3 La durée maximale des rapports de service est de douze ans. Un nouvel engage-
 
 ment de durée déterminée au sens de la présente ordonnance ne peut avoir lieu
@@ -198,6 +198,16 @@ responsabilité de leur supérieur en matière de préparation, d’organisation
 réalisation de projets de recherche. Ils assument en outre des tâches administratives
 ou liées à l’infrastructure et disposent d’un rayonnement académique reconnu aux
 niveaux national et international.
+5 Le personnel scientifique dépose ses publications scientifiques sur le serveur de
+
+documents de l’Ecole (auto-archivage) dès que les dispositions légales applicables
+au dépôt sont remplies, conformément à la politique de libre accès de l’EPF de
+Zurich.3
+
+3
+
+Introduit par le ch. I de l’O de la direction de l’EPF de Zurich du 1er juillet 2008,
+en vigueur depuis le 1er août 2008 (RO 2008 4297).
 
 3
 
@@ -207,7 +217,7 @@ Art. 10
 Personnel fédéral
 
 Activité scientifique autonome et perfectionnement
-(art. 15, al. 1, de la loi du 4 oct. 1991 sur les EPF3)
+(art. 15, al. 1, de la loi du 4 oct. 1991 sur les EPF4)
 
 1 Les assistants visés à l’art. 5, al. 2 à 4, peuvent réaliser des travaux de doctorat ou
 
@@ -269,7 +279,7 @@ deux ans d’expérience professionnelle.
 des fonctions et aux tâches des collaborateurs scientifiques engagés pour une durée
 déterminée.
 
-3
+4
 
 4
 
@@ -390,14 +400,14 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 4 décembre 2001 sur le personnel scientifique de l’Ecole polytechnique fédérale de Zurich4 est abrogée.
+L’ordonnance du 4 décembre 2001 sur le personnel scientifique de l’Ecole polytechnique fédérale de Zurich5 est abrogée.
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-4
+5
 
 6
 
@@ -459,12 +469,12 @@ collaborateur scientifique supérieur
 
 Assistant
 
-5
 6
+7
 
-Grille des fonctions EPF6
+Grille des fonctions EPF7
 
-Ordonnance EPFZ-EPFL5
+Ordonnance EPFZ-EPFL6
 
 Désignation des fonctions
 
