@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)"
 short: "LAMal"
 lang: "fr"
-version: "2008-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20080614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20080614-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.10
 
 (LAMal)
-du 18 mars 1994 (Etat le 14 juin 2008)
+du 18 mars 1994 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution1,2
@@ -3043,86 +3043,85 @@ recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 su
 Tribunal fédéral170.
 
 ...171
-Art. 92
+Art. 92172
 
-Délits172
+Délits
 
-Sera puni de l’emprisonnement pour six mois au plus ou d’une amende, à moins
-qu’il ne s’agisse d’un crime ou d’un délit passible d’une peine plus lourde prévue
-par le code pénal173, quiconque:
+Est puni d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’il ne
+s’agisse d’un crime ou d’un délit passible d’une peine plus lourde prévue par le code
+pénal173, quiconque:
 a.
 
-se sera dérobé, partiellement ou totalement, à l’obligation de s’assurer, par
-des indications fausses ou incomplètes ou de toute autre manière;
+se dérobe, partiellement ou totalement, à l’obligation de s’assurer, par des
+indications fausses ou incomplètes ou de toute autre manière;
 
 b.
 
-aura obtenu pour lui-même ou pour autrui, sur la base de la présente loi, une
-prestation qui ne lui revient pas, par des indications fausses ou incomplètes
-ou de toute autre manière;
+obtient pour lui-même ou pour autrui, sur la base de la présente loi, une prestation qui ne lui revient pas, par des indications fausses ou incomplètes ou de
+toute autre manière;
 
 c.
 
-aura, en sa qualité d’organe d’exécution au sens de la présente loi, violé ses
-obligations, notamment celle de garder le secret, ou aura abusé de sa fonction au détriment d’un tiers, pour se procurer un avantage ou pour procurer à
-un tiers un avantage illicite;
+en sa qualité d’organe d’exécution au sens de la présente loi, viole ses obligations, notamment celle de garder le secret, ou abuse de sa fonction au détriment d’un tiers, pour se procurer un avantage ou pour procurer à un tiers
+un avantage illicite;
 
-d.174 ne répercutera pas les avantages au sens de l’art. 56, al. 3.
-Art. 93
+d.
 
-Contraventions175
+ne répercute pas les avantages au sens de l’art. 56, al. 3.
 
-Sera puni des arrêts ou de l’amende, quiconque, intentionnellement:
-a.
+Art. 93174
 
-aura fourni, en violation de son obligation de renseigner, des renseignements
-inexacts ou refusé de fournir des renseignements;
+Contraventions
 
-b.176 se sera soustrait au devoir d’assistance administrative visé à l’art. 32
-LPGA177 et à l’art. 82 de la présente loi;
+Est puni de l’amende, quiconque, intentionnellement:
+
 169
 170
 171
 172
-
 173
 174
 175
 
-176
-177
+a.
+
+fournit, en violation de son obligation de renseigner, des renseignements
+inexacts ou refuse de fournir des renseignements;
+
+b.
+
+se soustrait au devoir d’assistance administrative visé à l’art. 32 LPGA175 et
+à l’art. 82 de la présente loi;
+
+c.
+
+s’oppose à un contrôle ordonné par l’autorité de surveillance ou le rend
+impossible de toute autre manière;
+
+d.
+
+viole l’interdiction posée à l’art. 62, al. 2bis, ou 64, al. 8.
 
 Nouvelle teneur selon le ch. 110 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 173.110
 Tit. sans objet.
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 RS 311.0
-Introduite par le ch. II 8 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 RS 830.1
 
 45
 
 832.10
-c.
 
 Assurance-maladie
 
-se sera opposé à un contrôle ordonné par l’autorité de surveillance ou l’aura
-rendu impossible de toute autre manière;
+Art. 93a176
 
-d.178 aura violé l’interdiction posée à l’art. 62, al. 2bis, ou 64, al. 8.
-Art. 93a179
-
-Inobservation de prescriptions d’ordre180
+Inobservation de prescriptions d’ordre177
 
 1 Les assureurs, les réassureurs et l’institution commune seront punis d’une amende
 
@@ -3152,30 +3151,27 @@ f.
 
 entravé l’application des conventions internationales de sécurité sociale.
 
-2 En dérogation à l’art. 79 LPGA181, l’office poursuit et juge ces infractions en vertu
+2 En dérogation à l’art. 79 LPGA178, l’office poursuit et juge ces infractions en vertu
 
-de la loi fédérale du 22 mars 1974 sur le droit pénal administratif182.183
+de la loi fédérale du 22 mars 1974 sur le droit pénal administratif179.180
 Art. 94
 
 Infractions commises dans la gestion d’une entreprise
 
-Les art. 6 et 7 de la loi fédérale sur le droit pénal administratif184 sont applicables.
-Art. 95185
+Les art. 6 et 7 de la loi fédérale sur le droit pénal administratif181 sont applicables.
+Art. 95182
+
+176
+177
 
 178
 179
 180
-
 181
 182
-183
-184
-185
 
 46
 
-Introduite par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2305 2311; FF 1999 727).
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2305 2311; FF 1999 727).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
@@ -3193,28 +3189,28 @@ assurances sociales (RS 830.1).
 
 Loi fédérale
 
-Titre 6186
+Titre 6183
 
 Relation avec le droit européen
 
-Art. 95a187
+Art. 95a184
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/71188 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/71185 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
 a.
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)189
+circulation des personnes (accord sur la libre circulation des personnes)186
 dans la version du protocole du 26 octobre 2004 relatif à l’extension de
 l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE190, son annexe II et les règlements nos 1408/71 et 574/72191 dans
+de la CE187, son annexe II et les règlements nos 1408/71 et 574/72188 dans
 leur version adaptée;
 
-b.192 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange193 dans la version de l’Accord du 21 juin 2001 amendant la
+b.189 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange190 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -3222,18 +3218,18 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
+183
+
+184
+
+185
+
 186
-
 187
-
 188
 
 189
 190
-191
-
-192
-193
 
 Introduit par le ch. I 9 de la LF du 8 oct. 1999 sur l’Ac. entre, d’une part, la Confédération
 suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes,
@@ -3264,7 +3260,7 @@ RS 0.632.31
 
 832.10
 
-Titre 7194
+Titre 7191
 Chapitre 1
 
 Assurance-maladie
@@ -3295,12 +3291,12 @@ Art. 98
 Poursuite de la pratique de l’assurance par les caisses-maladie
 reconnues
 
-1 Les caisses-maladie reconnues selon la loi fédérale du 13 juin 1911195 et qui veu-
+1 Les caisses-maladie reconnues selon la loi fédérale du 13 juin 1911192 et qui veu-
 
 lent continuer de pratiquer l’assurance-maladie conformément à la présente loi doivent le communiquer à l’office au plus tard six mois avant l’entrée en vigueur de la
 loi. Elles doivent simultanément lui soumettre les tarifs des primes de l’assurance
 obligatoire des soins et de l’assurance facultative d’indemnités journalières pour
-approbation, conformément aux art. 61, al. 4, et 76, al. 4,196 de la loi.
+approbation, conformément aux art. 61, al. 4, et 76, al. 4,193 de la loi.
 2 Les caisses dont le domaine d’activité se limitait d’après l’ancien droit à une entre-
 
 prise ou à une association professionnelle peuvent continuer de pratiquer l’assurance
@@ -3320,9 +3316,9 @@ la présente loi cessent d’être reconnues dès son entrée en vigueur. Elles 
 informer par écrit leurs membres et l’office au plus tard six mois avant l’entrée en
 vigueur de la présente loi.
 
-194
-195
-196
+191
+192
+193
 
 48
 
@@ -3337,20 +3333,14 @@ Loi fédérale
 2 Lesdites caisses doivent se dissoudre si elles n’ont pas obtenu, lors de l’entrée en
 
 vigueur de la présente loi, l’agrément de pratiquer des assurances au sens de la
-LSA197. La pratique de l’assurance d’indemnités journalières limitée à une entreprise ou à une association professionnelle est réservée. Après avoir consulté l’Office
+LSA194. La pratique de l’assurance d’indemnités journalières limitée à une entreprise ou à une association professionnelle est réservée. Après avoir consulté l’Office
 fédéral des assurances privées, l’office décide de la part de la fortune de ces caisses
 à utiliser conformément à l’al. 3.
 3 Si la fortune d’une caisse dissoute n’est pas transférée, lors d’une fusion, à un autre
 
 assureur au sens de l’art. 11, un excédent de fortune éventuel constaté dans les caisses organisées selon le droit privé revient au fonds couvrant les cas d’insolvabilité de
 l’institution commune (art. 18).
-Art. 100
-
-Autres assureurs
-
-Les assureurs au sens de l’art. 11, let. b, qui veulent pratiquer l’assurance-maladie
-sociale lors de l’entrée en vigueur de la loi, doivent envoyer leur demande d’autorisation, accompagnée des pièces nécessaires, à l’office au plus tard six mois avant
-l’entrée en vigueur de la présente loi.
+Art. 100195
 Art. 101
 
 Fournisseurs de prestations et médecins-conseils
@@ -3380,9 +3370,15 @@ assurances de soins et d’indemnités journalières qu’elles avaient pratiqu�
 présente loi.
 2 Les dispositions des caisses relatives aux prestations pour soins excédant le cata-
 
-logue selon l’art. 34, al. 1, (prestations statutaires, assurances complémentaires) doi197
+logue selon l’art. 34, al. 1, (prestations statutaires, assurances complémentaires) doivent être adaptées au nouveau droit dans le délai d’une année dès l’entrée en vigueur
+de la loi. Les droits et les obligations des assurés sont régis par l’ancien droit tant
+que l’adaptation n’est pas effectuée. La caisse doit offrir à ses assurés des contrats
+194
+195
 
 RS 961.01
+Abrogé par le ch. II 43 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 49
 
@@ -3390,16 +3386,13 @@ RS 961.01
 
 Assurance-maladie
 
-vent être adaptées au nouveau droit dans le délai d’une année dès l’entrée en vigueur
-de la loi. Les droits et les obligations des assurés sont régis par l’ancien droit tant
-que l’adaptation n’est pas effectuée. La caisse doit offrir à ses assurés des contrats
 qui prévoient une couverture d’assurance ayant au moins la même étendue que celle
 dont ils bénéficiaient jusqu’alors. Les périodes d’assurance accomplies sous l’ancien
 droit sont prises en compte lors de la fixation des primes.
 3 Les rapports d’assurance existant, selon l’ancien droit, avec des caisses qui perdent
 
 leur reconnaissance et qui continuent de pratiquer l’assurance en tant qu’institution
-d’assurance au sens de la LSA198 (art. 99), sont caducs dès l’entrée en vigueur de la
+d’assurance au sens de la LSA196 (art. 99), sont caducs dès l’entrée en vigueur de la
 présente loi. L’assuré peut toutefois demander le maintien de ses rapports d’assurance pour autant que l’institution d’assurance offre une assurance correspondante.
 4 Les contrats existant, selon l’ancien droit, avec d’autres assureurs que les caisses-
 
@@ -3441,7 +3434,8 @@ droit par des fédérations de caisses (art. 46, al. 2).
 3 Le Conseil fédéral fixe la date à partir de laquelle les hôpitaux et les établissements
 
 médico-sociaux doivent satisfaire à l’art. 49, al. 6 et 7.
-198
+
+196
 
 50
 
@@ -3451,7 +3445,7 @@ Voir actuellement la LF du 17 déc. 2004 (RS 961.01).
 
 Loi fédérale
 
-Art. 104a199
+Art. 104a197
 
 Prise en charge des coûts des soins ambulatoires, des soins
 à domicile et des soins dans les établissements médico-sociaux
@@ -3486,7 +3480,7 @@ chaque canton.
 vigueur de la présente loi. Le Conseil fédéral édicte les dispositions relatives à la
 compensation des risques de telle sorte que les assureurs soient incités à gérer l’assurance de façon économique.
 4bis La validité de la compensation des risques est prolongée de cinq ans au-delà de
-l’échéance prévue à l’al. 4.200
+l’échéance prévue à l’al. 4.198
 5 Le Conseil fédéral règle en outre:
 
 a.
@@ -3500,24 +3494,23 @@ le paiement de dommages-intérêts;
 c.
 
 le délai au terme duquel l’institution commune peut refuser de procéder à un
-nouveau calcul de la compensation des risques.201
+nouveau calcul de la compensation des risques.199
 
-199
+197
 
 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2305 2311; FF 1999 727).
-200 Introduit par le ch. I de la LF du 8 oct. 2004 (Stratégie globale, compensation des
+198 Introduit par le ch. I de la LF du 8 oct. 2004 (Stratégie globale, compensation des
 risques), en vigueur depuis le 1er janv. 2005 (RO 2005 1071; FF 2004 4019).
-201 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001
+199 Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2305 2311; FF 1999 727).
 
 51
 
 832.10
+Art. 105a200
 
 Assurance-maladie
-
-Art. 105a202
 
 Effectif des assurés déterminant pour la compensation des risques
 
@@ -3533,82 +3526,7 @@ la catégorie à laquelle appartiennent les assurés énumérés à l’al. 1.
 
 peut requérir des assureurs des données relatives au cercle des assurés énumérés à
 l’al. 1.
-Art. 106
-
-Subsides fédéraux
-
-1 Pour les quatre premières années qui suivent l’entrée en vigueur de la présente loi,
-
-mais tout au plus jusqu’en 1999, les subsides fédéraux selon l’art. 66 s’élèvent à:
-a.
-
-pour la première année:
-
-1830 millions de francs
-
-b.
-
-pour la deuxième année:
-
-1940 millions de francs
-
-c.
-
-pour la troisième année:
-
-2050 millions de francs
-
-d.
-
-pour la quatrième année:
-
-2180 millions de francs.
-
-2 Pour les quatre premières années qui suivent l’entrée en vigueur de la présente loi,
-
-mais au plus tard jusqu’en 1999, le montant global que les cantons devront ajouter à
-leur part du subside fédéral représentera:
-a.
-
-pour la première année:
-
-35 %
-
-b.
-
-pour la deuxième année:
-
-40 %
-
-c.
-
-pour la troisième année:
-
-45 %
-
-d.
-
-pour la quatrième année:
-
-50 %.
-
-3 Pendant les six premières années suivant l’entrée en vigueur de la présente loi, le
-
-Conseil fédéral, lorsqu’il fixe la part des subsides qui revient à chaque canton conformément à l’art. 66, al. 3, peut aussi prendre en considération la prime moyenne
-pour l’assurance obligatoire des soins de chaque canton.203
-
-202
-
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
-(RO 2006 4823 4825; FF 2002 6359).
-203 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er juillet 1999
-(RO 1999 2043 2044; FF 1997 III 1181 IV 785).
-
-52
-
-832.10
-
-Loi fédérale
+Art. 106201
 
 Chapitre 3
 
@@ -3619,10 +3537,10 @@ Art. 107
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur. Il peut raccourcir les délais
 
 prévus aux art. 98, al. 1, 99, al. 1, et 100.
-Date de l’entrée en vigueur: 1er janvier 1996204
-Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1er juin 1995205
+Date de l’entrée en vigueur: 1er janvier 1996202
+Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1er juin 1995203
 
-Dispositions finales de la modification du 24 mars 2000206
+Dispositions finales de la modification du 24 mars 2000204
 1 Les contrats, accords ou droits statutaires mentionnés aux art. 7, al. 7, 62, al. 2bis, et
 
 64, al. 8, et touchés par la présente modification sont caducs dès l’entrée en vigueur
@@ -3630,35 +3548,36 @@ de celle-ci.
 2 Les cantons édictent les dispositions d’exécution de l’art. 65 avant l’entrée en
 
 vigueur de la présente modification. Lorsqu’il ne peut édicter à temps les dispositions définitives pour l’art. 65, le gouvernement cantonal peut arrêter une réglementation provisoire.
+200
+201
+202
+203
+204
 
-Disposition transitoire du 8 octobre 2004207
+52
+
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
+(RO 2006 4823 4825; FF 2002 6359).
+Abrogé par le ch. II 43 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
+Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
+RO 2000 2305 ; FF 1999 727
+
+Loi fédérale
+
+832.10
+
+Disposition transitoire du 8 octobre 2004205
 ...
 
 Disposition finale de la modification du 18 mars 2005
-(Réduction des primes)208
+(Réduction des primes)206
 Les cantons mettent en place le système de réduction des primes pour les enfants et
 les jeunes adultes en formation prévu à l’art. 65, al. 1bis, dans un délai d’une année à
 compter de l’entrée en vigueur de la présente modification.
 
-204
-205
-206
-207
-
-Art. 1 de l’O du 12 avril 1995 (RS 832.101)
-Art. 1 de l’O du 12 avril 1995 (RS 832.101)
-RO 2000 2305 ; FF 1999 727
-Introduite par le I de la LF du 8 oct. 2004 (RO 2004 4375; FF 2004 4019). Abrogée par le
-ch. I de la LF du 20 déc. 2006 (Tarif des soins) (RO 2006 5767; FF 2006 7159 7167).
-208 RO 2005 3587; FF 2004 4089
-
-53
-
-832.10
-
-Assurance-maladie
-
-Dispositions transitoires de la modification du 20 décembre 2006209
+Dispositions transitoires de la modification du 20 décembre 2006207
 1 En dérogation à l’art. 25, al. 2, let. a, les tarifs-cadre fixés par le département en
 vertu de l’art. 104a ne peuvent pas être dépassés jusqu’à l’entrée en vigueur de la
 nouvelle réglementation relative à la prise en charge des coûts des prestations de
@@ -3671,22 +3590,26 @@ département, selon l’indice suisse des prix à la consommation.
 tarifs sont adaptés chaque année au renchérissement, la première fois le
 1er janvier 2007.
 
-209
+205
 
-54
-
-Introduites par le ch. I de la LF du 20 déc. 2006 (Tarif des soins), en vigueur jusqu’au
+Introduite par le I de la LF du 8 oct. 2004 (RO 2004 4375; FF 2004 4019). Abrogée par le
+ch. I de la LF du 20 déc. 2006 (Tarif des soins) (RO 2006 5767; FF 2006 7159 7167).
+206 RO 2005 3587; FF 2004 4089
+207 Introduites par le ch. I de la LF du 20 déc. 2006 (Tarif des soins), en vigueur jusqu’au
 31 déc. 2008 (RO 2006 5767; FF 2006 7159 7167).
 
-Loi fédérale
+53
 
 832.10
+
+Assurance-maladie
+
 Annexe
 
 Abrogation et modification de lois fédérales
-1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie210
+1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie208
 est abrogée.
-2. La loi du 23 juin 1978 sur la surveillance des assurances211
+2. La loi du 23 juin 1978 sur la surveillance des assurances209
 est modifiée comme suit:
 Art. 4, al. 1, let. f et g
 ...
@@ -3695,36 +3618,36 @@ Abrogé
 Art. 47, al. 2 à 4
 ...
 
-3. La loi fédérale du 2 avril 1908 sur le contrat d’assurance212
+3. La loi fédérale du 2 avril 1908 sur le contrat d’assurance210
 est modifiée comme suit:
 Art. 100, al. 2
 ...
 Art. 101, al. 1, ch. 2
 ...
 
-210
+208
 
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,
 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-211 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
+209 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
 ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
-212 RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+210 RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-55
+54
+
+Loi fédérale
 
 832.10
 
-Assurance-maladie
-
-4. La loi fédérale du 20 mars 1981 sur l’assurance-accidents213
+4. La loi fédérale du 20 mars 1981 sur l’assurance-accidents211
 est modifiée comme suit:
 Art. 68, al. 1, let. c
 ...
 
 5. La loi fédérale du 19 mars 1965 sur les prestations complémentaires
-à l’assurance-vieillesse, survivants et invalidité214 est modifiée
+à l’assurance-vieillesse, survivants et invalidité212 est modifiée
 comme suit:
 Art. 3, al 4, let. d, et al. 4bis
 ...
@@ -3732,17 +3655,25 @@ Disposition transitoire
 ...
 
 6. La loi fédérale du 24 juin 1977 sur la compétence en matière
-d’assistance des personnes dans le besoin215 (LAS) est modifiée
+d’assistance des personnes dans le besoin213 (LAS) est modifiée
 comme suit:
 Art. 3, al. 2, let. b
 ...
 
-213
-214
-215
+211
+212
+
+RS 832.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
+1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 701 ch. I 6 3371 annexe
+ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007
+6055 art. 35]
+213 RS 851.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+55
+
+832.10
 
 56
 
-RS 832.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 831.30. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 851.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Assurance-maladie
