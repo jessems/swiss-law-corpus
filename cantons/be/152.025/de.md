@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/128239/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/128244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -209,10 +209,10 @@ Art. 13
 ... [Aufgehoben am 17. 5. 2006]
 Art. 14
 Medienorientierung
-1 Das Amt für Information orientiert über die Einleitung eines Vernehmlassungsverfahrens zu kantonalen
+1 Das Amt für Kommunikation [Fassung vom 2. 7. 2008] orientiert über die Einleitung eines
 
-Vorlagen und stellt den akkreditierten Medienschaffenden die Unterlagen elektronisch zur Verfügung.
-[Fassung vom 17. 5. 2006]
+Vernehmlassungsverfahrens zu kantonalen Vorlagen und stellt den akkreditierten Medienschaffenden die
+Unterlagen elektronisch zur Verfügung. [Fassung vom 17. 5. 2006]
 2 Bei wichtigen Vorlagen findet in der Regel eine Medienkonferenz statt.
 
 Art. 15
@@ -227,9 +227,9 @@ Regierungsrates über die Einleitung obliegt der Staatskanzlei. [Fassung vom 17.
 
 Stellungnahmen, der Protokolle konferenzieller Anhörungen sowie des Auswertungsberichts. [Eingefügt am
 17. 5. 2006]
-4 Bei wichtigen Vorlagen informiert das Amt für Information über das Ergebnis des
+4 Bei wichtigen Vorlagen informiert das Amt für Kommunikation [Fassung vom 2. 7. 2008] über das
 
-Vernehmlassungsverfahrens. [Eingefügt am 17. 5. 2006; entspricht dem bisherigen Absatz 2]
+Ergebnis des Vernehmlassungsverfahrens. [Eingefügt am 17. 5. 2006; entspricht dem bisherigen Absatz 2]
 2.1.4 Adressaten
 Art. 16
 Adressatenliste
@@ -429,6 +429,8 @@ Anhang zur Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren [A
 Anhang
 26.6.1996 V
 BAG 96–49, in Kraft am 1. 8. 1996
-Änderung
+Änderungen
 17.5.2006 V
 BAG 06–63, in Kraft am 1. 8. 2006
+2.7.2008 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
