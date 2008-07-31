@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant (Loi sur les installations électriques, LIE)"
 short: "LIE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernant les installations électriques
 734.0
 
 (Loi sur les installations électriques, LIE)1
-du 24 juin 1902 (Etat le 1er janvier 2008)
+du 24 juin 1902 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse
 en application des art. 23, 26, 36, 64 et 64bis de la constitution2,
@@ -89,9 +89,7 @@ du 21 juin 19918 sur les télécommunications) contre les perturbations électro
 3 Le Conseil fédéral aura soin dans ces prescriptions et dans leur exécution de sau-
 
 vegarder le secret des procédés de fabrication.
-4 Ces prescriptions sont applicables, dans toute leur étendue, à l’établissement de
-
-nouvelles installations électriques. Le Conseil fédéral peut fixer des délais et autoriser des modifications en ce qui concerne l’application de ces prescriptions aux installations existantes.
+4 ...9
 
 II. Installations électriques à faible courant
 Art. 4
@@ -110,6 +108,7 @@ ou présenter des dangers.
 6
 7
 8
+9
 
 2
 
@@ -121,6 +120,8 @@ Introduite par le ch. 4 de l’appendice à la loi du 21 juin 1991 sur les tél�
 en vigueur depuis le 1er mai 1992 [RO 1992 581].
 [RO 1992 581, 1993 901 annexe ch. 18. RO 1997 2187 art. 65]. Voir actuellement la loi
 du 30 avril 1997 (RS 784.10).
+Abrogé par le ch. II 30 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 Installations électriques – LF
 
@@ -128,8 +129,8 @@ Installations électriques – LF
 
 3 Le Conseil fédéral détermine les installations soumises à l’approbation obligatoire
 
-des plans.9
-Art. 5 à 1210
+des plans.10
+Art. 5 à 1211
 
 III. Installations électriques à fort courant
 Art. 13
@@ -141,27 +142,27 @@ Art. 13
 établir, sont assimilées aux installations intérieures (art. 15, 16, 17, 26 et 41) si elles
 n’utilisent que des courants dont la tension maximum ne dépasse pas celle autorisée
 et si elles ne peuvent causer des perturbations d’exploitation ou présenter des dangers par suite de la proximité d’autres installations électriques.
-Art. 1411
+Art. 1412
 On entend par «installations intérieures» les ouvrages établis à l’intérieur des maisons, des locaux adjacents ou de leurs dépendances qui utilisent des tensions électriques ne dépassant pas celles autorisées par le Conseil fédéral.
-Art. 1512
+Art. 1513
 1 L’art. 3 fixe en particulier les mesures techniques de sécurité nécessaires en cas de
 
 voisinage immédiat de lignes à courant fort et de lignes à courant faible, ou de lignes
 à courant fort entre elles.
 2 Ces mesures de sécurité seront appliquées dans chaque cas de la façon la plus
 appropriée, sans distinction entre les diverses installations. Si aucune entente ne peut
-s’établir quant aux mesures à prendre, le département décide.13
+s’établir quant aux mesures à prendre, le département décide.14
 3 Les frais résultant de ces mesures seront supportés en commun par les entreprises
 
 intéressées.
-9
-
 10
-11
 
+11
 12
 
 13
+
+14
 
 Introduit par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
@@ -189,17 +190,17 @@ ligne sont apportés les changements ou les mesures de sécurité.
 5 L’autorité fédérale compétente statue sur les contestations au sujet des frais ou de
 
 leur répartition. Est réservée l’action de droit administratif prévue à l’art. 116, let. a
-ou b, de l’organisation judiciaire du 16 décembre 194314 pour les contestations
+ou b, de l’organisation judiciaire du 16 décembre 194315 pour les contestations
 opposant la Confédération et des cantons, ou des cantons entre eux.
 6 Les présentes dispositions ne s’appliquent pas aux installations intérieures.
 
-Art. 15a15
+Art. 15a16
 Les lignes et les équipements annexes nécessaires au transport et à la distribution
 d’électricité sont la propriété des entreprises du secteur de l’énergie qui les ont
 construites ou achetées à des tiers.
 
-IIIa. Procédure d’approbation des plans16
-Art. 1617
+IIIa. Procédure d’approbation des plans17
+Art. 1618
 1 Une installation électrique à courant fort ou une installation à courant faible régie
 
 par l’art. 4, al. 3, ne peut être mise en place ou modifiée que si les plans du projet ont
@@ -208,12 +209,12 @@ par l’art. 4, al. 3, ne peut être mise en place ou modifiée que si les plans
 
 a.
 
-14
-
 15
-16
 
+16
 17
+
+18
 
 4
 
@@ -264,7 +265,7 @@ droit cantonal est pris en compte dans la mesure où il n’entrave pas de mani�
 fort ou à courant faible (entreprise).
 5 En règle générale, l’approbation des plans des projets ayant des effets considérables
 
-sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire18 ait été établi.
+sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire19 ait été établi.
 6 La procédure d’approbation des plans d’installations collectives est menée par
 
 l’autorité chargée de l’approbation des plans de la partie principale des installations.
@@ -272,19 +273,19 @@ l’autorité chargée de l’approbation des plans de la partie principale des 
 
 bution à basse tension et les installations à basse tension productrices d’énergie de
 l’obligation de faire approuver les plans ou prévoir un assouplissement de la procédure.
-Art. 16a19
+Art. 16a20
 La procédure d’approbation des plans est régie par la présente loi et, subsidiairement,
-par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)20.
-Art. 16b21
+par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)21.
+Art. 16b22
 La demande d’approbation des plans doit être adressée avec les documents requis à
 l’autorité chargée de l’approbation des plans. Cette dernière vérifie si le dossier est
 complet et, au besoin, le fait compléter.
 
-18
 19
-
 20
+
 21
+22
 
 RS 700
 Introduit par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des
@@ -301,7 +302,7 @@ FF 1998 2221).
 
 Energie
 
-Art. 16c22
+Art. 16c23
 1 Avant la mise à l’enquête de la demande, l’entreprise doit marquer sur le terrain par
 
 un piquetage, et pour les bâtiments par des gabarits, les modifications requises par
@@ -310,7 +311,7 @@ l’ouvrage projeté.
 
 sées sans retard à l’inspection, mais au plus tard à l’expiration du délai de mise à
 l’enquête.
-Art. 16d23
+Art. 16d24
 1 L’autorité chargée de l’approbation des plans transmet la demande aux cantons
 
 concernés et les invite à se prononcer dans les trois mois. Si la situation le justifie,
@@ -318,30 +319,30 @@ elle peut exceptionnellement prolonger ce délai.
 2 La demande doit être publiée dans les organes officiels des cantons et des commu-
 
 nes concernés et mise à l’enquête pendant 30 jours.
-3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx24.
+3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx25.
 
-Art. 16e25
+Art. 16e26
 L’entreprise doit adresser aux intéressés, au plus tard lors de la mise à l’enquête de la
 demande, un avis personnel les informant des droits à exproprier, conformément à
-l’art. 31 LEx26.
-Art. 16f27
+l’art. 31 LEx27.
+Art. 16f28
 1 Quiconque a qualité de partie en vertu de la loi du 20 décembre 1968 sur la procé-
 
-dure administrative28 ou de la LEx29 peut faire opposition auprès de l’autorité chargée de l’approbation des plans pendant le délai de mise à l’enquête. Toute personne
+dure administrative29 ou de la LEx30 peut faire opposition auprès de l’autorité chargée de l’approbation des plans pendant le délai de mise à l’enquête. Toute personne
 qui n’a pas fait opposition est exclue de la suite de la procédure.
-
-22
 
 23
 
 24
+
 25
-
 26
-27
 
+27
 28
+
 29
+30
 
 6
 
@@ -372,10 +373,10 @@ réparation en nature doivent être déposées dans le même délai. Les opposit
 demandes déposées ultérieurement en vertu des art. 39 à 41 LEx doivent être adressées à l’autorité chargée de l’approbation des plans.
 3 Les communes font valoir leurs droits par voie d’opposition.
 
-Art. 16g30
+Art. 16g31
 La procédure d’élimination des divergences au sein de l’administration fédérale est
-régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration31.
-Art. 16h32
+régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration32.
+Art. 16h33
 1 Lorsqu’elle
 
 approuve les plans, l’autorité compétente statue également sur les
@@ -386,7 +387,7 @@ oppositions en matière d’expropriation.
 fédérales concernées, un accord a pu être trouvé, l’inspection approuve les plans.
 Dans le cas contraire, elle transmet le dossier à l’Office fédéral de l’énergie, qui
 poursuit l’instruction et statue.
-Art. 16i33
+Art. 16i34
 1 L’approbation des plans est caduque si la réalisation du projet de construction n’a
 
 pas commencé dans les trois ans qui suivent l’entrée en force de la décision.
@@ -394,19 +395,19 @@ pas commencé dans les trois ans qui suivent l’entrée en force de la décisio
 
 peut prolonger dans une juste mesure la durée de validité de sa décision. Toute prolongation est exclue si les conditions déterminantes de fait ou de droit ont changé
 sensiblement depuis l’entrée en force de la décision.
-Art. 1734
+Art. 1735
 1 La procédure simplifiée d’approbation des plans s’applique:
 
 a.
 
-30
-
 31
-32
 
+32
 33
 
 34
+
+35
 
 aux projets qui affectent un espace limité et ne concernent qu’un ensemble
 restreint et bien défini de personnes;
@@ -456,10 +457,10 @@ prononcer.
 4 Au demeurant, la procédure ordinaire est applicable. En cas de doute, cette dernière
 
 est appliquée.
-Art. 1835
+Art. 1836
 
 IV. Contrôle
-Art. 1936
+Art. 1937
 Art. 20
 1 La surveillance des installations électriques et de leur bon état d’entretien incombe
 
@@ -468,13 +469,13 @@ Art. 20
 
 fer doit pourvoir à la surveillance et à l’entretien de ces conduites; en conséquence,
 l’accès de ce domaine sera consenti pour lui et ses mandataires, moyennant avis préalable aux agents du chemin de fer.
-Art. 2137
+Art. 2138
 Le contrôle de l’exécution des prescriptions mentionnées à l’art. 3 est confié:
 1.
 
-35
 36
 37
+38
 
 8
 
@@ -496,19 +497,19 @@ des chemins de fer, ainsi que pour le croisement des chemins de fer électriques
 2.
 
 pour les autres installations à faible et à fort courant, y compris les machines
-électriques, à une inspection38 spéciale désignée par le Conseil fédéral.
+électriques, à une inspection39 spéciale désignée par le Conseil fédéral.
 
-Art. 2239
+Art. 2240
 Le Conseil fédéral peut substituer une inspection unique aux deux organes de contrôle prévus à l’art. 21.
-Art. 2340
+Art. 2341
 Un recours peut être formé devant le Tribunal administratif fédéral contre les décisions des autorités chargées de l’approbation des plans en vertu de l’art. 16 et contre
 celles des organes de contrôle désignés à l’art. 21.
-Art. 2441
+Art. 2442
 S’il y a désaccord entre les organes de contrôle désignés à l’art. 21, le département
 tranche.
 Art. 25
 Les entreprises d’installations à fort courant devront fournir à l’inspection les données techniques nécessaires à l’établissement d’une statistique uniforme.
-Art. 25a42
+Art. 25a43
 1 Les autorités chargées de l’exécution traitent les données personnelles nécessaires à
 
 l’application de la présente loi, y compris les données relatives aux poursuites pénales et administratives et aux sanctions visées aux art. 55 ss.
@@ -516,14 +517,14 @@ l’application de la présente loi, y compris les données relatives aux poursu
 
 échanges de données nécessaires à l’exécution uniforme de la présente loi.
 
-38
-
 39
 
 40
-41
 
+41
 42
+
+43
 
 Nouvelle expression selon le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
@@ -552,7 +553,7 @@ Le contrôle prévu au chapitre IV ne s’étend pas aux installations intérieu
 contre, le fournisseur d’énergie électrique sera tenu de justifier qu’elles sont contrôlées d’une autre façon. Il pourra être procédé à des inspections pour vérifier les
 mesures prises.
 
-V. Dispositions concernant la responsabilité43
+V. Dispositions concernant la responsabilité44
 Art. 27
 1 Lorsqu’une personne a été tuée ou blessée par l’exploitation d’une installation élec-
 
@@ -585,11 +586,11 @@ exploitant la subdivision où la cause du dommage s’est produite.
 Art. 29
 Les indemnités pour dommages provenant d’un incendie causé par l’exploitation
 d’une installation électrique sont réglées par les dispositions du code fédéral des
-obligations du 14 juin 188144.
-
-43
+obligations du 14 juin 188145.
 
 44
+
+45
 
 10
 
@@ -618,12 +619,12 @@ Art. 32
 1 L’entrepreneur exploitant une installation à fort ou à faible courant est tenu de
 
 dénoncer sans délai à l’autorité locale prévue à l’art. 4 de la loi fédérale du 23 mars
-187745 concernant le travail dans les fabriques, tout accident corporel de quelque
+187746 concernant le travail dans les fabriques, tout accident corporel de quelque
 gravité, ainsi que tout dommage important causé aux choses appartenant à des tiers.
 2 Cette autorité ouvre immédiatement une enquête officielle sur la cause et les con-
 
 séquences de tout accident important; dans les cas graves, elle peut se faire assister
-d’experts. Elle annonce l’accident au gouvernement cantonal, qui en avise le département.46
+d’experts. Elle annonce l’accident au gouvernement cantonal, qui en avise le département.47
 Art. 33
 L’exception de force majeure dans le sens de la loi ne pourra être invoquée lorsque le
 dommage causé aurait pu être prévenu par des ouvrages conformes aux prescriptions
@@ -636,8 +637,8 @@ personnes qu’ils emploient à l’exploitation de leurs installations.
 
 réservé aux entrepreneurs exploitant sous leur responsabilité des installations électriques.
 
-45
 46
+47
 
 [RO 3 224, 21 358. RS 8 3 art. 95 al. 1]. Quoique la législation fédérale actuelle n’ait pas
 repris les dispositions mentionnées, le présent article est toujours applicable.
@@ -660,7 +661,7 @@ lésée.
 Art. 36
 1 Le montant des indemnités est réglé suivant les dispositions du code fédéral des
 
-obligations du 14 juin 188147.
+obligations du 14 juin 188148.
 2 En cas de lésion corporelle, l’indemnité pour l’entretien ou le gain futur est fixée
 
 par le tribunal sous la forme d’un capital ou d’une rente annuelle.
@@ -673,7 +674,7 @@ dans l’année qui suit le jugement.
 Art. 37
 Les actions en dommages-intérêts sont prescrites dans les deux ans à partir du jour
 où le dommage a été causé. L’interruption de la prescription est réglée par le code
-fédéral des obligations du 14 juin 188148.
+fédéral des obligations du 14 juin 188149.
 Art. 38
 Dans toute action en indemnité de cette nature, le tribunal prononce sur les faits et
 sur le montant de l’indemnité, en appréciant librement l’ensemble de la cause, sans
@@ -682,8 +683,8 @@ Art. 39
 Sont sans valeur légale les règlements, publications ou conventions spéciales qui
 excluraient ou limiteraient d’avance la responsabilité telle qu’elle résulte des dispositions de la présente loi.
 
-47
 48
+49
 
 12
 
@@ -694,25 +695,25 @@ Installations électriques – LF
 
 734.0
 
-Art. 4049
+Art. 4050
 Art. 41
 Les dispositions du chapitre V touchant la responsabilité ne sont pas applicables aux
 installations intérieures.
 
 VI. Expropriation
-Art. 4250
-Art. 4351
+Art. 4251
+Art. 4352
 1 L’entreprise qui sollicite l’approbation des plans dispose du droit d’expropriation.
 2 Le département peut accorder ce droit aux preneurs d’énergie.
 
-Art. 4452
+Art. 4453
 Le droit d’expropriation peut être exercé le cas échéant pour la construction et la
 transformation d’installations de transport et de distribution d’énergie électrique et
 des installations à courant faible nécessaires à leur exploitation.
-Art. 4553
+Art. 4554
 1 Après clôture de la procédure d’approbation des plans, une procédure d’estimation
 
-est ouverte, au besoin, devant la commission d’estimation, conformément à la LEx54.
+est ouverte, au besoin, devant la commission d’estimation, conformément à la LEx55.
 Seules les prétentions qui ont été produites sont prises en considération.
 2 L’autorité chargée de l’approbation des plans transmet au président de la commis-
 
@@ -723,14 +724,14 @@ expropriés ainsi que les prétentions qui ont été produites.
 anticipé lorsque la décision d’approbation des plans est exécutoire. L’expropriant est
 présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession
 anticipée. Au surplus, l’art. 76 LEx est applicable.
-49
 50
 51
-
 52
-53
 
+53
 54
+
+55
 
 Abrogé [art. 128 de la LF du 13 juin 1911 sur l’assurance-maladie – RS 8 283].
 Abrogé par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des
@@ -750,15 +751,15 @@ RS 711
 
 Energie
 
-Art. 46 à 5055
-Art. 51 et 5256
-Art. 5357
-Art. 53bis 58
-Art. 5459
+Art. 46 à 5056
+Art. 51 et 5257
+Art. 5358
+Art. 53bis 59
+Art. 5460
 
 VII. Dispositions pénales
-Art. 5560
-1 Est puni d’une amende de 100 000 francs au plus, à moins que le code pénal61
+Art. 5561
+1 Est puni d’une amende de 100 000 francs au plus, à moins que le code pénal62
 prévoie une peine plus sévère, celui qui, intentionnellement:
 
 a.
@@ -776,20 +777,20 @@ pour cause de défectuosité dangereuse.
 3 Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux disposi-
 
 tions d’exécution qui soumettent certaines activités à autorisation.
-Art. 5662
+Art. 5663
 1 Celui qui, en dépit d’un avertissement et bien qu’il ait été menacé de la peine pré-
 
 vue au présent article, ne se conforme pas à une disposition de la présente loi ou
-55
 56
 57
 58
-
 59
-60
 
+60
 61
+
 62
+63
 
 14
 
@@ -817,40 +818,41 @@ d’une ordonnance d’exécution de cette loi ou à une décision officielle fo
 telle disposition sera puni d’une amende d’ordre de 5000 francs au plus.
 2 Le renvoi du contrevenant devant le juge pour infraction aux art. 285 ou 286 du
 
-code pénal suisse63 est réservé.
-Art. 5764
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif65 est applicable.
+code pénal suisse64 est réservé.
+Art. 5765
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif66 est applicable.
 
-L’Office fédéral de l’énergie66 est, sous réserve des al. 2 et 3, l’autorité administrative compétente pour poursuivre et juger.
+L’Office fédéral de l’énergie67 est, sous réserve des al. 2 et 3, l’autorité administrative compétente pour poursuivre et juger.
 2 Le département peut déléguer l’instruction uniquement ou l’instruction et le juge-
 
-ment à l’inspection.67
+ment à l’inspection.68
 3 La poursuite d’infractions visées aux art. 55 ou 56, commises dans le domaine
 soumis à l’autorité de surveillance des chemins de fer, lors de la construction ou de
 l’exploitation de chemins de fer ou d’autres moyens de transport concessionnés, est
 ouverte sur plainte de ladite autorité. La compétence en matière de poursuite pénale
-de même que la procédure sont réglées par art. 88, al. 4, de la loi fédérale sur les
-chemins de fer 68.
+de même que la procédure sont réglées par art. 88, al. 4, de la loi fédérale du 20
+décembre 1957 sur les chemins de fer 69.
 
-Art. 58 et 5969
-Art. 6070
+Art. 58 et 5970
+Art. 6071
 
 VIII. Dispositions finales
 Art. 61
-La loi fédérale du 26 juin 188971 concernant l’établissement de lignes télégraphiques
-et téléphoniques et l’art. 66 du code pénal fédéral du 4 février 185372 sont abrogés
+La loi fédérale du 26 juin 1889 concernant l’établissement de lignes télégraphiques
+et téléphoniques72 et l’art. 66 du code pénal fédéral du 4 février 185373 sont abrogés
 par l’entrée en vigueur de la présente loi.
-63
+
 64
 65
 66
 67
-
 68
+
 69
 70
 71
 72
+73
 
 RS 311.0
 Abrogé (art. 398 al. 2 let. e CP – RS 3 193). Nouvelle teneur selon le ch. 12 de l’annexe
@@ -874,11 +876,8 @@ ch. 3. RO 54 781 art. 398 al. 2 let. a].
 
 Energie
 
-Art. 62
-Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du
-17 juin 187473 concernant les votations populaires sur les lois et arrêtés fédéraux, de
-publier la présente loi et de fixer l’époque où elle entrera en vigueur.
-Art. 6374
+Art. 6274
+Art. 6375
 1 Les
 
 demandes d’approbation des plans en cours d’examen lors de l’entrée en
@@ -887,18 +886,19 @@ besoin mise en œuvre a posteriori.
 
 2 Les recours pendants sont régis par les anciennes règles de procédure.
 
-Date de l’entrée en vigueur: 1er février 190375
-Art. 19:17 octobre 190276
+Date de l’entrée en vigueur: 1er février 190376
+Art. 19:17 octobre 190277
 
-73
 74
-
 75
+
 76
+77
 
 16
 
-[RS 1 162; RO 1962 827 art. 11 al. 3, 1978 688 art. 89 let. b].
+Abrogé par le ch. II 30 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 Introduit par le ch. I 8 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
