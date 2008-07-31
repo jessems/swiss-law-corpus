@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.643"
 title: "Satzung für das Nachdiplomstudium Master of Business Administration der Universität St.Gallen (MBA HSG)"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/71020/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/71022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14066"
 format: "pdf"
 ---
@@ -53,16 +53,16 @@ Art. 4.6
 1
 Das MBA-Studium schliesst mit einem akademischen Diplom ab.
 2 Das Diplom erhält, wer:
-a) an allen zwölf Pflichtkursen teilgenommen hat;
+a) an allen neun Pflichtkursen teilgenommen hat;
 b) ein MBA-Projekt absolviert hat, das angenommen worden ist;
-c) an drei Wahlkursen und einem Integrationsseminar, wenn keine
-Integrationsseminare angeboten werden, an sechs Wahlkursen
-teilgenommen hat;
+c) an sechs Wahlkursen und einem Integrationsseminar oder, falls keine
+Integrationsseminare angeboten werden, neun Wahlkursen teilgenommen
+hat;
 d) die vorgeschriebene Mindestpunktzahl in den Studienleistungen erreicht
 hat.
 3
 Das Diplom berechtigt zur Führung des Titels «Master of Business
-Administration - University of St.Gallen (MBA HSG)».
+Administration - University of St.Gallen (MBA-HSG)».
 Art. 5.7
 1 Die Studienleistungen nach Art. 4 Abs. 2 können durch adäquate Leistungen
 im Rahmen eines Austausch-Terms an einer von der Universität St.Gallen
@@ -166,13 +166,14 @@ lic. iur. Martin Gehrer
 1 Von der Regierung genehmigt am 21. Oktober 2003; im Amtsblatt
 veröffentlicht am 3. November 2003, ABl 2003, 2446; in Vollzug ab
 22. Oktober 2003. Geändert durch Nachtrag vom 25. Juni 2007, nGS 42-113;
-II. Nachtrag vom 31. März 2008, nGS 43-93.
+II. Nachtrag vom 31. März 2008, nGS 43-93; III. Nachtrag vom 9. Juni 2008,
+nGS 43-114.
 2 sGS 217.11.
 3 Fassung gemäss Nachtrag.
 4 Ziff. 4.1 und Art. 4.2 der HSG-Richtlinien Weiterbildung vom 21. Mai
 2007.
 5 Fassung gemäss Nachtrag.
-6 Fassung gemäss Nachtrag.
+6 Fassung gemäss III. Nachtrag.
 7 Fassung gemäss II. Nachtrag.
 8 Fassung gemäss Nachtrag.
 9 sGS 217.11.
