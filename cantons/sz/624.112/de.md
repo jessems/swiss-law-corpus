@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.112"
 title: "Weisungen über die Notengebung und die Promotion an den Maturitätsschulen"
 lang: "de"
-version: "2001-10-25"
-source: "https://www.lexfind.ch/tolv/82414/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/82416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16717"
 format: "pdf-layout"
 ---
@@ -77,6 +77,7 @@ Eine Sprache, die als Schwerpunktfach gewählt wird, darf nicht bereits als Grun
   - - Chemie
   - - Biologie
   - - Anwendungen der Mathematik
+  - - Informatik
   - - Geschichte
   - - Geographie
   - - Philosophie
@@ -89,20 +90,19 @@ Eine Sprache, die als Schwerpunktfach gewählt wird, darf nicht bereits als Grun
 
 Das Ergänzungsfach darf nicht mit dem Schwerpunktfach identisch sein.
 
-- d) Obligatorisches Zusatzfach:
+- d) Obligatorische Zusatzfächer:
+  - - Wirtschaft und Recht
   - - Philosophie
 
-<sup>2</sup> Die Leistung der Matura-Arbeit wird in Form einer eigenen Fachnote benotet und bewertet. Diese Note wird gemäss Konzept der einzelnen Maturitätsschule entweder im zweiten Semester des dritten Ausbildungs- oder im ersten Semester des vierten Ausbildungsjahres ins Semesterzeugnis eingetragen und für die Promotion berücksichtigt.
+<sup>2</sup> Dazu kommt das obligatorische Fach Sport. Es wird benotet.
 
-<sup>3</sup> Dazu kommt das obligatorische Fach Sport. Es wird benotet.
-
-<sup>4</sup> Weitere von den Schulen verpflichtend eingeführte Fächer können benotet und bewertet werden.
+<sup>3</sup> Weitere von den Schulen verpflichtend eingeführte Fächer können benotet und bewertet werden.
 
 ###### § 5[^4] Definitive Promotion
 
 Für die definitive Promotion müssen folgende Bedingungen erfüllt sein:
 
-- a) Alle in § 4 Abs. 1, 2 (im entsprechenden Semester) und 4 aufgeführten Promotionsfächer werden einfach gewertet.
+- a) Alle in § 4 Abs. 1 und 3 aufgeführten Promotionsfächer werden einfach gewertet.
 - b) Die doppelte Summe aller Notenabweichungen von 4 nach unten darf nicht grösser sein als die Summe aller Notenabweichungen von 4 nach oben.
 - c) Es dürfen nicht mehr als drei Noten unter 4 vorhanden sein.
 
@@ -133,11 +133,11 @@ Für die definitive Promotion müssen folgende Bedingungen erfüllt sein:
 
 Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer angemessenen Zeit Orientierungszeugnisse auszustellen, die jedoch nicht ins Provisorium versetzen können.
 
-###### § 9 Befugnisse der Lehrerkonferenz
+###### § 9[^5] Befugnisse der Lehrpersonenkonferenz
 
-<sup>1</sup> Die Konferenz der Lehrer des betreffenden Schülers kann in besonderen Fällen zu dessen Gunsten von den Bestimmungen der §§ 6 und 7 dieser Weisungen abweichen. Solche Gründe sind u.a. Militärdienst, Gesundheitszustand, Anschluss-Schwierigkeiten beim Übertritt aus fremden Schulen.
+<sup>1</sup> Die Konferenz der Lehrpersonen des betreffenden Schülers kann in besonderen Fällen zu dessen Gunsten von den Bestimmungen der §§ 6 und 7 dieser Weisungen abweichen. Solche Gründe sind u. a. Gesundheitszustand und Anschluss-Schwierigkeiten beim Übertritt aus fremden Schulen.
 
-<sup>2</sup> Ist eine solche Konferenz der Lehrer aus organisatorischen Gründen nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
+<sup>2</sup> Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
 
 ###### § 10 Arbeits- und Sozialverhalten
 
@@ -151,25 +151,25 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 
 <sup>2</sup> Sie können innert 20 Tagen nach deren Zustellung nach den Vorschriften der Verwaltungsrechtspflege schriftlich und begründet beim Regierungsrat angefochten werden.
 
-###### § 12 Übergangsbestimmungen
+###### § 12[^6] Übergangsbestimmungen
 
-Diese Weisungen finden auf Schüler der Maturitäts- und Handelsmittelschulen, die vor dem Schuljahr 1998/99 eingetreten sind, keine Anwendung. Für sie gelten weiterhin die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980. Vorbehalten bleibt eine Rückversetzung wegen Nichtpromotion (gemäss § 7 Abs. 2 der Weisungen vom 13. Februar 1980) in eine tiefere Klasse, für die die neuen Weisungen Gültigkeit haben.
+<sup>1</sup> Diese Weisungen finden auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gelten die Weisungen in der Fassung vor der Änderung vom 14. Februar 2008.
+
+<sup>2</sup> Vorbehalten bleibt eine Rückversetzung wegen Nichtpromotion (gemäss § 6 Abs. 1, Bst. b, Abs. 2, 3 und 5) in eine tiefere Klasse, für die die neuen Weisungen Gültigkeit haben.
 
 ###### § 13 Inkraftsetzung
 
-<sup>1</sup> Diese Weisungen treten auf den 1. August 1998 in Kraft.[^5]
+<sup>1</sup> Diese Weisungen treten auf den 1. August 1998 in Kraft.[^7]
 
 <sup>2</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^6] werden auf Ende Schuljahr 2000/01 aufgehoben.
+<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^8] werden auf Ende Schuljahr 2000/01 aufgehoben.
 
-## Übergangsbestimmung zu den Änderungen vom 6. Dezember 1995 und 18. September 1996
-
-Die Änderungen vom 6. Dezember 1995 und 18. September 1996 finden auf Schüler der Handelsmittelschule, die vor dem Schuljahr 1996/97 eingetreten sind, keine Anwendung.
-
-[^1]: Abl 1997 1637, mit Änderungen vom 25. Mai 2000 (Abl 2000 959) und 25. Oktober 2001 (Abl 2001 1836).
+[^1]: GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20-164) und vom 14. Februar 2008 (GS 22-12).
 [^2]: SRSZ 623.110.
-[^3]: Abs. 1 Bst. b in der Fassung vom und Abs. 2 neu eingefügt am 25. Mai 2000; die bisherigen Abs. 2 und 3 werden neu zu Abs. 3 und 4.
-[^4]: Fassung vom 25. Oktober 2001.
-[^5]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort in Kraft getreten.
-[^6]: GS 17-211.
+[^3]: Abs. 1 Bst. b in der Fassung vom 25. Mai 2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^4]: Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
+[^5]: Fassung vom 14. Februar 2008.
+[^6]: Fassung vom 14. Februar 2008 (Abs. 2 neu).
+[^7]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272) in Kraft getreten.
+[^8]: GS 17-211.
