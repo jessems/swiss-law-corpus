@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "70"
 title: "Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/61186/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/61188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11570"
 format: "pdf"
 ---
@@ -22,38 +22,33 @@ beschliesst:
 
 Grundentschädigung und Sitzungsgelder für die Teilnahme an Rats- und sonstigen Sitzungen
 
-Die Mitglieder des Grossen Rates erhalten eine jährliche Grundentschädigung von 4000 Franken. Sie wird
-jährlich an die lineare Entwicklung der Löhne des Staatspersonals angepasst.
-1
+1 Die Mitglieder des Kantonsrates 3 erhalten eine jährliche Grundentschädigung von 4000 Franken. Sie wird
 
-Für die Teilnahme an den Ratssitzungen sowie an den Sitzungen der Geschäftsleitung, des Büros, der
+jährlich an die lineare Entwicklung der Löhne des Staatspersonals angepasst.
+
+2 Für die Teilnahme an den Ratssitzungen sowie an den Sitzungen der Geschäftsleitung, des Büros, der
+
 Kommissionen und der Fraktionen wird den Ratsmitgliedern ein Sitzungsgeld von 100 Franken pro Halbtag
 ausgerichtet. Die Teilnahme an einer zusätzlichen Abendsitzung wird mit 50 Franken entschädigt.
-2
-
 §2
-1
 
 Zulagen für Rats-, Fraktions- und Kommissionspräsidentinnen und -präsidenten
 
-Die Präsidentin oder der Präsident des Grossen Rates erhält die doppelte Grundentschädigung.
+1 Die Präsidentin oder der Präsident des Kantonsrates erhält die doppelte Grundentschädigung.
 
-Die Präsidentinnen und Präsidenten der Fraktionen und Kommissionen erhalten die anderthalbfache
+2 Die Präsidentinnen und Präsidenten der Fraktionen und Kommissionen erhalten die anderthalbfache
+
 Grundentschädigung.
-2
-
 §3
 
 Reisespesenvergütung
 
-Die Ratsmitglieder erhalten pro Sitzungstag eine Reisespesenvergütung von 65 Rappen pro Kilometer für
+1 Die Ratsmitglieder erhalten pro Sitzungstag eine Reisespesenvergütung von 65 Rappen pro Kilometer für
+
 die Fahrt vom Wohnort nach Luzern und zurück, unabhängig davon, wo die Sitzung stattfindet. Massgebend
 für die Kilometerberechnung ist der amtliche Distanzanzeiger.
-1
 
-2
-
-Die Reisespesenvergütung beträgt mindestens 25 Franken pro Sitzungstag.
+2 Die Reisespesenvergütung beträgt mindestens 25 Franken pro Sitzungstag.
 
 §4
 
@@ -67,7 +62,8 @@ Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten e
 Aufhebung eines Erlasses
 
 Der Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom
-14. Juni 1999 3 wird aufgehoben.
+14. Juni 1999 4 wird aufgehoben.
+
 §6
 
 Inkrafttreten
@@ -83,4 +79,6 @@ Der Staatsschreiber: Viktor Baumeler
 * K 2004 241 und G 2004 24
 1 SRL Nr. 30
 2 Erscheint in den Verhandlungen des Grossen Rates 2004.
-3 G 1999 252 (SRL Nr. 70)
+3 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 2 die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
+4 G 1999 252 (SRL Nr. 70)
