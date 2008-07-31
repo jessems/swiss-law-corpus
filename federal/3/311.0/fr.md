@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20080601-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 311.0
 
 Code pénal suisse
-du 21 décembre 1937 (Etat le 1er juin 2008)
+du 21 décembre 1937 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64bis de la constitution1, 2
@@ -1304,10 +1304,28 @@ l’auteur a commis une infraction au sens de l’art. 64, al. 1,
 l’expertise doit être réalisée par un expert qui n’a pas traité l’auteur ni
 ne s’en est occupé d’une quelconque manière.
 
+4bis Si l’internement à vie au sens de l’art. 64, al. 1bis, est envisagé, le
+
+juge prend sa décision en se fondant sur les expertises réalisées par au
+moins deux experts indépendants l’un de l’autre et expérimentés qui
+n’ont pas traité l’auteur ni ne s’en sont occupés d’une quelconque
+manière.23
 5 En règle générale, le juge n’ordonne une mesure que si un établisse-
 
 ment approprié est à disposition.
 6 Une mesure dont les conditions ne sont plus remplies doit être levée.
+
+23
+
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+
+19
+
+311.0
+
+Code pénal suisse
 
 Art. 56a
 Concours entre
@@ -1321,19 +1339,13 @@ moins graves.
 2 Si plusieurs mesures s’avèrent nécessaires, le juge peut les ordonner
 
 conjointement.
-
-19
-
-311.0
-
-Code pénal suisse
-
 Art. 57
 Rapport entre
 les mesures et
 les peines
 
 1 Si les conditions sont remplies aussi bien pour le prononcé d’une
+
 peine que pour celui d’une mesure, le juge ordonne les deux sanctions.
 2 L’exécution d’une des mesures prévues aux art. 59 à 61 prime une
 
@@ -1376,24 +1388,20 @@ trique approprié ou dans un établissement d’exécution des mesures.
 3 Le traitement s’effectue dans un établissement fermé tant qu’il y a
 
 lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles
-infractions. Il peut aussi être effectué dans un établissement pénitentiaire au sens de l’art. 76, al. 2, dans la mesure où le traitement thérapeutique nécessaire est assuré par du personnel qualifié.23
-4 La privation de liberté entraînée par le traitement institutionnel ne
-
-peut en règle générale excéder cinq ans. Si les conditions d’une libération conditionnelle ne sont pas réunies après cinq ans et qu’il est à
-prévoir que le maintien de la mesure détournera l’auteur de nouveaux
-crimes ou de nouveaux délits en relation avec son trouble mental, le
-23
+infractions. Il peut aussi être effectué dans un établissement péniten-
 
 20
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
 
 311.0
 
 Code pénal suisse
 
+tiaire au sens de l’art. 76, al. 2, dans la mesure où le traitement thérapeutique nécessaire est assuré par du personnel qualifié.24
+4 La privation de liberté entraînée par le traitement institutionnel ne
+
+peut en règle générale excéder cinq ans. Si les conditions d’une libération conditionnelle ne sont pas réunies après cinq ans et qu’il est à
+prévoir que le maintien de la mesure détournera l’auteur de nouveaux
+crimes ou de nouveaux délits en relation avec son trouble mental, le
 juge peut, à la requête de l’autorité d’exécution, ordonner la prolongation de la mesure de cinq ans au plus à chaque fois.
 Art. 60
 Traitement
@@ -1438,8 +1446,20 @@ juge peut ordonner son placement dans un établissement pour jeunes
 adultes aux conditions suivantes:
 a.
 
+24
+
 l’auteur a commis un crime ou un délit en relation avec ces
 troubles;
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+
+21
+
+311.0
+
+Code pénal suisse
 
 b.
 
@@ -1455,13 +1475,6 @@ autres établissements prévus par le présent code.
 
 responsable et sans commettre d’infractions. Il doit notamment lui
 permettre d’acquérir une formation ou un perfectionnement.
-
-21
-
-311.0
-
-Code pénal suisse
-
 4 La privation de liberté entraînée par l’exécution de la mesure ne peut
 
 excéder quatre ans. En cas de réintégration à la suite de la libération
@@ -1511,22 +1524,21 @@ mesures prévues aux art. 60 et 61 ne peut excéder six ans au total.
 
 d’épreuve peut être prolongé autant de fois qu’il le faut pour prévenir
 d’autres infractions de même genre.
+22
+
+311.0
+
+Code pénal suisse
+
 Art. 62a
 Echec de la mise
 à l’épreuve
-
-22
 
 1 Si, durant le délai d’épreuve, la personne libérée conditionnellement
 
 commet une infraction dénotant la persistance du danger que la
 mesure devait écarter, le juge qui connaît de la nouvelle infraction
 peut, après avoir entendu l’autorité d’exécution:
-
-311.0
-
-Code pénal suisse
-
 a.
 
 ordonner la réintégration;
@@ -1591,17 +1603,16 @@ elle a subi la mise à l’épreuve avec succès.
 2 L’auteur est libéré définitivement lorsque la durée maximale prévue
 
 aux art. 60 et 61 est atteinte et si les conditions de la libération conditionnelle sont réunies.
-3 Si la durée de la privation de liberté entraînée par la mesure est infé-
-
-rieure à celle de la peine privative de liberté suspendue, le reste de la
-peine n’est plus exécuté.
-
 23
 
 311.0
 
 Code pénal suisse
 
+3 Si la durée de la privation de liberté entraînée par la mesure est infé-
+
+rieure à celle de la peine privative de liberté suspendue, le reste de la
+peine n’est plus exécuté.
 Art. 62c
 Levée de la
 mesure
@@ -1659,6 +1670,13 @@ mesure peut être levée et, si tel est le cas, quand elle peut l’être. Elle
 prend une décision à ce sujet au moins une fois par an. Au préalable,
 elle entend l’auteur et demande un rapport à la direction de
 l’établissement chargé de l’exécution de la mesure.
+
+24
+
+311.0
+
+Code pénal suisse
+
 2 Si l’auteur a commis une infraction prévue à l’art. 64, al. 1, l’autorité
 
 compétente prend une décision sur la base d’une expertise indépendante, après avoir entendu une commission composée de représentants
@@ -1666,12 +1684,6 @@ des autorités de poursuite pénale, des autorités d’exécution et des
 milieux de la psychiatrie. L’expert et les représentants des milieux de
 la psychiatrie ne doivent ni avoir traité l’auteur ni s’être occupés de lui
 d’une quelconque manière.
-24
-
-311.0
-
-Code pénal suisse
-
 Art. 63
 3. Traitement
 ambulatoire.
@@ -1729,6 +1741,12 @@ b.
 
 si sa poursuite paraît vouée à l’échec;
 
+25
+
+311.0
+
+Code pénal suisse
+
 c.
 
 à l’expiration de la durée légale maximale du traitement des
@@ -1740,12 +1758,6 @@ dénotant que ce traitement ne peut vraisemblablement pas écarter le
 danger qu’il commette de nouvelles infractions en relation avec son
 état, le juge qui connaît de la nouvelle infraction ordonne l’arrêt du
 traitement resté sans résultat.
-25
-
-311.0
-
-Code pénal suisse
-
 4 L’art. 95, al. 3 à 5, est applicable si l’auteur se soustrait à l’assistance
 
 de probation ou viole les règles de conduite.
@@ -1784,7 +1796,7 @@ Art. 64
 Conditions et
 exécution
 
-24
+25
 
 26
 
@@ -1794,7 +1806,16 @@ meurtre, une lésion corporelle grave, un viol, un brigandage, une prise
 d’otage, un incendie, une mise en danger de la vie d’autrui, ou une
 autre infraction passible d’une peine privative de liberté maximale de
 cinq ans au moins, par laquelle il a porté ou voulu porter gravement
-atteinte à l’intégrité physique, psychique ou sexuelle d’autrui et si:24
+atteinte à l’intégrité physique, psychique ou sexuelle d’autrui et si:25
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+
+311.0
+
+Code pénal suisse
+
 a.
 
 en raison des caractéristiques de la personnalité de l’auteur,
@@ -1809,25 +1830,65 @@ relation avec l’infraction, il est sérieusement à craindre que
 l’auteur ne commette d’autres infractions du même genre et
 que la mesure prévue à l’art. 59 semble vouée à l’échec.
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
+1bis Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage,
+une contrainte sexuelle, une séquestration, un enlèvement ou une prise
+d’otage, s’il s’est livré à la traite d’êtres humains, a participé à un
+génocide ou a commis une infraction contre le droit des gens en cas de
+conflit armé au sens des art. 108 à 113 du code pénal militaire du
+21 mars 200326 et que les conditions suivantes sont remplies:
 
-Code pénal suisse
+a.
 
-311.0
+en commettant le crime, l’auteur a porté ou voulu porter une
+atteinte particulièrement grave à l’intégrité physique, psychique ou sexuelle d’autrui;
+
+b.
+
+il est hautement probable que l’auteur commette à nouveau un
+de ces crimes;
+
+c.
+
+l’auteur est qualifié de durablement non amendable, dans la
+mesure où la thérapie semble, à longue échéance, vouée à
+l’échec.27
 
 2 L’exécution d’une peine privative de liberté précède l’internement.
 
 Les dispositions relatives à la libération conditionnelle de la peine
-privative de liberté (art. 86 à 88) ne sont pas applicables.25
+privative de liberté (art. 86 à 88) ne sont pas applicables.28
 3 Si, pendant l’exécution de la peine privative de liberté, il est à pré-
 
 voir que l’auteur se conduira correctement en liberté, le juge fixe la
 libération conditionnelle de la peine privative de liberté au plus tôt au
 jour où l’auteur a exécuté deux tiers de sa peine privative de liberté ou
 quinze ans en cas de condamnation à vie. Le juge qui a prononcé
-l’internement est compétent. Au demeurant, l’art. 64a est applicable.26
+l’internement est compétent. Au demeurant, l’art. 64a est applicable.29
+
+26
+27
+
+28
+
+29
+
+RS 321.0
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+
+27
+
+311.0
+
+Code pénal suisse
+
 4 L’internement
 
 est exécuté dans un établissement d’exécution des
@@ -1839,12 +1900,12 @@ Art. 64a
 Levée et
 libération
 
-1 L’auteur est libéré conditionnellement dès qu’il est à prévoir qu’il se
+1 L’auteur est libéré conditionnellement de l’internement au sens de
 
-conduira correctement en liberté. Le délai d’épreuve est de deux à cinq
-ans. Une assistance de probation peut être ordonnée et des règles de
-conduite peuvent lui être imposées pour la durée de la mise à
-l’épreuve.
+l’art. 64, al. 1, dès qu’il est à prévoir qu’il se conduira correctement en
+liberté.30 Le délai d’épreuve est de deux à cinq ans. Une assistance de
+probation peut être ordonnée et des règles de conduite peuvent lui être
+imposées pour la durée de la mise à l’épreuve.
 2 Si, à l’expiration du délai d’épreuve, la poursuite de l’assistance de
 
 probation ou des règles de conduite paraît nécessaire pour prévenir
@@ -1863,27 +1924,15 @@ conduite.
 5 La personne libérée conditionnellement est libérée définitivement si
 
 elle a subi la mise à l’épreuve avec succès.
-
-25
-
-26
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
-
-27
-
-311.0
-
-Code pénal suisse
-
-Art. 64b27
+Art. 64b31
 Examen de la
 libération
+
+30
+
+31
+
+28
 
 1 L’autorité compétente examine, d’office ou sur demande:
 
@@ -1899,6 +1948,17 @@ au moins une fois tous les deux ans et pour la première fois
 avant le début de l’internement, si les conditions d’un traitement thérapeutique institutionnel sont réunies et qu’une
 demande en ce sens doit être faite auprès du juge compétent
 (art. 65, al. 1).
+
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+
+311.0
+
+Code pénal suisse
 
 2 Elle prend la décision selon l’al. 1 en se fondant sur:
 
@@ -1918,16 +1978,72 @@ d.
 
 l’audition de l’auteur.
 
+Art. 64c32
+Examen de la
+libération de
+l’internement à
+vie et libération
+conditionnelle
+
+1 En cas d’internement à vie au sens de l’art. 64, al. 1bis, l’autorité
+compétente examine, d’office ou sur demande, si de nouvelles
+connaissances scientifiques pourraient permettre de traiter l’auteur de
+manière qu’il ne représente plus de danger pour la collectivité. Elle
+prend sa décision en se fondant sur le rapport de la commission fédérale chargée de juger les possibilités de traiter les personnes internées
+à vie.
+2 Si l’autorité compétente conclut que l’auteur peut être traité, elle lui
+
+propose un traitement. Celui-ci a lieu dans un établissement fermé.
+Les dispositions sur l’exécution de l’internement à vie sont applicables
+jusqu’à la levée de la mesure d’internement à vie au sens de l’al. 3.
+3 Lorsque le traitement a permis de diminuer notablement la dangero-
+
+sité de l’auteur et peut être encore réduite au point qu’il ne présente
+plus de danger pour la collectivité, le juge lève l’internement à vie et
+ordonne une mesure thérapeutique institutionnelle au sens des art. 59
+à 61 dans un établissement fermé.
+4 Le
+
+juge peut libérer conditionnellement de l’internement à vie
+l’auteur, qui, à cause de son âge, d’une maladie grave ou pour une
+autre raison, ne représente plus de danger pour la collectivité. La
+libération conditionnelle est régie par l’art. 64a.
+
+5 Le juge qui a ordonné l’internement à vie est compétent pour la levée
+
+de l’internement à vie et pour la libération conditionnelle. Il prend sa
+décision en se fondant sur les expertises réalisées par au moins deux
+experts indépendants l’un de l’autre et expérimentés qui n’ont pas
+traité l’auteur ni ne s’en sont occupés d’une quelconque manière.
+6 Les al. 1 et 2 sont également applicables pendant l’exécution de la
+
+peine privative de liberté qui précède l’internement à vie. La levée de
+l’internement à vie en vertu de l’al. 3 a lieu au plus tôt lorsque l’auteur
+a purgé deux tiers de sa peine ou 15 ans de la peine en cas de condamnation à vie.
+
+32
+
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+
+29
+
+311.0
+
+Code pénal suisse
+
 Art. 65
 5. Changement
 de sanction
 
 1 Si, avant ou pendant l’exécution d’une peine privative de liberté ou
 
-d’un internement, le condamné réunit les conditions d’une mesure thérapeutique institutionnelle prévues aux art. 59 à 61, le juge peut
-ordonner cette mesure ultérieurement. Le juge compétent est celui qui
-a prononcé la peine ou ordonné l’internement. L’exécution du solde de
-la peine est suspendue.
+d’un internement au sens de l’art. 64, al. 1, le condamné réunit les
+conditions d’une mesure thérapeutique institutionnelle prévues aux art.
+59 à 61, le juge peut ordonner cette mesure ultérieurement.33 Le juge
+compétent est celui qui a prononcé la peine ou ordonné l’internement.
+L’exécution du solde de la peine est suspendue.
 2 Si, pendant l’exécution de la peine privative de liberté, des faits ou
 
 des moyens de preuve nouveaux permettent d’établir qu’un condamné
@@ -1935,24 +2051,7 @@ remplit les conditions de l’internement et que ces conditions étaient
 déjà remplies au moment du jugement sans que le juge ait pu en avoir
 connaissance, le juge peut ordonner l’internement ultérieurement. La
 compétence et la procédure sont déterminées par les règles sur la
-révision.28
-
-27
-
-28
-
-28
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
-Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
-casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
-
-311.0
-
-Code pénal suisse
+révision.34
 
 Section 2
 
@@ -1981,11 +2080,29 @@ Art. 67
 d’exercer une
 profession
 
+33
+
+34
+
+30
+
 1 Si l’auteur a commis un crime ou un délit dans l’exercice d’une pro-
 
 fession, d’une industrie ou d’un commerce et qu’il a été condamné
 pour cette infraction à une peine privative de liberté de plus de six
 mois ou à une peine pécuniaire de plus de 180 jours-amende, le juge
+
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
+casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+
+Code pénal suisse
+
+311.0
+
 peut lui interdire totalement ou partiellement l’exercice de cette activité ou d’activités comparables pour une durée de six mois à cinq ans
 s’il y a lieu de craindre de nouveaux abus.
 2 L’interdiction d’exercer une profession défend à l’auteur d’exercer
@@ -2003,13 +2120,6 @@ Exécution
 jugement qui la prononce entre en force. La durée de l’exécution
 d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 59 à 61 et 64) n’est pas imputée sur celle de
 l’interdiction.
-
-29
-
-311.0
-
-Code pénal suisse
-
 2 Si l’auteur n’a pas subi la mise à l’épreuve avec succès et si la peine
 
 prononcée avec sursis est exécutée ou que la réintégration dans une
@@ -2038,12 +2148,18 @@ mesure prévue aux art. 59 à 64 le retrait du permis d’élève conducteur
 ou du permis de conduire pour une durée d’un mois à cinq ans s’il y a
 lieu de craindre de nouveaux abus.
 
+31
+
+311.0
+
+Code pénal suisse
+
+Art. 68
 4. Publication du
 jugement
 
 1 Si l’intérêt public, l’intérêt du lésé ou l’intérêt de la personne habili-
 
-Art. 68
 tée à porter plainte l’exigent, le juge ordonne la publication du jugement aux frais du condamné.
 2 Si l’intérêt public, l’intérêt de l’accusé acquitté ou l’intérêt de la per-
 
@@ -2060,19 +2176,12 @@ a. Confiscation
 d’objets
 dangereux
 
-30
-
 1 Alors même qu’aucune personne déterminée n’est punissable, le juge
 
 prononce la confiscation des objets qui ont servi ou devaient servir à
 commettre une infraction ou qui sont le produit d’une infraction, si ces
 objets compromettent la sécurité des personnes, la morale ou l’ordre
 public.
-
-Code pénal suisse
-
-311.0
-
 2 Le juge peut ordonner que les objets confisqués soient mis hors
 
 d’usage ou détruits.
@@ -2103,6 +2212,13 @@ tions de lésés ou de tiers s’éteignent cinq ans après cet avis.
 
 déterminé avec précision ou si cette détermination requiert des
 moyens disproportionnés, le juge peut procéder à une estimation.
+
+32
+
+311.0
+
+Code pénal suisse
+
 Art. 71
 Créance
 compensatrice
@@ -2133,13 +2249,8 @@ criminelle
 Le juge prononce la confiscation de toutes les valeurs patrimoniales
 sur lesquelles une organisation criminelle exerce un pouvoir de disposition. Les valeurs appartenant à une personne qui a participé ou
 apporté son soutien à une organisation criminelle (art. 260ter) sont présumées soumises, jusqu’à preuve du contraire, au pouvoir de disposition de l’organisation.
-31
-
-311.0
-
-Code pénal suisse
-
 Art. 73
+
 6. Allocation
 au lésé
 
@@ -2175,6 +2286,12 @@ part correspondante de sa créance.
 il n’est pas possible d’ordonner cette allocation dans le jugement
 pénal.
 
+33
+
+311.0
+
+Code pénal suisse
+
 Titre 4
 Exécution des peines privatives de liberté et des mesures
 entraînant une privation de liberté
@@ -2203,13 +2320,6 @@ du personnel et des codétenus.
 
 noncée, l’auteur peut être autorisé à en commencer l’exécution de
 manière anticipée.
-
-32
-
-311.0
-
-Code pénal suisse
-
 3 Le règlement de l’établissement prévoit qu’un plan d’exécution est
 
 établi avec le détenu. Le plan porte notamment sur l’assistance offerte,
@@ -2226,6 +2336,9 @@ sexe, doivent être pris en considération.
 qu’il apparaît ultérieurement qu’il existait contre lui, à sa libération, un
 jugement exécutoire prononçant une peine privative de liberté, il y a
 lieu de renoncer à lui faire exécuter cette peine:
+
+34
+
 a.
 
 si, pour une raison imputable à l’autorité d’exécution, cette
@@ -2241,7 +2354,11 @@ c.
 si l’exécution de ce jugement risque de mettre en cause sa
 réinsertion.
 
-Art. 75a29
+311.0
+
+Code pénal suisse
+
+Art. 75a35
 Mesures particulières de sécurité
 
 1 La commission visée à l’art. 62d, al. 2, apprécie, lorsqu’il est ques-
@@ -2269,18 +2386,6 @@ ainsi que la libération conditionnelle.
 a lieu de craindre que le détenu ne s’enfuie et ne commette une autre
 infraction par laquelle il porterait gravement atteinte à l’intégrité
 physique, psychique ou sexuelle d’autrui.
-29
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
-
-33
-
-311.0
-
-Code pénal suisse
-
 Art. 76
 Lieu de
 l’exécution des
@@ -2315,6 +2420,18 @@ ne commette de nouvelles infractions.
 
 et passe ses heures de loisirs et de repos dans l’établissement. Le passage au travail externe intervient en principe après un séjour d’une
 durée appropriée dans un établissement ouvert ou dans la section
+35
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+
+35
+
+311.0
+
+Code pénal suisse
+
 ouverte d’un établissement fermé. Les travaux ménagers et la garde
 des enfants sont considérés comme travail externe.
 3 Si le détenu donne satisfaction dans le travail externe, l’exécution de
@@ -2338,14 +2455,8 @@ La détention cellulaire sous la forme de l’isolement ininterrompu
 d’avec les autres détenus ne peut être ordonnée que:
 a.
 
-34
-
 pour une période d’une semaine au plus au début de la peine et
 pour en préparer l’exécution;
-
-311.0
-
-Code pénal suisse
 
 b.
 
@@ -2375,6 +2486,13 @@ jours de repos ou de vacances du détenu.
 
 être exécutées dans la section spéciale d’un établissement de détention
 avant jugement.
+
+36
+
+311.0
+
+Code pénal suisse
+
 Art. 80
 Formes
 d’exécution
@@ -2420,17 +2538,11 @@ perfectionnement
 Le détenu doit, autant que possible, pouvoir acquérir une formation et
 un perfectionnement correspondant à ses capacités.
 
-35
-
-311.0
-
-Code pénal suisse
-
-Art. 83
 Rémunération
 
 1 Le détenu reçoit pour son travail une rémunération en rapport avec
 
+Art. 83
 ses prestations et adaptée aux circonstances.
 2 Pendant l’exécution de la peine, le détenu ne peut disposer librement
 
@@ -2449,6 +2561,13 @@ monde extérieur
 1 Le détenu a le droit de recevoir des visites et d’entretenir des rela-
 
 tions avec le monde extérieur. Les relations avec les amis et les proches doivent être favorisées.
+
+37
+
+311.0
+
+Code pénal suisse
+
 2 Les relations peuvent être surveillées; elles peuvent être limitées ou
 
 interdites pour des raisons d’ordre et de sécurité de l’établissement. Le
@@ -2473,20 +2592,13 @@ préparer sa libération ou pour des motifs particuliers, pour autant que
 son comportement pendant l’exécution de la peine ne s’y oppose pas
 et qu’il n’y ait pas lieu de craindre qu’il ne s’enfuie ou ne commette
 d’autres infractions.
+6bis Aucun congé ou autre allégement dans l’exécution n’est accordé
+aux personnes internées à vie pendant l’exécution de la peine qui
+précède l’internement.36
 7 Sont réservés l’art. 36 de la Convention de Vienne du 24 avril 1963
 
-sur les relations consulaires30 et les autres règles du droit international
+sur les relations consulaires37 et les autres règles du droit international
 public liant la Suisse en matière de visite et de correspondance.
-30
-
-36
-
-RS 0.191.02
-
-Code pénal suisse
-
-311.0
-
 Art. 85
 Contrôles et
 inspections
@@ -2501,6 +2613,22 @@ Celle-ci doit être exécutée par une personne du même sexe. Si elle
 implique un déshabillage, elle se fera en l’absence d’autres détenus.
 L’examen de l’intérieur du corps doit être effectué par un médecin ou
 un autre membre du personnel médical.
+
+36
+
+37
+
+38
+
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+RS 0.191.02
+
+Code pénal suisse
+
+311.0
+
 Art. 86
 Libération
 conditionnelle.
@@ -2545,15 +2673,16 @@ de liberté qui avait été infligée en raison d’une infraction visée à
 l’art. 64, al. 1, et qu’à expiration du délai d’épreuve, il paraisse nécessaire de prolonger l’assistance de probation ou les règles de conduite
 pour prévenir de nouvelles infractions du même genre, le juge peut, à
 la requête de l’autorité d’exécution, prolonger l’assistance de probation ou les règles de conduite de un à cinq ans à chaque fois, ou
-37
+ordonner de nouvelles règles de conduite pour cette période. Dans ce
+cas, la réintégration dans l’exécution de la peine selon l’art. 95, al. 5,
+n’est pas possible.
+
+39
 
 311.0
 
 Code pénal suisse
 
-ordonner de nouvelles règles de conduite pour cette période. Dans ce
-cas, la réintégration dans l’exécution de la peine selon l’art. 95, al. 5,
-n’est pas possible.
 Art. 88
 c. Succès de la
 mise à l’épreuve
@@ -2599,17 +2728,12 @@ Art. 90
 3. Exécution des
 mesures
 
-38
+40
 
 1 La personne exécutant une mesure prévue aux art. 59 à 61 ne peut
 
 être soumise à l’isolement ininterrompu d’avec les autres personnes
 que:
-
-311.0
-
-Code pénal suisse
-
 a.
 
 à titre de mesure thérapeutique provisoire;
@@ -2622,6 +2746,10 @@ c.
 
 à titre de sanction disciplinaire.
 
+311.0
+
+Code pénal suisse
+
 2 Au début de l’exécution de la mesure, un plan est établi avec la per-
 
 sonne concernée ou avec son représentant légal. Ce plan porte notamment sur le traitement du trouble mental, de la dépendance ou du trouble du développement de la personnalité et sur les moyens d’éviter la
@@ -2630,7 +2758,7 @@ mise en danger de tiers.
 sous la forme du travail et du logement externes si l’on peut raisonnablement supposer qu’elles contribueront ainsi de manière décisive à
 atteindre le but poursuivi et qu’il n’y a pas lieu de craindre que la
 personne placée ne s’enfuie ou ne commette d’autres infractions.
-L’art. 77a, al. 2 et 3, est applicable par analogie.31
+L’art. 77a, al. 2 et 3, est applicable par analogie.38
 3 Si la personne concernée est apte au travail, elle doit être incitée à
 
 travailler pour autant que le traitement institutionnel ou les soins le
@@ -2638,7 +2766,10 @@ requièrent ou le permettent. Dans ce cas, les art. 81 à 83 sont applicables pa
 4 L’art. 84 est applicable par analogie aux relations de la personne
 concernée avec le monde extérieur, pour autant que les exigences du
 traitement institutionnel n’entraînent pas de restrictions complémentaires.
-4bis L’art. 75a est applicable par analogie au placement dans un établissement ouvert et à l’octroi d’allégements dans l’exécution.32
+4bis L’art. 75a est applicable par analogie au placement dans un établissement ouvert et à l’octroi d’allégements dans l’exécution.39
+4ter Aucun congé ou autre allégement dans l’exécution n’est accordé
+
+durant l’internement à vie.40
 5 L’art. 85 sur les contrôles et les inspections est applicable par analo-
 
 gie.
@@ -2654,9 +2785,11 @@ nent de manière fautive aux prescriptions ou au plan d’exécution
 encourent des sanctions disciplinaires.
 2 Les sanctions disciplinaires sont:
 
-31
+38
 
-32
+39
+
+40
 
 a.
 
@@ -2672,15 +2805,18 @@ FF 2005 4425).
 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
 casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
 FF 2005 4425).
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
 
-39
+41
 
 311.0
 
 Code pénal suisse
 
-c.33 l’amende;
-d.34 les arrêts, en tant que restriction supplémentaire de la liberté.
+c.41 l’amende;
+d.42 les arrêts, en tant que restriction supplémentaire de la liberté.
 3 Les
 
 cantons édictent des dispositions disciplinaires en matière
@@ -2724,11 +2860,11 @@ Art. 94
 Règles de
 conduite
 
-33
+41
 
-34
+42
 
-40
+42
 
 Les règles de conduite que le juge ou l’autorité d’exécution peuvent
 imposer au condamné pour la durée du délai d’épreuve portent en particulier sur son activité professionnelle, son lieu de séjour, la conduite
@@ -2816,18 +2952,18 @@ c.
 
 par sept ans si elle est passible d’une autre peine.
 
-2 En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des
-
-mineurs dépendants (art. 188), et en cas d’infractions au sens des
-art. 111, 113, 122, 182, 189 à 191 et 195 dirigées contre un enfant de
-41
+43
 
 311.0
 
 Code pénal suisse
 
+2 En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des
+
+mineurs dépendants (art. 188), et en cas d’infractions au sens des
+art. 111, 113, 122, 182, 189 à 191 et 195 dirigées contre un enfant de
 moins de 16 ans, la prescription de l’action pénale court en tout cas
-jusqu’au jour où la victime a 25 ans.35
+jusqu’au jour où la victime a 25 ans.43
 3 La prescription ne court plus si, avant son échéance, un jugement de
 
 première instance a été rendu.
@@ -2836,8 +2972,8 @@ première instance a été rendu.
 des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas
 d’infractions au sens des art. 111 à 113, 122, 182, 189 à 191 et 195
 dirigées contre un enfant de moins de 16 ans commis avant l’entrée en
-vigueur de la modification du 5 octobre 200136 est fixée selon les al. 1
-à 3 si elle n’est pas encore échue à cette date.37
+vigueur de la modification du 5 octobre 200144 est fixée selon les al. 1
+à 3 si elle n’est pas encore échue à cette date.45
 Art. 98
 Point de départ
 
@@ -2860,12 +2996,12 @@ Art. 99
 de la peine.
 Délais
 
-35
+43
 
-36
-37
+44
+45
 
-42
+44
 
 1 Les peines se prescrivent:
 
@@ -2883,15 +3019,6 @@ c.
 par 20 ans si une peine privative de liberté de cinq ans au
 moins, mais de moins de dix ans a été prononcée;
 
-d.
-
-par quinze ans si une peine privative de liberté de plus d’un
-an, mais de moins de cinq ans a été prononcée;
-
-e.
-
-par cinq ans si une autre peine a été prononcée.
-
 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 portant approbation et mise
 en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative
 aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la
@@ -2907,6 +3034,15 @@ pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006
 311.0
 
 Code pénal suisse
+
+d.
+
+par quinze ans si une peine privative de liberté de plus d’un
+an, mais de moins de cinq ans a été prononcée;
+
+e.
+
+par cinq ans si une autre peine a été prononcée.
 
 2 Le délai de prescription d’une peine privative de liberté est prolongé:
 
@@ -2940,7 +3076,7 @@ population en raison de sa nationalité, de sa race, de sa confession ou de son 
 b.
 
 les crimes graves prévus par les Conventions de Genève du
-12 août 194938 et par les autres accords internationaux concernant la protection des victimes de la guerre auxquels la Suisse
+12 août 194946 et par les autres accords internationaux concernant la protection des victimes de la guerre auxquels la Suisse
 est partie, lorsque l’infraction présente une gravité particulière
 en raison des conditions dans lesquelles elle a été commise;
 
@@ -2960,11 +3096,11 @@ crite en vertu des art. 97 et 98.
 pas prescrite le 1er janvier 1983 en vertu du droit applicable jusqu’à
 cette date.
 
-38
+46
 
 RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
-43
+45
 
 311.0
 
@@ -2987,10 +3123,10 @@ au plus.
 2 En cas d’infraction prévue aux art. 260ter, 260quinquies, 305bis, 322ter,
 
 322quinquies ou 322septies, al. 1, ou encore à l’art. 4a, al. 1, let. a, de la
-loi fédérale du 19 décembre 1986 contre la concurrence déloyale39,
+loi fédérale du 19 décembre 1986 contre la concurrence déloyale47,
 l’entreprise est punie indépendamment de la punissabilité des personnes physiques s’il doit lui être reproché de ne pas avoir pris toutes les
 mesures d’organisation raisonnables et nécessaires pour empêcher une
-telle infraction.40
+telle infraction.48
 3 Le juge fixe l’amende en particulier d’après la gravité de l’infraction,
 
 du manque d’organisation et du dommage causé, et d’après la capacité
@@ -3024,10 +3160,10 @@ représente cette dernière dans la procédure pénale.
 
 possède les droits et les obligations d’un prévenu. Les autres représentants visés à l’al. 1 n’ont pas l’obligation de déposer en justice.
 
-39
-40
+47
+48
 
-44
+46
 
 RS 241
 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 7 oct. 2005 portant approbation et mise en
@@ -3095,7 +3231,7 @@ tionnelle de la peine privative de liberté de substitution.
 
 et à la conversion de l’amende.
 
-45
+47
 
 311.0
 
@@ -3119,7 +3255,7 @@ l’accomplissement du travail d’intérêt général.
 3 Si, malgré un avertissement, le condamné n’accomplit pas le travail
 
 d’intérêt général, le juge ordonne l’exécution de l’amende.
-Art. 10841
+Art. 10849
 Art. 109
 Prescription
 
@@ -3134,7 +3270,7 @@ Art. 110
 
 gistré, ses parents en ligne directe, ses frères et sœurs germains,
 consanguins ou utérins ainsi que ses parents, frères et sœurs et enfants
-adoptifs.42
+adoptifs.50
 2 Les familiers d’une personne sont ceux qui font ménage commun
 avec elle.
 3 Par
@@ -3146,17 +3282,17 @@ employés à titre provisoire par une administration publique ou la
 justice ou encore qui exercent une fonction publique temporaire.
 
 3bis Lorsqu’une disposition fait référence à la notion de chose, elle
-s’applique également aux animaux.43
+s’applique également aux animaux.51
 4 Sont des titres tous les écrits destinés et propres à prouver un fait
 
 ayant une portée juridique et tous les signes destinés à prouver un tel
 fait. L’enregistrement sur des supports de données et sur des supportsimages est assimilé à un écrit s’il a la même destination.
 
-41
-42
-43
+49
+50
+51
 
-46
+48
 
 Pour des raisons de technique législative, cet article est sans contenu. Rectifié par la
 Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl - RS 171.10).
@@ -3192,29 +3328,29 @@ Art. 111
 Meurtre
 
 Celui qui aura intentionnellement tué une personne sera puni d’une
-peine privative de liberté44 de cinq ans au moins, en tant que les conditions prévues aux articles suivants ne seront pas réalisées.
-Art. 11245
+peine privative de liberté52 de cinq ans au moins, en tant que les conditions prévues aux articles suivants ne seront pas réalisées.
+Art. 11253
 
 Assassinat
 
 Si le délinquant a tué avec une absence particulière de scrupules,
 notamment si son mobile, son but ou sa façon d’agir est particulièrement odieux, il sera puni d’une peine privative de liberté à vie ou
-d’une peine privative de liberté de dix ans au moins.46
-Art. 11347
+d’une peine privative de liberté de dix ans au moins.54
+Art. 11355
 
 Meurtre
 passionnel
 
-44
+52
 
-45
-46
-47
-48
+53
+54
+55
+56
 
 Si le délinquant a tué alors qu’il était en proie à une émotion violente
 que les circonstances rendaient excusable, ou qu’il était au moment de
-l’acte dans un état de profond désarroi, il sera puni d’une peine privative de liberté d’un à dix ans.48
+l’acte dans un état de profond désarroi, il sera puni d’une peine privative de liberté d’un à dix ans.56
 
 Nouvelle expression selon le ch. II 1 al. 1 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
@@ -3228,13 +3364,13 @@ Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-47
+49
 
 311.0
 
 Code pénal suisse
 
-Art. 11449
+Art. 11457
 Meurtre sur
 la demande
 de la victime
@@ -3242,7 +3378,7 @@ de la victime
 Celui qui, cédant à un mobile honorable, notamment à la pitié, aura
 donné la mort à une personne sur la demande sérieuse et instante de
 celle-ci sera puni d’une peine privative de liberté de trois ans au plus
-ou d’une peine pécuniaire50.
+ou d’une peine pécuniaire58.
 Art. 115
 
 Incitation
@@ -3251,8 +3387,8 @@ au suicide
 
 Celui qui, poussé par un mobile égoïste, aura incité une personne au
 suicide, ou lui aura prêté assistance en vue du suicide, sera, si le suicide a été consommé ou tenté, puni d’une peine privative de liberté de
-cinq ans au plus ou d’une peine pécuniaire51.
-Art. 11652
+cinq ans au plus ou d’une peine pécuniaire59.
+Art. 11660
 
 Infanticide
 
@@ -3268,7 +3404,7 @@ négligence
 Celui qui, par négligence, aura causé la mort d’une personne sera puni
 d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
-Art. 11853
+Art. 11861
 
 2. Interruption de 1 Celui qui interrompt la grossesse d’une femme avec son consentegrossesse.
 ment, ou encore l’instigue ou l’aide à interrompre sa grossesse sans
@@ -3279,15 +3415,15 @@ punissable
 
 peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-49
+57
+58
+
+59
+
+60
+61
+
 50
-
-51
-
-52
-53
-
-48
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
@@ -3308,15 +3444,15 @@ Code pénal suisse
 
 2 Celui qui interrompt la grossesse d’une femme sans son consente-
 
-ment sera puni d’une peine privative de liberté de un à dix ans54.
+ment sera puni d’une peine privative de liberté de un à dix ans62.
 3 La femme qui interrompt sa grossesse, la fait interrompre ou parti-
 
 cipe à l’interruption d’une quelconque façon après la douzième
 semaine suivant le début des dernières règles, sans que les conditions
 fixées à l’art. 119, al. 1, soient remplies, sera punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-4 Les actions pénales visées aux al. 1 et 3 se prescrivent par trois ans.55
+4 Les actions pénales visées aux al. 1 et 3 se prescrivent par trois ans.63
 
-Art. 11956
+Art. 11964
 Interruption de
 grossesse non
 punissable
@@ -3348,10 +3484,10 @@ des fins statistiques, toute interruption de grossesse doit être
 annoncée à l’autorité de santé publique compétente; l’anonymat de la
 femme concernée est garanti et le secret médical doit être respecté.
 
-54
+62
 
-55
-56
+63
+64
 
 Nouvelle expression selon le ch. II 1 al. 4 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
@@ -3361,18 +3497,18 @@ en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse),
 en vigueur depuis le 1er oct. 2002 (RO 2002 2989 2991; FF 1998 2629 4734).
 
-49
+51
 
 311.0
 
 Code pénal suisse
 
-Art. 12057
+Art. 12065
 Contraventions
 commises par le
 médecin
 
-1 Sera puni d’une amende58 le médecin qui interrompt une grossesse
+1 Sera puni d’une amende66 le médecin qui interrompt une grossesse
 
 en application de l’art. 119, al. 2, et omet avant l’intervention:
 a.
@@ -3398,8 +3534,8 @@ ans, qu’elle s’est adressée à un centre de consultation spécialisé pour 
 
 de santé publique compétente, conformément à l’art. 119, al. 5, de
 l’interruption de grossesse pratiquée.
-Art. 12159
-Art. 12260
+Art. 12167
+Art. 12268
 3. Lésions
 corporelles.
 Lésions
@@ -3415,13 +3551,13 @@ permanente,
 celui qui, intentionnellement, aura fait subir à une personne toute autre
 atteinte grave à l’intégrité corporelle ou à la santé physique ou mentale,
 
-57
-58
+65
+66
 
-59
-60
+67
+68
 
-50
+52
 
 Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse),
 en vigueur depuis le 1er oct. 2002 (RO 2002 2989 2991; FF 1998 2629 4734).
@@ -3438,8 +3574,8 @@ Code pénal suisse
 311.0
 
 sera puni d’une peine privative de liberté de dix ans au plus ou d’une
-peine pécuniaire de 180 jours-amende au moins.61
-Art. 12362
+peine pécuniaire de 180 jours-amende au moins.69
+Art. 12370
 Lésions
 corporelles
 simples
@@ -3449,7 +3585,7 @@ autre atteinte à l’intégrité corporelle ou à la santé sera, sur plainte,
 puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
 Dans les cas de peu de gravité, le juge pourra atténuer la peine
-(art. 48a).63
+(art. 48a).71
 2. La peine sera une peine privative de liberté de trois ans au plus ou
 une peine pécuniaire et la poursuite aura lieu d’office,
 si le délinquant a fait usage du poison, d’une arme ou d’un objet dangereux,
@@ -3457,21 +3593,21 @@ s’il s’en est pris à une personne hors d’état de se défendre ou à une
 personne, notamment à un enfant, dont il avait la garde ou sur laquelle
 il avait le devoir de veiller.
 si l’auteur est le conjoint de la victime et que l’atteinte a été commise
-durant le mariage ou dans l’année qui a suivi le divorce,64
+durant le mariage ou dans l’année qui a suivi le divorce,72
 si l’auteur est le partenaire enregistré de la victime et que l’atteinte a
 été commise durant le partenariat enregistré ou dans l’année qui a
-suivi sa dissolution judiciaire,65
+suivi sa dissolution judiciaire,73
 si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime
 pour autant qu’ils fassent ménage commun pour une durée indéterminée et que l’atteinte ait été commise durant cette période ou dans
-l’année qui a suivi la séparation.66
+l’année qui a suivi la séparation.74
 
-61
-62
-63
-64
+69
+70
+71
+72
 
-65
-66
+73
+74
 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
@@ -3488,13 +3624,13 @@ Anciennement par. 4. Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite d
 infractions entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004
 (RO 2004 1403 1407; FF 2003 1750 1779).
 
-51
+53
 
 311.0
 
 Code pénal suisse
 
-Art. 12467
+Art. 12475
 Art. 125
 Lésions
 corporelles
@@ -3503,7 +3639,7 @@ par négligence
 1 Celui qui, par négligence, aura fait subir à une personne une atteinte
 
 à l’intégrité corporelle ou à la santé sera, sur plainte, puni d’une peine
-privative de liberté de trois ans au plus ou d’une peine pécuniaire68.
+privative de liberté de trois ans au plus ou d’une peine pécuniaire76.
 2 Si la lésion est grave le délinquant sera poursuivi d’office.
 
 Art. 126
@@ -3525,16 +3661,16 @@ b.
 contre son conjoint durant le mariage ou dans l’année qui a
 suivi le divorce;
 
-bbis.69 contre son partenaire durant le partenariat enregistré ou dans
+bbis.77 contre son partenaire durant le partenariat enregistré ou dans
 l’année qui a suivi sa dissolution judiciaire;
 c.
 
 contre son partenaire hétérosexuel ou homosexuel pour autant
 qu’ils fassent ménage commun pour une durée indéterminée et
 que les atteintes aient été commises durant cette période ou
-dans l’année qui a suivi la séparation.70
+dans l’année qui a suivi la séparation.78
 
-Art. 12771
+Art. 12779
 4. Mise en
 danger de
 la vie ou de
@@ -3542,15 +3678,15 @@ la santé
 d’autrui.
 Exposition
 
-67
-68
+75
+76
 
-69
-70
+77
+78
 
-71
+79
 
-52
+54
 
 Celui qui, ayant la garde d’une personne hors d’état de se protéger
 elle-même ou le devoir de veiller sur elle, l’aura exposée à un danger
@@ -3575,7 +3711,7 @@ Code pénal suisse
 
 311.0
 
-Art. 12872
+Art. 12880
 Omission de
 prêter secours
 
@@ -3585,7 +3721,7 @@ celui qui aura empêché un tiers de prêter secours ou l’aura entravé
 dans l’accomplissement de ce devoir,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-Art. 128bis 73
+Art. 128bis 81
 
 Fausse alerte
 
@@ -3594,7 +3730,7 @@ publics ou d’intérêt général, les postes de sauvetage ou de secours,
 notamment la police, les pompiers ou les services sanitaires, sera puni
 d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
-Art. 12974
+Art. 12982
 
 Mise en danger
 de la vie d’autrui
@@ -3602,8 +3738,8 @@ de la vie d’autrui
 Celui qui, sans scrupules, aura mis autrui en danger de mort imminent
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
-Art. 130 à 13275
-Art. 13376
+Art. 130 à 13283
+Art. 13384
 
 Rixe
 
@@ -3615,11 +3751,11 @@ liberté de trois ans au plus ou d’une peine pécuniaire.
 
 à défendre autrui ou à séparer les combattants.
 
-72
-73
-74
-75
-76
+80
+81
+82
+83
+84
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
@@ -3631,19 +3767,19 @@ Abrogés parle ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 19851 II 1021).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
 
-53
+55
 
 311.0
 
 Code pénal suisse
 
-Art. 13477
+Art. 13485
 Agression
 
 Celui qui aura participé à une agression dirigée contre une ou plusieurs personnes au cours de laquelle l’une d’entre elles ou un tiers
 aura trouvé la mort ou subi une lésion corporelle sera puni d’une peine
-privative de liberté de cinq ans au plus ou d’une peine pécuniaire78.
-Art. 13579
+privative de liberté de cinq ans au plus ou d’une peine pécuniaire86.
+Art. 13587
 
 Représentation
 de la violence
@@ -3661,23 +3797,23 @@ liberté de trois ans au plus ou d’une peine pécuniaire.
 manière ou possédé des objets ou des représentations visés à l’al. 1,
 dans la mesure où ils illustrent des actes de violence contre des êtres
 humains ou des animaux, sera puni d’une peine privative de liberté
-d’un an au plus ou de l’amende.80 81
+d’un an au plus ou de l’amende.88 89
 2 Les objets seront confisqués.
 3 Si l’auteur a agi dans un dessein de lucre, la peine sera une peine
 
 privative de liberté de trois ans au plus ou une peine pécuniaire. En cas
-de peine privative de liberté, une peine pécuniaire est également prononcée.82
+de peine privative de liberté, une peine pécuniaire est également prononcée.90
 
-77
-78
+85
+86
 
-79
-80
-81
+87
+88
+89
 
-82
+90
 
-54
+56
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
@@ -3699,7 +3835,7 @@ modification dans tout le présent Livre.
 
 Code pénal suisse
 
-Art. 13683
+Art. 13691
 Remettre à
 des enfants
 des substances
@@ -3708,11 +3844,11 @@ nocives
 Celui qui aura remis à un enfant de moins de seize ans, ou aura mis à
 sa disposition des boissons alcooliques ou d’autres substances en une
 quantité propre à mettre en danger la santé, ou des stupéfiants au sens
-de la loi fédérale du 3 octobre 1951 sur les stupéfiants84, sera puni
+de la loi fédérale du 3 octobre 1951 sur les stupéfiants92, sera puni
 d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
 
-Titre 285
+Titre 293
 
 Infractions contre le patrimoine
 
@@ -3746,12 +3882,10 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
 L’abus de confiance commis au préjudice des proches ou des familiers
 ne sera poursuivi que sur plainte.
-2. Si l’auteur a agi en qualité de membre d’une autorité, de fonctionnaire, de tuteur, de curateur, de gérant de fortunes ou dans l’exercice
-d’une profession, d’une industrie ou d’un commerce auquel les pou-
 
-83
-84
-85
+91
+92
+93
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
@@ -3759,14 +3893,15 @@ RS 812.121
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
 1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
 
-55
+57
 
 311.0
 
 Code pénal suisse
 
-voirs publics l’ont autorisé, la peine sera une peine privative de liberté
-de dix ans au plus ou une peine pécuniaire86.
+2. Si l’auteur a agi en qualité de membre d’une autorité, de fonctionnaire, de tuteur, de curateur, de gérant de fortunes ou dans l’exercice
+d’une profession, d’une industrie ou d’un commerce auquel les pouvoirs publics l’ont autorisé, la peine sera une peine privative de liberté
+de dix ans au plus ou une peine pécuniaire94.
 Art. 139
 1. Celui qui, pour se procurer ou procurer à un tiers un enrichissement
 illégitime, aura soustrait une chose mobilière appartenant à autrui dans
@@ -3776,10 +3911,10 @@ cinq ans au plus ou d’une peine pécuniaire.
 Vol
 
 2. Le vol sera puni d’une peine privative de liberté de dix ans au plus
-ou d’une peine pécuniaire de 90 jours-amende au moins87 si son
+ou d’une peine pécuniaire de 90 jours-amende au moins95 si son
 auteur fait métier du vol.
 3. Le vol sera puni d’une peine privative de liberté de dix ans au plus
-ou d’une peine pécuniaire de 180 jours-amende au moins88,
+ou d’une peine pécuniaire de 180 jours-amende au moins96,
 si son auteur l’a commis en qualité d’affilié à une bande formée pour
 commettre des brigandages ou des vols,
 s’il s’est muni d’une arme à feu ou d’une autre arme dangereuse ou
@@ -3796,19 +3931,14 @@ de 180 jours-amende au moins.
 Celui qui, pris en flagrant délit de vol, aura commis un des actes de
 contrainte mentionnés à l’al. 1 dans le but de garder la chose volée
 encourra la même peine.
-2. Le brigandage sera puni d’une peine privative de liberté d’un an au
-moins89, si son auteur s’est muni d’une arme à feu ou d’une autre arme
-dangereuse.
 
-86
+94
 
-87
+95
 
-88
+96
 
-89
-
-56
+58
 
 Nouvelle expression selon le ch. II 1 al. 8 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
@@ -3819,13 +3949,14 @@ modification dans tout le présent Livre.
 Nouvelle expression selon le ch. II 1 al. 10 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
 modification dans tout le présent Livre.
-Nouvelle expression selon le ch. II 1 al. 12 de la LF du 13 déc. 2002, en vigueur depuis le
-1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
 Code pénal suisse
 
 311.0
 
+2. Le brigandage sera puni d’une peine privative de liberté d’un an au
+moins97, si son auteur s’est muni d’une arme à feu ou d’une autre arme
+dangereuse.
 3. Le brigandage sera puni d’une peine privative de liberté de deux
 ans au moins,
 si son auteur l’a commis en qualité d’affilié à une bande formée pour
@@ -3870,24 +4001,29 @@ Art. 143
 Soustraction
 de données
 
+97
+
 1 Celui qui, dans le dessein de se procurer ou de procurer à un tiers un
 
 enrichissement illégitime, aura soustrait, pour lui-même ou pour un
 tiers, des données enregistrées ou transmises électroniquement ou
 selon un mode similaire, qui ne lui étaient pas destinées et qui étaient
+
+Nouvelle expression selon le ch. II 1 al. 12 de la LF du 13 déc. 2002, en vigueur depuis le
+1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+
+59
+
+311.0
+
+Code pénal suisse
+
 spécialement protégées contre tout accès indu de sa part, sera puni
 d’une peine privative de liberté de cinq ans au plus ou d’une peine
 pécuniaire.
 2 La soustraction de données commise au préjudice des proches ou des
 
 familiers ne sera poursuivie que sur plainte.
-
-57
-
-311.0
-
-Code pénal suisse
-
 Art. 143bis
 Accès indu
 à un système
@@ -3932,27 +4068,27 @@ commettre une infraction visée au ch. 1, ou qui aura fourni des indications en 
 liberté de trois ans au plus ou d’une peine pécuniaire.
 Si l’auteur fait métier de tels actes, le juge pourra prononcer une peine
 privative de liberté de un à cinq ans.
-Art. 145
 
+60
+
+Code pénal suisse
+
+311.0
+
+Art. 145
 Détournement de
 choses frappées
 d’un droit de
 gage ou de
 rétention
 
-58
-
 Le débiteur qui, dans le dessein de nuire à son créancier, aura soustrait
 à celui-ci une chose frappée d’un droit de gage ou de rétention, en aura
 arbitrairement disposé, l’aura endommagée, détruite, dépréciée ou
 mise hors d’usage sera, sur plainte, puni d’une peine privative de
 liberté de trois ans au plus ou d’une peine pécuniaire.
-
-Code pénal suisse
-
-311.0
-
 Art. 146
+
 Escroquerie
 
 1 Celui qui, dans le dessein de se procurer ou de procurer à un tiers un
@@ -3999,18 +4135,17 @@ carte-chèque, une carte de crédit ou tout moyen de paiement analogue
 et aura ainsi porté atteinte aux intérêts pécuniaires de l’organisme
 d’émission qui le lui avait délivré sera, pour autant que l’organisme
 d’émission et l’entreprise contractuelle aient pris les mesures que l’on
-pouvait attendre d’eux pour éviter l’abus de la carte, puni d’une peine
-privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
-2 Si l’auteur fait métier de tels actes, la peine sera une peine privative
-
-de liberté de dix ans au plus ou une peine pécuniaire de 90 joursamende au moins.
-
-59
+61
 
 311.0
 
 Code pénal suisse
 
+pouvait attendre d’eux pour éviter l’abus de la carte, puni d’une peine
+privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+2 Si l’auteur fait métier de tels actes, la peine sera une peine privative
+
+de liberté de dix ans au plus ou une peine pécuniaire de 90 joursamende au moins.
 Art. 149
 Filouterie
 d’auberge
@@ -4032,7 +4167,7 @@ aura accédé à une représentation, à une exposition ou à une manifestation 
 se sera servi d’un ordinateur ou d’un appareil automatique,
 sera, sur plainte, puni d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
-Art. 150bis90
+Art. 150bis98
 
 Fabrication et
 mise sur le
@@ -4046,7 +4181,7 @@ services cryptés
 
 ché ou installé des appareils dont les composants ou les programmes
 de traitement des données servent à décoder frauduleusement des programmes de télévision ou des services de télécommunication cryptés
-ou sont utilisés à cet effet sera, sur plainte, puni de l’amende.91
+ou sont utilisés à cet effet sera, sur plainte, puni de l’amende.99
 2 La tentative et la complicité sont punissables.
 
 Art. 151
@@ -4056,15 +4191,13 @@ intérêts
 pécuniaires
 d’autrui
 
-90
-91
+98
+99
 
-60
+62
 
 Celui qui, sans dessein d’enrichissement, aura astucieusement induit
 en erreur une personne par des affirmations fallacieuses ou par la dissimulation de faits vrais ou l’aura astucieusement confortée dans son
-erreur et l’aura ainsi déterminée à des actes préjudiciables à ses intérêts pécuniaires ou à ceux d’un tiers sera, sur plainte, puni d’une peine
-privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 Introduit par le ch. 2 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
 en vigueur depuis le 1er janv. 1998 (RS 784.10).
@@ -4075,6 +4208,8 @@ Code pénal suisse
 
 311.0
 
+erreur et l’aura ainsi déterminée à des actes préjudiciables à ses intérêts pécuniaires ou à ceux d’un tiers sera, sur plainte, puni d’une peine
+privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 Art. 152
 Faux renseignements sur des
 entreprises
@@ -4122,7 +4257,7 @@ de liberté de trois ans au plus ou une peine pécuniaire, pour autant que
 l’infraction ne tombe pas sous le coup d’une disposition prévoyant une
 peine plus sévère.
 
-61
+63
 
 311.0
 
@@ -4144,7 +4279,7 @@ la peine sera une peine privative de liberté de un à dix ans.
 menacée d’un danger imminent pour la vie ou l’intégrité corporelle, la
 peine sera celle prévue à l’art. 140.
 4. Si l’auteur a menacé de mettre en danger la vie ou l’intégrité corporelle d’un grand nombre de personnes ou de causer de graves dommages à des choses d’un intérêt public important, la peine sera une peine
-privative de liberté d’un an au moins92.
+privative de liberté d’un an au moins100.
 Art. 157
 1. Celui qui aura exploité la gêne, la dépendance, l’inexpérience ou la
 faiblesse de la capacité de jugement d’une personne en se faisant
@@ -4170,9 +4305,9 @@ privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 Le gérant d’affaires qui, sans mandat, aura agi de même encourra la
 même peine.
 
-92
+100
 
-62
+64
 
 Nouvelle expression selon le ch. II 1 al. 12 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
@@ -4232,7 +4367,7 @@ dépendant d’elle,
 en qualité de membre d’une autorité ou de fonctionnaire,
 ou en qualité d’auxiliaire de l’une de ces personnes,
 
-63
+65
 
 311.0
 
@@ -4249,7 +4384,7 @@ peine pécuniaire.
 2. Celui à qui un tel fait est communiqué directement ou indirectement par l’une des personnes mentionnées au ch. 1 et qui, par l’exploitation de cette information, obtient pour lui-même ou pour un tiers un
 avantage pécuniaire,
 sera puni d’une peine privative de liberté d’un an au plus ou d’une
-peine pécuniaire.93
+peine pécuniaire.101
 3. Sont considérés comme faits, au sens des ch. 1 et 2, l’émission
 imminente de nouveaux droits de participation, un regroupement
 d’entreprises ou tout fait analogue d’importance comparable.
@@ -4259,7 +4394,7 @@ les ch. 1 à 3 s’appliquent aux deux sociétés.
 la connaissance d’un fait confidentiel porte sur des parts sociales,
 autres titres, effets comptables ou options correspondantes d’une
 société coopérative ou d’une société étrangère.
-Art. 161bis 94
+Art. 161bis 102
 Manipulation
 de cours
 
@@ -4278,18 +4413,17 @@ secret de
 fabrication ou
 du secret
 commercial
-93
-94
-
-64
+101
 
 Celui qui aura révélé un secret de fabrication ou un secret commercial
 qu’il était tenu de garder en vertu d’une obligation légale ou contractuelle,
 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-Introduit par l’art. 46 de la loi du 24 mars 1995 sur les bourses, en vigueur depuis le
+102 Introduit par l’art. 46 de la loi du 24 mars 1995 sur les bourses, en vigueur depuis le
 1er fév. 1997 (RS 954.1).
+
+66
 
 Code pénal suisse
 
@@ -4349,7 +4483,7 @@ Gestion fautive
 par des fautes de gestion, notamment par une dotation insuffisante en
 capital, par des dépenses exagérées, par des spéculations hasardeuses,
 par l’octroi ou l’utilisation à la légère de crédits, par le bradage de
-65
+67
 
 311.0
 
@@ -4379,8 +4513,8 @@ Le débiteur qui aura contrevenu à l’obligation légale de tenir régulièrem
 bilan, de façon qu’il est devenu impossible d’établir sa situation ou de
 l’établir complètement, sera, s’il a été déclaré en faillite ou si un acte
 de défaut de biens a été dressé contre lui à la suite d’une saisie pratiquée en vertu de l’art. 43 de la loi fédérale du 11 avril 1889 sur la
-poursuite pour dettes et la faillite (LP)95, puni d’une peine privative de
-liberté de trois ans au plus ou d’une peine pécuniaire.
+poursuite pour dettes et la faillite (LP)103, puni d’une peine privative
+de liberté de trois ans au plus ou d’une peine pécuniaire.
 Art. 167
 
 Avantages
@@ -4405,9 +4539,9 @@ forcée
 
 Art. 168
 
-95
+103
 
-66
+68
 
 RS 281.1
 
@@ -4474,7 +4608,7 @@ l’aboutissement du concordat judiciaire, l’autorité compétente pourra
 renoncer à le poursuivre pénalement, à le renvoyer devant le tribunal
 ou à lui infliger une peine.
 
-67
+69
 
 311.0
 
@@ -4484,16 +4618,14 @@ Art. 171bis
 Révocation
 de la faillite
 
-1 Lorsque la faillite est révoquée (art. 195 LP96), l’autorité compétente
-
-pourra renoncer à une poursuite pénale, à un renvoi devant le tribunal
-ou au prononcé d’une peine.
+1 Lorsque la faillite est révoquée (art. 195 LP104), l’autorité compétente pourra renoncer à une poursuite pénale, à un renvoi devant le
+tribunal ou au prononcé d’une peine.
 2 Lorsqu’un concordat judiciaire a été conclu, l’al. 1 n’est applicable
 
 que si le débiteur ou le tiers au sens des art. 163, ch. 2 et 164, ch. 2, a
 déployé des efforts particuliers d’ordre économique et a ainsi facilité
 son aboutissement.
-Art. 17297
+Art. 172105
 4. Dispositions
 générales.
 ...
@@ -4506,8 +4638,7 @@ l’amende
 
 Lorsque, dans le présent titre, seule une peine privative de liberté est
 prévue, le juge pourra dans tous les cas cumuler celle-ci avec une
-peine pécuniaire.98
-Art. 172ter
+peine pécuniaire.106
 
 Infractions
 d’importance
@@ -4515,6 +4646,7 @@ mineure
 
 1 Si l’acte ne visait qu’un élément patrimonial de faible valeur ou un
 
+Art. 172ter
 dommage de moindre importance, l’auteur sera, sur plainte, puni
 d’une amende.
 2 Cette disposition n’est pas applicable au vol qualifié (art. 139, ch. 2
@@ -4523,14 +4655,14 @@ et 3), au brigandage ainsi qu’à l’extorsion et au chantage.
 
 Titre 3
 Infractions contre l’honneur et contre le domaine secret
-ou le domaine privé99
-Art 173100
+ou le domaine privé107
+Art 173108
 1. Délits contre
 l’honneur.
 Diffamation
 
-96
-97
+104
+105
 
 1. Celui qui, en s’adressant à un tiers, aura accusé une personne ou
 jeté sur elle le soupçon de tenir une conduite contraire à l’honneur, ou
@@ -4539,16 +4671,14 @@ de tout autre fait propre à porter atteinte à sa considération,
 RS 281.1
 Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007
 (RO 2006 3459 3535; FF 1999 1787).
-98
-Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+106 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-99
-Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
+107 Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
 (RO 1969 327 330; FF 1968 I 609).
-100 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+108 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
 
-68
+70
 
 Code pénal suisse
 
@@ -4556,7 +4686,7 @@ Code pénal suisse
 
 celui qui aura propagé une telle accusation ou un tel soupçon,
 sera, sur plainte, puni d’une peine pécuniaire de 180 jours-amende au
-plus101.
+plus109.
 2. L’inculpé n’encourra aucune peine s’il prouve que les allégations
 qu’il a articulées ou propagées sont conformes à la vérité ou qu’il avait
 des raisons sérieuses de les tenir de bonne foi pour vraies.
@@ -4573,7 +4703,7 @@ juge le constatera dans le jugement ou dans un autre acte écrit.
 Art. 174
 Calomnie
 
-1.102 Celui qui, connaissant la fausseté de ses allégations, aura, en
+1.110 Celui qui, connaissant la fausseté de ses allégations, aura, en
 s’adressant à un tiers, accusé une personne ou jeté sur elle le soupçon
 de tenir une conduite contraire à l’honneur, ou de tout autre fait propre
 à porter atteinte à sa considération,
@@ -4582,21 +4712,21 @@ qu’il en connaissait l’inanité,
 sera, sur plainte, puni d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
 2. La peine sera une peine privative de liberté de trois ans au plus ou
-une peine pécuniaire de 30 jours-amende au moins103 si le calomniateur a, de propos délibéré, cherché à ruiner la réputation de sa victime.
+une peine pécuniaire de 30 jours-amende au moins111 si le calomniateur a, de propos délibéré, cherché à ruiner la réputation de sa victime.
 3. Si, devant le juge, le délinquant reconnaît la fausseté de ses allégations et les rétracte, le juge pourra atténuer la peine. Le juge donnera
 acte de cette rétractation à l’offensé.
 
-101
+109
 
 Nouvelle expression selon le ch. II 1 al. 13 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
 modification dans tout le présent Livre.
-102 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+110 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233). Voir aussi RO 57 1364.
-103 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+111 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-69
+71
 
 311.0
 
@@ -4628,7 +4758,7 @@ Injure
 
 Art. 177
 l’image, le geste ou par des voies de fait, attaqué autrui dans son honneur sera, sur plainte, puni d’une peine pécuniaire de 90 jours-amende
-au plus.104
+au plus.112
 2 Le juge pourra exempter le délinquant de toute peine si l’injurié a
 
 directement provoqué l’injure par une conduite répréhensible.
@@ -4641,11 +4771,11 @@ Prescription
 
 1 Pour les délits contre l’honneur, l’action pénale se prescrit par quatre
 
-ans.105
-2 L’art. 31 est applicable en ce qui concerne la plainte.106
+ans.113
+2 L’art. 31 est applicable en ce qui concerne la plainte.114
 
 Art. 179
-2.107 Infractions
+2.115 Infractions
 contre le
 domaine secret
 ou le domaine
@@ -4653,21 +4783,21 @@ privé.
 Violation de
 secrets privés
 
-104
+112
 
 Celui qui, sans en avoir le droit, aura ouvert un pli ou colis fermé pour
 prendre connaissance de son contenu,
 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-105 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale),
+113 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale),
 en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
-106 Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le
+114 Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-107 Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
+115 Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
 (RO 1969 327 330; FF 1968 I 609).
 
-70
+72
 
 Code pénal suisse
 
@@ -4677,7 +4807,7 @@ celui qui, ayant pris connaissance de certains faits en ouvrant un pli ou
 colis fermé qui ne lui était pas destiné, aura divulgué ces faits ou en
 aura tiré profit,
 sera, sur plainte, puni d’une amende.
-Art. 179bis 108
+Art. 179bis 116
 Ecoute et enregistrement
 de conversations
 entre d’autres
@@ -4693,7 +4823,7 @@ celui qui aura conservé ou rendu accessible à un tiers un enregistrement qu’
 infraction visée à l’al. 1,
 sera, sur plainte, puni d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
-Art. 179ter 109
+Art. 179ter 117
 
 Enregistrement
 non autorisé de
@@ -4704,8 +4834,8 @@ prenait part,
 celui qui aura conservé un enregistrement qu’il savait ou devait présumer avoir été réalisé au moyen d’une infraction visée à l’al. 1, ou en
 aura tiré profit, ou l’aura rendu accessible à un tiers,
 sera, sur plainte, puni d’une peine privative de liberté d’un an au plus
-ou d’une peine pécuniaire.110
-Art. 179quater 111
+ou d’une peine pécuniaire.118
+Art. 179quater 119
 
 Violation du
 domaine secret
@@ -4719,18 +4849,18 @@ un fait qui relève du domaine secret de cette personne ou un fait ne
 pouvant être perçu sans autre par chacun et qui relève du domaine
 privé de celle-ci,
 
-108
+116
 
 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
 (RO 1969 327 330; FF 1968 I 609).
-109 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
+117 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
 (RO 1969 327 330; FF 1968 I 609).
-110 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+118 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-111 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
+119 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
 (RO 1969 327 330; FF 1968 I 609).
 
-71
+73
 
 311.0
 
@@ -4744,13 +4874,13 @@ un tiers, alors qu’il savait ou devait présumer qu’elle avait été obtenue
 au moyen d’une infraction visée à l’al. 1,
 sera, sur plainte, puni d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
-Art. 179quinquies 112
+Art. 179quinquies 120
 Enregistrements
 non punissables
 
 1 N’est pas punissable en vertu des art. 179bis, al. 1, et 179ter, al. 1,
 
-celui qui, en tant qu’interlocuteur ou en tant qu’abonné113 de la ligne
+celui qui, en tant qu’interlocuteur ou en tant qu’abonné121 de la ligne
 utilisée, aura enregistré des conversations téléphoniques:
 a.
 
@@ -4765,7 +4895,7 @@ cadre de relations d’affaires;
 2 Les art. 179bis, al. 2 et 3, et 179ter, al. 2, s’appliquent par analogie à
 
 l’utilisation des enregistrements.
-Art. 179sexies 114
+Art. 179sexies 122
 Mise en circulation et réclame
 en faveur
 d’appareils
@@ -4786,22 +4916,22 @@ Lorsque le tiers est une personne morale, une société en nom collectif
 ou en commandite ou une entreprise individuelle, l’al. 1 est applicable
 aux personnes physiques qui ont agi ou auraient dû agir en son nom.
 
-112
+120
 
 Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle
 teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
 (RO 2004 823 824; FF 2001 2502 5556)
-113 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-114 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
+121 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+122 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
 (RO 1969 327 330; FF 1968 I 609).
 
-72
+74
 
 311.0
 
 Code pénal suisse
 
-Art. 179septies 115
+Art. 179septies 123
 Utilisation
 abusive d’une
 installation de
@@ -4810,7 +4940,7 @@ télécommunication
 Celui qui, par méchanceté ou par espièglerie, aura utilisé abusivement
 une installation de télécommunication pour inquiéter un tiers ou pour
 l’importuner sera, sur plainte, puni d’une amende.
-Art. 179octies 116
+Art. 179octies 124
 
 Mesures
 officielles de
@@ -4828,8 +4958,8 @@ immédiatement demandée.
 
 télécommunication et la procédure sont régies par la loi fédérale du
 6 octobre 2000 sur la surveillance de la correspondance par poste et
-télécommunication117.
-Art. 179novies 118
+télécommunication125.
+Art. 179novies 126
 Soustraction
 de données
 personnelles
@@ -4856,26 +4986,26 @@ si l’auteur est le conjoint de la victime et que la menace a été
 commise durant le mariage ou dans l’année qui a suivi le
 divorce;
 
-115
+123
 
 Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle
 teneur selon le ch. 2 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
 en vigueur depuis le 1er janv. 1998 (RS 784.10).
-116 Introduit par le ch. VII de la LF du 23 mars 1979 sur la protection de la vie privée
+124 Introduit par le ch. VII de la LF du 23 mars 1979 sur la protection de la vie privée
 (RO 1979 1170 1179; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. 1 de l’annexe
 à la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et
 télécommunication, en vigueur depuis le 1er janv. 2002 (RS 780.1).
-117 RS 780.1
-118 Introduit par le ch. 4 de l’annexe à la LF du 19 juin 1992 sur le protection des données,
+125 RS 780.1
+126 Introduit par le ch. 4 de l’annexe à la LF du 19 juin 1992 sur le protection des données,
 en vigueur depuis le 1er juillet 1993 (RS 235.1).
 
-73
+75
 
 311.0
 
 Code pénal suisse
 
-abis.119 si l’auteur est le partenaire de la victime et que la menace a
+abis.127 si l’auteur est le partenaire de la victime et que la menace a
 été commise durant le partenariat enregistré ou dans l’année
 qui a suivi sa dissolution judiciaire;
 b.
@@ -4883,7 +5013,7 @@ b.
 si l’auteur est le partenaire hétérosexuel ou homosexuel de la
 victime pour autant qu’ils fassent ménage commun pour une
 durée indéterminée et que la menace ait été commise durant
-cette période ou dans l’année qui a suivi la séparation.120
+cette période ou dans l’année qui a suivi la séparation.128
 
 Art. 181
 Contrainte
@@ -4898,7 +5028,7 @@ humains
 
 1 Celui qui, en qualité d’offreur, d’intermédiaire ou d’acquéreur, se
 
-Art. 182121
+Art. 182129
 livre à la traite d’un être humain à des fins d’exploitation sexuelle,
 d’exploitation de son travail ou en vue du prélèvement d’un organe,
 est puni d’une peine privative de liberté ou d’une peine pécuniaire. Le
@@ -4910,7 +5040,7 @@ humains, la peine est une peine privative de liberté d’un an au moins.
 4 Est également punissable celui qui commet l’infraction à l’étranger.
 
 Les art. 5 et 6 sont applicables.
-Art. 183122
+Art. 183130
 Séquestration
 et enlèvement
 
@@ -4918,22 +5048,22 @@ et enlèvement
 celui qui, en usant de violence, de ruse ou de menace, aura enlevé une
 personne,
 
-119
+127
 
 Introduite par le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
 depuis le 1er janv. 2007 (RS 211.231).
-120 Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints
+128 Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints
 ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403 1407;
 FF 2003 1750 1779).
-121 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 portant approbation et mise
+129 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 portant approbation et mise
 en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative
 aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la
 pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006
 (RO 2006 5437 5440; FF 2005 2639).
-122 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
+130 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
 (RO 1982 1530 1534; FF 1980 I 1216).
 
-74
+76
 
 Code pénal suisse
 
@@ -4942,7 +5072,7 @@ Code pénal suisse
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
 2. Encourra la même peine celui qui aura enlevé une personne incapable de discernement ou de résistance ou âgée de moins de seize ans.
-Art. 184123
+Art. 184131
 Circonstances
 aggravantes
 
@@ -4952,7 +5082,7 @@ si l’auteur a cherché à obtenir rançon,
 s’il a traité la victime avec cruauté,
 si la privation de liberté a duré plus de dix jours
 ou si la santé de la victime a été sérieusement mise en danger.
-Art. 185124
+Art. 185132
 
 Prise d’otage
 
@@ -4966,24 +5096,24 @@ sera puni d’une peine privative de liberté d’un an au moins.
 l’auteur a menacé de tuer la victime, de lui causer des lésions corporelles graves ou de la traiter avec cruauté.
 3. Dans les cas particulièrement graves, notamment lorsque l’acte a
 été dirigé contre un grand nombre de personnes, le juge pourra prononcer une peine privative de liberté à vie.
-4.125 Lorsque l’auteur a renoncé à la contrainte et libéré la victime, la
+4.133 Lorsque l’auteur a renoncé à la contrainte et libéré la victime, la
 peine pourra être atténuée (art. 48a).
 5. Est également punissable celui qui aura commis l’infraction à
 l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’art. 7, al. 4 et
-5, est applicable.126
+5, est applicable.134
 
-123
+131
 
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
 (RO 1982 1530 1534; FF 1980 I 1216).
-124 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
+132 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
 (RO 1982 1530 1534; FF 1980 I 1216).
-125 Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le
+133 Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-126 Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis
+134 Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis
 le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-75
+77
 
 311.0
 
@@ -5001,7 +5131,7 @@ mépris de l’injonction de sortir à lui adressée par un ayant droit sera,
 sur plainte, puni d’une peine privative de liberté de trois ans au plus ou
 d’une peine pécuniaire.
 
-Titre 5127
+Titre 5135
 
 Infractions contre l’intégrité sexuelle
 
@@ -5022,7 +5152,7 @@ celui qui aura mêlé un enfant de cet âge à un acte d’ordre sexuel,
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
 2. L’acte n’est pas punissable si la différence d’âge entre les participants ne dépasse pas trois ans.
-3.128 Si, au moment de l’acte, l’auteur avait moins de 20 ans et en cas
+3.136 Si, au moment de l’acte, l’auteur avait moins de 20 ans et en cas
 de circonstances particulières ou si la victime a contracté mariage ou
 conclu un partenariat enregistré avec l’auteur, l’autorité compétente
 pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à
@@ -5030,22 +5160,22 @@ lui infliger une peine.
 4. La peine sera une peine privative de liberté de trois ans au plus ou
 une peine pécuniaire si l’auteur a agi en admettant par erreur que sa
 victime était âgée de 16 ans au moins alors qu’en usant des précautions voulues il aurait pu éviter l’erreur.
-5. …129
-6. …130
+5. …137
+6. …138
 
-127
+135
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992
 (RO 1992 1670 1678; FF 1985 II 1021).
-128 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+136 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur depuis le 1er janv. 2007 (RS 211.231).
-129 Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320)
-130 Introduit par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
+137 Abrogé par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320)
+138 Introduit par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
 Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et
 en cas d’infraction contre l’intégrité sexuelle des enfants) (RO 2002 2993;
 FF 2000 2769).
 
-76
+78
 
 Code pénal suisse
 
@@ -5062,7 +5192,7 @@ acte d’ordre sexuel sur un mineur âgé de plus de 16 ans
 celui qui, profitant de liens de dépendance, aura entraîné une telle personne à commettre un acte d’ordre sexuel,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-2.131 Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.
+2.139 Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.
 Art. 189
 
 2. Atteinte à
@@ -5077,10 +5207,10 @@ sexuelle
 personne, en exerçant sur elle des pressions d’ordre psychique ou en la
 mettant hors d’état de résister l’aura contrainte à subir un acte analogue à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni d’une
 peine privative de liberté de dix ans au plus ou d’une peine pécuniaire.
-2 …132
+2 …140
 3 Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme
 
-dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.133
+dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.141
 Art. 190
 Viol
 
@@ -5090,21 +5220,21 @@ Viol
 hors d’état de résister, aura contraint une personne de sexe féminin à
 subir l’acte sexuel, sera puni d’une peine privative de liberté de un à
 dix ans.
-2 …134
+2 …142
 
-131
+139
 
 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur depuis le 1er janv. 2007 (RS 211.231).
-132 Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou
+140 Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou
 partenaires), avec effet au 1er avril 2004 (RO 2004 1403 1407; FF 2003 1750 1779).
-133 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions
+141 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions
 entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403 1407;
 FF 2003 1750 1779).
-134 Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou
+142 Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou
 partenaires), avec effet au 1er avril 2004 (RO 2004 1403 1407; FF 2003 1750 1779).
 
-77
+79
 
 311.0
 
@@ -5112,7 +5242,7 @@ Code pénal suisse
 
 3 Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme
 
-dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.135
+dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.143
 Art. 191
 Actes d’ordre
 sexuel commis
@@ -5141,7 +5271,7 @@ de liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Si la victime a contracté mariage ou conclu un partenariat enregistré
 
 avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à
-le renvoyer devant le tribunal ou à lui infliger une peine.136
+le renvoyer devant le tribunal ou à lui infliger une peine.144
 Art. 193
 Abus de la
 détresse
@@ -5155,7 +5285,7 @@ liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Si la victime a contracté mariage ou conclu un partenariat enregistré
 
 avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à
-le renvoyer devant le tribunal ou à lui infliger une peine.137
+le renvoyer devant le tribunal ou à lui infliger une peine.145
 Art. 194
 Exhibitionnisme
 
@@ -5166,17 +5296,17 @@ de 180 jours-amende au plus.
 
 être suspendue. Elle sera reprise s’il se soustrait au traitement.
 
-135
+143
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions
 entre conjoints ou partenaires), en vigueur depuis le 1er avril 2004 (RO 2004 1403 1407;
 FF 2003 1750 1779).
-136 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+144 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur depuis le 1er janv. 2007 (RS 211.231).
-137 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+145 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
-78
+80
 
 Code pénal suisse
 
@@ -5198,7 +5328,7 @@ lui en imposant l’endroit, l’heure, la fréquence ou d’autres conditions,
 celui qui aura maintenu une personne dans la prostitution,
 sera puni d’une peine privative de liberté de dix ans au plus ou d’une
 peine pécuniaire.
-Art. 196138
+Art. 196146
 Art. 197
 
 4. Pornographie
@@ -5220,7 +5350,7 @@ des actes d’ordre sexuel avec des enfants, des animaux, des excréments humain
 peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 Les objets seront confisqués.
 
-138
+146
 
 Abrogé par l’art. 2 ch. 1 de l’AF du 24 mars 2006 portant approbation et mise en œuvre
 du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative aux droits de
@@ -5228,17 +5358,17 @@ l’enfant, concernant la vente d’enfants, la prostitution des enfants et la p
 mettant en scène des enfants, avec effet au 1er déc. 2006 (RO 2006 5437 5440;
 FF 2005 2639).
 
-79
+81
 
 311.0
 
 Code pénal suisse
 
-3bis.139 Celui qui aura acquis, obtenu par voie électronique ou d’une
+3bis.147 Celui qui aura acquis, obtenu par voie électronique ou d’une
 autre manière ou possédé des objets ou des représentations visés au
 ch. 1 qui ont comme contenu des actes d’ordre sexuel avec des enfants
 ou des animaux ou comprenant des actes de violence, sera puni d’une
-peine privative de liberté d’un an au plus ou d’une peine pécuniaire.140
+peine privative de liberté d’un an au plus ou d’une peine pécuniaire.148
 Les objets seront confisqués.
 4. Si l’auteur a agi dans un dessein de lucre, la peine sera une peine
 privative de liberté de trois ans au plus ou une peine pécuniaire. En cas
@@ -5274,7 +5404,7 @@ Art. 200
 6. Commission
 en commun
 
-139
+147
 
 Lorsqu’une infraction prévue dans le présent titre aura été commise en
 commun par plusieurs personnes, le juge pourra augmenter la durée de
@@ -5285,32 +5415,32 @@ du genre de peine.
 Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l’intégrité sexuelle;
 interdiction de la possession d’objets ou de représentations relevant de la pornographie
 dure), en vigueur depuis le 1er avril 2002 (RO 2002 408 409; FF 2000 2769).
-140 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+148 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535, 2007 4523; FF 1999 1787).
 
-80
+82
 
 311.0
 
 Code pénal suisse
 
-Art. 201 à 212141
+Art. 201 à 212149
 
 Titre 6
 
 Crimes ou délits contre la famille
 
-Art. 213142
+Art. 213150
 Inceste
 
 1 L’acte sexuel entre ascendants et descendants, ou entre frères et
 
 soeurs germains, consanguins ou utérins, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Les mineurs n’encourront aucune peine s’ils ont été séduits.
-3 …143
+3 …151
 
-Art. 214144
-Art. 215145
+Art. 214152
+Art. 215153
 Pluralité de
 mariages ou de
 partenariats
@@ -5322,22 +5452,22 @@ celui qui aura contracté mariage ou conclu un partenariat enregistré
 avec une personne déjà mariée ou liée par un partenariat enregistré,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-Art. 216146
-Art. 217147
+Art. 216154
+Art. 217155
 
 Violation d’une
 obligation
 d’entretien
 
-141
+149
 
-142
-143
+150
+151
 
-144
-145
-146
-147
+152
+153
+154
+155
 
 1 Celui qui n’aura pas fourni les aliments ou les subsides qu’il doit en
 
@@ -5360,7 +5490,7 @@ Abrogé par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985 II 1021).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
 
-81
+83
 
 311.0
 
@@ -5370,8 +5500,8 @@ Code pénal suisse
 
 vices désignés par les cantons. Il sera exercé compte tenu des intérêts
 de la famille.
-Art. 218148
-Art. 219149
+Art. 218156
+Art. 219157
 Violation du
 devoir
 d’assistance ou
@@ -5385,9 +5515,9 @@ privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Si
 
 le délinquant a agi par négligence, la peine pourra être une
-amende au lieu d’une peine privative de liberté ou d’une peine pécuniaire.150
+amende au lieu d’une peine privative de liberté ou d’une peine pécuniaire.158
 
-Art. 220151
+Art. 220159
 Enlèvement
 de mineur
 
@@ -5415,18 +5545,18 @@ le délinquant a sciemment mis en danger la vie ou l’intégrité corporelle de
 au plus ou une peine pécuniaire si le dommage est de peu
 d’importance.
 
-148
-149
+156
+157
 
 Abrogé par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985 II 1021).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
-150 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+158 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-151 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
+159 Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le
 1er janv. 1990 (RO 1989 2449 2456; FF 1985 II 1021).
 
-82
+84
 
 Code pénal suisse
 
@@ -5497,7 +5627,7 @@ des gaz toxiques
 devant présumer qu’ils étaient destinés à un emploi délictueux, sera
 puni d’une peine privative de liberté de dix ans au plus ou d’une peine
 pécuniaire de 180 jours-amende au moins.
-83
+85
 
 311.0
 
@@ -5509,13 +5639,13 @@ soit des substances propres à leur fabrication, ou qui les aura transmis
 à autrui, reçus d’autrui, conservés, dissimulés ou transportés, sachant
 ou devant présumer qu’ils étaient destinés à un emploi délictueux, sera
 puni d’une peine privative de liberté de cinq ans au plus ou d’une
-peine pécuniaire de 30 jours-amende au moins152.
+peine pécuniaire de 30 jours-amende au moins160.
 3 Celui qui, sachant ou devant présumer qu’une personne se propose
 
 de faire un emploi délictueux d’explosifs ou de gaz toxiques, lui aura
 fourni des indications pour les fabriquer sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de
 30 jours-amende au moins.
-Art. 226bis 153
+Art. 226bis 161
 Danger
 imputable
 à l’énergie
@@ -5535,7 +5665,7 @@ peine pécuniaire est également prononcée.
 
 liberté de cinq ans au plus ou d’une peine pécuniaire. En cas de peine
 privative de liberté, une peine pécuniaire est également prononcée.
-Art. 226ter 154
+Art. 226ter 162
 Actes
 préparatoires
 punissables
@@ -5554,17 +5684,17 @@ procuré, en aura remis à un tiers, reçu d’un tiers, conservé, dissimulé
 ou transporté, alors qu’il savait ou devait présumer qu’ils étaient
 destinés à un emploi délictueux, sera puni d’une peine privative de
 
-152
+160
 
 Nouvelle expression selon le ch. II 1 al. 14 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
 modification dans tout le présent Livre.
-153 Introduit par le ch. II 2 de l’annexe à la LF du 21 mars 2003 sur l’énergie nucléaire,
+161 Introduit par le ch. II 2 de l’annexe à la LF du 21 mars 2003 sur l’énergie nucléaire,
 en vigueur depuis le 1er fév. 2005 (RS 732.1).
-154 Introduit par le ch. II 2 de l’annexe à la LF du 21 mars 2003 sur l’énergie nucléaire,
+162 Introduit par le ch. II 2 de l’annexe à la LF du 21 mars 2003 sur l’énergie nucléaire,
 en vigueur depuis le 1er fév. 2005 (RS 732.1).
 
-84
+86
 
 Code pénal suisse
 
@@ -5625,7 +5755,7 @@ geant ou en exécutant une construction ou une démolition et aura par
 là sciemment mis en danger la vie ou l’intégrité corporelle des personnes sera puni d’une peine privative de liberté de trois ans au plus ou
 d’une peine pécuniaire. En cas de peine privative de liberté, une peine
 pécuniaire est également prononcée.
-85
+87
 
 311.0
 
@@ -5657,7 +5787,7 @@ Titre 8
 
 Crimes ou délits contre la santé publique
 
-Art. 230bis 155
+Art. 230bis 163
 Mise en danger
 par des
 organismes
@@ -5684,9 +5814,9 @@ populations animales et végétales ou leur habitat.
 
 une peine pécuniaire si l’auteur a agi par négligence.
 
-155
+163
 
-86
+88
 
 Introduit par le ch. 1 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RS 814.91).
@@ -5702,7 +5832,7 @@ de l’homme
 
 1. Celui qui, intentionnellement, aura propagé une maladie de
 l’homme dangereuse et transmissible sera puni d’une peine privative
-de liberté de cinq ans au plus ou d’une peine pécuniaire de 30 joursamende au moins.156
+de liberté de cinq ans au plus ou d’une peine pécuniaire de 30 joursamende au moins.164
 La peine sera une peine privative de liberté de un à cinq ans si le
 délinquant a agi par bassesse de caractère.
 2. La peine sera une peine privative de liberté de trois ans au plus ou
@@ -5747,12 +5877,12 @@ moins.
 
 une peine pécuniaire si le délinquant a agi par négligence.
 
-156
+164
 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-87
+89
 
 311.0
 
@@ -5769,7 +5899,7 @@ santé de ces animaux sera puni d’une peine privative de liberté de trois
 ans au plus ou d’une peine pécuniaire.
 La peine sera une peine privative de liberté de trois ans au plus ou une
 peine pécuniaire de 30 jours-amende au moins si le délinquant fait
-métier de telles manipulations ou fabrications. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.157 Le
+métier de telles manipulations ou fabrications. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.165 Le
 jugement de condamnation sera publié.
 2. La peine sera l’amende si le délinquant a agi par négligence.
 3. Les produits seront confisqués. Ils pourront être rendus inoffensifs
@@ -5805,9 +5935,9 @@ peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 Le juge pourra prononcer une peine privative de liberté de un à dix ans
 si le délinquant a sciemment mis en danger la vie ou l’intégrité corporelle d’un grand nombre de personnes.
 
-157
+165
 
-88
+90
 
 Nouvelle teneur des phrases selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur
 depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
@@ -5827,7 +5957,7 @@ chemins de fer
 
 ger le service des chemins de fer et aura par là sciemment mis en danger la vie ou l’intégrité corporelle des personnes ou la propriété
 d’autrui, celui notamment qui aura fait naître le danger d’un déraillement ou d’une collision sera puni d’une peine privative de liberté ou
-d’une peine pécuniaire158.
+d’une peine pécuniaire166.
 2 La peine sera une peine privative de liberté de trois ans au plus ou
 
 une peine pécuniaire si le délinquant a agi par négligence et par là mis
@@ -5864,13 +5994,13 @@ de banque sera puni d’une peine privative de liberté d’un an au moins.
 2 Dans les cas de très peu de gravité, la peine sera une peine privative
 
 de liberté de trois ans au plus ou une peine pécuniaire.
-158
+166
 
 Nouvelle expression selon le ch. II 1 al. 15 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
 modification dans tout le présent Livre.
 
-89
+91
 
 311.0
 
@@ -5889,7 +6019,7 @@ de la monnaie
 valeur supérieure, aura falsifié des monnaies, du papier-monnaie ou
 des billets de banque sera puni d’une peine privative de liberté de cinq
 ans au plus ou d’une peine pécuniaire de 180 jours-amende au
-moins.159
+moins.167
 2 Dans les cas de très peu de gravité, la peine sera une peine privative
 
 de liberté de trois ans au plus ou une peine pécuniaire.
@@ -5901,13 +6031,13 @@ fausse monnaie
 1 Celui qui aura mis en circulation comme authentiques ou intacts des
 
 monnaies, du papier-monnaie ou des billets de banque faux ou falsifiés sera puni d’une peine privative de liberté de trois ans au plus ou
-d’une peine pécuniaire160.
+d’une peine pécuniaire168.
 2 La peine sera une peine privative de liberté de trois ans au plus ou
 
 une peine pécuniaire si le délinquant, son mandant ou son représentant
 avait reçu la monnaie ou les billets de banque comme authentiques ou
 intacts.
-Art. 243161
+Art. 243169
 Imitation de
 billets de
 banque, de
@@ -5932,17 +6062,17 @@ nominales ou d’autres caractéristiques d’une frappe officielle, de telle
 manière que ces objets créent, pour des personnes ou des appareils, un
 risque de confusion avec les pièces de monnaie ayant cours légal,
 
-159
+167
 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-160 Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le
+168 Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
 modification dans tout le présent Livre.
-161 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et
+169 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et
 les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
 
-90
+92
 
 Code pénal suisse
 
@@ -5954,8 +6084,8 @@ ou imitations créent un risque de confusion avec les timbres authentiques,
 celui qui aura importé de tels objets ou les aura mis en vente ou en
 circulation,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
-peine pécuniaire.162
-2 Si l’auteur a agi par négligence, il sera puni de l’amende.163
+peine pécuniaire.170
+2 Si l’auteur a agi par négligence, il sera puni de l’amende.171
 
 Art. 244
 Importation,
@@ -5969,7 +6099,7 @@ fausse monnaie
 naie, du papier-monnaie ou des billets de banque faux ou falsifiés,
 dans le dessein de les mettre en circulation comme authentiques ou
 comme intacts, sera puni d’une peine privative de liberté de trois ans
-au plus ou d’une peine pécuniaire.164
+au plus ou d’une peine pécuniaire.172
 2 La peine sera une peine privative de liberté de un à cinq ans si le
 
 délinquant en a importé, acquis ou pris en dépôt de grandes quantités.
@@ -5993,16 +6123,16 @@ valables des timbres officiels de valeur faux, falsifiés ou oblitérés, sera
 puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
 
-162
+170
 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-163 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+171 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-164 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et
+172 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et
 les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
 
-91
+93
 
 311.0
 
@@ -6049,25 +6179,20 @@ ou aura fait usage de poids, mesures, balances ou autres instruments
 de mesure faux ou falsifies,
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
-Art. 249165
 
+94
+
+311.0
+
+Code pénal suisse
+
+Art. 249173
 Confiscation
 
 1 Les pièces de monnaie, le papier-monnaie, les billets de banque, les
 
 timbres officiels de valeur, les marques officielles, les mesures, poids,
 balances et autres instruments de mesure faux ou falsifiés, ainsi que
-165
-
-92
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et
-les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
-
-311.0
-
-Code pénal suisse
-
 les appareils servant à la falsification, seront confisqués et rendus inutilisables ou détruits.
 2 Les billets de banque, pièces de monnaie et timbres officiels de
 valeur qui auront été reproduits, imités ou fabriqués sans dessein de
@@ -6088,7 +6213,7 @@ Titre 11
 
 Faux dans les titres
 
-Art. 251166
+Art. 251174
 Faux dans
 les titres
 
@@ -6104,8 +6229,21 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
 2. Dans les cas de très peu de gravité, le juge pourra prononcer une
 peine privative de liberté de trois ans au plus ou une peine pécuniaire.
-Art. 252167
 
+173
+
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et
+les moyens de paiement, en vigueur depuis le 1er mai 2000 (RS 941.10).
+174 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
+
+95
+
+311.0
+
+Code pénal suisse
+
+Art. 252175
 Faux dans
 les certificats
 
@@ -6115,23 +6253,10 @@ des attestations,
 aura fait usage, pour tromper autrui, d’un écrit de cette nature,
 ou aura abusé, pour tromper autrui, d’un écrit de cette nature, véritable
 mais non à lui destiné,
-
-166
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
-167 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
-
-93
-
-311.0
-
-Code pénal suisse
-
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
 Art. 253
+
 Obtention
 frauduleuse
 d’une constatation fausse
@@ -6169,34 +6294,40 @@ Art. 256
 Déplacement
 de bornes
 
+175
+
+96
+
 Celui qui, dans le dessein de porter atteinte aux intérêts pécuniaires ou
 aux droits d’autrui, ou de se procurer ou de procurer à un tiers un
-avantage illicite, aura supprimé, déplacé, rendu méconnaissable, falsifié ou placé à faux une borne ou tout autre signe de démarcation sera
+avantage illicite, aura supprimé, déplacé, rendu méconnaissable, falsi-
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
+
+311.0
+
+Code pénal suisse
+
+fié ou placé à faux une borne ou tout autre signe de démarcation sera
 puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
 Art. 257
-
 Déplacement de
 signaux
 trigonométriques
 ou limnimétriques
-
-94
 
 Celui qui aura supprimé, déplacé, rendu méconnaissable ou placé à
 faux un signal public trigonométrique ou limnimétrique sera puni
 d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
 
-311.0
-
-Code pénal suisse
-
 Titre 12
 
 Crimes ou délits contre la paix publique
 
-Art. 258168
+Art. 258176
 Menaces
 alarmant
 la population
@@ -6205,7 +6336,7 @@ Celui qui aura jeté l’alarme dans la population par la menace ou
 l’annonce fallacieuse d’un danger pour la vie, la santé ou la propriété
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-Art. 259169
+Art. 259177
 
 Provocation
 publique au
@@ -6230,7 +6361,21 @@ liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Il n’encourra aucune peine s’il s’est retiré sur sommation de l’auto-
 
 rité sans avoir commis de violences ni provoqué à en commettre.
-Art 260bis 170
+
+176
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
+177 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
+(RO 1982 1530 1534; FF 1980 I 1216).
+
+97
+
+311.0
+
+Code pénal suisse
+
+Art 260bis 178
 Actes
 préparatoires
 délictueux
@@ -6246,25 +6391,9 @@ Art. 112 Assassinat
 Art. 122 Lésions corporelles graves
 Art. 140 Brigandage
 Art. 183 Séquestration et enlèvement
-
-168
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2290 2309; FF 1991 II 933).
-169 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
-(RO 1982 1530 1534; FF 1980 I 1216).
-170 Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
-(RO 1982 1530 1534; FF 1980 I 1216).
-
-95
-
-311.0
-
-Code pénal suisse
-
 Art. 185 Prise d’otage
 Art. 221 Incendie intentionnel
-Art. 264 Génocide.171
+Art. 264 Génocide.179
 2 Celui
 
 qui, de son propre mouvement, aura renoncé à poursuivre
@@ -6273,8 +6402,8 @@ jusqu’au bout son activité préparatoire, sera exempté de toute peine.
 3 Est également punissable celui qui commet les actes préparatoires à
 
 l’étranger lorsque les infractions doivent être commises en Suisse.
-L’art. 3, al. 2, est applicable.172
-Art. 260ter 173
+L’art. 3, al. 2, est applicable.180
+Art. 260ter 181
 Organisation
 criminelle
 
@@ -6284,30 +6413,19 @@ violence criminels ou de se procurer des revenus par des moyens criminels,
 celui qui aura soutenu une telle organisation dans son activité criminelle,
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
-2. Le juge pourra atténuer librement la peine (art. 48a)174 à l’égard de
+2. Le juge pourra atténuer librement la peine (art. 48a)182 à l’égard de
 celui qui se sera efforcé d’empêcher la poursuite de l’activité criminelle de l’organisation.
-3. Est également punissable celui qui aura commis l’infraction à
-l’étranger si l’organisation exerce ou doit exercer son activité criminelle en tout ou en partie en Suisse. L’art. 3, al. 2, est applicable.175
-Art. 260quater 176
 
-Mise en danger
-de la sécurité
-publique au
-moyen d’armes
+178
+179
+180
+181
+182
 
-171
-172
-173
-174
-175
-176
+98
 
-96
-
-Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers
-une arme à feu, une arme prohibée par la loi, un élément essentiel
-d’arme, des accessoires d’armes, des munitions ou des éléments de
-
+Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
+(RO 1982 1530 1534; FF 1980 I 1216).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
 Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis
@@ -6316,20 +6434,28 @@ Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 
 (RO 1994 1614 1618; FF 1993 III 269).
 Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis
-le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-Introduit par l’art. 41 de la loi du 20 juin 1997 sur les armes, en vigueur depuis le
-1er janv. 1999 (RS 514.54).
 
 Code pénal suisse
 
 311.0
 
+3. Est également punissable celui qui aura commis l’infraction à
+l’étranger si l’organisation exerce ou doit exercer son activité criminelle en tout ou en partie en Suisse. L’art. 3, al. 2, est applicable.183
+Art. 260quater 184
+Mise en danger
+de la sécurité
+publique au
+moyen d’armes
+
+Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers
+une arme à feu, une arme prohibée par la loi, un élément essentiel
+d’arme, des accessoires d’armes, des munitions ou des éléments de
 munitions, ou en aura fait le courtage, alors qu’il savait ou devait présumer qu’ils serviraient à la commission d’un délit ou d’un crime, sera
 puni d’une peine privative de liberté de cinq ans au plus ou d’une
-peine pécuniaire,177 pour autant qu’il ne remplisse pas les éléments
+peine pécuniaire,185 pour autant qu’il ne remplisse pas les éléments
 constitutifs d’une infraction plus grave.
-Art. 260quinquies 178
+Art. 260quinquies 186
+
 Financement
 du terrorisme
 
@@ -6360,25 +6486,29 @@ des cultes
 Celui qui, publiquement et de façon vile, aura offensé ou bafoué les
 convictions d’autrui en matière de croyance, en particulier de croyance
 en Dieu, ou aura profané les objets de la vénération religieuse,
-celui qui aura méchamment empêché de célébrer ou troublé ou publiquement bafoué un acte cultuel garanti par la Constitution,
-celui qui, méchamment, aura profané un lieu ou un objet destiné à un
-culte ou à un acte cultuel garantis par la Constitution,
-sera puni d’une peine pécuniaire de 180 jours-amende au plus.
 
-177
+183
 
-Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis
+le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+184 Introduit par l’art. 41 de la loi du 20 juin 1997 sur les armes, en vigueur depuis le
+1er janv. 1999 (RS 514.54).
+185 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-178 Introduit par le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur
+186 Introduit par le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur
 depuis le 1er oct. 2003 (RO 2003 3043 3047; FF 2002 5014).
 
-97
+99
 
 311.0
 
 Code pénal suisse
 
-Art. 261bis 179
+celui qui aura méchamment empêché de célébrer ou troublé ou publiquement bafoué un acte cultuel garanti par la Constitution,
+celui qui, méchamment, aura profané un lieu ou un objet destiné à un
+culte ou à un acte cultuel garantis par la Constitution,
+sera puni d’une peine pécuniaire de 180 jours-amende au plus.
+Art. 261bis 187
 Discrimination
 raciale
 
@@ -6413,22 +6543,10 @@ peine pécuniaire.
 2. Celui qui, contre la volonté de l’ayant droit, aura soustrait un cadavre humain, une partie d’un cadavre humain, ou les cendres d’un mort
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-Art. 263
 
-Actes commis
-en état d’irresponsabilité
-fautive
+187
 
-179
-
-98
-
-1 Celui
-
-qui, étant en état d’irresponsabilité causée par ivresse ou
-intoxication dues à sa faute, aura commis un acte réprimé comme
-crime ou délit sera puni d’une peine pécuniaire de 180 jours-amende
-au plus.
+100
 
 Introduit par l’art. 1 de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 2887 2889; FF 1992 III 265).
@@ -6437,18 +6555,30 @@ Introduit par l’art. 1 de la LF du 18 juin 1993, en vigueur depuis le 1er janv
 
 Code pénal suisse
 
+Art. 263
+Actes commis
+en état d’irresponsabilité
+fautive
+
+1 Celui
+
+qui, étant en état d’irresponsabilité causée par ivresse ou
+intoxication dues à sa faute, aura commis un acte réprimé comme
+crime ou délit sera puni d’une peine pécuniaire de 180 jours-amende
+au plus.
+
 2 La peine sera une peine privative de liberté de trois ans au plus ou
 
 une peine pécuniaire, si la peine privative de liberté est la seule peine
-prévue par la disposition qui réprime le crime commis dans cet état.180
+prévue par la disposition qui réprime le crime commis dans cet état.188
 
 Titre 12bis
 Délits contre les intérêts de la communauté
-internationale181
-Art. 264182
+internationale189
+Art. 264190
 Génocide
 
-Sera puni d’une peine privative de liberté à vie ou d’une peine privative de liberté de dix ans au moins183 celui qui, dans le dessein de
+Sera puni d’une peine privative de liberté à vie ou d’une peine privative de liberté de dix ans au moins191 celui qui, dans le dessein de
 détruire, en tout ou en partie, un groupe national, racial, religieux ou
 ethnique:
 a.
@@ -6471,22 +6601,14 @@ aura transféré ou fait transférer de force des enfants du groupe
 
 2 Est également punissable celui qui aura agi à l’étranger, s’il se trouve
 
-en Suisse et qu’il ne peut être extradé. L’art. 6bis, ch. 2,184 est applicable.
-3 Les dispositions relatives à l’autorisation de poursuivre qui figurent à
+en Suisse et qu’il ne peut être extradé. L’art. 6bis, ch. 2,192 est applicable.
 
-l’art. 366, al. 2, let. b,185 aux art. 14 et 15 de la loi du 14 mars 1958 sur
-la responsabilité186 et aux art. 1 et 4 de la loi du 26 mars 1934 sur les
-garanties politiques187 ne sont pas applicables au génocide.
+188
+189
+190
 
-180
-181
-182
-
-183
-184
-185
-186
-187
+191
+192
 
 Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
@@ -6498,16 +6620,18 @@ le 15 déc. 2000 (RO 2000 2725 2729; FF 1999 4911).
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 Actuellement «art. 7 al. 4 et 5».
-Actuellement «art. 347 al. 2 let. b».
-RS 170.32
-[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe
-ch. I 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]
 
-99
+101
 
 311.0
 
 Code pénal suisse
+
+3 Les dispositions relatives à l’autorisation de poursuivre qui figurent à
+
+l’art. 366, al. 2, let. b,193 aux art. 14 et 15 de la loi du 14 mars 1958 sur
+la responsabilité194 et aux art. 1 et 4 de la loi du 26 mars 1934 sur les
+garanties politiques195 ne sont pas applicables au génocide.
 
 Titre 13
 Crimes ou délits contre l’Etat et la défense nationale
@@ -6519,13 +6643,13 @@ Haute trahison
 
 Celui qui aura commis un acte tendant
 à modifier par la violence la Constitution ou la Constitution d’un
-canton188,
+canton196,
 à renverser par la violence les autorités politiques instituées par la
 Constitution, ou à les mettre par la violence dans l’impossibilité
 d’exercer leur pouvoir,
 ou à détacher par la violence une partie du territoire suisse d’avec la
 Confédération ou une partie du territoire cantonal d’avec un canton,
-sera puni d’une peine privative de liberté d’un an au moins189.
+sera puni d’une peine privative de liberté d’un an au moins197.
 Art. 266
 
 Atteinte a l’indépendance de la
@@ -6538,43 +6662,45 @@ ou à provoquer de la part d’une puissance étrangère, dans les affaires
 de la Confédération, une immixtion de nature à mettre en danger
 l’indépendance de la Confédération,
 sera puni d’une peine privative de liberté d’un an au moins.
-2.190 Celui qui aura noué des intelligences avec le gouvernement d’un
+2.198 Celui qui aura noué des intelligences avec le gouvernement d’un
 Etat étranger ou avec un de ses agents dans le dessein de provoquer
 une guerre contre la Confédération sera puni d’une peine privative de
 liberté de trois ans au moins.
+
+193
+194
+195
+
+Actuellement «art. 347 al. 2 let. b».
+RS 170.32
+[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe
+ch. I 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]
+196 RS 131.211/.235
+197 Nouvelle expression selon le ch. II 1 al. 11 de la LF du 13 déc. 2002, en vigueur depuis le
+1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
+modification dans tout le présent Livre.
+198 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+(RO 1951 1 16; FF 1949 I 1233).
+
+102
+
+Code pénal suisse
+
+311.0
+
 Dans les cas graves, le juge pourra prononcer une peine privative de
 liberté à vie.
-Art. 266bis 191
-
+Art. 266bis 199
 Entreprises
 et menées de
 l’étranger contre
 la sécurité de
 la Suisse
 
-188
-189
-
 1 Celui qui, à l’effet de provoquer ou de soutenir des entreprises ou
 
 menées de l’étranger contre la sécurité de la Suisse, sera entré en rapport avec un Etat étranger, ou avec des partis étrangers, ou avec
 d’autres organisations à l’étranger, ou avec leurs agents, ou aura lancé
-
-RS 131.211/.235
-Nouvelle expression selon le ch. II 1 al. 11 de la LF du 13 déc. 2002, en vigueur depuis le
-1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787). Il a été tenu compte de cette
-modification dans tout le présent Livre.
-190 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
-(RO 1951 1 16; FF 1949 I 1233).
-191 Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
-(RO 1951 1 16; FF 1949 I 1233).
-
-100
-
-Code pénal suisse
-
-311.0
-
 ou propagé des informations inexactes ou tendancieuses, sera puni
 d’une peine privative de liberté de cinq ans au plus ou d’une peine
 pécuniaire.
@@ -6586,19 +6712,35 @@ Trahison
 diplomatique
 
 1. Celui qui, intentionnellement, aura révélé ou rendu accessible à un
-Etat étranger ou à l’un de ses agents un secret que l’intérêt de la Confédération commandait de garder,192
+Etat étranger ou à l’un de ses agents un secret que l’intérêt de la Confédération commandait de garder,200
 celui qui aura falsifié, détruit, fait disparaître ou soustrait des titres ou
 des moyens de preuve relatifs à des rapports de droit entre la Confédération ou un canton et un Etat étranger et aura ainsi, intentionnellement, compromis des intérêts de la Confédération ou d’un canton,
 celui qui, en sa qualité de représentant de la Confédération, aura intentionnellement conduit au détriment de celle-ci des négociations avec
 un gouvernement étranger,
 sera puni d’une peine privative de liberté d’un an au moins.
-2.193 Celui qui, intentionnellement, aura révélé ou rendu accessible au
+2.201 Celui qui, intentionnellement, aura révélé ou rendu accessible au
 public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou
 d’une peine pécuniaire.
-3.194 La peine sera une peine privative de liberté de trois ans au plus
+3.202 La peine sera une peine privative de liberté de trois ans au plus
 ou une peine pécuniaire si le délinquant a agi par négligence.
-Art. 268
 
+199
+
+Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+(RO 1951 1 16; FF 1949 I 1233).
+200 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998
+(RO 1998 852 856; FF 1996 IV 533).
+201 Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998
+(RO 1998 852 856; FF 1996 IV 533).
+202 Anciennement ch. 2.
+
+103
+
+311.0
+
+Code pénal suisse
+
+Art. 268
 Déplacement
 de bornes
 officielles
@@ -6607,7 +6749,7 @@ Celui qui aura supprimé, déplacé, rendu méconnaissable, falsifié ou
 placé à faux une borne ou tout autre signe destiné à marquer les frontières de la Confédération, d’un canton ou d’une commune sera puni
 d’une peine privative de liberté de cinq ans au plus ou d’une peine
 pécuniaire.
-Art. 269195
+Art. 269203
 
 Violation de
 la souveraineté
@@ -6617,24 +6759,8 @@ la Suisse
 Celui qui aura pénétré sur le territoire suisse contrairement au droit
 des gens sera puni d’une peine privative de liberté ou d’une peine
 pécuniaire.
-
-192
-
-Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998
-(RO 1998 852 856; FF 1996 IV 533).
-193 Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998
-(RO 1998 852 856; FF 1996 IV 533).
-194 Anciennement ch. 2.
-195 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
-(RO 1951 1 16; FF 1949 I 1233). Voir aussi RO 57 1364.
-
-101
-
-311.0
-
-Code pénal suisse
-
 Art. 270
+
 Atteinte
 aux emblèmes
 suisses
@@ -6643,7 +6769,7 @@ Celui qui, par malveillance, aura enlevé, dégradé, ou aura par des
 actes outragé un emblème suisse de souveraineté arboré par une autorité, notamment les armes ou le drapeau de la Confédération ou d’un
 canton, sera puni d’une peine privative de liberté de trois ans au plus
 ou d’une peine pécuniaire.
-Art. 271196
+Art. 271204
 
 Actes exécutés
 sans droit pour
@@ -6656,15 +6782,30 @@ autre organisation de l’étranger,
 celui qui aura favorisé de tels actes,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire et, dans les cas graves, d’une peine privative de
-liberté d’un an au moins.197
+liberté d’un an au moins.205
 2. Celui qui, en usant de violence, ruse ou menace, aura entraîné une
 personne à l’étranger pour la livrer à une autorité, à un parti ou à une
 autre organisation de l’étranger, ou pour mettre sa vie ou son intégrité
 corporelle en danger, sera puni d’une peine privative de liberté d’un an
 au moins.
 3. Celui qui aura préparé un tel enlèvement sera puni d’une peine privative de liberté ou d’une peine pécuniaire.
-Art. 272198
 
+203
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+(RO 1951 1 16; FF 1949 I 1233). Voir aussi RO 57 1364.
+204 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+(RO 1951 1 16; FF 1949 I 1233).
+205 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
+
+104
+
+Code pénal suisse
+
+311.0
+
+Art. 272206
 2. Espionnage.
 Service de
 renseignements
@@ -6677,27 +6818,12 @@ celui qui aura engagé autrui pour un tel service ou favorisé de tels
 agissements,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-
-196
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
-(RO 1951 1 16; FF 1949 I 1233).
-197 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-198 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
-(RO 1951 1 16; FF 1949 I 1233).
-
-102
-
-Code pénal suisse
-
-311.0
-
 2. Dans les cas graves, le juge prononcera une peine privative de
 liberté d’un an au moins. Sera en particulier considéré comme grave le
 fait d’avoir incité à des actes propres à compromettre la sûreté intérieure ou extérieure de la Confédération ou d’avoir donné de fausses
 informations de cette nature.
 Art. 273
+
 Service de
 renseignements
 économiques
@@ -6711,8 +6837,8 @@ un organisme officiel ou privé étranger, ou à une entreprise privée
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire ou, dans les cas graves, d’une peine privative de
 liberté d’un an au moins. En cas de peine privative de liberté, une
-peine pécuniaire peut également être prononcée.199
-Art. 274200
+peine pécuniaire peut également être prononcée.207
+Art. 274208
 
 Service de
 renseignements
@@ -6724,24 +6850,26 @@ celui qui aura engagé autrui pour un tel service ou favorisé de tels
 agissements,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-Dans les cas graves, le juge pourra prononcer une peine privative de
-liberté d’un an au moins.
-2. La correspondance et le matériel seront confisqués.
 
-199
+206
 
-Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+(RO 1951 1 16; FF 1949 I 1233).
+207 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-200 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+208 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
 
-103
+105
 
 311.0
 
 Code pénal suisse
 
-Art. 275201
+Dans les cas graves, le juge pourra prononcer une peine privative de
+liberté d’un an au moins.
+2. La correspondance et le matériel seront confisqués.
+Art. 275209
 3. Mise en
 danger de
 l’ordre
@@ -6752,9 +6880,9 @@ constitutionnel
 
 Celui qui aura commis un acte tendant à troubler ou à modifier d’une
 manière illicite l’ordre fondé sur la Constitution ou la Constitution
-d’un canton202, sera puni d’une peine privative de liberté de cinq ans
+d’un canton210, sera puni d’une peine privative de liberté de cinq ans
 au plus ou d’une peine pécuniaire.
-Art. 275bis 203
+Art. 275bis 211
 
 Propagande
 subversive
@@ -6763,7 +6891,7 @@ Celui qui aura fait une propagande étrangère tendant à renverser par la
 violence l’ordre constitutionnel de la Confédération ou d’un canton
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-Art. 275ter 204
+Art. 275ter 212
 
 Groupements
 illicites
@@ -6787,31 +6915,31 @@ et incitation
 des devoirs
 militaires
 
+209
+
 1. Celui qui aura publiquement provoqué à la désobéissance à un
 ordre militaire, à une violation des devoirs de service, au refus de servir ou à la désertion,
 celui qui aura incité une personne astreinte au service à commettre une
 de ces infractions,
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une
-peine pécuniaire.
-2. La peine sera une peine privative de liberté ou une peine pécuniaire
-si le délinquant a provoqué ou incité à la mutinerie ou au complot.
-
-201
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
-202 RS 131.211/.235
-203 Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+210 RS 131.211/.235
+211 Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
-204 Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+212 Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
 
-104
+106
 
 311.0
 
 Code pénal suisse
 
+sera puni d’une peine privative de liberté de trois ans au plus ou d’une
+peine pécuniaire.
+2. La peine sera une peine privative de liberté ou une peine pécuniaire
+si le délinquant a provoqué ou incité à la mutinerie ou au complot.
 Art. 277
 Falsification
 d’ordre de mise
@@ -6862,15 +6990,14 @@ demande de référendum ou d’initiative,
 celui qui, par la violence ou par la menace d’un dommage sérieux,
 aura contraint un électeur à exercer un de ces droits, ou à l’exercer
 dans un sens déterminé,
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une
-peine pécuniaire.
-
-105
+107
 
 311.0
 
 Code pénal suisse
 
+sera puni d’une peine privative de liberté de trois ans au plus ou d’une
+peine pécuniaire.
 Art. 281
 Corruption
 électorale
@@ -6901,16 +7028,16 @@ voix ou les signatures, ou en constatant le résultat par un procès-verbal
 contraire à la vérité,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-2.205 Si le délinquant a agi en une qualité officielle, la peine sera une
+2.213 Si le délinquant a agi en une qualité officielle, la peine sera une
 peine privative de liberté de trois ans au plus ou une peine pécuniaire
 de 30 jours-amende au moins. En cas de peine privative de liberté, une
 peine pécuniaire peut également être prononcée.
-Art. 282bis 206
+Art. 282bis 214
 
 Captation
 de suffrages
 
-205
+213
 
 Celui qui recueille, remplit ou modifie systématiquement des bulletins
 de vote ou qui distribue des bulletins ainsi remplis ou modifiés sera
@@ -6918,10 +7045,10 @@ puni d’une amende.
 
 Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-206 Introduit par l’art. 88 ch. 1 de la LF du 17 déc. 1976 sur les droits politiques, en vigueur
+214 Introduit par l’art. 88 ch. 1 de la LF du 17 déc. 1976 sur les droits politiques, en vigueur
 depuis le 1er juillet 1978 (RS 161.1).
 
-106
+108
 
 311.0
 
@@ -6935,7 +7062,7 @@ Celui qui, par des procédés illicites, aura réussi à découvrir dans quel
 sens un ou plusieurs électeurs usent de leur droit de vote sera puni
 d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
-Art. 284207
+Art. 284215
 
 Titre 15
 
@@ -6947,7 +7074,7 @@ menace contre
 les autorités et
 les fonctionnaires
 
-1.208 Celui qui, en usant de violence ou de menace, aura empêché une
+1.216 Celui qui, en usant de violence ou de menace, aura empêché une
 autorité, un membre d’une autorité ou un fonctionnaire de faire un acte
 entrant dans ses fonctions, les aura contraints à faire un tel acte ou se
 sera livré à des voies de fait sur eux pendant qu’ils y procédaient, sera
@@ -6958,8 +7085,8 @@ auront pris part à l’attroupement seront punis d’une peine privative de
 liberté de trois ans au plus ou d’une peine pécuniaire.
 Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de
 trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au
-moins.209
-Art. 286210
+moins.217
+Art. 286218
 
 Opposition
 aux actes
@@ -6967,22 +7094,22 @@ de l’autorité
 
 Celui qui aura empêché une autorité, un membre d’une autorité ou un
 fonctionnaire de faire un acte entrant dans ses fonctions sera puni
-d’une peine pécuniaire de 30 jours-amende au plus.211
+d’une peine pécuniaire de 30 jours-amende au plus.219
 
-207
-208
+215
+216
 
 Abrogé par le ch. I de la LF du 18 mars 1971 (RO 1971 777; FF 1965 I 569).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
-209 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+217 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-210 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+218 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
-211 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+219 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-107
+109
 
 311.0
 
@@ -6994,7 +7121,7 @@ de fonctions
 
 Celui qui, dans un dessein illicite, aura usurpé l’exercice d’une fonction ou le pouvoir de donner des ordres militaires sera puni d’une
 peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-Art. 288212
+Art. 288220
 Art. 289
 
 Soustraction
@@ -7044,9 +7171,9 @@ secrets en vertu de la loi ou d’une décision prise par l’autorité dans les
 limites de sa compétence sera puni d’une amende.
 2 La complicité est punissable.
 
-212
+220
 
-108
+110
 
 Abrogé par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption)
 (RO 2000 1121; FF 1999 5045).
@@ -7057,7 +7184,7 @@ Code pénal suisse
 
 3 Le juge pourra renoncer à toute peine si le secret livré à la publicité
 
-est de peu d’importance.213
+est de peu d’importance.221
 Art. 294
 Infraction à
 l’interdiction
@@ -7066,13 +7193,13 @@ profession
 
 Celui qui, au mépris de l’interdiction prononcée contre lui par jugement pénal, aura exercé une profession, une industrie ou un commerce
 sera puni d’une peine privative de liberté d’un an au plus ou d’une
-peine pécuniaire.214
-Art. 295215
+peine pécuniaire.222
+Art. 295223
 
 Titre 16
 Crimes ou délits de nature à compromettre les relations
 avec l’étranger
-Art. 296216
+Art. 296224
 Outrages aux
 Etats étrangers
 
@@ -7080,17 +7207,17 @@ Celui qui, publiquement, aura outragé un Etat étranger dans la personne de son
 de ses agents diplomatiques ou d’un de ses délégués officiels à une
 conférence diplomatique siégeant en Suisse ou d’un de ses représentants officiels au sein d’une institution interétatique ou de son organisation établie ou siégeant en Suisse, sera puni d’une peine privative de
 liberté de trois ans au plus ou d’une peine pécuniaire.
-Art. 297217
+Art. 297225
 
 Outrages à des
 institutions
 interétatiques
 
-213
-214
-215
-216
-217
+221
+222
+223
+224
+225
 
 Celui qui, publiquement, aura outragé une institution interétatique ou
 son organisation établie ou siégeant en Suisse dans la personne d’un
@@ -7108,7 +7235,7 @@ Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 j
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
 
-109
+111
 
 311.0
 
@@ -7170,13 +7297,13 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
 2. La correspondance et le matériel seront confisqués.
 
-110
+112
 
 Code pénal suisse
 
 311.0
 
-Art. 302218
+Art. 302226
 Poursuite
 
 1 Les crimes et les délits prévus au présent titre ne seront poursuivis
@@ -7189,7 +7316,7 @@ l’art. 296 et par un organe de l’institution interétatique dans les cas
 visés à l’art. 297. En temps de service actif, il pourra ordonner la poursuite même en l’absence d’une telle requête.
 3 Dans les cas prévus aux art. 296 et 297, l’action pénale se prescrit
 
-par deux ans.219
+par deux ans.227
 
 Titre 17
 Crimes ou délits contre l’administration de la justice
@@ -7220,14 +7347,14 @@ peine pécuniaire.
 2. Dans les cas de très peu de gravité, le juge pourra exempter le
 délinquant de toute peine.
 
-218
+226
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
-219 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale),
+227 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale),
 en vigueur depuis le 1er oct. 2002 (RO 2002 2986 2988; FF 2002 2512 1579).
 
-111
+113
 
 311.0
 
@@ -7240,19 +7367,19 @@ l’action pénale
 1 Celui qui aura soustrait une personne à une poursuite pénale ou à
 
 l’exécution d’une peine ou d’une des mesures prévues aux art. 59 à 61,
-63 et 64220 sera puni d’une peine privative de liberté de trois ans au
+63 et 64228 sera puni d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
 1bis Encourra la même peine celui qui aura soustrait une personne à
 une poursuite pénale ouverte à l’étranger ou à l’exécution d’une peine
 privative de liberté ou d’une mesure relevant des art. 59 à 61, 63 ou 64
-prononcées à l’étranger pour un des crimes visés à l’art. 101.221
+prononcées à l’étranger pour un des crimes visés à l’art. 101.229
 2 Le juge pourra exempter le délinquant de toute peine si les relations
 
 de celui-ci avec la personne par lui favorisée sont assez étroites pour
 rendre sa conduite excusable.
-Art. 305bis 222
+Art. 305bis 230
 Blanchiment
-d’argent223
+d’argent231
 
 1. Celui qui aura commis un acte propre à entraver l’identification de
 l’origine, la découverte ou la confiscation de valeurs patrimoniales
@@ -7261,18 +7388,18 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
 2. Dans les cas graves, la peine sera une peine privative de liberté de
 cinq ans au plus ou une peine pécuniaire. En cas de peine privative de
-liberté, une peine pécuniaire de 500 jours-amende au plus est également prononcée.224
+liberté, une peine pécuniaire de 500 jours-amende au plus est également prononcée.232
 Le cas est grave, notamment lorsque le délinquant:
 
-220
-221
+228
+229
 
-222
-223
-224
-225
+230
+231
+232
+233
 
-112
+114
 
 a.
 
@@ -7281,7 +7408,7 @@ agit comme membre d’une organisation criminelle;
 b.
 
 agit comme membre d’une bande formée pour se livrer de
-manière systématique au blanchiment d’argent225;
+manière systématique au blanchiment d’argent233;
 
 c.
 
@@ -7308,24 +7435,24 @@ Code pénal suisse
 
 3. Le délinquant est aussi punissable lorsque l’infraction principale a
 été commise à l’étranger et lorsqu’elle est aussi punissable dans l’Etat
-où elle a été commise.226
-Art. 305ter 227
+où elle a été commise.234
+Art. 305ter 235
 Défaut
 de vigilance
 en matière
 d’opérations
 financières et
-droit de communication228
+droit de communication236
 
 1 Celui qui, dans l’exercice de sa profession, aura accepté, gardé en
 
 dépôt ou aidé à placer ou à transférer des valeurs patrimoniales appartenant à un tiers et qui aura omis de vérifier l’identité de l’ayant droit
 économique avec la vigilance que requièrent les circonstances, sera
 puni d’une peine privative de liberté d’un an au plus ou d’une peine
-pécuniaire.229
+pécuniaire.237
 2 Les personnes visées par l’al. 1 ont le droit de communiquer aux
 
-autorités suisses de poursuite pénale et aux autorités fédérales désignées par la loi les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime.230
+autorités suisses de poursuite pénale et aux autorités fédérales désignées par la loi les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime.238
 Art. 306
 Fausse
 déclaration
@@ -7339,7 +7466,7 @@ vérité et rendu attentif aux suites pénales, une fausse déclaration constitu
 de trois ans au plus ou d’une peine pécuniaire.
 2 Si le déclarant a prêté serment ou s’il a promis solennellement de
 dire la vérité, la peine sera une peine privative de liberté de trois ans
-au plus ou une peine pécuniaire de 90 jours-amende au moins.231
+au plus ou une peine pécuniaire de 90 jours-amende au moins.239
 
 Art. 307
 Faux témoignage, faux
@@ -7347,12 +7474,12 @@ rapport, fausse
 traduction en
 justice
 
-226
-227
-228
-229
-230
-231
+234
+235
+236
+237
+238
+239
 
 1 Celui qui, étant témoin, expert, traducteur ou interprète en justice,
 
@@ -7373,7 +7500,7 @@ Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-113
+115
 
 311.0
 
@@ -7381,8 +7508,8 @@ Code pénal suisse
 
 2 Si le déclarant a prêté serment ou s’il a promis solennellement de
 dire la vérité, la peine sera une peine privative de liberté de cinq ans
-au plus ou une peine pécuniaire de 180 jours-amende au moins.232
-3 La peine sera une peine pécuniaire de 180 jours-amende au plus233 si
+au plus ou une peine pécuniaire de 180 jours-amende au moins.240
+3 La peine sera une peine pécuniaire de 180 jours-amende au plus241 si
 la fausse déclaration a trait à des faits qui ne peuvent exercer aucune
 influence sur la décision du juge.
 
@@ -7395,13 +7522,13 @@ de peines
 307 a rectifié sa fausse dénonciation ou sa fausse déclaration de son
 propre mouvement et avant qu’il en soit résulté un préjudice pour les
 droits d’autrui, le juge pourra atténuer la peine (art. 48a); il pourra
-aussi exempter le délinquant de toute peine.234
+aussi exempter le délinquant de toute peine.242
 2 Si l’auteur d’un crime ou d’un délit prévu aux art. 306 et 307 a fait
 
 une déclaration fausse parce que, en disant la vérité, il se serait exposé
 ou aurait exposé l’un de ses proches à une poursuite pénale, le juge
-pourra atténuer la peine (art. 48a).235
-Art. 309236
+pourra atténuer la peine (art. 48a).243
+Art. 309244
 Affaires
 administratives
 et procédure
@@ -7425,13 +7552,13 @@ Art. 310
 Faire évader
 des détenus
 
-232
-233
-234
-235
-236
+240
+241
+242
+243
+244
 
-114
+116
 
 1. Celui qui, en usant de violence, de menace ou de ruse, aura fait
 évader une personne arrêtée, détenue, ou internée dans un établissement par décision de l’autorité ou lui aura prêté assistance pour
@@ -7459,7 +7586,7 @@ auront pris part à l’attroupement seront punis d’une peine privative de
 liberté de trois ans au plus ou d’une peine pécuniaire.
 Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de
 trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au
-moins.237
+moins.245
 Art. 311
 Mutinerie
 de détenus
@@ -7472,10 +7599,10 @@ de contraindre, par la violence ou la menace de violences, un fonctionnaire de l
 surveiller à faire un acte ou à s’en abstenir,
 ou de s’évader en usant de violence,
 seront punis d’une peine privative de liberté de trois ans au plus ou
-d’une peine pécuniaire de 30 jours-amende au moins.238
+d’une peine pécuniaire de 30 jours-amende au moins.246
 2. Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté
 de cinq ans au plus ou d’une peine pécuniaire de 90 jours-amende au
-moins.239
+moins.247
 
 Titre 18
 Infractions contre les devoirs de fonction
@@ -7489,16 +7616,16 @@ dessein de nuire à autrui, auront abusé des pouvoirs de leur charge,
 seront punis d’une peine privative de liberté de cinq ans au plus ou
 d’une peine pécuniaire.
 
-237
+245
 
 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-238 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+246 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
-239 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
+247 Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-115
+117
 
 311.0
 
@@ -7511,7 +7638,7 @@ Le fonctionnaire qui, dans un dessein de lucre, aura perçu des taxes,
 des émoluments ou des indemnités non dus ou excédant le tarif légal
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
-Art. 314240
+Art. 314248
 
 Gestion déloyale
 des intérêts
@@ -7522,9 +7649,9 @@ de se procurer ou de procurer à un tiers un avantage illicite, auront lésé
 dans un acte juridique les intérêts publics qu’ils avaient mission de
 défendre seront punis d’une peine privative de liberté de cinq ans au
 plus ou d’une peine pécuniaire. En cas de peine privative de liberté,
-une peine pécuniaire est également prononcée.241
-Art. 315 et 316242
-Art. 317243
+une peine pécuniaire est également prononcée.249
+Art. 315 et 316250
+Art. 317251
 
 Faux dans les
 titres commis
@@ -7541,18 +7668,18 @@ d’une marque à la main ou l’exactitude d’une copie,
 seront punis d’une peine privative de liberté de cinq ans au plus ou
 d’une peine pécuniaire.
 2. La peine sera l’amende si le délinquant a agi par négligence.
-Art. 317bis 244
+Art. 317bis 252
 
 Actes
 non punissables
 
-240
-241
-242
-243
-244
+248
+249
+250
+251
+252
 
-116
+118
 
 1 Celui qui, avec l’autorisation d’un juge, fabrique, modifie ou utilise
 
@@ -7619,9 +7746,9 @@ Violation
 du secret
 professionnel
 
-245
+253
 
-1. Les ecclésiastiques, avocats, défenseurs en justice, notaires, contrôleurs astreints au secret professionnel en vertu du code des obligations245, médecins, dentistes, pharmaciens, sages-femmes, ainsi que
+1. Les ecclésiastiques, avocats, défenseurs en justice, notaires, contrôleurs astreints au secret professionnel en vertu du code des obligations253, médecins, dentistes, pharmaciens, sages-femmes, ainsi que
 leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de
 leur profession ou dont ils avaient eu connaissance dans l’exercice de
 celle-ci, seront, sur plainte, punis d’une peine privative de liberté de
@@ -7629,7 +7756,7 @@ trois ans au plus ou d’une peine pécuniaire.
 
 RS 220
 
-117
+119
 
 311.0
 
@@ -7645,7 +7772,7 @@ par écrit.
 3. Demeurent réservées les dispositions de la législation fédérale et
 cantonale statuant une obligation de renseigner une autorité ou de
 témoigner en justice.
-Art. 321bis 246
+Art. 321bis 254
 Secret
 professionnel
 en matière
@@ -7689,9 +7816,9 @@ dès le début des recherches.
 
 sion. Il en règle l’organisation et la procédure.
 
-246
+254
 
-118
+120
 
 Introduit par le ch. 4 de l’annexe à la LF du 19 juin 1992 sur le protection des données,
 en vigueur depuis le 1er juillet 1993 (RS 235.1).
@@ -7700,7 +7827,7 @@ Code pénal suisse
 
 311.0
 
-Art. 321ter 247
+Art. 321ter 255
 Violation du
 secret des postes
 et des télécommunications
@@ -7728,7 +7855,7 @@ droit ou pour prévenir la survenance de dommages.
 
 cantonales statuant une obligation de renseigner une autorité ou de
 témoigner en justice sont réservés.
-Art. 322248
+Art. 322256
 Violation de
 l’obligation des
 médias de
@@ -7737,7 +7864,7 @@ renseigner
 1 Les entreprises de médias sont tenues d’indiquer immédiatement et
 
 par écrit à toute personne qui le demande l’adresse du siège de l’entreprise et l’identité du responsable de la publication (art. 28, al. 2
-et 3).249
+et 3).257
 2 Les journaux et les périodiques doivent en outre mentionner dans
 
 chaque édition l’adresse du siège de l’entreprise de médias, les participations importantes dans d’autres entreprises ainsi que le nom du
@@ -7745,16 +7872,16 @@ rédacteur responsable. Lorsqu’un rédacteur n’est responsable que
 d’une partie du journal ou du périodique, il sera désigné comme rédacteur responsable de cette partie. Un rédacteur responsable sera désigné
 pour chaque partie du journal ou du périodique.
 
-247
+255
 
 Introduit par le ch. 2 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
 en vigueur depuis le 1er janv. 1998 (RS 784.10).
-248 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998
+256 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avril 1998
 (RO 1998 852 856; FF 1996 IV 533).
-249 Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002,
+257 Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002,
 en vigueur depuis le 1er janv. 2007 (RO 2006 3459 3535; FF 1999 1787).
 
-119
+121
 
 311.0
 
@@ -7763,19 +7890,19 @@ Code pénal suisse
 3 En cas de violation du présent article, le chef de l’entreprise sera
 
 puni de l’amende. La désignation d’une personne interposée comme
-responsable de la publication (art. 28, al. 2 et 3) est également punissable.250
-Art. 322bis 251
+responsable de la publication (art. 28, al. 2 et 3) est également punissable.258
+Art. 322bis 259
 Défaut
 d’opposition à
 une publication
 constituant une
 infraction
 
-La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication constituant une infraction252 sera punie d’une peine privative de
-liberté de trois ans au plus ou d’une peine pécuniaire253 si, intentionnellement, elle ne s’est pas opposée à la publication. Si elle a agi par
-négligence, la peine sera l’amende.254
+La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication constituant une infraction260 sera punie d’une peine privative de
+liberté de trois ans au plus ou d’une peine pécuniaire261 si, intentionnellement, elle ne s’est pas opposée à la publication. Si elle a agi par
+négligence, la peine sera l’amende.262
 
-Titre 19255 Corruption
+Titre 19263 Corruption
 Art. 322ter
 1. Corruption
 d’agents publics
@@ -7795,14 +7922,14 @@ Art. 322quater
 Corruption
 passive
 
-250
-251
-252
-253
-254
-255
+258
+259
+260
+261
+262
+263
 
-120
+122
 
 Celui qui, en tant que membre d’une autorité judiciaire ou autre, en
 tant que fonctionnaire, en tant qu’expert, traducteur ou interprète
@@ -7856,7 +7983,7 @@ Art. 322septies
 
 2. Corruption
 d’agents publics
-étrangers256
+étrangers264
 
 Celui qui aura offert, promis ou octroyé un avantage indu à une personne agissant pour un Etat étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que
 fonctionnaire, en tant qu’expert, traducteur ou interprète commis par
@@ -7868,18 +7995,18 @@ par une autorité, en tant qu’arbitre ou militaire, aura sollicité, se sera
 fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un
 avantage indu pour l’exécution ou l’omission d’un acte en relation
 avec son activité officielle et qui soit contraire à ses devoirs ou
-dépende de son pouvoir d’appréciation,257
+dépende de son pouvoir d’appréciation,265
 
-256
+264
 
 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 7 oct. 2005 portant approbation et mise en
 oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite
 conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
-257 Par. 2 introduit par l’art. 2 ch. 2 de l’AF du 7 oct. 2005 portant approbation et mise en
+265 Par. 2 introduit par l’art. 2 ch. 2 de l’AF du 7 oct. 2005 portant approbation et mise en
 oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite
 conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
 
-121
+123
 
 311.0
 
@@ -7891,14 +8018,14 @@ Art. 322octies
 3. Dispositions
 communes
 
-1. …258
+1. …266
 2. Ne constituent pas des avantages indus les avantages autorisés par
 le règlement de service et ceux qui, de faible importance, sont conformes aux usages sociaux.
 3. Les particuliers qui accomplissent des tâches publiques sont assimilés aux agents publics.
 
-Titre 20259
+Titre 20267
 Contraventions à des dispositions du droit fédéral
-Art. 323260
+Art. 323268
 Inobservation
 par le débiteur
 des règles de la
@@ -7907,10 +8034,10 @@ poursuite pour
 dettes ou de
 faillite
 
-Seront punis de l’amende:261
+Seront punis de l’amende:269
 1. Le débiteur qui, avisé conformément à la loi, n’aura pas assisté en
 personne à une saisie ou à une prise d’inventaire et ne s’y sera pas fait
-représenter (art. 91, al. 1, ch. 1, 163, al. 2, 345, al. 1,262 LP263);
+représenter (art. 91, al. 1, ch. 1, 163, al. 2, 345, al. 1,270 LP271);
 2. Le débiteur qui, lors d’une saisie ou de l’exécution d’un séquestre,
 n’aura pas indiqué jusqu’à due concurrence tous les biens qui lui
 appartiennent, même ceux qui ne sont pas en sa possession, ainsi que
@@ -7919,22 +8046,22 @@ art. 275 LP);
 3. Le débiteur qui, lors d’une prise d’inventaire, n’aura pas indiqué de
 façon complète tous les biens qui lui appartiennent, même ceux qui ne
 sont pas en sa possession, ainsi que ses créances et autres droits contre
-des tiers (art. 163, al. 2, 345, al. 1,264 LP);
+des tiers (art. 163, al. 2, 345, al. 1,272 LP);
 4. Le failli qui n’aura pas indiqué tous ses biens à l’office des faillites,
 ou ne les aura pas mis à sa disposition (art. 222, al. 1, LP);
 5. Le failli qui, pendant la durée de la liquidation, ne sera pas resté à
 la disposition de l’administration de la faillite, à moins qu’il n’en ait
 été expressément dispensé (art. 229, al. 1, LP).
 
-258
-259
-260
-261
-262
-263
-264
+266
+267
+268
+269
+270
+271
+272
 
-122
+124
 
 Abrogé par le ch. II 2 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007
 (RO 2006 3459 3535; FF 1999 1787).
@@ -7951,7 +8078,7 @@ Code pénal suisse
 
 311.0
 
-Art. 324265
+Art. 324273
 Inobservation
 par un tiers des
 règles de la
@@ -7966,7 +8093,7 @@ Seront punis de l’amende:
 1. Toute personne adulte qui n’aura pas indiqué à l’office des faillites
 tous les biens d’un failli décédé ou en fuite avec lequel elle faisait
 ménage commun, ou ne les aura pas mis à la disposition de l’office
-(art. 222, al. 2, LP266);
+(art. 222, al. 2, LP274);
 2. Le débiteur d’un failli qui ne se sera pas annoncé dans le délai légal
 (art. 232, al. 2, ch. 3, LP);
 3. Celui qui, soit en qualité de créancier gagiste, soit à tout autre titre,
@@ -7990,7 +8117,7 @@ celui qui, intentionnellement ou par négligence, aura contrevenu à
 l’obligation légale de conserver ses livres, lettres et télégrammes
 d’affaires,
 sera puni d’une amende.
-Art. 325bis 267
+Art. 325bis 275
 
 Inobservation
 des prescriptions
@@ -8004,18 +8131,18 @@ commerciaux
 Celui qui, en menaçant le locataire de désavantages tels que la résiliation du bail, l’aura empêché ou aura tenté de l’empêcher de contester
 le montant du loyer ou d’autres prétentions du bailleur,
 celui qui aura dénoncé le bail parce que le locataire sauvegarde ou se
-propose de sauvegarder les droits que lui confère le code des obligations268,
+propose de sauvegarder les droits que lui confère le code des obligations276,
 
-265
+273
 
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-266 RS 281.1
-267 Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
+274 RS 281.1
+275 Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
 ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
-268 RS 220
+276 RS 220
 
-123
+125
 
 311.0
 
@@ -8026,7 +8153,7 @@ loyer ou aura fait valoir ou tenté de faire valoir d’autres prétentions à
 la suite de l’échec de la tentative de conciliation ou à la suite d’une
 décision judiciaire,
 sera, sur plainte du locataire, puni d’une amende.
-Art. 326269
+Art. 326277
 Personnes
 morales, sociétés
 commerciales et
@@ -8034,7 +8161,7 @@ entreprises
 individuelles
 1. ...
 
-Art. 326bis 270
+Art. 326bis 278
 2. En cas de
 l’art. 325bis
 
@@ -8052,7 +8179,7 @@ supprimer les effets, encourt la même peine que l’auteur.
 
 senté est une personne morale, une société en nom collectif, une société en commandite, une entreprise individuelle ou une collectivité sans
 personnalité juridique, l’al. 2 s’applique aux organes et à leurs membres, associés gérants, dirigeants effectifs ou liquidateur fautifs.
-Art. 326ter 271
+Art. 326ter 279
 Contravention
 aux dispositions
 concernant les
@@ -8060,24 +8187,24 @@ raisons de
 commerce et les
 noms
 
-269
+277
 
 Celui qui, pour désigner une succursale ou un sujet inscrits au registre
-du commerce, utilise une dénomination non conforme à cette inscription et de nature à enduire en erreur,
+du commerce, utilise une dénomination non conforme à cette inscription et de nature à induire en erreur,
 celui qui, pour désigner une succursale ou un sujet non inscrits au
 registre du commerce, utilise une dénomination trompeuse,
 
 Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007
 (RO 2006 3459 3535; FF 1999 1787).
-270 Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
+278 Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
 ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
-271 Introduit par le ch. I de la LF du 17 juin 1994 (RO 1994 2290; FF 1991 II 933).
+279 Introduit par le ch. I de la LF du 17 juin 1994 (RO 1994 2290; FF 1991 II 933).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 
-124
+126
 
 Code pénal suisse
 
@@ -8085,8 +8212,8 @@ Code pénal suisse
 
 celui qui créé l’illusion qu’un sujet étranger non inscrit au registre du
 commerce a son siège ou une succursale en Suisse,
-est puni d’une amende272.
-Art. 326quater 273
+est puni d’une amende280.
+Art. 326quater 281
 Faux renseignements émanant
 d’une institution
 de prévoyance
@@ -8095,7 +8222,7 @@ personnel
 
 Celui qui, en sa qualité d’organe d’une institution de prévoyance en
 faveur du personnel, est tenu légalement de renseigner les bénéficiaires et les autorités de surveillance et ne le fait pas ou donne des renseignements contraires à la vérité sera puni d’une amende.
-Art. 327274
+Art. 327282
 Art. 328
 
 Contrefaçon de
@@ -8108,7 +8235,7 @@ marquer chaque pièce d’un signe la désignant comme fac-similé,
 celui qui aura importé ou aura mis en vente ou en circulation de tels
 fac-similés,
 sera puni d’une amende.
-2.275 Les contrefaçons seront confisquées.
+2.283 Les contrefaçons seront confisquées.
 Art. 329
 
 Violation
@@ -8121,18 +8248,18 @@ d’objets intéressant la défense nationale, ou aura reproduit ou publié
 de tels relevés, sera puni d’une amende.
 2. La tentative et la complicité sont punissables.
 
-272
-273
+280
+281
 
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 2, LParl – RS 171.10).
 Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 2290 2309; FF 1991 II 933).
-274 Abrogé par le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et les
+282 Abrogé par le ch. 3 de l’annexe à la LF du 22 déc. 1999 sur l’unité monétaire et les
 moyens de paiement (RS 941.10).
-275 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
+283 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951
 (RO 1951 1 16; FF 1949 I 1233).
 
-125
+127
 
 311.0
 
@@ -8148,7 +8275,7 @@ par l’armée
 Celui qui, d’une manière illicite, aura vendu ou acquis, donné ou reçu
 en gage, consommé, fait disparaître, détruit ou mis hors d’usage des
 objets séquestrés ou réquisitionnés par l’administration de l’armée dans
-l’intérêt de la défense nationale sera puni de l’amende.276
+l’intérêt de la défense nationale sera puni de l’amende.284
 Art. 331
 
 Port indu
@@ -8156,17 +8283,17 @@ de l’uniforme
 militaire
 
 Celui qui aura porté d’une manière illicite l’uniforme de l’armée
-suisse sera puni de l’amende.277
-Art. 332278
+suisse sera puni de l’amende.285
+Art. 332286
 
 Défaut d’avis
 en cas
 de trouvaille
 
 Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720a, et
-725, al. 1, du code civil suisse279, sera puni de l’amende.
+725, al. 1, du code civil suisse287, sera puni de l’amende.
 
-Livre 3280
+Livre 3288
 Entrée en vigueur et application du code pénal
 Titre 1
 Relation entre le code pénal et les lois fédérales
@@ -8181,13 +8308,13 @@ contiennent des dispositions sur la matière.
 fédérales
 2 Dans les autres lois fédérales:
 
-276
-277
-278
-279
-280
+284
+285
+286
+287
+288
 
-126
+128
 
 a.
 
@@ -8222,7 +8349,7 @@ Code pénal suisse
 
 passible de l’amende ou des arrêts, ou de l’amende
 exclusivement, est une contravention. Les art. 106 et 107 sont applicables. Est réservé l’art. 8 de la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif281. L’infraction passible, en vertu d’une autre loi
+pénal administratif289. L’infraction passible, en vertu d’une autre loi
 fédérale entrée en vigueur avant 1942, d’une peine d’emprisonnement
 ne dépassant pas trois mois est également une contravention.
 4 Sont réservées les durées des peines qui dérogent à l’al. 2, les mon-
@@ -8276,11 +8403,11 @@ maintenues et les règles sur l’interruption sont abrogées.
 bles même quand elles ont été commises par négligence, à moins qu’il
 ne ressorte de la disposition applicable que la contravention est réprimée seulement si elle a été commise intentionnellement.
 
-281
+289
 
 RS 313.0
 
-127
+129
 
 311.0
 
@@ -8336,11 +8463,11 @@ c.
 la prise d’otage selon l’art. 185 destinée à contraindre des
 autorités fédérales ou étrangères;
 
-d.282 les crimes ou délits prévus aux art. 224 à 226ter;
+d.290 les crimes ou délits prévus aux art. 224 à 226ter;
 
-282
+290
 
-128
+130
 
 e.
 
@@ -8389,13 +8516,13 @@ crime organisé,
 de financement
 du terrorisme et
 de criminalité
-économique283
+économique291
 
 1 Sont également soumis à la juridiction fédérale les infractions aux
 
 art. 260ter, 260quinquies, 305bis, 305ter et 322ter à 322septies ainsi que les
 crimes qui sont le fait d’une organisation criminelle au sens de
-l’art. 260ter:284
+l’art. 260ter:292
 a.
 
 si les actes punissables ont été commis pour une part prépondérante à l’étranger;
@@ -8431,14 +8558,14 @@ Les autorités cantonales poursuivront et jugeront, conformément aux
 dispositions de procédure des lois cantonales, les infractions prévues
 par le présent code qui ne sont pas soumises à la juridiction fédérale.
 
-283
+291
 
 Nouvelle teneur selon le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme),
 en vigueur depuis le 1er oct. 2003 (RO 2003 3043 3047; FF 2002 5014).
-284 Nouvelle teneur selon le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme),
+292 Nouvelle teneur selon le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme),
 en vigueur depuis le 1er oct. 2003 (RO 2003 3043 3047; FF 2002 5014).
 
-129
+131
 
 311.0
 
@@ -8494,7 +8621,7 @@ Art. 342
 For des infractions commises
 à l’étranger
 
-130
+132
 
 1 Si l’infraction a été commise à l’étranger, ou s’il n’est pas possible
 
@@ -8540,7 +8667,7 @@ première instruction a été ouverte.
 inculpé, contrairement aux règles sur le concours
 d’infractions (art. 49), a été condamné par plusieurs tribunaux à plusieurs peines privatives de liberté, le tribunal qui a prononcé la peine
 la plus grave fixe, à la requête du condamné, une peine d’ensemble.
-Art. 344a285
+Art. 344a293
 
 For en cas de
 confiscation
@@ -8557,14 +8684,14 @@ Art. 345
 Contestations au
 sujet du for
 
-285
+293
 
 S’il y a contestation sur l’attribution de la compétence entre les autorités de plusieurs cantons, le Tribunal pénal fédéral désignera le canton qui a le droit et le devoir de poursuivre et de juger.
 
 Introduit par le ch. 1 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
 patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
 
-131
+133
 
 311.0
 
@@ -8584,9 +8711,9 @@ Poursuite contre
 les membres des
 autorités supérieures
 
-1 Les dispositions de la loi du 14 mars 1958 sur la responsabilité286 et
+1 Les dispositions de la loi du 14 mars 1958 sur la responsabilité294 et
 
-celles de la loi du 26 mars 1934 sur les garanties politiques287 sont
+celles de la loi du 26 mars 1934 sur les garanties politiques295 sont
 réservées.
 2 Les cantons conservent le droit d’édicter des dispositions:
 
@@ -8621,10 +8748,10 @@ recherche
 informatisé de
 police (RIPOL)
 
-286
-287
+294
+295
 
-132
+134
 
 1 La Confédération gère, en coopération avec les cantons, un système
 
@@ -8658,7 +8785,7 @@ d.
 
 contrôle des mesures d’éloignement prises à l’égard
 d’étrangers en vertu de la loi fédérale du 26 mars 1931 sur le
-séjour et l’établissement des étrangers288;
+séjour et l’établissement des étrangers296;
 
 e.
 
@@ -8674,10 +8801,10 @@ g.
 
 recherche de véhicules et d’objets perdus ou volés;
 
-h.289 annonce de personnes frappées d’une interdiction de se rendre
+h.297 annonce de personnes frappées d’une interdiction de se rendre
 dans un pays donné au sens de l’art. 24c de la loi fédérale du
 21 mars 1997 instituant des mesures visant au maintien de la
-sûreté intérieure290.
+sûreté intérieure298.
 2 Dans le cadre de l’al. 1, les autorités suivantes peuvent diffuser des
 
 signalements par le RIPOL:
@@ -8693,10 +8820,10 @@ c.
 
 Autorité centrale en matière d’enlèvement international d’enfants;
 
-d.291 Office fédéral des migrations;
+d.299 Office fédéral des migrations;
 e.
 
-…292
+…300
 
 f.
 
@@ -8715,13 +8842,13 @@ civiles.
 
 l’accomplissement des tâches mentionnées à l’al. 1:
 
-288
+296
 
-289
-290
-291
+297
+298
+299
 
-292
+300
 
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
@@ -8739,7 +8866,7 @@ Abrogé par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de dis
 à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005
 (RO 2004 4655).
 
-133
+135
 
 311.0
 
@@ -8826,7 +8953,7 @@ très probable qu’un crime ou un délit sera commis.
 3 Il peut transmettre des informations destinées à rechercher des per-
 
 sonnes disparues ou à identifier des inconnus.
-134
+136
 
 311.0
 
@@ -8845,9 +8972,9 @@ données
 
 échanges d’informations relevant de la police criminelle
 s’effectuent conformément aux principes de la loi du 20 mars 1981 sur
-l’entraide pénale internationale293 et conformément aux statuts et aux
+l’entraide pénale internationale301 et conformément aux statuts et aux
 règlements d’INTERPOL que le Conseil fédéral aura déclarés applicables.
-2 La loi fédérale du 19 juin 1992 sur la protection des données294 régit
+2 La loi fédérale du 19 juin 1992 sur la protection des données302 régit
 les échanges d’informations opérés en vue de rechercher des personnes disparues et d’identifier des inconnus de même que ceux qui sont
 effectués à des fins administratives.
 3 L’Office
@@ -8897,13 +9024,13 @@ autorités de police des cantons.
 3 Les données visées à l’al. 1 peuvent être communiquées aux autori-
 
 tés suivantes:
-293
-294
+301
+302
 
 RS 351.1
 RS 235.1
 
-135
+137
 
 311.0
 
@@ -8919,11 +9046,11 @@ Ministère public de la Confédération;
 
 c.
 
-Office fédéral des migrations295;
+Office fédéral des migrations303;
 
 d.
 
-…296
+…304
 
 4 Le Conseil fédéral:
 
@@ -8986,7 +9113,7 @@ e.
 
 tème IPAS contient les données suivantes:
 
-295
+303
 
 a.
 
@@ -9000,10 +9127,10 @@ lesquels une personne déterminée est répertoriée;
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-296 La désignation de l’unité administrative a été supprimée en application de l’art. 16 al. 3 de
+304 La désignation de l’unité administrative a été supprimée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-136
+138
 
 311.0
 
@@ -9012,7 +9139,7 @@ Code pénal suisse
 c.
 
 désignation des systèmes d’information de l’Office fédéral de
-la police dans lesquels une personne déterminée est répertoriée, à l’exception des systèmes visés à l’art. 11 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération297;
+la police dans lesquels une personne déterminée est répertoriée, à l’exception des systèmes visés à l’art. 11 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération305;
 
 d.
 
@@ -9058,8 +9185,8 @@ contenues dans le système IPAS.
 
 tème IPAS mentionnées à l’al. 2, let. a, b et c:
 
-297
-298
+305
+306
 
 a.
 
@@ -9070,7 +9197,7 @@ b.
 
 autorités fédérales qui remplissent les tâches visées à l’art. 2,
 al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures
-visant au maintien de la sûreté intérieure298;
+visant au maintien de la sûreté intérieure306;
 
 c.
 
@@ -9080,7 +9207,7 @@ de la sûreté intérieure.
 RS 360
 RS 120
 
-137
+139
 
 311.0
 
@@ -9115,7 +9242,7 @@ les droits des personnes concernées, notamment la consultation de leurs donnée
 
 Offices centraux de police criminelle de la Confédération est réservée
 pour ce qui est du droit à l’information.
-Art. 355a299
+Art. 355a307
 e. Coopération
 avec Europol.
 Echange de
@@ -9126,33 +9253,33 @@ données
 les à l’Office européen de police (Europol), y compris des données
 sensibles et des profils de la personnalité.
 2 La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004
-entre la Confédération suisse et l’Office européen de police300.
+entre la Confédération suisse et l’Office européen de police308.
 3 Lorsqu’il transmet des données à Europol, l’Office fédéral de la
 
 police lui notifie leur finalité ainsi que toute restriction de traitement à
 laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
 
-299
+307
 
 Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac.
 entre la Confédération suisse et l’Office européen de police, en vigueur depuis le
 1er avril 2006 (RO 2006 1017 1018; FF 2005 895).
-300 RS 0.360.268.2
+308 RS 0.360.268.2
 
-138
+140
 
 311.0
 
 Code pénal suisse
 
-Art. 355b301
+Art. 355b309
 Extension du
 mandat
 
 Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3,
 par. 3, de l’Accord du 24 septembre 2004 entre la Confédération
-suisse et l’Office européen de police302.
-Art. 355c303
+suisse et l’Office européen de police310.
+Art. 355c311
 
 f. Coopération
 dans le cadre des
@@ -9161,10 +9288,10 @@ d’association à
 Schengen.
 Droit applicable.
 
-Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen304 en conformité avec la
+Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen312 en conformité avec la
 législation nationale.
 
-Art. 355d305
+Art. 355d313
 Partie nationale
 du Système
 d’information
@@ -9180,14 +9307,14 @@ personnes, aux véhicules et aux autres objets recherchés.
 plissement des tâches légales suivantes:
 a.
 
-301
+309
 
-302
-303
+310
+311
 
-304
+312
 
-305
+313
 
 arrestation de personnes ou, si une arrestation n’est pas possible, recherche de leur lieu de séjour aux fins d’une enquête
 pénale, de l’exécution d’une peine ou d’une mesure ou encore
@@ -9214,7 +9341,7 @@ Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 1er juin 2008 (RS 362).
 
-139
+141
 
 311.0
 
@@ -9224,7 +9351,7 @@ b.
 
 prononcé et contrôle d’interdictions et de restrictions d’entrée
 à l’encontre de personnes non ressortissantes d’un Etat lié par
-un des accords d’association à Schengen306;
+un des accords d’association à Schengen314;
 
 c.
 
@@ -9254,9 +9381,9 @@ recherche de véhicules et d’objets perdus ou volés.
 peuvent annoncer des signalements en vue de leur enregistrement dans
 le N-SIS:
 
-306
+314
 
-140
+142
 
 a.
 
@@ -9387,7 +9514,7 @@ lorsqu’il n’en résulte pas un surcroît de travail disproportionné;
 la responsabilité des organes fédéraux et cantonaux chargés de
 la protection des données.
 
-141
+143
 
 311.0
 
@@ -9396,16 +9523,16 @@ Code pénal suisse
 8 S’agissant des droits visés à l’al. 7, let. e et f, l’art. 18 de la loi fédé-
 
 rale du 21 mars 1997 instituant des mesures visant au maintien de la
-sûreté intérieure307 et l’art. 14 de la loi fédérale du 7 octobre 1994 sur
-les Offices centraux de police criminelle de la Confédération308 sont
+sûreté intérieure315 et l’art. 14 de la loi fédérale du 7 octobre 1994 sur
+les Offices centraux de police criminelle de la Confédération316 sont
 réservés.
-Art. 355e309
+Art. 355e317
 Bureau SIRENE
 
 1 L’Office
 
 fédéral de la police gère un service centralisé (bureau
-SIRENE310) responsable du N-SIS.
+SIRENE318) responsable du N-SIS.
 
 2 Le bureau SIRENE est l’autorité de contact, de coordination et de
 
@@ -9447,19 +9574,19 @@ munication doivent être confirmés sans délai par écrit.
 
 sans requête préalable.
 
-307
-308
-309
+315
+316
+317
 
 RS 120
 RS 360
 Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
 des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
 depuis le 1er juin 2008 (RS 362).
-310 Supplementary Information REquest at the National Entry (supplément d’information
+318 Supplementary Information REquest at the National Entry (supplément d’information
 requis à l’entrée nationale).
 
-142
+144
 
 Code pénal suisse
 
@@ -9476,7 +9603,7 @@ Gratuité
 techniques sera remboursé par l’autorité requérante.
 2 L’art. 27bis, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure
 
-pénale311 demeure réservé.
+pénale319 demeure réservé.
 3 La partie à la charge de laquelle les frais sont mis devra supporter,
 dans la même mesure, les frais d’entraide, même ceux que le canton
 requérant n’est pas tenu de rembourser.
@@ -9502,9 +9629,9 @@ comparaître.
 5 Les arrêts, jugements et autres décisions de condamnation rendus
 
 sans débats peuvent être notifiés aux personnes résidant dans un autre
-canton conformément aux dispositions sur les actes judiciaires contenues dans les conditions générales312 édictées par la Poste suisse pour
+canton conformément aux dispositions sur les actes judiciaires contenues dans les conditions générales320 édictées par la Poste suisse pour
 le courrier en vertu de l’art. 11 de la loi du 30 avril 1997 sur la
-poste313, même si l’acceptation de l’inculpé est requise pour mettre fin
+poste321, même si l’acceptation de l’inculpé est requise pour mettre fin
 à une procédure sans débats. L’accusé de réception destiné à l’expéditeur n’implique pas l’acceptation de la décision signifiée.
 Art. 360
 Droit de suite
@@ -9514,15 +9641,15 @@ Droit de suite
 à suivre et à arrêter un inculpé ou un condamné sur le territoire d’un
 autre canton.
 
-311
-312
-313
+319
+320
+321
 
 RS 312.0
 Non publiées; disponibles auprès de la Poste suisse.
 RS 783.0
 
-143
+145
 
 311.0
 
@@ -9578,7 +9705,7 @@ But
 autorités fédérales et les cantons (art. 367, al. 1), un casier judiciaire
 informatisé contenant des données sensibles et des profils de la personnalité relatifs aux condamnations ainsi que des données sensibles
 et des profils de la personnalité relatifs aux demandes d’extrait du
-144
+146
 
 311.0
 
@@ -9610,13 +9737,13 @@ e.
 
 prise et levée de mesures d’éloignement contre des étrangers
 en vertu de la loi fédérale du 26 mars 1931 sur le séjour et
-l’établissement des étrangers314 et d’autres mesures d’expulsion administrative ou judiciaire;
+l’établissement des étrangers322 et d’autres mesures d’expulsion administrative ou judiciaire;
 
 f.
 
 appréciation de l’indignité du requérant d’asile en raison
 d’actes répréhensibles, au sens de la loi du 26 juin 1998 sur
-l’asile315;
+l’asile323;
 
 g.
 
@@ -9626,7 +9753,7 @@ h.
 
 délivrance et retrait du permis de conduire et du permis
 d’élève conducteur selon la loi fédérale du 19 décembre 1958
-sur la circulation routière316;
+sur la circulation routière324;
 
 i.
 
@@ -9635,7 +9762,7 @@ mise en œuvre de la protection consulaire;
 j.
 
 travaux statistiques au sens de la loi fédérale du 9 octobre
-1992 sur la statistique fédérale317;
+1992 sur la statistique fédérale325;
 
 k.
 
@@ -9650,7 +9777,7 @@ Contenu
 sur le territoire de la Confédération ainsi que les Suisses condamnés à
 l’étranger.
 
-314
+322
 
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
@@ -9658,11 +9785,11 @@ ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. 
 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
 ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-315 RS 142.31
-316 RS 741.01
-317 RS 431.01
+323 RS 142.31
+324 RS 741.01
+325 RS 431.01
 
-145
+147
 
 311.0
 
@@ -9695,16 +9822,16 @@ les faits qui entraînent une modification des inscriptions portées au casier.
 été condamnés:
 a.
 
-à une privation de liberté (art. 25 DPMin318);
+à une privation de liberté (art. 25 DPMin326);
 
 b.
 
 à un placement en établissement fermé (art. 15, al. 2,
-DPMin).319
+DPMin).327
 
 4 Sont également mentionnées dans le casier judiciaire les personnes
 
-contre lesquelles une procédure pénale pour crime ou délit est pendante en Suisse.320
+contre lesquelles une procédure pénale pour crime ou délit est pendante en Suisse.328
 Art. 367
 Traitement et
 consultation des
@@ -9738,8 +9865,8 @@ les services de coordination des cantons.
 
 vantes:
 
-318
-319
+326
+327
 
 a.
 
@@ -9761,18 +9888,18 @@ le Groupe du personnel de l’armée;
 RS 311.1
 Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003,
 en vigueur depuis le 1er janv. 2007 (RS 311.1).
-320 Anciennement al. 3.
+328 Anciennement al. 3.
 
-146
+148
 
 311.0
 
 Code pénal suisse
 
-e.321 l’Office fédéral des migrations;
+e.329 l’Office fédéral des migrations;
 f.
 
-…322
+…330
 
 g.
 
@@ -9787,13 +9914,13 @@ i.
 les autorités fédérales qui effectuent les contrôles de sécurité
 relatifs à des personnes visés à l’art. 2, al. 4, let. c, de la loi
 fédérale du 21 mars 1997 instituant des mesures visant au
-maintien de la sûreté intérieure323;
+maintien de la sûreté intérieure331;
 
-j.324 l’organe d’exécution du service civil.
+j.332 l’organe d’exécution du service civil.
 3 Le Conseil fédéral peut, si le nombre des demandes de renseigne-
 
 ment le justifie, et après consultation du Préposé fédéral à la protection
-des données et à la transparence325, étendre le droit d’accès visé à
+des données et à la transparence333, étendre le droit d’accès visé à
 l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 4 Les
 
@@ -9806,13 +9933,13 @@ peuvent être traitées que par les autorités énumérées à l’al. 2, let. a
 des données enregistrées dans le casier judiciaire.
 6 Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
 
-321
+329
 
-322
+330
 
-323
-324
-325
+331
+332
+333
 
 a.
 
@@ -9856,7 +9983,7 @@ Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-147
+149
 
 311.0
 
@@ -9885,7 +10012,7 @@ l’inscription
 1 Les jugements qui prononcent une peine privative de liberté sont
 
 éliminés d’office lorsqu’il s’est écoulé, dès la fin de la durée de la
-peine fixée par le jugement:326
+peine fixée par le jugement:334
 a.
 
 20 ans en cas de peine privative de liberté de cinq ans au
@@ -9900,7 +10027,7 @@ c.
 
 dix ans en cas de peine privative de liberté de moins d’un an;
 
-d.327 dix ans en cas de privation de liberté selon l’art. 25 DPMin328.
+d.335 dix ans en cas de privation de liberté selon l’art. 25 DPMin336.
 2 Les délais fixés à l’al. 1 sont augmentés d’une fois la durée d’une
 
 peine privative de liberté déjà inscrite.
@@ -9913,7 +10040,7 @@ amende comme peine principale sont éliminés d’office après dix ans.
 jugements qui prononcent soit une mesure institutionnelle
 accompagnant une peine, soit exclusivement une mesure institutionnelle sont éliminés d’office:
 
-326
+334
 
 a.
 
@@ -9923,28 +10050,28 @@ art. 59 à 61 et 64;
 b.
 
 après dix ans en cas de placement en établissement fermé au
-sens de l’art. 15, al. 2, DPMin.329
+sens de l’art. 15, al. 2, DPMin.337
 
 Nouvelle teneur selon l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003,
 en vigueur depuis le 1er janv. 2007 (RS 311.1).
-327 Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis
+335 Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis
 le 1er janv. 2007 (RS 311.1).
-328 RS 311.1
-329 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+336 RS 311.1
+337 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
 sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
 FF 2005 4425).
 
-148
+150
 
 311.0
 
 Code pénal suisse
 
-4bis Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans.330
+4bis Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans.338
 4ter Les jugements qui prononcent exclusivement une mesure au sens
 
-des art. 66 à 67b ou 48, 50 et 50a du code pénal militaire331, dans sa
-version du 21 mars 2003332 sont éliminés d’office après dix ans.333
+des art. 66 à 67b ou 48, 50 et 50a du code pénal militaire339, dans sa
+version du 21 mars 2003340 sont éliminés d’office après dix ans.341
 5 Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la
 peine.
 6 Le délai court:
@@ -9958,7 +10085,7 @@ b.
 
 à compter du jour de la levée de la mesure ou de la libération
 définitive de la personne concernée, pour les jugements visés
-aux al. 4 et 4bis.334
+aux al. 4 et 4bis.342
 
 7 L’inscription ne doit pas pouvoir être reconstituée après son élimi-
 
@@ -9983,17 +10110,17 @@ destinés à des
 particuliers
 jugements pour crime et pour délit, ainsi que les jugements pour
 
-contravention dans la mesure où une interdiction d’exercer une profession (art. 67) a été prononcée.335
+contravention dans la mesure où une interdiction d’exercer une profession (art. 67) a été prononcée.343
 
-330
+338
 
-331
-332
-333
+339
+340
+341
 
-334
+342
 
-335
+343
 
 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
 casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
@@ -10010,7 +10137,7 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière 
 sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
 FF 2005 4425).
 
-149
+151
 
 311.0
 
@@ -10026,7 +10153,7 @@ casier judiciaire lorsque les deux tiers de la durée déterminante pour
 l’élimination de l’inscription en vertu de l’art. 369 sont écoulés.
 3bis Un jugement qui prononce une peine avec sursis ou sursis partiel
 n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné
-a subi la mise à l’épreuve avec succès.336
+a subi la mise à l’épreuve avec succès.344
 4 Le jugement qui prononce soit une mesure accompagnant une peine
 
 soit une mesure exclusivement ne figure plus sur l’extrait du casier
@@ -10059,7 +10186,7 @@ assimilées aux jugements les décisions rendues en matière
 pénale par l’autorité de police ou par toute autre autorité compétente,
 ainsi que les ordonnances des autorités de mise en accusation.
 
-3 Les cantons garantissent l’exécution uniforme des sanctions.337
+3 Les cantons garantissent l’exécution uniforme des sanctions.345
 
 Art. 373
 2. Peines
@@ -10068,7 +10195,7 @@ amendes, frais et
 confiscations.
 Exécution
 
-336
+344
 
 Une fois passée en force, toute décision rendue en vertu des législations pénales fédérale ou cantonale est exécutoire sur tout le territoire
 suisse en ce qui concerne les peines pécuniaires, les amendes, les frais
@@ -10077,11 +10204,11 @@ et les confiscations.
 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
 casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
 FF 2005 4425).
-337 Introduit par le ch. II 2 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+345 Introduit par le ch. II 2 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
 depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
-150
+152
 
 311.0
 
@@ -10100,7 +10227,7 @@ appartient à la Confédération.
 3 L’allocation octroyée au lésé en vertu de l’art. 73 est réservée.
 4 Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des
 
-valeurs patrimoniales confisquées338 sont réservées.339
+valeurs patrimoniales confisquées346 sont réservées.347
 Art. 375
 3. Travail
 d’intérêt général
@@ -10135,8 +10262,8 @@ cantons de les
 créer et de les
 exploiter
 
-338
-339
+346
+347
 
 1 Les cantons créent et exploitent les établissements et les sections
 
@@ -10162,7 +10289,7 @@ RS 312.4
 Introduit par le ch. 1 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs
 patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
 
-151
+153
 
 311.0
 
@@ -10233,11 +10360,27 @@ du travail et logement externe.
 3 Les cantons édictent des dispositions afin de préciser les modalités
 
 de la participation du condamné aux frais.
-152
+154
 
 311.0
 
 Code pénal suisse
+
+Titre 7a348
+Responsabilité en cas de levée de l’internement à vie
+Art. 380a
+1 Lorsqu’une
+
+autorité décide de lever l’internement à vie ordonné
+contre une personne ou de mettre en liberté conditionnelle une personne internée à vie et que cette personne commet à nouveau l’un des
+crimes visés à l’art. 64, al. 1bis, la collectivité publique dont relève
+l’autorité répond du dommage qui en résulte.
+
+2 Les dispositions du code des obligations349 sur les actes illicites
+s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
+3 L’action récursoire contre les membres de l’autorité est régie par le
+
+droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité350.
 
 Titre 8
 
@@ -10262,11 +10405,28 @@ les autorités cantonales.
 Art. 382
 Recours en grâce 1 Le recours en grâce peut être formé par le condamné, par son repré-
 
-sentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.340
+sentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.351
 2 En matière de crimes ou délits politiques et d’infractions connexes
 
 avec un crime ou un délit politiques, le Conseil fédéral ou le gouvernement cantonal peut, en outre, ouvrir d’office une procédure en
 grâce.
+
+348
+
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+349 RS 220
+350 RS 170.32
+351 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
+155
+
+311.0
+
+Code pénal suisse
+
 3 L’autorité qui exerce le droit de grâce peut décider qu’un recours
 
 rejeté ne pourra pas être renouvelé avant l’expiration d’un délai
@@ -10292,28 +10452,16 @@ catégories d’auteurs et entraîne la remise des peines correspondantes.
 Art. 385
 3. Révision
 
-340
-
 Les cantons sont tenus de prévoir un recours en révision en faveur du
 condamné contre les jugements rendus en vertu du présent code ou
 d’une autre loi fédérale, quand des faits ou des moyens de preuve
-
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-153
-
-311.0
-
-Code pénal suisse
-
 sérieux et dont le juge n’avait pas eu connaissance lors du premier
 procès viennent à être invoqués.
 
 Titre 9
 Mesures préventives, dispositions complémentaires et
 dispositions transitoires générales
-Art. 386341
+Art. 386352
 1. Mesures
 préventives
 
@@ -10330,6 +10478,17 @@ mesures prévues par l’al. 1 et soutenir ou créer de telles organisations.
 4 Le Conseil fédéral arrête le contenu, les objectifs et les modalités des
 
 mesures préventives.
+
+352
+
+156
+
+En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
+
+311.0
+
+Code pénal suisse
+
 Art. 387
 2. Dispositions
 complémentaires
@@ -10362,6 +10521,10 @@ e.
 
 la rémunération du travail du détenu visée à l’art. 83.
 
+1bis Le Conseil fédéral édicte les dispositions relatives à la commission
+
+chargée de juger les possibilités de traiter les personnes internées à vie
+(art. 64c, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.353
 2 Le Conseil fédéral peut édicter des dispositions spéciales sur la sépa-
 
 ration des établissements du canton du Tessin sur proposition de
@@ -10370,17 +10533,6 @@ l’autorité cantonale compétente.
 
 vent être conservées à des fins de recherche si la protection de la personnalité est garantie et que les principes de la protection des données
 sont respectés.
-
-341
-
-154
-
-En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
-
-311.0
-
-Code pénal suisse
-
 4 Il peut, à titre d’essai et pour une durée déterminée:
 
 a.
@@ -10401,6 +10553,18 @@ de nouvelles sanctions et de nouvelles formes d’exécution des peines
 et des mesures et à l’exécution des peines dans des établissements
 gérés par des exploitants privés (al. 4) ne sont valables que si elles ont
 été approuvées par la Confédération.
+353
+
+Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants
+extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961 2964;
+FF 2006 869).
+
+157
+
+311.0
+
+Code pénal suisse
+
 Art. 388
 3. Dispositions
 transitoires
@@ -10441,13 +10605,6 @@ plainte
 
 porter plainte se calcule d’après la loi en vigueur au moment de
 l’infraction.
-
-155
-
-311.0
-
-Code pénal suisse
-
 2 Lorsqu’une infraction pour laquelle l’ancien droit prescrivait la pour-
 
 suite d’office ne peut être punie que sur plainte en vertu du droit nouveau, le délai pour porter plainte court à partir de la date d’entrée en
@@ -10473,11 +10630,17 @@ Art. 392
 vigueur du
 présent code
 
+158
+
 Le présent code entre en vigueur le 1er janvier 1942.
 
-Dispositions finales de la modification du 18 mars 1971342
+311.0
+
+Code pénal suisse
+
+Dispositions finales de la modification du 18 mars 1971354
 Dispositions finales de la modification du
-13 décembre 2002343
+13 décembre 2002355
 1. Exécution des peines
 1 L’art. 46 est applicable à la révocation du sursis accordé par un
 
@@ -10486,20 +10649,35 @@ en lieu et place de la peine privative de liberté, une peine pécuniaire
 (art. 34 à 36) ou un travail d’intérêt général (art. 37 à 39).
 2 Les peines accessoires que sont l’incapacité d’exercer une charge ou
 
-une fonction (art. 51 ancien344), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien345), l’expulsion en vertu d’un
-jugement pénal (art. 55 ancien346), l’interdiction des débits de boisson
-(art. 56 ancien347) sont supprimées par le fait de l’entrée en vigueur du
+une fonction (art. 51 ancien356), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien357), l’expulsion en vertu d’un
+jugement pénal (art. 55 ancien358), l’interdiction des débits de boisson
+(art. 56 ancien359) sont supprimées par le fait de l’entrée en vigueur du
 nouveau droit si elles ont été prononcées en vertu de l’ancien droit.
+3 Les dispositions du nouveau droit relatives à l’exécution des peines
 
-342
+privatives de liberté (art. 74 à 85, 91 et 92), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93
+à 96) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien
+droit.
+2.360 Prononcé et exécution des mesures
+1 Les dispositions du nouveau droit relatives aux mesures (art. 56 à 65)
 
-343
-344
-345
-346
-347
+et à leur exécution (art. 90) s’appliquent aussi aux auteurs d’actes
+commis ou jugés avant leur entrée en vigueur. Cependant:
+a.
 
-156
+354
+
+355
+356
+357
+358
+359
+360
+
+le prononcé ultérieur de l’internement au sens de l’art. 65,
+al. 2, n’est admissible que si l’internement aurait également
+été possible sur la base de l’art. 42 ou 43, ch. 1, al. 2, de
+l’ancien droit;
 
 LF du 18 mars 1971, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807;
 FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2,
@@ -10510,31 +10688,19 @@ RO 1971 777
 RS 3 193
 RO 1951 1
 RS 3 193
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
+sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
+FF 2005 4425).
+
+159
 
 311.0
 
 Code pénal suisse
 
-3 Les dispositions du nouveau droit relatives à l’exécution des peines
-
-privatives de liberté (art. 74 à 85, 91 et 92), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93
-à 96) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien
-droit.
-2.348 Prononcé et exécution des mesures
-1 Les dispositions du nouveau droit relatives aux mesures (art. 56 à 65)
-
-et à leur exécution (art. 90) s’appliquent aussi aux auteurs d’actes
-commis ou jugés avant leur entrée en vigueur. Cependant:
-a.
-
-le prononcé ultérieur de l’internement au sens de l’art. 65,
-al. 2, n’est admissible que si l’internement aurait également
-été possible sur la base de l’art. 42 ou 43, ch. 1, al. 2, de
-l’ancien droit;
-
 b.
 
-le placement des jeunes adultes en maison d’éducation au travail (art. 100bis dans sa version du 18 mars 1971349) et les
+le placement des jeunes adultes en maison d’éducation au travail (art. 100bis dans sa version du 18 mars 1971361) et les
 mesures applicables aux jeunes adultes (art. 61) ne doivent pas
 durer plus de quatre ans.
 
@@ -10559,7 +10725,7 @@ concernant:
 a.
 
 les mesures éducatives (art. 91 dans sa version du 18 mars
-1971350), à l’exception de celles qui ont été prononcées en vertu de l’art. 91, ch. 2, dans sa version du 18 mars 1971;
+1971362), à l’exception de celles qui ont été prononcées en vertu de l’art. 91, ch. 2, dans sa version du 18 mars 1971;
 
 b.
 
@@ -10569,43 +10735,30 @@ les traitements spéciaux (art. 92, dans sa version du 18 mars
 c.
 
 les astreintes au travail (art. 95, dans sa version du 18 mars
-1971).351
-
-157
-
-311.0
-
-Code pénal suisse
+1971).363
 
 3 Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus
 
-dans les extraits du casier judiciaire destinés aux particuliers.352
+dans les extraits du casier judiciaire destinés aux particuliers.364
 4. Etablissements d’exécution des mesures
 Les cantons doivent créer des établissements pour l’exécution des
 mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui
 suivent l’entrée en vigueur des présentes modifications.
 
-348
+361
+362
+363
 
-349
-350
-351
-
-352
-
-158
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
-sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
-FF 2005 4425).
 RO 1971 777
 RO 1971 777
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de
 sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
 FF 2005 4425).
-Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
+364 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
 casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544;
 FF 2005 4425).
+
+160
 
 Code pénal suisse
 
@@ -10674,7 +10827,7 @@ Art. 21
 Art. 22
 Art. 23
 Art. 24
-159
+161
 
 311.0
 
@@ -10747,7 +10900,7 @@ Section 3 Fixation de la peine
 1. Principe
 2. Atténuation de la peine.
 
-160
+162
 
 Art. 47
 
@@ -10805,7 +10958,6 @@ Exécution de la peine privative de liberté suspendue
 Conditions et exécution
 Levée et libération
 Examen de la libération
-5. Changement de sanction
 
 Art. 56
 Art. 56a
@@ -10825,12 +10977,19 @@ Art. 63b
 Art. 64
 Art. 64a
 Art. 64b
-Art. 65
-161
+
+163
 
 311.0
 
 Code pénal suisse
+
+Examen de la libération de l’internement à vie et libération
+conditionnelle
+5. Changement de sanction
+
+Art. 64c
+Art. 65
 
 Section 2 Autres mesures
 1. Cautionnement préventif
@@ -10879,11 +11038,8 @@ Contrôles et inspections
 Libération conditionnelle.
 a. Octroi
 b. Délai d’épreuve
-c. Succès de la mise à l’épreuve
-d. Echec de la mise à l’épreuve
-3. Exécution des mesures
 
-162
+164
 
 Art. 74
 Art. 75
@@ -10902,18 +11058,20 @@ Art. 84
 Art. 85
 Art. 86
 Art. 87
-Art. 88
-Art. 89
-Art. 90
 
 Code pénal suisse
 
+c. Succès de la mise à l’épreuve
+d. Echec de la mise à l’épreuve
+3. Exécution des mesures
 4. Dispositions communes.
 Droit disciplinaire
 Interruption de l’exécution
 
 311.0
-
+Art. 88
+Art. 89
+Art. 90
 Art. 91
 Art. 92
 
@@ -10970,21 +11128,17 @@ Art. 109
 Partie 3 Définitions
 Art. 110
 
-Livre 2 Dispositions spéciales
-Titre 1 Infraction contre la vie et l’intégrité corporelle
-1. Homicide.
-Meurtre
-Assassinat
-
-Art. 111
-Art. 112
-
-163
+165
 
 311.0
 
 Code pénal suisse
 
+Livre 2 Dispositions spéciales
+Titre 1 Infraction contre la vie et l’intégrité corporelle
+1. Homicide.
+Meurtre
+Assassinat
 Meurtre passionnel
 Meurtre sur la demande de la victime
 Incitation et assistance au suicide
@@ -11009,6 +11163,8 @@ Agression
 Représentation de la violence
 Remettre à des enfants des substances nocives
 
+Art. 111
+Art. 112
 Art. 113
 Art. 114
 Art. 115
@@ -11039,27 +11195,22 @@ Appropriation illégitime
 Abus de confiance
 Vol
 Brigandage
+
+166
+
+Art. 137
+Art. 138
+Art. 139
+Art. 140
+
+Code pénal suisse
+
 Soustraction d’une chose mobilière
 Utilisation sans droit de valeurs patrimoniales
 Soustraction d’énergie
 Soustraction de données
 Accès indu à un système informatique
 Dommages à la propriété
-164
-
-Art. 137
-Art. 138
-Art. 139
-Art. 140
-Art. 141
-Art. 141bis
-Art. 142
-Art. 143
-Art. 143bis
-Art. 144
-
-Code pénal suisse
-
 Détérioration de données
 Détournement de choses frappées d’un droit de gage ou de
 rétention
@@ -11092,11 +11243,14 @@ Avantages accordés à certains créanciers
 Subornation dans l’exécution forcée
 Détournement de valeurs patrimoniales mises sous main de
 justice
-Obtention frauduleuse d’un concordat judiciaire
-Concordat judiciaire
-Révocation de la faillite
 
 311.0
+Art. 141
+Art. 141bis
+Art. 142
+Art. 143
+Art. 143bis
+Art. 144
 Art. 144bis
 Art. 145
 Art. 146
@@ -11125,21 +11279,23 @@ Art. 166
 Art. 167
 Art. 168
 Art. 169
-Art. 170
-Art. 171
-Art. 171bis
-
-165
+167
 
 311.0
 
 Code pénal suisse
 
+Obtention frauduleuse d’un concordat judiciaire
+Concordat judiciaire
+Révocation de la faillite
 4. Dispositions générales.
 ...
 Cumul d’une peine privative de liberté et de l’amende
 Infractions d’importance mineure
 
+Art. 170
+Art. 171
+Art. 171bis
 Art. 172
 Art. 172bis
 Art. 172ter
@@ -11190,6 +11346,8 @@ Circonstances aggravantes
 Prise d’otage
 Violation de domicile
 
+168
+
 Art. 180
 Art. 181
 Art. 182
@@ -11198,18 +11356,14 @@ Art. 184
 Art. 185
 Art. 186
 
-Titre 5 Infractions contre l’intégrité sexuelle
-1. Mise en danger du développement de mineurs.
-Actes d’ordre sexuel avec des enfants
-
-166
-
-Art. 187
-
 Code pénal suisse
 
 311.0
 
+Titre 5 Infractions contre l’intégrité sexuelle
+1. Mise en danger du développement de mineurs.
+Actes d’ordre sexuel avec des enfants
+Art. 187
 Actes d’ordre sexuel avec des personnes dépendantes
 Art. 188
 2. Atteinte à la liberté et à l’honneur sexuels.
@@ -11265,23 +11419,20 @@ Incendie par négligence
 Explosion
 Emploi, avec dessein délictueux, d’explosifs ou de gaz
 toxiques
-Emploi sans dessein délictueux ou par négligence
-Fabriquer, dissimuler et transporter des explosifs ou des gaz
-toxiques
 
 Art. 221
 Art. 222
 Art. 223
 Art. 224
-Art. 225
-Art. 226
-
-167
+169
 
 311.0
 
 Code pénal suisse
 
+Emploi sans dessein délictueux ou par négligence
+Fabriquer, dissimuler et transporter des explosifs ou des gaz
+toxiques
 Danger imputable à l’énergie nucléaire, à la radioactivité et
 aux rayonnements ionisants
 Actes préparatoires punissables
@@ -11291,6 +11442,8 @@ et ouvrages de protection
 Violation des règles de l’art de construire
 Supprimer ou omettre d’installer des appareils protecteurs
 
+Art. 225
+Art. 226
 Art. 226bis
 Art. 226ter
 Art. 227
@@ -11339,10 +11492,7 @@ Falsification des timbres officiels de valeur
 Falsification des marques officielles
 Appareils de falsification et emploi illicite d’appareils
 Falsification des poids et mesures
-Confiscation
-Monnaies et timbres de valeur étrangers
-
-168
+170
 
 Art. 240
 Art. 241
@@ -11353,12 +11503,16 @@ Art. 245
 Art. 246
 Art. 247
 Art. 248
-Art. 249
-Art. 250
 
 311.0
 
 Code pénal suisse
+
+Confiscation
+Monnaies et timbres de valeur étrangers
+
+Art. 249
+Art. 250
 
 Titre 11 Faux dans les titres
 Faux dans les titres
@@ -11420,8 +11574,6 @@ Déplacement de bornes officielles
 Violation de la souveraineté territoriale de la Suisse
 Atteinte aux emblèmes suisses
 Actes exécutés sans droit pour un Etat étranger
-2. Espionnage.
-Service de renseignements politiques
 
 Art. 265
 Art. 266
@@ -11431,13 +11583,14 @@ Art. 268
 Art. 269
 Art. 270
 Art. 271
-Art. 272
-169
+171
 
 311.0
 
 Code pénal suisse
 
+2. Espionnage.
+Service de renseignements politiques
 Service de renseignements économiques
 Service de renseignements militaires
 3. Mise en danger de l’ordre constitutionnel.
@@ -11449,6 +11602,7 @@ Provocation et incitation à la violation des devoirs militaires
 Falsification d’ordre de mise sur pied ou d’instructions
 Entraver le service militaire
 
+Art. 272
 Art. 273
 Art. 274
 Art. 275
@@ -11502,24 +11656,22 @@ les relations avec l’étranger
 Outrages aux Etats étrangers
 Outrages à des institutions interétatiques
 Atteinte aux emblèmes nationaux étrangers
-Violation de la souveraineté territoriale étrangère
-
-170
+172
 
 Art. 296
 Art. 297
 Art. 298
-Art. 299
 
 Code pénal suisse
 
+Violation de la souveraineté territoriale étrangère
 Actes d’hostilité contre un belligérant ou des troupes
 étrangères
 Espionnage militaire au préjudice d’un Etat étranger
 Poursuite
 
 311.0
-
+Art. 299
 Art. 300
 Art. 301
 Art. 302
@@ -11584,8 +11736,7 @@ Art. 321bis
 Art. 321ter
 Art. 322
 Art. 322bis
-
-171
+173
 
 311.0
 
@@ -11654,7 +11805,7 @@ et cantonales
 Application de la partie générale du code pénal aux autres lois
 fédérales
 
-172
+174
 
 Art. 333
 
@@ -11730,7 +11881,7 @@ Art. 354
 Art. 355
 Art. 355a
 
-173
+175
 
 311.0
 
@@ -11798,8 +11949,8 @@ Attribution du produit
 5. Etablissements d’exécution des peines et des mesures.
 Obligation des cantons de les créer et de les exploiter
 Collaboration intercantonale
-Etablissements privés
-174
+
+176
 
 Art. 372
 Art. 373
@@ -11808,15 +11959,19 @@ Art. 375
 Art. 376
 Art. 377
 Art. 378
-Art. 379
 
 Code pénal suisse
 
-311.0
-
+Etablissements privés
 Frais
 
+311.0
+Art. 379
 Art. 380
+
+Titre 7a Responsabilité en cas de levée de
+l’internement à vie
+Art. 380a
 
 Titre 8 Grâce, amnistie, révision
 1. Grâce.
@@ -11852,10 +12007,10 @@ Art. 390
 Art. 391
 Art. 392
 
-175
+177
 
 311.0
 
-176
+178
 
 Code pénal suisse
