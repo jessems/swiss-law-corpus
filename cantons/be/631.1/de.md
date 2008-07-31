@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110757/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/110758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -270,12 +270,12 @@ Einwohnerregister der Gemeinden.
 oder erlässt gegenüber den zuständigen Stellen der anderen Direktionen die dafür notwendigen
 Weisungen.
 Art. 24
-Lehrergehälter
-Kindergarten und Volksschule
+Gehälter Kindergarten und Volksschule [Fassung vom 29. 1. 2008]
 1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel 24 Absatz 1 des Gesetzes
 
-vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG [BSG 430.250]) werden zu 25 bis 35
-Prozent durch die Gesamtheit der Gemeinden finanziert.
+vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG [BSG 430.250]) und Artikel 14e Absatz 1
+des Volksschulgesetzes vom 19. März 1992 (VSG [BSG 432.210]) werden zu 25 bis 35 Prozent durch die
+Gesamtheit der Gemeinden finanziert. [Fassung vom 29. 1. 2008]
 2 Massgebend für die Bestimmung der Gemeindeanteile sind
 
 a
@@ -709,9 +709,9 @@ Folgende Erlasse werden geändert:
 2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG) [BSG 423.11]:
 3. Naturschutzgesetz vom 15. September 1992 [BSG 426.11]:
 4. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) [BSG 430.250]:
-
 5. Gesetz vom 23. Mai 1989 über Beiträge an Schiessanlagen und an das ausserdienstliche
 Schiesswesen [BSG 525.2]:
+
 6. Steuergesetz (StG) [BSG 661.11]:
 7. Gesetz vom 6. Juni 1982 über See- und Flussufer [BSG 704.1]:
 8. Gesetz vom 2. Februar 1964 über Bau und Unterhalt der Strassen [BSG 732.11]:
@@ -747,13 +747,8 @@ Inkraftsetzung auf den 1. Oktober 2001:
 Die Artikel 40 bis 44, 52 und 53 Ziff. 6
 Auf den 1. Januar 2002:
 Alle übrigen Artikel
-Anhang I [Aufgehoben am 28. 11. 2006]
+Anhang I
 A Disparitätenabbau (Art. 10)
-DA =
-
-(100–HEI) x DAP x mhEpK x WB
-
-100
 
 DA
 
@@ -768,13 +763,11 @@ DAP
 = Disparitätenabbau in Prozent
 
 mhEpK = Mittlerer harmonisierter Steuerertrag pro Kopf
-
 WB
 
 = Wohnbevölkerung
 
 B Mindestausstattung (Art. 11)
-MA = [(mhEpK x MAP) – (hEpK + DApK] x WB
 
 MA
 
@@ -796,13 +789,6 @@ WB
 
 C Pauschale Abgeltung der Zentrumslasten Gemeinde Bern (Art. 16)
 Ausgleichsleistung der Gemeinden in der Agglomeration Bern
-ABe=
-
-PAZLBe x 0,25
-
-x hStEBe
-
-hStEBe
 
 ABe
 
@@ -816,13 +802,6 @@ hStEG
 
 D Pauschale Abgeltung der Zentrumslasten Gemeinde Biel (Art. 16)
 Ausgleichsleistung der Gemeinden in der Agglomeration Biel
-ABi =
-
-PAZLBi x 0,25
-
-x hStEG
-
-hStEBi
 
 ABi
 
@@ -833,13 +812,6 @@ hStEBi = Summe des harmonisierten Steuerertrages der Agglomeration Biel
 hStEG = Harmonisierter Steuerertrag der Gemeinde
 E Pauschale Abgeltung der Zentrumslasten Gemeinde Thun (Art. 16)
 Ausgleichsleistung der Gemeinden in der Agglomeration Thun
-ATh =
-
-PAZLTh x 0,25
-
-x hStEG
-
-hStETh
 
 ATh
 
@@ -852,23 +824,8 @@ hStEG
 = Harmonisierter Steuerertrag der Gemeinde
 
 F Lastenausgleich Lehrerbesoldungen (Art. 24)
-GA =
-
-(GSGn x 0,3
-
-x SZG) + (
-
-SZGn
-
-WBGn
-
-KZGn
 
 GA
-
-GSGn x 0,5
-
-x WBG) + (
 
 = Gemeindeanteil in Franken
 
@@ -881,23 +838,11 @@ SZG
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 KZGn = Klassenzahl aller Gemeinden
-
-GSGn x 0,2
-
-x KZG)
-
 KZG
 
 = Klassenzahl der Gemeinde
 
 G Lastenausgleich Sozialhilfe [ Fassung vom 25. 6. 2003] (Art. 25)
-GA =
-
-GSGn
-
-x WBG
-
-WBGn
 
 GA
 
@@ -909,13 +854,6 @@ WBG = Wohnbevölkerung der Gemeinde
 H Lastenausgleich Sozialversicherung AHV (Art. 26) [Aufgehoben am 28. 11. 2006]
 I Lastenausgleich Sozialversicherung IV (Art. 27) [Aufgehoben am 28. 11. 2006]
 K Lastenausgleich Sozialversicherung EL (Art. 28)
-GA =
-
-GSGn
-
-x WBG
-
-WBGn
 
 GA
 
@@ -925,21 +863,8 @@ GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 28
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 L Lastenausgleich öffentlicher Verkehr (Art. 29)
-GA = (
-
-GSGn x 0,67
-
-VAGn
-
-WBGn
 
 GA
-
-x VAG) + (
-
-GSGn x 0,33
-
-x WBG)
 
 = Gemeindeanteil in Franken
 
@@ -970,6 +895,8 @@ Hinterlassenenversicherung für das verflossene Kalenderjahr noch nach bisherige
 zum BG über die Invalidenversicherung, BAG 07–85 (II.), in Kraft am 1. 1. 2008
 Übergangsbestimmung
 Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
-
 den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Invalidenversicherung für das
 verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
+
+29.1.2008 G
+Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
