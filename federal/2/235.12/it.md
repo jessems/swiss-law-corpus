@@ -4,8 +4,8 @@ sr: "235.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/757"
 title: "Ordinanza del 22 novembre 2006 sulla fase pilota del Registro nazionale di polizia"
 lang: "it"
-version: "2006-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/757/20061215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-757-20061215-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/757/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-757-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla fase pilota del Registro nazionale di polizia
 
 235.12
 
-del 22 novembre 2006 (Stato 12 dicembre 2006)
+del 22 novembre 2006 (Stato 1° agosto 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 17a della legge federale del 19 giugno 19921 sulla protezione
@@ -51,6 +51,9 @@ giudiziaria federale (Ordinanza JANUS).
 lettere c e d dell’ordinanza del 21 novembre 20012 sul sistema informatizzato di
 gestione e indice informatizzato delle persone e dei fascicoli dell’Ufficio federale di
 polizia.
+4 Al Registro possono essere collegati anche i sistemi d’informazione di polizia dei
+Cantoni partecipanti.4
+
 Art. 3
 
 Scopo del Registro
@@ -61,7 +64,6 @@ di agevolare l’assistenza giudiziaria e amministrativa.
 2 Esso indica se in uno dei sistemi d’informazione di polizia collegati sono trattati
 
 dati su una determinata persona.
-
 RU 2006 4875
 1
 RS 235.1
@@ -69,18 +71,20 @@ RS 235.1
 RS 361.2
 3
 RS 360.2
+4
+Introdotto dal n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3215).
 
 1
 
 235.12
+Art. 45
 
 Protezione dei dati
 
-Art. 4
+Categorie di dati, dati autorizzati
 
-Categorie di dati
+1 Il Registro contiene:
 
-Il Registro contiene:
 a.
 
 le indicazioni necessarie per l’identificazione completa di una persona i cui
@@ -105,6 +109,17 @@ e.
 
 l’indicazione del sistema d’informazione o del tipo di sistema da cui provengono i dati.
 
+2 Possono essere registrati solo i dati concernenti:
+
+a.
+
+autori o compartecipi;
+
+b.
+
+reati che costituiscono un crimine o un delitto secondo il Codice penale6, il
+diritto penale accessorio della Confederazione o il diritto penale cantonale.
+
 Art. 5
 
 Diritti d’accesso
@@ -113,6 +128,13 @@ Diritti d’accesso
 
 richiamo automatizzata e in conformità ai loro diritti d’accesso a IPAS e JANUS, le
 seguenti unità organizzative della Confederazione:
+
+5
+6
+7
+
+2
+
 a.
 
 la Polizia giudiziaria federale;
@@ -137,7 +159,16 @@ polizia (RIPOL);
 f.
 
 l’Ufficio federale di giustizia per adempiere i compiti conferitigli dalla legge
-federale del 20 marzo 19814 sull’assistenza internazionale in materia penale.
+federale del 20 marzo 19817 sull’assistenza internazionale in materia penale.
+
+Nuovo testo giusta il n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3215).
+RS 311.0
+RS 351.1
+
+Fase pilota del Registro nazionale di polizia
+
+235.12
 
 2 Ai dati elencati nell’articolo 4 hanno inoltre accesso per mezzo di una procedura di
 
@@ -154,17 +185,7 @@ che partecipano al Registro.
 3 Il direttore dell’Ufficio federale di polizia decide in merito all’attribuzione dei
 diritti individuali d’accesso.
 
-4
-
-2
-
-RS 351.1
-
-Fase pilota del Registro nazionale di polizia
-
 Art. 6
-
-235.12
 
 Diritti delle persone interessate
 
@@ -172,14 +193,16 @@ Il diritto delle persone iscritte nel Registro alla consultazione, alla rettific
 cancellazione dei dati è retto:
 a.
 
-dall’articolo 14 della legge federale del 7 ottobre 19945 sugli Uffici centrali
+dall’articolo 14 della legge federale del 7 ottobre 19948 sugli Uffici centrali
 di polizia giudiziaria della Confederazione se si tratta di registrazioni provenienti dal sistema JANUS;
 
 b.
 
-dall’articolo 13 dell’ordinanza IPAS 6 se si tratta di registrazioni provenienti
-dal sistema IPAS.
+dall’articolo 13 dell’ordinanza IPAS 9 se si tratta di registrazioni provenienti
+dal sistema IPAS;
 
+c.10 dal diritto cantonale applicabile se si tratta di registrazioni provenienti dai
+sistemi d’informazione di polizia dei Cantoni partecipanti.
 Art. 7
 
 Responsabilità
@@ -201,27 +224,35 @@ Art. 9
 
 Sicurezza dei dati
 
-La sicurezza dei dati è retta dall’ordinanza del 26 settembre 20037 concernente
+La sicurezza dei dati è retta dall’ordinanza del 26 settembre 200311 concernente
 l’informatica e la telecomunicazione nell’Amministrazione federale.
-Art. 10
 
-Entrata in vigore e durata di validità
-
-La presente ordinanza entra in vigore il 15 dicembre 2006 con effetto sino al
-31 dicembre 2008.
-
-5
-6
-7
+8
+9
+10
+11
 
 RS 360
 RS 361.2
+Introdotta dal n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3215).
 RS 172.010.58
 
 3
 
 235.12
+Art. 10
+
+Protezione dei dati
+
+Entrata in vigore e durata di validità
+
+1 La presente ordinanza entra in vigore il 15 dicembre 2006 con effetto sino al
+
+31 dicembre 2008.
+2 La validità della presente ordinanza è prorogata fino al 30 giugno 2009.12
+
+12
 
 4
 
-Protezione dei dati
+Introdotto dal n. I dell'O del 18 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3215).
