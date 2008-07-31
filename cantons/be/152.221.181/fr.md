@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/126758/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/126771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -317,12 +317,13 @@ f
 
 surveille l'enseignement gymnasial de 9e année.
 
-2 Les inspecteurs et les inspectrices scolaires sont subordonnés à l'Office de l’enseignement préscolaire
+2 Il administre la convention de prestations conclue avec l’Ecole cantonale de langue française. [Teneur
 
-et obligatoire, du conseil et de l’orientation [Teneur du 30. 6. 2004] . Les inspections scolaires régionales
-assument de manière autonome les fonctions de surveillance et de conseil pour le domaine de l'école
-obligatoire, dans les limites des compétences qui leur sont attribuées par la législation. Elles forment la
-Conférence des inspecteurs et des inspectrices scolaires.
+du 28. 5. 2008]
+3 Les inspections scolaires et les services psychologiques pour enfants sont organisés régionalement.
+
+[Introduit le 28. 5. 2008]
+
 Art. 11
 Office de l'enseignement secondaire du 2e degré et de la formation professionnelle (OSP)
 1 L'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle
@@ -330,15 +331,15 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 a
 
 est responsable de l'exécution des tâches attribuées à la Direction de l'instruction publique dans
-les domaines des écoles de maturité et des écoles de maturité spécialisée [Teneur du 23. 6. 2004]
-ainsi que de la formation professionnelle;
+les domaines des écoles moyennes [Teneur du 7. 11. 2007] ainsi que de la formation
+professionnelle;
 
 b
 
-développe, organise et surveille les écoles de maturité et les écoles de maturité spécialisée ainsi
-que la formation professionnelle, la formation continue et l’orientation professionnelle
-conformément aux prescriptions intercantonales et dans les conditions définies par la
-Confédération et le canton; [Teneur du 5. 3. 2008]
+développe, organise et surveille les écoles moyennes [Teneur du 7. 11. 2007] ainsi que la
+formation professionnelle, la formation continue et l’orientation professionnelle conformément aux
+prescriptions intercantonales et dans les conditions définies par la Confédération et le canton;
+[Teneur du 5. 3. 2008]
 
 c
 
@@ -350,8 +351,9 @@ l'ensemble de son domaine d'activité;
 d
 
 s’occupe des secrétariats du Conseil pour la formation professionnelle, de la Commission
-cantonale de maturité, de la Commission cantonale de maturité professionnelle et de la
-Commission cantonale de maturité spécialisée; [Teneur du 5. 4. 2005]
+gymnase – haute école, de la Commission cantonale de maturité, de la Commission cantonale
+de maturité professionnelle et de la Commission cantonale d’examen pour les écoles de culture
+générale; [Teneur du 7. 11. 2007]
 
 e
 
@@ -441,10 +443,9 @@ le domaine des subsides de formation;
 b
 
 est responsable du traitement des salaires versés au corps enseignant des communes ainsi
-qu'au corps enseignant et au personnel des écoles de maturité, des écoles de maturité
-spécialisée [Teneur du 23. 6. 2004] et des écoles et institutions de la formation professionnelle,
-pour autant que cette tâche ne soit pas déléguée à un autre office ou à une autre unité
-administrative;
+qu'au corps enseignant et au personnel des écoles moyennes [Teneur du 7. 11. 2007] et des
+écoles et institutions de la formation professionnelle, pour autant que cette tâche ne soit pas
+déléguée à un autre office ou à une autre unité administrative;
 
 c
 
@@ -471,8 +472,8 @@ est responsable de l'infrastructure et de la logistique, pour autant que cette t
 déléguée à un autre office ou à une autre unité administrative.
 
 5. Personnel
-
 Art. 16
+
 1 La Direction comprend les postes de cadre supérieur suivants:
 
 a
@@ -591,16 +592,18 @@ Secrétariat général
 2. Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur
 du 5. 3. 2008]
 
-2.1 Commission de l'Ecole cantonale de langue française de Berne
+2.1 Kommission für Lehrplan- und Lehrmittelfragen – LPLMK [Teneur du 28. 5. 2008]
 2.2 Commission des moyens d'enseignement et des plans d'études de l'école obligatoire - COMEO
-2.3 Kommission für Lehrplan- und Lehrmittelfragen der deutschsprachigen Volksschule - LPLMK
+2.3 Erziehungsberatungskommission für den deutschsprachigen Kantonsteil [Teneur du 28. 5. 2008]
 2.4 Commission de surveillance des services psychologiques pour enfants de la partie francophone
 du canton
-2.5 Erziehungsberatungskommission für den deutschsprachigen Kantonsteil
-2.6 Conférence des chefs des services psychologiques pour enfants - CSPE
-2.7 Commission de formation des conseillers/conseillères en éducation et psychologues scolaires
+2.5 Commission de formation des conseillers/conseillères en éducation et psychologues scolaires
+[Teneur du 28. 5. 2008]
+
+2.6 Commission de l’Ecole cantonale de langue française de Berne [Teneur du 28. 5. 2008]
+2.7 ... [Abrogé le 28. 5. 2008]
 2.8 ... [Abrogé le 5. 3. 2008]
-2.9 Conférence des inspecteurs et des inspectrices scolaires - CI
+2.9 ... [Abrogé le 28. 5. 2008]
 2.10 ... [Abrogé le 28. 3. 2007]
 2.11 ... [Abrogé le 28. 3. 2007]
 3.
@@ -608,13 +611,14 @@ du canton
 Office de l'enseignement secondaire du 2e degré et de la formation professionnelle
 
 3.1 ... [Abrogé le 30. 6. 2004]
-3.2 Commission de l’école de maturité spécialisée [Teneur du 9. 11. 2005]
-3.3 Commission du gymnase français de Bienne
+3.2 ... [Abrogé le 7. 11. 2007]
+3.3 Commission du gymnase français [Teneur du 7. 11. 2007]
 3.4 Commission cantonale de maturité - CCM
-3.5 Commission cantonale de maturité spécialisée – CCMS [Teneur du 5. 4. 2005]
-3.6 Kommission für das deutsprachige Gymnasium in Biel [Teneur du 9. 11. 2005]
-3.7 Commission du Gymnase de la Rue des Alpes de Bienne
+3.5 Commission cantonale d’examen pour les écoles de culture générale – CCECG [Teneur du 7.
+11. 2007]
 
+3.6 Kommission für das Seeland Gymnasium Biel [Teneur du 7. 11. 2007]
+3.7 Commission du gymnase de la rue des Alpes [Teneur du 7. 11. 2007]
 3.8 ... [Abrogé le 9. 11. 2005]
 3.9 Kommission für das Gymnasium Burgdorf
 3.10 Kommission für das Gymnasium Hofwil
@@ -622,42 +626,41 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 3.12 Kommission für das Gymnasium Köniz-Lerbermatt [Teneur du 9. 11. 2005]
 3.13 ... [Abrogé le 9. 11. 2005]
 3.14 Kommission für das Gymnasium Thun-Schadau
-3.15 Kommission für das Gymnasium Thun-Seefeld [Teneur du 9. 11. 2005]
-3.16 Kommission für die Gymnasien Bern-Kirchenfeld
-3.17 Kommission für das Gymnasium Bern-Neufeld [Teneur du 9. 11. 2005]
+3.15 Kommission für das Gymnasium Seefeld [Teneur du 7. 11. 2007]
+3.16 Kommission für das Gymnasium Kirchenfeld [Teneur du 7. 11. 2007]
+3.17 Kommission für das Gymnasium Neufeld [Teneur du 7. 11. 2007]
 3.18 Kommission für das Bildungszentrum Sekundarstufe II Langenthal
-3.19 Commission pour l'Ecole bernoise de maturité pour adultes
-3.20 Conférence cantonale des directeurs et directrices d’école de maturité spécialisée – CCEMSp
-[Teneur du 5. 4. 2005]
-
-3.21 Conférence des recteurs - CR
+3.19 ... [Abrogé le 7. 11. 2007]
+3.20 Conférence des directions d’école de culture générale – CDECG [Teneur du 7. 11. 2007]
+3.21 Conférence des directions de gymnase – CDG [Teneur du 7. 11. 2007]
 3.22 Conseil pour la formation professionnelle - CFPr
 3.23 Conférence des écoles professionnelles du canton de Berne, CEPB [Teneur du 9. 11. 2005]
 3.24 Commission cantonale de maturité professionnelle - CCMP
-3.25 Kommission der Gewerblich-Industriellen Berufsschule Bern
-3.26 Commission de l'Ecole d'arts visuels Berne et Bienne
-3.27 Kommission der Berufs-, Fach- und Fortbildungsschule Bern
-3.28 Kommission der Lehrwerkstätten der Stadt Bern
+3.25 Schulrat [Teneur du 7. 11. 2007] der Gewerblich-Industriellen Berufsschule Bern
+3.26 Conseil d'école [Teneur du 7. 11. 2007] de l'Ecole d'arts visuels Berne et Bienne
+3.27 ... [Abrogé le 7. 11. 2007]
+3.28 Schulrat [Teneur du 7. 11. 2007] der Lehrwerkstätten der Stadt Bern
 3.29 ... [Abrogé le 9. 11. 2005]
 3.30 ... [Abrogé le 9. 11. 2005]
-3.31 Kommission der Wirtschaftsmittelschule Bern
-3.32 Kommission der Schule für Holzbildhauerei
-3.33 Commission du Centre de formation professionnelle de Bienne
-3.34 Kommission der Gewerblich-Industriellen Berufsschule Burgdorf-Langnau
-3.35 Kommission des Berufs- und Weiterbildungszentrums Lyss
-3.36 Kommission der Gewerblich-Industriellen Berufsschule Thun
-3.37 Kommission für die Schlossbergschule Spiez [Teneur du 9. 11. 2005]
-3.38 Commission du Centre professionnel artisanal et industriel du Jura bernois
-3.39 Commission du Centre professionnel Commercial du Jura bernois
-3.40 Commission de l'école supérieure de commerce de La Neuveville
-3.41 Commission de l'école supérieure de commerce de St-Imier
+3.31 Schulrat [Teneur du 7. 11. 2007] der Wirtschaftsmittelschule Bern
+3.32 Schulrat [Teneur du 7. 11. 2007] der Schule für Holzbildhauerei
+3.33 Conseil d'école [Teneur du 7. 11. 2007] du Centre de formation professionnelle de Bienne
+3.34 Schulrat [Teneur du 7. 11. 2007] der Gewerblich-Industriellen Berufsschule Burgdorf-Langnau
+3.35 Schulrat [Teneur du 7. 11. 2007] des Berufs- und Weiterbildungszentrums Lyss
+3.36 Schulrat [Teneur du 7. 11. 2007] der Gewerblich-Industriellen Berufsschule Thun
+3.37 Schulrat [Teneur du 7. 11. 2007] für die Schlossbergschule Spiez [Teneur du 9. 11. 2005]
+3.38 Conseil d'école [Teneur du 7. 11. 2007] du Centre professionnel artisanal et industriel du Jura
+bernois
+3.39 Conseil d'école [Teneur du 7. 11. 2007] du Centre professionnel Commercial du Jura bernois
+3.40 Conseil d'école [Teneur du 7. 11. 2007] de l'école supérieure de commerce de La Neuveville
+3.41 Conseil d'école [Teneur du 7. 11. 2007] de l'école supérieure de commerce de St-Imier
 3.42 Kantonale Prüfungskommission Oberland - KPK I
 3.43 Kantonale Prüfungskommission Bern-Mittelland - KPK II
 3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
 3.45 Commission d'examen cantonale de Biel/Bienne-Seeland - CEC IV
 3.46 Commission d'examen cantonale du Jura bernois - CEC V
-3.47 Commission d’orientation professionnelle [Teneur du 5. 3. 2008]
 
+3.47 Commission d’orientation professionnelle [Teneur du 5. 3. 2008]
 3.48 ... [Abrogés le 9. 11. 2005]
 à
 3.75
@@ -710,8 +713,8 @@ Office de la culture
 5.8 Commission de photographie et de cinéma
 5.9 Commission culturelle interjurassienne CCIJ [Teneur du 5. 3. 2008]
 5.10 Commission d'experts pour l'archéologie
-5.11 Commission d'experts pour la protection du patrimoine
 
+5.11 Commission d'experts pour la protection du patrimoine
 5.12 Commision d'experts pour l'étude la maison rurale
 5.13 Commission d'experts pour l'inventaire des monuments historiques
 5.14 Commission cantonale des bibliothèques scolaires et des bibliothèques communales
@@ -752,5 +755,9 @@ professionnelle (OFOP); en vigueur dès le 1. 1. 2006
 ROB 06–47 (II.); O sur le statut du personnel enseignant (OSE); en vigueur dès le 1. 8. 2006
 28.3.2007 O
 ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
+7.11.2007 O
+ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 5.3.2008 O
 ROB 08–32; en vigueur dès le 1. 5. 2008
+28.5.2008 O
+ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
