@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2008-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20080614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20080614-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.10
 
 (KVG)
-vom 18. März 1994 (Stand am 14. Juni 2008)
+vom 18. März 1994 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -2964,10 +2964,11 @@ werden.
 ...172
 Art. 92
 
-Vergehen173
+Vergehen
 
-Mit Gefängnis bis zu sechs Monaten oder mit Busse, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches174 vorliegt,
-wird bestraft wer:
+Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe
+bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches173 vorliegt, wird bestraft
+wer:174
 a.
 
 167
@@ -2978,7 +2979,6 @@ a.
 171
 172
 173
-
 174
 
 sich durch unwahre oder unvollständige Angaben oder in anderer Weise der
@@ -2994,10 +2994,9 @@ Fassung gemäss Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 20
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 173.110
 Gegenstandsloser Tit.
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 SR 311.0
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
 45
 
@@ -3020,20 +3019,20 @@ Art. 93
 
 Übertretungen
 
-Mit Haft oder Busse wird bestraft, wer vorsätzlich:
+Mit Busse wird bestraft, wer vorsätzlich:176
 a.
 
 in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft verweigert;
 
-b.176 sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG177
+b.177 sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG178
 und nach Artikel 82 des vorliegenden Gesetzes entzieht;
 c.
 
 sich einer von der Aufsichtsbehörde angeordneten Kontrolle widersetzt oder
 diese auf eine andere Weise verunmöglicht;
 
-d.178 gegen das Verbot in Artikel 62 Absatz 2bis oder 64 Absatz 8 verstösst.
-Art. 93a179
+d.179 gegen das Verbot in Artikel 62 Absatz 2bis oder 64 Absatz 8 verstösst.
+Art. 93a180
 
 Ordnungswidrigkeiten
 
@@ -3046,6 +3045,7 @@ bis zu 5000 Franken bestraft, wenn sie vorsätzlich oder fahrlässig:
 177
 178
 179
+180
 
 46
 
@@ -3076,6 +3076,8 @@ die Erfüllung von internationalen Abkommen über Soziale Sicherheit beeinträch
 
 Eingefügt durch Anhang Ziff. II 8 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (SR 812.21).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
@@ -3088,41 +3090,41 @@ Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 
 Bundesgesetz
 
-2 In Abweichung von Artikel 79 ATSG180 verfolgt und beurteilt das Bundesamt
-diese Widerhandlungen nach dem Bundesgesetz vom 22. März 1974181 über das
-Verwaltungsstrafrecht.182
+2 In Abweichung von Artikel 79 ATSG181 verfolgt und beurteilt das Bundesamt
+diese Widerhandlungen nach dem Bundesgesetz vom 22. März 1974182 über das
+Verwaltungsstrafrecht.183
 
 Art. 94
 
 Widerhandlung in Geschäftsbetrieben
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974183 über das Verwaltungsstrafrecht sind anwendbar.
-Art. 95184
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974184 über das Verwaltungsstrafrecht sind anwendbar.
+Art. 95185
 
-6. Titel:185 Verhältnis zum europäischen Recht
-Art. 95a186
-1 Für die in Artikel 2 der Verordnung Nr. 1408/71187 bezeichneten Personen und in
+6. Titel:186 Verhältnis zum europäischen Recht
+Art. 95a187
+1 Für die in Artikel 2 der Verordnung Nr. 1408/71188 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
 a.
 
-180
 181
 182
 183
 184
 185
-
 186
 
 187
 
 188
-189
 
-das Abkommen vom 21. Juni 1999188 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
-in der Fassung des Protokolls vom 26. Oktober 2004189 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, sein
+189
+190
+
+das Abkommen vom 21. Juni 1999189 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
+in der Fassung des Protokolls vom 26. Oktober 2004190 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, sein
 
 SR 830.1
 SR 313.0
@@ -3155,8 +3157,8 @@ AS 2006 995
 
 Krankenversicherung
 
-Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72190 in ihrer angepassten Fassung;
-b.191 das Übereinkommen vom 4. Januar 1960192 zur Errichtung der Europäischen
+Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72191 in ihrer angepassten Fassung;
+b.192 das Übereinkommen vom 4. Januar 1960193 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
 zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
@@ -3164,7 +3166,7 @@ zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie 
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
 das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
-7. Titel:193 Schlussbestimmungen
+7. Titel:194 Schlussbestimmungen
 1. Kapitel: Vollzug
 Art. 96
 Der Bundesrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er erlässt die Ausführungsbestimmungen.
@@ -3185,17 +3187,17 @@ Art. 98
 
 Fortführung der Versicherung durch anerkannte Krankenkassen
 
-1 Die nach dem Bundesgesetz vom 13. Juni 1911194 anerkannten Krankenkassen,
+1 Die nach dem Bundesgesetz vom 13. Juni 1911195 anerkannten Krankenkassen,
 
 welche die Krankenversicherung nach dem vorliegenden Gesetz fortführen wollen,
 haben dies dem Bundesamt spätestens sechs Monate vor dem Inkrafttreten dieses
 Gesetzes mitzuteilen. Gleichzeitig haben sie die Prämientarife für die obligatorische
-190
-
 191
+
 192
 193
 194
+195
 
 48
 
@@ -3212,7 +3214,7 @@ Ursprünglich 6. Tit.
 
 Bundesgesetz
 
-Krankenpflegeversicherung und die freiwillige Taggeldversicherung zur Genehmigung nach den Artikeln 61 Absatz 4 und 76 Absatz 4195 einzureichen.
+Krankenpflegeversicherung und die freiwillige Taggeldversicherung zur Genehmigung nach den Artikeln 61 Absatz 4 und 76 Absatz 4196 einzureichen.
 2 Krankenkassen,
 
 deren Tätigkeitsbereich sich nach bisherigem Recht auf einen
@@ -3232,7 +3234,7 @@ führen, verlieren mit dem Zeitpunkt des Inkrafttretens dieses Gesetzes ihre Ane
 vor Inkrafttreten dieses Gesetzes schriftlich mitzuteilen.
 2 Sind diese Krankenkassen bei Inkrafttreten dieses Gesetzes nicht im Besitze einer
 
-Bewilligung zum Betrieb von Versicherungen im Sinne des VAG196, so haben sie
+Bewilligung zum Betrieb von Versicherungen im Sinne des VAG197, so haben sie
 sich aufzulösen. Vorbehalten bleibt die auf einen Betrieb oder Berufsverband beschränkte Durchführung einer Krankengeldversicherung. Das Bundesamt entscheidet nach Rücksprache mit dem Bundesamt für Privatversicherungswesen, welcher
 Teil des Vermögens dieser Krankenkassen nach Absatz 3 zu verwenden ist.
 3 Wird das Vermögen einer aufgelösten Krankenkasse nicht durch Fusion auf einen
@@ -3240,13 +3242,7 @@ Teil des Vermögens dieser Krankenkassen nach Absatz 3 zu verwenden ist.
 anderen Versicherer im Sinne von Artikel 11 dieses Gesetzes übertragen, so fällt ein
 allfälliger Vermögensüberschuss bei privatrechtlich organisierten Krankenkassen in
 den Insolvenzfonds der gemeinsamen Einrichtung (Art. 18).
-Art. 100
-
-Andere Versicherer
-
-Versicherer nach Artikel 11 Buchstabe b, welche die soziale Krankenversicherung
-mit Inkrafttreten dieses Gesetzes durchführen wollen, haben ihr Gesuch um Bewilligung zur Durchführung der sozialen Krankenversicherung mit den erforderlichen
-Unterlagen spätestens sechs Monate vor Inkrafttreten dem Bundesamt einzureichen.
+Art. 100198
 Art. 101
 
 Leistungserbringer, Vertrauensärzte und Vertrauensärztinnen
@@ -3258,11 +3254,17 @@ dem bisherigen Recht zur Tätigkeit zu Lasten der Krankenversicherung zugelassen
 waren, sind auch nach neuem Recht als Leistungserbringer zugelassen.
 2 Anstalten oder deren Abteilungen, die nach bisherigem Recht als Heilanstalten
 
-gelten, sind als Leistungserbringer nach neuem Recht zugelassen, solange der Kanton die in Artikel 39 Absatz 1 Buchstabe e vorgesehene Liste der Spitäler und Pfle195
+gelten, sind als Leistungserbringer nach neuem Recht zugelassen, solange der Kanton die in Artikel 39 Absatz 1 Buchstabe e vorgesehene Liste der Spitäler und Pflegeheime noch nicht erstellt hat. Die Leistungspflicht der Versicherer und die Höhe
+der Vergütung richten sich bis zu einem vom Bundesrat zu bestimmenden Zeitpunkt
+nach den bisherigen Verträgen oder Tarifen.
 196
+197
+198
 
 Heute: den Art. 61 Abs. 5 und 76 Abs. 4.
 SR 961.01
+Aufgehoben durch Ziff. II 43 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 49
 
@@ -3270,9 +3272,6 @@ SR 961.01
 
 Krankenversicherung
 
-geheime noch nicht erstellt hat. Die Leistungspflicht der Versicherer und die Höhe
-der Vergütung richten sich bis zu einem vom Bundesrat zu bestimmenden Zeitpunkt
-nach den bisherigen Verträgen oder Tarifen.
 3 Vertrauensärzte und Vertrauensärztinnen, die unter dem bisherigen Recht für einen
 
 Versicherer (Art. 11–13) tätig waren, dürfen von den Versicherern oder ihren Verbänden auch nach neuem Recht mit den Aufgaben nach Artikel 57 betraut werden.
@@ -3292,7 +3291,7 @@ ihren Versicherten Versicherungsverträge anzubieten, die mindestens den bisheri
 Umfang des Versicherungsschutzes gewähren. Die unter dem früheren Recht zurückgelegten Versicherungszeiten sind bei der Festsetzung der Prämien anzurechnen.
 3 Nach bisherigem Recht bestehende Versicherungsverhältnisse bei Krankenkassen,
 
-die ihre Anerkennung verlieren und das Versicherungsgeschäft als Versicherungseinrichtung im Sinne des VAG197 fortführen (Art. 99), fallen mit Inkrafttreten dieses
+die ihre Anerkennung verlieren und das Versicherungsgeschäft als Versicherungseinrichtung im Sinne des VAG199 fortführen (Art. 99), fallen mit Inkrafttreten dieses
 Gesetzes dahin. Die Versicherten können jedoch ihre Fortführung verlangen, wenn
 die Versicherungseinrichtung die entsprechende Versicherung weiterhin anbietet.
 4 Nach bisherigem Recht bestehende Versicherungsverträge mit anderen Versiche-
@@ -3312,7 +3311,11 @@ Versicherungsleistungen
 1 Versicherungsleistungen für Behandlungen, die vor dem Inkrafttreten dieses Ge-
 
 setzes vorgenommen worden sind, werden nach bisherigem Recht gewährt.
-197
+2 Beim Inkrafttreten laufende Krankengelder aus bestehenden Krankengeldversiche-
+
+rungen bei anerkannten Krankenkassen sind noch für längstens zwei Jahre nach den
+Bestimmungen des bisherigen Rechts über die Leistungsdauer zu gewähren.
+199
 
 50
 
@@ -3322,10 +3325,6 @@ Siehe heute: das BG vom 17. Dez. 2004 (SR 961.01).
 
 Bundesgesetz
 
-2 Beim Inkrafttreten laufende Krankengelder aus bestehenden Krankengeldversiche-
-
-rungen bei anerkannten Krankenkassen sind noch für längstens zwei Jahre nach den
-Bestimmungen des bisherigen Rechts über die Leistungsdauer zu gewähren.
 Art. 104
 
 Tarifverträge
@@ -3340,7 +3339,7 @@ Recht von Krankenkassenverbänden abgeschlossen worden sind (Art. 46 Abs. 2).
 3 Der Bundesrat bestimmt den Zeitpunkt, von dem an Spitäler und Pflegeheime
 
 Artikel 49 Absätze 6 und 7 einzuhalten haben.
-Art. 104a198
+Art. 104a200
 
 Übernahme der Kosten für ambulante Krankenpflege,
 Krankenpflege zu Hause oder in einem Pflegeheim
@@ -3376,10 +3375,15 @@ innerhalb der einzelnen Kantone durch.
 4 Der Risikoausgleich ist auf die Dauer von zehn Jahren ab Inkrafttreten dieses
 
 Gesetzes befristet. Der Bundesrat erlässt die Ausführungsbestimmungen zum Risikoausgleich unter Wahrung der Anreize zur Kosteneinsparung durch die Versicherer.
-198
+4bis Die Geltungsdauer des Risikoausgleichs wird um fünf Jahre ab Ablauf der Frist
+nach Absatz 4 verlängert.201
+
+200
 
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2305 2311; BBl 1999 793).
+201 Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
+in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
 
 51
 
@@ -3387,8 +3391,6 @@ Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 
 Krankenversicherung
 
-4bis Die Geltungsdauer des Risikoausgleichs wird um fünf Jahre ab Ablauf der Frist
-nach Absatz 4 verlängert.199
 5 Der Bundesrat regelt ferner:
 
 a.
@@ -3401,9 +3403,9 @@ die Leistung von Schadenersatz;
 
 c.
 
-die Frist, nach deren Ablauf die gemeinsame Einrichtung eine Neuberechnung des Risikoausgleichs ablehnen darf.200
+die Frist, nach deren Ablauf die gemeinsame Einrichtung eine Neuberechnung des Risikoausgleichs ablehnen darf.202
 
-Art. 105a201
+Art. 105a203
 
 Versichertenbestand im Risikoausgleich
 
@@ -3419,86 +3421,7 @@ Versicherten nach Absatz 1 notwendig sind.
 3 Zur Erfüllung seiner Aufgaben nach diesem Gesetz kann das Bundesamt von den
 Versicherern Daten zu den Versicherten nach Absatz 1 verlangen.
 
-Art. 106
-
-Bundesbeiträge
-
-1 Für die ersten vier Jahre nach dem Inkrafttreten dieses Gesetzes, höchstens aber bis
-
-zum Jahre 1999, betragen die jährlichen Beiträge des Bundes nach Artikel 66:
-a.
-
-im ersten Jahr
-
-1830 Millionen Franken
-
-b.
-
-im zweiten Jahr
-
-1940 Millionen Franken
-
-c.
-
-im dritten Jahr
-
-2050 Millionen Franken
-
-d.
-
-im vierten Jahr
-
-2180 Millionen Franken
-
-2 Für die ersten vier Jahren nach Inkrafttreten des Gesetzes, höchstens aber bis zum
-
-Jahre 1999, entspricht der Gesamtbeitrag, um den die Kantone den Bundesbeitrag
-aus eigenen Mitteln mindestens aufzustocken haben, folgenden Prozentsätzen des
-Bundesbeitrages:
-
-199
-
-a.
-
-im ersten Jahr
-
-35 Prozent
-
-b.
-
-im zweiten Jahr
-
-40 Prozent
-
-c.
-
-im dritten Jahr
-
-45 Prozent
-
-d.
-
-im vierten Jahr
-
-50 Prozent
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
-in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
-200 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2305 2311; BBl 1999 793).
-201 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
-(AS 2006 4823 4825; BBl 2002 6845).
-
-52
-
-Bundesgesetz
-
-832.10
-
-3 Für die ersten sechs Jahre nach Inkrafttreten des Gesetzes kann der Bundesrat bei
-
-der Festsetzung der Kantonsanteile nach Artikel 66 Absatz 3 auch die durchschnittlichen Prämien der obligatorischen Krankenpflegeversicherung in den einzelnen
-Kantonen berücksichtigen.202
+Art. 106204
 
 3. Kapitel: Referendum und Inkrafttreten
 Art. 107
@@ -3506,10 +3429,33 @@ Art. 107
 2 Der Bundesrat bestimmt das Inkrafttreten. Er kann die Fristen in den Artikeln 98
 
 Absatz 1, 99 Absatz 1 und 100 verkürzen.
-Datum des Inkrafttretens: 1. Januar 1996203
-Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995204
+Datum des Inkrafttretens: 1. Januar 1996205
+Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995206
 
-Schlussbestimmungen der Änderung vom 24. März 2000205
+202
+203
+204
+205
+206
+
+52
+
+Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2305 2311; BBl 1999 793).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
+(AS 2006 4823 4825; BBl 2002 6845).
+Aufgehoben durch Ziff. II 43 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
+18. März 1994 über die Krankenversicherung [AS 1995 1367].
+Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
+18. März 1994 über die Krankenversicherung [AS 1995 1367].
+
+Bundesgesetz
+
+832.10
+
+Schlussbestimmungen der Änderung vom 24. März 2000207
 1 Soweit die in den Artikeln 7 Absatz 7, 62 Absatz 2bis und 64 Absatz 8 erwähnten
 
 Verträge, Vereinbarungen oder statutarischen Ansprüche von der vorliegenden
@@ -3519,38 +3465,15 @@ Verträge, Vereinbarungen oder statutarischen Ansprüche von der vorliegenden
 bestimmungen zu Artikel 65. Ist der Erlass der definitiven Regelung zu Artikel 65
 nicht fristgerecht möglich, so kann die Kantonsregierung eine provisorische Regelung treffen.
 
-Übergangsbestimmung der Änderung vom 8. Oktober 2004206
+Übergangsbestimmung der Änderung vom 8. Oktober 2004208
 ...
 
-202
-203
-204
-205
-206
-
-Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Juli 1999
-(AS 1999 2043 2044; BBl 1997 III 1339 IV 841)
-Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
-18. März 1994 über die Krankenversicherung (SR 832.101).
-Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
-18. März 1994 über die Krankenversicherung (SR 832.101).
-AS 2000 2305; BBl 1999 793
-Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (AS 2004 4375; BBl 2004 4259).
-Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006 (Pflegetarife) (AS 2006 5767;
-BBl 2006 7555 7563).
-
-53
-
-832.10
-
-Krankenversicherung
-
-Schlussbestimmungen zur Änderung vom 18. März 2005207
+Schlussbestimmungen zur Änderung vom 18. März 2005209
 (Prämienverbilligung)
 Das in Artikel 65 Absatz 1bis festgesetzte System der Prämienverbilligung für Kinder und junge Erwachsene in Ausbildung wird innert einem Jahr nach Inkrafttreten
 dieser Änderung durch die Kantone umgesetzt.
 
-Übergangsbestimmungen der Änderung vom 20. Dezember 2006208
+Übergangsbestimmungen der Änderung vom 20. Dezember 2006210
 1 Bis zum Inkrafttreten einer neuen Regelung für die Kostenübernahme der Leitun-
 
 gen der Krankenpflege zu Hause, ambulant oder im Pflegeheim dürfen in Abweichung von Artikel 25 Absatz 2 Buchstabe a die auf Grund von Artikel 104a vom
@@ -3565,21 +3488,26 @@ angepasst.
 207
 208
 
-54
-
-AS 2005 3587; BBl 2004 4327
-Eingefügt durch Ziff. I des BG vom 20. Dez. 2006 (Pflegetarife), in Kraft bis zum
+AS 2000 2305; BBl 1999 793
+Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (AS 2004 4375; BBl 2004 4259).
+Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006 (Pflegetarife) (AS 2006 5767;
+BBl 2006 7555 7563).
+209 AS 2005 3587; BBl 2004 4327
+210 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006 (Pflegetarife), in Kraft bis zum
 31. Dez. 2008 (AS 2006 5767; BBl 2006 7555 7563).
 
-Bundesgesetz
+53
 
 832.10
+
+Krankenversicherung
+
 Anhang
 
 Aufhebung und Änderung von Bundesgesetzen
-1. Das Bundesgesetz vom 13. Juni 1911209 über die
+1. Das Bundesgesetz vom 13. Juni 1911211 über die
 Krankenversicherung wird aufgehoben.
-2. Das Versicherungsaufsichtsgesetz vom 23. Juni 1978210
+2. Das Versicherungsaufsichtsgesetz vom 23. Juni 1978212
 wird wie folgt geändert:
 Art. 4 Abs. 1 Bst. f und g
 ...
@@ -3588,36 +3516,36 @@ Aufgehoben
 Art. 47 Abs. 2–4
 ...
 
-3. Das Versicherungsvertragsgesetz vom 2. April 1908211
+3. Das Versicherungsvertragsgesetz vom 2. April 1908213
 wird wie folgt geändert:
 Art. 100 Abs. 2
 ...
 Art. 101 Abs. 1 Ziff. 2
 ...
 
-209
+211
 
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511]
-210 [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
+212 [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
 Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12.
 AS 2005 5269 Anhang Ziff. I 3]
-211 SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+213 SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-55
+54
+
+Bundesgesetz
 
 832.10
 
-Krankenversicherung
-
-4. Das Unfallversicherungsgesetz vom 20. März 1981212
+4. Das Unfallversicherungsgesetz vom 20. März 1981214
 wird wie folgt geändert:
 Art. 68 Abs. 1 Bst. c
 ...
 
-5. Das Bundesgesetz vom 19. März 1965213 über Ergänzungsleistungen
+5. Das Bundesgesetz vom 19. März 1965215 über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung
 wird wie folgt geändert:
 Art. 3 Abs. 4 Bst. d und 4bis
@@ -3625,17 +3553,25 @@ Art. 3 Abs. 4 Bst. d und 4bis
 Übergangsbestimmung
 ...
 
-6. Das Bundesgesetz vom 24. Juni 1977214 über die Zuständigkeit für
+6. Das Bundesgesetz vom 24. Juni 1977216 über die Zuständigkeit für
 die Unterstützung Bedürftiger (ZUG) wird wie folgt geändert:
 Art. 3 Abs. 2 Bst. b
 ...
 
-212
-213
 214
+215
+
+SR 832.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985
+2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6
+3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007
+6055 Art. 35]
+216 SR 851.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+
+55
+
+832.10
 
 56
 
-SR 832.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 831.30
-SR 851.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+Krankenversicherung
