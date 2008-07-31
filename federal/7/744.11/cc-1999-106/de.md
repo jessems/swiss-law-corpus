@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/106"
 title: "Verordnung vom 25. November 1998 über die Personenbeförderungskonzession (VPK)"
 short: "VPK"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/106/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-106-20050301-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/106/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-106-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 744.11
 
 (VPK)
-vom 25. November 1998 (Stand am 8. März 2005)
+vom 25. November 1998 (Stand am 1. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 21 des Personenbeförderungsgesetzes vom
@@ -24,7 +24,7 @@ gestützt auf die Artikel 3 und 21 des Personenbeförderungsgesetzes vom
 auf Artikel 20 des Bundesgesetzes vom 29. März 19502 über die
 Trolleybusunternehmungen
 und auf Artikel 7 des Bundesgesetzes vom 3. Oktober 19753 über die
-Binnenschiffahrt,
+Binnenschifffahrt,
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -107,10 +107,12 @@ Bewilligungspflicht
 
 1 Für die regelmässige und gewerbsmässige Personenbeförderung im ausschliesslich
 
-grenzüberschreitenden Verkehr ist eine eidgenössische Bewilligung erforderlich.
+grenzüberschreitenden Verkehr sowie für die touristischen Transfers von Fluggästen
+im Binnenverkehr ist eine eidgenössische Bewilligung erforderlich.4
 2 Eine kantonale Bewilligung ist erforderlich für:
 
 4
+5
 
 2
 
@@ -121,16 +123,19 @@ Fahrten, die innerhalb eines Jahres während höchstens acht aufeinanderfolgende
 b.
 
 Bedarfsverkehr mit Strassenfahrzeugen, wenn die Fahrten keine Erschliessungsfunktion nach Artikel 5 der Abgeltungsverordnung vom 18. Dezember
-19954 haben;
+19955 haben;
 
-c.
-
-linienverkehrsähnliche Fahrten, wenn die Fahrten keine Erschliessungsfunktion nach Artikel 5 der Abgeltungsverordnung vom 18. Dezember 1995
-haben;
-
+Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
 SR 742.101.1
 
 Personenbeförderungskonzession
+
+744.11
+
+c.
+
+linienverkehrsähnliche Fahrten, wenn die Fahrten keine Erschliessungsfunktion nach Artikel 5 der Abgeltungsverordnung vom 18. Dezember 1995 haben;
 
 d.
 
@@ -157,8 +162,6 @@ i.
 Pendelfahrten mit Unterbringung.
 
 Art. 7
-
-744.11
 
 Ausnahmen
 
@@ -217,16 +220,17 @@ Linienverkehr
 schen bestimmten Ausgangs- und Endpunkten, wobei die Fahrgäste an im Fahrplan
 festgelegten Haltestellen aufgenommen und abgesetzt werden. Als Linienverkehr
 gilt auch der Bedarfsverkehr.
-2 Bedarfsverkehr ist Linienverkehr, bei dem die öffentlich publizierten Fahrten nur
-
-bei genügender Nachfrage durchgeführt werden.
 
 3
 
 744.11
-Art. 10
 
 Automobilunternehmen und Trolleybusunternehmen
+
+2 Bedarfsverkehr ist Linienverkehr, bei dem die öffentlich publizierten Fahrten nur
+
+bei genügender Nachfrage durchgeführt werden.
+Art. 10
 
 Linienverkehrsähnliche Fahrten
 
@@ -239,11 +243,9 @@ Sammelfahrten.
 2 Fahrten auf Verlangen werden innerhalb eines bestimmten Gebietes auf beliebigen
 
 Strecken, ohne Fahrplan und nur auf spezielles Verlangen von Reisenden durchgeführt.
-3 Sammelfahrten
+3 Sammelfahrten werden innerhalb eines definierten Gebietes zu festgelegten, öf-
 
-werden innerhalb eines definierten Gebietes zu festgelegten,
-öffentlich publizierten Zeiten ab einer bestimmten Haltestelle an den Zielort der
-Fahrgäste oder vom Ausgangspunkt der Fahrgäste zu einer bestimmten Haltestelle
+fentlich publizierten Zeiten ab einer bestimmten Haltestelle an den Zielort der Fahrgäste oder vom Ausgangspunkt der Fahrgäste zu einer bestimmten Haltestelle
 durchgeführt.
 Art. 11
 
@@ -287,7 +289,7 @@ die Beförderung von Angehörigen der Armee;
 
 h.
 
-Einwegfahrt: die regelmässige Beförderung einer im voraus gebildeten Reisegruppe in einer Richtung auf einer bestimmten Strecke;
+Einwegfahrt: die regelmässige Beförderung einer im Voraus gebildeten Reisegruppe in einer Richtung auf einer bestimmten Strecke;
 
 i.
 
@@ -295,14 +297,14 @@ Pendelfahrten mit Unterbringung: Fahrten des touristischen Verkehrs mit
 denen im Voraus gebildete Reisegruppen an einem gemeinsamen Reiseziel
 abgesetzt und von dort mit einer späteren Fahrt der gleichen Unternehmung
 an den gemeinsamen Ausgangspunkt zurückgeführt werden, sofern für mindestens 4/5 der Fahrgäste neben der Beförderungsleistung im Rahmen eines
-Angebotspaketes die Unterbringung am Zielort während mindestens zwei
-Nächten vorgesehen ist.
 
 Personenbeförderungskonzession
 
-Art. 12
-
 744.11
+
+Angebotspaketes die Unterbringung am Zielort während mindestens zwei
+Nächten vorgesehen ist.
+Art. 12
 
 Gelegenheitsverkehr
 
@@ -338,12 +340,25 @@ b.
 zum bestehenden Angebot anderer öffentlicher Transportunternehmungen
 keine volkswirtschaftlich nachteiligen Wettbewerbsverhältnisse entstehen,
 insbesondere:
-1. keine bestehenden, nach diesem Kapitel oder nach der Luftseilbahnkonzessionsverordnung vom 8. November 19785 konzessionierten Verkehrsangebote in ihrem Bestand gefährdet werden,
+1. keine bestehenden, nach diesem Kapitel oder nach der Luftseilbahnkonzessionsverordnung vom 8. November 19786 konzessionierten Verkehrsangebote in ihrem Bestand gefährdet werden,
 2. keine von der öffentlichen Hand durch Betriebs- oder Investitionsbeiträge mitfinanzierten Verkehrsangebote wesentlich konkurrenziert werden,
 3. keine Verlagerung vom Schienenverkehr zum Strassenverkehr stattfindet, welche von Bund und Kantonen nicht gebilligt wird.
 
 3 Erhöht sich durch eine neue Linie, welche keine wichtige neue Verkehrsverbindung darstellt, der Abgeltungsbedarf einer bestehenden Linie, so kann diese von
 jener eine jährliche Ausgleichszahlung verlangen.
+
+6
+
+[AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff I 7, 1997 2779 Ziff. II
+50, 1999 704 Ziff. II 25 754 Anhang Ziff. 4. AS 2007 39 Art. 70 Bst. b]. Siehe heute: die
+Seilbahnverordnung vom 21. Dez. 2006 (SR 743.011).
+
+5
+
+744.11
+
+Automobilunternehmen und Trolleybusunternehmen
+
 4 Die ersuchende Unternehmung muss über die Konzessionen und Bewilligungen
 
 verfügen, die für die Benutzung der Verkehrswege erforderlich sind. Sie muss für
@@ -351,16 +366,7 @@ die Einhaltung der gesetzlichen Bestimmungen Gewähr bieten.
 5 Bei der Konzessionserteilung ist die Koordination innerhalb des öffentlichen Ver-
 
 kehrs zu berücksichtigen.
-5
-
-SR 743.11
-
-5
-
-744.11
 Art. 14
-
-Automobilunternehmen und Trolleybusunternehmen
 
 Dauer
 
@@ -404,18 +410,23 @@ Art. 17
 Verzicht
 
 Will die Inhaberin oder der Inhaber einer Konzession auf diese verzichten, so hat sie
-oder er ein Gesuch um Aufhebung der Konzession einzureichen. Ohne ausdrückliche Ermächtigung darf die konzessionierte Unternehmung vor Aufhebung der Konzession den Betrieb nicht einstellen.
+oder er ein Gesuch um Aufhebung der Konzession einzureichen. Ohne ausdrückliche Ermächtigung darf die konzessionierte Unternehmung vor Aufhebung der
+Konzession den Betrieb nicht einstellen.
+
+6
+
+Personenbeförderungskonzession
+
 Art. 18
 1 Die
+
+744.11
 
 Widerruf
 
 Konzession kann jederzeit teilweise oder vollständig widerrufen werden,
 
 wenn:
-
-6
-
 a.
 
 wesentliche öffentliche Interessen dies rechtfertigen;
@@ -423,10 +434,6 @@ wesentliche öffentliche Interessen dies rechtfertigen;
 b.
 
 die Konzessionsvoraussetzungen weggefallen sind;
-
-Personenbeförderungskonzession
-
-744.11
 
 c.
 
@@ -439,7 +446,7 @@ die Unternehmung ihre Pflichten schwer oder wiederholt verletzt.
 2 Als wesentliches öffentliches Interesse gilt insbesondere die zweckmässige und
 
 wirtschaftliche Befriedigung der Transportbedürfnisse, beispielsweise die Übertragung einer Linie auf eine andere Unternehmung im Rahmen des Bestellverfahrens
-nach der Abgeltungsverordnung vom 18. Dezember 19956 oder eines gleichwertigen
+nach der Abgeltungsverordnung vom 18. Dezember 19957 oder eines gleichwertigen
 Verfahrens, oder die Gründung regionaler Verkehrsbetriebe.
 3 Wird eine Konzession aus Gründen widerrufen, für die der Betroffene nicht einzu-
 
@@ -465,24 +472,24 @@ bei grenzüberschreitenden Fahrten vier Monate vor dem Zeitpunkt, auf welchen di
 Fahrten aufgenommen oder weitergeführt werden sollen, einzureichen.
 2 Die Gesuche haben die im Anhang genannten Angaben zu enthalten.
 3 Bei Erneuerungen kann das Bundesamt auf einzelne Dokumente verzichten.
-4 Wird die Konzession von einer Unternehmung beantragt, welche die Personenbe-
+4 Wird die Konzession von einer Unternehmung beantragt, welche die Personen-
 
-förderung auf einer zu konzessionierenden Eisenbahninfrastruktur vornehmen will,
-auf der kein Netzzugang gewährt werden muss, finden die Verfahrensbestimmungen
-der Verordnung vom 25. November 19987 über die Konzessionierung von Eisenbahninfrastrukturen Anwendung.
+beförderung auf einer zu konzessionierenden Eisenbahninfrastruktur vornehmen
+will, auf der kein Netzzugang gewährt werden muss, finden die Verfahrensbestim-
 
-6
 7
 
 SR 742.101.1
-SR 742.121
 
 7
 
 744.11
-Art. 21
 
 Automobilunternehmen und Trolleybusunternehmen
+
+mungen der Verordnung vom 25. November 19988 über die Konzessionierung von
+Eisenbahninfrastrukturen Anwendung.
+Art. 21
 
 Vernehmlassungsverfahren
 
@@ -510,8 +517,8 @@ Grundpflichten
 schriebene Angebot während der ganzen Gültigkeitsdauer zu erbringen.
 2 Die Transportpflicht, die Tarifpflicht und die Fahrplanpflicht richten sich nach dem
 
-Transportgesetz vom 4. Oktober 19858 und nach der Fahrplanverordnung vom
-25. November 1998.9
+Transportgesetz vom 4. Oktober 19859 und nach der Fahrplanverordnung vom
+25. November 1998.10
 Art. 24
 
 Buchführung und Auskunftspflicht
@@ -529,18 +536,19 @@ Die technischen Vorschriften und die für die Kontrolle zuständigen Stellen ric
 sich nach den einschlägigen Gesetzen und Verordnungen. Für Strassenfahrzeuge im
 konzessionierten Betrieb gelten darüber hinaus und davon abweichend die folgenden
 Vorschriften.
-
 8
 9
+10
 
 8
 
+SR 742.121
 SR 742.40
 SR 742.151.4
 
 Personenbeförderungskonzession
 
-Art. 25a10
+Art. 25a11
 
 744.11
 
@@ -560,7 +568,7 @@ Zulassung und Einsatzbereitschaft der Fahrzeuge
 
 Bundesamt erteilt die Zulassung zum konzessionierten Betrieb, wenn die
 Zulassungsprüfung ergeben hat, dass das Fahrzeug den massgebenden Vorschriften
-entspricht. Die Kantone erteilen die zusätzlich erforderliche Zulassung zum Strassenverkehr.11
+entspricht. Die Kantone erteilen die zusätzlich erforderliche Zulassung zum Strassenverkehr.12
 
 2 Die konzessionierte Unternehmung hat die zur Erfüllung ihrer Pflichten aus der
 
@@ -568,7 +576,7 @@ Konzession erforderlichen Fahrzeuge in ständiger Einsatzbereitschaft zu halten.
 3 Sie muss über die nötige Zahl von Ersatzfahrzeugen verfügen. Mehrere konzessio-
 
 nierte Unternehmungen können Ersatzfahrzeuge gemeinsam benützen.
-Art. 2712
+Art. 2713
 
 Einzelprüfung nach der Zulassung
 
@@ -593,9 +601,9 @@ Art. 30
 Departement
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation erteilt und widerruft die Konzessionen.
-10
 11
 12
+13
 
 Eingefügt durch Anhang Ziff. II 5 der V vom 23. Febr. 2005 über die Fahrzeuge des
 Bundes und ihre Führer und Führerinnen (SR 514.31).
@@ -637,7 +645,7 @@ entscheidet über Betriebseinstellungen (Art. 17).
 den kantonalen Zulassungsbehörden oder den von diesen autorisierten Betrieben und
 Organisationen übertragen, wenn sie für die vorschriftsgemässe Durchführung
 Gewähr bieten. Diese erstatten dem Bundesamt Bericht über die vorgenommenen
-Prüfungen.13
+Prüfungen.14
 
 4. Kapitel: Kantonale Bewilligungen
 Art. 32
@@ -682,7 +690,7 @@ Art. 34
 
 geändert werden.
 
-13
+14
 
 10
 
@@ -718,6 +726,7 @@ bestimmen insbesondere die zuständigen Bewilligungs- und Aufsichtsbehörden. Si
 legen die Gebühren fest.
 
 5. Kapitel: Eidgenössische Bewilligungen
+1. Abschnitt: Grenzüberschreitender Verkehr15
 Art. 37
 
 Bewilligungspflicht
@@ -754,18 +763,21 @@ Antritt der Fahrt ausgefüllt werden.
 
 gende Angaben:
 a.
+15
 
 Art des Verkehrsdienstes;
-
-b.
-
-Hauptstrecke;
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
 
 11
 
 744.11
 
 Automobilunternehmen und Trolleybusunternehmen
+
+b.
+
+Hauptstrecke;
 
 c.
 
@@ -776,6 +788,26 @@ d.
 
 das oder die beteiligten Verkehrsunternehmen.
 
+Art. 39a16
+
+Haltestellen und Streckenführung
+
+1 Haltestellen
+
+dürfen nur an den wichtigsten Knoten des öffentlichen Verkehrs
+eingerichtet werden. Ihre Anzahl pro Verkehrsdienst kann begrenzt werden.
+
+2 Als Strecke ist der direkte Weg zwischen Ausgangs- und Zielort zu wählen.
+3 Vorbehalten bleiben abweichende Bestimmungen in internationalen Abkommen.
+4 Die Kantone sorgen für geeignete Haltestellen und stellen deren Anbindung an den
+
+öffentlichen Verkehr sicher.
+Art. 39b17
+
+Aufteilung der Verkehrsleistung
+
+Schweizerische und ausländische Verkehrsunternehmen müssen die Verkehrsleistung untereinander aufteilen. Dabei muss der Anteil des schweizerischen Verkehrsunternehmens an der Leistung wesentlich sein. Vorbehalten bleiben abweichende
+Bestimmungen in internationalen Abkommen.
 Art. 40
 
 Erteilung
@@ -801,7 +833,25 @@ nicht nur die einträglichsten Kurse angeboten werden;
 
 e.
 
-die Fahrten mit Fahrzeugen durchgeführt werden, die der Transportunternehmung unmittelbar zur Verfügung stehen.
+die Fahrten mit Fahrzeugen durchgeführt werden, die der Transportunternehmung unmittelbar zur Verfügung stehen;
+
+f.18 im grenzüberschreitenden Verkehr eine Kooperation zwischen schweizerischen und ausländischen Unternehmen besteht; vorbehalten bleiben abweichende Bestimmungen in internationalen Abkommen.
+16
+17
+18
+
+12
+
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
+
+Personenbeförderungskonzession
+
+744.11
 
 2 Die Bewilligungsbehörde kann eine Bankgarantie bis zu 50 000 Franken verlan-
 
@@ -833,22 +883,15 @@ Art. 44
 Verzicht
 
 1 Die Bewilligungsinhaberin kann jederzeit auf die Bewilligung verzichten.
-2 Der Verzicht auf Linienverkehr wird drei Monate, nachdem die Bewilligungsbe-
+2 Der Verzicht auf Linienverkehr wird drei Monate, nachdem die Bewilligungs-
 
-hörde die Verzichterklärung erhalten hat, wirksam.
-
-12
-
-Personenbeförderungskonzession
-
-744.11
-
+behörde die Verzichterklärung erhalten hat, wirksam.
 3 Wird der Verzicht mit fehlender Nachfrage begründet, so beträgt die Frist einen
 
 Monat.
 4 Der Verzicht auf Pendelverkehr ohne Unterbringung wird auf den Zeitpunkt wirk-
 
-sam, den die Bewilligungsinhaberin der Bewilligunsbehörde in ihrer Verzichtserklärung nennt.
+sam, den die Bewilligungsinhaberin der Bewilligungsbehörde in ihrer Verzichtserklärung nennt.
 Art. 45
 
 Widerruf
@@ -866,8 +909,47 @@ Art. 46
 
 Grundpflichten, Buchführung und Auskunftspflicht
 
-Die Rechtsstellung der Unternehmung richtet sich sinngemäss nach Artikel 23 und
+1 Die Rechtsstellung der Unternehmung richtet sich sinngemäss nach Artikel 23 und
+
 24.
+2 Im grenzüberschreitenden Linienverkehr ist für jede Fahrt vor deren Antritt eine
+
+Fahrgastliste zu erstellen und mitzuführen. Die Fahrgastliste enthält mindestens
+folgende Angaben:
+13
+
+744.11
+
+Automobilunternehmen und Trolleybusunternehmen
+
+a.
+
+beteiligte Verkehrsunternehmen;
+
+b.
+
+Fahrzeugkennzeichen;
+
+c.
+
+Fahrzeugführer oder -führerinnen;
+
+d.
+
+Bewilligungsnummer;
+
+e.
+
+Abfahrts- und Ankunftsdatum;
+
+f.
+
+Ausgangs- und Zielort;
+
+g.
+
+Namen und Vornamen sowie Ein- und Aussteigeort der Fahrgäste.19
+
 Art. 47
 
 Zuständigkeit und Verfahren
@@ -883,6 +965,18 @@ zuständig für die Erneuerung, die Änderung und Ergänzung der Bewilligung.
 Verkehrsverbünde und öffentlichen Transportunternehmungen (einschliesslich
 Infrastrukturbetreiberinnen) anhören.
 
+2. Abschnitt:20
+Touristische Transfers von Fluggästen im Binnenverkehr
+Art. 47a
+1 Als touristische Transfers von Fluggästen gelten die regelmässigen touristischen
+
+Binnentransporte von Fluggästen zwischen einem Flughafen und einem touristischen
+Ort oder Gebiet.
+2 Die Bestimmungen des 3. Kapitels sind anwendbar.
+3 Durch touristische Transfers von Fluggästen entstehen keine volkswirtschaftlich
+
+nachteiligen Wettbewerbsverhältnisse zum bestehenden Angebot anderer öffentlicher Transportunternehmungen im Sinne von Artikel 13 Absatz 2 Buchstabe b.
+
 6. Kapitel: Mitwirkung und Verzeichnis
 Art. 48
 
@@ -891,10 +985,24 @@ Auskunftspflicht, Zutrittsrecht, Meldepflicht
 1 Wer regelmässig und gewerbsmässig Personen befördert, hat dem Bundesamt Aus-
 
 kunft über seinen Betrieb zu erteilen.
+19
+20
+
+14
+
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
+Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
+
+Personenbeförderungskonzession
+
+744.11
+
 2 Dem Bundesamt ist jederzeit freie Fahrt und Zutritt zu den Anlagen, Einrichtun-
 
 gen, Fahrzeugen und Schiffen zu gewähren.
-3 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200014.15
+3 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200021.22
 
 Art. 49
 
@@ -903,19 +1011,6 @@ Verzeichnis, Veröffentlichung
 1 Das Verzeichnis der Konzessionen und Bewilligungen des Bundes und die Ver-
 
 zeichnisse der kantonalen Bewilligungen sind öffentlich.
-14
-15
-
-SR 742.161
-Fassung gemäss Anhang Ziff. II 5 der Unfalluntersuchungsverordnung vom 25. Juni
-1999, in Kraft seit dem 1. Okt. 2000 (SR 742.161).
-
-13
-
-744.11
-
-Automobilunternehmen und Trolleybusunternehmen
-
 2 Die Verzeichnisse enthalten Namen und Adressen der Konzessionäre und Bewilli-
 
 gungsinhaber sowie Inhalt und Dauer der jeweiligen Konzession oder Bewilligung.
@@ -932,12 +1027,12 @@ Art. 50
 zung des Personenbeförderungsregals oder Nichteinholung einer Bewilligung.
 2 Das Verfahren richtet sich nach dem Verwaltungsstrafrechtsgesetz vom 22. März
 
-197416.
+197423.
 
 8. Kapitel: Gebühren
 Art. 51
 Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November
-199817.
+199824.
 
 9. Kapitel: Schlussbestimmungen
 Art. 52
@@ -947,54 +1042,51 @@ Aufhebung und Änderung bisherigen Rechts
 1 Es werden aufgehoben:
 
 a.
+21
+22
+23
+24
+25
 
-Die Automobilkonzessionsverordnung vom 18. Dezember 1995;18
+Die Automobilkonzessionsverordnung vom 18. Dezember 199525;
 
-b.
-
-Die Verordnung vom 9. August 197219 über die konzessions- und bewilligungspflichtige Schifffahrt.
-
-2 Die Trolleybus-Verordnung vom 6. Juli 195120 wird wie folgt geändert:
-
-Art. 1 und 2
-Aufgehoben
-
-16
-17
-18
-19
-20
-
-14
-
+SR 742.161
+Fassung gemäss Anhang Ziff. II 5 der Unfalluntersuchungsverordnung vom
+25. Juni 1999, in Kraft seit dem 1. Okt. 2000 (SR 742.161).
 SR 313.0
 SR 742.102
 [AS 1996 470]
-[AS 1972 1691, 1974 1011 Art. 56 Ziff. 1 1976, 1981 872, 1991 2234 Art. 42 Abs. 2,
-1996 146 Ziff. I 8, 1999 754 Art. 52 Bst. d]]
-SR 744.211
 
-Personenbeförderungskonzession
+15
 
 744.11
+b.
 
-3 Die Schiffbauverordnung vom 14. März 199421 wird wie folgt geändert:
+Automobilunternehmen und Trolleybusunternehmen
 
-Art. 2 Abs.1
+Die Verordnung vom 9. August 197226 über die konzessions- und bewilligungspflichtige Schifffahrt.
+
+2 Die Trolleybus-Verordnung vom 6. Juli 195127 wird wie folgt geändert:
+
+Art. 1 und 2
+Aufgehoben
+3 Die Schiffbauverordnung vom 14. März 199428 wird wie folgt geändert:
+
+Art. 2 Abs. 1
 ...
 Art. 53
 
 Übergangsbestimmungen
 
-1 Bestehende Automobilkonzessionen II bleiben in Kraft. Beantragt die Konzes-
+1 Bestehende Automobilkonzessionen II bleiben in Kraft. Beantragt die Konzession-
 
-sionsinhaberin, sie zu ändern oder zu übertragen, werden sie durch Konzessionen
-oder Bewilligungen nach neuem Recht ersetzt.
+sinhaberin, sie zu ändern oder zu übertragen, werden sie durch Konzessionen oder
+Bewilligungen nach neuem Recht ersetzt.
 2 Bestehende Eisenbahnkonzessionen bleiben in Kraft. Beantragt die Konzessions-
 
 inhaberin, sie zu ändern oder zu übertragen, werden sie durch Konzessionen nach
 neuem Recht ersetzt.
-3 Bestehende Schiffahrtsbewilligungen bleiben in Kraft. Sie können von den Kanto-
+3 Bestehende Schifffahrtsbewilligungen bleiben in Kraft. Sie können von den Kanto-
 
 nen widerrufen werden, wenn die Bewilligungsvoraussetzungen nach Artikel 32
 nicht mehr erfüllt sind. Beantragt die Bewilligungsinhaberin, sie zu ändern oder zu
@@ -1016,17 +1108,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-21
+26
+27
+28
 
-SR 747.201.7. Die hiernach aufgeführte Änd. ist eingefèugt in der genannten V.
+16
 
-15
+[AS 1972 1691, 1974 1011 Art. 56 Ziff. 1 1976, 1981 872, 1991 2234 Art. 42 Abs. 2,
+1996 146 Ziff. I 8, 1999 754 Art. 52 Bst. d]]
+SR 744.211
+SR 747.201.7. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 744.11
 
-Automobilunternehmen und Trolleybusunternehmen
+Personenbeförderungskonzession
 
-Anhang
+Anhang29
 (Art. 20 Abs. 2)
 I
 Konzessionsgesuche haben zu enthalten:
@@ -1088,11 +1185,16 @@ Automobilkonzessionsgesuche haben zusätzlich zu Ziffer I die zum Einsatz vorges
 Platzzahl) zu bezeichnen, soweit diese nicht bereits im konzessionierten Verkehr
 eingesetzt werden.
 
-16
+29
 
-Personenbeförderungskonzession
+Bereinigt gemäss Ziff. II der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3547).
+
+17
 
 744.11
+
+Automobilunternehmen und Trolleybusunternehmen
 
 III
 Trolleybuskonzessionsgesuche haben zusätzlich zu Ziffer I zu enthalten:
@@ -1111,30 +1213,106 @@ Unterlagen, aus denen hervorgeht, dass die zuständigen Behörden in den berühr
 elektrischen Anlagen bewilligt haben.
 
 IV
-Schiffahrtskonzessionsgesuche haben zusätzlich zu Ziffer I Angaben über die Schiffe, deren Bezeichnung und technischen Daten sowie deren Tragfähigkeit zu enthalten.
+Schifffahrtskonzessionsgesuche haben zusätzlich zu Ziffer I Angaben über die
+Schiffe, deren Bezeichnung und technischen Daten sowie deren Tragfähigkeit zu
+enthalten.
 V
 Eisenbahnkonzessionsgesuche haben zusätzlich zu Ziffer I zu enthalten:
-
-22
-23
-
 a.
 
 den Nachweis des Rechts zur Benützung der Eisenbahninfrastruktur nach
-Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195722 oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 199823
+Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195730 oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 199831
 
 b.
 
 den Umsatzanteil nach Artikel 20 Absatz 2 Buchstabe b der EisenbahnNetzzugangsverordnung vom 25. November 1998, den die Unternehmung zu
 zahlen bereit ist.
 
+VI
+Gesuche um eidgenössische Bewilligungen haben zu enthalten:
+
+30
+31
+
+18
+
+a.
+
+Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers sowie sämtlicher Kooperationspartner
+und Unterauftragnehmer;
+
+b.
+
+bei Sonderformen des Linienverkehrs: die Fahrgastkategorie;
+
+c.
+
+die gewünschte Gültigkeitsdauer der Bewilligung oder den Termin der
+Durchführung des Verkehrsdienstes;
+
+d.
+
+die Strecke des Verkehrsdienstes;
+
+e.
+
+die Dauer des Verkehrsdienstes;
+
+f.
+
+die Häufigkeit des Verkehrsdienstes;
+
+g.
+
+den Fahrplan;
+
 SR 742.101
 SR 742.122
 
-17
+Personenbeförderungskonzession
 
 744.11
 
-18
+h.
+
+ein Haltestellenverzeichnis mit der genauen Anschrift oder eindeutigen Bezeichnung der Haltestellen;
+
+i.
+
+die Fahrpreistabelle;
+
+j.
+
+eine Kopie der Zulassungsbewilligung sämtlicher beteiligten Unternehmen;
+
+k.
+
+eine Karte im Format A4, auf der die Strecke und die Haltestellen eingezeichnet sind;
+
+l.
+
+den Dienstplan, anhand dessen die Einhaltung der Vorschriften über die
+Lenk- und Ruhezeiten überprüft werden kann;
+
+m. eine Fahrzeugliste mit sämtlichen zum Einsatz im Verkehrsdienst vorgesehenen Fahrzeugen;
+n.
+
+einen Kooperationsvertrag zwischen den beteiligten Unternehmen;
+
+o.
+
+die Anzahl benötigter Bewilligungsurkunden;
+
+p.
+
+bei Erneuerungs- oder Änderungsgesuchen: statistische Unterlagen zur Verkehrsleistung.
+
+Es sind die vom Bundesamt zur Verfügung gestellten Formulare zu verwenden.
+
+19
+
+744.11
+
+20
 
 Automobilunternehmen und Trolleybusunternehmen
