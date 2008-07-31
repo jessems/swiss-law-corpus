@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -127,9 +127,9 @@ assicurare una protezione appropriata dei diritti di proprietà intellettuale co
 
 RS 0.632.20
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 Capitolo II: Libera circolazione delle merci
 Art. 3
@@ -248,11 +248,11 @@ questo è legato alla Svizzera dal trattato di unione doganale del 29 mar. 1923
 V. nota 5.
 V. nota 5.
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 10
+
+0.632.31
 
 Pesci e altri prodotti di mare
 
@@ -355,9 +355,9 @@ affidata a queste imprese.
 RS 0.632.20 All. 1A.1
 RS 0.632.20 All. 1A.13
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 4. Il paragrafo 3 si applica all’allegato Q. Gli Stati membri riesaminano il campo
 d’applicazione del presente capitolo allo scopo di estendere le sue norme ad altri
@@ -474,13 +474,13 @@ d)
 il pagamento delle prestazioni alle persone che risiedono sul territorio degli
 Stati membri;
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 e)
 
 Art. 22
+
+0.632.31
 
 la reciproca assistenza e la cooperazione amministrative tra le autorità e le
 istituzioni.
@@ -579,9 +579,9 @@ di servizi finanziari, o per assicurare l’integrità e la stabilità del siste
 
 10
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 Questi provvedimenti non devono discriminare le società di un altro Stato membro
 rispetto alle società dello Stato membro in questione.
@@ -674,9 +674,9 @@ nota sono determinati in base a definizioni e concetti fiscali, o definizioni e 
 equivalenti o similari, a norma delle leggi interne dello Stato membro che adotta la
 misura.
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 Capitolo X: Scambi di servizi
 Art. 29
@@ -783,9 +783,9 @@ la propria adesione a tale accordo o intesa oppure di negoziarne un altro compar
 
 14
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 4. Uno Stato membro si asterrà dall’accordare un riconoscimento secondo modalità
 che costituirebbero un mezzo di discriminazione tra gli Stati nell’applicazione di
@@ -883,9 +883,9 @@ riguardano sia la produzione o il commercio di armi, di munizioni, di materiale 
 
 RS 0.632.231.422
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 tali provvedimenti non falsino le condizioni di concorrenza in materia di
 prodotti o servizi non destinati a fini specificatamente militari;
@@ -1002,9 +1002,9 @@ la trattazione di qualsiasi altro argomento che potrebbe condizionare il funzion
 
 18
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 3. Il Consiglio può decidere di istituire gli organi, i comitati o gli altri organismi che
 esso ritiene necessari per assisterlo nell’adempimento dei suoi compiti. Tali organi,
@@ -1103,9 +1103,9 @@ assunto in virtù di accordi con Stati terzi o di accordi multilaterali di cui s
 
 20
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 2. La presente Convenzione si applica, impregiudicate le norme che vincolano gli
 Stati membri parte all’Accordo sullo spazio economico europeo15, alla cooperazione
@@ -1266,11 +1266,11 @@ strumenti di ratifica.
 
 22
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 56
+
+0.632.31
 
 Adesione e associazione
 
@@ -1328,7 +1328,7 @@ e che verrà depositato presso il Governo di Norvegia.
 
 24
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato A16
@@ -1393,9 +1393,9 @@ informazioni pertinenti che consentono all’autorità richiedente di garantire 
 
 RS 0.632.11
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 ta applicazione della legislazione doganale, comprese segnatamente le informazioni
 riguardanti le operazioni registrate o programmate che siano o possano essere contrarie a tale legislazione.
@@ -1499,9 +1499,9 @@ regolamentari e gli altri strumenti giuridici dello Stato membro interpellato.
 
 28
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 3. I funzionari debitamente autorizzati di uno Stato membro possono, d’intesa con
 lo Stato membro interessato e alle condizioni da questo stabilite, raccogliere presso
@@ -1593,11 +1593,11 @@ presente allegato.
 
 30
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 15
+
+0.632.31
 
 Complementarità
 
@@ -1710,9 +1710,7 @@ Nota relativa alle voci del SA 0711, 2001, 2004: il granturco dolce menzionato s
 queste voci nella parte I dell’All. C non include i miscugli di granturco con altri
 prodotti delle stesse voci. Tali miscugli sono elencati nella parte III dell’All. C.
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Voce del SA
 
@@ -1771,6 +1769,8 @@ ex
 
 10
 20
+
+0.632.31
 
 Designazione della merce
 
@@ -1940,9 +1940,7 @@ ex 2940.
 
 34
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Voce del SA
 
@@ -2005,6 +2003,8 @@ ex
 
 90
 90
+
+0.632.31
 
 Designazione della merce
 
@@ -2185,9 +2185,7 @@ ex
 
 36
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Voce del SA
 
@@ -2230,6 +2228,8 @@ ex
 10
 90
 90
+
+0.632.31
 
 Designazione della merce
 
@@ -2345,9 +2345,9 @@ non altrimenti preparati:
 
 38
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 Voce del SA
 
@@ -2575,9 +2575,7 @@ ex
 99
 99
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Voce del SA
 
@@ -2626,6 +2624,8 @@ ex
 2305.
 2306.
 2308.
+
+0.632.31
 
 Designazione della merce
 
@@ -2707,7 +2707,7 @@ Tabacchi greggi o non lavorati; cascami di tabacco
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato D20
 
@@ -2893,7 +2893,7 @@ al 31 maggio
 
 44
 
-Nei limiti di un contingente doganale pari a 90 t. (per l’anno 2008).
+Nei limiti di un contingente doganale pari a 90 t. (per l'anno 2008).
 
 229 %
 10,59
@@ -2910,7 +2910,7 @@ esente
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Voce di tariffa
 norvegese
@@ -3205,7 +3205,7 @@ esente
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Voce di tariffa
 norvegese
@@ -3450,7 +3450,7 @@ in recipienti ermeticamente chiusi):
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Tabella 3
 
@@ -3648,7 +3648,7 @@ impregnati o altrimenti preparati:
 
 50
 
-Per l’anno 2008
+Per l'anno 2008
 
 NPF
 meno 10.–
@@ -3674,7 +3674,7 @@ esente
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Voce di tariffa
 svizzera
@@ -3928,7 +3928,7 @@ esente
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Voce di tariffa
 svizzera
@@ -4221,7 +4221,7 @@ esente
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Voce di tariffa
 svizzera
@@ -4314,11 +4314,11 @@ conseguenze.
 
 56
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 5
+
+0.632.31
 
 Comitato delle sementi
 
@@ -4408,7 +4408,7 @@ certificati, autorizzazioni e marchi rilasciati da organismi di valutazione dell
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato E – Appendice 1
 
@@ -4536,7 +4536,7 @@ Svizzera.
 Se del caso, solo per quanto riguarda i cereali.
 Se del caso, con l’esclusione delle sementi di cereali.
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -4632,7 +4632,7 @@ Zürich
 
 62
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato E – Appendice 3
@@ -4686,10 +4686,9 @@ Uruguay
 
 Ordinamento tariffale AELS
 
+AELS - Convenzione
+
 0.632.31
-
-AELS. Conv.
-
 Allegato F
 
 Agricoltura biologica
@@ -4788,7 +4787,7 @@ esso compete:
 loro inserimento nell’appendice 1;
 66
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -4836,7 +4835,7 @@ all’agricoltura biologica.
 
 68
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato F – Appendice 2
@@ -4865,7 +4864,7 @@ Stati membri sono disciplinati dall’Accordo sulle misure sanitarie e fitosanit
 
 RS 0.632.20 All. 1A.4
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato H
@@ -4979,7 +4978,7 @@ degli Stati membri che vietano la fabbricazione, l’importazione, la commercial
 
 72
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -5066,7 +5065,7 @@ regola tecnica.
 Qualsiasi richiesta in tal senso deve essere motivata. In caso di una simile richiesta,
 74
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -5137,10 +5136,9 @@ relative ai servizi della società dell’informazione.
 
 76
 
+AELS - Convenzione
+
 0.632.31
-
-AELS. Conv.
-
 Allegato I
 
 Riconoscimento reciproco in materia di valutazione
@@ -5245,9 +5243,9 @@ Stato membro nel quale le merci saranno immesse sul mercato.
 Il Principato del Liechtenstein è in unione doganale con la Svizzera e continuerà,
 in queste circostanze, a utilizzare l’origine svizzera.
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 4. La prova d’origine può essere fornita tramite la presentazione di un certificato
 d’origine. Detto certificato non è richiesto nel caso di importazioni di prodotti contemplati da un certificato di circolazione delle merci EUR 1 o da una dichiarazione
@@ -5342,9 +5340,9 @@ Convenzione formula raccomandazioni e adotta decisioni nei casi previsti dal pre
 disposizioni, le modalità di convocazione delle riunioni, di designazione del presidente e di definizione del suo mandato.
 80
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 3. Il Comitato si riunisce ogniqualvolta necessario e almeno una volta l’anno. Ciascuno Stato membro può chiedere la convocazione di una riunione.
 4. Il Comitato si pronuncia su tutte le questioni relative al presente allegato. Esso è
@@ -5460,11 +5458,11 @@ di tenere conto di tali accordi con gli Stati terzi.
 
 82
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 15
+
+0.632.31
 
 Sospensione
 
@@ -5581,7 +5579,7 @@ comunitari menzionati nella sezione I dei diversi capitoli settoriali.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Svizzera
 
@@ -5680,7 +5678,7 @@ degli apparecchi tecnici (RU 1995 2783)
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione II
 Organismi di valutazione della conformità
@@ -5784,7 +5782,7 @@ la designazione degli organismi di valutazione della conformità.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione V
 Disposizioni particolari
@@ -5885,7 +5883,7 @@ la designazione degli organismi di valutazione della conformità.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 2. Etichettatura dei dispositivi medici
 Per l’etichettatura dei dispositivi medici specificati nell’allegato 1, punto 13.3,
@@ -6003,7 +6001,7 @@ la designazione degli organismi di valutazione della conformità.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione IV
 Principi particolari per la designazione degli organismi di valutazione
@@ -6107,7 +6105,7 @@ la designazione degli organismi di valutazione della conformità.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione V
 Disposizioni aggiuntive
@@ -6210,7 +6208,7 @@ del 2.8.1997, pag. 47)
 Nel frattempo tale Dec. della Commissione è stata abrogata. Ne sarà tenuto conto in
 occasione del prossimo aggiornamento di questo capitolo.
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Decisione della Commissione del 28 novembre 1995
@@ -6315,7 +6313,7 @@ operano nelle bande di frequenza 11-12/13-14 GHz
 
 98
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Decisione della Commissione del 17 giugno 1998 su
@@ -6418,7 +6416,7 @@ pag. 37)
 
 100
 
-AELS. Conv.
+AELS - Convenzione
 
 Svizzera
 
@@ -6525,7 +6523,7 @@ la designazione degli organismi di valutazione della conformità.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione V
 Disposizioni aggiuntive
@@ -6620,7 +6618,7 @@ apparecchi tecnici (RU 1995 2783)
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione II
 Organismi di valutazione della conformità
@@ -6723,7 +6721,7 @@ del presente allegato, una lista degli organismi di valutazione della conformit�
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione III
 Autorità designatrici
@@ -6821,7 +6819,7 @@ nell’Accordo SEE
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Direttiva del Consiglio del 17 settembre 1984 per il
 ravvicinamento delle legislazioni degli Stati membri
@@ -6918,7 +6916,7 @@ Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli 
 nazionali specifici appropriati dell’amministrazione che saranno responsabili per
 la designazione degli organismi di valutazione della conformità.
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Direttiva del Consiglio del 17 dicembre 1974 per il
@@ -7023,7 +7021,7 @@ RU 1998 1672 art. 19]
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Disposizioni di cui all’articolo 1 paragrafo 2
 Stati AELS parti allo SEE
@@ -7130,7 +7128,7 @@ del presente allegato, una lista degli organismi di valutazione della conformit�
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Sezione III
 Autorità designatrici
@@ -7233,7 +7231,7 @@ al dispositivo di scappamento dei veicoli a motore
 [RU 1972 2750, 1973 1792, 1978 2078, 1983 1055 art. 15 cpv. 3, 1986 1929.
 RU 1998 1672 art. 19]
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Direttiva del Consiglio del 20 marzo 1970
@@ -7339,7 +7337,7 @@ dalla direttiva 91/662/CEE della Commissione del
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Direttiva del Consiglio del 22 luglio 1974
 concernente il ravvicinamento delle legislazioni degli
@@ -7441,7 +7439,7 @@ aggiornamento del capitolo I, Veicoli a motore, dell’All. II dell’Acc. SEE.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Direttiva del Consiglio del 27 luglio 1976 per il
 ravvicinamento delle legislazioni degli Stati membri
@@ -7551,7 +7549,7 @@ La direttiva della Commissione 94/53/CE non è ancora stata integrata nell’Acc
 L’integrazione sarà completata in occasione del prossimo aggiornamento del capitolo I,
 Veicoli a motore, dell’All. II dell’Acc. SEE.
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Direttiva del Consiglio del 16 ottobre 1978 per il
@@ -7658,7 +7656,7 @@ interno di talune categorie di veicoli a motore
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Direttiva 96/27/CE del Parlamento europeo e del
 Consiglio del 20 maggio 1996 sulla protezione degli
@@ -7766,7 +7764,7 @@ Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli 
 nazionali specifici appropriati dell’amministrazione che saranno responsabili per la
 designazione degli organismi di valutazione della conformità.
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -7851,7 +7849,7 @@ successivi alla data della domanda.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 4. Nel caso:
 –
@@ -7953,7 +7951,7 @@ pag. 24)
 
 130
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Direttiva del Consiglio del 6 aprile 1976 concernente
@@ -8052,7 +8050,7 @@ Parlamento europeo e del Consiglio del 23 settembre
 
 132
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Direttiva del Consiglio del 26 maggio 1986 per il
@@ -8164,7 +8162,7 @@ la designazione degli organismi di valutazione della conformità.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Per i sedili per accompagnatori, il livello sonoro all’orecchio
 dei conducenti, i dispositivi di protezione in caso di capovolgimento, il sedile del conducente, lo spazio di manovra, i
@@ -8256,7 +8254,7 @@ SEE
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Cosmetici:
 Direttiva del Consiglio del 14 giugno 1993 recante
@@ -8362,7 +8360,7 @@ modificata da ultimo il 4 novembre 1998
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Legge federale del 21 marzo 1969 sul commercio dei
 veleni (RU 1972 430), modificata da ultimo il
@@ -8466,7 +8464,7 @@ il 21 dicembre 1995 (RU 1197 1155)
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Ordinanza del 9 giugno 1986 sulle sostanze
 pericolose per l’ambiente (RU 1986 1254),
@@ -8544,7 +8542,7 @@ sistema con il quale il produttore riceve le specifiche del prodotto e del proce
 titolare o dal richiedente dell’autorizzazione per l’immissione in commercio e si
 142
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -8638,7 +8636,7 @@ Il riferimento a tale disposizione nell’Acc. sul reciproco riconoscimento conc
 hanno convenuto di correggere siffatto errore al momento del primo aggiornamento degli
 allegati, dopo l’entrata in vigore dell’Acc..
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Direttiva del Consiglio del 28 settembre 1981 per il
@@ -8744,7 +8742,7 @@ N – 0950 Oslo
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Svizzera:
 
@@ -8831,7 +8829,7 @@ approvate dal Comitato.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 10. Sistema di allerta
 Tra gli Stati membri si concorderanno dei punti di contatto per permettere alle
@@ -8927,7 +8925,7 @@ gli organismi di accreditamento a partecipare ad accordi di reciproco riconoscim
 
 150
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -9016,10 +9014,9 @@ mezzi utilizzati per accertare la competenza dell’organismo.
 
 152
 
+AELS - Convenzione
+
 0.632.31
-
-AELS. Conv.
-
 Allegato J
 
 Protezione della proprietà intellettuale
@@ -9147,11 +9144,11 @@ in relazione a tutti i prodotti e servizi.
 
 RS 0.232.142.2
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 6
+
+0.632.31
 
 Acquisizione e mantenimento dei diritti di proprietà intellettuale
 
@@ -9230,12 +9227,12 @@ servizi (compreso l’Accordo su alcuni aspetti relativi agli appalti pubblici, 
 
 156
 
-Aggiornato dalle modifiche adottate il 13 lug. 2004 (RU 2005 1525), il 19 apr. 2007
-(RU 2007 4553) ed il 27 nov. 2007, in vigore dal 1° gen. 2008 (RU 2009 605).
+Aggiornato dalle modifiche adottate il 13 lug. 2004 (RU 2005 1525) e il 19 apr. 2007
+(RU 2007 4553).
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
 
 copra la prestazione di servizi), un prestatore di servizi, comprese le società conformemente alle disposizioni dell’appendice 1, gode del diritto di fornire, sul territorio
 di uno Stato membro, un servizio per una prestazione di durata non superiore a
@@ -9365,7 +9362,7 @@ Il periodo transitorio dovrebbe spirare contemporaneamente al periodo corrispond
 nell’Acc. tra la Svizzera e la CE.
 RS 0.142.112.681
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -9458,11 +9455,11 @@ per porre rimedio alla situazione. Le misure scelte devono perturbare il meno po
 
 160
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 16
+
+0.632.31
 
 Riferimento al diritto comunitario
 
@@ -9530,10 +9527,9 @@ fase di acquisizione.
 
 162
 
+AELS - Convenzione
+
 0.632.31
-
-AELS. Conv.
-
 Allegato K – Appendice 1
 
 Libera circolazione delle persone
@@ -9639,9 +9635,9 @@ persona di cui al paragrafo 1 o che convivono con essa in detto Stato.
 
 164
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 4. La carta di soggiorno rilasciata a un membro della famiglia ha la medesima
 validità di quella rilasciata alla persona da cui dipende.
@@ -9747,9 +9743,9 @@ tutto il territorio dello Stato ospitante.
 
 166
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 2. La mobilità professionale comprende il cambiamento di datore di lavoro, di
 impiego, di professione e il passaggio da un’attività dipendente a un’attività autonoma. La mobilità geografica comprende il cambiamento di luogo di lavoro e di
@@ -9844,9 +9840,9 @@ giorno o almeno una volta alla settimana.
 
 168
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 Tuttavia, l’autorità competente dello Stato interessato può concedere al lavoratore
 autonomo frontaliero una carta speciale della durata di almeno cinque anni, purché
@@ -9945,9 +9941,9 @@ Stato membro interessato.
 
 170
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 2. Le disposizioni degli articoli 16 e 18 della presente appendice nonché le misure
 adottate ai sensi di tali disposizioni, non pregiudicano l’applicabilità delle disposizioni legislative, regolamentari e amministrative che prevedono l’applicazione di
@@ -10047,9 +10043,9 @@ condizioni di cui al paragrafo 1.
 In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il
 domicilio nel Paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 VI. Acquisto di immobili
 Art. 24
@@ -10150,9 +10146,9 @@ dimostri alle autorità nazionali competenti di poter esercitare un’attività 
 Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al
 controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 3. I giovani che hanno lasciato il territorio di uno Stato membro dopo avervi soggiornato per almeno cinque anni prima di compiere 21 anni potranno ritornarvi entro
 quattro anni ed esercitare un’attività economica.
@@ -10227,7 +10223,7 @@ degli Stati limitrofi. Le carte di soggiorno (per i frontalieri: le carte specia
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato K – Appendice 2
 
@@ -10323,7 +10319,7 @@ opportunità di reinserimento professionale, nello Stato dell’ultima occupazio
 Maturano i diritti alle indennità di disoccupazione nello Stato in cui si mettono a
 disposizione del mercato del lavoro.
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -10349,12 +10345,6 @@ del 30.6.1999, pag. 1).
 32001 R 1386: Regolamento (CE) n. 1386/2001 del Parlamento europeo e del Consiglio, del 5 giugno 2001, che modifica i regolamenti (CEE) n. 1408/71 del Consiglio relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati,
 ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità e
 (CEE) n. 574/72 del Consiglio che stabilisce le modalità d’applicazione del regolamento (CEE) n. 1408/71 (GU L 187 del 10.7.2001, pag. 1).
-32004 R 0631: Regolamento (CE) n. 631/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 (GU L 100, 6.4.2004, pag. 1) che modifica il regolamento
-del Consiglio (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza
-sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità e il regolamento del Consiglio (CEE) n. 574/72
-che stabilisce le modalità d’applicazione del regolamenti (CEE) n. 1408/71, in
-relazione al coordinamento dei diritti e alla semplificazione delle procedure.
 Ai fini della presente convenzione, le disposizioni del regolamento sono applicabili,
 fatti salvi i seguenti adeguamenti:
 1. l’articolo 1 lettera j) terzo comma non è applicabile;
@@ -10363,22 +10353,23 @@ fatti salvi i seguenti adeguamenti:
 4. l’articolo 95b non è applicabile;
 5. l’articolo 96 non è applicabile;
 6. l’allegato I parte I è completato nel modo seguente:
+«P. Islanda
+Sono considerati lavoratori subordinati o lavoratori autonomi ai sensi dell’articolo 1
+lettera a) punto ii) del regolamento tutti i lavoratori subordinati o autonomi conformemente alle disposizioni concernenti l’assicurazione contro gli infortuni sul lavoro
+della legge sulla sicurezza sociale.
+
 179
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-«ZA. Islanda
-Sono considerati lavoratori subordinati o lavoratori autonomi ai sensi dell’articolo 1
-lettera a) punto ii) del regolamento tutti i lavoratori subordinati o autonomi conformemente alle disposizioni concernenti l’assicurazione contro gli infortuni sul lavoro
-della legge sulla sicurezza sociale.
-ZB. Liechtenstein
+Q. Liechtenstein
 Senza oggetto.
-ZC. Norvegia
+R. Norvegia
 Sono considerati lavoratori subordinati o lavoratori autonomi ai sensi dell’articolo 1
 lettera a) punto ii) del regolamento tutti i lavoratori subordinati o autonomi conformemente alla legge sull’assicurazione nazionale.
-ZD. Svizzera
+S. Svizzera
 Se un’istituzione svizzera è competente per la concessione delle prestazioni sanitarie
 conformemente al titolo III capitolo 1 del regolamento:
 (a) è considerato lavoratore subordinato ai sensi dell’articolo 1 lettera a) punto
@@ -10390,59 +10381,63 @@ del regolamento qualsiasi persona che è considerata lavoratore indipendente
 conformemente alla legge federale sull’assicurazione per le vecchiaia e per i
 superstiti.»
 7. l’allegato I parte II è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
 al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un
 figlio di meno di 25 anni.
-ZB. Liechtenstein
+Q. Liechtenstein
 Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
 al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un
 figlio di meno di 25 anni.
-ZC. Norvegia
+R. Norvegia
 Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
 al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un
 figlio a carico di meno di 25 anni.
+S. Svizzera
+Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
+al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge, i
+figli che non hanno ancora compiuto i 18 anni, nonché i figli che non hanno ancora
+compiuto i 25 anni e che frequentano una scuola oppure effettuano degli studi o un
+apprendistato.
 79
 
 180
 
 RS 831.10
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
-ZD. Svizzera
-Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
-al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge, i
-figli che non hanno ancora compiuto i 18 anni, nonché i figli che non hanno ancora
-compiuto i 25 anni e che frequentano una scuola oppure effettuano degli studi o un
-apprendistato.
 8. l’allegato II parte I è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Senza oggetto.
-ZB. Liechtenstein
+Q. Liechtenstein
 Senza oggetto
-ZC. Norvegia
+R. Norvegia
 Senza oggetto.
-ZD. Svizzera
+S. Svizzera
 Gli assegni familiari ai lavoratori autonomi in applicazione delle pertinenti legislazioni cantonali (Grigioni, Lucerna e San Gallo).»
 9. l’allegato II parte II è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Nulla.
-ZB. Liechtenstein
+Q. Liechtenstein
 Nulla.
-ZC. Norvegia
+R. Norvegia
 (a) Gli assegni forfettari per la nascita di un figlio in applicazione della legge
 sull’assicurazione nazionale.
 (b) Gli assegni forfettari per l’adozione in applicazione della legge
 sull’assicurazione nazionale.
-ZD. Svizzera
+S. Svizzera
 Gli assegni per la nascita e gli assegni per l’adozione in applicazione delle pertinenti
 legislazioni cantonali in materia di prestazioni familiari (Friburgo, Ginevra, Giura,
 Lucerna, Neuchâtel, Sciaffusa, Svitto, Soletta, Uri, Vallese, Vaud).»
 10. l’allegato II parte III è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
+Nulla.
+Q. Liechtenstein
+Nulla.
+R. Norvegia
 Nulla.
 181
 
@@ -10450,16 +10445,12 @@ Nulla.
 
 Ordinamento tariffale AELS
 
-ZB. Liechtenstein
-Nulla.
-ZC. Norvegia
-Nulla.
-ZD. Svizzera
+S. Svizzera
 Senza oggetto.»
 11. l’allegato II bis è completato come segue:
-«ZA. Islanda
+«P. Islanda
 Nulla.
-ZB. Liechtenstein
+Q. Liechtenstein
 (a) Gli assegni per i non vedenti (legge sulla concessione di assegni per i non
 vedenti del 17 dicembre 1970).
 (b) Gli assegni maternità (legge sulla concessione di assegni maternità del
@@ -10468,7 +10459,7 @@ vedenti del 17 dicembre 1970).
 (d) Gli assegni per grandi invalidi (legge sulle prestazioni complementari
 all’assicurazione vecchiaia, superstiti e invalidità del 10 dicembre 1965 nella
 versione modificata il 12 novembre 1992).
-ZC. Norvegia
+R. Norvegia
 (a) Gli assegni di base e le prestazioni di cura, conformemente agli articoli 6-1–
 6-8 della legge n. 19 del 28 febbraio 1997 sul regime nazionale di sicurezza
 sociale, destinati a coprire le spese supplementari o a fornire cure particolari,
@@ -10478,18 +10469,21 @@ casi in cui il beneficiario percepisca dal regime nazionale di sicurezza sociale
 nascita o che lo sono divenute in età precoce, conformemente agli articoli 321 e 3-22 della legge n. 19 del 28 febbraio 1997 sul regime nazionale di sicurezza sociale.
 (c) Gli assegni familiari e scolastici erogati ai congiunti superstiti conformemente alle disposizioni dell’articolo 17-9 della legge n. 19 del 28 febbraio
 1997 sul regime nazionale di sicurezza sociale.
-
-182
-
-AELS. Conv.
-
-0.632.31
-
-ZD. Svizzera
+S. Svizzera
 (a) Le prestazioni complementari (legge federale del 19 marzo 196580 sulle prestazioni complementari) e le prestazioni analoghe previste dalle legislazioni
 cantonali.
 (a1) L’assegno per grandi invalidi (legge federale del 19 giugno 195981
 sull’assicurazione invalidità [LAI] e legge federale del 20 dicembre 194682
+80
+
+182
+
+RS 831.30
+
+AELS - Convenzione
+
+0.632.31
+
 sull’assicurazione vecchiaia e superstiti [LAVS] nelle versioni rivedute
 dell’8 ottobre 1999).
 (b) Le rendite per casi di rigore dell’assicurazione invalidità (art. 28 cpv. 1bis
@@ -10511,11 +10505,14 @@ Senza oggetto.
 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199685 e n. 2
 del 29 novembre 200086 per quanto concerne il versamento di prestazioni in
 denaro a persone residenti in uno Stato terzo.
+L’articolo 5 paragrafi 1 e 2 nonché gli articoli 6–8a della convenzione summenzionata per quanto concerne le disposizioni legali dei due Stati di cui
+all’articolo 4 paragrafo 1 del regolamento.
 L’articolo 14 paragrafo 1 della convenzione summenzionata, con la seguente
 riserva: i provvedimenti di integrazione accordati conformemente alla legislazione dello Stato dell’ultima occupazione sono concesse per soli tre anni.
 In seguito, l’assicurazione dello Stato di residenza applica i provvedimenti
 come se il relativo diritto fosse sorto conformemente alla sua normativa.
-80
+L’articolo 14 paragrafi 3 e 4 e gli articoli 20–22 delle convenzioni summenzionate.
+
 81
 82
 83
@@ -10523,7 +10520,6 @@ come se il relativo diritto fosse sorto conformemente alla sua normativa.
 85
 86
 
-RS 831.30
 RS 831.20
 RS 831.10
 RS 831.20
@@ -10537,7 +10533,6 @@ RS 0.831.109.514.13
 
 Ordinamento tariffale AELS
 
-L’articolo 14 paragrafi 3 e 4 e gli articoli 20–22 delle convenzioni summenzionate.
 Il numero 20 del protocollo finale alla convenzione summenzionata e
 l’articolo 3 paragrafo 3 della convenzione complementare n. 2 summenzionata.
 (b) L’articolo 6 della convenzione del 15 gennaio 197987 sull’assicurazione contro la disoccupazione.
@@ -10561,6 +10556,9 @@ denaro a persone residenti in uno Stato terzo.
 del 15 gennaio 197992.
 111. Norvegia–Svizzera
 L’articolo 6 (2) della convenzione di sicurezza sociale del 21 febbraio 1979.»
+14. l’allegato IV parte A è completato nel modo seguente:
+«P. Islanda
+Nulla.
 
 87
 88
@@ -10578,39 +10576,39 @@ RS 0.831.109.514.11
 RS 0.831.109.514.13
 RS 0.837.951.4
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
-14. l’allegato IV parte A è completato nel modo seguente:
-«ZA. Islanda
+Q. Liechtenstein
 Nulla.
-ZB. Liechtenstein
+R. Norvegia
 Nulla.
-ZC. Norvegia
-Nulla.
-ZD. Svizzera
+S. Svizzera
 Nulla.»
 15. l’allegato IV parte B è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Nulla.
-ZB. Liechtenstein
+Q. Liechtenstein
 Nulla.
-ZC. Norvegia
+R. Norvegia
 Nulla.
-ZD. Svizzera
+S. Svizzera
 Nulla.»
 16. l’allegato IV parte C è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Tutte le domande concernenti sia le pensioni di vecchiaia di base e complementari
 sia il regime speciale dei funzionari.
-ZB. Liechtenstein
+Q. Liechtenstein
 Tutte le domande di pensioni ordinarie nell’ambito delle assicurazioni per la vecchiaia, i superstiti e l’invalidità, nonché degli altri regimi professionali di pensioni di
 vecchiaia, di superstiti e di invalidità, nella misura in cui la normativa del fondo in
 questione non preveda riduzioni.
-ZC. Norvegia
+R. Norvegia
 Tutte le domande di pensioni di vecchiaia, fatte salve le pensioni menzionate
 dall’allegato IV parte D.
+S. Svizzera
+Tutte le domande di rendite di vecchiaia, per superstiti e invalidità del regime di
+base, nonché di rendita di vecchiaia nell’ambito della previdenza professionale.»
 
 185
 
@@ -10618,9 +10616,6 @@ dall’allegato IV parte D.
 
 Ordinamento tariffale AELS
 
-ZD. Svizzera
-Tutte le domande di rendite di vecchiaia, per superstiti e invalidità del regime di
-base, nonché di rendita di vecchiaia nell’ambito della previdenza professionale.»
 17. l’allegato IV parte D2 è completato nel modo seguente:
 «(g) Pensioni d’invalidità norvegesi, anche se convertite in pensione di vecchiaia
 qualora sia raggiunta l’età di ammissione alla pensione di vecchiaia e tutte le
@@ -10629,7 +10624,7 @@ una persona deceduta.
 (h) Le rendite svizzere per i superstiti e di invalidità conformemente alla legge
 federale del 25 giugno 198293 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.»
 18. l’allegato VI è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 1. Se un lavoratore subordinato o autonomo che ha un impiego in Islanda ha terminato la sua attività e il rischio si verifica durante l’esercizio di un lavoro subordinato
 o autonomo in un altro Stato cui si applica il regolamento e in cui la pensione di
 invalidità versata nell’ambito dei regimi di sicurezza sociale e di pensione supplementare (casse pensioni) in Islanda non comprende più il periodo fra il verificarsi
@@ -10654,6 +10649,10 @@ Islanda e seguono degli studi in un altro Stato cui si applica il presente regol
 sono coperte dal regime di sicurezza sociale islandese. L’assicurazione dello studente non dipende dalla durata degli studi. In caso di trasferimento di residenza
 dall’Islanda a un altro Stato cui si applica il presente regolamento o di impiego attivo
 in tale Stato, lo studente non è più coperto dall’assicurazione.
+Q. Liechtenstein
+Per l’applicazione del titolo III capitolo 3 del regolamento, qualsiasi lavoratore
+subordinato o autonomo che non è più assoggettato alla legislazione del Liechtenstein sull’assicurazione invalidità è considerato come assicurato contro tale rischio
+per l’erogazione di una pensione d’invalidità ordinaria:
 
 93
 
@@ -10661,14 +10660,10 @@ in tale Stato, lo studente non è più coperto dall’assicurazione.
 
 RS 831.40
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
-ZB. Liechtenstein
-Per l’applicazione del titolo III capitolo 3 del regolamento, qualsiasi lavoratore
-subordinato o autonomo che non è più assoggettato alla legislazione del Liechtenstein sull’assicurazione invalidità è considerato come assicurato contro tale rischio
-per l’erogazione di una pensione d’invalidità ordinaria:
 (a) se, al momento in cui si verifica il rischio assicurato, conformemente alle
 disposizioni della legislazione del Liechtenstein sull’assicurazione invalidità:
 (i) beneficia di provvedimenti di rieducazione previsti dall’assicurazione
@@ -10688,7 +10683,7 @@ anni immediatamente precedenti al verificarsi del rischio conformemente
 alla legislazione del Liechtenstein;
 (c) o, qualora debba abbandonare il lavoro subordinato o autonomo nel Liechtenstein in seguito a infortunio o malattia, sintanto che dimora nel Liechtenstein; è chiamato a versare contributi sulla stessa base di una persona
 che non esercita un’attività lucrativa.
-ZC. Norvegia
+R. Norvegia
 1. Le disposizioni transitorie della legislazione norvegese che prevedono una riduzione del periodo di assicurazione richiesto per il versamento di una pensione supplementare completa alle persone nate prima del 1937 si applicano alle persone
 coperte dal regolamento, nella misura in cui abbiano risieduto in Norvegia o vi
 abbiano esercitato un’attività lucrativa subordinata o autonoma durante il numero di
@@ -10700,18 +10695,18 @@ che assiste persone assicurate anziane, disabili o ammalate beneficia, alle cond
 previste e durante il periodo in cui presta tale assistenza, di un accredito di punti per
 il computo della pensione. Analogamente, una persona che assiste bambini in tenera
 età beneficia di un accredito di punti per il computo della pensione se soggiorna in
-187
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 uno Stato, diverso dalla Norvegia, al quale si applica il presente regolamento, a
 condizione che fruisca di un congedo parentale previsto dalla legge norvegese sul
 lavoro.
 3. Gli articoli 12-2 sezione 3, 17-3 sezione 4 e 18-2 sezione 4 della legge sul regime
 nazionale di sicurezza sociale – in virtù dei quali una pensione può essere concessa
 in deroga all’obbligo generale di essere stati assicurati conformemente a tale legge
+187
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 durante i tre anni precedenti al verificarsi del rischio – non sono applicabili se sussiste un diritto alla pensione per superstiti o di invalidità norvegese, calcolata conformemente all’articolo 46 paragrafo 2 e in applicazione dell’articolo 45.
 4. Le persone assicurate in Norvegia, cui si applica il presente regolamento e che
 beneficiano di un prestito o di una borsa di studio della cassa nazionale di prestiti di
@@ -10721,7 +10716,7 @@ nazionale norvegese. In caso di studi in Danimarca, Finlandia, Islanda e Svezia 
 studente deve altresì essere iscritto nel registro norvegese della popolazione.
 L’assicurazione dello studente non dipende della durata degli studi. In caso di
 impiego attivo in un altro Stato al quale si applica il presente regolamento, lo studente non è più coperto dall’assicurazione.
-ZD. Svizzera
+S. Svizzera
 1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti94 e l’articolo 1 della legge federale sull’assicurazione per l’invalidità95 – che
 disciplinano l’assicurazione facoltativa nei rispettivi settori – si applicano ai cittadini
 degli altri Stati membri che risiedono al di fuori della Svizzera, sul territorio degli
@@ -10739,26 +10734,25 @@ persona rimane assoggettata alle disposizioni legali di uno Stato membro
 mentre esercita un’attività lucrativa sul territorio di uno Stato membro, lo
 stesso vale per il coniuge o i figli che soggiornano con essa sul territorio di
 tale Stato e che non esercitano un’attività lucrativa.
+(b) Se, conformemente alla lettera a), le disposizioni legali svizzere sono applicabili ai coniugi e ai figli, questi sono assicurati nell’assicurazione per la
+vecchiaia, i superstiti e l’invalidità.
+4. Le disposizioni legali svizzere sull’assicurazione malattie obbligatoria si applicano alle seguenti categorie di persone che non risiedono in Svizzera:
+(i)
 
 94
 95
 
 188
 
+le persone assoggettate alle disposizioni legali svizzere in virtù del titolo II
+del regolamento;
+
 RS 831.10
 RS 831.20
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
-
-(b) Se, conformemente alla lettera a), le disposizioni legali svizzere sono applicabili ai coniugi e ai figli, questi sono assicurati nell’assicurazione per la
-vecchiaia, i superstiti e l’invalidità.
-4. Le disposizioni legali svizzere sull’assicurazione malattie obbligatoria si applicano alle seguenti categorie di persone che non risiedono in Svizzera:
-(i)
-
-le persone assoggettate alle disposizioni legali svizzere in virtù del titolo II
-del regolamento;
 
 (ii) le persone per le quali la Svizzera è lo Stato competente in virtù degli articoli
 28, 28a o 29 del regolamento;
@@ -10787,6 +10781,10 @@ in Islanda e di un attività subordinata in qualsiasi altro Stato cui si applica
 regolamento.
 14. Esercizio di un’attività autonoma nel Liechtenstein e di un’attività subordinata
 in qualsiasi altro Stato cui si applica il presente regolamento.
+15. Esercizio, da parte di una persona residente in Norvegia, di un’attività autonoma
+in Norvegia e di un’attività subordinata in qualsiasi altro Stato cui si applica il presente regolamento.
+16. Esercizio, da parte di una persona residente in Svizzera, di un’attività autonoma
+in Svizzera e di un’attività subordinata in qualsiasi altro Stato cui si applica il presente regolamento.»
 
 189
 
@@ -10794,18 +10792,14 @@ in qualsiasi altro Stato cui si applica il presente regolamento.
 
 Ordinamento tariffale AELS
 
-15. Esercizio, da parte di una persona residente in Norvegia, di un’attività autonoma
-in Norvegia e di un’attività subordinata in qualsiasi altro Stato cui si applica il presente regolamento.
-16. Esercizio, da parte di una persona residente in Svizzera, di un’attività autonoma
-in Svizzera e di un’attività subordinata in qualsiasi altro Stato cui si applica il presente regolamento.»
 20. L’allegato VIII è modificato come segue:
-«ZA. Islanda
+«P. Islanda
 Nulla.
-ZB. Liechtenstein
+Q. Liechtenstein
 Nulla.
-ZC. Norvegia
+R. Norvegia
 Nulla.
-ZD. Svizzera
+S. Svizzera
 Nulla.»
 2. 372 R 574: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che
 stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo
@@ -10827,18 +10821,18 @@ L 168 del 13.6.1998 pag. 1), che modifica il regolamento (CEE) n. 1408/71 relati
 all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
 autonomi e ai loro familiari che si spostano all’interno della Comunità e il regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento
 (CEE) n. 1408/71;
-
-190
-
-AELS. Conv.
-
-0.632.31
-
 398 R 1606: Regolamento (CE) n. 1606/98 del Consiglio, del 29 giugno 1998 (GU
 L 209 del 25.7.1998, pag. 1), che modifica il regolamento (CEE) n. 1408/71 relativo
 all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
 autonomi e ai loro familiari che si spostano all’interno della Comunità e il regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento
 (CEE) n. 1408/71 al fine di estenderlo ai regimi speciali per i dipendenti pubblici;
+
+190
+
+AELS - Convenzione
+
+0.632.31
+
 399 R 307: Regolamento (CE) n. 307/1999 del Consiglio, dell’8 febbraio 1999 (GU
 L 38 del 12.2.99, pag. 1), recante modifica del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità e del
 regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71, in vista della loro estensione agli studenti.
@@ -10862,41 +10856,31 @@ del 18.1.2001, pag. 16).
 modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si
 spostano all’interno della Comunità (GU L 62 del 5.3.2002, pag. 17).
-32003 R 1851: Regolamento della Commissione (CE) n. 1851/2003 del 17 ottobre
-2003 (GU L 271, 22.10.2003, pag. 3) che modifica il regolamento del Consiglio
-(CEE) n. 574/72 che stabilisce le modalità d’applicazione del regolamento (CEE) n.
-1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della
-Comunità.
-32004 R 0631: Regolamento (CE) n. 631/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 (GU L 100, 6.4.2004, pag. 1) che modifica il regolamento
-del Consiglio (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza
-sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+Ai fini della presente convenzione, le disposizioni del regolamento sono applicabili
+con i seguenti adeguamenti:
+1. l’allegato 1 è completato nel modo seguente:
+«P. Islanda
+1. Heilbrigðis- og tryggingamálaráðherra (ministro della sanità e della sicurezza
+sociale), Reykjavík
+2. Félagsmálaráðherra (ministro degli affari sociali), Reykjavík
+3. Fjármálaráðherra (ministro delle finanze), Reykjavík
+Q. Liechtenstein
+Die Regierung des Fürstentums Liechtenstein (il governo del Principato del Liechtenstein), Vaduz
+
 191
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-spostano all’interno della Comunità e il regolamento del Consiglio (CEE) n. 574/72
-che stabilisce le modalità d’applicazione del regolamento (CEE) n. 1408/71, in
-relazione al coordinamento dei diritti e alla semplificazione delle procedure.
-Ai fini della presente convenzione, le disposizioni del regolamento sono applicabili
-con i seguenti adeguamenti:
-1. l’allegato 1 è completato nel modo seguente:
-«ZA. Islanda
-1. Heilbrigðis- og tryggingamálaráðherra (ministro della sanità e della sicurezza
-sociale), Reykjavík
-2. Félagsmálaráðherra (ministro degli affari sociali), Reykjavík
-3. Fjármálaráðherra (ministro delle finanze), Reykjavík
-ZB. Liechtenstein
-Die Regierung des Fürstentums Liechtenstein (il governo del Principato del Liechtenstein), Vaduz
-ZC. Norvegia
+R. Norvegia
 1. Sosialdepartementet (Ministero degli affari sociali), Oslo
 2. Helsedepartementet (Ministero della sanità), Oslo
 3. Arbeids- og administrasjonsdepartementet (Ministero del lavoro e dell’amministrazione pubblica), Oslo
 4. Barne- og familiedepartementet (Ministero dell’infanzia e della famiglia), Oslo
 5. Justisdepartementet (Ministero della giustizia), Oslo
 6. Utenriksdepartementet (Ministero degli affari esteri) Oslo.
-ZD. Svizzera
+S. Svizzera
 1. Bundesamt für Sozialversicherung, Bern - Office fédéral des assurances sociales,
 Berne- Ufficio federale delle assicurazioni sociali, Berna (Federal Social Insurance
 Office, Berne).
@@ -10904,48 +10888,43 @@ Office, Berne).
 l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna (State Secretariat for Economic Affairs, Directorate of
 Labour, Berne).»
 2. l’allegato 2 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 1. Malattia e maternità:
 (a) Malattia:
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík
+(b) Maternità:
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík
+2. Invalidità, vecchiaia e morte (pensioni):
+(a) Pensioni nell’ambito della legge sui regimi di sicurezza sociale:
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík
+(b) Pensioni concesse in virtù della legge sul regime obbligatorio delle pensioni
+e le attività delle casse pensioni:
+La cassa pensioni alla quale l’assicurato ha versato i contributi.
+Organo di collegamento per le casse pensioni è il Tryggingastofnun ríkisins
+(Istituto nazionale di sicurezza sociale), Reykjavík
+3. Infortuni sul lavoro e malattie professionali:
+(a) Prestazioni in natura e pensioni nell’ambito dei regimi di sicurezza sociale:
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykajvík
 
 192
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykjavík
-(b) Maternità:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykjavík
-2. Invalidità, vecchiaia e morte (pensioni):
-(a) Pensioni nell’ambito della legge sui regimi di sicurezza sociale:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykjavík
 (b) Pensioni concesse in virtù della legge sul regime obbligatorio delle pensioni
 e le attività delle casse pensioni:
 La cassa pensioni alla quale l’assicurato ha versato i contributi.
 Organo di collegamento per le casse pensioni è il Tryggingastofnun ríkisins
-(Amministrazione nazionale delle assicurazioni sociali), Reykjavík
-3. Infortuni sul lavoro e malattie professionali:
-(a) Prestazioni in natura e pensioni nell’ambito dei regimi di sicurezza sociale:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykajvík
-(b) Pensioni concesse in virtù della legge sul regime obbligatorio delle pensioni
-e le attività delle casse pensioni:
-La cassa pensioni alla quale l’assicurato ha versato i contributi.
-Organo di collegamento per le casse pensioni è il Tryggingastofnun ríkisins
-(Amministrazione nazionale delle assicurazioni sociali), Reykjavík
+(Istituto nazionale di sicurezza sociale), Reykjavík
 4. Disoccupazione:
 Vinnumálastofnun (Direzione del lavoro), Reykjavík.
 5. Prestazioni familiari:
 (a) Prestazioni familiari, ad eccezione delle prestazioni per figli:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykjavík
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík
 (b) Prestazioni per figli e prstazioni supplementari per figli:
 Ríkisskattstjóri (Direttore del Servizio delle imposte), Reykjavík.
-ZB. Liechtenstein
+Q. Liechtenstein
 1. Malattia e maternità:
 –
 
@@ -10953,12 +10932,7 @@ cassa di assicurazione malattia riconosciuta presso il quale l’interessato è 
 
 –
 
-Amt für Gesundheit (Ufficio della sanità)
-193
-
-0.632.31
-
-Ordinamento tariffale AELS
+Amt für Volkswirtschaft (Ufficio dell’economia)
 
 2. Invalidità:
 (a) Assicurazione invalidità:
@@ -10978,14 +10952,21 @@ cassa di assicurazione presso la quale è assicurato l’interessato, o
 
 –
 
-Amt für Gesundheit (Ufficio della sanità)
+Amt für Volkswirtschaft (Ufficio dell’economia)
 
 5. Disoccupazione:
-Ufficio degli affari economici
+Amt für Volkswirtschaft (Ufficio dell’economia)
+
+193
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 6. Prestazioni familiari:
 Liechtensteinische Familienausgleichskasse (Cassa di compensazione familiare del
 Liechtenstein)
-ZC. Norvegia
+R. Norvegia
 1. Prestazioni di disoccupazione:
 Arbeidsdirektoratet, Oslo, fylkesarbeidskontorene og de lokale arbeids-kontorer på
 bostedet eller oppholdsstedet (Ufficio nazionale del lavoro, Oslo, uffici regionali del
@@ -10999,13 +10980,6 @@ Rikstrygdeverket (Amministrazione nazionale delle assicurazioni), Oslo, e Folket
 all’estero), Oslo
 4. Regime di assicurazione pensione per i marittimi:
 Pensjonstrygden for sjømenn (Assicurazione pensione per i marittimi), Oslo
-
-194
-
-AELS. Conv.
-
-0.632.31
-
 5. Legge del 16 giugno 1989 sull’assicurazione infortuni sul lavoro
 (lov av 16. juni 1989 om yrkesskadeforsikring):
 L’assicuratore presso il quale è assicurato il datore di lavoro. Se non è assicurato:
@@ -11018,10 +10992,20 @@ L’assicuratore presso il quale è assicurato il datore di lavoro.
 pensione del servizio pubblico norvegese (lov av 28. juli 1949 nr 26 om Statens
 Pensjonskasse):
 Statens Pensjonskasse (Cassa pensione del servizio pubblico norvegese).
-ZD. Svizzera
+S. Svizzera
 1. Malattia e maternità:
 Versicherer – Assureur – Assicuratore secondo la legge federale sull’assicurazione
 malattie96, presso cui è assicurato l’interessato.
+96
+
+194
+
+RS 832.10
+
+AELS - Convenzione
+
+0.632.31
+
 2. Invalidità:
 (a) Assicurazione invalidità:
 (i) Persone residenti in Svizzera:
@@ -11037,17 +11021,6 @@ Ausgleichskasse – Caisse de compensation – Cassa di compensazione
 alla quale sono stati pagati gli ultimi contributi.
 (ii) Persone residenti fuori della Svizzera:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-
-96
-
-RS 832.10
-
-195
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 (b) Previdenza professionale:
 Cassa pensione alla quale è affiliato l’ultimo datore di lavoro.
 4. Infortuni sul lavoro e malattie professionali:
@@ -11065,6 +11038,12 @@ cassa di assicurazione disoccupazione scelta dal datore di lavoro.
 (a) Regime federale:
 (i) Lavoratori dipendenti:
 Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione alla quale è affiliato il datore di lavoro.
+195
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 (ii) Lavoratori indipendenti:
 Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione del Cantone di residenza.
 (b) Regimi cantonali:
@@ -11075,59 +11054,47 @@ di lavoro stesso.
 (ii) Lavoratori indipendenti:
 L’istituzione designata dal Cantone.»
 3. l’allegato 3 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 1. Malattia, maternità, invalidità, vecchiaia, morte, infortuni sul lavoro e malattie
 professionali:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni sociali),
-Reykjavík
-
-196
-
-AELS. Conv.
-
-0.632.31
-
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík
 2. Prestazioni di disoccupazione:
 Vinnumálastofnun (Direzione del lavoro), Reykjavík.
 3. Prestazioni familiari:
 (a) Prestazioni familiari, ad eccezione delle prestazioni per figli e delle prestazioni supplementari per figli:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykjavík
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík
 (b) Prestazioni per figli e prestazioni supplementari per figli:
 Ríkisskattstjóri (direttore del servizio delle imposte), Reykjavík
-ZB. Liechtenstein
-1. Malattia, maternità, infortuni sul lavoro e malattie professionali:
-Amt für Gesundheit (Ufficio della sanità)
+Q. Liechtenstein
+1. Malattia, maternità, infortuni sul lavoro e malattie professionali,
+disoccupazione:
+Amt für Volkswirtschaft (Ufficio dell’economia)
 2. Vecchiaia e morte:
 (a) Assicurazione vecchiaia e superstiti:
 Liechtensteinische Alters- und Hinterlassenenversicherung (Assicurazione
 vecchiaia e superstiti del Liechtenstein)
 (b) regime professionale:
-FMA Finanzmarktaufsicht Liechtenstein (Autorità per il mercato finanziario
-del Liechtenstein)
+Amt für Volkswirtschaft (Ufficio dell’economia)
 (c) Regime professionale dei funzionari:
+
+196
+
+AELS - Convenzione
+
+0.632.31
+
 Stiftungsrat der Pensionskasse für das Staatspersonal (Consiglio di fondazione del regime professionale dei funzionari).
 3. Invalidità:
 (a) Assicurazione invalidità:
 Liechtensteinische Invalidenversicherung (Assicurazione invalidità del Liechtenstein)
 (b) regime professionale:
-FMA Finanzmarktaufsicht Liechtenstein (Autorità per il mercato finanziario
-del Liechtenstein)
+Amt für Volkswirtschaft (Ufficio dell’economia)
 (c) ) Regime professionale dei funzionari:
 Stiftungsrat der Pensionskasse für das Staatspersonal (Consiglio di fondazione del regime professionale dei funzionari).
 4. Prestazioni familiari:
 Liechtensteinische Familienausgleichskasse (Cassa di compensazione familiare del
 Liechtenstein)
-
-197
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-5. Disoccupazione:
-Amt für Volkswirtschaft (Ufficio degli affari economici)
-ZC. Norvegia
+R. Norvegia
 1. De lokale arbeidskontor og trygdekontor på bostedet eller oppholdsstedet
 (uffici locali del lavoro e uffici locali di assicurazione del luogo di residenza o
 di dimora)
@@ -11144,10 +11111,16 @@ ossia sull’imbarcazione. Dal luogo di residenza o di dimora, il lavoratore pu�
 pensione del servizio pubblico norvegese (lov av 28. juli 1949 nr 26 om Statens
 Pensjonskasse):
 Statens Pensjonskasse (Cassa pensione del servizio pubblico norvegese).
-ZD. Svizzera
+S. Svizzera
 1. Malattia e maternità:
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
 Istituzione comune LaMal, Soletta.
+197
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 2. Invalidità:
 (a) Assicurazione invalidità:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
@@ -11158,13 +11131,6 @@ Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 (a) Assicurazione vecchiaia e superstiti:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
-
-198
-
-AELS. Conv.
-
-0.632.31
-
 (b) Previdenza professionale:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 4. Infortuni sul lavoro e malattie professionali:
@@ -11178,36 +11144,35 @@ Cassa disoccupazione scelta dal datore di lavoro.
 6. Prestazioni familiari:
 L’istituzione designata dal Cantone di residenza o di dimora.»
 4. l’allegato 4 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 1. Malattia, maternità, invalidità, vecchiaia, morte, infortuni sul lavoro e malattie
 professionali:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni sociali),
-Reykjavík
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík
 2. Prestazioni di disoccupazione:
 Vinnumálastofnun (Direzione del lavoro), Reykjavík.
 3. Prestazioni familiari:
 (a) Prestazioni familiari, ad eccezione delle prestazioni per figli e delle prestazioni supplementari per figli:
+
+198
+
+AELS - Convenzione
+
+0.632.31
+
 Tryggingastofnun ríkisins (Istituzione nazionale di sicurezza sociale),
 Reykjavík
 (b) prestazioni per figli e prestazioni supplementari per figli:
 Ríkisskattstjóri (direttore delle contribuzioni), Reykjavík
-ZB. Liechtenstein
-1. Malattia, maternità, infortuni sul lavoro e malattie professionali:
-Amt für Gesundheit (Ufficio della sanità)
-
-199
-
-0.632.31
-
-Ordinamento tariffale AELS
-
+Q. Liechtenstein
+1. Malattia, maternità, infortuni sul lavoro e malattie professionali,
+disoccupazione:
+Amt für Volkswirtschaft (Ufficio dell’economia)
 2. Vecchiaia e morte:
 (a) Assicurazione vecchiaia e superstiti:
 Liechtensteinische Alters- und Hinterlassenenversicherung (Assicurazione
 vecchiaia e superstiti del Liechtenstein)
 (b) regime professionale:
-FMA Finanzmarktaufsicht Liechtenstein (Autorità per il mercato finanziario
-del Liechtenstein)
+Amt für Volkswirtschaft (Ufficio dell’economia)
 (c) Regime professionale dei funzionari:
 Geschäftsleitung der Pensionsversicherung für das Staatspersonal (Gestione
 del regime professionale dei funzionari).
@@ -11215,33 +11180,30 @@ del regime professionale dei funzionari).
 (a) Assicurazione invalidità:
 Liechtensteinische Invalidenversicherung (Assicurazione invalidità del Liechtenstein)
 (b) regime professionale:
-FMA Finanzmarktaufsicht Liechtenstein (Autorità per il mercato finanziario
-del Liechtenstein)
+Amt für Volkswirtschaft (Ufficio dell’economia)
 (c) Regime professionale dei funzionari:
 Geschäftsleitung der Pensionsversicherung für das Staats-personal (Gestione
 del regime professionale dei funzionari).
 4. Prestazioni familiari:
 Liechtensteinische Familienausgleichskasse (Cassa di compensazione familiare del
 Liechtenstein)
-5. Disoccupazione:
-Amt für Volkswirtschaft (Ufficio degli affari economici)
-ZC. Norvegia
+R. Norvegia
 1. Prestazioni di disoccupazione:
 Arbeidsdirektoratet (Ufficio del lavoro), Oslo
+
+199
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 1a. Prestazioni in virtù della legge n. 26 del 28 luglio 1949 concernente la cassa
 pensione del servizio pubblico norvegese (lov av 28. juli 1949 nr 26 om Statens
 Pensjonskasse):
 Statens Pensjonskasse (Cassa pensione del servizio pubblico norvegese)
 2. In tutti gli altri casi:
 Rikstrygdeverket (Amministrazione nazionale delle assicurazioni), Oslo.
-
-200
-
-AELS. Conv.
-
-0.632.31
-
-ZD. Svizzera
+S. Svizzera
 1. Malattia e maternità:
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
 Istituzione comune LaMal, Soletta.
@@ -11266,6 +11228,13 @@ l’économie, Direction du travail, Berne – Segretariato di Stato dell’econ
 6. Prestazioni familiari:
 Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
 Berne – Ufficio federale delle assicurazioni sociali, Berna.»
+
+200
+
+AELS - Convenzione
+
+0.632.31
+
 5. l’allegato 5 è completato nel modo seguente:
 «106. Islanda–Liechtenstein
 Senza oggetto.
@@ -11273,13 +11242,6 @@ Senza oggetto.
 Articolo 23 della convezione nordica di sicurezza sociale del 15 giugno 1992.
 Accordo concernente la rinuncia reciproca al rimborso di cui all’articolo 36 paragrafo 3, all’articolo 63 paragrafo 3 e all’articolo 70 paragrafo 3 del regolamento (spese
 per prestazioni in natura erogate in caso di malattia, maternità, infortunio sul lavoro
-
-201
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 e malattia professionale) e di cui all’articolo 105 paragrafo 2 del regolamento di
 applicazione (spese risultanti da controlli amministrativi e medici).
 108. Islanda–Svizzera
@@ -11291,72 +11253,102 @@ Senza oggetto.
 111. Norvegia–Svizzera
 Senza oggetto.»
 6. l’allegato 6 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Pagamento diretto.
-ZB. Liechtenstein
+Q. Liechtenstein
 Pagamento diretto.
-ZC. Norvegia
+R. Norvegia
 Pagamento diretto.
-ZD. Svizzera
+S. Svizzera
 Pagamento diretto.»
 7. l’allegato 7 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Nulla.
-ZB. Liechtenstein
-Liechtensteinische Landesbank (Banca nazionale del Liechtenstein), Vaduz.
-ZC. Norvegia
-Sparebanken NOR (Unione di banche di Norvegia), Oslo.
-ZD. Svizzera
-UBS S.A., Genf – Genève – Ginevra – Geneva.»
 
-202
-
-AELS. Conv.
+201
 
 0.632.31
 
+Ordinamento tariffale AELS
+
+Q. Liechtenstein
+Liechtensteinische Landesbank (Banca nazionale del Liechtenstein), Vaduz.
+R. Norvegia
+Sparebanken NOR (Unione di banche di Norvegia), Oslo.
+S. Svizzera
+UBS S.A., Genf – Genève – Ginevra – Geneva.»
 8. l’allegato 8 è completato nel modo seguente, alla fine della lettera A (a):
 «tra l’Islanda e il Liechtenstein
 tra l’Islanda e la Norvegia
 tra il Liechtenstein e la Norvegia»
 9. l’allegato 9 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Il costo medio annuo delle prestazioni in natura è calcolato tenendo conto delle
 prestazioni erogate dai regimi di sicurezza sociale in Islanda.
-ZB. Liechtenstein
+Q. Liechtenstein
 Il costo medio annuo delle prestazioni in natura è calcolato tenendo conto delle
 prestazioni erogate dalle casse malattia riconosciute conformemente alle disposizioni
 della legislazione nazionale sull’assicurazione malattie riconosciute.
-ZC. Norvegia
+R. Norvegia
 Il costo medio annuo delle prestazioni in natura è calcolato tenendo conto delle
 prestazioni erogate conformemente al capitolo 5 della legge sull’assicurazione
 nazionale (legge del 28 febbraio 1997), alla legge del 19 novembre 1982 sulle cure
 di salute municipali, alla legge del 2 luglio 1999 sui servizi della salute specializzati
 ecc.
-ZD. Svizzera
+S. Svizzera
 Il costo medio annuo delle prestazioni in natura è calcolato tenendo conto delle
 prestazioni erogate dagli assicuratori conformemente alle disposizioni della legge
 federale sull’assicurazione malattie97.»
 10. l’allegato 10 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 1. Ai fini dell’applicazione degli articoli 13 paragrafo 2 punto d), 14 paragrafo 1
 punto a), 14 paragrafo 2 punto b), 14bis paragrafo 1 punto a), 14bis paragrafo 2,
 14bis paragrafo 4, 14ter paragrafo 1, 14ter paragrafo 2, 14ter paragrafo 4, 14quater
+97
+
+202
+
+RS 832.10
+
+AELS - Convenzione
+
+0.632.31
+
 punto a) e 14sexies del regolamento e degli articoli 11, 11bis, 12bis paragrafo 2
 punto a), 12bis paragrafo 5 punto c), 12bis paragrafo 7 punto a) e 12ter
 del regolamento d’applicazione:
-Alþjóðadeild
-Tryggingastofnunar
-ríkisins
-(dipartimento
-internazionale
-dell’Amministrazione nazionale delle assicurazioni sociali), Reykjavík.
+Alþjóðadeild Tryggingastofnunar ríkisins (dipartimento internazionale dell’Istituto
+nazionale di sicurezza sociale), Reykjavík.
 2. Ai fini dell’applicazione dell’articolo 17 del regolamento:
 Vinnumálastofnun (Direzione del lavoro), Reykjavík.
-
-97
-
-RS 832.10
+3. Ai fini dell’applicazione del titolo III capitoli 1, 2, 3, 4, 5 e 8 del regolamento e
+delle pertinenti disposizioni del regolamento d’applicazione:
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík.
+4. Ai fini dell’applicazione del titolo III capitolo 6 del regolamento e delle
+pertinenti disposizioni del regolamento d’applicazione:
+Atvinnuleysistryggingasjóður, vinnumálaskrifstofan (Cassa di assicurazione disoccupazione), Reykjavík.
+5. Ai fini dell’applicazione del titolo III capitolo 7 del regolamento e delle
+pertinenti disposizioni del regolamento di applicazione:
+Ríkisskattstjóri (Direzione delle contribuzioni), Reykjavík.
+Q. Liechtenstein
+1. Per l’applicazione dell’articolo 11 paragrafo 1 del regolamento d’applicazione:
+(a) in relazione all’articolo 14 paragrafo 1 e all’articolo 14b paragrafo 1 del
+regolamento:
+Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
+(Assicurazione vecchiaia, superstiti e invalidità del Liechtenstein)
+(b) in relazione all’articolo 17 del regolamento:
+Amt für Volkswirtschaft (Ufficio dell’economia).
+2. Per l’applicazione dell’articolo 11a paragrafo 1 del regolamento d’applicazione:
+(a) in relazione all’articolo 14a paragrafo 1 e all’articolo 14b paragrafo 2 del
+regolamento:
+Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
+(Assicurazione vecchiaia, superstiti e invalidità del Liechtenstein)
+(b) in relazione all’articolo 17 del regolamento:
+Amt für Volkswirtschaft (Ufficio dell’economia).
+3. Per l’applicazione dell’articolo 13 paragrafi 2 e 3 e dell’articolo 14 paragrafi 1
+e 2 del regolamento d’applicazione:
+Amt für Volkswirtschaft und Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung (Ufficio dell’economia e assicurazione vecchiaia, superstiti e
+invalidità del Liechtenstein).
 
 203
 
@@ -11364,54 +11356,19 @@ RS 832.10
 
 Ordinamento tariffale AELS
 
-3. Ai fini dell’applicazione del titolo III capitoli 1, 2, 3, 4, 5 e 8 del regolamento e
-delle pertinenti disposizioni del regolamento d’applicazione:
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni sociali),
-Reykjavík.
-4. Ai fini dell’applicazione del titolo III capitolo 6 del regolamento e delle
-pertinenti disposizioni del regolamento d’applicazione:
-Atvinnuleysistryggingasjóður, vinnumálaskrifstofan (Cassa di assicurazione disoccupazione), Reykjavík.
-5. Ai fini dell’applicazione del titolo III capitolo 7 del regolamento e delle
-pertinenti disposizioni del regolamento di applicazione:
-Ríkisskattstjóri (Direzione delle contribuzioni), Reykjavík.
-ZB. Liechtenstein
-1. Per l’applicazione dell’articolo 11 paragrafo 1 del regolamento d’applicazione:
-(a) in relazione all’articolo 14 paragrafo 1 e all’articolo 14b paragrafo 1 del
-regolamento:
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
-(Assicurazione vecchiaia, superstiti e invalidità del Liechtenstein)
-(b) in relazione all’articolo 17 del regolamento:
-Amt für Gesundheit (Ufficio della sanità)
-2. Per l’applicazione dell’articolo 11a paragrafo 1 del regolamento d’applicazione:
-(a) in relazione all’articolo 14a paragrafo 1 e all’articolo 14b paragrafo 2 del
-regolamento:
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
-(Assicurazione vecchiaia, superstiti e invalidità del Liechtenstein)
-(b) Amt für Gesundheit (Ufficio della sanità)
-3. Per l’applicazione dell’articolo 13 paragrafi 2 e 3 e dell’articolo 14 paragrafi 1
-e 2 del regolamento d’applicazione:
-Amt für Gesundheit und Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung (Ufficio della sanità e assicurazione vecchiaia, superstiti e invalidità
-del Liechtenstein).
 4. Per l’applicazione dell’articolo 38 paragrafo 1, dell’articolo 70 paragrafo 1,
 dell’articolo 82 paragrafo 2 e dell’articolo 86 paragrafo 2 del regolamento
 d’applicazione:
 Gemeindeverwaltung (Amministrazione comunale) del luogo di residenza.
 5. Per l’applicazione dell’articolo 80 paragrafo 2 e dell’articolo 81 del
 regolamento d’applicazione:
-Amt für Gesundheit (Ufficio della sanità)
-
-204
-
-AELS. Conv.
-
-0.632.31
-
+Amt für Volkswirtschaft (Ufficio dell’economia).
 6. Per l’applicazione dell’articolo 102 paragrafo 2 del regolamento d’applicazione
 in relazione agli articoli 36, 63 e 70 del regolamento:
-Amt für Gesundheit (Ufficio della sanità)
+Amt für Volkswirtschaft (Ufficio dell’economia).
 7. Per l’applicazione dell’articolo 113 paragrafo 2 del regolamento d’applicazione:
-Amt für Gesundheit (Ufficio della sanità)
-ZC. Norvegia
+Amt für Volkswirtschaft (Ufficio dell’economia).
+R. Norvegia
 1. Per l’applicazione dell’articolo 14 paragrafo 1 lettere a) e b) del regolamento,
 dell’articolo 11 paragrafo 1 lettera a) e paragrafo 2 del regolamento
 d’applicazione, se l’attività è esercitata fuori della Norvegia, e dell’articolo 14a
@@ -11435,19 +11392,19 @@ all’estero), Oslo.
 7. Per l’applicazione dell’articolo 17 del regolamento:
 (a) Folketrygdkontoret for utenlandssaker (Ufficio nazionale delle assicurazioni
 sociali all’estero), Oslo
+
+204
+
+AELS - Convenzione
+
+0.632.31
+
 (b) Stavanger trygdekontor (Ufficio locale di assicurazione di Stavanger), Stavanger
 Per il caso particolare di:
 (i) Persone che lavorano in Norvegia per un datore di lavoro estero che
 non ha una sede sociale in Norvegia;
 (ii) Persone che lavorano in Norvegia per un datore di lavoro che ha la sede
 sociale a Stavanger.
-
-205
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 8. Per l’applicazione degli articoli 36, 63 e 87 del regolamento e degli articoli 102
 paragrafo 2 e 105 paragrafo 1 del regolamento d’applicazione:
 Rikstrygdeverket (Amministrazione nazionale delle assicurazioni), Oslo
@@ -11470,24 +11427,24 @@ sociali all’estero), Oslo, in relazione con il servizio di prestazioni per le 
 pensione del servizio pubblico norvegese (lov av 28. juli 1949 nr 26 om Statens
 Pensjonskasse):
 Statens Pensjonskasse (cassa pensione del servizio pubblico norvegese).
-ZD. Svizzera
+S. Svizzera
 1. Per l’applicazione dell’articolo 11 paragrafo 1 del regolamento d’applicazione:
 (a) in relazione all’articolo 14 paragrafo 1 e all’articolo 14b paragrafo 1 del
 regolamento:
 Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung –
 Caisse de compensation de l’assurance-vieillesse, survivants et invalidité –
+
+205
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità
 competente;
 (b) in relazione all’articolo 17 del regolamento:
 Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-206
-
-AELS. Conv.
-
-0.632.31
-
 2. Per l’applicazione dell’articolo 11a paragrafo 1 del regolamento d’applicazione:
 (a) in relazione all’articolo 14a paragrafo 1 e all’articolo 14b paragrafo 2 del
 regolamento:
@@ -11520,17 +11477,18 @@ Gemeinsame Einrichtung KVG, Solothurn – Institution commune LAMal,
 Soleure – Istituzione comune LAMal, Soletta.
 (b) in relazione all’articolo 63 del regolamento:
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
+
+206
+
+AELS - Convenzione
+
+0.632.31
+
 d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.
 (c) in relazione all’articolo 70 del regolamento:
 Staatssekretariat für Wirtschaft, Direktion für Arbeit – Secrétariat d’Etat à
 l’économie, Direction du travail – Segretariato di Stato dell’economia, Direzione del lavoro (State Secretariat for Economic Affairs, Directorate of
 Labour, Berne).
-207
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 8. Per l’applicazione dell’articolo 113 paragrafo 2 del regolamento d’applicazione:
 (a) In relazione all’articolo 20 paragrafo 1 del regolamento d’applicazione:
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LAMal,
@@ -11539,13 +11497,13 @@ Soleure – Istituzione comune LAMal, Soletta.
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
 d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.»
 11. l’allegato 11 è completato nel modo seguente:
-«ZA. Islanda
+«P. Islanda
 Nulla.
-ZB. Liechtenstein
+Q. Liechtenstein
 Nulla.
-ZC. Norvegia
+R. Norvegia
 Nulla.
-ZD. Svizzera
+S. Svizzera
 Nulla.»
 3. 398 L 0049: Direttiva 98/49 CE del Consiglio, del 29 giugno 1998 (GU L 209 del
 25.7.1998 pag. 46), relativa alla salvaguardia dei diritti a pensione complementare
@@ -11565,20 +11523,19 @@ pag. 4).
 
 373 Y 0919(03): Decisione n. 75, del 22 febbraio 1973, concernente
 l’istruttoria delle istanze di revisione presentate ai sensi dell’articolo 94,
+207
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 paragrafo 5 del regolamento (CEE n. 1408/71 da parte dei titolari di pensione
 d’invalidità (GU C 75 del 19.9.1973, pag. 5).
-
 4.3
 
 373Y 0919(06): Decisione n. 78, del 22 febbraio 1973, relativa all’interpretazione dell’articolo 7, paragrafo 1, lettera a) del regolamento (CEE)
 n. 574/72 circa le modalità di applicazione delle clausole di riduzione o di
 sospensione (GU C 75 del 19.9.1973, pag. 8).
-
-208
-
-AELS. Conv.
-
-0.632.31
 
 4.4
 
@@ -11627,18 +11584,18 @@ diplomatiche o posti consolari (GU C 86 del 20.7.1974, pag. 7).
 Consiglio relativo alla liquidazione delle prestazioni dovute in virtù del paragrafo 1 dello stesso articolo (GU C 86 del 20.7.1974, pag. 8).
 4.11 374 Y 0823(04): Decisione n. 95, del 24 gennaio 1974, concernente l’interpretazione dell’articolo 46, paragrafo 2 del regolamento (CEE) n. 1408/71
 relativo al calcolo «pro rata temporis» delle pensioni (GU C 99 del 23.8.1974,
+
+208
+
+AELS - Convenzione
+
+0.632.31
+
 pag. 5).
 4.12 374 Y 1017(03): Decisione n. 96, del 15 marzo 1974, concernente la
 revisione dei diritti alle prestazioni in applicazione dell’articolo 49,
 paragrafo 2, del regolamento (CEE) n. 1408/71 del Consiglio (GU C 126 del
 17.10.1974, pag. 23).
-
-209
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 4.13 375 Y 0705(02): Decisione n. 99, del 13 marzo 1975, relativa all’interpretazione dell’articolo 107, paragrafo 1, del regolamento (CEE) n. 574/72,
 per quanto riguarda il nuovo calcolo delle prestazioni correnti (GU C 150 del
 5.7.1975, pag. 2).
@@ -11662,8 +11619,7 @@ Ai fini della presente convenzione, la decisione è adeguata nel modo
 seguente:
 Il punto 2.2 è completato come segue:
 «Islanda
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykjavík.
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík.
 Liechtenstein
 Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
 (Assicurazione vecchiaia, superstiti e invalidità), Vaduz.
@@ -11672,14 +11628,30 @@ Rikstrygdeverket (Amministrazione nazionale delle assicurazioni), Oslo.
 Svizzera
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.»
-4.19 ...
 
-210
+209
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
+4.19 383 Y 1112(02): Decisione n. 118, del 20 aprile 1983, relativa alle condizioni
+di applicazione dell’articolo 50, paragrafo 1, lettera b), del regolamento (CEE)
+n. 574/72 del Consiglio del 21 marzo 1972 (GU C 306 del 12.11.1983, pag.
+2).
+Ai fini della presente convenzione, la decisione è adeguata nel modo
+seguente:
+Il punto 2.4 è completato come segue:
+«Islanda
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Reykjavík.
+Liechtenstein
+Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
+(Assicurazione vecchiaia, superstiti e invalidità), Vaduz.
+Norvegia
+Rikstrygdeverket (Amministrazione nazionale delle assicurazioni), Oslo.
+Svizzera
+Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
+Genève – Cassa svizzera di compensazione, Ginevra.»
 4.20 383 Y 1102 (03): Decisione n. 119, del 24 febbraio 1983, concernente
 l’interpretazione degli articoli 76 e 79, paragrafo 3, del regolamento (CEE)
 n. 1408/71, nonché dell’articolo 10, paragrafo 1, del regolamento (CEE)
@@ -11698,7 +11670,13 @@ pag.3).
 4.24 387 Y 1022(01): Decisione n. 133, del 2 luglio 1987, concernentel’applicazione degli articoli 17 paragrafo 7, e 60 paragrafo 6 del regolamento
 (CEE) n. 574/72 (GU C 284 del 22.10.1987, pag. 3, e GU C 64 del 9.3.1988,
 pag. 13).
-4.25 388 Y 0309(01): Decisione n. 134, del 1° luglio 1987, concernente l’interpretazione dell’articolo 45, paragrafo 2 del regolamento (CEE) n. 1408/71,
+4.25 388 Y 0309(01): Decisione n. 134, del 1° luglio 1987, concernente l’inter210
+
+AELS - Convenzione
+
+0.632.31
+
+pretazione dell’articolo 45, paragrafo 2 del regolamento (CEE) n. 1408/71,
 relativo alla totalizzazione dei periodi di assicurazione compiuti in una
 professione soggetta ad un regime speciale in uno o più Stati membri
 (GU C 64 del 9.3.1988, pag. 4).
@@ -11717,12 +11695,6 @@ L’articolo 2 numero 2 è completato come segue:
 Euro 500 per l’istituzione di residenza in Islanda, nel Liechtenstein e
 in Norvegia.»
 
-211
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 4.27 388 Y 0309(01): Decisione n. 136, del 1° luglio 1987, relativa all’interpretazione dell’articolo 45, paragrafi da 1 a 3 del regolamento (CEE)
 n. 1408/71 del Consiglio, concernente la presa in considerazione dei periodi di
 assicurazione compiuti sotto la legislazione di altri Stati membri, ai fini
@@ -11731,17 +11703,24 @@ dell’acquisizione, del mantenimento o del recupero del diritto a prestazioni
 Ai fini della presente convenzione, la decisione è adeguata nel modo
 seguente:
 L’allegato è completato come segue:
-«ZA. Islanda
+«P. Islanda
 Nulla.
-ZB. Liechtenstein
+Q. Liechtenstein
 Nulla.
-ZC. Norvegia
+R. Norvegia
 Nulla.
-ZD. Svizzera
+S. Svizzera
 Nulla.»
 4.28 389 Y 0606(01): Decisione n. 137, del 15 dicembre 1988, relativa
 all’applicazione dell’articolo 15, paragrafo 3 del regolamento (CEE)
 n. 574/72 (GU C 140 del 6.6.1989, pag. 3).
+
+211
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 4.29 389 Y 1115(01): Decisione n. 138, del 17 febbraio 1989, relativa all’interpretazione dell’articolo 22, paragrafo 1, lettera c) del regolamento (CEE)
 n. 1408/71 nel caso di trapianto di organi o di altri interventi chirurgici che
 richiedono analisi di campioni biologici mentre l’interessato non si trova nello
@@ -11756,14 +11735,10 @@ conversione da applicare, da parte dell’istituzione del luogo di residenza di 
 lavoratore frontaliero in stato di disoccupazione completa, all’ultima
 retribuzione dallo stesso percepita nello Stato competente (GU C 94 del
 12.4.1990, pag. 4).
-4.32 ...
-
-212
-
-AELS. Conv.
-
-0.632.31
-
+4.32 390 Y 0412(03): Decisione n. 141, del 17 ottobre 1989, che modifica la
+decisione n. 127 del 17 ottobre 1985 concernente la predisposizione degli
+inventari previsti agli articoli 94, paragrafo 4 e 95, paragrafo 4 del
+regolamento (CEE) (GU C 94 del 12.4.1990, pag. 5).
 4.33 390Y 0330(01): Decisione n. 142, del 13 febbraio 1990, relativa all’applicazione degli articoli 73, 74 e 75 del regolamento (CEE) n. 1408/71
 (GU C 80 del 30.3.1990, pag. 7).
 Ai fini della presente convenzione, la decisione è adeguata nel modo
@@ -11785,30 +11760,30 @@ di durata non superiore a tre mesi (GU L 22 del 30.1.1993, pag. 124).
 degli articoli 77, 78 e 79, paragrafo 3 del regolamento (CEE) n. 1408/71 e
 dell’articolo 10, paragrafo 1, lettera b) ii) del regolamento (CEE) n. 574/72
 (GU C 229 del 25.8.1993, pag. 5).
+
+212
+
+AELS - Convenzione
+
+0.632.31
+
 Ai fini della presente convenzione, la decisione è adeguata nel modo
 seguente:
 L’allegato è completato come segue:
-«ZA. Islanda
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Laugavegur 114, 150 Reykjavík.
-ZB. Liechtenstein
+«P. Islanda
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale), Laugavegur
+114, 150 Reykjavík.
+Q. Liechtenstein
 1. Per le prestazioni familiari:
 Liechtensteinische Familienausgleichskasse (Cassa di compensazione
 familiare del Liechtenstein)
 2. Per le prestazioni per orfani:
 Liechtensteinische Alters- und Hinterlassenenversicherung (Assicurazione
 vecchiaia e superstiti del Liechtenstein).
-
-213
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-ZC. Norvegia
+R. Norvegia
 Folketrygdkontoret for Utenlandssaker (Ufficio nazionale delle assicurazioni
 sociali all’estero), Oslo.
-ZD. Svizzera
+S. Svizzera
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.»
 4.38 394 D 0602 Decisione n. 151, del 22 aprile 1993, concernente l’applicazione
@@ -11818,8 +11793,7 @@ Ai fini della presente convenzione, la decisione è adeguata nel modo
 seguente:
 L’allegato è completato come segue:
 «13. Islanda
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali),
+Tryggingastofnun ríkisins (Istituto nazionale di sicurezza sociale),
 Laugavegur 114, 150 Reykjavík.
 14. Norvegia
 Folketrygdkontoret for Utenlandssaker (Ufficio nazionale delle assicurazioni
@@ -11827,7 +11801,13 @@ sociali all’estero), Oslo.
 15. Liechtenstein
 –
 
-Amt für Gesundheit (Ufficio della sanità), per quanto concerne gli assegni familiari.
+Amt für Volkswirtschaft (Ufficio dell’economia), per quanto concerne
+gli assegni familiari.
+213
+
+0.632.31
+
+Ordinamento tariffale AELS
 
 –
 
@@ -11847,13 +11827,6 @@ del Liechtenstein) per quanto concerne le indennità per i non vedenti.
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
 (b) Previdenza professionale:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-214
-
-AELS. Conv.
-
-0.632.31
-
 2. Disoccupazione
 Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat
 à l’économie, Direction du travail, Berne – Segretariato di Stato
@@ -11879,6 +11852,12 @@ del 17.10.1995, pag. 41).
 4.43 396 D 0732: Decisione n. 158, del 27 novembre 1995, relativa ai moduli
 necessari all’applicazione dei regolamenti (CEE) n. 1408/71 e (CEE)
 n. 574/72 del Consiglio (E 201-E215) (GU L 336 del 27.12.1996, pag. 1)
+214
+
+AELS - Convenzione
+
+0.632.31
+
 4.44 395 D 0512: Decisione n. 159, del 3 ottobre 1995, che modifica la decisione
 n. 86, del 24 settembre 1973, relativa alle modalità di funzionamento e alla
 composizione della Commissione dei conti presso la Commissione
@@ -11890,14 +11869,11 @@ regolamento (CEE) n. 1408/71 del Consiglio, relativo al diritto alle
 prestazioni di disoccupazione dei lavoratori diversi dai lavoratori frontalieri
 che, durante la loro ultima occupazione, risiedevano in uno Stato membro
 diverso dallo Stato competente (GU C 49 del 28.2.1996, pag. 31).
-4.46 a 4.48 ...
-
-215
-
-0.632.31
-
-Ordinamento tariffale AELS
-
+4.46 e 4.47 ...
+4.48 396 D 0555: Decisione n. 163, del 31 maggio 1996, riguardante l’inter_
+pretazione dell’articolo 22, paragrafo 1, lettera a) del regolamento (CEE)
+n. 1408/71 del Consiglio per le persone sotto dialisi e le persone sotto
+ossigenoterapia (GU L 241 del 21.9.1996, pag. 31).
 4.49 397 D 0533: Decisione n. 164, del 27 novembre 1996, relativa ai modelli di
 formulari necessari per l’applicazione dei regolamenti del Consiglio (CEE)
 n. 1408/71 e (CEE) n. 574/72 (E 101 e E 102) (GU L 216 dell’ 8.8.1997,
@@ -11923,6 +11899,12 @@ previsti dall’articolo 94, paragrafo 4, e dall’articolo 95, paragrafo 4, del
 regolamento (CEE) n. 574/72 del Consiglio del 21 marzo 1972 (GU L 275 del
 10.10.1998, pag. 40).
 4.56 399 D 0370: Decisione n. 171, del 9 dicembre 1998, che modifica la decisione
+215
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 n. 135 del 1° luglio 1987, relativa alla concessione di prestazioni in natura di
 cui agli articoli 17, paragrafo 7, e 60, paragrafo 6, del regolamento (CEE) n.
 574/72 e la nozione di urgenza ai sensi dell’articolo 20 del regolamento (CEE)
@@ -11931,20 +11913,12 @@ paragrafo 6, del regolamento (CEE) n. 574/72 (GU L 143 dell’8.6.1999,
 pag. 11).
 4.57 399 D 0371: Decisione n. 172, del 9 dicembre 1998, relativa ai modelli dei
 formulari necessari all’applicazione dei regolamenti (CEE) n. 1408/71 e
-(CEE) n. 574/72 (E 101) (GU L 143 dell’8.6.1999, pag. 13), con rettifica
-pubblicata nella GU L 159, 25.6.1999, pag. 67.
+(CEE) n. 574/72 (E 101) (GU L 143 dell’8.6.1999, pag. 13).
 4.58 32000 D 0129(01): Decisione n. 173, del 9 dicembre 1998, relativa alle
 modalità comuni approvate dagli Stati membri in vista del rimborso fra le
 istituzioni a seguito del passaggio all’euro (GU C 27 del 29.1.2000, pag. 21).
 4.59 32000 D 0141: Decisione n. 174, del 20 aprile 1999, relativa all’interpretazione dell’articolo 22bis del regolamento (CEE) n. 1408/71 (GU L 47 del
 19.2.2000, pag. 30).
-
-216
-
-AELS. Conv.
-
-0.632.31
-
 4.60 32000 D 0142: Decisione no 175, del 23 giugno 1999, relativa all’interpretazione della nozione di prestazioni in natura dell’assicurazione malattiamaternità di cui agli articoli 19, paragrafi 1 e 2, 22, 22bis e 22ter, 25,
 paragrafi 1, 3 e 4, 26, 28, paragrafo 1, 28bis, 29, 31, 34bis e 34ter del
 regolamento (CEE) n. 1408/71 del Consiglio e alla determinazione degli
@@ -11972,6 +11946,12 @@ formulari necessari all’applicazione dei regolamenti (CEE) n. 1408/71 e
 formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e
 (CEE) n. 574/72 del Consiglio (E 211 ed E 212) (GU L 23 del 25.1.2001,
 pag. 33).
+216
+
+AELS - Convenzione
+
+0.632.31
+
 4.66 32001 D 0891: Decisione n. 181, del 13 dicembre 2000, concernente l’interpretazione degli articoli 14, paragrafo 1, 14bis, paragrafo 1, e 14ter, paragrafi 1
 e 2, del regolamento (CEE) n. 1408/71 del Consiglio, relativi alla legislazione
 applicabile ai lavoratori distaccati ed ai lavoratori autonomi che svolgono
@@ -11980,99 +11960,9 @@ pag. 73).
 4.67 32001 D 0655: Decisione n. 182, del 13 dicembre 2000, relativa alla
 realizzazione di un quadro comune per la raccolta dei dati relativi alla
 liquidazione delle domande di pensione (GU L 230 del 28.8.2001, pag. 20).
-4.68 ...
-
-217
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-4.69 32002 D 0864: Decisione n. 184 del 10 dicembre 2001 relativa ai modelli di
-formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e
-(CEE) n. 574/72 del Consiglio (E 201-E 207, E 210, E 213 e E 215) (GU L
-304, 6.11.2002, pag. 1), con
-rettifica pubblicata nella GU L 315, 19.11.2002, pag. 22.
-4.70 32003 D 0148: Decisione n. 185 del 27 giugno 2002 (GU L 55, 1.3.2003, pag.
-74), con rettifica pubblicata nella GU L 173, 11.7.2003, pag. 44.
-4.71 32003 D 0149: Decisione n. 186 del 27 giugno 2002 relativa ai modelli di
-formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e
-(CEE) n. 574/72 del Consiglio (E 101)
-(GU L 55, 1.3.2003, pag. 80).
-4.72 32003 D 0251: Decisione n. 187 del 27 giugno 2002 relativa ai modelli di
-formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e
-(CEE) n. 574/72 del Consiglio (E 111 e
-E 111B) (GU L 93, 10.4.2003, pag. 40).
-4.73 32003 D 0306: Decisione n. 188 del 10 dicembre 2002 relativa ai modelli di
-formulari necessari per l’applicazione del regolamento (CEE) n. 574/72 del
-Consiglio (E 210 e E 211) (GU L 112, 6.5.2003, pag. 12).
-4.74 32003 D 0751: Decisione n. 189 del 18 giugno 2003 relativa alla sostituzione
-mediante la carta europea di assicurazione malattia dei formulari necessari per
-l’applicazione dei regolamenti (CEE) n. 1408/71 e (CEE) n. 574/72 del Consiglio per quanto riguarda l’accesso ai servizi sanitari durante un soggiorno
-temporaneo in uno Stato membro diverso da quello competente o da quello di
-residenza (GU L 276, 27.10.2003, pag. 1).
-4.75 32003 D 0752: Decisione n. 190 del 18 giugno 2003 relativa alle caratteristiche tecniche della carta europea di assicurazione malattia (GU L 276,
-27.10.2003, pag. 4).
-Ai fini della presente Convenzione la decisione si intende
-adattata come in appresso:
-Conformemente al punto 3.3.2 dell’allegato alla decisione, sulle tessere europee di assicurazione malattia rilasciate negli Stati membri dello SEE o
-dell’AELS non figureranno le stelle europee. Gli Stati membri dello SEE o
-dell’AELS dovrebbero tuttavia avere la possibilità di introdurle, se necessario,
-in una fase successiva.
-4.76 32003 D 0753: Decisione n. 191 del 18 giugno 2003 relativa alla sostituzione
-dei formulari E 111 e E 111 B con la tessera europea d’assicurazione malattia
-(GU L 276, 27.10.2003, pag. 19).
-4.77 32004 D 0324: Decisione n. 192 del 29 ottobre 2003 relativa alle condizioni
-di applicazione dell’articolo 50 paragrafo 1 punto b del regolamento (CEE) n.
-574/72 del Consiglio (GU L 104, 8.4.2004, pag. 114).
-Ai fini della presente Convenzione la decisione si intende
-adattata come in appresso:
-
-218
-
-AELS. Conv.
-
-0.632.31
-
-Al punto 2.4 è aggiunto quanto segue:
-«Islanda
-Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni
-sociali), Reykjavik.
-Liechtenstein:
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung, Vaduz.
-Norvegia:
-Arbeids- og velferdsdirektoratet (Ufficio del lavoro e degli affari sociali),
-Oslo.
-Svizzera:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de
-compensation, Genève – Cassa svizzera di compensazione, Ginevra.».
-4.78 32004 D 0325: Decisione n. 193 del 29 ottobre 2003 relativa al trattamento
-delle domande di pensione (GU L 104, 8.4.2004, pag. 123).
-4.79 32004 D 0327: Decisione n. 194 del 17 dicembre 2003 relativa
-all’applicazione uniforme dell’articolo 22 paragrafo 1 lettere a) ed i) del
-regolamento (CEE) n. 1408/71 nello Stato membro di soggiorno (GU L 104,
-8.4.2004, pag. 127).
-4.80 32004 D 0481: Decisione n. 195 del 23 marzo 2004 relativa all’applicazione
-uniforme dell’articolo 22 paragrafo 1 lettere a) ed i) del regolamento (CEE) n.
-1408/71 per quanto riguarda le prestazioni relative alla gravidanza e alla
-maternità (GU L 160, 30.4.2004, pag. 134), con rettifica pubblicata nella GU
-L 212, 12.6.2004, pag. 82.
-4.81 32004 D 0482: Decisione n. 196 del 23 marzo 2004 in
-applicazione dell’articolo 22 paragrafo 1 a del regolamento (CEE) n. 1408/71
-(GU L 160, 30.4.2004, pag. 136), con rettifica pubblicata nella GU L 212,
-12.6.2004, pag. 83.
-4.82 32004 D 0777: Decisione n. 197 del 23 marzo 2004 relativa ai periodi transitori per l’introduzione della carta europea di
-assicurazione malattia in conformità all’articolo 5 della decisione n. 191 (GU
-L 343, 19.11.2004, pag. 28)
-4.83 32004 D 0562: Decisione n. 198 del 23 marzo 2004 relativa alla sostituzione e
-soppressione dei modelli di formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e 574/72 del Consiglio (E110, E111, E111B, E113,
-E114, E119, E128, E128B) (GU L 259, 5.8.2004, pag. 1).
-
-219
-
-0.632.31
-
-Ordinamento tariffale AELS
+4.68 32002 D 0155: Decisione n. 183, del 27 giugno 2001, relativa all’interpretazione dell’articolo 22, paragrafo 1, lettera a), del regolamento (CEE)
+n. 1408/71 del Consiglio in materia di assistenza sanitaria in caso di
+gravidanza e parto (GU L 54 del 25.2.2002, pag. 39).
 
 Sezione C: Atti di cui gli Stati membri prendono atto
 Gli Stati membri prendono atto del tenore dei seguenti atti:
@@ -12124,10 +12014,15 @@ della gestione e della compensazione dei crediti reciproci (GU C 259 del
 5.8
 
 397 Y 0304(01): Raccomandazione n. 21, del 28 novembre 1996, relativa
+217
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 all’applicazione dell’articolo 69, paragrafo 1, lettera a) del regolamento (CEE)
 n. 1408/71 ai disoccupati che accompagnano il loro coniuge occupato in uno
 Stato membro diverso dallo Stato competente (GR C 67 del 4.3.1997, pag. 3).
-
 5.9
 
 380 Y 0609(03): Aggiornamento delle dichiarazioni degli Stati membri
@@ -12143,12 +12038,6 @@ regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo
 all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati e ai
 loro familiari che si spostano all’interno della Comunità (GU C 143 del
 13.6.1981, pag. 1).
-
-220
-
-AELS. Conv.
-
-0.632.31
 
 6.1
 
@@ -12185,10 +12074,11 @@ dell’articolo 1, lettera j) del regolamento (CEE) n. 1408/71 del Consiglio, de
 lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità (GU n. L 90 del 2.4.1987, pag. 39).
 
-6.5
+218
 
-32003 H 0023: raccomandazione n. 23 del 29 ottobre 2003 relativa
-al trattamento delle domande di pensione (GU L 104, 8.4.2004, pag.125).
+AELS - Convenzione
+
+0.632.31
 
 Protocollo 1 all’appendice 2
 Assicurazione disoccupazione
@@ -12202,17 +12092,7 @@ condizioni relative all’indennità di disoccupazione hanno diritto alle presta
 dell’assicurazione disoccupazione alle condizioni previste dalla legge.
 1.2 Una parte del prodotto dei contributi ricevuti per i lavoratori che hanno versato
 contributi per un periodo troppo breve per avere diritto all’indennità di disoccupazione in Svizzera conformemente al punto 1.1 è retrocessa al loro Stato d’origine
-secondo le modalità previste dal punto 1.3 a titolo di contributo ai costi delle presta98
-
-RS 837.0. Attualmente 6 mesi, 12 mesi in caso di disoccupazione ripetuta.
-
-221
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-zioni versate a tali lavoratori in caso di disoccupazione completa; di conseguenza i
+secondo le modalità previste dal punto 1.3 a titolo di contributo ai costi delle prestazioni versate a tali lavoratori in caso di disoccupazione completa; di conseguenza i
 lavoratori non hanno diritto alle prestazioni dell’assicurazione disoccupazione in
 caso di disoccupazione completa in Svizzera. Tuttavia, essi hanno diritto alle indennità in caso di intemperie e di insolvenza del datore di lavoro. Le prestazioni in caso
 di disoccupazione completa sono a carico dello Stato d’origine a condizione che i
@@ -12231,6 +12111,20 @@ indica agli Stati d’origine, se questi ne fanno richiesta, le basi di calcolo 
 l’importo delle retrocessioni. Gli Stati d’origine comunicano ogni anno alla
 Svizzera il numero dei beneficiari di prestazioni di disoccupazione conformemente al punto 1.2.
 1.4 Il primo periodo del punto 1.2 e il punto 1.3 non si applicano al Liechtenstein.
+98
+99
+
+RS 837.0. Attualmente 6 mesi, 12 mesi in caso di disoccupazione ripetuta.
+Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
+contro la disoccupazione in Svizzera dopo aver versato contribuzioni per un periodo di
+almeno 6 mesi – durante soggiorni ripetuti – nello spazio di due anni.
+
+219
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 2. L’articolo 9 dell’Accordo d’assicurazione disoccupazione del 15 gennaio 1979100
 tra la Confederazione Svizzera e il Principato del Liechtenstein continua ad essere
 applicabile.
@@ -12240,19 +12134,6 @@ al termine del periodo di sette anni con la fine del sistema delle retrocessioni
 Svizzera con il sistema della totalizzazione, il gruppo di lavoro sul coordinamento
 dei sistemi di sicurezza sociale di cui all’articolo 14 dell’allegato può essere adito da
 uno Stato membro.
-
-99
-
-Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
-contro la disoccupazione in Svizzera dopo aver versato contribuzioni per un periodo di
-almeno 6 mesi – durante soggiorni ripetuti – nello spazio di due anni.
-100 RS 0.837.951.4
-
-222
-
-AELS. Conv.
-
-0.632.31
 
 Assegni per grandi invalidi
 Gli assegni per grandi invalidi previsti dalla legge federale sull’assicurazione per la
@@ -12269,6 +12150,22 @@ intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla 
 detta persona lasci la Svizzera entro cinque anni dall’entrata in vigore della presente
 appendice.
 
+100
+101
+102
+103
+
+220
+
+RS 0.837.951.4
+RS 831.10
+RS 831.20
+RS 831.42
+
+AELS - Convenzione
+
+0.632.31
+
 Protocollo 2 all’appendice 2
 Le sezioni A e B dell’appendice 2 sono applicabili alle relazioni fra il Liechtenstein
 e la Svizzera, fatte salve le disposizioni del presente protocollo.
@@ -12284,21 +12181,6 @@ Stati;
 (d) sono familiari di una persona assoggettata, in virtù delle lettere a)–c), alle
 disposizioni concernenti l’assicurazione malattie obbligatoria di uno dei due
 Stati.
-
-101
-102
-103
-
-RS 831.10
-RS 831.20
-RS 831.42
-
-223
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 1.2 L’assoggettamento all’assicurazione per indennità giornaliere è disciplinato
 conformemente alla legislazione applicabile alla persona interessata in base alla sua
 attività lucrativa.
@@ -12316,14 +12198,21 @@ Il titolo III capitolo 3 del regolamento si applica:
 rendita percepisca prestazioni di vecchiaia o di invalidità soltanto dal Liechtenstein o dalla Svizzera;
 (b) alle rendite per orfani, ad eccezione di quelle dell’assicurazione in caso di
 infortuni o malattie professionali, qualora il lavoratore dipendente o indipendente deceduto sia stato assoggettato unicamente alla legislazione del Liechtenstein e della Svizzera.
+
+221
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 3. Assicurazione disoccupazione
 Un lavoratore subordinato o autonomo in disoccupazione completa che soddisfa,
 conformemente all’articolo 69 paragrafo 1 del regolamento, le condizioni per accedere al diritto alle prestazioni secondo la legislazione di uno Stato e che si reca
 nell’altro Stato per cercare un impiego riceve, in deroga al primo periodo dell’articolo 70 del paragrafo 1 del regolamento, prestazioni dalla competente istituzione del primo Stato e deve assoggettarsi alle relative prescrizioni di controllo.
 
-224
+222
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -12339,7 +12228,7 @@ infortuni o malattie professionali se il lavoratore subordinato o autonomo
 deceduto è stato assoggettato unicamente alla legislazione della Norvegia e
 della Svizzera.
 
-225
+223
 
 0.632.31
 
@@ -12386,13 +12275,13 @@ integra la direttiva 89/48/CEE (GU n. L 209 del 24.7.1992, pag. 25), modificata 
 
 104
 
-226
+224
 
 394 L 0038: Direttiva 94/38/CE della Commissione, del 26 luglio 1994, che
 modifica gli allegati C e D della direttiva 92/51/CEE del Consiglio, relativa
 RS 0.142.112.681
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -12445,7 +12334,7 @@ Corsi di formazione per:
 Tali formazioni hanno una durata di almeno quattordici anni, di cui almeno
 cinque di formazione nell’ambito di corsi strutturati suddivisi in un tirocinio
 di almeno tre anni, compiuto in parte in un’impresa e in parte in un istituto di
-227
+225
 
 0.632.31
 
@@ -12487,9 +12376,9 @@ In Norvegia
 Corsi di formazione per:
 – ufficiale di elettroautomazione (elettricista navale), («elektro-automasjonstekniker/skipselektriker»),
 
-228
+226
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -12528,7 +12417,7 @@ commerciale con formazione delle conoscenze pratiche in un’impresa
 di tirocinio, mentre le conoscenze professionali teoriche e la cultura
 generale sono insegnate in una scuola professionale; la formazione si
 conclude con un esame nazionale («esame di fine tirocinio») che permette di conseguire il Certificato federale di impiegato di commercio.
-Dopo tre anni di esperienza pratica in un’azienda con un perfezionamento di quattro anni compiuto parallelamente all’esercizio di un’atti229
+Dopo tre anni di esperienza pratica in un’azienda con un perfezionamento di quattro anni compiuto parallelamente all’esercizio di un’atti227
 
 0.632.31
 
@@ -12576,9 +12465,9 @@ Il testo dell’articolo 1 paragrafo 1 è sostituito dal testo seguente:
 di servizi negli Stati AELS da parte delle seguenti persone fisiche e società (di
 seguito denominate «beneficiari») nei settori di attività di cui all’allegato A:
 Per quanto riguarda la prestazione di servizi:
-230
+228
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -12626,7 +12515,7 @@ del Regno, pag. 160),
 all’adesione di nuovi Stati membri all’Unione europea (GU n. L 1 del
 1.1.1995, pag. 1).
 
-231
+229
 
 0.632.31
 
@@ -12683,11 +12572,11 @@ ed altri titoli (GU n. L 253 del 15.9.1998, pag. 24).
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e 92/51/CEE
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
 
-232
+230
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
@@ -12787,7 +12676,7 @@ Certificate on the completed practical training
 issued by the competent
 authorities
 
-233
+231
 
 0.632.31
 
@@ -12867,7 +12756,7 @@ Liechtenstein
 Norvegia
 Svizzera
 
-234
+232
 
 Skurðlækningar
 Chirurgie
@@ -12879,13 +12768,13 @@ Chirurgie
 Organismo che
 rilascia il diploma
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
 Titolo del diploma
+
+0.632.31
 
 Organismo che
 rilascia il diploma
@@ -12967,7 +12856,7 @@ Oftalmologia
 Ophtalmologie
 Ophtalmologie
 
-235
+233
 
 0.632.31
 
@@ -13047,7 +12936,7 @@ Liechtenstein
 Norvegia
 Svizzera
 
-236
+234
 
 Þvagfæraskurðlækningar
 Urologie
@@ -13059,13 +12948,13 @@ Urologie
 Organismo che
 rilascia il diploma
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
 Titolo del diploma
+
+0.632.31
 
 Organismo che
 rilascia il diploma
@@ -13148,7 +13037,7 @@ Psichiatria e psicoterapia
 Psychiatrie und Psychotherapie
 Psychiatrie et psychothérapie
 
-237
+235
 
 0.632.31
 
@@ -13221,7 +13110,7 @@ Liechtenstein
 Norvegia
 Svizzera
 
-238
+236
 
 Klínísk lífefnafræði
 Medisinsk biokjemi
@@ -13229,13 +13118,13 @@ Medisinsk biokjemi
 Organismo che
 rilascia il diploma
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
 Titolo del diploma
+
+0.632.31
 
 Organismo che
 rilascia il diploma
@@ -13314,7 +13203,7 @@ Chirurgia pediatrica
 Kinderchirurgie
 Chirurgie pédiatrique
 
-239
+237
 
 0.632.31
 
@@ -13390,7 +13279,7 @@ Liechtenstein
 Norvegia
 Svizzera
 
-240
+238
 
 Gigtarlækningar
 Rheumatologie
@@ -13402,13 +13291,13 @@ Rhumatologie
 Organismo che
 rilascia il diploma
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
 Titolo del diploma
+
+0.632.31
 
 Organismo che
 rilascia il diploma
@@ -13490,7 +13379,7 @@ Dermatologia e venereologia
 Dermatologie und Venerologie
 Dermatologie et vénéréologie
 
-241
+239
 
 0.632.31
 
@@ -13562,7 +13451,7 @@ Liechtenstein
 Norvegia
 Svizzera
 
-242
+240
 
 Öldrunarlækningar
 Geriatrie
@@ -13571,13 +13460,13 @@ Geriatri
 Organismo che
 rilascia il diploma
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
 Titolo del diploma
+
+0.632.31
 
 Organismo che
 rilascia il diploma
@@ -13656,7 +13545,7 @@ Farmacologia clinica e tossicologia
 Klinische Pharmakologie und Toxikologie
 Pharmacologie clinique et toxicologie
 
-243
+241
 
 0.632.31
 
@@ -13729,7 +13618,7 @@ Liechtenstein
 Norvegia
 Svizzera
 
-244
+242
 
 Ísótópagreining
 Nuklearmedizin
@@ -13741,13 +13630,13 @@ Médecine nucléaire
 Organismo che
 rilascia il diploma
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
 Titolo del diploma
+
+0.632.31
 
 Organismo che
 rilascia il diploma
@@ -13814,7 +13703,7 @@ L 341 del 23.11.1989, pag. 30),
 390 L 0658: Direttiva 90/658/CEE del Consiglio, del 4 dicembre 1990 (GU
 n. L 353 del 17.12.1990, pag. 73),
 
-245
+243
 
 0.632.31
 
@@ -13888,7 +13777,7 @@ Infermiera diplomata SSS,
 infermiere diplomato SSS
 diplomierte Pflegefachfrau HF,
 
-246
+244
 
 Scuole specializzate
 superiori per le
@@ -13901,7 +13790,7 @@ diploma
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
@@ -13974,7 +13863,7 @@ all’adesione di nuovi Stati membri all’Unione europea (GU n. L 1 del
 –
 
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e 92/51/CEE
-247
+245
 
 0.632.31
 
@@ -14035,7 +13924,7 @@ Diploma federale di medicodentista
 Eidgenössisches Zahnarztdiplom
 Diplôme fédéral de médecindentiste
 
-248
+246
 
 Dipartimento federale
 dell’interno
@@ -14050,7 +13939,7 @@ diploma
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 (c) I titoli di diplomi, certificati e altri titoli di dentista specialista nei Paesi
 dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato B della
@@ -14065,7 +13954,8 @@ diploma
 
 Norvegia
 
-Bevis for gjennomgått spesialistutdanning i kjeveortopedi
+Bevis for gjennomgått
+spesialistutdanning i kjeveortopedi
 
 Odontologisk
 universitetsfakultet
@@ -14132,7 +14022,7 @@ Diplom für Oralchirurgie
 
 Diplôme fédéral de chirurgie orale
 
-249
+247
 
 0.632.31
 
@@ -14196,11 +14086,11 @@ professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
 
-250
+248
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Ai fini del presente accordo, la direttiva è adattata come segue:
 I titoli di diplomi, certificati e altri titoli di veterinario nei Paesi dell’AELS
@@ -14269,7 +14159,7 @@ professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
 
-251
+249
 
 0.632.31
 
@@ -14329,11 +14219,11 @@ In Svizzera:
 dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato
 della direttiva:
 
-252
+250
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Paese
 
@@ -14412,7 +14302,7 @@ pag. 34) , modificata da:
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-253
+251
 
 0.632.31
 
@@ -14489,13 +14379,13 @@ des Innern
 
 Eidgenössisches Apothekerdiplom
 
-254
+252
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Paese
+
+0.632.31
 
 Titolo del diploma
 
@@ -14553,7 +14443,7 @@ dipl. SUP);
 tecnologia dell’Università di Trondheim, dal Collegio di
 architettura di Oslo e dal Collegio di architettura di Bergen,
 
-255
+253
 
 0.632.31
 
@@ -14597,9 +14487,9 @@ all’attuazione della libertà di stabilimento e della libera prestazione di se
 settore delle attività non salariate e delle attività di intermediari attinenti al commercio e alla distribuzione dei prodotti tossici (GU n. L 307 del 18.11.1974, pag. 5),
 modificata da:
 
-256
+254
 
-AELS. Conv.
+AELS - Convenzione
 
 –
 
@@ -14650,7 +14540,7 @@ Ora: RS 813.01
 Ora: RS 813.0
 Ora: RS 813.01
 
-257
+255
 
 0.632.31
 
@@ -14691,9 +14581,9 @@ Medicina veterinaria
 1978, riguardante i cittadini del Granducato di Lussemburgo titolari di un diploma di
 veterinario rilasciato in un paese terzo (GU L 362 del 23.12.1978, pag. 12).
 31. 378 Y 1223(01): Dichiarazioni del Consiglio concernenti la direttiva relativa al
-reciproco riconoscimento dei diplomi, certificati ed altri titoli di veterinario e com258
+reciproco riconoscimento dei diplomi, certificati ed altri titoli di veterinario e com256
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -14708,7 +14598,7 @@ Architettura
 riguardante i titolari di un diploma nel settore dell’architettura rilasciato in un paese
 terzo (GU L 223 del 21.8.1985, pag. 28).
 
-259
+257
 
 0.632.31
 
@@ -14758,9 +14648,9 @@ del Liechtenstein e della Svizzera in vista della revisione della Convenzione
 AELS,
 hanno convenuto quanto segue:
 
-260
+258
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -14799,7 +14689,7 @@ misure di compensazione adeguate indispensabili alla soppressione dello squilibr
 Conviene adottare prima di tutto misure suscettibili di perturbare il meno possibile
 l’applicazione del presente accordo.
 
-261
+259
 
 0.632.31
 
@@ -14835,11 +14725,11 @@ Sono applicabili le disposizioni dell’allegato VIII (allegato K, versione cons
 della Convenzione AELS) e dell’appendice 3 dell’allegato VIII (allegato K, versione
 consolidata della Convenzione AELS) dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio tra la Svizzera e il
 
-262
+260
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Liechtenstein conformemente alle prescrizioni sulla circolazione delle persone
 convenute tra le Parti.
@@ -14880,7 +14770,7 @@ Pascal Couchepin
 
 Ernst Walch
 
-263
+261
 
 0.632.31
 
@@ -14913,12 +14803,11 @@ sotto forma di estratto, presso la SECO, 3003 Berna.
 112 Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
 sotto forma di estratto, presso la SECO, 3003 Berna.
 
-264
+262
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
-
 Allegato P
 
 Trasporti terrestri
@@ -14957,7 +14846,7 @@ trasporto su strada o da imprese ferroviarie con sede in uno degli Stati membri.
 
 RS 0.740.72
 
-265
+263
 
 0.632.31
 Art. 3
@@ -15026,14 +14915,14 @@ legislazione dello Stato membro;
 Ai fini del presente allegato si intende per:
 –
 
-266
+264
 
 impresa ferroviaria: qualsiasi impresa, privata o pubblica, la cui attività principale sia la prestazione di servizi di trasporto di merci e/o passeggeri per
 ferrovia e che garantisca obbligatoriamente la trazione;
 
-0.632.31
+AELS - Convenzione
 
-AELS. Conv.
+0.632.31
 
 –
 
@@ -15100,7 +14989,7 @@ cabotaggio, il transito e i trasporti triangolari.
 3. Gli accordi citati nel paragrafo 1 sono menzionati nell’appendice 9 del presente
 allegato.
 
-267
+265
 
 0.632.31
 
@@ -15160,11 +15049,11 @@ una tariffa per l’uso dell’infrastruttura, secondo le modalità previste ai 
 2. L’Islanda riceve un contingente di 4 autorizzazioni, il Liechtenstein un contingente di 4000 autorizzazioni e la Norvegia un contingente di 900 autorizzazioni sia
 per il 2001 che per il 2002.
 
-268
+266
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
 
 3. L’Islanda riceve un contingente di 7 autorizzazioni, il Liechtenstein un contingente di 5000 autorizzazioni e la Norvegia un contingente di 1200 autorizzazioni sia
 per il 2003 che per il 2004.
@@ -15208,7 +15097,7 @@ comune accordo dopo la conclusione dell’accordo necessario fra uno qualsiasi d
 Stati membri ed il Paese terzo interessato. Tale regime è volto a garantire la reciprocità di trattamento fra gli operatori degli Stati membri relativamente a tale tipo di
 trasporti.
 
-269
+267
 
 0.632.31
 
@@ -15263,11 +15152,11 @@ Accesso al mercato
 1. I servizi occasionali definiti nell’articolo 1 numero 2.1 dell’appendice 7 sono
 esentati da qualsiasi autorizzazione.
 
-270
+268
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
 
 2. I servizi regolari specializzati, definiti nell’articolo 1 numero 1.2 dell’appendice 7
 sono esentati da qualsiasi autorizzazione purché siano regolati, nel territorio degli
@@ -15311,7 +15200,7 @@ Procedure
 Le procedure in materia di rilascio, uso, rinnovo e scadenza delle autorizzazioni e le
 procedure relative alla reciproca assistenza sono disciplinate dalle disposizioni dell’appendice 7 del presente allegato.
 
-271
+269
 
 0.632.31
 Art.18
@@ -15365,11 +15254,11 @@ ferroviaria o per ogni domanda di transito, e, di conseguenza, per il diritto di
 cui è stabilita. Gli Stati membri non rilasciano licenze né prorogano la loro validità
 nei casi in cui non siano riuniti i requisiti fissati dal presente allegato.
 
-272
+270
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
 
 3. Le licenze sono rilasciate dall’autorità responsabile e appositamente designata,
 alle imprese esistenti ed ad imprese nuove, sotto la responsabilità degli Stati membri.
@@ -15418,7 +15307,7 @@ altri organismi corrispondenti interessati. Questi ultimi adottano una decisione
 tardi entro un mese dalla data di ricevimento delle informazioni necessarie; ciascun
 organismo di ripartizione può respingere una domanda. L’organismo di ripartizione
 cui è stata presentata la domanda decide in merito ad essa, di concerto con gli altri
-273
+271
 
 0.632.31
 
@@ -15463,13 +15352,13 @@ consultazione del gestore dell’infrastruttura. Le tariffe per servizi di natur
 6. Il gestore dell’infrastruttura comunica in tempo utile alle imprese ferroviarie o ai
 raggruppamenti internazionali che usano le sue infrastrutture per effettuare i servizi
 di cui all’articolo 20 ogni modifica rilevante della qualità o capacità dell’infrastruttura in questione.
-274
+272
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 25
+
+0.632.31
 
 Ricorso
 
@@ -15519,7 +15408,7 @@ Comitato
 3. Può raccomandare in particolare al Consiglio di modificare le disposizioni delle
 appendici 1 e 3–9 del presente allegato.
 
-275
+273
 
 0.632.31
 
@@ -15563,9 +15452,9 @@ Le disposizioni del regolamento devono essere lette con gli adeguamenti seguenti
 Carte de conducteur
 Carta del conducente»
 
-276
+274
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -15616,7 +15505,7 @@ nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59).
 
 Direttiva 96/96/CE del Consiglio, del 20 dicembre 1996, concernente il ravvicinamento delle legislazioni degli Stati membri relative al controllo tecnico dei veicoli a motore e dei loro rimorchi (GU L 46 del 17.2.1997, pag. 1).
 
-277
+275
 
 0.632.31
 
@@ -15683,9 +15572,9 @@ l’utilizzo dell’infrastruttura (GU L 143 del 27.6.1995, pag. 75).
 
 Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
 
-278
+276
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -15704,7 +15593,7 @@ progresso tecnico la direttiva 96/49/CE del Consiglio per il ravvicinamento
 delle legislazioni degli Stati membri relative al trasporto di merci pericolose
 per ferrovia (GU L 335 del 24.12.1996, pag. 45).
 
-279
+277
 
 0.632.31
 
@@ -15723,11 +15612,11 @@ supera 40 t e che percorrono una distanza di 300 km attraverso la catena alpina,
 di 300 CHF per un veicolo che non soddisfa le norme EURO, 240 CHF per un
 veicolo che soddisfa la norma EURO I e 210 CHF per un veicolo che rispetta almeno la norma EURO II.
 
-280
+278
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato P – Appendice 3
 
@@ -15770,7 +15659,7 @@ Designati di seguito «Stati dell’AELS».
 FF 1992 IV 481
 Firma e timbro dell’autorità o organismo competente che rilascia l’autorizzazione.
 
-281
+279
 
 0.632.31
 
@@ -15825,13 +15714,13 @@ facciano richiesta.
 
 118
 
-282
+280
 
 Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro
 dell’AELS o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in
 uno Stato membro dell’AELS, adibiti esclusivamente al trasporto merci.
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -15839,7 +15728,7 @@ Il titolare è tenuto a rispettare sul territorio di ogni Stato membro della CE 
 dell’AELS le disposizioni legislative, regolamentari e amministrative in vigore in
 tale Stato, in particolare quelle in materia di trasporto e di circolazione.
 
-283
+281
 
 0.632.31
 
@@ -15887,9 +15776,9 @@ le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-284
+282
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato P – Appendice 5
@@ -15907,7 +15796,7 @@ Art. 4: trasporti di merci
 
 RS 0.741.619.598
 
-285
+283
 
 0.632.31
 
@@ -15971,14 +15860,15 @@ civile;
 – suini e pollame destinati alla macellazione;
 – latte fresco e prodotti lattiero-caseari deperibili;
 
-286
+284
 
-AELS. Conv.
+AELS - Convenzione
 
 –
 –
 
 0.632.31
+
 materiale da circo, strumenti musicali di orchestre, accessori di teatro
 ecc.;
 quotidiani con articoli redazionali e invii postali spediti nel quadro del
@@ -15988,7 +15878,7 @@ Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizz
 4. Le esenzioni dal divieto di circolare la notte sono concesse in via non discriminatoria e possono essere ritirate presso un unico sportello. Esse sono concesse pagando
 un importo destinato a coprire i costi amministrativi.
 
-287
+285
 
 0.632.31
 
@@ -16038,11 +15928,11 @@ la procedura di cui alla sezione I.
 agiscono per conto del medesimo committente. I nomi dei trasportatori, nonché, se
 del caso, i punti in cui si effettuano le coincidenze durante il percorso, sono comunicati alle autorità competenti degli Stati membri secondo modalità da definirsi ad
 opera del Comitato.
-288
+286
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
 
 3. Trasporto per conto proprio
 Per trasporti per conto proprio si intendono i trasporti effettuati da una persona fisica
@@ -16099,7 +15989,7 @@ riguardo ai documenti di trasporto dei viaggiatori mediante autobus (GU L 268 de
 5. L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari
 sul territorio degli Stati membri.
 
-289
+287
 
 0.632.31
 
@@ -16158,11 +16048,11 @@ con la propria valutazione.
 
 120
 
-290
+288
 
 RS 744.11
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -16218,7 +16108,7 @@ compatibili con il presente allegato.
 6. Se la procedura per il raggiungimento dell’accordo di cui al paragrafo 1 non ha
 esito positivo, si può adire il Comitato.
 
-291
+289
 
 0.632.31
 
@@ -16267,11 +16157,11 @@ a tali informazioni.
 d’intesa con il titolare dell’autorizzazione, modifiche alle condizioni di esercizio di
 un servizio regolare.
 
-292
+290
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
 
 Sezione II:
 Servizi occasionali e altri servizi non soggetti ad autorizzazione
@@ -16329,7 +16219,7 @@ esibita agli agenti preposti al controllo che ne facciano richiesta, l’attesta
 una copia conforme di essa). Nel caso dei servizi di cui all’articolo 14 paragrafo 2
 dell’allegato, il contratto, o una copia autenticata di esso, funge da documento di
 controllo.
-293
+291
 
 0.632.31
 
@@ -16376,11 +16266,11 @@ Tali sanzioni sono determinate in funzione della gravità dell’infrazione comm
 dal titolare della licenza rilasciata da uno Stato membro, e del numero totale delle
 copie conformi di cui egli dispone per il suo traffico internazionale.
 
-294
+292
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato P – Appendice 8
 
@@ -16409,7 +16299,7 @@ Art. 6: divieto di trasporti all’interno del Paese
 RS 0.741.619.514.1
 RS 0.741.619.598
 
-295
+293
 
 0.632.31
 
@@ -16439,13 +16329,13 @@ di viaggiatori
 124
 125
 
-296
+294
 
 RS 0.741.619.598
 RS 0.631.112.514
 RS 0.741.619.514.1
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato P – Appendice 10
@@ -16460,7 +16350,7 @@ partire dall’ufficio doganale126.
 Questo documento può essere ottenuto presso il Ministero dei trasporti di qualsiasi Stato
 membro (in Svizzera: Ufficio federale dei trasporti, 3003 Berna).
 
-297
+295
 
 0.632.31
 
@@ -16508,17 +16398,16 @@ pubblico o privato, a eccezione delle società che non si prefiggono scopi di lu
 
 127
 
-298
+296
 
-Aggiornato dalle Dec. n. 3/2004 del Consiglio del 5 nov. 2004 (RU 2005 1639 2201),
-1/2006 del Consiglio del 3 feb. 2006 (RU 2009 297) e 5/2007 del 13 dic. 2007, in vigore
-per la Svizzera dal 13 dic. 2007 (RU 2009 299).
+Aggiornato dalla Dec. n. 3/2004 del Consiglio del 5 nov. 2004
+(RU 2005 1639 2201).
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 5
+
+0.632.31
 
 Eccezioni
 
@@ -16573,7 +16462,7 @@ delle disposizioni dell’articolo 6 e, se necessario, può presentare osservazi
 che sia assunta una decisione definitiva. Su richiesta di uno Stato membro, il Consiglio esamina qualsiasi misura opportuna che si renda necessaria ai fini e per gli
 effetti del presente allegato.
 
-299
+297
 
 0.632.31
 Art. 8
@@ -16608,11 +16497,11 @@ della stagione aeronautica in corso a tali date.
 presente allegato e delle norme del regolamento (CEE) n. 2407/92 del Consiglio
 richiamate dall’appendice al presente allegato.
 
-300
+298
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato Q – Appendice
 Ai fini della presente appendice:
@@ -16654,12 +16543,15 @@ Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il traspo
 passeggeri e di merci
 (Art. 1–11)
 
-301
+299
 
 0.632.31
 
 Ordinamento tariffale AELS
 
+n. 295/91
+Regolamento del Consiglio, del 4 febbraio 1991, che stabilisce norme comuni relative ad un sistema di compensazione per negato imbarco nei trasporti aerei di linea
+(Art. 1–9)
 n. 2299/89
 Regolamento del Consiglio, del 24 luglio 1989, relativo ad un codice di comportamento in materia di sistemi telematici di prenotazione, così come modificato dal
 regolamento del Consiglio n. 3089/93 e dal regolamento n. 323/1999 del Consiglio,
@@ -16692,16 +16584,20 @@ dell’organizzazione dell’orario di lavoro, modificata dalla direttiva 2000/3
 22 giugno 2000.
 Ai fini dell’Accordo le disposizioni della direttiva si intendono adattate come in
 appresso:
-La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
-periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità,
-che inizia il 22 aprile 2004.
 
-302
+300
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
+La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
+periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità,
+che inizia il 22 aprile 2004.
+n. 80/51
+Direttiva del Consiglio, del 20 dicembre 1979, per la limitazione delle emissioni
+sonore degli aeromobili subsonici, così come modificata dalla direttiva 83/206/CEE
+(Art. 1–9)
 n. 89/629
 Direttiva del Consiglio, del 4 dicembre 1989, sulla limitazione delle emissioni
 sonore degli aerei subsonici civili a reazione
@@ -16718,10 +16614,6 @@ n. 95/93
 Regolamento del Consiglio, del 18 gennaio 1993, relativo a norme comuni per
 l’assegnazione di bande orarie negli aeroporti della Comunità
 (Art. 1–12)
-n. 793/2004
-Regolamento del Parlamento europeo e del Consiglio, del 21 aprile 2004, che modifica il regolamento (CEE) n. 95/93 relativo a norme comuni per l’assegnazione di
-bande orarie negli aeroporti della Comunità.
-(Art. 1 e 2)
 n. 96/67
 Direttiva del Consiglio, del 15 ottobre 1996, relativa all’accesso al mercato dei
 servizi di assistenza a terra negli aeroporti della Comunità
@@ -16730,13 +16622,8 @@ n. 2027/97
 Regolamento del Consiglio, del 9 ottobre 1997, sulla responsabilità del vettore aereo
 in caso di incidenti
 (Art. 1–8)
-n. 889/2002
-Regolamento del Parlamento europeo e del Consiglio, del 13 maggio 2002, che
-modifica il regolamento (CE) n. 2027/97 sulla responsabilità del vettore aereo in
-caso di incidenti.
-(Art. 1 e 2)
 
-303
+301
 
 0.632.31
 
@@ -16747,202 +16634,24 @@ n. 3922/91
 Regolamento del Consiglio, del 16 dicembre 1991, concernente l’armonizzazione di
 regole tecniche e di procedure amministrative nel settore dell’aviazione civile
 (Art. 1–3, 4, par. 2, 5–11, 13)
+n. 93/65
+Direttiva del Consiglio relativa alla definizione e all’utilizzazione di specifiche
+tecniche compatibili per l’acquisto di apparecchiature e di sistemi per la gestione del
+traffico aereo
+(Art. 1–5, 7–10)
+Ai fini della presente Convenzione, le disposizioni di questa direttiva vanno lette con
+l’adattamento seguente: L’allegato deve essere modificato per includere le organizzazioni situate negli Stati AELS menzionate nell’articolo 5.
+n. 97/15
+Direttiva della Commissione, del 25 marzo 1997, che adotta le norme Eurocontrol e
+che modifica la direttiva del Consiglio 93/65/CEE relativa alla definizione e all’utilizzazione di specifiche tecniche compatibili per l’acquisto di apparecchiature e di
+sistemi per la gestione del traffico aereo
+(Art. 1–4, 6)
 3. Sicurezza aerea
 n. 94/56
 Direttiva del Consiglio, del 21 novembre 1994, che stabilisce i principi fondamentali
 in materia di inchieste su incidenti e inconvenienti nel settore dell’aviazione civile
 (Art. 1–13)
-n. 1592/2002
-Regolamento del Parlamento europeo e del Consiglio, del 15 luglio 2002, recante
-regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea
-per la sicurezza aerea.
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-a)
-
-Nell’articolo 9 paragrafi 1 e 2 lettera a), dopo il termine ‹Comunità› è inserita l’espressione ‹o uno Stato membro dell’AELS›.
-
-b)
-
-L’articolo 9 paragrafo 2 lettere b) e c) non si applica.
-
-c)
-
-Per quanto riguarda la Svizzera, l’allegato II del regolamento è esteso agli
-aeromobili seguenti in qualità di prodotti di cui all’articolo 2 paragrafo 3
-punto a) lettere ii) del regolamento (CE) n. 1702/2003:
-– A/c – [HB IDJ] – tipo CL600-2B19
-– A/c – [HB-IGM] – tipo Gulfstream G-V-SP
-– A/c – [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – tipo
-Gulfstream G-V
-– A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – tipo Gulfstream G-IV
-– A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – tipo MD 900.
-
-n. 1643/2003
-Regolamento del Parlamento europeo e del Consiglio del 22 luglio 2003 che modifica il regolamento (CE) n. 1592/2002 recante regole comuni nel settore
-dell’aviazione civile e che istituisce un’Agenzia europea per la sicurezza aerea;
-n. 1701/2003
-Regolamento della Commissione del 24 settembre 2003 che adegua l’articolo 6 del
-regolamento (CE) n. 1592/2002 del Parlamento europeo e del Consiglio recante
-regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea
-per la sicurezza aerea.
-
-304
-
-AELS. Conv.
-
-0.632.31
-
-n. 104/2004
-Regolamento della Commissione, del 22 gennaio 2004, recante norme
-sull’organizzazione e sulla composizione della commissione di ricorso dell’Agenzia
-europea per la sicurezza aerea.
-n. 488/2005
-Regolamento della Commissione, del 21 marzo 2005 relativo ai diritti e agli onorari
-riscossi dall’Agenzia europea per la sicurezza aerea.
-n. 1702/2003
-Regolamento della Commissione, del 24 settembre 2003, che stabilisce le regole di
-attuazione per la certificazione di aeronavigabilità ed ambientale di aeromobili e
-relativi prodotti, parti e pertinenze, nonché per la certificazione delle imprese di
-progettazione e di produzione.
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-Per quanto riguarda la Svizzera, la data ‹28 settembre 2003› alla quale si fa riferimento nell’articolo 2 paragrafi 3, 4, 6, 8, 10, 11, 13 e 14 è sostituita dalla data ‹1°
-dicembre 2006›.
-n. 381/2005
-Regolamento della Commissione, del 7 marzo 2005, che modifica il regolamento
-(CE) n. 1702/2003 che stabilisce le regole di attuazione per la certificazione di
-aeronavigabilità ed ambientale di aeromobili e relativi prodotti, parti e pertinenze e
-per la certificazione delle imprese di produzione e di progettazione.
-n. 2042/2003
-Regolamento della Commissione, del 20 novembre 2003, sul mantenimento della
-navigabilità di aeromobili e di prodotti aeronautici, parti e pertinenze, nonché
-sull’approvazione delle imprese e del personale autorizzato a tali mansioni.
-n. 2003/42
-Direttiva del Parlamento europeo e del Consiglio, del 13 giugno 2003 relativa alla
-segnalazione di taluni eventi nel settore dell’aviazione civile. (Art. 1–12)
-4. Protezione della navigazione aerea
-n. 2320/2002
-Regolamento (CE) del Parlamento europeo e del Consiglio del 16 dicembre 2002
-che istituisce norme comuni per la sicurezza dell’aviazione civile, modificato dal
-regolamento (CE) n. 849/2004 del Parlamento europeo e del Consiglio, del
-29 aprile 2004. (Art. 1–8, 10–13)
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-a)
-
-Le misure fissate in questo regolamento non sono applicabili ai servizi aerei
-domestici negli aeroporti situati sul territorio del Liechtenstein.
-
-b)
-
-Le misure fissate in questo regolamento non sono applicabili alle infrastrutture dell’aviazione civile situate sul territorio del Liechtenstein.
-305
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-n. 622/2003
-Regolamento (CE) della Commissione, del 4 aprile 2003, che stabilisce talune
-misure di applicazione delle norme di base comuni sulla sicurezza dell’aviazione,
-modificato dal regolamento (CE) n. 68/2004 della Commissione del 15 gennaio
-2004.
-n. 781/2005
-Regolamento della Commissione, del 24 maggio 2005 che modifica il regolamento
-(CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme di base
-comuni sulla sicurezza dell’aviazione. (Art. 1–2)
-n. 857/2005
-Regolamento della Commissione, del 6 giugno 2005 che modifica il regolamento
-(CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme di base
-comuni sulla sicurezza dell’aviazione. (Art. 1–2)
-n. 1217/2003
-Regolamento della Commissione, del 4 luglio 2003, recante specifiche comuni per i
-programmi nazionali per il controllo di qualità della sicurezza dell’aviazione civile.
-n. 1486/2003
-Regolamento della Commissione, del 22 agosto 2003, che istituisce procedure per lo
-svolgimento di ispezioni della Commissione nel settore della sicurezza
-dell’aviazione civile. (Art. 1–13, 15–18)
-n. 1138/2004
-Regolamento della Commissione, del 21 giugno 2004, che stabilisce una definizione
-comune delle parti critiche delle aree sterili degli aeroporti.
-5. Gestione del traffico aereo
-n. 549/2004
-Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, che stabilisce i principi generali per l’istituzione del cielo unico europeo (‹regolamento
-quadro›)
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-Questo regolamento non si applica al Liechtenstein.
-n. 550/2004
-Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, sulla
-fornitura di servizi di navigazione aerea nel cielo unico europeo (‹regolamento sulla
-fornitura di servizi›)
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-
-306
-
-AELS. Conv.
-
-0.632.31
-
-a)
-
-Negli articoli 3 paragrafo 2, 7 paragrafi 1 e 6, 8 paragrafo 1 e 10 paragrafo 1,
-l’espressione ‹e gli Stati membri dell’AELS› è inserita dopo il termine ‹Comunità›.
-
-b)
-
-Per quanto concerne l’Islanda, l’ultimo periodo dell’articolo 14 si intende
-modificato come segue:
-‹Questo sistema è compatibile con l’articolo 15 della Convenzione
-internazionale per l’aviazione civile di Chicago128 del 1944 relativa
-all’aviazione civile internazionale e con il sistema di tasse di Eurocontrol relativo alle tasse di rotta o agli accordi di finanziamento congiunto amministrati dall’ICAO per la regione nord-atlantica.›
-
-c)
-
-Per quanto riguarda l’Islanda, l’espressione seguente è aggiunta alla fine del
-primo periodo dell’articolo 15 paragrafo 2 lettera b:
-
-d)
-
-Questo regolamento non si applica al Liechtenstein.
-
-‹o la regione nord-atlantica.›
-n. 551/2004
-Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004,
-sull’organizzazione e l’uso dello spazio aereo nel cielo unico europeo (‹regolamento
-sullo spazio aereo›).
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-Questo regolamento non si applica al Liechtenstein.
-n. 552/2004
-Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, relativo
-all’interoperabilità della rete europea di gestione del traffico aereo (‹regolamento
-sull’interoperabilità›).
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-a)
-
-Negli articoli 5 paragrafi 2 e 7, paragrafo 4, come pure al secondo e
-all’ultimo trattino della sezione 3 dell’allegato III, l’espressione ‹e gli Stati
-membri dell’AELS› è inserita dopo il termine ‹Comunità›.
-
-b)
-
-Questo regolamento non si applica al Liechtenstein.
-
-n. 2096/2005
-Regolamento della Commissione, del 20 dicembre 2005, che stabilisce requisiti
-comuni per la fornitura di servizi di navigazione aerea.
-n. 2150/2005
-Regolamento n. 2150/2005 della Commissione, del 23 dicembre 2005, recante
-norme comuni per l’uso flessibile dello spazio aereo.
-
-128
-
-RS 0.748.0
-
-307
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-6. Altri
+4. Altri
 n. 90/314
 Direttiva del Consiglio, del 13 giugno 1990, concernente i viaggi, le vacanze ed i
 circuiti tutto compreso
@@ -16950,18 +16659,12 @@ circuiti tutto compreso
 n. 93/13
 Direttiva del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori
 (Art. 1–11)
-n. 261/2004
-Regolamento del Parlamento europeo e del Consiglio, dell’11 febbraio 2004 che
-istituisce regole comuni in materia di compensazione ed assistenza ai passeggeri in
-caso di negato imbarco, di cancellazione del volo o di ritardo prolungato e che
-abroga il regolamento (CEE) n. 295/91. (Art. 1–18)»
 
-308
+302
+
+AELS - Convenzione
 
 0.632.31
-
-AELS. Conv.
-
 Allegato R
 
 Appalti pubblici
@@ -16994,9 +16697,9 @@ servizio al pubblico nel campo della produzione, del trasporto o della
 distribuzione di gas o di calore o l’approvvigionamento di queste reti in
 gas o calore,
 (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione
-di petrolio, gas, carbone o altri combustibili solidi129;
+di petrolio, gas, carbone o altri combustibili solidi128;
 
-129
+128
 
 In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un
 servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che
@@ -17011,13 +16714,13 @@ sanciva che la Norvegia ha correttamente trasposto la Direttiva 94/22/CE del
 Parlamento europeo e del Consiglio del 30 mag. 1994, una condizione indispensabile per
 la concessione di una simile esenzione.
 
-309
+303
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP130, beneficiano di diritti esclusivi o speciali loro
+(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP129, beneficiano di diritti esclusivi o speciali loro
 attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
 uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate
 ai punti da (i) a (v) qui di seguito:
@@ -17059,17 +16762,17 @@ Servizi
 Per quanto concerne i servizi, compresi quelli di costruzione, il presente allegato si
 applica a quelli enumerati alle appendici 10 e 11 del presente allegato.
 
-130
+129
 
-310
+304
 
 RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
 
-0.632.31
-
-AELS. Conv.
+AELS - Convenzione
 
 Art. 5
+
+0.632.31
 
 Valori soglia
 
@@ -17097,7 +16800,7 @@ Per quanto riguarda le procedure e le pratiche di aggiudicazione degli appalti a
 sotto dei valori soglia fissati nell’articolo 5, gli Stati membri s’impegnano a incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi di altri
 Stati membri conformemente alle disposizioni dell’articolo 37 paragrafo 2 della
 Convenzione. Tale disposizione non pregiudica i provvedimenti resi necessari dallo
-sviluppo del mercato interno svizzero131 o altri provvedimenti notificati dagli Stati
+sviluppo del mercato interno svizzero130 o altri provvedimenti notificati dagli Stati
 membri e che figurano nell’appendice 12 del presente allegato.
 Art. 8
 
@@ -17112,14 +16815,14 @@ Gli Stati membri assicurano che le procedure di aggiudicazione e di contestazion
 siano non discriminatorie e trasparenti. Le procedure di aggiudicazione e di contestazione specificate nell’appendice 14 sono applicabili agli enti previsti dal presente
 allegato.
 
-131
+130
 
 Questa esenzione interessa unicamente le procedure di contestazione previste dalla legge
 federale del 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di
 sotto dei valori soglia (RS 943.02). La legge tratta dello sviluppo del mercato interno
 svizzero tenendo conto della struttura federale della Svizzera.
 
-311
+305
 
 0.632.31
 Art. 10
@@ -17141,11 +16844,11 @@ allegato.
 allegato e delle appendici.
 3. Il Consiglio può modificare l’articolo 5 e le appendici del presente allegato.
 
-312
+306
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato R – Appendice 1
 
@@ -17164,7 +16867,7 @@ Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti opera
 conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
 Ad esempio: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-313
+307
 
 0.632.31
 
@@ -17189,28 +16892,26 @@ jf. kap. V (LOV 1917-12-14 16, kap. 1), oppure
 Vassdragsreguleringsloven (LOV 1917-12-14 17) oppure Energiloven (LOV 199006-29 50).
 Svizzera
 Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il
-diritto di esproprio a norma della legge federale del 24 giugno 1902132 concernente
+diritto di esproprio a norma della legge federale del 24 giugno 1902131 concernente
 gli impianti elettrici a corrente forte e a corrente debole.
 Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre
-1916133 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
-1959134 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
+1916132 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
+1959133 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
 Ad esempio: CKW, ATEL, EGL.
 
+131
 132
 133
-134
 
-314
+308
 
 RS 734.0
 RS 721.80
-[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 allegato n. 9, 1994 1933
-art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 allegato n. 4. RU 2004 4719
-allegato n. I 1]. Vedi ora LF del 21 mar. 2003 sull’energia nucleare(RS 732.0).
+RS 732.0
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato R – Appendice 3
 
@@ -17226,17 +16927,17 @@ Enti che trasportano o distribuiscono il calore secondo la Lov om produksjon, om
 (Energiloven).
 Svizzera
 Enti preposti al trasporto o alla distribuzione di gas in virtù di una concessione a
-norma dell’articolo 2 della legge federale del 4 ottobre 1963135 sugli impianti di
+norma dell’articolo 2 della legge federale del 4 ottobre 1963134 sugli impianti di
 trasporto in condotta di combustibili e carburanti liquidi o gassosi.
 Enti che si occupano di trasporto o di distribuzione del calore in virtù di una concessione cantonale.
 Ad esempio: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-135
+134
 
 RS 746.1
 
-315
+309
 
 0.632.31
 
@@ -17256,18 +16957,18 @@ undersøkelse etter og utvinning av petroleum i grunnen under norsk landomrade
 (LOV 1973-05-04 21).
 Svizzera
 Enti preposti alla prospezione e allo sfruttamento di giacimenti di petrolio o di gas in
-conformità del Concordato del 24 settembre 1955136 concernente la ricerca e lo
+conformità del Concordato del 24 settembre 1955135 concernente la ricerca e lo
 sfruttamento di giacimenti petroliferi tra i Cantoni di Zurigo, Svitto, Glarona, Zugo,
 Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
 Ad esempio : Seag AG.
 
-136
+135
 
-316
+310
 
 RS 931.1
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato R – Appendice 5
@@ -17283,7 +16984,7 @@ Norvegia
 Svizzera
 –
 
-317
+311
 
 0.632.31
 
@@ -17303,21 +17004,21 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 Svizzera
 Ferrovie federali svizzere (FFS)
 Enti ai sensi dell’articolo 1 capoverso 2 e dell’articolo 2 capoverso 1 della legge
-federale del 20 dicembre 1957137 sulle ferrovie, nella misura in cui gestiscano servizi
-di trasporto pubblico per ferrovia a scartamento normale e ridotto.138
+federale del 20 dicembre 1957136 sulle ferrovie, nella misura in cui gestiscano servizi
+di trasporto pubblico per ferrovia a scartamento normale e ridotto.137
 Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 
+136
 137
-138
 
-318
+312
 
 RS 742.101
 Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Allegato R – Appendice 7
 
@@ -17336,26 +17037,26 @@ av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11
 100) (Jernbaneloven).
 Svizzera
 Enti che gestiscono servizi di tramvia a norma dell’articolo 2 capoverso 1 della
-legge federale del 20 dicembre 1957139 sulle ferrovie.
+legge federale del 20 dicembre 1957138 sulle ferrovie.
 Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4 capoverso 1
-della legge federale del 29 marzo 1950140 sulle imprese filoviarie.
+della legge federale del 29 marzo 1950139 sulle imprese filoviarie.
 Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri
 secondo un orario in forza di una concessione a norma dell’articolo 4 della legge
-federale del 18 giugno 1993141 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995142
+federale del 18 giugno 1993140 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995141
 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale
 sulle ferrovie.
 
+138
 139
 140
 141
-142
 
 RS 742.101
 RS 744.21
 RS 744.10
 RS 742.101.1
 
-319
+313
 
 0.632.31
 
@@ -17373,16 +17074,16 @@ Enti attivi nel campo degli impianti aeroportuali secondo la Luftfartsloven (LOV
 1993-06-11 101).
 Svizzera
 Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 37
-capoverso 1 della legge federale del 21 dicembre 1948143 sulla navigazione aerea.
+capoverso 1 della legge federale del 21 dicembre 1948142 sulla navigazione aerea.
 Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-143
+142
 
-320
+314
 
 RS 748.0
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato R – Appendice 9
@@ -17400,7 +17101,7 @@ Enti secondo la Havneloven (LOV 1984-06-08 51).
 Svizzera
 –
 
-321
+315
 
 0.632.31
 
@@ -17419,7 +17120,7 @@ Servizi di manutenzione e riparazione
 
 6112, 6122, 633, 886
 
-Servizi di trasporto terrestre144, compresi quelli
+Servizi di trasporto terrestre143, compresi quelli
 effettuati con veicoli blindati e i servizi di corriere,
 ma esclusi i trasporti di posta
 
@@ -17438,7 +17139,7 @@ di trasporti per ferrovia) e per via aerea
 
 Servizi di telecomunicazione
 
-752145
+752144
 
 Servizi finanziari:
 
@@ -17450,7 +17151,7 @@ servizi assicurativi
 
 b)
 
-servizi bancari e d’investimento146
+servizi bancari e d’investimento145
 
 812, 814
 
@@ -17470,7 +17171,7 @@ Servizi di studio di mercato e di sondaggio
 Servizi di consulenza nel campo della gestione e
 servizi connessi
 
-865, 866147
+865, 866146
 
 867
 Servizi d’architettura; servizi d’ingegneria,
@@ -17479,23 +17180,23 @@ del paesaggio, servizi connessi di consultazione scientifica e tecnica; servizi 
 e di analisi tecnica
 Servizi pubblicitari
 
+143
 144
-145
 
 871
 
 Esclusi i servizi di trasporto per ferrovia.
 Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di telecomunicazione via satellite.
-146 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
+145 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
 trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle
 banche centrali.
-147 Esclusi i servizi d’arbitraggio e di conciliazione.
+146 Esclusi i servizi d’arbitraggio e di conciliazione.
 
-322
+316
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Oggetto
 
@@ -17514,16 +17215,16 @@ rifiuti: servizi di risanamento e servizi affini
 Gli impegni presi dagli Stati membri nel campo dei servizi in forza dell’allegato,
 compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati
 negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi148.
+dell’Accordo generale sugli scambi di servizi147.
 Il presente allegato non si applica:
 
+147
 148
-149
 
 1.
 
 agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3
-dell’AAP149 in base a un diritto esclusivo, di cui tale ente beneficia in forza
+dell’AAP148 in base a un diritto esclusivo, di cui tale ente beneficia in forza
 di disposizioni legislative, regolamentari o amministrative pubblicate;
 
 2.
@@ -17552,7 +17253,7 @@ appalti relativi alle fasce orarie per le trasmissioni.
 RS 0.632.20 All. 1B
 RS 0.632.231.422
 
-323
+317
 
 0.632.31
 
@@ -17601,15 +17302,15 @@ Altri servizi
 
 Gli impegni presi dagli Stati membri nell’ambito dei servizi di costruzione conformemente al presente allegato sono circoscritti agli impegni iniziali specificati negli
 elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi150 (GATS).
+dell’Accordo generale sugli scambi di servizi149 (GATS).
 
-150
+149
 
-324
+318
 
 RS 0.632.20 All. 1B
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato R – Appendice 12
@@ -17618,15 +17319,15 @@ Provvedimenti notificati dagli Stati membri
 Provvedimenti notificati dalla Svizzera:
 –
 
-151
+150
 
 I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e
 nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale
-sul mercato interno del 6 ottobre 1995151.
+sul mercato interno del 6 ottobre 1995150.
 
 RS 943.02
 
-325
+319
 
 0.632.31
 
@@ -17668,9 +17369,9 @@ attribuiscono per fini diversi dal perseguimento delle loro attività di cui all
 dell’allegato, ovvero per perseguire le proprie attività al di fuori di ciascuno Stato
 membro, non utilizzando la rete o l’area geografica di tale Stato membro.
 
-326
+320
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 
@@ -17704,7 +17405,7 @@ agli acquisti che esercitano un’attività ai sensi dell’articolo 2(a) dell�
 questi contratti hanno per oggetto il rifinanziamento secondo il modello «sale and
 lease back» di un appalto aggiudicato conformemente alle regole dell’allegato.
 
-327
+321
 
 0.632.31
 
@@ -17713,7 +17414,7 @@ Ordinamento tariffale AELS
 Allegato R – Appendice 14
 
 Procedure di aggiudicazione e di contestazione
-Le seguenti disposizioni dell’AAP152 sono applicabili all’allegato:
+Le seguenti disposizioni dell’AAP151 sono applicabili all’allegato:
 Articolo II
 
 Valutazione degli appalti
@@ -17787,13 +17488,13 @@ Articolo XXIV (6) (a & b)
 
 Disposizioni finali (Rettifiche o modifiche)
 
-152
+151
 
-328
+322
 
 RS 0.632.231.422
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato S
@@ -17801,18 +17502,18 @@ Allegato S
 Organi, comitati e altri organismi istituiti dal Consiglio
 (art. 43 par. 3 della Convenzione)
 Comitati
-1. Comitato degli esperti commerciali153
-2. Comitato degli esperti in materia di ostacoli tecnici agli scambi154
-3. Comitato degli esperti in materia di origine e dogana155
-4. Comitato dell’agricoltura e della pesca156
-5. Comitato economico157
-6. Comitato di sviluppo economico158
-7. Comitato di parlamentari159
-8. Comitato consultivo160
-9. Comitato del bilancio161
-10. Commissione di revisione dei conti162
-11. Comitato direttivo del Fondo AELS in favore del Portogallo163
-12. Comitato per le relazioni con i Paesi terzi164
+1. Comitato degli esperti commerciali152
+2. Comitato degli esperti in materia di ostacoli tecnici agli scambi153
+3. Comitato degli esperti in materia di origine e dogana154
+4. Comitato dell’agricoltura e della pesca155
+5. Comitato economico156
+6. Comitato di sviluppo economico157
+7. Comitato di parlamentari158
+8. Comitato consultivo159
+9. Comitato del bilancio160
+10. Commissione di revisione dei conti161
+11. Comitato direttivo del Fondo AELS in favore del Portogallo162
+12. Comitato per le relazioni con i Paesi terzi163
 13. Comitato in materia di sementi (allegato E)
 14. Comitato in materia di agricoltura biologica (allegato F)
 15. Comitato istituito nell’allegato I
@@ -17821,6 +17522,7 @@ Comitati
 18. Comitato in materia di trasporto aereo (allegato Q)
 19. Comitato in materia di appalti pubblici (allegato R)
 
+152
 153
 154
 155
@@ -17832,7 +17534,6 @@ Comitati
 161
 162
 163
-164
 
 Dec. del Consiglio n. 18/60, emendata dalle decisioni n. 9/47 e 11/84.
 Dec. del Consiglio n. 10/84, emendata dalle decisioni n. 8/88 e 4/94.
@@ -17849,28 +17550,28 @@ Consiglio n. 6/98.
 Dec. del Consiglio n. 4/76.
 Dec. del Consiglio n. 2/96.
 
-329
+323
 
 0.632.31
 
 Ordinamento tariffale AELS
 
 Gruppo di esperti
-1. Gruppo di esperti giuridici165
-2. Gruppo di esperti in materia di aiuti statali, concorrenza e misure antidumping166
-3. Gruppo di esperti in materia di compensazione dei prezzi167
-4. Gruppo di esperti in materia di appalti pubblici168
-5. Gruppo di esperti in materia di servizi, stabilimento e movimenti di capitali169
-6. Gruppo di esperti in materia di proprietà intellettuale170
+1. Gruppo di esperti giuridici164
+2. Gruppo di esperti in materia di aiuti statali, concorrenza e misure antidumping165
+3. Gruppo di esperti in materia di compensazione dei prezzi166
+4. Gruppo di esperti in materia di appalti pubblici167
+5. Gruppo di esperti in materia di servizi, stabilimento e movimenti di capitali168
+6. Gruppo di esperti in materia di proprietà intellettuale169
 
+164
 165
 166
 167
 168
 169
-170
 
-330
+324
 
 Dec. del Consiglio n. 6/87.
 Dec. del Consiglio n. 6/96. Nuova denominazione approvata dal Consiglio in
@@ -17881,10 +17582,9 @@ Dec. del Consiglio n. 6/96. Nuova denominazione approvata dal Consiglio in
 occasione della sua 6a sessione del 23 apr. 1998 (C/S 6/98)
 Dec. del Consiglio n. 6/96.
 
+AELS - Convenzione
+
 0.632.31
-
-AELS. Conv.
-
 Allegato T
 
 Arbitrato
@@ -17925,7 +17625,7 @@ formulare proposte orali.
 del tribunale arbitrale. Con l’accordo delle parti della controversia, è possibile prorogare questo termine di tre mesi.
 10. Le parti della controversia si assumono in misura uguale le spese del tribunale
 arbitrale, compresi gli onorari dei suoi membri. Gli onorari e le spese dovuti ai
-331
+325
 
 0.632.31
 
@@ -17977,9 +17677,9 @@ un effetto equivalente al pregiudizio subìto.
 3. Il tribunale arbitrale dirige la procedura conformemente al paragrafo 2 dell’articolo 1 del presente allegato. Il tribunale arbitrale pronuncia la sentenza entro sessanta giorni dalla data della richiesta di cui al paragrafo 2 o entro un altro termine
 pattuito dalle parti della controversia.
 
-332
+326
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Allegato U
@@ -17991,7 +17691,7 @@ dell’AELS del 21 giugno 2001, il Regno di Norvegia può esentare il territorio
 Svalbard dall’applicazione della Convenzione, eccetto nell’ambito degli scambi di
 merci.
 
-333
+327
 
 0.632.31
 
@@ -18029,7 +17729,7 @@ Allegato VI
 Allegato VII
 Allegato VIII
 
-334
+328
 
 Allegato Dbis della Convenzione – Elenco delle concessioni
 tariffali relative ai prodotti agricoli
@@ -18055,11 +17755,18 @@ Protocollo 3
 Appendice 3 Riconoscimento reciproco delle qualifiche
 professionali (diplomi, certificati e altri titoli)
 
-AELS. Conv.
-
-0.632.31
+AELS - Convenzione
 
 Annexe IX
+Allegato X
+Allegato XI
+Allegato XII
+Allegato XIII
+
+Allegato XIV
+Allegato XV
+
+0.632.31
 
 Allegato P della Convenzione – Riserve dell’Islanda relative agli
 investimenti e ai servizi
@@ -18107,15 +17814,7 @@ Appendice 7 Enti preposti agli acquisti nel campo dei trasporti
 urbani su rotaia, delle tramvie, delle filovie o delle
 linee d’autobus
 
-Allegato X
-Allegato XI
-Allegato XII
-Allegato XIII
-
-Allegato XIV
-Allegato XV
-
-335
+329
 
 0.632.31
 
@@ -18183,11 +17882,11 @@ della Norvegia e della Svizzera relativa al protocollo 1, appendice 2 dell’all
 I plenipotenziari degli Stati dell’AELS hanno infine preso atto dell’errata corrige
 allegata al presente Atto finale.
 
-336
+330
 
 0.632.31
 
-AELS. Conv.
+AELS - Convenzione
 
 Fatto a Vaduz, il 21 giugno 2001, in un solo esemplare in inglese, facente fede, che
 sarà depositato presso il Governo di Norvegia.
@@ -18225,7 +17924,7 @@ Entrata in vigore
 2002
 2002
 
-337
+331
 
 0.632.31
 
@@ -18235,23 +17934,23 @@ Dichiarazione comune
 
 Evoluzione del diritto
 Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo
-da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo171 e agli
-Accordi bilaterali del 21 giugno 1999172 tra la Confederazione Svizzera, da una
+da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo170 e agli
+Accordi bilaterali del 21 giugno 1999171 tra la Confederazione Svizzera, da una
 parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva
 dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo
 conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–
 CE.
 
+170
 171
-172
 
-338
+332
 
 FF 1992 IV 481
 RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
 0.946.526.81
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Dichiarazione comune
@@ -18267,7 +17966,7 @@ particolare le notifiche, le consultazioni e gli scambi di informazioni, allo sc
 facilitare un’applicazione efficace dell’articolo 18 (ex art. 15). Gli Stati membri
 concludono accordi di cooperazione qualora lo ritengano auspicabile.
 
-339
+333
 
 0.632.31
 
@@ -18282,9 +17981,9 @@ reciproco riconoscimento in materia di valutazione della conformità a condizion
 che le modalità previste agli articoli 53 e 59 della Convenzione (versione consolidata) e all’articolo 10 dell’allegato I non ostacolino il buon funzionamento della cooperazione in questo ambito, anche nei confronti della Comunità europea. Gli Stati
 membri riesaminano tali modalità se necessario.
 
-340
+334
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Dichiarazione comune
@@ -18294,17 +17993,17 @@ sul reciproco riconoscimento in materia di valutazione
 della conformità e dell’Accordo sul reciproco riconoscimento
 tra la Svizzera e la CE
 Gli Stati membri convengono che l’allegato deve essere applicato parallelamente
-all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità173.
+all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità172.
 Gli Stati membri si impegnano ad aggiornare le appendici dell’allegato I (versione
 consolidata) al più tardi un mese dopo l’entrata in vigore di quest’ultimo.
 Per evitare ogni dubbio gli Stati membri confermano che, ai sensi dell’allegato, i
 rapporti, i certificati, le autorizzazioni e i marchi di conformità rilasciati da organismi riconosciuti in virtù dell’ARR tra la Svizzera e la CE sono accettati.
 
-173
+172
 
 RS 0.946.526.81
 
-341
+335
 
 0.632.31
 
@@ -18326,9 +18025,9 @@ delle sperimentazioni cliniche nella Comunità europea, il reciproco riconoscime
 del controllo ufficiale di dette sperimentazioni dovrà essere esaminato dettagliatamente in un futuro prossimo e le modalità pratiche dovranno essere fissate in un
 capitolo distinto.
 
-342
+336
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Dichiarazione comune
@@ -18338,7 +18037,7 @@ Per quanto concerne gli articoli 8 paragrafi 2 e 3 e 26 dell’allegato P sui tr
 terrestri (versione consolidata), gli Stati membri dichiarano di riesaminare gli accordi conclusi in considerazione delle proprie esperienze e dei propri bisogni. La Svizzera trasmetterà regolarmente al Consiglio le statistiche e le informazioni riguardanti
 l’utilizzazione dei contingenti per i veicoli pesanti.
 
-343
+337
 
 0.632.31
 
@@ -18350,9 +18049,9 @@ Protezione degli investimenti in relazione con Stati terzi
 Gli Stati membri intendono convenire linee direttive comuni per proteggere gli
 investimenti dei loro rispettivi investitori in Stati terzi.
 
-344
+338
 
-AELS. Conv.
+AELS - Convenzione
 
 0.632.31
 Dichiarazione
@@ -18365,10 +18064,10 @@ disoccupazione, le disposizioni di cui ai paragrafi 1.2 e 1.3 del protocollo 1, 
 mercato del lavoro di Norvegia e Svizzera prima dell’entrata in vigore dell’Accordo
 di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001.
 
-345
+339
 
 0.632.31
 
-346
+340
 
 Ordinamento tariffale AELS
