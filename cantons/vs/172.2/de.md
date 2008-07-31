@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96083/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/96084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -25,40 +25,45 @@ auf Antrag des Staatsrates,
 beschliesst
 
 1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+Art. 14
 Anwendungsbereich
 1
-Das vorliegende Gesetz ordnet, unter Vorbehalt von Sonderbestimmungen,
-das Dienstverhältnis aller Beamten und Angestellten, die Inhaber einer im
-Ämterverzeichnis der kantonalen Verwaltung, der staatlichen Anstalten oder
-der Gerichtskanzleien, aufgeführten Funktion sind.
+Das vorliegende Gesetz regelt unter Vorbehalt von Sonderbestimmungen das
+Dienst- und Arbeitsverhältnis aller Beamten und Angestellten, die Inhaber
+einer im Ämterverzeichnis der kantonalen Verwaltung, der staatlichen Anstalten oder der Gerichtskanzleien aufgeführten Funktion sind.
 2
+Die Bestimmungen von Artikel 5 (Amtsdauer), Artikel 6 (Ernennung und
+Probezeit) sowie der Artikel 33 bis 35 (Auflösung und Erneuerung des
+Dienstverhältnisses) sind auf die Dienstchefs (öffentlichrechtliches Arbeitsverhältnis) nicht anwendbar. Es gelten diesbezüglich die einschlägigen Bestimmungen des Obligationenrechts.
+3
 Das vorliegende Gesetz findet überdies subsidiäre Anwendung auf das Korps
 der Kantonspolizei sowie auf das durch den Staatsrat ernannte Lehrpersonal.
 Die Gesetzgebung über das öffentliche Unterrichtswesen regelt das Statut des
 Lehrpersonals.
-Art. 2
+Art. 24
 Beamten- und Angestelltenqualifikation
 1
 Als Beamte gelten jene, die definitiv für die laufende Amtsperiode ernannt
 sind.
 2
-Als Angestellte gelten sämtliche Personen, die auf Probe ernannt sind.
+Als Angestellte mit öffentlichrechtlichem Arbeitsverhältnis gelten die
+Dienstchefs sowie sämtliche Personen, die auf Probe ernannt sind. Sie haben
+kein Beamtenstatut .
 3
 Angestellte und Hilfsangestellte des Staates, die nicht im Ämterverzeichnis
-der kantonalen Verwaltung aufgeführt sind sowie Lehrlinge, unterstehen den
+der kantonalen Verwaltung aufgeführt sind, sowie Lehrlinge unterstehen den
 Vorschriften des Bundesrechts, der kantonalen Arbeitsgesetzgebung und gegebenenfalls den im Kanton geltenden Gesamt- und Normalarbeitsverträgen.
-Im Anstellungsbeschluss können subsidiär die Bestimmungen des vorliegenden Gesetzes anwendbar erklärt werden.
+Im Anstellungsbeschluss können subsidiär die Bestimmungen des vorliegenden Gesetzes für anwendbar erklärt werden.
+
+172.2
+-2-
 
 2. Kapitel: Anstellung und Ernennung
 Art. 32
 Ernennungsinstanz
 1
 Der Staatsrat ist für die Ernennung der Beamten und Angestellten (im folgenden Beamte genannt) zuständig.
-
-172.2
--22
-
+2
 Der Staatsrat kann die Anstellung von Hilfskräften mit befristetem
 Dienstverhältnis an die Departemente, beziehungsweise die Dienststellen
 delegieren.
@@ -108,11 +113,12 @@ Der Beamte hat dem Staatsdienst seine volle Tätigkeit zu widmen.
 2
 Der Beamte ist zur persönlichen Dienstleistung verpflichtet. Er hat seine
 dienstlichen Obliegenheiten gewissenhaft und mit Sorgfalt zu erfüllen.
-3
-Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
 
 172.2
--3Art. 8
+-33
+
+Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
+Art. 8
 Pflichtenheft
 Jeder Beamte besitzt ein Pflichtenheft. Der Vorgesetzte ist verantwortlich,
 dass die dem Beamten übertragenen Aufgaben mit den Angaben im Pflichtenheft übereinstimmen und ausgeführt werden.
@@ -158,14 +164,14 @@ Für die Herausgabe amtlicher Akten ist die Ermächtigung des Staatsrates
 erforderlich. Vorbehalten bleiben abweichende Bestimmungen der Spezialgesetzgebung.
 3
 Die Pflicht zur Amtsverschwiegenheit gilt auch nach Auflösung des Dienstverhältnisses.
-4
+
+172.2
+-44
+
 Der Beamte darf sich vor Gericht über Wahrnehmungen, die er in Ausübung
 seines Amtes feststellt, nur mit Ermächtigung des Staatsrates äussern. Diese
 Ermächtigung ist auch nach Auflösung des Dienstverhältnisses erforderlich.
-
-172.2
--45
-
+5
 Stellt der Beamte eine möglicherweise strafbare Handlung fest, die von Amtes wegen verfolgt wird, erstattet er sofort dem zuständigen Richter und dem
 Staatsrat Anzeige.
 Art. 13
@@ -210,12 +216,12 @@ g) fristlose Entlassung, gegebenenfalls ohne Entschädigung.
 2
 Die Art der Disziplinarmassnahme richtet sich, unter Berücksichtigung des
 bisherigen Verhaltens des Beamten, nach der Schwere der Dienstpflichtverletzung.
-3
-Wenn es die Umstände erfordern, können verschiedene Disziplinarmassnahmen miteinander verbunden werden.
 
 172.2
--54
+-53
 
+Wenn es die Umstände erfordern, können verschiedene Disziplinarmassnahmen miteinander verbunden werden.
+4
 Im Falle einer fristlosen Entlassung bleiben die statutarischen Bestimmungen
 der Vorsorgekasse für das Personal des Staates Wallis vorbehalten.
 5
@@ -265,12 +271,12 @@ Im Falle eines hängigen Strafverfahrens beginnt die einjährige Verjährungsfri
 Art. 21
 Strafrechtliche Verantwortlichkeit
 Für die strafrechtliche Verantwortlichkeit des Beamten gelten die Bestimmungen der eidgenössischen Strafgesetzgebung und der kantonalen Strafprozessordnung.
-Art. 22
-Zivilrechtliche Verantwortlichkeit
-Für die zivilrechtlichen Ansprüche auf Schadenersatz findet das Gesetz über
 
 172.2
--6die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger
+-6Art. 22
+Zivilrechtliche Verantwortlichkeit
+Für die zivilrechtlichen Ansprüche auf Schadenersatz findet das Gesetz über
+die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger
 Anwendung.
 
 5. Kapitel: Rechte des Beamten
@@ -290,7 +296,7 @@ Anspruch auf Ferien
 Der Beamte hat alljährlich Anspruch auf bezahlte Ferien deren Dauer vom
 Grossen Rate festgelegt wird.
 
-c) Verschiedene Bestimmungen
+c) Verschiedene Besti mmungen
 Art. 25
 Dienstliche Unterredung
 Der Beamte hat das Recht, bei seinem Vorgesetzten jederzeit um eine dienstliche Unterredung nachzusuchen.
@@ -311,15 +317,15 @@ Art. 28
 Vereinsrecht
 Das Vereinsrecht des Beamten ist, unter Vorbehalt der öffentlichenrechtlichen Bestimmungen, gewährleistet.
 
+172.2
+-7-
+
 6. Kapitel: Vorsorgeeinrichtungen
 Art. 293
 Aufnahme in die Vorsorgekasse - Krankenkasse
 1
 Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist der Beamte gegen
-die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der Vorsorge-
-
-172.2
--7kasse für das Personal des Staates Wallis (VPSW) versichert.
+die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der Vorsorgekasse für das Personal des Staates Wallis (VPSW) versichert.
 2
 Aufgehoben
 3
@@ -359,25 +365,22 @@ sowie des provisorischen Dienstverhältnisses
 1
 Die Auflösung eines Dienstverhältnisses auf Probe kann von beiden Seiten
 nur auf Ende eines Monats, durch Voranzeige auf zwei Wochen, erfolgen.
-2
+
+172.2
+-82
+
 Die Auflösung eines provisorischen Dienstverhältnisses ist von beiden Seiten auf Ende eines Monats zulässig, unter Einhaltung einer Voranzeigefrist
 von zwei Monaten.
 Art. 35
 Erneuerung des Dienstverhältnisses nach Ablauf der Amtsdauer
 1
 Ohne anderslautenden Entscheid der Ernennungsbehörde wird das Dienstverhältnis des Beamten bei Ablauf der Amtsdauer für die nächste Amtsperiode stillschweigend erneuert.
-
-172.2
--8Auflösung des Dienstverhältnisses nach Ablauf der Amtsdauer
-Der Entscheid der Ernennungsbehörde, einen Beamten nicht wieder zu ernennen, ist diesem spätestens bis zum 30. Juni vor Ablauf der Amtsdauer zuzustellen.
+Auflösung des Dienstverhältnisses nach Ablauf der Amtsdauer
 2
-
+Der Entscheid der Ernennungsbehörde, einen Beamten nicht wieder zu ernennen, ist diesem spätestens bis zum 30. Juni vor Ablauf der Amtsdauer zuzustellen.
 Art. 36
-
 Auflösung des Dienstverhältnisses aus wichtigen Gründen
-
 1
-
 Der Staatsrat kann ein Dienstverhältnis aus wichtigen Gründen jederzeit
 fristlos auflösen.
 2
@@ -410,15 +413,13 @@ beitreten kann, Anspruch auf die Eröffnung eines Sparheftes, sofern er mindeste
 Vorbehalten bleiben die Bestimmungen der Vorsorgekasse über den fakultativen Beitritt.
 2
 Der Staatsrat erlässt die diesbezüglichen Ausführungsvorschriften.
-Art. 41
-
-Volksabstimmung
-
-Das vorliegende Gesetz ist von allgemeiner Tragweite und unterliegt der
-Volksabstimmung.
 
 172.2
--9Art. 42
+-9Art. 41
+Volksabstimmung
+Das vorliegende Gesetz ist von allgemeiner Tragweite und unterliegt der
+Volksabstimmung.
+Art. 42
 Inkrafttreten
 Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
 So angenommen in zweiter Lesung im Grossen Rat zu Sitten, den 11. Mai
@@ -437,6 +438,9 @@ Art. 3
 3
 Änderung vom 12. Oktober 2006: n.W.:
 Art. 29, 32
+4
+Änderung vom 14. Februar 2008: n.W.: Art. 1,
+2
 a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
 Publikation
@@ -455,6 +459,10 @@ GS/VS 2005, 45
 
 1.5.2005
 
-Abl. Nr. 43/2006
+GS/VS 2007, 54
 
 1.1.2007
+
+Abl. Nr. 10/2008
+
+1.8.2008

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96083/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/96084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -25,30 +25,35 @@ sur la proposition du Conseil d’Etat,
 décide :
 
 Chapitre 1: Dispositions générales
-Article premier Champ d’application
+Art. 14
+Champ d’application
 1
-La présente loi régit sous réserve des dispositions spéciales, le statut des
-fonctionnaires et employés titulaires de l’une des fonctions énumérées dans
+La présente loi régit sous réserve des dispositions spéciales le statut des fonctionnaires et employés titulaires de l’une des fonctions énumérées dans
 l’organigramme de l’administration cantonale, des établissements de l’Etat et
 du personnel administratif des tribunaux.
 2
-La présente loi est subsidiairement applicable au corps de la Police cantonale
+Les dispositions de l’article 5 (durée de la période administrative), de
+l’article 6 (nomination et temps d’essai) ainsi que des articles 33 à 35 (résiliation et renouvellements des rapports de service) ne sont pas applicables aux
+chefs de service (rapport de droit public). Sont applicables à cet égard les dispositions du code des obligations en la matière
+3
+La présente loi est subsidiairement applicable au corps de la police cantonale
 ainsi qu’aux enseignants nommés par le Conseil d’Etat. En outre, la législation scolaire règle le statut du corps enseignant.
-Art. 2
+Art. 24
 Définition de la qualité de fonctionnaire et d’employé
 1
 Est considérée comme fonctionnaire la personne qui est nommée définitivement pour la période administrative en cours.
 2
-Est considérée comme employé la personne qui est nommée à titre d’essai.
+Sont considérés comme employés, sous rapport de droit public, les chefs de
+service et la personne qui est nommée à titre d’essai. Ils ne disposent pas du
+statut de fonctionnaire.
 3
 Les employés et le personnel auxiliaire de l’Etat qui ne sont pas titulaires
 d’une fonction figurant dans l’organigramme de l’administration cantonale,
 ainsi que les apprentis, sont soumis aux dispositions du droit fédéral, à la législation cantonale sur le travail et, le cas échéant, aux contrats collectifs de
 travail et aux contrats types en vigueur dans le canton. Dans la décision
-d’engagement, les dispositions de la présente loi peuvent toutefois être déclarées subsidiairement applicables.
 
 172.2
--2-
+-2d’engagement, les dispositions de la présente loi peuvent tout efois être déclarées subsidiairement applicables.
 
 Chapitre 2 : Engagement et nomination
 Art. 32
@@ -98,12 +103,12 @@ Art. 7
 Devoirs de service
 1
 Le fonctionnaire consacre toute son activité au service de l’Etat.
-2
-Le fonctionnaire exécute lui-même le travail qui lui est confié. Il doit accomplir consciencieusement et avec zèle les obligations de sa charge.
 
 172.2
--33
+-32
 
+Le fonctionnaire exécute lui-même le travail qui lui est confié. Il doit accomplir consciencieusement et avec zèle les obligations de sa charge.
+3
 La participation à une cessation de travail constitue une violation des devoirs
 de service.
 Art. 8
@@ -118,7 +123,7 @@ de respecter la durée du travail fixée dans la décision d’engagement.
 Art. 10
 Occupation accessoire
 1
-Sont incompatibles avec l’activité du fonctionnaire :
+Sont incompatibles avec l’activité du fonctionnaire:
 a) l’exercice de toute industrie et l’exploitation de tout commerce;
 b) la participation à un conseil d’administration, à la direction d’une société à
 but lucratif à moins qu’il n’agisse sur mandat du Conseil d’Etat ou, avec
@@ -166,7 +171,7 @@ d’Etat.
 Art. 13
 Subvention de tiers
 1
-Toutes subventions ou participat ions aux traitements accordées par la Confédération ou des tiers restent acquises à l’Etat. Il en est de même des indemnités versées pour des travaux spéciaux et des émoluments encaissés par l’Etat.
+Toutes subventions ou participations aux traitements accordées par la Confédération ou des tiers restent acquises à l’Etat. Il en est de même des indemnités versées pour des travaux spéciaux et des émoluments encaissés par l’Etat.
 2
 Les inventions faites par le fonctionnaire dans l’exercice de ses fonctions
 appartiennent à l’Etat. Pour une invention ayant une réelle importance économique, le fonctionnaire a droit à une indemnité équitable fixée par le Conseil
@@ -193,7 +198,7 @@ sur la procédure disciplinaire.
 Art. 16
 Mesures disciplinaires – Autorité compétente
 1
-Sont applicables les mesures disciplinaires suivantes :
+Sont applicables les mesures disciplinaires suivantes:
 a) la réprimande écrite;
 b) l’amende jusqu’à 1000 francs;
 c) la mise au provisoire pour une durée maximale d’un an;
@@ -275,7 +280,9 @@ Chapitre 5:
 
 Droits du fonctionnaires a) Traitement
 
-Art. 231
+1
+
+Art. 23
 Droit au traitement
 1
 Le fonctionnaire a droit à un traitement
@@ -356,8 +363,8 @@ de ce délai.
 2
 Au cours d’une procédure disciplinaire, ni l’autorité de nomination ne le
 fonctionnaire ne peuvent mettre fin aux rapports de service.
-Art. 34 Fin des rapports de service en cas d’engagement à titre d’essai
-ou provisoire
+Art. 34 Fin des rapports de service en cas d’engagement à titre d’essai ou
+provisoire
 1
 La résiliation d’un engagement à titre d’essai ne peut intervenir de part et
 d’autre que pour la fin d’un mois moyennant un préavis de deux semaines.
@@ -421,7 +428,9 @@ Le président du Conseil d’Etat: P.-A. Bornet
 Les secrétaires: A. Burrin, P. Amherd
 
 172.2
--9Intitulé et modifications
+-9-
+
+Intitulé et modifications
 
 Publication
 
@@ -436,14 +445,18 @@ modification du 20 juin 1995: n.t.: art. 9, 23 al. 2
 modification du 15 décembre 2004: n.t.: art. 3
 3
 modification du 12 octobre 2006: n.t.: art. 29, 32
+4
+modification du 14 février 2008: n.t.: art. 1, 2
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 RO/VS 1984, 1
 RO/VS 1995, 34
 RO/VS 2005, 43
-BO No 43/2006
+RO/VS 2007, 54
+BO No 10/2008
 
 1.8.1984
 1.1.1996
 1.5.2005
 1.1.2007
+1.8.2008
