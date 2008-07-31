@@ -4,8 +4,8 @@ sr: "451.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1974_1974_1974"
 title: "Legge federale del 3 maggio 1991 che accorda un aiuto finanziario per la conservazione e la tutela dei paesaggi rurali tradizionali"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1974_1974_1974/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1974_1974_1974-20010801-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1974_1974_1974/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1974_1974_1974-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,13 @@ e la tutela dei paesaggi rurali tradizionali
 
 451.51
 
-del 3 maggio 1991 (Stato 11 aprile 2000)
+del 3 maggio 1991 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24sexies capoverso 3 della Costituzione federale1;2
 esaminata l’iniziativa parlamentare del 26 novembre 19903;
 visto il parere del Consiglio federale del 4 marzo 19914,
 decreta:
-
 Art. 1
 
 Principio
@@ -83,7 +82,6 @@ FF 1991 1186
 1
 
 451.51
-
 Art. 4
 
 Protezione della natura e del paesaggio
@@ -98,9 +96,9 @@ Concessione
 
 1 L’aiuto finanziario è concesso su domanda motivata.
 2 Se i costi computabili sono noti soltanto parzialmente al momento della decisione,
+
 l’aiuto finanziario è dapprima assegnato in linea di massima, secondo l’articolo 17
 capoverso 1 della legge del 5 ottobre 19905 sui sussidi.
-
 Art. 66
 Art. 7
 
@@ -108,16 +106,7 @@ Rapporto con altri sussidi
 
 L’aiuto finanziario previsto dal presente decreto può essere concesso in complemento di altri sussidi o indennità, a condizione che i relativi atti legislativi non lo
 escludano.
-Art. 8
-
-Procedura e rimedi giuridici
-
-1 La procedura applicabile e la protezione giuridica si fondano sulle disposizioni che
-
-disciplinano la giurisdizione amministrativa federale.
-2 Le decisioni concernenti la concessione o il rifiuto dell’aiuto finanziario possono
-
-essere impugnate con ricorso al Consiglio federale.
+Art. 87
 Art. 9
 
 Commissione
@@ -127,9 +116,11 @@ Commissione
 ziario sono prese da una commissione istituita dal Consiglio federale e composta da
 9 a 13 membri. La Confederazione, i Cantoni e le organizzazioni di protezione della
 natura, del paesaggio e del patrimonio culturale vi sono adeguatamente rappresentati.
-2 Il Consiglio federale nomina il presidente della Commissione. Per il resto la Commissione si costituisce da sé, istituisce la propria segreteria ed emana un regolamento
-di organizzazione, che sottostà all’approvazione del Dipartimento federale dell’interno.
+2 Il Consiglio federale nomina il presidente della Commissione. Per il resto la Com-
 
+missione si costituisce da sé, istituisce la propria segreteria ed emana un regolamento
+di organizzazione, che sottostà all’approvazione del Dipartimento federale
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni8.
 Art. 10
 
 Fondo
@@ -139,21 +130,27 @@ Fondo
 l’aiuto. Le Camere federali decidono mediante decreto federale semplice come debba
 essere alimentato.
 2 Il fondo può essere inoltre alimentato mediante elargizioni di terzi.
+3 Il fondo è gestito dalla Commissione.
 
 5
 6
+7
+8
 
 2
 
 RS 616.1
 Abrogato dal n. I della LF dell’8 ott. 1999 (RU 2000 935; FF 1999 818 837).
+Abgrogato dal n. II 22 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Aiuto finanziario per la conservazione e la tutela
 dei paesaggi rurali tradizionali
 
 451.51
 
-3 Il fondo è gestito dalla Commissione.
 4 Il saldo eventuale del fondo al termine della durata di validità del presente decreto
 
 sarà utilizzato per concedere aiuti finanziari o indennità conformemente alla finalità
@@ -166,9 +163,9 @@ Referendum e entrata in vigore
 2 Esso entra retroattivamente in vigore il 1° agosto 1991 con effetto sino al 31 luglio
 
 2001.
-3 La validità del presente decreto è prorogata sino al 31 luglio 2011.7
+3 La validità del presente decreto è prorogata sino al 31 luglio 2011.9
 
-7
+9
 
 Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2001 (RU 2000 935;
 FF 1999 818 837).
