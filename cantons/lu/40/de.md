@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54062/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/54065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10164"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ Gesetz
 vom 3. Juli 1972 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf § 68 bis der Staatsverfassung 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 2 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 1 , 2
 
 beschliesst:
 
@@ -93,8 +92,8 @@ und Klagen.
 
 a. der Regierungsrat, der Erziehungsrat und die untern Instanzen der kantonalen Verwaltung wie
 Departemente, Amtsstellen, Verwaltungen der unselbständigen Anstalten und Regierungsstatthalter;
-b. die Gemeindebehörden (Gemeinderäte, Bürgerräte, Kirchenräte unter Vorbehalt von § 10,
-Korporationsräte) und die andern Instanzen der Gemeindeverwaltungen;
+b. die Gemeindebehörden (Gemeinderäte, Kirchenräte unter Vorbehalt von § 10, Korporationsräte) und die
+andern Instanzen der Gemeindeverwaltungen; 4a
 c. die Verwaltungs- und Rechtspflegeinstanzen der vermögensfähigen Verwaltungseinheiten des Kantons
 und der Gemeinden;
 d. die Instanzen privatrechtlicher Organisationen, soweit sie in Erfüllung öffentlich-rechtlicher Aufgaben
@@ -2404,8 +2403,10 @@ Rechtssatz widersprechen.
 
 2 Ausgenommen von dieser Prüfung sind:
 
-a. die Staatsverfassung, die kantonalen Gesetze sowie die Dekrete, die dem Referendum unterstellt worden
-sind;
+a.
+
+die Kantonsverfassung, die kantonalen Gesetze und die Dekrete, 34a
+
 b. Erlasse der Landeskirchen und ihrer nachgeordneten Gemeinwesen, wenn der Streitgegenstand
 ausschliesslich das eigene Recht der Landeskirchen oder ihrer nachgeordneten Gemeinwesen betrifft.
 § 189
@@ -2413,8 +2414,10 @@ ausschliesslich das eigene Recht der Landeskirchen oder ihrer nachgeordneten Gem
 2. Antragsrecht
 
 Den Prüfungsantrag können stellen:
+a.
 
-a. jedermann, dessen schutzwürdige Interessen in absehbarer Zeit durch die Anwendung der angefochtenen
+jedermann, dessen schutzwürdige Interessen in absehbarer Zeit durch die Anwendung der angefochtenen
+
 Rechtssätze verletzt werden können;
 b. die obersten Verwaltungsbehörden der Gemeinwesen (§ 1), wenn der Vollzug des Erlasses zu ihrem
 Geschäftsbereich gehört oder schutzwürdige Interessen ihres Gemeinwesens beeinträchtigen könnte.
@@ -2818,10 +2821,11 @@ Der Präsident: Dr. Hans Frei
 Die Sekretäre: Peter Emmenegger, Kurt Stalder
 
 * G XVIII 193; Abkürzung VRG
-1 SRL Nr. 1
-2 GR 1972 179
+1GR 1972 179
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 3 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
 4 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+4a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 5 SRL Nr. 730
 6 Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163).
 7 SRL Nr. 620
@@ -2844,8 +2848,8 @@ Die Sekretäre: Peter Emmenegger, Kurt Stalder
 22 SR 173.110
 23 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 24 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
-25 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 
+25 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 25a Gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108), wurde Unterabsatz a aufgehoben und
 Unterabsatz b neu gefasst.
 26 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
@@ -2858,6 +2862,7 @@ Unterabsatz b neu gefasst.
 33 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 34 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G
 2001 1).
+34a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 266).
 35 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
 36 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 37 SR 281.1
@@ -2969,6 +2974,12 @@ prozessordnung, Änderung
 11. 9. 06
 Änderung
 19. 3. 07
+Änderung
+28. 4. 08
+Änderung
+28. 4. 08
+Änderung
+28. 4. 08
 
 K 2000 1205
 
@@ -3020,13 +3031,25 @@ geändert
 
 K 2006 2196
 K 2007 740
+K 2008 1145
+K 2008 1154
+K 2008 1187
 
 G 2006 316
 G 2007 108
+G 2008 256
+G 2008 266
+G 2008 294
 
 § 14
 § 142
+Ingress
+§ 188
+§6
 
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -3042,6 +3065,208 @@ geändert
 13.
 14.
 15.
+16.
+17.
+18.
+
+1
+
+eingefügt
+geändert
+
+Tabelle der Änderungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 (G XVIII
+193)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+14. 9. 76
+
+K 1976 1065
+
+G 1976 223
+
+§§ 71, 95
+
+geändert
+
+23. 11. 87
+
+K 1987 1863
+
+G 1988 93
+
+§ 34
+
+geändert
+
+3.
+
+Übertretungsstrafgesetz
+Ruhetags- und
+Ladenschlussgesetz
+Personalgesetz
+
+13. 9. 88
+
+K 1988 1257
+
+G 1988 163
+
+4.
+5.
+
+Sozialhilfegesetz
+Änderung
+
+24. 10. 89
+13. 3. 95
+
+K 1989 2004
+K 1995 769
+
+G 1990 225
+G 1995 169
+
+aufgehoben
+geändert
+geändert
+geändert
+
+6.
+
+Umwandlungs8. 5. 00
+gesetz
+EGZGB
+20. 11. 00
+Personalgesetz
+26. 6. 01
+Anwaltsgesetz
+4. 3. 02
+Wassernutzungs- 20. 1. 03
+und Wasserversorgungsgesetz
+Gemeindegesetz
+4. 5. 04
+Änderung
+2. 5. 05
+G über die Straf11. 9. 06
+prozessordnung, Änderung
+Änderung
+11. 9. 06
+Änderung
+19. 3. 07
+Änderung
+28. 4. 08
+Änderung
+28. 4. 08
+Änderung
+28. 4. 08
+
+K 2000 1205
+
+G 2000 305
+
+§§ 158, 159
+§§ 8, 10, 150
+§ 150
+§§ 112, 129, 138, 142,
+143, 148, 149
+§ 161a
+§1
+
+K 2000 2916
+K 2001 1707
+K 2002 567
+K 2003 177
+
+G 2001 1
+G 2002 305
+G 2002 129
+G 2003 163
+
+§ 183
+§§ 10, 78
+§§ 23, 204
+§ 150
+
+geändert
+geändert
+geändert
+geändert
+
+K 2004 1205
+K 2005 1104
+K 2006 2147
+
+G 2004 381
+G 2005 205
+G 2006 277
+
+§§ 1, 28
+§ 205a
+§ 211
+
+geändert
+eingefügt
+geändert
+
+K 2006 2196
+K 2007 740
+K 2008 1145
+K 2008 1154
+K 2008 1187
+
+G 2006 316
+G 2007 108
+G 2008 256
+G 2008 266
+G 2008 294
+
+§ 14
+§ 142
+Ingress
+§ 188
+§6
+
+geändert
+geändert
+geändert
+geändert
+geändert
+
+2.
+
+7.
+8.
+9.
+10.
+
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
 
 1
 
