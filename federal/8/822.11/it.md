@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Legge federale del 13 marzo 1964 sul lavoro nell'industria, nell'artigianato e nel commercio (Legge sul lavoro, LL)"
 short: "LL"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20080701-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e nel commercio
 822.11
 
 (Legge sul lavoro, LL1)
-del 13 marzo 1964 (Stato 1° luglio 2008)
+del 13 marzo 1964 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 26, 31bis capoverso 2, 34bis, 34ter, 36, 64, 64bis, 85, 103 e 114bis
@@ -296,9 +296,9 @@ Nuova espressione giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ag
 (RU 2000 1569 1580; FF 1998 978). Di detta modifica é stato tenuto conto in tutto il
 presente testo.
 Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
 Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569 1580; FF 1998 978).
 
@@ -351,7 +351,7 @@ procedura d’eliminazione delle divergenze in seno all’Amministrazione federa
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569 1580; FF 1998 978).
 Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
 Nuovo testo del secondo e terzo per. giusta il n. I 4 della LF del 21 dic. 2007 sulla
 soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal
 1° giu. 2008 (RU 2008 2265 2268; FF 2007 309).
@@ -418,7 +418,7 @@ Introdotto dal n. 16 I della LF del 18 giu. 1999 sul coordinamento e la semplifi
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
 Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569 1580; FF 1998 978).
 Abrogato dal n. I della LF del 20 mar. 1998 (RU 2000 1569; FF 1998 978).
@@ -642,8 +642,7 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 200
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569 1580; FF 1998 978).
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
-(RU 2000 1569 1580; FF 1998 978). Per i cpv. 2-4 vedi anche la disp. fin. alla fine del
-presente testo.
+(RU 2000 1569 1580; FF 1998 978).
 
 9
 
@@ -1804,8 +1803,8 @@ Lavoro nell’industria, artigianato e commercio – LF
 
 822.11
 
-6. Disposizioni penali95
-Art. 5996
+6. Disposizioni penali
+Art. 5995
 Responsabilità
 penale del datore
 di lavoro
@@ -1825,10 +1824,10 @@ c.
 
 protezione speciale dei giovani o delle donne, intenzionalmente o per negligenza.
 
-2 É applicabile l’articolo 6 della legge federale del 22 marzo 197497
+2 É applicabile l’articolo 6 della legge federale del 22 marzo 197496
 sul diritto penale amministrativo.
 
-Art. 6098
+Art. 6097
 Responsabilità
 penale
 del lavoratore
@@ -1839,13 +1838,13 @@ protezione della salute nel lavoro.
 2 Se mette seriamente in pericolo altre persone, é punibile anche la
 
 violazione per negligenza.
-Art. 6199
+Art. 61
 Pene
 
-1 Il datore di lavoro é punito con la detenzione fino a sei mesi o con la
+1 Il datore di lavoro è punito con una pena pecuniaria sino a 180
 
-multa.
-2 Il lavoratore é punito con l’arresto o la multa.
+aliquote giornaliere.98
+2 Il lavoratore è punito con la multa.99
 
 Art. 62
 Codice penale
@@ -1857,20 +1856,19 @@ penale
 
 95
 
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
 96
-Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
-97
 RS 313.0
+97
+Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20; RU 1982 1724 art. 1 cpv. 1).
 98
-Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 99
-Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 100 RS 311.0
 
 27
@@ -1880,16 +1878,8 @@ infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
 Tutela dei lavoratori
 
 VII. Modificazione di leggi federali
-Art. 63
-Legge federale
-sull’esecuzione
-e sul fallimento
-
-La legge federale dell’11 aprile 1889101 sulla esecuzione e sul fallimento é modificata come segue:
-Art. 219 cpv. 4 prima classe
-…
+Art. 63101
 Art. 64102
-
 Legge sulla
 partecipazione
 
@@ -1897,113 +1887,9 @@ La legge del 17 dicembre 1993103 sulla partecipazione é modificata
 come segue:
 Art. 10 lett. a
 …
-Art. 65
-
-Legge federale
-sull’assicurazione contro
-le malattie
-e gli infortuni
-
-La legge federale del 13 giugno 1911104 sull’assicurazione contro le
-malattie e gli infortuni é modificata come segue:
-1. Art. 60 cpv. 1 n. 2
-…
-2. Art. 60bis n. 3
-…
-3. Art. 65 cpv. 1, 1bis e 3
-…
-4. Art. 65ter
-…
-5. Art. 132
-…
-
-101
-102
-
-RS 281.1. Le modifiche sono inserite nella LF menzionata.
-Abrogato dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO
-(Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X). Nuovo testo giusta
-il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569 1580;
-FF 1998 978).
-103 RS 822.14. La modifica é inserita nella LF menzionata.
-104 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1971 1461 n. II art. 6 n. 2, 1977 2249
-ch. I 611, 1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091,
-1991 362 n. II 412, 1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]
-
-28
-
-Lavoro nell’industria, artigianato e commercio – LF
-
-822.11
-
+Art. 65104
 Art. 66105
-Art. 67
-Legge federale
-sull’ordinamento
-dei funzionari
-federali
-
-La legge federale del 30 giugno 1927106 sull’ordinamento dei funzionari federali é modificata come segue:
-Art. 62 cpv. 1 per. 1 e 2
-…
-Art. 68
-
-Legge federale
-sul lavoro
-a domicilio
-
-La legge federale del 12 dicembre 1940107 sul lavoro a domicilio é
-modificata come segue:
-1. Art. 3 cpv. 1
-…
-2. Art. 8 cpv. 5
-…
-3. Art. 10 cpv. 2
-abrogato
-4. Art. 11
-…
-5. Art. 12 cpv. 1
-…
-6. Art. 16 cpv. 2
-…
-7. Art. 20 cpv. 1 lett. c
-abrogata
-Art. 69
-
-Legge federale
-sulle condizioni
-d’impiego dei
-commessi
-viaggiatori
-
-La legge federale del 13 giugno 1941108 sulle condizioni d’impiego
-dei commessi viaggiatori é modificata come segue:
-…
-
-105
-106
-
-Abrogato dall’art. 28 cpv. 1 della L dell’8 ott. 1971 sulla durata del lavoro (RS 822.21).
-RS 172.221.10. L’ordinamento è abrogato, solo gli art. 6 cpv. 3, 14a e 36 cpv. 2 restano in
-vigore.
-107 [CS 8 223; RU 1951 1273 art. 14 cpv. 2, 1971 1461 disp. fin. e trans. tit. X art. 6 n. 4.
-RS 822.31 art. 21 n. 3]
-108 [CS 2 763. RU 1971 1461 disp. fin. e trans. tit. X art. 6 n. 5]
-
-29
-
-822.11
-
-Tutela dei lavoratori
-
-Art. 70
-Legge federale
-sulla
-organizzazione
-giudiziaria
-
-La legge federale del 16 dicembre 1943109 sull’organizzazione giudiziaria é modificata come segue:
-…
+Art. 67 a 70106
 
 VIII. Disposizioni finali e transitorie
 Art. 71
@@ -2017,10 +1903,40 @@ la legislazione federale sulla formazione professionale, sulla
 prevenzione degli infortuni e delle malattie professionali e sulla durata del lavoro e del riposo dei conducenti professionali di
 autoveicoli;
 
-b.110 le prescrizioni federali, cantonali e comunali sui rapporti di
+b.107 le prescrizioni federali, cantonali e comunali sui rapporti di
 lavoro di diritto pubblico; le prescrizioni in materia di protezione della salute e sulla durata del lavoro e del riposo possono tuttavia essere oggetto di deroghe solo nell’interesse dei
 lavoratori;
+101
+102
+
+103
+104
+105
+106
+107
+
+28
+
+Abrogato dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogato dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO
+(Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X). Nuovo testo giusta
+il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569 1580;
+FF 1998 978).
+RS 822.14. La modifica é inserita nella LF menzionata.
+Abrogato dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogato dall’art. 28 cpv. 1 della L dell’8 ott. 1971 sulla durata del lavoro (RS 822.21).
+Abrogati dal n. II 35 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 2005
+(RU 2002 2547; FF 2001 2837 5429).
+
+Lavoro nell’industria, artigianato e commercio – LF
+
 c.
+
+822.11
 
 le prescrizioni di polizia federali, cantonali e comunali, segnatamente quelle di polizia edile, del fuoco, sanitaria e delle
 acque, come anche quelle sul riposo domenicale e sull’orario
@@ -2036,54 +1952,31 @@ di leggi federali
 ti leggi federali:
 a.
 
-109
-
-la legge federale del 2 novembre 1898111 concernente la fabbricazione e la vendita dei fiammiferi;
-
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
-n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
-let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
-all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155
-all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2,
-2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3
-1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
-all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
-2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-110 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 2005
-(RU 2002 2547; FF 2001 2837 5429).
-111 [CS 8 113]
-
-30
-
-Lavoro nell’industria, artigianato e commercio – LF
-
-822.11
+la legge federale del 2 novembre 1898108 concernente la fabbricazione e la vendita dei fiammiferi;
 
 b.
 
-la legge federale del 18 giugno 1914112 sul lavoro nelle fabbriche, riservato il capoverso 2, qui appresso;
+la legge federale del 18 giugno 1914109 sul lavoro nelle fabbriche, riservato il capoverso 2, qui appresso;
 
 c.
 
-la legge federale del 31 marzo 1922113 sull’impiego degli adolescenti e delle donne nelle arti e mestieri;
+la legge federale del 31 marzo 1922110 sull’impiego degli adolescenti e delle donne nelle arti e mestieri;
 
 d.
 
-la legge federale del 26 settembre 1931114 sul riposo settimanale;
+la legge federale del 26 settembre 1931111 sul riposo settimanale;
 
 e.
 
-la legge federale del 24 giugno 1938115 sull’età minima dei
+la legge federale del 24 giugno 1938112 sull’età minima dei
 lavoratori.
 
-2 Le seguenti disposizioni della legge federale del 18 giugno 1914116 sul
+2 Le seguenti disposizioni della legge federale del 18 giugno 1914113 sul
 lavoro nelle fabbriche rimangono applicabili alle aziende industriali:
 
 a.
 
-…117
+…114
 
 b.
 
@@ -2109,20 +2002,17 @@ capoverso 2, qui appresso.
 
 2 Le prescrizioni cantonali prevedenti vacanze più lunghe di quelle
 
-stabilite nell’articolo 341bis capoverso 1 del Codice delle obbligazioni118 rimangono in vigore come disposizioni di diritto civile nell’ambito del capoverso 2 del predetto articolo.
-3 Sono riservate le prescrizioni cantonali sulla visita medica dei gio-
+stabilite nell’articolo 341bis capoverso 1 del Codice delle obbliga-
 
-vani, nella misura in cui la Confederazione non usa della competenza
-conferitale nell’articolo 29 capoverso 4.
-4 …119
-
+108
+109
+110
+111
 112
 113
 114
-115
-116
-117
 
+[CS 8 113]
 RS 821.41
 [CS 8 200]
 [CS 8 121]
@@ -2130,16 +2020,19 @@ RS 821.41
 RS 821.41
 Abrogata dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO
 (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
-118 RS 220. All’art. 341bis cpv. 1 e 2, nel testo della presente L (RU 1966 57 art. 64),
-corrisponde ora l’art, 329a cpv. 1, nel testo del 16 dic. 1983.
-119 Abrogato dal n. II 408 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 
-31
+29
 
 822.11
 
 Tutela dei lavoratori
+
+zioni115 rimangono in vigore come disposizioni di diritto civile nell’ambito del capoverso 2 del predetto articolo.
+3 Sono riservate le prescrizioni cantonali sulla visita medica dei gio-
+
+vani, nella misura in cui la Confederazione non usa della competenza
+conferitale nell’articolo 29 capoverso 4.
+4 …116
 
 Art. 74
 Entrata in vigore
@@ -2151,24 +2044,19 @@ Esso può differire l’entrata in vigore di singole parti o disposizioni.
 
 disposizioni della legge, determina con l’entrata in vigore delle singole
 disposizioni se e in quale misura sono abrogate le leggi federali indicate nell’articolo 72 capoverso 1.
-Data dell’entrata in vigore: 1° febbraio 1966120
+Data dell’entrata in vigore: 1° febbraio 1966117
 
-Disposizione finale della modifica del 20 marzo 1998121
-L’articolo 17b cpv. 2–4 entra in vigore:
+Disposizione finale della modifica del 20 marzo 1998118
 
-120
-121
+115
 
-32
+RS 220. All’art. 341bis cpv. 1 e 2, nel testo della presente L (RU 1966 57 art. 64),
+corrisponde ora l’art, 329a cpv. 1, nel testo del 16 dic. 1983.
+116 Abrogato dal n. II 408 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+117 DCF del 14 gen. 1966 (RU 1966 84).
+118 RU 2000 1569. Abrogate dal n. II 35 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437
+3453; FF 2007 5575).
 
-1.
-
-per le donne che soggiacevano finora al divieto del lavoro notturno e che ora sono tenute a lavorare di notte: contemporaneamente alle altre disposizioni della presente legge;
-
-2.
-
-per gli altri lavoratori: tre anni dopo l’entrata in vigore delle
-altre disposizioni della presente legge.
-
-DCF del 14 gen. 1966 (RU 1966 84).
-RU 2000 1569 1580; FF 1998 978
+30
