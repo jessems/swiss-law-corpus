@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700
 
 (Legge sulla pianificazione del territorio, LPT)1
-del 22 giugno 1979 (Stato 1° gennaio 2008)
+del 22 giugno 1979 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22quater e 34sexies della Costituzione federale2;3
@@ -966,25 +966,20 @@ le autorizzazioni ai sensi degli articoli 24–24d e 37a.44
 Titolo sesto: Disposizioni finali
 Art. 35
 
-Termini per i piani direttori e d’utilizzazione
+Termini per i piani d’utilizzazione45
 
 1 I Cantoni provvedono affinché:
 
-a.
-
-i piani direttori siano al più tardi presenti cinque anni dopo l’entrata in vigore
-della legge;
-
+a.46 ...
 b.
 
 i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti
 otto anni dopo l’entrata in vigore della legge.
 
-2 Il Consiglio federale può eccezionalmente prorogare il termine per i piani direttori.
-3 I piani direttori e i piani d’utilizzazione cantonali vigenti al momento dell’entrata in
+2 ...47
+3 I piani d’utilizzazione vigenti al momento dell’entrata in vigore della presente
+legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.48
 
-vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che
-non saranno approvati dall’autorità competente.
 Art. 36
 
 Misure introduttive dei Cantoni
@@ -994,7 +989,7 @@ Misure introduttive dei Cantoni
 
 nali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire
 zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni
-fuori delle zone edificabili (art. 27a).45
+fuori delle zone edificabili (art. 27a).49
 3 In assenza di zone edificabili e salvo diversa disposizione del diritto cantonale, il
 
 comprensorio già largamente edificato vale quale zona edificabile provvisoria.
@@ -1008,24 +1003,40 @@ ficativi siano direttamente minacciati e ove entro un termine stabilito dal Cons
 federale non siano presi i provvedimenti necessari, il Consiglio federale può stabilire
 zone d’utilizzazione transitorie. Entro tali zone nulla può essere intrapreso che possa
 influire negativamente sulla pianificazione dell’utilizzazione.
-2 Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di
-utilizzazione transitorie.
-
 44
 45
+
+46
+47
+48
+
+49
 
 14
 
 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 (RU 2007 3637 3639; FF 2005 6303).
+Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
+Abgrogata dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abgrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 (RU 2007 3637 3639; FF 2005 6303).
 
 Pianificazione del territorio – LF
 
-Art. 37a46
-
 700
+
+2 Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di
+utilizzazione transitorie.
+
+Art. 37a50
 
 Edifici e impianti utilizzati a scopi commerciali, esterni alla zona
 edificabile e non conformi alla destinazione della zona
@@ -1033,17 +1044,7 @@ edificabile e non conformi alla destinazione della zona
 Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamenti di
 destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prima del
 1° gennaio 1980 o non più conformi alla destinazione della zona in seguito a modifica dei piani d’utilizzazione.
-Art. 38
-
-Modificazione della legge federale contro l’inquinamento delle
-acque
-
-La legge federale dell’8 ottobre 197147 contro l’inquinamento delle acque
-è modificata come segue:
-Art. 19
-...
-Art. 20
-...
+Art. 3851
 Art. 39
 
 Referendum e entrata in vigore
@@ -1051,16 +1052,16 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198048
+Data dell’entrata in vigore: 1° gennaio 198052
 
-46
-47
-48
+50
+51
+52
 
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
 (RU 2000 2042 2046; FF 1996 III 457).
-[RU 1972 1120, 1980 1796, 1982 1961, 1984 1122 art. 66 n. 3, 1985 660 n. I 51,
-1991 362 n. II 402 857 all. n. 19, 1992 288 all. n. 32. RU 1992 1860 art. 74]
+Abgrogato dal n. II 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 14 nov. 1979 (RU 1979 1582).
 
 15

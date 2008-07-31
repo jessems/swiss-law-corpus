@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700
 
 (Loi sur l’aménagement du territoire, LAT)1
-du 22 juin 1979 (Etat le 1er janvier 2008)
+du 22 juin 1979 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22quater et 34sexies de la constitution2,3
@@ -1011,6 +1011,13 @@ de la procédure fédérale.
 2 Les cantons et les communes ont qualité pour recourir contre les décisions prises
 par l’autorité cantonale de dernière instance et portant sur:
 
+41
+42
+43
+44
+
+14
+
 a.
 
 des indemnisations résultant de restrictions apportées au droit de propriété
@@ -1025,28 +1032,6 @@ c.
 
 des autorisations visées aux art. 24 à 24d et 37a.44
 
-Titre 6
-
-Dispositions finales
-
-Art. 35
-
-Délai pour l’établissement des plans directeurs
-et des plans d’affectation
-
-1 Les cantons veillent à ce que:
-
-a.
-
-41
-42
-43
-44
-
-14
-
-les plans directeurs soient établis au plus tard dans un délai de cinq ans à
-compter de l’entrée en vigueur de la présente loi;
 Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
@@ -1060,20 +1045,30 @@ Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er s
 
 Loi fédérale
 
+Titre 6
+
+Dispositions finales
+
+Art. 35
+
+Délai pour l’établissement des plans d’affectation45
+
+1 Les cantons veillent à ce que:
+
+a.
+
+...46
+
 b.
 
 les plans d’affectation soient établis à temps, mais au plus tard dans un délai
 de huit ans à compter de l’entrée en vigueur de la présente loi.
 
-2 Le
+2 ... 47
+3 Les plans d’affectation en force au moment de l’entrée en vigueur de la présente loi
 
-Conseil fédéral peut exceptionnellement prolonger le délai imparti pour
-l’établissement des plans directeurs.
-
-3 Les plans directeurs et les plans d’affectation cantonaux en force au moment de
-
-l’entrée en vigueur de la présente loi conservent leur validité selon le droit cantonal
-jusqu’à l’approbation par l’autorité compétente des plans établis selon cette loi.
+conservent leur validité selon le droit cantonal jusqu’à l’approbation, par l’autorité
+compétente, des plans établis selon cette loi. 48
 Art. 36
 
 Mesures introductives cantonales
@@ -1082,7 +1077,7 @@ Mesures introductives cantonales
 2 Aussi longtemps que le droit cantonal n’a pas désigné d’autres autorités compéten-
 
 tes, les gouvernements cantonaux sont autorisés à prendre des mesures provisionnelles, en particulier à prévoir des zones réservées (art. 27), et à édicter des restrictions
-concernant les constructions hors de la zone à bâtir (art. 27a).45
+concernant les constructions hors de la zone à bâtir (art. 27a).49
 3 Tant que le plan d’affectation n’a pas délimité des zones à bâtir, est réputée zone à
 
 bâtir provisoire la partie de l’agglomération qui est déjà largement bâtie, sauf disposition contraire du droit cantonal.
@@ -1100,22 +1095,26 @@ d’un plan d’affectation.
 2 Dès qu’un plan d’affectation est établi, le Conseil fédéral supprime la zone
 d’affectation de caractère temporaire.
 
-Art. 37a46
-
-Constructions et installations à usage commercial sises hors zone
-à bâtir et non conformes à l’affectation de la zone
-
-Le Conseil fédéral définit les conditions auxquelles sont autorisés les changements
-d’affectation de constructions et d’installations à usage commercial qui ont été érigées avant le 1er janvier 1980 ou qui sont devenues contraires à l’affectation de la
-zone en raison d’une modification du plan d’affectation.
-
 45
-46
 
+46
+47
+48
+
+49
+
+Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+Abrogée par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
 Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3637 3639; FF 2005 6629).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
-(RO 2000 2042 2046; FF 1996 III 485).
 
 15
 
@@ -1123,15 +1122,15 @@ Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 
 
 Aménagement national, régional et local du territoire
 
-Art. 38
+Art. 37a50
 
-Modification de la loi sur la protection des eaux
+Constructions et installations à usage commercial sises hors zone
+à bâtir et non conformes à l’affectation de la zone
 
-La loi du 8 octobre 197147 sur la protection des eaux est modifiée comme il suit:
-Art. 19
-...
-Art. 20
-...
+Le Conseil fédéral définit les conditions auxquelles sont autorisés les changements
+d’affectation de constructions et d’installations à usage commercial qui ont été érigées avant le 1er janvier 1980 ou qui sont devenues contraires à l’affectation de la
+zone en raison d’une modification du plan d’affectation.
+Art. 3851
 Art. 39
 
 Référendum et entrée en vigueur
@@ -1139,15 +1138,16 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198048
+Date de l’entrée en vigueur: 1er janvier 198052
 
-47
-
-48
+50
+51
+52
 
 16
 
-[RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 ch. 3,
-1985 660 ch. I 51, 1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32.
-RO 1992 1860 art. 74]
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
+(RO 2000 2042 2046; FF 1996 III 485).
+Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 14 nov. 1979 (RO 1979 1582)

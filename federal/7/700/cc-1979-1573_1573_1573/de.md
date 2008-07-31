@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 700
 
 (Raumplanungsgesetz, RPG)1
-vom 22. Juni 1979 (Stand am 1. Januar 2008)
+vom 22. Juni 1979 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 34sexies der Bundesverfassung2,3
@@ -110,8 +110,7 @@ Siedlungen, Bauten und Anlagen sich in die Landschaft einordnen;
 
 c.
 
-See- und Flussufer freigehalten und öffentlicher Zugang und Begehung
-erleichtert werden;
+See- und Flussufer freigehalten und öffentlicher Zugang und Begehung erleichtert werden;
 
 d.
 
@@ -976,24 +975,23 @@ Bewilligungen im Sinne der Artikel 24–24d und 37a.44
 6. Titel: Schlussbestimmungen
 Art. 35
 
-Fristen für Richt- und Nutzungspläne
+Fristen für Nutzungspläne45
 
 1 Die Kantone sorgen dafür, dass
 
 a.
 
-die Richtpläne spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes vorliegen;
+...46
 
 b.
 
 die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre
 nach Inkrafttreten dieses Gesetzes vorliegen.
 
-2 Der Bundesrat kann die Frist für Richtpläne ausnahmsweise verlängern.
-3 Kantonale Richt- und Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig
+2 ...47
+3 Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach
 
-sind, bleiben nach kantonalem Recht in Kraft bis zur Genehmigung durch die
-zuständige Behörde.
+kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.48
 Art. 36
 
 Einführende Massnahmen der Kantone
@@ -1001,12 +999,15 @@ Einführende Massnahmen der Kantone
 1 Die Kantone erlassen die für die Anwendung dieses Gesetzes nötigen Vorschriften.
 2 Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantons-
 
-regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.45
+regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungs-
 
 42
 43
 44
 45
+46
+47
+48
 
 14
 
@@ -1016,13 +1017,20 @@ Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
 (AS 2007 3637 3639; BBl 2005 7097).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637 3639; BBl 2005 7097).
+Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 Raumplanung – BG
 
 700
 
+zonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.49
 3 Solange keine Bauzonen bestehen und das kantonale Recht nichts anderes vorsieht,
 
 gilt das weitgehend überbaute Gebiet als vorläufige Bauzone.
@@ -1040,7 +1048,7 @@ könnte.
 2 Sobald Nutzungspläne vorliegen, hebt der Bundesrat vorübergehende Nutzungs-
 
 zonen auf.
-Art. 37a46
+Art. 37a50
 
 Zonenfremde gewerbliche Bauten und Anlagen ausserhalb
 von Bauzonen
@@ -1048,15 +1056,7 @@ von Bauzonen
 Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich
 genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden
 sind.
-Art. 38
-
-Änderung des Gewässerschutzgesetzes
-
-Das Gewässerschutzgesetz vom 8. Oktober 197147 wird wie folgt geändert:
-Art. 19
-...
-Art. 20
-...
+Art. 3851
 Art. 39
 
 Referendum und Inkrafttreten
@@ -1064,18 +1064,19 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198048
+Datum des Inkrafttretens: 1. Januar 198052
 
-46
-47
+49
+50
+51
+52
 
-48
-
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637 3639; BBl 2005 7097).
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
 (AS 2000 2042 2046; BBl 1996 III 513).
-[AS 1972 950, 1980 1796, 1982 1961, 1984 1122 Art. 66 Ziff. 3, 1985 660 Ziff. I 51,
-1991 362 Ziff. II 402 857 Anhang Ziff. 19, 1992 288 Anhang Ziff. 32.
-AS 1992 1860 Art. 74]
+Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 14. Nov. 1979 (AS 1979 1582)
 
 15
