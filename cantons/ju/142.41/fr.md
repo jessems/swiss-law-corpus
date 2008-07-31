@@ -3,360 +3,244 @@ jurisdiction: "JU"
 number: "142.41"
 title: "Loi d'application des mesures de contrainte en matière de droit des étrangers"
 lang: "fr"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/45459/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/45462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8473"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-142.41
+Loi d'application des mesures de contrainte en matière de droit des étrangers
 
-Loi
-d'application des mesures de contrainte en matière de droit
-des étrangers
 du 20 mai 1998
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 13a et 14e de la loi fédérale du 26 mars 1931 sur le séjour et
-l'établissement des étrangers (LSEE)1),
-vu l'article 12b, alinéa 5, de la loi fédérale sur l'asile du 5 octobre 1979 (LA)2),
-vu le chiffre III, article premier, de la loi fédérale du 18 mars 1994 sur les
-mesures de contrainte en matière de droit des étrangers3),
+
+vu les articles 70 et 73 à 81 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)[^1],[^2]
+
+vu les articles 9 et 10 de la loi fédérale du 26 juin 1998 sur l'asile (LAsi)[^3],[^2]
+
 arrête :
 
-CHAPITRE PREMIER : Dispositions générales
-Champ
-d'application
+# CHAPITRE PREMIER : Dispositions générales
 
-Article premier 1 La présente loi désigne les autorités compétentes et règle
-la procédure applicable aux mesures de contrainte en matière de droit des
-étrangers.
-2
+###### Article premier Champ d'application
 
-Sont considérées comme mesures de contrainte en matière de droit des
-étrangers :
-a) la détention en phase préparatoire ou en vue du refoulement;
-b) la fouille de personnes et de locaux;
-c) l'assignation d'un lieu de séjour;
-d) l'interdiction de pénétrer dans une région déterminée.
-Procédure
+<sup>1</sup> La présente loi désigne les autorités compétentes et règle la procédure applicable aux mesures de contrainte en matière de droit des étrangers.
 
-Art. 2 1 La procédure est régie par le droit fédéral et la présente loi. Le Code
-de procédure administrative4) est applicable à titre subsidiaire.
+<sup>2</sup> Sont considérées comme mesures de contrainte en matière de droit des étrangers celles prévues par la législation fédérale, en particulier :
 
-Terminologie
+- a) la fouille de personnes et la perquisition de locaux;
+- b) la rétention;
+- c) l'assignation d'un lieu de résidence et l'interdiction de pénétrer dans une région déterminée;
+- d) la détention en phase préparatoire;
+- e) la détention en vue du renvoi ou de l'expulsion;
+- f) la détention en vue du renvoi ou de l'expulsion en cas de non-collaboration à l'obtention des documents de voyage;
+- g) la détention pour insoumission.[^4]
 
-2
+###### Art. 2 Procédure
 
-Proportionnalité,
-subsidiarité
+<sup>1</sup> La procédure est régie par le droit fédéral et la présente loi. Le Code de procédure administrative[^5] est applicable à titre subsidiaire.
 
-Art. 3 Les autorités compétentes pour prononcer ou faire exécuter des
-mesures de contrainte veillent au respect des principes de l'activité
-administrative, notamment à une application stricte du principe de
-proportionnalité et du principe de subsidiarité.
+*Terminologie*
 
-Les termes qui désignent des personnes s'appliquent indifféremment aux
-femmes et aux hommes.
+<sup>2</sup> Les termes qui désignent des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-1
+###### Art. 3 Proportionnalité, subsidiarité
 
-142.41
-Interprète
+Les autorités compétentes pour prononcer ou faire exécuter des mesures de contrainte veillent au respect des principes de l'activité administrative, notamment à une application stricte du principe de proportionnalité et du principe de subsidiarité.
 
-Art. 4 1 La personne en cause est informée rapidement dans une langue
-qu'elle comprend de toute décision prise en application de la présente loi.
-2
+###### Art. 3a[^6] Concours de la force publique
 
-Lors de son audition par le juge, un interprète est désigné en cas de besoin.
+Afin d'exécuter les décisions fondées sur la présente loi, l'autorité compétente peut requérir le concours de la force publique, dans le respect du principe de la proportionnalité.
 
-CHAPITRE II : La détention
+###### Art. 4 Interprète
 
-SECTION 1 : Principe et procédure
-Conditions
+<sup>1</sup> La personne en cause est informée rapidement dans une langue qu'elle comprend de toute décision prise en application de la présente loi.
 
-Défense d'office
+<sup>2</sup> Lors de son audition par le juge, un interprète est désigné en cas de besoin.
 
-Art. 5 1 Les conditions permettant la mise ou le maintien en détention sont
-énumérées de manière exhaustive par le droit fédéral.
-2
+CHAPITRE PREMIERBIS : Rétention[^7]
 
-Si ces conditions ne sont pas remplies, la détention ne peut être prononcée.
+###### Art. 4a[^6]
 
-3
+<sup>1</sup> Le Service de la population est l'autorité compétente pour ordonner la rétention au sens de l'article 73 de la loi fédérale sur les étrangers[^1].
 
-La personne est libérée dès que ces conditions ne sont plus remplies.
+<sup>2</sup> Le juge administratif est compétent pour statuer sur la requête prévue à l'article 73, alinéa 5, de la loi fédérale sur les étrangers[^1].
 
-Art. 6 1 En cas de besoin, l'autorité procure d'office un avocat à la personne
-en cause; pour le surplus sont applicables par analogie les dispositions du
-Code de procédure pénale5).
-2
+<sup>3</sup> La décision du juge administratif est sujette à recours conformément à l'article 14.
 
-Un défenseur d'office est notamment désigné à la personne en cause
-lorsque :
-a) elle est impliquée dans une procédure de prolongation de la détention, ou
-lorsque la détention a duré plus de trois mois;
-b) sa situation présente des difficultés particulières en fait ou en droit;
-c) elle n'est pas en mesure d'assurer sa propre défense en raison de son
-inexpérience, de son état de santé ou pour d'autres motifs pertinents.
-Assistance
+# CHAPITRE II : La détention
 
-Art. 7 La personne en cause peut se faire assister par un représentant d'une
-oeuvre d'entraide.
+## SECTION 1 : Principe et procédure
 
-Décision de
-détention
+###### Art. 5 Conditions
 
-Art. 8 1 La Section de l'état civil et des habitants est l'autorité compétente
-pour ordonner la détention en phase préparatoire (art. 13a LSEE) ou la
-détention en vue du refoulement (art. 13b LSEE).
-2
+<sup>1</sup> Les conditions permettant la mise ou le maintien en détention sont énumérées de manière exhaustive par le droit fédéral.
 
-La détention n'est ordonnée que s'il n'existe pas d'autres moyens permettant
-d'assurer l'exécution du renvoi ou de l'expulsion.
-3
+<sup>2</sup> Si ces conditions ne sont pas remplies, la détention ne peut être prononcée.
 
-La Section de l'état civil et des habitants communique immédiatement au
-juge administratif toute décision de mise ou de maintien en détention.
+<sup>3</sup> La personne est libérée dès que ces conditions ne sont plus remplies.
 
-2
+###### Art. 6 Défense d'office
 
-142.41
-Contrôle
-judiciaire
+<sup>1</sup> En cas de besoin, l'autorité procure d'office un avocat à la personne en cause; pour le surplus sont applicables par analogie les dispositions du Code de procédure pénale[^8].
 
-Art. 9 1 Le juge administratif contrôle notamment la légalité et l'adéquation de
-la détention et les conditions de celle-ci.
-2
-
-Avant de rendre sa décision, le juge administratif procède à l'audition de la
-personne en cause et d'un représentant de la Section de l'état civil et des
-habitants.
-Procédure
-
-Art. 10 1 Le juge administratif entend la personne en cause dans les 24
-heures au plus tard dès le début de sa détention (art. 13c, al. 2, LSEE).
-2
-
-Ce délai est suspendu les dimanches et jours fériés; la personne en cause
-doit cependant être entendue au plus tard 96 heures après le début de la
-détention.
-3
-
-Le jugement est communiqué, en outre, par écrit à la personne en cause, au
-plus tard dans les 5 jours dès son prononcé oral.
-Prolongation de
-la détention
-
-Art. 11 1 S'il se justifie de prolonger au-delà de trois mois la détention en vue
-du refoulement (art. 13b LSEE), la Section de l'état civil et des habitants
-demande l'accord du juge administratif. La requête doit lui parvenir au plus
-tard 96 heures avant l'expiration du délai de trois mois.
-2
-
-Le juge administratif rend sa décision au plus tard dans les 96 heures après
-avoir procédé à l'audition de la personne en cause et d'un représentant de la
-Section de l'état civil et des habitants.
-Levée de
-détention
-
-Art. 12 1 L'étranger en détention peut déposer une demande de levée de
-détention aux conditions de l'article 13c de la loi fédérale sur le séjour et
-l'établissement des étrangers. Le juge administratif se prononce dans un délai
-de 8 jours ouvrables.
-2
-
-En cours de détention, la Section de l'état civil et des habitants peut
-examiner d'office et en tout temps si les conditions permettant la mise ou le
-maintien en détention sont toujours remplies.
-Compétence
-territoriale
-
-Art. 13 1 Le juge administratif du lieu de détention est l'autorité judiciaire
-compétente au sens des articles 13b et 13c de la loi fédérale sur le séjour et
-l'établissement des étrangers.
-2
-
-Si le lieu de détention est à l'extérieur du Canton, le juge compétent est le
-juge administratif du district dans lequel résidait l'étranger avant sa mise en
-détention.
-
-3
-
-142.41
-
-Autorité de
-recours
-
-Art. 14 1 La décision du juge administratif peut faire l'objet d'un recours à la
-Cour administrative dans les 10 jours dès la notification du jugement écrit.
-2
-
-Le recours n'a pas d'effet suspensif.
-
-SECTION 2 : Modalités d'exécution
-Principes
+<sup>2</sup> Un défenseur d'office est notamment désigné à la personne en cause lorsque :
 
-Art. 15 1 Le détenu a droit au respect et à la protection de sa dignité, de son
-intégrité physique et psychique, de sa sphère privée et de ses convictions
-religieuses.
-2
-
-Il a le droit de recevoir des visites et d'entretenir des relations avec le monde
-extérieur.
-3
-
-Dans la mesure du possible, le détenu doit pouvoir s'occuper de manière
-appropriée; il a droit à une promenade quotidienne à l'air libre.
-4
-
-Le Gouvernement règle par voie d'ordonnance les modalités de détail de
-l'exécution.
-Lieu de détention
-
-Art. 16 1 La détention a lieu dans des locaux adéquats.
-2
+- a) elle est impliquée dans une procédure de prolongation de la détention, ou lorsque la détention a duré plus de trois mois;
+- b) sa situation présente des difficultés particulières en fait ou en droit;
+- c) elle n'est pas en mesure d'assurer sa propre défense en raison de son inexpérience, de son état de santé ou pour d'autres motifs pertinents.
 
-A défaut d'établissements spécialisés dans le Canton, la détention a lieu
-dans une prison de district pour autant que celle-ci n'héberge aucun détenu.
-Cette détention ne peut toutefois durer plus d'une semaine. Au-delà de cette
-durée, le détenu est placé dans un établissement approprié hors du Canton, à
-défaut de quoi il sera libéré.
-3
+###### Art. 7 Assistance
 
-Les détenus se montrant particulièrement dangereux peuvent être
-incarcérés.
-Information du
-détenu
+La personne en cause peut se faire assister par un représentant d'une œuvre d'entraide.
 
-Art. 17 1 A son arrivée dans l'établissement, le détenu est informé dans une
-langue qu'il comprend sur les conditions de sa détention, le règlement de
-l'établissement spécifique aux mesures de contrainte et les droits dont il est
-titulaire ou les devoirs qui lui sont imposés.
-2
+###### Art. 8 Décision de détention
 
-Il lui est également indiqué qu'il a le droit de demander que l'on prévienne
-une personne ou une institution de son choix se trouvant en Suisse (art. 13d,
-al. 1, LSEE).
+<sup>1</sup> Le Service de la population est l'autorité compétente pour ordonner la mise en détention au sens des articles 75 à 78 de la loi fédérale sur les étrangers[^1].[^4]
 
-4
+<sup>2</sup> La détention n'est ordonnée que s'il n'existe pas d'autres moyens permettant d'assurer l'exécution du renvoi ou de l'expulsion.
 
-142.41
+<sup>3</sup> Le Service de la population communique dans les 24 heures au juge administratif toute décision de mise ou de maintien en détention.[^4]
 
-Exécution
+###### Art. 9 Contrôle judiciaire
 
-Art. 18 La Section de l'état civil et des habitants procède à l'exécution des
-décisions de détention, au besoin avec le concours de la police cantonale.
-CHAPITRE III : La fouille de personnes et la perquisition de locaux
+<sup>1</sup> Le juge administratif contrôle notamment la légalité et l'adéquation de la détention et les conditions de celle-ci.
 
-Autorités
-compétentes
-pour les
-décisions
-a) de fouille
+<sup>2</sup> Avant de rendre sa décision, le juge administratif procède à l'audition de la personne en cause et d'un représentant du Service de la population[^9].
 
-Art. 19 1 La Section de l'état civil et des habitants est l'autorité compétente
-pour soumettre à la fouille un étranger et ses biens, aux conditions de l'article
-14, alinéa 3, de la loi fédérale sur le séjour et l'établissement des étrangers.
-2
+###### Art. 10 Procédure
 
-Si le requérant d'asile est hébergé dans un centre d'enregistrement ou dans
-un logement collectif, le directeur du centre, le responsable du logement
-collectif ou la Section de l'état civil et des habitants peut décider la fouille de
-sa personne ou de ses biens, aux conditions de l'article 12b, alinéa 5, de la loi
-fédérale sur l'asile.
-b) de perquisition 3
+<sup>1</sup> Le juge administratif entend la personne en cause et examine la légalité et l'adéquation de la détention au plus tard dans les 96 heures qui suivent le début de celle-ci (art. 80 LEtr).[^4]
 
-Le juge administratif du lieu de situation est l'autorité compétente pour
-ordonner la perquisition aux conditions de l'article 14, alinéa 4, de la loi
-fédérale sur le séjour et l'établissement des étrangers.
+<sup>2</sup> Ce délai n'est pas suspendu les dimanches et les jours fériés.[^4]
 
-Ordonnance
+<sup>3</sup> Le jugement est communiqué, en outre, par écrit à la personne en cause, au plus tard dans les 5 jours dès son prononcé oral.
 
-Art. 20 1 L'ordonnance de fouille ou de perquisition est communiquée par
-écrit à l'intéressé par la police cantonale.
-2
+###### Art. 11 Prolongation de la détention
 
-Elle n'est pas sujette à opposition mais à recours à la Cour administrative.
-Le délai de recours est de 10 jours.
-3
+<sup>1</sup> S'il se justifie de prolonger la détention conformément à la législation fédérale, le Service de la population demande l'accord du juge administratif. La requête doit lui parvenir au plus tard 96 heures avant l'expiration de la période de détention.[^4]
 
-Exécution
+<sup>2</sup> Le juge administratif rend sa décision au plus tard dans les 96 heures après avoir procédé à l'audition de la personne en cause et d'un représentant du Service de la population.
 
-Le recours n'a pas d'effet suspensif.
+###### Art. 12 Levée de détention
 
-Art. 21 La police cantonale est seule habilitée à procéder à des fouilles de
-personnes ou à des perquisitions de locaux ordonnées par les autorités
-mentionnées à l'article 19.
-2
+<sup>1</sup> L'étranger en détention peut déposer une demande de levée de détention aux conditions de l'article 80, alinéa 5, de la loi fédérale sur les étrangers[^1]. Le juge administratif se prononce dans un délai de 8 jours ouvrables.[^4]
 
-La fouille ne peut être effectuée que par une personne de même sexe.
+<sup>2</sup> En cours de détention, le Service de la population peut examiner d'office et en tout temps si les conditions permettant la mise ou le maintien en détention sont toujours remplies.
 
-CHAPITRE IV : L'assignation d'un lieu de séjour et l'interdiction de
-pénétrer dans une région déterminée
-Compétence
+###### Art. 13[^10]
 
-Art. 22 1 La Section de l'état civil et des habitants est l'autorité compétente
-pour enjoindre à un étranger de ne pas quitter le territoire qui lui est assigné
-ou de ne pas pénétrer dans une région déterminée aux conditions de l'article
-13e de la loi fédérale sur le séjour et l'établissement des étrangers.
+###### Art. 14 Autorité de recours
 
-5
+<sup>1</sup> La décision du juge administratif peut faire l'objet d'un recours auprès du président de la Cour administrative dans les 10 jours dès la notification du jugement écrit.[^4]
 
-142.41
-2
+<sup>2</sup> Le recours n'a pas d'effet suspensif.
 
-La personne en cause peut demander à la Section de l'état civil et des
-habitants de procéder à un réexamen de sa décision.
-Opposition,
-recours
+## SECTION 2 : Modalités d'exécution
 
-Art. 23 1 La décision de la Section de l'état civil et des habitants est sujette à
-recours à la Cour administrative sans opposition préalable.
-2
+###### Art. 15 Principes
 
-Le délai de recours est de 10 jours.
+<sup>1</sup> Le détenu a droit au respect et à la protection de sa dignité, de son intégrité physique et psychique, de sa sphère privée et de ses convictions religieuses.
 
-3
+<sup>2</sup> Il a le droit de recevoir des visites et d'entretenir des relations avec le monde extérieur.
 
-Le recours n'a pas d'effet suspensif.
+<sup>3</sup> Dans la mesure du possible, le détenu doit pouvoir s'occuper de manière appropriée; il a droit à une promenade quotidienne à l'air libre.
 
-CHAPITRE V : Frais de procédure
-Gratuité
+<sup>4</sup> Le Gouvernement règle par voie d'ordonnance les modalités de détail de l'exécution.
 
-Art. 24 Il n'est perçu ni émolument ni débours pour les décisions rendues en
-application de la présente loi.
-CHAPITRE VI : Dispositions finales
+###### Art. 16 Lieu de détention
 
-Référendum
-facultatif
+<sup>1</sup> La détention a lieu dans des locaux adéquats. Il faut éviter que le détenu soit en contact avec des personnes en détention préventive ou purgeant une peine.[^4]
 
-Art. 25 La présente loi est soumise au référendum facultatif.
+<sup>2</sup> A défaut d'établissements spécialisés, la détention a lieu dans un établissement de détention du Canton ou dans un tel établissement sis dans un autre canton. Dans tous les cas, cette détention ne peut durer plus d'une semaine. Au-delà de cette durée, le détenu est placé dans un établissement approprié, à défaut de quoi il sera libéré.[^4]
 
-Entrée en
-vigueur
+<sup>3</sup> Les détenus se montrant particulièrement dangereux peuvent être incarcérés.
 
-Art. 26 Le Gouvernement fixe l'entrée en vigueur6) de la présente loi.
+###### Art. 17 Information du détenu
+
+<sup>1</sup> A son arrivée dans l'établissement, le détenu est informé dans une langue qu'il comprend sur les conditions de sa détention, le règlement de l'établissement spécifique aux mesures de contrainte et les droits dont il est titulaire ou les devoirs qui lui sont imposés.
+
+<sup>2</sup> Il lui est également indiqué qu'il a le droit de demander que l'on prévienne une personne ou une institution de son choix se trouvant en Suisse (art. 81, al. 1, LEtr).[^4]
+
+###### Art. 18 Exécution
+
+Le Service de la population procède à l'exécution des décisions de détention, au besoin avec le concours de la police cantonale.
+
+# CHAPITRE III : La fouille de personnes et la perquisition de locaux
+
+###### Art. 19[^4] Autorités compétentes pour les décisions a) de fouille
+
+<sup>1</sup> Le Service de la population est l'autorité compétente pour soumettre à la fouille un étranger et saisir les biens qu'il transporte aux conditions de l'article 70, alinéa 1, de la loi fédérale sur les étrangers[^1].
+
+<sup>2</sup> Si le requérant d'asile est hébergé dans un centre d'enregistrement ou dans un logement privé ou collectif, le directeur du centre, le responsable du logement collectif et le Service de la population peuvent décider la fouille de sa personne ou de ses biens aux conditions de l'article 9 de la loi fédérale sur l'asile[^3]. Ils peuvent également saisir et confisquer des documents conformément à l'article 10 de cette loi.
+
+*b) de perquisition*
+
+<sup>3</sup> Le juge administratif est l'autorité compétente pour ordonner la perquisition aux conditions de l'article 70, alinéa 2, de la loi fédérale sur les étrangers[^1].
+
+###### Art. 20 Ordonnance
+
+<sup>1</sup> L'ordonnance de fouille ou de perquisition est communiquée par écrit à l'intéressé par la police cantonale.
+
+<sup>2</sup> Elle n'est pas sujette à opposition mais à recours auprès du juge administratif dans un délai de 10 jours.[^4]
+
+<sup>3</sup> Le recours n'a pas d'effet suspensif.
+
+<sup>4</sup> La décision du juge administratif est sujette à recours conformément à l'article 14.[^6]
+
+###### Art. 21 Exécution
+
+La police cantonale est seule habilitée à procéder à des fouilles de personnes ou à des perquisitions de locaux ordonnées par les autorités mentionnées à l'article 19.
+
+<sup>2</sup> La fouille ne peut être effectuée que par une personne de même sexe.
+
+# CHAPITRE IV : L'assignation d'un lieu de résidence et l'interdiction de pénétrer dans une région déterminée[^4]
+
+###### Art. 22 Compétence
+
+<sup>1</sup> Le Service de la population est l'autorité compétente pour enjoindre à un étranger de ne pas quitter le territoire qui lui est assigné ou de ne pas pénétrer dans une région déterminée aux conditions de l'article 74 de la loi fédérale sur les étrangers[^1].[^4]
+
+<sup>2</sup> La personne en cause peut demander au Service de la population de procéder à un réexamen de sa décision.
+
+###### Art. 23 Opposition, recours
+
+<sup>1</sup> La décision du Service de la population est sujette à recours auprès du juge administratif sans opposition préalable.[^4]
+
+<sup>2</sup> Le délai de recours est de 10 jours.
+
+<sup>3</sup> Le recours n'a pas d'effet suspensif.
+
+<sup>4</sup> La décision du juge administratif est sujette à recours conformément à l'article 14.[^6]
+
+# CHAPITRE V : Frais de procédure
+
+###### Art. 24 Gratuité
+
+Il n'est perçu ni émolument ni débours pour les décisions rendues en application de la présente loi.
+
+# CHAPITRE VI : Dispositions finales
+
+###### Art. 25 Référendum facultatif
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 26 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^11] de la présente loi.
+
 Delémont, le 20 mai 1998
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : André Henzelin
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : André Henzelin Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-RS 142.20
-RS 142.31
-RO 1995 146
-RSJU 175.1
-RSJU 321.1
-er
-1 août 1998
-
-6
+[^1]: RS 142.20
+[^2]: Nouvelle teneur du préambule selon le ch. l de la loi du 21 mai 2008, en vigueur depuis le 1er août 2008
+[^3]: RS 142.31
+[^4]: Nouvelle teneur selon le ch. l de la loi du 21 mai 2008, en vigueur depuis le 1er août 2008
+[^5]: RSJU 175.1
+[^6]: Introduit par le ch. l de la loi du 21 mai 2008, en vigueur depuis le 1er août 2008
+[^7]: Titre introduit par le ch. l de la loi du 21 mai 2008, en vigueur depuis le 1er août 2008
+[^8]: RSJU 321.1
+[^9]: Nouvelle dénomination selon le ch. l de la modification du décret d'organisation du Gouvernement et de l'administration cantonale du 21 novembre 2007, en vigueur depuis le 1er janvier 2008(RSJU 172.111). Il a été tenu compte de cette modification dans toute la présente loi.
+[^10]: Abrogé par le ch. l de la loi du 21 mai 2008, en vigueur depuis le 1er août 2008
+[^11]: 1er août 1998
