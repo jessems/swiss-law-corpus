@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.154"
 title: "Verordnung über die Promotion, das Diplom und die Berufsmaturität an den Handelsmittelschulen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/2884/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/2886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/923"
 format: "pdf"
 ---
@@ -57,17 +57,14 @@ Die Fachlehrpersonen nehmen die Beurteilungen vor.
 
 Probezeit
 
-§ 3
-Die Aufnahme ins 1. Semester des 1. Schuljahres erfolgt auf Probe. Die
-Probezeit dauert bis zum Ende des 1. Semesters.
+§ 3 1)
+Eine allfällige Probezeit dauert bis zum Ende des 1. Semesters.
 
 B. Promotionsentscheide und Zwischenbeurteilung
 
 Promotionsentscheide
 
 Promotionsfächer
-
-2
 
 § 4
 1
@@ -95,13 +92,24 @@ Informationstechnologie/Geschäftskommunikation/Wirtschaftsinformatik.
 Promotionsfächer in der 2. Klasse sind:
 a) die Pflichtfächer Deutsch, Französisch bzw. Italienisch, Englisch,
 Betriebswirtschaft/Recht/Volkswirtschaft, Rechnungswesen, Geschichte und Staatslehre, Mathematik, Informationstechnologie/Geschäftskommunikation/Wirtschaftsinformatik und
-b) zwei Wahlpflichtfächer. Wenn mehr als zwei Wahlpflichtfächer
-belegt werden, zählen die zwei mit der besten Note.
 1
+
+1) Fassung
+
+gemäss Ziff. II./4. der Verordnung über die Mittelschulen
+(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
+(AGS 2008 S. 101).
+
+2
 
 V Promotion, Diplom und Berufsmaturität HMS
 
+b)
+
 423.154
+
+zwei Wahlpflichtfächer. Wenn mehr als zwei Wahlpflichtfächer
+belegt werden, zählen die zwei mit der besten Note.
 
 § 6
 1
@@ -137,13 +145,13 @@ Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen de
 zusätzliche Begründung.
 § 10
 1
-Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird in der Zwischenbeurteilung
-2. und 3. Klasse jeweils am Ende des 1. Semesters vorgenommen.
-2
-Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
-§ 11
-Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf Gespräch
-ungünstige Prognose, so führt die zuständige Abteilungslehrkraft mit der
+Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird jeweils Zwischenbeurteilung
+am Ende des 1. Semesters vorgenommen. 1)
+1) Fassung
+
+gemäss Ziff. II./4. der Verordnung über die Mittelschulen
+(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
+(AGS 2008 S. 101).
 
 3
 
@@ -151,6 +159,15 @@ ungünstige Prognose, so führt die zuständige Abteilungslehrkraft mit der
 
 V Promotion, Diplom und Berufsmaturität HMS
 
+2
+
+Gespräch
+
+Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
+
+§ 11
+Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf
+ungünstige Prognose, so führt die zuständige Abteilungslehrkraft mit der
 bzw. dem betreffenden Studierenden ein Gespräch zur Klärung der
 Gründe und über die allenfalls zu treffenden Massnahmen.
 
@@ -197,14 +214,15 @@ Die Prüfungsfächer Deutsch, Französisch, Italienisch und Englisch
 werden schriftlich und mündlich, Rechnungswesen und Mathematik
 schriftlich, Betriebswirtschaft/Recht/Volkswirtschaft sowie Geschichte
 und Staatslehre mündlich geprüft.
-2
-Die schriftlichen Prüfungen dauern 3 Stunden. Die mündliche Prüfung
-im Fach Volkswirtschaft/Betriebswirtschaft/Recht dauert 30 Minuten. Die
-übrigen mündlichen Prüfungen dauern 15 Minuten.
 
 V Promotion, Diplom und Berufsmaturität HMS
 
 423.154
+
+2
+Die schriftlichen Prüfungen dauern 3 Stunden. Die mündliche Prüfung
+im Fach Volkswirtschaft/Betriebswirtschaft/Recht dauert 30 Minuten. Die
+übrigen mündlichen Prüfungen dauern 15 Minuten.
 
 § 16
 1
@@ -242,13 +260,7 @@ b) eine Vertreterin bzw. ein Vertreter der Fachhochschule Aargau,
 Direktionsbereich Wirtschaft;
 c) ein Mitglied der Kantonalen Berufsmaturitätskommission (KBMK);
 d) zwei Personen aus der Privatwirtschaft;
-e) je das Mitglied der Schulleitungen der Alten Kantonsschule Aarau
-und der Kantonsschule Baden, welches für die Handelsmittelschule
-zuständig ist, mit beratender Stimme.
-2
-Die Prüfungskommission ist insbesondere zuständig für:
-a) die Leitung und Überwachung der Prüfungen;
-b) die Ernennung der Fachexpertinnen und Fachexperten;
+
 1) Fassung
 
 gemäss Ziff. II. 1. der Verordnung über die Promotion und die
@@ -261,15 +273,19 @@ Kraft seit 1. August 2007 (AGS 2007 S. 70).
 
 V Promotion, Diplom und Berufsmaturität HMS
 
-c)
-d)
 e)
-f)
 
-das Festlegen der Anlage der schriftlichen Prüfungen;
-die Genehmigung der Themen und Aufgaben der Fachprüfungen;
-das Festlegen der zulässigen Hilfsmittel für die schriftlichen Prüfungen;
-die Berichterstattung über die Prüfungen der Diplomandinnen und
+je das Mitglied der Schulleitungen der Alten Kantonsschule Aarau
+und der Kantonsschule Baden, welches für die Handelsmittelschule
+zuständig ist, mit beratender Stimme.
+2
+Die Prüfungskommission ist insbesondere zuständig für:
+a) die Leitung und Überwachung der Prüfungen;
+b) die Ernennung der Fachexpertinnen und Fachexperten;
+c) das Festlegen der Anlage der schriftlichen Prüfungen;
+d) die Genehmigung der Themen und Aufgaben der Fachprüfungen;
+e) das Festlegen der zulässigen Hilfsmittel für die schriftlichen Prüfungen;
+f) die Berichterstattung über die Prüfungen der Diplomandinnen und
 Diplomanden zuhanden der Aufsichtskommissionen, der KBMK und
 des Departements Bildung, Kultur und Sport.
 
@@ -279,35 +295,23 @@ Diplomfächer
 
 Diplomnoten
 
-Notengebung
-und Antrag
-
 § 19
 Diplomfächer sind die Pflichtfächer Deutsch, Französisch bzw. Italienisch, Englisch, Rechnungswesen, Betriebswirtschaft/Recht/Volkswirtschaft, Geschichte und Staatslehre, Mathematik, Informationstechnologie/Geschäftskommunikation/Wirtschaftsinformatik und zwei Wahlpflichtfächer. Wenn mehr als zwei Wahlpflichtfächer belegt werden, zählen die zwei mit der besten Note.
 § 20
 1
-In den geprüften Fächern wird die Diplomnote aus dem Mittel von
-Vorschlags- und Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahres.
+In den geprüften Fächern wird die Diplomnote aus dem auf eine Dezimalstelle gerundeten Mittel von Vorschlags- und Prüfungsnote gebildet.
+Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs. 1)
 2
 In den prüfungsfreien Fächern entspricht die Diplomnote der Zeugnisnote des letzten Ausbildungsjahres.
 3
-Die Diplomnoten werden auf halbe oder ganze Zahlen gerundet. Bei
-einem Viertelswert wird auf die nächst höhere halbe oder ganze Zahl
-gerundet.
-§ 21 1)
-Die Prüfungskommission setzt die Diplomnoten fest und stellt dem
-Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen des Diploms.
-2
-Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet
-mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das
-Departement haben.
-1
+… 2)
 
-1) Fassung
+1) Fassung gemäss Ziff. II. der Verordnung über die Informatikmittelschule (V
 
-gemäss Ziff. II. 1. der Verordnung über die Promotion und die
-Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
-Kraft seit 1. August 2007 (AGS 2007 S. 70).
+IMS) vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008 S. 157).
+2) Aufgehoben durch Ziff. II. der Verordnung über die Informatikmittelschule (V
+
+IMS) vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008 S. 157).
 
 6
 
@@ -315,6 +319,15 @@ V Promotion, Diplom und Berufsmaturität HMS
 
 423.154
 
+§ 21 1)
+1
+Die Prüfungskommission setzt die Diplomnoten fest und stellt dem Notengebung
+Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungs- und Antrag
+weise Nichtbestehen des Diploms.
+2
+Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet
+mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das
+Departement haben.
 § 22
 Bestehensnormen
 Das Diplom ist bestanden, wenn in den Diplomfächern
@@ -322,7 +335,7 @@ a) die doppelte Summe aller Notenabweichungen von 4 nach unten
 nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben und
 b) nicht mehr als 3 Noten unter 4 erzielt wurden.
-§ 23 1)
+§ 23 2)
 Das Departement Bildung, Kultur und Sport entscheidet über das Beste- Diplomentscheid
 hen des Diploms und stellt den Diplomausweis aus.
 § 24
@@ -341,14 +354,6 @@ Fächern dispensieren lassen, in welchen sie beim ersten Versuch mindestens die 
 Versuch.
 3
 Eine dritte Diplomprüfung ist nicht gestattet.
-§ 26
-1
-Der Diplomausweis wird vom Departement Bildung, Kultur und Sport Diplomausweis
-ausgestellt, wenn das Diplom bestanden und das kaufmännische Praktikum absolviert worden ist. 2)
-2
-Der Diplomausweis enthält:
-a) die Überschrift «Kanton Aargau»;
-b) den Namen der Schule, die ihn ausstellt;
 
 1) Fassung
 
@@ -363,54 +368,50 @@ Kraft seit 1. August 2007 (AGS 2007 S. 70).
 
 423.154
 
+Diplomausweis
+
 V Promotion, Diplom und Berufsmaturität HMS
 
-c)
-
-den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
+§ 26
+1
+Der Diplomausweis wird vom Departement Bildung, Kultur und Sport
+ausgestellt, wenn das Diplom bestanden und das kaufmännische Praktikum absolviert worden ist. 1)
+2
+Der Diplomausweis enthält:
+a) die Überschrift «Kanton Aargau»;
+b) den Namen der Schule, die ihn ausstellt;
+c) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
 Inhaberin oder des Inhabers;
 d) die Angaben der Zeit, während der die Inhaberin bzw. der Inhaber
 die aargauische Handelsmittelschule besucht hat;
 e) die Diplomnoten der Diplomfächer nach § 19;
-f) 1) die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des
+f) 2) die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des
 Departements und der Rektorin beziehungsweise des Rektors der
 Schule;
 g) einen Vermerk betreffend die Anerkennung des Diplomausweises
 durch den Bund.
 3
-Zusätzlich werden im Diplomausweis aufgeführt: 2)
-a) 3) die Note im Pflichtfach Sport;
-b) 4) die Noten der in der 3. Klasse besuchten Wahlpflichtfächer, die nicht
+Zusätzlich werden im Diplomausweis aufgeführt: 3)
+a) 4) die Note im Pflichtfach Sport;
+b) 5) die Noten der in der 3. Klasse besuchten Wahlpflichtfächer, die nicht
 Diplomfach sind;
-c) 5) die Note der Projektarbeit.
-
-E. Berufspraktische Prüfung
-
-Inhalt
-
-§ 27
-1
-Die berufspraktische Prüfung besteht aus zwei Teilen, nämlich aus einer
-schriftlichen Berufsmaturitätsarbeit nach § 28 und aus einer mündlichen
-Prüfung.
-2
-Die mündliche Prüfung dauert 30 Minuten und umfasst die Präsentation
-der Berufsmaturitätsarbeit, Fragen zu deren Thematik, funktions- und
-unternehmensbezogene Fragen zum betrieblichen Praxisaufenthalt sowie
-Fragen zur Branche des Praxisunternehmens.
+c) 6) die Note der Projektarbeit.
 
 1) Fassung
 
 gemäss Ziff. II. 1. der Verordnung über die Promotion und die
 Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
 Kraft seit 1. August 2007 (AGS 2007 S. 70).
-2) Eingefügt durch Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
-(AGS 2004 S. 33).
+2) Fassung gemäss Ziff. II. 1. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 70).
 3) Eingefügt durch Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
 (AGS 2004 S. 33).
 4) Eingefügt durch Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
 (AGS 2004 S. 33).
-5) Eingefügt durch Verordnung vom 25. April 2007, in Kraft seit 1. August 2007
+5) Eingefügt durch Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
+(AGS 2004 S. 33).
+6) Eingefügt durch Verordnung vom 25. April 2007, in Kraft seit 1. August 2007
 (AGS 2007 S. 62).
 
 8
@@ -419,6 +420,17 @@ V Promotion, Diplom und Berufsmaturität HMS
 
 423.154
 
+E. Berufspraktische Prüfung
+§ 27
+1
+Die berufspraktische Prüfung besteht aus zwei Teilen, nämlich aus einer Inhalt
+schriftlichen Berufsmaturitätsarbeit nach § 28 und aus einer mündlichen
+Prüfung.
+2
+Die mündliche Prüfung dauert 30 Minuten und umfasst die Präsentation
+der Berufsmaturitätsarbeit, Fragen zu deren Thematik, funktions- und
+unternehmensbezogene Fragen zum betrieblichen Praxisaufenthalt sowie
+Fragen zur Branche des Praxisunternehmens.
 § 28
 1
 In der Berufsmaturitätsarbeit wird ein Thema bearbeitet, das zwischen BerufsSchule, Praxisunternehmen und Berufsmaturand bzw. Berufsmaturandin maturitätsarbeit
@@ -442,19 +454,6 @@ b) den Nachweis eines mindestens 39 Wochen dauernden betrieblichen
 Praxisaufenthaltes erbringt;
 c) die Berufsmaturitätsarbeit erstellt und der Schule termingerecht
 abgegeben hat.
-§ 30
-1
-Die berufspraktische Prüfung steht unter der Leitung der Prüfungskom- Leitung,
-Durchführung
-mission HMS.
-2
-Die mündliche Prüfung wird in der Regel von der Lehrperson, die den
-Berufsmaturanden oder die Berufsmaturandin während der betrieblichen
-Praxis begleitet hat, gemeinsam mit der Bezugsperson aus dem Praxisunternehmen abgenommen.
-§ 31
-1
-Die Berufsmaturitätsarbeit und die Ergebnisse der mündlichen Prüfun- Notengebung
-gen werden je mit einer halben oder ganzen Note bewertet. 6 ist die und Antrag
 
 1) Fassung
 
@@ -466,8 +465,30 @@ Kraft seit 1. August 2007 (AGS 2007 S. 71).
 
 423.154
 
+Leitung,
+Durchführung
+
+Notengebung
+und Antrag
+
+Bestehensnorm
+
+Entscheid über
+die berufspraktische
+Prüfung
+
 V Promotion, Diplom und Berufsmaturität HMS
 
+§ 30
+1
+Die berufspraktische Prüfung steht unter der Leitung der Prüfungskommission HMS.
+2
+Die mündliche Prüfung wird in der Regel von der Lehrperson, die den
+Berufsmaturanden oder die Berufsmaturandin während der betrieblichen
+Praxis begleitet hat, gemeinsam mit der Bezugsperson aus dem Praxisunternehmen abgenommen.
+§ 31
+1
+Die Berufsmaturitätsarbeit und die Ergebnisse der mündlichen Prüfungen werden je mit einer halben oder ganzen Note bewertet. 6 ist die
 höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende
 Leistungen.
 2
@@ -477,34 +498,11 @@ Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtb
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet
 mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das
 Departement haben. 2)
-
-Bestehensnorm
-
-Entscheid über
-die berufspraktische
-Prüfung
-
-Wiederholung bei
-Nichtbestehen
-
-§ 32
-Die berufspraktische Prüfung ist bestanden, wenn der Durchschnitt der
-Noten der Berufsmaturitätsarbeit und der mündlichen Prüfung mindestens
-4 beträgt. Bei einem Viertelswert wird auf die nächste halbe oder ganze
-Note aufgerundet.
-§ 33 3)
+§ 32 3)
+Die berufspraktische Prüfung ist bestanden, wenn der auf eine Dezimalstelle gerundete Durchschnitt der Noten der Berufsmaturitätsarbeit und
+der mündlichen berufspraktischen Prüfung mindestens 4 beträgt.
+§ 33 4)
 Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der berufspraktischen Prüfung.
-§ 34
-Studierende, welche die berufspraktische Prüfung beim ersten Versuch
-nicht bestehen, können diese am nächsten ordentlichen Prüfungstermin
-einmal wiederholen.
-2
-Sie werden vom Erstellen einer neuen Berufsmaturitätsarbeit dispensiert,
-wenn sie beim ersten Versuch mindestens die Note 4 erzielt haben. Auf
-Gesuch hin können sie eine neue Berufsmaturitätsarbeit erstellen.
-3
-Eine dritte berufspraktische Prüfung ist nicht gestattet.
-1
 
 1) Fassung
 
@@ -514,7 +512,9 @@ Kraft seit 1. August 2007 (AGS 2007 S. 71).
 2) Fassung gemäss Ziff. II. 1. der Verordnung über die Promotion und die
 Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
 Kraft seit 1. August 2007 (AGS 2007 S. 71).
-3) Fassung gemäss Ziff. II. 1. der Verordnung über die Promotion und die
+3) Fassung gemäss Ziff. II. der Verordnung über die Informatikmittelschule (V
+IMS) vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008 S. 157).
+4) Fassung gemäss Ziff. II. 1. der Verordnung über die Promotion und die
 Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
 Kraft seit 1. August 2007 (AGS 2007 S. 71).
 
@@ -523,6 +523,18 @@ Kraft seit 1. August 2007 (AGS 2007 S. 71).
 V Promotion, Diplom und Berufsmaturität HMS
 
 423.154
+
+§ 34
+1
+Studierende, welche die berufspraktische Prüfung beim ersten Versuch Wiederholung bei
+nicht bestehen, können diese am nächsten ordentlichen Prüfungstermin Nichtbestehen
+einmal wiederholen.
+2
+Sie werden vom Erstellen einer neuen Berufsmaturitätsarbeit dispensiert,
+wenn sie beim ersten Versuch mindestens die Note 4 erzielt haben. Auf
+Gesuch hin können sie eine neue Berufsmaturitätsarbeit erstellen.
+3
+Eine dritte berufspraktische Prüfung ist nicht gestattet.
 
 F. Berufsmaturität
 § 35
@@ -547,17 +559,7 @@ Wirtschaftsdiplomschulen vom 24. März 1986 2) werden aufgehoben.
 1
 Für Studierende, die ihre Ausbildung vor dem Schuljahr 2000/2001 Übergangsbestimmungen
 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
-2
-Für Nichtdiplomierte des Jahres 2002 gilt bei der Repetition das neue
-Recht. Wer allerdings vor der Repetition Italienisch und nicht Englisch als
-Pflichtfach belegt hat, kann Italienisch an Stelle von Englisch als
-Pflichtfach weiterführen. In diesem Fall kann Italienisch nicht als Wahlpflichtfach gewählt werden.
-§ 39
-1
-Für die Erlangung der Berufsmaturität im Rahmen der Nachqualifikation Nachqualifikation
-gemäss Mittelschuldekret ist zusätzlich zur berufspraktischen Prüfung
-nach den §§ 27–34 eine schriftliche, zweistündige Mathematikprüfung zu
-bestehen.
+
 1) AGS Bd. 2000 S. 101 (SAR 423.151)
 2) AGS Bd. 12 S. 23; Bd. 14 S. 294; 1995 S. 8 (SAR 423.153)
 
@@ -567,6 +569,24 @@ bestehen.
 
 V Promotion, Diplom und Berufsmaturität HMS
 
+Für Nichtdiplomierte des Jahres 2002 gilt bei der Repetition das neue
+Recht. Wer allerdings vor der Repetition Italienisch und nicht Englisch als
+Pflichtfach belegt hat, kann Italienisch an Stelle von Englisch als
+Pflichtfach weiterführen. In diesem Fall kann Italienisch nicht als Wahlpflichtfach gewählt werden.
+2
+
+Nachqualifikation
+
+Publikation und
+Inkrafttreten
+
+§ 39
+1
+Für die Erlangung der Berufsmaturität im Rahmen der Nachqualifikation
+gemäss Mittelschuldekret ist zusätzlich zur berufspraktischen Prüfung
+nach den §§ 27–34 eine schriftliche, zweistündige Mathematikprüfung zu
+bestehen.
+2
 Die Mathematikprüfung findet für die Diplomierten des Jahres 2001 im
 Jahr 2002, für die Diplomierten des Jahres 2002 im Jahr 2003 statt.
 Prüfungsaufgaben und Prüfungstermin werden von der Prüfungskommission HMS festgelegt. Die Schulen organisieren jeweils einen
@@ -578,11 +598,6 @@ einmal wiederholt werden. 1)
 3
 Der Berufsmaturitätsausweis enthält neben den Angaben von § 36
 zusätzlich die Note der Mathematikprüfung.
-2
-
-Publikation und
-Inkrafttreten
-
 § 40
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Mai 2002 in Kraft.
