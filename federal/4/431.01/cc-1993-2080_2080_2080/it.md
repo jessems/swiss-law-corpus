@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Legge del 9 ottobre 1992 sulla statistica federale (LStat)"
 short: "LStat"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla statistica federale
 431.01
 
 (LStat)
-del 9 ottobre 1992 (Stato 1° gennaio 2008)
+del 9 ottobre 1992 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27sexies, 31quinquies capoverso 5 e 85 numero 1
@@ -222,7 +222,7 @@ zazione specifica se non implicano alcun obbligo d’informare.
 
 6
 
-Introdotto dall'art. 17 n. 2 della LF del 22 giu. 2007 sul censimento, in vigore
+Introdotto dall’art. 17 n. 2 della LF del 22 giu. 2007 sul censimento, in vigore
 dal 1° gen. 2008 (RS 431.112).
 
 3
@@ -342,7 +342,7 @@ convenzione universitaria intercantonale del 20 febbraio 199710. Il Consiglio fe
 11
 
 Introdotto dall’art. 10 della LF del 26 giu. 1998 sul censimento federale della popolazione,
-in vigore dal 1° mar. 1999 (RS 431.112).
+in vigore dal 1° mar. 1999 [RU 1999 917].
 RU 1999 1503
 Introdotto dall’art. 25 della LF dell’8 ott. 1999 sull’aiuto alle università, in vigore dal
 1° apr. 2000 fino al 31 dic. 2007( RS 414.20).
@@ -661,20 +661,16 @@ internazionale.
 10
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 RS 313.0
 RS 311.0
 
 Statistica federale – LF
 
-Art. 26
-
 431.01
 
-Consultazione
-
-Gli ambienti interessati sono consultati prima di emanare le disposizioni d’esecuzione e di concludere accordi internazionali.
+Art. 2622
 Art. 27
 
 Referendum ed entrata in vigore
@@ -682,10 +678,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° agosto 199322
+Data dell’entrata in vigore: 1° agosto 199323
 
 22
+23
 
+Abgrogato dal n. II 20 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 30 giu. 1993 (RU 1993 2089).
 
 11
@@ -697,37 +696,37 @@ Statistica
 Allegato
 
 Abrogazione e modificazione di atti legislativi
-1. Legge federale del 23 luglio 187023 concernente l’assumere dati
+1. Legge federale del 23 luglio 187024 concernente l’assumere dati
 statistici officiali nella Svizzera
 Abrogata
 
-2. Ris. fed. del 17 settembre 187524 sui quadri statistici delle nascite, dei
+2. Ris. fed. del 17 settembre 187525 sui quadri statistici delle nascite, dei
 decessi, dei matrimoni, dei divorzi e delle dichiarazioni di nullità di
 matrimonio nella Svizzera
 Abrogata
 
-3. Legge federale del 27 giugno 197325 concernente l’esecuzione di una
+3. Legge federale del 27 giugno 197326 concernente l’esecuzione di una
 statistica scolastica
 Abrogata
 
-4. Decreto federale del 30 novembre 196426 concernente il censimento
+4. Decreto federale del 30 novembre 196427 concernente il censimento
 periodico della circolazione stradale
 Abrogata
 
-5. DAF del 14 giugno 195427 concernente l’esecuzione periodica di un
+5. DAF del 14 giugno 195428 concernente l’esecuzione periodica di un
 censimento della aziende
 Abrogata
 
-6. DAF del 12 aprile 193328 che istituisce una statistica federale del
+6. DAF del 12 aprile 193329 che istituisce una statistica federale del
 turismo
 Abrogata
 
-23
 24
 25
 26
 27
 28
+29
 
 12
 
@@ -742,34 +741,34 @@ Statistica federale – LF
 
 431.01
 
-7. Legge federale del 3 febbraio 186029 sul censimento federale della
+7. Legge federale del 3 febbraio 186030 sul censimento federale della
 popolazione
 Art. 5
-...
+…
 
-8. Legge del 22 marzo 199130 sull’aiuto alle università (LAU)
+8. Legge del 22 marzo 199131 sull’aiuto alle università (LAU)
 Art. 17
 Abrogato
 
-9. Legge del 7 ottobre 198331 sulla ricerca (LR)
+9. Legge del 7 ottobre 198332 sulla ricerca (LR)
 Art. 30 cpv. 3
 Abrogato
 
-10. Legge federale del 25 giugno 198232 sulla previdenza professionale
+10. Legge federale del 25 giugno 198233 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità (LPP)
 Art. 89
 Abrogato
 
-11. Legge del 3 ottobre 195133 sull’agricoltura
+11. Legge del 3 ottobre 195134 sull’agricoltura
 Art. 32 Marginale
-...
+…
 Art. 33
-...
-29
+…
 30
 31
 32
 33
+34
 
 [CS 4 285; 1988 1912, 1993 2080 all. n. 7. RU 1999 917 art. 9]
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565. RU 2000 948 art. 24]
@@ -791,31 +790,31 @@ Statistica
 Art. 34–37
 Abrogati
 Art. 111 penultimo cpv.
-...
+…
 
-12. Legge federale del 21 giugno 199134 sulla pesca
+12. Legge federale del 21 giugno 199135 sulla pesca
 Art. 11
-...
+…
 
-13. Legge federale del 20 giugno 198035 su l’osservazione della
+13. Legge federale del 20 giugno 198036 su l’osservazione della
 congiuntura e le indagini congiunturali
 Titolo
-...
+…
 Art. 1 cpv. 2
-...
+…
 Art. 3
-...
+…
 Art. 5–13
 Abrogati
 
-14. Legge federale del 6 ottobre 198936 sul collocamento e il personale a
+14. Legge federale del 6 ottobre 198937 sul collocamento e il personale a
 prestito
 Art. 36 cpv. 1 e 3
-...
+…
 
-34
 35
 36
+37
 
 14
 

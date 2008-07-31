@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Loi du 9 octobre 1992 sur la statistique fédérale (LSF)"
 short: "LSF"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur la statistique fédérale
 431.01
 
 (LSF)
-du 9 octobre 1992 (Etat le 1er janvier 2008)
+du 9 octobre 1992 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 27sexies, 31quinquies, al. 5, et 85, ch. 1, de la constitution1,
@@ -217,7 +217,7 @@ dans le temps.
 à ordonner eux-mêmes:
 6
 
-Introduit par l'art. 17 ch. 2 de la loi du 22 juin 2007 sur le recensement, en vigueur depuis
+Introduit par l’art. 17 ch. 2 de la loi du 22 juin 2007 sur le recensement, en vigueur depuis
 le 1er janv. 2008 (RS 431.112).
 
 3
@@ -403,7 +403,7 @@ relevés.
 6
 
 Introduit par l’art. 10 de la loi du 26 juin 1998 sur le recensement fédéral de la population,
-en vigueur depuis le 1er mars 1999 (RS 431.112).
+en vigueur depuis le 1er mars 1999 [RO 1999 917].
 RO 1999 1503
 Introduit par l’art. 25 de la loi du 8 oct. 1999 sur l’aide aux universités, en vigueur du
 1er avril 2000 au 31 déc. 2007 (RS 414.20).
@@ -452,9 +452,10 @@ Commission de la statistique fédérale
 
 le Conseil fédéral et les producteurs de statistiques de la Confédération sur toutes les
 questions qui ont trait à la statistique fédérale.
-2 La commission comprend des représentants des cantons, des communes, des mi-
+2 La
 
-lieux scientifiques, de l’économie privée, des partenaires sociaux, des unités administratives de la Confédération et des organismes soumis à la présente loi.
+commission comprend des représentants des cantons, des communes, des
+milieux scientifiques, de l’économie privée, des partenaires sociaux, des unités administratives de la Confédération et des organismes soumis à la présente loi.
 
 Section 4
 
@@ -468,6 +469,9 @@ Protection des données et secret de fonction
 
 utilisées à d’autres fins, à moins qu’une loi fédérale n’autorise expressément une
 autre utilisation ou que la personne concernée n’y ait consenti par écrit.
+2 Les personnes chargées de travaux statistiques sont tenues de garder le secret sur
+
+les données concernant des personnes physiques ou morales dont elles ont eu connaissance dans l’exercice de leur fonction. Sont soumises à cette obligation notamment les personnes appelées à participer aux relevés effectués dans les cantons et
 
 7
 
@@ -475,9 +479,6 @@ autre utilisation ou que la personne concernée n’y ait consenti par écrit.
 
 Statistique
 
-2 Les personnes chargées de travaux statistiques sont tenues de garder le secret sur
-
-les données concernant des personnes physiques ou morales dont elles ont eu connaissance dans l’exercice de leur fonction. Sont soumises à cette obligation notamment les personnes appelées à participer aux relevés effectués dans les cantons et
 dans les communes ou auprès d’autres services, et celles qui reçoivent des données
 conformément à l’art. 19.
 Art. 14a16
@@ -516,9 +517,18 @@ indiquent les noms des personnes concernées ou des codes permettant de les iden
 de numéros d’identification personnels peuvent être conservées et archivées par le
 service fédéral de statistique responsable, par l’office ou, avec l’accord écrit de ce
 dernier et aux conditions qu’il aura fixées, par le service cantonal de statistique.17
+Art. 16
+
+Application d’autres dispositions relatives à la protection
+des données
+
+1 La protection des données de l’ensemble des travaux statistiques est régie par les
+dispositions de la présente loi et par celles de la loi fédérale du 19 juin 1992 sur la
+protection des données18 qui concernent les traitements aux fins de recherche, de planification et de statistique.
 
 16
 17
+18
 
 8
 
@@ -526,19 +536,12 @@ Introduit par le ch. 4 de l’annexe à la loi du 23 juin 2006 sur l’harmonisa
 en vigueur depuis le 1er nov. 2006 (RS 431.02).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 23 juin 2006 sur l’harmonisation de
 registres, en vigueur depuis le 1er nov. 2006 (RS 431.02).
+RS 235.1
 
 Statistique fédérale
 
-Art. 16
-
 431.01
 
-Application d’autres dispositions relatives à la protection
-des données
-
-1 La protection des données de l’ensemble des travaux statistiques est régie par les
-dispositions de la présente loi et par celles de la loi fédérale du 19 juin 199218 sur la
-protection des données qui concernent les traitements aux fins de recherche, de planification et de statistique.
 2 Le Conseil fédéral édicte, pour la collecte des données et pour leur traitement par
 des organes fédéraux, les dispositions complémentaires concernant la protection et la
 sécurité des données.
@@ -586,17 +589,6 @@ Autres prestations de services
 
 nistratives de la Confédération et dans la mesure de leurs possibilités, pour des tiers,
 à des exploitations particulières de données statistiques.
-
-18
-
-RS 235.1
-
-9
-
-431.01
-
-Statistique
-
 2 Les producteurs de statistiques de la Confédération sont en droit de communiquer
 
 des données personnelles à des services de statistique, à des institutions de recherche
@@ -615,8 +607,12 @@ c.
 
 la forme choisie par le destinataire pour communiquer les résultats ne permet
 pas d’identifier les personnes concernées et
+9
 
+431.01
 d.
+
+Statistique
 
 tout porte à croire que le destinataire respectera le secret statistique et les
 autres dispositions relatives à la protection des données.
@@ -654,20 +650,7 @@ Violation de l’obligation de renseigner
 Quiconque aura, intentionnellement, fourni des indications fausses ou trompeuses
 lors d’un relevé exécuté sur la base de la présente loi ou qui, malgré un avertissement, ne se sera pas acquitté de l’obligation de renseigner ou l’aura fait de manière
 insatisfaisante, sera puni de l’amende.
-
-19
-
-10
-
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-
-Statistique fédérale
-
 Art. 23
-
-431.01
 
 Violation du secret
 
@@ -680,6 +663,19 @@ Poursuite pénale
 
 mises lors des relevés exécutés par leurs organes et les violations du secret statistique
 commises par eux.
+
+19
+
+10
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+
+Statistique fédérale
+
+431.01
+
 2 Le département compétent poursuit et juge les autres infractions en fonction des
 
 dispositions de procédure de la loi fédérale du 22 mars 1974 sur le droit pénal administratif20.
@@ -698,12 +694,7 @@ Exécution
 1 Le Conseil fédéral est chargé de l’exécution. Il édicte les prescriptions nécessaires.
 2 Il peut conclure des accords internationaux de coopération.
 
-Art. 26
-
-Consultation
-
-Les milieux concernés sont consultés avant que les dispositions d’exécution ne soient
-arrêtées et que des accords internationaux ne soient conclus.
+Art. 2622
 Art. 27
 
 Référendum et entrée en vigueur
@@ -711,14 +702,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date d’entrée en vigueur.
 
-Date de l’entrée en vigueur : 1er août 199322
+Date de l’entrée en vigueur : 1er août 199323
 
 20
 21
 22
+23
 
 RS 313.0
 RS 311.0
+Abrogé par le ch. II 20 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 30 juin 1993 (RO 1993 2089)
 
 11
@@ -730,37 +724,37 @@ Statistique
 Annexe
 
 Abrogation et modification d’actes législatifs
-1. Loi fédérale du 23 juillet 187023 concernant les relevés officiels
+1. Loi fédérale du 23 juillet 187024 concernant les relevés officiels
 statistiques en Suisse
 Abrogée
 
-2. Arrêté fédéral du 17 septembre 187524 concernant le relevé statistique
+2. Arrêté fédéral du 17 septembre 187525 concernant le relevé statistique
 des naissances, décès, mariages, divorces et déclarations de nullité
 de mariages
 Abrogé
 
-3. Loi fédérale du 27 juin 197325 concernant les relevés statistiques
+3. Loi fédérale du 27 juin 197326 concernant les relevés statistiques
 sur les écoles
 Abrogée
 
-4. Arrêté fédéral du 30 novembre 196426 concernant le recensement
+4. Arrêté fédéral du 30 novembre 196427 concernant le recensement
 de la circulation routière et son renouvellement périodique
 Abrogé
 
-5. Arrêté de l’Assemblée fédérale du 14 juin 195427 concernant
+5. Arrêté de l’Assemblée fédérale du 14 juin 195428 concernant
 l’exécution périodique de recensements des entreprises
 Abrogé
 
-6. Arrêté de l’Assemblée fédérale du 12 avril 193328 instituant une
+6. Arrêté de l’Assemblée fédérale du 12 avril 193329 instituant une
 statistique fédérale du tourisme
 Abrogé
 
-23
 24
 25
 26
 27
 28
+29
 
 12
 
@@ -775,34 +769,34 @@ Statistique fédérale
 
 431.01
 
-7. Loi fédérale du 3 février 186029 sur le recensement fédéral de la
+7. Loi fédérale du 3 février 186030 sur le recensement fédéral de la
 population
 Art. 5
-...
+…
 
-8. Loi fédérale du 22 mars 199130 sur l’aide aux universités
+8. Loi fédérale du 22 mars 199131 sur l’aide aux universités
 Art. 17
 Abrogé
 
-9. Loi fédérale du 7 octobre 198331 sur la recherche (LR)
+9. Loi fédérale du 7 octobre 198332 sur la recherche (LR)
 Art. 30, al. 3
 Abrogé
 
-10. Loi fédérale du 25 juin 198232 sur la prévoyance professionnelle
+10. Loi fédérale du 25 juin 198233 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité (LPP)
 Art. 89
 Abrogé
 
-11. Loi du 3 octobre 1951 sur l’agriculture33
+11. Loi du 3 octobre 1951 sur l’agriculture34
 Art. 32, note marginale
-...
+…
 Art. 33
-...
-29
+…
 30
 31
 32
 33
+34
 
 [RS 4 293; RO 1988 1912. RO 1999 917 art. 9]
 [RO 1992 1027, 1994 1634 ch. I 2, 1996 565. RO 2000 948 art. 24].
@@ -824,31 +818,31 @@ Statistique
 Art. 34 à 37
 Abrogés
 Art. 111, avant-dernier al.
-...
+…
 
-12. Loi fédérale du 21 juin 199134 sur la pêche
+12. Loi fédérale du 21 juin 199135 sur la pêche
 Art. 11
 ...
 
-13. Loi fédérale du 20 juin 198035 réglant l’observation de la
+13. Loi fédérale du 20 juin 198036 réglant l’observation de la
 conjoncture et l’exécution d’enquêtes sur la conjoncture
 Titre
-...
+…
 Art. 1, al. 2
-...
+…
 Art. 3
-...
+…
 Art. 5 à 13
 Abrogés
 
-14. Loi fédérale du 6 octobre 198936 sur le service de l’emploi et
+14. Loi fédérale du 6 octobre 198937 sur le service de l’emploi et
 la location de services
 Art. 36, al. 1 et 3
-...
+…
 
-34
 35
 36
+37
 
 14
 
