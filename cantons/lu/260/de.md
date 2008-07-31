@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2008-02-15"
-source: "https://www.lexfind.ch/tolv/55615/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/55623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -40,19 +40,24 @@ Grundbuchwesen.
 
 B. Zusammensetzung und Wahl
 
-1 Der Grosse Rat bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der
+1 Der Kantonsrat 4a bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad
 
-hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des Obergerichts durch Grossratsbeschluss. 5
+der hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des Obergerichts durch Kantonsratsbeschluss
+4b 5
+.
 
-2 Die Wahl erfolgt nach § 74 der Staatsverfassung 6 auf eine Amtsdauer von vier Jahren. 7
+2 Der Kantonsrat wählt die Mitglieder und die Ersatzleute des Obergerichts auf eine Amtsdauer von vier
 
-3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten
+Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung 6 ). Aus den Mitgliedern wählt er einen Präsidenten
+und einen Vizepräsidenten auf eine Amtsdauer von zwei Jahren. 7
+
+3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Kantonsrates 4a statt. Die neugewählten
 
 Mitglieder und Ersatzleute des Obergerichts treten ihr Amt am 1. Juni nach der Wahl an. 8
 
 4 Das Obergericht kann sich vor der Wahl von Ersatzleuten zu seinen Bedürfnissen (fachspezifische
 
-Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Grossen Rat äussern. 9
+Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Kantonsrat 4a äussern. 9
 
 5 Das Gesamtgericht kann das Pensum der Mitglieder des Gerichts mit deren Zustimmung im Umfang von
 
@@ -68,7 +73,7 @@ noch einer kommunalen Legislative oder Exekutive angehören.
 
 2 Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die
 
-Aufsichts- und Kontrollkommission 11 des Grossen Rates durch Zustellung sämtlicher Entscheide.
+Aufsichts- und Kontrollkommission 11 des Kantonsrates durch Zustellung sämtlicher Entscheide.
 
 3 Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters
 
@@ -108,6 +113,7 @@ a.
 die erste Kammer mit fünf Richtern,
 
 b. die zweite Kammer mit fünf Richtern,
+
 c.
 
 die Justizkommission mit drei Richtern,
@@ -144,15 +150,18 @@ derselben ist durch die Geschäftsordnung näher bestimmt.
 
 B. Zusammensetzung und Wahl 19
 
-1 Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der
+1 Der Kantonsrat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der
 
-Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Das
+Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Kantonsratsbeschluss. Das
 Kriminalgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der
 erstmaligen Wahl fest. 20
 
-2 Die Wahl erfolgt gemäss § 80 der Staatsverfassung 21 . 19
+2 Der Kantonsrat wählt die Mitglieder und die Ersatzleute des Kriminalgerichts auf eine Amtsdauer von vier
 
-3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten
+Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung). Aus den Mitgliedern wählt er einen Präsidenten.
+21
+
+3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Kantonsrates statt. Die neugewählten
 
 Mitglieder und Ersatzleute des Kriminalgerichts treten ihr Amt am 1. Juni nach der Wahl an. 19
 
@@ -183,7 +192,8 @@ Dritter Abschnitt: Amtsgerichte
 
 A. Gerichtsbezirke und Hauptorte
 
-Der Kanton ist in sechs Gerichtsbezirke eingeteilt, als:
+1 Der Kanton ist in sechs Gerichtsbezirke eingeteilt, als:
+
 1. Gerichtsbezirk Luzern-Stadt, bestehend aus der Stadtgemeinde Luzern.
 Hauptort Luzern.
 2. Gerichtsbezirk Luzern-Land, bestehend aus den übrigen Gemeinden des Amtes Luzern.
@@ -196,6 +206,10 @@ Hauptort Sursee.
 Hauptort Willisau.
 6. Gerichtsbezirk Entlebuch, bestehend aus den Gemeinden des Amtes Entlebuch.
 Hauptort Entlebuch.
+
+2 Bei Vereinigungen oder Aufteilungen von Gemeinden regelt der Kantonsrat durch Kantonsratsbeschluss,
+
+welchem Gerichtsbezirk diese Gemeinden zuzuteilen sind. 25a
 § 17 26
 
 B. Zusammensetzung
@@ -208,25 +222,26 @@ a.
 fünf bis elf Mitgliedern,
 
 b. einem bis drei Amtsgerichtspräsidenten aus dem Kreis der Mitglieder,
-
 c.
 
 einem bis fünf Ersatzmitgliedern 27 .
 
-2 Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Grossen Rates statt. 28
+2 Der Kantonsrat wählt die Mitglieder und die Ersatzmitglieder der Amtsgerichte auf eine Amtsdauer von
 
-3 Der Grosse Rat bestimmt für jedes Amtsgericht die Zahl der voll-, haupt- und nebenamtlichen Mitglieder,
+vier Jahren (§§ 30, 31 und 44 Abs. 1e der Kantonsverfassung). Aus den Mitgliedern wählt er den oder die
+Präsidenten. 28
 
-die Zahl der Amtsgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Er legt
-auch den Beginn der ordentlichen Amtsdauer fest. Das Amtsgericht legt den Beschäftigungsgrad der hauptund der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. 28a
+3 Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Kantonsrates statt. 28
 
-4 Die Stimmberechtigten des Gerichtsbezirks wählen die Mitglieder, Amtsgerichtspräsidenten und
+4 Der Kantonsrat bestimmt für jedes Amtsgericht die Zahl der voll-, haupt- und nebenamtlichen Mitglieder,
 
-Ersatzmitglieder des Gerichts auf eine Amtsdauer von vier Jahren. 29
+die Zahl der Amtsgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Kantonsratsbeschluss. Er
+legt auch den Beginn der ordentlichen Amtsdauer fest. Das Amtsgericht legt den Beschäftigungsgrad der
+haupt- und der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. 28
 
 5 Das Amtsgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum
 
-Ende der laufenden Amtsperiode ändern. 28a
+Ende der laufenden Amtsperiode ändern. 29
 § 17bis 30
 
 II. Zuständigkeit
@@ -251,6 +266,7 @@ Mitglied der Abteilung. Jeder Präsident ist zudem Einzelrichter.
 2 Jedes Amtsgericht konstituiert sich selbst. Es wählt einen Präsidenten als Geschäftsleiter und einen
 
 Vizepräsidenten. Im übrigen nimmt es alle ihm nach Gesetz zustehenden Wahlen vor und erlässt die
+
 administrativen Verfügungen, die in seiner Kompetenz liegen.
 § 17quater 32
 
@@ -264,7 +280,6 @@ Präsidenten wird dieser durch den Vizepräsidenten vertreten.
 
 Vorsitzende die Abteilung im Einvernehmen mit dem geschäftsleitenden Präsidenten durch ein anderes
 Mitglied.
-
 § 18 33
 
 c. Interne Zuständigkeitsordnung
@@ -320,7 +335,6 @@ erlässt das Obergericht ein Reglement.
 
 darunter ein Mitglied des Obergerichts, sowie zwei Ersatzmitgliedern. 38
 § 23 39
-
 §§ 24–26 40
 § 27 41
 § 28 42
@@ -346,6 +360,7 @@ II. Der Gerichtsbezirk Luzern-Land umfasst folgende Friedensrichterkreise:
 8. Greppen,
 9. Vitznau,
 10. Weggis,
+
 11. Horw,
 12. Kriens,
 13. Littau,
@@ -354,7 +369,6 @@ II. Der Gerichtsbezirk Luzern-Land umfasst folgende Friedensrichterkreise:
 
 III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
 1. Ballwil,
-
 2. Hochdorf,
 3. Hohenrain,
 4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil, 43a
@@ -377,6 +391,7 @@ IV. Der Gerichtsbezirk Sursee umfasst folgende Friedensrichterkreise:
 3. Mauensee,
 4. Oberkirch,
 5. Schenkon,
+
 6. Sursee,
 7. Büron,
 Ziffer 8 43c
@@ -385,7 +400,6 @@ Ziffer 8 43c
 11. Winikon,
 12. Gunzwil,
 13. Beromünster,
-
 14. Neudorf,
 15. Pfeffikon,
 16. Rickenbach,
@@ -408,6 +422,7 @@ V. Der Gerichtsbezirk Willisau umfasst folgende Friedensrichterkreise:
 5. Willisau, 43f
 Ziffer 6 43f
 7. Altishofen,
+
 8. Dagmersellen,
 9. Ebersecken,
 10. Egolzwil, bestehend aus den Gemeinden Egolzwil und Wauwil,
@@ -416,7 +431,6 @@ Ziffer 6 43f
 Ziffer 13 43g
 Ziffer 14 43h
 15. Pfaffnau,
-
 16. Reiden,
 Ziffer 17 43h
 18. Roggliswil,
@@ -439,10 +453,14 @@ VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 8. Escholzmatt,
 9. Marbach.
 
-2 Der Grosse Rat kann auf Begehren der beteiligten Gemeinden durch Dekret Friedensrichterkreise, die aus
+2 Der Kantonsrat kann auf Begehren der beteiligten Gemeinden durch Kantonsratsbeschluss
 
-mehreren Gemeinden bestehen, gemeindeweise aufteilen und mehrere Gemeinden zu einem gemeinsamen
-Friedensrichterkreis vereinigen. 44
+Friedensrichterkreise, die aus mehreren Gemeinden bestehen, gemeindeweise aufteilen und mehrere
+Gemeinden zu einem gemeinsamen Friedensrichterkreis vereinigen. 44a
+
+3 Bei Vereinigungen oder Aufteilungen von Gemeinden regelt er nach Anhörung der betroffenen Gemeinden
+
+durch Kantonsratsbeschluss, welchem Gerichtsbezirk die Gemeinden zuzuteilen sind. 44a
 § 31
 
 B. Wahl
@@ -471,6 +489,10 @@ Konkursämter
 2 Der Konkursbeamte wird vom Obergericht auf die Dauer von vier Jahren gewählt. Der gleiche
 
 Konkursbeamte kann für mehrere Kreise gewählt werden. 49
+
+3 Bei Vereinigungen oder Aufteilungen von Gemeinden regelt der Kantonsrat durch Kantonsratsbeschluss,
+
+welchem Konkurskreis die Gemeinden zuzuteilen sind. 49a
 § 33bis 50
 
 Sechster Abschnitt: Betreibungsämter
@@ -486,7 +508,11 @@ Stellvertreter. 51
 
 Betreibungskreis vereinigen. 51
 
-Absätze 3–5 51
+3 Der Regierungsrat kann bei Vereinigungen oder Aufteilungen von Gemeinden eine abweichende Regelung
+
+bewilligen. 51a
+
+Absätze 4 und 5 51
 
 Siebenter Abschnitt: Schlichtungsbehörde für Miete und Pacht 52
 § 35 53
@@ -498,7 +524,6 @@ nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen anhängig zu mac
 
 Pacht 54 .
 Zwischentitel 55
-
 § 35bis 56
 
 Achter Abschnitt: Arbeitsgericht 57
@@ -517,15 +542,19 @@ Neunter Abschnitt: Beeidigung
 
 Beeidigung
 
-Die Gerichtsbehörden werden beeidigt:
+1 Die Gerichtsbehörden werden beeidigt:
+
 a.
 
-der Obergerichtspräsident vom Grossen Rate;
+der Obergerichtspräsident vom Kantonsrate;
 
 b. die Präsidenten der untern Gerichte und die amtlichen Verteidiger vom Obergerichte; 59
+
 c. die Mitglieder, Ersatzmänner, ausserordentlichen Stellvertreter und Gerichtsbeamten vom Präsidenten
 des betreffenden Gerichtes; 59
 d. die Friedensrichter, Betreibungsbeamten und Konkursbeamten vom Gerichtspräsidenten ihres Kreises.
+
+2 Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. 59a
 
 Zehnter Abschnitt: Führung 60
 § 37bis 61
@@ -552,9 +581,9 @@ das zur Verfügung stehende Globalbudget;
 
 d. die allgemeinen Rahmenbedingungen.
 
-4 Die Leistungsaufträge haben gegenüber dem Grossen Rat informativen Charakter, ausgenommen die
+4 Die Leistungsaufträge haben gegenüber dem Kantonsrat informativen Charakter, ausgenommen die
 
-Globalbudgets, die der Grosse Rat beschliesst.
+Globalbudgets, die der Kantonsrat beschliesst.
 § 37ter 62
 
 Leistungsgruppen
@@ -571,7 +600,7 @@ Zusammenwirken selber. Das Obergericht kann entsprechende Reglemente oder Weisun
 
 Globalbudget
 
-Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Grossen Rates ein
+Das Obergericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein
 oder mehrere Globalbudgets für sich und die ihm unterstellten Gerichte und Dienststellen.
 § 37sexies 62c
 
@@ -605,8 +634,8 @@ Amtsdauer 1993–1997 unter Vorbehalt von Absatz 2 nach bisherigem Recht.
 
 2 Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus dem Amt aus oder ist in
 
-dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Grosse
-Rat einen Beschluss gemäss § 17 Absatz 2.
+dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Kantonsrat
+einen Beschluss gemäss § 17 Absatz 2.
 § 40 67a
 
 Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009
@@ -627,6 +656,7 @@ Inkrafttreten
 I. Zeitpunkt
 
 Dieses Gesetz findet Anwendung auf die Wahlen der Gerichtsbehörden für die Amtsperiode 1913/1917 und
+
 tritt im übrigen in Kraft auf den 1. Juli 1913.
 § 2 69
 §3
@@ -673,10 +703,14 @@ Die Sekretäre: J. Banz, Andr. Zimmermann
 2 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
 3 Fassung gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99).
 4 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+4a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 2 bis, 13, 17, 37, 37 bis,
+37quinquies und 39 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+4b Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 13 und 17 die Bezeichnung
+«Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 5 Gemäss Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173), wurde Absatz 1 neu gefasst und Absatz 4
 eingefügt.
-6 SRL Nr. 1
-7 Fassung gemäss Änderung vom 11. März 1997, in Kraft seit dem 1. Januar 1998 (G 1997 109).
+6 SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+7 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 8 Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995, in Kraft seit dem 1. Juli
 1995 (G 1995 263), wurde Absatz 3 eingefügt.
 9 Gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99), wurde ein neuer Absatz 4 eingefügt. Der bisherige
@@ -696,20 +730,20 @@ Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkom
 Juli 1995 (G 1995 263), wurden die Marginalie sowie die Absätze 2 und 3 neu gefasst und der bisherige Absatz 3 wird zu Absatz 4.
 20 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 1 neu gefasst und Absatz 5 wurde
 eingefügt.
-21 SRL Nr. 1
+
+21 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 22 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 23 Fassung gemäss G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem
 1. April 1965 (G XVI 618).
-
 24 SRL Nr. 280
 25 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+25a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 26 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 27 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
-28 Gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136), wurde ein neuer Absatz 2 eingefügt. Die
-bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
-28a Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 3 neu gefasst und Absatz 5 wurde
+28 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde ein neuer Absatz 2 eingefügt und die
+bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4. Der bisherige Absatz 4 wurde aufgehoben.
+29 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 3 neu gefasst und Absatz 5 wurde
 eingefügt.
-29 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
 30 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 31 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 32 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
@@ -729,11 +763,11 @@ Absatz 2 wurde neu gefasst zu Absatz 3.
 43 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 43a Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1.
 Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
+
 43b Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1.
 Januar 2007 (G 2006 225).
 43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem
 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
-
 43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in
 Kraft seit dem 1. September 2004 (G 2003 267).
 43e Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1.
@@ -745,6 +779,8 @@ Kraft seit dem 1. Januar 2006 (G 2005 197).
 43h Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal vom 24. Januar 2005,
 in Kraft seit dem 1. Januar 2006 (G 2005 84).
 44 Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem 1. Juli 1958 (G XV 414).
+44a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278), wurde Absatz 2 neu gefasst und Absatz 3
+eingefügt.
 45 Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136).
 46 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 47 Aufgehoben durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002
@@ -752,10 +788,12 @@ in Kraft seit dem 1. Januar 2006 (G 2005 84).
 48 Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
 49 Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1.
 Januar 1997 (G 1997 12).
+49a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 50 Aufgehoben durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem
 1. Januar 1997 (G 1997 12).
 51 Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar
 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die Absätze 3–5 aufgehoben.
+51a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 52 Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40) aufgehoben. Sie
 wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst
 wieder eingefügt.
@@ -764,13 +802,14 @@ wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in 
 wieder eingefügt.
 54 SRL Nr. 263
 55 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
 56 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
 57 Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275).
 58 Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275).
 59 Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
+59a Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 278).
 60 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 61 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-
 62 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 62a Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 62b Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
@@ -782,7 +821,8 @@ wieder eingefügt.
 2001 1).
 67 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 67a Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
-68 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+68 Der Hauptteil «B. Zivilprozessordnung» sowie die §§ 1–379 wurden durch das Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni
+1994, in Kraft seit dem 1. Januar 1995 (G 1994 229) aufgehoben.
 69 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 70 SRL Nr. 20
 71 G VIII 257
@@ -1345,10 +1385,6 @@ geändert
 § 30
 
 geändert
-aufgehoben
-geändert
-
-G 2006 225
 
 §§ 21, 23
 §§ 2, 13, 17, 18, 22;
@@ -1356,14 +1392,21 @@ Titel vor § 37bis; § 37bis
 §§ 37ter–37sexies
 § 30
 
-G 2007 342
-G 2008 106
+aufgehoben
+geändert
 
 § 29
-§ 40
+§ 30
 
 aufgehoben
+geändert
+
+§ 40
+§§ 2, 13, 16, 17, 30, 33,
+34, 37
+
 eingefügt
+geändert
 
 36.
 37.
@@ -1376,16 +1419,29 @@ eingefügt
 43.
 44.
 45.
+46.
+47.
 
 G über die Vereini- 15. 5. 06
 K 2006 1165
+G 2006 225
 gung der Einwohnergemeinden Hohenrain und Lieli
 Änderung
 10. 9. 07
 K 2007 2468
+G 2007 342
+G über die Vereini- 3. 12. 07
+K 2007 3408
+G 2008 101
+gung der Einwohnergemeinden Beromünster und Gunzwil
 Änderung
 3. 12. 07
 K 2007 3413
+G 2008 106
+Änderung
+28. 4. 08
+K 2008 1168
+G 2008 278
 
 3
 
