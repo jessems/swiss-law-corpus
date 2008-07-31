@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/62123/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/62126/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
 er
-1 janvier 2008
+1 août 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27 et 34 de la Constitution de la République et
@@ -1177,7 +1177,7 @@ CCNAC et les autres caisses de chômage peuvent faire l'objet d'une
 opposition écrite dans les 30 jours dès leur notification.
 17)
 
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
 
 15
 
@@ -1190,8 +1190,7 @@ jours dès leur notification auprès du Tribunal administratif.
 
 Les décisions contre lesquelles la voie de l'opposition n'est pas ouverte
 peuvent faire l'objet d'un recours dans les 30 jours dès leur notification auprès
-du Tribunal administratif; s'il s'agit de décisions incidentes, le délai de recours
-est de 10 jours.
+du Tribunal administratif; il en est de même pour les décisions incidentes.
 4
 
 La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du
