@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/115609/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115628/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ concernant l'évaluation et les décisions d'orientation à l'école
 obligatoire (ODED)
 La Direction de l'instruction publique du canton de Berne,
 vu les articles 25, 26 et 74 de la loi du 19 mars 1992 sur l'école obligatoire (LEO) [RSB 432.210] et l'article
-23a de l'ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [RSB 432.211.1] ,
+23a de l'ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée par O du 28. 5. 2008 sur l'école
+obligatoire (OEO); RSB 432.211.1],
 arrête:
 1. Champ d'application
 Art. 1
@@ -26,9 +27,10 @@ La présente ordonnance de Direction réglemente l'évaluation et les décisions
 l'enseignement primaire et dans l'enseignement secondaire du premier degré.
 Art. 2 [Teneur du 28. 5. 2004]
 Pratique uniforme [Teneur du 28. 5. 2004]
-La Conférence du corps enseignant fixe une pratique uniforme, notamment dans les domaines suivants :
-autoévaluation, information aux parents, organisation des travaux d’évaluation comparative, attitude face
-au travail et à l’apprentissage et comportement social.
+La direction d’école fixe, en collaboration avec la Conférence du corps enseignant [Teneur du 23. 6. 2008] ,
+une pratique uniforme, notamment dans les domaines suivants : autoévaluation, information aux parents,
+organisation des travaux d’évaluation comparative, attitude face au travail et à l’apprentissage et
+comportement social.
 2. Généralités concernant l'évaluation
 Art. 3
 Principes
@@ -70,6 +72,7 @@ de son attitude face au travail et à l'apprentissage ainsi que de son comportem
 
 décisions d'orientation.
 Art. 5
+
 Objectifs d'apprentissage
 1 Les objectifs d'apprentissage se fondent sur les objectifs fixés dans les plans d'études de l'école
 
@@ -251,58 +254,14 @@ des notes à partir de la 3e année.
 Art. 8
 3. Disciplines à évaluer
 1 Au cycle primaire, toutes les disciplines obligatoires sont évaluées.
-2 Au cycle secondaire du premier degré de la partie germanophone du canton, les disciplines et les
+2 Au cycle secondaire du premier degré de la partie germanophone du canton, toutes les disciplines
 
-domaines de compétences suivants entrent dans l'évaluation:
-a
-
-Deutsch,
-
-b
-
-Französisch,
-
-c
-
-Mathematik,
-
-d
-
-NMM-Natur,
-
-e
-
-NMM-Kultur / Gesellschaft,
-
-f
-
-NMM-übergreifendes Themenfeld, selbstständige Arbeit,
-
-g
-
-bildnerisches Gestalten,
-
-h
-
-technisches und/oder textiles Gestalten,
-
-i
-
-Sport,
-
-k
-
-Musik,
-
-l
-
-jede weitere im Lehrplan ausgewiesene Fremdsprache.
-
+obligatoires sont évaluées ainsi que les langues étrangères enseignées dans le cadre de l’enseignement
+facultatif. [Teneur du 23. 6. 2008]
 3 Au cycle secondaire du premier degré de la partie francophone du canton, toutes les disciplines
 
 obligatoires sont évaluées.
 Art. 9
-
 Attitude face au travail et à l’apprentissage, comportement social
 1. Rapport d’évaluation [Teneur du 28. 5. 2004]
 1 L’attitude face au travail et à l’apprentissage est évaluée [Alinéa 1 selon teneur du 28. 5. 2004]
@@ -323,6 +282,7 @@ Art. 9a [Introduit le 28. 5. 2004]
 1 Durant le semestre, en plus de l’attitude face au travail et à l’apprentissage, le comportement social de
 
 l’élève est aussi observé.
+
 2 Le comportement social est évalué dans le domaine «rapport avec autrui».
 
 Art. 10
@@ -373,17 +333,15 @@ est nettement différente dans une discipline et dans l’un de ses domaines. [I
 2004]
 
 3 ... [Abrogé le 28. 5. 2004]
-4 L'annexe 2 donne une vue d'ensemble des diverses formes d'évaluation pour les différentes années
+4 ... [Abrogé le 23. 6. 2008]
 
-scolaires.
 Art. 12
 Objectifs d'apprentissage individuels (OAI)
-1 Sur proposition de l'enseignant ou de l'enseignante et avec l'accord des parents, la commission scolaire
+1 L’autorisation de recourir à des objectifs d’apprentissage individuels est octroyée conformément à
 
-autorise le recours à des objectifs d'apprentissage individuels (OAI).
-2 Le recours à des objectifs d'apprentissage individuels dans plus de deux disciplines doit être soumis,
-
-avec l'accord des parents, à un examen d'un service psychologique pour enfants.
+l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école enfantine
+et à l’école obligatoire (OMPP) [RSB 432.271.1] . [Teneur du 23. 6. 2008]
+2 ... [Abrogé le 23. 6. 2008]
 3 Sont distingués [Alinéa 3 selon teneur du 28. 5. 2004]
 
 a
@@ -396,18 +354,17 @@ b
 les objectifs d’apprentissage individuels élevés (OAIe) pour les élèves qui obtiennent en
 permanence des résultats nettement supérieurs aux objectifs d’apprentissage.
 
-4 Il appartient à la commission scolaire de reconsidérer périodiquement la mesure prescrite.
-5 Les dispositions du décret du 21 septembre 1971 [RSB 432.271] et de l'ordonnance du 28 mars 1973
+4 Il appartient à la direction d'école [Teneur du 23. 6. 2008] de reconsidérer périodiquement la mesure
 
-régissant les classes spéciales et l'enseignement spécialisé dans les classes de la scolarité obligatoire
-[Abrogée par O du 19. 9. 2007 régissant les mesures pédagogiques particulières à l'école enfantine et à l'école
-obligatoire (OMPP); RSB 432.271.1] sont réservées.
+prescrite.
+5 ... [Abrogé le 23. 6. 2008]
 
 Art. 13 [Teneur du 28. 5. 2004]
 Evaluation des compétences à partir d'OAI
 L’évaluation est effectuée conformément aux articles 6 et 7 et porte sur la maîtrise des objectifs
 d’apprentissage individuels dans la discipline ou le domaine ou dans les disciplines ou les domaines
 concernés. Ce type d’évaluation est signalé par un astérisque dans le rapport d’évaluation avec un renvoi
+
 à un rapport complémentaire.
 Art. 14
 Objectifs d'apprentissage individuels revus à la baisse
@@ -432,7 +389,7 @@ Information
 1 La direction de l'école informe les parents et les élèves en temps utile sur l'évaluation, la procédure de
 
 passage, les décisions d'orientation et les voies de formation.
-2 La date à laquelle l'information doit avoir lieu et son contenu minimal figurent dans l'annexe 1.
+2 ... [Abrogé le 23. 6. 2008]
 
 3. Entretien avec les parents
 Art. 17
@@ -453,7 +410,6 @@ l'élève ainsi que, le cas échéant, sur le rapport d'évaluation.
 
 Art. 18
 Date
-
 1 De la 1re à la 5e année scolaire, l'entretien a lieu pendant la deuxième moitié du premier semestre.
 2 Pendant la 6e année scolaire, l'entretien se déroule avant fin février.
 3 De la 7e à la 9e année scolaire, la date de l'entretien peut être choisie librement.
@@ -501,9 +457,9 @@ h
 les absences et les dispenses énoncées à l’article 11 de l’ordonnance de Direction sur les
 absences et les dispenses à l’école obligatoire [RSB 432.213.12]. [Introduite le 16. 3. 2007]
 
-3 La commission scolaire arrête le rapport d'évaluation sur proposition de la Conférence du corps
+3 La direction d’école [Teneur du 23. 6. 2008] arrête le rapport d'évaluation sur proposition du maître ou de
 
-enseignant.
+la maîtresse de classe [Teneur du 23. 6. 2008] .
 Art. 20
 Date de remise du rapport et restitution
 1 Le rapport d'évaluation est remis
@@ -516,9 +472,9 @@ b
 
 à la fin de chaque semestre du cycle secondaire du premier degré.
 
-2 Lorsqu'un élève change d'école après le 15 mai ou le 1er décembre, le rapport d'évaluation est établi par
+2 Lorsqu'un élève change d'école après le 15 mai ou le 1 er décembre, le rapport d'évaluation est établi
 
-la commission scolaire dont dépendait l'élève.
+par la direction d'école [Teneur du 23. 6. 2008] dont dépendait l'élève.
 3 Les parents, ainsi que l'élève, confirment qu'ils ont bien reçu le rapport d'évaluation et qu'ils en ont pris
 
 connaissance en y apposant leur signature.
@@ -534,72 +490,64 @@ changement d'école de l'élève.
 premier degré.
 3 Le maître ou la maîtresse de classe gère le dossier d'évaluation.
 4 Le maître ou la maîtresse de classe transmet le dossier d'évaluation à l'élève à la fin de chaque cycle.
-5 La commission scolaire ou, si elle lui en a accordé le pouvoir, la direction de la dernière école
+5 La direction de la dernière école fréquentée par l’élève à la fin de chaque cycle conserve les données
 
-fréquentée par l'élève à la fin de chaque cycle conserve les données pendant 15 ans à compter de son
-départ.
+pendant 15 ans à compter de son départ. [Teneur du 23. 6. 2008]
 5. Décisions d'orientation
-
 5.1 Généralités
-Art. 22
+Art. 22 [Teneur du 23. 6. 2008]
 Objet
 1 Les décisions d'orientation concernent en particulier
 
 a
 
-le passage dans l'année scolaire suivante ou le semestre suivant,
+le passage dans l’année scolaire suivante ou le semestre suivant,
 
 b
 
-le redoublement d'une année scolaire,
+le redoublement d’une année scolaire,
 
 c
 
-le saut d'une année scolaire,
+le saut d’une année scolaire,
 
 d
 
-le travail sur la base d'objectifs d'apprentissage individuels,
+l’orientation vers une mesure particulière au sens de l’OMPP,
 
 e
 
-l'orientation vers l'enseignement spécialisé,
+l’orientation vers une section ou un niveau de l’enseignement secondaire du premier degré,
 
 f
 
-le passage d'une classe régulière à une classe spéciale ou inversement,
+le maintien dans une section ou un niveau de l’enseignement secondaire du premier degré,
 
 g
 
-l'orientation vers une section ou un niveau de l'enseignement secondaire du premier degré,
+le passage dans une autre section ou un autre niveau de l’enseignement secondaire du premier
+degré,
 
 h
 
-le maintien dans une section ou un niveau de l'enseignement secondaire du premier degré,
+la fréquentation de la 9e année scolaire en tant que 10e année scolaire,
 
 i
 
-le passage dans une autre section ou un autre niveau de l'enseignement secondaire du premier
-degré,
+dans la partie germanophone du canton, la fréquentation de la préparation aux écoles
+moyennes,
 
 k
 
-la fréquentation de la 9e année scolaire en tant que 10e année scolaire, [Teneur du 28. 5. 2004]
+dans la partie germanophone du canton, l’admission à l’enseignement gymnasial en 9e année
+scolaire,
 
 l
 
-dans la partie germanophone du canton, la fréquentation de la préparation aux écoles
-moyennes, [Teneur du 28. 5. 2004]
+dans la partie germanophone du canton, l’admission dans les écoles supérieures de commerce,
+les écoles de culture générale ou les écoles de maturité professionnelle.
 
-m dans la partie germanophone du canton, le passage à l’enseignement gymnasial en 9e année
-scolaire, [Teneur du 28. 5. 2004]
-n
-
-dans la partie germanophone du canton, le passage dans les écoles supérieures de commerce,
-les écoles de maturité spécialisée ou les écoles de maturité professionnelle. [Teneur du 28. 5.
-2004]
-
-2 La commission scolaire rend les décisions d'orientation.
+2 La direction d'école rend les décisions d'orientation.
 
 Art. 23
 Redoublement
@@ -608,34 +556,33 @@ Redoublement
 sa scolarité obligatoire.
 2 Dans des cas motivés, en particulier lors d'une absence prolongée de l'élève pour raisons de santé,
 
-lorsque l'élève a déménagé ou lorsqu'il ou elle est de langue étrangère, la commission scolaire peut
-autoriser un second redoublement.
-3 La commission scolaire peut autoriser le redoublement volontaire d'une année scolaire pour de justes
+lorsque l'élève a déménagé ou lorsqu'il ou elle est de langue étrangère, la direction d'école [Teneur du 23.
+6. 2008] peut autoriser un second redoublement.
+3 La direction d'école [Teneur du 23. 6. 2008] peut autoriser le redoublement volontaire d'une année
 
-motifs.
+scolaire pour de justes motifs.
 5.2 Promotion au cycle primaire
 Art. 24
 1 En principe, les élèves passent dans l'année scolaire suivante.
 2 Lorsque l’élève n’obtient pas des résultats suffisants dans la majorité des disciplines obligatoires et
 
 qu’une orientation vers une classe spéciale n’est pas indiquée, il ou elle redouble l’année scolaire. La
-commission scolaire peut toutefois autoriser le passage dans l’année scolaire suivante si l’attitude face au
-travail et à l’apprentissage ainsi que le comportement social le justifient. [Teneur du 28. 5. 2004]
+direction d'école [Teneur du 23. 6. 2008] peut toutefois autoriser le passage dans l’année scolaire suivante
+si l’attitude face au travail et à l’apprentissage ainsi que le comportement social le justifient. [Teneur du 28.
+5. 2004]
+
 5.3 Passage au cycle secondaire du premier degré
 Art. 25
 Objectif
 L'objectif de la procédure de passage est d'orienter les élèves vers la section et, le cas échéant, le niveau
 du cycle secondaire du premier degré correspondant à leurs aptitudes et à leur développement présumé
 et dans lesquels ils pourront le mieux progresser.
-
 Art. 26
-Calendrier et compétences
-L'annexe 3 récapitule le déroulement de la procédure de passage et les compétences des différents
-intervenants.
+... [Abrogé le 23. 6. 2008]
 Art. 27
 Dérogation à la procédure de passage
-La commission scolaire peut déroger aux prescriptions de la procédure de passage lorsque de justes
-motifs l'exigent et que les parents ont donné leur accord.
+La direction d'école [Teneur du 23. 6. 2008] peut déroger aux prescriptions de la procédure de passage
+lorsque de justes motifs l'exigent et que les parents ont donné leur accord.
 Art. 28
 Objectivation de l'évaluation
 1 Le corps enseignant de 6e année scolaire d'une zone de recrutement d'une école du cycle secondaire
@@ -647,14 +594,15 @@ du premier degré organise des travaux d'évaluation comparative pendant l'ensei
 du premier degré qui accueillent les élèves collaborent à la planification, au développement et à l'analyse
 des travaux d'évaluation comparative.
 Art. 29
+
 Partage d'expériences
 1 Les enseignants et les enseignantes de la 5e et de la 6e années scolaires partagent régulièrement leurs
 
 expériences.
 2 Au premier semestre, les enseignants et les enseignantes du cycle secondaire du premier degré
 
-informent les enseignants et les enseignantes du cycle primaire des résultats des élèves, avec l'accord
-des parents. Cette information est donnée conformément aux critères du rapport de passage.
+informent les enseignants et les enseignantes du cycle primaire des résultats des élèves. Cette information
+est donnée conformément aux critères du rapport de passage. [Teneur du 23. 6. 2008]
 Art. 30
 Elèves soumis à la procédure
 Tous les élèves de la 6e année scolaire doivent être soumis à la procédure de passage.
@@ -737,6 +685,7 @@ enseignantes et de son propre point de vue.
 
 Art. 34
 2. Entretien et proposition d'orientation commune
+
 1 Avant la fin du mois de février de la 6e année scolaire, le maître ou la maîtresse de classe organise un
 
 entretien de passage avec les parents et l'élève et, le cas échéant, avec le concours d'autres enseignants
@@ -744,29 +693,29 @@ et enseignantes.
 2 L'entretien de passage a pour objectif d'aboutir à une proposition d'orientation commune.
 3 Le maître ou la maîtresse de classe complète la fiche de passage par la proposition d'orientation
 
-commune destinée à la commission scolaire.
+commune destinée à la direction d'école [Teneur du 23. 6. 2008] .
 Art. 35
 3. Conciliation
 1 Lorsqu'aucune proposition commune ne peut être faite, un entretien de conciliation est organisé.
-2 Au moins un membre de la commission scolaire doit assister à l'entretien de conciliation. Le maître ou la
+2 La direction d'école [Teneur du 23. 6. 2008] doit assister à l'entretien de conciliation. Le maître ou la
 
 maîtresse de classe et les parents peuvent inviter d'autres personnes à y assister. Les noms de ces
 dernières doivent être communiqués à temps à tous les partenaires.
-3 En lieu et place de l'entretien de conciliation, la commission scolaire peut organiser une consultation
+3 En lieu et place de l'entretien de conciliation, la direction d'école [Teneur du 23. 6. 2008] peut organiser
 
-écrite.
+une consultation écrite.
 4 Lorsqu'un accord est trouvé, le maître ou la maîtresse de classe complète la fiche de passage par la
 
-proposition d'orientation commune destinée à la commission scolaire.
+proposition d'orientation commune destinée à la direction d'école [Teneur du 23. 6. 2008] .
 5 Lorsqu'aucun accord n'est trouvé, le maître ou la maîtresse de classe et les parents adressent chacun
 
-une proposition d'orientation à la commission scolaire.
+une proposition d'orientation à la direction d'école [Teneur du 23. 6. 2008] .
 Art. 36
 Décision d'orientation
-1 La commission scolaire responsable de la 6e année scolaire décide de l'orientation de l'élève vers un
+1 La direction d'école [Teneur du 23. 6. 2008] responsable de la 6e année scolaire décide de l'orientation
 
-type d'école et, le cas échéant, un niveau de l'enseignement secondaire du premier degré sur la base de
-la fiche de passage.
+de l'élève vers un type d'école et, le cas échéant, un niveau de l'enseignement secondaire du premier
+degré sur la base de la fiche de passage.
 2 Dans les écoles à enseignements coordonnés de la partie germanophone du canton, l'orientation vers
 
 une école générale ou une école secondaire ou un niveau spécial de l'école secondaire se fait dans les
@@ -779,7 +728,6 @@ B (exigences moyennes) ou le niveau A (exigences élevées) se fait dans les dis
 
 spécial de l'école secondaire dans au moins deux des trois disciplines «allemand», «français» ou
 «mathématiques» est considéré comme un ou une élève du type d'école correspondant.
-
 5 Dans la partie francophone du canton, l'orientation vers une section se fait conformément à l'article 49.
 6 Dans la partie germanophone du canton, la décision doit être notifiée aux parents fin mars au plus tard.
 7 Dans la partie francophone du canton, la décision doit être notifiée aux parents fin février au plus tard.
@@ -790,19 +738,20 @@ Semestre probatoire dans la partie germanophone du canton
 
 des classes secondaires et des classes secondaires spéciales ainsi que pour les élèves suivant certaines
 disciplines au niveau de l’école secondaire ou de l’école secondaire spéciale. [Teneur du 28. 5. 2004]
-2 La commission scolaire prend la décision d'orientation sur la base de l'évaluation du semestre
+2 La direction d'école [Teneur du 23. 6. 2008] prend la décision d'orientation sur la base de l'évaluation du
 
-probatoire. Pour le reste, les conditions régissant les décisions d'orientation dans l'enseignement
+semestre probatoire. Pour le reste, les conditions régissant les décisions d'orientation dans l'enseignement
 secondaire du premier degré s'appliquent par analogie.
 Art. 38
 Semestre probatoire dans la partie francophone du canton
 1 Le premier semestre de la 7e année scolaire est considéré comme semestre probatoire pour tous les
 
 élèves.
-2 La commission scolaire prend la décision d'orientation sur la base de l'évaluation du semestre
+2 La direction d'école [Teneur du 23. 6. 2008] prend la décision d'orientation sur la base de l'évaluation du
 
-probatoire. Pour le reste, les conditions régissant les décisions d'orientation dans l'enseignement
+semestre probatoire. Pour le reste, les conditions régissant les décisions d'orientation dans l'enseignement
 secondaire du premier degré s'appliquent par analogie.
+
 Art. 39
 Admission après la 7e année scolaire dans la partie germanophone du canton
 1 Les élèves des écoles générales peuvent redoubler leur 7e année scolaire à l'école secondaire lorsqu'il
@@ -836,7 +785,6 @@ Art. 41 [Teneur du 28. 5. 2004]
 2. Ecole générale
 Lorsque l’élève n’obtient pas des notes suffisantes pendant deux semestres consécutifs dans la majorité
 des disciplines et domaines définis à l’article 8, alinéa 2, il ou elle redouble les deux derniers semestres.
-
 Art. 42
 Passage dans un type d'école supérieur
 Un ou une élève passe dans le type d'école supérieur lorsqu'il est fondé de penser qu'il ou elle peut
@@ -865,29 +813,28 @@ des disciplines «allemand», «français» ou «mathématiques» et remplit les
 
 penser qu'il ou elle peut satisfaire aux exigences de l'enseignement qui y est dispensé.
 Art. 44
+
 Cas particuliers
-La commission scolaire peut déroger aux dispositions des articles 40 à 43 pour de justes motifs.
+La direction d'école [Teneur du 23. 6. 2008] peut déroger aux dispositions des articles 40 à 43 pour de
+justes motifs.
 Art. 45 [Teneur du 28. 5. 2004]
 Préparation aux écoles moyennes
 Lorsqu’il est fondé de penser qu’un élève du secondaire atteint les objectifs d’apprentissage de la
-préparation aux écoles moyennes, la commission scolaire l’autorise à suivre cette préparation.
-Art. 46
+préparation aux écoles moyennes, la direction d'école [Teneur du 23. 6. 2008] l’autorise à suivre cette
+préparation.
+Art. 46 [Teneur du 23. 6. 2008]
 Enseignement gymnasial en 9e année scolaire
-Le passage dans l'enseignement gymnasial en 9e année scolaire ainsi que les promotions et les
-possibilités de redoublement sont réglés dans l'ordonnance de Direction du 3 juillet 1997 concernant
-l'accès à la formation gymnasiale et l'enseignement dans les écoles de maturité (ODEMa) [RSB
-433.111.1].
-Art. 47
-Ecole supérieure de commerce, école de maturité professionnelle et école de maturité spécialisée [Teneur
-du 28. 5. 2004]
-1 Le passage dans une école supérieure de commerce ou dans une école de maturité professionnelle est
+L’admission à l'enseignement gymnasial de 9e année scolaire ainsi que les promotions et les possibilités
+de redoublement sont régies par les dispositions de la législation sur les écoles moyennes.
+Art. 47 [Teneur du 23. 6. 2008]
+Ecole supérieure de commerce, école de maturité professionnelle et école de culture générale [Teneur du
+23. 6. 2008]
+1 L’admission dans une école supérieure de commerce ou dans une école de maturité professionnelle est
 
-régi par l’ordonnance de Direction du 15 janvier 2001 sur la formation et l’orientation professionnelles
-(ODFOP) [Abrogée par OD du 6. 4. 2006 sur la formation professionnelle, la formation continue et l'orientation
-professionnelle; RSB 435.111.1]. [Teneur du 28. 5. 2004]
-2 Le passage dans une école de maturité spécialisée est régi par la législation sur les écoles cantonales
+régie par les dispositions de la législation sur la formation professionnelle.
+2 L’admission à une formation en école de culture générale est régie par les dispositions de la législation
 
-de maturité spécialisée. [Introduit le 28. 5. 2004]
+sur les écoles moyennes.
 5.4.2 Dans la partie francophone du canton
 Art. 48
 Définition des sections
@@ -937,6 +884,7 @@ ou elle est apte à satisfaire aux exigences de ce niveau.
 3 Un ou une élève passe dans le niveau inférieur s’il ou si elle n’obtient pas de note suffisante à la fin d’un
 
 semestre. [Teneur du 28. 5. 2004]
+
 Art. 51
 Section
 1 En principe, les élèves passent au semestre suivant en restant dans la même section.
@@ -964,7 +912,8 @@ exigences suivantes pendant deux semestres consécutifs: deux niveaux C avec au 
 plus de quatre notes insuffisantes dans les autres disciplines obligatoires. [Teneur du 28. 5. 2004]
 Art. 52
 Cas particuliers
-La commission scolaire peut déroger aux dispositions des articles 50 et 51 pour de justes motifs.
+La direction d'école [Teneur du 23. 6. 2008] peut déroger aux dispositions des articles 50 et 51 pour de
+justes motifs.
 6. Documents
 Art. 53
 1 La Direction de l'instruction publique fournit les documents suivants:
@@ -1015,6 +964,7 @@ Orientation vers le type d'école dans la partie germanophone du canton
 
 scolaire 2003/2004 seront soumises aux Weisungen vom 31. Juli 1995 über die Beurteilung und die
 Schullaufbahnentscheide an der Sekundarstufe I der Volksschule.
+
 2 Lorsqu'un ou une élève de 8e ou de 9e année scolaire ne remplit pas les conditions de promotion
 
 énoncées à l'article 40, alinéa 2 à la fin du premier semestre de l'année scolaire 2003/2004, il ou elle
@@ -1049,7 +999,6 @@ Schullaufbahnentscheide an der Sekundarstufe I der Volksschule.
 année scolaire ne remplit pas les conditions énoncées à l'article 43, alinéa 2 pour rester au niveau où il ou
 elle se trouve, il ou elle passe dans un niveau inférieur dans la discipline concernée, s'il ou si elle n'atteint
 parfois pas, la plupart du temps pas ou jamais les exigences fondamentales dans la discipline concernée
-
 au 2e semestre de l'année scolaire 2002/2003.
 Art. 59
 Orientation vers un niveau dans le cadre des enseignements coordonnés dans la partie francophone du
@@ -1066,12 +1015,14 @@ Art. 60
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance de Direction du 3 juillet 1997 concernant l'accès à la formation gymnasiale et
-l'enseignement dans les écoles de maturité [RSB 433.111.1] :
+l'enseignement dans les écoles de maturité [Abrogée par OD du 27. 5. 2008 sur les écoles
+moyennes (ODEM); RSB 433.121.1]:
 2. Directives du 1er juillet 1993 concernant la mise en place de structures à enseignements
 coordonnés dans l'enseignement secondaire du premier degré:
 Art. 61
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
+
 1. Weisungen vom 18. September 1995 über die Beurteilung und die Schullaufbahnentscheide an
 der Primarstufe der Volksschule (n'existent qu'en allemand),
 2. directives du 18 septembre 1995 concernant l'évaluation et les décisions relatives à la suite du
@@ -1089,241 +1040,7 @@ Entrée en vigueur
 La présente ordonnance de Direction entre en vigueur le 1er août 2003.
 Berne, le 7 mai 2002
 Le directeur de l'instruction publique: Annoni
-Annexe 1
-Information
-Quand
-
-Quoi
-
-Début de la 1re année scolaire
-
-Principes de l'évaluation, formes d'évaluation et
-décisions d'orientation en 1re et en 2e années
-scolaires
-
-Début de la 3e année scolaire
-
-Principes de l'évaluation, formes d'évaluation et
-décisions d'orientation de la 3e à la 6e année
-scolaire
-
-Début de la 5e année scolaire
-
-Procédure de passage et voies de formation
-possibles au cycle secondaire du 1er degré
-
-Début de la 7e année scolaire
-
-Principes de l'évaluation, formes d'évaluation et
-décisions d'orientation de la 7e à la 9e année
-scolaire et autres voies de formation
-professionnelles et scolaires
-
-Début de la 8e année scolaire
-
-Autres voies de formation professionnelles et
-scolaires
-
-Annexe 2
-Forme d'évaluation par degré
-Année scolaire
-
-Date libre
-
-Premier semestre
-
-Deuxième semestre
-
-1re
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-
-2e
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-
-3e
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-avec notes
-
-4e
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-avec notes
-
-5e
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-avec notes
-
-6e
-
-Rapport et fiche de
-passage remis aux
-parents
-
-Entretien de passage et
-décision d'orientation
-Rapport d'évaluation
-avec notes
-
-7e
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-avec notes
-
-Rapport d'évaluation
-avec notes
-
-8e
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-avec notes
-
-Rapport d'évaluation
-avec notes
-
-9e
-
-Entretien avec les
-parents
-
-Rapport d'évaluation
-avec notes
-
-Rapport d'évaluation
-avec notes
-
-Annexe 3
-Tableau récapitulatif de la procédure de passage dans la partie germanophone du canton
-Quand
-
-Quoi
-
-Qui
-
-Information concernant la
-procédure de passage et les
-voies de formation possibles au
-cycle secondaire du premier
-degré
-
-Corps enseignant de l'école
-d'origine
-
-Travaux d'évaluation
-comparative
-
-Corps enseignant de l'école
-d'origine et de l'école d'accueil
-
-5e année scolaire
-1er semestre
-
-6e année scolaire
-1er semestre
-
-Fin du 1er semestre
-
-Remise du rapport de passage
-et de la fiche de passage aux
-parents
-
-Maître ou maîtresse de classe
-
-Avant fin février
-
-Entretien de passage
-
-Maître ou maîtresse de classe
-
-Avant fin mars
-
-Eventuel entretien de conciliation Maître ou maîtresse de classe et
-commission scolaire
-
-Avant fin mars
-
-Décision d'orientation
-
-Commission scolaire
-
-Tableau récapitulatif de la procédure de passage dans la partie francophone du canton
-Quand
-
-Quoi
-
-Qui
-
-Information concernant la
-procédure de passage et les
-voies de formation possibles au
-cycle secondaire du premier
-degré
-
-Corps enseignant de l'école
-d'origine
-
-1er semestre
-
-Travaux d'évaluation
-comparative
-
-Corps enseignant de l'école
-d'origine et de l'école d'accueil
-
-Fin janvier
-
-Remise du rapport de passage
-et de la fiche de passage aux
-parents
-
-Maître ou maîtresse de classe
-
-Avant mi-février
-
-Entretien de passage
-
-Maître ou maîtresse de classe
-
-Avant fin février
-
-Eventuel entretien de conciliation Maître ou maîtresse de classe et
-commission scolaire
-
-Avant fin février
-
-Décision d'orientation
-
-5e année scolaire
-1er semestre
-
-6e année scolaire
-
-Commission scolaire
-
+Annexes 1 à 3 [Abrogées le 23. 6. 2008]
 Appendice
 7.5.2002 OD
 ROB 02–34; en vigueur dès le 1. 8. 2003
@@ -1341,3 +1058,5 @@ deuxième semestre de l’année scolaire 2003/04.
 16.3.2007 OD
 ROB 07–56 (art. 12); O de Direction sur les absences et les dispenses à l'école obligatoire (ODAD); en
 vigueur dès le 1. 8. 2007
+23.6.2008 OD
+ROB 08–71; en vigueur dès le 1. 8. 2008
