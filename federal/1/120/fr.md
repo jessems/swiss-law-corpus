@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-120
 Loi fédérale
 instituant des mesures visant au maintien
 de la sûreté intérieure
+
+120
+
 (LMSI)
-du 21 mars 1997 (Etat le 1er janvier 2008)
+du 21 mars 1997 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 54, al. 1, et 57, al. 2, de la Constitution1,
@@ -142,9 +144,9 @@ Principe
 1 Chaque canton est responsable au premier chef de la sûreté intérieure sur son ter-
 
 ritoire.
-2 Dans la mesure où aux termes de la Constitution fédérale7 et de la loi, la Confédé-
+2 Dans la mesure où aux termes de la Constitution7 et de la loi, la Confédération est
 
-ration est responsable de la sûreté intérieure, les cantons l’assistent sur les plans de
+responsable de la sûreté intérieure, les cantons l’assistent sur les plans de
 l’administration et de l’exécution.
 Art. 5
 
@@ -167,7 +169,8 @@ ordonne des mesures spécifiques en cas de menaces particulières.
 
 2 Il règle la répartition des tâches entre l’Office fédéral de la police (office fédéral) et
 
-les organes de la sécurité militaire en période de service d’appui ou de service actif.10
+les organes de la sécurité militaire en période de service d’appui ou de service
+actif.10
 3 L’office fédéral accomplit les tâches fédérales définies par la présente loi, dans la
 
 mesure où elles ne sont pas attribuées à un autre organe.
@@ -193,8 +196,8 @@ cantonale de surveillance.
 10
 
 RS 101
-Nouvelle teneur selon le ch. II 1 de l'annexe à la loi du 22 juin 2007 sur l'Etat hôte, en
-vigueur depuis le 1er janv. 2008 (RS 192.12).
+Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
+en vigueur depuis le 1er janv. 2008 (RS 192.12).
 RS 192.12
 Nouvelle teneur selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
@@ -286,7 +289,8 @@ de l’obligation de maintenir le secret, ne peuvent pas être publiés;
 
 b.
 
-les organisations et groupements dont l’activité ou les membres sont concrètement soupçonnés de menacer la sûreté intérieure ou extérieure et au sujet desquels il y a lieu de communiquer toutes les informations possibles.
+les organisations et groupements dont l’activité ou les membres sont concrètement soupçonnés de menacer la sûreté intérieure ou extérieure et au
+sujet desquels il y a lieu de communiquer toutes les informations possibles.
 
 3 Le département soumet la liste une fois par an à l’approbation du Conseil fédéral,
 puis à la Délégation des commissions de gestion pour qu’elle en prenne connaissance.
@@ -319,7 +323,8 @@ militaires;
 c.
 
 autorités de police des étrangers et autres autorités fédérales et cantonales
-compétentes en matière d’entrée et de séjour des étrangers ainsi qu’en matière d’asile;
+compétentes en matière d’entrée et de séjour des étrangers ainsi qu’en
+matière d’asile;
 
 d.
 
@@ -341,15 +346,13 @@ biens.
 
 2 Ils communiquent spontanément des renseignements à l’office fédéral lorsqu’ils
 
-décèlent des menaces concrètes pour la sûreté intérieure ou extérieure. Ils fournis-
-
+décèlent des menaces concrètes pour la sûreté intérieure ou extérieure. Ils fournissent également des renseignements conformément à leur mission générale d’information (art. 11) ou à des mandats de l’office fédéral dans des cas particuliers.
 5
 
 120
 
 Sécurité de la Confédération
 
-sent également des renseignements conformément à leur mission générale d’information (art. 11) ou à des mandats de l’office fédéral dans des cas particuliers.
 3 Le Conseil fédéral peut obliger, pour une période limitée, d’autres autorités, offices
 
 ou organisations accomplissant des tâches de service public à transmettre les renseignements nécessaires pour déceler une menace concrète pour la sûreté intérieure ou
@@ -412,14 +415,6 @@ b.
 
 de demandes de renseignements;
 
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3703 3709; FF 2005 5285).
-RS 172.021
-
-Mesures visant au maintien de la sûreté intérieure
-
 c.
 
 de la consultation de documents officiels;
@@ -427,6 +422,14 @@ de la consultation de documents officiels;
 d.
 
 de la réception et de l’exploitation de communications;
+
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3703 3709; FF 2005 5285).
+RS 172.021
+
+Mesures visant au maintien de la sûreté intérieure
 
 120
 
@@ -480,9 +483,13 @@ de la protection des données garantit la qualité et la pertinence des données
 
 matière pénale en soit informée simultanément, l’office fédéral peut traiter dans le
 système d’information, en se référant aux personnes concernées, les données suivantes issues des recherches de police judiciaire:
+a.
 
 14
 
+les données relatives à des personnes inculpées, si des indices permettent
+d’en espérer des renseignements concernant une mise en danger de la sûreté
+intérieure ou extérieure;
 Nouvelle teneur de la phrase selon le ch. I de la LF du 24 mars 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 3703 3709; FF 2005 5285).
 
@@ -491,12 +498,6 @@ Nouvelle teneur de la phrase selon le ch. I de la LF du 24 mars 2006, en vigueur
 120
 
 Sécurité de la Confédération
-
-a.
-
-les données relatives à des personnes inculpées, si des indices permettent
-d’en espérer des renseignements concernant une mise en danger de la sûreté
-intérieure ou extérieure;
 
 b.
 
@@ -555,16 +556,16 @@ b.
 
 si elle est nécessaire afin d’éviter un danger grave immédiat;
 
+c.
+
+si elle est nécessaire pour motiver une demande de renseignements.
+
 RS 311.0
 RS 312.0
 
 Mesures visant au maintien de la sûreté intérieure
 
-c.
-
 120
-
-si elle est nécessaire pour motiver une demande de renseignements.
 
 3 L’office fédéral peut, dans des cas particuliers, communiquer des données person-
 
@@ -772,9 +773,6 @@ Exécution du contrôle de sécurité
 1 Le Conseil fédéral désigne un service spécialisé chargé de procéder aux contrôles
 
 de sécurité en collaboration avec l’office fédéral.
-2 Le service spécialisé informe la personne contrôlée du résultat des investigations et
-
-de l’appréciation du risque pour la sécurité. La personne contrôlée peut, dans les dix
 
 11
 
@@ -782,14 +780,17 @@ de l’appréciation du risque pour la sécurité. La personne contrôlée peut,
 
 Sécurité de la Confédération
 
+2 Le service spécialisé informe la personne contrôlée du résultat des investigations et
+
+de l’appréciation du risque pour la sécurité. La personne contrôlée peut, dans les dix
 jours, prendre connaissance du dossier de contrôle et demander la rectification des
 données erronées; s’agissant de documents de la Confédération, elle peut en outre
 exiger la suppression de données obsolètes ou l’apposition d’une remarque de contestation. L’art. 9 LPD21 est applicable à la restriction de la communication de
 renseignements.
 3 Lorsque la déclaration de sécurité n’est pas délivrée ou qu’elle est assortie de
 
-réserves, la personne concernée peut se pourvoir auprès d’une autorité de recours
-indépendante de l’administration.
+réserves, la personne concernée peut se pourvoir auprès du Tribunal administratif
+fédéral.22
 4 Le service spécialisé soumet par écrit son appréciation du risque pour la sécurité à
 
 l’autorité qui nomme ou attribue la fonction ou le mandat. L’autorité compétente à
@@ -798,8 +799,7 @@ fixe les compétences pour les contrôles de sécurité effectués selon l’art
 let. d.
 5 Le Conseil fédéral fixe les modalités du contrôle de sécurité, notamment les droits
 de consultation des personnes concernées et de l’autorité de nomination ainsi que la
-conservation, l’utilisation ultérieure et l’élimination des données. Il nomme
-l’autorité de recours et arrête la procédure.
+conservation, l’utilisation ultérieure et l’élimination des données. …23
 
 Section 5
 Tâches relatives à la protection des personnes et des bâtiments
@@ -818,17 +818,31 @@ des bâtiments dont la Confédération doit garantir la sécurité en vertu du d
 
 besoin ou de menace accrue, les mettre à la disposition des autorités cantonales,
 après concertation avec les gouvernements cantonaux.
+
+21
+22
+
+23
+
+12
+
+RS 235.1
+Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+Phrase abrogée par le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle
+du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+
+Mesures visant au maintien de la sûreté intérieure
+
 Art. 23
 1
+
+120
 
 Protection des autorités fédérales
 
 Le Conseil fédéral désigne:
-
-21
-
-12
-
 a.
 
 les personnes bénéficiant de mesures de protection;
@@ -843,16 +857,10 @@ c.
 les bâtiments et les manifestations pour lesquels les tâches de protection sont
 confiées à d’autres services.
 
-RS 235.1
-
-Mesures visant au maintien de la sûreté intérieure
-
-120
-
 2 Dans tous les bâtiments qui abritent des autorités fédérales, le droit de police
 
 (art. 14 de la LF du 26 mars 1934 sur les garanties politiques et de police en faveur
-de la Confédération, LGar22) est exercé par les chefs des départements, groupements, offices ou autres autorités fédérales qui y sont installés. Ils prennent les
+de la Confédération, LGar24) est exercé par les chefs des départements, groupements, offices ou autres autorités fédérales qui y sont installés. Ils prennent les
 mesures de protection adéquates après entente avec l’office fédéral.
 3 Les cantons assurent la protection des autres biens de la Confédération dans la
 
@@ -877,7 +885,19 @@ Suisse en vertu du droit international public; au besoin, ils collaborent avec l
 établies sur leur territoire ou avec les autorités de police étrangères compétentes pour
 les questions de la sécurité dans les régions frontalières.
 
-Section 5a23
+24
+
+[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe
+ch. 1 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]. Voir actuellement la
+loi du 13 déc. 2002 sur le Parlement (RS 171.10).
+
+13
+
+120
+
+Sécurité de la Confédération
+
+Section 5a25
 Mesures contre la violence lors de manifestations sportives
 Art. 24a
 
@@ -890,26 +910,8 @@ lors de manifestations sportives organisées en Suisse ou à l’étranger.
 2 Les informations relatives aux personnes contre lesquelles des mesures telles que
 
 des interdictions de pénétrer dans des stades ou des mesures visées aux art. 24b à
-
-22
-
-23
-
-[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe
-ch. 1 414, 2003 2133 annexe ch. 3. RO 2003 3543 annexe ch. I 1]. Voir actuellement la
-loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3703 3709; FF 2005 5285).
-
-13
-
-120
-
-Sécurité de la Confédération
-
 24e ont été prononcées peuvent être saisies dans le système d’information dans les
 cas suivants:
-
 a.
 
 la mesure a été prononcée ou confirmée par une autorité judiciaire;
@@ -921,7 +923,8 @@ autorités compétentes;
 
 c.
 
-la mesure est nécessaire pour assurer la sécurité de personnes ou de la manifestation sportive considérée et il peut être rendu vraisemblable que la mesure est justifiée.
+la mesure est nécessaire pour assurer la sécurité de personnes ou de la manifestation sportive considérée et il peut être rendu vraisemblable que la
+mesure est justifiée.
 
 3 Le système d’information électronique peut contenir les données suivantes: photo;
 nom; prénom; date de naissance; lieu de naissance; lieu d’origine; adresse; type de
@@ -947,6 +950,17 @@ cantonaux et règle les droits d’accès.
 
 l’al. 1 aux organisateurs de manifestations sportives en Suisse si elles sont nécessaires pour ordonner des mesures visant à empêcher les violences lors de certaines
 manifestations. Les destinataires des données sont autorisés à les communiquer à des
+25
+
+14
+
+Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3703 3709; FF 2005 5285).
+
+Mesures visant au maintien de la sûreté intérieure
+
+120
+
 tiers uniquement dans le cadre de l’application de ces mesures. Le Conseil fédéral
 fixe les modalités du traitement des données par les destinataires et par des tiers.
 9 L’office fédéral et l’observatoire peuvent communiquer des données personnelles à
@@ -956,17 +970,11 @@ soumise aux conditions mentionnées à l’art. 17, al. 3 à 5. Les données ne 
 ordonner des mesures visant à empêcher les violences lors de manifestations sportives. La protection des sources doit être garantie.
 10 Le droit d’obtenir des renseignements sur les données figurant dans le système
 d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de
-
-14
-
-Mesures visant au maintien de la sûreté intérieure
-
-120
-
-la loi fédérale du 19 juin 1992 sur la protection des données24. L’office fédéral
+la loi fédérale du 19 juin 1992 sur la protection des données26. L’office fédéral
 informe la personne visée de l’enregistrement et de l’effacement des données la
 concernant dans le système d’information.
-Art. 24b25
+
+Art. 24b27
 
 Interdiction de périmètre
 
@@ -991,7 +999,8 @@ Interdiction de se rendre dans un pays donné
 de quitter la Suisse pour se rendre dans un pays donné aux conditions suivantes:
 a.
 
-une interdiction de périmètre au sens de l’art. 24b a été prononcée à son encontre;
+une interdiction de périmètre au sens de l’art. 24b a été prononcée à son
+encontre;
 
 b.
 
@@ -1005,6 +1014,18 @@ violence dans le pays de destination.
 3 L’interdiction de se rendre dans un pays donné prend effet au plus tôt trois jours
 
 avant et prend fin au plus tard un jour après la manifestation sportive.
+26
+27
+
+RS 235.1
+Cet article est applicable jusqu’au 31 déc. 2009.
+
+15
+
+120
+
+Sécurité de la Confédération
+
 4 Pendant la durée de la mesure, il est interdit de quitter la Suisse en vue de se rendre
 
 dans le pays de destination. L’office fédéral peut accorder des dérogations si la
@@ -1014,23 +1035,8 @@ personne visée invoque de justes motifs pour séjourner dans le pays de destina
 cantons et l’observatoire peuvent demander que de telles interdictions soient prononcées.
 6 L’interdiction de se rendre dans un pays donné est inscrite dans le système de
 
-recherche informatisé de police (RIPOL; art. 351bis du code pénal26).
-24
-25
-26
-
-RS 235.1; FF 2006 3421
-Cet article est applicable jusqu’au 31 déc. 2009.
-RS 311.0. A l’entrée en vigueur de la révision du 13 déc. 2002 de la Partie générale du
-code pénal (FF 2002 7658), cet article devient l’art. 349.
-
-15
-
-120
-
-Sécurité de la Confédération
-
-Art. 24d27
+recherche informatisé de police (RIPOL; art. 351bis du code pénal28).
+Art. 24d29
 
 Obligation de se présenter à la police
 
@@ -1059,7 +1065,7 @@ personne visée pour déterminer le lieu et les heures où elle devra se présen
 présenter à la police. L’observatoire peut demander que de telles obligations soient
 prononcées.
 
-Art. 24e28
+Art. 24e30
 
 Garde à vue
 
@@ -1079,6 +1085,21 @@ violence.
 2 La garde à vue doit prendre fin lorsque les conditions l’ayant justifiée ne sont plus
 
 réunies, mais au plus tard après 24 heures.
+28
+29
+30
+
+16
+
+RS 311.0. A l’entrée en vigueur de la révision du 13 déc. 2002 de la Partie générale du
+code pénal (FF 2002 7658), cet article devient l’art. 349.
+Cet article est applicable jusqu’au 31 déc. 2009.
+Cet article est applicable jusqu’au 31 déc. 2009.
+
+Mesures visant au maintien de la sûreté intérieure
+
+120
+
 3 La personne visée doit se présenter au poste de police de son lieu de domicile ou à
 
 un autre poste de police mentionné dans la décision à la date et à l’heure indiquées et
@@ -1094,19 +1115,7 @@ est conforme à la loi.
 sonne visée est domiciliée ou par les autorités du canton dans lequel les actes de
 violence risquent d’être commis. La décision des autorités du canton dans lequel les
 actes de violence risquent d’être commis prime.
-27
-28
-
-16
-
-Cet article est applicable jusqu’au 31 déc. 2009.
-Cet article est applicable jusqu’au 31 déc. 2009.
-
-Mesures visant au maintien de la sûreté intérieure
-
 Art. 24f
-
-120
 
 Age minimum
 
@@ -1130,8 +1139,10 @@ Compétence et procédure
 art. 24b, 24d et 24e.
 2 Toute décision portant sur des mesures prises en vertu de la présente section doit
 
-mentionner la teneur de l’art. 292 du code pénal29.
+mentionner la teneur de l’art. 292 du code pénal31.
 3 Les cantons informent l’office fédéral:
+
+31
 
 a.
 
@@ -1147,6 +1158,14 @@ c.
 
 des périmètres qu’ils ont délimités.
 
+RS 311.0
+
+17
+
+120
+
+Sécurité de la Confédération
+
 Section 6
 
 Dispositions relatives à l’organisation
@@ -1156,7 +1175,7 @@ Art. 25
 Contrôle parlementaire
 
 Le contrôle parlementaire est assuré par la Délégation des commissions de gestion
-conformément à la loi du 23 mars 1962 sur les rapports entre les conseils30.
+conformément à la loi du 23 mars 1962 sur les rapports entre les conseils32.
 Art. 26
 
 Contrôle administratif
@@ -1174,18 +1193,6 @@ l’approbation.
 3 Le Conseil fédéral fixe les exigences minimales pour le contrôle applicables dans
 
 les cantons. L’exécution des contrôles incombe aux cantons.
-29
-30
-
-RS 311.0
-RS 171.11. Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-
-17
-
-120
-
-Sécurité de la Confédération
-
 Art. 27
 
 Rapports
@@ -1216,7 +1223,20 @@ cas d’événements extraordinaires.
 3 La Confédération alloue un soutien financier à l’Institut suisse de police de Neu-
 
 châtel pour les prestations fournies en faveur de la Confédération.
+
+32
+
+18
+
+[RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642,
+1992 2344, 2000 273. RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du
+13 déc. 2002 sur le Parlement (RS 171.10).
+
+Mesures visant au maintien de la sûreté intérieure
+
 Art. 29
+
+120
 
 Formation
 
@@ -1236,34 +1256,25 @@ Art. 31
 
 Modification du droit en vigueur
 
-La loi fédérale du 19 juin 1992 sur la protection des données31 est modifiée comme
+La loi fédérale du 19 juin 1992 sur la protection des données33 est modifiée comme
 suit:
 Art. 24
 Abrogé
-
-31
-
-18
-
-RS 235.1
-
-Mesures visant au maintien de la sûreté intérieure
-
 Art. 32
-
-120
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:32
+Date de l’entrée en vigueur:34
 Section 4: 1er janvier 1999
 Toutes les autres dispositions: 1er juillet 1998
 
-32
+33
+34
 
+RS 235.1
 ACF du 15 juin 1998 (RO 1998 1558)
 
 19

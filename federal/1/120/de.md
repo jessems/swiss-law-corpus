@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der inneren Sicherheit
 120
 
 (BWIS)
-vom 21. März 1997 (Stand am 1. Januar 2008)
+vom 21. März 1997 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 54 Absatz 1 und 57 Absatz 2 der Bundesverfassung1
@@ -76,7 +76,9 @@ Sicherheit der Eidgenossenschaft
 
 a.
 
-die periodische Beurteilung der Bedrohungslage durch die politischen Behörden und die Auftragserteilung an die Organe der inneren Sicherheit (Sicherheitsorgane);
+die periodische Beurteilung der Bedrohungslage durch die politischen
+Behörden und die Auftragserteilung an die Organe der inneren Sicherheit
+(Sicherheitsorgane);
 
 b.
 
@@ -88,15 +90,18 @@ die Personensicherheitsprüfungen;
 
 d.
 
-die Massnahmen zum Schutz der Bundesbehörden, der völkerrechtlich geschützten Personen sowie der ständigen diplomatischen Missionen, der konsularischen Posten und der internationalen Organisationen;
+die Massnahmen zum Schutz der Bundesbehörden, der völkerrechtlich
+geschützten Personen sowie der ständigen diplomatischen Missionen, der
+konsularischen Posten und der internationalen Organisationen;
 
 e.5 die Sicherstellung, Beschlagnahme und Einziehung von Propagandamaterial
 mit zu Gewalt aufrufendem Inhalt;
 f.6
 
+Massnahmen zur Verhinderung von Gewalt anlässlich von Sportveranstaltungen nach den Artikeln 24a–24e.
+
 Art. 3
 
-Massnahmen zur Verhinderung von Gewalt anlässlich von Sportveranstaltungen nach den Artikeln 24a–24e.
 Schranken
 
 1 Die Sicherheitsorgane des Bundes und der Kantone dürfen Informationen über die
@@ -106,10 +111,12 @@ begründete Verdacht besteht, dass eine Organisation oder ihr angehörende Perso
 die Ausübung der politischen Rechte oder der Grundrechte als Vorwand nehmen,
 um terroristische, nachrichtendienstliche oder gewalttätig extremistische Tätigkeiten
 vorzubereiten oder durchzuführen.
-2 Werden Informationen aufgrund von Absatz 1 beschafft und hat sich bei der be-
+2 Werden
 
-obachteten Tätigkeit der Verdacht auf strafbares Verhalten nicht bestätigt, so dürfen
-die Informationen nicht personenbezogen erschlossen werden. Bild- und Tonaufnahmen müssen spätestens nach 30 Tagen vernichtet werden.
+Informationen aufgrund von Absatz 1 beschafft und hat sich bei der
+beobachteten Tätigkeit der Verdacht auf strafbares Verhalten nicht bestätigt, so
+dürfen die Informationen nicht personenbezogen erschlossen werden. Bild- und Tonaufnahmen müssen spätestens nach 30 Tagen vernichtet werden.
+
 3 Das Stimm-, das Petitions- und das Statistikgeheimnis bleiben gewahrt.
 4 Die Sicherheitsorgane dürfen ferner im Hinblick auf Massnahmen zum Schutz von
 
@@ -268,8 +275,8 @@ die Vorgänge, die dem Bundesamt zu melden sind, jedoch aus Geheimhaltungsgründ
 
 b.
 
-die Organisationen und Gruppierungen, über deren Tätigkeit und deren Exponenten alle Wahrnehmungen zu melden sind, weil der konkrete Verdacht
-besteht, dass sie die innere oder die äussere Sicherheit gefährden.
+die Organisationen und Gruppierungen, über deren Tätigkeit und deren
+Exponenten alle Wahrnehmungen zu melden sind, weil der konkrete Verdacht besteht, dass sie die innere oder die äussere Sicherheit gefährden.
 
 3 Das Departement unterbreitet die Liste jährlich dem Bundesrat zur Genehmigung
 
@@ -301,7 +308,8 @@ und des militärischen Kontrollwesens;
 c.
 
 Fremdenpolizeibehörden und andere Behörden des Bundes und der Kantone,
-die für Einreise und Aufenthalt von Ausländern sowie für Asylfragen zuständig sind;
+die für Einreise und Aufenthalt von Ausländern sowie für Asylfragen
+zuständig sind;
 
 d.
 
@@ -349,10 +357,11 @@ von Propagandamaterial
 
 und Art, Material sicher, das Propagandazwecken dienen kann und dessen Inhalt
 konkret und ernsthaft zur Gewalttätigkeit gegen Menschen oder Sachen aufruft.
-2 Sie übermitteln das Material dem Bundesamt. Dieses entscheidet über die Be-
+2 Sie
 
-schlagnahme und die Einziehung. Das Bundesgesetz vom 20. Dezember 196812 über
-das Verwaltungsverfahren ist anwendbar.
+übermitteln das Material dem Bundesamt. Dieses entscheidet über die
+Beschlagnahme und die Einziehung. Das Bundesgesetz vom 20. Dezember 196812
+über das Verwaltungsverfahren ist anwendbar.
 3 Stossen die zuständigen Mitarbeiterinnen und Mitarbeiter des Bundesamtes auf
 
 entsprechendes Material, so können sie es auch direkt sicherstellen.
@@ -418,15 +427,18 @@ Nachforschen nach der Identität oder dem Aufenthalt von Personen;
 
 f.
 
-Beobachten von Vorgängen an öffentlichen und allgemein zugänglichen Orten, auch mittels Bild- und Tonaufzeichnungen;
+Beobachten von Vorgängen an öffentlichen und allgemein zugänglichen
+Orten, auch mittels Bild- und Tonaufzeichnungen;
 
 g.
 
 Feststellen der Bewegungen und der Kontakte von Personen.
 
-3 Der Einsatz strafprozessualer Zwangsmassnahmen ist nur im Rahmen eines ge-
+3 Der
 
-richtspolizeilichen Ermittlungsverfahrens oder einer Voruntersuchung zulässig. Dasselbe gilt für das Beobachten von Vorgängen in privaten Räumen.
+Einsatz strafprozessualer Zwangsmassnahmen ist nur im Rahmen eines
+gerichtspolizeilichen Ermittlungsverfahrens oder einer Voruntersuchung zulässig.
+Dasselbe gilt für das Beobachten von Vorgängen in privaten Räumen.
 Art. 15
 
 Bearbeiten von Personendaten
@@ -438,7 +450,9 @@ Informationen von andern Sicherheitsorganen gemeldet worden, so werden diese
 benachrichtigt.
 2 Die Sicherheitsorgane dürfen besonders schützenswerte Personendaten und Per-
 
-sönlichkeitsprofile nur im Rahmen der Verordnung bearbeiten; der Bundesrat berücksichtigt insbesondere die Art eines Verdachts sowie die Risiken, die eine Bearbeitung für die betroffene Person mit sich bringt.
+sönlichkeitsprofile nur im Rahmen der Verordnung bearbeiten; der Bundesrat
+berücksichtigt insbesondere die Art eines Verdachts sowie die Risiken, die eine
+Bearbeitung für die betroffene Person mit sich bringt.
 3 Das Bundesamt bearbeitet die Daten, welche jederzeit rasch greifbar sein müssen,
 
 mit einem elektronischen Informationssystem. Dieses steht nur den mit Aufgaben
@@ -446,10 +460,12 @@ nach diesem Gesetz betrauten Personen des Bundesamtes, den anderen Polizei- und
 Strafverfolgungsbehörden des Bundes sowie den Sicherheitsorganen der Kantone
 über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für
 den Anschluss der kantonalen Sicherheitsorgane im Einzelnen fest. Das Departement regelt die Zugriffsrechte.
-4 Die Daten, die ausserhalb eines gerichtspolizeilichen Ermittlungsverfahrens be-
+4 Die
 
-schafft werden, und die Daten der gerichtlichen Polizei werden im Informationssystem getrennt bearbeitet. Dieses muss von andern Informationssystemen der
+Daten, die ausserhalb eines gerichtspolizeilichen Ermittlungsverfahrens
+beschafft werden, und die Daten der gerichtlichen Polizei werden im Informationssystem getrennt bearbeitet. Dieses muss von andern Informationssystemen der
 Polizei oder der Verwaltung getrennt geführt werden.
+
 5 Der Bundesrat bezeichnet die verschiedenen Datenkategorien, setzt die maximalen
 
 Aufbewahrungsdauern der Daten fest und sorgt insbesondere dafür, dass ungesicherte Daten periodisch daraufhin überprüft werden, ob sie für die Erfüllung der
@@ -464,7 +480,8 @@ gerichtspolizeilichen Verfahren im Informationssystem personenbezogen weiterbear
 a.
 
 Daten über beschuldigte Personen, wenn Anhaltspunkte bestehen, dass sie
-über Gefährdungen der inneren und der äusseren Sicherheit Aufschluss geben können;
+über Gefährdungen der inneren und der äusseren Sicherheit Aufschluss
+geben können;
 
 7
 
@@ -474,10 +491,10 @@ Sicherheit der Eidgenossenschaft
 
 b.
 
-Daten über nichtbeschuldigte Personen, wenn gesicherte Anhaltspunkte bestehen, dass sie mit Angehörigen einer terroristischen, Gewalt anwendenden
-extremistischen oder nachrichtendienstlichen Organisation oder mit einer
-kriminellen Organisation im Sinne von Artikel 260ter Strafgesetzbuch13 in
-Kontakt stehen, unabhängig davon, ob ihnen diese Zugehörigkeit bekannt
+Daten über nichtbeschuldigte Personen, wenn gesicherte Anhaltspunkte
+bestehen, dass sie mit Angehörigen einer terroristischen, Gewalt anwendenden extremistischen oder nachrichtendienstlichen Organisation oder mit
+einer kriminellen Organisation im Sinne von Artikel 260ter Strafgesetzbuch13
+in Kontakt stehen, unabhängig davon, ob ihnen diese Zugehörigkeit bekannt
 ist. Für Daten aus amtlichen Überwachungen des Post- und Fernmeldeverkehrs oder aus dem Einsatz technischer Überwachungsgeräte geht Artikel 66 Absatz 1ter der Bundesstrafrechtspflege vom 15. Juni 193414 vor;
 
 c.
@@ -508,7 +525,8 @@ Weitergabe von Personendaten
 1 Der Bundesrat regelt durch Verordnung, an welche Empfänger in der Schweiz, die
 
 öffentliche Aufgaben erfüllen, das Bundesamt im Einzelfall Personendaten weitergeben kann, soweit es zur Wahrung der inneren oder der äusseren Sicherheit oder
-zur Kontrolle seiner Aufgabenerfüllung notwendig ist. Wenn die gewonnenen Erkenntnisse andern Behörden zur Strafverfolgung oder zur Bekämpfung des organisierten Verbrechens dienen können, werden sie diesen ohne Verzug zur Verfügung
+zur Kontrolle seiner Aufgabenerfüllung notwendig ist. Wenn die gewonnenen
+Erkenntnisse andern Behörden zur Strafverfolgung oder zur Bekämpfung des organisierten Verbrechens dienen können, werden sie diesen ohne Verzug zur Verfügung
 gestellt.
 2 Eine Bekanntgabe von Personendaten an Privatpersonen ist nur zulässig, wenn:
 
@@ -746,22 +764,21 @@ Durchführung der Prüfung
 Bundesrat bezeichnet eine Fachstelle, welche die Sicherheitsprüfungen in
 Zusammenarbeit mit dem Bundesamt durchführt.
 
-2 Die Fachstelle teilt der geprüften Person das Ergebnis der Abklärungen und ihre
-
-Beurteilung des Sicherheitsrisikos mit. Diese kann innert zehn Tagen Einsicht in die
-
 11
 
 120
 
 Sicherheit der Eidgenossenschaft
 
+2 Die Fachstelle teilt der geprüften Person das Ergebnis der Abklärungen und ihre
+
+Beurteilung des Sicherheitsrisikos mit. Diese kann innert zehn Tagen Einsicht in die
 Prüfungsunterlagen nehmen und die Berichtigung falscher Daten verlangen sowie
 bei Akten des Bundes die Entfernung überholter Daten verlangen oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9
 DSG22.
 3 Wird die Sicherheitserklärung nicht erteilt oder mit Vorbehalten versehen, so kann
 
-die betroffene Person Beschwerde bei einer verwaltungsunabhängigen Beschwerdeinstanz führen.
+die betroffene Person Beschwerde beim Bundesverwaltungsgericht führen.23
 4 Die Fachstelle unterbreitet ihre Beurteilung des Sicherheitsrisikos schriftlich der
 
 Behörde, die für die Wahl oder die Übertragung der Funktion zuständig ist. Die
@@ -769,7 +786,7 @@ Behörde ist an die Beurteilung der Fachstelle nicht gebunden. Der Bundesrat reg
 die Zuständigkeiten bei den Sicherheitsprüfungen nach Artikel 19 Absatz 1 Buchstabe d.
 5 Der Bundesrat regelt die Einzelheiten der Sicherheitsprüfung, insbesondere die
 
-Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten. Er ernennt die Beschwerdeinstanz und regelt deren Verfahren.
+Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten.24
 
 5. Abschnitt: Aufgaben zum Schutz von Personen und Gebäuden
 Art. 22
@@ -782,10 +799,10 @@ Schutz der Behörden und der Gebäude des Bundes sowie der Personen und Gebäude
 2 Der Bundesrat kann für diese Aufgaben staatliche oder private Schutzdienste ein-
 
 setzen.
-3 Er kann andere geeignete Bedienstete für Schutzaufgaben einsetzen oder bei be-
+3 Er
 
-sonderem Bedarf oder bei erhöhter Bedrohung nach Absprache mit den kantonalen
-Regierungen den zuständigen kantonalen Behörden zur Verfügung stellen.
+kann andere geeignete Bedienstete für Schutzaufgaben einsetzen oder bei
+besonderem Bedarf oder bei erhöhter Bedrohung nach Absprache mit den kantonalen Regierungen den zuständigen kantonalen Behörden zur Verfügung stellen.
 Art. 23
 
 Schutz der Bundesbehörden
@@ -793,6 +810,8 @@ Schutz der Bundesbehörden
 1 Der Bundesrat bestimmt:
 
 22
+23
+24
 
 12
 
@@ -804,19 +823,24 @@ b.
 
 die Gebäude des Bundes, in denen zum Schutz der Personen und Einrichtungen das Personal des Bundesamtes eingesetzt wird;
 
-c.
-
-die Gebäude und Anlässe, bei denen andere Schutzdienste eingesetzt werden.
-
 SR 235.1
+Fassung gemäss Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Zweiter Satz aufgehoben durch Ziff. II 1 des BG vom 20. März 2008 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452;
+BBl 2007 6121).
 
 Massnahmen zur Wahrung der inneren Sicherheit
 
+c.
+
 120
+
+die Gebäude und Anlässe, bei denen andere Schutzdienste eingesetzt werden.
 
 2 Für alle Gebäude, in denen Bundesbehörden untergebracht sind, wird das Haus-
 
-recht (Art. 14 des BG vom 26. März 193423 über die politischen und polizeilichen
+recht (Art. 14 des BG vom 26. März 193425 über die politischen und polizeilichen
 Garantien zugunsten der Eidgenossenschaft, GarG) von den Vorstehern der untergebrachten Departemente, Gruppen, Ämter oder andern Bundesbehörden ausgeübt.
 Sie treffen die geeigneten Schutzmassnahmen in Absprache mit dem Bundesamt.
 3 Die Kantone gewährleisten den Schutz des übrigen Eigentums des Bundes nach
@@ -841,7 +865,7 @@ Gebiet niedergelassenen internationalen oder diplomatischen Vertretungen sowie
 den ausländischen Polizeibehörden zusammen, die für die Sicherheitsfragen im
 Grenzgebiet zuständig sind.
 
-Abschnitt 5a:24
+Abschnitt 5a:26
 Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 Art. 24a
 
@@ -856,20 +880,13 @@ In- und Ausland gewalttätig verhalten haben.
 
 nahmen wie Stadionverbote oder Massnahmen nach den Artikeln 24b–24e verhängt
 worden sind, aufgenommen werden, wenn:
-
-23
-
-24
-
 a.
 
+25
+
+26
+
 die Massnahme von einer richterlichen Behörde ausgesprochen oder bestätigt worden ist;
-
-b.
-
-die Massnahme aufgrund einer strafbaren Handlung ausgesprochen worden
-ist, die zur Anzeige an die zuständigen Behörden gebracht wurde; oder
-
 [BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273
 Anhang Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1].
 Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
@@ -881,6 +898,11 @@ Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007
 120
 
 Sicherheit der Eidgenossenschaft
+
+b.
+
+die Massnahme aufgrund einer strafbaren Handlung ausgesprochen worden
+ist, die zur Anzeige an die zuständigen Behörden gebracht wurde; oder
 
 c.
 
@@ -916,14 +938,15 @@ wie die Daten durch die Empfänger und durch Dritte bearbeitet werden.
 9 Das Bundesamt und die Zentralstelle können Personendaten an ausländische Poli-
 
 zeibehörden und Sicherheitsorgane weitergeben. Die Weitergabe richtet sich nach
-den Voraussetzungen von Artikel 17 Absätze 3–5. Die Daten dürfen nur weitergegeben werden, wenn der Empfänger garantiert, dass sie ausschliesslich der Anordnung von Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich von
-Sportveranstaltungen dienen. Der Quellenschutz ist zu wahren.
+den Voraussetzungen von Artikel 17 Absätze 3–5. Die Daten dürfen nur weitergegeben werden, wenn der Empfänger garantiert, dass sie ausschliesslich der
+Anordnung von Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich
+von Sportveranstaltungen dienen. Der Quellenschutz ist zu wahren.
 10 Das Recht, Auskünfte über die Daten im Informationssystem zu bekommen, und
 das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8
-des Bundesgesetzes vom 19. Juni 199225 über den Datenschutz. Das Bundesamt teilt
+des Bundesgesetzes vom 19. Juni 199227 über den Datenschutz. Das Bundesamt teilt
 der betroffenen Person die Erfassung und Löschung ihrer Daten im Informationssystem mit.
 
-25
+27
 
 14
 
@@ -931,22 +954,24 @@ SR 235.1; BBl 2006 3547
 
 Massnahmen zur Wahrung der inneren Sicherheit
 
-Art. 24b26
+Art. 24b28
 
 120
 
 Rayonverbot
 
-1 Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Ge-
+1 Einer
 
-walttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in
+Person, die sich anlässlich von Sportveranstaltungen nachweislich an
+Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in
 einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon)
 zu bestimmten Zeiten verboten werden. Die zuständige kantonale Behörde bestimmt
 den Umfang der einzelnen Rayons.
-2 Das Rayonverbot kann längstens für die Dauer eines Jahres verfügt werden.
-3 Das Verbot kann von den Behörden des Kantons verfügt werden, in dem die be-
 
-troffene Person wohnt oder in dem sie an der Gewalttätigkeit beteiligt war. Die
+2 Das Rayonverbot kann längstens für die Dauer eines Jahres verfügt werden.
+3 Das Verbot kann von den Behörden des Kantons verfügt werden, in dem die
+
+betroffene Person wohnt oder in dem sie an der Gewalttätigkeit beteiligt war. Die
 Behörde des Kantons, in dem die Gewalttätigkeit geschah, hat dabei Vorrang. Die
 Zentralstelle kann den Erlass von Rayonverboten beantragen.
 Art. 24c
@@ -978,12 +1003,12 @@ Aufenthalt im Bestimmungsland angestrebt wird. Ausnahmen können vom Bundesamt b
 5 Das Bundesamt verfügt die Ausreisebeschränkung. Die Kantone und die Zentral-
 
 stelle können Ausreisebeschränkungen beantragen.
-6 Die Ausreisebeschränkung wird im Fahndungssystem RIPOL (Art. 351bis StGB27)
+6 Die Ausreisebeschränkung wird im Fahndungssystem RIPOL (Art. 351bis StGB29)
 
 ausgeschrieben.
 
-26
-27
+28
+29
 
 Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
 SR 311.0. Mit Inkrafttreten der Revision vom 13. Dez. 2002 des Strafgesetzbuches
@@ -995,7 +1020,7 @@ SR 311.0. Mit Inkrafttreten der Revision vom 13. Dez. 2002 des Strafgesetzbuches
 
 Sicherheit der Eidgenossenschaft
 
-Art. 24d28
+Art. 24d30
 
 Meldeauflage
 
@@ -1026,7 +1051,7 @@ und Meldezeiten die persönlichen Umstände der betroffenen Person.
 3 Die Behörde des Kantons, in dem die betroffene Person wohnt, verfügt die Melde-
 
 auflage. Die Zentralstelle kann den Erlass von Meldeauflagen beantragen.
-Art. 24e29
+Art. 24e31
 
 Polizeigewahrsam
 
@@ -1034,8 +1059,8 @@ Polizeigewahrsam
 
 a.
 
-konkrete und aktuelle Hinweise dafür vorliegen, dass sie sich anlässlich einer nationalen oder internationalen Sportveranstaltung an schwerwiegenden
-Gewalttätigkeiten gegen Personen oder Sachen beteiligen wird; und
+konkrete und aktuelle Hinweise dafür vorliegen, dass sie sich anlässlich
+einer nationalen oder internationalen Sportveranstaltung an schwerwiegenden Gewalttätigkeiten gegen Personen oder Sachen beteiligen wird; und
 
 b.
 
@@ -1059,8 +1084,8 @@ richterlich zu überprüfen.
 dem die betroffene Person wohnt, oder von den Behörden des Kantons, in dem die
 Gewalttätigkeit befürchtet wird. Die Behörde des Kantons, in dem die Gewalttätigkeit befürchtet wird, hat dabei Vorrang.
 
-28
-29
+30
+31
 
 16
 
@@ -1094,7 +1119,7 @@ Zuständigkeit und Verfahren
 Artikeln 24b, 24d und 24e.
 2 Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen
 
-nach diesem Abschnitt auf die Strafdrohung von Artikel 292 des Strafgesetzbuches30
+nach diesem Abschnitt auf die Strafdrohung von Artikel 292 des Strafgesetzbuches32
 hin.
 3 Die Kantone melden dem Bundesamt:
 
@@ -1118,7 +1143,7 @@ Art. 25
 Parlamentarische Kontrolle
 
 Die parlamentarische Kontrolle wird von der Geschäftsprüfungsdelegation nach
-Massgabe des Geschäftsverkehrsgesetzes vom 23. März 196231 wahrgenommen.
+Massgabe des Geschäftsverkehrsgesetzes vom 23. März 196233 wahrgenommen.
 Art. 26
 
 Verwaltungskontrolle
@@ -1129,8 +1154,8 @@ keit, Zweckmässigkeit und Wirksamkeit überprüft wird. Das Departement erläss
 jährlich einen Kontrollplan, der mit den parlamentarischen Kontrollen abgestimmt
 wird.
 
-30
-31
+32
+33
 
 SR 311.0
 SR 171.11. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
@@ -1205,7 +1230,7 @@ Art. 31
 
 Änderung bisherigen Rechts
 
-Das Bundesgesetz vom 19. Juni 199232 über den Datenschutz wird wie folgt
+Das Bundesgesetz vom 19. Juni 199234 über den Datenschutz wird wie folgt
 geändert:
 Art. 24
 Aufgehoben
@@ -1216,12 +1241,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:33
+Datum des Inkrafttretens:35
 4. Abschnitt: 1. Januar 1999
 alle übrigen Bestimmungen: 1. Juli 1998
 
-32
-33
+34
+35
 
 SR 235.1
 BRB vom 15. Juni 1998 (AS 1998 1558).
