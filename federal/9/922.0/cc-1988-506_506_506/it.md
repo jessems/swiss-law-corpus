@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)"
 short: "LCP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.0
 
 (Legge sulla caccia, LCP)
-del 20 giugno 1986 (Stato 1° gennaio 2008)
+del 20 giugno 1986 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24sexies capoverso 4, 24septies, 25 e 25bis della Costituzione federale1;2
@@ -458,12 +458,18 @@ della formazione e della ricerca.
 uccelli selvatici.
 
 Capitolo 6: Responsabilità civile e assicurazione
-Art. 15 Responsabilità civile
+Art. 15
+
+Responsabilità civile
+
 1 Chi provoca danni nell’esercizio della caccia ne è responsabile.
 2 Per il rimanente valgono le disposizioni del Codice delle obbligazioni10 concernenti
 
 gli atti illeciti.
-Art. 16 Assicurazione
+Art. 16
+
+Assicurazione
+
 1 Chi è titolare di un’autorizzazione di caccia deve concludere un’assicurazione per
 
 la responsabilità civile. Il Consiglio federale stabilisce la somma minima di copertura.
@@ -491,14 +497,14 @@ RS 221.229.1
 
 Caccia
 
-Capitolo 7: Disposizioni penali12
+Capitolo 7: Disposizioni penali
 Art. 17
 
 Delitti
 
-1 È punito con la detenzione fino a un anno o con la multa chiunque, intenzional-
+1 È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiun-
 
-mente e senza autorizzazione:
+que, intenzionalmente e senza autorizzazione:12
 a.
 
 caccia o uccide animali delle specie cacciabili o protette, oppure cattura o
@@ -547,11 +553,12 @@ Art. 18
 
 Contravvenzioni
 
-1 È punito con l’arresto o con la multa fino a 20 000 franchi chiunque, intenzional-
+1 È punito con una multa sino a 20 000 franchi chiunque, intenzionalmente e senza
 
-mente e senza autorizzazione:
+autorizzazione:13
 
 12
+13
 
 8
 
@@ -581,9 +588,10 @@ f.
 
 toglie dai nidi uova o piccoli di uccelli delle specie cacciabili;
 
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 
 922.0
 
@@ -610,7 +618,7 @@ Art. 19
 
 Applicazione alle persone giuridiche e alle società commerciali
 
-È applicabile l’articolo 6 della legge federale del 22 marzo 197413 sul diritto penale
+È applicabile l’articolo 6 della legge federale del 22 marzo 197414 sul diritto penale
 amministrativo.
 Art. 20
 
@@ -644,12 +652,12 @@ Perseguimento
 2 L’Ufficio federale di veterinaria persegue e giudica le infrazioni in rapporto con
 
 l’importazione, il transito o l’esportazione. Se vi è simultaneamente violazione della
-legge del 18 marzo 200514 sulle dogane, l’inchiesta è condotta dall’Amministrazione
-federale delle dogane che emana anche il decreto penale.15
+legge del 18 marzo 200515 sulle dogane, l’inchiesta è condotta dall’Amministrazione
+federale delle dogane che emana anche il decreto penale.16
 
-13
 14
 15
+16
 
 RS 313.0
 RS 631.0
@@ -664,12 +672,12 @@ Caccia
 
 3 Se un atto costituisce contemporaneamente un’infrazione giusta il capoverso 2 e
 
-un’infrazione alla legge federale del 9 marzo 197816 sulla protezione degli animali,
-alla legge federale sulle dogane alla legge federale dell’8 dicembre 190517 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o alla legge federale
-del 1° luglio 196618 sulle epizoozie, che devono essere perseguite dalle medesime
+un’infrazione alla legge federale del 9 marzo 197817 sulla protezione degli animali,
+alla legge federale sulle dogane alla legge federale dell’8 dicembre 190518 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o alla legge federale
+del 1° luglio 196619 sulle epizoozie, che devono essere perseguite dalle medesime
 autorità amministrative federali, la pena inflitta sarà quella prevista per l’infrazione
 più grave; tale pena può essere aumentata adeguatamente.
-Art. 2219
+Art. 2220
 
 Obbligo di comunicazione
 
@@ -690,23 +698,23 @@ Risarcimento di danni
 L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre
 zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia
 o da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice
-delle obbligazioni20.
+delle obbligazioni21.
 
-Capitolo 9: Esecuzione e procedura21
+Capitolo 9: Esecuzione e procedura22
 Art. 24
 
-Esecuzione da parte della Confederazione22
+Esecuzione da parte della Confederazione23
 
 Il Consiglio federale emana le disposizioni esecutive.
 
-16
 17
 18
 19
-
 20
+
 21
 22
+23
 
 10
 
@@ -729,7 +737,7 @@ LF
 
 Art. 25
 
-Esecuzione da parte dei Cantoni23
+Esecuzione da parte dei Cantoni24
 
 1 L’esecuzione della presente legge incombe ai Cantoni sotto la sorveglianza della
 
@@ -739,11 +747,11 @@ Confederazione: Essi rilasciano tutte le autorizzazioni che non competono a un�
 tezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione
 degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali, delle
 loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa
-(art. 12 cpv. 3) devono essere approvate dalla Confederazione24.
+(art. 12 cpv. 3) devono essere approvate dalla Confederazione25.
 3 Tutti gli atti normativi cantonali concernenti la caccia devono essere comunicati
 all’Ufficio federale prima della loro entrata in vigore.
 
-Art. 25a25
+Art. 25a26
 Art. 26
 
 Diritto di perquisizione e di sequestro
@@ -757,20 +765,20 @@ Art. 27
 
 Abrogazione e modificazione di leggi federali
 
-1. La legge federale del 10 giugno 192526 sulla caccia e la protezione degli uccelli è
+1. La legge federale del 10 giugno 192527 sulla caccia e la protezione degli uccelli è
 abrogata.
-2. La legge federale del 1° luglio 196627 sulla protezione della natura e
+2. La legge federale del 1° luglio 196628 sulla protezione della natura e
 del paesaggio è modificata come segue:
 Art. 23
 ...
 
-23
 24
-
 25
 
 26
+
 27
+28
 
 Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RS 814.91).
@@ -790,19 +798,10 @@ RS 451. La modifica qui appresso é inserita nella L menzionata.
 
 Caccia
 
-3. Il Codice delle obbligazioni28 è modificato come segue:
+3. Il Codice delle obbligazioni29 è modificato come segue:
 Art. 56 cpv. 3
 Abrogato
-Art. 28
-
-Disposizioni transitorie
-
-1 I Cantoni disciplinano la validità delle autorizzazioni di caccia rilasciate prima
-
-dell’introduzione dell’esame.
-2 Salvo l’articolo 5 capoversi 4 a 6, la pernice grigia può essere cacciata soltanto
-
-dopo dieci anni dall’entrata in vigore della presente legge.
+Art. 2830
 Art. 29
 
 Referendum e entrata in vigore
@@ -810,12 +809,15 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore 1° aprile 198829
+Data dell’entrata in vigore 1° aprile 198831
 
-28
 29
+30
+31
 
 12
 
 RS 220
+Abrogato dal n. II 50 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 29 feb. 1988 (RU 1988 516).
