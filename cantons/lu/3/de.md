@@ -1,323 +1,227 @@
 ---
 jurisdiction: "LU"
 number: "3"
-title: "Verordnung zum Bürgerrechtsgesetz"
+title: "Kantonale Bürgerrechtsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54887/de"
+version: "2008-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/3/versions/2235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10324"
-format: "pdf"
+format: "lexwork"
 ---
 
-Verordnung
-zum Bürgerrechtsgesetz
-vom 9. Mai 1995 *
+3
+
+Verordnung<br>zum Bürgerrechtsgesetz
+
+(kBüV)
+
+vom 09.05.1995 (Stand 01.08.2008)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 27 Absatz 3, 33 und 36 des Bürgerrechtsgesetzes vom 21.
-November 1994 1 sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 1988 2 , 3
-auf Antrag des Justizdepartementes,
+
+gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 27 Absatz 3, 33 und 36 des Bürgerrechtsgesetzes vom 21. November 1994[^1] sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 1988[^2],
+
+auf Antrag des Justizdepartementes, \*
 
 beschliesst:
 
-I. Kantons- und Gemeindebürgerrecht
+# 1 Kantons- und Gemeindebürgerrecht
 
-1. Allgemeines
+## 1.1 Allgemeines
 
-§14
+###### § 1 \* Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Sofern das Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle der Gemeinde der Gemeinderat.
 
-Sofern das Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse der Gemeinde nichts
-anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle der Gemeinde der Gemeinderat.
-§2
+###### § 2 Gesuchsunterlagen
 
-Gesuchsunterlagen
+<sup>1</sup> Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind der Familienausweis oder der Personenstandsausweis, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. \*
 
-1 Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind der Familienausweis oder der
+<sup>2</sup> Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis. \*
 
-Personenstandsausweis, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem
-Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt
-beizulegen. 5
+<sup>3</sup> Die Gemeinde kann die Unterlagen auch selber einfordern. Sie verrechnet den Gesuchstellenden die dadurch entstehenden Kosten. \*
 
-2 Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis. 5
+###### § 3 \* Abklärungen
 
-3 Die Gemeinde kann die Unterlagen auch selber einfordern. Sie verrechnet den Gesuchstellenden die
+<sup>1</sup> Die Gemeinde lässt bei ausländischen Gesuchstellern und Gesuchstellerinnen nach den Weisungen des Justiz- und Sicherheitsdepartementes einen Einbürgerungsbericht erstellen.
 
-dadurch entstehenden Kosten. 5a
-§ 3 5b
+<sup>2</sup> Sie kann weitere Unterlagen einfordern und Abklärungen treffen, um festzustellen, ob die Voraussetzungen für die Einbürgerung erfüllt sind.
 
-Abklärungen
+###### § 4 Ausländische Gesuchsteller
 
-1 Die Gemeinde lässt bei ausländischen Gesuchstellern und Gesuchstellerinnen nach den Weisungen des
+<sup>1</sup> Die Gesuche von ausländischen Gesuchstellern und Gesuchstellerinnen sind dem Justiz- und Sicherheitsdepartement[^3] unverzüglich zur Kenntnis zu bringen.
 
-Justiz- und Sicherheitsdepartementes einen Einbürgerungsbericht erstellen.
+<sup>2</sup> Ausländer und Ausländerinnen, denen das Gemeindebürgerrecht zugesichert wurde, sind darauf hinzuweisen, dass die Einbürgerung erst rechtsgültig wird, wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Justiz- und Sicherheitsdepartement das Kantonsbürgerrecht erteilt hat.
 
-2 Sie kann weitere Unterlagen einfordern und Abklärungen treffen, um festzustellen, ob die Voraussetzungen
+<sup>3</sup> Der Entscheid über die Zusicherung des Gemeindebürgerrechts ist dem Justiz- und Sicherheitsdepartement mit allen Gesuchsunterlagen zuzustellen.
 
-für die Einbürgerung erfüllt sind.
-§4
+## 1.2 Mitteilungen
 
-Ausländische Gesuchsteller
+###### § 5 \* Mitteilung an die Zivilstandsämter
 
-1 Die Gesuche von ausländischen Gesuchstellern und Gesuchstellerinnen sind dem Justiz- und
+<sup>1</sup> Nachdem die Änderung im Bürgerrecht für Schweizerinnen und Schweizer rechtskräftig geworden ist, teilt die in der Gemeinde zuständige Stelle dies dem Zivilstandsamt nach § 4a der Verordnung über das Zivilstandswesen vom 25. September 2001[^4] mit. \*
 
-Sicherheitsdepartement 6 unverzüglich zur Kenntnis zu bringen.
+<sup>2</sup> Bei ausländischen Gesuchstellerinnen und Gesuchstellern macht das Justiz- und Sicherheitsdepartement die Mitteilung gemäss Absatz 1.
 
-2 Ausländer und Ausländerinnen, denen das Gemeindebürgerrecht zugesichert wurde, sind darauf
+###### § 6 \* Mitteilung an den Sektionschef
 
-hinzuweisen, dass die Einbürgerung erst rechtsgültig wird, wenn die eidgenössische
-Einbürgerungsbewilligung vorliegt und das Justiz- und Sicherheitsdepartement 6 das Kantonsbürgerrecht
-erteilt hat.
+<sup>1</sup> Die Heimatgemeinde meldet Bürgerrechtsveränderungen dem Sektionschef, wenn Personen im dienstpflichtigen Alter betroffen sind.
 
-3 Der Entscheid über die Zusicherung des Gemeindebürgerrechts ist dem Justiz- und Sicherheitsdepartement
-6
+###### § 7 \* …
 
-mit allen Gesuchsunterlagen zuzustellen.
+###### § 8 \* …
 
-2. Mitteilungen
+## 1.3 Mehrere Bürgerrechte \*
 
-§57
+###### § 9 Einbürgerung in einer luzernischen Gemeinde
 
-Mitteilung an die Zivilstandsämter
+<sup>1</sup> Sind die Gesuchsteller oder die Gesuchstellerinnen vor der Einbürgerung in mehr als einer Gemeinde Bürger, teilt ihnen die Gemeinde vor dem Einbürgerungsentscheid mit, dass jede Person höchstens zwei Bürgerrechte haben kann. \*
 
-1 Nachdem die Änderung im Bürgerrecht für Schweizerinnen und Schweizer rechtskräftig geworden ist, teilt
+<sup>2</sup> Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 16 und 20 des Bürgerrechtsgesetzes aufmerksam.
 
-die in der Gemeinde zuständige Stelle dies dem Zivilstandsamt nach § 4a der Verordnung über das
-Zivilstandswesen vom 25. September 2001 8 mit. 8a
+<sup>3</sup> Verzichtet ein Gesuchsteller oder eine Gesuchstellerin bei der Einbürgerung in eine luzernische Gemeinde nicht nur auf die überzähligen, sondern auf weitere bisherige luzernische Bürgerrechte, so stellt der Gemeinderat der Einbürgerungsgemeinde zusammen mit dem Einbürgerungsentscheid auch den Verlust der betreffenden luzernischen Bürgerrechte fest und teilt diesen den betroffenen Heimatgemeinden mit. \*
 
-2 Bei ausländischen Gesuchstellerinnen und Gesuchstellern macht das Justiz- und Sicherheitsdepartement die
+<sup>4</sup> Der Gemeinderat entscheidet über das Einbürgerungsgesuch auch dann, wenn eine Erklärung gemäss Absatz 2 unterbleibt oder wenn diese ungenügend ist. Gleichzeitig stellt er fest, welche luzernischen Bürgerrechte mit der Einbürgerung entfallen sind. \*
 
-Mitteilung gemäss Absatz 1.
-§69
+###### § 10 Rechtswirksamkeit der Einbürgerung
 
-Mitteilung an den Sektionschef
+<sup>1</sup> Haben die Gesuchsteller oder Gesuchstellerinnen mehr als ein ausserkantonales Bürgerrecht und weisen sie innert 30 Tagen nach der Einbürgerung nicht nach, dass sie den Verzicht auf die überzähligen ausserkantonalen Bürgerrechte erklärt haben, wird das erworbene luzernische Gemeindebürgerrecht nicht rechtskräftig (§ 16 Bürgerrechtsgesetz).
 
-Die Heimatgemeinde meldet Bürgerrechtsveränderungen dem Sektionschef, wenn Personen im
-dienstpflichtigen Alter betroffen sind.
-§§ 7 und 8 10
+###### § 11 Einbürgerung in einem andern Kanton
 
-3. Mehrere Bürgerrechte 11
+<sup>1</sup> Werden Kantonsbürger oder Kantonsbürgerinnen in einem andern Kanton eingebürgert und haben sie nach dieser Einbürgerung mehr als zwei Bürgerrechte, entscheidet der Gemeinderat derjenigen luzernischen Gemeinde, deren Bürgerrecht zuletzt erworben wurde, über den Verbleib und den Verlust der luzernischen Gemeindebürgerrechte. \*
 
-§9
+<sup>2</sup> Haben die in einem andern Kanton eingebürgerten Kantonsbürger oder Kantonsbürgerinnen nebst dem erworbenen Kantonsbürgerrecht kein weiteres ausserkantonales, mindestens aber zwei luzernische Bürgerrechte, fordert die Behörde sie gemäss Absatz 1 auf, binnen 30 Tagen zu erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen.
 
-Einbürgerung in einer luzernischen Gemeinde
+<sup>3</sup> Widersprechen die vorliegenden Bestimmungen des kantonalen Rechts denjenigen des Einbürgerungskantons, so hat sich der Gemeinderat gemäss Absatz 1 mit der zuständigen Behörde des Einbürgerungskantons zu verständigen. \*
 
-1 Sind die Gesuchsteller oder die Gesuchstellerinnen vor der Einbürgerung in mehr als einer Gemeinde
+## 1.4 … \*
 
-Bürger, teilt ihnen die Gemeinde vor dem Einbürgerungsentscheid mit, dass jede Person höchstens zwei
-Bürgerrechte haben kann. 11a
+###### § 12 \* …
 
-2 Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf
+###### § 13 \* …
 
-die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 16 und 20
-des Bürgerrechtsgesetzes aufmerksam.
+###### § 14 \* …
 
-3 Verzichtet ein Gesuchsteller oder eine Gesuchstellerin bei der Einbürgerung in eine luzernische Gemeinde
+###### § 15 \* …
 
-nicht nur auf die überzähligen, sondern auf weitere bisherige luzernische Bürgerrechte, so stellt der Bürgeroder Gemeinderat der Einbürgerungsgemeinde zusammen mit dem Einbürgerungsentscheid auch den Verlust
-der betreffenden luzernischen Bürgerrechte fest und teilt diesen den betroffenen Heimatgemeinden mit. 12
+###### § 16 \* …
 
-4 Der Bürger- oder der Gemeinderat entscheidet über das Einbürgerungsgesuch auch dann, wenn eine
+###### § 17 \* …
 
-Erklärung gemäss Absatz 2 unterbleibt oder wenn diese ungenügend ist. Gleichzeitig stellt er fest, welche
-luzernischen Bürgerrechte mit der Einbürgerung entfallen sind. 12
-§ 10
+# 2 Korporationsbürgerrecht
 
-Rechtswirksamkeit der Einbürgerung
+###### § 18 Einbürgerungstaxe
 
-Haben die Gesuchsteller oder Gesuchstellerinnen mehr als ein ausserkantonales Bürgerrecht und weisen sie
-innert 30 Tagen nach der Einbürgerung nicht nach, dass sie den Verzicht auf die überzähligen
-ausserkantonalen Bürgerrechte erklärt haben, wird das erworbene luzernische Gemeindebürgerrecht nicht
-rechtskräftig (§ 16 Bürgerrechtsgesetz).
-§ 11
+<sup>1</sup> Die Einbürgerungstaxe der Personalkorporationen muss zu den Vorteilen, die sich aus dem Erwerb des Korporationsbürgerrechts ergeben, in einem angemessenen Verhältnis stehen.
 
-Einbürgerung in einem andern Kanton
+<sup>2</sup> Sie berechnet sich in der Regel aufgrund des kapitalisierten Wertes der jährlichen Nutzungsbeträge.
 
-1 Werden Kantonsbürger oder Kantonsbürgerinnen in einem andern Kanton eingebürgert und haben sie nach
+<sup>3</sup> Wird kein Korporationsnutzen ausgerichtet, berechnet sich die Einbürgerungstaxe aufgrund des Korporationsvermögens, das rechnerisch auf die nutzungsberechtigten Korporationsbürger aufgeteilt wird. Stellt das Vermögen nur teilweise einen positiven Wert und im übrigen eine Belastung dar, ist von einem ermessensweise festzusetzenden Bruchteil des Vermögens auszugehen.
 
-dieser Einbürgerung mehr als zwei Bürgerrechte, entscheidet der Bürger- oder der Gemeinderat derjenigen
-luzernischen Gemeinde, deren Bürgerrecht zuletzt erworben wurde, über den Verbleib und den Verlust der
-luzernischen Gemeindebürgerrechte.
+<sup>4</sup> Die mit dem Korporationsbürgerrecht verbundenen ideellen Werte sind zusätzlich zu berücksichtigen.
 
-2 Haben die in einem andern Kanton eingebürgerten Kantonsbürger oder Kantonsbürgerinnen nebst dem
+###### § 19 Bürgerverzeichnis der Personalkorporationen
 
-erworbenen Kantonsbürgerrecht kein weiteres ausserkantonales, mindestens aber zwei luzernische
-Bürgerrechte, fordert die Behörde sie gemäss Absatz 1 auf, binnen 30 Tagen zu erklären, welches
-luzernische Gemeindebürgerrecht sie beibehalten wollen.
+<sup>1</sup> Das Korporationsbürgerverzeichnis enthält mindestens die Namen, Vornamen und Geburtsdaten aller stimmberechtigten Korporationsbürgerinnen und -bürger.
 
-3 Widersprechen die vorliegenden Bestimmungen des kantonalen Rechts denjenigen des
-
-Einbürgerungskantons, so haben sich der Bürger- oder der Gemeinderat gemäss Absatz 1 mit der zuständigen
-Behörde des Einbürgerungskantons zu verständigen.
-Zwischentitel 13
-§§ 12–17 13
-
-II. Korporationsbürgerrecht
-§ 18
-
-Einbürgerungstaxe
-
-1 Die Einbürgerungstaxe der Personalkorporationen muss zu den Vorteilen, die sich aus dem Erwerb des
-
-Korporationsbürgerrechts ergeben, in einem angemessenen Verhältnis stehen.
-
-2 Sie berechnet sich in der Regel aufgrund des kapitalisierten Wertes der jährlichen Nutzungsbeträge.
-
-3 Wird kein Korporationsnutzen ausgerichtet, berechnet sich die Einbürgerungstaxe aufgrund des
-
-Korporationsvermögens, das rechnerisch auf die nutzungsberechtigten Korporationsbürger aufgeteilt wird.
-Stellt das Vermögen nur teilweise einen positiven Wert und im übrigen eine Belastung dar, ist von einem
-ermessensweise festzusetzenden Bruchteil des Vermögens auszugehen.
-
-4 Die mit dem Korporationsbürgerrecht verbundenen ideellen Werte sind zusätzlich zu berücksichtigen.
-
-§ 19
-
-Bürgerverzeichnis der Personalkorporationen
-
-1 Das Korporationsbürgerverzeichnis enthält mindestens die Namen, Vornamen und Geburtsdaten aller
-
-stimmberechtigten Korporationsbürgerinnen und -bürger.
-
-2 Das Verzeichnis kann weitere Angaben enthalten, wie
-
-a.
-
-Datum der Aufnahme ins Korporationsbürgerrecht und Erwerbsgrund,
-
-b. Gemeinde- und Kantonsbürgerrechte,
-c.
-
-weitere Korporationsbürgerrechte.
-
-§ 20
-
-Bürgerverzeichnis der Realkorporationen
-
-1 Das Korporationsbürgerverzeichnis der Realkorporationen enthält
-
-a.
-
-die berechtigten Grundstücke,
-
-b. die Anzahl der zu den berechtigten Grundstücken gehörenden Realrechte (Gerechtigkeiten),
-c.
-
-die Eigentümerinnen und Eigentümer der berechtigten Grundstücke.
-
-2 Es kann weitere Angaben enthalten, soweit sie für die Stimmberechtigung von Bedeutung sind (§ 7
-
-Stimmrechtsgesetz).
-
-III. Gebühren
-§ 21
-Für die Verrichtungen im Rahmen des Einbürgerungsverfahrens erheben die Gemeinden und das Justiz- und
-Sicherheitsdepartement Gebühren gemäss der Verordnung über den Gebührenbezug der Gemeinden vom 17.
-Juni 1994 14 und gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982
-15
-.
-
-IV. Schlussbestimmung
-
-§ 22
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Juni 1995 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 9. Mai 1995
-
-Im Namen des Regierungsrates
-Der Schultheiss: Fässler
-Der Staatsschreiber: Baumeler
-
-Anhang 16
-
-* G 1995 147
-1 SRL Nr. 2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-2 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-3 Fassung des Ingresses gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
-4 Der am 19. Dezember 2006 aufgehobene § 1 wurde durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007
-445), wieder eingefügt.
-5 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
-5a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-5b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-6 Departementsbezeichnung in den §§ 4 und 21 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1.
-Juli 2003 (G 2003 89).
-7 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
-8 SRL Nr. 201
-8a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-9 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-10 Aufgehoben durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
-11 Fassung gemäss Änderung vom 23. Januar 1998, in Kraft seit dem 1. März 1998 (G 1998 43).
-11a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-12 Gemäss Änderung vom 23. Januar 1998, in Kraft seit dem 1. März 1998 (G 1998 43), wurde ein neuer Absatz 3 eingefügt, der bisherige
-Absatz 3 wurde neu zu Absatz 4.
-13 Der Zwischentitel «4. Einbürgerungstaxen» und die §§ 12–17 wurden durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1.
-Januar 2007 (G 2006 466), aufgehoben.
-14 SRL Nr. 687
-15 SRL Nr. 681
-16 Aufgehoben durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
-
-Tabelle der Änderungen der Verordnung zum Bürgerrechtsgesetz vom 9. Mai 1995 (G 1995 147)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Band
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-
-Änderung
-Änderung
-
-23. 1. 98
-19. 12. 06
-
-—
-—
-
-G 1998 43
-G 2006 466
-
-geändert
-aufgehoben
-
-3.
-
-Änderung
-
-11. 12. 07
-
-—
-
-G 2007 445
-
-Titel vor § 9, § 9
-§§ 1, 7, 8, Titel vor § 12,
-§§ 12–17, Anhang
-Ingress, §§ 2, 5, 6
-§§ 2, 3, 5, 6, 9
-§1
-
-1
-
-geändert
-geändert
-eingefügt
+<sup>2</sup> Das Verzeichnis kann weitere Angaben enthalten, wie
+
+- a. Datum der Aufnahme ins Korporationsbürgerrecht und Erwerbsgrund,
+- b. Gemeinde- und Kantonsbürgerrechte,
+- c. weitere Korporationsbürgerrechte.
+
+###### § 20 Bürgerverzeichnis der Realkorporationen
+
+<sup>1</sup> Das Korporationsbürgerverzeichnis der Realkorporationen enthält
+
+- a. die berechtigten Grundstücke,
+- b. die Anzahl der zu den berechtigten Grundstücken gehörenden Realrechte (Gerechtigkeiten),
+- c. die Eigentümerinnen und Eigentümer der berechtigten Grundstücke.
+
+<sup>2</sup> Es kann weitere Angaben enthalten, soweit sie für die Stimmberechtigung von Bedeutung sind (§ 7 Stimmrechtsgesetz).
+
+# 3 Gebühren
+
+###### § 21
+
+<sup>1</sup> Für die Verrichtungen im Rahmen des Einbürgerungsverfahrens erheben die Gemeinden und das Justiz- und Sicherheitsdepartement Gebühren gemäss der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010[^5] und gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^6].
+
+# 4 Schlussbestimmung
+
+###### § 22 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. Juni 1995 in Kraft. Sie ist zu veröffentlichen.
+
+G 1995 147
+
+# Anhänge
+
+- [Anhang 1: Hilfstabelle für die Berechnung der Einbürgerungstaxe für Ausländerinnen und Ausländer](#)
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 09.05.1995 | 01.06.1995 | Erstfassung | G 1995 147 |
+| Ingress | 19.12.2006 | 01.01.2007 | geändert | G 2006 466 |
+| § 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 2 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | G 2006 466 |
+| § 2 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | G 2006 466 |
+| § 2 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 5 | 19.12.2006 | 01.01.2007 | geändert | G 2006 466 |
+| § 5 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 6 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 7 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| § 8 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| Titel 1.3 | 23.01.1998 | 01.03.1998 | geändert | G 1998 43 |
+| § 9 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 9 Abs. 3 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
+| § 9 Abs. 4 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
+| § 11 Abs. 1 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
+| § 11 Abs. 3 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
+| Titel 1.4 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| § 12 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| § 13 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| § 14 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| § 15 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| § 16 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+| § 17 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 09.05.1995 | 01.06.1995 | Erlass | Erstfassung | G 1995 147 |
+| 23.01.1998 | 01.03.1998 | Titel 1.3 | geändert | G 1998 43 |
+| 19.12.2006 | 01.01.2007 | Ingress | geändert | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 2 Abs. 1 | geändert | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 2 Abs. 2 | geändert | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 5 | geändert | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 7 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 8 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | Titel 1.4 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 12 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 13 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 14 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 15 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 16 | aufgehoben | G 2006 466 |
+| 19.12.2006 | 01.01.2007 | § 17 | aufgehoben | G 2006 466 |
+| 11.12.2007 | 01.01.2008 | § 1 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 2 Abs. 3 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 3 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 5 Abs. 1 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 6 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 9 Abs. 1 | geändert | G 2007 445 |
+| 19.08.2008 | 01.08.2008 | § 9 Abs. 3 | geändert | G 2008 356 |
+| 19.08.2008 | 01.08.2008 | § 9 Abs. 4 | geändert | G 2008 356 |
+| 19.08.2008 | 01.08.2008 | § 11 Abs. 1 | geändert | G 2008 356 |
+| 19.08.2008 | 01.08.2008 | § 11 Abs. 3 | geändert | G 2008 356 |
+
+[^1]: SRL Nr. 2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^3]: Departementsbezeichnung in den §§ 4 und 21 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+[^4]: SRL Nr. 201
+[^5]: SRL Nr. 687 (G 2010 296)
+[^6]: SRL Nr. 681
