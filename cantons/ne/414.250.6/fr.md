@@ -1,37 +1,32 @@
 ---
 jurisdiction: "NE"
 number: "414.250.6"
-title: "Règlement de filière de la formation ES à plein temps d'éducateur et éducatrice de l'enfance"
+title: "Règlement de la filière de formation ES en éducation de l'enfance"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/56404/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/56405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10615"
 format: "pdf"
 ---
 
 414.250.6
-25
-mai
-2005
+14
+octobre
+2008
 
 Règlement
-de filière de la formation ES à plein temps
-d'éducateur et éducatrice de l'enfance
+de la filière de formation ES en éducation de l'enfance
 
-Etat au
-1er mars 2008
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
+La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
+des sports de la République et Canton de Neuchâtel,
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
+vu la loi cantonale sur la formation professionnelle, du 22 février 20052);
 vu l'ordonnance du DFE concernant les conditions minimales de
 reconnaissance des filières de formation et des études postdiplômes des
 écoles supérieures, du 11 mars 20053);
-vu le préavis de la commission d'école du Centre Pierre-Coullery (Centre
-neuchâtelois des formations du domaine santé-social), à La Chaux-de-Fonds,
-du 14 décembre 2004;
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+vu l'approbation par l'OFFT du PEC en éducation de l'enfance du 10 mars
+2008;
+sur la proposition du service de la formation professionnelle et des lycées,
 arrête:
 
 TITRE PREMIER
@@ -41,24 +36,28 @@ d'application
 
 Article premier Le présent règlement définit les principes et modalités
 régissant l'admission, les examens, la promotion et l'obtention du diplôme ES
-de la formation à plein temps d'éducateur-trice de l'enfance.
+de la formation en éducation de l'enfance.
 
 TITRE II
-Conditions et concours d'admission
-Conditions
-d'admissibilité
+Admission
+Procédure
+d'admission
 
-Art. 2 1Pour pouvoir se présenter au concours d'admission du Centre PierreCoullery (ci-après: le centre), les candidat-e-s doivent remplir les conditions
+Art. 2 1Pour pouvoir se présenter à la procédure d'admission de l'Ecole
+Pierre-Coullery (ci-après: l'école), les candidats doivent remplir les conditions
 cumulatives suivantes:
-a) avoir 18 ans révolus au cours de l'année civile;
-b) avoir effectué 12 degrés de formation scolaire ou professionnelle à plein
-temps, sanctionnés par un titre du secondaire 2;
-c) justifier d'une bonne santé attestée par un certificat médical;
-d) attester d'une activité préalable d'au moins 6 mois auprès d'enfants âgés de
-0 à 12 ans, dans une structure d'accueil de l'enfance. Ce stage doit être
-effectué dans son intégralité avant la session du concours d'admission;
-e) présenter un extrait de casier judiciaire de moins de 6 mois.
-FO 2005 No 40
+a) avoir effectué 12 degrés de formation scolaire ou professionnelle à plein
+temps, sanctionnés par un titre du degré secondaire 2, ou être âgés de
+minimum 22 ans lors de l'inscription à l'examen d'admission et justifier d'une
+procédure de validation des acquis;
+b) attester d'une pré-pratique professionnelle d'une année, dont 800 heures
+réalisées dans le domaine de l'ES en éducation avant l'examen
+d'admission;
+c) produire une déclaration attestant l'absence de procédure judiciaire et/ou de
+condamnation pour faits incompatibles avec l'exercice de la profession;
+d) attester par un certificat médical d'un état de santé compatible avec la
+profession.
+FO 2008 No 48
 1)
 RS 412.10
 2)
@@ -71,312 +70,246 @@ RS 412.101.61
 414.250.6
 2
 
-Si ces conditions sont remplies, le-la candidat-e peut se présenter au
-concours d'admission.
+Le-la candidat-e en 3e année du CFC d'assistant-e socio-éducatif-ve remplit
+les conditions d'admissibilité à la procédure d'admission.
+
 3
 
-L'admission sur la base de qualifications jugées équivalentes est réservée.
-
-Concours
+Si ces conditions sont remplies, le-la candidat-e peut se présenter à la
+procédure d'admission.
+Procédure
 d'admission
 
-Art. 3 Le concours d'admission a lieu une fois par année, dans le courant du
+Art. 3 La procédure d'admission a lieu une fois par année, dans le courant du
 printemps.
 
-Branches du
-concours
+Examen
+d'admission
 
-Art. 4 Le concours d'admission porte pour tous-toutes les candidat-e-s sur:
-a) un entretien oral avec deux enseignant-e-s de l'école;
-b) un examen écrit sous la forme d'une analyse de texte en lien avec
-l'enfance;
-c) un rapport écrit de préstage.
+Art. 4 L'examen d'admission porte pour tous les candidats sur le test
+d'aptitudes qui vérifie, à l'aide de méthodes appropriées, si le-la candidat-e
+dispose:
+a) des aptitudes requises par une pratique professionnelle;
+b) de la motivation pour la profession ainsi que pour la formation;
+c) de l'aptitude à réussir le parcours et les examens de la formation, soit:
+– la capacité à l'expression écrite et orale permettant de suivre une
+formation ES;
+– les capacités personnelles, interprofessionnelles et professionnelles pour
+la communication, la collaboration et la réflexion en adéquation avec les
+attentes de la formation ES.
 
 Admission
 
-Art. 5 L'école fait passer le concours d'admission et procède à son
-évaluation.
+Art. 5 L'école fait passer l'examen d'admission et procède à son évaluation.
 
-Nombre de
-candidat-e-s
+Nombre
+d'étudiants
 
-Art. 6
-
-1
-
-Le nombre de candidat-e-s admis-e-s est limité.
-
+Art. 6 1Le nombre d'étudiants admis est limité en principe à 24 personnes
+sous réserve des possibilités de stages pour la formation en éducation de
+l'enfance avec parcours stages (ci-après: EDE ps).
 2
 
-Il est fixé chaque année, notamment en fonction des possibilités d'accueil de
-l'école.
-Décision
-
-Art. 7 1L'admission au programme de la formation relève de la direction du
-centre (ci-après: la direction).
-2
-
-La décision d'admettre ou non un-e candidat-e se fonde sur ses résultats au
-concours d'admission.
-Engagement des
-candidat-e-s
-
-Art. 8 Les candidat-e-s admis-e-s confirment par écrit leur engagement à
-commencer l'école et à suivre la totalité de la formation.
-
-Refus
-
-Art. 9 En cas de refus, le-la candidat-e peut se présenter une seconde et
-dernière fois pour une autre année. Dans ce cas, la procédure d'admission est,
-en principe, à refaire entièrement. La direction peut toutefois exempter des
-candidat-e-s d'une partie des épreuves de la procédure.
-
-Mode de réponse
-aux candidat-e-s
-
-Art. 10 La direction du centre donne une réponse aux candidat-e-s par écrit
-dans les deux semaines suivant sa décision concernant l'admission. Elle n'est
-pas tenue d'indiquer par écrit les motifs d'un refus. Toutefois, les candidat-e-s
-qui le souhaitent sont reçu-e-s pour un entretien par la direction ou la personne
-responsable du programme de formation. La décision est alors motivée et
-communiquée par écrit. Elle mentionne les voies de recours.
-
-TITRE III
-Formation
-Début
-
-Art. 11 La rentrée scolaire a lieu à la mi-août de chaque année.
-
-Année scolaire
-
-Art. 12 A l'exception des périodes de stages, l'année scolaire se réfère au
-plan officiel des écoles neuchâteloises.
-
-2
-
-414.250.6
-Durée des études
-
-Art. 13 1Les études, consistant en cours théoriques et pratiques à l'école et
-en stage, sont réparties sur trois ans.
-2
-
-Elles comprennent environ 50% de cours théoriques et pratiques et 50% de
-stages dans les secteurs de l'enfance, de l'éducation et du champ social.
+Pour la formation en éducation de l'enfance avec parcours emploi (ci-après:
+EDE pe), il est fixé chaque année, notamment en fonction des possibilités
+d'accueil de l'école et des directives du service de la formation professionnelle
+et des lycées.
 3
 
-La durée totale des études ne peut excéder cinq ans.
+L'admission de candidats ayant réussi l'examen d'admission dans une autre
+école reconnue peut être envisagée en fonction du nombre de places
+disponibles.
+Décision
 
-Horaire
-hebdomadaire
-
-Art. 14 L'horaire hebdomadaire à l'école ne dépasse pas en principe 35
-périodes par semaine.
-
-Fréquentation des
-cours et des
-stages
-
-Art. 15 La fréquentation des cours et des stages est obligatoire. Toute
-absence doit être dûment justifiée. Une absence de plus de trois jours
-consécutifs, pour cause d'accident ou de maladie, doit être attestée par un
-certificat médical.
-
-Stages
-
-Art. 16 1Les stages sont effectués dans des établissements ou institutions
-agréés à cet effet par la direction du centre. Une convention école-lieu de
-stage en définit les modalités pratiques.
+Art. 7 1L'admission au programme de la formation relève de la direction de
+l'école (ci-après: la direction).
 2
 
-La durée des stages varie de deux à six mois. L'horaire du-de la stagiaire est
-celui du lieu de stage. La direction de l'école décide, pour chaque étudiant-e,
-des lieux de stage.
+La décision d'admettre ou non un-e candidat-e se fonde sur ses résultats à
+l'examen d'admission et les places disponibles selon l'article 6.
+Engagement des
+candidats
+
+Art. 8 1Les candidats admis confirment par écrit leur engagement à
+commencer l'école et à suivre la totalité de la formation pour la filière EDE ps.
+2
+
+Une convention de formation tripartite (candidat-e – employeur-euse – école)
+est exigée pour que l'admission soit effective dans la filière EDE pe.
+Mode de réponse
+aux candidats
+refusés
+
+2
+
+Art. 9 La direction de l'école donne une réponse aux candidats par écrit
+suivant sa décision concernant l'admission. Elle n'est pas tenue d'indiquer par
+écrit les motifs d'un refus. Toutefois, les candidats qui le souhaitent sont reçus
+pour un entretien par la direction ou la personne responsable du programme
+
+414.250.6
+de formation. La décision est alors motivée et communiquée par écrit. Elle
+mentionne les voies de recours.
+
+TITRE III
+Organisation scolaire
+Enseignement
+
+Art. 10 L'enseignement est dispensé sur la base d'une structure modulaire.
+
+Fréquentation des
+modules
+
+Art. 11 La fréquentation des modules est obligatoire. Toute absence doit être
+dûment justifiée. Une absence de plus de trois jours consécutifs, pour cause
+d'accident ou de maladie, doit être attestée par un certificat médical.
+
 Secret de fonction
 
-Art. 17 L'étudiant-e s'engage à respecter le secret professionnel et de
+Art. 12 L'étudiant-e s'engage à respecter le secret professionnel et de
 fonction durant et après sa formation.
-
-Absences de
-longue durée
-
-Art. 18 En cas d'absence de plus de vingt jours par année scolaire, la
-direction du centre décide s'il y a lieu de compenser tout ou partie des
-absences. L'avis d'un médecin peut en outre être requis.
 
 Mesures
 disciplinaires
 
-Art. 19 Durant toute la période des études, la direction peut renvoyer
+Art. 13 Durant toute la période de la formation, la direction peut renvoyer
 l'étudiant-e qui, pour des raisons de discipline, de santé, d'insuffisance notoire
 ou d'incapacité avérée, ne présente pas les garanties nécessaires à l'exercice
 de la profession.
 
 TITRE IV
-Evaluation
-CHAPITRE PREMIER
-Dispositions générales
-Généralités
+Organisation de la formation
+Début
 
-Art. 20 1Le comportement et les aptitudes des étudiant-e-s sont appréciés
-tout au long de la formation. Il est procédé à un contrôle régulier de l'atteinte
-des objectifs de formation.
+Art. 14 La rentrée scolaire a lieu en principe à la mi-août de chaque année.
+
+Année scolaire
+
+Art. 15 L'année scolaire se réfère au plan officiel des écoles neuchâteloises.
+
+Durée des études
+
+Art. 16 1L'enseignement comprend 3600 heures pour les porteurs du CFC
+d'assistant-e socio-éducatif-ve.
 2
 
-Chaque enseignant-e ou chargé-e de cours est responsable de l'évaluation
-des disciplines qu'il-elle enseigne.
+Les porteurs d'un autre titre scolaire ou professionnel suivent un cursus de
+formation de 5400 heures.
 3
 
-Les responsables de stages font une évaluation pour les étudiant-e-s, au
-cours de leur formation pratique, selon les critères définis par l'école.
+La durée de l'activité professionnelle dans le champ ES doit être équivalente à
+la durée des études selon les dispositions du plan d'études cadre. Pour la
+formation EDE pe, en cas de perte d'emploi, un délai de trois mois est accordé
+à l'étudiante-e qui suit une formation dans la filière en emploi pour retrouver
+une activité professionnelle.
+4
+
+La durée totale de la formation ne peut excéder cinq ans.
+
+Horaire journalier
+
+Art. 17 L'horaire hebdomadaire à l'école ne dépasse pas en principe huit
+périodes d'enseignement journalières.
+
+Pratique
+professionnelle
+
+Art. 18 1La pratique professionnelle est effectuée dans des établissements ou
+institutions agréés à cet effet par la direction de l'école. Une convention écolelieu de pratique en définit les modalités adéquates.
+2
+
+La formation pratique des étudiants ES est encadrée par un-e formateur-trice
+à la pratique professionnelle disposant d'une formation reconnue.
 
 3
 
 414.250.6
+Absences de
+longue durée
+
+Art. 19 En cas d'absence de plus de quinze jours par année scolaire, la
+direction de l'école décide s'il y a lieu de compenser tout ou partie des
+absences. L'avis d'un médecin peut en outre être requis.
+
+TITRE V
+Procédures de qualification
+Généralités
+
+Art. 20 1Le comportement et les aptitudes des étudiants sont appréciés tout
+au long de la formation. Il est procédé à un contrôle régulier de l'atteinte des
+objectifs de formation.
+2
+
+Chaque enseignant-e ou chargé-e de cours participe à l'évaluation des
+modules.
+3
+
+Les responsables de la pratique professionnelle font une évaluation pour les
+étudiants, au cours de leur formation pratique, selon les critères définis par
+l'école.
 4
 
 Les évaluations et les examens se présentent sous forme écrite, orale et/ou
 pratique.
+Evaluation des
+modules
 
-CHAPITRE 2
-Evaluation des branches enseignées
-Notes
-
-Art. 21 1Les résultats obtenus dans les branches théoriques et pratiques
-figurant au plan d'études sont sanctionnés par une note allant de 1 à 6 (échelle
-fédérale).
+Art. 21 1Le plan des étudiants est évalué de manière continue, pour chaque
+module figurant au plan d'études, par des épreuves écrites ou des
+interrogations orales, selon les modalités d'évaluation figurant dans le
+référentiel du module.
 2
 
-Les notes égales ou supérieures à 4 traduisent des résultats suffisants; celles
-qui sont inférieures à 4, des résultats insuffisants.
+Les évaluations sont exprimées par des notes allant de 1.0 (minimum) à 6.0
+(maximum) et arrondies au dixième de point.
 3
 
-Excepté les demi-notes, les notes intermédiaires ne sont pas admises.
+La note de 1.0 est attribuée à toute épreuve ou interrogation à laquelle
+l'étudiant-e n'a pas pris part. L'étudiant-e dont l'absence est justifiée par un
+document officiel peut demander à ce qu'une unique évaluation de
+remplacement soit organisée.
+Réussite du
+module
 
-4
-
-Echelle des notes:
-Notes
-6
-5
-4
-3
-2
-1
-
-Moyenne
-
-Travail fourni
-Très bien, qualitativement et quantativement
-Bien, correspondant au but fixé
-Travail satisfaisant aux exigences minimales
-Faible, incomplet
-Très faible
-Inutilisable ou non exécuté.
-
-Art. 22 1Il est établi une moyenne arithmétique des notes obtenues dans
-chaque discipline. Cette moyenne de discipline est arrondie au centième de
-point et est arrondie au demi-point supérieur à partir de 25 centièmes ou à
-l'entier supérieur à partir de 75 centièmes.
+Art. 22 1La note finale du module est calculée au terme de chaque module,
+selon les modalités décrites dans le référentiel du module. Elle est arrondie au
+demi-point.
 2
 
-La moyenne générale est calculée au centième de point et arrondie au
-dixième supérieur à partir de 5 centièmes.
+Un module est réussi si les conditions cumulatives suivantes sont remplies:
 
-CHAPITRE 3
-Evaluation des stages
-Appréciation
-générale
+a) la note finale du module est égale ou supérieure à 4.0;
+b) le taux de présence de l'étudiant-e doit être égal ou supérieur à 80% du
+temps effectif.
+Répétition des
+modules
 
-Art. 23 Les résultats obtenus dans les stages sont sanctionnés par des notes
-(1 à 6) selon le schéma d'évaluation défini par le centre.
-
-Validation des
-stages
-
-Art. 24
+Art. 23
 
 1
 
-Chaque stage est validé par:
+Un module échoué ne peut être répété qu'une seule fois.
 
-a) une évaluation sommative, effectuée par le centre et le lieu de stage;
-b) un rapport de stage élaboré par l'étudiant-e et évalué par le centre.
 2
 
-La note obtenue sous lettre a ne peut être inférieure à 4; la note obtenue sous
-lettre b ne peut être inférieure à 3.
-
+Un module échoué devra être répété en tout ou partie au plus tôt l'année
+suivant celle de son échec.
 3
 
-La moyenne finale des résultats de stage doit être égale ou supérieure à 4.
+Le deuxième échec d'un module entraîne l'échec définitif et l'exclusion de
+l'étudiant-e de la formation.
+Travail de diplôme
 
 4
+
+Art. 24 Le travail de diplôme constitue l'une des conditions à l'obtention du
+diplôme ES en éducation de l'enfance.
 
 414.250.6
-TITRE V
-Conditions de promotion
-CHAPITRE PREMIER
-Conditions de promotion en 2e année
-Promotion en
-2e année
-
-Art. 25 La promotion en 2e année est acquise si les conditions cumulatives
-suivantes sont remplies:
-a) pas plus d'une moyenne de domaine inférieure à 4;
-b) aucune moyenne de domaine inférieure à 3;
-c) moyenne générale égale ou supérieure à 4, calculée selon l'article 21;
-d) formation(s) pratique(s) égale(s) ou supérieure(s) à 4.
-
-Echec
-
-Art. 26 L'étudiant-e qui n'est pas promu-e aux termes de l'article 25 peut
-suivre une deuxième fois les cours et les stages de la 1e année d'études dans
-leur intégralité.
-
-Exclusion
-
-Art. 27 Un deuxième échec entraîne l'exclusion de l'étudiant-e.
-
-CHAPITRE 2
-Conditions de promotion en 3e année
-Promotion en
-3e année
-
-Art. 28 La promotion en 3e année est acquise si les conditions cumulatives
-suivantes sont remplies:
-a) pas plus d'une moyenne de domaine inférieure à 4;
-b) aucune moyenne de domaine inférieure à 3;
-c) moyenne générale égale ou supérieure à 4, calculée selon l'article 21;
-d) formation(s) pratique(s) égale(s) ou supérieure(s) à 4.
-
-Echec
-
-Art. 29 L'étudiant-e qui n'est pas promu aux termes de l'article 28 peut suivre
-une deuxième fois les cours et les stages de la 2e année d'études, pour autant
-qu'il-elle n'ait pas redoublé la 1e année.
-
-Exclusion
-
-Art. 30 Un deuxième échec entraîne l'exclusion de l'étudiant-e.
-
-TITRE VI
-Epreuves finales
-CHAPITRE PREMIER
-Travail de diplôme
-Travail de diplôme
-
-Art. 31 Le travail de diplôme constitue l'une des conditions à l'obtention du
-diplôme ES d'éducateur-trice de l'enfance.
-
 Buts
 
-Art. 32 1Le travail de diplôme vise à enrichir les connaissances pratiques et
+Art. 25 1Le travail de diplôme vise à enrichir les connaissances pratiques et
 théoriques dans le domaine de l'enfance.
-
-5
-
-414.250.6
 2
 
 L'étudiant-e entreprend une démarche méthodique de recherche, d'analyse et
@@ -385,30 +318,30 @@ professionnel.
 Etapes de
 réalisation
 
-Art. 33 Le centre définit les étapes de réalisation du travail de diplôme.
+Art. 26 L'école définit les étapes de réalisation du travail de diplôme.
 
 Directives
 
-Art. 34 Le centre adopte les directives relatives à l'élaboration du travail de
+Art. 27 L'école adopte les directives relatives à l'élaboration du travail de
 diplôme.
 
 Directeur-trice du
 travail de diplôme
 
-Art. 35 L'étudiant-e est accompagné-e par un-e directeur-trice de travail de
-diplôme pour alimenter sa démarche scientifique.
+Art. 28 L'étudiant-e est accompagné-e par un-e directeur-trice de travail de
+diplôme pour alimenter sa démarche scientifique et réflexive.
 
 Soutenance
 
-Art. 36 1En fin de 3e année, l'étudiant-e présente son travail à un jury
-composé d'un-e expert-e externe et de deux enseignant-e-s du centre.
+Art. 29 1En fin de 3e année, l'étudiant-e présente son travail à un jury
+composé d'un-e expert-e externe et d'un-e enseignant-e de l'école.
 2
 
 La séance de soutenance du travail de diplôme est publique.
 
 Evaluation
 
-Art. 37 1Le travail de diplôme est évalué par le jury selon les critères de
+Art. 30 1Le travail de diplôme est évalué par le jury selon les critères de
 l'échelle fédérale (notes de 1 à 6).
 2
 
@@ -420,57 +353,64 @@ c) la qualité du travail;
 d) la qualité de l'expression orale et écrite.
 Insuffisance
 
-Art. 38 Un travail jugé insuffisant (note inférieure à 4) doit être complété ou
-refait dans un délai d'une année et présenté lors de la session suivante.
-
-CHAPITRE 2
-Qualification pratique
-Examen pratique
-
-Art. 39 Le stage de 3e année en espace de vie enfantine fait partie intégrante
-de l'obtention du diplôme; il fait partie de l'examen final pratique.
-
-Evaluation
-
-Art. 40
-
-1
-
-Le stage final doit être validé aux conditions de l'article 24.
-
+Art. 31 1Un travail jugé insuffisant doit être complété ou refait dans un délai
+d'une année.
 2
 
-Il est évalué par le-la responsable du stage et un-e enseignant-e du centre.
+Un deuxième échec entraîne l'exclusion de l'étudiant-e.
 
+Evaluation de
+l'activité
+professionnelle
+
+Art. 32 1L'évaluation de l'activité professionnelle en fin de 3e année fait partie
+intégrante de l'obtention du diplôme; elle fait partie de l'examen final de la
+pratique professionnelle et comprend une évaluation de la pratique acquise et
+un rapport.
+2
+
+L'évaluation de la pratique acquise est faite par le-la responsable de
+l'institution et un-e enseignant-e de l'école.
+3
+
+Le rapport sur l'activité professionnelle est établi par l'étudiant-e et évalué par
+un-e enseignant-e de l'école.
+Evaluation
+
+Art. 33 1L'évaluation de l'activité professionnelle doit être validée aux
+conditions de l'article 22.
+2
+
+La note de l'évaluation de la pratique acquise et celle du rapport ne doivent
+pas être inférieures à 4.
 Insuffisance
 
-Art. 41 Un stage jugé insuffisant doit être refait dans un délai d'une année.
+Art. 34 Une évaluation jugée insuffisante doit être refaite dans un délai d'une
+année.
 
-CHAPITRE 3
-Examen final
+5
+
+414.250.6
 Entretien
 professionnel
 
-Art. 42 En fin de formation l'étudiant-e est soumis-e à un entretien
-professionnel où sont examinées ses compétences.
+Art. 35 En fin de formation, l'étudiant-e est soumis-e à un entretien
+professionnel où sont examinées ses compétences professionnelles.
 
 Forme de
 l'entretien
 
-Art. 43 L'entretien correspond à un examen oral basé sur une situation de vie
-professionnelle (étude de cas).
+Art. 36 L'entretien correspond à un examen oral basé sur une situation de vie
+professionnelle.
 
-6
-
-414.250.6
 Directives
 
-Art. 44 Le centre adopte les directives relatives à l'entretien professionnel.
+Art. 37 L'école adopte les directives relatives à l'entretien professionnel.
 
 Evaluation
 
-Art. 45 1L'entretien professionnel est évalué par un-e expert-e externe et un-e
-enseignant-e du centre selon l'échelle fédérale (notes de 1 à 6).
+Art. 38 1L'entretien professionnel est évalué par un-e expert-e externe et un-e
+enseignant-e de l'école selon l'échelle fédérale (notes de 1 à 6).
 2
 
 L'évaluation porte sur:
@@ -482,109 +422,113 @@ d) l'esprit de synthèse;
 e) la pertinence de l'argumentation développée.
 Insuffisance
 
-Art. 46 Un entretien professionnel jugé insuffisant (note inférieure à 4) doit
-être refait dans un délai d'une année.
-
-Echec
-
-Art. 47 1L'étudiant-e qui n'a pas acquis le stage de 3e année aux termes de
-l'article 40 ou qui a échoué à l'examen final aux termes de l'article 46, peut
-suivre une deuxième fois le stage et les cours de la 3e année d'études, pour
-autant qu'il-elle n'ait pas redoublé la 1e année, ni la 2e.
-2
-
-Le stage doit être refait dans le délai d'une année.
+Art. 39 Un entretien professionnel jugé insuffisant doit être refait dans un
+délai d'une année.
 
 Exclusion
 
-Art. 48 Un deuxième échec entraîne l'exclusion de l'étudiant-e.
+Art. 40 Un deuxième échec entraîne l'exclusion de l'étudiant-e.
 
-TITRE VII
-Obtention du diplôme
+TITRE VI
+Titre obtenu
 Conditions
 d'obtention du
 diplôme
 
-Art. 49 Le centre délivre au terme de la formation un diplôme ES d'éducateurtrice de l'enfance à l'étudiant-e qui a répondu aux exigences du présent
-règlement et qui remplit les conditions cumulatives suivantes:
-a) avoir été promu-e en 3e année;
-b) avoir acquis le stage de qualification pratique;
-c) avoir accompli 20 heures de supervision;
-d) avoir obtenu une note suffisante à l'examen final;
-e) avoir déposé un travail de fin d'études jugé suffisant.
+Art. 41 L'école délivre au terme de la formation un diplôme ES en éducation
+de l'enfance à l'étudiant-e qui a répondu aux exigences du présent règlement
+et qui remplit les conditions cumulatives suivantes:
+a) avoir réussi tous les modules;
+b) avoir accompli 20 heures de supervision individuelle;
+c) avoir obtenu une note suffisante à l'entretien professionnel;
+d) avoir obtenu une note suffisante pour le travail de diplôme.
 
-TITRE VIII
-Santé
-Assurancemaladie et
-accidents
-
-Art. 50 Les étudiant-e-s doivent être assuré-e-s personnellement contre la
-maladie et les accidents professionnels et non professionnels.
-
-Responsabilité
-civile
-
-Art. 51 Le centre couvre ses étudiant-e-s en responsabilité civile en cas
-d'accident se déroulant dans le cadre de leur formation.
-
-Contrôles
-médicaux
-
-Art. 52 Tous-toutes les étudiant-e-s sont astreint-e-s aux contrôles médicaux
-demandés par le centre qui les prend en charge.
-
-Vaccinations
-
-Art. 53 Il est recommandé aux étudiant-e-s de se soumettre aux vaccinations
-et mesures prophylactiques ordonnées par le centre.
-7
-
-414.250.6
-TITRE IX
-Conditions financières
+TITRE VII
+Dispositions financières
 Conditions
 financières
 
-Art. 54 Les frais suivants sont à la charge de l'étudiant-e durant toute la
+Art. 42 Les frais suivants sont à la charge de l'étudiant-e durant toute la
 durée des études:
 a) écolage;
 b) matériel d'enseignement et polycopiés;
 c) logement et nourriture;
-d) frais de déplacements et autres frais inhérents à la formation.
+d) frais de déplacement et autres frais inhérents à la formation.
 
 Arrêt de la
 formation
 
-Art. 55 En cas d'arrêt définitif de la formation, soit par décision de l'étudiant-e
-ou par celle du centre, l'étudiant-e ne peut pas demander à l'école le
-remboursement des frais mentionnés à l'article 54.
+6
 
-TITRE X
+Art. 43 En cas d'arrêt définitif de la formation, soit par décision de l'étudiant-e
+ou par celle de l'école, l'étudiant-e ne peut pas demander à l'école le
+remboursement des frais mentionnés à l'article 42.
+
+414.250.6
+TITRE VIII
+Santé
+Assurance
+maladie et
+accident
+
+Art. 44 Les étudiants doivent être assurés personnellement contre la maladie
+et les accidents professionnels et non professionnels.
+
+Responsabilité
+civile
+
+Art. 45 L'école couvre ses étudiants en responsabilité civile en cas d'accident
+se déroulant dans le cadre de leur formation.
+
+Contrôles
+médicaux
+
+Art. 46 Tous les étudiants sont astreints aux contrôles médicaux demandés
+par l'école qui les prend en charge.
+
+Vaccinations
+
+Art. 47 Il est demandé aux étudiants de se soumettre aux vaccinations et
+mesures prophylactiques ordonnées par l'école.
+
+TITRE IX
 Dispositions finales
 Voies de recours
 
-Art. 564) 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours au Département de l'éducation, de la culture et des
-sports, puis auprès du Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19795).
+Art. 48 1Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
+des sports, puis auprès du Tribunal administratif.
+2
 
-Entrée en vigueur
+Le recours doit être signé, indiquer la décision attaquée, les motifs, les
+conclusions et les moyens de preuve éventuels.
+3
 
-Art. 57
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19794), s'applique pour le surplus.
+Abrogation
+
+Art. 49
 
 1
 
-Le présent règlement entre en vigueur immédiatement.
+Le présent règlement abroge:
 
+– le règlement de la filière de formation ES en cours d'emploi d'éducateur et
+éducatrice de l'enfance, du 25 mai 20055);
+– le règlement de la filière de la formation ES à plein temps d'éducateur et
+éducatrice de l'enfance, du 25 mai 20056).
+Entrée en vigueur
+
+Art. 50 1Le présent règlement entre en vigueur dès la rentrée scolaire 20082009 et s'applique:
+– à la volée qui débute sa formation à ce moment-là;
+– aux étudiants qui la rejoignent en cours de formation en cas de
+redoublement ou d'arrivée de l'extérieur.
 2
 
-Il abroge et remplace le règlement de filière de la formation cantonale à plein
-temps d'éducateur et éducatrice de la petite enfance, du 22 octobre 20036);
+Les étudiants qui n'entrent pas dans ces catégories restent soumis aux
+anciens règlements.
 3
-
-Il est applicable aux étudiant-e-s ayant débuté la formation cantonale à plein
-temps d'éducateur-trice de la petite enfance dès août 2002.
-4
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
@@ -593,219 +537,8 @@ législation neuchâteloise.
 5)
 6)
 
-8
-
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
-FO 2003 N° 82
+FO 2005 N° 40
+FO 2005 N° 40
 
-414.250.6
-REGLEMENT DE FILIERE DE LA FORMATION ES A PLEIN TEMPS
-D'EDUCATEUR ET EDUCATRICE DE L'ENFANCE
-TABLE DES MATIERES
-Articles
-
-TITRE I
-
-Dispositions générales
-Champ d'application ............................................
-
-TITRE II
-
-Conditions et concours d'admission
-Conditions d'admissibilité ....................................
-Concours d'admission .........................................
-Branches du concours .........................................
-Admission ............................................................
-Nombre de candidat-e-s ......................................
-Décision ...............................................................
-Engagement des candidat-e-s ............................
-Refus ...................................................................
-Mode de réponse aux candidat-e-s .....................
-
-TITRE III
-
-TITRE IV
-
-Evaluation
-
-CHAPITRE 1
-
-Dispositions générales
-Généralités ..........................................................
-
-20
-21
-22
-
-Evaluation des stages
-Appréciation générale ..........................................
-Validation des stages ..........................................
-
-TITRE V
-
-Conditions de promotion
-
-CHAPITRE I
-
-Conditions de promotion en 2e année
-Promotion en 2e année ........................................
-Echec ..................................................................
-Exclusion .............................................................
-
-CHAPITRE 2
-
-11
-12
-13
-14
-15
-16
-17
-18
-19
-
-Evaluation des branches enseignées
-Notes ...................................................................
-Moyenne ..............................................................
-
-CHAPITRE 3
-
-2
-3
-4
-5
-6
 7
-8
-9
-10
-
-Formation
-Début ...................................................................
-Année scolaire .....................................................
-Durée des études ................................................
-Horaire hebdomadaire .........................................
-Fréquentation des cours et des stages ...............
-Stages .................................................................
-Secret de fonction ...............................................
-Absences de longue durée ..................................
-Mesures disciplinaires .........................................
-
-CHAPITRE 2
-
-1
-
-23
-24
-
-25
-26
-27
-
-Conditions de promotion en 3e année
-Promotion en 3e année ........................................
-Echec ..................................................................
-Exclusion .............................................................
-
-28
-29
-30
-
-9
-
-414.250.6
-TITRE VI
-
-Epreuves finales
-
-CHAPITRE I
-
-Travail de diplôme
-Travail de diplôme ...............................................
-Buts .....................................................................
-Etapes de réalisation ...........................................
-Directives .............................................................
-Directeur-trice du travail de diplôme ....................
-Soutenance .........................................................
-Evaluation ............................................................
-Insuffisance .........................................................
-
-CHAPITRE 2
-
-Qualification pratique
-Examen pratique .................................................
-Evaluation ............................................................
-Insuffisance .........................................................
-
-CHAPITRE 3
-
-54
-55
-
-Dispositions finales
-Voies de recours .................................................
-Entrée en vigueur ................................................
-
-10
-
-50
-51
-52
-53
-
-Conditions financières
-Conditions financières .........................................
-Arrêt de la formation ............................................
-
-TITRE X
-
-49
-
-Santé
-Assurance-maladie et accidents ..........................
-Responsabilité civile ............................................
-Contrôles médicaux .............................................
-Vaccinations ........................................................
-
-TITRE IX
-
-42
-43
-44
-45
-46
-47
-48
-
-Obtention du diplôme
-Conditions d'obtention du diplôme ......................
-
-TITRE VIII
-
-39
-40
-41
-
-Examen final
-Entretien professionnel ........................................
-Forme de l'entretien .............................................
-Directives .............................................................
-Evaluation ............................................................
-Insuffisance .........................................................
-Echec ..................................................................
-Exclusion .............................................................
-
-TITRE VII
-
-31
-32
-33
-34
-35
-36
-37
-38
-
-56
-57
