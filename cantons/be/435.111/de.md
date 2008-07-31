@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/114622/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/114629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -1998,11 +1998,9 @@ gebührenfrei.
 Art. 136
 
 Gebührenerlass
-1 Wenn die Gebührenpflichtigen nachweisen, dass sie gemäss den von der Schweizerischen Konferenz
+1 In Härtefällen kann die Schulleitung auf Gesuch hin die Gebühren für den Besuch von kostenpflichtigen
 
-für Sozialhilfe erlassenen Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOSRichtlinien) [Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Mühleplatz 3,
-Postfach, 3000 Bern 13, bezogen werden. ]bedürftig sind, kann die Schulleitung auf Gesuch hin die Gebühren
-für den Besuch von kostenpflichtigen Brückenangeboten ganz oder teilweise erlassen.
+Angeboten ganz oder teilweise erlassen. [Fassung vom 7. 11. 2007]
 2 Lernenden, die kantonale Ausbildungsbeiträge erhalten, werden die Gebühren nicht erlassen.
 
 Art. 137
@@ -2162,6 +2160,7 @@ Ende Schuljahr 2005/06.
 
 Art. 147
 Vorkurse für Gesundheitsberufe
+
 1 Zur Vorbereitung auf altrechtliche Ausbildungsgänge für Gesundheitsberufe kann der Kanton Vorkurse
 
 für Gesundheitsberufe anbieten oder Dritte mit der Durchführung beauftragen.
@@ -2204,9 +2203,9 @@ Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang 1
-
 zu Artikel 47
 1. Ressourcen für Schulleitungen
+
 1.1 Der Schulleitungspool stellt einen Bestandteil des Globalbudgets der Schulen dar. Die
 Festlegung der Beschäftigungsgradprozente für den Schulleitungspool erfolgt im Rahmen der
 Leistungsvereinbarungen zwischen dem Mittelschul- und Berufsbildungsamt und den Schulen.
@@ -2265,9 +2264,11 @@ Reporting/Controlling Rechenschaft abzulegen.
 4.2 Für besonders komplexe Schulstrukturen (z. B. zweisprachige Schulen) können der
 Schulleitungs- und der Schulpool um höchstens 50 Prozent vergrössert werden.
 Anhang 2
-
 9.11.2005 V
 BAG 05–136, in Kraft am 1. 1. 2006
+
 Änderungen
 28.3.2007 V
 über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
+7.11.2007 V
+Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
