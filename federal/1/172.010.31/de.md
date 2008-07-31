@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Bundesgesetz vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG)"
 short: "IGEG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20060101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Eidgenössischen Instituts für Geistiges Eigentum
 172.010.31
 
 (IGEG)
-vom 24. März 1995 (Stand am 13. Dezember 2005)
+vom 24. März 1995 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 85 Ziffer 1 der Bundesverfassung1,2
@@ -273,7 +273,7 @@ Gebühren für hoheitliche Tätigkeit
 
 erhalten von immaterialgüterrechtlichen Schutztiteln, dem Führen und Auflegen von
 Registern, der Bewilligungserteilung und der Aufsicht über die Verwertungsgesellschaften sowie den gesetzlich vorgeschriebenen Publikationen.
-2 ...12
+2 …12
 3 Die Gebührenordnung des Instituts unterliegt der Genehmigung durch den Bundesrat.
 
 11
@@ -325,57 +325,46 @@ b.
 
 die Verrechnungssteuer und die Stempelabgaben.
 
-5. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Übergangsrecht
-
-1 Das Institut tritt an die Stelle des Bundesamtes für geistiges Eigentum (Bundes-
-
-amt).
-2 Es erhält das bisherige Inventar des Bundesamtes zu Eigentum.
-3 Die Dienstverhältnisse werden spätestens auf den 1. Januar 1997 zu den bestehen-
-
-den Bedingungen dem neuen Personalrecht nach Artikel 8 unterstellt.
-4 Gebühren und Entgelte, die vor dem Inkrafttreten des neuen Rechts fällig gewor-
-
-den sind, bestimmen sich nach altem Recht.
-
-13
-
-Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm
-2004 mit Wirkuhg seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
-
-5
-
-172.010.31
+5. Abschnitt: Referendum und Inkrafttreten14
+Art. 1815
 Art. 19
 
-Organisation der Bundesverwaltung
-
-Referendum und Inkrafttreten
+…16
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:14
+Datum des Inkrafttretens:17
 für die Artikel 3 und 4 Absätze 1, 2 und 4: 15. November 1995,
 für die Artikel 4 Absatz 3 und 13 Absatz 3: 1. Januar 1997
 für alle übrigen Bestimmungen: 1. Januar 1996.
 
+13
 14
+15
+16
+17
 
-6
-
+Aufgehoben durch Ziff. I 1 des BG vom 17. Juni 2005 über das Entlastungsprogramm
+2004 mit Wirkuhg seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
+Fassung gemäss Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Aufgehoben durch Ziff. II 6 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 25. Okt. 1995 (AS 1995 5054)
 
-Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
+5
 
 172.010.31
+
+Organisation der Bundesverwaltung
+
 Anhang
 
 Änderungen bisherigen Rechts
-1. Das Verwaltungsorganisationsgesetz15 wird wie folgt geändert:
+1. Das Verwaltungsorganisationsgesetz18 wird wie folgt geändert:
 Art. 58 Abs. 1 Bst. C
 Streichen
 Bundesamt für geistiges Eigentum
@@ -383,26 +372,28 @@ Office fédéral de la propriété intellectuelle
 Ufficio federale della proprietà intellettuale
 Art. 58 Abs. 1 Bst. E
 Ergänzen
-...
+…
 
-2. Das Markenschutzgesetz vom 28. August 199216
+2. Das Markenschutzgesetz vom 28. August 199219
 wird wie folgt geändert:
 Art. 10 Abs. 2 und 4
-2 ...
+2…
 4 Aufgehoben
 
 Art. 28 Abs. 3 und 4
-3 ...
+3…
 4 Aufgehoben
 
 Art. 40
 Aufgehoben
 Art. 41 Abs. 2
-...
+…
 
-15
+18
 
-16
+19
+
+6
 
 [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
@@ -410,32 +401,30 @@ Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4
 Art. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]
 SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-7
+Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
 
 172.010.31
-
-Organisation der Bundesverwaltung
 
 Art. 43 Abs. 2
 Aufgehoben
 Art. 45 Abs. 2
-...
+…
 
-3. Das Bundesgesetz vom 30. März 190017 betreffend die gewerblichen
+3. Das Bundesgesetz vom 30. März 190020 betreffend die gewerblichen
 Muster und Modelle wird wie folgt geändert:
 Art. 10 Abs. 1 und 2
-1 ...
+1…
 2 Aufgehoben
 
 Art. 15 Abs. 2 Ziff. 2
-...
+…
 Art. 22 Abs. 2
 Aufgehoben
 
-4. Das Bundesgesetz vom 25. Juni 195418 betreffend die
+4. Das Bundesgesetz vom 25. Juni 195421 betreffend die
 Erfindungspatente wird wie folgt geändert:
 Art. 41
-...
+…
 Art. 42–44
 Aufgehoben
 Art. 48 Abs. 1 Bst. a
@@ -443,11 +432,17 @@ Streichen des Verweises (Art. 42 Abs. 3)
 Art. 49 Abs. 3 und 4, Art. 55a, Art. 59a Abs. 2, Art. 96 Abs. 1bis, Art. 97 Bst. c,
 Art. 98 Abs. 2, Art. 105 Abs. 2 und Art. 119
 Aufgehoben
-17
-18
-
-8
+20
+21
 
 [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang
 Ziff. 9, 1995 1784. AS 2002 1456 Anhang Ziff. I]
 SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+
+7
+
+172.010.31
+
+8
+
+Organisation der Bundesverwaltung

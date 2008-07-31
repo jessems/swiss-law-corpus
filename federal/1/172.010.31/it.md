@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Legge federale del 24 marzo 1995 sullo statuto e sui compiti dell'Istituto federale della proprietà intellettuale (LIPI)"
 short: "LIPI"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20060101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della proprietà intellettuale
 172.010.31
 
 (LIPI)
-del 24 marzo 1995 (Stato 13 dicembre 2005)
+del 24 marzo 1995 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 85 numero 1 della Costituzione federale1,2
@@ -288,7 +288,7 @@ Tasse per attività in virtù della sovranità
 
 zione nell’ambito del diritto dei beni immateriali, alla tenuta e all’edizione di registri, al rilascio di autorizzazioni e alla sorveglianza sulle società di gestione nonché
 alle pubblicazioni prescritte legalmente.
-2 ...13
+2 …13
 3 Il regolamento delle tasse dell’Istituto sottostà all’approvazione del Consiglio federale.
 
 Art. 14
@@ -320,51 +320,48 @@ b.
 
 imposta preventiva e tasse di bollo.
 
-Sezione 5: Disposizioni finali
-Art. 18
-
-Diritto transitorio
-
-1 L’Istituto subentra all’Ufficio federale della proprietà intellettuale (Ufficio fede-
-
-rale).
-2 Esso riceve in proprietà l’inventario dell’Ufficio federale.
+Sezione 5: Referendum ed entrata in vigore15
+Art. 1816
 
 13
 14
+15
+
+16
 
 Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto
 dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto
 dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+Nuovo testo giusta il n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
+Abrogato dal n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 5
 
 172.010.31
+Art. 19
 
 Organizzazione dell'Amministrazione federale
 
-3 I rapporti d’impiego saranno sottoposti al più tardi il 1° gennaio 1997 al nuovo di-
-
-ritto del personale conformemente all’articolo 8, alle condizioni esistenti.
-4 Tasse e rimunerazioni, divenute esigibili prima dell’entrata in vigore del nuovo
-
-diritto, sono determinate secondo il vecchio diritto.
-Art. 19
-
-Referendum ed entrata in vigore
+…17
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 1° gennaio 1996
+Data dell’entrata in vigore:18 1° gennaio 1996
 art. 3 e 4 cpv. 1, 2 e 4: 15 novembre 1995
 art. 4 cpv. 3 e 13 cpv. 3: 1° gennaio 1997
 
-15
+17
+18
 
 6
 
+Abrogato dal n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 25 ott. 1995 (RU 1995 5054).
 
 Statuto e compiti dell'Istituto federale della proprietà intellettuale
@@ -374,32 +371,32 @@ Appendice
 
 Modificazione di altri atti legislativi
 1. La legge sull’organizzazione dell’amministrazione
-del 19 settembre 197816 è modificata come segue:
+del 19 settembre 197819 è modificata come segue:
 Art. 58 cpv. 1 lett. c
-...
+…
 Art. 58 cpv. 1 lett. e
-...
+…
 
-2. La legge federale del 28 agosto 199217 sulla protezione dei marchi e
+2. La legge federale del 28 agosto 199220 sulla protezione dei marchi e
 delle indicazioni di provenienza è modificata come segue:
 Art. 10 cpv. 2 e 4
-2 ...
+2…
 4 Abrogato
 
 Art. 28 cpv. 3 e 4
-3 ...
+3…
 4 Abrogato
 
 Art. 40
 Abrogato
 Art. 41 cpv. 2
-...
+…
 Art. 43 cpv. 2
 Abrogato
 
-16
+19
 
-17
+20
 
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 allegato n. 2 510
@@ -414,33 +411,33 @@ RS 232.11. Le modificazioni qui appresso sono state inserite nella LF menzionata
 Organizzazione dell'Amministrazione federale
 
 Art. 45 cpv. 2
-...
+…
 
-3. La legge federale del 30 marzo 190018 sui disegni e modelli industriali
+3. La legge federale del 30 marzo 190021 sui disegni e modelli industriali
 è modificata come segue:
 Art. 10 cpv. 1 e 2
-1 ...
+1…
 2 Abrogato
 
 Art. 15 cpv. 2 n. 2
-...
+…
 Art. 22 cpv. 2
 Abrogato
 
-4. La legge federale del 25 giugno 195419 sui brevetti d’invenzione
+4. La legge federale del 25 giugno 195422 sui brevetti d’invenzione
 è modificata come segue:
 Art. 41
-...
+…
 Art. 42–44
 Abrogati
 Art. 48 cpv. 1 lett. a
-...
+…
 Art. 49 cpv. 3 e 4, art. 55a, art. 59a cpv. 2, art. 96 cpv. 1bis, art. 97 lett. c, art. 98
 cpv. 2, art. 105 cpv. 2 e art. 119
 Abrogati
 
-18
-19
+21
+22
 
 8
 

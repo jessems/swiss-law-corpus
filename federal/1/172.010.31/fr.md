@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Loi fédérale du 24 mars 1995 sur le statut et les tâches de l'Institut Fédéral de la Propriété Intellectuelle (LIPI)"
 short: "LIPI"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20060101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’Institut Fédéral de la Propriété Intellectuelle
 172.010.31
 
 (LIPI)
-du 24 mars 1995 (Etat le 13 décembre 2005)
+du 24 mars 1995 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64 et 85, ch. 1, de la constitution1,2
@@ -75,7 +75,9 @@ Organisation de l’administration fédérale
 
 c.
 
-il conseille le Conseil fédéral et les autres autorités fédérales dans le domaine de l’économie générale sur les questions relatives à la propriété intellectuelle;
+il conseille le Conseil fédéral et les autres autorités fédérales dans le
+domaine de l’économie générale sur les questions relatives à la propriété
+intellectuelle;
 
 d.
 
@@ -175,9 +177,10 @@ Art. 7
 
 Gestion
 
-1 La direction répond de la gestion de l’Institut, sous réserve des compétences ex-
+1 La
 
-pressément attribuées au Conseil de l’Institut par l’art. 4 ou l’art. 8, al. 3.
+direction répond de la gestion de l’Institut, sous réserve des compétences
+expressément attribuées au Conseil de l’Institut par l’art. 4 ou l’art. 8, al. 3.
 2 Elle établit chaque année le rapport de gestion, les comptes annuels, ainsi que le
 
 budget.
@@ -203,7 +206,8 @@ tion. L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la 
 Nouvelle teneur selon le ch. I 1 de la LF du 17 juin 2005 sur le programme d’allégement
 budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
 RS 172.220.1
-Introduit par le ch. I 1 de la LF du 20 juin 2003 sur la rémunération et sur d’autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
+Introduit par le ch. I 1 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
+conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
 les membres des organes dirigeants des entreprises et établissements de la Confédération,
 en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
 RS 172.220.1
@@ -274,7 +278,7 @@ Taxes sur les activités relevant de la souveraineté de l’Etat
 
 propriété intellectuelle, la tenue et la mise à disposition des registres, l’octroi d’autorisations et la surveillance des sociétés de gestion collective, et les publications
 légalement prescrites.
-2 ... 12
+2 …12
 3 Le règlement des taxes de l’Institut est soumis à l’approbation du Conseil fédéral.
 11
 12
@@ -325,81 +329,76 @@ l’impôt anticipé et les droits de timbre.
 
 Section 5
 
-Dispositions finales
+Référendum et entrée en vigueur14
 
-Art. 18
-
-Droit transitoire
-
-1 L’Institut remplace l’Office fédéral de la propriété intellectuelle (office).
-2 Il reprend la propriété de l’inventaire de l’office.
-3 Les rapports de travail relèveront, aux conditions actuelles, du nouveau droit du
-
-personnel, au sens de l’art. 8, au plus tard le 1er janvier 1997.
-4 Les taxes et les rémunérations échues avant l’entrée en vigueur du nouveau droit
-
-sont soumises à l’ancien droit.
-
-13
-
-Abrogé par le ch. I 1 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
-2004, avec effet au 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
-
-5
-
-172.010.31
+Art. 1815
 Art. 19
 
-Organisation de l’administration fédérale
-
-Référendum et entrée en vigueur
+…16
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:14 1er janv. 1996
+Date de l’entrée en vigueur:17 1er janv. 1996
 Art. 3 et 4, al. 1, 2 et 4: 15 nov. 1995
 Art. 4, al. 3 et 13, al. 3: 1er janv. 1997
 
+13
 14
 
-6
+15
+16
+17
 
+Abrogé par le ch. I 1 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
+2004, avec effet au 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+Nouvelle teneur selon le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+Abrogé par le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. II 6 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 25 oct. 1995 (RO 1995 5054)
 
-Institut Fédéral de la Propriété Intellectuelle. Statut et tâches
+5
 
 172.010.31
+
+Organisation de l’administration fédérale
+
 Annexe
 
 Modification du droit en vigueur
 1. La loi fédérale du 19 septembre 1978 sur l’organisation de
-l’administration15 est modifiée comme suit:
+l’administration18 est modifiée comme suit:
 Art. 58, al. 1, let. C
-...
+…
 Art. 58, al. 1, let. E
-...
+…
 
-2. La loi du 28 août 1992 sur la protection des marques16
+2. La loi du 28 août 1992 sur la protection des marques19
 est modifiée comme suit:
 Art. 10, al. 2 et 4
-2 ...
+2…
 4 Abrogé
 
 Art. 28, al. 3 et 4
-3 ...
+3…
 4 Abrogé
 
 Art. 40
 Abrogé
 Art. 41, al. 2
-...
+…
 Art. 43, al. 2
 Abrogé
 
-15
+18
 
-16
+19
+
+6
 
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581
@@ -407,43 +406,47 @@ appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe c
 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
 RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-7
+Institut Fédéral de la Propriété Intellectuelle. Statut et tâches
 
 172.010.31
 
-Organisation de l’administration fédérale
-
 Art. 45, al. 2
-...
+…
 
 3. La loi fédérale du 30 mars 1900 sur les dessins et modèles
-industriels17 est modifiée comme suit:
+industriels20 est modifiée comme suit:
 Art. 10, al. 1 et 2
-1 ...
+1…
 2 Abrogé
 
 Art. 15, al 2., ch. 2
-...
+…
 Art. 22, al. 2
 Abrogé
 
-4. La loi fédérale du 25 juin 1954 sur les brevets d’invention18
+4. La loi fédérale du 25 juin 1954 sur les brevets d’invention21
 est modifiée comme suit:
 Art. 41
-...
+…
 Art. 42 à 44
 Abrogés
 Art. 48, al. 1, let. a
-...
+…
 Art. 49, al. 3 et 4, art. 55a, art. 59a, al. 2, art. 96, al. 1bis, art. 97, let. c,
 art. 98, al. 2, art. 105, al 2 et art. 119
 Abrogés
 
-17
-18
-
-8
+20
+21
 
 [RS 2 866; RO 1956 861 art. 1, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe
 ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. II]
 RS 232.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+7
+
+172.010.31
+
+8
+
+Organisation de l’administration fédérale
