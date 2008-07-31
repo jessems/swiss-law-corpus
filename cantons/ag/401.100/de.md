@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/223/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "pdf"
 ---
@@ -1011,16 +1011,15 @@ Erziehungsrates.
 III. Qualitätssicherung 6)
 § 50a 7)
 1
-Für die Ausübung des Lehrberufs an der Volksschule und den BerufsausübungsKindergärten ist eine Berufsausübungsbewilligung für die entsprechende bewilligung
-Schulstufe beziehungsweise den Schultyp, die einzelnen Fächer oder
-Fächergruppen erforderlich. Der Regierungsrat regelt in Berücksichtigung
-des Berufsauftrags die Voraussetzungen für deren Erwerb, und bestimmt
-die Zuständigkeit und das Verfahren für die Erteilung sowie den Entzug.
-2
-Die Berufsausübungsbewilligung wird entzogen, wenn die persönliche
-oder fachliche Eignung der Lehrperson für eine genügende
-Berufsausübung nicht mehr gewährleistet ist, insbesondere wenn
-a) sie ihre Handlungsfähigkeit verloren hat;
+Die Anstellungsbehörde meldet dem zuständigen Departement Lehr- Meldung
+personen, deren persönliche oder fachliche Eignung für das Erteilen eines
+genügenden Unterrichts in Frage gestellt ist, insbesondere wenn sie
+a) ihre Handlungsfähigkeit verloren haben;
+b) wegen eines Delikts verurteilt worden sind, das sie nach Art und
+Schwere der Tat sowie dem Verschulden als nicht mehr vertrauenswürdig erscheinen lässt;
+c) wiederholt durch ihr Verhalten die Sicherstellung des ordentlichen
+Schulbetriebs ernsthaft gefährdet haben;
+d) sonst offensichtlich unfähig sind, genügenden Unterricht zu erteilen.
 1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
@@ -1033,9 +1032,9 @@ Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 155).
 6) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
-7) Eingefügt durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+7) Fassung gemäss Gesetz vom 4. Dezember 2007, in Kraft seit 1. August 2008
 
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
+(AGS 2008 S. 92).
 
 19
 
@@ -1043,24 +1042,16 @@ Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
 
 Schulgesetz
 
-b)
+Das zuständige Departement erlässt eine beschwerdefähige Verfügung,
+wenn eine Weitermeldung gemäss Art. 12bis der Interkantonalen
+Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom
+18. Februar 1993 1) notwendig erscheint.
+2
 
-c)
-d)
-
-sie wegen eines Delikts verurteilt worden ist, das sie nach Art und
-Schwere der Tat und dem Verschulden nach als nicht mehr vertrauenswürdig erscheinen lässt;
-sie wiederholt durch ihr Verhalten die Sicherstellung des
-ordentlichen Schulbetriebs ernsthaft gefährdet hat;
-sie sonst offensichtlich unfähig geworden ist, ihren Beruf auszuüben.
-
-§ 50b 1)
-Anstellung ohne Stehen keine Lehrpersonen mit Berufsausübungsbewilligung zur
-BerufsausübungsVerfügung, kann das Departement Bildung, Kultur und Sport ausbewilligung
-nahmsweise die Anstellung von Lehrpersonen ohne Berufsausübungsbewilligung bewilligen. Der Regierungsrat regelt den Vollzug.
+§ 50b 2)
 
 Aufsicht und
-Beratung 2)
+Beratung 3)
 
 § 51
 Die Inspektoren üben die pädagogische und fachliche Aufsicht über den
@@ -1084,16 +1075,21 @@ entsprechenden Kreisschule zu beteiligen, beziehungsweise das Schulgeld
 für Kinder mit Aufenthalt auf ihrem Gebiet zu übernehmen.
 2
 Die Errichtung neuer Schulen und Abteilungen bedarf der Zustimmung
-des Erziehungsdepartementes 3); es kann nach Anhören von Gemeinderat
+des Erziehungsdepartementes 4); es kann nach Anhören von Gemeinderat
 und Schulpflege die Errichtung neuer und die Aufhebung bisheriger
 Abteilungen anordnen.
-1) Eingefügt durch Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+3
+Gemeinden und Gemeindeverbände, die einen Kindergarten, eine Einschulungsklasse, eine Kleinklasse, eine unterstützte Regelklasse, eine
+Schule der Oberstufe oder eine Sonderschule führen, sind im Rahmen der
+zulässigen Schülerzahlen der Abteilungen verpflichtet, Kinder aus anderen Gemeinden, in denen keine solchen Schulen bestehen, unter den
+1) SAR 400.700
+2) Aufgehoben durch Gesetz vom 4. Dezember 2007, in Kraft seit 1. August 2008
+
+(AGS 2008 S. 92).
+3) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
-2) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
-
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 156).
-3) Heute: Departement Bildung, Kultur und Sport
+4) Heute: Departement Bildung, Kultur und Sport
 
 20
 
@@ -1101,9 +1097,6 @@ Schulgesetz
 
 401.100
 
-Gemeinden und Gemeindeverbände, die einen Kindergarten, eine Einschulungsklasse, eine Kleinklasse, eine unterstützte Regelklasse, eine
-Schule der Oberstufe oder eine Sonderschule führen, sind im Rahmen der
-zulässigen Schülerzahlen der Abteilungen verpflichtet, Kinder aus anderen Gemeinden, in denen keine solchen Schulen bestehen, unter den
 gleichen Voraussetzungen aufzunehmen wie Kinder mit Aufenthalt in der
 Gemeinde selbst. 1)
 4
@@ -1116,7 +1109,6 @@ Schulbesuch entstehen. 2)
 Schulen der Primarschulstufe können durch Beschluss des Grossen Rates
 aufgehoben werden, wenn die Schülerzahl dauernd weniger als zwölf
 beträgt. 3)
-3
 
 2. Gemeinde
 § 53
@@ -1139,6 +1131,14 @@ c) durch Übernahme notwendiger Transportkosten.
 Die Gemeinden stellen die Schulanlagen und -einrichtungen der
 Erwachsenenbildung zur Verfügung, sofern diese auf gemeinnütziger
 Grundlage erfolgt.
+§ 54
+1
+Die Stimmbürger der Gemeinde wählen die Schulpflege.
+
+Zuständigkeiten
+des
+Stimmbürgers;
+Gemeinden
 
 1) Fassung gemäss Gesetz vom 17. März 1998, in Kraft seit 1. August 1998 (AGS
 
@@ -1154,21 +1154,8 @@ Grundlage erfolgt.
 
 401.100
 
-Zuständigkeiten
-des
-Stimmbürgers;
-Gemeinden
-
-Zuständigkeiten
-des Stimmbürgers;
-Kreisschulen
-
 Schulgesetz
 
-§ 54
-1
-Die Stimmbürger der Gemeinde wählen die Schulpflege.
-2
 Sie entscheiden über Schulbauten und Errichtung neuer Schulen und
 Abteilungen unter Vorbehalt der Genehmigung durch den Regierungsrat,
 beziehungsweise durch das Erziehungsdepartement 1).
@@ -1178,6 +1165,12 @@ Führung von Tagesschulen sowie die generelle Einführung von Blockzeiten. 2)
 3
 Sie beschliessen in allen Angelegenheiten ihrer Schulen, die über die
 Befugnisse von Gemeinderat und Schulpflege hinausgehen.
+2
+
+Zuständigkeiten
+des Stimmbürgers;
+Kreisschulen
+
 § 55 3)
 Die Stimmbürger der Gemeinde entscheiden über die Errichtung und Führung von Kreisschulen durch Beitritt zu einem Kreisschulverband oder
 durch Abschluss von Verträgen.
@@ -1934,7 +1927,7 @@ Kantonsverfassung gelten für das Wahlverfahren der Lehrkräfte an
 gesondert in Kraft.
 3
 Kindergärtnerinnen, Hauptlehrer der Volksschule, Hauptlehrer im Vollamt und im Teilamt der Mittelschulen und Lehrerbildungsanstalten, die
-zum Zeitpunkt des Inkrafttretens dieses Gesetz im Amte sind, gelten bis
+zum Zeitpunkt des Inkrafttretens dieses Gesetzes im Amte sind, gelten bis
 zum Beginn der einheitlichen Amtsdauer als gewählt.
 4
 Die Einführung des 9. Pflichtschuljahres hat innert 5 Jahren nach
