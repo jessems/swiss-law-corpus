@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20070101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsgesetz
 172.010
 
 (RVOG)
-vom 21. März 1997 (Stand am 13. Juni 2006)
+vom 21. März 1997 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,2
@@ -888,9 +888,9 @@ Organisation der Bundesverwaltung
 weitere Personen des Generalsekretariates im Rahmen der Zuständigkeiten
 des Departementes als Rechtsmittelinstanz.
 
-2 Die Ermächtigung kann auch die Unterzeichnung von Verfügungen einschliessen,
+2 Die Ermächtigung kann auch die Unterzeichnung von Verfügungen einschlies-
 
-die der Verwaltungsgerichtsbeschwerde unterliegen.
+sen.17
 3 Die Direktoren und Direktorinnen der Gruppen und Ämter regeln für ihren Bereich
 
 die Unterschriftsberechtigung.
@@ -937,13 +937,13 @@ organe bestehen, nimmt die Konferenz selber Koordinationsaufgaben wahr, namentli
 ten aufnehmen und zuhanden des Bundesrates vorbereiten.
 4 Der Generalsekretär oder die Generalsekretärin der Bundesversammlung kann mit
 
-beratender Stimme an der Generalsekretärenkonferenz teilnehmen.17
+beratender Stimme an der Generalsekretärenkonferenz teilnehmen.18
 17
 
 14
 
-Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 273 277; BBl 1999 4809 5979).
+Fassung gemäss Ziff. II 5 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 
 Regierungs- und Verwaltungsorganisationsgesetz
 
@@ -956,11 +956,11 @@ Informationskonferenz
 1 Die Informationskonferenz besteht aus dem Bundesratssprecher oder der Bundes-
 
 ratssprecherin und den Verantwortlichen für die Information in den Departementen.
-Ein Vertreter oder eine Vertreterin der Parlamentsdienste kann mit beratender Stimme teilnehmen.18
+Ein Vertreter oder eine Vertreterin der Parlamentsdienste kann mit beratender Stimme teilnehmen.19
 2 Die Informationskonferenz befasst sich mit anstehenden Informationsproblemen
 
-der Departemente und des Bundesrates; sie koordiniert und plant die Information.19
-3 Der Bundesratssprecher oder die Bundesratssprecherin führt den Vorsitz.20
+der Departemente und des Bundesrates; sie koordiniert und plant die Information.20
+3 Der Bundesratssprecher oder die Bundesratssprecherin führt den Vorsitz.21
 
 Art. 55
 
@@ -983,21 +983,23 @@ Bundesverwaltung angehören, zur Beratung beiziehen.
 
 gen über Zusammensetzung, Wahl, Aufgaben und Verfahren.
 
-Drittes Kapitel:21 Datenbearbeitung
+Drittes Kapitel:22 Datenbearbeitung
 Art. 57a
 1 Zur Registrierung, Verwaltung, Indexierung und Kontrolle von Schriftverkehr und
 
-Geschäften kann jedes Bundesorgan nach dem Bundesgesetz vom 19. Juni 199222
+Geschäften kann jedes Bundesorgan nach dem Bundesgesetz vom 19. Juni 199223
 über den Datenschutz ein Informations- und Dokumentationssystem führen. Dieses
 System kann besonders schützenswerte Daten und Persönlichkeitsprofile enthalten,
-soweit sich diese aus dem Schriftverkehr oder aus der Art des Geschäftes ergeben.
 18
 19
 20
 21
-
 22
 
+23
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 273 277; BBl 1999 4809 5979).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Sept. 2000
 (AS 2000 2095 2096; BBl 1997 III 1568, 1999 2538).
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
@@ -1015,6 +1017,7 @@ SR 235.1
 
 Organisation der Bundesverwaltung
 
+soweit sich diese aus dem Schriftverkehr oder aus der Art des Geschäftes ergeben.
 Das betreffende Bundesorgan kann Personendaten nur speichern, wenn sie dazu dienen:
 a.
 
@@ -1072,22 +1075,17 @@ nachgehen, die Stellung von Direktoren und Direktorinnen oder Geschäftsführern
 und Geschäftsführerinnen oder von Mitgliedern der Verwaltung, der Aufsichtsstelle
 oder der Kontrollstelle einnehmen.
 
-3 Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundes-
-
-kanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat
-sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.23
-23
-
 16
-
-Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer
-Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114 117; BBl 1999 7922).
 
 Regierungs- und Verwaltungsorganisationsgesetz
 
-Art. 6124
-
 172.010
+
+3 Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundes-
+
+kanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat
+sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.24
+Art. 6125
 
 Unvereinbarkeit in der Person
 
@@ -1110,7 +1108,7 @@ Geschwister sind.
 2 Diese Bestimmung gilt zwischen dem Bundeskanzler oder der Bundeskanzlerin
 
 und den Mitgliedern des Bundesrates sinngemäss.
-Art. 61a25
+Art. 61a26
 
 Immunität
 
@@ -1138,7 +1136,10 @@ Bundeskanzlers oder der Bundeskanzlerin verweigert, so kann die Strafverfolgungs
 
 24
 25
+26
 
+Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer
+Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114 117; BBl 1999 7922).
 Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (SR 211.231).
 Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
@@ -1150,8 +1151,8 @@ seit 1. Dez. 2003 (SR 171.10).
 
 Organisation der Bundesverwaltung
 
-Zweites Kapitel: Genehmigung kantonaler Erlasse26
-Art. 61b27
+Zweites Kapitel: Genehmigung kantonaler Erlasse27
+Art. 61b28
 1 Soweit ein Bundesgesetz es vorsieht, unterbreiten die Kantone dem Bund ihre
 
 Gesetze und Verordnungen zur Genehmigung; die Genehmigung ist Voraussetzung
@@ -1162,8 +1163,8 @@ Vorbehalt erteilen.
 
 Drittes Kapitel:
 Information über Verträge der Kantone unter sich
-oder mit dem Ausland28
-Art. 61c29
+oder mit dem Ausland29
+Art. 61c30
 
 Informationspflicht
 
@@ -1182,7 +1183,7 @@ b.
 sich in erster Linie an die Behörden richten oder administrativ-technische
 Fragen regeln.
 
-Art. 6230
+Art. 6231
 
 Verfahren
 
@@ -1191,14 +1192,15 @@ Verfahren
 Bundesblatt.
 2 Das zuständige Departement prüft, ob ein Vertrag dem Recht und den Interessen
 
-des Bundes nicht zuwiderläuft. Es teilt das Ergebnis dieser Prüfung innert zwei Monaten seit der Orientierung nach Absatz 1 den Vertragskantonen mit. Die am Vertrag
-nicht beteiligten Kantone (Drittkantone) teilen den Vertragskantonen ihre allfälligen
-Einwände innerhalb der gleichen Frist mit.
-26
+des Bundes nicht zuwiderläuft. Es teilt das Ergebnis dieser Prüfung innert zwei
+Monaten seit der Orientierung nach Absatz 1 den Vertragskantonen mit. Die am
+Vertrag nicht beteiligten Kantone (Drittkantone) teilen den Vertragskantonen ihre
+allfälligen Einwände innerhalb der gleichen Frist mit.
 27
 28
 29
 30
+31
 
 18
 
@@ -1226,7 +1228,7 @@ vernehmliche Lösung mit den Vertragskantonen an.
 sechs Monaten seit der Orientierung nach Absatz 1 bei der Bundesversammlung
 Einsprache erheben.
 
-Viertes Kapitel:31 Konzentriertes Entscheidverfahren
+Viertes Kapitel:32 Konzentriertes Entscheidverfahren
 Art. 62a
 
 Anhörung
@@ -1272,7 +1274,7 @@ Fristen
 1 Der Bundesrat setzt für die Verfahren, mit denen die Pläne für Bauten und Anlagen
 
 genehmigt werden, Fristen fest, innert welchen der Entscheid zu treffen ist.
-31
+32
 
 Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über
 die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
@@ -1289,7 +1291,7 @@ Organisation der Bundesverwaltung
 Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden
 kann.
 
-Fünftes Kapitel:32
+Fünftes Kapitel:33
 Steuerbefreiung und Schutz des Eigentums des Bundes
 Art. 62d
 
@@ -1309,22 +1311,22 @@ Störung der öffentlichen Ordnung.
 
 für den Bund.
 
-Sechstes Kapitel:33 Hausrecht
+Sechstes Kapitel:34 Hausrecht
 Art. 62f
 Der Bund übt das Hausrecht in seinen Gebäuden aus.
 
-Siebtes Kapitel:34 Schlussbestimmungen
+Siebtes Kapitel:35 Schlussbestimmungen
 Art. 63
 
 Aufhebung des Verwaltungsorganisationsgesetzes
 
-Das Bundesgesetz vom 19. September 197835 über die Organisation und die
+Das Bundesgesetz vom 19. September 197836 über die Organisation und die
 Geschäftsführung des Bundesrates und der Bundesverwaltung (Verwaltungsorganisationsgesetz [VwOG]) wird aufgehoben.
 
-32
 33
 34
 35
+36
 
 20
 
@@ -1340,8 +1342,8 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
-Art. 6436
-Art. 6537
+Art. 6437
+Art. 6538
 Art. 66
 
 Referendum und Inkrafttreten
@@ -1349,11 +1351,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199738
+Datum des Inkrafttretens: 1. Oktober 199739
 
-36
 37
 38
+39
 
 Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts (AS 2003 187; BBl 2001 3845).
@@ -1370,29 +1372,29 @@ Organisation der Bundesverwaltung
 Anhang
 
 Änderung von anderen Bundesgesetzen
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196839
+1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196840
 wird wie folgt geändert:
 Art. 47a
-...
+…
 
-2. Das Finanzhaushaltgesetz vom 6. Oktober 198940
+2. Das Finanzhaushaltgesetz vom 6. Oktober 198941
 wird wie folgt geändert:
 Gliederungstitel vor Art. 37
-...
+…
 Art. 37 Sachüberschrift
-...
+…
 Art. 38a
 ...
 
-3. Das Bundesgesetz vom 4. Oktober 197441 über Massnahmen
+3. Das Bundesgesetz vom 4. Oktober 197442 über Massnahmen
 zur Verbesserung des Bundeshaushaltes wird wie folgt geändert:
 Art. 2a Sachüberschrift und Abs. 2
-...
+…
 
-39
 40
-
 41
+
+42
 
 22
 
@@ -1407,12 +1409,12 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
-4. Das Geschäftsverkehrsgesetz vom 23. März 196242
+4. Das Geschäftsverkehrsgesetz vom 23. März 196243
 wird wie folgt geändert:
 Art. 22quater
-...
+…
 
-42
+43
 
 [AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1,
 1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
