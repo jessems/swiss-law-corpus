@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.201"
 title: "Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73175/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/73176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14473"
 format: "pdf"
 ---
@@ -64,12 +64,9 @@ Austritt
 Nach Erfüllung der obligatorischen Schulzeit ist ein Austritt aus der Schule jederzeit möglich. Er erfolgt gestützt auf die schriftliche Mitteilung
 eines Inhabers der elterlichen Gewalt, bzw. der mündigen Schülerin oder des mündigen Schülers. Besondere Austrittszeugnisse werden nicht
 ausgestellt.
-§
-
-6a
-
-12)
+§ 6a 12)
 Förder-programm Sport und Kultur
+
 1 Über die Aufnahme in das Förderprogramm Sport und Kultur entscheidet die Rektoratskommission auf Antrag der Schulkoordinatorin bzw.
 
 des Schulkoordinators Sport und Kultur.
@@ -110,10 +107,7 @@ Deutsch,
 
 Latein und Französisch,
 
--
-
 Mathematik.
-
 2 Es wird schriftlich geprüft.
 
 § 9
@@ -150,11 +144,11 @@ Probezeit
 Schülerin oder ein Schüler in den Ausbildungsprofilen M und N in den Aufnahmeprüfungsfächern Deutsch, Französisch und Mathematik oder
 im Ausbildungsprofil S in den Aufnahmeprüfungsfächern Deutsch, Latein und Mathematik nicht mindestens die Notensumme von 12 Punkten,
 so gilt die Probezeit als nicht bestanden und die Maturitätsschule muss verlassen werden. Bei einer günstigen Prognose kann die
-
 Promotionskonferenz auf Antrag einer Fachlehrerin oder eines Fachlehrers jedoch den weiteren Verbleib in der Probezeit beschliessen. 10)
 3 Auf Ende des ersten Semesters entscheidet die Promotionskonferenz über die definitive Aufnahme oder Abweisung nach den ordentlichen
 
 Promotionsbedingungen (§ 23 und § 24).
+
 4 In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Rektoratskommission empfehlen, die Probezeit für
 einzelne Schülerinnen und Schüler zu verlängern. Die Rektoratskommission entscheidet und bestimmt die Dauer der Verlängerung. 10)
 
@@ -185,11 +179,11 @@ Prüfungskonferenz die provisorische Aufnahme auf begründeten Antrag der Schull
 
 nur erfolgen, wenn eine erfolgreiche Nacharbeit im Laufe eines Semesters möglich scheint.
 § 17
-Aufnahme aus der DMS
-1 Für gute Schülerinnen und Schüler aus der DMS kann die Zahl der Prüfungsfächer reduziert werden. Die Bedingungen zur Zulassung zu dieser
+Aufnahme aus der FMS 14)
+1 Für gute Schülerinnen und Schüler aus der FMS kann die Zahl der Prüfungsfächer reduziert werden. 14) Die Bedingungen zur Zulassung zu
 
-reduzierten Prüfung und die Modalitäten der Prüfung legt die Rektoratskommission fest. Die Aufnahme ist auf Beginn jedes Semesters möglich,
-spätestens jedoch zu Beginn der 2. Klasse.
+dieser reduzierten Prüfung und die Modalitäten der Prüfung legt die Rektoratskommission fest. Die Aufnahme ist auf Beginn jedes Semesters
+möglich, spätestens jedoch zu Beginn der 2. Klasse.
 2 Die provisorische Aufnahme erfolgt, wenn die Durchschnittsnote mindestens 4 beträgt. Dabei wird in den Prüfungsfächern ohne Vornote die
 
 Prüfungsnote, bei den Ergänzungsprüfungen der Durchschnitt aus der Prüfungsnote und der letzten Zeugnisnote, für die übrigen Fächer die
@@ -221,6 +215,7 @@ II.
 Wechsel des
 Ausbildungsprofils
 oder des
+
 Schwerpunktfaches
 1 Schülerinnen und Schüler, welche auf gleicher Stufe in ein anderes Ausbildungsprofil übertreten wollen, müssen in denjenigen
 
@@ -252,12 +247,13 @@ Schluss der 3. Klasse beurteilt aber in jedem Fall die Leistungen über das ganz
 2 Die Leistungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste und 1 die tiefste Note. Noten unter 4 stehen für
 
 ungenügende Leistungen.
-§ 23 10)
+§ 23 14)
 Promotionsfächer
+1 Promotionsfächer sind die Grundlagenfächer, nämlich: Deutsch, Französisch, die 2. Fremdsprache (Latein oder Englisch), Mathematik,
 
-Promotionsfächer sind die Grundlagenfächer, nämlich: Deutsch, Französisch, die 2. Fremdsprache (Latein oder Englisch), Mathematik, Physik,
-Biologie, Chemie, Geschichte/Staatskunde, Geographie/Geologie, Wirtschaft und Recht, Bildnerisches Gestalten, Musik; das Schwerpunktfach
-und das Ergänzungsfach.
+Physik, Biologie, Chemie, Geschichte/Staatskunde, Geographie/Geologie, Bildnerisches Gestalten, Musik.
+2 Weitere Promotionsfächer sind: Einführung in Wirtschaft und Recht, das Schwerpunktfach und das Ergänzungsfach.
+
 § 24
 Promotionsbedingungen
 
@@ -266,7 +262,7 @@ a)
 
 in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller
 Notenabweichungen von 4 nach oben und
-b) nicht mehr als drei Noten unter 4 erteilt wurden.
+b) nicht mehr als vier Noten unter 4 erteilt wurden. 14)
 § 25
 Promotion, Remotion
 1 Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern durch Beschluss der Promotionskonferenz.
@@ -290,6 +286,7 @@ Zwischenbericht beurteilt.
 2 In der 3. und 4. Klasse werden alle Schülerinnen und Schüler jeweils nach dem ersten Semester in einem schriftlichen Zwischenbericht
 
 beurteilt.
+
 § 27
 Repetition
 
@@ -318,14 +315,10 @@ der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
 IV. Beurteilung der Leistungen in der Maturaarbeit, in den kantonalen Wahlfächern und in den Freifächern
 § 30 8)
 Maturaarbeit
-1 Die Maturaarbeit wird mit der näheren Bezeichnung (Fach und Titel) und dem Vermerk "genügend", "gut" oder "sehr gut" ins Maturzeugnis
-
-eingetragen.
-2 Maturaarbeiten, die als ungenügend beurteilt werden, können einmal überarbeitet werden.
-3 Schülerinnen und Schüler, deren Maturaarbeit auch nach der Überarbeitung als ungenügend beurteilt wird oder denen ein Plagiat oder die
-
-Verwendung unerlaubter Hilfsmittel nachgewiesen wird, werden nicht zur Maturitätsprüfung zugelassen. Sie können ein Jahr später erneut zur
-Maturitätsprüfung antreten (vgl. § 43).
+1 Die Maturaarbeit wird mit einer Note und der näheren Bezeichnung (Thema) ins Maturzeugnis eingetragen. 14)
+2 … 15)
+3 Schülerinnen und Schüler, denen ein Plagiat oder die Verwendung unerlaubter Hilfsmittel nachgewiesen wird, werden nicht zur
+Maturitätsprüfung zugelassen. 14) Sie können ein Jahr später erneut zur Maturitätsprüfung antreten (vgl. § 43).
 4 Die Kantonsschulkonferenz erlässt entsprechende Richtlinien.
 
 § 31
@@ -340,26 +333,29 @@ In den sprachlichen Freifächern und im Fach Instrument werden Noten erteilt. In
 Zeugnis eingetragen.
 
 V. Maturitätsprüfung
-§ 33
+§ 33 14)
 Zulassung
 
 Zur Maturitätsprüfung sind diejenigen Schülerinnen und Schüler zugelassen, welche das letzte Jahr vor der Prüfung an der Kantonsschule
-Schaffhausen absolviert haben und deren Maturaarbeit angenommen worden ist.
+Schaffhausen absolviert haben.
 § 34
 Maturitätsprüfungskommission
 1 Die Maturitätsprüfung steht unter Aufsicht der Maturitätsprüfungskommission.
-
 2 Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates als Präsident bzw. Präsidentin, zwei Mitglieder der Aufsichtskommission,
 
 der Rektor bzw. die Rektorin und ein weiteres Mitglied der Rektoratskommission.
 § 35
 Maturitätsfächer
-1 Sieben Grundlagenfächer, ein Schwerpunktfach und ein Ergänzungsfach bilden die Maturitätsfächer.
-2 Grundlagenfächer sind: Deutsch, Französisch, Latein, Englisch, Mathematik, Naturwissenschaften (bestehend aus Physik, Biologie und
 
-Chemie), Geistes- und Sozialwissenschaften (bestehend aus Geschichte/Staatskunde, Geographie/Geologie und Wirtschaft und Recht),
-Bildnerisches Gestalten oder Musik. 10)
+1 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturaarbeit bilden die Maturitätsfächer. 14)
+2 Grundlagenfächer sind: Deutsch, Französisch, Latein oder Englisch, Mathematik, Physik, Biologie, Chemie, Geschichte/Staatskunde,
+Geographie/Geologie und Bildnerisches Gestalten oder Musik. 14)
 3 Das Schwerpunktfach und das Ergänzungsfach werden von den Schülerinnen oder Schülern im Rahmen der Stundentafeln frei gewählt.
+
+§ 35a 16)
+Weitere obligatorische Fächer
+
+Weitere obligatorische Fächer sind: Einführung in Wirtschaft und Recht, Informatik und Sport.
 
 § 36
 Prüfungsfächer
@@ -388,10 +384,8 @@ Hilfsmittel
 Der Rektor bzw. die Rektorin entscheidet auf Antrag der Fachlehrerinnen und Fachlehrer über die erlaubten Hilfsmittel.
 § 40
 Erfahrungsnoten, Maturitätsnoten
-1 Vor Beginn der Prüfung wird für jedes Maturitätsfach aufgrund der Leistungen im letzten Ausbildungsjahr die Erfahrungsnote festgestellt. In
-
-den Fächern Naturwissenschaften sowie Geistes- und Sozialwissenschaften werden nur jene Teilfächer herangezogen, die nicht zusätzlich an der
-Note im Schwerpunktfach oder Ergänzungsfach beteiligt sind.
+1 Vor Beginn der Prüfung wird für jedes Maturitätsfach aufgrund der Leistungen im letzten Ausbildungsjahr die Erfahrungsnote festgestellt. …
+15)
 2 Die Maturitätsnote ergibt sich als Durchschnitt aus der Erfahrungs- und der Prüfungsnote. In Fächern, in denen nicht geprüft wird, ist die
 mathematisch gerundete Erfahrungsnote die Maturitätsnote. 5)
 3 Die Prüfungsnoten und die Maturitätsnoten werden in ganzen oder halben Zahlen ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter
@@ -403,10 +397,10 @@ oder der prüfende Fachlehrer die Schlussnote und die Maturitätsprüfungskommis
 § 41
 Bestehensnormen
 
-Die Maturität ist bestanden, wenn in den neun Maturitätsfächern:
+Die Maturität ist bestanden, wenn in den Maturitätsfächern: 14)
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben
 und
-b) nicht mehr als drei Noten unter 4 erteilt wurden.
+b) nicht mehr als vier Noten unter 4 erteilt wurden. 14)
 § 42
 Unredlichkeit
 
@@ -415,8 +409,8 @@ Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile v
 Wiederholung der Prüfung
 
 Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig. Das letzte Jahr vor der Prüfung muss wiederholt werden. Die Maturaarbeit
-
 muss ebenfalls wiederholt werden.
+
 § 44
 Maturitätsausweis
 
@@ -429,7 +423,7 @@ c) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsan
 Inhaberin oder des Inhabers;
 d) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat;
 e) die Maturitätsnoten der Maturitätsfächer nach § 35;
-f) das Fach, das Thema und die Bewertung der Maturaarbeit;
+f) das Thema und die Note der Maturaarbeit; 14)
 g) die Note im Fach Sport;
 h) die Unterschrift des Rektors und des Vorstehers des Erziehungsdepartementes.
 
@@ -462,19 +456,22 @@ aufzunehmen.
 
 a) die Verordnung über Aufnahme, Zeugnisse und Promotion der Schüler der Mittelschule vom 26. Januar 1984;
 b) die Verordnung über die Maturitätsprüfung an der Kantonsschule Schaffhausen vom 26. Januar 1984.
-§ 48
+§ 48 14)
 Übergangsbestimmung
+1 Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009 in die 1. Klasse der Maturitätsschule eintreten, gelten die am 1. August 2008 in
 
-Für Schülerinnen und Schüler, die Klassen der fünfjährigen Maturitätsabteilungen der Kantonsschule besuchen, gelten bis 31. Juli 2001
-weiterhin die beiden in § 47 zitierten Verordnungen.
+Kraft tretenden Bestimmungen dieser Verordnung.
+2 Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009 die 2., 3. oder 4. Klasse der Maturitätsschule absolvieren, gelten bis und mit
+
+Abschluss der Maturitätsschule weiterhin die bis 31. Juli 2008 gültigen Bestimmungen dieser Verordnung.
 
 Fussnoten:
 Amtsblatt 1996, S. 185
 1) SHR 410.110.
 2) SHR 413.001.
 3) SHR 172.200.
-4) Amtsblatt 1996, S. 1855.
 
+4) Amtsblatt 1996, S. 1855.
 5) Fassung gemäss ERB vom 24. Oktober 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1635).
 6) Eingefügt durch ERB vom 24. Oktober 2001, in Kraft getreten am 1. Januar
@@ -493,3 +490,9 @@ Amtsblatt 1996, S. 185
 (Amtsblatt 2007, S. 399).
 13) Fassung gemäss ERB vom 12. Dezember 2007, in Kraft getreten am 1. Januar
 2008 (Amtsblatt 2008, S. 29).
+14) Fassung gemäss ERB vom 9. April 2008, in Kraft getreten am 1. August 2008
+(Amtsblatt 2008, S. 497).
+15) Aufgehoben durch ERB vom 9. April 2008, in Kraft getreten am 1. August
+2008 (Amtsblatt 2008, S. 497).
+16) Eingefügt durch ERB vom 9. April 2008, in Kraft getreten am 1. August 2008
+(Amtsblatt 2008, S. 497).
