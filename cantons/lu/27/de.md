@@ -3,417 +3,451 @@ jurisdiction: "LU"
 number: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/55409/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/55417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10432"
 format: "pdf"
 ---
 
+Nr. 27
 Gesetz
-über die amtlichen Veröffentlichungen (Publikationsgesetz)
-vom 20. März 1984 *
+über die amtlichen Veröffentlichungen
+(Publikationsgesetz)
+vom 20. März 1984* (Stand 1. August 2008)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983 1 ,
-
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983 1,
 beschliesst:
 
 I. Allgemeines
 §1
 
 Amtliche Veröffentlichungen
+Die amtlichen Veröffentlichungen erfolgen im Luzerner Kantonsblatt und in dessen
+Beilagen, sofern die Rechtsordnung nichts anderes vorsieht.
+1
 
-1 Die amtlichen Veröffentlichungen erfolgen im Luzerner Kantonsblatt und in dessen Beilagen, sofern die
+2
 
-Rechtsordnung nichts anderes vorsieht.
+Rechtsetzende Erlasse oder einzelne Bestandteile von Erlassen, die sich zur Veröffentlichung nach Absatz 1 nicht eignen, werden durch öffentliche Auflage amtlich bekanntgemacht. Die öffentliche Auflage ist im Kantonsblatt anzuzeigen.
 
-2 Rechtsetzende Erlasse oder einzelne Bestandteile von Erlassen, die sich zur Veröffentlichung nach Absatz
+3
 
-1 nicht eignen, werden durch öffentliche Auflage amtlich bekanntgemacht. Die öffentliche Auflage ist im
-Kantonsblatt anzuzeigen.
+In Notfällen genügt eine vorläufige Bekanntmachung des wesentlichen Inhalts durch
+Anschlag, Mitteilung an die Medien oder auf andere Weise.
 
-3 In Notfällen genügt eine vorläufige Bekanntmachung des wesentlichen Inhalts durch Anschlag, Mitteilung
-
-an die Medien oder auf andere Weise.
 §2
 
 Anordnung
+Die amtlichen Veröffentlichungen werden, soweit sie nicht durch die Rechtsordnung
+vorgeschrieben sind, durch die Behörde angeordnet, welche den entsprechenden Beschluss fasst.
+1
 
-1 Die amtlichen Veröffentlichungen werden, soweit sie nicht durch die Rechtsordnung vorgeschrieben sind,
+2
 
-durch die Behörde angeordnet, welche den entsprechenden Beschluss fasst.
+Zur Anordnung der amtlichen Veröffentlichungen der Luzerner Gerichts- und Verwaltungsentscheide ist die Behörde zuständig, welche die Entscheide erlassen hat.
 
-2 Zur Anordnung der amtlichen Veröffentlichungen der Luzerner Gerichts- und Verwaltungsentscheide ist
+* G 1984 45
+1
+GR 1983 356
 
-die Behörde zuständig, welche die Entscheide erlassen hat.
+2
+
 §3
 
+Nr. 27
 Wirkung
 
 Mit dem Tag der amtlichen Veröffentlichung gilt deren Inhalt als bekannt.
 
 II. Amtliche Publikationsorgane
-
 1. Luzerner Kantonsblatt
-
 §4
-
 Zweck
-
-Das Luzerner Kantonsblatt dient als allgemeines Publikationsorgan für die amtlichen Veröffentlichungen im
-Kanton.
+Das Luzerner Kantonsblatt dient als allgemeines Publikationsorgan für die amtlichen
+Veröffentlichungen im Kanton.
 §5
 
 Inhalt
+Das Luzerner Kantonsblatt besteht aus einem amtlichen Teil und aus einem Inseratenteil.
+1
 
-1 Das Luzerner Kantonsblatt besteht aus einem amtlichen Teil und aus einem Inseratenteil.
+2
 
-2 Im amtlichen Teil des Luzerner Kantonsblattes werden veröffentlicht:
-
-a.
-
-die vom Grossen Rat beschlossenen Verfassungsänderungen,
-
-b. die vom Grossen Rat beschlossenen Gesetze, Konkordate und Dekrete mit Angabe der Referendumsfrist,
-c. Grossratsbeschlüsse, die nicht rechtsetzenden Inhalt haben, aber gestützt auf besonderen Beschluss des
-Grossen Rates zu veröffentlichen sind,
-d. Mitteilungen und Berichte über weitere Geschäfte des Grossen Rates von allgemeinem Interesse,
-e. Beschlüsse des Regierungsrates, der Gerichtsbehörden und der kantonalen Verwaltung, soweit die
-Veröffentlichung vorgeschrieben ist,
-f. weitere Mitteilungen des Regierungsrates, der Gerichtsbehörden und der kantonalen Verwaltung, soweit
-die Veröffentlichung vorgeschrieben oder von allgemeinem Interesse ist,
-g. Beschlüsse der Gemeinden und Landeskirchen, soweit deren Veröffentlichung im Luzerner Kantonsblatt
-vorgeschrieben ist,
+Im amtlichen Teil des Luzerner Kantonsblattes werden veröffentlicht:
+a. die vom Kantonsrat 2 beschlossenen Verfassungsänderungen,
+b. die vom Kantonsrat 3 beschlossenen Gesetze, Konkordate und Dekrete mit Angabe
+der Referendumsfrist,
+c. Kantonsratsbeschlüsse, die gestützt auf besonderen Beschluss des Kantonsrates zu
+veröffentlichen sind, 4
+d. Mitteilungen und Berichte über weitere Geschäfte des Kantonsrates 5 von allgemeinem Interesse,
+e. Beschlüsse des Regierungsrates, der Gerichtsbehörden und der kantonalen Verwaltung, soweit die Veröffentlichung vorgeschrieben ist,
+f. weitere Mitteilungen des Regierungsrates, der Gerichtsbehörden und der kantonalen
+Verwaltung, soweit die Veröffentlichung vorgeschrieben oder von allgemeinem Interesse ist,
+g. Beschlüsse der Gemeinden und Landeskirchen, soweit deren Veröffentlichung im
+Luzerner Kantonsblatt vorgeschrieben ist,
 h. weitere Mitteilungen der Gemeinden und der Landeskirchen von allgemeinem Interesse,
+
+2
+
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
+§§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
+§§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+4
+Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 254).
+5
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den
+§§ 5, 8, 9, 11 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+3
+
+Nr. 27
 i.
-§6
+
+3
 
 Mitteilungen von Bundesbehörden und ausserkantonalen Behörden auf deren Gesuch hin.
+
+§6
+1
+
 Erscheinungsweise
+Das Luzerner Kantonsblatt erscheint in der Regel jede Woche am Samstag.
 
-1 Das Luzerner Kantonsblatt erscheint in der Regel jede Woche am Samstag.
+2
 
-2 Die einzelnen Ausgaben eines Jahrganges werden nummeriert und fortlaufend mit Seitenzahlen versehen.
+Die einzelnen Ausgaben eines Jahrganges werden nummeriert und fortlaufend mit Seitenzahlen versehen. Für die Zusammenfassung der einzelnen Jahrgänge werden Ordner
+herausgegeben.
 
-Für die Zusammenfassung der einzelnen Jahrgänge werden Ordner herausgegeben.
+3
 
-3 Zu jedem Jahrgang wird ein Sachregister erstellt.
+Zu jedem Jahrgang wird ein Sachregister erstellt.
 
 §7
 
 Publikationsgebühren
 
-1 Die Staatskanzlei erhebt für die amtlichen Veröffentlichungen im Luzerner Kantonsblatt Gebühren.
+1
 
-2 Die gebührenpflichtigen Behörden und Dienststellen können die Gebühren auf die Personen überwälzen,
+Die Staatskanzlei erhebt für die amtlichen Veröffentlichungen im Luzerner Kantonsblatt Gebühren.
+2
 
-welche die amtliche Veröffentlichung verursacht haben.
+Die gebührenpflichtigen Behörden und Dienststellen können die Gebühren auf die Personen überwälzen, welche die amtliche Veröffentlichung verursacht haben.
+3
+Von kantonalen Behörden und Dienststellen werden nur dann Gebühren erhoben, wenn
+diese auf Dritte überwälzt werden können.
+4
 
-3 Von kantonalen Behörden und Dienststellen werden nur dann Gebühren erhoben, wenn diese auf Dritte
-
-überwälzt werden können.
-
-4 Die Gebührenansätze werden vom Regierungsrat festgelegt.
+Die Gebührenansätze werden vom Regierungsrat festgelegt.
 
 2. Beilagen zum Luzerner Kantonsblatt
-
 §8
 
 Zweck
 
 Die Beilagen zum Luzerner Kantonsblatt dienen zur amtlichen Veröffentlichung
-a.
-
-der kantonalen Erlasse mit rechtsetzendem Inhalt,
-
-b. der Berichte über die Beratungen des Grossen Rates,
-c.
-
-einer Auswahl von Entscheiden der obersten Verwaltungs- und Gerichtsbehörden.
+a. der kantonalen Erlasse mit rechtsetzendem Inhalt,
+b. der Berichte über die Beratungen des Kantonsrates,
+c. einer Auswahl von Entscheiden der obersten Verwaltungs- und Gerichtsbehörden.
 
 a. Veröffentlichung der Erlasse mit rechtsetzendem Inhalt
+
 §9
 
 Bezeichnung und Inhalt
 
-1 Unter dem Titel «Gesetzessammlung des Kantons Luzern» wird das kantonale Recht fortlaufend
+1
 
-veröffentlicht.
+Unter dem Titel «Gesetzessammlung des Kantons Luzern» wird das kantonale Recht
+fortlaufend veröffentlicht.
+2
 
-2 Die Gesetzessammlung des Kantons Luzern enthält
+Die Gesetzessammlung des Kantons Luzern enthält
+a. die Verfassung sowie die Verfassungsänderungen, welche in der Volksabstimmung
+angenommen wurden,
 
-a. die Verfassung sowie die Verfassungsänderungen, welche in der Volksabstimmung angenommen
-wurden,
-b. die Gesetze und Konkordate sowie Dekrete, soweit diese auch Rechtssätze enthalten, welche in der
-Volksabstimmung angenommen wurden oder gegen die das Referendum innert der gesetzten Frist nicht
-zustande kam,
-c. die übrigen Erlasse rechtsetzenden Inhalts des Grossen Rates, des Regierungsrates, des Erziehungsrates,
-des Obergerichts und des Verwaltungsgerichts.
+4
+
+Nr. 27
+
+b. die Gesetze und Konkordate sowie Dekrete, soweit diese auch Rechtssätze enthalten, welche in der Volksabstimmung angenommen wurden oder gegen die das Referendum innert der gesetzten Frist nicht zustande kam,
+c. die übrigen Erlasse rechtsetzenden Inhalts des Kantonsrates, des Regierungsrates,
+des Erziehungsrates, des Obergerichts und des Verwaltungsgerichts.
+
 § 10
+1
 
 Erscheinungsweise
 
-1 Die Gesetzessammlung des Kantons Luzern erscheint fortlaufend in Heften.
+Die Gesetzessammlung des Kantons Luzern erscheint fortlaufend in Heften.
 
-2 Die einzelnen Hefte eines Jahrgangs werden fortlaufend mit Seitenzahlen versehen und jahrweise in einem
+2
+Die einzelnen Hefte eines Jahrgangs werden fortlaufend mit Seitenzahlen versehen und
+jahrweise in einem Ordner zusammengefasst.
+3
 
-Ordner zusammengefasst.
+Zu jedem Jahrgang werden ein Sachregister und ein chronologisches Register erstellt.
 
-3 Zu jedem Jahrgang werden ein Sachregister und ein chronologisches Register erstellt.
+b. Veröffentlichung der Berichte über die Beratungen
+des Kantonsrates
 
-b. Veröffentlichung der Berichte über die Beratungen des Grossen Rates
 § 11
 
 Bezeichnung und Inhalt
 
-Unter dem Titel «Verhandlungen des Grossen Rates des Kantons Luzern» werden Berichte über die
-Beratungen des Grossen Rates nach den Vorschriften des Parlamentsrechts veröffentlicht.
+Unter dem Titel «Verhandlungen des Kantonsrates des Kantons Luzern» werden Berichte über die Beratungen des Kantonsrates nach den Vorschriften des Parlamentsrechts
+veröffentlicht.
+
 § 12
 
 Erscheinungsweise
 
-1 Die Verhandlungen des Grossen Rates des Kantons Luzern erscheinen fortlaufend in Heften.
+1
 
-2 Zu jedem Jahrgang wird ein Sachregister erstellt.
+Die Verhandlungen des Kantonsrates des Kantons Luzern erscheinen fortlaufend in
+Heften.
+2
 
-c. Veröffentlichung einer Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden
+Zu jedem Jahrgang wird ein Sachregister erstellt.
+
+c. Veröffentlichung einer Auswahl von Entscheiden der obersten
+Gerichts- und Verwaltungsbehörden
+
 § 13
 
 Bezeichnung und Inhalt
 
-1 Unter dem Titel «Luzerner Gerichts- und Verwaltungsentscheide» (LGVE) wird eine Auswahl von
+1
 
-Entscheiden der obersten Gerichts- und Verwaltungsbehörden (Obergericht, Verwaltungsgericht und
-Regierungsrat) veröffentlicht.
+Unter dem Titel «Luzerner Gerichts- und Verwaltungsentscheide» (LGVE) wird eine
+Auswahl von Entscheiden der obersten Gerichts- und Verwaltungsbehörden (Obergericht, Verwaltungsgericht und Regierungsrat) veröffentlicht.
+2
 
-2 In den Luzerner Gerichts- und Verwaltungsentscheiden können auch Weisungen veröffentlicht werden.
+In den Luzerner Gerichts- und Verwaltungsentscheiden können auch Weisungen veröffentlicht werden.
+
+Nr. 27
 
 § 14
 
+5
 Erscheinungsweise
 
-1 Die Luzerner Gerichts- und Verwaltungsentscheide werden jedes Jahr in einem Band herausgegeben.
+1
 
-2 Zu jedem Jahrgang werden Gesetzesregister und Sachregister erstellt.
+Die Luzerner Gerichts- und Verwaltungsentscheide werden jedes Jahr in einem Band
+herausgegeben.
 
-3 Alle zehn Jahre erscheint ein Generalregister.
+2
 
-3. Redaktion, Herausgabe und Verbreitung des Luzerner Kantonsblattes und dessen Beilagen
+Zu jedem Jahrgang werden Gesetzesregister und Sachregister erstellt.
 
+3
+
+Alle zehn Jahre erscheint ein Generalregister.
+
+3. Redaktion, Herausgabe und Verbreitung des Luzerner
+Kantonsblattes und dessen Beilagen
 § 15
 
 Redaktion
+Der Staatskanzlei obliegt, unter Vorbehalt der Absätze 2 und 3, die Gesamtredaktion
+des Luzerner Kantonsblattes und dessen Beilagen.
+1
 
-1 Der Staatskanzlei obliegt, unter Vorbehalt der Absätze 2 und 3, die Gesamtredaktion des Luzerner
+2
 
-Kantonsblattes und dessen Beilagen.
+Dem Obergericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
+3
+Dem Verwaltungsgericht obliegt die Redaktion der zu veröffentlichenden Entscheide
+aus seinem Zuständigkeitsbereich.
 
-2 Dem Obergericht obliegt die Redaktion des gerichtlichen Teils des Luzerner Kantonsblattes und der zu
-
-veröffentlichenden Entscheide aus seinem Zuständigkeitsbereich.
-
-3 Dem Verwaltungsgericht obliegt die Redaktion der zu veröffentlichenden Entscheide aus seinem
-
-Zuständigkeitsbereich.
 § 16
 
 Herausgabe
 
-1 Die Staatskanzlei gibt das Luzerner Kantonsblatt und dessen Beilagen heraus.
+1
 
-2 Der Regierungsrat legt für den Inseratenteil die Bedingungen fest.
+Die Staatskanzlei gibt das Luzerner Kantonsblatt und dessen Beilagen heraus.
 
-3 Das Luzerner Kantonsblatt und dessen Beilagen werden verbreitet durch:
+2
 
-a.
+Der Regierungsrat legt für den Inseratenteil die Bedingungen fest.
 
-Abonnemente,
+3
 
+Das Luzerner Kantonsblatt und dessen Beilagen werden verbreitet durch:
+a. Abonnemente,
 b. Verkauf von Einzelexemplaren,
-c.
+c. Abgabe von Freiexemplaren.
+4
 
-Abgabe von Freiexemplaren.
-
-4 Der Regierungsrat legt die Abonnementspreise fest und regelt die Abgabe von Freiexemplaren.
+Der Regierungsrat legt die Abonnementspreise fest und regelt die Abgabe von Freiexemplaren.
 
 § 17
 
 Auflage zur Einsicht
 
-1 Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen
+1
 
-Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen
-während mindestens zehn Jahren auf. 1a
+Die Staatskanzlei, das Staatsarchiv und die Gemeinden legen das Luzerner Kantonsblatt und dessen Beilagen zur Einsicht auf. Die Gemeinden bewahren das Luzerner Kantonsblatt und dessen Beilagen während mindestens zehn Jahren auf. 6
+2
 
-2 In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
+In den Gastgewerbebetrieben ist das Luzerner Kantonsblatt, ohne Beilagen, zur Einsicht aufzulegen.
 
-III. Verzeichnis und Herausgabe der geltenden Erlasse
+6
 
+Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
+6
+
+Nr. 27
+
+III. Verzeichnis und Herausgabe der geltenden
+Erlasse
 1. Verzeichnis der geltenden Erlasse
-
 § 18
-1 Alle kantonalen Erlasse mit rechtsetzendem Inhalt und deren Änderungen werden von der Staatskanzlei
+1
 
-fortlaufend und systematisch geordnet in einem Verzeichnis der geltenden Erlasse festgehalten.
+Alle kantonalen Erlasse mit rechtsetzendem Inhalt und deren Änderungen werden von
+der Staatskanzlei fortlaufend und systematisch geordnet in einem Verzeichnis der geltenden Erlasse festgehalten.
+2
 
-2 Das nachgeführte Verzeichnis ist mindestens alle fünf Jahre zu veröffentlichen.
+Das nachgeführte Verzeichnis ist mindestens alle fünf Jahre zu veröffentlichen.
 
 2. Einzelausgaben der geltenden Erlasse
-
 § 19
 
 Herausgabe
 
-1 Die Staatskanzlei gibt die geltenden Erlasse mit rechtsetzendem Inhalt einzeln heraus. In den
+1
 
-Einzelausgaben werden alle Änderungen nachgeführt.
-
-2 Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement
-
-aufgrund von Organisationsentscheiden des Regierungsrates, passt die Staatskanzlei die Bezeichnungen in
-den Einzelausgaben der Erlasse an. Eine formelle Änderung der entsprechenden Erlasse ist nicht erforderlich.
+Die Staatskanzlei gibt die geltenden Erlasse mit rechtsetzendem Inhalt einzeln heraus.
+In den Einzelausgaben werden alle Änderungen nachgeführt.
 2
 
-3 Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden
+Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die
+Staatskanzlei die Bezeichnungen in den Einzelausgaben der Erlasse an. Eine formelle
+Änderung der entsprechenden Erlasse ist nicht erforderlich. 7
+3
 
-die neuen Bezeichnungen und Zuordnungen umgehend der Staatskanzlei. 2
+Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der
+Staatskanzlei. 8
+
 § 20
+1
 
 Erscheinungsweise
 
-1 Die Einzelausgaben der geltenden Erlasse erscheinen in Broschürenform.
+Die Einzelausgaben der geltenden Erlasse erscheinen in Broschürenform.
 
-2 In den Einzelausgaben werden die Fundstellen der Veröffentlichung des Grunderlasses und aller
+2
+In den Einzelausgaben werden die Fundstellen der Veröffentlichung des Grunderlasses
+und aller Änderungen mit dem Datum ihres Inkrafttretens als Fussnoten angemerkt. Im
+Anhang werden alle Änderungen chronologisch verzeichnet.
 
-Änderungen mit dem Datum ihres Inkrafttretens als Fussnoten angemerkt. Im Anhang werden alle
-Änderungen chronologisch verzeichnet.
+7
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
+8
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
 
-3 In den Einzelausgaben können zur Erleichterung der Rechtsanwendung erläuternde Hinweise als Fussnoten
+Nr. 27
 
-aufgenommen werden. Die Einzelausgaben können mit einem Sachregister versehen werden.
+7
+
+3
+In den Einzelausgaben können zur Erleichterung der Rechtsanwendung erläuternde
+Hinweise als Fussnoten aufgenommen werden. Die Einzelausgaben können mit einem
+Sachregister versehen werden.
 
 3. Rechtssammlungen
-
 § 21
 
 Systematische Rechtssammlung des Kantons Luzern
 
-1 Die Systematische Rechtssammlung des Kantons Luzern besteht aus den im Verzeichnis gemäss § 18
+1
 
-aufgeführten bereinigten Einzelausgaben der Erlasse und aus dem Verzeichnis der geltenden Erlasse.
+Die Systematische Rechtssammlung des Kantons Luzern besteht aus den im Verzeichnis gemäss § 18 aufgeführten bereinigten Einzelausgaben der Erlasse und aus dem Verzeichnis der geltenden Erlasse.
+2
 
-2 Die Erlasse werden nach der Systematik des Verzeichnisses geordnet und in neun Bänden mit der
+Die Erlasse werden nach der Systematik des Verzeichnisses geordnet und in neun Bänden mit der erforderlichen Anzahl Ordner herausgegeben.
+3
 
-erforderlichen Anzahl Ordner herausgegeben.
+Die Systematische Rechtssammlung des Kantons Luzern wird periodisch nachgeführt.
 
-3 Die Systematische Rechtssammlung des Kantons Luzern wird periodisch nachgeführt.
+4
 
-4 Sie liegt nach ihrem Erscheinen in der Staatskanzlei, im Staatsarchiv und in der Zentralbibliothek zur
+Sie liegt nach ihrem Erscheinen in der Staatskanzlei, im Staatsarchiv und in der Zentralbibliothek zur Einsicht auf. Das Erscheinen und die Auflage werden im Kantonsblatt
+bekanntgegeben.
 
-Einsicht auf. Das Erscheinen und die Auflage werden im Kantonsblatt bekanntgegeben.
 § 22
 
 Kleine Rechtssammlung des Kantons Luzern
 
-1 Die Kleine Rechtssammlung des Kantons Luzern besteht aus einer Auswahl der wichtigsten Erlasse in
+1
 
-bereinigten Einzelausgaben und aus dem Verzeichnis der geltenden Erlasse.
+Die Kleine Rechtssammlung des Kantons Luzern besteht aus einer Auswahl der wichtigsten Erlasse in bereinigten Einzelausgaben und aus dem Verzeichnis der geltenden
+Erlasse.
 
-2 Die Erlasse werden in Ordnern herausgegeben.
+2
 
-3 Die Kleine Rechtssammlung des Kantons Luzern wird periodisch nachgeführt.
+Die Erlasse werden in Ordnern herausgegeben.
+
+3
+
+Die Kleine Rechtssammlung des Kantons Luzern wird periodisch nachgeführt.
 
 § 23
 
 Redaktion
 
 Die Redaktion der Rechtssammlungen obliegt der Staatskanzlei.
+
 § 24
+1
+2
+3
 
 Herausgabe
+Die Staatskanzlei gibt die Rechtssammlungen heraus.
+Die Rechtssammlungen werden im Abonnement abgegeben.
 
-1 Die Staatskanzlei gibt die Rechtssammlungen heraus.
+Der Regierungsrat legt die Abonnementspreise fest und regelt die Abgabe von Freiexemplaren.
 
-2 Die Rechtssammlungen werden im Abonnement abgegeben.
+8
 
-3 Der Regierungsrat legt die Abonnementspreise fest und regelt die Abgabe von Freiexemplaren.
+Nr. 27
 
 IV. Schlussbestimmungen
 § 25
 
 Aufhebung bisherigen Rechts
 
-Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30. Mai 1883 3
-aufgehoben.
+Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30.
+Mai 1883 9 aufgehoben.
+
 § 26
 
 Übergangsbestimmung
 
-Erlasse mit rechtsetzendem Inhalt, welche vor dem Inkrafttreten dieses Gesetzes im vorgeschriebenen
-Publikationsorgan nicht veröffentlicht wurden, gelten mit dem Erscheinen in der Systematischen
-Rechtssammlung als veröffentlicht und für jedermann bekannt.
+Erlasse mit rechtsetzendem Inhalt, welche vor dem Inkrafttreten dieses Gesetzes im vorgeschriebenen Publikationsorgan nicht veröffentlicht wurden, gelten mit dem Erscheinen in der Systematischen Rechtssammlung als veröffentlicht und für jedermann bekannt.
+
 § 27
 
 Inkrafttreten
 
-Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum 4 .
+Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum 10.
 
 Luzern, 20. März 1984
-
 Im Namen des Grossen Rates
 Der Präsident: Klaus Fellmann
 Der Staatsschreiber: Franz Schwegler
 
-* G 1984 45
-1 GR 1983 356
-1a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde ein neuer Absatz 2
-eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
-3 G VII 10 und Z I 328
-4 Dieses Gesetz wurde am 24. März 1984 im Kantonsblatt publiziert (K 1984 308). Die Referendumsfrist lief am 23. Mai 1984 unbenützt
-ab.
+9
 
-Tabelle der Änderungen des Gesetzes über die amtlichen Veröffentlichungen (Publikationsgesetz)
-vom 20. März 1984 (G 1984 45)
-Nr. der
-Änderung
+G VII 10 und Z I 328
+Dieses Gesetz wurde am 24. März 1984 im Kantonsblatt publiziert (K 1984 308). Die Referendumsfrist
+lief am 23. Mai 1984 unbenützt ab.
 
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-
-Änderung
-Änderung
-
-17. 2. 03
-19. 3. 07
-
-K 2003 479
-K 2007 740
-
-G 2003 89
-G 2007 108
-
-§ 19
-§ 17
-
-geändert
-geändert
-
-1
+10
