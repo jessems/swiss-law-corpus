@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080201-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° febbraio 2008)
+(Stato 1° agosto 2008)
 
 Art. 1
 
@@ -694,25 +694,6 @@ Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 Tabella III8
 Prezzi di riferimento interni della CE e della Svizzera
 Materia prima agricola
-
-Art. 4 (1)
-applicato in
-Svizzera
-Differenza prezzo
-di riferimento
-Svizzera/CE
-
-Art. 3 (3)
-applicato nella
-CE
-Differenza prezzo
-di riferimento
-Svizzera/CE
-
-fr. per 100 kg netti fr. per 100 kg netti fr. per 100 kg netti
-
-€ per 100 kg netti
-
 Prezzo di riferimento interno
 della Svizzera
 
@@ -739,35 +720,60 @@ Grassi vegetali2
 Prezzo di riferimento interno
 della CE
 
-59.71
-71.05
-59.15
-52.65
-37.94
-104.00
-582.00
-447.10
-922.00
+Art. 4 (1)
+applicato in
+Svizzera
+Differenza prezzo
+di riferimento
+Svizzera/CE
 
-44.14
-68.55
-40.61
-52.65
-37.94
-68.55
-651.20
-610.44
-690.12
+Art. 3 (3)
+applicato nella
+CE
+Differenza prezzo
+di riferimento
+interno Svizzera/CE
 
-15.55
-2.50
-18.54
+CHF per 100 kg
+netti
+
+CHF per 100 kg
+netti
+
+CHF per 100 kg
+netti
+
+€ per 100 kg netti
+
+63.43
+93.28
+61.46
+48.94
+35.16
+112.50
+678.50
+555.19
+1005.04
+
+43.07
+92.08
+38.33
+48.94
+35.16
+68.75
+482.57
+388.12
+461.82
+
+20.35
+1.20
+23.15
 0.00
 0.00
-35.45
-0.00
-0.00
-231.90
+43.75
+195.95
+167.05
+543.20
 
 0.00
 0.00
@@ -775,8 +781,8 @@ della CE
 0.00
 0.00
 0.00
-35.32
-83.20
+0.00
+0.00
 0.00
 
 255.00
@@ -800,8 +806,8 @@ coefficiente 0,85.
 Prezzi dei grassi vegetali (destinati all’industria alimentare e dei prodotti da forno)
 aventi un tenore di materie grasse pari al 100 %.
 
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2008 del Comitato misto del 22 feb. 2008
-(RU 2008 1209).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2008 del Comitato misto del 24 set. 2008, in
+vigore per la Svizzera dal 1° ago. 2008 (RU 2008 5399).
 
 0.632.401.2
 
@@ -834,43 +840,8 @@ Zucchero bianco
 Uova
 Patate fresche
 Grassi vegetali
-1
 
 c)
-
-fr. per 100 kg netti
-
-€ per 100 kg netti
-
-13.20
-2.00
-15.60
-0.00
-0.00
-30.00
-0.00
-0.00
-197.00
-0.00
-34.00
-15.00
-196.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-41.42 1
-97.78 1
-0.00
-0.00
-0.00
-0.00
-0.00
-
-Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
 
 1901.9099
 1904.9020
@@ -887,29 +858,62 @@ ex 2103.9000
 
 10
 
-Art. 4 (2)
-applicato nella
-CE
+Applicato nella
+CE in base
+all’art. 4 (2)
 Importo di base
+applicato
 
-Il sostegno all’esportazione sotto forma di compensazione di prezzi è soggetto all’art.
-11 dell’acc. dell’OMC (RS 0.632.20).
+CHF per 100 kg netti
 
+€ per 100 kg netti
+
+17.00
+1.00
+20.00
+0.00
+0.00
+37.00
+167.00
+142.00
+462.00
+0.00
+36.00
+15.00
+196.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
 Voce tariffaria svizzera10
 
 9
 
-Art. 3 (2)
-applicato in
-Svizzera
+Applicato in
+Svizzera in base
+all’art. 3 (2)
 Importo di base
+appplicato
 
 Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
-Aggiornata dall’art. 1 delle Dec. n. 2/2006 del Comitato misto del 31 gen. 2006 (RU 2006
-1163) e n. 1/2008 del Comitato misto del 22 feb. 2008 (RU 2008 1209).
+Aggiornata dall’art. 1 dalle Dec. n. 2/2006 del Comitato misto del 31 gen. 2006
+(RU 2006 1163), e n. 2/2008 del 24 set. 2008, in vigore per la Svizzera dal 1° ago. 2008
+(RU 2008 5399).
 RS 632.10, All.
 
 11
