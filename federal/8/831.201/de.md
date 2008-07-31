@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV)"
 short: "IVV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.201
 
 (IVV)1
-vom 17. Januar 1961 (Stand am 1. Januar 2008)
+vom 17. Januar 1961 (Stand am 1. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -716,7 +716,7 @@ eine ausreichende Finanzierung Gewähr geboten ist.
 liches Darlehen gewährt werden. Sie kann auch in Form von Betriebseinrichtungen
 oder Garantieleistungen erbracht werden.41
 
-C. ...
+C. …
 Art. 8–1242
 Art. 1343
 
@@ -845,7 +845,7 @@ Wartezeiten während der Arbeitsvermittlung
 Arbeit wartet, keinen Anspruch auf Taggeld. Ging jedoch der Arbeitsvermittlung
 eine erstmalige berufliche Ausbildung oder eine Umschulung voraus, so wird das
 bisherige Taggeld während längstens 60 Tagen weitergewährt.55
-2 ...56
+2 …56
 
 Art. 2057
 Art. 20bis 58
@@ -967,7 +967,7 @@ Art. 2165
 
 Bemessungsgrundlagen
 
-1 ...66
+1 …66
 2 Bei
 
 der Ermittlung des massgebenden Einkommens im Sinne von Artikel 23
@@ -1188,7 +1188,7 @@ IVG.82
 abbrechen und eine neue beginnen mussten, erhöht sich das Taggeld gegebenenfalls
 auf einen Dreissigstel des während der abgebrochenen Ausbildung zuletzt erzielten
 Monatseinkommens. Artikel 6 Absatz 2 bleibt vorbehalten.
-3 ...83
+3 …83
 4 Hat die versicherte Person einen Anspruch auf ein Kindergeld nach Artikel 22
 
 Absatz 3 IVG, so erhöht sich das Taggeld nach den Absätzen 1 und 2 um das Kindergeld nach Artikel 23bis IVG.84
@@ -1326,12 +1326,12 @@ längstens 30 Tagen, sofern die Heilbehandlung in diesem Spital oder in dieser E
 
 führung mit besonderen Gefahren verbunden ist, so kann die Versicherung einen
 allfälligen späteren Anspruch auf Ersatz der Heilungskosten gemäss Absatz 1 ausschliessen. Artikel 64 Absatz 4 ATSG bleibt vorbehalten.96
-5 ...97
+5 …97
 6 Besteht Anspruch auf Ersatz der Heilungskosten, so wird während der Heilbehand-
 
 lung unter den gleichen Voraussetzungen wie während der Eingliederung ein Taggeld gewährt, in den Fällen nach den Absätzen 2 und 3 jedoch während längstens
 30 Tagen.98
-7 ...99
+7 …99
 
 92
 93
@@ -1466,7 +1466,7 @@ Versicherte ohne Ausbildung
 lichen Kenntnisse erwerben, so entspricht das Erwerbseinkommen, das sie als Nichtinvalide erzielen könnte, den folgenden nach Alter abgestuften Prozentsätzen des
 jährlich aktualisierten Medianwertes gemäss der Lohnstrukturerhebung des Bundesamtes für Statistik:110
 Nach Vollendung
-von ... Altersjahren
+von … Altersjahren
 
 21
 25
@@ -1483,7 +1483,7 @@ von ... Altersjahren
 22
 
 Vor Vollendung
-von ... Altersjahren
+von … Altersjahren
 
 Prozentsatz
 
@@ -1547,8 +1547,8 @@ Art. 28
 
 Rente und Eingliederung
 
-1 ...115
-2 ...116
+1 …115
+2 …116
 
 112
 113
@@ -1758,7 +1758,7 @@ IVV
 die Artikel 87–88bis Anwendung. Fällt eine der übrigen Anspruchsvoraussetzungen
 dahin oder stirbt die anspruchsberechtigte Person, so erlischt der Anspruch am Ende
 des betreffenden Monats.139
-3 ...140
+3 …140
 
 Art. 35bis 141
 
@@ -1782,7 +1782,7 @@ denversicherung die Kosten für den Internatsaufenthalt übernimmt.
 
 schädigungen, die für eine Hilflosigkeit nach Artikel 37 Absatz 3 Buchstabe d
 ausgerichtet werden.
-5 ...142
+5 …142
 
 Art. 36143
 
@@ -1891,7 +1891,7 @@ Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
 
 IVV
 
-...145
+…145
 Art. 38146
 
 Lebenspraktische Begleitung
@@ -1971,14 +1971,8 @@ erlitten hätte. Hilflosenentschädigungen für Minderjährige werden durch die 
 
 Dauer von Eingliederungsmassnahmen zusteht, hat keinen Anspruch auf das Taggeld der IV.152
 
-...153
+…153
 Art. 39ter 154
-
-Vierter Abschnitt: Die Organisation
-A.155 Die IV-Stellen
-I. Zuständigkeit
-Art. 40
-1 Zuständig zur Entgegennahme und Prüfung der Anmeldungen ist:
 
 149
 150
@@ -1986,7 +1980,6 @@ Art. 40
 152
 153
 154
-155
 
 30
 
@@ -2002,11 +1995,16 @@ Eingefügt durch Ziff. II 1 der V vom 5. April 1978 (AS 1978 420). Aufgehoben du
 Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
 Eingefügt durch Ziff. II 1 der V vom 5. April 1978 (AS 1978 420). Aufgehoben durch
 Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+
+831.201
 
 IVV
 
-831.201
+Vierter Abschnitt: Die Organisation
+A.155 Die IV-Stellen
+I. Zuständigkeit
+Art. 40
+1 Zuständig zur Entgegennahme und Prüfung der Anmeldungen ist:
 
 a.
 
@@ -2039,30 +2037,18 @@ Artikel 3b IVG und der Anmeldungen nach Artikel 29 ATSG;
 b.158 die Entgegennahme der mit dem Leistungsanspruch in Zusammenhang stehenden Meldungen nach Artikel 77;
 c.159 die unverzügliche Weiterleitung von Meldungen über Ansprüche auf laufende Taggelder, Renten und Hilflosenentschädigungen für Volljährige an die
 zuständige Ausgleichskasse;
-d.160 den Erlass der Mitteilungen, Vorbescheide und Verfügungen sowie die
-damit zusammenhängende Korrespondenz;
-e.161 die Erstellung des Eingliederungsplans nach Artikel 70 Absatz 2 sowie die
-Überwachung der Durchführung angeordneter Eingliederungsmassnahmen;
-
+155
 156
-157
-158
-159
-160
-161
 
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 691).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+157 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5155).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+158 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5155).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+159 Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
 (AS 2004 743).
-Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2007).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
 
 31
 
@@ -2070,6 +2056,10 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 
 Invalidenversicherung
 
+d.160 den Erlass der Mitteilungen, Vorbescheide und Verfügungen sowie die
+damit zusammenhängende Korrespondenz;
+e.161 die Erstellung des Eingliederungsplans nach Artikel 70 Absatz 2 sowie die
+Überwachung der Durchführung angeordneter Eingliederungsmassnahmen;
 f.162 die notwendige Beratung und Information der Arbeitgeber bezüglich der
 Eingliederung betroffener Versicherter und damit verbundener sozialversicherungsrechtlicher Fragen;
 g.163 die Auskunftserteilung nach Artikel 27 ATSG;
@@ -2085,7 +2075,48 @@ beanspruchen.
 2 Die IV-Stellen führen in Zusammenarbeit mit den Arbeitsämtern eine Liste offener
 
 Arbeitsstellen in ihrem Tätigkeitsgebiet.167
-3 ...168
+3 …168
+
+160
+161
+162
+163
+164
+
+165
+166
+
+167
+168
+
+32
+
+Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2007).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 691).
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
+1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701
+Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8.
+AS 2007 6055 Art. 35]. Heute: nach Art. 4 Abs. 1 Bst. d des BG vom 6. Okt. 2006
+(SR 831.30).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5155).
+
+831.201
+
+IVV
 
 III. Finanzielles
 Art. 42
@@ -2096,37 +2127,6 @@ Art. 43
 1 Unter der Bezeichnung «IV-Stelle für Versicherte im Ausland» wird bei der Zen-
 
 tralen Ausgleichsstelle eine besondere IV-Stelle errichtet.
-
-162
-163
-164
-
-165
-166
-167
-168
-
-32
-
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
-in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 691).
-SR 831.30
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5155).
-
-831.201
-
-IVV
-
 2 Das Eidgenössische Finanzdepartement erlässt im Einvernehmen mit dem Eid-
 
 genössischen Departement des Innern und dem Eidgenössischen Departement für
@@ -2152,7 +2152,28 @@ und Hilflosenentschädigungen für Volljährige zuständigen Ausgleichskasse ist
 
 terlassenenversicherung abgelöst, so geht auch die Zuständigkeit für die Festsetzung
 der Leistungen und für den Erlass von Verfügungen von der IV-Stelle auf die Ausgleichskasse über, welche bisher für die Rentenauszahlung zuständig war.
+
+169
+170
+171
+172
+173
+
+Ursprünglich nach Art. 42. Fassung gemäss Ziff. I der V vom 15. Juni 1992
+(AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+SR 831.101
+SR 831.101
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+
+33
+
+831.201
 Art. 46
+
+Invalidenversicherung
 
 Streitigkeiten über die Zuständigkeit
 
@@ -2167,33 +2188,6 @@ Regionen
 
 ein bezüglich Einwohnerzahl vergleichbares Einzugsgebiet abdeckt. Das Bundesamt
 kann in begründeten Fällen Ausnahmen bewilligen.
-169
-170
-171
-172
-173
-174
-175
-
-Ursprünglich nach Art. 42. Fassung gemäss Ziff. I der V vom 15. Juni 1992
-(AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-SR 831.101
-SR 831.101
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 3859).
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-
-33
-
-831.201
-
-Invalidenversicherung
-
 2 Die Kantone unterbreiten dem Bundesamt ihre Vorschläge zur Bildung der Regio-
 
 nen. Dieses legt die Regionen fest.
@@ -2222,6 +2216,23 @@ Bundesamtes frei wählen.
 gen von Versicherten durchführen. Sie halten die Untersuchungsergebnisse schriftlich fest.
 3 Sie stehen den IV-Stellen der Region beratend zur Verfügung.
 
+174
+
+Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 3859).
+175 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+176 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+177 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+
+34
+
+831.201
+
+IVV
+
 D. Aufsicht178
 Art. 50179
 
@@ -2238,24 +2249,6 @@ dessen Weisungen über die Erfüllung ihrer Aufgaben periodisch Bericht zu ersta
 
 Weiterbildung des Fachpersonals der IV-Stellen und der regionalen ärztlichen
 Dienste machen. Es stellt die entsprechende Aus- und Weiterbildung sicher.
-
-176
-
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-177 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-178 Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-179 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-
-34
-
-831.201
-
-IVV
-
 Art. 51180
 
 Administrative Aufsicht
@@ -2278,7 +2271,24 @@ der Erfüllung der Aufgaben sicherzustellen.
 3 Das Bundesamt stellt den kantonalen IV-Stellen die zur Zielerreichung notwendi-
 
 gen Kennzahlen zur Verfügung.
+
+178
+
+Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+179 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+180 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+181 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+
+35
+
+831.201
 Art. 53182
+
+Invalidenversicherung
 
 Finanzielle Aufsicht
 
@@ -2300,24 +2310,6 @@ Rechnungsführung und Revision
 
 Stelle ihren Sitz hat. Die Rechnung der IV-Stelle für Versicherte im Ausland wird
 durch die Schweizerische Ausgleichskasse geführt.
-
-180
-
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-181 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-182 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-183 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-
-35
-
-831.201
-
-Invalidenversicherung
-
 2 Die Ausgleichskasse führt für die IV-Stelle eine eigene Rechnung. Darin sind die
 
 Beiträge und Leistungen der Versicherung einerseits und die administrativen Durchführungskosten der IV-Stelle nach Artikel 67 Absatz 1 Buchstabe a IVG andererseits
@@ -2347,6 +2339,29 @@ Betriebsräume für die Durchführungsorgane
 
 die notwendigen Betriebsräume zulasten der laufenden IV-Rechnung erwerben oder
 erstellen, wenn sich daraus längerfristig Einsparungen bei den Betriebskosten ergeben.
+
+182
+183
+184
+185
+186
+
+36
+
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+SR 831.101
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+
+831.201
+
+IVV
+
 2 Für die Verbuchung des Erwerbs und die Aufnahme der Betriebsräume in die
 
 IV-Rechnung sind das Bundesamt und die Eidgenössische Finanzverwaltung (Zentrale Ausgleichsstelle) zuständig.
@@ -2366,25 +2381,6 @@ Ansätze wie in der Alters- und Hinterlassenenversicherung.
 
 Zuschüsse an die Verwaltungskosten der Ausgleichskassen aus dem
 Ausgleichsfonds werden durch das Departement festgesetzt.
-
-184
-185
-
-SR 831.101
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-186 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-187 SR 172.010.21
-188 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-
-36
-
-831.201
-
-IVV
-
 Art. 58–64189
 
 Fünfter Abschnitt: Das Verfahren
@@ -2402,7 +2398,25 @@ geltlich bezogen werden.
 3 Der Anmeldung sind der Versicherungsausweis des Versicherten und gegebenen-
 
 falls seiner Ehefrau, allfällige Markenbücher und ein Personalausweis beizulegen.191
+
+187
+188
+
+SR 172.010.21
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+189 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+190 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+191 Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977
+(AS 1976 2650).
+
+37
+
+831.201
 Art. 66192
+
+Invalidenversicherung
 
 Legitimation
 
@@ -2419,34 +2433,7 @@ sind (Art. 6a Abs. 1 IVG).193
 
 der Unterzeichung der Anmeldung die Ermächtigung nach Artikel 6a Absatz 1
 IVG.194
-
-189
-190
-191
-192
-
-193
-194
-
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977
-(AS 1976 2650).
-Fassung gemäss Ziff. I der V vom 29. Juni 1983, in Kraft seit 1. Jan. 1984
-(AS 1983 912). Diese Änderung ersetzt jene gemäss Art. 144 der V vom 20. Dez. 1982
-über die Unfallversicherung (SR 832.202).
-Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-
-37
-
-831.201
 Art. 67195
-
-Invalidenversicherung
 
 Einreichungsort
 
@@ -2474,11 +2461,36 @@ Allgemeines
 1 Die IV-Stelle prüft, nötigenfalls unter Mitwirkung der gemäss Artikel 44 zuständi-
 
 gen Ausgleichskasse, die versicherungsmässigen Voraussetzungen.
+192
+
+193
+194
+195
+196
+197
+
+38
+
+Fassung gemäss Ziff. I der V vom 29. Juni 1983, in Kraft seit 1. Jan. 1984
+(AS 1983 912). Diese Änderung ersetzt jene gemäss Art. 144 der V vom 20. Dez. 1982
+über die Unfallversicherung (SR 832.202).
+Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+
+831.201
+
+IVV
+
 2 Sind diese Voraussetzungen erfüllt, so beschafft die IV-Stelle die erforderlichen
 
 Unterlagen, insbesondere über den Gesundheitszustand, die Tätigkeit, die Arbeitsund Eingliederungsfähigkeit des Versicherten sowie die Zweckmässigkeit bestimmter Eingliederungsmassnahmen. Zu diesem Zwecke können Berichte und Auskünfte
 verlangt, Gutachten eingeholt, Abklärungen an Ort und Stelle vorgenommen sowie
-Spezialisten der öffentlichen oder privaten Invalidenhilfe beigezogen werden. ...198
+Spezialisten der öffentlichen oder privaten Invalidenhilfe beigezogen werden. …198
 3 Die
 
 IV-Stellen können die Versicherten zu einer Besprechung aufbieten. Der
@@ -2490,27 +2502,6 @@ Prüfung der medizinischen Anspruchsvoraussetzungen unterbreiten die
 IV-Stellen die notwendigen Akten dem zuständigen regionalen ärztlichen Dienst.
 Das Bundesamt kann Ausnahmen von der Prüfung durch den ärztlichen Dienst
 vorsehen.200
-
-195
-196
-197
-198
-199
-
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Dritter Satz aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-200 Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 3859).
-
-38
-
-831.201
-
-IVV
 
 Art. 70201
 
@@ -2531,6 +2522,35 @@ Das Bundesamt trifft mit Spitälern oder anderen geeigneten Stellen Vereinbarung
 über die Errichtung von medizinischen Abklärungsstellen, welche die zur Beurteilung von Leistungsansprüchen erforderlichen ärztlichen Untersuchungen vornehmen. Es regelt Organisation und Aufgaben dieser Stellen und die Kostenvergütung.
 Art. 73205
 
+198
+199
+200
+201
+202
+203
+204
+205
+
+Dritter Satz aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 3859).
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Eingefügt durch Ziff. II 1 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5155).
+
+39
+
+831.201
+
+Invalidenversicherung
+
 C. Festsetzung der Leistungen206
 Art. 73bis 207
 
@@ -2540,14 +2560,6 @@ Gegenstand und Zustellung des Vorbescheids
 
 gabenbereich gemäss Artikel 57 Absatz 1 Buchstabe a–d IVG der IV-Stellen fallen.
 2 Der Vorbescheid ist insbesondere zuzustellen:
-
-201
-202
-203
-204
-205
-206
-207
 
 a.
 
@@ -2562,29 +2574,9 @@ c.
 
 der zuständigen Ausgleichskasse, sofern es sich um einen Entscheid betreffend eine Rente, ein Taggeld oder eine Hilflosenentschädigung für Volljährige handelt;
 
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Eingefügt durch Ziff. II 1 der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5155).
-Ursprünglich vor Art. 74. Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 5155).
-Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
-der V vom 26. April 2006, in Kraft seit 1. Juli 2006 (AS 2006 2007).
-
-39
-
-831.201
-
-Invalidenversicherung
-
 d.
 
-dem zuständigen Unfallversicherer oder der Militärversicherung, sofern
-deren Leistungspflichten berührt werden;
+dem zuständigen Unfallversicherer oder der Militärversicherung, sofern deren Leistungspflichten berührt werden;
 
 e.
 
@@ -2614,6 +2606,22 @@ ein summarisches von der versicherten Person zu unterzeichnendes Protokoll.
 4 Für die Anhörung werden weder ein Taggeld ausgerichtet noch Reisekosten vergü-
 
 tet.
+
+206
+
+Ursprünglich vor Art. 74. Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 5155).
+207 Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
+der V vom 26. April 2006, in Kraft seit 1. Juli 2006 (AS 2006 2007).
+208 Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2007).
+
+40
+
+831.201
+
+IVV
+
 Art. 74209
 
 Beschlussfassung
@@ -2633,30 +2641,6 @@ Sind die Anspruchsvoraussetzungen offensichtlich erfüllt und wird den Begehren
 der versicherten Person vollumfänglich entsprochen, so können folgende Leistungen
 ohne Erlass eines Vorbescheides oder einer Verfügung zugesprochen oder weiter
 ausgerichtet werden (Art. 58 IVG):213
-208
-209
-210
-211
-212
-213
-
-40
-
-Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2007).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2007).
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
-der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2007).
-
-831.201
-
-IVV
-
 a.
 
 medizinische Massnahmen;
@@ -2668,7 +2652,7 @@ Massnahmen beruflicher Art;
 
 c.
 
-...215
+…215
 
 d.
 
@@ -2686,6 +2670,37 @@ der Verhältnisse festgestellt wurde.
 Art. 74quater 216 Mitteilung der Beschlüsse
 Die IV-Stelle teilt die nach Artikel 74ter gefassten Beschlüsse dem Versicherten
 schriftlich mit und macht ihn darauf aufmerksam, dass er den Erlass einer Verfügung verlangen kann, wenn er mit dem Beschluss nicht einverstanden ist.
+209
+210
+211
+212
+213
+214
+215
+
+216
+
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2007).
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
+der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2007).
+Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
+1. Jan. 2008 (AS 2007 5823).
+Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
+der V vom 15. Juni 1992 (AS 1992 1251).
+
+41
+
+831.201
+
+Invalidenversicherung
+
 Art. 75217
 Art. 76218
 
@@ -2694,45 +2709,12 @@ Zustellung der Verfügung
 1 Die Verfügung ist insbesondere zuzustellen:219
 
 a.220 den Personen, den Einrichtungen und den Versicherern, denen ein Vorbescheid zugestellt wurde;
-b.−c. ...221
+b.−c. …221
 d.222 der Zentralen Ausgleichsstelle, soweit es sich nicht um Verfügungen über
 Renten oder Hilflosenentschädigungen für Volljährige handelt;
 e.
-214
-215
 
-216
-217
-218
-219
-220
-221
-222
-
-...223
-
-Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
-1. Jan. 2008 (AS 2007 5823).
-Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
-der V vom 15. Juni 1992 (AS 1992 1251).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3721).
-Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2007).
-Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006
-(AS 2006 2007).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-
-41
-
-831.201
-
-Invalidenversicherung
+…223
 
 f.
 
@@ -2745,15 +2727,54 @@ die Zustellung der Verfügung verlangt und der Versicherte zugestimmt hat;
 
 h.
 
-...224
+…224
 
 i.
 
-...225.
+…225.
 
 2 Für Verfügungen, mit denen eine Rente oder Hilflosenentschädigung für Volljäh-
 
 rige zugesprochen wird, gilt Artikel 70 AHVV226 sinngemäss.227
+
+217
+218
+219
+220
+221
+222
+223
+224
+225
+226
+227
+
+42
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3721).
+Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2007).
+Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006
+(AS 2006 2007).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006
+(AS 2006 2007).
+Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006
+(AS 2006 2007).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721). Aufgehoben durch
+Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006 (AS 2006 2007).
+SR 831.101
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+
+831.201
+
+IVV
+
 Art. 77228
 
 Meldepflicht
@@ -2775,46 +2796,11 @@ Vergütung
 ten für Eingliederungsmassnahmen, die vor der Durchführung von der IV-Stelle
 festgelegt worden sind. Sie übernimmt ferner die Kosten für bereits durchgeführte
 Eingliederungsmassnahmen im Rahmen von Artikel 10 Absatz 2 IVG.231
-2 ...232
-
-223
-224
-225
-226
-227
-228
-229
-230
-231
-232
-
-42
-
-Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006
-(AS 2006 2007).
-Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006
-(AS 2006 2007).
-Eingefügt durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721). Aufgehoben durch
-Ziff. I der V vom 26. April 2006, mit Wirkung seit 1. Juli 2006 (AS 2006 2007).
-SR 831.101
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-
-831.201
-
-IVV
-
+2 …232
 3 Die Kosten von Abklärungsmassnahmen werden von der Versicherung getragen,
 
 wenn die Massnahmen durch die IV-Stelle angeordnet wurden oder, falls es an einer
-solchen Anordnung fehlt, soweit sie für die Zusprechung von Leistungen unerlässlich waren oder Bestandteil nachträglich zugesprochener Eingliederungsmassnahmen bilden. ...233.234
+solchen Anordnung fehlt, soweit sie für die Zusprechung von Leistungen unerlässlich waren oder Bestandteil nachträglich zugesprochener Eingliederungsmassnahmen bilden. …233.234
 4 Die
 
 Kosten für die Eingliederungsmassnahmen, mit Ausnahme der Taggelder,
@@ -2828,6 +2814,33 @@ rungs- oder Abklärungsmassnahmen erbracht hat.
 
 besteht Grund zur Annahme, dass sie nicht für den vorgesehenen Zweck verwendet
 würde, so sind geeignete Massnahmen zur Sicherung der zweckgemässen Verwendung der Leistung zu treffen.
+228
+229
+230
+231
+232
+233
+234
+235
+
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Zweiter Satz aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+
+43
+
+831.201
+
+Invalidenversicherung
+
 7 Die Rechnungen von Durchführungsstellen und von Personen, die in ständigem
 
 Kontakt mit der Versicherung stehen, werden durch Überweisung auf ein Post- oder
@@ -2862,27 +2875,6 @@ elektronisch übermittelt.
 eine Rechnung streitig oder muss eine Rückerstattungsforderung geltend
 gemacht werden, erlässt die IV-Stelle die erforderlichen Verfügungen.
 
-233
-234
-235
-
-Zweiter Satz aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-236 Eingefügt durch Ziff. I der V vom 29. Juni 1983 (AS 1983 912). Fassung gemäss Ziff. I
-der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
-237 Fassung gemäss Ziff. I der V vom 1. Juli 1998, in Kraft seit 15. Aug. 1998
-(AS 1998 1839).
-238 Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 3859).
-
-43
-
-831.201
-
-Invalidenversicherung
-
 5 Das Bundesamt erlässt Richtlinien über die Rechnungsstellung, die Übermittlung,
 
 die Prüfung und die Bezahlung der Rechnungen.
@@ -2901,12 +2893,30 @@ Auszahlung
 1 Die Ausgleichskassen oder die Arbeitgeber zahlen die Taggelder monatlich nach-
 
 schüssig aus oder verrechnen diese im Sinne von Artikel 19 Absatz 2 ATSG oder
+
+236
+
+Eingefügt durch Ziff. I der V vom 29. Juni 1983 (AS 1983 912). Fassung gemäss Ziff. I
+der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
+237 Fassung gemäss Ziff. I der V vom 1. Juli 1998, in Kraft seit 15. Aug. 1998
+(AS 1998 1839).
+238 Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 3859).
+239 Eingefügt durch Ziff. 2 der V vom 18. Okt. 1974 (AS 1974 1594). Fassung gemäss Ziff. I
+der V vom 15. Juni 1992 (AS 1992 1251).
+
+44
+
+831.201
+
+IVV
+
 Artikel 20 Absatz 2 AHVG240.241 In bestimmten Fällen kann das Bundesamt die
 Eingliederungsstätte mit der Auszahlung des Taggeldes betrauen.242
 2 Bedürfen der Versicherte oder seine Angehörigen des Taggeldes in kürzeren Zeit-
 
 abständen, so sind auf Gesuch hin Teilzahlungen auszurichten.243
-3 ...244
+3 …244
 
 Art. 81245
 
@@ -2923,8 +2933,18 @@ zuständige IV-Stelle hierüber ein ärztliches Zeugnis ein.246
 
 Bescheinigung ist jeweils vor dem Auszahlungstermin auszustellen. Nach
 Abschluss der Massnahme oder nach Ablauf der Zeit, für die der Anspruch auf Taggeld besteht, ist die Bescheinigung ohne Verzug der IV-Stelle zuzustellen.
+Art. 81bis 247
 
-239
+Beitragsabrechnung
+
+1 Für die Erfassung der Taggelder als Erwerbseinkommen im Sinne der AHV und
+
+ihre Eintragung in das individuelle Konto der versicherten Person gelten die Artikel 37 und 38 der Verordnung vom 24. November 2004248 zum Erwerbsersatzgesetz
+(EOV) sinngemäss. Artikel 37 Absätze 1 und 2 EOV ist auch sinngemäss anwendbar
+auf Eingliederungsstätten, die mit der Auszahlung von Taggeldern betraut werden
+(Art. 80 Abs. 1).
+2 Auf der Entschädigung für Betreuungskosten werden keine Beiträge erhoben.249
+
 240
 241
 242
@@ -2932,11 +2952,10 @@ Abschluss der Massnahme oder nach Ablauf der Zeit, für die der Anspruch auf Tag
 244
 245
 246
+247
+248
+249
 
-44
-
-Eingefügt durch Ziff. 2 der V vom 18. Okt. 1974 (AS 1974 1594). Fassung gemäss Ziff. I
-der V vom 15. Juni 1992 (AS 1992 1251).
 SR 831.10
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3721).
@@ -2946,23 +2965,17 @@ Aufgehoben durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 691).
 Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5155).
+Eingefügt durch Ziff. III der V vom 27. Okt. 1987 (AS 1987 1397). Fassung gemäss
+Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5635).
+SR 834.11
+Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+
+45
 
 831.201
 
-IVV
-
-Art. 81bis 247
-
-Beitragsabrechnung
-
-1 Für die Erfassung der Taggelder als Erwerbseinkommen im Sinne der AHV und
-
-ihre Eintragung in das individuelle Konto der versicherten Person gelten die Artikel
-37 und 38 der Verordnung vom 24. November 2004248 zum Erwerbsersatzgesetz
-(EOV) sinngemäss. Artikel 37 Absätze 1 und 2 EOV ist auch sinngemäss anwendbar
-auf Eingliederungsstätten, die mit der Auszahlung von Taggeldern betraut werden
-(Art. 80 Abs. 1).
-2 Auf der Entschädigung für Betreuungskosten werden keine Beiträge erhoben.249
+Invalidenversicherung
 
 III. Renten und Hilflosenentschädigungen
 Art. 82250
@@ -2988,23 +3001,32 @@ Sichernde Massnahmen
 1 Artikel 74 AHVV253 ist für Renten und Hilflosenentschädigungen für Volljährige
 
 sinngemäss anwendbar.254
-2 ...255
+2 …255
 
-247
-248
-249
+IV. Gemeinsame Bestimmungen
+Art. 84256
+Art. 85
+
+Nachzahlung und Rückerstattung
+
+1 …257
+2 Ergibt eine Überprüfung der invaliditätsmässigen Anspruchsvoraussetzungen, dass
+
+eine Leistung herabgesetzt oder aufgehoben werden muss, so ist die Änderung von
+dem der neuen Verfügung folgenden Monat an vorzunehmen. Für Renten und Hilflosenentschädigungen gilt Artikel 88bis Absatz 2.258
+
 250
 251
 252
 253
 254
 255
+256
+257
+258
 
-Eingefügt durch Ziff. III der V vom 27. Okt. 1987 (AS 1987 1397). Fassung gemäss
-Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5635).
-SR 834.11
-Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
+46
+
 Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
 (AS 2004 743).
 SR 831.101
@@ -3015,24 +3037,15 @@ Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
 (AS 2004 743).
 Aufgehoben durch Ziff. I der V vom 21. Mai 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 3859).
-
-45
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5155).
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
 
 831.201
 
-Invalidenversicherung
+IVV
 
-IV. Gemeinsame Bestimmungen
-Art. 84256
-Art. 85
-
-Nachzahlung und Rückerstattung
-
-1 ...257
-2 Ergibt eine Überprüfung der invaliditätsmässigen Anspruchsvoraussetzungen, dass
-
-eine Leistung herabgesetzt oder aufgehoben werden muss, so ist die Änderung von
-dem der neuen Verfügung folgenden Monat an vorzunehmen. Für Renten und Hilflosenentschädigungen gilt Artikel 88bis Absatz 2.258
 3 Für nicht erlassene und uneinbringliche Rückerstattungen gilt Artikel 79bis AHVV
 sinngemäss.259
 
@@ -3065,31 +3078,6 @@ der Rentennachzahlung abgeleitet werden kann.
 3 Die Nachzahlung darf der bevorschussenden Stelle höchstens im Betrag der Vor-
 
 schussleistung und für den Zeitraum, in welchem diese erbracht worden ist, ausbezahlt werden.
-256
-257
-258
-259
-260
-261
-262
-
-46
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5155).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1976 (AS 1976 2650). Fassung gemäss Ziff. I
-der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
-Eingefügt durch Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 2925).
-SR 831.10
-Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2581).
-
-831.201
-
-IVV
 
 Dbis. Kürzung und Verweigerung von Leistungen263
 Art. 86264
@@ -3102,7 +3090,31 @@ Absatz 2 ATSG nicht nach, so wird das Taggeld während längstens 90 Tagen einge
 2 In den Fällen nach Artikel 7b Absatz 2 Buchstaben a–d IVG wird das Taggeld
 während längstens 30 Tagen eingestellt.
 
+259
+260
+261
+262
+263
+264
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 1976 (AS 1976 2650). Fassung gemäss Ziff. I
+der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
+Eingefügt durch Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 2925).
+SR 831.10
+Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2581).
+Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721). Fassung gemäss
+Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
+
+47
+
+831.201
 Art. 86bis 265
+
+Invalidenversicherung
 
 Kürzung und Verweigerung von Renten
 
@@ -3126,38 +3138,12 @@ Art. 87
 
 Revisionsgründe
 
-1 ...268
+1 …268
 2 Eine Revision wird von Amtes wegen durchgeführt, wenn sie im Hinblick auf eine
 
 mögliche erhebliche Änderung des Invaliditäts- oder Hilflosigkeitsgrades oder des
 invaliditätsbedingten Betreuungsaufwandes bei der Festsetzung der Rente oder Hilflosenentschädigung auf einen bestimmten Termin in Aussicht genommen worden ist
-oder wenn Tatsachen bekannt oder Massnahmen angeordnet werden, die eine erheb-
-
-263
-264
-265
-266
-267
-268
-
-Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721). Fassung gemäss
-Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
-Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Ursprünglich vor Art. 86.
-Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5155).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-
-47
-
-831.201
-
-Invalidenversicherung
-
-liche Änderung des Grades der Invalidität, der Hilflosigkeit oder des invaliditätsbedingten Betreuungsaufwandes als möglich erscheinen lassen.269
+oder wenn Tatsachen bekannt oder Massnahmen angeordnet werden, die eine erhebliche Änderung des Grades der Invalidität, der Hilflosigkeit oder des invaliditätsbedingten Betreuungsaufwandes als möglich erscheinen lassen.269
 3 Wird ein Gesuch um Revision eingereicht, ist darin glaubhaft zu machen, dass sich
 
 der Grad der Invalidität oder der Hilflosigkeit oder die Höhe des invaliditätsbedingten Betreuungsaufwandes des Versicherten in einer für den Anspruch erheblichen
@@ -3166,6 +3152,31 @@ Weise geändert hat.270
 
 liditätsgrades oder wegen fehlender Hilflosigkeit verweigert, so wird eine neue
 Anmeldung nur geprüft, wenn die Voraussetzungen gemäss Absatz 3 erfüllt sind.
+
+265
+266
+267
+268
+269
+270
+
+48
+
+Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Ursprünglich vor Art. 86.
+Eingefügt durch Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5155).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+
+831.201
+
+IVV
+
 Art. 88
 
 Verfahren
@@ -3174,7 +3185,7 @@ Verfahren
 
 des Revisionsgesuches oder bei der Wiederaufnahme des Verfahrens von Amtes
 wegen nach Artikel 40 für den Fall zuständig ist.271
-2 ...272
+2 …272
 3 Die IV-Stelle gibt das Ergebnis der Überprüfung von Renten oder Hilflosenent-
 
 schädigungen für Volljährige der zuständigen Ausgleichskasse bekannt. Bei Hilflosenentschädigungen für Minderjährige gibt sie das Ergebnis der Zentralen Ausgleichsstelle bekannt. Die IV-Stelle erlässt eine entsprechende Verfügung, wenn die
@@ -3193,34 +3204,6 @@ invaliditätsbedingten Betreuungsaufwandes ist die anspruchsbeeinflussende Ände
 berücksichtigen, in dem angenommen werden kann, dass sie voraussichtlich längere
 Zeit dauern wird.275 Sie ist in jedem Fall zu berücksichtigen, nachdem sie ohne
 wesentliche Unterbrechung drei Monate angedauert hat und voraussichtlich weiterhin andauern wird.
-
-269
-270
-271
-272
-273
-274
-275
-
-48
-
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977
-(AS 1976 2650).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-
-831.201
-
-IVV
-
 2 Bei einer Verschlechterung der Erwerbsfähigkeit oder der Fähigkeit, sich im Auf-
 
 gabenbereich zu betätigen, oder bei einer Verschlimmerung der Hilflosigkeit oder
@@ -3234,8 +3217,35 @@ Wirkung
 
 a.
 
+271
+272
+273
+274
+275
+276
+277
+
 sofern der Versicherte die Revision verlangt, von dem Monat an, in dem das
 Revisionsbegehren gestellt wurde;
+
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977
+(AS 1976 2650).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
+(AS 2004 743).
+Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43). Fassung gemäss Ziff. I
+der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
+
+49
+
+831.201
+
+Invalidenversicherung
 
 b.
 
@@ -3247,9 +3257,10 @@ c.
 falls festgestellt wird, dass der Beschluss der IV-Stelle zum Nachteil des
 Versicherten zweifellos unrichtig war, von dem Monat an, in dem der Mangel entdeckt wurde.278
 
-2 Die Herabsetzung oder Aufhebung der Renten und Hilflosenentschädigungen
-erfolgt:
+2 Die
 
+Herabsetzung oder Aufhebung der Renten und Hilflosenentschädigungen
+erfolgt:
 a.279 frühestens vom ersten Tag des zweiten der Zustellung der Verfügung folgenden Monats an;
 b.
 
@@ -3267,32 +3278,6 @@ Die zuständigen IV-Stellen haben die Versicherten der Krankenversicherer nach
 Artikel 11 des Bundesgesetzes vom 18. März 1994282 über die Krankenversicherung
 (KVG) – (im folgenden Krankenversicherer genannt), die Anspruch auf medizinische Massnahmen der Versicherung erheben, den betreffenden Krankenversicherern
 oder einer Verbindungsstelle zu melden.
-
-276
-277
-278
-279
-280
-281
-282
-
-Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
-(AS 2004 743).
-Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43). Fassung gemäss Ziff. I
-der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977 (AS 1976 2650).
-Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Fassung gemäss Ziff. I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1284).
-Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
-Fassung gemäss Anhang Ziff. 2 der V vom 27. Juni 1995 über die Krankenversicherung,
-in Kraft seit 1. Jan. 1996 (SR 832.102).
-SR 832.10
-
-49
-
-831.201
-
-Invalidenversicherung
-
 Art. 88quater 283
 
 Zustellung von Verfügungen der IV-Stellen und
@@ -3303,7 +3288,28 @@ Beschwerderecht der Krankenversicherer
 teilt, dass er für einen ihr gemeldeten Versicherten Kostengutsprache oder Zahlung
 geleistet habe, so ist dem Krankenversicherer die Verfügung über die Zusprechung
 oder Ablehnung der Leistungen zuzustellen.
-2 und 3 ...284
+2 und 3 …284
+
+278
+279
+280
+281
+
+Fassung gemäss Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
+Fassung gemäss Ziff. I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1284).
+Eingefügt durch Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
+Fassung gemäss Anhang Ziff. 2 der V vom 27. Juni 1995 über die Krankenversicherung,
+in Kraft seit 1. Jan. 1996 (SR 832.102).
+282 SR 832.10
+283 Fassung gemäss Anhang Ziff. 2 der V vom 27. Juni 1995 über die Krankenversicherung,
+in Kraft seit 1. Jan. 1996 (SR 832.102).
+284 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+
+50
+
+831.201
+
+IVV
 
 Art. 88quinquies 285
 
@@ -3328,45 +3334,6 @@ amt zu eröffnen.
 
 Bundesamt ist berechtigt, gegen diese Entscheide beim Bundesgericht
 Beschwerde zu erheben.292
-
-283
-284
-285
-286
-287
-288
-289
-290
-
-291
-
-292
-
-50
-
-Fassung gemäss Anhang Ziff. 2 der V vom 27. Juni 1995 über die Krankenversicherung,
-in Kraft seit 1. Jan. 1996 (SR 832.102).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Nummerierung gemäss Ziff. II des BRB vom 15. Jan. 1968 (AS 1968 43).
-Fassung gemäss Ziff. 1 der V vom 15. Juni 1992 (AS 1992 1251).
-SR 831.101
-Eingefügt durch Ziff. I der V vom 26. Nov. 1997 (AS 1997 3038). Aufgehoben durch
-Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
-Ursprünglich Art. 89bis. Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456).
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2907). Fassung gemäss
-Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
-Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
-in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
-in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-
-831.201
-
-IVV
-
 Art. 90293
 
 Reisekosten im Inland
@@ -3382,6 +3349,42 @@ Fahrten auf dem direkten Weg entsprechen. Ist der Versicherte wegen Invalidität
 die Benützung eines andern Transportmittels angewiesen, so werden ihm die daraus
 entstehenden Kosten ersetzt. Nicht vergütet werden geringfügige Auslagen für
 Fahrten im Ortskreis.
+285
+286
+287
+288
+289
+290
+
+291
+
+292
+
+293
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Nummerierung gemäss Ziff. II des BRB vom 15. Jan. 1968 (AS 1968 43).
+Fassung gemäss Ziff. 1 der V vom 15. Juni 1992 (AS 1992 1251).
+SR 831.101
+Eingefügt durch Ziff. I der V vom 26. Nov. 1997 (AS 1997 3038). Aufgehoben durch
+Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
+Ursprünglich Art. 89bis. Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2907). Fassung gemäss
+Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3859).
+Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. II 92 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
+
+51
+
+831.201
+
+Invalidenversicherung
+
 3 Ausser den Fahrauslagen werden ein Zehrgeld und die notwendigen Nebenkosten,
 
 insbesondere die Fahrauslagen und das Zehrgeld für eine unerlässliche Begleitperson, vergütet. Bei Urlaubs- oder Besuchsfahrten wird kein Zehrgeld ausgerichtet.294
@@ -3425,14 +3428,31 @@ Erwerbsausfall an Tagen, an welchen er keinen Anspruch auf Taggelder der Versich
 Taggeld in der Höhe von 30 Prozent des Höchstbetrages des versicherten Tagesverdienstes nach dem Bundesgesetz vom 20. März 1981298 über die Unfallversicherung
 aus.
 
-293
+2 Erleiden Auskunftspersonen infolge einer Abklärung der Leistungspflicht einen
+
+Erwerbsausfall, so entschädigt die Versicherung den nachgewiesenen Erwerbsausfall in gleicher Weise wie nach Absatz 1. Für die Entschädigung von Reisekosten im
+Inland gelten die Ansätze von Artikel 90. Die Beiträge an Reisekosten im Ausland
+setzt das Bundesamt im Einzelfall fest.
+3 Auf den Entschädigungen nach den Absätzen 1 und 2 müssen keine Beiträge
+
+bezahlt werden an die:
+
 294
 295
 296
 297
 298
 
-Fassung gemäss Ziff. I des BRB vom 15. Jan. 1968 (AS 1968 43).
+52
+
+a.
+
+Alters- und Hinterlassenenversicherung;
+
+b.
+
+Invalidenversicherung;
+
 Fassung gemäss Ziff. I der V vom 29. Nov. 1976, in Kraft seit 1. Jan. 1977
 (AS 1976 2650).
 Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
@@ -3442,27 +3462,9 @@ Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
 Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3721).
 SR 832.20
 
-51
+IVV
 
 831.201
-
-Invalidenversicherung
-
-2 Erleiden Auskunftspersonen infolge einer Abklärung der Leistungspflicht einen
-
-Erwerbsausfall, so entschädigt die Versicherung den nachgewiesenen Erwerbsausfall in gleicher Weise wie nach Absatz 1. Für die Entschädigung von Reisekosten im
-Inland gelten die Ansätze von Artikel 90. Die Beiträge an Reisekosten im Ausland
-setzt das Bundesamt im Einzelfall fest.
-3 Auf den Entschädigungen nach den Absätzen 1 und 2 müssen keine Beiträge
-
-bezahlt werden an die:
-a.
-
-Alters- und Hinterlassenenversicherung;
-
-b.
-
-Invalidenversicherung;
 
 c.
 
@@ -3488,6 +3490,15 @@ wissenschaftliche Auswertungen betreffend die Umsetzung des Gesetzes. Es überpr
 2 Das Bundesamt ist mit dem Vollzug des Programms beauftragt. Es kann dessen
 
 Umsetzung ganz oder teilweise Dritten übertragen.
+Art. 97305
+
+Information über die Leistungen und das Verfahren
+
+1 Das Departement erstellt nach Anhörung der Eidgenössischen Kommission für die
+
+Alters-, Hinterlassenen- und Invalidenversicherung ein mehrjähriges Programm für
+eine allgemeine, gesamtschweizerische Information über die Leistungen der Versicherung. Es überprüft das Programm laufend und legt dessen Budget fest.
+
 299
 300
 301
@@ -3495,7 +3506,7 @@ Umsetzung ganz oder teilweise Dritten übertragen.
 303
 304
 
-52
+305
 
 Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5155).
@@ -3510,19 +3521,16 @@ Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
 Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987
 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 3859).
+Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987
+(AS 1987 1088). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 3859).
+
+53
 
 831.201
 
-IVV
+Invalidenversicherung
 
-Art. 97305
-
-Information über die Leistungen und das Verfahren
-
-1 Das Departement erstellt nach Anhörung der Eidgenössischen Kommission für die
-
-Alters-, Hinterlassenen- und Invalidenversicherung ein mehrjähriges Programm für
-eine allgemeine, gesamtschweizerische Information über die Leistungen der Versicherung. Es überprüft das Programm laufend und legt dessen Budget fest.
 2 Die Informationen sollen insbesondere:
 
 a.
@@ -3570,25 +3578,22 @@ Es überwacht die Evaluation der Pilotversuche.
 Pilotversuche dürfen die gesetzlichen Ansprüche der Leistungsempfänger
 nicht beeinträchtigen.
 
-305
+306
 
 Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987
-(AS 1987 1088). Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 3859).
-306 Ursprünglich unter dem 8. Abschn. Aufgehoben durch Ziff. I der V vom 1. Juli 1987
 (AS 1987 1088). Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 5155).
 307 SR 151.3
 308 SR 837.0
 
-53
+54
 
 831.201
 
-Invalidenversicherung
+IVV
 
 Achter Abschnitt309: Die Förderung der Invalidenhilfe
-A. ...
+A. …
 Art. 99–104310
 Art. 104bis 311
 Art. 104ter 312
@@ -3612,8 +3617,6 @@ Art. 107bis 316
 
 316
 
-54
-
 Nummerierung gemäss Ziff. II des BRB vom 15. Jan. 1968 (AS 1968 43).
 Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
 1. Jan. 2008 (AS 2007 5823).
@@ -3636,13 +3639,15 @@ Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs u
 Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5823).
 
+55
+
 831.201
 
-IVV
+Invalidenversicherung
 
 B. Die Beiträge an Dachorganisationen der privaten Invalidenhilfe
 und an Ausbildungsstätten für Fachpersonal
-I. ...317
+I. …317
 Art. 108318
 
 Beitragsberechtigung
@@ -3672,7 +3677,7 @@ Kurse für Invalide oder deren Angehörige;
 
 c.
 
-...321
+…321
 
 d.
 
@@ -3690,6 +3695,8 @@ für die Beschaffung finanzieller Mittel gelten nicht als anrechenbare Leistunge
 320
 321
 
+56
+
 Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
 1. Jan. 2008 (AS 2007 5823).
 Fassung gemäss Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001
@@ -3701,11 +3708,9 @@ Eingefügt durch Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001
 Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
 1. Jan. 2008 (AS 2007 5823).
 
-55
-
 831.201
 
-Invalidenversicherung
+IVV
 
 Art. 108ter 322 Voraussetzungen
 1 Beiträge werden nur ausgerichtet, sofern der Bedarf für die Leistungen nach Arti-
@@ -3741,7 +3746,7 @@ Art. 109325
 
 Beiträge an das Begleitete Wohnen326
 
-1 ...327
+1 …327
 
 322
 323
@@ -3750,8 +3755,6 @@ Beiträge an das Begleitete Wohnen326
 325
 326
 327
-
-56
 
 Eingefügt durch Ziff. I der V vom 2. Febr. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 1199). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
@@ -3767,9 +3770,11 @@ Fassung gemäss Ziff. I der V vom 28. Jan. 2004, in Kraft seit 1. März 2004
 Aufgehoben durch Ziff. I der V vom 21. Mai 2003, mit Wirkung seit 1. Jan. 2005
 (AS 2003 3859).
 
+57
+
 831.201
 
-IVV
+Invalidenversicherung
 
 2 Für die Betreuung von Invaliden im Rahmen des Begleiteten Wohnens können
 
@@ -3819,13 +3824,13 @@ Ziff. I der V vom 4. Dez. 2000 (AS 2001 89).
 332 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1374).
 
-57
+58
 
 831.201
 
-Invalidenversicherung
+IVV
 
-II....
+II. …
 Art. 111–114333
 
 Neunter Abschnitt334: Schluss- und Übergangsbestimmungen
@@ -3839,18 +3844,14 @@ Inkrafttreten und Vollzug
 
 auch auf die bei ihrem Inkrafttreten nicht erledigten Leistungsbegehren für das Jahr
 1960 Anwendung.
-2 ...337
+2 …337
 3 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt.
 4 Das Bundesamt erlässt die nötigen Vollzugsbestimmungen zu den Artikeln 108–
 
 110.338
 
 Schlussbestimmungen der Änderung vom 21. Januar 1987339
-1 Entsteht mit dem Inkrafttreten dieser Verordnungsänderung ein Anspruch auf Tag-
-
-geld im Sinne von Artikel 21bis, so fällt eine bereits laufende Rente auf den gleichen
-Zeitpunkt dahin. Artikel 20ter Absatz 2 ist anwendbar.
-2 und 3 ....340
+Schlussbestimmungen der Änderung vom 1. Juli 1987340
 
 333
 
@@ -3861,9 +3862,8 @@ Zeitpunkt dahin. Artikel 20ter Absatz 2 ist anwendbar.
 338
 
 339
-340
 
-58
+340
 
 Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
 1. Jan. 2008 (AS 2007 5823).
@@ -3875,51 +3875,56 @@ Eingefügt durch Ziff. I der V vom 28. Jan. 2004 (AS 2004 743). Fassung gemäss 
 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der
 Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
 (AS 2007 5823).
-AS 1987 456
-Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
-1. Jan. 2008 (AS 2007 5823).
+AS 1987 456. Aufgehoben durch Ziff. IV 45 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477,
+2008 3452).
+AS 1987 1088. Aufgehoben durch Ziff. IV 45 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477,
+2008 3452).
+
+59
 
 831.201
 
-IVV
+Invalidenversicherung
 
-Schlussbestimmungen der Änderung vom 1. Juli 1987341
-1 Die neue Fassung von Artikel 28 IVG gilt ab ihrem Inkrafttreten auch für Renten
-
-an Personen im Ausland. Die Schweizerische Ausgleichskasse prüft von Amts
-wegen, ob Schweizer Bürgern, die zu weniger als 50 Prozent invalid sind, eine Fürsorgeleistung nach Artikel 76 IVG342 gewährt werden kann. Bis zum Abschluss
-dieser Abklärung wird ihnen die bisherige Rente ausbezahlt.
-2 ...343
-
-Schlussbestimmung der Änderung vom 15. Juni 1992344
+Schlussbestimmung der Änderung vom 15. Juni 1992341
 Diese Änderung gilt, soweit sie die einzelnen IV-Stellen und die Ausgleichskassen
 betrifft, ab Inkrafttreten des kantonalen Einführungsgesetzes bzw. ab Einsetzung der
 IV-Stelle für Versicherte im Ausland.
 
-Schlussbestimmung der Änderung vom 27. September 1993345
-Die neuen Bestimmungen von Artikel 21bis Absätze 1346 und 4 Buchstabe a sind
+Schlussbestimmung der Änderung vom 27. September 1993342
+Die neuen Bestimmungen von Artikel 21bis Absätze 1343 und 4 Buchstabe a sind
 anwendbar auf die Festsetzung von Taggeldern, auf welche der Anspruch nach dem
 Inkrafttreten dieser Änderung beginnt.
 
-Schlussbestimmung der Änderung vom 29. November 1995347
-Schlussbestimmungen der Änderung vom 28. Februar 1996348
+Schlussbestimmung der Änderung vom 29. November 1995344
+Schlussbestimmungen der Änderung vom 28. Februar 1996345
+Schlussbestimmungen der Änderung vom 30. Oktober 1996346
+1 Der Bedarfsnachweis nach Artikel 108347 muss für neue Dienstleistungsangebote
+
+ab Inkrafttreten erbracht werden.
+2 Ab
+
+1. Januar 2000 ist der Bedarfsnachweis nach Artikel 108348 für sämtliche
+Dienstleistungsangebote zu erbringen.
+
+Schlussbestimmung der Änderung vom 25. November 1996349
 
 341
 342
 343
-
 344
+
 345
+
 346
 347
-
 348
+349
 
-AS 1987 1088
-Diese Bestimmung ist heute aufgehoben. Für den bisherigen Text siehe AS 1959 827,
-1968 29.
-Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
-1. Jan. 2008 (AS 2007 5823).
+60
+
 AS 1992 1251
 AS 1993 2925
 Diese Bestimmung hat heute eine neue Fassung.
@@ -3929,25 +3934,19 @@ Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
 AS 1996 1005. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die
 Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
 Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-
-59
+AS 1996 2927
+Diese Bestimmung hat heute eine neue Fassung.
+Diese Bestimmung hat heute eine neue Fassung.
+AS 1996 3133. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
+Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
 
 831.201
 
-Invalidenversicherung
+IVV
 
-Schlussbestimmungen der Änderung vom 30. Oktober 1996349
-1 Der Bedarfsnachweis nach Artikel 108350 muss für neue Dienstleistungsangebote
-
-ab Inkrafttreten erbracht werden.
-2 Ab
-
-1. Januar 2000 ist der Bedarfsnachweis nach Artikel 108351 für sämtliche
-Dienstleistungsangebote zu erbringen.
-
-Schlussbestimmung der Änderung vom 25. November 1996352
-Schlussbestimmungen der Änderung vom 2. Februar 2000353
-1 Der Beitrag nach Artikel 108quater 354 an eine Vertragspartei entspricht für die Jahre
+Schlussbestimmungen der Änderung vom 2. Februar 2000350
+1 Der Beitrag nach Artikel 108quater 351 an eine Vertragspartei entspricht für die Jahre
 2001 bis 2003 höchstens dem für das Rechnungsjahr 1998 ausbezahlten Beitrag
 zuzüglich dem jährlich aufgerechneten Preisindex gemäss Schätzung der Bundesverwaltung. Vorbehalten bleibt die Ausrichtung von Beiträgen für neue oder erweiterte
 Leistungen, für die nach Artikel 108ter ein Bedarf nachgewiesen ist.
@@ -3966,28 +3965,8 @@ Beiträge zur Verfügung.
 höchstens 3 Prozent, für die Jahre 2002 und 2003 höchstens 1 Prozent des Gesamtbetrages der im Rechnungsjahr 1998 an diese Leistungen ausgerichteten Beiträge
 zur Verfügung.
 
-349
-350
-351
-352
-
-AS 1996 2927
-Diese Bestimmung hat heute eine neue Fassung.
-Diese Bestimmung hat heute eine neue Fassung.
-AS 1996 3133. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die
-Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-353 AS 2000 1199
-354 Diese Bestimmung hat heute eine neue Fassung.
-
-60
-
-831.201
-
-IVV
-
-Schlussbestimmungen der Änderung vom 4. Dezember 2000355
-1 Für Eingliederungsmassnahmen, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits laufen, gelten weiterhin die bisherigen Bestimmungen dieser Verordnung und der Verordnung vom 26. Mai 1961356 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung für Auslandschweizer in der bis zum 31. Dezember 2000 gültigen Fassung, sofern dies für die Betroffenen vorteilhafter ist.
+Schlussbestimmungen der Änderung vom 4. Dezember 2000352
+1 Für Eingliederungsmassnahmen, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits laufen, gelten weiterhin die bisherigen Bestimmungen dieser Verordnung und der Verordnung vom 26. Mai 1961353 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung für Auslandschweizer in der bis zum 31. Dezember 2000 gültigen Fassung, sofern dies für die Betroffenen vorteilhafter ist.
 2 Die neuen Bestimmungen über die Eingliederungsmassnahmen gelten auch für
 
 Versicherungsfälle, die vor deren Inkrafttreten entstanden sind, sofern dies für die
@@ -3995,50 +3974,40 @@ Betroffenen vorteilhafter ist. Ein Anspruch auf Leistungen entsteht aber frühes
 vom Zeitpunkt des Inkrafttretens dieser Änderung an.
 3 Die Geltungsdauer von Artikel 69 Absatz 4 zweiter Satz ist auf drei Jahre befristet.
 
-Schlussbestimmungen der Änderung vom 12. Februar 2003357
-1 Das Bundesamt kann einen Zuschlag für die Anstellung von Invaliden in den
+350
+351
+352
+353
 
-Organisationen gewähren. ...358 Für die Jahre 2004 bis 2006 steht ein jährlicher
-Zuschlag von höchstens 2 Prozent des Gesamtbetrages der für das letzte Jahr der
-vorangehenden Vertragsperiode ausgerichteten Beiträge zur Verfügung.
-2 Für neue oder erweiterte Leistungen nach Artikel 109 stehen für das Jahr 2004
-
-höchstens 3 Prozent des Gesamtbetrages der im Rechnungsjahr 2003 an diese Leistungen ausgerichteten Beiträge zur Verfügung.
-
-Schlussbestimmungen der Änderung vom 2. Juli 2003359
-Schlussbestimmungen der Änderung vom 21. Mai 2003360
-1 Entfällt
-
-eine nach der bisherigen Fassung von Artikel 28 IVG zugesprochene
-Härtefallrente mit dem Inkrafttreten der Änderung des IVG vom 21. März 2003361
-(4. IV-Revision), so überprüft die zuständige kantonale Behörde die Höhe der bisher
-ausgerichteten Ergänzungsleistung und erhöht diese gegebenenfalls auf den Zeitpunkt des Inkrafttretens der Gesetzesänderung.
-
-355
-356
-357
-358
-359
-
-360
-361
-
+AS 2000 1199
+Diese Bestimmung hat heute eine neue Fassung.
 AS 2001 89
 SR 831.111. Heute: V über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)
-AS 2003 383
-Satz aufgehoben durch Ziff. III der V vom 28. Jan. 2004, mit Wirkung seit 1. März 2004
-(AS 2004 743).
-AS 2003 2181. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die
-Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
-AS 2003 3859
-AS 2003 3837
 
 61
 
 831.201
 
 Invalidenversicherung
+
+Schlussbestimmungen der Änderung vom 12. Februar 2003354
+1 Das Bundesamt kann einen Zuschlag für die Anstellung von Invaliden in den
+
+Organisationen gewähren. …355 Für die Jahre 2004 bis 2006 steht ein jährlicher
+Zuschlag von höchstens 2 Prozent des Gesamtbetrages der für das letzte Jahr der
+vorangehenden Vertragsperiode ausgerichteten Beiträge zur Verfügung.
+2 Für neue oder erweiterte Leistungen nach Artikel 109 stehen für das Jahr 2004
+
+höchstens 3 Prozent des Gesamtbetrages der im Rechnungsjahr 2003 an diese Leistungen ausgerichteten Beiträge zur Verfügung.
+
+Schlussbestimmungen der Änderung vom 2. Juli 2003356
+Schlussbestimmungen der Änderung vom 21. Mai 2003357
+1 Entfällt
+
+eine nach der bisherigen Fassung von Artikel 28 IVG zugesprochene
+Härtefallrente mit dem Inkrafttreten der Änderung des IVG vom 21. März 2003358
+(4. IV-Revision), so überprüft die zuständige kantonale Behörde die Höhe der bisher
+ausgerichteten Ergänzungsleistung und erhöht diese gegebenenfalls auf den Zeitpunkt des Inkrafttretens der Gesetzesänderung.
 
 2 Die Ausgleichskasse des Wohnsitzkantons der rentenberechtigten Person ist ab
 
@@ -4056,12 +4025,31 @@ tens ein Jahr nach Inkrafttreten der vorliegenden Änderung.
 5 Die Kantone unterbreiten dem Bundesamt ihre Vorschläge zur Bildung der Regio-
 
 nen gemäss Artikel 47 Absatz 2 frühzeitig, spätestens aber innerhalb von drei Monaten nach Inkrafttreten der Verordnung.
+
+354
+355
+
+AS 2003 383
+Satz aufgehoben durch Ziff. III der V vom 28. Jan. 2004, mit Wirkung seit 1. März 2004
+(AS 2004 743).
+356 AS 2003 2181. Aufgehoben durch Ziff. I 17 der V vom 7. Nov. 2007 über die
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
+Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+357 AS 2003 3859
+358 AS 2003 3837
+
+62
+
+831.201
+
+IVV
+
 6 Der Übergang von der periodischen zur jährlichen Überprüfung der IV-Stellen
 
 durch das Bundesamt nach Artikel 92 Absatz 3 erfolgt spätestens zwei Jahre nach
 Inkrafttreten dieser Änderung.
 
-Schlussbestimmungen zur Änderung vom 28. Januar 2004362
+Schlussbestimmungen zur Änderung vom 28. Januar 2004359
 1 Der Beitrag nach Artikel 109 Absatz 2 an eine Organisation entspricht für die Jahre
 
 2005 und 2006 höchstens dem für das Rechnungsjahr 2002 ausgerichteten Beitrag.
@@ -4080,20 +4068,10 @@ anmelden. Der Beitrag nach Artikel 109 Absatz 2 wird ausgerichtet bis zum Beginn
 des individuellen Anspruchs auf eine Hilflosenentschädigung für lebenspraktische
 Begleitung.
 
-362
-
-62
-
-AS 2004 743
-
-831.201
-
-IVV
-
 Übergangsbestimmungen zur Änderung vom 6. Oktober 2006
-(5. IV-Revision)363
+(5. IV-Revision)360
 Höhe der Familienzulagen
-Bis zum Inkrafttreten des Bundesgesetzes vom 24. März 2006364 über die Familienzulagen gelten in Bezug auf Artikel 21septies Absatz 4 folgende monatliche Ansätze:
+Bis zum Inkrafttreten des Bundesgesetzes vom 24. März 2006361 über die Familienzulagen gelten in Bezug auf Artikel 21septies Absatz 4 folgende monatliche Ansätze:
 a.
 
 Kinderzulagen: 200 Franken;
@@ -4106,11 +4084,13 @@ Abzug für Verpflegung und Unterkunft
 Für Personen, die ein Taggeld nach Ziffer II der Übergangsbestimmungen der 5. IVRevision beanspruchen können, beträgt der Abzug für Verpflegung und Unterkunft
 gemäss Artikel 21octies Absatz 1 und Artikel 22 Absatz 5 Buchstabe b 18 Franken.
 
-363
-364
+359
+360
+361
 
+AS 2004 743
 AS 2007 5155
-SR 836.2; BBl 2006 3515
+SR 836.2
 
 63
 
