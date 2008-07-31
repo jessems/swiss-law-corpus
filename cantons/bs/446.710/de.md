@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.710"
 title: "Ordnung für die Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel"
 lang: "de"
-version: "2008-02-28"
-source: "https://www.lexfind.ch/tolv/10255/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/10256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2791"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Vom 13. Februar 2007
 Vom Universitätsrat genehmigt am 22. März 2007
 Die Philosophisch-Naturwissenschaftliche Fakultät der Universität
 Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 16 lit. d des Universitätsstatuts vom 12. Dezember
-20071), die folgende Ordnung.
+20071), die folgende Ordnung.2)
 
 I. Allgemeines
 Zweck und Geltungsbereich
 § 1. Diese Ordnung regelt die in § 5 genannten Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät (im Folgenden: Fakultät) der Universität
-Basel.2)
+Basel.3)
 2
 Die Fakultät erlässt in Ergänzung zu dieser Ordnung für jeden Studiengang eine Studienordnung. Diese Ordnungen werden im Kantonsblatt publiziert.
 3
@@ -42,13 +42,16 @@ Die Fakultät verleiht für ein bestandenes Doktoratsstudium den
 Grad «Doktor der Philosophie» (Dr. phil., engl. PhD).
 
 1)
-2)
 
 SG 440.110.
+Ingress in der Fassung des Fakultätsbeschlusses vom 11. 12. 2007 (wirksam seit
+28. 2. 2008).
+3)
 Ausgenommen sind die in § 5 ebenfalls genannten Spezialisierten Masterstudiengänge.
+2)
 
 1
-1. 5. 2008 79
+1. 10. 2008 80
 
 446.710
 
@@ -138,7 +141,7 @@ j) Bachelor of Science in Vertiefungsrichtungen der Computational
 Sciences
 
 3
-1. 5. 2008 79
+1. 10. 2008 80
 
 446.710
 
@@ -163,7 +166,7 @@ m) Master of Science in Pharmaceutical Sciences
 n) Master of Science in Physics
 o) Master of Science in Plant Science
 p) Master of Science in Prehistory and Archaeological Science
-q) 3)
+q) 4)
 3
 Die Fakultät bietet folgende Doktorabschlüsse an:
 a) Astronomie
@@ -193,7 +196,7 @@ x) Medizinisch-biologische Forschung
 y) Pharmakologie
 z) Geschichte der Naturwissenschaften
 
-3)
+4)
 
 4
 
@@ -239,7 +242,7 @@ keine Auswahlkriterien oder -verfahren einführen, die über die dieser
 Rahmenordnung, der jeweiligen Studienordnung bzw. der Promotionsordnung hinausgehen.
 
 5
-1. 5. 2008 79
+1. 10. 2008 80
 
 446.710
 
@@ -251,7 +254,7 @@ Erwerb von Kreditpunkten
 2
 Die Überprüfung studentischer Leistungen in einer Lerneinheit erfolgt unabhängig von deren Zuordnung zu einem Studiengang nach für
 alle gleichen Prüfungsmodalitäten. Die Überprüfung studentischer
-Leistungen erfolgt somit durch anbieterbezogene Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.4).
+Leistungen erfolgt somit durch anbieterbezogene Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.5).
 3
 Die Überprüfung studentischer Leistungen erfolgt durch folgende
 Arten der Leistungsüberprüfung:
@@ -282,7 +285,7 @@ halben Noten. Dabei wird folgender Notenschlüssel verwendet:
 1,5 «keine erkennbare Leistung»
 1 «keine Leistung»
 
-4)
+5)
 
 6
 
@@ -309,8 +312,8 @@ Examen
 § 9. Die Leistungsüberprüfung zu einer oder mehreren Hauptvorlesungen, Hauptvorlesungen mit Übungen oder Hauptvorlesungen mit
 Praktikum innerhalb eines Moduls findet durch ein Examen statt.
 2
-Die Studierenden müssen sich für Examen bei dem für ihren Studiengang zuständigen Sekretariat schriftlich anmelden. Eine Abmeldung
-ist bis drei Wochen vor Prüfungstermin im Prüfungssekretariat des Dekanats möglich. Sie hat schriftlich zu erfolgen.
+Die Studierenden müssen sich für Examen fristgerecht anmelden.
+Eine Abmeldung ist bis drei Wochen vor Prüfungstermin im Prüfungssekretariat des Dekanats möglich. Sie hat schriftlich zu erfolgen.6)
 3
 Examen werden benotet.
 4
@@ -338,8 +341,13 @@ Wiederholungsmöglichkeit oder nach Verzicht auf dieselbe.
 11
 Einzelheiten zu Anmeldefrist, Form, Dauer und Zeitpunkt des Examens sowie zum Zeitpunkt der Wiederholung werden den Studierenden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
 
+6)
+
+§ 9 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 20. 5. 2008 (wirksam seit
+1. 8. 2008).
+
 7
-1. 5. 2008 79
+1. 10. 2008 80
 
 446.710
 
@@ -430,7 +438,7 @@ Einzelheiten zu Dauer, Prüfende und Beisitzende, sowie Zeitpunkt
 der Bachelor- bzw. Masterprüfungen sind in der Studienordnung geregelt.
 
 9
-1. 5. 2008 79
+1. 10. 2008 80
 
 446.710
 
@@ -524,7 +532,7 @@ Masterprüfung fern, so gilt diese als nicht bestanden und wird mit der
 Note 1,0 bewertet.
 
 11
-1. 5. 2008 79
+1. 10. 2008 80
 
 446.710
 
@@ -594,7 +602,7 @@ versehen, mitzuteilen. Sie können gemäss dem Vertrag zwischen den
 Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
 13
-1. 5. 2008 79
+1. 10. 2008 80
 
 446.710
 
