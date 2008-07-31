@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60427/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/60430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11435"
 format: "pdf"
 ---
@@ -14,10 +14,7 @@ Kantonales Gesetz
 vom 5. Dezember 1989 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf die Artikel 3, 4 Absatz 3, 5 Absätze 4 und 5, 6 Absatz 1, 7 Absätze 2, 4 und 5, 11 Absatz 4, 12,
-13 Absatz 2, 14 Absätze 1 und 2, 18 Absatz 5, 20 Absatz 3, 25 Absatz 1, 28 Absatz 1 des Bundesgesetzes
-über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988 2 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 30. September 1988 1 , 2
 
 beschliesst:
 
@@ -59,6 +56,7 @@ Festlegung der Jagdreviere
 2 Die zuständige Dienststelle legt die Jagdreviere nach jagdlichen und wildbiologischen Gesichtspunkten
 
 fest. Die Gemeinden sind anzuhören. 4
+
 §55
 
 Schatzung der Jagdreviere
@@ -111,6 +109,7 @@ zuständigen Dienststelle. 7
 Unterpacht
 
 Die Unterpacht ist ausgeschlossen.
+
 § 10
 
 Ende der Jagdpacht
@@ -463,9 +462,7 @@ vom zuständigen Departement auf vier Jahre ernannt werden.
 
 Gemeinsame Vorschriften
 
-1 Jagdaufseher und Wildhüter müssen Schweizer Bürger sein und einen Jahresjagdpass haben. Sie sind vom
-
-Amtsstatthalter zu vereidigen.
+1 Jagdaufseher und Wildhüter müssen Schweizer Bürger sein und einen Jahresjagdpass haben. 25a
 
 2 Die Organe der Jagdaufsicht überwachen in ihren Jagdrevieren die Befolgung der bundes- und
 
@@ -500,7 +497,6 @@ Abschuss geschützter Tiere
 1 Die zuständige Dienststelle kann mit Zustimmung des Bundes den Abschuss geschützter Tiere anordnen,
 
 soweit der Schutz der Lebensräume, die Erhaltung der Artenvielfalt oder die Gefahr erheblicher Schäden
-
 wegen zu hoher Wildbestände eine solche Massnahme erfordert.
 
 2 Sie erlässt Weisungen über die Durchführung.
@@ -559,7 +555,6 @@ Jagdgesellschaft, dem zuständigen Revierförster und einem Vertreter der Grundb
 2 Die Revierkommission berät die Grundbesitzer und empfiehlt ihnen die zur Verhütung von Wildschaden
 
 erforderlichen und zumutbaren Schutzvorkehren und legt die beitragsberechtigte Summe fest.
-
 § 47
 
 Beiträge an Schutzvorkehren
@@ -612,7 +607,6 @@ d. der Schaden einen bestimmten, vom Regierungsrat festgelegten Betrag nicht üb
 3 Schaden, der von Wildschweinen und Hirschen verursacht wird, geht je zur Hälfte zu Lasten der
 
 Jagdgesellschaft und der kantonalen Jagdkasse.
-
 § 50
 
 Entschädigungspflicht des Kantons
@@ -724,7 +718,6 @@ Zwischentitel 33
 
 VIII. Rechtsmittel
 § 57 34
-
 1 Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes
 
 über die Verwaltungsrechtspflege vom 3. Juli 1972 35 angefochten werden. Vorbehalten bleibt § 52.
@@ -773,8 +766,8 @@ Der Präsident: Martin Senn
 Der Staatsschreiber: Viktor Baumeler
 
 * K 1989 2304 und G 1990 365. Vom Bundesrat am 28. Juni 1990 genehmigt.
-1 SR 922.0
-2 GR 1988 985
+1 GR 1988 985
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
@@ -799,8 +792,9 @@ Der Staatsschreiber: Viktor Baumeler
 23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
-26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+25a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 287).
 
+26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
 29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
@@ -861,6 +855,10 @@ Strafprozess11. 9. 06
 ordnung, Änderung
 Änderung
 19. 3. 07
+Änderung
+28. 4. 08
+Änderung
+28. 4. 08
 
 K 2006 2147
 
@@ -876,13 +874,23 @@ Titel vor § 56, §§ 56, 61
 geändert
 
 K 2007 740
+K 2008 1145
+K 2008 1176
 
 G 2007 108
+G 2008 256
+G 2008 287
 
 §§ 11, 46
+Ingress
+§ 37
 
 geändert
+geändert
+geändert
 
+3.
 4.
+5.
 
 1
