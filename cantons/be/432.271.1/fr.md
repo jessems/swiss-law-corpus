@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/115475/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -181,7 +181,7 @@ la scolarité obligatoire, pour autant que l’élève ne soit pas placé ensuit
 3. Procédure d'admission
 Art. 11
 Compétence
-1 En accord avec la représentation légale de l’élève, la commission scolaire statue sur
+1 En accord avec la représentation légale de l’élève, la direction d’école [Teneur du 28. 5. 2008] statue sur
 
 a
 
@@ -194,12 +194,13 @@ les objectifs d’apprentissage individuels dans plus de deux disciplines sur la
 d’une proposition du service psychologique pour enfants et adolescents ou du service de
 pédopsychiatrie.
 
-2 La commission scolaire statue, sur proposition de la direction d’école, sur l’intégration des élèves
+2 La direction d’école statue, sur proposition du corps enseignant [Teneur du 28. 5. 2008] , sur l’intégration
 
-allophones et la rythmique (art. 5, al. 2, lit. c et f).
-3 La commission scolaire statue, sur proposition du service psychologique pour enfants et adolescents ou
+des élèves allophones et la rythmique (art. 5, al. 2, lit. c et f).
+3 La direction d’école [Teneur du 28. 5. 2008] statue, sur proposition du service psychologique pour enfants
 
-du service de pédopsychiatrie et sur la base du rapport d’un service d’examen compétent, sur
+et adolescents ou du service de pédopsychiatrie et sur la base du rapport d’un service d’examen
+compétent, sur
 a
 
 le programme d’introduction sur deux ans (art. 5, al. 2, lit. d),
@@ -219,15 +220,14 @@ l’admission dans des classes spéciales et le retour en classe régulière.
 4 La Direction de l’instruction publique désigne les services d’examen compétents.
 5 L’inspection scolaire statue, sur la base du rapport et d’une proposition du service psychologique pour
 
-enfants et adolescents ou du service de pédopsychiatrie, d’entente avec la commission scolaire
-compétente et avec l’accord de l’Office des personnes âgées et handicapées, sur les mesures
+enfants et adolescents ou du service de pédopsychiatrie, d’entente avec la direction d’école [Teneur du 28.
+5. 2008] compétente et avec l’accord de l’Office des personnes âgées et handicapées, sur les mesures
 d’intégration des élèves présentant un handicap au sens de l’article 5, alinéa 2, lettre b.
 Art. 12
 Refus de la représentation légale
 En l’absence de l’accord de la représentation légale pour faire évaluer l’élève par le service psychologique
-pour enfants et adolescents, le service de pédopsychiatrie, ou un service d’examen compétent, la
-commission scolaire peut ordonner des mesures pédagogiques particulières sur la base d’un rapport de la
-direction d’école.
+pour enfants et adolescents, le service de pédopsychiatrie, ou un service d’examen compétent, la direction
+d’école peut ordonner des mesures pédagogiques particulières [Teneur du 28. 5. 2008] .
 4. Financement
 
 Art. 13
@@ -524,3 +524,6 @@ L’indice social est calculé tous les trois ans et publié électroniquement.
 Appendice
 19.9.2007 O
 ROB 07–99; en vigueur dès le 1. 1. 2008
+Modification
+28.5.2008 O
+ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
