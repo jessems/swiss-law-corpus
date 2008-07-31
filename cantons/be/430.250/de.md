@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/116939/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/116943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -48,11 +48,11 @@ d
 
 e
 
-kantonalen Diplommittelschulen,
+kantonalen Mittelschulen, [Fassung vom 27. 3. 2007]
 
 f
 
-kantonalen Maturitätsschulen, [Fassung vom 25. 9. 2005]
+... [Aufgehoben am 27. 3. 2007]
 
 g
 
@@ -114,6 +114,10 @@ zuständigen Direktion als Anstellungsbehörde.
 2 Für die Lehrkräfte der Volksschulen und Kindergärten ist die Schulkommission Anstellungsbehörde,
 
 soweit die Gemeinde diese Zuständigkeit nicht durch Erlass der Schulleitung überträgt.
+3 Für die Lehrkräfte der kantonalen Schule französischer Sprache bezeichnet der Regierungsrat die
+
+Schulkommission, die Schulleitung oder die zuständige Stelle der Erziehungsdirektion als
+Anstellungsbehörde. [Eingefügt am 29. 1. 2008]
 Art. 8 [Fassung vom 25. 9. 2005]
 Übernahme anderer Aufgaben und Funktionen
 Lehrkräfte können im Rahmen ihres Beschäftigungsgrades zur Übernahme anderer Aufgaben oder
@@ -140,11 +144,11 @@ Schülern zu befürchten ist, kann die zuständige Direktion des Regierungsrates
 Auflösung der Anstellung im Amt einstellen. Sie kann für diese Zeit das Gehalt ganz oder teilweise kürzen.
 Art. 10a [Eingefügt am 25. 9. 2005]
 Auflösung infolge von Reorganisation
+
 1. Allgemein
 1 Fällt ein massgebender Teil der Anstellung infolge einer durch den Kanton oder die zuständige
 
 Gemeinde veranlassten Reorganisation weg und kann die betroffene Lehrkraft nicht in zumutbarem
-
 Rahmen weiterbeschäftigt werden, löst die Anstellungsbehörde das Anstellungsverhältnis auf.
 2 Die zuständige Direktion strebt an, der betroffenen Person eine zumutbare Anstellung zu vermitteln.
 3 Der Regierungsrat regelt die Einzelheiten der Auflösung infolge von Reorganisation durch Verordnung.
@@ -199,11 +203,11 @@ Gehaltsbestandteil.
 Art. 12a [Fassung vom 25. 9. 2005]
 Gehaltsklassen
 1 Die Anzahl der Gehaltsklassen und die Grundgehälter werden im Anhang zu diesem Gesetz festgelegt.
+
 2 Die Beträge sind Jahresgehälter bei vollem Beschäftigungsgrad und schliessen das 13.Monatsgehalt
 
 ein. Sie werden im Ausmass des gewährten generellen Gehaltsaufstiegs jeweils angepasst.
 Art. 12b [Fassung vom 25. 9. 2005]
-
 Vor- und Gehaltsstufen
 Der Regierungsrat bestimmt Anzahl und Höhe von Vorund Gehaltsstufen der Gehaltsklassen durch
 Verordnung.
@@ -260,10 +264,10 @@ Kapitalmarkt aufgenommenen kurz-, mittel- und langfristigen Fremdmittel des Kant
 
 Art. 16
 ... [Aufgehoben am 25. 9. 2005]
+
 IV. Rechte und Pflichten
 Art. 17 [Fassung vom 25. 9. 2005]
 Berufsauftrag
-
 1 Die Lehrkräfte erfüllen im Rahmen ihrer Jahresarbeitszeit einen Berufsauftrag, der durch die
 
 Bildungsziele, die Gesetzgebung der jeweiligen Bildungsinstitutionen sowie durch das Leitbild der Schule
@@ -321,16 +325,14 @@ Unterrichtsberechtigung.
 V. Aufsicht
 Art. 23
 1 Die Lehrkräfte erfüllen ihren Auftrag im Rahmen der gesetzlichen Bestimmungen selbständig.
-2 Die Lehrkräfte unterstehen der Aufsicht der Anstellungsbehörde gemäss Artikel 7 und für die
-
-pädagogischen Belange dem zuständigen Schulinspektorat oder der durch die besondere Gesetzgebung
-bezeichneten Behörde. [Fassung vom 25. 9. 2005]
+2 Sie unterstehen der Aufsicht der Anstellungsbehörde gemäss Artikel 7. [Fassung vom 29. 1. 2008]
 3 Lehrkräften, die ihre Pflichten vorsätzlich oder fahrlässig verletzen oder durch ihr Verhalten Würde und
 
 Ansehen der Schule gefährden, kann von den Instanzen gemäss Absatz 2 ein schriftlicher Verweis erteilt
 werden.
 VI. Finanzierung
 Art. 24 [Fassung vom 7. 6. 2000]
+
 Kanton und Gemeinden
 1. Lastenverteilung
 1 Die Gehälter, Zulagen und Arbeitgeberbeiträge an die Sozialversicherungen, die auf Grund der
@@ -385,9 +387,9 @@ Verordnungen des Regierungsrates
 
 1. die Aufgaben von Personen mit Funktionen gemäss Artikel 2 Absatz 2,
 2. die Anstellungsvoraussetzungen,
+
 3. die Stellenausschreibung,
 4. die Bezeichnung der Anstellungsbehörden,
-
 5. das Nähere zur Auflösung infolge von Reorganisation,
 6. das Nähere zumGeltungsbereich des Gehaltssystems und der beruflichen Vorsorge,
 7. die Zuordnung der Funktionen zu den Gehaltsklassen,
@@ -433,9 +435,9 @@ laufenden Amtsperiode aufgelöst werden.
 Art. 30
 ... [Aufgehoben am 25. 9. 2005]
 Art. 31
+
 Gemeindereglemente
 Gemeindereglemente sind innerhalb von fünf Jahren nach Inkrafttreten der Bestimmungen dieses
-
 Gesetzes anzupassen.
 Art. 32
 Änderung von Erlassen
@@ -705,3 +707,7 @@ versicherte Gehalt für die berufliche Vorsorge beibehalten. Der Kanton übernim
 zusätzlichen Arbeitnehmer- und Arbeitgeberbeiträge.
 29.11.2006 G
 BAG 07–54, in Kraft am 1. 8. 2007
+27.3.2007 G
+Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
+29.1.2008 G
+Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
