@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/127841/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/127847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -450,56 +450,57 @@ a
 
 du développement économique sous les aspects régional et structurel ainsi que de la promotion
 de l'économie et de la technologie;
-
-b
-
-du tourisme, à savoir du développement de l'infrastructure touristique et de la réglementation des
-métiers du tourisme;
+des relations économiques extérieures et de l’application des prescriptions de police économique
+ayant un rapport avec l’étranger; [Teneur du 14. 5. 2008]
 
 c
 
-de la surveillance du marché dans l'ensemble du droit régissant le commerce et l'industrie,
-notamment l'ouverture des magasins, les crédits à la consommation, les poids et mesures, la
-déclaration des prix et l'hôtellerie et la restauration;
+du tourisme, à savoir du développement de l'infrastructure touristique et de la réglementation des
+métiers du tourisme; [Anciennes lettres b à i]
 
 d
 
-du logement, à savoir de l'encouragement à la construction et l'accession à la propriété de
-logements ainsi que du maintien des locaux d'habitation;
+de la surveillance du marché dans l'ensemble du droit régissant le commerce et l'industrie,
+notamment l'ouverture des magasins, les crédits à la consommation, les poids et mesures, la
+déclaration des prix et l'hôtellerie et la restauration; [Anciennes lettres b à i]
 
 e
+
+du logement, à savoir de l'encouragement à la construction et l'accession à la propriété de
+logements ainsi que du maintien des locaux d'habitation; [Anciennes lettres b à i]
+
+f
 
 du marché du travail, à savoir de l'admission de travailleurs étrangers, de l'exécution des
 mesures d'accompagnement à la libre circulation des personnes, de l'autorisation du placement
 et de la location de services, de la lutte contre le travail au noir, de la surveillance des chambres
 de conciliation ainsi que de l'exécution de l'assurance-chômage fédérale et des mesures
-cantonales complémentaires; [Teneur du 22. 10. 2003]
-
-f
-
-de l'exécution des prescriptions sur la protection de l'air et la protection contre le rayonnement
-non ionisant, ainsi que des domaines de la protection contre le bruit et de la prévention des
-accidents majeurs dans les entreprises industrielles et artisanales;
+cantonales complémentaires; [Anciennes lettres b à i]
 
 g
 
-de la surveillance du travail, à savoir de l'exécution du droit du travail, de la sécurité et de la
-santé sur le lieu de travail, de la sécurité des installations et appareils techniques ainsi que du
-travail à domicile; [Teneur du 22. 10. 2003]
+de l'exécution des prescriptions sur la protection de l'air et la protection contre le rayonnement
+non ionisant, ainsi que des domaines de la protection contre le bruit et de la prévention des
+accidents majeurs dans les entreprises industrielles et artisanales; [Anciennes lettres b à i]
 
 h
 
-de la statistique et de l'observation des développements relevant de sa compétence; [Teneur du
-22. 10. 2003]
+de la surveillance du travail, à savoir de l'exécution du droit du travail, de la sécurité et de la
+santé sur le lieu de travail, de la sécurité des installations et appareils techniques ainsi que du
+travail à domicile; [Anciennes lettres b à i]
 
 i
 
+de la statistique et de l'observation des développements relevant de sa compétence; [Anciennes
+lettres b à i]
+
+k
+
 des activités ayant trait aux finances, à la comptabilité, au personnel, à l'informatique, au contrôle
-de gestion, ainsi que d'autres tâches interoffices relevant de sa compétence.
+de gestion, ainsi que d'autres tâches interoffices relevant de sa compétence. [Anciennes lettres b
+à i]
 
-2 Le secrétariat de la Société pour le développement de l'économie bernoise est rattaché
-
-administrativement à l'Office de l'économie bernoise.
+2 ... [Abrogé le 14. 5. 2008]
 3 L'Office de l'économie bernoise assure la gestion des offices régionaux de placement (ORP), du service
 
 de logistique des mesures de marché du travail (LMMT), de la Caisse cantonale de chômage et du Bureau
@@ -563,8 +564,8 @@ ROB 97–104; en vigueur dès le 1. 1. 1998
 ROB 00–10 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat; en vigueur dès le 1. 3. 2000
 20.9.2000 O
 ROB 00–85; en vigueur dès le 1. 12. 2000
-21.2.2001 O
 
+21.2.2001 O
 ROB 01–25; en vigueur dès le 1. 5. 2001
 II.
 Disposition transitoire
@@ -581,3 +582,6 @@ publiques dans les domaines de compétence de la Direction de l'économie publiq
 ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
 8.11.2006 O
 ROB 07–8; en vigueur dès le 1. 2. 2007
+14.5.2008 O
+ROB 08–60 (II.); O sur l’organisation et les tâches de la Direction de la police et des affaires militaires (O
+d’organisation POM, OO POM); en vigueur dès le 1. 8. 2008
