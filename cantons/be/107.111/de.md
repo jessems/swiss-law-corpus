@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information der Bevölkerung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/129675/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/129679/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -226,9 +226,9 @@ Information durch die Direktionen
 1 Für Informationen über die Verwaltungstätigkeit einer Direktion ist die Direktorin oder der Direktor
 
 zuständig. Sie oder er kann diese Zuständigkeit übertragen.
-2 Informiert eine Direktion von Amtes wegen, so ist über das Amt für Information [Fassung vom 18. 10.
+2 Informiert eine Direktion von Amtes wegen, so ist über das Amt für Kommunikation [Fassung vom 2. 7.
 
-1995] eine mediengerechte Verbreitung sicherzustellen.
+2008] eine mediengerechte Verbreitung sicherzustellen.
 3 Die Kommissionen des Regierungsrates informieren durch die fachlich zuständige Direktion.
 
 Art. 20
@@ -236,7 +236,7 @@ Information durch die Regierungsstatthalterämter
 1 Die Regierungsstatthalterinnen und Regierungsstatthalter sind für die Information über ihre
 
 Verwaltungstätigkeit zuständig.
-2 Sie sprechen sich nach Möglichkeit vorgängig mit dem Amt für Information [Fassung vom 18. 10. 1995]
+2 Sie sprechen sich nach Möglichkeit vorgängig mit dem Amt für Kommunikation [Fassung vom 2. 7. 2008]
 
 ab.
 2.2 Berichte und Gutachten
@@ -283,9 +283,9 @@ den Erfordernissen zur Bewältigung der Katastrophen und Notlagen. [Fassung vom 
 3 Sind Behörden der Bezirks- und Gemeindeebene nicht in der Lage, das Informationswesen mit eigenen
 
 Mitteln sicherzustellen, ziehen sie geeignete Fachleute bei.
-4 Das Amt für Information kann zur fachlichen Unterstützung und Beratung der Führungsorgane ein Team
+4 Das Amt für Kommunikation [Fassung vom 2. 7. 2008] kann zur fachlichen Unterstützung und Beratung
 
-von geeigneten Fachleuten zusammenstellen.
+der Führungsorgane ein Team von geeigneten Fachleuten zusammenstellen.
 Art. 23c [Eingefügt am 16. 12. 1998]
 Informationsmittel
 1 Die Information erfolgt grundsätzlich über die Medien.
@@ -326,8 +326,8 @@ Art. 23e [Eingefügt am 16. 12. 1998]
 Schulung
 1 Das Amt für Bevölkerungsschutz, Sport und Militär [Fassung vom 27. 10. 2004] führt unter fachlicher
 
-Leitung des Amtes für Information periodisch Kurse zur Schulung der Informationsfachleute aller Stufen
-durch. [Fassung vom 19. 1. 2000]
+Leitung des Amts für Kommunikation [Fassung vom 2. 7. 2008] periodisch Kurse zur Schulung der
+Informationsfachleute aller Stufen durch. [Fassung vom 19. 1. 2000]
 2 Die Angehörigen der Bezirksführungsorgane können zu diesen Kursen aufgeboten werden.
 
 Art. 23f [Eingefügt am 16. 12. 1998]
@@ -335,18 +335,19 @@ Informationskonzepte
 1 Die Führungsorgane aller Stufen erstellen Konzepte für die Informationsvermittlung. Diese regeln in
 
 einfacher Form insbesondere die Zuständigkeiten und Abläufe.
-2 Das Amt für Information stellt ein Musterinformationskonzept zur Verfügung.
+2 Das Amt für Kommunikation [Fassung vom 2. 7. 2008] stellt ein Musterinformationskonzept zur
 
+Verfügung.
 3. Akkreditierung von Medienschaffenden
 Art. 24
-Zuständigkeit
 
-Zuständig für die Akkreditierung und für den Entzug der Akkreditierung ist das Amt für Information
-[Fassung vom 18. 10. 1995] .
+Zuständigkeit
+Zuständig für die Akkreditierung und für den Entzug der Akkreditierung ist das Amt für Kommunikation
+[Fassung vom 2. 7. 2008] .
 
 Art. 25
 Gesuch
-1 Akkreditierungsgesuche sind schriftlich beim Amt für Information [Fassung vom 18. 10. 1995]
+1 Akkreditierungsgesuche sind schriftlich beim Amt für Kommunikation [Fassung vom 2. 7. 2008]
 
 einzureichen.
 2 Die gesuchstellende Person muss nachweisen, dass sie sich als Medienschaffende oder
@@ -357,7 +358,7 @@ arbeitet.
 Art. 26
 Rechte der Akkreditierten
 a Ausweis
-Das Amt für Information [Fassung vom 18. 10. 1995] stellt den akkreditierten Medienschaffenden eine
+Das Amt für Kommunikation [Fassung vom 2. 7. 2008] stellt den akkreditierten Medienschaffenden eine
 Ausweiskarte aus.
 Art. 27
 b Dienstleistungen, Zutritt
@@ -373,7 +374,7 @@ b
 Sie erhalten unentgeltlich alle Dokumente, die den Medien von den Behörden und von der
 kantonalen Verwaltung zur Verfügung gestellt werden, namentlich den Staatskalender, den
 Verwaltungsbericht, die Unterlagen für die Sessionen des Grossen Rates und die
-Veröffentlichungen des Amtes für Information [Fassung vom 18. 10. 1995] .
+Veröffentlichungen des Amtes für Kommunikation [Fassung vom 2. 7. 2008] .
 
 c
 
@@ -395,7 +396,7 @@ Sie haben vorrangigen Zutritt zu allen Kommissionssitzungen im Sinne der Artikel
 Tonaufnahmen oder Bild- und Tonübertragungen machen, Zutritt zum Ratssaal.
 Art. 28
 Entzug der Akkreditierung
-1 Das Amt für Information [Fassung vom 18. 10. 1995] kann die Akkreditierung entziehen,
+1 Das Amt für Kommunikation [Fassung vom 2. 7. 2008] kann die Akkreditierung entziehen,
 
 a
 
@@ -416,8 +417,8 @@ Art. 29
 Nicht akkreditierte Medienschaffende
 Nicht akkreditierte Medienschaffende erhalten die gewünschten Dokumente auf Anfrage.
 4. Gemeindeversammlungen
-Art. 30
 
+Art. 30
 1 Wer Bild- und Tonaufnahmen oder -übertragungen von Gemeindeversammlungen machen will, hat dies
 
 der Versammlungsleitung bis zum Beginn der Versammlung anzumelden.
@@ -471,9 +472,9 @@ Folgende Erlasse werden geändert:
 1. Verordnung vom 10. Dezember 1980 über das Stimmregister [BSG 141.113]:
 2. Gemeindeverordnung vom 30. November 1977 (GV) [Aufgehoben durch Gemeindeverordnung
 vom 16.12.1998; BSG 170.111]:
+
 3. Verordnung vom 3. Juli 1991 über den Finanzhaushalt der Gemeinden (VFHG) [Aufgehoben
 durch Gemeindeverordnung vom 16.12.1998; BSG 170.111]:
-
 4. Verordnung vom 2. April 1946 über die kirchlichen Stimmregister und das Verfahren bei
 kirchlichen Wahlen und Abstimmungen [Aufgehoben, jetzt V vom 31. 5. 2006 über die
 Pfarrwahlen, BSG 410.131]:
@@ -504,4 +505,6 @@ BAG 99–5, in Kraft am 1. 3. 1999
 19.1.2000 V
 BAG 00–15, in Kraft am 1. 1. 2001
 27.10.2004 V
-Verordnung über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
+über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
+2.7.2008 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
