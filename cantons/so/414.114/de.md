@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.114"
 title: "Verordnung über die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/79772/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/79774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.114
 Verordnung über die Maturitätsschulen
 des Kantons Solothurn
-RRB vom 30. Juni 1997 (Stand 1. August 2006)
+RRB vom 30. Juni 1997 (Stand 1. August 2008)
 
 Der Regierungsrat des Kantons Solothurn
 in Ausführung der Verordnung über die Anerkennung von gymnasialen
@@ -41,10 +41,10 @@ Ziel
 Die Maturitätsschulen bieten Ausbildungsgänge an, die der MaturitätsAnerkennungsverordnung vom 15. Februar 1995 entsprechen und zu eidgenössisch anerkannten Maturitätsausweisen führen.
 
 II. Fächerangebot
-§. 3. Maturitätsfächer
-Die Schülerinnen und Schüler besuchen als Maturitätsfächer sieben
-Grundlagenfächer sowie nach ihrer Wahl ein Schwerpunktfach und zwei
-Ergänzungsfächer aus dem Angebot gemäss §§ 4 bis 6.
+6
+
+§ 3. ) Maturitätsfächer
+Die Schülerinnen und Schüler besuchen als Maturitätsfächer die Grundlagenfächer sowie nach ihrer Wahl ein Schwerpunktfach und zwei Ergänzungsfächer und verfassen eine Maturaarbeit.
 ________________
 1
 
@@ -55,6 +55,8 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
@@ -64,22 +66,25 @@ BGS 414.115.
 BGS 413.111.
 bis
 § 1 eingefügt am 25. April 2006.
+§ 3 Fassung vom 6. Mai 2008.
 
 1
 
 414.114
 §. 4. Grundlagenfächer
 1
-Obligatorische Grundlagenfächer für alle Schülerinnen und Schüler sind:
+Obligatorische Grundlagenfächer für alle Schüler und Schülerinnen sind:
 a) Deutsch;
-1
-b) Französisch oder Italienisch; )
-2
-c) Italienisch oder Französisch oder Englisch oder Latein; )
+b) Französisch oder Italienisch;
+c) Italienisch oder Französisch oder Englisch oder Latein;
 d) Mathematik;
-e) Naturwissenschaften (Biologie und Chemie und Physik);
-f) Geistes- und Sozialwissenschaften (Geschichte/Staatskunde und Geographie sowie Einführung in Wirtschaft und Recht);
-g) Bildnerisches Gestalten und/oder Musik.
+e) Biologie;
+f) Chemie;
+g) Physik;
+h) Geschichte/Staatskunde;
+i) Geografie;
+1
+j) Bildnerisches Gestalten und/oder Musik. )
 2
 Wer als zweite Landessprache Italienisch wählt, muss als dritte Sprache
 Französisch belegen.
@@ -100,40 +105,37 @@ i) Musik.
 Als Ergänzungsfächer im 12. Schuljahr werden angeboten:
 a) Physik;
 b) Chemie;
-c) Biologie,
+c) Biologie;
 d) Anwendungen der Mathematik;
 e) Geschichte;
-f) Geographie;
+f) Geografie;
 g) Philosophie;
-h) Religionslehre.
+h) Religionslehre;
 i) Wirtschaft und Recht;
-k) Pädagogik/Psychologie;
-l) Bildnerisches Gestalten;
-m) Musik;
-n) Sport;
-o) Literatur moderner Fremdsprachen (kantonales Ergänzungsfach).
+j) Pädagogik/Psychologie;
+k) Bildnerisches Gestalten;
+l) Musik;
+m) Sport;
 ________________
 1
 
 )
-)
 
 2
 
-2
-
-§ 4 Absatz 1 litera b Fassung vom 11. April 2000.
-§ 4 Absatz 1 litera c Fassung vom 11. April 2000.
+§ 4 Absatz 1 Fassung vom 6. Mai 2008.
 
 414.114
+n) Literatur moderner Fremdsprachen (kantonales Ergänzungsfach);
+1
+o) Informatik. )
 2
-
-Die Ergänzungsfächer werden an den Schulen profilübergreifend ange1
+Die Ergänzungsfächer werden an den Schulen profilübergreifend ange2
 boten. Die Koordination obliegt der Schulleitung. )
 3
-Ergänzungsfächer, die nur von wenigen Schülerinnen und Schülern belegt
-werden, müssen nicht an beiden Standorten geführt werden. Die Mittel2
-schulkonferenz bestimmt den Schulort. )
+Über die Durchführung von Ergänzungsfächern, die nur von wenigen
+3
+Schülerinnen und Schülern belegt werden, entscheidet die Schulleitung. )
 § 7.
 
 Einschränkende Bestimmungen bei der Wahl des
@@ -143,21 +145,25 @@ Die Wahl eines Faches als Schwerpunktfach schliesst aus:
 a) die Wahl des Faches als Grundlagenfach;
 b) die Wahl des Faches als Ergänzungsfach.
 2
-Die Wahl von Musik oder von Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik, von Bildnerischem Gestalten oder von
-Sport als Ergänzungsfach aus.
+Die Wahl von Musik oder Bildnerischem Gestalten als Schwerpunktfach
+schliesst die Wahl von Musik, von Bildnerischem Gestalten oder von Sport
+4
+als für die Maturität zählendes Ergänzungsfach aus. )
 3
-3
+5
 ... )
 § 8.
 Weitere ordentliche Fächer
 Weitere ordentliche Fächer sind:
 a) Religion oder Ethik als Wahlpflichtfach;
-4
+6
 b) ... )
 c) Informatik;
 d) Sport.
+7
+e) Einführung in Wirtschaft und Recht. )
 2
-5
+8
 ... )
 1
 
@@ -171,17 +177,14 @@ einzelnen Fach zugeordnet werden.
 Zur Förderung des interdisziplinären Lernens können Lektionen verschiedener Fächer zusammengefasst und für Blockunterricht verwendet werden.
 1
 
-6
+9
 
 § 10. ) Freikurse
 Die Schulen legen im Rahmen des vorgegebenen Kostendaches die Freikursangebote fest. Für die Bestimmung des profilübergreifenden Angebotes ist die Schulleitung zuständig.
-§ 11. Sonderveranstaltungen
-Sonderveranstaltungen, wie Studientage, Studienwochen, Spezialwochen,
-Projektwochen, Wirtschafts- und Sozialpraktika, Klassenaustausche, Kontakte zu ausländischen Schulen, ergänzen das durch die Stundentafel
 ________________
 1
 
-)
+9
 )
 )
 4
@@ -190,19 +193,31 @@ ________________
 )
 6
 )
+7
+)
+8
+)
+9
+)
 2
 3
 
+§ 6 Absatz 1 Fassung vom 6. Mai 2008.
 § 6 Absatz 2 Fassung vom 10. Dezember 2001.
-§ 6 Absatz 3 Fassung vom 10. Dezember 2001.
+§ 6 Absatz 3 Fassung vom 6. Mai 2008.
+§ 7 Absatz 2 Fassung vom 6. Mai 2008.
 § 7 Absatz 3 aufgehoben am 11. April 2000.
 § 8 Absatz 1 litera b aufgehoben am 11. April 2000.
+§ 8 Absatz 1 Buchstabe e angefügt am 6. Mai 2008.
 § 8 Absatz 2 aufgehoben am 11. April 2000.
 § 10 Fassung vom 10. Dezember 2001.
 
 3
 
 414.114
+§ 11. Sonderveranstaltungen
+Sonderveranstaltungen, wie Studientage, Studienwochen, Spezialwochen,
+Projektwochen, Wirtschafts- und Sozialpraktika, Klassenaustausche, Kontakte zu ausländischen Schulen, ergänzen das durch die Stundentafel
 definierte Angebot. Die Sonderveranstaltungen werden im Rahmen der
 verfügbaren Kredite schulintern geregelt.
 § 12. Maturaarbeit
@@ -225,12 +240,9 @@ Der Regierungsrat erlässt eine Rahmenstundentafel und die Profilstundentafeln.
 Der Regierungsrat erlässt die Bildungsziele nach den Vorgaben des Rahmenlehrplans der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren. Die Formulierung der Lernziele und Inhalte für die einzelnen
 Stufen bleibt den Schulen überlassen.
 2
-Die Koordinationskommission Bildung sorgt dafür, dass die Lehrpläne der
-vorbereitenden Schulen der Sekundarstufe I und der Maturitätsschulen
-aufeinander abgestimmt werden, damit ein reibungsloser Übertritt ge2
-währleistet ist. )
+2
+... )
 § 15. Besoldungswirksame Lektionen
-1
 Für den vierjährigen Maturitätslehrgang stehen den Schulen pro Klasse
 im Durchschnitt höchstens 156 Jahreswochenstunden für den ordentlichen
 Unterricht und für die Freifächer (ohne Instrumentalunterricht und Kunst3
@@ -240,6 +252,7 @@ Bei Klassen mit verschiedenen Schwerpunktfächern kann die Zahl der
 besoldungswirksamen Lektionen um höchstens drei Jahreswochenstunden
 4
 pro Jahr erhöht werden. )
+1
 
 ________________
 1
@@ -255,7 +268,7 @@ ________________
 4
 
 § 12 Absatz 2 Fassung vom 10. Dezember 2001.
-§ 14 Absatz 2 Fassung vom 10. Dezember 2001.
+§ 14 Absatz 2 aufgehoben am 6. Mai 2008.
 § 15 Absatz 1 Fassung vom 11. April 2000.
 § 15 Absatz 2 Fassung vom 11. April 2000.
 
@@ -342,4 +355,5 @@ ________________
 Inkrafttreten der Änderungen vom
 - 11. April 2000 am 1. August 2000;
 - 10. Dezember 2001 am 1. August 2002;
-- 25. April 2006 am 1. August 2006.
+- 25. April 2006 am 1. August 2006;
+- 6. Mai 2008 am 1. August 2008.
