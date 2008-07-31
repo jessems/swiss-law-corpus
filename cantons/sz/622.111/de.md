@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.111"
 title: "Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/85222/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/85223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17285"
 format: "pdf-layout"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Departement
+###### § 1[^3] Departement
 
-Das Erziehungsdepartement ist das zuständige Departement und übt die Aufsicht über die Berufsfachschulen aus.
+Das Bildungsdepartement ist das zuständige Departement und übt die Aufsicht über die Berufsfachschulen aus.
 
 ###### § 2 Amt für Berufsbildung
 
@@ -48,7 +48,7 @@ Das Erziehungsdepartement ist das zuständige Departement und übt die Aufsicht 
 
 # II. Berufs-, Studien- und Laufbahnberatung
 
-# 4 §
+###### § 4 Aufgaben
 
 Die Berufs-, Studien- und Laufbahnberatung beinhaltet:
 
@@ -86,13 +86,15 @@ Das erweiterte Angebot umfasst Leistungen im Bereich der Berufs- und Studienwahl
 
 # 1. Vorbereitung auf die berufliche Grundbildung
 
-###### § 8 Brückenangebote
+###### § 8[^4] Brückenangebote
 
 <sup>1</sup> Die Angebote zur Vorbereitung auf die berufliche Grundbildung werden an den Berufsfachschulen geführt. Sie dauern höchstens ein Jahr. Es besteht kein Anspruch auf Aufnahme in ein Brückenangebot.
 
-<sup>2</sup> Das Amt für Berufsbildung entscheidet über die Aufnahme. Es kann ausnahmsweise, insbesondere zur Integration fremdsprachiger Lernender, den Besuch eines zweiten Brückenangebots bewilligen.
+<sup>2</sup> Die Schulleitungen der Berufsfachschulen entscheiden über die Aufnahme in ein kantonales Brückenangebot.
 
-<sup>3</sup> Der Regierungsrat erlässt über die Brückenangebote ein Reglement.
+<sup>3</sup> Das Amt für Berufsbildung entscheidet über die Zuweisung an ausserkantonale Anbieter von Brückenangeboten. Es kann ausnahmsweise, insbesondere zur Integration fremdsprachiger Lernender, den Besuch eines zweiten Brückenangebots bewilligen.
+
+<sup>4</sup> Der Regierungsrat erlässt über die Brückenangebote ein Reglement.
 
 # 2. Betrieblich organisierte Grundbildung
 
@@ -172,11 +174,11 @@ Für die Führung einer Lehrwerkstätte muss ein ausgewiesener Bedarf vorliegen.
 
 # 1. Organisation
 
-###### § 19 Kommission für Berufsfachschulen
+###### § 19[^5] Kommission für Berufsfachschulen
 
 <sup>1</sup> Die Kommission für Berufsfachschulen setzt sich zusammen aus:
 
-- a) der Vorsteherin oder dem Vorsteher des Erziehungsdepartements;
+- a) der Vorsteherin oder dem Vorsteher des Bildungsdepartements;
 - b) der Vorsteherin oder dem Vorsteher des Amtes für Berufsbildung;
 - c) der Rektorin oder dem Rektor jeder kantonalen Berufsfachschule;
 - d) je kantonaler Berufsfachschule einer Lehrbetriebsvertreterin oder einem Lehrbetriebsvertreter aus einem Beruf, der an dieser unterrichtet wird;
@@ -468,19 +470,22 @@ Die Rektorinnen oder Rektoren sowie die Lehrbetriebsvertretungen der kaufmännis
 
 Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben:
 
-- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^3]
-- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^4]
-- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^5]
+- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^6]
+- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^7]
+- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^8]
 
 ###### § 52 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^6]
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^9]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-93.
+[^1]: GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a) und vom 17. Juni 2008 (GS 22-22y).
 [^2]: GS 21-66.
-[^3]: GS 17-471.
-[^4]: GS 15-793.
-[^5]: GS 20-332.
-[^6]: Abl 2006 1942.
+[^3]: Fassung vom 17. Juni 2008.
+[^4]: Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu Abs. 4.
+[^5]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
+[^6]: GS 17-471.
+[^7]: GS 15-793.
+[^8]: GS 20-332.
+[^9]: Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339) und vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160) in Kraft getreten.
