@@ -4,15 +4,15 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/535"
 title: "Ordinanza del 12 dicembre 2005 sul personale scientifico del Politecnico federale di Zurigo"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20060101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 172.220.113.11
 Ordinanza
 sul personale scientifico del Politecnico federale di Zurigo
-del 12 dicembre 2005 (Stato 29 agosto 2006)
+del 12 dicembre 2005 (Stato 1° agosto 2008)
 
 La direzione del Politecnico federale di Zurigo,
 visto l’articolo 3 capoverso 1 dell’ordinanza del 15 marzo 20011 sul personale
@@ -184,23 +184,23 @@ razione, di organizzazione e di realizzazione di progetti di ricerca che rientra
 nell’ambito di responsabilità del loro superiore gerarchico. Inoltre svolgono compiti
 amministrativi e infrastrutturali e godono di reputazione accademica sul piano
 nazionale e internazionale.
+5 Per quanto legalmente possibile e in conformità alla politica di libero accesso del
+
+PF di Zurigo, il personale scientifico deposita le sue pubblicazioni scientifiche sul
+server dei documenti interno (autoarchiviazione).3
 Art. 10
 
 Attività scientifica autonoma e perfezionamento
-
-(art. 15 cpv. 1 legge del 4 ott. 19913 sui PF)
+(art. 15 cpv. 1 legge del 4 ott. 19914 sui PF)
 
 1 Gli assistenti di cui all’articolo 5 capoversi 2 a 4 possono svolgere lavori di dotto-
 
 rato o di abilitazione, collaborare a progetti scientifici e partecipare a corsi di perfezionamento universitario.
-2 Concordano con il proprio superiore l’attività scientifica autonoma e il perfezio-
-
-namento.
-3 Per gli assistenti la partecipazione ai corsi di bachelor e master presso entrambi i
-
-PF è gratuita.
 3
+4
 
+Introdotto dal n. I dell’O della direzione del PFZ del 1° lug. 2008, in vigore dal
+1° ago. 2008 (RU 2008 4297).
 RS 414.110
 
 3
@@ -208,6 +208,13 @@ RS 414.110
 172.220.113.11
 
 Personale federale
+
+2 Concordano con il proprio superiore l’attività scientifica autonoma e il perfezio-
+
+namento.
+3 Per gli assistenti la partecipazione ai corsi di bachelor e master presso entrambi i
+
+PF è gratuita.
 
 Sezione 3: Collaboratori scientifici assunti a tempo determinato
 Art. 11
@@ -256,6 +263,9 @@ Art. 13
 Stipendio
 
 Lo stipendio è determinato nel modo seguente:
+
+4
+
 a.
 
 assistenti scientifici I: aliquote fisse dal 1o al 3o anno (Allegato B);
@@ -269,7 +279,11 @@ c.
 collaboratori scientifici I: stipendio iniziale individuale commisurato
 all’esperienza utile ai sensi dell’articolo 27 OPers PF e adeguato annualmente in base alla valutazione delle prestazioni.
 
+Personale scientifico del PFZ
+
 Art. 14
+
+172.220.113.11
 
 Limitazione nel tempo e tramutazione in un impiego
 a tempo indeterminato
@@ -281,13 +295,6 @@ d’interruzione di almeno tre anni.
 2 La durata massima dell’impiego può essere superata durante la fase di preparazio-
 
 ne al pensionamento dei professori preposti. La direzione disciplina i dettagli.
-
-4
-
-Personale scientifico del PFZ
-
-172.220.113.11
-
 3 Soltanto la direzione può, su richiesta della relativa direzione del dipartimento,
 
 tramutare un impiego a tempo determinato in un impiego a tempo indeterminato
@@ -346,25 +353,24 @@ tecnico.
 di ricerca.
 3 La classificazione della funzione di senior scientist II compete alla direzione.
 
+5
+
+172.220.113.11
 Art. 18
+
+Personale federale
 
 Stipendio
 
 Per la determinazione e l’evoluzione dello stipendio si applicano gli articoli 26 a 28
 OPers PF.
 
-5
-
-172.220.113.11
-
-Personale federale
-
 Sezione 5: Disposizioni finali
 Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 4 dicembre 20014 sul personale scientifico del Politecnico federale
+L’ordinanza del 4 dicembre 20015 sul personale scientifico del Politecnico federale
 di Zurigo è abrogata.
 Art. 20
 
@@ -372,7 +378,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o gennaio 2006.
 
-4
+5
 
 6
 
@@ -390,8 +396,8 @@ superiore
 
 7
 
-5
 6
+7
 
 Assistente scientifico
 Collaboratore scientifico e collaboratore
@@ -420,9 +426,9 @@ Assistente
 Denominazione della funzione PF
 di Zurigo
 
-Griglia delle funzioni del settore dei PF6
+Griglia delle funzioni del settore dei PF7
 
-Ordinanza PFZ-PFL5
+Ordinanza PFZ-PFL6
 
 Denominazioni delle funzioni
 
