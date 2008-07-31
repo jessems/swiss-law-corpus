@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Ordonnance du 15 octobre 2003 sur la guerre électronique (OGE)"
 short: "OCGE"
 lang: "fr"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20071001-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la guerre électronique1
 510.292
 
 (OGE)2
-du 15 octobre 2003 (Etat le 1er octobre 2007)
+du 15 octobre 2003 (Etat le 1er août 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 99, al. 3, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -92,9 +92,21 @@ sur mandat de personnes autorisées.
 2 Les mandats d’exploration radio servent exclusivement à obtenir des informations
 
 pertinentes pour la politique de sécurité.
-3 Le chef du DDPS désigne les mandants autorisés dans le cadre de l’exploration
+3 Les services suivants sont habilités à commander une exploration radio dans le
 
-radio permanente. Les bases juridiques doivent être suffisantes.
+cadre de leur mandat légal:
+a.
+
+le Service de renseignement stratégique;
+
+b.
+
+le Service d’analyse et de prévention;
+
+c.
+
+le Service de renseignements militaire.6
+
 Art. 3
 
 Collaboration
@@ -113,6 +125,11 @@ Art. 4
 Tâches
 
 L’exploration radio permanente permet:
+
+6
+
+2
+
 a.
 
 la recherche, et la transmission au mandant, d’informations par la saisie, le
@@ -135,7 +152,14 @@ e.
 
 des études de faisabilité de nouveaux mandats d’exploration radio.
 
-Art. 56
+Nouvelle teneur selon le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3217).
+
+Guerre électronique
+
+Art. 57
+
+510.292
 
 Limitations et produits dérivés
 
@@ -143,18 +167,6 @@ Limitations et produits dérivés
 
 tion radio à l’étranger. Des personnes sises en Suisse ne peuvent faire l’objet de
 missions d’exploration radio.
-
-6
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 11 août 2006, en vigueur depuis le
-1er oct. 2006 (RO 2006 3719).
-
-Guerre électronique
-
-510.292
-
 2 La GE efface les informations relatives à des personnes sises en Suisse et acquises
 non intentionnellement par le biais de communications avec ces personnes. Elle peut
 toutefois transmettre de tels produits dérivés pour autant que les informations servent à l’accomplissement de la mission. Avant de les transmettre, elle les rend
@@ -174,7 +186,7 @@ que pendant la durée de validité du mandat.
 2 Les données de liaison issues de l’activité d’exploration radio et servant à identifier
 
 des objets d’exploration radio peuvent au besoin être conservées auprès de la GE.
-3 La GE informe le Préposé fédéral à la protection des données et à la transparence7
+3 La GE informe le Préposé fédéral à la protection des données et à la transparence8
 
 de l’existence de fichiers. Les bases techniques qui ne sont plus nécessaires en
 permanence et les données techniques, y compris les données de liaison, sont mises
@@ -196,24 +208,28 @@ Tâches
 
 transmission au mandant, d’informations par la saisie, le compactage, le tri et le
 traitement de rayonnements électromagnétiques émanant de systèmes de télécommunication en Suisse et à l’étranger.
-2 L’exploration radio s’accompagne de l’acquisition des bases techniques nécessai-
-
-res, et des mesures et essais requis.
-3 Le chef de l’armée fixe les compétences en matière de formation à la guerre élec-
-
-tronique.
 
 7
+8
 
+Nouvelle teneur selon le ch. I de l’O du 11 août 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3719).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 3
 
 510.292
-Art. 8
 
 Organisation et administration
+
+2 L’exploration radio s’accompagne de l’acquisition des bases techniques nécessai-
+
+res, et des mesures et essais requis.
+3 Le chef de l’armée fixe les compétences en matière de formation à la guerre élec-
+
+tronique.
+Art. 8
 
 Exploration radio et promotion de la paix
 
@@ -258,22 +274,24 @@ Art. 11
 fédéral de la communication peut, à des fins de planification et de
 contrôle du spectre des fréquences (dans le cadre de la surveillance de l’utilisation
 des fréquences), proposer au DDPS d’engager des moyens d’exploration radio en
-vertu de l’art. 26 de la loi du 30 avril 1997 sur les télécommunications8.
+vertu de l’art. 26 de la loi du 30 avril 1997 sur les télécommunications9.
 
 2 La GE peut, dans la limite de ses possibilités techniques et de ses ressources en
 
 personnel, donner suite à des demandes de soutien technique déposées par d’autres
 autorités de la Confédération et des cantons. La surveillance des fréquences s’opère
-en accord avec l’Office fédéral de la communication pour autant que des fréquences
-civiles soient concernées. Les engagements et l’utilisation des résultats de l’exploration radio obéissent aux bases juridiques des mandants.
-
-8
+9
 
 4
 
 RS 784.10
 
 Guerre électronique
+
+510.292
+
+en accord avec l’Office fédéral de la communication pour autant que des fréquences
+civiles soient concernées. Les engagements et l’utilisation des résultats de l’exploration radio obéissent aux bases juridiques des mandants.
 
 Section 5
 
@@ -283,8 +301,6 @@ Art. 12
 
 Classification et transmission des résultats issus
 de l’exploration radio
-
-510.292
 
 1 La GE classifie les résultats issus de l’exploration radio pour protéger les procé-
 
@@ -335,6 +351,12 @@ c.
 
 le recueil des résultats de l’exploration radio, leur transmission et leur traitement auprès du mandant.
 
+5
+
+510.292
+
+Organisation et administration
+
 3 Sur la base du contrôle, elle peut:
 
 a.
@@ -347,15 +369,9 @@ demander au département du mandant de suspendre des mandats d’exploration rad
 proportionnalité, et émettre des recommandations concernant le traitement
 complémentaire ou l’effacement des résultats obtenus.
 
-5
-
-510.292
-
-Organisation et administration
-
 4 Elle soumet un rapport annuel aux chefs du DDPS et du DFJP. Le chef du DDPS
 
-informe le Conseil fédéral.9
+informe le Conseil fédéral.10
 5 Elle garantit la protection des informations reçues conformément aux règles en
 
 vigueur pour les mandants et la GE.
@@ -397,29 +413,26 @@ représenté majoritairement et n’occupe pas la présidence.
 
 des instructions. Avant d’entrer en fonction, ils doivent se soumettre à un contrôle de
 sécurité élargi avec audition, conformément à l’ordonnance du 19 décembre 2001
-sur les contrôles de sécurité relatifs aux personnes (OCSP)10.
-3 Après consultation des départements compétents, le chef du DDPS propose au
-
-Conseil fédéral de nommer des membres de l’administration fédérale à l’ACI. Le
-Conseil fédéral les nomme pour quatre ans.11
-
-9
+sur les contrôles de sécurité relatifs aux personnes (OCSP)11.
 10
 11
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du 29 août 2007, en vigueur depuis le 1er oct. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 août 2007, en vigueur depuis le 1er oct. 2007
 (RO 2007 4309).
 RS 120.4
-Nouvelle teneur selon le ch. I de l'O du 29 août 2007, en vigueur depuis le 1er oct. 2007
-(RO 2007 4309).
 
 Guerre électronique
 
-Section 7
-
 510.292
+
+3 Après consultation des départements compétents, le chef du DDPS propose au
+
+Conseil fédéral de nommer des membres de l’administration fédérale à l’ACI. Le
+Conseil fédéral les nomme pour quatre ans.12
+
+Section 7
 
 Coûts
 
@@ -436,9 +449,9 @@ Art. 20
 Modification du droit en vigueur
 
 L’ordonnance du 27 juin 2001 sur les mesures visant au maintien
-de la sûreté intérieure (OMSI)12 est modifiée comme suit:
+de la sûreté intérieure (OMSI)13 est modifiée comme suit:
 Art. 9a
-...
+…
 Art. 21
 
 Entrée en vigueur
@@ -446,7 +459,10 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er novembre 2003.
 
 12
+13
 
+Nouvelle teneur selon le ch. I de l’O du 29 août 2007, en vigueur depuis le 1er oct. 2007
+(RO 2007 4309).
 RS 120.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 7
