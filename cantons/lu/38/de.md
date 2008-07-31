@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "38"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54227/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/54229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10193"
 format: "pdf"
 ---
@@ -442,7 +442,7 @@ Aufsicht
 
 1 Der Regierungsrat wählt als kantonale Aufsichtsstelle einen Beauftragten für den Datenschutz. Die Wahl
 
-bedarf der Genehmigung durch den Grossen Rat. 12
+bedarf der Genehmigung durch den Kantonsrat 11a . 12
 
 2 Der Beauftragte ist fachlich selbständig und unabhängig; administrativ ist er der Staatskanzlei zugeordnet.
 12
@@ -488,7 +488,7 @@ j.
 arbeitet mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen, 13
 
 k. erstattet dem Regierungsrat jährlich Bericht über seine Tätigkeit und stellt gleichzeitig der Aufsichts- und
-Kontrollkommission des Grossen Rates eine Kopie zu; der Bericht wird öffentlich zugänglich gemacht 13 .
+Kontrollkommission des Kantonsrates eine Kopie zu; der Bericht wird öffentlich zugänglich gemacht 13 .
 
 2 Er führt für den Kanton das Register über die Datensammlungen.
 
@@ -571,6 +571,8 @@ Der Staatsschreiber: Viktor Baumeler
 9 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 10 SRL Nr. 40
 11 Eingefügt durch Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
+11a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 22 und 23 die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
 12 Fassung gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309).
 13 Gemäss Änderung vom 18. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 309), wurde der Unterabsatz h neu gefasst und die
 Unterabsätze i–k wurden eingefügt.
