@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)"
 short: "StG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.10
 
 (StG)
-vom 27. Juni 1973 (Stand am 1. Januar 2008)
+vom 27. Juni 1973 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 41bis Absätze 1 Buchstabe a, 2 und 3 der Bundesverfassung1,2
@@ -107,7 +107,7 @@ in Kraft seit 1. Jan. 2007 (SR 951.31).
 SR 951.31
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984 (AS 1985 1963; BBl 1981 III 737).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -225,7 +225,7 @@ Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
 Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
 seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 –
 –
@@ -239,7 +239,7 @@ am Reingewinn oder am Liquidationsergebnis;
 Partizipationsscheinen inländischer Gesellschaften, Genossenschaften
 oder gewerblicher Unternehmen des öffentlichen Rechts;23
 
-...24
+…24
 
 2 Der Begründung von Beteiligungsrechten im Sinne von Absatz 1 Buchstabe a sind
 
@@ -254,7 +254,7 @@ b.25 der Handwechsel der Mehrheit der Aktien, Stammanteilen oder Genossenschafts
 wirtschaftlich liquidiert oder in liquide Form gebracht worden ist;
 c.
 
-...26
+…26
 
 Art. 5a27
 
@@ -354,7 +354,7 @@ diesen Leistungen die Abgabe entrichtet hat;
 
 e.
 
-...32
+…32
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497).
 Fassung gemäss Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
@@ -366,7 +366,7 @@ SR 742.31
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
 BBl 1991 IV 497 521).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -433,7 +433,7 @@ abis.41 bei Beteiligungsrechten, die im Verfahren der bedingten Kapitalerhöhung
 begründet werden: im Zeitpunkt ihrer Ausgabe;
 b.
 
-...42
+…42
 
 c.
 
@@ -448,7 +448,7 @@ e.
 bei Zuschüssen und bei einem Handwechsel der Mehrheit von Beteiligungsrechten: im Zeitpunkt des Zuschusses oder des Handwechsels;
 
 f.43 bei Obligationen und Geldmarktpapieren: im Zeitpunkt ihrer Ausgabe.
-2 ...44
+2 …44
 
 III. Abgabesätze und Berechnungsgrundlage
 Art. 8
@@ -472,7 +472,7 @@ beim Handwechsel der Mehrheit von Beteiligungsrechten: vom Reinvermögen, das si
 Genossenschaft befindet, mindestens aber vom Nennwert aller bestehenden
 Beteiligungsrechte.
 
-2 ...47
+2 …47
 3 Sachen und Rechte sind zum Verkehrswert im Zeitpunkt ihrer Einbringung zu
 bewerten.
 
@@ -503,7 +503,7 @@ Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
 BBl 1997 II 1164).
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 Art. 9
 
@@ -515,15 +515,15 @@ Besondere Fälle
 
 a.
 
-...48
+…48
 
 b.
 
-...49
+…49
 
 c.
 
-...50
+…50
 
 d.51 auf unentgeltlich ausgegebenen Genussscheinen: 3 Franken je Genussschein;
 e.52 auf Beteiligungsrechten, die in Durchführung von Beschlüssen über die
@@ -592,7 +592,7 @@ Art. 10
 1 Für Beteiligungsrechte ist die Gesellschaft oder Genossenschaft abgabepflichtig.54
 Für die beim Handwechsel der Mehrheit von Beteiligungsrechten (Art. 5 Abs. 2
 Bst. b) geschuldete Abgabe haftet der Veräusserer der Beteiligungsrechte solidarisch.
-2 ...55
+2 …55
 3 Für Obligationen und Geldmarktpapiere ist der inländische Schuldner, der die Titel
 
 ausgibt, abgabepflichtig. Die bei der Emission mitwirkenden Banken haften solidarisch für die Entrichtung der Abgabe.56
@@ -641,7 +641,7 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 Von der Redaktionskommission der BVers an die Revision des Aktienrechts
 vom 4. Okt. 1991 angepasst (OR – SR 220) und [Art. 33 GVG – AS 1974 1051].
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -723,7 +723,7 @@ steuerbaren Urkunden zu vermitteln (Vermittler);
 
 c.
 
-...66
+…66
 
 d.67 die nicht unter die Buchstaben a und b fallenden inländischen Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter
 Haftung und Genossenschaften sowie inländischen Einrichtungen der beruflichen Vorsorge und der gebundenen Vorsorge, deren Aktiven nach Massgabe der letzten Bilanz zu mehr als 10 Millionen Franken aus steuerbaren
@@ -770,7 +770,7 @@ BBl 2000 5835) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -851,7 +851,7 @@ Steuern
 b.79 die Sacheinlage von Urkunden zur Liberierung in- oder ausländischer Aktien, Stammanteile von Gesellschaften mit beschränkter Haftung, Genossenschaftsanteile, Partizipationsscheine und Anteile von kollektiven Kapitalanlagen gemäss KAG;
 c.
 
-...80
+…80
 
 d.
 
@@ -875,7 +875,7 @@ von Umstrukturierungen nach den Artikeln 61 Absatz 3 und 64 Absatz 1bis
 des Bundesgesetzes vom 14. Dezember 199086 über die direkte Bundessteuer
 sowie bei der Übertragung von Beteiligungen von mindestens 20 Prozent am
 Grund- oder Stammkapital anderer Gesellschaften auf eine in- oder ausländische Konzerngesellschaft.
-2 ...87
+2 …87
 
 79
 80
@@ -910,7 +910,7 @@ Eingefügt durch Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft s
 SR 642.11
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -1071,7 +1071,7 @@ SR 951.31
 Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (SR 951.31).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -1209,7 +1209,7 @@ BBl 1997 II 1164).
 
 18
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -1297,7 +1297,7 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 
 20
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -1391,7 +1391,7 @@ seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
 22
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -1463,7 +1463,7 @@ Steuern
 2 Die Bestreitung der Abgabepflicht entbindet nicht von der Auskunftspflicht.
 3 Wird die Auskunftspflicht bestritten, so trifft die Eidgenössische Steuerverwaltung
 
-eine Verfügung, die mit Einsprache und Verwaltungsgerichtsbeschwerde angefochten werden kann (Art. 39 und 40).
+eine Verfügung.113
 Art. 36
 
 Auskunft Dritter
@@ -1496,18 +1496,20 @@ kommen ist, so ist ihm Gelegenheit zu geben, zu den erhobenen Aussetzungen Stell
 tung einen Entscheid.
 5 Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse
 
-im Sinne des Bankengesetzes vom 8. November 1934113, bei der Schweizerischen
+im Sinne des Bankengesetzes vom 8. November 1934114, bei der Schweizerischen
 Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen
 ausschliesslich für die Durchführung der Stempelabgaben verwendet werden. Das
 Bankgeheimnis ist zu wahren.
 
 113
 
+Fassung gemäss Ziff. II 26 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+114 SR 952.0
+
 24
 
-SR 952.0
-
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -1530,10 +1532,10 @@ c.
 der Abgabepflichtige oder Mithaftende die gemäss Abrechnung geschuldete
 Abgabe nicht entrichtet.
 
-III. Einsprache114
+III. Einsprache115
 Art. 39
 
-...115
+…116
 
 1 Verfügungen und Entscheide der Eidgenössischen Steuerverwaltung können innert
 
@@ -1552,15 +1554,15 @@ nicht entspricht.
 5 Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu
 enthalten.
 
-Art. 39a116
+Art. 39a117
 
-114
+115
 
 Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
-115 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+116 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-116 Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
+117 Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
 BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes
 vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
@@ -1570,7 +1572,7 @@ vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Steuern
 
-Art. 40117
+Art. 40118
 
 IV. Kosten
 Art. 41
@@ -1603,6 +1605,11 @@ Sicherstellung
 1 Die Eidgenössische Steuerverwaltung kann Abgaben, Zinsen und Kosten, auch
 
 wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn
+
+118
+
+26
+
 a.
 
 der Bezug als gefährdet erscheint;
@@ -1617,59 +1624,50 @@ c.
 
 der Zahlungspflichtige mit der Zahlung der Abgabe in Verzug ist oder wiederholt in Verzug war.
 
-2 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
-
-zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274
-
-117
-
-26
-
 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
-des Bundesgesetzes über Schuldbetreibung und Konkurs118; die Einsprache gegen
-den Arrestbefehl ist ausgeschlossen.119
+2 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
+
+zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274
+des Bundesgesetzes über Schuldbetreibung und Konkurs119; die Einsprache gegen
+den Arrestbefehl ist ausgeschlossen.120
 3 Gegen
 
 Sicherstellungsverfügungen der Eidgenössischen Steuerverwaltung kann
-beim Bundesverwaltungsgericht Beschwerde geführt werden.120
+beim Bundesverwaltungsgericht Beschwerde geführt werden.121
 
 4 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
 
-kung.121
-5 ...122
+kung.122
+5 …123
 
 C. Revision und Erläuterung von Entscheiden
 Art. 44
 1 Auf die Revision und die Erläuterung von Entscheiden der Eidgenössischen Steu-
 
 erverwaltung werden die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom
-20. Dezember 1968123 sinngemäss angewandt.
-2 ...124
+20. Dezember 1968124 sinngemäss angewandt.
+2 …125
 
 Sechster Abschnitt: Strafbestimmungen
 A. Widerhandlungen
-I. Hinterziehung125
+I. Hinterziehung126
 Art. 45
 1 Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern, dem
 
 Bunde Stempelabgaben vorenthält oder sich oder einem andern auf andere Weise
-einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974126
-zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies
-
-118
-119
+einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestim119
 120
 121
-
 122
 
 123
+
 124
 125
 126
@@ -1689,7 +1687,6 @@ SR 172.021
 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
 
 27
 
@@ -1697,9 +1694,11 @@ SR 313.0
 
 Steuern
 
+mung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974127
+zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies
 einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Abgabe oder des
-unrechtmässigen Vorteils bestraft.127
-2–4 ...128
+unrechtmässigen Vorteils bestraft.128
+2–4 …129
 
 II. Abgabegefährdung
 Art. 46
@@ -1718,7 +1717,7 @@ Befreiung, Rückerstattung, Stundung oder Erlass von Abgaben unwahre
 Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre
 Belege über erhebliche Tatsachen vorlegt;
 
-c.129 als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte
+c.130 als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte
 erteilt;
 d.
 
@@ -1734,29 +1733,31 @@ f.
 wahrheitswidrig erklärt, Effektenhändler zu sein oder nach Streichung im
 Register der Effektenhändler die abgegebenen Erklärungen nicht widerruft,
 
-wird, sofern nicht eine der Strafbestimmungen der Artikel 14-16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974130 zutrifft, mit Busse bis zu 20 000 Franken
-bestraft.131
+wird, sofern nicht eine der Strafbestimmungen der Artikel 14-16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974131 zutrifft, mit Busse bis zu 20 000 Franken
+bestraft.132
 2 Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt die Strafver-
 
-folgung nach Artikel 285 des Strafgesetzbuches132 vorbehalten.
+folgung nach Artikel 285 des Strafgesetzbuches133 vorbehalten.
 
 127
 128
 129
 130
 131
+132
 
+SR 313.0
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 Aufgehoben durch Ziff. 8 des Anhangs zum VStrR (SR 313.0).
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 SR 313.0
 Fassung des letzten Satzes gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft
 seit 1. Jan. 1975 (SR 313.0).
-132 SR 311.0
+133 SR 311.0
 
 28
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
@@ -1771,28 +1772,28 @@ wird mit Busse bis zu 5000 Franken bestraft.
 2 Strafbar ist auch die fahrlässige Begehung.
 
 IV. Allgemeine Bestimmungen
-Art. 48–49133
+Art. 48–49134
 
-B. Verhältnis zum Verwaltungsstrafrechtsgesetz134
+B. Verhältnis zum Verwaltungsstrafrechtsgesetz135
 Art. 50
 1 Das
 
-Verwaltungsstrafrechtsgesetz vom 22. März 1974135 findet Anwendung;
+Verwaltungsstrafrechtsgesetz vom 22. März 1974136 findet Anwendung;
 verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die
-Eidgenössische Steuerverwaltung.136
+Eidgenössische Steuerverwaltung.137
 
-2 ...137
+2 …138
 
 Siebenter Abschnitt: Schluss- und Übergangsbestimmungen
 I. Anrechnung bezahlter Emissionsabgaben
-Art. 51138
+Art. 51139
 
-133
 134
 135
 136
 137
 138
+139
 
 Aufgehoben durch Ziff. 8 des Anhangs zum VStrR (SR 313.0).
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
@@ -1810,12 +1811,12 @@ Steuern
 
 II. Änderung des Verrechnungssteuergesetzes
 Art. 52
-Das Bundesgesetz vom 13. Oktober 1965139 über die Verrechnungssteuer wird wie
+Das Bundesgesetz vom 13. Oktober 1965140 über die Verrechnungssteuer wird wie
 folgt geändert:
 Art. 59
-...
+…
 Art. 60 Randtit. und Abs. 1
-...
+…
 
 III. Aufhebung bisherigen Rechts
 Art. 53
@@ -1823,16 +1824,16 @@ Art. 53
 
 a.
 
-das Bundesgesetz vom 4. Oktober 1917140 über die Stempelabgaben;
+das Bundesgesetz vom 4. Oktober 1917141 über die Stempelabgaben;
 
 b.
 
-das Bundesgesetz vom 15. Februar 1921141 betreffend Erlass und Stundung
+das Bundesgesetz vom 15. Februar 1921142 betreffend Erlass und Stundung
 von Stempelabgaben;
 
 c.
 
-das Bundesgesetz vom 24. Juni 1937142 über Ergänzung und Abänderung der
+das Bundesgesetz vom 24. Juni 1937143 über Ergänzung und Abänderung der
 eidgenössischen Stempelgesetzgebung.
 
 2 Die ausser Kraft gesetzten Bestimmungen bleiben in Bezug auf Abgabeforderun-
@@ -1844,10 +1845,10 @@ IV. Vollzug
 Art. 54
 Der Bundesrat erlässt die für den Vollzug erforderlichen Vorschriften.
 
-139
 140
 141
 142
+143
 
 30
 
@@ -1856,18 +1857,18 @@ SR 642.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 [BS 6 126]
 [BS 6 165; AS 1966 371 Art. 68 Ziff. II]
 
-Stempelabgaben - BG
+Stempelabgaben – BG
 
 641.10
 
 V. Inkrafttreten
 Art. 55
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Juli 1974143
-Art. 21-26: 1. Januar 1975144
+Datum des Inkrafttretens: 1. Juli 1974144
+Art. 21-26: 1. Januar 1975145
 
-143
 144
+145
 
 BRB vom 30. Okt. 1973 (AS 1974 32)
 BRB vom 30. Okt. 1973 (AS 1974 32)
