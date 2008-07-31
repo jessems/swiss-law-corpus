@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Legge del 30 aprile 1997 sulle telecomunicazioni (LTC)"
 short: "LTC"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20070401-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle telecomunicazioni
 784.10
 
 (LTC)
-del 30 aprile 1997 (Stato 1° aprile 2007)
+del 30 aprile 1997 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 36 della Costituzione federale1;2
@@ -1168,7 +1168,7 @@ Gli articoli 13a e 13b sull’elaborazione dei dati e sull’assistenza amminist
 applicabili agli articoli 31–34.
 Art. 35
 
-Utilizzazione di aree d'uso comune74
+Utilizzazione di aree d’uso comune74
 
 1 Il proprietario di un’area d’uso comune (quali strade, sentieri, piazze pubbliche,
 
@@ -1490,12 +1490,6 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 Legge
 
 Art. 4490
-
-Sorveglianza del traffico delle telecomunicazioni
-
-Alla sorveglianza del traffico delle telecomunicazioni si applica la legge federale del
-6 ottobre 200091 sulla sorveglianza della corrispondenza postale e del traffico delle
-telecomunicazioni.
 Art. 45
 
 Informazioni
@@ -1508,45 +1502,48 @@ indirizzo, sull’ora della comunicazione e sulla retribuzione dovuta.
 
 abusivamente o di pubblicità di massa effettuata in modo sleale può richiedere al
 fornitore del servizio di telecomunicazione di fornirgli informazioni sul nome e
-l’indirizzo degli utenti mediante il cui collegamento sono state stabilite le comunicazioni.92
-Art. 45a93
+l’indirizzo degli utenti mediante il cui collegamento sono state stabilite le comunicazioni.91
+Art. 45a92
 
 Pubblicità di massa effettuata in modo sleale
 
 1 I fornitori di servizi di telecomunicazione lottano contro la pubblicità di massa
 
-effettuata in modo sleale (art. 3 lett. o della LF del 19 dic. 198694 contro la concorrenza sleale).
+effettuata in modo sleale (art. 3 lett. o della LF del 19 dic. 198693 contro la concorrenza sleale).
 2 Il Consiglio federale può determinare le misure di lotta appropriate e necessarie.
 
-Art. 45b95
+Art. 45b94
 
 Dati relativi all’ubicazione
 
 I fornitori di servizi di telecomunicazione possono elaborare dati relativi all’ubicazione dei loro clienti soltanto per fornire e fatturare servizi di telecomunicazione;
 possono farlo anche per servizi d’altro genere se i clienti hanno dato previamente il
 loro consenso oppure se i dati sono previamente resi anonimi.
-Art. 45c96
+Art. 45c95
 
 Dati memorizzati su apparecchi di terzi
 
 L’elaborazione, attraverso la trasmissione mediante telecomunicazione, di dati
 memorizzati su apparecchi di terzi è autorizzata unicamente:
-a.
-90
 
+90
 91
 92
 93
 94
 95
-96
+
+a.
 
 per fornire e fatturare servizi di telecomunicazione; oppure
 
-Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 2000 sulla sorveglianza della
-corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° gen. 2002
-(RS 780.1).
-RS 780.1
+b.
+
+se gli utenti sono informati dell’elaborazione medesima e del suo scopo ed è
+data loro la possibilità di rifiutarla.
+
+Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
@@ -1560,14 +1557,10 @@ Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 23
 
 784.10
-b.
-
 Art. 46
 
 Telecomunicazioni
 
-se gli utenti sono informati dell’elaborazione medesima e del suo scopo ed è
-data loro la possibilità di rifiutarla.
 Protezione della personalità
 
 Il Consiglio federale disciplina in particolare l’identificazione del collegamento che
@@ -1587,8 +1580,8 @@ di comunicazione dell’esercito, della protezione civile, della polizia, dei se
 protezione e di salvataggio nonché degli stati maggiori di comando civili. Il Consiglio federale disciplina l’indennizzo per tali compiti tenendo in debito conto gli interessi del fornitore di servizi.
 2 Se una situazione straordinaria lo richiede, il Consiglio federale può obbligare il
 
-personale necessario a prestare servizio. Per quanto riguarda gli impianti di telecomunicazione sono fatte salve le disposizioni dell’ordinanza del 3 aprile 196897 concernente la requisizione.
-3 Sono fatte salve le disposizioni sulla facoltà del generale di disporre secondo l’articolo 91 della legge militare del 3 febbraio 199598.
+personale necessario a prestare servizio. Per quanto riguarda gli impianti di telecomunicazione sono fatte salve le disposizioni dell’ordinanza del 3 aprile 196896 concernente la requisizione.
+3 Sono fatte salve le disposizioni sulla facoltà del generale di disporre secondo l’articolo 91 della legge militare del 3 febbraio 199597.
 
 Art. 48
 
@@ -1601,7 +1594,13 @@ in debito conto gli interessi delle persone incaricate.
 2 Le misure di cui al capoverso 1 non danno diritto né al risarcimento dei danni né al
 
 rimborso di tasse.
+Art. 48a98
 
+Sicurezza e disponibilità
+
+Il Consiglio federale può emanare prescrizioni tecniche e amministrative sulla sicurezza e la disponibilità delle infrastrutture e dei servizi di telecomunicazione.
+
+96
 97
 98
 
@@ -1610,25 +1609,21 @@ rimborso di tasse.
 [RU 1968 521, 1971 1065, 1977 1629, 1978 352 1860 all. n. 2, 1982 262 660 1272,
 1990 3 art. 10. RU 1997 183 art. 58 lett. a]. Vedi ora l’O del 9 dic. 1996 (RS 519.7).
 RS 510.10
+Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+(RU 2007 921 939; FF 2003 6883).
 
 784.10
 
 Legge
 
-Art. 48a99
-
-Sicurezza e disponibilità
-
-Il Consiglio federale può emanare prescrizioni tecniche e amministrative sulla sicurezza e la disponibilità delle infrastrutture e dei servizi di telecomunicazione.
-
-Capitolo 9: Disposizioni penali100
+Capitolo 9: Disposizioni penali
 Art. 49
 
 Contraffazione o dissimulazione di informazioni
 
-1 È punito con la detenzione o con la multa chiunque, incaricato di compiti di servi-
+1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
-zio nell’ambito delle telecomunicazioni:
+que, incaricato di compiti di servizio nell’ambito delle telecomunicazioni:99
 a.
 
 contraffà o dissimula informazioni;
@@ -1640,43 +1635,56 @@ dà occasione ad altri di contraffare o dissimulare informazioni.
 2 Chiunque, per dolo, induce una persona incaricata di compiti di servizio nell’am-
 
 bito delle telecomunicazioni a contraffare o a dissimulare informazioni, è punito con
-la detenzione o con la multa.
+una pena detentiva sino a tre anni o con una pena pecuniaria.100
 Art. 50
 
 Utilizzazione non autorizzata di informazioni
 
 Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non
 pubbliche che non gli sono destinate e le utilizza abusivamente o le comunica a terzi,
-è punito con la detenzione fino a un anno o con la multa.
+è punito con una pena detentiva sino a un anno o con una pena pecuniaria.101
 Art. 51
 
 Interferenze con il traffico delle telecomunicazioni e
 la radiodiffusione
 
 Chiunque installa o esercita impianti di telecomunicazione nell’intento di interferire
-nel traffico delle telecomunicazioni o nella radiodiffusione, è punito con la detenzione fino a un anno o con la multa.
+nel traffico delle telecomunicazioni o nella radiodiffusione, è punito con una pena
+detentiva sino a un anno o con una pena pecuniaria.102
 Art. 52
 
 Contravvenzioni
 
-1 È punito con l’arresto o con la multa fino a 100 000 franchi chiunque:
+1 È punito con una multa sino a 100 000 franchi chiunque:103
 
-a.101 viola l’obbligo di notifica di cui all’articolo 4;
+a.104 viola l’obbligo di notifica di cui all’articolo 4;
 b.
 
 utilizza lo spettro delle frequenze senza la necessaria concessione o violandone le disposizioni;
 
-c.102 mette in servizio elementi d’indirizzo che non gli sono stati attribuiti;
-99
+c.105 mette in servizio elementi d’indirizzo che non gli sono stati attribuiti;
 
-Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+99
+100
+101
+102
+103
+104
+105
+
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
+13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
-100 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-101 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
-(RU 2007 921 939; FF 2003 6883).
-102 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 
 25
@@ -1712,7 +1720,7 @@ Art. 54
 
 Altre disposizioni penali
 
-Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974103 sul
+Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974106 sul
 diritto penale amministrativo.
 Art. 55
 
@@ -1720,7 +1728,7 @@ Competenza
 
 1 Le infrazioni di cui agli articoli 52–54 sono perseguite e giudicate dal Dipartimento
 
-secondo le prescrizioni della legge federale del 22 marzo 1974104 sul diritto penale
+secondo le prescrizioni della legge federale del 22 marzo 1974107 sul diritto penale
 amministrativo.
 2 Il Dipartimento può delegare all’Ufficio federale il perseguimento e il giudizio
 
@@ -1742,8 +1750,8 @@ Dispone di un suo segretariato.
 
 che deve essere approvato dal Consiglio federale.
 
-103
-104
+106
+107
 
 26
 
@@ -1769,7 +1777,7 @@ sente legge e le sue disposizioni d’esecuzione. Informa il pubblico sulle prop
 sione può interpellare l’Ufficio federale e impartirgli istruzioni.
 
 Capitolo 11: Vigilanza e rimedi giuridici
-Art. 58105
+Art. 58108
 
 Vigilanza
 
@@ -1814,12 +1822,12 @@ Obbligo d’informazione
 
 1 Le persone sottostanti alla presente legge devono fornire all’autorità competente le
 
-informazioni necessarie alla sua esecuzione.106
-105
+informazioni necessarie alla sua esecuzione.109
+108
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
-106 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+109 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 
 27
@@ -1831,7 +1839,7 @@ Telecomunicazioni
 2 I fornitori di servizi di telecomunicazione che soggiacciono all’obbligo di notifica
 
 secondo l’articolo 4 sono tenuti a presentare regolarmente all’Ufficio federale i dati
-necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.107
+necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.110
 2bis I dati raccolti o comunicati a scopi statistici possono essere utilizzati per altri
 scopi unicamente se:
 
@@ -1849,12 +1857,12 @@ essi servono per valutare la legislazione sulle telecomunicazioni; o
 
 d.
 
-essi servono quale base per l’adozione delle necessarie decisioni regolatrici.108
+essi servono quale base per l’adozione delle necessarie decisioni regolatrici.111
 
-2ter L’Ufficio federale può pubblicare le quote di mercato.109
+2ter L’Ufficio federale può pubblicare le quote di mercato.112
 3 Il Consiglio federale disciplina i dettagli.
 
-Art. 60110
+Art. 60113
 
 Sanzioni amministrative
 
@@ -1868,7 +1876,7 @@ di competenza della Commissione secondo l’articolo 58 capoverso 4.
 3 Per valutare l’importo della sanzione, l’autorità competente tiene conto in partico-
 
 lare della gravità della violazione e delle condizioni finanziarie dell’impresa.
-Art. 61111
+Art. 61114
 
 Capitolo 12: Disposizioni finali
 Sezione 1: Esecuzione; diritto previgente: abrogazione
@@ -1880,11 +1888,11 @@ Esecuzione
 
 le competenze della Commissione.
 
-107
-108
-109
 110
 111
+112
+113
+114
 
 28
 
@@ -1906,7 +1914,7 @@ Legge
 2 Il Consiglio federale può delegare all’Ufficio federale l’adozione delle necessarie
 
 prescrizioni amministrative e tecniche.
-Art. 63112
+Art. 63115
 Art. 64
 
 Accordi internazionali
@@ -1921,78 +1929,11 @@ Art. 65
 
 Diritto previgente: abrogazione
 
-La legge sulle telecomunicazioni del 21 giugno 1991113 è abrogata.
+La legge sulle telecomunicazioni del 21 giugno 1991116 è abrogata.
 
 Sezione 2: Disposizioni transitorie
-Art. 66
-
-Garanzia del servizio universale
-
-1 Durante cinque anni a partire dall’entrata in vigore della presente legge, l’azienda
-
-di telecomunicazione della Confederazione (Telecom PTT) garantisce un servizio
-universale secondo l’articolo 16 capoverso 1 in tutto il territorio nazionale.
-L’autorità concedente le rilascia una concessione corrispondente. Durante questo
-periodo Telecom PTT non ha diritto ad alcun contributo d’investimento ai sensi
-dell’articolo 19.
-2 A partire dall’entrata in vigore della presente legge e per dieci anni, Telecom PTT
-riceve una concessione di radiocomunicazione per l’esercizio di una rete nazionale
-di telefonia mobile compresi i ponti radio necessari a tal fine.
-3 Per cinque anni, a partire dall’entrata in vigore della presente legge, Telecom PTT
-
-riceve una concessione di radiocomunicazione per garantire il servizio universale.
-Art. 67
-
-Trasposizione delle attività dell’Azienda delle PTT nel nuovo diritto
-
-1 All’entrata in vigore della presente legge, il Consiglio federale stabilisce quali delle
-
-precedenti attività dell’Azienda delle PTT, oltre a quelle che garantiscono il servizio
-universale, sono oggetto di una concessione secondo gli articoli 4, 14 e 22. Telecom
-PTT può proseguire tali attività fino al rilascio di una concessione secondo il nuovo
-diritto, ma non oltre cinque anni a partire dall’entrata in vigore della presente legge.
-2 Per dieci anni, a partire dall’entrata in vigore della presente legge, Telecom PTT
-
-riceve una concessione di radiocomunicazione per l’esercizio di due reti di radio112
-
-Abrogato dal n. 86 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-113 [RU 1992 581, 1993 901 all. n. 18]
-
-29
-
-784.10
-
-Telecomunicazioni
-
-chiamata nazionale (Paging) e della rete Speedcom, secondo lo stato di sviluppo
-delle reti al momento dell’entrata in vigore della legge.
-3 L’Azienda delle PTT fa pervenire all’Ufficio federale, al più tardi all’entrata in
-
-vigore della presente legge, un compendio degli oggetti in regime di concessioni
-secondo gli articoli 4, 14 e 22.
-4 L’Azienda delle PTT non può pretendere indennizzo alcuno sulla base della pre-
-
-sente disposizione transitoria.
-Art. 68
-
-Concessioni e autorizzazioni secondo il diritto anteriore
-
-1 Fino al rilascio di una concessione secondo il nuovo diritto, le concessioni e le
-
-autorizzazioni secondo il diritto anteriore conservano la loro validità, in conformità
-con le disposizioni previgenti, al massimo tuttavia fino a cinque anni dopo l’entrata
-in vigore della presente legge.
-2 L’Azienda delle PTT fa pervenire all’Ufficio federale, al più tardi all’entrata in
-
-vigore della presente legge, un compendio delle concessioni e delle autorizzazioni
-rilasciate.
-3 L’Ufficio federale evita, nel limite del possibile, i costi di modifica legati alla tra-
-
-sposizione di concessioni o di autorizzazioni secondo il diritto anteriore nel nuovo
-diritto. I costi che dovessero nondimeno risultare vengono indennizzati nella misura
-in cui le modifiche non servano alla salvaguardia di importanti interessi pubblici.
-Art. 68a114
+Art. 66 a 68117
+Art. 68a118
 
 Disposizioni transitorie relative alla modifica del 24 marzo 2006
 
@@ -2005,39 +1946,78 @@ ultime.
 2 La concessione per il servizio universale rilasciata secondo il vecchio diritto è retta
 
 da questo sino alla scadenza.
-Art. 69
+Art. 69119
 
-Disciplinamento dei dettagli
+115
+116
+117
+118
+119
 
-Il Consiglio federale disciplina i dettagli delle disposizioni transitorie.
-
-114
-
-30
-
+Abrogato dal n. 86 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+[RU 1992 581, 1993 901 all. n. 18]
+Abrogati dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
+Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
-Legge
+29
 
 784.10
+
+Telecomunicazioni
 
 Sezione 3: Referendum ed entrata in vigore
 Art. 70
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
-3 La modifica dell’articolo 36 capoverso 1 lettera b della legge federale del 21 giu-
+3 ... 120
 
-gno 1991115 sulla radiotelevisione (Allegato n. 4) entra in vigore solo in caso di partecipazione della Svizzera a MEDIA 95.
-Data dell’entrata in vigore 1° gennaio 1998:116
+Data dell’entrata in vigore 1° gennaio 1998:121
 Art. 56, 57, 64, 67, 68: 20 ottobre 1997
 
-115
+120
 
-[RU 1992 601, 1993 3354, 1997 2187 allegato n. 4, 2000 1891 n. VIII 2, 2001 2790
-allegato n. 2, 2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3,
-2006 1039 art. 2. RU 2007 737 art. 107. cpv. 1]
-116 DCF del 6 ott. 1997 (RU 1997 2206).
+Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+121 DCF del 6 ott. 1997 (RU 1997 2206).
+
+30
+
+Legge
+
+784.10
+Allegato
+
+Modifica del diritto vigente
+1. 122
+2. Codice penale svizzero123
+Art. 150bis
+...
+Art. 179quinquies124
+...
+Art. 179septies
+...
+Art. 321ter
+...
+
+3. Legge del 24 giugno 1902125 concernente gli impianti elettrici a
+corrente forte e a corrente debole
+Art. 5–12
+Abrogati
+
+122
+123
+124
+125
+
+Privo d’oggetto.
+RS 311.0. Le modifiche qui appresso sono state inserite nel testo menzionato.
+Questo art. ha ora un nuovo testo.
+RS 734.0
 
 31
 
@@ -2045,49 +2025,9 @@ allegato n. 2, 2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 
 
 Telecomunicazioni
 
-Allegato
-
-Modifica del diritto vigente
-1. 117
-2. Codice penale svizzero118
-Art. 150bis
-...
-Art. 179quinquies119
-...
-Art. 179septies
-...
-Art. 321ter
-...
-
-3. Legge del 24 giugno 1902120 concernente gli impianti elettrici a
-corrente forte e a corrente debole
-Art. 5–12
-Abrogati
-
-4. Legge federale del 21 giugno 1991121 sulla radiotelevisione
+4. Legge federale del 21 giugno 1991126 sulla radiotelevisione
 Art. 1 Campo d’applicazione
 1 Concerne soltanto il testo francese
-
-117
-118
-119
-120
-121
-
-32
-
-Privo d’oggetto.
-RS 311.0. Le modifiche qui appresso sono state inserite nel testo menzionato.
-Questo art. ha ora un nuovo testo.
-RS 734.0
-[RU 1992 601, 1993 3354, 2000 1891 n. VIII 2, 2001 2790 allegato n. 2, 2002 1904
-art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2. RU 2007 737
-art. 107. cpv. 1].
-
-Legge
-
-784.10
-
 2 ...
 
 Art. 2
@@ -2111,17 +2051,22 @@ Art. 12 cpv. 1 secondo periodo
 Concerne soltanto il testo francese
 Art. 17 cpv. 1
 ...
+126
+
+32
+
+[RU 1992 601, 1993 3354, 2000 1891 n. VIII 2, 2001 2790 allegato n. 2, 2002 1904
+art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2. RU 2007 737
+art. 107. cpv. 1].
+
+Legge
+
+784.10
+
 Art. 18 cpv. 1 secondo periodo
 Concerne soltanto il testo francese
 Titolo prima dell’art. 50
 ...
-
-33
-
-784.10
-
-Telecomunicazioni
-
 Art. 20b
 ...
 Art. 24
@@ -2142,17 +2087,14 @@ Art. 37 e 38
 Abrogati
 Titolo prima dell’art. 39
 ...
+
+33
+
+784.10
 Art. 39
 ...
 Art. 40
 ...
-
-34
-
-Legge
-
-784.10
-
 Art. 41 cpv. 3 lett. b
 Concerne soltanto il testo tedesco
 Art. 42
@@ -2173,14 +2115,19 @@ Art. 48, titolo e cpv. 1 primo periodo
 Concerne soltanto il testo francese
 Art. 49
 Abrogato
+
+34
+
+Telecomunicazioni
+
+Legge
+
+784.10
+
 Titolo prima dell’art. 50
 Concerne soltanto il testo francese
 Art. 50 cpv. 3 primo periodo
 Concerne soltanto il testo francese
-
-35
-
-784.10
 Art. 51
 ...
 Art. 54 primo periodo
@@ -2201,6 +2148,10 @@ Art. 72 titolo e cpv. 1 frase introduttiva
 Concerne soltanto il testo francese
 Art. 74 cpv. 2 e 2bis
 ...
+
+35
+
+784.10
 Art. 76 cpv. 5 e 6
 ...
 
