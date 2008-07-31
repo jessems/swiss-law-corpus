@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/565"
 title: "Bundesgesetz vom 8. Oktober 1999 über Bauprodukte (Bauproduktegesetz, BauPG)"
 short: "BauPG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20010101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/565/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-565-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 933.0
 
 (Bauproduktegesetz, BauPG)
-vom 8. Oktober 1999 (Stand am 28. Dezember 2000)
+vom 8. Oktober 1999 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 94 Absatz 2, 95, 97 und 101 der Bundesverfassung1,
@@ -34,7 +34,8 @@ Gegenstand und Geltungsbereich
 a.
 
 ein Bauprodukt unter den Geltungsbereich des Bundesgesetzes vom
-19. März 19763 über die Sicherheit von technischen Einrichtungen und Geräten fällt;
+19. März 19763 über die Sicherheit von technischen Einrichtungen und
+Geräten fällt;
 
 b.
 
@@ -110,9 +111,11 @@ f.
 sparsamer und rationeller Energieverwendung.
 
 3 Der Bundesrat regelt die wesentlichen Anforderungen an Bauwerke, soweit die
+
 Festlegung dieser Anforderungen nicht in den Kompetenzbereich der Kantone fällt;
 er berücksichtigt dabei das internationale Recht.
 4 Wird ein Bauprodukt gemäss technischen Normen nach Artikel 4 hergestellt, so
+
 wird vermutet, dass es die Anforderungen gemäss Absatz 2 erfüllt.
 5 Bauprodukte, die nicht gemäss technischen Spezifikationen, sondern gemäss ent-
 
@@ -121,36 +124,39 @@ Art. 4
 
 Technische Normen
 
-1
+1 Die
 
-Die zuständige Bundesbehörde bezeichnet nach Anhörung der mitbetroffenen
+zuständige Bundesbehörde bezeichnet nach Anhörung der mitbetroffenen
 Bundesämter und der Kommission für Bauprodukte nach Artikel 10 sowie im Einvernehmen mit dem für aussenwirtschaftliche Beziehungen zuständigen Bundesamt
 die technischen Normen, welche geeignet sind, die wesentlichen Anforderungen
 nach Artikel 3 Absatz 3 zu konkretisieren.
 
 2 Soweit möglich werden international harmonisierte Normen bezeichnet.
-3 Unabhängige schweizerische Normenorganisationen können beauftragt werden,
+3 Unabhängige
 
+schweizerische Normenorganisationen können beauftragt werden,
 technische Normen zu schaffen, wenn keine international harmonisierten Normen
 bestehen oder in Erarbeitung sind.
-4 Titel und Bezugsquelle der bezeichneten technischen Normen werden im Bundesblatt veröffentlicht.
 
+4 Titel und Bezugsquelle der bezeichneten technischen Normen werden im Bundes-
+
+blatt veröffentlicht.
 Art. 5
 
 Technische Zulassung
 
-1 Die technische Zulassung ist die Feststellung der Brauchbarkeit des Produktes ei-
+1 Die technische Zulassung ist die Feststellung der Brauchbarkeit des Produktes
 
-nes bestimmten Herstellers hinsichtlich der Erfüllung der wesentlichen Anforderungen an Bauwerke, für die das Produkt verwendet wird.
+eines bestimmten Herstellers hinsichtlich der Erfüllung der wesentlichen Anforderungen an Bauwerke, für die das Produkt verwendet wird.
 2
 
 Bauproduktegesetz
 
 933.0
 
-2 Eine Zulassungsstelle nach Artikel 9 kann für ein Bauprodukt eine technische Zu-
+2 Eine Zulassungsstelle nach Artikel 9 kann für ein Bauprodukt eine technische
 
-lassung ausstellen, wenn:
+Zulassung ausstellen, wenn:
 a.
 
 für dieses Bauprodukt eine technische Norm weder vorliegt noch in Auftrag
@@ -163,8 +169,11 @@ dieses Bauprodukt wesentlich von einer technischen Norm abweicht.
 
 3 In Sonderfällen kann eine technische Zulassung auch für Produkte ausgestellt wer-
 
-den, für die eine technische Norm in Auftrag gegeben worden ist oder nach Feststellung des zuständigen Bundesamtes ausgearbeitet werden kann. Eine solche Zulassung gilt bis zum Inkrafttreten einer entsprechenden technischen Norm.
-4 Die technische Zulassung beruht auf Untersuchungen und Prüfungen. Der Bundesrat regelt das Verfahren; er hat dabei internationale Vorschriften und Richtlinien zu
+den, für die eine technische Norm in Auftrag gegeben worden ist oder nach Feststellung des zuständigen Bundesamtes ausgearbeitet werden kann. Eine solche
+Zulassung gilt bis zum Inkrafttreten einer entsprechenden technischen Norm.
+4 Die technische Zulassung beruht auf Untersuchungen und Prüfungen. Der Bundes-
+
+rat regelt das Verfahren; er hat dabei internationale Vorschriften und Richtlinien zu
 berücksichtigen.
 5 Der Gegenstand der technischen Zulassung wird im Bundesblatt veröffentlicht und
 
@@ -203,8 +212,7 @@ Sonderfälle
 
 Konformitätsnachweis auf Grund einer werkeigenen Produktionskontrolle des Herstellers und einer Erstprüfung des Bauprodukts entweder durch den Hersteller oder
 durch eine anerkannte Prüfstelle vorsieht, so muss der Nachweis in jedem Fall auf
-Grund einer Erstprüfung durch eine nach Artikel 8 akkreditierte oder anerkannte
-Prüfstelle erbracht werden.
+
 4
 
 SR 946.51
@@ -215,10 +223,13 @@ SR 946.51
 
 Baugewerbe
 
+Grund einer Erstprüfung durch eine nach Artikel 8 akkreditierte oder anerkannte
+Prüfstelle erbracht werden.
 2 Bauprodukte, die in Bezug auf Gesundheit und Sicherheit eine untergeordnete Rolle
-spielen, können in Verkehr gebracht werden, sofern eine Erklärung des Herstellers über
-die Konformität mit den anerkannten Regeln der Technik vorliegt und die Voraussetzungen anderer Bundeserlasse erfüllt sind. Das zuständige Bundesamt bezeichnet im
-Einvernehmen mit den mitbetroffenen Bundesämtern und nach Anhörung der Kommission für Bauprodukte nach Artikel 10 die entsprechenden Produkte.
+
+spielen, können in Verkehr gebracht werden, sofern eine Erklärung des Herstellers
+über die Konformität mit den anerkannten Regeln der Technik vorliegt und die Voraussetzungen anderer Bundeserlasse erfüllt sind. Das zuständige Bundesamt bezeichnet im Einvernehmen mit den mitbetroffenen Bundesämtern und nach Anhörung der
+Kommission für Bauprodukte nach Artikel 10 die entsprechenden Produkte.
 3 Bauprodukte, die nicht in Serie hergestellt werden, dürfen, sofern die technischen
 
 Spezifikationen nichts anderes bestimmen und die Voraussetzungen anderer Bundeserlasse erfüllt sind, in Verkehr gebracht werden, wenn eine Konformitätserklärung des Herstellers vorliegt, die auf einer werkeigenen Produktionskontrolle und
@@ -247,7 +258,9 @@ nach schweizerischem Recht auf andere Weise ermächtigt oder anerkannt
 sein.
 
 2 Der Bundesrat kann weitere Anforderungen festlegen.
-3 Die Anerkennung ausländischer Prüfberichte und Konformitätsbescheinigungen
+3 Die
+
+Anerkennung ausländischer Prüfberichte und Konformitätsbescheinigungen
 richtet sich nach Artikel 18 Absätze 2 und 3 THG5.
 
 Art. 9
@@ -260,11 +273,6 @@ sungen auszustellen. Er bezeichnet, insbesondere für bestimmte Fachgebiete, üb
 2 Die Zulassungsstellen müssen in der Schweiz akkreditiert sein.
 3 Der Bundesrat kann weitere Anforderungen vorschreiben.
 
-4. Abschnitt: Kommission für Bauprodukte
-Art. 10
-1 Der Bundesrat bestellt eine Kommission für Bauprodukte und legt deren Organi-
-
-sation und Aufgaben fest.
 5
 
 4
@@ -275,6 +283,11 @@ Bauproduktegesetz
 
 933.0
 
+4. Abschnitt: Kommission für Bauprodukte
+Art. 10
+1 Der Bundesrat bestellt eine Kommission für Bauprodukte und legt deren Organi-
+
+sation und Aufgaben fest.
 2 Die Kommission berät die für den Vollzug dieses Gesetzes zuständigen Behörden
 
 und Organe und nimmt die übrigen ihr vom Bundesrat übertragenen Aufgaben wahr.
@@ -284,14 +297,14 @@ Art. 11
 
 Kontrollorgane
 
-Der Bundesrat bezeichnet die Kontrollorgane. Er kann die Kantone sowie öffentlich-rechtliche und privatrechtliche Fachorganisationen mit Kontrollaufgaben betrauen.
+Der Bundesrat bezeichnet die Kontrollorgane. Er kann die Kantone sowie öffentlichrechtliche und privatrechtliche Fachorganisationen mit Kontrollaufgaben betrauen.
 Art. 12
 
 Mitwirkungs- und Schweigepflicht
 
-1 Wer Bauprodukte herstellt oder in Verkehr bringt, darf die Kontrollorgane bei ih-
+1 Wer Bauprodukte herstellt oder in Verkehr bringt, darf die Kontrollorgane bei ihrer
 
-rer nachträglichen Kontrolle nicht behindern und ist verpflichtet, die erforderlichen
+nachträglichen Kontrolle nicht behindern und ist verpflichtet, die erforderlichen
 Auskünfte unentgeltlich zu erteilen.
 2 Die Kontrollorgane unterstehen der Schweigepflicht, soweit sie nicht Tatsachen
 
@@ -300,13 +313,15 @@ Art. 13
 
 Datenschutz
 
-1 Die Kontrollorgane sind berechtigt, Personendaten einschliesslich Daten über ad-
+1 Die
 
-ministrative und strafrechtliche Verfolgungen und Sanktionen im Sinne von Artikel
-18 des Bundesgesetzes vom 19. Juni 19926 über den Datenschutz zu bearbeiten.
-2 Sie können diese Daten elektronisch aufbewahren und, soweit für den einheitli-
+Kontrollorgane sind berechtigt, Personendaten einschliesslich Daten über
+administrative und strafrechtliche Verfolgungen und Sanktionen im Sinne von
+Artikel 18 des Bundesgesetzes vom 19. Juni 19926 über den Datenschutz zu bearbeiten.
 
-chen Vollzug dieses Gesetzes erforderlich, untereinander austauschen.
+2 Sie können diese Daten elektronisch aufbewahren und, soweit für den einheitlichen
+
+Vollzug dieses Gesetzes erforderlich, untereinander austauschen.
 
 6. Abschnitt: Gebühren, Rechtspflege und Strafbestimmungen
 Art. 14
@@ -319,14 +334,6 @@ Gebühren
 führen.
 3 Der Bundesrat legt kostendeckende Gebühren fest.
 
-Art. 15
-
-Rechtspflege
-
-1 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
-
-verwaltungsrechtspflege.
-
 6
 
 SR 235.1
@@ -334,11 +341,16 @@ SR 235.1
 5
 
 933.0
+Art. 15
 
 Baugewerbe
 
-2 Gegen Verfügungen der Zulassungsstellen und der Kontrollorgane des Bundes
-kann bei einer eidgenössischen Rekurskommission im Sinne des Verwaltungsverfahrensgesetzes vom 20. Dezember 19687 Beschwerde erhoben werden.
+Rechtspflege
+
+1 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
+
+verwaltungsrechtspflege.
+2 ...7
 
 Art. 16
 
@@ -364,7 +376,9 @@ d.
 die Schweigepflicht verletzt.
 
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse.
-3 Die Strafverfolgung ist Sache der Kantone. Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 19748 sind anwendbar.
+3 Die Strafverfolgung ist Sache der Kantone. Die Artikel 6 und 7 des Verwaltungs-
+
+strafrechtsgesetzes vom 22. März 19748 sind anwendbar.
 4 Im Übrigen gelten die Artikel 23–29 THG9.
 
 7. Abschnitt: Schlussbestimmungen
@@ -389,7 +403,8 @@ Datum des Inkrafttretens: 1. Januar 200110
 
 6
 
-SR 172.021
+Aufgehoben durch Ziff. II 52 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 SR 313.0
 SR 946.51
 BRB vom 27. Nov. 2000 (AS 2000 3110)
