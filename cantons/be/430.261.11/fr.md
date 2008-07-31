@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.11"
 title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse (BLVK)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/116129/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/116139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ format: "pdf"
 
 Règlement
 de prévoyance sur les prestations et cotisations de la Caisse
-d'assurance du corps enseignant bernois (CACEB)
+d'assurance du corps enseignant bernois (RP-CACEB)
 Conformément à l'article 5 de la loi sur les publications officielles, le présent acte législatif est publié dans
 le Recueil officiel des lois bernoises sous la forme d'un renvoi.
 Il peut être obtenu à l'adresse suivante:
 Caisse d'assurance du corps enseignant bernois (CACEB)
 Unterdorfstrasse 5
 Case postale
-3072 Ostermundigen 2
+3072 Ostermundigen
 Appendice
 4. 5. 2005 R
 ROB 05–37; en vigueur dès le 1. 6. 2005
@@ -34,3 +34,5 @@ ROB 07–58; en vigueur dès le 1. 1. 2007
 ROB 07–77; en vigueur dès le 1. 1. 2007
 21.11.2007 R
 ROB 08–2; en vigueur dès le 1. 1. 2008 et le 1. 8. 2008
+25.6.2008 R
+ROB 08–81; en vigueur dès le 1. 8. 2008
