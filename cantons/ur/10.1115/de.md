@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1115"
 title: "VERORDNUNG zum Schulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/88795/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/88800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17957"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1115
 VERORDNUNG
 zum Schulgesetz (Schulverordnung)
-(vom 22. April 1998 1 ; Stand am 1. Januar 2008)
+(vom 22. April 1998 1 ; Stand am 1. August 2008)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 72 des Schulgesetzes vom 2. März 1997 2 und Artikel 90
@@ -278,8 +278,8 @@ tersjahr vollendet, wird mit Beginn des nächsten Schuljahres schulpflichtig.
 ___________
 6
 
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar
-2008 (AB vom 5. Oktober 2007).
+Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
+1. Januar 2008 (AB vom 5. Oktober 2007).
 7
 Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 5. Oktober 2007).
@@ -507,8 +507,8 @@ ___________
 11
 
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar
-2008 (AB vom 5. Oktober 2007).
+Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
+1. Januar 2008 (AB vom 5. Oktober 2007).
 12
 
 9
@@ -592,8 +592,8 @@ für den Unterricht an den Kindergärten, den Volksschulen und den Sonderschulen
 ___________
 13
 
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar
-2008 (AB vom 5. Oktober 2007).
+Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
+1. Januar 2008 (AB vom 5. Oktober 2007).
 14
 RB 10.1131
 
@@ -635,9 +635,7 @@ Artikel 38a 20 Pflichtlektionen
 1 Eine Lektion entspricht einer Zeiteinheit von 45 Minuten pro Woche über
 
 ein ganzes Schuljahr.
-2 Für ein Vollpensum sind pro Schulwoche folgende Lektionen zu leisten:
 
-a) Unterricht im Kindergarten: 27 Lektionen;
 ___________
 15
 
@@ -658,6 +656,9 @@ Eingefügt durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 
 12
 
 10.1115
+2 Für ein Vollpensum sind pro Schulwoche folgende Lektionen zu leisten:
+
+a) Unterricht im Kindergarten: 24 Lektionen; 21
 b) Unterricht auf der Primar- und Oberstufe: 29 Lektionen.
 3 Auf der Oberstufe wird für die Funktion als Klassenlehrperson pro Abteilung eine Lektion angerechnet.
 4 Ab dem 55. Altersjahr wird das Pflichtpensum für Lehrpersonen mit einem
@@ -695,13 +696,18 @@ Pflichten der Lehrperson (Art. 52 ff. SchG)
 a) die Schülerinnen und Schüler gemäss den Zielsetzungen des Schulgesetzes auszubilden, zu fördern und zu erziehen;
 b) den Schülerinnen und Schülern sowie allen weiteren im Schulbetrieb
 tätigen Personen Achtung und Wertschätzung entgegenzubringen;
-c) insbesondere die körperliche, seelische und geistige Integrität der ihr anvertrauten Schülerinnen und Schüler zu respektieren;
-d) das schulische Interesse sowie das selbstständige Denken und Handeln
-der Schülerinnen und Schüler zu wecken und zu fördern;
+___________
+21
+
+Fassung gemäss LRB vom 28. Mai 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 6. Juni 2008).
 
 13
 
 10.1115
+c) insbesondere die körperliche, seelische und geistige Integrität der ihr anvertrauten Schülerinnen und Schüler zu respektieren;
+d) das schulische Interesse sowie das selbstständige Denken und Handeln
+der Schülerinnen und Schüler zu wecken und zu fördern;
 e) die Verantwortung für die ihr anvertrauten Schülerinnen und Schüler im
 Rahmen des Auftrages der Schule zu übernehmen;
 f) den Unterricht gewissenhaft vorzubereiten, diesen gemäss Lehrplan zu
@@ -758,9 +764,9 @@ Artikel 44
 
 Pädagogische Schulleitung (Art. 59 Abs. 1 Bst. c SchG)
 
-1 Der Schulrat wählt eine Schulleitung. 21
-2 Mehrere Gemeinden können gemeinsam eine Schulleitung einsetzen. 22
-23
+1 Der Schulrat wählt eine Schulleitung. 22
+2 Mehrere Gemeinden können gemeinsam eine Schulleitung einsetzen. 23
+24
 
 Übergangsbestimmung
 In Gemeinden mit weniger als neun Schulabteilungen hat der Schulrat die Schulleitung
@@ -784,9 +790,9 @@ Der Regierungsrat erfüllt die Aufgaben, die ihm das Schulgesetz und darauf
 gestützte Erlasse übertragen.
 Artikel 46
 
-Zuständige Direktion 24 (Art. 62 SchG)
+Zuständige Direktion 25 (Art. 62 SchG)
 
-1 Die zuständige Direktion 25 leitet und koordiniert das gesamte Schul- und
+1 Die zuständige Direktion 26 leitet und koordiniert das gesamte Schul- und
 Bildungswesen des Kantons.
 2 Sie lädt die Schulpräsidentinnen und Schulpräsidenten jährlich zu einer
 Konferenz ein.
@@ -800,19 +806,19 @@ a) Organisation (Art. 63 SchG)
 
 gen den Vorsitz im Erziehungsrat.
 ___________
-21
+22
 
 Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
 (AB vom 7. Juli 2006).
-22
+23
 Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
 (AB vom 7. Juli 2006).
-23
+24
 Eingefügt durch LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
 (AB vom 7. Juli 2006).
-24
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 25
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+26
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 
 15
@@ -836,8 +842,7 @@ Regierungsrat vorzubereiten und zu prüfen;
 b) das Visitationswesen zu organisieren;
 c) Weisungen zu erlassen über die Berichterstattung der Gemeinden und
 der Schulinspektorate an den Kanton;
-d) Wahlvorschläge zuhanden des Regierungsrates für beauftragte Persoen
-und Kommissionen im Schul- und Erziehungsbereich zu begutachten;
+d) Wahlvorschläge zuhanden des Regierungsrates für beauftragte Personen und Kommissionen im Schul- und Erziehungsbereich zu begutachten;
 e) die Koordination mit der Mittelschule zu gewährleisten;
 f) dem Regierungsrat Massnahmen zu empfehlen, die die Gesundheitspflege an den öffentlichen Schulen gewährleisten;
 g) weitere Massnahmen vorzuschlagen oder, sofern er dazu zuständig ist,
@@ -845,11 +850,11 @@ zu treffen, die dem Bildungsziel des Schulgesetzes förderlich sind.
 3 Der Erziehungsrat ist befugt, den Schulbehörden und den Lehrpersonen
 allgemeine Weisungen zu erteilen, um einen geordneten Schulbetrieb zu
 gewährleisten.
-Artikel 49 26
+Artikel 49 27
 
 Kantonale Schulaufsicht (Art. 65 SchG)
 
-Die zuständige Direktion 27 beaufsichtigt die Einhaltung der gesetzlichen
+Die zuständige Direktion 28 beaufsichtigt die Einhaltung der gesetzlichen
 Vorgaben durch die Schulen.
 10. Kapitel:
 
@@ -860,32 +865,33 @@ Artikel 50
 Grundsatz (Art. 68 ff. SchG)
 
 Der Rechtsschutz richtet sich nach dem Schulgesetz.
+
+___________
+27
+
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+28
+
+16
+
+10.1115
 Artikel 51
 
 Rechtsschutz von Behörden (Art. 61 SchG)
 
 1 Der Regierungsrat entscheidet:
 
-___________
-26
-
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
-(AB vom 7. Juli 2006).
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-
-27
-
-16
-
-10.1115
 a) Beschwerden der Gemeinde gegen Verfügungen des Erziehungsrates;
 b) Streitigkeiten über behördliche Zuständigkeiten und Aufgaben zwischen
 1. Gemeinderat und Schulrat;
 2. zwei oder mehreren Gemeinden;
 3. Gemeinde und Erziehungsrat;
-4. zuständige Direktion 28 und Erziehungsrat.
+4. zuständige Direktion 29 und Erziehungsrat.
 2 Der Entscheid des Regierungsrates ist endgültig. Die Bestimmungen der
-Verordnung über die Verwaltungsrechtspflege 29 gelten sinngemäss.
+Verordnung über die Verwaltungsrechtspflege 30 gelten sinngemäss.
 11. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -900,36 +906,35 @@ Artikel 53
 
 Aufhebung bisherigen Rechts
 
-Die Schulordnung des Kantons Uri vom 21. April 1971 30 wird aufgehoben.
+Die Schulordnung des Kantons Uri vom 21. April 1971 31 wird aufgehoben.
 Artikel 54
 ...
 
 Änderung bisherigen Rechts
 
-31
+32
 
 Artikel 55
 
 Inkrafttreten
 
-Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 32 . Er kann sie schrittweise in Kraft
+Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 33 . Er kann sie schrittweise in Kraft
 setzen.
 
 Im Namen des Landrates
 Die Präsidentin: Maria Baumann
 Der Kanzleidirektor: Dr. Peter Huber
-
 ___________
-28
+29
 
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 2.2345
-30
-RB 10.1111
 31
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+RB 10.1111
 32
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+33
 Vom Regierungsrat in Kraft gesetzt am 1. August 1998 (AB vom 28. August 1998).
-29
+30
 
 17
