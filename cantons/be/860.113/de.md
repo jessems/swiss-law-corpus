@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102504/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/102509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -185,22 +185,9 @@ a
 
 Kindertagesstätten,
 
-b
-
-Tagesschulen,
-
-c
-
-Horte,
-
+b - ... [Aufgehoben am 28. 5. 2008]
 d
-
-Mittagstische,
-
-e
-
-Organisationen der Tagespflege.
-
+e Organisationen der Tagespflege.
 4 Die Verordnung gilt nicht für Spielgruppen, Hüte- und Babysittingdienste sowie individuelle
 
 Aufgabenhilfe, auch wenn eine Gemeinde finanzielle Beiträge an solche Angebote leistet.
@@ -212,27 +199,11 @@ Art. 16
 Kindertagesstätten
 Kindertagesstätten sind Einrichtungen, die eine voll- oder teilzeitliche Betreuung von vorschul- und
 schulpflichtigen Kindern in vorwiegend altersgemischten Gruppen anbieten.
-Art. 17
-Tagesschulen
-1 Tagesschulen sind freiwillige, in die Volksschule integrierte pädagogische Einrichtungen zur Betreuung
-
-von Schul- und Kindergartenkindern ausserhalb der Unterrichtszeiten.
-2 In Tagesschulen dauert eine Vollbetreuung je Tag in der Regel nicht länger als sieben Stunden.
-
-Art. 18
-Horte
-1 Horte sind ausserhalb der Schule angebotene pädagogische Einrichtungen zur Betreuung von Schul-
-
-und Kindergartenkindern ausserhalb der Unterrichtszeiten.
-2 In Tageshorten dauert eine Vollbetreuung in der Regel nicht länger als sieben und in Nachmittagshorten
-
-vier Stunden.
-Art. 19
-Mittagstische
-Mittagstische sind Einrichtungen, die Betreuung und Mahlzeiten für Schul- und Kindergartenkinder
-während der Mittagszeit anbieten.
+Art. 17 bis 19
+... [Aufgehoben am 28. 5. 2008]
 Art. 20
 Organisationen der Tagespflege
+
 1 Organisationen der Tagespflege vermitteln eine regelmässige Betreuung von Kindern im Haushalt einer
 
 Tagesfamilie.
@@ -266,7 +237,7 @@ Aufsicht
 1 Die Gemeinde bestimmt eine Behörde, die für die Aufsicht über die Leistungsangebote der
 
 familienergänzenden Kinderbetreuung zuständig ist.
-2 Die Schulkommission ist die Aufsichtsbehörde über Tagesschulen.
+2 ... [Aufgehoben am 28. 5. 2008]
 3 Die Behörde kann für die Ausübung der Aufsicht unabhängige, sachkundige Personen oder Fachstellen
 
 beiziehen.
@@ -283,28 +254,26 @@ und die Finanzierung darzulegen.
 
 erläutern, nach denen das Leistungsangebot geführt wird.
 Art. 24
-
 Leitung
 1 Die Leistungserbringerinnen und Leistungserbringer bestimmen für jedes Leistungsangebot eine
 
 verantwortliche Leitung.
-2 Mit Ausnahme der Angebote gemäss Artikel 19 und 20 haben sich die leitenden Personen über eine
+2 Mit Ausnahme des Angebots gemäss Artikel 20 [Fassung vom 28. 5. 2008] haben sich die leitenden
 
-abgeschlossene pädagogische oder sozialpädagogische Ausbildung auszuweisen.
+Personen über eine abgeschlossene pädagogische oder sozialpädagogische Ausbildung auszuweisen.
 Art. 25
 Gruppengrösse
-1 Mit Ausnahme der Betreuung in Tagesschulen und bei Tageseltern umfasst eine Kindergruppe in
+1 In Kindertagesstätten umfasst eine Kindergruppe in der Regel zehn bis zwölf Plätze. [Fassung vom 23. 4.
 
-Angeboten der familienergänzenden Kinderbetreuung in der Regel zehn bis zwölf Plätze.
-2 Kinder unter zwölf Monaten beanspruchen 1,5 Plätze. Eine altersgemischte Gruppe darf in der Regel
-
-höchstens zwei Kinder unter zwölf Monaten aufnehmen.
+2008]
+2 Kinder unter zwölf Monaten beanspruchen 1,5 Plätze. [Fassung vom 23. 4. 2008]
 3 Kinder mit besonderen Bedürfnissen beanspruchen je nach Betreuungsbedarf bis zu 1,5 Plätze. Die
 
 Beurteilung des Betreuungsbedarfs liegt im Ermessen der Leitung des Leistungsangebots.
 Art. 26
 Personal
 1. Grundsatz
+
 Der Personalbestand ist bezüglich Zahl und Qualifikation der Mitarbeiterinnen und Mitarbeiter auf die
 Betreuungsbedürfnisse der Kinder abzustimmen.
 Art. 27
@@ -323,10 +292,10 @@ Betreuungsplätzen zu einer Betreuungsperson in der Regel nicht unterschritten w
 2 In Kindergruppen mit Kindern ab dem vollendeten vierten Altersjahr verfügt mindestens eine der
 
 anwesenden Betreuungspersonen über eine Ausbildung nach Artikel 30 Absatz 1.
-Art. 29
+Art. 29 [Fassung vom 23. 4. 2008]
 4. Betreuungsverhältnis in Randstunden
-Auch bei reduzierter Kinderzahl in den Randstunden ist jederzeit mindestens eine gemäss Artikel 30
-Absatz 1 ausgebildete Betreuungsperson im Betrieb anwesend.
+Bei reduzierter Kinderzahl kann in den Randstunden auf die Anwesenheit einer gemäss Artikel 30 Absatz
+1 ausgebildeten Betreuungsperson verzichtet werden.
 Art. 30
 5. Qualifikation des Personals
 1 Als ausgebildetes Personal im Stellenplan gelten Personen mit einer abgeschlossenen Ausbildung im
@@ -335,16 +304,12 @@ pädagogischen oder sozialpädagogischen Bereich.
 2 Praktikantinnen und Praktikanten sowie Auszubildende sind nicht dem ausgebildeten Personal
 
 zuzurechnen und nur gemäss ihrer effektiven Anwesenheit im Stellenplan zu berücksichtigen.
-3 Betreuungspersonen für Mittagstische und Nachmittagshorte müssen, mit Ausnahme der leitenden
-
-Personen des Nachmittagshorts, nicht über eine abgeschlossene Ausbildung verfügen, jedoch über die
-notwendige Eignung und Erfahrung im Umgang mit Kindern.
+3 ... [Aufgehoben am 28. 5. 2008]
 4 Betreuungspersonen ohne pädagogische oder sozialpädagogische Ausbildung müssen über Erfahrung
 
 und Grundkompetenzen im Umgang mit Kindern verfügen.
 Art. 31
 Standort, Räumlichkeiten
-
 1 Standort und Räumlichkeiten müssen sich für das Leistungsangebot eignen.
 2 Die Räumlichkeiten und Einrichtungen müssen den gesetzlichen Vorschriften bezüglich Sicherheit,
 
@@ -406,7 +371,8 @@ Grundausbildung verfügen,
 
 d
 
-die notwendigen Pflegekinderbewilligungen eingeholt werden,
+die Tageseltern der Meldepflicht gemäss Artikel 6 Absatz 1 der Pflegekinderverordnung [BSG
+213.223] nachkommen, [Fassung vom 23. 4. 2008]
 
 e
 
@@ -417,8 +383,9 @@ f
 ein Angebot an Weiterbildung für Mitarbeiterinnen und Mitarbeiter der Vermittlungsstelle und
 Tageseltern besteht.
 
-3 Die Anforderungen der Artikel 23 bis 31 sind auf Organisationen der Tagespflege nicht anwendbar.
+3 Die Anforderungen der Artikel 23 und 24 sowie 26 bis 31 sind auf Organisationen der Tagespflege nicht
 
+anwendbar. [Fassung vom 23. 4. 2008]
 3.3 Gebühren
 Art. 35
 Grundsatz
@@ -429,7 +396,6 @@ Gebühren.
 
 Erziehungsberechtigten abgestuft.
 Art. 36
-
 Verbindlichkeit
 1 Die Aufwendungen für ein Leistungsangebot können, unter Vorbehalt von Absatz 2, nur zum
 
@@ -476,7 +442,9 @@ den Bruttolohn, einschliesslich Anteil 13. Monatslohn,
 
 b
 
-Ersatzeinkommen, Gratifikationen, Sozial- und Kinderzulagen, Unterhaltsbeiträge und Renten,
+Ersatzeinkommen (ohne Sozialhilfe), Gratifikationen, Sozial- und Kinderzulagen, Renten sowie
+Unterhaltsbeiträge, die eine Person bei Scheidung, gerichtlicher oder tatsächlicher Trennung für
+sich oder für die unter ihrer Obhut stehenden Kinder erhält, [Fassung vom 23. 4. 2008]
 
 c
 
@@ -500,17 +468,10 @@ massgebend.
 3 Bei nachweislich unregelmässigem Einkommen ist der Durchschnittswert des letzten Jahres
 
 massgebend.
-4 Bei der Berechnung des Einkommens fallen ausser Betracht
+4 Vom massgebenden Einkommen abzuziehen sind Unterhaltsbeiträge an geschiedene, gerichtlich oder
 
-a
-
-der Betrag, den ein Elternteil als Unterhaltsbeitrag an ausserhalb des gemeinsamen Haushalts
-lebende unmündige Kinder bezahlen muss,
-
-b
-
-Sozialhilfeleistungen.
-
+tatsächlich getrennt lebende Ehegatten sowie die Unterhaltsbeiträge an einen getrennt lebenden Elternteil
+für die unter dessen Obhut stehenden Kinder. [Fassung vom 23. 4. 2008]
 5 Bei Konkubinatspaaren mit gemeinsamen Kindern werden die beiden Einkommen zusammengerechnet.
 
 Bei Konkubinatspaaren ohne gemeinsame Kinder erfolgt die Zusammenrechnung erst nach fünf Jahren
@@ -521,7 +482,6 @@ den Organen der Leistungserbringerinnen und Leistungserbringer zu überprüfen. 
 oder fehlender Angaben sowie bei missbräuchlichen Angaben das anrechenbare Einkommen nicht
 ermittelt werden, wird der Maximaltarif verrechnet.
 Art. 39
-
 3. Betreuungsdauer
 Die zur Gebührenberechnung massgebende Betreuungsdauer entspricht für
 a
@@ -530,7 +490,7 @@ Kindertagesstätten der vereinbarten Anzahl Betreuungstage,
 
 b
 
-Tagesschulen, Horte und Mittagstische der vereinbarten Anzahl Betreuungsstunden,
+... [Aufgehoben am 28. 5. 2008]
 
 c
 
@@ -538,54 +498,41 @@ Tagespflege der Anzahl effektiv erbrachter Betreuungsstunden.
 
 Art. 40
 4. Familienrabatt
-1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundentarif um 1.00
+1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundentarif um 1.04
 
 Franken für jedes weitere Familienmitglied, wobei der Minimaltarif von 0.65 Franken pro Betreuungsstunde
-nicht unterschritten werden darf.
+nicht unterschritten werden darf. [Fassung vom 19. 6. 2008]
 2 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern oder
 
 Erziehungsberechtigte und Kinder, denen gegenüber sie unterstützungspflichtig sind).
-3 Kinder, die nicht im gleichen Haushalt leben, werden mitgezählt, wenn die Eltern oder
+3 Kinder, die nicht im gleichen Haushalt leben, werden mitgezählt, sofern für sie der Kinderabzug gemäss
 
-Erziehungsberechtigten ihnen gegenüber unterstützungspflichtig sind und sie auch tatsächlich
-unterstützen.
+Artikel 40 Absätze 3 und 4 des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) zulässig ist.
+[Fassung vom 23. 4. 2008]
+
 Art. 41
 5. Minimal- und Maximaltarif
 1 Der Minimaltarif beträgt bis zu einem massgebenden Monatseinkommen von 3500 Franken 0.65
 
 Franken je Betreuungsstunde.
-2 Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für
+2 Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für [Absatz 2 Fassung vom 23. 4. 2008]
 
 CHF
 a
 
 Kindertagesstätten
 
-10.35
+b-d
 
-b
-
-Tagesschulen und Tageshorte
-
-10.45
-
-c
-
-Nachmittagshorte
-
-5.–
-
-d
-
-Mittagstische
-
-4.–
+... [Aufgehoben am 28. 5. 2008]
 
 e
 
 Betreuung bei Tageseltern
 
-8.–
+10.75
+
+8.30
 
 3 Der Maximaltarif wird ab einem massgebenden Monatseinkommen von 13 000 Franken erhoben.
 
@@ -600,16 +547,10 @@ Die Formel zur Berechnung der für ein Kind pro Betreuungsstunde zu erhebenden G
 (Maximaltarif – Minimaltarif) dividiert durch (maximales massgebendes Monatseinkommen – minimales
 massgebendes Monatseinkommen) × (massgebendes Monatseinkommen – minimales massgebendes
 Monatseinkommen) + Minimaltarif – (Familienrabatt × [Familiengrösse – 2]).
-Art. 44
-Verpflegung und Übernachtung
-1 Die Verpflegungskosten sind im Tarif für die Betreuung nicht enthalten und werden den Eltern oder
-
-Erziehungsberechtigten zusätzlich in Rechnung gestellt.
-2 Die Gebühr für ein Mittagessen beträgt sieben Franken je Kind und Tag.
-3 In der Tagespflege darf die Gebühr für Mahlzeiten pro Tag zwölf Franken nicht übersteigen.
-
-Ausnahmsweise werden Übernachtungen in der Tagespflege pauschal mit 15 Franken pro Nacht vergütet.
-
+Art. 44 [Fassung vom 23. 4. 2008]
+Verpflegungskosten
+Die Verpflegungskosten sind im Tarif für die Betreuung nicht enthalten und werden den Eltern oder
+Erziehungsberechtigten separat in Rechnung gestellt.
 Art. 45
 Erhebung der Gebühr
 1. Grundsatz
@@ -635,18 +576,23 @@ c
 
 ganztags: 100 Prozent der Tagespauschale.
 
+3 Die Gemeinden können anordnen, dass in den von ihnen finanzierten Kindertagesstätten bei der
+
+Betreuung von Kindergarten- und Schulkindern 50 Prozent der Tagespauschale verrechnet wird, sofern
+die Gesamtbetreuungsdauer inklusive Mittagessen weniger als 4,5 Stunden beträgt. [Eingefügt am 23. 4.
+2008]
+
 Art. 47
-3. Tagesschulen, Horte und Mittagstische
-Für Tagesschulen, Horte und Mittagstische wird die Monats- oder Tagespauschale auf Grund der
-vereinbarten wöchentlichen Betreuungsstunden berechnet.
+... [Aufgehoben am 28. 5. 2008]
+
 Art. 48
 4. Tagespflege
 In der Tagespflege bei Tageseltern wird die vereinbarte Betreuungszeit nach effektiv geleisteten oder
 pauschal verrechneten Stunden in Rechnung gestellt.
-Art. 49
+Art. 49 [Fassung vom 23. 4. 2008]
 Tarifanpassung
-Die GEF kann die Tarifansätze jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
-Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
+Die GEF kann die Tarifansätze jeweils auf den 1. August im gleichen Umfang wie die Abgeltungsansätze
+gemäss Artikel 54 anpassen.
 3.4 Lastenausgleichsberechtigte Kosten
 Art. 50
 Grundsatz
@@ -671,55 +617,26 @@ Kindertagesstätten, für maximal
 neun Stunden pro Tag und 240
 Tage pro Jahr
 
-10.75
+b-d
 
-b
-
-Tagesschulen und Tageshorte,
-für maximal sieben Stunden pro
-Tag und 195 Tage pro Jahr
-
-10.85
-
-c
-
-Nachmittagshorte, für maximal
-vier Stunden pro Tag und 195
-Tage pro Jahr
-
-5.20
-
-d
-
-Mittagstische, für maximal zwei
-Stunden pro Tag und 195 Tage
-pro Jahr
-
-4.20
+... [Aufgehoben am 28. 5. 2008]
 
 e
 
 die Betreuung bei Tageseltern
 
+10.75
+
 8.30
 
 2 Die vollen Normkosten können nur geltend gemacht werden, sofern die Öffnungszeit des Angebots bei
 
-a
-
-Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr
-beträgt,
-
-b
-
-Mittagstischen mindestens 1,5 Stunden pro Tag beträgt. [Fassung vom 23. 4. 2008]
-
+Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr beträgt.
+[Fassung vom 28. 5. 2008]
 3 Für Angebote mit kürzeren Öffnungszeiten wird die Abgeltung proportional gekürzt.
 
 Art. 52
-2. Verpflegung
-Die Normkosten für die Verpflegung entsprechen den Ansätzen, die den Eltern oder
-Erziehungsberechtigten gemäss Artikel 44 in Rechnung gestellt werden.
+... [Aufgehoben am 23. 4. 2008]
 Art. 53
 Abgeltung zusätzlicher Kosten
 1 Die Abgeltung von weiteren Kosten, die sich aus nicht besetzten Plätzen ergeben, kann von der GEF in
@@ -734,14 +651,15 @@ Kindertagesstätten: 2500 Franken,
 
 b
 
-Tagesschulen und Tageshorte: 1500 Franken.
+... [Aufgehoben am 28. 5. 2008]
 
-3 Für die Aufbauarbeiten von Tageselternvereinen, Mittagstischen und Nachmittagshorten kann in den
+3 Für die Aufbauarbeiten von Tageselternvereinen kann in den ersten zwei Betriebsjahren eine jährliche
 
-ersten zwei Betriebsjahren eine jährliche Pauschale von höchstens je 5000 Franken abgegolten werden.
+Pauschale von höchstens je 5000 Franken abgegolten werden. [Fassung vom 28. 5. 2008]
 4 Für Angebote, die Beiträge aus der Anstossfinanzierung des Bundes erhalten, erfolgt keine zusätzliche
 
 Abgeltung gemäss Absatz 1 bis 3. [Eingefügt am 23. 4. 2008]
+
 Art. 54
 Anpassung der Abgeltungsansätze
 Die GEF kann die Abgeltungsansätze jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
@@ -759,7 +677,6 @@ Beiträge aus der Anstossfinanzierung des Bundes und von freiwilligen Zuwendunge
 Legate und Sponsorenbeiträge) sind bei der Berechnung in Abzug zu bringen.
 Art. 56
 Lastenausgleichsberechtigter Betrag
-
 1 Entsprechen die effektiven Kosten des Leistungsangebots (Gesamtkosten abzüglich effektive
 
 Elternbeiträge für die Verpflegung) den Normkosten oder liegen sie darüber, berechnet sich der
@@ -829,7 +746,6 @@ Erziehungsberechtigten von Säuglingen und Kleinkindern bis zum vollendeten zwei
 Art. 60
 2. Grundsätze
 Die Angebote sind so auszugestalten, dass
-
 a
 
 ein gesundes Umfeld für das Kind und seine Familie erhalten, gestützt und gefördert wird,
@@ -878,6 +794,7 @@ leisten. Diese sind bei der Berechnung des lastenausgleichsberechtigten Betrags 
 Art. 64
 Abgeltung
 1 Die GEF gilt die Leistungen der Trägerschaft mit Beiträgen ab.
+
 2 Die GEF legt im Leistungsvertrag eine pauschale Kostenobergrenze fest. Diese berechnet sich auf
 
 Grund der maximal festgelegten Zahl verrechenbarer klientenbezogener Arbeitsstunden.
@@ -900,7 +817,6 @@ zu erfolgen.
 
 Leistungsverträge ab. Diese Leistungsverträge sind so auszugestalten, dass die Vorgaben dieser
 Verordnung bis spätestens 1. Januar 2009 [Fassung vom 23. 4. 2008] erfüllt sind.
-
 Art. 66
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2005 in Kraft.
@@ -917,4 +833,12 @@ BAG 05–103, in Kraft am 1. 8. 2005
 22.3.2007 V
 BAG 07–42, in Kraft am 1. 1. 2007
 23.4.2008 V
-BAG 08–55, in Kraft am 1. 1. 2008
+BAG 08–55, in Kraft am 1. 1. 2008 bzw. 1. 8. 2008
+II.
+1. Diese Änderung tritt, unter Vorbehalt von Ziffer 2, am 1. August 2008 in Kraft.
+2. Die Artikel 51 Absatz 1, 53 Absatz 4, 55 Absätze 1 und 2, 56 Absätze 1 und 2 und 65 Absatz 3
+treten rückwirkend auf den 1. Januar 2008 in Kraft.
+28.5.2008 V
+Tagesschulverordnung, BAG 08–64 (Art. 20), in Kraft am 1. 8. 2008
+19.6.2008 V
+BAG 08–70, in Kraft am 1. 8. 2008

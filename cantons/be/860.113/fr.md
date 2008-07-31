@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102504/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/102509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -183,22 +183,9 @@ a
 
 les garderies,
 
-b
-
-les écoles de jour,
-
-c
-
-les écoles gardiennes,
-
+b à ... [Abrogées le 28. 5. 2008]
 d
-
-les cantines,
-
-e
-
-les associations de parents de jour.
-
+e les associations de parents de jour.
 4 La présente ordonnance n’est pas applicable aux ateliers de jeu, aux haltes-garderies, aux services de
 
 baby-sitting et aux aides aux devoirs individuelles, même si une commune alloue des subventions pour
@@ -211,27 +198,8 @@ Art. 16
 Garderies
 Les garderies sont des institutions prenant en charge des enfants d’âge préscolaire et scolaire à la
 journée ou à temps partiel, le plus souvent par groupes de tous âges.
-Art. 17
-Ecoles de jour
-1 Les écoles de jour sont des structures pédagogiques intégrées à l’école obligatoire sur une base
-
-volontaire qui prennent en charge des enfants dès l’école enfantine en dehors des heures de cours.
-
-2 La prise en charge à temps complet dans une école de jour ne dépasse en règle générale pas sept
-
-heures.
-Art. 18
-Ecoles gardiennes
-1 Les écoles gardiennes sont des structures pédagogiques non intégrées à l’école obligatoire prenant en
-
-charge des enfants dès l’école enfantine en dehors des heures de cours.
-2 La prise en charge à temps complet ne dépasse en règle générale pas sept heures dans une école
-
-gardienne et quatre heures dans une unité d’accueil de l’après-midi.
-Art. 19
-Cantines
-Les cantines sont des structures offrant prise en charge et repas de midi aux enfants dès l’école
-enfantine.
+Art. 17 à 19
+... [Abrogés le 28. 5. 2008]
 Art. 20
 Parents de jour
 1 Les associations de parents de jour assurent la prise en charge régulière d’enfants au sein d’une famille
@@ -267,7 +235,7 @@ Surveillance
 1 Les communes désignent une autorité compétente pour assurer la surveillance des prestations d’accueil
 
 extrafamilial.
-2 La commission scolaire fait office d’autorité de surveillance pour les écoles de jour.
+2 ... [Abrogé le 28. 5. 2008]
 3 L’autorité peut confier l’exercice de la surveillance à des tiers ou des services spécialisés indépendants.
 
 3.2 Exigences posées aux fournisseurs de prestations
@@ -284,21 +252,16 @@ personnel et le financement.
 base desquels les prestations sont fournies.
 Art. 24
 Direction
-
 1 Toute offre doit être placée sous l’égide d’une direction responsable désignée par le fournisseur de
 
 prestations.
-2 Les personnes assumant la direction de l’offre, à l’exception des prestations fournies au sens des
+2 Les personnes assumant la direction de l’offre, à l’exception de la prestation fournie au sens de l'article
 
-articles 19 et 20, doivent avoir achevé une formation pédagogique ou sociopédagogique
+20 [Teneur du 28. 5. 2008] , doivent avoir achevé une formation pédagogique ou sociopédagogique
 Art. 25
 Taille des groupes
-1 Dans les structures d’accueil extrafamilial autres que les écoles de jour et les parents de jour, un groupe
-
-comprend en règle générale dix à douze places.
-2 Les enfants âgés de moins de douze mois comptent pour 1,5 place. Leur nombre est en règle générale
-
-limité à deux dans les groupes réunissant des enfants d’âges différents.
+1 Dans les garderies, un groupe comprend en règle générale dix à douze places. [Teneur du 23. 4. 2008]
+2 Les enfants âgés de moins de douzemois comptent pour 1,5 place. [Teneur du 23. 4. 2008]
 3 Les enfants requérant un encadrement particulier, évalué par la direction de la structure d’accueil,
 
 comptent pour plus d’une place, mais au maximum 1,5.
@@ -307,6 +270,7 @@ Personnel 1. Principe
 La dotation en personnel et les qualifications des collaborateurs et collaboratrices doivent être adaptées
 aux besoins de prise en charge des enfants.
 Art. 27
+
 2. Coefficient d’encadrement des enfants d’âge préscolaire
 1 Pour les enfants jusqu’à quatre ans révolus, le coefficient d’encadrement ne doit en règle générale pas
 
@@ -322,10 +286,10 @@ générale pas être inférieur à un adulte pour dix à douze places.
 2 La prise en charge d’enfants âgés de quatre ans révolus et plus requiert la présence d’au moins une
 
 personne par groupe disposant d’une formation au sens de l’article 30, alinéa 1.
-Art. 29
+Art. 29 [Teneur du 23. 4. 2008]
 4. Coefficient d’encadrement pendant les heures creuses
-Pendant les heures creuses, une personne au moins disposant d’une formation au sens de l’article 30,
-alinéa 1 doit être présente en permanence dans l’institution, même si le nombre d’enfants est réduit.
+Pendant les heures creuses, la présence d’une personne disposant d’une formation au sens de l’article
+30, alinéa 1 n’est pas obligatoirement nécessaire si le nombre d’enfants est réduit.
 Art. 30
 5. Qualifications du personnel
 1 Sont reconnues comme qualifiées dans le calcul du plan des postes les personnes disposant d’une
@@ -334,17 +298,13 @@ formation pédagogique ou sociopédagogique.
 2 Les stagiaires et les personnes en formation ne peuvent pas être imputés au personnel qualifié et
 
 doivent être pris en compte dans le plan des postes en fonction de leur temps de présence effectif.
-3 A l’exception des directeurs ou directrices d’unités d’accueil de l’après-midi, les personnes travaillant
-
-dans les cantines et lesdites unités ne sont pas tenues de disposer d’une formation, mais doivent avoir
-des aptitudes et de l’expérience dans la prise en charge d’enfants.
+3 ... [Abrogé le 28. 5. 2008]
 4 Les personnes sans formation pédagogique ou sociopédagogique doivent avoir de l’expérience et des
 
 compétences de base dans la prise en charge d’enfants.
 Art. 31
 Site, locaux
 1 Le site et les locaux doivent être adaptés aux prestations.
-
 2 Les locaux et les équipements doivent être conformes aux dispositions légales sur la sécurité, la
 
 protection contre l’incendie et l’hygiène.
@@ -380,6 +340,7 @@ b
 la situation sociale nécessite une admission prioritaire de l’enfant.
 
 Art. 33
+
 Conventions avec les parents
 Les organismes responsables des structures d’accueil extrafamilial concluent avec les parents ou les
 répondants des conventions stipulant les droits et les devoirs des deux parties.
@@ -405,7 +366,8 @@ exigences;
 
 d
 
-les autorisations nécessaires ont été accordées;
+les parents de jour observent l’obligation de s’annoncer conformément à l’article 6, alinéa 1 de
+l’ordonnance réglant le placement d’enfants [RSB 213.223]; [Teneur du 23. 4. 2008]
 
 e
 
@@ -416,8 +378,9 @@ f
 des cours de perfectionnement sont organisés à l’intention des personnes s’occupant des
 placements et des parents de jour.
 
-3 Les exigences définies aux articles 23 à 31 ne sont pas applicables aux associations de parents de jour.
+3 Les exigences définies aux articles 23 et 24 ainsi qu’aux articles 26 à 31 ne sont pas applicables aux
 
+associations de parents de jour. [Teneur du 23. 4. 2008]
 3.3 Contributions
 Art. 35
 Principe
@@ -462,6 +425,7 @@ coûts normatifs des prestations.
 2 Les tarifs sont fixés sur une base horaire.
 
 Art. 38
+
 2. Revenu déterminant
 1 Le revenu mensuel déterminant des parents ou des répondants pour le calcul des tarifs englobe
 
@@ -471,8 +435,10 @@ le salaire brut, part du 13e salaire incluse,
 
 b
 
-les revenus de remplacement, gratifications, allocations sociales, allocations pour enfant,
-contributions d’entretien et rentes,
+les revenus de remplacement (aide sociale non comprise), les gratifications, les allocations
+sociales, les allocations pour enfant, les rentes ainsi que les contributions d’entretien obtenues
+par une personne divorcée ou séparée, judiciairement ou de fait, pour elle-même ou pour les
+enfants dont elle a la garde, [Teneur du 23. 4. 2008]
 
 c
 
@@ -495,17 +461,10 @@ l’alinéa 1, lettres a et b.
 3 En cas de revenu irrégulier prouvé, le tarif est établi sur la base du revenu moyen de l’année
 
 précédente.
-4 Ne sont pas pris en compte dans le calcul du revenu:
+4 Les contributions d’entretien versées au conjoint divorcé ou séparé, judiciairement ou de fait, ou versées
 
-a
-
-le montant versé par un des membres du couple au titre de contribution d’entretien pour un
-enfant mineur ne vivant pas sous le même toit,
-
-b
-
-les prestations d’aide sociale.
-
+à l’un des parents pour les enfants dont il a la garde doivent être déduites du revenu déterminant. [Teneur
+du 23. 4. 2008]
 5 Pour les couples vivant en concubinage et ayant des enfants en commun ainsi que pour les concubins
 
 sans enfants en commun vivant sous le même toit depuis cinq ans, le tarif est fixé en prenant en compte
@@ -524,7 +483,7 @@ au nombre de jours convenus pour les garderies,
 
 b
 
-au nombre d’heures convenues pour les écoles de jour, les écoles gardiennes et les cantines,
+... [Abrogée le 28. 5. 2008]
 
 c
 
@@ -532,42 +491,34 @@ au nombre d’heures effectivement fournies pour les parents de jour.
 
 Art. 40
 4. Rabais de famille
-1 Si une famille compte plus de deux personnes, le tarif horaire est réduit de 1 franc par membre
+1 Si une famille compte plus de deux personnes, le tarif horaire est réduit de 1,04 franc par membre
 
 supplémentaire, mais ne doit pas être inférieur au tarif minimal de 0,65 franc par heure de prise en charge.
+[Teneur du 19. 6. 2008]
 2 Est déterminant le nombre de personnes vivant sous le même toit (parents ou répondants et enfants
 
 envers lesquels ils ont une obligation d’entretien).
-3 Les enfants ne vivant pas sous le même toit sont pris en compte si les parents ou les répondants ont
+3 Les enfants ne vivant pas sous le même toit sont pris en compte pour autant que la déduction au sens
 
-une obligation d’entretien envers eux et s’en acquittent.
+de l’article 40, alinéas 3 et 4 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] leur soit applicable.
+[Teneur du 23. 4. 2008]
+
 Art. 41
 5. Tarifs minimal et maximal
 1 Le tarif minimal se monte à 0,65 franc par heure de prise en charge jusqu’à un revenu mensuel
 
 déterminant de 3500 francs.
-2 Le tarif maximal par heure de prise en charge pouvant être facturé se monte à
+2 Le tarif maximal par heure de prise en charge pouvant être facturé se monte à [Alinéa 2 selon teneur du
+
+23. 4. 2008]
 
 a
 
-10,35 francs dans les garderies,
+10,75 francs dans les garderies,
 
-b
-
-10,45 francs dans les écoles de jour et les écoles gardiennes,
-
-c
-
-5 francs dans les unités d’accueil de l’après-midi,
-
+b à ... [Abrogées le 28. 5. 2008]
 d
-
-4 francs dans les cantines,
-
-e
-
-8 francs chez les parents de jour.
-
+e 8,30 francs chez les parents de jour.
 3 Le tarif maximal est facturé à partir d’un revenu mensuel déterminant de 13 000 francs.
 
 Art. 42
@@ -581,21 +532,15 @@ Le tarif horaire pour la prise en charge d’un enfant est calculé selon la for
 tarif minimal) divisé par (revenu mensuel déterminant maximal – revenu mensuel déterminant minimal) x
 (revenu mensuel déterminant – revenu mensuel déterminant minimal) + tarif minimal – (rabais de famille x
 [taille du ménage – 2]).
-Art. 44
-Repas et nuitées
-1 Les frais de repas ne sont pas inclus dans le tarif et sont facturés aux parents ou aux répondants en sus
-
+Art. 44 [Teneur du 23. 4. 2008]
+Frais de repas [Teneur du 23. 4. 2008]
+Les frais de repas ne sont pas inclus dans le tarif et sont facturés aux parents ou aux répondants en sus
 de la prise en charge.
-2 Le repas de midi est facturé sept francs par enfant et par jour.
-3 Les frais de repas chez les parents de jour ne doivent pas dépasser douze francs par jour. Les nuitées –
-
-exceptionnelles – sont facturées sur une base forfaitaire de 15 francs par nuit.
 Art. 45
 Perception des contributions 1. Principe
 Les contributions peuvent être perçues sur la base d’un forfait mensuel, d’un forfait journalier ou d’un
 pourcentage de ces derniers.
 Art. 46
-
 2. Garderies
 1 Le forfait mensuel pour une prise en charge en garderie à temps complet couvre en principe 20 journées
 
@@ -615,18 +560,21 @@ c
 
 journée entière: 100 pour cent du forfait journalier.
 
+3 Les communes peuvent ordonner que soit facturé 50 pour cent du forfait journalier dans les garderies
+
+qu’elles financent et qui accueillent des enfants dès l’école enfantine, pour autant que la durée totale de
+prise en charge, repas inclus, soit inférieure à 4,5 heures. [Introduit le 23. 4. 2008]
 Art. 47
-3. Ecoles de jour, écoles gardiennes et cantines
-Pour les écoles de jour, les écoles gardiennes et les cantines, le forfait mensuel ou journalier est calculé
-sur la base du nombre d’heures de prise en charge hebdomadaire convenu.
+... [Abrogé le 28. 5. 2008]
 Art. 48
 4. Parents de jour
 La prise en charge chez des parents de jour est facturée par heure effective ou sous forme forfaitaire
 selon le nombre d’heures convenu.
-Art. 49
+Art. 49 [Teneur du 23. 4. 2008]
 Adaptation des tarifs
-La SAP peut adapter les tarifs au renchérissement avec effet au début d’une année à hauteur de
-l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
+La SAP peut adapter les tarifs avec effet au 1er août dans la même proportion que les rétributions au sens
+
+de l’article 54.
 3.4 Coûts admis à la compensation des charges
 Art. 50
 Principe
@@ -649,43 +597,18 @@ a
 10,75 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
 année,
 
-b
-
-10,85 francs dans les écoles à journée continue et les écoles gardiennes, pour un maximum de
-sept heures par jour et de 195 jours par année,
-
-c
-
-5,20 francs dans les unités d’accueil de l’après-midi, pour un maximum de quatre heures par jour
-et de 195 jours par année,
-
+b à ... [Abrogées le 28. 5. 2008]
 d
-
-4,20 francs dans les cantines, pour un maximum de deux heures par jour et de 195 jours par
-année,
-
-e
-
-8,30 francs chez les parents de jour.
-
+e 8,30 francs chez les parents de jour.
 2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d’ouverture
 
-soient au minimum de
-a
-
-11,5 heures par jour pendant au moins 235 jours par année pour les garderies,
-
-b
-
-1,5 heure par jour pendant au moins 190 jours par année pour les cantines.
-
+soient au minimum de 11,5 heures par jour pendant au moins 235 jours par année pour les garderies.
+[Teneur du 28. 5. 2008]
 3 Les structures d’accueil extrafamilial ayant des horaires réduits sont rétribuées au prorata des heures
 
 d’ouverture.
 Art. 52
-2. Repas
-Les coûts normatifs des repas sont égaux aux montants facturés aux parents ou aux répondants
-conformément à l’article 44.
+... [Abrogé le 23. 4. 2008]
 Art. 53
 Rétribution d’autres frais
 1 Durant la phase de mise sur pied d’une prestation, la SAP peut autoriser l’admission à la compensation
@@ -700,12 +623,12 @@ a
 
 b
 
-1500 francs par place pour les écoles de jour et les écoles gardiennes.
+... [Abrogée le 28. 5. 2008]
 
 3 Durant les deux premières années d’exploitation, la mise sur pied des associations de parents de jour,
 
-des cantines et des unités d’accueil de l’après-midi peut être rétribuée sous forme forfaitaire à hauteur de
-5000 francs par année au maximum.
+peut être rétribuée sous forme forfaitaire à hauteur de 5000 francs par année au maximum. [Teneur du 28.
+5. 2008]
 4 Les structures d’accueil recevant des subventions de la Confédération au titre du programme
 
 d’impulsion ne perçoivent pas de rétribution supplémentaire au sens des alinéas 1 à 3. [Introduit le 23. 4.
@@ -717,6 +640,7 @@ La SAP peut adapter le montant des rétributions au renchérissement avec effet 
 hauteur de l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
 Art. 55 [Teneur du 23. 4. 2008]
 Calcul
+
 1 Le montant admis à la compensation des charges est calculé sur la base des coûts normatifs pour les
 
 places ou les heures consignées dans l’autorisation d’admission à la compensation des charges et
@@ -744,7 +668,6 @@ coûts normatifs et les coûts effectifs. Les autres principes de calcul défini
 
 l’affectation des montants portés à la com-pensation des charges en sus des coûts effectifs au sens de
 l’alinéa 2. Ces fonds doivent être affectés aux activités des structures d’accueil extrafamilial.
-
 4 Si une commune rembourse à l’organe responsable d’une prestation un montant inférieur aux coûts
 
 normatifs, elle peut porter à la compensation des charges au maximum la somme effectivement versée.
@@ -790,6 +713,7 @@ l’enfance.
 prise en charge d’enfants autres que les parents ou les répondants.
 Art. 59
 Exigences posées aux fournisseurs de prestations 1. Priorité des activités centrales
+
 1 Les activités centrales ont priorité sur les activités élargies.
 2 Dans le cadre des activités centrales, l’accent est mis sur les conseils aux parents ou aux répondants de
 
@@ -823,7 +747,6 @@ puériculture en veillant à ce qu’ils couvrent un bassin de population déter
 
 population soit délimité de manière que l’offre réponde aux besoins tout en étant financièrement
 avantageuse.
-
 3 Les prestations mises sur pied par les organismes responsables doivent être décentralisées de manière
 
 que tous les parents ou répondants domiciliés dans le bassin de population puissent en bénéficier.
@@ -858,6 +781,7 @@ Prestations admises à la compensation des charges selon l’ancien droit
 
 l’ancien droit doivent satisfaire aux exigences de la présente ordonnance dès le 1er janvier 2006. La SAP
 établit à l’intention des communes des autorisations d’admission valables à compter de cette date pour
+
 autant que les prestations remplissent les conditions requises par la présente ordonnance.
 2 Les contributions parentales doivent être perçues conformément aux consignes de la présente
 
@@ -878,9 +802,16 @@ Appendice
 ROB 05–54; en vigueur dès le 1. 8. 2005
 Modifications
 24.8.2005 O
-
 ROB 05–103; en vigueur dès le 1. 8. 2005
 22.3.2007 O
 ROB 07–42; en vigueur dès le 1. 1. 2007
 23.4.2008 O
-ROB 08–55; en vigueur dès le 1. 1. 2008
+ROB 08–55; en vigueur dès le 1. 1. 2008 et le 1. 8. 2008
+Entrée en vigueur
+1. La présente modification entre en vigueur le 1er août 2008, sous réserve du chiffre 2.
+2. Les articles 51, alinéa 1, 53, alinéa 4, 55, alinéas 1 et 2, 56, alinéas 1 et 2 et 65, alinéa 3 entrent
+en vigueur avec effet rétroactif au 1er janvier 2008.
+28.5.2008 O
+ROB 08–64 (art. 20); O sur les écoles à journée continue (OEC); en vigueur dès le 1. 8. 2008
+19.6.2008 O
+ROB 08–70; en vigueur dès le 1. 8. 2008
