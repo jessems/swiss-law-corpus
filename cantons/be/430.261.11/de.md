@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.11"
 title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse (BLVK)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/116129/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/116139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
 format: "pdf"
 ---
@@ -35,3 +35,5 @@ BAG 07–58, in Kraft am 1. 1. 2007
 BAG 07–77, in Kraft am 1. 1. 2007
 21.11.2007 R
 BAG 08–2, in Kraft am 1. 1. 2008 bzw. 1. 8. 2008
+25.6.2008 R
+BAG 08–81, in Kraft am 1. 8. 2008
