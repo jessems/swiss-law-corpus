@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.64"
 title: "Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schweizerische Sportmittelschule Engelberg"
 lang: "de"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/69364/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/69367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13570"
 format: "pdf"
 ---
@@ -53,11 +53,13 @@ Kanton Obwalden haben, wird der Sportmittelschule, sofern die Beitragsvoraussetz
 Kantonsbeitrag entrichtet:
 a. für das Gymnasium: Beitrag gemäss jeweiligem Ansatz für Gymnasien
 im Regionalen Schulabkommen Innerschweiz4, zusätzlich eines
-Zuschlags von Fr. 2 800.–;
-b. für die Hotelhandelsschule: Beitrag gemäss jeweiligem Ansatz für
-Handelsschulen im Regionalen Schulabkommen Innerschweiz5;
-c. für die 3. Sekundarklasse: hälftiger Beitrag gemäss jeweiligem Ansatz für
-Gymnasien im Regionalen Schulabkommen Innerschweiz6.
+Zuschlags von Fr. 4 000.–;
+b. für die Hotelhandelsschule: Beitrag gemäss Ansatz für Handelsschulen
+im Regionalen Schulabkommen Innerschweiz5, zusätzlich eines
+Zuschlags von Fr. 4 000.–;
+c. für die 3. Sekundarklasse: hälftiger Beitrag gemäss Ansatz für
+Gymnasien im Regionalen Schulabkommen Innerschweiz6, zusätzlich
+eines Zuschlags von Fr. 2 000.–.
 Art. 3
 1
 
@@ -70,8 +72,11 @@ Bereich, welche allein von der Sportmittelschule festgelegt werden, erfüllen:
 a. die kantonalen Promotionsbedingungen für die Sekundarschule oder
 Orientierungsstufe;
 
-Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus
-dem Kanton Obwalden in die Schweiz. Sportmittelschule Engelberg 414.64
+Vereinbarung über die Aufnahme von Schülerinnen und Schülern
+aus dem Kt. Obwalden in die Schweiz. Sportmittelschule Engelberg
+
+414.64
+
 b. die kantonalen Aufnahmebestimmungen für die Kantonsschule
 Obwalden;
 c. die von der Sportmittelschule festgelegten Aufnahmebedingungen für
@@ -122,9 +127,10 @@ bleibt die Vereinbarung je ein weiteres Jahr in Kraft.
 
 Veröffentlicht durch Aufnahme in die elektronische Gesetzesdatenbank (Art. 3 Bst. c
 des Bereinigungsgesetzes vom 30. November 2000 (ABl 2000, 1371); geändert durch
-Nachtrag vom 27. Februar 2007, in Kraft ab Schuljahr 2007/2008 (ABl 2007, 506)
+Nachtrag vom 27. Februar 2007, in Kraft ab Schuljahr 2007/2008 (ABl 2007, 506), und
+Nachtrag vom 10. Juni 2008, in Kraft ab Schuljahr 2008/2009 (ABl 2008, 1108)
 GDB 410.1
-Fassung gemäss Nachtrag vom 27. Februar 2007
+Fassung gemäss Nachtrag vom 10. Juni 2008
 GDB 410.3
 GDB 410.3
 GDB 410.3
