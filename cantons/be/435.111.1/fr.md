@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/114882/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/114913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ l’enseignement secondaire du 2e degré et de la formation professionnelle est 
 2.1 Formations transitoires
 Art. 2
 Procédure d’admission
-. Année scolaire de préparation professionnelle
+1. Année scolaire de préparation professionnelle
 1 La procédure d’admission se compose des éléments suivants:
 
 a
@@ -197,6 +197,11 @@ d’apprentissage ou l’enseignement sous forme de blocs, les dispositions s’
 2 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut autoriser des exceptions dans des ca
 3 Il peut fixer la date du début ou de la fin des vacances, dans l’intérêt d’une coordination cantonale ou intercantonale.
 
+Art. 10a [Introduit le 27. 5. 2008]
+Leçons n’ayant pas lieu
+
+La direction d’école peut décider que des leçons n’auront pas lieu afin de prendre, dans des cas particuliers, des mesures d’orga
+compromettre la réussite de la formation.
 Art. 11
 Début de l’année scolaire
 1 Dans les écoles professionnelles, l’année scolaire commence en règle générale le 1er août sur le plan administratif.
@@ -248,10 +253,11 @@ demande motivée, à fréquenter une école en dehors du canton, pour autant que
 Art. 16
 Dispense de cours de sport
 La direction d’école peut dispenser de cours de sport les personnes qui effectuent une deuxième formation.
+
 Art. 17
 Evaluation des prestations
 
-1 Les prestations sont évaluées dans des bulletins semestriels et finaux par des notes allant de 6 à 1, calculées au demipoint prè
+1 Les prestations sont évaluées dans des bulletins semestriels et finaux par des notes allant de 6 à 1, calculées au demi-point pr
 
 2 Les notes semestrielles sont calculées à partir des différentes notes individuelles obtenues à l’écrit et à l’oral. La note 1 est attri
 
@@ -315,9 +321,9 @@ mathématiques et dans la discipline Natur – Mensch – Mitwelt , à suivre l�
 
 2 L’autorité compétente pour l’école obligatoire évalue l’aptitude à suivre l’enseignement en ESC et notifie son appréciation sous
 
-3 L’évaluation est faite de manière analogue à celle prévue pour l’admission à l’enseignement gymnasial en 9e année scolaire pa
+3 L’évaluation est faite de manière analogue à celle prévue pour la fréquentation de l’enseignement gymnasial de 9e année réglé
 
-3juillet 1997 concernant l’accès à la formation gymnasiale et l’enseignement dans les écoles de maturité (ODEMa [RSB 433.111.1
+[Teneur du 27. 5. 2008]
 
 4 Si le candidat ou la candidate n’est pas admise sans examen, le représentant légal ou la représentante légale peut l’inscrire à l
 5 Les élèves qui ont leur domicile dans un autre canton sont admis sans examen, s’ils ont suivi l’enseignement gymnasial.
@@ -477,11 +483,11 @@ Commission d’examen, composition et tâches
 
 Le conseil d’école ou une commission d’examen conforme au règlement d’école surveille les examens, statue sur leur résultat et
 Art. 33c [Introduit le 15. 1. 2008]
+
 Branches de diplôme
 
 Comptent pour le diplôme les branches fondamentales, la branche spécifique, les branches complémentaires choisies et les bran
 professionnel.
-
 Art. 33d [Introduit le 15. 1. 2008]
 Notes d’école
 Les notes de bulletin des deux derniers semestres au cours desquels la branche a été enseignée forment les notes d’école.
@@ -549,10 +555,10 @@ a suivi le cours préparatoire préparant à une formation dans les arts visuels
 3 Le contenu, l’étendue et la durée des examens sont régis par un règlement d’admission approuvé par la Direction de l’instructio
 
 2.6 Maturité professionnelle (MP)
+
 2.6.1 Admission dans une filière de maturité professionnelle en cours d’apprentissage (EMP 1)
 Art. 35
 Admission sans examen et examen d’aptitude
-
 1 Est admis sans examen dans une EMP 1 quiconque, à la fin du premier semestre de 9e année,
 
 a
@@ -562,14 +568,17 @@ dans la partie germanophone du canton, suit l’enseignement gymnasial,
 b
 
 dans la partie germanophone du canton est jugé apte, en ce qui concerne les compétences (niveau «école secondaire») et l’
-l’apprentissage en allemand, en français, en mathématiques et dans la discipline Natur–Mensch–Mitwelt , à suivre l’enseigne
-sens des dispositions régissant le passage à l’enseignement gymnasial en 9e année selon l’annexe 1 ODEMa [RSB 433.111.
+l’apprentissage en allemand, en français, en mathématiques et dans la discipline Natur–Mensch–Mitwelt, à suivre l’enseignem
+sens des dispositions régissant la recommandation pour la fréquentation de l’enseignement gymnasial de 9e année figurant d
+moyennes, [Teneur du 27. 5. 2008]
 
 c
 
-dans la partie francophone du canton, fréquente une classe/ section p.
+dans la partie francophone du canton, fréquente une «section préparant aux écoles de maturité (section p)». [Teneur du 27. 5
 
-2 La durée des épreuves et les modalités de détail concernant l’examen sont réglées dans le règlement de l’école.
+2 Dans la partie germanophone du canton, l'autorité compétente pour l'école obligatoire juge l'aptitude du candidat ou de la cand
+
+son appréciation sous forme de décision.
 
 3 Si le candidat ou la candidate n’est pas admise sans examen, le représentant légal ou la représentante légale peut l’inscrire à l
 4 L’accès à l’EMP à orientation artistique suppose la réussite d’un examen d’aptitude.
@@ -754,6 +763,7 @@ Décision d’admission
 2.6.2 Admission en école de maturité professionnelle pour les professionnels qualifiés (EMP 2)
 Art. 46
 EMP 2 commerciale
+
 1 Est admis sans examen dans une EMP 2 commerciale quiconque
 
 a
@@ -939,6 +949,7 @@ Langue d’examen
 La langue d’examen correspond à celle dans laquelle a été dispensé l’enseignement. Pour les cours donnés en deux langues, le
 dans laquelle il ou elle souhaite passer l’examen.
 Art. 59
+
 Conservation des travaux d’examen
 
 Les travaux écrits et les procès-verbaux des examens oraux sont conservés par l’école jusqu’à l’expiration du délai de recours ou
@@ -949,7 +960,6 @@ Examen de MP en ESC
 1 L’examen de diplôme constitue la base de l’examen de MP dans la mesure où l’enseignement dans les branches de diplôme, q
 
 proposé au niveau MP. Les candidats et les candidates des EMP doivent se soumettre dans ce cas à un examen supplémentaire
-
 branches de diplôme.
 
 2 L’examen dans la branche «travaux pratiques» doit être passé dans les trois ans suivant l’examen de diplôme ou l’examen sup
@@ -1006,6 +1016,7 @@ l’expert ou de l’experte en chef et établit la liste des candidats et candi
 ab
 Art. 66
 Expert en chef, experte en chef
+
 L'expert ou l'experte en chef
 a
 
@@ -1100,6 +1111,7 @@ Art. 70b [Introduit le 6. 3. 2007]
 
 La note finale dans le domaine de qualification «culture générale» correspond à la moyenne arithmétique, arrondie à une décima
 l’article 70a.
+
 Art. 70c [Introduit le 6. 3. 2007]
 4. EIS
 1 L’EIS sanctionne les domaines d’enseignement «Société» et «Langue/Communication».
@@ -1275,7 +1287,6 @@ contribution à ce service de garde d’enfants.
 
 question. L’organisation formatrice rend des comptes sur son utilisation.
 Art. 77
-
 Formations portant sur des thèmes spécifiques conformément à l’article 104, alinéa 1, lettre d OFOP
 1 Les activités concernant les domaines et les contenus suivants donnent droit à une subvention:
 
@@ -1391,6 +1402,7 @@ Art. 79
 1 Des subventions peuvent être accordées, sur demande, à des institutions ou des groupes d’experts appartenant à des organisa
 
 appel à des conseillers et conseillères externes qualifiés en vue du développement de la qualité.
+
 2 Les conditions suivantes doivent être respectées:
 
 a
@@ -1492,6 +1504,7 @@ e
 le conseil et le soutien de personnes dans des conditions économiques difficiles, éprouvant des difficultés particulières à s’ins
 
 Art. 83
+
 Offre élargie
 L’offre élargie de l’orientation scolaire et professionnelle au sens de l’article 112, alinéa 1 OFOP comprend
 a
@@ -1524,7 +1537,7 @@ Art. 84
 
 1 Pour la procédure d’appel d’offres de formation, les valeurs-seuils et les types de procédure définis pour les prestations de serv
 
-publics (LCMP [RSB 731.2]) sont applicables.
+publics (LCMP) [RSB 731.2] sont applicables.
 2 Un appel d’offres se fait dans la Feuille officielle scolaire et dans les journaux spécialisés appropriés.
 3 Une adjudication intervient en fonction des critères de qualité et de prix.
 4 L’adjudication est notifiée et motivée par écrit. Elle ne peut être attaquée par les voies de recours ordinaires.
@@ -1688,7 +1701,6 @@ Art. 93
 1 L’indemnité versée aux experts et expertes de MP se monte à 12 francs pour un examen écrit de deux heures, à 18 francs pou
 
 un examen de quatre heures. Le montant versé équivaut à huit examens au moins.
-
 2 L’indemnité versée aux experts et expertes de MP se monte à 15 francs par candidat ou candidate pour les examens oraux de
 
 au moins à huit examens par demi-journée ou à douze examens par jour.
@@ -1755,3 +1767,5 @@ Modifications
 ROB 07–38; en vigueur dès le 1. 4. 2007
 15.1.2008 OD
 ROB 08–13; en vigueur dès le 1. 3. 2008
+27.5.2008 OD
+ROB 08–65 (art. 149); O de Direction sur les écoles moyennes (ODEM); en vigueur dès le 1. 8. 2008
