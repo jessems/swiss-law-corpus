@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/112089/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/112093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 412.11
 2)
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2008 – 5
 
 412.111
 2
@@ -150,7 +150,7 @@ Fassung gemäss Änderung vom 23. Nov. 1999 (GS 26, 483); in Kraft am 1. Aug. 20
 2)
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2008 – 5
 
 412.111
 2
@@ -201,20 +201,59 @@ Fassung gemäss Änderung vom 31. Aug. 1999 (GS 26, 391); in Kraft am 1. Aug. 20
 § 8 bis 1)
 Schulaufsicht
 1
-Die Schulaufsicht prüft die Einhaltung gesetzlicher Bestimmungen und
-kantonaler Vorgaben an den gemeindlichen und privaten Schulen. Dabei prüft
-sie insbesondere die Gleichwertigkeit der Angebote der einzelnen Schulen sowie die Lehrberechtigungen der Lehrpersonen.
+Die Schulaufsicht prüft die Einhaltung der gesetzlichen Bestimmungen
+sowie kantonaler Vorgaben an den gemeindlichen und privaten Schulen und
+beantragt der Direktion für Bildung und Kultur aufgrund der Ergebnisse
+allenfalls notwendige Massnahmen.
+Sie
+a) prüft insbesondere die Gleichwertigkeit der Angebote der einzelnen
+Schulen;
+b) instruiert Gesuche für die Zulassung von Privatschulen;
+c) überprüft die Lehrberechtigung der Lehrpersonen;
+d) ist kantonale Informationsstelle bei Schuleintritten ausserkantonaler oder
+ausländischer Kinder;
+e) leitet das Übertrittsverfahren von der 6. Primarklasse in die 1. Klasse der
+Sekundarstufe I und den Wechsel von der 1. Klasse der Sekundarschule
+ins Gymnasium;
+f) berät Schulleitungen in Belangen der Schulorganisation sowie der Schulgesetzgebung.
 2
-Sie ist kantonale Kontaktstelle bei Schuleintritten ausserkantonaler oder
-ausländischer Kinder. Sie leitet das Übertrittsverfahren von der Primarstufe
-an die Sekundarstufe I.
+Die Schulaufsicht ist berechtigt, die für ihren Tätigkeitsbereich notwendigen Unterlagen von den gemeindlichen Schulen sowie den Privatschulen
+einzuverlangen.
+§ 8ter 1)
+Externe Schulevaluation
+1
+Die externe Schulevaluation prüft an den gemeindlichen Schulen sowie
+an den Privatschulen alle drei bis fünf Jahre systematisch die Qualität der
+Schulen.
+Sie beurteilt
+a) die Erfüllung des Bildungs- und Erziehungsauftrages;
+b) das interne Qualitätsmanagement;
+c) die Organisation der Schule;
+d) die Wirkung der Schule als pädagogische Einheit;
+e) die Umsetzung der kantonalen Schwerpunkte der Bildungsziele und der
+Schwerpunkte der Schule selbst;
+f) die Qualität des Lehrens und Lernens;
+g) die operative Führung der Schule.
+1)
+
+Fassung gemäss Änderung vom 8. Juli 2008 (GS 29, 849); in Kraft am 1. Aug. 2008.
+
+5
+2. A. – 1. 8. 2008 – 5
+
+412.111
+2
+Die externe Schulevaluation führt die Evaluation zeitlich und inhaltlich
+in Absprache mit der Schulleitung durch. Die Evaluationsthemen und Qualitätskriterien werden mit ihr schriftlich vereinbart. Die Schulleitung stellt die
+erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen
+Vorbereitungen.
 3
-Sie berät Schulleitungen in Belangen der Schulorganisation sowie der
-Schulgesetzgebung. Diese melden der Schulaufsicht jährlich die von der
-Schulkommission beschlossenen schul- und unterrichtsfreien Halbtage.
+Die externe Schulevaluation verfasst für die Schule, die Schulleitung
+und die Schulkommission einen Bericht mit den Ergebnissen und entsprechenden Entwicklungshinweisen. Sie erstellt jährlich zuhanden des Bildungsrates einen zusammenfassenden Bericht.
 4
-Die Schulaufsicht instruiert Gesuche für die Zulassung von Privatschulen.
-§ 92)
+Die Schule erstellt aufgrund des Evaluationsberichtes innert drei Monaten zuhanden des Amtes für gemeindliche Schulen einen Massnahmenplan.
+
+§ 91)
 Lehrmittel
 1
 Der Einkauf, die Lagerung und Verteilung der von der Direktion für
@@ -237,14 +276,12 @@ Lehrausgängen;
 b) Reise-, Verpflegungs- und Unterkunftskosten bei Schulreisen und freiwilligen Schul- und Klassenlagern, insbesondere auch bei Lagern im Rahmen der Sportwoche;
 c) Kosten für die Mittagsverpflegung und Betreuungsangebote;
 d) Schulbus;
+
 1)
-2)
 
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+6
+
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
-
-5
-2. A. – 10. 4. 2008 – 4
 
 412.111
 e) zusätzliche Schulangebote gemäss § 19 des Schulgesetzes;
@@ -285,9 +322,10 @@ Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigt
 kantonalen Finanzierungsentscheid, entfällt der Kantonsbeitrag.
 1)
 
-6
-
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+
+7
+2. A. – 1. 8. 2008 – 5
 
 412.111
 § 11ter 1)
@@ -328,11 +366,10 @@ der die gemeindlichen Kindergärten und Schulen ärztlich zu betreuen hat.
 1)
 2)
 
+8
+
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
 BGS 861.52
-
-7
-2. A. – 10. 4. 2008 – 4
 
 412.111
 2
@@ -372,9 +409,10 @@ Der Schularzt erstattet jährlich dem Kantonsarzt zuhanden der Direktion
 für Bildung und Kultur einen Tätigkeitsbericht.1)
 1)
 
-8
-
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+
+9
+2. A. – 1. 8. 2008 – 5
 
 412.111
 B. Schulzahnarzt-Dienst
@@ -416,8 +454,7 @@ Fassung gemäss Änderung vom 19. Dez. 2006 (GS 28,949); in Kraft am 23. Dez. 20
 Aufgehoben durch Änderung vom 19. Dez. 2006 (GS 28, 949); in Kraft am 23. Dez. 2006.
 1)
 
-9
-2. A. – 10. 4. 2008 – 4
+10
 
 412.111
 b) die Beratung von Eltern, Lehrpersonen, Fachstellen und Schulbehörden
@@ -457,7 +494,8 @@ Ratsuchenden an Dritte weitergegeben werden.
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 Aufgehoben durch Änderung vom 21. Aug. 2007.
 
-10
+11
+2. A. – 1. 8. 2008 – 5
 
 412.111
 § 21
@@ -502,8 +540,7 @@ eine befristete Lehrbewilligung.
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 
-11
-2. A. – 10. 4. 2008 – 4
+12
 
 412.111
 6
@@ -544,7 +581,8 @@ Schuljahres über die angeordneten Betreuungen.
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
 BGS 411.2
 
-12
+13
+2. A. – 1. 8. 2008 – 5
 
 412.111
 2
@@ -589,8 +627,7 @@ BGS 412.35
 1)
 2)
 
-13
-2. A. – 10. 4. 2008 – 4
+14
 
 412.111
 7. Abschnitt
@@ -628,7 +665,8 @@ zu regeln.
 BGS 171.1
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 
-14
+15
+2. A. – 1. 8. 2008 – 5
 
 412.111
 8. Abschnitt
@@ -668,8 +706,7 @@ und nach einer Stellungnahme der Finanzdirektion nach Massgabe der verfügbaren 
 Aufgehoben durch Änderung vom 15. Jan. 2008 (GS 29, 623).
 Fassung gemäss Änderung vom 9. Juli 2002 (GS 27, 439); in Kraft am 20. Juli 2002.
 
-15
-2. A. – 10. 4. 2008 – 4
+16
 
 412.111
 9. Abschnitt
@@ -711,7 +748,8 @@ Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 SchulG anbegehren, 
 Fassung gemäss Änderung vom 15. Mai 2007 (GS 29, 199); in Kraft am 26. Mai 2007.
 BGS 412.117
 
-16
+17
+2. A. – 1. 8. 2008 – 5
 
 412.111
 3
@@ -756,8 +794,7 @@ Bildung und Kultur für die Dauer von vier Jahren ernannt.
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 
-17
-2. A. – 10. 4. 2008 – 4
+18
 
 412.111
 Sie hat folgende Aufgaben:
@@ -803,7 +840,8 @@ GS 21, 151
 1)
 2)
 
-18
+19
+2. A. – 1. 8. 2008 – 5
 
 412.111
 § 40
@@ -815,8 +853,7 @@ obigen Anforderungen anzupassen.
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 
-19
-2. A. – 10. 4. 2008 – 4
+20
 
 412.111
 Anhang I
@@ -869,8 +906,8 @@ Stelle für Sonderpädagogik (SfS)
 
 SPD stellt Antrag zuhanden der
 Stelle für Sonderpädagogik:
-Schulungsform
 
+Schulungsform
 
 Durchführungsstelle
 
@@ -921,9 +958,6 @@ nein
 Verlängerung
 aus Sicht Soschu
 notwendig?
-ja
-
-20
 
 Sonderschulung gemäss Antrag
 und Finanzierungsmodalität
@@ -932,6 +966,11 @@ bei 'ja': Prozess startet erneut bei
 Rektorin/ Rektor
 bei 'nein': Mitteilung an Rektorin /
 Rektor
+
+ja
+
+21
+2. A. – 1. 8. 2008 – 5
 
 412.111
 Anhang II
@@ -983,11 +1022,10 @@ Verlängerung
 aus Sicht HPD
 notwendig?
 
+ja
+
+22
+
 bei 'ja' Antrag auf Verlängerung
 an Stelle für Sonderpädagogik
 bei 'nein': Abschluss der Massnahme
-
-ja
-
-21
-2. A. – 10. 4. 2008 – 4
