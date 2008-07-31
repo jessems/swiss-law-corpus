@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.111"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/2073/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/2078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/748"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Verordnung
 Vom 28. Juni 1995
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 7 des Schulgesetzes vom 17. März 1981 1) und § 24 des
-Dekrets über die Organisation der Mittelschulen (Mittelschuldekret) vom
-20. August 1991 2), 3)
+gestützt auf § 7 des Schulgesetzes vom 17. März 19811), § 24 Abs. 2 des
+Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 2)
+sowie die §§ 8a Abs. 2, 8b Abs. 2 und 24 des Dekrets über die Organisation der Mittelschulen (Mittelschuldekret) vom 20. August 19913), 4)
 beschliesst:
 
 A. Schülerinnen und Schüler
@@ -39,26 +39,27 @@ Zeitspanne. Sie sind den Bestimmungen über die Promotion nicht unterstellt. Die
 Schulleitung festgelegt.
 
 1) SAR 401.100
-2) SAR 423.110
-3) Fassung gemäss Verordnung vom 15. Oktober 2003, in Kraft seit 1. Dezember
+2) SAR 422.200
+3) SAR 423.110
+4) Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008
 
-2003 (AGS 2003 S. 253).
+(AGS 2008 S. 142).
 
 1
 
 423.111
 
-Mittelschulverordnung
-
 Stundentafel,
 Praxisaufenthalt
-Handelsmittelschule
+Handels- oder
+Informatikmittelschule
+
+Mittelschulverordnung
 
 § 1a 1)
 Die Fächer der Maturitäts- und Berufsmaturitätslehrgänge, die Anzahl
 Wochenlektionen pro Fach sowie der betriebliche Praxisaufenthalt für die
-Erlangung der Berufsmaturität an der Handelsmittelschule sind in den
-Anhängen festgelegt.
+Erlangung der Berufsmaturität an der Handels- oder Informatikmittelschule sind in den Anhängen festgelegt.
 § 2
 Die Studierenden sind verpflichtet, den Unterricht in den obligatorischen
 Fächern und in den gewählten Freifächern regelmässig zu besuchen. 2)
@@ -102,9 +103,9 @@ Das Departement Bildung, Kultur und Sport entscheidet über allfällige
 zusätzliche schulfreie Tage.
 1
 
-1) Fassung gemäss Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
+1) Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008
 
-(AGS 2002 S. 99).
+(AGS 2008 S. 142).
 2) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
 
 (AGS 1999 S. 132).
@@ -192,45 +193,46 @@ die 1. Klasse
 
 § 9
 1
-Die ordentliche Aufnahme in die 1. Klasse des Gymnasiums und der
-Handelsmittelschule erfolgt über die Abschlussprüfung an den Bezirksschulen, nach Massgabe der entsprechenden Gesetzgebung. 2)
+In die 1. Klasse des Gymnasiums, der Handelsmittelschule und der
+Informatikmittelschule wird definitiv aufgenommen, wer an der Bezirksschulabschlussprüfung die Übertrittsberechtigung erlangt hat. Mit einer
+Probezeit wird aufgenommen, wer im Zeugnis für das erste Semester der
+4. Klasse der Bezirksschule in denjenigen Fächern, die bei der Abschlussprüfung den Erfahrungsteil bilden, einen Notendurchschnitt von
+mindestens 4,7 beziehungsweise 4,4 erzielt hat. Die Zeugnisnoten in den
+Fächern Musik und Zeichnen werden dabei zu einer Note
+zusammengefasst. 2)
 2
 Nach den Bestimmungen über die Abschlussprüfung an den aargauischen Bezirksschulen richtet sich auch das Anmeldeverfahren und der
 -termin.
 2bis
 Für Schülerinnen und Schüler der aargauischen Sekundarschule erfolgt
-die Aufnahme in die 1. Klasse der Handelsmittelschule über eine Aufnahmeprüfung. Für diese gelten die entsprechenden Bestimmungen der
-Verordnung über die Organisation der Fachmittelschulen (V Organisation
-FMS) vom 30. Juni 1993 3). Die Aufnahmeprüfungskommission ist dieselbe wie bei der FMS. 4)
+die definitive Aufnahme in die 1. Klasse der Handelsmittelschule und der
+Informatikmittelschule über eine Aufnahmeprüfung. Für diese gelten die
+entsprechenden Bestimmungen der Verordnung über die Organisation der
+Fachmittelschulen (V Organisation FMS) vom 30. Juni 1993 3). Die Aufnahmeprüfungskommission ist dieselbe wie bei der FMS. 4)
 3
-Die Aufnahme erfolgt auf Probe, nach Massgabe der Bestimmungen
-über die Promotion.
+… 5)
 § 10
-1
 Die ausserordentliche Aufnahme in die 1. Klasse erfolgt über eine Aufnahmeprüfung auf dem Niveau der Abschlussprüfung an den Bezirksschulen und mit der entsprechenden Fächerkombination.
 2
 Die schriftlichen Prüfungen in den einzelnen Fächern sind inhaltlich
 identisch mit denjenigen der Bezirksabschlussprüfung desselben Jahres
 und finden zum gleichen Zeitpunkt statt. Die mündlichen Teilprüfungen
 werden von den jeweiligen Mittelschulen individuell erarbeitet und organisiert.
-3
-Der Anmeldetermin für die Aufnahmeprüfung wird vom Departement
-Bildung, Kultur und Sport auf Vorschlag der Rektorenkonferenz jeweils
-öffentlich ausgeschrieben. 5)
-4
-Über das Bestehen oder Nichtbestehen der Aufnahmeprüfung entscheidet die Schulleitung unter Beizug von Mitgliedern der Schul1) Fassung gemäss Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
+1
+
+1) Fassung gemäss Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
 
 (AGS 2002 S. 99).
-2) Fassung gemäss Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
+2) Fassung gemäss Verordnung vom 13. Februar 2008, in Kraft seit 1. August
 
-(AGS 2002 S. 99).
+2008 (AGS 2008 S. 99).
 3) SAR 423.311
-4) Fassung gemäss Verordnung über die Organisation der Fachmittelschulen (V
+4) Fassung gemäss Verordnung vom 13. Februar 2008, in Kraft seit 1. August
 
-Organisation FMS) vom 21. Dezember 2005, in Kraft seit 1. März 2006 (AGS
-2006 S. 7).
-5) Fassung gemäss Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
-(AGS 2002 S. 99).
+2008 (AGS 2008 S. 99).
+5) Aufgehoben durch Verordnung vom 13. Februar 2008, in Kraft seit 1. August
+
+2008 (AGS 2008 S. 99).
 
 4
 
@@ -238,12 +240,16 @@ Mittelschulverordnung
 
 423.111
 
-kommission als Experten beziehungsweise Expertinnen. Die Aufnahmeprüfung kann einmal wiederholt werden. 1)
+3
+Der Anmeldetermin für die Aufnahmeprüfung wird vom Departement
+Bildung, Kultur und Sport auf Vorschlag der Rektorenkonferenz jeweils
+öffentlich ausgeschrieben. 1)
+4
+Über das Bestehen oder Nichtbestehen der Aufnahmeprüfung entscheidet die Schulleitung unter Beizug von Mitgliedern der Schulkommission als Experten beziehungsweise Expertinnen. Die Aufnahmeprüfung kann einmal wiederholt werden. 2)
 5
-Die Aufnahme erfolgt auf Probe, nach Massgabe der Bestimmungen
-über die Promotion.
+… 3)
+
 § 11
-1
 Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums Ausserordentlich
 Aufnahme von
 als Studierende aufgenommen werden. Über die Aufnahme entscheidet eStudierenden
@@ -255,87 +261,97 @@ Absatz 2.
 abzulegen auf dem Niveau der entsprechenden Klasse, soweit sie nicht die
 Voraussetzungen der Freizügigkeit gemäss § 11 Abs. 3 des Dekrets über
 die Organisation der Mittelschulen (Mittelschuldekret) vom 20. August
-1991 2) erfüllen. Umfang und Dauer der Prüfung werden von der
+1991 4) erfüllen. Umfang und Dauer der Prüfung werden von der
 Schulleitung auf Grund der Besonderheiten des Einzelfalls festgelegt.
 Über das Bestehen oder Nichtbestehen entscheidet die Schulleitung unter
 Beizug von Mitgliedern der Schulkommission als Experten
 beziehungsweise Expertinnen. Die Aufnahmeprüfung kann einmal
-wiederholt werden. 3)
+wiederholt werden. 5)
 3
-Studierende, die gestützt auf § 11 Abs. 3 des Dekrets über die Organisation der Mittelschulen eintreten, behalten ihren bisherigen Promotionsstatus bei. 4)
+Studierende, die gestützt auf § 11 Abs. 3 des Dekrets über die Organisation der Mittelschulen eintreten, behalten ihren bisherigen Promotionsstatus bei. 6)
+1
+
 § 12
 Über die Aufnahme von Hospitantinnen und Hospitanten entscheidet die Aufnahme von
 Hospitantinnen
 Schulleitung.
 und Hospitanten
-§ 12a 5)
-1
-Studierende, die in die 1. Klasse des Gymnasiums eintreten, können im Aufnahme in
-Rahmen der verfügbaren Plätze in einen zweisprachigen Lehrgang aufge- zweisprachige
-Lehrgänge
-nommen werden.
+1) Fassung gemäss Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
 
-1) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
+(AGS 2002 S. 99).
+2) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
 
 (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 268).
-2) SAR 423.110
-3) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
+3) Aufgehoben durch Verordnung vom 13. Februar 2008, in Kraft seit 1. August
+
+2008 (AGS 2008 S. 99).
+4) SAR 423.110
+5) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
 
 (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 269).
-4) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
+6) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
 
 (AGS 1999 S. 132).
-5) Eingefügt durch Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
-
-2005 S. 144).
 
 5
 
 423.111
 
+Aufnahme in
+zweisprachige
+Lehrgänge
+
 Mittelschulverordnung
 
+§ 12a 1)
+1
+Studierende, die in die 1. Klasse des Gymnasiums eintreten, können im
+Rahmen der verfügbaren Plätze in einen zweisprachigen Lehrgang aufgenommen werden.
+2
 Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet das Departement Bildung, Kultur und Sport über die Aufnahme
 nach Massgabe der Leistungen an der Bezirkschulabschluss- beziehungsweise an der Aufnahmeprüfung.
 3
 Über die Vergabe von im Laufe eines Lehrgangs frei werdenden Plätzen
 entscheidet die Schulleitung auf Grund der Leistungen in den Promotionsfächern.
-2
 
-III. ... 1)
-§§ 13 und 14 2)
+III. 2)
+§§ 13 und 14 3)
 
 B. Lehrkräfte und übriges Personal
 I. Lehrkräfte
-§§ 15–20 3)
+§§ 15–20 4)
 
 Abteilungslehreramt
 
-§ 21 4)
+§ 21 5)
 Der Rektor bzw. die Rektorin setzt für jede Abteilung eine Abteilungslehrkraft ein.
 2
 Das Abteilungslehreramt umfasst insbesondere die Betreuung der
-Abteilung und der Schülerinnen und Schüler, deren Vertretung, den Kontakt zu den Eltern und deren Beratung sowie organisatorische und administrative Arbeiten.
-1
+Abteilung und der Schülerinnen und Schüler, deren Vertretung, den Kon1
 
-1) Aufgehoben durch Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
+1) Eingefügt durch Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 144).
+2) Aufgehoben durch Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
 
 (AGS 1999 S. 132).
-2) Aufgehoben durch Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
+3) Aufgehoben durch Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
 
 (AGS 1999 S. 132).
 durch Verordnung über die Anstellung und Löhne der
 Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 (AGS 2004 S. 269).
-4) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
+5) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
 (AGS 1999 S. 132).
-3) Aufgehoben
+4) Aufgehoben
 
 6
 
 Mittelschulverordnung
 
 423.111
+
+takt zu den Eltern und deren Beratung sowie organisatorische und administrative Arbeiten.
 
 II. Übriges Personal
 § 22
@@ -364,7 +380,6 @@ Teilnahme ist für die Mitglieder obligatorisch. 4)
 3
 Die Delegation der Schülerschaft wird zu allen Geschäften eingeladen,
 mit Ausnahme von Disziplinarfällen und personellen Entscheiden.
-
 1) Aufgehoben
 
 durch Verordnung über die Anstellung und Löhne der
@@ -394,7 +409,7 @@ von der Rektorin zugewiesenen Geschäfte.
 Sie kann der Schulleitung in allen mit der Schule zusammenhängenden
 Fragen Anträge zur Prüfung unterbreiten.
 
-II. ... 2)
+II. 2)
 § 26 3)
 
 III. Abteilungskonferenz 4)
@@ -662,7 +677,7 @@ den kantonalen Vorgaben für das Qualitätsmanagement;
 die Behandlung der ihr vom Departement Bildung, Kultur und Sport
 zugewiesenen Geschäfte.
 
-F. ... 1)
+F. 1)
 § 42 2)
 
 G. Schlussbestimmungen
@@ -726,9 +741,9 @@ erfüllen.
 
 Mittelschulverordnung
 
-Anhang 1 1)
+Anhang 1 1) 2) 3)
 
-I. Stundentafel Maturitätslehrgänge 2) 3)
+I. Stundentafel Maturitätslehrgänge
 A. Obligatorische Fächer
 
 Klasse
@@ -741,43 +756,23 @@ Klasse
 4.
 
 4
-
 3
-
 3
-
-4
-
-1. Grundlagenfächer
-Deutsch
-Französisch oder (ab 3. Klasse) Italienisch
-
-3
-
-3
-
-3
-
-3
-
-Englisch
-
-3
-
-3
-
-3
-
-3
-
-Mathematik
-
 4
 
 3
-
+3
+3
 3
 
+3
+3
+3
+3
+
+4
+3
+3
 4
 
 –
@@ -799,19 +794,45 @@ Mathematik
 2
 2
 1*
+2
 
 2
 2
 2
+3
 
 2
 1.5*
 –
+2
 
 2
 –
 –
+–
 
+2. Schwerpunktfach 2)
+3. Ergänzungsfach 2)
+4. Maturaarbeit
+5. Kantonale Fächer
+
+–
+
+–
+
+6
+
+6
+
+Akzentfach 2)
+Grundkurs Informatik
+Projektunterricht
+
+1. Grundlagenfächer
+Deutsch
+Französisch oder (ab 3. Klasse) Italienisch
+Englisch
+Mathematik
 Naturwissenschaften:
 – Physik 1)
 – Chemie 1)
@@ -819,64 +840,37 @@ Naturwissenschaften:
 Geistes- und Sozialwissenschaften:
 – Geschichte 1)
 – Geografie 1)
-– Einführung Wirtschaft/Recht 1)
+– Einführung Wirtschaft/ Recht1)
 Bildnerisches Gestalten oder Musik
-
-2. Schwerpunktfach
-
-2)
-
-3. Ergänzungsfach 2)
-
-2
-
-3
-
-2
-
-–
-
-–
-
-–
-
-6
-
-6
-
-–
 
 –
 
 –
 
 4
+
+–
+
+–
+
+–
+
 3/1
 
-4. Maturaarbeit
-5. Kantonale Fächer
-Akzentfach 2)
-
 3
-
-Grundkurs Informatik
-
 1*
-
-–
-
-–
-
-–
-
-Projektunterricht
-
-–
-
 –
 
 3
+–
+–
 
+–
+–
+3
+
+–
+–
 –
 
 6. Sport
@@ -899,32 +893,13 @@ Total Wochenlektionen 3)
 
 33
 
-3
-
-–
-
-–
-
-1) Eingefügt durch Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
-
-(AGS 1999 S. 132).
-von lit. A gemäss Verordnung vom 10. April 2002, in Kraft seit
-1. August 2002 (AGS 2002 S. 151).
-3) Fassung von lit. B gemäss Verordnung vom 22. Mai 2002, in Kraft seit
-1. August 2002 (AGS 2002 S. 171).
-2) Fassung
-
-15
-
-423.111
-
-Mittelschulverordnung
-
 1)
+
 2)
 3)
-
 *
+
+–
 
 Fachbereiche
 Wahlbereiche: siehe Ziffern II. und III. nachfolgend
@@ -932,7 +907,384 @@ Durchschnitt beider Semester
 Die Aufteilung der Jahreslektionen auf die Semester kann unterschiedlich
 erfolgen. Die Schulleitung setzt die Aufteilung fest.
 
+1) Dieser Anhang gilt für diejenigen Studierenden, die vor 2012 ihre Maturitäts-
+
+prüfung ablegen.
+2) Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008
+
+(AGS 2008 S. 142).
+3) Berichtigung: AGS 2008 S. 240
+
+15
+
+423.111
+
+Mittelschulverordnung
+
 B. Freifächer
+
+Klasse
+1.
+
+2.
+
+3.
+
+4.
+
+Griechisch 4)
+
+4
+
+4
+
+4
+
+4
+
+Latein
+
+3
+
+3
+
+3
+
+3/–
+
+Italienisch
+
+3
+
+3
+
+–
+
+–
+
+Spanisch
+
+–
+
+3
+
+–
+
+–
+
+Mathematik-Zusatz
+
+3
+3
+–
+–
+Griechisch kann ab der 3. Klasse als Grundlagenfach an Stelle von Englisch
+gewählt werden. Der Besuch des Englischen bleibt obligatorisch.
+Dieses Freifachangebot wird von den einzelnen Schulen individuell ergänzt.
+4)
+
+II. Fächerangebot an den einzelnen Kantonsschulen
+1. Grundlagenfächer und kantonale Fächer
+Sämtliche Grundlagenfächer und Kantonalen Fächer werden an allen
+Kantonsschulen (KS) geführt.
+Als Akzentfach haben die Studierenden aus den Fächern Latein (Besuch
+an der Bezirksschule vorausgesetzt), moderne Sprachen, Mathematik oder
+Geistes- und Sozialwissenschaften ein Fach auszuwählen.
+
+2. Schwerpunktfächer
+Ausschreibung:
+Italienisch, Spanisch, Physik und Anwendungen der Mathematik, Biologie
+und Chemie, Wirtschaft und Recht, Bildnerisches Gestalten sowie Musik
+(mit Instrumentalunterricht) werden an allen KS ausgeschrieben.
+Latein wird an der Alten KS Aarau und an den KS Baden, Wohlen und
+Zofingen ausgeschrieben. Die anderen KS können es ausschreiben.
+Französisch wird an der Alten und Neuen KS Aarau, der KS Baden und
+der KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
+Philosophie/Pädagogik/Psychologie wird an der Neuen KS Aarau und der
+KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
+
+16
+
+Mittelschulverordnung
+
+423.111
+
+Durchführung:
+Welche der ausgeschriebenen Schwerpunktfachkurse durchgeführt werden, entscheidet der Rektor bzw. die Rektorin gemäss den Vorgaben des
+Regierungsrates.
+
+3. Ergänzungsfächer
+Ausschreibung:
+Sämtliche Ergänzungsfächer können an allen KS ausgeschrieben werden.
+Diese sind: Physik, Chemie, Biologie, Anwendungen der Mathematik,
+Geschichte, Geografie, Philosophie, Religionslehre, Wirtschaft und Recht,
+Pädagogik/Psychologie, Bildnerisches Gestalten, Musik (mit Instrumentalunterricht) und Sport.
+Durchführung:
+Welche der ausgeschriebenen Ergänzungsfachkurse durchgeführt werden,
+entscheidet der Rektor bzw. die Rektorin gemäss den Vorgaben des
+Regierungsrates.
+
+4. Freifächer
+Latein, Italienisch und Spanisch werden an allen KS geführt.
+Griechisch wird an der Alten KS Aarau und an der KS Baden geführt.
+Mathematik-Zusatz wird in gegenseitiger Absprache unter den KS an einzelnen KS geführt.
+Die KS können weitere Freifächer im Rahmen ihres Stundenkontingents
+anbieten.
+
+17
+
+423.111
+
+Mittelschulverordnung
+
+III. Wahlvoraussetzungen der Studierenden
+1. Schwerpunktfach
+Latein als Schwerpunktfach setzt den Besuch des Akzentfaches (evtl.
+Freifaches) Latein in der 1. und 2. Klasse voraus.
+Französisch als Schwerpunktfach setzt voraus, dass Italienisch ab der
+3. Klasse Grundlagenfach wird, was den Besuch des Freifaches Italienisch
+in der 1. und 2. Klasse voraussetzt.
+Italienisch als Schwerpunktfach setzt den Besuch des Freifaches Italienisch in der 1. und 2. Klasse voraus.
+Spanisch als Schwerpunktfach setzt den Besuch des Freifaches Spanisch
+in der 2. Klasse voraus.
+
+2. Unvereinbarkeiten
+Die gleichzeitige Wahl eines Faches als Schwerpunkt- und Ergänzungsfach ist ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem
+Gestalten oder Sport als Ergänzungsfach aus.
+
+18
+
+423.111
+
+Mittelschulverordnung
+
+Anhang 1a 1) 2)
+
+I. Stundentafel Maturitätslehrgänge
+A. Obligatorische Fächer
+
+Klasse
+1.
+
+2.
+
+3.
+
+4.
+
+Deutsch
+
+4
+
+3
+
+3
+
+4
+
+Französisch oder (ab 3. Klasse) Italienisch
+
+3
+
+3
+
+3
+
+3
+
+Englisch
+
+3
+
+3
+
+3
+
+3
+
+Mathematik
+Physik
+
+4
+–
+
+3
+2
+
+3
+2
+
+4
+2
+
+Chemie
+
+2
+
+2
+
+1*
+
+–
+
+Biologie
+
+2
+
+2
+
+2
+
+–
+
+Geschichte
+
+2
+
+2
+
+2
+
+2
+
+Geographie
+
+2
+
+2
+
+1.5*
+
+–
+
+Bildnerisches Gestalten oder Musik
+
+2
+
+3
+
+2
+
+–
+
+2. Schwerpunktfach 1)
+3. Ergänzungsfach 1)
+4. Maturaarbeit
+5. Weiteres obligatorisches Fach
+
+–
+
+–
+
+6
+
+6
+
+Einführung Wirtschaft/Recht
+
+1. Grundlagenfächer
+
+–
+
+–
+
+–
+
+4
+
+–
+
+–
+
+–
+
+3/1
+
+1*
+
+2
+
+–
+
+–
+
+3
+
+3
+
+–
+
+–
+
+1*
+
+–
+
+–
+
+–
+
+6. Kantonale Fächer
+Akzentfach 1
+
+)
+
+Grundkurs Informatik
+Projektunterricht
+
+–
+
+–
+
+3
+
+–
+
+7. Sport
+
+3
+
+3
+
+3
+
+3
+
+Total Wochenlektionen 2)
+
+32
+
+33
+
+34.5
+
+33
+
+1)
+2)
+
+*
+
+Wahlbereiche: siehe Ziffern II. und III. nachfolgend
+Durchschnitt beider Semester
+Die Aufteilung der Jahreslektionen auf die Semester kann unterschiedlich
+erfolgen. Die Schulleitung setzt die Aufteilung fest.
+
+1) Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008
+
+(AGS 2008 S. 142).
+2) Berichtigung: AGS 2008 S. 240
+
+19
+
+423.111
+
+Mittelschulverordnung
+
+B. Freifächer
+Griechisch
+
+3)
 
 Klasse
 1.
@@ -984,27 +1336,18 @@ Spanisch
 Mathematik-Zusatz
 
 3
-
 3
-
 –
-
 –
-
-Griechisch
-
-4)
-
-4)
-
 Griechisch kann ab der 3. Klasse als Grundlagenfach an Stelle von Englisch
 gewählt werden. Der Besuch des Englischen bleibt obligatorisch.
 Dieses Freifachangebot wird von den einzelnen Schulen individuell ergänzt.
+3)
 
-II. Fächerangebot an den einzelnen Kantonsschulen
-1. Grundlagenfächer und kantonale Fächer
-Sämtliche Grundlagenfächer und Kantonalen Fächer werden an allen
-Kantonsschulen (KS) geführt.
+II. Fächerangebote an den einzelnen Kantonsschulen
+1. Grundlagenfächer, obligatorische und kantonale Fächer
+Sämtliche Grundlagenfächer sowie die obligatorischen und kantonalen
+Fächer werden an allen Kantonsschulen (KS) geführt.
 Als Akzentfach haben die Studierenden aus den Fächern Latein (Besuch
 an der Bezirksschule vorausgesetzt), moderne Sprachen, Mathematik oder
 Geistes- und Sozialwissenschaften ein Fach auszuwählen.
@@ -1012,21 +1355,21 @@ Geistes- und Sozialwissenschaften ein Fach auszuwählen.
 2. Schwerpunktfächer
 Ausschreibung:
 Italienisch, Spanisch, Physik und Anwendungen der Mathematik, Biologie
-und Chemie, Wirtschaft und Recht, Bildnerisches Gestalten, sowie Musik
+und Chemie, Wirtschaft und Recht, Bildnerisches Gestalten sowie Musik
 (mit Instrumentalunterricht) werden an allen KS ausgeschrieben.
 Latein wird an der Alten KS Aarau und an den KS Baden, Wohlen und
 Zofingen ausgeschrieben. Die anderen KS können es ausschreiben.
+Französisch wird an der Alten und Neuen KS Aarau, der KS Baden und
+der KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
+Philosophie/Pädagogik/Psychologie wird an der Neuen KS Aarau und der
+KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
 
-16
+20
 
 Mittelschulverordnung
 
 423.111
 
-Französisch wird an der Alten und Neuen KS Aarau, der KS Baden und
-der KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
-Philosophie/Pädagogik/Psychologie wird an der Neuen KS Aarau und der
-KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
 Durchführung:
 Welche der ausgeschriebenen Schwerpunktfachkurse durchgeführt werden, entscheidet der Rektor bzw. die Rektorin gemäss den Vorgaben des
 Regierungsrates.
@@ -1035,8 +1378,8 @@ Regierungsrates.
 Ausschreibung:
 Sämtliche Ergänzungsfächer können an allen KS ausgeschrieben werden.
 Diese sind: Physik, Chemie, Biologie, Anwendungen der Mathematik,
-Geschichte, Geografie, Philosophie, Religionslehre, Wirtschaft und Recht,
-Pädagogik/Psychologie, Bildnerisches Gestalten, Musik (mit Instrumentalunterricht) und Sport.
+Informatik, Geschichte, Geographie, Philosophie, Religionslehre, Wirtschaft und Recht, Pädagogik/Psychologie, Bildnerisches Gestalten, Musik
+(mit Instrumentalunterricht) und Sport.
 Durchführung:
 Welche der ausgeschriebenen Ergänzungsfachkurse durchgeführt werden,
 entscheidet der Rektor bzw. die Rektorin gemäss den Vorgaben des
@@ -1045,7 +1388,8 @@ Regierungsrates.
 4. Freifächer
 Latein, Italienisch und Spanisch werden an allen KS geführt.
 Griechisch wird an der Alten KS Aarau und an der KS Baden geführt.
-Mathematik-Zusatz wird in gegenseitiger Absprache unter den KS an einzelnen KS geführt.
+Mathematik-Zusatz wird in gegenseitiger Absprache unter den KS an
+einzelnen KS geführt.
 Die KS können weitere Freifächer im Rahmen ihres Stundenkontingents
 anbieten.
 
@@ -1053,13 +1397,6 @@ III. Wahlvoraussetzungen der Studierenden
 1. Schwerpunktfach
 Latein als Schwerpunktfach setzt den Besuch des Akzentfaches (evtl.
 Freifaches) Latein in der 1. und 2. Klasse voraus.
-
-17
-
-423.111
-
-Mittelschulverordnung
-
 Französisch als Schwerpunktfach setzt voraus, dass Italienisch ab der
 3. Klasse Grundlagenfach wird, was den Besuch des Freifaches Italienisch
 in der 1. und 2. Klasse voraussetzt.
@@ -1067,36 +1404,37 @@ Italienisch als Schwerpunktfach setzt den Besuch des Freifaches Italienisch in d
 Spanisch als Schwerpunktfach setzt den Besuch des Freifaches Spanisch
 in der 2. Klasse voraus.
 
+21
+
+423.111
+
+Mittelschulverordnung
+
 2. Unvereinbarkeiten
 Die gleichzeitige Wahl eines Faches als Schwerpunkt- und Ergänzungsfach ist ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem
 Gestalten oder Sport als Ergänzungsfach aus.
 
-18
-
-Mittelschulverordnung
-
-423.111
-
-Anhang 1a 1)
+Anhang 1b 1) 2)
 
 Lehrpläne der aargauischen Gymnasien
-Die Lehrpläne der aargauischen Gymnasien werden durch Verweisung
-publiziert. Sie können bei den Rektoraten der Kantonsschulen, beim
-Departement Bildung, Kultur und Sport oder bei der Staatskanzlei eingesehen und bei den Rektoraten sowie bei der Staatskanzlei bezogen werden.
+Die geänderten Lehrpläne der aargauischen Gymnasien werden durch
+Verweisung publiziert. Sie können bei den Rektoraten der Kantonsschulen, beim Departement Bildung, Kultur und Sport oder bei der Staatskanzlei eingesehen und bei den Rektoraten sowie bei der Staatskanzlei
+bezogen werden.
 
-1) Eingefügt durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+1) Eingefügt durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008
 
-(AGS 2001 S. 26).
+(AGS 2008 S. 142).
+2) Berichtigung: AGS 2008 S. 240
 
-19
+22
 
 423.111
 
 Mittelschulverordnung
 
-Anhang 2
+Anhang 2 1)
 
-I. Stundentafel Handelsmittelschule 1) 2) 3) 4)
+I. Stundentafel Handelsmittelschule 2) 3) 4) 5)
 A. Obligatorische Fächer
 
 1. Klasse
@@ -1105,16 +1443,17 @@ A. Obligatorische Fächer
 
 3. Klasse
 
+4
+
+4
+
+4
+
 1. Pflichtfächer
 GF Deutsch
+GF Französisch bzw. Italienisch
 
-4
-
-4
-
-4
-
-GF Französisch bzw. Italienisch 1)
+1)
 
 3
 
@@ -1210,6 +1549,24 @@ Die Studierenden haben ein
 kaufmännisches Praktikum von in der
 Regel 5 Wochen zu absolvieren. 2)
 
+1) Berichtigung: AGS 2008 S. 240
+2) Fassung gemäss Verordnung vom 10. April 2002, in Kraft seit 1. August 2002
+
+(AGS 2002 S. 151).
+von lit. B gemäss Verordnung vom 22. Mai 2002, in Kraft seit
+1. August 2002 (AGS 2002 S. 171).
+4) Fassung gemäss Verordnung vom 23. Juni 2004, in Kraft seit 1. August 2004
+(AGS 2004 S. 91).
+5) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+(AGS 2004 S. 73).
+3) Fassung
+
+23
+
+423.111
+
+Mittelschulverordnung
+
 3. Wahlpflichtfächer 3)
 EF Wirtschaft und Recht
 
@@ -1237,31 +1594,13 @@ Kulturgeografie
 2
 
 EF Naturwissenschaften (Biologie
+und Chemie)
 
 –
 
 2
 
 2
-
-1) Fassung gemäss Verordnung vom 10. April 2002, in Kraft seit 1. August 2002
-
-(AGS 2002 S. 151).
-von lit. B gemäss Verordnung vom 22. Mai 2002, in Kraft seit
-1. August 2002 (AGS 2002 S. 171).
-3) Fassung gemäss Verordnung vom 23. Juni 2004, in Kraft seit 1. August 2004
-(AGS 2004 S. 91).
-4) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
-(AGS 2004 S. 73).
-2) Fassung
-
-20
-
-423.111
-
-Mittelschulverordnung
-
-und Chemie)
 
 Total Wochenlektionen 5)
 
@@ -1271,36 +1610,22 @@ Total Wochenlektionen 5)
 
 31 bzw. 32
 
-21
-
-423.111
-
-Mittelschulverordnung
-
-B. Freifächer 6)
-
 1. Klasse
 
 2. Klasse
 
 3. Klasse
 
-Italienisch oder Spanisch
-
 3
 
 –
 
-–
+B. Freifächer 6)
+Italienisch oder Spanisch
 
 Bildnerisches Gestalten oder Musik
-
 1
-
 1
-
-1
-
 GF: Grundlagenfach SF: Schwerpunktfach EF: Ergänzungsfach
 (Bezeichnungen nach der Verordnung über die Berufsmaturität
 vom 30. November 1998; SR 412.103.1)
@@ -1315,7 +1640,12 @@ vom 30. November 1998; SR 412.103.1)
 5)
 6)
 
-∗
+*
+
+24
+
+–
+1
 
 Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in
 Französisch (z.B. anderssprachige Zugezogene).
@@ -1332,45 +1662,213 @@ Freifächer anbieten.
 Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann
 unterschiedlich erfolgen. Die Schulleitung setzt die Aufteilung fest.
 
+Mittelschulverordnung
+
+423.111
+
 II. Betrieblicher Praxisaufenthalt 1)
 Dauer
 Der betriebliche Praxisaufenthalt dauert mindestens 39 Wochen (exkl.
 Ferien).
-
 Praxisstelle
 Die Berufsmaturandinnen und Berufsmaturanden suchen ihre Praxisstelle
 selbst. Die Schule entscheidet nach Rücksprache mit dem Departement
 Bildung, Kultur und Sport über die Genehmigung der Praxisstelle, nachdem sie Einsicht in den Entwurf des Arbeitsvertrages und den Einsatzplan
 erhalten hat.
-
-1) Eingefügt durch Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
-
-(AGS 2002 S. 99).
-
-22
-
-Mittelschulverordnung
-
-423.111
-
 Begleitung
 Die Berufsmaturandinnen und Berufsmaturanden werden von einer Lehrperson der Schule während der betrieblichen Praxis und bei der Berufsmaturitätsarbeit begleitet. Die Lehrperson ist gleichzeitig Kontaktperson
 zwischen Schule und Praxisstelle.
 
-23
-
-423.111
-
-Mittelschulverordnung
-
-Anhang 2a 1)
+Anhang 2a 2) 3)
 
 Lehrplan der aargauischen Handelsmittelschule
 Der Lehrplan der aargauischen Handelsmittelschule wird durch Verweisung publiziert. Er kann bei den Rektoraten der Schulen, beim Departement Bildung, Kultur und Sport oder bei der Staatskanzlei eingesehen und
 bei den Rektoraten sowie bei der Staatskanzlei bezogen werden.
 
-1) Eingefügt durch Verordnung vom 22. Januar 2003, in Kraft seit 1. März 2003
+1) Eingefügt durch Verordnung vom 13. März 2002, in Kraft seit 1. Mai 2002
+
+(AGS 2002 S. 99).
+2) Eingefügt durch Verordnung vom 22. Januar 2003, in Kraft seit 1. März 2003
 
 (AGS 2003 S. 25).
+3) Berichtigung: AGS 2008 S. 240
+
+25
+
+423.111
+
+Mittelschulverordnung
+
+Anhang 3 1) 2)
+
+I. Stundentafel Informatikmittelschule
+A. Obligatorische Fächer
+
+1. Klasse 2. Klasse 3. Klasse
+
+Deutsch
+
+4
+
+4
+
+4
+
+Französisch bzw. Italienisch 1)
+
+3
+
+3
+
+3
+
+Englisch
+
+3
+
+3
+
+3
+
+Betriebswirtschaft/Recht/Volkswirtschaft
+
+3
+
+4
+
+5
+
+Rechnungswesen
+
+3
+
+2
+
+3
+
+Geschichte und Staatslehre
+
+2
+
+2
+
+2
+
+Mathematik
+
+3
+
+2
+
+2
+
+Interdisziplinäre Projektarbeit
+
+–
+
+–
+
+1
+
+Sport
+
+3
+
+3
+
+3
+
+Total Wochenlektionen während
+4 bzw. 3.5 Tagen
 
 24
+
+23
+
+26
+
+Informatik (Schwerpunkt Applikationsentwicklung) und Naturwissenschaften 3)
+
+1 Tag pro
+Woche
+
+1.5 Tage
+pro Woche
+
+1 Tag pro
+Woche
+
+Kaufmännisches Praktikum 4)
+
+Die Studierenden haben ein kaufmännisches Praktikum von in der
+Regel 5 Wochen zu absolvieren.
+
+B. Freifächer 5)
+
+1. Klasse 2. Klasse 3. Klasse
+
+2)
+
+Italienisch oder Spanisch
+
+3
+
+3
+
+3
+
+Bildnerisches Gestalten oder Musik
+1
+1
+1
+1)
+Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B. anderssprachige Zugezogene).
+2)
+Durchschnitt beider Semester.
+3)
+Der Unterricht in Informatik (Schwerpunkt Applikationsentwicklung) und
+Naturwissenschaften ist modular aufgebaut und findet an einer Berufsfachschule statt.
+4)
+Die Schulen legen den Zeitpunkt des kaufmännischen Praktikums fest. Es kann
+wahlweise in die Schulferien gelegt werden.
+5)
+Die Schulen können im Rahmen des verfügbaren Lektionenpools weitere
+Freifächer anbieten.
+
+1) Eingefügt durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008
+
+(AGS 2008 S. 142).
+2) Berichtigung: AGS 2008 S. 240
+
+26
+
+Mittelschulverordnung
+
+423.111
+
+II. Betrieblicher Praxisaufenthalt
+Dauer
+Der betriebliche Praxisaufenthalt dauert mindestens 39 Wochen (exkl.
+Ferien).
+Praxisstelle
+Die Studierenden suchen ihre Praxisstelle selbst. Die Schule entscheidet
+über die Genehmigung der Praxisstelle, nachdem sie Einsicht in den Entwurf des Arbeitsvertrags und den Einsatzplan erhalten hat.
+Begleitung
+Die Studierenden werden von mindestens einer Lehrperson während der
+betrieblichen Praxis, dem Erstellen der individuellen praktischen Arbeit
+und bei der Berufsmaturität begleitet. Eine der begleitenden Lehrpersonen
+ist gleichzeitig Kontaktperson zwischen Schule und Praxisstelle.
+
+Anhang 3a 1) 2)
+
+Lehrplan der Informatikmittelschule
+Der Lehrplan der Informatikmittelschule wird durch Verweisung publiziert. Er kann bei den Rektoraten der Schulen, beim Departement
+Bildung, Kultur und Sport oder bei der Staatskanzlei eingesehen und bei
+den Rektoraten sowie bei der Staatskanzlei bezogen werden.
+
+1) Eingefügt durch Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008
+
+(AGS 2008 S. 142).
+2) Berichtigung: AGS 2008 S. 240
+
+27
