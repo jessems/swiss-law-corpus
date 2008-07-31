@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2414"
 title: "REGLEMENT über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/89937/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/89938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18132"
 format: "pdf"
 ---
@@ -12,12 +12,14 @@ format: "pdf"
 10.2414
 REGLEMENT
 über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri (MPR)
-(vom 5. September 20021; Stand am 1. Januar 2007)
+(vom 5. September 2002 1 ; Stand am 1. August 2008)
 
 Der Mittelschulrat des Kantons Uri,
-gestützt auf Artikel 27 Buchstabe b der Verordnung vom 5. April 2000 über
-das Mittelschulwesen2 und in Ausführung der Verordnung des Bundesrates/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995 (MAR)3,
-beschliesst:
+gestützt auf Artikel 27 Buchstabe b der Mittelschulverordnung vom 5. April
+2000 2 und in Ausführung der Verordnung des Bundesrats vom 15. Februar
+1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) 3 sowie des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 16. Januar
+1995 über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) 4 ,
+beschliesst: 5
 1. Abschnitt:
 
 Allgemeine Bestimmungen
@@ -47,21 +49,29 @@ Prüfungsbehörde
 
 ist die kantonale Maturitätskommission. Diese besteht
 aus der Präsidentin oder dem Präsidenten und zehn bis zwölf Mitgliedern.
-2 Die Maturitätskommission beaufsichtigt die Durchführung der Maturitätsprüfungen. Sie erfüllt die Aufgaben und trifft die Entscheidungen, die nicht
-andern Organen übertragen sind. Sie erlässt die erforderlichen Ausführungsbestimmungen.
-3 Sie hat insbesondere folgende Aufgaben:
+
 ___________
 1
+
+AB vom 10. Januar 2003
+RB 10.2401
+SR 413.11
+4
+EDK 410.5
+5
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
 2
 3
-
-AB vom 10. Januar 2003.
-RB 10.2401
-RB 10.2403
 
 1
 
 10.2414
+2 Die Maturitätskommission beaufsichtigt die Durchführung der Maturitäts-
+
+prüfungen. Sie erfüllt die Aufgaben und trifft die Entscheidungen, die nicht
+andern Organen übertragen sind. Sie erlässt die erforderlichen Ausführungsbestimmungen.
+3 Sie hat insbesondere folgende Aufgaben:
 a) Expertentätigkeit bei den Prüfungen;
 b) endgültiger Entscheid über den Ausstand von Prüfungsexpertinnen und experten;
 c) Entscheid über das Bestehen der Prüfung;
@@ -73,7 +83,6 @@ Prüfungsleitung
 1 Die Prüfungsleitung obliegt dem Rektorat. Es kann seine Aufgaben an sei-
 
 ne Stellvertretung delegieren.
-
 2 Das Rektorat orientiert die Kandidatinnen und Kandidaten über das ge-
 
 samte Verfahren der Maturitätsprüfung.
@@ -84,11 +93,9 @@ Examinierende
 1 Examinierende sind in der Regel die Lehrpersonen, die im Abschlussjahr
 
 das Prüfungsfach unterrichtet haben.
-
 2 Ist die Examinatorin oder der Examinator verhindert, bestimmt die Matu-
 
 ritätskommission auf Antrag des Rektorats einen Ersatz.
-
 3 Die Examinierenden reichen die schriftlichen Aufgaben gemäss Termin-
 
 vorgabe beim Rektorat zuhanden der Maturitätskommission ein.
@@ -108,27 +115,17 @@ Ausschreibung
 
 Die Maturitätskommission schreibt die Prüfungen im Amtsblatt aus. Sie
 nennt in der Ausschreibung die Daten der schriftlichen und mündlichen Maturitätsprüfungen, die Prüfungsgebühr, die Anmeldestelle und die Anmeldefrist.
-Artikel 8
-
-Zulassung und Maturaarbeit
-
-1 Zu den Maturitätsprüfungen wird zugelassen, wer eine Maturaarbeit ge-
-
-mäss Artikel 10 MAR4 mindestens mit dem Prädikat «genügend» abgeschlossen und das volle letzte Schuljahr an der Kantonalen Mittelschule Uri
-besucht hat.
-___________
-
-4
-
-RB 10.2403
 
 2
 
 10.2414
-2 Die
+Artikel 8 6
 
-Maturaarbeit wird mit den Prädikaten «ungenügend», «genügend»,
-«gut», «sehr gut» und «hervorragend» bewertet.
+Zulassung und Maturaarbeit
+
+Zu den Maturitätsprüfungen wird zugelassen, wer:
+a) das volle letzte Schuljahr an der Kantonalen Mittelschule Uri besucht hat;
+b) eine Maturaarbeit gemäss Artikel 10 MAV erstellt und mündlich präsentiert hat.
 Artikel 9
 
 Anmeldung
@@ -139,7 +136,7 @@ mission festgesetzten Frist beim Rektoratssekretariat der Kantonalen Mittelschul
 2 Der Anmeldung sind beizufügen:
 a) das ausgefüllte Anmeldeformular;
 b) die Zeugnisse der 4. und 5. Gymnasialklasse;
-c) der Nachweis der erfolgreich abgeschlossenen Maturaarbeit.
+c) der Nachweis der erstellten und mündlich präsentierten Maturaarbeit. 7
 Artikel 10
 
 Prüfungsgebühr
@@ -147,7 +144,6 @@ Prüfungsgebühr
 1 Der Mittelschulrat legt die Höhe der Prüfungsgebühr vor der Ausschrei-
 
 bung fest.
-
 2 Die Maturitätskommission kann auf begründetes Gesuch hin die Gebühr
 
 teilweise oder ganz erlassen.
@@ -171,6 +167,18 @@ Artikel 13
 Hilfsmittel
 
 Die Maturitätskommission bestimmt auf Antrag der zuständigen Fachlehrperson die erlaubten Hilfsmittel.
+___________
+6
+
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+7
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+
+3
+
+10.2414
 Artikel 14
 
 Ausschluss
@@ -180,12 +188,7 @@ Ausschluss
 keit hat den Ausschluss von den Prüfungen zur Folge. Die Maturitätsprüfung
 gilt als nicht bestanden.
 2 Liegt der begründete Verdacht einer Unregelmässigkeit vor, kann die betreffende Prüfung für ungültig erklärt und wiederholt werden.
-
-3
-
-10.2414
 3 Die Prüfungsleitung macht die Kandidatinnen und Kandidaten vor Beginn
-
 der Prüfungen auf diese Bestimmung aufmerksam.
 5. Abschnitt:
 
@@ -225,15 +228,12 @@ ausgearbeitet und der Maturitätskommission zur Genehmigung eingereicht.
 2 Die Maturitätskommission kann Ergänzungen oder einen neuen Prüfungsvorschlag verlangen.
 Artikel 18
 
-Prüfungsdauer und Prüfungsart5
+Prüfungsdauer und Prüfungsart 8
 
 1 Die schriftliche Prüfung dauert je vier Stunden:
 
-a) in den Grundlagenfächern: Deutsch, Französisch oder Italienisch, Englisch, Mathematik;
-b) in den Schwerpunktfächern: Latein, Italienisch, Spanisch, Physik und Anwendungen der Mathematik (PAM), Musik.
-2 Im Schwerpunktfach «Bildnerisches Gestalten» gilt die persönliche gestalterische Arbeit als schriftliche Prüfung. Für diese Arbeit stehen sechs Wochen zur Verfügung.
 ___________
-5
+8
 
 Fassung gemäss MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
 2004 (AB vom 18. Februar 2005).
@@ -241,11 +241,12 @@ Fassung gemäss MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
 4
 
 10.2414
+a) in den Grundlagenfächern: Deutsch, Französisch oder Italienisch, Englisch, Mathematik;
+b) im Schwerpunktfach. 9
+2 Im Schwerpunktfach «Bildnerisches Gestalten» gilt die persönliche gestalterische Arbeit als schriftliche Prüfung. Für diese Arbeit stehen sechs Wochen zur Verfügung.
 3 Im Schwerpunktfach «Physik und Anwendungen der Mathematik (PAM)»
-
 besteht die schriftliche Prüfung zur einen Hälfte aus Mathematik- und zur
-anderen Hälfte aus Physikaufgaben.6
-
+anderen Hälfte aus Physikaufgaben. 10
 Artikel 19
 
 Aufsicht
@@ -253,11 +254,9 @@ Aufsicht
 1 Die Kandidatinnen und Kandidaten stehen während der schriftlichen Prü-
 
 fungen unter Aufsicht.
-
 2 Die Aufsichtspersonen führen über den Verlauf der Prüfungen ein Proto-
 
 koll.
-
 3 Das Rektorat bestimmt die Aufsichtspersonen.
 
 7. Abschnitt:
@@ -272,14 +271,33 @@ Prüfungsabnahme
 
 ständigen Examinator im Beisein von mindestens einem Mitglied der Maturitätskommission abgenommen.
 2 In Fächern, die von zwei Lehrpersonen unterrichtet werden, haben beide
-bei der mündlichen Prüfung mitzuwirken. Vorbehalten bleibt Absatz 3.7
+bei der mündlichen Prüfung mitzuwirken. Vorbehalten bleibt Absatz 3. 11
 3 Beim Schwerpunktfach «Physik und Anwendungen der Mathematik
-(PAM)» wird einzig das Fach «Physik» mündlich geprüft.8
+(PAM)» wird einzig das Fach «Physik» mündlich geprüft. 12
 Artikel 21
 
 Prüfungsdauer
 
 Die mündlichen Prüfungen dauern in der Regel in jedem Fach eine Viertelstunde.
+
+___________
+9
+
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+10
+Eingefügt durch MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
+2004 (AB vom 18. Februar 2005).
+11
+Fassung gemäss MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
+2004 (AB vom 18. Februar 2005).
+12
+Eingefügt durch MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
+2004 (AB vom 18. Februar 2005).
+
+5
+
+10.2414
 Artikel 22
 
 Mündliche Prüfung in den Fächern
@@ -291,21 +309,6 @@ steht aus der Präsentation der persönlichen gestalterischen Arbeit in Form
 einer Ausstellung und aus einem Prüfungsgespräch.
 2 Im Schwerpunktfach «Musik» gilt das Instrumentalvorspiel als mündliche
 Prüfung.
-___________
-6
-
-Eingefügt durch MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
-2004 (AB vom 18. Februar 2005).
-7
-Fassung gemäss MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
-2004 (AB vom 18. Februar 2005).
-8
-Eingefügt durch MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
-2004 (AB vom 18. Februar 2005).
-
-5
-
-10.2414
 8. Abschnitt:
 
 Benotung der Prüfungen
@@ -324,11 +327,9 @@ a) schriftliche Prüfungen
 1 Die schriftlichen Prüfungen werden von der zuständigen Fachlehrperson
 
 korrigiert und bewertet.
-
 2 Prüfungsergebnisse mit ungenügender Bewertung werden von einer zwei-
 
 ten Fachlehrperson gegengelesen.
-
 3 Die bewerteten Prüfungsergebnisse werden der Maturitätskommission zur
 
 Genehmigung unterbreitet.
@@ -339,11 +340,23 @@ b) mündliche Prüfungen
 1 Die mündlichen Prüfungen werden von der zuständigen Examinatorin oder
 
 dem zuständigen Examinator bewertet.
-
 2 Die Examinatorin oder der Examinator schlägt der Expertin oder dem Ex-
 
-perten die Note vor. Bei Meinungsverschiedenheiten gilt das Mittel als Antrag an die Maturitätskommission.9
-3 ...10
+perten die Note vor. Bei Meinungsverschiedenheiten gilt das Mittel als Antrag an die Maturitätskommission. 13
+3 ... 14
+
+___________
+13
+
+Fassung gemäss MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
+2004 (AB vom 18. Februar 2005).
+14
+Aufgehoben durch MSRB vom 25. November 2004, in Kraft gesetzt auf den
+1. November 2004 (AB vom 18. Februar 2005).
+
+6
+
+10.2414
 9. Abschnitt:
 
 Maturitätsnoten
@@ -362,38 +375,18 @@ Bewertung der Maturitätsnoten
 1 Für die Berechnung der Maturanote gilt grundsätzlich die Formel: zweimal
 
 die Jahresnote (in Zehnteln) + Note der schriftlichen Prüfung (in Zehnteln) +
-___________
-
-9
-
-Fassung gemäss MSRB vom 25. November 2004, in Kraft gesetzt auf den 1. November
-2004 (AB vom 18. Februar 2005).
-10
-Aufgehoben durch MSRB vom 25. November 2004, in Kraft gesetzt auf den 1.
-November 2004 (AB vom 18. Februar 2005).
-
-6
-
-10.2414
 Note der mündlichen Prüfung (in ganzen oder halben Noten) dividiert durch
 4.
 2 Die Jahresnote im Schwerpunktfach «Musik» setzt sich zusammen aus
 vier Fünfteln der Note «Musiktheorie» und einem Fünftel der Note «Instrumental- bzw. Vokalunterricht».
-Artikel 28
+Artikel 28 15
 
 Bewertung der übrigen Fächer
 
-1 Die
-
-übrigen Fächer werden aufgrund der Leistungen im letzten Ausbildungsjahr bewertet, in dem das Fach unterrichtet worden ist.
-2 Im Gruppenfach «Naturwissenschaften» errechnet sich die Maturitätsnote
-zu je einem Drittel aus den in Zehnteln ausgedrückten Jahresnoten in den
-Fächern Biologie, Chemie und Physik.
-3 Im Gruppenfach «Sozial- und Geisteswissenschaften» errechnet sich die
-Maturitätsnote zu je einem Drittel aus den in Zehnteln ausgedrückten
-Jahresnoten in den Fächern Geografie, Geschichte sowie Einführung in
-Wirtschaft und Recht.
-4 In den übrigen Fächern gelten die Jahresnoten als Maturitätsnoten.
+Die übrigen Fächer werden aufgrund der Leistungen im letzten Ausbildungsjahr bewertet, in dem das Fach unterrichtet worden ist.
+Artikel 28a 16 Bewertung der Maturaarbeit
+Der Mittelschulrat erlässt ein besonderes Reglement über die Bewertung
+der Maturaarbeit.
 Artikel 29
 
 Grenzfälle
@@ -401,45 +394,77 @@ Grenzfälle
 Ergibt die Berechnung der Maturitätsnoten einen Wert, der genau zwischen
 einer halben und einer ganzen Note liegt, entscheidet die Jahresnote über
 die Auf- oder Abrundung.
+
+___________
+15
+
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+16
+Eingefügt durch MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+
+7
+
+10.2414
 10. Abschnitt: Erteilung der Maturität
-Artikel 30
+Artikel 30 17
 
 Maturitätsfächer
 
-1 Für das Bestehen der Maturität sind die Noten in zehn Maturitätsfächern
+1 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die
 
-massgebend, nämlich in den acht Grundlagenfächern sowie in dem von der
-Schülerin oder dem Schüler gewählten Schwerpunkt- und Ergänzungsfach.
+Maturaarbeit bilden die Maturafächer.
 2 Grundlagenfächer sind:
+
 a) Deutsch;
 b) Französisch oder Italienisch;
 c) Englisch;
 d) Mathematik;
-e) das Gruppenfach «Naturwissenschaften», bestehend aus den Fächern
-Biologie, Chemie und Physik;
-f) das Gruppenfach «Sozial- und Geisteswissenschaften», bestehend aus
-den Fächern Geschichte, Geografie sowie Einführung in Wirtschaft und
-Recht;
-g) Bildnerisches Gestalten oder Musik;
-7
+e) Biologie;
+f) Chemie;
+g) Physik;
+h) Geschichte;
+i) Geographie;
+j) Bildnerisches Gestalten oder Musik;
+k) Philosophie.
+3 Als Schwerpunktfächer werden angeboten:
+a) Latein;
+b) Italienisch;
+c) Spanisch;
+d) Physik und Anwendungen der Mathematik (PAM);
+e) Bildnerisches Gestalten;
+f) Musik.
+4 Als Ergänzungsfächer werden angeboten:
+a) Biologie;
+b) Chemie;
+c) Psychologie;
+d) Geografie;
+e) Geschichte;
+f) Religion;
+g) Wirtschaft und Recht.
+5 Die Schwerpunktfächer und die Ergänzungsfächer werden nur geführt,
+wenn sich genügend Schülerinnen und Schüler dafür anmelden. Niemand
+kann beanspruchen, dass sie oder er ein solches Fach tatsächlich besuchen kann.
+___________
+17
+
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+
+8
 
 10.2414
-h) Philosophie.
-3 Schwerpunktfächer sind:
-a) Italienisch, Spanisch oder Latein;
-b) Physik und Anwendungen der Mathematik (PAM);
-c) Musik;
-d) Bildnerisches Gestalten.
-4 Die Mittelschule bestimmt das Angebot der Ergänzungsfächer aus den
-Fächern gemäss Artikel 9 Absatz 4 MAR11.
-Artikel 31
+Artikel 31 18
 
 Bestehensnorm
 
-Die Maturität ist bestanden, wenn in den zehn Maturitätsfächern gemäss Artikel 30:
+Die Maturität ist bestanden, wenn in den Maturitätsfächern gemäss Artikel
+30:
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
-grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-b) nicht mehr als drei Noten unter 4 erteilt wurden.
+grösser ist als die Summe aller Notenabweichungen von 4 nach oben,
+und
+b) nicht mehr als vier Noten unter 4 erteilt wurden.
 Artikel 32
 
 Wiederholung der Prüfung
@@ -461,17 +486,8 @@ c) den Namen «Kantonale Mittelschule Uri»;
 d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 e) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Mittelschule besucht hat;
-f) die Noten der zehn Maturitätsfächer gemäss Artikel 30 sowie die Einzelnoten in den Gruppenfächern «Naturwissenschaften» und «Sozial- und
-Geisteswissenschaften»;
-g) das Thema und die Bewertung der Maturaarbeit;
-___________
-11
-
-8
-
-RB 10.2403
-
-10.2414
+f) die Noten der Maturitätsfächer gemäss Artikel 30; 19
+g) das Thema der Maturaarbeit; 20
 h) die Note für das eidgenössisch vorgeschriebene Fach Sport;
 i) die Unterschrift der Bildungsdirektorin oder des Bildungsdirektors und
 der Rektorin oder des Rektors der Kantonalen Mittelschule Uri.
@@ -481,6 +497,21 @@ Aufbewahrung der Prüfungsakten
 
 Die Mittelschule bewahrt die Akten der Maturitätsprüfungen während
 10 Jahren im Schularchiv auf.
+___________
+18
+
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+19
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+20
+Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+
+9
+
+10.2414
 11. Abschnitt: Rechtsmittel
 Artikel 35
 1 Gegen Verfügungen und Entscheide aufgrund dieses Reglements kann in-
@@ -489,14 +520,21 @@ nert zehn Tagen seit der Zustellung schriftlich bei der Maturitätskommission
 Einsprache erhoben werden.
 2 Gegen Verfügungen und Entscheide der Maturitätskommission kann innert
 zwanzig Tagen seit der Eröffnung Verwaltungsbeschwerde beim Erziehungsrat erhoben werden.
-3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege12.
+3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 21 .
 12. Abschnitt: Schluss- und Übergangsbestimmungen
 Artikel 36
 
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 18. August 1999 über die Maturitätsprüfungen an der
-Mittelschule des Kantons Uri13 wird aufgehoben.
+Mittelschule des Kantons Uri 22 wird aufgehoben.
+Artikel 36a 23 Übergnagsbestimmung zur Änderung
+vom 24. Januar 2008
+1 Die Änderung vom 24. Januar 2008 gilt für Schülerinnen und Schüler, die
+
+im Schuljahr 2008/2009 oder in den Folgejahren die dritte Gymnasialklasse
+besuchen.
+2 Für die übrigen Schülerinnen und Schüler gilt das bisherige Recht.
 Artikel 37
 
 Inkrafttreten
@@ -504,20 +542,22 @@ Inkrafttreten
 1 Dieses Reglement tritt am 1. Januar 2003 in Kraft. Absatz 2 bleibt vorbe-
 
 halten.
-
 2 Artikel 30 Absatz 2 Buchstabe h tritt am 1. August 2003 in Kraft. Bis zu
 
 diesem Zeitpunkt gelten für Artikel 31 Ingress und Artikel 33 Buchstabe f
 nicht zehn, sondern neun Maturitätsfächer.
+
 Im Namen des Mittelschulrates
 Der Präsident: Josef Arnold
 Der Rektor: Dr. Josef Arnold
 ___________
-
-12
-13
+21
 
 RB 2.2345
 RB 10.2414
+23
+Eingefügt durch MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 29. Februar 2008).
+22
 
-9
+10
