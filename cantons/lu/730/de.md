@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "730"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60308/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/60311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11409"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ Enteignungsgesetz
 vom 29. Juni 1970 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf § 9 der Staatsverfassung 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969 2 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1969 1 , 2
 
 beschliesst:
 
@@ -63,6 +62,7 @@ a.
 Erstellung, Veränderung, Unterhalt, Betrieb und künftige Erweiterung des Werkes;
 
 b. Bezug der Baustoffe, wenn sie sonst nur zu sehr erschwerenden Bedingungen erhältlich sind;
+
 c.
 
 Herbeischaffung und Ablagerung der Baustoffe sowie Installationen;
@@ -129,7 +129,6 @@ Realersatz leistet.
 
 Bestandteile und Zugehör eines enteigneten Grundstückes, die ohne unverhältnismässige Kosten abgetrennt
 werden können, sind von der Enteignung auszunehmen:
-
 a.
 
 auf Verlangen des Enteigneten, wenn sie für das Werk des Enteigners nicht notwendig sind;
@@ -555,10 +554,10 @@ I. Schätzungsbehörden
 1. Schätzungskommission
 a. Zusammensetzung im allgemeinen
 
-1 Der Grosse Rat wählt auf die Amtsdauer der richterlichen Behörden eine Schätzungskommission,
+1 Der Kantonsrat 10a wählt auf die Amtsdauer der richterlichen Behörden eine Schätzungskommission,
 
 bestehend aus einem Präsidenten, einem Vizepräsidenten, sieben Mitgliedern und sieben Ersatzmitgliedern.
-Er kann bei Bedarf einen weiteren Vizepräsidenten wählen. 10a
+Er kann bei Bedarf einen weiteren Vizepräsidenten wählen. 10b
 
 2 Das Verwaltungsgericht 11 wählt nach Bedarf einen oder mehrere Sekretäre.
 
@@ -578,9 +577,11 @@ den Amtseid oder das Amtsgelübde vor dem Präsidenten ab.
 
 3 Die Vereidigung erfolgt bei Amtsantritt.
 
+4 Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. 11b
+
 § 39
 
-c. Zusammensetzung im Einzelfall 11b
+c. Zusammensetzung im Einzelfall 11c
 
 1 Die Schätzungskommission verhandelt grundsätzlich in Dreierbesetzung. Dazu gehören der Präsident und
 
@@ -663,10 +664,9 @@ das zur Verfügung stehende Globalbudget;
 
 d. die allgemeinen Rahmenbedingungen.
 
-3 Der Leistungsauftrag hat gegenüber dem Grossen Rat informativen Charakter, ausgenommen das
+3 Der Leistungsauftrag hat gegenüber dem Kantonsrat informativen Charakter, ausgenommen das
 
-Globalbudget, das der Grosse Rat beschliesst.
-
+Globalbudget, das der Kantonsrat beschliesst.
 § 40b 13b
 
 Controlling
@@ -730,7 +730,6 @@ Teilenteignung als auch die bei Enteignung des Ganzen zu bezahlende Entschädigu
 2 Verlangen Grundpfand- oder Grundlastberechtigte im Sinne von § 20 Abs. 3 eine doppelte Schätzung, so
 
 ist der Verkehrswert sowohl mit als auch ohne Berücksichtigung der in Frage stehenden Rechte zu schätzen.
-
 § 48
 
 7. Entscheid
@@ -850,7 +849,6 @@ b. Öffentliche Aufforderung
 
 Die Aufforderung ist vom Präsidenten der Schätzungskommission zudem öffentlich bekanntzumachen,
 sofern die von der Enteignung Betroffenen nicht genau bestimmbar sind.
-
 § 55
 
 4. Nachträgliche Anmeldung
@@ -902,7 +900,6 @@ Rechte aber aus dem Enteignungsverzeichnis hervorgehen.
 
 darauf aufmerksam zu machen, dass, wenn sie nicht erscheinen, der Eigentümer berechtigt ist, über die
 Entschädigung eine auch für sie verbindliche Vereinbarung abzuschliessen.
-
 § 57
 
 b. Durchführung
@@ -1127,10 +1124,8 @@ I. Gegenstand, Voraussetzungen
 Rückübertragung des enteigneten Rechtes gegen Rückerstattung der im Enteignungsverfahren festgesetzten
 oder von den Parteien vereinbarten Entschädigung für das Recht und, wo es die Umstände rechtfertigen, für
 den Minderwert und weitere Nachteile verlangen:
-a.
 
-wenn das Recht innert 5 Jahren seit dem Erwerb durch den Enteigner weder zu dem Zwecke, für den es
-
+a. wenn das Recht innert 5 Jahren seit dem Erwerb durch den Enteigner weder zu dem Zwecke, für den es
 enteignet wurde, noch zu einem andern eine Enteignung rechtfertigenden Zweck benützt wird;
 b. wenn bei Enteignung für die künftige Erweiterung eines Werkes oder anderen vorsorglichen
 Enteignungen das enteignete Recht nicht innert 25 Jahren seit der Bezahlung der Entschädigung zu diesem
@@ -1185,6 +1180,7 @@ nur mit unverhältnismässigen Kosten wiederhergestellt werden, so ist der Rück
 Mehrwert angemessen zu vergüten; anderseits hat er Anspruch auf Abzug eines Minderwertes.
 Verwendungen auf die Sache kann der Enteigner wegnehmen, soweit es ohne Nachteil für das
 zurückzugebende Recht möglich ist.
+
 § 74
 
 VI. Leistung des Berechtigten
@@ -1247,6 +1243,7 @@ V. Berechnung der Entschädigung
 
 Für die Entschädigungspflicht und die Bemessung der Entschädigung sind die Verhältnisse bei Inkrafttreten
 der Eigentumsbeschränkung massgebend.
+
 § 81
 
 VI. Übernahme bzw. Übergabe des Grundstückes
@@ -1360,9 +1357,10 @@ aufgehoben, sofern sie nicht in Absatz 2 vorbehalten sind. Aufgehoben werden ins
 a. das Gesetz über Entschädigungsleistungen bei Abtretung von Grund und Boden oder Gebäulichkeiten
 vom 24. Wintermonat 1830 21 ;
 b. die §§ 78 und 79 des Strassengesetzes vom 15. September 1964 22 ;
-c.
 
 die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 1966 23 .
+
+c.
 
 2 Vorbehalten bleiben:
 
@@ -1429,8 +1427,8 @@ und in welchen die Entschädigung wegen enteignungsähnlicher Eigentumsbeschrän
 die bisherige Regelung über die Kostentragung Anwendung.
 
 * G XVII 607
-1 SRL Nr. 1
-2 GR 1969 390
+1 GR 1969 390
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 3 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
 4 Massgebend ist vor allem das Bundesgesetz vom 20. Juni 1930 über die Enteignung (SR 711).
 5 SR 210
@@ -1449,17 +1447,20 @@ Gesetz betreffend Güterzusammenlegungen und Siedelungen vom 14. Juli 1930 (SRL 
 9a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 9b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 10 Eingefügt durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
-10a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+10a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 38 und 40a die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
+10b Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 11 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde der Ausdruck «Obergericht» durch
 «Verwaltungsgericht» ersetzt.
 11a Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
-11b Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+11b Eingefügt durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 288).
+11c Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 12 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), wurde Absatz 2 neu gefasst, und in Absatz 3 wurde der
 Ausdruck «Obergericht» durch «Verwaltungsgericht» ersetzt.
+
 12a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 13 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40), ist der Ausdruck «rekursfähig» überholt; neue
 Bezeichnung: «beschwerdefähig».
-
 13a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 13b Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 14 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
@@ -1601,15 +1602,34 @@ K 2007 740
 
 G 2007 108
 
+11.
+12.
+
+Änderung
+Änderung
+
+28. 4. 08
+28. 4. 08
+
+K 2008 1145
+K 2008 1178
+
+G 2008 256
+G 2008 288
+
 §§ 38, 39–40a
 §§ 38a, 40b
 §§ 28–30, 32–34, 85
 § 28a
+Ingress
+§ 38a
 
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 
 4.
 5.
