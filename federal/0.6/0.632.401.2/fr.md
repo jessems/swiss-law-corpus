@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080201-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 1er février 2008)
+(Etat le 1er août 2008)
 
 Art. 1
 
@@ -290,7 +290,7 @@ Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de s
 ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques,
 à l’exclusion des jus de fruits ou de légumes du no 2009
 – Autres:
-– – Contenant des composants laitiers des no 0401 et 0402
+– – Contenant des composants laitiers des nos 0401 et 0402
 
 .20
 ex .20
@@ -320,40 +320,38 @@ ex .10
 .90
 ex.90
 2208
+.90
+ex.90
 
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de
 80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses:
 – Autres:
 – – Autres que jus de raisin concentré avec addition d’alcool
 
-.90
-ex.90
-3501
-
-.10
-
-Caséines, caséinates et autres dérivés des caséines; colles de caséine:
-– Caséines
-
 5
 
 0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 Code du
 système
 harmonisé
 
+Description des marchandises
+
+3501
+
+Caséines, caséinates et autres dérivés des caséines; colles de caséine:
+– Caséines
+– Autres:
+– – Autres que colles de caséine
+
+.10
 .90
 ex .90
 
 6
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Description des marchandises
-
-– Autres:
-– – Autres que colles de caséine
 
 Protocole n° 2
 
@@ -734,7 +732,7 @@ Protocole n° 2
 
 Tableau III8
 Prix de référence intérieurs communautaires et suisses
-Matièe première agricole
+Matière première agricole
 
 Blé tendre
 Blé dur
@@ -774,45 +772,49 @@ appliqué du côté
 communautaire
 Différence de
 prix de référence
+intérieur
 Suisse/CE
 
-fr. par 100 kg net
+CHF par 100 kg
+net
 
-fr. par 100 kg net
+CHF par 100 kg
+net
 
-fr. par 100 kg net
+CHF par 100 kg
+net
 
 € par 100 kg net
 
-59,71
-71,05
-59,15
-52,65
-37,94
-104,00
-582,00
-447,10
-922,00
+63,43
+93,28
+61,46
+48,94
+35,16
+112,50
+678,50
+555,19
+1005,04
 
-44,14
-68,55
-40,61
-52,65
-37,94
-68,55
-651,20
-610,44
-690,12
+43,07
+92,08
+38,33
+48,94
+35,16
+68,75
+482,57
+388,12
+461,82
 
-15,55
-2,50
-18,54
+20,35
+1,20
+23,15
 0,00
 0,00
-35,45
-0,00
-0,00
-231,90
+43,75
+195,95
+167,05
+543,20
 
 0,00
 0,00
@@ -820,8 +822,8 @@ fr. par 100 kg net
 0,00
 0,00
 0,00
-35,32
-83,20
+0,00
+0,00
 0,00
 
 255,00
@@ -845,8 +847,8 @@ facteur 0,85.
 Prix pour les graisses végétales (destinées à la boulangerie et à l’industrie alimentaire)
 avec une teneur en graisse de 100 %.
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2008 du Comité mixte CE-Suisse
-du 22 fév. 2008 (RO 2008 1209).
+Nouvelle teneur selon l’art. 1 de la D no 2/2008 du Comité mixte
+du 24 sept. 2008, en vigueur depuis le 1er août 2008 (RO 2008 5399).
 
 11
 
@@ -859,13 +861,12 @@ Régime suisse des importations
 a)
 
 Le droit de douane pour les produits énumérés dans l’appendice au présent
-tableau est un élément agricole calculé sur la base de la masse nette. Les
-recettes standard sont spécifiées dans l’appendice.
+tableau est un élément agricole calculé sur la base de la masse nette. Les recettes standard sont spécifiées dans l’appendice.
 
 b)
 
-Montants de base des matières premières agricoles pris en considération
-pour le calcul des éléments agricoles:
+Montants de base des matières premières agricoles pris en considération pour
+le calcul des éléments agricoles:
 Matière première agricole
 
 Blé tendre
@@ -881,46 +882,8 @@ Sucre
 Œufs
 Pommes de terre fraîches
 Graisse végétale
-1
 
 c)
-
-12
-
-fr. par 100 kg net
-
-€ par 100 kg net
-
-13,20
-2,00
-15,60
-0,00
-0,00
-30,00
-0,00
-0,00
-197,00
-0,00
-34,00
-15,00
-196,00
-
-0,00
-0,00
-0,00
-0,00
-0,00
-0,00
-41,42 1
-97,78 1
-0,00
-0,00
-0,00
-0,00
-0,00
-
-Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
-égal à zéro.
 
 1901.9099
 1904.9020
@@ -935,29 +898,65 @@ ex 2103.9000
 
 10
 
-art. 4 (2)
-appliqué du côté
+12
+
+Appliqué du côté
 communautaire
+selon l’art. 4 (2)
 Montant de base
+appliqué
 
-Le soutien à l’exportation sous forme de compensation des prix est soumis
-à l’art. 11 de l’accord OMC (RS 0.632.20).
+CHF par 100 kg
+net
 
+€ par 100 kg net
+
+17,00
+1,00
+20,00
+0,00
+0,00
+37,00
+167,00
+142,00
+462,00
+0,00
+36,00
+15,00
+196,00
+
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+0,00
+
+Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
+égal à zéro.
 N° du tarif douanier suisse10
 
 9
 
-art. 3 (2)
-appliqué du côté
-suisse
+Appliqué du côté
+suisse selon l’art.
+3 (2)
 Montant de base
+appliqué
 
 Observations
 
 Autres que chutney de mangue liquide
 
-Mis à jour selon l’art. 1 des D n° 2/2006 du 31 janv. 2006 (RO 2006 1163) et no 1/2008
-du Comité mixte CE-Suisse du 22 fév. 2008 (RO 2008 1209).
+Mis à jour selon l’art. 1 des D n° 2/2006 du 31 janv. 2006 (RO 2006 1163) et no 2/2008
+du Comité mixte du 24 sept. 2008, en vigueur depuis le 1er août 2008 (RO 2008 5399).
 RS 632.10 annexe
 
 0.632.401.2
@@ -1040,7 +1039,8 @@ Maïs
 
 D’une teneur en poids de
 matières grasses provenant du lait excédant 1 %
-mais n’excédant pas 3 %
+mais n’excédant pas 3
+%
 
 D’une teneur en poids de
 matières grasses provenant du lait excédant 3 %
@@ -1494,17 +1494,11 @@ Orge
 
 Maïs
 
-85
-
-1806.2012
-
 18
-
-105
 
 1806.2011
 
-15
+105
 
 60
 
@@ -1630,6 +1624,17 @@ Orge
 
 Maïs
 
+70
+
+Lait
+Beurre
+écrémé en
+poudre
+
+25
+
+1806.2015
+
 D’une teneur en poids de
 graisses excédant 15 %
 
@@ -1667,45 +1672,38 @@ ex
 
 1806.2019
 
-25
+70
+
+1806.2014
+
+8
+
+45
 
 Lait
 entier en
 poudre
 
-1806.2015
+1806.2013
 
 Farine
 de blé
 tendre
 
-70
+85
 
 Kg de matières premières pour 100 kg net de produits finis
 
 Blé
 tendre
 
-1806.2014
-
-1806.2013
+1806.2012
 
 N° du tarif
 Observations
 douanier suisse
 
 Protocole no 2
-
-8
-
-70
-
-45
-
-Lait
-Beurre
-écrémé en
-poudre
 
 45
 
@@ -1726,6 +1724,8 @@ poudre
 10
 
 30
+
+15
 
 Sucre
 
@@ -3209,11 +3209,8 @@ Orge
 Maïs
 
 50
-50
 
 1905.9072
-
-1905.9078
 
 30
 
@@ -3304,8 +3301,6 @@ poudre
 
 10
 
-10
-
 Lait
 Beurre
 écrémé en
@@ -3325,15 +3320,11 @@ Sucre
 
 8
 
-8
-
 œufs
 
 Pommes
 de terre
 fraîches
-
-5
 
 5
 
@@ -3363,6 +3354,7 @@ Orge
 
 Maïs
 
+85
 35
 105
 
@@ -3380,8 +3372,7 @@ semoules ou flocons
 Sous forme de farines,
 semoules ou flocons
 
-Sous forme de farines,
-semoules ou flocons
+1905.9092
 
 1905.9093
 
@@ -3403,14 +3394,11 @@ ex
 ex
 2004.1019
 
-ex
-2004.1091
-
 31
 
-85
+5
 
-1905.9092
+1905.9091
 
 50
 
@@ -3418,9 +3406,9 @@ ex
 
 35
 
-5
+50
 
-1905.9091
+1905.9079
 
 Farine
 de blé
@@ -3433,7 +3421,7 @@ Kg de matières premières pour 100 kg net de produits finis
 Blé
 tendre
 
-1905.9079
+1905.9078
 
 N° du tarif
 Observations
@@ -3449,7 +3437,7 @@ poudre
 
 5
 
-5
+10
 
 10
 
@@ -3474,9 +3462,9 @@ Sucre
 
 8
 
-œufs
+8
 
-570
+œufs
 
 570
 
@@ -3496,6 +3484,8 @@ fraîches
 
 5
 
+5
+
 Graisse
 végétale
 
@@ -3507,13 +3497,13 @@ Orge
 
 Maïs
 
+45
+
+2
+
 32
 
-20
-
 10
-
-55
 
 35
 
@@ -3526,47 +3516,37 @@ protéines du lait, 5 % ou
 plus de sucre ou 5 % ou
 plus d’amidon
 
-2
+410
+
+570
 
 Graisse
 végétale
 
 ex
-2101.2010
+2101.1290
 
-410
-
-570
+5
 
 570
+
+5
 
 Pommes
 de terre
 fraîches
 
-Contenant en poids
-1,5 % ou plus de matières grasses provenant du
-lait, 2,5 % ou plus de
-protéines du lait, 5 % ou
-plus de sucre ou 5 % ou
-plus d’amidon
+570
 
 8
 
 œufs
 
-ex
-2101.1290
-
-45
-
-Sucre
-
 15
 
 20
 
-5
+Sucre
 
 5
 
@@ -3599,6 +3579,8 @@ tendre
 
 Sous forme de farines,
 semoules ou flocons
+Sous forme de farines,
+semoules ou flocons
 
 Blé
 dur
@@ -3617,6 +3599,8 @@ tendre
 2005.2011
 
 ex
+2004.1091
+ex
 2004.1099
 
 N° du tarif
@@ -3625,18 +3609,18 @@ douanier suisse
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Ne contenant pas de
-matières grasses provenant du lait ou contenant
-pas plus de 3 % en poids
-de matières grasses
-provenant du lait, contenant plus de 3 % mais
-pas plus de 10 % d’autres
-matières grasses
+33
 
 ex
 2105.0000
 
-33
+2104.2000
+
+ex
+2101.2090
+
+ex
+2101.2010
 
 Ne contenant pas de
 matières grasses provenant du lait ou contenant
@@ -3651,17 +3635,15 @@ grasses
 Contenant en poids
 1,5 % ou plus de matières grasses provenant du
 lait, 2,5 % ou plus de
+protéines du lait, 5 % ou
+plus de sucre ou 5 % ou
+plus d’amidon
+Contenant en poids
+1,5 % ou plus de matières grasses provenant du
+lait, 2,5 % ou plus de
 protéines de lait, 5 % ou
 plus de sucre ou 5 % ou
 plus d’amidon
-
-ex
-2105.0000
-
-2104.2000
-
-ex
-2101.2090
 
 N° du tarif
 Observations
@@ -3691,11 +3673,11 @@ tendre
 
 10
 
+20
+
 Lait
 entier en
 poudre
-
-10
 
 10
 
@@ -3706,9 +3688,9 @@ poudre
 
 20
 
-20
-
 35
+
+55
 
 Sucre
 
@@ -3720,14 +3702,20 @@ Pommes
 de terre
 fraîches
 
-7
-
 3
 
 Graisse
 végétale
 
 0.632.401.2
+
+Ne contenant pas de
+matières grasses provenant du lait ou contenant
+en poids pas plus de 3 %
+de matières grasses
+provenant du lait, contenant plus de 10 % en
+poids d’autres matières
+grasses
 
 Contenant plus de 3 %
 mais pas plus de 7 % en
@@ -3736,17 +3724,6 @@ poids de graisses provenant du lait
 Contenant plus de 7 %
 mais pas plus de 10 % en
 poids de graisses provenant du lait
-
-Contenant plus de 10 %
-mais pas plus de 13 % en
-poids de graisses provenant du lait
-
-Contenant plus de 13 %
-en poids de graisses
-provenant du lait
-
-ex
-2105.0000
 
 ex
 2105.0000
@@ -3759,17 +3736,13 @@ ex
 
 34
 
-2106.9021
-
-2106.1011
-
 Ne contenant pas de
 matières grasses provenant du lait ou contenant
-en poids pas plus de 3 %
+pas plus de 3 % en poids
 de matières grasses
-provenant du lait, contenant plus de 10 % en
-poids d’autres matières
-grasses
+provenant du lait, contenant plus de 3 % mais
+pas plus de 10 %
+d’autres matières grasses
 
 ex
 2105.0000
@@ -3787,8 +3760,6 @@ Orge
 
 Maïs
 
-10
-
 Kg de matières premières pour 100 kg net de produits finis
 
 Blé
@@ -3799,8 +3770,6 @@ Régime tarifaire selon les accords avec la CEE et la CECA
 Farine
 de blé
 tendre
-
-12
 
 Lait
 entier en
@@ -3814,14 +3783,6 @@ poudre
 
 10
 
-10
-
-10
-
-19
-
-14
-
 11
 
 7
@@ -3830,12 +3791,6 @@ Lait
 Beurre
 écrémé en
 poudre
-
-75
-
-10
-
-20
 
 20
 
@@ -3853,9 +3808,9 @@ Pommes
 de terre
 fraîches
 
-5
-
 13
+
+7
 
 Graisse
 végétale
@@ -3873,64 +3828,49 @@ Maïs
 
 5
 
-Lait
-Beurre
-écrémé en
-poudre
+19
 
-Sucre
+14
 
-Contenant en poids plus
-de 35 % mais pas plus de
-50 % de matières grasses
-provenant du lait
-
-Contenant en poids plus
-de 20 % mais pas plus de
-35 % de matières grasses
-provenant du lait
-
-Contenant en poids plus
-de 35 % mais pas plus de
-50 % de matières grasses
-provenant du lait
+35
 
 ex
 2106.9085
 
-ex
-2106.9086
-
-ex
-2106.9086
-
 35
-
-35
-
-Contenant en poids plus
-de 20 % mais pas plus de
-35 % de matières grasses
-provenant du lait
-
-ex
-2106.9085
-
-50
-
-35
-
-50
 
 100
 
 2106.9081
 
 2106.9070
+
+1
+
+10
+
+10
+
+10
+
+Lait
+Beurre
+écrémé en
+poudre
+
+10
+
+20
+
+20
+
+Sucre
+
 10
 
 45
-1
+
+12
 
 Lait
 entier en
@@ -3943,14 +3883,39 @@ Farine
 de blé
 tendre
 
+75
 55
+
+10
 
 Kg de matières premières pour 100 kg net de produits finis
 
 Blé
 tendre
 
+2106.9021
 2106.9022
+
+Contenant en poids plus
+de 20 % mais pas plus de
+35 % de matières grasses
+provenant du lait
+
+Contenant plus de 13 %
+en poids de graisses
+provenant du lait
+
+ex
+2105.0000
+
+2106.1011
+
+Contenant plus de 10 %
+mais pas plus de 13 % en
+poids de graisses provenant du lait
+
+ex
+2105.0000
 
 N° du tarif
 Observations
@@ -3968,7 +3933,7 @@ fraîches
 
 40
 
-40
+5
 
 5
 
@@ -3976,6 +3941,20 @@ Graisse
 végétale
 
 0.632.401.2
+
+Contenant en poids plus
+de 20 % mais pas plus de
+35 % de matières grasses
+provenant du lait
+
+Contenant en poids plus
+de 35 % mais pas plus de
+50 % de matières grasses
+provenant du lait
+Contenant en poids plus
+de 3 % mais pas plus de
+6 % de matières grasses
+provenant du lait
 
 Contenant en poids plus
 de 6 % mais pas plus de
@@ -3987,45 +3966,30 @@ de 12 % mais pas plus de
 20 % de matières grasses
 provenant du lait
 
-Contenant en poids plus
-de 1 % mais pas plus de
-1,5 % de matières
-grasses provenant du lait
+ex
+2106.9086
 
-Contenant en poids plus
-de 1,5 % mais pas plus
-de 3 % de matières
-grasses provenant du lait
-
-Contenant en poids plus
-de 40 % mais pas plus de
-60 % de matières grasses
-provenant du lait
+ex
+2106.9086
 
 ex
 2106.9087
 
 ex
 2106.9087
-
-ex
-2106.9088
-
-ex
-2106.9088
-
-ex
-2106.9091
 
 36
 
+ex
+2106.9087
+
 Contenant en poids plus
-de 3 % mais pas plus de
-6 % de matières grasses
+de 35 % mais pas plus de
+50 % de matières grasses
 provenant du lait
 
 ex
-2106.9087
+2106.9085
 
 N° du tarif
 Observations
@@ -4057,19 +4021,9 @@ tendre
 
 10
 
-10
-
-10
-
 Lait
 entier en
 poudre
-
-20
-
-10
-
-5
 
 20
 
@@ -4077,14 +4031,16 @@ poudre
 
 6
 
+50
+
+35
+
+50
+
 Lait
 Beurre
 écrémé en
 poudre
-
-30
-
-30
 
 5
 
@@ -4100,128 +4056,65 @@ Pommes
 de terre
 fraîches
 
-50
-
 30
 
 30
 
 30
 
-30
-
-30
+40
 
 Graisse
 végétale
 
 0.632.401.2
 
-37
-
-ex
-3501.1010
-
-2106.9096
-
-Autres que les colles de
-caséine
+Contenant en poids plus
+de 1,5 % mais pas plus
+de 3 % de matières
+grasses provenant du lait
 
 Contenant en poids plus
-de 5 % mais pas plus de
-10 % de matières grasses
+de 40 % mais pas plus de
+60 % de matières grasses
+provenant du lait
 
-ex
-2106.9093
-
-Maïs
-
-40
-
-Farine
-de blé
-tendre
-
-Lait
-entier en
-poudre
-
-301
-
-5
-
-10
-
-10
-
-15
-
-15
-
-20
-
-Lait
-Beurre
-écrémé en
-poudre
-
-35
-
-35
-
-25
-
-25
-
-Sucre
-
-35
+Contenant plus de 60 %
+en poids de matières
+grasses
 
 Contenant en poids plus
-de 1 % mais pas plus de
-5 % de matières grasses
-
-ex
-2106.9093
-
-Orge
-
-2106.9095
+de 10 % mais pas plus de
+25 % de matières grasses
 
 Contenant en poids plus
 de 25 % mais pas plus de
 40 % de matières grasses
 
 ex
-2106.9092
-
-Seigle
-
-60
-
-Contenant en poids plus
-de 10 % mais pas plus de
-25 % de matières grasses
-
-ex
-2106.9092
-
-Blé
-dur
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-2106.9094
-
-Contenant plus de 60 %
-en poids de matières
-grasses
+2106.9088
 
 ex
 2106.9091
+
+ex
+2106.9091
+
+ex
+2106.9092
+
+ex
+2106.9092
+
+37
+
+Contenant en poids plus
+de 1 % mais pas plus de
+1,5 % de matières
+grasses provenant du lait
+
+ex
+2106.9088
 
 N° du tarif
 Observations
@@ -4229,7 +4122,58 @@ douanier suisse
 
 Protocole no 2
 
+Blé
+dur
+
+Seigle
+
+Orge
+
+Maïs
+
+Kg de matières premières pour 100 kg net de produits finis
+
+Blé
+tendre
+
+Farine
+de blé
+tendre
+
+10
+
+10
+
+Lait
+entier en
+poudre
+
+15
+
+15
+
 20
+
+20
+
+10
+
+5
+
+Lait
+Beurre
+écrémé en
+poudre
+
+25
+
+25
+
+30
+
+30
+
+Sucre
 
 6
 
@@ -4241,20 +4185,28 @@ Pommes
 de terre
 fraîches
 
-10
-
-5
-
 32
 
 18
 
 70
 
+50
+
+30
+
+30
+
 Graisse
 végétale
 
 0.632.401.2
+
+Seigle
+
+Orge
+
+Maïs
 
 Autres que les colles de
 caséine
@@ -4272,56 +4224,98 @@ ex
 
 Autres que les colles de
 caséine
+Autres que les colles de
+caséine
 
+ex
+3501.1010
 ex
 3501.1090
 
-N° du tarif
-Observations
-douanier suisse
+2106.9096
 
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Farine
-de blé
-tendre
-
-Lait
-entier en
-poudre
+40
 
 301
 
 301
 
 301
+
+301
+
+5
+
+10
+
+10
 
 Lait
 Beurre
 écrémé en
 poudre
 
+35
+
+35
+
 Sucre
+
+35
+
+Lait
+entier en
+poudre
+
+2106.9095
+
+Farine
+de blé
+tendre
+
+60
+
+Contenant en poids plus
+de 5 % mais pas plus de
+10 % de matières grasses
+
+ex
+2106.9093
+
+Blé
+dur
+
+Kg de matières premières pour 100 kg net de produits finis
+
+Blé
+tendre
+
+2106.9094
+
+Contenant en poids plus
+de 1 % mais pas plus de
+5 % de matières grasses
+
+ex
+2106.9093
+
+N° du tarif
+Observations
+douanier suisse
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+20
 
 œufs
 
 Pommes
 de terre
 fraîches
+
+10
+
+5
 
 Graisse
 végétale
@@ -4375,8 +4369,7 @@ acceptable pour les deux Parties contractantes.
 
 b)
 
-Lorsque les Parties contractantes ont ouvert des consultations au sein du
-comité mixte conformément à ce qui précède et n’ont pas trouvé de solution
+Lorsque les Parties contractantes ont ouvert des consultations au sein du comité mixte conformément à ce qui précède et n’ont pas trouvé de solution
 acceptable dans un délai de 3 mois suivant la notification, la Partie contractante concernée peut temporairement suspendre le traitement préférentiel
 pertinent du ou des produit(s) concerné(s). Une suspension temporaire est
 notifiée sans délai au comité mixte.
