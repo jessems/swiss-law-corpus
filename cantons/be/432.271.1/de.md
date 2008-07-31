@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/115475/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -184,9 +184,9 @@ angerechnet, sofern der anschliessende Übertritt nicht in eine Klasse zur beson
 3. Zuweisung
 Art. 11
 Zuständigkeit
-1 Die Schulkommission verfügt im Einverständnis mit der gesetzlichen Vertretung der Schülerin oder des
+1 Die Schulleitung [Fassung vom 28. 5. 2008] verfügt im Einverständnis mit der gesetzlichen Vertretung der
 
-Schülers
+Schülerin oder des Schülers
 a
 
 auf Antrag der Klassenlehrkraft individuelle Lernziele in höchstens zwei Fächern,
@@ -196,12 +196,12 @@ b
 gestützt auf einen Bericht mit Antrag der kantonalen Erziehungsberatung oder des Kinder- und
 Jugendpsychiatrischen Dienstes individuelle Lernziele in mehr als zwei Fächern.
 
-2 Die Schulkommission verfügt auf Antrag der Schulleitung die Integration Fremdsprachiger und die
+2 Die Schulleitung verfügt auf Antrag der Lehrkräfte die Integration Fremdsprachiger und die Rhythmik
 
-Rhythmik (Art. 5 Abs. 2 Bst. c und f).
-3 Die Schulkommission verfügt auf Antrag der kantonalen Erziehungsberatung oder des Kinder- und
+(Art. 5 Abs. 2 Bst. c und f). [Fassung vom 28. 5. 2008]
+3 Die Schulleitung [Fassung vom 28. 5. 2008] verfügt auf Antrag der kantonalen Erziehungsberatung oder
 
-Jugendpsychiatrischen Dienstes und auf Bericht einer Abklärungsstelle hin
+des Kinder- und Jugendpsychiatrischen Dienstes und auf Bericht einer Abklärungsstelle hin
 a
 
 die zweijährige Einschulung (Art. 5 Abs. 2 Bst. d),
@@ -221,15 +221,16 @@ die Zuweisung zu besonderen Klassen und die Rückführung in die Regelklassen.
 4 Die Erziehungsdirektion bezeichnet die Abklärungsstellen.
 5 Das Schulinspektorat verfügt gestützt auf einen Bericht mit Antrag der kantonalen Erziehungsberatung
 
-oder des Kinder- und Jugendpsychiatrischen Dienstes, im Einverständnis mit der zuständigen
-Schulkommission und unter Zustimmung des Alters- und Behindertenamts Massnahmen zur Integration
-von Schülerinnen und Schülern mit einer Behinderung nach Artikel 5 Absatz 2 Buchstabe b.
+oder des Kinder- und Jugendpsychiatrischen Dienstes, im Einverständnis mit der zuständigen Schulleitung
+[Fassung vom 28. 5. 2008] und unter Zustimmung des Alters- und Behindertenamts Massnahmen zur
+Integration von Schülerinnen und Schülern mit einer Behinderung nach Artikel 5 Absatz 2 Buchstabe b.
 Art. 12
 Weigerung der gesetzlichen Vertretung
 Liegt kein Einverständnis der gesetzlichen Vertretung für eine Beurteilung der Schülerin oder des
 Schülers durch die kantonale Erziehungsberatung, den Kinder- und Jugendpsychiatrischen Dienst oder
-einer Abklärungsstelle vor, kann die Schulkommission, gestützt auf einen Bericht der Schulleitung,
-besondere Massnahmen anordnen.
+einer Abklärungsstelle vor, kann die Schulleitung besondere Massnahmen anordnen. [Fassung vom 28. 5.
+2008]
+
 4. Finanzierung
 
 Art. 13
@@ -530,3 +531,6 @@ Der Sozialindex wird alle drei Jahre neu berechnet und elektronisch publiziert.
 Anhang 4
 19.9.2007 V
 BAG 07–99, in Kraft am 1. 1. 2008
+Änderungen
+28.5.2008 V
+Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
