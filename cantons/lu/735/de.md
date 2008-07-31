@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60156/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/60158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "pdf"
 ---
@@ -121,7 +121,7 @@ Kantonaler Richtplan
 
 1 Der Regierungsrat erlässt den kantonalen Richtplan.
 
-2 Dieser bedarf der Genehmigung des Grossen Rates in Form eines Grossratsbeschlusses.
+2 Dieser bedarf der Genehmigung des Kantonsrates 7b in Form eines Kantonsratsbeschlusses 7c .
 
 §88
 
@@ -228,7 +228,7 @@ möglich, werden die Richtpläne überprüft und nötigenfalls angepasst.
 
 3 Das Verfahren für die Anpassung der Richtpläne richtet sich nach § 13.
 
-4 Der Regierungsrat kann den kantonalen Richtplan ohne Genehmigung des Grossen Rates geringfügig
+4 Der Regierungsrat kann den kantonalen Richtplan ohne Genehmigung des Kantonsrates geringfügig
 
 anpassen.
 
@@ -3769,6 +3769,10 @@ eingefügt.
 6 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 7 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 7a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+7b Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 7 und 14 die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
+7c Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss»
+durch «Kantonsratsbeschluss» ersetzt.
 8 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 9 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
@@ -3783,10 +3787,10 @@ eingefügt.
 14 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 16 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
 16a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 17 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 18 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
 18a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 19 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 19a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -3813,10 +3817,10 @@ eingefügt.
 36a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 37 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 37a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 38 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 38a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 39 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
 40 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 41 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 42 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
@@ -3842,10 +3846,10 @@ eingefügt.
 58a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 59 Fassung der Unterabsätze c und h gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 60 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
 61 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 62 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 62a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
 63 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 64 Gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201), wurde Unterabsatz m aufgehoben und die
 Unterabsätze h und n eingefügt. Die bisherigen Unterabsätze h–l bzw. n–s wurden zu den Unterabsätzen i–m bzw. o–t.
@@ -3873,10 +3877,10 @@ Absatz 5 aufgehoben.
 74 SRL Nr. 730. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 74a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 75 SR 210
+
 75a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 76 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 76a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
 76b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 76c Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 77 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G
@@ -3904,10 +3908,10 @@ Absatz 5 aufgehoben.
 86 SRL Nr. 760
 87 Aufgehoben durch Änderung vom 22. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 278).
 88 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
 89 SR 784.40
 90 SR 814.710
 91 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
 92 Aufgehoben durch Änderung vom 22. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 278).
 93 Die Erfordernisse der Feuersicherheit sind im Gesetz über den Feuerschutz (SRL Nr. 740) und in den dazu erlassenen Verordnungen
 festgelegt.
@@ -3934,10 +3938,10 @@ festgelegt.
 107 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 108 Fassung gemäss Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
 108a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 109 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 110 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 111 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
 111a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 112 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 113 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
@@ -3964,10 +3968,10 @@ festgelegt.
 131 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 132 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 133 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
 133a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
 134 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 134a Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
 135 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 136 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 136a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -3994,10 +3998,10 @@ festgelegt.
 148 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 148a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 149 § 211 Absatz 1 vom Bundesrat, gestützt auf Artikel 962 Absatz 2 ZGB, am 10. Mai 1990 genehmigt.
+
 150 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 151 SRL Nr. 680
 152 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
 152a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
 2006 277).
 152b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
