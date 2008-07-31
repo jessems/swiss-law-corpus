@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Loi fédérale du 4 octobre 1974 encourageant la construction et l'accession à la propriété de logements (LCAP)"
 short: "LCAP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ encourageant la construction et l’accession
 843
 
 (LCAP)1
-du 4 octobre 1974 (Etat le 13 juin 2006)
+du 4 octobre 1974 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34sexies de la constitution fédérale2;3
@@ -930,40 +930,8 @@ Office fédéral du logement
 de la Confédération.
 3 Il coordonne les mesures d’exécution fédérales et cantonales.
 
-Art. 55
-
-Commission fédérale du logement Tâches
-
-1 La Commission fédérale du logement est l’organe consultatif de la Confédération
-
-dans ce domaine.
-2 La commission surveille les effets de la présente loi, observe l’évolution du marché
-
-du logement et soumet au Conseil fédéral et aux départements compétents des propositions relatives aux modifications de la loi et aux mesures d’exécution.
-3 La commission se compose de quinze à vingt et un membres désignés par le Con-
-
-seil fédéral et représentant les cantons ainsi que l’économie, la science, les locataires
-et les bailleurs.
-4 Le secrétariat de la commission est assuré par l’office fédéral.
-
-19
-20
-21
-
-16
-
-Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
-(RO 2000 618 619; FF 1999 3054).
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
-(RO 2000 618 619; FF 1999 3054).
-
-Construction et accession à la propriété de logements – LF
-
+Art. 5522
 Art. 56
-
-843
 
 Compétence et procédure pour les demandes de crédit
 
@@ -976,6 +944,26 @@ possibilités financières.
 requérants ainsi que d’éventuels tiers, tels que prêts, cautionnements, constitutions
 de gages, promesses de garantie et autres promesses de paiement, sont établis par
 contrat de droit public en la forme écrite.
+19
+20
+21
+22
+
+16
+
+Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
+(RO 2000 618 619; FF 1999 3054).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
+(RO 2000 618 619; FF 1999 3054).
+Abrogé par le ch. II 47 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+
+Construction et accession à la propriété de logements – LF
+
+843
+
 3 Le Conseil fédéral règle les conditions auxquelles des compétences peuvent être
 
 déléguées à des tiers.
@@ -1005,16 +993,27 @@ Droit à l’aide fédérale
 
 Un droit à l’aide fédérale ne prend naissance qu’avec l’entrée en force de la décision
 assurant cette aide.
-Art. 5922
+Art. 5923
 Art. 60
 
 Règles supplétives
 
-Les dispositions de droit civil (CC23 et CO24 s’appliquent à titre supplétif aux questions laissées ouvertes par la présente loi ou ses dispositions d’exécution en ce qui
+Les dispositions de droit civil (CC24 et CO25 s’appliquent à titre supplétif aux questions laissées ouvertes par la présente loi ou ses dispositions d’exécution en ce qui
 concerne la réglementation des rapports de droit entre la Confédération, les requérants et des tiers, tels que prêts, cautionnements et constitutions de gage.
-22
+
+Partie 6
+
+Dispositions finales
+
+Art. 61
+
+Mentions au registre foncier
+
+Les mentions au registre foncier que prévoit la présente loi sont exemptes de taxes.
+
 23
 24
+25
 
 Abrogé par le ch. 117 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
@@ -1027,15 +1026,6 @@ RS 220
 
 Habitat
 
-Partie 6
-
-Dispositions finales
-
-Art. 61
-
-Mentions au registre foncier
-
-Les mentions au registre foncier que prévoit la présente loi sont exemptes de taxes.
 Art. 62
 
 Obligation de donner des renseignements
@@ -1051,9 +1041,9 @@ prises qui s’occupent de la planification, du financement, de l’exécution o
 3 En cas de violation de l’obligation de donner des renseignements, l’administration
 
 compétente peut refuser de garantir ou d’acquitter l’aide fédérale ou exiger le remboursement des prestations déjà faites.
-4 L’application de l’art. 292 du code pénal suisse25 est réservée.
+4 L’application de l’art. 292 du code pénal suisse26 est réservée.
 
-Art. 62a26
+Art. 62a27
 
 Traitement des données
 
@@ -1073,22 +1063,7 @@ dues accessibles au moyen d’une procédure d’appel.
 responsabilité du traitement des données, les catégories de données à saisir, leur
 durée de conservation, l’accès aux données, les autorisations de traitement et la
 sécurité des données.
-
-25
-26
-
-18
-
-RS 311.0
-Introduit par le chiffre VII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de
-bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
-
-Construction et accession à la propriété de logements – LF
-
 Art. 63
-
-843
 
 Induction en erreur
 
@@ -1101,7 +1076,21 @@ déjà faites devront être remboursées.
 ments peuvent être exclus de l’aide fédérale prévue par la présente loi ou par d’autres dispositions ou écartés lors de l’adjudication de travaux de la Confédération.
 3 Les poursuites pénales sont réservées.
 
+26
+27
+
+18
+
+RS 311.0
+Introduit par le chiffre VII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de
+bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
+
+Construction et accession à la propriété de logements – LF
+
 Art. 64
+
+843
 
 Fixation du loyer des logements dont les prix ont été précédemment
 abaissés
@@ -1122,38 +1111,43 @@ Dispositions transitoires
 
 dée pour des travaux de construction de logements déjà commencés ou exécutés et
 pour lesquels des contributions et prestations fédérales ont été assurées après le
-1er janvier 1972 en vertu de la loi fédérale du 19 mars 196527 concernant l’encouragement à la construction de logements.
+1er janvier 1972 en vertu de la loi fédérale du 19 mars 196528 concernant l’encouragement à la construction de logements.
 2 Il en va de même pour les projets de construction bénéficiant d’une assurance
 
 d’aide fédérale en vertu de la loi précitée.
 3 Jusqu’à l’entrée en vigueur de la loi fédérale du 22 juin 1979 sur l’aménagement
 
-du territoire28, la Confédération accorde en vertu de la présente loi des contributions
+du territoire29, la Confédération accorde en vertu de la présente loi des contributions
 aux frais de l’aménagement du territoire sur le plan national ainsi qu’à ceux des planifications régionales et locales dans la mesure où elles favorisent une urbanisation
 judicieuse à longue échéance.
 4 Une aide fédérale pourra être assurée en vertu de la loi fédérale du 19 mars 1965
 
 concernant l’encouragement à la construction de logements aussi longtemps que les
-27
+cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet
+effet, un montant supplémentaire de 50 millions de francs sera mis à disposition
+pour des contributions selon les art. 7, al. 1, 2 et 3, et 9, al. 3, de ladite loi.
+5 A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement30, l’aide fédérale
+ne sera plus accordée que conformément au nouveau droit.31
 
 28
+
+29
+30
+31
 
 [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415,
 1992 288 annexe ch. 40. RO 2003 3083 art. 58 ch. 1]. Voir actuellement la loi du
 21 mars 2003 sur le logement (RS 842).
 RS 700
+RS 842
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 
 19
 
 843
 
 Habitat
-
-cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet
-effet, un montant supplémentaire de 50 millions de francs sera mis à disposition
-pour des contributions selon les art. 7, al. 1, 2 et 329, et 9, al. 3, de ladite loi.
-5 A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement30, l’aide fédérale
-ne sera plus accordée que conformément au nouveau droit.31
 
 Art. 66
 
@@ -1176,18 +1170,11 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er janvier 197533
 
-29
-30
-31
 32
 33
 
 20
 
-L’al. 3 est abrogé.
-RS 842
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 Abrogé par le ch. II 416 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
 ACF du 10 mars 1975 (RO 1975 518)

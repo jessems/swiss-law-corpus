@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e l’accesso alla loro proprietà
 843
 
 (LCAP)1
-del 4 ottobre 1974 (Stato 13 giugno 2006)
+del 4 ottobre 1974 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34sexies della Costituzione federale2;3
@@ -124,7 +124,7 @@ maggior parte a carico dei proprietari fondiari.
 Nuovo testo del per. 2 giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore
 dal 1° apr. 1991 (RS 616.1).
 
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
 
 843
 
@@ -231,7 +231,7 @@ Gli impianti d’urbanizzazione per la cui realizzazione è chiesto l’aiuto de
 Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal
 1° apr. 1991 (RS 616.1).
 
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
 
 Art. 15
 
@@ -365,7 +365,7 @@ Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in v
 Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi. in vigore dal
 1° apr. 1991 (RS 616.1).
 
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
 
 843
 
@@ -479,7 +479,7 @@ Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in v
 Nuovo testo giusta il n. 22 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore dal
 1° apr. 1991 (RS 616.1).
 
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
 
 843
 
@@ -596,7 +596,7 @@ costo. Sono tali segnatamente quelle per il riscaldamento e l’acqua calda, il 
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000
 (RU 2000 618 619; FF 1999 2860).
 
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
 
 843
 
@@ -716,7 +716,7 @@ ordinati dal Consiglio federale.
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003
 (RU 2003 3098 3099; FF 2002 2543).
 
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
 
 Art. 46
 
@@ -831,7 +831,7 @@ le condizioni cui deve essere permessa la libera alienazione.
 
 14
 
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
 
 843
 
@@ -894,23 +894,10 @@ FF 1999 2860).
 15
 
 843
-Art. 55
 
 Condizioni d'abitazione
 
-Commissione federale per la costruzione di abitazioni
-
-1 La Commissione federale per la costruzione di abitazioni è l’organo consultivo
-
-della Confederazione per i problemi dell’abitazione.
-2 La Commissione vigila sugli effetti della presente legge, segue l’evoluzione del
-
-mercato delle abitazioni, propone al Consiglio federale e ai Dipartimenti competenti
-modificazioni della legge e misure di esecuzione.
-3 La Commissione consta di 15 a 21 membri nominati dal Consiglio federale nella
-cerchia dei Cantoni, dell’economia e delle scienze nonché dei locatari e dei locatori.
-4 La segreteria della Commissione è assunta dall’Ufficio federale.
-
+Art. 5522
 Art. 56
 
 Competenza e procedura per le domande di aiuto creditizio
@@ -950,20 +937,31 @@ Diritto all’aiuto federale
 
 Il diritto all’aiuto federale sorge soltanto con la decisione definitiva della promessa
 d’aiuto.
-
-16
-
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
-
-843
-
-Art. 5922
+Art. 5923
 Art. 60
 
 Diritto completivo
 
-Le disposizioni del diritto civile (CC23 e CO24) si applicano a titolo suppletivo ai
-problemi non risolti dalla presente legge o dalle sue disposizioni esecutive e concernenti i rapporti giuridici tra Confederazione, richiedenti e terzi quali mutui, fideiussioni e costituzioni in pegno.
+Le disposizioni del diritto civile (CC24 e CO25) si applicano a titolo suppletivo ai
+problemi non risolti dalla presente legge o dalle sue disposizioni esecutive e concer22
+23
+24
+25
+
+16
+
+Abrogato dal n. II 47 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogato dal n. 117 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+RS 210
+RS 220
+
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
+
+843
+
+nenti i rapporti giuridici tra Confederazione, richiedenti e terzi quali mutui, fideiussioni e costituzioni in pegno.
 
 Parte sesta: Disposizioni finali
 Art. 61
@@ -986,26 +984,9 @@ di abitazioni.
 3 In caso di violazione dell’obbligo di informare, l’amministrazione competente può
 
 rifiutare la promessa o il pagamento dell’aiuto federale e esigere il rimborso di prestazioni già effettuate.
-4 Resta riservata l’applicazione dell’articolo 292 del Codice penale svizzero25.
+4 Resta riservata l’applicazione dell’articolo 292 del Codice penale svizzero26.
 
-22
-23
-24
-25
-
-Abrogato dal n. 117 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-RS 210
-RS 220
-RS 311.0
-
-17
-
-843
-
-Condizioni d'abitazione
-
-Art. 62a26
+Art. 62a27
 
 Trattamento dei dati
 
@@ -1025,6 +1006,21 @@ accessibili anche mediante una procedura di richiamo.
 zione, la responsabilità per il trattamento dei dati, le categorie di dati da rilevare e la
 loro durata di conservazione, il diritto di accesso e di trattamento e la sicurezza dei
 dati.
+
+26
+27
+
+RS 311.0
+Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+
+17
+
+843
+
+Condizioni d'abitazione
+
 Art. 63
 
 Indicazioni fallaci
@@ -1052,20 +1048,7 @@ per i proprietari.
 
 denti possono essere autorizzati dalle autorità che hanno concesso i sussidi a procedere a aumenti limitati delle pigioni, al fine di costituire un capitale. Tali fondi suppletivi devono essere esclusivamente impiegati per il finanziamento di nuove abitazioni a prezzo ridotto o per il rinnovo di abitazioni. Il Consiglio federale disciplina i
 particolari concernenti la destinazione di questi fondi.
-
-26
-
-18
-
-Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891 1913; FF 1999 7979).
-
-Costruzione d'abitazioni e accesso alla loro proprietà – LF
-
 Art. 65
-
-843
 
 Disposizioni transitorie
 
@@ -1073,12 +1056,12 @@ Disposizioni transitorie
 
 concesso per lavori di costruzione di abitazioni già iniziati o eseguiti e per i quali
 sono stati promessi contributi e prestazioni federali dopo il 1° gennaio 1972 in
-applicazione della legge federale del 19 marzo 196527 per promuovere la costruzione
+applicazione della legge federale del 19 marzo 196528 per promuovere la costruzione
 d’abitazioni.
 2 Ciò vale anche per i progetti di costruzioni a beneficio di una promessa d’aiuto
 
 federale sul fondamento della legge precitata.
-3 Fino al momento dell’entrata in vigore della legge federale del 22 giugno 197928
+3 Fino al momento dell’entrata in vigore della legge federale del 22 giugno 197929
 
 sulla pianificazione del territorio, la Confederazione concede sul fondamento della
 presente legge contributi alle spese di pianificazione a livello nazionale, regionale e
@@ -1088,8 +1071,23 @@ locale nella misura in cui è promosso un insediamento adeguato a lunga scadenza
 di abitazioni nell’ambito della legge del 19 marzo 1965, ma al più tardi fino al
 31 dicembre 1976, l’aiuto federale può essere promesso sul fondamento di detta
 legge. Per tale scopo è messa a disposizione una somma supplettiva di 50 milioni di
-franchi per contributi secondo l’articolo 7 capoversi 1 a 329 e l’articolo 9 capoverso
-3 della legge federale del 19 marzo 1965.
+28
+
+29
+
+18
+
+[RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288
+all. n. 40. RU 2003 3083 art. 58 n. 1]. Vedi ora la L del 21 mar. 2003 sulla promozione
+dell’alloggio (RS 842).
+RS 700
+
+Costruzione d'abitazioni e accesso alla loro proprietà . LF
+
+843
+
+franchi per contributi secondo l’articolo 7 capoversi 1 a 3 e l’articolo 9 capoverso 3
+della legge federale del 19 marzo 1965.
 5 Con l’entrata in vigore della legge del 21 marzo 200330 sulla promozione dell’alloggio, l’aiuto federale è assegnato solo in base al nuovo diritto.31
 
 Art. 66
@@ -1105,32 +1103,6 @@ Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione della presente legge. Esso emana le
 necessarie disposizioni.
-
-27
-
-28
-29
-30
-31
-32
-
-[RU 1966 449, 1970 891, 1973 448 1115, 1977 2249 I 622, 1991 362 II 415, 1992 288
-all. n. 40. RU 2003 3083 art. 58 n. 1]. Vedi ora la L del 21 mar. 2003 sulla promozione
-dell’alloggio (RS 842).
-RS 700
-Il cpv. 3 è abrogato.
-RS 842
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003
-(RU 2003 3098 3099; FF 2002 2543).
-Abrogato dal n. II 416 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
-
-19
-
-843
-
-Condizioni d'abitazione
-
 Art. 68
 
 Referendum e entrata in vigore
@@ -1140,8 +1112,22 @@ Referendum e entrata in vigore
 
 Data dell’entrata in vigore: 1° gennaio 197533
 
+30
+31
+32
 33
+
+RS 842
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ott. 2003
+(RU 2003 3098 3099; FF 2002 2543).
+Abrogato dal n. II 416 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+DCF del 10 mar. 1975 (RU 1975 518).
+
+19
+
+843
 
 20
 
-DCF del 10 mar. 1975 (RU 1975 518).
+Condizioni d'abitazione
