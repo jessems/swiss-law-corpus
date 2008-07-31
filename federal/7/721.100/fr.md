@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau (Loi sur l’aménagement des cours d’eau, LACE)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’aménagement des cours d’eau
 
 721.100
 
-du 21 juin 1991 (Etat le 1er janvier 2008)
+du 21 juin 1991 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24 et 24bis de la constitution1
@@ -270,19 +270,19 @@ Cantons
 
 Les cantons effectuent les autres relevés nécessaires à l’exécution de la présente loi
 et en communiquent les résultats aux services fédéraux compétents.
-Art. 15
-
-Répartition des frais
-
-Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans
-celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des
 
 4
 
 Aménagement des cours d’eau – LF
 
+Art. 15
+
 721.100
 
+Répartition des frais
+
+Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans
+celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des
 transports, de l’énergie et de la communication8 (département) tranche lorsque les
 intéressés ne parviennent pas à s’entendre.
 
@@ -331,13 +331,6 @@ sur la police des eaux sont abrogés.
 2. La loi fédérale du 22 juin 1877 sur la police des eaux est modifiée comme il suit:
 Art. 12bis
 ...
-Art. 19
-
-Dispositions transitoires
-
-1 Les indemnités sont allouées selon l’ancien droit si la demande a été présentée
-
-avant l’entrée en vigueur de la présente loi.
 8
 9
 10
@@ -356,10 +349,7 @@ RS 721.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Travaux publics
 
-2 Les indemnités allouées sous l’empire de l’ancien droit ne seront payées que si les
-
-travaux commencent dans un délai de deux ans à compter de l’entrée en vigueur de
-la présente loi ou si un décompte est présenté dans le même délai.
+Art. 1912
 Art. 20
 
 Référendum et entrée en vigueur
@@ -367,10 +357,13 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199312
+Date de l’entrée en vigueur: 1er janvier 199313
 
 12
+13
 
 6
 
+Abrogé par le ch. II 29 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 13 janv. 1993 (RO 1993 239)

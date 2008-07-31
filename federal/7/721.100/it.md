@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua (LSCA)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla sistemazione dei corsi d’acqua
 
 721.100
 
-del 21 giugno 1991 (Stato 1° gennaio 2008)
+del 21 giugno 1991 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24 e 24bis della Costituzione federale1;
@@ -303,13 +303,6 @@ sulla polizia delle acque sono abrogati.
 come segue:
 Art. 12bis
 ...
-Art. 19
-
-Disposizioni transitorie
-
-1 Le indennità sono assegnate secondo il vecchio diritto, se la richiesta è stata pre-
-
-sentata prima dell’entrata in vigore della presente legge.
 
 9
 10
@@ -328,10 +321,7 @@ RS 721.10. La modifica qui appresso é inserita nella L menzionata.
 
 Polizia delle acque ed economia idrica
 
-2 Le indennità assegnate, vigente il vecchio diritto, saranno versate soltanto se i
-
-lavori inizieranno, o un conto sarà inoltrato, entro due anni a partire dall’entrata in
-vigore della presente legge.
+Art. 1913
 Art. 20
 
 Referendum ed entrata in vigore
@@ -339,10 +329,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199313
+Data dell’entrata in vigore: 1° gennaio 199314
 
 13
+14
 
 6
 
+Abgrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 13 gen. 1993 (RU 1993 239).
