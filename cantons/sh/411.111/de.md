@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.111"
 title: "Verordnung über die Bildung von Schulkreisen für die Orientierungsschulen und die Sonderklassen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/73017/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/73018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14444"
 format: "pdf"
 ---
@@ -42,10 +42,13 @@ Wilchingen. 6)
 3. Schaffhausen mit Bargen, Büttenhardt, Dörflingen, Hemmental, Lohn, Merishausen und Stetten.
 4. Stein am Rhein mit Buch, Hemishofen und Ramsen.
 5. Thayngen mit Altdorf, Bibern, Hofen und Opfertshofen. 4)
-2 Die erstgenannte Gemeinde ist jeweils Schulortsgemeinde.
-3 Die Sonderklassenschüler der Gemeinden Buchberg und Rüdlingen können an die Sonderklassenschulen der benachbarten Zürcher Gemeinden
+2 Die erstgenannte Gemeinde ist jeweils Schulortsgemeinde. Entscheidet sich die Schulortsgemeinde für die integrative Schulform, wird sie von
 
-oder an die Sonderklassen von Neuhausen am Rheinfall oder Schaffhausen zugewiesen werden.
+der Pflicht zur Führung von Sonderklassen entbunden. In diesem Fall müssen die verbleibenden Gemeinden mit separativen Schulformen die
+Schulung ihrer Sonderklassenschüler bzw. -schülerinnen in ihrer oder einer anderen Gemeinde inner- oder ausserhalb ihres Schulkreises
+sicherstellen. 7)
+3 … 8)
+
 § 3
 1 Für die Abschlussklassen der Sonderklassen (Werkklassen) bilden alle Gemeinden des Kantons einen einzigen Schulkreis.
 2 Schulortsgemeinden sind:
@@ -72,8 +75,8 @@ Schulkreis
 Gemeinde
 
 Anzahl
-
 Vertreter
+
 Beringen
 
 Guntmadingen
@@ -169,7 +172,7 @@ Schulbehörden über die Vertretung. Können sie sich nicht einigen, entscheidet
 
 durch Zustellung eines Protokolls zu informieren. Für wichtige Geschäfte sind alle Gemeinden zur Vernehmlassung einzuladen.
 § 6
-1 Schulbehörde der Sonderklassen ist die Schulbehörde der Schulortsgemeinde.
+1 Schulbehörde der Sonderklassen ist die Schulbehörde der Gemeinde, in der Sonderklassen geführt werden. 7)
 2 Die Vertretung der Gemeinden, die nicht Schulort sind, richtet sich nach der Verordnung des Erziehungsrates über die Sonderklassen vom 8.
 September 1983 2).
 
@@ -197,3 +200,8 @@ Amtsblatt 1983, S. 1025; Rechtsbuch 1964, Nr. 77a
 Januar 2004 (Amtsblatt 2003, S. 1807).
 6) Aufgehoben durch RRB vom 7. Dezember 2004, in Kraft getreten am 1.
 Januar 2005 (Amtsblatt 2004, S. 1787).
+
+7) Fassung gemäss RRB vom 4. März 2008, in Kraft getreten am 1. August 2008
+(Amtsblatt 2008, S. 301).
+8) Aufgehoben durch RRB vom 4. März 2008, in Kraft getreten am 1. August
+2008 (Amtsblatt 2008, S. 301).
