@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Legge federale del 21 marzo 1973 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (LAPE)"
 short: "LAPE"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20070101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ su prestazioni assistenziali agli Svizzeri all’estero
 
 852.1
 
-del 21 marzo 1973 (Stato 13 giugno 2006)
+del 21 marzo 1973 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 45bis della Costituzione federale1;2
@@ -142,7 +142,7 @@ Gli aiuti promessi non possono essere né ceduti né costituiti in pegno. Ogni c
 o costituzione in pegno è nulla.
 2
 
-Svizzeri all'estero – LF
+Svizzeri all'estero. LF
 
 Art. 11
 
@@ -268,7 +268,7 @@ seno al DFAE, in vigore dal 1° set. 2000 (RS 235.2).
 Nuovo testo giusta il n. II 7 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996
 (RU 1995 1126 1132; FF 1993 I 921).
 
-Svizzeri all'estero – LF
+Svizzeri all'estero. LF
 
 Art. 20
 
@@ -296,50 +296,34 @@ Contro le decisioni delle rappresentanze svizzere è ammesso il ricorso all’Uf
 federale.
 
 Capo VIII. Disposizioni transitorie e finali
-Art. 23
-
-Disposizioni transitorie
-
-1 Al momento dell’entrata in vigore della presente legge, la Confederazione si inca-
-
-rica dei casi d’assistenza pendenti, con riserva dell’articolo 21 capoverso 2.
-2 Le disposizioni e le garanzie date in precedenza e ancora valide restano in vigore;
-
-esse saranno tuttavia adattate il più presto possibile alla presente legge.
-3 Le prestazioni assistenziali già concesse al momento dell’entrata in vigore della
-
-presente legge sono a carico dell’ente pubblico che ne era allora tenuto.
-4 La prestazioni assistenziali già concesse prima dell’abbassamento della maggiore
-
-età civile a persone d’età compresa tra i diciotto e i venti anni non devono essere
-restituite.8
-
-7
-8
-
-Nuovo testo giusta il n. 120 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. II 7 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996
-(RU 1995 1126 1132; FF 1993 I 921).
-
-5
-
-852.1
+Art. 238
 Art. 24
-
-Assistenza
 
 Aiuto straordinario
 
-1 La presente legge non pregiudica le disposizioni del decreto federale del 13 giugno
-
-19579 concernente un aiuto straordinario agli Svizzeri all’estero e rimpatriati vittime
-della guerra dal 1939 al 1945.
+1 ...9
 2 Se importanti gruppi di Svizzeri all’estero si trovano in situazione d’indigenza in
 
 seguito a circostante straordinarie, il Consiglio federale può derogare ai termini
 indicati nell’articolo 3 capoverso 1.
+
+7
+8
+9
+
+Nuovo testo giusta il n. 120 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. II 48 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogato dal n. II 48 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+
+5
+
+852.1
 Art. 25
+
+Assistenza
 
 Esecuzione
 
@@ -353,10 +337,8 @@ Entrata in vigore
 
 Data dell’entrata in vigore: 1° gennaio 197410
 
-9
 10
 
 6
 
-RS 983.1
 DCF del 26 nov. 1973 (RU 1973 1982).
