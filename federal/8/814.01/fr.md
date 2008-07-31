@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20080601-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’environnement
 814.01
 
 (Loi sur la protection de l’environnement, LPE)
-du 7 octobre 1983 (Etat le 1er juin 2008)
+du 7 octobre 1983 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies et 24novies, al. 1 et 3, de la constitution1,2
@@ -3041,20 +3041,6 @@ s’appliquent aux infractions à la présente loi.
 
 les autres dispositions de la loi fédérale sur le droit pénal administratif.141
 
-Titre 6142
-
-Dispositions finales
-
-Art. 63
-
-Disposition transitoire sur le contrôle autonome des substances
-
-1 Trois ans après l’entrée en vigueur de la présente loi, les substances contenant de
-
-nouveaux composants ne pourront être mises dans le commerce que si elles ont fait
-l’objet du contrôle autonome (art. 26).
-2 Le Conseil fédéral fixe le délai transitoire applicable aux autres substances.
-
 135
 136
 137
@@ -3062,7 +3048,6 @@ l’objet du contrôle autonome (art. 26).
 139
 140
 141
-142
 
 44
 
@@ -3077,12 +3062,16 @@ huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.61).
 RS 313.0
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juillet 1997
 (RO 1997 1155 1176; FF 1993 II 1337).
-Anciennement tit. cinquième.
 
 814.01
 
 Loi fédérale
 
+Titre 6142
+
+Dispositions finales
+
+Art. 63143
 Art. 64
 
 Adaptation d’ordonnances de la Confédération
@@ -3100,13 +3089,13 @@ fédéral de l’environnement, des transports, de l’énergie et de la communi
 2 Les cantons ne peuvent fixer de nouvelles valeurs d’immission, d’alarme ou de
 
 planification, ni arrêter de nouvelles dispositions sur l’évaluation de la conformité
-d’installations fabriquées en série et sur l’utilisation de substances ou d’organismes.143 Les prescriptions cantonales existantes ont effet jusqu’à l’entrée en
+d’installations fabriquées en série et sur l’utilisation de substances ou d’organismes.144 Les prescriptions cantonales existantes ont effet jusqu’à l’entrée en
 vigueur de prescriptions correspondantes du Conseil fédéral.
 Art. 66
 
 Modification de lois fédérales
 
-1. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage144
+1. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage145
 est modifiée comme il suit:
 Art. 18, al. 1bis et 1ter
 …
@@ -3114,21 +3103,16 @@ Art. 21
 …
 Art. 24, al. 1
 …
-2. L’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part ou
-du produit des droits d’entrée sur les carburants destinés aux constructions
-routières145 est modifié comme il suit:
-Art. 1
-…
-Art. 4, al. 1
-…
-Art. 10
-…
+
+142
 143
 
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
+Anciennement tit. cinquième.
+Abrogé par le ch. II 32 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+144 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RS 814.91).
-144 RS 451. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-145 [RO 1960 396, 1962 7 art. 4, 1972 604, 1977 2249 ch. I 822. RO 1985 834 art. 39 ch. 1]
+145 RS 451. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 45
 
@@ -3136,9 +3120,18 @@ en vigueur depuis le 1er janv. 2004 (RS 814.91).
 
 Protection de l'environnement
 
+2. L’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part ou
+du produit des droits d’entrée sur les carburants destinés aux constructions
+routières146 est modifié comme il suit:
+Art. 1
+…
+Art. 4, al. 1
+…
+Art. 10
+…
 Art. 15, al. 1, let. b
 …
-3. La loi du 8 octobre 1971 sur la protection des eaux contre la pollution146
+3. La loi du 8 octobre 1971 sur la protection des eaux contre la pollution147
 est modifiée comme il suit:
 Art 3 al 1bis
 …
@@ -3148,13 +3141,30 @@ Art. 23, al. 3
 …
 Art. 27, al. 2
 Abrogé
-4. La loi du 21 mars 1969 sur le commerce des toxiques147 est modifiée
+4. La loi du 21 mars 1969 sur le commerce des toxiques148 est modifiée
 comme il suit:
 Art. 16
 …
-5. La loi du 13 mars 1964 sur le travail148 est modifiée comme il suit:
+5. La loi du 13 mars 1964 sur le travail149 est modifiée comme il suit:
 Art. 6, al. 1
 …
+146
+147
+
+[RO 1960 396, 1962 7 art. 4, 1972 604, 1977 2249 ch. I 822. RO 1985 834 art. 39 ch. 1]
+[RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1985 660 ch. I 51,
+1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32. RO 1992 1860 art. 74]
+148 [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1985 660 ch. I 41,
+1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7. RO 2004 4763
+annexe ch. I]
+149 RS 822.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+46
+
+814.01
+
+Loi fédérale
+
 Art. 67
 
 Délai référendaire et entrée en vigueur
@@ -3162,16 +3172,16 @@ Délai référendaire et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1985149
+Date de l’entrée en vigueur: 1er janvier 1985150
 
-146
+150
 
-[RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1985 660 ch. I 51,
-1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32. RO 1992 1860 art. 74]
-147 [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1985 660 ch. I 41,
-1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7. RO 2004 4763
-annexe ch. I]
-148 RS 822.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-149 ACF du 12 sept. 1984 (RO 1984 1144)
+ACF du 12 sept. 1984 (RO 1984 1144)
 
-46
+47
+
+814.01
+
+48
+
+Protection de l'environnement
