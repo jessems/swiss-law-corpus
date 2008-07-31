@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/48728/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/48731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -444,23 +444,33 @@ SECTION 2 : Service de l'économie
 Attributions
 
 Art. 37 Le Service de l'économie a les attributions suivantes :
-a) élaboration, en collaboration avec le Service juridique, de la législation
-relative au commerce, à l'industrie et à l'artisanat;
-b) études et propositions en vue de l'élaboration d'un programme de
-développement économique;
-c) application de la législation sur l'aide en matière d'investissements dans
-les régions de montagne (LIM);
-d) mise en œuvre du programme de développement de la région "Jura";
-e) collaboration intercantonale et avec l'étranger en matière économique;
-f) information des milieux industriels et commerciaux suisses et étrangers;
-g) mesures visant au développement du tourisme et traitement des affaires y
-relatives;
-h) collaboration avec le Service des forêts dans le cadre de la
-commercialisation du bois;
-i) études et propositions en vue de la définition d'une politique du logement
-et traitement des affaires y relatives;
-j) toute autre attribution conférée par la législation.
+a)
 
+élaboration, en collaboration avec le Service juridique, de la législation
+relative au commerce, à l'industrie et à l'artisanat;
+b)
+études et propositions en vue de l'élaboration d'un programme de
+développement économique;
+60)
+c)
+application de la législation sur la politique régionale;
+d)60) élaboration et réalisation du programme de mise en œuvre de la
+politique régionale;
+e)
+collaboration intercantonale et avec l'étranger en matière économique;
+f)
+information des milieux industriels et commerciaux suisses et étrangers;
+g)
+mesures visant au développement du tourisme et traitement des affaires
+y relatives;
+h)
+collaboration avec le Service des forêts dans le cadre de la
+commercialisation du bois;
+i)
+études et propositions en vue de la définition d'une politique du
+logement et traitement des affaires y relatives;
+j)
+toute autre attribution conférée par la législation.
 Commission
 
 Art. 385) La commission pour le développement de l'économie est adjointe au
@@ -1599,7 +1609,7 @@ Le Service de la population a notamment les attributions
 
 a) autorité inférieure de surveillance en matière d'état civil;
 b) surveillance administrative de l'Office de l'état civil du Jura;
-c) tâches confiées par le Confédération en lien avec le système informatisé
+c) tâches confiées par la Confédération en lien avec le système informatisé
 de l'état civil;
 d) traitement des affaires de l'état civil conformément aux dispositions légales
 fédérales et cantonales;
@@ -2262,6 +2272,8 @@ Titre abrogé par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er 
 59)
 Nouvelle teneur selon le ch. I du décret du 21 novembre 2007, en vigueur depuis le
 1er janvier 2008
+60)
+Nouvelle teneur selon le ch. I du décret du 21 mai 2008, en vigueur depuis le 1er août 2008
 
 40
 
