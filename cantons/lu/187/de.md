@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "187"
 title: "Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/56348/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/56350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10605"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ Gesetz
 vom 21. Dezember 1964 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf § 92 der Staatsverfassung 1 ,
-auf den Vorschlag des Regierungsrates 2 und den Bericht einer Kommission,
+auf den Vorschlag des Regierungsrates 1 und den Bericht einer Kommission, 2
 
 beschliesst:
 
@@ -24,32 +23,28 @@ I. Gemeinsame Bestimmungen
 
 Landeskirche 4
 
-Die stimmberechtigten Angehörigen einer Konfession können eine kantonale Kirchenverfassung
+1 Die stimmberechtigten Angehörigen einer Konfession können eine kantonale Kirchenverfassung
+
 (Synodalverfassung) beschliessen, die der Genehmigung durch den Grossen Rat bedarf.
-1
 
-Die im Kanton wohnhaften Angehörigen der Konfession bilden auf Grund der Kirchenverfassung eine
+2 Die im Kanton wohnhaften Angehörigen der Konfession bilden auf Grund der Kirchenverfassung eine
+
 Landeskirche. Diese kann durch die Kirchenverfassung auch anders bezeichnet werden.
-2
 
-3
+3 Die Landeskirche ist eine Körperschaft des kantonalen öffentlichen Rechts.
 
-Die Landeskirche ist eine Körperschaft des kantonalen öffentlichen Rechts.
+4 Die auf der Kirchenverfassung beruhende Organisation tritt an die Stelle der durch Kantonsverfassung 4a
 
-Die auf der Kirchenverfassung beruhende Organisation tritt an die Stelle der durch Staatsverfassung und
-Gesetz vorgesehenen Organisation.
-4
+und Gesetz vorgesehenen Organisation.
 
-Soweit das Recht der Landeskirche keine Regelungen zur Organisation, zur Zusammenarbeit und zum
+5 Soweit das Recht der Landeskirche keine Regelungen zur Organisation, zur Zusammenarbeit und zum
+
 Finanzhaushalt enthält, gelten die Bestimmungen des Gemeindegesetzes 5 sinngemäss. 6
-5
-
 §2
-1
 
 Organisation
 
-Die Kirchenverfassung muss folgende Organisation vorsehen:
+1 Die Kirchenverfassung muss folgende Organisation vorsehen:
 
 1. Kirchgemeinden mit einem von den stimmberechtigten Konfessionsangehörigen gewählten Kirchenrat
 bzw. Kirchenvorstand. Die Kirchenverfassung kann bestimmen, dass ihm ein oder mehrere Pfarrer von
@@ -57,46 +52,35 @@ Amtes wegen angehören;
 2. die Synode;
 3. den Synodalrat.
 
-2
-
-Die Kirchenverfassung kann für diese Behörden auch andere Bezeichnungen wählen.
+2 Die Kirchenverfassung kann für diese Behörden auch andere Bezeichnungen wählen.
 
 §3
 
 Kirchgemeinden
 
-Die Organisation der Kirchgemeinden ist sinngemäss nach den Bestimmungen des Gemeindegesetzes zu
-gestalten für:
-1
+1 Die Organisation der Kirchgemeinden ist sinngemäss nach den Bestimmungen des Gemeindegesetzes zu
 
+gestalten für:
 1. die Befugnisse der Stimmberechtigten und des Kirchenrates bzw. Kirchenvorstandes;
 2. die Vermögensverwaltung, den Rechnungsvoranschlag und die Rechnungsablage;
 3. den Erlass einer Gemeindeordnung; 7
 4. die Bildung von Gemeindeverbänden 7 .
 
-2
+2 Die Kirchgemeinden unterstehen der landeskirchlichen Rechtssetzung und Aufsicht. 8
 
-Die Kirchgemeinden unterstehen der landeskirchlichen Rechtssetzung und Aufsicht. 8
+3 Die Kirchenverfassung kann die Kirchgemeinden verpflichten, an die Landeskirche zur Deckung ihres
 
-Die Kirchenverfassung kann die Kirchgemeinden verpflichten, an die Landeskirche zur Deckung ihres
 Finanzbedarfs Beiträge zu leisten. 8
-3
-
 §4
 
 Synode
 
-1
+1 Die Synode ist die oberste kantonale Behörde im Rahmen der Kirchenverfassung.
 
-Die Synode ist die oberste kantonale Behörde im Rahmen der Kirchenverfassung.
+2 Sie wird von den stimmberechtigten Konfessionsangehörigen gewählt.
 
-2
+3 Der Synode stehen insbesondere folgende Befugnisse zu:
 
-Sie wird von den stimmberechtigten Konfessionsangehörigen gewählt.
-
-3
-
-Der Synode stehen insbesondere folgende Befugnisse zu:
 1.
 
 Wahl des Synodalrates, seines Präsidenten und Vizepräsidenten. Die Mitglieder des Synodalrates
@@ -135,41 +119,35 @@ Festsetzung der Beiträge der Kirchgemeinden an die Landeskirche gleichzeitig mi
 9.
 
 Beschlussfassung über frei bestimmbare Ausgaben für einen bestimmten Zweck, welche eine
-angemessene, durch die Kirchenverfassung zu bestimmende Höhe übersteigen; 9
 
+angemessene, durch die Kirchenverfassung zu bestimmende Höhe übersteigen; 9
 10.
 
 Abnahme der Rechnungen der Landeskirche; 9
 
 11.
 
-4
-
 Bewilligung von Anleihen der Landeskirche 9 .
 
-Beschlüsse gemäss Abs. 3 Ziff. 5 unterliegen dem obligatorischen Referendum. 9
+4 Beschlüsse gemäss Abs. 3 Ziff. 5 unterliegen dem obligatorischen Referendum. 9
 
-Beschlüsse gemäss Abs. 3 Ziff. 3, 4, 8 und 9 unterliegen nach Massgabe der Kirchenverfassung dem
+5 Beschlüsse gemäss Abs. 3 Ziff. 3, 4, 8 und 9 unterliegen nach Massgabe der Kirchenverfassung dem
+
 obligatorischen oder fakultativen Referendum, Beschlüsse nach Ziff. 8 und 9 jedoch nur, wenn die
 beschlossenen Ausgaben oder Kirchgemeindebeiträge eine angemessene, durch die Kirchenverfassung zu
 bestimmende Höhe übersteigen. 9
-5
 
-6
-
-Die Kirchenverfassung kann weitere Beschlüsse dem Referendum unterstellen. 9
+6 Die Kirchenverfassung kann weitere Beschlüsse dem Referendum unterstellen. 9
 
 §5
 
 Synodalrat
 
-1
+1 Der Synodalrat ist die kantonale verwaltende und vollziehende Behörde im Rahmen der
 
-Der Synodalrat ist die kantonale verwaltende und vollziehende Behörde im Rahmen der Kirchenverfassung.
+Kirchenverfassung.
 
-2
-
-Dem Synodalrat stehen insbesondere folgende Befugnisse zu:
+2 Dem Synodalrat stehen insbesondere folgende Befugnisse zu:
 
 1. Aufsicht über die Kirchgemeinden und Ausübung von Funktionen, die nach kantonalem Recht dem
 Regierungsrat oder dem Regierungsstatthalter zustehen, und zwar unmittelbar oder durch eine ihm
@@ -179,14 +157,13 @@ Volkswahlen in den Kirchgemeinden;
 3. Beurteilung von Verwaltungsstreitsachen der Landeskirche und der Kirchgemeinden unter Vorbehalt von
 Abs. 4. 11
 
-Der Synodalrat erstattet der Synode nach Massgabe der Kirchenverfassung alljährlich oder jedes zweite Jahr
-Bericht über seine Tätigkeit. 11
-3
+3 Der Synodalrat erstattet der Synode nach Massgabe der Kirchenverfassung alljährlich oder jedes zweite
 
-Die Kirchenverfassung kann für die Beurteilung von Verwaltungsstreitsachen der Landeskirche und der
+Jahr Bericht über seine Tätigkeit. 11
+
+4 Die Kirchenverfassung kann für die Beurteilung von Verwaltungsstreitsachen der Landeskirche und der
+
 Kirchgemeinden eine besondere Behörde vorsehen. 11
-4
-
 §6
 
 Weitere Befugnisse der Synode und des Synodalrates
@@ -197,65 +174,60 @@ bleiben die Rechte der Stimmberechtigten.
 
 Wahlen und Abstimmungen
 
-Für die Wahlen und Abstimmungen, die Wählbarkeit und die Amtsdauer gelten sinngemäss die
-Vorschriften der Staatsverfassung und der Gesetze, sofern die Kirchenverfassung hierüber keine besonderen
-Bestimmungen enthält.
-1
+1 Für die Wahlen und Abstimmungen, die Wählbarkeit und die Amtsdauer gelten sinngemäss die
 
-Die Kirchenverfassung kann für die Wahl der Behörden der Landeskirche und der Kirchgemeinden stille
+Vorschriften der Kantonsverfassung und der Gesetze, sofern die Kirchenverfassung hierüber keine
+besonderen Bestimmungen enthält.
+
+2 Die Kirchenverfassung kann für die Wahl der Behörden der Landeskirche und der Kirchgemeinden stille
+
 Wahlen vorsehen. 12
-2
-
 § 8 13
 
 Initiativrecht
 
-Ein Zehntel der stimmberechtigten Konfessionsangehörigen kann jederzeit bei der Synode die Abänderung
+1 Ein Zehntel der stimmberechtigten Konfessionsangehörigen kann jederzeit bei der Synode die Abänderung
+
 oder die Aufhebung der Kirchenverfassung oder den Erlass, die Abänderung oder die Aufhebung von
 Rechtssätzen nach § 4 Abs. 3 Ziff. 4 verlangen. Die Kirchenverfassung kann das Initiativrecht auf weitere
 Gegenstände ausdehnen.
-1
 
-Die Kirchenverfassung hat zu gewährleisten, dass gültige Initiativen innert angemessener Frist unter
+2 Die Kirchenverfassung hat zu gewährleisten, dass gültige Initiativen innert angemessener Frist unter
+
 Vorbehalt des obligatorischen oder fakultativen Referendums durch die Synode verwirklicht oder durch
 Volksabstimmung erledigt werden.
-2
-
 §9
 
 Behörden und Beamte
 
-Für die Behördemitglieder und Beamten der Landeskirchen und ihrer Kirchgemeinden, mit Ausnahme der
-Mitglieder der Synode, gelten sinngemäss die Vorschriften des Beamtengesetzes 14 über den öffentlichrechtlichen Gemeindedienst. 15
-1
+1 Für die Behördemitglieder und Beamten der Landeskirchen und ihrer Kirchgemeinden, mit Ausnahme der
 
-Die Kirchenverfassung kann bestimmte Funktionäre der Kirchgemeinden ausschliesslich der
+Mitglieder der Synode, gelten sinngemäss die Vorschriften des Beamtengesetzes 14 über den öffentlichrechtlichen Gemeindedienst. 15
+
+2 Die Kirchenverfassung kann bestimmte Funktionäre der Kirchgemeinden ausschliesslich der
+
 Disziplinarbefugnis unterstellen, die dem Synodalrat über die landeskirchlichen Beamten zusteht. Im übrigen
 sind die Vorschriften des Beamtengesetzes 14 über die disziplinarische Verantwortlichkeit sinngemäss
 anwendbar. 15
-2
 
-Wo eine besondere Beschwerdeinstanz gemäss § 5 Abs. 4 besteht, kann die Kirchenverfassung an Stelle der
-in § 32 des Beamtengesetzes 14 vorgesehenen gerichtlichen Anfechtung bestimmen, dass gegen
+3 Wo eine besondere Beschwerdeinstanz gemäss § 5 Abs. 4 besteht, kann die Kirchenverfassung an Stelle
+
+der in § 32 des Beamtengesetzes 14 vorgesehenen gerichtlichen Anfechtung bestimmen, dass gegen
 Disziplinarmassnahmen des Kirchenrates bzw. Kirchenvorstandes und des Synodalrates die Beschwerde an
 diese Instanz gegeben und dass deren Entscheid endgültig ist. 15
-3
+§ 9 bis 16 Aufsicht über kirchliche Stiftungen
+1 Die Aufsicht der Kirchgemeinden über kirchliche Stiftungen, die nach ihrer Zweckbestimmung durch ihre
 
-§ 9 bis 16
-
-Aufsicht über kirchliche Stiftungen
-
-Die Aufsicht der Kirchgemeinden über kirchliche Stiftungen, die nach ihrer Zweckbestimmung durch ihre
 finanziellen Leistungen den Gemeindehaushalt entlasten oder belasten, ist durch die Kirchenverfassung
 sinngemäss nach den Bestimmungen des Gemeindegesetzes zu ordnen.
-1
 
-Durch die Kirchenverfassung können andere kirchliche Stiftungen sowie die Verwaltung andern
+2 Durch die Kirchenverfassung können andere kirchliche Stiftungen sowie die Verwaltung andern
+
 Kirchengutes der eigenen Konfession der Aufsicht der Landeskirche oder der Kirchgemeinden unterstellt
 werden.
-2
 
 II. Besondere Bestimmungen
+
 1. Römisch-katholische Kirchenverfassung
 
 § 10 17
@@ -276,45 +248,44 @@ mit den zuständigen kirchlichen Amtsträgern und der Synode den Kirchgemeinden 
 
 Innerkirchliche Belange
 
-Die stimmberechtigten Angehörigen der evangelisch-reformierten Konfession und ihre Organe ordnen die
-innerkirchlichen Belange selbständig.
-1
+1 Die stimmberechtigten Angehörigen der evangelisch-reformierten Konfession und ihre Organe ordnen die
 
-Zu den innerkirchlichen Belangen gehören vor allem die gottesdienstlichen Veranstaltungen, der kirchliche
+innerkirchlichen Belange selbständig.
+
+2 Zu den innerkirchlichen Belangen gehören vor allem die gottesdienstlichen Veranstaltungen, der kirchliche
+
 Unterricht, die Seelsorge, die Liebestätigkeit, die innere und äussere Mission sowie das kirchliche
 Ämterwesen.
-2
 
 III. Übergangs- und Schlussbestimmungen
 § 13
 
 Einführung der Kirchenverfassung
 
-Ein Zehntel der stimmberechtigten Angehörigen einer Konfession kann unterschriftlich beim Regierungsrat
+1 Ein Zehntel der stimmberechtigten Angehörigen einer Konfession kann unterschriftlich beim Regierungsrat
+
 verlangen, dass über die Einführung einer Kirchenverfassung abgestimmt werde. Die für Initiativbegehren
 geltenden Formvorschriften sind anwendbar.
-1
 
-Wenn sich die absolute Mehrheit der gültig Stimmenden für die Einführung einer Kirchenverfassung
+2 Wenn sich die absolute Mehrheit der gültig Stimmenden für die Einführung einer Kirchenverfassung
+
 ausspricht, hat der Regierungsrat die Wahl eines Verfassungsrates durch die stimmberechtigten Angehörigen
 der betreffenden Konfession anzuordnen. Der Regierungsrat setzt die Zahl der Mitglieder, welche 170 nicht
 übersteigen darf, und die Wahlkreise fest und verteilt die Mitglieder im Verhältnis der Stimmberechtigten der
 betreffenden Konfession auf die Wahlkreise, doch soll einem Wahlkreis mindestens ein Vertreter
 zukommen.
-2
 
-Wenn in einem Wahlkreis nicht mehr Kandidaten vorgeschlagen werden, als zu wählen sind, werden die
+3 Wenn in einem Wahlkreis nicht mehr Kandidaten vorgeschlagen werden, als zu wählen sind, werden die
+
 Vorgeschlagenen vom Regierungsrat ohne Wahlverhandlung als gewählt erklärt.
-3
 
-Die Abstimmung über die erste Kirchenverfassung und die erste Wahl der Synode werden vom
+4 Die Abstimmung über die erste Kirchenverfassung und die erste Wahl der Synode werden vom
+
 Regierungsrat angeordnet.
-4
 
-Die Kirchgemeinden führen diese Abstimmungen und Wahlen mittels der Urne durch. Der Regierungsrat
+5 Die Kirchgemeinden führen diese Abstimmungen und Wahlen mittels der Urne durch. Der Regierungsrat
+
 erlässt die erforderlichen Vorschriften.
-5
-
 § 14
 
 Schlussbestimmung
@@ -328,23 +299,23 @@ Im Namen des Grossen Rates
 Der Präsident: J. Duss
 Die Sekretäre: F. Birrer, G. Dennler
 
-Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des Gesetzes über die Kirchenverfassung vom 1. Juli 1969 (G
-XVII 516)
+Einführungs- und Übergangsbestimmungen des Gesetzes betreffend Abänderung des Gesetzes über die
+Kirchenverfassung vom 1. Juli 1969 (G XVII 516)
 
-Die Einwohnergemeinden stellen den Kirchgemeinden der Landeskirchen ihre allgemeinen Stimmregister
+1 Die Einwohnergemeinden stellen den Kirchgemeinden der Landeskirchen ihre allgemeinen Stimmregister
+
 sowie auf Grund ihrer Einwohnerkontrollen gegen angemessene Entschädigung die weitern Angaben zur
 Verfügung, welche die Kirchgemeinden für die Anlage ihrer besondern Stimmregister benötigen.
-1
 
-2
-
-Der Regierungsrat ordnet das Nähere durch Verordnung.
+2 Der Regierungsrat ordnet das Nähere durch Verordnung.
 
 * G XVI 604
-1 SRL Nr. 1
-2 GR 1963 9
+1 GR 1963 9
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 3 Fassung gemäss Änderung vom 1. Juli 1969, in Kraft seit dem 1. September 1969 (G XVII 516).
 4 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+4a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 7 die Bezeichnung
+«Staatsverfassung» durch «Kantonsverfassung» ersetzt.
 5 SRL Nr. 150. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 6 Eingefügt durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
 7 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
@@ -381,8 +352,11 @@ G über die Kirchenverfassung (Einführung und
 Organisation kirchlicher Synoden)
 Gemeindegesetz
 4. 5. 04
+Änderung
+28. 4. 08
 
 2.
+3.
 
 Datum
 
@@ -408,14 +382,19 @@ G XVII 516
 § 9bis
 
 geändert
-eingefügt
 
 §§ 1, 3, 4
+Ingress
 
+geändert
 geändert
 
 K 2004 1205
+K 2008 1145
 
 G 2004 381
+G 2008 256
 
 1
+
+eingefügt
