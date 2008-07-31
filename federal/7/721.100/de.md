@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Bundesgesetz vom 21. Juni 1991 über den Wasserbau (Wasserbaugesetz, WBG)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 721.100
 
-vom 21. Juni 1991 (Stand am 1. Januar 2008)
+vom 21. Juni 1991 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24 und 24bis der Bundesverfassung1,
@@ -305,43 +305,35 @@ Aufhebung und Änderung bisherigen Rechts
 wird wie folgt geändert:
 Art. 12bis
 ...
-Art. 19
-
-Übergangsbestimmungen
-
-1 Ist das Gesuch vor dem Inkrafttreten dieses Gesetzes eingereicht worden, werden
-
-Abgeltungen nach dem bisherigen Recht zugesichert.
-
-9
-10
-11
-
-Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-SR 711
-SR 721.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-5
-
-721.100
-
-Öffentliche Werke
-
-2 Nach bisherigem Recht zugesicherte Abgeltungen werden nur noch ausbezahlt,
-
-wenn innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes eine Bauabrechnung eingereicht oder mit dem Bauen begonnen wird.
+Art. 1912
 Art. 20
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
+9
+10
+11
+12
+
+Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 711
+SR 721.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Aufgehoben durch Ziff. II 29 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+
+5
+
+721.100
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199312
+Datum des Inkrafttretens: 1. Januar 199313
 
-12
+13
 
 6
 
 BRB vom 13. Jan. 1993 (AS 1993 239).
+
+Öffentliche Werke
