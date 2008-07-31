@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG)"
 short: "LFMG"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20070501-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.51
 
 (LFMG)
-du 13 décembre 1996 (Etat le 1er mai 2007)
+du 13 décembre 1996 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 41, al. 2 et 3, et 64bis de la constitution1,
@@ -66,9 +66,10 @@ qu’ils soient destinés à des personnes physiques ou morales ayant leur domic
 RO 1998 794
 1
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 107 al. 2 et
-123 de la Constitution du 18 avril 1999 (RS 101)
+123 de la Constitution du 18 avril 1999 (RS 101).
 2
-Cette compétence correspond à l’art. 54 al. 1 de la cst. du 18 avril 1999 (RS 101).
+Cette compétence correspond à l’art. 54 al. 1 de la Constitution du 18 avril 1999
+(RS 101).
 3
 Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
@@ -520,7 +521,7 @@ b.
 l’importation d’armes individuelles à épauler et d’armes de poing, de composants, d’accessoires, de munitions et de composants de munitions au sens
 de la législation sur les armes;
 
-Nouvelle teneur selon le ch. 5 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RS 631.0).
 Introduit par le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens,
@@ -855,7 +856,7 @@ plus ou une amende de 500 000 francs au plus.
 
 12
 
-Nouvelle teneur selon le ch. 5 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 18 mars 2005 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RS 631.0).
 
 Matériel de guerre - LF
@@ -1089,7 +1090,7 @@ Art. 45
 
 Modification du droit en vigueur
 
-La loi fédérale du 25 mars 197733 sur les substances explosibles est modifiée comme
+La loi fédérale du 25 mars 1977 sur les substances explosibles33 est modifiée comme
 suit:
 Art. 9, al. 1
 ...
@@ -1099,12 +1100,7 @@ Art. 46
 
 Dispositions transitoires
 
-1 Les activités qui ne nécessitaient pas d’autorisation en vertu de l’ancienne législa-
-
-tion sur le matériel de guerre, et qui ont fait l’objet d’un contrat avant l’entrée en
-vigueur de la présente loi, peuvent être poursuivies sans autorisation pendant une
-période transitoire de cinq ans. Les dispositions de la loi fédérale du 25 juin 198234
-sur les mesures économiques extérieures sont réservées.
+1 ...34
 2 Les contrats relatifs au transfert de biens immatériels, y compris le know-how, ou à
 
 la concession de droits y afférents, qui ont été conclus avant l’entrée en vigueur de la
@@ -1132,5 +1128,6 @@ Date de l’entrée en vigueur: 1er avril 199835
 
 [RO 1973 107]
 RS 941.41. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-RS 946.201
+Abrogé par le ch. II 23 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 25 fév. 1998 (RO 1998 806)
