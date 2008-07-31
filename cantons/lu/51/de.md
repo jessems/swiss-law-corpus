@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/53231/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/53234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -561,7 +561,7 @@ Funktions- und ausserordentlichen Zulagen.
 
 Lohn
 
-1 Der Grosse Rat legt in der Besoldungsordnung die Lohnklassen und deren Mindest- und Höchstansätze
+1 Der Kantonsrat 2a legt in der Besoldungsordnung die Lohnklassen und deren Mindest- und Höchstansätze
 
 fest. Er ordnet den Lohnklassen die Funktionsgruppen zu.
 
@@ -582,9 +582,9 @@ die vorläufige Einreihung für ein Jahr vor.
 
 für die lineare und die individuelle Lohnentwicklung eine Quote festlegen.
 
-6 Der Regierungsrat erstattet dem Grossen Rat im Rahmen des Voranschlags regelmässig Bericht und Antrag
+6 Der Regierungsrat erstattet dem Kantonsrat 2a im Rahmen des Voranschlags regelmässig Bericht und
 
-zur Anpassung der Besoldungsordnung an die Reallohnentwicklung, wenn sich aus der Lohn- und
+Antrag zur Anpassung der Besoldungsordnung an die Reallohnentwicklung, wenn sich aus der Lohn- und
 Gehaltserhebung der zuständigen Bundesstelle wesentliche Veränderungen ergeben.
 § 33
 
@@ -992,7 +992,7 @@ Vorsorgeeinrichtungen versichern.
 
 4 Der Regierungsrat regelt das Nähere. Der Vorstand der Kasse hat ein Vorschlagsrecht. Die Bestimmungen
 
-über die finanziellen Leistungen der Arbeitgeber bedürfen der Genehmigung durch den Grossen Rat.
+über die finanziellen Leistungen der Arbeitgeber bedürfen der Genehmigung durch den Kantonsrat.
 § 64
 
 Versicherung gegen Unfall und Berufskrankheiten
@@ -1268,6 +1268,8 @@ Der Staatsschreiber: Viktor Baumeler
 * K 2001 1707 und G 2002 305; Abkürzung PG
 1 GR 2001 429
 2 Fassung gemäss dem Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+2a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 63 die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
 3 SRL Nr. 885
 3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle
@@ -1294,8 +1296,8 @@ veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wi
 20 SRL Nr. 255
 21 SRL Nr. 260
 22 SRL Nr. 278
-23 SRL Nr. 400
 
+23 SRL Nr. 400
 24 SRL Nr. 740
 25 SRL Nr. 880
 26 SRL Nr. 882
