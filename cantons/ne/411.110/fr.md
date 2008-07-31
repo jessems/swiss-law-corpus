@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2007-08-22"
-source: "https://www.lexfind.ch/tolv/59609/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/59610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 des études des lycées cantonaux
 (admission, promotion et examens)
 
-Etat au
-22 août 2007
+Etat en
+août 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -41,40 +41,48 @@ où elles ne sont pas contenues dans d'autres lois ou règlements.
 Il est applicable à toutes les écoles du canton délivrant des maturités au sens
 de l'ordonnance fédérale/règlement de la CDIP sur la reconnaissance des
 certificats de maturité gymnasiale, des 16 janvier et 15 février 19952) (ci-après:
-ORRM).
+ORM).
 
 CHAPITRE 2
 Admission
 En général
 
-Art. 2 Les élèves régulièrement promus de 4e année section de maturités
+Art. 23) Les élèves régulièrement promus de 9e année section de maturités
 d'une école secondaire du canton sont admis en qualité d'élèves réguliers en
 classe de première année.
 
 En particulier
 
-Art. 3 1Les élèves provenant d'une école officielle d'un autre canton sont
+Art. 34) 1Les élèves provenant d'une école officielle d'un autre canton sont
 admis en qualité d'élèves réguliers s'ils satisfont aux conditions d'entrée dans
-un gymnase officiel de leur canton reconnu au sens de l'ORRM.
+un gymnase officiel de leur canton reconnu au sens de l'ORM.
 2
 
-L'admission peut être subordonnée aux possibilités d'accueil. Sauf
-circonstances exceptionnelles, l'entrée se fait au début de l'année scolaire.
-3
-
-Les dispositions des alinéas 1 et 2 s'appliquent, par analogie, à l'entrée en
-deuxième et troisième année. Dans ce cas, l'élève est placé dans la classe qui
-correspond le mieux à son niveau de préparation.
+L'admission des élèves provenant d'une école officielle d'un autre canton peut
+être subordonnée aux possibilités d'accueil. Sauf circonstances
+exceptionnelles, l'entrée se fait au début de l'année scolaire.
 
 FO 1997 No 36
 1)
 RSN 411.11
 2)
 RS 413.11
+3)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+4)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
 
 1
 
 411.110
+3
+
+Les dispositions des alinéas 1 et 2 s'appliquent, par analogie, à l'entrée en
+deuxième et troisième année. Dans ce cas, les élèves provenant d'une école
+officielle d'un autre canton sont placés dans la classe qui correspond le mieux
+à leur niveau de préparation.
 4
 
 Si l'élève vient d'une école non reconnue, il peut être admis à titre provisoire
@@ -83,10 +91,10 @@ puisse être faite. En cas de doute, le lycée peut exiger un examen d'entrée.
 L'alinéa 2 demeure réservé.
 5
 
-L'admission définitive est décidée, en général, après un semestre par le
-Conseil du lycée (ci-après: Conseil). En principe, les résultats doivent satisfaire
-aux conditions de promotion dans la classe suivante. Si la décision est
-négative, l'élève doit quitter l'école.
+L'admission définitive est décidée, en général, après un semestre par la
+conférence de classe (ci-après: la conférence). En principe, les résultats
+doivent satisfaire aux conditions de promotion dans la classe suivante. Si la
+décision est négative, l'élève doit quitter l'école.
 6
 
 Le directeur juge de tous les cas relevant du présent article.
@@ -129,7 +137,7 @@ de deux ans la norme reconnue pour un degré scolaire déterminé ne peuvent
 
 Passerelles
 
-Art. 63) 1Il existe des passerelles entre les différentes formations du
+Art. 65) 1Il existe des passerelles entre les différentes formations du
 secondaire II.
 2
 
@@ -143,42 +151,62 @@ conditions d'admission ou s'il a obtenu un diplôme du secondaire II.
 L'admission est provisoire et la procédure de l'article 3, alinéa 5, est appliquée.
 4
 
+L'élève n'est pas autorisé à redoubler l'année où il est entré au lycée en filière
+maturité gymnasiale.
+5)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 9 avril 2008 (FO 2008 N° 21) avec
+effet au début de l'année scolaire 2008-2009
+
+411.110
+5
+
 Le directeur étudie et juge chaque cas pour lui-même.
 
 CHAPITRE 3
-Promotion
+Disciplines et promotion6)
 En général
 
-Art. 7 1Les neuf disciplines de maturité entrant en considération pour la
-promotion sont les suivantes, conformément à l'article 9 de l'ORRM:
-3)
+Art. 77) 1Les disciplines suivantes entrent en considération pour la promotion
+selon la grille horaire de chaque lycée:
+a) les disciplines fondamentales:
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+le français;
+l’allemand ou l’italien;
+l’anglais ou l’italien ou le grec;
+les mathématiques;
+la biologie;
+la chimie;
+la physique;
+l’histoire;
+la géographie;
+la philosophie;
+les arts visuels ou la musique;
+
+b) l'option spécifique, soit l'une des disciplines suivantes: latin, italien,
+espagnol, physique et applications des mathématiques, biologie et chimie,
+économie et droit, philosophie, arts visuels, musique;
+c) l'option complémentaire, soit l'une des disciplines suivantes: physique,
+chimie, biologie, applications des mathématiques, informatique, histoire,
+géographie, philosophie, économie et droit, sport. D'autres options
+complémentaires peuvent être offertes selon la liste de l'ORM (art. 9, al. 4);
+d) l'introduction à l'économie et au droit.
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-411.110
-– les disciplines fondamentales:
-a) le français;
-b) l'allemand ou l'italien;
-c) l'anglais ou l'italien ou le grec;
-d) les mathématiques;
-e) le domaine des sciences expérimentales: comprenant notamment
-biologie, chimie, physique;
-f) le domaine des sciences humaines: comprenant notamment histoire,
-géographie, économie et droit, ainsi que la philosophie en tant que
-discipline cantonale;
-g) les arts visuels ou la musique;
-– l'option spécifique, soit l'une des disciplines suivantes: latin, italien,
-espagnol, anglais, physique et applications des mathématiques, biologie et
-chimie, économie et droit, philosophie, arts visuels, musique;
-– l'option complémentaire, soit l'une des disciplines suivantes: physique,
-chimie, biologie, applications des mathématiques, histoire, géographie,
-philosophie, économie et droit, sport. D'autres options complémentaires
-peuvent être offertes à titre expérimental au sens de l'article 19 de l'ORRM.
-2
-
-Sont réservées les combinaisons exclues par l'article 9, alinéa 5, de l'ORRM.
+Sont réservées les combinaisons exclues par l'article 9, alinéa 5, de l'ORM.
 
 3
 
@@ -187,23 +215,40 @@ Les mathématiques sont enseignées à deux niveaux donnant lieu à des
 Notes et
 appréciations
 
-Art. 8 1Les capacités et le travail de l'élève sont évalués de façon continue au
-moyen de notes. La meilleure note est 6, la plus mauvaise 1. Les notes égales
-ou supérieures à 4 sont suffisantes; les notes inférieures à 4 sont insuffisantes.
+Art. 88) 1Les capacités et le travail de l'élève sont évalués de façon continue
+au moyen de notes. La meilleure note est 6, la plus mauvaise 1. Les notes
+égales ou supérieures à 4 sont suffisantes; les notes inférieures à 4 sont
+insuffisantes.
 2
 
 Toutes les disciplines qui figurent au plan d'étude font l'objet d'une évaluation
 notée.
-3
-
-Lorsque des notes sont attribuées dans les cours facultatifs, celles-ci peuvent
-figurer en tant que telles sur les bulletins scolaires, mais n'interviennent pas
-dans la promotion.
 Note annuelle
 
-Art. 9 1Dans chaque discipline, la note annuelle est la moyenne établie sur
+Art. 99) 1Dans chaque discipline, la note annuelle est la moyenne établie sur
 l'ensemble des résultats obtenus par l'élève au cours de l'année. Elle est
 exprimée en points et demi-points.
+
+6)
+
+7)
+
+8)
+
+9)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 9 avril 2008 (FO 2008 N° 21) avec
+effet au début de l'année scolaire 2008-2009
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+
+3
+
+411.110
 2
 
 Toutefois, en établissant cette note, le maître tient compte de l'évolution des
@@ -211,72 +256,85 @@ résultats de l'élève, de son aptitude à suivre l'enseignement de la classe
 supérieure, du travail accompli en classe au cours de l'année.
 3
 
-Pour les sciences expérimentales et humaines, la note de chacun des
-domaines définis à l'article 7 est la moyenne arithmétique des disciplines
-enseignées pendant l'année.
-4
-
 Dans les options spécifiques qui comprennent plusieurs disciplines, la
 moyenne est calculée selon la part d'enseignement de chacune d'entre elles.
-5
+4
 
-Une note intermédiaire indicative est donnée à la fin du premier semestre.
-
+Une note indicative est donnée à la fin du premier semestre, sous réserve de
+l’article 3, alinéa 5, et de l’article 14.
 Education
 physique
 
 Art. 10 L'éducation physique fait l'objet d'une note figurant dans le bulletin,
 mais qui n'entre pas dans les conditions de promotion.
-3
 
-411.110
 Conditions de
 promotion
 
-Art. 11 La promotion est obtenue si, pour l'ensemble des disciplines de
+Art. 1110) La promotion est obtenue si, pour l'ensemble des disciplines de
 maturité définies à l'article 7:
 a) le double de la somme de tous les écarts vers le bas par rapport à la note 4
 n'est pas supérieur à la somme simple de tous les écarts vers le haut par
 rapport à cette même note;
-b) trois notes au plus sont inférieures à 4;
-c) aucune note n'est inférieure à 3, et cela avant les combinaisons prévues à
-l'article 9, alinéa 3.
+b) quatre notes au plus sont inférieures à 4;
+c) aucune note n'est inférieure à 3.
 
 Pouvoir de
 décision
 
-Art. 12 Le Conseil décide de la promotion ou de la non-promotion en se
+Art. 1211) La conférence décide de la promotion ou de la non-promotion en se
 référant au présent règlement.
 
 Exception
 
-Art. 13 1Le Conseil peut accorder la promotion lorsque, pour cause de
+Art. 1312) 1La conférence peut accorder la promotion lorsque, pour cause de
 maladie ou de circonstances indépendantes de la volonté de l'élève, les
 résultats ne répondraient pas aux conditions prévues à l'article 11.
 2
 
-Si les circonstances le justifient, le Conseil peut également accorder la
-poursuite des études, pour un semestre, à un élève provisoire ou doubleur
-dont les résultats en fin de semestre ne répondraient pas aux conditions
-prévues à l'article 11.
+Si les circonstances le justifient, la conférence peut également accorder la
+poursuite des études, pour un semestre, à un élève provisoire ou répétant dont
+les résultats en fin de semestre ne répondraient pas aux conditions prévues à
+l'article 11.
 Répétition d'une
 classe
 
-Art. 14 1Sauf circonstances spéciales, aucun élève ne peut répéter plus d'une
-fois la même classe ni prolonger au-delà de cinq ans sa scolarité dans un
-lycée. La possibilité de se présenter deux fois aux examens de maturité est
+Art. 1413) 1Sauf circonstances spéciales, aucun élève ne peut répéter plus
+d'une fois la même classe ni prolonger au-delà de cinq ans sa scolarité dans
+un lycée. La possibilité de se présenter deux fois aux examens de maturité est
 réservée.
 2
 
-La répétition d'une classe peut être refusée dans les cas de redoublement
-successif ou lorsque l'échec est dû à des absences fréquentes et délibérées
-ou à des résultats très nettement insuffisants. Le Conseil se prononce dans
+La répétition d'une classe peut être refusée dans les cas de répétition
+successive ou lorsque l'échec est dû à des absences fréquentes et délibérées
+ou à des résultats très nettement insuffisants. La conférence se prononce dans
 chaque cas.
 3
 
-Tout élève qui quitte l'école avant le 31 décembre n'est pas considéré comme
-redoublant en cas d'éventuel retour.
-Art. 15 1Un élève qui répète sa classe, en première ou en deuxième année,
+Tout élève de première ou deuxième année qui quitte l'école avant le
+31 décembre n'est pas considéré comme répétant en cas d'éventuel retour.
+
+10)
+
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+11)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+12)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+13)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+
+4
+
+411.110
+Promotion après
+répétition
+
+Art. 1514) 1Un élève qui répète sa classe, en première ou en deuxième année,
 doit satisfaire aux conditions de promotion dès la fin du premier semestre de
 l'année de répétition.
 2
@@ -285,7 +343,7 @@ Si ces conditions ne sont pas remplies et si l'article 13 n'a pu être appliqué
 l'élève doit quitter le lycée.
 Notes acquises
 
-Art. 16 1En cas de répétition d'une année, l'élève peut demander à être
+Art. 1615) 1En cas de répétition d'une année, l'élève peut demander à être
 dispensé des disciplines dans lesquelles il a acquis une moyenne de 5 au
 moins.
 2
@@ -294,26 +352,29 @@ La disposition peut s'appliquer aux disciplines suivantes:
 
 – celles dont l'enseignement se termine à la fin de l'année de répétition;
 – celles enseignées en troisième année qui ne font pas l'objet d'un examen,
-sauf l'éducation physique;
-– le travail de maturité lorsque celui-ci a été réussi au sens de l'article 23.
+sauf l'éducation physique.
+3
 
-4
-
-411.110
+En cas de répétition de la troisième année, l’élève peut être dispensé du
+travail de maturité s’il le désire.
 Changement
 d'orientation
 
-Art. 17 1Sauf circonstances exceptionnelles, l'élève qui désire changer
-d'option spécifique, de branche dans les disciplines fondamentales (art. 7,
-lettres b, c et g) ou de niveau de mathématiques ne peut le faire qu'au terme
-de la première année. A la fin du premier semestre de cette année-là, les
-changements sont possibles si les effectifs le permettent. L'autorisation du
-directeur est requise dans chaque cas.
+Art. 1716) 1L'élève qui désire changer d'option spécifique, de branche dans les
+disciplines fondamentales ou de niveau de mathématiques ne peut le faire
+qu'au terme de la première année. A la fin du premier semestre de cette
+année-là, les changements sont possibles si les effectifs le permettent.
+L'autorisation du directeur est requise dans chaque cas.
 2
+
+Sauf en option spécifique physique et applications de mathématiques, un
+élève peut changer de niveau de mathématiques en cas de reprise de la
+troisième année. L'autorisation du directeur est requise.
+3
 
 Un élève ne peut entrer dans une classe supérieure en changeant
 d'orientation selon l'alinéa 1 que si les résultats obtenus prouvent qu'il y serait
-promu et capable d'y poursuivre ses études avec profit. Le Conseil se
+promu et capable d'y poursuivre ses études avec profit. Le directeur se
 prononce dans chaque cas qui relève de cet alinéa. Les présentes dispositions
 ne peuvent être cumulées avec les exceptions prévues à l'article 13.
 
@@ -328,9 +389,26 @@ comprend.
 
 Admission
 
-Art. 19 1Seuls les élèves qui ont suivi régulièrement les cours de dernière
-année sont admis aux examens ordinaires de maturité. Ils doivent avoir, en
-outre, réussi leur travail de maturité au sens de l'article 23.
+Art. 1917) 1Seuls les élèves qui ont suivi régulièrement les cours de dernière
+année sont admis aux examens ordinaires de maturité.
+
+14)
+
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+15)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+16)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+17)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+
+5
+
+411.110
 2
 
 Tout retrait pendant le mois qui précède la session d'examen ou durant celleci est considéré comme un échec.
@@ -342,27 +420,26 @@ spéciale. Un certificat médical est exigé. D'autres cas de force majeure
 peuvent être pris en considération.
 Jury
 
-Art. 20 Tous les examens sont appréciés et notés par un jury qui comprend
-au moins deux membres: le maître enseignant et un expert choisi en dehors
-du lycée. Lorsqu'un des membres du jury est victime d'un empêchement, le
-directeur prend les mesures nécessaires pour garantir le nombre requis
-d'experts.
+Art. 2018) Tous les examens sont appréciés et notés par un jury qui comprend
+deux membres: le maître enseignant et un expert choisi en dehors du lycée.
+Lorsqu'un des membres du jury est victime d'un empêchement, le directeur
+prend les mesures nécessaires pour garantir le nombre requis d'experts.
 
 Conformité à
-l'ORRM
+l'ORM
 
 Art. 21 1Les examens comportent des épreuves écrites et orales. Ils doivent
-satisfaire aux conditions de l'ORRM.
+satisfaire aux conditions de l'ORM.
 2
 
-Les épreuves tiennent compte des objectifs fixés par l'article 5 de l'ORRM et
-correspondent aux plans d'études définis à l'article 8 de l'ORRM.
+Les épreuves tiennent compte des objectifs fixés par l'article 5 de l'ORM et
+correspondent aux plans d'études définis à l'article 8 de l'ORM.
 Fraude
 
 Art. 22 Le candidat qui a recours à des moyens frauduleux est renvoyé de la
 session. Ce renvoi est considéré comme un échec.
 
-Travail de maturité Art. 23
+Travail de maturité Art. 2319)
 
 1
 
@@ -371,13 +448,10 @@ Dans le courant des deux années qui précèdent l'examen, chaque
 importance. Ce travail fait l'objet d'un texte ou d'un commentaire rédigé et
 d'une présentation orale devant un jury de deux membres.
 
-5
-
-411.110
 2
 
-Les parties écrites et orales font l'objet d'une évaluation. Si celle-ci est
-suffisante, le travail est réputé réussi.
+Le travail de maturité fait l’objet d’une note qui entre en considération dans les
+critères d’obtention du certificat de maturité.
 3
 
 Dans le cas d'un travail d'équipe, l'évaluation tient compte de l'apport
@@ -385,7 +459,7 @@ personnel de chacun.
 Nature des
 examens
 
-Art. 24
+Art. 2420)
 
 1
 
@@ -394,30 +468,45 @@ Les disciplines suivantes font l'objet d'un examen écrit et oral:
 a) le français;
 b) l'allemand ou l'italien;
 c) les mathématiques;
-d) l'option spécifique;
-e) une cinquième discipline, choisie par l'élève parmi les possibilités suivantes:
-– l'anglais ou l'italien ou le grec;
-– la discipline de l'option complémentaire.
-L'élève doit définir son choix une année avant l'examen.
+d) l'option spécifique.
 2
+
+Une cinquième discipline, choisie par l'élève, fait l'objet d'un examen écrit qui
+peut être complété par un oral. Les possibilités sont les suivantes:
+a) l'anglais ou l'italien ou le grec;
+b) la discipline de l'option complémentaire.
+L'élève doit définir son choix une année avant l'examen.
+3
 
 Les deux niveaux de mathématiques font l'objet d'un examen différencié.
 
+18)
+
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+19)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+20)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+
+6
+
+411.110
 Durée des
 examens
 
-Art. 25 1Les examens des quatre premières disciplines énumérées à l'article
-24 comportent un écrit de quatre heures et un oral de quinze minutes.
+Art. 2521) 1Les examens des disciplines énumérées à l'article 24, alinéa 1,
+comportent un écrit de quatre heures et un oral de quinze minutes.
 2
 
 Pour la cinquième discipline, l'écrit est de deux ou trois heures et peut être
 complété par un oral de quinze minutes.
 3
 
-Dans les options spécifiques comprenant deux disciplines, la durée de
-l'examen se répartit entre chacune d'elles dans une proportion analogue à leur
-part d'enseignement durant les années 10 à 12. Dans ce cas, l'examen oral
-peut être prolongé jusqu'à vingt minutes.
+Dans les options spécifiques comprenant deux disciplines, l'examen oral peut
+être prolongé jusqu'à vingt minutes.
 Cas particuliers
 
 Art. 26 Les examens des options spécifiques et des options complémentaires
@@ -426,32 +515,28 @@ peuvent prendre des formes adaptées au plan d'étude de ces disciplines.
 Notes de maturité
 et d'examen
 
-Art. 27 Les notes sont données:
+Art. 2722) Les notes sont données:
 a) dans les disciplines qui font l'objet d'un examen, sur la base des résultats
 de la dernière année enseignée et des résultats obtenus à l'examen. Ces
 deux éléments ont le même poids;
 b) dans les autres disciplines et domaines, sur la base des résultats de la
-dernière année enseignée.
-Art. 28 Les prestations dans les disciplines de maturité sont exprimées en
+dernière année enseignée;
+c) au travail de maturité.
+
+Notation
+
+Art. 2823) Les résultats dans les disciplines de maturité sont exprimés en
 points et demi-points. La meilleure note est 6, la plus mauvaise 1. Les notes
 au-dessous de 4 sanctionnent des prestations insuffisantes.
 
 Calcul des notes
 
-Art. 294) 1La note d'examen est la moyenne arithmétique des examens écrit
+Art. 2924) 1La note d'examen est la moyenne arithmétique des examens écrit
 et oral arrondie à la demie ou à l'entier supérieurs.
 2
 
 Conformément à l'article 27, la note de maturité est la moyenne arithmétique
 de la note de la dernière année enseignée et de celle de l'examen, arrondie de
-
-4)
-
-6
-
-Teneur selon A du 20 septembre 2006 (FO 2006 N° 72) avec effet rétroactif au 21 août 2006
-
-411.110
 telle façon que, sur l'ensemble des cinq disciplines d'examen, le total des gains
 n'excède pas un quart de point.
 3
@@ -467,28 +552,48 @@ point.
 Critères de
 réussite
 
-Art. 30 1Le certificat de maturité est obtenu si pour l'ensemble des neuf
-disciplines de maturité:
+Art. 3025) 1Le certificat de maturité est obtenu si pour l'ensemble des quatorze
+notes de maturité:
+
+21)
+
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+22)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+23)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+24)
+Teneur selon A du 20 septembre 2006 (FO 2006 N° 72) avec effet rétroactif au 21 août 2006
+25)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+
+7
+
+411.110
 a) le double de la somme de tous les écarts vers le bas par rapport à la note 4
 n'est pas supérieur à la somme simple de tous les écarts vers le haut par
 rapport à cette même note;
-b) trois notes au plus sont inférieures à 4.
+b) quatre notes au plus sont inférieures à 4.
 2
 
 Deux tentatives d'obtention du certificat sont autorisées.
 
 Aval
 
-Art. 31 Le Conseil prend acte des résultats des examens et entérine la
-réussite ou l'échec des candidats.
+Art. 3126) Le Conseil du lycée prend acte des résultats des examens et
+entérine la réussite ou l'échec des candidats.
 
 Mention
 
-Art. 32 La mention "Très bien" est décernée aux candidats obtenant le
-certificat avec une moyenne exacte d'au moins 5,5 dans les neuf disciplines de
-maturité et la mention "Bien" à ceux dont la moyenne exacte est de 5 au
-moins, mais inférieure à 5,5. La mention fait l'objet d'une attestation jointe au
-certificat de maturité.
+Art. 3227) La mention "Très bien" est décernée aux candidats obtenant le
+certificat avec une moyenne exacte d'au moins 5,5 dans les quatorze
+disciplines de maturité et la mention "Bien" à ceux dont la moyenne exacte est
+de 5 au moins, mais inférieure à 5,5. La mention fait l'objet d'une attestation
+jointe au certificat de maturité.
 
 Notes de maturité
 
@@ -498,74 +603,68 @@ notes de maturité calculées conformément aux articles 27, 28 et 29.
 Présentation des
 titres
 
-Art. 34 La présentation des diplômes de certificat de maturité doit être
-conforme à l'article 20 de l'ORRM. Le nom de l'établissement est celui du
-Lycée. Le niveau de l'enseignement des mathématiques est précisé. Le titre
-du travail de maturité ne doit pas dépasser soixante caractères.
+Art. 3428) La présentation des diplômes de certificat de maturité doit être
+conforme à l'article 20 de l'ORM. Le nom de l'établissement est celui du Lycée.
+Le niveau de l'enseignement des mathématiques est précisé. Le titre du travail
+de maturité ne doit pas dépasser cent caractères.
 
 Réclamation
 
-Art. 355) Toute décision relative aux admissions, promotions et examens peut
-faire l'objet de recours au département, puis au Tribunal administratif,
-conformément à la loi sur la procédure et la juridiction administratives.
+Art. 3529) Toute décision relative aux admissions, promotions et examens
+peut faire l'objet de recours au département, puis au Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 197930).
 
 CHAPITRE 5
 Dispositions transitoires et finales
 Entrée en vigueur
 
-Art. 36 1Le présent règlement entre en vigueur au début de l'année scolaire
-1999–2000. Il s'applique notamment:
-– à la volée qui entre au lycée à ce moment-là;
-5)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-7
-
-411.110
-– aux élèves qui la rejoignent en cours de scolarité en cas de redoublement
-ou d'arrivée de l'extérieur, selon les modalités de l'article 40.
+Art. 3631) 1Le présent règlement entre en vigueur au début de l'année scolaire
+2008-2009.
 2
 
-Les élèves qui n'entrent pas dans ces catégories restent soumis aux anciens
-règlements.
+Ce règlement ne s'applique pas aux volées de deuxième et troisième année
+de l'année 2008-2009. Les élèves de ces volées restent soumis au règlement
+du 13 mai 1997 jusqu'à l'obtention de leur certificat de maturité.
 Dernières
 maturités à types
 
-Art. 37 Les dernières maturités à type selon l'ordonnance sur la
-reconnaissance de certificats de maturité, du 22 mai 1968, révisée le 1er
-octobre 1987 (ci-après: ORM) sont délivrées à l'issue de l'année scolaire
-2000–2001, respectivement 2001–2002 pour le type E.
-Art. 38 1Tant qu'une volée ORM demeure, les redoublants de ce système
-peuvent y être intégrés.
-2
+Art. 3732)
+26)
 
-Les élèves des classes de troisième année 2000–2001 n'ont pas la possibilité
-de se retirer de la session d'examen de l'année 2001.
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+27)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+28)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+29)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 9 avril 2008 (FO 2008 N° 21) avec
+effet au début de l'année scolaire 2008-2009
+30)
+RSN 152.130
+31)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
+32)
+Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+
+8
+
+411.110
+Art. 3833)
 Cas du type E
 
-Art. 39 1Les élèves du type E qui échouent au terme de la troisième année en
-juillet 2001 répètent en principe la troisième année dans le nouveau système
-selon les modalités de l'article 40.
-2
+Art. 3934)
 
-Ceux qui échouent aux examens de juillet 2002 peuvent choisir de se
-présenter à une session extraordinaire d'examens organisée en septembre de
-la même année ou de répéter l'année dans le nouveau système selon les
-modalités de l'article 40.
 Redoublements
 dans le nouveau
 système
 
-Art. 40 Lorsque le redoublement ne peut être effectué dans l'ancien système,
-l'élève est intégré au nouveau système dans une filière la plus proche possible
-du type qu'il avait choisi. Les résultats obtenus dans l'ancien système lui sont
-alors crédités dans le nouveau. La direction est compétente pour déterminer
-les programmes transitoires ainsi que les éventuels appuis imposés aux élèves
-concernés.
-Art. 41 Durant la période transitoire, chaque cas de passage de l'ancien au
-nouveau système est traité pour lui-même. Les directeurs des lycées se
-concertent pour appliquer des critères équivalents.
+Art. 4035)
+Art. 4136)
 
 Publication et
 abrogations
@@ -577,34 +676,36 @@ sera inséré au Recueil de la législation neuchâteloise.
 A son entrée en vigueur, il abroge les règlements suivants:
 
 – règlement des examens du Gymnase cantonal de Neuchâtel, du 20 juin
-19896);
+198937);
 – règlement des examens du Gymnase cantonal de La Chaux-de-Fonds, du
-31 mai 19907);
+31 mai 199038);
 – règlement interne de l'Ecole supérieure de commerce de Neuchâtel, du 28
-mars 19968);
-
-6)
-7)
-8)
-
-8
-
-RLN XIV 282
-RLN XV 72
-Non publié
-
-411.110
-– règlement interne de l'Ecole supérieure de commerce de La Chaux-deFonds, du 2 juillet 19909);
+mars 199639);
+– règlement interne de l'Ecole supérieure de commerce de La Chaux-deFonds, du 2 juillet 199040);
 – règlement des examens, section maturité, du Gymnase Numa-Droz de
-Neuchâtel, du 24 février 198910);
-– règlement du Gymnase du Val-de-Travers, du 7 novembre 198911).
+Neuchâtel, du 24 février 198941);
+– règlement du Gymnase du Val-de-Travers, du 7 novembre 198942).
 
-9)
+33)
 
+Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+34)
+Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+35)
+Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+36)
+Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+37)
+RLN XIV 282
+38)
+RLN XV 72
+39)
 Non publié
+40)
 Non publié
-11)
+41)
 Non publié
-10)
+42)
+Non publié
 
 9
