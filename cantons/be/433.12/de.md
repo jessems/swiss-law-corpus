@@ -1,0 +1,942 @@
+---
+jurisdiction: "BE"
+number: "433.12"
+title: "Mittelschulgesetz"
+lang: "de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/131493/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
+format: "pdf"
+---
+
+433.12
+27. März 2007
+
+Mittelschulgesetz (MiSG)
+Der Grosse Rat des Kantons Bern,
+in Ausführung von Artikel 43 der Kantonsverfassung [BSG 101.1],
+auf Antrag des Regierungsrates,
+beschliesst:
+1. Allgemeines
+Art. 1
+Wirkungsziele
+1 Dieses Gesetz soll ein Bildungsangebot sicherstellen, das
+
+a
+
+auf die Hochschulausbildungen und auf andere höhere Ausbildungen vorbereitet,
+
+b
+
+den Schülerinnen und Schülern eine breite und vertiefte Allgemeinbildung vermittelt,
+
+c
+
+ihnen so die Übernahme verantwortungsvoller Aufgaben in der Gesellschaft und der Arbeitswelt
+ermöglicht,
+
+d
+
+sich mit den Veränderungen in Wissenschaft, Arbeitswelt und Gesellschaft weiterentwickelt und
+die Wettbewerbsfähigkeit des Kantons erhöht.
+
+2 Es soll
+
+a
+
+eine breit gefächerte Bildung nach der Volksschule ermöglichen, die im interkantonalen Vergleich
+hohen qualitativen Ansprüchen genügt,
+
+b
+
+ermöglichen, dass Schülerinnen und Schüler die allgemeine Hochschulreife erlangen,
+
+c
+
+die Durchlässigkeit zwischen den Bildungsgängen fördern,
+
+d
+
+die Kommunikationsfähigkeit, das ethische Handeln und das kulturelle Verständnis der
+Schülerinnen und Schüler fördern,
+
+e
+
+gleichwertige Bildungsangebote für die französischsprachigen und die deutschsprachigen
+Schülerinnen und Schüler sicherstellen,
+
+f
+
+zum Ausgleich der Bildungschancen in sozialer, soziokultureller und regionaler Hinsicht, zur
+tatsächlichen Gleichstellung von Frau und Mann sowie zur Beseitigung von Benachteiligungen
+von Menschen mit Behinderungen beitragen.
+
+Art. 2
+Massnahmen
+Zum Erreichen der Wirkungsziele werden kantonale Bildungsangebote bereitgestellt,
+Ausbildungsabschlüsse privater Anbieter anerkannt und Beiträge gewährt.
+Art. 3
+Berücksichtigung der Regionen
+1 Bildungsgänge mit besonderen Aufgaben können unter Berücksichtigung der Sprachregionen zentral
+
+angeboten werden.
+2 Die übrigen Bildungsgänge werden in der Regel regional angeboten.
+
+Art. 4
+Begriffe
+1 Mittelschulen im Sinne dieses Gesetzes sind allgemein bildende Schulen der Sekundarstufe II und
+
+umfassen Gymnasien und Fachmittelschulen.
+2 Sekundarstufe II bezeichnet diejenige Ausbildungsstufe, die an die Volksschulbildung anschliesst.
+
+3 Tertiärstufe bezeichnet diejenige Ausbildungsstufe, die an die Sekundarstufe II anschliesst.
+
+Art. 5
+Zusammenarbeit
+Die Erziehungsdirektion schafft die Voraussetzungen für die Zusammenarbeit zwischen den Mittelschulen
+einerseits und den kantonalen Universitäten, den Eidgenössischen Technischen Hochschulen, den
+Fachhochschulen und den pädagogischen Hochschulen andererseits.
+2. Kantonale Bildungsangebote
+2.1 Allgemeines
+Art. 6
+Bildungsangebote
+Der Kanton
+a
+
+bietet gymnasiale Bildungsgänge vom 10. bis zum 12. Schuljahr an,
+
+b
+
+kann gymnasialen Unterricht im 9. Schuljahr anbieten,
+
+c
+
+kann Fachmittelschulbildungsgänge anbieten,
+
+d
+
+kann weitere allgemein bildende Bildungsgänge mit anerkannten Abschlüssen der Sekundarstufe
+II anbieten,
+
+e
+
+kann spezielle Bildungsgänge anbieten, die auf den Eintritt in bestimmte Hochschulstudiengänge
+vorbereiten.
+
+2.2 Gymnasiale Bildungsgänge
+Art. 7
+Aufgaben
+1 Gymnasiale Bildungsgänge bereiten die Schülerinnen und Schüler auf Studien an universitären oder
+
+pädagogischen Hochschulen vor und vermitteln eine breit gefächerte Grundbildung für andere
+Bildungsgänge der Tertiärstufe.
+2 Sie vermitteln vertieftes Fachwissen sowie allgemeine Kompetenzen, welche die Einsicht in die
+
+Methodik wissenschaftlicher Arbeit fördern.
+3 Sie fördern bei Schülerinnen und Schülern
+
+a
+
+die Fähigkeit, sich auf schweizerischer und internationaler Ebene in der gesellschaftlichen,
+wirtschaftlichen und kulturellen Umwelt zurechtzufinden und diese mitzugestalten,
+
+b
+
+die Fähigkeit, sich kritisch mit Fragestellungen auseinanderzusetzen,
+
+c
+
+das Verständnis für wissenschaftliche Erkenntnisse und Zusammenhänge,
+
+d
+
+das interdisziplinäre Verständnis,
+
+e
+
+die Sensibilität in ethischen und musischen Belangen,
+
+f
+
+die physischen Fähigkeiten.
+
+4 Sie werden mit schweizerisch anerkannten gymnasialen Maturitätsausweisen abgeschlossen.
+
+Art. 8
+Besondere Aufgaben
+1 Gymnasiale Bildungsgänge können zu einer zweisprachigen Maturität führen, besondere Begabungen
+
+unterstützen oder spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sein.
+2 Sie können weitere besondere Bildungsbedürfnisse befriedigen.
+
+Art. 9
+Dauer
+1 Die gymnasialen Bildungsgänge dauern vier Jahre bis zur Maturität.
+
+2 Sie beginnen
+
+a
+
+im deutschsprachigen Kantonsteil mit dem gymnasialen Unterricht im 9. Schuljahr,
+
+b
+
+im französischsprachigen Kantonsteil mit dem Unterricht an der section préparant aux écoles de
+maturité (section p) im 9. Schuljahr der Volksschule.
+
+3 Der Regierungsrat kann für gymnasiale Bildungsgänge mit besonderen Aufgaben (Art. 8) eine
+
+abweichende Dauer durch Verordnung festlegen. Er kann diese Befugnis ganz oder teilweise der
+Erziehungsdirektion übertragen.
+Art. 10
+Organisation
+1 Der gymnasiale Unterricht im 9. Schuljahr wird in besonderen Klassen an kommunalen Volksschulen
+
+oder an kantonalen Gymnasien angeboten.
+2 Die Gemeinde bestimmt, ob der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen
+
+oder an kantonalen Gymnasien angeboten wird. Wird er an kantonalen Gymnasien angeboten, schliesst
+die Gemeinde einen Vertrag mit dem Kanton ab.
+3 Vom 10. bis 12. Schuljahr werden die gymnasialen Bildungsgänge an kantonalen Gymnasien
+
+angeboten.
+Art. 11
+Gymnasialer Unterricht im 9. Schuljahr:
+Aufsicht, Führung und Entscheidbefugnisse
+1 Wird der gymnasiale Unterricht im 9. Schuljahr an einer kommunalen Volksschule angeboten, obliegen
+
+Aufsicht, Führung und Entscheidbefugnisse den zuständigen Behörden gemäss der
+Volksschulgesetzgebung.
+2 Wird er an kantonalen Gymnasien angeboten, obliegen Aufsicht, Führung und Entscheidbefugnisse den
+
+zuständigen Behörden gemäss der Mittelschulgesetzgebung.
+Art. 12
+Lehrpläne
+1 Der Regierungsrat erlässt die Lehrpläne für die gymnasialen Bildungsgänge.
+2 Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+
+Art. 13
+Obligatorische Lehrmittel im gymnasialen Unterricht im 9. Schuljahr
+Die Erziehungsdirektion kann Lehrmittel für den gymnasialen Unterricht im 9. Schuljahr zur Verwendung
+obligatorisch erklären, wenn die Ziele des Lehrplans und die Koordination es erfordern.
+Art. 14
+Aufnahme
+1 In den gymnasialen Bildungsgang können Schülerinnen und Schüler aufgenommen werden, wenn sich
+
+begründet annehmen lässt, dass sie den erhöhten Anforderungen des Unterrichts im Hinblick auf ein
+späteres Studium an einer universitären Hochschule genügen werden.
+2 Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese
+
+Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 15
+Zulassungsbeschränkungen
+1. Anordnung
+1 Der Regierungsrat kann für gymnasiale Bildungsgänge mit besonderen Aufgaben
+
+Zulassungsbeschränkungen anordnen.
+2 Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass geeignete Massnahmen zur
+
+Vermeidung der Beschränkungen ergriffen worden sind und
+
+a
+
+die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit nicht zulassen oder
+
+b
+
+eine ordnungsgemässe Ausbildung nicht mehr sichergestellt werden kann.
+
+Art. 16
+2. Eignung
+1 Bei Zulassungsbeschränkungen entscheidet die Eignung der Kandidatinnen und Kandidaten für den
+
+gymnasialen Bildungsgang mit besonderen Aufgaben.
+2 Die Eignungsabklärung erfolgt durch ein Aufnahmeverfahren, das auf den entsprechenden
+
+Bildungsgang bezogen ist.
+3 Der Regierungsrat regelt die Eignungsabklärung durch Verordnung. Er kann diese Befugnis ganz oder
+
+teilweise der Erziehungsdirektion übertragen.
+Art. 17
+Schulungsort
+1. Kommunale Volksschulen
+Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen angeboten, richtet sich der
+Schulungsort nach der Volksschulgesetzgebung.
+Art. 18
+2. Kantonale Gymnasien
+1 Wird der gymnasiale Unterricht im 9. Schuljahr an kantonalen Gymnasien angeboten, ist die Wahl des
+
+Schulungsortes unter Vorbehalt von Absatz 3 frei.
+2 Vom 10. bis 12. Schuljahr ist die Wahl des Schulungsortes unter Vorbehalt von Absatz 3 frei.
+3 Die zuständige Stelle der Erziehungsdirektion kann zum Ausgleich der Klassenbestände oder aus
+
+anderen wichtigen Gründen Schülerinnen und Schüler einem kantonalen Gymnasium zuweisen.
+Art. 19
+Promotionen und Maturitätsprüfungen
+Der Regierungsrat regelt die Promotionen und die Maturitätsprüfungen durch Verordnung. Er kann diese
+Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 20
+Kantonale Maturitätskommission
+1 Die kantonale Maturitätskommission ist verantwortlich für die gymnasialen Maturitätsprüfungen.
+2 Sie koordiniert die Maturitätsprüfungen und stellt deren Qualität sicher.
+3 Sie ist beratendes Organ der Erziehungsdirektion in Fragen der gymnasialen Bildungsgänge.
+4 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer, die Aufgaben und die Organisation
+
+durch Verordnung.
+5 Die Erziehungsdirektion ernennt die Mitglieder.
+
+2.3 Fachmittelschulbildungsgänge
+Art. 21
+Aufgaben
+1 Fachmittelschulbildungsgänge bereiten die Schülerinnen und Schüler auf Studien an Fachhochschulen
+
+und höheren Fachschulen vor.
+2 Sie vermitteln eine vertiefte Allgemeinbildung, die sich an den Ansprüchen der weiterführenden
+
+Bildungsgänge der Tertiärstufe orientiert, und setzen anwendungsorientierte Schwerpunkte im Bereich der
+angebotenen Berufsfelder.
+3 Sie fördern
+
+a
+
+die Sensibilität für berufsspezifische Fragestellungen,
+
+b
+
+die Sozial- und Selbstkompetenz,
+
+c
+
+die Kompetenzen in ethischen Belangen,
+
+d
+
+die Fähigkeiten im musischen Bereich,
+
+e
+
+die physischen Fähigkeiten.
+
+4 Sie werden mit schweizerisch anerkannten Fachmittelschulausweisen oder schweizerisch anerkannten
+
+Fachmaturitätsausweisen abgeschlossen.
+Art. 22
+Besondere Aufgaben
+1 Fachmittelschulbildungsgänge können zu zweisprachigen Abschlüssen führen, besondere Begabungen
+
+unterstützen oder spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sein.
+2 Sie können weitere besondere Bildungsbedürfnisse befriedigen.
+
+Art. 23
+Dauer
+1 Die Fachmittelschulbildungsgänge dauern mindestens drei Jahre.
+2 Der Regierungsrat legt die Dauer durch Verordnung fest. Er kann diese Befugnis ganz oder teilweise der
+
+Erziehungsdirektion übertragen.
+Art. 24
+Organisation
+Die Fachmittelschulbildungsgänge werden an kantonalen Fachmittelschulen oder
+Fachmittelschulabteilungen angeboten.
+Art. 25
+Lehrpläne
+1 Der Regierungsrat erlässt die Lehrpläne für die Fachmittelschulbildungsgänge.
+2 Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+
+Art. 26
+Aufnahme
+1 In die Fachmittelschulbildungsgänge können Schülerinnen und Schüler aufgenommen werden, wenn
+
+sich begründet annehmen lässt, dass sie die Berufsfeldeignung mitbringen und den Anforderungen des
+Unterrichts im Hinblick auf ein späteres Studium an einer Fachhochschule genügen werden.
+2 Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese
+
+Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 27
+Zulassungsbeschränkungen
+1. Anordnung
+1 Der Regierungsrat kann für einzelne Fachmittelschulbildungsgänge Zulassungsbeschränkungen
+
+anordnen.
+2 Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass
+
+a
+
+nicht genügend Ausbildungsplätze im weiterführenden Bildungsgang der Tertiärstufe vorhanden
+sind und
+
+b
+
+die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit nicht zulassen.
+
+Art. 28
+2. Eignung
+1 Bei Zulassungsbeschränkungen entscheidet die Eignung der Kandidatinnen und Kandidaten für den
+
+Fachmittelschulbildungsgang.
+
+2 Die Eignungsabklärung erfolgt durch ein Aufnahmeverfahren, das auf den entsprechenden
+
+Bildungsgang bezogen ist.
+3 Der Regierungsrat regelt die Eignungsabklärung durch Verordnung. Er kann diese Befugnis ganz oder
+
+teilweise der Erziehungsdirektion übertragen.
+Art. 29
+Schulungsort
+1 Die Wahl des Schulungsortes ist unter Vorbehalt von Absatz 2 frei.
+2 Die zuständige Stelle der Erziehungsdirektion kann zum Ausgleich der Klassenbestände oder aus
+
+anderen wichtigen Gründen Schülerinnen und Schüler einer kantonalen Fachmittelschule oder
+Fachmittelschulabteilung zuweisen.
+Art. 30
+Promotionen und Abschlussprüfungen
+Der Regierungsrat regelt die Promotionen und die Fachmittelschulausweis- und Fachmaturitätsprüfungen
+durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 31
+Kantonale Prüfungskommission Fachmittelschulen
+1 Die kantonale Prüfungskommission Fachmittelschulen ist verantwortlich für die Fachmittelschulausweis-
+
+und Fachmaturitätsprüfungen.
+2 Sie koordiniert die Fachmittelschulausweis- und Fachmaturitätsprüfungen und stellt deren Qualität
+
+sicher.
+3 Sie ist beratendes Organ der Erziehungsdirektion in Fragen der Fachmittelschulbildungsgänge.
+4 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer, die Aufgaben und die Organisation
+
+durch Verordnung.
+5 Die Erziehungsdirektion ernennt die Mitglieder.
+
+2.4 Weitere allgemein bildende Bildungsgänge mit anerkannten Abschlüssen der Sekundarstufe II
+und spezielle Bildungsgänge, die auf den Eintritt in bestimmte Hochschulstudiengänge vorbereiten
+Art. 32
+1 Weitere allgemein bildende Bildungsgänge mit anerkannten Abschlüssen der Sekundarstufe II richten
+
+sich nach den entsprechenden eidgenössischen oder interkantonalen Vorgaben. Sie werden mit
+schweizerisch oder interkantonal anerkannten Ausweisen abgeschlossen.
+2 Spezielle Bildungsgänge, die auf den Eintritt in bestimmte Hochschulstudiengänge vorbereiten, richten
+
+sich nach allfälligen eidgenössischen, interkantonalen oder kantonalen Vorgaben.
+3 Die Aufnahmen und die Zuständigkeit für die Lehrpläne richten sich sinngemäss nach den
+
+Bestimmungen über die gymnasialen Bildungsgänge.
+4 Der Regierungsrat regelt diese Bildungsgänge und die Abschlussprüfungen durch Verordnung. Er kann
+
+diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+2.5 Kantonale Mittelschulen
+Art. 33
+Organisation
+1 Der Kanton führt Gymnasien.
+2 Er kann Fachmittelschulen oder Fachmittelschulabteilungen führen.
+3 Der Regierungsrat regelt die Grundsätze der Organisation der Mittelschulen durch Verordnung. Er
+
+berücksichtigt eine angemessene Selbstständigkeit der Mittelschulen.
+4 Die nähere Organisation der Mittelschulen sowie die Aufgaben und Befugnisse der Schulorgane werden
+
+in den Schulreglementen geregelt.
+Art. 34
+
+Führung
+1 Die Mittelschulen werden durch Schulleitungen geführt.
+2 Mehrere Bildungsgänge können derselben Schulleitung unterstellt werden.
+3 Mehrere Bildungsgänge können derselben Schulleitung unterstellt werden.
+4 Die zuständige Stelle der Erziehungsdirektion ernennt die gesamtverantwortlichen Mitglieder der
+
+Schulleitung. Diese bestimmen die weiteren Mitglieder.
+5 Der Regierungsrat regelt Aufgaben und Befugnisse der Schulleitungen durch Verordnung. Er kann diese
+
+Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 35
+Konferenz der Schulleitungen
+1 Die Konferenz der Schulleitungen der Gymnasien setzt sich zusammen aus je einem
+
+Schulleitungsmitglied der kantonalen Gymnasien. Sie kann durch weitere Vertretungen ergänzt werden.
+2 Die Konferenz der Leitungen der Fachmittelschulen setzt sich zusammen aus je einem
+
+Schulleitungsmitglied der kantonalen Fachmittelschulen oder Fachmittelschulabteilungen. Sie kann durch
+weitere Vertretungen ergänzt werden.
+3 Die Konferenzen sind insbesondere zuständig für die operative Koordination der Aufnahmeverfahren.
+
+Sie beraten die zuständige Stelle der Erziehungsdirektion in allgemeinen Fragen der Mittelschulen und der
+Bildungsgänge.
+4 Der Regierungsrat regelt die Aufgaben und Organisation der Konferenzen durch Verordnung. Er kann
+
+diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 36
+Schulkommission
+1 Die Erziehungsdirektion setzt für jede Mittelschule eine Schulkommission ein und ernennt deren
+
+Mitglieder. Sie kann die gleiche Schulkommission für mehrere Mittelschulen einsetzen.
+2 Die Schulkommission
+
+a
+
+unterstützt die regionale Verankerung der Schulen,
+
+b
+
+erlässt unter Vorbehalt der Genehmigung durch die Erziehungsdirektion die Schulreglemente,
+
+c
+
+verfügt Wegweisungen gemäss Artikel 44 Absatz 4 und
+
+d
+
+berät die Schulleitung in strategischen Fragen.
+
+3 Der Regierungsrat regelt Zusammensetzung, Amtsdauer, Aufgaben und Befugnisse sowie die
+
+Organisation der Schulkommissionen durch Verordnung.
+Art. 37
+Lehrerkonferenzen
+1 Die Lehrerkonferenzen sind beratende Organe der Schulleitung.
+2 Sie befassen sich insbesondere mit pädagogischen Fragen und mit Fragen der Schulentwicklung und
+
+der Schulorganisation.
+Art. 38
+Lehrkräfte
+Die Lehrkräfte sind mit ihrem Unterricht massgeblich dafür verantwortlich, dass die Aufgaben der
+Bildungsgänge erfüllt werden.
+Art. 39
+Anstellungsverhältnis
+1 Das Anstellungsverhältnis der Lehrkräfte und der Personen, die eine Funktion in der Schulleitung, in der
+
+Schuladministration oder in schulbezogenen Projekten wahrnehmen, wird durch die Gesetzgebung über
+die Anstellung von Lehrkräften geregelt.
+2 Mitarbeiterinnen und Mitarbeiter mit anderen Funktionen sind der Personalgesetzgebung unterstellt.
+
+Art. 40
+Mitwirkung der Lehrkräfte
+Eine Vertretung der Lehrkräfte nimmt mit beratender Stimme und Antragsrecht an den Verhandlungen der
+Schulkommission teil.
+Art. 41
+Mitwirkung der Schülerinnen und Schüler
+Der Regierungsrat regelt die Mitwirkung der Schülerinnen und Schüler durch Verordnung. Er kann diese
+Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 42
+Absenzen und Disziplin im gymnasialen Unterricht im 9. Schuljahr
+Die Absenzen, Dispensationen, disziplinarischen Massnahmen und die vorzeitige Entlassung aus der
+Schulpflicht im gymnasialen Unterricht im 9. Schuljahr richten sich nach der Volksschulgesetzgebung. Die
+Zuständigkeiten richten sich nach Artikel 11 Absatz 2.
+Art. 43
+Regeln des Zusammenlebens und Unterrichtsbesuch ab 10. Schuljahr
+1 Die Schülerinnen und Schüler haben die Regeln der Schule für das Zusammenleben einzuhalten und
+
+die Anordnungen der Lehrkräfte und der Schulleitung zu befolgen.
+2 Der Besuch des Unterrichts ist für die Schülerinnen und Schüler obligatorisch, sofern die Schulleitung
+
+nichts anderes bestimmt.
+3 Der Regierungsrat regelt Absenzen und Dispensationen durch Verordnung. Er kann diese Befugnis
+
+ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 44
+Disziplin und Massnahmen ab 10. Schuljahr
+1 Die Schulleitung und die Lehrkräfte ergreifen in erster Linie pädagogische Massnahmen zur
+
+Aufrechterhaltung des geordneten Schulbetriebs.
+2 Sie ergreifen gegenüber fehlbaren Schülerinnen und Schülern diejenigen Massnahmen, die zur
+
+Aufrechterhaltung des geordneten Schulbetriebs nötig sind.
+3 Die Schulleitung kann bei wiederholten oder schweren Verstössen gegen die Schulordnung einen
+
+schriftlichen Verweis erteilen.
+4 Die Schulkommission kann in besonders schweren Fällen die Wegweisung androhen oder die fehlbaren
+
+Schülerinnen und Schüler bis zu zwölf Wochen vom Unterricht ausschliessen. Bleibt dies ohne Erfolg,
+kann sie die Wegweisung von der Schule verfügen.
+5 Die Parteien sind vorgängig anzuhören. Allfällige Beschwerden haben keine aufschiebende Wirkung,
+
+ausser die instruierende Behörde ordnet sie an.
+Art. 45
+Befreiung von der Mitteilungspflicht
+Die Beratungs- und Gesundheitsdienste, die Lehrkräfte und die Aufsichtsbehörden sind von der
+Mitteilungspflicht für von Amtes wegen zu verfolgende Verbrechen an die Untersuchungsbehörde gemäss
+Artikel 201 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1]) befreit, soweit
+das Wohl der Schülerinnen und Schüler dies erfordert.
+Art. 46
+Eltern 1. Gymnasialer Unterricht im 9. Schuljahr
+Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im gymnasialen Unterricht im 9.
+Schuljahr richten sich nach der Volksschulgesetzgebung.
+Art. 47
+2. Ab 10. Schuljahr
+1 Die zuständigen Organe der Mittelschulen und die Eltern sind soweit nötig zur gegenseitigen Information
+
+über die schulischen Leistungen und das Verhalten der Schülerinnen und Schüler berechtigt und
+verpflichtet, unabhängig davon, ob diese mündig oder unmündig sind.
+2 Sorgen Eltern für den Unterhalt der Schülerinnen und Schüler, sind sie angemessen in das
+
+Schulgeschehen einzubeziehen.
+3 Eltern von unmündigen Schülerinnen und Schülern sind zur Zusammenarbeit mit der Mittelschule
+
+verpflichtet.
+4 Die den Eltern übertragenen Rechte und Pflichten werden von den im Schweizerischen Zivilgesetzbuch
+
+[SR 210] bezeichneten Personen und nach dessen Bestimmungen wahrgenommen.
+
+3. Anerkennen von Ausbildungsabschlüssen privater Anbieter
+Art. 48
+1 Die zuständige Stelle der Erziehungsdirektion anerkennt gymnasiale Ausbildungsabschlüsse privater
+
+Anbieter, wenn die Bildungsgänge
+a
+
+die Aufgaben und allfällige besondere Aufgaben erfüllen,
+
+b
+
+einen kantonalen Lehrplan einhalten,
+
+c
+
+die Grundrechte der Schülerinnen und Schüler wahren,
+
+d
+
+die eidgenössischen und interkantonalen Bestimmungen über die Anerkennung von gymnasialen
+Maturitätsausweisen beachten und
+
+e
+
+mit Maturitätsprüfungen unter der Verantwortung der kantonalen Maturitätskommission und nach
+den kantonalen Bestimmungen abgeschlossen werden.
+
+2 Die Anerkennung der gymnasialen Ausbildungsabschlüsse gilt hinsichtlich des gymnasialen Unterrichts
+
+im 9. Schuljahr zugleich als Bewilligung zur Führung einer Privatschule im Sinne der
+Volksschulgesetzgebung.
+3 Die zuständige Stelle der Erziehungsdirektion anerkennt Fachmittelschulausbildungsabschlüsse privater
+
+Anbieter, wenn die Bildungsgänge
+a
+
+die Aufgaben und allfällige besondere Aufgaben erfüllen,
+
+b
+
+einen kantonalen Lehrplan einhalten,
+
+c
+
+die Grundrechte der Schülerinnen und Schüler wahren,
+
+d
+
+die interkantonalen Bestimmungen über die Anerkennung der Abschlüsse von Fachmittelschulen
+beachten und
+
+e
+
+mit Fachmittelschulausweisprüfungen oder Fachmaturitätsprüfungen unter der Verantwortung
+der kantonalen Prüfungskommission Fachmittelschulen und nach den kantonalen Bestimmungen
+abgeschlossen werden.
+
+4 Die zuständige Stelle der Erziehungsdirektion kann Ausbildungsabschlüsse von allgemein bildenden
+
+Bildungsgängen der Sekundarstufe II privater Anbieter anerkennen, wenn die Bildungsgänge
+a
+
+die Grundrechte der Schülerinnen und Schüler wahren,
+
+b
+
+die schweizerischen oder interkantonalen Bestimmungen beachten und
+
+c
+
+mit Abschlussprüfungen unter der Verantwortung einer kantonalen Kommission und nach den
+kantonalen Bestimmungen abgeschlossen werden.
+
+5 Der Regierungsrat regelt die Anerkennung durch Verordnung.
+
+4. Gewähren von Beiträgen
+Art. 49
+Beiträge an Bildungsgänge mit anerkannten Abschlüssen privater Anbieter
+1 Der Kanton kann Beiträge an Bildungsgänge und Ausbildungsabschlüsse privater Anbieter leisten,
+
+sofern die Ausbildungsabschlüsse kantonal anerkannt sind und Gewähr für das Einhalten der
+Qualitätsvorgaben besteht.
+2 Die Beiträge sind Finanzhilfen im Sinne der Staatsbeitragsgesetzgebung.
+3 Sie können pauschal pro Schülerin und Schüler mit stipendienrechtlichem Wohnsitz im Kanton Bern
+
+ausgerichtet werden.
+4 Die Beiträge betragen höchstens 60 Prozent der entsprechenden Kosten kantonaler Bildungsangebote
+
+abzüglich der Erlöse. Aus wichtigen Gründen, insbesondere zur Angebotssicherung, kann von diesem
+Höchstsatz abgewichen werden.
+5 Der Regierungsrat regelt das Nähere durch Verordnung.
+
+Art. 50
+Weitere Beiträge
+1 Der Kanton kann Beiträge an spezielle Bildungsgänge privater Anbieter, die auf bestimmte
+
+Hochschulstudiengänge vorbereiten, leisten, sofern die kantonalen Vorgaben eingehalten werden.
+2 Der Kanton kann weitere allgemein bildende Bildungsgänge der Sekundarstufe II mit Beiträgen
+
+unterstützen, sofern sie im Interesse der Erhöhung der Wirtschaftskraft des Kantons geführt werden und
+einen international anerkannten Abschluss ermöglichen.
+3 Der Kanton kann weitere Bildungsbestrebungen wie Pilotprojekte, Massnahmen zur Bildungs- und
+
+Qualitätsentwicklung, besondere Veranstaltungen im Rahmen des Lehrplans, kulturelle Veranstaltungen
+von und für Schulen und die Information und Dokumentation mit Beiträgen unterstützen.
+Art. 51
+Ausgabenbefugnisse
+Über Beiträge und Auflagen beschliesst das gemäss der Gesetzgebung über die Steuerung von Finanzen
+und Leistungen zuständige Organ.
+Art. 52
+Leistungsverträge
+1 Die zuständige Stelle der Erziehungsdirektion schliesst mit den privaten Anbietern Leistungsverträge ab.
+2 Die Leistungsverträge regeln die zu erbringenden Bildungsangebote, die damit verbundenen
+
+Qualitätsvorgaben sowie das Reporting und Controlling.
+5. Steuerung der Bildungsangebote
+Art. 53
+Bedarfserhebung und Planung
+1 Die Erziehungsdirektion erhebt und analysiert regelmässig den Bedarf an Leistungen und legt die
+
+qualitativen Standards für das Angebot fest.
+2 Leistungen privater Anbieter werden bei der Bedarfserhebung und Planung berücksichtigt.
+3 Die Erziehungsdirektion sorgt im Rahmen der strategischen Vorgaben des Regierungsrates für einen
+
+zielgerichteten Einsatz der verfügbaren Mittel und für ein bedarfsgerechtes Bildungsangebot.
+4 Die zuständige Stelle der Erziehungsdirektion überprüft regelmässig die Qualität des Angebots.
+
+Art. 54
+Bildungsangebote
+1 Der Regierungsrat beschliesst, welche Bildungsangebote geführt werden. Er beschliesst dabei
+
+insbesondere,
+a
+
+mit welchen Schwerpunktfächern die gymnasialen Bildungsgänge im Kanton angeboten werden,
+
+b
+
+mit welchen Berufsfeldern Fachmittelschulbildungsgänge im Kanton angeboten werden.
+
+2 Er beschliesst über Errichtung und Aufhebung kantonaler Mittelschulen.
+
+Art. 55
+Leistungsvereinbarungen
+1. Abschluss
+Die zuständige Stelle der Erziehungsdirektion schliesst mit den kantonalen Mittelschulen
+Leistungsvereinbarungen ab.
+
+Art. 56
+2. Inhalt
+1 Die Leistungsvereinbarungen regeln die zu erbringenden Bildungsangebote, die damit verbundenen
+
+Qualitätsvorgaben und finanziellen Mittel sowie die Verantwortlichkeiten.
+2 Die Bildungsangebote können auch Weiterbildungsangebote im Sinne des Gesetzes vom 14. Juni 2005
+
+über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG [BSG 435.11]) umfassen.
+3 Die zuständige Stelle der Erziehungsdirektion sorgt für ein regelmässiges Reporting und Controlling.
+
+6. Finanzierung der kantonalen Bildungsangebote
+Art. 57
+Finanzierung des gymnasialen Unterrichts im 9. Schuljahr
+1. Lehrergehaltskosten
+Die Lehrergehaltskosten für den gymnasialen Unterricht im 9. Schuljahr werden gemäss dem
+Lastenausgleich Lehrerbesoldungen auf Kanton und Gemeinden verteilt.
+Art. 58
+2. Kosten für den Schulbetrieb
+1 Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen angeboten, trägt die
+
+Gemeinde die Kosten für den Schulbetrieb und die Schulinfrastruktur.
+2 Wird der gymnasiale Unterricht im 9. Schuljahr an kantonalen Gymnasien angeboten,
+
+a
+
+bezahlt die Gemeinde dem Kanton die Kosten für den Schulbetrieb und die Schulinfrastruktur
+sowie den Anteil der Lehrergehaltskosten nach Klassenzahl,
+
+b
+
+trägt die Gemeinde die Kosten für notwendige Schülertransporte bis zum nächstgelegenen
+Schulungsort.
+
+3 Die Kosten für den Schulbetrieb und die Schulinfrastruktur (ohne Mietwert) richten sich nach den
+
+durchschnittlichen Kosten der Gemeinden. Der Kanton erhebt diese Kosten periodisch neu.
+Art. 59
+Finanzierung der übrigen kantonalen Bildungsangebote
+Die Kosten für die übrigen kantonalen Bildungsangebote trägt der Kanton.
+Art. 60
+Mensen und Internate
+1 Der Kanton kann sich an den jährlichen Kosten von Mensen und Internaten beteiligen, sofern solche
+
+Einrichtungen aus pädagogischen oder unterrichtsorganisatorischen Gründen notwendig sind und sie nicht
+kostendeckend geführt werden können.
+2 Der Regierungsrat regelt die Finanzierung durch Verordnung. Er kann diese Befugnis ganz oder
+
+teilweise der Erziehungsdirektion übertragen.
+Art. 61
+Gebühren
+1. Gymnasialer Unterricht im 9. Schuljahr
+Der gymnasiale Unterricht im 9. Schuljahr ist unentgeltlich.
+Art. 62
+2. Ab 10. Schuljahr
+1 Der Unterricht ab dem 10. Schuljahr ist unentgeltlich. Vorbehalten bleibt Absatz 2.
+2 Eine Schulgebühr, welche höchstens 50 Prozent der Kosten deckt, kann erhoben werden für
+
+a
+
+Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind,
+
+b
+
+spezielle Bildungsgänge, die auf den Eintritt in bestimmte Hochschulstudiengänge vorbereiten
+und
+
+c
+
+die zusätzlichen Leistungen in den Bildungsgängen, welche besondere Begabungen
+unterstützen.
+
+3 Für Aufnahme- und Prüfungsverfahren können Gebühren erhoben werden.
+4 Die Schülerinnen und Schüler tragen die Kosten für die persönlichen Schulmaterialien wie auch die
+
+Kosten für besondere Veranstaltungen selber.
+5 Der Regierungsrat regelt die Gebühren durch Verordnung.
+
+Art. 63
+Entschädigungen
+Der Regierungsrat regelt die Entschädigung der Mitglieder der kantonalen Maturitätskommission, der
+kantonalen Prüfungskommission Fachmittelschulen sowie der Prüfungsexpertinnen und -experten durch
+Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Art. 64
+Ausgabenbefugnisse
+1 Der Regierungsrat bewilligt die notwendigen Ausgaben zur Finanzierung der kantonalen
+
+Bildungsangebote. Die Ausgabenbefugnisse der Erziehungsdirektion bleiben vorbehalten.
+2 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
+
+7. Interkantonale Zusammenarbeit
+Art. 65
+Interkantonaler Schulbesuch
+1 Die zuständige Stelle der Erziehungsdirektion kann Schülerinnen und Schülern mit
+
+stipendienrechtlichem Wohnsitz ausserhalb des Kantons im Rahmen der verfügbaren Plätze den Besuch
+eines Bildungsgangs an einer kantonalen Mittelschule bewilligen, wenn die Kostenübernahme durch den
+Wohnsitzkanton, die Schülerin oder den Schüler oder durch einen Dritten sichergestellt ist.
+2 Die Schulgebühren für Schülerinnen und Schüler mit stipendienrechtlichem Wohnsitz ausserhalb des
+
+Kantons richten sich nach den Tarifen des Regionalen Schulabkommens (RSA 2000) über die
+gegenseitige Aufnahme von Auszubildenden [BSG 439.14].
+3 Der Kanton kann bei Schülerinnen und Schülern mit stipendienrechtlichem Wohnsitz im Kanton, die aus
+
+wichtigen Gründen nicht einen Bildungsgang einer kantonalen Mittelschule besuchen können, die Kosten
+für den Besuch eines entsprechenden ausserkantonalen öffentlichen Bildungsgangs ganz oder teilweise
+übernehmen.
+4 Vorbehalten bleiben interkantonale Abkommen, jedoch nur soweit der Kanton die konkreten
+
+ausserkantonalen Bildungsgänge akzeptiert hat.
+5 Der Regierungsrat regelt den ausserkantonalen Schulbesuch durch Verordnung.
+
+Art. 66
+Interkantonale Schulgeldvereinbarungen
+Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über Schulgeldbeiträge
+abzuschliessen.
+8. Datenschutz und Rechtspflege
+Art. 67
+Datenschutz
+1 Der Regierungsrat regelt die Bearbeitung und Bekanntgabe nicht besonders schützenswerter
+
+Personendaten an den Schulen durch Verordnung.
+2 Zur Qualitätssicherung des Aufnahmeverfahrens dürfen die Zeugnisnoten der Schülerinnen und Schüler
+
+am Ende des ersten Semesters den Behörden der vorher besuchten Schulen mitgeteilt werden.
+
+Art. 68
+Rechtspflege
+1 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann Verwaltungsbeschwerde bei
+
+der Erziehungsdirektion geführt werden. Vorbehalten bleibt Absatz 4.
+2 Verfügungen und Beschwerdeentscheide der Erziehungsdirektion können nach den Bestimmungen des
+
+Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) angefochten werden.
+3 Beschwerden gegen Zeugnisnoten und Prüfungsergebnisse werden nur auf Rechtsverletzungen hin
+
+überprüft.
+4 Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen angeboten, gelten die
+
+Rechtspflegebestimmungen der Volksschulgesetzgebung.
+9. Vollzug
+Art. 69
+Regierungsrat
+Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen
+durch Verordnung.
+Art. 70
+Erziehungsdirektion
+1 Die Erziehungsdirektion genehmigt die Schulreglemente.
+2 Sie kann Evaluationen und Untersuchungen sowie Schulversuche bewilligen oder veranlassen.
+3 Die zuständige Stelle der Erziehungsdirektion
+
+a
+
+beschliesst die Errichtung und Aufhebung von Klassen,
+
+b
+
+erlässt Richtlinien für die Zahl der Schülerinnen und Schüler pro Klasse,
+
+c
+
+ernennt die gesamtverantwortlichen Mitglieder der Schulleitungen auf Antrag der
+Schulkommission,
+
+d
+
+ist verantwortlich für das Reporting und Controlling privater Anbieter,
+
+e
+
+übt die Aufsicht über die Schulkommissionen und die Tätigkeit der Leistungsanbieter aus.
+
+4 Sie vollzieht die Gesetzgebung von Bund und Kanton, soweit die Gesetzgebung nicht andere
+
+Organisationseinheiten dafür zuständig erklärt.
+10. Übergangs- und Schlussbestimmungen
+Art. 71
+Bisherige Bildungsgänge
+Schülerinnen und Schüler, die Bildungsgänge nach bisherigem Recht begonnen haben, schliessen diese
+auch nach bisherigem Recht ab.
+Art. 72
+Hängige Verfahren
+Hängige Verfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt. Die
+Rechtsmittel richten sich nach bisherigem Recht.
+Art. 73
+Kommissionen
+Die nach bisherigem Recht bestellten Kommissionen bleiben bis zum Ablauf der Amtsdauer im Amt und
+erfüllen ab Inkrafttreten dieses Gesetzes die neu zugewiesenen Aufgaben.
+Art. 74
+Änderung von Erlassen
+Folgende Erlasse werden geändert:
+
+1. Gesetz vom 13. September 2004 über das Sonderstatut des Berner Juras und über die
+französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz,
+SStG; BSG 102.1)
+2. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG; BSG 430.250), mit
+Änderung vom 25. September 2005
+3. Volksschulgesetz vom 19. März 1992 (VSG; BSG 432.210)
+4. Gesetz vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung
+(BerG; BSG 435.11)
+5. Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG; BSG 435.411)
+6. Gesetz vom 5. September 1996 über die Universität (Universitätsgesetz, UniG; BSG 436.11)
+7. Gesetz vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG;
+BSG 436.91)
+Art. 75
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+1. Gesetz vom 12. September 1995 über die Maturitätsschulen (MaSG; BSG 433.11),
+2. Diplommittelschulgesetz vom 17. Februar 1986 (BSG 433.51).
+Art. 76
+Inkrafttreten
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Bern, 27. März 2007
+Im Namen des Grossen Rates
+Der Präsident: Lüthi
+Der Staatsschreiber: Nuspliger
+RRB Nr. 1888 vom 7. November 2007:
+Inkraftsetzung auf den 1. August 2008
+Anhang
+27.3.2007 G
+BAG 08–7, in Kraft am 1. 8. 2008
