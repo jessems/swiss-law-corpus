@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.210"
 title: "Dekret über die Löhne der Lehrpersonen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4548/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/4549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1279"
 format: "pdf"
 ---
@@ -173,6 +173,10 @@ Kalenderjahr.
 
 Eröffnung
 
+Anfangslohn
+
+Zuständigkeiten
+
 Lohndekret Lehrpersonen LDLP
 
 § 8
@@ -186,20 +190,14 @@ Der Regierungsrat legt fest, in welchen Fällen bei der Festlegung des
 Anfangslohns wegen Ungleichwertigkeit der Erfahrungen ausnahmsweise
 weniger Praxisjahre angerechnet werden können.
 3
-Für Lehrpersonen, die bei ihrer Anstellung noch nicht über eine für die
-Funktion massgebende Qualifikation verfügen, jedoch im Besitz der
-erforderlichen befristeten Berufsausübungsbewilligung sind, kann der
-Anfangslohn für maximal 5 Jahre bis zu 10 % unter dem aus dem jeweiligen Positions- und Erfahrungsanteil errechneten Lohn festgesetzt werden.
-
-Anfangslohn
-
-1
-
-Zuständigkeiten
-
+Die Anstellungsbehörde kann bei Lehrpersonen, die bei ihrer Anstellung
+nicht über eine für die Funktion massgebende Qualifikation verfügen,
+beim zuständigen Departement beantragen, den Anfangslohn für maximal
+5 Jahre bis zu 10 % unter dem aus dem jeweiligen Positions- und Erfahrungsanteil errechneten Lohn festzusetzen. 1)
 1
 
 § 10
+1
 Der Regierungsrat erlässt die notwendigen Verfahrensvorschriften sowie
 die Richtlinien für die Festlegung und Anpassung der Löhne.
 2
@@ -211,12 +209,6 @@ III. Steuerung der Lohnentwicklung
 Generelle
 Lohnentwicklung
 
-Veränderung der
-Löhne der
-Lehrpersonen
-
-4
-
 § 11
 Die Lohnentwicklung beim Kanton hält langfristig mit der allgemeinen
 Lohnentwicklung in der Volkswirtschaft Schritt. Beim Entscheid über die
@@ -226,15 +218,23 @@ b) die allgemeinen wirtschaftlichen Rahmenbedingungen;
 c) die personalpolitischen Zielsetzungen;
 d) die Lohnentwicklung im Lehrbereich und in der Wirtschaft;
 e) die Entwicklung des Indexes der Konsumentenpreise.
-§ 12
-1
-Die durch den Grossen Rat jährlich festzulegende durchschnittliche
-prozentuale Veränderung der Löhne der Lehrpersonen wird durch den
+
+1) Fassung gemäss Dekret vom 4. Dezember 2007, in Kraft seit 1. August 2008
+
+(AGS 2008 S. 95).
+
+4
 
 Lohndekret Lehrpersonen LDLP
 
 411.210
 
+§ 12
+1
+Die durch den Grossen Rat jährlich festzulegende durchschnittliche Veränderung der
+der
+prozentuale Veränderung der Löhne der Lehrpersonen wird durch den Löhne
+Lehrpersonen
 Regierungsrat in einen generellen und individuellen Anteil aufgeteilt.
 Bemessungsstichtag ist der 30. September.
 2
@@ -268,7 +268,7 @@ Kinderzulagen für Arbeitnehmer vom 23. Dezember 1963 2) und die
 Vollziehungsverordnung zum Gesetz über Kinderzulagen für Arbeitnehmer vom 23. Juli 1964 3).
 § 14
 Lehrpersonen erhalten bei genügenden Leistungen nach 15 und 30 DienstaltersDienstjahren ein Dienstaltersgeschenk, welches wahlweise in Form von 4 geschenke
-Wochen bezahltem Urlaub oder in Form eines Monatslohns (ohne Sozialund übrige Zulagen) gewährt wird. Vorbehalten bleibt die Übergangsregelung von § 41 Abs. 1 dieses Dekrets.
+Wochen bezahltem Urlaub oder in Form eines Monatslohns (ohne Sozial-
 
 1) SAR 165.100
 2) SAR 815.100
@@ -280,18 +280,13 @@ Wochen bezahltem Urlaub oder in Form eines Monatslohns (ohne Sozialund übrige Z
 
 Lohndekret Lehrpersonen LDLP
 
-Arbeitsmarktzulage
+und übrige Zulagen) gewährt wird. Vorbehalten bleibt die Übergangsregelung von § 41 Abs. 1 dieses Dekrets.
 
-1
+Arbeitsmarktzulage
 
 Prämien
 
 Ortszulagen
-
-Sonderzulagen im
-Fachhochschulbereich
-
-6
 
 § 15
 Lassen sich Anstellungsverträge bei bestimmten Funktionen von Lehrpersonen aufgrund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Lohns neu abschliessen oder weiterführen, kann für diese Funktionen oder für einzelne Lehrpersonen eine zeitlich befristete Zulage zum
@@ -300,6 +295,8 @@ vorzunehmen.
 2
 Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt
 die Ausführungsbestimmungen.
+1
+
 § 16
 1
 Für ausserordentliche Leistungen, spezielle Arbeiten oder für besondere
@@ -315,9 +312,11 @@ Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung vo
 § 17
 Die Ausrichtung von Ortszulagen oder anderer Zulagen der Gemeinden
 und Gemeindeverbände an ihre Lehrpersonen ist nicht gestattet.
+
 § 18
-Im Fachhochschulbereich können innerhalb des Fachhochschulbudgets
-kumulativ folgende Sonderzulagen ausgerichtet werden:
+Sonderzulagen im Im Fachhochschulbereich können innerhalb des Fachhochschulbudgets
+Fachhochschulkumulativ folgende Sonderzulagen ausgerichtet werden:
+bereich
 a) bis 20 % des jeweiligen Jahresbruttolohns (ohne Einberechnung
 allfälliger weiterer Zulagen, Prämien und Dienstaltersgeschenke),
 maximal aber bis 160 % des Positionslohns, zur Erhöhung der Konkurrenzfähigkeit vor allem bei jüngeren Dozierenden;
@@ -325,6 +324,8 @@ b) bis Fr. 20'000.– für ausserordentlich qualifizierte Dozierende sowie
 für Spezialfunktionen, soweit diese weder generell zum
 Berufsauftrag der Fachhochschule gehören noch mit einem separaten
 Anstellungsvertrag abgegolten sind.
+
+6
 
 Lohndekret Lehrpersonen LDLP
 
@@ -609,16 +610,7 @@ Lohndekret Lehrpersonen LDLP
 411.210
 
 XI. Kostenbeteiligung
-§ 37
-1
-Der Kanton leistet jährlich an die Kosten der Gemeinden und Gemein- Kosten für die
-deverbände für ihre Schulleitungen den Betrag, den er im Jahre des Schulleitungen
-Inkrafttretens dieses Dekrets für Rektoratsentlastungen gewährte. Die
-Löhne werden durch die Gemeinden beziehungsweise Gemeindeverbände
-ausgerichtet.
-2
-Die Mittel werden nach Massgabe der Schülerzahlen der Volksschule an
-die Gemeinden und Gemeindeverbände verteilt.
+§ 37 1)
 
 XII. Schluss- und Übergangsbestimmungen
 § 38
@@ -628,25 +620,32 @@ Inkrafttreten
 § 39
 Mit dem Inkrafttreten dieses Dekrets werden das Dekret über das Dienst- Aufhebung
 verhältnis und die Besoldung der Lehrer an den öffentlichen Schulen geltenden Rechts
-(Lehrerbesoldungsdekret I) vom 24. November 1971 1) und das Dekret
+(Lehrerbesoldungsdekret I) vom 24. November 1971 2) und das Dekret
 über das Dienstverhältnis und die Besoldung der Fachlehrer, Lehrbeauftragten und Stellvertreter, die Entschädigung für die Schulämter, den
 freiwilligen Schulsport und die Überstunden an öffentlichen Schulen
-(Lehrerbesoldungsdekret II) vom 5. November 1991 2) aufgehoben.
+(Lehrerbesoldungsdekret II) vom 5. November 1991 3) aufgehoben.
 § 40
 1
 Das Dekret über die Löhne des kantonalen Personals (Lohndekret) vom Änderung
 bisherigen Rechts
-30. November 1999 3) wird wie folgt geändert:
+30. November 1999 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+Das Dekret über die psychologischen und ärztlichen Schuldienste vom
+29. April 1986 5) wird wie folgt geändert:
+2
 
-1) AGS Bd. 7 S. 743; Bd. 8 S. 567; Bd. 9 S. 647; Bd. 11 S. 147, 181; Bd. 12
+1) Aufgehoben durch § 6 des Dekrets über die Beteiligung am Personalaufwand
 
+der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom
+23. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 586).
+2) AGS Bd. 7 S. 743; Bd. 8 S. 567; Bd. 9 S. 647; Bd. 11 S. 147, 181; Bd. 12
 S. 129; Bd. 13 S. 93, 273, 371, 637; Bd. 14 S. 14, 58, 155, 289, 459, 1995
 S. 215; 1996 S. 398; 1997 S. 76, 179, 295; 1998 S. 121, 262; 1999 S. 151, 406;
 2000 S. 11; 2001 S. 85, 191; 2002 S. 21, 327 (SAR 411.110)
-2) AGS Bd. 13 S. 625; Bd. 14 S. 63, 289, 652; 1997 S. 296; 1998 S. 267; 1999
+3) AGS Bd. 13 S. 625; Bd. 14 S. 63, 289, 652; 1997 S. 296; 1998 S. 267; 1999
 S. 153; 2001 S. 193, 195 (SAR 411.120)
-3) AGS 1999 S. 397; 2000 S. 189; 2001 S. 77 (SAR 165.130)
+4) AGS 1999 S. 397; 2000 S. 189; 2001 S. 77 (SAR 165.130)
+5) AGS Bd. 12 S. 581; 1997 S. 385; 2002 S. 397 (SAR 405.110)
 
 13
 
@@ -654,61 +653,55 @@ S. 153; 2001 S. 193, 195 (SAR 411.120)
 
 Lohndekret Lehrpersonen LDLP
 
-Das Dekret über die psychologischen und ärztlichen Schuldienste vom
-29. April 1986 1) wird wie folgt geändert:
-
-2
-
 Text im betreffenden Erlass eingefügt.
 Das Dekret über die Berufsbildung (Berufsbildungsdekret) vom
-5. November 1985 2) wird wie folgt geändert:
+5. November 1985 1) wird wie folgt geändert:
 3
 
 Text im betreffenden Erlass eingefügt.
-Das Dekret über die Organisation der Kantonalen Schule für Berufsbildung in Aarau vom 13. November 1979 3) wird wie folgt geändert:
+Das Dekret über die Organisation der Kantonalen Schule für Berufsbildung in Aarau vom 13. November 1979 2) wird wie folgt geändert:
 
 4
 
 Text im betreffenden Erlass eingefügt.
 Das Dekret über die Organisation der Schweizerischen Bauschule Aarau
-(SBA) vom 7. September 1999 4) wird wie folgt geändert:
+(SBA) vom 7. September 1999 3) wird wie folgt geändert:
 5
 
 Text im betreffenden Erlass eingefügt.
 Das Dekret über die Organisation der Mittelschulen (Mittelschuldekret)
-vom 20. August 1991 5) wird wie folgt geändert:
+vom 20. August 1991 4) wird wie folgt geändert:
 
 6
 
 Text im betreffenden Erlass eingefügt.
-Das Dekret über die Errichtung und Organisation der Diplommittelschulen vom 15. März 1988 6) wird wie folgt geändert:
+Das Dekret über die Errichtung und Organisation der Diplommittelschulen vom 15. März 1988 5) wird wie folgt geändert:
 
 7
 
 Text im betreffenden Erlass eingefügt.
 Das Dekret über die Errichtung und Organisation der Fachhochschule
-Aargau Nordwestschweiz (Fachhochschuldekret, AFHD) vom 18. Dezember 2001 7) wird wie folgt geändert:
+Aargau Nordwestschweiz (Fachhochschuldekret, AFHD) vom 18. Dezember 2001 6) wird wie folgt geändert:
 
 8
 
-1) AGS Bd. 12 S. 581; 1997 S. 385; 2002 S. 397 (SAR 405.110)
-2) AGS Bd. 11 S. 617; 1998 S. 262 (SAR 422.110)
-3) AGS Bd. 10 S. 99; 1997 S. 80 (SAR 422.310)
-4) AGS 2000 S. 45 (SAR 422.710)
-5) AGS Bd. 13 S. 581; 1997 S. 81; 1999 S. 129; 2002 S. 85 (SAR 423.110)
-6) AGS Bd. 12 S. 725; 2001 S. 58 (SAR 423.310)
-7) AGS 2002 S. 10, 46, 325 (SAR 426.110)
+Text im betreffenden Erlass eingefügt.
+Das Dekret über die Verteilung der Kosten von Sonderschulung und
+Heimaufenthalt vom 19. März 1985 1) wird wie folgt geändert:
+9
+
+1) AGS Bd. 11 S. 617; 1998 S. 262 (SAR 422.110)
+2) AGS Bd. 10 S. 99; 1997 S. 80 (SAR 422.310)
+3) AGS 2000 S. 45 (SAR 422.710)
+4) AGS Bd. 13 S. 581; 1997 S. 81; 1999 S. 129; 2002 S. 85 (SAR 423.110)
+5) AGS Bd. 12 S. 725; 2001 S. 58 (SAR 423.310)
+6) AGS 2002 S. 10, 46, 325 (SAR 426.110)
 
 14
 
 Lohndekret Lehrpersonen LDLP
 
 411.210
-
-Text im betreffenden Erlass eingefügt.
-9
-Das Dekret über die Verteilung der Kosten von Sonderschulung und
-Heimaufenthalt vom 19. März 1985 1) wird wie folgt geändert:
 
 Text im betreffenden Erlass eingefügt.
 Das Dekret über die Errichtung und Organisation der Aargauischen
@@ -748,6 +741,7 @@ Beschäftigungsgrad von 100 % um höchstens Fr. 25'000.– übersteigen.
 Sie wird durch den Kanton ausbezahlt und der betreffenden Gemeinde
 beziehungsweise dem betreffenden Gemeindeverband vollumfänglich
 belastet.
+
 1) AGS Bd. 11 S. 545 (SAR 428.550)
 2) AGS Bd. 13 S. 593; 1997 S. 82; 1998 S. 44; 2003 S. 103 (SAR 453.110)
 3) Fassung gemäss Dekret vom 22. November
