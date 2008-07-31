@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110188/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/110194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ GS 23, 693
 BGS 111.1
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 2
@@ -123,7 +123,7 @@ Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007
 2)
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 § 91)
@@ -234,7 +234,7 @@ Der Bildungsrat erlässt die Lehrpläne mit den Stundentafeln der gemeindlichen 
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 5
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 2
@@ -334,7 +334,7 @@ elterlichen Rechte und Pflichten notwendig sind;
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 7
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 b) nach Absprache mit dem Lehrer Einzelgespräche zu führen und Schulbesuche zu machen;
@@ -424,7 +424,7 @@ Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007
 Aufgehoben durch Änderung vom 3. Mai 2007.
 
 9
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 B. Primarstufe
@@ -517,7 +517,7 @@ Eingefügt durch SportG vom 29. Aug. 2002 (GS 27, 547), aufgehoben durch Finanz-
 2)
 
 11
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 5
@@ -603,7 +603,7 @@ Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kr
 Aufgehoben durch Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 13
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 4. Abschnitt
@@ -691,7 +691,7 @@ Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kr
 2)
 
 15
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 e) Mitwirkung an der Qualitätsentwicklung der Schule;
@@ -726,8 +726,8 @@ anordnet.
 § 50
 Kantonale Kurse
 1
-Der Bildungsrat beschliesst über die von der Direktion für Bildung und
-Kultur durchzuführenden unentgeltlichen Fortbildungskurse.
+Der Erziehungsrat beschliesst über die von der Erziehungsdirektion
+durchgeführten unentgeltlichen Fortbildungskurse.
 2
 Diese finden in der Regel ausserhalb der Unterrichtszeit statt.
 § 512)
@@ -789,7 +789,7 @@ Aufgehoben durch Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 200
 2)
 
 17
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 6. Abschnitt
@@ -878,7 +878,7 @@ f) bewilligt Gesuche für die Intensivweiterbildung.
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 19
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
 5
@@ -950,35 +950,23 @@ EDK anerkanntes Diplom verfügen;
 i) prüft die Umsetzung der gesetzlichen Bestimmungen.
 4
 Sie kann zur Begutachtung von Spezialfragen Kommissionen einsetzen.
-§ 67
-Schulinspektorat
-1
-Die hauptamtlichen Schulinspektoren werden auf Antrag des Bildungsrates vom Regierungsrat gewählt.
-2
-Die nebenamtlichen Inspektoren für die gemeindlichen Schulen werden
-vom Bildungsrat ernannt.
-3
-Die Inspektoren haben folgende Aufgaben:
-a) Besuch der gemeindlichen Schulen und der Privatschulen im Bereich der
-Primar- und Sekundarstufe;
-b) Beratung und Beurteilung der Lehrer;
-c) Aufsicht über die Schulführung, Einhaltung der Lehrpläne und Verwendung der Lehrmittel;
-d) Kontrolle des Zustandes der Schulräumlichkeiten;
-1)
-
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-
-21
-2. A. – 10. 4. 2008 – 4
-
-412.11
-e) Antragstellung an die gemeindlichen Schulbehörden betreffend notwendige Massnahmen für einzelne Lehrer;
-f) Berichterstattung an den Bildungsrat, die Schulkommissionen und die
-inspizierten Lehrer.
+§ 672)
 § 68
 Schulkommission und Schulleitung
 Die Organe der kantonalen Schulen werden in den Spezialgesetzen
 geregelt.
+
+1)
+2)
+
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+Aufgehoben durch Ziff. VI Abs. 2 Bst. a) Änderung SchulG vom 3. Mai 2007 (GS 29, 255); in Kraft am
+1. Aug. 2008.
+
+21
+2. A. – 1. 8. 2009 – 8
+
+412.11
 7. Abschnitt
 Schulanlagen und Schulmobiliar
 § 69
@@ -1002,6 +990,13 @@ Schule oder eine Berufslehre vorbereitet.2)
 3
 Sofern der Kanton oder eine von ihm unterstützte Institution eine gleichwertige Ausbildung anbietet, werden keine Beiträge gewährt. In besonderen
 Fällen und im Rahmen von interkantonalen Schulgeldabkommen sind Ausnahmen möglich.
+4
+Die Höhe des Beitrages ist in der Regel so anzusetzen, dass die Studierenden aus dem Kanton Zug jenen des Standortkantons in Bezug auf das
+Schulgeld gleichgestellt sind.
+5
+Der Regierungsrat kann zudem mit Dritten über die Ausbildung von Zuger Studierenden an weiterführenden Schulen und die Leistungen an die Betriebskosten Vereinbarungen abschliessen. In diesen Vereinbarungen können
+entsprechend der Anzahl Zuger Schüler Betriebs-, nicht aber Baubeiträge
+festgelegt werden.
 
 1)
 2)
@@ -1012,14 +1007,6 @@ Fassung gemäss Änderung vom 1. Juli 1993 (GS 24, 269).
 22
 
 412.11
-4
-Die Höhe des Beitrages ist in der Regel so anzusetzen, dass die Studierenden aus dem Kanton Zug jenen des Standortkantons in Bezug auf das
-Schulgeld gleichgestellt sind.
-5
-Der Regierungsrat kann zudem mit Dritten über die Ausbildung von Zuger Studierenden an weiterführenden Schulen und die Leistungen an die Betriebskosten Vereinbarungen abschliessen. In diesen Vereinbarungen können
-entsprechend der Anzahl Zuger Schüler Betriebs-, nicht aber Baubeiträge
-festgelegt werden.
-
 § 73
 Hochschulen
 1
@@ -1046,6 +1033,12 @@ Kindergarten, Primarstufe und Sekundarstufe I
 1
 Die Direktion für Bildung und Kultur kann Privatschulen im Bereich des
 obligatorischen Kindergartens, der Primar- und der Sekundarstufe I anerkennen, wenn sie einen Unterricht gewährleisten, der den Anforderungen der öffentlich-rechtlichen Schule gerecht wird. Der Bildungsrat legt die entsprechenden Voraussetzungen fest.
+2
+Die Privatschulen prüfen und beurteilen periodisch in eigener Verantwortung auf der Basis von Standards ihre Qualität und legen Rechenschaft
+über ihre Zielerreichung ab (interne Evaluation).
+3
+Die Direktion für Bildung und Kultur prüft periodisch durch eine fachliche Aussensicht die Qualität der Schulen und schlägt Massnahmen zur Qualitätsentwicklung vor (externe Evaluation).
+
 SR 414.23
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 3)
@@ -1054,14 +1047,9 @@ SR 831.20
 2)
 
 23
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
-2
-Die Privatschulen prüfen und beurteilen periodisch in eigener Verantwortung auf der Basis von Standards ihre Qualität und legen Rechenschaft
-über ihre Zielerreichung ab (interne Evaluation).
-3
-Die Direktion für Bildung und Kultur prüft periodisch durch eine fachliche Aussensicht die Qualität der Schulen und schlägt Massnahmen zur Qualitätsentwicklung vor (externe Evaluation).
 4
 Der Unterricht darf nur von Lehrern erteilt werden, die im Besitze eines
 von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
@@ -1095,6 +1083,10 @@ d) der Unterricht aus andern Gründen gefährdet ist.
 2
 Sofern die Missstände nicht behoben werden, entzieht die Direktion für
 Bildung und Kultur die Anerkennung.
+§ 78
+Kantonsbeiträge
+1
+Wenn eine Gemeinde Kinder zur Erfüllung der Schulpflicht einer Privatschule zuweist, gewährt der Kanton einen vom Regierungsrat festzulegenden Beitrag an die Kosten.
 
 1)
 
@@ -1103,10 +1095,6 @@ Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007
 24
 
 412.11
-§ 78
-Kantonsbeiträge
-1
-Wenn eine Gemeinde Kinder zur Erfüllung der Schulpflicht einer Privatschule zuweist, gewährt der Kanton einen vom Regierungsrat festzulegenden Beitrag an die Kosten.
 2
 Der Regierungsrat kann anerkannten Privatschulen, die im Kanton Zug
 den Unterricht der obligatorischen Schulzeit anbieten, Beiträge gewähren,
@@ -1116,6 +1104,7 @@ Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)1).2)
 Diese Schulen können die obligatorischen kantonalen Lehrmittel für die
 Zuger Schüler zu den gleichen Bedingungen beziehen wie die gemeindlichen
 Schulen.2)
+
 § 79
 Auslandschweizerschulen
 1
@@ -1134,6 +1123,10 @@ Allgemeine Weiterbildung5)
 Grundsatz
 Die Allgemeine Weiterbildung bietet Gelegenheit, ausserhalb der schulischen und beruflichen Grundausbildung Kenntnisse und Fähigkeiten zu
 erwerben oder zu vermehren.
+§ 815)
+Zuständigkeit
+Die Allgemeine Weiterbildung ist in erster Linie Aufgabe von privaten
+Organisationen.
 BGS 412.31
 Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
 SR 418.0
@@ -1146,13 +1139,9 @@ Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 200
 3)
 
 25
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
-§ 811)
-Zuständigkeit
-Die Allgemeine Weiterbildung ist in erster Linie Aufgabe von privaten
-Organisationen.
 § 821)
 Aufgaben von Kanton und Gemeinden
 1
@@ -1182,6 +1171,8 @@ Einsprache gemäss § 34 des Gesetzes über die Verwaltungsrechtspflege
 kann innert 10 Tagen seit der Mitteilung erhoben werden gegen
 a) einzelne Noten im Semesterzeugnis oder die Nichtpromovierung in eine
 höhere Klasse beim Rektor. Der Entscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die Promotion hat.
+b) einzelne Noten oder die Verweigerung des Diploms bei Mittelschulabschlussprüfungen bei der zuständigen Prüfungskommission. Der Entscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die
+Abschlussprüfung hat.
 Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
 BGS 162.1
 3)
@@ -1192,8 +1183,6 @@ Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007
 26
 
 412.11
-b) einzelne Noten oder die Verweigerung des Diploms bei Mittelschulabschlussprüfungen bei der zuständigen Prüfungskommission. Der Entscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die
-Abschlussprüfung hat.
 § 851)
 Verwaltungsbeschwerde
 1
@@ -1214,6 +1203,7 @@ Die Schülerbeurteilung wird nur in Bezug auf Verfahrensfehler und Willkür übe
 Verwaltungsgerichtsbeschwerde
 Beschwerden gegen Entscheide der zuständigen Direktion gemäss § 85
 Abs. 1 Bst. a. sind in Abweichung von § 83 dieses Gesetzes beim Verwaltungsgericht einzureichen. Die Beschwerdefrist beträgt 30 Tage.
+
 7. TITEL
 
 Straf-, Übergangs- und Schlussbestimmungen
@@ -1222,6 +1212,9 @@ Strafbestimmungen
 1
 Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden,
 wird mit Busse gemäss § 8 des Polizeistrafgesetzes2) bestraft:
+a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
+b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht
+zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
 1)
 2)
 
@@ -1229,12 +1222,9 @@ Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007
 BGS 311.1
 
 27
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 412.11
-a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
-b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht
-zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
 c) wer sonstwie diesem Gesetz oder dessen Ausführungsbestimmungen zuwiderhandelt.
 2
 Eine Anzeige an die zuständige kantonale Behörde erfolgt durch den
@@ -1242,7 +1232,7 @@ Präsidenten der Schulkommission. In leichten Fällen kann dieser auf eine Anzei
 § 88
 Aufgehobene Erlasse
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden folgende Erlasse aufgehoben:
-a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19682);
+a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19681);
 b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse vom
 17. Dezember 19812);
 c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen
@@ -1256,7 +1246,13 @@ Heiligkreuz Cham sowie des Evangelischen Lehrerseminars Zürich vom
 5. Juli 19736);
 g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere
 Schulen vom 23. Februar 19787).
-
+§ 89
+Übergangsbestimmungen 8)
+1
+Änderung vom 17. Dezember 1998:
+a) Diese Änderung tritt am 1. August 2000 in Kraft;
+b) Die Einführung der neuen Organisationsform auf der Sekundarstufe I
+erfolgt gestaffelt ab dem 7. Schuljahr;
 GS 19, 481
 GS 22, 197
 3)
@@ -1269,19 +1265,15 @@ GS 22, 719
 GS 20, 321
 7)
 GS 21, 115
-1)
+8)
+Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 8. Dez. 2001.
+)
+
 2)
 
 28
 
 412.11
-§ 89
-Übergangsbestimmungen 1)
-1
-Änderung vom 17. Dezember 1998:
-a) Diese Änderung tritt am 1. August 2000 in Kraft;
-b) Die Einführung der neuen Organisationsform auf der Sekundarstufe I
-erfolgt gestaffelt ab dem 7. Schuljahr;
 c) Der Regierungsrat kann den Gemeinden für die dreijährige Einführungsphase einen Stundenpool für die subventionsberechtigte Freistellung der
 am Projekt beteiligten Lehrpersonen bewilligen.
 2
@@ -1289,7 +1281,7 @@ am Projekt beteiligten Lehrpersonen bewilligen.
 Pädagogische Hochschule Zentralschweiz vom 27. September 2001:
 Die Aufhebung von § 56 Abs. 3, § 57 und § 65 Abs. 3 Bst. e) tritt am
 1. August 2006 in Kraft.
-§ 89bis 2)
+§ 89bis 1)
 Übergangsbestimmungen zum 2. Paket Zuger Finanz- und Aufgabenreform
 (ZFA)
 1
@@ -1300,28 +1292,23 @@ wurde und
 b) sofern innert eines Jahres seit der rechtskräftigen Zusicherung mit der
 Ausführung begonnen wird.
 In diesen Fällen gelten die Bestimmungen über das Genehmigungsverfahren
-und die Höhe der Beiträge des bisherigen Rechts3) weiter.
+und die Höhe der Beiträge des bisherigen Rechts2) weiter.
 2
-Der Kanton übernimmt gemäss Art. 197 Ziffer 2 Bundesverfassung4) für
+Der Kanton übernimmt gemäss Art. 197 Ziffer 2 Bundesverfassung3) für
 die Zeit vom 1. Januar 2008 bis 31. Dezember 2010 die bisherigen Aufwendungen der eidgenössischen Invalidenversicherung an die Kosten der Sonderschulen entsprechend der Anzahl Zuger Kinder. 50 % dieser zusätzlichen
 Aufwendungen, exklusive heilpädagogische Früherziehung gemäss § 37, sind
 von den Einwohnergemeinden entsprechend der Anzahl ihrer Sonderschulkinder dem Kanton zurückzuvergüten.
-Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 8. Dez. 2001.
-Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
-3)
-GS 23, 693
-4)
-SR 101
-1)
-2)
-
-29
-2. A. – 10. 4. 2008 – 4
-
-412.11
 § 90
 Inkrafttreten
 Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung auf den 1. August 1991 in Kraft.
 
-30
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
+GS 23, 693
+3)
+SR 101
+1)
+2)
+
+29
+2. A. – 1. 8. 2009 – 8
