@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "680"
 title: "Gebührengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61362/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/61363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11596"
 format: "pdf"
 ---
@@ -164,7 +164,7 @@ Anpassung an die Kostenentwicklung
 
 Kostenentwicklung an.
 
-2 Der Regierungsrat passt die Höhe der vom Grossen Rat festgelegten Gebühren der Kostenentwicklung an.
+2 Der Regierungsrat passt die Höhe der vom Kantonsrat 1a festgelegten Gebühren der Kostenentwicklung an.
 
 IV. Gebührenerhebung
 § 15
@@ -441,6 +441,8 @@ Der Staatsschreiber: Viktor Baumeler
 
 * K 1993 2211 und G 1993 394
 1 GR 1993 403
+1a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch
+«Kantonsrat» ersetzt.
 2 SR 281.1
 3 SR 311.0
 3a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
