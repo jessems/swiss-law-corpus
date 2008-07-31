@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’archivage
 152.11
 
 (Ordonnance sur l’archivage, OLAr)
-du 8 septembre 1999 (Etat le 1er janvier 2008)
+du 8 septembre 1999 (Etat le 1er août 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 26 juin 1998 sur l’archivage (loi, LAr)1,
@@ -170,12 +170,12 @@ Archivage autonome
 
 institutions fédérales similaires mentionnés à l’annexe 2, archivent eux-mêmes leurs
 documents.
-2 Les autres personnes de droit public ou de droit privé, visées à l’art. 1, al. 1, let. h,
+2 Les autres personnes de droit public ou de droit privé visées à l’art. 1, al. 1, let. h,
 
 de la loi et à l’art. 2, al. 3, de la présente ordonnance, pour autant qu’elles effectuent
-des tâches d’exécution que la Confédération leur a déléguées, le Tribunal pénal fédéral et les commissions fédérales de recours et d’arbitrage visées à l’art. 1, al. 1, let. d,
-de la loi et mentionnées à l’annexe 1, indiquent aux Archives fédérales s’ils veulent
-archiver eux-mêmes leurs documents.3
+des tâches d’exécution que la Confédération leur a déléguées, le Tribunal pénal
+fédéral, le Tribunal administratif fédéral et les commissions fédérales de recours ou
+d’arbitrage visées à l’art. 1, al. 1, let. d, de la loi et mentionnées à l’annexe 1, indiquent aux Archives fédérales s’ils veulent archiver eux-mêmes leurs documents.3
 3 Les Archives fédérales leur accordent l’archivage autonome au sens de l’al. 2 si les
 
 conditions requises à l’art. 8, al. 1 sont réunies.
@@ -185,9 +185,8 @@ sont tenus de les proposer aux Archives fédérales. Ces dernières peuvent leur
 
 3
 
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
-de travail du personnel du Tribunal pénal fédéral et du Tribunal administratif fédéral, en
-vigueur depuis le 1er nov. 2003 (RS 172.220.117).
+Nouvelle teneur selon le ch. IV 2 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2007 4477, 2008 3452).
 
 3
 
@@ -316,13 +315,6 @@ d’une affaire.
 documents versés ultérieurement au dossier ou à l’affaire qui ne contiennent pas
 d’informations essentielles relatives à son déroulement ne sont pas pris en compte
 dans le calcul du délai de protection.
-
-5
-
-152.11
-
-Droits fondamentaux
-
 3 L’autorité
 
 compétente peut autoriser la consultation de dossiers ou d’affaires
@@ -332,7 +324,12 @@ a.
 si l’essentiel de la recherche porte sur des documents dont la date se situe en
 dehors du délai de protection; ou
 
+5
+
+152.11
 b.
+
+Droits fondamentaux
 
 si la critique contextuelle des sources requiert la consultation de l’ensemble
 des documents.
@@ -379,16 +376,12 @@ al. 1, de la loi sont mentionnés à l’annexe 3. Le département peut modifier
 et peut être librement consultée. L’annexe mise à jour est publiée chaque année dans
 le Recueil officiel.
 
-6
-
-152.11
-
-O sur l'archivage
-
 Section 3
-Art. 15
 
 Requête adressée aux autorités
+
+Art. 15
+
 Demandes de consultation; généralités
 (art. 9, 11, 12 et 13 LAr)
 
@@ -400,6 +393,12 @@ par écrit.
 
 doivent prouver, le cas échéant, que les documents avaient été accessibles au public,
 pour autant que l’accès public ne soit pas réglé par une loi.
+6
+
+152.11
+
+O sur l'archivage
+
 Art. 16
 
 Demandes de consultation des documents soumis au délai
@@ -417,9 +416,10 @@ b.
 
 que la personne concernée est décédée depuis au moins trois ans.
 
-2 Si la recherche ne porte pas expressément sur des personnes, il suffit que la de-
+2 Si
 
-mande soit assortie d’une déclaration écrite appropriée.
+la recherche ne porte pas expressément sur des personnes, il suffit que la
+demande soit assortie d’une déclaration écrite appropriée.
 
 Section 4
 
@@ -444,13 +444,6 @@ nouvel intérêt public ou privé prépondérant, digne de protection, ne s’y 
 
 longé prévu à l’art. 11, al. 1 et 2, de la loi si les conditions prévues à l’art. 16, al. 1
 sont remplies.
-
-7
-
-152.11
-
-Droits fondamentaux
-
 3 L’autorité compétente peut, à la demande des Archives fédérales, autoriser la con-
 
 sultation des documents pendant le délai de protection:
@@ -460,7 +453,8 @@ si aucune disposition légale n’en dispose autrement; et
 
 b.
 
-si aucun intérêt public ou privé prépondérant, digne de protection, ne s’y oppose; ou
+si aucun intérêt public ou privé prépondérant, digne de protection, ne s’y
+oppose; ou
 
 c.
 
@@ -470,7 +464,12 @@ l’art. 11, al. 3, de la loi.
 4 Aucun intérêt privé prépondérant ne peut être invoqué pour protéger les activités
 publiques des personnes appartenant à l’histoire contemporaine.
 
+7
+
+152.11
 Art. 19
+
+Droits fondamentaux
 
 Charges et conditions
 (art. 13, al. 2 et 3, LAr)
@@ -516,12 +515,6 @@ Contestation
 
 inexactes se trouvent dans des documents archivés, elle peut en faire mentionner le
 caractère inexact, mais ne peut en exiger la rectification.
-8
-
-152.11
-
-O sur l'archivage
-
 2 La contestation est déposée par écrit auprès du service où la consultation a eu lieu.
 Elle indiquera explicitement qu’il s’agit d’une contestation et elle mentionnera le
 lieu, la date et la signature de la personne concernée.
@@ -536,6 +529,12 @@ de communiquer des renseignements
 1 Avant qu’une décision négative ou partiellement positive ne soit rendue, le requé-
 
 rant sera entendu. A sa demande, une décision sujette à recours sera rendue.
+8
+
+152.11
+
+O sur l'archivage
+
 2 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
 administrative4. La procédure de l’art. 15, al. 1, de la loi est réservée.
@@ -583,24 +582,25 @@ si les droits d’utilisation des autres utilisateurs ne s’en trouvent pas res
 droits d’utilisation sont concédés à une institution ou à une personne à but non
 lucratif.
 4 L’autorisation peut être assortie de charges et de conditions.
-
-4
-
-RS 172.021
-
-9
-
-152.11
-
-Droits fondamentaux
-
 5 L’approbation des Archives fédérales est nécessaire pour l’utilisation à des fins
 
 commerciales des archives des services qui archivent eux-mêmes leurs documents.
 6 La procédure est régie par les dispositions de la loi fédérale du 20 décembre 1968
 
 sur la procédure administrative5.
+
+4
+5
+
+RS 172.021
+RS 172.021
+
+9
+
+152.11
 Art. 25
+
+Droits fondamentaux
 
 Exception à l’inaliénabilité des archives
 (art. 20 LAr)
@@ -627,17 +627,21 @@ Modifications du droit en vigueur
 1. L’ordonnance du 10 décembre 1990 sur la classification et le traitement
 d’informations de l’administration civile8 est modifiée comme suit:
 Art. 20
-...
+…
 2. L’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
 données9 est modifiée comme suit:
 Art. 27
-...
+…
 3. L’ordonnance du 1er mai 1990 concernant la protection des informations
 militaires10 est modifiée comme suit:
 Art. 15
-...
+…
+Art. 28
 
-5
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er octobre 1999.
+
 6
 7
 8
@@ -646,29 +650,15 @@ Art. 15
 
 10
 
-RS 172.021
 [RO 1966 942, 1973 1591]
 RS 235.11
 [RO 1991 44, 1999 2424 art. 27 ch. 1. RO 2007 3401 art. 22 al. 1 let. a].
 RS 235.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1990 887, 1999 2424 art. 27 ch. 3. RO 2007 3401 art. 22 al. 1 let. b].]
 
-152.11
-
 O sur l'archivage
 
-Art. 28
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 1999.
-
-11
-
 152.11
-
-Droits fondamentaux
-
 Annexe 111
 (art. 2, al. 1)
 
@@ -719,10 +709,9 @@ de la communication
 –
 
 11
-12
-13
 
 12
+13
 
 Bureau d’enquête sur les accidents d’aviation
 
@@ -737,20 +726,22 @@ Service chargé de la surveillance de la correspondance par poste et télécommu
 –
 
 Commission fédérale sur les accidents d’avion
-
-–
-
-Commission fédérale de la communication
-
 Nouvelle teneur selon le ch. I de l’O du DFI du 31 oct. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4525).
+1er janv. 2004 (RO 2003 4525). Mise à jour selon le ch. IV 2 de l’O du 22 août 2007
+relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008
+(RO 2007 4477, 2008 3452).
 RS 172.010.1
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-O sur l'archivage
+11
 
 152.11
+–
+
+Droits fondamentaux
+
+Commission fédérale de la communication
 
 c. Formations de l’armée
 –
@@ -770,158 +761,14 @@ Corps de troupe
 Unités de troupe
 
 d. Représentations diplomatiques et consulaires suisses
-e. Commissions fédérales de recours et d’arbitrage
-Chancellerie fédérale
-–
+e. Commissions fédérales de recours ou d’arbitrage
 
-Commission fédérale de la protection des données et de la transparence14
-
-Département fédéral des affaires étrangères
-–
-
-Commission de recours concernant les demandes d’indemnisation envers
-l’étranger
-
-Département fédéral de l’intérieur
-–
-
-Commission de recours EPF
-
-–
-
-Commission de recours en matière d’encouragement de la recherche
-
-–
-
-Commission de recours concernant la Fondation Pro Helvetia
-
-–
-
-Commission de recours en matière d’assurance-vieillesse, survivants et invalidité pour les personnes résidant à l’étranger
-
-–
-
-Commission de recours en matière de prévoyance professionnelle vieillesse,
-survivants et invalidité
-
-–
-
-Commission fédérale de recours en matière de prestation collectives de
-l’assurance-vieillesse et invalidité
-
-–
-
-Commission de recours en matière de liste des spécialités de l’assurancemaladie
-
-–
-
-Commission de recours en matière d’assurance-accidents
-
-–
-
-Commission fédérale de recours en matière de produits thérapeutiques
-(CORE PT)
-
-–
-
-Commission fédérale de recours en matière de formation et de perfectionnement médical (CORE EPM)
-
-Département fédéral de justice et police
-
-14
-
-–
-
-Commission de recours en matière de propriété intellectuelle
-
-–
-
-Commission de recours en matière de surveillance des assurances privées
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-13
-
-152.11
-
-Droits fondamentaux
-
-–
-
-Commission suisse de recours en matière d’asile15
+12
 
 –
 
 Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits
 voisins
-
-–
-
-Commission fédérale de recours en matière de maisons de jeu
-
-–
-
-Commission fédérale de recours en matière d’intermédiaires en vue de
-l’adoption
-
-Département fédéral de la défense, de la protection de la population et des sports
-–
-
-Commission de recours DDPS
-
-–
-
-Commission de recours en matière de protection civile
-
-Département fédéral des finances
-–
-
-Commission de recours en matière de personnel fédéral
-
-–
-
-Commission de recours en matière de contributions
-
-–
-
-Commission de recours en matière de douanes
-
-–
-
-Commission de recours en matière d’alcool
-
-–
-
-Commission de recours en matière de marchés publics
-
-–
-
-Commission fédérale de recours en matière de produits de construction
-
-–
-
-Commission de recours en matière de responsabilité de l’Etat
-
-Département fédéral de l’économie
-–
-
-Commission de recours DFE
-
-–
-
-Commission de recours pour les questions de concurrence
-
-Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication
-
-15
-
-14
-
-–
-
-Commission de recours DETEC
 
 –
 
@@ -932,14 +779,11 @@ Commission d’arbitrage dans le domaine des chemins de fer
 Autorité indépendante d’examen des plaintes en matière de radio-télévision
 (AIEP)
 
-L’art. 21 de l’O du 11 août 1999 concernant la Commission suisse de recours en matière
-d’asile est réservé [RO 1999 2413].
-
 152.11
 
 O sur l'archivage
 
-Annexe 216
+Annexe 214
 (art. 2, al. 2)
 
 Liste des établissements fédéraux autonomes et des institutions
@@ -989,7 +833,7 @@ Swissmedic, Institut suisse des produits thérapeutiques
 b. Sont soumis à l’obligation de proposer leurs documents aux Archives
 fédérales:
 
-16
+14
 
 –
 
@@ -1002,13 +846,13 @@ la Caisse fédérale de pensions PUBLICA
 Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2003 2).
 
-15
+13
 
 152.11
 
 Droits fondamentaux
 
-Annexe 317
+Annexe 315
 (art. 14, al. 5)
 
 Liste des archives soumises à un délai de protection prolongé
@@ -1075,20 +919,20 @@ ab 1995
 Hauptgruppe 7
 (Aufsichtseingaben)
 
-17
-18
-19
-
+15
 16
+17
+
+14
 
 Remarques
 
 Délai de protection illimité;
 ne vaut que pour les listes de
-signatures18.
+signatures16.
 Délai de protection illimité;
 ne vaut que pour les listes de
-signatures19.
+signatures17.
 
 50 ans; cohérence assurée par
 rapport aux dispositions relatives à l’accès aux documents
@@ -1116,7 +960,7 @@ Remarques
 
 E 1050.8 (–)
 
-Militärkommissionen der Eidg. Räte20:
+Militärkommissionen der Eidg. Räte18:
 Zentrale Ablage 1946–1991
 
 50 ans; vaut pour autant que les
@@ -1188,15 +1032,15 @@ E 2001 (E)-01
 
 E 2001 (E)-01
 
-20
+18
 
-Sous réserve de l’art. 7, al. 1, de l’ordonnance du 3 octobre 2003 sur l’administration du
-Parlement (RS 171.115), qui prévoit que les procès-verbaux des commissions relatifs à
-des actes législatifs sont disponibles après le vote final et, s’il y a lieu, après l’expiration
-du délai référendaire ou après la votation populaire, à des fins scientifiques ou à des fins
+Sous réserve de l’art. 7, al. 1, de l’O du 3 oct. 2003 sur l’administration du Parlement
+(RS 171.115), qui prévoit que les procès-verbaux des commissions relatifs à des actes
+législatifs sont disponibles après le vote final et, s’il y a lieu, après l’expiration du délai
+référendaire ou après la votation populaire, à des fins scientifiques ou à des fins
 d’application du droit.
 
-17
+15
 
 152.11
 
@@ -1292,7 +1136,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-18
+16
 
 152.11
 
@@ -1404,7 +1248,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-19
+17
 
 152.11
 
@@ -1515,7 +1359,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-20
+18
 
 152.11
 
@@ -1628,7 +1472,7 @@ service.
 et constructions encore en
 service.
 
-21
+19
 
 152.11
 
@@ -1726,7 +1570,7 @@ E 4320–06 (C)
 E 4320–07 (C)
 E 4321 (A)
 
-22
+20
 
 50 ans; vaut pour le versement
 2002/56
@@ -1853,7 +1697,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-23
+21
 
 152.11
 
@@ -1962,7 +1806,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-24
+22
 
 152.11
 
@@ -2064,16 +1908,17 @@ tels, conformément à l’art. 15,
 al. 2, de l’ordonnance du
 1er mai 1990 concernant la
 protection des informations
-militaires21.
+militaires19.
 50 ans; seulement la position
 446.12
 
-21
+19
 
-[RO 1990 887, 1999 2424 art. 27 ch. 3. RO 2007 3401 art. 22 al. 1 let. b]. Voir actuellement l'O du 4 juillet 2007 concernant la protection des informations de la Confédération
-(RS 510.411).
+[RO 1990 887, 1999 2424 art. 27 ch. 3. RO 2007 3401 art. 22 al. 1 let. b].
+Voir actuellement l’O du 4 juillet 2007 concernant la protection des informations de la
+Confédération (RS 510.411).
 
-25
+23
 
 152.11
 
@@ -2180,7 +2025,7 @@ al. 2, de l’ordonnance du
 protection des informations
 militaires.
 
-26
+24
 
 152.11
 
@@ -2292,7 +2137,7 @@ du Conseil fédéral du
 50 ans; vaut pour le versement
 2005/258
 
-27
+25
 
 152.11
 
@@ -2365,7 +2210,7 @@ E 7001 (C)
 Generalsekretariat des EVD:
 Zentrale Ablage
 
-28
+26
 
 Référence: 151.7 en 1975/52
 Jusqu’à l’abrogation de l’arrêté
@@ -2518,7 +2363,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-29
+27
 
 152.11
 
@@ -2630,7 +2475,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-30
+28
 
 152.11
 
@@ -2742,7 +2587,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-31
+29
 
 152.11
 
@@ -2852,7 +2697,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-32
+30
 
 152.11
 
@@ -2950,7 +2795,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-33
+31
 
 152.11
 
@@ -3045,7 +2890,7 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 
-34
+32
 
 152.11
 
@@ -3146,10 +2991,10 @@ volumes 1 à 6 du versement
 85 ans; seulement le versement
 2000/172.
 
-35
+33
 
 152.11
 
-36
+34
 
 Droits fondamentaux
