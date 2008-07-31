@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.751"
 title: "Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen Übertritt an die Mittelschulen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/623/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/138"
 format: "pdf"
 ---
@@ -130,16 +130,17 @@ bewertet. Die Prüfungsnote im Fach Französisch ist der auf eine Viertelsnote g
 
 § 4b 1)
 1
-Beträgt die Abschlussnote mindestens 4.4, so berechtigt dies zum Über- Übertrittstritt in die Diplommittelschule, die Wirtschaftsdiplomschule und die berechtigung
-Berufsmaturitätsschule, beträgt sie mindestens 4.7, so berechtigt dies zum
-Übertritt in die kantonale Maturitätsschule.
+Beträgt die Abschlussnote mindestens 4,4, so berechtigt dies zum Über- Übertrittstritt in die Handelsmittelschule, Fachmittelschule, Informatikmittelschule berechtigung
+oder Berufsmittelschule, beträgt sie mindestens 4,7, so berechtigt dies
+zum Übertritt ins Gymnasium. 2)
 2
 Diese Notendurchschnitte berechtigen zum einmaligen Übertritt an eine
 entsprechende Schule auf Beginn eines der beiden auf die Abschlussprüfung folgenden Schuljahre.
 3
-Tritt jemand im Laufe des Schuljahres aus der 1. Klasse der Maturitätsschule aus, so berechtigt seine Abschlussnote zum Übertritt an die
-Diplommittelschule, die Wirtschaftsdiplomschule oder die Berufsmaturitätsschule auf Beginn des nächstfolgenden Schuljahres.
-§ 5 2)
+Tritt jemand im Laufe des Schuljahres aus dem Gymnasium aus, so
+berechtigt seine Abschlussnote zum Übertritt in die Handelsmittelschule,
+Fachmittelschule, Informatikmittelschule oder Berufsmittelschule. 3)
+§ 5 4)
 Die Schüler erhalten beim Austritt aus der 4. Klasse neben dem Semester- Zeugnisse
 auch ein Abschlusszeugnis, das alle Erfahrungs- und Prüfungsnoten sowie
 die Abschlussnote enthält.
@@ -150,20 +151,20 @@ Prüfungsgehören folgende Mitglieder an:
 kommission
 – ein Mitglied des Erziehungsrates als Präsident,
 – ein Kadermitglied des Departements Bildung, Kultur und Sport (ohne
-Stimmrecht), 3)
-– drei Mittelschullehrer,
-– drei Bezirkslehrer,
+Stimmrecht), 1)
+
 1) Eingefügt durch Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
 
 (AGS 1998 S. 185).
-2) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
-
+gemäss Ziff. II./1. der Verordnung über die Mittelschulen
+(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
+(AGS 2008 S. 100).
+3) Fassung gemäss Ziff. II./1. der Verordnung über die Mittelschulen
+(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
+(AGS 2008 S. 100).
+4) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
 (AGS 1999 S. 127).
-gemäss Ziffer 17 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 758).
-
-3) Fassung
+2) Fassung
 
 3
 
@@ -174,10 +175,14 @@ V Bezirksschulabschlussprüfung (V BAP)
 –
 –
 –
+–
+–
 
+drei Mittelschullehrer,
+drei Bezirkslehrer,
 zwei Lehrer aus Berufs- oder Berufsmittelschulen,
 ein Vertreter der Bezirksschulräte,
-ein Vertreter der Bezirksschulinspektoren. 1)
+ein Vertreter der Bezirksschulinspektoren. 2)
 2
 Die Vertreter der Mittelschulen und der Bezirksschulen sind mit
 Rücksicht auf die schriftlichen und mündlichen Prüfungsfächer zu
@@ -193,7 +198,7 @@ Berufsmittelschulen
 hat
 die
 Kantonale
-Berufsmaturitätskommission das Vorschlagsrecht. 2)
+Berufsmaturitätskommission das Vorschlagsrecht. 3)
 
 Aufgaben der
 Kommission
@@ -208,7 +213,7 @@ sich ergebenden Probleme der Koordinierung.
 § 8
 Die Kommission ist mit der Gestaltung und der praktischen Durchführung
 der Abschlussprüfung betraut. Sie trifft alle hierzu erforderlichen
-Massnahmen und hat insbesondere folgende Aufgaben und Befugnisse: 3)
+Massnahmen und hat insbesondere folgende Aufgaben und Befugnisse: 4)
 a) Sie beauftragt aus Fachlehrern beider Schulstufen zu bildende Fachausschüsse, für die Fächer mit schriftlicher Prüfung auf der Grundlage des Unterrichtes der 4. Klasse Prüfungsaufgaben auszuarbeiten
 und zur Auswahl vorzuschlagen.
 b) Sie bestimmt endgültig die Prüfungsaufgaben für die schriftlichen
@@ -217,16 +222,16 @@ durchschnittliche Leistungsvermögen der Schüler gebührend
 berücksichtigen. Die Anforderungen sollen sich in einem Bereich
 elementarer Kenntnisse und Fertigkeiten bewegen, die einer weiteren
 Ausbildung als verlässliche Grundlage dienen können.
-c) Sie stellt das generelle Prüfungsprogramm auf und regelt im einzelnen das Verfahren für die schriftlichen und mündlichen Prüfungen.
+1) Fassung
 
-1) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
-
+gemäss Ziff. 17 der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
+2005 S. 758).
+2) Fassung gemäss Verordnung vom 23. Juni 1999, in Kraft seit 1. August 1999
 (AGS 1999 S. 127).
-2) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
-
+3) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
 November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 736).
-3) Fassung gemäss Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
-
+4) Fassung gemäss Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
 (AGS 1998 S. 185).
 
 4
@@ -235,9 +240,10 @@ V Bezirksschulabschlussprüfung (V BAP)
 
 421.751
 
-d)
+c)
 
-Sie legt die Richtlinien fest für die Korrektur und Zensur der
+Sie stellt das generelle Prüfungsprogramm auf und regelt im einzelnen das Verfahren für die schriftlichen und mündlichen Prüfungen.
+d) Sie legt die Richtlinien fest für die Korrektur und Zensur der
 schriftlichen Prüfungsarbeiten.
 e) 1) Sie bereinigt mit den Schulleitungen die ihr von den Examinatoren
 und Experten vorgeschlagenen Prüfungsnoten und stellt dem
@@ -263,24 +269,21 @@ an: 5)
 – ein Mitglied der kantonalen Prüfungskommission.
 3
 Der Prüfungsausschuss der Bezirksschule führt die Prüfung nach den
-Weisungen der kantonalen Prüfungskommission durch. Ihm gehören an: 6)
-– ein Mitglied der Schulleitung als Vorsitzender,
+Weisungen der kantonalen Prüfungskommission durch. Ihm gehören an: 1)
 
 1) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
 
 November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 736).
-gemäss Ziffer 17 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 17 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 758).
 3) Aufgehoben durch Verordnung vom 16. Juni 1980, in Kraft seit 1. Januar 1981
 (AGS Bd. 10 S. 153).
-4) Fassung gemäss Ziffer 17 der Verordnung 2 über die Umsetzung der
+4) Fassung gemäss Ziff. 17 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 758).
 5) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
 November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 736).
-6) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 737).
 2) Fassung
 
 5
@@ -290,19 +293,30 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 737).
 V Bezirksschulabschlussprüfung (V BAP)
 
 –
+–
 
+ein Mitglied der Schulleitung als Vorsitzender,
 die Examinatorinnen und Examinatoren und die von der Schulleitung
 bestellten Expertinnen und Experten,
 – allenfalls Mitglieder der Schulpflege, die an der Prüfung als Aufsicht
 mitwirken.
 4
 Die Inspektoren folgen den mündlichen Prüfungen und teilen ihre
-Wahrnehmungen, Anregungen und Anträge der kantonalen Prüfungskommission in einem schriftlichen Bericht mit. 1)
+Wahrnehmungen, Anregungen und Anträge der kantonalen Prüfungskommission in einem schriftlichen Bericht mit. 2)
 5
 Die Resultate der Abschlussprüfung sind regelmässig vom Statistischen
 Amt in Zusammenarbeit mit dem Departement Bildung, Kultur und Sport
-fachweise auszuwerten. 2)
-§ 10 3)
+fachweise auszuwerten. 3)
+
+Schriftliche
+Prüfungen
+
+Korrektur und
+Zensur der
+Prüfungsarbeiten
+
+§ 10 4)
+1
 Vor Beginn der Prüfung reicht die Schulleitung der kantonalen
 Prüfungskommission einen Prüfungsplan seiner Schule ein. Der
 Prüfungsplan enthält das nach den Weisungen der kantonalen
@@ -317,18 +331,6 @@ Die Schulleitung weist jeder Klasse (oder Gruppe) eine Aufsicht zu.
 Die von der kantonalen Prüfungskommission bestimmten Aufgaben
 werden der Prüfungsaufsicht von der Schulleitung unmittelbar vor der
 jeweiligen Fachprüfung ausgehändigt.
-
-Schriftliche
-Prüfungen
-
-1
-
-Korrektur und
-Zensur der
-Prüfungsarbeiten
-
-1
-
 § 11
 Innerhalb einer Woche nach Beginn der schriftlichen Prüfung sehen die
 entsprechenden Fachlehrer in der kantonalen Prüfungskommission und
@@ -336,18 +338,21 @@ die Fachausschüsse die Prüfungsarbeiten ihres Faches ein und vereinbaren
 in einer Konferenz die Richtlinien für die Korrektur und die Notengebung.
 2
 Die Richtlinien werden schriftlich festgelegt und den Schulleitungen
-zuhanden der Lehrpersonen als verbindliche Wegleitung zugestellt. 4)
-1) Fassung gemäss Verordnung vom 16. Juni 1980, in Kraft seit 1. Januar 1981
+zuhanden der Lehrpersonen als verbindliche Wegleitung zugestellt. 1)
+1
+
+1) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
+
+November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 737).
+2) Fassung gemäss Verordnung vom 16. Juni 1980, in Kraft seit 1. Januar 1981
 
 (AGS Bd. 10 S. 153).
-gemäss Ziffer 17 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 17 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 758).
-3) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
-November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 737).
 4) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
 November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 737).
-2) Fassung
+3) Fassung
 
 6
 
@@ -357,7 +362,7 @@ V Bezirksschulabschlussprüfung (V BAP)
 
 3
 Die Prüfungsarbeiten werden von zwei Fachlehrern korrigiert und
-bewertet. 1)
+bewertet. 2)
 4
 In Fällen, da die Fachlehrer sich in der Notengebung nicht finden können, setzt ein fachlich zuständiges Mitglied der kantonalen Prüfungskommission die Note fest.
 
@@ -365,13 +370,13 @@ In Fällen, da die Fachlehrer sich in der Notengebung nicht finden können, setz
 1
 In der mündlichen Französischprüfung wird der Schüler von seinem Mündliche
 Prüfung
-Fachlehrer geprüft. 2)
+Fachlehrer geprüft. 3)
 2
 Die Prüfungsweisen sollen ermöglichen, anhand von einfachen Sachverhalten die geistige Reife des Schülers nach seiner Fähigkeit, anzuschauen, zu überlegen, zu folgern, Zusammenhänge wahrzunehmen, zu
 beurteilen. Ein wesentliches Kriterium für die Beurteilung soll aber auch
 sein, wieweit sich der Schüler sachbezogen und sprachlich richtig auszudrücken vermag.
 3
-... 3)
+... 4)
 4
 Jeder Prüfung soll ein fachlich kompetenter Experte beiwohnen. Dieser
 ist mitverantwortlich für den ordnungsgemässen Verlauf der Prüfung und
@@ -380,21 +385,24 @@ für die Notengebung.
 Im Anschluss an die Prüfungen stellt der Prüfungsausschuss der Bezirks- Abschlussschule in einer Konferenz die Ergebnisse der schriftlichen und mündli- prüfungskonferenz der
 chen Prüfungen fest und leitet sie, gegebenenfalls mit Bemerkungen und Bezirksschule
 Anträgen, an die kantonale Prüfungskommission weiter.
-§ 13a 4)
+§ 13a 5)
 Der Erziehungsrat entscheidet über das Bestehen der Abschlussprüfung Zuständigkeit
 und die Erlangung der Übertrittsberechtigung auf Antrag der kantonalen
 Prüfungskommission.
 
-1) Fassung gemäss Verordnung vom 16. Juni 1980, in Kraft seit 1. Januar 1981
+1) Fassung gemäss § 30 Abs. 2 der Verordnung zur geleiteten Schule vom 23.
+
+November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 737).
+2) Fassung gemäss Verordnung vom 16. Juni 1980, in Kraft seit 1. Januar 1981
 
 (AGS Bd. 10 S. 153).
-2) Fassung gemäss Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
+3) Fassung gemäss Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
 
 (AGS 1998 S. 185).
-3) Aufgehoben durch Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
+4) Aufgehoben durch Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
 
 (AGS 1998 S. 185).
-4) Fassung gemäss Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
+5) Fassung gemäss Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
 
 (AGS 1998 S. 185).
 
@@ -423,7 +431,7 @@ Das Departement Bildung, Kultur und Sport ist mit dem Vollzug beauftragt. 2)
 1) Eingefügt durch Verordnung vom 10. Juni 1998, in Kraft seit 1. August 1998
 
 (AGS 1998 S. 185).
-gemäss Ziffer 17 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 17 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 759).
 
