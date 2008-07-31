@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114515/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/114521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -109,10 +109,11 @@ assumer des responsabilités sociales et à s'engager pour la sauvegarde de l'en
 des bases naturelles de la vie humaine.
 
 4 Elle complète ses filières d'études par des cours de formation continue [Teneur du 8. 9. 2004] .
-5 Elle conduit des travaux de recherche appliquée et de développement. Elle assure ainsi le lien entre les
+5 Elle peut proposer des cours de préparation à ses filières d’études. [Teneur du 27. 3. 2007]
+6 Elle conduit des travaux de recherche appliquée et de développement. Elle assure ainsi le lien entre les
 
-milieux scientifiques et la pratique et intègre les résultats à l'enseignement.
-6 Elle fournit des prestations de services à des tiers.
+milieux scientifiques et la pratique et intègre les résultats à l'enseignement. [Anciens alinéas 5 et 6]
+7 Elle fournit des prestations de services à des tiers. [Anciens alinéas 5 et 6]
 
 Art. 5
 Collaboration
@@ -161,8 +162,8 @@ Evaluation et développement de la qualité
 Haute école spécialisée bernoise.
 Art. 8
 Rapports avec le public
-La Haute école spécialisée bernoise informe régulièrement le public de ses activités.
 
+La Haute école spécialisée bernoise informe régulièrement le public de ses activités.
 Art. 9
 Statuts, charte, règlements
 1 La Haute école spécialisée bernoise se dote de statuts et d'une charte.
@@ -241,7 +242,6 @@ femme en adoptant des mesures appropriées, notamment en s'efforçant d'assurer 
 
 Art. 15
 Langues d'enseignement
-
 1 L'enseignement est dispensé en allemand ou en français.
 2 Des cours peuvent également être donnés dans d'autres langues.
 3 Les statuts peuvent contenir d'autres dispositions concernant les langues d'enseignement.
@@ -298,10 +298,10 @@ Qualifications
 
 et posséder les aptitudes didactiques et méthodologiques requises. L'enseignement spécialisé requiert en
 outre une expérience professionnelle de plusieurs années.
+
 2 Lorsqu'un enseignant ou une enseignante manque d'aptitudes didactiques et méthodologiques, il ou elle
 
 est astreinte à suivre une formation continue [Teneur du 8. 9. 2004] correspondante.
-
 3 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
 
 Art. 21
@@ -371,7 +371,6 @@ ont réussi un examen d'admission correspondant aux exigences de la maturité pr
 2 Des conditions supplémentaires peuvent être imposées pour l'admission dans des filières exigeant des
 
 aptitudes ou une expérience professionnelle spécifiques.
-
 3 Les étudiants et les étudiantes issus de formations du degré tertiaire ne faisant pas partie des hautes
 
 écoles peuvent être admis, leur formation préalable étant dûment prise en compte.
@@ -447,7 +446,6 @@ c
 d'autres unités administratives.
 
 Art. 30
-
 Organes
 1 Les organes de la Haute école spécialisée bernoise sont
 
@@ -716,6 +714,7 @@ spécialisée bernoise.
 
 4.5 Institutions de formation rattachées
 Art. 43
+
 1 Les institutions de formation qui ne sont ni gérées par le canton, ni financées selon la présente loi et qui
 
 accomplissent les tâches d'une haute école spécialisée peuvent être rattachées à la Haute école
@@ -770,8 +769,8 @@ Gestion des postes
 Dans le cadre des moyens mis à sa disposition, la Haute école spécialisée bernoise gère les postes de
 ses collaborateurs et collaboratrices selon un système qui lui est propre.
 Art. 51
-Accords sur la participation au financement des hautes écoles
 
+Accords sur la participation au financement des hautes écoles
 Le Conseil-exécutif conclut avec d'autres cantons des accords sur la participation au financement des
 hautes écoles.
 Art. 52
@@ -788,12 +787,18 @@ filière d'études choisie s'acquittent d'une taxe de 2000 à 4000 francs par se
 9. 2004] qu'elle organise. En règle générale, la taxe doit couvrir les coûts et s'aligner sur les tarifs du
 
 marché.
-4 Elle prélève des taxes pour les prestations de services de droit public qu'elle fournit. En règle générale,
+4 Elle prélève des taxes pour les cours de préparation. Ceux-ci couvrent au plus 50 pour cent des coûts
+
+totaux. [Teneur du 27. 3. 2007]
+5 Elle prélève des taxes pour les prestations de services de droit public qu'elle fournit. En règle générale,
 
 les émoluments [Teneur du 8. 9. 2004] doivent couvrir les coûts et s'aligner sur les tarifs du marché.
-5 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance. Il peut déléguer à la Direction
+[Anciens alinéas 4 et 5]
+6 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance. Il peut déléguer à la Direction
 
 de l'instruction publique la compétence d'approuver les tarifs des prestations de service de droit public.
+[Anciens alinéas 4 et 5]
+
 Art. 53 [Teneur du 8. 9. 2004]
 Taxes pour les institutions sociales et culturelles
 1 La Haute école spécialisée bernoise peut prélever une taxe annuelle auprès de ses membres pour
@@ -838,10 +843,10 @@ intégrante de son patrimoine.
 
 Haute école spécialisée bernoise. [Teneur du 8. 9. 2004]
 6. Autorités cantonales
+
 Art. 56
 Grand Conseil
 Le Grand Conseil
-
 a
 
 arrête la création et la suppression de départements;
@@ -923,12 +928,12 @@ contre les autres décisions rendues en vertu de la présente loi.
 
 émanant de la commission de recours. La Direction de l'instruction publique statue en dernier ressort, pour
 autant que le recours de droit administratif ne soit pas recevable en vertu de la loi sur la procédure et la
+
 juridiction administratives.
 4 Le grief d'inopportunité n'est pas recevable dans les recours formés contre des résultats d'examen.
 5 Le Conseil-exécutif édicte les dispositions concernant l'organisation de la commission de recours et la
 
 désignation de ses membres.
-
 Art. 61
 Dispositions pénale
 Toute personne qui s'arroge un diplôme cantonal relevant de l'article 3 sans avoir réussi les examens
@@ -990,7 +995,6 @@ responsables actuels continuent de mettre à disposition leurs immeubles dans de
 inchangées, à des conditions inchangées et dans un état conforme aux besoins de l'exploitation.
 Art. 65
 Projet particulier de reprise
-
 Si aucun accord n'est trouvé pour la cantonalisation d'ici à fin 2006, le Conseil-exécutif soumet au Grand
 Conseil un projet particulier pour la reprise de la Haute école de gestion et de la Haute école de service
 social par le canton.
@@ -1040,11 +1044,11 @@ Les actes législatifs suivants sont abrogés :
 1. loi cantonale du 6 novembre 1996 sur les hautes écoles spécialisées (LCHES) (RSB 435.411),
 2. décret du 16 juin 1997 sur les principes régissant la rémunération des collaborateurs et des
 collaboratrices des hautes écoles spécialisées cantonales (DHES) (RSB 435.412).
+
 Art. 71
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, le 19 juin 2003
-
 Au nom du Grand Conseil,
 le président: Rychiger
 le vice-chancelier: Krähenbühl
@@ -1059,3 +1063,5 @@ ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); e
 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+27.3.2007 L
+ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
