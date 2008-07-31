@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.2"
 title: "Règlement d'études et d'examens de la Maîtrise universitaire en lettres et sciences humaines (Master of Arts)"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/62943/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/62945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11966"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'études et d'examens de la Maîtrise universitaire
 en lettres et sciences humaines (Master of Arts)
 
 Etat au
-1er septembre 2007
+1er août 2008
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
@@ -185,7 +185,7 @@ Durée des études
 nombre de crédits
 ECTS
 
-Art. 7 1La maîtrise universitaire comporte 90 ou 120 crédits et s’obtient en
+Art. 76) 1La maîtrise universitaire comporte 90 ou 120 crédits et s’obtient en
 satisfaisant aux exigences de la filière au sens de l’article 2, alinéa 1.
 2
 
@@ -196,7 +196,8 @@ pour de justes motifs, le décanat peut prolonger ce délai.
 3
 
 Le nombre de crédits prévu par les plans d’études des piliers peut être
-dépassé sur l’initiative de l’étudiant.
+dépassé sur l’initiative de l’étudiant. Le cas échéant, le nombre de crédits
+prévu pour l’obtention de la maîtrise universitaire sera augmenté d’autant.
 Etudes à temps
 partiel
 
@@ -207,7 +208,7 @@ disposition fait l’objet d’un contrat pédagogique.
 Organisation du
 cursus d'études
 
-Art. 96) 1La maîtrise universitaire comprend dans tous les cas un pilier
+Art. 97) 1La maîtrise universitaire comprend dans tous les cas un pilier
 principal de 60 crédits, dont un mémoire de maîtrise de 30 crédits. Le reste
 des crédits est réparti comme suit:
 1. Pour la maîtrise à 90 crédits, à choix:
@@ -219,16 +220,19 @@ suivants:
 a) un renforcement de 30 crédits dans le pilier principal;
 b) un pilier secondaire de 30 crédits;
 c) un bloc libre totalisant 30 crédits;
-d) un certificat complémentaire de 30 crédits (cf. art. 10, al. 3).
+d) un certificat complémentaire de 30 crédits (cf. art. 10, al. 4).
 2
 
 L’étudiant a la liberté de suivre son pilier secondaire hors de la faculté ou de
 l'université. Ce cursus d'études fait l'objet d'un contrat pédagogique entre
 l’étudiant et le décanat.
-
 6)
+7)
 
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007 et A du 19
+er
+mars 2008 (FO 2008 N° 24) avec effet au 1 août 2008
 
 3
 
@@ -237,7 +241,7 @@ Eléments
 constitutifs du
 cursus
 
-Art. 107) 1Le pilier principal comporte 60 ou 90 (pilier principal renforcé)
+Art. 108) 1Le pilier principal comporte 60 ou 90 (pilier principal renforcé)
 crédits. Le plan d’études du pilier principal, renforcé ou non, est prévu sur
 4 semestres ou moins et comprend la rédaction et la soutenance du mémoire
 de maîtrise.
@@ -306,8 +310,7 @@ notamment en déterminant:
 a) la valeur en crédits des enseignements et des modules;
 b) les modalités d'évaluation des connaissances et des compétences validées
 en crédits;
-
-7)
+8)
 
 4
 
@@ -350,50 +353,50 @@ CHAPITRE 3
 
 Modes d'évaluation, inscription aux évaluations, système de
 notation, acquisition des crédits ECTS, sessions d'examens
-Section 1: Modes d'évaluation, inscription aux évaluations, systèmes de
-notation et acquisition des crédits ECTS
+Section 1: Modes d'évaluation, systèmes de notation et acquisition des
+crédits ECTS9)
 Modes
 d'évaluation
 
-Art. 16 1Pour chacun des enseignements prévus par les plans d'études, les
-connaissances et les compétences font l'objet d'une évaluation. Plusieurs
-enseignements, regroupés en module, peuvent, ensemble, faire l'objet d'une
-seule évaluation. Les évaluations peuvent consister en:
-a) un examen oral ou écrit ;
-b) un test oral ou écrit;
-c) un contrôle continu;
-d) une présentation orale;
-e) un travail écrit.
+Art. 1610) 1Chaque enseignement fait l’objet d’une évaluation dont la forme
+est précisée dans les plans d’études. Il peut s’agir:
+a) d’un examen oral ou écrit, organisé par la faculté durant les sessions
+d’examens;
+b) d’une évaluation interne, organisée par le ou les responsables de
+l’enseignement concerné en cours de semestre, telle que des exercices,
+des tests oraux et/ou écrits (contrôle continu), une présentation orale ou un
+travail écrit.
 2
 
-Tout examen est sanctionné par une note conformément à l'article 18, alinéa
-1. Les autres modes d'évaluation peuvent être appréciés par la mention
-"réussi" ou "échec".
+Plusieurs enseignements, regroupés en module, peuvent, ensemble, faire
+l’objet d’une seule évaluation.
 3
+
+Tout examen est sanctionné par une note conformément à l’article 18, alinéa
+1. Les évaluations internes peuvent être appréciées par la mention "réussi" ou
+"échec".
+4
 
 Les évaluations sous forme d'examen, oral ou écrit, sont organisées par la
 faculté ("examens"). Les autres modes d'évaluation sont organisés dans le
-cadre d'un enseignement par le ou les responsables de l'enseignement
-concerné ("évaluations internes").
+9)
+10)
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
 
 5
 
 416.310.2
+cadre d'un enseignement par le ou les responsables de l'enseignement
+concerné ("évaluations internes").
 Inscription et
 présentation aux
 évaluations
-
-Art. 17 1L'étudiant ne peut se présenter à une évaluation qu’après s’y être
-préalablement inscrit.
-2
-
-A l’exception des examens écrits et oraux selon l’article 16, alinéa 1, lettre a,
-l'inscription à un enseignement vaut inscription à l’évaluation de cet
-enseignement.
-
 Notes
 
-Art. 188) 1L'échelle de notation va de 1 à 6, 6 étant la meilleure note et 1 la
+Art. 1711)
+Art. 1812) 1L'échelle de notation va de 1 à 6, 6 étant la meilleure note et 1 la
 plus mauvaise. Seule la fraction 0,5 est admise. Une note inférieure à 4 est
 insuffisante.
 2
@@ -418,7 +421,7 @@ d’examens et
 autres modes
 d’évaluations
 
-Art. 209) 1Les sessions d'examens ont lieu deux fois par année, au terme des
+Art. 2013) 1Les sessions d'examens ont lieu deux fois par année, au terme des
 semestres d’automne et de printemps. En outre, une session de rattrapage est
 organisée en septembre-octobre Les trois sessions sont organisées par la
 faculté.
@@ -433,13 +436,15 @@ En début d'année universitaire, le décanat annonce les dates des sessions
 d'examens, ainsi que les délais d'inscription.
 4
 
-Les autres modes d’évaluation sont organisés dans le cadre d’un
-enseignement par le ou les responsables de l’enseignement concerné, qui
-annoncent clairement la date d’évaluation au début du semestre.
+Les évaluations internes sont organisés dans le cadre d'un enseignement par
+le ou les responsables de l'enseignement concerné, qui annoncent clairement
+les modalités (dates, délais, etc.) de l’évaluation au début du semestre.
 Inscription aux
-examens
+examens et aux
+évaluations
+internes
 
-Art. 21 1Conformément à l’article 15, alinéa 2, l'étudiant peut s'inscrire à un
+Art. 2114) 1Conformément à l’article 15, alinéa 2, l'étudiant peut s'inscrire à un
 examen à la condition de s’être inscrit aux enseignements sur lesquels porte
 l’examen.
 2
@@ -448,30 +453,43 @@ L’étudiant doit se présenter pour sa première tentative à un examen lors d
 session prévue à la fin du semestre au cours duquel a (ont) eu lieu le(s)
 enseignement(s) concerné(s). Les dérogations pour justes motifs sont
 accordées par le décanat.
-Retrait de la
-session
-d'examens
+3
 
-Art. 22 1Une fois inscrit à l’examen, l'étudiant peut s'en retirer, moyennant un
-avis écrit qui doit parvenir au secrétariat de la faculté au plus tard 14 jours
-avant le premier jour de la session.
-2
+Pour les évaluations internes, l’inscription à l’enseignement vaut inscription au
+mode d’évaluation concerné.
 
-Cette disposition ne s’applique pas aux étudiants qui repoussent un examen
-selon l’article 21, alinéa 2, ou le répètent au sens de l’article 33.
-8)
-9)
+11)
+
+Abrogé par A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+13)
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007 et A du 19
+mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+14)
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+12)
 
 6
 
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-
 416.310.2
+Retrait à un
+examen
+
+Art. 2215) 1Une fois inscrit à l’examen, l'étudiant peut s'en retirer, moyennant
+un avis écrit qui doit parvenir au secrétariat de la faculté au plus tard 21 jours
+avant le premier jour de la session.
+1bis
+
+L’inscription est alors caduque pour cet examen ainsi que pour
+l’enseignement en question.
+2
+
+Cette disposition ne s’applique pas aux étudiants qui repoussent un examen
+selon l’article 21, alinéa 2, ou le répètent au sens de l’article 34.
 Retrait avant le
 premier examen
 
-Art. 2310) 1Passé le délai fixé à l'article 22, l'étudiant ne peut se retirer que
+Art. 2316) 1Passé le délai fixé à l'article 22, l'étudiant ne peut se retirer que
 pour justes motifs (par exemple maladie, accident, décès d'un proche)
 moyennant une requête écrite adressée sans délai au décanat, accompagnée
 des justificatifs nécessaires.
@@ -484,7 +502,7 @@ premier examen de l'étudiant concerné.
 Lorsque le retrait n'est pas admis, l'inscription est valable et l'étudiant
 concerné doit se présenter aux examens. A défaut, son retrait est considéré
 comme un échec.
-Retrait en cours de Art. 24
+Retrait en cours de Art. 2417)
 session
 
 1
@@ -492,7 +510,6 @@ session
 Lorsque l'étudiant se retire après avoir déjà passé un ou plusieurs
 examens, les notes obtenues pour chaque examen passé sont maintenues,
 quel que soit le résultat, que le retrait soit admis ou non.
-
 2
 
 Lorsque le retrait n'est pas admis ou que l'étudiant concerné ne se présente
@@ -501,21 +518,19 @@ pas, sans justes motifs, à un ou plusieurs examens, on considère qu’il a
 de se présenter aux examens ultérieurs de la session.
 3
 
-Lorsque l'absence ou le retrait sont admis, l'inscription est réputée caduque
-pour le ou les examens auxquels l'étudiant concerné ne s'est pas encore
-présenté.
+Abrogé
+
 4
 
 L'alinéa 1 de l'article 23 est applicable par analogie au retrait ou à l’absence
 en cours de session.
 Absence aux
-autres modes
-d’évaluation
+évaluations
+internes
 
-Art. 25 1L’étudiant qui ne peut se présenter à une évaluation organisée dans
-le cadre d’un enseignement au sens de l’article 20, alinéa 3, pour de justes
-motifs (par exemple, maladie, accident, décès d’un proche) adresse sans délai
-une demande de retrait au décanat, accompagnée des justificatifs
+Art. 2518) 1L'étudiant qui ne peut se présenter à une évaluation interne pour
+de justes motifs (par exemple, maladie, accident, décès d'un proche) adresse
+sans délai une demande de retrait au décanat, accompagnée des justificatifs
 nécessaires.
 2
 
@@ -528,16 +543,38 @@ motifs, ne se présente pas à une évaluation dûment annoncée, est réputé
 avoir échoué.
 Fraude
 
-Art. 26 1En cas de fraude à un examen, l'étudiant est réputé avoir échoué à
+Art. 2619) 1En cas de fraude à un examen, l'étudiant est réputé avoir échoué à
 tous les examens de la session auxquels il est inscrit, y compris les examens
 auxquels il s'est déjà présenté, quel que soit leur résultat.
+
+15)
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+17)
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+18)
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+19)
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+16)
+
+7
+
+416.310.2
 2
 
-En cas de fraude à un autre mode d’évaluation, l’étudiant est réputé avoir
-échoué à l’évaluation.
+En cas de fraude à une évaluation interne, l’étudiant est réputé avoir échoué à
+l’évaluation.
+3
+
+En cas de fraude, une procédure disciplinaire est réservée. Des sanctions
+allant jusqu'à l'exclusion peuvent être proposées par la faculté et décidées par
+le rectorat. Le plagiat est considéré comme un cas de fraude et doit être
+signalé au rectorat.
 Examens oraux
 
-Art. 2711)
+Art. 2720)
 
 1
 
@@ -547,16 +584,6 @@ Les examens oraux sont publics et durent 15 ou 30 minutes.
 
 L'examen a lieu en français, dans la langue de l'enseignement ou dans une
 autre langue avec l’accord du titulaire de l’enseignement.
-
-10)
-11)
-
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-
-7
-
-416.310.2
 3
 
 L'examen est évalué par un jury de 2 membres au moins, dont la ou les
@@ -591,7 +618,7 @@ Une des deux personnes au moins est titulaire d’un doctorat.
 Mémoire de
 maîtrise
 
-Art. 28a12) 1Avant la fin de ses études de maîtrise, l’étudiant présente un
+Art. 28a21) 1Avant la fin de ses études de maîtrise, l’étudiant présente un
 mémoire de maîtrise, sur un sujet de son choix, dans le cadre du pilier
 principal, préalablement agréé par la personne titulaire de l’enseignement
 concerné qui fonctionnera comme directrice ou directeur de mémoire. La
@@ -616,6 +643,16 @@ prestation écrite et orale de l’étudiant. Une note inférieure à 4 constitu
 échec et implique une nouvelle rédaction et une nouvelle soutenance du
 mémoire. La procédure prévue à l’alinéa 3 est applicable. L’étudiant a droit à
 trois tentatives, sous peine d’élimination.
+
+20)
+21)
+
+8
+
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+Introduit par A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+
+416.310.2
 5
 
 Après la validation du mémoire de maîtrise et d’éventuels amendements
@@ -637,13 +674,6 @@ candidats qui se trouvent en situation d’élimination, au sens des articles 37
 
 Le décanat convoque au besoin les membres du corps professoral concernés
 qui doivent se tenir à disposition.
-12)
-
-8
-
-Introduit par A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-
-416.310.2
 3
 
 Avec l'accord du jury de l'examen concerné, le décanat peut corriger le
@@ -654,7 +684,7 @@ des résultats,
 procès-verbal
 d'examens
 
-Art. 3013) 1Chaque étudiant reçoit communication de ses résultats par voie
+Art. 3022) 1Chaque étudiant reçoit communication de ses résultats par voie
 électronique.
 2
 
@@ -670,7 +700,7 @@ Réussite de la
 maîtrise
 universitaire
 
-Art. 3114) 1La Maîtrise universitaire en lettres et sciences humaines est
+Art. 3123) 1La Maîtrise universitaire en lettres et sciences humaines est
 décernée à l'étudiant qui remplit les conditions suivantes:
 a) avoir acquis 90/120 crédits au moins, conformément au présent règlement;
 b) avoir obtenu une moyenne générale de 4 au moins.
@@ -688,20 +718,12 @@ règlement ne peut prétendre à la délivrance d'une maîtrise à 90 crédits d
 les mêmes piliers. Inversement, un étudiant déjà titulaire d'une maîtrise à 90
 crédits selon le présent règlement ne peut prétendre à la délivrance d'une
 maîtrise à 120 crédits dans les mêmes piliers.
-1
-
 Réussite d'un
 module
 
 Art. 32
 
-Réussite d'une
-évaluation et
-compensation
-
-Art. 33 1Une évaluation est réussie lorsque sa note, conformément à l’article
-18, alinéa 1, est égale ou supérieure à 4. Une note inférieure à 4 représente
-une prestation insuffisante et doit être répétée.
+1
 
 Un module est réussi lorsque sa note est de 4 au moins.
 
@@ -709,6 +731,22 @@ Un module est réussi lorsque sa note est de 4 au moins.
 
 Toute compensation entre modules est exclue.
 
+22)
+23)
+
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+
+9
+
+416.310.2
+Réussite d'une
+évaluation et
+compensation
+
+Art. 33 1Une évaluation est réussie lorsque sa note, conformément à l’article
+18, alinéa 1, est égale ou supérieure à 4. Une note inférieure à 4 représente
+une prestation insuffisante et doit être répétée.
 2
 
 Au sein d'un même module, une note inférieure à 4 peut être compensée.
@@ -718,25 +756,18 @@ est alors considéré comme un échec.
 
 Toute évaluation dont la note est égale ou supérieure à 4 est considérée
 comme acquise et ne peut être répétée.
-
-13)
-14)
-
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-
-9
-
-416.310.2
 Répétition d’une
 évaluation
 
-Art. 34 1La répétition d’un examen doit avoir lieu impérativement à la session
-suivante, sous peine d’échec.
+Art. 3424) 1La répétition d’un examen doit avoir lieu impérativement à la
+session suivante, sous peine d’échec.
 2
 
 La répétition de toute autre forme d’évaluation doit avoir lieu au plus tard
 durant le semestre suivant, d’entente avec les candidats.
+3
+
+Une évaluation ne peut être répétée plus de deux fois.
 
 Section 2: Calcul des moyennes
 Moyenne d'un
@@ -764,13 +795,12 @@ points sont arrondis au demi supérieur.
 
 Cette moyenne est alors considérée comme la note du module, au sens de
 l'article 36.
-Moyenne générale Art. 36 1La moyenne générale de la maîtrise universitaire est le résultat de la
+Moyenne générale Art. 3625) 1La moyenne générale de la maîtrise universitaire est le résultat de
 de la maîtrise
-pondération des notes des modules par le nombre de crédits attribués à
+la pondération des notes des modules ou des enseignements isolés par le
 universitaire
 
-chaque module.
-
+nombre de crédits attribués à chaque module ou à chaque enseignement isolé.
 2
 
 Les modules pour lesquels une équivalence a été accordée, conformément
@@ -782,13 +812,22 @@ règlement, le décanat a pouvoir de décision.
 La moyenne générale de la maîtrise universitaire est calculée au centième et
 n'est pas arrondie.
 
+24)
+25)
+
+10
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+
+416.310.2
 Section 3: Elimination
 Elimination d'un
 pilier
 
-Art. 37 1Est éliminé d'un pilier ou d’un certificat complémentaire conduisant à
-la maîtrise universitaire, l'étudiant qui échoue trois fois au même module ou
-enseignement obligatoire.
+Art. 3726) 1Est éliminé d'un pilier ou d’un certificat complémentaire conduisant
+à la maîtrise universitaire, l'étudiant qui échoue trois fois au même module ou
+enseignement isolé obligatoire.
 2
 
 L'étudiant éliminé d'un pilier peut changer de pilier au sens de l’article 11, pour
@@ -796,7 +835,7 @@ autant qu'il soit encore en mesure de respecter les délais prévus à l’artic
 Elimination de la
 filière
 
-Art. 3815)
+Art. 3827)
 
 1
 
@@ -806,14 +845,6 @@ a) l'étudiant qui a été éliminé de deux piliers conformément à l'article
 précédent;
 b) l'étudiant qui ne respecte pas la durée maximale des études prévue aux
 articles 7 et 8;
-
-15)
-
-10
-
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-
-416.310.2
 2
 
 L'étudiant éliminé de la filière reçoit une attestation reconnaissant les
@@ -833,7 +864,7 @@ Remise du titre et
 Supplément au
 diplôme
 
-Art. 3916) 1Dès que l'étudiant a rempli toutes les conditions de réussite de la
+Art. 3928) 1Dès que l'étudiant a rempli toutes les conditions de réussite de la
 maîtrise universitaire, le titre correspondant lui est conféré. Le titre mentionne
 le ou les pilier-s choisi-s par l'étudiant, ainsi que la ou les orientation-s choisies au sein du pilier unique, principal et secondaire et, le cas échéant, le
 certificat complémentaire.
@@ -860,6 +891,17 @@ Mention
 
 Art. 40 Le titre de Maîtrise universitaire en lettres et sciences humaines
 délivré porte la mention "excellent" si la moyenne générale est de 5,75 au
+26)
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+28)
+Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
+27)
+
+11
+
+416.310.2
 moins, la mention "très bien" si la moyenne est de 5,5 au moins et la mention
 "bien" si la moyenne générale est de 5 au moins. Aucune mention n'est
 accordée si la moyenne est inférieure à 5.
@@ -868,23 +910,16 @@ CHAPITRE 5
 Equivalences et mobilité
 Equivalences
 
-Art. 41 1Le décanat décide des équivalences à accorder pour des prestations
-d'études déjà effectuées auprès d'une institution d'enseignement supérieure
-suisse ou étrangère, en s'inspirant, dans la mesure du possible, des principes
-applicables en cas de mobilité.
+Art. 4129) 1Le décanat décide des équivalences à accorder pour des
+prestations d'études déjà effectuées auprès d'une institution d'enseignement
+supérieure suisse ou étrangère, en s'inspirant, dans la mesure du possible,
+des principes applicables en cas de mobilité. Le bloc libre au sens de l’article
+2, alinéa 7, ne peut faire l’objet d’aucune équivalence.
 2
 
 La demande d'équivalence est faite après l'immatriculation à l'université et au
 moment de l'inscription dans la filière d'études. Elle doit contenir les éléments
 suivants:
-
-16)
-
-Teneur selon A du 2 mai 2007 (FO 2007 N° 61) avec effet au 1er septembre 2007
-
-11
-
-416.310.2
 a) un descriptif des prestations d'études effectuées dans l'établissement
 d'origine pour lesquelles une équivalence est demandée;
 b) les crédits obtenus et, s'il y a lieu, la note obtenue;
@@ -912,7 +947,7 @@ d'autres établissements d'enseignement supérieur, par exemple le
 Conservatoire de musique neuchâtelois, sous réserve de ratification par le
 rectorat.
 Acquisition de la
-maîtrise
+Maîtrise
 universitaire pour
 les titulaires d’une
 licence
@@ -933,6 +968,13 @@ plus, fait l'objet d'un contrat d'études en mobilité (cf. art. 2, al. 8).
 La faculté accorde à l'étudiant, à son retour, l'équivalence des prestations
 prévues dans le contrat d'études, pour autant que l'étudiant ait rempli les
 conditions de réussite de l'établissement d'accueil.
+29)
+
+12
+
+Teneur selon A du 19 mars 2008 (FO 2008 N° 24) avec effet au 1er août 2008
+
+416.310.2
 CHAPITRE 6
 
 Dispositions finales
@@ -951,20 +993,12 @@ Les procès-verbaux d'examens valent dans tous les cas décision.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197917).
+et la juridiction administratives (LPJA), du 27 juin 197930).
 4
 
 Les décisions prises en application du présent règlement peuvent faire l'objet
 d'un recours au rectorat, conformément à l'article 80 de la loi sur l'Université,
 du 5 novembre 2002.
-
-17)
-
-12
-
-RSN 152.130
-
-416.310.2
 Entrée en vigueur
 et publication
 
@@ -979,5 +1013,9 @@ Le présent règlement entre en vigueur le 1er octobre 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 Ratifié par le rectorat le 17 juillet 2006.
+
+30)
+
+RSN 152.130
 
 13
