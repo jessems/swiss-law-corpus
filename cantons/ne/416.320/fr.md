@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.320"
 title: "Règlement d’études et d’examens de la faculté des sciences"
 lang: "fr"
-version: "2007-09-18"
-source: "https://www.lexfind.ch/tolv/54510/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/54511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10242"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 d’études et d’examens de la faculté des sciences
 
 Etat au
-18 septembre 2007
+er
+1 août 2008
 
 Le Conseil de faculté de la faculté des sciences,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -159,8 +160,10 @@ de la terre (BENEFRI);
 
 2
 
-Teneur selon A du 14 juin 2005 (FO 2007 N° 3) avec effet au 1er octobre 2005 et A du 9
-octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre 2007
+Teneur selon A du 14 juin 2005 (FO 2007 N° 3) avec effet au 1er octobre 2005, A du 9
+octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre 2007 et A du 4 mars
+er
+2008 (FO 2008 N° 29) avec effet au 1 août 2008
 
 416.320
 c) Baccalauréat universitaire
@@ -194,8 +197,8 @@ of
 
 Science)
 
-– voie sciences et sport;
-– voie ethnologie et biologie.
+– en sciences et sport;
+– en biologie et ethnologie.
 3
 
 La faculté des sciences propose une première année propédeutique dans les
@@ -377,20 +380,19 @@ d) avoir été immatriculé au moins deux semestres à l'Université de Neuchât
 
 CHAPITRE 4
 Dispositions communes aux études de Bachelor et de Master
-Section 1: Plans d’études, modes d'évaluation, acquisition de crédits
-ECTS et équivalences
+Section 1: Plans d'études, mode d'évaluation, acquisition de crédits
+ECTS et inscription aux enseignements14)
 Plans d’études
 
-Art. 15 1Sur proposition des instituts concernés, le Conseil de faculté adopte
-les plans d'études à la majorité des membres présents et les soumet pour
-approbation au rectorat.
+Art. 1515) 1Sur proposition des instituts concernés, le Conseil de faculté
+adopte les plans d'études à la majorité des membres présents et les soumet
+pour approbation au rectorat.
 2
 
 Les plans d'études précisent les conditions générales d'obtention du titre,
 notamment en déterminant pour chaque filière:
 a) les enseignements et modules pour chaque année d'études, avec leur
 dotation en heures d'enseignement et en crédits ECTS;
-b) le nombre maximal de crédits qui peuvent être pris hors faculté;
 12)
 
 Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
@@ -398,10 +400,15 @@ Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 s
 13)
 Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
 2007
+14)
+Teneur selon A du 4 mars 2008 (FO 2008 N° 29) avec effet au 1er août 2008
+15)
+Teneur selon A du 4 mars 2008 (FO 2008 N° 29) avec effet au 1er août 2008
 
 5
 
 416.320
+b) abrogée
 c) la forme et les modalités des examens ou des modes alternatifs
 d'évaluation des connaissances et des compétences, ainsi que les
 conditions de validation des crédits ECTS.
@@ -411,7 +418,7 @@ individuel des
 partiel ou
 interfacultaires
 
-Art. 1614) Les étudiants suivant un cursus à temps partiel, inscrits dans une
+Art. 1616) Les étudiants suivant un cursus à temps partiel, inscrits dans une
 autre faculté ou immatriculés dans une autre haute école, et ayant choisi de
 suivre une partie de leur cursus en faculté des sciences doivent soumettre leur
 plan d’études au décanat pour approbation au cours de leur premier semestre
@@ -461,6 +468,27 @@ le(s)quel(s) il a reçu une équivalence.
 
 Cet article s’applique par analogie aux changements de voies d’études.
 
+Inscription aux
+enseignements
+
+Art. 19a17) 1Les étudiants doivent s’inscrire au début de chaque semestre à
+tous les enseignements qu’ils veulent suivre, dans les délais impartis par la
+faculté.
+2
+
+L’étudiant doit être inscrit à l’enseignement pour pouvoir s’inscrire à son
+évaluation lors des sessions d’examens.
+
+16)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+17)
+Introduit par A du 4 mars 2008 (FO 2008 N° 29) avec effet au 1er août 2008
+
+6
+
+416.320
 Section 2: Sessions d'examens, inscription aux examens, retrait et
 fraude
 Sessions
@@ -477,19 +505,11 @@ extraordinaires.
 Des dispositions spéciales d'organisation des examens peuvent être prévues.
 Elles tiennent compte, si nécessaire, des conditions particulières pouvant
 résulter entre autres de l'aspect interfacultaire ou interuniversitaire des études.
-14)
-
-6
-
-Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
-2007
-
-416.320
 Inscription aux
 examens
 
-Art. 21 1Est admise à se présenter à un examen toute personne qui s’y est
-valablement inscrite.
+Art. 2118) 1Est admise à se présenter à un examen toute personne qui s’est
+valablement inscrite à l’enseignement et à l’examen.
 2
 
 Le formulaire d'inscription aux examens doit parvenir au secrétariat de la
@@ -543,6 +563,13 @@ présentation aux examens, le candidat est réputé avoir échoué à tous les
 examens mentionnés dans sa demande d'inscription qui n’ont pas été
 examinés ou qui ont obtenu une note insuffisante. Cette disposition s’applique
 par analogie lorsqu’un étudiant ne se présente pas à un examen.
+18)
+
+Teneur selon A du 4 mars 2008 (FO 2008 N° 29) avec effet au 1er août 2008
+
+7
+
+416.320
 4
 
 Lorsque le retrait est admis, il rend caduque l’inscription à tous les examens
@@ -560,10 +587,6 @@ Fraude
 Art. 23 1En cas de fraude à un examen, le candidat est réputé avoir échoué à
 tous les examens de la session auxquels il s’est inscrit, y compris les examens
 auxquels il s'est déjà présenté, quel que soit le résultat.
-
-7
-
-416.320
 2
 
 En cas de fraude à un mode alternatif d’évaluation, l’étudiant est réputé avoir
@@ -616,6 +639,10 @@ externe à l'Université.
 
 En cas d’empêchement d’un membre d'un jury, le doyen désigne un
 remplaçant.
+
+8
+
+416.320
 Note d’examens
 
 Art. 27 1Chaque examen ou contrôle continu est en principe apprécié par une
@@ -636,10 +663,6 @@ ou égale à 3, elle est acquise conditionnellement. Pour être validée, elle d
 être compensée par les notes des autres examens de façon à ce que le
 module ait une note de 4 au moins (moyenne pondérée par le nombre de
 crédits ECTS).
-
-8
-
-416.320
 5
 
 Un examen dont la note est inférieure à 3 entraîne un échec. Il ne peut pas
@@ -697,9 +720,12 @@ l’article 8, alinéa 3;
 d) dépasse la durée maximale autorisée pour le cursus suivi au sens des
 articles 7, alinéa 2, et 12, alinéa 2.
 
+9
+
+416.320
 Résultats
 
-Art. 3215) 1Les résultats des examens ne sont pas communiqués avant la fin
+Art. 3219) 1Les résultats des examens ne sont pas communiqués avant la fin
 de la session.
 2
 
@@ -710,15 +736,6 @@ Chaque étudiant reçoit communication de ses résultats par voie électronique.
 Les décisions d'échecs définitifs sont communiquées sous forme de procèsverbal d'examens, au sens de l'article 50 al. 2. Sur demande de l'étudiant, les
 autres résultats peuvent aussi faire l'objet d'un procès-verbal d'examens au
 sens de l'article 50, alinéa 2.
-
-15)
-
-Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
-2007
-
-9
-
-416.320
 Mention
 
 Art. 33 Tout titre délivré porte la mention "excellent" si la moyenne générale
@@ -749,7 +766,7 @@ scientifiques étendues et approfondies.
 Conditions
 d'admission
 
-Art. 3616) 1Le candidat au doctorat doit être immatriculé à l’Université de
+Art. 3620) 1Le candidat au doctorat doit être immatriculé à l’Université de
 Neuchâtel. Il doit être titulaire d’un Master dans une des branches enseignées
 à la faculté, décerné par une haute école universitaire suisse ou d'un titre jugé
 équivalent. Dans ce dernier cas, le candidat doit présenter une demande de
@@ -777,24 +794,25 @@ Le Conseil de faculté, sur préavis du décanat et du directeur de thèse, peut
 imposer au candidat l’acquisition de crédits complémentaires dans un délai de
 deux ans à partir de son immatriculation. La validité de ces crédits est soumise
 aux règles du chapitre 4 du présent règlement.
+19)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+20)
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+
+10
+
+416.320
 Directeur de thèse
 
-Art. 3717) Le directeur de thèse doit être choisi parmi les professeurs
+Art. 3721) Le directeur de thèse doit être choisi parmi les professeurs
 ordinaires, les professeurs extraordinaires, les professeurs assistants ou les
 directeurs de recherche de la faculté. Le décanat peut autoriser une personne
 n'appartenant pas à l'une de ces catégories à fonctionner comme directeur ou
 co-directeur de thèse.
 
-16)
-
-Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
-2007
-17)
-Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
-
-10
-
-416.320
 Langue de la
 thèse
 
@@ -806,7 +824,7 @@ Remise du
 manuscrit et jury
 de thèse
 
-Art. 3918) 1Le candidat doit remettre au directeur de thèse un manuscrit
+Art. 3922) 1Le candidat doit remettre au directeur de thèse un manuscrit
 résumant les résultats de ses travaux de recherche. Ce manuscrit peut
 comprendre des publications faites ou en cours.
 2
@@ -862,6 +880,15 @@ relatif à la soutenance elle-même. Dans ce rapport, signé par tous les expert
 figure une appréciation du travail du candidat et de la soutenance de thèse. Le
 décanat autorise la présentation publique de la thèse, si le jury propose
 d’accepter le travail et considère la soutenance comme réussie. Si le jury juge
+21)
+22)
+
+Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
+Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
+
+11
+
+416.320
 la soutenance insuffisante, il peut demander au candidat de présenter des
 compléments lors d'une séance ultérieure.
 4
@@ -873,13 +900,6 @@ l'institut dont il dépend.
 Sur proposition du directeur de thèse, le doyen fixe la date de la présentation
 publique, présidée par lui-même ou par un membre du décanat. Elle a lieu
 durant la période des cours et hors examens, au plus tôt deux semaines après
-18)
-
-Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
-
-11
-
-416.320
 la soutenance réussie et au plus tard dans le courant du semestre suivant. Le
 doyen peut accorder des dérogations.
 Imprimatur
@@ -927,7 +947,7 @@ Autres titres, certificats et attestations décernés
 Master of
 Advanced Studies
 
-Art. 4619) 1L'Université peut décerner des Masters of Advanced Studies aux
+Art. 4623) 1L'Université peut décerner des Masters of Advanced Studies aux
 titulaires de Masters d’une haute école universitaire qui ont subi avec succès
 les examens prévus par les règlements spéciaux relatifs à ces études.
 2
@@ -940,6 +960,15 @@ complémentaires
 Art. 47 1La faculté peut décerner un certificat d'études complémentaires aux
 étudiants qui ont subi avec succès les épreuves d'un certificat validant au
 moins 30 crédits ECTS.
+
+23)
+
+12
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+
+416.320
 2
 
 Les conditions d’obtention d’un tel titre font l’objet d’un règlement spécial.
@@ -947,21 +976,9 @@ Les conditions d’obtention d’un tel titre font l’objet d’un règlement s
 Attestation de
 cours et d’examen
 
-Art. 4820) 1La faculté peut décerner, en accord avec le professeur chargé de
+Art. 4824) 1La faculté peut décerner, en accord avec le professeur chargé de
 l’enseignement, des attestations de suivi de cours ou d’examens, lorsque les
 cours suivis ou les examens passés ne font pas partie du plan d’études.
-
-19)
-
-Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
-2007
-20)
-Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
-2007
-
-12
-
-416.320
 2
 
 Un étudiant qui se présente à un examen qui n’est pas prévu par son plan
@@ -1012,7 +1029,7 @@ loi sur l'Université, du 5 novembre 2002.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197921), est applicable.
+197925), est applicable.
 
 CHAPITRE 8
 Dispositions finales et transitoires
@@ -1028,6 +1045,16 @@ transitoires
 Art. 53 1Conformément à l'article 2 de l'arrêté I du rectorat, du 16 juin 2003,
 concernant les mesures transitoires dues à l'introduction du système de
 Bologne (arrêté I), les étudiants ayant commencé leurs études en automne
+24)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+25)
+RSN 152.130
+
+13
+
+416.320
 2003 sont automatiquement soumis au présent règlement dès son entrée en
 vigueur.
 2
@@ -1037,13 +1064,6 @@ commencé leurs études avant l’automne 2003 basculeront en principe
 automatiquement dans le nouveau système et seront soumis au présent
 règlement dès son entrée en vigueur. Ces étudiants pourront toutefois
 demander au décanat de terminer leurs études selon l'ancien système et
-21)
-
-RSN 152.130
-
-13
-
-416.320
 obtenir les anciens titres, à moins que les modifications structurelles
 intervenues entre-temps ne le permettent plus.
 3
@@ -1081,7 +1101,7 @@ concernant la
 modification du
 14 juin 2005
 
-Art. 53a22) La modification du règlement d’études et d’examens de la faculté
+Art. 53a26) La modification du règlement d’études et d’examens de la faculté
 des sciences, du 22 juin 2004, entre en vigueur pour l’année académique
 2005-2006. Le Bachelor of Science, orientation pluridisciplinaire, voie
 généraliste et voie chimie et physique, continueront à être délivrés aux
@@ -1093,7 +1113,7 @@ concernant la
 modification du
 9 octobre 2007.
 
-Art. 53b23) 1La modification du règlement d'études et d'examens de la faculté
+Art. 53b27) 1La modification du règlement d'études et d'examens de la faculté
 des sciences, du 9 octobre 2007, entre en vigueur, avec effet rétroactif, pour le
 début de l'année académique 2007-2008.
 2
@@ -1103,15 +1123,9 @@ délivrés aux étudiants inscrits dans ces filières avant l'année académique
 2007-2008:
 a) Bachelor of Science, orientation informatique;
 b) Bachelor of Science, orientation chimie;
-c) Bachelor of Science, orientation pluridisciplinaire:
-– voie sciences de la nature;
-– voie sciences et branche hors faculté;
-d) Master of Science, orientation biologie fonctionnelle;
-e) Master of Science, orientation écologie et éthologie évolutives;
-f) Master of Science, orientation biologie des parasites;
-g) Master of Science, orientation pluridisciplinaire.
-22)
-23)
+
+26)
+27)
 
 14
 
@@ -1120,17 +1134,49 @@ Introduit par A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 
 2007
 
 416.320
+c) Bachelor of Science, orientation pluridisciplinaire:
+– voie sciences de la nature;
+– voie sciences et branche hors faculté;
+d) Master of Science, orientation biologie fonctionnelle;
+e) Master of Science, orientation écologie et éthologie évolutives;
+f) Master of Science, orientation biologie des parasites;
+g) Master of Science, orientation pluridisciplinaire.
+Disposition
+transitoire
+concernant la
+modification du
+4 mars 2008
+
+Art. 53c28) 1La modification du règlement d’études et d’examens de la faculté
+des sciences, du 4 mars 2008, entre en vigueur pour la rentrée académique
+2008-2009.
+2
+
+De nouvelles immatriculations ne sont plus possibles dans les filières
+suivantes dès la rentrée académique 2008-2009:
+a) Baccalauréat universitaire ès sciences (Bachelor of Science) en sciences
+de la terre (BENEFRI);
+b) Baccalauréat universitaire ès sciences (Bachelor of Science) en physique;
+c) Baccalauréat ès sciences (Bachelor of Science) en micro et nanosciences;
+d) Maîtrise universitaire ès sciences (Master of Science) en sciences de la
+terre (BENEFRI);
+e) Maîtrise universitaire ès sciences (Master of Science) en physique;
+f) Maîtrise universitaire ès sciences (Master of Science) en micro et
+nanosciences.
+
 Date de
 démarrage des
 différentes filières
 
-Art. 5424)
+Art. 5429)
 
 Sanctionné par arrêté du chef du Département de l'instruction publique et des
 affaires culturelles, du 29 septembre 2004.
 
-24)
+28)
+29)
 
+Introduit par A du 4 mars 2008 (FO 2008 N° 29) avec effet au 1er août 2008
 Abrogé par A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre 2007
 
 15
