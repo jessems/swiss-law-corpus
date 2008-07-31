@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.11"
 title: "Kindergartengesetz"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/115992/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21204"
 format: "pdf"
 ---
@@ -54,35 +54,22 @@ besondere Kindergartenklasse zu prüfen.
 
 gefördert werden können oder sich nicht einzugliedern vermögen, können nicht aufgenommen werden
 oder sind zu entlassen.
-3 Wenn ein Kind nicht aufgenommen oder entlassen werden soll, sind die Eltern und die Kindergärtnerin
+3 Wenn ein Kind nicht aufgenommen oder entlassen werden soll, sind die Eltern und die Lehrkraft für den
 
-anzuhören. Gleichzeitig ist die Erziehungsberatungsstelle, der Jugendpsychiatrische Dienst oder der
-Schularzt beizuziehen. Die beigezogene Fachinstanz soll in Zusammenarbeit mit der Kindergärtnerin und
-den Eltern eine bessere Förderungsmöglichkeit aufzeigen.
-Art. 7
+Kindergarten anzuhören. [Fassung vom 29. 1. 2008] Gleichzeitig ist die Erziehungsberatungsstelle, der
+Jugendpsychiatrische Dienst oder der Schularzt beizuziehen. Die beigezogene Fachinstanz soll in
+Zusammenarbeit mit der Kindergärtnerin und den Eltern eine bessere Förderungsmöglichkeit aufzeigen.
+Art. 7 [Fassung vom 29. 1. 2008]
 
-Rahmenplan
-Die Erziehungsdirektion erlässt für die Erziehungs- und Bildungsarbeit im Kindergarten einen
-Rahmenplan.
-Art. 8
+Lehrplan, Rahmenplan
+Die Erziehungsdirektion erlässt für die Erziehungs- und Bildungsarbeit im Kindergarten einen Lehrplan
+oder einen Rahmenplan.
+Art. 8 [Fassung vom 29. 1. 2008]
 Errichtung, Aufhebung
-1 Die Errichtung oder Aufhebung von Kindergärten, Kindergartenklassen, Kindergartengruppen oder
-
-Kindergärtnerinnenstellen bedarf einer Bewilligung der Erziehungsdirektion. Diese erlässt Richtlinien über
-die Kinderzahlen für Klassen und Gruppen.
-2 Die Erziehungsdirektion kann die Gemeinden auffordern, Kindergärten, Kindergartenklassen oder
-
-Kindergärtnerinnenstellen zu errichten oder aufzuheben. Kommt die Gemeinde dieser Aufforderung nicht
-nach, kann die Erziehungsdirektion die Errichtung oder Aufhebung anordnen. Gegen den Willen der
-Gemeinde kann die Schliessung einer Kindergartenklasse nur verfügt werden, wenn deren Kinderzahl
-während mindestens drei Jahren im untern Überprüfungsbereich der Richtlinien liegt. [Fassung vom 5. 4.
-1987]
-
+Die Errichtung oder Aufhebung von Kindergärten und Kindergartenklassen richtet sich nach der
+Volksschulgesetzgebung.
 Art. 9
-Kindergartenzeit
-Jährlich wird während 36–39 Wochen Kindergarten gehalten. Die Erziehungsdirektion regelt die
-Kindergartenzeit und eine allfällige abteilungsweise Führung; sie erlässt Richtlinien über das
-Absenzenwesen.
+... [Aufgehoben am 29. 1. 2008]
 Art. 10
 Teilzeitlicher Kindergarten
 1 Gestatten die örtlichen Verhältnisse nur einen teilzeitlichen Kindergarten, kann die Erziehungsdirektion
@@ -96,10 +83,11 @@ III. Eltern und Kindergarten
 Art. 11
 Zusammenarbeit
 1 Die Eltern sind über die Arbeit im Kindergarten in angemessener Weise zu orientieren.
-2 Die Kindergärtnerin sorgt für den regelmässigen Kontakt mit den Eltern des Kindes. Sie orientiert sie
+2 Die Lehrkraft für den Kindergarten sorgt für den regelmässigen Kontakt mit den Eltern des Kindes.
 
-über besondere Entwicklungsmerkmale beim Kinde und weist allenfalls auf Dienste der in Artikel 6 Absatz
-3 genannten Fachinstanzen hin.
+[Fassung vom 29. 1. 2008] Sie orientiert sie über besondere Entwicklungsmerkmale beim Kinde und weist
+allenfalls auf Dienste der in Artikel 6 Absatz 3 genannten Fachinstanzen hin.
+
 IV. Organisation
 Art. 12
 Aufgaben der Gemeinden, Gemeindeerlass [Fassung vom 23. 6. 2004]
@@ -110,30 +98,20 @@ Erziehungsdirektion Gemeinden zu besonderen Lösungen ermächtigen.
 2 Die Gemeinden können einen zweijährigen, in begründeten Ausnahmefällen für einzelne Kinder einen
 
 dreijährigen Kindergartenbesuch ermöglichen. Vorbehalten bleibt Artikel 4 Absatz 2.
-3 Die Gemeinden ordnen das Kindergartenwesen in einem Erlass. Sie können die Aufgaben im
-
-Kindergartenwesen selber erfüllen oder andere Träger ganz oder teilweise mit der Erfüllung beauftragen.
-[Fassung vom 23. 6. 2004]
+3 ... [Aufgehoben am 29. 1. 2008]
 
 Art. 13
-Aufsicht [Fassung vom 19. 3. 1992]
-1 Der Kindergarten steht unter der unmittelbaren Aufsicht der Kindergartenkommission. Diese wacht über
-
-die Erfüllung der Pflichten der Gemeinde oder des von ihr bestimmten Trägers gegenüber dem
-
-Kindergarten.
-2 Für die kantonale Aufsicht und Beratung gelten die Bestimmungen des Volksschulgesetzes [Eingefügt
-
-am 19. 3. 1992]
-
-Art. 14 [Fassung vom 20. 1. 1993]
+... [Aufgehoben am 29. 1. 2008]
+Art. 14 [Fassung vom 29. 1. 2008]
 Anstellung und Gehalt
-Anstellung und Gehalt der Kindergärtnerinnen werden in der Lehreranstellungsgesetzgebung geregelt.
+Anstellung und Gehalt der Lehrkräfte für den Kindergarten werden in der Lehreranstellungsgesetzgebung
+geregelt.
 Art. 15
 ... [Aufgehoben am 5. 9. 2001]
 V. Ergänzungs-, Ausführungs-, Übergangs- und Schlussbestimmungen
 Art. 16
 Ergänzende Bestimmungen
+
 1 Soweit dieses Gesetz keine Bestimmung enthält, ist sinngemäss die Primarschulgesetzgebung
 
 anzuwenden.
@@ -170,7 +148,6 @@ Inkrafttreten
 Der Regierungsrat bestimmt das Inkrafttreten [deutschsprachiger Kantonsteil: 1. 4. 1985;
 französischsprachiger Kantonsteil: 1. 8. 1985] dieses Gesetzes.
 Bern, 23. November 1983
-
 Im Namen des Grossen Rates
 Der Präsident: Bärtschi
 Der Vizestaatsschreiber: Nuspliger
@@ -184,5 +161,8 @@ GS 1987/136 (III), in Kraft am 5. 4. 1987
 Volksschulgesetz, GS 1992/80 (Art. 76), in Kraft am 1. 8. 1996
 5.9.2001 G
 Volksschulgesetz, BAG 02–22(II.), in Kraft am 1. 1. 2002
+
 23.6.2004 G
 Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
+29.1.2008 G
+Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
