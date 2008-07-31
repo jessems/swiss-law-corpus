@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54478/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/54479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ Gesetz
 vom 27. Januar 1998 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf § 68 quater der Staatsverfassung vom 29. Januar 1875 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997 2 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997 1 , 2
 
 beschliesst:
 
@@ -55,12 +54,11 @@ und des Auslands zusammen.
 2 Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die
 
 polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978 4 , soweit keine besonderen
-
 Regelungen bestehen.
 
-3 Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Grossen Rates und der Stimmberechtigten –,
+3 Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Kantonsrates 4a und der Stimmberechtigten
 
-mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein
+–, mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein
 gemeinsames Polizeikorps zu schaffen.
 §3
 
@@ -184,7 +182,6 @@ ausübt.
 Polizeilicher Notstand
 
 Polizeiliches Handeln kann sich gegen andere Personen richten, wenn
-
 a.
 
 eine schwere Störung oder eine unmittelbare erhebliche Gefahr abzuwehren ist, und
@@ -246,7 +243,6 @@ c. ihr Verhalten den dringenden Verdacht begründet, sie werde ein schweres Verg
 begehen oder bereite ein solches vor,
 d. sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen oder fürsorgerischen Gründen
 aufzuhalten hat,
-
 e.
 
 ihr eine amtliche Verfügung oder ein amtlicher Entscheid zugestellt werden muss,
@@ -304,8 +300,8 @@ Person erforderlich erscheint,
 b. Gründe für ein polizeiliches Festhalten nach diesem oder einem andern Gesetz gegeben sind,
 c. der begründete Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen
 sichergestellt werden müssen,
-
 d. dies zur Identitätsfeststellung notwendig ist,
+
 e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zustand befindet und die
 Durchsuchung zu ihrem Schutz erforderlich ist.
 
@@ -368,6 +364,7 @@ Fesselung
 1 Personen, die im Namen dieses Gesetzes oder anderer Rechtsvorschriften festgehalten werden, dürfen mit
 
 Fesseln gesichert werden, wenn der Verdacht besteht,
+
 dass sie
 a.
 
@@ -421,10 +418,7 @@ c. wenn Informationen oder Feststellungen zur Gewissheit oder zum dringenden Ver
 dass Personen für andere eine Gefahr für Leib und Leben darstellen und der Festnahme oder dem
 Freiheitsentzug zu entfliehen versuchen,
 d. zur Befreiung von Geiseln,
-e.
-
-zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an
-
+e. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an
 Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
 
 3 Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies die Umstände
@@ -484,6 +478,7 @@ Rechtsschutz
 1 Die Kommandantin oder der Kommandant kann Angehörigen der Kantonspolizei
 
 einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in Ausübung ihres Dienstes
+
 begangen haben, ein Strafverfahren eröffnet wird.
 
 2 Bei Straf- und Zivilklagen von Angehörigen der Kantonspolizei gegen Dritte ist für die Zuerkennung des
@@ -533,6 +528,7 @@ d. gut beleumundet ist.
 2 Juristische Personen bezeichnen für die Bewilligungserteilung eine Vertreterin oder einen Vertreter. Diese
 
 müssen jederzeit nachweisen können, dass das mit gewerbsmässigen Bewachungsaufträgen betraute Personal
+
 die Bewilligungsvoraussetzungen erfüllt.
 
 3 Die Bewilligung kann unter Auflagen erteilt werden und ist zu entziehen, wenn die Voraussetzungen nicht
@@ -578,6 +574,7 @@ VIII. Schlussbestimmungen
 
 Private, die auf dem Kantonsgebiet gewerbsmässig Bewachungsaufträge ausführen (§ 29), haben innert eines
 Jahres nach Inkrafttreten dieses Gesetzes eine Bewilligung für ihre Tätigkeit einzuholen.
+
 § 34
 
 Aufhebung eines Erlasses
@@ -598,10 +595,12 @@ Die Präsidentin: Rosie Bitterli Mucha
 Der Staatsschreiber: Viktor Baumeler
 
 * K 1998 262 und G 1998 233
-1 SRL Nr. 1
-2 GR 1997 876
+1 GR 1997 876
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
 3 SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 4 SRL Nr. 357
+4a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch
+«Kantonsrat» ersetzt.
 5 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
 6 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 7 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006
@@ -635,9 +634,12 @@ ordnung, Änderung
 11. 9. 06
 Änderung
 10. 9. 07
+Änderung
+28. 4. 08
 
 3.
 4.
+5.
 
 Datum
 
@@ -668,13 +670,17 @@ geändert
 
 K 2006 2196
 K 2007 2468
+K 2008 1145
 
 G 2006 316
 G 2007 342
+G 2008 256
 
 § 4a
 § 23
+Ingress
 
+geändert
 geändert
 geändert
 
