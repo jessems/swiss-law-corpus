@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/59112/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/59115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -37,9 +37,9 @@ II. Organisation und Zuständigkeiten
 
 §2
 
-Grosser Rat
+Kantonsrat 1a
 
-Der Grosse Rat nimmt im Rahmen seiner Kompetenzen Einfluss auf die kantonale Gesundheitspolitik.
+Der Kantonsrat 1a nimmt im Rahmen seiner Kompetenzen Einfluss auf die kantonale Gesundheitspolitik.
 §3
 
 Regierungsrat
@@ -78,7 +78,7 @@ die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits-
 
 Kantonstierarzt oder -tierärztin
 
-1 Der Kantonstierarzt oder die Kantonstierärztin leitet den Veterinärdienst 1a .
+1 Der Kantonstierarzt oder die Kantonstierärztin leitet den Veterinärdienst 1b .
 
 2 Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung
 
@@ -89,7 +89,7 @@ Kantonschemiker oder -chemikerin
 
 1 Der Kantonschemiker oder die Kantonschemikerin leitet die Dienststelle Lebensmittelkontrolle und
 
-Verbraucherschutz 1b .
+Verbraucherschutz 1c .
 
 2 Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung
 
@@ -902,10 +902,12 @@ Der Staatsschreiber: Viktor Baumeler
 
 * K 2005 2263 und G 2005 445
 1 GR 2005 1069
-1a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+1a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch
+«Kantonsrat» ersetzt.
+1b Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Veterinäramt»
 durch «Veterinärdienst» ersetzt.
-1b Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+1c Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für
 Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 2 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
