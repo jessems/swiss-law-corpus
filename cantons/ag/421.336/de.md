@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.336"
 title: "Verordnung über die Schülerzahlen der Abteilungen und die Zuteilung der Lektionen an der Volksschule und an Kindergärten"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/4093/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/4099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1189"
 format: "pdf"
 ---
@@ -12,37 +12,51 @@ format: "pdf"
 421.336
 
 Verordnung
-über die Schülerzahlen der Abteilungen und die
-Zuteilung der Lektionen an der Volksschule
-und an Kindergärten 1)
-Vom 12. Januar 2005
+über die Schülerzahlen der Abteilungen und die Zuteilung
+der Lektionen an der Volksschule und an Kindergärten 1)
+Vom 12. Januar 2005 (Stand 1. August 2008)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 14 Abs. 1 und 91 Abs. 1 des Schulgesetzes vom
-17. März 1981 2),
+gestützt auf die §§ 14 Abs. 1 und 91 Abs. 1 des Schulgesetzes vom 17. März
+1981 2),
 beschliesst:
 § 1
-An Abteilungen der Primarschule gelten folgende Schülerzahlen:
-1. Höchstschülerzahl
-a) 3- und 4-klassige Abteilung
-25
-b) 5-klassige Abteilung
-22
-2. Mindestschülerzahl
-12
-§ 2
-An Abteilungen der Oberstufe gelten folgende Schülerzahlen:
-1. Höchstschülerzahl
-Berufswahljahr
-2. Mindestschülerzahl
-a) Bezirksschule
-b) Sekundarschule
-c) Realschule
-d) Berufswahljahr
-
 Primarschule
-
+1
+An Abteilungen der Primarschule gelten folgende Schülerzahlen:
+1.
+Höchstschülerzahl
+a)
+3- und 4-klassige Abteilung
+b)
+5-klassige Abteilung
+2.
+Mindestschülerzahl
+§ 2
 Oberstufe
+An Abteilungen der Oberstufe gelten folgende Schülerzahlen:
+1.
+Höchstschülerzahl Berufswahljahr
+Mindestschülerzahl
+2.
+a)
+Bezirksschule
+b)
+Sekundarschule
+c)
+Realschule
+d)
+Berufswahljahr
+
+25
+22
+12
+
+1
+
+1)
+
+2)
 
 20
 18
@@ -50,234 +64,322 @@ Oberstufe
 11
 12
 
-1) Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August
+Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006
+(AGS 2006 S. 30).
+SAR 401.100
 
-2006 (AGS 2006 S. 30).
-2) SAR 401.100
+AGS 2005 S. 38
 
 1
 
 421.336
 
-Einschulungsklasse und
+§ 3
+Einschulungsklasse und Kleinklassen
+1
+An Abteilungen der Einschulungs- und
+Schülerzahlen:
+1.
+Höchstschülerzahl
+a)
+Einschulungsklasse
+b)
+Kleinklasse (inkl. Werkjahr)
+2.
+Mindestschülerzahl
+a)
+Einschulungsklasse
+b)
+Kleinklasse (inkl. Werkjahr)
+
 Kleinklassen
 
-Kindergarten
+gelten
 
-Fachunterricht
-
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
-
-§ 3
-An Abteilungen der Einschulungs- und Kleinklassen gelten folgende
-Schülerzahlen:
-1. Höchstschülerzahl
-a) Einschulungsklasse
-15
-b) Kleinklasse (inkl. Werkjahr)
-12
-2. Mindestschülerzahl
-a) Einschulungsklasse
-8
-b) Kleinklasse (inkl. Werkjahr)
-8
-§ 3a 1)
+§ 3a 1) Kindergarten
+1
 An Abteilungen des Kindergartens gelten folgende Schülerzahlen:
-1. Höchstschülerzahl
-24
-2. Mindestschülerzahl
-7
-§ 4
-Für Lerngruppen im Fachunterricht gelten folgende Schülerzahlen, beziehungsweise werden wie folgt Lektionen zugeteilt:
-1. Höchstschülerzahl
-a) Textiles Werken Primarschule und Oberstufe,
-Werken Oberstufe, Hauswirtschaft, Naturkundliches
-Praktikum, Geometrisch-technisches Zeichnen
-14
-b) Deutsch für Fremdsprachige
-6
-c) Instrumentalunterricht
-- Alle Instrumente, ausgenommen Trommel.
-3
-Bei weniger Teilnehmenden: 1/3 Lektion pro
-Schülerin und Schüler
-- Instrumentalunterricht Trommel und EnsembleUnterricht
-6
-2. Mindestschülerzahl
-a) Wahlpflichtfächer und Wahlfächer
+1.
+Höchstschülerzahl
+2.
+Mindestschülerzahl
+
+folgende
+
+15
+12
 8
-Das Departement Bildung, Kultur und Sport kann aus
-zwingenden Gründen kleinere Gruppen bewilligen und
-die Anzahl der Lektionen reduzieren.
-b) Wahlpflichtfächer und Wahlfächer, die für die
-Schullaufbahn unabdingbar sind (Fremdsprachen)
-6
-3. Latein
-6
+8
 
-1) Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August
+24
+7
 
-2006 (AGS 2006 S. 30).
+§ 4
+Fachunterricht
+Für Lerngruppen im Fachunterricht gelten folgende Schülerzahlen, beziehungsweise werden wie folgt Lektionen zugeteilt:
+1.
+Höchstschülerzahl
+a) 2) Textiles Werken Primarschule und Oberstufe,
+Werken
+Oberstufe,
+Hauswirtschaft,
+Naturkundliches
+Praktikum,
+Geometrischtechnisches Zeichnen, Musikgrundschule
+14
+b)
+Deutsch für Fremdsprachige
+6
+c)
+Instrumentalunterricht:
+alle
+Instrumente,
+ausgenommen
+Trommel
+(bei
+weniger
+Teilnehmenden: 1/3 Lektion pro Schülerin und
+Schüler)
+3
+d)
+Instrumentalunterricht:
+Trommel
+und
+Ensembleunterricht
+6
+2.
+Mindestschülerzahl
+a)
+Wahlpflichtfächer
+und
+Wahlfächer
+(das
+Departement Bildung, Kultur und Sport kann aus
+zwingenden
+Gründen
+kleinere
+Gruppen
+bewilligen und die Anzahl der Lektionen
+reduzieren)
+8
+1
+
+1)
+
+2)
 
 2
 
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
-
-a)
-
-b)
-
-c)
+Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006
+(AGS 2006 S. 30).
+Fassung gemäss Verordnung vom 23. April 2008, in Kraft seit 1. August 2008 (AGS 2008
+S. 121).
 
 421.336
+b)
+3.
 
-Bei Lerngruppen mit 4 oder 5 Schülerinnen und
-Schülern wird die Lektionenzahl um 1 Lektion reduziert.
-Bei zweiklassigen Lerngruppen mit weniger als 10
-Schülerinnen und Schülern wird die Lektionenzahl
-um l Lektion erhöht.
-Bei zweiklassigen Lerngruppen mit 10 und mehr
-Schülerinnen und Schülern wird die Lektionenzahl
-um 2 Lektionen erhöht.
+Wahlpflichtfächer und Wahlfächer, die für die
+Schullaufbahn unabdingbar sind (Fremdsprachen)
+6
+Latein
+6
+a)
+Bei Lerngruppen mit 4 oder 5 Schülerinnen und Schülern wird die
+Lektionenzahl um 1 Lektion reduziert.
+b)
+Bei zweiklassigen Lerngruppen mit weniger als 10 Schülerinnen und
+Schülern wird die Lektionenzahl um 1 Lektion erhöht.
+c)
+Bei zweiklassigen Lerngruppen mit 10 und mehr Schülerinnen und
+Schülern wird die Lektionenzahl um 2 Lektionen erhöht.
+
+§ 4a 1) Englisch an der Primarschule
+Bei Lerngruppen der Primarschule im Fachunterricht Englisch mit weniger als
+6 Schülerinnen und Schülern wird die Lektionenzahl um eine Lektion reduziert.
+2
+Bei Lerngruppen der Primarschule im Fachunterricht Englisch mit mehr als
+25 Schülerinnen und Schülern wird die Lektionenzahl um eine Lektion erhöht.
+1
 
 § 5
-Die Höchstschülerzahl einer Abteilung des Kindergartens, der Primar- Überschreiten der
-schule und der Oberstufe kann im Bewilligungsverfahren aus wichtigen Höchstschülerzahlen
-Gründen und bei im Verlauf eines Schuljahrs Eintretenden um höchstens
-3 Schülerinnen und Schüler überschritten werden. 1)
+Überschreiten der Höchstschülerzahlen
+Die Höchstschülerzahl einer Abteilung des Kindergartens, der Primarschule und
+der Oberstufe kann im Bewilligungsverfahren aus wichtigen Gründen und bei im
+Verlauf eines Schuljahrs Eintretenden um höchstens 3 Schülerinnen und Schüler
+überschritten werden. 2)
 2
-Die Höchstschülerzahl einer Abteilung der Einschulungsklasse, der
-Kleinklasse (exkl. Werkjahr) und einer Lerngruppe im Fachunterricht
-kann im Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines Schuljahrs Eintretenden um höchstens 2 Schülerinnen und
-Schüler überschritten werden.
+Die Höchstschülerzahl einer Abteilung der Einschulungsklasse, der Kleinklasse
+(exkl. Werkjahr) und einer Lerngruppe im Fachunterricht kann im
+Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines Schuljahrs
+Eintretenden um höchstens 2 Schülerinnen und Schüler überschritten werden.
 3
-Die Höchstschülerzahl einer Abteilung Kleinklasse Werkjahr kann aus
-wichtigen Gründen und bei im Verlauf eines Schuljahrs Eintretenden um
-höchstens 5 Schülerinnen und Schüler überschritten werden.
+Die Höchstschülerzahl einer Abteilung Kleinklasse Werkjahr kann aus wichtigen
+Gründen und bei im Verlauf eines Schuljahrs Eintretenden um höchstens
+5 Schülerinnen und Schüler überschritten werden.
 1
 
 § 6
+Unterschreiten der Mindestschülerzahlen
 1
-Die Mindestschülerzahl einer Abteilung des Kindergartens, der Primar- Unterschreiten
-Mindestschule, der Oberstufe der Einschulungsklasse und der Kleinklasse (inkl. der
-schülerzahlen
-Werkjahr) kann im Bewilligungsverfahren aus wichtigen Gründen und bei
-im Verlauf eines Schuljahrs Austretenden um höchstens 2 Schülerinnen
-und Schüler unterschritten werden. 2)
-2
-Die Mindestschülerzahl einer Lerngruppe im Fachunterricht kann im
-Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines
-Schuljahrs Austretenden mit Bewilligung des Departements Bildung,
-Kultur und Sport unter Anpassung der Lektionenzahl um höchstens
-2 Schülerinnen und Schüler unterschritten werden.
+Die Mindestschülerzahl einer Abteilung des Kindergartens, der Primarschule, der
+Oberstufe der Einschulungsklasse und der Kleinklasse (inkl. Werkjahr) kann im
+Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines Schuljahrs
+Austretenden um höchstens 2 Schülerinnen und Schüler unterschritten werden. 2)
 
-1) Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August
+1)
 
-2006 (AGS 2006 S. 30).
-2) Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August
+2)
 
-2006 (AGS 2006 S. 30).
+Eingefügt durch Verordnung vom 23. April 2008, in Kraft seit 1. August 2008 (AGS 2008
+S. 121).
+Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006
+(AGS 2006 S. 30).
 
 3
 
 421.336
-
-Zuteilung der
-Klassenlehrerlektionen
-
-Übergangsregelung:
-Kindergarten
-
-Inkrafttreten;
-Aufhebung
-bisherigen Rechts
-
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
-
-§ 7
-Die Zuteilung der Klassenlehrerlektionen erfolgt gemäss den Tabellen
-Schülerzahlen und Zuteilung der Lektionen.
-a) Primarschule
-Anhang 1
-b) Oberstufe
-Anhang 2
-c) Einschulungsklasse und Kleinklassen (inkl. Werkjahr)
-Anhang 3
-d) 1) Kindergarten
-Anhang 4
-§ 7a 2)
-Gemeinden, die aufgrund der veränderten Schülerzahlenvorgaben gemäss
-dieser Verordnung per Beginn des Schuljahrs 2006/07 das Pensum ihrer
-Kindergartenlehrpersonen anpassen müssten, wird eine Übergangsfrist
-von einem Jahr zur Anpassung der Schülerzahlen eingeräumt. Bei baulichen Folgen wird diese Frist um ein weiteres Jahr erstreckt.
-§ 8
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. März 2005 im Hinblick auf das Abteilungsbewilligungsverfahren
-für das Schuljahr 2005/2006 in Kraft.
 2
-Die Verordnung über die Schülerzahl der Abteilungen an der Volksschule vom 18. Februar 1985 3) wird aufgehoben.
+
+Die Mindestschülerzahl einer Lerngruppe im Fachunterricht kann im
+Bewilligungsverfahren aus wichtigen Gründen und bei im Verlauf eines Schuljahrs
+Austretenden mit Bewilligung des Departements Bildung, Kultur und Sport unter
+Anpassung der Lektionenzahl um höchstens 2 Schülerinnen und Schüler
+unterschritten werden.
+§ 7
+Zuteilung der Klassenlehrerlektionen
+Die Zuteilung der Klassenlehrerlektionen erfolgt gemäss
+Schülerzahlen und Zuteilung der Lektionen.
+a)
+Primarschule
+b)
+Oberstufe
+c)
+Einschulungsklasse und Kleinklassen (inkl. Werkjahr)
+d) 1) Kindergarten
+
 1
 
-1) Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August
+den
 
-2006 (AGS 2006 S. 30).
-2) Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August
+Tabellen
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
 
-2006 (AGS 2006 S. 30).
-3) AGS Bd. 11 S. 452; 1995 S. 57 (SAR 421.335)
+§ 7a 1) Übergangsregelung: Kindergarten
+1
+Gemeinden, die aufgrund der veränderten Schülerzahlenvorgaben gemäss dieser
+Verordnung per Beginn des Schuljahrs 2006/07 das Pensum ihrer
+Kindergartenlehrpersonen anpassen müssten, wird eine Übergangsfrist von einem
+Jahr zur Anpassung der Schülerzahlen eingeräumt. Bei baulichen Folgen wird diese
+Frist um ein weiteres Jahr erstreckt.
+§ 8
+Inkrafttreten; Aufhebung bisherigen Rechts
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März
+2005 im Hinblick auf das Abteilungsbewilligungsverfahren für das Schuljahr
+2005/2006 in Kraft.
+2
+Die Verordnung über die Schülerzahl der Abteilungen an der Volksschule vom
+18. Februar 1985 2) wird aufgehoben.
+1
+
+Aarau, 12. Januar 2005
+
+Regierungsrat Aargau
+Landammann
+BROGLI
+Staatsschreiber
+DR. GRÜNENFELDER
+
+1)
+
+2)
 
 4
 
-421.336
+Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006
+(AGS 2006 S. 30).
+AGS Bd. 11 S. 452; 1995 S. 57
 
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
+421.336
 
 Anhang 1
 
-Schülerzahlen und Zuteilungen von Klassenlehrerlektionen
-an der Primarschule
-Abteilung/
-Klasse
+Anhang 1 1)
 
-1-klassig
+Schülerzahlen und Zuteilungen von Klassenlehrerlektionen an der
+Primarschule
+Abteilung /
+Klasse
 
 1.
 
 2.
 
-3.
-
-4.
-
-5.
-
-Schülerzahl
-
-2-klassig
-
-3-klassig
+1)
 
 obere
-2.
-4.
-oder oder
-3.
-5.
 
 oberste
-4.
+
 3.
+
+4.
+
+5.
+
+4.
 oder
 5.
 
-4-kl.
+2.
+oder
+3.
 
 5-kl.
+
+4.
+oder
+5.
+
+3.
 
 Anzahl Lektionen
 
 31
 30
+29
+28
+27
+26
+
+10
+
+3-klassig
+4 kl.
+
+Schülerzahl
+
+25
+24
+23
+22
+21
+20
+19
+18
+17
+16
+15
+14
+13
+12
+11
+
+2-klassig
+1-klassig
 
 32
 
@@ -291,23 +393,17 @@ Anzahl Lektionen
 
 36
 
-29
-
 31
 
 33
 
 35
 
-27
-
 29
 
 31
 
 33
-
-35
 
 28
 
@@ -323,27 +419,13 @@ Anzahl Lektionen
 
 33
 
-29
-28
-27
-26
-25
-24
-23
-
 37
 
-22
-21
-20
-19
-18
+29
+35
 
+27
 25
-
-17
-16
-15
 
 26
 
@@ -355,9 +437,13 @@ Anzahl Lektionen
 
 25
 
-26
+19
 
-27
+20
+
+22
+
+23
 
 19
 
@@ -366,6 +452,10 @@ Anzahl Lektionen
 22
 
 23
+
+26
+
+27
 
 24
 
@@ -379,14 +469,6 @@ Anzahl Lektionen
 
 31
 
-19
-
-20
-
-22
-
-23
-
 24
 
 25
@@ -399,20 +481,26 @@ Anzahl Lektionen
 
 31
 
-14
-13
-12
-11
-10
+Fassung gemäss Verordnung vom 23. April 2008, in Kraft seit 1. August 2008 (AGS 2008
+S. 121).
 
-Für den Unterricht mit Blockzeiten (siehe § 7 Abs. 4 Schulgesetz) werden
-jeder Abteilung mindestens 24 Lektionen (inkl. TW) bewilligt.
-
-5
+1
 
 421.336
 
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
+Anhang 1
+
+In den Zuteilungen der Tabelle sind folgende Fächer, die im Fachunterricht erteilt
+werden, nicht enthalten:
+Musikgrundschule, Textiles Werken und Englisch.
+Für den Unterricht mit Blockzeiten (siehe § 7 Abs. 4 SchulG) werden jeder
+Abteilung mindestens 24 Lektionen (inkl. Fachunterricht) bewilligt.
+
+2
+
+421.336
+
+Anhang 2
 
 Anhang 2
 
@@ -476,22 +564,31 @@ gemäss Lehrplan
 12
 11
 10
+
+28 1)
+27
+26
+
+2)
+
 9
 1)
 2)
 
-6
-
 Inklusive 1 Fremdsprache
 Exklusive Fremdsprachen
 
-28 1)
-27
-26 2)
-
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
+1
 
 421.336
+
+2
+
+Anhang 2
+
+421.336
+
+Anhang 3
 
 Anhang 3
 
@@ -561,8 +658,6 @@ Lektionenpool
 10
 9
 8
-7
-6
 
 19
 
@@ -572,23 +667,31 @@ Abschnitt 2.5
 
 21
 
-1)
+7
+6
+1) Lektionenpool Werkjahr
 
-Lektionenpool Werkjahr
-Ab der Schülerzahl 13 bis zur Schülerzahl 17 werden die 20 „Sockellektionen“ der nicht gebildeten zweiten Abteilung anteilsmässig aufgeteilt:
+Ab der Schülerzahl 13 bis zur Schülerzahl 17 werden die 20 „Sockellektionen“ der
+nicht gebildeten zweiten Abteilung anteilsmässig aufgeteilt:
 4 zusätzliche Lektionen pro Schüler/Schülerin.
 
-7
+1
 
 421.336
 
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
+2
+
+Anhang 3
+
+421.336
+
+Anhang 4
 
 Anhang 4 1)
 
 Schülerzahlen und Zuteilung von Lektionen (Stunden) am
 Kindergarten
-
+mit Blockzeiten
 Schülerzahl
 27
 26
@@ -613,18 +716,23 @@ Schülerzahl
 7
 6
 5
-1)
-2)
 
-mit Blockzeiten
 ohne Blockzeiten
-Anzahl Lektionen (volle Stunden) 1)
-29 2)
+
+Anzahl Lektionen (volle Stunden)
+29
 33
 
 2)
 
-29 2)
+29
+
+2)
+
+1)
+
+2)
+
 25
 25
 
@@ -632,17 +740,18 @@ Anzahl Lektionen (volle Stunden) 1)
 
 20
 
-Empfang und Verabschiedung eingeschlossen
-Zusatzstunden sind in Grossgruppen einzusetzen
+1) Empfang und Verabschiedung eingeschlossen
+2) Zusatzstunden sind in Grossgruppen einzusetzen
 
-1) Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August
+1)
 
-2006 (AGS 2006 S. 30).
+Eingefügt durch Verordnung vom 15. Februar 2006, in Kraft seit 1. August 2006 (AGS
+2006 S. 30).
 
-8
-
-V Schülerzahlen der Abteilungen und Zuteilung der Lektionen
+1
 
 421.336
 
-9
+2
+
+Anhang 4
