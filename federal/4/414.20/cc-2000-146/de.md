@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Förderung der Universitäten und über die Zusammenarbeit im Hochschulbereich (Universitätsförderungsgesetz, UFG)"
 short: "UFG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und über die Zusammenarbeit im Hochschulbereich
 414.20
 
 (Universitätsförderungsgesetz, UFG)
-vom 8. Oktober 1999 (Stand am 1. Januar 2008)
+vom 8. Oktober 1999 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 63 und 64 der Bundesverfassung1,
@@ -307,7 +307,8 @@ ihre Eingliederung in eine bestehende Universität nicht zweckmässig ist.
 
 a.
 
-qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz anerkannt sind;
+qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz
+anerkannt sind;
 
 b.
 
@@ -432,15 +433,6 @@ Institutionen Leistungsverträge abschliessen und ihnen an Stelle von Beiträgen
 Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser Betrag darf
 45 Prozent der tatsächlichen Betriebsaufwendungen nicht übersteigen.
 
-4. Abschnitt: Investitionsbeiträge
-Art. 18
-
-Grundsätze
-
-1 Im Rahmen der bewilligten Kredite werden Beiträge an Investitionen gewährt, die
-
-der Lehre, Forschung sowie weiteren universitären Einrichtungen zugute kommen.
-
 5
 
 6
@@ -457,6 +449,14 @@ Universitätsförderungsgesetz
 
 414.20
 
+4. Abschnitt: Investitionsbeiträge
+Art. 18
+
+Grundsätze
+
+1 Im Rahmen der bewilligten Kredite werden Beiträge an Investitionen gewährt, die
+
+der Lehre, Forschung sowie weiteren universitären Einrichtungen zugute kommen.
 2 Beiträge werden gewährt für:
 
 a.
@@ -508,16 +508,6 @@ Grundsatz
 
 Der Bund unterstützt im Rahmen der bewilligten Kredite Kooperationsprojekte sowie
 Innovationen von gesamtschweizerischer Bedeutung. Er kann auch solche anregen.
-Art. 21
-
-Beitragsregeln und Verfahren
-
-1 Beiträge werden ausgerichtet an die Kosten für Planung, Aufbau und Betrieb eines
-
-Projektes während einer bestimmten Zeit.
-2 Die an den Projekten beteiligten Universitätskantone, Universitäten oder Institu-
-
-tionen haben grundsätzlich eine angemessene Eigenleistung zu erbringen.
 
 7
 
@@ -527,9 +517,18 @@ Fassung gemäss Ziff. II 5 des BG vom 6. Okt. 2006 über die Neugestaltung des F
 7
 
 414.20
+Art. 21
 
 Hochschule
 
+Beitragsregeln und Verfahren
+
+1 Beiträge werden ausgerichtet an die Kosten für Planung, Aufbau und Betrieb eines
+
+Projektes während einer bestimmten Zeit.
+2 Die an den Projekten beteiligten Universitätskantone, Universitäten oder Institu-
+
+tionen haben grundsätzlich eine angemessene Eigenleistung zu erbringen.
 3 Der Bundesrat regelt die Berechnung der beitragsberechtigten Aufwendungen. Er
 
 bemisst die nach Absatz 2 zu erbringenden Eigenleistungen.
@@ -577,24 +576,24 @@ Art. 24
 Aufhebung bisherigen Rechts
 
 Das Hochschulförderungsgesetz vom 22. März 19918 wird aufgehoben.
+
+8
+
+8
+
+[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
+
+Universitätsförderungsgesetz
+
 Art. 25
+
+414.20
 
 Änderung bisherigen Rechts
 
 Das Bundesstatistikgesetz vom 9. Oktober 19929 wird wie folgt geändert:
 Art. 10 Abs. 3ter
-...
-8
-9
-
-8
-
-[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
-SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Universitätsförderungsgesetz
-
-414.20
+…
 
 2. Abschnitt: Einführungs- und Übergangsbestimmungen
 Art. 26
@@ -609,37 +608,25 @@ Vertragswerk beigetreten sind.
 2 Wenn die Schweizerische Universitätskonferenz ihre Aufgaben nicht aufnehmen
 
 oder erfüllen kann, trifft der Bundesrat Massnahmen für die Ausrichtung der Finanzhilfen.
-Art. 27
-
-Berechnung der Grundbeiträge
-
-1 Die Einführung der Berechnungsart nach diesem Gesetz erfolgt schrittweise.
-2 Im ersten Jahr werden 25 Prozent, im zweiten Jahr 50 Prozent, im dritten Jahr
-75 Prozent und im vierten 100 Prozent der Grundbeiträge nach Artikel 15 ausgerichtet. Der verbleibende Betrag wird nach den Artikeln 5 und 6 des Hochschulförderungsgesetzes vom 22. März 199110 verteilt.
-
-Art. 28
-
-Laufende Investitionen
-
-Die Verpflichtungen, die ein Universitätskanton vor der Inkraftsetzung dieses Gesetzes nach Treu und Glauben gestützt auf einen von einem kantonalen Parlament verabschiedeten Erlass eingegangen ist, werden in den Jahren 2000 bis 2002 nach dem
-Hochschulförderungsgesetz vom 22. März 199111 subventioniert.
+Art. 27 und 2810
 
 3. Abschnitt: Referendum, Inkrafttreten und Geltungsdauer
 Art. 29
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Das Gesetz gilt bis zum 31. Dezember 2007.
 3 Der Bundesrat bestimmt das Inkrafttreten.
-4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2011 verlängert.12
+4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2011 verlängert.11
 
-Datum des Inkrafttretens: 1. April 200013
+Datum des Inkrafttretens: 1. April 200012
 
+9
 10
 11
 12
-13
 
-[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
-[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
+SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Aufgehoben durch Ziff. II 18 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2008 307; BBl 2007 1223).
 BRB vom 13. März 2000 (AS 2000 957)

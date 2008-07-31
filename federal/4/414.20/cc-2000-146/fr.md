@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écoles (Loi sur l'aide aux universités, LAU)"
 short: "LAU"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ dans le domaine des hautes écoles
 414.20
 
 (Loi sur l’aide aux universités, LAU)
-du 8 octobre 1999 (Etat le 1er janvier 2008)
+du 8 octobre 1999 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 63 et 64 de la Constitution fédérale1;
+vu les art. 63 et 64 de la Constitution fédérale1,
 vu le message du Conseil fédéral du 25 novembre 19982,
 arrête:
 
@@ -560,8 +560,8 @@ doivent fournir, en principe, une contribution appropriée.
 8
 
 Nouvelle teneur selon le ch. II 5 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 7
 
@@ -626,7 +626,7 @@ Modification du droit en vigueur
 La loi fédérale du 9 octobre 1992 sur la statistique fédérale10 est modifiée comme
 suit:
 Art. 10, al. 3ter
-...
+…
 
 9
 10
@@ -656,26 +656,7 @@ et tant que cette condition est remplie.
 
 ses tâches, le Conseil fédéral prend des mesures garantissant l’octroi des aides
 financières.
-Art. 27
-
-Calcul des subventions de base
-
-1 Le mode de calcul des subventions de base prévu par la présente loi est appliqué de
-
-manière progressive.
-2 La première année, 25 % de la subvention de base, la deuxième année 50 %, la
-
-troisième année 75 % et la quatrième année 100 % sont versés conformément à
-l’art. 15. La fraction restante est répartie entre les ayants droit conformément aux
-art. 5 et 6 de la loi fédérale du 22 mars 1991 sur l’aide aux universités11.
-Art. 28
-
-Investissements en cours
-
-Les investissements décidés de bonne foi par un canton universitaire avant l’entrée
-en vigueur de la présente loi, en vertu d’un décret voté par un parlement cantonal,
-sont subventionnés pour les années 2000 à 2002 conformément à la loi du 22 mars
-1991 sur l’aide aux universités12.
+Art. 27 et 2811
 
 Section 3
 
@@ -685,17 +666,16 @@ Art. 29
 1 La présente loi est sujette au référendum facultatif.
 2 Elle a effet jusqu’au 31 décembre 2007.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-4 La présente loi est prorogée jusqu’au 31 décembre 2011.13
+4 La présente loi est prorogée jusqu’au 31 décembre 2011.12
 
-Date de l’entrée en vigueur: 1er avril 200014
+Date de l’entrée en vigueur: 1er avril 200013
 
 11
 12
 13
-14
 
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+Abrogés par le ch. II 18 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2008 307; FF 2007 1149).
 ACF du 13 mars 2000 (RO 2000 957)
@@ -705,5 +685,17 @@ ACF du 13 mars 2000 (RO 2000 957)
 414.20
 
 10
+
+Haute école
+
+Aide aux universités - Loi
+
+414.20
+
+11
+
+414.20
+
+12
 
 Haute école

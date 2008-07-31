@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Legge federale dell' 8 ottobre 1999 sull'aiuto alle università e la cooperazione nel settore universitario (Legge sull'aiuto alle università, LAU)"
 short: "LAU"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore universitario
 414.20
 
 (Legge sull’aiuto alle università, LAU)
-dell’8 ottobre 1999 (Stato 1° gennaio 2008)
+dell’8 ottobre 1999 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 63 e 64 della Costituzione federale1;
@@ -460,8 +460,8 @@ spesa superiore a 3 milioni di franchi per il singolo caso;
 Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
 di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 (RU 2003 187 188; FF 2001 3431).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Aiuto alle università - LF
 
@@ -529,8 +529,9 @@ partecipano ai progetti devono fornire un proprio contributo adeguato.
 buto che il beneficiario è tenuto a fornire conformemente al capoverso 2.
 7
 
-Nuovo testo giusta il n. II 5 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Nuovo testo giusta il n. II 5 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 7
 
@@ -583,7 +584,7 @@ Modifica del diritto vigente
 
 La legge del 9 ottobre 19929 sulla statistica federale è modificata come segue:
 Art. 10 cpv. 3ter
-...
+…
 
 8
 9
@@ -608,44 +609,23 @@ fintanto che più della metà dei possibili contraenti da parte dei Cantoni hann
 2 Se la Conferenza universitaria svizzera non può assumere o svolgere i suoi com-
 
 piti, il Consiglio federale prende provvedimenti per versare gli aiuti finanziari.
-Art. 27
-
-Calcolo dei sussidi di base
-
-1 Il sistema di calcolo dei sussidi di base previsto dalla presente legge è introdotto
-
-progressivamente.
-2 Nel primo anno, viene versato il 25 per cento, nel secondo anno il 50 per cento, nel
-
-terzo anno il 75 per cento e nel quarto anno il 100 per cento dei sussidi di base
-conformemente all’articolo 15. L’importo rimanente è ripartito tra gli aventi diritto
-conformemente agli articoli 5 e 6 della legge federale del 22 marzo 199110 sull’aiuto
-alle università.
-Art. 28
-
-Investimenti correnti
-
-Gli impegni contratti in buona fede da un Cantone universitario sulla base di un atto
-normativo emanato da un Parlamento cantonale, prima dell’entrata in vigore della
-presente legge, sono sussidiati per gli anni 2000–2002 conformemente alla legge
-federale del 22 marzo 199111 sull’aiuto alle università.
+Art. 27 e 2810
 
 Sezione 3: Referendum, entrata in vigore e durata di validità
 Art. 29
 1 La presente legge sottostà al referendum facoltativo.
 2 La presente legge rimane in vigore fino al 31 dicembre 2007.
 3 Il Consiglio federale ne determina l’entrata in vigore.
-4 La validità della presente legge è prorogata sino al 31 dicembre 2011.12
+4 La validità della presente legge è prorogata sino al 31 dicembre 2011.11
 
-Data dell’entrata in vigore: dal 1° aprile 200013
+Data dell’entrata in vigore: dal 1° aprile 200012
 
 10
 11
 12
-13
 
-[RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565]
-[RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565]
+Abgrogati dal n. II 18 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 307;
 FF 2007 1131).
 DCF del 13 mar. 2000 (RU 2000 957).
