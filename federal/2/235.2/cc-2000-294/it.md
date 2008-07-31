@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Legge federale del 24 marzo 2000 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in seno al Dipartimento federale degli affari esteri
 
 235.2
 
-del 24 marzo 2000 (Stato 1° gennaio 2008)
+del 24 marzo 2000 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettere e, g della Costituzione federale1;
@@ -26,28 +26,52 @@ Art. 1
 Oggetto
 
 La presente legge disciplina il trattamento di dati personali in seno al Dipartimento
-federale degli affari esteri (Dipartimento). Le collezioni di dati gestite in seno al Dipartimento possono contenere dati personali degni di particolare protezione e profili
-della personalità.
+federale degli affari esteri (Dipartimento). Le collezioni di dati gestite in seno al
+Dipartimento possono contenere dati personali degni di particolare protezione e
+profili della personalità.
 Art. 2
 
-Azioni di mantenimento della pace e buoni uffici
+Promozione della pace, rafforzamento dei diritti dell’uomo
+e aiuto umanitario3
 
-1 Per la pianificazione e l’esecuzione delle missioni nell’ambito di azioni di mante-
+1 Per la pianificazione e l’esecuzione delle missioni nell’ambito di azioni di promo-
 
-nimento della pace e di buoni uffici, i servizi competenti del Dipartimento possono
-gestire collezioni di dati riguardanti le persone che prendono parte a tali missioni.
+zione della pace, di rafforzamento dei diritti dell’uomo e d’aiuto umanitario, i servizi
+competenti del Dipartimento possono gestire collezioni di dati riguardanti le persone
+che prendono parte a tali missioni.4
 2 Le collezioni di dati possono contenere dati personali degni di particolare prote-
 
 zione relativi alla salute e profili della personalità sotto forma di valutazioni. Se
 necessari in via eccezionale per una determinata missione, possono essere trattati
 anche dati relativi all’appartenenza religiosa.
-3 I dati di cui nel presente articolo, eccettuati quelli relativi alla salute, possono es-
+3 I dati di cui nel presente articolo, eccettuati quelli relativi alla salute, possono
 
-sere comunicati, allo scopo di coordinare la gestione del personale, ad altre unità
+essere comunicati, allo scopo di coordinare la gestione del personale, ad altre unità
 amministrative competenti a livello operativo per l’impiego di personale per azioni
-di mantenimento della pace e di buoni uffici. Al servizio medico o all’assicurazione
-militare3 possono essere comunicati i dati relativi alla salute necessari per adempiere
-i loro compiti legali.
+di promozione della pace, di rafforzamento dei diritti dell’uomo e d’aiuto umanita-
+
+RU 2000 1915
+1
+RS 101
+2
+FF 1999 7979
+3
+Nuovo testo giusta il n. II 16 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
+4
+Nuovo testo giusta il n. II 16 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
+
+1
+
+235.2
+
+Protezione dei dati
+
+rio.5 Al servizio medico o all’assicurazione militare6 possono essere comunicati i
+dati relativi alla salute necessari per adempiere i loro compiti legali.
 Art. 3
 
 Familiari del personale del Dipartimento
@@ -56,22 +80,6 @@ Familiari del personale del Dipartimento
 
 gnata dai familiari e di stimare i rischi legati alla situazione personale, i servizi del
 personale del Dipartimento possono trattare dati relativi ai familiari.
-RU 2000 1915
-1
-RS 101
-2
-FF 1999 7979
-3
-Nuova espr. giusta in n. II cpv. 1 lett. a della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881
-2883; FF 2004 2493).
-
-1
-
-235.2
-
-Protezione dei dati
-
 2 Per quanto concerne i coniugi, possono trattare dati relativi a generalità, forma-
 
 zione e cittadinanza. Se necessario per una determinata missione, i dati possono
@@ -106,9 +114,32 @@ b.
 le persone e i loro congiunti per i quali la Svizzera assume funzioni di tutela
 o che beneficiano della tutela di interessi stranieri.
 
-2bis I dati sulle persone di cui al capoverso 2 lettera a contengono il numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 19464
+2bis I dati sulle persone di cui al capoverso 2 lettera a contengono il numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 19467
 sull’assicurazione per la vecchiaia e per i superstiti ai fini dello scambio elettronico
-di dati tra i registri ufficiali di persone.5
+di dati tra i registri ufficiali di persone.8
+5
+
+6
+
+7
+8
+
+2
+
+Nuovo testo giusta il n. II 16 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
+FF 2007 5575).
+Nuova espr. giusta in n. II cpv. 1 lett. a della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005
+(RU 2005 2881 2883; FF 2004 2493).
+RS 831.10
+Introdotto dal n. 3 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RS 431.02).
+
+Trattamento di dati personali in seno al DFAE
+
+235.2
+
 3 Le collezioni di dati possono contenere:
 
 a.
@@ -125,21 +156,7 @@ sociale e a perseguimenti e sanzioni amministrativi e penali.
 
 dati di cui al capoverso 3 in forma elettronica, per quanto necessario per adempiere i
 loro compiti.
-
-4
-5
-
-2
-
-RS 831.10
-Introdotto dal n. 3 dell'all. alla L del 23 giu. 2006 sull'armonizzazione dei registri, in
-vigore dal 1° gen. 2008 (RS 431.02).
-
-Trattamento di dati personali in seno al DFAE
-
 Art. 5
-
-235.2
 
 Obblighi di diritto internazionale della Svizzera
 
@@ -201,6 +218,13 @@ manualmente dati personali degni di particolare protezione, in particolare dati 
 4 I dati personali necessari per allestire le carte di legittimazione e la fotografia della
 persona interessata possono essere trasmessi elettronicamente alla ditta che produce
 le carte di legittimazione.
+
+3
+
+235.2
+
+Protezione dei dati
+
 5 I dati personali degni di particolare protezione possono essere comunicati ad altre
 
 autorità giudiziarie e amministrative federali o cantonali, se queste ne hanno bisogno
@@ -208,22 +232,9 @@ per adempiere i propri compiti o se i dati contribuiscono a comporre controversi
 cui sono coinvolte persone, organizzazioni o istituzioni secondo il capoverso 1.
 6 Il numero di assicurato conformemente all’articolo 50c della legge federale del
 
-20 dicembre 19466 sull’assicurazione per la vecchiaia e per i superstiti serve ai fini
-dello scambio elettronico di dati tra i registri ufficiali di persone.7
-
-6
-7
-
-RS 831.10
-Introdotto dal n. 3 dell'all. alla L del 23 giu. 2006 sull'armonizzazione dei registri, in
-vigore dal 1° gen. 2008 (RS 431.02).
-
-3
-
-235.2
+20 dicembre 19469 sull’assicurazione per la vecchiaia e per i superstiti serve ai fini
+dello scambio elettronico di dati tra i registri ufficiali di persone.10
 Art. 6
-
-Protezione dei dati
 
 Disposizioni esecutive
 
@@ -259,17 +270,22 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Entra
 
-in vigore contemporaneamente alla legge federale del 24 marzo 20008
+in vigore contemporaneamente alla legge federale del 24 marzo 200011
 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati
 personali.
 
-Data dell’entrata in vigore: il 1° settembre 20009
+Data dell’entrata in vigore: il 1° settembre 200012
 
-8
 9
+10
+11
+12
 
 4
 
+RS 831.10
+Introdotto dal n. 3 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RS 431.02).
 RU 2000 1891
 DCF del 13 lug. 2000 (RU 2000 1915).
 
@@ -279,34 +295,35 @@ Trattamento di dati personali in seno al DFAE
 Allegato
 
 Modifica del diritto vigente
-1. Legge federale del 19 marzo 197610 sulla cooperazione allo sviluppo e l’aiuto
-umanitario internazionali.
+1. Legge federale del 19 marzo 197613 sulla cooperazione allo sviluppo e
+l’aiuto umanitario internazionali.
 Ingresso
-...
+…
 Art. 13a
-...
+…
 
-2. Legge federale del 21 marzo 197311 su prestazioni assistenziali agli Svizzeri
-all’estero.
+2. Legge federale del 21 marzo 197314 su prestazioni assistenziali agli
+Svizzeri all’estero.
 Ingresso
-...
+…
 Art. 17a
-...
-3. Decreto federale del 24 marzo 199512 concernente la cooperazione con gli
-Stati dell’Europa dell’Est.
-Ingresso
-...
-Art. 15a
-...
+…
 
-10
-11
-12
+3. Decreto federale del 24 marzo 199515 concernente la cooperazione
+con gli Stati dell’Europa dell’Est.
+Ingresso
+…
+Art. 15a
+…
+
+13
+14
+15
 
 RS 974.0. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 852.1. Le modifiche qui appresso sono inserite nella L menzionata.
-[RU 1998 868, 2000 1915 all. n. 3. RU 2006 2387 art. 20]. Vedi ora la LF del 24 mar.
-2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RS 974.1).
+[RU 1998 868, 2000 1915 all. n. 3. RU 2006 2387 art. 20]. Vedi ora la LF del
+24 mar. 2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RS 974.1).
 
 5
 
