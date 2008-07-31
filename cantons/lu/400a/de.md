@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2008-01-20"
-source: "https://www.lexfind.ch/tolv/54004/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/54008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -538,7 +538,7 @@ oder privatrechtliche Dritte.
 Zusammenschluss mehrerer Gemeinden; sie können es an öffentlich-rechtliche oder privatrechtliche Dritte
 als Leistungserbringer übertragen.
 
-5 Der Grosse Rat kann durch Dekret neue Sonderschulheime errichten und bestehende Sonderschulheime
+5 Der Kantonsrat 7a kann durch Dekret neue Sonderschulheime errichten und bestehende Sonderschulheime
 
 aufheben.
 § 31
@@ -802,18 +802,11 @@ eine Schulpflege, die mit dem Gemeinderat nicht identisch ist,
 
 b. eine Schulleitung, die mit der Schulpflege nicht identisch ist.
 
-3 Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste kommunale
-
-Führungs- und Aufsichtsbehörde für die Volksschule.
-
-4 Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule
-
-verantwortlich.
+Absätze 3 und 4 8a
 
 5 Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen
 
-von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen; diese Reglemente
-unterliegen der Genehmigung durch den Regierungsrat.
+von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen. 8b
 § 45
 
 Zusammenarbeit
@@ -832,6 +825,7 @@ Berücksichtigung der kantonalen Vorgaben fest,
 b. genehmigt den von der Schulpflege erstellten Leistungsauftrag,
 c. erstellt seine mehrjährige Sach- und Finanzplanung, seine Kreditanträge sowie den Voranschlag und die
 Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots gestützt auf die Anträge der
+
 Schulpflege,
 d. sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale
 Volksschulangebot,
@@ -847,7 +841,11 @@ genehmigt die von der Schulpflege mit weiteren Anbietern abgeschlossenen Verträ
 
 Schulpflege
 
-1 Die Schulpflege
+1 Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste kommunale
+
+Führungs- und Aufsichtsbehörde für die Volksschule. 8c
+
+2 Die Schulpflege
 
 a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen
 Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag
@@ -875,16 +873,20 @@ sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhal
 k. nimmt weitere von der Gemeinde übertragene Aufgaben wahr,
 l.
 
-sorgt für ihre Aus- und Weiterbildung.
+sorgt für ihre Aus- und Weiterbildung. 8c
 
-2 Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in
+3 Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in
 
-Reglementen oder Verordnungen geregelt.
+Reglementen oder Verordnungen geregelt. 8c
 § 48
 
 Schulleitung
 
-1 Die Schulleitung
+1 Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule
+
+verantwortlich. 8d
+
+2 Die Schulleitung
 
 a.
 
@@ -902,11 +904,11 @@ nimmt weitere von der Schulpflege übertragene Aufgaben wahr,
 
 g.
 
-bildet sich aus und weiter.
+bildet sich aus und weiter. 8d
 
-2 Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen
+3 Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen
 
-geregelt.
+geregelt. 8d
 
 X. Zusammenarbeit zwischen Kanton und Gemeinden
 § 49
@@ -1044,6 +1046,7 @@ Beiträge entrichten.
 2 Die Betriebskosten der Volksschule werden unter Einbezug der Investitionen nach einer vom Regierungsrat
 
 festgelegten, einheitlichen Betriebsrechnung ermittelt.
+
 § 60
 
 Kostenbeteiligung
@@ -1194,7 +1197,6 @@ Bestimmungen anzupassen.
 3 Bei der erstmaligen Festlegung der Kantonsbeiträge an die Gemeinden nach neuem Finanzierungssystem
 
 gemäss § 62 dieses Gesetzes dürfen die Abweichungen gegenüber dem bisher geltenden System nicht mehr
-
 als 10 Prozent betragen.
 § 67a 18
 § 68
@@ -1222,10 +1224,18 @@ Berufsbildung und die Weiterbildung vom 6. November 2007, in Kraft seit dem 20. 
 6 Aufgehoben durch Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005, in Kraft seit dem 1. August 2006 (G
 2006 97).
 7 SR 210
+7a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch
+«Kantonsrat» ersetzt.
 8 Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
 Gliederung der Departemente in Dienststellen und gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die
 Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt. Die Änderung trat am 1. Januar 2008 in Kraft
 (G 2007 383).
+8a Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+8b Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
+8c Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die
+bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
+8d Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde ein neuer Absatz 1 eingefügt. Die
+bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 9 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 171).
 10 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 11 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst und Absatz 4
@@ -1238,6 +1248,7 @@ und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–5 wurden neu zu d
 16 SRL Nr. 150
 17 SRL Nr. 10
 18 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+
 19 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In der Volksabstimmung vom 12.
 September 1999 wurde das Gesetz angenommen (K 1999 2314). Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1.
 Januar 2000 in Kraft (G 1999 366; SRL Nr. 400y).
@@ -1254,6 +1265,9 @@ Gesetz über den
 5. 3. 02
 K 2002 549
 Finanzausgleich
+Gemeindegesetz
+4. 5. 04
+K 2004 1205
 Gesetz über die
 12. 9. 05
 K 2005 2243
@@ -1272,6 +1286,7 @@ K 2007 2468
 4.
 5.
 6.
+7.
 
 Datum
 
@@ -1292,10 +1307,12 @@ G 2002 257
 
 §§ 60, 62
 § 67a
+§§ 44, 47, 48
 §§ 6, 10
 
 geändert
 eingefügt
+geändert
 geändert
 
 §9
@@ -1310,6 +1327,7 @@ aufgehoben
 geändert
 geändert
 
+G 2004 381
 G 2006 97
 G 2005 445
 G 2007 171
