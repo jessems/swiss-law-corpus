@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114389/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/114394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ avec l'économie et l'administration,
 
 d
 
-avec les écoles de maturité.
+avec les gymnases. [Teneur du 27. 3. 2007]
 
 2 Elle collabore
 
@@ -407,7 +407,9 @@ c
 qui ont réussi l'examen d'admission. Il est équitablement tenu compte de la possession de la
 maturité professionnelle.
 
-2 Le Conseil-exécutif définit les conditions d'admission.
+2 Le Conseil-exécutif définit les conditions d’admission et règle les examens d’admission. [Teneur du 27.
+
+3. 2007]
 3 Les statuts de l'Université régissent la procédure d'admission, notamment les modalités de
 
 préinscription et d'immatriculation et la procédure d'exmatriculation.
@@ -446,8 +448,8 @@ autres membres de la communauté universitaire.
 3 L'Université perçoit une taxe auprès des membres de l'Association des étudiants et des étudiantes pour
 
 en financer les activités.
-III. Organisation
 
+III. Organisation
 1. Dispositions générales
 Art. 33
 Structure
@@ -1313,3 +1315,5 @@ ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); e
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
+27.3.2007 L
+ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
