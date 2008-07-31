@@ -3,282 +3,245 @@ jurisdiction: "BE"
 number: "430.171.1"
 title: "Schulgeldverordnung"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/117066/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/117075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21312"
 format: "pdf"
 ---
 
 430.171.1
-23 mai 2001
+25 juin 2008
 
 Ordonnance
 sur les écolages (OE)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 16 de la loi du 23 novembre 1983 sur les jardins d'enfants [RSB 432.11], l'article 58 de la loi du
-19 mars 1992 sur l'école obligatoire (LEO) [RSB 432.210], les articles 12, 30, alinéas 3 et 4, 30a et 34,
-alinéa 1, lettre n de la loi du 12 septembre 1995 sur les écoles de maturité (LEMa) [RSB 433.11] et l'article
-10b de la loi du 17 février 1986 sur l'Ecole du degré diplôme [RSB 433.51],
-sur proposition de la Direction de l'instruction publique,
+vu l’article 16 de la loi du 23 novembre 1983 sur les jardins d’enfants [RSB 432.11], l’article 58 de la loi du
+19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210], l’article 3, alinéa 3 et l’article 8 de la loi du 29
+janvier 2008 concernant l’adhésion à l’accord intercantonal sur les écoles offrant des formations
+spécifiques aux élèves surdoués [RSB 439.38],
+sur proposition de la Direction de l’instruction publique,
 arrête:
 1. Dispositions générales
 Art. 1
-Champ d'application
-1 Les dispositions de la présente ordonnance régissent la scolarisation
-
-a
-
-des élèves du canton de Berne qui fréquentent un jardin d'enfants public, un établissement public
-de la scolarité obligatoire, une école de maturité publique ou une école de maturité spécialisée
-[Teneur du 23. 6. 2004] publique situés dans un autre canton ainsi que
-
-b
-
-des élèves d'autres cantons et des élèves étrangers qui fréquentent, dans le canton de Berne, un
-jardin d'enfants public, un établissement public de la scolarité obligatoire, une école de maturité
-cantonale ou une école de maturité spécialisée [Teneur du 23. 6. 2004] cantonale.
-
-2 Les conventions scolaires intercantonales sont réservées.
-3 Les dispositions ci-après ne s'appliquent pas aux élèves d'autres cantons ni aux élèves étrangers qui,
-
-dans le cadre d'un échange, fréquentent pour une durée maximale de douze mois un établissement public
-de la scolarité obligatoire, une école de maturité cantonale ou une école de maturité spécialisée [Teneur
-du 23. 6. 2004] cantonale.
+Objet
+La présente ordonnance régit l’autorisation, les contributions aux écolages ainsi que leur répartition entre
+le canton et les communes pour la fréquentation intercantonale d’établissements de formation et la
+fréquentation de formations spécifiques aux élèves surdoués.
 Art. 2
-Définitions
-1 Est considéré comme élève du canton de Berne
+Champ d’application
+1 La présente ordonnance s’applique à la fréquentation
 
 a
 
-quiconque fréquente un jardin d'enfants ou un établissement de la scolarité obligatoire situé en
-dehors du canton et qui réside dans le canton de Berne au sens de l'article 7 LEO [RSB 432.210];
+de formations du cycle préscolaire et de la scolarité obligatoire,
 
 b
 
-quiconque fréquente une école de maturité ou une école de maturité spécialisée [Teneur du 23. 6.
-2004] située en dehors du canton et dont le domicile légal en matière de subsides de formation
-au sens de l'article 8 de la loi du 18 novembre 1987 concernant l'octroi de subsides de formation
-(loi sur les bourses, LB) [Abrogée par L du 18. 11. 2004 sur l'octroi de subsides de formation (LSF);
-RSB 438.31] est situé dans le canton de Berne.
+de formations du cycle secondaire I spécifiques aux élèves surdoués que le canton a lui-même
+annoncées ou pour lesquelles il s’est déclaré prêt à payer les contributions conformément à la loi
+du 29 janvier 2008 concernant l’adhésion à l’accord intercantonal sur les écoles offrant des
+formations spécifiques aux élèves surdoués.
 
-2 Est considéré comme élève extracantonal ou comme élève étranger
+2 Les élèves d’autres cantons ou les élèves étrangers qui suivent l’enseignement gymnasial de 9e année
 
-a
-
-quiconque fréquente un jardin d'enfants ou un établissement de la scolarité obligatoire dans le
-canton de Berne et qui ne réside pas dans le canton de Berne au sens de l'article 7 LEO;
-
-b
-
-quiconque fréquente une école de maturité ou une école de maturité spécialisée [Teneur du 23. 6.
-2004] dans le canton de Berne et dont le domicile légal en matière de subsides de formation au
-sens de l'article 8 LB est situé en dehors du canton de Berne.
-
+dans un gymnase cantonal sont soumis à la législation sur les écoles moyennes.
 Art. 3
-Montant de la taxe de scolarité
-1 Le montant de la taxe de scolarité est conforme aux tarifs fixés dans la Convention scolaire régionale
-
-(CSR) de la Conférence des directeurs de l'instruction publique du Nord-Ouest de la Suisse. Les autres
-
-conventions intercantonales sont réservées.
-2 Dans les cas de rigueur, [Alinéa 2 selon teneur du 27. 11. 2002]
-
-a
-
-l'Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur du 30.
-6. 2004], pour la fréquentation d'un jardin d'enfants ou d'un établissement de la scolarité
-obligatoire ou
-
-b
-
-l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle, pour la
-fréquentation d'une école de maturité ou d'une école de maturité spécialisée [Teneur du 23. 6.
-2004]
-
-peuvent, sur demande, renoncer totalement ou partiellement à prélever les taxes de scolarité pour la
-fréquentation d'un établissement situé dans le canton de Berne.
-2. Fréquentation d'une école située en dehors du canton
+Prééminence des conventions intercantonales
+Les conventions intercantonales priment la présente ordonnance.
+2. Fréquentation intercantonale des écoles enfantines et des établissements de la scolarité
+obligatoire
+2.1 Fréquentation d’une école située hors du canton
 Art. 4
+Conditions d’autorisation
+1 Une autorisation de fréquenter une formation publique proposée hors du canton est délivrée aux élèves
+
+du canton de Berne et la contribution aux écolages exigée est prise en charge lorsque l’école
+extracantonale est beaucoup plus accessible avec les transports publics que l’école située dans le canton
+ou lorsque d’autres justes motifs nécessitent la fréquentation d’une école extracantonale.
+2 Est considéré comme élève du canton de Berne quiconque réside dans le canton de Berne au sens de
+
+l’article 7 LEO.
+Art. 5
 Demande
-1 Quiconque, conformément à l'article 1, alinéa 1, lettre a souhaite fréquenter une école extracantonale
+Une demande motivée doit être déposée au plus tard 60 jours avant le début de la formation auprès de
 
-aux frais du canton doit, au plus tard 60 jours avant le début de sa formation, déposer une demande
-motivée [Alinéa 1 selon teneur du 27. 11. 2002]
+l’autorité chargée de délivrer l’autorisation. Celle-ci est accompagnée
 a
 
-à l'Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur du 30.
-6. 2004], pour la fréquentation d'un jardin d'enfants ou d'un établissement de la scolarité
-obligatoire ou
+d’une attestation d’admission délivrée par l’école extracantonale précisant le montant annuel de
+la contribution aux écolages,
 
 b
 
-à l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle, pour la
-fréquentation d'une école de maturité ou d'une école de maturité spécialisée [Teneur du 23. 6.
-2004].
+d’une prise de position de la commune de domicile.
 
-2 La demande doit être accompagnée
+2.2 Fréquentation d’une école située dans le canton de Berne
+Art. 6
+Conditions d’autorisation
+1 Une autorisation de fréquenter une formation publique dans le canton de Berne est délivrée aux élèves
 
+d’autres cantons ou aux élèves étrangers si la capacité d’accueil le permet et si, au moment de délivrer
+l’autorisation d’admission, la prise en charge de la contribution aux écolages est garantie jusqu’à la fin de
+la formation.
+2 Est considéré comme élève d’un autre canton ou comme élève étranger quiconque ne réside pas dans
+
+le canton de Berne au sens de l’article 7 LEO.
+Art. 7
+Demande
+Une demande motivée doit être déposée au plus tard 60 jours avant le début de la formation auprès de
+l’autorité chargée de délivrer l’autorisation. Celle-ci est accompagnée
 a
 
-d'une attestation d'admission délivrée par l'école extracantonale précisant le montant annuel de
-la taxe de scolarité et
+d’une garantie de prise en charge des frais délivrée par le canton de provenance ou d’une
+confirmation de prise en charge de la contribution aux écolages pour toute la durée de la
+formation,
 
 b
 
-d'une prise de position de la commune de résidence ou de la commune de domicile concernant
-la fréquentation d'un jardin d'enfants ou d'un établissement de la scolarité obligatoire situé en
-dehors du canton ou
+d’une prise de position de la commune de scolarisation.
+
+3. Fréquentation de formations spécifiques aux élèves surdoués
+3.1 Elèves du canton de Berne
+Art. 8
+Conditions d’autorisation
+1 Une autorisation de fréquenter une formation publique ou privée spécifique aux élèves surdoués
+
+proposée en dehors du canton ou une formation privée spécifique aux élèves surdoués proposée dans le
+canton est délivrée aux élèves du canton de Berne et la contribution aux écolages exigée est prise en
+charge si la surdouance est attestée et si la formation en question permet de concilier plus favorablement
+la formation scolaire et l’encouragement de l’élève surdoué que la formation publique proposée dans le
+canton.
+2 L’article 7a LEO est applicable aux élèves du canton de Berne qui fréquentent une formation publique
+
+spécifique aux élèves surdoués dans le canton.
+3 Est considéré comme élève du canton de Berne quiconque a son domicile civil dans le canton.
+
+Art. 9
+Demande
+Une demande motivée doit être déposée au plus tard 60 jours avant le début de la formation auprès de
+l’autorité chargée de délivrer l’autorisation. Celle-ci est accompagnée
+a
+
+d’une attestation de la surdouance délivrée par un organe qualifié,
+
+b
+
+d’une attestation d’admission de l’école comprenant le montant annuel de la contribution aux
+écolages,
 
 c
 
-d'une attestation de domicile délivrée par la commune de domicile lorsque l'école fréquentée est
-une école de maturité ou une école de maturité spécialisée [Teneur du 23. 6. 2004] située en
-dehors du canton.
+d’une prise de position de la commune de domicile.
 
-Art. 5 [Teneur du 27. 11. 2002]
-Autorisation
-Il incombe à l'Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur du
-30. 6. 2004] d'octroyer une autorisation de fréquenter un jardin d'enfants ou un établissement de la scolarité
-obligatoire situé hors du canton, et à l'Office de l'enseignement secondaire du 2e degré et de la formation
-professionnelle celle de fréquenter une école de maturité ou une école de maturité spécialisée [Teneur du
-23. 6. 2004] située hors du canton lorsque l'école extracantonale est beaucoup plus accessible avec les
-transports publics que l'école située dans le canton ou lorsque d'autres justes motifs nécessitent la
-fréquentation d'une école extracantonale.
-Art. 6 [Teneur du 27. 11. 2002]
-Versement de la contribution aux écolages
-L'organisation responsable de l'école extracantonale reçoit la contribution aux écolages des élèves du
-canton de Berne
-a
-
-de l'Office des services centralisés de la Direction de l'instruction publique, pour la fréquentation
-d'un jardin d'enfants ou d'un établissement de la scolarité obligatoire,
-
-b
-
-de l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle, pour la
-fréquentation d'une école de maturité ou d'une école de maturité spécialisée [Teneur du 23. 6.
-2004].
-
-Art. 7
-Participation de la commune concernée
-Si la contribution aux écolages due par le canton de Berne pour un élève du canton de Berne fréquentant
-un jardin d'enfants public ou un établissement de la scolarité obligatoire public situé hors du canton
-dépasse 4000 francs, le canton impute à la commune de résidence ou à la commune de domicile [Teneur
-du 27. 11. 2002]
-
-a
-
-une participation aux frais d'exploitation représentant 30 pour cent de la contribution versée;
-
-b
-
-une participation aux frais de traitements conforme aux dispositions régissant la répartition des
-charges de financement des traitements du corps enseignant. [Teneur du 27. 11. 2002]
-
-3. Fréquentation d'une école située dans le canton de Berne
-Art. 8
-Demande
-1 Quiconque, conformément à l'article 1, alinéa 1, lettre b, souhaite fréquenter une école du canton de
-
-Berne, dépose une demande motivée au plus tard 60 jours avant le début de sa formation [Alinéa 1 selon
-teneur du 27. 11. 2002]
-
-a
-
-à l'Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur du 30.
-6. 2004], pour la fréquentation d'un jardin d'enfants ou d'un établissement de la scolarité
-obligatoire ou
-
-b
-
-à l'Office de l'enseignement secondaire du 2 e degré et de la formation professionnelle, pour la
-fréquentation d'une école de maturité ou d'une école de maturité spécialisée [Teneur du 23. 6.
-2004].
-
-2 A cette demande doivent être jointes une garantie de prise en charge des frais délivrée par le canton de
-
-provenance ou une confirmation de prise en charge des frais pour toute la durée de la formation et, pour la
-fréquentation d'un jardin d'enfants ou d'un établissement de la scolarité obligatoire, une prise de position
-de la commune scolaire.
-3 Les conventions scolaires intercantonales sont réservées.
-
-Art. 9 [Teneur du 27. 11. 2002]
-Autorisation
-L'Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur du 30. 6. 2004]
-autorise la fréquentation d'un jardin d'enfants ou d'un établissement de la scolarité obligatoire et l'Office de
-l'enseignement secondaire du 2 e degré et de la formation professionnelle celle d'une école de maturité ou
-d'une école de maturité spécialisée [Teneur du 23. 6. 2004] situés dans le canton de Berne si la capacité
-d'accueil le permet et si, au moment de délivrer l'autorisation d'admission, la prise en charge de l'écolage
-est garantie jusqu'à la fin de la formation.
+3.2 Elèves d’autres cantons
 Art. 10
-Facturation
-1 La facturation annuelle des contributions d'écolages aux cantons de domicile ou, le cas échéant, des
+Conditions d’autorisation
 
-taxes de scolarité aux élèves d'autres cantons, aux élèves étrangers ou à leurs représentants légaux
-incombe [Alinéa 1 selon teneur du 27. 11. 2002]
+1 Une autorisation de fréquenter une formation publique spécifique aux surdoués dans le canton de Berne
+
+est délivrée aux élèves d’autres cantons si la surdouance est attestée, si la capacité d’accueil le permet et
+si, au moment de délivrer l’autorisation d’admission, la prise en charge de la contribution aux écolages est
+garantie jusqu’à la fin de la formation.
+2 Est considéré comme élève d’un autre canton quiconque n’a pas son domicile civil dans le canton.
+
+Art. 11
+Demande
+Une demande motivée doit être déposée au plus tard 60 jours avant le début de la formation auprès de
+l’autorité chargée de délivrer l’autorisation. Celle-ci est accompagnée
 a
 
-à l'Office des services centralisés de la Direction de l'instruction publique pour la fréquentation
-d'un jardin d'enfants ou d'un établissement de la scolarité obligatoire,
+d’une attestation de la surdouance délivrée par un organe qualifié,
 
 b
 
-à l'établissement d'accueil pour la fréquentation d'une école de maturité ou d'une école de
-maturité spécialisée [Teneur du 23. 6. 2004] .
+d’une garantie de prise en charge des frais du canton de provenance jusqu’à la fin de la
+formation,
 
-2 Les dates déterminantes pour le calcul du nombre d'élèves extracantonaux et étrangers ainsi que pour
+c
 
-la facturation des contributions aux écolages ou des taxes de scolarité sont le 15 novembre pour la moitié
-du montant dû et le 15 mai pour l'intégralité du montant dû.
-3 La facture doit être payée dans un délai de 30 jours.
+d’une prise de position de la commune de scolarisation.
 
-Art. 11 [Teneur du 27. 11. 2002]
-Remboursement pour la fréquentation d'un jardin d'enfants ou d'un établissement de la scolarité
-
-obligatoire
-Après avoir perçu la contribution aux écolages, l'Office des services centralisés de la Direction de
-l'instruction publique verse à la commune-siège de l'établissement d'accueil une participation aux frais
-d'exploitation qui représente 30 pour cent de la contribution perçue. La participation aux frais de
-traitements est comptabilisée au titre de recettes sur les comptes de la commune-siège de l'établissement
-d'accueil dans le cadre de la compensation des charges de financement des traitements du corps
-enseignant du degré scolaire correspondant.
-4. Dispositions transitoires et dispositions finales
+4. Dispositions communes
 Art. 12
-Elèves en fin de formation dans les écoles normales
-Les dispositions de l'ordonnance du 5 juillet 1989 réglant la fréquentation des jardins d'enfants, écoles
-primaires et écoles moyennes publics d'autres cantons par les élèves du canton de Berne et des jardins
-d'enfants, écoles primaires et écoles moyennes publics du canton de Berne par les élèves d'autres
-cantons (ordonnance sur les écolages) [RSB 430.171.1] s'appliquent jusqu'à la fin de leur formation aux
-élèves d'autres cantons et aux élèves étrangers qui terminent leur formation dans une école normale
-cantonale du canton de Berne.
+Compétence
+Sont réputées autorités délivrant les autorisations au sens de la présente ordonnance
+a
+
+la section francophone de l’Office de l’enseignement préscolaire et obligatoire, du conseil et de
+l’orientation pour la partie francophone du canton,
+
+b
+
+l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation dans les autres
+cas.
+
 Art. 13
-Modification d'un acte législatif
-L'ordonnance du 25 octobre 2000 sur la formation et l'orientation professionnelles (OFOP) [Abrogée par O
-du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP), RSB
-435.111] est modifiée comme suit:
+Montant des contributions aux écolages
+1 Le montant des contributions aux écolages s’appliquant aux élèves d’autres cantons et aux élèves
+
+étrangers est calculé conformément aux tarifs de la Convention scolaire régionale en vigueur de la
+Conférence des directeurs de l’instruction publique du Nord-Ouest de la Suisse sur l’accueil réciproque
+d’élèves.
+2 Dans des cas de rigueur, l’autorité chargée de délivrer les autorisations peut, sur demande, renoncer
+
+totalement ou partiellement à percevoir les contributions aux écolages pour la fréquentation d’un
+établissement situé dans le canton de Berne.
 Art. 14
-Abrogation d'un acte législatif
-L'ordonnance du 5 juillet 1989 réglant la fréquentation des jardins d'enfants, écoles primaires et écoles
-moyennes publics d'autres cantons par les élèves du canton de Berne et des jardins d'enfants, écoles
-primaires et écoles moyennes publics du canton de Berne par les élèves d'autres cantons (ordonnance sur
-les écolages) est abrogée.
+Facturation
+1 L’Office des services centralisés de la Direction de l’instruction publique facture chaque année les
+
+contributions aux écolages aux cantons de domicile ou aux représentants légaux des élèves d’autres
+cantons ou des élèves étrangers.
+2 Les dates déterminantes pour le calcul du nombre d’élèves extracantonaux et étrangers ainsi que pour
+
+la facturation des contributions aux écolages sont le 15 novembre pour la moitié du montant dû et le 15
+mai pour l'intégralité du montant dû.
+3 Les factures doivent être payées dans un délai de 30 jours.
+
 Art. 15
+Participation de la commune concernée
+1 Si la contribution aux écolages due par le canton de Berne pour un élève du canton de Berne dépasse
+
+4000 francs, le canton impute à la commune de domicile
+a
+
+une participation aux frais d’exploitation représentant 30 pour cent de la contribution versée,
+
+b
+
+une participation aux frais de traitements représentant 21 pour cent de la contribution versée.
+
+2 Après perception de la contribution aux écolages d’un élève venant d’un autre canton ou d’un élève
+
+étranger, l’Office des services centralisés de la Direction de l’instruction publique reverse à la commune de
+scolarisation, à titre de contribution aux frais d’exploitation, 30 pour cent de la contribution perçue. Le solde
+est comptabilisé à titre de recette spéciale dans le cadre de la compensation des charges des traitements
+du corps enseignant. La commune de scolarisation ne verse pas de participation aux frais de traitements
+pour cet élève.
+5. Dispositions transitoires et dispositions finales
+Art. 16
+Fréquentations d’établissements de formation à partir du 1er août 2008
+La présentation et le traitement des demandes pour la fréquentation d’établissements de formation à
+partir du 1er août 2008 sont soumis aux dispositions de la présente ordonnance.
+Art. 17
+Communes particulièrement mises à contribution
+La Direction de l’instruction publique peut partiellement exonérer une commune de domicile de la
+participation visée à l’article 15, alinéa 1 pour les années scolaires 2008/2009 et 2009/2010 si la
+participation en question augmente considérablement en comparaison avec les cinq années scolaires
+précédentes.
+Art. 18
+Abrogation d’un acte législatif
+L’ordonnance du 23 mai 2001 sur les écolages (OE) est abrogée (RSB 430.171.1).
+Art. 19
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er août 2001.
-Berne, le 23 mai 2001
+1 La présente ordonnance entre en vigueur le 1er août 2008.
+2 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993 sur les publications
+
+officielles (LPO) [RSB 103.1] (publication extraordinaire).
+Berne, le 25 juin 2008
 Au nom du Conseil-exécutif,
-la présidente: Andres
+la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 Appendice
-23.5.2001 O
-ROB 01–39; en vigueur dès le 1. 8. 2001
-Modifications
-27.11.2002 O
-ROB 03–5 (art. 18); O sur l'organisation et les tâches de la Direction de l'instruction publique (O
-d'organisation INS, OO INS); en vigueur dès le 1. 1. 2003
-23.6.2004 O
-ROB 04–54 (art. 27); O réglant l’admission et la promotion dans les écoles cantonales de maturité
-spécialisée (OAPEMSp); en vigueur dès le 1. 8. 2004
-30.6.2004 O
-ROB 04–55 (II.); O sur l'organisation et les tâches de la Direction de l’instruction publique (O d'organisation
-INS, OO INS); en vigueur dès le 1. 9. 2004
+25.6.2008 O
+ROB 08–78; en vigueur dès le 1. 8. 2008
