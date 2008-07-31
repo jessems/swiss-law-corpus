@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ bei der direkten Bundessteuer
 642.118.2
 
 (Quellensteuerverordnung, QStV)
-vom 19. Oktober 1993 (Stand am 1. Januar 2008)
+vom 19. Oktober 1993 (Stand am 1. August 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 88 Absatz 4, 90 Absatz 2, 92 Absatz 5, 100 Absatz 3
@@ -61,7 +61,7 @@ lung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
 
 sprechend den bei einjähriger ordentlicher Veranlagung geltenden Abzügen und
 Tarifen (Art. 212–214 DBG). Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet.
-4 ...3
+4 …3
 
 AS 1993 3324
 1
@@ -306,10 +306,13 @@ Art. 13a5
 
 Meldepflicht der Arbeitgeber
 
-Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten der
-Europäischen Gemeinschaft (EG) und der Europäischen Freihandelsassoziation
-(EFTA) der zuständigen Steuerbehörde innert acht Tagen ab Stellenantritt auf dem
-hierfür vorgesehenen Formular zu melden.
+1 Arbeitgeber haben die Beschäftigung von Personen, die nach Artikel 83 oder 91
+
+DBG quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert acht Tagen ab
+Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
+2 Diese Meldung kann auch in elektronischer Form erfolgen, sofern dies der zustän-
+
+dige Kanton vorsieht.
 Art. 14
 
 Örtliche Zuständigkeit
@@ -327,7 +330,8 @@ zuständigen Kantons erheben und sie direkt diesem Kanton abliefern.
 
 5
 
-Eingefügt durch Ziff. I der V des EFD vom 13. Mai 2002 (AS 2002 1621).
+Eingefügt durch Ziff. I der V des EFD vom 13. Mai 2002 (AS 2002 1621).Fassung gemäss
+Ziff. I der V des EFD vom 4. Juni 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3163).
 
 5
 

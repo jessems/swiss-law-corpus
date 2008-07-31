@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)
-du 19 octobre 1993 (Etat le 1er janvier 2008)
+du 19 octobre 1993 (Etat le 1er août 2008)
 
 Le Département fédéral des finances,
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
@@ -62,7 +62,7 @@ virement, de l’inscription au crédit ou de l’imputation de la prestation im
 respondant aux barèmes et aux déductions applicables pour la taxation annuelle
 (art. 212 à 214 LIFD). Pour déterminer le taux, les revenus périodiques réguliers
 sont convertis sur une année.
-4 ...3
+4 …3
 
 RO 1993 3324
 1
@@ -139,19 +139,20 @@ les allocations journalières et les autres revenus acquis en compensation vers�
 
 versés par l’assureur et ne sont pas calculés sur la base du salaire assuré ou qui peuvent être attribués en supplément d’un éventuel revenu de l’activité lucrative sont
 imposés à la source au taux établi selon le ch. 1 de l’appendice.
+
+2
+
+Imposition à la source
+
 Art. 4
+
+642.118.2
 
 Taxation ordinaire ultérieure
 
 1 Si le revenu brut soumis à l’impôt à la source excède par année civile le montant
 
 figurant au ch. 2 de l’appendice, une taxation ordinaire selon l’art. 90, al. 2, LIFD est
-2
-
-Imposition à la source
-
-642.118.2
-
 faite ultérieurement pour cette année et les années suivantes jusqu’à la fin de
 l’assujettissement à l’impôt à la source, avec imputation sans intérêt des impôts perçus à la source. Cette règle reste applicable même lorsque la limite précitée n’est
 plus atteinte temporairement ou durablement.
@@ -198,9 +199,6 @@ Artistes, sportifs et conférenciers
 
 déduction faite des frais d’acquisition du revenu directement liés à la manifestation
 (al. 3), divisés par le nombre de jours de représentations et de répétitions.
-2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
-le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
-
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
@@ -212,6 +210,8 @@ le 1er janv. 2001 (RO 2001 1055).
 
 Impôts
 
+2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
+le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
 3 Pour la déduction des frais d’acquisition du revenu, un montant forfaitaire de
 
 20 pour cent des revenus bruts est admis. La justification de frais plus élevés
@@ -256,6 +256,9 @@ source, conformément au ch. 3 de l’appendice.
 2 L’impôt à la source prélevé sera remboursé sans intérêt lorsque le bénéficiaire de la
 
 prestation en capital:
+
+4
+
 a.
 
 en fait la demande dans les trois ans depuis l’échéance de la prestation, et
@@ -265,6 +268,8 @@ b.
 joint à sa demande une attestation de l’autorité fiscale compétente de l’autre
 Etat contractant, certifiant qu’elle a connaissance du versement de ce capital.
 
+Imposition à la source
+
 Section 3
 
 Dispositions générales
@@ -273,16 +278,11 @@ Art. 12
 
 Perception minimale
 
+642.118.2
+
 L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt
 n’atteignent pas les montants fixés au ch. 4 de l’appendice.
-
-4
-
-Imposition à la source
-
 Art. 13
-
-642.118.2
 
 Commission de perception
 
@@ -295,8 +295,13 @@ Art. 13a5
 
 Obligation d’annoncer des employeurs
 
-Les employeurs qui engagent des ressortissants des Etats membres de la Communauté européenne (CE) et de l’Association européenne de libre échange (AELE) ont
-l’obligation de les annoncer à l’autorité fiscale compétente, dans les huit jours suivant le début de leur occupation, au moyen de la formule prévue à cet effet.
+1 Les employeurs qui engagent des personnes soumises à l’imposition à la source en
+
+vertu de l’art. 83 ou 91 LIFD ont l’obligation de les annoncer à l’autorité fiscale
+compétente, dans les huit jours suivant le début de leur occupation, au moyen de la
+formule prévue à cet effet.
+2 Ils peuvent les annoncer par voie électronique, si le canton compétent le prévoit.
+
 Art. 14
 
 Compétence territoriale
@@ -320,7 +325,19 @@ L’impôt perçu à la source est échu au moment du paiement, du virement, de
 l’inscription au crédit ou de l’imputation de la prestation imposable. Le prélèvement
 de l’impôt doit être opéré sans tenir compte d’éventuelles objections (art. 137 LIFD)
 ou de saisies de salaire.
+
+5
+
+Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621). Nouvelle teneur
+selon le ch. I de l’O du DFF du 4 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3163).
+
+5
+
+642.118.2
 Art. 16
+
+Impôts
 
 Restitution
 
@@ -336,16 +353,6 @@ nécessite des travaux disproportionnés, le décompte se fait sur une base forf
 2 L’Administration fédérale des contributions fixe cette part forfaitaire d’entente
 
 avec le canton et sur la base de critères de calcul uniformes.
-5
-
-Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621).
-
-5
-
-642.118.2
-
-Impôts
-
 3 Conformément à l’art. 196 LIFD, les cantons ont jusqu’à la fin du mois suivant
 
 pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
@@ -377,7 +384,20 @@ l’impôt, la caisse informe l’autorité fiscale du canton dans lequel l’em
 siège ou son domicile. L’autorité fiscale procède alors au recouvrement de l’impôt
 conformément à la législation sur les impôts.
 
+6
+7
+
+6
+
+Introduite par le ch. 1 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
+depuis le 1er janv. 2008 (RS 822.411).
+RS 831.101
+
+Imposition à la source
+
 Art. 17d
+
+642.118.2
 
 Versement de l’impôt à la source aux autorités fiscales
 
@@ -397,20 +417,7 @@ arrête les prescriptions nécessaires au prélèvement à la source correct et 
 l’impôt fédéral direct et fixe la procédure de la taxation ordinaire ultérieure. Elle
 définit, en collaboration avec les cantons, les formules qui seront utilisées à cet effet
 et les délais à respecter.
-6
-7
-
-6
-
-Introduite par le ch. 1 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
-depuis le 1er janv. 2008 (RS 822.411).
-RS 831.101
-
-Imposition à la source
-
 Art. 19
-
-642.118.2
 
 Entrée en vigueur
 

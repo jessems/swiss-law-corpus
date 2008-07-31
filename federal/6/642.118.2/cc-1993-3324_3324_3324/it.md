@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo1)
-del 19 ottobre 1993 (Stato 1° gennaio 2008)
+del 19 ottobre 1993 (Stato 1° agosto 2008)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
@@ -60,7 +60,7 @@ del versamento, dell’accreditamento o della compensazione della prestazione im
 
 verso 1 in modo corrispondente alle deduzioni e alle tariffe valevoli per la tassazione
 annuale ordinaria (art. 212–214 LIFD). Per la determinazione dell’aliquota, i proventi periodici sono calcolati su un anno.
-4 ...4
+4 …4
 
 RU 1993 3324
 1
@@ -85,7 +85,8 @@ L’Amministrazione federale delle contribuzioni stabilisce d’intesa con i Can
 dettagli del calcolo e dell’applicazione delle tariffe nonché della riscossione dell’imposta alla fonte in casi speciali. Essa disciplina in particolare:
 a.
 
-la struttura e l’estensione delle tariffe nonché la loro integrazione nelle tariffe cantonali;
+la struttura e l’estensione delle tariffe nonché la loro integrazione nelle
+tariffe cantonali;
 
 b.
 
@@ -257,9 +258,6 @@ Beneficiari di prestazioni in capitale domiciliati all’estero
 1 Nonostante disposizioni di accordi internazionali, le prestazioni in capitale di cui
 
 all’articolo 96 LIFD, nonché le prestazioni in capitale fondate su un’attività dipendente di diritto pubblico ai sensi dell’articolo 95 LIFD, soggiacciono sempre all’imposta alla fonte conformemente al numero 3 dell’appendice.
-2 L’imposta alla fonte trattenuta è rimborsata senza interessi, se il beneficiario della
-
-prestazione in capitale:
 
 4
 
@@ -267,6 +265,9 @@ Imposta alla fonte
 
 642.118.2
 
+2 L’imposta alla fonte trattenuta è rimborsata senza interessi, se il beneficiario della
+
+prestazione in capitale:
 a.
 
 presenta la relativa istanza entro tre anni dalla scadenza della prestazione; e
@@ -294,10 +295,11 @@ Art. 13a6
 
 Obbligo di annunciare dei datori di lavoro
 
-I datori di lavoro che impiegano cittadini degli Stati membri della Comunità europea
-(CE) e dell’Associazione europea di libero scambio (AELS) hanno l’obbligo di
-annunciarli all’autorità fiscale competente, entro otto giorni dall’inizio della loro
-attività, tramite il modulo previsto.
+1 I datori di lavoro che impiegano persone assoggettate all’imposta alla fonte secon-
+
+do l’articolo 83 o 91 LIFD hanno l’obbligo di annunciarle all’autorità fiscale competente, entro otto giorni dall’inizio della loro attività, utilizzando il modulo apposito.
+2 L’annuncio può avvenire in forma elettronica se il Cantone competente lo prevede.
+
 Art. 14
 
 Competenza territoriale
@@ -313,7 +315,8 @@ del Cantone competente e versarla direttamente a questo Cantone.
 
 6
 
-Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621).
+Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621). Nuovo testo giusta
+il n. I dell’O del DFF del 4 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3163).
 
 5
 
