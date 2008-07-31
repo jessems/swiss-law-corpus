@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Legge federale del 18 marzo 1988 sulla retribuzione e l'infrastruttura dei parlamentari e sui contributi ai gruppi (Legge sulle indennità parlamentari, LI)"
 short: "LI"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080401-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sui contributi ai gruppi
 171.21
 
 (Legge sulle indennità parlamentari, LI)1
-del 18 marzo 1988 (Stato 1° aprile 2008)
+del 18 marzo 1988 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 79 e 83 della Costituzione federale2,3
@@ -50,7 +50,7 @@ Diaria
 giorno di presenza a sedute del proprio Consiglio, di una commissione o delegazione, del proprio gruppo parlamentare o del comitato di quest’ultimo, nonché per ogni
 RU 1988 1162
 1
-Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
 2
 [CS 1 3]. A queste disposizioni corrisponde ora l’art. 164 cpv. 1 lett. g della Cost. federale
@@ -61,19 +61,19 @@ dal 1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
 4
 FF 1988 II 765
 5
-Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
 6
-Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591). Vedere l’art. 15 qui di seguito.
 7
-Nuova retribuzione annua giusta il n. I dell'O dell'AF del 20 mar. 2008 (RU 2008 1217;
+Nuova retribuzione annua giusta il n. I dell’O dell’AF del 20 mar. 2008 (RU 2008 1217;
 FF 2008 109 121).
 8
-Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
 9
-Nuova diaria giusta il n. I dell'O dell'AF del 20 mar. 2008 (RU 2008 1217;
+Nuova diaria giusta il n. I dell’O dell’AF del 20 mar. 2008 (RU 2008 1217;
 FF 2008 109 121).
 
 1
@@ -94,7 +94,7 @@ Art. 3a13
 
 Indennità per spese di personale e di materiale
 
-Il parlamentare riceve un’indennità annua di 31 250 franchi14 a copertura delle spese
+Il parlamentare riceve un’indennità annua di 31 750 franchi14 a copertura delle spese
 di personale e di materiale derivanti dall’adempimento del mandato parlamentare.
 Art. 4
 
@@ -125,6 +125,7 @@ un’altra attività sono computati.
 11
 12
 13
+
 14
 15
 16
@@ -136,11 +137,12 @@ Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in 
 RS 822.11
 Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
 1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
-Introdotto dal n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3629; FF 2002 3568 3591).
-Nuova indennità annua giusta il n. I dell'O dell'AF del 20 mar. 2008 (RU 2008 1217;
+Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3629;
+FF 2002 3568 3591). Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal
+1° ago. 2008 (RU 2008 3459 3460; FF 2008 109 121).
+Nuova indennità annua giusta il n. I dell’O dell’AF del 20 mar. 2008 (RU 2008 1217;
 FF 2008 109 121).
-Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
 Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
 1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
@@ -254,9 +256,9 @@ Indennità speciale
 
 Consiglio, dell’Ufficio o di una commissione (esame di questioni particolari, di atti
 voluminosi ecc.) riceve un’indennità speciale.
-2 L’Ufficio del Consiglio cui appartiene il parlamentare decide circa l’assegnazione e
-l’importo di questa indennità.
+2 La Delegazione amministrativa dell’Assemblea federale decide circa l’assegna-
 
+zione e l’importo di questa indennità.22
 Art. 11
 
 Assegno di presidenza e di vicepresidenza
@@ -276,30 +278,32 @@ Spese di rappresentanza e periti
 Per le spese di rappresentanza dei due Consigli, dei loro presidenti e delle commissioni, per la cura delle relazioni con i parlamenti esteri, per l’attività svolta in seno ad
 organizzazioni parlamentari internazionali e per la retribuzione di periti e di altre
 persone consultate i crediti necessari sono stanziati nel bilancio di previsione.
-Art. 1422
+Art. 1423
 
 Esecuzione della legge
 
 1 L’esecuzione della presente legge è disciplinata in un’ordinanza dell’Assemblea
 
 federale.
-2 All’inizio di ogni periodo di legislatura del Consiglio nazionale, è versata un’ade-
 
-guata indennità di rincaro sulle retribuzioni, sulle indennità e sui contributi disciplinati dalla presente legge; l’importo di tale indennità è stabilito in un’ordinanza
-dell’Assemblea federale23.
 22
 23
 
 4
 
-Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
+Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3459 3460; FF 2008 109 121).
+Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
-RS 171.21
 
 Indennità parlamentari – LF
 
 171.21
 
+2 All’inizio di ogni periodo di legislatura del Consiglio nazionale, è versata un’ade-
+
+guata indennità di rincaro sulle retribuzioni, sulle indennità e sui contributi disciplinati dalla presente legge; l’importo di tale indennità è stabilito in un’ordinanza
+dell’Assemblea federale24.
 3 In caso di dubbio circa il diritto a una retribuzione o a un’indennità, o di contesta-
 
 zione dell’esattezza di un conteggio, decide definitivamente la Delegazione amministrativa dell’Assemblea federale.
@@ -307,9 +311,9 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-La legge federale del 17 marzo 197224 sulle indennità parlamentari e il relativo
-decreto federale del 28 giugno 197225 sono abrogati.
-Art. 15a26
+La legge federale del 17 marzo 197225 sulle indennità parlamentari e il relativo
+decreto federale del 28 giugno 197226 sono abrogati.
+Art. 15a27
 
 Disposizione transitoria dell’art. 2
 
@@ -321,8 +325,8 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra in vigore il 1° luglio 1988.
 
-Disposizione transitoria della modifica del 13 dicembre 200227
-Il parlamentare che ha diritto a un contributo per la propria previdenza privata conformemente all’articolo 728 della legge del 18 marzo 198829 sulle indennità parlamentari, nella versione del 4 ottobre 1996, continua a ricevere tale contributo fino
+Disposizione transitoria della modifica del 13 dicembre 200228
+Il parlamentare che ha diritto a un contributo per la propria previdenza privata conformemente all’articolo 729 della legge del 18 marzo 198830 sulle indennità parlamentari, nella versione del 4 ottobre 1996, continua a ricevere tale contributo fino
 alla fine del suo mandato parlamentare anche dopo l’entrata in vigore della presente
 modifica, sempreché egli eserciti tale mandato ininterrottamente e anche se ha compiuto 65 anni. I contributi versati sono imponibili a titolo di reddito.
 
@@ -332,7 +336,9 @@ modifica, sempreché egli eserciti tale mandato ininterrottamente e anche se ha 
 27
 28
 29
+30
 
+RS 171.21
 [RU 1972 1688, 1981 1602, 1983 1940]
 [RU 1972 1692, 1983 1442 1940 n. II]
 Introdotto dal n. I della LF del 19 dic. 2003, con effetto sino al 31 dic. 2007

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG)"
 short: "PRG"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080401-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ an die Fraktionen
 171.21
 
 (Parlamentsressourcengesetz, PRG)1
-vom 18. März 1988 (Stand am 1. April 2008)
+vom 18. März 1988 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 79 und 83 der Bundesverfassung2,
@@ -94,7 +94,7 @@ Art. 3a12
 
 Jahresentschädigung für Personal- und Sachausgaben
 
-Die Ratsmitglieder erhalten eine Jahresentschädigung von 31 250 Franken13 als
+Die Ratsmitglieder erhalten eine Jahresentschädigung von 31 750 Franken13 als
 Beitrag zur Deckung der Personal- und Sachausgaben, die der Erfüllung ihres parlamentarischen Mandates dienen.
 Art. 4
 
@@ -124,22 +124,24 @@ Elternteil aus einer anderen Tätigkeit erhalten, werden angerechnet.
 10
 11
 12
+
 13
 14
 15
 
 2
 
-Taggeld gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217; BBl 2008
-149 161).
+Taggeld gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217;
+BBl 2008 149 161).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3661 3663; BBl 2002 7082 7102).
 SR 822.11
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3661 3663; BBl 2002 7082 7102).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3629 3631; BBl 2002 4001 4006).
-Jahresentschädigung gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217;
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002 (AS 2002 3629; BBl 2002 4001 4006).
+Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3459 3460; BBl 2008 2267).
+Jahreseinkommen gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217;
 BBl 2008 149 161).
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
@@ -255,9 +257,9 @@ Sonderentschädigung
 
 Ratspräsidenten, des Büros oder einer Kommission eine Sonderaufgabe erfüllen
 (Untersuchung von Einzelfragen, Prüfung umfangreicher Akten usw.).
-2 Über die Gewährung dieser Sonderentschädigung und deren Höhe entscheidet das
+2 Über die Gewährung dieser Sonderentschädigung und über deren Höhe entscheidet
 
-Büro des Rates, dem das Mitglied angehört.
+die Verwaltungsdelegation der Bundesversammlung.21
 Art. 11
 
 Zulage für Ratspräsidenten und Vizepräsidenten
@@ -277,18 +279,20 @@ Für Repräsentationsauslagen der Räte, der Ratspräsidenten und der Kommission
 für die Wahrung der Beziehungen zu den ausländischen Parlamenten, für die Tätigkeit in internationalen parlamentarischen Organisationen und für den Beizug von
 Experten und Auskunftspersonen werden die erforderlichen Kredite auf dem Weg
 des Voranschlages eingeräumt.
-Art. 1421
+Art. 1422
 
 Ausführung des Gesetzes
 
 1 Die Ausführung dieses Gesetzes wird durch eine Verordnung der Bundesversamm-
 
 lung geregelt.
-
 21
+22
 
 4
 
+Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3459 3460; BBl 2008 2267).
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
 
@@ -308,8 +312,8 @@ Art. 15
 
 Aufhebung des bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 197222 über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 197223 zum Taggeldergesetz werden aufgehoben.
-Art. 15a24
+Das Bundesgesetz vom 17. März 197223 über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 197224 zum Taggeldergesetz werden aufgehoben.
+Art. 15a25
 
 Übergangsbestimmung zu Artikel 2
 
@@ -322,17 +326,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Juli 1988 in Kraft.
 
-Schlussbestimmung der Änderung vom 13. Dezember 200225
-Ratsmitglieder, die gemäss Artikel 726 des Parlamentsressourcengesetzes vom
-18. März 1988 in der Fassung vom 4. Oktober 199627 Anspruch auf einen Beitrag an
+Schlussbestimmung der Änderung vom 13. Dezember 200226
+Ratsmitglieder, die gemäss Artikel 727 des Parlamentsressourcengesetzes vom
+18. März 1988 in der Fassung vom 4. Oktober 199628 Anspruch auf einen Beitrag an
 ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser Gesetzesänderung weiter bis zum Ende ihrer ununterbrochenen parlamentarischen Tätigkeit, auch wenn sie das 65. Altersjahr vollendet haben. Diese Beträge sind als Einkommen zu versteuern.
 
-22
 23
 24
 25
 26
 27
+28
 
 [AS 1972 1488, 1981 1602, 1983 1940]
 [AS 1972 1492, 1983 1442 1940 Ziff. II]
