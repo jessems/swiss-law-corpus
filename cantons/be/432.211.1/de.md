@@ -3,38 +3,70 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/115897/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
 
 432.211.1
-4. August 1993
+28. Mai 2008
 
 Volksschulverordnung (VSV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 10, 12, 15, 25 bis 27, 43, 44, 46, 47, 48 Absatz 3, 50, 61 Absatz 7 Buchstabe b, 74,
-75 des Volksschulgesetzes vom 19. März 1992 [BSG 432.210] (VSG) und Artikel 27 Absatz 2 des
-Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte [BSG 430.250] (LAG), [Ingress Fassung
-vom 10. 4. 2002]
-
+gestützt auf die Artikel 10 Absatz 5, 12 Absatz 1,15, 19, 25 Absatz 2, 26 Absätze 3 und 4, 27 Absatz 5, 46
+Absatz 3, 47 Absätze 2 und 3, 48 Absatz 3, 49a Absatz 6, 49e Absatz 2, 49f Absatz 1 und 74 des
+Volksschulgesetzes vom 19. März 1992 (VSG [BSG 432.210]),
+auf Antrag der Erziehungsdirektion,
 beschliesst:
-I. Geltungsbereich (Art. 1 VSG)
+1. Gegenstand
 Art. 1
-Diese Verordnung gilt für alle öffentlichen Primar-, Real- und Sekundarschulen bzw. -klassen oder deren
-Verbindungen.
-II. Die Volksschule (Art. 2 bis 16 VSG)
+Diese Verordnung regelt
+a
+
+den obligatorischen und fakultativen Unterricht an der Volksschule,
+
+b
+
+den Schulwechsel von Schülerinnen und Schülern,
+
+c
+
+die Organisation und die Führung der Schule,
+
+d
+
+die Schulanlagen,
+
+e
+
+die Beiträge für Schülertransportkosten,
+
+f
+
+die kantonale Schule französischer Sprache,
+
+g
+
+Steuerung, Zuständigkeiten und Aufsicht,
+
+h
+
+die Gesundheits- und Beratungsdienste und
+
+i
+
+die Privatschulen.
+
+2. Obligatorischer und fakultativer Unterricht
 Art. 2
 Obligatorischer Unterricht
-1 Im deutschsprachigen Kantonsteil werden im Rahmen der Bereiche gemäss Artikel 10 Absatz 1 VSG
-
-[BSG 432.210] die folgenden obligatorischen Fächer unterrichtet:
+1 Im deutschsprachigen Kantonsteil werden die folgenden obligatorischen Fächer unterrichtet:
 
 a
 
-Bereich Mensch / Gesellschaft / Religion / Ethik:
-–
+Mensch/Gesellschaft/Religion/Ethik
+-
 
 b
 
@@ -42,54 +74,48 @@ c
 
 d
 
-Natur – Mensch – Mitwelt
-Dieses Fach umfasst im wesentlichen die Inhalte Mensch, Gesellschaft, Religion, Ethik,
-Natur, Umwelt, Technik, Wirtschaft und Hauswirtschaft.
+Natur-Mensch-Mitwelt
 
-Bereich Sprache / Kommunikation: [Buchstabe b Fassung vom 9. 10. 1996]
-–
+Sprache/Kommunikation
+-
 
 Deutsch
 
-–
+-
 
 Französisch
 
-–
+-
 
-Englisch (Sekundarschule)
+Englisch (Sekundarschülerinnen und -schüler)
 
-–
+-
 
-Englisch oder Italienisch (als Wahlpflichtfach ab 8. Schuljahr an der Sekundarschule)
+Englisch oder Italienisch (Sekundarschülerinnen und -schüler).
 
-Bereich Natur / Umwelt / Technik / Wirtschaft / Hauswirtschaft / Mathematik:
-–
+Natur/Umwelt/Technik/Wirtschaft/Hauswirtschaft/Mathematik
+-
 
-Natur – Mensch – Mitwelt
+Natur-Mensch-Mitwelt
 
-–
+-
 
 Mathematik
 
-Bereich Gestalten / Handarbeiten / Werken / Musik / Sport:
-–
+Gestalten/Handarbeiten/Werken/Musik/Sport
+-
 
 Gestalten
-Dieses Fach umfasst im wesentlichen die Inhalte Gestalten, Handarbeiten, Werken
-sowie Teile von Inhalten anderer Bereiche.
 
-–
+-
 
 Musik
 
-–
+-
 
 Sport
 
-2 Im französischsprachigen Kantonsteil werden im Rahmen der Bereiche gemäss Artikel 10 Absatz 1 VSG
-
-[BSG 432.210] die folgenden obligatorischen Fächer unterrichtet:
+2 Im französischsprachigen Kantonsteil werden die folgenden obligatorischen Fächer unterrichtet:
 
 a
 
@@ -99,82 +125,100 @@ c
 
 d
 
-Bereich Mensch / Gesellschaft / Religion / Ethik:
-–
+e
 
-religion / éthique
+f
 
-–
+Kunst und Gestalten
+-
 
-histoire
+Technisches Gestalten
 
-Bereich Sprache / Kommunikation:
-–
+-
 
-français
+Textiles Gestalten / Handwerkliches Arbeiten
 
-–
+-
 
-allemand
+Kunst
 
-–
+-
 
-anglais (3e langue; Sekundarschulunterricht)
+Musik
 
-–
+Körper und Bewegung
+-
 
-italien (3e langue; Sekundarschulunterricht)
+Sport
 
-–
+-
 
-latin (Sekundarschulunterricht)
+Hauswirtschaft
 
-Bereich Natur / Umwelt / Technik / Wirtschaft / Hauswirtschaft / Mathematik:
-–
+Allgemeinbildender Unterricht
+-
 
-mathématiques
+Allgemeinbildung
 
-–
+-
 
-connaissance de l'environnement
+Projektarbeit
 
-–
+-
 
-sciences naturelles
+Grundlagen Informatik
 
-–
+Sprachen und Kommunikation
+-
 
-géographie / économie
+Französisch
 
-–
+-
 
-économie familiale
+Deutsch
 
-Bereich Gestalten / Handarbeiten / Werken / Musik / Sport:
-–
+-
 
-activités créatrices manuelles
+Englisch
 
-–
+-
 
-éducation artistique
+Latein (Sekundarschülerinnen und -schüler)
 
-–
+Mathematik und Naturwissenschaften
+-
 
-activités créatrices sur textile / travaux manuels
+Mathematik
 
-–
+-
 
-éducation musicale
+Um- und Mitwelt
 
-–
+-
 
-éducation physique
+Natur
+
+-
+
+Biologie und Chemie, praktische Physikübungen (Sekundarschülerinnen und -schüler)
+
+Mensch und Gesellschaft
+-
+
+Geschichte
+
+-
+
+Geografie / Wirtschaft
+
+-
+
+Religionsgeschichte / Ethik.
 
 3 Zum obligatorischen Unterricht gehören auch die im Lehrplan umschriebenen zusätzlichen Aufgaben
 
 und fächerübergreifenden Inhalte.
-4 Das Nähere regelt der Lehrplan.
+4 Der Lehrplan regelt das Nähere.
 
 Art. 3
 Fakultativer Unterricht
@@ -183,434 +227,381 @@ Fakultativer Unterricht
 Schülerinnen und Schüler fakultativer Unterricht angeboten werden:
 a
 
-b
-
 Primarstufe im deutschsprachigen Kantonsteil:
-–
+-
 
 Musik
 
-–
+-
 
-Gestalten
-
-Primarstufe im französischsprachigen Kantonsteil:
-–
-
-travaux pratiques de sciences
-
-–
-
-éducation artistique
-
-–
-
-éducation musicale
-
-–
-
-dialecte alémanique [Eingefügt am 19. 2. 2003]
-
-c
-
-d
-
-Sekundarstufe I im deutschsprachigen Kantonsteil:
-–
-
-Individuelle Lernförderung
-
-–
-
-Mittelschulvorbereitung (Sekundarschule)
-
-–
-
-Englisch
-
-–
-
-Italienisch
-
-–
-
-Latein (Sekundarschule)
-
-–
-
-weitere Angebote der Schule
-
-Sekundarstufe I im französischsprachigen Kantonsteil nach den Möglichkeiten der Schule:
-[Buchstabe b Fassung vom 9. 10. 1996]
-
-–
-
-anglais (4e langue)
-
-–
-
-italien (4e langue)
-
-–
-
-autres disciplines
-
-2 Das Nähere regelt der Lehrplan.
-
-Art. 4
-Auswärtige Sekundarschülerinnen und -schüler
-1 Die Gemeinden haben, soweit verlangt, Schulkostenbeiträge zu entrichten, wenn sie den
-
-Vorbereitungsunterricht für höhere Mittelschulen und den gymnasialen Unterricht im 9. Schuljahr gemäss
-Lehrplan nicht oder nur teilweise führen. [Fassung vom 9. 10. 1996]
-2 Die Erziehungsdirektion erlässt Richtlinien über die Schulkostenbeiträge und entscheidet in strittigen
-
-Fällen endgültig.
-Art. 5
-... [Aufgehoben am 10. 4. 2002]
-III. Übertritt von Schülerinnen und Schülern (Art. 26 VSG)
-Art. 6
-1 Schülerinnen und Schüler aus öffentlichen bernischen Schulen werden von der Schulkommission
-
-gemäss ihrer bisherigen Zuordnung als Primar-, Real- oder Sekundarschülerinnen bzw. -schüler einer
-entsprechenden Klasse zugewiesen.
-2 Schülerinnen und Schüler aus öffentlichen nichtbernischen Schulen werden von der Schulkommission
-
-nach Anhören der Lehrerschaft und der Eltern, entsprechend dem Alter sowie dem bisher besuchten
-Schultypus und Schuljahr, provisorisch einer Primar-, Sekundar- oder Realklasse zugewiesen.
-3 Schülerinnen und Schüler aus Privatschulen, die in eine Sekundarklasse übertreten wollen, haben ein
-
-ihrer Situation angepasstes Übertrittsverfahren zu bestehen.
-4 Nach einer Probezeit von mindestens einem Semester entscheidet die Schulkommission über die
-
-definitive Zuweisung.
-IV. Die Lehrerinnen und Lehrer (Art. 34 bis 44 VSG)
-1. Allgemeines
-Art. 7
-Alle Lehrerinnen und Lehrer sind verpflichtet, die zur Förderung der pädagogischen und didaktischen
-Zusammenarbeit sowie zur Schulentwicklung beschlossenen Massnahmen zu befolgen.
-2. Die Schulleitung
-Art. 8 [Fassung vom 28. 3. 2007]
-Die Aufgaben und Kompetenzen der Schulleitung sind in der Verordnung vom 28. März 2007 über die
-Anstellung der Lehrkräfte (LAV [BSG 430.251.0]) geregelt.
-
-Art. 9
-... [Aufgehoben am 28. 2. 2001]
-3. Die Lehrerkonferenz
-Art. 10
-Zusammensetzung
-Alle an einer Schule unterrichtenden Lehrerinnen und Lehrer sind zur Teilnahme an der Lehrerkonferenz
-verpflichtet.
-Art. 11
-Stimm- und Wahlrecht
-1 Die Schulleitung sowie die befristet und unbefristet angestellten Lehrkräfte haben Stimm- und
-
-Wahlrecht.
-2 Die Stellvertreterinnen und Stellvertreter nehmen an den Verhandlungen mit beratender Stimme teil.
-
-Art. 12
-Vertretung in der Schulkommission
-Die Lehrerkonferenz bestimmt im Rahmen von Artikel 21 Buchstabe k, wer die Lehrerschaft an den
-Schulkommissionssitzungen vertritt.
-Art. 13
-Organisation
-1 Die Lehrerkonferenzen finden statt, so oft es die Geschäfte erfordern. Sie sind ausserhalb der
-
-Unterrichtszeit anzusetzen.
-2 Die Lehrerkonferenzen werden durch die Schulleitung nach eigenem Ermessen einberufen, ferner auf
-
-Verlangen der Schulkommission oder der Mehrheit der Lehrerschaft.
-3 Die Verhandlungen werden von der Schulleitung oder von einer von ihr im Einvernehmen mit der
-
-Lehrerkonferenz bestimmten Lehrkraft geleitet und von einem durch die Konferenz gewählten Sekretariat
-protokolliert. [Fassung vom 10. 4. 2002]
-4 Die Beschlüsse werden mit einfachem Mehr der Stimmenden gefasst. Die Schulleitung stimmt mit und
-
-gibt bei Stimmengleichheit den Stichentscheid.
-5 Zur Besprechung bestimmter Fragen können nach Bedarf Untergruppen und spezielle Ausschüsse
-
-gebildet werden.
-Art. 14
-Aufgabenbereich
-1 Die Lehrerkonferenz befasst sich mit allen grundsätzlichen Angelegenheiten, die sich auf die Schule als
-
-Ganzes oder auf einzelne Schülerinnen und Schüler beziehen. Insbesondere wendet sie ihre
-Aufmerksamkeit unterrichtlichen und erzieherischen Fragen sowie solchen der Schulentwicklung zu.
-2 Sie beschliesst über die Empfehlungen einzelner Schülerinnen und Schüler zuhanden der
-
-weiterführenden Schulen.
-3 Zuhanden der Schulkommission bereitet sie Anträge vor, insbesondere zu folgenden Sachgeschäften:
-
-a
-
-Schul- und Organisationsentwicklung;
+Weitere Angebote der Schule
 
 b
 
-Laufbahnentscheide von Schülerinnen und Schülern;
-
 c
-
-Einteilung der Schülerinnen und Schüler in Klassen und Gruppen;
 
 d
 
-Einführung und Besuch des fakultativen Unterrichts;
+Primarstufe im französischsprachigen Kantonsteil:
+-
 
-e
+Projekte und Gestalten
 
-Unterrichtsorganisation (Stundenpläne, Schulverlegungswochen, Schulreisen und besondere
-Schulveranstaltungen);
+-
 
-f
+Schweizerdeutsch
 
-Reglemente, Haus- und Schulordnungen;
+-
 
-g
+Weitere Angebote der Schule
 
-Budget, Anschaffungen;
+Sekundarstufe I im deutschsprachigen Kantonsteil nach den Möglichkeiten der Schule:
+-
 
-h
+Sekundarstufe I im deutschsprachigen Kantonsteil nach den Möglichkeiten der Schule:
 
-Massnahmen fürsorgerischer Natur;
+-
 
-i
+Mittelschulvorbereitung (Sekundarschülerinnen und -schüler)
 
-Massnahmen betreffend Schülerinnen und Schüler;
+-
 
-k
+Englisch
 
-Festsetzung der Ferien.
+-
 
-V. Organisation (Art. 45 bis 47 VSG) [Titel Fassung vom 10. 4. 2002]
-Art. 15 [Fassung vom 16. 12. 1998]
-Gemeindeerlasse [Fassung vom 16. 12. 1998]
-1 Gemeindeerlasse, die das Schulwesen betreffen, können der Erziehungsdirektion über das
+Italienisch
 
-Schulinspektorat zur Vorprüfung eingereicht werden.
-2 Vorbehalten bleiben die Bestimmungen der Gemeindegesetzgebung.
+-
 
-Va. Schulanlagen (Art. 48 VSG) [Titel eingefügt am 10. 4. 2002]
-Art. 16
-Benützung [Fassung vom 10. 4. 2002]
-1 Das Hausrecht über Schulanlagen wird durch die Schulkommission ausgeübt. Sie beaufsichtigt die
+Latein (Sekundarschülerinnen und -schüler)
 
-Schul- und Schulsportanlagen sowie deren Ausrüstung. Die Schulkommission hat darauf zu achten, dass
-die schulische Benützung Vorrang hat. [Fassung vom 10. 4. 2002]
-2 Die Turnanlagen und die nötigen Geräte sind auch den Kindergärten und den Berufsschulen sowie
+-
 
-ausserhalb der Unterrichtszeit grundsätzlich auch der Öffentlichkeit zur Verfügung zu stellen.
-3 Über die schulfremde Benützung der Schulanlagen entscheidet, vorbehältlich abweichender
+Weitere Angebote der Schule
 
-Bestimmungen im Gemeindeerlass, die Schulkommission, wobei die im Interesse des Schulbetriebes
-nötigen Benützungseinschränkungen zu umschreiben sind. [Fassung vom 10. 4. 2002]
-4 Für vom Kanton anerkannte Lehrerfortbildungskurse, kantonal subventionierte
+Sekundarstufe I im französischsprachigen Kantonsteil nach den Möglichkeiten der Schule:
+-
 
-Erwachsenenbildungskurse sowie Kurse des Amtes für Sport [Fassung vom 29. 10. 1997] sind
-subventionierte Schulräume und -anlagen grundsätzlich unentgeltlich zur Verfügung zu stellen.
-Art. 16a [Eingefügt am 10. 4. 2002]
+Projekte und Gestalten
+
+-
+
+Vorbereitung auf die Berufslehre und die Schulen der Sekundarstufe II
+
+-
+
+Vorbereitung auf die Berufslehre und die Schulen der Sekundarstufe II
+
+-
+
+Altgriechisch
+
+-
+
+Italienisch
+
+-
+
+Schweizerdeutsch
+
+-
+
+Weitere Angebote der Schule.
+
+2 Der Lehrplan regelt das Nähere.
+
+3. Schulwechsel von Schülerinnen und Schülern
+Art. 4
+Öffentliche bernische Schulen
+Schülerinnen und Schüler aus öffentlichen bernischen Schulen werden bei einem Schulwechsel durch die
+Schulleitung gemäss ihrer bisherigen Zuordnung einer entsprechenden Klasse oder dem entsprechenden
+Niveau zugewiesen.
+Art. 5
+Öffentliche nichtbernische Schulen
+Schülerinnen und Schüler aus öffentlichen nichtbernischen Schulen werden bei einem Schulwechsel
+durch die Schulleitung nach Anhören der abgebenden Lehrerschaft und der Eltern gemäss ihrer bisherigen
+Zuordnung provisorisch einer entsprechenden Klasse oder dem entsprechenden Niveau zugewiesen.
+Nach einer Probezeit von mindestens einem Semester entscheidet die Schulleitung über die definitive
+Zuweisung.
+Art. 6
+Privatschulen
+1 Schülerinnen und Schüler aus Privatschulen, die in eine Primarklasse übertreten wollen, werden durch
+
+die Schulleitung nach Anhören der abgebenden Lehrerschaft und der Eltern entsprechend dem Alter sowie
+dem bisher besuchten Schuljahr provisorisch einer entsprechenden Klasse zugewiesen. Nach einer
+Probezeit von mindestens einem Semester entscheidet die Schulleitung über die definitive Zuweisung.
+2 Schülerinnen und Schüler aus Privatschulen, die in eine Sekundarklasse übertreten wollen, haben ein
+
+ihrer Situation angepasstes Übertrittsverfahren zu bestehen. Nach einer Probezeit von mindestens einem
+Semester entscheidet die Schulleitung über die definitive Zuweisung.
+4. Organisation und Führung der Schule
+
+Art. 7
+1 Die Gemeinden regeln die Organisation, die Aufgaben und die Befugnisse im Volksschulwesen.
+2 Sie regeln insbesondere
+
+a
+
+die Teilnahme der Schulleitung an den Sitzungen der Schulkommission,
+
+b
+
+die Mitwirkung und Information der Schulleitung und der Lehrkräfte.
+
+5. Schulanlagen
+Art. 8
+Benutzung
+1 Das Hausrecht über Schulanlagen wird durch die Schulkommission ausgeübt. Die Schulkommission
+
+beaufsichtigt die Schul- und Schulsportanlagen sowie deren Ausrüstung. Sie hat darauf zu achten, dass
+die schulische Benützung Vorrang hat.
+2 Die Sportanlagen und die nötigen Geräte sind auch den Kindergärten, den Tagesschulen und den
+
+Schulen der Sekundarstufe II sowie ausserhalb der Unterrichtszeit grundsätzlich auch der Öffentlichkeit
+zur Verfügung zu stellen.
+3 Die Schulkommission entscheidet über die schulfremde Benützung der Schulanlagen, wobei die im
+
+Interesse des Schulbetriebs nötigen Benützungsbeschränkungen zu umschreiben sind.
+4 Für vom Kanton anerkannte Weiterbildung für die Lehrkräfte sind subventionierte Schulräume und –
+
+anlagen grundsätzlich unentgeltlich zur Verfügung zu stellen.
+Art. 9
 Minimalvorschriften für Schul- und Sportanlagen
 1 Die Minimalfläche beträgt für
 
 a
 
-einen Kindergartenraum pro Klasse 75 m2;
+einen Kindergartenraum pro Klasse 75 m2,
 
 b
 
-einen Unterrichtsraum pro Regelklasse und besondere Klasse 64 m2;
+einen Unterrichtsraum pro Regelklasse und besondere Klasse 64 m2,
 
 c
 
-einen Unterrichtsraum in den Bereichen Gestalten, Natur-Mensch-Mitwelt und für die
-Bibliothek/Mediothek 64 m2;
+einen Unterrichtsraum in den Bereichen Gestalten, Natur-Mensch- Mitwelt und für die
+Bibliothek/Mediathek 64 m2,
 
 d
 
-eine Turnhalle 288 m2.
+für eine Sporthalle 288 m2.
 
 2 Das Amt für Kindergarten, Volksschule und Beratung kann in begründeten Fällen Abweichungen von
 
-diesen Minimalvorschriften bewilligen. [Fassung vom 27. 11. 2002]
-VI. Schulkommission (Art. 50 VSG)
-Art. 17
-... [Aufgehoben am 10. 4. 2002]
-Art. 18 [Fassung vom 10. 4. 2002]
-Einblick in das Schul- und Unterrichtsgeschehen
-Die Schulkommission verschafft sich Einblick in das Schul- und Unterrichtsgeschehen.
-Art. 19
-Kontrolle der Schulpflicht
-Die vollständige Erfassung sämtlicher im schulpflichtigen Alter stehenden Kinder hat in Zusammenarbeit
-mit der Einwohnerkontrolle zu erfolgen.
+diesen Minimalvorschriften bewilligen.
+6. Beiträge für Schülertransportkosten
+Art. 10
+Beitragsberechtigung
+1 Der Kanton kann den Gemeinden für Schülertransportkosten Beiträge ausrichten, sofern die Gemeinden
 
-Art. 20
-Schul- und Klassenorganisation
-1 Die Schulkommission fördert die Schul- und Organisationsentwicklung und unterstützt die Lehrerschaft
+nachweisen können, dass der Schulweg für mehr als zehn Prozent der Schülerinnen und Schüler
+unzumutbar ist.
+2 Als Schulweg gilt der Weg vom Aufenthaltsort einer Schülerin oder eines Schülers bis zum
 
-bei deren Umsetzung.
-2 Sie beschliesst, wie die Schülerjahrgänge den Schulhäusern, Schulklassen und Gruppen zuzuweisen
+Hauptschulort.
+3 Als Hauptschulort gilt der Schulstandort, der innerhalb oder ausserhalb der Gemeinde am nächsten zum
 
-sind, teilt den Lehrkräften die Klassen, Gruppen, Fächer, Lektionen sowie besonderen Aufgaben zu und
-entscheidet über die Umteilung einzelner Schülerinnen und Schüler.
-Art. 21
-Aufgaben und Befugnisse der Schulkommission
-Der Schulkommission obliegt im weiteren:
+Aufenthaltsort einer Schülerin oder eines Schülers liegt.
+4 Nicht als Schulweg gelten die während der Unterrichtszeit zurückzulegenden Wege der Schülerinnen
+
+und Schüler zwischen zwei verschiedenen Schulstandorten.
+5 Ist der Schulweg einer Schülerin oder eines Schülers innerhalb einer Schulwoche teilweise zumutbar, ist
+
+nur der unzumutbare Anteil in die Berechnung nach Absatz 1 mit einzubeziehen.
+6 Die Beurteilung der topographischen Verhältnisse und der Siedlungsstruktur einer Gemeinde erfolgt
+
+sinngemäss nach Artikel 12 und 13 der Verordnung vom 22. August 2001 über den Finanz- und
+Lastenausgleich (FILAV [BSG 631.111]).
+Art. 11
+
+Beitragsbemessung
+Zur Bemessung der Beiträge werden nur die unzumutbaren Schulwege der Schülerinnen und Schüler
+einer Gemeinde berücksichtigt.
+Art. 12
+Beitragsperiode
+Als Beitragsperiode gilt das Schuljahr.
+Art. 13
+Beitragsansätze
+1 Im Rahmen der Bandbreite gemäss Artikel 49a Absatz 2 VSG betragen die Beitragsansätze bei
+
 a
 
-der Vollzug der eidgenössischen, kantonalen und kommunalen Vorschriften;
+Benutzung des öffentlichen Verkehrs einen Franken pro Kind und Tag an dem der öffentliche
+Verkehr benutzt werden kann,
 
 b
 
-der Erlass von Pflichtenheften sowie Haus- und Pausenordnungen im Rahmen des
-übergeordneten Rechts; [Fassung vom 10. 4. 2002]
+Benutzung von privaten Verkehrsmitteln 150 Franken jährlich pro Kilometer Entfernung einer
+Schülerin oder eines Schülers vom Hauptschulort gemäss Artikel 10 Absatz 3.
+
+2 Können sowohl öffentliche wie auch private Verkehrsträger benutzt werden, erfolgt die
+
+Beitragsbemessung ausschliesslich nach dem Ansatz von Absatz 1 Buchstabe a.
+Art. 14
+Gesuchsverfahren
+1 Die Gemeinden haben das Gesuch spätestens zwei Monate nach Abschluss des Schuljahrs beim Amt
+
+für Kindergarten, Volksschule und Beratung einzureichen.
+2 Die Beiträge für Schülertransportkosten werden in der Regel bis Ende des Kalenderjahrs ausbezahlt, in
+
+dem das Schuljahr zu Ende gegangen ist.
+7. Kantonale Schule französischer Sprache
+Art. 15
+Aufnahmekriterien
+Sind in der kantonalen Schule französischer Sprache nicht genügend Plätze vorhanden, werden die freien
+Plätze prioritär wie folgt vergeben an die
+a
+
+Kinder der französisch-, italienisch- oder romanischsprachigen Angestellten der
+Kantonsverwaltung und der Bundesverwaltung,
+
+b
+
+Kinder der französisch-, italienisch- oder romanischsprachigen Angestellten von Organisationen
+im Interesse des Bundes,
 
 c
 
-die Überwachung des Unterhalts und der Benützung der Schulanlagen (vgl. Art. 16);
+Kinder, die ihre Schulpflicht in französischer Sprache begonnen haben, und
 
 d
 
-die Festsetzung der jährlichen Unterrichtszeit, wobei die Ferienzeiten grundsätzlich ein Jahr zum
-voraus öffentlich bekanntzumachen sind;
+Kinder von französisch-, italienisch- oder romanischsprachigen Eltern.
+
+Art. 16
+Organisation
+1 Die Schulkommission ist für die strategischen und die Schulleitung für die operativen Aufgaben
+
+zuständig.
+2 Dem regionalen Schulinspektorat des französischen Kantonsteils obliegen die Beratung und der Vollzug
+
+der Qualitätssicherung der kantonalen Schule französischer Sprache.
+Art. 17
+Schulreglement
+Das Schulreglement regelt insbesondere
+a
+
+die Organisationsstruktur,
+
+b
+
+die ergänzenden Schulangebote, insbesondere die Tagesschulangebote,
+
+c
+
+die Einsetzung beratender Organe,
+
+d
+
+die Arbeitsweise der Schulkommission,
 
 e
 
-die Genehmigung der Unterrichtsorganisation (Stundenpläne, Blockzeiten, Festlegung der
-wöchentlichen und täglichen Unterrichtszeit) sowie von Schulreisen, Schulverlegungen und
-anderen besonderen Schulanlässen;
+Aufgaben, Kompetenzen und Zusammensetzung der Schulleitung,
 
 f
 
-die Kontrolle der Einhaltung der Unterrichtszeit;
+Aufgaben und Kompetenzen der Lehrkräfte und des administrativen und technischen Personals,
 
 g
 
-der Vollzug der ihr durch die Lehreranstellungsgesetzgebung übertragenen Aufgaben und
-Befugnisse;
+die Lehrerkonferenzen,
 
 h
 
-die Behandlung bzw. Weiterleitung von Beschwerden gemäss Artikel 27 und 28;
+Mitwirkung und die Information der Lehrkräfte,
 
 i
 
-die Erteilung von Verweisen an fehlbare Lehrkräfte;
+die Grundzüge der Hausordnung,
+
+j
+
+die Mitsprache der Lehrkräfte und der Schülerinnen und Schüler,
 
 k
 
-die Festlegung der an ihren Verhandlungen teilnehmenden Abordnung der Lehrerschaft gemäss
-Artikel 35 VSG [BSG 432.210] (Grösse, Berücksichtigung mehrerer Schulhäuser und Schulstufen,
-Geschlechterquote); [Fassung vom 10. 4. 2002]
+die Elternvertretung,
 
 l
 
-die Bewilligung des vorzeitigen Schuleintritts und die Rückstellung gemäss Artikel 22 VSG;
+die Benutzung der Schulanlagen für schulfremde Zwecke,
 
-m die Aufnahme und Zuweisung der Schülerinnen und Schüler an der Sekundarstufe I;
+m die Umsetzung von Qualitätsmanagement und Qualitätsentwicklung und
 n
 
-der Beschluss über Laufbahnentscheide von Schülerinnen und Schülern;
+den Erlass weiterer schulinterner Reglemente.
 
-o
+Art. 18
+Schulkommission
+1 Die Schulkommission besteht aus sieben Mitgliedern, wovon zwei vom Bund ernannt werden. Die
 
-die Zuweisung von Schülerinnen und Schülern in besondere Klassen und zum Spezialunterricht;
+übrigen Mitglieder werden durch die Erziehungsdirektion ernannt.
+2 Die Schulkommission konstituiert sich selbst. Sie bestimmt das Präsidium und das Vizepräsidium.
+3 Die Schulleitung nimmt mit beratender Stimme und mit Antragsrecht an den Sitzungen der
 
-p
+Schulkommission teil.
+Art. 19
+Schulleitung
+Die Schulleitung stellt die Lehrkräfte an.
+8. Steuerung, Zuständigkeiten und Aufsicht
+8.1 Steuerung
+Art. 20
+Berichterstattung der Gemeinde
+1 Die Gemeinden erstatten dem Kanton mindestens alle drei Jahre strukturiert Bericht über die
 
-die Zuweisung von Schülerinnen und Schülern zu fakultativen Unterrichtsangeboten;
+Ergebnisprüfung und die getroffenen Massnahmen.
+2 Der Kanton stellt den Gemeinden Instrumente für die Ergebnisprüfung zur Verfügung.
+3 Er bestimmt Schwerpunkte für die Berichterstattung.
 
-q
-
-die Bewilligung zum Besuch des zehnten Schuljahres gemäss Artikel 24 Absatz 2 VSG; [Fassung
-vom 10. 4. 2002]
-
-r
-
-die Behandlung von Dispensationsgesuchen von Schülerinnen und Schülern;
-
-s
-
-die Behandlung von wiederholten oder schweren Disziplinarverstössen von Schülerinnen und
-Schülern gemäss Artikel 28 VSG; [Fassung vom 10. 4. 2002]
-
-t
-
-die Einreichung von Strafanzeigen gemäss Artikel 32 Absatz 2 VSG; [Fassung vom 10. 4. 2002]
-
-u
-
-... [Aufgehoben am 10. 4. 2002]
-
-v
-
-... [Aufgehoben am 29. 10. 1997]
-
-w
-
-die Aufbewahrung amtlicher Dokumente und anderer wichtiger Schulakten;
-
-x
-
-der Datenschutz sowie die Datensicherung in der Schule in Zusammenarbeit mit der
-Aufsichtsstelle der Gemeinde.
-
+Art. 21
+Aus- und Weiterbildung der Gemeindeorgane
+Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und Weiterbildung der
+Schulkommissionsmitglieder.
+8.2 Aufsicht über die Sonderschulen und Heime
 Art. 22
-Delegation einzelner Befugnisse
-Die Schulkommission kann einen Ausschuss, das Präsidium oder die Schulleitung bevollmächtigen, in
-
-ihrem Namen die Befugnisse gemäss Artikel 21 Buchstaben c, f, r, w und x auszuüben. [Fassung vom 29.
-10. 1997]
-
-Art. 22a [Eingefügt am 28. 2. 2001]
-Aus- und Fortbildung
-Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und Fortbildung der
-Schulkommissionsmitglieder. [Fassung vom 27. 11. 2002]
+Die regionalen Schulinspektorate beraten und nehmen die Aufsicht über die vom Kanton geführten oder
+zugelassenen Sonderschulen und Heime im pädagogischen Bereich wahr, an denen auf Volksschulstufe
+unterrichtet wird.
+8.3 Erziehungsdirektion
 Art. 23
-Amtsgeheimnis
-1 Wer an einer Schulkommissionssitzung teilnimmt, hat über Angelegenheiten, die ihrer Natur nach oder
+Direktionsverordnungen
 
-kraft besonderer Vorschrift geheimzuhalten sind, Dritten gegenüber zu schweigen. Dies gilt ebenfalls für
-die durch ihre Delegation oder das Protokoll über die Verhandlungen orientierten Personen.
-2 Die Schulkommission beachtet das Datenschutzgesetz.
-
-VIa. Erziehungsdirektion [Eingefügt am 29. 10. 1997]
-Art. 23a [Eingefügt am 29. 10. 1997]
-Rechtsetzungsbefugnisse
-Die Erziehungsdirektion erlässt folgende Bestimmungen:
+Die Erziehungsdirektion regelt durch Direktionsverordnung:
 a
 
-Lehrpläne (Art. 12 Abs. 1 VSG [BSG 432.210]),
+die Lehrpläne (Art. 12 Abs. 1 VSG),
 
 b
 
-Bestimmungen über die Schülerbeurteilung (Art. 25 Abs. 2 VSG),
+die Schülerbeurteilung (Art. 25 Abs. 2 VSG),
 
 c
 
-Bestimmungen über das Übertrittsverfahren und über Schullaufbahnentscheide (Art. 26 Abs. 3
-und 4 VSG),
+das Übertrittsverfahren und die Schullaufbahnentscheide (Art. 26 Abs. 3 und 4 VSG),
 
 d
 
-Vorschriften über Absenzen und Dispensation (Art. 27 Abs. 2 und 4 VSG),
+die Absenzen und Dispensationen (Art. 27 Abs. 5 VSG),
 
 e
 
-Bestimmungen über Zusammenarbeitsformen (Art. 46 Abs. 3 VSG),
+die Zusammenarbeitsformen (Art. 46 Abs. 3 VSG),
 
 f
 
-Rahmenbestimmungen über Klassen- und Lektionenzahlen (Art. 47 Abs. 2 VSG),
+die Rahmenbestimmungen über Klassen- und Lektionenzahlen (Art. 47 Abs. 2 VSG),
 
 g
 
-Richtlinien für die Schülerzahlen (Art. 47 Abs. 3 VSG).
+die Richtlinien für die Schülerzahlen (Art. 47 Abs. 3 VSG).
 
-Art. 23b [Eingefügt am 29. 10. 1997]
+Art. 24
 Verfügungsbefugnisse, zuständige Stelle
-1 Das Amt für Kindergarten, Volksschule und Beratung [Fassung vom 27. 11. 2002] ist die zuständige Stelle
+1 Das Amt für Kindergarten, Volksschule und Beratung ist die zuständige Stelle der Erziehungsdirektion
 
-der Erziehungsdirektion für
+für
 a
 
 die Zuweisung zum Sekundarschulunterricht oder die Einführung eines entsprechenden
@@ -618,12 +609,12 @@ Unterrichtsangebots (Art. 7 Abs. 3 VSG),
 
 b
 
-die Bewilligung einer abweichenden Schulwochenzahl (Art. 8 Abs. 2 Bst. b VSG [BSG 432.210]),
+den Entscheid über das zur Verfügung stellen von Schulräumen für kirchlichen Unterricht (Art. 16
+Abs.3 VSG),
 
 c
 
-die Genehmigung der Gemeindebeschlüsse gemäss Artikel 47 Absatz 1 VSG (Art. 47 Abs. 2
-VSG),
+die Genehmigung der Beschlüsse gemäss Artikel 47 Absatz 1 VSG (Art. 47 Abs. 2 VSG),
 
 d
 
@@ -631,171 +622,83 @@ die Einführung und Aufhebung von Niveauunterricht (Art. 47 Abs. 5 VSG),
 
 e
 
-die Bewilligung von Privatschulen (Art. 65 Abs. 1 VSG).
+den Erlass von Verfügungen über die Erhöhung der Beiträge und die Ausweitung des Kreises der
+berechtigten Gemeinden (Art. 49a Abs. 3 VSG),
 
 f
 
-den Erlass von Verfügungen über die Schulung von Schülerinnen und Schülern aus anderen
-Kantonen (Art. 58 Abs. 1 VSG), [Eingefügt am 27. 11. 2002]
+die Erhebung und Analyse des Bedarfs an Ausbildungsplätzen (Art. 49i Abs. 1 VSG),
 
 g
 
-Begleitung und Auswertung von Schulversuchen (Art. 56 Abs. 4 VSG). [Eingefügt am 27. 11. 2002]
+den Abschluss der Leistungsvereinbarung mit der kantonalen Schule französischer Sprache (Art.
+49k Abs. 1 VSG),
 
-2 Die Schulinspektorate sind die zuständigen Stellen der Erziehungsdirektion für die Einführung und
+h
 
-Aufhebung von Förderunterricht (Art. 47 Abs. 5 VSG).
-3 ... [Aufgehoben am 27. 11. 2002]
-4 ... [Aufgehoben am 27. 11. 2002]
+den Vollzug der Volksschulgesetzgebung (Art. 53 VSG),
 
-VII. Gesundheits- und Beratungsdienste (Art. 59 bis 61 VSG)
+i
 
-Art. 24 [Fassung vom 10. 4. 2002]
-Schulärztlicher und -zahnärztlicher Dienst
-Für die Durchführung der schulärztlichen Untersuchungen gemäss den entsprechenden Spezialerlassen
-und der Schulzahnpflege gemäss Artikel 60 VSG [BSG 432.210] ist, vorbehältlich abweichender Regelung
-im Gemeindeerlass, die Schulkommission verantwortlich.
+den Abschluss der Leistungsverträge mit den beitragsberechtigten Privatschulen (Art. 67a Abs. 1
+VSG.
+
+2 Die französischsprachige Abteilung des Amtes für Kindergarten, Volksschule und Beratung nimmt die
+
+Zuständigkeiten gemäss Absatz 1 für den Berner Jura wahr.
+3 Die regionalen Schulinspektorate sind die zuständigen Stellen der Erziehungsdirektion für
+
+a
+
+die Einführung und Aufhebung von Förderunterricht (Art. 47 Abs. 5 VSG),
+
+b
+
+die Bewilligung von Privatunterricht (Art. 71 VSG).
+
+9. Gesundheits- und Beratungsdienste
 Art. 25
+Schulärztlicher und – zahnärztlicher Dienst
+Die Schulkommission sorgt für die Durchführung der schulärztlichen und schulzahnärztlichen
+Untersuchungen.
+Art. 26
 Beratung
 Wenn bei Schülerinnen und Schülern besondere schulische, familiäre oder persönliche Schwierigkeiten
 auftreten, ist der Rat der Erziehungsberatung, des kinder- und jugendpsychiatrischen Dienstes oder einer
 anderen Beratungsstelle einzuholen.
-Art. 25a [Eingefügt am 10. 4. 2002]
-Erziehungsberaterinnen und Erziehungsberater
-Der Regierungsrat regelt durch Verordnung die Ausbildung und Diplomierung der Erziehungsberaterinnen
-und Erziehungsberater.
-VIII. Schülerverzeichnis von Privatschulen (Art. 69 VSG)
-Art. 26
-Die nach VSG [BSG 432.210] zuständige Schulkommission hat die Pflicht, ein Verzeichnis der die
-Privatschulen besuchenden Schülerinnen und Schüler einzufordern und die Erfüllung der Schulpflicht zu
-überwachen.
-IX. Rechtspflege (Art. 72 VSG)
+10. Privatschulen
 Art. 27
-Beschwerden gegen Verfügungen der Schulkommission
-1 Die Schulkommission leitet Verwaltungsbeschwerden gegen ihre Verfügungen an das zuständige
+Schülerverzeichnis
 
-Schulinspektorat zur weiteren Behandlung und zum Entscheid zu.
-2 Beschwerden gegen die Entstehung und Beendigung von Lehreranstellungsverhältnissen werden dem
-
-zuständigen Regierungsstatthalteramt überwiesen.
+Die nach VSG zuständige Schulkommission hat die Pflicht, ein Verzeichnis der die Privatschulen
+besuchenden Schülerinnen und Schüler zu führen und die Erfüllung der Schulpflicht zu überwachen.
 Art. 28
-Beanstandungen über Lehrkräfte
-1 Beanstandungen von Eltern oder anderen Personen über die Amtsführung von Lehrkräften werden von
-
-der Schulkommission als aufsichtsrechtliche Anzeigen im Sinne von Artikel 101 des
-Verwaltungsrechtspflegegesetzes [BSG 155.21] behandelt.
-2 Betrifft die aufsichtsrechtliche Anzeige die Schulführung im engeren Sinne, wird sie an das
-
-Schulinspektorat weitergeleitet und von diesem behandelt.
-X. Übergangs- und Schlussbestimmungen (Art. 74 bis 78 VSG)
+Gewährung von Beiträgen
+Eine nachhaltige Nachfrage für die Gewährung von Beiträgen liegt vor, wenn die Privatschule von
+mindestens 100 Schülerinnen und Schülern besucht und seit mindestens 20 Jahren geführt wird.
 Art. 29
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Verordnung vom 9. Juni 1982 über die Planung und den Bau von Schulanlagen
-[Aufgehoben durch Änderung Volkschulverordnung BAG 02–27] :
-2. Verordnung vom 5. Juli 1989 über den Besuch von öffentlichen Kindergärten, Primar- und
-Mittelschulen durch bernische Schülerinnen und Schüler in andern Kantonen sowie durch
-ausserkantonale Schülerinnen und Schüler im Kanton Bern [Aufgehoben durch SchulgeldV
-vom 23. 5. 2001; BSG 430.171.1](Schulgeldverordnung):
-3. Kindergartenverordnung vom 30. Januar 1985 [BSG 432.111]:
-
-4. Verordnung vom 28. März 1973 über die besonderen Klassen der Primarschule
-[Aufgehoben, jetzt V vom 19. 9. 2007 über die besonderen Massnahmen im Kindergarten und in der
-Volksschule, BSG 432.271.1]:
-
-5. Mittelschulverordnung vom 19. Dezember 1984 [Aufgehoben durch MaturitätsschulV vom 27. 11.
-1996; BSG 433.111]:
-6. Verordnung vom 14. März 1984 über die Berufswahlvorbereitung der Schüler [Aufgehoben,
-jetzt V vom 9. 11. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung; BSG
-435.111]:
-
+1. Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der
+Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ; [BSG 152.221.181])
+2. Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV [BSG 430.251.0])
+3. Verordnung vom 19. September 2007 über die besonderen Massnahmen im Kindergarten und in
+der Volksschule (BMV [BSG 432.211.1])
+11. Übergangs- und Schlussbestimmungen
 Art. 30
 Aufhebung von Erlassen
-1 Folgende Erlasse werden aufgehoben:
-
-1. Primarschulverordnung vom 19. Dezember 1984:
-–
-
-auf den 1. August 1994;
-
-2. Verordnung vom 21. September 1983 über die Ausstellung von Schulzeugnissen und die
-Promotion an den deutschsprachigen Primarschulen:
-–
-
-Artikel 17 auf den 1. August 1994,
-
-–
-
-die übrigen Artikel auf den 1. August 1996;
-
-3. Verordnung vom 24. November 1982 über die Promotionen und die Ausstellung von
-Schulzeugnissen an den französischsprachigen Primarschulen:
-–
-
-Artikel 12 auf den 1. August 1994,
-
-–
-
-die übrigen Artikel auf den 1. August 1996.
-
-2 Vorbehalten bleibt die gestaffelte Inkraftsetzung der neuen Bestimmungen der Erziehungsdirektion über
-
-die Schülerbeurteilung. [Fassung vom 9. 10. 1996]
+Folgende Erlasse werden aufgehoben:
+1. Verordnung über die Organisation der kantonalen französischsprachigen Schule in Bern (BSG
+430.102.111),
+2. Verordnung vom 29. November 1995 über das Schulinspektorat (BSG 430.141.1),
+3. Volksschulverordnung vom 4. August 1993 (VSV) (BSG 432.211.1).
 Art. 31
-Anpassung der Gemeindereglemente
-Die Gemeinden passen ihre Reglemente bis zu Beginn des Schuljahres 1996/97 den Bestimmungen der
-Volksschulgesetzgebung an.
-Art. 32
 Inkrafttreten
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 auf den 1. August 1994 in Kraft.
-2 Die Artikel 2 bis 4 treten auf den 1. August 1996 in Kraft.
-
-Bern, 4. August 1993
+Diese Verordnung tritt am 1. August 2008 in Kraft.
+Bern, 28. Mai 2008
 Im Namen des Regierungsrates
-Der Präsident: Fehr
+Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Anhang
-4.8.1993 V
-GS 1993/511, in Kraft am 1. 8. 1994
-Änderungen
-9.10.1996 V
-BAG 96–84, in Kraft am 1. 1. 1997
-29.10.1997 V
-BAG 97–86, in Kraft am 1. 1. 1998
-
-16.12.1998 V
-Gemeindeverordnung, BAG 99–7 (Art. 150), in Kraft am 1. 1. 1999
-28.2.2001 V
-über die Anstellung der Lehrkräfte, BAG 01–27 (II.), in Kraft am 1. 8. 2001
-III.
-Übergangsbestimmungen
-1. Wer auf den 1. 8. 2001 mit 0 Erfahrungsstufen in den Schuldienst eintritt, erhält, gestützt auf Art.
-8 Abs. 5 des Lehreranstellungsdekrets (LAD) eine zusätzliche Erfahrungsstufe angerechnet.
-2. Lehrkräfte im Bereich der höheren Berufsbildung, die bisher in die Gehaltsklasse 16 eingereiht
-waren und neu der Gehaltsklasse 15 zugewiesen werden, erhalten zusätzliche Erfahrungsstufen
-angerechnet, um das bisherige Gehalt zu wahren.
-Keinen Anspruch auf Besitzstandwahrung hat, wer bereits das Maximum an Erfahrungsstufen
-angerechnet erhält.
-10.4.2002 V
-BAG 02–27, in Kraft am 1. 1. 2002 bzw. am 1. 8. 2002
-IV.
-Diese Änderung tritt wie folgt in Kraft:
-a
-
-rückwirkend auf den 1. Januar 2002:
-Ingress, Titel Va, Artikel 16a, Artikel 24, Artikel 25 a, Abschnitt II und Abschnitt III,
-
-b
-
-auf den 1. August 2002:
-Artikel 5, 13, Titel V, Artikel 16, 17, 18 und 21.
-
-27.11.2002 V
-über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in Kraft am 1. 1.
-2003
-19.2.2003 V
-BAG 03–27, in Kraft am 1. 8. 2003
-15.6.2005 V
-über die Anstellung der Lehrkräfte, BAG 05–61 (II.), in Kraft am 1. 8. 2005
-28.3.2007 V
-über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
+28.5.2008 V
+BAG 08–63, in Kraft am 1. 8. 2008
