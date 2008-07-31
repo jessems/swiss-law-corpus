@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "416.011"
 title: "Standeskommissionsbeschluss über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-10-09"
-source: "https://www.lexfind.ch/tolv/5118/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/5120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1386"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 416.011
 
@@ -83,14 +83,14 @@ Bietet eine Ausbildungsstätte ein Internat an, können nur diese Pensionskosten
 geltend gemacht werden.
 
 1 Mit Revisionen vom 18. April 2000, 3. Februar 2004, 27. Juni 2006, 12. September 2006, 20. Februar
-2007 und 9. Oktober 2007.
+2007, 9. Oktober 2007 und 11. August 2008.
 2 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Ausbildungs- und
 Lebenshaltungskosten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 416.011
 
@@ -160,7 +160,7 @@ Sofern die Eltern geschieden sind, sind die Einkommens- und Vermögensverhältni
 3. Februar 2004 (Inkrafttreten: 1. August 2004). Abgeändert (Abs. 4) durch StKB vom 27. Juni 2006.
 Abgeändert (Abs. 5) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 416.011
 
@@ -228,7 +228,7 @@ Abgeändert (Abs. 3) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar
 
 Ausnahmefälle
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 416.011
 
@@ -279,27 +279,48 @@ Stipendium und Studiendarlehen zusammen dürfen die anrechenbaren Kosten nicht
 überschreiten.
 Art. 11 3
 
-Ausbildungsstätten
+Schulgelder
+
+1
 
 Schulgeldbeiträge werden ausgerichtet an:
 a) Ausbildungsstätten, mit deren Träger Vereinbarungen bestehen;
-b) Ausbildungsstatten, welche in interkantonalen Vereinbarungen erfasst sind;
+b) Ausbildungsstätten, welche in interkantonalen Vereinbarungen erfasst sind;
 c) weitere von der Standeskommission gemäss Anhang III anerkannte Ausbildungsstätten.
-Art. 12 4
+2
 
-Inkrafttreten
+Für die Rückzahlung von Schulgeldern gemäss Art. 12 Abs. 2 des Gesetzes über
+Ausbildungsbeiträge richtet sich die Berechnung der zumutbaren Eigenleistungen
+nach den Art. 2 bis 6 dieses Standeskommissionsbeschlusses.
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. August
-1994 in Kraft.
 1 Abgeändert (Abs. 5) durch StKB vom 27. Juni 2006. Abgeändert durch StKB vom 24. Oktober 2006.
 2 Abgeändert durch StKB vom 24. Oktober 2006.
-3 Abgeändert durch StKB vom 27. Juni 2006.
-4 Abgeändert durch StKB vom 24. Oktober 2006.
+3 Abgeändert durch StKB vom 27. Juni 2006. Angefügt (Abs. 2 und 3) durch StKB vom 11. August
+2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 5
 
 416.011
+
+3
+
+Für Kantonseinwohner, die zu Beginn der Ausbildung das 40. Altersjahr erfüllt haben, gilt abweichend zur Regelung gemäss Abs. 2 dieses Artikels:
+a) Art. 5 Abs. 5 dieses Standeskommissionsbeschlusses gelangt nicht zur Anwendung;
+b) sie zahlen das Schulgeld stets zurück, wenn die letzte definitive Steuerveranlagung älter als drei Jahre ist.
+Art. 12 1
+Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. August
+1994 in Kraft.
+
+1 Abgeändert durch StKB vom 24. Oktober 2006.
+
+Inkrafttreten
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
+
+416.011
+
+6
 
 Anhang l 1
 Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 7
@@ -440,11 +461,11 @@ Je weitere Fr. 1000.— anrechenbares Einkommen erhöht sich der zumutbare Elter
 
 1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 416.011
 
-6
+7
 
 Anhang II 1
 Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 7
@@ -589,10 +610,11 @@ Je weitere Fr. 2000.— anrechenbares Einkommen erhöht sich der zumutbare Elter
 
 1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-7
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 416.011
+
+8
 
 Anhang III 1
 1
