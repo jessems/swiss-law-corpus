@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/126758/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/126771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -313,11 +313,11 @@ f
 
 beaufsichtigt den gymnasialen Unterricht im 9. Schuljahr.
 
-2 Die Schulinspektorinnen und Schulinspektoren sind dem Amt für Kindergarten, Volksschule und
+2 Es betreut die Leistungsvereinbarung mit der kantonalen Schule französischer Sprache. [Fassung vom
 
-Beratung unterstellt. Die Aufsicht und Beratung im Volksschulbereich wird von den regionalen
-Schulinspektoraten im Rahmen der durch die Gesetzgebung übertragenen Kompetenzen wahrgenommen.
-Die regionalen Schulinspektorate bilden die Konferenz der Schulinspektorinnen und Schulinspektoren.
+28. 5. 2008]
+3 Das Schulinspektorat und die Erziehungsberatung sind regional organisiert. [Eingefügt am 28. 5. 2008]
+
 Art. 11
 Mittelschul- und Berufsbildungsamt (MBA)
 1 Das Mittelschul- und Berufsbildungsamt
@@ -325,15 +325,13 @@ Mittelschul- und Berufsbildungsamt (MBA)
 a
 
 ist verantwortlich für die Erledigung der Erziehungsdirektion übertragenen Aufgaben im Bereich
-der Maturitäts- und Fachmittelschulen mit Fachmaturität [Fassung vom 23. 6. 2004] und der
-Berufsbildung,
+der Mittelschul– und der Berufsbildung, [Fassung vom 7. 11. 2007]
 
 b
 
-entwickelt, organisiert und beaufsichtigt die Maturitätsschulen und Fachmittelschulen mit
-Fachmaturität sowie die Berufsbildung, die Weiterbildung und die Berufsberatung nach den
-interkantonalen Vorschriften und nach den Vorschriften des Bundes und des Kantons, [Fassung
-vom 5. 3. 2008]
+entwickelt, organisiert und beaufsichtigt die Mittelschulen [Fassung vom 7. 11. 2007] sowie die
+Berufsbildung, die Weiterbildung und die Berufsberatung nach den interkantonalen Vorschriften
+und nach den Vorschriften des Bundes und des Kantons, [Fassung vom 5. 3. 2008]
 
 c
 
@@ -344,9 +342,9 @@ und des Bundes,
 
 d
 
-sorgt für die Sekretariate des Berufsbildungsrats, der kantonalen Maturitätskommission, der
-kantonalen Berufsmaturitätskommission und der kantonalen Fachmaturitätskommission.
-[Fassung vom 5. 4. 2005]
+sorgt für die Sekretariate des Berufsbildungsrats, der Kommission Gymnasium–Hochschulen, der
+kantonalen Maturitätskommission, der kantonalen Berufsmaturitätskommission und der
+kantonalen Prüfungskommission Fachmittelschulen, [Fassung vom 7. 11. 2007]
 
 e
 
@@ -435,9 +433,9 @@ der Ausbildungsbeiträge,
 b
 
 ist verantwortlich für die Verarbeitung der Gehälter der kommunalen Lehrkräfte sowie der
-Lehrkräfte und des Personals der Maturitätsschulen, der Fachmittelschulen mit Fachmaturität
-[Fassung vom 23. 6. 2004] und der Schulen und Institutionen der Berufsbildung, soweit diese
-Aufgabe nicht einem Amt oder einer anderen Organisationseinheit übertragen ist,
+Lehrkräfte und des Personals der Mittelschulen [Fassung vom 7. 11. 2007] und der Schulen und
+Institutionen der Berufsbildung, soweit diese Aufgabe nicht einem Amt oder einer anderen
+Organisationseinheit übertragen ist,
 
 c
 
@@ -576,13 +574,13 @@ I Organigramm der Erziehungsdirektion
 II Konferenzen und Kommissionen der Erziehungsdirektion
 
 Anhang II
-Konferenzen und Kommissionen der Erziehungsdirektion
-
+Kommissionen der Erziehungsdirektion [Titel Fassung vom 28. 5 .2008]
 1.
 
 Generalsekretariat
 
 1.1 Französischsprachige Koordinationskonferenz [Fassung vom 5. 3. 2008]
+
 1.2 ... [Aufgehoben am 5. 3. 2008]
 1.3 ... [Aufgehoben am 5. 3. 2008]
 1.4 ... [Aufgehoben am 5. 3. 2008]
@@ -590,15 +588,19 @@ Generalsekretariat
 
 Amt für Kindergarten, Volksschule und Beratung
 
-2.1 Commission de l'Ecole cantonale de langue française de Berne
+2.1 Kommission für Lehrplan- und Lehrmittelfragen – LPLMK [Fassung vom 28. 5. 2008]
 2.2 Commission des moyens d'enseignement et des plans d'études - COMEO
-2.3 Kommission für Lehrplan- und Lehrmittelfragen - LPLMK
+2.3 Erziehungsberatungskommission für den deutschsprachigen Kantonsteil [Fassung vom 28. 5.
+2008]
+
 2.4 Commission de surveillance des services psychologiques pour enfants de la partie francophone
-2.5 Erziehungsberatungskommission für den deutschsprachigen Kantonsteil
-2.6 Konferenz der Leiterinnen und Leiter der Erziehungsberatungsstellen - LKEB
-2.7 Ausbildungskommission (für Erziehungsberaterinnen und Erziehungsberater)
+2.5 Ausbildungskommission (für Erziehungsberaterinnen und Erziehungsberater) [Fassung vom 28.
+5. 2008]
+
+2.6 Commission de l'Ecole cantonale de langue française de Berne [Fassung vom 28. 5. 2008]
+2.7 ... [Aufgehoben am 28. 5. 2008]
 2.8 ... [Aufgehoben am 5. 3. 2008]
-2.9 Konferenz der Schulinspektorinnen und Schulinspektoren - IK
+2.9 ... [Aufgehoben am 28. 5. 2008]
 2.10 ... [Aufgehoben am 28. 3. 2007]
 2.11 ... [Aufgehoben am 28. 3. 2007]
 3.
@@ -606,12 +608,12 @@ Amt für Kindergarten, Volksschule und Beratung
 Mittelschul- und Berufsbildungsamt
 
 3.1 ... [Aufgehoben am 30. 6. 2004]
-3.2 Commission de l'école de maturité spécialisée [Fassung vom 9. 11. 2005]
-3.3 Commission du gymnase français de Bienne
+3.2 ... [Aufgehoben am 7. 11. 2007]
+3.3 Commission du gymnase français [Fassung vom 7. 11. 2007]
 3.4 Kantonale Maturitätskommission - KMK
-3.5 Kantonale Fachmaturitätskommission–KFMK [Fassung vom 5. 4. 2005]
-3.6 Kommission für das deutschsprachige Gymnasium in Biel [Fassung vom 9. 11.2005]
-3.7 Kommission für das Gymnasium Alpenstrasse Biel
+3.5 Kantonale Prüfungskommission Fachmittelschulen – KPFMS [Fassung vom 7. 11. 2007]
+3.6 Kommission für das Seeland Gymnasium Biel [Fassung vom 7. 11. 2007]
+3.7 Kommission für das Gymnasium Alpenstrasse [Fassung vom 7. 11. 2007]
 3.8 ... [Aufgehoben am 9. 11. 2005]
 3.9 Kommission für das Gymnasium Burgdorf
 3.10 Kommission für das Gymnasium Hofwil
@@ -619,36 +621,35 @@ Mittelschul- und Berufsbildungsamt
 3.12 Kommission für das Gymnasium Köniz-Lerbermatt [Fassung vom 9. 11.2005]
 3.13 ... [Aufgehoben am 9. 11. 2005]
 3.14 Kommission für das Gymnasium Thun-Schadau
-3.15 Kommission für das Gymnasium Thun-Seefeld [Fassung vom 9. 11. 2005]
-3.16 Kommission für die Gymnasien Bern-Kirchenfeld
-3.17 Kommission für das Gymnasium Bern-Neufeld [Fassung vom 9. 11. 2005]
+3.15 Kommission für das Gymnasium Seefeld [Fassung vom 7. 11. 2007]
+3.16 Kommission für das Gymnasium Kirchenfeld [Fassung vom 7. 11. 2007]
+3.17 Kommission für das Gymnasium Neufeld [Fassung vom 7. 11. 2007]
 3.18 Kommission für das Bildungszentrum Sekundarstufe II Langenthal
-3.19 Kommission für die Berner Maturitätsschule für Erwachsene
-3.20 Konferenz der Leiterinnen und Leiter der kantonalen Fachmittelschulen mit Fachmaturität-FMSK
-[Fassung vom 5. 4. 2005]
-
-3.21 Rektorinnen- und Rektorenkonferenz - RRK
+3.19 ... [Aufgehoben am 7. 11. 2007]
+3.20 Konferenz der Leitungen der Fachmittelschulen – KLFMS [Fassung vom 7. 11. 2007]
+3.21 Konferenz der Schulleitungen der Gymnasien – KSG [Fassung vom 7. 11. 2007]
 3.22 Berufsbildungsrat - BBR
 3.23 Konferenz der Berufsfachschulen des Kantons Bern – KKB [Fassung vom 9. 11. 2005]
-
 3.24 Kantonale Berufsmaturitätskommission - KBMK
-3.25 Kommission für die Gewerblich-Industrielle Berufsschule Bern
-3.26 Kommission für die Schule für Gestaltung Bern und Biel
-3.27 Kommission für die Berufs-, Fach- und Fortbildungsschule Bern
-3.28 Kommission für die Lehrwerkstätten Bern
+
+3.25 Schulrat [Fassung vom 7. 11. 2007] für die Gewerblich-Industrielle Berufsschule Bern
+3.26 Schulrat [Fassung vom 7. 11. 2007] für die Schule für Gestaltung Bern und Biel
+3.27 ... [Aufgehoben am 7. 11. 2007]
+3.28 Schulrat für die Lehrwerkstätten Bern [Fassung vom 7. 11. 2007]
 3.29 ... [Aufgehoben am 9. 11. 2005]
 3.30 ... [Aufgehoben am 9. 11. 2005]
-3.31 Kommission für die Wirtschaftsmittelschule Bern
-3.32 Kommission für die Schule für Holzbildhauerei
-3.33 Kommission für das Berufsbildungszentrum Biel-Bienne
-3.34 Kommission für die Gewerblich-Industrielle Berufsschule Burgdorf-Langnau
-3.35 Kommission für das Berufs- und Weiterbildungszentrum Lyss
-3.36 Kommission für die Gewerblich-Industrielle Berufsschule Thun
-3.37 Kommission für die Schlossbergschule Spiez [Fassung vom 9. 11. 2005]
-3.38 Commission du Centre professionnel artisanal et industriel du Jura bernois
-3.39 Commission du Centre professionnel commercial du Jura bernois
-3.40 Commission de l'école supérieure de commerce de La Neuveville
-3.41 Commission de l'école supérieure de commerce de St-Imier
+3.31 Schulrat [Fassung vom 7. 11. 2007] für die Wirtschaftsmittelschule Bern
+3.32 Schulrat für die Schule für Holzbildhauerei [Fassung vom 7. 11. 2007]
+3.33 Schulrat [Fassung vom 7. 11. 2007] für das Berufsbildungszentrum Biel-Bienne
+3.34 Schulrat [Fassung vom 7. 11. 2007] für die Gewerblich-Industrielle Berufsschule BurgdorfLangnau
+3.35 Schulrat [Fassung vom 7. 11. 2007] für das Berufs- und Weiterbildungszentrum Lyss
+3.36 Schulrat [Fassung vom 7. 11. 2007] für die Gewerblich-Industrielle Berufsschule Thun
+3.37 Schulrat [Fassung vom 7. 11. 2007] für die Schlossbergschule Spiez [Fassung vom 9. 11. 2005]
+3.38 Conseil d’école [Fassung vom 7. 11. 2007] du Centre professionnel artisanal et industriel du Jura
+bernois
+3.39 Conseil d’école [Fassung vom 7. 11. 2007] du Centre professionnel commercial du Jura bernois
+3.40 Conseil d’école [Fassung vom 7. 11. 2007] de l'école supérieure de commerce de La Neuveville
+3.41 Conseil d’école [Fassung vom 7. 11. 2007] de l'école supérieure de commerce de St-Imier
 3.42 Kantonale Prüfungskommission Oberland - KPK I
 3.43 Kantonale Prüfungskommission Bern-Mittelland - KPK II
 3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
@@ -659,14 +660,25 @@ Mittelschul- und Berufsbildungsamt
 –
 3.75
 4. Amt für Hochschulen
-4.1 Kirchlich-theologische Maturitätskommission []
+4.1 Kirchlich-theologische Maturitätskommission [Fassung vom 5. 3. 2008]
 4.2 Koordinationskonferenz Universität - Erziehungsdirektion - BEDUNI
+4.3 Koordinationskonferenz Berner Fachhochschule – Erziehungsdirektion BEFHERZ [Fassung vom
+5. 3. 2008]
+
+4.4 Koordinationskonferenz Pädagogische Hochschule – Erziehungsdirektion PÄDHERZ [Fassung
+vom 5. 3. 2008]
+
+4.5 Commission des congés de formation pour la partie francophone du canton [Fassung vom 5. 3.
+2008]
+
+4.6 Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil [Fassung vom 5. 3. 2008]
 4.7– ... [Aufgehoben am 28. 3. 2007]
 4.11
 4.12 ... [Aufgehoben am 30. 6. 2004]
 4.13 ... [Aufgehoben am 30. 6. 2004]
 4.14 ... [Aufgehoben am 28. 3. 2007]
 4.15 ... [Aufgehoben am 28. 3. 2007]
+
 4.16 ... [Aufgehoben am 30. 6. 2004]
 bis
 4.18
@@ -675,7 +687,6 @@ bis
 4.21 ... [Aufgehoben am 30. 6. 2004]
 4.22 ... [Aufgehoben am 28. 3. 2007]
 4.23 ... [Aufgehoben am 5. 3. 2008]
-
 4.24 ... [Aufgehoben am 5. 3. 2008]
 4.25 ... [Aufgehoben am 30. 6. 2004]
 4.26 ... [Aufgehoben am 30. 6. 2004]
@@ -720,6 +731,7 @@ BAG 03–88, in Kraft am 1. 1. 2004
 30.6.2004 V
 BAG 04–55, in Kraft am 1. 9. 2004 bzw. 1. 1. 2005
 IV.
+
 1. Die Änderungen des Artikels 9 Absatz 1 Buchstaben v und w, des Artikels 11 Absatz 1
 Buchstaben e und f, des Anhangs II Ziffern 1.1 und 3.75 sowie Abschnitt II, Ziffer 8 treten am 1.
 Januar 2005 in Kraft.
@@ -729,7 +741,6 @@ Januar 2005 in Kraft.
 15.6.2005 V
 über die Anstellung der Lehrkräfte, BAG 05–61 (II.), in Kraft am 1. 8. 2005
 2.11.2005 V
-
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 9.11.2005 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–136 (Art. 151), in Kraft am 1.
@@ -740,3 +751,7 @@ Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
 5.3.2008 V
 BAG 08–32, in Kraft am 1. 5. 2008
+7.11.2007 V
+Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
+28.5.2008 V
+Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
