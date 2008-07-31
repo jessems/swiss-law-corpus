@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsgesetz, FZG)"
 short: "FZG"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20071201-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenvorsorge
 831.42
 
 (Freizügigkeitsgesetz, FZG)
-vom 17. Dezember 1993 (Stand am 1. Dezember 2007)
+vom 17. Dezember 1993 (Stand am 1. August 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34quater und 64 der Bundesverfassung1,2
@@ -106,10 +106,10 @@ Erhaltung des Vorsorgeschutzes in anderer Form
 
 sorgeeinrichtung mitzuteilen, in welcher zulässigen Form sie den Vorsorgeschutz
 erhalten wollen.
-2 Bleibt diese Mitteilung aus, so hat die Vorsorgeeinrichtung frühestens sechs Mona-
+2 Bleibt diese Mitteilung aus, so hat die Vorsorgeeinrichtung frühestens sechs Mo-
 
-te, spätestens aber zwei Jahre nach dem Freizügigkeitsfall die Austrittsleistung samt
-Zins der Auffangeinrichtung (Art. 60 BVG7) zu überweisen.8
+nate, spätestens aber zwei Jahre nach dem Freizügigkeitsfall die Austrittsleistung
+samt Zins der Auffangeinrichtung (Art. 60 BVG7) zu überweisen.8
 2bis Treten die Versicherten in eine neue Vorsorgeeinrichtung ein, so müssen die
 Freizügigkeitseinrichtungen das Vorsorgekapital für die Erhaltung des Vorsorgeschutzes der neuen Vorsorgeeinrichtung überweisen. Die Versicherten melden:
 
@@ -346,10 +346,10 @@ Fassung gemäss Ziff. I 11 des BG vom 19. März 1999 über das Stabilisierungspr
 
 Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
-2 Das
+2 Das Sparguthaben ist die Summe aller im Hinblick auf Altersleistungen gutge-
 
-Sparguthaben ist die Summe aller im Hinblick auf Altersleistungen gutgeschriebenen Beiträge des Arbeitgebers oder der Arbeitgeberin und der versicherten Person sowie der sonstigen Einlagen; sämtliche Zinsen sind zu berücksichtigen.
-
+schriebenen Beiträge des Arbeitgebers oder der Arbeitgeberin und der versicherten
+Person sowie der sonstigen Einlagen; sämtliche Zinsen sind zu berücksichtigen.
 3 Das Deckungskapital ist nach anerkannten Regeln der Versicherungsmathematik
 
 im Anwartschaftsdeckungsverfahren gemäss dem Grundsatz der Bilanzierung in
@@ -436,8 +436,9 @@ Beitrag zur Behebung einer Unterdeckung.17
 3 Sofern das Reglement diesen Abzug in Beitragsprozenten vorsieht, können auch
 
 im Reglement vorgesehene Aufwendungen zur Finanzierung der Anpassung der
-laufenden Renten an die Preisentwicklung nach Artikel 36 BVG18 sowie der Mindestleistungen für Versicherungsfälle während der Übergangszeit nach Artikel 33
-BVG von den Beiträgen der versicherten Person abgezogen werden.19
+laufenden Renten an die Preisentwicklung nach Artikel 36 BVG18 sowie der
+Mindestleistungen für Versicherungsfälle während der Übergangszeit nach Artikel
+33 BVG von den Beiträgen der versicherten Person abgezogen werden.19
 4 Beiträge zur Finanzierung von Leistungen nach Absatz 2 Buchstaben a–c können
 
 nur dann von den Beiträgen der versicherten Person abgezogen werden, wenn der
@@ -562,8 +563,9 @@ ist deren Höhe und der Zeitpunkt ihrer Fälligkeit für die Berechnung massgebe
 
 b.
 
-Zeitpunkt und Höhe der letzten, vor der Eheschliessung bekannten Eintrittsleistung in ein neues Vorsorgeverhältnis; ist keine solche Eintrittsleistung bekannt, so gelten das Datum des Beginns des Vorsorgeverhältnisses
-und der Wert Null.
+Zeitpunkt und Höhe der letzten, vor der Eheschliessung bekannten Eintrittsleistung in ein neues Vorsorgeverhältnis; ist keine solche Eintrittsleistung
+bekannt, so gelten das Datum des Beginns des Vorsorgeverhältnisses und
+der Wert Null.
 
 Vom Wert nach Buchstabe a werden der Wert gemäss Buchstabe b und allfällige
 dazwischenliegende Einmaleinlagen samt Zins bis zum Zeitpunkt gemäss Buchstabe a abgezogen. Die Tabelle gibt an, welcher Teil des errechneten Betrags als
@@ -870,11 +872,13 @@ Geltungsbereich
 
 1 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
 
-der Schweiz oder eines oder mehrerer Mitgliedstaaten der Europäischen Gemeinschaft im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder eines Mitgliedstaates der Europäischen Gemeinschaft sind
-oder als Staatenlose oder Flüchtlinge in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen, sowie für deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich dieses Gesetzes auch die
-die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen
-des Abkommens vom 21. Juni 199951 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung
-des Protokolls vom 26. Oktober 200452 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.53
+der Schweiz oder eines oder mehrerer Mitgliedstaaten der Europäischen Gemeinschaft im Bereich der sozialen Sicherheit gelten oder galten, soweit sie
+Staatsangehörige der Schweiz oder eines Mitgliedstaates der Europäischen Gemeinschaft sind oder als Staatenlose oder Flüchtlinge in der Schweiz oder im Gebiet
+eines Mitgliedstaates der Europäischen Gemeinschaft wohnen, sowie für deren
+Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich dieses
+Gesetzes auch die die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen des Abkommens vom 21. Juni 199951 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der
+Fassung des Protokolls vom 26. Oktober 200452 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.53
 2 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
 
 der Schweiz, Islands, Liechtensteins oder Norwegens im Bereich der sozialen
@@ -1030,11 +1034,8 @@ Art. 27
 
 Zeitpunkt des Eintritts in eine Vorsorgeeinrichtung beziehungsweise des Austritts
 aus einer solchen gilt.
-2 Die formelle Anpassung der Verträge und Reglemente muss spätestens fünf Jahre
-nach Inkrafttreten dieses Gesetzes abgeschlossen sein.
-3 Versicherungstechnische Fehlbeträge, die sich als Folge dieses Gesetzes ergeben,
+2 et 3 ... 65
 
-müssen spätestens zehn Jahre nach dessen Inkrafttreten abgebaut sein.
 Art. 28
 
 Referendum und Inkrafttreten
@@ -1042,13 +1043,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199565
+Datum des Inkrafttretens: 1. Januar 199566
 
 61
 62
 63
 64
 65
+66
 
 16
 
@@ -1057,29 +1059,31 @@ SR 0.632.31
 Ursprünglich 8. Abschn.
 Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
 (AS 1999 1118 1144; BBl 1996 I 1).
+Aufgehoben durch Ziff. II 42 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 BRB vom 3. Okt. 1994 (AS 1994 2394)
 
 Freizügigkeitsgesetz
 
 831.42
 
-Schlussbestimmung der Änderung vom 18. Dez. 199866
+Schlussbestimmung der Änderung vom 18. Dez. 199867
 Die Artikel 24a und 24b des Freizügigkeitsgesetzes vom 17. Dezember 1993 gelten
 sinngemäss für Vorsorgeeinrichtungen, die Vorsorge- oder Freizügigkeitsguthaben
 führen, welche aus der Zeit vor dem Inkrafttreten dieser Änderung des Freizügigkeitsgesetzes stammen.
 
-Schlussbestimmungen der Änderung vom 14. Dezember 200167
+Schlussbestimmungen der Änderung vom 14. Dezember 200168
 1 Artikel 5a Buchstaben a und b Ziffer 1 tritt fünf Jahre nach Inkrafttreten des Frei-
 
-zügigkeitsabkommens68 in Kraft.
+zügigkeitsabkommens69 in Kraft.
 2 Artikel 5a Buchstaben a und b Ziffer 2 tritt fünf Jahre nach Inkrafttreten des revi-
 
-dierten EFTA-Abkommens69 in Kraft.
+dierten EFTA-Abkommens70 in Kraft.
 
-66
 67
 68
 69
+70
 
 AS 1999 1384; BBl 1998 5569
 AS 2002 685; BBl 2001 4963
@@ -1095,11 +1099,11 @@ Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 Anhang
 
 Änderung des bisherigen Rechts
-1. Das Zivilgesetzbuch70 wird wie folgt geändert:
-Art. 89bis Abs. 4 71
+1. Das Zivilgesetzbuch71 wird wie folgt geändert:
+Art. 89bis Abs. 4 72
 ...
 
-2. Das Obligationenrecht72 wird wie folgt geändert:
+2. Das Obligationenrecht73 wird wie folgt geändert:
 Art. 331 Randtitel, Abs. 1, 3 und 4
 ...
 Art. 331a
@@ -1113,9 +1117,9 @@ Art. 361 Abs. 1
 Art. 362 Abs. 1
 ...
 
-70
 71
 72
+73
 
 18
 
@@ -1127,39 +1131,42 @@ Freizügigkeitsgesetz
 
 831.42
 
-3. Das Bundesgesetz vom 25. Juni 198273 über die berufliche Alters-,
+3. Das Bundesgesetz vom 25. Juni 198274 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge wird wie folgt geändert:
-Art. 5 Abs. 2 zweiter Satz74
+Art. 5 Abs. 2 zweiter Satz75
 ...
 Art. 10 Abs. 3 erster Satz
 ...
-Art. 15 Abs. 1 Bst. b
+Art. 15 Abs. 1 Bst. b76
 ...
 Art. 27
 ...
 Art. 28–30
 Aufgehoben
-Art. 56 Abs. 1 Bst. c und d75
+Art. 56 Abs. 1 Bst. c und d77
 ...
-Art. 59 Abs. 276
+Art. 59 Abs. 278
 ...
 Art. 60 Abs. 5
 ...
-Art. 70 Abs. 3
+Art. 70 Abs. 379
 ...
-Art. 72 Abs. 377
+Art. 72 Abs. 380
 ...
-
-73
 74
 75
 76
 77
+78
+79
+80
 
 SR 831.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Dieser Abs. hat heute eine neue Fassung.
+Dieser Bst. hat heute eine neue Fassung.
 Dieser Art. hat heute eine neue Fassung.
 Dieser Art. hat heute eine neue Fassung.
+Dieser Abs. ist heute aufgehoben.
 Dieser Abs. hat heute eine neue Fassung.
 
 19
