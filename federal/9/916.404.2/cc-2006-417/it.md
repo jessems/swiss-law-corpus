@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti per il traffico di animali
 916.404.2
 
 (OEm-BDTA)
-del 16 giugno 2006 (Stato 1° gennaio 2008)
+del 16 giugno 2006 (Stato 1° agosto 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15b della legge del 1° luglio 19661 sulle epizoozie,
@@ -26,12 +26,7 @@ Art. 12
 Campo d’applicazione
 
 La presente ordinanza disciplina gli emolumenti:
-a.
-
-riscossi presso i detentori di animali per l’identificazione e la registrazione
-degli animali ad unghia fessa, nonché per la registrazione del traffico di
-animali nella banca dati sul traffico di animali;
-
+a.3 i detentori di animali secondo i numeri 1–7 dell’allegato;
 b.
 
 riscossi dai servizi ufficiali per estratti di dati o per la loro valutazione ai
@@ -39,13 +34,15 @@ sensi del numero 9 dell’allegato;
 
 c.
 
-riscossi presso terzi per la consultazione di dati ai sensi del numero 8 dell’allegato.
+riscossi presso terzi per la consultazione di dati ai sensi del numero 8 dell’allegato;
 
+d.4 le organizzazioni di allevamento, di produttori e di produzione con label,
+nonché i servizi d’igiene veterinaria secondo il numero 8 dell’allegato.
 Art. 2
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20043 sugli emolumenti (OgeEm).
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20045 sugli emolumenti (OgeEm).
 Art. 3
 
 Riscossione degli emolumenti
@@ -64,8 +61,6 @@ b.
 
 i solleciti per fatture non saldate.
 
-3 I costi di spedizione dei marchi auricolari sono fatturati separatamente.
-
 RU 2006 2705
 1
 RS 916.40
@@ -73,6 +68,12 @@ RS 916.40
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6437).
 3
+Nuovo testo giusta il n. II dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3579).
+4
+Introdotta dal n. II dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3579).
+5
 RS 172.041.1
 
 1
@@ -81,9 +82,10 @@ RS 172.041.1
 
 Agricoltura
 
+3 I costi di spedizione dei marchi auricolari sono fatturati separatamente.
 4 Il gestore della banca dati sul traffico di animali giusta l’ordinanza del 23 novem-
 
-bre 20054 concernente la banca dati sul traffico di animali fattura gli emolumenti ai
+bre 20056 concernente la banca dati sul traffico di animali fattura gli emolumenti ai
 detentori di animali su incarico dell’Ufficio federale dell’agricoltura.
 Art. 4
 
@@ -95,15 +97,15 @@ Art. 5
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 28 marzo 20015 sugli emolumenti per il traffico di animali è abrogata.
+L’ordinanza del 28 marzo 20017 sugli emolumenti per il traffico di animali è abrogata.
 Art. 6
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2006.
 
-4
-5
+6
+7
 
 2
 
@@ -114,7 +116,7 @@ RS 916.404
 
 Emolumenti per il traffico di animali
 
-Allegato6
+Allegato8
 (art. 3)
 
 Emolumenti per il traffico di animali
@@ -173,7 +175,7 @@ auricolari sostitutivi
 
 6. Tassa amministrativa secondo l’articolo 3 capoverso 2 per:
 
-6
+8
 
 a.
 
@@ -197,7 +199,8 @@ i solleciti per fatture non saldate
 
 20.–
 
-Aggiornato dal n. II dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6437).
+Aggiornato dai n. II delle O del 14 nov. 2007 (RU 2007 6437) e del 25 giu. 2008, in
+vigore dal 1° ago. 2008 (RU 2008 3579).
 
 3
 
@@ -212,8 +215,10 @@ secondo la tariffa postale
 
 1.50
 
-8. Emolumenti per le consultazioni ai sensi dell’articolo 6 capoverso 2 dell’ordinanza BDTA del 23 novembre 20057, sempre che
-non siano gratuite:
+8. Emolumenti per le consultazioni ai sensi dell’articolo 6 capoverso 2 e 8 dell’ordinanza BDTA del 23 novembre 20059, sempre
+che non siano gratuite, e per l’acquisizione e l’utilizzazione dei
+dati di cui all’articolo 8 dell’ordinanza BDTA del 23 novembre
+2005:
 a.
 
 per i dati di base di cui all’articolo 4 capoverso 1 lettera a
@@ -251,13 +256,13 @@ anni civili diversi.
 9. Per estratti di dati non consultabili in Internet o per la loro
 valutazione all’attenzione dei servizi ufficiali autorizzati
 
-7
+9
 
 4
 
-–.50
-
 RS 916.404
+
+–.50
 
 in funzione
 del dispendio
