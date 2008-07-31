@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/382"
 title: "Directives de la Conférence universitaire suisse du 4 décembre 2003 pour le renouvellement coordonné de l'enseignement des hautes écoles universitaires suisses dans le cadre du processus de Bologne (Directives de Bologne)"
 lang: "fr"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20060201-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour le renouvellement coordonné
 de l’enseignement des hautes écoles universitaires suisses
 dans le cadre du processus de Bologne
 (Directives de Bologne)
-du 4 décembre 2003 (Etat le 4 avril 2006)
+du 4 décembre 2003 (Etat le 1er août 2008)
 
 Préambule
 La Conférence universitaire suisse (CUS),
@@ -94,7 +94,43 @@ vent fixer des conditions supplémentaires, identiques pour tout candidat.
 universités peuvent faire dépendre l’obtention du diplôme de master de
 l’acquisition de connaissances et de compétences non acquises pour l’obtention du
 bachelor.
+Art. 3a2
+
+Accès à l’université avec un diplôme de bachelor délivré par une
+haute école spécialisée ou par une haute école pédagogique
+
+1 Les titulaires d’un diplôme de bachelor délivré par une haute école spécialisée
+
+suisse ou par une haute école pédagogique suisse sont admis aux études proposées
+par une université, indépendamment du type et de l’origine de leur certificat de
+formation préalable. L’accès direct aux études de master des universités est possible
+pour ceux qui remplissent les conditions d’admission aux études de master de leur
+propre type de haute école et qui doivent rattraper des prestations d’études représentant au maximum 60 crédits (exigences supplémentaires).
+2 Pour l’accès direct aux études de master des universités, la CRUS coordonne,
+
+conjointement avec la Conférence des recteurs des hautes écoles spécialisées (KFH)
+et la Conférence des hautes écoles pédagogiques (COHEP), la procédure à suivre
+pour déterminer les exigences supplémentaires requises; elle fixe, pour chaque
+branche, le volume de ces exigences.
+3 Les cantons fixent les conditions requises pour l’immatriculation aux universités
+
+cantonales. La Confédération fixe les conditions requises pour l’immatriculation aux
+EPF.
+4 Les mesures, applicables à tous les candidats, visant à limiter l’accès aux études
+
+demeurent réservées dans tous les cas.
+2
+
+2
+
+Introduit par le ch. I des Directives de la CUS du 26 juin 2008, en vigueur depuis
+le 1er août 2008 (RO 2008 3603).
+
+Directives de Bologne
+
 Art. 4
+
+414.205.1
 
 Dénomination unifiée des diplômes
 
@@ -119,19 +155,12 @@ législation fédérale relative aux professions médicales universitaires.
 
 tives, pour autant que celle-ci relève de la compétence de ses membres. Elle coordonne notamment la définition des branches d’études ainsi que les dispositions relatives à l’admission aux filières d’études de master spécialisées des universités et
 veille à leur publication.
-
-2
-
-Directives de Bologne
-
 Art. 6
-
-414.205.1
 
 Surveillance
 
 La CUS exerce la surveillance sur la mise en œuvre des présentes directives.
-Art. 6a2
+Art. 6a3
 
 Disposition transitoire
 sur l’équivalence de la licence et du diplôme de master
@@ -147,7 +176,7 @@ Entrée en vigueur
 
 Ces directives entrent en vigueur le 1er janvier 2004.
 
-2
+3
 
 Introduit par le ch. I des Directives de la CUS du 1er fév. 2006 (RO 2006 1071).
 
