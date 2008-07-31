@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information der Bevölkerung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/129675/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/129679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -224,9 +224,9 @@ Information émanant des Directions
 1 L'information relative à l'activité administrative de la Direction relève de la compétence du directeur ou
 
 de la directrice. Celui-ci ou celle-ci peut déléguer cette compétence.
-2 Lorsqu'une Direction informe d'office, elle veille, par l'intermédiaire de l'Office d'information [Teneur du
+2 Lorsqu'une Direction informe d'office, elle veille, par l'intermédiaire de l'Office de la communication
 
-18. 10. 1995], à garantir une information adaptée aux besoins des médias.
+[Teneur du 2. 7. 2008] , à garantir une information adaptée aux besoins des médias.
 3 Les commissions du Conseil-exécutif informent par l'intermédiaire de la Direction compétente.
 
 Art. 20
@@ -234,9 +234,10 @@ Information émanant des préfectures
 1 Les préfets et les préfètes sont compétents pour fournir l'information relative à l'activité administrative
 
 des préfectures.
-2 Dans la mesure du possible, ils se mettent d'accord avec l'Office d'information [Teneur du 18. 10. 1995]
+2 Dans la mesure du possible, ils se mettent d'accord avec l'Office de la communication [Teneur du 2. 7.
 
-avant de fournir l'information.
+2008] avant de fournir l'information.
+
 2.2 Rapports et expertises
 Art. 21
 1 Tous les rapports et expertises d'intérêt général contiennent, quelle que soit leur langue d'origine, un
@@ -279,9 +280,9 @@ vue de maîtriser les catastrophes et les situations d'urgence. [Teneur du 27. 1
 3 Les autorités à l'échelon du district et de la commune qui ne sont pas en mesure d'assurer le service de
 
 l'information par leurs propres moyens font appel à des professionnels qualifiés.
-4 L'Office d'information peut constituer une équipe de professionnels qualifiés pour fournir un soutien et
+4 L'Office de la communication [Teneur du 2. 7. 2008] peut constituer une équipe de professionnels
 
-des conseils aux organes de conduite.
+qualifiés pour fournir un soutien et des conseils aux organes de conduite.
 Art. 23c [Introduit le 16. 12. 1998]
 Moyens d'information
 1 L'information est en principe diffusée par l'intermédiaire des médias.
@@ -323,8 +324,8 @@ Art. 23e [Introduit le 16. 12. 1998]
 Instruction
 1 L'Office de la sécurité civile, du sport et des affaires militaires [Teneur du 27. 10. 2004] , sous la direction
 
-technique de l'Office de l'information, organise périodiquement des cours à l'intention des spécialistes de
-l'information à tous les niveaux. [Teneur du 19. 1. 2000]
+technique de l'Office de la communication [Teneur du 2. 7. 2008] , organise périodiquement des cours à
+l'intention des spécialistes de l'information à tous les niveaux. [Teneur du 19. 1. 2000]
 2 Les membres des organes de conduite de district peuvent être convoqués à ces cours.
 
 Art. 23f [Introduit le 16. 12. 1998]
@@ -332,18 +333,20 @@ Concepts d'information
 1 Les organes de conduite à tous les échelons établissent des concepts pour la transmission de
 
 l'information. Ils règlent notamment la répartition des compétences et les procédures de manière simple.
-2 L'Office d'information tient à disposition un concept d'information à titre de modèle.
+2 L'Office de la communication [Teneur du 2. 7. 2008] tient à disposition un concept d'information à titre de
 
+modèle.
 3. Accréditation des professionnels des médias
 Art. 24
 
 Compétence
-L'Office d'information [Teneur du 18. 10. 1995] est compétent pour accorder et pour retirer l'accréditation.
+L'Office de la communication [Teneur du 2. 7. 2008] est compétent pour accorder et pour retirer
+l'accréditation.
 Art. 25
 Demande d'accréditation
-1 Les demandes d'accréditation sont présentées par écrit auprès de l'Office d'information [Teneur du 18.
+1 Les demandes d'accréditation sont présentées par écrit auprès de l'Office de la communication [Teneur
 
-10. 1995].
+du 2. 7. 2008].
 2 La personne requérante doit prouver qu'en tant que professionnel ou professionnelle des médias, elle
 
 suit régulièrement les affaires bernoises. Elle peut notamment présenter à titre de preuve l'attestation d'un
@@ -351,8 +354,8 @@ membre responsable de la rédaction du média pour lequel elle travaille.
 Art. 26
 Droits des professionnels des médias accrédités
 a Carte de légitimation
-L'Office d'information [Teneur du 18. 10. 1995] délivre une carte de légitimation aux professionnels des
-médias accrédités.
+L'Office de la communication [Teneur du 2. 7. 2008] délivre une carte de légitimation aux professionnels
+des médias accrédités.
 Art. 27
 b Prestations de service, accès aux locaux
 1 Les professionnels des médias accrédités disposent des droits suivants:
@@ -366,13 +369,13 @@ b
 
 ils reçoivent gratuitement tous les documents mis à la disposition des médias par les autorités et
 l'administration cantonale, tels que l'Annuaire officiel, le rapport de gestion, les documents faisant
-l'objet des délibérations du Grand Conseil et les publications de l'Office d'information [Teneur du
-18. 10. 1995];
+l'objet des délibérations du Grand Conseil et les publications de l'Office de la communication
+[Teneur du 2. 7. 2008] ;
 
 c
 
 ils reçoivent les communications des commissions du Grand Conseil (art. 18, 2e al. de la loi du 8
-novembre 1988 sur le Grand Conseil, LGC [RSB 151.21]);
+novembre 1988 sur le Grand Conseil, LGC [RSB 151.21] );
 
 d
 
@@ -389,7 +392,7 @@ ils ont accès en priorité à toutes les séances de commission au sens des art
 des retransmissions télévisées ou radiophoniques ont accès à la salle du Grand Conseil.
 Art. 28
 Retrait de l'accréditation
-1 L'Office d'information [Teneur du 18. 10. 1995] peut retirer l'accréditation
+1 L'Office de la communication [Teneur du 2. 7. 2008] peut retirer l'accréditation
 
 a
 
@@ -503,3 +506,6 @@ ROB 00–15; O sur la modification de l'organisation de la Direction de la polic
 vigueur dès le 1. 1. 2001
 27.10.2004 O
 ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
+2.7.2008 O
+ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 8. 2008
