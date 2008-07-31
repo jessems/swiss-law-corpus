@@ -4,23 +4,19 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordinanza del Consiglio dei PF del 31 maggio 1995 sulle tasse riscosse nel settore dei Politecnici federali (Ordinanza sulle tasse nel settore dei PF)"
 lang: "it"
-version: "2006-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20061023/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20061023-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-sulle tasse riscosse
-nel settore dei Politecnici federali
-
 414.131.7
-
-(Ordinanza sulle tasse nel settore dei PF)
-del 31 maggio 1995 (Stato 25 luglio 2006)
+Ordinanza del Consiglio dei PF
+sulle tasse riscosse nel settore dei Politecnici federali
+(Ordinanza sulle tasse nel settore dei PF)1
+del 31 maggio 1995 (Stato 1° agosto 2008)
 
 Il Consiglio dei Politecnici federali,
-visto l’articolo 36 della legge federale del 4 ottobre 19911 sui PF;
-sentito il Dipartimento federale delle finanze,
+visto l’articolo 34d capoverso 3 della legge federale del 4 ottobre 19912 sui PF,3
 ordina:
 
 Sezione 1: Campo d’applicazione
@@ -59,7 +55,13 @@ non può tuttavia superare quello della tassa applicabile agli studenti (allegat
 
 RU 1995 3853
 1
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal
+1° ago. 2008 (RU 2008 2263).
+2
 RS 414.110
+3
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal
+1° ago. 2008 (RU 2008 2263).
 
 1
 
@@ -152,18 +154,12 @@ Tasse per l’utilizzazione d’installazioni speciali
 Per l’utilizzazione d’installazioni speciali, quali biblioteche, centri di calcolo, centri
 di lingue e locali, le direzioni degli istituti possono determinare e riscuotere tasse
 nella misura in cui tale utilizzazione non sia già coperta da altre tasse.
-Art. 8
+Art. 84
 
 Esenzione dalla tassa d’iscrizione e da altre tasse di utilizzazione
 
-1 I beneficiari di borse di studio accordate da un PF o da un Cantone o di prestiti di
-
-studio accordati da un PF sono dispensati dal pagamento della tassa d’iscrizione.
-Inoltre, in casi speciali, può essere accordata l’esenzione totale o parziale dalle altre
-tasse.
-2 Le direzioni degli istituti possono, su domanda, accordare l’esenzione totale o par-
-
-ziale dalla tassa d’iscrizione e da altre tasse di utilizzazione ad altre persone bisognose.
+Le direzioni degli istituti possono, su domanda, accordare alle persone bisognose
+l’esenzione totale o parziale dalla tassa d’iscrizione e da altre tasse di utilizzazione.
 Art. 9
 
 Esonero dalla tassa d’iscrizione
@@ -174,6 +170,8 @@ esonerati dalla tassa d’iscrizione qualora la postformazione seguita sia stata
 Sezione 3: Tasse amministrative
 Art. 10
 1 Devono essere corrisposte tasse amministrative (allegato 1) per:
+
+4
 
 a.
 
@@ -204,12 +202,6 @@ g.
 
 la rinuncia fuori termine, dopo l’ammissione a un ciclo di postinformazione;
 
-3
-
-414.131.7
-
-Scuola universitaria
-
 h.
 
 l’assicurazione contro gli infortuni;
@@ -217,6 +209,15 @@ l’assicurazione contro gli infortuni;
 i.
 
 il contributo al Fondo borse di studio.
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal
+1° ago. 2008 (RU 2008 2263).
+
+3
+
+414.131.7
+
+Scuola universitaria
 
 2 Le direzioni degli istituti possono determinare tasse ulteriori per:
 
@@ -283,10 +284,6 @@ c.
 
 costo dell’infrastruttura generale, comprese le spese per i locali, per l’utilizzazione di grandi calcolatori e di altre installazioni costose;
 
-Tasse riscosse nel settore dei Politecnici federali
-
-414.131.7
-
 d.
 
 costi per spese supplementari concernenti cose e beni d’investimento;
@@ -296,7 +293,11 @@ e.
 costi, determinati proporzionalmente, per le spese generali di funzionamento
 e di amministrazione;
 
+Tasse riscosse nel settore dei Politecnici federali
+
 f.
+
+414.131.7
 
 contributo supplementare per la gestione, destinato a coprire le spese amministrative generali e a compensare il rischio inerente alla prestazione.
 
@@ -321,7 +322,7 @@ Oltre le tasse sono fatturate le spese. Sono considerate spese i costi supplemen
 incorsi per una prestazione di servizi, in particolare:
 a.
 
-gli onorari ai sensi dell’ordinanza del 1° ottobre 19732 sulle indennità ai
+gli onorari ai sensi dell’ordinanza del 1° ottobre 19735 sulle indennità ai
 membri delle commissioni, ai periti e agli incaricati;
 
 b.
@@ -361,20 +362,13 @@ Condono ed esenzione dal pagamento delle tasse
 1 Le direzioni degli istituti possono decidere un’esenzione integrale o parziale dalle
 
 tasse ove:
-a.
-
-2
-
-la prestazione di servizi presenti un interesse o un vantaggio particolare per
-gli istituti;
-[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 let. b].
-Vedi ora l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
 
 5
 
-414.131.7
+a.
 
-Scuola universitaria
+la prestazione di servizi presenti un interesse o un vantaggio particolare per
+gli istituti;
 
 b.
 
@@ -384,7 +378,15 @@ c.
 
 chi è tenuto a pagare la tassa sia indigente;
 
+[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 let. b].
+Vedi ora l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
+
+5
+
+414.131.7
 d.
+
+Scuola universitaria
 
 la prestazione sia richiesta da un ufficio o da un servizio dell’amministrazione federale.
 
@@ -411,9 +413,9 @@ Decisione sulla tassa e rimedi giuridici
 1 Se la tassa pretesa non è pagata nel termine assegnato, la direzione dell’istituto
 
 emana una decisione.
-2 La decisione può essere impugnata entro 30 giorni con ricorso amministrativo
+2 La procedura di ricorso è retta dalle disposizioni generali della procedura ammini-
 
-dinanzi al Consiglio dei PF. Sono applicabili le disposizioni della procedura amministrativa federale.
+strativa federale.6
 Art. 20
 
 Prescrizione
@@ -442,6 +444,11 @@ L’ammontare dei contributi è determinato nell’allegato 2.
 
 6
 
+6
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal
+1° ago. 2008 (RU 2008 2263).
+
 Tasse riscosse nel settore dei Politecnici federali
 
 414.131.7
@@ -456,13 +463,13 @@ Competenza e disposizioni applicabili
 loro settore.
 2 Salvo che le disposizioni della presente sezione dispongano altrimenti, è applica-
 
-bile l’ordinanza del 20 maggio 19923 concernente l’assegnazione di posteggi
+bile l’ordinanza del 20 maggio 19927 concernente l’assegnazione di posteggi
 nell’amministrazione federale (detta qui di seguito: ordinanza).
 Art. 24
 
 Criteri di assegnazione
 
-1 I criteri di assegnazione previsti dall’articolo 3 dell’ordinanza4 si applicano per
+1 I criteri di assegnazione previsti dall’articolo 3 dell’ordinanza8 si applicano per
 
 analogia. L’articolo 3 capoverso 3 lettera a è applicabile anche alle persone menomate fisicamente appartenenti agli istituti ma ad essi non vincolate da un rapporto di
 servizio, in particolare agli studenti.
@@ -480,7 +487,7 @@ Deroghe alla tariffa delle tasse
 1 Gli istituti possono, in casi debitamente giustificati e tenendo in particolare conto
 
 delle condizioni locali e d’esercizio e della configurazione degli edifici, derogare
-alle tariffe delle tasse menzionate nell’articolo 5 capoverso 2 dell’ordinanza5.
+alle tariffe delle tasse menzionate nell’articolo 5 capoverso 2 dell’ordinanza9.
 2 I criteri determinanti per tali deroghe sono, in particolare:
 
 a.
@@ -494,9 +501,9 @@ gli studi siano ripartiti in due o più luoghi.
 
 3 In occasione di manifestazioni, le aree di posteggio possono essere date in locazione contro pagamento di una tassa.
 
-3
-4
-5
+7
+8
+9
 
 RS 172.058.41
 RS 172.058.41
@@ -521,12 +528,12 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 12 settembre 19846 sulle tasse d’iscrizione degli uditori e
+l’ordinanza del 12 settembre 198410 sulle tasse d’iscrizione degli uditori e
 degli altri utenti dei Politecnici federali;
 
 b.
 
-l’ordinanza transitoria del 31 marzo 19937 sulla tassa d’iscrizione ai Politecnici federali.
+l’ordinanza transitoria del 31 marzo 199311 sulla tassa d’iscrizione ai Politecnici federali.
 
 Art. 28
 
@@ -541,8 +548,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-6
-7
+10
+11
 
 8
 
@@ -553,7 +560,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1995.
 
 Tasse riscosse nel settore dei Politecnici federali
 
-Allegato 18
+Allegato 112
 (art. 2 cpv. 1 e 3; art. 10 cpv. 1)
 
 Tasse di utilizzazione e d’amministrazione
@@ -634,7 +641,7 @@ Corso di postformazione
 – tassa d’iscrizione
 – contributo alle spese
 
-8
+12
 
 1160
 1160
@@ -663,9 +670,11 @@ franchi
 2. Altre tasse d’utilizzazione e d’amministrazione
 a. Tasse per semestre
 – Assicurazione contro gli infortuni
-– Assicurazione contro gli infortuni per uditori che partecipano a corsi pratici e ad escursioni
+– Assicurazione contro gli infortuni per uditori che
+partecipano a corsi pratici e ad escursioni
 – Contributo al Fondo borse di studio, dovuto da studenti,
-studenti in congedo, dottorandi e studenti della postformazione
+studenti in congedo, dottorandi e studenti della
+postformazione
 
 Premio secondo le tariffe
 previste dalla polizza di
@@ -760,7 +769,7 @@ postformazione
 
 Tasse riscosse nel settore dei Politecnici federali
 
-Allegato 29
+Allegato 213
 (art. 22)
 
 Contributi per prestazioni di servizi di organizzazioni
@@ -795,7 +804,7 @@ Fondo di solidarietà con gli studenti stranieri
 
 5
 
-9
+13
 
 Nuovo testo giusta n. I dell’O del Consiglio dei PF del 1° lug. 2004, in vigore dal
 1° set. 2004 (RU 2004 3557). Aggiornato dal n. I dell’O del Consiglio dei PF del
