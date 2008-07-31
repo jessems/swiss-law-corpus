@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.530"
 title: "Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Masterstudium"
 lang: "de"
-version: "2007-11-08"
-source: "https://www.lexfind.ch/tolv/19936/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/19938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4601"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ Vom 16. Februar 2006
 Vom Universitätsrat genehmigt am 30. März / 28. September 2006
 Die Philosophisch-Historische Fakultät der Universität Basel erlässt,
 unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt
-auf § 15 lit. d des Universitätsstatuts vom 6. März 19961), folgende Ordnung.
+auf § 16 lit. d des Universitätsstatuts vom 12. Dezember 20071), folgende
+Ordnung.2)
 
 i. allgemeines
 Zweck und Geltungsbereich
@@ -38,7 +39,7 @@ den Universitätsrat in Ergänzung zu dieser Ordnung jeweils eine Studienordnung
 Studienpläne bzw. Studienordnungen regeln die Voraussetzungen,
 den modularen Aufbau und die Anforderungen für das Bestehen des
 Studiums. Studienordnungen werden im Kantonsblatt publiziert. Studienpläne sind integrierter Bestandteil dieser Ordnung und werden in
-den Anhängen 3ff.2) aufgeführt.
+den Anhängen 3ff.3) aufgeführt.
 Verliehener Grad
 § 2. Die Philosophisch-Historische Fakultät der Universität Basel
 verleiht nach bestandenem Masterstudium den Grad eines Master of
@@ -46,15 +47,17 @@ Arts (MA). Dem verliehenen Grad folgen die Bezeichnungen der Studienfächer (im 
 
 1)
 
-2)
-
 Dieses Statut ist aufgehoben. Massgebend ist jetzt das Universitätsstatut vom
 12. 12. 2007 (SG 440.110).
+Ingress in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008 (wirksam seit
+1. 8. 2008).
+3)
 Die Anhänge 1–35 werden hier nicht abgedruckt. Sie können auf der Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»,
 «Rechtserlasse» eingesehen werden.
+2)
 
 1
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -70,7 +73,7 @@ voraus.
 2
 Darüber hinaus müssen aus den für das jeweilige Masterstudienfach
 bzw. für den Masterstudiengang relevanten Studienrichtung(en)
-Leistungen im Umfang von je mindestens 60 Kreditpunkten nachgewiesen werden. Einzelheiten sind in den Studienplänen im Anhang3)
+Leistungen im Umfang von je mindestens 60 Kreditpunkten nachgewiesen werden. Einzelheiten sind in den Studienplänen im Anhang4)
 geregelt.
 3
 Die Zulassung zu spezialisierten Masterstudiengängen erfordert zusätzliche Vorkenntnisse, die in den Studienplänen geregelt sind.
@@ -88,7 +91,7 @@ Studiengang ausgeschlossen worden sind, sind vom Studium desselben
 oder eines vergleichbaren Studienfachs bzw. Studiengangs an der Universität Basel in der Regel ausgeschlossen.
 Voraussetzungen für das Studium
 § 4. Für das Masterstudium werden in der Regel Lateinkenntnisse
-auf Maturitätsniveau vorausgesetzt. Einzelheiten sind in den Studienplänen im Anhang4) geregelt. Weiter wird gemäss § 14 Abs. 2 und 3 der
+auf Maturitätsniveau vorausgesetzt. Einzelheiten sind in den Studienplänen im Anhang5) geregelt. Weiter wird gemäss § 14 Abs. 2 und 3 der
 Studierenden-Ordnung der Nachweis ausreichender Deutschkenntnisse verlangt.
 2
 Weitere Sprachkenntnisse müssen bei der Zulassung zum Studium
@@ -96,13 +99,13 @@ nachgewiesen werden, so weit dies die entsprechenden Studienpläne
 bzw. Studienordnungen vorsehen. Einzelheiten zum Nachweis und zur
 Überprüfung regeln die Studienpläne bzw. Studienordnungen des jeweiligen Studienfachs bzw. Studiengangs.
 
-3)
 4)
+5)
 
 2
 
-Anhang: Siehe Fussnote 2.
-Anhang: Siehe Fussnote 2.
+Anhang: Siehe Fussnote 3.
+Anhang: Siehe Fussnote 3.
 
 Philosophisch-Historische Fakultät: MasterO
 
@@ -116,14 +119,14 @@ einem komplementären Bereich.
 2
 Im Masterstudium mit zwei Studienfächern können die Studienfächer grundsätzlich frei kombiniert werden. Bei keinem der beiden
 Studienfächer darf es sich allerdings um eine curriculare Option bzw.
-einen inhaltlichen Schwerpunkt des anderen Studienfachs handeln5).
+einen inhaltlichen Schwerpunkt des anderen Studienfachs handeln6).
 3
 Der komplementäre Bereich besteht aus Lehrveranstaltungen und
 Modulen, welche aus dem Lehrangebot aller Fakultäten frei wählbar
 sind und den Studierenden die Möglichkeit anbieten, sich fachübergreifendes Wissen anzueignen und/oder das eigene fachliche Studium
 zu vertiefen.
 Studienfächer und spezialisierte Studiengänge
-§ 6. Die Fakultät bietet folgende Studienfächer an:
+§ 6.7) Die Fakultät bietet folgende Studienfächer an:
 a) Ägyptologie – Egyptology
 b) Alte Geschichte – Ancient History
 c) Deutsche Philologie – German Language and Literature
@@ -148,14 +151,18 @@ t) Musikwissenschaft – Musicology
 u) Neuere Deutsche Literaturwissenschaft –
 Modern German Literature
 
-5)
+6)
 
 Im Masterstudium mit zwei Studienfächern kann das Studienfach Deutsche
 Philologie nicht mit dem Studienfach Neuere Deutsche Literaturwissenschaft
 kombiniert werden. Gleiches gilt für die Studienfächer Geschichte und Osteuropäische Geschichte.
+7)
+§ 6: Abs. 1 lit. cc beigefügt durch Fakultätsbeschluss vom 24. 4. 2008 (wirksam
+seit 1. 8. 2008); Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom 14. 12. 2006
+(wirksam seit 1. 8. 2007).
 
 3
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -170,19 +177,20 @@ aa) Ur- und Frühgeschichte und Provinzialrömische Archäologie –
 European Archaeology
 bb) Vorderorientalische Altertumswissenschaft –
 Ancient Near Eastern Studies
+cc) Pädagogik – Educational Sciences
 2
 Die Fakultät bietet folgende spezialisierte Studiengänge an:
 a) African Studies
 b) Etudes françaises et francophones
 c) Sprache und Kommunikation – Language and Communication
 d) Altertumswissenschaften (Trinationaler Master)
-e)6) Trinationaler Masterstudiengang Mehrsprachigkeit
+e) Trinationaler Masterstudiengang Mehrsprachigkeit
 Ausserfakultäre Studienfächer an der Universität Basel
 § 7. Im Masterstudium mit zwei Studienfächern kann eines der beiden Studienfächer durch ein ausserfakultäres Studienfach ersetzt werden.
 2
-Ausserfakultäre Studienfächer sind7):
+Ausserfakultäre Studienfächer sind8):
 a) Geographie
-b) 8)
+b) 9)
 c) Rechtswissenschaft
 d) Theologie
 e) Informatik
@@ -198,15 +206,13 @@ Antrag an die Prüfungskommission der Philosophisch-Historischen
 Fakultät mit einem zweiten ausserfakultären Studienfach kombiniert
 werden.
 
-6)
-
-§ 6 Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom 14. 12. 2006 (wirksam
-seit 1. 8. 2007).
-Alle ausserfakultären Studienfächer sind in Vorbereitung und vom Universitätsrat noch nicht genehmigt.
 8)
+
+§ 7 Abs. 2: lit. c, d, f und g sind in Vorbereitung und vom Universitätsrat noch
+nicht genehmigt.
+9)
 § 7 Abs. 2 lit. b aufgehoben durch Fakultätsbeschluss vom 28. 6. 2007 (wirksam
 seit 8. 11. 2007).
-7)
 
 4
 
@@ -244,7 +250,7 @@ Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
 (KP) entspricht einem Lernaufwand von 30 Stunden.
 
 5
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -254,12 +260,14 @@ Gliederung
 § 11. Das Masterstudium mit Studienfächern gliedert sich in:
 a) zwei Studienfächer im Umfang von 35 KP,
 b) die Masterarbeit im Umfang von 30 KP und
-c) einen komplementären Bereich im Umfang von 20 KP.
+c) 10) einen komplementären Bereich im Umfang von in der Regel
+20 KP.
 2
 Das Studium eines Studiengangs gliedert sich in:
 a) Module des Studiengangs im Umfang von 70–90 KP,
 b) die Masterarbeit im Umfang von 30 KP und
-c) einen komplementären Bereich im Umfang von maximal 20 KP.
+c) einen komplementären Bereich im Umfang von in der Regel
+20 KP.
 3
 Die Zuordnung von Kreditpunkten richtet sich nach folgendem
 Muster:
@@ -292,14 +300,16 @@ erfolgt auf Grundlage eines von der jeweiligen Unterrichtskommission
 genehmigten Learning Contracts zwischen Studierenden und Dozierenden.
 7
 Für tutorielle Tätigkeit sowie Tätigkeit in der studentischen Selbstverwaltung kann die Prüfungskommission auf Basis eines Learning
-Contracts bis zu 6 KP anrechnen9).
+Contracts bis zu 6 KP anrechnen11).
 
-9)
+10)
 
-6
-
+§ 11 Abs. 1 lit. c in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008 (wirksam seit 1. 8. 2008).
+11)
 Für Tätigkeiten in der studentischen Selbstverwaltung gilt, dass max. 6 KP für
 das Bachelor- und Masterstudium zusammen angerechnet werden können.
+
+6
 
 Philosophisch-Historische Fakultät: MasterO
 
@@ -336,14 +346,14 @@ Leistungsüberprüfung in den jeweiligen Lehrveranstaltungen und
 Modulen zur Anwendung kommen.
 3
 Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen
-Erwerb von Kreditpunkten ist im Anhang 110) aufgeführt.
+Erwerb von Kreditpunkten ist im Anhang 112) aufgeführt.
 
-10)
+12)
 
-Anhang 1: Siehe Fussnote 2.
+Anhang 1: Siehe Fussnote 3.
 
 7
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -431,7 +441,7 @@ Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozieren
 (pass / fail).
 
 9
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -522,7 +532,7 @@ Korreferentin bzw. dem Korreferenten direkt einzureichen und hat den
 in den einzelnen Studienfächern und Studiengängen geforderten Darstellungsformen zu genügen. Der eigentliche Text soll (ohne Abbildungen, Apparat usw.) in der Regel 80 Seiten nicht übersteigen.
 
 11
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -547,7 +557,7 @@ von einer Inhaberin bzw. einem Inhaber einer Professur der Philosophisch-Histori
 Der Entscheid über die Annahme der Masterarbeit muss innerhalb
 von drei Wochen nach dem letztmöglichen Abgabetermin der Arbeit
 erfolgen. Ohne Gegenbericht gilt die Arbeit nach Ablauf dieser Frist
-als angenommen.11)
+als angenommen.13)
 Benotung der Masterarbeit
 § 25. Die Arbeit wird mit dem Durchschnitt der Noten der Referentin bzw. des Referenten und der Korreferentin bzw. des Korreferenten
 bewertet.
@@ -559,7 +569,7 @@ Gutachtenden zu einem Gespräch auf. Gegebenenfalls kann ein zusätzliches Gutac
 Die Masterarbeit ist angenommen, wenn keine der beiden Noten
 unter 4,0 liegt.
 
-11)
+13)
 
 12
 
@@ -580,7 +590,7 @@ Der Entscheid, dass eine Arbeit abgelehnt ist, wird der Kandidatin
 bzw. dem Kandidaten von der Studiendekanin bzw. vom Studiendekan
 mit einer Begründung und gestützt auf die Gutachten der Referentinnen oder Referenten schriftlich mitgeteilt, mit Kopie an die Prüfungskommission.
 Masterprüfungen
-§ 27.12) In jedem der beiden Studienfächer gemäss § 6 Abs. 1 findet
+§ 27.14) In jedem der beiden Studienfächer gemäss § 6 Abs. 1 findet
 eine mündliche Masterprüfung bzw. im Studiengang gemäss § 6 Abs. 2
 finden zwei mündliche Masterprüfungen statt. Zur Anmeldung ist dem
 Prüfungssekretariat ein Formular mit der Angabe der Studienfächer
@@ -608,13 +618,13 @@ Prüfungsinhalte und Anzahl der zur Auswahl stehenden Themen
 sind in den Studienplänen bzw. Studienordnungen der Studienfächer
 bzw. Studiengänge geregelt.
 
-12)
+14)
 
 § 27 Abs. 1 und 4 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007
 (wirksam seit 8. 11. 2007).
 
 13
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -690,7 +700,7 @@ Masterarbeit bzw. Masterprüfung als nicht bestanden (fail) bzw. wird
 mit der Note 1,0 bewertet.
 
 15
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -755,7 +765,7 @@ Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission dele
 Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen.
 
 17
-1. 1. 2008 78
+1. 10. 2008 80
 
 446.530
 
@@ -774,19 +784,19 @@ Fakultät die Zulassung, den Ausschluss, die Anrechnung von Studienund Prüfungs
 2
 Die Gremien und Zuständigkeiten für die fakultären Studienfächer
 und Studiengänge sowie für die ausserfakultären Studienfächer sind in
-der Tabelle im Anhang 213) aufgeführt.
+der Tabelle im Anhang 215) aufgeführt.
 
 vii. rechtsmittel
 Verfügungen und Rekurse
-§ 40.14) Verfügungen gemäss dieser Ordnung bzw. den jeweiligen Studienplänen und Studienordnungen sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie können gemäss dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten
+§ 40.16) Verfügungen gemäss dieser Ordnung bzw. den jeweiligen Studienplänen und Studienordnungen sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie können gemäss dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten
 Rekurskommission angefochten werden.
 
-13)
-14)
+15)
+16)
 
 18
 
-Anhang 2: Siehe Fussnote 2.
+Anhang 2: Siehe Fussnote 3.
 § 40 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007 (wirksam seit
 8. 11. 2007).
 
@@ -803,4 +813,4 @@ Wirksamkeit
 1. Oktober 2006 wirksam.
 
 19
-1. 1. 2008 78
+1. 10. 2008 80
