@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Verordnung vom 16. Juni 2006 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080101-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.404.2
 
 (GebV-TVD)
-vom 16. Juni 2006 (Stand am 1. Januar 2008)
+vom 16. Juni 2006 (Stand am 1. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15b des Tierseuchengesetzes vom 1. Juli 19661,
@@ -26,12 +26,8 @@ Art. 12
 Geltungsbereich
 
 Diese Verordnung regelt die Gebühren:
-a.
-
-die von den Tierhalterinnen und Tierhaltern für die Kennzeichnung und
-Registrierung der Klauentiere sowie die Aufzeichnung des Tierverkehrs in
-der Tierverkehr-Datenbank erhoben werden;
-
+a.3 die von den Tierhalterinnen und Tierhaltern nach den Ziffern 1–7 des
+Anhangs erhoben werden;
 b.
 
 die von den Amtsstellen für Datenauszüge oder deren Auswertung nach
@@ -40,13 +36,14 @@ Ziffer 9 des Anhangs erhoben werden;
 c.
 
 die von Dritten für das Abfragen der Daten nach Ziffer 8 des Anhanges
-erhoben werden.
+erhoben werden;
 
+d.4 die von den Zucht-, Produzenten- und Labelorganisationen sowie den Tiergesundheitsdiensten nach Ziffer 8 des Anhangs erhoben werden.
 Art. 2
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20043.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20045.
 Art. 3
 
 Gebührenerhebung
@@ -65,11 +62,6 @@ b.
 
 Mahnungen für ausstehende Rechnungen.
 
-3 Die
-
-Kosten für den Versand der Ohrmarken werden gesondert in Rechnung
-gestellt.
-
 AS 2006 2705
 1
 SR 916.40
@@ -77,6 +69,12 @@ SR 916.40
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6437).
 3
+Fassung gemäss Ziff. II der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579).
+4
+Eingefügt durch Ziff. II der V vom 25. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579).
+5
 SR 172.041.1
 
 1
@@ -85,9 +83,14 @@ SR 172.041.1
 
 Landwirtschaft
 
+3 Die
+
+Kosten für den Versand der Ohrmarken werden gesondert in Rechnung
+gestellt.
+
 4 Der Betreiber der Tierverkehr-Datenbank nach der Verordnung vom 23. November
 
-20054 über die Tierverkehr-Datenbank stellt den Tierhalterinnen und Tierhaltern im
+20056 über die Tierverkehr-Datenbank stellt den Tierhalterinnen und Tierhaltern im
 Auftrag des Bundesamtes für Landwirtschaft die Gebühren in Rechnung.
 Art. 4
 
@@ -99,7 +102,7 @@ Art. 5
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. März 20015 über die Gebühren für den Tierverkehr wird
+Die Verordnung vom 28. März 20017 über die Gebühren für den Tierverkehr wird
 aufgehoben.
 Art. 6
 
@@ -107,8 +110,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2006 in Kraft.
 
-4
-5
+6
+7
 
 2
 
@@ -119,7 +122,7 @@ SR 916.404
 
 Gebühren für den Tierverkehr
 
-Anhang6
+Anhang8
 (Art. 3)
 
 Gebühren für den Tierverkehr
@@ -206,10 +209,10 @@ Mahnung für ausstehende Rechnungen
 
 c.
 
-6
+8
 
-Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6437).
+Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6437) und 25. Juni 2008, in
+Kraft seit 1. Aug. 2008 (AS 2008 3579).
 
 3
 
@@ -224,8 +227,9 @@ nach Posttarif
 
 1.50
 
-8. Gebühren für Abfragen nach Artikel 6 Absatz 2 der TVD-Verordnung vom
-23. November 20057, sofern sie nicht kostenlos sind:
+Gebühren für Abfragen nach Artikel 6 Absatz 2 der TVD-Verordnung vom
+23. November 20059, sofern sie nicht kostenlos sind, und für die Datenbeschaffung
+und -verwendung nach Artikel 8 der TVD-Verordnung vom 23. November 2005:10
 Fr
 
 a.
@@ -260,14 +264,17 @@ anfallen.
 9. Für nicht ab Internet abrufbare Datenauszüge oder
 deren Auswertung zu Handen der berechtigten Amtsstellen
 
-7
+9
+10
 
 4
-
-SR 916.404
 
 nach Zeitaufwand, zu einem
 Stundenansatz
 von 75.–; die
 ersten 500.– sind
 gratis
+
+SR 916.404
+Eingefügt durch Ziff. II der V vom 25 Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3579).
