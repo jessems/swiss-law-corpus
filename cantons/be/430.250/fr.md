@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/116939/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/116943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -49,11 +49,11 @@ d
 
 e
 
-des écoles cantonales du degré diplôme;
+des écoles moyennes cantonales; [Teneur du 27. 3. 2007]
 
 f
 
-des écoles de maturité cantonales; [Teneur du 25. 9. 2005]
+... [Abrogée le 27. 3. 2007]
 
 g
 
@@ -120,6 +120,10 @@ Direction compétente comme autorité d’engagement.
 
 l’autorité d’engagement pour autant que la commune ne transfère pas cette compétence à la direction de
 l’école par voie d’acte législatif.
+3 Pour le corps enseignant de l’Ecole cantonale de langue française, le Conseil-exécutif désigne la
+
+commission scolaire, la direction d’école ou le service compétent de la Direction compétente comme
+autorité d’engagement. [Introduit le 29. 1. 2008]
 Art. 8 [Teneur du 25. 9. 2005]
 Attribution d’autres tâches ou d’autres fonctions [Teneur du 25. 9. 2005]
 Les enseignants et les enseignantes peuvent se voir imposer d’autres tâches ou d’autres fonctions dans
@@ -142,11 +146,11 @@ officielles.]
 3 Au terme de la période probatoire, l’enseignant ou l’enseignante peut résilier son engagement pour la fin
 
 d’un semestre scolaire, moyennant un préavis de trois mois. [Teneur du 25. 9. 2005]
+
 4 Si l'intérêt de l'école l'exige, notamment s'il y a lieu de penser que les élèves sont menacés, la Direction
 
 compétente du Conseil-exécutif peut suspendre l'enseignant ou l'enseignante jusqu'à ce que son
 engagement soit résilié. Elle peut également supprimer ou réduire son traitement pendant cette période.
-
 Art. 10a [Introduit le 25. 9. 2005]
 Résiliation à la suite d’une réorganisation
 1. En général
@@ -201,11 +205,11 @@ III. Système de rémunération et assurance [Teneur du 25. 9. 2005]
 Art. 12 [Teneur du 25. 9. 2005]
 Composantes du traitement [Teneur du 25. 9. 2005]
 1 Le traitement se compose du traitement de base et d’une composante déterminée individuellement.
+
 2 Le montant du traitement de base se calcule selon la classe de traitement déterminante pour la fonction.
 3 La composante individuelle du traitement représente au maximum 57,75 pour cent du traitement de
 
 base. [Teneur du 29. 11. 2006]
-
 Art. 12a [Teneur du 25. 9. 2005]
 Classes de traitement [Teneur du 25. 9. 2005]
 1 Le nombre de classes de traitement et les traitements de base sont fixés en annexe de la présente loi.
@@ -262,11 +266,11 @@ Prévoyance professionnelle
 4 La part du montant total de la réserve mathématique à financer affectée à la répartition des charges des
 
 traitements des enseignants s'élève à 422 millions de francs. Le montant devant être inscrit dans la
+
 répartition des charges de l'année en cours correspond aux intérêts sur cette part. Le taux d'intérêt
 correspond au taux d'intérêt moyen pondéré au 31 décembre de l'année précédente, coût du financement
 inclus, sur l'argent emprunté par le canton à court, moyen et long termes sur le marché monétaire et le
 marché des capitaux. [Introduit le 13. 6. 2000]
-
 Art. 16
 ... [Abrogé le 25. 9. 2005]
 IV. Droits et obligations
@@ -331,13 +335,13 @@ droit d’enseigner, afin que la personne concernée figure dans la liste interc
 des enseignantes n’étant pas habilités à enseigner.
 V. Surveillance
 Art. 23
+
 1 Les enseignants et enseignantes remplissent leurs fonctions en toute indépendance dans les limites
 
 fixées par la loi.
-2 Les enseignants et les enseignantes sont placés sous la surveillance de l’autorité d’engagement visée à
+2 Ils sont placés sous la surveillance de l’autorité d’engagement désignée à l’article 7. [Teneur du 29. 1.
 
-l’article 7. Leur activité pédagogique est soumise à la surveillance de l’inspection scolaire compétente ou
-de l’autorité investie de cette tâche par la législation spéciale. [Teneur du 25. 9. 2005]
+2008]
 3 L'autorité visée au 2e alinéa peut adresser une réprimande écrite aux enseignants et enseignantes qui
 
 manquent intentionnellement ou par négligence à leurs obligations ou dont le comportement risque de
@@ -391,8 +395,8 @@ Après avoir entendu le service compétent de la Direction des finances [Teneur 
 compétent statue sur les prétentions de nature pécuniaire fondées sur la présente loi ou sur ses
 dispositions d'exécution.
 Art. 26a
-... [Abrogé le 25. 9. 2005]
 
+... [Abrogé le 25. 9. 2005]
 Art. 27 [Teneur du 20. 1. 1999]
 Ordonnances du Conseil-exécutif
 1 Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la présente loi. [Teneur du 25. 9.
@@ -441,8 +445,8 @@ performance et définir les fonctions dont le traitement ne comporte pas de tell
 IX. Dispositions transitoires et dispositions finales
 Art. 28
 ... [Abrogé le 25. 9. 2005]
-Art. 29
 
+Art. 29
 Engagements préexistants
 1 Les engagements préexistants sont régis par le nouveau droit dès l'entrée en vigueur de la présente loi.
 2 Les enseignants et enseignantes nommés à titre définitif pour une période de fonction en vertu de
@@ -736,3 +740,7 @@ traitement actuel assuré au 31 juillet 2015 est conservé pour la prévoyance p
 canton prend à sa charge les contributions supplémentaires de l’employeur et du salarié.
 29.11.2006 L
 ROB 07–54; en vigueur dès le 1. 8. 2007
+27.3.2007 L
+ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
+29.1.2008 L
+ROB 08–75 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2008
