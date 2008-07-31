@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.255.1"
 title: "Verordnung über die Anstellung und Gehälter an den Musikschulen"
 lang: "de"
-version: "1997-08-01"
-source: "https://www.lexfind.ch/tolv/116371/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/116373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21242"
 format: "pdf"
 ---
@@ -13,66 +13,73 @@ format: "pdf"
 4. Juni 1997
 
 Verordnung
-über Anstellung und Gehälter an den Musikschulen und
-Konservatorien (VAGMK)
+über die Anstellung und Gehälter an den Musikschulen (AGMV) [Titel
+Fassung vom 4. 6. 2008]
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 2 Absatz 2 des Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte
-[BSG 430.250] sowie Artikel 10 Absatz 3 und Artikel 20 Absatz 3 des Dekretes vom 24. November 1983
-über Musikschulen und Konservatorien [BSG 423.413],
+gestützt auf Artikel 2 Absatz 3 des Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG
+[BSG 430.250]) sowie Artikel 10 Absatz 3 des Dekretes vom 24. November 1983 über Musikschulen und
+Konservatorien (MSD [BSG 423.413]), [Ingress Fassung vom 4. 6. 2008]
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 I. Allgemeines
-Art. 1
+Art. 1 [Fassung vom 4. 6. 2008]
 Geltungsbereich
 Diese Verordnung gilt für die Lehrkräfte sowie die Trägerinnen und Träger von Schulleitungsfunktionen an
-a
-
-den anerkannten allgemeinen Musikschulen, eingeschlossen die allgemeinen Abteilungen der
-Konservatorien von Bern und Biel sowie der Swiss Jazz School Bern (nachstehend
-Musikschulen),
-
-b
-
-den Berufsabteilungen der Konservatorien von Bern und Biel sowie der Swiss Jazz School Bern
-(nachstehend Konservatorien).
-
-Art. 2
+den anerkannten allgemeinen Musikschulen sowie an der Swiss Jazz School Bern (nachstehend
+Musikschulen
+Art. 2 [Fassung vom 4. 6. 2008]
 Anwendbares Recht
 Wo in den nachstehenden Bestimmungen nichts anderes geregelt ist, unterstehen Lehrkräfte sowie
-Trägerinnen und Träger von Schulleitungsfunktionen der Musikschulen und Konservatorien den
-Bestimmungen des Obligationenrechts.
-II. Bestimmungen zum Anstellungsverhältnis
+Trägerinnen und Träger von Schulleitungsfunktionen der Musikschulen den Bestimmungen des
+Obligationenrechts.
+II. Bestimmungen zur Anstellung [Titel Fassung vom 4. 6. 2008]
 Art. 3
 Lehrerauftrag
-1 Der Lehrerauftrag umfasst alle Aufgaben gemäss Artikel 17 des Lehreranstellungsgesetzes [BSG
+1 Der Lehrerauftrag umfasst alle Aufgaben gemäss Artikel 52 bis 59 der Verordnung vom 28. März 2007
 
-430.250] sowie den künstlerisch-pädagogischen Qualifikationserhalt.
+über die Anstellung der Lehrkräfte (LAV [BSG 430.251]), wobei unter die Weiterbildung insbesondere der
+künstlerisch-pädagogische Qualifikationserhalt fällt. [Fassung vom 4. 6. 2008]
 2 Die Jahresarbeitszeit der Lehrkräfte entspricht grundsätzlich derjenigen des Personals der bernischen
 
 Kantonsverwaltung.
-Art. 4
+3 Für die Weiterbildung sind rund drei Prozent der Jahresarbeitszeit einzusetzen. [Eingefügt am 4. 6. 2008]
+
+Art. 4 [Fassung vom 4. 6. 2008]
 Anstellungsvoraussetzungen für Lehrkräfte
-1 Lehrkräfte sind grundsätzlich unbefristet anzustellen, wenn sie über ein Diplom eines Konservatoriums,
+1 Lehrkräfte sind in der Regel unbefristet anzustellen.
+2 Die Anstellung kann befristet erfolgen, insbesondere wenn
 
-einer Musikhochschule oder des Schweizerischen Musikpädagogischen Verbandes bzw. über ein Diplom
-einer vom Schweizerischen Dachverband der Fachkräfte des künstlerischen Tanzes anerkannten Schule
-verfügen.
-2 Bei fehlenden Ausweisen sind Lehrkräfte jeweils für höchstens ein Jahr anzustellen, wenn sie nicht über
+a
 
-mehrjährige Unterrichtserfahrung oder unbestrittene künstlerisch-pädagogische Qualifikationen verfügen.
+das Ende der Anstellung mit grosser Wahrscheinlichkeit in Aussicht steht,
+
+b
+
+die Lehrkraft für Einzellektionen angestellt wird,
+
+c
+
+die Lehrkraft als Stellvertretung angestellt wird,
+
+d
+
+die Lehrkraft nicht über ein Diplom eines Konservatoriums, einer Musikhochschule oder des
+Schweizerischen Musikpädagogischen Verbandes oder über ein vom Verband Bernischer
+Musikschulen anerkanntes Diplom verfügt.
+
 Art. 5
 Vollpensum der Lehrkräfte an den Musikschulen
+
 1 Als Vollpensum für die Lehrkräfte an den Musikschulen gelten 912 Stunden Unterricht pro Jahr, in der
 
 Regel organisiert in 36 Unterrichtswochen mit 38 Lektionen zu 40 Minuten.
-
 2 Für den Unterricht in den Bereichen Ensemble, Chor und Orchester sowie in weiteren Fächern, die
 
 einen aussergewöhnlichen Arbeitsaufwand mit sich bringen, kann eine Lektion höchstens 1,5
 gehaltswirksame Lektionen ergeben.
 Art. 6
-Vollpensum der Lehrkräfte an den Konservatorien
-Als Vollpensum für Lehrkräfte an den Konservatorien gelten 828 Stunden Unterricht pro Jahr.
+... [Aufgehoben am 4. 6. 2008]
 Art. 7
 Festlegen des Beschäftigungsgrades der Lehrkräfte
 1 Bei der Anstellung der Lehrkräfte ist der Beschäftigungsgrad in Prozenten festzulegen.
@@ -87,19 +94,20 @@ in einem Schulleitungspool gemäss Anhang festgelegt.
 2 Der Pool kann nur dann ganz beansprucht werden, wenn mindestens die vom Verband Bernischer
 
 Musikschulen in Richtlinien festzulegenden Aufgaben erfüllt werden.
-3 Der Beschäftigungsgrad der Schulleitungen an den Konservatorien wird fallweise aufgrund der
+3 ... [Aufgehoben am 4. 6. 2008]
 
-Pflichtenhefte festgelegt.
-Art. 9
+Art. 9 [Fassung vom 4. 6. 2008]
 Auflösung des Anstellungsverhältnisses
 Die ordentliche Auflösung des Anstellungsverhältnisses erfolgt auf das Ende eines Semesters, unter
-Einhaltung einer Kündigungsfrist von drei Monaten in Musikschulen, von sechs Monaten in
-Konservatorien.
+Einhaltung einer Kündigungsfrist von drei Monaten in Musikschulen.
 III. Bestimmungen zum Gehalt
 Art. 10
 Grundsatz
 1 Grundsätzlich kommt die Gehaltsordnung gemäss Lehreranstellungsgesetzgebung zur Anwendung.
-2 Sie gilt für die Einstufungsgrundsätze, das Gehaltssystem und den Gehaltsaufstieg.
+2 Sie gilt für das Gehaltssystem, insbesondere für die Grundsätze, die Festlegung des Anfangsgehalts,
+
+den individuellen Gehaltsaufstieg und die Gehaltsausrichtung bei Krankheit und Unfall. [Fassung vom 4. 6.
+2008]
 
 Art. 11
 Anwendbarkeit der Lehreranstellungsgesetzgebung
@@ -126,9 +134,13 @@ das Anrechnen von Erwerbs- und Ersatzeinkommen,
 
 f
 
-die Altersentlastung.
+die Altersentlastung im Rahmen von Artikel 48 Absatz 1 LAV. [Fassung vom 4. 6. 2008]
 
+Art. 11a [Eingefügt am 4. 6. 2008]
+Die Regelung der Nebenbeschäftigung von Lehrpersonen an Musikschulen erfolgt nach Artikel 85 Absatz
+1 und 2 LAV.
 Art. 12
+
 Anwendbarkeit des Personalrechts
 Das allgemeine Personalrecht des Kantons gilt für
 a
@@ -154,76 +166,27 @@ Art. 14
 Einstufung der Lehrkräfte an den Musikschulen
 Das Gehalt der Lehrkräfte an den Musikschulen entspricht der Gehaltsklasse 6.
 Art. 15
-Einstufung der Lehrkräfte an den Konservatorien
-Das Gehalt der Lehrkräfte an den Konservatorien entspricht für Nebenfächer der Gehaltsklasse 13 und für
-Hauptfächer der Gehaltsklasse 15.
-Art. 16
+... [Aufgehoben am 4. 6. 2008]
+Art. 16 [Fassung vom 4. 6. 2008]
 Einstufung der Schulleitungen
-1 Die Einstufung der Schulleitungsfunktion an den Musikschulen entspricht den Gehaltsklassen 12 bis 15.
-2 Die Einstufung der Schulleitungsfunktionen an den Konservatorien entspricht den Gehaltsklassen 20 bis
-
-22.
+Die Einstufung der Schulleitungsfunktion an den Musikschulen entspricht den Gehaltsklassen 12 bis 15.
 Art. 17
 Einstufung fraglicher Fälle
 Für die einheitliche Einstufung unterbreiten Musikschulen fragliche Fälle dem Verband Bernischer
 Musikschulen, der hierfür eine paritätisch besetzte Schiedsstelle schafft.
 Art. 18
-Gehaltszahlung bei Krankheit und Unfall
-1 Bei Arbeitsunfähigkeit infolge Krankheit und Unfall wird unabhängig von der Anstellungsart das volle
-
-Gehalt gemäss bisherigem Beschäftigungsgrad mindestens wie folgt ausgerichtet:
-a
-
-im 1. Anstellungsjahr nach drei Monaten während drei Wochen,
-
-b
-
-im 2. Anstellungsjahr während einem Monat,
-
-c
-
-im 3. und 4. Anstellungsjahr während zwei Monaten,
-
-d
-
-im 5. bis 9. Anstellungsjahr während drei Monaten,
-
-e
-
-im 10. bis 14. Anstellungsjahr während vier Monaten,
-
-f
-
-im 15. bis 19. Anstellungsjahr während fünf Monaten,
-
-g
-
-ab dem 20. Anstellungsjahr während sechs Monaten.
-
-2 Bei befristeten Anstellungsverhältnissen endet der Gehaltsanspruch spätestens mit dem Ablauf der
-
-Anstellung.
-3 Unbefristet Angestellten wird bei Krankheit ergänzend bis zum 720. Tag eine
-
-Krankentaggeldentschädigung von 80 Prozent des AHV-pflichtigen Gehalts ausgerichtet.
-4 Befristet und unbefristet Angestellte erhalten bei Unfall die Leistungen gemäss der
-
-Bundesgesetzgebung über die Unfallversicherung (UVG).
-Art. 19
+... [Aufgehoben am 4. 6. 2008]
+Art. 19 [Fassung vom 4. 6. 2008]
 Gehalt für Lehrkräfte im Stellvertreterstatus
-1 Lehrkräfte im Stellvertreterstatus an Musikschulen werden pro gehaltene Lektion gemäss Richtlinien des
-
-Verbandes Bernischer Musikschulen entschädigt.
-2 Die Stellvertretungsansätze für Lehrkräfte an Konservatorien werden von den Konservatorien festgelegt.
-
-Art. 20
+Die Lehrkräfte, die als Stellvertreter an Musikschulen angestellt sind, werden pro gehaltene Lektion
+gemäss den Richtlinien des Verbands Bernischer Musikschulen entschädigt.
+Art. 20 [Fassung vom 4. 6. 2008]
 Entschädigung der Fahrkosten
-Die Musikschulen und Konservatorien legen die Entschädigung der Fahrkosten fest. Für die Musikschulen
-erlässt der Verband Bernischer Musikschulen Richtlinien.
-Art. 21
+Die Musikschulen legen die Entschädigung der Fahrkosten selbstständig fest.
+Art. 21 [Fassung vom 4. 6. 2008]
 Berufliche Vorsorge
-Die Musikschulen und Konservatorien legen fest, bei welcher Personalvorsorgeeinrichtung sie ihre
-Lehrkräfte sowie die Trägerinnen und Träger von Schulleitungsfunktionen versichern.
+Die Musikschulen legen fest, bei welcher Personalvorsorgeeinrichtung sie ihre Lehrkräfte sowie die
+Trägerinnen und Träger von Schulleitungsfunktionen versichern.
 IV. Übergangs- und Schlussbestimmungen
 Art. 22
 Vorrang des Dekretes
@@ -231,6 +194,7 @@ Bis zur Änderung des Dekretes vom 24. November 1983 über Musikschulen und Kons
 Musikschulen und die Konservatorien berechtigt, den Gehaltsanstieg ab Erfahrungsstufe 17
 leistungsabhängig zu gestalten.
 Art. 23
+
 Grundsatz zur Überführung
 Die Überführung vom bisherigen in das neue Gehaltssystem erfolgt nach den Bestimmungen der
 Lehreranstellungsgesetzgebung.
@@ -264,7 +228,6 @@ Art. 28
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 1997 in Kraft.
 Bern, 4. Juni 1997
-
 Im Namen des Regierungsrates
 Der Vizepräsident: Schmid
 Der Staatsschreiber: Nuspliger
@@ -664,3 +627,6 @@ Anzahl Schüler
 Anhang 2
 4.6.1997 V
 BAG 97–48, in Kraft am 1. 8. 1997
+Änderungen
+4.6.2008 V
+BAG 08–69, in Kraft am 1. 8. 2008
