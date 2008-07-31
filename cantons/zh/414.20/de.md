@@ -3,51 +3,73 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/126119/de"
+version: "2008-08-01"
+source: "https://zh.odat.ch/cc/414.20-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-414.20
-Verordnung
-über die Studiengebühren
-an der Zürcher Fachhochschule
-(vom 22. September 2004)1
-Der Regierungsrat beschliesst:
-§ 1. Die Gebühren im Zusammenhang mit den ordentlichen Aus- Ordentliche
-bildungen an den staatlichen Hochschulen der Zürcher Fachhoch- Ausbildung
-schule betragen:
-a) Einschreibung zum Aufnahmeverfahren
-Fr. 50
-b) Aufnahmeprüfung Allgemeinbildung
-Fr. 150
-c) Aufnahmeprüfung fachliche Eignung
-Fr. 150
-d) Assessment
-Fr. 500
-e) Immatrikulation
-Fr. 50
-f) Semestergebühr
-Fr. 500
-g) Schlussdiplomprüfung
-Fr. 250
-Wer das Aufnahmeverfahren besteht und ohne Verzug mit dem
-Studium beginnt, zahlt keine Immatrikulationsgebühr.
-§ 2. Die Gebühr für besondere Kurse und Veranstaltungen, die Besondere
-nicht zum Auftrag der Hochschule gehören, ist kostendeckend fest- Angebote
-zulegen.
-Die Gebühr für freiwilligen Instrumentalunterricht an der Pädagogischen Hochschule Zürich beträgt Fr. 500 pro Semester.
-§ 3. Werden Leistungen der Hochschule nicht bezogen, besteht Rückerstattung
-kein Anspruch auf Rückerstattung der dafür entrichteten Gebühren.
-§ 4. Die §§ 1 Abs. 1 lit. d und 2 Abs. 2 treten am 1. Oktober 2004 Inkraftsetzung
-in Kraft, die übrigen Bestimmungen am 1. Januar 2005.
-Auf diesen Zeitpunkt wird die Verordnung über die Studiengebühren an den Zürcher Fachhochschulen vom 15. September 1999 aufgehoben.
+Verordnung über die Studiengebühren an der Zürcher Fachhochschule
 
-1
+(vom 16. Juli 2008)[^1]
 
-OS 59, 287.
+Der Regierungsrat,
 
-1. 1. 05 - 47
+gestützt auf §§ 30 und 31 des Fachhochschulgesetzes vom 2. April 2007[^2],
 
-1
+beschliesst:
+
+###### § 1 Geltungsbereich
+
+Diese Verordnung gilt für die staatlichen Hochschulen der Zürcher Fachhochschule.
+
+###### § 2 Aufnahmeverfahren
+
+Für das Aufnahmeverfahren in die Bachelor- und Masterstudiengänge werden folgende Gebühren erhoben:
+
+- a. Einschreibung zum Aufnahmeverfahren Fr. 100
+- b. Aufnahmeprüfung Allgemeinbildung Fr. 200
+- c. Aufnahmeprüfung fachliche Eignung Fr. 200
+- d. Eignungsabklärung Fr. 600
+
+###### § 3 Einschreibung
+
+<sup>1</sup> Die Gebühr für die Einschreibung in die Bachelor- und Masterstudiengänge beträgt Fr. 100.
+
+<sup>2</sup> Wer sich nach erfolgreich absolviertem Aufnahmeverfahren auf den nächstmöglichen Termin für den Studiengang einschreibt, bezahlt keine Einschreibegebühr.
+
+###### § 4 Semestergebühr
+
+Die Studiengebühr für das Bachelor- und Masterstudium beträgt Fr. 680 pro Semester. Darin enthalten ist eine pauschale Prüfungsgebühr.
+
+###### § 5 Zusätzliche Semestergebühren – a. Ausserkantonale Studierende
+
+Studierende mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons zahlen eine zusätzliche Semestergebühr, sofern sich der Wohnsitzkanton nicht gemäss der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003[^3] an den Kosten der Hochschulen beteiligt. Die zusätzliche Gebühr entspricht dem Beitragssatz gemäss Anhang dieser Vereinbarung[^4].
+
+###### § 6 b. Ausländische Studierende
+
+Ausländische Studierende mit zivilrechtlichem Wohnsitz ausserhalb der Schweiz zahlen eine zusätzliche Semestergebühr von Fr. 500.
+
+###### § 7 Auditorinnen und Auditoren
+
+<sup>1</sup> Auditorinnen und Auditoren entrichten pro Semester folgende Gebühren:
+
+- a. für 1 oder 2 Wochenstunden Fr. 200
+- b. für jede weitere Wochenstunde Fr. 100
+- c. für 6 und mehr Wochenstunden Fr. 600
+
+<sup>2</sup> Die Gebühren für besondere Unterrichtsformen wie Blockkurse oder Projektwochen werden auf der Grundlage von Abs. 1 festgelegt.
+
+###### § 8 Nicht bezogene Leistungen
+
+Die Gebühr für eine Leistung der Hochschule ist auch dann zu entrichten, wenn die oder der Pflichtige die Leistung nicht beansprucht.
+
+###### § 9 Inkrafttreten
+
+Diese Verordnung tritt am 1. August 2008 in Kraft. Sie gilt für alle ab diesem Zeitpunkt bezogenen Leistungen.
+
+[^1]: OS 63, 425; Begründung siehe ABl 2008, 1333.
+[^2]: LS 414.10.
+[^3]: LS 414.12.
+[^4]: Einsichtnahme in den Anhang unter www.edk.ch.
