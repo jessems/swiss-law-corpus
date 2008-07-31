@@ -4,8 +4,8 @@ sr: "232.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/862_862_862"
 title: "Loi fédérale du 20 mars 1975 sur la protection des obtentions végétales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la protection des obtentions végétales
 
 232.16
 
-du 20 mars 1975 (Etat le 13 juin 2006)
+du 20 mars 1975 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64 et 64bis de la constitution1,2
@@ -196,15 +196,14 @@ Principe
 
 Les art. 332 du code des obligations7 et 16 de la loi fédérale du 30 juin 1927 sur le
 statut des fonctionnaires8 s’appliquent par analogie.
-2 Si plusieurs personnes ont créé ensemble une variété, ce droit leur appartient en
 
-commun.
 7
 8
 
 RS 220
-RS 172.221.10. Cette disposition est abrogée, voir actuellement la loi du 24 mars 2000 sur
-le personnel de la Confédération (RS 172.220.1).
+[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
+2001 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1]. Voir actuellement la loi du
+24 mars 2000 sur le personnel de la Confédération (RS 172.220.1).
 
 3
 
@@ -212,6 +211,9 @@ le personnel de la Confédération (RS 172.220.1).
 
 Propriété industrielle
 
+2 Si plusieurs personnes ont créé ensemble une variété, ce droit leur appartient en
+
+commun.
 3 Si la variété a été obtenue de façon indépendante par plusieurs personnes, le droit
 
 appartient à celle qui peut invoquer un dépôt antérieur ou un dépôt jouissant d’une
@@ -274,7 +276,6 @@ Plantes ornementales
 
 ciale de plantes ornementales ou de fleurs coupées, des plantes ou parties de plantes
 à multiplication végétative qui sont habituellement mises dans le commerce à d’autres fins que la multiplication.
-
 4
 
 Protection des obtentions végétales
@@ -624,17 +625,16 @@ f.
 
 le cas échéant, le pays et la date d’un dépôt antérieur dont dérive une priorité.
 
-2 Sont en outre inscrites toutes les modifications touchant l’existence du titre de
-
-protection ou le droit à la protection. Les tribunaux adressent au bureau, en expédition complète et gratuite, les jugements passés en force qui entraînent de telles
-modifications.
-
 9
 
 232.16
 
 Propriété industrielle
 
+2 Sont en outre inscrites toutes les modifications touchant l’existence du titre de
+
+protection ou le droit à la protection. Les tribunaux adressent au bureau, en expédition complète et gratuite, les jugements passés en force qui entraînent de telles
+modifications.
 3 Le bureau peut, s’il a préalablement informé le détenteur, compléter la description
 
 d’une variété lorsque la description d’une autre variété l’exige.
@@ -689,6 +689,12 @@ des taxes annuelles pendant la durée de la protection.
 taxes, ainsi que les délais de paiement. Il peut déclarer assujetties à la taxe d’autres
 prestations des services dont relève la protection des variétés.
 
+10
+
+Protection des obtentions végétales
+
+232.16
+
 Chapitre III Protection de droit civil
 Section 1
 Prétentions
@@ -701,12 +707,6 @@ et en dommages-intérêts
 
 droit à la dénomination de la variété peut intenter une action en cessation de l’acte
 ou en suppression de l’état de fait illicite qui en résulte.
-10
-
-Protection des obtentions végétales
-
-232.16
-
 2 Le lésé peut en outre, en cas de faute, demander réparation; le montant de l’indem-
 
 nité ne doit pas nécessairement être indiqué dans les conclusions de la demande.
@@ -746,9 +746,20 @@ Juridiction cantonale unique
 1 Chaque canton désigne pour l’ensemble de son territoire un tribunal chargé de con-
 
 naître en instance cantonale unique des actions prévues dans la présente loi.
-2 Le recours en réforme au Tribunal fédéral est recevable sans égard à la valeur
+2 …15
 
-litigieuse.
+14
+15
+
+Abrogé par le ch. 12 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Abrogé par le ch. II 12 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+
+11
+
+232.16
+
+Propriété industrielle
 
 Section 2
 
@@ -763,17 +774,6 @@ Conditions
 prescrire des mesures provisionnelles, notamment en vue d’assurer l’administration
 des preuves ou le maintien de l’état de fait, ou encore l’exercice de droits litigieux
 relatifs à la cessation d’un acte ou à la suppression de l’état de fait qui en résulte.
-
-14
-
-Abrogé par le ch. 12 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-11
-
-232.16
-
-Propriété industrielle
-
 2 Le requérant devra rendre vraisemblable que la partie adverse a enfreint ou a l’in-
 
 tention d’enfreindre des dispositions de la présente loi et qu’il est en conséquence
@@ -814,7 +814,17 @@ provisionnelle est devenue caduque.
 certitude acquise qu’une action en dommages-intérêts ne sera pas intentée; en cas de
 doute, le juge peut, même si le requérant ne le demande pas, fixer un délai pour
 intenter action.
-Art. 4715
+Art. 4716
+
+16
+
+12
+
+Abrogé par le ch. 12 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+
+Protection des obtentions végétales
+
+232.16
 
 Chapitre IV Protection de droit pénal
 Art. 48
@@ -827,17 +837,6 @@ Celui qui, sans droit, produit à des fins commerciales du matériel de multipli
 celui qui, sans droit, utilise de façon continue du matériel de multiplication
 d’une variété protégée en vue de la production de matériel de multiplication
 d’une nouvelle variété,
-
-15
-
-12
-
-Abrogé par le ch. 12 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-Protection des obtentions végétales
-
-232.16
-
 celui qui, sans droit, utilise des plantes ou parties de plantes d’une variété
 protégée, habituellement mises en vente à d’autres fins que la multiplication,
 pour produire professionnellement des plantes ornementales ou des fleurs
@@ -845,7 +844,8 @@ coupées,
 celui qui, sans droit, fait métier de vendre des plantes ornementales ou des
 fleurs coupées d’espèces pour lesquelles la protection a été élargie, au sens
 de l’art. 13, al. 2, au produit commercialisé,
-est, s’il a agi intentionnellement, puni sur plainte du lésé, de l’emprisonnement pendant une année au plus ou de l’amende.
+est, s’il a agi intentionnellement, puni sur plainte du lésé, d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.17
+
 2.
 
 La punition est l’amende s’il a agi par négligence.
@@ -863,18 +863,28 @@ Celui qui, dans la publicité, sur ses papiers d’affaires ou, lors de la comme
 que ce produit est protégé,
 celui qui n’utilise pas la dénomination de la variété lorsqu’il fait métier de
 vendre le matériel de multiplication d’une variété protégée,
-celui qui, pour une autre variété de la même espèce botanique ou d’une
-espèce similaire, utilise dans son activité professionnelle la dénomination
-variétale d’une variété protégée ou une dénomination prêtant à confusion
-avec elle,
+celui qui, pour une autre variété de la même espèce botanique ou d’une espèce similaire, utilise dans son activité professionnelle la dénomination variétale d’une variété protégée ou une dénomination prêtant à confusion avec
+elle,
 celui qui enfreint de toute autre manière la présente loi ou les prescriptions
 d’exécution qui s’y rapportent,
 sera puni de l’amende, s’il a agi intentionnellement.
 
 2.
-Art. 50
+
+17
 
 La tentative et la complicité sont punissables.
+
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+
+13
+
+232.16
+Art. 50
+
+Propriété industrielle
+
 Confiscation de matériel
 
 Alors même qu’aucune personne déterminée ne peut être poursuivie ou condamnée,
@@ -885,25 +895,19 @@ Poursuite pénale
 
 La poursuite pénale incombe aux cantons.
 
-13
-
-232.16
-
-Propriété industrielle
-
 Chapitre V Dispositions finales
 Art. 52
 
 Modification du droit en vigueur
 
-1. La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite16
+1. La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite18
 est modifiée comme il suit:
 Art. 132, al. 2
-...
-2. La loi fédérale d’organisation judiciaire du 16 décembre 194317
+…
+2. La loi fédérale d’organisation judiciaire du 16 décembre 194319
 est modifiée comme il suit:
 Art. 100, let. n
-...
+…
 Art. 53
 
 Protection de variétés connues
@@ -915,17 +919,9 @@ vigueur de la présente loi, des variétés qui, avec l’accord de l’obtenteu
 ayant cause, ont été, depuis moins de quatre ans, offertes ou commercialisées en
 Suisse. Si la protection est accordée, sa durée est réduite du nombre des années
 entières qui se sont écoulées entre le moment où la variété a été offerte ou commercialisée pour la première fois et celui où elle a été annoncée.
-2 La même règle s’applique par analogie aux variétés d’espèces nouvellement inscri-
 
-tes sur la liste des espèces après l’entrée en vigueur de la présente loi.
-Art. 54
-
-Exécution
-
-Le Conseil fédéral arrête les dispositions d’exécution nécessaires.
-
-16
-17
+18
+19
 
 14
 
@@ -946,9 +942,17 @@ ch. III. RO 2006 1205 art. 131 al. 1].
 
 Protection des obtentions végétales
 
-Art. 55
-
 232.16
+
+2 La même règle s’applique par analogie aux variétés d’espèces nouvellement inscri-
+
+tes sur la liste des espèces après l’entrée en vigueur de la présente loi.
+Art. 54
+
+Exécution
+
+Le Conseil fédéral arrête les dispositions d’exécution nécessaires.
+Art. 55
 
 Commission de spécialistes de la protection des variétés
 
@@ -963,9 +967,9 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juin 197718
+Date de l’entrée en vigueur: 1er juin 197720
 
-18
+20
 
 Al. 2 de l’ACF du 11 mai 1977 (RO 1977 879)
 
