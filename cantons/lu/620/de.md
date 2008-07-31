@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/51814/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/51818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "pdf"
 ---
@@ -13,10 +13,7 @@ Steuergesetz
 vom 22. November 1999 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf Artikel 72 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der
-Kantone und Gemeinden (StHG) vom 14. Dezember 1990 1 sowie § 11 der Staatsverfassung vom 29. Januar
-1875 2 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999 3 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999 1 , 2
 
 beschliesst:
 
@@ -44,14 +41,14 @@ Steuereinheiten
 
 nicht ausdrücklich eine andere Regelung getroffen wird.
 
-2 Der Grosse Rat setzt jährlich im Anschluss an die Genehmigung des Voranschlags auf Antrag des
+2 Der Kantonsrat 3 setzt jährlich im Anschluss an die Genehmigung des Voranschlags auf Antrag des
 
-Regierungsrates durch Grossratsbeschluss die zu beziehenden Staatssteuern in Einheiten oder Bruchteilen
-von Einheiten für Vermögen, Einkommen, Gewinn und Kapital fest.
+Regierungsrates durch Kantonsratsbeschluss 3a die zu beziehenden Staatssteuern in Einheiten oder
+Bruchteilen von Einheiten für Vermögen, Einkommen, Gewinn und Kapital fest.
 
-3 Der Beschluss des Grossen Rates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten
+3 Der Beschluss des Kantonsrates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten zu
 
-zu beziehen, unterliegt dem fakultativen Referendum nach § 40 der Staatsverfassung 4 . 5
+beziehen, unterliegt dem fakultativen Referendum nach § 24 Unterabsatz e der Kantonsverfassung 4 . 4a
 
 4 Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor, gelten die letzten gültig
 
@@ -121,9 +118,9 @@ die Nachsteuer gelten sinngemäss.
 Verhältnis zu anderen Kantonen und zum Ausland
 
 Der Regierungsrat ist befugt,
-
 a. mit anderen Kantonen oder mit fremden Staaten Vereinbarungen über gegenseitige Steuerbefreiungen
 oder andere gegenseitige Beschränkungen der Steuerhoheit abzuschliessen,
+
 b. im Interesse einer gesamtschweizerischen Harmonisierung der direkten Steuern mit anderen Kantonen
 Vereinbarungen über alle Gegenstände abzuschliessen, die im Bundesgesetz über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 7 geregelt worden sind,
@@ -272,6 +269,7 @@ Geschäftsbetriebe, Betriebsstätten und Grundstücke im Kanton mindestens zu de
 Kanton erzielten Einkommen und dem im Kanton gelegenen Vermögen entspricht.
 
 e. Beginn und Ende der Steuerpflicht
+
 § 15
 1 Die Steuerpflicht beginnt mit dem Tag, an dem die steuerpflichtige Person im Kanton Luzern
 
@@ -324,6 +322,7 @@ verstorbenen Person besteuert.
 3 Bei Auflösung einer nach Absatz 2 besteuerten Erbengemeinschaft sind die Steuern bis zum Abschluss der
 
 Erbteilung geschuldet.
+
 § 18
 
 Gesellschaften
@@ -373,7 +372,6 @@ wohnenden Teilhaberinnen und Teilhaber,
 c. die Partei eines Kaufvertrags über eine im Kanton gelegene Liegenschaft bis zu drei Prozent der
 Kaufsumme für die von einer vermittelnden Person, die von der Partei beigezogen worden ist, aus dieser
 Tätigkeit geschuldeten Steuern, sofern diese Person in der Schweiz keinen steuerrechtlichen Wohnsitz hat,
-
 d. die Personen, die Geschäftsbetriebe oder Betriebsstätten in der Schweiz auflösen oder in der Schweiz
 gelegene Grundstücke oder durch solche gesicherte Forderungen veräussern oder verwerten, bis zum Betrag
 des Reinerlöses, wenn die steuerpflichtige Person keinen steuerrechtlichen Wohnsitz in der Schweiz hat.
@@ -428,6 +426,7 @@ Doppelbesteuerung abgeschlossen hat.
 
 g. Steuerbefreiung
 § 22
+
 1 Die Angehörigen der bei der Eidgenossenschaft beglaubigten diplomatischen und konsularischen
 
 Vertretungen sowie die Angehörigen der in der Schweiz niedergelassenen internationalen Organisationen
@@ -528,11 +527,9 @@ die Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1bis des Bundesgese
 Verrechnungssteuer vom 13. Oktober 1965 14 ),
 d. Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder
 nutzbarer Rechte,
-e.
-
-Einkünfte aus Anteilen an Anlagefonds, soweit die Gesamterträge des Anlagefonds die Erträge aus
-
+e. Einkünfte aus Anteilen an Anlagefonds, soweit die Gesamterträge des Anlagefonds die Erträge aus
 direktem Grundbesitz übersteigen,
+
 f.
 
 Einkünfte aus immateriellen Gütern.
@@ -645,6 +642,7 @@ k. die Gewinne aus Glückspielen in Spielbanken im Sinn des Bundesgesetzes über
 Spielbanken 15 .
 
 c. Ermittlung des Reineinkommens
+
 § 32
 
 Grundsatz
@@ -761,7 +759,6 @@ konnten.
 
 können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden sind und noch nicht mit
 Einkommen verrechnet werden konnten.
-
 § 39
 
 Privatvermögen
@@ -817,8 +814,8 @@ unterhaltenen Personen bis zum Gesamtbetrag von
 
 die Abzüge von 4700 Franken beziehungsweise 2400 Franken erhöhen sich um 1300 Franken
 beziehungsweise 600 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und 1e sowie
-
 um 600 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind, 19
+
 h. die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen,
 soweit die steuerpflichtige Person die Kosten selber trägt und diese fünf Prozent der um die Aufwendungen
 nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte übersteigen, sowie die
@@ -834,8 +831,8 @@ Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten ste
 Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen
 öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in
 beträchtlichem Mass durch den Staat oder die Gemeinden unterstützt werden, 22
-k. die Zuwendungen und Beiträge an die im Grossen Rat vertretenen Parteien, wenn die Zuwendungen in
-der Steuerperiode 100 Franken erreichen und insgesamt zehn Prozent der um die Aufwendungen nach den §§
+k. die Zuwendungen und Beiträge an die im Kantonsrat vertretenen Parteien, wenn die Zuwendungen in der
+Steuerperiode 100 Franken erreichen und insgesamt zehn Prozent der um die Aufwendungen nach den §§
 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen, höchstens aber 5000 Franken 17 .
 
 2 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein
@@ -865,11 +862,9 @@ d. Sozialabzüge
 § 42
 1 Vom Reineinkommen werden abgezogen:
 
-a.
-
-für jedes unmündige oder in Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person
-
+a. für jedes unmündige oder in Ausbildung stehende Kind, für dessen Unterhalt die steuerpflichtige Person
 sorgt,
+
 –
 
 6400 Franken, wenn das Kind das sechste Altersjahr noch nicht vollendet hat,
@@ -966,8 +961,8 @@ zu erfassen.
 § 49 24
 
 c. Abzug von Schulden
-
 § 50
+
 Schulden, für die eine steuerpflichtige Person allein haftet, werden voll abgezogen, andere Schulden nur
 insoweit, als sie von der steuerpflichtigen Person getragen werden müssen.
 
@@ -1021,7 +1016,6 @@ Steuerperiode fallenden Geschäftsabschlüsse massgebend.
 3 Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerperiode und am Ende der
 
 Steuerpflicht einen Geschäftsabschluss erstellen. Kein Geschäftsabschluss ist zu erstellen, wenn die
-
 Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
 
 4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die Steuer auf den in diesem
@@ -1246,7 +1240,6 @@ Juni 2005 29 entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeind
 3 Die Steuern sind periodisch der zuständigen AHV-Ausgleichskasse abzuliefern. Diese stellt den
 
 Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie überweist der
-
 zuständigen Steuerbehörde die einkassierten Steuerzahlungen.
 
 4 Sind Arbeitnehmerinnen und Arbeitnehmer nicht im Kanton steuerpflichtig, überweist die Dienststelle
@@ -1323,6 +1316,7 @@ Anpassung an die Teuerung
 
 Steuerperiode vorangehenden Kalenderjahres um mindestens sieben Prozent erhöht, erfolgt auf den Beginn
 der Steuerperiode eine Anpassung an die Teuerung gemäss Absatz 2. Eine Anpassung an die Teuerung
+
 erfolgt zudem unabhängig von der Erhöhung des Landesindexes der Konsumentenpreise spätestens vier
 Jahre nach der letzten Anpassung. 31
 
@@ -1338,21 +1332,21 @@ Die anderen Restbeträge werden abgerundet. 31
 
 von Januar bis Ende Juni des der Steuerperiode vorangehenden Kalenderjahres, verglichen mit dem Index
 der gleichen Zeitspanne vor der letzten Anpassung.
-§ 62
+§ 62 31a
 
 Höchstbelastung
 
 1 Die Gesamtbelastung der im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen durch die
 
-Einkommenssteuer des Staates, der Einwohner-, Bürger- und Kirchgemeinden (Steuersatz x
-Gesamtsteuerfuss) darf 25 Prozent des steuerbaren Einkommens und diejenige durch die Vermögenssteuer
-bei einem Reinvermögen von über 200 000 Franken 7 Promille dieses Vermögens nicht übersteigen.
+Einkommenssteuer des Staates, der Einwohner- und Kirchgemeinden (Steuersatz x Gesamtsteuerfuss) darf
+25 Prozent des steuerbaren Einkommens und diejenige durch die Vermögenssteuer bei einem Reinvermögen
+von über 200000 Franken 7 Promille dieses Vermögens nicht übersteigen.
 
 2 Übersteigt bei im Kanton Luzern unbeschränkt steuerpflichtigen natürlichen Personen der Gesamtbetrag
 
-der Einkommens- und Vermögenssteuer des Staates, der Einwohner-, Bürger- und Kirchgemeinde, berechnet
-auf dem gesamten steuerbaren Einkommen und Vermögen, 35 Prozent des gesamten Reineinkommens, wird
-die Mehrbelastung um die Hälfte und im Verhältnis des im Kanton steuerbaren zum gesamten steuerbaren
+der Einkommens- und Vermögenssteuer des Staates, der Einwohner- und Kirchgemeinde, berechnet auf dem
+gesamten steuerbaren Einkommen und Vermögen, 35 Prozent des gesamten Reineinkommens, wird die
+Mehrbelastung um die Hälfte und im Verhältnis des im Kanton steuerbaren zum gesamten steuerbaren
 Einkommen herabgesetzt. Die Gesamtbelastung durch die Staats-, Gemeinde- und Kirchensteuern darf 50
 Prozent des Reineinkommens nicht übersteigen, muss aber mindestens 5 Promille des steuerbaren
 Vermögens betragen.
@@ -1367,7 +1361,6 @@ a. Begriff der juristischen Person
 
 a. die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit
 beschränkter Haftung) und die Genossenschaften;
-
 b. die Vereine, die Stiftungen und die übrigen juristischen Personen.
 
 2 Den übrigen juristischen Personen gleichgestellt sind die Anlagefonds mit direktem Grundbesitz.
@@ -1421,7 +1414,6 @@ Kapitals, für die gemäss § 65 eine Steuerpflicht im Kanton Luzern besteht.
 
 Betriebsstätten und Grundstücke im Kanton Luzern mindestens den im Kanton erzielten Gewinn und das im
 Kanton gelegene Kapital zu versteuern.
-
 § 67
 
 Steuerausscheidung
@@ -1472,6 +1464,7 @@ d. Mithaftung
 
 Liquidation betrauten Personen solidarisch für die von ihr geschuldeten Steuern bis zum Betrag des
 Liquidationsergebnisses oder, falls die juristische Person ihren Sitz oder die tatsächliche Verwaltung ins
+
 Ausland verlegt, bis zum Betrag des Reinvermögens der juristischen Person.
 
 2 Für die Steuern einer aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtigen juristischen Person haften
@@ -1503,8 +1496,8 @@ a.
 der Bund und seine Anstalten nach Massgabe des Bundesrechts,
 
 b. der Kanton und seine Anstalten unter Vorbehalt der Absätze 2 und 3,
-c. die Einwohner- und Bürgergemeinden sowie die Gemeindeverbände des Kantons Luzern für ihr
-Einkommen und Vermögen unter Vorbehalt der Absätze 2 und 3,
+c. die Einwohnergemeinden und die Gemeindeverbände des Kantons Luzern für ihr Einkommen und
+Vermögen unter Vorbehalt der Absätze 2 und 3, 32a
 d. die Kirchgemeinden für das Vermögen und Einkommen, soweit es kirchlichen Zwecken dient,
 e. Einrichtungen der beruflichen Vorsorge von Unternehmen mit Wohnsitz, Sitz oder Betriebsstätte in der
 Schweiz und von ihnen nahe stehenden Unternehmen, sofern die Mittel der Einrichtung dauernd und
@@ -1516,9 +1509,9 @@ ausschliesslich der Durchführung der sozialen Krankenversicherung und der Erbri
 Sicherstellung ihrer Leistungen dienen, nach Massgabe des Bundesrechts,
 h. die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das
 Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind; unternehmerische Zwecke
-
 sind grundsätzlich nicht gemeinnützig; der Erwerb und die Verwaltung von wesentlichen
 Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der
+
 Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden
 Tätigkeiten ausgeübt werden,
 i. die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den
@@ -1529,17 +1522,17 @@ Gegenrechts,
 l. konzessionierte Verkehrsunternehmen, die von verkehrspolitischer Bedeutung sind und im Steuerjahr
 keinen Reingewinn erzielt oder im Steuerjahr und den zwei vorangegangenen Jahren keine Dividenden oder
 ähnliche Gewinnanteile ausgerichtet haben,
-m. die im Grossen Rat vertretenen politischen Parteien.
+m. die im Kantonsrat vertretenen politischen Parteien.
 
-2 Der Kanton Luzern, die Einwohner- und Bürgergemeinden sowie die Gemeindeverbände entrichten die
+2 Der Kanton Luzern, die Einwohnergemeinden und die Gemeindeverbände entrichten die Gewinnsteuer
 
-Gewinnsteuer vom Reingewinn ihrer gewerblichen und industriellen Betriebe nach den für die
-Kapitalgesellschaften und Genossenschaften geltenden Grundsätzen.
+vom Reingewinn ihrer gewerblichen und industriellen Betriebe nach den für die Kapitalgesellschaften und
+Genossenschaften geltenden Grundsätzen. 32a
 
-3 Der Kanton Luzern, die Einwohner- und Bürgergemeinden sowie die Gemeindeverbände entrichten eine
+3 Der Kanton Luzern, die Einwohnergemeinden und die Gemeindeverbände entrichten eine Kapitalsteuer
 
-Kapitalsteuer vom Reinvermögen ihrer gewerblichen und industriellen Betriebe nach den für die
-Kapitalgesellschaften und Genossenschaften geltenden Grundsätzen.
+vom Reinvermögen ihrer gewerblichen und industriellen Betriebe nach den für die Kapitalgesellschaften und
+Genossenschaften geltenden Grundsätzen. 32a
 
 2. Gewinnsteuer
 
@@ -1562,7 +1555,6 @@ b. allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen de
 die nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet werden, wie insbesondere
 – Kosten für die Anschaffung, Herstellung oder Wertvermehrung von Gegenständen des
 Anlagevermögens;
-
 –
 
 geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und Rückstellungen;
@@ -1618,9 +1610,9 @@ Erfolgsneutrale Vorgänge
 Kein steuerbarer Gewinn entsteht durch
 a. Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich
 Aufgelder und Leistungen à fonds perdu,
-
 b. Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte innerhalb der
 Schweiz, soweit keine Veräusserungen oder buchmässige Aufwertungen vorgenommen werden,
+
 c.
 
 Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
@@ -1677,6 +1669,7 @@ Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisc
 Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft
 gehören, ein Buchverlust auf der Beteiligung, kann dieser steuerlich nicht abgezogen werden; ein allfälliger
 Buchgewinn auf der Beteiligung wird besteuert.
+
 § 76
 
 Abschreibungen
@@ -1729,7 +1722,6 @@ ausserhalb der Schweiz.
 2 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, kann im Umfang der stillen Reserven
 
 eine Rückstellung gebildet werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf
-
 dem Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
 
 3 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind
@@ -1786,7 +1778,6 @@ Beteiligungsgesellschaften
 Stammkapital anderer Gesellschaften beteiligt oder macht ihre Beteiligung an solchem Kapital einen
 Verkehrswert von mindestens zwei Millionen Franken aus, ermässigt sich die Gewinnsteuer im Verhältnis
 des Nettoertrags aus diesen Beteiligungen zum gesamten Reingewinn. Für die Berechnung der Ermässigung
-
 ist der auf ein Jahr umgerechnete Reingewinn massgebend.
 
 2 Der Nettoertrag aus Beteiligungen nach Absatz 1 entspricht dem Ertrag dieser Beteiligungen abzüglich des
@@ -1838,7 +1829,6 @@ Kürzung der Ermässigung gemäss § 82 Absatz 4 zur Folge hatten. Nach einer Au
 670 OR werden die Gestehungskosten entsprechend erhöht. Bei Beteiligungen, die bei einer erfolgsneutralen
 Umstrukturierung zu Buchwerten übertragen worden sind, wird auf die ursprünglichen Gestehungskosten
 abgestellt.
-
 § 84
 
 Übergang zur Holdinggesellschaft
@@ -1950,6 +1940,7 @@ einbezahlten Partizipationskapitals.
 Verdecktes Eigenkapital
 
 Das steuerbare Eigenkapital von Kapitalgesellschaften und Genossenschaften wird um den Teil des
+
 Fremdkapitals erhöht, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 § 92
 
@@ -2001,8 +1992,8 @@ Steuerwert am Ende der Steuerperiode.
 
 a. Grundstücke von Kapitalgesellschaften und Genossenschaften, welche die Voraussetzungen für die
 Bundeshilfe gemäss den Artikeln 51 und 52 des Wohnbau- und Eigentumsförderungsgesetzes erfüllen,
-
 b. Grundstücke von Kapitalgesellschaften und Genossenschaften, auf denen sich zur Hauptsache der
+
 Betrieb eines nach kaufmännischer Art geführten Unternehmens der Eigentümerin oder einer diese
 beherrschenden natürlichen oder juristischen Person abwickelt, sofern letztere mindestens einen Viertel des
 Steuerwertes des Grundstücks selber als Kapital eingelegt hat. Die blosse Verwaltung und Nutzung des
@@ -4166,9 +4157,9 @@ II. Ordentliche Gemeindesteuern
 
 Grundsatz
 
-1 Die Einwohnergemeinden, die Bürgergemeinden und die staatlich anerkannten Kirchgemeinden erheben
+1 Die Einwohnergemeinden und die staatlich anerkannten Kirchgemeinden erheben zur Deckung ihrer
 
-zur Deckung ihrer Ausgaben die in § 1 genannten Steuern.
+Ausgaben die in § 1 genannten Steuern. 59a
 
 2 Die Stimmberechtigten der Gemeinden setzen jährlich im Anschluss an die Genehmigung des
 
@@ -4272,8 +4263,8 @@ die Grundstücke des Bundes, soweit das Bundesrecht die Besteuerung ausschliesst
 
 b. die Grundstücke des Kantons und seiner Anstalten, soweit sie zu dem gemäss § 70 Absatz 1b
 steuerbefreiten Vermögen gehören,
-c. die Grundstücke der Einwohner-, der Bürger- und der Kirchgemeinden sowie der Gemeindeverbände,
-soweit sie zu deren gemäss § 70 Absatz 1c und d steuerbefreiten Vermögen gehören,
+c. die Grundstücke der Einwohner- und der Kirchgemeinden sowie der Gemeindeverbände, soweit sie zu
+deren gemäss § 70 Absatz 1c und d steuerbefreiten Vermögen gehören, 60a
 d. die Grundstücke der gemäss § 70 Absatz 1h und i von der Steuerpflicht befreiten juristischen Personen,
 soweit sie ausschliesslich den steuerbefreiten Zwecken gewidmet sind.
 
@@ -4479,10 +4470,14 @@ Der Präsident: Ruedi Lustenberger
 Der Staatsschreiber: Viktor Baumeler
 
 * K 1999 3078 und G 2000 1
-1 SR 642.14
-2 SRL Nr. 1
-3 GR 1999 405
+1 GR 1999 405
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+3 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 40 und 70 die Bezeichnung
+«Grosser Rat» durch «Kantonsrat» ersetzt.
+3a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss»
+durch «Kantonsratsbeschluss» ersetzt.
 4 SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 285).
 5 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 3 neu gefasst und ein neuer
 Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
 6 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003
@@ -4505,10 +4500,10 @@ eingefügt.
 21 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 22 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
 23 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
+
 24 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 25 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
 26 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9), wurden die Absätze 1 und 2 neu gefasst und
-
 Absatz 5 aufgehoben.
 27 Gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513), wurden die Absätze 1 und 2 neu gefasst
 und der Absatz 6 eingefügt.
@@ -4516,8 +4511,10 @@ und der Absatz 6 eingefügt.
 29 SR 822.41 (BBl 2005 4193)
 30 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 31 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 9).
+31a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 32 Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wurde Absatz 1d eingefügt und Absatz 2 neu
 gefasst.
+32a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 33 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2006 (G 2007 9).
 34 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 35 Fassung gemäss Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
@@ -4536,12 +4533,12 @@ Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Ka
 45 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 46 SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 47 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
 48 Eingefügt durch Änderung vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
 49 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 50 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 51 SR 281.1
 52 SR 281.1
-
 53 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 54 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 55 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
@@ -4551,7 +4548,9 @@ Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Ka
 2006 277).
 58 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 59 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+59a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 60 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+60a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 61 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 62 G XIII 243 (SRL Nr. 620)
 63 G XI 117 (SRL Nr. 186)
@@ -4567,6 +4566,7 @@ verzichtet.
 70 SRL Nr. 861
 71 SRL Nr. 610
 72 SRL Nr. 650
+
 73 SRL Nr. 740
 74 SRL Nr. 773
 75 SRL Nr. 866
@@ -4574,7 +4574,6 @@ verzichtet.
 77 SRL Nr. 626
 78 Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in
 Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-
 79 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 80 Der Zwischentitel «5. Vereine» und § 257 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007
 9), aufgehoben.
@@ -46467,21 +46466,36 @@ G 2007 9
 
 5.
 6.
+7.
+8.
+9.
 
+Änderung
+Änderung
+Änderung
 Änderung
 Änderung
 
 K 2007 740
 K 2007 2468
+K 2008 1145
+K 2008 1174
+K 2008 1187
 
 G 2007 108
 G 2007 342
+G 2008 256
+G 2008 285
+G 2008 294
 
 2.
 3.
 
 19. 3. 07
 10. 9. 07
+28. 4. 08
+28. 4. 08
+28. 4. 08
 
 1
 
@@ -46503,4 +46517,10 @@ eingefügt
 §§ 7, 125, 160
 geändert
 §§ 232, 244
+geändert
+Ingress
+geändert
+§2
+geändert
+§§ 62, 70, 236, 243
 geändert
