@@ -4,8 +4,8 @@ sr: "235.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/757"
 title: "Ordonnance du 22 novembre 2006 sur l'exploitation pilote de l'index national de police"
 lang: "fr"
-version: "2006-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/757/20061215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-757-20061215-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/757/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-757-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’exploitation pilote de l’index national de police
 
 235.12
 
-du 22 novembre 2006 (Etat le 12 décembre 2006)
+du 22 novembre 2006 (Etat le 1er août 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 17a de la loi fédérale du 19 juin 1992 sur la protection des données1,
@@ -50,6 +50,9 @@ judiciaire fédérale (ordonnance JANUS)3.
 3 Les catégories de données désignées à l’art. 5, al. 1, let. c et d, de l’ordonnance
 
 IPAS ne sont pas raccordées à l’index.
+4 Les systèmes d’information de police des cantons participants peuvent également
+
+être raccordés à l’index.4
 Art. 3
 
 But de l’index
@@ -68,18 +71,21 @@ RS 235.1
 RS 361.2
 3
 RS 360.2
+4
+Introduit par le ch. I de l'O du 18 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3215).
 
 1
 
 235.12
+Art. 45
 
 Protection des données
 
-Art. 4
+Catégories de données, données admissibles
 
-Catégories de données
+1 L’index contient:
 
-L’index contient:
 a.
 
 des indications permettant d’identifier pleinement la personne dont les données sont traitées (nom, nom(s) d’alliance, prénom, sexe, date et lieu de naissance, lieu d’origine, nationalité, alias, nom des parents, numéro de contrôle
@@ -95,14 +101,23 @@ le motif de l’inscription, lorsqu’une personne a fait l’objet d’un relev
 
 d.
 
-l’indication de l’autorité auprès de laquelle des informations supplémentaires
-peuvent être demandées en application des principes de l’entraide judiciaire
-et administrative;
+l’indication de l’autorité auprès de laquelle des informations supplémentaires peuvent être demandées en application des principes de l’entraide judiciaire et administrative;
 
 e.
 
 la désignation du système d’information ou du type de système dont les
 informations sont issues.
+
+2 Ne peuvent être saisies dans l’index que les données concernant:
+
+a.
+
+les personnes qui ont commis une infraction ou ont participé à une infraction;
+
+b.
+
+les infractions qui constituent un crime ou un délit au sens du code pénal6,
+du droit pénal accessoire ou de la législation pénale cantonale.
 
 Art. 5
 
@@ -112,6 +127,13 @@ Autorisations d’accès
 
 désignées à l’art. 4 au moyen d’une procédure d’appel et dans le cadre de leurs
 droits d’accès à IPAS et JANUS:
+
+5
+6
+7
+
+2
+
 a.
 
 la Police judiciaire fédérale;
@@ -136,7 +158,16 @@ police (RIPOL);
 f.
 
 l’Office fédéral de la justice, pour l’accomplissement des tâches prévues par
-la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale4.
+la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale7.
+
+Nouvelle teneur selon le ch. I de l'O du 18 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3215).
+RS 311.0
+RS 351.1
+
+Exploitation pilote de l'index national de police
+
+235.12
 
 2 L’accès aux données désignées à l’art. 4, au moyen d’une procédure d’appel, est
 
@@ -153,18 +184,7 @@ des cantons participants.
 3 Le directeur de l’Office fédéral de la police décide de l’attribution des autorisations
 
 d’accès individuelles.
-
-4
-
-2
-
-RS 351.1
-
-Exploitation pilote de l'index national de police
-
 Art. 6
-
-235.12
 
 Droits des personnes concernées
 
@@ -174,12 +194,14 @@ a.
 
 pour les inscriptions issues du système-source JANUS, de l’art. 14 de la loi
 fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la
-Confédération5;
+Confédération8;
 
 b.
 
-pour les inscriptions issues du système-source IPAS, de l’art. 13 de l’ordonnance IPAS6.
+pour les inscriptions issues du système-source IPAS, de l’art. 13 de l’ordonnance IPAS9;
 
+c.10 pour les inscriptions issues des systèmes d’information de police des cantons
+participants, du droit cantonal applicable.
 Art. 7
 
 Responsabilité
@@ -200,26 +222,36 @@ Art. 9
 Sécurité des données
 
 La sécurité des données est garantie par l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale7.
-Art. 10
+l’informatique dans l’administration fédérale11.
 
-Entrée en vigueur et durée de validité
-
-La présente ordonnance entre en vigueur le 15 décembre 2006 et a effet jusqu’au
-31 décembre 2008.
-
-5
-6
-7
+8
+9
+10
+11
 
 RS 360
 RS 361.2
+Introduite par le ch. I de l'O du 18 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3215).
 RS 172.010.58
 
 3
 
 235.12
+Art. 10
+
+Protection des données
+
+Entrée en vigueur et durée de validité
+
+1 La présente ordonnance entre en vigueur le 15 décembre 2006 et a effet jusqu’au
+
+31 décembre 2008.
+2 La présente ordonnance est prorogée jusqu’au 30 juin 2009.12
+
+12
 
 4
 
-Protection des données
+Introduit par le ch. I de l'O du 18 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3215).

@@ -4,8 +4,8 @@ sr: "235.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/757"
 title: "Verordnung vom 22. November 2006 über den Pilotbetrieb des Nationalen Polizeiindexes"
 lang: "de"
-version: "2006-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/757/20061215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-757-20061215-de-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/757/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-757-20080801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 235.12
 
-vom 22. November 2006 (Stand am 12. Dezember 2006)
+vom 22. November 2006 (Stand am 1. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17a des Bundesgesetzes vom 19. Juni 19921 über
@@ -50,6 +50,9 @@ Bundeskriminalpolizei (JANUS).
 
 Buchstaben c und d der Verordnung über das informatisierte Personennachweis-,
 Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei.
+4 Am Index können zudem die polizeilichen Informationssysteme der mitwirkenden
+
+Kantone angeschlossen werden.4
 Art. 3
 
 Zweck des Indexes
@@ -57,9 +60,6 @@ Zweck des Indexes
 1 Der Index soll die Suche nach Informationen über natürliche Personen verbessern
 
 und die Rechts- und Amtshilfe vereinfachen.
-2 Er zeigt an, ob in einem der angeschlossenen polizeilichen Informationssysteme
-
-Daten über eine bestimmte Person bearbeitet werden.
 
 AS 2006 4875
 1
@@ -68,6 +68,9 @@ SR 235.1
 SR 361.2
 3
 SR 360.2
+4
+Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3215).
 
 1
 
@@ -75,11 +78,15 @@ SR 360.2
 
 Datenschutz
 
-Art. 4
+2 Er zeigt an, ob in einem der angeschlossenen polizeilichen Informationssysteme
 
-Datenkategorien
+Daten über eine bestimmte Person bearbeitet werden.
+Art. 45
 
-Der Index enthält:
+Datenkategorien, zulässige Daten
+
+1 Der Index enthält:
+
 a.
 
 Angaben zur vollständigen Identifizierung der Person, deren Daten bearbeitet werden (Name, Allianzname(n), Vorname, Geschlecht, Geburtsdatum
@@ -104,6 +111,18 @@ e.
 die Angabe des Informationssystems oder der Systemart aus dem die Daten
 stammen.
 
+2 Es dürfen nur Daten erfasst werden über:
+
+a.
+
+einen Täter oder einen Teilnehmer;
+
+b.
+
+strafbare Handlungen, die ein Verbrechen oder ein Vergehen nach dem
+Strafgesetzbuch6, dem Nebenstrafrecht des Bundes oder dem kantonalen
+Strafrecht darstellen.
+
 Art. 5
 
 Zugriffsberechtigungen
@@ -113,6 +132,13 @@ Zugriffsberechtigungen
 auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten
 Abrufverfahrens und im Rahmen ihrer Zugriffsberechtigungen auf IPAS und
 JANUS haben die folgenden Organisationseinheiten des Bundes:
+
+5
+6
+7
+
+2
+
 a.
 
 die Bundeskriminalpolizei;
@@ -136,7 +162,16 @@ betraute Dienst;
 
 f.
 
-das Bundesamt für Justiz, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 19814.
+das Bundesamt für Justiz, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 19817.
+
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3215).
+SR 311.0
+SR 351.1
+
+Pilotbetrieb des Nationalen Polizeiindexes
+
+235.12
 
 2 Zugriff
 
@@ -154,18 +189,7 @@ die Informationszentralen und die Ermittler der Polizeikommandos der mitwirkende
 
 die Zuteilung der individuellen Zugriffsberechtigungen entscheidet der
 Direktor oder die Direktorin des Bundesamtes für Polizei.
-
-4
-
-2
-
-SR 351.1
-
-Pilotbetrieb des Nationalen Polizeiindexes
-
 Art. 6
-
-235.12
 
 Rechte der betroffenen Personen
 
@@ -173,12 +197,17 @@ Das Recht der im Index aufgeführten Personen auf Einsicht, Berichtigung oder
 Löschung von Daten richtet sich:
 a.
 
-bei Einträgen aus dem Quellsystem JANUS nach Artikel 14 des Bundesgesetzes vom 7. Oktober 19945 über kriminalpolizeiliche Zentralstellen des
+bei Einträgen aus dem Quellsystem JANUS nach Artikel 14 des Bundesgesetzes vom 7. Oktober 19948 über kriminalpolizeiliche Zentralstellen des
 Bundes;
 
 b.
 
-bei Einträgen aus dem Quellsystem IPAS nach Artikel 13 der IPASVerordnung6.
+bei Einträgen aus dem Quellsystem IPAS nach Artikel 13 der IPASVerordnung9;
+
+c.
+
+bei Einträgen aus den polizeilichen Informationssystemen der mitwirkenden
+Kantone nach dem anwendbaren kantonalen Recht.10
 
 Art. 7
 
@@ -203,25 +232,36 @@ Art. 9
 Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gilt die Bundesinformatikverordnung
-vom 26. September 20037.
-Art. 10
+vom 26. September 200311.
 
-Inkrafttreten und Geltungsdauer
-
-Diese Verordnung tritt am 15. Dezember 2006 in Kraft und gilt bis zum 31. Dezember 2008.
-
-5
-6
-7
+8
+9
+10
+11
 
 SR 360
 SR 361.2
+Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3215).
 SR 172.010.58
 
 3
 
 235.12
+Art. 10
+
+Datenschutz
+
+Inkrafttreten und Geltungsdauer
+
+1 Diese Verordnung tritt am 15. Dezember 2006 in Kraft und gilt bis zum 31. De-
+
+zember 2008.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2009 verlängert.12
+
+12
 
 4
 
-Datenschutz
+Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3215).
