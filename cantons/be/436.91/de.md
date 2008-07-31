@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/113608/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/113614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -753,9 +753,18 @@ Gebühren für die Grundausbildung und die Vorbereitungskurse für Grundausbildu
 1 Die Pädagogische Hochschule erhebt für ihre Leistungen in der Grundausbildung und in den
 
 Vorbereitungskursen für Grundausbildungen Gebühren von den Studierenden.
-2 Die Studiengebühren betragen 500 bis 1000 Franken pro Semester.
-3 Die Prüfungsgebühren betragen 150 bis 500 Franken.
-4 Der Regierungsrat regelt das Nähere durch Verordnung.
+2 Die Studiengebühren für die Grundausbildungen betragen 500 bis 1000 Franken pro Semester.
+
+[Fassung vom 27. 3. 2007]
+3 Die Studiengebühren für die Vorbereitungskurse decken höchstens 50 Prozent der gesamten Kosten.
+
+[Fassung vom 27. 3. 2007]
+4 Die Prüfungsgebühren betragen 150 bis 500 Franken. [Die Absätze 4 und 5 entsprechen den bisherigen
+
+Absätzen 3 und 4]
+5 Der Regierungsrat regelt das Nähere durch Verordnung. [Die Absätze 4 und 5 entsprechen den bisherigen
+
+Absätzen 3 und 4]
 
 Art. 54
 Gebühren für die Weiterbildung der Lehrkräfte
@@ -821,7 +830,6 @@ Mitarbeiterinnen oder Mitarbeitern an der Pädagogischen Hochschule entstanden s
 
 selbstständigen Rechnung bewirtschaftet. Die damit verbundenen Verwaltungsaufwendungen sind vorab
 aus den Zinserträgen der Drittmittel zu finanzieren.
-
 Art. 59
 Legate und unselbstständige Stiftungen
 1 Legate und unselbstständige Stiftungen im Sinne des Gesetzes vom 26. März 2002 über die Steuerung
@@ -974,6 +982,7 @@ angliedern.
 Art. 68
 Finanzhilfen
 1 Der Kanton entrichtet Finanzhilfen an angegliederte Lehrerbildungsinstitutionen.
+
 2 Die Finanzhilfen pro Studierenden entsprechen grundsätzlich den Beiträgen, die gemäss den Artikeln 8
 
 bis 10 der Interkantonalen Fachhochschulvereinbarung vom 4. Juni 1998 (FHV [Nicht mehr gültig; jetzt GRB
@@ -984,7 +993,6 @@ Gründen, namentlich bei schwieriger finanzieller Lage des Kantons, davon abweic
 3 Der Regierungsrat beschliesst unter Vorbehalt der Ausgabenbefugnisse der Erziehungsdirektion
 
 abschliessend über die Finanzhilfen.
-
 Art. 69
 Aufgaben
 1 Die angegliederten Lehrerbildungsinstitutionen haben mindestens eine der in Artikel 5 Absatz 1
@@ -1046,6 +1054,7 @@ Mitarbeiterinnen und Mitarbeiter
 1 Die Qualifikationserfordernisse für die Mitarbeiterinnen und Mitarbeiter der angegliederten
 
 Lehrerbildungsinstitutionen sind im Vertrag über die Leistungen zwischen der Pädagogischen Hochschule
+
 und den angegliederten Lehrerbildungsinstitutionen zu regeln.
 2 Im Übrigen finden die für die Mitarbeiterinnen und Mitarbeiter geltenden Vorschriften dieses Gesetzes
 
@@ -1053,7 +1062,6 @@ und seiner Ausführungsbestimmungen keine Anwendung auf die Mitarbeiterinnen und
 angegliederten Lehrerbildungsinstitutionen.
 9. Übergangs- und Schlussbestimmungen
 Art. 75
-
 Übergang von Rechten und Pflichten
 Alle Rechte und Pflichten des Kantons sowie der Universität Bern, die diese für den Aufgabenbereich der
 Lehrerinnen- und Lehrerbildung bis zum 31. August 2005 eingegangen sind, gehen auf den 1. September
@@ -1123,7 +1131,6 @@ Organisation und Durchführung der Prüfungen sowie der Lehrproben.
 Art. 81
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Volksschulgesetz vom 19. März 1992 (VSG [BSG 432.210]):
 2. Gesetz vom 5. September 1996 über die Universität (UniG [BSG 436.11]):
 3. Gesetz vom 7. Februar 1954 über die Universität [BSG 436.11]:
@@ -1165,8 +1172,12 @@ Bern, 8. September 2004
 Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Staatsschreiber: Nuspliger
+
 RRB Nr. 1906 vom 8. Juni 2005:
 Inkraftsetzung auf den 1. September 2005
 Anhang
 8.9.2004 G
 BAG 05–65, in Kraft am 1. 9. 2005
+Änderungen
+27.3.2007 G
+Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
