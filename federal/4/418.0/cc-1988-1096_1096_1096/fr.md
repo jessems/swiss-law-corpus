@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096"
 title: "Loi fédérale du 9 octobre 1987 concernant l'encouragement de l'instruction de jeunes Suisses et Suissesses de l'étranger (Loi sur l'instruction des Suisses de l'étranger, LISE)"
 short: "LISE"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de jeunes Suisses et Suissesses de l’étranger
 418.0
 
 (Loi sur l’instruction des Suisses de l’étranger, LISE)
-du 9 octobre 1987 (Etat le 13 juin 2006)
+du 9 octobre 1987 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 45bis de la constitution1,
@@ -324,21 +324,7 @@ Art. 15
 Abrogation du droit en vigueur
 
 La loi fédérale du 4 octobre 1974 sur l’aide aux écoles suisses à l’étranger4 est abrogée.
-Art. 16
-
-Dispositions transitoires
-
-1 Les écoles reconnues selon l’ancien droit doivent s’adapter aux dispositions de la
-
-présente loi dans les trois ans. Si elles ne respectent pas ce délai, le Conseil fédéral
-peut leur retirer la reconnaissance.
-2 Le passage du régime de subventions selon l’ancien droit à l’octroi des aides finan-
-
-cières au sens de la présente loi se fera progressivement en trois ans. Pendant cette
-période, le montant de l’aide financière calculé selon la présente loi sera à chaque
-fois comparé à la dernière subvention versée selon l’ancien droit. La première année,
-la différence entre ces montants sera prise en compte à raison du tiers et, la deuxième
-année, à raison des deux tiers.
+Art. 165
 Art. 17
 
 Référendum et entrée en vigueur
@@ -346,15 +332,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 19885
+Date de l’entrée en vigueur: 1er juillet 19886
 
 3
 4
 5
+6
 
 Abrogé par le ch. 38 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 [RO 1975 2385]
+Abrogé par le ch. II 19 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 29 juin 1988 (RO 1988 1100)
 
 5
