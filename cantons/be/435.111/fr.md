@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/114622/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/114629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -2085,13 +2085,10 @@ est gratuite.
 
 Art. 136
 Exemption d’émoluments
-1 Si les personnes assujetties aux émoluments apportent la preuve qu’elles sont dans le besoin,
+1 Dans des cas de rigueur, la direction d’école peut exempter partiellement ou totalement les personnes
 
-conformément aux concepts et normes de calcul de l’aide sociale (normes CSIAS) [Les normes CSIAS
-peuvent être commandées à la Confédération suisse des institutions d'action sociale, Mühleplatz 3, case postale,
-3000 Berne 13], la direction d’école peut, sur demande, les exempter partiellement ou totalement des
-
-émoluments dus pour la fréquentation de formations transitoires payantes.
+qui le demandent des émoluments dus pour la fréquentation de formations payantes. [Teneur du 7. 11.
+2007]
 2 Les personnes en formation qui perçoivent des subsides de formation cantonaux ne sont pas
 
 exemptées d’émoluments.
@@ -2370,6 +2367,8 @@ direction et le pool général peuvent être augmentés de 50 pour cent au plus.
 Appendice
 9.11.2005 O
 ROB 05–136, en vigueur dès le 1. 1. 2006
-Modification
+Modifications
 28.3.2007 O
 ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
+7.11.2007 O
+ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
