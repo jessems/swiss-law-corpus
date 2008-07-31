@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/128239/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/128244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -206,10 +206,10 @@ Art. 13
 ... [Abrogé le 17. 5. 2006]
 Art. 14
 Information des médias
-1 L’Office d’information annonce l’ouverture de la procédure de consultation portant sur un projet du
+1 L’Office de la communication [Teneur du 2. 7. 2008] annonce l’ouverture de la procédure de consultation
 
-canton et remet par voie électronique les documents soumis à la consultation aux professionnels des
-médias accrédités. [Teneur du 17. 5. 2006]
+portant sur un projet du canton et remet par voie électronique les documents soumis à la consultation aux
+professionnels des médias accrédités. [Teneur du 17. 5. 2006]
 2 En règle générale, une conférence de presse est organisée pour présenter les projets de grande
 
 envergure.
@@ -225,9 +225,9 @@ l’arrêté du Conseil-exécutif sur l’ouverture de la procédure de consulta
 
 verbaux des consultations menées par voie de conférence et des rapports d’évaluation. [Introduit le 17. 5.
 2006]
-4 Lorsqu'il s'agit d'un projet de grande envergure, l'Office d'information diffuse une information sur les
+4 Lorsqu'il s'agit d'un projet de grande envergure, l'Office de la communication [Teneur du 2. 7. 2008]
 
-résultats de la consultation. [Ancien alinéa 2]
+diffuse une information sur les résultats de la consultation. [Ancien alinéa 2]
 
 2.1.4 Destinataires
 Art. 16
@@ -412,7 +412,7 @@ Archives de l’Etat de Berne [RSB 421.21] .
 Art. 27
 Modification d'un acte législatif
 L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur les
-émoluments, OEmo) [RSB 154.21] est modifiée comme suit:
+émoluments, OEmo) [RSB 154.21]est modifiée comme suit:
 Art. 28
 Abrogation d'un acte législatif
 L'ordonnance du 24 février 1993 sur la procédure de consultation (OPC) est abrogée.
@@ -427,6 +427,9 @@ Annexe à l'ordonnance sur les procédures de consultation et de corapport [Abro
 Appendice
 26.6.1996 O
 ROB 96–49; en vigueur dès le 1. 8. 1996
-Modification
+Modifications
 17.5.2006 O
 ROB 06–63; en vigueur dès le 1. 8. 2006
+2.7.2008 O
+ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 8. 2008
