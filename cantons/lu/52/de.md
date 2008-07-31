@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/52985/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/52988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -729,26 +729,38 @@ Wohnungswechsel
 2 Im Weiteren besteht bei folgenden Ereignissen, wenn diese in die Arbeitszeit fallen, Anspruch auf einen
 
 besoldeten Urlaub:
-a. Trauung oder Eintragung einer Partnerschaft in der Familie oder
+a.
+
+Trauung oder Eintragung einer Partnerschaft in der Familie oder
 bei naher Verwandtschaft
-b. Tod von nahen Verwandten
-c. Tod von nahe stehenden Berufskolleginnen und -kollegen
-sowie von befreundeten Personen
-d. gerichtliche Vorladung als Partei oder Zeugin oder Zeuge
 
 1 Arbeitstag10a
+
+b. Tod von nahen Verwandten
+
 1 Arbeitstag
+
+c.
+
+Tod von nahe stehenden Berufskolleginnen und -kollegen
+sowie von befreundeten Personen
+
+d. gerichtliche Vorladung als Partei oder Zeugin oder Zeuge
+e.
+
 1⁄2 Arbeitstag
 
 Teilnahme
 
-e. Betreuung eines erkrankten Kindes oder der Lebenspartnerin
+Betreuung eines erkrankten Kindes oder der Lebenspartnerin
 oder des Lebenspartners, bis Betreuung durch Drittpersonen
 sichergestellt ist
 
+f.
+
 1 Arbeitstag
 
-f. Mitarbeit in Personalorganisationen: bei offiziellen Anlässen
+Mitarbeit in Personalorganisationen: bei offiziellen Anlässen
 und Sitzungen
 
 Teilnahme
@@ -856,12 +868,12 @@ beim Kanton, kann ihnen für das gleiche Kind insgesamt nur ein Urlaub von maxim
 werden.
 
 VIII. Nebenbeschäftigung
+
 § 47
 
 Untersagte Nebenbeschäftigungen
 
 Untersagt sind insbesondere Nebenbeschäftigungen,
-
 a.
 
 welche die Angestellten bei der Ausübung ihrer Dienstpflicht als befangen erscheinen lassen,
@@ -916,7 +928,6 @@ teilweise oder ganz besoldet ist.
 
 Entschädigung, die dafür ausgerichtet wird, sind bei der Festsetzung der Dauer des Urlaubs wie auch des
 Besoldungsanspruchs während des Urlaubs zu berücksichtigen.
-
 § 50
 
 Befristung der Bewilligung
@@ -970,6 +981,7 @@ Leistungen des Personalhilfsfonds
 1 Unter den Voraussetzungen des § 43 des Personalgesetzes können den Angestellten oder den Bezügerinnen
 
 und Bezügern einer Alters- oder Invalidenrente der Luzerner Pensionskasse zinslose Darlehen gewährt oder
+
 Geldleistungen ausgerichtet werden. Die Kombination beider Leistungsarten ist möglich.
 
 2 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, nach der
@@ -1031,6 +1043,7 @@ Chancengleichheit von Frau und Mann
 
 Die Dienststelle Personal fördert und sichert die berufliche Chancengleichheit von Frau und Mann und die
 Vereinbarkeit von Beruf und Familie. Sie bereitet entsprechende Erlasse vor und trifft die erforderlichen
+
 Massnahmen. Sie berät die mit der Personalführung betrauten Stellen und die Angestellten in diesen Fragen.
 § 57
 
@@ -1094,9 +1107,7 @@ Die Dienststelle Personal schliesst die Lehrverträge mit den Auszubildenden ab.
 
 Dezentrale Aufgabenerfüllung
 
-1 Die kantonalen Spitäler und das Amt für Volksschulbildung bearbeiten im Rahmen ihres
-
-Leistungsauftrages einzelne Bereiche der Personalverwaltung direkt.
+Absatz 1 13a
 
 2 Einzelne Aufgaben der Dienststelle Personal können durch Regierungsratsbeschluss Dienststellen zum
 
@@ -1104,7 +1115,9 @@ Vollzug übertragen werden.
 
 3 Die Dienststelle Personal ist weisungsberechtigt.
 
-§ 61a 14 Auslagerung von Informatikdienstleistungen
+§ 61a 14
+
+Auslagerung von Informatikdienstleistungen
 a. Zulässigkeit
 
 1 Die Auslagerung von Informatikdienstleistungen, welche das Personalinformationssystem betreffen, ist
@@ -1153,10 +1166,14 @@ wenn der Auftragnehmer Abmachungen nicht einhält oder die Geschäftstätigkeit 
 
 4 Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
-§ 61b 16 b. Pflichten des Auftragnehmers
+§ 61b 16
+
+b. Pflichten des Auftragnehmers
+
 1 Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die Amts-, Berufs- und
 
 besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu
+
 übertragen, an welche die Dienststelle Personal gebunden ist.
 
 2 Die Dienststelle Personal hat dafür zu sorgen, dass ihr und den von ihr beauftragten Personen, dem
@@ -1213,6 +1230,7 @@ Rechtsschutz gegen die Beurteilung
 mit dem vom Gericht bezeichneten Organ verlangen, wenn sie mit der Beurteilung durch die vorgesetzte
 Person nicht einverstanden sind. Hat die Vorsteherin oder der Vorsteher der Dienststelle die Beurteilung
 selber erstellt, können sich die Angestellten an die Vorsteherin oder den Vorsteher des Departements
+
 wenden.
 
 2 Die Beurteilung kann nicht selbständig angefochten werden. Sie wird von der Rechtsmittelinstanz geprüft,
@@ -1248,18 +1266,18 @@ Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung
 
 und die Umgestaltung der Arbeitsverhältnisse der Angestellten der Funktionsgruppe I zuständig.
 
-2 Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen Dienste sind:
+2 Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen Dienste der kantonalen
 
+Schulen sind:
 a.
 
-der Regierungsrat für die Schulleitungen der kantonalen Schulen,
+die Vorsteherin oder der Vorsteher der Dienststelle für die Schulleitungen,
 
-b. die Schulpflegen für die Volksschulen,
-c.
-
-die Schulkommissionen für die Kantonsschulen, die Seminare und die heilpädagogischen Zentren,
-
-d. die Schulleitungen für die Berufsschulen, die höheren Fachschulen und die Fachhochschulen.
+b. die Schulkommissionen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der
+Kantonsschulen,
+c. die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der
+heilpädagogischen Zentren, der Berufsfachschulen, der Fachmittelschulen, der Wirtschaftsmittelschulen, der
+höheren Fachschulen und der Fachhochschulen. 17a
 
 3 Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den
 
@@ -1319,6 +1337,7 @@ Beide Geschlechter sind vertreten.
 4 Die Dienststelle Personal führt das Sekretariat der Schlichtungsstelle. Dieses nimmt mit beratender Stimme
 
 an den Verhandlungen der Schlichtungsstelle teil.
+
 § 71
 
 Einleitung des Verfahrens
@@ -1443,15 +1462,14 @@ e.
 
 4 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
 
-§ 76
+§ 76 21a
 
 Berechnung der Soll-Arbeitszeit
 
 Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste, die
-nicht ein volles Schuljahr im Einsatz stehen, errechnet das Amt für Volksschulbildung unter
-Berücksichtigung der wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie,
-des Ferienanspruchs und der arbeitsfreien Tage eine jährliche Soll-Arbeitszeit.
-
+nicht ein volles Schuljahr im Einsatz stehen, errechnet die Dienststelle Personal unter Berücksichtigung der
+wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie, des Ferienanspruchs und
+der arbeitsfreien Tage eine jährliche Soll-Arbeitszeit.
 § 77
 
 Arbeitszeit und Unterrichtsverpflichtung
@@ -1471,6 +1489,11 @@ Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind
 festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere
 Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung)
 bewilligen, die auf diesen Vorgaben basieren. 22
+
+4 Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der
+
+Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und
+Kulturdepartement Richtwerte festgelegt. 22a
 § 78
 
 Mehrlektionen
@@ -1507,7 +1530,6 @@ keinen Anspruch auf Vergütung der Überstunden. 23
 4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe,
 
 Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der
-
 schulischen Dienste vom 2. Mai 2005 24 , darf die zuständige Behörde die Vergütung eines positiven
 Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 24a
 § 80
@@ -1562,7 +1584,6 @@ Anwendung.
 2. Sonderbestimmungen für die Angestellten in landwirtschaftlichen Betrieben und Haushalten
 
 § 84
-
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten richtet sich nach dem
 kantonalen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis vom 5. Mai 2000 26 .
 
@@ -1635,18 +1656,22 @@ die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 12a Eingefügt durch Änderung vom 15. Mai 2007, in Kraft seit dem 1. Juli 2007 (G 2007 57).
 12b Fassung gemäss Änderung vom 15. Mai 2007, in Kraft seit dem 1. Juli 2007 (G 2007 57).
 13 SR 822.11
+13a Aufgehoben durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 14 Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
 15 SRL Nr. 39
 16 Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
 17 Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
+17a Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 18 SRL Nr. 36
 19 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
 20 SRL Nr. 260a
 21 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
-
+21a Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 22 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der
 Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen
 Dienste auf den 1. August 2006 in Kraft.
+22a Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 23 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze
 3 und 4 wurden eingefügt.
 24 SRL Nr. 74
@@ -1749,44 +1774,85 @@ Lehrpersonen an Untergymnasien
 
 –
 
-331/2 Lektionen zu 45
+Entlastung für
+–
+Klassenlehrpersonen an
+Untergymnasien
+–
+Klassenlehrpersonen an
+Kurzzeitgymnasien (1. Klasse)
+
+33 Lektionen zu 45
 Minuten
-281/2 Lektionen zu 45
+28 Lektionen zu 45
 Minuten
-261/2 Lektionen zu 45
+26 Lektionen zu 45
 Minuten
-251/2 Lektionen zu 45
+25 Lektionen zu 45
 Minuten
+
+1 Lektion pro Woche und
+Klasse
+1 Lektion pro Woche und
+Klasse
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von
 plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-C. Kantonale Schulen der Sekundarstufe II 4
+C. Brückenangebote 4
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
+–
+
+Lehrpersonen für den Unterricht in
+Brückenangeboten
+
+Entlastung für
+–
+Klassenlehrpersonen an
+Brückenangeboten
+– kombinierte Angebote
+–
+
+schulische Angebote
+
+28 Lektionen zu 45
+Minuten
+
+/4 Lektion pro Woche
+und Klasse
+1 Lektion pro Woche und
+Klasse
+1
+
+Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von
+plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
+
+D. Kantonale Schulen der Sekundarstufe II 5
+
+Die wöchentliche Unterrichtsverpflichtung beträgt für
+
+–
+–
+
+–
+–
 –
 
 Lehrpersonen in den Fächern
 Instrumentalunterricht und
 Sologesang an Gymnasien
-–
 Lehrpersonen in den Fächern
 Instrumentalunterricht und
 Sologesang an Gymnasien mit
 Schwerpunkt-, Ergänzungs- oder
 Grundlagenfach Musik im Hinblick
 auf die Musikmatura
-–
-Lehrpersonen für den Unterricht in
-Brückenangeboten
-–
 Lehrpersonen für das Fach Sport an
 Gymnasien, Fachmittelschulen und
 Berufsfachschulen
-5. Strich 5
-–
 Lehrpersonen an Berufsfachschulen
-–
+
 –
 
 Lehrpersonen an
@@ -1797,35 +1863,71 @@ Lehrpersonen an Fachmittelschulen
 
 Lehrpersonen an Gymnasien
 
-10. Strich 5
 –
+
 Lehrpersonen an der
 Maturitätsschule für Erwachsene
 
-331/2 Lektionen zu 45
-Minuten
-311/2 Lektionen zu 45
-Minuten 5
+Entlastung für
+–
+Klassenlehrpersonen an
+Berufsfachschulen
+–
+Klassenlehrpersonen an
+Berufsmittelschulen
+–
+Klassenlehrpersonen an
+Fachmittelschulen
+–
+Klassenlehrpersonen an
+Obergymnasien (3. Klasse)
+–
+Klassenlehrpersonen an
+Obergymnasien (4. bis 6. Klasse)
+–
+Klassenlehrpersonen an
+Kurzzeitgymnasien (2. bis 4. Klasse)
 
-28 Lektionen zu 45
-Minuten 5
-251/2 Lektionen zu 45
+33 Lektionen zu 45
 Minuten
-241/2 Lektionen zu 45
+31 Lektionen zu 45
 Minuten
-231/2 Lektionen zu 45
+
+25 Lektionen zu 45
 Minuten
-231/2 Lektionen zu 45
+24 Lektionen zu 45
 Minuten
-231/2 Lektionen zu 45
+23 Lektionen zu 45
 Minuten
-201/2 Lektionen zu 45
+23 Lektionen zu 45
 Minuten
+23 Lektionen zu 45
+Minuten
+20 Lektionen zu 45
+Minuten
+
+⁄4 Lektion pro Woche und
+Klasse
+1
+⁄4 Lektion pro Woche und
+Klasse
+1
+⁄2 Lektion pro Woche und
+Klasse
+1 Lektion pro Woche und
+Klasse
+1
+⁄2 Lektion pro Woche und
+Klasse
+1
+⁄2 Lektion pro Woche und
+Klasse
+1
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von
 plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
 
-D. Kantonale Schulen der Tertiärstufe
+E. Kantonale Schulen der Tertiärstufe
 
 Tertiärschulen im Nichthochschulbereich
 Der Leistungsauftrag der Lehrpersonen umfasst die Elemente Unterricht, Betreuung der Studierenden,
@@ -1860,12 +1962,11 @@ die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. Au
 2
 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 3
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 4
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 5
-Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173), wurden die Striche 2
-und 3 neu gefasst und die Striche 5 und 10 aufgehoben.
+Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
 Anhang 2
 
@@ -2060,17 +2161,17 @@ Lektionen
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
 
-Sonderfunktionen (Schulpool)
+Sonderfunktionen (Schulpool) 3
 
 –
 
 pro Klasse
 
-5
+3
 
-⁄8
+/4
 
-Lektion 3
+Lektion
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die
 Schulleitung ist für die Verwendung des Schulpools verantwortlich.
@@ -2082,7 +2183,7 @@ Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen.
 2
 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173).
 3
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 
 Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom 24.
 September 2002 (G 2002 342)
@@ -2150,7 +2251,9 @@ G 2006 91
 8.
 9.
 10.
+11.
 
+Änderung
 Änderung
 Änderung
 Änderung
@@ -2160,7 +2263,9 @@ G 2006 91
 15. 5. 07
 29. 5. 07
 16. 10. 07
+10. 6. 08
 
+—
 —
 —
 —
@@ -2170,6 +2275,7 @@ G 2006 377
 G 2007 57
 G 2007 173
 G 2007 316
+G 2008 225
 
 §5
 Ingress
@@ -2183,6 +2289,8 @@ Ingress
 §§ 44, 45
 § 79, Anhänge 1 und 2
 § 5a
+§§ 61, 66, 76, 77,
+Anhänge 1 und 2
 
 geändert
 geändert
@@ -2196,5 +2304,6 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 1
