@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
 title: "Loi fédérale du 20 juin 1930 sur l'expropriation (LEx)"
 short: "LEx"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/689_701_723/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-689_701_723-20070101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/689_701_723/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-689_701_723-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Loi fédérale
 sur l’expropriation
 (LEx1)
-du 20 juin 1930 (Etat le 13 juin 2006)
+du 20 juin 1930 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22ter et 23 de la constitution2,3
@@ -1096,7 +1096,7 @@ Loi fédérale
 2 Dans l’expropriation au profit d’ouvrages hydrauliques, il appartient
 
 à l’autorité cantonale compétente en vertu de l’art. 46, al. 2, de la loi
-fédérale du 22 décembre 191625 sur l’utilisation des forces hydrauliques, ou au département fédéral compétent en l’espèce de statuer.
+fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques25, ou au département fédéral compétent en l’espèce de statuer.
 Art. 5626
 II. Nouvelle
 production de
@@ -1905,20 +1905,23 @@ foncier répartit le montant de l’indemnité conformément aux art. 96 à
 
 au Conseil fédéral, à confier la répartition à d’autres offices pour la
 totalité ou une partie de leur territoire.
-3 Les décisions des offices de répartition sont susceptibles de recours
+3 Les décisions des offices de répartition peuvent faire l’objet d’un
 
-auprès de l’autorité de surveillance désignée par le canton et, en dernière instance, de recours de droit administratif.61
+recours devant l’autorité de surveillance désignée par le canton et, en
+dernière instance, d’un recours devant le Tribunal fédéral.61
 4 Les cantons répondent vis-à-vis des lésés, en conformité de l’art. 955
 
 du code civil suisse62, du dommage résultant de la violation des prescriptions légales.
 
 61
+
 62
 
 28
 
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le
-1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+Nouvelle teneur selon le ch. II 28 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
 RS 210
 
 711
@@ -2405,7 +2408,7 @@ installations
 électriques
 
 Dès l’entrée en vigueur de la présente loi, la loi fédérale du 24 juin
-190288 concernant les installations électriques à faible et à fort courant
+1902 concernant les installations électriques à faible et à fort courant88
 est modifiée comme il suit:
 a.
 
