@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Legge federale del 13 dicembre 1996 sul materiale bellico (LMB)"
 short: "LMB"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20070501-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul materiale bellico
 514.51
 
 (LMB)
-del 13 dicembre 1996 (Stato 1° maggio 2007)
+del 13 dicembre 1996 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 41 capoversi 2 e 3 nonché 64bis della Costituzione federale1;
@@ -487,7 +487,7 @@ Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento del
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
 FF 2000 2971).
-Nuovo testo giusta il n.5 dell'all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+Nuovo testo giusta il n.5 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.0).
 Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
@@ -830,7 +830,7 @@ a.
 12
 
 viola convenzioni internazionali che vincolano la Svizzera, e
-Nuovo testo giusta il n.5 dell'all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+Nuovo testo giusta il n.5 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.0).
 
 Materiale bellico - LF
@@ -1061,13 +1061,7 @@ Art. 46
 
 Disposizioni transitorie
 
-1 Le attività che, secondo la previgente legislazione sul materiale bellico, non erano
-
-sottoposte a permesso e che sono state stipulate contrattualmente prima dell’entrata
-in vigore della presente legge, possono essere proseguite senza autorizzazione per un
-periodo transitorio di cinque anni a decorrere dall’entrata in vigore di quest’ultima.
-Sono salve le disposizioni della legge federale del 25 giugno 198235 sulle misure
-economiche esterne.36
+1 ...35
 2 I contratti relativi al trasferimento di beni immateriali, «know how» compreso, o al
 
 conferimento di diritti sugli stessi beni conclusi prima dell’entrata in vigore della
@@ -1084,16 +1078,15 @@ singole disposizioni.
 3 Il Consiglio federale disciplina il commercio di polvere da sparo destinata ad usi
 
 civili, fintanto che saranno entrate in vigore norme legislative specifiche.
-Data dell’entrata in vigore: 1° aprile 199837
+Data dell’entrata in vigore: 1° aprile 199836
 
 34
 35
 36
-37
 
 16
 
 RS 941.41. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 946.201
-RU 2004 809
+Abgrogato dal n. II 23 della LF del 20 mar. 2008 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 25 feb. 1998 (RU 1998 806).
