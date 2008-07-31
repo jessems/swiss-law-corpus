@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "305"
 title: "Gesetz über die Strafprozessordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/182739/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/182742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10309"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Strafuntersuchung eingeleitet werden.
 
 Parlamentarische Immunität
 
-Mitglieder des Grossen Rates können wegen Äusserungen an den Verhandlungen des Rates und seiner
+Mitglieder des Kantonsrates 6a können wegen Äusserungen an den Verhandlungen des Rates und seiner
 
 Kommissionen strafrechtlich nicht zur Verantwortung gezogen werden.
 §4
@@ -73,16 +73,16 @@ Vorverfahren gegen Mitglieder des Regierungsrates, des Obergerichtes und des Ver
 
 1 Die Strafverfolgung der Mitglieder des Regierungsrates, des Obergerichtes oder des Verwaltungsgerichtes
 
-wegen Verbrechen oder Vergehen im Amte hängt von der Zustimmung des Grossen Rates ab. 7
+wegen Verbrechen oder Vergehen im Amte hängt von der Zustimmung des Kantonsrates ab. 7
 
-2 Der Grosse Rat bestellt eine Kommission, die den Angeschuldigten einvernimmt, die nötigen Erhebungen
+2 Der Kantonsrat bestellt eine Kommission, die den Angeschuldigten einvernimmt, die nötigen Erhebungen
 
-durchführt und dem Grossen Rat Bericht erstattet, worauf dieser in geheimer Abstimmung beschliesst, ob
+durchführt und dem Kantonsrat Bericht erstattet, worauf dieser in geheimer Abstimmung beschliesst, ob
 eine Strafverfolgung stattfinden soll.
 
-3 Dringende Beweiserhebungen kann die Untersuchungsbehörde schon vor dem Entscheid des Grossen
+3 Dringende Beweiserhebungen kann die Untersuchungsbehörde schon vor dem Entscheid des Kantonsrates
 
-Rates vornehmen.
+vornehmen.
 
 II. Titel: Zivilansprüche im Strafverfahren 8
 §59
@@ -4732,7 +4732,7 @@ I. Titel: Die Begnadigung
 
 Zuständigkeit, Verfahren
 
-1 Der Grosse Rat ist kantonale Begnadigungsbehörde.
+1 Der Kantonsrat ist kantonale Begnadigungsbehörde.
 
 2 Er ordnet das Begnadigungsverfahren in seiner Geschäftsordnung.
 
