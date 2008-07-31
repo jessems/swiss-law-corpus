@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130028/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/130039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -277,12 +277,12 @@ Amtsbezirks Biel erlassen ein gemeinsames Reglement, das ihre Beziehungen und ih
 regelt.
 3.5.5 Ernennung von Vertreterinnen und Vertretern des Berner Juras
 Art. 26
-Der Bernjurassische Rat ernennt die bernjurassischen Vertreterinnen und Vertreter folgender
-Einrichtungen:
+Der Bernjurassische Rat schlägt die bernjurassischen Vertreterinnen und Vertreter folgender
+Einrichtungen bindend vor: [Einleitungssatz Fassung vom 27. 3. 2007]
 a
 
-Kommissionen, die durch die Gesetzgebung in den Bereichen Maturitätsschulen,
-Diplommittelschulen, Berufsbildung und Berufsberatung eingesetzt werden,
+Kommissionen, die durch die Gesetzgebung in den Bereichen Mittelschulen, Berufsbildung und
+Berufsberatung eingesetzt werden, [Fassung vom 27. 3. 2007]
 
 b
 
@@ -753,3 +753,5 @@ BAG 05–43, in Kraft am 1. 1. 2006
 Änderungen
 17.6.2007 G
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
+27.3.2007 G
+Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008

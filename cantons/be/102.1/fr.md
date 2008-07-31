@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130028/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/130039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -276,8 +276,8 @@ Le Conseil du Jura bernois est compétent pour désigner les représentants et l
 bernois dans les institutions suivantes:
 a
 
-commissions instituées par la législation dans les domaines des écoles de maturité, des écoles
-du degré diplôme, de la formation et de l’orientation professionnelles,
+commissions instituées par la législation dans les domaines des écoles moyennes, de la
+formation et de l’orientation professionnelles, [Teneur du 27. 3. 2007]
 
 b
 
@@ -735,6 +735,8 @@ le vice-chancelier: Krähenbühl
 Appendice
 13.9.2004 L
 ROB 05–43; en vigueur dès le 1. 1. 2006
-Modification
+Modifications
+27.3.2007 L
+ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
 17.6.2007 L
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
