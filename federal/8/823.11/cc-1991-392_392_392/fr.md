@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE)"
 short: "LSE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de l’emploi et la location de services
 823.11
 
 (LSE)
-du 6 octobre 1989 (Etat le 1er janvier 2008)
+du 6 octobre 1989 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 34ter, al. 1, let. a et e, 64, al. 2, et 64bis de la constitution1,2
@@ -1377,7 +1377,7 @@ autorités fédérales est régie par les dispositions générales de la procéd
 
 Chapitre 8
 
-Dispositions pénales43
+Dispositions pénales
 
 Art. 39
 1 Sera puni d’une amende de 100 000 francs au maximum celui qui, intentionnelle-
@@ -1393,7 +1393,7 @@ b.
 aura placé des étrangers ou les aura engagés pour en louer les services sans
 observer les prescriptions légales en matière de main-d’oeuvre étrangère. Est
 réservée une sanction supplémentaire en application de l’art. 23 de la loi
-fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers44.
+fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers43.
 
 2 Sera puni d’une amende de 40 000 francs au maximum celui qui, intentionnelle-
 
@@ -1401,8 +1401,6 @@ ment,
 
 42
 43
-
-44
 
 a.
 
@@ -1434,9 +1432,6 @@ aura enfreint l’obligation de garder le secret (art. 7, 18 et 34).
 
 Nouvelle teneur de la phrase selon le ch. 101 de l’annexe à la loi du 17 juin 2005 sur le
 Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
@@ -1454,10 +1449,10 @@ Marché du travail et possibilités de travail
 
 aura enfreint l’al. 1 ou 2, let. b à f. Dans les cas de peu de gravité, la peine pourra
 être remise.
-4 Sera puni d’emprisonnement ou d’une amende de 40 000 francs au maximum celui
+4 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-qui aura obtenu une autorisation en donnant des indications inexactes ou fallacieuses
-ou en taisant des faits importants.
+niaire quiconque obtient une autorisation en donnant des indications inexactes ou
+fallacieuses ou en taisant des faits importants.44
 5 Si des infractions sont commises dans la gestion d’entreprises ou d’autres établis-
 
 sements analogues, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal
@@ -1488,28 +1483,16 @@ Art. 42
 
 Modification et abrogation du droit en vigueur
 
-1 La loi du 25 juin 1982 sur l’assurance-chômage46 est modifiée comme il suit:
+1 ...46
+2 Sont abrogées:
 
-Art. 85a
-...
-Art. 92, al. 6
-...
-Art. 96, al. 4
-...
-
+44
 45
 46
+47
+48
 
 20
-
-RS 313.0
-RS 837.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-
-Service de l’emploi – LF
-
-823.11
-
-2 Sont abrogées:
 
 a.
 
@@ -1519,20 +1502,19 @@ b.
 
 la loi fédérale du 22 mars 1888 concernant les opérations des agences d’émigration48.
 
-Art. 43
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+RS 313.0
+Abrogé par le ch. II 36 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+[RO 1951 1217]
+[RS 10 226]
 
-Dispositions transitoires
+Service de l’emploi – LF
 
-1 Les placeurs qui, lors de l’entrée en vigueur de la présente loi, se livrent à des acti-
+823.11
 
-vités de placement sans y être autorisés ainsi que les bailleurs de services, doivent
-présenter une demande d’autorisation dans un délai d’une année.
-2 Les autorisations de placement délivrées sous l’empire de l’ancien droit sont valables jusqu’à leur expiration, mais au moins jusqu’à l’expiration du délai d’une
-année.
-3 Les contrats de placement, de location de services et de travail qui ont été conclus
-
-avant l’entrée en vigueur de la présente loi doivent être adaptés dans un délai de six
-mois.
+Art. 4349
 Art. 44
 
 Référendum et entrée en vigueur
@@ -1540,18 +1522,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199149
-Art. 42, al. 1: 1er janv. 199250
+Date de l’entrée en vigueur: 1er juillet 199150
+Art. 42, al. 1: 1er janv. 199251
 
-47
-48
 49
 50
+51
 
-[RO 1951 1217]
-[RS 10 226]
+Abrogé par le ch. II 36 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 16 janv. 1991 (RO 1991 407)
-O du 30 oct. 1991 (RS 823.110)
+O du 30 oct. 1991 [RO 1991 2373]
 
 21
 
