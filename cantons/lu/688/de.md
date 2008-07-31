@@ -3,177 +3,125 @@ jurisdiction: "LU"
 number: "688"
 title: "Verordnung über die Entschädigung im Steuerwesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/61261/de"
+version: "2008-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/688/versions/2355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11579"
-format: "pdf"
+format: "lexwork"
 ---
 
-Verordnung
-über die Entschädigung im Steuerwesen
-vom1 0. Dezember 2002*
+688
+
+Verordnung<br>über die Entschädigung im Steuerwesen
+
+vom 10.12.2002 (Stand 01.08.2008)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 199 3 1 , § 22 des Gesetzes über die
-Handänderungssteuer vom 28. Juni 1983 2 und § 49 Absatz 2 des Gesetzes über die
-Grundstückgewinnsteuer vom 31. Oktober 1961 3 ,
+
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^1], § 22 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^2] und § 49 Absatz 2 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^3],
+
 auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-I. Entschädigung des Staates an die Einwohnergemeinden
-§§ 1 und 2 4
-§3
+# 1 Entschädigung des Staates an die Einwohnergemeinden
 
-Provision für die Erbschaftssteuer
+###### § 1 \* …
 
-Der Kanton vergütet den Einwohnergemeinden die Veranlagung und das Inkasso der Erbschaftssteuer
-jährlich mit einer Provision von 3 Prozent des Staatsanteils.
-Provision für die Veranlagung und das Inkasso weiterer Steuern 5
+###### § 2 \* …
 
-§4
-1
+###### § 3 Provision für die Erbschaftssteuer
 
-Der Kanton vergütet den Einwohnergemeinden die Veranlagung und das Inkasso
+<sup>1</sup> Der Kanton vergütet den Einwohnergemeinden die Veranlagung und das Inkasso der Erbschaftssteuer jährlich mit einer Provision von 3 Prozent des Staatsanteils.
 
-a.
+###### § 4 Provision für die Veranlagung und das Inkasso weiterer Steuern \*
 
-der nachträglichen Vermögenssteuer,
+<sup>1</sup> Der Kanton vergütet den Einwohnergemeinden die Veranlagung und das Inkasso
 
-b. der Personalsteuer,
-c.
-
-der Liegenschaftssteuer,
-
-d. der Handänderungssteuer,
-e.
-
-der Grundstückgewinnsteuer
+- a. der nachträglichen Vermögenssteuer,
+- b. der Personalsteuer,
+- c. der Liegenschaftssteuer,
+- d. der Handänderungssteuer,
+- e. der Grundstückgewinnsteuer
 
 jährlich mit einer Provision von 1 Prozent der Staatsanteile.
 
-Absatz 2 5
-§56
+<sup>2</sup> … \*
 
-Zusätzliche Entschädigung
+###### § 5 \* Zusätzliche Entschädigung
 
-Der Kanton vergütet den Einwohnergemeinden, welche die Funktionen nach § 125 Absatz 2 St G 7 für die
-Staats-, die Gemeinde- und die direkte Bundessteuer übernehmen, für jede Steuererklärung von natürlichen
-Personen Fr. 10.50.
-1
+<sup>1</sup> Der Kanton vergütet den Einwohnergemeinden, welche die Funktionen nach § 125 Absatz 2 StG[^4] für die Staats-, die Gemeinde- und die direkte Bundessteuer übernehmen, für jede Steuererklärung von natürlichen Personen Fr. 10.50.
 
-2
+<sup>2</sup> Er vergütet den Einwohnergemeinden nebst dem Aufwand nach den §§ 3–5 Absatz 1 zusätzliche Vorkehren. Die Höhe der Vergütung bemisst sich nach dem zusätzlichen Aufwand und wird im Einzelfall vom Kanton festgelegt.
 
-Er vergütet den Einwohnergemeinden nebst dem Aufwand nach den §§ 3–5 Absatz 1 zusätzliche
+###### § 6 \* Umfang der Entschädigung
 
-Vorkehren. Die Höhe der Vergütung bemisst sich nach dem zusätzlichen Aufwand und wird im Einzelfall
-vom Kanton festgelegt.
-§68
+<sup>1</sup> Mit den Entschädigungen nach den §§ 3–5 Absatz 1 sind sämtliche Aufwendungen, einschliesslich der Kosten von Rechtsmittelverfahren, abgegolten.
 
-Umfang der Entschädigung
+# 2 Entschädigung der Einwohnergemeinden an den Staat
 
-Mit den Entschädigungen nach den §§ 3–5 Absatz 1 sind sämtliche Aufwendungen, einschliesslich der
-Kosten von Rechtsmittelverfahren, abgegolten.
+###### § 7 \* Kürzung der Entschädigung an die Einwohnergemeinden
 
-II. Entschädigung der Einwohnergemeinden an den Staat
-§79
+<sup>1</sup> Hat der Kanton bei der Erledigung der unter den §§ 3–5 Absatz 1 angeführten Arbeiten in ausserordentlichem Mass mitgewirkt, wird das Total der Entschädigungsforderungen der Einwohnergemeinde für die entsprechende Steuerart gekürzt. Die Kürzung erfolgt durch Verrechnung der Entschädigungsforderung des Kantons für seine geleisteten Dienste. Die Höhe der Entschädigung bemisst sich nach dem Zeitaufwand im Einzelfall. Der Stundenansatz richtet sich nach § 2 Ziffer 5 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^5].
 
-Kürzung der Entschädigung an die Einwohnergemeinden
+# 3 Entschädigungen unter den Gemeinden
 
-Hat der Kanton bei der Erledigung der unter den §§ 3–5 Absatz 1 angeführten Arbeiten in
-ausserordentlichem Mass mitgewirkt, wird das Total der Entschädigungsforderungen der
-Einwohnergemeinde für die entsprechende Steuerart gekürzt. Die Kürzung erfolgt durch Verrechnung der
-Entschädigungsforderung des Kantons für seine geleisteten Dienste. Die Höhe der Entschädigung bemisst
-sich nach dem Zeitaufwand im Einzelfall. Der Stundenansatz richtet sich nach § 2 Ziffer 5 des
-Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 10 .
+###### § 8 \* Provision für die Gemeindesteuer
 
-III. Entschädigungen unter den Gemeinden
-§8
+<sup>1</sup> Die Kirchgemeinden vergüten den Einwohnergemeinden die Veranlagung und das Inkasso ihrer Steuern jährlich mit einer Provision von 4 Prozent des Ertragsanteils. Vorbehalten bleiben abweichende Abmachungen zwischen den einzelnen Gemeinwesen.
 
-Provision für die Gemeindesteuer
+###### § 9 \* Provision für Nachsteuern und die Steuerstrafen
 
-Die Bürger- und die Kirchgemeinden vergüten den Einwohnergemeinden die Veranlagung und das Inkasso
-ihrer Steuern jährlich mit einer Provision von 4 Prozent des Ertragsanteils. Vorbehalten bleiben abweichende
-Abmachungen zwischen den einzelnen Gemeinwesen.
-§9
+<sup>1</sup> Die Kirchgemeinden vergüten den Einwohnergemeinden die Veranlagung und das Inkasso ihrer Nachsteuern und Steuerstrafen jährlich mit einer Provision von 4 Prozent des Ertragsanteils.
 
-Provision für die Nachsteuern und die Steuerstrafen
+# 4 Schlussbestimmungen
 
-Die Bürger- und die Kirchgemeinden vergüten den Einwohnergemeinden die Veranlagung und das Inkasso
-ihrer Nachsteuern und Steuerstrafen jährlich mit einer Provision von 4 Prozent des Ertragsanteils.
+###### § 10 Aufhebung eines Erlasses
 
-IV. Schlussbestimmungen
-§ 10
+<sup>1</sup> Die Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^6] wird aufgehoben.
 
-Aufhebung eines Erlasses
+###### § 11 Übergangsbestimmung
 
-Die Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 199 5 11 wird aufgehoben.
-§ 11
+<sup>1</sup> Ab Inkrafttreten dieser Verordnung werden Entschädigungen nur noch nach neuem Recht ausgerichtet.
 
-Übergangsbestimmung
+###### § 12 Inkrafttreten
 
-Ab Inkrafttreten dieser Verordnung werden Entschädigungen nur noch nach neuem Recht ausgerichtet.
-§ 12
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
 
-Inkrafttreten
+G 2002 645
 
-Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+# Änderungstabelle - nach Paragraf
 
-Luzern, 10. Dezember 2002
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 10.12.2002 | 01.01.2003 | Erstfassung | G 2002 645 |
+| § 1 | 16.11.2004 | 01.01.2005 | aufgehoben | G 2004 531 |
+| § 2 | 16.11.2004 | 01.01.2005 | aufgehoben | G 2004 531 |
+| § 4 | 16.11.2004 | 01.01.2005 | Titel geändert | G 2004 531 |
+| § 4 Abs. 2 | 16.11.2004 | 01.01.2005 | aufgehoben | G 2004 531 |
+| § 5 | 16.11.2004 | 01.01.2005 | geändert | G 2004 531 |
+| § 6 | 16.11.2004 | 01.01.2005 | geändert | G 2004 531 |
+| § 7 | 16.11.2004 | 01.01.2005 | geändert | G 2004 531 |
+| § 8 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
+| § 9 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
 
-Im Namen des Regierungsrates
-Der Schultheiss: Ulrich Fässler
-Der Staatsschreiber: Viktor Baumeler
+# Änderungstabelle - nach Beschlussdatum
 
-* G 2002 645
-1 SRL Nr. 680
-2 SRL Nr. 645
-3 SRL Nr. 647
-4 Aufgehoben durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 531).
-5 Gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 531), wurde die Sachüberschrift neu gefasst und
-Absatz 2 aufgehoben.
-6 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 531).
-7 SRL Nr. 620
-8 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 531).
-9 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 531).
-10 SRL Nr. 681
-11 G 1996 8 (SRL Nr. 688)
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.12.2002 | 01.01.2003 | Erlass | Erstfassung | G 2002 645 |
+| 16.11.2004 | 01.01.2005 | § 1 | aufgehoben | G 2004 531 |
+| 16.11.2004 | 01.01.2005 | § 2 | aufgehoben | G 2004 531 |
+| 16.11.2004 | 01.01.2005 | § 4 | Titel geändert | G 2004 531 |
+| 16.11.2004 | 01.01.2005 | § 4 Abs. 2 | aufgehoben | G 2004 531 |
+| 16.11.2004 | 01.01.2005 | § 5 | geändert | G 2004 531 |
+| 16.11.2004 | 01.01.2005 | § 6 | geändert | G 2004 531 |
+| 16.11.2004 | 01.01.2005 | § 7 | geändert | G 2004 531 |
+| 19.08.2008 | 01.08.2008 | § 8 | geändert | G 2008 356 |
+| 19.08.2008 | 01.08.2008 | § 9 | geändert | G 2008 356 |
 
-Tabelle der Änderungen der Verordnung über die Entschädigung im Steuerwesen vom 10. Dezember 2002 (G 2002 645)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-16. 11. 04
-
-—
-
-G 2004 531
-
-§§ 1, 2
-§§ 4–7
-
-aufgehoben
-geändert
-
-1
+[^1]: SRL Nr. 680
+[^2]: SRL Nr. 645
+[^3]: SRL Nr. 647
+[^4]: SRL Nr. 620
+[^5]: SRL Nr. 681
+[^6]: G 1996 8 (SRL Nr. 688)
