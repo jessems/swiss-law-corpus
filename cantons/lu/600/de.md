@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Finanzhaushaltgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/52060/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/52064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ Finanzhaushaltgesetz
 vom 13. September 1977 *
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf die §§ 39 bis, 52, 52 bis, 53 und 55 der Staatsverfassung 1 , 2
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976 3 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Dezember 1976 1 , 2
 
 beschliesst:
 
@@ -33,25 +32,25 @@ sinngemäss unter Vorbehalt abweichender Vorschriften.
 
 Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für
 Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem
-Gesetz nicht unterstellt. 4
+Gesetz nicht unterstellt. 3
 §2
 
 Grundsätze
 
-1 Der Grosse Rat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den
+1 Der Kantonsrat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den
 
 Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und
 Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz
-des Haushaltausgleichs im Sinn von § 52 bis der Staatsverfassung. 5
+des Haushaltausgleichs im Sinn von § 76 Absatz 2 der Kantonsverfassung. 4
 
-2 Unter Beachtung von Artikel 100 der Bundesverfassung 6 ist bei der Einnahmen- und Ausgabenpolitik die
+2 Unter Beachtung von Artikel 100 der Bundesverfassung 5 ist bei der Einnahmen- und Ausgabenpolitik die
 
-Konjunkturlage zu berücksichtigen. 7
+Konjunkturlage zu berücksichtigen. 6
 
 3 Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des
 
 Staatshaushaltes nicht übersteigen. In das Legislaturprogramm und den Integrierten Finanz- und
-Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen. 5
+Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen. 7
 
 4 Rechnungsjahr ist das Kalenderjahr. 8
 
@@ -164,9 +163,9 @@ kann der Voranschlag gerichts- und dienststellenübergreifend erstellt werden. 1
 
 Grundsätze für den Voranschlag
 
-1 Der Regierungsrat unterbreitet dem Grossen Rat jährlich den Voranschlag. Er übernimmt darin die vom
+1 Der Regierungsrat unterbreitet dem Kantonsrat 15a jährlich den Voranschlag. Er übernimmt darin die vom
 
-Obergericht und vom Verwaltungsgericht zuhanden des Grossen Rates beschlossenen Globalbudgets. 16
+Obergericht und vom Verwaltungsgericht zuhanden des Kantonsrates 15a beschlossenen Globalbudgets. 16
 
 2 Der Voranschlag ist nach den Grundsätzen der Vollständigkeit, Klarheit, Wahrheit, Genauigkeit,
 
@@ -221,6 +220,7 @@ Rechnungsjahr um die fehlenden Prozentpunkte zu erhöhen.
 3 Der Selbstfinanzierungsgrad entspricht der Selbstfinanzierung in Prozenten der Nettoinvestitionen ohne
 
 Darlehen des Verwaltungsvermögens.
+
 Die Selbstfinanzierung setzt sich zusammen aus:
 a.
 
@@ -273,7 +273,7 @@ die Rechtsgrundlage fehlt.
 
 Nachtragskredite
 
-1 Reichen die Voranschlagskredite gemäss § 11 nicht aus, ist dem Grossen Rat unter Vorbehalt von § 13
+1 Reichen die Voranschlagskredite gemäss § 11 nicht aus, ist dem Kantonsrat unter Vorbehalt von § 13
 
 rechtzeitig ein Nachtragskredit zu beantragen.
 
@@ -304,7 +304,7 @@ Bestimmung der Zuständigkeit nach Absatz 1c.
 
 3 Für Aufwand und Ausgaben gemäss Absatz 1 haben der Regierungsrat, das Obergericht und das
 
-Verwaltungsgericht den Grossen Rat bei der Rechnungsablage um Entlastung zu ersuchen. 32
+Verwaltungsgericht den Kantonsrat bei der Rechnungsablage um Entlastung zu ersuchen. 32
 
 4 Der Regierungsrat kann Ausgabenbefugnisse, für die er gemäss § 13 Absatz 1c keine Nachtragskredite
 
@@ -316,7 +316,7 @@ einholen muss, in bestimmtem Ausmass an die Departemente übertragen. 33
 
 Rechnungsablage
 
-1 Der Regierungsrat legt dem Grossen Rat jährlich die Staatsrechnung zur Genehmigung vor. Die Laufende
+1 Der Regierungsrat legt dem Kantonsrat jährlich die Staatsrechnung zur Genehmigung vor. Die Laufende
 
 Rechnung und die Investitionsrechnung sind gleich darzustellen wie im Voranschlag.
 
@@ -331,7 +331,6 @@ c.
 Informationen zur Finanzierung,
 
 d. Informationen zu den gewerblichen Leistungen,
-
 e. eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der
 Investitionsrechnung der Verwaltung und der gerichtlichen Behörden,
 f.
@@ -415,8 +414,8 @@ Sonderkredit.
 
 4 Die Beschlussfassung über die Deckung von Aufwandüberschüssen gemäss den Absätzen 1 und 2 und über
 
-die Verwendung von Ertragsüberschüssen gemäss Absatz 3 obliegt dem Grossen Rat. Der Regierungsrat
-stellt Antrag.
+die Verwendung von Ertragsüberschüssen gemäss Absatz 3 obliegt dem Kantonsrat. Der Regierungsrat stellt
+Antrag.
 
 3. Integrierter Finanz- und Aufgabenplan 42
 
@@ -424,7 +423,7 @@ stellt Antrag.
 
 Auftrag
 
-Der Regierungsrat unterbreitet dem Grossen Rat gleichzeitig mit dem Voranschlag den Integrierten Finanzund Aufgabenplan.
+Der Regierungsrat unterbreitet dem Kantonsrat gleichzeitig mit dem Voranschlag den Integrierten Finanzund Aufgabenplan.
 § 20 44
 
 Inhalt
@@ -454,7 +453,7 @@ d. enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses 44a .
 
 Form und Voraussetzung
 
-1 Sonderkredite werden durch Dekrete oder durch Grossratsbeschlüsse erteilt. 45
+1 Sonderkredite werden durch Dekrete oder durch Kantonsratsbeschlüsse 44b erteilt. 45
 
 2 Sie sind erforderlich für freibestimmbaren Aufwand und freibestimmbare Ausgaben, die
 
@@ -469,12 +468,12 @@ und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nic
 
 4 Bei Vorhaben von erheblicher finanzieller Bedeutung sind, gestützt auf Wirtschaftlichkeitsuntersuchungen,
 
-in der Botschaft an den Grossen Rat die Folgekosten und deren Finanzierung auszuweisen.
+in der Botschaft an den Kantonsrat die Folgekosten und deren Finanzierung auszuweisen.
 § 22
 
 Zusatzkredit
 
-Reicht ein Sonderkredit nicht aus, so ist unter Vorbehalt von § 23 beim Grossen Rat ein Zusatzkredit
+Reicht ein Sonderkredit nicht aus, so ist unter Vorbehalt von § 23 beim Kantonsrat ein Zusatzkredit
 anzufordern.
 § 23 47
 
@@ -491,7 +490,7 @@ c. für freibestimmbaren nicht voraussehbaren Aufwand und freibestimmbare nicht 
 in Überschreitung eines Sonderkredites je bis zu 10 Prozent der bewilligten Kreditsumme, höchstens jedoch
 1 Million Franken 48 .
 
-2 Für Aufwand und Ausgaben gemäss Absatz 1 hat der Regierungsrat den Grossen Rat bei der
+2 Für Aufwand und Ausgaben gemäss Absatz 1 hat der Regierungsrat den Kantonsrat bei der
 
 Rechnungsablage um Entlastung zu ersuchen.
 § 24
@@ -504,7 +503,7 @@ betraute Dienststelle eine Kontrolle zu führen, aus welcher der Stand der einge
 des Vorhabens voraussichtlich noch erforderlichen Verpflichtungen sowie die geleisteten Zahlungen
 jederzeit ersichtlich sind.
 
-2 Die Abrechnung über die Beanspruchung von Sonder- und Zusatzkrediten ist dem Grossen Rat innert drei
+2 Die Abrechnung über die Beanspruchung von Sonder- und Zusatzkrediten ist dem Kantonsrat innert drei
 
 Jahren nach Inbetriebnahme des Werkes zur Genehmigung vorzulegen. Wird der Kredit bei der Bewilligung
 in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen. 49
@@ -513,12 +512,11 @@ in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vor
 
 5. Finanz-, Grundstück- und Raumbeschaffungsgeschäfte 50
 
-§ 25
+§ 25 51
 
 Anleihen und Darlehen
 
-Der Regierungsrat beschliesst die Aufnahme von Anleihen und Darlehen durch den Staat gestützt auf die
-Ermächtigung des Grossen Rates.
+Der Regierungsrat beschliesst die Aufnahme von Anleihen und Darlehen durch den Staat.
 § 26
 
 Bürgschaftsverpflichtungen
@@ -527,34 +525,19 @@ Bürgschaftsverpflichtungen
 
 2 Wenn die vom Staat zu übernehmenden Verpflichtungen den Betrag von einer Million Franken
 
-übersteigen, ist die Genehmigung des Grossen Rates erforderlich.
-§ 27
-
-Genehmigung von Grundstückgeschäften
-
-1 Rechtsgeschäfte über den entgeltlichen Erwerb und über die Veräusserung von Grundstücken durch den
-
-Staat bedürfen der Genehmigung des Grossen Rates, wenn der Vertragswert 3 Millionen Franken übersteigt.
-51
-
-2 Der Veräusserung sind Rechtsgeschäfte gleichgestellt, durch die der Wert des Grundstückes ganz oder
-
-teilweise umgesetzt wird, wie insbesondere die Begründung eines Baurechts (Art. 779 ZGB) 52 .
-
-3 Der Vertragswert entspricht dem Wert der Leistungen des Erwerbers, mindestens jedoch dem Katasterwert
-
-des Grundstücks, das der Staat erwirbt, veräussert oder belastet.
+übersteigen, ist die Genehmigung des Kantonsrates erforderlich.
+§ 27 52
 § 28 53
 
 Ermächtigung zum Grundstückerwerb und zur Büroraumbeschaffung
 
-1 Der Grosse Rat kann den Regierungsrat mit Dekret ermächtigen, für den Staat bis zu einem bestimmten
+1 Der Kantonsrat kann den Regierungsrat mit Dekret ermächtigen, für den Staat bis zu einem bestimmten
 
 Gesamtbetrag, jedoch für höchstens 10 Millionen Franken im Jahr, Rechtsgeschäfte über den Erwerb von
 Grundstücken oder zur Beschaffung von Büroraum für die kantonale Verwaltung mit einem Vertragswert
 von mehr als 3 Millionen Franken abzuschliessen.
 
-2 Aufgrund dieser Ermächtigung getätigte Rechtsgeschäfte bedürfen keiner Genehmigung des Grossen Rates.
+2 Aufgrund dieser Ermächtigung getätigte Rechtsgeschäfte bedürfen keiner Genehmigung des Kantonsrates.
 
 Der Regierungsrat hat jedoch Rechtsgeschäfte über den Erwerb von Grundstücken der Aufsichts- und
 Kontrollkommission zu melden. 54
@@ -562,9 +545,7 @@ Kontrollkommission zu melden. 54
 
 Übrige Finanzgeschäfte
 
-1 Sofern dieses Gesetz nichts anderes bestimmt, beschliesst der Regierungsrat über die Anlage des
-
-Finanzvermögens.
+1 Der Regierungsrat beschliesst über die Anlage des Finanzvermögens. 54a
 
 2 Die kreditrechtliche Befugnis zum Abschluss von Rechtsgeschäften über die Beteiligungen an
 
@@ -575,28 +556,28 @@ Unternehmungen mit öffentlichen Aufgaben richtet sich unter Vorbehalt von Absat
 
 Regierungsrat.
 
-6. Staatsbeiträge und Programmvereinbarungen 54a
+6. Staatsbeiträge und Programmvereinbarungen 54b
 
 § 30 55
 
 Bewilligung und Ausrichtung von Staatsbeiträgen
 
-1 Der Grosse Rat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für
+1 Der Kantonsrat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für
 
 einzelne Sachbereiche in Sammelrubriken bewilligen. Die Zusicherung von Staatsbeiträgen ab 3 Millionen
-Franken bedarf nach Massgabe der Staatsverfassung eines Dekrets.
+Franken bedarf nach Massgabe der Kantonsverfassung 55a eines Dekrets.
 
 2 Für die Ausrichtung der Staatsbeiträge sind die Vorschriften des Staatsbeitragsgesetzes vom 17. September
 
-1996 55a massgeblich, soweit nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften
+1996 55b massgeblich, soweit nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften
 bestehen.
-§ 31 55b
+§ 31 55c
 
 Programmvereinbarungen mit dem Bund
 
 1 Programmvereinbarungen mit dem Bund schliesst der Regierungsrat ab.
 
-2 Der Grosse Rat bewilligt die dafür erforderlichen Mittel, soweit nötig, mit Grossratsbeschluss.
+2 Der Kantonsrat bewilligt die dafür erforderlichen Mittel, soweit nötig, mit Kantonsratsbeschluss.
 
 §§ 32 und 33 56
 
@@ -618,7 +599,6 @@ Erlass von Weisungen an die Dienststellen über die Finanzverwaltung,
 
 b. Entwurf von Voranschlag und Nachtragskreditbegehren, Staatsrechnung und Integriertem Finanz- und
 Aufgabenplan zuhanden des Regierungsrates, 57
-
 c.
 
 Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, 57
@@ -672,7 +652,6 @@ a.
 das Finanzgesetz vom 9. März 1859, 63
 
 b. das Dekret über die Einführung der Finanzkontrolle vom 4. Februar 1947, 64
-
 c.
 
 das Reglement über die Finanzkontrolle des Kantons Luzern vom 13. Juni 1947, 65
@@ -703,13 +682,13 @@ Der Präsident: Manfred Aregger
 Der Staatsschreiber: Franz Schwegler
 
 * G 1977 138 und G 1978 34
-1 SRL Nr. 1
-2 Fassung des Ingresses gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
-3 GR 1977 34
-4 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
-5 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
-6 SR 101
-7 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
+1 GR 1977 34
+2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
+3 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+4 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
+5 SR 101
+6 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
+7 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 8 Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurden die Absätze 1 und 3 neu gefasst sowie
 Absatz 4 eingefügt.
 9 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
@@ -720,6 +699,8 @@ Absatz 4 eingefügt.
 14 Eingefügt durch Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 15 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und
 Absatz 2 wurde eingefügt.
+15a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 8, 12–14, 18, 19, 21–24, 26,
+28, 30 und 31 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 16 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 17 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 18 Eingefügt durch Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
@@ -730,9 +711,9 @@ Sachüberschrift neu gefasst und Absatz 1 aufgehoben.
 22 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
 23 Eingefügt durch Änderung vom 23. Oktober 1995, in Kraft seit dem 1. Januar 1996 (G 1996 1).
 24 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
+
 25 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 26 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde Absatz 2 neu
-
 gefasst und Absatz 3 eingefügt.
 27 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
 28 Eingefügt durch Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
@@ -757,21 +738,26 @@ gefasst und Absatz 4 aufgehoben.
 44 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 44a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt
 und der bisherige Unterabsatz c wurde zu Unterabsatz d.
+44b Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 21 und 31 die Bezeichnung
+«Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 45 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 46 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 47 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 48 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
+
 49 Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurde in Absatz 2 ein zweiter Satz eingefügt.
 50 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
-51 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
-
-52 SR 210
+51 Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
+52 Aufgehoben durch Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
 53 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 54 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
-54a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+54a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 283).
+54b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 55 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-55a SRL Nr. 601
-55b Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche § 31 wurde
+55a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung»
+durch «Kantonsverfassung» ersetzt.
+55b SRL Nr. 601
+55c Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche § 31 wurde
 durch das Staatsbeitragsgesetz vom 17. September 1996 aufgehoben.
 56 Aufgehoben durch Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
 57 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
@@ -939,11 +925,26 @@ G 2007 342
 
 10.
 
+14.
+15.
+
 G über die
 Arbeitslosenversicherung
 und die
 Arbeitslosenhilfe
 Organisationsgesetz
+
+Änderung
+Änderung
+
+28. 4. 08
+28. 4. 08
+
+K 2008 1145
+K 2008 1172
+
+G 2008 256
+G 2008 283
 
 1
 
@@ -964,6 +965,9 @@ Zwischentitel vor § 37;
 §§ 14, 20, Zwischentitel
 vor § 30, § 30
 § 31
+Ingress
+§ 27
+§§ 2, 25, 29
 
 eingefügt
 geändert
@@ -983,3 +987,6 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
