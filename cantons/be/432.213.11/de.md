@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/115609/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -17,17 +17,19 @@ Direktionsverordnung
 (DVBS)
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 25, 26 und 74 des Volksschulgesetzes vom 19. März 1992 (VSG) [BSG 432.210]und
-Artikel 23a der Volksschulverordnung vom 4. August 1993 (VSV) [BSG 432.211.1],
+Artikel 23a der Volksschulverordnung vom 4. August 1993 (VSV) [Aufgehoben durch Volksschulverordnung
+vom 28. 5. 2008, BSG 432.211.1],
 beschliesst:
 1. Geltungsbereich
 Art. 1
 Geltungsbereich
 Diese Verordnung regelt die Beurteilung und die Schullaufbahnentscheide auf der Primarstufe und der
 Sekundarstufe I.
-Art. 2 [Fassung vom 28. 5. 2004]
+Art. 2 [Fassung vom 23. 6. 2008]
 Einheitliche Praxis
-Die Lehrerinnen- und Lehrerkonferenz legt eine einheitliche Praxis insbesondere in folgenden Bereichen
-fest: Selbstbeurteilung, Information der Eltern, Organisation der Orientierungsarbeiten und Arbeits-, Lernund Sozialverhalten.
+Die Schulleitung legt unter Mitwirkung der Lehrerinnen- und Lehrerkonferenz eine einheitliche Praxis
+insbesondere in folgenden Bereichen fest: Selbstbeurteilung, Information der Eltern, Organisation der
+Orientierungsarbeiten und Arbeits-, Lern- und Sozialverhalten.
 2. Allgemeines zur Beurteilung
 Art. 3
 Grundsätze
@@ -70,8 +72,8 @@ bildet die Grundlage für die weitere Schullaufbahn.
 Art. 5
 Lernziele
 1 Die Lernziele basieren auf den Zielen des Lehrplans für die Volksschule.
-2 Die Lehrkräfte bestimmen die Lernziele ihres Unterrichts. [Fassung vom 28. 5. 2004]
 
+2 Die Lehrkräfte bestimmen die Lernziele ihres Unterrichts. [Fassung vom 28. 5. 2004]
 3 ... [Aufgehoben am 28. 5. 2004]
 
 Art. 6
@@ -251,58 +253,13 @@ ab dem 3. Schuljahr mit Noten.
 Art. 8
 3. Zu beurteilende Fächer
 1 Auf der Primarstufe werden alle obligatorischen Fächer beurteilt.
-2 Auf der Sekundarstufe I des deutschsprachigen Kantonsteils werden folgende Fächer und Teilgebiete
+2 Auf der Sekundarstufe I des deutschsprachigen Kantonsteils werden alle obligatorischen Fächer und die
 
-beurteilt:
-a
-
-Deutsch,
-
-b
-
-Französisch,
-
-c
-
-Mathematik,
-
-d
-
-NMM-Natur,
-
-e
-
-NMM-Kultur/Gesellschaft,
-
-f
-
-NMM-übergreifende Themenfelder, selbstständige Arbeit,
-
-g
-
-bildnerisches Gestalten,
-
-h
-
-technisches und/oder textiles Gestalten,
-
-i
-
-Sport,
-
-k
-
-Musik,
-
-l
-
-jede weitere im Lehrplan ausgewiesene Fremdsprache.
-
+im fakultativen Unterricht besuchten Fremdsprachen beurteilt. [Fassung vom 23. 6. 2008]
 3 In der Sekundarstufe I des französischsprachigen Kantonsteils werden alle obligatorischen Fächer
 
 beurteilt.
 Art. 9
-
 Arbeits-, Lern- und Sozialverhalten
 1. Beurteilungsbericht [Fassung vom 28. 5. 2004]
 1 Das Arbeits- und Lernverhalten wird beurteilt: [Absatz 1 Fassung vom 28. 5. 2004]
@@ -323,6 +280,7 @@ Art. 9a [Eingefügt am 28. 5. 2004]
 1 Während des Semesters wird neben dem Arbeits- und Lernverhalten auch das Sozialverhalten
 
 beobachtet.
+
 2 Das Sozialverhalten wird beurteilt im Bereich Umgang mit andern.
 
 Art. 10
@@ -370,16 +328,15 @@ Fächern fächerübergreifend beurteilt. Weicht die Beurteilung in einem Fach od
 davon deutlich ab, wird dies vermerkt. [Eingefügt am 28. 5. 2004]
 
 3 ... [Aufgehoben am 28. 5. 2004]
-4 Anhang 2 gibt einen Überblick über die Beurteilungsformen in den verschiedenen Schuljahren.
+4 ... [Aufgehoben am 23. 6. 2008]
 
 Art. 12
 Individuelle Lernziele
-1 Auf Antrag der Lehrkraft und im Einverständnis mit den Eltern bewilligt die Schulkommission individuelle
+1 Die Bewilligung von individuellen Lernzielen erfolgt gemäss der Verordnung vom 19. September 2007
 
-Lernziele (ILZ).
-2 Zum Einsatz von individuellen Lernzielen in mehr als zwei Fächern muss, im Einverständnis mit den
-
-Eltern, eine Abklärung durch eine Erziehungsberatungsstelle erfolgen.
+über die besonderen Massnahmen im Kindergarten und in der Volksschule (BMV [BSG 432.271.1]).
+[Fassung vom 23. 6. 2008]
+2 ... [Aufgehoben am 23. 6. 2008]
 3 Es wird unterschieden zwischen [Absatz 3 Fassung vom 28. 5. 2004]
 
 a
@@ -392,12 +349,11 @@ b
 erweiterten individuellen Lernzielen (eILZ) für Schülerinnen und Schüler, welche dauernd
 erheblich mehr leisten, als die Lernziele verlangen.
 
-4 Für eine periodische Überprüfung der angeordneten Massnahme ist die Schulkommission zuständig.
-5 Die Bestimmungen des Dekretes vom 21. September 1971 über die besonderen Klassen und den
+4 Für eine periodische Überprüfung der angeordneten Massnahme ist die Schulleitung [Fassung vom 23.
 
-Spezialunterricht der Volksschule [BSG 432.271] und der Verordnung vom 28. März 1973 über die
-besonderen Klassen und den Spezialunterricht der Volksschule [Aufgehoben, jetzt V vom 19. 9. 2007 über
-die besonderen Massnahmen im Kindergarten und in der Volksschule, BSG 432.271.1] bleiben vorbehalten.
+6. 2008] zuständig.
+5 ... [Aufgehoben am 23. 6. 2008]
+
 Art. 13 [Fassung vom 28. 5. 2004]
 Beurteilung der Sachkompetenz bei ILZ
 Die Beurteilung erfolgt nach Artikel 6 und 7 und hat sich im betreffenden Fach oder Teilgebiet oder in den
@@ -405,6 +361,7 @@ betreffenden Fächern oder Teilgebieten auf das Erreichen der individuellen Lern
 Beurteilungen sind im Beurteilungsbericht mit einem * gekennzeichnet und verweisen auf einen
 zusätzlichen Bericht.
 Art. 14
+
 Reduzierte individuelle Lernziele
 1 Im Einvernehmen mit den Eltern kann beim Einsatz von reduzierten individuellen Lernzielen auf Noten
 
@@ -425,7 +382,7 @@ Information
 1 Die Schulleitung sorgt für die rechtzeitige Information der Eltern und der Schülerinnen und Schüler über
 
 Beurteilung, Übertrittsverfahren, Schullaufbahnentscheide und Bildungsgänge.
-2 Anhang 1 regelt Zeitpunkt und minimalen Inhalt der Information.
+2 ... [Aufgehoben am 23. 6. 2008]
 
 3. Elterngespräch
 Art. 17
@@ -445,7 +402,6 @@ Selbstbeurteilungen der Schülerin oder des Schülers sowie allenfalls der Beurt
 Art. 18
 Zeitpunkt
 1 Im 1. bis 5. Schuljahr findet das Gespräch in der zweiten Hälfte des ersten Semesters statt.
-
 2 6. Schuljahr findet das Gespräch vor Ende Februar statt.
 3 Im 7. bis 9. Schuljahr ist der Zeitpunkt des Gesprächs frei wählbar.
 
@@ -493,9 +449,10 @@ h
 zu den Absenzen und Dispensationen gemäss Artikel 11 der Direktionsverordnung über
 Absenzen und Dispensationen in der Volksschule. [Eingefügt am 16. 3. 2007]
 
-3 Die Schulkommission beschliesst den Beurteilungsbericht auf Antrag der Lehrerinnen- und
+3 Die Schulleitung beschliesst den Beurteilungsbericht auf Antrag der Klassenlehrkraft. [Fassung vom 23.
 
-Lehrerkonferenz.
+6. 2008]
+
 Art. 20
 Zeitpunkt der Abgabe und Rückgabe
 1 Der Beurteilungsbericht wird abgegeben auf der
@@ -510,7 +467,7 @@ Sekundarstufe I am Ende jedes Semesters.
 
 2 Wechselt eine Schülerin oder ein Schüler nach dem 15. Mai oder nach dem 1. Dezember die Schule,
 
-stellt die bisherige Schulkommission den Beurteilungsbericht aus.
+stellt die bisherige Schulleitung [Fassung vom 23. 6. 2008] den Beurteilungsbericht aus.
 3 Die Eltern sowie die Schülerin oder der Schüler bestätigen mit ihrer Unterschrift, dass sie den
 
 Beurteilungsbericht erhalten und eingesehen haben.
@@ -527,13 +484,12 @@ einer Schülerin oder eines Schülers.
 4 Die Klassenlehrkraft übergibt der Schülerin oder dem Schüler die Dokumentenmappe beim Austritt aus
 
 der jeweiligen Stufe.
-5 Die Schulkommission oder die von ihr bevollmächtigte Schulleitung der zuletzt besuchten Schule jeder
+5 Die Schulleitung der zuletzt besuchten Schule jeder Stufe bewahrt die Daten ab Schulaustritt während
 
-Stufe, bewahrt die Daten ab Schulaustritt während 15 Jahren auf.
+15 Jahren auf. [Fassung vom 23. 6. 2008]
 5. Schullaufbahnentscheide
 5.1 Allgemeines
-
-Art. 22
+Art. 22 [Fassung vom 23. 6. 2008]
 Gegenstand
 1 Schullaufbahnentscheide betreffen insbesondere
 
@@ -551,47 +507,38 @@ das Überspringen eines Schuljahres,
 
 d
 
-die Arbeit mit individuellen Lernzielen,
+die Zuweisung zu einer besonderen Massnahme gemäss BMV,
 
 e
 
-die Zuweisung zu Spezialunterricht,
+die Zuweisung zu einem Schultyp oder Niveaufach der Sekundarstufe I,
 
 f
 
-den Wechsel von einer Regelklasse in eine besondere Klasse oder umgekehrt,
+das Verbleiben in einem Schultyp oder Niveaufach der Sekundarstufe I,
 
 g
 
-die Zuweisung zu einem Schultyp oder Niveaufach der Sekundarstufe I,
+den Wechsel in einen anderen Schultyp oder in ein anderes Niveaufach der Sekundarstufe I,
 
 h
 
-das Verbleiben in einem Schultyp oder Niveaufach der Sekundarstufe I,
+den Besuch der neunten Klasse als zehntes Schuljahr,
 
 i
 
-den Wechsel in einen anderen Schultyp oder in ein anderes Niveaufach der Sekundarstufe I,
+im deutschsprachigen Kantonsteil den Besuch der Mittelschulvorbereitung,
 
 k
 
-den Besuch der neunten Klasse als zehntes Schuljahr, [Fassung vom 28. 5. 2004]
+im deutschsprachigen Kantonsteil die Aufnahme in den gymnasialen Unterricht im 9. Schuljahr,
 
-Nur im deutschsprachigen Kantonsteil:
 l
-im deutschsprachigen Kantonsteil den Besuch der Mittelschulvorbereitung, [Fassung vom 28. 5.
-2004]
 
-m im deutschsprachigen Kantonsteil den Übertritt in den gymnasialen Unterricht im 9. Schuljahr,
-[Fassung vom 28. 5. 2004]
+im deutschsprachigen Kantonsteil die Aufnahme in die Handelsmittelschulen, in die
+Fachmittelschulen und in die Berufsmaturitätsschulen.
 
-n
-
-im deutschsprachigen Kantonsteil den Übertritt in die Handelsmittelschulen, in die
-Fachmittelschulen mit Fachmaturität und in die Berufsmaturitätsschulen. [Fassung vom 28. 5.
-2004]
-
-2 Die Schulkommission trifft die Schullaufbahnentscheide.
+2 Die Schulleitung trifft die Schullaufbahnentscheide.
 
 Art. 23
 Wiederholung
@@ -600,19 +547,21 @@ Wiederholung
 Schuljahr wiederholen.
 2 In begründeten Fällen, insbesondere wegen längerer Krankheit der Schülerin oder des Schülers, wegen
 
-Schulortswechsel oder wegen Fremdsprachigkeit, kann die Schulkommission eine weitere Wiederholung
-bewilligen.
-3 Aus wichtigen Gründen kann die Schulkommission die freiwillige Wiederholung eines Schuljahres
+Schulortswechsel oder wegen Fremdsprachigkeit, kann die Schulleitung [Fassung vom 23. 6. 2008] eine
+weitere Wiederholung bewilligen.
+3 Aus wichtigen Gründen kann die Schulleitung [Fassung vom 23. 6. 2008] die freiwillige Wiederholung
 
-bewilligen.
+eines Schuljahres bewilligen.
 5.2 Promotionen an der Primarstufe
 Art. 24
 1 Grundsätzlich treten Schülerinnen und Schüler ins folgende Schuljahr über.
 2 Erreicht die Schülerin oder der Schüler in der Mehrheit der obligatorischen Fächer keine genügende
 
 Leistung und ist eine Zuweisung in eine besondere Klasse nicht angezeigt, wiederholt sie oder er das
-Schuljahr. Die Schulkommission kann den Übertritt ins nächste Schuljahr dennoch bewilligen, wenn das
-Arbeits-, Lern- und Sozialverhalten insgesamt dies rechtfertigen. [Fassung vom 28. 5. 2004]
+Schuljahr. Die Schulleitung [Fassung vom 23. 6. 2008] kann den Übertritt ins nächste Schuljahr dennoch
+bewilligen, wenn das Arbeits-, Lern- und Sozialverhalten insgesamt dies rechtfertigen. [Fassung vom 28. 5.
+2004]
+
 5.3 Übertritt in die Sekundarstufe I
 Art. 25
 Ziel
@@ -620,13 +569,11 @@ Ziel des Übertrittsverfahrens ist es, Schülerinnen und Schüler entsprechend i
 mutmasslichen Entwicklung demjenigen Schultyp und gegebenenfalls denjenigen Niveaufächern der
 Sekundarstufe I zuzuweisen, in denen sie am besten gefördert werden.
 Art. 26
-
-Zeitplan und Zuständigkeiten
-Anhang 3 gibt einen Überblick über den Ablauf und die Zuständigkeiten des Übertrittsverfahrens.
+... [Aufgehoben am 23. 6. 2008]
 Art. 27
 Abweichung vom Übertrittsverfahren
-Die Schulkommission kann von den Vorschriften zum Übertrittsverfahren abweichen, wenn wichtige
-Gründe vorliegen und die Eltern einverstanden sind.
+Die Schulleitung [Fassung vom 23. 6. 2008] kann von den Vorschriften zum Übertrittsverfahren abweichen,
+wenn wichtige Gründe vorliegen und die Eltern einverstanden sind.
 Art. 28
 Objektivierung der Beurteilung
 1 Die Lehrkräfte des 6. Schuljahres im Einzugsgebiet einer Schule der Sekundarstufe I führen während
@@ -641,10 +588,11 @@ bei der Planung, Entwicklung und Auswertung der Orientierungsarbeiten zusammen.
 Art. 29
 Erfahrungsaustausch
 1 Die Lehrkräfte des 5. und 6. Schuljahres pflegen einen regelmässigen Erfahrungsaustausch.
-2 Die Lehrkräfte der Sekundarstufe I orientieren die Lehrkräfte der Primarstufe im ersten Semester, im
 
-Einverständnis mit den Eltern, über die Leistungen der Schülerinnen und Schüler. Diese Orientierung
-richtet sich nach den Kriterien des Übertrittsberichtes.
+2 Die Lehrkräfte der Sekundarstufe I orientieren die Lehrkräfte der Primarstufe im ersten Semester, über
+
+die Leistungen der Schülerinnen und Schüler. Diese Orientierung richtet sich nach den Kriterien des
+Übertrittsberichtes. [Fassung vom 23. 6. 2008]
 Art. 30
 Einzubeziehende Schülerinnen und Schüler
 Alle Schülerinnen und Schüler des 6. Schuljahres sind in das Übertrittsverfahren einzubeziehen.
@@ -733,27 +681,28 @@ Lehrkräfte, mit den Eltern und der Schülerin oder dem Schüler ein Übertritts
 2 Ziel des Übertrittsgesprächs ist, zu einem gemeinsamen Zuweisungsantrag zu gelangen.
 3 Die Klassenlehrkraft ergänzt das Übertrittsprotokoll mit dem gemeinsamen Zuweisungsantrag an die
 
-Schulkommission.
+Schulleitung [Fassung vom 23. 6. 2008] .
 Art. 35
 3. Einigung
 1 Kann kein gemeinsamer Zuweisungsantrag gestellt werden, findet ein Einigungsgespräch statt.
-2 Beim Einigungsgespräch ist mindestens ein Mitglied der Schulkommission anwesend. Klassenlehrkraft
+2 Beim Einigungsgespräch ist die Schulleitung anwesend. [Fassung vom 23. 6. 2008] Klassenlehrkraft und
 
-und Eltern können weitere Personen beiziehen. Diese sind den Gesprächspartnern frühzeitig
-bekanntzugeben.
-3 Anstelle des Einigungsgesprächs kann die Schulkommission eine schriftliche Anhörung durchführen.
+Eltern können weitere Personen beiziehen. Diese sind den Gesprächspartnern frühzeitig bekanntzugeben.
+3 Anstelle des Einigungsgesprächs kann die Schulleitung [Fassung vom 23. 6. 2008] eine schriftliche
+
+Anhörung durchführen.
 4 Kommt eine Einigung zustande, ergänzt die Klassenlehrkraft das Übertrittsprotokoll mit dem
 
-gemeinsamen Zuweisungsantrag an die Schulkommission.
+gemeinsamen Zuweisungsantrag an die Schulleitung [Fassung vom 23. 6. 2008] .
 5 Kommt keine Einigung zustande, stellen Klassenlehrkraft und Eltern einen separaten Zuweisungsantrag
 
-an die Schulkommission.
+an die Schulleitung [Fassung vom 23. 6. 2008] .
 Art. 36
 Übertrittsentscheid
-1 Die für das 6. Schuljahr zuständige Schulkommission entscheidet über die Zuweisung der Schülerin
+1 Die für das 6. Schuljahr zuständige Schulleitung [Fassung vom 23. 6. 2008] entscheidet über die
 
-oder des Schülers zu einem Schultyp und gegebenenfalls zu Niveaufächern der Sekundarstufe I aufgrund
-des Übertrittsprotokolls.
+Zuweisung der Schülerin oder des Schülers zu einem Schultyp und gegebenenfalls zu Niveaufächern der
+Sekundarstufe I aufgrund des Übertrittsprotokolls.
 2 Im deutschsprachigen Kantonsteil erfolgt bei Schulen mit Zusammenarbeitsformen die Zuweisung in das
 
 Realschul- bzw. Sekundarschul- bzw. spezielle Sekundarschulniveau je in den Fächern Deutsch,
@@ -771,23 +720,22 @@ oder Schüler des entsprechenden Schultyps.
 7 Im französischsprachigen Kantonsteil ist der Entscheid den Eltern bis Ende Februar zu eröffnen.
 
 Art. 37
-
 Probesemester im deutschsprachigen Kantonsteil
 1 Das erste Semester der 7. Klasse gilt als Probesemester für Schülerinnen und Schüler in Sekundar-
 
 oder speziellen Sekundarklassen sowie für Schülerinnen und Schüler, die einzelne Fächer im
 Sekundarschul- oder im speziellen Sekundarschulniveau besuchen. [Fassung vom 28. 5. 2004]
-2 Die Schulkommission trifft den Schullaufbahnentscheid auf Grund der Beurteilung im Probesemester. Im
+2 Die Schulleitung [Fassung vom 23. 6. 2008] trifft den Schullaufbahnentscheid auf Grund der Beurteilung
 
-Übrigen gelten die Voraussetzungen für die Schullaufbahnentscheide auf der Sekundarstufe I sinngemäss.
+im Probesemester. Im Übrigen gelten die Voraussetzungen für die Schullaufbahnentscheide auf der
+Sekundarstufe I sinngemäss.
 Art. 38
-Probesemester
-im französischsprachigen
-Kantonsteil
+Probesemester im französischsprachigen Kantonsteil
 1 Das erste Semester der 7. Klasse gilt für alle Schülerinnen und Schüler als Probesemester.
-2 Die Schulkommission trifft den Schullaufbahnentscheid auf Grund der Beurteilung im Probesemester. Im
+2 Die Schulleitung [Fassung vom 23. 6. 2008] trifft den Schullaufbahnentscheid auf Grund der Beurteilung
 
-Übrigen gelten die Voraussetzungen für die Schullaufbahnentscheide auf der Sekundarstufe I sinngemäss.
+im Probesemester. Im Übrigen gelten die Voraussetzungen für die Schullaufbahnentscheide auf der
+Sekundarstufe I sinngemäss.
 Art. 39
 Übertritt aus dem 7. Schuljahr im deutschsprachigen Kantonsteil
 1 Realschülerinnen und Realschüler können das 7. Schuljahr in der Sekundarschule wiederholen, wenn
@@ -827,7 +775,6 @@ beiden letzten Semester.
 Art. 42
 Wechsel in höheren Schultyp
 Eine Schülerin oder ein Schüler wechselt in den nächst- höheren Schultyp, wenn die begründete
-
 Annahme besteht, dass sie oder er den Anforderungen zu genügen vermag.
 Art. 43
 Niveauwechsel und Schultypwechsel in den Schulen mit Zusammenarbeitsformen [Fassung vom 28. 5.
@@ -853,27 +800,24 @@ als Schülerin oder Schüler des entsprechenden Schultyps. [Fassung vom 28. 5. 2
 begründete Annahme besteht, dass sie oder er den Anforderungen zu genügen vermag.
 Art. 44
 Besondere Fälle
-Die Schulkommission kann beim Vorliegen von wichtigen Gründen von den Bestimmungen der Artikel 40
-bis 43 abweichen.
+Die Schulleitung [Fassung vom 23. 6. 2008] kann beim Vorliegen von wichtigen Gründen von den
+Bestimmungen der Artikel 40 bis 43 abweichen.
+
 Art. 45 [Fassung vom 28. 5. 2004]
 Besteht die begründete Annahme, dass eine Sekundarschülerin oder ein Sekundarschüler die Lernziele
-der Mittelschulvorbereitung erreicht, so bewilligt die Schulkommission den Besuch der
+der Mittelschulvorbereitung erreicht, so bewilligt die Schulleitung [Fassung vom 23. 6. 2008] den Besuch der
 Mittelschulvorbereitung.
-Art. 46
+Art. 46 [Fassung vom 23. 6. 2008]
 Gymnasialer Unterricht im 9. Schuljahr
-Der Übertritt in den gymnasialen Unterricht im 9. Schuljahr sowie Promotionen und
-Wiederholungsmöglichkeiten werden in der Direktionsverordnung vom 3. Juli 1997 über den gymnasialen
-Unterricht im 9. Schuljahr und den Unterricht an Maturitätsschulen (MaSDV) [BSG 433.111.1] geregelt.
-Art. 47 [Fassung vom 28. 5. 2004]
-Handelsmittelschule, Berufsmaturitätsschule und Fachmittelschule mit Fachmaturität
-1 Der Übertritt in eine Handelsmittelschule oder in eine Berufsmaturitätsschule wird in der
+Die Aufnahmen in den gymnasialen Unterricht im 9. Schuljahr, die Promotionen und die
+Wiederholungsmöglichkeiten richten sich nach der Mittelschulgesetzgebung.
+Art. 47 [Fassung vom 23. 6. 2008]
+Handelsmittelschule, Berufsmaturitätsschule und Fachmittelschule
+1 Die Aufnahmen in eine Handelsmittelschule und in eine Berufsmaturitätsschule richten sich nach der
 
-Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und die Berufsberatung (BerDV)
-[Aufgehoben durch DirektionsV vom 6. 4. 2006 über die Berufsbildung, die Weiterbildung und die Berufsberatung,
-BSG 435.111.1] geregelt.
-2 Der Übertritt in eine Fachmittelschule mit Fachmaturität wird in der Gesetzgebung über die kantonalen
+Berufsbildungsgesetzgebung.
+2 Die Aufnahmen in Fachmittelschulbildungsgänge richten sich nach der Mittelschulgesetzgebung.
 
-Fachmittelschulen mit Fachmaturität geregelt.
 5.4.2 Im französischsprachigen Kantonsteil
 Art. 48
 Definition des Schultyps (section)
@@ -895,7 +839,6 @@ Zuweisung
 1 Die Schülerinnen und Schüler werden in den Niveaufächern Deutsch, Französisch und Mathematik je
 
 dem Niveau A, B oder C zugewiesen.
-
 2 Eine Schülerin oder ein Schüler gehört
 
 a
@@ -953,8 +896,8 @@ je mindestens der Note 4 und in den übrigen obligatorischen Fächern höchstens
 ungenügende Note. [Fassung vom 28. 5. 2004]
 Art. 52
 Besondere Fälle
-Die Schulkommission kann beim Vorliegen von wichtigen Gründen von den Bestimmungen der Artikel 50
-und 51 abweichen.
+Die Schulleitung [Fassung vom 23. 6. 2008] kann beim Vorliegen von wichtigen Gründen von den
+Bestimmungen der Artikel 50 und 51 abweichen.
 6. Dokumente
 Art. 53
 1 Die Erziehungsdirektion stellt die folgenden Dokumente zur Verfügung: [Fassung vom 28. 5. 2004]
@@ -1011,6 +954,7 @@ Schuljahrs 2003/04 die unter Artikel 40 Absatz 2 beschriebenen Promotionsbedingu
 sie oder er in einen tieferen Schultyp oder wiederholt die letzten beiden Semester desselben Schultyps,
 falls er oder sie im 2. Semester des Schuljahrs 2002/03 in zwei der drei Fächer Deutsch, Französisch und
 Mathematik die Grundanforderungen teilweise, mehrheitlich oder durchwegs nicht erfüllt hat.
+
 Art. 57
 Zuweisung zum Schultyp (section)
 im französischsprachigen Teil
@@ -1039,9 +983,7 @@ jeweiligen Niveau nicht, so wechselt sie oder er im betreffenden Fach in ein tie
 sie im 2. Semester des Schuljahrs 2002/03 im entsprechenden Fach die Grundanforderungen teilweise,
 mehrheitlich oder durchwegs nicht erfüllt hat.
 Art. 59
-Zuweisung
-zum Niveau
-im französischsprachigen Teil
+Zuweisung zum Niveau im französischsprachigen Teil
 1 Für die Zuweisung zum Niveau in den Fächern Deutsch, Französisch und Mathematik im Hinblick auf
 
 das erste Semester des Schuljahrs 2003/04 gelten die Directives du 31 juillet 1995 concernant l'évaluation
@@ -1053,7 +995,9 @@ Art. 60
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Direktionsverordnung vom 3. Juli 1997 über den gymnasialen Unterricht im 9. Schuljahr und den
-Unterricht an Maturitätsschulen (MaSDV): [BSG 433.111.1]
+Unterricht an Maturitätsschulen (MaSDV): [Aufgehoben durch Mittelschuldirektionsverordnung vom 27. 5.
+2008, BSG 433.121.1]
+
 2. Die Weisungen vom 1. Juli 1993 über die Zusammenarbeitsformen an der Sekundarstufe I:
 Ziffer 2.3 Aufgehoben.
 Art. 61
@@ -1068,6 +1012,7 @@ français),
 4. Weisungen vom 31. Juli 1995 über die Beurteilung und die Schullaufbahnentscheide an der
 Sekundarstufe I der Volksschule für den deutschsprachigen Kantonsteil (existiert nur auf
 deutsch),
+
 5. Directives du 31 juillet 1995 concernant l'évaluation et les décisions relatives à la suite du
 parcours scolaire au cycle secondaire I dans la partie francophone du canton (n'existe qu'en
 français),
@@ -1077,239 +1022,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 Bern, 7. Mai 2002
 Der Erziehungsdirektor:Annoni
-Anhang 1
-Information
-wann
-
-was
-
-Anfang des 1. Schuljahres
-
-Grundsätze der Beurteilung, Beurteilungsformen
-und Schullaufbahnentscheide im 1. und 2.
-Schuljahr
-
-Anfang des 3. Schuljahres
-
-Grundsätze der Beurteilung, Beurteilungsformen
-und Schullaufbahnentscheide im 3. bis 6.
-Schuljahr
-
-Anfang des 5. Schuljahres
-
-Übertrittsverfahren und mögliche Bildungsgänge
-in der Sekundarstufe I
-
-Anfang des 7. Schuljahres
-
-Grundsätze der Beurteilung, Beurteilungsformen
-und Schullaufbahnentscheide im 7. bis 9.
-Schuljahr sowie weitere berufliche und schulische
-Bildungsgänge
-
-Anfang des 8. Schuljahres
-
-weitere berufliche und schulische Bildungsgänge
-
-Anhang 2
-Beurteilungsform nach Stufen
-Schuljahr
-
-freier Zeitpunkt
-
-erstes Semester
-
-zweites Semester
-
-1.
-
-Elterngespräch
-
-Beurteilungsbericht
-
-2.
-
-Elterngespräch
-
-Beurteilungsbericht
-
-3.
-
-Elterngespräch
-
-Beurteilungsbericht mit
-Noten
-
-4.
-
-Elterngespräch
-
-Beurteilungsbericht mit
-Noten
-
-5.
-
-Elterngespräch
-
-Beurteilungsbericht mit
-Noten
-
-6.
-
-Übertrittsbericht und
-Übertrittsprotokoll an die
-Eltern
-
-Übertrittsgespräch und
-Übertrittsentscheid
-Beurteilungsbericht mit
-Noten
-
-7.
-
-Elterngespräch
-
-Beurteilungsbericht mit
-Noten
-
-Beurteilungsbericht mit
-Noten
-
-8.
-
-Elterngespräch
-
-Beurteilungsbericht mit
-Noten
-
-Beurteilungsbericht mit
-Noten
-
-9.
-
-Elterngespräch
-
-Beurteilungsbericht mit
-Noten
-
-Beurteilungsbericht mit
-Noten
-
-Anhang 3
-Übersicht Übertrittsverfahren von der Primar- zur Sekundarstufe I im deutschsprachigen
-Kantonsteil
-Wann
-
-Was
-
-Wer
-
-Information über das
-Übertrittsverfahren und die
-möglichen Bildungsgänge in der
-Sekundarstufe I
-
-Lehrkräfte der abgebenden
-Schule
-
-1. Semester
-
-Orientierungsarbeiten
-
-Lehrkräfte der abgebenden und
-der aufnehmenden Schule
-
-Ende 1. Semester
-
-Abgabe des Übertrittsberichts
-und des Übertrittsprotokolls an
-die Eltern
-
-Klassenlehrkraft
-
-vor Ende Februar
-
-Übertrittsgespräch
-
-Klassenlehrkraft
-
-bis Ende März
-
-allfälliges Einigungsgespräch
-
-Klassenlehrkraft und
-Schulkommission
-
-bis Ende März
-
-Übertrittsentscheid
-
-Schulkommission
-
-5. Schuljahr
-1. Semester
-
-6. Schuljahr
-
-Übersicht Übertrittsverfahren von der Primar- zur Sekundarstufe I im französischsprachigen
-Kantonsteil
-Wann
-5. Schuljahr
-
-Was
-
-Wer
-
-1. Semester
-
-Information über das
-Übertrittsverfahren und die
-möglichen Bildungsgänge in der
-Sekundarstufe I
-
-Lehrkräfte der abgebenden
-Schule
-
-1. Semester
-
-Orientierungsarbeiten
-
-Lehrkräfte der abgebenden und
-der aufnehmenden Schule
-
-Ende Januar
-
-Abgabe des Übertrittsberichts
-und des Übertrittsprotokolls an
-die Eltern
-
-Klassenlehrkraft
-
-bis Mitte Februar
-
-Übertrittsgespräch
-
-Klassenlehrkraft
-
-bis Ende Februar
-
-allfälliges Einigungsgespräch
-
-Klassenlehrkraft und
-Schulkommission
-
-bis Ende Februar
-
-Übertrittsentscheid
-
-Schulkommission
-
-6. Schuljahr
-
+Anhang 1 bis 3
+... [Aufgehoben am 23. 6. 2008]
 Anhang 4
 7.5.2002 DV
 BAG 02–34, in Kraft am 1. 8. 2003
-Änderung
+Änderungen
 28.5.2004 DV
 BAG 04–45, in Kraft am 1. 8. 2004
 III.
@@ -1323,3 +1041,5 @@ letzten beiden Semester desselben Schultyps, falls sie oder er im 2. Semester de
 2003/04 die bisherigen Promotionsbestimmungen nicht erfüllt hat.
 16.3.2007 DV
 über Absenzen und Dispensationen in der Volksschule, BAG 07–56 (Art. 12), in Kraft am 1. 8. 2007
+23.6.2008 V
+BAG 08–71, in Kraft am 1. 8. 2008
