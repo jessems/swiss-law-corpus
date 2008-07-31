@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulla parte generale del diritto delle assicurazioni sociali
 (LPGA)
-del 6 ottobre 2000 (Stato 1° gennaio 2008)
+del 6 ottobre 2000 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112 capoverso 1, 114 capoverso 1 e 117 capoverso 1
@@ -1583,10 +1583,8 @@ Disposizioni transitorie
 correnti e alle esigenze fissate prima della sua entrata in vigore. Su richiesta le
 rendita d’invalidità o per superstiti ridotte o rifiutate in seguito a colpa dell’assicurato saranno tuttavia riesaminate e, se necessario, fissate nuovamente secondo
 l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigore della presente legge.
-2 I Cantoni devono adeguare la loro legislazione alla presente legge entro cinque
+2 ...49
 
-anni a partire dalla sua entrata in vigore. Fino a quel momento sono valide le
-prescrizioni cantonali in vigore precedentemente.
 Art. 83
 
 Modifica del diritto vigente
@@ -1606,30 +1604,33 @@ Referendum ed entrata in vigore
 
 scadenza del termine inutilizzato di referendum o accettato che sia in votazione
 popolare.
-Data dell’entrata in vigore:49 1° gennaio 2003
+Data dell’entrata in vigore:50 1° gennaio 2003
 art. 83 cpv. 2: 1° marzo 2001
 
 49
+50
 
 24
 
+Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF dell’11 set. 2002 (RU 2002 3393)
 
 Parte generale del diritto delle assicurazioni sociali
 
 830.1
-Allegato50
+Allegato51
 
 Modifica del diritto vigente
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Legge del 23 marzo 196251 sui rapporti fra i Consigli (LRC)
+1. Legge del 23 marzo 196252 sui rapporti fra i Consigli (LRC)
 Ingresso
 ...
 Art. 43 cpv. 3 lett. g
 ...
 
-2. Legge federale del 20 dicembre 196852 sulla procedura
+2. Legge federale del 20 dicembre 196853 sulla procedura
 amministrativa (PA)
 Ingresso
 ...
@@ -1638,10 +1639,10 @@ Art. 1 cpv. 3 secondo periodo
 Art. 3 lett. dbis
 ...
 
-50
 51
-
 52
+
+53
 
 Aggiornato giusta il n. I delle O dell’Ass. fed. del 21 giu. 2002 e della LF del
 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453 3472 3475; FF 2002 715).
@@ -1659,48 +1660,48 @@ RS 172.021. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Assicurazione sociale
 
-3. Legge del 18 marzo 198353 sulla responsabilità civile in materia
+3. Legge del 18 marzo 198354 sulla responsabilità civile in materia
 nucleare (LRCN)
 Ingresso
 Art. 9 cpv. 1
 ...
 
-4. Legge federale del 19 dicembre 195854 sulla circolazione stradale
+4. Legge federale del 19 dicembre 195855 sulla circolazione stradale
 (LCStr)
 Ingresso
 ...
 Art. 80
 ...
 
-5. Legge federale del 21 dicembre 194855 sulla navigazione aerea (LNA)
+5. Legge federale del 21 dicembre 194856 sulla navigazione aerea (LNA)
 Ingresso
 ...
 Art. 77 cpv. 1
 ...
 
-6. Legge del 6 ottobre 199556 sul servizio civile (LSC)
+6. Legge del 6 ottobre 199557 sul servizio civile (LSC)
 Ingresso
 ...
 Art. 53 cpv. 2 lett. b
 Abrogata
 
-53
 54
 55
 56
+57
 
 26
 
 RS 732.44. Le modifiche qui appresso sono state inserite nella L menzionata.
 RS 741.01. Le modifiche qui appresso sono state inserite nella LF menzionata.
 RS 748.0. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 824.0. La modifiche qui appresso é stata inserita nella L menzionata.
+RS 824.0. La modifica qui appresso é stata inserita nella L menzionata.
 
 Parte generale del diritto delle assicurazioni sociali
 
 830.1
 
-7. Legge federale del 20 dicembre 194657 sull’assicurazione per la
+7. Legge federale del 20 dicembre 194658 sull’assicurazione per la
 vecchiaia e per i superstiti (LAVS)
 Ingresso
 ...
@@ -1737,7 +1738,7 @@ Art. 18 cpv. 1 secondo periodo e 2 primo periodo
 Art. 20 rubrica e cpv. 1
 ...
 
-57
+58
 
 RS 831.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -1846,7 +1847,7 @@ Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
 lett. e
 ...
 
-8. Legge federale del 19 giugno 195958 sull’assicurazione per l’invalidità
+8. Legge federale del 19 giugno 195959 sull’assicurazione per l’invalidità
 (LAI)
 Ingresso
 ...
@@ -1867,7 +1868,7 @@ Art. 5
 Art. 6 cpv. 2
 ...
 
-58
+59
 
 RS 831.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -1982,7 +1983,7 @@ Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
 lett. e
 ...
 
-9. Legge federale del 19 marzo 196559 sulle prestazioni complementari
+9. Legge federale del 19 marzo 1965 sulle prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC)
 Ingresso
 ...
@@ -1998,16 +1999,11 @@ Art. 2 cpv. 1, 2 frase introduttiva e 4
 ...
 Art. 3 cpv. 2
 ...
-
-59
-
-RS 831.30. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
+Art. 3a cpv. 7 lett. f
+...
 35
 
 830.1
-Art. 3a cpv. 7 lett. f
-...
 Art. 3d cpv. 5
 ...
 Art. 6 cpv. 2 e 3
@@ -2546,8 +2542,8 @@ Art. 18 cpv. 2
 52
 
 RS 834.1. Ora: LF del 25 set. 1952 sulle indennità di perdita di guadagno per chi presta
-servizio e in caso di maternità. Le modificazioni qui appresso sono state inserite nella LF
-menzionata.
+servizio e in caso di maternità. Le modifiche qui appresso sono state inserite nella
+LF menzionata.
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -2563,7 +2559,7 @@ b.
 
 c.
 
-Abrogata
+abrogata
 
 Art. 20
 Abrogato
