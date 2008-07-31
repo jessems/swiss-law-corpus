@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agriculture
 910.1
 
 (Loi sur l’agriculture, LAgr)
-du 29 avril 1998 (Etat le 1er janvier 2008)
+du 29 avril 1998 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 31octies, 32 et 64bis de la constitution1,2
@@ -4655,18 +4655,7 @@ Art 187a222
 
 Dispositions transitoires concernant l’abrogation de la loi sur le blé
 
-1 Les meuniers de commerce encore reconnus au 1er janvier 2001 ont l’obligation de
-
-prendre en charge jusqu’au 15 septembre 2001 leur part proportionnelle de tout le
-blé indigène des réserves libres de la Confédération. Cette obligation dépend des
-quantités de blé panifiable indigène et étranger (sans le blé dur) mises en œuvre par
-le moulin au cours de l’année céréalière 2000/2001. Si le blé ne se trouve pas dans le
-moulin, il est livré franco gare du moulin.
-2 Le Conseil fédéral fixe les prix de vente du blé indigène à prendre en charge selon
-
-des classes de qualité qui ont été convenues avec les partenaires commerciaux. Pour
-ce faire, il se fonde sur le prix coûtant du blé étranger de qualité équivalente et sur
-les prix du marché escomptés pour la récolte indigène 2001.
+1 et 2 ...223
 3 L’obligation du meunier de fournir des sûretés est maintenue jusqu’au décompte
 
 final.
@@ -4678,29 +4667,13 @@ l’abrogation.
 
 utilise les actifs disponibles provenant des contributions perçues durant le
 contingentement du débit de farine panifiable pour financer des mesures d’information et de vulgarisation sur le pain, aliment de base sain et essentiel.
-Art. 187b223
+Art. 187b224
 
 Dispositions transitoires relatives à la modification du 20 juin 2003
 
 1 Les contingents tarifaires visés à l’art. 48, al. 1, sont mis aux enchères à raison de
 
 33 % pour l’année contingentaire 2005 et à raison de 66 % pour l’année contingentaire 2006.
-
-221
-222
-
-Cette loi est abrogé depuis le 1er juillet 2001.
-Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé,
-en vigueur depuis le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
-223 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217 4233; FF 2002 4395 6735).
-
-66
-
-910.1
-
-Loi fédérale
-
 2 Les parts de contingents tarifaires de morceaux parés de la cuisse, ainsi que de
 
 viande et d’abats d’animaux des espèces chevaline et caprine, de même que de
@@ -4714,21 +4687,39 @@ attribués, pour les années contingentaires 2005 et 2006, à raison de 10 % sel
 nombre d’animaux acquis aux enchères sur des marchés publics surveillés de bétail
 de boucherie. Le reste des parts de contingents est attribué en fonction du nombre
 d’abattages estampillés d’animaux du pays, dans la mesure où elles ne sont pas mises aux enchères selon l’al. 1.
+
+221
+222
+
+Cette loi est abrogé depuis le 1er juillet 2001.
+Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé,
+en vigueur depuis le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
+223 Abrogés par le ch. II 49 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+224 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217 4233; FF 2002 4395 6735).
+
+66
+
+910.1
+
+Loi fédérale
+
 4 Les parts de contingents tarifaires de viande kasher et halal sont mises aux enchè-
 
 res à partir de l’année contingentaire 2005.
 5 L’art. 138 entre en vigueur en même temps que la nouvelle loi du 13 décembre
 
-2002 sur la formation professionnelle224.
+2002 sur la formation professionnelle225.
 6 L’art. 139 a effet jusqu’à l’entrée en vigueur de la nouvelle loi du 13 décembre
 
 2002 sur la formation professionnelle.
 7 Le Conseil fédéral présente au Parlement d’ici à 2006 une proposition concernant
 
 l’organisation du marché laitier et les mesures d’appoint à prendre après la suppression du contingentement laitier.
-8 ...225
+8 ...226
 
-Art. 187c226
+Art. 187c227
 
 Dispositions transitoires relatives à la modification du 22 juin 2007
 
@@ -4741,56 +4732,47 @@ stocks.
 transformation de la récolte de betteraves sucrières de 2008 est régie par
 l’ancien droit.
 
-224
-225
-
-RS 412.10
-Introduit par le ch. I 15 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003 (RO 2004 1633; FF 2003 5091). Abrogé par le ch. I de la LF du
-22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095 6107; FF 2006 6027).
-226 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6095 6107; FF 2006 6027)
-
-67
-
-910.1
-
 Chapitre 3
-
-Agriculture
 
 Référendum et entrée en vigueur
 
 Art. 188
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 Les art. 40 à 42 sont applicables jusqu’au 31 décembre 2008.227
+3 Les art. 40 à 42 sont applicables jusqu’au 31 décembre 2008.228
 
-Date de l’entrée en vigueur: 228 1er janvier 1999
+Date de l’entrée en vigueur: 229 1er janvier 1999
 Art. 28 à 45 et let. l à n de l’annexe: 1er mai 1999
 Art. 160 al. 7 et ch. 7 de l’annexe: 1er août 1999
 
-227
+225
+226
 
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+RS 412.10
+Introduit par le ch. I 15 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003 (RO 2004 1633; FF 2003 5091). Abrogé par le ch. I de la LF du
+22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095 6107; FF 2006 6027).
+227 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6095 6107; FF 2006 6027)
+228 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095 6107; FF 2006 6027).
-228 ACF du 7 déc. 1998 (RO 1998 3082)
+229 ACF du 7 déc. 1998 (RO 1998 3082)
 
-68
-
-Loi fédérale
+67
 
 910.1
+
+Agriculture
+
 Annexe
 
 Abrogation et modification du droit en vigueur
 Sont abrogés:
 
-229
 230
 231
-
 232
+
 233
 234
 235
@@ -4798,51 +4780,54 @@ Sont abrogés:
 237
 238
 239
+240
+
+68
 
 a.
 
-l’arrêté fédéral du 20 juin 1939229 allouant une subvention aux cantons de
+l’arrêté fédéral du 20 juin 1939230 allouant une subvention aux cantons de
 Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal et Vorauen;
 
 b.
 
-l’arrêté fédéral du 25 septembre 1941230 allouant une subvention au canton
+l’arrêté fédéral du 25 septembre 1941231 allouant une subvention au canton
 de Saint-Gall pour l’amélioration de la plaine du Rhin;
 
 c.
 
-la loi du 3 octobre 1951231 sur l’agriculture232;
+la loi du 3 octobre 1951232 sur l’agriculture233;
 
 d.
 
-la loi fédérale du 14 décembre 1979233 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles;
+la loi fédérale du 14 décembre 1979234 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles;
 
 e.
 
-l’arrêté fédéral du 28 mars 1952234 concernant l’allocation de subventions en
+l’arrêté fédéral du 28 mars 1952235 concernant l’allocation de subventions en
 faveur d’améliorations foncières imposées par des destructions dues aux
 éléments;
 
 f.
 
-la loi fédérale du 23 mars 1962235 sur les crédits d’investissements dans
+la loi fédérale du 23 mars 1962236 sur les crédits d’investissements dans
 l’agriculture et l’aide aux exploitations paysannes;
 
 g.
 
-l’arrêté du 23 juin 1989236 sur le sucre;
+l’arrêté du 23 juin 1989237 sur le sucre;
 
 h.
 
-l’arrêté du 19 juin 1992237 sur la viticulture;
+l’arrêté du 19 juin 1992238 sur la viticulture;
 
 i.
 
-la loi du 15 juin 1962238 sur la vente des bestiaux;
+la loi du 15 juin 1962239 sur la vente des bestiaux;
 
 k.
 
-la loi fédérale du 28 juin 1974239 instituant une contribution aux frais des
+la loi fédérale du 28 juin 1974240 instituant une contribution aux frais des
 détenteurs de bétail de la région de montagne et de la région préalpine des
 collines;
 
@@ -4867,47 +4852,43 @@ annexe ch. 52, 1993 325 ch. 13]
 [RO 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 appendice ch. 30, 1992 2104
 ch. II 2, 1997 1190 ch. II 3]
 
-69
+Loi fédérale
 
 910.1
 
-Agriculture
-
-l’arrêté du 29 septembre 1953240 sur le statut du lait;
+l’arrêté du 29 septembre 1953241 sur le statut du lait;
 
 l.
 
-m. l’arrêté du 16 décembre 1988241 sur l’économie laitière;
+m. l’arrêté du 16 décembre 1988242 sur l’économie laitière;
 n.
 
-la loi fédérale du 27 juin 1969242 sur la commercialisation du fromage
+la loi fédérale du 27 juin 1969243 sur la commercialisation du fromage
 (Réglementation du marché du fromage);
 
 o.
 
-la loi fédérale du 21 décembre 1960243 sur les marchandises à prix protégés
+la loi fédérale du 21 décembre 1960244 sur les marchandises à prix protégés
 et la caisse de compensation des prix des œufs et des produits à base d’œufs.
 
 Modification du droit en vigueur
 1. La loi fédérale du 20 décembre 1968 sur la procédure
-administrative244 est modifiée comme suit:
+administrative245 est modifiée comme suit:
 Art. 71d, let. h
 ...
 
-2. La loi fédérale d’organisation judiciaire du 16 décembre 1943245
+2. La loi fédérale d’organisation judiciaire du 16 décembre 1943246
 est modifiée comme suit:
 Art. 100, al. 1, let. m, ch. 2
 ...
 
-240
-
 241
+
 242
 243
 244
 245
-
-70
+246
 
 [RO 1953 1132, 1957 573 ch. II al. 2, 1962 926, 1969 1077, 1971 1597, 1974 1857
 annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 1648,
@@ -4930,61 +4911,69 @@ al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2
 ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719
 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
 
-Loi fédérale
+69
 
 910.1
 
-3. La loi fédérale du 9 octobre 1986 sur le tarif des douanes246
+Agriculture
+
+3. La loi fédérale du 9 octobre 1986 sur le tarif des douanes247
 est modifiée comme suit:
 Art. 4, al. 3, let. c
 ...
 Art. 10, al. 3 et 4
 ...
 
-4. La loi fédérale du 21 juin 1932 sur l’alcool247
+4. La loi fédérale du 21 juin 1932 sur l’alcool248
 est modifiée comme suit:
 Art. 24 à 24quater
 Abrogés
 
-5. La loi du 9 octobre 1992 sur les denrées alimentaires248
+5. La loi du 9 octobre 1992 sur les denrées alimentaires249
 est modifiée comme suit:
 Art. 9, let. a
 ...
 
-6. La loi fédérale du 24 janvier 1991 sur la protection des eaux249
+6. La loi fédérale du 24 janvier 1991 sur la protection des eaux250
 est modifiée comme suit:
 Art. 62a
 ...
 Art. 67, deuxième phrase
 ...
 
-246
 247
 248
 249
+250
+
+70
 
 RS 632.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 680
 RS 817.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 814.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-71
+Loi fédérale
 
 910.1
 
-Agriculture
-
-7. La loi fédérale du 21 mars 1969 sur les toxiques250
+7. La loi fédérale du 21 mars 1969 sur les toxiques251
 est modifiée comme suit:
 Art. 3a
 ...
 Art. 32, ch. 1, nouveau paragraphe entre par. 2 et 3
 ...
 
-250
-
-72
+251
 
 [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4. RO 2004 4763
 annexe ch. I]
+
+71
+
+910.1
+
+72
+
+Agriculture
