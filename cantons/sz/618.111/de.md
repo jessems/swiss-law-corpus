@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "618.111"
 title: "Weisungen zur Führung von privaten Volksschulen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85798/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/85800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17446"
 format: "pdf"
 ---
@@ -28,66 +28,130 @@ Grundauftrag
 Der Zweckparagraph der Verordnung über die Volksschule gilt auch für private
 Volksschulen (Privatschulen) und den Privatunterricht (Home Schooling) zur
 Erfüllung der Schulpflicht.
-§2
+§23
+
+Schularten
+
+Es werden insbesondere folgende Schularten unterschieden:
+a) Privatschulen nach kantonalem Lehrplan mit Deutsch als Unterrichtssprache.
+b) Bilinguale Privatschulen nach kantonalem Lehrplan. Der Unterricht findet
+hälftig in Deutsch und in einer Fremdsprache statt.
+c) Internationale Schulen nach national oder international anerkanntem Lehrplan mit einer Weltsprache als Unterrichtssprache. Deutsch kann als Fremdsprache angeboten werden.
+d) Privatunterricht (Home Schooling). Der Unterricht zur Erfüllung der Schulpflicht wird über längere Zeit privat organisiert und erteilt.
+§34
 
 Bewilligungsverfahren
-a) Privatschulen
+a) Privatschulen mit Deutsch als Unterrichtssprache und
+bilinguale Schulen
 
-Für die Erteilung der Bewilligung zur Führung einer Privatschule ist dem Erziehungsrat mindestens ein halbes Jahr vor Eröffnung der Schule ein schriftliches
-Gesuch mit folgenden Unterlagen einzureichen:
-− Angaben zur Trägerschaft und Rechtsform der Schule;
+1
+Dem Erziehungsrat ist mindestens ein halbes Jahr vor Eröffnung der Schule ein
+schriftliches Gesuch in der Amtssprache des Kantons mit folgenden Unterlagen
+einzureichen:
+− Angaben zur Trägerschaft, ideologischen Ausrichtung und Rechtsform der
+Schule;
 − pädagogisches Konzept mit Hinweisen auf Bildungs- und Erziehungsziele,
 Schulangebot und Grösse der Schule, Schul- und Unterrichtsorganisation,
 Aufnahmebedingungen, Beurteilung der Schülerinnen und Schüler sowie
 Weiterbildung und Weiterentwicklung;
 − Angaben zur Schulleitung und zum gesamten Lehrkörper; Kopien der Diplome sind beizulegen;
-− eine detaillierte Finanzierungsplanung;
+− ein Businessplan mit Finanzierungsnachweis;
 − Angaben zum Standort der Schule und den Schulräumlichkeiten, zu Spielund Pausenplätzen und weiteren Einrichtungen;
-− Zustimmung der Gemeinde zum Standort sowie Bestätigung der Erfüllung
-von Sicherheitsvorschriften im Bereich Hygiene, Feuer-, Blitz- und Wasserschutz.
-§33
 
-b) Privatunterricht
-
-Als Privatunterricht gilt der über längere Zeit privat organisierte und erteilte
-Unterricht zur Erfüllung der Schulpflicht.
-2
-Für die Erteilung der Bewilligung zum Besuch von Privatunterricht ist dem Amt
-für Volksschulen und Sport mindestens ein halbes Jahr vor Beginn des Privatunterrichts ein schriftliches Gesuch mit den Unterlagen gemäss § 2 einzureichen.
-1
-
-§4
-
-Bedingungen
-
-Die für die öffentlichen Schulen vorgeschriebenen Lehrpläne sind verbindlich.
-Der Übertritt der Lernenden in die öffentliche Schule ist durch entsprechende
-Massnahmen sicherzustellen.
-
-1
-
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
 618.111
+−
+
+Zustimmung der Gemeinde zum Standort sowie Bestätigung der Erfüllung
+von Sicherheitsvorschriften im Bereich Hygiene, Feuer-, Blitz- und Wasserschutz.
+2
+Bewilligungen werden jeweils auf maximal vier Jahre ausgestellt. Verlängerungen erteilt in der Regel das Amt für Volksschulen und Sport.
+§ 3a 5
+
+b) Internationale Schulen
+
+Das Bewilligungsverfahren gemäss § 3 Bst. a ist anwendbar. Die Schule hat sich
+über die entsprechende Anerkennung als internationale Schule auszuweisen. Bis
+diese vorliegt, wird eine provisorische Bewilligung erteilt.
+§ 3b 6
+
+c) Privatunterricht
+
+Für die Erteilung der Bewilligung zum Besuch von Privatunterricht ist dem Amt
+für Volksschulen und Sport mindestens ein halbes Jahr vor Beginn des Privatunterrichts ein begründetes schriftliches Gesuch mit einem Unterrichtsprogramm
+sowie Angaben zur unterrichtenden Person, zu den Schulungsräumen und zum
+Stundenplan einzureichen.
+§47
+
+Titel: Bedingungen
+a) Schulische Bedingungen
+
+Die für die öffentlichen Schulen vorgeschriebenen Lehrpläne sind verbindlich.
+Der Übertritt der Schülerinnen und Schüler in die öffentliche Schule ist durch
+entsprechende Massnahmen sicherzustellen.
+2
+Den Schülerinnen und Schülern ist jährlich mindestens ein Zeugnis (Wortbericht und/oder Ziffernoten) auszustellen, worin der Besuch der Pflichtfächer und
+minimale Angaben über Leistung und Verhalten aufzuführen sind. Die Erziehungsberechtigten können ein Abgangszeugnis mit Noten verlangen.
+3
+Die Leistungsmessungen nach den kantonalen Weisungen sowie die Absolvierung des kantonalen Sporttests sind obligatorisch.
+4
+Der kantonale Rahmenferienplan ist einzuhalten. Für die jährliche Unterrichtszeit sind 326 – 334 Schulhalbtage auszuweisen.
+1
+
+§ 4a 8
+
+b) Personelle Bedingungen
+
+1
+Die Trägerschaft setzt zur pädagogischen, personellen und administrativen
+Führung eine Schulleitung ein und sorgt für die Entwicklung eines Qualitätskonzeptes. Die für die pädagogische Führung verantwortliche Schulleitungsperson
+verfügt über eine anerkannte pädagogische Ausbildung.
+2
 Die Lehrpersonen müssen über ein vom Erziehungsrat anerkanntes Lehrdiplom
 der entsprechenden Volksschulstufe verfügen. Ausnahmsweise können auch
 Lehrpersonen mit vergleichbaren Lehrdiplomen zugelassen werden.
 3
-Den Lernenden ist jährlich mindestens ein Zeugnis (Wortbericht und/oder
-Ziffernoten) auszustellen, worin der Besuch der Pflichtfächer und minimale
-Angaben über Leistung und Verhalten aufzuführen sind. Die Erziehungsberechtigten können ein Abgangszeugnis mit Noten verlangen.
-5
-Für die jährliche Unterrichtszeit sind 326-334 Schulhalbtage auszuweisen.
-6
-Die Räumlichkeiten müssen eine angemessene Grösse aufweisen und über eine
-adäquate Infrastruktur verfügen. Die Bestimmungen über den Bau und die Ausstattung von Schulanlagen sind wegweisend.
-7
-Der Schulträger regelt den Versicherungsschutz für die Schule und das Lehrpersonal.
+Die Trägerschaft regelt den Versicherungsschutz für die Schule und das Lehrpersonal.
+
 2
 
-§54
+618.111
+§ 4b 9
+
+c) Räumliche Bedingungen
+
+1
+Die Räumlichkeiten müssen eine angemessene Grösse aufweisen und über eine
+adäquate Infrastruktur verfügen. Die Bestimmungen über den Bau und die Ausstattung von Schulanlagen sind wegweisend.
+2
+Fachräume müssen zur Verfügung stehen. Fehlende Fachräume hat die Trägerschaft durch das Vorlegen gültiger Mietverträge mit Dritten dem Amt für Volksschulen und Sport nachzuweisen.
+3
+Das Pausenareal hat eine Mindestgrösse von 400 – 500 m2 bzw. 3 – 4 m2 pro
+Kind aufzuweisen.
+
+§ 4c 10
+
+Meldepflicht
+
+Privatschulen melden Ein- und Austritte innert Monatsfrist der Schulbehörde
+der Wohnortsgemeinde der betreffenden Kinder.
+§ 4d 11
+
+Ausnahmen
+
+1
+Internationale Schulen sind von der Erfüllung des kantonalen Lehrplans und
+den Leistungsmessungen dispensiert. Bei diesen Schulen ist der Übertritt in
+eine öffentliche Schule im Kanton in der Regel nicht gewährleistet. Die Unterrichtszeit orientiert sich an den nationalen oder internationalen Vorgaben.
+2
+Privatunterricht ist von der Erfüllung der Bedingungen teilweise ausgenommen.
+Verbindlich sind die Einhaltung der Lehrpläne und die Gewährleistung des Übertritts in die öffentliche Schule sowie das Ausstellen von Zeugnissen und die
+Vorgaben betreffend Ausbildung der unterrichtenden Lehrperson.
+
+§ 5 12
 
 Aufsicht
 
@@ -97,30 +161,41 @@ evaluiert.
 2
 Der Privatunterricht wird von der Schulaufsicht in geeigneter Form beaufsichtigt.
 3
+Auf Ende jedes Schuljahres haben die Privatschulen dem Amt für Volksschulen
+und Sport einen Jahresbericht analog demjenigen der öffentlichen Schule zuzustellen.
+4
+Änderungen im pädagogischen Konzept, bei der Trägerschaft, in der Schulleitung, beim Lehrkörper sowie im Infrastrukturbereich sind dem Amt für Volksschulen und Sport unverzüglich zu melden.
+5
 Die Bewilligungsbehörde kann bei Nichteinhaltung der Rahmenbedingungen
 die Bewilligung für das Führen einer Privatschule bzw. für den Besuch von Privatunterricht entziehen.
 1
 
-§65
+§ 6 13
 
 Weitere Leistungen
 
-Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private
-Volksschule besuchen, haben Anspruch auf die Leistungen folgender kantonaler
-Spezialdienste: Schulgesundheitsdienst, Abteilung Logopädie und Abteilung
-Schulpsychologie.
+Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private Volksschule besuchen, haben Anspruch auf
+
+1
+
+SRSZ 1.2.2011
+
+3
+
+618.111
+die Leistungen folgender kantonaler Spezialdienste: Schulgesundheitsdienst,
+Abteilung Logopädie und Abteilung Schulpsychologie. Die Leistungen erfolgen
+ausschliesslich in deutscher Sprache.
 2
 Lehrpersonen, die Privatunterricht erteilen oder die an einer Privatschule unterrichten, sind berechtigt, an der Weiterbildung für Lehrpersonen der öffentlichen Schulen teilzunehmen.
 3
 Die Privatschulen werden mit den Informationen des Amtes für Volksschulen
 und Sport bedient.
-1
-
 §7
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.6
+Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.14
 Mit ihrem Inkrafttreten werden die Rahmenbedingungen für Privatschulen vom
 15. Februar 1995 aufgehoben.
 3
@@ -129,24 +204,47 @@ aufgenommen.
 1
 2
 
+II. Übergangsbestimmung zur Änderung vom 16. September 2010 15
+Gesuche für die Führung von Privatschulen und zur Erteilung von Privatunterricht ab dem Schuljahr 2010/2011 werden nach den geänderten Weisungen
+beurteilt.
 2
-
-618.111
+Bereits bewilligte Privatschulen haben bis 1. August 2012 die geänderten
+Weisungen zu erfüllen und innerhalb von vier Jahren seit der letzten Bewilligung
+ein Gesuch zur Weiterführung des Schulangebots beim Amt für Volksschulen
+und Sport einzureichen.
 1
 
-GS 21-75 mit Änderung vom 2. Juli 2008 (GS 22-23d).
+1
+GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d) und vom 16. September 2010 (GS
+22-119).
+2
 SRSZ 611.210.
 3
-Abs. 2 in der Fassung vom 2. Juli 2008.
+Fassung vom 16. September 2010.
 4
-Abs. 1 und 2 in der Fassung vom 2. Juli 2008.
+Fassung vom 16. September 2010.
 5
-Abs. 1 und 3 in der Fassung vom 2. Juli 2008.
+Neu eingefügt am 16. September 2010.
 6
-1. August 2006 (Abl 2006 1117); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008
-1512) in Kraft getreten.
-2
+Neu eingefügt am 16. September 2010.
+7
+Fassung vom 16. September 2010.
+8
+Neu eingefügt am 16. September 2010.
+9
+Neu eingefügt am 16. September 2010.
+10
+Neu eingefügt am 16. September 2010.
+11
+Neu eingefügt am 16. September 2010.
+12
+Abs. 1 und 2 in der Fassung vom 2. Juli 2008. Abs. 3 und 4 neu eingefügt am 16. September
+2010; bisheriger Abs. 3 wird zu Abs. 5.
+13
+Abs. 1 in der Fassung vom 16. September 2010 und Abs. 3 in der Fassung vom 2. Juli 2008.
+14
+1. August 2006 (Abl 2006 1117); Inkrafttreten der Änderungen: vom 2. Juli 2008 am 1. Juli
+2008 (Abl 2008 1512) und vom 16. September 2010 am 1. August 2008 (Abl 2010 2213).
+15
 
-SRSZ 1.2.2009
-
-3
+4
