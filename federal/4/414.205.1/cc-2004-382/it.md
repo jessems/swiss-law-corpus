@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/382"
 title: "Direttive della Conferenza universitaria svizzera del 4 dicembre 2003 per il rinnovamento coordinato dell'insegnamento nelle università svizzere nell'ambito del processo di Bologna (Direttive di Bologna)"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20060201-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del processo di Bologna
 414.205.1
 
 (Direttive di Bologna)
-del 4 dicembre 2003 (Stato 4 aprile 2006)
+del 4 dicembre 2003 (Stato 1° agosto 2008)
 
 Preambolo
 La Conferenza universitaria svizzera (CUS),
@@ -97,7 +97,41 @@ rie vale il principio dell’uguaglianza di trattamento.
 
 prova di conoscenze e capacità non acquisite per l’ottenimento del diploma di
 bachelor.
+Art. 3a2
+
+Ammissione alle università con diplomi di bachelor rilasciati da
+scuole universitarie professionali e da alte scuole pedagogiche
+
+1 I titolari di un diploma di bachelor rilasciato da una scuola universitaria profes-
+
+sionale o da un’alta scuola pedagogica svizzera sono ammessi allo studio universitario indipendentemente dal tipo e dalla provenienza di tale certificato di diploma.
+Sono ammessi direttamente allo studio universitario master coloro che soddisfano le
+condizioni per l’ammissione allo studio di master nel proprio tipo di università e che
+devono recuperare prestazioni di studio per un massimo di 60 ECTS (obblighi).
+2 La CRUS, insieme alle conferenze dei rettori delle scuole universitarie professio-
+
+nali (KFH) e delle alte scuole pedagogiche (COHEP), coordina la procedura per la
+determinazione degli obblighi e fissa per ogni materia l’entità degli obblighi per
+l’ammissione diretta allo studio di master.
+3 I Cantoni disciplinano l’ammissione all’immatricolazione alle università cantonali.
+
+La Confederazione disciplina l’ammissione all’immatricolazione ai PF.
+4 Sono fatte salve in ogni caso le restrizioni per l’ammissione valide per tutti i can-
+
+didati agli studi.
+
+2
+
+2
+
+Introdotto dal n. I delle Direttive della CUS del 26 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3603).
+
+Direttive di Bologna
+
 Art. 4
+
+414.205.1
 
 Denominazione unificata dei diplomi
 
@@ -125,19 +159,12 @@ della legislazione federale relativa alle professioni mediche universitarie.
 nella misura in cui rientra nella competenza dei suoi membri. Coordina in particolare
 la definizione dei rami di studio nonché le condizioni d’ammissione ai cicli di studio
 di master specializzati e provvede alla loro pubblicazione.
-
-2
-
-Direttive di Bologna
-
 Art. 6
-
-414.205.1
 
 Vigilanza
 
 La CUS esercita la vigilanza sull’attuazione delle presenti direttive.
-Art. 6a2
+Art. 6a3
 
 Disposizione transitoria
 sull’equivalenza della licenza e del diploma di master
@@ -154,9 +181,9 @@ Entrata in vigore
 
 Le presenti direttive entrano in vigore il 1° gennaio 2004.
 
-2
+3
 
-Introdotto dal n. I dalle direttive della CUS del 1° feb. 2006 (RU 2006 1071).
+Introdotto dal n. I delle Direttive della CUS del 1° feb. 2006 (RU 2006 1071).
 
 3
 
