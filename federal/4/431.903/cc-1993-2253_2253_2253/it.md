@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20060801-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Registro delle imprese e degli stabilimenti
 
 431.903
 
-del 30 giugno 1993 (Stato 18 luglio 2006)
+del 30 giugno 1993 (Stato 1° agosto 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3 della legge del 9 ottobre 19921
@@ -256,7 +256,7 @@ Registrazione e modificazione dei dati
 1 I dati sono registrati dall’Ufficio federale e modificati previa necessaria verifica-
 
 zione.
-2 ...26
+2 …26
 
 Art. 7
 
@@ -400,7 +400,7 @@ h.34 gli uffici regionali e comunali dell’economia e del lavoro (URCEL);
 i.35 amministrazione federale delle contribuzioni (AFC);
 k.
 
-...
+…
 
 l.36
 
@@ -487,11 +487,13 @@ q.51 Casse di compensazione professionali (CCP);
 r.52 Banca Nazionale Svizzera (BNS);
 s.53 Ufficio federale per l’uguaglianza fra donna e uomo (UFU);
 t.54 Chimici cantonali;
-u.55 Commissione federale di coordinamento per la sicurezza sul lavoro.
+u.55 Commissione federale di coordinamento per la sicurezza sul lavoro;
+v.56 Uffici AI cantonali;
+w.57 Ufficio federale della sanità pubblica (UFSP).
 3 Le modalità d’accesso e il diritto di elaborare i dati sono disciplinati dettagliata-
 
 mente nell’allegato.
-Art. 1256
+Art. 1258
 
 Pubblicazione dei dati
 
@@ -521,6 +523,8 @@ compiti della Confederazione è gratuita.
 54
 55
 56
+57
+58
 
 Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
@@ -530,10 +534,10 @@ Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001 (RU 2001 1703).
 Introdotta dal n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003 (RU 2003 1989).
-Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2851).
-Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2851).
+Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
+Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
+Introdotta dal n. I dell’O del 2 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3511).
+Introdotta dal n. I dell’O del 2 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3511).
 Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1735).
 
@@ -543,7 +547,7 @@ Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 200
 
 Statistica
 
-3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199357 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199359 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 Art. 14
@@ -553,16 +557,16 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare il diritto di informazione, di rettifi-
 
 cazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale
-del 19 giugno 199258 sulla protezione dei dati.
+del 19 giugno 199260 sulla protezione dei dati.
 2 I dati inesatti devono essere rettificati.
 
-Art. 1559
+Art. 1561
 
 Sicurezza dei dati
 
 La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
-199360 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
-26 settembre 200361 sull’informatica nell’Amministrazione federale.
+199362 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
+26 settembre 200363 sull’informatica nell’Amministrazione federale.
 Art. 16
 
 Disposizioni penali
@@ -575,7 +579,7 @@ Art. 17
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 198862 sulla tenuta di un registro delle imprese e degli
+L’ordinanza del 12 dicembre 198864 sulla tenuta di un registro delle imprese e degli
 stabilimenti è abrogata.
 Art. 18
 
@@ -583,13 +587,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
-57
-
-58
 59
+
 60
 61
 62
+63
+64
 
 8
 
@@ -603,11 +607,10 @@ RS 235.11
 RS 172.010.58
 [RU 1988 2187, 1990 521]
 
-431.903
-
 Registro delle imprese e degli stabilimenti
 
-Allegato63
+431.903
+Allegato65
 (art. 5, 9, 10)
 
 Contenuto e accesso al RIS
@@ -622,6 +625,8 @@ AFC
 Amministrazione federale delle contribuzioni
 AFD
 Amministrazione federale delle dogane
+AI
+Uffici AI cantonali
 BNS
 Banca Nazionale Svizzera
 CC
@@ -665,22 +670,23 @@ UFE
 Ufficio federale dell’energia
 UFM
 Ufficio federale della migrazione
+UFSP
+Ufficio federale della sanità pubblica
 UST
 Ufficio federale di statistica
 UFV
 Ufficio federale di veterinaria
-UFU
-Ufficio federale per l’uguaglianza fra donna e uomo
 
-63
+65
 
-Nuovo testo giusta il n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2851).
+Nuovo testo giusta il n. II dell’O del 2 lug. 2008, in vigore dal 1° ago. 2008 (RU 2008
+3511).
 
 9
 
 431.903
 
+UFU
 1
 2
 3
@@ -690,6 +696,7 @@ Nuovo testo giusta il n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 20
 7
 8
 9
+10
 X
 F
 –
@@ -702,6 +709,7 @@ D
 
 Statistica
 
+Ufficio federale per l’uguaglianza fra donna e uomo
 Sistema AGIS – Sistema d’informazione della politica agricola
 (UFAG)
 …
@@ -713,6 +721,7 @@ Sistema del registro IVA (AFC)
 Sistema STOLIS (AFC)
 SPAD Sistemi di pagamento delle casse di disoccupazione (SECO)
 Registri cantonali e comunali
+Registri CCC e CCP
 Contenuto obbligatorio
 Contenuto facoltativo
 Nessun contenuto
@@ -735,14 +744,6 @@ X
 
 X
 
-X
-
-Numero RIS
-
-Nome e indirizzo dell’impresa
-
-Numero del Comune
-
 Numero delle persone addette
 secondo il sesso e il grado
 di occupazione
@@ -752,33 +753,68 @@ Forma giuridica
 
 Data dell’iscrizione nel RIS
 
-11
-
 Data dell’iscrizione o eventuale
-X
 radiazione dal registro di commercio
 Data alla quale è stata resa nota
-X
 la chiusura di un’impresa o
 di uno stabilimento
-Capitale sociale delle società
+Capitale sociale delle società anonime
+
+11
+
+1,3,4,5,6,
+7,8,9,10
+
 X
-anonime
+
+Numero del Comune
+
+X
+
+1,3,4,5,6,
+7,8,9,10
+1,3,4,5,6,
+7,8,9,10
+1,3,4,5,6,
+7,8,9,10
+1,3,4,5,6,
+7,8,9,10
+1,3,4,5,6,
+7,8,9,10
+
+X
+
+Nome e indirizzo dell’impresa
+
+1,3,4,5,6,
+7,8,9,10
+1,3,4,5,6,
+7,8,9,10
+1,3,4,5,6,
+7,8,9,10
+4,10
+
+X
+
+Numero RIS
+
+Scambio
+con altri
+sistemi
 
 Contenuto
 RIS
 
 Tipo di accesso e contenuto
-(Parte 1)
 
 1. RIS
 
 Registro delle imprese e degli stabilimenti
 
 B
+
 B
 
-4,9
 B
 
 B
@@ -799,26 +835,6 @@ UST
 
 Utente
 
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-4,9
-
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-4
-
-Scambio
-con altri
-sistemi
-
 A,C
 
 A,C
@@ -835,23 +851,23 @@ A,C
 
 SECO
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-UFM
+A,C,D
 
 A
 
@@ -867,35 +883,10 @@ A
 
 A, D
 
+AFC, AFD, AI, CC, CCC, CCP,
 UFAS
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-UFAM
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-UFE
+CD, CFSL, IVI, RFA, UCEL,
+URCEL, UFAM, UFE, UFM, UFSP
 
 D
 
@@ -911,31 +902,33 @@ D
 
 INSAI
 
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
 UCS
 
-A,C,D A,D
+A,C,D
 
-A,C,D A,D
+A,C,D
 
-A,C,D A,D
-
-A,C,D A,D
-
-A,C,D A,D
-
-A,C,D A,D
-
-A,D
-
-A,C,D A,D
-
-A,C,D A,D
-
-A,C,D A,D
-
-UCEL
-
-AFC
+A,C,D
 
 A,C,D
 
@@ -943,326 +936,62 @@ A,C,D
 
 A,C,D
 
-A,C,D A,D
+A,C,D
 
-A,C,D A,D
+A,C,D
 
-A,C,D A,D
+A,C,D
 
-A,C,D A,D
+BNS
 
-A,C,D A,D
+A
 
-A,C,D A,D
+A
 
-URCEL
+A
 
-A,D
+A
 
-A,D
+A
 
-A,D
+A
 
-A,D
+A
 
-A,D
+A
 
-A,D
+UFU
 
-AFD
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
+A,C,D
+
+A,C,D
+
+UFAE, UCA,
+UCV, UFAG,
 UFV
 
 431.903
 
-X
+B
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Numero RIS
-
-Nome e indirizzo dell’impresa
-
-Numero del Comune
-
-Numero delle persone addette
-secondo il sesso e il grado
-di occupazione
-Genere dell’attività economica
-
-Forma giuridica
-
-Data dell’iscrizione nel RIS
+F
 
 12
 
-Data dell’iscrizione o eventuale
-X
-radiazione dal registro di commercio
-Data alla quale è stata resa nota
-X
-la chiusura di un’impresa o
-di uno stabilimento
-Capitale sociale delle società
-X
-anonime
-
-Contenuto
-RIS
-
-Tipo di accesso e contenuto
-(Parte 1)
-
-Statistica
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-CCP
-
-A,C
-
-A,C
-
-A,C
-
-A,C
-
-CD
-
-A,C
-
-A,C
-
-A,C
-
-A,C
-
-BNS
-
-A,D
-
-A,D
-A,D
-
-A,D
-A,D
-
-A,D
-A,D
-
-A,D
-A,C
-
-A,C
-A,C
-
-A,C
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-UFU
-
-A
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-CCC
-
-4,9
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-CC
-
-A
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-IVI
-
-Utente
-
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-4,9
-
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-1,3,4,5,6,
-7,8,9
-4
-
-Scambio
-con altri
-sistemi
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-RFA
-
-A,D
-
-A, D
-
-A, D
-
-A, D
-
-A, D
-
-A, D
-
-A, D
-
-UFAG
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-UFAE
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-UCA
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-UCV
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-CFSL
-
-431.903
-
-Contenuto
-RIS
-
-13
-
 Connessioni con imprese estere
 Cifra d’affari
 Partecipazioni finanziarie di
@@ -1280,72 +1009,72 @@ Numero di apprendisti
 Settore istituzionale
 Struttura dell’impresa
 
+B
+
+X
+
 F
 
 F
 F
 F
 1,3,4,5,6,
-7,8,9
+7,8,9,10
 
+B
+
+B
+B
+B
+
+B
+B
+B
+
+F
+F
+F
 1,3,4,5,6,
-7,8,9
+7,8,9,10
 8
 
 B
-
-B
-B
-B
-
-B
 B
 B
 
 F
 F
 F
-
-B
-
-B
-
-B
-
-UST
-
-Utente
-
-B
-B
-B
 
 1,3,4,5,6,
-7,8,9
+7,8,9,10
+
+B
+
+X
+
+Utente
+UST
+
+Per le imprese agricole: numero
+delle unità di bestiame grosso,
+dati sullo sfruttamento del suolo,
+la professione e l’età del capo azienda
+Per le imprese forestali pubbliche:
+dati sulla superficie boschiva
+e sulle forniture di legna
+Numero di telefono
 
 Scambio
 con altri
 sistemi
 
-F
-F
-F
-
-Per le imprese agricole: numero
-X
-delle unità di bestiame grosso,
-dati sullo sfruttamento del suolo, la
-professione e l’età del capo azienda
-Per le imprese forestali pubbliche: X
-dati sulla superficie boschiva
-e sulle forniture di legna
-Numero di telefono
-F
+Contenuto
+RIS
 
 Tipo di accesso e contenuto
-(Parte 2)
 
-Registro delle imprese e degli stabilimenti
+Statistica
 
 A,C
 
@@ -1359,45 +1088,27 @@ A,D
 
 SECO
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+A,C,D
+A,C,D
 
-A,D
-
-UFM
-
-A
+A,C,D
 
 A
 
-A,D
+A
 
 A,D
 
+A,D
+
+AFC, AFD, AI, CC, CCC, CCP,
 UFAS
-
-A
-
-A
-
-A,D
-
-A,D
-
-UFAM
-
-A
-
-A
-
-A,D
-
-A,D
-
-UFE
+CD, CFSL, IVI, RFA, UCEL,
+URCEL, UFAM, UFE, UFM, UFSP
 
 D
 
@@ -1409,188 +1120,31 @@ A,D
 
 INSAI
 
-UCS
-
-A,C,D A,D
-
-A,C,D A,D
-
-A,D
-
-A,C,D A,D
-A,C,D A,D
-A,D
-
-A,C,D A,D
-
-UCEL
-
-AFC
-
-A,C,D A,D
-
-A,C,D A,D
-
-A,C,D A,D
 A,C,D
 
-A,C,D A,D
+A,C,D
+A,C,D
+A,C,D
 
-URCEL
+A,C,D
+A,C,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
+UCS
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-AFD
+A,C,D
 
-A,D
+A,C,D
 
-A,D
-
-A,D
-D
-
-A,D
-
-UFV
-
-431.903
-
-Contenuto
-RIS
-
-14
-
-Connessioni con imprese estere
-Cifra d’affari
-Partecipazioni finanziarie di
-maggioranza ad altre imprese
-in percentuale
-Codici per le rilevazioni statistiche
-e dati supplementari necessari alla
-gestione del registro
-
-Indirizzo elettronico
-Coordinate degli edifici
-Appartenenza a zone di
-produzione e di pianificazione
-Numero di apprendisti
-Settore istituzionale
-Struttura dell’impresa
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-CCC
-
-A,D
-
-A,D
-
-A,D
-
-A,D
-
-CCP
-
-A,C
-
-A,C
-
-A,D
-
-A,D
-
-CD
-
-A,C
-
-A,D
-
-A,D
+A,C,D
 
 BNS
-
-A,C
-
-1,3,4,5,6,
-7,8,9
-
-A,D
-
-D
-A, D
-
-A,D
-
-CC
-
-F
-
-A,D
-
-A,D
-D
-
-A,D
-
-IVI
-
-Utente
-
-A,D
-
-1,3,4,5,6,
-7,8,9
-
-1,3,4,5,6,
-7,8,9
-
-Scambio
-con altri
-sistemi
-
-F
-F
-F
-
-F
-F
-F
-
-F
-F
-F
-
-Per le imprese agricole: numero
-X
-delle unità di bestiame grosso,
-dati sullo sfruttamento del suolo, la
-professione e l’età del capo azienda
-Per le imprese forestali pubbliche: X
-dati sulla superficie boschiva
-e sulle forniture di legna
-Numero di telefono
-F
-
-Tipo di accesso e contenuto
-(Parte 2)
-
-Statistica
 
 A
 A
@@ -1602,62 +1156,17 @@ A
 
 UFU
 
-A,D
+A,C,D
 
-A,D
+A,C,D
 
-RFA
+A,C,D
+A,C,D
 
-A,D
+A,C,D
 
-A,D
-
-A,D
-A,D
-
-A,D
-
-UFAG
-
-A,D
-
-A,D
-
-A,D
-
-UFAE
-
-A,D
-
-A,D
-
-D
-A,D
-
-A,D
-
-UCA
-
-A,D
-
-A,D
-
-D
-A,D
-
-A,D
-
-UCV
-
-A,D
-
-A,D
-
-D
-A,D
-
-A,D
-
-CFSL
+UFAE, UCA,
+UCV, UFAG,
+UFV
 
 431.903
