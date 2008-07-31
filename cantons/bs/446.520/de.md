@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.520"
 title: "Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Bachelorstudium"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/14353/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/14355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3440"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ Vom 2. Dezember 2004
 Vom Universitätsrat genehmigt am 24. Februar 2005
 Die Philosophisch-Historische Fakultät der Universität Basel erlässt
 unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt
-auf § 15 lit. d des Universitätsstatuts1), folgende Ordnung.
+auf § 16 lit. d des Universitätsstatuts vom 12. Dezember 20071), folgende
+Ordnung.2)
 
 i. allgemeines
 Zweck und Geltungsbereich
@@ -39,10 +40,25 @@ Verliehener Grad
 verleiht nach bestandenem Bachelorstudium den Grad eines Bachelor
 of Arts (B A). Dem verliehenen Grad folgen die Bezeichnungen der
 Studienfächer bzw. des Studiengangs.
+
+1)
+2)
+
+SG 440.110.
+Ingress in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008 (wirksam seit
+1. 8. 2008).
+
+1
+1. 10. 2008 80
+
+446.520
+
+Fakultäten
+
 Voraussetzungen für die Zulassung zum Studium
 § 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
 Studium sind in der Studierenden-Ordnung der Universität Basel vom
-18. Mai 2005 geregelt.2)
+18. Mai 2005 geregelt.3)
 2
 Studierende, die an anderen Universitäten oder Hochschulen vom
 Studium in einem Studienfach bzw. einem Studiengang ausgeschlossen
@@ -52,21 +68,6 @@ Studienfachs bzw. Studiengangs an der Philosophisch-Historischen Fakultät der U
 Den Betroffenen wird der Zulassungsentscheid mittels Verfügung
 mitgeteilt. Die Zulassungsverfügung wird aufgrund der allgemeinen
 universitären Zulassungsbestimmungen vom Rektorat erlassen.
-
-1)
-2)
-
-SG 440.110.
-§ 3 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
-1. 10. 2006).
-
-1
-1. 10. 2006 74
-
-446.520
-
-Fakultäten
-
 Voraussetzungen für das Studium
 § 4. Zusätzlich zum Nachweis ausreichender Deutschkenntnisse gemäss der Studierenden-Ordnung können die jeweiligen Studienordnungen Sprach- oder Grundkenntnisse auf Maturitätsniveau voraussetzen.
 2
@@ -79,6 +80,17 @@ bzw. Studiengang zugelassen zu werden.
 4
 Eine allfällige Nichtzulassung zum Weiterstudium wird von der Fakultät verfügt.
 
+3)
+
+2
+
+§ 3 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
+1. 10. 2006).
+
+Philosophisch-Historische Fakultät: BachelorO
+
+446.520
+
 ii. studienangebot
 Studienmodell
 § 5. Das Bachelorstudium an der Philosophisch-Historischen Fakultät gliedert sich entweder in zwei Studienfächer und einen komplementären Bereich oder besteht aus einem Studiengang und einem komplementären Bereich.
@@ -90,15 +102,8 @@ Der komplementäre Bereich besteht aus Lehrveranstaltungen und
 Modulen, welche aus dem Lehrangebot aller Fakultäten frei wählbar
 sind und den Studierenden die Möglichkeit anbieten, sich fachübergreifendes Wissen anzueignen, spezifische, insbesondere methodische
 Kompetenzen zu erwerben und das eigene fachliche Studium zu vertiefen.
-
-2
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 Studienfächer und Studiengänge
-§ 6. Die Fakultät bietet folgende Studienfächer an:3)
+§ 6. Die Fakultät bietet folgende Studienfächer an:4)
 a) Altertumswissenschaft – Ancient World
 b) Deutsche Philologie – German Language and Literature
 c) Englisch – English
@@ -120,45 +125,42 @@ q) Soziologie – Sociology
 r) Geschlechterforschung – Gender Studies
 s) Osteuropäische Kulturen – Eastern European Cultures
 t) Gesellschaftswissenschaften – Social Sciences
+u) Religionswissenschaft – Study of Religion
 2
 Die Fakultät bietet folgende Studiengänge an:
 a) Altertumswissenschaften – Ancient Civilizations
 b) Osteuropa-Studien – Eastern European Studies
-Ausserfakultäre Studienfächer an der Universität Basel
-§ 7. Im Bachelorstudium mit zwei Studienfächern kann eines der beiden Studienfächer durch ein ausserfakultäres Studienfach ersetzt werden. Für ausserfakultäre Studienfächer erlässt die Fakultät gemeinsam
-mit der anbietenden Fakultät jeweils eine Studienordnung. Diese regelt
-über den modularen Aufbau des Studiums hinaus die Leistungsüberprüfung, die Anrechnungsmodalitäten sowie die Zuständigkeiten.
-2
-Ausserfakultäre Studienfächer sind:4)
-a) Geographie
-b) Wirtschaftswissenschaft
-c) Rechtswissenschaft
-d) Theologie
-e) Informatik
-f) Religionswissenschaft
-g) Mathematik
-h) Physik
-i) Biologie
-j) Chemie
-3)
 
 4)
 
-§ 6 Abs. 1 lit. b in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
-§ 7 Abs. 2 lit. g–j beigefügt durch Fakultätsbeschluss vom 16. 2. 2006 (wirksam
-seit 1. 10. 2006).
+§ 6: Abs. 1 lit. b in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006); Abs. 1 lit. u beigefügt durch Fakultätsbeschluss vom 24. 4.
+2008 (wirksam seit 1. 8. 2008).
 
 3
-1. 10. 2006 74
+1. 10. 2008 80
 
 446.520
 
 Fakultäten
 
+Ausserfakultäre Studienfächer an der Universität Basel
+§ 7. Im Bachelorstudium mit zwei Studienfächern kann eines der beiden Studienfächer durch ein ausserfakultäres Studienfach ersetzt werden. Für ausserfakultäre Studienfächer erlässt die Fakultät gemeinsam
+mit der anbietenden Fakultät jeweils eine Studienordnung. Diese regelt
+über den modularen Aufbau des Studiums hinaus die Leistungsüberprüfung, die Anrechnungsmodalitäten sowie die Zuständigkeiten.
+2
+Ausserfakultäre Studienfächer sind:5)
+a) Geographie
+b) Wirtschaftswissenschaft
+c) Rechtswissenschaft
+d) Theologie
+e) Informatik
+f)
+g) Mathematik
+h) Physik
+i) Biologie
+j) Chemie
 3
-
 Das Studienfach Geographie kann mit einem zweiten ausserfakultären Studienfach kombiniert werden.
-
 Studienfächer an anderen Universitäten
 § 8. Im Rahmen eines Bachelorstudiums an der Philosophisch-Historischen Fakultät der Universität Basel kann ein Studienfach, das an der
 Universität Basel nicht angeboten wird, auf Gesuch an einer anderen
@@ -170,7 +172,22 @@ die zu erwerbenden Kreditpunkte, die damit verbundenen Leistungsüberprüfungen 
 3
 Die Bewilligung erfolgt durch die Fakultät unter Vorbehalt der Zustimmung der anderen Universität.
 Studienbeginn
-§ 9.5) Der Studienbeginn ist nur im Wintersemester möglich. Die Studienordnungen können davon abweichende Regelungen festhalten.
+§ 9.6) Der Studienbeginn ist nur im Wintersemester möglich. Die Studienordnungen können davon abweichende Regelungen festhalten.
+
+5)
+
+§ 7: Abs. 2 lit. g–j beigefügt durch Fakultätsbeschluss vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006); Abs. 2 lit. f aufgehoben durch Fakultätsbeschluss vom 24. 4.
+2008 (wirksam seit 1. 8. 2008).
+6)
+§ 9 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10.
+2006).
+
+4
+
+Philosophisch-Historische Fakultät: BachelorO
+
+446.520
 
 iii. studium
 Umfang und Aufbau
@@ -187,18 +204,6 @@ Studiengänge definiert.
 Die Berechnung der Kreditpunkte richtet sich nach dem European
 Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
 (KP) entspricht einem Lernaufwand von 30 Stunden.
-
-5)
-
-4
-
-§ 9 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10.
-2006).
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 Gliederung
 § 11. Das Bachelorstudium mit Studienfächern gliedert sich in:
 a) zwei Studienfächer im Umfang von 75 KP und
@@ -212,7 +217,7 @@ Sofern ein Studienfach eine Schwerpunktbildung vorsieht, umfasst
 ein Schwerpunkt zwischen einem und zwei Drittel des Umfangs des
 Studienfachs.
 4
-Die Zuordnung von Kreditpunkten richtet sich nach folgendem Muster:6)
+Die Zuordnung von Kreditpunkten richtet sich nach folgendem Muster:7)
 a) Vorlesung: 1–2 KP
 b) Vorlesung mit Übung/Kolloquium: 3–4 KP
 c) Proseminar und Seminar: 3 KP
@@ -231,7 +236,21 @@ Die fakultäre Prüfungskommission genehmigt jedes Semester die
 Anzahl der im fakultären Lehrangebot erwerbbaren Kreditpunkte.
 6
 Die Lehrveranstaltungen mit Angabe der damit erwerbbaren Kreditpunkte werden im Vorlesungsverzeichnis bekannt gegeben.
+7)
+
+§ 11: Abs. 4 lit. a, b, g, h und i in der Fassung des Fakultätsbeschlusses vom 16. 2.
+2006 (wirksam seit 1. 10. 2006); Abs. 4 lit. j, k und l beigefügt durch denselben
+Beschluss.
+
+5
+1. 10. 2008 80
+
+446.520
+
+Fakultäten
+
 7
+
 Die Zuordnung von Kreditpunkten bei studentischen Leistungen
 wie insbesondere
 a) begleitetes Selbststudium,
@@ -242,20 +261,6 @@ erfolgt auf Grundlage eines von der jeweiligen Unterrichtskommission
 genehmigten Learning Contracts zwischen Studierenden und Dozierenden.
 8
 Für tutorielle Tätigkeit sowie Tätigkeit in der studentischen Selbstverwaltung kann die Prüfungskommission bis zu insgesamt 6 KP anrechnen.
-
-6)
-
-§ 11: Abs. 4 lit. a, b, g, h und i in der Fassung des Fakultätsbeschlusses vom 16. 2.
-2006 (wirksam seit 1. 10. 2006); Abs. 4 lit. j, k und l beigefügt durch denselben
-Beschluss.
-
-5
-1. 10. 2006 74
-
-446.520
-
-Fakultäten
-
 Bestehen des Bachelorstudiums
 § 12. Das Bachelorstudium ist bestanden, wenn:
 a) in zwei Studienfächern je 75 KP gemäss den Vorgaben der jeweiligen Studienordnungen erworben sind, wobei in jedem Studienfach mindestens eine benotete Seminararbeit im Umfang von 5 KP
@@ -267,9 +272,15 @@ Seminararbeiten im Umfang von je 5 KP geschrieben und zwei Bachelorprüfungen im
 sowie
 c) 30 KP im komplementären Bereich erworben sind.
 
+6
+
+Philosophisch-Historische Fakultät: BachelorO
+
+446.520
+
 iv. leistungsüberprüfungen
 Erwerb von Kreditpunkten
-§ 13.7) Kreditpunkte werden durch als genügend bewertete studentische Leistungen erworben, wobei für die gleiche Studienleistung nur
+§ 13.8) Kreditpunkte werden durch als genügend bewertete studentische Leistungen erworben, wobei für die gleiche Studienleistung nur
 einmal Kreditpunkte vergeben werden. Kreditpunkte werden vergeben für:
 a) Modulprüfungen
 b) mündliche und schriftliche Leistungsnachweise in einzelnen Lehrveranstaltungen
@@ -285,17 +296,6 @@ Erwerb von Kreditpunkten ist im Anhang aufgeführt.
 Die Wegleitungen zu den Studienordnungen regeln, welche Arten
 der Leistungsüberprüfung in den jeweiligen Lehrveranstaltungen und
 Modulen zur Anwendung kommen.
-
-7)
-
-6
-
-§ 13 Abs. 2 und 3 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 Leistungsbewertung
 § 14. Studentische Leistungen werden durch die Dozierenden nach
 dem Prinzip «bestanden» / «nicht bestanden» (pass/fail) oder mit einer
@@ -314,8 +314,20 @@ Zur Festlegung der Noten ist folgender Notenschlüssel zu verwenden:
 4,5 befriedigend
 4 genügend
 3,5–1 ungenügend
+
+8)
+
+§ 13 Abs. 2 und 3 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
+
+7
+1. 10. 2008 80
+
+446.520
+
+Fakultäten
+
 Modulprüfungen
-§ 15.8) Modulprüfungen überprüfen Module als Ganzes.
+§ 15.9) Modulprüfungen überprüfen Module als Ganzes.
 Modulprüfungen finden halbjährlich oder jährlich statt und erfordern eine Anmeldung.
 3
 Die Aufsicht über die Modulprüfungen obliegt der fachverantwortlichen Unterrichtskommission.
@@ -342,21 +354,9 @@ Ausschluss vom Bachelorstudium im jeweiligen Studienfach bzw. Studiengang.
 Der Ausschluss wird durch die Fakultät verfügt.
 2
 
-8)
-
-§ 15: Abs. 7 eingefügt durch Fakultätsbeschluss vom 16. 2. 2006 (wirksam seit
-1. 10. 2006); dadurch wurden die bisherigen Abs. 7 und 8 zu Abs. 8 und 9.
-
-7
-1. 10. 2006 74
-
-446.520
-
-Fakultäten
-
 Mündliche und schriftliche Leistungsnachweise in einzelnen
 Lehrveranstaltungen
-§ 16.9) Leistungsüberprüfungen in Lehrveranstaltungen wie Vorlesungen oder Kursen erfolgen durch mündliche oder schriftliche Leistungsnachweise, sofern sie nicht im Rahmen einer Modulprüfung
+§ 16.10) Leistungsüberprüfungen in Lehrveranstaltungen wie Vorlesungen oder Kursen erfolgen durch mündliche oder schriftliche Leistungsnachweise, sofern sie nicht im Rahmen einer Modulprüfung
 durchgeführt werden.
 2
 Mündliche bzw. schriftliche Leistungsnachweise finden semesterweise statt; die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
@@ -365,14 +365,35 @@ Mündliche Leistungsnachweise werden von den für die Lehrveranstaltung zuständ
 4
 Schriftliche Leistungsnachweise werden von den für die Lehrveranstaltung zuständigen Dozierenden durchgeführt. Sie dauern zwischen
 45 und 90 Minuten.
+9)
+
+10)
+
+8
+
+§ 15: Abs. 7 eingefügt durch Fakultätsbeschluss vom 16. 2. 2006 (wirksam seit
+1. 10. 2006); dadurch wurden die bisherigen Abs. 7 und 8 zu Abs. 8 und 9.
+§ 16: Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006); Abs. 6 beigefügt durch denselben Beschluss; Abs. 7 beigefügt
+durch Fakultätsbeschluss vom 24. 4. 2008 (wirksam seit 1. 8. 2008).
+
+Philosophisch-Historische Fakultät: BachelorO
+
+446.520
+
 5
+
 Nicht bestandene Leistungsüberprüfungen können einmal innerhalb
 eines halben Jahres wiederholt werden.
 6
 Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden nach dem Prinzip «bestanden»/«nicht bestanden»
 (pass/fail) oder mit Note.
+7
+Prüfungsmodalitäten von Sprachprüfungen, deren Dauer, Umfang,
+Inhalt und Durchführung sich an den Standards für den Erwerb international anerkannter Sprachfertigkeitszertifikate orientieren, sind in
+der jeweiligen anwendbaren Wegleitung festgelegt.
 Referate, Essays, Übungsaufgaben und aktive Beteiligung
-§ 17.10) Leistungsüberprüfungen in interaktiven Lehrveranstaltungen
+§ 17.11) Leistungsüberprüfungen in interaktiven Lehrveranstaltungen
 wie Proseminaren, Seminaren, Übungen, Kolloquien, Arbeitsgemeinschaften, Kursen, geleiteten Praktika, Exkursionen, Tutoraten, Mitarbeit an Forschungsprojekten oder begleitetem Selbststudium erfolgen
 durch aktive Beteiligung, insbesondere in Form von Referaten, Essays
 oder Übungsaufgaben, sofern sie nicht im Rahmen einer Modulprüfung durchgeführt werden.
@@ -385,22 +406,6 @@ werden.
 4
 Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden nach dem Prinzip «bestanden»/«nicht bestanden»
 (pass/fail).
-
-9)
-
-10)
-
-8
-
-§ 16: Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
-seit 1. 10. 2006); Abs. 6 beigefügt durch denselben Beschluss.
-§ 17 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
-1. 10. 2006).
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 Proseminar- und Seminararbeiten
 § 18. Interaktive Lehrveranstaltungen wie Proseminare, Seminare,
 Übungen, Kolloquien, Exkursionen und begleitetes Selbststudium
@@ -415,9 +420,22 @@ eine Überarbeitung.
 3
 Eine nicht angenommene schriftliche Arbeit kann einmal mit einem
 neuen Thema neu verfasst werden.
+
+11)
+
+§ 17 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
+1. 10. 2006).
+
+9
+1. 10. 2008 80
+
+446.520
+
+Fakultäten
+
 Praktikumsberichte
 § 19. Die Leistungsüberprüfung von individuellen Praktika erfolgt
-durch Praktikumsberichte.11)
+durch Praktikumsberichte.12)
 2
 Praktika dauern mehrere Wochen bis zu sechs Monaten und finden
 in staatlichen oder privaten Institutionen statt. Nach Rücksprache mit
@@ -433,35 +451,42 @@ Tutorielle Tätigkeit und Tätigkeit in der studentischen Selbstverwaltung
 2
 Der Entscheid über die Anrechnung erfolgt durch die fakultäre Prüfungskommission.
 Bachelorprüfungen
-§ 21. In jedem der beiden Studienfächer findet eine schriftliche Bachelorprüfung bzw. im Studiengang zwei schriftliche Bachelorprüfungen statt.
+§ 21.13) In jedem der beiden Studienfächer gemäss § 6 Abs. 1 findet
+eine schriftliche Bachelorprüfung bzw. im Studiengang gemäss § 6 Abs.
+2 finden zwei schriftliche Bachelorprüfungen statt.
 2
 Die Bachelorprüfungen dauern in jedem Studienfach vier, in einem
 Studiengang zweimal vier Stunden und finden im Rahmen derselben
-Prüfungssession statt.
-
-11)
-
-§ 19 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
-seit 1. 10. 2006).
-
-9
-1. 10. 2006 74
-
-446.520
-
-Fakultäten
-
+Prüfungssession statt. Ausgenommen sind Studienfächer, bei denen ein
+abgeschlossenes, von der Fakultät vorgängig anerkanntes Studium
+übernommen wurde. Über weitere, besonders begründete Ausnahmen
+entscheidet auf Antrag die Prüfungskommission. Für Bachelorprüfungen in ausserfakultären Studienfächern gelten die Regeln in den entsprechenden Studienordnungen.
 3
-
 Studierende müssen sich für die Bachelorprüfungen anmelden. Die
 Fakultät regelt die Anmeldung zu den Bachelorprüfungen, Prüfungsabläufe und Termine in einem Reglement.
 4
-Zu den Bachelorprüfungen wird zugelassen, wer im Semester der
+Zu den Bachelorprüfungen wird zugelassen, wer zum Zeitpunkt der
 Anmeldung mindestens 60 KP in jedem Studienfach bzw. 120 KP im
-Studiengang erworben und die für die Gesamtnote zählenden, bewerteten Seminararbeiten nachweisen kann.12)
+Studiengang erworben und die für die Gesamtnote zählenden, bewerteten Seminararbeiten nachweisen kann.
 5
 Als Prüfende fungieren die Dozierenden des betreffenden Studienfachs bzw. Studiengangs, die über eine Habilitation oder eine vergleichbare Qualifikation verfügen. Über Ausnahmen entscheidet die Prüfungskommission.
+
+12)
+
+§ 19 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006).
+13)
+§ 21 Abs. 1, 2 und 4 in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008
+(wirksam seit 1. 8. 2008).
+
+10
+
+Philosophisch-Historische Fakultät: BachelorO
+
+446.520
+
 6
+
 Prüfungsinhalte und Anzahl der zur Auswahl stehenden Themen
 sind in den Studienordnungen der Studienfächer bzw. Studiengänge geregelt.
 7
@@ -476,7 +501,7 @@ a) die Noten der in den jeweiligen Studienordnungen vorgeschriebenen Seminararbe
 b) die Noten der Bachelorprüfungen in jedem der beiden Studienfächer (je 25%).
 2
 Beim Bachelorstudium eines Studiengangs wird die Abschlussnote
-folgendermassen ermittelt:13)
+folgendermassen ermittelt:14)
 a) der Durchschnitt der Noten der in der jeweiligen Studienordnung
 vorgeschriebenen Seminararbeiten (50%),
 b) die Noten der beiden Bachelorprüfungen (je 25%).
@@ -487,21 +512,6 @@ insigni cum laude (5,5)
 magna cum laude (5)
 cum laude (4,5)
 rite (4)
-
-12)
-
-13)
-
-10
-
-§ 21 Abs. 4 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
-seit 1. 10. 2006).
-§ 22 Abs. 2 lit. a in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 Bachelorurkunde und -zeugnis
 § 24. Wer das Bachelorstudium gemäss § 12 bestanden hat, erhält
 eine von der Dekanin bzw. dem Dekan unterzeichnete Urkunde, aus
@@ -511,7 +521,20 @@ Siegel der Fakultät versehen. Damit wird der Grad eines Bachelor of
 Arts (B A) verliehen.
 2
 Die erbrachten Studienleistungen werden in einem Zeugnis aufgeführt, in welchem die besuchten Lehrveranstaltungen, die dafür erworbenen Kreditpunkte und Noten sowie die anerkannten Seminararbeiten detailliert ausgewiesen sind.
+
+14)
+
+§ 22 Abs. 2 lit. a in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
+
+11
+1. 10. 2008 80
+
+446.520
+
+Fakultäten
+
 3
+
 Werden im komplementären Bereich im Verlauf des Bachelor- und/
 oder Masterstudiums thematisch zusammenhängende Studienleistungen im Umfang von mindestens 24 KP erworben, können diese auf Antrag an die Prüfungskommission in einem separaten Zertifikat speziell
 ausgewiesen werden. Die Liste der zertifizierbaren Studienangebote
@@ -535,21 +558,21 @@ Bei Verhinderung aus gesundheitlichen Gründen ist dem Prüfungssekretariat ein 
 legt möglichst bald einen Termin für die Nachprüfung fest.
 3
 Bleibt eine Studentin bzw. ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einer Prüfung fern, so gilt die Prüfung als
-«nicht bestanden» (fail) bzw. wird mit der Note 1,0 bewertet.14)
-14)
+«nicht bestanden» (fail) bzw. wird mit der Note 1,0 bewertet.15)
+
+15)
+
+12
 
 § 27 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
 seit 1. 10. 2006).
 
-11
-1. 10. 2006 74
+Philosophisch-Historische Fakultät: BachelorO
 
 446.520
 
-Fakultäten
-
 Unlauteres Prüfungsverhalten
-§ 28.15) Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, bei schriftlichen Arbeiten insbesondere durch die unbefugte
+§ 28.16) Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, bei schriftlichen Arbeiten insbesondere durch die unbefugte
 Verwertung unter Anmassung der Autorenschaft, gilt die betreffende
 Prüfung als «nicht bestanden» (fail) bzw. wird mit der Note 1,0 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium im
 jeweiligen Studienfach bzw. Studiengang beschliessen. Der Ausschluss
@@ -571,6 +594,18 @@ Prüfungskommission anerkannt werden.
 Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die
 Anrechnungsverfügung ergeht von der Fakultät.
 
+16)
+
+§ 28 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
+1. 10. 2006).
+
+13
+1. 10. 2008 80
+
+446.520
+
+Fakultäten
+
 v. zuständigkeit
 Zuständige Unterrichtskommissionen für die Studienfächer
 und Studiengänge
@@ -579,20 +614,7 @@ zwei bzw. vier Inhaberinnen und Inhaber von Professuren, eine Vertretung der Leh
 eine Vertretung der Assistierenden sowie eine Vertretung der Studierenden. Bei Unterrichtskommissionen mit fünf Mitgliedern können die
 Vertreterinnen bzw. Vertreter der Gruppierung I, soweit sie sich einig
 sind, nicht überstimmt werden.
-
-15)
-
-12
-
-§ 28 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
-1. 10. 2006).
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 2
-
 Die Unterrichtskommissionen sind für die Konzeption und Durchführung des jeweiligen Studienfachs bzw. Studiengangs verantwortlich.
 Insbesondere beantragen sie der fakultären Prüfungskommission semesterweise das Lehrangebot des Studienfachs bzw. Studiengangs und
 beschliessen die Modalitäten der Leistungsüberprüfungen. Sie beantragen der Prüfungskommission die Anrechnung von vergleichbaren
@@ -617,21 +639,22 @@ Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission dele
 Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen.
 Fakultät
 § 32. In allen übrigen Fragen, für die diese Ordnung keine Bestimmungen enthält, entscheidet die Fakultätsversammlung.
-Härtefälle
-§ 33. In Härtefällen kann die Dekanin bzw. der Dekan begründete
-Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren.
 
-13
-1. 10. 2006 74
+14
+
+Philosophisch-Historische Fakultät: BachelorO
 
 446.520
 
-Fakultäten
+Härtefälle
+§ 33.17) In Härtefällen kann die Studiendekanin bzw. der Studiendekan begründete Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren.
 
 vi. rechtsmittel
 Verfügungen und Rekurse
-§ 34. Verfügungen gemäss dieser Ordnung bzw. der jeweiligen Studienordnung sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen, mitzuteilen. Sie
-können gemäss § 27 des Universitätsgesetzes bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
+§ 34.18) Verfügungen gemäss dieser Ordnung bzw. der jeweiligen Studienordnung sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie
+können gemäss dem Vertrag zwischen den Kantonen Basel-Landschaft
+und Basel-Stadt über die gemeinsame Trägerschaft der Universität
+Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
 vii. übergangs- und schlussbestimmungen
 Übergangsbestimmungen
@@ -639,8 +662,9 @@ vii. übergangs- und schlussbestimmungen
 Philosophisch-Historischen Fakultät der Universität Basel im Wintersemester 2005/06 und später beginnen.
 2
 Studierende, die ihr Studium gemäss der Ordnung der PhilosophischHistorischen Fakultät für das Lizentiatsexamen vom 9. Februar 1995
-begonnen haben, können dieses nach Erlass dieser Ordnung bis
-30. September 2012 gemäss den Bestimmungen der alten Ordnung abschliessen.
+begonnen haben, können dieses nach Erlass dieser Ordnung bis Ende
+Frühjahrsemester 2012 gemäss den Bestimmungen der alten Ordnung
+abschliessen.19)
 3
 Studierende, die gemäss der Ordnung der Philosophisch-Historischen Fakultät für das Lizentiatsexamen vom 9. Februar 1995 studieren, können bis 30. November 2005 beim Dekanat die Äquivalenzüberprüfung und Anrechnung ihrer bisherigen Studienleistungen gemäss
 Abs. 4 im Hinblick auf die Weiterführung ihres Studiums in zwei Studienfächern bzw. in einem Studiengang gemäss dieser Ordnung und
@@ -651,19 +675,30 @@ jeweiligen Studiengang berechtigen. Die Anrechnungsverfügung ergeht bis 15. Feb
 Studierenden-Ordnung auf das Sommersemester 2006 beantragt werden. Der Studiengangwechsel wird vom Rektorat verfügt und kann
 nicht rückgängig gemacht werden. In Härtefällen kann die Dekanin
 bzw. der Dekan begründete Ausnahmen von diesen Fristen gewähren.
+17)
+
+§§ 33 und 34 in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008 (wirksam
+seit 1. 8. 2008).
+§ 34: Siehe Fussnote 17.
+19)
+§ 35 Abs, 2 in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008 (wirksam
+seit 1. 8. 2008).
+18)
+
+15
+1. 10. 2008 80
+
+446.520
+
+Fakultäten
+
 4
+
 Bisher erbrachte Studienleistungen können an das Bachelorstudium
 angerechnet werden. Nicht nach ECTS erbrachte Studienleistungen
 werden auf ihre Äquivalenz überprüft. Über die Anerkennung und
 Anrechnung entscheidet die Prüfungskommission; bei der Anrechnung an ein Studienfach bzw. einen Studiengang entscheidet sie auf
 Antrag der Unterrichtskommission. Die Anrechnung an ausserfakultäre Studienfächer erfolgt nach Massgabe der jeweiligen Studienordnung.
-
-14
-
-446.520
-
-Philosophisch-Historische Fakultät: BachelorO
-
 Inkrafttreten
 § 36. Diese Ordnung ist im Kantonsblatt zu publizieren. Sie wird am
 1. Oktober 2005 wirksam.
@@ -671,6 +706,13 @@ Inkrafttreten
 Sie ersetzt die Ordnung der Philosophisch-Historischen Fakultät für
 das Lizentiatsexamen (lic. phil.) vom 9. Februar 1995. Die Ordnung der
 Philosophisch-Historischen Fakultät der Universität Basel über die Ergänzungsprüfung in Latein vom 3. November 1989 wird auf den gleichen Zeitpunkt aufgehoben.
+
+16
+
+446.520
+
+Philosophisch-Historische Fakultät: BachelorO
+
 Anhang:
 Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu
 den Lehrveranstaltungsformen und den damit verbundenen Erwerb
@@ -794,5 +836,5 @@ Bachelorprüfung
 x
 x
 
-15
-1. 10. 2006 74
+17
+1. 10. 2008 80
