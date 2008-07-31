@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordonnance du 7 décembre 1998 sur les mesures en faveur du marché des fruits et des légumes (Ordonnance sur les fruits et les légumes)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ et des légumes
 916.131.11
 
 (Ordonnance sur les fruits et les légumes)1
-du 7 décembre 1998 (Etat le 1er janvier 2008)
+du 7 décembre 1998 (Etat le 1er août 2008)
 
 Le Conseil fédéral suisse,
-vu les art. 10, 177, al. 1, et 185, al. 3, de la loi du 29 avril 1998 sur l’agriculture
-(LAgr)2,3
+En vertu des art. 10, 170, al. 3, 177, al. 1, et 185, al. 3, de la loi du 29 avril 1998
+sur l’agriculture2,3
 arrête:
 
 Section 1
@@ -52,8 +52,8 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 2
 RS 910.1
 3
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4909).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3575).
 4
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4909).
@@ -78,32 +78,42 @@ Les contributions sont allouées à condition que les prix à la production fix�
 intéressés soient payés pour les produits concernés.
 
 Section 2
-Contributions pour la mise en valeur des pommes et des poires
+
+Contributions8
+
 Art. 4
 
 Contributions pour le stockage de la réserve du marché
 
-1 La Confédération peut allouer des contributions pour les coûts de stockage et
+1 Des contributions peuvent être versées pour les coûts de stockage et d’intérêt du
 
-d’intérêt du capital engendrés par l’entreposage de la réserve du marché sous forme
-de concentré de jus de pommes et de poires. L’office accorde les contributions par
-voie de décision.
+capital résultant de l’entreposage de la réserve du marché liée à l’exploitation, sous
+forme de concentré de jus de pommes et de poires. Les contributions sont versées
+sur la base d’un calcul neutre, établi selon les principes de l’économie d’entreprise,
+du prix de revient du concentré de jus de pommes et de poires.9
 2 S’agissant des pommes et des poires à cidre, est considérée comme réserve du mar-
 
 ché liée à l’exploitation une quantité de transformation dépassant l’approvisionnement ordinaire, mais équivalant tout au plus à 50 % de cet approvisionnement.
 3 L’approvisionnement ordinaire d’une cidrerie équivaut à 110 % de l’écoulement
 
 moyen de produits de pommes et de poires des trois dernières années.
-Art. 4a8
+Art. 4a10
 
 Contributions à la fabrication de produits de fruits à pépins
+et de fruits à noyau
 
-1 La Confédération peut verser des contributions à la fabrication de vinaigre de fruits
+1 Des contributions peuvent être versées à la fabrication de produits de fruits à
 
-à pépins, ainsi que de purée de pommes, à raison de 50 % de la différence entre le
-prix étranger à la production de la matière première et le prix suisse. Les contributions sont fixées avant la récolte, sur la base des prix des matières premières.
-2 Elles sont octroyées par l’office par voie de décision.
+pépins et de fruits à noyau à concurrence de 50 % de la différence entre le prix
+étranger à la production de la matière première et le prix suisse.
+2 Des contributions ne peuvent être versées que pour les produits de fruits dont les
 
+matières premières ne sont pas assujetties à l’impôt sur l’alcool et dont le droit de
+douane représente 10 % au plus de leur prix franco frontière suisse, non taxé.
+3 Par prix franco frontière suisse non taxé, on entend le prix moyen, tel qu’il est
+
+pratiqué à l’entrée en Suisse, du produit provenant du pays d’où il a été importé en
+plus grande quantité au cours des quatre années précédentes.
 Art. 5
 
 Contributions pour les produits de pommes et de poires issus
@@ -113,37 +123,33 @@ des excédents
 
 d’intérêt du capital ainsi qu’à l’exportation de concentré de jus de pommes et de poires pour autant que ce concentré soit fabriqué à partir des excédents de pommes et
 de poires à cidre.
-2 Est considérée comme excédent la quantité de transformation qui dépasse l’approvisionnement ordinaire et la réserve du marché.
-
 8
+9
+10
 
 2
 
-Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2005 5267).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3575).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3575).
+Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2005 5267). Nouvelle teneur selon le ch.
+I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008 (RO 2008 3575).
 
 916.131.11
 
 Fruits et légumes
 
+2 Est considérée comme excédent la quantité de transformation qui dépasse l’approvisionnement ordinaire et la réserve du marché.
 3 La Confédération peut allouer des contributions à l’exportation de produits de
 
 pommes et de poires autres que ceux mentionnés à l’al. 1. Ces contributions peuvent
 tout au plus correspondre à celles qui sont allouées pour l’exportation de concentré
-de jus de pommes ou de poires.9
+de jus de pommes ou de poires.11
 4 L’office accorde les contributions par voie de décision.
 
-Art. 6
-
-Calcul des contributions pour les coûts de stockage et d’intérêt
-du capital
-
-1 Les contributions pour les coûts de stockage et d’intérêt du capital du concentré de
-
-jus de pommes et de poires sont définies sur la base d’un calcul neutre, établi sous
-l’angle de l’économie d’entreprise, du prix de revient du concentré de jus de pommes et de poires.
-2 L’office accorde les contributions par voie de décision.
-
-Art. 710
+Art. 612
+Art. 713
 
 Calcul des contributions à l’exportation
 
@@ -181,14 +187,16 @@ age et d’intérêt du capital.
 tions à l’exportation.
 3 Les entreprises de transformation ont droit à des contributions à la fabrication de
 
-produits de fruits à pépins selon l’art. 4a.11
+produits de fruits à pépins selon l’art. 4a.14
 
-9
-10
 11
+12
+13
+14
 
 Phrase introduite par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 2539).
+Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er août 2008 (RO 2008 3575).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 2539).
 Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2005 5267).
@@ -208,7 +216,7 @@ et la transformation de fruits ainsi que sur l’utilisation et l’entretien de
 produits de fruits. Ce principe s’applique également aux maisons de commerce qui
 sollicitent des contributions à l’exportation.
 
-Section 3a12
+Section 3a15
 Contributions pour des mesures coordonnées au sein de groupes
 de producteurs pour les années 2004 à 2011
 Art. 9a
@@ -239,14 +247,14 @@ Contributions à la reconversion
 
 1 Des contributions peuvent être allouées en faveur de la reconversion de cultures de
 
-pommiers, de poiriers, de pruniers et de cerisiers qui comprennent au moins le nombre d’arbres prévus à l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole13.
+pommiers, de poiriers, de pruniers et de cerisiers qui comprennent au moins le nombre d’arbres prévus à l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole16.
 2 Par reconversion, on entend l’arrachage d’une culture de pommiers, de poiriers, de
 
 pruniers ou de cerisiers et la plantation, la même année ou au cours de l’année suivante, sur une surface équivalente, d’une culture de pruniers ou de cerisiers. Des
 contributions sont allouées pour la plantation de cultures:
 
-12
-13
+15
+16
 
 4
 
@@ -310,7 +318,7 @@ pas d’une protection à la frontière.
 
 3 La plantation doit avoir lieu dans un délai maximal de 18 mois à compter du jour
 
-du dépôt de la requête.14
+du dépôt de la requête.17
 4 Aucune contribution n’est versée lorsque la requête d’un groupe de producteurs
 
 porte sur des surfaces reconverties inférieures à 1 ha.
@@ -325,7 +333,7 @@ Reconversion:
 Cultures de cerisiers
 Cultures de pruniers
 
-14
+17
 
 14 000
 14 000
@@ -354,7 +362,7 @@ Cultures d’asperges
 14 000
 22 000
 37 000
-12 000.15
+12 000.18
 
 2 Pour les cultures novatrices au sens de l’art. 9c, al. 2, let d, le montant des contri-
 
@@ -407,16 +415,17 @@ date du timbre postal ou du dépôt de la demande auprès de l’office fait foi
 2 Avant de traiter les requêtes, l’office transmet aux cantons une copie des requêtes
 
 déposées par des exploitants domiciliés sur leur territoire.
-3 L’office décide de l’octroi des contributions et envoie aux cantons concernés une
+3 L’office communique la décision aux cantons.19
 
-copie des décisions.
-
-15
+18
+19
 
 6
 
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4909).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3575).
 
 916.131.11
 
@@ -428,6 +437,21 @@ Versement des contributions
 
 L’office verse les contributions aux ayants droit lorsque la reconversion ou la plantation est réalisée. Les ayants droit doivent fournir à l’office une attestation, établie
 par le canton, de la réalisation de la reconversion ou de la plantation.
+Art. 9h20
+
+Réduction et refus des contributions
+
+1 Les contributions sont réduites ou refusées lorsque le requérant:
+
+a.
+
+donne, intentionnellement ou par négligence, des indications fausses;
+
+b.
+
+entrave le bon déroulement des contrôles.
+
+2 La réduction des contributions est fixée conformément à l’annexe.
 
 Section 4
 
@@ -447,7 +471,7 @@ Relevés statistiques
 
 L’office alloue des contributions pour les relevés statistiques réalisés dans le
 domaine des fruits au sens de l’ordonnance du 30 juin 1993 concernant l’exécution
-des relevés statistiques fédéraux16.
+des relevés statistiques fédéraux21.
 
 Section 5
 
@@ -462,6 +486,9 @@ Participation
 ché et de mise en valeur.
 2 Les organisations associées doivent garantir qu’elles:
 
+20
+21
+
 a.
 
 exécuteront correctement les tâches confiées;
@@ -474,24 +501,23 @@ c.
 
 surveilleront efficacement l’utilisation légale des contributions.
 
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3575).
+RS 431.012.1
+
+7
+
+916.131.11
 Art. 13
+
+Agriculture
 
 Exécution des mesures d’allégement du marché
 et de mise en valeur
 
 A la demande des organisations, l’office décide de l’exécution et de la durée de
 l’intervention en fonction de la situation momentanée du marché et de l’approvisionnement. Il fixe les détails de l’exécution.
-
-16
-
-RS 431.012.1
-
-7
-
-916.131.11
 Art. 14
-
-Agriculture
 
 Participation d’entreprises
 
@@ -513,21 +539,101 @@ Section 6
 
 Dispositions finales
 
-Art. 1617
-Art. 16a18
+Art. 1622
+
+Exécution
+
+L’office est chargé de l’exécution de la présente ordonnance.
+Art. 16a23
 Art. 17
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-17
-18
+22
+23
 
 8
 
-Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004
-(RO 2003 4909).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3575).
 Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4909). Abrogé par le ch. IV 66 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
+
+916.131.11
+
+Fruits et légumes
+
+Annexe24
+(art. 9h, al. 2)
+
+Réduction des contributions
+1
+1.1
+
+Indications fausses fournies intentionnellement
+ou par négligence
+Indications fausses concernant les surfaces
+
+Ecarts
+
+Mesures/Réductions
+
+De 0 à 5 % ou de 25 ares au plus
+
+Contribution à la surface versée pour
+la surface effective
+
+De 5 à 20 %, ou de plus de 25 ares,
+mais de 1 hectare au plus de surface
+excédentaire
+
+Contribution à la culture versée pour la
+surface effective, moins la contribution
+calculée sur la base de la différence entre
+les indications fausses et les données
+correctes concernant la surface.
+
+De plus de 20 % ou de 1 hectare.
+
+Contribution intégralement refusée pour
+la surface concernée
+
+Si un contrôle fait apparaître une surface supérieure à celle qui avait été annoncée
+pour l’octroi des contributions, aucune contribution ne sera versée pour la surface
+excédentaire.
+En cas de déduction, il y a lieu de prendre la surface effective (mesurée) comme
+référence. C’est la différence indiquée pour chaque parcelle utilisée pour une même
+culture – et non pour l’ensemble des parcelles – qui est déterminante pour le calcul
+de la déduction.
+
+1.2
+
+Données fausses
+
+Celui qui donne, intentionnellement ou par négligence, des indications fausses
+(p. ex. fausse déclaration concernant les cultures ou les variétés) est exclu des
+contributions liées à la mesure pendant l’année en cours et l’année suivante.
+
+24
+
+Introduite par le ch. II de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3575).
+
+9
+
+916.131.11
+
+2
+
+Agriculture
+
+Entrave aux contrôles
+
+Réduction des contributions de 10 %, de 200 francs au moins, mais de 1000 francs
+au plus. Un refus des contrôles entraîne la suppression des contributions pour la
+mesure concernée.
+
+10
