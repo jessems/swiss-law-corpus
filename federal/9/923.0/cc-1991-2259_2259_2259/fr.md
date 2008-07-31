@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Loi fédérale du 21 juin 1991 sur la pêche (LFSP)"
 short: "LFSP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080101-fr-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la pêche
 923.0
 
 (LFSP1)
-du 21 juin 1991 (Etat le 1er janvier 2008)
+du 21 juin 1991 (Etat le 1er août 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24sexies et 25 de la constitution2,3
@@ -475,8 +475,8 @@ b.
 en n’observant pas les conditions et les charges liées à une autorisation
 (art. 9, al. 1);
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application l’art. 16 al. 3 de l’O
+du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
@@ -550,7 +550,7 @@ Poursuite pénale
 
 14
 
-RS 313
+RS 313.0
 
 7
 
@@ -771,11 +771,7 @@ art. 131 al. 1]
 
 Loi fédérale
 
-Art. 28
-
-Disposition transitoire
-
-Si la législation cantonale ne peut pas être adaptée d’ici l’entrée en vigueur de la présente loi, le gouvernement cantonal édicte les dispositions nécessaires à titre provisoire.
+Art. 2828
 Art. 29
 
 Référendum et entrée en vigueur
@@ -794,11 +790,14 @@ qui suit un délai de deux ans après l’acceptation de la loi par le peuple.
 3 L’art. 6 entre en vigueur après l’échéance du délai référendaire ou lorsque la loi a
 
 été acceptée par le peuple.
-Date de l’entrée en vigueur28: 1er janvier 1994
+Date de l’entrée en vigueur29: 1er janvier 1994
 Art. 6: 1er octobre 1991
 
 28
+29
 
+Abrogé par le ch. II 51 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 1er oct. 1991 (RO 1991 2268)
 
 11

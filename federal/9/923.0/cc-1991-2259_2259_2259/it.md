@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Legge federale del 21 giugno 1991 sulla pesca (LFSP)"
 short: "LFSP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080101-it-pdf-a.pdf"
+version: "2008-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pesca
 923.0
 
 (LFSP)1
-del 21 giugno 1991 (Stato 1° gennaio 2008)
+del 21 giugno 1991 (Stato 1° agosto 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24sexies e 25 della Costituzione federale2;3
@@ -248,10 +248,6 @@ h.
 
 il prelevamento di acqua;
 
-i.
-
-la reimmissione di acqua;
-
 Abrogato dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
 
@@ -260,6 +256,10 @@ delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
 923.0
 
 Pesca
+
+i.
+
+la reimmissione di acqua;
 
 k.
 
@@ -448,20 +448,10 @@ estranee a una regione del Paese (art. 6 cpv. 4).
 
 2 Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa.
 
-Art. 17
-
-Contravvenzioni
-
-1 È punito con l’arresto o con la multa chiunque:
-
-a.
-
 12
 13
 
 6
-
-disattende le misure di protezione;
 
 RS 836.1
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
@@ -471,6 +461,16 @@ della LF del 13. dic. 2002 (RU 2006 3459).
 923.0
 
 Legge federale
+
+Art. 17
+
+Contravvenzioni
+
+1 È punito con l’arresto o con la multa chiunque:
+
+a.
+
+disattende le misure di protezione;
 
 b.
 
@@ -513,27 +513,20 @@ dogane che pronuncia pure il decreto penale.
 3 Se un atto costituisce contemporaneamente un’infrazione giusta il capoverso 2 e
 
 un’infrazione alla legge federale del 9 marzo 197816 sulla protezione degli animali,
-alla legge federale del 1° ottobre 1925 sulle dogane, alla legge federale dell’8 dicembre 190517 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o
-alla legge federale del 1° luglio 196618 sulle epizoozie, perseguibile dalla medesima
+alla legge federale del 1° ottobre 1925 sulle dogane, alla legge federale dell’8 dicem-
+
 14
 15
 
 16
-17
 
-18
-
-RS 313
+RS 313.0
 [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar.
 2005 sulle dogane (RS 631.0).
 RS 455
-[CS 4 463; RU 1979 1758, 1985 1992 n. I 1, 1991 362 n. II 404. RU 1995 1469 art. 58
-lett. a]. Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari e gli oggetti d’uso
-(RS 817.0).
-RS 916.40
 
 7
 
@@ -541,6 +534,8 @@ RS 916.40
 
 Pesca
 
+bre 190517 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o
+alla legge federale del 1° luglio 196618 sulle epizoozie, perseguibile dalla medesima
 autorità amministrativa della Confederazione, la pena applicabile è quella prevista
 per l’infrazione più grave; tale pena può essere aumentata in modo appropriato.
 
@@ -571,6 +566,32 @@ Cantoni
 spetti alla Confederazione.
 2 Essi emanano le prescrizioni necessarie.
 
+17
+
+18
+19
+20
+
+21
+
+8
+
+[CS 4 463; RU 1979 1758, 1985 1992 n. I 1, 1991 362 n. II 404. RU 1995 1469 art. 58
+lett. a]. Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari e gli oggetti d’uso
+(RS 817.0).
+RS 916.40
+RS 172.010
+Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+FF 1998 2029).
+Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+FF 1998 2029).
+
+923.0
+
+Legge federale
+
 Art. 22a22
 
 Informazione e consulenza
@@ -579,29 +600,6 @@ Informazione e consulenza
 
 autorità e del pubblico sull’importanza e sullo stato delle acque ittiche.
 2 Essi raccomandano misure appropriate di protezione e conservazione.
-
-19
-20
-
-21
-
-22
-
-8
-
-RS 172.010
-Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
-FF 1998 2029).
-Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
-FF 1998 2029).
-Introdotto dal n. 3 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
-
-923.0
-
-Legge federale
 
 Art. 23
 
@@ -653,26 +651,19 @@ le specie e le razze minacciate (art. 5).
 
 2 Le disposizioni la cui durata non supera tre mesi non sottostanno all’approvazione.
 
-Art. 26a23
-Art. 26b24
+22
 
-23
-
-24
-
-Introdotto dal n. 11 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica
-(RS 814.91). Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).
-Originario art. 26a. Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
-Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 3 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+(RU 1997 1155 1176; FF 1993 II 1213).
 
 9
 
 923.0
 
 Pesca
+
+Art. 26a23
+Art. 26b24
 
 Sezione 9: Disposizioni finali
 Art. 27
@@ -688,18 +679,10 @@ Art. 1 cpv. 3
 è modificata come segue:
 Art. 99 lett. d
 ...
-Art. 28
 
-Disposizione transitoria
+23
 
-Se la legislazione cantonale non può essere adeguata fino all’entrata in vigore della
-presente legge, il Governo cantonale emana le disposizioni necessarie a titolo provvisorio.
-Art. 29
-
-Referendum e entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio:
+24
 
 25
 26
@@ -708,16 +691,13 @@ Referendum e entrata in vigore
 
 10
 
-a.
-
-che segue un termine di due anni dopo la scadenza del termine referendario,
-oppure
-
-b.
-
-che segue un termine di due anni dopo l’accettazione della legge in votazione
-popolare.
-
+Introdotto dal n. 11 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica
+(RS 814.91). Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).
+Originario art. 26a. Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
+Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 [RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n. 1]
 [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2,
@@ -734,19 +714,40 @@ all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 
 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
 
+923.0
+
 Legge federale
 
-923.0
+Art. 2828
+Art. 29
+
+Referendum e entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio:
+
+a.
+
+che segue un termine di due anni dopo la scadenza del termine referendario,
+oppure
+
+b.
+
+che segue un termine di due anni dopo l’accettazione della legge in votazione
+popolare.
 
 3 L’articolo 6 entra in vigore dopo la scadenza inutilizzata del termine di referendum
 
 o dopo l’accettazione della legge da parte del popolo.
-Data dell’entrata in vigore: 1° gennaio 199428
-Art. 6: 1° ottobre 199129
+Data dell’entrata in vigore: 1° gennaio 199429
+Art. 6: 1° ottobre 199130
 
 28
 29
+30
 
+Abrogato dal n. II 51 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 DCF del 1° ott. 1991 (RU 1991 2268; FF 1991 II 1232).
 DCF del 1° ott. 1991 (RU 1991 2268; FF 1991 II 1232).
 
