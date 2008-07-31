@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/115187/fr"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -378,10 +378,10 @@ visant à en améliorer la qualité.
 3 L’offre de formation continue doit couvrir les coûts. En sont exclues les formations et les mesures qui
 
 sont encouragées par le canton.
-Art. 30
+Art. 30 [Teneur du 27. 3. 2007]
 Prestataires
 Les activités de formation continue peuvent être proposées par des écoles professionnelles, des écoles
-supérieures ou des tiers.
+supérieures, des écoles moyennes cantonales ou des tiers.
 Art. 31
 Encouragement
 1 Le canton encourage les formations et les mesures qui présentent un intérêt public particulier et qui ne
@@ -570,10 +570,11 @@ professionnelle, des conseils d’école, de la Commission cantonale de maturit�
 participants et participantes.
 4.5 Compétences en matière d’autorisation de dépenses
 Art. 51
-1 Le Conseil-exécutif octroie les moyens nécessaires au financement des offres de prestations.
-2 Il peut déléguer cette compétence en partie ou en totalité au service compétent de la Direction de
+1 Le Conseil-exécutif autorise les dépenses nécessaires au financement des offres de prestations. Les
 
-l’instruction publique.
+compétences de la Direction de l’instruction publique en matière d’autorisation de dépenses sont
+réservées. [Teneur du 27. 3. 2007]
+2 ... [Abrogé le 27. 3. 2007]
 3 Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
 
 4.6 Systèmes d’incitation
@@ -588,6 +589,7 @@ Fréquentation intercantonale d’établissements de formation
 
 fréquentation d’un établissement de formation situé dans un autre canton et prendre à sa charge une
 partie ou la totalité des frais qui en découlent si
+
 a
 
 l’entreprise formatrice est sise dans le canton de Berne ou
@@ -737,8 +739,8 @@ Art. 62
 Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 10 juin 1990 sur l’aide à la formation des adultes (LFA), (RSB 434.1),
-
 2. décret du 27 juin 1991 sur l’aide à la formation des adultes (RSB 434.11),
+
 3. loi du 21 janvier 1998 sur la formation et l’orientation professionnelles (LFOP) (RSB 435.11).
 Art. 63
 Entrée en vigueur
@@ -752,3 +754,6 @@ entrée en vigueur le 1er janvier 2006
 Appendice
 14.6.2005 L
 ROB 05–142, en vigueur dès le 1. 1. 2006
+Modification
+27.3.2007 L
+ROB 08-7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008

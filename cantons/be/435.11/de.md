@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/115187/de"
+version: "2008-08-01"
+source: "https://www.lexfind.ch/tolv/115190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Gesetz
 (BerG)
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 45 der Kantonsverfassung [BSG 101.1], gestützt auf Artikel 66 des
-Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) [SR
-412.10],
+Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG [SR
+412.10]),
 auf Antrag des Regierungsrates,
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -367,10 +367,10 @@ qualitativen Entwicklung der Weiterbildung.
 3 Das Weiterbildungsangebot muss die Kosten decken. Davon ausgenommen sind Angebote und
 
 Massnahmen, die vom Kanton gefördert werden.
-Art. 30
+Art. 30 [Fassung vom 27. 3. 2007]
 Anbieter
-Weiterbildungsangebote können von Berufsfachschulen, höheren Fachschulen oder von Dritten
-angeboten werden.
+Weiterbildungsangebote können von Berufsfachschulen, höheren Fachschulen, kantonalen Mittelschulen
+oder Dritten angeboten werden.
 Art. 31
 Förderung
 1 Der Kanton fördert diejenigen Angebote und Massnahmen, an denen ein besonderes öffentliches
@@ -553,8 +553,10 @@ Der Regierungsrat regelt durch Verordnung die Entschädigung für die Mitglieder
 der Schulräte, der kantonalen Berufsmaturitätskommission und weiterer Beteiligter.
 4.5 Ausgabenbefugnisse
 Art. 51
-1 Der Regierungsrat bewilligt die notwendigen Mittel zur Finanzierung der Leistungsangebote.
-2 Er kann diese Befugnis teilweise oder ganz der Erziehungsdirektion übertragen.
+1 Der Regierungsrat bewilligt die notwendigen Ausgaben zur Finanzierung der Leistungsangebote. Die
+
+Ausgabenbefugnisse der Erziehungsdirektion bleiben vorbehalten. [Fassung vom 27. 3. 2007]
+2 ... [Aufgehoben am 27. 3. 2007]
 3 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 
 4.6 Anreizsysteme
@@ -590,8 +592,8 @@ Interkantonale Schulgeldvereinbarungen
 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über Schulgeldbeiträge
 abzuschliessen.
 6. Rechtspflege
-Art. 55
 
+Art. 55
 Verwaltungsrechtspflege
 1 Gegen Verfügungen, die aufgrund dieses Gesetzes erlassen werden, kann Verwaltungsbeschwerde bei
 
@@ -678,7 +680,6 @@ m die Finanzierung, die Beiträge und die Gebühren.
 3 Er kann seine Regelungsbefugnisse ganz oder teilweise der Erziehungsdirektion übertragen.
 
 7. Vollzug
-
 8. Übergangs- und Schlussbestimmungen
 Art. 60
 Übergangsbestimmungen
@@ -728,3 +729,6 @@ Inkraftsetzung auf den 1. Januar 2006
 Anhang
 14.6.2005 V
 BAG 05–142, in Kraft am 1. 1. 2006
+Änderungen
+27.3.2007 G
+Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
