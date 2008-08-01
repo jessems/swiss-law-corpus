@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.721"
 title: "Verfügung über die Delegation der Zeichnungsberechtigung und von Entscheidungsbefugnissen in der Direktion für Bildung und Kultur"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/114956/de"
+version: "2008-08-02"
+source: "https://www.lexfind.ch/tolv/114958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21103"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ BGS 154.21
 2)
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2008 – 5
 
 153.721
 a) Begründung, Änderung und Auflösung von öffentlichrechtlichen oder
@@ -99,19 +99,20 @@ Die in diesem Paragraphen erwähnten Geschäfte bedürfen der vorgängigen Rück
 Kantonsbeiträge zur Kulturförderung
 Die Leiterin bzw. der Leiter des Amts für Kultur entscheidet erstinstanzlich über Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds
 für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall
-den Betrag von Fr. 2000.– nicht übersteigen (§ 4 Abs. 1 des Gesetzes über
+den Betrag von Fr. 5000.– nicht übersteigen (§ 4 Abs. 1 des Gesetzes über
 die Förderung des kulturellen Lebens vom 25. März 19651), § 9 Abs. 2 des
 Finanzhaushaltgesetzes vom 31. August 20062), § 27bis Abs. 3 des Gesetzes über
-Lotterien und gewerbsmässige Wetten [Lotteriegesetz] vom 6. Juli 19783).
+Lotterien und gewerbsmässige Wetten [Lotteriegesetz] vom 6. Juli 19783).4)
 §4
 Entscheide gemäss Schulgesetz
 1
 Die Leiterin bzw. der Leiter des Amts für gemeindliche Schulen entscheidet über
-a) die Mitfinazierung von Sonderschulbesuchen, sofern im Einzelfall der
-Betrag zwischen Fr. 20 000.– und Fr. 100 000.– liegt (§ 34 Abs. 4 des
-Schulgesetzes vom 27. September 1990 [SchulG]4)
+a) die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung
+der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag
+zwischen Fr. 20000.– und Fr. 100000.– liegt (§ 34 Abs. 4 und § 37
+Abs. 1 des Schulgesetzes vom 27. September 1990 [SchulG] 5) 6);
 b) Gesuche für befristete Lehrbewilligungen (§ 45 Abs. 1 Bst. c SchulG und
-§ 66 Abs. 3 Bst. h SchulG).
+§ 66 Abs. 3 Bst. h SchulG);
 c) die Einsetzung von Kommissionen zur Begutachtung von Spezialfragen
 im Bereich der Schulentwicklung (§ 66 Abs. 4 SchulG);
 d) die Führung von kantonalen Schulentwicklungsprojekten (§ 66 Abs. 3
@@ -119,21 +120,25 @@ Bst. d SchulG);
 e) den Beschluss der Lehrmittel und die dazugehörigen Unterrichtshilfen für
 die obligatorische Schulzeit (§ 66 Abs. 3 Bst. g).
 2
-Der bzw. die Beauftragte für Sonderpädagogik entscheidet über die
-Mitfianzierung von Sonderschulbesuchen, sofern im Einzelfall der Betrag
-Fr. 20 000.– nicht übersteigt (§ 34 Abs. 4 SchulG).
-
+Der bzw. die Beauftragte für Sonderpädagogik entscheidet über
+die Mitfianzierung von Sonderschulbesuchen sowie die Finanzierung der
+heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag
+Fr. 20 000.– nicht übersteigt (§ 34 Abs. 4 und § 37 Abs. 1 SchulG)6).
 BGS 421.1
 BGS 611.1
 3)
 BGS 942.41
 4)
+Fassung gemäss Änderung vom 1. Juni 2008 (GS 29, 795); in Kraft am 1. Juni 2008.
+5)
 BGS 412.11
+6)
+Fassung gemäss Änderung vom 15. Juli 2008 (GS 29, 875); in Kraft am 2. Aug. 2008.
 1)
 2)
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2008 – 5
 
 153.721
 §5
