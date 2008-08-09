@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.150"
 title: "Verordnung über die Ausübung nicht-ärztlicher Medizinalberufe"
 lang: "de"
-version: "2007-03-18"
-source: "https://www.lexfind.ch/tolv/15964/de"
+version: "2008-08-10"
+source: "https://www.lexfind.ch/tolv/15967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3727"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ nach Diplomabschluss.
 SG 310.100.
 
 1
-1. 5. 2007 76
+1. 10. 2008 80
 
 310.150
 
@@ -99,7 +99,8 @@ Bewilligungspflicht
 Eine erteilte Bewilligung gibt keinen Anspruch auf Zulassung zur
 Tätigkeit zu Lasten der sozialen Krankenversicherung.
 Bewilligung eines anderen Kantons
-§ 6. Bei Personen, die im Besitze der Bewilligung eines anderen Kantons zur Berufsausübung eines im Kanton Basel-Stadt bewilligungspflichtigen Berufes sind, wird im Sinne von Art. 4 Abs. 2 des Bundesgesetzes über den Binnenmarkt (Binnenmarktgesetz, BGBM) vom
+§ 6.3) Bei Personen, die im Besitze der Bewilligung eines anderen
+Kantons zur Berufsausübung eines im Kanton Basel-Stadt bewilligungspflichtigen Berufes sind, wird im Sinne von Art. 3 Abs. 4 des Bundesgesetzes über den Binnenmarkt (Binnenmarktgesetz, BGBM) vom
 6. Oktober 1995 in einem einfachen und raschen Verfahren geprüft, ob
 ihnen aufgrund des vorgelegten Fähigkeitsausweises eine Bewilligung
 erteilt werden kann.
@@ -117,25 +118,28 @@ keine Hinweise auf fehlende Vertrauenswürdigkeit vorhanden sein.
 Die berufsspezifischen Bewilligungsvoraussetzungen werden bei den
 einzelnen Berufen (nachstehend Kapitel C) geregelt.
 Bewilligungsgesuch
-§ 8. Das Bewilligungsgesuch ist spätestens zwei Monate vor der Tätigkeitsaufnahme schriftlich beim Gesundheitsamt3) einzureichen. Diesem sind folgende Unterlagen beizulegen:
+§ 8. Das Bewilligungsgesuch ist spätestens zwei Monate vor der Tätigkeitsaufnahme schriftlich beim Gesundheitsamt4) einzureichen. Diesem sind folgende Unterlagen beizulegen:
 a) Diplome oder Ausweise über die absolvierte Ausbildung;
 b) Nachweis bzw. Erfüllung der berufsspezifischen Bewilligungsvoraussetzungen;
 c) Auszug aus dem Schweizerischen Zentralstrafregister;
-d) auf spezielles Verlangen Vorlage eines ärztlichen Zeugnisses über
-den Gesundheitszustand;
+
 2)
 
 §§ 5, 8, 11, 18 und 29: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000.
 3)
+§§ 6 und 22 in der Fassung des RRB vom 5. 8. 2008 (wirksam seit 10. 8. 2008).
+4)
 § 8 Abs. 1: Siehe Fussnote 2.
 
 3
-1. 5. 2007 76
+1. 10. 2008 80
 
 310.150
 
 Medizinalpersonen
 
+d) auf spezielles Verlangen Vorlage eines ärztlichen Zeugnisses über
+den Gesundheitszustand;
 e) Beschrieb der Räumlichkeiten, Einrichtungen und Apparate;
 f) für Ausländerinnen und Ausländer: Niederlassungsbewilligung C;
 ausnahmsweise kann von diesem Erfordernis abgesehen werden,
@@ -145,7 +149,7 @@ selbständigen Tätigkeit vorliegt.
 Bewerberinnen und Bewerber mit ausländischen Diplomen oder Fähigkeitsausweisen haben diese im Original oder in einer beglaubigten
 Abschrift vorzulegen. Falls die Unterlagen nicht in einer schweizerischen Amtssprache abgefasst sind, ist ebenfalls eine beglaubigte Übersetzung beizulegen.
 3
-Das Gesundheitsamt4) prüft die Unterlagen und entscheidet unter
+Das Gesundheitsamt5) prüft die Unterlagen und entscheidet unter
 Berücksichtigung der von der Schweizerischen Sanitätsdirektorenkonferenz erlassenen Verordnung über die Anerkennung von ausländischen Ausbildungsabschlüssen vom 20. November 1997 über die
 Gleichwertigkeit einer ausländischen mit der schweizerischen Ausbildung. Nötigenfalls können auch die entsprechenden Fachverbände und
 die zuständigen Stellen des Bundes im Sinne von Experten zur Beurteilung ausländischer Diplome oder Ausbildungsausweise beigezogen
@@ -167,13 +171,8 @@ Berufen geregelt.
 3
 Bei Verdacht auf Komplikationen oder beim Ausbleiben eines Behandlungserfolges ist im Einverständnis mit der Patientin oder dem Patienten eine ärztliche oder zahnärztliche Fachperson beizuziehen bzw.
 die Patientin oder der Patient an eine solche zu verweisen.
-4
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber bzw. die
-verantwortliche Person hat in der Regel während der Betriebszeiten
-persönlich in der Praxis oder im Betrieb anwesend zu sein. Fachlich verantwortliche Personen dürfen nicht gleichzeitig für mehr als einen Betrieb verantwortlich zeichnen. Stellvertreterinnen oder Stellvertreter
-haben grundsätzlich die gleichen Voraussetzungen wie die Bewilligungsinhaberinnen oder Bewilligungsinhaber zu erfüllen.
 
-4)
+5)
 
 4
 
@@ -183,8 +182,13 @@ Nicht-ärztliche Medizinalberufe: V
 
 310.150
 
-5
+4
 
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber bzw. die
+verantwortliche Person hat in der Regel während der Betriebszeiten
+persönlich in der Praxis oder im Betrieb anwesend zu sein. Fachlich verantwortliche Personen dürfen nicht gleichzeitig für mehr als einen Betrieb verantwortlich zeichnen. Stellvertreterinnen oder Stellvertreter
+haben grundsätzlich die gleichen Voraussetzungen wie die Bewilligungsinhaberinnen oder Bewilligungsinhaber zu erfüllen.
+5
 Alle Berufsausübenden nicht-ärztlicher Medizinalberufe unterstehen der Geheimhaltungspflicht im Sinne von § 321 des Schweizerischen
 Strafgesetzbuches und/oder des Bundesgesetzes über den Datenschutz
 (DSG) vom 19. Juni 1992.
@@ -195,12 +199,12 @@ Dauer, Umfang und Erfolg der Behandlung enthalten. Die Aufzeichnungen sind währ
 elektronische Datenverarbeitung ist zulässig, wobei die Datensicherheit gewährleistet sein muss.
 Berufsankündigung und Werbung
 § 10. Die Ausübung der Berufstätigkeit darf nur öffentlich bekannt
-machen, wer im Besitze einer Bewilligung des Gesundheitsdepartementes5) ist.
+machen, wer im Besitze einer Bewilligung des Gesundheitsdepartementes6) ist.
 2
 Die Ankündigung muss sachlich und darf nicht aufdringlich sein,
 nicht zu Täuschungen Anlass geben und keine Heilanpreisungen enthalten. Die Angabe von Spezialgebieten ist erlaubt.
 Bewilligungsentzug und Erlöschen einer Bewilligung
-§ 11. Das Gesundheitsdepartement6) kann auf Antrag des Gesundheitsamtes (Kantonsarzt) eine erteilte Bewilligung dauernd oder für
+§ 11. Das Gesundheitsdepartement7) kann auf Antrag des Gesundheitsamtes (Kantonsarzt) eine erteilte Bewilligung dauernd oder für
 eine beschränkte Zeit entziehen, wenn
 a) die Voraussetzungen zur Bewilligungserteilung nicht mehr erfüllt
 sind;
@@ -213,16 +217,16 @@ d) eine Verurteilung wegen eines Verbrechens oder Vergehens vorliegt, die eine w
 Vor einem allfälligen Bewilligungsentzug ist die Ergreifung weniger
 weit gehender Massnahmen zu prüfen.
 
-5)
+6)
 
 § 10 Abs. 1: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in
 «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6.
 2005 (wirksam seit 1. 7. 2005).
-6)
-§ 11 Abs. 1: Siehe Fussnote 5.
+7)
+§ 11 Abs. 1: Siehe Fussnote 6.
 
 5
-1. 5. 2007 76
+1. 10. 2008 80
 
 310.150
 
@@ -236,13 +240,13 @@ b) die Berufstätigkeit aufgibt;
 c) über 70 Jahre alt ist; in diesem Fall kann die Bewilligung ausnahmsweise für eine Dauer von jeweils zwei Jahren verlängert werden,
 wenn der Nachweis der physischen und psychischen Gesundheit
 zur Berufsausübung durch ein ärztliches Zeugnis erbracht wird.
-Dem Gesundheitsamt7) ist über den Eintritt des Ereignisses innert
+Dem Gesundheitsamt8) ist über den Eintritt des Ereignisses innert
 14 Tagen Meldung zu erstatten.
 4
 Nimmt eine Person im erwerbsfähigen Alter eine früher ausgeübte
 Tätigkeit wieder auf und sind seit der Berufsaufgabe mehr als fünf
 Jahre verstrichen, ist der Nachweis zu erbringen, dass sie sich während
-dieser Zeit genügend fortgebildet hat. Das Gesundheitsamt8) kann vor
+dieser Zeit genügend fortgebildet hat. Das Gesundheitsamt9) kann vor
 Erteilung einer neuen Bewilligung den Nachweis einer erneuten Berufstätigkeit von mindestens 20% während drei Monaten in der entsprechenden Berufsart verlangen.
 
 C. Besondere Bestimmungen für einzelne Berufe
@@ -261,8 +265,8 @@ sich über eine mindestens vierjährige Berufspraxis nach abgeschlossener Lehre 
 zum Verkauf von Brillen nach ärztlicher Verordnung und von Brillen nach bisheriger Verordnung sowie zum Verkauf von korrigierenden Fertig-Ganzglasbrillen. Die Anpassung und Abgabe von
 Kontaktlinsen und die Verwendung von ophthalmologischen Instrumenten ist nicht gestattet.
 
-7)
 8)
+9)
 
 6
 
@@ -307,7 +311,7 @@ Behandlungen durchführen, zu deren Vornahme sie gemäss den Ausbildungszielen b
 – Zahnsteinentfernung, Reinigung und Politur der Zähne.
 
 7
-1. 5. 2007 76
+1. 10. 2008 80
 
 310.150
 
@@ -366,7 +370,7 @@ Recht, selbständig und ohne ärztliche Verordnung Schwangere vor der
 Geburt zu betreuen, Geburten zu leiten sowie Mutter und Kind während des Wochenbettes zu betreuen. Sie ist nicht an eine Praxisörtlichkeit gebunden.
 2
 Die Hebamme trägt die volle Verantwortung für die von ihr geleiteten Geburten. Sie hat sich gegen Haftpflichtansprüche ausreichend zu
-versichern. Sie hat periodisch zu statistischen Zwecken dem Gesundheitsamt9) Meldung über durchgeführte Hausgeburten zu erstatten.
+versichern. Sie hat periodisch zu statistischen Zwecken dem Gesundheitsamt10) Meldung über durchgeführte Hausgeburten zu erstatten.
 3
 Die freiberuflich tätige Hebamme hat sich jährlich während mindestens dreier Tage fortzubilden.
 4
@@ -381,12 +385,12 @@ dem Zivilstandsamt zu melden ist.
 Die Hebammen und Wochenbettschwestern haben für Einwohnerinnen des Kantons Basel-Stadt unter bestimmten Voraussetzungen Anspruch auf Ausrichtung einer Inkonvenienzentschädigung pro durchgeführte Geburt oder Wochenbettbetreuung. Das Nähere wird vom
 Regierungsrat in einem separaten Beschluss geregelt.
 
-9)
+10)
 
 § 18 Abs. 2: Siehe Fussnote 2.
 
 9
-1. 5. 2007 76
+1. 10. 2008 80
 
 310.150
 
@@ -428,7 +432,7 @@ Nicht-ärztliche Medizinalberufe: V
 Fähigkeitsausweis und Befugnisse
 § 21. Als Fähigkeitsausweis gilt das Diplom in medizinischer Massage nach mindestens zwei Ausbildungsjahren gemäss den vom Schweizerischen Roten Kreuz erlassenen Ausbildungsbestimmungen oder ein
 vom SRK als gleichwertig anerkannter Ausbildungsausweis. Voraussetzung ist, dass die medizinische Masseurin oder der medizinische
-Masseur beim SRK registriert und im Besitze des Anerkennungsausweises ist.10)
+Masseur beim SRK registriert und im Besitze des Anerkennungsausweises ist.11)
 2
 Therapieanwendungen an akuterkrankten, chronischkranken, verletzten oder in Rehabilitation befindlichen Personen dürfen nur auf
 Zuweisung einer praxisberechtigten Ärztin oder eines praxisberechtigten Arztes, einer Spitalärztin oder eines Spitalarztes oder einer oder
@@ -439,19 +443,27 @@ Massnahmen und die Auswahl der geeigneten Techniken und Mittel erfolgen aufgrund
 8. osteopathinnen und osteopathen
 
 Fähigkeitsausweis und Befugnisse
-§ 22. Als Fähigkeitsausweis gilt das an einer Schweizerischen Osteopathieschule oder Universität erworbene Diplom oder ein gleichwertiges ausländisches vom Schweizerischen Register der Osteopathinnen
-und Osteopathen anerkanntes Diplom, soweit es den bundesrechtlichen Vorschriften über die Ausübung der Osteopathie entspricht.
+§ 22.12) Als Fähigkeitsausweis gilt das von der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
+(GDK) gestützt auf das Reglement der GDK für die interkantonale
+Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom
+23. November 2006 ausgestellte interkantonale Diplom für Osteopathinnen und Osteopathen.
 2
+Die GDK anerkennt Ausbildungsabschlüsse für Osteopathinnen
+und Osteopathen gemäss der Interkantonalen Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993, sofern nicht der Bund zuständig ist.
+3
 Die Osteopathinnen und Osteopathen dürfen auf ihrem Fachgebiet
 Patientinnen und Patienten selbständig oder auf ärztliche Überweisung hin behandeln. Sie sind befugt, osteopathische Diagnosen zu stellen.
 
-10)
+11)
 
 § 21 Abs. 1 in der Fassung des RRB vom 13. 11. 2001 (wirksam seit 18. 11.
 2001).
+12)
+§ 22: Siehe Fussnote 3.
 
 11
-1. 5. 2007 76
+1. 10. 2008 80
 
 310.150
 
@@ -519,7 +531,7 @@ Farbeinprobe an der Patientin oder am Patienten direkt vornehmen.
 
 D. Schlussbestimmungen
 Aufsicht, ergänzende Erlasse
-§ 26.11) Die Ausübenden von nicht-ärztlichen Medizinalberufen unterstehen der Aufsicht und Kontrolle der Gesundheitsdienste. Diese
+§ 26.13) Die Ausübenden von nicht-ärztlichen Medizinalberufen unterstehen der Aufsicht und Kontrolle der Gesundheitsdienste. Diese
 können zur Überprüfung einer einwandfreien Berufsausübung jederzeit Inspektionen in den Räumlichkeiten der Bewilligungsinhaberinnen und -inhaber durchführen und von diesen sowie von deren Personal Auskünfte über die Tätigkeit verlangen.
 2
 Die Gesundheitsdienste sind zudem befugt, im Rahmen dieser
@@ -530,22 +542,17 @@ Patienten sind zur Einsicht in das jeweilige Patientendossier nur der
 kantonsärztliche Dienst, die Direktorin oder der Direktor der Öffentlichen Zahnkliniken und/oder das Institut für Rechtsmedizin befugt.
 Falls notwendig können die Organe der Polizei um Rechtshilfe angegangen werden.
 3
-Das
-Gesundheitsdepartement12)
-erlässt
-die
-notwendigen
-Ausführungsbestimmungen.
-11)
+Das Gesundheitsdepartement14) erlässt die notwendigen Ausführungsbestimmungen.
+13)
 
 § 26: Abs. 1 und 3 in der Fassung des RRB vom 4. 5. 2004 (wirksam seit 9. 5.
 2004); Abs. 2 in der Fassung des RRB vom 13. 3. 2007 (wirksam seit 18. 3.
 2007).
-12)
-§ 26 Abs. 3: Siehe Fussnote 5.
+14)
+§ 26 Abs. 3: Siehe Fussnote 6.
 
 13
-1. 5. 2007 76
+1. 10. 2008 80
 
 310.150
 
@@ -562,11 +569,30 @@ Strafbestimmung
 § 29. Bisher erteilte Bewilligungen zur Ausübung von Berufen gemäss § 3 lit. a, e–g und i–l dieser Verordnung behalten ihre Gültigkeit.
 2
 Inhaberinnen und Inhaber provisorisch erteilter Bewilligungen gemäss § 3 lit. c und d hievor haben innert einer Frist von drei Monaten
-nach Wirksamwerden dieser Verordnung beim Gesundheitsamt13) Antrag auf Erteilung einer definitiven Bewilligung zu stellen. Nach Ablauf
+nach Wirksamwerden dieser Verordnung beim Gesundheitsamt15) Antrag auf Erteilung einer definitiven Bewilligung zu stellen. Nach Ablauf
 dieser Frist nicht erneuerte Bewilligungen werden ungültig.
 3
 Für Bewilligungen gemäss Abs. 2 sind die ordentlichen Gebühren zu
 entrichten.
+§ 29a.16) Inhaberinnen und Inhaber bisher erteilter Bewilligungen zur
+selbstständigen Tätigkeit als Osteopathin bzw. Osteopath müssen den
+Titel «Osteopathin SVO-FSO» bzw. «Osteopath SVO-FSO» verwenden, wenn sie Mitglieder des Schweizer Verbandes der Osteopathen
+sind. Sind Inhaberinnen und Inhaber bisher erteilter Bewilligungen
+nicht Mitglieder des Berufsverbandes, haben sie der Bezeichnung
+«Osteopathin» bzw. «Osteopath» die Schule bzw. bei ausländischen Titeln das Herkunftsland und die Schule bzw. Stelle, die den Titel verliehen hat, hinzuzufügen.
+
+15)
+16)
+
+14
+
+§ 29: Siehe Fussnote 2.
+§ 29a beigefügt durch RRB vom 5. 8. 2008 (wirksam seit 10. 8. 2008).
+
+Nicht-ärztliche Medizinalberufe: V
+
+310.150
+
 Aufhebung bisherigen Rechts
 § 30. Mit dem Erlass dieser Verordnung werden folgende Erlasse aufgehoben:
 a) Verordnung betreffend verschiedene Arten niederer Heilpersonen vom 27. Juni 1945;
@@ -582,24 +608,13 @@ i) Verordnung betreffend die Fusspflege vom 12. Mai 1936;
 k) Verordnung betreffend die freiberufliche Tätigkeit als Hebamme
 und als Wochenbettschwester (Hebammenverordnung) vom
 5. Juni 1990.
-
-13)
-
-14
-
-§ 29: Siehe Fussnote 2.
-
-Nicht-ärztliche Medizinalberufe: V
-
-310.150
-
 Inkrafttreten
 § 31. Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1999
-wirksam.14)
+wirksam.17)
 
-14)
+17)
 
 Publiziert am 9. 1. 1999.
 
 15
-1. 5. 2007 76
+1. 10. 2008 80
