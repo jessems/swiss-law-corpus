@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/17779/de"
+version: "2008-08-11"
+source: "https://www.lexfind.ch/tolv/17781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Praktika, der selbstständigen Arbeit und der Fachmaturitätsarbeit, soweit sie 
 SG 410.100.
 
 1
-1. 10. 2005 71
+1. 7. 2009 82
 
 413.630
 
@@ -104,7 +104,7 @@ Prüfungen den Kandidatinnen und Kandidaten erst nach der Abschlusskonferenz mit
 Die Noten der selbstständigen Arbeit bzw. der Fachmaturitätsarbeit
 dürfen erst zum von der Prüfungsleitung festgesetzten Termin den Kandidatinnen und Kandidaten bekanntgegeben werden.
 Prüfungsfächer
-§ 8. In allen Fachrichtungen werden sechs Fächer geprüft, aus allen
+§ 8.2) In allen Fachrichtungen werden sechs Fächer geprüft, aus allen
 vier Lernbereichen «Sprachen», «Mathematik und Naturwissenschaften», «Sozialwissenschaften» sowie «Musische Aktivitäten und Sport»
 mindestens ein Fach.
 2
@@ -112,8 +112,12 @@ Die Prüfung umfasst in allen Fachrichtungen: Deutsch, eine weitere
 mindestens zwei Jahre belegte Sprache, Mathematik, ein berufsfeldbezogenes Fach und zwei weitere Fächer gemäss der nachstehenden
 Liste.
 
+2)
+
+§ 8 Abs. 2: Liste geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+
 3
-1. 10. 2005 71
+1. 7. 2009 82
 
 413.630
 
@@ -167,10 +171,14 @@ Mathematik
 Berufsfeldbezogenes
 Fach
 
-–c) Biologie
+c)
+
+– Biologie
 – Physik / Chemie
 
-–c) Bildnerisches /
+c)
+
+– Bildnerisches /
 –c) Recht und Gesellschaft
 Räumliches Gestalten – Pädagogik / Psychologie
 – Musik
@@ -186,6 +194,7 @@ Arbeit im Labor
 – Ernährungslehre
 – Anwendungen
 der Mathematik
+– Physik/Chemie
 
 Sozialwissenschaften
 
@@ -270,10 +279,14 @@ Arbeit im Labor
 – Ernährungslehre
 – Anwendungen
 der Mathematik
+– Physik/Chemie
 
 413.630
 
 AbschlussV FMS
+
+1. Sprache
+
 Fachrichtung
 Gestaltung / Kunst
 
@@ -284,22 +297,22 @@ Tanz
 Fachrichtung
 Kommunikation / Medien
 
-1. Sprache
-
 –c) Deutsch
 
 –c) Deutsch
 
 –c) Deutsch
+
+c)
 
 2. Sprache
 
-–c) Französisch
+– Französisch
 – Englisch
 – Spanischa)
 – Türkischa)
 
-–c) Französisch
+– Französisch
 – Italienisch
 – Englisch
 – Spanischa)
@@ -318,15 +331,21 @@ Mathematik
 
 –c) Mathematik
 
+c)
+
+c)
+
+c)
+
 Berufsfeldbezogenes
 Fach
 
-–c) Bildnerisches
+– Bildnerisches
 Gestalten
 – Visuelle
 Kommunikation
 
-–c) Musik
+– Musik
 – Körper / Stimme /
 Bewegung
 – Instrumental- /
@@ -346,6 +365,7 @@ Arbeit im Labor
 – Ernährungslehre
 – Anwendungen
 der Mathematik
+– Physik/Chemie
 
 –c) Naturwissenschaften
 integriert
@@ -355,6 +375,7 @@ Arbeit im Labor
 – Ernährungslehre
 – Anwendungen
 der Mathematik
+– Physik/Chemie
 
 –c) Naturwissenschaften
 integriert
@@ -364,6 +385,7 @@ Arbeit im Labor
 – Ernährungslehre
 – Anwendungen
 der Mathematik
+– Physik/Chemie
 
 Sozialwissenschaften
 
@@ -452,7 +474,7 @@ b)
 c)
 
 5
-1. 10. 2005 71
+1. 7. 2009 82
 
 413.630
 
@@ -537,7 +559,7 @@ Als Note wird in den nicht geprüften Fächern die Erfahrungsnote des
 entsprechenden Faches in den Fachmittelschulausweis eingetragen.
 
 7
-1. 10. 2005 71
+1. 7. 2009 82
 
 413.630
 
@@ -620,7 +642,7 @@ Eine Aussprache hat über all jene Kandidatinnen und Kandidaten zu
 erfolgen, deren Fachmittelschulabschluss in Frage gestellt ist.
 
 9
-1. 10. 2005 71
+1. 7. 2009 82
 
 413.630
 
@@ -645,7 +667,7 @@ Unredlichkeit zu Massnahmen bis zur Verweigerung des Fachmittelschulausweises bz
 3
 Über Massnahmen bis zur Verweigerung des Fachmittelschulausweises bzw. des Fachmaturitätszeugnisses entscheidet die Prüfungsleitung.
 4
-In besonders schweren Fällen kann die Vorsteherin bzw. der Vorsteher des Erziehungsdepartementes auf Antrag der Inspektion Ausschluss für immer verfügen.
+In besonders schweren Fällen kann die Vorsteherin bzw. der Vorsteher des Erziehungsdepartementes auf Antrag der Inspektion3) Ausschluss für immer verfügen.
 Fernbleiben und Rücktritt von den Abschlussprüfungen
 § 25. Die Prüfungsleitung ist über das Fernbleiben oder den Rücktritt
 einer Schülerin oder eines Schülers von den Abschlussprüfungen umgehend zu benachrichtigen.
@@ -659,6 +681,11 @@ Der Fachmittelschulausweis wird verweigert, wenn eine Schülerin
 oder ein Schüler ohne ausreichende Begründung einer Abschlussprüfung fernbleibt oder von einer begonnenen Abschlussprüfung zurücktritt.
 4
 Eine erbrachte Prüfungsleistung kann nicht nachträglich aus gesundheitlichen Gründen für ungültig erklärt werden.
+
+3)
+
+§ 24 Abs. 4: Mit der Änderung des Schulgesetzes vom 14. 1. 2009 ist der Begriff
+«Inspektion» geändert worden in «Schulkommission».
 
 10
 
@@ -705,7 +732,7 @@ iii. fachmittelschulausweis
 – die Unterschriften der Vorsteherin bzw. des Vorstehers des Erziehungsdepartementes und der Rektorin oder des Rektors der Fachmaturitätsschule.
 
 11
-1. 10. 2005 71
+1. 7. 2009 82
 
 413.630
 
