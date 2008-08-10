@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/7385/de"
+version: "2008-08-11"
+source: "https://www.lexfind.ch/tolv/7387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -79,7 +79,7 @@ b. der Schulrat bei Anlässen im Einzugsgebiet der Schule;
 
 GS 29.276, SGS 100
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 d.
 
@@ -195,7 +195,7 @@ ergänzendes Angebot
 
 Fassung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 13
 6
@@ -372,7 +372,7 @@ Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 Aufgehoben am 10. Januar 2006 (GS 35.863), mit Wirkung ab 1. August 2006.
 Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 1
 2
@@ -465,7 +465,7 @@ Aufgehoben am 9. November 2004 (GS 35.271), rückwirkend ab 1. August 2004.
 Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 GS 35.233, SGS 640.51
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 § 25
 Intensivkurs in Deutsch als Zweitsprache
@@ -589,7 +589,7 @@ Interne Evaluation
 
 Aufgehoben am 9. November 2004 (GS 35.290), mit Wirkung ab 1. August 2005.
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 C.
 
@@ -632,6 +632,40 @@ e.
 f.
 g.
 
+§ 34
+Durchführung
+1
+Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung
+der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche.
+Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
+2
+Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationsteams durchgeführt, die vom Amt für Volksschulen eingesetzt werden.
+3
+Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
+externen Evaluation fest.
+4
+Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats,
+der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
+enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
+
+V.
+A.
+
+Schulbeteiligte
+Schülerinnen und Schüler
+
+§ 35
+Beurlaubungen
+1
+Schülerinnen und Schüler können auf schriftliches Gesuch der Erziehungsberechtigten befristet vom Schulbesuch beurlaubt werden, wenn besondere
+Gründe vorliegen.
+2
+Für die Bewilligung von Beurlaubungen sind zuständig:
+a. die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
+b. die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von
+Wochenenden oder Ferien;
+c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 Wochen.
+
 642.11
 
 12
@@ -649,36 +683,10 @@ B.
 
 Erziehungsberechtigte
 
-§ 34
-Durchführung
-1
-Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung
-der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche.
-Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
-2
-Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationsteams durchgeführt, die vom Amt für Volksschulen eingesetzt werden.
-3
-Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
-externen Evaluation fest.
-4
-Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats,
-der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
-enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
-
 § 37
 Unterrichtsbesuche
 Die Erziehungsberechtigten können nach vorheriger Absprache mit der Lehrerin
 oder dem Lehrer den Unterricht ihrer Kinder besuchen.
-
-V.
-
-C.
-
-A.
-
-Schulbeteiligte
-Schülerinnen und Schüler
-
 § 38
 Elternabende
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
@@ -688,55 +696,65 @@ Informationspflicht
 Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
 Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+§ 39a 1
+Kostenbeiträge der Erziehungsberechtigten
+1
+Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms einen Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts von mindestens 15 Franken pro Tag.
+2
+Der Kostenbeitrag beträgt
+a. für die Verpflegung höchstens 15 Franken pro Tag;
+b. für den Transport höchstens 50 Franken pro Veranstaltung.
+3
+
+Sind die Kosten pro Tag tiefer als 15 Franken, entrichten die Erziehungsberechtigten den Beitrag gemäss den effektiven Kosten.
+4
+Für obligatorische eintägige Exkursionen werden keine Kostenbeiträge erhoben.
+
+C.
 
 Lehrerinnen und Lehrer
 
+3
+
+Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
+für eine einheitliche Praxis innerhalb der Schule.
+81 - 1.9.2008
+
+1
+
+Fassung vom 26. August 2008 (GS 36.744), rückwirkend in Kraft seit 11. August 2008.
+
+642.11
+
+14
+
+642.11
+
 § 40
 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
+1
 Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
 2
 Religionslehrerinnen und Religionslehrer sowie Lehrbeauftragte, welche Kurse
 in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des
 Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
 
-1
+d.
 
-§ 35
-Beurlaubungen
-1
-Schülerinnen und Schüler können auf schriftliches Gesuch der Erziehungsberechtigten befristet vom Schulbesuch beurlaubt werden, wenn besondere
-Gründe vorliegen.
-2
-Für die Bewilligung von Beurlaubungen sind zuständig:
-a. die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
-b. die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von
-Wochenenden oder Ferien;
-c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 Wochen.
-3
+sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
+sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
+zusammen.
 
-Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
-für eine einheitliche Praxis innerhalb der Schule.
-79 - 1.9.2007
+13
 
 § 41
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a. er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
-
-13
-
-642.11
-
-b.
-
-er arbeitet unter der Federführung der Schulleitung das Schulprogramm und
+b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und
 schulinterne Erlasse aus;
-er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
-er nimmt zu wichtigen Fragen der Schule Stellung.
-
-c.
-d.
-
+c. er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
+d. er nimmt zu wichtigen Fragen der Schule Stellung.
 § 42
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent gibt sich eine Geschäftsordnung.
@@ -765,12 +783,12 @@ a. sie sind für die pädagogischen, personellen, organisatorischen und administ
 b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 c. sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler
 an wichtigen Entscheidungsprozessen ihrer Schulen;
-d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
-e. sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
-zusammen.
 
 1
 
+81 - 1.9.2008
+
+e.
 2
 
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
@@ -778,17 +796,8 @@ nichtunterrichtenden Schulpersonal in personellen, organisatorischen und adminis
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 § 44
-
 Organisation, Zusammensetzung, Konstituierung
-
-79 - 1.9.2007
-
-14
-
-642.11
-
 1
-
 Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
 Schulrat festgelegt. Sie ist vorgängig dem Lehrerinnen- und Lehrerkonvent zur
 Stellungnahme vorzulegen.
@@ -819,6 +828,13 @@ k. sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in
 Schulfragen;
 l. sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von
 Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
+
+642.11
+
+16
+
+642.11
+
 m. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen und
 Anlässen beurlauben;
 n. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
@@ -828,15 +844,17 @@ o. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
 p. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
 q. sie leitet das Sekretariat der Schule;
+r. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
+Busse gegenüber den Erziehungsberechtigten.
+
+a.
+
+er verabschiedet das Budget und die Abrechnung der Schule zuhanden des
+Amtes für Volksschulen;
+er legt auf Antrag der Schulleitung deren Organisation fest;
+er unterstützt die Lehrkräfte in ihrem Auftrag.
 
 15
-
-642.11
-
-r.
-
-sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
-Busse gegenüber den Erziehungsberechtigten.
 
 2
 
@@ -856,11 +874,34 @@ a. sie nimmt zuhanden des Amtes für Volksschulen zu allen die Sekundarschule be
 b. sie koordiniert in Zusammenarbeit mit dem Amt für Volksschulen alle schulübergreifenden Geschäfte;
 c. sie dient der Orientierung der Schulleitungen über geplante und laufende
 Aktivitäten.
+3
+4
 
-642.11
+Die Konferenz konstituiert sich selbst.
+Eine Vertretung des Amtes für Volksschulen nimmt an den Konferenzen teil.
 
-16
+B.
 
+Schulrat
+
+§ 47
+Aufgaben
+Der Schulrat hat insbesondere folgende Aufgaben:
+
+1
+
+Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+
+81 - 1.9.2008
+
+b.
+c.
+
+§ 48
+Vertretung der Lehrerinnen und Lehrer
+Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis 2
+Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl
+ist möglich.
 § 49
 Unterrichtsbesuche
 Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer Schule
@@ -880,12 +921,6 @@ C.
 
 Amt für Volksschulen
 
-§ 48
-Vertretung der Lehrerinnen und Lehrer
-Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis 2
-Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl
-ist möglich.
-
 § 51
 Aufgaben
 Seitens des Kantons ist das Amt für Volksschulen Ansprechstelle für Schulräte
@@ -902,69 +937,56 @@ d. es begleitet Berufseinsteigerinnen und Berufseinsteiger;
 e. es führt die externen Evaluationen an der Volksschule und der Musikschule
 durch;
 f. es beurteilt zuhanden des Schulrats die Schulleitungen im Unterricht;
+
+1
+
+642.11
+
+18
+
+642.11
+
 g.1 es genehmigt die Klassenbildung und die Ausnahmen in der Kursbildung der
 Sekundarschule;
 h. es stellt Anträge zu Lehrplänen und Lehrmitteln;
 i. es beaufsichtigt die Privatschulen und die private Schulung;
 j. es ist verantwortlich für die Vorbereitung und Durchführung der Orientierungsarbeiten und der Übertrittsprüfung von der Primar- in die Sekundarschule sowie für die Gestaltung der Abschlussqualifikation am Ende der
 Sekundarschule;
+k.2 es kann nach Rücksprache mit dem Schulträger Reglemente für die Schulen
+erlassen;
+l.3 es kontrolliert die Einhaltung von kantonalen Regelungen.
 
-1
+c.
 
-1
-
-3
-4
-
-Die Konferenz konstituiert sich selbst.
-Eine Vertretung des Amtes für Volksschulen nimmt an den Konferenzen teil.
-
-B.
-
-Schulrat
-
-§ 47
-Aufgaben
-Der Schulrat hat insbesondere folgende Aufgaben:
-a. er verabschiedet das Budget und die Abrechnung der Schule zuhanden des
-Amtes für Volksschulen;
-b. er legt auf Antrag der Schulleitung deren Organisation fest;
-c. er unterstützt die Lehrkräfte in ihrem Auftrag.
-
-Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-
-79 - 1.9.2007
-
-1
-
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-
-642.11
+befristeter Ausschluss vom Unterricht oder befristeter Ausschluss von einzelnen Fächern;
+Versetzung in eine Parallelklasse oder eine andere Schule;
+Androhung des Antrages an den Schulrat auf Schulausschluss mit gleichzeitiger Information der Vormundschaftsbehörde.
 
 17
 
-k.2 es kann nach Rücksprache mit dem Schulträger Reglemente für die Schulen
-erlassen;
-l.2 es kontrolliert die Einhaltung von kantonalen Regelungen.
+3
+Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
+das Amt für Volksschulen auf Antrag der Schulleitung, bzw. des Schulrats.4
 
-642.11
+d.
+e.
+2
 
-18
-
+Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Vormundschaftsbehörde fehlbare Schülerinnen und Schüler aus der Schule ausschliessen.
+3
+Vor Disziplinarmassnahmen gemäss Absatz 1 Buchstaben c, d und e sowie
+gemäss Absatz 2 werden die Erziehungsberechtigten angehört und über allfällig
 folgende Disziplinarmassnahmen informiert. Der Entscheid wird ihnen schriftlich
 mit einer Rechtsmittelbelehrung eröffnet.
 
-3
-
-Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
-das Amt für Volksschulen auf Antrag der Schulleitung, bzw. des Schulrats.3
-
+VIII. Übergangsbestimmungen
 VII.
 
 Disziplinarwesen
 
 § 52
 Massnahmen bei leichten Disziplinarverstössen
+1
 Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
 erzieherisch wirken und verhältnismässig sein.
 2
@@ -974,9 +996,6 @@ a. zusätzliche Arbeiten innerhalb oder ausserhalb der ordentlichen Unterrichtsz
 b. kurzzeitige Wegweisung aus dem Unterricht;
 c. Aussprache mit den Erziehungsberechtigten;
 d. schriftliche Ermahnung zuhanden der Erziehungsberechtigten.
-
-1
-
 § 53
 Massnahmen bei schweren Disziplinarverstössen
 1
@@ -984,11 +1003,19 @@ Die Schulleitung kann bei schweren oder wiederholten Verstössen von Schülerinn
 Massnahmen ergreifen:
 a. Aussprache mit den Erziehungsberechtigten;
 b. schriftliche Verwarnung zuhanden der Erziehungsberechtigten;
-c. befristeter Ausschluss vom Unterricht oder befristeter Ausschluss von einzelnen Fächern;
-d. Versetzung in eine Parallelklasse oder eine andere Schule;
-e. Androhung des Antrages an den Schulrat auf Schulausschluss mit gleichzeitiger Information der Vormundschaftsbehörde.
 
-VIII. Übergangsbestimmungen
+1
+2
+3
+4
+
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+
+81 - 1.9.2008
+
 § 54
 Spezielle Förderung an der Sekundarschule
 1
@@ -1013,22 +1040,6 @@ c. Verordnung vom 28. August 2001 4 über das Werkjahr.
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-2
-Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Vormundschaftsbehörde fehlbare Schülerinnen und Schüler aus der Schule ausschliessen.
-3
-Vor Disziplinarmassnahmen gemäss Absatz 1 Buchstaben c, d und e sowie
-gemäss Absatz 2 werden die Erziehungsberechtigten angehört und über allfällig
-
-1
-2
-3
-
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-
-79 - 1.9.2007
-
 1
 2
 3
@@ -1038,3 +1049,9 @@ Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 GS 22.426, SGS 647.22
 GS 28.773, SGS 642.13
 GS 34.250, SGS 642.53
+
+19
+
+81 - 1.9.2008
+
+642.11
