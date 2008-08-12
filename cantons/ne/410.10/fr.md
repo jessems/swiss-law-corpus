@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56560/fr"
+version: "2008-08-13"
+source: "https://www.lexfind.ch/tolv/56562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'organisation scolaire (LOS)
 
 Etat au
-er
-1 janvier 2007
+13 août 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -154,25 +153,25 @@ En règle générale, les classes comprennent un seul degré.
 
 Normes d'effectifs
 
-Art. 12 Le Conseil d'Etat fixe les normes minimales et maximales des effectifs
-pris en considération pour l'organisation des classes, après avoir consulté les
-commissions scolaires.
-
-Ecoles primaires
-
-Art. 138) 1Les écoles primaires reçoivent les élèves d'une ou de plusieurs
-communes.
+Art. 128) Le Conseil d'Etat fixe les normes minimales et maximales des
+effectifs pris en considération pour l'organisation des classes, après avoir
+consulté les Conseils communaux.
 
 7)
+
 8)
 
 2
 
 Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10)
 avec effet au 31 mai 2005
-Teneur selon L du 7 décembre 2004 (FO 2004 N° 96)
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 
 410.10
+Ecoles primaires
+
+Art. 139) 1Les écoles primaires reçoivent les élèves d'une ou de plusieurs
+communes.
 2
 
 Elles ont un statut communal, ou intercommunal au sens de la loi sur les
@@ -215,13 +214,13 @@ rendre obligatoire.
 Le Conseil d'Etat, après avoir consulté les communes intéressées, se
 prononce sur la création, l'implantation, l'importance des écoles, ainsi que sur
 toute modification ultérieure.
-Art. 169) Les écoles secondaires dispensent un enseignement commun, sous
-réserve des options d'essai, en première année, dite année d'orientation et,
-dès la deuxième année, un enseignement différencié dans les sections
+Art. 1610) Les écoles secondaires dispensent un enseignement commun,
+sous réserve des options d'essai, en première année, dite année d'orientation
+et, dès la deuxième année, un enseignement différencié dans les sections
 maturités, moderne et préprofessionnelle.
 Admission
 
-Art. 1710) 1Les élèves promus de cinquième année primaire sont admis en
+Art. 1711) 1Les élèves promus de cinquième année primaire sont admis en
 première secondaire.
 2
 
@@ -234,7 +233,7 @@ CHAPITRE 3
 Année scolaire
 Début et durée
 
-Art. 1811) 1L'année scolaire commence après les vacances d'été et prend fin
+Art. 1812) 1L'année scolaire commence après les vacances d'été et prend fin
 au terme de celles de l'année suivante.
 2
 
@@ -245,23 +244,25 @@ hebdomadaire
 
 Art. 19 L'activité scolaire hebdomadaire s'étend, en principe, sur neuf demijournées.
 
-Vacances des
-élèves
-
-Art. 20 Les vacances des élèves correspondent aux vacances scolaires.
-
 9)
 
+Teneur selon L du 7 décembre 2004 (FO 2004 N° 96)
 Teneur selon L du 11 février 1997 (FO 1997 No 15)
+11)
 L'entrée en vigueur a été fixée au début de l'année scolaire 1987-1988, selon A du 3
 septembre 1986 (RLN XII 43)
-11)
+12)
 Teneur selon L du 26 mars 1991 (RLN XV 454)
 10)
 
 3
 
 410.10
+Vacances des
+élèves
+
+Art. 20 Les vacances des élèves correspondent aux vacances scolaires.
+
 CHAPITRE 4
 Elèves
 A. Organisation de la scolarité
@@ -319,7 +320,7 @@ Fréquentation:
 responsabilité des
 parents
 
-Art. 2712) 1Les parents
+Art. 2713) 1Les parents
 régulièrement l'école.
 
 veillent
@@ -344,6 +345,14 @@ difficultés.
 
 Les élèves peuvent notamment bénéficier des mesures définies aux articles
 29 à 32.
+
+13)
+
+4
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+410.10
 Orientation
 scolaire et
 professionnelle
@@ -354,13 +363,6 @@ scolaire et professionnelle.
 
 Ils peuvent bénéficier d'une orientation individuelle.
 
-12)
-
-4
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-410.10
 Soutien
 pédagogique
 
@@ -427,18 +429,18 @@ Accès aux
 fonctions et titres
 légaux
 
-Art. 3613) Les titres requis pour la nomination à un poste de directeur ou de
+Art. 3614) Les titres requis pour la nomination à un poste de directeur ou de
 membre du personnel enseignant sont:
-a) pour l'enseignement primaire:
-– le diplôme délivré par la Haute école pédagogique des cantons de
-Berne, du Jura et de Neuchâtel (HEP-BEJUNE) (- 2 à + 6);
-13)
+14)
 
 Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
 
 5
 
 410.10
+a) pour l'enseignement primaire:
+– le diplôme délivré par la Haute école pédagogique des cantons de
+Berne, du Jura et de Neuchâtel (HEP-BEJUNE) (- 2 à + 6);
 – le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
 – les brevets spéciaux délivrés par le Conseil d'Etat;
 – les titres jugés équivalents;
@@ -455,7 +457,7 @@ le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
 les brevets spéciaux délivrés par le Conseil d'Etat;
 les titres jugés équivalents.
 
-Art. 3714)
+Art. 3715)
 Exigences et
 équivalence
 
@@ -474,7 +476,7 @@ C. Devoirs du personnel enseignant
 Programme
 d'enseignement
 
-Art. 4015) 1Le personnel enseignant s'efforce d'atteindre les objectifs assignés
+Art. 4016) 1Le personnel enseignant s'efforce d'atteindre les objectifs assignés
 à l'école par la qualité de son enseignement, l'exemple et la discipline.
 2
 
@@ -513,23 +515,20 @@ Le personnel enseignant est tenu de traiter les élèves avec équité.
 Il tient compte de la personnalité de chacun d'eux.
 
 D. Formation et perfectionnement
-Art. 4316)
+Art. 4317)
+15)
+16)
 
-14)
+6
 
 Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-16)
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-15)
-
-6
 
 410.10
 Perfectionnement
 professionnel
 
-Art. 4417) 1Les membres de la direction et du personnel enseignant sont tenus
+Art. 4418) 1Les membres de la direction et du personnel enseignant sont tenus
 au perfectionnement professionnel propre à assurer l'efficacité de leur travail.
 2
 
@@ -540,7 +539,7 @@ CHAPITRE 6
 Dispositions financières
 Principe
 
-Art. 4518) 1L'Etat contribue aux dépenses des communes en accordant une
+Art. 4519) 1L'Etat contribue aux dépenses des communes en accordant une
 subvention (indemnité) à leurs écoles primaires et secondaires du degré
 inférieur.
 2
@@ -574,7 +573,7 @@ Subventionnement des
 traitements
 a) Règle
 
-Art. 4819)
+Art. 4820)
 
 1
 
@@ -586,27 +585,30 @@ b) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
 sociales à charge de l'employeur, servis aux directeurs pour leurs heures
 d'enseignement, et les 25% du traitement inhérent à leurs tâches
 administratives;
-c) les 37% des prestations dues par les communes à la Caisse de pensions
-de l'Etat pour les directeurs et les membres du personnel enseignant des
-établissements communaux d'enseignement public.
+
 17)
 
+Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
+19)
 Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
 N° 70) avec effet au 1er janvier 2005
-19)
+20)
 Teneur selon L du 17 août 1999 (FO 1999 N° 66)
 18)
 
 7
 
 410.10
+c) les 37% des prestations dues par les communes à la Caisse de pensions
+de l'Etat pour les directeurs et les membres du personnel enseignant des
+établissements communaux d'enseignement public.
 2
 
 Le présent article ne s'applique pas aux cotisations et autres contributions
 dues par l'employeur à la Caisse cantonale de remplacement du personnel
 des établissements d'enseignement public qui font l'objet d'autres lois.
-Art. 4920)
+Art. 4921)
 c) Réserve
 
 Art. 50 Aucune dépense nouvelle résultant de l'ouverture de classes ou de
@@ -614,7 +616,7 @@ l'introduction de branches d'enseignement ne sera subventionnée si elle n'a
 pas été préalablement approuvée par le département.
 
 d) Service
-Art. 5121) Les directeurs et les membres du corps enseignant accomplissant
+Art. 5122) Les directeurs et les membres du corps enseignant accomplissant
 militaire,
 du service dans l'armée suisse, exécutant un service civil ou de la protection
 protection civile,
@@ -622,7 +624,7 @@ civile suisse ainsi que ceux qui suivent un cours "Jeunesse et sport" sont
 Jeunesse et
 remplacés aux frais des communes.
 sport
-Subventionnement Art. 5222)
+Subventionnement Art. 5223)
 des constructions
 scolaires,
 a) Règle
@@ -653,7 +655,7 @@ Art. 53 Lorsqu'une commune est autorisée à loger temporairement des
 classes dans des locaux loués à des tiers, ou à utiliser de tels locaux à des
 fins scolaires, l'Etat participe au paiement du loyer.
 
-Subventionnement Art. 5423)
+Subventionnement Art. 5424)
 du matériel et du
 mobilier
 SubventionneArt. 55 Lorsque des dépenses de transports d'élèves primaires résultent de
@@ -668,6 +670,19 @@ modalités
 Art. 56 Le Conseil d'Etat fixe les limites et les modalités de subventionnement
 pour l'application des articles 48 à 55.
 
+21)
+
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 1er février 1999 (FO 1999 N° 12)
+23)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+24)
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+22)
+
+8
+
+410.10
 Réduction de la
 subvention
 
@@ -675,19 +690,6 @@ Art. 57 En cas de violation des dispositions légales ou réglementaires
 concernant la surveillance ou la direction des affaires scolaires, le Conseil
 d'Etat peut réduire la subvention qu'il doit verser à la commune en cause.
 
-20)
-
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 1er février 1999 (FO 1999 N° 12)
-22)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-23)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-21)
-
-8
-
-410.10
 Plan comptable
 
 Art. 58 Les budgets et les comptes des écoles sont établis selon le plan
@@ -748,37 +750,35 @@ des articles 16 et 17.
 
 Le Conseil d'Etat détermine la date d'entrée en vigueur des dispositions
 relatives à l'orientation (art. 16 et 17).
-Art. 6324)
-Art. 6425)
-Art. 6526)
-Art. 6627) Les maîtres porteurs de brevets d'enseignement ou du certificat
-pédagogique obtenus selon des dispositions légales abrogées restent au
-bénéfice des droits acquis.
+Art. 6325)
+Art. 6426)
+Art. 6527)
 
-24)
+25)
 
 Abrogé par L du 26 mars 1991 (RLN XV 454)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-26)
 Abrogé par L du 26 mars 1991 (RLN XV 454)
 27)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-25)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+26)
 
 9
 
 410.10
+Art. 6628) Les maîtres porteurs de brevets d'enseignement ou du certificat
+pédagogique obtenus selon des dispositions légales abrogées restent au
+bénéfice des droits acquis.
 Abrogation
 
 Art. 67 Sont abrogées, à partir de la mise en vigueur de la présente loi,
 toutes dispositions contraires, notamment:
-a) la loi sur l'enseignement primaire, du 18 novembre 190828);
-b) la loi sur l'enseignement secondaire, du 22 avril 191929), à l'exception des
+a) la loi sur l'enseignement primaire, du 18 novembre 190829);
+b) la loi sur l'enseignement secondaire, du 22 avril 191930), à l'exception des
 articles 3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58,
 alinéa 2, et 60a, qui concernent les gymnases cantonaux et communaux;
 c) la loi instituant une neuvième année de scolarité obligatoire, du 11 octobre
-194330);
-d) la loi concernant l'orientation scolaire, du 21 décembre 198331).
+194331);
+d) la loi concernant l'orientation scolaire, du 21 décembre 198332).
 Art. 68
 
 1
@@ -794,27 +794,29 @@ effet au 1er janvier 1985, sous réserve des articles 16 et 17. Le Conseil d'Eta
 déterminera la date d'entrée en vigueur des dispositions relatives à l'orientation
 (art. 16 et 17).
 
-Disposition finale à la modification du 26 mars 199132)
+Disposition finale à la modification du 26 mars 199133)
 Loi promulguée par le Conseil d'Etat le 21 mai 1991. L'entrée en vigueur est
 fixée avec effet au début de l'année scolaire 1991–1992, à l'exception de
 l'article 48 qui entrera en vigueur le 1er janvier 1992.
 
-Disposition finale à la modification du 21 juin 200033)
+Disposition finale à la modification du 21 juin 200034)
 L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
 des lois fédérales du concordat intercantonal créant une Haute école
 pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
 
 28)
 
+Teneur selon L du 26 mars 1991 (RLN XV 454)
 RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-RLN I 123
 30)
-RLN I 825
+RLN I 123
 31)
-RLN X 174
+RLN I 825
 32)
-RLN XV 454
+RLN X 174
 33)
+RLN XV 454
+34)
 FO 2000 N° 49
 29)
 
@@ -910,11 +912,10 @@ Personnel administratif ........................................................
 33
 34
 
-B. Nomination et titres
-
 11
 
 410.10
+B. Nomination et titres
 Nomination et engagement .............................................................
 Accès aux fonctions et titres légaux ................................................
 Abrogé .............................................................................................
