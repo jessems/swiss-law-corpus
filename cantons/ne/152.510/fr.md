@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2008-04-15"
-source: "https://www.lexfind.ch/tolv/60926/fr"
+version: "2008-08-13"
+source: "https://www.lexfind.ch/tolv/60927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le statut de la fonction publique (LSt)
 
 Etat au
-15 avril 2008
+13 août 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -578,7 +578,7 @@ a) le décès;
 b) la retraite;
 c) l'invalidité;
 d) la démission;
-
+e) la suppression de poste;
 8)
 9)
 
@@ -588,7 +588,6 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
 7
 
 152.510
-e) la suppression de poste;
 f) le renvoi pour de justes motifs ou pour raisons graves;
 g) la démission résultant d'une incompatibilité de fonction.
 Mise à la retraite
@@ -632,18 +631,18 @@ décidée par
 l'autorité de
 nomination
 
-Art. 41 1L'autorité de nomination peut mettre à la retraite anticipée, totale ou
-partielle, dès la fin du mois au cours duquel ils atteignent l'âge de 55 ans, les
-titulaires de fonctions publiques qui, sans être invalides au sens de la loi
-concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars 199011),
+Art. 4111) 1L'autorité de nomination peut mettre à la retraite anticipée, totale
+ou partielle, dès la fin du mois au cours duquel ils atteignent l'âge de 55 ans,
+les titulaires de fonctions publiques qui, sans être invalides au sens de la loi
+concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars 199012),
 ne sont plus à même de remplir convenablement leurs fonctions, sans qu'il y
 ait faute de leur part.
 2
 
 Pour les directeurs et les membres du personnel enseignant ou administratif
-des établissements communaux ou intercommunaux d'enseignement public, la
-décision appartient au Conseil d'Etat sur préavis de la commission scolaire
-intéressée.
+des établissements communaux ou intercommunaux d’enseignement public, la
+décision appartient au Conseil d’Etat sur préavis des Conseils communaux,
+des comités scolaires ou des comités scolaires régionaux concernés.
 Invalidité
 
 Art. 42 1En cas d'incapacité totale de travail, les rapports de service prennent
@@ -656,14 +655,16 @@ l'autorité de nomination peut prolonger les rapports de service.
 3
 
 L'octroi d'une rente entière d'invalidité en application de la loi fédérale sur
-l'assurance-invalidité (LAI), du 19 juin 195912), met toutefois toujours fin aux
+l'assurance-invalidité (LAI), du 19 juin 195913), met toutefois toujours fin aux
 rapports de service.
 
 10)
 
 RS 831.10
-RSN 152.551
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 12)
+RSN 152.551
+13)
 RS 831.20
 11)
 
@@ -755,7 +756,7 @@ c) procédure
 Art. 47 Avant de prendre sa décision, l'autorité de nomination entend
 l'intéressé en lui indiquant les faits ou omissions qui lui sont reprochés, ainsi
 que les moyens de défense dont il dispose, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197913), en
+procédure et la juridiction administratives (LPJA), du 27 juin 197914), en
 particulier son droit de consulter le dossier et de se faire assister d'un
 mandataire.
 
@@ -797,7 +798,7 @@ résultant d'une
 incompatibilité de
 fonction
 
-Art. 49a14) 1En cas d'incompatibilité de fonction avec la qualité de député-e
+Art. 49a15) 1En cas d'incompatibilité de fonction avec la qualité de député-e
 ou de député-e suppléant-e du Grand Conseil, le ou la titulaire de fonction
 publique est réputé-e démissionnaire de facto de son poste.
 2
@@ -823,8 +824,8 @@ plus de cinq ans après que les faits se sont produits.
 Si ces faits sont punissables pénalement, l'autorité peut statuer tant que la
 prescription de l'action pénale n'est pas acquise.
 
-13)
 14)
+15)
 
 10
 
@@ -996,7 +997,7 @@ mois.
 152.510
 5
 
-L'article 14 de la loi sur les allocations familiales, du 25 juin 198615), s'applique
+L'article 14 de la loi sur les allocations familiales, du 25 juin 198616), s'applique
 par analogie.
 
 6
@@ -1046,26 +1047,26 @@ professionnelle
 Art. 62 Les titulaires de fonctions publiques sont assurés contre les
 conséquences économiques de la retraite, du décès et de l'invalidité
 conformément à la loi concernant la Caisse de pensions de l'Etat de Neuchâtel
-(LCP), du 19 mars 199016).
+(LCP), du 19 mars 199017).
 
 Accidents
 
 Art. 63 1Les titulaires de fonctions publiques sont assurés contre les
 accidents professionnels et non professionnels et contre les maladies
 professionnelles conformément aux prescriptions de la loi fédérale sur
-l'assurance-accidents (LAA), du 20 mars 198117).
+l'assurance-accidents (LAA), du 20 mars 198118).
 2
 
 Les primes de l'assurance contre les accidents non professionnels sont à leur
 charge.
 
-15)
+16)
 
 RSN 822.10; actuellement L du 24 mars 1997
 RSN 152.551
-17)
+18)
 RS 832.20
-16)
+17)
 
 13
 
@@ -1085,7 +1086,7 @@ Art. 65 Les frais de remplacement des directeurs et du personnel enseignant
 des établissements d'enseignement public en cas de maladie, d'accident ou de
 maternité sont couverts en principe par la caisse régie par la loi sur la Caisse
 cantonale de remplacement du personnel des établissements d'enseignement
-public, du 2 octobre 196818).
+public, du 2 octobre 196819).
 
 CHAPITRE 5
 Pension de retraite
@@ -1139,7 +1140,7 @@ retraite intervient plus tôt.
 Dans ce dernier cas, le surplus de dépense qui en résulte pour la Caisse de
 pensions est financé par l'Etat.
 
-18)
+19)
 
 14
 
@@ -1209,7 +1210,7 @@ Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra êtr
 partagé avec le père pour autant que la mère y consente.
 d) parental
 
-Art. 74a19) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
+Art. 74a20) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
 la chef-fe de service un congé parental non payé d’une durée maximale de
 trois mois.
 2
@@ -1218,7 +1219,7 @@ D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
 publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
 son congé parental.
 
-19)
+20)
 
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
 
@@ -1227,12 +1228,12 @@ Introduit par L du 19 février 2008 (FO 2008 N° 16)
 152.510
 e) d'adoption
 
-Art. 7520) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
+Art. 7521) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
 congé de quatre mois avec maintien du traitement est accordé à la mère ou au
 père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
 cas échéant, être partagé entre les conjoints.
 
-f) sabbatique pour Art. 75a21) 1Après cinq années d'activité ininterrompue, les membres de la
+f) sabbatique pour Art. 75a22) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de
 direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
@@ -1259,7 +1260,7 @@ réglementaire.
 Temps consacré à
 l'allaitement
 
-Art. 75b22) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+Art. 75b23) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
@@ -1269,7 +1270,7 @@ Conséquences
 d’un congé longue
 durée
 
-Art. 75c23) Les mesures nécessaires pour pallier les conséquences du congé
+Art. 75c24) Les mesures nécessaires pour pallier les conséquences du congé
 non payé dans le domaine des assurances sociales et de la prévoyance
 professionnelle incombent au ou à la titulaire de fonction publique, qui en
 assume également les coûts.
@@ -1300,16 +1301,16 @@ après avoir sollicité les avis prévus par cette dernière.
 Il peut déléguer une partie de ses attributions et permettre d'en faire de même
 aux autres autorités chargées de l'application de la présente loi.
 
-20)
+21)
 
 Teneur selon L du 19 février 2008 (FO 2008 N° 16)
 Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006 et
 modifié par L du 19 février 2008 (FO 2008 N° 16)
-22)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 23)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+24)
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
-21)
+22)
 
 16
 
@@ -1379,7 +1380,7 @@ subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
 puis au Tribunal administratif conformément à la loi sur la procédure et la
 juridiction administratives, du 27 juin 1979, et à la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 22 mars 198324).
+Conseil d'Etat et de l'administration cantonale, du 22 mars 198325).
 2
 
 En dérogation à l'alinéa précédent, les décisions concernant la marche du
@@ -1390,7 +1391,7 @@ de recours successifs jusqu'au Conseil d'Etat.
 Les décisions du Conseil d'Etat relatives à la retraite anticipée (art. 41), au
 renvoi pour justes motifs ou raisons graves (art. 45) et à la suspension
 provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal administratif.
-24)
+25)
 
 RSN 152.100
 
@@ -1400,7 +1401,7 @@ RSN 152.100
 Procédure
 
 Art. 83 Sous réserve des dispositions particulières de la présente loi, la loi
-sur la procédure et la juridiction administratives, du 27 juin 197925), est
+sur la procédure et la juridiction administratives, du 27 juin 197926), est
 applicable.
 
 TITRE IV
@@ -1447,7 +1448,7 @@ retraite:
 professions
 pénibles
 
-Art. 8726) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
+Art. 8727) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
 la charge de la Caisse de pensions de l'Etat jusqu'au 31 décembre 2006
 conformément à l'article 118 de la loi sur la Caisse de pensions de l'Etat de
 Neuchâtel.
@@ -1456,30 +1457,30 @@ Dispositions
 modifiées
 
 Art. 88 Les articles 28, alinéa 2, et 31, lettre d, de la loi sur la procédure et la
-juridiction administratives, du 27 juin 197927), sont abrogés et remplacés par
+juridiction administratives, du 27 juin 197928), sont abrogés et remplacés par
 les dispositions suivantes:
-Art. 2828)
-Art. 3129)
+Art. 2829)
+Art. 3130)
 
 Abrogation du droit Art. 89
 antérieur
 
 La loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198130), est abrogée.
+l'Etat, du 4 février 198131), est abrogée.
 
-25)
+26)
 
 RSN 152.130
 Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-27)
-RSN 152.130
 28)
-Texte inséré dans ladite loi
+RSN 152.130
 29)
 Texte inséré dans ladite loi
 30)
+Texte inséré dans ladite loi
+31)
 RLN VII 984
-26)
+27)
 
 18
 
@@ -1517,7 +1518,7 @@ Traitements annuels de base au 1er janvier 2001
 (en francs, indice des prix à la consommation de référence 101,1, de
 novembre 2000, selon base 100 de mai 2000).
 1. Conseillère ou conseiller d'Etat ........................
-2.31)
+2.32)
 3. Fonctionnaires ...............................................
 4. Membres d'une direction d'école .....................
 5. Personnel enseignant ......................................
@@ -1539,24 +1540,24 @@ définis ci-devant, sont augmentés de 3% hors indexation pour le calcul
 des traitements versés dès le 1er janvier 2003.
 9. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,33% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200732).
+calcul des traitements versés dès le 1er janvier 200733).
 10.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,66% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200833).
+calcul des traitements versés dès le 1er janvier 200834).
 11.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 4% hors indexation pour le calcul
-des traitements versés dès le 1er janvier 200934).
+des traitements versés dès le 1er janvier 200935).
 
-31)
+32)
 
 Abrogé par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
 Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 7 décembre 2005 (FO 2005 N°
 96) et L du 5 décembre 2006 (FO 2006 N° 95)
-33)
-Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
 34)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-32)
+35)
+Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
+33)
 
 20
 
