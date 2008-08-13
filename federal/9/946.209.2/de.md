@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2007-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20070803/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20070803-de-pdf-a.pdf"
+version: "2008-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20080814/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20080814-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 3. August 2007)
+vom 19. März 2002 (Stand am 14. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -28,12 +28,9 @@ Verbot der Lieferung von Rüstungsmaterial
 
 hörigem Material, einschliesslich Waffen, Munition und militärische Fahrzeuge und
 Ausrüstungsgüter sowie Zubehör und Ersatzteile dafür, an Simbabwe sind verboten.
-2 Ebenfalls
+2 Ebenfalls verboten sind die Lieferung, der Verkauf und die Vermittlung von Gü-
 
-verboten sind die Lieferung, der Verkauf und die Vermittlung von
-Gütern nach Anhang 1, die zur internen Repression benützt werden können, an
-Simbabwe.
-
+tern nach Anhang 1, die zur internen Repression benützt werden können, an Simbabwe.
 3 Die Gewährung von technischer Hilfe oder Ausbildung an Simbabwe im Zusam-
 
 menhang mit der Lieferung, der Herstellung, dem Unterhalt oder der Verwendung
@@ -146,11 +143,9 @@ Strafbestimmungen
 1 Wer gegen die Artikel 1, 2 und 4 dieser Verordnung verstösst, wird nach Artikel 9
 
 des Embargogesetzes bestraft.
-2 Wer
+2 Wer gegen Artikel 3 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
 
-gegen Artikel 3 dieser Verordnung verstösst, wird nach Artikel 10 des
-Embargogesetzes bestraft.
-
+bargogesetzes bestraft.
 3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
@@ -263,15 +258,12 @@ speziell hierfür ausgelegte Bauteile, ausgenommen:
 25. Elektronische Störgeräte, die speziell zur Verhinderung der funkferngesteuerten Detonation von improvisierten Sprengladungen ausgelegt sind,
 sowie speziell hierfür ausgelegte Bauteile
 26. Geräte und Einrichtungen, die speziell zur Auslösung von Explosionen
-durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre,
-sowie speziell hierfür ausgelegte Bauteile, ausgenommen:
+durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre, sowie speziell hierfür ausgelegte Bauteile, ausgenommen:
 – speziell für einen bestimmten gewerblichen Einsatz ausgelegte Geräte
-und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe
-bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
+und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
 27. Geräte und Einrichtungen, die speziell für die Beseitigung von Explosivstoffen ausgelegt sind, ausgenommen:
 – Bombenschutzdecken
-– Behälter für die Aufnahme von Gegenständen, bei denen es sich
-bekanntermassen oder vermutlich um improvisierte Explosivladungen
+– Behälter für die Aufnahme von Gegenständen, bei denen es sich bekanntermassen oder vermutlich um improvisierte Explosivladungen
 handelt
 28. Nachtsicht- und Wärmebildgeräte und Bildverstärkerröhren oder Festkörpersensoren hierfür
 29. Explosivladungen mit linearer Schneidwirkung
@@ -302,8 +294,8 @@ Massnahmen gegenüber Simbabwe
 Anhang 210
 (Art. 2 Abs. 1 und 2 sowie Art. 4 Abs. 1)
 
-Liste der Personen, gegen die sich die Finanzsanktionen
-und Reiserestriktionen richten
+Liste der natürlichen Personen, gegen die sich die Finanzsanktionen
+und Reiserestriktionen richten11
 1.
 
 2.
@@ -317,6 +309,7 @@ und Reiserestriktionen richten
 6.
 
 10
+11
 
 Name
 
@@ -381,7 +374,9 @@ die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
 
-Fassung gemäss Ziff. I der V des EVD vom 2. Aug. 2007 (AS 2007 3797).
+Fassung gemäss Ziff. I der V des EVD vom 11. Aug. 2008, in Kraft seit 14. Aug. 2008
+(AS 2008 3879).
+Die Liste beginnt ab Eintrag 132 wieder mit Buchstabe A.
 
 7
 
@@ -565,11 +560,9 @@ Verteidigungskräfte
 Simbabwes, General
 (ehemaliger Befehlshaber
 der Armee, Generalleutnant), geb. 25.8.1956
-Vorsitzender der
-simbabwischen Wahlkommission (Richter am
-Obersten Gerichtshof und
-Vorsitzender der
-umstrittenen Wahlkreisgrenzenkommission),
+Vorsitzender der simbabwischen Wahlkommission
+(Richter am Obersten Gerichtshof und Vorsitzender
+der umstrittenen Wahlkreisgrenzenkommission),
 geb. am 4.6.1953
 Gouverneur der Provinz
 Masvingo (ehemaliger
@@ -868,7 +861,8 @@ Präsidentin des Senats,
 Mitglied der ZANU (PF),
 geb. am 11.7.1943
 ehemalige Stellvertretende
-Ministerin für Jugendentwicklung, Gleichstellungsfragen und Beschäftigungsförderung,
+Ministerin für Jugendentwicklung, Gleichstellungsfragen und
+Beschäftigungsförderung,
 geb. am 4.4.1941
 Vorsitzender des Medieninformationsausschusses
 
@@ -1095,9 +1089,8 @@ des Inneren (ehemaliger
 solches für Handlungen mitverStellvertretender Aussenantwortlich, die die Demokratie,
 minister), geb. am
 die Achtung der Menschenrechte
-21.4.1951 in Mhute Kraal
-und die Rechtsstaatlichkeit
-— Zvishavane
+21.4.1951 in Mhute Kraal – und die Rechtsstaatlichkeit
+Zvishavane
 ernsthaft untergraben.
 Matshiya, Melusi
 Staatssekretär, Ministerium Regierungsmitglied und als
@@ -1342,9 +1335,8 @@ die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
 Ehefrau des Regierungschefs und
-als solche für Handlungen mitverantwortlich, die die
-Demokratie, die Achtung der
-Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
+als solche für Handlungen mitverantwortlich, die die Demokratie, die Achtung der Menschenrechte und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 Ist als Mitglied des Politbüros der
 Regierung und ihrer Politik eng
 verbunden
@@ -1377,6 +1369,11 @@ T.R.
 Mumbengegwi,
 Samuel Creighton
 
+83.
+
+Mumbengegwi,
+Simbarashe
+
 Hochrangiges Ausschussmitglied im Politbüro der
 ZANU (PF), geb. am
 1.5.1949
@@ -1385,6 +1382,8 @@ Staatsminister für Einheimischenförderung
 (Indigenisation and
 Empowerment) geb. am
 23.10.1942
+Aussenminister, geb. am
+20.7.1945
 
 Angehöriger der Sicherheitskräfte
 und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die
@@ -1407,6 +1406,11 @@ solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 
 15
 
@@ -1417,14 +1421,6 @@ Aussenhandel
 Name
 
 Amt, sonstige Angaben
-
-83.
-
-Mumbengegwi,
-Simbarashe
-
-Aussenminister, geb. am
-20.7.1945
 
 84.
 
@@ -1466,15 +1462,10 @@ Mutiwekuziva,
 Kenneth
 Kaparadza
 
-16
+92.
 
-Gründe für die Eintragung
+Muzenda, Tsitsi V.
 
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
 Ehemaliger Finanzminister, Ehemaliges Regierungsmitglied
 geb. am 31.7.1941
 mit weiterhin engen Beziehungen
@@ -1529,6 +1520,16 @@ die Achtung der Menschenrechte
 am 27.5.1948
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
+Hochrangiges AusschussIst als Mitglied des Politbüros in
+mitglied im Politbüro der
+der Regierung und ihrer Politik
+ZANU (PF), geb. am
+eng verbunden
+28.10.1922
+
+16
+
+Gründe für die Eintragung
 
 946.209.2
 
@@ -1538,16 +1539,6 @@ Name
 
 Amt, sonstige Angaben
 
-Gründe für die Eintragung
-
-92.
-
-Muzenda, Tsitsi V.
-
-Ist als Mitglied des Politbüros in
-der Regierung und ihrer Politik
-eng verbunden
-
 93.
 
 Muzonzini, Elisha
@@ -1556,9 +1547,6 @@ Muzonzini, Elisha
 
 Mzembi, Walter
 
-Hochrangiges Ausschussmitglied im Politbüro der
-ZANU (PF), geb. am
-28.10.1922
 Brigadegeneral (ehemaliger
 Generaldirektor des
 Zentralen Nachrichtendienstes), geb. am
@@ -1592,6 +1580,13 @@ Nguni, Sylvester
 100.
 
 Nhema, Francis
+
+101.
+
+Nkomo, John
+Landa
+
+Gründe für die Eintragung
 
 Angehöriger der Sicherheitskräfte
 und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die
@@ -1647,6 +1642,15 @@ antwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
+Parlamentssprecher (eheRegierungsmitglied und als
+maliger Minister für
+solches für Handlungen mitverSonderaufgaben im Amt
+antwortlich, die die Demokratie,
+des Präsidenten), geb. am
+die Achtung der Menschenrechte
+22.8.1934
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 
 17
 
@@ -1660,20 +1664,16 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
-101.
-
-Nkomo, John
-Landa
-
-Parlamentssprecher (ehemaliger Minister für
-Sonderaufgaben im Amt
-des Präsidenten), geb. am
-22.8.1934
-
 102.
 
 Nyambuya,
 Michael Reuben
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 
 103.
 
@@ -1687,17 +1687,6 @@ Provinz Manicaland),
 geb. am 23.7.1955
 Stellvertretender Minister
 für Verkehr und Kommunikation
-
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
 
 104.
 
@@ -1747,6 +1736,11 @@ Stadtentwicklung
 Sakupwanya,
 Stanley
 
+111.
+
+Samkange, Nelson
+Tapera Crispen
+
 18
 
 Stellvertretender Sekretär
@@ -1762,6 +1756,8 @@ Stellvertretender Sekretär
 für Gesundheitsfragen und
 Wohlfahrt der Kinder im
 Politbüro der ZANU (PF)
+Gouverneur der Provinz
+Mashonaland-West
 
 Regierungsmitglied und als
 solches für Handlungen mitverantwortlich, die die Demokratie,
@@ -1795,6 +1791,9 @@ ernsthaft untergraben.
 Ist als Mitglied des Politbüros in
 der Regierung und ihrer Politik
 eng verbunden
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse gegen
+die Menschenrechte
 
 946.209.2
 
@@ -1806,115 +1805,132 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
-111.
-
-Samkange, Nelson
-Tapera Crispen
-
-Gouverneur der Provinz
-Mashonaland-West
-
 112.
 
 Sandi oder Sachi,
 E. (?)
 
-Enge Beziehungen zur Regierung
-und einer der Hauptverantwortlichen für schwere Verstösse gegen
-die Menschenrechte
-Ist als Mitglied des Politbüros in
-der Regierung und ihrer Politik
-eng verbunden
-Ist als Mitglied des Politbüros in
-der Regierung und ihrer Politik
-eng verbunden
-
 113.
+
+Savanhu, Tendai
+
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
 
 114.
 
-115.
-
-116.
-
-117.
-
-118.
-
-119.
-
-120.
+Sekeramayi,
+Sydney (auch
+bekannt als Sidney)
+Tigere
 
 Stellvertretende Sekretärin
 für Frauenfragen im Politbüro der ZANU (PF)
-Savanhu, Tendai
 Stellvertretender Sekretär
 für Verkehr und soziale
 Wohlfahrt der ZANU (PF),
 geb. am 21.3.1968
-Sekeramayi,
-Verteidigungsminister, geb. Regierungsmitglied und als
-Sydney (auch
+Verteidigungsminister, geb.
 am 30.3.1944
-solches für Handlungen mitverbekannt als Sidney)
-antwortlich, die die Demokratie,
-Tigere
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
+
+115.
+
 Sekeremayi,
-Wahlleiter
-Enge Beziehungen zur Regierung
 Lovemore
-und Mittäterschaft bei der
-Planung und Ausführung
-repressiver staatlicher Massnahmen
+
+Wahlleiter
+
+116.
+
 Shamu, Webster
-Staatsminister für UmRegierungsmitglied und als
-setzung politischer Entsolches für Handlungen mitverscheidungen (ehemaliger
-antwortlich, die die Demokratie,
-Staatsminister für Umdie Achtung der Menschenrechte
-setzung politischer Entund die Rechtsstaatlichkeit
-scheidungen im Amt des
-ernsthaft untergraben.
+
+117.
+
+Shamuyarira,
+Nathan
+Marwirakuwa
+
+118.
+
+Shiri, Perence
+
+Staatsminister für Umsetzung politischer Entscheidungen (ehemaliger
+Staatsminister für Umsetzung politischer Entscheidungen im Amt des
 Präsidenten), geb. am
 6.6.1945
-Shamuyarira,
 Sekretär für Information
-Ist als Mitglied des Politbüros in
-Nathan
 und Öffentlichkeitsarbeit
-der Regierung und ihrer Politik
-Marwirakuwa
 im Politbüro der ZANU
-eng verbunden
 (PF), geb. am 29.9.1928
-Shiri, Perence
 Marschall der Luftwaffe,
-Mitglied der Sicherheitskräfte
 geb. am 1.11.1955
-und Mittäterschaft bei der
-Planung und Ausführung
-repressiver staatlicher Massnahmen
+
+119.
+
 Shumba, Isaiah
-Stellvertretender Minister
-Regierungsmitglied und als
 Masvayamwando
+
+Stellvertretender Minister
 für Bildung, Sport und
-solches für Handlungen mitverKultur, geb. am 3.1.1949
-antwortlich, die die Demokratie,
+Kultur, geb. am 3.1.1949
+
+120.
+
+Sibanda, Jabulani
+
+ehemaliger Vorsitzender
+des Nationalen Verbandes
+der Kriegsveteranen,
+geb. am 31.12.1970
+
+121.
+
+Sibanda, Misheck
+Julius Mpande
+
+Kabinettschef (Nachfolger
+von Charles Utete –
+Nr. 126), geb. am 3.5.1949
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Sibanda, Jabulani
-ehemaliger Vorsitzender
 Enge Beziehungen zur Regierung
-des Nationalen Verbandes
 und Mittäterschaft bei der
-der Kriegsveteranen,
 Planung und Ausführung
-geb. am 31.12.1970
 repressiver staatlicher Massnahmen
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+Mitglied der Sicherheitskräfte
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Enge Beziehungen zur Regierung
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 
 19
 
@@ -1926,14 +1942,7 @@ Name
 
 Amt, sonstige Angaben
 
-121.
-
-Sibanda, Misheck
-Julius Mpande
-
-Kabinettschef (Nachfolger
-von Charles Utete –
-Nr. 126), geb. am 3.5.1949
+Gründe für die Eintragung
 
 122.
 
@@ -1941,6 +1950,10 @@ Sibanda, Phillip
 Valerio (auch
 bekannt als
 Valentine)
+
+Befehlshaber der
+Nationalen Armee
+Simbabwes, Generalleutnant, geb. am 25.8.1956
 
 123.
 
@@ -1950,9 +1963,31 @@ Sikosana, Absolom
 
 Stamps, Timothy
 
+Sekretär für Jugendfragen
+im Politbüro der ZANU
+(PF)
+Berater für Gesundheitsfragen im Amt des
+Präsidenten, geb. am
+15.10.1936
+
 125.
 
 Tawengwa, Solomon Chirume
+
+Mitglied der Sicherheitskräfte
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+Enge Beziehungen zur Regierung
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
 
 126.
 
@@ -1974,47 +2009,27 @@ Zimonte, Paradzai
 
 Zhuwao, Patrick
 
+131.
+
+Zvinavashe, Vitalis
+
+132.
+
+Abu Basutu
+
 20
 
-Gründe für die Eintragung
+Stellvertretender Sekretär
+für Finanzen im Politbüro
+der ZANU (PF), geb. am
+15.6.1940
+Staatsminister für staatliche
+Unternehmen (ehemaligerStellvertretender
+Minister für Wirtschaftsentwicklung)
 
 Regierungsmitglied und als
 solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Befehlshaber der
-Mitglied der Sicherheitskräfte
-Nationalen Armee
-und Mittäterschaft bei der
-Simbabwes, GeneralPlanung und Ausführung
-leutnant, geb. am 25.8.1956 repressiver staatlicher Massnahmen
-Sekretär für Jugendfragen
-Ist als Mitglied des Politbüros in
-im Politbüro der ZANU
-der Regierung und ihrer Politik
-(PF)
-eng verbunden
-Berater für GesundheitsEnge Beziehungen zur Regierung
-fragen im Amt des
-und Mittäterschaft bei der
-Präsidenten, geb. am
-Planung und Ausführung
-15.10.1936
-repressiver staatlicher Massnahmen
-Stellvertretender Sekretär
-Ist als Mitglied des Politbüros in
-für Finanzen im Politbüro
-der Regierung und ihrer Politik
-der ZANU (PF), geb. am
-eng verbunden
-15.6.1940
-Staatsminister für staatliche Regierungsmitglied und als
-Unternehmen (ehemaliger
-solches für Handlungen mitverStellvertretender Minister
-antwortlich, die die Demokratie,
-für Wirtschaftsentwickdie Achtung der Menschenrechte
-lung)
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
 Vorsitzender des Präsidial- Enge Beziehungen zur Regierung
@@ -2041,12 +2056,133 @@ Mugabes)
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
+Mitglied des Politbüros der Mitglied der Sicherheitskräfte
+ZANU (PF), Ausschuss für und Mittäterschaft bei der
+Einheimischenförderung
+Planung und Ausführung
+(Indigenisation and
+repressiver staatlicher MassEmpowerment), geb. am
+nahmen
+27.9.1943
+Generalleutnant (LuftAm Wahlterror beteiligt
+waffe), Süd-Matabeleland
 
 946.209.2
 
 Massnahmen gegenüber Simbabwe
 
-131.
+Name
+
+133.
+134.
+135.
+
+136.
+137.
+
+138.
+
+139.
+
+140.
+141.
+142.
+143.
+144.
+
+145.
+146.
+147.
+148.
+149.
+150.
+151.
+
+Amt, sonstige Angaben
+
+Chimedza, Paul
+
+Dr., Vorsitzender des
+simbabwischen Zweigs des
+Weltärztebundes
+Chingoka, Peter
+Leiter des simbabwischen
+Cricketverbands
+Chinotimba, Joseph Stellvertretender Vorsitzender der simbabwischen
+Veteranen des Nationalen
+Befreiungskriegs, Milizführer der ZANU-PF
+Chipwere
+Oberst, Süd-Bindura
+Chiremba, Mirirai
+Leiter der Finanzfahndungsstelle der Zentralbank
+(Reserve Bank of Zimbabwe, RBZ)
+Chiwenga,
+Geschäftsfrau und Ehefrau
+Jocelyne
+des Befehlshabers der
+simbabwischen Streitkräfte
+(General Chiwenga)
+Dube, Tshingo
+Managing Director/Chief
+Executive Officer der
+Zimbabwe Defence Industries und Parlamentskandidat der ZANU-PF
+Gono, Gideon
+Zentralbankgouverneur
+Gurira, C. T.
+Oberst, Mhondoro Mubaira
+Gwekwerere
+Oberst, Chinhoyi
+Huni, Munyaradzi
+Journalist bei der regierungsnahen Staatszeitung
+«The Herald»
+Jangara, Thomsen
+Polizeirat/Polizeioberrat,
+Einsatzleiter mit Stützpunkt
+in Southerton, Befehlsgewalt über Süd-Harare
+Karakadzai
+Generalleutnant (Luftwaffe), Provinz Harare
+Kazembe, Joyce
+[Stellvertretende] Vizepräsidentin der Wahlkommission von Simbabwe (ZEC)
+Kereke,
+Hauptberater des ZentralMunyaradzi
+bankgouverneurs Gideon
+Gono
+Khumalo
+Brigadegeneral, NordMatabeleland
+Kwenda, R.
+Mashava, G.
+Mhonda, F.
+
+Major, Ost-Zaka
+Oberst, Zentral-Chiredzi
+Oberst, Rushinga
+
+Gründe für die Eintragung
+
+Weigerte sich, der Oppositionspartei MDC angehörenden
+Opfern zu helfen
+Unterstützte öffentlich den
+Wahlterror
+
+Am Wahlterror beteiligt
+
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Mitanstifter des Wahlterrors
+An den Gewaltakten vom März
+2007 beteiligt
+Am Wahlterror beteiligt
+
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+
+21
+
+946.209.2
+
+Aussenhandel
 
 Name
 
@@ -2054,24 +2190,193 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
-Zvinavashe, Vitalis
+152.
 
-Mitglied des Politbüros der
-ZANU (PF), Ausschuss für
-Einheimischenförderung
-(Indigenisation and
-Empowerment), geb. am
-27.9.1943
+Moyo, Gilbert
 
-Mitglied der Sicherheitskräfte
-und Mittäterschaft bei der
-Planung und Ausführung
-repressiver staatlicher Massnahmen
+«Kriegsveteran», Milizführer der ZANU-PF
 
-21
+153.
+
+Mpabanga
+
+154.
+
+Muchena
+
+155.
+
+Muchono
+
+156.
+157.
+158.
+
+Mutsvunguma
+Mzilikazi, M.
+Nyikayaramba, D.
+
+159.
+
+Patel, Bharat
+
+160.
+
+Rangwani, Dani
+
+Oberstleutnant, OstMwenezi
+Generalleutnant (Luftwaffe), Midlands
+Oberstleutnant, WestMwenezi
+Oberst, Headlands
+Oberst, Zentral-Buhera
+Brigadegeneral, OstMaschonaland
+Neuer amtierender Generalstaatsanwalt
+Kriminalhauptkommissar
+
+An zahlreichen Straftaten im
+West-Maschonaland
+(Chegutu) beteiligt
+Am Wahlterror beteiligt
+
+161.
+
+Rugeje, E. A.
+
+162.
+163.
+
+Rungani
+Shungu
+
+164.
+165.
+
+Sibanda, C.
+Sigauke
+
+166.
+
+Tarumbwa
+
+167.
+
+Tonderai Matibiri,
+Innocent
+
+168.
+
+Zvayi, Caesar
+
+22
+
+Generalmajor, Provinz
+Masvingo
+Brigadegeneral A. D.
+Brigadegeneral, ZentralMaschonaland
+Oberst, Provinz Bulawayo
+Brigadegeneral, Provinz
+Mash West
+Brigadegeneral, Manicaland and Süd-Mutare
+Stellvertretender Leiter der
+Polizeibehörde (Mugabes
+Neffe oder ‚enger Cousin’,
+wurde als künftiger Leiter
+der Polizeibehörde auf der
+Führungsebene eingesetzt)
+Journalist bei der regierungsnahen Staatszeitung
+«The Herald»
+
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+
+Beteiligt an Folter und Inhaftierung von MDC-Aktivisten und an
+den Gewaltakten vom März 2007
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+Am Wahlterror beteiligt
+An den Gewaltakten vom März
+2007 beteiligt
+
+Mitanstifter des Wahlterrors
 
 946.209.2
 
-22
+Massnahmen gegenüber Simbabwe
+
+Liste der juristischen Personen, gegen die sich die
+Finanzsanktionen richten
+Name
+
+Adresse
+
+169.
+
+Cold Comfort Farm 7 Cowie Road, Tynwald,
+Trust Co-operative Harare, Zimbabwe
+
+170.
+
+Jongwe Printing
+and Publishing
+Company (PVT)
+Ltd.
+alias
+Jongwe Company
+(PVT) Ltd.
+alias
+Jongwe printing
+and publishing
+company
+Zidco Holdings
+alias
+Zidco Holdings
+(PVT) Ltd.
+Zimbabwe Defence
+Industries (PVT)
+Ltd.
+
+171.
+
+172.
+
+Gründe für die Eintragung
+
+Eigentümer: Didymus Mutasa,
+Mitbeteiligung von Grace
+Mugabe
+a) 14 Austin Road, Covent- Verlag der Zanu-PF
+ry Road, Workington,
+Harare, Zimbabwe
+b) PO Box 5988, Harare,
+Zimbabwe
+
+PO Box 1275, Harare,
+Zimbabwe
+
+Finanz-Holdinggesellschaft der
+Zanu-PF
+
+10th Floor, Trustee House,
+55 Samora Machel Avenue,
+PO Box 6597, Harare,
+Zimbabwe
+
+Unter alleiniger Kontrolle der
+Regierung Simbabwes, zur
+Unternehmensleitung gehören
+Leo Mugabe und Solomon
+Mujuru
+
+23
+
+946.209.2
+
+24
 
 Aussenhandel
