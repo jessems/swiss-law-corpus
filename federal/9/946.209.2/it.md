@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2007-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20070803/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20070803-it-pdf-a.pdf"
+version: "2008-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20080814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20080814-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 3 agosto 2007)
+del 19 marzo 2002 (Stato 14 agosto 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -289,8 +289,8 @@ Provvedimenti nei confronti dello Zimbabwe
 Allegato 210
 (art. 2 cpv. 1 e 2 nonché art. 4 cpv. 1)
 
-Elenco delle persone interessate dalle sanzioni finanziarie
-e dal divieto di entrata e transito in Svizzera
+Elenco delle persone fisiche interessate dalle sanzioni finanziarie
+e dal divieto di entrata e transito in Svizzera11
 Nome
 
 Carica, altre informazioni
@@ -361,6 +361,10 @@ data di nascita 7.4.1957
 
 Charamba, George
 
+Segretario permanente,
+Ministero dell’informazione e della propaganda,
+data di nascita 4.4.1963
+
 7.
 
 Charumbira,
@@ -370,11 +374,6 @@ Fortune Zefanaya
 
 Chigudu, Tinaye
 
-Segretario permanente,
-Ministero
-dell’informazione e della
-propaganda, data di nascita
-4.4.1963
 Ex Vice Ministro degli enti
 locali, dei lavori pubblici e
 dell’edilizia abitativa, data
@@ -382,6 +381,7 @@ di nascita 10.6.1962
 Governatore della provincia di Manicaland
 
 10
+11
 
 Membro delle forze di sicurezza e
 responsabile di gravi violazioni
@@ -402,7 +402,9 @@ Ha legami con il governo ed è
 responsabile di gravi violazioni
 dei diritti umani.
 
-Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3797).
+Nuovo testo giusta il n. I dell’O del DFE dell'11 ago. 2008, in vigore dal 14 ago. 2008
+(RU 2008 3879).
+L’elenco ricomincia con la lett. A dal n. 132.
 
 7
 
@@ -1034,56 +1036,14 @@ Matiza, Joel Biggie
 
 58.
 
-Matonga, Brighton
-
-Vice Ministro
-dell’informazione e della
-propaganda, data di nascita
-1969
-
 59.
-
-Matshalaga, Obert
 
 60.
 
-Matshiya, Melusi
-(Mike)
-
-Vice Ministro dell’interno
-(ex Ministro degli esteri),
-data di nascita 21.4.1951,
-luogo di nascita Mhute
-Kraal — Zvishavane
-Segretario permanente,
-Ministero dell’interno
-
 61.
-
-Mavhaire,
-Dzikamai
-
-Membro del Comitato del
-Politburo dello ZANU (PF)
-
 62.
 
-Mbiriri, Partson
-
-Segretario permanente,
-Ministero degli enti locali,
-dei lavori pubblici e dello
-sviluppo urbano.
-
 63.
-
-Midzi, Amos
-Ministro delle attività
-Bernard (Mugenva) minerarie e dello sviluppo
-minerario (ex Ministro
-dell’energia e dello
-sviluppo energetico), data
-di nascita 4.7.1952
 
 12
 
@@ -1109,34 +1069,59 @@ tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo stato di diritto.
+Matonga, Brighton Vice Ministro dell’informa- Membro del governo e, come
+zione e della propaganda,
+tale, coinvolto in attività che
+data di nascita 1969
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Matshalaga, Obert Vice Ministro dell’interno
 Membro del governo e, come
+(ex Ministro degli esteri),
+tale, coinvolto in attività che
+data di nascita 21.4.1951,
+costituiscono una seria minaccia
+luogo di nascita Mhute
+per la democrazia, il rispetto dei
+Kraal – Zvishavane
+diritti umani e lo stato di diritto.
+Matshiya, Melusi
+Segretario permanente,
+Membro del governo e, come
+(Mike)
+Ministero dell’interno
 tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo stato di diritto.
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo stato di diritto.
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo stato di diritto.
+Mavhaire,
+Membro del Comitato del
 Membro del Politburo e, come
-tale, strettamente legato al
+Dzikamai
+Politburo dello ZANU (PF) tale, strettamente legato al
 governo e alla sua politica.
+Mbiriri, Partson
+Segretario permanente,
 Membro del governo e, come
-tale, coinvolto in attività che
+Ministero degli enti locali, tale, coinvolto in attività che
+dei lavori pubblici e dello
 costituiscono una seria minaccia
+sviluppo urbano.
 per la democrazia, il rispetto dei
 diritti umani e lo stato di diritto.
 Membro del governo e, come
+Midzi, Amos
+Ministro delle attività
+Bernard (Mugenva) minerarie e dello sviluppo
 tale, coinvolto in attività che
+minerario (ex Ministro
 costituiscono una seria minaccia
+dell’energia e dello
 per la democrazia, il rispetto dei
+sviluppo energetico), data
 diritti umani e lo stato di diritto.
+di nascita 4.7.1952
 
 Provvedimenti nei confronti dello Zimbabwe
 
@@ -2056,6 +2041,38 @@ l’indigenizzazione e
 l’emancipazione, data di
 nascita 27.9.1943
 
+132.
+
+Abu Basutu
+
+136.
+
+Vice maresciallo
+dell’aeronautica, Matebeleland meridionale
+Chimedza, Paul
+Dr., Presidente della
+sezione zimbabwana
+dell’Associazione medica
+mondiale
+Chingoka, Peter
+Presidente della Federazione di cricket dello Zimbabwe
+Chinotimba, Joseph Vice presidente
+dell’associazione dei
+veterani della guerra di
+liberazione dello Zimbabwe, capo milizia dello
+Zanu-PF
+Chipwere
+Col., Bindura meridionale
+
+137.
+
+Chiremba, Mirirai
+
+133.
+
+134.
+135.
+
 Membro delle forze di sicurezza e
 responsabile di gravi violazioni
 della libertà di riunione pacifica.
@@ -2072,11 +2089,362 @@ Ex membro delle forze di
 sicurezza; partecipa alla definizione o all’attuazione della
 politica repressiva del governo ed
 è membro del Politburo.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Si è rifiutato di prestare soccorso
+alle vittime dell’MDC (opposizione).
+Ha sostenuto pubblicamente gli
+atti di terrore durante la campagna elettorale.
+
+Ha commesso atti di terrore
+durante la campagna elettorale.
+
+Capo dell’unità di informazione finanziaria della
+Banca centrale (Reserve
+Bank of Zimbabwe, RBZ)
 
 19
 
 946.209.2
 
+Commercio con l’estero
+
+Nome
+
+Carica, altre informazioni
+
+138.
+
+Chiwenga,
+Jocelyne
+
+139.
+
+Dube, Tshingo
+
+140.
+
+Gono, Gideon
+
+141.
+
+Gurira, C. T.
+
+142.
+
+Gwekwerere
+
+143.
+
+Huni, Munyaradzi
+
+144.
+
+Jangara, Thomsen
+
+145.
+
+Karakadzai
+
+146.
+
+Kazembe, Joyce
+
+147.
+
+Kereke,
+Munyaradzi
+
+148.
+
+Khumalo
+
+149.
+
+Kwenda, R.
+
+150.
+
+Mashava, G.
+
+151.
+
+Mhonda, F.
+
+152.
+
+Moyo, Gilbert
+
+153.
+
+Mpabanga
+
+154.
+
+Muchena
+
+155.
+
+Muchono
+
+Donna d’affari e moglie del
+comandante delle forze di
+difesa dello Zimbabwe
+(Generale Chiwenga)
+Presidente e amministratore
+delegato della Zimbabwe
+Defence Industries e
+candidato parlamentare
+dello ZANU-PF
+Governatore della Banca
+centrale (Reserve Bank of
+Zimbabwe, RBZ)
+Col., Mhondoro Mubaira
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Col., Chinhoyi
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Giornalista presso il
+Istigatore di atti di terrore durante
+quotidiano ufficiale progo- la campagna elettorale.
+vernativo «The Herald»
+Vice commissaHa commesso atti di violenza nel
+rio/commissario principale, marzo 2007.
+capo della polizia con sede
+a Southerton, responsabile
+della zona di Harare sud
+Vice maresciallo
+Ha commesso atti di terrore
+dell’aeronautica, Provincia durante la campagna elettorale.
+metropolitana di Harare
+Vicepresidente [aggiunto]
+della commissione elettorale dello Zimbabwe (ZEC)
+Consulente principale del
+governatore della Banca
+centrale Gideon Gono
+Brig. Gen., Matebeleland
+Ha commesso atti di terrore
+settentrionale
+durante la campagna elettorale.
+Magg., Zaka orientale
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Col., Chiredzi centrale
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Col., Rushinga
+Ha commesso atti di terrore
+durante la campagna elettorale.
+«Veterano di guerra», capo Coinvolto in numerosi crimini nel
+milizia dello Zanu-PF
+Mashonaland occidentale (Chegutu).
+Ten. Col., Mwenezi orien- Ha commesso atti di terrore
+tale
+durante la campagna elettorale.
+Vice maresciallo
+Ha commesso atti di terrore
+dell’aeronautica, Midlands durante la campagna elettorale.
+Ten. Col., Mwenezi occiHa commesso atti di terrore
+dentale
+durante la campagna elettorale.
+
 20
 
+Motivi dell’inserimento nell’elenco
+
+Provvedimenti nei confronti dello Zimbabwe
+
+946.209.2
+
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
+156.
+
+Mutsvunguma
+
+Col., Headlands
+
+157.
+
+Mzilikazi, M.
+
+Col., Buhera centrale
+
+158.
+
+Nyikayaramba, D.
+
+159.
+
+Patel, Bharat
+
+160.
+
+Rangwani, Dani
+
+Brig. Gen., Mashonaland
+orientale
+Nuovo procuratore generale ad interim
+Ispettore investigativo
+
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+
+161.
+
+Rugeje, E. A.
+
+162.
+
+Rungani
+
+163.
+
+Shungu
+
+164.
+
+Sibanda, C.
+
+165.
+
+Sigauke
+
+166.
+
+Tarumbwa
+
+167.
+
+Tonderai Matibiri,
+Innocent
+
+168.
+
+Zvayi, Caesar
+
+Magg. Gen., Provincia di
+Masvingo
+Generale di brigata in
+pensione
+Brig. Gen., Mashonaland
+centrale
+Col., Provincia di Bulawayo
+Brig. Gen., Provincia di
+Mash West
+Brig. Gen., Manicaland e
+Mutare meridionale
+Vice commissario di
+polizia (nipote o «cugino
+stretto» di Mugabe, promosso a un grado superiore
+per poter diventare il
+prossimo commissario di
+polizia)
+Giornalista presso il
+quotidiano ufficiale progovernativo «The Herald»
+
+Coinvolto nella tortura e nella
+detenzione di attivisti dell’MDC;
+autore di atti di violenza nel
+marzo 2007.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di terrore
+durante la campagna elettorale.
+Ha commesso atti di violenza nel
+marzo 2007.
+
+Istigatore di atti di terrore durante
+la campagna elettorale.
+
+Elenco delle persone giuridiche interessate dalle sanzioni finanziarie
+169.
+170.
+
+Nome
+
+Indirizzo
+
+Motivi dell’inserimento nell’elenco
+
+Cold Comfort Farm
+Trust Co-operative
+Jongwe Printing
+and Publishing
+Company (PVT)
+Ltd.
+alias
+Jongwe Company
+(PVT) Ltd.
+alias
+
+7 Cowie Road, Tynwald,
+Harare, Zimbabwe
+a) 14 Austin Road, Coventry Road, Workington,
+Harare, Zimbabwe
+b) PO Box 5988, Harare,
+Zimbabwe
+
+Di proprietà di Didymus Mutasa.
+È coinvolta anche Grace Mugabe.
+Braccio editoriale dello Zanu-PF.
+
+21
+
+946.209.2
+
+Nome
+
+171.
+
+172.
+
+22
+
+Jongwe printing
+and publishing
+company
+Zidco Holdings
+alias
+Zidco Holdings
+(PVT) Ltd.
+Zimbabwe Defence
+Industries (PVT)
+Ltd.
+
 Commercio con l’estero
+
+Indirizzo
+
+Motivi dell’inserimento nell’elenco
+
+PO Box 1275, Harare,
+Zimbabwe
+
+Holding finanziaria dello ZanuPF.
+
+10th Floor, Trustee House,
+55 Samora Machel Avenue,
+PO Box 6597, Harare,
+Zimbabwe
+
+Interamente posseduta dal governo dello Zimbabwe. Fra i direttori
+figurano Leo Mugabe e Solomon
+Mujuru.

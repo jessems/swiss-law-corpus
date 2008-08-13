@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2007-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20070803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20070803-fr-pdf-a.pdf"
+version: "2008-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20080814/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20080814-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 3 août 2007)
+du 19 mars 2002 (Etat le 14 août 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -406,7 +406,8 @@ locale, des travaux publics dernier.
 et du logement, né le
 10.6.1962
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3797).
+Nouvelle teneur selon le ch. I de l’O du DFE du 11 août 2008, en vigueur depuis le
+14 août 2008 (RO 2008 3879).
 
 7
 
@@ -2093,10 +2094,6 @@ répression menée par l’Etat.
 
 Veterai, Edmore
 
-129.
-
-Zimonte, Paradzai
-
 Président du comité
 présidentiel de révision
 foncière (anciennement:
@@ -2108,23 +2105,22 @@ Harare
 Directeur de
 l’administration pénitentiaire, né le 4.3.1947
 
+129.
+
 130.
-
-Zhuwao, Patrick
-
-Vice-ministre des sciences
-et de la technologie (NB:
-neveu de Mugabe)
 
 131.
 
-Zvinavashe, Vitalis
+132.
+133.
 
-Politburo de la ZANU-PF,
-comité chargé de
-l’indigénisation et de
-l’émancipation, né le
-27.9.1943
+134.
+135.
+
+136.
+137.
+
+138.
 
 20
 
@@ -2132,19 +2128,431 @@ Membre des forces de sécurité et
 portant une large responsabilité
 dans les graves violations de la
 liberté de réunion pacifique.
+Zimonte, Paradzai
 Membre des forces de sécurité et
 complice de l’élaboration ou la
 mise en œuvre de la politique de
 répression menée par l’Etat.
-Membre du gouvernement et
+Zhuwao, Patrick
+Vice-ministre des sciences Membre du gouvernement et
+et de la technologie (NB:
 participant, en tant que tel, à des
+neveu de Mugabe)
 activités portant gravement
 atteinte à la démocratie, au
 respect des droits de l’homme et
 à l’Etat de droit.
-Ancien membre des forces de
+Zvinavashe, Vitalis Politburo de la ZANU-PF, Ancien membre des forces de
+comité chargé de
 sécurité et complice de
+l’indigénisation et de
 l’élaboration ou de la mise en
+l’émancipation, né le
 œuvre de la politique de
+27.9.1943
 répression menée par l’Etat et
 membre du Politburo.
+Abu Basutu
+Vice-général de corps
+A participé activement à la
+aérien, Matebeleland South campagne de terreur pendant la
+période électorale.
+Chimedza, Paul
+Dr., Président de la branche A refusé de venir en aide aux
+zimbabwéenne de
+victimes du MDC (parti
+l’Association médicale
+d’opposition).
+mondiale
+Chingoka, Peter
+Responsable de la FédéraA exprimé publiquement son
+tion zimbabwéenne de
+soutien à la campagne de terreur
+cricket
+pendant la période électorale.
+Chinotimba, Joseph Vice-président des anciens
+combattants de la guerre de
+libération nationale, chef
+des milices du ZANU-PF
+Chipwere
+Colonel, Bindura South
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+Chiremba, Mirirai
+Responsable de la cellule
+de renseignement financier
+de la Banque centrale
+(Reserve Bank of Zimbabwe, RBZ)
+Chiwenga, JoceFemme d’affaires et épouse
+lyne
+du commandant des forces
+de défense zimbabwéennes
+(général Chiwenga)
+
+Mesures à l’encontre du Zimbabwe
+
+Nom
+
+Fonction, autres informations
+
+139.
+
+Dube, Tshingo
+
+140.
+
+Gono, Gideon
+
+141.
+
+Gurira, C. T.
+
+PDG de Zimbabwe Defence Industries et candidat
+du parti ZANU-PF aux
+élections législatives
+Gouverneur de la Banque
+centrale (Reserve Bank of
+Zimbabwe, RBZ)
+Colonel, Mhondoro
+Mubaira
+
+142.
+
+Gwekwerere
+
+Colonel, Chinhoyi
+
+143.
+
+Huni, Munyaradzi
+
+144.
+
+Jangara, Thomsen
+
+145.
+
+Karakadzai
+
+146.
+
+Kazembe, Joyce
+
+147.
+
+Kereke, Munyaradzi
+
+148.
+
+Khumalo
+
+Journaliste au quotidien
+pro-gouvernemental «The
+Herald»
+Commissaire adjoint/
+principal, chef de la police
+basé à Southerton, commandant de la zone de
+Harare South
+Vice-général de corps
+aérien, Province de la
+Métropole de Harare
+Vice-président [adjoint] de
+la commission électorale
+du Zimbabwe (ZEC)
+Conseiller principal auprès
+du gouverneur de la Banque centrale, Gideon Gono
+Général de brigade, Matebeleland North
+
+149.
+
+Kwenda, R.
+
+Major, Zaka East
+
+150.
+
+Mashava, G.
+
+Colonel, Chiredzi Central
+
+151.
+
+Mhonda, F.
+
+Colonel, Rushinga
+
+152.
+
+Moyo, Gilbert
+
+«Ancien combattant», chef
+des milices du ZANU-PF
+
+153.
+
+Mpabanga
+
+Lieutenant-colonel, Mwenezi East
+
+154.
+
+Muchena
+
+Vice-général de corps
+aérien, Midlands
+
+946.209.2
+
+Raison de leur présence sur la liste
+
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A incité à la campagne de terreur
+pendant la période électorale.
+A participé aux actes de violence
+en mars 2007.
+
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+Impliqué dans de nombreux
+crimes à Mashonaland West
+(Chegutu).
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+
+21
+
+946.209.2
+
+Commerce extérieur
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+155.
+
+Muchono
+
+Lieutenant-colonel,
+Mwenezi West,
+
+156.
+
+Mutsvunguma
+
+Colonel, Headlands
+
+157.
+
+Mzilikazi, M.
+
+Colonel, Buhera Central
+
+158.
+
+Nyikayaramba, D.
+
+Général de brigade, Mashonaland East
+
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+A participé activement à la
+campagne de terreur pendant la
+période électorale.
+
+159.
+
+Patel, Bharat
+
+160.
+
+Rangwani, Dani
+
+Nouveau procureur-général
+par intérim
+Commissaire de police
+
+161.
+
+Rugeje, E. A.
+
+162.
+
+Rungani
+
+163.
+
+Shungu
+
+164.
+
+Sibanda, C.
+
+165.
+
+Sigauke
+
+166.
+
+Tarumbwa
+
+167.
+
+Tonderai Matibiri,
+Innocent
+
+168.
+
+Zvayi, Caesar
+
+22
+
+Impliqué dans la torture et la
+détention des militants du MDC,
+a participé aux actes de violence
+de mars 2007.
+Général de division,
+A participé activement à la
+Province de Masvingo
+campagne de terreur pendant la
+période électorale.
+Général de brigade à la
+A participé activement à la
+retraite
+campagne de terreur pendant la
+période électorale.
+Général de brigade, MasA participé activement à la
+honaland Central
+campagne de terreur pendant la
+période électorale.
+Colonel, Province de
+A participé activement à la
+Bulawayo
+campagne de terreur pendant la
+période électorale.
+Général de brigade ProA participé activement à la
+vince de Mash West
+campagne de terreur pendant la
+période électorale.
+Général de brigade, Mani- A participé activement à la
+caland et Mutare South
+campagne de terreur pendant la
+période électorale.
+Vice-commissaire de police A participé aux actes de violence
+(neveu ou «cousin proche» en mars 2007.
+de Mugabe, promu à un
+poste supérieur en vue de
+devenir le prochain chef de
+la police)
+Journaliste au quotidien
+A incité à la campagne de terreur
+pro-gouvernemental «The
+pendant la période électorale.
+Herald»
+
+946.209.2
+
+Mesures à l’encontre du Zimbabwe
+
+Liste des personnes morales soumises aux sanctions financières
+Nom
+
+Adresse
+
+169.
+
+Cold Comfort Farm 7 Cowie Road, Tynwald,
+Trust Co-operative Harare, Zimbabwe
+
+170.
+
+Jongwe Printing
+and Publishing
+Company (PVT)
+Ltd.
+alias
+Jongwe Company
+(PVT) Ltd.
+alias
+Jongwe printing
+and publishing
+company
+Zidco Holdings
+alias
+Zidco Holdings
+(PVT) Ltd.
+Zimbabwe Defence
+Industries (PVT)
+Ltd.
+
+171.
+
+172.
+
+a) 14 Austin Road, Coventry Road, Workington,
+Harare, Zimbabwe
+b) PO Box 5988, Harare,
+Zimbabwe
+
+Raison der leur présence sur la liste
+
+Appartenant à Didymus Mutasa,
+Grace Mugabe également impliquée.
+Bras éditorial du ZANU-PF.
+
+PO Box 1275, Harare,
+Zimbabwe
+
+Compagnie financière du
+ZANU-PF.
+
+10th Floor, Trustee House,
+55 Samora Machel Avenue,
+PO Box 6597, Harare,
+Zimbabwe
+
+Détenue à part entière par le
+gouvernement du Zimbabwe. Leo
+Mugabe et Solomon Mujuru font
+partie des directeurs.
+
+23
+
+946.209.2
+
+24
+
+Commerce extérieur
