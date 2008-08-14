@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.30"
 title: "Loi concernant le traitement des déchets"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/59265/fr"
+version: "2008-08-15"
+source: "https://www.lexfind.ch/tolv/59266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11218"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ octobre
 1986
 
 Loi
-concernant le traitement des déchets
+concernant le traitement des déchets (LTD)
 
-Etat en
-janvier 2001
+Etat au
+15 août 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux, du 8 octobre 19711),
@@ -217,6 +217,122 @@ y seront déposés.
 La délivrance de l'autorisation peut dépendre de la condition que la décharge
 soit ouverte à des tiers.
 
+IIIbis. Assainissement des sites pollués4)
+Principe
+
+Art. 16a5) L’Etat veille à l’assainissement des décharges contrôlées et des
+autres sites pollués par des déchets, conformément aux exigences du droit
+fédéral.
+
+Prise en charge
+des frais:
+a) principe
+
+Art. 16b6) Celui qui est à l’origine des mesures nécessaires assume les frais
+d’investigation, de surveillance et d’assainissement du site pollué.
+
+4)
+5)
+6)
+
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+
+3
+
+805.30
+b) décision
+
+Art. 16c7) L’Etat prend une décision de répartition des coûts lorsqu’une
+personne concernée l’exige ou qu’une autorité prend des mesures elle-même.
+
+c) par l’Etat
+
+Art. 16d8)
+
+1
+
+L’Etat prend à sa charge:
+
+a) les frais relatifs aux sites pollués ayant servi au stockage définitif de
+déchets urbains ou accueillant des stands de tir, sous déduction des
+montants versés par la Confédération pour le financement de
+l'établissement des cadastres, l'investigation, la surveillance et
+l'assainissement de ces sites;
+b) les mesures urgentes d’investigation et de sécurisation; l’action récursoire
+contre les tiers responsables demeure réservée;
+c) la part de frais due par les personnes à l’origine des mesures, qui ne
+peuvent être identifiées ou qui sont insolvables;
+d) les frais d'investigation, de surveillance et d'assainissement du site, lorsque
+le détenteur est non-responsable de la pollution et méconnaissait
+l'existence de la pollution au moment de l'acquisition du site;
+e) les frais de mesures d’investigation nécessaires si celle-ci révèle qu’un site
+inscrit au cadastre ou susceptible de l’être n’est pas pollué.
+2
+
+Les frais incombant à l’Etat sont financés par le biais d'une demande de crédit
+au Grand Conseil.
+Mesures
+provisionnelles
+
+Art. 16e9) 1En cas d’urgence ou si cela paraît nécessaire pour assurer la
+sécurité des personnes et des biens, l’autorité compétente peut prendre des
+mesures provisionnelles sans audition préalable et sans délai d’exécution.
+2
+
+Dans ce cas, il peut être formé opposition dans un délai de dix jours à
+compter de la notification de la décision.
+3
+
+L’opposition ne suspend pas l’exécution des mesures prises.
+
+Exécution par
+substitution
+
+Art. 16f10) 1L’autorité compétente peut décider de faire exécuter les décisions
+entrées en force aux frais de celui qui est à l’origine des mesures.
+2
+
+Cette exécution ne libère pas celui-ci des conséquences civiles ou pénales de
+son insoumission.
+3
+
+Les frais d’exécution font l’objet d’une décision.
+
+Inscription d’une
+hypothèque légale
+
+Art. 16g11) Les frais d’exécution par substitution sont garantis par une
+hypothèque légale, valable sans inscription, conformément aux articles 836 du
+code civil suisse12) et 99 de la loi concernant l’introduction du code civil suisse,
+du 22 mars 191013).
+
+7)
+
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+9)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+10)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+11)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+12)
+RS 210
+13)
+RSN 211.1
+8)
+
+4
+
+805.30
+Mesures
+d'information
+
+Art. 16h14) Les articles cadastraux qui sont portés à l'inventaire des sites
+pollués font l'objet d'une mention au registre foncier.
+
 IV. Collaboration intercantonale
 Accords
 
@@ -233,10 +349,6 @@ de leur ramassage ou de leur traitement.
 
 Quiconque fait construire une installation de traitement en finance la
 construction et l'exploitation.
-
-3
-
-805.30
 3
 
 Il en va de même pour l'équipement et les véhicules du service de
@@ -251,7 +363,7 @@ traitement
 Art. 19 1L'Etat peut accorder des subventions pour la construction,
 l'agrandissement ou la transformation d'installations de réception ou de
 traitement de déchets aux conditions prévues par la loi sur la protection des
-eaux, du 15 octobre 19844).
+eaux, du 15 octobre 198415).
 
 b) exploitation des
 installations
@@ -284,13 +396,25 @@ Frais des
 communes
 a) en général
 
-Art. 225) 1Les communes sont tenues de couvrir les frais de ramassage et
+Art. 2216) 1Les communes sont tenues de couvrir les frais de ramassage et
 d'incinération des déchets par la perception de taxes de nature causale,
 proportionnées en principe à la quantité de déchets produits.
 2
 
 Les autres frais liés au traitement des déchets, notamment ceux résultant du
 tri et de la valorisation, sont couverts par l'impôt.
+
+14)
+
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+RSN 805.10
+16)
+Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2001
+15)
+
+5
+
+805.30
 b) exploitation des
 installations
 pour les
@@ -308,25 +432,13 @@ nombre de leurs habitants.
 VI. Exécution
 Conseil d'Etat
 
-Art. 246) 1Le Conseil d'Etat est chargé d'édicter les dispositions d'application
+Art. 2417) 1Le Conseil d'Etat est chargé d'édicter les dispositions d'application
 de la présente loi; il arrête notamment les dispositions concernant:
 a) la détermination des déchets à valoriser ou à éliminer en se basant sur leur
 genre et leur nature;
 b) le mode d'élimination des déchets;
 c) les émoluments cantonaux;
 d) les bases servant au calcul des taxes et émoluments communaux.
-
-4)
-5)
-6)
-
-4
-
-RSN 805.10
-Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1er janvier 2001
-Teneur selon L du 5 octobre 1988 (RLN XIV 58)
-
-805.30
 2
 
 Le Conseil d'Etat peut édicter des prescriptions concernant des méthodes
@@ -369,6 +481,13 @@ Expropriation
 
 Art. 27 1Lorsque l'exécution des tâches prescrites par la loi l'exige, le Conseil
 d'Etat peut exercer le droit d'expropriation ou le conférer à des tiers.
+17)
+
+6
+
+Teneur selon L du 5 octobre 1988 (RLN XIV 58)
+
+805.30
 2
 
 Les emplacements nécessaires pour la construction d'installations
@@ -376,8 +495,8 @@ d'entreposage et de traitement des déchets sont d'intérêt public.
 3
 
 Le droit d'expropriation est régi par la loi fédérale sur l'expropriation, du 20
-juin 19307), complétée par l'article 58 de la loi fédérale sur la protection de
-l'environnement, du 7 octobre 19838).
+juin 193018), complétée par l'article 58 de la loi fédérale sur la protection de
+l'environnement, du 7 octobre 198319).
 Obligation de
 renseigner et
 secret de fonction
@@ -394,15 +513,6 @@ Art. 29 Si une autorité communale constate qu'une décision exécutoire n'est
 pas observée ou décèle un autre état de fait illicite, elle en informe
 immédiatement l'autorité cantonale compétente.
 
-7)
-8)
-
-RS 711
-RS 814.01
-
-5
-
-805.30
 Rétablissement de Art. 30 1L'autorité cantonale compétente ordonne à l'obligé de rétablir l'état
 l'état conforme aux
 de fait illicite conformément aux prescriptions.
@@ -435,8 +545,8 @@ Recours
 
 Art. 33 1Les décisions rendues en application de la présente loi sont
 susceptibles de recours, conformément à la loi sur l'organisation du Conseil
-d'Etat et de l'administration cantonale, du 22 mars 19839), et à la loi sur la
-procédure et la juridiction administratives, du 27 juin 197910).
+d'Etat et de l'administration cantonale, du 22 mars 198320), et à la loi sur la
+procédure et la juridiction administratives, du 27 juin 197921).
 2
 
 Toutefois, les décisions prises par les autorités communales doivent faire
@@ -449,6 +559,19 @@ canton contre des atteintes émanant des installations de traitement d'un
 canton voisin, au sens de l'article 56, alinéa 2, de la loi fédérale sur la
 protection de l'environnement, du 7 octobre 1983.
 
+18)
+
+RS 711
+RS 814.01
+20)
+RSN 152.100
+21)
+RSN 152.130
+19)
+
+7
+
+805.30
 VIII. Pénalités
 Amendes
 
@@ -475,19 +598,10 @@ d'entreposage et de traitement déjà en place, qui ne disposent d'aucune
 autorisation, doivent en obtenir une avant l'échéance d'un délai de deux ans à
 compter de la date d'entrée en vigueur de la présente loi.
 
-9)
-10)
-
-6
-
-RSN 152.100
-RSN 152.130
-
-805.30
 Abrogation
 
 Art. 37 La loi concernant le traitement des déchets solides, du 11 octobre
-197811), est abrogée.
+197822), est abrogée.
 
 Référendum et
 entrée en vigueur
@@ -505,9 +619,9 @@ fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 11 février 1987. L'entrée en vigueur est
 fixée avec effet au 1er février 1987.
-Approuvé par le Conseil fédéral le 15 janvier 1987.
+Loi approuvée par le Conseil fédéral le 15 janvier 1987.
 
-Disposition transitoire à la modification du 23 juin 199912)
+Disposition transitoire à la modification du 23 juin 199923)
 1
 
 Si à cette date une commune n'a pas édicté un arrêté instituant une taxe
@@ -519,10 +633,10 @@ sanction du Conseil d'Etat.
 A défaut, le Conseil d'Etat édictera un arrêté qui restera applicable jusqu'à
 l'entrée en vigueur d'un nouvel arrêté communal en bonne et due forme.
 
-11)
-12)
+22)
+23)
+
+8
 
 RLN VII 139
 FO 1999 N° 50
-
-7
