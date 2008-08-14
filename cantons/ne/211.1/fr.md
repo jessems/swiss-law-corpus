@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "211.1"
 title: "Loi concernant l'introduction du code civil suisse"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/62026/fr"
+version: "2008-08-15"
+source: "https://www.lexfind.ch/tolv/62028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11724"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 concernant l'introduction du code civil suisse (LICC)
 
 Etat au
-er
-1 septembre 2007
+15 août 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -1087,7 +1086,7 @@ Teneur selon L du 4 mai 1920
 19
 
 211.1
-Art. 9962) 1Sont garanties par une hypothèque légale, sans inscription, les
+Art. 99 1Sont garanties par une hypothèque légale, sans inscription, les
 créances suivantes dérivant du droit public:
 1. La part des impôts sur le revenu et la fortune, sur le bénéfice et le capital,
 qui se rapporte à des immeubles, de même que l'impôt foncier, l'impôt sur
@@ -1098,7 +1097,7 @@ cantonale d'assurance contre l'incendie;
 3. la contribution aux frais d'équipement due par les propriétaires aux
 communes ainsi que les contributions de plus-value due à l'Etat en
 application de la loi cantonale sur l'aménagement du territoire, du 2 octobre
-199163);
+199162);
 4. les indemnités de plus-value dues à l'Etat ou à la commune par les
 propriétaires de terrains compris dans un dessèchement décrété d'intérêt
 public;
@@ -1112,9 +1111,12 @@ réseau;
 public lorsque la restriction légale apportée au droit de propriété à la suite
 d'une expropriation matérielle pour cause d'utilité publique est supprimée ou
 atténuée;
-9.64)les dépenses supportées par les communes ou les créanciers
+9.63)les dépenses supportées par les communes ou les créanciers
 hypothécaires par suite des mesures ordonnées par substitution en
-application de la loi sur la police du feu, du 7 février 1996.
+application de la loi sur la police du feu (LFP), du 7 février 199664);
+10.65)les frais supportés par l’Etat par suite des mesures ordonnées par
+substitution en application de la loi concernant le traitement des déchets
+(LTD), du 13 octobre 198666).
 2
 
 Toutes ces hypothèques légales sont de même rang et priment les gages
@@ -1123,30 +1125,30 @@ immobiliers inscrits.
 
 Elles peuvent faire l'objet d'une mention au registre foncier.
 
-Art. 10065) 1Les immeubles que leurs propriétaires se proposent de grever de
+Art. 10067) 1Les immeubles que leurs propriétaires se proposent de grever de
 lettres de rente sont estimés:
 1. s'il s'agit d'un immeuble agricole, par l'autorité compétente prévue par la loi
 d'introduction de la loi fédérale sur le droit foncier rural, du 4 octobre 1993;
-2. s'il s'agit d'un immeuble non agricole, par l'autorité compétente prévue par
-la loi sur l'assurance des bâtiments, du 19 mai 193066).
 
 62)
 
-Teneur selon L du 24 juin 1986 (RSN 701.0), L du 26 janvier 1987 (RSN 710), L du 20
-novembre 1991 (RLN XVI 207), L du 2 octobre 1991 (RSN 701.0) et L du 21 mars 2000
-(RSN 631.0) avec effet au 1er janvier 2001
-63)
 RSN 701.0
-64)
 Introduit par L du 7 février 1996 (RSN 861.10)
+64)
+RSN 861.10
 65)
-Teneur selon L du 4 octobre 1993 (RSN 215.111)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 66)
-RLN I 596; actuellement L du 29 avril 2003 (RSN 863.10)
+RSN 805.30
+67)
+Teneur selon L du 4 octobre 1993 (RSN 215.111)
+63)
 
 20
 
 211.1
+2. s'il s'agit d'un immeuble non agricole, par l'autorité compétente prévue par
+la loi sur l'assurance des bâtiments, du 19 mai 193068).
 2
 
 Les dispositions concernant la convocation, la procédure et la rémunération
@@ -1154,10 +1156,10 @@ des commissions d'expertise chargées de l'évaluation des bâtiments, sont
 applicables.
 Art. 101 L'estimation est valable pour six mois; elle doit avoir lieu de nouveau
 si la lettre de rente n'est pas constituée dans ce délai.
-Art. 10267) (art. 885 du code civil suisse) Les registres publics constatant
+Art. 10269) (art. 885 du code civil suisse) Les registres publics constatant
 l'engagement du bétail sont tenus dans chaque district par l'office des
 poursuites et des faillites.
-Art. 10368)
+Art. 10370)
 Art. 104
 
 1
@@ -1177,7 +1179,7 @@ au registre du cadastre ou des hypothèques.
 
 En application de l'article 52 du titre final du code civil suisse, le Conseil d'Etat
 édictera, par voie d'arrêtés, les dispositions et règlements nécessaires.
-Art. 104a69) (art. 970a du code civil suisse) 1Les acquisitions de propriété
+Art. 104a71) (art. 970a du code civil suisse) 1Les acquisitions de propriété
 immobilière, à l'exception de celles faites par voie de succession, sont publiées
 dans la Feuille officielle.
 2
@@ -1194,7 +1196,7 @@ d) les parts de copropriété et de propriété par étages.
 
 Les acquisitions de petites surfaces ou de parts de copropriété ou de
 propriété par étages d'importance minime ne sont pas publiées.
-Art. 104b70)
+Art. 104b72)
 
 1
 
@@ -1205,28 +1207,30 @@ Le Conseil d'Etat fixe le délai de publication.
 Il définit les acquisitions de petites surfaces et de parts de copropriété ou de
 propriété par étages d'importance minime qui n'ont pas à être publiées.
 
-67)
-
-Teneur selon L du 22 décembre 1954
-Abrogé par L du 30 septembre 1991 (RLN XVI 559)
-69)
-Introduit par L du 29 juin 1993 (FO 1993 No 51)
-70)
-Introduit par L du 29 juin 1993 (FO 1993 No 51)
 68)
+
+RLN I 596; actuellement L du 29 avril 2003 (RSN 863.10)
+Teneur selon L du 22 décembre 1954
+70)
+Abrogé par L du 30 septembre 1991 (RLN XVI 559)
+71)
+Introduit par L du 29 juin 1993 (FO 1993 No 51)
+72)
+Introduit par L du 29 juin 1993 (FO 1993 No 51)
+69)
 
 21
 
 211.1
 CHAPITRE 6
 Des obligations
-Art. 10571)
-Art. 10672) Les enchères publiques sont régies par les dispositions du code
+Art. 10573)
+Art. 10674) Les enchères publiques sont régies par les dispositions du code
 de procédure civile.
 
 CHAPITRE 7
 De la preuve
-Art. 107 à 14473)
+Art. 107 à 14475)
 
 TITRE III
 Dispositions transitoires
@@ -1247,7 +1251,7 @@ auquel cas elle sera réduite à cette mesure.
 Art. 146 1La manière de faire cesser les indivisions forestières, lorsque le
 fonds et la recrue d'une forêt appartiennent à des propriétaires différents, est
 réglée par les dispositions des articles 91 à 100 de la loi forestière, du 18
-novembre 189774).
+novembre 189776).
 2
 
 Toutefois, l'article 650, alinéa 3, du code civil suisse est applicable.
@@ -1265,15 +1269,15 @@ enchères publiques.
 
 L'article 650, alinéa 3, du code civil suisse est applicable.
 
-71)
+73)
 
 Abrogé par D du 20 mars 1970
 Teneur selon D du 20 mars 1970
-73)
+75)
 Abrogés par le code de procédure civile, du 7 avril 1925
-74)
+76)
 Actuellement L du 6 février 1996, avec effet au 1er janvier 1997 (RSN 921.1)
-72)
+74)
 
 22
 
@@ -1322,12 +1326,12 @@ Art. 154 Les inscriptions hypothécaires valables et non périmées existant le
 31 décembre 1911, rendent imprescriptibles, conformément à l'article 807 du
 code civil suisse, les créances qu'elles garantissent et n'auront, dès cette date,
 plus besoin d'être renouvelées.
-Art. 15575)
+Art. 15577)
 Art. 156 Sont abrogés dès l'entrée en vigueur de la présente loi:
 1. le code civil neuchâtelois, du 27 janvier 1855;
 2. les articles 1 à 183, 201 à 216 du code rural, du 15 mai 1899;
 
-75)
+77)
 
 Abrogé par le code de procédure civile, du 7 avril 1925
 
@@ -1350,11 +1354,11 @@ qui entrera en vigueur le 1er janvier 1912.
 Loi promulguée par le Conseil d'Etat, le 1er juillet 1910 et approuvée par le
 Conseil fédéral le 6 août 1910.
 
-Disposition transitoire à la modification du 17 décembre 198476)
+Disposition transitoire à la modification du 17 décembre 198478)
 Les procédures en cours lors de l'entrée en vigueur de la présente loi restent
 soumises au droit ancien.
 
-76)
+78)
 
 24
 
@@ -1378,21 +1382,18 @@ Section 1
 
 Actes de procédure non contentieuse et
 décisions diverses .............................................
+Jugements rendus sur procédure contentieuse
+ordinaire ............................................................
 
 Section 2:
 
 1à5
-
-Jugements rendus sur procédure contentieuse
-ordinaire ............................................................
-
 6à8
+9 à 14
 
 CHAPITRE 2
 
 Autorités administratives ...............................
-
-9 à 14
 
 TITRE II
 
@@ -1416,56 +1417,28 @@ CHAPITRE 3
 Droit de la famille
 
 Section 1
-
-Régime matrimonial ...........................................
-
-24
-
 Section 2
-
-Retrait de l'autorité parentale ............................
-
-25 à 26
-
 Section 3
-
-Des autorités de tutelle ......................................
-
-27 à 29
-
 Section 4
-
-De l'interdiction ..................................................
-
-30 à 36
-
 Section 5
 
+Régime matrimonial ...........................................
+Retrait de l'autorité parentale ............................
+Des autorités de tutelle ......................................
+De l'interdiction ..................................................
 De l'administration de la tutelle ..........................
-
-37 à 47
 
 CHAPITRE 4
 
 Des successions
 
 Section 1
-
-Des héritiers à réserve ......................................
-
-48
-
 Section 2
-
-Des mesures de sûreté .....................................
-
-49 à 58
-
 Section 3
 
+Des héritiers à réserve ......................................
+Des mesures de sûreté .....................................
 Du partage .........................................................
-
-59 à 61
 
 CHAPITRE 5
 
@@ -1473,59 +1446,31 @@ Des droits réels
 
 Section 1
 
-Des parties intégrantes et des accessoires
-d'un immeuble ...................................................
-
-62
-
-De la distance à observer dans les
-constructions et du mur mitoyen ........................
-
-63 à 66
-
 Section 3
-
-De la distance des plantations ..........................
-
-67
-
 Section 4
-
-Des droits de passage .......................................
-
-68
-
 Section 5
-
-De la clôture des fonds ......................................
-
-69 à 69a
-
 Section 5a
-
-De la mise à ban ...............................................
-
-69b à 69e
-
 Section 6
-
-Des améliorations du sol (art. 703 CCS) ...........
-
-70 à 94a
-
 Section 7
 
+Des parties intégrantes et des accessoires
+d'un immeuble ...................................................
+De la distance à observer dans les
+constructions et du mur mitoyen ........................
+De la distance des plantations ..........................
+Des droits de passage .......................................
+De la clôture des fonds ......................................
+De la mise à ban ...............................................
+Des améliorations du sol (art. 703 CCS) ...........
 Dispositions diverses .........................................
 
+63 à 66
+67
+68
+69 à 69a
+69b à 69e
+70 à 94a
 95 à 104b
-
-Section 2
-
-25
-
-211.1
-
-26
 
 CHAPITRE 6
 
@@ -1544,3 +1489,19 @@ TITRE III
 Dispositions transitoires ................................
 
 145 à 157
+
+Section 2
+
+24
+25 à 26
+27 à 29
+30 à 36
+37 à 47
+
+48
+49 à 58
+59 à 61
+
+62
+
+25
