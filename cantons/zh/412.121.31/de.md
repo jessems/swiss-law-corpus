@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "412.121.31"
-title: "Reglement über die Ausstellung der Schulzeugnisse an der Volksschule"
+title: "Reglement über die Ausstellung der Schulzeugnisse"
 lang: "de"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/121346/de"
+version: "2008-08-15"
+source: "https://www.lexfind.ch/tolv/121348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "pdf"
 ---
@@ -15,39 +15,37 @@ Zeugnisreglement
 
 Reglement
 über die Ausstellung der Schulzeugnisse
-an der Volksschule
 (Zeugnisreglement)
-(vom 30. Mai 1989)1
-§ 1. Der Lehrer stellt zweimal jährlich ein ordentliches Zeugnis Grundsatz
-aus, und zwar je auf Ende Januar und auf Ende des Schuljahres.
-§ 2. In der 1. Klasse der Primarschule werden keine Noten erteilt. 1. Klasse der
-Statt einer Benotung erfolgt ein Elterngespräch. Im Zeugnis wird die Primarschule
-Durchführung des Elterngesprächs bestätigt.
-§ 3. In der Sonderklasse A (Kleinklasse A, Einschulungsklasse) Sonderklasse A
-werden keine Noten erteilt. Statt einer Benotung erfolgt ein Elterngespräch. Im Zeugnis wird die Durchführung des Elterngesprächs
-bestätigt.
-§ 4.3 1 In den Zeugnissen erfolgt die Notengebung in den Fächern Benotete
-Fächer
-des Lehrplans (Pflicht-, Wahl- und Freifächer).
-2 In der Primarstufe werden keine Noten erteilt:
-– Gesamte Primarstufe: Lebenskunde.
-– 1.–3. Klasse: Englisch, Realien, Handarbeit, Zeichnen, Musik,
-Sport.
-Bei erfolgtem Besuch des Unterrichts in Biblischer Geschichte
-wird anstelle einer Note die Bemerkung «besucht» eingetragen.
-3 In der 4.–6. Klasse der Primarstufe wird in Sprachen (Deutsch,
-Englisch, Französisch) je eine Gesamtnote erteilt. Diese beruht auf der
-Beurteilung von vier Kernkompetenzen.
-4 In der Sekundarstufe wird die Notengebung in Mathematik und
-in Realien differenziert. In Sprachen wird je eine Gesamtnote erteilt.
-Diese beruht auf der Beurteilung von vier Kernkompetenzen. Bei
-erfolgtem Besuch des Religionsunterrichts wird anstelle einer Note die
-Bemerkung «besucht» eingetragen.
-5 In der dritten Klasse der Sekundarstufe werden Pflicht- und
-Wahlfächer benotet. Die Wahlfächer werden, soweit dies notwendig
-ist, im Zeugnis näher umschrieben.
+(vom 1. September 2008)1
+Der Bildungsrat,
+gestützt auf § 31 Abs. 3 des Volksschulgesetzes vom 7. Februar 2005
+(VSG)2,
+beschliesst:
 
-1. 10. 07 - 58
+A. Allgemeine Bestimmungen
+§ 1. 1 Dieses Reglement regelt die Ausstellung der Zeugnisse auf Geltungsbereich
+Kindergarten-, Primar- und Sekundarstufe.
+2 Es gilt für die Regelschule. Die Sonderschulen beurteilen die
+Schülerinnen und Schüler gemäss ihrem Schulkonzept.
+§ 2. In den Zeugnissen erfolgt die Notengebung in den Fächern Grundsatz
+des Lehrplans (Pflicht-, Frei- und Wahlfächer).
+§ 3. Die Lehrpersonen stellen zweimal jährlich ein Zeugnis aus, Zeugnistermine
+je auf Ende Januar und auf Ende des Schuljahres.
+
+B. Notengebung und Beurteilung
+§ 4. Auf der Kindergartenstufe, in der Einschulungsklasse und in Zeugnis
+der 1. Klasse der Primarstufe werden keine Noten erteilt. Statt einer ohne Noten
+Benotung erfolgen Elterngespräche. Diese finden mindestens zweimal
+jährlich statt, in der Regel je ein Gespräch pro Semester. Im Zeugnis
+wird die Durchführung der Elterngespräche bestätigt.
+§ 5. 1 In der 2. und 3. Klasse der Primarstufe werden keine Noten Fächer ohne
+erteilt in Englisch, Realien, Lebenskunde, Handarbeit, Zeichnen, Noten in der
+2. und 3. Klasse
+Musik, Sport sowie in Religion und Kultur.
+der Primarstufe
+2 In Englisch werden die Leistungen in zwei Teilbereichen ausgewiesen.
+
+1. 1. 09 - 63
 
 1
 
@@ -55,33 +53,116 @@ ist, im Zeugnis näher umschrieben.
 
 Zeugnisreglement
 
+Religion
+und Kultur
+
+§ 6. Das Fach Religion und Kultur wird ab der 4. Klasse der
+Primarstufe benotet.
+
+Besonderheiten
+
+§ 7. 1 In der 2. und 3. Klasse der Primarstufe wird in Deutsch, ab
+der 4. Klasse zusätzlich in Englisch und ab der 5. Klasse in Französisch
+je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je
+vier Teilbereichen.
+2 Auf der Sekundarstufe wird die Notengebung in Mathematik und
+in Realien differenziert. In den Sprachen wird je eine Gesamtnote
+erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen.
+
 Kurse in heimatlicher Sprache
 und Kultur
 
-§ 5. Fremdsprachige Ausländerkinder, welche die von den Konsulaten organisierten freiwilligen Kurse in heimatlicher Sprache und
-Kultur besuchen, erhalten eine Note für ihre Leistungen in diesen
-Kursen. Die durch den Lehrer des Kurses erteilte Note wird vom
-Klassenlehrer ins Zeugnis eingetragen.
+§ 8. Fremdsprachige Schülerinnen und Schüler, welche die Kurse
+in heimatlicher Sprache und Kultur besuchen, erhalten durch die Lehrperson des Kurses eine Beurteilung für ihre Leistungen. Die erteilte
+Note wird durch die Klassenlehrperson ab der 2. Klasse der Primarstufe ins Zeugnis eingetragen.
 
 Benotung
 
-§ 6. 1 Die Beurteilung der Gesamtleistungen in den einzelnen
-Fächern wird mit den Noten 6–1 ausgedrückt. Diese haben folgende
-Bedeutung: 6 = sehr gut, 5 = gut, 4 = befriedigend, 3 = ungenügend, 2 =
-schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung
-über die Leistungen der Schüler in den einzelnen Fächern können
-auch Halbnoten verwendet werden (5–6, 4–5 usw.). Andere Notenbezeichnungen sind unzulässig.
+§ 9. 1 Die Beurteilung der Gesamtleistungen in den einzelnen
+Fächern wird mit den Noten 6–1 ausgedrückt: 6 = sehr gut, 5 = gut,
+4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schülerinnen
+und Schüler in den einzelnen Fächern können auch Halbnoten verwendet werden (z. B. 5–6, 4–5). Andere Notenbezeichnungen sind
+unzulässig.
 2 Einzelne Noten und auffällige Veränderungen in den Leistungen
-eines Schülers können in einer besonderen Rubrik näher begründet
-werden.
+einer Schülerin oder eines Schülers können in einer besonderen
+Rubrik (Bemerkungen) näher begründet werden.
+3 Dem Zeugnis kann ein Lernbericht beigelegt werden. Dieser
+kann die Leistungen unabhängig von den Noten in mehreren Fächern
+beschreiben. Der Lernbericht wird nicht im Zeugnis vermerkt.
 
 Verzicht
-auf Benotung
+auf Beurteilung
 
-§ 7. Ist eine Benotung des Schülers in einzelnen Fächern aus
-besonderen Gründen nicht möglich, kann auf eine Notengebung
-verzichtet werden. Der Verzicht ist im Zeugnis zu begründen.
+§ 10. Ist eine Beurteilung einer Schülerin oder eines Schülers aus
+besonderen Gründen nicht möglich, kann auf eine Beurteilung verzichtet werden. Der Verzicht wird im Zeugnis begründet.
 
+Verhalten von
+Schülerinnen
+und Schülern
+
+§ 11. 1 Ab der zweiten Klasse werden das Arbeits- und Lernverhalten sowie das Sozialverhalten beurteilt.
+2 Die Darstellung erfolgt in vier Abstufungen: erste Spalte von
+links = sehr gut, zweite Spalte von links = gut (Regelfall), dritte Spalte
+von links = genügend und vierte Spalte von links = ungenügend.
+
+2
+
+Zeugnisreglement
+
+412.121.31
+
+3 Anmerkungen über die Charaktereigenschaften einer Schülerin
+oder eines Schülers dürfen nicht im Zeugnis eingetragen werden. Ausserordentliche Bemerkungen zum Verhalten einer Schülerin oder
+eines Schülers können in einem separaten Lernbericht festgehalten
+werden. Dieser Bericht wird im Zeugnis nicht erwähnt.
+
+C. Formelle Bestimmungen
+§ 12. Alle Eintragungen im Zeugnis müssen dokumentenecht Zeugniseintrag
+sein. Ein fehlerhaft ausgestelltes Zeugnisblatt ist neu auszustellen.
+§ 13. Für die Zeugnisse sind die von der Bildungsdirektion zur Zeugnisform
+Verfügung gestellten Formulare zu verwenden.
+§ 14. Das Zeugnis und allfällige Lernberichte werden von den Unterschrift
+Erziehungsberechtigten eingesehen und der Lehrperson unterschrie- der Eltern und
+Erziehungsben zurückgegeben. Die Unterschrift bedeutet die Kenntnisnahme.
+berechtigten
+§ 15. 1 Die für die Klasse verantwortliche Lehrperson führt eine Absenzenliste
+Absenzenliste. Darin sind die Absenzen als bewilligt oder nicht bewilligt und die Jokertage einzutragen.
+2 Fachlehrpersonen melden die Absenzen.
+§ 16. 1 Die Zeugnisse werden am Ende der Kindergartenstufe, Aushändigung
+der Primarstufe, der Sekundarstufe oder beim Schulaustritt ausgehän- und
+Archivierung
+digt.
+2 Zeugnisse, Lernberichte und Absenzenlisten werden in Kopie
+archiviert.
+§ 17. 1 Bis zur Einführung des Fachs Religion und Kultur wird bei Übergangserfolgtem Besuch des Unterrichts in Biblischer Geschichte (Primar- bestimmungen
+stufe) oder im Religionsunterricht (Sekundarstufe) anstelle einer Note
+die Bemerkung «besucht» eingetragen.
+2 § 8 des Reglements über die Ausstellung der Schulzeugnisse an
+der Volksschule vom 30. Mai 1989 bleibt bis 15. August 2010 in Kraft.
+§ 18. Dieses Reglement tritt rückwirkend auf den 16. August 2008 Inkrafttreten
+in Kraft.
+
+1
+2
+
+OS 63, 603.
+LS 412.100.
+
+1. 1. 09 - 63
+
+3
+
+412.121.31
+
+Zeugnisreglement
+
+Anhang
+
+Reglement
+über die Ausstellung der Schulzeugnisse
+an der Volksschule
+(Zeugnisreglement)1
+(vom 30. Mai 1989)
 Benotung in der
 Sonderklasse B
 
@@ -89,64 +170,9 @@ Sonderklasse B
 erstellt der Lehrer zweimal jährlich einen schriftlichen Bericht über
 die Leistungen, die Fortschritte und das Verhalten des Schülers.
 
-Schülerverhalten
-
-§ 9.3 1 Das Arbeits- und Lernverhalten sowie das Sozialverhalten
-werden bewertet.
-2 Anmerkungen über die Charaktereigenschaften eines Schülers
-dürfen nicht im Zeugnis eingetragen werden. Ausserordentliche Bemerkungen zum Verhalten des Schülers können in einem separaten
-Bericht festgehalten werden.
-§ 10.2
-
-Zeugniseintrag
-
-§ 11. 1 Alle Eintragungen im Zeugnis müssen dokumentenecht
-sein. Ein fehlerhaft ausgestelltes Zeugnis ist zu korrigieren oder neu
-auszustellen. Die Korrekturen sind als solche zu bezeichnen.
-2 Die Zeugnisnoten werden für die allfällige Rekonstruktion eines
-Zeugnisses gemeinsam mit der Absenzenliste archiviert.3
-
-Zeugnisform
-
-§ 12. Für die ordentlichen Semesterzeugnisse und die Berichte
-(Sonderklasse B) werden die von der Erziehungsdirektion erstellten
-Formulare verwendet. Der Erziehungsrat kann auch den Gebrauch
-von Zwischenzeugnisformularen zwingend vorschreiben.
-
-2
-
-Zeugnisreglement
-
-412.121.31
-
-§ 13. Das Zeugnis bzw. der Bericht (Sonderklasse B) wird von Unterschrift
-den Eltern oder Besorgern eingesehen und dem Lehrer nach einer von der Eltern
-ihm zu bestimmenden Frist von mindestens vier Tagen unterschrieben
-zugestellt. Die Unterschrift bedeutet nicht die Anerkennung, sondern
-ausschliesslich die Kenntnisnahme der Noten und Eintragungen. Die
-Verweigerung der Unterschrift, absichtliche Beschädigung oder
-Beschmutzung des Zeugnisses sowie das Anbringen von Bemerkungen
-usw. durch Eltern oder Besorger können mit Ordnungsbusse geahndet
-werden. Beschädigungen oder Beschmutzungen durch den Schüler
-können mit disziplinarischen Massnahmen geahndet werden. In allen
-Fällen bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches über die Urkundenfälschung vorbehalten.
-§ 14. Das Zeugnis wird dem Schüler am Ende der Primarschule Aushändigung
-bzw. beim Schulaustritt ausgehändigt. Das Zeugnis ist aufzubewahren,
-damit es beim Eintritt in höhere Schulen oder beim Antritt einer
-Berufslehre vorgewiesen werden kann.
-§ 15. Dieses Reglement tritt auf den 15. August 1989 in Kraft. Auf Inkrafttreten
-den gleichen Zeitpunkt wird das Reglement über die Ausstellung der
-Schulzeugnisse und Promotionen an der Volksschule vom 11. Januar
-1966 aufgehoben.
-
 1
 
-OS 60, 286. Vom Erziehungsrat erlassen.
-Aufgehoben durch B des Erziehungsrates vom 11. Juni 1992.
-3 Fassung gemäss B des Bildungsrates vom 12. Februar 2007 (OS 62, 327). In
-Kraft seit 20. August 2007.
-2
+4
 
-1. 10. 07 - 58
-
-3
+In Kraft bis 15. August 2010 (vgl. § 17 Abs. 2 des Zeugnisreglements vom
+1. September 2008 und OS 63, 602).
