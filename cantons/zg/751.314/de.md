@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.314"
 title: "Kantonsratsbeschluss betreffend Festlegung der Bahnhaltestellen und der Knotenpunkte des öffentlichen Verkehrs"
 lang: "de"
-version: "2007-12-09"
-source: "https://www.lexfind.ch/tolv/115244/de"
+version: "2008-08-15"
+source: "https://www.lexfind.ch/tolv/115247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21130"
 format: "pdf"
 ---
@@ -23,26 +23,28 @@ beschliesst:
 Bahnhaltestellen
 Auf dem Gebiet des Kantons Zug sind folgende Bahnhaltestellen zu betreiben:
 Zug:
-Zug, Oberwil, Fridbach, Postplatz, Schutzengel, Chollermüli;
+Zug, Oberwil, Fridbach, Casino3), Postplatz, Schutzengel,
+Chollermüli;
 Baar:
 Baar, Neufeld, Lindenpark;
 Cham:
 Cham, Alpenblick;
 Hünenberg: Zythus, Chämleten;
-Steinhausen: Steinhausen
+Steinhausen: Steinhausen;
 Risch:
 Rotkreuz;
 Walchwil:
-Walchwil.
-
-1)
-2)
+Walchwil, Hörndli3).
 
 GS 29, 421
 BGS 751.31
+3)
+Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 877); in Kraft am 15. Aug. 2008.
+1)
+2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 751.314
 §2
