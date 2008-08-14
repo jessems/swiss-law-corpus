@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.250"
 title: "Loi sur le fonds cantonal des eaux"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/53022/fr"
+version: "2008-08-15"
+source: "https://www.lexfind.ch/tolv/53024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9972"
 format: "pdf"
 ---
@@ -17,11 +17,15 @@ juin
 Loi
 sur le fonds cantonal des eaux
 
+Etat au
+15 août 2008
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi sur les eaux, du 24 mars 19531);
 vu la loi sur la protection des eaux, du 15 octobre 19842);
-vu la loi sur les finances, du 21 octobre 19803);
-vu la loi sur les subventions, du 1er février 19994);
+vu la loi concernant le traitement des déchets, du 13 octobre 19863);
+vu la loi sur les finances, du 21 octobre 19804);
+vu la loi sur les subventions, du 1er février 19995);
 sur la proposition du Conseil d'Etat, du 26 mai 1999,
 décrète:
 Buts
@@ -46,7 +50,7 @@ c) les revenus de ses capitaux.
 
 Utilisation
 
-Art. 3
+Art. 36)
 
 1
 
@@ -59,7 +63,26 @@ permettant d'atteindre les buts visés.
 3
 
 Demeurent réservées les dispositions de la législation cantonale en matière
-d'eau, de protection des eaux, de finances et de subventions.
+d'eau, de protection des eaux, de traitement des déchets, de finances et de
+subventions.
+
+FO 1999 No 50
+1)
+RSN 731.101
+2)
+RSN 805.10
+3)
+RSN 805.30; introduit par L du 19 février 2008 (FO 2008 N° 19) avec effet au 15 août 2008
+4)
+RSN 601
+5)
+RSN 601.8
+6)
+Teneur selon L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+
+1
+
+731.250
 Redevance
 Art. 4 1La redevance due à l'Etat est fixée par le Conseil d'Etat.
 cantonale sur l'eau
@@ -68,20 +91,6 @@ potable
 Elle est perçue par l'intermédiaire des communes auprès des consommateurs
 a) principes
 finaux de l'eau potable.
-
-FO 1999 No 50
-1)
-RSN 731.101
-2)
-RSN 805.10
-3)
-RSN 601
-4)
-RSN 601.8
-
-1
-
-731.250
 3
 
 Elle est calculée annuellement sur le volume total de l'eau potable vendue
