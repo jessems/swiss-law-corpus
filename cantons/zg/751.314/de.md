@@ -3,74 +3,71 @@ jurisdiction: "ZG"
 number: "751.314"
 title: "Kantonsratsbeschluss betreffend Festlegung der Bahnhaltestellen und der Knotenpunkte des öffentlichen Verkehrs"
 lang: "de"
-version: "2007-12-09"
-source: "https://www.lexfind.ch/tolv/115244/de"
+version: "2008-08-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.314/versions/245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21130"
-format: "pdf"
+format: "lexwork"
 ---
 
 751.314
 
-Kantonsratsbeschluss
-betreffend Festlegung der Bahnhaltestellen und der
-Knotenpunkte des öffentlichen Verkehrs
-vom 30. November 20061)
-Der Kantonsrat des Kantons Zug,
-gestützt auf § 4 Abs. 1 Bst. a des Gesetzes über den öffentlichen Verkehr vom
-22. Februar 20072)
-beschliesst:
-§1
-Bahnhaltestellen
-Auf dem Gebiet des Kantons Zug sind folgende Bahnhaltestellen zu betreiben:
-Zug:
-Zug, Oberwil, Fridbach, Postplatz, Schutzengel, Chollermüli;
-Baar:
-Baar, Neufeld, Lindenpark;
-Cham:
-Cham, Alpenblick;
-Hünenberg: Zythus, Chämleten;
-Steinhausen: Steinhausen
-Risch:
-Rotkreuz;
-Walchwil:
-Walchwil.
+Kantonsratsbeschluss betreffend Festlegung der Bahnhaltestellen und der Knotenpunkte des öffentlichen Verkehrs
 
-1)
-2)
+Vom 30. November 2006 (Stand 15. August 2008)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 4 Abs. 1 Bst. a des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^1]
+
+beschliesst:
+
+###### § 1 Bahnhaltestellen
+
+<sup>1</sup> Auf dem Gebiet des Kantons Zug sind folgende Bahnhaltestellen zu betreiben:
+
+- a) \* Zug: Zug, Oberwil, Fridbach, Casino, Postplatz, Schutzengel, Chollermüli;
+- b) Baar: Baar, Neufeld, Lindenpark;
+- c) Cham: Cham, Alpenblick;
+- d) Hünenberg: Zythus, Chämleten;
+- e) Steinhausen: Steinhausen;
+- f) Risch: Rotkreuz;
+- g) \* Walchwil: Walchwil, Hörndli.
+
+###### § 2 Knotenpunkte des öffentlichen Verkehrs
+
+<sup>1</sup> Ergänzend zu den Bahnhaltestellen gemäss § 1 werden folgende Knotenpunkte des öffentlichen Verkehrs festgelegt:
+
+- a) Zug: Alpenstrasse, Bahnhofplatz, Bundesplatz, Metalli, Postplatz, Schönegg;
+- b) Oberägeri: Oberägeri;
+- c) Menzingen: Menzingen;
+- d) Baar: Bahnhof, Inwil, Talacher;
+- e) Cham: Chamerried, Bahnhof;
+- f) Hünenberg: Hünenberg;
+- g) Steinhausen: Hinterberg/Bahnhof, Steinhausen Zentrum;
+- h) Risch: Rotkreuz Bahnhof Nord, Rotkreuz Bahnhof Süd;
+- i) Walchwil: Bahnhof.
+
+###### § 3 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt zusammen mit dem Gesetz über den öffentlichen Verkehr vom 22. Februar 2007 in Kraft[^2].
 
 GS 29, 421
-BGS 751.31
 
-1
-2. A. – 1. 1. 2008 – 3
+# Änderungstabelle - Nach Beschluss
 
-751.314
-§2
-Knotenpunkte des öffentlichen Verkehrs
-Ergänzend zu den Bahnhaltestellen gemäss § 1 werden folgende Knotenpunkte des öffentlichen Verkehrs festgelegt:
-Zug:
-Alpenstrasse, Bahnhofplatz, Bundesplatz, Metalli, Postplatz,
-Schönegg;
-Oberägeri:
-Oberägeri;
-Menzingen: Menzingen;
-Baar:
-Bahnhof, Inwil, Talacher;
-Cham:
-Chamerried, Bahnhof;
-Hünenberg: Hünenberg;
-Steinhausen: Hinterberg/Bahnhof, Steinhausen Zentrum;
-Risch:
-Rotkreuz Bahnhof Nord, Rotkreuz Bahnhof Süd;
-Walchwil:
-Bahnhof.
-§3
-Inkrafttreten
-Dieser Beschluss tritt zusammen mit dem Gesetz über den öffentlichen
-Verkehr vom 22. Februar 2007 in Kraft1).
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.11.2006 | 09.12.2007 | Erlass | Erstfassung | GS 29, 421 |
+| 29.05.2008 | 15.08.2008 | § 1 Abs. 1, a) | geändert | GS 29, 877 |
+| 29.05.2008 | 15.08.2008 | § 1 Abs. 1, g) | geändert | GS 29, 877 |
 
-1)
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.11.2006 | 09.12.2007 | Erstfassung | GS 29, 421 |
+| § 1 Abs. 1, a) | 29.05.2008 | 15.08.2008 | geändert | GS 29, 877 |
+| § 1 Abs. 1, g) | 29.05.2008 | 15.08.2008 | geändert | GS 29, 877 |
 
-Inkrafttreten am 9. Dezember 2007
+[^1]: BGS 751.31
+[^2]: Inkrafttreten am 9. Dezember 2007
