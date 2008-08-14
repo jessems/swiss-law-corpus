@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2008-03-05"
-source: "https://www.lexfind.ch/tolv/60435/fr"
+version: "2008-08-15"
+source: "https://www.lexfind.ch/tolv/60437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-5 mars 2008
+15 août 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -198,9 +198,13 @@ Composition des départements et de la chancellerie
 Département de la justice, de la sécurité et des finances (DJSF)
 Secrétariat général
 Office d'organisation
+Office de la politique familiale et de l'égalité
 Service de la justice
 Greffe des tribunaux, du ministère public, des juges d'instruction et des autorités
 régionales de conciliation
+Office cantonal de la population
+Bureau des créances judiciaires
+Bureau des frais de justice
 Service pénitentiaire
 Office d'application des peines
 Prison de La Chaux-de-Fonds
@@ -210,24 +214,21 @@ Service de probation
 Police cantonale
 Service de la sécurité civile et militaire
 Affaires militaires et commandant d'arrondissement
-Protection civile et feu
 Taxe d'exemption de l'obligation de servir
-Etablissements et installations militaires de Colombier
+Protection de la population, protection civile et feu
 Service financier
 Comptabilité
-Office de perception
 Office du contentieux général
-Office des assurances
-Office cantonal des documents d'identité
+Bureau des assurances
 Service des contributions
 Office de taxation des personnes physiques
 Office de taxation des personnes physiques indépendantes
 Office de taxation des personnes morales et de révision
-Office du contrôle et des tâches spéciales
-Office de l'impôt fédéral direct
+Office de contrôle et des tâches spéciales
 Office des impôts immobiliers et de succession
 Office de l'impôt anticipé
 Office de l'impôt à la source
+Office de perception
 Service juridique
 Service des ressources humaines
 Office de la formation continue
@@ -238,8 +239,8 @@ Service de la gérance des immeubles
 Service des communes
 6)
 
-Teneur selon A du 21 septembre 2005 (FO 2005 N° 74) avec effet au 1er janvier 2006, A du
-10 décembre 2007 (FO 2007 N° 94) et A du 5 mars 2008 (FO 2008 N° 16)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94), A du 5 mars 2008 (FO 2008 N° 16)
+et A du 13 août 2008 (FO 2008 N° 39)
 
 3
 
