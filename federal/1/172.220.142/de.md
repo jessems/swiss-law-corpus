@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/614"
 title: "Verordnung vom 4. Juli 2007 über das paritätische Organ des Vorsorgewerks ETH-Bereich (VPO-ETH)"
 short: "VPO ETH"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/614/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-614-20070901-de-pdf-a.pdf"
+version: "2008-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/614/20080815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-614-20080815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Vorsorgewerks ETH-Bereich
 172.220.142
 
 (VPO-ETH)
-vom 4. Juli 2007 (Stand am 1. September 2007)
+vom 4. Juli 2007 (Stand am 15. August 2008)
 
 Der ETH-Rat,
 gestützt auf Artikel 32e Absatz 3 des Bundespersonalgesetzes vom 24. März 20001
@@ -46,33 +46,37 @@ zember 2008.
 ihrer Aufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein. Es können Personen gewählt werden, die nicht im Vorsorgewerk ETH-Bereich versichert sind.
 4 Die Vertreterinnen und Vertreter des Arbeitgebers werden vom ETH-Rat auf Antrag
 
-der Präsidentin oder des Präsidenten der ETH und der Direktorinnen oder des Direktoren der Forschungsanstalten gewählt.
+der Präsidentin oder des Präsidenten der ETH Lausanne, der Präsidentin oder des
+Präsidenten der ETH Zürich und der Direktorinnen oder Direktoren der Forschungsanstalten gewählt.3
 5 Die Vertreterinnen und Vertreter der Angestellten werden wie folgt bestimmt:
 
 a.
 
 Je drei Vertreterinnen oder Vertreter werden durch die im Vorsorgewerk
 ETH-Bereich versicherten Mitglieder der Hochschulversammlungen der
-beiden ETH gewählt.
-
-b.
-
-Drei Vertreterinnen oder Vertreter werden durch die Personalvertretungen der
-Forschungsanstalten gewählt.
+beiden ETH gewählt. Die im Vorsorgewerk versicherten Mitglieder der
+Hochschulversammlungen bestimmen das Wahlverfahren.
 
 AS 2007 4425
 1
 SR 172.220.1
 2
 SR 172.220.11
+3
+Fassung gemäss Ziff. I der V des ETH-Rats vom 1. Juli 2008, in Kraft seit 15. Aug. 2008
+(AS 2008 3675).
 
 1
 
 172.220.142
+b.
+
 Art. 3
 
 Bundespersonal
 
+Drei Vertreterinnen oder Vertreter werden durch die Personalvertretungen der
+Forschungsanstalten gewählt. Die Personalvertretungen der Forschungsanstalten bestimmen das Wahlverfahren.4
 Organisation und Entschädigung
 
 1 Das paritätische Organ des Vorsorgewerks ETH-Bereich konstituiert sich selbst.
@@ -107,4 +111,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2007 in Kraft.
 
+4
+
 2
+
+Fassung gemäss Ziff. I der V des ETH-Rats vom 1. Juli 2008, in Kraft seit 15. Aug. 2008
+(AS 2008 3675).

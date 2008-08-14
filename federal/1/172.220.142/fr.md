@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/614"
 title: "Ordonnance du 4 juillet 2007 sur l'organe paritaire de la caisse de prévoyance du domaine des EPF (OOP EPF)"
 short: "OOP EPF"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/614/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-614-20070901-fr-pdf-a.pdf"
+version: "2008-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/614/20080815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-614-20080815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organe paritaire de la caisse de prévoyance
 du domaine des EPF
 (OOP EPF)
-du 4 juillet 2007 (Etat le 1er septembre 2007)
+du 4 juillet 2007 (Etat le 15 août 2008)
 
 Le Conseil des EPF,
 vu l’art. 32e, al. 3, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -44,32 +44,37 @@ de leur tâche. Dans la mesure du possible, les sexes et les langues officielles
 caisse de prévoyance du domaine des EPF peuvent aussi être élues.
 4 Les représentants de l’employeur sont élus par le Conseil des EPF, sur proposition
 
-des présidents des EPF et des directeurs des établissements de recherche.
+du président de l’EPF de Zurich, du président de l’EPF de Lausanne et des directeurs
+des établissements de recherche.3
 5 Les représentants des employés sont désignés comme suit:
 
 a.
 
 les assemblées d’école des deux EPF élisent chacune trois représentants par
-l’intermédiaire de leurs membres qui sont assurés auprès de la caisse de prévoyance du domaine des EPF;
-
-b.
-
-les représentants du personnel des établissements de recherche élisent trois
-représentants.
+l’intermédiaire de leurs membres assurés auprès de la caisse de prévoyance
+du domaine des EPF. Les processus d’élection sont définis par les membres
+des assemblées d’école des deux EPF assurés auprès de la caisse de prévoyance du domaine des EPF;
 
 RO 2007 4425
 1
 RS 172.220.1
 2
 RS 172.220.11
+3
+Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 1er juillet 2008, en vigueur
+depuis le 15 août 2008 (RO 2008 3675).
 
 1
 
 172.220.142
+b.
+
 Art. 3
 
 Personnel fédéral
 
+les représentants du personnel des établissements de recherche élisent trois
+représentants. Le processus d’élection est défini par les représentants du personnel des établissements de recherche.4
 Organisation et indemnités
 
 1 L’organe paritaire de la caisse de prévoyance du domaine des EPF se constitue lui-
@@ -107,4 +112,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2007.
 
+4
+
 2
+
+Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 1er juillet 2008, en vigueur
+depuis le 15 août 2008 (RO 2008 3675).

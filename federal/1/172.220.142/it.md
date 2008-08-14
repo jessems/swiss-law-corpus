@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/614"
 title: "Ordinanza del 4 luglio 2007 sull'organo paritetico della cassa di previdenza del settore dei PF (OOP-PF)"
 short: "OOP-PF"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/614/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-614-20070901-it-pdf-a.pdf"
+version: "2008-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/614/20080815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-614-20080815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del settore dei PF
 172.220.142
 
 (OOP-PF)
-del 4 luglio 2007 (Stato 1° settembre 2007)
+del 4 luglio 2007 (Stato 15 agosto 2008)
 
 Il Consiglio dei PF,
 visto l’articolo 32e capoverso 3 della legge del 24 marzo 20001 sul personale
@@ -43,33 +43,37 @@ rappresentanti degli impiegati del settore dei PF.
 svolgere il loro compito. Per quanto possibile i sessi e le lingue ufficiali devono
 essere equamente rappresentati. Possono essere elette persone non assicurate presso
 la cassa di previdenza del settore dei PF.
-4 I rappresentanti del datore di lavoro sono nominati dal Consiglio dei PF su pro-
+4 I rappresentanti del datore di lavoro sono nominati dal Consiglio dei PF su propo-
 
-posta dei presidenti dei PF e dei direttori degli istituti di ricerca.
+sta del presidente del PF di Losanna, del presidente del PF di Zurigo e dei direttori
+degli istituti di ricerca.3
 5 I rappresentanti degli impiegati sono designati come segue:
 
 a.
 
-tre rappresentanti sono nominati dai membri delle assemblee dei due PF
-assicurati presso la cassa di previdenza dei PF;
-
-b.
-
-tre rappresentanti sono nominati dai rappresentanti del personale degli istituti di ricerca.
+tre rappresentanti sono nominati dai membri di ciascuna assemblea dei due
+PF assicurati presso la cassa di previdenza dei PF. I membri delle assemblee
+assicurati presso la cassa di previdenza stabiliscono la procedura di nomina;
 
 RU 2007 4425
 1
 RS 172.220.1
 2
 RS 172.220.11
+3
+Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 1° lug. 2008, in vigore dal
+15 ago. 2008 (RU 2008 3675).
 
 1
 
 172.220.142
+b.
+
 Art. 3
 
 Personale federale
 
+tre rappresentanti sono nominati dai rappresentanti del personale degli istituti di ricerca. I rappresentanti del personale degli istituti di ricerca stabiliscono la procedura di nomina.4
 Organizzazione e indennità
 
 1 L’organo paritetico della cassa di previdenza del settore dei PF si costituisce da sé.
@@ -103,4 +107,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2007.
 
+4
+
 2
+
+Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 1° lug. 2008, in vigore dal
+15 ago. 2008 (RU 2008 3675).
