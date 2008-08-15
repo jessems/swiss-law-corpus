@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/132043/de"
+version: "2008-08-16"
+source: "https://www.lexfind.ch/tolv/132046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Zweck in gleichem Ausmass erhöht oder vermindert. Sie betragen jedoch mindesten
 VSG2 genannten Kosten für die Schulleitungen und die Lehrpersonen
 einschliesslich der Vikarinnen und Vikare.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 1
 
@@ -130,7 +130,7 @@ die Schulbaurichtlinien sinngemäss.
 Recht
 Zeitpunkt der Zusicherung geltenden Recht.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 3
 
@@ -149,6 +149,16 @@ a. den Personalaufwand für Lehrpersonen mit einem festen Pensum,
 soweit er den Grundlohn der Oberstufenlehrpersonen nicht übersteigt,
 b. die zusätzlichen Ausgaben für Fachunterricht, soweit sie pro Jahresstunde 1/28 der Stufe 1 des Grundlohnes der Oberstufenlehrpersonen nicht übersteigen.
 2 Die Beitragssätze richten sich nach § 3.
+
+Kostenanteil
+für das Fach
+Religion und
+Kultur
+
+§ 14 a.5 1 Der Kanton richtet den Kostenanteil für das Fach Religion und Kultur jeweils am Ende des Kalenderjahres aus.
+2 Bei der Berechnung des Kostenanteils werden die Klassenzahl
+des laufenden Schuljahres zu 3/8 und die Klassenzahl des vorangehenden Schuljahres zu 5/8 berücksichtigt. Stichtag für die Bestimmung der
+Klassenzahlen ist der 15. September.
 
 Zusätzliche
 Angebote
@@ -179,22 +189,18 @@ Fr. 3300 auf der Kindergartenstufe und Fr. 5700 auf den übrigen
 Stufen.
 4 Treten Schülerinnen oder Schüler während eines Schuljahres ein
 oder aus, leistet der Kanton die Kostenanteile anteilmässig.
-
-Leistungen im
-Einzelfall
-
-§ 17. 1 Der Regierungsrat legt im Einzelfall fest:
-a. die beitragsberechtigten Kosten für besondere Schulen (§ 14
-VSG2),
-b. die beitragsberechtigten Kosten für befristete Tätigkeiten (§ 62
-Abs. 1 lit. b Ziff. 3 VSG2),
-
 4
 
 Finanzverordnung zum Volksschulgesetz
 
 412.105
 
+§ 17. 1 Der Regierungsrat legt im Einzelfall fest:
+Leistungen im
+a. die beitragsberechtigten Kosten für besondere Schulen (§ 14 Einzelfall
+VSG2),
+b. die beitragsberechtigten Kosten für befristete Tätigkeiten (§ 62
+Abs. 1 lit. b Ziff. 3 VSG2),
 c. die Beiträge an besondere Schulungsangebote (§ 62 Abs. 3 Satz 2
 VSG2),
 d. die Beiträge an besondere Privatschulen (§ 72 VSG2).
@@ -223,21 +229,24 @@ oder die Annahme der Zuwendung untersagen.
 F. Verfahren
 § 20. 1 Beitragsgesuche sind jeweils bis zum 31. Mai bei der Bil- Beitragsgesuche
 dungsdirektion einzureichen.
+
+1. 10. 08 - 62
+
+5
+
+412.105
+
+Finanzverordnung zum Volksschulgesetz
+
 2 Beitragsgesuche für Schulhausanlagen sind bis ein Jahr nach
 Abnahme der Bauabrechnung durch das zuständige Gemeindeorgan
 der Baudirektion einzureichen.
 3 Wird ein Beitragsgesuch nicht rechtzeitig eingereicht oder wird
 mit der Erstellung von Schulhausanlagen vor der Projektgenehmigung
 begonnen, verfällt der Anspruch auf den entsprechenden Staatsbeitrag.
-1. 1. 08 - 59
 
-5
-
-412.105
 Mindestbeträge,
 Berechnungsweise
-
-Finanzverordnung zum Volksschulgesetz
 
 § 21. Staatsbeiträge, die im Einzelfall Fr. 1000, für Schulhausanlagen Fr. 3000 unterschreiten, werden nicht ausgerichtet.
 
@@ -258,6 +267,8 @@ OS 62, 315; Begründung siehe ABl 2007, 1423.
 LS 412.100.
 3 LS 412.101.
 4 LS 412.31.
+5 Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In
+Kraft seit 16. August 2008.
 2
 
 6
@@ -323,6 +334,6 @@ bis 103
 3
 2
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 7
