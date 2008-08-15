@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.100"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131016/de"
+version: "2008-08-16"
+source: "https://www.lexfind.ch/tolv/131022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ der Leistung zu wecken und zu erhalten. Sie fördert insbesondere
 Verantwortungswillen, Leistungsbereitschaft, Urteils- und Kritikvermögen sowie Dialogfähigkeit. Der Unterricht berücksichtigt die individuellen Begabungen und Neigungen der Kinder und schafft die
 Grundlage zu lebenslangem Lernen.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 1
 
@@ -129,7 +129,7 @@ thur von den organisatorischen Bestimmungen dieses Gesetzes ab- und Winterthur
 weichende Regelungen erlassen, sofern die besonderen Verhältnisse
 der Städte dies erfordern.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 3
 
@@ -219,7 +219,7 @@ Deutschkenntnisse der fremdsprachigen Schülerinnen und Schüler
 verbessern sowie die Integration und die Zusammenarbeit zwischen
 Schule und Eltern fördern.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 5
 
@@ -316,7 +316,7 @@ Kleinklassen nicht angemessen gefördert werden können.
 § 35.20 Die Gemeinden bieten Integrative Förderung, Therapien Aufgaben
 und Aufnahmeunterricht an. Sie können auch Besondere Klassen füh- der Gemeinden
 ren. Sie gewährleisten die Sonderschulung.
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 7
 
@@ -413,7 +413,7 @@ Jahre und die zur Umsetzung vorgesehenen Massnahmen enthält.
 5 Sie sorgt für die Veröffentlichung des Schulprogramms und legt
 Rechenschaft über die Zielerreichung ab.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 9
 
@@ -502,7 +502,7 @@ Entscheiden beteiligt, soweit nicht ihr Alter oder andere wichtige
 Gründe dagegen sprechen. Das Organisationsstatut und das Schulprogramm sehen eine dem Alter und dem Entwicklungsstand entsprechende Mitverantwortung und Mitsprache der Schülerinnen und
 Schüler vor.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 11
 
@@ -593,7 +593,7 @@ der Versammlungen.
 5 Die Verordnung regelt die Teilnahmeverpflichtung und die Form
 der Berichterstattung.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 13
 
@@ -643,7 +643,10 @@ b. entsprechend den für die Lehrerbesoldung geltenden Beitragssätzen für
 1. die besonderen Schulen gemäss § 14,
 2. den Unterricht in Jahreskursen gemäss § 8 und § 9,
 3. befristete Tätigkeiten, die der Bildungsrat bewilligt und der
-Regierungsrat als beitragsberechtigt erklärt hat.
+Regierungsrat als beitragsberechtigt erklärt hat,
+4.24 eine Jahreslektion je Klasse der 4. bis 6. Primarschule für das
+Fach Religion und Kultur zu 1/28 der Stufe 1 des Lohns der
+Primarlehrpersonen.
 
 14
 
@@ -686,7 +689,7 @@ Betrieb von Sonderschulen und Schulheimen,
 3. in besonderen Fällen für andere Investitionen bis zur Hälfte der
 beitragsberechtigten Kosten.
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 15
 
@@ -767,7 +770,7 @@ chen oder privat unterrichtet werden, können bei der Gemeinde an Leistungen
 ihrem Wohnort die in der Volksschule abgegebenen obligatorischen
 Lehrmittel unentgeltlich beziehen, die Musikschulen besuchen und die
 Angebote des freiwilligen Schulsports benutzen.
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 17
 
@@ -858,20 +861,14 @@ Umsetzungsarbeiten zusätzlich unterrichtsfreie Zeit für die Schülerinnen und 
 aufgehoben:
 a.21 das Volksschulgesetz vom 11. Juni 18997,
 b.18 das Schulleistungsgesetz vom 2. Februar 191910.
-a.
-b.
-c.
-d.
-
 § 81. Die nachfolgenden Gesetze werden wie folgt geändert: . . .16 Änderung bisherigen Rechts
-Das Gemeindegesetz vom 6. Juni 19263: . . .16
+a. Das Gemeindegesetz vom 6. Juni 19263: . . .16
 4
 16
-Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 : . . .
-Das EG zum ZGB vom 2. April 19115: . . .16
-Das Lehrerpersonalgesetz vom 10. Mai 19998: . . .16
+b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 : . . .
+c. Das EG zum ZGB vom 2. April 19115: . . .16
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 19
 
@@ -879,6 +876,7 @@ Das Lehrerpersonalgesetz vom 10. Mai 19998: . . .16
 
 Volksschulgesetz (VSG)
 
+d. Das Lehrerpersonalgesetz vom 10. Mai 19998: . . .16
 e. Das Mittelschulgesetz vom 13. Juni 199912: . . .16
 f. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober
 199913: . . .16
@@ -941,7 +939,7 @@ ABl 2005, 412.
 6 LS 412.100.2.
 7 LS 412.11.
 8 LS 412.31. Heute: Lehrpersonalgesetz.
-9 LS 412.311.
+9 LS 412.311. Heute: Lehrpersonalverordnung.
 10 LS 412.32.
 11 LS 412.321.
 12 LS 413.21.
@@ -958,8 +956,10 @@ ABl 2005, 412.
 835). In Kraft seit 1. Januar 2008.
 23 Fassung gemäss G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007,
 835). In Kraft seit 1. Januar 2008.
+24 Eingefügt durch G vom 12. März 2007 (OS 63, 474; ABl 2006, 1). In Kraft seit
+16. August 2008.
 2
 
-1. 1. 08 - 59
+1. 10. 08 - 62
 
 21
