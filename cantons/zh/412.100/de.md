@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.100"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/412.100-059.html"
+version: "2008-08-16"
+source: "https://zh.odat.ch/cc/412.100-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -509,7 +509,8 @@ Für Fragen, die nur einen Teil der Lehrerschaft betreffen, kann die Direktion d
 - b. entsprechend den für die Lehrerbesoldung geltenden Beitragssätzen für
   - 1. die besonderen Schulen gemäss § 14,
   - 2. den Unterricht in Jahreskursen gemäss § 8 und § 9,
-  - 3. befristete Tätigkeiten, die der Bildungsrat bewilligt und der Regierungsrat als beitragsberechtigt erklärt hat.
+  - 3. befristete Tätigkeiten, die der Bildungsrat bewilligt und der Regierungsrat als beitragsberechtigt erklärt hat,
+  - 4. [^9] eine Jahreslektion je Klasse der 4. bis 6. Primarschule für das Fach Religion und Kultur zu <sup>1</sup>⁄<sub>28</sub> der Stufe 1 des Lohns der Primarlehrpersonen.
 
 <sup>2</sup> Bis zur vollen Höhe der beitragsberechtigten Kosten richtet der Kanton Kostenanteile an die zusätzlichen Angebote gemäss § 25 aus.
 
@@ -546,7 +547,7 @@ Für Fragen, die nur einen Teil der Lehrerschaft betreffen, kann die Direktion d
   - 2. bis zur Hälfte der beitragsberechtigten Kosten für den Neu- und Umbau von Gebäuden einschliesslich Landerwerb,
   - 3. bis zu drei Viertel der Kosten für auswärtige Sonderschulung.
 
-<sup>3</sup> Die Höhe der Beiträge wird unter Berücksichtigung der Leistungen des Trägers, des Bundes und von Dritten festgesetzt. Die Beitragsgewährung kann mit Auflagen verbunden oder vom Abschluss einer Leistungsvereinbarung abhängig gemacht werden. Die Auflagen oder Leistungsvereinbarungen können insbesondere den Unterricht, das Personal und die Höhe von Schulgeldern betreffen.[^9]
+<sup>3</sup> Die Höhe der Beiträge wird unter Berücksichtigung der Leistungen des Trägers, des Bundes und von Dritten festgesetzt. Die Beitragsgewährung kann mit Auflagen verbunden oder vom Abschluss einer Leistungsvereinbarung abhängig gemacht werden. Die Auflagen oder Leistungsvereinbarungen können insbesondere den Unterricht, das Personal und die Höhe von Schulgeldern betreffen.[^10]
 
 <sup>4</sup> Der Regierungsrat kann Pauschalen und Höchstsätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.[^5]
 
@@ -622,7 +623,7 @@ Der Regierungsrat kann an die Schulen gemäss § 68 Abs. 2, sofern deren Bestand
 
 <sup>1</sup> Anordnungen der Schulpflege können mit Rekurs beim Bezirksrat angefochten werden. Vorbehalten bleibt § 10 des Lehrerpersonalgesetzes[^8].
 
-<sup>2</sup> Rekursentscheide des Bezirksrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^10] der Beschwerde an das Verwaltungsgericht.
+<sup>2</sup> Rekursentscheide des Bezirksrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^11] der Beschwerde an das Verwaltungsgericht.
 
 ###### § 76 Strafbestimmungen
 
@@ -645,16 +646,16 @@ Der Regierungsrat kann an die Schulen gemäss § 68 Abs. 2, sofern deren Bestand
 
 <sup>1</sup> Die Kostenanteile gemäss § 61, die der Kanton den Gemeinden erstmals nach Inkrafttreten dieses Gesetzes ausrichtet, sollen gesamthaft der Summe entsprechen, die ihnen der Kanton gestützt auf folgende Bestimmungen des früheren Rechts ausbezahlt hat:
 
-- 1. § 1 Abs. 1 lit. a Ziffer 1 des Schulleistungsgesetzes[^11],
-- 2. § 29 der Schulleistungsverordnung[^12],
+- 1. § 1 Abs. 1 lit. a Ziffer 1 des Schulleistungsgesetzes[^12],
+- 2. § 29 der Schulleistungsverordnung[^13],
 - 3. § 4 Abs. 1 des Lehrerpersonalgesetzes[^8],
-- 4. § 22 der Lehrerpersonalverordnung[^13].
+- 4. § 22 der Lehrerpersonalverordnung[^14].
 
 <sup>2</sup> Zu diesem Zweck kann der Regierungsrat vom Prozentsatz gemäss § 61 um höchstens 0,75 Prozent abweichen.
 
 ###### § 79 Übergangsordnung
 
-<sup>1</sup> Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^14].
+<sup>1</sup> Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^15].
 
 <sup>2</sup> Während der Einführungszeit der Neuerungen dieses Gesetzes, höchstens jedoch während fünf Jahren ab Inkrafttreten dieses Gesetzes, kann die Direktion für die Weiterbildung der Lehrpersonen und für Umsetzungsarbeiten zusätzlich unterrichtsfreie Zeit für die Schülerinnen und Schüler von insgesamt höchstens 15 Tagen festlegen.
 
@@ -662,24 +663,24 @@ Der Regierungsrat kann an die Schulen gemäss § 68 Abs. 2, sofern deren Bestand
 
 Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze aufgehoben:
 
-- a. [^15] das Volksschulgesetz vom 11. Juni 1899[^16],
-- b. [^17] das Schulleistungsgesetz vom 2. Februar 1919[^11].
+- a. [^16] das Volksschulgesetz vom 11. Juni 1899[^17],
+- b. [^18] das Schulleistungsgesetz vom 2. Februar 1919[^12].
 
 ###### § 81 Änderung bisherigen Rechts
 
-Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^18]
+Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^19]
 
-- a. Das Gemeindegesetz vom 6. Juni 1926[^19]: . . .[^18]
-- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^10]: . . .[^18]
+- a. Das Gemeindegesetz vom 6. Juni 1926[^20]: . . .[^19]
+- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^11]: . . .[^19]
 - c. Das
 
 # EG zum ZGB
 
-vom 2. April 1911[^20]: . . .[^18]
+vom 2. April 1911[^21]: . . .[^19]
 
-- d. Das Lehrerpersonalgesetz vom 10. Mai 1999[^8]: . . .[^18]
-- e. Das Mittelschulgesetz vom 13. Juni 1999[^21]: . . .[^18]
-- f. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999[^22]: . . .[^18]
+- d. Das Lehrerpersonalgesetz vom 10. Mai 1999[^8]: . . .[^19]
+- e. Das Mittelschulgesetz vom 13. Juni 1999[^22]: . . .[^19]
+- f. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999[^23]: . . .[^19]
 
 # Übergangsbestimmungen zur Änderung vom 1. Oktober 2007
 
@@ -703,7 +704,7 @@ vom 2. April 1911[^20]: . . .[^18]
 
 <sup>2</sup> Entscheide der Invalidenversicherung über Kostengutsprachen, deren Geltungsdauer mit Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003 zur NFA abläuft, werden durch entsprechende Entscheide der Schulen oder Gemeinden ersetzt, falls auf Grund der sonderpädagogischen Abklärung ein entsprechender Bedarf ausgewiesen ist.
 
-<sup>3</sup> Die Schulen und Gemeinden stellen in ihren Entscheidverfahren sicher, dass die bisherigen Leistungen der Invalidenversicherung im Sinne von Art. 197 Ziff. 2 BV[^23] gewährleistet werden.
+<sup>3</sup> Die Schulen und Gemeinden stellen in ihren Entscheidverfahren sicher, dass die bisherigen Leistungen der Invalidenversicherung im Sinne von Art. 197 Ziff. 2 BV[^24] gewährleistet werden.
 
 [^1]: OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
 [^2]: ABl 2005, 412.
@@ -713,18 +714,19 @@ vom 2. April 1911[^20]: . . .[^18]
 [^6]: SR 210.
 [^7]: Inkrafttreten: 1. Januar 2008.
 [^8]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^9]: Fassung gemäss G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007, 835). In Kraft seit 1. Januar 2008.
-[^10]: LS 175.2.
-[^11]: LS 412.32.
-[^12]: LS 412.321.
-[^13]: LS 412.311.
-[^14]: LS 412.100.2.
-[^15]: Inkrafttreten: 15. August 2010.
-[^16]: LS 412.11.
-[^17]: Inkrafttreten: 31. Dezember 2007.
-[^18]: Text siehe OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
-[^19]: LS 131.1.
-[^20]: LS 230.
-[^21]: LS 413.21.
-[^22]: LS 414.41.
-[^23]: SR 101.
+[^9]: Eingefügt durch G vom 12. März 2007 (OS 63, 474; ABl 2006, 1). In Kraft seit 16. August 2008.
+[^10]: Fassung gemäss G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007, 835). In Kraft seit 1. Januar 2008.
+[^11]: LS 175.2.
+[^12]: LS 412.32.
+[^13]: LS 412.321.
+[^14]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^15]: LS 412.100.2.
+[^16]: Inkrafttreten: 15. August 2010.
+[^17]: LS 412.11.
+[^18]: Inkrafttreten: 31. Dezember 2007.
+[^19]: Text siehe OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
+[^20]: LS 131.1.
+[^21]: LS 230.
+[^22]: LS 413.21.
+[^23]: LS 414.41.
+[^24]: SR 101.
