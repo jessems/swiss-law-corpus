@@ -1,0 +1,282 @@
+---
+jurisdiction: "ZH"
+number: "412.103"
+title: "Verordnung über die sonderpädagogischen Massnahmen"
+lang: "de"
+version: "2008-08-18"
+source: "https://zh.odat.ch/cc/412.103-062.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Verordnung über die sonderpädagogischen Massnahmen
+
+(vom 11. Juli 2007)[^1]
+
+Der Regierungsrat beschliesst:
+
+# 1. Abschnitt: Allgemeine Bestimmungen
+
+###### § 1 Gegenstand und Geltungsbereich
+
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bestimmungen des Volksschulgesetzes vom 7. Februar 2005 (VSG)[^2] über die sonderpädagogischen Massnahmen.
+
+<sup>2</sup> Auf Spitalschulen ist sie nur anwendbar, soweit für diese keine abweichenden Bestimmungen gelten.
+
+###### § 2 Besondere pädagogische Bedürfnisse
+
+<sup>1</sup> Schülerinnen und Schüler haben ein besonderes pädagogisches Bedürfnis, wenn ihre schulische Förderung in der Regelklasse allein nicht erbracht werden kann.
+
+<sup>2</sup> Besondere pädagogische Bedürfnisse entstehen vor allem auf Grund ausgeprägter Begabung, von Leistungsschwäche, des Erlernens von Deutsch als Zweitsprache, auffälliger Verhaltensweisen oder von Behinderungen.
+
+###### § 3 Schulung in der Regelklasse
+
+Inwieweit eine Schülerin oder ein Schüler mit einem besonderen pädagogischen Bedürfnis in der Regelklasse unterrichtet werden kann, beurteilt sich nach den konkreten Umständen.
+
+###### § 4 Ausrichtung auf Regelklassen
+
+Die sonderpädagogischen Angebote sind auf die Lernziele derjenigen Regelklassen ausgerichtet, welche die Schülerinnen und Schüler besuchen oder besuchen würden. Sie berücksichtigen dabei die individuellen Bedürfnisse und Fähigkeiten der Schülerinnen und Schüler.
+
+###### § 5 Angebote bei ausgeprägter Begabung
+
+Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt dieser Verordnung genannten Massnahmen hinausgehende Angebote zur Verfügung stellen.
+
+# 2. Abschnitt: Die einzelnen Massnahmen
+
+## A. Integrative Förderung
+
+###### § 6 Unterrichtsform
+
+<sup>1</sup> Integrative Förderung ist die zusätzliche Unterstützung von Schülerinnen und Schülern in der Regelklasse durch eine Förderlehrperson.
+
+<sup>2</sup> Die Förderlehrperson setzt mindestens einen Drittel ihres Pensums für den gemeinsamen Unterricht mit den Regellehrpersonen ein. Liegen besondere Umstände vor, kann dieser Anteil unterschritten werden.
+
+<sup>3</sup> Die Regel- und die Förderlehrperson sprechen sich über die gemeinsam erteilten Lektionen, über die Lernziele und über die Beurteilung ab.
+
+###### § 7 Zusammenarbeit mit den übrigen Beteiligten
+
+<sup>1</sup> Die Förderlehrperson koordiniert die Zusammenarbeit mit den übrigen Beteiligten, insbesondere den Eltern und der Schulleitung.
+
+<sup>2</sup> Der Förderlehrperson werden für die Koordination sowie die Beratung und Unterstützung der Regellehrpersonen folgende Lektionen angerechnet:
+
+- a. bei einem Unterrichtspensum von 10 bis 20 Lektionen eine Lektion pro Woche,
+- b. ab einem Unterrichtspensum von 21 Lektionen zwei Lektionen pro Woche.
+
+<sup>3</sup> Die Regellehrperson trägt die Verantwortung im Sinne von § 26 Abs. 1 VSG.
+
+###### § 8 Mindestangebot
+
+<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen oder Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^3] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
+
+- a. 0,4 auf der Kindergartenstufe,
+- b. 0,5 auf der Primarstufe,
+- c. 0,3 auf der Sekundarstufe.
+
+<sup>2</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch die Bildungsdirektion.
+
+## B. Therapien
+
+###### § 9 Arten
+
+<sup>1</sup> Therapien im Sinne von § 34 Abs. 3 VSG[^2] sind die logopädische Therapie, die psychomotorische Therapie und die Psychotherapie.
+
+<sup>2</sup> Als Therapien gelten auch die audiopädagogischen Angebote.
+
+###### § 10 Zusammenarbeit mit den Lehrpersonen
+
+<sup>1</sup> Die Therapeutinnen und Therapeuten arbeiten mit den Schülerinnen und Schülern einzeln oder in Gruppen. Sie richten sich auf den Unterricht in den Regelklassen aus.
+
+<sup>2</sup> Sie beraten bei Bedarf die Lehrpersonen
+
+- a. in Bezug auf Schülerinnen und Schüler, die eine Therapie benötigen,
+- b. in Fragen der Prävention im Regelklassenunterricht.
+
+###### § 11 Höchstangebot
+
+<sup>1</sup> Die Gemeinden setzen für Therapien gemäss § 9 Abs. 1 pro 100 Schülerinnen oder Schüler höchstens folgende Vollzeiteinheiten ein:
+
+- a. 0,6 auf der Kindergartenstufe,
+- b. 0,4 auf der Primarstufe,
+- c. 0,1 auf der Sekundarstufe.
+
+<sup>2</sup> Eine Therapieeinheit dauert 45 Minuten.
+
+## C. Aufnahmeunterricht und Aufnahmeklassen
+
+###### § 12 Aufnahmeunterricht – a. Allgemeines
+
+<sup>1</sup> Der Aufnahmeunterricht ergänzt den Unterricht in der Regelklasse. Er findet in der Regel in Gruppen statt.
+
+<sup>2</sup> Auf der Kindergartenstufe wird er in den Kindergartenbetrieb integriert.
+
+###### § 13 b. Dauer
+
+Der Aufnahmeunterricht dauert drei Jahre und wird aufgeteilt in einen einjährigen Anfangs- und einen zweijährigen Aufbauunterricht in Deutsch als Zweitsprache. Im Einzelfall sind Abweichungen auf Grund von Sprachstandserhebungen zulässig.
+
+###### § 14 c. Angebot
+
+<sup>1</sup> Die Gemeinden bieten Aufnahmeunterricht in insgesamt folgendem Umfang an:
+
+- a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
+- b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primar- und der Sekundarstufe im ersten Jahr (Anfangsunterricht),
+- c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primar- und der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
+
+<sup>2</sup> Die Berechnung der von einer Gemeinde anzubietenden Lektionen erfolgt auf Grund der Anzahl Schülerinnen und Schüler der jeweiligen Stufe, welche die Vorraussetzungen zum Besuch des Aufnahmeunterrichts erfüllen. Die Schulpflege teilt die Wochenlektionen den Schulen, die Schulleitung den Klassen und Gruppen zu.
+
+<sup>3</sup> Die Gemeinden können das Angebot erhöhen, um zu gewährleisten, dass einzelne Schülerinnen und Schüler im Anfangsunterricht mindestens eine Lektion pro Tag sowie im Kindergarten und im Aufbauunterricht mindestens zwei Lektionen pro Woche besuchen.
+
+###### § 15 Aufnahmeklassen
+
+<sup>1</sup> Gemeinden können in der 2.–6. Klasse der Primar- und auf der Sekundarstufe Aufnahmeklassen führen. Die Schülerinnen und Schüler werden einer Aufnahmeklasse für längstens ein Jahr zugeteilt. Besucht die Schülerin oder der Schüler gleichzeitig eine Regelklasse, erfolgt die Zuteilung für längstens zwei Jahre.
+
+<sup>2</sup> Aufnahmeklassen weisen eine Klassengrösse von 8 bis 14 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten werden, wenn:
+
+- a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
+- b. eine angemessene Schulung gleichwohl gewährleistet ist.
+
+<sup>3</sup> Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise die Aufnahmeklasse und teilweise diejenige Regelklasse, in die sie voraussichtlich übertreten werden.
+
+###### § 16 Anspruch
+
+Die Bildungsdirektion regelt, unter welchen Voraussetzungen Schülerinnen und Schüler Aufnahmeunterricht erhalten oder einer Aufnahmeklasse zuzuteilen sind. Sie berücksichtigt dabei insbesondere ein Sprachstandserhebungsverfahren.
+
+## D. Einschulungs- und Kleinklassen
+
+###### § 17 Einschulungsklassen
+
+<sup>1</sup> In Einschulungsklassen werden noch nicht schulbereite Kinder nach dem Kindergarten auf den Besuch der ersten Klasse der Primarstufe vorbereitet. Sie dauern ein Jahr.
+
+<sup>2</sup> Einschulungsklassen weisen eine Klassengrösse von höchstens 14 Schülerinnen und Schülern auf.
+
+###### § 18 Kleinklassen
+
+<sup>1</sup> Die Gemeinden können auf der Primar- und der Sekundarstufe Kleinklassen für Schülerinnen und Schüler mit besonders hohem Förderbedarf führen.
+
+<sup>2</sup> Kleinklassen weisen eine Klassengrösse von 8 bis 12 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten werden, wenn
+
+- a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
+- b. eine angemessene Schulung gleichwohl gewährleistet ist.
+
+###### § 19 Übertritt in die Regelklasse
+
+<sup>1</sup> Der Unterricht in den Kleinklassen hat den Übertritt in die Regelklasse zum Ziel. Dieser erfolgt, sobald abzusehen ist, dass die Schülerin oder der Schüler im Rahmen des Regelklassenunterrichts angemessen gefördert werden kann.
+
+<sup>2</sup> Lehrpersonen an Kleinklassen richten ihren Unterricht vor dem Übertritt auf den Unterricht derjenigen Regelklasse aus, in welche die Schülerin oder der Schüler übertreten wird.
+
+<sup>3</sup> Die Schülerinnen und Schüler besuchen nach Möglichkeit teilweise eine Kleinklasse und teilweise diejenige Regelklasse, in die sie voraussichtlich übertreten werden.
+
+## E. Sonderschulung
+
+###### § 20 Arten
+
+Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als Einzelunterricht statt.
+
+###### § 21 Bewilligung
+
+<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung der Bildungsdirektion.
+
+<sup>2</sup> Diese wird erteilt, wenn
+
+- a. die Sonderschule über ein von der Bildungsdirektion genehmigtes Rahmenkonzept verfügt,
+- b. das an der Sonderschule tätige Personal über die zur Erfüllung ihrer Aufgaben notwendige Ausbildung verfügt,
+- c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
+- d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
+
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^4] Anwendung.
+
+###### § 22 Integrierte Sonderschulung
+
+<sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
+
+<sup>2</sup> Die Schülerinnen oder Schüler werden administrativ einer Sonderschule zugeteilt. Diese trifft in Zusammenarbeit mit der Regelschule die notwendigen sonder- oder sozial-pädagogischen Massnahmen. Sie sorgt insbesondere dafür, dass die erforderliche Tagesstruktur eingerichtet wird.
+
+###### § 23 Einzelunterricht
+
+<sup>1</sup> In Ausnahmefällen erhalten Schülerinnen und Schüler, die nicht in einer Gruppe unterrichtet werden können, Einzelunterricht.
+
+<sup>2</sup> Schülerinnen und Schüler mit Verhaltensschwierigkeiten dürfen bis zur Festlegung einer geeigneten Schulung während längstens sechs Monaten einzeln unterrichtet werden.
+
+# 3. Abschnitt: Verfahren und Überprüfung
+
+###### § 24 Standortbestimmung
+
+<sup>1</sup> Die Prüfung einer sonderpädagogischen Massnahme setzt eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
+
+<sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Die Bildungsdirektion regelt das Verfahren.
+
+###### § 25 Abklärung
+
+<sup>1</sup> Eine schulpsychologische Abklärung wird durchgeführt, wenn:
+
+- a. die Schülerin oder der Schüler einer Sonderschulung zugewiesen werden soll,
+- b. von den Beteiligten keine Einigung über die sonderpädagogische Massnahme erzielt werden kann,
+- c. Unklarheiten bestehen.
+
+<sup>2</sup> Die Abklärung wird in der Regel beim zuständigen schulpsychologischen Dienst durchgeführt. Dieser kann weitere Unterlagen beiziehen.
+
+<sup>3</sup> Er veranlasst eine Abklärung durch Fachleute, wenn besondere, vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
+
+<sup>4</sup> Die abklärende Fachperson verfasst einen Bericht mit einer Empfehlung über Art und Umfang einer allfälligen Massnahme.
+
+<sup>5</sup> Steht eine stationäre Massnahme zur Diskussion, sind in der Regel die Organe der Jugendfürsorge einzubeziehen.
+
+<sup>6</sup> Die Bildungsdirektion bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.
+
+###### § 26 Entscheidung
+
+<sup>1</sup> Nach Durchführung der Standortbestimmung und einer allfälligen Abklärung unterbreiten die Lehrpersonen und die Eltern der Schulleitung einen Vorschlag für die anzuordnende Massnahme. Die Abklärung darf nicht mehr als zwei Jahre zurückliegen. Mit der Zustimmung durch die Schulleitung wird der Vorschlag zur Entscheidung.
+
+<sup>2</sup> Können sich die Lehrpersonen und die Eltern nicht einigen oder stimmt die Schulleitung ihrem Vorschlag nicht zu, entscheidet die Schulpflege. Sie kann ergänzende Abklärungen anordnen.
+
+<sup>3</sup> Die Entscheidung hält fest, welche Massnahme angeordnet und wann sie überprüft wird.
+
+<sup>4</sup> Eine Sonderschulung bedarf stets der Zustimmung der Schulpflege.
+
+###### § 27 Besondere Fälle
+
+<sup>1</sup> Die Zuweisung von einer Regel- in eine Kleinklasse wird erst vorgenommen, nachdem die Schülerin oder der Schüler während mindestens vier Monaten in einer parallel geführten Regelklasse oder, wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde unterrichtet wurde.
+
+<sup>2</sup> Von der Beobachtungszeit kann abgesehen werden, wenn auf Grund der konkreten Umstände die notwendige schulische Förderung offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht zumutbar ist.
+
+###### § 28 Überprüfung
+
+<sup>1</sup> Jede sonderpädagogische Massnahme wird in dem Zeitpunkt überprüft, der in der Entscheidung festgehalten ist, spätestens jedoch
+
+- a. nach einem halben Jahr bei Integrativer Förderung, Therapien, Aufnahmeunterricht und integrierter Sonderschulung,
+- b. nach einem Jahr bei einer Zuteilung zu einer Kleinklasse oder in eine Sonderschule.
+
+<sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
+
+<sup>3</sup> Nach der Überprüfung wird über Aufhebung, Änderung oder Weiterführung der Massnahme entschieden. Das Verfahren richtet sich nach den §§ 24–26.
+
+# 4. Abschnitt: Ausbildungsanforderungen
+
+###### § 29 Ausbildung
+
+<sup>1</sup> Die Tätigkeit als Lehrperson an Einschulungs- und Kleinklassen, als Förderlehrperson und als Lehrperson in der Sonderschulung setzt neben einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannten Hochschulabschluss in Schulischer Heilpädagogik ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson voraus.
+
+<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen überdies einen zertifizierten Lehrgang in Deutsch als Zweitsprache.
+
+<sup>3</sup> Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
+
+<sup>4</sup> Die Bildungsdirektion kann im Einzelfall andere gleichwertige Ausbildungen oder die Berufserfahrung als genügende Ausbildung anerkennen.
+
+# 5. Abschnitt: Schlussbestimmung
+
+###### § 30 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
+
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^5] gelten die Bestimmungen dieser Verordnung
+
+- a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
+- b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
+
+<sup>3</sup> §§ 8 und 11 gelten für die Gemeinden der ersten Staffel erst ab dem Schuljahr 2009/10.
+
+[^1]: OS 62, 305; Begründung siehe ABl 2007, 1407.
+[^2]: LS 412.100.
+[^3]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^4]: LS 412.101.
+[^5]: LS 412.100.2.
