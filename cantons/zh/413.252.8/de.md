@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.8"
 title: "Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "1998-08-01"
-source: "https://zh.odat.ch/cc/413.252.8-028.html"
+version: "2008-08-18"
+source: "https://zh.odat.ch/cc/413.252.8-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21894"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,34 +24,45 @@ Das vorliegende Reglement beruht auf den Vorschriften des Bundesrates und der ED
 
 Die Maturitätsprüfungen finden am Ende des letzten Schuljahres statt. Einzelne Prüfungen können vorgezogen und frühestens am Ende des zweitletzten Schuljahres durchgeführt werden.
 
-###### § 3 Zulassung
+###### § 3[^3] Zulassung
 
-Zur Prüfung werden nur Kandidatinnen und Kandidaten zugelassen, die mindestens das volle letzte Schuljahr vor der Maturität am Liceo artistico absolviert und eine Maturitätsarbeit nach den Vorschriften der Schule abgeschlossen haben.
+Zur Prüfung werden nur Kandidatinnen und Kandidaten zugelassen, die mindestens das volle letzte Schuljahr vor der Maturität am Liceo artistico absolviert haben.
 
 # B. Massgebende Fächer
 
-###### § 4 Maturitätsfächer
+###### § 4[^3] Maturitätsfächer
 
-Sieben Grundlagenfächer, ein Schwerpunktfach und ein Ergänzungsfach bilden die Maturitätsfächer.
+<sup>1</sup> Zehn Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturitätsarbeit bilden die Maturitätsfächer.
 
-Grundlagenfächer sind:
+<sup>2</sup> Grundlagenfächer sind:
 
-- 1. Deutsch;
-- 2. Italienisch;
-- 3. Französisch oder Englisch;
-- 4. Mathematik;
-- 5. Naturwissenschaften (Biologie und Chemie und Physik);
-- 6. Geistes- und Sozialwissenschaften (Geschichte inkl. Staatskunde und Geographie sowie eine Einführung in Wirtschaft und Recht);
-- 7. Bildnerisches Gestalten. Das Schwerpunktfach ist Bildnerisches Gestalten. Das Ergänzungsfach wird von der Schülerin bzw. vom Schüler aus dem Angebot des Liceo artistico gewählt.
+- 1. Deutsch
+- 2. Italienisch
+- 3. Französisch oder Englisch
+- 4. Mathematik
+- 5. Biologie
+- 6. Chemie
+- 7. Physik
+- 8. Geschichte
+- 9. Geografie
+- 10. Bildnerisches Gestalten.
+
+<sup>3</sup> Das Schwerpunktfach ist Bildnerisches Gestalten. Das Ergänzungsfach wird von der Schülerin bzw. vom Schüler aus dem Angebot des Liceo artistico gewählt.
 
 ###### § 5 Prüfungsfächer
 
-Maturitätsprüfungen finden in sechs Fächern statt:
+<sup>1</sup> Maturitätsprüfungen finden in sechs Fächern statt:
 
 - 1. Deutsch
 - 2. Italienisch
 - 3. Mathematik
-- 4. Bildnerisches Gestalten Die Fächer 5 und 6 werden von den Schülerinnen und Schülern im Rahmen der an der Schule angebotenen Möglichkeiten gewählt, wobei das Schwerpunktfach oder Teilfächer daraus ausgeschlossen sind. Unter den Fächern 4, 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geographie oder Wirtschaft und Recht enthalten. Die Fächer 1, 2 und 3 werden schriftlich und mündlich geprüft; im Fach 4 findet eine praktische Prüfung statt. Die Schulleitung bestimmt die Prüfungsart. Sie kann ergänzende Regelungen treffen.
+- 4. Bildnerisches Gestalten
+
+<sup>2</sup> Unter den Fächern 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geografie enthalten.[^3]
+
+<sup>3</sup> Die Fächer 1, 2 und 3 werden schriftlich und mündlich geprüft; im Fach 4 findet eine praktische Prüfung statt.
+
+<sup>4</sup> Die Schulleitung bestimmt die Prüfungsart. Sie kann ergänzende Regelungen treffen.
 
 ###### § 6 Prüfungsinhalte
 
@@ -69,9 +80,9 @@ Eine schriftliche Prüfung dauert zwei bis vier Stunden, eine mündliche Prüfun
 
 ###### § 9 Aufgabenstellung
 
-Die Prüfungen finden nach einem von der Schulleitung erlassenen Prüfungsplan statt. Die Aufgaben werden im Einvernehmen mit der Schulleitung von den Fachlehrpersonen gestellt.
+<sup>1</sup> Die Prüfungen finden nach einem von der Schulleitung erlassenen Prüfungsplan statt. Die Aufgaben werden im Einvernehmen mit der Schulleitung von den Fachlehrpersonen gestellt.
 
-Für die Fächer Italienisch und Bildnerisches Gestalten werden die Aufgaben von den Lehrkräften der betroffenen Fächer im Einvernehmen mit der vom italienischen Erziehungsministerium ernannten italienischen Inspektionsperson gestellt. Es wird dabei Rücksicht auf den besonderen Charakter des Liceo artistico als scuola sperimentale genommen.
+<sup>2</sup> Für die Fächer Italienisch und Bildnerisches Gestalten werden die Aufgaben von den Lehrkräften der betroffenen Fächer im Einvernehmen mit der vom italienischen Erziehungsministerium ernannten italienischen Inspektionsperson gestellt. Es wird dabei Rücksicht auf den besonderen Charakter des Liceo artistico als scuola sperimentale genommen.
 
 ###### § 10 Beurteilung
 
@@ -79,19 +90,19 @@ Die Prüfungen werden durch die Fachlehrpersonen unter Beizug von Expertinnen un
 
 ###### § 11 Hilfsmittel
 
-Die Schülerinnen und Schüler haben die Prüfungsarbeiten selbständig auszuführen. Bei den schriftlichen Prüfungen werden sie von einer Lehrperson beaufsichtigt.
+<sup>1</sup> Die Schülerinnen und Schüler haben die Prüfungsarbeiten selbständig auszuführen. Bei den schriftlichen Prüfungen werden sie von einer Lehrperson beaufsichtigt.
 
-Die erlaubten Hilfsmittel werden von den prüfenden Lehrpersonen im Einvernehmen mit der Schulleitung festgelegt. Die Expertinnen und Experten werden darüber sowie über notwendige Erklärungen, die vor Beginn der Arbeit gegeben wurden, informiert.
+<sup>2</sup> Die erlaubten Hilfsmittel werden von den prüfenden Lehrpersonen im Einvernehmen mit der Schulleitung festgelegt. Die Expertinnen und Experten werden darüber sowie über notwendige Erklärungen, die vor Beginn der Arbeit gegeben wurden, informiert.
 
 ###### § 12 Unregelmässigkeiten
 
-Die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit kann den Ausschluss von der Prüfung, die Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur Folge haben. Über den Ausschluss entscheidet die Schulleitung, über die Verweigerung oder Ungültigerklärung des Maturitätszeugnisses die Aufsichtskommission. Die Maturitätsprüfung gilt in diesen Fällen als nicht bestanden.
+<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit kann den Ausschluss von der Prüfung, die Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur Folge haben. Über den Ausschluss entscheidet die Schulleitung, über die Verweigerung oder Ungültigerklärung des Maturitätszeugnisses die Schulkommission[^3]. Die Maturitätsprüfung gilt in diesen Fällen als nicht bestanden.
 
-Kandidatinnen und Kandidaten, die aus diesen Gründen abgewiesen werden, haben in der Regel die ganze Prüfung zu wiederholen und können erst zur folgenden ordentlichen Maturitätsprüfung wieder zugelassen werden. Über Ausnahmen entscheidet die Schulleitung.
+<sup>2</sup> Kandidatinnen und Kandidaten, die aus diesen Gründen abgewiesen werden, haben in der Regel die ganze Prüfung zu wiederholen und können erst zur folgenden ordentlichen Maturitätsprüfung wieder zugelassen werden. Über Ausnahmen entscheidet die Schulleitung.
 
-In schweren Fällen kann der Kandidatin oder dem Kandidaten eine Wiederholung der Prüfung durch Beschluss der Aufsichtskommission verweigert werden.
+<sup>3</sup> In schweren Fällen kann der Kandidatin oder dem Kandidaten eine Wiederholung der Prüfung durch Beschluss der Schulkommission[^3] verweigert werden.
 
-Die Kandidatinnen und Kandidaten sind vor den Prüfungen auf diese Bestimmungen aufmerksam zu machen.
+<sup>4</sup> Die Kandidatinnen und Kandidaten sind vor den Prüfungen auf diese Bestimmungen aufmerksam zu machen.
 
 # D. Beurteilung der Leistungen und Ermittlung der Noten
 
@@ -99,55 +110,51 @@ Die Kandidatinnen und Kandidaten sind vor den Prüfungen auf diese Bestimmungen 
 
 Die Leistungen in den für die Maturität massgeblichen Fächern werden mit ganzen und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-###### § 14 Ermittlung der Noten
+###### § 14[^3] Ermittlung der Noten
 
-Die Maturitätsnoten setzen sich aus den Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
+<sup>1</sup> Die Maturitätsnoten setzen sich aus den Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
-Erfahrungsnote:
+<sup>2</sup> Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist das ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in denen das Fach erteilt wurde.
 
-In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist das ungerundete Mittel der Zeugnisnoten der letzten bei
+<sup>3</sup> Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 
-den Semester, in denen das Fach erteilt wurde. Bei Fächergruppen und kombinierten Fächern, die zu einem einzigen Maturitätsfach zusammengefasst werden, zählen die einzelnen Fächer zu gleichen Teilen. Eine Ausnahme bildet das Grundlagenfach Geistes- und Sozialwissenschaften, wo die Zeugnisnoten der letzten beiden Semester von Geschichte und Geographie je zu zwei Fünfteln und jene von Einführung in Wirtschaft und Recht zu einem Fünftel berücksichtigt werden.
+<sup>4</sup> Prüfungsnote: Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote wird das ungerundete Mittel aus den beiden Noten bezeichnet; in Fächern mit nur einer Prüfung gilt die erteilte Note als Prüfungsnote.
 
-Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
+<sup>5</sup> Maturitätsarbeitsnote: Die Maturitätsnote für die Maturitätsarbeit wird aufgrund der Bewertung des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Jeder dieser drei Teilbereiche wird nach der von der Schule festgelegten Gewichtung zu mindestens 25 Prozent bewertet.
 
-Prüfungsnote:
+<sup>6</sup> Maturitätsnote: Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der nächsten ganzen oder halben Zahl gerundet. Ist der Bruchteil des Mittels eine Viertelnote, so ist aufzurunden. Die so ermittelte Note ist die Maturitätsnote im betreffenden Fach. In Fächern, in denen keine Prüfung stattfindet, wird die Rundung auf die Maturitätsnote direkt von der Erfahrungsnote aus vorgenommen.
 
-Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote wird das ungerundete Mittel aus den beiden Noten bezeichnet; in Fächern mit nur einer Prüfung gilt die erteilte Note als Prüfungsnote.
+###### § 15[^3] Maturitätsarbeit
 
-Maturitätsnote:
+<sup>1</sup> Einzelheiten zur Einreichung, Präsentation und Bewertung der Maturitätsarbeit sind in den Richtlinien der Schulen geregelt. Die Maturitätsarbeit kann in anonymisierter Form zum Zweck der Feststellung von Plagiaten in einer Datenbank erfasst werden.
 
-Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der nächsten ganzen oder halben Zahl gerundet. Ist der Bruchteil des Mittels eine Viertelnote, so ist aufzurunden. Die so ermittelte Note ist die Maturitätsnote im betreffenden Fach. In Fächern, in denen keine Prüfung stattfindet, wird die Rundung auf die Maturitätsnote direkt von der Erfahrungsnote aus vorgenommen.
+<sup>2</sup> Mit der Einreichung der Maturitätsarbeit ist eine persönlich unterzeichnete Erklärung abzugeben, in welcher die selbstständige Abfassung der Arbeit ohne Benützung anderer als der angegebenen Quellen oder Hilfsmittel bestätigt wird.
 
-###### § 15 Maturitätsarbeit
-
-Die Maturitätsarbeit muss den Anforderungen der Schule genügen und angenommen werden. Die Bewertung kann in Noten oder Worten erfolgen.
-
-Die Maturitätsarbeit muss angenommen sein, bevor die Prüfungen am Ende des letzten Schuljahres beginnen.
-
-Die Bestimmungen von § 12 gelten sinngemäss.
+<sup>3</sup> Die Bestimmungen von § 12 gelten sinngemäss.
 
 # E. Prüfungsentscheid
 
-###### § 16 Bedingungen für die Erteilung des Maturitätsausweises
+###### § 16[^3] Bedingungen für die Erteilung des Maturitätsausweises
 
 Die Maturität ist bestanden, wenn
 
-- a) in den 9 Maturitätsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben,
-- b) nicht mehr als drei Noten unter 4 erteilt wurden,
-- c) die Maturitätsarbeit angenommen ist.
+- a. die Prüfungen in allen Maturitätsfächern abgelegt und die Maturitätsarbeit abgegeben wurden,
+- b. in den 12 Maturitätsfächern sowie der Maturitätsarbeit die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben,
+- c. nicht mehr als vier Noten unter 4 erteilt wurden.
 
 ###### § 17 Entscheid
 
-Der Entscheid über das Bestehen der Maturität wird auf Antrag der Schulleitung durch die Aufsichtskommission gefällt. Er kann für Einzelfälle, in denen sich der Abschluss einer Kandidatin oder eines Kandidaten verzögert, an die Präsidentin oder den Präsidenten der Aufsichtskommission delegiert werden.
+Der Entscheid über das Bestehen der Maturität wird auf Antrag der Schulleitung durch die Schulkommission[^3] gefällt. Er kann für Einzelfälle, in denen sich der Abschluss einer Kandidatin oder eines Kandidaten verzögert, an die Präsidentin oder den Präsidenten der Schulkommission[^3]
+
+delegiert werden.
 
 ###### § 18 Wiederholung
 
-Wer die Maturitätsprüfung gemäss § 16 nicht bestanden hat, kann sie nach Repetition des vollen letzten Schuljahres ein zweites Mal ablegen. Ein dritter Versuch ist nicht gestattet.
+<sup>1</sup> Wer die Maturitätsprüfung gemäss § 16 nicht bestanden hat, kann sie nach Repetition des vollen letzten Schuljahres ein zweites Mal ablegen. Ein dritter Versuch ist nicht gestattet.
 
-Zu einer Wiederholung des letzten Schuljahres und der Prüfung werden auch Kandidatinnen und Kandidaten zugelassen, die bereits ein Jahr repetiert haben.
+<sup>2</sup> Zu einer Wiederholung des letzten Schuljahres und der Prüfung werden auch Kandidatinnen und Kandidaten zugelassen, die bereits ein Jahr repetiert haben.
 
-Die Maturitätsarbeit muss nicht wiederholt werden.
+<sup>3</sup> Die Maturitätsarbeit muss nicht wiederholt werden.
 
 # F. Maturitätsausweis
 
@@ -155,17 +162,20 @@ Die Maturitätsarbeit muss nicht wiederholt werden.
 
 Den Schülerinnen und Schülern, die den Maturitätsanforderungen genügen, wird ein Maturitätsausweis in deutscher und italienischer Sprache ausgestellt, welcher das Bestehen der eidgenössisch anerkannten Maturität bescheinigt. Er wird in Italien anerkannt als Diplom der fünfjährigen italienischen Maturità artistica mit der Berechtigung zur Fortsetzung der Studien. Dieser Ausweis gibt Zutritt zum Studium an sämtlichen schweizerischen und italienischen Hochschulen sowie an den Kunstakademien (Accademie di Belle Arti) und an den andern Fachhochschulen Italiens.
 
-###### § 20 Maturitätsausweis
+###### § 20[^3] Maturitätsausweis
 
-Der Maturitätsausweis enthält:
+<sup>1</sup> Der Maturitätsausweis enthält:
 
-- a) die Aufschrift «Schweizerische Eidgenossenschaft» und «Kanton Zürich» sowie den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995 und nach den schweizerisch-italienischen Vereinbarungen»;
-- b) den Namen der Schule: Liceo artistico (Kunstgymnasium) Zürich;
-- c) Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
-- d) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat, mit Datum des Eintritts und des Austritts;
-- e) die Noten der neun Maturitätsfächer gemäss § 4 und des Faches Sport im Grundlagenbereich;
-- f) das Thema und die Bewertung der Maturitätsarbeit;
-- g) die Unterschriften der Schulleiterin oder des Schulleiters, der zur Unterzeichnung berechtigten Person der Bildungsdirektion sowie einer Vertreterin oder eines Vertreters des italienischen Konsulats. Die Bildungsdirektion erlässt Ausführungsbestimmungen.
+- a. die Aufschrift «Schweizerische Eidgenossenschaft» und «Kanton Zürich» sowie den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995 und nach den schweizerisch-italienischen Vereinbarungen»,
+- b. den Namen der Schule: Liceo artistico (Kunstgymnasium) Zürich,
+- c. Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers,
+- d. die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat, mit Datum des Eintritts und des Austritts,
+- e. die Noten der 12 Maturitätsfächer gemäss § 4 und des Faches Sport im Grundlagenbereich,
+- f. das Thema und die Note der Maturitätsarbeit,
+- g. gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache,
+- h. die Unterschriften der Schulleiterin oder des Schulleiters, der zur Unterzeichnung berechtigten Person der Bildungsdirektion sowie einer Vertreterin oder eines Vertreters des italienischen Konsulats.
+
+<sup>2</sup> Die Bildungsdirektion erlässt Ausführungsbestimmungen.
 
 ###### § 21 Italienische Schlussnote
 
@@ -177,17 +187,21 @@ Der Maturitätsausweis kann ausser den Noten für die massgebenden Fächer und f
 
 # G. Rechtsmittel
 
-###### § 23 Rekurs
+###### § 23[^3] Rekurs
 
-Betroffene Schülerinnen und Schüler können gegen Prüfungsentscheide der Schulleitung an die Aufsichtskommission und gegen Prüfungsentscheide der Aufsichtskommission an den Erziehungsrat rekurrieren. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz des Kantons Zürich.
+Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^4] des Kantons Zürich.
 
-# H. Schluss- und Übergangsbestimmungen
+# H. Schlussbestimmungen[^3]
 
-###### § 24 Inkrafttreten
+###### § 24[^3] Inkrafttreten
 
-Dieses Reglement tritt auf Beginn des Schuljahres 1998/99 in Kraft und gilt für alle Klassen, welche die Maturitätsprüfungen nach den Bestimmungen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995 ablegen.
+Die Änderung des Reglements tritt auf das Schuljahr 2008/ 2009 (18. August 2008) in Kraft.
 
-Für Klassen, die eine Ausbildung nach den Vorschriften der eidgenössischen Verordnung über die Anerkennung von Maturitätsausweisen vom 22. Mai 1968 absolvierten, gilt das Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich vom 18. April 1995.
+###### § 25[^5] Übergangsbestimmungen
+
+Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2008/2009 begonnen haben, gilt weiterhin das Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich vom
+
+11. August 1998.
 
 # Umrechnungstabelle der Punktzahlen nach schweizerischem System in italienische Schlussnoten
 
@@ -215,3 +229,6 @@ Für Klassen, die eine Ausbildung nach den Vorschriften der eidgenössischen Ver
 
 [^1]: OS 54, 825.
 [^2]: Vom Erziehungsrat erlassen.
+[^3]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 454). In Kraft seit 18. August 2008.
+[^4]: LS 175.2.
+[^5]: Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 454). In Kraft seit 18. August 2008.
