@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.106"
 title: "Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54438/fr"
+version: "2008-08-18"
+source: "https://www.lexfind.ch/tolv/54441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10234"
 format: "pdf"
 ---
@@ -19,17 +19,20 @@ fixant les modalités de subventionnement
 des dépenses scolaires (scolarité obligatoire)
 
 Etat au
-er
-1 janvier 2008
+18 août 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation scolaire, du 28 mars 19841);
-vu la loi portant révision de la loi sur l'organisation scolaire, du 20 juin 20002);
-vu la loi sur l'éducation physique et les sports, du 27 février 19733), modifiée le
+1)
+
+vu la loi sur l'organisation scolaire, du 28 mars 1984 , révisée les 20 et 21 juin
+2000;
+2)
+vu la loi sur l'éducation physique et les sports, du 27 février 1973 , modifiée le
 24 janvier 1983;
 vu la loi donnant compétence au Conseil d'Etat de fixer les modalités de
 paiement des subventions cantonales accordées au titre des constructions
-scolaires et des installations sportives, du 17 décembre 1985;
+3)
+scolaires et des installations sportives, du 17 décembre 1985 ;
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
@@ -50,12 +53,13 @@ Les allocations pour enfants et de formation professionnelle n'entrent pas
 dans le calcul de subventionnement.
 Charges sociales
 
-Art. 3 1Par charges sociales, il faut entendre celles relatives à l'AVS/ALFA, au
-chômage et à l'assurance-accident.
+Art. 3 1Par charges sociales, il faut entendre celles relatives à l'AVS/ALFA,
+au chômage et à l'assurance-accident.
 2
 
-La prise en compte des charges relatives à la Caisse de pensions de l'Etat fait
-l'objet de dispositions particulières.
+La prise en compte des charges relatives à la Caisse de pensions de l'Etat
+fait l'objet de dispositions particulières.
+
 Modalités de
 paiement
 
@@ -66,7 +70,9 @@ b) d'un ajustement définitif différé établi sur la base des comptes scolaire
 annuels qui doivent être adressés sur formule adéquate au Département de
 l’éducation, de la culture et des sports (ci-après: le département) jusqu'au
 31 mars au plus tard.
-FO 2000 No 99
+o
+
+FO 2000 N 99
 1)
 RSN 410.10
 2)
@@ -83,28 +89,35 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 Seuls sont subventionnés les traitements relatifs à des enseignements
 reconnus par le département et dans les limites qu'il fixe.
+
 Primes de fidélité
 
 Art. 5 Les primes de fidélité servies aux membres de la direction et au
-personnel enseignant des établissements d'enseignement public sont réparties
-annuellement au prorata des salaires versés dans chaque commune ou école.
-Elles sont facturées en fin d'année civile après déduction de la subvention
-cantonale.
+personnel enseignant des établissements d'enseignement public sont
+réparties annuellement au prorata des salaires versés dans chaque commune
+ou école. Elles sont facturées en fin d'année civile après déduction de la
+subvention cantonale.
+
+Elèves en écoles
+spécialisées
+
+Art. 5a
 
 Soutien
 pédagogique
 
-Art. 65)
+Art. 6
 
 Allocations de
 renchérissement
 servies aux
 anciens titulaires
 
-Art. 7 Les allocations de renchérissement servies aux anciens membres de la
-direction et aux anciens membres du personnel enseignant des établissements
-communaux d'enseignement public sont subventionnées en fin d'année civile
-sur la base d'un décompte présenté par la Caisse de pensions de l'Etat.
+Art. 7 Les allocations de renchérissement servies aux anciens membres de
+la direction et aux anciens membres du personnel enseignant des
+établissements communaux d'enseignement public sont subventionnées en fin
+d'année civile sur la base d'un décompte présenté par la Caisse de pensions
+de l'Etat.
 
 Constructions
 scolaires et
@@ -113,6 +126,11 @@ sportives
 
 Art. 8 Les subventions accordées aux communes pour les constructions
 scolaires et les installations sportives sont versées de la manière suivante:
+
+5)
+
+6)
+
 a) dans les deux mois qui suivent la reconnaissance et l'approbation des
 comptes, si le montant de la subvention cantonale est inférieur à 50.000
 francs;
@@ -126,19 +144,32 @@ d) en trois annuités, à compter de la reconnaissance et l'approbation des
 comptes, si le montant de la subvention cantonale est supérieur à 300.000
 francs.
 
-Location de locaux Art. 96)
+Location de locaux Art. 97)
 
 1
 
 Les communes autorisées par le département à louer
-temporairement des locaux à des fins scolaires peuvent être mises au bénéfice
-d'une subvention annuelle dont le montant est arrêté par le Conseil d'Etat.
-
+temporairement des locaux à des fins scolaires peuvent être mises au
+bénéfice d'une subvention annuelle dont le montant est arrêté par le Conseil
+d'Etat.
 2
 
 Le montant de la subvention annuelle accordée pour la location temporaire de
 locaux à des fins scolaires est calculé en tenant compte du loyer (sans les
 charges) payé par la commune.
+
+5)
+6)
+7)
+
+2
+
+Introduit par A du 20 août 2008 (FO 2008 N° 40) ave c effet rétroactif au 18 août 2008,
+annulé par arrêt du TF du 24 février 2009 en la cause 2C_692/2008
+Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+410.106
 Transports
 d'élèves de
 l'enseignement
@@ -151,16 +182,6 @@ a) fermeture d'un collège d'environs;
 b) regroupement intercommunal faisant l'objet d'une convention ou
 fréquentation d'une classe intercommunale du degré primaire (classe
 spéciale);
-
-5)
-6)
-
-2
-
-Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-410.106
 c) déplacements réguliers justifiés par l'accès aux installations sportives d'une
 autre commune.
 2
@@ -168,34 +189,37 @@ autre commune.
 Les dispositions de cet article sont également applicables aux frais de
 transports pris en charge par les communes dans l'organisation de l'école
 enfantine publique.
+
 Matériel général
 d'enseignement
 
-Art. 117)
+Art. 118)
 
 Entrée en vigueur
 
-Art. 128) 1Le département est chargé de l'exécution du présent arrêté qui
+Art. 129) 1Le département est chargé de l'exécution du présent arrêté qui
 entre en vigueur avec effet au 1er janvier 2001.
 2
 
 Il abroge l'arrêté fixant les modalités de subventionnement des dépenses
-scolaires (scolarité obligatoire), du 3 février 19869), et l'arrêté modifiant l'arrêté
+scolaires (scolarité obligatoire), du 3 février 198610), et l'arrêté modifiant l'arrêté
 fixant les modalités de subventionnement des dépenses scolaires (scolarité
-obligatoire), du 22 août 200010)
+obligatoire), du 22 août 200011).
 3
 
 Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de
 la législation neuchâteloise.
 
-7)
-
-Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec effet rétroactif au 1er janvier 2005
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
-RLN XI 324
-10)
-FO 2000 N° 64
 8)
+
+er
+
+Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec e ffet rétroactif au 1 janvier 2005
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+10)
+RLN XI 324
+11)
+FO 2000 N° 64
+9)
 
 3
