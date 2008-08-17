@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.15"
 title: "Promotionsreglement für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich"
 lang: "de"
-version: "2000-08-01"
-source: "https://www.lexfind.ch/tolv/132313/de"
+version: "2008-08-18"
+source: "https://www.lexfind.ch/tolv/132316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23574"
 format: "pdf"
 ---
@@ -27,29 +27,23 @@ B. Massgebliche Fächer
 § 2. 1 Massgeblich für die Promotion sind die Maturitätsfächer Maturitätsgemäss den Bestimmungen des Bundesrates und der EDK über die fächer
 Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/
 15. Februar 19953, sofern sie in der betreffenden Zeugnisperiode unterrichtet wurden.
-2 Die Maturitätsfächer sind sieben Grundlagenfächer, ein Schwerpunktfach und ein Ergänzungsfach, welche jeweils aus einem einzelnen Fach oder aus einer Fächergruppe mit mehreren Fächern bestehen.
-§ 3. 1 Promotionsfächer sind die Maturitätsfächer gemäss Lehr- Promotionsfächer
-plan.
+2 Die Maturitätsfächer sind zehn Grundlagenfächer, ein Schwerpunktfach und ein Ergänzungsfach, welche jeweils aus einem einzelnen Fach oder aus einer Fächergruppe mit mehreren Fächern bestehen.5
+§ 3.5 1 Promotionsfächer sind die Maturitätsfächer sowie das obli- Promotionsgatorische Fach Einführung in Wirtschaft und Recht gemäss Lehrplan. fächer
 2 Für die Promotion zählt jedes Promotionsfach einfach.
-3 Werden die Fächer Biologie, Chemie, Physik, Geschichte, Geografie sowie Einführung in Wirtschaft und Recht im betreffenden
-Semester separat unterrichtet, so zählen sie je einzeln als Promotionsfach.
+3 Werden im Schwerpunktfach «Biologie und Chemie» die Teilfächer einzeln unterrichtet, so zählen sie je einzeln als Promotionsfach.
 4 Wird in einer Zeugnisperiode das gleiche Fach sowohl als Grundlagenfach wie auch als Schwerpunkt- oder Ergänzungsfach erteilt, so
 sind im Zeugnis die Noten für beide Bereiche getrennt auszuweisen;
 für die Promotion zählt das Mittel aus beiden Noten.
+§ 4.5 Die Noten für nicht promotionsrelevante Fächer werden im Weitere Fächer
+Zeugnis aufgeführt.
 
 1. 10. 08 - 62
 
 1
 
 413.251.15
-Weitere Fächer
 
 Promotionsreglement für die K+S Klassen
-
-§ 4. Die Noten für das Fach Sport im Grundlagenbereich sowie
-für weitere Fächer, die nicht zu den Maturitätsfächern gehören, sind
-für den Entscheid über die Promotion nicht massgeblich, werden aber
-im Zeugnis aufgeführt.
 
 C. Beurteilung der Leistungen
 Zeugnis
@@ -96,23 +90,29 @@ am Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode provisorisch 
 nicht promoviert, wenn sie
 a. in der unmittelbar vorangehenden Zeugnisperiode bereits im Provisorium waren oder
 b. in der K+S Ausbildung bereits zweimal im Provisorium waren.
+
+Abbruch
+der ausserschulischen
+Laufbahn
+
+§ 11. Wer die Zusatzqualifikation im musikalischen, tänzerischen
+bzw. sportlichen Bereich verliert, hat keinen Anspruch mehr auf den
+Besuch einer K+S Klasse. Für einen allfälligen Übertritt in eine andere
+Klasse desselben Profils ist der aktuelle Promotionsstand massgebend.
+
 2
 
 Promotionsreglement für die K+S Klassen
 
 413.251.15
 
-§ 11. Wer die Zusatzqualifikation im musikalischen, tänzerischen Abbruch
-bzw. sportlichen Bereich verliert, hat keinen Anspruch mehr auf den der ausserBesuch einer K+S Klasse. Für einen allfälligen Übertritt in eine andere schulischen
-Laufbahn
-Klasse desselben Profils ist der aktuelle Promotionsstand massgebend.
 § 12. Eine provisorische Promotion kann letztmals 1½ Jahre, eine Letzte
 Nichtpromotion letztmals ein Jahr vor Abschluss der Mittelschulzeit Promotionstermine
 ausgesprochen werden.
 § 13. 1 Wer erstmals nicht promoviert wird, wird einmal zu einer Repetition
 Repetition in der nächsttieferen Klassenstufe zugelassen.
 2 Während der ganzen Mittelschulzeit kann nur einmal repetiert
-werden4. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine
+werden6. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine
 Klasse freiwillig wiederholt.
 3 Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Abs. 2.
 
@@ -128,12 +128,10 @@ Klasse erfolgt provisorisch; das Provisorium wird nicht an die Zahl der
 Provisorien gemäss § 10 angerechnet.
 
 F. Rechtsmittel
-§ 17. 1 Gegen eine provisorische Promotion oder eine Nichtpro- Rekurs
-motion können die Schülerin oder der Schüler bzw. die gesetzlichen
-Vertreter an die Schulkommission rekurrieren.
-2 Die Rekursfrist, die aufschiebende Wirkung und das Verfahren
-richten sich nach dem Verwaltungsrechtspflegegesetz2 des Kantons
-Zürich.
+§ 17.5 Entscheide gegen eine provisorische Promotion oder Nicht- Rekurs
+promotion unterliegen dem Rekurs an die Bildungsdirektion. Die
+Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz2 des Kantons Zürich.
+
 1. 10. 08 - 62
 
 3
@@ -142,18 +140,27 @@ Zürich.
 
 Promotionsreglement für die K+S Klassen
 
-G. Schlussbestimmung
+G. Schlussbestimmungen5
 Inkrafttreten
 
-§ 18. Dieses Reglement tritt auf Beginn des Schuljahres 2000/
-2001 in Kraft.
+§ 18.5 Die Änderung des Reglements tritt auf das Schuljahr 2008/
+2009 (18. August 2008) in Kraft.
+
+Übergangsbestimmung
+
+§ 19.4 Für Schülerinnen und Schüler, die die Ausbildung vor dem
+Schuljahr 2008/2009 begonnen haben, gilt weiterhin das Promotionsreglement für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich vom 17. November 1999.
 
 1
 
 OS 63, 439.
 LS 175.2.
 3 SR 413.11.
-4 Bei Schülerinnen und Schülern, die ohne Aufnahmeprüfung aus einem kantonalzürcherischen oder entsprechenden Gymnasium in eine erste K+S Klasse
+4 Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 443).
+In Kraft seit 18. August 2008.
+5 Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 443).
+In Kraft seit 18. August 2008.
+6 Bei Schülerinnen und Schülern, die ohne Aufnahmeprüfung aus einem kantonalzürcherischen oder entsprechenden Gymnasium in eine erste K+S Klasse
 des MNG Rämibühl eintreten, werden Repetitionen gemäss § 13 berücksichtigt. Wer – sofern die Möglichkeit dazu besteht – eine Aufnahmeprüfung und
 die Probezeit absolviert, kann ohne Anrechnung einer früheren Repetition
 eintreten.
