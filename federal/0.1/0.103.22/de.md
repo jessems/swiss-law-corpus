@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2007-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20070910/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20070910-de-pdf-a.pdf"
+version: "2008-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20080819/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20080819-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 25. Oktober 2007)
+(Stand am 19. August 2008)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -147,7 +147,7 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 Abschaffung der Todesstrafe
 
-Geltungsbereich am 25. Oktober 20074
+Geltungsbereich am 19. August 20084
 Vertragsstaaten
 
 Ratifikation
@@ -157,6 +157,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Albanien
 Andorra
 Aserbaidschan*
 Australien
@@ -170,8 +171,10 @@ Dschibuti
 Ecuador
 Estland
 Finnland**
+Frankreich
 Georgien
 Griechenland*
+Honduras
 Irland
 Island
 Italien
@@ -185,17 +188,16 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
+Mexiko
 Moldau*
 Monaco
 Montenegro
 Mosambik
 Namibia
 Nepal
-Neuseeland
-Niederlande**a
-Aruba
-Niederländische Antillen
 
+17. Oktober
+2007 B
 22. September 2006
 22. Januar
 1999 B
@@ -219,10 +221,14 @@ Niederländische Antillen
 2004 B
 4. April
 1991
+2. Oktober
+2007 B
 22. März
 1999 B
 5. Mai
 1997 B
+1. April
+2008
 18. Juni
 1993 B
 2. April
@@ -245,6 +251,7 @@ Niederländische Antillen
 29. Dezember 1994 B
 26. Januar
 1995 B
+26. September 2007 B
 20. September 2006 B
 28. März
 2000 B
@@ -255,15 +262,9 @@ Niederländische Antillen
 28. November 1994 B
 4. März
 1998 B
-22. Februar
-1990
-26. März
-1991
-26. März
-1991
-26. März
-1991
 
+17. Januar
+2008
 22. Dezember 2006
 22. April
 1999
@@ -286,10 +287,14 @@ Niederländische Antillen
 2004
 11. Juli
 1991
+2. Januar
+2008
 22. Juni
 1999
 5. August
 1997
+1. Juli
+2008
 18. September 1993
 11. Juli
 1991
@@ -313,6 +318,7 @@ Niederländische Antillen
 1995
 26. April
 1995
+26. Dezember 2007
 20. Dezember 2006
 28. Juni
 2000
@@ -324,19 +330,11 @@ Niederländische Antillen
 1995
 4. Juni
 1998
-11. Juli
-1991
-11. Juli
-1991
-11. Juli
-1991
-11. Juli
-1991
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -353,10 +351,15 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Neuseeland
+Niederlande**a
+Aruba
+Niederländische Antillen
 Norwegen
 Österreich
 Panama
 Paraguay
+Philippinen
 Portugal
 Rumänien
 San Marino
@@ -382,6 +385,14 @@ Insel Man
 Jersey
 Zypern
 
+22. Februar
+1990
+26. März
+1991
+26. März
+1991
+26. März
+1991
 5. September 1991
 2. März
 1993
@@ -389,6 +400,7 @@ Zypern
 1993 B
 18. August
 2003 B
+20. November 2007
 17. Oktober
 1990
 27. Februar
@@ -430,12 +442,22 @@ Zypern
 10. Dezember 1999
 10. September 1999 B
 
+11. Juli
+1991
+11. Juli
+1991
+11. Juli
+1991
+11. Juli
+1991
 5. Dezember 1991
 2. Juni
 1993
 21. April
 1993
 18. November 2003
+20. Februar
+2008
 11. Juli
 1991
 11. Juli

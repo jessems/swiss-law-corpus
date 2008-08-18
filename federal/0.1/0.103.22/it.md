@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2007-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20070910/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20070910-it-pdf-a.pdf"
+version: "2008-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20080819/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20080819-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 17 dicembre 19932
 Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
 Entrato in vigore per la Svizzera il 16 settembre 1994
 
-(Stato 25 ottobre 2007)
+(Stato 19 agosto 2008)
 
 Gli Stati parte al presente Protocollo,
 Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
@@ -174,7 +174,7 @@ RS 0.103.2
 
 Diritti civili e politici
 
-Campo d’applicazione il 25 ottobre 200710
+Campo d’applicazione il 19 agosto 200810
 Stati partecipanti
 
 Ratifica
@@ -182,6 +182,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Andorra
 Australia
 Austria
@@ -199,11 +200,14 @@ Croazia
 Danimarca
 Ecuador
 Estonia
+Filippine
 Finlandia**
+Francia
 Georgia
 Germania**
 Gibuti
 Grecia*
+Honduras
 Irlanda
 Islanda
 Italia
@@ -213,14 +217,11 @@ Lituania
 Lussemburgo
 Macedonia
 Malta
+Messico
 Moldova*
 Monaco
-Montenegro
-Mozambico
-Namibia
-Nepal
-Norvegia
 
+17 ottobre
 22 settembre
 2 ottobre
 2 marzo
@@ -238,11 +239,14 @@ Norvegia
 24 febbraio
 23 febbraio
 30 gennaio
+20 novembre
 4 aprile
+2 ottobre
 22 marzo
 18 agosto
 5 novembre
 5 maggio
+1° aprile
 18 giugno
 2 aprile
 14 febbraio
@@ -252,18 +256,15 @@ Norvegia
 12 febbraio
 26 gennaio
 29 dicembre
+26 settembre
 20 settembre
 28 marzo
-23 ottobre
-21 luglio
-28 novembre
-4 marzo
-5 settembre
 
 10
 
 Entrata in vigore
 
+2007 A
 2006
 1990 A
 1993
@@ -281,11 +282,14 @@ Entrata in vigore
 1994
 1993 A
 2004 A
+2007
 1991
+2007 A
 1999 A
 1992
 2002 A
 1997 A
+2008
 1993 A
 1991
 1995
@@ -295,14 +299,11 @@ Entrata in vigore
 1992
 1995 A
 1994 A
+2007 A
 2006 A
 2000 A
-2006 S
-1993 A
-1994 A
-1998 A
-1991
 
+17 gennaio
 22 dicembre
 11 luglio
 2 giugno
@@ -320,11 +321,14 @@ Entrata in vigore
 24 maggio
 23 maggio
 30 aprile
+20 febbraio
 11 luglio
+2 gennaio
 22 giugno
 18 novembre
 5 febbraio
 5 agosto
+1° luglio
 18 settembre
 11 luglio
 14 maggio
@@ -334,14 +338,11 @@ Entrata in vigore
 12 maggio
 26 aprile
 29 marzo
+26 dicembre
 20 dicembre
 28 giugno
-3 giugno
-21 ottobre
-28 febbraio
-4 giugno
-5 dicembre
 
+2008
 2006
 1991
 1993
@@ -359,11 +360,14 @@ Entrata in vigore
 1994
 1993
 2004
+2008
 1991
+2008
 1999
 1992
 2003
 1997
+2008
 1993
 1991
 1995
@@ -373,16 +377,12 @@ Entrata in vigore
 1992
 1995
 1995
+2007
 2006
 2000
-2006
-1993
-1995
-1998
-1991
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
@@ -397,6 +397,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Montenegro
+Mozambico
+Namibia
+Nepal
+Norvegia
 Nuova Zelanda
 Paesi Bassi a**
 Antille olandesi
@@ -426,6 +431,11 @@ Ungheria
 Uruguay
 Venezuela
 
+23 ottobre
+21 luglio
+28 novembre
+4 marzo
+5 settembre
 22 febbraio
 26 marzo
 26 marzo
@@ -464,6 +474,11 @@ a
 
 Entrata in vigore
 
+2006 S
+1993 A
+1994 A
+1998 A
+1991
 1990
 1991
 1991
@@ -493,6 +508,11 @@ Entrata in vigore
 1993
 1993
 
+3 giugno
+21 ottobre
+28 febbraio
+4 giugno
+5 dicembre
 11 luglio
 11 luglio
 11 luglio
@@ -522,6 +542,11 @@ Entrata in vigore
 21 aprile
 22 maggio
 
+2006
+1993
+1995
+1998
+1991
 1991
 1991
 1991
@@ -553,8 +578,8 @@ Entrata in vigore
 
 Applicabile al Regno in Europa.
 Riserve e dichiarazioni.
-Obbiezioni
-Le riserve, dichiarazioni ed obbiezioni non sono pubblicate nella RU. Il testo, in francese
-e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+Obiezioni
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
