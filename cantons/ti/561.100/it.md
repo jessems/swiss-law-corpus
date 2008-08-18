@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.100"
 title: "Legge sulla polizia"
 lang: "it"
-version: "2008-04-11"
-source: "https://www.lexfind.ch/tolv/113682/it"
+version: "2008-08-19"
+source: "https://www.lexfind.ch/tolv/113684/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20973"
 format: "pdf"
 ---
@@ -179,11 +179,19 @@ dato ricorso al Dipartimento competente, le cui decisioni possono essere impugna
 cantonale amministrativo.
 2
 Contro la misura del fermo preventivo di polizia è dato ricorso al Tribunale cantonale amministrativo.
+Ricerca e salvataggio di persone disperse
+1
+Art. 10d5)
+L’uﬃciale di picchetto della polizia cantonale è competente a ordinare la sorveglianza del
+traffico delle telecomunicazioni allo scopo di ritrovare una persona dispersa.
+2
+L’autorità d’approvazione dell’ordine di sorveglianza, e garante della successiva distruzione degli elementi
+raccolti, è il Giudice dell’istruzione e dell’arresto.
 TITOLO II
 Organizzazione della polizia cantonale
 Composizione
 1
-Art. 115)
+Art. 116)
 La polizia cantonale è composta dallo Stato Maggiore, dalla Polizia Giudiziaria, dalla
 Gendarmeria (con compiti di Polizia Mobile e Polizia di Prossimità) e dai Servizi Generali.
 2
@@ -195,7 +203,10 @@ dipendenti dello Stato, non si applicano le disposizioni per gli agenti di poliz
 doveri connessi con le funzioni svolte.
 Ufficiali
 1
-Art. 126)
+
+1
+
+Art. 127)
 Gli uﬃciali sono funzionari dirigenti del corpo che assicurano, in particolare, il coordinamento
 tra gendarmeria e polizia giudiziaria.
 2
@@ -203,10 +214,7 @@ Il comandante del corpo risponde, nei confronti del direttore del Dipartimento, 
 disciplina del corpo; egli assicura, con la cooperazione degli altri ufficiali, la direzione del corpo.
 Gendarmeria
 1
-
-1
-
-Art. 137)
+Art. 138)
 La gendarmeria comprende aiutanti, sergenti maggiori, sergenti, caporali, appuntati e
 gendarmi.
 2
@@ -217,16 +225,16 @@ La polizia di prossimità deve essere svolta in collaborazione con le polizie co
 4
 Le strategie di polizia di prossimità sono coordinate dal comando della polizia cantonale, d’intesa con i
 responsabili delle polizie comunali.
-Polizia giudiziaria8)
+Polizia giudiziaria9)
 1
-Art. 149)
+Art. 1410)
 La polizia giudiziaria comprende commissari e ispettori, oltre ai responsabili deﬁniti dal
 regolamento.
 2
 La polizia giudiziaria svolge prevalentemente compiti investigativi in abiti civili.
 Distribuzione nel territorio
 1
-Art. 1510)
+Art. 1511)
 Il comando ha sede nel distretto di Bellinzona.
 2
 La polizia giudiziaria, oltre ad una sede principale per le sezioni specialistiche, dispone di sedi nei distretti
@@ -254,7 +262,7 @@ richiedono.
 4La funzione di agente di polizia, anche se svolta a tempo parziale, esclude ogni altra attività professionale.
 Assunzione degli ufficiali
 1
-Art. 1711)
+Art. 1712)
 Gli uﬃciali sono assunti per pubblico concorso, aperto ad agenti di gendarmeria o di polizia
 giudiziaria e a candidati esterni con titolo accademico o con altra formazione adeguata.
 2
@@ -270,18 +278,17 @@ adempiono i requisiti di età, costituzione fisica e altri previsti dal bando di
 quelli che potranno sostenere l’esame di ammissione.
 3L’esame di ammissione è sostenuto davanti ad una commissione nominata dal Consiglio di Stato.
 Scuola aspiranti gendarmi
+
 1Una scuola per aspiranti gendarmi è organizzata nell’ambito del corpo e diretta da un ufficiale.
 Art. 19
 2Il Consiglio di Stato decide:
 l’ammissione alla scuola, visti i risultati dell’esame;
 il licenziamento immediato dalla scuola per inidoneità;
 la retribuzione e in genere lo statuto degli aspiranti durante la scuola.
+
 Nomine
 1
-
-1
-
-Art. 2012)
+Art. 2013)
 La nomina a gendarme avviene, al termine della scuola aspiranti conclusa con successo, con
 il rilascio, mediante la firma del relativo attestato, della Dichiarazione di fedeltà alla Costituzione e alle leggi.
 2
@@ -298,7 +305,7 @@ compreso il servizio presso polizie di altri Cantoni e di altri Stati.
 Promozioni e trasferimenti
 1
 
-Art. 2213)
+Art. 2214)
 Il grado è attribuito agli uﬃciali con l’assunzione o tramite promozione, conformemente alla
 pianta organica e alle funzioni assunte.
 2
@@ -341,6 +348,7 @@ dal Dipartimento alle polizie comunali per reati minori e ricorrenti e in dirett
 cantonale; il magistrato non può servirsi direttamente delle polizie comunali per l’assunzione di informazioni
 o mezzi di prova.
 Collaborazione con la polizia cantonale
+
 1Per i controlli di prevenzione, la cattura di ricercati e in genere quando le circostanze lo esigono,
 Art. 27
 le polizie comunali rinforzano la polizia cantonale.
@@ -349,13 +357,12 @@ riguardo per i confini comunali, e si applica l’art. 6 cpv. 3 della presente l
 3Lo scambio di informazioni su persone fra polizia cantonale e polizie comunali è sempre lecito quando
 rientra nei compiti di cui all’art. 1; sulle informazioni ricevute dalla polizia cantonale le polizie comunali sono
 tenute al segreto d’ufficio, anche nei confronti delle autorità comunali.
-
 4Se il Municipio chiede l’intervento della polizia cantonale per compiti di polizia locale, deve subordinare ad
-
 essa gli agenti di polizia comunale di cui dispone.
+
 Strutture miste
 1
-Art. 27a14) I compiti di polizia di prossimità possono essere svolti da agenti di polizia cantonale in
+Art. 27a15) I compiti di polizia di prossimità possono essere svolti da agenti di polizia cantonale in
 collaborazione con agenti delle polizie comunali opportunamente formati, organizzati in strutture miste.
 2
 Il Consiglio di Stato, nell’intento di favorire la regionalizzazione del servizio di polizia, sancisce i termini
@@ -367,24 +374,24 @@ Art. 28
 Il Consiglio di Stato emana le norme necessarie per l’esecuzione di questa legge.
 Art. 29
 
-...15)
+...16)
 
 Legge speciale
-Art. 3016) La protezione dei dati personali nell’ambito delle attività di polizia è disciplinata dalla legge sulla
+Art. 3017) La protezione dei dati personali nell’ambito delle attività di polizia è disciplinata dalla legge sulla
 protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali del 13.12.1999.
 Art. 31
 
-…17)
+…18)
 
 Norme transitorie
-Art. 3218) Il Consiglio di Stato, entro tre anni dall’entrata in vigore della presente legge, rende conto delle
+Art. 3219) Il Consiglio di Stato, entro tre anni dall’entrata in vigore della presente legge, rende conto delle
 sperimentazioni fatte e propone gli adattamenti di legge necessari all’integrazione tra polizia cantonale e
 polizie comunali nello svolgimento dei compiti di polizia di prossimità.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 33
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 19)
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 20)
 
 Pubblicata nel BU 1990, 57.
 
@@ -407,7 +414,7 @@ Art. introdotto dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 203.
 
 5)
 
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. introdotto dalla L 23.6.2008; in vigore dal 19.8.2008 - BU 2008, 503.
 
 6)
 
@@ -419,11 +426,11 @@ Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 8)
 
-Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 9)
 
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 10)
 
@@ -443,24 +450,28 @@ Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 14)
 
-Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 15)
 
-Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 16)
 
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 17)
 
-Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 18)
 
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 
 19)
+
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+
+20)
 
 Entrata in vigore: 1° gennaio 1990 - BU 1990, 57.
