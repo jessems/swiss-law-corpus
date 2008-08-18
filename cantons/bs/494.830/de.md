@@ -1,126 +1,112 @@
 ---
 jurisdiction: "BS"
 number: "494.830"
-title: "Vereinbarung über den gemeinsamen Fachausschuss für Film, Video und Photographie"
+title: "Vereinbarung über die gemeinsamen Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die projektorientierte Kunst- und Kulturförderung"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/19546/de"
+version: "2008-08-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.830/versions/3695/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4527"
-format: "pdf"
+format: "lexwork"
 ---
 
-Film, Video, Photographie: Vereinbarung mit BL
-
 494.830
 
-Vereinbarung über den gemeinsamen Fachausschuss für Film,
-Video und Photographie
-Vom 24. November / 20. Oktober 1987
-Der Regierungsrat des Kantons Basel-Stadt und der Regierungsrat
-des Kantons Basel-Landschaft, gestützt auf das Filmgesetz vom 3. März
-19801), vereinbaren:
-Grundsatz
-§ 1. Diese Vereinbarung regelt die Aufgaben, die Organisation und
-die Mittel des gemeinsamen Fachausschusses.
-2
-Die Erziehungs- und Kulturdirektion Baselland und das Erziehungsdepartement Basel-Stadt führen die Aufsicht über den gemeinsamen
-Fachausschuss.
-Zweck
-§ 2. Die Schaffung des gemeinsamen Fachausschusses, als beratendes
-Organ für das Erziehungsdepartement Basel-Stadt und die Erziehungs- und Kulturdirektion Baselland, bezweckt die Förderung des regionalen künstlerischen Schaffens auf den Gebieten Film, Video und
-Photographie.
-Aufgaben
-§ 3. Der Fachausschuss berät insbesondere über folgende Förderungsmassnahmen:
-a) Produktionsbeiträge an Film-, Video- und Photoprojekte;
-b) Beiträge an die Ausarbeitung von Drehbüchern und Recherchen;
-c) Prämierungen besonders gut gelungener Produktionen;
-d) Wettbewerbe mit öffentlichen Vorführungen regionaler Produktionen;
-e) Distributionshilfen für den Vertrieb regionaler Produktionen;
-f) Preise für ein Gesamtwerk oder besondere Verdienste im Bereich
-Film, Video und Photographie;
-g) weitere Förderungsmassnahmen.
+Vereinbarung über die gemeinsamen Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die projektorientierte Kunst- und Kulturförderung
 
-1)
+Vom 5. August 2008 (Stand 19. August 2008)
 
-Gemeint ist das Filmgesetz des Kantons Basel-Landschaft (SGS 545).
+Der Regierungsrat des Kantons Basel-Stadt und der Regierungsrat des Kantons Basel-Landschaft vereinbaren:
 
-1
-1. 5. 1998
+###### § 1 Grundsatz
 
-49
+<sup>1</sup> Diese Vereinbarung regelt die Aufgaben, die Organisation und die Mittel der gemeinsamen Fachausschüsse im Bereich der projektorientierten Kunst- und Kulturförderung in den Kantonen Basel-Stadt und Basel-Landschaft.
 
-494.830
+<sup>2</sup> Die gemeinsamen Fachausschüsse der Kantone Basel-Stadt und Basel-Landschaft dienen der projektbezogenen Förderung der professionellen künstlerischen und kulturellen Produktion.
 
-Förderung von Forschung und Kunst
+###### § 2 Fachausschüsse und Aufgaben
 
-Förderungsberechtigte Personen und Projekte
-§ 4. Folgende förderungsberechtigte natürliche und juristische Personen können Gesuche einreichen:
-a) Personen, die seit mindestens einem Jahr im Kanton Basel-Landschaft oder Basel-Stadt wohnhaft sind, für Projekte, die schwerpunktmässig in einem der beiden Kantone realisiert werden.
-b) Kulturelle Institutionen im Bereich Film, Video und Photographie
-mit Sitz in einem der beiden Kantone.
-c) Auswärtige Künstler, für Arbeiten mit einem starken Bezug zur
-Region.
-Vorgehen
-§ 5. Nach erfolgter Beratung stellt der gemeinsame Fachausschuss
-Antrag an das Erziehungsdepartement Basel-Stadt und an die Erziehungs- und Kulturdirektion Baselland auf Ausrichtung von Beiträgen.
-2
-Die beiden Kantone können beim gemeinsamen Fachausschuss Stellungnahmen zu Fragen in den Bereichen Film, Video und Photographie
-einholen.
-Organisation
-§ 6. Der gemeinsame Fachausschuss besteht aus acht Mitgliedern.
-Je zur Hälfte werden diese vom Regierungsrat des Kantons BaselStadt und vom Regierungsrat des Kantons Basel-Landschaft bestimmt.
-3
-Dem Fachausschuss gehört je ein Vertreter des Erziehungsdepartementes Basel-Stadt und der Erziehungs- und Kulturdirektion Baselland an.
-4
-Der Regierungsrat des Kantons Basel-Landschaft bezeichnet den
-Präsidenten aus dem Kreise der Mitglieder des Fachausschusses.
-5
-Der Fachausschuss konstituiert sich selbst.
-6
-Das Erziehungsdepartement des Kantons Basel-Stadt betreut das
-Sekretariat.2) Gesuche um Beiträge und andere Anträge sind schriftlich
-mit allen erforderlichen Unterlagen dem Sekretariat einzureichen.
-7
-Die Kantone entschädigen die von ihnen delegierten Mitglieder des
-Fachausschusses nach ihren eigenen Richtlinien.
-2
+<sup>1</sup> Es bestehen folgende gemeinsame Fachausschüsse als beratende Organe:
 
-Mittel
-§ 7. Der gemeinsame Kredit wird durch jährliche, gleich hohe Beiträge, die dem ordentlichen Bewilligungsverfahren gemäss den Vorschriften des jeweiligen kantonalen Rechts unterliegen, gespeist.
-2
-Über Ausgaben aus diesem Kredit beschliessen das Erziehungsdepartement Basel-Stadt und die Erziehungs- und Kulturdirektion Baselland gemeinsam.
+- a) Fachausschuss Audiovision und Multimedia
+- b) Fachausschuss Theater und Tanz
+- c) Fachausschuss Literatur
+- d) Fachausschuss Musik
 
-2)
+<sup>2</sup> Die gemeinsamen Fachausschüsse stellen auf der Grundlage spartenspezifischer Förderbestimmungen Antrag auf die Ausrichtung von Projektbeiträgen zuhanden der zuständigen Direktion Basel-Landschaft sowie des zuständigen Departements Basel-Stadt.
 
-2
+###### § 3 Organisation
 
-§ 6 Abs. 6: Vorausgehender Satz in der Fassung des Beschlusses der Regierungsräte der Kantone BS und BL vom 3. 12. 1991 (wirksam seit 1. 1. 1992, publiziert am 25. 1. 1992).
+<sup>1</sup> Die Vorsteherin oder der Vorsteher des zuständigen Departements in Basel-Stadt und die Vorsteherin oder der Vorsteher der zuständigen Direktion in Basel-Landschaft legen gemeinsam für jeden Fachausschuss fest, welcher Kanton die Geschäftsstelle für den jeweiligen gemeinsamen Fachausschuss führt.
 
-Film, Video, Photographie: Vereinbarung mit BL
+<sup>2</sup> Die gemeinsamen Fachausschüsse bestehen aus je sieben Mitgliedern.
 
-494.830
+<sup>3</sup> Die beiden Vorsteherinnen resp. Vorsteher wählen einvernehmlich fünf Mitglieder je Fachausschuss für eine Amtsdauer von vier Jahren.
 
-Schlussbestimmungen
-§ 8. Diese Vereinbarung wird nach beidseitiger Unterzeichnung
-durch die Regierungen der Kantone Basel-Stadt und Basel-Landschaft
-sofort wirksam.
-2
-Sie ist in den Gesetzessammlungen der beiden Kantone zu publizieren.
-Basel, den 24. November 1987
+<sup>4</sup> Von Amtes wegen gehören den Fachausschüssen je eine Vertreterin oder ein Vertreter des jeweiligen Departements sowie der jeweiligen Direktion als Mitglieder an. Sie werden von den Vorsteherinnen oder Vorstehern bestimmt.
 
-Im Namen des Regierungsrates
-des Kantons Basel-Stadt
-Der Präsident: Dr. M. Feldges
-Der Staatsschreiber: Dr. E. Weiss
+<sup>5</sup> Die gemeinsamen Fachausschüsse konstituieren sich auf der Basis von entsprechenden Geschäftsordnungen selber.
 
-Liestal, den 20. Oktober 1987
+<sup>6</sup> Die Fachausschüsse überprüfen die Förderbestimmungen periodisch und beantragen der zuständigen Direktion Basel-Landschaft und dem zuständigen Departement Basel-Stadt spartenspezifische Anpassungen an die aktuellen Produktionsverhältnisse.
 
-Im Namen des Regierungsrates
-des Kantons Basel-Landschaft
-Der Präsident: P. Nyffeler
-Der 2. Landschreiber: W. Mundschin
+###### § 4 Förderungsberechtigte Personen und Projekte
 
-3
-1. 5. 1998
+<sup>1</sup> Folgende förderungsberechtigte natürliche und juristische Personen können bei den gemeinsamen Fachausschüssen Gesuche einreichen:
 
-49
+- a) Personen und Produktionsteams für Projekte, die schwerpunktmässig in einem der beiden Kantone produziert oder veranstaltet werden, oder inhaltlich einen starken Bezug zur Region Basel haben.
+- b) Kulturelle Institutionen mit Sitz in einem der Kantone, die nicht bereits in einem Subventionsverhältnis stehen.
+
+###### § 5 Sitzungsgelder
+
+<sup>1</sup> Die Mitglieder der Fachausschüsse haben mit Ausnahme der Kantonsvertreter resp. -vertreterinnen Anspruch auf Sitzungsgelder.
+
+<sup>2</sup> Die für die Fachausschüsse zuständigen Geschäftsstellen entschädigen die Mitglieder der Fachausschüsse nach den geltenden kantonalen Richtlinien.
+
+<sup>3</sup> Für die Auszahlung der Sitzungsgelder sind die Geschäftstellen der Fachausschüsse zuständig.
+
+###### § 6 Mittel
+
+<sup>1</sup> Die gemeinsamen Kredite werden durch jährliche, in der Regel paritätische Beiträge gespeist, die dem ordentlichen Bewilligungsverfahren gemäss den Vorschriften des jeweiligen kantonalen Rechts unterliegen. Aus finanz- oder kulturpolitischen Gründen sind Abweichungen vom Paritätsprinzip möglich.
+
+###### § 7 Geltungsdauer/Kündigung
+
+<sup>1</sup> Die Vereinbarung gilt fest für den Zeitraum bis 31. Dezember 2012 und verlängert sich automatisch um jeweils 1 Jahr, wenn sie nicht mindestens 1 Jahr im Voraus gekündigt wird.
+
+###### § 8 Schlussbestimmungen
+
+<sup>1</sup> Die Vereinbarung ist in den Gesetzessammlungen der beiden Kantone zu publizieren.
+
+<sup>2</sup> Die Vereinbarung über den gemeinsamen Fachausschuss für Film, Video und Photographie vom 24. November/20. Oktober 1987[^1] samt Geschäftsordnung vom 21. März 1998, die Vereinbarung über den gemeinsamen Fachausschuss zur Förderung von Tanz und Theater in der Region Basel vom 3./17. Dezember 1991[^2] samt Geschäftsordnung vom 2./17. Dezember 1991 und die Vereinbarung über den gemeinsamen Fachausschuss Literatur in der Region Basel vom 24. März 1998[^3] werden aufgehoben.
+
+Basel, 5. August 2008
+
+Im Namen des Regierungsrates des Kantons Basel-Stadt
+
+Der Präsident: Dr. Guy Morin
+
+Der Staatsschreiber: Dr. Robert Heuss
+
+Liestal, 19. August 2008
+
+Im Namen des Regierungsrates des Kantons Basel-Landschaft
+
+Der Präsident: Adrian Ballmer
+
+Der Landschreiber: Walter Mundschin
+
+KB 30.08.2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.08.2008 | 19.08.2008 | Erlass | Erstfassung | KB 30.08.2008 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.08.2008 | 19.08.2008 | Erstfassung | KB 30.08.2008 |
+
+[^1]: SG 494.830. / SGS 545.91.
+[^2]: SG 494.840. / SGS 613.111.
+[^3]: SG 494.850. / SGS 366.16.
