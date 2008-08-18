@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2007-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20070910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20070910-fr-pdf-a.pdf"
+version: "2008-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20080819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20080819-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 17 décembre 19931
 Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 25 octobre 2007)
+(Etat le 19 août 2008)
 
 Les Etats parties au présent Protocole,
 Convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
@@ -148,12 +148,13 @@ certifiée conforme du présent Protocole à tous les Etats visés à l’art. 4
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 25 octobre 20073
+Champ d’application le 19 août 20083
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
 Andorre
 Afrique du Sud
 Allemagne**
@@ -175,8 +176,10 @@ Equateur
 Espagne
 Estonie
 Finlande**
+France
 Géorgie
 Grèce*
+Honduras
 Hongrie
 Irlande
 Islande
@@ -187,14 +190,12 @@ Lituanie
 Luxembourg
 Macédoine
 Malte
+Mexique
 Moldova*
 Monaco
 Monténégro
-Mozambique
-Namibie
-Népal
-Norvège
 
+17 octobre
 22 septembre
 28 août
 18 août
@@ -216,8 +217,10 @@ Norvège
 11 avril
 30 janvier
 4 avril
+2 octobre
 22 mars
 5 mai
+1er avril
 24 février
 18 juin
 2 avril
@@ -228,13 +231,10 @@ Norvège
 12 février
 26 janvier
 29 décembre
+26 septembre
 20 septembre
 28 mars
 23 octobre
-21 juillet
-28 novembre
-4 mars
-5 septembre
 
 3
 
@@ -242,6 +242,7 @@ Norvège
 
 Entrée en vigueur
 
+2007 A
 2006
 2002 A
 1992
@@ -263,8 +264,10 @@ Entrée en vigueur
 1991
 2004 A
 1991
+2007 A
 1999 A
 1997 A
+2008
 1994 A
 1993 A
 1991
@@ -275,14 +278,12 @@ Entrée en vigueur
 1992
 1995 A
 1994 A
+2007 A
 2006 A
 2000 A
 2006 S
-1993 A
-1994 A
-1998 A
-1991
 
+17 janvier
 22 décembre
 28 novembre
 18 novembre
@@ -304,8 +305,10 @@ Entrée en vigueur
 11 juillet
 30 avril
 11 juillet
+2 janvier
 22 juin
 5 août
+1er juillet
 24 mai
 18 septembre
 11 juillet
@@ -316,14 +319,12 @@ Entrée en vigueur
 12 mai
 26 avril
 29 mars
+26 décembre
 20 décembre
 28 juin
 3 juin
-21 octobre
-28 février
-4 juin
-5 décembre
 
+2008
 2006
 2002
 1992
@@ -345,8 +346,10 @@ Entrée en vigueur
 1991
 2004
 1991
+2008
 1999
 1997
+2008
 1994
 1993
 1991
@@ -357,16 +360,13 @@ Entrée en vigueur
 1992
 1995
 1995
+2007
 2006
 2000
 2006
-1993
-1995
-1998
-1991
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.103.22
 
@@ -377,12 +377,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mozambique
+Namibie
+Népal
+Norvège
 Nouvelle-Zélande
 Panama
 Paraguay
 Pays-Bas** a
 Antilles néerlandaises
 Aruba
+Philippines
 Portugal
 République tchèque
 Roumanie
@@ -404,12 +409,17 @@ Ukraine
 Uruguay
 Venezuela
 
+21 juillet
+28 novembre
+4 mars
+5 septembre
 22 février
 21 janvier
 18 août
 26 mars
 26 mars
 26 mars
+20 novembre
 17 octobre
 15 juin
 27 février
@@ -438,12 +448,17 @@ a
 
 Entrée en vigueur
 
+1993 A
+1994 A
+1998 A
+1991
 1990
 1993 A
 2003 A
 1991
 1991
 1991
+2007
 1990
 2004 A
 1991
@@ -465,12 +480,17 @@ Entrée en vigueur
 1993
 1993
 
+21 octobre
+28 février
+4 juin
+5 décembre
 11 juillet
 21 avril
 18 novembre
 11 juillet
 11 juillet
 11 juillet
+20 février
 11 juillet
 15 septembre
 11 juillet
@@ -492,12 +512,17 @@ Entrée en vigueur
 21 avril
 22 mai
 
+1993
+1995
+1998
+1991
 1991
 1993
 2003
 1991
 1991
 1991
+2008
 1991
 2004
 1991
