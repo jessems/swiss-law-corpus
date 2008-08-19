@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convention de 1976 sur la limitation de la responsabilité en matière de créances maritimes, du 19 novembre 1976"
 lang: "fr"
-version: "2007-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20070821/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20070821-fr-pdf-a.pdf"
+version: "2008-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20080820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20080820-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 1er avril 1988
 
-(Etat le 21 août 2007)
+(Etat le 1er novembre 2008)
 
 Les Etats Parties à la présente Convention,
 ayant reconnu l’utilité de fixer d’un commun accord certaines règles uniformes relatives à la limitation de la responsabilité en matière de créances maritimes;
@@ -697,7 +697,7 @@ RS 0.120
 
 Navigation
 
-Champ d'application le 21 août 20077
+Champ d’application le 1er novembre 20087
 Etats parties
 
 Ratification
@@ -716,6 +716,7 @@ Bénin
 Bulgarie
 Chine*
 Hong Kong* a
+Chypre
 Congo (Brazzaville)
 Croatie
 Dominique
@@ -728,10 +729,13 @@ Géorgie
 Grèce
 Guinée équatoriale
 Guyana
+Hongrie
+Iles Cook
 Iles Marshall
 Inde
 Irlande*
 Jamaïque
+Kiribati
 Lettonie
 Libéria
 Lituanie
@@ -741,10 +745,6 @@ Mexique
 Nigéria
 Norvège*
 Nouvelle-Zélandeb
-Pays-Basc
-Pologne*
-Sainte-Lucie
-Samoa
 
 7 juin
 2004 A
@@ -766,8 +766,8 @@ Samoa
 
 1er octobre 2004
 1er décembre 2004
-1er juin
 1991
+1er juin
 1er novembre 2004
 1er décembre 1986
 1er septembre 1994
@@ -776,6 +776,7 @@ Samoa
 1er novembre 2005
 
 5 juin
+23 décembre
 7 septembre
 2 mars
 31 août
@@ -788,10 +789,13 @@ Samoa
 3 juillet
 24 avril
 10 décembre
+4 juillet
+12 mars
 29 novembre
 20 août
 24 février
 17 août
+5 février
 13 juillet
 17 février
 3 mars
@@ -801,63 +805,63 @@ Samoa
 24 février
 30 mars
 14 février
-15 mai
-28 avril
-20 mai
-18 mai
 
 1er juillet
 1997
+2006
+1er avril
 1er janvier
 2005
-1993
 1er juin
+1993
 4 décembre 2001
-1er juillet
 1988
-1998
+1er juillet
 1er mars
+1998
 1er décembre 1986
 1er février
 2002
 1er décembre 1986
+1996
 1er juin
-1996
 1er novembre 1991
-1996
 1er août
+1996
 1er avril
 1998
+1er novembre 2008
+1er juillet
+2007
 1er mars
 1995
 1er décembre 2002
 1er juin
 1998
 1er décembre 2005
+1er juin
+2007
 1er novembre 1999
 1er décembre 1986
 1er juillet
 2004
 1er mars
 2006
-1er avril
 2003
+1er avril
 1er septembre 1994
 1er juin
 2004
 1er décembre 1986
 1er juin
 1994
-1er septembre 1990
-1er décembre 1986
-1er septembre 2004
-1er septembre 2004
 
 7
 
 14
 
 1997
+2005 A
 2004 A
 1993 A
 2001 A
@@ -870,10 +874,13 @@ Samoa
 1991 A
 1996 A
 1997 A
+2008 A
+2007 A
 1994 A
 2002 A
 1998 A
 2005 A
+2007 A
 1999 A
 1981 A
 2004 A
@@ -883,13 +890,9 @@ Samoa
 2004 A
 1984
 1994 A
-1990 A
-1986 A
-2004 A
-2004 A
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Limitation de la responsabilité en matière de créances maritimes
 
@@ -898,6 +901,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Basc
+Pologne*
+Roumanie
+Sainte-Lucie
+Samoa
 Sierra Leone
 Singapour*
 Suisse*
@@ -908,6 +916,11 @@ Turquie
 Vanuatu
 Yémend
 
+15 mai
+28 avril
+12 mars
+20 mai
+18 mai
 26 juillet
 24 janvier
 15 décembre
@@ -930,6 +943,11 @@ d
 
 Entrée en vigueur
 
+1990 A
+1986 A
+2007 A
+2004 A
+2004 A
 2001 A
 2005 A
 1987 A
@@ -940,6 +958,12 @@ Entrée en vigueur
 1992 A
 1979 A
 
+1er septembre 1990
+1er décembre 1986
+1er juillet
+2007
+1er septembre 2004
+1er septembre 2004
 1er novembre 2001
 1er mai
 2005
@@ -964,7 +988,7 @@ l’Organisation maritime internationale (OMI): http://www.imo.org ou obtenus
 à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 Du 1er decembre 1986 au 30 juin 1997, la Convention était applicable à Hong Kong sur
-la base d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet
+la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet
 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention
 est également applicable à la RAS Hong Kong à partir du 1er juillet 1997
 Pas applicable à Tokelau.
@@ -972,8 +996,7 @@ Pour le Royaume en Europe.
 22.05.1990: Unification de la République Arabe du Yémen et la République
 démocratique populaire du Yémen en la République du Yémen.
 
-Réserves et déclarations
-Suisse
+Déclarations de la Suisse
 Le Conseil fédéral déclare, en se référant à l’art. 8, par. 1 et 4, de la Convention de
 1976 sur la limitation de la responsabilité en matière de créances maritimes, que la
 Suisse calcule de la manière suivante la valeur, en droit de tirage spécial (DTS), de

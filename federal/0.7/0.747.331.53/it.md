@@ -4,12 +4,13 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, del 19 novembre 1976"
 lang: "it"
-version: "2007-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20070821/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20070821-it-pdf-a.pdf"
+version: "2008-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20080820/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20080820-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.331.53
+
 Traduzione1
 
 Convenzione del 1976
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 20 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 1o aprile 1988
 
-(Stato 21 agosto 2007)
+(Stato 1° novembre 2008)
 
 Gli Stati Parti della presente Convenzione,
 Avendo riconosciuto l’opportunità di definire, tramite accordo, alcune norme uniformi relative alla limitazione della responsabilità in materia di rivendicazioni marittime,
@@ -46,6 +47,7 @@ persona la cui azione, negligenza o inadempienza coinvolgono la responsabilità 
 proprietario o dell’addetto al salvataggio, tale persona avrà diritto di avvalersi della
 limitazione della responsabilità contemplata nella presente Convenzione.
 5. Nella presente Convenzione per «responsabilità del proprietario di nave» s’intenderà la responsabilità in una causa intentata contro la nave.
+
 RU 1988 1615; FF 1986 541
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -743,7 +745,7 @@ RS 0.120
 
 Navigazione
 
-Campo di applicazione il 21 agosto 20078
+Campo di applicazione il 1° novembre 20088
 Stati partecipanti
 
 Ratifica
@@ -762,7 +764,9 @@ Benin
 Bulgaria
 Cina*
 Hong Kong* a
+Cipro
 Congo (Brazzaville)
+Cook, Isole
 Croazia
 Dominica
 Egitto
@@ -777,6 +781,7 @@ Guyana
 India
 Irlanda*
 Isole Marshall
+Kiribati
 Lettonia
 Liberia
 Lituania
@@ -788,7 +793,6 @@ Norvegia*
 Nuova Zelandab
 Paesi Bassi*c
 Polonia*
-Saint Lucia
 
 7 giugno
 2004 A
@@ -822,7 +826,9 @@ Saint Lucia
 1° novembre 2005
 
 5 giugno
+23 dicembre
 7 settembre
+12 marzo
 2 marzo
 31 agosto
 30 marzo
@@ -837,6 +843,7 @@ Saint Lucia
 20 agosto
 24 febbraio
 29 novembre
+5 febbraio
 13 luglio
 17 febbraio
 3 marzo
@@ -848,11 +855,14 @@ Saint Lucia
 14 febbraio
 15 maggio
 28 aprile
-20 maggio
 
 1° luglio
 1997
+1° aprile
+2006
 1° gennaio 2005
+1° luglio
+2007
 1° giugno
 1993
 4 dicembre 2001
@@ -875,6 +885,8 @@ Saint Lucia
 1998
 1° marzo
 1995
+1° giugno
+2007
 1° novembre 1999
 1° dicembre 1986
 1° luglio
@@ -891,14 +903,15 @@ Saint Lucia
 1994
 1° settembre 1990
 1° dicembre 1986
-1° settembre
 
 8
 
 14
 
 1997
+2005 A
 2004 A
+2007 A
 1993 A
 2001 A
 1988 A
@@ -913,6 +926,7 @@ Saint Lucia
 2002 A
 1998 A
 1994 A
+2007 A
 1999 A
 1981 A
 2004 A
@@ -924,10 +938,9 @@ Saint Lucia
 1994 A
 1990 A
 1986 A
-2004 A
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/trattati).
 
 0.747.331.53
 
@@ -939,6 +952,19 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Romania
+Saint Lucia
+
+12 marzo
+20 maggio
+
+2007 A
+2004 A
+
+1° luglio
+2007
+1° settembre 2004
+
 Samoa
 Sierra Leone
 Singapore*
@@ -948,6 +974,7 @@ Svizzera*
 Tonga
 Trinidad e Tobago
 Turchia
+Ungheria
 Vanuatu
 Yemend
 
@@ -960,18 +987,9 @@ Yemend
 18 settembre
 6 marzo
 6 marzo
+4 luglio
 14 settembre
 6 marzo
-
-*
-
-a
-
-b
-c
-d
-
-Entrata in vigore
 
 2004 A
 2001 A
@@ -982,6 +1000,7 @@ Entrata in vigore
 2003 A
 2000 A
 1998 A
+2008 A
 1992 A
 1979 A
 
@@ -999,11 +1018,22 @@ Entrata in vigore
 2000
 1° luglio
 1998
+1° novembre 2008
 1° gennaio 1993
 1° dicembre 1986
 
+*
+
+a
+
+b
+c
+d
+
+Entrata in vigore
+
 Riserve e dichiarazioni.
-Le riserve e dichiarazione, ad eccezione di quella della Svizzera, non sono pubblicate nella
+Le riserve e dichiarazioni, ad eccezione di quella della Svizzera, non sono pubblicate nella
 RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale
 per la navigazione marittima (IMO): http://www.imo.org/ od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
@@ -1012,11 +1042,10 @@ una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In v
 dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
 1° lug. 1997.
 Non si applica a Tokelau.
-Per il regno in Europa.
+Per il Regno in Europa.
 22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
 
-Riserve e dichiarazioni
-Svizzera
+Dichiarazioni della Svizzera
 Il Consiglio federale dichiara, in riferimento all’articolo 8 paragrafi 1 e 4 della
 Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, che la Svizzera calcola come segue il valore in Diritto Speciale di
 Prelievo (DSP) nella propria valuta nazionale:
