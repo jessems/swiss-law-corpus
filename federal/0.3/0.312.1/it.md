@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2006-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20061109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20061109-it-pdf-a.pdf"
+version: "2008-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20080820/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20080820-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 22 giugno 20012
 Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001
 Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 3 gennaio 2007)
+(Stato 1° ottobre 2008)
 
 Preambolo
 Gli Stati Parti del presente Statuto,
@@ -1169,7 +1169,7 @@ superiore in questione;
 
 b)
 
-la persona non sapeva che l’ordine era illegale;
+la persona non sapeva che l’ordine era illegale; e
 
 c)
 
@@ -4588,7 +4588,7 @@ Fatto a Roma, il diciassette luglio millenovecentonovantotto.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 9 novembre 20065
+Campo d’applicazione il 1° ottobre 20085
 Stati partecipanti
 
 Ratifica
@@ -4620,6 +4620,7 @@ Colombia*
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)*
+Cook, Isole
 Corea (Sud)
 Costa Rica
 Croazia*
@@ -4633,7 +4634,6 @@ Estonia*
 Figi
 Finlandia* **
 Francia*
-Gabon
 
 10 febbraio
 31 gennaio
@@ -4661,6 +4661,7 @@ Gabon
 18 agosto
 3 maggio
 11 aprile
+18 luglio
 13 novembre
 7 giugno
 21 maggio
@@ -4674,7 +4675,6 @@ Gabon
 29 novembre
 29 dicembre
 9 giugno
-20 settembre
 
 5
 
@@ -4708,6 +4708,7 @@ Entrata in vigore
 2006
 2004
 2002
+2008 A
 2002
 2001
 2001
@@ -4719,7 +4720,6 @@ Entrata in vigore
 2002
 2002
 1999
-2000
 2000
 2000
 
@@ -4749,6 +4749,7 @@ Entrata in vigore
 1° novembre
 1° agosto
 1° luglio
+1° ottobre
 1° febbraio
 1° luglio
 1° luglio
@@ -4757,7 +4758,6 @@ Entrata in vigore
 20 novembre
 1° luglio
 1° agosto
-1° luglio
 1° luglio
 1° luglio
 1° luglio
@@ -4790,6 +4790,7 @@ Entrata in vigore
 2006
 2004
 2002
+2008
 2003
 2002
 2002
@@ -4803,10 +4804,9 @@ Entrata in vigore
 2002
 2002
 2002
-2002
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.312.1
 
@@ -4817,10 +4817,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Gabon
 Gambia*
 Georgia*
 Germania* **
 Ghana
+Giappone
 Gibuti
 Giordania*
 Grecia*
@@ -4839,6 +4841,7 @@ Liechtenstein*
 Lituania*
 Lussemburgo*
 Macedonia*
+Madagascar
 Malawi
 Mali*
 Malta*
@@ -4852,21 +4855,20 @@ Niger
 Nigeria
 Norvegia*
 Nuova Zelanda* a
-Paesi Bassi* **
+Paesi Bassi* ** b
 Antille olandesi
 Aruba
 Panama*
 Paraguay
 Perù*
 Polonia*
-Portogallo*
-Regno Unito*
-Rep. Centrafricana
 
+20 settembre
 28 giugno
 5 settembre
 11 dicembre
 20 dicembre
+17 luglio
 5 novembre
 11 aprile
 15 maggio
@@ -4885,6 +4887,7 @@ Rep. Centrafricana
 12 maggio
 8 settembre
 6 marzo
+14 marzo
 19 settembre
 16 agosto
 29 novembre
@@ -4905,16 +4908,15 @@ Rep. Centrafricana
 14 maggio
 10 novembre
 12 novembre
-5 febbraio
-4 ottobre
-3 ottobre
 
 Entrata in vigore
 
+2000
 2002
 2003
 2000
 1999
+2007 A
 2002
 2002
 2002
@@ -4933,6 +4935,7 @@ Entrata in vigore
 2003
 2000
 2002
+2008
 2002
 2000
 2002
@@ -4953,14 +4956,13 @@ Entrata in vigore
 2001
 2001
 2001
-2002
-2001
-2001
 
+1° luglio
 1° settembre
 1° dicembre
 1° luglio
 1° luglio
+1° ottobre
 1° febbraio
 1° luglio
 1° agosto
@@ -4979,6 +4981,7 @@ Entrata in vigore
 1° agosto
 1° luglio
 1° luglio
+1° giugno
 1° dicembre
 1° luglio
 1° febbraio
@@ -4999,14 +5002,13 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° luglio
-1° luglio
-1° luglio
-1° luglio
 
+2002
 2002
 2003
 2002
 2002
+2007
 2003
 2002
 2002
@@ -5025,6 +5027,7 @@ Entrata in vigore
 2003
 2002
 2002
+2008
 2002
 2002
 2003
@@ -5032,9 +5035,6 @@ Entrata in vigore
 2006
 2002
 2006
-2002
-2002
-2002
 2002
 2002
 2002
@@ -5059,6 +5059,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Portogallo*
+Regno Unito*
+Rep. Centrafricana
 Romania*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
@@ -5071,6 +5074,7 @@ Slovacchia*
 Slovenia*
 Spagna*
 Sudafrica
+Suriname
 Svezia* **
 Svizzera*
 Tagikistan
@@ -5083,6 +5087,9 @@ Uruguay*
 Venezuela
 Zambia
 
+5 febbraio
+4 ottobre
+3 ottobre
 11 aprile
 22 agosto
 3 dicembre
@@ -5095,6 +5102,7 @@ Zambia
 31 dicembre
 24 ottobre
 27 novembre
+15 luglio
 28 giugno
 12 ottobre
 5 maggio
@@ -5111,11 +5119,15 @@ Zambia
 **
 
 a
+b
 
 76
 
 Entrata in vigore
 
+2002
+2001
+2001
 2002
 2006 A
 2002 A
@@ -5128,6 +5140,7 @@ Entrata in vigore
 2001
 2000
 2000
+2008 A
 2001
 2001
 2000
@@ -5141,6 +5154,9 @@ Entrata in vigore
 2002
 
 1° luglio
+1° luglio
+1° luglio
+1° luglio
 1° novembre
 1° marzo
 1° dicembre
@@ -5152,6 +5168,7 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° luglio
+1° ottobre
 1° luglio
 1° luglio
 1° luglio
@@ -5165,6 +5182,9 @@ Entrata in vigore
 1° febbraio
 
 2002
+2002
+2002
+2002
 2006
 2003
 2002
@@ -5176,6 +5196,7 @@ Entrata in vigore
 2002
 2002
 2002
+2008
 2002
 2002
 2002
@@ -5197,6 +5218,7 @@ Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazi
 3003 Berna.
 La presente ratifica si applicherà ai Tokélau soltanto qualora il Governo della Nuova
 Zelanda avrà depositato presso il depositario una dichiarazione al loro riguardo.
+Nel Regno in Europa.
 
 Statuto di Roma della Corte penale internazionale
 
