@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2006-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20061109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20061109-fr-pdf-a.pdf"
+version: "2008-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20080820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20080820-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 12 octobre 2001
 Entré en vigueur pour la Suisse le 1er juillet 2002
 
-(Etat le 3 janvier 2007)
+(Etat le 1er octobre 2008)
 
 Préambule
 Les Etats Parties au présent Statut,
@@ -4298,7 +4298,7 @@ En foi de quoi, les soussignés, à ce dûment autorisés par leur gouvernement 
 Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vingt-dixhuit.
 (Suivent les signatures)
 
-Champ d’application le 9 novembre 20064
+Champ d’application le 1er octobre 20084
 Etats parties
 
 Ratification
@@ -4449,7 +4449,7 @@ Entrée en vigueur
 2003
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.312.1
 
@@ -4482,10 +4482,12 @@ Guinée
 Guyana
 Honduras*
 Hongrie*
+Iles Cook
 Iles Marshall*
 Irlande
 Islande*
 Italie*
+Japon
 Jordanie*
 Kenya
 Lesotho*
@@ -4495,6 +4497,7 @@ Liechtenstein*
 Lituanie*
 Luxembourg*
 Macédoine*
+Madagascar
 Malawi
 Mali*
 Malte*
@@ -4502,9 +4505,6 @@ Maurice
 Mexique*
 Mongolie
 Monténégro
-Namibie*
-Nauru
-Niger
 
 7 juin
 21 mai
@@ -4528,10 +4528,12 @@ Niger
 24 septembre
 1er juillet
 30 novembre
+18 juillet
 7 décembre
 11 avril
 25 mai
 26 juillet
+17 juillet
 11 avril
 15 mars
 6 septembre
@@ -4541,6 +4543,7 @@ Niger
 12 mai
 8 septembre
 6 mars
+14 mars
 19 septembre
 16 août
 29 novembre
@@ -4548,9 +4551,6 @@ Niger
 28 octobre
 11 avril
 23 octobre
-25 juin
-12 novembre
-11 avril
 
 Entrée en vigueur
 
@@ -4576,10 +4576,12 @@ Entrée en vigueur
 2004
 2002
 2001
+2008 A
 2000
 2002
 2000
 1999
+2007 A
 2002
 2005
 2000
@@ -4589,6 +4591,7 @@ Entrée en vigueur
 2003
 2000
 2002
+2008
 2002
 2000
 2002
@@ -4596,9 +4599,6 @@ Entrée en vigueur
 2005
 2002
 2006 S
-2002
-2001
-2002
 
 1er juillet
 2002
@@ -4638,14 +4638,18 @@ Entrée en vigueur
 1er septembre 2002
 1er juillet
 2002
-2002
-1er juillet
-1er juillet
-2002
+2008
+1er octobre
 1er juillet
 2002
 1er juillet
 2002
+1er juillet
+2002
+1er juillet
+2002
+1er octobre
+2007
 1er juillet
 2002
 1er juin
@@ -4662,11 +4666,13 @@ Entrée en vigueur
 2002
 1er juillet
 2002
+2008
+1er juin
 1er décembre 2002
 1er juillet
 2002
-2003
 1er février
+2003
 1er juillet
 2002
 1er janvier
@@ -4675,11 +4681,6 @@ Entrée en vigueur
 2002
 3 juin
 2006
-1er septembre 2002
-1er juillet
-2002
-1er juillet
-2002
 75
 
 0.312.1
@@ -4691,13 +4692,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Namibie*
+Nauru
+Niger
 Nigéria
 Norvège*
 Nouvelle-Zélande* a
 Ouganda
 Panama*
 Paraguay
-Pays-Bas* **
+Pays-Bas* ** b
 Antilles néerlandaises
 Aruba
 Pérou*
@@ -4712,21 +4716,23 @@ Saint-Marin
 Saint-Vincent-et-les Grenadines
 Samoa*
 Sénégal
-Serbie
+Serbie*
 Sierra Leone*
 Slovaquie*
 Slovénie*
 Suède* **
 Suisse*
+Suriname
 Tadjikistan
 Tanzanie
 Tchad
 Timor-Leste*
 Trinité-et-Tobago
 Uruguay*
-Venezuela
-Zambie
 
+25 juin
+12 novembre
+11 avril
 27 septembre
 16 février
 7 septembre
@@ -4754,24 +4760,21 @@ Zambie
 31 décembre
 28 juin
 12 octobre
+15 juillet
 5 mai
 20 août
 1er novembre
 6 septembre
 6 avril
 28 juin
-7 juin
-13 novembre
-
-*
-**
-
-a
 
 76
 
 Entrée en vigueur
 
+2002
+2001
+2002
 2001
 2000
 2000
@@ -4799,15 +4802,19 @@ Entrée en vigueur
 2001
 2001
 2001
+2008 A
 2000
 2002
 2006
 2002 A
 1999
 2002
-2000
-2002
 
+1er septembre 2002
+2002
+1er juillet
+1er juillet
+2002
 1er juillet
 2002
 2002
@@ -4849,8 +4856,6 @@ Entrée en vigueur
 2002
 1er juillet
 2002
-2002
-1er juillet
 1er juillet
 2002
 1er juillet
@@ -4859,6 +4864,10 @@ Entrée en vigueur
 2002
 1er juillet
 2002
+1er juillet
+2002
+1er octobre
+2008
 1er juillet
 2002
 1er novembre 2002
@@ -4868,9 +4877,38 @@ Entrée en vigueur
 1er juillet
 2002
 1er septembre 2002
-1er juillet
+
+0.312.1
+
+Cour pénale internationale - Statut de Rome
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Venezuela
+Zambie
+
+7 juin
+13 novembre
+
+*
+**
+
+a
+
+b
+
+Entrée en vigueur
+
+2000
 2002
+
+1er juillet
 1er février
+
+2002
 2003
 
 Réserves et déclarations.
@@ -4882,13 +4920,9 @@ international public (DDIP), Section des traités internationaux, 3003 Berne.
 La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement
 néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite
 d’une consultation appropriée avec ce territoire.
+Pour le Royaume en Europe.
 
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
-Réserves et déclarations
-Suisse5
+Déclarations suisse5
 Déclarations en vertu des par. 1 et 2 de l’art. 87
 Les demandes de coopération émanant de la Cour en vertu de l’art. 87, par. 1, al. a)
 du Statut sont transmises au Service central de coopération avec la Cour de l’Office
