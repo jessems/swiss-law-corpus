@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen, vom 19. November 1976"
 lang: "de"
-version: "2007-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20070821/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20070821-de-pdf-a.pdf"
+version: "2008-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20080820/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20080820-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 1. April 1988
 
-(Stand am 21. August 2007)
+(Stand am 20. November 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Erkenntnis der Zweckmässigkeit einer vertraglichen Festlegung einheitlicher
@@ -47,8 +47,6 @@ oder der Berger oder Retter haftet, so ist diese Person berechtigt, sich auf die
 diesem Übereinkommen vorgesehene Haftungsbeschränkung zu berufen.
 5. In diesem Übereinkommen schliesst die Haftung des Schiffseigentümers die
 Haftung für Ansprüche ein, die gegen das Schiff selbst geltend gemacht werden.
-6. Ein Versicherer, der die Haftung in Bezug auf Ansprüche versichert, die der
-Beschränkung nach diesem Übereinkommen unterliegen, kann sich im gleichen
 
 AS 1988 1615; BBl 1986 II 717
 1
@@ -63,6 +61,8 @@ AS 1988 1614
 
 Schifffahrt
 
+6. Ein Versicherer, der die Haftung in Bezug auf Ansprüche versichert, die der
+Beschränkung nach diesem Übereinkommen unterliegen, kann sich im gleichen
 Umfang wie der Versicherte auf die Bestimmungen dieses Übereinkommens berufen.
 7. Die Geltendmachung der Haftungsbeschränkung bedeutet keine Anerkennung der
 Haftung
@@ -106,21 +106,22 @@ Schäden.
 Entschädigungsansprüche geltend gemacht werden. Die in Absatz 1 Buchstaben d, e
 und f angeführten Ansprüche unterliegen jedoch nicht der Haftungsbeschränkung,
 soweit sie ein mit dem Haftpflichtigen vertraglich vereinbartes Entgelt betreffen.
+
 Art. 3
 
 Von der Beschränkung ausgenommene Ansprüche
 
 Dieses Übereinkommen ist nicht anzuwenden auf
-a)
-
 2
-
-Ansprüche aus Bergung oder Hilfeleistung oder Beitragsleistung zur grossen
-Haverei;
 
 Beschränkung der Haftung für Seeforderungen
 
 0.747.331.53
+
+a)
+
+Ansprüche aus Bergung oder Hilfeleistung oder Beitragsleistung zur grossen
+Haverei;
 
 b)
 
@@ -309,6 +310,9 @@ Mehrere Ansprüche
 
 1. Die nach Artikel 6 bestimmten Haftungshöchstbeträge gelten für die Gesamtheit
 der aus demselben Ereignis entstandenen Ansprüche
+
+6
+
 a)
 
 gegen eine oder mehrere der in Artikel 1 Absatz 2 bezeichneten Personen
@@ -326,15 +330,13 @@ c)
 gegen Berger oder Retter, die nicht von einem Schiff aus arbeiten oder die
 ausschliesslich auf dem Schiff arbeiten, für das Bergungs- oder Hilfeleistungsdienste geleistet werden, sowie gegen jeden, für dessen Handeln, Unterlassen oder Verschulden Berger oder Retter haften.
 
-2. Die nach Artikel 7 bestimmten Haftungshöchstbeträge gelten für die Gesamtheit
-der Ansprüche, die sich aus demselben Ereignis gegen eine oder mehrere der in
-Artikel 1 Absatz 2 bezeichneten Personen hinsichtlich des in Artikel 7 genannten
-6
-
 Beschränkung der Haftung für Seeforderungen
 
 0.747.331.53
 
+2. Die nach Artikel 7 bestimmten Haftungshöchstbeträge gelten für die Gesamtheit
+der Ansprüche, die sich aus demselben Ereignis gegen eine oder mehrere der in
+Artikel 1 Absatz 2 bezeichneten Personen hinsichtlich des in Artikel 7 genannten
 Schiffes sowie gegen jeden ergeben, für dessen Handeln, Unterlassen oder Verschulden sie haften.
 Art. 10
 
@@ -395,8 +397,8 @@ Recht zulässig ist.
 einen solchen Entschädigungsbetrag, für den ihm ein Eintrittsrecht nach den Absätzen 2 und 3 zugestanden hätte, wenn die Entschädigung vor Verteilung des Fonds
 gezahlt worden wäre, zu einem späteren Zeitpunkt ganz oder teilweise zu zahlen, so
 kann das Gericht oder die sonst zuständige Behörde des Staats, in dem der Fonds
-errichtet worden ist, anordnen, dass ein ausreichender Betrag vorläufig zurückbehalten wird, um es dem Betreffenden zu ermöglichen, zu dem späteren Zeitpunkt seinen
-Anspruch gegen den Fonds geltend zu machen.
+errichtet worden ist, anordnen, dass ein ausreichender Betrag vorläufig zurückbehalten wird, um es dem Betreffenden zu ermöglichen, zu dem späteren Zeitpunkt
+seinen Anspruch gegen den Fonds geltend zu machen.
 Art. 13
 
 Ausschluss anderer Klagen
@@ -681,7 +683,7 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 21. August 20078
+Geltungsbereich am 1. November 20088
 Vertragsstaaten
 
 Ratifikation
@@ -702,6 +704,7 @@ Benin
 Bulgarien
 China*
 Hongkong* a
+Cook-Inseln
 Dominica
 Estland
 Frankreich*
@@ -712,6 +715,7 @@ Indien
 Irland*
 Jamaika
 Jemenb
+Kiribati
 Kongo (Brazzaville)
 Kroatien
 Lettland
@@ -726,9 +730,7 @@ Niederlande*d
 Nigeria
 Norwegen*
 Polen*
-Samoa
-Schweiz*
-Sierra Leone
+Rumänien
 
 30. März
 1988 B
@@ -771,6 +773,8 @@ Sierra Leone
 
 5. Juni
 1997
+12. März
+2007 B
 31. August
 2001 B
 23. Oktober
@@ -790,6 +794,8 @@ Sierra Leone
 2005 B
 6. März
 1979 B
+5. Februar
+2007 B
 7. September 2004 B
 2. März
 1993 B
@@ -814,14 +820,13 @@ Sierra Leone
 1984
 28. April
 1986 B
-18. Mai
-2004 B
-15. Dezember 1987 B
-26. Juli
-2001 B
+12. März
+2007 B
 
 1. Juli
 1997
+1. Juli
+2007
 4. Dezember 2001
 1. Februar
 2002
@@ -836,6 +841,8 @@ Sierra Leone
 1998
 1. Dezember 2005
 1. Dezember 1986
+1. Juni
+2007
 1. Januar
 2005
 1. Juni
@@ -858,17 +865,15 @@ Sierra Leone
 2004
 1. Dezember 1986
 1. Dezember 1986
-1. September 2004
-1. April
-1988
-1. November 2001
+1. Juli
+2007
 
 8
 
 14
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 Beschränkung der Haftung für Seeforderungen
 
@@ -881,6 +886,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Samoa
+Schweiz*
+Sierra Leone
 Singapur*
 Spanien
 St. Lucia
@@ -888,9 +896,16 @@ Syrien
 Tonga
 Trinidad und Tobago
 Türkei
+Ungarn
 Vanuatu
 Vereinigte Arabische Emirate
+Zypern
 
+18. Mai
+2004 B
+15. Dezember 1987 B
+26. Juli
+2001 B
 24. Januar
 2005 B
 13. November 1981
@@ -902,9 +917,16 @@ Vereinigte Arabische Emirate
 2000 B
 6. März
 1998 B
+4. Juli
+2008 B
 14. September 1992 B
 19. November 1997 B
+23. Dezember 2005 B
 
+1. September 2004
+1. April
+1988
+1. November 2001
 1. Mai
 2005
 1. Dezember 1986
@@ -917,10 +939,13 @@ Vereinigte Arabische Emirate
 2000
 1. Juli
 1998
+1. November 2008
 1. Januar
 1993
 1. März
 1998
+1. April
+2006
 
 *
 
@@ -931,20 +956,18 @@ c
 d
 
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
 Seeschifffahrtsorganisation (OMI): http://www.imo.org eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 1. Dez. 1986 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 1. Dez. 1986 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit
+dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen.
-Nicht anwendbar auf Tokelau.
+Gilt nicht für Tokelau.
 Für das Königreich in Europa.
 
-Vorbehalte und Erklärungen
-Schweiz
+Erklärung der Schweiz
 Der schweizerische Bundesrat erklärt, mit Bezug auf Artikel 8 Absätze 1 und 4 des
 Übereinkommens von 1976 über die Beschränkung der Haftung für Seeforderungen,
 dass die Schweiz den in Sonderziehungsrechten (SZR) ausgedrückten Wert ihrer
