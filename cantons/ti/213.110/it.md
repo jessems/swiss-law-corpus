@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "213.110"
 title: "Regolamento d’applicazione della Legge sull’organizzazione e la procedura in materia di tutele e curatele dell’8 marzo 1999"
 lang: "it"
-version: "2007-12-07"
-source: "https://www.lexfind.ch/tolv/122898/it"
+version: "2008-08-22"
+source: "https://www.lexfind.ch/tolv/122909/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22136"
 format: "pdf"
 ---
@@ -23,77 +23,95 @@ Commissione tutoria regionale
 Art. 11)
 Sono costituite le seguenti commissioni tutorie regionali:
 CTR 1
-con sede a Chiasso e con giurisdizione sul territorio dei comuni di:
-Chiasso, Balerna, Bruzella, Cabbio, Caneggio, Morbio Inferiore, Morbio Superiore, Muggio, Novazzano,
-Sagno, Vacallo;
+
 CTR 2
-con sede a Mendrisio e con giurisdizione sul territorio dei comuni di:
-Mendrisio, Arzo, Besazio, Brusino Arsizio, Capolago, Castel S. Pietro, Coldrerio, Genestrerio,
-Ligornetto, Meride, Rancate, Riva S. Vitale, Stabio, Tremona;
+
 CTR 3
-con sede a Lugano e con giurisdizione sul territorio dei comuni di:
-Lugano ovest (quartieri Breganzona, Besso, Loreto, Centro, Molino Nuovo, Pambio-Noranco,
-Pazzallo);
-CTR4
-con sede a Paradiso e con giurisdizione sul territorio dei comuni di:
-Paradiso, Arogno, Barbengo, Bissone, Carabbia, Carabietta, Carona, Grancia, Maroggia, Melano,
-Melide, Morcote, Rovio, Vico Morcote;
+
+CTR 4
+
 CTR 5
-con sede a Massagno e con giurisdizione sul territorio dei comuni di:
-Massagno, Cadempino, Canobbio, Comano, Cureglia, Lamone, Muzzano, Porza, Savosa, Sorengo,
-Vezia;
+
 CTR 6
-con sede ad Agno e con giurisdizione sul territorio dei comuni di:
-Agno, Alto Malcantone, Astano, Bedigliora, Bioggio, Cademario, Caslano, Collina d’Oro, Croglio, Curio,
-Iseo, Magliaso, Miglieglia, Monteggio, Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate;2)
+
 CTR 7
-con sede a Capriasca e con giurisdizione sul territorio dei comuni di:
-Capriasca, Bidogno, Bogno, Certara, Cimadera, Corticiasca, Lugaggia, Origlio, Ponte Capriasca,
-Valcolla;
 CTR 8
-con sede a Lugano e con giurisdizione sul territorio dei comuni di:
-Lugano est (quartieri di Cassarate, Castagnola, Aldesago, Bré, Gandria, Viganello, Pregassona,
-Davesco-Soragno, Cureggia), Cadro, Sonvico, Villa Luganese;
+
 CTR 9
-con sede a Torricella-Taverne e con giurisdizione sul territorio dei comuni di:
-Torricella-Taverne, Bedano, Bironico, Camignolo, Gravesano, Isone, Manno, Medeglia, MezzovicoVira, Rivera, Sigirino;
+
 CTR 10
+CTR 11
+
+CTR 12
+
+CTR 13
+
+CTR 14
+CTR 15
+
+CTR 16
+CTR 17
+CTR 18
+
+2. Finanziamento
+Art. 2
+
+con sede a Chiasso e con giurisdizione sul territorio dei comuni di:
+Chiasso, Balerna, Bruzella, Cabbio, Caneggio, Morbio Inferiore, Morbio Superiore,
+Muggio, Novazzano, Sagno, Vacallo;
+con sede a Mendrisio e con giurisdizione sul territorio dei comuni di:
+Mendrisio, Arzo, Besazio, Brusino Arsizio, Capolago, Castel S. Pietro, Coldrerio,
+Genestrerio, Ligornetto, Meride, Rancate, Riva S. Vitale, Stabio, Tremona;
+con sede a Lugano e con giurisdizione sul territorio dei comuni di:
+Lugano ovest (quartieri Barbengo, Besso, Breganzona, Carabbia, Centro, Loreto,
+Molino Nuovo, Pambio-Noranco, Pazzallo);
+con sede a Paradiso e con giurisdizione sul territorio dei comuni di:
+Paradiso, Arogno, Bissone, Carabietta, Carona, Grancia, Maroggia, Melano,
+Melide, Morcote, Rovio, Vico Morcote;
+con sede a Massagno e con giurisdizione sul territorio dei comuni di:
+Massagno, Cadempino, Canobbio, Comano, Cureglia, Lamone, Muzzano, Porza,
+Savosa, Sorengo, Vezia;
+con sede ad Agno e con giurisdizione sul territorio dei comuni di:
+Agno, Alto Malcantone, Astano, Bedigliora, Bioggio, Cademario, Caslano, Collina
+d’Oro, Croglio, Curio, Magliaso, Miglieglia, Monteggio, Neggio, Novaggio, Ponte
+Tresa, Pura, Sessa, Vernate;
+con sede a Capriasca e con giurisdizione sul territorio dei comuni di:
+Capriasca, Bogno, Certara, Cimadera, Origlio, Ponte Capriasca, Valcolla;
+con sede a Lugano e con giurisdizione sul territorio dei comuni di:
+Lugano est (quartieri di Aldesago, Bré, Cassarate, Castagnola, Cureglia, DavescoSoragno, Gandria, Pregassona, Viganello, Villa Luganese), Cadro, Sonvico;
+con sede a Torricella-Taverne e con giurisdizione sul territorio dei comuni di:
+Torricella-Taverne, Bedano, Bironico, Camignolo, Gravesano, Isone, Manno,
+Medeglia, Mezzovico-Vira, Rivera, Sigirino;
 con sede a Locarno e con giurisdizione sul territorio dei comuni di:
 Locarno, Muralto, Orselina;
-CTR 11
 con sede a Losone e con giurisdizione sul territorio dei comuni di:
-Losone, Ascona, Borgnone, Brissago, Cavigliano, Gresso, Intragna, Isorno, Mosogno, Onsernone,
-Palagnedra, Ronco s./Ascona, Tegna, Vergeletto, Verscio;
-CTR 12
+Losone, Ascona, Borgnone, Brissago, Cavigliano, Gresso, Intragna, Isorno,
+Mosogno, Onsernone, Palagnedra, Ronco s./Ascona, Tegna, Vergeletto, Verscio;
 con sede a Minusio e con giurisdizione sul territorio dei comuni di:
-Minusio, Brione s./Minusio, Brione Verzasca, Caviano, Contone, Corippo, Cugnasco, Frasco, Gerra
-Gambarogno, Gerra Verzasca, Gordola, Indemini, Lavertezzo, Magadino, Mergoscia, Piazzogna, San
-Nazzaro, Sant’Abbondio, Sonogno, Tenero-Contra, Vira Gambarogno, Vogorno;
-CTR 13
+Minusio, Brione s./Minusio, Brione Verzasca, Caviano, Contone, Corippo,
+Cugnasco-Gerra, Frasco, Gerra Gambarogno, Gordola, Indemini, Lavertezzo,
+Magadino, Mergoscia, Piazzogna, San Nazzaro, Sant’Abbondio, Sonogno, TeneroContra, Vira Gambarogno, Vogorno;
 con sede a Maggia e con giurisdizione sul territorio dei comuni di:
-Maggia, Avegno, Bosco Gurin, Campo Vallemaggia, Cerentino, Cevio, Gordevio, Lavizzara, Linescio;3)
-CTR 14
+Maggia, Avegno, Gordevio, Bosco Gurin, Campo Vallemaggia, Cerentino, Cevio,
+Lavizzara, Linescio;
 con sede a Bellinzona e con giurisdizione sul territorio dei comuni di:
 Bellinzona, Arbedo-Castione, Gnosca, Gorduno, Lumino, Moleno, Preonzo;
-CTR 15
 con sede a Giubiasco e con giurisdizione sul territorio dei comuni di:
-Giubiasco, Cadenazzo, Camorino, Gudo, Monte Carasso, Pianezzo, Sant’Antonino, Sant’Antonio,
-Sementina;4)
-CTR 16
+Giubiasco, Cadenazzo, Camorino, Gudo, Monte Carasso, Pianezzo, Sant’Antonino,
+Sant’Antonio, Sementina;
 con sede a Biasca e con giurisdizione sul territorio dei comuni di:
 Biasca, Claro, Cresciano, Iragna, Lodrino, Osogna;
+con sede a Acquarossa e con giurisdizione sul territorio dei comuni di:
+Acquarossa, Blenio, Ludiano, Malvaglia, Semione;
+con sede a Faido e con giurisdizione sul territorio dei comuni di:
+Faido, Airolo, Anzonico, Bedretto, Bodio, Calpiogna, Campello, Cavagnago,
+Chironico, Dalpe, Giornico, Mairengo, Osco, Personico, Pollegio, Prato Leventina,
+Quinto, Sobrio.
 
-CTR 17
-con sede a Acquarossa e con giurisdizione sul territorio dei Comuni di:
-Acquarossa, Blenio, Ludiano, Malvaglia, Semione;5)
-CTR 18
-con sede a Faido e con giurisdizione sul territorio dei Comuni di:
-Faido, Airolo, Anzonico, Bedretto, Bodio, Calpiogna, Campello, Cavagnago, Chironico, Dalpe, Giornico,
-Mairengo, Osco, Personico, Pollegio, Prato Leventina, Quinto, Sobrio.6)
-2. Finanziamento Cantone art. 16 LT
-Art. 2
-Il cantone partecipa alle spese della commissione tutoria con un contributo annuo pari al 20% dei
-costi del personale.
+Cantone art. 16 LT
+Il Cantone partecipa alle spese della commissione tutoria con un contributo annuo pari al 20%
+
+dei costi del personale.
 Comuni art. 17 LT
 1
 Art. 3
@@ -144,8 +162,9 @@ Torricella-Taverne
 60%
 Faido
 60%
+2)
 Locarno
-105%7)
+105%
 2
 Lo stipendio del segretario, gli oneri sociali, previdenziali ed il rincaro determinanti per il contributo del
 cantone e dei comuni del circondario corrispondono a quelli previsti per i dipendenti dello Stato (L. Stip.) in
@@ -182,10 +201,7 @@ proporzionalmente.
 Art. 7
 La commissione tutoria è competente per:
 a) assistere e consigliare gli utenti nell’ambito dell’applicazione del diritto tutorio;
-
-b)
-
-nominare e revocare i tutori, curatori, assistenti e rappresentanti, vigilare sul loro operato, impartire le
+b) nominare e revocare i tutori, curatori, assistenti e rappresentanti, vigilare sul loro operato, impartire le
 necessarie istruzioni, decidere della loro remunerazione e dell’adozione di eventuali sanzioni
 disciplinari;
 c) partecipare alla compilazione dell’inventario della sostanza da amministrarsi (art. 398 cpv.1 CCS) e sua
@@ -195,7 +211,9 @@ e) provvedere alla sorveglianza sul collocamento dei valori del pupillo;
 f)
 consentire agli atti di cui agli art. 419 e 421 CCS e decidere, in via preliminare, di quelli di cui all’art.
 422 CCS;
+
 g)
+
 impartire istruzioni in merito alla vendita di beni mobili (art. 400 CCS) e immobili (art. 404 CCS)
 appartenenti al tutelato e, quando previsto, approvare l’aggiudicazione;
 h)
@@ -215,7 +233,7 @@ protezione dell’unione coniugale (art. 315a CCS);
 p) decidere delle relazioni personali dei ﬁgli con i genitori o terzi che non esercitano l’autorità o la custodia
 parentale (art. 275 CCS) e della loro modiﬁca dopo il divorzio o la separazione legale pronunciata dal
 giudice (art. 134 CCS), o in caso di sospensione della vita comune o di scioglimento dell’unione
-domestica registrata (art. 27 LUD);8)
+domestica registrata (art. 27 LUD);3)
 q) attribuire l’autorità parentale comune in caso di richiesta congiunta dei genitori non coniugati (art. 298a
 cpv.1 CCS), decidere della modiﬁca dell’attribuzione dell’autorità parentale tra genitori consenzienti,
 trasferire l’autorità parentale al padre (art. 298 cpv.2 CCS), chiedere al giudice la modiﬁca
@@ -246,7 +264,7 @@ La Commissione tutoria e l’autorità di vigilanza sulle tutele hanno accesso a
 Movpop dove necessario per l’esercizio delle proprie funzioni.
 Autorità di vigilanza
 1. Designazione art. 2 cpv.2 LT
-Art. 109)
+Art. 104)
 L’Uﬃcio di vigilanza sulle tutele della Sezione degli enti locali è l’autorità di cui all’art. 2 cpv. 2
 della legge.
 2. Competenze Vigilanza in genere
@@ -255,14 +273,9 @@ L’autorità di vigilanza è competente per:
 a) consigliare ed assistere le commissioni tutorie e, ove necessario, impartire le necessarie istruzioni;
 b) ispezionare gli atti ed i registri di tutela o curatela presso gli uffici delle commissioni tutorie regionali;
 c) studiare e proporre all’autorità competente le norme o eventuali modifiche di norme;
-
-d)
-e)
-f)
-
-vigilare ad un’applicazione regolare ed uniforme delle norme in materia di tutele e curatele;
-decidere in caso di conflitto o contestazione tra commissioni tutorie;
-sostituirsi nelle decisioni alle commissioni tutorie o al tutore ove l’opera, l’inazione, il conﬂitto d’interessi
+d) vigilare ad un’applicazione regolare ed uniforme delle norme in materia di tutele e curatele;
+e) decidere in caso di conflitto o contestazione tra commissioni tutorie;
+f) sostituirsi nelle decisioni alle commissioni tutorie o al tutore ove l’opera, l’inazione, il conﬂitto d’interessi
 o, in generale, le circostanze lo impongono;
 Contenzioso
 g) esaminare e decidere i ricorsi (art. 420 CCS);
@@ -270,6 +283,7 @@ h) decidere le interdizioni giusta gli art. 369 e 370 CCS;
 i)
 privare i genitori dell’autorità parentale (art. 311 CCS), modiﬁcare l’attribuzione dell’autorità parentale
 (art. 298a cpv.2 CCS);
+
 Consensi
 l) istituire la tutela di famiglia;
 m) approvare la convenzione di tacitazione per le pretese di mantenimento (art. 288 cpv.2 CCS);
@@ -294,7 +308,7 @@ di mancata conferma, il mandato si intende rinnovato di anno in anno.
 Ufficio del tutore ufficiale art. 4 LT
 1
 Art. 14
-L’Ufficio del tutore ufficiale è attribuito al Dipartimento della sanità e della socialità. 10)
+L’Ufficio del tutore ufficiale è attribuito al Dipartimento della sanità e della socialità. 5)
 2
 Il tutore uﬃciale non può invocare i motivi di dispensa previsti dall’art. 383 cifre 1, 3 e 4 CCS, può tuttavia
 contestare la nomina (art. 388 CCS) per violazione del principio di sussidiarietà del suo uﬃcio rispetto al
@@ -335,7 +349,6 @@ a) annualmente l’1% del reddito lordo del pupillo e
 b) il 2‰ della sostanza attiva netta.
 3
 Se la remunerazione calcolata in base al capoverso precedente appare eccessiva tenuto conto del lavoro
-
 svolto, l’autorità tutoria può, con decisione motivata, ridurla proporzionalmente.
 4
 Per le trasferte con autoveicoli viene riconosciuta un’indennità di fr. 0.55/Km; per le altre il costo del
@@ -349,6 +362,7 @@ professionali speciﬁche, per tali mansioni è riconosciuto un onorario corrisp
 applicata nel relativo ramo di attività.
 2
 L’onorario calcolato in base al precedente capoverso può essere ridotto del 30% se la situazione
+
 economica del pupillo lo giustifica.
 Amministrazione delle misure di tutela
 Piano d’intervento
@@ -418,7 +432,6 @@ Rendiconti art. 413 cpv.2 CCS
 Art. 24
 Ogni anno, entro la ﬁne del mese di febbraio, il tutore o curatore deve presentare alla
 commissione tutoria il rapporto morale e/o il rendiconto ﬁnanziario. Per giustiﬁcati motivi la commissione
-
 tutoria può accordare una proroga.
 2
 Il tutore o curatore deve sottoporre i rapporti al pupillo che ha compiuto i sedici anni per esame e ﬁrma.
@@ -429,6 +442,7 @@ Art. 25
 Sotto la propria responsabilità e riservata la sua approvazione, la commissione tutoria può
 incaricare un ausiliario esterno per la verifica dei conti.
 Sanzioni
+
 art. 51 LT
 Art. 26
 La commissione tutoria o, eventualmente, l’autorità di vigilanza , possono punire con
@@ -450,41 +464,20 @@ Pubblicato nel BU 2000, 367.
 
 Note:
 1)
-
-Art. modificato dal R 6.4.2004; in vigore dal 9.4.2004 - BU 2004, 172.
-
+Art. modiﬁcato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 511; precedenti modiﬁche:
+BU 2004, 172; BU 2006, 412.
 2)
-
-CTR 6 modificata dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
-
-3)
-
-CTR 13, 15, 17 e 18 modiﬁcate dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
-
-4)
-
-CTR 13, 15, 17 e 18 modiﬁcate dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
-
-5)
-
-CTR 13, 15, 17 e 18 modiﬁcate dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
-
-6)
-
-CTR 13, 15, 17 e 18 modiﬁcate dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
-
-7)
 
 Cpv. modificato dal R 6.4.2004; in vigore dal 9.4.2004 - BU 2004, 172.
 
-8)
+3)
 
 Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 700.
 
-9)
+4)
 
 Art. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
 
-10)
+5)
 Cpv. modiﬁcato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412; precedente
 modifica: BU 2002, 76.
