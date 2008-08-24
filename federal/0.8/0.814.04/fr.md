@@ -4,8 +4,8 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Convention du 17 mars 1992 sur les effets transfrontières des accidents industriels (avec annexes)"
 lang: "fr"
-version: "2000-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20000419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20000419-fr-pdf-a.pdf"
+version: "2008-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20080825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20080825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédéral le 10 mars 19991
 Instrument de ratification suisse déposé le 21 mai 1999
 Entrée en vigueur pour la Suisse le 19 avril 2000
 
-(Etat le 22 février 2005)
+(Etat le 25 août 2008)
 
 Préambule
 Les Parties à la présente Convention,
@@ -44,7 +44,8 @@ sur la sécurité et la coopération en Europe (CSCE), le Document de clôture d
 Réunion de Vienne des représentants des Etats participant à la CSCE et les résultats
 de la Réunion de Sofia sur la protection de l’environnement de la CSCE, ainsi que
 les activités et mécanismes pertinents du Programme des Nations Unies pour
-l’environnement (PNUE), notamment le programme APPEL, de l’Organisation internationale du Travail (OIT), en particulier le Recueil de directives pratiques sur la
+l’environnement (PNUE), notamment le programme APPEL, de l’Organisation
+internationale du Travail (OIT), en particulier le Recueil de directives pratiques sur
 
 RO 2005 1079; FF 1998 4791
 1
@@ -56,14 +57,16 @@ RO 2005 1077
 
 Protection de l'équilibre écologique
 
-prévention des accidents industriels majeurs, et d’autres organisations internationales compétentes,
+la prévention des accidents industriels majeurs, et d’autres organisations internationales compétentes,
 considérant les dispositions pertinentes de la Déclaration de la Conférence des Nations Unies sur l’environnement et en particulier le Principe 21 selon lequel les Etats
 ont, conformément à la Charte des Nations Unies2 et aux principes du droit international, le droit souverain d’exploiter leurs propres ressources selon leur politique
-d’environnement et le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommage à
+d’environnement et le devoir de faire en sorte que les activités exercées dans les
+limites de leur juridiction ou sous leur contrôle ne causent pas de dommage à
 l’environnement dans d’autres Etats ou dans des zones ne relevant d’aucune juridiction nationale,
 tenant compte du principe «pollueur-payeur» en tant que principe général du droit
 international de l’environnement,
-soulignant les principes du droit international et de la coutume internationale, en particulier les principes de bon voisinage, de réciprocité, de non-discrimination et de
+soulignant les principes du droit international et de la coutume internationale, en
+particulier les principes de bon voisinage, de réciprocité, de non-discrimination et de
 bonne foi,
 sont convenues de ce qui suit:
 Art. 1
@@ -305,7 +308,8 @@ Information et participation du public
 1. Les Parties veillent à ce que des informations appropriées soient données au public dans les zones susceptibles d’être touchées par un accident industriel résultant
 d’une activité dangereuse. Ces informations sont diffusées par les voies que les Parties jugent appropriées, comprennent les éléments visés à l’Annexe VIII de la présente Convention et devraient tenir compte des éléments mentionnés à l’Annexe V,
 al. 1 à 4 et 9.
-2. Conformément aux dispositions de la présente Convention et chaque fois que cela est possible et approprié, la Partie d’origine donne au public dans les zones susceptibles d’être touchées, la possibilité de participer aux procédures pertinentes afin
+2. Conformément aux dispositions de la présente Convention et chaque fois que
+cela est possible et approprié, la Partie d’origine donne au public dans les zones susceptibles d’être touchées, la possibilité de participer aux procédures pertinentes afin
 de faire connaître ses vues et ses préoccupations au sujet des mesures de prévention
 et de préparation, et veille à ce que la possibilité offerte au public de la Partie touchée soit équivalente à celle qui est donnée à son propre public.
 3. Les Parties, conformément à leur système juridique et sur la base de la réciprocité
@@ -745,7 +749,7 @@ Fait à Helsinki, le dix-sept mars mil neuf cent quatre-vingt-douze.
 
 Effets transfrontières des accidents industriels
 
-Champ d’application de la convention le 12 août 2004
+Champ d'application le 25 août 20084
 Etats parties
 
 Ratification
@@ -757,7 +761,9 @@ Arménie
 Autriche*
 Azerbaïdjan*
 Bélarus
+Belgique
 Bulgarie
+Chypre
 Communauté européenne
 (CE/UE/CEE)*
 Croatie
@@ -776,15 +782,15 @@ Luxembourg
 Moldova
 Monaco
 Norvège
+Pays-Bas* b
 Pologne
+Portugal
 République tchèque
 Roumanie
 Royaume-Uni
 Russie
 Slovaquie
 Slovénie
-Suède
-Suisse
 
 5 janvier
 9 septembre
@@ -792,7 +798,9 @@ Suisse
 4 août
 16 juin
 25 juin
+6 avril
 12 mai
+31 août
 
 1994
 1998
@@ -800,7 +808,9 @@ Suisse
 1999
 2004 A
 2003 A
+2006
 1995
+2005 A
 
 19 avril
 19 avril
@@ -808,7 +818,9 @@ Suisse
 19 avril
 14 septembre
 23 septembre
+5 juillet
 19 avril
+29 novembre
 
 2000
 2000
@@ -816,7 +828,9 @@ Suisse
 2000
 2004
 2003
+2006
 2000
+2005
 
 24 avril
 20 janvier
@@ -835,15 +849,15 @@ Suisse
 4 janvier
 28 août
 1er avril
+6 novembre
 8 septembre
+2 novembre
 12 juin
 22 mai
 5 août
 1er février
 9 septembre
 13 mai
-22 septembre
-21 mai
 
 1998
 2000 A
@@ -862,15 +876,15 @@ Suisse
 1994 A
 2001 A
 1993
+2006
 2003
+2006
 2000 A
 2003 A
 2002
 1994
 2003 A
 2002 A
-1999
-1999
 
 19 avril
 19 avril
@@ -889,15 +903,15 @@ Suisse
 19 avril
 26 novembre
 19 avril
+4 février
 7 décembre
+31 janvier
 10 septembre
 20 août
 3 novembre
 19 avril
 8 décembre
 11 août
-19 avril
-19 avril
 
 2000
 2000
@@ -916,21 +930,55 @@ Suisse
 2000
 2001
 2000
+2007
 2003
+2007
 2000
 2003
 2002
 2000
 2003
 2002
-2000
-2000
+
+4
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+15
+
+0.814.04
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Suède
+Suisse
+
+22 septembre 1999
+21 mai
+1999
+
+19 avril
+19 avril
 
 *
 
 a
+b
 
-Entrée en vigueur
+16
+
+2000
+2000
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
@@ -938,11 +986,4 @@ en anglais pourront être consultés à l’adresse du site Internet des Nations
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas aux Iles Féroé et au Groenland.
-
-15
-
-0.814.04
-
-16
-
-Protection de l'équilibre écologique
+Pour le Royaume en Europe
