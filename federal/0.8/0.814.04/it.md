@@ -4,8 +4,8 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Convenzione del 17 marzo 1992 sugli effetti transfrontalieri degli incidenti industriali (con all.)"
 lang: "it"
-version: "2000-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20000419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20000419-it-pdf-a.pdf"
+version: "2008-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20080825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20080825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,17 +20,15 @@ Approvata dall’Assemblea federale il 10 marzo 19992
 Ratificato con strumenti depositati dalla Svizzera il 21 maggio 1999
 Entrato in vigore per la Svizzera il 19 aprile 2000
 
-(Stato 22 febbraio 2005)
+(Stato 25 agosto 2008)
 
 Preambolo
 Le Parti alla presente Convenzione,
 consapevoli della particolare importanza, nell’interesse delle generazioni presenti e
 future, di proteggere gli esseri umani e l’ambiente dagli effetti degli incidenti industriali,
 riconoscendo l’importanza e l’urgenza di prevenire gli effetti nocivi gravi degli
-incidenti industriali sugli esseri umani e l’ambiente, e di promuovere ogni
-provvedimento tale da incoraggiare l’attuazione razionale, economica ed efficace di
-misure di prevenzione, di preparazione e di lotta in modo da consentire uno sviluppo
-economico razionale dal punto di vista economico, nonché durevole,
+incidenti industriali sugli esseri umani e l’ambiente, e di promuovere ogni provvedimento tale da incoraggiare l’attuazione razionale, economica ed efficace di misure
+di prevenzione, di preparazione e di lotta in modo da consentire uno sviluppo economico razionale dal punto di vista economico, nonché durevole,
 in considerazione del fatto che gli effetti degli incidenti industriali possono farsi
 sentire attraverso le frontiere e che richiedono una cooperazione tra gli Stati,
 affermando la necessità di promuovere un’attiva cooperazione internazionale tra gli
@@ -102,8 +100,7 @@ b)
 
 l’espressione «attività a rischio» significa ogni attività in cui una o più
 sostanze a rischio sono presenti o possono essere presenti in quantità o in
-eccedenza dei quantitativi-limite elencati all’Annesso I 4 al presente
-documento, attività suscettibile di causare effetti transfrontalieri;
+eccedenza dei quantitativi-limite elencati all’Annesso I 4 al presente documento, attività suscettibile di causare effetti transfrontalieri;
 
 c)
 
@@ -795,7 +792,7 @@ Fatto a Helsinki, il diciassette marzo millenovecentonovantadue.
 
 Effetti transfrontalieri degli incidenti industriali
 
-Campo d’applicazione della Convenzione il 12 agosto 2004
+Campo d'applicazione il 25 agosto 20085
 Stati partecipanti
 
 Ratifica
@@ -805,10 +802,12 @@ Albania
 Armenia
 Austria*
 Azerbaigian*
-Bielorussia
+Belarus
+Belgio
 Bulgaria
-Comunità europea
-(CE/UE/CEE)*
+Ceca, Repubblica
+Cipro
+Comunità europea (CE/UE/CEE)*
 Croazia
 Danimarcaa
 Estonia
@@ -817,53 +816,33 @@ Francia*
 Germania
 Grecia
 Italia
-Kazakistan
+Kazakstan
 Lettonia
 Lituania
 Lussemburgo
 Moldova
 Monaco
 Norvegia
+Paesi Bassi* b
 Polonia
+Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
 Russia
 Slovacchia
 Slovenia
 Spagna
 Svezia
-Svizzera
-Ungheria*
 
 5 gennaio
 21 febbraio
 4 agosto
 16 giugno
 25 giugno
+6 aprile
 12 maggio
-
-1994
-1997 A
-1999
-2004 A
-2003 A
-1995
-
-19 aprile
-19 aprile
-19 aprile
-14 settembre
-23 settembre
-19 aprile
-
-2000
-2000
-2000
-2004
-2003
-2000
-
+12 giugno
+31 agosto
 24 aprile
 20 gennaio
 28 marzo
@@ -880,18 +859,30 @@ Ungheria*
 4 gennaio
 28 agosto
 1° aprile
+6 novembre
 8 settembre
+2 novembre
 5 agosto
-12 giugno
 22 maggio
 1° febbraio
 9 settembre
 13 maggio
 16 maggio
 22 settembre
-21 maggio
-2 giugno
 
+5
+
+Entrata in vigore
+
+1994
+1997 A
+1999
+2004 A
+2003 A
+2006
+1995
+2000 A
+2005 A
 1998
 2000 A
 2001
@@ -908,18 +899,26 @@ Ungheria*
 1994 A
 2001 A
 1993
+2006
 2003
+2006
 2002
-2000 A
 2003 A
 1994
 2003 A
 2002 A
 1997
 1999
-1999
-1994
 
+19 aprile
+19 aprile
+19 aprile
+14 settembre
+23 settembre
+5 luglio
+19 aprile
+10 settembre
+29 novembre
 19 aprile
 19 aprile
 26 giugno
@@ -936,18 +935,26 @@ Ungheria*
 19 aprile
 26 novembre
 19 aprile
+4 febbraio
 7 dicembre
+31 gennaio
 3 novembre
-10 settembre
 20 agosto
 19 aprile
 8 dicembre
 11 agosto
 19 aprile
 19 aprile
-19 aprile
-19 aprile
 
+2000
+2000
+2000
+2004
+2003
+2006
+2000
+2000
+2005
 2000
 2000
 2001
@@ -964,35 +971,59 @@ Ungheria*
 2000
 2001
 2000
+2007
+2003
+2007
+2002
+2003
+2000
 2003
 2002
 2000
-2003
-2000
-2003
-2002
-2000
-2000
-2000
 2000
 
-*
-
-a
-
-Entrata in vigore
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenute presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La conv. non è applicabile alle Isole Färöer e alla Groenlandia.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 15
 
 0.814.04
 
+Protezione dell'equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svizzera
+Ungheria*
+
+21 maggio
+2 giugno
+
+*
+
+a
+b
+
 16
 
-Protezione dell'equilibrio ecologico
+Entrata in vigore
+
+1999
+1994
+
+19 aprile
+19 aprile
+
+2000
+2000
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non è applicabile alle Isole Färöer né alla Groenlandia.
+Per il Regno in Europa.
