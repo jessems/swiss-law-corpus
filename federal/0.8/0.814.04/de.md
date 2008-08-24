@@ -4,8 +4,8 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Übereinkommen vom 17. März 1992 über die grenzüberschreitenden Auswirkungen von Industrieunfällen (mit Anhängen)"
 lang: "de"
-version: "2000-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20000419/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20000419-de-pdf-a.pdf"
+version: "2008-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20080825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20080825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Mai 1999
 In Kraft getreten für die Schweiz am 19. April 2000
 
-(Stand am 22. Februar 2005)
+(Stand am 25. August 2008)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -108,12 +108,10 @@ Grenzüberschreitende Auswirkungen von Industrieunfällen
 
 c)
 
-bedeutet «Auswirkungen» jede durch einen Industrieunfall verursachte
-unmittelbare oder mittelbare, sofortige oder spätere nachteilige Folge, insbesondere
+bedeutet «Auswirkungen» jede durch einen Industrieunfall verursachte unmittelbare oder mittelbare, sofortige oder spätere nachteilige Folge, insbesondere
 i) für den Menschen, die Tier- und Pflanzenwelt;
 ii) für den Boden, das Wasser, die Luft und die Landschaft;
-iii) für die Wechselwirkung zwischen den unter den Ziffern i und ii
-genannten Faktoren
+iii) für die Wechselwirkung zwischen den unter den Ziffern i und ii genannten Faktoren
 iv) für die Sachwerte und das kulturelle Erbe einschliesslich historischer
 Denkmäler;
 
@@ -130,18 +128,15 @@ durch Überwachung, Planung oder Durchführung der Tätigkeit;
 
 f)
 
-bedeutet «Vertragspartei», soweit sich aus dem Wortlaut nichts anderes
-ergibt, eine Vertragspartei dieses Übereinkommens;
+bedeutet «Vertragspartei», soweit sich aus dem Wortlaut nichts anderes ergibt, eine Vertragspartei dieses Übereinkommens;
 
 g)
 
-bedeutet «Ursprungspartei» die Vertragspartei oder Vertragsparteien, in
-deren Hoheitsbereich sich ein Industrieunfall ereignet oder ereignen könnte;
+bedeutet «Ursprungspartei» die Vertragspartei oder Vertragsparteien, in deren Hoheitsbereich sich ein Industrieunfall ereignet oder ereignen könnte;
 
 h)
 
-bedeutet «betroffene Vertragspartei» die Vertragspartei oder Vertragsparteien, die von grenzüberschreitenden Auswirkungen eines Industrieunfalls
-betroffen ist oder sind beziehungsweise betroffen sein kann oder können;
+bedeutet «betroffene Vertragspartei» die Vertragspartei oder Vertragsparteien, die von grenzüberschreitenden Auswirkungen eines Industrieunfalls betroffen ist oder sind beziehungsweise betroffen sein kann oder können;
 
 i)
 
@@ -181,8 +176,7 @@ Schutz des ökologischen Gleichgewichts
 
 Beförderungsunfälle im Landverkehr, mit Ausnahme
 i) der Bekämpfungsmassnahmen bei solchen Unfällen;
-ii) der Beförderung an dem Standort, an dem die gefährliche Tätigkeit
-erfolgt;
+ii) der Beförderung an dem Standort, an dem die gefährliche Tätigkeit erfolgt;
 
 e)
 
@@ -224,19 +218,15 @@ ergreift die Ursprungspartei geeignete Massnahmen, um gefährliche Tätigkeiten
 innerhalb ihres Hoheitsbereichs festzustellen und dadurch zu gewährleisten, dass
 betroffene Vertragsparteien von jeder derartigen geplanten oder bereits laufenden
 Tätigkeit benachrichtigt werden.
-2. Die beteiligten Vertragsparteien nehmen auf Veranlassung einer von ihnen
-Gespräche über die Feststellung solcher gefährlicher Tätigkeiten auf, von denen
-4
+2. Die beteiligten Vertragsparteien nehmen auf Veranlassung einer von ihnen Gespräche über die Feststellung solcher gefährlicher Tätigkeiten auf, von denen grenz4
 
 Grenzüberschreitende Auswirkungen von Industrieunfällen
 
 0.814.04
 
-grenzüberschreitende Auswirkungen erwartet werden können. Einigen sich die
-beteiligten Vertragsparteien nicht darüber, ob es sich bei einer Tätigkeit um eine
-solche gefährliche Tätigkeit handelt, so kann jede von ihnen die Frage einer Untersuchungskommission nach Anhang II zur Einholung eines Gutachtens vorlegen,
-sofern sich die beteiligten Vertragsparteien nicht auf eine andere Art der Lösung der
-Frage einigen.
+überschreitende Auswirkungen erwartet werden können. Einigen sich die beteiligten
+Vertragsparteien nicht darüber, ob es sich bei einer Tätigkeit um eine solche gefährliche Tätigkeit handelt, so kann jede von ihnen die Frage einer Untersuchungskommission nach Anhang II zur Einholung eines Gutachtens vorlegen, sofern sich die
+beteiligten Vertragsparteien nicht auf eine andere Art der Lösung der Frage einigen.
 3. Die Vertragsparteien wenden in Bezug auf geplante oder bereits laufende gefährliche Tätigkeiten die in Anhang III festgelegten Verfahren an.
 4. Bedarf eine gefährliche Tätigkeit einer Umweltverträglichkeitsprüfung nach
 Massgabe des Übereinkommens über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Zusammenhang und gehört zu jener Prüfung eine Beurteilung der
@@ -269,13 +259,13 @@ Standortwahl
 
 Die Ursprungspartei bemüht sich im Rahmen ihres Rechtssystems um die Festlegung politischer Leitlinien für den Standort neuer gefährlicher Tätigkeiten oder für
 bedeutende Veränderungen bereits laufender Tätigkeiten, um das Risiko für die
-Bevölkerung und die Umwelt aller betroffenen Vertragsparteien auf ein Mindest5
+Bevölkerung und die Umwelt aller betroffenen Vertragsparteien auf ein Mindestmass zu beschränken. Die betroffenen Vertragsparteien bemühen sich im Rahmen
+5
 
 0.814.04
 
 Schutz des ökologischen Gleichgewichts
 
-mass zu beschränken. Die betroffenen Vertragsparteien bemühen sich im Rahmen
 ihrer Rechtssysteme um die Festlegung politischer Leitlinien für bedeutende Entwicklungsvorhaben in Gebieten, die von grenzüberschreitenden Auswirkungen
 durch Industrieunfälle, welche durch gefährliche Tätigkeiten entstehen, betroffen
 sein können, um das damit verbundene Risiko auf ein Mindestmass zu beschränken.
@@ -313,15 +303,14 @@ Information und Beteiligung der Öffentlichkeit
 möglicherweise von einem Industrieunfall infolge einer gefährlichen Tätigkeit
 betroffen sind, angemessen unterrichtet wird. Diese Information erfolgt auf dem
 von den Vertragsparteien als zweckmässig erachteten Weg; sie umfasst die in
-
+Anhang VIII enthaltenen Elemente und soll die in Anhang V Absatz 2 Nummern 1
+bis 4 und 9 enthaltenen Aspekte berücksichtigen.
 6
 
 Grenzüberschreitende Auswirkungen von Industrieunfällen
 
 0.814.04
 
-Anhang VIII enthaltenen Elemente und soll die in Anhang V Absatz 2 Nummern 1
-bis 4 und 9 enthaltenen Aspekte berücksichtigen.
 2. Die Ursprungspartei gibt nach Massgabe dieses Übereinkommens in allen Fällen,
 in denen es möglich und zweckmässig ist, der Öffentlichkeit in den möglicherweise
 betroffenen Gebieten Gelegenheit zu einer Beteiligung an den einschlägigen Verfahren, damit sie ihre Auffassungen und Anliegen in Bezug auf Verhütungs- und
@@ -340,11 +329,9 @@ Art. 10
 Benachrichtigungssysteme bei Industrieunfällen
 
 1. Die Vertragsparteien veranlassen auf den geeigneten Ebenen die Einrichtung und
-den Betrieb kompatibler und wirksamer Benachrichtigungssysteme bei Industrieunfällen mit dem Ziel, Benachrichtigungen über Industrieunfälle mit den zur
-Bekämpfung grenzüberschreitender Auswirkungen erforderlichen Informationen zu
+den Betrieb kompatibler und wirksamer Benachrichtigungssysteme bei Industrieunfällen mit dem Ziel, Benachrichtigungen über Industrieunfälle mit den zur Bekämpfung grenzüberschreitender Auswirkungen erforderlichen Informationen zu
 empfangen und zu übermitteln.
-2. Bei einem eingetretenen oder unmittelbar drohenden Industrieunfall, der grenzüberschreitende Auswirkungen verursacht oder verursachen kann, stellt die
-Ursprungspartei sicher, dass die betroffenen Vertragsparteien unverzüglich auf den
+2. Bei einem eingetretenen oder unmittelbar drohenden Industrieunfall, der grenzüberschreitende Auswirkungen verursacht oder verursachen kann, stellt die Ursprungspartei sicher, dass die betroffenen Vertragsparteien unverzüglich auf den
 geeigneten Ebenen mittels der Benachrichtigungssysteme bei Industrieunfällen
 benachrichtigt werden. Diese Benachrichtigung hat die dafür in Anhang IX angegebenen Elemente zu enthalten.
 3. Die beteiligten Vertragsparteien stellen sicher, dass bei einem eingetretenen oder
@@ -359,14 +346,13 @@ Bekämpfung
 drohenden Industrieunfall so schnell wie möglich und unter Anwendung der wirksamsten Mittel angemessene Bekämpfungsmassnahmen ergriffen werden, um die
 Auswirkungen zu begrenzen und auf ein Mindestmass zu beschränken.
 2. Bei einem eingetretenen oder unmittelbar drohenden Industrieunfall, der grenzüberschreitende Auswirkungen verursacht oder verursachen kann, stellen die beteiligten Vertragsparteien sicher, dass die Auswirkungen – gegebenenfalls gemeinsam – bewertet werden, damit angemessene Bekämpfungsmassnahmen ergriffen
+werden können. Die beteiligten Vertragsparteien bemühen sich, ihre Bekämpfungsmassnahmen zu koordinieren.
 7
 
 0.814.04
+Art. 12
 
 Schutz des ökologischen Gleichgewichts
-
-werden können. Die beteiligten Vertragsparteien bemühen sich, ihre Bekämpfungsmassnahmen zu koordinieren.
-Art. 12
 
 Gegenseitige Hilfeleistung
 
@@ -411,10 +397,6 @@ bekämpfen, insbesondere indem sie folgendes fördern:
 
 8
 
-Grenzüberschreitende Auswirkungen von Industrieunfällen
-
-0.814.04
-
 a)
 
 den Austausch verfügbarer Technologien auf unterschiedlicher finanzieller
@@ -424,6 +406,8 @@ b)
 
 unmittelbare wirtschaftliche Verbindungen und Zusammenarbeit;
 
+Grenzüberschreitende Auswirkungen von Industrieunfällen
+
 c)
 
 den Informations- und Erfahrungsaustausch;
@@ -431,6 +415,8 @@ den Informations- und Erfahrungsaustausch;
 d)
 
 technische Hilfeleistungen.
+
+0.814.04
 
 2. Bei der Förderung der in Absatz 1 Buchstaben a–d genannten Tätigkeiten schaffen die Vertragsparteien günstige Voraussetzungen, indem sie Verbindungen und
 Zusammenarbeit zwischen geeigneten Organisationen und Personen sowohl im
@@ -442,15 +428,13 @@ Zuständige Behörden und Kontaktstellen
 
 1. Jede Vertragspartei bestimmt oder errichtet eine oder mehrere zuständige Behörden für die Zwecke dieses Übereinkommens.
 2. Unbeschadet sonstiger Regelungen auf zweiseitiger oder mehrseitiger Ebene
-bestimmt oder errichtet jede Vertragspartei eine Kontaktstelle zum Zweck der
-Benachrichtigung bei Industrieunfällen nach Artikel 10 und eine Kontaktstelle zum
+bestimmt oder errichtet jede Vertragspartei eine Kontaktstelle zum Zweck der Benachrichtigung bei Industrieunfällen nach Artikel 10 und eine Kontaktstelle zum
 Zweck der gegenseitigen Hilfeleistung nach Artikel 12. Die Kontaktstelle soll vorzugsweise in beiden Fällen dieselbe sein.
 3. Jede Vertragspartei teilt innerhalb von drei Monaten, nachdem dieses Übereinkommen für sie in Kraft getreten ist, den anderen Vertragsparteien über das in
 Artikel 20 genannte Sekretariat mit, welche Stelle(n) sie als ihre Kontaktstelle(n)
 und als ihre zuständige(n) Behörde(n) bestimmt hat.
 4. Jede Vertragspartei teilt den anderen Vertragsparteien innerhalb eines Monats
-nach ihrem Beschluss über das Sekretariat jede Änderung ihrer nach Absatz 3
-bestimmten Stelle(n) mit.
+nach ihrem Beschluss über das Sekretariat jede Änderung ihrer nach Absatz 3 bestimmten Stelle(n) mit.
 5. Jede Vertragspartei hält ihre Kontaktstelle und die Benachrichtigungssysteme bei
 Industrieunfällen nach Artikel 10 jederzeit einsatzbereit.
 6. Jede Vertragspartei hält ihre Kontaktstelle und die für die Übermittlung und
@@ -466,16 +450,16 @@ Tagung der Konferenz der Vertragsparteien wird spätestens ein Jahr nach Inkraft
 der Vertragsparteien mindestens einmal jährlich oder auf schriftliches Ersuchen
 einer Vertragspartei statt, sofern das Ersuchen innerhalb von sechs Monaten, nachdem es vom Sekretariat an die Vertragsparteien übermittelt wurde, von mindestens
 einem Drittel der Vertragsparteien unterstützt wird.
+2. Die Konferenz der Vertragsparteien
+a)
+
+überprüft die Anwendung dieses Übereinkommens;
+
 9
 
 0.814.04
 
 Schutz des ökologischen Gleichgewichts
-
-2. Die Konferenz der Vertragsparteien
-a)
-
-überprüft die Anwendung dieses Übereinkommens;
 
 b)
 
@@ -514,19 +498,18 @@ von Technologie, um die Auswirkungen von Industrieunfällen zu verhüten, sich
 darauf vorzubereiten und sie zu bekämpfen.
 6. Die Konferenz der Vertragsparteien beschliesst Richtlinien und Kriterien zur
 Erleichterung der Feststellung gefährlicher Tätigkeiten für die Zwecke dieses Übereinkommens.
-
-10
-
-Grenzüberschreitende Auswirkungen von Industrieunfällen
-
 Art. 19
-
-0.814.04
 
 Stimmrecht
 
 1. Sofern nicht in Absatz 2 etwas anderes bestimmt ist, hat jede Vertragspartei
 dieses Übereinkommens eine Stimme.
+10
+
+Grenzüberschreitende Auswirkungen von Industrieunfällen
+
+0.814.04
+
 2. Die in Artikel 27 bezeichneten Organisationen der regionalen Wirtschaftsintegration üben in Angelegenheiten ihrer Zuständigkeit ihr Stimmrecht mit der Anzahl von
 Stimmen aus, die der Anzahl ihrer Mitgliedstaaten entspricht, welche Vertragsparteien dieses Übereinkommens sind. Diese Organisationen üben ihr Stimmrecht nicht
 aus, wenn ihre Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
@@ -579,18 +562,17 @@ Beschränkungen hinsichtlich der Weitergabe von Informationen
 1. Dieses Übereinkommen lässt die Rechte oder Pflichten der Vertragsparteien
 unberührt, nach Massgabe ihrer innerstaatlichen Gesetze, sonstigen Vorschriften,
 Verwaltungsbestimmungen oder anerkannten Rechtspraxis sowie geltender internationaler Vorschriften Informationen im Zusammenhang mit personenbezogenen
-
-11
+Daten oder wirtschaftlichen und gewerblichen Geheimnissen, einschliesslich des
+geistigen Eigentums und der nationalen Sicherheit, zu schützen.
+2. Entschliesst sich eine Vertragspartei dennoch, einer anderen Vertragspartei
+solche geschützten Informationen zu liefern, so wahrt die Vertragspartei, die diese
+Informationen erhält, die Vertraulichkeit dieser Informationen und hält die Bedin11
 
 0.814.04
 
 Schutz des ökologischen Gleichgewichts
 
-Daten oder wirtschaftlichen und gewerblichen Geheimnissen, einschliesslich des
-geistigen Eigentums und der nationalen Sicherheit, zu schützen.
-2. Entschliesst sich eine Vertragspartei dennoch, einer anderen Vertragspartei
-solche geschützten Informationen zu liefern, so wahrt die Vertragspartei, die diese
-Informationen erhält, die Vertraulichkeit dieser Informationen und hält die Bedingungen ein, unter denen sie zur Verfügung gestellt wurden; sie verwendet die Informationen nur für die Zwecke, für die sie zur Verfügung gestellt wurden.
+gungen ein, unter denen sie zur Verfügung gestellt wurden; sie verwendet die Informationen nur für die Zwecke, für die sie zur Verfügung gestellt wurden.
 Art. 23
 
 Anwendung
@@ -620,9 +602,6 @@ dieser übermittelt ihn allen Vertragsparteien. Die Konferenz der Vertragspartei
 erörtert die Änderungsvorschläge auf ihrer nächsten Jahrestagung, sofern die Vorschläge mindestens neunzig Tage vorher vom Exekutivsekretär der Wirtschaftskommission für Europa den Vertragsparteien übermittelt worden sind.
 3. Für Änderungen dieses Übereinkommens, ausser Änderungen des Anhangs I, für
 die das Verfahren in Absatz 4 beschrieben ist, gilt folgendes:
-
-12
-
 a)
 
 Änderungen werden von den auf der Tagung anwesenden Vertragsparteien
@@ -636,16 +615,19 @@ werden beim Depositar hinterlegt. Die nach diesem Artikel beschlossenen
 Änderungen treten für die Vertragsparteien, die sie angenommen haben, am
 neunzigsten Tag nach Eingang der sechzehnten Ratifikations-, Annahmeoder Genehmigungsurkunde beim Depositar in Kraft;
 
-Grenzüberschreitende Auswirkungen von Industrieunfällen
-
 c)
-
-0.814.04
 
 danach treten die Änderungen für jede andere Vertragspartei am neunzigsten
 Tag nach dem Zeitpunkt in Kraft, zu dem sie ihre Ratifikations-, Annahmeoder Genehmigungsurkunde hinterlegt hat.
 
 4. Für Änderungen des Anhangs I gilt folgendes:
+
+12
+
+Grenzüberschreitende Auswirkungen von Industrieunfällen
+
+0.814.04
+
 a)
 
 Die Vertragsparteien bemühen sich nach Kräften, eine Regelung durch Konsens zu erreichen. Sind alle Bemühungen um einen Konsens erschöpft, d. h.
@@ -679,20 +661,22 @@ Art. 27
 
 Unterzeichnung
 
-Dieses Übereinkommen liegt vom 17. bis zum 18. März 1992 in Helsinki und
-danach bis zum 18. September 1992 am Sitz der Vereinten Nationen in New York
-zur Unterzeichnung auf für die Mitgliedstaaten der Wirtschaftskommission für
-Europa, für Staaten, die nach Nummer 8 der Entschliessung 36 (IV) des Wirtschaftsund Sozialrats vom 28. März 1947 bei der Wirtschaftskommission für Europa beratenden Status haben, und für Organisationen der regionalen Wirtschaftsintegration,
-die aus souveränen Staaten, welche Mitglieder der Wirtschaftskommission für
-Europa sind, gebildet werden und denen ihre Mitgliedstaaten die Zuständigkeit für
-die von dem Übereinkommen erfassten Angelegenheiten, einschliesslich der
-Zuständigkeit, über diese Angelegenheiten Verträge zu schliessen, übertragen haben.
+Dieses Übereinkommen liegt vom 17. bis zum 18. März 1992 in Helsinki und danach bis zum 18. September 1992 am Sitz der Vereinten Nationen in New York zur
+Unterzeichnung auf für die Mitgliedstaaten der Wirtschaftskommission für Europa,
+für Staaten, die nach Nummer 8 der Entschliessung 36 (IV) des Wirtschafts- und
+Sozialrats vom 28. März 1947 bei der Wirtschaftskommission für Europa beratenden
+Status haben, und für Organisationen der regionalen Wirtschaftsintegration, die aus
+souveränen Staaten, welche Mitglieder der Wirtschaftskommission für Europa sind,
+gebildet werden und denen ihre Mitgliedstaaten die Zuständigkeit für die von dem
+Übereinkommen erfassten Angelegenheiten, einschliesslich der Zuständigkeit, über
+diese Angelegenheiten Verträge zu schliessen, übertragen haben.
 Art. 28
 
 Depositar
 
 Der Generalsekretär der Vereinten Nationen nimmt die Aufgaben des Depositars
 dieses Übereinkommens wahr.
+
 13
 
 0.814.04
@@ -709,8 +693,7 @@ regionalen Wirtschaftsintegration.
 3. Jede in Artikel 27 genannte Organisation, die Vertragspartei dieses Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist durch
 alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder mehrere
 Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so
-entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht
-berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuüben.
+entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuüben.
 4. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die in Artikel 27 genannten Organisationen der regionalen Wirtschaftsintegration
 den Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Übereinkommen
 erfassten Angelegenheiten. Diese Organisationen teilen dem Depositar auch jede
@@ -756,7 +739,7 @@ Geschehen zu Helsinki am 17. März 1992.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 12. August 2004
+Geltungsbereich am 25. August 20085
 Vertragsstaaten
 
 Ratifikation
@@ -766,6 +749,7 @@ Albanien
 Armenien
 Aserbaidschan*
 Belarus
+Belgien
 Bulgarien
 Dänemarka
 Deutschland
@@ -783,9 +767,11 @@ Litauen
 Luxemburg
 Moldau
 Monaco
+Niederlande* b
 Norwegen
 Österreich*
 Polen
+Portugal
 Rumänien
 Russland
 Schweden
@@ -801,6 +787,7 @@ Vereinigtes Königreich
 21. Februar
 16. Juni
 25. Juni
+6. April
 12. Mai
 28. März
 9. September
@@ -810,6 +797,7 @@ Vereinigtes Königreich
 1997 B
 2004 B
 2003 B
+2006
 1995
 2001
 1998
@@ -819,6 +807,7 @@ Vereinigtes Königreich
 19. April
 14. September
 23. September
+5. Juli
 19. April
 26. Juni
 19. April
@@ -828,6 +817,7 @@ Vereinigtes Königreich
 2000
 2004
 2003
+2006
 2000
 2001
 2000
@@ -845,9 +835,11 @@ Vereinigtes Königreich
 8. August
 4. Januar
 28. August
+6. November
 1. April
 4. August
 8. September
+2. November
 22. Mai
 1. Februar
 22. September
@@ -871,9 +863,11 @@ Vereinigtes Königreich
 1994
 1994 B
 2001 B
+2006
 1993
 1999
 2003
+2006
 2003 B
 1994
 1999
@@ -897,9 +891,11 @@ Vereinigtes Königreich
 19. April
 19. April
 26. November
+4. Februar
 19. April
 19. April
 7. Dezember
+31. Januar
 20. August
 19. April
 19. April
@@ -923,9 +919,11 @@ Vereinigtes Königreich
 2000
 2000
 2001
+2007
 2000
 2000
 2003
+2007
 2003
 2000
 2000
@@ -936,14 +934,41 @@ Vereinigtes Königreich
 2000
 2000
 2002
+
+5
+
+16
+
+Inkrafttreten
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+0.814.04
+
+Grenzüberschreitende Auswirkungen von Industrieunfällen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern
+
+31. August
 
 *
 
 a
+b
 
-16
+Inkrafttreten
 
-In-Kraft-Treten
+2005 B
+
+29. November
+
+2005
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -951,3 +976,12 @@ und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Färöer und Grönland.
+Für das Königreich in Europa.
+
+17
+
+0.814.04
+
+18
+
+Schutz des ökologischen Gleichgewichts
