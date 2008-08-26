@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2008-06-18"
-source: "https://www.lexfind.ch/tolv/54679/fr"
+version: "2008-08-27"
+source: "https://www.lexfind.ch/tolv/54680/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-18 juin 2008
+27 août 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -47,10 +47,6 @@ Entreprises:
 
 Communes:
 
-Béroche Energie SA
-
-Saint-Aubin-Sauges
-
 Groupe E SA
 
 Bevaix, Boudevilliers, Boveresse,
@@ -64,24 +60,24 @@ Gorgier, La Brévine, La Chaux-duMilieu, La Côte-aux-Fées, La Sagne,
 Le Cerneux-Péquignot, Le Pâquier,
 Les Bayards, Les Geneveys-surCoffrane, Les Hauts-Geneveys, Les
 Ponts-de-Martel, Les Verrières, MarinEpagnier, Montalchez, Montmollin,
-Môtiers, Rochefort, Saint-Sulpice,
-Savagnier, Thielle-Wavre, Valangin,
-Vaumarcus, Villiers
+Môtiers, Rochefort, Saint-AubinSauges, Saint-Sulpice, Savagnier,
+Thielle-Wavre, Valangin, Vaumarcus,
+Villiers
+
+La Goule St-Imier
+
+Les Brenets
 
 FO 2004 No 85
 1)
 RSN 731.270
 2)
-Teneur selon A du 8 mars 2006 (FO 2006 N° 19), A du 29 mai 2007 (FO 2007 N° 39) et A
-du 18 juin 2008 (FO 2008 N° 31)
+Teneur selon A du 29 mai 2007 (FO 2007 N° 39), A du 18 juin 2008 (FO 2008 N° 31) et A du
+27 août 2008 (FO 2008 N° 42)
 
 1
 
 731.270.1
-La Goule St-Imier
-
-Les Brenets
-
 Service Electrique
 du Val-de-Travers SA
 
