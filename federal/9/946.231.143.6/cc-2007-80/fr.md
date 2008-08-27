@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Ordonnance du 14 février 2007 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2008-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080424-fr-pdf-a.pdf"
+version: "2008-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080828-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ République islamique d’Iran
 
 946.231.143.6
 
-du 14 février 2007 (Etat le 24 avril 2008)
+du 14 février 2007 (Etat le 28 août 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -61,7 +61,7 @@ RS 946.231
 S/RES/1737 (2006), S/RES/1747 (2007) et S/RES/1803 (2008); accessibles sur le site de
 l’ONU à l’adresse: www.un.org/french/documents/scres.htm.
 3
-Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
 4
 RS 946.202.1
 
@@ -132,7 +132,7 @@ effectuées par des instituts financiers;
 
 RS 946.202
 RS 514.51
-Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
 
 Mesures à l'encontre de la République d'Iran
 
@@ -187,8 +187,8 @@ Unies.
 8
 9
 
-Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
-Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
 
 3
 
@@ -232,8 +232,11 @@ Déclaration obligatoire
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
 coup du gel des avoirs prévu à l’art. 2, al. 1, doivent les déclarer sans délai au
 SECO.
+1bis Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou des
+ressources économiques d’entreprises mentionnées à l’annexe 5 doivent les déclarer
+sans délai au SECO.13
 2 La déclaration doit mentionner le nom des bénéficiaires, l’objet et la valeur des
-avoirs et des ressources économiques gelés.
+avoirs et des ressources économiques.14
 
 Art. 6
 
@@ -241,30 +244,36 @@ Dispositions pénales
 
 1 Quiconque viole les dispositions des art. 1, 1a, 2, 3a et 3b est puni conformément à
 
-l’art. 9 LEmb.13
+l’art. 9 LEmb.15
+10
+11
+12
+13
+14
+15
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
+(RO 2008 4101).
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
+(RO 2008 4101).
+Nouvelle teneur selon le ch. I de l’O du 23 avril 2008 (RO 2008 1821).
+
+Mesures à l'encontre de la République d'Iran
+
+946.231.143.6
+
 2 Quiconque viole les dispositions de l’art. 5 est puni conformément à l’art. 10
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
 
-10
-11
-12
-13
-
-4
-
-Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
-Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
-Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
-Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
-
-Mesures à l'encontre de la République d'Iran
-
 Section 3
-
-946.231.143.6
 
 Entrée en vigueur
 
@@ -277,30 +286,30 @@ La présente ordonnance entre en vigueur le 15 février 2007.
 
 Commerce extérieur
 
-Annexe 114
+Annexe 116
 (art. 1, al. 1)
 
 Biens, y compris les technologies et les logiciels, visés par
 les interdictions prévues à l’art. 1, al. 1
 
-14
-15
-
 16
 17
+
+18
+19
 
 6
 
 1.
 
-Les biens cités à l’annexe 2, partie 1, OCB15. Sont exclus les biens portant le
+Les biens cités à l’annexe 2, partie 1, OCB17. Sont exclus les biens portant le
 numéro de liste 0A001 pour autant qu’ils soient exclusivement destinés à des
 réacteurs à eau légère.
 
 2.
 
 Les matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire (OENu)16. Est exclu l’uranium faiblement enrichi incorporé à des assemblages d’éléments combustibles destinés à des
+2004 sur l’énergie nucléaire (OENu)18. Est exclu l’uranium faiblement enrichi incorporé à des assemblages d’éléments combustibles destinés à des
 réacteurs à eau légère.
 
 3.
@@ -323,9 +332,9 @@ l’Agence internationale de l’énergie atomique.
 
 Tous les autres biens pouvant être utilisés en relation avec des systèmes de
 fusées et de véhicules aériens sans pilote visés au point 3 et qui sont cités à
-l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)17.
+l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)19.
 
-Nouvelle teneur selon le ch. II de l'O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. II de l’O du 23 avril 2008 (RO 2008 1821).
 L’annexe 2, OCB (RS 946.202.1) est accessible sur le site du SECO à l’adresse:
 www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels > Bases légales/Liste des biens).
@@ -341,18 +350,18 @@ Annexe 2
 Biens, y compris les technologies et les logiciels, visés par
 les interdictions prévues à l’art. 1, al. 2
 
-18
-
-19
 20
+
+21
+22
 
 1.
 
-Biens cités à l’annexe 2, partie 1, OCB18.
+Biens cités à l’annexe 2, partie 1, OCB20.
 
 2.
 
-Matières nucléaires citées à l’art. 1 OENu19.
+Matières nucléaires citées à l’art. 1 OENu21.
 
 3.
 
@@ -368,7 +377,7 @@ codes du régime de contrôle 101 à 199 et 201 à 299.
 
 Tous les autres biens pouvant être utilisés en relation avec des systèmes de
 fusées et de véhicules aériens sans pilote visés au point 3 et qui sont cités à
-l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 OMG20.
+l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 OMG22.
 
 L’annexe 2, OCB (RS 946.202.1) est accessible sur le site du SECO à l’adresse:
 www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
@@ -382,7 +391,7 @@ RS 514.511
 
 Commerce extérieur
 
-Annexe 321
+Annexe 323
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités visées par
@@ -471,11 +480,11 @@ designated for its role in Iran’s centrifuge
 programme. AMIG is in turn owned and
 controlled by DIO
 
-21
+23
 
 8
 
-Nouvelle teneur selon le ch. II de l'O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. II de l’O du 23 avril 2008 (RO 2008 1821).
 
 946.231.143.6
 
@@ -1040,7 +1049,7 @@ Commerce extérieur
 
 Mesures à l'encontre de la République d'Iran
 
-Annexe 422
+Annexe 424
 (art. 3b, al. 1)
 
 Personnes physiques visées par les mesures prévues à l’art. 3b
@@ -1101,18 +1110,48 @@ AEOI
 NFRPC
 PFEP
 
-22
+24
 
 Atomic Energy Organisation of Iran
 Nuclear Fuel Research and Production Centre
 Pilot Fuel Enrichment Plant
 
-Introduite par le ch. III de l'O du 23 avril 2008 (RO 2008 1821).
+Introduite par le ch. III de l’O du 23 avril 2008 (RO 2008 1821).
 
 15
 
 946.231.143.6
 
+Commerce extérieur
+
+Annexe 525
+(art. 5, al. 1bis)
+
+Entreprises soumises à la déclaration obligatoire prévue
+à l’art. 5 al. 1bis
+Nom
+
+1
+
+Information d’identification
+
+Bank Melli, Iran
+and all its branches and subsidiaries
+worldwide, including Future Bank
+(Bahrain) and Arian Bank
+(Afghanistan)
+
+2
+
+Bank Saderat, Iran
+and all its branches and subsidiaries
+worldwide, including Future Bank
+(Bahrain) and Arian Bank
+(Afghanistan)
+
+25
+
 16
 
-Commerce extérieur
+Introduite par le ch. II de l’O du 27 août 2008, en vigueur depuis le 28 août 2008
+(RO 2008 4101).
