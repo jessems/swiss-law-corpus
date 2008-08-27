@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2007-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20070919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20070919-de-pdf-a.pdf"
+version: "2008-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20080828/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20080828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Basel am 22. März 1989
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990
 In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 19. September 2007)
+(Stand am 28. August 2008)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -34,8 +34,9 @@ sowie eingedenk dessen, dass die menschliche Gesundheit und die Umwelt vor den
 mit solchen Abfällen verbundenen Gefahren am wirksamsten dadurch geschützt
 werden, dass die Erzeugung solcher Abfälle nach Menge und/oder gefährlichen
 Eigenschaften auf ein Mindestmass beschränkt wird,
-überzeugt, dass die Staaten die notwendigen Massnahmen treffen sollen, um sicherzustellen, dass die Behandlung gefährlicher Abfälle und anderer Abfälle einschliesslich ihrer grenzüberschreitenden Verbringung und ihrer Entsorgung unabhängig vom Ort der Entsorgung mit dem Schutz der menschlichen Gesundheit und
-der Umwelt vereinbar ist,
+überzeugt, dass die Staaten die notwendigen Massnahmen treffen sollen, um sicherzustellen, dass die Behandlung gefährlicher Abfälle und anderer Abfälle einschliesslich ihrer grenzüberschreitenden Verbringung und ihrer Entsorgung unabhängig vom
+Ort der Entsorgung mit dem Schutz der menschlichen Gesundheit und der Umwelt
+vereinbar ist,
 in der Erkenntnis, dass die Staaten dafür sorgen sollen, dass der Erzeuger seine
 Pflichten in Bezug auf Beförderung und Entsorgung gefährlicher Abfälle und anderer Abfälle so erfüllt, wie es – unabhängig vom Ort der Entsorgung – mit dem
 Schutz der Umwelt vereinbar ist,
@@ -44,12 +45,10 @@ dem Ausland stammenden gefährlichen Abfällen und anderen Abfällen in sein
 Hoheitsgebiet oder die Entsorgung in seinem Hoheitsgebiet zu verbieten,
 sowie in Anerkennung des wachsenden Wunsches nach einem Verbot der grenzüberschreitenden Verbringung gefährlicher Abfälle in andere Staaten, insbesondere
 Entwicklungsländer, und ihrer Entsorgung in solchen Staaten,
-überzeugt, dass gefährliche Abfälle und andere Abfälle in dem Staat entsorgt werden
-sollen, in dem sie erzeugt wurden, soweit dies mit einer umweltgerechten und wirksamen Behandlung vereinbar ist,
+
 AS 1992 1125
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 
 1
 
@@ -57,6 +56,8 @@ entsprechenden Ausgabe dieser Sammlung.
 
 Schutz des ökologischen Gleichgewichts
 
+überzeugt, dass gefährliche Abfälle und andere Abfälle in dem Staat entsorgt werden
+sollen, in dem sie erzeugt wurden, soweit dies mit einer umweltgerechten und wirksamen Behandlung vereinbar ist,
 sowie in dem Bewusstsein, dass eine grenzüberschreitende Verbringung solcher
 Abfälle aus dem Erzeugerstaat in einen anderen Staat nur erlaubt werden soll, wenn
 sie unter Bedingungen erfolgt, welche die menschliche Gesundheit und die Umwelt
@@ -90,14 +91,15 @@ zur Anwendung gelangt,
 im Bewusstsein der Notwendigkeit, umweltgerechte, abfallarme Technologien,
 Verwertungsverfahren, gute Bewirtschaftungs- und Behandlungssysteme weiterzuentwickeln und -anzuwenden, um die Erzeugung gefährlicher Abfälle und anderer
 Abfälle auf ein Mindestmass zu beschränken,
-sowie in dem Bewusstsein, dass sich die internationale Gemeinschaft in zunehmendem Masse mit der Notwendigkeit befasst, die grenzüberschreitende Verbringung
-gefährlicher Abfälle und anderer Abfälle streng zu kontrollieren, und mit der Notwendigkeit, diese Verbringung so weit wie möglich auf ein Mindestmass zu beschränken,
+
 2
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+sowie in dem Bewusstsein, dass sich die internationale Gemeinschaft in zunehmendem Masse mit der Notwendigkeit befasst, die grenzüberschreitende Verbringung
+gefährlicher Abfälle und anderer Abfälle streng zu kontrollieren, und mit der Notwendigkeit, diese Verbringung so weit wie möglich auf ein Mindestmass zu beschränken,
 besorgt über das Problem des unerlaubten grenzüberschreitenden Verkehrs mit
 gefährlichen Abfällen und anderen Abfällen,
 sowie unter Berücksichtigung der begrenzten Möglichkeiten der Entwicklungsländer, gefährliche Abfälle und andere Abfälle zu behandeln,
@@ -136,20 +138,24 @@ als «andere Abfälle».
 (3) Abfälle, die wegen ihrer Radioaktivität anderen internationalen, insbesondere
 für radioaktives Material geltenden Kontrollsystemen, einschliesslich internationaler
 Übereinkünfte unterliegen, sind vom Geltungsbereich dieses Übereinkommens ausgenommen.
-(4) Abfälle, die durch den üblichen Betrieb eines Schiffes entstehen und deren
-Einleiten durch eine andere internationale Übereinkunft geregelt ist, sind von dem
-Geltungsbereich dieses Übereinkommens ausgenommen.
 
 3
 
 0.814.05
-Art. 2
 
 Schutz des ökologischen Gleichgewichts
+
+(4) Abfälle, die durch den üblichen Betrieb eines Schiffes entstehen und deren
+Einleiten durch eine andere internationale Übereinkunft geregelt ist, sind von dem
+Geltungsbereich dieses Übereinkommens ausgenommen.
+Art. 2
 
 Begriffsbestimmung
 
 Im Sinne dieses Übereinkommens
+
+4
+
 1.
 
 bedeutet «Abfälle» Stoffe oder Gegenstände, die entsorgt werden, zur Entsorgung bestimmt sind oder aufgrund der innerstaatlichen Rechtsvorschriften entsorgt werden müssen;
@@ -204,16 +210,14 @@ Land- oder Meeresgebiet und jeden Luftraum, innerhalb dessen ein Staat
 nach dem Völkerrecht verwaltungsrechtliche Zuständigkeit in Bezug auf den
 Schutz der menschlichen Gesundheit oder der Umwelt ausübt;
 
-10. bedeutet «Ausfuhrstaat» eine Vertragspartei, von der aus eine grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer Abfälle geplant
-ist oder eingeleitet wird;
-11. bedeutet «Einfuhrstaat» eine Vertragspartei, in die eine grenzüberschreitende
-Verbringung gefährlicher Abfälle oder anderer Abfälle zum Zweck der Ent4
-
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-sorgung oder zum Zweck des Verladens vor der Entsorgung in einem nicht
+10. bedeutet «Ausfuhrstaat» eine Vertragspartei, von der aus eine grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer Abfälle geplant
+ist oder eingeleitet wird;
+11. bedeutet «Einfuhrstaat» eine Vertragspartei, in die eine grenzüberschreitende
+Verbringung gefährlicher Abfälle oder anderer Abfälle zum Zweck der Entsorgung oder zum Zweck des Verladens vor der Entsorgung in einem nicht
 der Hoheitsgewalt eines Staates unterstehenden Gebiet geplant ist oder stattfindet;
 12. bedeutet «Durchfuhrstaat» jeden Staat, der nicht Ausfuhr- oder Einfuhrstaat
 ist, durch den eine Verbringung gefährlicher Abfälle oder anderer Abfälle
@@ -241,18 +245,16 @@ Art. 3
 
 Innerstaatliche Begriffsbestimmungen von gefährlichen Abfällen
 
-(1) Jede Vertragspartei teilt binnen sechs Monaten, nachdem sie Vertragspartei
-dieses Übereinkommens geworden ist, dem Sekretariat des Übereinkommens mit,
-welche ausser den in den Anlagen I und II aufgeführten Abfälle aufgrund innerstaatlicher Rechtsvorschriften als gefährlich gelten oder bezeichnet sind, sowie die Vorschriften für die Verfahren der grenzüberschreitenden Verbringung, die auf solche
-Abfälle Anwendung finden.
-(2) Jede Vertragspartei teilt in der Folge dem Sekretariat jede bedeutende Änderung
-der nach Absatz 1 erteilten Informationen mit.
-5
+(1) Jede Vertragspartei teilt binnen sechs Monaten, nachdem sie Vertragspartei dieses Übereinkommens geworden ist, dem Sekretariat des Übereinkommens mit, welche ausser den in den Anlagen I und II aufgeführten Abfälle aufgrund innerstaatli5
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
+cher Rechtsvorschriften als gefährlich gelten oder bezeichnet sind, sowie die Vorschriften für die Verfahren der grenzüberschreitenden Verbringung, die auf solche
+Abfälle Anwendung finden.
+(2) Jede Vertragspartei teilt in der Folge dem Sekretariat jede bedeutende Änderung
+der nach Absatz 1 erteilten Informationen mit.
 (3) Das Sekretariat teilt allen Vertragsparteien die nach den Absätzen 1 und 2 bei
 ihm eingegangenen Informationen sofort mit.
 (4) Die Vertragsparteien sind dafür verantwortlich, dass die ihnen vom Sekretariat
@@ -294,29 +296,30 @@ ihrer Entsorgung sicherzustellen, die sich nach Möglichkeit im Inland befinden 
 
 c)
 
-sicherzustellen, dass die an der Behandlung gefährlicher Abfälle oder anderer Abfälle im Inland beteiligten Personen die notwendigen Vorkehrungen treffen, damit eine infolge dieser Behandlung entstehende Verschmutzung durch gefährliche Abfälle und andere Abfälle verhindert wird; sollte
-es zu einer solchen Verschmutzung kommen, so sind deren Folgen für die
-menschliche Gesundheit und die Umwelt auf ein Mindestmass zu beschränken;
+sicherzustellen, dass die an der Behandlung gefährlicher Abfälle oder anderer Abfälle im Inland beteiligten Personen die notwendigen Vorkehrungen treffen, damit eine infolge dieser Behandlung entstehende Verschmutzung durch gefährliche Abfälle und andere Abfälle verhindert wird;
+sollte es zu einer solchen Verschmutzung kommen, so sind deren Folgen
+für die menschliche Gesundheit und die Umwelt auf ein Mindestmass zu
+beschränken;
 
 d)
 
 sicherzustellen, dass die grenzüberschreitende Verbringung gefährlicher Abfälle und anderer Abfälle auf ein Mindestmass beschränkt wird, das mit der
 umweltgerechten und wirksamen Behandlung solcher Abfälle vereinbar ist,
-und die so durchgeführt wird, dass die menschliche Gesundheit und die Umwelt vor den nachteiligen Auswirkungen, die dadurch entstehen können, geschützt sind;
-
-e)
-
-die Ausfuhr gefährlicher Abfälle oder anderer Abfälle in einen Staat oder
-eine Gruppe von Staaten, die einer Organisation der wirtschaftlichen und/
-oder politischen Integration angehören und die Vertragsparteien sind, insbesondere Entwicklungsländer, die durch ihre Rechtsvorschriften alle Einfuh-
+und die so durchgeführt wird, dass die menschliche Gesundheit und die Um-
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-ren verboten haben, nicht zu erlauben oder wenn sie Grund zu der Annahme
+welt vor den nachteiligen Auswirkungen, die dadurch entstehen können, geschützt sind;
+e)
+
+die Ausfuhr gefährlicher Abfälle oder anderer Abfälle in einen Staat oder
+eine Gruppe von Staaten, die einer Organisation der wirtschaftlichen und/
+oder politischen Integration angehören und die Vertragsparteien sind, insbesondere Entwicklungsländer, die durch ihre Rechtsvorschriften alle Einfuhren verboten haben, nicht zu erlauben oder wenn sie Grund zu der Annahme
 hat, dass die Abfälle im Sinne der von den Vertragsparteien auf ihrer ersten
 Tagung zu beschliessenden Kriterien nicht umweltgerecht behandelt werden;
+
 f)
 
 zu verlangen, dass den betroffenen Staaten Informationen über eine geplante
@@ -353,16 +356,16 @@ b)
 
 verlangen, dass gefährliche Abfälle und andere Abfälle, die Gegenstand einer grenzüberschreitenden Verbringung sein sollen, in Übereinstimmung mit
 allgemein angenommenen und anerkannten internationalen Regeln und
-Normen im Bereich der Verpackung, der Kennzeichnung und der Beförderung verpackt, gekennzeichnet und befördert werden und dass einschlägigen
-international anerkannten Gepflogenheiten gebührend Rechnung getragen
-wird;
-
 7
 
 0.814.05
-c)
 
 Schutz des ökologischen Gleichgewichts
+
+Normen im Bereich der Verpackung, der Kennzeichnung und der Beförderung verpackt, gekennzeichnet und befördert werden und dass einschlägigen
+international anerkannten Gepflogenheiten gebührend Rechnung getragen
+wird;
+c)
 
 verlangen, dass den gefährlichen Abfällen und anderen Abfällen vom Ausgangspunkt der grenzüberschreitenden Verbringung bis zum Ort der Entsorgung ein Begleitschein beigefügt ist.
 
@@ -401,18 +404,18 @@ Hoheitsbefugnisse, welche die Staaten nach dem Völkerrecht in ihrer ausschliess
 des Überflugs durch Luftfahrzeuge aller Staaten.
 (13) Die Vertragsparteien verpflichten sich, die Möglichkeiten für eine Verringerung der Menge und/oder des Verschmutzungspotentials gefährlicher Abfälle und
 anderer Abfälle, die in andere Länder und insbesondere in Entwicklungsländer ausgeführt werden, regelmässig zu überprüfen.
-Art. 5
-
-Bestimmung der zuständigen Behörden und der Anlaufstelle
-
-Um die Durchführung dieses Übereinkommens zu erleichtern, werden die Vertragsparteien
 
 8
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
+Art. 5
+
 0.814.05
 
+Bestimmung der zuständigen Behörden und der Anlaufstelle
+
+Um die Durchführung dieses Übereinkommens zu erleichtern, werden die Vertragsparteien
 (1) eine oder mehrere zuständige Behörden und eine Anlaufstelle bestimmen
 oder einrichten. Im Fall eines Durchfuhrstaats wird eine zuständige Behörde
 zur Entgegennahme der Notifikation bestimmt;
@@ -448,14 +451,14 @@ binnen 60 Tagen eine schriftliche Antwort zukommen lassen, in der er seine Zusti
 Verbringung verweigert oder zusätzliche Informationen verlangt. Der Ausfuhrstaat
 erlaubt erst dann, mit der grenzüberschreitenden Verbringung zu beginnen, wenn er
 die schriftliche Zustimmung des Durchfuhrstaats erhalten hat. Beschliesst eine Vertragspartei jedoch zu irgendeinem Zeitpunkt, im allgemeinen oder unter bestimmten
-Voraussetzungen keine vorherige schriftliche Zustimmung zu der grenzüberschreitenden Verbringung gefährlicher Abfälle oder anderer Abfälle in der Durchfuhr zu
-verlangen, oder ändert sie ihre Vorschriften in dieser Hinsicht, so teilt sie nach Artikel 13 den übrigen Vertragsparteien ihren Beschluss sofort mit. Geht in diesem
 9
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
+Voraussetzungen keine vorherige schriftliche Zustimmung zu der grenzüberschreitenden Verbringung gefährlicher Abfälle oder anderer Abfälle in der Durchfuhr zu
+verlangen, oder ändert sie ihre Vorschriften in dieser Hinsicht, so teilt sie nach Artikel 13 den übrigen Vertragsparteien ihren Beschluss sofort mit. Geht in diesem
 letzteren Fall binnen 60 Tagen nach Eingang der Notifikation des Durchfuhrstaats
 keine Antwort bei dem Ausfuhrstaat ein, so kann dieser die Ausfuhr durch den
 Durchfuhrstaat erlauben.
@@ -464,9 +467,7 @@ von allen Beteiligten rechtlich als gefährliche Abfälle bezeichnet oder betrac
 sondern nur
 a)
 
-vom Ausfuhrstaat, so finden die Vorschriften des Absatzes 9, die für den
-Importeur oder Entsorger und den Einfuhrstaat gelten, sinngemäss auf den
-Exporteur beziehungsweise den Ausfuhrstaat Anwendung;
+vom Ausfuhrstaat, so finden die Vorschriften des Absatzes 9, die für den Importeur oder Entsorger und den Einfuhrstaat gelten, sinngemäss auf den Exporteur beziehungsweise den Ausfuhrstaat Anwendung;
 
 b)
 
@@ -493,15 +494,14 @@ den Exporteur als auch die zuständige Behörde des Ausfuhrstaats von der Übern
 Abschluss der Entsorgung entsprechend den in der Notifikation angegebenen Einzelheiten informiert. Geht eine derartige Information im Ausfuhrstaat nicht ein, so teilt
 die zuständige Behörde des Ausfuhrstaats oder der Exporteur dem Einfuhrstaat dies
 mit.
-(10) Die aufgrund dieses Artikels erforderliche Notifikation und Antwort werden
-der zuständigen Behörde der betroffenen Vertragsparteien oder im Fall von Nichtvertragsparteien der entsprechenden staatlichen Behörde übermittelt.
-
 10
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+(10) Die aufgrund dieses Artikels erforderliche Notifikation und Antwort werden
+der zuständigen Behörde der betroffenen Vertragsparteien oder im Fall von Nichtvertragsparteien der entsprechenden staatlichen Behörde übermittelt.
 (11) Jede grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer
 Abfälle muss je nach den Vorschriften des Einfuhr- oder Durchfuhrstaats, der Vertragspartei ist, durch eine Versicherung, Bürgschaft oder Garantieleistung abgesichert sein.
 Art. 7
@@ -549,16 +549,15 @@ e)
 die zu einer vorsätzlichen Beseitigung (z. B. Einbringen [dumping]) gefährlicher Abfälle oder anderer Abfälle entgegen diesem Übereinkommen und
 allgemeinen Grundsätzen des Völkerrechts führt.
 
-(2) Gilt eine grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer
-Abfälle infolge des Verhaltens des Exporteurs oder des Erzeugers als unerlaubter
-Verkehr, so sorgt der Ausfuhrstaat dafür, dass die betreffenden Abfälle
-
 11
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
+(2) Gilt eine grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer
+Abfälle infolge des Verhaltens des Exporteurs oder des Erzeugers als unerlaubter
+Verkehr, so sorgt der Ausfuhrstaat dafür, dass die betreffenden Abfälle
 a)
 
 vom Exporteur oder vom Erzeuger oder, falls notwendig, von ihm selbst in
@@ -605,18 +604,16 @@ b)
 
 bei der Überwachung der Auswirkungen der Behandlung gefährlicher Abfälle auf die menschliche Gesundheit und die Umwelt zusammenarbeiten;
 
-c)
-
-vorbehaltlich ihrer innerstaatlichen Gesetze, sonstigen Vorschriften und
-Leitvorstellungen bei der Entwicklung und Durchführung neuer umweltgerechter, abfallarmer Technologien und der Verbesserung bestehender
-Technologien zusammenarbeiten, um so weit wie möglich die Erzeugung
-
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-gefährlicher Abfälle und anderer Abfälle zu vermeiden und wirksamere und
+c)
+
+vorbehaltlich ihrer innerstaatlichen Gesetze, sonstigen Vorschriften und
+Leitvorstellungen bei der Entwicklung und Durchführung neuer umweltgerechter, abfallarmer Technologien und der Verbesserung bestehender Technologien zusammenarbeiten, um so weit wie möglich die Erzeugung gefährlicher Abfälle und anderer Abfälle zu vermeiden und wirksamere und
 leistungsfähigere Methoden zu verwirklichen, die ihre umweltgerechte Behandlung gewährleisten, einschliesslich der Untersuchung der wirtschaftlichen, sozialen und umweltbezogenen Auswirkungen, die durch die Einführung solcher neuen oder verbesserten Technologien entstehen;
+
 d)
 
 vorbehaltlich ihrer innerstaatlichen Gesetze, sonstigen Vorschriften und
@@ -627,7 +624,7 @@ insbesondere wenn diese fachlicher Unterstützung auf diesem Gebiet bedürfen un
 
 e)
 
-bei der Entwicklung geeigneter technischer Richtlinien und/oder Handhabungscodes zusammenarbeiten.
+bei der Entwicklung geeigneter technischer Richtlinien und/oder Hand-habungscodes zusammenarbeiten.
 
 (3) Die Vertragsparteien wenden geeignete Mittel zur Zusammenarbeit an, um den
 Entwicklungsländern bei der Durchführung des Artikels 4 Absatz 2 Buchstaben a, b,
@@ -644,23 +641,23 @@ Zweiseitige, mehrseitige und regionale Übereinkünfte
 mehrseitige und regionale Übereinkünfte oder andere Vereinbarungen über die
 grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer Abfälle mit
 Vertragsparteien oder Nichtvertragsparteien schliessen, sofern diese Übereinkünfte
-oder anderen Vereinbarungen nicht von der in diesem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher Abfälle und anderer Abfälle
-abweichen. Diese Übereinkünfte oder anderen Vereinbarungen müssen Bestimmungen enthalten, die nicht weniger umweltgerecht sind als die in dem Übereinkommen
+oder anderen Vereinbarungen nicht von der in diesem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher Abfälle und anderer Abfälle abweichen. Diese Übereinkünfte oder anderen Vereinbarungen müssen Bestimmungen
+enthalten, die nicht weniger umweltgerecht sind als die in dem Übereinkommen
 vorgesehenen; dabei sind die Interessen der Entwicklungsländer besonders zu berücksichtigen.
 (2) Die Vertragsparteien notifizieren dem Sekretariat alle in Absatz 1 genannten
 zweiseitigen, mehrseitigen oder regionalen Übereinkünfte oder anderen Vereinbarungen sowie alle Übereinkünfte und anderen Vereinbarungen, die sie, bevor
 dieses Übereinkommen für sie in Kraft trat, zum Zweck der Kontrolle der ausschliesslich zwischen den Vertragsparteien der Übereinkünfte erfolgenden grenzüberschreitenden Verbringung gefährlicher Abfälle und anderer Abfälle geschlossen
 haben. Das Übereinkommen berührt nicht die aufgrund solcher Übereinkünfte
-erfolgende grenzüberschreitende Verbringung, sofern die Übereinkünfte mit der in
-dem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher
-Abfälle und anderer Abfälle vereinbar sind.
-
 13
 
 0.814.05
-Art. 12
 
 Schutz des ökologischen Gleichgewichts
+
+erfolgende grenzüberschreitende Verbringung, sofern die Übereinkünfte mit der in
+dem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher
+Abfälle und anderer Abfälle vereinbar sind.
+Art. 12
 
 Konsultationen über Haftungsfragen
 
@@ -720,14 +717,16 @@ Informationen über die grenzüberschreitende Verbringung gefährlicher Abfälle
 i) die Menge der ausgeführten gefährlichen Abfälle und anderen Abfälle,
 ihre Gruppe, ihre Eigenschaften, ihren Bestimmungsort, einen etwaigen
 Durchfuhrstaat und die Entsorgungsmethode entsprechend den Angaben in der Antwort auf die Notifikation;
-ii) die Menge der eingeführten gefährlichen Abfälle und anderen Abfälle,
-ihre Gruppe, Eigenschaften, Herkunft und Entsorgungsmethoden;
-iii) Entsorgungen, die nicht planmässig verliefen;
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+ii)
+
+die Menge der eingeführten gefährlichen Abfälle und anderen Abfälle,
+ihre Gruppe, Eigenschaften, Herkunft und Entsorgungsmethoden;
+iii) Entsorgungen, die nicht planmässig verliefen;
 iv) Bemühungen zur Verringerung der Menge der gefährlichen Abfälle
 oder anderen Abfälle, die grenzüberschreitend verbracht werden sollen;
 c)
@@ -781,7 +780,6 @@ beschliessen die Schaffung angemessener Mechanismen zur freiwilligen Finanzierun
 Übergangslösung in Notfällen helfen kann, die durch die grenzüberschreitende
 Verbringung gefährlicher Abfälle und anderer Abfälle oder die Entsorgung dieser
 Abfälle entstehenden Schäden auf ein Mindestmass zu beschränken.
-
 15
 
 0.814.05
@@ -903,8 +901,7 @@ Schutz des ökologischen Gleichgewichts
 
 –
 
-umweltgerechte Technologien in Bezug auf gefährliche Abfälle und
-andere Abfälle wie etwa abfallarme und abfallfreie Technologien;
+umweltgerechte Technologien in Bezug auf gefährliche Abfälle und andere Abfälle wie etwa abfallarme und abfallfreie Technologien;
 Bewertung der Entsorgungsmöglichkeiten und Deponien;
 Überwachung gefährlicher Abfälle und anderer Abfälle und
 Gegenmassnahmen in Notfällen;
@@ -1041,7 +1038,7 @@ Beilegung von Streitigkeiten
 Einhaltung dieses Übereinkommens oder eines dazugehörigen Protokolls bemühen
 sich diese Vertragsparteien, die Streitigkeit durch Verhandlung oder andere friedliche Mittel eigener Wahl beizulegen.
 (2) Können die betroffenen Vertragsparteien ihre Streitigkeit nicht durch die in
-Absatz 1 bezeichneten Mittel beilegen, so wird die Streitigkeit, falls die Streitparteien dies vereinbaren, dem Internationalen Gerichtshof oder einem Schiedsverfahren
+Absatz 1 bezeichneten Mittel beilegen, so wird die Streitigkeit, falls die Streitparteien dies vereinbaren, dem Internationalen Gerichtshof oder einem Schiedsverfah-
 
 20
 
@@ -1049,9 +1046,10 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-unter den in Anlage VI über das Schiedsverfahren festgelegten Bedingungen unterbreitet. Können sich die Vertragsparteien nicht darüber einigen, die Streitigkeit dem
-Internationalen Gerichtshof vorzulegen oder einem Schiedsverfahren zu unterwerfen, so sind sie dadurch nicht der Verantwortung enthoben, sich weiterhin um eine
-Lösung durch die in Absatz 1 bezeichneten Mittel zu bemühen.
+ren unter den in Anlage VI über das Schiedsverfahren festgelegten Bedingungen
+unterbreitet. Können sich die Vertragsparteien nicht darüber einigen, die Streitigkeit
+dem Internationalen Gerichtshof vorzulegen oder einem Schiedsverfahren zu unterwerfen, so sind sie dadurch nicht der Verantwortung enthoben, sich weiterhin um
+eine Lösung durch die in Absatz 1 bezeichneten Mittel zu bemühen.
 (3) Bei der Ratifikation, der Annahme, der Genehmigung, der förmlichen Bestätigung oder beim Beitritt zu diesem Übereinkommen oder jederzeit danach können
 ein Staat oder eine Organisation der wirtschaftlichen und/oder politischen Integration erklären, dass sie ipso facto und ohne besondere Übereinkunft gegenüber jeder
 Vertragspartei, welche dieselbe Verpflichtung übernimmt, folgendes als obligatorisch anerkennen:
@@ -1381,23 +1379,20 @@ H5.1
 
 Explosivstoffe
 Ein explosiver Stoff oder Abfall ist ein fester oder flüssiger
-Stoff oder Abfall (oder ein Gemisch aus Stoffen oder
-Abfällen), der selbständig durch chemische Reaktion Gas mit
-einer Temperatur, einem Druck und einer Geschwindigkeit
-erzeugen kann, dass Schäden in der Umgebung entstehen.
+Stoff oder Abfall (oder ein Gemisch aus Stoffen oder Abfällen), der selbständig durch chemische Reaktion Gas mit einer
+Temperatur, einem Druck und einer Geschwindigkeit erzeugen
+kann, dass Schäden in der Umgebung entstehen.
 Entzündbare Flüssigkeiten
-Entzündbare Flüssigkeiten sind Flüssigkeiten oder Flüssigkeitsgemische oder Flüssigkeiten, die Feststoffe in Lösung
-oder Suspension enthalten (z. B. Farben, Firnisse, Lacke usw.,
+Entzündbare Flüssigkeiten sind Flüssigkeiten oder Flüssigkeitsgemische oder Flüssigkeiten, die Feststoffe in Lösung oder
+Suspension enthalten (z. B. Farben, Firnisse, Lacke usw.,
 jedoch keine Stoffe oder Abfälle, die aufgrund ihrer Gefahreneigenschaften unter eine andere Gruppe fallen) und bei einer
-Temperatur von nicht mehr als 60,5 °C, Versuch im
-geschlossenen Tiegel, oder bei nicht mehr als 65,6 °C, Versuch
+Temperatur von nicht mehr als 60,5 °C, Versuch im geschlossenen Tiegel, oder bei nicht mehr als 65,6 °C, Versuch
 im offenen Tiegel, entzündbare Dämpfe entwickeln. (Da die
 Ergebnisse der Versuche im offenen und im geschlossenen
 Tiegel nicht streng vergleichbar sind und sogar bei gleichem
 Versuch die einzelnen Ergebnisse oft unterschiedlich sind,
-würden von den vorstehenden Werten abweichende
-Vorschriften, die diese Unterschiede berücksichtigen, dem
-Geist dieser Begriffsbestimmung entsprechen.)
+würden von den vorstehenden Werten abweichende Vorschriften, die diese Unterschiede berücksichtigen, dem Geist dieser
+Begriffsbestimmung entsprechen.)
 Entzündbare Feststoffe
 Feststoffe oder Feststoffabfälle, die nicht als Explosivstoffe
 eingeteilt und unter Beförderungsbedingungen leicht brennbar
@@ -1411,10 +1406,9 @@ Gase entwickeln
 Stoffe oder Abfälle, die sich durch Reaktion mit Wasser selbst
 entzünden oder gefährliche Mengen entzündbarer Gase freisetzen können.
 Oxidierende Stoffe
-Stoffe oder Abfälle, die zwar selbst nicht zwangsläufig
-entzündbar sind, die jedoch im Allgemeinen durch Freisetzen
-von Sauerstoff das Entzünden anderer Stoffe auslösen oder
-dazu beitragen können.
+Stoffe oder Abfälle, die zwar selbst nicht zwangsläufig entzündbar sind, die jedoch im Allgemeinen durch Freisetzen von
+Sauerstoff das Entzünden anderer Stoffe auslösen oder dazu
+beitragen können.
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
@@ -1457,10 +1451,9 @@ H13
 *
 
 Organische Peroxide
-Organische Stoffe oder Abfälle, welche die bivalente
-O-O-Struktur enthalten, sind wärmeinstabile Stoffe, bei denen
-eine exotherme Zersetzung unter Selbstbeschleunigung
-eintreten kann.
+Organische Stoffe oder Abfälle, welche die bivalente O-OStruktur enthalten, sind wärmeinstabile Stoffe, bei denen eine
+exotherme Zersetzung unter Selbstbeschleunigung eintreten
+kann.
 Giftige Stoffe (mit akuter Wirkung)
 Stoffe oder Abfälle, die durch Einnahme, Einatmen oder
 Durchdringen der Haut beim Menschen den Tod oder schwere
@@ -1471,24 +1464,19 @@ Stoffe oder Abfälle, die lebensfähige Mikroorganismen oder
 deren Toxine enthalten, die erwiesenermassen oder vermutlich
 bei Tieren oder Menschen Erkrankungen hervorrufen.
 Ätzende Stoffe
-Stoffe oder Abfälle, die bei Berührung durch chemische
-Reaktion schwere Schäden an lebendem Gewebe hervorrufen
-oder im Leckfall andere beförderte Güter oder das
-Beförderungsmittel selbst erheblich beschädigen oder sogar
-zerstören können; sie können auch andere Gefahren
-verursachen.
+Stoffe oder Abfälle, die bei Berührung durch chemische Reaktion schwere Schäden an lebendem Gewebe hervorrufen oder
+im Leckfall andere beförderte Güter oder das Beförderungsmittel selbst erheblich beschädigen oder sogar zerstören
+können; sie können auch andere Gefahren verursachen.
 Freisetzen toxischer Gase bei Kontakt mit Luft oder Wasser
 Stoffe oder Abfälle, die durch Reaktion mit Luft oder Wasser
 toxische Gase in gefährlichen Mengen freisetzen können.
 Toxische Stoffe (mit verzögerter oder chronischer Wirkung)
 Stoffe oder Abfälle, die durch Einatmen, Einnahme oder
-Durchdringen der Haut eine verzögerte oder chronische
-Wirkung, einschliesslich Karzinogenität, zur Folge haben
-können.
+Durchdringen der Haut eine verzögerte oder chronische Wirkung, einschliesslich Karzinogenität, zur Folge haben können.
 Ökotoxische Stoffe
-Stoffe oder Abfälle, die nach Freisetzen durch Bioakkumulation und/oder toxische Wirkung auf Lebenssysteme
-sofort oder später nachteilige Auswirkungen auf die Umwelt
-haben oder haben können.
+Stoffe oder Abfälle, die nach Freisetzen durch Bioakkumulation und/oder toxische Wirkung auf Lebenssysteme sofort oder
+später nachteilige Auswirkungen auf die Umwelt haben oder
+haben können.
 Stoffe, die auf irgendeine Weise nach der Entsorgung andere
 Substanzen erzeugen können, wie etwa Sickerstoffe, die eine
 der vorstehend aufgeführten Eigenschaften besitzen.
@@ -1923,6 +1911,7 @@ Jarosit, Hämatit usw.
 3
 
 Eingefügt durch den Beschluss VI/35, in Kraft getreten am 20. Nov. 2003 (AS 2007 197).
+Bereinigt gemäss Berichtigung, in Kraft seit 28. Aug. 2008 (AS 2009 5063).
 
 39
 
@@ -1988,9 +1977,8 @@ verunreinigt sind, dass sie eine der in Anlage III festgelegten Eigenschaften au
 A1190
 
 Altmetallkabel, die mit Kunststoffen ummantelt oder isoliert sind, welche
-Kohlenteer, PCB5, Blei, Cadmium, andere organische Halogenverbindungen oder in Anlage I genannte Bestandteile in solchen Mengen
-enthalten oder damit in einem solchen Ausmass verunreinigt sind, dass sie
-in Anlage III festgelegte Eigenschaften aufweisen
+Kohlenteer, PCB5, Blei, Cadmium, andere organische Halogenverbindungen oder in Anlage I genannte Bestandteile in solchen Mengen enthalten
+oder damit in einem solchen Ausmass verunreinigt sind, dass sie in Anlage III festgelegte Eigenschaften aufweisen
 
 4
 5
@@ -2102,8 +2090,8 @@ Schutz des ökologischen Gleichgewichts
 A3100
 
 Schnitzel und sonstige Abfälle von Leder oder Lederverbunde, die zur
-Herstellung von Lederartikeln nicht geeignet sind und Chrom(VI)Verbindungen oder Biozide enthalten [siehe den diesbezüglichen Eintrag
-in Liste B (B3090)]
+Herstellung von Lederartikeln nicht geeignet sind und Chrom(VI)-Verbindungen oder Biozide enthalten [siehe den diesbezüglichen Eintrag in
+Liste B (B3090)]
 
 A3110
 
@@ -2241,7 +2229,7 @@ A4110
 Abfälle, die folgende Stoffe enthalten, aus solchen bestehen oder damit
 verunreinigt sind:
 – alle Isomere von polychlorierten Dibenzofuranen
-– alle Isomere von polychlorierten Dibenzodioxinen
+– alle Isomere von polychlorierten Dibenzo-p-dioxinen
 
 A4120
 
@@ -2276,9 +2264,8 @@ verunreinigt sind
 
 A4150
 
-Chemikalienabfälle, die bei Forschungs-, Entwicklungs- oder Lehrtätigkeiten anfallen und nicht identifiziert sind und/oder neu sind und
-deren Auswirkungen auf die menschliche Gesundheit und/oder Umwelt
-unbekannt sind
+Chemikalienabfälle, die bei Forschungs-, Entwicklungs- oder Lehrtätigkeiten anfallen und nicht identifiziert sind und/oder neu sind und deren
+Auswirkungen auf die menschliche Gesundheit und/oder Umwelt unbekannt sind
 
 A4160
 
@@ -2350,6 +2337,7 @@ Refraktärmetallhaltige Rückstände (hochschmelzende Metalle)
 11
 
 Eingefügt durch den Beschluss VII/19, in Kraft getreten am 8. Okt. 2005 (AS 2007 197).
+Bereinigt gemäss Berichtigung, in Kraft seit 28. Aug. 2008 (AS 2009 5063).
 
 45
 
@@ -2388,9 +2376,8 @@ Anlage III festgelegten Eigenschaften aufweisen
 
 B1080
 
-Zinkaschen und -rückstände einschliesslich Rückstände von Zinklegierungen in disperser Form, sofern sie nicht die Gefahreneigenschaft
-H4.3 aufweisen und sofern sie nicht in Anlage I genannte Bestandteile in
-solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen13
+Zinkaschen und -rückstände einschliesslich Rückstände von Zinklegierungen in disperser Form, sofern sie nicht in Anlage I genannte Bestandteile in solchen Konzentrationen enthalten, dass sie eine der in Anlage III
+festgelegten Eigenschaften aufweisen13
 
 B1090
 
@@ -2424,7 +2411,7 @@ Es wird darauf hingewiesen, dass selbst im Falle niedriger anfänglicher Verunre
 mit in Anlage I genannten Stoffen spätere Prozesse einschliesslich der Verwertung
 solcher Abfälle dazu führen können, dass einzelne Fraktionen signifikant erhöhte
 Konzentrationen solcher Stoffe enthalten.
-Der Status der Zinkasche wird zurzeit überprüft; die Konferenz der Vereinten Nationen
+Der Status der Zinkasche wird zur Zeit überprüft; die Konferenz der Vereinten Nationen
 für Handel und Entwicklung (UNCTAD) empfiehlt, Zinkaschen nicht als gefährlich
 einzustufen.
 
@@ -2446,8 +2433,8 @@ Elektrische und elektronische Geräte:
 Akkumulatoren oder andere in Liste A enthaltene Batterien, Quecksilberschalter, Glas aus Kathodenstrahlröhren, sonstiges beschichtetes
 Glas oder PCB-haltige Kondensatoren enthalten oder die nicht durch in
 Anlage I genannte Bestandteile (z. B. Cadmium, Quecksilber, Blei,
-PCB) verunreinigt sind oder von solchen Bestandteilen oder Verunreinigungen soweit befreit wurden, dass sie keine der in Anlage III
-festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in Liste A (A1180)]
+PCB) verunreinigt sind oder von solchen Bestandteilen oder Verunreinigungen soweit befreit wurden, dass sie keine der in Anlage III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in
+Liste A (A1180)]
 – zur unmittelbaren Wiederverwendung15, jedoch nicht zur Verwertung
 oder Beseitigung16 bestimmte elektrische und elektronische Geräte
 (einschliesslich Leiterplatten)
@@ -2607,22 +2594,22 @@ andere Weise zerteilt
 – feste Siliciumdioxidabfälle mit Ausnahme solcher, die in Giessereien
 verwendet werden
 
-B2020
-
-Glasabfälle in nichtdisperser Form:
-– Bruchglas und andere Abfälle und Scherben, ausgenommen Glas von
-
 48
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+B2020
+
+Glasabfälle in nichtdisperser Form:
+– Bruchglas und andere Abfälle und Scherben, ausgenommen Glas von
 Kathodenstrahlröhren und anderen beschichteten Gläsern
+
 B2030
 
 Keramikabfälle in nichtdisperser Form:
-– Abfälle und Scherben von Cermets (MetallkeramikVerbundwerkstoffe)
+– Abfälle und Scherben von Cermets (Metallkeramik-Verbundwerkstoffe)
 – unter keiner anderen Position aufgeführte oder enthaltene Keramikfasern
 
 B2040
@@ -2682,22 +2669,18 @@ Nicht korrosive oder sonst wie gefährliche Säure- oder Laugenabfälle mit
 einem pH >2 und <11,5 [siehe den diesbezüglichen Eintrag in Liste A
 (A4090)]
 
+49
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 B2130
 
 Bituminöses teerfreies17 Material (Asphaltabfälle) aus Strassenbau und –
 instandhaltung [siehe den diesbezüglichen Eintrag in Liste A (A3200)]
 
-17
-
-Die Konzentration von Benzo[a]pyren sollte nicht 50 mg/kg oder höher sein.
-
-49
-
-0.814.05
-
 B3
-
-Schutz des ökologischen Gleichgewichts
 
 Abfälle aus vorwiegend organischen Bestandteilen, die Metalle oder
 anorganische Stoffe enthalten können
@@ -2739,15 +2722,14 @@ folgende Stoffe:
 – Folgende fluorierte Polymerabfälle19:
 – Perfluorethylen/-propylen (FEP)
 – Perfluoralkoxyalkan
-– Tetrafluorethylen/Perfluorvinylether (PFA)
-– Tetrafluorethylen/Perfluormetylvinylether (MFA)
-– Polyvinylfluorid (PVF)
 
+17
 18
 19
 
 50
 
+Die Konzentration von Benzo[a]pyren sollte nicht 50 mg/kg oder höher sein.
 Solche Kunststoffabfälle werden als vollständig polymerisiert betrachtet.
 – Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag.
 – Die Abfälle dürfen nicht vermischt sein.
@@ -2757,6 +2739,9 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+– Tetrafluorethylen/Perfluorvinylether (PFA)
+– Tetrafluorethylen/Perfluormetylvinylether (MFA)
+– Polyvinylfluorid (PVF)
 – Polyvinylidenfluorid (PVDF)
 B3020
 
@@ -2799,8 +2784,6 @@ Hanf (Cannabis sativa L.)
 – Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
 Jute und anderen Basttextilfasern (ausschliesslich Flachs, Hanf und
 Ramie)
-– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
-Sisal und anderen Agavetextilfasern
 
 51
 
@@ -2808,6 +2791,8 @@ Sisal und anderen Agavetextilfasern
 
 Schutz des ökologischen Gleichgewichts
 
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
+Sisal und anderen Agavetextilfasern
 – Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Kokos
 – Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Abaca (Manilahanf oder Musa textilis Nee)
 – Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Ramie und anderen Pflanzentextilfasern, die anderweitig weder genannt noch inbegriffen sind
@@ -2853,10 +2838,6 @@ zubereitet, jedoch nicht zugeschnitten, mit Säure behandelt oder
 entgelatiniert
 – Fischabfälle
 – Kakaoschalen, Kakaohäutchen und anderer Kakaoabfall
-– Andere Abfälle aus der Agro- und Nahrungsmittelindustrie,
-ausgenommen Nebenerzeugnisse, die den für menschliche und tierische
-Ernährung geltenden nationalen bzw. internationalen Auflagen und
-Normen genügen
 
 52
 
@@ -2864,6 +2845,10 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
+– Andere Abfälle aus der Agro- und Nahrungsmittelindustrie,
+ausgenommen Nebenerzeugnisse, die den für menschliche und tierische
+Ernährung geltenden nationalen bzw. internationalen Auflagen und
+Normen genügen
 B3065
 
 Altspeisefette und –öle tierischen oder pflanzlichen Ursprungs
@@ -2933,19 +2918,26 @@ Latex, Weichmachern, Leimen/Klebstoffen, soweit sie nicht in Liste A
 aufgeführt sind und keine Lösungsmittel und andere Verunreinigungen in
 solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten
 Eigenschaften aufweisen, beispielsweise wasserlösliche Produkte oder
-Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Celluloseethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste
-A (A3050)]
-
-B4030
-
-Gebrauchte Einwegphotoapparate mit nicht in Liste A enthaltenen
-Batterien
+Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Cellulo
 
 53
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
+
+seethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste
+A (A3050)]
+B4030
+
+54
+
+Gebrauchte Einwegphotoapparate mit nicht in Liste A enthaltenen
+Batterien
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
 
 Geltungsbereich am 19. September 200720
 Vertragsstaaten
@@ -3137,14 +3129,14 @@ Dominikanische Republik
 
 20
 
-54
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+55
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -3351,17 +3343,17 @@ Kroatien
 7. August
 1994
 
+56
+
 2002
 1993
 1992
 2005
 1992
 
-55
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -3573,12 +3565,11 @@ Peru
 27. Dezember 1995
 21. Februar
 1994
-
-56
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+57
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -3786,11 +3777,11 @@ Vereinigte Arabische Emirate
 15. Februar
 1993
 
-57
+58
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -3850,23 +3841,28 @@ c
 d
 e
 
-58
-
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR
-Macau anwendbar.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit
+dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau
+ei-ne Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau
+anwendbar.
 Das Übereink. gilt weder für die Färöer noch für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
+
+59
+
+0.814.05
+
+60
+
+Schutz des ökologischen Gleichgewichts

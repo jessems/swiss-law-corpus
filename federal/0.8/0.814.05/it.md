@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2007-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20070919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20070919-it-pdf-a.pdf"
+version: "2008-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20080828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20080828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiusa a Basilea il 22 marzo 1989
 Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
 Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 19 settembre 2007)
+(Stato 28 agosto 2008)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -1759,16 +1759,6 @@ Informazioni da fornire nel documento di movimento
 4.
 5.
 6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-
-*
 
 Esportatore dei rifiuti*.
 Produttore(i) dei rifiuti e luogo di produzione*.
@@ -1794,6 +1784,18 @@ sono Parte.
 Attestazione dell’eliminatore circa la ricezione presso l’impianto di
 eliminazione designato nonché indicazione del metodo di eliminazione e della
 data approssimativa dell’eliminazione.
+
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+
+*
+
 Nome e indirizzo completi, numero di telefono, di telex o di telefax, nonché nome,
 indirizzo, numero di telefono, di telex o di telefax della persona da contattare in caso di
 urgenza.
@@ -1941,23 +1943,24 @@ A1060
 
 Rifiuti fluidi prodotti dal decapaggio dei metalli
 
-A1070
-
-Residui di lisciviazione prodotti dal trattamento dello zinco, polveri e
-fanghi quali iarosite, ematite, ecc.
-
 esclusi quelli specificatamente inclusi nell’elenco B.
 
 3
 
 36
 
-Introdotto dalla Dec. VI/35, in vigore dal 20 nov. 2003 (RU 2007 197).
+Introdotto dalla Dec. VI/35 (RU 2007 197). Aggiornato dall'emendamento entrato in
+vigore il 28 ago. 2008 (RU 2009 5063).
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
 e della loro eliminazione
 
 0.814.05
+
+A1070
+
+Residui di lisciviazione prodotti dal trattamento dello zinco, polveri e
+fanghi quali iarosite, ematite, ecc.
 
 A1080
 
@@ -2032,11 +2035,6 @@ A2010
 
 Vetri di tubi a raggi catodici e altri vetri radioattivi
 
-A2020
-
-Rifiuti di composti inorganici di fluoro in forma di liquami o di fanghi,
-esclusi quelli inseriti nell’elenco B
-
 4
 5
 6
@@ -2052,6 +2050,11 @@ Concentrazioni di PCB uguali o superiori a 50 mg/kg.
 0.814.05
 
 Protezione dell'equilibrio ecologico
+
+A2020
+
+Rifiuti di composti inorganici di fluoro in forma di liquami o di fanghi,
+esclusi quelli inseriti nell’elenco B
 
 A2030
 
@@ -2147,16 +2150,16 @@ A3140
 Rifiuti di solventi organici non alogenati, esclusi quelli inseriti
 nell’elenco B
 
-A3150
-
-Rifiuti di solventi organici alogenati
-
 38
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
 e della loro eliminazione
 
 0.814.05
+
+A3150
+
+Rifiuti di solventi organici alogenati
 
 A3160
 
@@ -2224,12 +2227,6 @@ A4060
 
 Rifiuti di miscele ed emulsioni oli/acqua o idrocarburi/acqua
 
-A4070
-
-Rifiuti derivanti dalla produzione, preparazione e uso di inchiostri, tinte,
-pigmenti, pitture, lacche e vernici, esclusi quelli riportati nell’elenco B
-(cfr. la voce corrispondente nell’elenco B [B4010])
-
 8
 
 9
@@ -2246,6 +2243,12 @@ Questa voce non include il legno trattato con prodotti chimici di conservazione.
 0.814.05
 
 Protezione dell'equilibrio ecologico
+
+A4070
+
+Rifiuti derivanti dalla produzione, preparazione e uso di inchiostri, tinte,
+pigmenti, pitture, lacche e vernici, esclusi quelli riportati nell’elenco B
+(cfr. la voce corrispondente nell’elenco B [B4010])
 
 A4080
 
@@ -2266,8 +2269,8 @@ ad eccezione di quelli riportati nell’elenco B
 A4110
 
 Rifiuti che contengono, consistono di o sono contaminati da:
-– qualsiasi prodotto della famiglia dei policloro dibenzofurani
-– qualsiasi prodotto della famiglia delle policloro dibenzodiossine
+– qualsiasi prodotto della famiglia dei policlorodibenzofurani
+– qualsiasi prodotto della famiglia delle policlorodibenzo-p-diossine
 
 A4120
 
@@ -2356,19 +2359,20 @@ Rottami puliti e non contaminati dei metalli seguenti, in forma finita
 – Selenio
 – Tellurio
 
-B1030
-
-Metalli refrattari contenenti residui
-
 12
 
-Introdotto dalla Dec. VII/19, in vigore dall’8 ott. 2005 (RU 2007 197).
+Introdotto dalla Dec. VII/19 (RU 2007 197). Aggiornato dall'emendamento entrato in
+vigore il 28 ago. 2008 (RU 2009 5063).
 
 41
 
 0.814.05
 
 Protezione dell'equilibrio ecologico
+
+B1030
+
+Metalli refrattari contenenti residui
 
 B1031
 
@@ -2403,8 +2407,7 @@ B1080
 
 Ceneri e residui di zinco compresi i residui di leghe di zinco in forma
 dispersibile, a meno che non contengano componenti di cui all’allegato I
-in concentrazione tale da acquisire le caratteristiche di rischio H4.314 di
-cui all’allegato III
+in concentrazione tale da acquisire le caratteristiche di cui all’allegato III14
 
 B1090
 
@@ -2426,9 +2429,6 @@ zinco (> 90 % Zn)
 (> 92 % Zn)
 – Schiumature da fonderia di zinco
 – Schiumature di alluminio (o schiume) scorie salate escluse
-– Scorie derivanti dalla lavorazione del rame per ulteriore lavorazione e
-raffinazione, non contenenti arsenico, piombo o cadmio in misura tale
-da far acquisire loro le caratteristiche di rischio di cui all’allegato III
 
 13
 
@@ -2441,7 +2441,7 @@ materiali inclusi nell’allegato I, i trattamenti successivi, incluso il ricicl
 determinare la separazione di frazioni che presentano concentrazioni significativamente
 superiori a quelle dei materiali citati.
 La classificazione delle ceneri di zinco è attualmente allo studio ed esiste una
-raccomandazione della Conferenza delle Nazioni Unite per il Commercio e lo Sviluppo
+raccomandazione della Conferenza delle Nazioni Unite per il commercio e lo sviluppo
 (UNCTAD) secondo cui le ceneri di zinco non dovrebbero essere considerate pericolose.
 
 0.814.05
@@ -2449,6 +2449,9 @@ raccomandazione della Conferenza delle Nazioni Unite per il Commercio e lo Svilu
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
 e della loro eliminazione
 
+– Scorie derivanti dalla lavorazione del rame per ulteriore lavorazione e
+raffinazione, non contenenti arsenico, piombo o cadmio in misura tale
+da far acquisire loro le caratteristiche di rischio di cui all’allegato III
 – Rifiuti di rivestimenti refrattari, compresi i crogioli, derivanti dalla
 fusione del rame
 – Scorie della lavorazione dei metalli preziosi per ulteriori raffinazioni
@@ -2483,16 +2486,15 @@ B1120
 
 Catalizzatori esausti, esclusi i liquidi utilizzati come catalizzatori,
 contenenti uno dei seguenti elementi:
-
-15
-16
-17
-
 – Catalizzatori contenenti metalli di
 transizione, esclusi i rifiuti di
 catalizzatori (catalizzatori esausti,
 catalizzatori liquidi usati o altri
 catalizzatori) riportati nell’elenco A:
+
+15
+16
+17
 
 Scandio
 Vanadio
@@ -2514,16 +2516,6 @@ Molibdeno
 Tantalio
 Renio
 
-– Lantanidi (metalli delle terre rare):
-
-Lantanio
-Praseodimio
-Samario
-
-Cerio
-Neodimio
-Europio
-
 Questa voce non include rottami provenienti dalle centrali elettriche.
 «Riutilizzo» può indicare la riparazione, la ristrutturazione o il miglioramento, ma non un
 riassemblaggio di grande portata.
@@ -2535,11 +2527,19 @@ In alcuni Paesi, tali materiali destinati al riutilizzo diretto non sono conside
 
 Protezione dell'equilibrio ecologico
 
+– Lantanidi (metalli delle terre rare):
+
+Lantanio
+Praseodimio
+Samario
 Gadolinio
 Disprosio
 Erbio
 Itterbio
 
+Cerio
+Neodimio
+Europio
 Terbio
 Olmio
 Tulio
@@ -2622,9 +2622,6 @@ tagliati, mediante segatura o altrimenti
 – Rifiuti di mica
 – Rifiuti di leucite, nefelina e rifiuti di nefelina sienite
 – Rifiuti di feldspato
-– Rifiuti di spatofluoro
-– Rifiuti di silice in forma solida, escludendo quelli usati in operazioni di
-fonderia
 
 44
 
@@ -2633,6 +2630,9 @@ e della loro eliminazione
 
 0.814.05
 
+– Rifiuti di spatofluoro
+– Rifiuti di silice in forma solida, escludendo quelli usati in operazioni di
+fonderia
 B2020
 
 Rifiuti di vetro in forma non dispersibile
@@ -2702,7 +2702,6 @@ processi di depurazione del gas, flocculazione o filtrazione
 B2110
 
 Residui di bauxite («fango rosso») (pH moderato inferiore a 11,5)
-
 45
 
 0.814.05
