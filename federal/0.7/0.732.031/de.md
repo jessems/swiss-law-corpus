@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2007-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070925/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070925-de-pdf-a.pdf"
+version: "2008-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20080828/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20080828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 25. September 2007)
+(Stand am 28. August 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -616,7 +616,7 @@ als 100 rad/h beträgt.
 
 Physischer Schutz von Kernmaterial
 
-Geltungsbereich am 25. September 20073
+Geltungsbereich am 28. August 20083
 Vertragsstaaten
 
 Ratifikation
@@ -636,6 +636,7 @@ Argentinien*
 Armenien
 Aserbaidschan*
 Australien
+Bahamas
 Bangladesch
 Belarus*
 Belgien**
@@ -657,13 +658,12 @@ El Salvador
 Estland
 Europäische Atomgemeinschaft
 (EURATOM)* **
+Fidschi
 Finnland**
 Frankreich* **
+Gabun
 Georgien
 Ghana
-Grenada
-Griechenland**
-Guatemala*
 
 12. September 2003 B
 5. März
@@ -682,6 +682,8 @@ Guatemala*
 19. Januar
 2004 B
 22. September 1987
+21. Mai
+2008 B
 11. Mai
 2005 B
 9. September 1993 N
@@ -731,6 +733,8 @@ Guatemala*
 2004
 22. Oktober
 1987
+20. Juni
+2008
 10. Juni
 2005
 14. Juni
@@ -770,37 +774,34 @@ Guatemala*
 1994
 
 6. September 1991
+23. Mai
+2008 B
 22. September 1989
 6. September 1991
+19. Februar
+2008 B
 7. September 2006 B
 16. Oktober
 2002 B
-9. Januar
-2002 B
-6. September 1991
-23. April
-1985
 
 6. Oktober
 1991
+22. Juni
+2008
 22. Oktober
 1989
 6. Oktober
 1991
+20. März
+2008
 7. Oktober
 2006
 15. November 2002
-8. Februar
-2002
-6. Oktober
-1991
-8. Februar
-1987
 
 3
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -817,7 +818,11 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Grenada
+Griechenland**
+Guatemala*
 Guinea
+Guyana
 Honduras
 Indien*
 Indonesien*
@@ -853,16 +858,18 @@ Mali
 Malta
 Marokko
 Marshallinseln
+Mauretanien
 Mazedonien
 Mexiko
 Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik*
-Namibia
 
+9. Januar
+2002 B
+6. September 1991
+23. April
+1985
 29. November 2005 B
+13. September 2007 B
 28. Januar
 2004 B
 12. März
@@ -921,23 +928,23 @@ Namibia
 2002
 7. Februar
 2003 B
+29. Januar
+2008 B
 20. September 1996 N
 4. April
 1988 B
 7. Mai
 1998 B
-9. August
-1996 B
-28. Mai
-1986
-21. März
-2007 N
-3. März
-2003 B
-2. Oktober
-2002 B
 
+8. Februar
+2002
+6. Oktober
+1991
+8. Februar
+1987
 29. Dezember 2005
+13. Oktober
+2007
 27. Februar
 2004
 11. April
@@ -1000,19 +1007,13 @@ Namibia
 22. September 2002
 9. März
 2003
+28. Februar
+2008
 17. November 1991
 4. Mai
 1988
 6. Juni
 1998
-8. September 1996
-8. Februar
-1987
-3. Juni
-2006
-2. März
-2003
-1. November 2002
 
 14
 
@@ -1029,6 +1030,11 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Monaco
+Mongolei
+Montenegro
+Mosambik*
+Namibia
 Nauru
 Neuseeland
 Nicaragua
@@ -1057,6 +1063,7 @@ Seychellen
 Slowakei
 Slowenien
 Spanien* **
+Südafrika*
 Sudan
 Swasiland
 Tadschikistan
@@ -1067,13 +1074,17 @@ Trinidad und Tobago
 Tschechische Republik
 Tunesien
 Türkei*
-Turkmenistan
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
 
+9. August
+1996 B
+28. Mai
+1986
+21. März
+2007 N
+3. März
+2003 B
+2. Oktober
+2002 B
 12. August
 2005 B
 19. Dezember 2003 B
@@ -1120,6 +1131,7 @@ Usbekistan
 7. Juli
 1992 N
 6. September 1991
+17. September 2007
 18. Mai
 2000 B
 17. April
@@ -1140,18 +1152,15 @@ Usbekistan
 1993 B
 27. Februar
 1985
-7. Januar
-2005 B
-10. Dezember 2003 B
-9. August
-1996 B
-4. Mai
-1984
-24. Oktober
-2003 B
-9. Februar
-1998 B
 
+8. September 1996
+8. Februar
+1987
+3. Juni
+2006
+2. März
+2003
+1. November 2002
 11. September 2005
 18. Januar
 2004
@@ -1202,6 +1211,8 @@ Usbekistan
 1991
 6. Oktober
 1991
+17. Oktober
+2007
 17. Juni
 2000
 17. Mai
@@ -1222,16 +1233,6 @@ Usbekistan
 1993
 8. Februar
 1987
-6. Februar
-2005
-10. Januar
-2004
-8. September 1996
-8. Februar
-1987
-23. November 2003
-11. März
-1998
 15
 
 0.732.031
@@ -1247,14 +1248,32 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich* **
 Guernsey
 Insel Man
 Jersey
+Zentralafrikanische Republik
 Zypern*
 
+7. Januar
+2005 B
+10. Dezember 2003 B
+9. August
+1996 B
+4. Mai
+1984
+24. Oktober
+2003 B
+9. Februar
+1998 B
 16. Oktober
 2003 B
 13. Dezember 1982
@@ -1262,9 +1281,21 @@ Zypern*
 11. Dezember 1991
 11. Dezember 1991
 11. Dezember 1991
+20. Februar
+2008 B
 23. Juli
 1998 B
 
+6. Februar
+2005
+10. Januar
+2004
+8. September 1996
+8. Februar
+1987
+23. November 2003
+11. März
+1998
 15. November 2003
 8. Februar
 1987
@@ -1276,6 +1307,8 @@ Zypern*
 1991
 6. Oktober
 1991
+21. März
+2008
 22. August
 1998
 
@@ -1283,10 +1316,10 @@ Zypern*
 ** Einwendungen
 
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Ausnahme jener der Schweiz. Der englische Text kann auf der Internet-Seite der Internationalen Atomenergie Agentur (IAEA): www.iaea.org eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-Einwendung
-Schweiz
+Einwendung der Schweiz
 Die schweizerische Regierung hat die Erklärung aufmerksam geprüft, welche die
 Islamische Republik Pakistan bei ihrem Beitritt zum Übereinkommen über den
 physischen Schutz von Kernmaterial zu dessen Artikel 2 Absatz 2 abgab.
