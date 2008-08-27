@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2007-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070925-fr-pdf-a.pdf"
+version: "2008-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20080828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20080828-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19861
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 25 septembre 2007)
+(Etat le 28 août 2008)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer les applications de l’énergie
@@ -630,7 +630,7 @@ rads/h à 1 mètre de distance sans écran.
 
 Energie
 
-Champ d’application le 25 septembre 20072
+Champ d’application le 28 août 20082
 Etats parties
 
 Ratification
@@ -639,6 +639,7 @@ Déclaration de
 succession (S)
 
 Afghanistan
+Afrique du Sud*
 Albanie
 Algérie*
 Allemagne**
@@ -650,6 +651,7 @@ Arménie
 Australie
 Autriche**
 Azerbaïdjan*
+Bahamas
 Bangladesh
 Bélarus*
 Belgique**
@@ -674,10 +676,9 @@ de l’énergie atomique
 Congo (Kinshasa)
 Corée (Sud)*
 Costa Rica
-Croatie
-Cuba*
 
 12 septembre
+17 septembre
 5 mars
 30 avril
 6 septembre
@@ -689,6 +690,7 @@ Cuba*
 22 septembre
 22 décembre
 19 janvier
+21 mai
 11 mai
 9 septembre
 6 septembre
@@ -709,6 +711,7 @@ Cuba*
 18 mai
 
 2003 A
+2007
 2002 A
 2003 A
 1991
@@ -720,6 +723,7 @@ Cuba*
 1987
 1988
 2004 A
+2008 A
 2005 A
 1993 S
 1991
@@ -740,6 +744,7 @@ Cuba*
 2007 A
 
 12 octobre
+17 octobre
 4 avril
 30 mai
 6 octobre
@@ -751,6 +756,7 @@ Cuba*
 22 octobre
 21 janvier
 18 février
+20 juin
 10 juin
 14 juin
 6 octobre
@@ -771,6 +777,7 @@ Cuba*
 17 juin
 
 2003
+2007
 2002
 2003
 1991
@@ -782,6 +789,7 @@ Cuba*
 1987
 1989
 2004
+2008
 2005
 1993
 1991
@@ -805,29 +813,21 @@ Cuba*
 21 septembre
 7 avril
 2 mai
-29 septembre
-26 septembre
 
 1991
 2004 A
 1982
 2003 A
-1992 S
-1997 A
 
 6 octobre
 21 octobre
 8 février
 1er juin
-8 octobre
-26 octobre
 
 1991
 2004
 1987
 2003
-1991
-1997
 
 2
 
@@ -836,7 +836,7 @@ Cuba*
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.732.031
 
@@ -849,6 +849,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Croatie
+Cuba*
 Danemark*
 Djibouti
 Dominique
@@ -858,8 +860,10 @@ Equateur
 Espagne* **
 Estonie
 Etats-Unis
+Fidji
 Finlande**
 France* **
+Gabon
 Géorgie
 Ghana
 Grèce**
@@ -867,6 +871,7 @@ Grenade
 Guatemala*
 Guinée
 Guinée équatoriale
+Guyana
 Honduras
 Hongrie
 Iles Marshall
@@ -888,12 +893,9 @@ Liechtenstein
 Lituanie
 Luxembourg**
 Macédoine
-Madagascar
-Mali
-Malte
-Maroc
-Mexique
 
+29 septembre
+26 septembre
 6 septembre
 22 juin
 8 novembre
@@ -903,8 +905,10 @@ Mexique
 6 septembre
 9 mai
 13 décembre
+23 mai
 22 septembre
 6 septembre
+19 février
 7 septembre
 16 octobre
 6 septembre
@@ -912,6 +916,7 @@ Mexique
 23 avril
 29 novembre
 24 novembre
+13 septembre
 28 janvier
 4 mai
 7 février
@@ -933,14 +938,11 @@ Mexique
 7 décembre
 6 septembre
 20 septembre
-28 octobre
-7 mai
-16 octobre
-23 août
-4 avril
 
 Entrée en vigueur
 
+1992 S
+1997 A
 1991
 2004 A
 2004 A
@@ -950,8 +952,10 @@ Entrée en vigueur
 1991
 1994 A
 1982
+2008 A
 1989
 1991
+2008 A
 2006 A
 2002 A
 1991
@@ -959,6 +963,7 @@ Entrée en vigueur
 1985
 2005 A
 2003 A
+2007 A
 2004 A
 1984
 2003 A
@@ -980,12 +985,9 @@ Entrée en vigueur
 1993 A
 1991
 1996 S
-2003 A
-2002 A
-2003 A
-2002
-1988 A
 
+8 octobre
+26 octobre
 6 octobre
 22 juillet
 8 décembre
@@ -995,8 +997,10 @@ Entrée en vigueur
 6 octobre
 8 juin
 8 février
+22 juin
 22 octobre
 6 octobre
+20 mars
 7 octobre
 15 novembre
 6 octobre
@@ -1004,6 +1008,7 @@ Entrée en vigueur
 8 février
 29 décembre
 24 décembre
+13 octobre
 27 février
 8 février
 9 mars
@@ -1025,12 +1030,9 @@ Entrée en vigueur
 6 janvier
 6 octobre
 17 novembre
-27 novembre
-6 juin
-15 novembre
-22 septembre
-4 mai
 
+1991
+1997
 1991
 2004
 2004
@@ -1040,8 +1042,10 @@ Entrée en vigueur
 1991
 1994
 1987
+2008
 1989
 1991
+2008
 2006
 2002
 1991
@@ -1049,6 +1053,7 @@ Entrée en vigueur
 1987
 2005
 2003
+2007
 2004
 1987
 2003
@@ -1070,11 +1075,6 @@ Entrée en vigueur
 1994
 1991
 1991
-2003
-2002
-2003
-2002
-1988
 13
 
 0.732.031
@@ -1088,6 +1088,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Madagascar
+Mali
+Malte
+Maroc
+Mauritanie
+Mexique
 Moldova
 Monaco
 Mongolie
@@ -1113,6 +1119,7 @@ Philippines
 Pologne*
 Portugal**
 Qatar*
+République centrafricaine
 République tchèque
 Roumanie*
 Royaume-Uni* **
@@ -1125,14 +1132,13 @@ Serbie
 Seychelles
 Slovaquie
 Slovénie
-Soudan
-Suède**
-Suisse**
-Swaziland
-Tadjikistan
-Tanzanie
-Togo
 
+28 octobre
+7 mai
+16 octobre
+23 août
+29 janvier
+4 avril
 7 mai
 9 août
 28 mai
@@ -1158,6 +1164,7 @@ Togo
 5 octobre
 6 septembre
 9 mars
+20 février
 24 mars
 23 novembre
 6 septembre
@@ -1170,18 +1177,17 @@ Togo
 13 août
 10 février
 7 juillet
-18 mai
-1er août
-9 janvier
-17 avril
-11 juillet
-24 mai
-7 juin
 
 14
 
 Entrée en vigueur
 
+2003 A
+2002 A
+2003 A
+2002
+2008 A
+1988 A
 1998 A
 1996 A
 1986
@@ -1207,6 +1213,7 @@ Entrée en vigueur
 1983
 1991
 2004 A
+2008 A
 1993 S
 1993
 1991
@@ -1219,14 +1226,16 @@ Entrée en vigueur
 2003 A
 1993 S
 1992 S
-2000 A
-1980
-1987
-2003 A
-1996 A
-2006 A
-2006 A
 
+27 novembre 2003
+6 juin
+2002
+15 novembre 2003
+22 septembre 2002
+28 février
+2008
+4 mai
+1988
 6 juin
 1998
 8 septembre 1996
@@ -1273,6 +1282,8 @@ Entrée en vigueur
 1991
 8 avril
 2004
+21 mars
+2008
 1er janvier
 1993
 23 décembre 1993
@@ -1294,20 +1305,6 @@ Entrée en vigueur
 1993
 25 juin
 1991
-17 juin
-2000
-8 février
-1987
-8 février
-1987
-17 mai
-2003
-10 août
-1996
-23 juin
-2006
-7 juillet
-2006
 
 0.732.031
 
@@ -1320,6 +1317,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Soudan
+Suède**
+Suisse**
+Swaziland
+Tadjikistan
+Tanzanie
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
@@ -1329,6 +1333,13 @@ Ukraine
 Uruguay
 Yémen
 
+18 mai
+1er août
+9 janvier
+17 avril
+11 juillet
+24 mai
+7 juin
 24 janvier
 25 avril
 8 avril
@@ -1343,6 +1354,13 @@ Yémen
 
 Entrée en vigueur
 
+2000 A
+1980
+1987
+2003 A
+1996 A
+2006 A
+2006 A
 2003 A
 2001 A
 1993 A
@@ -1352,6 +1370,13 @@ Entrée en vigueur
 2003 A
 2007 A
 
+17 juin
+8 février
+8 février
+17 mai
+10 août
+23 juin
+7 juillet
 23 février
 25 mai
 8 mai
@@ -1361,6 +1386,13 @@ Entrée en vigueur
 23 novembre
 30 juin
 
+2000
+1987
+1987
+2003
+1996
+2006
+2006
 2003
 2001
 1993
@@ -1378,8 +1410,7 @@ l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org ou obten
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 
-Objections
-Suisse
+Objections de la Suisse
 Le Gouvernement suisse a examiné attentivement la déclaration faite par le Gouvernement de la République islamique du Pakistan lors de son adhésion à la Convention
 sur la protection physique des matières nucléaires en ce qui concerne l’art. 2, par. 2
 de ladite convention.
@@ -1391,15 +1422,16 @@ République islamique du Pakistan constitue en substance une réserve.
 En vertu du droit international, une réserve incompatible avec l’objet et le but du
 traité n’est pas autorisée. Le Gouvernement suisse est d’avis que la réserve susmentionnée fait naître des doutes quant à l’attachement de la République islamique du
 Pakistan à l’objet et au but de la Convention.
-Le Gouvernement suisse élève donc une objection contre cette réserve.
-Cette objection n’empêche pas l’entrée en vigueur de la Convention entre la Suisse
-et la République islamique du Pakistan. Celle-ci entrera donc en vigueur intégralement entre les deux Etats, sans que la République islamique du Pakistan puisse se
-prévaloir de sa réserve.
 
 15
 
 0.732.031
 
-16
-
 Energie
+
+Le Gouvernement suisse élève donc une objection contre cette réserve.
+Cette objection n’empêche pas l’entrée en vigueur de la Convention entre la Suisse
+et la République islamique du Pakistan. Celle-ci entrera donc en vigueur intégralement entre les deux Etats, sans que la République islamique du Pakistan puisse se
+prévaloir de sa réserve.
+
+16
