@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Ordinanza del 14 febbraio 2007 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2008-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080424-it-pdf-a.pdf"
+version: "2008-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080828/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 14 febbraio 2007 (Stato 24 aprile 2008)
+del 14 febbraio 2007 (Stato 28 agosto 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -175,7 +175,7 @@ fisiche elencate nell’allegato 4.
 alle decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni
 Unite.
 
-2. Sezione 2: Esecuzione e disposizioni penali
+Sezione 2: Esecuzione e disposizioni penali
 Art. 4
 
 Controllo ed esecuzione
@@ -227,16 +227,18 @@ Obblighi di dichiarazione
 sono a conoscenza di risorse economiche presumibilmente rientranti nel campo
 d’applicazione del blocco di cui all’articolo 2 capoverso 1, lo dichiarano senza
 indugio alla SECO.
+1bis Le persone fisiche e le istituzioni che detengono o amministrano averi o risorse
+economiche di imprese di cui all’allegato 5 lo dichiarano senza indugio alla SECO.13
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
-delle risorse economiche bloccati.
+delle risorse economiche.14
 Art. 6
 
 Disposizioni penali
 
 1 Chiunque viola gli articoli 1, 1a, 2, 3a o 3b è punito conformemente all’articolo 9
 
-LEmb.13
+LEmb.15
 2 Chiunque
 
 viola l’articolo 5 della presente ordinanza è punito conformemente
@@ -252,36 +254,42 @@ La presente ordinanza entra in vigore il 15 febbraio 2007.
 
 12
 13
+14
+15
 
 4
 
 Nuovo testo giusta il n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 28 ago. 2008
+(RU 2008 4101).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 28 ago. 2008
+(RU 2008 4101).
 Nuovo testo giusta il n. I dell’O del 23 apr. 2008 (RU 2008 1821).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 114
+Allegato 116
 (art. 1 cpv. 1)
 
 Beni, compresi tecnologie e software, che incorrono nel
 divieto giusta l’articolo 1 capoverso 1
 
-14
-15
-
 16
 17
 
+18
+19
+
 1.
 
-Beni giusta l’allegato 2 parte 1 OBDI15. Sono esclusi i beni dal numero di
+Beni giusta l’allegato 2 parte 1 OBDI17. Sono esclusi i beni dal numero di
 controllo delle esportazioni 0A001, fintantoché essi non sono destinati a
 reattori ad acqua leggera.
 
 2.
 
-Materiali nucleari giusta l’articolo 1 dell’ordinanza 10 dicembre 200416
+Materiali nucleari giusta l’articolo 1 dell’ordinanza 10 dicembre 200418
 sull’energia nucleare del (OENu). Fa eccezione l’uranio scarsamente arricchito in elementi combustibili approntati per reattori ad acqua leggera.
 
 3.
@@ -303,12 +311,13 @@ accordato alla Repubblica Islamica dell’Iran.
 Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati
 dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
-dell’ordinanza del 25 febbraio 199817 concernente il materiale bellico
+dell’ordinanza del 25 febbraio 199819 concernente il materiale bellico
 (OMB).
 
 Nuovo testo giusta il n. II dell’O del 23 apr. 2008 (RU 2008 1821).
-L’allegato 2 OBDI (RS 946.202.1) è consultabile al seguente indirizzo internet della
-SECO: www.seco.admin.ch (> Temi > Politica economica esterna > Controlli delle esportazioni > Prodotti industriali > Legge ed elenco dei beni).
+L’all. 2 OBDI (RS 946.202.1) è consultabile al seguente indirizzo Internet della SECO:
+www.seco.admin.ch (> Temi > Politica economica esterna > Controlli delle esportazioni
+> Prodotti industriali > Legge ed elenco dei beni).
 RS 732.11
 RS 514.511
 
@@ -324,20 +333,20 @@ Allegato 2
 Beni, compresi tecnologie e software, soggetti al divieto giusta
 l’articolo 1 capoverso 2
 
-18
-
-19
 20
+
+21
+22
 
 6
 
 1.
 
-Beni giusta l’allegato 2, 1a parte OBDI18.
+Beni giusta l’allegato 2, 1a parte OBDI20.
 
 2.
 
-Materiale nucleare giusta l’articolo 1 OENu19.
+Materiale nucleare giusta l’articolo 1 OENu21.
 
 3.
 
@@ -352,7 +361,7 @@ Beni giusta l’allegato 2, 2a parte OBDI del numero di controllo delle esportaz
 
 Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota, giusta il numero 3, e quelli contemplati dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
-OMB20.
+OMB22.
 
 L’all. 2 OBDI (RS 946.202.1) è consultabile al seguente indirizzo Internet della SECO:
 www.seco.admin.ch (>Temi>Economia esterna>Controllo alle esportazioni>Prodotti
@@ -363,7 +372,7 @@ RS 514.511
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 321
+Allegato 323
 (art. 2 cpv. 1)
 
 Elenco delle persone fisiche, delle imprese e delle organizzazioni
@@ -460,7 +469,7 @@ Centre (ENTC)
 Parts of the AEOI’s Nuclear Fuel Production and Procurement Company, which is
 involved in enrichment-related activities
 
-21
+23
 
 Nuovo testo giusta il n. II dell’O del 23 apr. 2008 (RU 2008 1821).
 
@@ -1007,7 +1016,7 @@ not available
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 422
+Allegato 424
 (art. 3b cpv. 1)
 
 Elenco delle persone fisiche a cui sono destinati i provvedimenti
@@ -1069,7 +1078,7 @@ AEOI
 NFRPC
 PFEP
 
-22
+24
 
 Atomic Energy Organisation of Iran
 Nuclear Fuel Research and Production Centre
@@ -1081,6 +1090,34 @@ Introdotto dal n. III dell’O del 23 apr. 2008 (RU 2008 1821).
 
 946.231.143.6
 
+Commercio con l'estero
+
+Allegato 525
+(art. 5 cpv. 1bis)
+
+Imprese soggette all’obbligo di notificazione secondo l’articolo 5
+capoverso 1bis
+Denominazione
+
+1
+
+Informazione per l’identificazione
+
+Bank Melli, Iran
+and all its branches and subsidiaries
+worldwide, including Future Bank
+(Bahrain) and Arian Bank (Afghanistan)
+
+2
+
+Bank Saderat, Iran
+and all its branches and subsidiaries
+worldwide, including Future Bank
+(Bahrain) and Arian Bank (Afghanistan)
+
+25
+
 14
 
-Commercio con l'estero
+Introdotto dal n. II dell’O del 27 ago. 2008, in vigore dal 28 ago. 2008
+(RU 2008 4101).

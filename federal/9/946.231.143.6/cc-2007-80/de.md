@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Verordnung vom 14. Februar 2007 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2008-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080424-de-pdf-a.pdf"
+version: "2008-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080828/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 14. Februar 2007 (Stand am 24. April 2008)
+vom 14. Februar 2007 (Stand am 28. August 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -89,7 +89,7 @@ befinden, sind gesperrt.
 2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
-Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
+Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen
 
 des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des
@@ -227,58 +227,76 @@ Meldepflichten
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+1bis Personen und Institutionen, die Gelder oder wirtschaftliche Ressourcen von
+Unternehmen nach Anhang 5 halten oder verwalten, müssen dies dem SECO unverzüglich melden.13
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
-der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+der Gelder und wirtschaftlichen Ressourcen enthalten.14
 Art. 6
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 1a, 2, 3a oder 3b verstösst, wird nach Artikel 9 EmbG
+1 Wer gegen Artikel 1, 1a, 2, 3a oder 3b verstösst, wird nach Artikel 9 EmbG be-
 
-bestraft.13
+straft.15
 2 Wer gegen Artikel 5 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Inkrafttreten
-Art. 7
-Diese Verordnung tritt am 15. Februar 2007 in Kraft.
-
 11
 12
 13
+14
+15
 
 4
 
 Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
 Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Eingefügt durch Ziff. I der V vom 27. Aug. 2008, in Kraft seit 28. Aug. 2008
+(AS 2008 4101).
+Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 28. Aug. 2008
+(AS 2008 4101).
 Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
 
 Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-Anhang 114
+
+3. Abschnitt: Inkrafttreten
+Art. 7
+Diese Verordnung tritt am 15. Februar 2007 in Kraft.
+
+5
+
+946.231.143.6
+
+Aussenhandel
+
+Anhang 116
 (Art. 1 Abs. 1)
 
 Güter, einschliesslich Technologien und Software, die unter das
 Verbot nach Artikel 1 Absatz 1 fallen
 
-14
-15
-
 16
 17
 
+18
+19
+
+6
+
 1.
 
-Güter nach Anhang 2 Teil 1 GKV15. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie ausschliesslich für Leichtwasserreaktoren
+Güter nach Anhang 2 Teil 1 GKV17. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie ausschliesslich für Leichtwasserreaktoren
 bestimmt sind.
 
 2.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200416 (KEV). Ausgenommen ist niedrig angereichertes Uran in fertiggestellten Brennelementen für Leichtwasserreaktoren.
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200418 (KEV). Ausgenommen ist niedrig angereichertes Uran in fertig
+gestellten Brennelementen für Leichtwasserreaktoren.
 
 3.
 
@@ -299,7 +317,7 @@ sind, die der Islamischen Republik Iran von der Internationalen Atomenergieorgan
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199817 (KMV) erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199819 (KMV) erfasst werden.
 
 Fassung gemäss Ziff. II der V vom 23. April 2008 (AS 2008 1821).
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
@@ -307,32 +325,27 @@ www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industriepro
 SR 732.11
 SR 514.511
 
-5
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
-
 Anhang 2
 (Art. 1 Abs. 2)
 
 Güter, einschliesslich Technologien und Software,
 die unter das Verbot nach Artikel 1 Absatz 2 fallen
 
-18
-
-19
 20
 
-6
+21
+22
 
 1.
 
-Güter nach Anhang 2 Teil 1 GKV18.
+Güter nach Anhang 2 Teil 1 GKV20.
 
 2.
 
-Kernmaterialien nach Artikel 1 KEV19.
+Kernmaterialien nach Artikel 1 KEV21.
 
 3.
 
@@ -348,17 +361,20 @@ und 201–299.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV20 erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV22 erfasst werden.
 
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
 www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
 SR 732.11
 SR 514.511
 
-Massnahmen gegenüber der Islamischen Republik Iran
+7
 
 946.231.143.6
-Anhang 321
+
+Aussenhandel
+
+Anhang 323
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -447,17 +463,17 @@ designated for its role in Iran’s centrifuge
 programme. AMIG is in turn owned and
 controlled by DIO
 
-21
+23
+
+8
 
 Fassung gemäss Ziff. II der V vom 23. April 2008 (AS 2008 1821).
 
-7
-
-946.231.143.6
+Massnahmen gegenüber der Islamischen Republik Iran
 
 Name
 
-Aussenhandel
+946.231.143.6
 
 Identifizierungsinformation
 
@@ -542,13 +558,13 @@ warfare doctrine
 Involved in the production of centrifuge
 components
 
-8
+9
 
-Massnahmen gegenüber der Islamischen Republik Iran
+946.231.143.6
 
 Name
 
-946.231.143.6
+Aussenhandel
 
 Identifizierungsinformation
 
@@ -620,11 +636,11 @@ which four subsidiaries have been established, including one for uranium extract
 to concentration and another in charge of
 uranium processing, enrichment and waste.
 
-9
+10
+
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
 
 B. Natürliche Personen
 
@@ -767,14 +783,13 @@ Head of Esfahan NFRPC, which is part of
 the AEOI’s Nuclear Fuel Production and
 Procurement Company, which is involved
 in enrichment-related activities
+11
 
-10
-
-Massnahmen gegenüber der Islamischen Republik Iran
+946.231.143.6
 
 Name
 
-946.231.143.6
+Aussenhandel
 
 Vorname
 
@@ -898,13 +913,13 @@ Morteza
 
 Involved in making centrifuge components
 
-11
+12
 
-946.231.143.6
+Massnahmen gegenüber der Islamischen Republik Iran
 
 Name
 
-Aussenhandel
+946.231.143.6
 
 Vorname
 
@@ -984,8 +999,7 @@ SBIG
 SHIG
 UCF
 aka
-
-12
+n/a
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -1002,22 +1016,14 @@ Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
 Uranium Conversion Facility
 also known as
-
-Massnahmen gegenüber der Islamischen Republik Iran
-
-n/a
-
-946.231.143.6
-
 not available
-
 13
 
 946.231.143.6
 
 Aussenhandel
 
-Anhang 422
+Anhang 424
 (Art. 3b Abs. 1)
 
 Natürliche Personen, gegen die sich die Massnahmen
@@ -1079,7 +1085,7 @@ AEOI
 NFRPC
 PFEP
 
-22
+24
 
 14
 
@@ -1088,3 +1094,44 @@ Nuclear Fuel Research and Production Centre
 Pilot Fuel Enrichment Plant
 
 Eingefügt durch Ziff. III der V vom 23. April 2008 (AS 2008 1821).
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+946.231.143.6
+Anhang 525
+(Art. 5 Abs. 1bis)
+
+Unternehmen, die der Meldepflicht nach Artikel 5 Absatz 1bis
+unterstehen
+Name
+
+1
+
+Identifizierungsinformation
+
+Bank Melli, Iran
+and all its branches and subsidiaries
+worldwide, including Future Bank
+(Bahrain) and Arian Bank
+(Afghanistan)
+
+2
+
+Bank Saderat, Iran
+and all its branches and subsidiaries
+worldwide, including Future Bank
+(Bahrain) and Arian Bank
+(Afghanistan)
+
+25
+
+Eingefügt durch Ziff. II der V vom 27. Aug. 2008, in Kraft seit 28. Aug. 2008
+(AS 2008 4101).
+
+15
+
+946.231.143.6
+
+16
+
+Aussenhandel
