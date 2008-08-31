@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904"
 title: "Verordnung vom 4. Oktober 1993 über das bäuerliche Bodenrecht (VBB)"
 short: "VBB"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20070101-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 211.412.110
 
 (VBB)
-vom 4. Oktober 1993 (Stand am 5. Dezember 2006)
+vom 4. Oktober 1993 (Stand am 1. September 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 7 Absatz 1, 10 Absatz 2 und 86 Absatz 2 des Bundesgesetzes
@@ -114,37 +114,48 @@ Zuschlag Christbaumkulturen
 
 e.
 
+Zuschlag Gewächshaus mit festen Fundamenten
+
+0.900 SAK/ha
+
+f.
+
+Zuschlag Hochtunnel oder Treibbeet
+
+0.450 SAK/ha
+
+g.
+
 betriebseigener Wald
 
 0.012 SAK/ha
 
-f.
+h.
 
 Milchkühe auf Sömmerungsbetrieb
 
 0.015/Normalstoss
 
-g.
+i.
 
 Nutztiere auf Sömmerungsbetrieb
 
-0.010/Normalstoss
+0.010/Normalstoss.10
 
 3 Auf Sömmerungsbetrieben können eigene und fremde Tiere nach Absatz 2 Buch-
 
-staben f und g nur dann angerechnet werden, wenn der zum Gewerbe gehörende
-Sömmerungsbetrieb auf eigene Rechnung und Gefahr bewirtschaftet wird.
+staben h und i nur dann angerechnet werden, wenn der zum Gewerbe gehörende
+Sömmerungsbetrieb auf eigene Rechnung und Gefahr bewirtschaftet wird.11
 4 Für die Verarbeitung von in der Region üblichen Produkten in bereits bestehenden
 
 Anlagen der ersten Verarbeitungsstufe bemisst sich der Zuschlag in SAK nach dem
-effektiven Arbeitsaufwand.
-5 Für die Tätigkeit in Gewächshäusern bemisst sich der Zuschlag in SAK nach dem
-
 effektiven Arbeitsaufwand.
 
 7
 8
 9
+10
+11
 
 2
 
@@ -153,10 +164,18 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 , in Kraft seit 1. Jan. 2004
 (AS 2003 4539).
 SR 910.91
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3587).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3587).
 
 Bäuerliches Bodenrecht – V
 
 211.412.110
+
+5 Für Kulturen des produzierenden Gartenbaus sind die SAK-Faktoren und Zuschlä-
+
+ge nach den Absätzen 1 und 2 sinngemäss anwendbar.12
 
 2. Abschnitt: Anmerkung im Grundbuch
 Art. 3
@@ -166,7 +185,7 @@ Ausnahmen von der Anmerkungspflicht
 1 Anmerkungen nach Artikel 86 Absatz 1 Buchstabe b BGBB dürfen nur unterblei-
 
 ben, wenn die nichtlandwirtschaftliche Nutzung nach dem Raumplanungsgesetz vom
-22. Juni 1979 (RPG)10 bewilligt wurde.
+22. Juni 1979 (RPG)13 bewilligt wurde.
 2 Grundstücke, die zu einem nichtlandwirtschaftlichen Nebengewerbe im Sinne von
 
 Artikel 3 Absatz 2 BGBB gehören, unterstehen der Anmerkungspflicht immer.
@@ -174,7 +193,7 @@ Art. 4
 
 Löschung der Anmerkungen von Amtes wegen
 
-1 Die Behörden, die nach dem RPG11 Nutzungspläne erlassen, ordnen die Löschung
+1 Die Behörden, die nach dem RPG14 Nutzungspläne erlassen, ordnen die Löschung
 
 der Anmerkungen von Amtes wegen an, wenn diese aufgrund einer rechtskräftigen
 Änderung des Nutzungsplans gegenstandslos werden.
@@ -184,37 +203,28 @@ Behörden, die Bewilligungen nach Artikel 60 Buchstabe a BGBB erteilen,
 ordnen die Löschung der Anmerkungen für die neuen Grundstücke von Amtes
 wegen an, soweit diese gegenstandslos werden.
 
-3. Abschnitt: Verfahrenskoordination und Rechtspflege12
-Art. 4a13
+3. Abschnitt: Verfahrenskoordination und Rechtspflege15
+Art. 4a16
 
 Verfahrenskoordination
 
 1 Im Verfahren um Bewilligung von Ausnahmen vom Realteilungs- und Zerstücke-
 
 lungsverbot und im Verfahren um Erlass einer entsprechenden Feststellungsverfügung oder einer solchen über die Nicht-Anwendbarkeit des BGBB stellt die Bewilligungsbehörde nach diesem Gesetz der kantonalen Behörde, die für den Entscheid
-über Bauvorhaben ausserhalb der Bauzonen zuständig ist (Art. 25 Abs. 2 RPG14), die
+über Bauvorhaben ausserhalb der Bauzonen zuständig ist (Art. 25 Abs. 2 RPG17), die
 Akten zum Erlass einer Verfügung zu, wenn auf einem betroffenen Grundstück eine
 Baute oder Anlage besteht und sich diese ausserhalb einer Bauzone im Sinne des
 Raumplanungsrechts befindet.
-2 Die Bewilligungsbehörde entscheidet in diesen Fällen erst, wenn eine rechtskräf-
 
-tige raumplanungsrechtliche Verfügung vorliegt, in der die Rechtmässigkeit der Nutzung der betreffenden Baute oder Anlage festgestellt wird.
-3 Die Verfahrenskoordination erübrigt sich, wenn offensichtlich ist, dass:
-
-10
-11
 12
 13
 14
+15
+16
+17
 
-a.
-
-keine Ausnahmebewilligung nach dem BGBB erteilt werden kann; oder
-
-b.
-
-das betroffene Grundstück dem BGBB unterstellt bleiben muss.
-
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3587).
 SR 700
 SR 700
 Ursprünglich vor Art. 5. Fassung gemäss Art. 51 der Raumplanungsverordnung vom
@@ -226,17 +236,31 @@ SR 700
 3
 
 211.412.110
-Art. 5
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-Zuständigkeit des Bundesamtes für Justiz15
+2 Die Bewilligungsbehörde entscheidet in diesen Fällen erst, wenn eine rechtskräf-
+
+tige raumplanungsrechtliche Verfügung vorliegt, in der die Rechtmässigkeit der Nutzung der betreffenden Baute oder Anlage festgestellt wird.
+3 Die Verfahrenskoordination erübrigt sich, wenn offensichtlich ist, dass:
+
+a.
+
+keine Ausnahmebewilligung nach dem BGBB erteilt werden kann; oder
+
+b.
+
+das betroffene Grundstück dem BGBB unterstellt bleiben muss.
+
+Art. 5
+
+Zuständigkeit des Bundesamtes für Justiz18
 
 1 Das Bundesamt für Justiz ist berechtigt, Beschwerde beim Bundesgericht zu erhe-
 
 ben gegen letztinstanzliche kantonale Beschwerdeentscheide, die sich auf das BGBB
-oder auf das Bundesgesetz vom 4. Oktober 198516 über die landwirtschaftliche Pacht
-stützen.17
+oder auf das Bundesgesetz vom 4. Oktober 198519 über die landwirtschaftliche Pacht
+stützen.20
 2 Letztinstanzliche kantonale Entscheide sind dem Bundesamt für Justiz zu eröffnen.
 
 4. Abschnitt: Schlussbestimmungen
@@ -245,45 +269,34 @@ Art. 6
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
-
-die Verordnung vom 28. Dezember 195118 über die Schätzung des landwirtschaftlichen Ertragswerts;
-
-b.
-
-die Verordnung vom 16. November 194519 über die Entschuldung landwirtschaftlicher Heimwesen;
-
-c.
-
-die Verordnung vom 16. November 194520 über die Verhütung der Überschuldung landwirtschaftlicher Liegenschaften;
-
-d.
-
-die Artikel 37–44 der Verordnung vom 30. Oktober 191721 betreffend die
-Viehverpfändung.
-
-Art. 7
-
-Änderung bisherigen Rechts
-
-1. Die Verordnung vom 22. Februar 191022 betreffend das Grundbuch wird wie folgt
-geändert:
-Art. 71 Abs. 1
-...
-Art. 71c
-Aufgehoben
-
-15
-16
-17
 
 18
 19
 20
+
 21
 22
+23
+24
 
 4
+
+a.
+
+die Verordnung vom 28. Dezember 195121 über die Schätzung des landwirtschaftlichen Ertragswerts;
+
+b.
+
+die Verordnung vom 16. November 194522 über die Entschuldung landwirtschaftlicher Heimwesen;
+
+c.
+
+die Verordnung vom 16. November 194523 über die Verhütung der Überschuldung landwirtschaftlicher Liegenschaften;
+
+d.
+
+die Artikel 37–44 der Verordnung vom 30. Oktober 191724 betreffend die
+Viehverpfändung.
 
 Eingefügt durch Art. 51 der Raumplanungsverordnung vom 28. Juni 2000, in Kraft seit
 1. Sept. 2000 (SR 700.1).
@@ -294,23 +307,34 @@ Fassung gemäss Ziff. II 18 der V vom 8. Nov. 2006 über die Anpassung von Bunde
 [BS 9 112, AS 1952 1120, 1962 1273 Art. 54 Abs. 1 Ziff. 4]
 [BS 9 145]
 SR 211.423.1
-SR 211.432.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Bäuerliches Bodenrecht – V
 
+Art. 7
+
 211.412.110
 
-2. Die Verordnung vom 11. Februar 198723 über die Bemessung des landwirtschaftlichen Pachtzinses wird wie folgt geändert:
+Änderung bisherigen Rechts
+
+1. Die Verordnung vom 22. Februar 191025 betreffend das Grundbuch wird wie folgt
+geändert:
+Art. 71 Abs. 1
+…
+Art. 71c
+Aufgehoben
+2. Die Verordnung vom 11. Februar 198726 über die Bemessung des landwirtschaftlichen Pachtzinses wird wie folgt geändert:
 Art. 1 Abs. 2
-...
+…
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-23
+25
+26
 
+SR 211.432.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 221.213.221. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 5
@@ -319,9 +343,9 @@ SR 221.213.221. Die hiernach aufgeführte Änd. ist eingefügt in der genannten 
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-Anhang 124
+Anhang 127
 
-24
+27
 
 6
 
@@ -331,9 +355,9 @@ kann aber beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikati
 Bäuerliches Bodenrecht – V
 
 211.412.110
-Anhang 225
+Anhang 228
 
-25
+28
 
 Eingefügt durch Ziff. II der V vom 25. Okt. 1995 (AS 1995 5147). Aufgehoben durch
 Ziff. II Abs. 2 der V vom 26. Nov. 2003, mit Wirkung seit 1. Febr. 2004 (AS 2003 4539).

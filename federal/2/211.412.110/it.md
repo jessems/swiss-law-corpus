@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904"
 title: "Ordinanza del 4 ottobre 1993 sul diritto fondiario rurale (ODFR)"
 short: "ODFR"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20070101-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto fondiario rurale
 211.412.110
 
 (ODFR)
-del 4 ottobre 1993 (Stato 5 dicembre 2006)
+del 4 ottobre 1993 (Stato 1° settembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 7 capoverso 1, 10 capoverso 2 e 86 capoverso 2 della legge
@@ -44,11 +44,9 @@ Art. 24
 
 Stima5
 
-1 Le
+1 Le istruzioni per la stima del valore di reddito agricolo figurano nell’alle-
 
-istruzioni per la stima del valore di reddito agricolo figurano
-nell’allegato 1.6
-
+gato 1.6
 2 Le norme e le aliquote dell’allegato 1 sono vincolanti per gli organi di
 
 stima.7
@@ -94,53 +92,94 @@ dell’ordinanza del 7 dicembre 19989 sulla terminologia agricola.
 2 A completamento del capoverso 1 occorre tener conto dei seguenti sup-
 
 plementi e coefficienti:
-a. supplemento patate
+a.
+
+supplemento patate
 
 0.045 USM/ha
 
-b. supplemento bacche, piante medicinali e
+b.
+
+supplemento bacche, piante medicinali e
 aromatiche
 
 0.300 USM/ha
 
-c. supplemento vigna con torchiatura in proprio 0.300 USM/ha
-d. supplemento coltura di alberi di Natale
+c.
+
+supplemento vigna con torchiatura in proprio
+
+0.300 USM/ha
+
+d.
+
+supplemento coltura di alberi di Natale
 
 0.045 USM/ha
 
-e. foresta di proprietà dell’azienda
+e.
+
+supplemento serra con fondamenta fisse
+
+0.900 USM/ha
+
+f.
+
+supplemento tunnel o letti di forzatura
+
+0.450 USM/ha
+
+g.
+
+foresta di proprietà dell’azienda
 
 0.012 USM/ha
 
-f. vacche da latte in un’azienda d’estivazione
+h.
 
-0.015/carico normale
+vacche da latte in un’azienda d’estivazione
 
-g. animali da reddito in un’azienda d’estivazione 0.010/carico normale
-3 Gli animali propri o di terzi secondo il capoverso 2 lettere f e g custoditi in
+0.015/carico
+normale
+
+i.
+
+animali da reddito in un’azienda d’estivazione
+
+0.010/carico
+normale.10
+
+3 Gli animali propri o di terzi secondo il capoverso 2 lettere h e i custoditi in
 
 aziende d’estivazione possono essere computati soltanto se l’azienda
 d’estivazione facente parte dell’azienda agricola è gestita a proprio rischio e
-pericolo.
+pericolo.11
 4 Il supplemento per la trasformazione, in impianti già esistenti del primo
 stadio di lavorazione, di prodotti abituali nella regione è calcolato in USM in
 base al lavoro effettivo.
-5 Per l’attività nelle serre, il supplemento è calcolato in USM in base al
-
-lavoro effettivo.
 
 8
 9
+10
+11
 
 2
 
 Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4539).
 RS 910.91
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3587).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3587).
 
 Diritto fondiario rurale
 
 211.412.110
+
+5 Per colture dell’orticoltura produttrice si applicano per analogia i coeffi-
+
+cienti e i supplementi USM secondo i capoversi 1 e 2.12
 
 Sezione 2: Menzione nel registro fondiario
 Art. 3
@@ -150,7 +189,7 @@ Eccezioni all’obbligo di menzione
 1 Le menzioni previste dall’articolo 86 capoverso 1 lettera b LDFR possono
 
 essere tralasciate solo se è stata autorizzata l’utilizzazione non agricola dei
-fondi conformemente alla legge federale del 22 giugno 197910 sulla pianificazione del territorio (LPT).
+fondi conformemente alla legge federale del 22 giugno 197913 sulla pianificazione del territorio (LPT).
 2 I fondi che fanno parte di un’azienda accessoria non agricola ai sensi del-
 
 l’articolo 3 capoverso 2 LDFR sottostanno sempre all’obbligo di menzione.
@@ -158,7 +197,7 @@ Art. 4
 
 Cancellazione d’ufficio della menzione
 
-1 Le autorità che emanano piani d’utilizzazione conformemente alla LPT11
+1 Le autorità che emanano piani d’utilizzazione conformemente alla LPT14
 
 ordinano la cancellazione d’ufficio delle menzioni se queste diventano prive
 d’oggetto in seguito a una modifica definitiva del piano d’utilizzazione.
@@ -167,8 +206,8 @@ d’oggetto in seguito a una modifica definitiva del piano d’utilizzazione.
 lettera a LDFR ordinano la cancellazione d’ufficio delle menzioni per nuovi
 fondi se esse sono divenute prive d’oggetto.
 
-Sezione 3: Coordinamento della procedura e rimedi giuridici12
-Art. 4a13
+Sezione 3: Coordinamento della procedura e rimedi giuridici15
+Art. 4a16
 
 Coordinamento della procedura
 
@@ -177,19 +216,18 @@ Coordinamento della procedura
 riale e di frazionamento e nella procedura di emanazione di una rispettiva
 decisione di accertamento o di non applicabilità della LDFR l’autorità preposta a rilasciare le autorizzazioni secondo tale legge sottopone all’autorità
 cantonale competente in materia di decisioni su progetti edilizi fuori delle
-zone edificabili (art. 25 cpv. 2 LPT14), i documenti necessari per pronunciare
+zone edificabili (art. 25 cpv. 2 LPT17), i documenti necessari per pronunciare
 una decisione, se su un fondo in questione esiste un edificio o un impianto e
 quest’ultimo si trova fuori della zona edificabile ai sensi del diritto in materia di pianificazione territoriale.
-2 L’autorità competente ad accordare l’autorizzazione in siffatti casi decide
-soltanto se è data una decisione in materia di pianificazione del territorio
-cresciuta in giudicato nella quale sia stata riconosciuta la legalità dell’utilizzazione del rispettivo edificio o impianto.
-
-10
-11
 12
 13
 14
+15
+16
+17
 
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3587).
 RS 700
 RS 700
 Originario avanti l’art. 5. Nuovo testo giusta l’art. 51 dell’O del 28 giu. 2000
@@ -204,6 +242,9 @@ RS 700
 
 Disposizioni di complemento e d’applicazione del CC
 
+2 L’autorità competente ad accordare l’autorizzazione in siffatti casi decide
+soltanto se è data una decisione in materia di pianificazione del territorio
+cresciuta in giudicato nella quale sia stata riconosciuta la legalità dell’utilizzazione del rispettivo edificio o impianto.
 3 Non è necessario procedere al coordinamento delle procedure se è palese
 
 che:
@@ -218,13 +259,13 @@ il fondo in questione deve rimanere assoggettato alla LDFR.
 
 Art. 5
 
-Competenza dell’Ufficio federale di giustizia15
+Competenza dell’Ufficio federale di giustizia18
 
 1 L’Ufficio federale di giustizia è autorizzato a presentare ricorso davanti al
 
 Tribunale federale contro le decisioni su ricorso pronunciate dall’autorità
 cantonale di ultima istanza che si fondano sulla LDFR o la legge federale del
-4 ottobre 198516 sull’affitto agricolo.17
+4 ottobre 198519 sull’affitto agricolo.20
 2 Le decisioni pronunciate dall’autorità cantonale di ultima istanza devono
 
 essere notificate all’Ufficio federale di giustizia.
@@ -236,34 +277,34 @@ Diritto previgente: abrogazione
 
 Sono abrogati:
 
-15
-16
-17
-
 18
 19
 20
+
 21
+22
+23
+24
 
 4
 
 a.
 
-l’ordinanza del 28 dicembre 195118 concernente la stima dei poderi e
+l’ordinanza del 28 dicembre 195121 concernente la stima dei poderi e
 dei fondi agricoli;
 
 b.
 
-l’ordinanza del 16 novembre 194519 su lo sdebitamento di poderi
+l’ordinanza del 16 novembre 194522 su lo sdebitamento di poderi
 agricoli;
 
 c.
 
-l’ordinanza del 16 novembre 194520 intesa a prevenire l’indebitamento eccessivo dei beni immobili agricoli;
+l’ordinanza del 16 novembre 194523 intesa a prevenire l’indebitamento eccessivo dei beni immobili agricoli;
 
 d.
 
-gli articoli 37 a 44 del regolamento del 30 ottobre 191721 concernente il pegno sul bestiame.
+gli articoli 37 a 44 del regolamento del 30 ottobre 191724 concernente il pegno sul bestiame.
 
 Introdotto dall’art. 51 dell’O del 28 giu. 2000 sulla pianificazione del territorio,
 in vigore dal 1° set. 2000 (RS 700.1).
@@ -284,28 +325,27 @@ Art. 7
 
 Modificazione del diritto previgente
 
-1. Il regolamento del 22 febbraio 191022 per il registro fondiario
+1. Il regolamento del 22 febbraio 191025 per il registro fondiario
 è modificato come segue:
 Art. 71 cpv. 1
-...
+…
 Art. 71c
 Abrogato
-2. L’ordinanza dell’11 febbraio 198723 concernente la determinazione dei
+2. L’ordinanza dell’11 febbraio 198726 concernente la determinazione dei
 fitti agricoli è modificata come segue:
 Art. 1 cpv. 2
-...
+…
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
-22
-23
+25
+26
 
-RS 211.432.1. La modifica qui appresso è stata inserita nel testo
-menzionato.
-RS 221.213.221. La modifica qui appresso è stata inserita nel testo menzionato.
+RS 211.432.1. La modifica qui appresso è inserita nel testo menzionato.
+RS 221.213.221. La modifica qui appresso è inserita nel testo menzionato.
 
 5
 
@@ -313,9 +353,9 @@ RS 221.213.221. La modifica qui appresso è stata inserita nel testo menzionato.
 
 Disposizioni di complemento e d’applicazione del CC
 
-Allegato 124
+Allegato 127
 
-24
+27
 
 6
 
@@ -326,12 +366,12 @@ pubblicazioni federali, 3003 Berna (vedi RU 1995 1147, 2003 4539).
 Diritto fondiario rurale
 
 211.412.110
-Allegato 225
+Allegato 228
 
-25
+28
 
-Introdotto dal n. II dell’O del 25 ott. 1995 (RU 1995 5147). Abrogato dal n.
-II cpv. 2 dell’O del 26 nov. 2003, con effeto il 1° gen. 2004 (RU 2003 4539).
+Introdotto dal n. II dell’O del 25 ott. 1995 (RU 1995 5147). Abrogato dal n. II
+cpv. 2 dell’O del 26 nov. 2003, con effeto il 1° gen. 2004 (RU 2003 4539).
 
 7
 
