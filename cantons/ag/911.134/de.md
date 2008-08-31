@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "911.134"
 title: "Verordnung über land- und forstwirtschaftliche Investitions- und Betriebshilfen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1969/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/1970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/729"
 format: "pdf"
 ---
@@ -320,12 +320,12 @@ In Abweichung von § 3 Abs. 1 dieser Verordnung können Darlehen für Nebenerwer
 zes auch an Nebenerwerbsbetriebe ausgerichtet werden.
 § 22
 1
-Es werden Darlehen zwischen Fr. 5'000.– und Fr. 100'000.– gewährt. Höhe der
+Es werden Darlehen zwischen Fr. 5'000.– und Fr. 200'000.– gewährt. Höhe der
 der
 Für Massnahmen gemäss § 29 Abs. 2 lit. a des Landwirtschaftsgesetzes Darlehen,
 Tilgungsrate und
-beträgt die Darlehenssumme höchstens Fr. 50'000.–.
 des Zinsfusses
+beträgt die Darlehenssumme höchstens Fr. 100'000.–. 1)
 2
 Darlehen werden nach Möglichkeit pauschal ausgerichtet und in der
 Regel zinslos gewährt.
@@ -350,13 +350,16 @@ Veränderung der wirtschaftlichen Verhältnisse des Schuldners oder der Herabset
 von Tilgungsrate
 Schuldnerin des Darlehens ein, können die Tilgungsrate und der Zinsfuss und Zinsfuss
 erhöht oder herabgesetzt werden.
-§ 25
-Übersteigen die Darlehen die Höhe des halben Ertragswertes, sind die Kontrolle
-Einkommens- und Vermögensverhältnisse der Schuldnerinnen oder
-Schuldner der Darlehen auf Grund einer Buchhaltung zu kontrollieren.
+
+1) Fassung gemäss Verordnung vom 25. Juni 2008, in Kraft seit 1. September 2008
+
+(AGS 2008 S. 285).
+
 7
 
 911.134
+
+Kontrolle
 
 Kündigung
 
@@ -367,6 +370,10 @@ Unterhaltspflicht
 
 V land- und forstwirtschaftliche Investitions- und Betriebshilfen
 
+§ 25
+Übersteigen die Darlehen die Höhe des halben Ertragswertes, sind die
+Einkommens- und Vermögensverhältnisse der Schuldnerinnen oder
+Schuldner der Darlehen auf Grund einer Buchhaltung zu kontrollieren.
 § 26
 1
 Darlehen können unter Einhaltung einer Kündigungsfrist von wenigstens
