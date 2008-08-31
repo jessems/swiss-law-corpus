@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.4.21"
 title: "Verordnung über die Entschädigung der Schulleiterinnen und Schulleiter des Kindergartens und der Primarschule"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23829/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/23831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5383"
 format: "pdf"
 ---
@@ -45,6 +45,7 @@ Certaines catégories d’enseignants et enseignantes (formateur praticien ou
 formatrice praticienne HEP, formateur ou formatrice dans le projet Fri-Tic)
 reçoivent une indemnité en sus de leur traitement, à condition qu’ils aient
 suivi une formation certifiée.
+
 1
 
 415.4.21
@@ -60,16 +61,17 @@ du sport,
 Arrête :
 Art. 1
 1 Les responsables d’école primaire ayant suivi une formation certifiée et
-reconnue par la Direction de l’instruction publique, de la culture et du
-sport reçoivent, en sus du traitement fixé dans la classe attribuée à la
-fonction, une indemnité pour les unités de décharge octroyées par le
-canton.
+reconnue par la Direction de l’instruction publique, de la culture et du sport
+reçoivent, en sus du traitement fixé dans la classe attribuée à la fonction,
+une indemnité pour les unités de décharge octroyées par le canton.
 2 Pour un taux d’activité en tant que responsable d’école primaire de 5,6
 unités hebdomadaires, l’indemnité se monte à 314 fr. 30 par mois (3771 fr.
 60 par année, indice 105,4 pts, base mai 2000 = 100 pts).
 3 L’indemnité est payée au prorata du nombre d’unités attribuées au
-responsable d’école primaire. Elle ne peut toutefois dépasser le montant
-correspondant à 8,5 unités.
+responsable d’école primaire, jusqu’à un maximum de 8,5 unités de
+décharge. Lorsque la décharge est supérieure à 8,5 unités, un montant de 15
+francs (indice 107,8 pts ; base mai 2000 = 100 pts) par unité supplémentaire
+est versé.
 4 L’indemnité est soumise au renchérissement et est assurée auprès de la
 Caisse de prévoyance du personnel de l’Etat.
 Art. 2
