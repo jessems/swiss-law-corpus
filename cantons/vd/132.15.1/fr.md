@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "132.15.1"
 title: "TABLEAU des 19 districts et des 376 communes du Canton de Vaud"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/133090/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/133095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23710"
 format: "pdf"
 ---
 
-Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.09.2008 (en vigueur)
+Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.01.2009 (en vigueur)
 
 TABLEAU
 des 19 districts et des 375 communes du Canton de Vaud
@@ -221,7 +221,7 @@ Division du territoire
 
 Art. 5
 
-DISTRICT D'ECHALLENS (29 communes)
+DISTRICT D'ECHALLENS (28 communes) 11
 
 1
 
@@ -254,8 +254,6 @@ Goumoens-la-Ville
 91
 Goumoens-le-Jux
 92
-Malapalud
-93
 Morrens (Vaud)
 94
 Naz
@@ -307,6 +305,7 @@ Romairon
 Sainte-Croix
 Vaugondry
 Villars-Burquin
+Art. 7
 
 107
 108
@@ -329,11 +328,6 @@ Villars-Burquin
 125
 126
 
-132.15.1
-Art. 7
-
-Tableau des districts et des communes
-
 DISTRICT DE LAUSANNE (12 communes)
 
 1
@@ -350,7 +344,6 @@ Prilly
 Pully
 Renens (Vaud)
 Romanel-sur-Lausanne
-Art. 8
 
 127
 128
@@ -364,6 +357,11 @@ Art. 8
 136
 137
 138
+
+132.15.1
+Art. 8
+
+Tableau des districts et des communes
 
 DISTRICT DE LA VALLEE (3 communes)
 
@@ -393,6 +391,7 @@ Rivaz
 Saint-Saphorin (Lavaux)
 Savigny
 Villette (Lavaux)
+Art. 10
 
 142
 143
@@ -406,12 +405,6 @@ Villette (Lavaux)
 151
 152
 153
-
-132.15.1
-
-Division du territoire
-
-Art. 10
 
 DISTRICT DE MORGES ( 34 communes) 1
 
@@ -488,9 +481,10 @@ Yens
 188
 
 132.15.1
-Art. 11
 
-Tableau des districts et des communes
+Division du territoire
+
+Art. 11
 
 DISTRICT DE MOUDON (32 communes)
 
@@ -528,7 +522,6 @@ Thierrens
 Villars-le-Comte
 Villars-Mendraz
 Vucherens
-Art. 12
 
 190
 191
@@ -562,6 +555,11 @@ Art. 12
 219
 220
 221
+
+132.15.1
+Art. 12
+
+Tableau des districts et des communes
 
 DISTRICT DE NYON (32 communes)
 
@@ -599,6 +597,7 @@ Signy-Avenex
 Tannay
 Trélex
 Vich
+Art. 13
 
 222
 223
@@ -633,12 +632,6 @@ Vich
 251
 253
 
-132.15.1
-
-Division du territoire
-
-Art. 13
-
 DISTRICT D'ORBE (25 communes) 3
 
 1
@@ -668,7 +661,6 @@ Valeyres-sous-Rances
 Vallorbe
 Vaulion
 Vuiteboeuf
-Art. 14
 
 255
 256
@@ -696,6 +688,12 @@ Art. 14
 278
 279
 
+132.15.1
+
+Division du territoire
+
+Art. 14
+
 DISTRICT D'ORON (22 communes) 6
 
 1
@@ -722,6 +720,7 @@ Ropraz
 Servion
 Vuibroye
 Vulliens
+Art. 15
 
 280
 281
@@ -745,11 +744,6 @@ Vulliens
 298
 301
 302
-
-132.15.1
-Art. 15
-
-Tableau des districts et des communes
 
 DISTRICT DE PAYERNE (18 communes) 8
 
@@ -824,7 +818,6 @@ Perroy
 Rolle
 Tartegnin
 Vinzel
-Art. 18
 
 326
 327
@@ -840,6 +833,11 @@ Art. 18
 337
 338
 
+132.15.1
+Art. 18
+
+Tableau des districts et des communes
+
 DISTRICT DE VEVEY (10 communes) 2
 
 1
@@ -854,6 +852,7 @@ Montreux
 Saint-Légier-La Chiésaz
 Vevey
 Veytaux
+Art. 19
 
 339
 340
@@ -865,12 +864,6 @@ Veytaux
 346
 348
 349
-
-Division du territoire
-
-Art. 19
-
-132.15.1
 
 DISTRICT D'YVERDON (36 communes) 7, 10
 
@@ -957,7 +950,7 @@ Tableau des modifications ( TDiCom )
 132.15.1
 
 en vigueur
-Etat au 01.09.2008
+Etat au 01.01.2009
 
 Tableau des 19 districts et des 375 communes du Canton de
 Vaud (TDiCom)
@@ -988,7 +981,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 10
 
 132.15.1-02
@@ -1009,7 +1002,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 18
 
 132.15.1-03
@@ -1030,7 +1023,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 13
 
 132.15.1-04
@@ -1051,7 +1044,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 4
 
 132.15.1-05
@@ -1072,7 +1065,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 3
 
 132.15.1-06
@@ -1092,7 +1085,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 14
 
 132.15.1-07
@@ -1112,7 +1105,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 19
 
 132.15.1-08
@@ -1133,7 +1126,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 15
 
 132.15.1-09
@@ -1162,7 +1155,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 3
 
 132.15.1-10
@@ -1184,7 +1177,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 19
 
 132.15.1-11
@@ -1193,19 +1186,20 @@ modif. en
 
 (RA/FAO 15.07.2008)
 
-ev le 01.01.2009
+ev le 01.09.2008
 
 (RA/FAO 05.09.2008)
 
 bloc le 01.07.2008
 Actes liés
-Cette modification résulte du décret du 01.07.2008 sur la fusion des Communes d'Assens et de Malapalud (RL 132.15.1)
+Cette modification résulte du décret du 01.07.2008 sur la fusion des communes d'Assens et de Malapalud, devenues Assens, dès le 01.01.2009
 Art.
 Alinéa(s)
 En vigueur le
 Etat
+01.01.2009
 Modification
-historique article
+historique
 5
 
 132.15.1
