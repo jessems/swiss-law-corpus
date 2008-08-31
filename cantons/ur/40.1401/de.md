@@ -1,236 +1,166 @@
 ---
 jurisdiction: "UR"
 number: "40.1401"
-title: "GESETZ über die Staatshilfe bei Elementarschäden"
+title: "Gesetz über die Staatshilfe bei Elementarschäden"
 lang: "de"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/87670/de"
+version: "2008-09-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.1401/versions/916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17780"
-format: "pdf"
+format: "lexwork"
 ---
 
 40.1401
-GESETZ
-über die Staatshilfe bei Elementarschäden
-(vom 6. Dezember 1964; Stand am 1. Januar 2007)
+
+Gesetz<br>über die Staatshilfe bei Elementarschäden
+
+Vom 06.12.1964 (Stand 01.09.2008)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 44 und 48 der Kantonsverfassung,
+
+gestützt auf Artikel 44 und 48 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-I.
 
-Voraussetzungen des Hilfsanspruches
+# 1 Voraussetzungen des Hilfsanspruches
 
-a) Im allgemeinen
-Artikel 1
+## 1.1 Im allgemeinen
 
-Grundsatz
+###### Artikel 1 Grundsatz
 
-Wenn ein Kantonseinwohner durch ausserordentliche Naturereignisse auf
-Kantonsgebiet in Not gerät, hat er Anspruch auf Staatshilfe innert den Grenzen des gegenwärtigen Gesetzes.
-b) Persönliche Voraussetzungen
-Artikel 2
+<sup>1</sup> Wenn ein Kantonseinwohner durch ausserordentliche Naturereignisse auf Kantonsgebiet in Not gerät, hat er Anspruch auf Staatshilfe innert den Grenzen des gegenwärtigen Gesetzes.
 
-Natürliche Personen
+## 1.2 Persönliche Voraussetzungen
 
-Als Kantonseinwohner gilt jede natürliche Person, die im Kanton ihren
-Wohnsitz hat oder hier als Aufenthalter wohnt.
-Artikel 3
+###### Artikel 2 Natürliche Personen
 
-Juristische Personen
+<sup>1</sup> Als Kantonseinwohner gilt jede natürliche Person, die im Kanton ihren Wohnsitz hat oder hier als Aufenthalter wohnt.
 
-Für Schaden am Eigentum öffentlich-rechtlicher Körperschaften und Anstalten (Bund, Kanton, Korporationen, Gemeinden, Allmendbürgergemeinden)
-sowie für Schaden an Eigentum von juristischen Personen des privaten
-oder kirchlichen Rechts besteht kein Anspruch, mit Ausnahme von Alp- und
-Weggenossenschaften und ähnlichen Organisationen, sofern sie auf reiner
-Selbsthilfe von Personen nach Artikel 1 hievor beruhen.
+###### Artikel 3 Juristische Personen
 
-1
+<sup>1</sup> Für Schaden am Eigentum öffentlich-rechtlicher Körperschaften und Anstalten (Bund, Kanton, Korporationen, Gemeinden, Allmendbürgergemeinden) sowie für Schaden an Eigentum von juristischen Personen des privaten oder kirchlichen Rechts besteht kein Anspruch, mit Ausnahme von Alp- und Weggenossenschaften und ähnlichen Organisationen, sofern sie auf reiner Selbsthilfe von Personen nach Artikel 1 hievor beruhen.
 
-40.1401
-c) Objektive Voraussetzungen
-Artikel 4
+## 1.3 Objektive Voraussetzungen
 
-Begriff des Elementarschadens
+###### Artikel 4 Begriff des Elementarschadens
 
-1 Die Hilfe wird gewährt bei Elementarschäden an Grundstücken, die her-
+<sup>1</sup> Die Hilfe wird gewährt bei Elementarschäden an Grundstücken, die hervorgerufen sind durch Naturereignisse, deren sich der Geschädigte nicht oder nicht genügend erwehren konnte, wie Überschwemmungen, Lawinen, Bergsturz, Erdbeben, Sturm, Blitzschlag usw. Geschädigter kann der Eigentümer oder der Nutzungsberechtigte sein.
 
-vorgerufen sind durch Naturereignisse, deren sich der Geschädigte nicht
-oder nicht genügend erwehren konnte, wie Überschwemmungen, Lawinen,
-Bergsturz, Erdbeben, Sturm, Blitzschlag usw. Geschädigter kann der Eigentümer oder der Nutzungsberechtigte sein.
-2 Ausser Betracht fallen dagegen namentlich: Kulturschäden infolge Dürre,
-Nässe, Frost, Schäden zufolge mangelhafter Anlagen, wie überhaupt Schäden, die durch direkte oder indirekte menschliche Einwirkung verursacht
-sind.
-Artikel 5
+<sup>2</sup> Ausser Betracht fallen dagegen namentlich: Kulturschäden infolge Dürre, Nässe, Frost, Schäden zufolge mangelhafter Anlagen, wie überhaupt Schäden, die durch direkte oder indirekte menschliche Einwirkung verursacht sind.
 
-Unversicherbarkeit
+###### Artikel 5 Unversicherbarkeit
 
-1 Es fallen nur unversicherbare Schäden in Betracht.
-2 Ausnahmsweise können auch versicherbare, aber unverschuldet nicht ver-
+<sup>1</sup> Es fallen nur unversicherbare Schäden in Betracht.
 
-sicherte Schäden einbezogen werden.
-Artikel 6
+<sup>2</sup> Ausnahmsweise können auch versicherbare, aber unverschuldet nicht versicherte Schäden einbezogen werden.
 
-Bedürftigkeitsprinzip
+###### Artikel 6 Bedürftigkeitsprinzip
 
-1 Ein Hilfsanspruch entsteht nur insoweit, als der Anspruchsberechtigte bzw.
+<sup>1</sup> Ein Hilfsanspruch entsteht nur insoweit, als der Anspruchsberechtigte bzw. seine Familiengemeinschaft durch das Schadenereignis in Notlage versetzt wird.
 
-seine Familiengemeinschaft durch das Schadenereignis in Notlage versetzt
-wird.
-2 Massgebend für die Beurteilung der Notlage sind: die Höhe des Schadens, die finanzielle Lage des Geschädigten sowie dessen Familien- und
-Verdienstverhältnisse.
-II. Bemessung des Hilfsbeitrages
-Artikel 7
+<sup>2</sup> Massgebend für die Beurteilung der Notlage sind: die Höhe des Schadens, die finanzielle Lage des Geschädigten sowie dessen Familien- und Verdienstverhältnisse.
 
-Schadensumme
+# 2 Bemessung des Hilfsbeitrages
 
-1 Die Schadensumme wird durch die Schätzung nach Artikel 14 und 15 hier-
+###### Artikel 7 Schadensumme
 
-nach festgesetzt.
-Regierungsrat kann für diese Schätzung ein Reglement aufstellen
-oder die Schätzung nach der Wegleitung für den eidgenössischen Fonds als
-anwendbar erklären.
+<sup>1</sup> Die Schadensumme wird durch die Schätzung nach Artikel 14 und 15 hiernach festgesetzt.
 
-2 Der
+<sup>2</sup> Der Regierungsrat kann für diese Schätzung ein Reglement aufstellen oder die Schätzung nach der Wegleitung für den eidgenössischen Fonds als anwendbar erklären.
 
-Artikel 8
+###### Artikel 8 Beitragssatz
 
-Beitragssatz
+<sup>1</sup> Der Hilfsbeitrag beträgt je nach den Verhältnissen bis höchstens 25 Prozent der Schadensumme.
 
-1 Der Hilfsbeitrag beträgt je nach den Verhältnissen bis höchstens 25 % der
+<sup>2</sup> In ganz besonderen Härtefällen, z.B. wenn Verlust an Menschenleben und dadurch Not in der Familiengemeinschaft eintritt, kann in Abweichung von Absatz 1 der Ansatz von 25 Prozent auch angemessen überschritten werden.
 
-Schadensumme.
+<sup>3</sup> Schäden unter 100 Franken werden nicht berücksichtigt.
 
-2
+# 3 Rechtsnatur des Hilfsanspruchs
 
-40.1401
-2 In ganz
+###### Artikel 9 Subsidiarität des Hilfsanspruchs
 
-besonderen Härtefällen, z. B. wenn Verlust an Menschenleben
-und dadurch Not in der Familiengemeinschaft eintritt, kann in Abweichung
-von Absatz 1 der Ansatz von 25 % auch angemessen überschritten werden.
-3 Schäden unter Fr. 100.— werden nicht berücksichtigt.
-III. Rechtsnatur des Hilfsanspruchs
-Artikel 9
+<sup>1</sup> Der Staatsbeitrag darf nicht zu einer Bereicherung führen. Er ist zu kürzen oder ganz zu streichen, wenn die Notlage mit andern Mitteln gemildert oder behoben wird.
 
-Subsidiarität des Hilfsanspruchs
+###### Artikel 10 Zweckbindung
 
-Der Staatsbeitrag darf nicht zu einer Bereicherung führen. Er ist zu kürzen
-oder ganz zu streichen, wenn die Notlage mit andern Mitteln gemildert oder
-behoben wird.
-Artikel 10
+<sup>1</sup> Der Staatsbeitrag ist unpfändbar. Er darf nicht mit Ansprüchen gegen die Betroffenen verrechnet werden, ausser es handle sich um solche Ansprüche, die aus Massnahmen zur Behebung der Notlage entstanden sind.
 
-Zweckbindung
+<sup>2</sup> Der Beitrag ist zur Behebung der Notlage zu verwenden. Auszahlung an die Grundpfandgläubiger kann im Beitragsentscheid geordnet werden.
 
-1 Der Staatsbeitrag ist unpfändbar. Er darf nicht mit Ansprüchen gegen die
+# 4 Bereitstellung der Mittel
 
-Betroffenen verrechnet werden, ausser es handle sich um solche Ansprüche, die aus Massnahmen zur Behebung der Notlage entstanden sind.
-2 Der Beitrag ist zur Behebung der Notlage zu verwenden. Auszahlung an
-die Grundpfandgläubiger kann im Beitragsentscheid geordnet werden.
-IV. Bereitstellung der Mittel
-Artikel 11
+###### Artikel 11 Hilfsfonds und Zusatzkredite
 
-Hilfsfonds und Zusatzkredite
+<sup>1</sup> Der Durchführung dieses Gesetzes dient der durch das Gesetz vom 5. Mai 1918 betreffend Staatshilfe bei Elementarschäden geschaffene Hilfsfonds.
 
-1 Der Durchführung dieses Gesetzes dient der durch das Gesetz vom 5. Mai
+<sup>2</sup> Der Hilfsfonds wird geäufnet:
 
-1918 betreffend Staatshilfe bei Elementarschäden geschaffene Hilfsfonds.
+- a) aus seinen Erträgnissen
+- b) aus der jährlich vom Landrat vorzunehmenden Zuweisung
+- c) aus allfälligen Schenkungen, Sammlungen und Zuwendungen gemeinnütziger Institutionen
 
-2 Der Hilfsfonds wird geäufnet:
+<sup>3</sup> Im Bedarfsfalle beschliesst die zuständige Behörde den erforderlichen Zusatzkredit aus allgemeinen Staatsmitteln.
 
-a) aus seinen Erträgnissen;
-b) aus der jährlich vom Landrat vorzunehmenden Zuweisung;
-c) aus allfälligen Schenkungen, Sammlungen und Zuwendungen gemeinnütziger Institutionen.
-3 Im Bedarfsfalle beschliesst die zuständige Behörde den erforderlichen Zusatzkredit aus allgemeinen Staatsmitteln.
-Artikel 12
+###### Artikel 12 Gabensammlung
 
-Gabensammlung
+<sup>1</sup> Der Regierungsrat kann eine Gabensammlung anordnen. Deren Ergebnis ist vorweg zu verwenden.
 
-Der Regierungsrat kann eine Gabensammlung anordnen. Deren Ergebnis
-ist vorweg zu verwenden.
+# 5 Verfahren
 
-3
+###### Artikel 13 Gesuchstellung
 
-40.1401
-V. Verfahren
-Artikel 13
+<sup>1</sup> Wer infolge Schadenfall Anspruch auf Staatshilfe erhebt, hat sein Gesuch spätestens 20 Tage nach Wahrnehmung der Schädigung dem Gemeinderat derjenigen Gemeinde, in welcher sich das betroffene Grundstück befindet, einzureichen.
 
-Gesuchstellung
+<sup>2</sup> In ausserordentlichen Fällen kann auch eine verspätete Gesuchstellung angenommen werden.
 
-1 Wer infolge Schadenfall Anspruch auf Staatshilfe erhebt, hat sein Gesuch
+###### Artikel 14 Schätzung
 
-spätestens 20 Tage nach Wahrnehmung der Schädigung dem Gemeinderat
-derjenigen Gemeinde, in welcher sich das betroffene Grundstück befindet,
-einzureichen.
-2 In ausserordentlichen Fällen kann auch eine verspätete Gesuchstellung
-angenommen werden.
-Artikel 14
+<sup>1</sup> Der Gemeinderat hat den Schaden innert 14 Tagen unentgeltlich zu schätzen. Nur ausserordentliche Umstände rechtfertigen eine Verspätung der Schätzung.
 
-Schätzung
+<sup>2</sup> Hernach ist das Gesuch, begleitet von einem Bericht nach Formular, an das Kantonsforstamt zuhanden des Regierungsrates weiterzuleiten.
 
-1 Der Gemeinderat hat den Schaden innert 14 Tagen unentgeltlich zu schät-
+###### Artikel 15 Prüfung durch Landwirtschaftsdirektion
 
-zen. Nur ausserordentliche Umstände rechtfertigen eine Verspätung der
-Schätzung.
-2 Hernach ist das Gesuch, begleitet von einem Bericht nach Formular, an
-das Kantonsforstamt zuhanden des Regierungsrates weiterzuleiten.
-Artikel 15
+<sup>1</sup> Die Landwirtschaftsdirektion kann die Schätzungen nachprüfen lassen und in bedeutenderen Fällen die Nachprüfung an ausserhalb der Verwaltung stehende Experten übertragen. Diese Nachprüfung hat innert Monatsfrist zu erfolgen.
 
-Prüfung durch Landwirtschaftsdirektion
+###### Artikel 16 \* Entscheid
 
-Die Landwirtschaftsdirektion kann die Schätzungen nachprüfen lassen und
-in bedeutenderen Fällen die Nachprüfung an ausserhalb der Verwaltung
-stehende Experten übertragen. Diese Nachprüfung hat innert Monatsfrist zu
-erfolgen.
-Artikel 161
+<sup>1</sup> Über die Gewährung des Beitrages und dessen Höhe entscheidet der Regierungsrat.
 
-Entscheid
+###### Artikel 17 Auszahlung
 
-Über die Gewährung des Beitrages und dessen Höhe sowie über allfällige
-Nebenpunkte entscheidet der Regierungsrat endgültig.
-Artikel 17
+<sup>1</sup> Die Auszahlung des Staatsbeitrages erfolgt durch die Staatskasse nach Weisung der Landwirtschaftsdirektion, entweder an den Geschädigten oder an das Grundbuchamt für Rechnung der Grundpfandgläubiger zur Auszahlung unter Abschreibung vom betreffenden Pfandtitel.
 
-Auszahlung
+<sup>2</sup> Die Auszahlung an das Grundbuchamt für Rechnung der Grundpfandgläubiger fällt nur in Betracht, wenn vor Erledigung des Schadenfalles ein diesbezügliches Gesuch gestellt wird, das nach dem Zweck der Staatshilfe für Elementarschäden begründet erscheint.
 
-1 Die Auszahlung des Staatsbeitrages erfolgt durch die Staatskasse nach
+# 6 Verwaltung des Hilfsfonds
 
-Weisung der Landwirtschaftsdirektion, entweder an den Geschädigten oder
-an das Grundbuchamt für Rechnung der Grundpfandgläubiger zur Auszahlung unter Abschreibung vom betreffenden Pfandtitel.
-2 Die Auszahlung an das Grundbuchamt für Rechnung der Grundpfandgläubiger fällt nur in Betracht, wenn vor Erledigung des Schadenfalles ein diesbezügliches Gesuch gestellt wird, das nach dem Zweck der Staatshilfe für
-Elementarschäden begründet erscheint.
+###### Artikel 18 Verwaltung
 
-___________
-1
+<sup>1</sup> Der Hilfsfonds wird von der Staatskasse verwaltet und ist in der Staatsrechnung als Spezialfonds zu behandeln. Die Mittel des Fonds sind ausschliesslich in inländischen Wertpapieren mit Staatsgarantie anzulegen.
 
-Fassung gemäss VA vom 17. Mai 1992, in Kraft seit 1. Juni 1995
+# 7 Schlussbestimmungen
 
-4
+###### Artikel 19 Inkrafttreten
 
-40.1401
-VI. Verwaltung des Hilfsfonds
-Artikel 18
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf den 1. Januar 1965 in Kraft.
 
-Verwaltung
+###### Artikel 20 Aufhebung alten Rechts
 
-Der Hilfsfonds wird von der Staatskasse verwaltet und ist in der Staatsrechnung als Spezialfonds zu behandeln. Die Mittel des Fonds sind ausschliesslich in inländischen Wertpapieren mit Staatsgarantie anzulegen.
-VII.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz vom 5. Mai 1918 betreffend Staatshilfe bei Elementarschäden mit seinen Abänderungen und Ergänzungen ausser Kraft.
 
-Schlussbestimmungen
+AB 05.11.1964
 
-Artikel 19
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 06.12.1964 | 01.01.1965 | Erlass | Erstfassung | AB 05.11.1964 |
+| 01.06.2008 | 01.09.2008 | Artikel 16 | totalrevidiert | AB 25.04.2008 |
 
-Dieses Gesetz tritt nach Annahme durch das Volk auf den 1. Januar 1965 in
-Kraft.
-Artikel 20
+# Änderungstabelle - Nach Artikel
 
-Aufhebung alten Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz vom 5. Mai 1918 betreffend Staatshilfe bei Elementarschäden mit seinen Abänderungen und Ergänzungen ausser Kraft.
-Altdorf, den 6. Dezember 1964
-Im Namen des Volkes des Kantons Uri
-Der Landammann: Dr. Alfred Weber
-Der Kanzleidirektor: Dr. Hans Muheim
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.1964 | 01.01.1965 | Erstfassung | AB 05.11.1964 |
+| Artikel 16 | 01.06.2008 | 01.09.2008 | totalrevidiert | AB 25.04.2008 |
