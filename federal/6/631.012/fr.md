@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080801-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er août 2008)
+du 4 avril 2007 (Etat le 1er septembre 2008)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -782,7 +782,7 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 (RO 2007 4645), du 31 oct. 2007 (RO 2007 5257), du DFF du 17 déc. 2007
 (RO 2008 3), de la DGD du 27 fév. 2008 (RO 2008 687), de la DGD du 29 mai 2008
 (RO 2008 2625), du DFF du 30 juin 2008 (RO 2008 3157), de la DGD du 30 juin 2008,
-(RO 2008 3219) et du 28 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3677).
+(RO 2008 3219), du 28 juillet 2008 (RO 2008 3677) et du 29 août 2008, en vigueur depuis le 1er sept. 2008 (RO 2008 4147).
 RS 632.10 annexe
 
 11
@@ -1189,7 +1189,7 @@ exempt
 
 6.00
 
-4.—
+5.—
 
 631.012
 
@@ -1261,7 +1261,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-3.50
+5.—
 
 20.—
 20.—
@@ -1518,7 +1518,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-8.40
+9.60
 
 10.—
 10.—
@@ -2529,13 +2529,13 @@ leurs esters et d’acide
 gluconique
 pour le raffinage
 
-20.13
+15.36
 
-30.99
+24.78
 
 pour usages techniques
 
-6.08
+5.28
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -2544,7 +2544,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.87
+––.75
 
 pour la mise en œuvre
 industrielle
