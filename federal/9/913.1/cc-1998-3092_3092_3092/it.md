@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092"
 title: "Ordinanza del 7 dicembre 1998 sui miglioramenti strutturali nell'agricoltura (Ordinanza sui miglioramenti strutturali, OMSt)"
 short: "OMSt"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20080101-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui miglioramenti strutturali nell’agricoltura
 913.1
 
 (Ordinanza sui miglioramenti strutturali, OMSt)
-del 7 dicembre 1998 (Stato 1° gennaio 2008)
+del 7 dicembre 1998 (Stato 1° settembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 89 capoverso 2, 93 capoverso 4, 95 capoverso 2, 96 capoverso 3,
@@ -89,7 +89,7 @@ b.
 
 zona collinare, zona di montagna I
 
-1,50 USM. 8
+1,50 USM.8
 
 2 In deroga all’articolo 3 dell’ordinanza del 7 dicembre 19989 sulla terminologia
 
@@ -103,8 +103,7 @@ le superfici agricole utili al di fuori del raggio locale;
 
 b.
 
-i provvedimenti di diversificazione dell’attività nel settore agricolo e nei
-settori affini.
+i provvedimenti di diversificazione dell’attività nel settore agricolo e nei settori affini.
 
 Art. 3a11
 
@@ -203,9 +202,7 @@ Gestione di aziende
 
 non è necessaria in caso di aiuto iniziale conformemente all’articolo 106 capoverso 1
 lettera a o capoverso 2 lettera a della LAgr.
-2 In caso di grandi investimenti la loro opportunità deve risultare da una concezione
 
-aziendale. Se necessario, prima di sostenere gli investimenti occorre esporre la
 12
 13
 14
@@ -232,6 +229,9 @@ RS 211.412.11
 
 Agricoltura
 
+2 In caso di grandi investimenti la loro opportunità deve risultare da una concezione
+
+aziendale. Se necessario, prima di sostenere gli investimenti occorre esporre la
 struttura e la situazione di successione delle aziende circostanti ed esaminare adeguate ristrutturazioni nonché forme interaziendali di collaborazione.
 3 Il richiedente attesta che dopo l’investimento l’azienda può fornire la prova che le
 
@@ -283,7 +283,6 @@ applica prima al contributo e poi al credito d’investimento.25
 22
 23
 24
-25
 
 4
 
@@ -291,8 +290,6 @@ RS 910.13
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5369).
 RS 642.11
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
@@ -337,43 +334,42 @@ Art. 926
 
 Aziende in affitto
 
-1 Gli affittuari di aziende appartenenti a persone fisiche all’infuori della famiglia le
+1 Gli affittuari di aziende appartenenti a persone giuridiche o fisiche all’infuori della
 
-quali hanno un reddito e una sostanza che non superano i limiti di cui all’articolo 7
-ricevono:
+famiglia possono ricevere un aiuto agli investimenti se un diritto di superficie a sé
+stante e permanente è stabilito per almeno trent’anni e se è stato concluso un contratto di affitto agricolo di uguale durata per il resto dell’azienda; per bonifiche fondiarie ai sensi dell’articolo 14 è sufficiente un contratto di affitto di trent’anni. Il contratto di affitto deve essere annotato nel registro fondiario.
+2 Per affittuari di cui al capoverso 1 è sufficiente un diritto di superficie non a sé
+
+stante se il proprietario del fondo autorizza l’affittuario per almeno trent’anni a
+costituire un diritto di pegno immobiliare per l’ammontare del capitale di terzi
+necessario.
+3 Sempre che reddito e sostanza del locatore non superino i limiti di cui all’articolo 7, per gli affittuari di aziende appartenenti a persone fisiche all’infuori della
+famiglia basta adempiere i seguenti presupposti:
+
 a.
 
-un aiuto agli investimenti, purché sia stato stipulato un diritto di superficie di
-almeno venti anni e sia stato concluso un contratto di affitto di uguale durata
-per il resto dell’azienda; per contributi per bonifiche fondiarie ai sensi
-dell’articolo 14 è sufficiente un contratto di affitto di venti anni;
+per un aiuto agli investimenti: un diritto di superficie di almeno vent’anni e
+un contratto di affitto di uguale durata per il resto dell’azienda; per contributi
+per bonifiche fondiarie ai sensi dell’articolo 14 è sufficiente un contratto di
+affitto di vent’anni;
 
 b.
 
-un credito di investimento, purché il contratto di affitto sia annotato nel registro fondiario per la durata del credito e il proprietario si porti garante
-del credito impegnando l’oggetto del contratto d’affitto come pegno immobiliare.
+per un credito di investimento: l’annotazione del contratto di affitto nel registro fondiario per la durata del credito e la garanzia del credito da parte del
+proprietario impegnando l’oggetto del contratto d’affitto come pegno immobiliare.
 
-2 Gli affittuari di aziende appartenenti a persone all’infuori della famiglia possono
-
-ricevere un aiuto agli investimenti se un diritto di superficie a sé stante e permanente
-è stabilito per almeno 30 anni e se è stato concluso un contratto di affitto agricolo di
-uguale durata per il resto dell’azienda; per bonifiche fondiarie ai sensi dell’articolo 14 è sufficiente un contratto di affitto di trent’anni. Il contratto di affitto deve
-essere annotato nel registro fondiario.27
-3 Per affittuari di cui al capoverso 2 è sufficiente un diritto di superficie non a sé
-
-stante se il proprietario del fondo autorizza l’affittuario per almeno 30 anni a costituire un diritto di pegno immobiliare per l’ammontare del capitale di terzi necessario.
 4 Un aiuto agli investimenti è concesso conformemente ai capoversi 1–3 purché
 
 l’azienda sia ben strutturata, offra buone prospettive e assicuri un reddito agricolo
 adeguato a una famiglia contadina.
 
+25
 26
-27
 
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
 
 5
 
@@ -385,10 +381,9 @@ Art. 10
 
 Programma delle disposizioni computabile
 
-1 Gli
+1 Gli aiuti agli investimenti per le costruzioni sono concessi in funzione di un pro-
 
-aiuti agli investimenti per le costruzioni sono concessi in funzione di un
-programma delle disposizioni computabile, fondato sulla superficie agricola utile
+gramma delle disposizioni computabile, fondato sulla superficie agricola utile
 garantita a lungo termine e le possibilità di produzione. Nella valutazione sono integrate soltanto aree situate all’interno del raggio locale. Sono altresì computate le
 possibilità di estivazione.
 2 Per la fissazione del programma delle disposizioni computabile non vengono presi
@@ -400,7 +395,7 @@ mento purché ciò sia sensato ed economicamente vantaggioso.
 4 Il richiedente può realizzare un più vasto programma delle disposizioni purché
 
 siano comprovate la possibilità di finanziamento e la sopportabilità degli investimenti complessivi.
-Art. 10a28
+Art. 10a27
 
 Piccole aziende commerciali
 
@@ -429,27 +424,24 @@ la possibilità di finanziamento e la sopportabilità degli investimenti prospet
 almeno lo stesso prezzo pagato per prodotti simili nella regione di approvvigionamento dell’impresa.
 3 Un piano aziendale deve comprovare l’economicità dell’impresa.
 
-Sezione 3: Provvedimenti collettivi
-Art. 11
-
-Definizione29
-
-1 Si considerano provvedimenti collettivi:
-
-28
-29
+27
 
 6
 
 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4839).
 
 Miglioramenti strutturali
 
 913.1
 
-a.30 le bonifiche fondiarie che concernono in misura determinante almeno due
+Sezione 3: Provvedimenti collettivi
+Art. 11
+
+Definizione28
+
+1 Si considerano provvedimenti collettivi:
+
+a.29 le bonifiche fondiarie che concernono in misura determinante almeno due
 aziende agricole o due aziende dell’orticoltura esercitata a titolo professionale;
 b.
 
@@ -460,50 +452,32 @@ c.
 i progetti di sviluppo regionale e di promozione di prodotti indigeni e regionali secondo l’articolo 93 capoverso 1 lettera c LAgr (progetti di sviluppo
 regionale);
 
-d.31 i provvedimenti per le finalità di cui agli articoli 18 capoverso 2 e 49 capoverso 1 lettere b e c, che concernono in misura determinante almeno due
+d.30 i provvedimenti per le finalità di cui agli articoli 18 capoverso 2 e 49 capoverso 1 lettere b e c, che concernono in misura determinante almeno due
 aziende agricole;
-e.32 i provvedimenti per le finalità di cui all’articolo 49 capoverso 1 lettera d che
+e.31 i provvedimenti per le finalità di cui all’articolo 49 capoverso 1 lettera d che
 concernono in misura determinante almeno due aziende agricole o due
-aziende dell’orticolotura esercitata a titolo professionale.33
+aziende dell’orticolotura esercitata a titolo professionale.32
 2 Si considerano provvedimenti collettivi di ampia portata ai sensi dell’articolo 88
 
-LAgr le seguenti bonifiche fondiarie:34
+LAgr le seguenti bonifiche fondiarie:33
 a.
 
-le ricomposizioni particellari con provvedimenti strutturali (migliorie
-integrali);
+le ricomposizioni particellari con provvedimenti strutturali (migliorie integrali);
 
-b.35 i provvedimenti di cui all’articolo 14 che richiedono un importante sforzo di
+b.34 i provvedimenti di cui all’articolo 14 che richiedono un importante sforzo di
 coordinamento, costituiscono un interesse agricolo di importanza quantomeno regionale e si applicano in una zona in cui migliorie integrali non sono
 adeguate.
-Art. 11a36
 
-Progetti di sviluppo regionale
-
-1 I progetti di sviluppo regionale comprendono provvedimenti destinati:
-
-a.
-
-a creare valore aggiunto nell’agricoltura, o
-
-b.
-
-a rafforzare la cooperazione intersettoriale tra l’agricoltura e i settori affini,
-segnatamente l’artigianato, il turismo, l’economia forestale e del legno.
-
-2 Oltre ai provvedimenti menzionati nel capoverso 1, i progetti possono compren-
-
-dere anche provvedimenti volti a rispondere a questioni d’interesse pubblico che
-abbiano aspetti di tipo ecologico, sociale o culturale.
-
+28
+29
 30
 31
 32
 33
 34
-35
-36
 
+Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4839).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
 Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
@@ -514,8 +488,6 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6187).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4839).
 
 7
 
@@ -523,6 +495,25 @@ Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 
 Agricoltura
 
+Art. 11a35
+
+Progetti di sviluppo regionale
+
+1 I progetti di sviluppo regionale comprendono provvedimenti destinati:
+
+a.
+
+a creare valore aggiunto nell’agricoltura; o
+
+b.
+
+a rafforzare la cooperazione intersettoriale tra l’agricoltura e i settori affini,
+segnatamente l’artigianato, il turismo, l’economia forestale e del legno.
+
+2 Oltre ai provvedimenti menzionati nel capoverso 1, i progetti possono compren-
+
+dere anche provvedimenti volti a rispondere a questioni d’interesse pubblico che
+abbiano aspetti di tipo ecologico, sociale o culturale.
 3 I provvedimenti adottati nell’ambito di un progetto devono fondarsi su un approc-
 
 cio globale dal punto di vista del contenuto ed essere coordinati con lo sviluppo
@@ -543,15 +534,21 @@ c.
 la maggior parte dei membri dell’organizzazione promotrice è composta da
 gestori e questi detengono la maggioranza dei voti.
 
-Art. 11b37
+Art. 11b36
 
 Presupposti
 
-I presupposti per un sostegno giusta l’articolo 11 capoverso 1 lettera d sono:
-a.
+Presupposti per il sostegno secondo l’articolo 11 capoverso 1 lettere d ed e sono:37
+a.38 le aziende dei produttori, escluse le aziende dell’orticoltura esercitata a titolo
+professionale, soddisfano le condizioni di cui agli articoli 5–18 OPD39;
 
-le aziende dei produttori soddisfano le condizioni di cui agli articoli 5–18
-OPD38;
+35
+36
+37
+38
+39
+
+8
 
 b.
 
@@ -571,9 +568,21 @@ e.
 
 l’economicità è comprovata.
 
+Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4839).
+Introdotto dal il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+RS 910.13
+
+Miglioramenti strutturali
+
+913.1
+
 Sezione 4:
 Esclusione dell’aiuto agli investimenti, divieto di concorrenza nei
-confronti di altre imprese39
+confronti di altre imprese40
 Art. 12
 
 Esclusione dell’aiuto agli investimenti
@@ -585,67 +594,41 @@ a.
 provvedimenti dei quali il Cantone o un ente cantonale è il committente
 d’opera o detiene una partecipazione maggioritaria;
 
-b.40 edifici agricoli, edifici dell’orticoltura esercitata a titolo professionale o edifici di piccole aziende commerciali di proprietà di corporazioni o di istituti di
+b.41 edifici agricoli, edifici dell’orticoltura esercitata a titolo professionale o edifici di piccole aziende commerciali di proprietà di corporazioni o di istituti di
 diritto publico, fatti salvi gli edifici alpestri.
 2 La Confederazione non concede aiuti agli investimenti per provvedimenti indivi-
 
 duali di:
-37
-38
-39
-40
-
-8
-
-Introdotto dal il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-RS 910.13
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-Miglioramenti strutturali
-
-913.1
-
 a.
 
-aziende di proprietà di persone giuridiche. Ne sono escluse le società di
-capitali secondo l’articolo 2 capoverso 3 dell’OPD41 del 7 dicembre 1998;
+aziende di proprietà di persone giuridiche. Ne sono escluse le società di capitali secondo l’articolo 2 capoverso 3 dell’OPD42 del 7 dicembre 1998;
 
 b.
 
 aziende la cui gestione è destinata primariamente a scopi non agricoli;
 
-c.42 aziende il cui gestore non soddisfa, dopo l’investimento, le disposizioni
+c.43
+
+aziende il cui gestore non soddisfa, dopo l’investimento, le disposizioni
 generali del Titolo 1 dell’OPD del 7 dicembre 1998.
+
 3 I motivi d’esclusione di cui al capoverso 2 non valgono per aziende dell’orticoltura
 
-esercitata a titolo professionale e per piccole aziende commerciali.43
-Art. 1344
+esercitata a titolo professionale e per piccole aziende commerciali.44
+Art. 1345
 
 Divieto di concorrenza nei confronti di imprese esistenti
 
 1 Gli aiuti agli investimenti per i provvedimenti di cui agli articoli 93 capoverso 1
 
 lettere c e d, 94 capoverso 2 lettera c, 105 capoverso 1 lettera c, 106 capoverso 1
-lettere c ed e, 106 capoverso 2 lettere d e f e 107 capoverso 1 lettere b–e LAgr sono
-concessi soltanto se nessuna impresa esistente nella regione adempie in modo equivalente il compito previsto o fornisce una prestazione di servizio equivalente.
+lettera c e 2 lettera d, 107 capoverso 1 lettere b–d e 107a LAgr sono concessi solamente se nessuna impresa esistente nella regione adempie in modo equivalente il
+compito previsto o fornisce una prestazione di servizio equivalente.46
 2 Il Cantone pubblica le domande relative ai provvedimenti di cui al capoverso 1 nel
 
 Foglio ufficiale cantonale rinviando esplicitamente all’articolo 13.
 
-Capitolo 2: Contributi
-Sezione 1: Concessione di contributi
-Art. 14
-
-Bonifiche fondiarie
-
-1 Contributi sono accordati per:45
-
-a.46 le ricomposizioni particellari, il raggruppamento di terreni in affitto e altri
-provvedimenti tesi a migliorare la struttura della gestione;
-
+40
 41
 42
 43
@@ -653,6 +636,34 @@ provvedimenti tesi a migliorare la struttura della gestione;
 45
 46
 
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+RS 910.13
+Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+
+9
+
+913.1
+
+Agricoltura
+
+Capitolo 2: Contributi
+Sezione 1: Concessione di contributi
+Art. 14
+
+Bonifiche fondiarie
+
+1 Contributi sono accordati per:47
+
+a.48 le ricomposizioni particellari, il raggruppamento di terreni in affitto e altri
+provvedimenti tesi a migliorare la struttura della gestione;
 b.
 
 gli impianti di collegamento, come strade agricole, teleferiche e impianti di
@@ -663,34 +674,15 @@ c.
 i provvedimenti per la conservazione e il miglioramento della struttura e del
 bilancio idrico del suolo;
 
-d.
-
-il ripristino e la protezione di edifici e impianti agricoli nonché di terreno
-coltivo;
-
-RS 910.13
-Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-9
-
-913.1
-
-Agricoltura
-
+d.49 il ripristino dopo danni causati da elementi naturali e la protezione di edifici
+e impianti agricoli nonché di terreno coltivo;
 e.
 
 i provvedimenti di ripristino e di sostituzione conformemente all’articolo 18
-capoverso 1ter della legge federale del 1° luglio 196647 sulla protezione della
+capoverso 1ter della legge federale del 1° luglio 196650 sulla protezione della
 natura e del paesaggio;
 
-f.48 ulteriori provvedimenti per la valorizzazione della natura e del paesaggio o
+f.51 ulteriori provvedimenti per la valorizzazione della natura e del paesaggio o
 per l’adempimento di altre esigenze della legislazione in materia di protezione dell’ambiente in relazione con i provvedimenti di cui alle lettere a–d, in
 particolare il promovimento della compensazione ecologica, la costruzione o
 la sostituzione di muri a secco e la creazione di reticoli di biotopi;
@@ -704,11 +696,36 @@ h.
 l’acquisto dei dati di basi e le inchieste in relazione con i miglioramenti
 strutturali;
 
-i.49 l’approvvigionamento di base con acqua ed elettricità per aziende con colture speciali e per insediamenti rurali.
+i.52 l’approvvigionamento di base con acqua ed elettricità per aziende con colture speciali e per insediamenti rurali.
 2 I contributi per l’approvvigionamento con acqua ed elettricità e per i lattodotti
 
 vengono concessi unicamente nella regione di montagna e in quella collinare, come
 pure nella zona di estivazione.
+
+47
+48
+49
+50
+51
+52
+
+10
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+RS 451
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+Miglioramenti strutturali
+
+913.1
+
 3 Possono essere concessi contributi per il periodico ripristino di:
 
 a.
@@ -726,48 +743,29 @@ approvvigionamento idrico conformemente al capoverso 2;
 
 d.
 
-muri a secco di terrazzi utilizzati a scopo agricolo di cui al capoverso
-1 lettera f.50
+muri a secco di terrazzi utilizzati a scopo agricolo di cui al capoverso 1 lettera f.53
 
 4 All’orticoltura esercitata a titolo professionale possono essere accordati contributi
 
-per provvedimenti giusta il capoverso 1.51
+per provvedimenti giusta il capoverso 1.54
 Art. 15
 
-Costi per bonefiche fondiarie che danno diritto ai contributi52
+Costi per bonefiche fondiarie che danno diritto ai contributi55
 
 1 In caso di bonifiche fondiarie ai sensi dell’articolo 14 capoversi 1 e 2, i seguenti
 
-costi danno diritto ai contributi:53
-a.
+costi danno diritto ai contributi:56
 
-47
-48
-49
-50
-51
-52
 53
+54
+55
+56
+57
 
-10
+a.
 
 i costi di costruzione, comprese le eventuali prestazioni proprie e le forniture
 di materiale;
-
-RS 451
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-Miglioramenti strutturali
-
-913.1
 
 b.
 
@@ -795,17 +793,30 @@ f.
 
 le tasse fondate su leggi federali;
 
-g.54 un’indennità unica fino a un massimo di 800 franchi all’ettaro versata ai
+g.57
+
+un’indennità unica fino a un massimo di 800 franchi all’ettaro versata ai
 locatori che trasmettono ad un’organizzazione che gestisce i terreni in affitto
 il diritto di affittarli a terzi, a condizione che i terreni siano messi a disposizione per almeno 18 anni.
+
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+11
+
+913.1
+
+Agricoltura
+
 2 I costi ai sensi del capoverso 1 lettere a–c sono determinati in base a una procedura
 
-di gara pubblica secondo il diritto cantonale. L’offerta economicamente più vantaggiosa costituisce la base per la fissazione dei costi che danno diritto ai contributi.55
-3 Non danno diritto ai contributi in particolare:56
-
-54
-55
-56
+di gara pubblica secondo il diritto cantonale. L’offerta economicamente più vantaggiosa costituisce la base per la fissazione dei costi che danno diritto ai contributi.58
+3 Non danno diritto ai contributi in particolare:59
 
 a.
 
@@ -841,18 +852,6 @@ g.
 
 i costi d’esercizio e di manutenzione.
 
-Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-11
-
-913.1
-
-Agricoltura
-
 4 I costi che danno diritto ai contributi sono fissati per progetto secondo i seguenti
 
 criteri:
@@ -862,15 +861,23 @@ interesse agricolo;
 
 b.
 
-altri interessi pubblici.57
+altri interessi pubblici.60
 
-Art. 15a58
+Art. 15a61
 
 Lavori aventi diritto ai contributi nell’ambito del ripristino periodico
 
 1 Nell’ambito del ripristino periodico conformemente all’articolo 14 capoverso 3, i
 
 seguenti lavori hanno diritto ai contributi:
+
+58
+59
+60
+61
+
+12
+
 a.
 
 strade:
@@ -886,6 +893,17 @@ c.
 
 evacuazione delle acque in agricoltura:
 la pulizia e il ripristino di condotte principali e collettori, di condotte di derivazione, di fosse d’evacuazione e di impianti di pompaggio;
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+
+Miglioramenti strutturali
+
+913.1
 
 d.
 
@@ -908,7 +926,7 @@ delle scale nonché il rifacimento puntuale.
 
 buti, i limiti per il ripristino ai sensi dell’articolo 14 capoverso 1 lettera d e per la
 sostituzione una volta scaduta la durata di vita nonché i periodi ricorrenti minimi.
-Art. 15b59
+Art. 15b62
 
 Costi che danno diritto ai contributi per progetti di sviluppo
 regionale
@@ -920,28 +938,14 @@ nell’ambito del progetto. La documentazione necessaria all’elaborazione del 
 
 a.
 
-57
-58
-59
-
-12
-
 l’interesse dell’agricoltura, inclusi i settori affini collegati direttamente al
 progetto;
 
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-
-Miglioramenti strutturali
-
 b.
-
-913.1
 
 altri interessi pubblici.
 
-Art. 1660
+Art. 1663
 
 Aliquote dei contributi
 
@@ -954,7 +958,8 @@ a.
 
 b.
 
-c.
+62
+63
 
 per i provvedimenti collettivi di ampia portata ai sensi
 dell’articolo 11 capoverso 2 e per i progetti di sviluppo regionale
@@ -977,6 +982,20 @@ capoverso 1 lettere a e b:
 30
 33
 
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+13
+
+913.1
+
+Agricoltura
+
+per cento
+
+c.
+
 per i provvedimenti individuali ai sensi dell’articolo 2:
 1. zona di pianura
 2. zona collinare e zona di montagna I
@@ -989,36 +1008,23 @@ per i provvedimenti individuali ai sensi dell’articolo 2:
 2 Per
 
 le bonifiche fondiarie possono essere accordati anche contributi forfettari.
-L’importo forfettario è cacolato in base alle aliquote di cui al capoverso 1, ai contributi supplementari giusta l’articolo 17 e ai costi che danno diritto ai contributi secondo l’articolo 15.
+L’importo forfettario è cacolato in base alle aliquote di cui al capoverso 1, ai contributi supplementari giusta l’articolo 17 e ai costi che danno diritto ai contributi
+secondo l’articolo 15.
 
 3 I contributi per i progetti di sviluppo regionale sono fissati su base forfettaria in
 
-una convenzione con il Cantone secondo l’articolo 28a. L’importo forfettario è
-calcolato in base alle aliquote di cui al capoverso 1 lettera a, ai contributi supplementari giusta l’articolo 17 e ai costi che danno diritto ai contributi secondo l’articolo 15b.
-Art. 16a61
+una convenzione secondo l’articolo 28a. L’importo forfettario è calcolato in base
+alle aliquote di cui al capoverso 1 lettera a, ai contributi supplementari di cui
+all’articolo 17 e ai costi che danno diritto ai contributi di cui all’articolo 15b.64
+Art. 16a65
 
 Costi che danno diritto ai contributi e aliquote dei contributi
 per il ripristino periodico
 
-1 Per il ripristino periodico di strade (art. 15a cpv. 1 lett. a) e dell’evacuazione
+1 Per il ripristino periodico di strade (art. 15a cpv. 1 lett. a) e dell’evacuazione delle
 
-delle acque in agricoltura (art. 15a cpv. 1 lett. c) i seguenti costi danno diritto ai
-contributi:
-
-60
-61
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-
-13
-
-913.1
-
-Agricoltura
-
-a.62 per il rinnovo dello strato di copertura della carreggiata di strade in ghiaia e
+acque in agricoltura (art. 15a cpv. 1 lett. c) i seguenti costi danno diritto ai contributi:
+a.66 per il rinnovo dello strato di copertura della carreggiata di strade in ghiaia e
 di strade pavimentate, compreso il ripristino del drenaggio, per km di strada:
 franchi
 
@@ -1031,48 +1037,58 @@ in caso di difficoltà tecniche contenute (situazione normale)
 in caso di difficoltà tecniche moderate
 in caso di difficoltà tecniche importanti
 
+nell’evacuazione delle acque in agricoltura per la pulizia di
+condotte principali e collettori oppure il ripristino di fosse
+d’evacuazione, per km:
+
 30 000
 45 000
 60 000
-
-nell’evacuazione delle acque in agricoltura per la pulizia di condotte principali e collettori oppure il ripristino di fosse d’evacuazione,
-per km:
 
 5 000
 
 2 Per costi supplementari sostanziali in caso di ripristino di manufatti e canali di
 
 drenaggio (cpv. 1 lett. a) o di condotte principali e collettori nonché di impianti di
-pompaggio (cpv. 1 lett. b) i costi che danno diritto ai contributi secondo il capoverso 1 possono essere aumentati di un quarto.63
-3 L’Ufficio
+pompaggio (cpv. 1 lett. b) i costi che danno diritto ai contributi secondo il capoverso 1 possono essere aumentati di un quarto.67
+3 L’Ufficio federale stabilisce le aliquote dei costi aventi diritto ai contributi con-
 
-federale stabilisce le aliquote dei costi aventi diritto ai contributi
-conformemente al capoverso 1.
+formemente al capoverso 1.
+
+64
+65
+66
+67
+
+14
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+Miglioramenti strutturali
+
+913.1
 
 4 I contributi forfettari per i lavori di cui al capoverso 1 sono calcolati in base all’ar-
 
 ticolo 16 capoverso 1 lettera b e all’articolo 15 capoverso 4 lettera a. Non sono
-concessi contributi supplementari in base all’articolo 17.64
+concessi contributi supplementari in base all’articolo 17.68
 5 Per il ripristino periodico secondo l’articolo 15a capoverso 1 lettere b, d, e ed f, i
-contributi in funzione dei costi di costruzione si calcolano in base agli articoli 15
-e 16. Non sono concessi contributi supplementari in base all’articolo 17.65
+contributi in funzione dei costi di costruzione si calcolano in base agli articoli 15 e
+16. Non sono concessi contributi supplementari in base all’articolo 17.69
 
-Art. 1766
+Art. 1770
 
 Contributi supplementari
 
 1 Le aliquote di contributo di cui all’articolo 16 possono essere aumentate al massi-
 
 mo di 3 punti percentuali per le prestazioni supplementari seguenti:
-
-62
-63
-64
-65
-66
-
-14
-
 a.
 
 facilitazione della gestione agricola nell’ambito di progetti di sviluppo
@@ -1097,20 +1113,6 @@ salvaguardia degli edifici e dei paesaggi rurali tradizionali;
 f.
 
 realizzazione di obiettivi regionali di ordine superiore;
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-Miglioramenti strutturali
-
-913.1
 
 g.
 
@@ -1135,7 +1137,24 @@ esigenze legate alla protezione del paesaggio.
 
 vamente il 40 per cento nella zona di pianura e il 50 per cento nella zona di montagna e nella regione di estivazione. Sono fatti salvi i contributi supplementari ai sensi
 dell’articolo 95 capoverso 3 LAgr.
+
+68
+69
+70
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+15
+
+913.1
 Art. 18
+
+Agricoltura
 
 Edifici agricoli
 
@@ -1144,7 +1163,9 @@ Edifici agricoli
 zione, vengono concessi contributi per:
 a.
 
-la costruzione, la trasformazione e il risanamento di edifici di economia rurale per animali da reddito che consumano foraggio grezzo nonché di rimesse;
+la costruzione, la trasformazione e il risanamento di edifici di economia
+rurale per animali da reddito che consumano foraggio grezzo nonché di
+rimesse;
 
 b.
 
@@ -1159,7 +1180,7 @@ provvedimenti edilizi.
 per la costruzione in comune di edifici e di installazioni destinati alla trasformazione, allo stoccaggio e alla commercializzazione di prodotti agricoli regionali, come
 impianti per l’economia lattiera, edifici per la commercializzazione di animali da
 reddito e da macello, impianti di essiccazione, nonché locali di refrigerazione e di
-stoccaggio.67
+stoccaggio.71
 
 Art. 19
 
@@ -1168,18 +1189,6 @@ Importo dei contributi per edifici agricoli
 1 Per gli edifici di economia rurale e alpestri vengono stabiliti contributi forfettari.
 
 Essi sono stabiliti per elemento, parte di edificio o unità in funzione di un programma delle disposizioni computabile.
-
-67
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-15
-
-913.1
-
-Agricoltura
-
 2 Il contributo forfettario di base si compone di un importo fisso massimo di 15 000
 franchi e di un importo forfettario per ogni unità di bestiame grosso (UBG). Esso
 ammonta a:
@@ -1187,6 +1196,11 @@ ammonta a:
 a.
 
 b.
+
+71
+72
+
+16
 
 per USM
 
@@ -1216,21 +1230,28 @@ edifici alpestri
 2600
 
 nessun
-limite. 68
+limite.72
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+913.1
+
+Miglioramenti strutturali
 
 3 Per gli edifici di economia rurale ai sensi del capoverso 2 lettera a che adempiono i
 
 requisiti dei sistemi di stabulazione particolarmente rispettosi degli animali conformemente all’articolo 60 OPD, è concesso oltre al contributo forfettario di base di cui
 al capoverso 2 un contributo supplementare per l’elemento «stalla» pari al 20 per
-cento dell’importo forfettario per UBG.69
+cento dell’importo forfettario per UBG.73
 4 L’Ufficio federale stabilisce mediante ordinanza la graduazione dei contributi per
 
-unità, elemento o parte dell’edificio.70
-5 In
+unità, elemento o parte dell’edificio.74
+5 In caso di trasformazione o di utilizzazione di patrimonio edilizio esistente i con-
 
-caso di trasformazione o di utilizzazione di patrimonio edilizio esistente i
-contributi forfettari sono ridotti in modo adeguato.
-
+tributi forfettari sono ridotti in modo adeguato.
 6 Un supplemento è accordato per condizioni particolarmente difficili quali costi di
 
 trasporto straordinari, problemi dell’area edificabile, una configurazione particolare
@@ -1248,34 +1269,14 @@ b.
 
 zone di montagna II–IV e regione d’estivazione
 
-50. 71
+5075
 
 7 Il contributo per installazioni ed edifici collettivi destinati alla trasformazione, allo
 
-stoccaggio e alla commercializzazione di prodotti agricoli regionali è stabilito applicando un’aliquota del 22 per cento ai costi che danno diritto ai contributi. Il contri68
-69
-70
-71
-
-16
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-Miglioramenti strutturali
-
-913.1
-
-buto può anche essere fissato in modo forfettario per unità, ad esempio per chilo di
-latte trasformato.72
-Art. 19a a 19c73
-Art. 19d74
+stoccaggio e alla commercializzazione di prodotti agricoli regionali è stabilito applicando un’aliquota del 22 per cento ai costi che danno diritto ai contributi. Il contributo può anche essere fissato in modo forfettario per unità, ad esempio per chilo di
+latte trasformato.76
+Art. 19a a 19c77
+Art. 19d78
 
 Piccole aziende commerciali
 
@@ -1286,7 +1287,32 @@ all’articolo 10a.
 2 L’importo dei contributi è fissato conformemente all’articolo 19 capoverso 7.
 3 Per ogni impresa il contributo ammonta al massimo a 300 000 franchi.
 
-Art. 2075
+73
+74
+75
+76
+77
+78
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotti dal n. I dell’O dell’8 nov. 2006 (RU 2006 4839). Abrogati dal n. I dell’O
+del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+17
+
+913.1
+
+Agricoltura
+
+Art. 2079
 
 Prestazione del Cantone
 
@@ -1305,17 +1331,10 @@ all’articolo 11 capoverso 1 lettere a e b, nonché all’articolo 18 capoverso
 
 c.
 
-100 per cento del contributo per provvedimenti individuali secondo l’articolo 2.76
+100 per cento del contributo per provvedimenti individuali secondo l’articolo 2.80
 
-1bis Non è richiesto alcun aiuto finanziario cantonale per i contributi concessi secondo gli articoli 17 e 19 capoverso 6.77
+1bis Non è richiesto alcun aiuto finanziario cantonale per i contributi concessi secondo gli articoli 17 e 19 capoverso 6.81
 2 Nella prestazione finanziaria del Cantone possono essere computati:
-
-72
-73
-74
-75
-76
-77
 
 a.
 
@@ -1327,23 +1346,6 @@ b.
 i contributi di Comuni che devono fornire obbligatoriamente tali prestazioni
 in base alle disposizioni del diritto cantonale, quale quota di partecipazione
 al contributo del Cantone.
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotti dal n. I dell’O dell’8 nov. 2006 (RU 2006 4839). Abrogati dal n. I dell’O
-del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-
-17
-
-913.1
-
-Agricoltura
 
 3 Nel caso di bonifiche fondiarie per rimuovere danni particolarmente gravi causati
 da avvenimenti naturali e per i provvedimenti di cui all’articolo 14 capoverso 1
@@ -1357,11 +1359,27 @@ Domande
 
 1 Le domande di contributo devono essere inoltrate al Cantone.
 2 Il Cantone esamina le domande.
-3 Se
+3 Se ritiene che le condizioni di assegnazione del contributo sono adempite, il Can-
 
-ritiene che le condizioni di assegnazione del contributo sono adempite, il
-Cantone trasmette una corrispondente domanda di contributo all’Ufficio federale.
+tone trasmette una corrispondente domanda di contributo all’Ufficio federale.
+
+79
+80
+81
+
+18
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+Miglioramenti strutturali
+
 Art. 22
+
+913.1
 
 Coordinamento tra contributi e crediti di investimento
 
@@ -1384,13 +1402,12 @@ può essere fissata;
 
 b.
 
-un preavviso con l’indicazione degli oneri e delle condizioni previsti, se
-esiste un progetto di massima con una stima dei costi;
+un preavviso con l’indicazione degli oneri e delle condizioni previsti, se esiste un progetto di massima con una stima dei costi;
 
 c.
 
 un corapporto vincolante ai sensi dell’articolo 22 capoverso 1 dell’ordinanza
-del 19 ottobre 198878 concernente l’esame dell’impatto sull’ambiente, se
+del 19 ottobre 198882 concernente l’esame dell’impatto sull’ambiente, se
 viene effettuata una procedura di esame di impatto sull’ambiente.
 
 Art. 24
@@ -1398,26 +1415,12 @@ Art. 24
 Progetti senza parere preliminare dell’Ufficio federale
 
 Il parere dell’Ufficio federale non è necessario se:
-a.79 il contributo presumibile al progetto non supera 100 000 franchi oppure, in
-caso di sostegno combinato, la somma del contributo e del credito di inve78
-79
-
-18
-
-RS 814.011
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-Miglioramenti strutturali
-
-913.1
-
-stimento (compreso il saldo di precedenti crediti di investimento e di aiuti
+a.83 il contributo presumibile al progetto non supera 100 000 franchi oppure, in
+caso di sostegno combinato, la somma del contributo e del credito di investimento (compreso il saldo di precedenti crediti di investimento e di aiuti
 alla conduzione aziendale) non supera 300 000 franchi;
 b.
 
-il progetto non rientra negli inventari federali di oggetti di importanza
-nazionale;
+il progetto non rientra negli inventari federali di oggetti di importanza nazionale;
 
 c.
 
@@ -1426,16 +1429,32 @@ legale di coordinamento o di compartecipazione a livello federale; e
 
 d.
 
-il supplemento ai sensi dell’articolo 19 capoverso 6 è inferiore al 15 per
-cento del contributo forfettario.
+il supplemento ai sensi dell’articolo 19 capoverso 6 è inferiore al 15 per cento del contributo forfettario.
 
 Art. 25
 
-Documenti della domanda di contributo80
+Documenti della domanda di contributo84
 
 1 Le domande di contributo dei Cantoni devono informare in merito alle circostanze
 
 determinanti per la fissazione dello stesso.
+
+82
+83
+84
+
+RS 814.011
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4839).
+
+19
+
+913.1
+
+Agricoltura
+
 2 Esse contengono i seguenti allegati:
 
 a.
@@ -1443,12 +1462,7 @@ a.
 decisione passata in giudicato di approvazione del progetto e di concessione
 dell’aiuto finanziario del Cantone;
 
-b.
-
-prova della pubblicazione nel foglio ufficiale cantonale ai sensi degli articoli
-12 e 12a della legge federale del 1° luglio 196681 sulla protezione della
-natura e del paesaggio;
-
+b.85 la prova della pubblicazione nel Foglio ufficiale cantonale ai sensi dell’articolo 97 LAgr;
 c.
 
 decisioni relative agli aiuti finanziari degli enti territoriali di diritto pubblico,
@@ -1466,47 +1480,23 @@ oneri e condizioni del Cantone.
 3 Gli ulteriori allegati tecnici alla domanda di contributo sono designati dall’Ufficio
 
 federale.
-Art. 25a82
+Art. 25a86
 
 Documenti della convenzione
 
 1 Il Cantone appresta i seguenti documenti che servono da base per la convenzione
 
-di cui all’articolo 28a:83
-
-80
-81
-82
-83
-84
-
+di cui all’articolo 28a:87
 a.
 
 l’approvazione del progetto da parte dell’autorità cantonale competente;
 
-b.
+b.88
 
-la prova che il progetto è stato pubblicato nel Foglio ufficiale cantonale
-secondo gli articoli 12 e 12a della legge federale del 1° luglio 196684 sulla
+la prova della pubblicazione nel Foglio ufficiale cantonale ai sensi
+dell’articolo 97 LAgr; se questa prova non può ancora essere prodotta al
+momento della firma della convenzione, la pubblicazione deve essere disciplinata nella convenzione stessa;
 
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4839).
-RS 451
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4839).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-RS 451
-
-19
-
-913.1
-
-Agricoltura
-
-protezione della natura e del paesaggio. Se questa prova non può ancora
-essere prodotta al momento della firma della convenzione, la pubblicazione
-deve essere disciplinata nella convenzione stessa;
 c.
 
 le condizioni e gli oneri stabiliti dal Cantone;
@@ -1515,27 +1505,50 @@ d.
 
 la documentazione tecnica;
 
-e.85 il modulo di notifica per crediti di investimento (art. 53).
+e.89 il modulo di notifica per crediti di investimento (art. 53).
 2 Per quanto riguarda i progetti di sviluppo regionale secondo l’articolo 11a, oltre ai
 
 documenti di cui al capoverso 1 occorre illustrare il potenziale di creazione di valore
 aggiunto, l’interesse pubblico, l’economicità dei provvedimenti e il coordinamento
 con lo sviluppo regionale, i parchi d’importanza nazionale e la pianificazione del
 territorio.
+
+85
+86
+87
+88
+89
+
+20
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4839).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+Miglioramenti strutturali
+
 Art. 26
+
+913.1
 
 Esame del progetto da parte dell’Ufficio federale
 
 L’Ufficio federale esamina la conformità del progetto con la legislazione federale, il
 rispetto degli oneri e delle condizioni stabiliti nel parere, nonché l’opportunità dal
 profilo agricolo e tecnico.
-Art. 2786
+Art. 2790
 
 Assegnazione del contributo
 
 L’Ufficio federale assegna il contributo al Cantone sotto forma di una decisione o di
 una convenzione. In caso di sostegno combinato, viene approvato contemporaneamente anche il credito d’investimento.
-Art. 27a87
+Art. 27a91
 
 Decisione di contribuzione
 
@@ -1557,7 +1570,7 @@ su richiesta del Cantone;
 
 b.
 
-... 88
+…92
 
 c.
 
@@ -1566,37 +1579,42 @@ in caso di progetti eseguiti a tappe.
 2 Nella sua decisione l’Ufficio federale stabilisce il principio dell’assegnazione del
 
 contributo.
-85
-86
-87
-88
+3 Le decisioni di principio relative a contribuzioni superiori a 5 milioni di franchi
 
-20
+sono prese d’intesa con l’Amministrazione federale delle finanze.93
+4 La decisione di principio si fonda su un progetto di massima con stima dei costi e
+su un programma di esecuzione che indichi il fabbisogno creditizio annuo presumibile.
 
-Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Art. 28a94
+
+Convenzione
+
+1 La convenzione tra la Confederazione, il Cantone ed eventualmente fornitori di
+
+prestazioni è conclusa sotto forma di un contratto di diritto pubblico. Essa ha per
+oggetto la realizzazione di uno o più progetti.95
+90
+91
+92
+93
+94
+
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
 Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4839).
 Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4839).
 
-Miglioramenti strutturali
+21
 
 913.1
 
-3 Le decisioni di principio relative a contribuzioni superiori a 5 milioni di franchi
+Agricoltura
 
-sono prese d’intesa con l’Amministrazione federale delle finanze.89
-4 La decisione di principio si fonda su un progetto di massima con stima dei costi e
-
-su un programma di esecuzione che indichi il fabbisogno creditizio annuo presumibile.
-Art. 28a90
-
-Convenzione
-
-1 La convenzione tra la Confederazione e il Cantone è conclusa sotto forma di un
-
-contratto di diritto pubblico. Essa ha per oggetto la realizzazione di uno o più progetti.
 2 La convenzione disciplina segnatamente:
 
 a.
@@ -1627,9 +1645,9 @@ g.
 
 gli oneri e le condizioni della Confederazione;
 
-h.
+h.96
 
-la pubblicazione del progetto secondo gli articoli 12 e 12a delle legge federale del 1° luglio 196691 sulla protezione della natura e del paesaggio;
+la pubblicazione nel Foglio ufficiale cantonale ai sensi dell’articolo 97 LAgr;
 
 i.
 
@@ -1655,26 +1673,9 @@ Pagamento al Cantone
 1 Il Cantone può esigere pagamenti parziali per ogni progetto in funzione dell’avan-
 
 zamento dei lavori. L’importo minimo di ogni pagamento parziale è di 40 000 franchi.
-
-89
-90
-91
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4839).
-RS 451
-
-21
-
-913.1
-
-Agricoltura
-
 2 Un massimo dell’80 per cento del contributo complessivo approvato è versato sotto
 
-forma di pagamenti parziali.92
+forma di pagamenti parziali.97
 3 Il pagamento finale è effettuato per ogni progetto su singola richiesta del Cantone.
 
 Sezione 3: Inizio dei lavori e acquisti nonché esecuzione dei progetti
@@ -1682,9 +1683,27 @@ Art. 31
 
 Inizio dei lavori e acquisti
 
-1 L’inizio dei lavori e gli acquisti possono essere effettuati soltanto quando l’aiuto
+1 L’inizio dei lavori e gli acquisti possono essere effettuati solamente quando l’aiuto
 
-agli investimenti risulta da una decisione passata in giudicato e la competente autorità cantonale ha rilasciato la corrispondente autorizzazione.
+agli investimenti risulta da una decisione passata in giudicato o da una convenzione
+e la competente autorità cantonale ha rilasciato la corrispondente autorizzazione.98
+95
+96
+97
+
+22
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+Miglioramenti strutturali
+
+913.1
+
 2 L’autorità cantonale competente può autorizzare l’inizio anticipato dei lavori o gli
 
 acquisti anticipati se l’attesa del passaggio in giudicato della decisione potrebbe
@@ -1694,7 +1713,7 @@ investimenti.
 
 sostenuti con un credito di investimento superiore all’importo limite (art. 55 cpv. 2)
 o con un contributo può essere concessa unicamente con il consenso dell’Ufficio
-federale.93
+federale.99
 4 In caso di inizio anticipato dei lavori o di acquisti anticipati senza autorizzazione
 
 scritta preliminare non sono concessi aiuti agli investimenti.
@@ -1705,10 +1724,9 @@ Esecuzione dei progetti di costruzione
 1 L’esecuzione deve corrispondere al progetto o al programma delle disposizioni
 
 determinante per l’aiuto agli investimenti.
-2 Le
+2 Le modifiche progettuali importanti necessitano dell’approvazione preliminare del-
 
-modifiche progettuali importanti necessitano dell’approvazione preliminare
-dell’Ufficio federale. Sono importanti le modifiche progettuali che:
+l’Ufficio federale. Sono importanti le modifiche progettuali che:
 a.
 
 determinano modifiche delle basi e dei criteri determinanti per decidere in
@@ -1724,22 +1742,8 @@ erano sottoposti a un obbligo legale di coordinamento o di compartecipazione a l
 del preventivo approvato necessitano dell’approvazione dell’Ufficio federale se per
 essi è richiesto un contributo.
 
-92
-93
-
-22
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-Miglioramenti strutturali
-
-913.1
-
 Sezione 4: Garanzia delle opere
-Art. 3394
+Art. 33100
 
 Vigilanza
 
@@ -1750,7 +1754,24 @@ materia di gestione e di manutenzione (art. 103 LAgr).
 2 Su richiesta dell’Ufficio federale, gli presentano ogni due anni un rapporto riguar-
 
 dante il numero di controlli effettuati, i risultati e le misure e i provvedimenti adottati.
-Art. 3495
+
+98
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+99
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+100 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+23
+
+913.1
+
+Agricoltura
+
+Art. 34101
 
 Alta vigilanza
 
@@ -1763,15 +1784,11 @@ Modifica della destinazione e frazionamento
 
 a.
 
-l’edificazione o l’utilizzazione di terreno coltivo e di edifici agricoli per
-scopi non agricoli;
+l’edificazione o l’utilizzazione di terreno coltivo e di edifici agricoli per scopi non agricoli;
 
 b.
 
-la cessazione dell’utilizzazione agricola di edifici sussidiati. Rientra in
-questa categoria anche la riduzione della base foraggera, se ne risulta
-l’inadempimento delle condizioni di contribuzione ai sensi degli articoli
-3 o 10;
+la cessazione dell’utilizzazione agricola di edifici sussidiati. Rientra in questa categoria anche la riduzione della base foraggera, se ne risulta l’inadempimento delle condizioni di contribuzione ai sensi degli articoli 3 o 10;
 
 c.
 
@@ -1784,12 +1801,10 @@ nel caso di approvvigionamento con acqua ed elettricità, la cessazione
 dell’utilizzazione agricola degli edifici allacciati o l’allacciamento di edifici
 non agricoli, se tale allacciamento non era stato indicato nel progetto determinante ai fini della decisione sul contributo.
 
-2 Non
+2 Non rientrano nel divieto di modificare la destinazione le particelle che al momen-
 
-rientrano nel divieto di modificare la destinazione le particelle che al
-momento della decisione sul contributo non erano utilizzate a scopo agricolo o erano
-state distinte nell’ambito del progetto per un’utilizzazione non agricola.
-
+to della decisione sul contributo non erano utilizzate a scopo agricolo o erano state
+distinte nell’ambito del progetto per un’utilizzazione non agricola.
 3 Non è ammesso il frazionamento di terreno coltivo che faceva parte integrante di
 
 una ricomposizione particellare.
@@ -1799,25 +1814,15 @@ federale, quello di frazionare con l’acquisto della proprietà dei nuovi fondi
 5 Il divieto di modificare la destinazione e l’obbligo di rimborso cessano 20 anni
 
 dopo il pagamento finale della Confederazione.
-94
-95
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-23
-
-913.1
 Art. 36
-
-Agricoltura
 
 Eccezioni al divieto di modifica della destinazione
 e di frazionamento
 
 Costituiscono in particolare gravi motivi di autorizzazione di modifica della destinazione e di frazionamento:
+
+101
+
 a.
 
 l’assegnazione passata in giudicato a zone edificabili, a zone protette o ad
@@ -1826,20 +1831,29 @@ altre zone di utilizzazione non agricole;
 b.
 
 le autorizzazioni edilizie passate in giudicato ai sensi dell’articolo 24 della
-legge federale del 22 giugno 197996 sulla pianificazione del territorio;
+legge federale del 22 giugno 1979102 sulla pianificazione del territorio;
 
 c.
 
 l’assenza del fabbisogno agricolo di ripristino di edifici e di impianti distrutti
 da incendio o da avvenimenti naturali;
 
-d.
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+102 RS 700
 
-il fabbisogno in costruzioni della Confederazione, per le Ferrovie federali o
-per le strade nazionali.
+24
+
+Miglioramenti strutturali
+
+d.
 
 Art. 37
 
+913.1
+
+il fabbisogno in costruzioni della Confederazione, per le Ferrovie federali o
+per le strade nazionali.
 Restituzione dei contributi in seguito a modifica della destinazione
 e frazionamento
 
@@ -1851,7 +1865,7 @@ contemporaneamente in merito alla restituzione dei contributi assegnati.
 devono essere notificate all’Ufficio federale soltanto in caso di rinuncia parziale o
 totale alla restituzione.
 2bis Il Cantone può rinunciare alla restituzione di importi inferiori a 500 franchi per
-caso singolo nonché alla restituzione di contributi ai sensi dell’articolo 14 capoverso 3.97
+caso singolo nonché alla restituzione di contributi ai sensi dell’articolo 14 capoverso 3.103
 3 I contributi non devono essere restituiti se il Cantone rilascia un’autorizzazione
 
 fondata sull’articolo 36 lettera d.
@@ -1871,15 +1885,9 @@ l’entità dell’utilizzazione non agricola;
 c.
 
 il rapporto tra la durata di utilizzazione conforme e quella effettiva (art. 29
-cpv. 1 della LF del 5 ott. 199098 sugli aiuti finanziari e le indennità).
+cpv. 1 della LF del 5 ott. 1990104 sugli aiuti finanziari e le indennità).
 
 6 La durata di utilizzazione conforme è di:
-
-96
-97
-98
-
-24
 
 a.
 
@@ -1893,30 +1901,40 @@ per gli edifici agricoli
 
 30 anni
 
-RS 700
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-RS 616.1
-
-Miglioramenti strutturali
-
 c.
+
+per le aziende di trasformazione dell’economia lattiera e
+gli impianti meccanici come le teleferiche
+
+20 anni
 
 Art. 38
 
-913.1
-
-per le aziende di trasformazione dell’economia lattiera e gli impianti meccanici come le teleferiche
-20 anni
 Obbligo di manutenzione e gestione
 
 1 Le superfici di compensazione ecologica, determinante nell’ambito di provvedi-
 
 menti collettivi di ampia portata, devono essere gestite conformemente al titolo 3
-capitolo 1 dell’OPD99 sui pagamenti diretti.
+capitolo 1 dell’OPD105 sui pagamenti diretti.
 2 La cura dei biotopi si fonda sulle disposizioni di protezione valide per gli oggetti
 interessati. In loro assenza, il Cantone emana le disposizioni necessarie.
 3 Le superfici agricole utili incluse nel perimetro di un miglioramento strutturale
 sottostanno all’obbligo di tolleranza dell’articolo 71 della LAgr.
+
+103
+104
+105
+
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+RS 616.1
+RS 910.13
+
+25
+
+913.1
+
+Agricoltura
+
 4 In caso di incuria manifesta e durevole nella gestione o nella manutenzione o di
 
 cura inadeguata dei biotopi il Cantone esige la restituzione dei contributi, previa
@@ -1930,14 +1948,11 @@ Altri motivi di restituzione
 
 a.
 
-se sono stati assegnati ai Cantoni sulla scorta di informazioni inesatte o
-fallaci di partecipanti o di organi ufficiali;
+se sono stati assegnati ai Cantoni sulla scorta di informazioni inesatte o fallaci di partecipanti o di organi ufficiali;
 
 b.
 
-se gli aiuti finanziari dei Cantoni, dei Comuni o di altri enti di diritto
-pubblico determinanti nella fissazione del contributo federale non sono stati
-successivamente versati o sono stati restituiti;
+se gli aiuti finanziari dei Cantoni, dei Comuni o di altri enti di diritto pubblico determinanti nella fissazione del contributo federale non sono stati successivamente versati o sono stati restituiti;
 
 c.
 
@@ -1946,38 +1961,22 @@ in caso di gravi lacune di esecuzione o di inosservanza di oneri e condizioni;
 d.
 
 se vengono successivamente operati cambiamenti contrari ai presupposti del
-sostegno federale o se le ripercussioni dei miglioramenti sostenuti sono
-fortemente deprezzate da interventi dei proprietari dell’opera o del fondo;
+sostegno federale o se le ripercussioni dei miglioramenti sostenuti sono fortemente deprezzate da interventi dei proprietari dell’opera o del fondo;
 
-e.100 in caso di alienazione con utile, nel quale caso l’utile è calcolato conformemente agli articoli 31 capoverso 1, 32 e 33 della legge federale del 4 ottobre
-1991101 sul diritto fondiario rurale; l’Ufficio federale stabilisce i valori
-d’imputazione.
+e.106 in caso di alienazione con utile, nel quale caso l’utile è calcolato conformemente agli articoli 31 capoverso 1, 32 e 33 della legge federale del 4 ottobre
+1991107 sul diritto fondiario rurale; l’Ufficio federale stabilisce i valori d’imputazione.
 2 Il contributo da restituire viene calcolato:
 
 a.
 
 nei casi di cui al capoverso 1 lettere a-d, secondo gli articoli 28 e 30 della
-legge sui sussidi del 5 ottobre 1990102;
+legge sui sussidi del 5 ottobre 1990108;
 
 b.
 
 nel caso di cui al capoverso 1 lettera e, secondo l’articolo 37 capoverso 5.
 
-99
-100
-
-RS 910.13
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-101 RS 211.412.11
-102 RS 616.1
-
-25
-
-913.1
 Art. 40
-
-Agricoltura
 
 Ordine di restituzione
 
@@ -1994,7 +1993,21 @@ caso l’Ufficio federale può ordinare direttamente la restituzione al Cantone.
 
 fronti delle persone che con il loro comportamento colpevole hanno provocato la
 restituzione.
+
+106
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+107 RS 211.412.11
+108 RS 616.1
+
+26
+
+Miglioramenti strutturali
+
 Art. 41
+
+913.1
 
 Conteggio dei contributi restituiti
 
@@ -2030,31 +2043,17 @@ c.
 
 in caso di bonifiche fondiarie non vincolate alle superfici (p. es. approvvigionamento con acqua ed elettricità);
 
-d.103 in caso di ripristini periodici.
+d.109 in caso di ripristini periodici.
 2 Nei casi menzionati nel capoverso 1 lettere a–c, al posto della menzione nel regi-
 
 stro fondiario subentra una dichiarazione del proprietario dell’opera, con la quale
 questi si impegna al rispetto del divieto di modificare la destinazione, dell’obbligo di
 gestione e di manutenzione, dell’obbligo di restituzione e di altri eventuali oneri e
-condizioni.104
+condizioni.110
 3 La prova della menzione nel registro fondiario o la dichiarazione devono essere
 
 inviate all’Ufficio federale al più tardi con la richiesta del pagamento finale o, per le
-
-103
-104
-
-26
-
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-Miglioramenti strutturali
-
-913.1
-
-imprese sussidiate a tappe, con la prima richiesta di pagamento finale di una tappa.105
+imprese sussidiate a tappe, con la prima richiesta di pagamento finale di una tappa.111
 4 Il Cantone notifica all’ufficio del registro fondiario competente la data alla quale
 
 spirano il divieto della modifica di destinazione e l’obbligo di restituzione. L’ufficio
@@ -2067,6 +2066,21 @@ restituzione sono radiate d’ufficio al loro spirare.
 registro fondiario può essere radiata per le superfici la cui modifica di destinazione o
 il cui frazionamento è stato autorizzato o per le quali i contributi sono stati restituiti.
 
+109
+110
+
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+111 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+
+27
+
+913.1
+
+Agricoltura
+
 Capitolo 3: Crediti di investimento
 Sezione 1: Crediti di investimento per provvedimenti individuali
 Art. 43
@@ -2075,57 +2089,42 @@ Aiuto iniziale
 
 1 L’aiuto iniziale può essere concesso sino al compimento del trentacinquesimo anno
 
-di età. L’articolo 4 capoverso 2 non è applicabile.106
+di età. L’articolo 4 capoverso 2 non è applicabile.112
 2 Deve essere utilizzato per provvedimenti in relazione diretta con l’azienda conta-
 
 dina.
 3 L’aiuto iniziale è accordato alle aziende con un volume di lavoro di almeno 1,25
 
-USM.107
+USM.113
 3bis Nelle aree di cui all’articolo 3a l’aiuto iniziale è accordato già a partire da 0,75
-USM.108
+
+USM.114
 4 Per le aziende con un volume di lavoro pari o superiore a 5,0 USM, il credito di
-investimento per l’aiuto iniziale ammonta al massimo a 260 000 franchi.109
+investimento per l’aiuto iniziale ammonta al massimo a 260 000 franchi.115
 5 L’Ufficio federale stabilisce l’ammontare dell’aiuto iniziale all’interno della fascia
-definita nei capoversi 3–4.110
+definita nei capoversi 3–4.116
 6 I pescatori e piscicoltori che esercitano la professione a titolo principale ricevono
 
 un aiuto iniziale unico di 50 000 franchi quando rilevano un’azienda in affitto o in
-proprietà.111
-105
-106
-107
-108
-109
-110
-111
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 382).
-
-27
-
-913.1
-
-Agricoltura
-
-Art. 44112
+proprietà.117
+Art. 44118
 
 Provvedimenti edilizi
 
 1 I proprietari che gestiscono personalmente l’azienda possono ricevere crediti di
 
 investimento per:
+
+112
+113
+114
+115
+116
+117
+118
+
+28
+
 a.
 
 la costruzione, la trasformazione e il risanamento di edifici di economia
@@ -2144,7 +2143,24 @@ d.
 provvedimenti edilizi e installazioni per diversificare le attività nel settore
 agricolo e nei settori affini;
 
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 382).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+Miglioramenti strutturali
+
 e.
+
+913.1
 
 provvedimenti per migliorare la produzione di colture speciali, ad eccezione
 di piante, macchine e installazioni mobili.
@@ -2191,34 +2207,20 @@ l’ampliamento dei locali di lavorazione e di vendita.
 2 Il sostegno è limitato ai locali che servono alla pesca di pesci indigeni e alla produ-
 
 zione svizzera.
-Art. 45a113
+Art. 45a119
 
 Piccole aziende commerciali
 
 1 Alle piccole aziende commerciali sono accordati crediti di investimento per edifici
 
-e installazioni destinati alla trasformazione, allo stoccaggio e alla commercializza112
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-113 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-
-28
-
-Miglioramenti strutturali
-
-913.1
-
-zione di prodotti agricoli regionali sempre che soddisfino le condizioni di cui
+e installazioni destinati alla trasformazione, allo stoccaggio e alla commercializzazione di prodotti agricoli regionali sempre che soddisfino le condizioni di cui
 all’articolo 10a.
 2 Il credito di investimento ammonta al 30–50 per cento dei costi computabili dopo
 
 deduzione degli eventuali contributi pubblici.
-3 Il
+3 Il credito di investimento ammonta al massimo a 1,5 milioni di franchi per impre-
 
-credito di investimento ammonta al massimo a 1,5 milioni di franchi per
-impresa.
-
+sa.
 4 I termini di rimborso sono retti dall’articolo 52.
 
 Art. 46
@@ -2230,64 +2232,11 @@ Importi forfettari per provvedimenti edilizi
 fissati come segue:
 a.
 
-edifici di economia rurale e alpestri, in funzione di un programma delle
-disposizioni computabile per elemento, parte di edificio o unità;
-
-b.114 case di abitazione, in funzione dell’abitazione del gestore e dell’alloggio per
-gli anziani, con riduzione del 25 per cento delle aliquote forfettarie in caso di
-aziende con un volume di lavoro inferiore a 1,25 USM nelle aree di cui
-all’articolo 3a capoverso 1.
-2 Il credito di investimento massimo per le nuove costruzioni è fissato come segue:115
-Fr.
-
-a.116 edifici di economia rurale per animali da reddito che consumano
-foraggio grezzo, per UBG:
-1. zona di pianura
-2. zona collinare e zona di montagna I
-3. zone di montagna II–IV
-
-9000
-6000
-6000
-
-b. 117 edifici di economia rurale per suini e pollame, per UBG
-
-9000
-
-c.
-
-edifici alpestri, per UBG
-
-d.
-
-abitazioni
-
-5 000
-200 000118
-
-3 Se rinuncia volontariamente ai contributi secondo l’articolo 19 capoverso 2 lettere
-
-a e b, per edifici di economia rurale al richiedente sono versate le aliquote forfettarie
-per la regione di pianura e per edifici alpestri l’aliquota doppia per crediti d’investimento.119
-114
-115
-116
-117
-118
 119
 
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
+edifici di economia rurale e alpestri, in funzione di un programma delle
+disposizioni computabile per elemento, parte di edificio o unità;
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
 
 29
 
@@ -2295,11 +2244,50 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 
 Agricoltura
 
+b.120 case di abitazione, in funzione dell’abitazione del gestore e dell’alloggio per
+gli anziani, con riduzione del 25 per cento delle aliquote forfettarie in caso di
+aziende con un volume di lavoro inferiore a 1,25 USM nelle aree di cui
+all’articolo 3a capoverso 1.
+2 Il
+
+credito di investimento massimo per le nuove costruzioni è fissato come
+segue:121
+a.122 edifici di economia rurale per animali da reddito che consumano foraggio grezzo, per UBG:
+1. zona di pianura
+2. zona collinare e zona di montagna I
+3. zone di montagna II–IV
+
+Fr.
+
+9000
+6000
+6000
+
+b.123 edifici di economia rurale per suini e pollame, per UBG
+
+9000
+
+c.
+
+edifici alpestri, per UBG
+
+5 000
+
+d.
+
+abitazioni
+
+200 000124
+
+3 Se rinuncia volontariamente ai contributi secondo l’articolo 19 capoverso 2 lettere
+
+a e b, per edifici di economia rurale al richiedente sono versate le aliquote forfettarie
+per la regione di pianura e per edifici alpestri l’aliquota doppia per crediti d’investimento.125
 4 Per gli edifici di economia rurale ai sensi del capoverso 2 lettere a e b che adem-
 
 piono i requisiti dei sistemi di stabulazione particolarmente rispettosi degli animali
-conformemente all’articolo 60 OPD120, è concesso oltre al contributo forfettario di
-base di cui al capoverso 2 un contributo supplementare del 20 per cento per l’elemento «stalla».121
+conformemente all’articolo 60 OPD126, è concesso oltre al contributo forfettario di
+base di cui al capoverso 2 un contributo supplementare del 20 per cento per l’elemento «stalla».127
 5 La graduazione dei crediti di investimento per unità, elemento o parte dell’edificio
 
 è stabilita in un’ordinanza dell’Ufficio federale.
@@ -2307,6 +2295,37 @@ base di cui al capoverso 2 un contributo supplementare del 20 per cento per l’
 
 di investimento forfettari sono ridotti in modo adeguato.
 7 L’importo forfettario massimo ammonta al 50 per cento dei costi computabili per:
+
+120
+121
+122
+123
+124
+125
+126
+127
+
+30
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+RS 910.13
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+913.1
+
+Miglioramenti strutturali
 
 a.
 
@@ -2316,12 +2335,12 @@ relativa lavorazione o valorizzazione;
 b.
 
 provvedimenti ai sensi dell’articolo 44 capoverso 1 lettere d–e, capoverso 2
-lettera b e capoverso 3 nonché articolo 45.122
+lettera b e capoverso 3 nonché articolo 45.128
 
 8 In caso di provvedimenti edilizi e istallazioni per la diversificazione delle attività
 
-agricole e vicine all’agricoltura, il forfait ammonta a 200 000 franchi al massimo.123
-Art. 47124
+agricole e vicine all’agricoltura, il forfait ammonta a 200 000 franchi al massimo.129
+Art. 47130
 
 Credito di investimento massimo e minimo
 
@@ -2340,7 +2359,7 @@ b.
 
 zona collinare e di montagna
 
-700 000.125
+700 000.131
 
 2 Il Cantone può rinunciare a concedere crediti inferiori a 20 000 franchi.
 
@@ -2350,15 +2369,6 @@ Termini di rimborso
 
 1 I crediti di investimento devono essere rimborsati entro i seguenti termini:
 
-120
-121
-122
-123
-124
-125
-
-30
-
 a.
 
 8–12 anni per l’aiuto iniziale;
@@ -2367,22 +2377,7 @@ b.
 
 12–20 anni per l’acquisto, la costruzione, la trasformazione nonché il risanamento di case d’abitazione e di edifici di economia rurale;
 
-RS 910.13
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-Miglioramenti strutturali
-
-913.1
-
-c.126 8–15 anni per edifici di economia rurale per la tenuta di suini e pollame, per
+c.132 8–15 anni per edifici di economia rurale per la tenuta di suini e pollame, per
 la produzione vegetale nonché per la relativa lavorazione o valorizzazione e
 per i provvedimenti ai sensi dell’articolo 44 capoverso 1 lettere d–e e capoverso 3 nonché dell’articolo 45;
 d.
@@ -2391,16 +2386,41 @@ a prescindere dai termini stabiliti dalle lettere a-c, l’importo minimo di rim
 
 2 Entro i termini di cui al capoverso 1 lettere a–c il Cantone può:
 
+128
+129
+130
+131
+132
+133
+
 a.
 
 rinviare i rimborsi di due anni al massimo;
 
 b.
 
-sospenderli per un anno, se le condizioni economiche del mutuatario peggiorano senza sua colpa.127
+sospenderli per un anno, se le condizioni economiche del mutuatario peggiorano senza sua colpa.133
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+
+31
+
+913.1
+
+Agricoltura
 
 Sezione 2: Crediti di investimento per provvedimenti collettivi
-Art. 49128
+Art. 49134
 
 Provvedimenti sostenuti
 
@@ -2431,30 +2451,13 @@ i progetti di sviluppo regionale ai sensi dell’articolo 11a.
 2 L’orticoltura esercitata a titolo professionale è sostenuta con crediti di investimento
 
 per i provvedimenti ai sensi del capoverso 1 lettere a e d.
-Art. 49a129
+Art. 49a135
 
 Aiuto iniziale per organizzazioni contadine di solidarietà
 
 Organizzazioni di cui all’articolo 49 lettera c possono ottenere aiuti iniziali per la
 fondazione, l’acquisto di mobilio e mezzi ausiliari e per i costi salariali durante il
 primo anno di attività.
-126
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-127 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-128 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-129 Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5369). Nuovo testo giusta il
-n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-
-31
-
-913.1
-
-Agricoltura
-
 Art. 50
 
 Fondi propri
@@ -2462,16 +2465,39 @@ Fondi propri
 1 I crediti di investimento per provvedimenti collettivi possono essere concessi se il
 
 richiedente finanzia almeno il 15 per cento dei costi residui (spese di investimento,
-dedotti i contributi pubblici) con mezzi propri e ne è attestata la sopportabilità.130
+dedotti i contributi pubblici) con mezzi propri e ne è attestata la sopportabilità.136
 2 Le prestazioni di terzi possono essere computate come capitale proprio.
 
-Art. 51131
+Art. 51137
 
 Importo dei crediti di investimento
 
 1 I crediti di investimento per provvedimenti collettivi corrispondono al 30–50 per
 
-cento dei costi computabili dopo deduzione degli eventuali contributi pubblici.132
+cento dei costi computabili dopo deduzione degli eventuali contributi pubblici.138
+134
+135
+136
+137
+138
+
+32
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5369). Nuovo testo giusta il
+n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+Miglioramenti strutturali
+
+913.1
+
 2 In caso di progetti particolarmente innovativi o di progetti difficilmente sopportabi-
 
 li ma assolutamente indispensabili, l’aliquota può essere aumentata sino al 65 per
@@ -2482,14 +2508,14 @@ cento. L’Ufficio federale stabilisce le condizioni per aliquote più elevate.
 concessi fino all’ammontare della somma dei contributi pubblici.
 5 L’importo dei crediti di investimento per un progetto di sviluppo regionale ai sensi
 
-dell’articolo 11a è fissato in funzione dei singoli provvedimenti del programma.133
+dell’articolo 11a è fissato in funzione dei singoli provvedimenti del programma.139
 Art. 52
 
 Termini di rimborso
 
 1 I crediti di investimento devono essere rimborsati entro i seguenti termini massimi:
 
-a.134 dieci anni per le macchine e le installazioni nonché per la costituzione di
+a.140 dieci anni per le macchine e le installazioni nonché per la costituzione di
 organizzazioni contadine di solidarietà;
 b.
 
@@ -2501,34 +2527,9 @@ c.
 
 d.
 
-a prescindere dai termini stabiliti dalle lettere a-c, l’importo minimo di
-rimborso annuo è di 6000 franchi.
+a prescindere dai termini stabiliti dalle lettere a–c, l’importo minimo di rimborso annuo è di 6000 franchi.
 
-2 Entro il termine massimo di rimborso, il Cantone può rinviare di due anni al
-
-massimo il rimborso dei crediti di investimento ai sensi del capoverso 1 lettera b.
-
-130
-131
-132
-133
-134
-
-32
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-Miglioramenti strutturali
-
-913.1
+2 Entro il termine massimo di rimborso, il Cantone può rinviare di due anni al massimo il rimborso dei crediti di investimento ai sensi del capoverso 1 lettera b.
 
 Sezione 3: Procedura
 Art. 53
@@ -2543,10 +2544,26 @@ decide in merito alla domanda e stabilisce nel singolo caso gli oneri e le condi
 
 decisione al richiedente e contemporaneamente informa l’Ufficio federale mediante
 il modulo di notifica. La notifica della decisione cantonale all’Ufficio federale è
-effettuata soltanto su richiesta di quest’ultimo.135
+effettuata soltanto su richiesta di quest’ultimo.141
 4 Nel caso di domande superiori all’importo limite, il Cantone sottopone la sua deci-
 
 sione all’Ufficio federale, unitamente ai documenti pertinenti. La notifica al richiedente viene effettuata dopo l’approvazione da parte dell’Ufficio federale.
+
+139
+140
+
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+141 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+33
+
+913.1
+
+Agricoltura
+
 Art. 54
 
 Coordinamento tra contributi e crediti di investimento
@@ -2556,9 +2573,9 @@ Coordinamento tra contributi e crediti di investimento
 mento (sostegno combinato), la domanda di contributo e il modulo di notifica per
 crediti di investimento (art. 53) devono essere presentati contemporaneamente
 all’Ufficio federale.
-2 In caso di sostegno combinato la procedura di domanda è disciplinata dagli articoli
+2 In caso di sostegno combinato la procedura di domanda è disciplinata dagli artico-
 
-23–27.
+li 23–27.
 Art. 55
 
 Procedura di approvazione
@@ -2568,37 +2585,21 @@ Procedura di approvazione
 postale del fascicolo completo da parte dell’Ufficio federale.
 2 L’importo limite ammonta a:
 
-a.136 350 000 franchi, nel caso di crediti di investimento;
+a.142 350 000 franchi, nel caso di crediti di investimento;
 b.
 
-500 000 franchi, nel caso di crediti di costruzione; 137
+500 000 franchi, nel caso di crediti di costruzione;143
 
 c.
 
-...138
+…144
 
 3 Il saldo di crediti di investimento precedenti e di aiuti alla conduzione aziendale
 
-deve essere preso in considerazione nel caso del capoverso 2 lettere a e c.
+deve essere preso in considerazione nel caso del capoverso 2 lettera a.145
 4 Se decide in modo autonomo, l’Ufficio federale stabilisce gli oneri e le condizioni
 
 nel singolo caso.
-
-135
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-136 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-137 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-138 Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
-
-33
-
-913.1
-
-Agricoltura
 
 Sezione 4: Inizio dei lavori e acquisti nonché esecuzione dei progetti
 Art. 56
@@ -2612,6 +2613,22 @@ Esecuzione dei progetti di costruzione
 
 L’articolo 32 capoversi 1 e 2 lettera a, si applica per analogia all’esecuzione dei
 progetti di costruzione.
+
+142
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+143 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+144 Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
+145 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+
+34
+
+Miglioramenti strutturali
+
+913.1
 
 Sezione 5: Garanzia, revoca e rimborso dei crediti di investimento
 Art. 58
@@ -2631,11 +2648,6 @@ Art. 59
 Revoca di crediti di investimento
 
 Sono segnatamente gravi motivi di revoca dei crediti di investimento:
-
-139
-
-34
-
 a.
 
 l’alienazione delle aziende e degli impianti acquistati o costruiti con i crediti
@@ -2649,7 +2661,7 @@ agricola;
 c.
 
 la cessazione della gestione in proprio ai sensi dell’articolo 9 della legge
-federale del 4 ottobre 1991139 sul diritto fondiario rurale, tranne in caso di
+federale del 4 ottobre 1991146 sul diritto fondiario rurale, tranne in caso di
 affitto a un discendente;
 
 d.
@@ -2670,12 +2682,6 @@ g.
 la mancata tempestiva rimozione dell’incuria nell’obbligo di gestione e
 manutenzione constatata dal Cantone;
 
-RS 211.412.11
-
-Miglioramenti strutturali
-
-913.1
-
 h.
 
 il mancato pagamento nonostante diffida di una quota d’ammortamento
@@ -2691,11 +2697,25 @@ Alienazione con utile
 
 1 In caso di alienazione con utile prima del termine di rimborso convenuto in origine,
 
-i crediti di investimento devono essere rimborsati.140
+i crediti di investimento devono essere rimborsati.147
+
+146
+147
+
+RS 211.412.11
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+35
+
+913.1
+
+Agricoltura
+
 2 L’utile è calcolato in base agli articoli 31 capoverso 1, 32 e 33 della legge federale
-del 4 ottobre 1991141 sul diritto fondiario rurale. L’Ufficio federale stabilisce i valori
-d’imputazione.142
-3 ...143
+del 4 ottobre 1991148 sul diritto fondiario rurale. L’Ufficio federale stabilisce i valori
+d’imputazione.149
+3 …150
 
 Sezione 6: Finanziamento e vigilanza
 Art. 61
@@ -2711,7 +2731,7 @@ crediti autorizzati.
 2bis Entro il 10 gennaio dell’anno successivo a quello dell’esercizio contabile, il
 
 Cantone notifica all’Ufficio federale lo stato del conto comprensivo degli interessi
-maturati.144
+maturati.151
 3 I Cantoni gestiscono mediante contabilità separata i fondi messi a disposizione
 
 dalla Confederazione e presentano entro fine aprile il consuntivo annuale all’Ufficio
@@ -2723,13 +2743,6 @@ Ripetizione e nuova ripartizione dei fondi federali
 1 Dopo aver sentito i Cantoni, l’Ufficio federale può ripetere i fondi non utilizzati
 
 che superano il doppio del fondo cassa minimo durante due anni e
-
-140
-141
-142
-143
-144
-
 a.
 
 assegnarli a un altro Cantone; oppure
@@ -2738,20 +2751,6 @@ b.
 
 in caso di bisogno attestato, trasferirli all’aiuto alle aziende, purché venga
 fornita una corrispondente prestazione cantonale.
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-RS 211.412.11
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-
-35
-
-913.1
-
-Agricoltura
 
 2 Il fondo di cassa minimo per un capitale circolante è di:
 Fr.
@@ -2772,23 +2771,40 @@ c.
 
 oltre 150 milioni di franchi
 
-3 milioni . 145
+3 milioni152
 
 3 Se i mezzi sono assegnati a un altro Cantone, il termine di preavviso è di sei mesi.
 
-Capitolo 4: Disposizioni finali146
+148
+149
+
+RS 211.412.11
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+150 Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
+151 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+152 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+36
+
+Miglioramenti strutturali
+
+913.1
+
+Capitolo 4: Disposizioni finali153
 Art. 63
 
 Disposizioni transitorie
 
 1 Nel caso di progetti eseguiti a tappe, sono applicabili le aliquote secondo le dispo-
 
-sizioni della previgente ordinanza del 14 giugno 1971147 sulle bonifiche fondiarie,
+sizioni della previgente ordinanza del 14 giugno 1971154 sulle bonifiche fondiarie,
 purché una decisione di principio sia stata emanata prima dell’entrata in vigore della
 presente ordinanza.
-2 ...148
+2 …155
 
-Art. 63a149
+Art. 63a156
 
 Disposizioni transitorie della modifica del 14 novembre 2007
 
@@ -2800,20 +2816,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-145
-146
-147
-148
-149
+153
 
-36
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
 Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
 (RU 2000 382).
-[RU 1971 996, 1974 146 art. 5 n. 13, 1975 1089, 1977 338 I 21 2273 I 13.1, 1993 879 all.
-3 n. 22, 1994 10 I 2, 1997 2779 II 60. RU 1999 295 art. 7 lett. b]
-Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+154 [RU 1971 996, 1974 146 art. 5 n. 13, 1975 1089, 1977 338 I 21 2273 I 13.1, 1993 879
+all. 3 n. 22, 1994 10 I 2, 1997 2779 II 60. RU 1999 295 art. 7 lett. b]
+155 Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5369).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+156 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+37
+
+913.1
+
+38
+
+Agricoltura
