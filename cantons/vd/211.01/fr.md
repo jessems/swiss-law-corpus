@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.01"
 title: "LOI d'introduction dans le Canton de Vaud du Code civil suisse"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/95428/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/95435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18874"
 format: "pdf"
 ---
 
-Adopté le 30.11.1910, entrée en vigueur le 30.11.1910 - Etat au 01.09.2008 (en vigueur)
+Adopté le 30.11.1910, entrée en vigueur le 01.01.1912 - Etat au 01.09.2008 (en vigueur)
 
 LOI
 d'introduction dans le Canton de Vaud du Code civil suisse
@@ -173,12 +173,12 @@ ch. 1; 318, al. 2 et 3; 320, al. 2; 324 et 325; 385, al. 3; 823 CC).
 2
 
 La justice de paix fonctionne en outre comme autorité compétente, sous réserve de recours au Tribunal cantonal:
-1. pour prononcer l'interdiction ou pour désigner un tuteur ou un conseil légal, en vertu des articles 311, alinéa 2, 369, 370,
-395 et 397 et pour ordonner la mainlevée de ces mesures, art. 433 et 439, al. 3;
-2. pour désigner un tuteur à tout majeur condamné pour un an ou plus à une peine privative de liberté (art. 371) et pour
-lever cette tutelle;
-3. pour statuer sur les demandes d'interdiction volontaire, de curatelle volontaire ou de désignation volontaire d'un conseil
-légal (art. 372, 394 et 395), ainsi que sur les demandes de mainlevée de ces mesures (art. 438 et 439);
+1. pour prononcer l'interdiction ou pour désigner un tuteur ou un conseil légal, en vertu des articles 311, alinéa 2,
+369, 370, 395 et 397 et pour ordonner la mainlevée de ces mesures, art. 433 et 439, al. 3;
+2. pour désigner un tuteur à tout majeur condamné pour un an ou plus à une peine privative de liberté (art. 371) et
+pour lever cette tutelle;
+3. pour statuer sur les demandes d'interdiction volontaire, de curatelle volontaire ou de désignation volontaire d'un
+conseil légal (art. 372, 394 et 395), ainsi que sur les demandes de mainlevée de ces mesures (art. 438 et 439);
 4. pour prononcer les privations de liberté à des fins d'assistance et en ordonner la mainlevée (art. 397b).
 
 211.01
@@ -464,8 +464,9 @@ Art. 10 26, 31, 43
 1
 
 Sont dans la compétence de l'autorité communale, les actes mentionnés aux articles ci-après du Code civil suisse, savoir :
+a.
 
-a. de la municipalité agissant de son chef :
+de la municipalité agissant de son chef :
 
 211.01
 
@@ -503,7 +504,7 @@ c. ...
 d. des mesures à prendre, à la requête du chef de famille, à l'égard de
 personnes atteintes de maladie mentale ou faibles d'esprit.
 3. ...
-Art. 12 10, 22, 32, 36, 40, 43, 45
+Art. 12 10, 22, 32, 36, 40, 43, 45, 49
 1
 
 Sont dans la compétence du Département de l'intérieur :
@@ -541,7 +542,7 @@ Dispositions complémentaires du Code civil en général
 211.01
 
 Art. 12bis 10, 31,…45
-Art. 12ter 10, 43, 45
+Art. 12ter 10, 43, 45, 49
 1
 
 Sont dans la compétence du Département des finances et des relations extérieures :
@@ -554,17 +555,20 @@ l'autorité de surveillance par l'article 956, ainsi que les mesures disciplinai
 art. 957 ;
 (83,84,85,86)
 3. ...
-Art. 12quater 22, 32
+Art. 12quater 22, 32, 49
 1
 
 Sont dans la compétence du Département de la formation, de la jeunesse et de la culture :
+1.
+2.
+3.
 
-1. l'autorisation de pratiquer à titre professionnel des placements en vue d'adoption ;
-2. la surveillance des organismes de placements en vue d'adoption ;
-3. l'organisation et la surveillance des offices de consultation conjugale ou familiale.
+l'autorisation de pratiquer à titre professionnel des placements en vue d'adoption ;
+la surveillance des organismes de placements en vue d'adoption ;
+l'organisation et la surveillance des offices de consultation conjugale ou familiale.
 
 Art. 13 10, 35, 43…
-Art. 14 43
+Art. 14 43, 49
 1
 
 Le ministère public est compétent :
@@ -640,8 +644,8 @@ Art. 20 1, 2, 8, 12, 13, 19, 20, 26, 30, 32, 43, 44
 Dans les matières que l'article 4 ci-dessus place dans la compétence du président du tribunal, il est procédé:
 1. par une requête, dans les cas prévus sous chiffres 5bis, 19, 43;
 2. en la forme des mesures provisionnelles dans les cas prévus sous chiffre 5, 14, 26;
-3. en la forme sommaire dans les cas prévus sous chiffres 4, 6, 7, 8, 10, 11, 12, 13, 15, 16, 16a, 28bis, 34bis, 34ter,
-34quinquies et 453/10;
+3. en la forme sommaire dans les cas prévus sous chiffres 4, 6, 7, 8, 10, 11, 12, 13, 15, 16, 16a, 28bis, 34bis,
+34ter, 34quinquies et 453/10;
 4. en la forme accélérée dans les cas pr¿vus sous chiffre 34 sexies, 35 à 40 et 44;
 5. selon les dispositions spéciales sur la matière;
 a. de la loi sur l'état civil Adans les cas prévus sous chiffre 2;
@@ -649,6 +653,7 @@ b. de la procédure civile, dans les cas prévus sous chiffres 1, 9, 27, 28, 31 
 c. de la présente loi, dans les cas prévus sous chiffres 30, 41;
 6. selon les règles de la procédure civile qui régissent l'action en partage, dans les cas prévus sous chiffres 17, 29;
 7. selon les dispositions de la loi sur la presse du 14 décembre 1937 Bdans le cas du chiffre 1a.
+
 Art. 21 43
 1
 
@@ -939,7 +944,7 @@ Sous-section II
 Adoption
 
 Art. 61
-(264 à 269 ; CCS) 10, 22
+(264 à 269 ; CCS) 10, 22, 49
 1
 Dans le cadre de l'article 268a du Code civil suisse A, le Département de l'intérieur procède à l'enquête ou désigne de cas
 en cas l'organisme chargé d'y procéder.
@@ -962,7 +967,7 @@ Art. 62
 Dans le cas prévu à l'article 385, al. 3 du Code civil suisse, la justice de paix examine d'office s'il y a lieu de nommer un
 tuteur à l'interdit, plutôt que de le placer sous autorité parentale.
 Art. 63
-(310 ; CCS) 2, 8, 13, 26
+(310 ; CCS) 2, 8, 13, 26, 49
 1
 Lorsqu'il y a lieu de faire application de l'article 310 du Code civil suisse Aet de retirer aux parents ou à des tiers la garde
 de l'enfant, la justice de paix place celui-ci dans une famille ou dans un établissement, soit directement, soit par
@@ -973,7 +978,7 @@ Ces mesures sont prises, à la requête des père et mère ou de l'enfant, de la
 d'office. Dans ce dernier cas, si les père et mère ou l'un d'eux s'y opposent, elles ne peuvent être ordonnées qu'en
 conformité des dispositions de la procédure civile (art. 399 et suivants du Code de procédure civile B).
 Art. 64
-(310 ; CCS) 13, 26
+(310 ; CCS) 13, 26, 49
 1
 Dans le cadre de l'article 310, alinéa 2 du Code civil suisse, les requérants s'adressent par écrit à la justice de paix. Les
 motifs peuvent être indiqués verbalement au juge de paix.
@@ -1000,7 +1005,7 @@ Art. 67
 Dans les cas où il y a lieu à retrait de l'autorité parentale, en application de l'article 311 du Code civil suisse, il est procédé
 en conformité des dispositions de la procédure civile (articles 399 et suivants du Code de procédure civile A).
 Art. 68
-(307, 308, 310, 311, 315 al. 2, 324 ; CCS) 26
+(307, 308, 310, 311, 315 al. 2, 324 ; CCS) 26, 49
 1
 La justice de paix intervient d'office ou sur dénonciation d'un membre de la famille, du Département de la formation, de la
 jeunesse et de la culture, du préfet du district, du syndic ou d'un municipal du lieu de domicile ou du lieu de séjour de
@@ -1034,8 +1039,8 @@ Art. 71
 (260; CCS) 15, 26
 1
 La reconnaissance d'un enfant a lieu:
-a. par déclaration devant l'officier d'état civil du lieu d'origine ou du domicile de l'auteur de la reconnaissance ou de la
-mère, ou celui du lieu de naissance de l'enfant, au choix des intéressés;
+a. par déclaration devant l'officier d'état civil du lieu d'origine ou du domicile de l'auteur de la reconnaissance ou
+de la mère, ou celui du lieu de naissance de l'enfant, au choix des intéressés;
 b. ...
 c. par déclaration auprès du juge devant lequel l'action est pendante (juge de paix, président du tribunal, tribunal
 d'arrondissement) A;
@@ -1540,7 +1545,7 @@ Art. 128
 Aussitôt après l'ouverture du testament, le juge de paix avise d'office les exécuteurs testamentaires du mandat qui leur est
 confié, en leur donnant connaissance de la teneur de l'alinéa 2 de l'article 517 du Code civil suisse.
 Art. 129
-(493, 539 ; CCS)
+(493, 539 ; CCS) 49
 1
 Toutes libéralités par disposition à cause de mort emportant la création d'une fondation (art. 493 CCS), ou faites dans un
 but déterminé à un groupe de personnes qui n'a pas la personnalité civile (CCS art. 539, al. 2), doivent être portées, par avis
@@ -1705,11 +1710,12 @@ Art. 138a 33
 
 Sont en particulier dépendants du domaine public:
 1. les lacs, les cours d'eau et leurs lits;
-2. les ports, les enrochements, les grèves, ainsi que les rivages, jusqu'à la limite des hautes eaux normales, telles que
-définies par la loi sur le registre foncier A ;
+2. les ports, les enrochements, les grèves, ainsi que les rivages, jusqu'à la limite des hautes eaux normales, telles
+que définies par la loi sur le registre foncier A ;
 3. les eaux de source, dès qu'elles ont abandonné le fonds sur lequel elles jaillissent;
 4. les eaux de source débordant ou traversant le territoire du canton;
 5. les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux souterraines.
+
 2
 
 Toutefois, les eaux captées hors du canton et amenées par des ayants droit sur son territoire, de même que les eaux d'une
@@ -1728,8 +1734,8 @@ Les formalités de l'inscription au registre foncier sont réglées, en exécuti
 ordonnances du Conseil fédéral, par les dispositions de la loi sur le registre foncier A, en outre, dans les cas:
 1. de prescription acquisitive, par l'article 137 de la présente loi;
 2. d'héritage, par les dispositions de la procédure civile B;
-3. d'expropriation, par l'arrêté du 25 mars 1905 ordonnant la vérification technique des plans d'abornement levés en cas
-d'expropriation pour cause d'utilité publique.
+3. d'expropriation, par l'arrêté du 25 mars 1905 ordonnant la vérification technique des plans d'abornement levés
+en cas d'expropriation pour cause d'utilité publique.
 2
 
 La procédure prescrite par l'article 137 de la présente loi s'applique aussi dans les cas d'occupation prévus par l'article 658,
@@ -2134,36 +2140,38 @@ Art. 188
 Les créances de droit public cantonal de l'Etat, des communes, des corporations et établissements de droit public, relatives
 à un immeuble, sont garanties par une hypothèque légale de droit public lorsqu'une loi spéciale le prévoit; cette disposition
 s'applique notamment:
-1. aux impôts directs cantonaux et communaux, savoir à l'impôt sur le revenu et la fortune, sur le bénéfice et le capital,
-pour la part qui se rapporte à un immeuble, à l'impôt complémentaire sur les immeubles et à l'impôt foncier;
-2. au droit de mutation sur les transferts immobiliers et à l'impôt sur les successions et les donations, pour la part qui se
-rapporte à un immeuble;
+1. aux impôts directs cantonaux et communaux, savoir à l'impôt sur le revenu et la fortune, sur le bénéfice et le
+capital, pour la part qui se rapporte à un immeuble, à l'impôt complémentaire sur les immeubles et à l'impôt
+foncier;
+2. au droit de mutation sur les transferts immobiliers et à l'impôt sur les successions et les donations, pour la part
+qui se rapporte à un immeuble;
 3. aux primes d'assurance contre l'incendie des bâtiments;
 4. la contribution citée à l'article 74 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution A;
-5. aux contributions citées à l'article 44 de la loi du 3 décembre 1957 sur la police des eaux dépendant du domaine public
-B
-;
-6. aux contributions citées à l'article 30 de la loi du 4 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du
-domaine public C;
-7. aux frais prévus par l'article 11 de la loi du 10 mai 1926 sur le marchepied le long des lacs et sur les plans riverains D;
+5. aux contributions citées à l'article 44 de la loi du 3 décembre 1957 sur la police des eaux dépendant du domaine
+public B;
+6. aux contributions citées à l'article 30 de la loi du 4 septembre 1944 sur l'utilisation des lacs et cours d'eau
+dépendant du domaine public C;
+7. aux frais prévus par l'article 11 de la loi du 10 mai 1926 sur le marchepied le long des lacs et sur les plans
+riverains D;
 8. aux contributions citées à l'article 115 de la loi du 29 novembre 1961 sur les améliorations foncières E;
-9. aux contributions de plus-value prévues par la loi du 22 novembre 1917 sur l'expropriation pour cause d'intérêt public F;
-10. aux prestations fournies par l'Etat ou la commune en vertu de la loi sur les mesures de coordination générale en matière
-de logement et d'encouragement à la construction de logements à loyers modérés G;
+9. aux contributions de plus-value prévues par la loi du 22 novembre 1917 sur l'expropriation pour cause d'intérêt
+public F;
+10. aux prestations fournies par l'Etat ou la commune en vertu de la loi sur les mesures de coordination générale en
+matière de logement et d'encouragement à la construction de logements à loyers modérés G;
 11. aux frais prévus par l'article 122 de la loi du 5 février 1941 sur la police des constructions H;
 12. aux frais prévus par l'article 59 de la loi sur les routes I;
 13. au remboursement des subventions allouées en vertu de la loi sur la gestion des déchets J;
 14. aux contributions citées à l'article 19a de la loi du 30 novembre 1964 sur la distribution de l'eau K.
-Art. 189 17
-1
-
-L'hypothèque légale prend naissance avec la créance qu'elle garantit. Elle grève l'immeuble à raison duquel la créance
-existe. S'il y a plusieurs immeubles, le gage est collectif.
 
 211.01
 
 L. d'intr. du Code civil
 
+Art. 189 17
+1
+
+L'hypothèque légale prend naissance avec la créance qu'elle garantit. Elle grève l'immeuble à raison duquel la créance
+existe. S'il y a plusieurs immeubles, le gage est collectif.
 2
 
 L'hypothèque légale est inscrite au registre foncier si son montant en capital excède 1'000 francs. Sauf dispositions légales
@@ -2200,9 +2208,7 @@ Lorsque le débiteur n'est plus le propriétaire des immeubles grevés, il ne pe
 fédérale sur la poursuite pour dettes et la faillite A.
 
 Sous-section VI
-Art. 191
-
-6
+Art. 191 6
 
 Cédules hypothécaires et lettres de rente
 
@@ -2520,30 +2526,30 @@ l'entrée en vigueur de ce code, notamment les actes ci-après, sous réserve de
 teneur des dispositions transitoires du Code civil suisse et de la présente loi:
 1. le Code civil du 11 juin 1819;
 2. la loi du 28 mai 1824 sur les actes hypothécaires;
-3. l'article premier de la loi du 6 décembre 1843 coordonnant diverses parties de la législation avec le Code pénal du 18
-février 1843;
+3. l'article premier de la loi du 6 décembre 1843 coordonnant diverses parties de la législation avec le Code pénal
+du 18 février 1843;
 4. la loi du 1er juillet 1848 supplémentaire à la loi du 28 mai 1824 sur les contrats hypothécaires;
 5. les articles 24, 26 et 37 de la loi du 14 décembre 1852 sur les sociétés commerciales;
 6. la loi du 1er décembre 1855 sur les enfants naturels;
-7. la loi du 26 novembre 1858 modifiant l'article 1669 du code civil et quelques dispositions de la loi sur le contrôle des
-charges immobilières, en ce qui concerne le système hypothécaire;
+7. la loi du 26 novembre 1858 modifiant l'article 1669 du code civil et quelques dispositions de la loi sur le
+contrôle des charges immobilières, en ce qui concerne le système hypothécaire;
 8. la loi du 6 juin 1873 sur le nantissement ou gage;
 9. la loi du 3 décembre 1873 sur la constitution des infirmeries en personnes morales;
 10. la loi du 4 décembre 1873 supprimant l'institution du conseil judiciaire des femmes;
-11. la loi du 18 février 1874 concernant l'obligation hypothécaire à terme et complétant celle du 28 mai 1824 sur les actes
-hypothécaires;
-12. la loi du 31 août 1875 apportant quelques modifications au Code civil en ce qui concerne l'état civil, le mariage et le
-divorce;
+11. la loi du 18 février 1874 concernant l'obligation hypothécaire à terme et complétant celle du 28 mai 1824 sur
+les actes hypothécaires;
+12. la loi du 31 août 1875 apportant quelques modifications au Code civil en ce qui concerne l'état civil, le mariage
+et le divorce;
 13. la loi du 8 novembre 1875 sur l'état civil;
-14. la loi du 3 décembre 1881 coordonnant diverses dispositions des lois cantonales avec la loi fédérale sur la capacité
-civile;
+14. la loi du 3 décembre 1881 coordonnant diverses dispositions des lois cantonales avec la loi fédérale sur la
+capacité civile;
 15. la loi du 31 août 1882 coordonnant le Code civil et diverses lois civiles avec le Code fédéral des obligations;
 16. la loi du 16 mai 1883 concernant le cautionnement;
 17. la loi du 9 mars 1899 modifiant quelques dispositions du Code civil du 11 juin 1819;
-18. la loi du 5 décembre 1899 améliorant la situation civile de la femme mariée et lui permettant d'être tutrice de ses
-enfants;
-19. la loi du 10 mai 1900 modifiant quelques dispositions du Code civil ensuite de l'adoption de la loi du 5 décembre 1899
-améliorant la situation civile de la femme mariée;
+18. la loi du 5 décembre 1899 améliorant la situation civile de la femme mariée et lui permettant d'être tutrice de
+ses enfants;
+19. la loi du 10 mai 1900 modifiant quelques dispositions du Code civil ensuite de l'adoption de la loi du 5
+décembre 1899 améliorant la situation civile de la femme mariée;
 20. toutes dispositions contraires au Code civil suisse et à la présente loi.
 Art. 213
 1
@@ -2561,10 +2567,11 @@ Jusqu'à plus ample révision, les actes législatifs ci-après sont modifiés c
 1. loi du 29 décembre 1836 sur l'organisation du notariat...;
 2. les décrets du 11 janvier 1851 et du 28 novembre 1857 sur les consignations à la Banque cantonale vaudoise...;
 3. loi du 24 août 1888 sur l'assistance des pauvres et l'éducation des enfants malheureux et abandonnés...;
-4. loi du 16 mai 1891 concernant la mise en vigueur dans le canton de Vaud de la loi fédérale sur la poursuite pour dettes
-et la faillite...;
+4. loi du 16 mai 1891 concernant la mise en vigueur dans le canton de Vaud de la loi fédérale sur la poursuite
+pour dettes et la faillite...;
 5. loi du 2 mars 1908 sur l'exercice des droits politiques...;
 6. loi du 21 mai 1907 sur les améliorations foncières...
+
 Art. 215
 1
 
@@ -2576,72 +2583,94 @@ Art. 216
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui sera exécutoire dès le jour de sa
 promulgation en ce qui concerne les articles 198 et 199 et pour le surplus dès et y compris le 1er janvier 1912.
 
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (LVCC)
+Tableau des modifications ( LVCC )
 
 211.01
 
 en vigueur
 Etat au 01.09.2008
 
-lien vers actes liés
-
-Loi d'introduction dans le Canton de Vaud du Code civil suisse (LVCC)
-lien vers acte en vigueur
-
+Loi d'introduction dans le Canton de Vaud du Code civil
+suisse (LVCC)
 du 30.11.1910
-EMPL :
 
 (RA/FAO 1910 449)
 
+ev le 01.01.1912
+
+EMPL :
+15.11.1910 pm 83
+
 1er débat :
+15.11.1910pm 131,133,
+16.11pm 172, 17.11am
+192,196
 
 2ème débat :
+29.11.1910 pm 358,
+30.11.1910 am 385, 392
 
-15.11.1910 pm 15.11.1910pm 131,133, 16.11pm 172, 17.11am
-83
-192,196
+3ème débat :
+30.11.1910 am 393
+
+211.01-00
+
+intr. diff. le 30.11.1910
+
+(RA/FAO 1910 449)
+
+ev le 01.01.1912
+
+En vigueur le
+17.02.1911
+17.02.1911
+
+Etat
+Introduction
+Introduction
+
+modif. en
+
+(RA/FAO 1916 107)
+
+Art.
+198
+199
+
+Alinéa(s)
 
 211.01-01
 
 (RA/FAO 1910 449)
 
-Entrée en vigueur le 01.01.1912
+(RA/FAO 1910 449)
 
-(RA/FAO 1916 107)
-
-modif. en bloc le 15.05.1916
-
-3ème débat :
-
-29.11.1910 pm 358, 30.11.1910 am 385, 30.11.1910 am
-392
-393
+historique article
+historique article
 
 ev le 01.07.1916
 
 (RA/FAO 1916 107)
 
+bloc le 15.05.1916
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 annexe à la fin du livre
 
+1er débat :
 08.05.1916 pm 140, 147
 
+2ème débat :
 15.05.1916 pm 259
 
 Art.
 4
 20
+
+En vigueur le
+
+Etat
+Abrogation
+Modification
 
 Alinéa(s)
 1 ch.42,45
@@ -2649,74 +2678,58 @@ Alinéa(s)
 
 211.01-02
 
-En vigueur le
+modif. en
 
-modif. en bloc le 16.05.1938
-
-Etat
-Abrogation
-Modification
+historique article
+historique article
 
 (RA/FAO 1938 121)
-
-historique article
-historique article
 
 ev le 01.01.1940
 
-(RA/FAO 1938 121)
-
-EMPL :
-
-1er débat :
-
 2ème débat :
+09.05.1938 pm 161, 176
 
 3ème débat :
+16.05.1938 pm 234, 249
 
-28.03.1938 pm 1230,
-1338
+(RA/FAO 1938 121)
 
-12.4.38pm1275,1342, 13.4.38am1357,
+bloc le 16.05.1938
+EMPL :
+28.03.1938 pm 1230, 1338
+
+1er débat :
+12.4.38pm1275,1342,
+13.4.38am1357,
 9.5.38pm112,127
 
-09.05.1938 pm 161,
-176
-
-16.05.1938 pm 234,
-249
-
 Modifiés par loi du 16.05.1938 sur la prévoyance sociale et l'assistance publique
-
 Art.
-4
-11
-20
-63
-107
-214
-
 Alinéa(s)
-1 ch.15
-2
-1 ch.2
-1
-
 En vigueur le
-
 Etat
+1 ch.15
 Abrogation
+4
+2
 Introduction
+11
+1 ch.2
 Modification
+20
+1
 Modification
+63
 Modification
-Abrogation
-
+107
 1 ch.3
+Abrogation
+214
 
 211.01-03
 
-modif. en bloc le 21.11.1938
+modif. en
 
 (RA/FAO 1938 184)
 
@@ -2731,33 +2744,27 @@ ev le 01.01.1939
 
 (RA/FAO 1938 184)
 
+bloc le 21.11.1938
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 15.11.1938 am 96, 99
 
+1er débat :
 15.11.1938 am 107, 111
 
+2ème débat :
 21.11.1938 pm 135, 137
 
 Introduit par loi du 21.11.1938 sur les associations illicites (RSV 150.11)
-
 Art.
-8bis
-
 Alinéa(s)
+En vigueur le
+Etat
+Introduction
+8bis
 
 211.01-04
 
-En vigueur le
-
-modif. en bloc le 18.11.1940
-
-Etat
-Introduction
+modif. en
 
 (RA/FAO 1940 244)
 
@@ -2767,102 +2774,88 @@ ev le 01.01.1941
 
 (RA/FAO 1940 244)
 
+bloc le 18.11.1940
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 12.11.1940 am 163
 
-12.11.1940 am 183, 231, pm 264, 266
+1er débat :
+2ème débat :
+12.11.1940 am 183, 231, pm 18.11.1940 pm 364, 370
+264, 266
 
-18.11.1940 pm 364, 370
-
+3ème débat :
 18.11.1940 pm 370
 
 Modifiés par loi du 18.11.1940 d'application dans le canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite
-
 Art.
-
 Alinéa(s)
-
 En vigueur le
-
 Etat
-
-historique article
-historique article
-
 Introduction
-Abrogation
-
+historique article
 210bis
+
 214
 
 1 ch.4
 
 211.01-05
 
-modif. en bloc le 07.12.1942
+Abrogation
+
+modif. en
 
 (RA/FAO 1942 225)
 
-(RA/FAO 1942 225)
+historique article
 
 ev le 15.12.1942
 
+(RA/FAO 1942 225)
+
+bloc le 07.12.1942
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 16.11.1942 pm 112
 
+1er débat :
 16.11.1942 pm 118, 123
 
+2ème débat :
 07.12.1942 pm 228, 229
 
 Art.
 31
-
-Alinéa(s)
-
-211.01-06
 
 En vigueur le
 
 Etat
 Modification
 
-(RA/FAO 1944 298)
+Alinéa(s)
 
-modif. en bloc le 11.12.1944
+211.01-06
+
+modif. en
 
 historique article
 
 (RA/FAO 1944 298)
 
 ev le 22.12.1944
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
 3ème débat :
+11.12.1944 pm 1008
 
+(RA/FAO 1944 298)
+
+bloc le 11.12.1944
+EMPL :
 13.11.1944 pm 66
 
+1er débat :
 13.11.1944 pm 76, 87
 
+2ème débat :
 11.12.1944 pm 1006, 1008
-
-11.12.1944 pm 1008
 
 Art.
 3
@@ -2870,8 +2863,6 @@ Art.
 91
 191
 
-Alinéa(s)
-
 En vigueur le
 
 Etat
@@ -2880,43 +2871,28 @@ Abrogation
 Modification
 Abrogation
 
+Alinéa(s)
 15
 1
 
+(RA/FAO 1945 229)
+
 211.01-07
 
-(RA/FAO 1945 229)
-
-modif. en bloc le 12.12.1945
-
-historique article
-historique article
-historique article
-historique article
-
-(RA/FAO 1945 229)
-
-ev le 21.12.1945
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 12.12.1945 am 741
 
+1er débat :
 12.12.1945 am 746, 757
 
+2ème débat :
 12.12.1945 am 757
 
 Art.
 107
 118bis
-
-Alinéa(s)
-
-211.01-08
 
 En vigueur le
 
@@ -2924,9 +2900,30 @@ Etat
 Modification
 Introduction
 
-(RA/FAO 1947 64)
+historique article
+historique article
+historique article
+historique article
 
-modif. en bloc le 12.05.1947
+ev le 21.12.1945
+
+(RA/FAO 1945 229)
+
+bloc le 12.12.1945
+
+Alinéa(s)
+
+211.01-08
+
+modif. en
+
+EMPL :
+06.05.1947 am 98
+
+1er débat :
+06.05.1947 am 100, 126
+
+(RA/FAO 1947 64)
 
 historique article
 historique article
@@ -2935,42 +2932,35 @@ ev le 12.05.1947
 
 (RA/FAO 1947 64)
 
-EMPL :
-
-1er débat :
-
+bloc le 12.05.1947
 2ème débat :
-
-06.05.1947 am 98
-
-06.05.1947 am 100, 126
-
 12.05.1947 pm 173, 174
 
 Modifiés par loi du 12.05.1947 sur la prévoyance sociale et l'assistance publique
-
 Art.
-11
-20
-63
-
 Alinéa(s)
-
 En vigueur le
-
 Etat
 Modification
-Modification
-Modification
-
+11
 1 ch.2
+Modification
+20
 1
+Modification
+63
 
 211.01-09
 
-(RA/FAO 1950 130)
+modif. en
 
-modif. en bloc le 23.05.1950
+EMPL :
+23.05.1950 am 875, 882
+
+1er débat :
+23.05.1950 am 888
+
+(RA/FAO 1950 130)
 
 historique article
 historique article
@@ -2980,52 +2970,32 @@ ev le 15.10.1950
 
 (RA/FAO 1950 130)
 
-EMPL :
-
-1er débat :
-
+bloc le 23.05.1950
 2ème débat :
-
-23.05.1950 am 875, 882
-
-23.05.1950 am 888
-
 23.05.1950 am 889, 890
 
 Modifié par loi du 23.05.1950 sur le registre du commerce
-
 Art.
-8
-
 Alinéa(s)
-
-211.01-10
-
 En vigueur le
-
-modif. en bloc le 08.09.1954
+8
 
 Etat
 Modification
 
-(RA/FAO 1954 186)
+211.01-10
 
-historique article
-
-ev le 16.11.1954
+modif. en
 
 (RA/FAO 1954 186)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.09.1954 pm 1146
 
+1er débat :
 06.09.1954 pm 1214, 1218
 
+2ème débat :
 08.09.1954 am 1398
 
 Art.
@@ -3033,8 +3003,6 @@ Art.
 12bis
 12ter
 13
-31
-61
 
 Alinéa(s)
 
@@ -3045,69 +3013,76 @@ Modification
 Introduction
 Introduction
 Modification
-Modification
-Modification
+
+historique article
+historique article
+historique article
+historique article
+
+31
+61
 
 1
 
+Modification
+Modification
+
+historique article
+historique article
+
+historique article
+
+ev le 16.11.1954
+
+(RA/FAO 1954 186)
+
+bloc le 08.09.1954
+
 211.01-11
 
+modif. en
+
 (RA/FAO 1954 348)
-
-modif. en bloc le 30.11.1954
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 10.12.1954
 
 (RA/FAO 1954 348)
 
+bloc le 30.11.1954
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 24.11.1954 am 836, 842
 
+1er débat :
 24.11.1954 am 848
 
+2ème débat :
 30.11.1954 am 888
 
 Abrogés par loi du 30.11.1954 modifiant le code de procédure civile du 20.11.1911
-
 Art.
-43
-44
-45
-46
-47
-48
-49
-
 Alinéa(s)
+En vigueur le
+Etat
+Abrogation
+43
+Abrogation
+44
+Abrogation
+45
+Abrogation
+46
+Abrogation
+47
+Abrogation
+48
+Abrogation
+49
 
 211.01-12
 
-En vigueur le
-
-Etat
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+modif. en
 
 (RA/FAO 1955 94)
-
-modif. en bloc le 18.05.1955
 
 historique article
 historique article
@@ -3121,206 +3096,174 @@ ev le 01.07.1955
 
 (RA/FAO 1955 94)
 
+bloc le 18.05.1955
 EMPL :
-
 1er débat :
+16.05.1955 pm 317, 345, 346 16.05.1955 pm 349
 
 2ème débat :
-
-16.05.1955 pm 317, 345, 346
-
-16.05.1955 pm 349
-
 18.05.1955 pm 517, 518
 
 Abrogés par loi du 18.05.1955 d'application dans le canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite
-
 Art.
-4
-20
-
 Alinéa(s)
+En vigueur le
+Etat
 1 ch.16
+Abrogation
+historique article
+4
 1 ch.4
+Abrogation
+historique article
+20
 
 211.01-13
 
-En vigueur le
+modif. en
 
-Etat
-Abrogation
-Abrogation
+EMPL :
+03.09.1956 pm 1243, 1258
+
+1er débat :
+03.09.1956 pm 1311, 1346
 
 (RA/FAO 1956 287)
-
-modif. en bloc le 05.09.1956
-
-historique article
-historique article
 
 ev le 01.01.1957
 
 (RA/FAO 1956 287)
 
-EMPL :
-
-1er débat :
-
+bloc le 05.09.1956
 2ème débat :
-
-03.09.1956 pm 1243, 1258
-
-03.09.1956 pm 1311, 1346
-
 05.09.1956 am 1480, 1487
 
-Mod. par loi du 05.09.1956 modiﬁant celle du 12.05.1947 sur la prévoyance sociale et l'assistance publique, elle-même abr. et
-remplacée par loi du 25.5.1977 sur la prévoyance et l'aide sociales
-
+Mod. par loi du 05.09.1956 modiﬁant celle du 12.05.1947 sur la prévoyance sociale et l'assistance publique, elle-même abr. et remplacée par loi du
+25.5.1977 sur la prévoyance et l'aide sociales
 Art.
-11
-20
-63
-64
-66
-67
-69
-
 Alinéa(s)
-
 En vigueur le
-
+Etat
+Modification
+historique article
+11
 1 ch.2
+Modification
+historique article
+20
+Modification
+historique article
+63
+Modification
+historique article
+64
+Abrogation
+historique article
+66
+Modification
+historique article
+67
+Modification
+historique article
+69
 
 211.01-14
 
-modif. en bloc le 19.11.1956
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
+modif. en
 
 (RA/FAO 1956 348)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 14.12.1956
 
 (RA/FAO 1956 348)
 
+bloc le 19.11.1956
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 13.11.1956 am 117
 
+1er débat :
 13.11.1956 am 121
 
+2ème débat :
 19.11.1956 pm 221
 
 Art.
 120
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
 
 211.01-15
 
-En vigueur le
+modif. en
 
-Etat
-Modification
+(RA/FAO 1959 25)
 
 historique article
-
-(RA/FAO 1959 25)
-
-modif. en bloc le 23.02.1959
-
-(RA/FAO 1959 25)
 
 ev le 01.01.1960
 
-EMPL :
+(RA/FAO 1959 25)
 
+bloc le 23.02.1959
+EMPL :
 1er débat :
+17.02.1959 am 983, 997, 998 17.02.1959 am 1005, 1010
 
 2ème débat :
-
-17.02.1959 am 983, 997, 998
-
-17.02.1959 am 1005, 1010
-
 23.02.1959 pm 1220
 
 Modifié par loi du 23.02.1959 sur l'état civil
-
 Art.
+Alinéa(s)
+En vigueur le
+1a
 71
 
-Alinéa(s)
-1a
+Etat
+Modification
 
 211.01-16
 
-En vigueur le
-
-Etat
-Modification
-
-historique article
-
 (RA/FAO 1961 62)
 
-modif. en bloc le 20.02.1961
-
-(RA/FAO 1961 62)
-
-ev le 07.04.1961
+modif. en
+bloc le 20.02.1961
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 13.02.1961 pm 1111
 
+1er débat :
 13.02.1961 pm 1117, 1122
 
+2ème débat :
 20.02.1961 pm 1358
 
 Art.
-135
-136bis
-136ter
-
-Alinéa(s)
 
 En vigueur le
 
-211.01-17
-
-modif. en bloc le 27.02.1963
-
 Etat
+
+Alinéa(s)
+
+historique article
+
+ev le 07.04.1961
+
+(RA/FAO 1961 62)
+
 Modification
 Modification
 Modification
 
-(RA/FAO 1963 128)
+135
+136bis
+136ter
 
 historique article
 historique article
@@ -3330,75 +3273,76 @@ historique article
 
 ev le 01.04.1963
 
-EMPL :
-
 1er débat :
-
-2ème débat :
-
-3ème débat :
-
-18.02.1963 pm 925
-
 18.02.1963 pm 952, 953
 
+2ème débat :
 26.02.1961 am 1353, 1354
 
+3ème débat :
 27.02.1961 am 1412
 
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+
+211.01-17
+
+modif. en
+
+EMPL :
+18.02.1963 pm 925
 Art.
 188
 189
 190
 
+(RA/FAO 1963 128)
+
+bloc le 27.02.1963
+
 Alinéa(s)
 
 211.01-18
 
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
+modif. en
 
 historique article
 historique article
 historique article
-
-(RA/FAO 1965 17)
-
-modif. en bloc le 22.02.1965
 
 (RA/FAO 1965 17)
 
 ev le 12.03.1965
 
+(RA/FAO 1965 17)
+
+bloc le 22.02.1965
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 15.02.1965 pm 663
 
+1er débat :
 15.02.1965 pm 669
 
+2ème débat :
 22.02.1965 pm 835
 
 Art.
 107
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
 
 211.01-19
 
-En vigueur le
-
-modif. en bloc le 19.05.1965
-
-Etat
-Modification
+modif. en
 
 historique article
 
@@ -3408,18 +3352,9 @@ ev le 23.07.1965
 
 (RA/FAO 1965 119)
 
+bloc le 19.05.1965
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 17.05.1965 pm 404
-
-17.05.1965 pm 414
-
-19.05.1965 am 499, 500
-
 Art.
 4
 4
@@ -3427,72 +3362,103 @@ Art.
 169bis
 169ter
 206
-
-Alinéa(s)
-1 ch.28bis,34quater,34quinquies,45
-2
-1
-
-En vigueur le
-
-Etat
-Introduction
-Modification
-Modification
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Modification
-
-historique article
-historique article
-
-historique article
-historique article
-
-Introduction
-Introduction
-
 206bis
 206ter
 
+1er débat :
+17.05.1965 pm 414
+
+2ème débat :
+19.05.1965 am 499, 500
+
+Alinéa(s)
+En vigueur le
+1
+ch.28bis,34quater,34quinquies,45
+2
+1
+
 211.01-20
 
-(RA/FAO 1966 361)
-
-modif. en bloc le 14.12.1966
+modif. en
 
 EMPL :
+07.12.1966 am 673, 899
 
 1er débat :
+07.12.1966 pm 1004,
+12.12.1966 pm 1026, 1035
 
-(RA/FAO 1970 433)
+Etat
+Introduction
+
+historique article
+
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 1966 361)
 
 ev le 01.09.1971
 
 2ème débat :
+14.12.1966 pm 1137, 1139
 
 3ème débat :
+14.12.1966 pm 1139, 1145
 
-07.12.1966 am 673, 899 07.12.1966 pm 1004, 12.12.1966 pm 1026, 1035 14.12.1966 pm 1137, 1139 14.12.1966 pm 1139, 1145
+(RA/FAO 1970 433)
+
+bloc le 14.12.1966
+
 Modifiés par le Code de procédure civile du 14.12.1966 (RSV 270.11)
-
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+1 ch.4
+Modification
 3
+1 ch.34
+Modification
 4
+quinquies,2
+1 ch.34sexies
+Introduction
 4
+1
+Abrogation
 4
+ch.34quater,ch.42
+3bis,16
+Introduction
 5
+Modification
 19
+ch.1-4
+Modification
 20
+ch.5
+Introduction
 20
+Abrogation
 42
+Abrogation
 51
+Abrogation
 52
 55
 60
@@ -3500,123 +3466,94 @@ Art.
 91
 175
 182
+
+4
+4
+
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Abrogation
+
 183
-
-Alinéa(s)
-1 ch.4
-1 ch.34 quinquies,2
-1 ch.34sexies
-1 ch.34quater,ch.42
-3bis,16
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Introduction
-Abrogation
-Introduction
-Modification
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-
-ch.1-4
-ch.5
-
-4
-4
 
 211.01-21
 
-(RA/FAO 1972 138)
+modif. en
 
-modif. en bloc le 23.05.1972
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 historique article
 
 (RA/FAO 1972 138)
 
 ev le 26.09.1972
 
-EMPL :
-
-1er débat :
-
 2ème débat :
-
-3ème débat :
-
-16.05.1972 am 450, 470
-
-16.05.1972 am 474, 475
-
 23.05.1972 am 658, 660
 
+3ème débat :
 23.05.1972 am 661
 
+(RA/FAO 1972 138)
+
+bloc le 23.05.1972
+EMPL :
+16.05.1972 am 450, 470
+
+1er débat :
+16.05.1972 am 474, 475
+
 Abrogé par loi du 23.05.1972 sur le registre foncier
-
 Art.
-11
-
 Alinéa(s)
-2c
-
-211.01-22
-
 En vigueur le
+2c
+11
 
 Etat
 Abrogation
 
+211.01-22
+
 (RA/FAO 1973 206)
 
-modif. en bloc le 05.09.1973
+modif. en
 
 historique article
 
-(RA/FAO 1973 206)
-
 ev le 30.10.1973
 
+(RA/FAO 1973 206)
+
+bloc le 05.09.1973
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 03.09.1973 pm 873
 
+1er débat :
 03.09.1973 pm 889
 
+2ème débat :
 05.09.1973 am 1163
 
 Art.
@@ -3626,16 +3563,7 @@ Art.
 12quater
 61
 
-211.01-23
-
-Alinéa(s)
-1 ch.14
-1 ch. 10
-1 ch.4
-
 En vigueur le
-
-modif. en bloc le 17.09.1974
 
 Etat
 Modification
@@ -3643,6 +3571,15 @@ Modification
 Modification
 Introduction
 Modification
+
+Alinéa(s)
+1 ch.14
+1 ch. 10
+1 ch.4
+
+211.01-23
+
+modif. en
 
 (RA/FAO 1974 180)
 
@@ -3656,93 +3593,71 @@ ev le 17.12.1974
 
 (RA/FAO 1974 180)
 
+bloc le 17.09.1974
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 10.09.1974 pm 1086, 1125
 
+1er débat :
 10.09.1974 pm 1144, 1161
 
+2ème débat :
 17.09.1974 am 1286
 
 Modifié par la loi du 17.09.1974 sur la protection des eaux contre la pollution (RSV 814.31)
-
 Art.
-188
-
 Alinéa(s)
+En vigueur le
+Etat
+Modification
+188
 
 211.01-24
 
-En vigueur le
-
-Etat
-Modification
+modif. en
 
 (RA/FAO 1974 241)
-
-modif. en bloc le 25.11.1974
 
 historique article
 
-(RA/FAO 1974 241)
-
 ev le 01.01.1975
 
+(RA/FAO 1974 241)
+
+bloc le 25.11.1974
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 19.11.1974 pm 196, 263
 
+1er débat :
 19.11.1974 pm 284, 289
 
+2ème débat :
 25.11.1974 pm 313, 315
 
 Modifiés par loi du 25.11.1974 sur l'expropriation (RSV 710.01)
-
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+2,3
+Modification
 168bis
+2
+Introduction
 169
 
-Alinéa(s)
-2,3
-2
-
-En vigueur le
+(RA/FAO 1975 106)
 
 211.01-25
 
-modif. en bloc le 28.05.1975
-
-Etat
-Modification
-Introduction
-
-(RA/FAO 1975 106)
-
-historique article
-historique article
-
-ev le 01.01.1975
-
-(RA/FAO 1975 106)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 26.05.1975 pm 581
 
+1er débat :
 26.05.1975 pm 590, 594
 
+2ème débat :
 28.05.1975 am 838, 843
 
 Art.
@@ -3750,8 +3665,6 @@ Art.
 5
 91
 
-Alinéa(s)
-
 En vigueur le
 
 Etat
@@ -3759,13 +3672,46 @@ Modification
 Modification
 Modification
 
+historique article
+historique article
+
+ev le 01.01.1975
+
+(RA/FAO 1975 106)
+
+bloc le 28.05.1975
+
+Alinéa(s)
 1 ch.14
 
 211.01-26
 
-modif. en bloc le 28.11.1977
+modif. en
 
 (RA/FAO 1977 428)
+
+bloc le 28.11.1977
+EMPL :
+23.11.1977 pm 603, 605
+
+1er débat :
+23.11.1977 pm 633
+
+2ème débat :
+28.11.1977 pm 668
+
+Art.
+T2, C3, S5
+T2, C3, S5,
+Ss4
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+Alinéa(s)
 
 historique article
 historique article
@@ -3775,32 +3721,16 @@ ev le 01.01.1978
 
 (RA/FAO 1977 428)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-23.11.1977 pm 603, 605
-
-23.11.1977 pm 633
-
-28.11.1977 pm 668
-
-Art.
-T2, C3, S5
-T2, C3, S5, Ss4
-T2, C3, S5, Ss5
-T2, C3, S5, Ss1
+T2, C3, S5,
+Ss5
+T2, C3, S5,
+Ss1
 T2, C3, S6
 2
 2
 3
 3
 4
-
-Alinéa(s)
-
 4
 4
 5
@@ -3816,77 +3746,6 @@ Alinéa(s)
 62
 63
 64
-
-1 ch.16a
-1 ch.13
-1 ch.7,12
-1 ch.8,9,11
-
-1 ch.3
-1 ch.5-6
-1,2 ch.3
-2 ch.1-2
-1 ch.14-16
-
-1 b ch.1,2
-3
-1 b ch.2,3
-3
-1 ch.3
-2
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 65
 67
 68
@@ -3908,89 +3767,147 @@ historique article
 83
 84
 
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Introduction
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+
+1 ch.3
+1 ch.5-6
+1,2 ch.3
+2 ch.1-2
+1 ch.14-16
+1 ch.16a
+1 ch.13
+1 ch.7,12
+1 ch.8,9,11
+1 b ch.1,2
+3
+1 b ch.2,3
+3
+1 ch.3
+2
+
 1 a,c,d
 1b
 
+(RA/FAO 1980 344)
+
 211.01-27
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-(RA/FAO 1980 344)
-
-modif. en bloc le 12.11.1980
-
-(RA/FAO 1980 344)
-
-ev le 01.01.1981
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 11.11.1980 am 90
 
+1er débat :
 11.11.1980 am 105
 
+2ème débat :
 12.11.1980 am 127
 
 Art.
 3
-
-Alinéa(s)
-2 ch.5
-
-211.01-28
 
 En vigueur le
 
 Etat
 Introduction
 
-(RA/FAO 1983 167)
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
-modif. en bloc le 24.05.1983
+ev le 01.01.1981
+
+(RA/FAO 1980 344)
+
+bloc le 12.11.1980
+
+Alinéa(s)
+2 ch.5
+
+211.01-28
+
+modif. en
+
+(RA/FAO 1983 167)
 
 historique article
 
@@ -3998,34 +3915,33 @@ ev le 26.07.1983
 
 (RA/FAO 1983 167)
 
+bloc le 24.05.1983
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 16.05.1983 pm 616, 637
 
+1er débat :
 17.05.1983 am 681, 683
 
+2ème débat :
 24.05.1983 am 947
 
 Art.
 31
-
-Alinéa(s)
-2
-
-211.01-29
 
 En vigueur le
 
 Etat
 Modification
 
-(RA/FAO 1984 107)
+211.01-29
 
-modif. en bloc le 22.05.1984
+Alinéa(s)
+2
+
+modif. en
+bloc le 22.05.1984
+
+(RA/FAO 1984 107)
 
 historique article
 
@@ -4034,92 +3950,76 @@ ev le 01.01.1985
 (RA/FAO 1984 107)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 08.05.1984 pm 176, 191
 
+1er débat :
 15.05.1984 am 295
 
+2ème débat :
 22.05.1984 am 420
 
 Art.
 195
 
-Alinéa(s)
-
-211.01-30
-
 En vigueur le
-
-modif. en bloc le 04.03.1985
 
 Etat
 Abrogation
 
-(RA/FAO 1985 88)
+Alinéa(s)
 
 historique article
 
-ev le 01.07.1985
-
 (RA/FAO 1985 88)
 
-EMPL :
+ev le 01.07.1985
 
 1er débat :
-
-2ème débat :
-
-3ème débat :
-
-20.02.1985 am 1620
-
 20.02.1985 pm 1664
 
+2ème débat :
 27.02.1985 pm 2033
 
+3ème débat :
 04.03.1985 am 2050
-
-Art.
-4
-20
 
 En vigueur le
 
 Etat
 Introduction
 Introduction
+
+211.01-30
+
+modif. en
+
+EMPL :
+20.02.1985 am 1620
+Art.
+4
+20
+
+(RA/FAO 1985 88)
+
+bloc le 04.03.1985
 
 Alinéa(s)
 1 ch.1a
 1 ch.6
 
+(RA/FAO 1985 476)
+
 211.01-31
 
-modif. en bloc le 18.11.1985
-
-(RA/FAO 1985 476)
-
-historique article
-historique article
-
-ev le 21.01.1986
-
-(RA/FAO 1985 476)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 12.11.1985 pm 134
 
+1er débat :
 12.11.1985 pm 147
 
+2ème débat :
 18.11.1985 pm 581
 
 Art.
@@ -4128,12 +4028,6 @@ Art.
 12bis
 33
 
-211.01-32
-
-Alinéa(s)
-1 a ch.1
-1 ch.2 b
-
 En vigueur le
 
 Etat
@@ -4142,9 +4036,24 @@ Abrogation
 Modification
 Modification
 
-(RA/FAO 1987 311)
+historique article
+historique article
 
-modif. en bloc le 15.09.1987
+ev le 21.01.1986
+
+(RA/FAO 1985 476)
+
+bloc le 18.11.1985
+
+Alinéa(s)
+1 a ch.1
+1 ch.2 b
+
+211.01-32
+
+modif. en
+
+(RA/FAO 1987 311)
 
 historique article
 historique article
@@ -4155,16 +4064,14 @@ ev le 01.01.1988
 
 (RA/FAO 1987 311)
 
+bloc le 15.09.1987
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 09.09.1987 pm 1820
 
+1er débat :
 09.09.1987 pm 1840, 1845
 
+2ème débat :
 15.09.1987 am 1989
 
 Art.
@@ -4188,6 +4095,79 @@ T2, C3, S3
 53
 54
 56
+
+En vigueur le
+
+Etat
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Abrogation
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 57
 58
 59
@@ -4202,12 +4182,7 @@ T2, C3, S3
 201a
 202
 
-211.01-33
-
 Alinéa(s)
-
-En vigueur le
-
 1 ch.1
 1 ch.2,ch.4
 1
@@ -4219,104 +4194,31 @@ En vigueur le
 1 ch.1
 1 ch.3
 
-modif. en bloc le 25.11.1987
+211.01-33
+
+modif. en
 
 (RA/FAO 1987 462)
-
-Etat
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.05.1988
 
 (RA/FAO 1987 462)
 
+bloc le 25.11.1987
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 16.11.1987 pm 417, 485
 
+1er débat :
 18.11.1987 am 623, 624
 
+2ème débat :
 25.11.1987 am 788
 
 Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
-T2, C3, S5, Ss7
-T2, C3, S5, Ss8
+T2, C3, S5,
+Ss7
+T2, C3, S5,
+Ss8
 2
 4
 138
@@ -4351,50 +4253,56 @@ T2, C3, S5, Ss8
 167
 168bis
 
-211.01-34
+En vigueur le
+
+Etat
+Modification
+
+Alinéa(s)
 
 Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-
 1 ch.21a
 1 ch.30a
 
-(RA/FAO 1989 556)
+211.01-34
 
-modif. en bloc le 13.12.1989
+Introduction
+Introduction
+Modification
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+
+modif. en
+
+(RA/FAO 1989 556)
 
 historique article
 historique article
@@ -4434,34 +4342,32 @@ ev le 01.04.1990
 
 (RA/FAO 1989 556)
 
+bloc le 13.12.1989
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 15.11.1989 pm 298
 
+1er débat :
 15.11.1989 pm 353, 368
 
+2ème débat :
 13.12.1989 am 1997, 2005
 
 Art.
 188
-
-Alinéa(s)
-1 ch.13
-
-211.01-35
 
 En vigueur le
 
 Etat
 Introduction
 
-(RA/FAO 1989 614)
+Alinéa(s)
+1 ch.13
 
-modif. en bloc le 18.12.1989
+211.01-35
+
+modif. en
+
+(RA/FAO 1989 614)
 
 historique article
 
@@ -4469,34 +4375,50 @@ ev le 01.07.1991
 
 (RA/FAO 1991 162)
 
+bloc le 18.12.1989
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 21.11.1989 am 514, 578
 
+1er débat :
 22.11.1989 am 796, 814
 
+2ème débat :
 18.12.1989 pm 2042
 
 Art.
 13
+
+En vigueur le
+
+Etat
+Modification
 
 Alinéa(s)
 1
 
 211.01-36
 
-En vigueur le
-
-modif. en bloc le 27.02.1990
-
-Etat
-Modification
+modif. en
 
 (RA/FAO 1990 83)
+
+bloc le 27.02.1990
+EMPL :
+21.02.1990 am 2411
+
+1er débat :
+21.02.1990 2549 am
+
+2ème débat :
+27.02.1990 pm 2738
+
+Art.
+
+En vigueur le
+
+Etat
+
+Alinéa(s)
 
 historique article
 
@@ -4504,36 +4426,19 @@ ev le 11.05.1990
 
 (RA/FAO 1990 83)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-21.02.1990 am 2411
-
-21.02.1990 2549 am
-
-27.02.1990 pm 2738
-
-Art.
 12
 32
 
-Alinéa(s)
 1 ch.5
 
 211.01-37
 
-En vigueur le
-
-Etat
 Modification
 Abrogation
 
-(RA/FAO 1990 603)
+modif. en
 
-modif. en bloc le 05.12.1990
+(RA/FAO 1990 603)
 
 historique article
 historique article
@@ -4542,34 +4447,32 @@ ev le 22.03.1991
 
 (RA/FAO 1990 603)
 
+bloc le 05.12.1990
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 27.11.1990 pm 915
 
+1er débat :
 27.11.1990 pm 923
 
+2ème débat :
 05.12.1990 pm 1366
 
 Art.
 8
-
-Alinéa(s)
-2
-
-211.01-38
 
 En vigueur le
 
 Etat
 Abrogation
 
-(RA/FAO 1991 660)
+Alinéa(s)
+2
 
-modif. en bloc le 10.12.1991
+211.01-38
+
+modif. en
+
+(RA/FAO 1991 660)
 
 historique article
 
@@ -4577,36 +4480,32 @@ ev le 01.04.1992
 
 (RA/FAO 1991 660)
 
+bloc le 10.12.1991
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 25.11.1991 pm 743, 770
 
+1er débat :
 25.11.1991 pm 780, 797
 
-10.12.1991 am 1632, 1634, 1635
+2ème débat :
+10.12.1991 am 1632, 1634,
+1635
 
 Modifié par loi du 10.12.1991 sur les routes (RSV 725.01)
-
 Art.
-188
-
 Alinéa(s)
-1 ch.12
-
-211.01-39
-
 En vigueur le
+1 ch.12
+188
 
 Etat
 Modification
 
+211.01-39
+
 (RA/FAO 1993 308)
 
-modif. en bloc le 13.09.1993
+modif. en
 
 historique article
 
@@ -4614,16 +4513,14 @@ ev le 01.01.1994
 
 (RA/FAO 1993 308)
 
+bloc le 13.09.1993
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.09.1993 pm 1310, 1326
 
+1er débat :
 06.09.1993 pm 1348
 
+2ème débat :
 13.09.1993 am 2364
 
 Art.
@@ -4637,11 +4534,6 @@ Art.
 166
 194
 
-Alinéa(s)
-2
-1 ch.29a
-1 ch.28k
-
 En vigueur le
 
 Etat
@@ -4655,15 +4547,19 @@ Modification
 Modification
 Introduction
 
+Alinéa(s)
+2
+1 ch.29a
+1 ch.28k
 4
 
 2
 
 211.01-40
 
-(RA/FAO 1995 475)
+modif. en
 
-modif. en bloc le 14.11.1995
+(RA/FAO 1995 475)
 
 historique article
 historique article
@@ -4679,27 +4575,20 @@ ev le 14.11.1995
 
 (RA/FAO 1995 475)
 
+bloc le 14.11.1995
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.11.1995 pm 2522
 
+1er débat :
 06.11.1995 pm 2532
 
+2ème débat :
 14.11.1995 am 2949
 
 Art.
 12
 27
 110
-
-Alinéa(s)
-1 ch.3
-
-211.01-41
 
 En vigueur le
 
@@ -4708,9 +4597,31 @@ Abrogation
 Abrogation
 Abrogation
 
+Alinéa(s)
+1 ch.3
+
 (RA/FAO 1996 112)
 
-modif. en bloc le 20.05.1996
+211.01-41
+
+modif. en
+
+EMPL :
+08.05.1996 pm 551
+
+1er débat :
+08.05.1996 pm 577
+
+2ème débat :
+20.05.1996 pm 746
+
+Art.
+188
+
+En vigueur le
+
+Etat
+Introduction
 
 historique article
 historique article
@@ -4720,93 +4631,64 @@ ev le 23.07.1996
 
 (RA/FAO 1996 112)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-08.05.1996 pm 551
-
-08.05.1996 pm 577
-
-20.05.1996 pm 746
-
-Art.
+bloc le 20.05.1996
 
 Alinéa(s)
-
-En vigueur le
-
-Etat
-
 1 ch.14
-
-188
 
 211.01-42
 
-historique article
-
-Introduction
+modif. en
 
 (RA/FAO 1999 362)
 
-modif. en bloc le 15.06.1999
+historique article
 
 ev le 28.01.2000
 
 (RA/FAO 1999 362)
 
+bloc le 15.06.1999
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 07.06.1999 pm 1175
 
+1er débat :
 07.06.1999 pm 1220
 
+2ème débat :
 15.06.1999 pm 1850
 
 Art.
 16
-199
-
-Alinéa(s)
-
-211.01-43
 
 En vigueur le
 
 Etat
 Modification
+
+Alinéa(s)
+
+historique article
+
 Modification
+
+199
+
+211.01-43
+
+modif. en
 
 (RA/FAO 1999 659)
 
-modif. en bloc le 08.11.1999
-
-historique article
 historique article
 
 ev le 01.01.2000
 
 (RA/FAO 1999 659)
 
+bloc le 08.11.1999
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 02.11.1999 am 4487
-
-02.11.1999 pm 4696
-
-08.11.1999 pm 4835
-
 Art.
 3
 4
@@ -4833,48 +4715,24 @@ Art.
 39
 39
 
+1er débat :
+02.11.1999 pm 4696
+
 Alinéa(s)
+En vigueur le
 1
-1 ch.1-2,ch.4-5bis,ch.16
+1 ch.1-2,ch.45bis,ch.16
 1 ch.3
 1 ch.5,6
 1 ch.3,4,15
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-
 1 a ch.2
 1 ch.2 a,b
 1 ch.2
 1 ch.2 c
 1 ch.4
 1 ch.3 a
-1 ch.1,ch.3,ch.5b
+1
+ch.1,ch.3,ch.5b
 2,3
 
 1
@@ -4882,134 +4740,188 @@ Abrogation
 
 211.01-44
 
-modif. en bloc le 05.12.2001
+modif. en
+
+EMPL :
+06.11.2001 pm 4300
+
+1er débat :
+13.11.2001 am 4819, 4820
+
+2ème débat :
+08.11.1999 pm 4835
+Etat
+Modification
+Modification
+
+historique article
+historique article
+
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 (RA/FAO 2001 766)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.10.2004
 
 (RA/FAO 2004 630)
 
-lien vers version 44
+bloc le 05.12.2001
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-06.11.2001 pm 4300
-
-13.11.2001 am 4819, 4820
-
-05.12.2001 pm 6383, 6386
-
-Art. Alinéa(s)
-1 ch.8a,ch.11,ch.13,ch.15 d,ch.18,ch.20,ch.20a
+Art.
 2
-1 ch.8a,ch.20a
+
 2
-1 ch.19
 2
-2 ch.1
 3
 4
 5
 5
+18a
+20
+91
+93
+93
+101
+109
+124
+125
 
-1 ch.18,ch.22-25,ch.34ter
+2ème débat :
+05.12.2001 pm 6383, 6386
+
+Alinéa(s)
+En vigueur le
+1
+ch.8a,ch.11,ch.13,ch.15
+d,ch.18,ch.20,ch.20a
+1 ch.8a,ch.20a
+1 ch.19
+2 ch.1
+1 ch.18,ch.2225,ch.34ter
 1
 1 ch.13,14
+1 ch.1,ch.5 b
+1,4
+1
+2
+1,3
+1,2
+
+211.01-45
+
+modif. en
+
+Etat
+Modification
+
+historique article
+
+Introduction
+Abrogation
+Modification
+Abrogation
+
+historique article
+historique article
+historique article
+historique article
+
+Modification
+Abrogation
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Abrogation
+
+historique article
+
+(RA/FAO 2003 806)
+
+bloc le 02.12.2003
+EMPL :
+25.11.2003 am 5119
+
+1er débat :
+25.11.2003 am 5135
+
+2ème débat :
+02.12.2003 pm 5272, 5273
+
+Art.
 
 En vigueur le
 
 Etat
-Modification
-Introduction
-Abrogation
-Modification
 
-historique article
-historique article
-historique article
-historique article
-
-Abrogation
-Modification
-Abrogation
-
-historique article
-historique article
-historique article
-
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-
-18a
-20 1 ch.1,ch.5 b
-91 1,4
-93 1
-93 2
-101
-109 1,3
-124
-125 1,2
-
-211.01-45
-
-modif. en bloc le 02.12.2003
-
-(RA/FAO 2003 806)
-
-(RA/FAO 2003 806)
+Alinéa(s)
 
 ev le 01.02.2004
 
-EMPL :
+(RA/FAO 2003 806)
 
-1er débat :
-
-2ème débat :
-
-25.11.2003 am 5119
-
-25.11.2003 am 5135
-
-02.12.2003 pm 5272, 5273
-
-Art.
 12ter
 12
 12bis
@@ -5017,37 +4929,23 @@ Art.
 33
 118bis
 
-Alinéa(s)
 1 ch.3
 1 ch.7
 
-En vigueur le
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
 
 2
 
 211.01-46
 
-modif. en bloc le 01.11.2005
-
-Etat
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
+modif. en
 
 (RA/FAO 22.11.2005)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 historique article
 historique article
@@ -5060,16 +4958,9 @@ ev le 01.01.2006
 
 (RA/FAO 17.01.2006)
 
-lien vers version 46
-
+bloc le 01.11.2005
 EMPL :
-
-2ème débat :
-
 25.10.2005 pm 4407
-
-01.11.2005 am 4751
-
 Art.
 120
 
@@ -5078,9 +4969,11 @@ Alinéa(s)
 
 211.01-47
 
+2ème débat :
+01.11.2005 am 4751
 En vigueur le
 
-modif. en bloc le 19.12.2006
+modif. en
 
 Etat
 Introduction
@@ -5091,8 +4984,9 @@ historique article
 
 ev le 01.01.2007
 
-lien vers version 47
+(RA/FAO 20.02.2007)
 
+bloc le 19.12.2006
 Art.
 93
 94
@@ -5105,10 +4999,22 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en bloc le 30.10.2007
+modif. en
 
-lien vers version 48
+Etat
+Modification
+Modification
 
+(RA/FAO 13.11.2007)
+
+historique article
+historique article
+
+ev le 01.01.2008
+
+(RA/FAO 15.01.2008)
+
+bloc le 30.10.2007
 Art.
 118bis
 
@@ -5119,75 +5025,28 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en bloc le 01.07.2008
-
-lien vers version 49
-
-Art.
-12
-12ter
-12
-12ter
-
-Alinéa(s)
-1 ch.8-9
-1 ch.3
-1
-1
-
-12quater
-14
-
-1
-1 ch.2
-
-En vigueur le
-
-Etat
-Modification
-Modification
-
-(RA/FAO 13.11.2007)
-lien vers texte FAO
-
-(RA/FAO 20.02.2007)
-lien vers texte FAO
-
-historique article
-historique article
-
-ev le 01.01.2008
+modif. en
 
 Etat
 Modification
 
 (RA/FAO 15.07.2008)
-lien vers texte FAO
-
-(RA/FAO 15.01.2008)
-lien vers texte FAO
 
 historique article
 
-(RA/FAO )
+ev le 01.09.2008
 
-Etat
-Introduction
-Abrogation
-Modification
-Modification
+(RA/FAO 05.09.2008)
 
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Abrogation
-
-historique article
-historique article
-
+bloc le 01.07.2008
+Actes liés
+Art.
+12
+12ter
+12
+12ter
+12quater
+14
 14
 61
 63
@@ -5195,6 +5054,13 @@ historique article
 68
 129
 
+Alinéa(s)
+1 ch.8-9
+1 ch.3
+1
+1
+1
+1 ch.2
 1
 1
 1
@@ -5202,6 +5068,19 @@ historique article
 1
 1
 
+211.01-50
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
 Modification
 Modification
 Modification
@@ -5211,6 +5090,42 @@ Modification
 
 historique article
 historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 03.10.2008)
+
+bloc le 23.09.2008
+Actes liés
+Art.
+4
+26a
+26b
+26c
+
+Alinéa(s)
+1 ch.1b
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Introduction
+Introduction
+Introduction
+Introduction
+
 historique article
 historique article
 historique article
@@ -5333,7 +5248,7 @@ Art. 22
 lien vers article
 
 Comm. A : Voir art. 5 ss loi du 13.09.1993 d'application de la loi fédérale du 04.10.1991 sur le droit foncier
-rural ( RSV 911.11)
+rural ( RSV 211.42)
 
 Art. 24
 
@@ -5462,6 +5377,7 @@ Art. 133
 lien vers article
 
 Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+
 Art. 138
 
 lien vers article
@@ -5595,7 +5511,6 @@ Art. 198a
 lien vers article
 
 Comm. A : Mise à jour par l'art.2 de la loi du 02.12.2003 (2003 806)
-
 Art. 199
 
 lien vers article
