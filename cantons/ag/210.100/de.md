@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/997/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/1000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -160,7 +160,7 @@ Der Beglaubigende ist für die Echtheit der Unterschrift und die Richtigkeit der
 1
 Er darf eine Unterschrift nur beglaubigen, wenn sie vor ihm gezeichnet
 oder wenn sie ihm vom Aussteller persönlich als die seinige bezeichnet
-1) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+1) Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 319).
@@ -246,17 +246,17 @@ Der Sachverhalt wird von Amtes wegen festgestellt. 6)
 
 (AGS 2003 S. 165).
 gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 3) Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 4) Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 5) Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 6) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 (AGS 2003 S. 165).
 2) Fassung
@@ -471,20 +471,20 @@ Im summarischen Verfahren entscheidet
 1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
-2) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+2) Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 319).
-3) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+3) Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 319).
-4) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+4) Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 319).
 5) Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September
 2003 (AGS 2003 S. 165).
-6) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-Bd. 12 S. 499).
+6) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988
+(AGS Bd. 12 S. 499).
 
 11
 
@@ -579,9 +579,10 @@ Bd. 12 S. 499).
 5) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
-6) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
+gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988
+(AGS Bd. 12 S. 499).
 
-Bd. 12 S. 499).
+6) Fassung
 
 13
 
@@ -610,18 +611,18 @@ b) Uneinigkeit bei Rechtsgeschäften betreffend die gemeinsame Wohnung (Art. 14 
 1) Aufgehoben durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
 
 Bd. 12 S. 499).
-2) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+2) Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 319).
-3) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+3) Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 319).
 4) SR 211.231
-5) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+5) Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 320).
-6) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+6) Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 320).
 7) SR 272
@@ -651,8 +652,6 @@ Einräumung von Fristen bei Schulden zwischen eingetragenen Partnern (Art. 23 Pa
 § 45d 1)
 Die Bestimmungen zum Eherecht (§§ 40–44) sind sinngemäss anwendbar.
 
-Die Bestimmungen zum Eherecht (§§ 40–44) sind
-sinngemäss anwendbar.
 II. Abteilung
 
 Die Verwandtschaft
@@ -664,8 +663,13 @@ a) Anfechtung der Vermutung der Vaterschaft des Ehemannes (256),
 b) Anfechtung der Anerkennung (259 Abs. 2 und 3, 260a),
 c) Vaterschaftsklage (261),
 d) Anfechtung der Adoption (269 und 269a).
+§ 47 4)
+1
+Zur Aussprechung der Adoption ist der Regierungsrat zuständig (268).
+2
+Er regelt das Verfahren. 5)
 
-1) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+1) Eingefügt durch Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 320).
@@ -673,6 +677,10 @@ Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 (AGS Bd. 9 S. 511).
 3) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 (AGS Bd. 9 S. 511).
+4) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
+(AGS Bd. 9 S. 511).
+5) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+(AGS 2003 S. 165).
 
 15
 
@@ -680,39 +688,42 @@ Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 
 EG Zivilgesetzbuch
 
-§ 47 1)
-1
-Zur Aussprechung der Adoption ist der Regierungsrat zuständig (268).
-2
-Er regelt das Verfahren. 2)
-§ 48 3)
+§ 48 1)
 1
 Zuständige Behörde im Sinne von Art. 316 Abs. 1bis ZGB ist die vom
 Regierungsrat bezeichnete Verwaltungsstelle.
 2
 Entscheide dieser Behörde können mit Beschwerde beim Verwaltungsgericht angefochten werden.
-§ 48a 4)
+§ 48a 2)
 Zuständige Behörde im Sinne von Art. 268c Abs. 3 ZGB ist die vom
 Regierungsrat bezeichnete Verwaltungsstelle.
-§ 49 5)
+§ 49 3)
 Zuständig zur Anfechtung einer Anerkennung (260a) ist der Gemeinderat
 der Heimat- oder Wohnsitzgemeinde des Anerkennenden.
-§ 50 6)
+§ 50 4)
 Zuständige Behörde im Sinne von Art. 261 Abs. 2 ZGB ist der Gemeinderat des letzten Wohnsitzes des verstorbenen Vaters.
 
-1) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
+B. Die Wirkungen des Kindesverhältnisses 5)
+§ 51 6)
+Über folgende Klagen wird durch das Bezirksgericht im beschleunigten
+Verfahren entschieden:
+a) Unterhaltsklage (279),
+b) Änderung des Unterhaltsbeitrages (286),
+c) Ansprüche der unverheirateten Mutter (295).
 
-(AGS Bd. 9 S. 511).
+1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+
+(AGS 2003 S. 165).
 2) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
-3) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+3) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 
-(AGS 2003 S. 165).
-4) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+(AGS Bd. 9 S. 511).
+4) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 
-(AGS 2003 S. 165).
-5) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
+(AGS Bd. 9 S. 511).
+5) Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 
 (AGS Bd. 9 S. 511).
 6) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
@@ -725,48 +736,46 @@ EG Zivilgesetzbuch
 
 210.100
 
-B. Die Wirkungen des Kindesverhältnisses 1)
-§ 51 2)
-Über folgende Klagen wird durch das Bezirksgericht im beschleunigten
-Verfahren entschieden:
-a) Unterhaltsklage (279),
-b) Änderung des Unterhaltsbeitrages (286),
-c) Ansprüche der unverheirateten Mutter (295).
-§ 523)
+§ 521)
 Über vorsorgliche Massregeln gemäss Art. 281 – 284 ZGB entscheidet der
 Präsident des für die Beurteilung der Unterhaltsklage zuständigen
-Bezirksgerichtes im summarischen Verfahren 4).
-§ 53 5)
+Bezirksgerichtes im summarischen Verfahren 2).
+§ 53 3)
 Die Hinterlegung gemäss Art. 281 und 282 ZGB erfolgt auf Anordnung
 des Bezirksgerichtspräsidenten bei einer zur Annahme von Mündelgeldern zugelassenen Kasse.
 § 54
 1
 Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich
 nach den Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG)
-vom 6. März 2001 6). 7)
+vom 6. März 2001 4). 5)
 2
 Soweit gerichtliche Verfahren eingeleitet werden müssen, fällt die Vertretung durch die Vormundschaftsbehörde, eine von ihr bezeichnete
+Amtsstelle oder gemeinnützige private Institution nicht unter die den
+Anwälten vorbehaltene Tätigkeit. 6)
+§ 55 7)
+Über Anweisungen an die Schuldner (291) und die Verpflichtung der
+Eltern zur Sicherstellung von künftigen Unterhaltsbeiträgen (292) wird im
+summarischen Verfahren entschieden.
 
-1) Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
+1) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 
 (AGS Bd. 9 S. 511).
-2) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
+2) Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO)
 
-(AGS Bd. 9 S. 511).
+vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 3) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 
 (AGS Bd. 9 S. 511).
-4) Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO)
-
-vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-5) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
-
-(AGS Bd. 9 S. 511).
-6) SAR 851.200
-7) Fassung gemäss § 61 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und
+4) SAR 851.200
+5) Fassung gemäss § 61 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und
 
 die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März
 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 274).
+6) Eingefügt durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
+7) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+(AGS 2003 S. 165).
 
 17
 
@@ -774,23 +783,18 @@ die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März
 
 EG Zivilgesetzbuch
 
-Amtsstelle oder gemeinnützige private Institution nicht unter die den
-Anwälten vorbehaltene Tätigkeit. 1)
-§ 55 2)
-Über Anweisungen an die Schuldner (291) und die Verpflichtung der
-Eltern zur Sicherstellung von künftigen Unterhaltsbeiträgen (292) wird im
-summarischen Verfahren entschieden.
-§ 55a 3)
+§ 55a 1)
 Zur Einreichung des Begehrens um Anweisung an die Schuldner und um
 Sicherstellung (291, 292) sind auch die vormundschaftlichen Organe und
 die Fürsorgebehörden zuständig.
-§ 55b 4)
+§ 55b 2)
 1
 Jedermann ist berechtigt, die Gefährdung von Kindern der Vormundschaftsbehörde zu melden.
 2
 Behörden und Beamte, namentlich Gerichte, Fürsorge-, Gesundheitsund Schulbehörden sowie Polizeiorgane sind zur Meldung an die
 Vormundschaftsbehörde verpflichtet.
-§ 55c 5)
+§ 55c 3)
+1
 Das Begehren um Entzug der elterlichen Gewalt gemäss Art. 311 Abs. 1
 ZGB ist von der Vormundschaftsbehörde zu stellen.
 2
@@ -799,21 +803,25 @@ elterlichen Gewalt die Verfahrensregeln des Gesetzes über die Verwaltungsrechts
 3
 Entscheidet die vormundschaftliche Aufsichtsbehörde erstinstanzlich, ist
 den Eltern Gelegenheit zu geben, sich zu äussern.
-1
+4
+Entscheide der vormundschaftlichen Aufsichtsbehörde über die Entziehung der elterlichen Gewalt können innert 20 Tagen durch Beschwerde an
+das Obergericht weitergezogen werden.
+§ 55d 4)
+Der Grosse Rat legt die Gebühren für die Entgegennahme, Prüfung und
+Aufbewahrung des Inventars über das Kindesvermögen (318 Abs. 2) fest.
 
-1) Eingefügt
+1) Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 
-durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
-2) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-(AGS 2003 S. 165).
+(AGS Bd. 9 S. 511).
+2) Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
+
+(AGS Bd. 9 S. 511).
 3) Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
+
 (AGS Bd. 9 S. 511).
-4) Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
-(AGS Bd. 9 S. 511).
-5) Eingefügt durch Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
-(AGS Bd. 9 S. 511).
+4) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+
+(AGS 2003 S. 165).
 
 18
 
@@ -821,17 +829,10 @@ EG Zivilgesetzbuch
 
 210.100
 
-4
-Entscheide der vormundschaftlichen Aufsichtsbehörde über die Entziehung der elterlichen Gewalt können innert 20 Tagen durch Beschwerde an
-das Obergericht weitergezogen werden.
-
-§ 55d 1)
-Der Grosse Rat legt die Gebühren für die Entgegennahme, Prüfung und
-Aufbewahrung des Inventars über das Kindesvermögen (318 Abs. 2) fest.
-§ 55e 2)
+§ 55e 1)
 Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13
 Abs. 1 lit. a der Verordnung über die Aufnahme von Kindern zur Pflege
-und zur Adoption (PAVO) vom 19. Oktober 1977 3) ist das vom
+und zur Adoption (PAVO) vom 19. Oktober 1977 2) ist das vom
 Regierungsrat bezeichnete Departement.
 
 C. Familiengemeinschaft
@@ -841,24 +842,21 @@ C. Familiengemeinschaft
 Abs. 3), sowie über das Verlangen eines Gemeinders um Eintritt in die
 Wirtschaft des Übernehmers (348 Abs. 2) wird im beschleunigten Verfahren entschieden.
 2
-... 4)
+... 3)
 § 57
 Vorkehrungen gegenüber geisteskranken oder geistesschwachen Hausgenossen (333 Abs. 3) trifft der Gemeinderat.
 2
-... 5)
+... 4)
 1
 
-1) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-
-(AGS 2003 S. 165).
-2) Eingefügt durch § 38 Abs. 1 des Gesetzes über die Einrichtungen für Menschen
+1) Eingefügt durch § 38 Abs. 1 des Gesetzes über die Einrichtungen für Menschen
 
 mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006,
 in Kraft seit 1. Januar 2007 (AGS 2006 S. 130).
-3) SR 211.222.338
-4) Aufgehoben durch § 47 lit. q des Sozialhilfegesetzes vom 2. März 1982, in
+2) SR 211.222.338
+3) Aufgehoben durch § 47 lit. q des Sozialhilfegesetzes vom 2. März 1982, in
 Kraft seit 1. Juli 1983 (AGS Bd. 11 S. 27).
-5) Aufgehoben durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981
+4) Aufgehoben durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981
 (AGS Bd. 10 S. 305).
 
 19
@@ -906,8 +904,8 @@ die in einer andern Gemeinde des Kantons wohnen, die gleichen
 
 Bd. 10 S. 305).
 gemäss § 115 des Gesetzes über die Einwohnergemeinden
-(Gemeindegesetz) vom 19. Dezember 1978, in Kraft seit 1. Juli 1981 (AGS Bd.
-10 S. 201).
+(Gemeindegesetz) vom 19. Dezember 1978, in Kraft seit 1. Juli 1981
+(AGS Bd. 10 S. 201).
 4) Fassung gemäss § 3 Ziff. 4 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 386).
@@ -1352,11 +1350,11 @@ zum Anrechnungswert (618),
 
 (AGS 2003 S. 165).
 gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 3) Aufgehoben durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 4) Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO)
 vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 5) Dahingefallen; § 9 des Gesetzes über die Abänderung des Zivilprozessrechtes
@@ -1416,40 +1414,36 @@ EG Zivilgesetzbuch
 
 § 84
 Der Kultur nicht fähiges Land, wie Felswände und Schutthalden (herrenloses Land), gehört unter Vorbehalt anderweitigen Nachweises dem Staat.
+§ 84a 1)
+Wird ein im Grundbuch eingetragenes Grundstück, das im Kataster der
+belasteten Standorte eingetragen ist, nach Ausweis des Grundbuchs herrenlos, fällt es in das Eigentum des Kantons.
 
 B. Inhalt und Beschränkungen des Grundeigentums
 1. Grenzstreitigkeiten
-§ 85 1)
+§ 85 2)
 Die Feststellung einer ungewissen Grenze (669) erfolgt im beschleunigten
 Verfahren.
 
 2. Ableitung von Quellen
-§ 86
-1
-Die Ableitung von Quellen (705) über die Grenzen des Kantons oder
-einer Gemeinde oder von einem Flussgebiet in ein anderes bedarf einer
-regierungsrätlichen Bewilligung, die jedoch nur versagt werden darf,
-wenn die Ableitung für das allgemeine Wohl nachteilig wäre.
-2
-Ebenso soll eine für grössere Gebiete gefährliche Ableitung von
-Grundwasser vom Regierungsrat untersagt oder an schützende Bedingungen geknüpft werden.
-3
-Der Grosse Rat erlässt die erforderlichen Vorschriften zum Schutze der
-Thermal- und Mineralquellen.
+§ 86 3)
 
 3. Nachbarrecht
-§ 87 2)
+§ 87 4)
 § 88
 Für neue Pflanzungen gelten folgende Vorschriften:
 
 1
 
-1) Fassung
+1) Eingefügt durch Ziff. II. des Einführungsgesetzes zur Bundesgesetzgebung über
 
-gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
-2) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
+den Schutz von Umwelt und Gewässer (EG Umweltrecht, EG UWR) vom
+4. September 2007, in Kraft seit 1. September 2008 (AGS 2008 S. 200).
+2) Fassung gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
+3) Aufgehoben durch Ziff. II./3. des Wassernutzungsgesetzes (WnG) vom
+11. März 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 222).
+4) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
 32
 
@@ -1528,8 +1522,8 @@ Gründe vorliegen.
 
 1) Aufgehoben durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung),
 
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 2) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 3) Fassung gemäss § 46 lit. b des Gesetzes über die Erhaltung und Förderung der
 Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980, in Kraft seit
@@ -1559,15 +1553,15 @@ C. Gefundene Sachen
 Zur Auskündung, Aufbewahrung und Versteigerung gefundener Sachen
 (720 und 721) ist das Bezirksamt des Fundortes zuständig.
 
-1) Fassung gemäss § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9.
+1) Fassung
 
-Juli 1968, in Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
+gemäss § 80 des Gesetzes über die Verwaltungsrechtspflege vom
+9. Juli 1968, in Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
 2) Aufgehoben durch § 44 lit. k des Gesetzes über die Erhaltung und Förderung
-
 der Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980, in Kraft
 seit 1. Januar 1982 (AGS Bd. 10 S. 496).
-3) Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom 9.
-Juli 1968, in Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
+3) Aufgehoben durch § 80 des Gesetzes über die Verwaltungsrechtspflege vom
+9. Juli 1968, in Kraft seit 1. April 1969 (AGS Bd. 7 S. 219).
 4) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
 35
@@ -1604,8 +1598,8 @@ einem Wohnungsrechte zukommt (777 Abs. 2 und 3).
 
 1) Aufgehoben durch § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
 
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 2) Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO)
 vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 
@@ -1646,8 +1640,8 @@ werden.
 
 (AGS 2003 S. 165).
 gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 
 2) Fassung
 
@@ -1727,8 +1721,8 @@ Das Grundbuch kann mit elektronischer Datenverarbeitung (EDVGrundbuch) geführt 
 1) Fassung
 
 gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-390).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 390).
 2) Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998
 vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
 
@@ -1773,7 +1767,7 @@ ruar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
 vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
 5) BBI 2005 S. 6029
-6) Eingefügt durch Ziff. I. / 1. des Gesetzes zur Umsetzung der Neugestaltung des
+6) Eingefügt durch Ziff. I./1. des Gesetzes zur Umsetzung der Neugestaltung des
 
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
 Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
@@ -1854,16 +1848,14 @@ vom 10. Dezember 1907) und über Begehren der Ehefrau um
 1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
-2) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-
-Bd. 12 S. 499).
+gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988
+(AGS Bd. 12 S. 499).
 3) Heute: Departement Volkswirtschaft und Inneres
-4) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-
-Bd. 12 S. 499).
+4) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988
+(AGS Bd. 12 S. 499).
 5) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
-
 (AGS 2003 S. 165).
+2) Fassung
 
 42
 
@@ -1902,15 +1894,12 @@ Schlusstitels).
 1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
-2) Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-
-Bd. 12 S. 499).
-3) Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-
-Bd. 12 S. 499).
-4) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Feb-
-
-ruar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
+durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988
+(AGS Bd. 12 S. 499).
+3) Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988
+(AGS Bd. 12 S. 499).
+4) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Februar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
+2) Eingefügt
 
 43
 
