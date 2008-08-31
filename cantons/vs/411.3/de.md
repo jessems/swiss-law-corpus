@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.3"
 title: "Gesetz über die Hilfs- und Sonderschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94802/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/94804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18784"
 format: "pdf"
 ---
@@ -68,11 +68,13 @@ Hilfs- und Sonderschulen durch den Staat
 Die Hilfs- und Sonderschulen, die nicht in die Zuständigkeit der Gemeinden
 fallen, werden durch den Staat oder durch private oder öffentliche Institutionen gewährleistet, mit denen der Staat Verträge abgeschlossen hat.
 Artikel 31 des Gesetzes und seine Ausführungsbestimmungen sind anwendbar.
-Art. 6
-Qualifikationen des Lehrpersonals
-Die Personen, denen Unterrichts- und Erziehungsverantwortung oder der
-Vollzug schulischer oder besonderer Massnahmen anvertraut wird, müssen
-über die im Reglement vorgesehenen Grundausbildung und die dort vorgeschriebene Weiterbildung verfügen.
+Art. 63
+Qualifikationen der Lehrpersonen
+Die Personen, denen die Unterrichtsverantwortung oder der Vollzug besonderer schulischer Massnahmen anvertraut wird, müssen im Allgemeinen über
+einen anerkannten Lehrtitel für die Vorschulstufe oder die obligatorische
+Schule sowie den Titel „Diplomierter Schulischer Heilpädagoge (EDK)“ oder
+einen Titel, der vom Departement als gleichwertig anerkannt ist, besitzen. Das
+Departement entscheidet über besondere Fälle.
 Art. 7
 Pädagogischer Berater
 Das Amt für Hilfs- und Sonderschulwesen wird durch die vom Staatsrat ernannten pädagogischen Berater unterstützt.
@@ -232,7 +234,7 @@ Absatz 2: Aufgehoben
 
 5. Kapitel: Besondere Massnahmen
 Art. 291
-Begr iff
+Begriff
 Die besonderen Massnahmen, die dazu bestimmt sind, die Entwicklung, die
 schulische und nachschulische Integration des Kindes zu begünstigen und ihm
 zu helfen, seine Behinderung zu überwinden, enthalten namentlich:
@@ -338,6 +340,8 @@ Jugend vom 9. Mai 2001: a.: Art. 31; n.W.: Art.
 2
 Änderung vom 13. September 2007: n.: Art.
 39bis, n.W.: Art. 27, 28 (gültig bis 31.12.2010)
+3
+Änderung vom 12. Februar 2008: n.W.: Art. 6
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -352,6 +356,8 @@ GS/VS 1986, 128
 
 1.6.2001
 
-Abl. Nr. 52/2007
+GS/VS 2007, 170
+Abl. Nr. 10/2008
 
 1.1.2008
+1.9.2008
