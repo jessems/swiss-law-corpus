@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.2"
 title: "Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/132274/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/132275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23561"
 format: "pdf"
 ---
@@ -43,18 +43,22 @@ Güter
 2 Fremde Quellen sind zu nennen und Bezüge darauf deutlich zu immateriellen
 Güter
 kennzeichnen.
-§ 5. Haben bei der Schaffung eines immateriellen Gutes mehrere Mehrere
-Schöpferinnen oder Schöpfer mitgewirkt, stehen ihnen Rechte und Schöpferinnen
-oder Schöpfer
-Pflichten gemeinsam zu.
 
-1. 7. 08 - 61
+1. 10. 08 - 62
 
 1
 
 414.410.2
 
 Umgang mit geistigem Eigentum an der PHZH – Weisung
+
+Mehrere
+Schöpferinnen
+oder Schöpfer
+
+§ 5. Haben bei der Schaffung eines immateriellen Gutes mehrere
+Schöpferinnen oder Schöpfer mitgewirkt, stehen ihnen Rechte und
+Pflichten gemeinsam zu.
 
 Verstösse
 
@@ -105,12 +109,14 @@ Schöpferin oder des Schöpfers. Gegebenenfalls wird in Zusammenarbeit mit der S
 Verwaltungsdirektorin oder des Verwaltungsdirektors.
 § 11. Die Schöpferin oder der Schöpfer unterstützt die PHZH bei Mitwirkung
 der optimalen Verwendung des immateriellen Gutes sowie bei Schutzvorkehrungen und Verfolgung von Rechtsverletzungen.
-§ 12. 1 Verträge, in denen die PHZH Dritten Befugnisse an imma- Verträge
-teriellen Gütern einräumt (Lizenzverträge, Autorenverträge usw.), wer- mit Dritten
-den von der Verwaltungsdirektion unter Einbezug der Schöpferin bzw.
-des Schöpfers ausgehandelt. Sie sind vor ihrer Unterzeichnung dem
-Rechtsdienst vorzulegen.
-2 Verträge mit Sponsorinnen und Sponsoren bedürfen der vorgängigen Genehmigung der Hochschulleitung.
+§ 12.3 1 Verträge, in denen die PHZH Dritten Befugnisse an im- Verträge
+materiellen Gütern einräumt (Lizenzverträge, Autorenverträge usw.), mit Dritten
+werden vorbehältlich Abs. 2 von der Verwaltungsdirektion unter Einbezug der Schöpferin bzw. des Schöpfers ausgehandelt. Sie sind vor
+ihrer Unterzeichnung dem Rechtsdienst vorzulegen.
+2 Die Schöpferin oder der Schöpfer meldet der zuständigen Abteilungs- bzw. Departementsleitung geplante Publikationen in Fachzeitschriften oder anderen Periodika, in Festschriften oder vergleichbaren
+Sammelbänden. Die Abteilungs- bzw. Departementsleitung zieht bei
+Bedarf weitere Stellen bei.
+3 Verträge mit Sponsorinnen und Sponsoren bedürfen der vorgängigen Genehmigung der Hochschulleitung.
 § 13. 1 In besonderen Fällen kann die PHZH mit der oder dem Abweichende
 Mitarbeitenden über die Verwendungsbefugnisse abweichende Ver- Vereinbarungen
 einbarungen treffen. Namentlich kann sie:
@@ -121,12 +127,8 @@ gestatten.
 Schöpfer bedarf der Genehmigung der Hochschulleitung. Die Hochschulleitung legt die Abgabe fest, die von der oder dem Mitarbeitenden aus den Einnahmen der Verwertung zu leisten ist. § 16 ist analog
 anwendbar. Im Übrigen ist der Vertragsschluss Sache der Verwaltungsdirektion.
 3 Der Rechtsdienst stellt Musterverträge bereit.
-§ 14. 1 Bei der Verwendung werden die immateriellen Güter in Recht
-der Regel mit einer Schöpferbezeichnung versehen. Aufzuführen sind auf NamensVor- und Nachname der Schöpferin oder des Schöpfers sowie das Er- nennung
-stellungsjahr. Wo eine andere, allgemeine Praxis besteht, kann die Art
-der Bezeichnung davon abweichen oder die Bezeichnung unterbleiben.
 
-1. 7. 08 - 61
+1. 10. 08 - 62
 
 3
 
@@ -134,6 +136,13 @@ der Bezeichnung davon abweichen oder die Bezeichnung unterbleiben.
 
 Umgang mit geistigem Eigentum an der PHZH – Weisung
 
+Recht
+auf Namensnennung
+
+§ 14. 1 Bei der Verwendung werden die immateriellen Güter in
+der Regel mit einer Schöpferbezeichnung versehen. Aufzuführen sind
+Vor- und Nachname der Schöpferin oder des Schöpfers sowie das Erstellungsjahr. Wo eine andere, allgemeine Praxis besteht, kann die Art
+der Bezeichnung davon abweichen oder die Bezeichnung unterbleiben.
 2 Ist die Schöpferin oder der Schöpfer mit einer Verwendung oder
 Bearbeitung ihres oder seines immateriellen Gutes nicht einverstanden, kann sie oder er verlangen, dass auf die Bezeichnung verzichtet
 wird.
@@ -170,16 +179,15 @@ bzw. für die Gewährung von Rechten und
 b. den Einnahmen aus dem Vertrieb
 sowie den gesamten intern und extern getätigten und noch zu
 erwartenden Ausgaben der PHZH, namentlich
-a. für die Entwicklung, den Schutz und die Verwertung von immateriellen Gütern und
-b. allfälligen Steuern.
-
 4
 
 Umgang mit geistigem Eigentum an der PHZH – Weisung
 
 414.410.2
 
-§ 17. 1 Der bei der Verwertung von immateriellen Gütern durch Verteilungsgrundsätze
+a. für die Entwicklung, den Schutz und die Verwertung von immateriellen Gütern und
+b. allfälligen Steuern.
+§ 17.3 1 Der bei der Verwertung von immateriellen Gütern durch Verteilungsgrundsätze
 die PHZH erzielte Gewinn wird in der Regel wie folgt verteilt:
 a. Ein Drittel geht an die Schöpferin oder den Schöpfer; bei einer
 gemeinsamen Schöpfung fällt dieser nach dem Verhältnis des in
@@ -199,29 +207,34 @@ d. die Anwendung der Bestimmungen aus anderen Gründen unangemessen erscheint.
 3 Von den Bestimmungen nach Abs. 1 kann zugunsten der Schöpferin oder des Schöpfers abgewichen werden, wenn
 a. der erzielte Gewinn aussergewöhnlich hoch ist,
 b. die Anwendung der Bestimmungen aus anderen Gründen unangemessen erscheint.
-4 Über Abweichungen entscheidet die Hochschulleitung.
+4 Entschädigungen für Publikationen im Sinne von § 12 Abs. 2 stehen der Schöpferin oder dem Schöpfer zu.
+5 Über Abweichungen vom Grundsatz gemäss Abs. 1 entscheidet
+die Hochschulleitung.
 § 18. Die Verwaltungsdirektion berechnet den Gewinn und stellt Abrechnung
 der Hochschulleitung Antrag auf Festlegung der Gewinnbeteiligung.
 Sie lässt der Schöpferin bzw. dem Schöpfer eine jährliche Abrechnung
 zukommen und zahlt die Gewinnbeteiligung einmal jährlich aus.
 
-D. Marke «Pädagogische Hochschule Zürich» und Corporate Design
-§ 19. 1 Die Marken «Pädagogische Hochschule Zürich» und «Ver- Eintragung ins
-lag Pestalozzianum» sind mit den entsprechenden Logos im schweize- Markenregister
-rischen Markenregister einzutragen.
-2 Die Verantwortung für die Eintragung und Verlängerung liegt
-beim Rechtsdienst.
-1. 7. 08 - 61
+1. 10. 08 - 62
 
 5
 
 414.410.2
+
+Umgang mit geistigem Eigentum an der PHZH – Weisung
+
+D. Marke «Pädagogische Hochschule Zürich» und Corporate Design
+Eintragung ins
+Markenregister
+
+§ 19. 1 Die Marken «Pädagogische Hochschule Zürich» und «Verlag Pestalozzianum» sind mit den entsprechenden Logos im schweizerischen Markenregister einzutragen.
+2 Die Verantwortung für die Eintragung und Verlängerung liegt
+beim Rechtsdienst.
+
 Ausschliessliche
 Verwendung
 des Corporate
 Designs
-
-Umgang mit geistigem Eigentum an der PHZH – Weisung
 
 § 20. 1 Für den visuellen Auftritt gelten die Vorgaben zum Corporate Design der PHZH.
 2 Ausgenommen sind der Verlag Pestalozzianum, die Versammlung
@@ -234,9 +247,10 @@ Inkrafttreten
 der kantonalen Gesetzessammlung und im Intranet publiziert.
 
 1
-2
-
-6
 
 OS 63, 307.
 LS 414.10.
+3 Fassung gemäss B vom 25. August 2008 (OS 63, 495). In Kraft seit 1. September 2008.
+2
+
+6
