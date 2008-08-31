@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20080101-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.27
 
 (Tierarzneimittelverordnung, TAMV)
-vom 18. August 2004 (Stand am 1. Januar 2008)
+vom 18. August 2004 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2 Buchstabe b, 42 Absatz 3, 44 und 82 Absatz 2
@@ -97,13 +97,13 @@ Begriffe
 a.3 Nutztiere: Tiere von Arten, die nach der Lebensmittelgesetzgebung zur Lebensmittelgewinnung verwendet werden dürfen, sowie Bienen;
 b.
 
-Heimtiere: Tiere von Arten, die nicht für die Lebensmittelproduktion zugelassen sind, sowie die folgenden Arten, soweit sie nicht der Lebensmittelgewinnung dienen werden, sondern aus Interesse am Tier oder als Gefährte im
-Haushalt gehalten werden oder für eine solche Haltung vorgesehen sind:
+Heimtiere: Tiere von Arten, die nicht für die Lebensmittelproduktion zugelassen sind, sowie die folgenden Arten, soweit sie nicht der Lebensmittelgewinnung dienen werden, sondern aus Interesse am Tier oder als Gefährte
+im Haushalt gehalten werden oder für eine solche Haltung vorgesehen sind:
 Hausgeflügel, Hauskaninchen, in Gehegen gehaltenes Wild, Frösche, Zuchtreptilien, Fische, Krebstiere, Weichtiere und Stachelhäuter.
 
-2 Im
+2 Im Weiteren richten sich die Begriffe nach Artikel 2 der Arzneimittel-Bewilli-
 
-Weiteren richten sich die Begriffe nach Artikel 2 der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 20014.
+gungsverordnung vom 17. Oktober 20014.
 
 2. Kapitel:
 Verschreibung, Abgabe und Anwendung von Tierarzneimitteln
@@ -253,15 +253,13 @@ Abgabeeinschränkungen
 1 Für Impfungen, die durch ein tierärztliches Zeugnis zu bestätigen sind, dürfen
 
 Impfstoffe ausschliesslich in Anwesenheit der Tierärztin oder des Tierarztes angewendet werden.
-2 Zur Schmerzausschaltung bei der Enthornung in den ersten Wochen oder bei der
+2 Tierarzneimittel zur Schmerzausschaltung bei der Enthornung oder der Kastration
 
-Frühkastration dürfen Tierarzneimittel nur für den Tierbestand einer bestimmten
-Person abgegeben werden und nur, wenn diese Person einen vom Bundesamt für
-Landwirtschaft (BLW) und vom BVET anerkannten Kurs zum Durchführen solcher
-Eingriffe besucht hat.
+dürfen nur an Tierhalterinnen und Tierhalter abgegeben werden, die einen Sachkundenachweis nach Artikel 32 Absatz 2 der Tierschutzverordnung vom 23. April
+20086 erbringen.7
 3 Arzneimittel, die als Betäubungsmittel gelten, dürfen nicht für Nutztiere abgegeben
 
-werden.6 Vorbehalten bleiben Tierarzneimittel, die vom Institut spezifisch für die
+werden.8 Vorbehalten bleiben Tierarzneimittel, die vom Institut spezifisch für die
 unter Absatz 2 erwähnten Indikationen zugelassen sind.
 Art. 9
 
@@ -271,9 +269,9 @@ Abgabe von Arzneimitteln in Zoo- und Imkerfachgeschäften
 
 in einem Zoofachgeschäft lebende Tiere halten und verkaufen darf, darf
 gestützt auf eine kantonale Bewilligung nach Artikel 30 des Heilmittelgesetzes vom
-15. Dezember 20007 Arzneimittel für Zierfische, Sing- und Ziervögel, Brieftauben,
+15. Dezember 20009 Arzneimittel für Zierfische, Sing- und Ziervögel, Brieftauben,
 Reptilien, Amphibien und Kleinsäuger abgeben, wenn sie oder er eine vom BVET
-genehmigte Ausbildung absolviert hat.8
+genehmigte Ausbildung absolviert hat.10
 2 Wer Imkerinnen und Imkern Arzneimittel für Bienen abgeben will, benötigt eine
 
 kantonale Detailhandelsbewilligung. Diese kann erteilt werden, wenn die Gesuchstellerin oder der Gesuchsteller einen vom BVET genehmigten Kurs absolviert hat
@@ -281,15 +279,19 @@ und sich regelmässig weiterbildet. Die Bewilligung berechtigt die Inhaberin ode
 den Inhaber auch, ohne Rezept Arzneimittel zur Parasitenbekämpfung bei Bienen an
 Imkerinnen und Imker zu versenden.
 3 Abgabeberechtigt sind auch die kantonalen Bieneninspektorate.
-
 5
 6
 7
 8
+9
+10
 
 4
 
-SR 0.811.119.136/.163/.349/.454.1
+SR 0.811.119.136/0.811.119.454.1
+SR 455.1
+Fassung gemäss Anhang 6 Ziff. II 5 der Tierschutzverordnung vom 23. April 2008,
+in Kraft seit 1. Sept. 2008 (SR 455.1).
 Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
 SR 812.21
 Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
@@ -299,7 +301,7 @@ Tierarzneimittelverordnung
 812.212.27
 
 4 Das Institut legt die Arzneimittel fest, die abgegeben werden dürfen. Es kann auch
-Arzneimittel nach Artikel 25 der Arzneimittelverordnung vom 17. Oktober 20019
+Arzneimittel nach Artikel 25 der Arzneimittelverordnung vom 17. Oktober 200111
 bezeichnen.
 
 2. Abschnitt:
@@ -322,7 +324,7 @@ sen werden.
 4 Die Beurteilungskriterien, die Besuchsfrequenzen und der Inhalt der TAM-Verein-
 
 barung richten sich nach Anhang 1.
-Art. 10a10
+Art. 10a12
 
 Verbotene Stoffe und Zubereitungen
 
@@ -341,8 +343,8 @@ aktuellen Indikation betroffenen Tiere notwendig ist.
 bezeichnete Indikation Tierarzneimittel im Verhältnis zur Bestandesgrösse auch auf
 Vorrat verschreiben oder abgeben:
 
-9
-10
+11
+12
 
 a.
 
@@ -375,7 +377,7 @@ zur Bekämpfung von Parasiten: den Bedarf für maximal zwölf Monate.
 
 hat, darf Tierarzneimittel nur für die aktuelle Indikation, die gewählte Behandlung
 und Nachbehandlung sowie die Anzahl der aktuell zu behandelnden Tiere verschreiben oder abgeben.
-Art. 1211
+Art. 1213
 
 Umwidmung zugelassener Arzneimittel
 
@@ -416,7 +418,7 @@ Absetzfristen wie für die zugelassene Indikation.
 neimittel dürfen nur gemäss Zulassung appliziert werden. Für diese Arzneimittel
 gelten folgende Absetzfristen:
 
-11
+13
 
 6
 
@@ -464,7 +466,7 @@ b.
 
 in einer Potenzierung von D6 oder höher vorliegen.
 
-Art. 1412
+Art. 1414
 
 Formula magistralis
 
@@ -481,7 +483,7 @@ dieses Tier ein Pferdepass vorhanden ist und in diesem eingetragen ist, dass das
 nicht der Lebensmittelgewinnung dient. Der Pferdepass muss beim Tier aufbewahrt
 werden.
 
-12
+14
 
 Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
 
@@ -654,7 +656,7 @@ nimmt die Anlage vor der Inbetriebnahme ab und instruiert die Nutztierhalterin o
 den Nutztierhalter über die korrekte Verwendung.
 3 Vorbehalten bleiben die Voraussetzungen für das Inverkehrbringen gemäss den
 
-Bestimmungen des Bundesgesetzes vom 19. März 197613 über die Sicherheit von
+Bestimmungen des Bundesgesetzes vom 19. März 197615 über die Sicherheit von
 technischen Einrichtungen und Geräten.
 
 3. Kapitel:
@@ -674,8 +676,8 @@ Mitteilungspflicht bei Halterwechsel
 
 1 Nutztierhalterinnen und Nutztierhalter, die ein domestiziertes Tier der zoologi-
 
-schen Familien der Bovidae, Suidae, Camelidae, Cervidae und Equidae oder in
-Gehegen gehaltenes Wild, das zur Lebensmittelgewinnung zugelassen ist, zur Haltung in einen andern Betrieb abgeben, müssen schriftlich bestätigen, dass:
+schen Familien der Bovidae, Suidae, Camelidae, Cervidae und Equidae oder in Gehegen gehaltenes Wild, das zur Lebensmittelgewinnung zugelassen ist, zur Haltung
+in einen andern Betrieb abgeben, müssen schriftlich bestätigen, dass:
 a.
 
 das Tier innerhalb der letzten zehn Tage weder krank war noch sich verletzt
@@ -693,12 +695,12 @@ es sich handelt.
 3 Diese
 
 Angaben sind für Klauentiere im Begleitdokument nach Artikel 12 der
-Tierseuchenverordnung vom 27. Juni 199514 zu machen und für Pferde, die als
+Tierseuchenverordnung vom 27. Juni 199516 zu machen und für Pferde, die als
 Nutztiere gelten, im Pferdepass, soweit ein solcher vorhanden ist. In den übrigen
 Fällen müssen Dritte das Tier eindeutig identifizieren können.
 
-13
-14
+15
+16
 
 10
 
@@ -715,10 +717,9 @@ Besondere Sorgfaltspflichten beim Gewinnen von Lebensmitteln
 
 1 Fleisch, Milch, Eier und Honig sowie daraus gewonnene Erzeugnisse dürfen nicht
 
-als Lebensmittel verwendet werden, solange bei den entsprechenden Tieren die
-Absetzfrist des eingesetzten Tierarzneimittels nicht abgelaufen ist. Vorbehalten
-bleiben die Bestimmungen von Artikel 10 Absatz 2 der Verordnung vom
-23. November 200515 über das Schlachten und die Fleischkontrolle.16
+als Lebensmittel verwendet werden, solange bei den entsprechenden Tieren die Absetzfrist des eingesetzten Tierarzneimittels nicht abgelaufen ist. Vorbehalten bleiben
+die Bestimmungen von Artikel 10 Absatz 2 der Verordnung vom 23. November
+200517 über das Schlachten und die Fleischkontrolle.18
 2 Milch, die vor Ablauf der Absetzfrist gewonnen wird, darf als Futtermittel für
 
 Nutztiere verwendet werden. Jede Verwendung ist bei den getränkten Tieren wie ein
@@ -745,7 +746,7 @@ b.
 
 Tierarzneimittel, für die eine Absetzfrist eingehalten werden muss;
 
-c.17 Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
+c.19 Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
 d.
 
 nicht zulassungspflichtige Tierarzneimittel (Art. 9 Abs. 2 HMG);
@@ -762,9 +763,9 @@ Abgabeberechtigte Person
 
 Person festhalten:
 
-15
-16
 17
+18
+19
 
 a.
 
@@ -905,12 +906,12 @@ b.
 
 anderen Detailhandelsbetrieben, deren Arzneimittelsortiment zu einem überwiegenden Teil aus Tierarzneimitteln besteht;
 
-c.18 Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November
-200519 über die Primärproduktion registriert sind.
+c.20 Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November
+200521 über die Primärproduktion registriert sind.
 2 Sie dürfen insbesondere:
 
-18
-19
+20
+21
 
 a.
 
@@ -964,7 +965,7 @@ sundheit (BAG), der schweizerischen Akkreditierungsstelle SAS und den Kontrollor
 zusammen mit den zuständigen Bundesämtern dafür besorgt, dass die Kontrollen
 nach dieser Verordnung mit den Kontrollen im Aufgabenbereich dieser Ämter
 koordiniert werden.
-Art. 3120
+Art. 3122
 
 Inspektionsfrequenz und Delegation der Inspektionen
 
@@ -976,12 +977,12 @@ zehn Jahre zu inspizieren.
 3 Die
 
 Inspektionsfrequenz der Primärproduktionsbetriebe richtet sich nach der
-Inspektionskoordinationsverordnung vom 14. November 200721.
+Inspektionskoordinationsverordnung vom 14. November 200723.
 
 4 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
 
-Norm ISO/IEC 1702022 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199623 akkreditiert sind.
+Norm ISO/IEC 1702024 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199625 akkreditiert sind.
 Art. 32
 
 Mitwirkungspflichten
@@ -1008,16 +1009,11 @@ bei der Entnahme von Proben behilflich sein.
 
 2 Die Mitwirkung bei der Kontrolle wird nicht entschädigt.
 
-Art. 33
-
-Periodische Berichterstattung an das Institut
-
-1 Die Kontrollorgane erstatten dem Institut periodisch Bericht über:
-20
-21
 22
-
 23
+24
+
+25
 
 14
 
@@ -1030,6 +1026,14 @@ Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
 SR 946.512
 
 Tierarzneimittelverordnung
+
+Art. 33
+
+812.212.27
+
+Periodische Berichterstattung an das Institut
+
+1 Die Kontrollorgane erstatten dem Institut periodisch Bericht über:
 
 a.
 
@@ -1047,10 +1051,11 @@ d.
 
 die erfolgten Strafanzeigen.
 
-812.212.27
-
 2 Das Institut wertet die Berichte aus und veröffentlicht sie in geeigneter Form.
+3 Die Kontrollorgane können die Berichte dem kantonalen Veterinäramt zur Eingabe
 
+in das zentrale Informationssystem nach Artikel 65a der Tierseuchenverordnung
+vom 27. Juni 199526 übermitteln.27
 Art. 34
 
 Anforderungen an die Kontrollorgane
@@ -1058,13 +1063,13 @@ Anforderungen an die Kontrollorgane
 1 Die Kontrollorgane, die gestützt auf diese Verordnung Kontrollen und Inspektio-
 
 nen durchführen, müssen über ein Qualitätsmanagement-System nach international
-anerkannten Normen verfügen und nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199624 akkreditiert sein.
+anerkannten Normen verfügen und nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199628 akkreditiert sein.
 2 Inspektorinnen und Inspektoren müssen in ihrem Fachgebiet über eine ausreichen-
 
 de Qualifikation sowie über Erfahrung verfügen und sich laufend fortbilden.
 3 Sie müssen von den Betrieben, die sie inspizieren, unabhängig sein. In den Fällen
 
-nach Artikel 10 des Bundesgesetzes vom 20. Dezember 196825 über das Verwaltungsverfahren müssen sie in den Ausstand treten.
+nach Artikel 10 des Bundesgesetzes vom 20. Dezember 196829 über das Verwaltungsverfahren müssen sie in den Ausstand treten.
 
 2. Abschnitt: Anforderungen an die Bearbeitung von Verbrauchsdaten
 Art. 35
@@ -1072,6 +1077,12 @@ Art. 35
 Mitteilungspflicht
 
 Auf Verlangen des Instituts haben zur Verfügung zu stellen:
+
+26
+27
+28
+29
+
 a.
 
 Personen, die nach Artikel 43 HMG über Arzneimittel Buch führen müssen,
@@ -1085,7 +1096,18 @@ c.
 
 Behörden und Organisationen die Daten, die für den Vollzug dieser Verordnung erforderlich sind.
 
+SR 916.401
+Eingefügt durch Anhang Ziff. 3 der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2009
+(AS 2006 5217, 2008 5587 Abs. 1 Bst. b).
+SR 946.512
+SR 172.021
+
+15
+
+812.212.27
 Art. 36
+
+Heilmittel
 
 Datensammlung
 
@@ -1100,20 +1122,8 @@ Personendaten bearbeiten.
 3 Das Institut kann die erhobenen Daten dem BAG, dem BVET und dem BLW zur
 
 Verfügung stellen.
-24
-25
-
-SR 946.512
-SR 172.021
-
-15
-
-812.212.27
-
-Heilmittel
-
 4 Daten dürfen anonymisiert veröffentlicht werden.
-5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199226 über
+5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199230 über
 den Datenschutz.
 
 6. Kapitel: Schlussbestimmungen
@@ -1132,11 +1142,11 @@ Art. 39
 
 Übergangsbestimmungen
 
-1 ...27
+1 …31
 2 Die Kontrollorgane haben die Anforderungen nach Artikel 34 bis spätestens fünf
 
 Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
-3 ...28
+3 …32
 4 Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über
 
 die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19
@@ -1145,7 +1155,22 @@ Bst. c), dürfen bis 1. Januar 2007 verwendet werden.
 
 Person aufbewahrt werden, müssen nach den Artikeln 4 und 5 etikettiert und mit
 einer Anwendungsanweisung versehen sein.
+
+30
+31
+32
+
+16
+
+SR 235.1
+Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (SR 817.02).
+Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (SR 817.02).
+
+Tierarzneimittelverordnung
+
 Art. 40
+
+812.212.27
 
 Inkrafttreten
 
@@ -1158,19 +1183,11 @@ Kraft.
 
 Kraft.
 
-26
-27
-28
-
-16
-
-SR 235.1
-Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (SR 817.02).
-Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (SR 817.02).
+17
 
 812.212.27
 
-Tierarzneimittelverordnung
+Heilmittel
 
 Anhang 1
 (Art. 10 Abs. 2)
@@ -1179,7 +1196,7 @@ Voraussetzung für eine Abgabe von Tierarzneimitteln
 im Rahmen einer TAM-Vereinbarung
 1
 
-Beurteilungskritieren
+Beurteilungskriterien
 
 Die Tierärztin oder der Tierarzt, die oder der eine TAM-Vereinbarung abgeschlossen hat, muss anlässlich des Betriebsbesuchs für jede Tierart Folgendes überprüfen
 und schriftlich dokumentieren:
@@ -1226,13 +1243,13 @@ schlossen werden.
 gewährleistet ist, und hat ihren oder seinen Sitz in der Regel in der Region der
 Nutztierhalterin oder des Nutztierhalters.
 
-17
+18
 
-812.212.27
+Tierarzneimittelverordnung
 
 4
 
-Heilmittel
+812.212.27
 
 Aufbewahrungspflicht
 
@@ -1244,11 +1261,11 @@ tin oder der Tierarzt ausgestellt hat, während mindestens drei Jahren aufbewahr
 tation nach Artikel 27 Absatz 2 aufbewahren. Zusätzliche Betriebsbesuche sind
 ebenfalls dort festzuhalten.
 
-18
+19
 
 812.212.27
 
-Tierarzneimittelverordnung
+Heilmittel
 
 Anhang 2
 (Art. 12–14)
@@ -1341,13 +1358,13 @@ oral, parenteral
 oral
 parenteral
 
-Bemerkungen
+20
 
-19
+Bemerkungen
 
 812.212.27
 
-Heilmittel
+Tierarzneimittelverordnung
 
 Wirkstoff
 
@@ -1484,16 +1501,16 @@ D
 topisch
 oral, topisch
 
-20
-
 Bemerkungen
 
 Mastitisprophylaxe
 bei Kühen
 
+21
+
 812.212.27
 
-Tierarzneimittelverordnung
+Heilmittel
 
 Wirkstoff
 
@@ -1623,13 +1640,13 @@ V
 
 oral, parenteral
 
-Bemerkungen
+22
 
-21
+Bemerkungen
 
 812.212.27
 
-Heilmittel
+Tierarzneimittelverordnung
 
 Wirkstoff
 
@@ -1767,8 +1784,6 @@ oral
 
 3
 
-22
-
 Liste b
 
 Desinfektionsmittel für
@@ -1778,9 +1793,11 @@ Uterustonikum post partum
 für Rinder und Schweine
 Zitzendesinfektionsmittel
 
+23
+
 812.212.27
 
-Tierarzneimittelverordnung
+Heilmittel
 
 Wirkstoff
 
@@ -1914,6 +1931,8 @@ Medroxyprogesteronacetat
 Menbutenon
 Methadonhydrochlorid
 
+24
+
 Uterustonikum post partum
 Swissmedic-Absetzfrist
 einhalten
@@ -1934,11 +1953,9 @@ Schmerzmittel und Anästhetikum für Pferde;
 Swissmedic-Absetzfrist
 einhalten
 
-23
-
 812.212.27
 
-Heilmittel
+Tierarzneimittelverordnung
 
 Wirkstoff
 
@@ -2015,6 +2032,12 @@ Ap
 Retinol (Vitamin A)
 V
 
+Swissmedic-Absetzfrist
+einhalten
+Anästhetikum;
+Swissmedic-Absetzfrist
+einhalten
+
 topisch
 intrauterin, topisch
 intraoculär
@@ -2067,14 +2090,6 @@ Tr
 
 parenteral
 
-24
-
-Swissmedic-Absetzfrist
-einhalten
-Anästhetikum;
-Swissmedic-Absetzfrist
-einhalten
-
 Anthelmintikum für Pferde;
 Swissmedic-Absetzfrist
 einhalten
@@ -2091,9 +2106,11 @@ einhalten
 Swissmedic-Absetzfrist
 einhalten
 
+25
+
 812.212.27
 
-Tierarzneimittelverordnung
+Heilmittel
 
 Wirkstoff
 
@@ -2126,73 +2143,69 @@ D
 
 oral, topisch
 
-25
+26
+
+Tierarzneimittelverordnung
 
 812.212.27
-
-Heilmittel
-
 Anhang 3
 (Art. 37)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Arzneimittelverordnung vom 17. Oktober 200129
+1. Arzneimittelverordnung vom 17. Oktober 200133
 Art. 29 Abs. 3
-...
+…
 
-2. Fleischhygieneverordnung vom 1. März 199530
+2. Fleischhygieneverordnung vom 1. März 199534
 Ingress
-...
+…
 Art. 13
 Aufgehoben
 Art. 18
-...
+…
 Art. 18a
 Aufgehoben
 Art. 20
-...
+…
 Art. 47 Abs. 2
 Aufgehoben
 
-29
-30
-
-26
+33
+34
 
 SR 812.212.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1995 1666, 1998 1575 Anhang Ziff. 1, 1999 1523 Anhang Ziff. 1, 2003 4955 Art. 5,
 2004 3079 Art. 43 Abs. 2 Ziff. 1 4057 Anhang 3 Ziff. 2. AS 2005 5493 Anhang Ziff. 1]
 
-Tierarzneimittelverordnung
-
-812.212.27
-
-3. Tierseuchenverordnung vom 27. Juni 199531
-Art. 302 Abs. 3 Bst. c
-Aufgehoben
-
-31
-
-SR 916.401
-
 27
 
 812.212.27
 
+3. Tierseuchenverordnung vom 27. Juni 199535
+Art. 302 Abs. 3 Bst. c
+Aufgehoben
+
+35
+
+28
+
+SR 916.401
+
 Heilmittel
 
-Anhang 432
+Tierarzneimittelverordnung
+
+812.212.27
+Anhang 436
 (Art. 10a)
 
 Stoffe und Zubereitungen, die nicht an Nutztiere
 verabreicht werden dürfen
 Folgende Stoffe und Zubereitungen dürfen nicht an Nutztiere verabreicht werden:
 
-32
-
-28
+36
 
 a.
 
@@ -2200,8 +2213,8 @@ Stilbene, Stilbenderivate, -salze und -ester sowie Thyreostatika;
 
 b.
 
-Stoffe mit östrogener, androgener oder gestagener Wirkung sowie Betaagonisten zur Förderung der Mastleistung, soweit nicht bei der Zulassung von
-Tierarzneimitteln Ausnahmen gewährt werden;
+Stoffe mit östrogener, androgener oder gestagener Wirkung sowie Betaagonisten zur Förderung der Mastleistung, soweit nicht bei der Zulassung
+von Tierarzneimitteln Ausnahmen gewährt werden;
 
 c.
 
@@ -2214,3 +2227,11 @@ Chlorpromazin, Colchicin, Dapson, Dimetridazol, Metronidazol, Nitrofurane
 (einschliesslich Furazolidon), Ronidazol.
 
 Eingefügt durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
+
+29
+
+812.212.27
+
+30
+
+Heilmittel
