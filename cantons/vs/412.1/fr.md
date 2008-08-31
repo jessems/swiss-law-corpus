@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "412.1"
-title: "Gesetz welches das Bundesgesetz über die Berufsbildung vollzieht"
+title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/98299/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/98303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19266"
 format: "pdf"
 ---
@@ -12,781 +12,1169 @@ format: "pdf"
 412.1
 -1-
 
-Loi
-concernant l'exécution de la loi fédérale
-sur la formation professionnelle
-du 14 novembre 1984
-
+Loi d’application
+de la loi fédérale sur la formation professionnelle
+(LALFPr)
+du 13 juin 2008
+______________________________________________________________
 Le Grand Conseil du canton du Valais
-vu la loi fédérale du 19 avril 1978 sur la formation professionnelle;
-vu l'article 30, chiffre 3, lettre b. de la Constitution cantonale du 8 mars 1907
-sur la proposition du Conseil d'Etat, arrête:
+vu la loi fédérale sur la formation professionnelle du 13 décembre 2002
+(LFPr);
+vu l’ordonnance fédérale sur la formation professionnelle du 19 novembre
+2003 (OFPr);
+vu les articles 13 alinéa 1, 15 chiffre 2, 31 alinéa 3 chiffre 1 et 42 alinéa 2 de
+la Constitution cantonale;
+vu l’article 43 de la loi sur l’organisation des Conseils et les rapports entre les
+pouvoirs;
+sur la proposition du Conseil d'Etat,
+ordonne:
 
-Titre 1: Champ d'application
-Article premier
+Chapitre premier: Dispositions générales
+Art. 1
+Objet de la loi
 1
-Le champ d'application de la loi d'exécution est celui défini par l'article premier de la loi fédérale sur la formation professionnelle du 19 avril 1978 (ciaprès dénommée LFPr).
+La présente loi (ci-après: la loi) règle l’application de la loi fédérale sur la
+formation professionnelle (LFPr) et de l’ordonnance fédérale sur la formation
+professionnelle (OFPr).
 2
-Cette loi règle notamment:
-a) l'orientation scolaire et professionnelle;
-b) la formation professionnelle de base;
-c) le perfectionnement professionnel.
-3
-Le Centre valaisan de formation touristique et les écoles de commerce sont
-en outre régis par des dispositions particulières.
-Art. 1bis1 Réserve de la loi sur les subventions
-Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
-sont applicables directement et dans leur intégralité aux subventions prévues
-par le présent texte légal. Les dispositions de ce dernier demeurent applicables
-dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
-
-Titre 2: Organes d'exécution
-Chapitre 1: Organisation
+Elle contient en outre les dispositions cantonales complémentaires nécessaires à la mise en œuvre du droit fédéral.
 Art. 2
+Champ d’application
 1
-La formation professionnelle au sens de la LFPr relève du Conseil d'Etat qui
-l'exerce par l'intermédiaire du Département de l'instruction publique (ci-après
-appelé Département).
+La loi régit pour tous les secteurs professionnels autres que ceux des hautes
+écoles:
+a) la formation professionnelle initiale y compris la maturité professionnelle
+fédérale;
+b) la formation professionnelle supérieure;
+c) la formation continue à des fins professionnelles;
+d) l’orientation scolaire et professionnelle, universitaire et de carrière (ciaprès: l’orientation);
+e) les autres mesures liées à la formation professionnelle, notamment les mesures préparatoires et la validation des acquis.
 2
-Celui-ci assume sa tâche avec la collaboration:
-a) de la Commission cantonale de formation professionnelle;
-b) du Service cantonal de la formation professionnelle;
-c) des offices d'orientation scolaire et professionnelle;
-d) des écoles professionnelles;
+La formation continue générale est régie par une loi spécifique.
 
 412.1
--2e) des commissions communales de formation professionnelle;
-f) des associations professionnelles;
-g) du Service cantonal de la santé publique.
-3
-Le Département consulte le maître d'apprentissage et les parents de l'apprenti, s'ils sont directement intéressés.
-
-Chapitre 2: Département de l'instruction publique
-Art. 3
-Compétences
+-2Art. 3
+Buts
 1
-Le Département est l'autorité cantonale compétente dans tous les cas où un
-autre organe n'a pas été expressément désigné (art. 65, al. 1, LFPr).
+L'autorité cantonale collabore avec les organisations du monde du travail et
+met en place, par sa politique en matière de formation professionnelle et de
+formation continue, un système de formation dans lequel chaque individu peut
+s'épanouir et développer au mieux ses capacités tout au long de sa vie. Ce
+système tend à optimiser l’intégration de l’individu dans la société et dans le
+monde du travail.
 2
-Le chef du Département peut déléguer certaines de ses compétences au chef
-du Service cantonal de la formation professionnelle par une décision rendue
-publique.
+Par sa politique de la formation professionnelle, de l’orientation et de la formation continue, le canton vise en particulier à:
+a) encourager, développer, valoriser, consolider et contrôler la formation professionnelle initiale en système dual (apprentissage) subsidiairement en
+école des métiers;
+b) donner la possibilité à toutes les personnes désireuses de se former, d'accéder à un titre du secondaire II reconnu;
+c) faciliter et encourager l'accès à la formation continue pour développer les
+qualifications des adultes;
+d) développer un système de formation professionnelle qui serve la compétitivité des entreprises ou institutions et la pérennité des savoir-faire propres
+au canton et qui réponde aux besoins de l’économie du canton;
+e) favoriser la cohésion cantonale au travers des échanges, de la mobilité et
+du bilinguisme et encourager l'harmonisation intercantonale.
 Art. 4
-Recours
-1
-Les décisions du Département sont susceptibles de recours dans les trente
-jours auprès du Conseil d'Etat, dans les formes prévues par la loi sur la procédure et la juridiction administratives, à l'exception des décisions prises sur
-recours en application de l'article 9 de la présente loi.
-2
-Sont, d'autre part, réservées les voies de recours instaurées par l'article 68
-LFPr.
-
-Chapitre 3: Commission cantonale de formation professionnelle
+Mesures préparatoires
+Le canton organise, en collaboration avec les organisations et institutions
+concernées, un nombre approprié de mesures préparatoires. Celles-ci préparent à la formation professionnelle initiale les personnes accusant un déficit de
+formation à l’issue de la scolarité obligatoire.
 Art. 5
-Composition
+Collaborations
 1
-La Commission cantonale de formation professionnelle se compose de treize
-à dix-sept membres nommés par le Conseil d'Etat. Le chef du Département de
-l'instruction publique et le chef du Service cantonal de la formation professionnelle en font partie de droit.
-2
-Les différents secteurs principaux de l'économie valaisanne y sont représentés par un employeur et un travailleur, un représentant de l'enseignement professionnel et un représentant de l'orientation scolaire et professionnelle font
-également partie de cette commission. Le règlement d'exécution précisera la
-répartition compte tenu du facteur régional et linguistique.
-3
-La commission est présidée par le chef du Département de l'instruction publique ou, en son absence, par le chef du Service cantonal de la formation
-professionnelle qui en est le secrétaire.
-4
-Elle peut créer en son sein des sous-commissions.
+Dans le cadre de la loi, l’autorité cantonale établit et coordonne les
+collaborations nécessaires au bon fonctionnement de la formation
+professionnelle, singulièrement avec la Confédération, les autres cantons et
+organisations intercantonales, les communes et les organisations du monde du
+2travail.
+Les prestataires de la formation professionnelle, les organisations du monde
+du travail et les communes collaborent entre eux.
 Art. 6
-Attributions
-1
-La Commission cantonale de formation professionnelle est l'organe consultatif du Département pour les problèmes relatifs à la formation professionnelle.
-2
-Ses attributions consistent notamment à donner son préavis au Département:
-a) sur les questions d'orientation scolaire et professionnelle;
-b) sur les objets qui lui sont soumis;
-
-412.1
--3c) sur les textes légaux en voie d'élaboration;
-d) sur les projets relevant de la compétence du Grand Conseil.
-3
-La Commission cantonale de formation professionnelle exerce sa surveillance sur le déroulement des examens de fin d'apprentissage, selon les modalités prévues par le règlement d'exécution.
+Développement de la qualité
+Les prestataires de la formation professionnelle assurent le développement de
+la qualité conformément aux méthodes listées par l’Office fédéral de la formation professionnelle et de la technologie (ci-après: OFFT) pour chacun des
+secteurs concernés de la formation. Ils se conforment aux normes de qualité
+édictées par l’OFFT et, le cas échéant, par le département.
 Art. 7
-Compétences
-1
-La Commission cantonale de formation professionnelle est l'organe compétent:
-a) pour tenter la conciliation dans les litiges de droit civil découlant du contrat
-d'apprentissage;
-b) pour prononcer les sanctions pénales (art. 70 à 72 LFPr) dans les limites de
-l'article 61 ci-après.
-2
-Elle peut déléguer à une sous-commission les compétences prévues à la lettre
-a) de l'alinéa précédent.
-
-Chapitre 4: Service cantonal de la formation professionnelle
-Art. 8
-Compétences
-1
-Le Service cantonal de la formation professionnelle est l'organe compétent
-pour assurer l'exécution des décisions prises par le Conseil d'Etat et le Département de l'instruction publique dans le cadre de la présente loi et par la
-Commission cantonale de formation professionnelle en vertu de l'article 7 cidessus.
-2
-Ses propres compétences sont les suivantes (art. 65, al. 2 LFPr):
-1. autoriser l'entrée en apprentissage après le début de l'année scolaire et
-admettre comme apprentis des jeunes atteignant l'âge de quinze ans révolus au cours de l'année civile (art. 8, al. 2, et art. 9 al. 2, LFPr);
-2. autoriser ou interdire la formation d'apprentis dans les cas particuliers
-(art. 10, al. 3 et 4, LFPr, et art. 9, al. 5, OFPr);
-3. consentir des dérogations à l'obligation de fréquenter un cours de formation pour maîtres d'apprentissage (art. 11, al. 3, LFPr)
-4. élever, à titre temporaire et particulier, le nombre maximal des apprentis
-qui peuvent être formés simultanément dans une entreprise (art. 15, al. 3,
-LFPr)
-5. dispenser les apprentis de certaines entreprises de suivre les cours d'introduction (art. 16, al. 3, LFPr, et art. 15, al. 2 et 3, OFPr)
-6. approuver les contrats d'apprentissage (art. 20 LFPr) et autoriser la prolongation du temps d'essai jusqu'à six mois (art. 21, al. 2 LFPr), réduire
-ou prolonger la durée de l'apprentissage dans des cas particuliers (art. 18,
-al. 2, LFPr);
-7. décider si un contrat d'apprentissage au sens de la loi peut être conclu
-lorsqu'une personne handicapée ne peut, en raison de son infirmité, être
-initiée à tous les travaux prévus par le programme de formation et prendre les mesures appropriées (art. 19, al. 1 et 2, LFPr)
-8. surveiller l'apprentissage et l'enseignement professionnel, veiller au bon
-fonctionnement des cours d'introduction et prendre, le cas échéant, les
-dispositions nécessaires (art. 24, al. 1 et 3, art. 65, al. 2, et art. 16, al. 4,
-LFPr);
+Transition – Projet professionnel
+La transition entre la fin de la scolarité obligatoire et le secondaire II professionnel doit être optimisée:
+a) en repérant à l’école obligatoire les groupes à risque et en les soutenant de
+manière ciblée;
 
 412.1
--49. prendre les mesures appropriées en cas de modification essentielle ou de
-résiliation du contrat d'apprentissage (art. 25, al. 1 et 3, LFPr) ou révoquer l'approbation du contrat d'apprentissage (art. 25, al. 2, LFPr);
-10. organiser les examens finals de l'école professionnelle supérieure et
-nommer les experts;
-11. dispenser l'apprenti des branches de l'enseignement obligatoire et le libérer de l'examen y relatif (art. 30, al. 3, et art. 43, al. 3 LFPr);
-12. prendre, sur proposition de l'école professionnelle, les mesures nécessaires en cas de prestations insuffisantes pour donner autant que possible à
-l'apprenti une formation correspondant à ses aptitudes et à ses goûts (art.
-31 LFPr);
-13. faciliter la fréquentation d'écoles ou de cours hors du canton (art. 32, al.
-2, LFPr);
-14. déroger à la règle concernant la formation des classes (art. 33, al. 2,
-LFPr)
-15. trancher dans les cas où il n'y a pas accord sur le fait que l'apprenti remplit ou non les conditions pour fréquenter l'école professionnelle supérieure ou les cours facultatifs (art. 25, al. 3, OFPr)
-16. statuer sur les dérogations quant à l'époque du déroulement des cours de
-perfectionnement du corps enseignant (art. 31, al. 2, OFPr);
-17. donner ou refuser l'approbation du programme de formation et du contrat
-de formation élémentaire (art. 40, al. 3 et 6, OFPr), s'assurer que le but de
-la formation a été atteint et approuver, le cas échéant, la prolongation du
-contrat (art. 42 OFPr)
-18. examiner les demandes de subventions fédérales et les transmettre à l'Office fédéral de l'industrie, des arts et métiers et du travail (art. 71, al. 1,
-OFPr), vérifier et approuver les comptes (art. 74, al. 1, OFPr).
-3
-Le chef du Service cantonal de la formation professionnelle peut déléguer
-certaines de ses compétences aux directeurs des écoles professionnelles, par
-une décision rendue publique.
+-3b) en développant un projet professionnel individualisé;
+c) en harmonisant les exigences des différents acteurs;
+d) en développant une stratégie partenariale à long terme entre les différents
+acteurs.
+Art. 8
+Perméabilité du système
+Les dispositions de la loi doivent être mises en lien avec les dispositions de
+l’ensemble de la législation scolaire cantonale afin de permettre la plus grande
+perméabilité possible, d’une part, au sein de la formation professionnelle (passerelles à l’intérieur du système) et, d’autre part, entre la formation professionnelle et les autres secteurs du système éducatif.
 Art. 9
+Soutien de la Confédération
+La mise en œuvre des dispositions et moyens prévus par la LFPr en vue
+d’obtenir le soutien de la Confédération notamment en matière
+d’infrastructures, de formation, de développement de la qualité, de recherche,
+d’information et de documentation dans le domaine de la formation professionnelle, incombe à l’autorité cantonale.
+Art. 10
+Offre d’écoles professionnelles
+1
+Le canton veille en collaboration avec les organisations du monde du travail
+à ce que l’offre d’écoles professionnelles réponde aux besoins de la société et
+de l’économie.
+2
+Pour les professions dont la formation à la pratique et/ou scolaire n’est pas
+organisée dans le canton, ce dernier conclut les accords nécessaires avec
+d’autres cantons et/ou d’autres partenaires.
+Art. 11
+Subventions cantonales
+Les dispositions de la loi cantonale sur les subventions sont applicables directement et dans leur intégralité aux subventions prévues par la loi. Les dispositions de cette dernière sont applicables dans la mesure où elles ne sont pas
+contraires à la loi sur les subventions.
+Art. 12
+Fonds en faveur de la formation professionnelle
+Le fonds en faveur de la formation professionnelle est régi par une loi spécifique.
+Art. 13
+Egalité des sexes
+Dans la présente loi, toute désignation de personne, de statut ou de fonction
+vise indifféremment l’homme ou la femme.
+
+Chapitre 2: Organes d’exécution
+Section 1: Organes de direction
+Art. 14
+Conseil d’Etat
+1
+La formation professionnelle est placée sous la direction et la haute surveil-
+
+412.1
+-4lance du Conseil d’Etat qui l’exerce par le Département en charge de
+l’éducation, de la culture et du sport (ci-après: le département).
+2
+Le Conseil d’Etat pourvoit à l’exécution du droit fédéral, des conventions
+intercantonales et du droit cantonal. Il arrête les dispositions d’application
+nécessaires.
+3
+Il édicte les ordonnances concernant notamment:
+a) l’organisation et le fonctionnement des écoles de formation professionnelle, y compris celles organisées en filière à plein temps scolaire ou école
+des métiers;
+b) la commission cantonale de la formation professionnelle;
+c) les missions et le fonctionnement de l’orientation;
+d) les organisations du monde du travail et leur collaboration avec l’Etat;
+e) les modalités relatives aux procédures de qualification de la formation professionnelle initiale et de la maturité professionnelle fédérale;
+f) la validation des acquis;
+g) les cours facultatifs et cours d’appui;
+h) les modalités de passage d’une année scolaire à l’autre;
+i) les formations qui ne sont dispensées que dans le canton.
+Art. 15
+Coordination des collaborations
+Le Conseil d’Etat définit et coordonne les collaborations nécessaires entre le
+département et les autres départements, services et autres organes publics ou
+privés en charge d’un secteur particulier de la formation professionnelle.
+Art. 16
+Le département
+1
+Le département est l’autorité compétente dans tous les cas où un autre organe
+n’est pas expressément désigné.
+2
+Le chef du département peut déléguer certaines de ses compétences au chef
+du Service de la formation professionnelle par une décision rendue publique.
+Art. 17
+Service de la formation professionnelle
+1
+Le service de la formation professionnelle (ci-après: SFOP) est l’organe
+compétent pour la mise en œuvre et la surveillance de la formation professionnelle.
+2
+Il a en outre pour compétences:
+a) d’autoriser, les associations professionnelles entendues, à former et respectivement de retirer les autorisations lorsque le prestataire ne remplit plus
+les conditions requises;
+b) d’approuver et d’annuler les contrats d’apprentissage et les contrats de
+stage (art. 24 LFPr, art. 14 al. 3 OFPr et art. 15 al. 4 OFPr);
+c) de donner l’autorisation de formation hors canton;
+d) d’organiser les procédures de qualification;
+e) d’écourter ou d’allonger, pour un contrat, la durée de la formation professionnelle initiale (art. 18 LFPr) et d’approuver la prolongation du temps
+d'essai jusqu'à six mois;
+f) de décider des cas d’équivalences des formations professionnelles non
+formelles (art. 17 al. 5 LFPr);
+g) d’autoriser l'entrée en apprentissage après le début de l'année scolaire;
+
+412.1
+-5h) de consentir des dérogations à l'obligation de fréquenter un cours de formation pour les formateurs en entreprise;
+i) de dispenser les apprentis de certaines entreprises de suivre les cours interentreprises;
+j) de dispenser l'apprenti des branches de l'enseignement obligatoire et de le
+libérer de l'examen y relatif;
+k) de fixer la capacité d'accueil dans les établissements scolaires pour les filières à plein temps;
+l) de définir les principes en matière d'admission de personnes en formation
+non domiciliées dans le canton;
+m) de coordonner l’offre de formation continue à des fins professionnelles et
+de veiller à ce qu’elle réponde aux besoins;
+n) de veiller à coordonner l’orientation avec les mesures relatives au marché
+du travail;
+o) de surveiller les institutions privées agréées par le Conseil d’Etat et de
+s’assurer de la qualité des formations scolaire et pratique qui y sont dispensées.
+p) de promouvoir en collaboration avec les autres prestataires de la formation
+professionnelle l’offre de places d’apprentissage;
+q) d’informer les commissions communales ou intercommunales
+d’apprentissage de domicile des apprentis en cas de rupture de contrat.
+Art. 18
+Collaborations diverses
+1
+Dans le cadre de la perméabilité du système éducatif cantonal, le SFOP collabore avec les autres services du département, notamment avec celui de
+l’enseignement en matière de mesures préparatoires, et avec celui de la formation tertiaire.
+2
+Le SFOP collabore avec les services des autres départements singulièrement
+avec ceux en charge de l’emploi, de l’intégration, de l’économie, de la santé et
+de la réinsertion professionnelle.
+Art. 19
 Recours
 1
-Les décisions du Service cantonal de la formation professionnelle sont susceptibles de recours dans les trente jours au chef du Département, qui statue
-définitivement, dans les formes prévues par la loi sur la procédure et la
-juridiction administratives.
+Les décisions du SFOP, en relation avec l'article 17, sont susceptibles de
+recours dans les trente jours dès leur notification au chef du département qui
+statue définitivement.
 2
-Sont, d'autre part, réservées les voies de recours instaurées par l'article 68
-LFPr.
-
-Chapitre 5: Offices d'orientation scolaire et professionnelle
-Art. 10
-Mission et moyen
-1
-Les offices d'orientation scolaire et professionnelle (ci-après appelés orientation) ont pour mission d'aider les jeunes et les adultes à choisir, en toute
-connaissance de cause et sous leur propre responsabilité, une voie de formation scolaire, professionnelle ou universitaire, un emploi ou une carrière en
-accord avec leur personnalité.
-2
-L'orientation s'exerce dans une perspective éducative et continue. Elle est
-facultative et gratuite.
-
-412.1
--53
-
-Elle est au service du consultant et elle s'abstient, en particulier, de procéder
-à toute mesure de sélection à la demande de tiers.
-4
-En cas de besoin, elle apporte son aide au placement en apprentissage.
-L'orientation professionnelle renseigne les jeunes gens sur les perspectives
-d'emploi fournies par les milieux économiques et professionnels et sur les
-possibilités de perfectionnement dans chaque profession (art. 3, al. 1, OFPr).
-5
-L'orientation s'exerce par l'information et par des consultations régulières. La
-collaboration des parents, de l'école, des associations professionnelles ou d'autres milieux est requise chaque fois que l'intérêt du consultant l'exige.
-6
-L'orientation incombe à l'Etat.
-Art. 10bis2
-1
-Les offices d’orientation scolaire et professionnelle exploitent un centre
-d’information et d’orientation pour adultes (CIO) par région socio-économique. Le Conseil d’Etat peut cependant étendre l’activité d’un CIO à plusieurs régions.
-2
-Les CIO assurent l’orientation et la réorientation des adultes, notamment des
-chômeurs, avec la collaboration des offices régionaux de placements (ORP).
-Ils établissent en particulier des bilans professionnels et des validations
-d’acquis.
+Les décisions du département sont susceptibles de recours au Conseil d’Etat
+dans les trente jours dès leur notification.
 3
-Ces prestations s’effectuent de manière individualisée ou en groupes.
-4
-Les communes concernées prennent en charge les frais relatifs aux locaux, à
-leur équipement. Ces frais sont répartis selon la clé en vigueur dans chaque
-région socio-économique.
-Art. 11
-Organisation et nominations
-L'organisation des offices et la nomination de leur personnel sont régies par
-un règlement spécifique du Conseil d'Etat.
+La procédure de recours est réglée par la loi sur la procédure et la juridiction
+administratives.
 
-Chapitre 6: Ecoles professionnelles
-Art. 12
-Mission
+Section 2: Ecoles – Orientation professionnelle
+Art. 20
+Ecoles de la formation professionnelle
 1
-Les écoles professionnelles ont leur propre tâche d'éducation, d'instruction et
-d'information. Elles sont responsables de l'enseignement professionnel. Leur
-mission est définie par les articles 27 et 29 LFPr qui précisent notamment que
-les écoles professionnelles:
-a) dispensent aux apprentis les connaissances théoriques de base;
-b) favorisent l'épanouissement de leur personnalité en développant leur
-culture générale;
-c) dispensent l'enseignement professionnel aux jeunes en cours de formation
-élémentaire;
-d) offrent, si possible, aux apprentis des cours d'appoint, des cours facultatifs
-et des cours de préparation aux écoles supérieures;
-e) organisent, le cas échéant, des cours de perfectionnement et de reclassement professionnels;
-f) dispensent les cours à l'école professionnelle supérieure;
-g) donnent, entre autres, une information sur les droits et les obligations découlant du contrat d'apprentissage et de la législation sur la formation professionnelle.
+Les écoles de la formation professionnelle dispensent la formation scolaire
+dans le cadre de la formation professionnelle initiale, cours d’appui et maturité
+professionnelle fédérale y compris. Elles peuvent, sur mandat du département,
+assumer d’autres tâches de coordination.
 
 412.1
 -62
 
-Elles travaillent en collaboration avec les associations professionnelles, notamment pour les cours d'introduction, les cours de perfectionnement, de préparation à la maîtrise, de préparation aux écoles d'ingénieurs.
-Art. 13
-Surveillance
-1
-Les écoles professionnelles définies aux articles 27 et 29 LFPr dépendent du
-Service cantonal de la formation professionnelle. Celui-ci exerce la surveillance sur l'enseignement professionnel par l'intermédiaire de l'inspecteur.
-2
-Le règlement d'exécution fixe les attributions et les compétences de l'inspecteur de l'enseignement professionnel.
-Art. 14
-Nominations
-1
-Les directeurs, les chefs de section, le personnel d'administration, le personnel enseignant à plein emploi des écoles professionnelles et les maîtres de
-pratique à plein emploi chargés des cours d'introduction sont nommés par le
-Conseil d'Etat.
-2
-Le personnel enseignant auxiliaire et les maîtres de pratique auxiliaires chargés des cours d'introduction sont nommés par le chef du Département.
+Elles collaborent avec les associations professionnelles, notamment pour les
+cours interentreprises, les cours de perfectionnement, de préparation aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs et de préparation aux HES.
 3
-Les associations professionnelles intéressées sont consultées avant la nomination des maîtres de pratique à plein emploi et des maîtres de pratique auxiliaires chargés des cours d'introduction.
-Art. 15
-Personnel enseignant
-1
-Le Département prend les mesures nécessaires pour que le personnel enseignant maintienne les cours au niveau exigé par l'évolution de la science et des
-techniques.
-2
-Les maîtres doivent posséder les qualités exigées par l'ordonnance fédérale
-en la matière (art. 35 LPPr et art. 30 OFPr).
-3
-Un règlement du Conseil d'Etat définit le statut du personnel de l'enseignement professionnel.
-Art. 16
-Règlement
-Le Conseil d'Etat édicte le règlement des écoles professionnelles après consultation de la Commission cantonale de formation professionnelle, des écoles
-professionnelles et de l'Association de l'enseignement professionnel.
-
-Chapitre 7: Commissions communales de formation
-professionnelle
-Art. 17
-Nominations
-1
-Chaque commune possède une commission de formation professionnelle qui
-est nommée par le conseil communal au début de chaque période législative.
-2
-Plusieurs communes peuvent convenir de la création d'une commission intercommunale.
-
-412.1
--7Art. 18
-Composition
-La commission communale de formation professionnelle se compose de trois
-membres au minimum. Le conseil communal y est représenté par l'un de ses
-membres au moins; les autres sont choisis parmi les employeurs et les travailleurs.
-Art. 19
-Attributions
-La commission communale est chargée de la surveillance des établissements
-qui forment des apprentis et notamment:
-a) de tenir à jour la liste des personnes en apprentissage dans un établissement
-sis sur le territoire de la commune, les renseignements nécessaires lui sont
-fournis d'office par le Service cantonal de la formation professionnelle;
-b) de visiter les établissements et d'avoir un entretien avec les apprentis et les
-maîtres d'apprentissage au moins une fois par an et, en outre, sur requête
-du Service cantonal de la formation professionnelle;
-c) de faire rapport chaque année au Service cantonal de la formation professionnelle sur le résultat de ses visites;
-d) de prêter son concours à la Commission cantonale de formation professionnelle et au Service cantonal de la formation professionnelle, notamment pour les enquêtes et les tentatives de conciliation dans les différends
-entre les parties au contrat.
-
-Chapitre 8: Associations professionnelles
-Art. 20
-Mission
-1
-Les associations professionnelles contribuent à la formation de la maind'œuvre, chacune dans le secteur de son activité; celle-ci peut s'étendre à plusieurs professions.
-2
-Le représentant qualifié de chaque profession est la personne ou l'organe
-désigné par sa commission paritaire professionnelle; si celle-ci n'existe pas
-encore, les organes compétents agiront de manière à connaître l'avis des milieux d'employeurs et de travailleurs.
+Les écoles de formation professionnelle peuvent dispenser, subsidiairement,
+la formation professionnelle initiale – pratique et scolaire – dans des filières à
+plein temps ou en école des métiers.
+4
+Elles ont leur propre tâche éducative, notamment de prévention et de médiation scolaire.
+5
+Elles collaborent avec les différents partenaires de la formation professionnelle et prennent en compte, dans la mesure du possible et des moyens affectés, leurs besoins dans l’organisation des offres de formation.
 Art. 21
+1
+
+Orientation professionnelle
+
+L’orientation a pour mission d’accompagner et d’aider les jeunes et les adultes, sous leur propre responsabilité, à choisir une voie de formation scolaire,
+professionnelle ou de carrière, en accord avec leur personnalité, ou à définir
+leur parcours professionnel. L’orientation consiste en un service d’information
+et de conseils personnalisés.
+2
+L’orientation apporte, en collaboration avec les organisations du monde du
+travail et les parents/représentant légaux, son aide au placement en apprentissage. Elle renseigne les jeunes et les adultes sur les perspectives d’emploi
+fournies par les milieux économiques et professionnels et sur les possibilités
+de perfectionnement dans chaque profession.
+3
+L’orientation gère des permanences dans les divers établissements scolaires
+publics du secondaire I et II et exploitent un centre d’information et
+d’orientation pour adultes (CIO) par région socio-économique. Le Conseil
+d’Etat peut cependant étendre l’activité d’un CIO à plusieurs régions.
+4
+Les CIO peuvent assurer l’orientation et la réorientation des adultes, notamment des personnes en recherche d’emploi, sur mandat des offices régionaux
+de placements (ORP). Ils établissent en particulier des bilans professionnels et
+élaborent avec les associations professionnelles concernées les validations
+d’acquis.
+5
+Ces prestations s’effectuent de manière individualisée ou en groupes.
+6
+Les communes concernées prennent en charge les frais relatifs aux locaux, à
+leur équipement. Ces frais sont répartis selon la clé en vigueur dans chaque
+région socio-économique.
+7
+Les prestations de base de l’orientation sont gratuites.
+8
+L’orientation peut également offrir des prestations élargies payantes qui se
+distinguent de l’offre de base.
+9
+Le Conseil d’Etat édicte une ordonnance qui définit les prestations de base et
+particulières de l’orientation, ainsi que son organisation et son fonctionnement.
+
+412.1
+-7-
+
+Chapitre 3: Commissions de la formation professionnelle –
+Organisations du monde du travail
+Section 1: Commissions de la formation professionnelle
+Art. 22
+Commission cantonale de la formation professionnelle
+1
+La commission cantonale se compose de 13 à 17 membres nommés par le
+Conseil d’Etat. Le chef du Département de l’éducation, de la culture et du
+sport et le chef du SFOP en font partie de droit.
+2
+Les secteurs principaux de l’économie valaisanne y sont représentés. Un
+représentant de l’enseignement professionnel, un représentant de l’orientation
+scolaire et professionnelle et un représentant des institutions spécialisées font
+également partie de cette commission. L’ordonnance précise la répartition
+compte tenu du facteur régional et linguistique.
+3
+La commission est présidée par le chef du Département de l’éducation, de la
+culture et du sport ou, en son absence, par le chef du SFOP qui en est le secrétaire.
+4
+Elle peut créer en son sein des sous-commissions.
+Art. 23
 Attributions
 1
-Chaque association est appelée à collaborer à la mise sur pied des programmes d'enseignement dans le cadre des dispositions légales.
+La commission cantonale est l'organe consultatif du département pour les
+problèmes relatifs à la formation professionnelle.
 2
-Elle a la faculté de prendre à sa charge tout ou partie de la taxe d'écolage
-prévue à l'article 34 ci-après ou d'organiser un système de compensation entre
-ses membres.
+Ses attributions consistent notamment à donner son préavis au département:
+a) sur les objets qui lui sont soumis;
+b) sur les textes légaux en voie d'élaboration;
+c) sur les projets relevant de la compétence du Grand Conseil.
 3
-Elle apporte au Département sa collaboration pour l'organisation des cours
-de formation pour maîtres d'apprentissage (art. 11 al. 1, LFPr). Elle peut être
-appelée par le Département à organiser elle-même ces cours.
-Art. 22
-Cours d’introduction
-1
-Le canton facilite l'organisation de cours d'introduction par les associations
-professionnelles (art. 16 LFPr). A la demande ou à défaut d'une association, le
-Département organise les cours d'introduction.
-
-412.1
--82
-
-Le règlement d'exécution précise les modalités de la collaboration du canton
-et de l'organisation des cours d'introduction par le Département.
-3
-Dans la mesure du possible, ces cours seront organisés de manière décentralisée.
-
-Chapitre 9: Compétences spéciales
-Art. 23
-Ecoles et règlements d’apprentissage
-1
-Le Grand Conseil est compétent pour décider la création ou la suppression
-d'écoles au sens de la LFPr.
-2
-Le Conseil d'Etat est compétent pour édicter un règlement concernant l'apprentissage d'une profession qui n'est exercée que dans le canton (art. 12, al. 2,
-LFPr).
-
-Titre 3: Formation professionnelle de base
-Chapitre 1: Apprentissage
+Elle exerce la surveillance sur le déroulement des examens de fin d'apprentissage, selon les modalités prévues par l’ordonnance.
 Art. 24
-Surveillance
+Compétences
 1
-Le Service cantonal de la formation professionnelle, avec la collaboration de
-l'inspecteur ou de professionnels qualifiés, veille à ce que les apprentis soient
-confiés à des maîtres d'apprentissage répondant aux exigences légales et reçoivent une formation conforme au programme fixé par le règlement
-d'apprentissage.
+La commission cantonale est l'organe compétent:
+a) pour tenter la conciliation dans les litiges de droit civil découlant du contrat
+d'apprentissage;
+b) pour prononcer les sanctions pénales (art. 62 et 63 LFPr) dans les limites
+de l'article 95 ci-après.
 2
-Les commissions communales et les associations professionnelles collaborent à cette action selon les indications prévues par le règlement d'exécution.
+Elle peut déléguer à une sous-commission les compétences prévues à la lettre
+a de l'alinéa précédent.
 Art. 25
-Retrait du droit de former des apprentis
-Le Service cantonal de la formation professionnelle retire le droit de former
-des apprentis lorsque les conditions prévues à l'article 10 LFPr ne sont plus
-remplies et notamment:
-a) aux maîtres d'apprentissage dont plusieurs apprentis ont obtenu aux examens des résultats insuffisants, essentiellement par la faute du maître d'apprentissage;
-b) aux maîtres d'apprentissage qui ne se conforment pas aux dispositions de la
-loi.
+Commission communale de formation professionnelle
+Chaque commune se dote d’une commission qui est nommée par le conseil
+communal au début de chaque période législative. Plusieurs communes peuvent convenir de la création d'une commission intercommunale.
 Art. 26
-Contrat d’apprentissage
-Le Service cantonal de la formation professionnelle établit et fournit les formules sur lesquelles les contrats d'apprentissage sont établis (art. 19, al. 1,
-OFPr).
-Art. 27
-Transfert
-Le maître d'apprentissage ne peut placer l'apprenti chez un autre patron sans
-l'accord écrit du représentant légal et du Service cantonal de la formation professionnelle.
+Composition
+La commission communale ou intercommunale se compose de trois membres
+au minimum et doit comprendre pour le moins un membre d’un conseil municipal.
 
 412.1
--9Art. 28
+-8Art. 27
+Attributions
+La commission communale ou intercommunale est notamment chargée:
+a) de prendre les mesures nécessaires, en collaboration avec le SFOP, pour
+les jeunes qui n’auraient pas trouvé de place d’apprentissage;
+b) de s’assurer du bon déroulement de chaque apprentissage effectué sur son
+territoire;
+c) de tenir à jour la liste des personnes en formation dans une entreprise formatrice sise sur le territoire de la commune. Les renseignements nécessaires lui sont fournis d’office par le SFOP;
+d) de visiter, au moins une fois, les apprentis de première ou de deuxième
+année sur leur lieu de travail et de s’entretenir avec les formateurs en entreprise;
+e) de visiter, sur requête de l’apprenti ou du formateur en entreprise, sur requête du SFOP ou ponctuellement, les entreprises formatrices et d'avoir un
+entretien avec les apprentis et les formateurs en entreprise;
+f) de faire rapport, si nécessaire, au SFOP sur le résultat de ses visites;
+g) de prêter son concours à la commission cantonale et au SFOP, notamment
+pour les enquêtes et les tentatives de conciliation dans les différends entre
+les parties au contrat;
+h) de collaborer à la promotion de la formation professionnelle en général et à
+la création de places d’apprentissage avec les différents partenaires
+concernés;
+i) d’organiser, en collaboration avec le SFOP, des cours d'appui pour les jeunes ayant des difficultés scolaires.
+
+Section 2: Organisations du monde du travail
+Art. 28
+Missions
+Les organisations du monde du travail contribuent à la formation professionnelle, chacune dans son secteur d’activité. Elles ont notamment les tâches
+suivantes:
+a) elles collaborent à l’organisation des programmes d’enseignement prévus
+par les ordonnances fédérales;
+b) elles participent à l’organisation des cours de formation pour formateurs à
+la pratique professionnelle. Elles peuvent être appelées par le SFOP à organiser elles-mêmes ces cours;
+c) elles organisent, en accord avec le SFOP, les cours interentreprises dans le
+cadre des dispositions légales;
+d) elles collaborent aux mesures préparatoires;
+e) elles peuvent offrir des cours d’appui aux apprentis;
+f) elles veillent à ce qu’il y ait suffisamment de places de formation à la pratique professionnelle et offrent leur aide au placement en apprentissage des
+jeunes;
+g) elles participent à la surveillance de la formation à la pratique professionnelle selon les directives du département;
+h) elles sont chargé es de la promotion des différentes voies et filières de formation professionnelle;
+
+412.1
+-9i) elles participent à la gestion du fonds cantonal en faveur de la formation
+professionnelle.
+Art. 29
+Commissaires de branche
+1
+Chaque association professionnelle propose comme commissaire de branche
+au moins un professionnel qualifié par profession pour la nomination par le
+SFOP. A défaut d’une organisation existante, le SFOP nomme le commissaire.
+2
+Les commissaires de branche sont chargés notamment:
+a) de veiller à ce que les entreprises formatrices respectent les prescriptions
+des ordonnances de formation et de faire rapport au SFOP sur les résultats
+de leurs visites. Ils veillent en outre au respect des obligations contractuelles;
+b) de collaborer à la médiation et à la gestion des conflits entre apprenti et
+entreprise;
+c) de collaborer avec les commissions communales ou intercommunales;
+d) d’offrir leur aide au placement des apprentis.
+
+Chapitre 4: Formation professionnelle initiale
+Section 1: Généralités et principes
+Art. 30
+Objet
+La formation professionnelle initiale vise à transmettre et à faire acquérir les
+compétences, les connaissances et le savoir-faire indispensables à l’exercice
+d’une activité dans une profession, un champ professionnel ou un champ
+d’activité (ci-après: activité professionnelle).
+Art. 31
+Contenus de principe
+La formation professionnelle initiale comprend:
+a) une formation à la pratique professionnelle;
+b) une formation scolaire, composée d’une partie spécifique à la profession et
+d’une partie de culture générale dispensée selon les prescriptions de
+l’OFFT;
+c) des compléments aux formations à la pratique et à la formation scolaire, là
+où l’exige l’apprentissage de la profession.
+Art. 32
+Lieux de formation
+1
+La formation à la pratique professionnelle se déroule en général dans
+l’entreprise formatrice ou dans un réseau d’entreprises formatrices.
+2
+La formation scolaire est en général dispensée dans les écoles professionnelles.
+3
+Les compléments à la formation à la pratique professionnelle et à la formation scolaire sont dispensés dans les cours interentreprises et autres lieux
+comparables.
+4
+Les autres lieux de formation à la pratique professionnelle et de formation
+scolaire sont:
+
+412.1
+- 10 a) les écoles des métiers;
+b) les écoles de commerce;
+c) le cas échéant, d’autres institutions agréées par le Conseil d’Etat.
+5
+Les modes de formation prévus à l’alinéa précédent doivent, selon les cas,
+être complétés par des stages hors de l’école.
+Art. 33
+Durée
+La formation professionnelle initiale dure de deux à quatre ans. Les cas particuliers sont réservés.
+Art. 34
+Début
+La formation professionnelle fait en principe suite à la scolarité obligatoire ou
+à une qualification équivalente.
+Art. 35
+Gratuité de l’enseignement
+La formation scolaire obligatoire dispensée par les écoles de la formation professionnelle est gratuite.
+Art. 36
+Canton de formation
+1
+Les personnes en formation suivent la formation scolaire dans les écoles de
+la formation professionnelle du canton dans lequel elles sont formées à la pratique professionnelle.
+2
+Le SFOP peut déclarer obligatoire, pour les apprentis d’une profession, la
+fréquentation de l’enseignement hors du canton lorsque leur nombre, les exigences de l’enseignement ou des motifs d’ordre financier le justifient
+3
+Les cas particuliers sont réservés.
+Art. 37
+Ordonnances sur la formation
+L’OFFT édicte, par profession, les ordonnances sur la formation professionnelle initiale.
+Art. 38
 Santé
 1
-Les modalités d'application en matière de protection de la santé des apprentis
-sont fixées par le règlement d'exécution (art. 27, al. 4, LFPr, et art. 23 OFPr).
+L’apprenti doit être assuré contre les risques de maladie professionnelle et
+d’accidents professionnels et non professionnels, ainsi que pour les indemnités
+pour perte de gain.
 2
-L'apprenti doit être assuré contre les risques de maladie et d'accidents professionnels et non professionnels.
+La responsabilité de la conclusion des contrats d’assurances incombe à
+l’entreprise formatrice.
 3
-La responsabilité de la conclusion des contrats d'assurances incombe au maître d'apprentissage.
-4
-Demeurent réservées les dispositions de la loi fédérale sur l'assuranceaccidents.
-Art. 29
+Demeurent réservées les dispositions de la loi fédérale sur l’assuranceaccidents.
+Art. 39
 Prestations sociales
 1
-Dans les professions régies par un contrat collectif, les prestations dont doit
-bénéficier l'apprenti en matière d'indemnités de déplacement, d'assurancemaladie et d'assurance contre les risques d'accidents professionnels et non
-professionnels sont, par analogie, déterminées par le contrat collectif de la
-profession.
+Les prestations dont doit bénéficier l’apprenti sont déterminées par le
+contrat-type de la profession ou une convention collective de travail.
 2
-A défaut sont applicables les normes prévues par le règlement d'exécution.
-3
-Le taux de ces prestations et la répartition des primes correspondent à ceux
-des travailleurs.
-
-Chapitre 2: Enseignement professionnel
-Art. 30
-Organisation
-L'enseignement professionnel est confié aux écoles professionnelles reconnues par le Conseil d'Etat. Il est donné conformément aux articles 33 et 34
-LFPr, ainsi qu'aux dispositions de l'OFPr.
-Art. 31
-Enseignement hors canton
-1
-Le Service cantonal de la formation professionnelle peut déclarer obligatoire,
-pour les apprentis d'une profession, la fréquentation de l'enseignement hors du
-canton lorsque le nombre d'apprentis, les exigences de l'enseignement ou des
-problèmes d'ordre financier le justifient.
-2
-Lorsqu'il existe dans le canton des classes professionnelles, les apprentis de
-ces professions ne peuvent suivre les cours d'une école hors du canton qu'avec
-l'autorisation du Service cantonal de la formation professionnelle.
-Art. 32
-Admission
-1
-L'enseignement professionnel est réservé aux apprentis qui ont l'obligation
-de le suivre régulièrement (art. 30 LFPr).
-2
-En outre, les personnes qui remplissent les conditions prévues pour se présenter à l'examen de fin d'apprentissage selon l'article 41 LFPr peuvent être
-autorisées par le Service cantonal de la formation professionnelle à fréquenter
-cet enseignement moyennant paiement d'une taxe fixée par le Conseil d'Etat.
-3
-L'admission d'auditeurs est de la compétence du Service cantonal de la formation professionnelle qui décide conformément aux dispositions du règlement d'exécution.
-
-412.1
-- 10 Art. 33
-Gratuité
-La gratuité de l'enseignement est assurée à l'apprenti au sens de l'article 32
-alinéa 1, ci-devant.
-Art. 34
-Finance d’écolage
-Une finance annuelle d'écolage fixée par le Conseil d'Etat, sur préavis de la
-Commission cantonale de formation professionnelle, les associations professionnelles entendues, est perçue auprès des maîtres d'apprentissage.
-Art. 35
-Contribution communale
-Les communes peuvent être appelées à contribuer aux dépenses de l'enseignement professionnel dispensé dans le canton. Cette contribution est fixée
-par le Grand Conseil.
-Art. 36
-Frais de déplacement
-1
-Les frais supplémentaires de déplacement des apprentis pour fréquenter l'enseignement professionnel sont remboursés par l'Etat, à titre d'avance. Le montant de ces frais est ensuite réparti sur le nombre total des apprentis du canton
-et facturé aux communes du domicile professionnel du maître d'apprentissage
-proportionnellement à leur nombre respectif d'apprentis.
-2
-Lorsque le domicile professionnel du maître d'apprentissage n'est pas en
-Valais, l'apprenti est attribué à sa commune de domicile.
-3
-Les modalités d'application sont fixées par le règlement d'exécution.
-
-Chapitre 3: Examens
-Section 1: Examens intermédiaires
-Art. 37
-Programmes
-1
-Le Département détermine, en accord avec les associations professionnelles
-intéressées et les écoles professionnelles, le programme des examens intermédiaires dont l'organisation paraît utile.
-2
-En règle générale, ces examens sont obligatoires pour tous les apprentis de la
-profession pour laquelle ils sont organisés.
-3
-Le règlement d'exécution précise l'organisation de ces examens.
-Art. 38
-Délégation de compétences
-1
-Le Département peut confier à une association professionnelle qui en fait la
-demande l'organisation d'examens intermédiaires, en collaboration avec les
-écoles professionnelles.
-2
-La répartition des frais des examens intermédiaires s'opère conformément à
-l'article 40 ci-après applicable par analogie.
+A défaut sont applicables les normes prévues par l’ordonnance.
 
 412.1
 - 11 -
 
-Section 2: Examens de fin d'apprentissage
-Art. 39
-Organisation
-Les examens de fin d'apprentissage sont organisés conformément aux articles
-38 à 45 LFPr:
-a) par le Département (art. 42, al. 1, LFPr);
-b) par l'association professionnelle autorisée par le Département fédéral de
-l'économie publique (art. 42, al. 2, LPPr);
-c) par l'association professionnelle cantonale autorisée par le Département à
-condition que les circonstances le justifient et qu'elle présente toutes les garanties nécessaires.
+Section 2: Cas particuliers
 Art. 40
-Frais
-Après déduction de la subvention fédérale, les frais d'organisation des examens de fin d'apprentissage sont supportés:
-a) par le canton, dans le cadre de l'article 39, lettre a), ci-devant
-b) par le canton et l'association professionnelle, dans le cadre de l'article 39,
-lettre a), ci-devant;
-c) par l'association professionnelle cantonale, dans le cadre de l'article 39,
-lettre c), ci-devant.
+Déficit de formation
+1
+L’autorité cantonale prend les mesures pour préparer à la formation professionnelle initiale les personnes qui, au terme de leur scolarité obligatoire, présentent un déficit de formation ne leur permettant pas d’entreprendre une formation professionnelle initiale (art. 7 OFPr).
+2
+Les mesures mentionnées à l’alinéa précédent peuvent prendre les formes
+suivantes, notamment:
+a) l’année scolaire de préparation professionnelle;
+b) les classes de préapprentissage et d’intégration;
+c) les mesures transitoires destinées à prévenir le chômage des jeunes ou préparant à des formations initiales spécifiques.
+3
+Ces mesures requièrent la collaboration des services concernés, des organisations du monde du travail, des organisations privées reconnues, le cas échéant
+des communes ou groupements de communes en charge de l’enseignement
+secondaire du premier degré.
+4
+Les mesures préparatoires mentionnées à l’alinéa 1 sont gratuites pour les
+élèves qui y sont admis.
 Art. 41
+Prise en compte des besoins individuels
+1
+La durée de la formation professionnelle initiale peut être écourtée de manière appropriée pour les personnes qui ont beaucoup de facilité ou qui ont
+une formation préalable et prolongée pour les personnes qui ont des difficultés
+d’apprentissage ou qui présentent un handicap.
+2
+En vue de permettre la formation la mieux adaptée à leur situation, les candidats à une formation initiale de deux ans peuvent, d’office ou sur demande et
+sans frais, être soumis à une évaluation d’orientation professionnelle devant
+leur permettre, le cas échéant, d’entreprendre une formation initiale menant au
+certificat fédéral de capacité (ci-après: CFC).
+3
+L’encadrement individuel spécialisé des personnes en formation professionnelle initiale de deux ans qui connaissent des difficultés se fait conformément
+aux dispositions particulières du Conseil fédéral.
+Art. 42
+Manque de places d’apprentissage
+Les mesures préparatoires peuvent également s’adresser aux personnes désireuses de s'engager dans une formation professionnelle initiale en entreprise
+ou en institution et qui n'ont pas trouvé de place de formation. Ces mesures
+présupposent notamment l’existence d’un projet professionnel validé par
+l’orientation.
+Art. 43
+Sportifs et artistes
+Pour les sport ifs et artistes, le SFOP peut autoriser l’aménagement d’un programme de formation en fonction des besoins individuels tout en respectant
+les dispositions des ordonnances de formation.
+
+412.1
+- 12 Art. 44
+
+Formation professionnelle initiale non formelle – Validation des
+acquis
+1
+La formation professionnelle initiale peut aussi s’acquérir par une formation
+professionnelle non formelle, laquelle s’achève par une procédure de qualification.
+2
+La validation des acquis se déroule conformément à l’ordonnance pertinente.
+Les accords intercantonaux sont réservés.
+Art. 45
+Formation cantonale
+1
+La formation cantonale permet aux jeunes, sortant de la scolarité obligatoire
+et qui n’ont pas les aptitudes requises pour mener à terme un apprentissage
+habituel, d’acquérir les bases et les connaissances nécessaires à la pratique
+professionnelle élémentaire.
+2
+Elle doit être conforme à la législation cantonale en la matière.
+
+Section 3: Autorisation de former – Surveillance
+Art. 46
+Autorisation de former
+1
+Le SFOP délivre une autorisation de former aux entreprises qui répondent
+aux exigences de l’ordonnance sur la formation sur la base d’un préavis du
+commissaire de branche. L’autorisation peut être provisoire et soumise à certaines exigences.
+2
+Dans le cadre des réseaux d’entreprises formatrices, l’autorisation de former
+est accordée à l’entreprise principale ou à l’organisation principale.
+3
+Les associations professionnelles entendues, le SFOP refuse de délivrer une
+autorisation de former ou, une fois délivrée, la retire, si la formation à la pratique professionnelle est insuffisante, si les formateurs ne remplissent pas ou
+plus les exigences légales ou s’ils contreviennent à leurs obligations.
+4
+Si la formation initiale est compromise, le SFOP prend, après avoir entendu
+les parties concernées, les mesures indispensables permettant d’assurer autant
+que possible à l’apprenti une formation initiale conforme à ses aptitudes et à
+ses aspirations.
+5
+Si nécessaire, il recommande aux parties contractantes d’adapter le contrat
+d’apprentissage ou aide en collaboration avec les organisations du monde du
+travail l’apprenti dans sa recherche d’une autre formation professionnelle initiale ou d’un autre lieu de formation.
+Art. 47
+Surveillance
+1
+Le SFOP veille à ce que les apprentis reçoivent une formation conforme au
+programme fixé par l’ordonnance pertinente et qu’ils soient confiés à des formateurs remplissant les exigences prévues par les dispositions fédérales.
+2
+Les commissions communales ou intercommunales et les organisations du
+monde du travail collaborent à cette tâche.
+3
+L’encadrement, l’accompagnement des parties au contrat d’apprentissage et
+au contrat de stage et la coordination des activités des partenaires de la formation professionnelle initiale font partie de la surveillance.
+
+412.1
+- 13 4
+
+Font, en outre, l’objet de la surveillance notamment:
+a) la qualité de la formation à la pratique professionnelle, y compris celle de
+la formation dispensée dans les cours interentreprises et d’autres lieux de
+formation comparables;
+b) la qualité de la formation scolaire;
+c) les examens et les autres procédures de qualification;
+d) le respect des dispositions légales du contrat d’apprentissage et du contrat
+de stage;
+e) le respect du contrat d’apprentissage et du contrat de stage par les parties.
+
+Section 4: Formation à la pratique professionnelle
+Art. 48
+Prestataires de la formation à la pratique professionnelle
+1
+Les prestataires de la formation à la pratique professionnelle doivent faire en
+sorte que les personnes en formation acquièrent un maximum de compétences
+évaluées périodiquement.
+2
+Ils doivent avoir obtenu l’autorisation du SFOP pour former les apprentis et
+les confier à un responsable qualifié au sens de la LFPr (art. 45 LFPr et 40, 44
+OFPr).
+Art. 49
+Contrat d’apprentissage
+1
+Les personnes qui commencent une formation et les prestataires de la formation à la pratique professionnelle concluent un contrat d’apprentissage. Ce
+contrat est régi par les dispositions y relatives du code des obligations (art.
+344 à 346a), à moins que la présente loi n’en dispose autrement.
+2
+Le contrat est conclu au début de l’apprentissage et porte sur toute la durée
+de la formation. Il peut être conclu pour chaque partie de l’apprentissage si ce
+dernier a lieu successivement dans plusieurs entreprises.
+3
+Dans le cadre de réseaux d’entreprises formatrices, le contrat d’apprentissage
+doit être conclu entre l’entreprise principale ou l’organisation principale et la
+personne en formation.
+4
+Le contrat doit être approuvé par le SFOP. Aucun émolument ne peut être
+prélevé pour cette approbation.
+5
+Si le contrat est résilié, le prestataire de la formation doit en aviser immédiatement le SFOP.
+6
+Si l’entreprise formatrice ferme ses portes ou qu’elle n’assure plus la formation professionnelle initiale conformément aux prescriptions légales, le SFOP,
+en collaboration avec les organisations du monde du travail, veille à ce que la
+formation initiale entamée puisse autant que possible être terminée normalement.
+7
+Le transfert de place d’apprentissage d’une personne en formation ne peut se
+faire qu’avec l’accord écrit du représentant légal et du SFOP.
+8
+Les dispositions de la loi sont applicables à l’apprentissage même si les parties omettent de conclure un contrat, ne soumettent pas le contrat à
+l’approbation de l’autorité cantonale ou le lui soumettent tardivement.
+
+412.1
+- 14 Art. 50
+Réseau d’entreprises formatrices
+1
+Les entreprises faisant partie d’un réseau d’entreprises formatrices désignent
+l’entreprise principale ou l’organisation principale qui est chargée de conclure
+le contrat d’apprentissage et de représenter le réseau auprès des tiers. Elles
+règlent leurs attributions et leurs responsabilités respectives dans un contrat de
+partenariat écrit.
+2
+Le contrat d’apprentissage et le contrat de partenariat constituent ensemble la
+base contractuelle et légale entre les différents partenaires et suppléent à tout
+autre règlement ou statut.
+Art. 51
+Ecoles des métiers – Contrat
+Les personnes effectuant en école des métiers une formation initiale de trois
+ou quatre ans menant à un CFC, concluent par écrit avec l’établissement scolaire un contrat de formation soumis au SFOP. Ce contrat recouvre la formation à la pratique professionnelle, ainsi que l’enseignement professionnel et
+général.
+Art. 52
+Contrat de stage
+1
+Les stages en entreprise ou en institution pour l’acquisition de la formation
+pratique professionnelle font l’objet d’un contrat écrit.
+2
+Les personnes qui effectuent un ou plusieurs stages dans le cadre de leur
+formation professionnelle initiale en école concluent un contrat avec les entreprises ou institutions quelle qu’en soit la durée.
+3
+Le contrat précise notamment la durée, les horaires de travail, la rémunération et les éventuelles prestations en nature. Si le stage dure plus de six mois,
+il est approuvé par le Service compétent.
+4
+Ces personnes restent soumises pendant ce stage au règlement de l'établissement scolaire qu'elles fréquentent.
+5
+Les établissements scolaires concluent avec les entreprises ou institutions
+une convention régissant leurs rapports et permettant de disposer d’un nombre
+de places de stage durable et suffisant.
+Art. 53
+Formulaires de contrat d’apprentissage et de contrat de stage
+Le SFOP fournit les formulaires de contrat d’apprentissage et de contrat de
+stage.
+
+Section 5: Formation scolaire
+Art. 54
+Ecole professionnelle
+1
+L’école professionnelle dispense la formation scolaire. Cette formation comprend un enseignement professionnel et un enseignement de culture générale.
+Pour le surplus, elle remplit le mandat prévu par la législation fédérale et par
+la loi.
+2
+La fréquentation de l’école professionnelle est obligatoire.
+
+412.1
+- 15 Art. 55
+Modalités de la formation scolaire
+Les modalités concernant la formation scolaire sont celles prévues aux articles
+17 à 21 de l’OFPr.
+Art. 56
+Promotion d’une année à l’autre
+Si les dispositions des ordonnances de formation ne régissent pas les questions
+de promotion d’une année à l’autre, les dispositions cantonales s’appliquent.
+Art. 57
+Admission
+1
+La formation scolaire, dont le suivi régulier est obligatoire, est réservée aux
+apprentis au bénéfice d’un contrat d’apprentissage.
+2
+Les cas particuliers sont réservés et relèvent de la compétence du SFOP,
+notamment l’admission de personnes qui ne sont pas au bénéfice d’un contrat
+d’apprentissage.
+Art. 58
+Frais de déplacement
+1
+Les frais de déplacement entre les lieux de domicile et de cours pour suivre
+l’enseignement de l’école professionnelle et les cours interentreprises sont
+remboursés aux apprentis.
+2
+Les modalités d’application sont fixées par l’ordonnance d’exécution.
+
+Section 6: Cours interentreprises et autres lieux de formation
+comparables
+Art. 59
+Objectifs
+1
+Les cours interentreprises et les autres offres comparables visent à transmettre et à faire acquérir un savoir-faire de base. Ils complètent la pratique professionnelle et la formation scolaire lorsque la future activité professionnelle
+l’exige.
+2
+Le canton, d’entente avec les associations professionnelles, veille à ce que
+l’offre de cours interentreprises et d’autres lieux de formation comparables
+soit suffisante.
+3
+La fréquentation des cours interentreprises est obligatoire. Le SFOP peut, à
+la demande d’un prestataire de la formation à la pratique professionnelle, déroger à cette obligation si les personnes en formation suivent un enseignement
+équivalent dans le centre de formation d’une entreprise ou dans une école des
+métiers.
+4
+Tout organisateur de cours interentreprises ou d’offres comparables peut
+exiger des entreprises formatrices ou des établissements de formation une
+contribution adéquate aux frais. Pour éviter les distorsions de la concurrence,
+les associations professionnelles qui proposent de tels cours peuvent exiger
+une contribution plus élevée des entreprises qui ne leur sont pas affiliées.
+5
+Le Conseil fédéral fixe les conditions et le montant de ces contributions.
+Art. 60
+Cours interentreprises
+1
+Le canton participe à l’organisation des cours interentreprises conjointement
+
+412.1
+- 16 avec les associations professionnelles qui en ont la responsabilité première.
+2
+Des subventions fédérales et cantonales sont acquises aux organisateurs et
+une convention est signée de cas en cas entre les associations et le département.
+
+Chapitre 5: Procédures de qualification, certificats et titres
+Section 1: Généralités
+Art. 61
+Ordonnances
+Les procédures de qualification sont définies dans les ordonnances fédérales
+ou cantonales sur les formations ou font l’objet d’autres procédures permettant
+de vérifier les qualifications requises.
+Art. 62
+Compétence
+Le département prend, en collaboration avec les associations professionnelles,
+toutes les dispositions et mesures utiles en matière de procédures de qualification et de certification qui sont de sa compétence.
+Art. 63
+Achèvement de la formation professionnelle
+1
+L’achèvement de toute formation professionnelle au sens de la loi fait l’objet
+d’une procédure de qualification conduisant au titre correspondant.
+2
+Les procédures sont organisées conformément aux ordonnances et à la réglementation fédérale et cantonale y relatives.
+Art. 64
+Examens
+Les qualifications professionnelles acquises au cours de la formation professionnelle initiale sont soumises à un examen global, à une combinaison
+d’examens partiels, ou à d’autres procédures de qualification reconnues par
+l’OFFT, lequel règle par ailleurs les conditions d’admission aux procédures de
+qualification.
+Art. 65
+Répétitions
+1
+Les personnes peuvent répéter les procédures de qualification deux fois au
+maximum. Les parties réussies ne doivent pas être répétées. Les prescriptions
+sur la formation peuvent être plus sévères en ce qui concerne l’obligation de
+répéter un examen.
+2
+Le calendrier des épreuves de répétition est fixé de façon à ne pas occasionner des frais supplémentaires disproportionnés aux organes compétents.
+Art. 66
+Appréciation des prestations
+1
+Les prestations fournies lors des procédures de qualification sont exprimées
+par des notes entières ou par des demi-notes. La meilleure note est 6, la plus
+mauvaise est 1.
+2
+Les notes inférieures à 4 sanctionnent des prestations insuffisantes.
+
+412.1
+- 17 Art. 67
+Attestation fédérale – Certificat fédéral de capacité
+1
+La formation professionnelle initiale de deux ans s’achève en règle générale
+par un examen qui – réussi – donne droit à l’attestation fédérale de formation
+professionnelle.
+2
+La formation professionnelle initiale de trois ou quatre ans s’achève en règle
+générale par un examen de fin d’apprentissage qui – réussi – donne droit au
+CFC.
+3
+La formation professionnelle initiale acquise de manière non formelle
+s’achève également par une procédure de qualification.
+
+Section 2: Examens finaux de la formation professionnelle initiale
+Art. 68
+Organisation
+1
+Le département veille à ce que les procédures de qualification aient lieu.
+2
+Les examens de fin d’apprentissage sont organisés par le SFOP ou par
+l’organisation du monde du travail autorisée par l’OFFT (art. 40 al. 2 LFPr).
+Art. 69
 Session d’examens
 1
-Une session ordinaire d'examens est organisée chaque année. Une session
+En règle générale, la session ordinaire a lieu chaque année. Une session
 extraordinaire peut être organisée lorsque des circonstances particulières la
 justifient.
 2
-Les inscriptions et les convocations se font par l'intermédiaire du Département.
+Les inscriptions et les convocations se font par l’intermédiaire du département.
 3
-Les examens de fin d'apprentissage ne sont pas publics.
-Art. 42
-Modalités
-Le règlement d'exécution précise toutes les questions relatives aux examens.
-Art. 43
-Publication
+Les examens de fin d’apprentissage ne sont pas publics.
+Art. 70
+Experts
 1
-Les noms des apprentis ayant réussi leur examen et les noms de leur maître
-d'apprentissage sont publiés chaque année dans le Bulletin officiel du canton
-du Valais. Il en va de même en ce qui concerne la délivrance des attestations
-de formation élémentaire.
+Les experts sont nommés par le département. Les associations professionnelles intéressées ont un droit de proposition. Les experts sont choisis parmi les
+employeurs et les travailleurs.
 2
-Le Département est compétent pour retirer un certificat illicitement obtenu;
-la poursuite pénale est réservée.
-Art. 44
-Taxes d’examen
-1
-Aucune taxe d'examen n'est exigée de l'apprenti (art. 40, al. 3, LFPr).
-2
-Il en va de même en cas de répétition de l'examen par un candidat qui n'est
-pas au bénéfice d'un contrat d'apprentissage (art. 44 LFPr et art. 36 OFPr)
-ainsi que pour le candidat qui subit l'examen selon les dispositions de l'article
-41 LFPr. Toutefois, en cas de retrait tardif de l'inscription ou d'absence non
-excusée, une taxe est perçue.
-
-412.1
-- 12 Art. 45
+Les experts aux examens consignent par écrit les résultats obtenus par les
+candidats ainsi que les observations qu’ils ont faites au cours de la procédure
+de qualification, y compris les objections des candidats.
+3
+Les indemnités versées aux experts sont fixées par le Conseil d’Etat.
+Art. 71
 Matériel d’examen
 1
-Le matériel d'examen est mis gratuitement à disposition de l'apprenti.
+Le matériel d’examen est mis gratuitement à disposition de l’apprenti.
 2
-Le maître d'apprentissage peut être tenu de fournir le matériel nécessaire ou
-de verser une taxe appropriée, selon les instructions du Département (art. 40,
-al. 2, LFPr).
+L’entreprise formatrice peut être tenue de fournir le matériel nécessaire ou de
+verser une taxe approp riée, selon les instructions du département.
 3
-Le candidat qui répète l'examen sans être au bénéfice d'un contrat d'apprentissage (art. 44 LFPr) ou le subit conformément aux dispositions de l'article 41
-LFPr doit, suivant les instructions du Département, se munir du matériel nécessaire ou verser une taxe appropriée (art. 36, al. 1, OFPr).
-Art. 46
+Le candidat qui répète l’examen sans être au bénéfice d’un contrat
+d’apprentissage doit, suivant les instructions du département, se munir du
+matériel nécessaire.
+Art. 72
+Publication
+Les noms des apprentis ayant réussi leur procédure de qualification et les
+noms des entreprises formatrices sont publiés chaque année dans le Bulletin
+
+412.1
+- 18 Officiel du canton du Valais.
+Art. 73
+Validation des acquis
+1
+Dans le cadre des procédures de qualification, il est tenu compte des exp ériences acquises de manière formelle ou non formelle notamment à travers
+l’activité professionnelle, non professionnelle ou la fréquentation d’une filière
+de formation.
+2
+L’office d’orientation aide les personnes à dresser le bilan de leurs compétences et qualifications selon les procédures établies par l’ordonnance. Le
+SFOP peut mandater des organes de consultations privés pour cette tâche.
+3
+La validation des acquis se fait conformément à l’ordonnance. Les accords
+intercantonaux sont réservés.
+Art. 74
 Recours
 1
-En cas de violation des dispositions légales, un recours peut être intenté auprès du chef du Département dans les trente jours dès l'avis communiquant les
-résultats de l'examen et dans les formes prévues par la loi sur la procédure et
-la juridiction administratives.
+En cas de violation des dispositions légales, un recours peut être intenté auprès du chef du département dans les 30 jours dès l’avis communiquant les
+résultats de la procédure de qualification et dans les formes prévues par la loi
+sur la procédure et la juridiction administratives. Sa décision est définitive.
 2
-La décision du chef du Département est définitive.
-3
-Les notes semestrielles de l'école professionnelle reprises pour l'examen de
-fin d'apprentissage conformément à l'article 39 LFPr sont susceptibles de recours auprès du Service cantonal de la formation professionnelle dans les
-trente jours dès le retour du livret à l'école professionnelle et dans les formes
-prévues par la loi sur la procédure et la juridiction administratives.
-4
-La décision du Service cantonal de la formation professionnelle est définitive.
+Les notes de l’école professionnelle ou toute autre qualification prises en
+compte pour établir le résultat de l’examen de fin d’apprentissage sont susceptibles de recours auprès du SFOP dans les 30 jours dès la notification du résultat en question, dans les formes prévues par la loi sur la procédure et la
+juridiction administratives. Sa décision est définitive.
 
-Section 3: Experts aux examens de fin d'apprentissage
-Art. 47
-Nomination
+Section 3: Maturité professionnelle fédérale
+Art. 75
+Maturité professionnelle fédérale
 1
-Les experts aux examens de fin d'apprentissage sont désignés par le chef du
-Département de l'instruction publique qui consulte préalablement les associations professionnelles intéressées.
+Le CFC et une attestation de formation générale approfondie constituent la
+maturité professionnelle fédérale.
 2
-Dans la mesure du possible, les experts sont recrutés équitablement parmi les
-employeurs et les travailleurs.
+Les maturités professionnelles fédérales sont organisées conformément à
+l’ordonnance fédérale sur la maturité professionnelle fédérale.
 3
-Si possible, des maîtres professionnels et des maîtres de pratique sont associés à la préparation des épreuves d'examen et fonctionnent en qualité d'experts (art. 34, al. 3, OFPr).
+Le Conseil d’Etat fixe les conditions d’admission et les modalités
+d’organisation des études et de l’examen dans une ordonnance cantonale sur
+la maturité professionnelle fédérale, y compris les voies de recours en cas
+d’échec.
 4
-En principe, les experts doivent être titulaires du diplôme prévu à l'article 55,
-alinéa 2, LFPr, éventuellement d'un diplôme d'une école technique supérieure
-ou d'un titre universitaire.
-Art. 48
-Cours d’instruction pour experts
-En plus des cours fédéraux, des cours pour experts peuvent être organisés par
-le Département seul ou en collaboration avec les associations professionnelles.
-La participation à ces cours peut être rendue obligatoire.
-Art. 49
-Indemnités
-Les indemnités et les frais de déplacement versés aux experts sont fixés par le
-Conseil d'Etat.
+En principe, les classes de maturité professionnelle fédérale sont rattachées à
+une école professionnelle cantonale.
+5
+L’enseignement menant à la maturité professionnelle fédérale dispensé dans
+les écoles publiques est gratuit. Le canton peut soutenir des prestataires privés.
+Art. 76
+Préparation à la maturité professionnelle fédérale
+La maturité professionnelle fédérale peut être préparée:
+a) pendant la formation professionnelle initiale dans les écoles professionnelles, parallèlement à l'apprentissage dont l’enseignement peut être organisé
+selon deux modèles; elle peut être intégrée à l’enseignement obligatoire
+(modèle homogène) ou compléter l'enseignement obligatoire (modèle addi-
 
 412.1
-- 13 -
+- 19 tif);
+b) après la formation professionnelle de base, dans le cadre de filières de formation à plein temps ou à temps partiel.
 
-Chapitre 4: Formation élémentaire
-Art. 50
-Admission
+Chapitre 6: Formation des formateurs et du personnel enseignant
+Art. 77
+Formateurs dans l’entreprise
 1
-Sont autorisés à recevoir une formation élémentaire les jeunes gens qui ne
-répondent pas aux exigences requises pour un apprentissage (art. 49 LFPr et
-art. 40, al. 3, OFPr).
+Les formateurs sont des personnes qui, dans le cadre de la formation professionnelle initiale, dispensent la formation à la pratique professionnelle.
 2
-Le règlement d'exécution énumère les documents à présenter pour justifier la
-mise au bénéfice d'un contrat de formation élémentaire.
+Les formateurs disposent d’une formation qualifiée dans leur spécialité professionnelle et justifient d’un savoir-faire pédagogique, méthodologique et
+didactique adéquat.
 3
-Les dispositions de l'article 26 de la présente loi sont applicables par analogie.
-Art. 51
-Droit de former (art. 40, al. 6, OFPR)
-En l'absence de dispositions réglementaires différentes, les conditions exigées
-du maître d'apprentissage sont pour la formation élémentaire, celles prévues à
-l'article 10, alinéas 1, 2 et 4, LFPr.
+Les formateurs actifs dans l’entreprise doivent:
+a) détenir un CFC dans le domaine de la formation qu’ils donnent ou avoir
+une qualification équivalente;
+b) disposer de deux ans d’expérience professionnelle dans le domaine de la
+formation;
+c) avoir une formation à la pédagogie professionnelle équivalant à 100 heures
+de formation.
+4
+Les heures de formation visées à l’alinéa 3 lettre c peuvent être remplacées
+par 40 heures de cours. Celles-ci sont validées par une attestation.
+Art. 78
+Formateurs dans les cours interentreprises
+Les formateurs actifs dans les cours interentreprises et dans d’autres lieux de
+formation comparables, dans des écoles de métiers ou dans d’autres institutions de formation à la pratique professionnelle reconnues doivent:
+a) détenir un diplôme de la formation professionnelle supérieure ou avoir une
+qualification équivalente dans le domaine de la formation qu’ils dispensent;
+b) disposer de deux ans d’expérience professionnelle dans le domaine de la
+formation qu’ils dispensent;
+c) avoir suivi une formation à la pédagogie professionnelle de:
+1. 600 heures de formation pour une activité principale;
+2. 300 heures de formation pour une activité accessoire.
+Art. 79
+Formation du personnel enseignant
+1
+Les enseignants de la formation professionnelle initiale, de la formation professionnelle supérieure et de la formation continue à des fins professionnelles
+disposent d’une formation spécifique dans leur spécialité et d’une formation
+pédagogique, méthodologique et didactique.
+2
+Les enseignants de la formation initiale scolaire et de la maturité professionnelle fédérale doivent être habilités à enseigner au degré secondaire II et posséder les qualifications suivantes:
+a) avoir une formation à la pédagogie professionnelle du niveau d’une haute
+école;
+b) avoir une formation spécialisée attestée par un diplôme du degré tertiaire;
+c) disposer d’une expérience en entreprise de six mois.
 
-Titre 4: Perfectionnement professionnel
-Art. 52
-Cours
-1
-Des cours de perfectionnement et de préparation à l'examen professionnel et
-à l'examen professionnel supérieur ainsi que des cours de cadres et de préparation aux écoles techniques et techniques supérieures sont organisés par le canton ou les associations professionnelles, en collaboration avec les écoles professionnelles. Une taxe est perçue auprès des participants.
-2
-D'autres cours de formation continue peuvent être mis sur pied avec le soutien du canton, par les organisations professionnelles.
-3
-Le canton peut également apporter son appui pour des cours proposés par
-d'autres organisations reconnues.
-Art. 53
-Autres écoles
-1
-Sous réserve des subventions de la Confédération et avec la participation des
-associations professionnelles intéressées ou des entreprises, le canton assure
-l'entretien et le développement de toutes les écoles qui peuvent être créées par
-un décret du Grand Conseil en application des articles 58 à 61 LFPr.
-2
-Un règlement spécial détermine le programme et l'organisation de ces écoles.
-3
-Le canton prend toute autre mesure pour développer l'enseignement supérieur, notamment en accordant son appui à des écoles hors canton, au sens des
-articles 58 à 61 LFPr, fréquentées par des élèves domiciliés en Valais.
+412.1
+- 20 3
 
-Titre 5: Dispositions diverses
-Chapitre 1: Encouragement à la formation professionnelle
-Art. 54
+Pour être autorisé à enseigner les branches spécifiques à la profession,
+l’enseignant doit avoir:
+a) un titre correspondant de la formation professionnelle supérieure ou du
+niveau d’une haute école;
+b) une formation à la pédagogie professionnelle de:
+1. 1800 heures de formation s’il exerce son activité à titre principal;
+2. 300 heures de formation s’il exerce son activité à titre accessoire.
+4
+Pour enseigner la culture générale ou des branches qui demandent des études
+du niveau d’une haute école, l’enseignant doit:
+a) être autorisé à enseigner à l’école obligatoire et avoir suivi en plus une
+formation complémentaire pour enseigner la culture générale selon le plan
+d’études correspondant et une formation à la pédagogie professionnelle de
+300 heures de formation; ou
+b) être autorisé à enseigner au gymnase et avoir suivi en plus une formation à
+la pédagogie professionnelle de 300 heures de formation; ou
+c) avoir fait des études du niveau d’une haute école dans le domaine correspondant et avoir suivi en plus une formation à la pédagogie professionnelle
+de 1800 heures de formation.
+Art. 80
+Activité d’enseignant à titre accessoire
+1
+Les formateurs engagés à titre accessoire exercent cette activité en plus de
+leur activité professionnelle dans le domaine correspondant.
+2
+Est réputée activité à titre principal toute activité égale au minimum à la moitié du temps de travail hebdomadaire.
+3
+Les personnes qui enseignent moins de quatre heures hebdomadaires en
+moyenne ne sont pas soumises aux dispositions de l’article 78 lettre c et de
+l’article 79 alinéa 3 lettre b.
+Art. 81
+Statut et traitement
+Le statut et le traitement du personnel enseignant de l’école professionnelle
+sont régis par des lois spécifiques.
+
+Chapitre 7 : Formation professionnelle supérieure
+Art. 82
+Principe
+1
+La formation professionnelle supérieure vise à transmettre et à faire acquérir,
+au niveau tertiaire, les qualifications indispensables à l’exercice de l’activité
+professionnelle complexe ou impliquant des responsabilités élevées.
+2
+Le candidat à une formation professionnelle supérieure doit être titulaire
+d’un CFC, d’une formation scolaire générale supérieure ou d’une qualification
+équivalente. Il doit en outre bénéficier d’une expérience professionnelle dans
+le domaine concerné.
+Art. 83
+Enseignement
+La formation professionnelle supérieure s’acquiert:
+a) par une formation spécifique sanctionnée par un examen professionnel
+fédéral ou par un examen fédéral supérieur;
+
+412.1
+- 21 b) par une formation reconnue par la Confédération et dispensée par une
+école supérieure.
+Art. 84
+Organisation
+D’entente avec les organisations du monde du travail, le canton, par les écoles
+professionnelles, peut proposer les cours préparatoires aux examens prévus à
+l’article précédent.
+Art. 85
+Ecoles supérieures
+Les écoles supérieures sont régies par une ordonnance du département fédéral
+concerné réglant les filières des écoles supérieures.
+Art. 86
+Examens professionnels fédéraux
+Les examens professionnels fédéraux et les examens professionnels fédéraux
+supérieurs sont régis par les prescriptions afférentes (art. 28 al. 2 LFPr).
+Art. 87
+Brevet et diplôme, inscription et registre
+1
+Le brevet est décerné à la personne qui a réussi l’examen professionnel fédéral. Le diplôme est décerné à la personne qui a réussi l’examen professionnel
+fédéral supérieur.
+2
+Le brevet et le diplôme sont délivrés par l’OFFT.
+3
+L’OFFT tient un registre public des noms des titulaires d’un brevet ou d’un
+diplôme.
+
+Chapitre 8: Formation continue à des fins professionnelles
+Art. 88
+Objet
+La formation continue à des fins professionnelles a pour but, dans un cadre
+structuré:
+a) de renouveler, d’approfondir et de compléter les qualifications professionnelles et d’en acquérir de nouvelles;
+b) d’améliorer la flexibilité professionnelle;
+c) de faciliter la réinsertion professionnelle.
+
+Chapitre 9: Dispositions diverses
+Section 1: Encouragement à la formation professionnelle
+Art. 89
 Aide
 Des bourses, des prêts d'honneur et des subventions sont accordés conformément aux dispositions légales en la matière.
+Art. 90 Hébergement
+1
+Le canton peut faciliter la création et le développement de lieux
+d’hébergement pour les apprentis en allouant des subsides.
+2
+Ne peuvent être subventionnées que les institutions d'utilité publique, présen-
 
 412.1
-- 14 Art. 55
-Foyers
-1
-Le canton peut faciliter la création et le développement de foyers d'apprentis
-en allouant des subsides.
-2
-Ne peuvent être subventionnées que les institutions d'utilité publique, destinées spécialement aux apprentis présentant toutes les garanties au point de vue
-de la santé physique et morale des pensionnaires et remplissant les conditions
-pour être également mises au bénéfice des subventions fédérales.
-3
-Le règlement d'exécution précise les conditions et modalités du subventionnement.
+- 22 tant toutes les garanties au point de vue de la sécurité, de l’hygiène et de la
+santé physique et morale des pensionnaires et destinées spécialement aux apprentis qui suivent l’enseignement des écoles professionnelles (à l’exclusion
+des cours interentreprises).
 
-Chapitre 2: Locaux
-Art. 56
-Bâtiments
+Section 2: Subventions de l’Etat – Participation de la
+Confédération – Contribution communale
+Art. 91
+Subventions
+1
+Le canton participe de manière adéquate, dans le cadre des crédits accordés,
+aux coûts de la formation professionnelle résultant de l’application de la loi.
+En principe, la subvention cantonale est accordée en complément aux contributions reçues de la Confédération.
+2
+Il peut notamment accorder des aides/subventions pour les tâches prévues à
+l’article 53 alinéa 2 de la LFPr.
+3
+La redistribution des contributions financières de la Confédération à des tiers
+s’effectue si possible selon un taux ou des méthodes adaptées au niveau intercantonal. Il en est de même pour les subventions cantonales qui suivront en
+principe des modalités unifiées au niveau intercantonal.
+4
+Le canton est autorisé à prélever une partie des contributions financières
+reçues de la Confédération dans le but de l’affecter à un compte de fonds de
+financement spécial selon l’article 9 de la LGCAF pour couvrir des investissements à long terme en relation avec les buts de la présente loi, notamment
+les constructions scolaires.
+5
+L’ordonnance fixe les méthodes et les conditions du subventionnement.
+6
+Pour les cas non expressément mentionnés dans la loi, le Conseil d’Etat peut
+fixer des émoluments et taxes. Ces derniers sont publiés dans le Bulletin Officiel.
+Art. 92
+Relations avec l’OFFT
+Le SFOP est l’instance responsable pour les relations avec l’OFFT, notamment en ce qui concerne l’exécution de la loi fédérale, les dépôts de projets et
+les demandes de subventionnement. Il gère, dans les limites des compétences
+attribuées, la participation de la Confédération à la formation professionnelle.
+Art. 93
+Contribution communale
+Les communes peuvent être appelées à contribuer aux dépenses de la formation scolaire dispensée dans les écoles professionnelles du canton. Cette
+contribution est fixée par le Grand Conseil.
+
+Section 3: Juridiction civile – Dispositions pénales
+Art. 94
+Juridiction civile
+La juridiction civile est réservée pour les litiges découlant du contrat
+d’apprentissage. Demeure réservé l’article 24 alinéa 1 lettre a (compétences
+de la commission cantonale).
+
+412.1
+- 23 Art. 95
+Dispositions pénales
+1
+Les sanctions pour infractions aux articles 62 et 63 de la LFPr sont prononcées par la Commission cantonale de formation professionnelle qui instruit et
+juge conformément aux dispositions du code de procédure pénale applicable
+aux causes relevant de la compétence des tribunaux de police.
+2
+Les sanctions pénales prononcées par la commission sont susceptibles de
+réclamation et d'appel conformément aux dispositions de la loi sur la procédure et la juridiction administratives (LPJA) et du code de procédure pénale
+(CPP).
+3
+La compétence disciplinaire des autorités scolaires et des commissions
+d'examen est réservée.
+
+Section 4: Locaux de la formation professionnelle
+Art. 96
+Bâtiments et équipements
 1
 Les bâtiments affectés à la formation professionnelle, leur équipement et leur
-entretien sont à la charge de l'Etat.
+entretien sont à la charge de l'Etat. Les organisations du monde du travail
+peuvent être appelées à contribution.
 2
 Les communes où ces bâtiments sont érigés fournissent le terrain équipé.
 Elles participent en outre aux frais de construction et d'agrandissement dans la
-proportion de 10%.
-Art. 57
+proportion de dix pour cent.
+3
+Dans le cas où une location se substitue à une construction, une participation
+des communes sites des objets loués est exigible et se monte à dix pour cent
+des loyers annuels.
+Art. 97
 Exigences
 Les locaux destinés à l'enseignement professionnel doivent remplir, au point
 de vue de la sécurité, de l'hygiène et de la salubrité, des conditions au moins
 égales à celles exigées par la loi sur l'instruction publique, la loi sur les mesures en faveur des handicapés et la loi fédérale sur le travail dans l'industrie,
-l'artisanat le commerce.
+l'artisanat et le commerce.
 
-Chapitre 3: Subventions
-Art. 58
-Objets
-1
-Afin de promouvoir la formation professionnelle, la réadaptation et le recyclage, le canton peut accorder des subventions notamment pour:
-a) l'orientation scolaire et professionnelle assurée par des tiers;
-b) la fréquentation d'écoles de métiers hors du canton;
-c) les cours de formation pour maîtres d'apprentissage;
-d) les cours d'introduction;
-e) les cours de perfectionnement et de cadres;
-f) les cours de préparation aux examens professionnels ou aux examens professionnels supérieurs;
-g) les cours préparant aux écoles prévues aux articles 58 à 61 LFPr;
-h) les cours destinés à la formation des maîtres professionnels ou d'experts
-aux examens;
-i) les institutions destinées à la protection des apprentis (homes, foyers, etc.).
-2
-Le règlement d'exécution fixe les taux et les conditions du subventionnement.
-
-412.1
-- 15 Art. 59
-Réserve
-La subvention est réduite ou supprimée aux institutions qui ne remplissent pas
-ou ne remplissent plus les exigences légales.
-
-Chapitre 4: Juridiction civile
-Art. 60
-Compétences
-La compétence de statuer sur les litiges de droit civil découlant du contrat
-d'apprentissage est attribuée aux autorités ordinaires, conformément aux dispositions de la loi cantonale sur le travail et du code de procédure civile. Demeurent réservées les dispositions des articles 7, alinéa 1, lettre a), et 19, lettre
-d), de la présente loi.
-
-Chapitre 5: Dispositions pénales
-Art. 61
-Compétences
-1
-Les sanctions pour infractions aux articles 70, 71 et 72 LFPr sont prononcées
-par la Commission cantonale de formation professionnelle qui instruit et juge
-conformément aux dispositions du code de procédure pénale applicable aux
-causes relevant de la compétence des tribunaux de police.
-2
-Dans les cas où la commission estime que l'infraction peut entraîner une
-peine sous la forme d'arrêts, elle transmet le dossier au juge instructeur qui
-procède conformément aux dispositions du code de procédure pénale ou qui
-retourne l'affaire à la commission pour qu'elle prononce une peine sous la
-forme d'amende.
-3
-Les sanctions pénales prononcées par la commission sont susceptibles de
-recours dans les trente jours auprès du Conseil d'Etat dans les formes prévues
-par la loi sur la procédure et la juridiction administratives.
-4
-La compétence disciplinaire des autorités scolaires et des commissions
-d'examen est réservée.
-
-Titre 6: Dispositions transitoires et finales
-Art. 62
-Abrogation du droit en vigueur
-La loi d'exécution du 10 mai 1967 de la loi fédérale du 20 septembre 1963 sur
-la formation professionnelle est abrogée.
-Art. 63
+Chapitre 10: Dispositions transitoires et finales
+Art. 98
+Abrogation
+La loi concernant l’exécution de la loi fédérale sur la formation professionnelle du 14 novembre 1984 est abrogée.
+Art. 99
 Dispositions transitoires
-1
-Jusqu'à l'adoption de nouvelles dispositions par le Conseil d'Etat demeurent
-en vigueur:
-a) le règlement du 24 août 1983 concernant le statut du personnel de l'enseignement professionnel;
-b) le règlement du 15 décembre 1971 des écoles professionnelles du canton
-du Valais.
+Jusqu’à l’adoption de nouvelles dispositions par le Conseil d’Etat, demeurent
+en vigueur les:
+a) règlement d’exécution de la loi concernant l’exécution de la loi fédérale
+sur la formation professionnelle du 20 février 1985;
+b) règlement des écoles professionnelles du canton du Valais du 26 mars
+1986;
 
 412.1
-- 16 2
-
-Les procédures déjà introduites seront terminées conformément à la législation antérieure devant l'instance qui en est saisie. En revanche, le recours sera
-soumis aux dispositions de la présente loi s'il est formé après son entrée en
-vigueur.
-Art. 64
-Application
-Le Conseil d'Etat est chargé d'édicter le règlement d'exécution sur proposition
-du Département qui l'aura préalablement soumis à la Commission cantonale
-de formation professionnelle.
-Art. 65
-Entrée en vigueur
-A teneur de l'article 30, chiffre 3, lettre b), de la Constitution cantonale, la
-présente loi n'est pas soumise à la votation populaire, elle entre en vigueur dès
-sa promulgation.
-Ainsi adopté en seconds débats, en séance du Grand Conseil à Sion, le
-14 novembre 1984.
-Le président du Grand Conseil: R. Gertschen
-Les secrétaires: A. Burrin. P. Amherd
-Intitulé et modifications
-
-Publication
-
-L concernant l’exécution de la loi fédérale sur la
-formation professionnelle du 14 novembre 1984. RO/VS 1985, 2
+- 24 c) règlement sur l’organisation de la maturité professionnelle du 30 juin 1999;
+d) règlement concernant la reconnaissance institutionnelle et la validation
+d’acquis du 20 février 2008.
+Art. 100 Entrée en vigueur
 1
-L sur les subventions du 13 novembre 1995: n.: art.
-1bis
-BO No 3/1996
+La présente loi édictée en application du droit fédéral n’est pas soumise au
+référendum facultatif, à l’exception de l’article 96 alinéas 2 et 3.
 2
-L sur l’emploi et les mesures en faveur des chômeurs
-du 23 novembre 1995: n.: art. 10bis
-BO No 3/1996
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Le Conseil d’Etat fixe l’entrée en vigueur de la loi. 1
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 13
+juin 2008.
+Le président du Grand Conseil: Paul-André Roux
+Le chef du Service parlementaire: Claude Bumann
 
-Entrée en
-vigueur
-8.3.1985
-1.5.1996
-1.5.1996
+1
+
+Entrée en vigueur le 1er septembre 2008
