@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.0.1"
 title: "Gesetz über die kulturellen Institutionen des Staates"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28987/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/28988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6124"
 format: "pdf"
 ---
@@ -65,8 +65,9 @@ geeignete Rechtsstellung verleihen.
 Finanzierung oder an der Führung von durch Dritte gegründeten
 kulturellen Institutionen beschliessen.
 Art. 5
+
 Dienst für die Öffentlichkeit und kulturelle Veranstaltungen
-1 Zusätzlich zu ihren eigentlichen Aufgaben erbringen die Institutionen
+zu ihren eigentlichen Aufgaben erbringen die Institutionen
 weitere Dienstleistungen für die Öffentlichkeit.
 2 Zudem leisten sie, jede gemäss ihrem Hauptauftrag, durch Ausstellungen,
 Besuche,
@@ -76,11 +77,16 @@ Konzerte,
 andere
 Veranstaltungen oder weitere, ihrem Zweck entsprechende, geeignete
 Mittel Beiträge zum kulturellen Leben.
+1 Zusätzlich
+
 II. KAPITEL
 Organisation
 Art. 6
+
 Befugnisse des Staatsrates
+
 1 Der Staatsrat übt die Oberaufsicht über die Institutionen aus und erfüllt
+
 die weiteren Aufgaben, die ihm die Gesetze und die Reglemente
 übertragen.
 2 Er kann die Institutionen mit besonderen Aufgaben, die mit ihrem
@@ -116,10 +122,12 @@ Institutionsorgane
 Die Organe einer Institution sind der Direktor und die Kommission.
 Art. 9
 Direktor
-1 Der Direktor leitet die Institution und fördert ihre Entwicklung;
+Der Direktor leitet die Institution und fördert ihre Entwicklung;
 insbesondere arbeitet er ihr allgemeines Tätigkeitsprogramm aus.
 2 Er untersteht der Gesetzgebung über das Staatspersonal und ist dem Amt
 unterstellt.
+1
+
 Art. 10
 
 Kommission
@@ -243,10 +251,14 @@ einschränken oder verbieten und die Konsultation gewisser Dokumente auf
 eine den Bedürfnissen angepasste Dauer, die aber hundert Jahre nicht
 übersteigen darf, aussetzen.
 Art. 21
+
 Inspektion
+
 1 Das Staatsarchiv überprüft periodisch die Vorarchivierung der dem Staat
+
 oder seinen Anstalten gehörenden Archivdokumente.
 2 Es kann von den Behörden, die mit der Aufsicht über ein Gerichtsorgan,
+
 eine Gemeinde, eine Pfarrei (Kirchgemeinde) oder eine andere juristische
 Person des öffentlichen Rechts beauftragt sind, ersucht werden, deren
 Archive zu überprüfen.
@@ -304,9 +316,11 @@ Archivdokumente auf eine den Bedürfnissen angepasste Dauer, die aber
 hundert Jahre nicht übersteigen darf, aussetzen.
 Art. 24
 Dezentralisation
-1 Die Bibliothek setzt sich aus einer Zentralbibliothek und aus
+Die Bibliothek setzt sich aus einer Zentralbibliothek und aus
 dezentralisierten Bibliotheken an der Universität zusammen.
 2 Die Bibliothek kann dezentralisierte Dienste anbieten.
+1
+
 Art. 25
 
 Beziehungen zur Universität
@@ -347,8 +361,9 @@ erlassen werden.
 3. Konservatorium
 Art. 29
 Zweck
-Das Konservatorium hat den Gesangs- und Instrumentalunterricht auf allen
-Stufen sowie den Tanzunterricht und den Schauspielunterricht zum Zweck.
+Das Konservatorium bietet Gesangs- und Instrumentalunterricht sowie
+Tanz- und Schauspielunterricht auf Amateurstufe und im Rahmen der
+berufsvorbereitenden Ausbildung an.
 Art. 30
 Dezentralisation
 1 Der Unterricht des Konservatoriums erfolgt dezentral in jedem Bezirk.
@@ -376,10 +391,10 @@ Finanzierung
 1 Die Kosten des Konservatoriums werden je zur Hälfte vom Staat und von
 den Gemeinden getragen. Die Kosten für Schüler, welche ausserhalb des
 Kantons wohnen, trägt jedoch der Staat allein.
-2 Der Anteil jeder Gemeinde berechnet sich nach der Anzahl und der Dauer
-der Unterrichtseinheiten, die von den in der Gemeinde wohnhaften jungen
-Schülern der nichtberuflichen Ausbildungsstufen belegt werden. Der
-Staatsrat bestimmt den Begriff der jungen Schüler.
+2 Der Anteil jeder Gemeinde berechnet sich nach der Anzahl und der
+Dauer der Unterrichtseinheiten, die von den in der Gemeinde wohnhaften
+jungen Schülern belegt werden. Der Staatsrat bestimmt den Begriff der
+jungen Schüler.
 3 Die Betriebskosten der zur Verfügung gestellten Räumlichkeiten sind in
 den Kosten des Konservatoriums inbegriffen, wenn diese Räumlichkeiten
 besonders für den durch das Konservatorium erteilten Unterricht erstellt
