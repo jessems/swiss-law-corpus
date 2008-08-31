@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080801-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° agosto 2008)
+del 4 aprile 2007 (Stato 1° settembre 2008)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -747,14 +747,14 @@ e il pollame domestico)
 
 —.10
 
-Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD
-dei 6 giu. 2007 (RU 2007 2883), 29 giu. 2007 (RU 2007 3413), 30 giu. 2007 (RU 2007
-3415), 24 lug. 2007 (RU 2007 3721), del 31 ago. 2007 (RU 2007 4311), del DFF del
-27 set. 2007 (RU 2007 4643), della DGD del 28 set. 2007 (RU 2007 4645), del
-31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD del
-27 feb. 2008 (RU 2008 687), del 29 mag. 2008 (RU 2008 2625), del DFF del 30 giu. 2008
-(RU 2008 3157), della DGD del 30 giu. 2008 (RU 2008 3219) e del 28 lug. 2008, in
-vigore dal 1° ago. 2008 (RU 2008 3677).
+Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD dei 6
+giu. 2007 (RU 2007 2883), 29 giu. 2007 (RU 2007 3413), 30 giu. 2007 (RU 2007 3415),
+24 lug. 2007 (RU 2007 3721), del 31 ago. 2007 (RU 2007 4311), del DFF del 27 set.
+2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007 4645), 31 ott. 2007 (RU
+2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD dei 27 feb. 2008 (RU
+2008 687), 29 mag. 2008 (RU 2008 2625), del DFF del 30 giu. 2008 (RU 2008 3157),
+della DGD dei 30 giu. 2008 (RU 2008 3219), 28 lug. 2008 (RU 2008 3677) e 29 ago.
+2008, in vigore dal 1° set. 2008 (RU 2008 4147).
 RS 632.10, all.
 
 631.012
@@ -1249,9 +1249,9 @@ favore
 Fr. / 100 kg
 peso lordo
 
-4.––
+5.––
 
-3.50
+5.––
 
 20.—
 20.—
@@ -1478,7 +1478,7 @@ umana, senza residui
 per il foraggiamento
 
 10.—
-8.40
+9.60
 
 10.—
 10.—
@@ -2549,11 +2549,11 @@ dei loro esteri e di acido
 gluconico
 per la raffinazione
 
-20.13
+15.36
 
 per usi tecnici
 
-6.08
+5.28
 
 utilizzato come sostanza
 nutritiva per i batteri
@@ -2563,7 +2563,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.87
+––.75
 
 per l’ulteriore
 lavorazione industriale
@@ -2574,7 +2574,7 @@ lavorazione industriale
 
 3.—
 
-30.99
+24.78
 
 6.—
 
