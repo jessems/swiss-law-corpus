@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über die Kontrolle des Bachelor- und Masterstudiums (Studienkontrollverordnung ETHL)"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20070401-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung der ETH Lausanne
 über die Kontrolle des Bachelor- und Masterstudiums
 (Studienkontrollverordnung ETHL)
-vom 14. Juni 2004 (Stand am 1. April 2007)
+vom 14. Juni 2004 (Stand am 1. September 2008)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -34,9 +34,10 @@ Geltungsbereich
 1 Die Verordnung gilt für das Studium, das zu einem Bachelor oder Master der
 
 ETHL führt.
-2 Hat die Direktion der ETHL keine abweichenden Vorschriften erlassen, so gelten
+2 Hat
 
-die Artikel 8, 10, 14, 15, und 18–20 ebenfalls für:
+die Schulleitung der ETHL keine abweichenden Vorschriften erlassen, so
+gelten die Artikel 8, 10–12, 14, 15, und 18–20 ebenfalls für:2
 a.
 
 die Prüfungen des Kurses für besondere Mathematik (CMS);
@@ -45,15 +46,9 @@ b.
 
 die Aufnahmeprüfungen;
 
-c.
-
-die Zulassungsprüfungen zum Doktorat und die Doktorprüfungen;
-
-d.
-
-die Prüfungen im Rahmen des Vorstudiums zum Doktorat und des Doktoratsstudiums;
-
-e.2 die Prüfungen im Rahmen der Weiterbildung und der Fortbildung, mit Ausnahme von Artikel 8;
+c.3 die Doktorprüfungen;
+d.4 die Prüfungen im Rahmen der Doktoratsprogramme;
+e.5 die Prüfungen im Rahmen der Weiterbildung und der Fortbildung;
 f.
 
 die Prüfungen im Rahmen der in Artikel 6 Absatz 1 Buchstabe i vorgesehenen Studiengänge.
@@ -62,8 +57,17 @@ AS 2004 4323
 1
 SR 414.110.37
 2
-Fassung gemäss Art. 19 Ziff. 2 der Weiterbildungsverordnung ETHL vom 27. Juni 2005,
-in Kraft seit 1. Sept. 2005 (SR 414.134.2).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+3
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+4
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+5
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
 
 1
 
@@ -72,55 +76,63 @@ in Kraft seit 1. Sept. 2005 (SR 414.134.2).
 Hochschule
 
 2. Abschnitt: Begriffe
-Art. 3
+Art. 36
 
-Studienkontrolle
+Lernkontrolle
 
-1 Die Studienkontrolle kann punktuell, fortlaufend oder sowohl punktuell als auch
+1 Die Lernkontrolle in einem Fach besteht aus einer oder mehreren Leistungskon-
 
-fortlaufend erfolgen.
-2 Unter punktueller Kontrolle versteht man eine punktuelle Befragung zu einem
+trollen, die in Form von punktuellen Befragungen, schriftlichen Arbeiten, Projekten,
+Übungen und Laborarbeiten durchgeführt werden können. Sie wird benotet.
+2 Die Noten der obligatorischen Leistungskontrollen fliessen in die Berechnung der
 
-Fach.
-3 Unter fortlaufender Kontrolle versteht man die Leistungsüberprüfung in Übungen,
+Note des betreffenden Fachs ein.
+3 Die Leistungskontrollen sind fakultativ, wenn sie – addiert – lediglich zur Erhö-
 
-im Labor und in Projekten.
-4 Die punktuelle oder fortlaufende Kontrolle ist obligatorisch, wenn die erzielte Note
-
-bei der Berechnung der Note, die das Bestehen des betreffenden Faches bestätigt,
-berücksichtigt wird.
-5 Ist die fortlaufende Kontrolle fakultativ, so kann sie ausschliesslich zur Erhöhung
-der Note im betreffenden Fach um maximal einen Punkt beitragen. Die Lehrkräfte
-sind nicht verpflichtet, diese Art von Kontrolle durchzuführen.
-6 Bei Studierenden, die sich nicht der fakultativen fortlaufenden Kontrolle unterzie-
-
-hen, wird nur die Note aus der punktuellen Kontrolle berücksichtigt.
+hung der Note im betreffenden Fach um maximal einen Punkt beitragen. Die
+Dozenten oder Dozentinnen sind nicht verpflichtet, Leistungskontrollen dieser Art
+durchzuführen.
 Art. 4
 
 Fächer
 
 1 Ein Fach ist ein Lehrstoff oder eine Reihe von Lehrstoffen, die Gegenstand einer
 
-Kontrolle sind, die benotet wird.
+Lernkontrolle sind.7
 2 Ein Semesterfach ist ein Fach, das ausschliesslich während des Semesters oder
 
 Studienjahrs benotet wird.
-3 Ein Prüfungsfach ist ein Fach, das ausschliesslich während einer Prüfungssession
+3 Ein Sessionsfach ist ein Fach, das ausschliesslich während einer Prüfungssession
 
-benotet wird.
-4 Ein Fach, dessen Note sich gleichzeitig aus einer Kontrolle im Verlauf des Semes-
+benotet wird.8
+4 Ein Fach, dessen Note sich gleichzeitig aus einer Lernkontrolle im Verlauf des
 
-ters oder Studienjahres und aus einer Kontrolle im Rahmen einer Prüfungssession
-ergibt, ist einem Prüfungsfach gleichgestellt.
-Art. 5
+Semesters oder Studienjahres und aus einer Lernkontrolle im Rahmen einer Prüfungssession ergibt, ist einem Sessionsfach gleichgestellt.9
+Art. 510
 
 Prüfungen
 
-Eine Prüfung besteht aus einer Reihe von Fachprüfungen in den Fächern, die einer
-punktuellen oder fortlaufenden oder einer sowohl punktuellen als auch fortlaufenden
-Kontrolle unterliegen.
+Eine Prüfung besteht aus der Gesamtheit der Lernkontrollen in den Fächern eines
+Studiengangs oder aus einer Leistungskontrolle, die im Rahmen einer Prüfungssession abgelegt wird.
+
+6
+7
+8
+9
+10
 
 2
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
 
 Studienkontrollverordnung ETHL
 
@@ -128,24 +140,15 @@ Studienkontrollverordnung ETHL
 
 3. Abschnitt:
 Gemeinsame Bestimmungen für das Bachelor- und Masterstudium
-Art. 63
+Art. 611
 
 Studienpläne und Vollzugsreglemente über die Studienkontrolle
 
 Die von der Schulleitung der ETHL erlassenen Studienpläne und Vollzugsreglemente definieren für jede Sektion:
-a.
-
-die Semesterfächer und die Prüfungsfächer;
-
-b.
-
-die Session, in der die Prüfungen in den Prüfungsfächern abgelegt werden
+a.12 die Semesterfächer und die Sessionsfächer;
+b.13 die Session, in der die Prüfungen in den Sessionsfächern abgelegt werden
 können;
-
-c.
-
-die Art der Kontrolle der Prüfungsfächer (schriftlich, mündlich oder Projektpräsentation);
-
+c.14 die Art der Lernkontrolle in jedem Fach (schriftlich, mündlich oder Projektpräsentation);
 d.
 
 die Zusammensetzung der Studienblöcke und der Fächergruppen;
@@ -156,12 +159,10 @@ die jedem Fach zugewiesenen Koeffizienten oder Kreditpunkte;
 
 f.
 
-die Anzahl der erforderlichen Kreditpunkte für jeden Block und jede Gruppe;
+die Anzahl der erforderlichen Kreditpunkte für jeden Block und jede
+Gruppe;
 
-g.
-
-die allgemeinen Vorbedingungen;
-
+g.15 die für die Voraussetzungsfächer geltenden Anforderungen;
 h.
 
 die besonderen Voraussetzungen für das Bestehen der Prüfungen;
@@ -188,32 +189,27 @@ b.
 
 den Inhalt jedes Lehrganges;
 
-c.
+c.16 die Buchstaben a–c und e von Artikel 6;
 
-die Art der Kontrolle der Prüfungsfächer (schriftlich, mündlich oder Projektpräsentation);
+11
+12
+13
+14
+15
+16
 
-d.
-
-die Vorbedingungen;
-
-e.
-
-die Unterrichts- und die Prüfungssprache in dem Fach.
-
-Art. 8
-
-Leistungsbewertung
-
-1 Die Leistungen werden mit Noten von 1 bis 6 bewertet, wobei 6 die beste Note ist.
-
-Noten unter 4 stehen für ungenügende Leistungen. Es sind nur ganze und halbe
-Noten zulässig. Erscheint der oder die Studierende nicht zu einer Leistungskontrolle,
-für die er oder sie sich eingeschrieben hat, oder beantwortet er oder sie keine einzige
-
-3
-
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
 in Kraft seit 23. Okt. 2006 (AS 2006 4125).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
 
 3
 
@@ -221,10 +217,30 @@ in Kraft seit 23. Okt. 2006 (AS 2006 4125).
 
 Hochschule
 
-Frage, so ist die Leistungskontrolle nicht bestanden und wird mit dem Vermerk NB
-(nicht bestanden) bewertet.
-2 Die mit NB bewertete Leistungskontrolle gilt als unternommener Versuch.
+d.17 die für die Voraussetzungsfächer geltenden Anforderungen;
+e.18 die Unterrichtssprache und die Sprache der Lernkontrolle in dem Fach.
+Art. 819
 
+Leistungsbewertung
+
+1 Die Leistungen werden mit Noten von 1 bis 6 bewertet, wobei 6 die beste Note ist.
+
+Noten unter 4 stehen für ungenügende Leistungen. Erscheint der oder die Studierende nicht zu einer Leistungskontrolle, für die er oder sie sich eingeschrieben hat,
+oder beantwortet er oder sie keine einzige Frage, so wird die Leitungskontrolle mit
+einer 0 benotet.
+2 Als Schlussnote in einem Fach sind nur ganze und halbe Noten zulässig. Beträgt
+
+die Schlussnote in einem Fach weniger als 1, so gilt das Fach als nicht bestanden
+und wird mit dem Vermerk NB (nicht bestanden) bewertet. Ein nicht bestandenes
+Fach gilt als unternommener Versuch.
+3 Die arithmetischen Mittel (Art. 22, 26 und 35) werden auf zwei Stellen nach dem
+
+Komma genau angegeben.
+4 Bei Nichteinhaltung der Abgabefrist wird eine schriftliche Arbeit oder ein Projekt
+
+mit der Note 0 bewertet, sofern der Vorsteher oder die Vorsteherin der Sektion die
+Abgabe nicht auf begründetes, vor Ablauf der Frist eingereichtes Ersuchen hin
+verlängert hat.
 Art. 9
 
 Prüfungssitzungen, Anmeldung, anwendbares Recht
@@ -232,7 +248,7 @@ Prüfungssitzungen, Anmeldung, anwendbares Recht
 1 Die ETHL setzt zwei Prüfungssessionen pro Studienjahr an: im Winter und im
 
 Sommer. Diese Sessionen finden im Anschluss an die Vorlesungsperiode des
-Semesters statt.4
+Semesters statt.20
 2 Der akademische Dienst organisiert die Prüfungen. Er legt die Sessionsdaten, die
 
 Anmeldemodalitäten und den Zeitplan fest und teilt sie den Interessierten mit.
@@ -244,13 +260,34 @@ sie von den Studierenden nicht mehr geändert werden.
 5 Gültig sind nur die Ergebnisse von Prüfungen, zu denen sich die Studierenden
 
 definitiv angemeldet haben.
+
+17
+18
+19
+20
+
+4
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
+in Kraft seit 23. Okt. 2006 (AS 2006 4125).
+
+Studienkontrollverordnung ETHL
+
+414.132.2
+
 6 Im Falle einer Änderung des Studienplanes und des Vollzugsreglements müssen
 
 Studierende, die ein Studienjahr wiederholen, sich an die geltenden Bestimmungen
 halten, sofern der Vizepräsident oder die Vizepräsidentin für akademische Angelegenheiten keine besonderen Bedingungen für die Wiederholung des verfügt.
 Art. 10
 
-Unterbrechung der Prüfungen und Fernbleiben
+Unterbrechung und Fernbleiben21
 
 1 Nach Beginn der Prüfungssession können die Studierenden die Prüfungen nur noch
 
@@ -258,46 +295,52 @@ aus wichtigen und hinreichend belegten Gründen unterbrechen, namentlich im Fall
 von Krankheit oder Unfall, die durch ärztliches Zeugnis nachzuweisen sind, oder
 von Militärdienst. In diesem Fall haben die Studierenden unverzüglich den akademischen Dienst zu benachrichtigen und diesem spätestens drei Tage nach dem Auftreten des Grundes, der zum Prüfungsabbruch führte, die notwendigen Belege zu
 unterbreiten.
-2 Der
+2 Bei Leistungskontrollen im Rahmen einer Prüfungssession entscheidet der Vize-
 
-Vizepräsident oder die Vizepräsidentin für akademische Angelegenheiten
-entscheidet über die Zulässigkeit der angeführten Gründe.
-
+präsident oder die Vizepräsidentin für akademische Angelegenheiten, bei Leistungskontrollen im Laufe des Semesters der Vorsteher oder die Vorsteherin der Sektion
+auf Antrag des Dozenten oder der Dozentin, über die Zulässigkeit der angeführten
+Gründe.22
 3 Die Berufung auf persönliche Gründe oder die Einreichung eines Arztzeugnisses
 
 nach der Leistungskontrolle rechtfertigt die Annullierung einer Note nicht.
+Art. 1123
 
-4
+Sprache der Leistungskontrollen
 
-4
+1 Die Leistungskontrollen werden in der Unterrichtssprache des Fachs abgehalten.
+2 Auf englische Leistungskontrollen dürfen die Studierenden auf Französisch ant-
 
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-in Kraft seit 23. Okt. 2006 (AS 2006 4125).
-
-Studienkontrollverordnung ETHL
-
-Art. 11
-
-414.132.2
-
-Prüfungssprache
-
-1 Die Prüfungen werden in der Unterrichtssprache des Fachs abgehalten.
-2 Auf englische Fragen dürfen die Studierenden auf Französisch antworten. Die
-
-ETHL kann den Studierenden erlauben, auf französische Fragen auf Englisch zu
-antworten. In beiden Fällen ist bei der Anmeldung zur Prüfung ein schriftliches
-Gesuch an den Dozenten oder die Dozentin zu richten.
-Art. 12
+worten. Die ETHL kann den Studierenden erlauben, auf französische Leistungskontrollen auf Englisch zu antworten. In beiden Fällen ist bei der Anmeldung zur Lernkontrolle ein schriftliches Gesuch an den Dozenten oder die Dozentin zu richten.
+Art. 1224
 
 Behinderte Studierende
 
 Der Vizepräsident oder die Vizepräsidentin für akademische Angelegenheiten
 entscheidet auf Gesuch behinderter Studierender hin über Abweichungen von Form
-oder Ablauf einer Prüfung oder eines Projekts, um der Behinderung Rechnung zu
-tragen, sowie über die Verwendung von Hilfsmitteln oder über eine persönliche
-Assistenz. Dabei muss der Zweck der Prüfung oder des Projekts sichergestellt bleiben.
+oder Ablauf einer Leistungskontrolle, um der Behinderung Rechnung zu tragen,
+sowie über die Verwendung von Hilfsmitteln oder über eine persönliche Assistenz.
+Dabei muss der Zweck der Leistungskontrolle sichergestellt bleiben.
+
+21
+22
+23
+24
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+
+5
+
+414.132.2
 Art. 13
+
+Hochschule
 
 Dozenten und Dozentinnen
 
@@ -314,86 +357,91 @@ Sie geben den Sektionen die nötigen Informationen über ihre Lehrinhalte,
 damit diese im Verzeichnis der Lehrveranstaltungen veröffentlicht werden
 können.
 
-b.
+b.25 Sie informieren die Studierenden gegebenenfalls über den Inhalt des Stoffes
+und den Ablauf der Leistungskontrollen.
+c.26 Sie führen die Leistungskontrollen durch.
+d.27 Sie machen sich von jeder mündlichen Leistungskontrolle Notizen; diese
+können von der Prüfungskonferenz und gegebenenfalls von den Rekursbehörden eingefordert werden.
+e.28 Sie erteilen die Fächernoten; diese übermitteln sie ausschliesslich an den
+akademischen Dienst.
+f.29 Sie bewahren ihre Notizen aus mündlichen Leistungskontrollen sowie die
+schriftlichen Leistungskontrollen während sechs Monaten auf; bei Rekurs
+wird diese Frist bis zum Verfahrensende verlängert.
+Art. 1430
 
-Sie informieren die Studierenden gegebenenfalls über den Inhalt des Stoffes
-und den Ablauf der Befragungen.
+Beobachter und Beobachterinnen
 
-c.
+1 Der Vorsteher oder die Vorsteherin der Sektion bestimmt einen Beobachter oder
 
-Sie führen die Befragungen durch.
+eine Beobachterin der ETHL für die mündlichen Leistungskontrollen im Rahmen
+einer Prüfungssession.
+2 Der Beobachter oder die Beobachterin achtet auf den ordnungsgemässen Ablauf
 
-d.
-
-Sie machen sich von jeder mündlichen Befragung Notizen. Diese Notizen
-können von der Notenkonferenz und gegebenenfalls von den Rekursbehörden eingefordert werden.
-
-e.
-
-Sie erteilen Noten, die sie ausschliesslich an den akademischen Dienst
-übermitteln.
-
-f.
-
-Sie bewahren ihre Notizen aus mündlichen Befragungen sowie die schriftlichen Arbeiten während sechs Monaten auf; bei Rekurs wird diese Frist bis
-zum Verfahrensende verlängert.
-
-Art. 14
-
-Experten und Expertinnen
-
-1 Für die mündliche Befragung in den Prüfungsfächern bestimmt der Vorsteher oder
-
-die Vorsteherin der Sektion einen Experten oder eine Expertin der ETHL.
-
-5
-
-414.132.2
-
-Hochschule
-
-2 Der Experte oder die Expertin achtet auf den ordnungsgemässen Ablauf der Befra-
-
-gung und amtet als Beobachter und Schlichter; er oder sie kann auf Verlangen des
-Dozenten oder der Dozentin an der Notengebung mitwirken.
+der Leistungskontrolle und waltet als Aufsichts- und Schlichtungsperson.
 3 Artikel 13 Absatz 2 Buchstaben d und f gilt sinngemäss.
 
+25
+26
+27
+28
+29
+30
+
+6
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+
+Studienkontrollverordnung ETHL
+
 Art. 15
+
+414.132.2
 
 Einsichtnahme in die Prüfungsarbeiten
 
 1 Die Studierenden können nach der Zustellung der Ergebnisse innerhalb von sechs
 
 Monaten ab dem Zeitpunkt der Prüfung ihre Prüfungsarbeiten beim Dozenten einsehen.
-2 Die Einsichtnahme in die Prüfungsarbeiten richtet sich nach Artikel 26 des Bundesgesetzes vom 20. Dezember 19685 über das Verwaltungsverfahren.
+2 Die Einsichtnahme in die Prüfungsarbeiten richtet sich nach Artikel 26 des Bundesgesetzes vom 20. Dezember 196831 über das Verwaltungsverfahren.
 
-Art. 16
+Art. 1632
 
-Prüfungskommissionen
+Bewertungskommissionen
 
-1 Für die Semesterfächer können Prüfungskommissionen bestellt werden. In diesem
+1 Für
 
-Fall erfolgt die Bewertung im Rahmen einer mündlichen Präsentation durch die
+die Semesterfächer können Bewertungskommissionen bestellt werden. In
+diesem Fall erfolgt die Bewertung aufgrund einer mündlichen Präsentation durch die
 Studierenden.
-2 Den Prüfungskommissionen können neben dem Dozenten oder der Dozentin und
 
-dem Experten oder der Expertin auch die Assistenten, Assistentinnen und Lehrbeauftragten, die am Unterricht beteiligt waren, sowie weitere Professoren und
-Professorinnen angehören.
-Art. 17
+2 Den Bewertungskommissionen können neben dem Dozenten oder der Dozentin
 
-Notenkonferenz
+und den Experten oder den Expertinnen auch die Assistierenden und die Lehrbeauftragten, die am Unterricht beteiligt waren, sowie weitere Professoren und Professorinnen angehören.
+Art. 1733
 
-1 Nach
+Prüfungskonferenz
 
-jeder Prüfungssession findet eine Notenkonferenz statt. Sie setzt sich
+1 Nach jeder Prüfungssession findet eine Prüfungskonferenz statt. Sie setzt sich
+
 zusammen aus dem Dekan oder der Dekanin des Bachelor- und Masterstudiums
 (Vorsitz), dem Vorsteher oder der Vorsteherin der Sektion und dem Leiter oder der
 Leiterin des akademischen Dienstes. Der Vizepräsident oder die Vizepräsidentin für
 akademische Angelegenheiten wird zur Konferenz eingeladen. Die Mitglieder der
-Notenkonferenz können sich vertreten lassen.
+Prüfungskonferenz können sich vertreten lassen.
+2 Bei Sonderfällen wendet die Prüfungskonferenz die Bestimmungen dieser Verord-
 
-2 Die Notenkonferenz entscheidet Grenzfälle.
-
+nung und der Studienreglemente in Form von Beschlüssen an.
 Art. 18
 
 Betrug
@@ -405,21 +453,26 @@ eine unverdiente Bewertung zu erlangen.
 
 oder die Vizepräsidentin für akademische Angelegenheiten entscheiden, dass das
 betreffende Fach als nicht bestanden gilt und mit NB benotet wird. Überdies ist die
-Disziplinarordnung ETHL vom 17. September 19866 anwendbar.
+Disziplinarordnung ETHL vom 17. September 198634 anwendbar.
 
-5
-6
-
-6
+31
+32
+33
+34
 
 SR 172.021
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
 SR 414.138.2
 
-Studienkontrollverordnung ETHL
-
-Art. 19
+7
 
 414.132.2
+Art. 19
+
+Hochschule
 
 Mitteilung der Prüfungsergebnisse und allgemeine Mitteilungen
 
@@ -431,19 +484,19 @@ oder der Masterarbeit mit.
 
 schen Kredittransfer- und Akkumulationssystem von Studienleistungen (European
 Credit Transfer and Accumulation System, ECTS).
-3 Schriftliche Mitteilungen der Schule und Entscheide, die sich an eine Gruppe von
+3 Schriftliche Mitteilungen der Schule und Entscheide, die sich an die Studierenden
+richten, werden per Post oder auf dem Wege der elektronischen Datenübermittlung
+zugestellt.35
 
-Studierenden richten, werden jeder betroffenen Person per Post oder auf dem Wege
-der elektronischen Datenübermittlung zugestellt.
 Art. 20
 
 Antrag für eine erneute Beurteilung und Verwaltungsbeschwerde
 
 1 Bei Verfügungen des Vizepräsidenten oder die Vizepräsidentin für akademische
 
-Angelegenheiten, die gestützt auf diese Verordnung oder auf die Ausbildungsverordnung ETHL vom 14. Juni 20047 ergehen, kann innerhalb von zehn Tagen seit
+Angelegenheiten, die gestützt auf diese Verordnung oder auf die Ausbildungsverordnung ETHL vom 14. Juni 200436 ergehen, kann innerhalb von zehn Tagen seit
 ihrer Zustellung eine Neubeurteilung verlangt werden. Auf das Begehren um Neubeurteilung ist Artikel 63 Absätze 1, 3 und 4 des Bundesgesetzes vom 20. Dezember
-19688 über das Verwaltungsverfahren sinngemäss anwendbar.
+196837 über das Verwaltungsverfahren sinngemäss anwendbar.
 2 Gegen die Verfügung kann auch innerhalb von 30 Tagen seit ihrer Eröffnung bei
 
 der ETH-Beschwerdekommission Verwaltungsbeschwerde geführt werden.
@@ -452,45 +505,46 @@ der ETH-Beschwerdekommission Verwaltungsbeschwerde geführt werden.
 2. Kapitel: Prüfungen der Grundstufe
 Art. 21
 
-Prüfung9
+Prüfung38
 
-1 ...10
+1 …39
 2 Wurden am Ende des Grundstufenjahres nicht alle Prüfungsfächer absolviert, so
 
-gilt die Prüfung unter Vorbehalt von Absatz 3 als nicht bestanden.11
+gilt die Prüfung unter Vorbehalt von Absatz 3 als nicht bestanden.40
 3 Müssen Studierende aus wichtigen Gründen im Sinne von Artikel 10 die Prüfungs-
 
 session unterbrechen, so kann ihnen der Vizepräsident oder die Vizepräsidentin für
-akademische Angelegenheiten erlauben, die Prüfung in der entsprechenden ordentlichen Session des Folgejahres fortzusetzen.12
-7
-8
-9
-10
-11
-12
 
+35
+36
+37
+38
+39
+40
+
+8
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
 SR 414.132.3
 SR 172.021
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
 in Kraft seit 23. Okt. 2006 (AS 2006 4125).
-Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
+Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
 mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
 in Kraft seit 23. Okt. 2006 (AS 2006 4125).
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-in Kraft seit 1. April 2007 (AS 2006 4125).
 
-7
+Studienkontrollverordnung ETHL
 
 414.132.2
 
-Hochschule
-
+akademische Angelegenheiten erlauben, die Prüfung in der entsprechenden ordentlichen Session des Folgejahres fortzusetzen.41
 4 Erachtet der Vizepräsident oder die Vizepräsidentin für akademische Angelegen-
 
 heiten die Unterbrechung als gerechtfertigt, so bleiben die Noten der geprüften
 Fächer gültig.
-5 ...13
+5 …42
 
 Art. 22
 
@@ -515,42 +569,50 @@ Prüfungswiederholung
 1 Studierende, welche die Grundstufenprüfung nicht bestanden haben, können diese
 
 einmal, in den entsprechenden ordentlichen Prüfungssessionen des folgenden Jahres,
-wiederholen.14
+wiederholen.43
 2 Das Nichtbestehen einer Grundstufenprüfung auf dem gleichen Studiengebiet an
 
 einer ETH oder einer anderen Schweizerischen oder ausländischen Hochschule ist
 einem Nichtbestehen der Grundstufenprüfung an der ETHL gleichgestellt.
-3 Im Falle einer Wiederholung bleibt eine genügende Durchschnittsnote in einem
+3 Im Falle einer Wiederholung bleibt eine Durchschnittsnote von mindestens 4 in
 
-Prüfungsblock oder in einem Semesterfächerblock erhalten.
-4 ...15
+einem Fächerblock erhalten.44
+4 …45
 5 Ein nicht bestandener Block muss gesamthaft wiederholt werden.
+
+41
+42
+43
+44
+45
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
+in Kraft seit 1. April 2007 (AS 2006 4125).
+Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
+mit Wirkung seit 1. April 2007 (AS 2006 4125).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
+in Kraft seit 23. Okt. 2006 (AS 2006 4125).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
+mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
+
+9
+
+414.132.2
+
+Hochschule
 
 3. Kapitel: Prüfungen der Bachelor- und der Masterstufe
 Art. 25
 
 Kreditpunkte
 
-1 Die Kreditpunkte für ein Fach werden erteilt, falls die im betreffenden Fach erziel-
+1 Die
 
-te Note mindestens 4 beträgt, oder der Notendurchschnitt in dem Block, zu dem das
-Fach zählt, mindestens 4 beträgt.
-13
-14
-15
-
-8
-
-Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-mit Wirkung seit 1. April 2007 (AS 2006 4125).
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-in Kraft seit 23. Okt. 2006 (AS 2006 4125).
-Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
-
-Studienkontrollverordnung ETHL
-
-414.132.2
+Kreditpunkte für ein Fach werden erteilt, falls die im betreffenden Fach
+erzielte Note mindestens 4 beträgt, oder der Notendurchschnitt in dem Block, zu
+dem das Fach zählt, mindestens 4 beträgt.
 
 2 Sind die Bedingungen für das Bestehen nicht erfüllt, können die Fächer mit einer
 
@@ -559,27 +621,60 @@ Art. 26
 
 Blöcke und Gruppen von Fächern
 
-1 Ein Block umfasst mehrere Fächer. Für jeden Block wird die Gesamtheit der
+1 Ein Block umfasst mehrere Fächer.46
+1bis Ein Block gilt als bestanden, wenn:
 
-Kreditpunkte vergeben, wenn der Durchschnitt der nach ihrem Anteil an der Kreditzahl gewichteten Noten aller zugehörigen Prüfungen mindestens 4 beträgt.
+a.
+
+die Summe der Kreditpunkte pro Fach die erforderliche Anzahl erreicht;
+oder
+
+b.
+
+die Summe der Kreditpunkte der präsentierten Fächer die erforderliche Anzahl
+erreicht und der Durchschnitt der nach ihrem Anteil an der Kreditzahl
+gewichteten Noten des Blocks mindestens 4 beträgt; in diesem Fall wird die
+Gesamtzahl der Kreditpunkte der präsentierten Prüfungsfächer vergeben.47
+
 2 Ein Fach kann nur einem einzigen Block angehören.
-3 Der Durchschnitt von 4 muss in jedem Block erreicht werden. Eine Kompensation
+3 Eine Kompensation zwischen den Notendurchschnitten der einzelnen Blöcke ist
 
-zwischen den Notendurchschnitten der einzelnen Blöcke ist nicht zulässig.
-4 Eine Gruppe umfasst mehrere Fächer. In einer Gruppe muss in jedem darin enthal-
+nicht zulässig.48
+4 Eine Gruppe umfasst mehrere Fächer. In einer Gruppe muss in jedem darin ent-
 
-tenen Fach die erforderliche Anzahl Kreditpunkte erreicht werden. Eine Kompensation zwischen den Noten der einzelnen Fächer ist nicht zulässig.
+haltenen Fach die erforderliche Anzahl Kreditpunkte erreicht werden. Eine Kompensation zwischen den Noten der einzelnen Fächer ist nicht zulässig.
 5 Studierende, die die Bedingungen für die Erteilung der Kreditpunkte für den Block
 
 oder die Gruppe nicht erfüllen, können die Fächer mit einer Note unter 4 nach Artikel 30 wiederholen.
-Art. 27
+Art. 2749
 
 Voraussetzungsfächer
 
-Voraussetzungsfächer sind Fächer, für die Kreditpunkte benötigt werden, bevor
-weitere Lehrveranstaltungen belegt werden können. Die Voraussetzungsfächer
-werden in den Vollzugsreglementen über die Studienkontrolle und in den Verzeichnissen der Lehrveranstaltungen bestimmt.
-Art. 2816
+Voraussetzungsfächer sind Fächer, in denen die Kreditpunkte erworben sein müssen,
+bevor weitere Lehrveranstaltungen belegt werden können. Die Voraussetzungsfächer werden in den Vollzugsreglementen über die Studienkontrolle oder in den
+Verzeichnissen der Lehrveranstaltungen bestimmt.
+
+46
+47
+48
+49
+
+10
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+
+Studienkontrollverordnung ETHL
+
+414.132.2
+
+Art. 2850
 Art. 29
 
 Voraussetzungen für das Bestehen von Prüfungen
@@ -591,67 +686,101 @@ dem Vollzugsreglement der betreffenden Sektion erworben werden.
 
 Verordnung und dem Vollzugsreglement der betreffenden Abteilung erworben
 werden.
-3 Auf der Bachelorstufe müssen die Studierenden innerhalb von zwei Jahren mindes-
+3 Auf der Bachelorstufe müssen die Studierenden innerhalb von zwei Jahren min-
 
-tens 60 Kreditpunkte erzielen.
+destens 60 Kreditpunkte erzielen.
 4 Studierende, welche die notwendigen Kreditpunkte nicht innerhalb der in Absatz 3
 
 beziehungsweise innerhalb der in den Artikel 6 Absatz 2, 7 Absatz 3, 8 Absatz 3, 9
-Absatz 2 und 10 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 200417
+Absatz 2 und 10 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 200451
 festgesetzten Fristen erzielen, haben die Bachelor beziehungsweise Masterstufe
 definitiv nicht bestanden.
-16
-17
-
-Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
-SR 414.132.3
-
-9
-
-414.132.2
 Art. 30
-
-Hochschule
 
 Wiederholung
 
-1 Ein Fach kann nur einmal, während der entsprechenden ordentlichen Session des
+1 Ein Fach kann nur einmal wiederholt werden; die Wiederholung muss im darauf
 
-Folgejahres, wiederholt werden.18 Gestützt auf Artikel 31 kann zudem eine Wiederholungssession gewährt werden.
+folgenden Jahr, während der entsprechenden ordentlichen Session erfolgen.52
 2 Bei Studierenden, die bereits ein ähnliches Fach in einer anderen Hochschule in
 
 der Schweiz oder im Ausland nicht bestanden haben, kann der Vizepräsident oder
-die Vizepräsidentin für akademische Angelegenheiten die Prüfung in diesem Fach
-auf einen einzigen Versuch beschränken.
+die Vizepräsidentin für akademische Angelegenheiten nur einen einzigen Prüfungsversuch bewilligen.53
 3 Studierende, die die Prüfung in einem Wahlfach zweimal nicht bestehen, können
 
 die Prüfung in einem neuen Wahlfach ablegen.
-Art. 31
+Art. 3154
 
-Nachholungssession
+Ende der Studienstufe
 
-1 Studierende, welche die Prüfungen in höchstens zwei Fächern nicht bestanden
+1 Eine
 
-haben, können an einer vom Vorsteher oder der Vorsteherin der betreffenden Sektion organisierten Nachholungssession teilnehmen, falls sie:19
+bedingte Zulassung zur Masterstufe ist möglich, falls folgende Kriterien
+kumulativ erfüllt sind:
+
+50
+51
+52
+53
+54
+
 a.
 
-am Ende der Bachelorstufe nicht 120 Kreditpunkte erzielt haben;
+Die betreffende Person ist Bachelorstudierende oder Bachelorstudierender
+der ETHL.
 
 b.
 
-am Ende der Masterstufe nicht 60 beziehungsweise 90 Kreditpunkte erzielt
-haben;
+Sie hat versucht, alle auf der Bachelorstufe verlangten Kreditpunkte zu
+erwerben.
+
+Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
+mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
+SR 414.132.3
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+
+11
+
+414.132.2
+
+Hochschule
 
 c.
 
-die 30 Kreditpunkte in den in Artikel 6 Absatz 1 Buchstabe i vorgesehenen
-Studien nicht erzielt haben.
+Ihr fehlen höchstens noch 10 der im letzten Jahr der Bachelorstufe verlangten Kreditpunkte.
 
-2 Ein Fach kann höchstens einmal in einer Nachholungssession geprüft werden.
-3 Die Notenkonferenz bestimmt auf Vorschlag des Vorstehers oder der Vorsteherin
+d.
 
-der Sektion die Fächer, die in einer Nachholungssession geprüft werden können.
+Sie wurde nicht definitiv ausgeschlossen.
+
+2 Bedingt zur Masterstufe zugelassene Studierende müssen die fehlenden Bachelor-
+
+Kreditpunkte innert Jahresfrist nachholen; andernfalls werden sie vom Masterstudium ausgeschlossen.
+3 Eine bedingte Zulassung zur Masterarbeit ist möglich, falls folgende Kriterien
+
+kumulativ erfüllt sind:
+a.
+
+Die betreffende Person ist Masterstudierende oder Masterstudierender der
+ETHL.
+
+b.
+
+Sie hat versucht, alle auf der Masterstufe verlangten Kreditpunkte zu
+erwerben.
+
+c.
+
+Ihr fehlen höchstens noch 8 der am Ende der Masterstufe notwendigen Kreditpunkte einschliesslich der Vertiefungs-, Spezialisierungs- und interdisziplinären Studien (Art. 6 Bst. i).
+
+d.
+
+Sie wurde nicht definitiv ausgeschlossen.
 
 4. Kapitel: Masterarbeit
 Art. 32
@@ -667,20 +796,6 @@ Sektion die Leitung der Masterarbeit einem leitenden wissenschaftlichen Mitarbei
 oder einer leitenden wissenschaftlichen Mitarbeiterin einer anderen Sektion oder
 einem wissenschaftlichen Mitarbeiter oder einer wissenschaftlichen Mitarbeiterin
 übertragen.
-18
-19
-
-10
-
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-in Kraft seit 23. Okt. 2006 (AS 2006 4125).
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-in Kraft seit 23. Okt. 2006 (AS 2006 4125).
-
-Studienkontrollverordnung ETHL
-
-414.132.2
-
 3 Die
 
 Prüfung der Masterarbeit besteht aus der Bewertung der abschliessenden
@@ -688,25 +803,37 @@ Präsentation, gefolgt von einer mündlichen Befragung durch den Dozenten oder d
 Dozentin, der oder die die Masterarbeit betreut hat, und durch einen Experten oder
 eine Expertin von ausserhalb der ETHL, der oder die vom Dozenten oder der
 Dozentin nach Absprache mit dem Vorsteher oder der Vorsteherin der Sektion
-bestimmt wird.
+bestimmt wird. Einzig der Dozent oder die Dozentin kann weitere Personen zu der
+mündlichen Befragung einladen; diese wirken nicht an der Benotung mit.55
 
 4 Im Falle einer ungenügenden Abfassung der schriftlichen Arbeit kann der Dozent
 
 oder die Dozentin verlangen, dass die Arbeit innerhalb von zwei Wochen nach der
 mündlichen Befragung verbessert wird.
-Art. 33
+55
+
+12
+
+Satz eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+
+Studienkontrollverordnung ETHL
+
+Art. 3356
+
+414.132.2
 
 Voraussetzungen für den erfolgreichen Abschluss der Masterarbeit
 
 Die Masterarbeit gilt als erfolgreich abgeschlossen, wenn der oder die Studierende
-die Arbeit innerhalb der vorgegebenen Frist eingereicht und in der Prüfung mindestens die Note 4 erzielt hat.
+in der Prüfung mindestens die Note 4 erzielt hat.
 Art. 34
 
 Wiederholung
 
 1 Bei Nichtbestehen kann innert Jahresfrist eine neue Masterarbeit vorgelegt wer-
 
-den.20
+den.57
 2 Ein erneutes Nichtbestehen führt zum Ausschluss.
 
 Art. 35
@@ -722,31 +849,21 @@ Durchschnittsnote der Bachelorstufe.
 2 Die allgemeine Durchschnittsnote der Masterstufe errechnet sich als arithmetisches
 
 Mittel aus den nach der Anzahl der zugehörigen Kreditpunkte gewichteten Noten.
-3 Die Master-Schlussnote besteht je zur Hälfte aus der allgemeinen Durchschnitts-
+3 Die Schlussnote eines Masters mit 90 Kreditpunkten besteht zu zwei Dritteln aus
 
-note der Masterstufe und der Note der Masterarbeit.
+der allgemeinen Durchschnittsnote der Masterstufe und zu einem Drittel aus der
+Note der Masterarbeit. Die Schlussnote eines Masters mit 120 Kreditpunkten besteht
+zu drei Vierteln aus der allgemeinen Durchschnittsnote der Masterstufe und zu
+einem Viertel aus der Note der Masterarbeit.58
 
 5. Kapitel: Schlussbestimmungen
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. August 199921 über die Studienkontrolle an der ETHL
+Die Verordnung vom 10. August 199959 über die Studienkontrolle an der ETHL
 wird aufgehoben.
-
-20
-21
-
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
-in Kraft seit 23. Okt. 2006 (AS 2006 4125).
-[AS 1999 2023, 2000 2857, 2001 2408, 2002 310 2759 3628, 2003 3227]
-
-11
-
-414.132.2
 Art. 37
-
-Hochschule
 
 Übergangsbestimmungen
 
@@ -756,9 +873,29 @@ ter, die vor dem Inkrafttreten dieser Verordnung absolviert wurden.
 2 Das Bestehen der zwei Vordiplomprüfungen I und II wird dem Erwerb von je
 
 60 Kreditpunkten gleichgesetzt.
-3 Der Erwerb von 60 Kreditpunkten auf der 2. Stufe, die den Fächern des 3. Studien-
+56
+57
+58
+59
 
-jahres gemäss Vollzugsreglement entspricht, bildet die Voraussetzung für die Zulassung zur Masterstufe und ist dem Erwerb des Bachelors gleichgestellt.
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 22. Mai 2006,
+in Kraft seit 23. Okt. 2006 (AS 2006 4125).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Sept. 2008 (AS 2008 3721).
+[AS 1999 2023, 2000 2857, 2001 2408, 2002 310 2759 3628, 2003 3227]
+
+13
+
+414.132.2
+
+Hochschule
+
+3 Der Erwerb von 60 Kreditpunkten auf der 2. Stufe, die den Fächern des 3. Stu-
+
+dienjahres gemäss Vollzugsreglement entspricht, bildet die Voraussetzung für die
+Zulassung zur Masterstufe und ist dem Erwerb des Bachelors gleichgestellt.
 4 Der Präsident oder die Präsidentin der ETHL kann im Einzelfall eine besondere
 
 Übergangsregelung verfügen.
@@ -768,4 +905,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 18. Oktober 2004 in Kraft.
 
-12
+Übergangsbestimmung zur Änderung vom 2. Juni 200860
+Artikel 31 nach altem Recht bleibt gültig für Studierende, die vor dem 1. Januar
+2010 das Ende der Bachelorstufe beziehungsweise der Masterstufe erreichen.
+
+60
+
+14
+
+AS 2008 3721
