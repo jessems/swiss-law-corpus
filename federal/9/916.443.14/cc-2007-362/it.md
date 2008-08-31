@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC)"
 short: "OIAC"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20070701-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali da compagnia
 (OIAC)
-del 18 aprile 2007 (Stato 1° luglio 2007)
+del 18 aprile 2007 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19661 sulle epizoozie,
@@ -87,10 +87,9 @@ RS 916.443.12
 
 Agricoltura
 
-4 Sono fatte salve le disposizioni dell’ordinanza del 27 maggio 19815 sulla prote-
+4 Sono fatte salve le disposizioni dell’ordinanza del 23 aprile 20085 sulla protezione
 
-zione degli animali e l’ordinanza del 18 aprile 20076 sulla conservazione della
-specie.
+degli animali e dell’ordinanza del 18 aprile 20076 sulla conservazione delle specie.7
 Art. 3
 
 Definizioni
@@ -98,7 +97,7 @@ Definizioni
 1I
 
 termini utilizzati nella presente ordinanza sono definiti nell’ordinanza del
-18 aprile 20077 concernente l’importazione, il transito e l’esportazione di animali e
+18 aprile 20078 concernente l’importazione, il transito e l’esportazione di animali e
 prodotti animali.
 2 Per animali da compagnia si intendono gli animali elencati nell’allegato 2 che
 vengono tenuti nell’economia domestica per l’interesse che suscitano o come compagni oppure che sono previsti per una siffatta utilizzazione.
@@ -127,26 +126,42 @@ certificato veterinario attestante il rispetto delle disposizioni della presente
 2 L’importazione di animali da compagnia non conformi alle norme della presente
 
 ordinanza è vietata.
-Art. 7
+Art. 79
 
 Posti d’ispezione frontalieri riconosciuti
 
-L’importazione diretta per via aerea di animali da compagnia provenienti da Stati di
-cui all’articolo 1 lettere c e d deve avvenire attraverso un aeroporto nazionale riconosciuto a tal fine dall’Ufficio federale di veterinaria (UFV), d’intesa con l’Amministrazione delle dogane.
+1 L’importazione diretta per via aerea di animali da compagnia provenienti da Stati
+
+di cui all’articolo 1 lettere c e d deve avvenire esclusivamente attraverso uno dei tre
+aeroporti nazionali di Zurigo, Ginevra o Basilea.
 
 5
 6
 7
+8
+9
 
 2
 
 RS 455.1
 RS 453
+Nuovo testo giusta il n. II 3 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
+animali, in vigore dal 1° set. 2008 (RS 455.1).
 RS 916.443.10
+Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4191).
 
 Importazione di animali da compagnia
 
 916.443.14
+
+2 Gli animali importati illegalmente attraverso un altro aeroporto sono respinti dalle
+
+autorità doganali. Qualora il respingimento immediato non fosse possibile, l’Amministrazione delle dogane comunica all’Ufficio federale di veterinaria (UFV) l’arrivo
+degli animali e li trattiene fino a che l’UFV non dispone il loro trasferimento, nel
+rispetto di determinate condizioni di sicurezza, a un posto d’ispezione frontaliero
+riconosciuto. Se del caso, il servizio veterinario di confine prende i provvedimenti di
+cui all’articolo 22.
 
 Sezione 2: Importazione di cani, gatti e furetti
 Art. 8
@@ -155,9 +170,9 @@ Identificazione
 
 1 Cani, gatti e furetti devono essere muniti di un microchip in conformità alla norma
 
-ISO 117848 o all’allegato A della norma ISO 117859. Se un animale è munito di un
-altro microchip, la persona che lo accompagna deve fornire a ogni controllo i mezzi
-necessari per la lettura dello stesso.
+ISO 1178410 o all’allegato A della norma ISO 1178511. Se un animale è munito di
+un altro microchip, la persona che lo accompagna deve fornire a ogni controllo i
+mezzi necessari per la lettura dello stesso.
 2 Il microchip deve contenere i dati che consentano di risalire al nome e all’indirizzo
 
 del proprietario dell’animale.
@@ -171,32 +186,44 @@ Passaporto per animali da compagnia
 1 Il passaporto per animali da compagnia è un documento rilasciato per cani, gatti e
 
 furetti provenienti da Paesi di cui all’articolo 1 capoverso 1 lettere a e b. Esso deve
-rispettare le disposizioni della decisione 2003/803/CE della Commissione, del
-26 novembre 200310, che stabilisce un modello di passaporto per i movimenti intracomunitari di cani, gatti e furetti. Nei passaporti per animali da compagnia rilasciati
-da Stati non comunitari l’emblema dell’Unione europea e i dati che rinviano a essa
-devono essere sostituiti dai dati concernenti il Paese in questione.
+rispettare le disposizioni della decisione 2003/803/CE12. Nei passaporti per animali
+da compagnia rilasciati da Stati non comunitari l’emblema dell’Unione europea e i
+dati che rinviano a essa devono essere sostituiti dai dati concernenti il Paese in
+questione.
 2 Le annotazioni nel passaporto per animali da compagnia possono essere effettuate
 
 soltanto da un veterinario abilitato dall’autorità competente.
+
+10
+
+11
+
+12
+
+Il testo della norma può essere ottenuto presso il Centro svizzero d’informazioni sulle
+norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono:
+052 224 54 54; fax: 052 224 54 74; e-mail: verkauf@snv.ch.
+Il testo della norma può essere ottenuto presso il Centro svizzero d’informazioni sulle
+norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono:
+052 224 54 54; fax: 052 224 54 74; e-mail: verkauf@snv.ch
+Decisione 2003/803/CE della Commissione, del 26 nov. 2003, che stabilisce un modello
+di passaporto per i movimenti intracomunitari di cani, gatti e furetti, GU L 312 del
+27 nov. 2003, pag. 1.
+
+3
+
+916.443.14
 Art. 10
+
+Agricoltura
 
 Certificato veterinario
 
 1 Il certificato veterinario è un documento rilasciato per cani, gatti e furetti prove-
 
 nienti da Paesi di cui all’articolo 1 capoverso 1 lettere c e d. Esso deve rispettare le
-disposizioni della decisione 2004/824/CE della Commissione, del 1° dicembre
-200411, che stabilisce un modello di certificato sanitario per i movimenti a carattere
-non commerciale di cani, gatti e furetti provenienti da Paesi terzi e introdotti nella
-Comunità.
+disposizioni della decisione 2004/824/CE13.
 2 Le parti I-V del certificato veterinario devono essere compilate e firmate da:
-
-8
-
-9
-
-10
-11
 
 a.
 
@@ -206,21 +233,6 @@ b.
 
 un veterinario abilitato dall’autorità competente; in tal caso le annotazioni
 devono essere confermate dall’autorità competente.
-
-Il testo della norma può essere ottenuto presso il Centro svizzero d’informazioni sulle
-norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono:
-052 224 54 54; fax: 052 224 54 74; e-mail: verkauf@snv.ch.
-Il testo della norma può essere ottenuto presso il Centro svizzero d’informazioni sulle
-norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono:
-052 224 54 54; fax: 052 224 54 74; e-mail: verkauf@snv.ch
-GU L 312 del 27 nov. 2003, pag. 1.
-GU L 358 del 03 dic. 2004, pag. 12.
-
-3
-
-916.443.14
-
-Agricoltura
 
 3 Le parti VI e VII devono essere compilate e firmate da un veterinario abilitato
 all’esercizio della professione nel Paese speditore.
@@ -265,7 +277,19 @@ cato veterinario attestante la vaccinazione precedente.
 5 La vaccinazione deve essere eseguita conformemente alle prescrizioni del fabbri-
 
 cante.
+13
+
+4
+
+Decisione della 2004/824/CE Commissione, del 1° dic. 2004, che stabilisce un modello
+di certificato sanitario per i movimenti a carattere non commerciale di cani, gatti e furetti
+provenienti da Paesi terzi e introdotti nella Comunità, GU L 358 del 03 dic. 2004, pag. 12.
+
+Importazione di animali da compagnia
+
 Art. 13
+
+916.443.14
 
 Obbligo di notifica
 
@@ -273,23 +297,12 @@ Obbligo di notifica
 
 cani devono essere notificati entro dieci giorni dall’importazione all’ufficio
 designato dal Cantone di domicilio secondo l’articolo 16 capoverso 5 dell’ordinanza
-del 27 giugno 199512 sulle epizoozie.
+del 27 giugno 199514 sulle epizoozie.
 
 2 Fanno eccezione i cani di detentori stranieri che vengono importati temporanea-
 
 mente per vacanze o soggiorni di breve durata.
-
-12
-
-4
-
-RS 916.401
-
-Importazione di animali da compagnia
-
 Art. 14
-
-916.443.14
 
 Cani, gatti e furetti provenienti dall’Unione europea o da altri Stati
 europei che utilizzano il passaporto per animali da compagnia
@@ -301,9 +314,9 @@ compagnia.
 2 Gli animali devono essere stati sottoposti a vaccinazione antirabbica in corso di
 
 validità secondo l’articolo 12. La vaccinazione deve essere iscritta nel passaporto.
-3 I cani e i gatti di età inferiore a tre mesi possono essere importati senza vaccinazio-
+3 I cani e i gatti di età inferiore a tre mesi possono essere importati senza vaccina-
 
-ne, purché siano accompagnati dal passaporto per animali da compagnia e da un
+zione, purché siano accompagnati dal passaporto per animali da compagnia e da un
 certificato veterinario attestante che:
 a.
 
@@ -340,12 +353,22 @@ b.
 
 accompagnano la madre, dalla quale sono ancora dipendenti.
 
-4 Cani, gatti e furetti provenienti dalla Svizzera o da uno Stato di cui all’articolo 1
+4 Cani, gatti e furetti provenienti dal territorio d’importazione o da uno Stato di cui
 
-capoverso 1 lettere a o b che dispongono di un passaporto per animali da compagnia
-valido e sono stati vaccinati contro la rabbia secondo l’articolo 12 possono essere
-importati o reimportati senza certificato veterinario dopo un soggiorno temporaneo
-in uno Stato di cui all’articolo 1 capoverso 1 lettera c.
+all’articolo 1 capoverso 1 lettere a o b che dispongono di un passaporto per animali
+da compagnia e sono stati vaccinati contro la rabbia secondo l’articolo 12, possono
+
+14
+
+RS 916.401
+
+5
+
+916.443.14
+
+Agricoltura
+
+essere importati o reimportati senza certificato veterinario dopo un soggiorno temporaneo in uno Stato di cui all’articolo 1 capoverso 1 lettera c.15
 Art. 16
 
 Cani, gatti e furetti provenienti da Stati in cui la presenza di rabbia
@@ -354,25 +377,16 @@ urbana non può essere esclusa
 1 Cani, gatti e furetti provenienti da Stati di cui all’articolo 1 capoverso 1 lettera d
 
 devono essere accompagnati da un certificato veterinario.
-
-5
-
-916.443.14
-
-Agricoltura
-
 2 Il certificato veterinario deve essere attestare che:
 
 a.
 
 la vaccinazione antirabbica è stata effettuata con un vaccino inattivato, prodotto in conformità con le norme fissate nel Manuale dei test diagnostici e
-dei vaccini per animali terrestri, dell’Ufficio internazionale delle epizoozie13; e
+dei vaccini per animali terrestri, dell’Ufficio internazionale delle epizoozie16; e
 
 b.
 
-è stata effettuata una titolazione degli anticorpi contro la rabbia in un laboratorio riconosciuto dalla Commissione della Comunità europea; l’Ufficio
-federale di veterinaria (UFV) pubblica in Internet14 una lista dei laboratori
-riconosciuti.
+è stata effettuata una titolazione degli anticorpi contro la rabbia in un laboratorio riconosciuto dalla Commissione della Comunità europea; l’UFV pubblica in Internet17 una lista dei laboratori riconosciuti.
 
 3 La titolazione di anticorpi neutralizzanti, che deve essere di almeno 0,5 Ul/ml, è
 
@@ -381,27 +395,45 @@ rilevata su un campione di sangue prelevato da un veterinario abilitato almeno
 4 Il termine di tre mesi non si applica in caso di reimportazione di un animale da
 
 compagnia il cui passaporto attesti una titolazione regolamentare degli anticorpi
-effettuata prima che il suddetto animale abbia lasciato il territorio dell’Unione europea o della Svizzera.
+effettuata prima che il suddetto animale abbia lasciato il territorio d’importazione o
+il territorio dell’Unione europea.18
 5 In caso di una vaccinazione di richiamo secondo l’articolo 12 capoverso 2 lettera b
 
 non è necessario ripetere la titolazione.
 6 Non è richiesto il certificato veterinario per cani, gatti e furetti:
 
-a.
-
-provenienti dalla Svizzera o da Stati di cui all’articolo 1 capoverso 1 lettere a
-e b;
-
-b.
-
-che sono stati sottoposti alla vaccinazione antirabbica e alla titolazione
-secondo il capoverso 3 in Svizzera o in un uno Stato di cui all’articolo 1
-capoverso 1 lettere a e b; e
-
+a.19 provenienti dal territorio d’importazione o da Stati di cui all’articolo 1 capoverso 1 lettere a e b;
+b.20 che sono stati sottoposti alla vaccinazione antirabbica e alla titolazione
+secondo il capoverso 3 nel territorio d’importazione o in un uno Stato di cui
+all’articolo 1 capoverso 1 lettere a e b; e
 c.
+
+15
+16
+17
+18
+19
+20
+
+6
 
 la cui vaccinazione e titolazione sono iscritte nel passaporto per animali da
 compagnia o sono specificamente attestate.
+
+Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4191).
+http://www.oie.int/fr/normes/mmanual/ancien_manuel/a_00042.htm
+http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
+Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4191).
+Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4191).
+Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4191).
+
+Importazione di animali da compagnia
+
+916.443.14
 
 7 Per cani, gatti e furetti provenienti da Stati di cui all’articolo 1 capoverso 1 lettera
 
@@ -416,17 +448,6 @@ cui all’articolo 5.
 2 Sono fatte salve le misure previste dall’articolo 24 capoverso 2 della legge del
 
 1° luglio 1966 sulle epizoozie.
-13
-14
-
-6
-
-http://www.oie.int/fr/normes/mmanual/ancien_manuel/a_00042.htm
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
-
-Importazione di animali da compagnia
-
-916.443.14
 
 Sezione 4:
 Importazione di animali da compagnia destinati a Stati membri
@@ -434,10 +455,7 @@ dell’Unione europea
 Art. 18
 L’importazione di animali da compagnia destinati ad essere introdotti in Stati membri dell’Unione europea che applicano restrizioni supplementari all’importazione a
 causa della rabbia è retta dalle disposizioni degli articoli 6 e 16 del regolamento
-(CE) n. 998/2003 del Parlamento europeo e del Consiglio, del 26 maggio 200315,
-relativo alle condizioni di polizia sanitaria applicabili ai movimenti a carattere non
-commerciale di animali da compagnia e che modifica la direttiva 92/65/CEE del
-Consiglio.
+(CE) n. 998/200321.
 
 Sezione 5: Controlli e misure
 Art. 19
@@ -451,9 +469,22 @@ Controlli al momento dell’importazione per via aerea
 
 Per gli animali da compagnia importati direttamente dagli Stati di cui all’articolo 1
 capoverso 1 lettere c e d è obbligatorio un controllo documentale e un controllo
-d’identità qualora siano prescritti documenti. Tali controlli sono eseguiti
-dall’Amministrazione delle dogane; quest’ultima può far ricorso al servizio veterinario di confine.
+d’identità qualora siano prescritti documenti. Tali controlli sono eseguiti dall’Amministrazione delle dogane; quest’ultima può far ricorso al servizio veterinario di
+confine.
+
+21
+
+Regolamento (CE) n. 998/2003 del Parlamento europeo e del Consiglio, del
+26 mag. 2003, relativo alle condizioni di polizia sanitaria applicabili ai movimenti a
+carattere non commerciale di animali da compagnia e che modifica la direttiva 92/65/CEE
+del Consiglio, GU L 146 del 13 giu. 2003, pag. 1.
+
+7
+
+916.443.14
 Art. 21
+
+Agricoltura
 
 Controlli al momento dell’importazione da Stati europei
 
@@ -479,16 +510,6 @@ essere respinti.
 non possono essere respinti immediatamente, devono essere posti sotto il
 controllo del servizio veterinario di confine e in isolamento a spese e a rischio
 dell’importatore.
-
-15
-
-GU L 146 del 13 giu. 2003, pag. 1.
-
-7
-
-916.443.14
-
-Agricoltura
 
 3 Se non sono riesportati entro dieci giorni, l’UFV può confiscarli e abbatterli.
 4 Se sono scoperti quando si trovano già nel territorio svizzero, il veterinario canto-
@@ -575,7 +596,7 @@ Agricoltura
 Importazione di animali da compagnia
 
 916.443.14
-Allegato 2
+Allegato 222
 (art. 3 cpv. 2)
 
 Lista degli animali da compagnia
@@ -601,8 +622,8 @@ roditori,
 
 6.
 
-volatili: ad eccezione dei volatili da cortile appartenenti all’ordine dei gallinacei (Galliformes), dei palmipedi (Anseriformes) e degli struzioniformi
-(Struthioniformes);
+uccelli, a eccezione del pollame ai sensi della direttiva 90/539/CEE23 e della
+direttiva 92/65/CEE24,
 
 7.
 
@@ -617,6 +638,21 @@ anfibi,
 pesci d’acquario,
 
 10. animali invertebrati, a eccezione di api e crostacei.
+
+22
+23
+
+24
+
+Aggiornato dal n. II dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4191).
+Direttiva 90/539/CEE del Consiglio, del 15 ott. 1990, relativa alle norme di polizia
+sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai paesi terzi
+di pollame e uova da cova, GU L 303 del 31.10.1990. pp. 6–28.
+Direttiva 92/65/CEE del Consiglio, del 13 lug. 1992, che stabilisce norme sanitarie per
+gli scambi e le importazioni nella Comunità di animali, sperma, ovuli e embrioni non
+soggetti, per quanto riguarda le condizioni di polizia sanitaria, alle normative comunitarie
+specifiche di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268 del
+14.09.1992, pp. 54–72.
 
 11
 
