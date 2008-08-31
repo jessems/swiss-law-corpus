@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/106629/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/106640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -236,9 +236,12 @@ Les médecins-conseils peuvent être tenus de se perfectionner à leurs frais en
 sur les thèmes essentiels de la médecine de la circulation routière.
 Art. 12g [Introduit le 17. 5. 2006]
 7. Récusation
-1 Il est interdit aux médecins-conseils de procéder aux contrôles médicaux pour des personnes qui
+1 II est interdit aux médecins-conseils de procéder aux contrôles médicaux pour des personnes qui
 
-appartiennent à leur clientèle, à leur entourage proche ou à leur parenté.
+appartiennent à leur clientèle, à leur entourage proche ou à leur parenté. Sont autorisés les contrôles
+médicaux effectués par le médecin traitant selon l'article 27, alinéa 1, lettres b et c de l'ordonnance
+fédérale du 27 octobre 1976 réglant l'admission des personnes et des véhicules à la circulation routière
+(OAC) [RS 741.51]. [Teneur du 18. 6. 2008]
 2 Si un médecin-conseil connaît la personne concernée par le contrôle en raison d’une autre activité, il ne
 
 peut procéder au contrôle que dans la mesure où il ne peut apparaître comme prévenu en faveur de cette
@@ -268,54 +271,67 @@ c
 
 l’observation d’un délai de six mois.
 5. Moniteurs et monitrices de conduite, écoles de conduite
-Art. 13
+Art. 13 [Teneur du 18. 6. 2008]
 Admission à la profession
-1 La demande en vue d’obtenir le permis de moniteur ou de monitrice de conduite doit être présentée à
 
-l’autorité compétente en matière de circulation routière.
-2 Si le requérant ou la requérante remplit les conditions requises selon l’ordonnance du 27 octobre 1976
+1 La demande d'autorisation d'enseigner la conduite doit être présentée à l'autorité compétente en matière
 
-réglant l’admission des personnes et des véhicules à la circulation routière (OAC) [RS 741.51], l’autorité
-compétente en matière de circulation routière transmet la demande et le dossier de candidature à la
-commission d’examen intercantonale afin qu’elle procède à l’organisation des examens. Une décision est
-prononcée par l’autorité compétente en matière de circulation routière si les conditions requises ne sont
-pas remplies.
-3 L’autorité compétente en matière de circulation routière décide de l’admission ou non d’un candidat ou
+de circulation routière.
+2 L'autorité compétente en matière de circulation routière examine si le requérant ou la requérante remplit
 
-d’une candidate à la profession de moniteur ou de monitrice de conduite. Elle délivre ou retire aussi les
-permis de moniteurs et monitrices de conduite, ainsi que les autorisations requises pour l’ouverture
-d’écoles de conduite.
+les conditions requises selon l'ordonnance fédérale du 28 septembre 2007 sur l'admission des moniteurs
+de conduite et sur l'exercice de leur profession (ordonnance sur les moniteurs de conduite, OMCo) [RS
+741.522]. Une décision est prononcée si les conditions requises ne sont pas remplies.
+3 L'autorité compétente en matière de circulation routière délivre les autorisations d'enseigner la conduite.
+
 Art. 14
 Surveillance
-1 L’autorité compétente en matière de circulation routière surveille l’activité des moniteurs et monitrices de
+1 L'autorité compétente en matière de circulation routière, ou les tiers qu'elle aura désignés, contrôle,
 
-conduite ainsi que les écoles de conduite.
-2 Elle contrôle la gestion correcte des écoles de conduite, notamment lorsqu’il apparaît douteux qu'elle le
+entre autres par le biais d'inspections, l'enseignement pratique et théorique dispensé par les moniteurs et
+monitrices de conduite enregistrés ainsi que l'équipement utilisé par ces derniers, notamment s'il y a
+présomption d'irrégularités. [Teneur du 18. 6. 2008]
+2 ... [Abrogé le 18. 6. 2008]
+3 Avant de commencer ou de cesser leurs activités professionnelles, les moniteurs et monitrices de
 
-soit.
-3 Celui ou celle qui ouvre une école de conduite, qui transfère d’un lieu à un autre les locaux d’une école
-
-de conduite existante ou qui engage un moniteur ou une monitrice de conduite, doit en aviser sans délai
-l’autorité compétente en matière de circulation routière.
-Art. 15
+conduite qui travaillent principalement dans le canton de Berne sont tenus de s'annoncer auprès de
+l'autorité compétente en matière de circulation routière. Le transfert d'un lieu à un autre des locaux d'une
+école de conduite existante ou l'engagement d'un moniteur ou d'une monitrice de conduite doit être signalé
+sans délai. [Teneur du 18. 6. 2008]
+Art. 15 [Teneur du 18. 6. 2008]
 Liste des moniteurs et monitrices de conduite
-L’autorité compétente en matière de circulation routière établit la liste des personnes habilitées à exercer
-la profession de moniteur ou de monitrice de conduite. Leurs adresses peuvent être transmises aux
-organisateurs et organisatrices de cours de perfectionnement afin qu’ils puissent régulièrement
-communiquer leurs offres de cours de formation continue.
+L'autorité compétente en matière de circulation routière établit la liste des titulaires d'une autorisation
+d'enseigner la conduite. Leurs adresses peuvent être transmises aux organisateurs et organisatrices de
+cours afin qu'ils puissent communiquer leurs offres de cours de formation continue.
 6. Mesures permettant d’augmenter la sécurité routière
-Art. 16
+Art. 16 [Teneur du 18. 6. 2008]
 Mesures administratives
-L’autorité compétente en matière de circulation routière ordonne les mesures prévues par la législation
-fédérale à l’encontre des détenteurs et détentrices de véhicules, de même qu’à l’encontre des conducteurs
-et conductrices de véhicules.
+L'autorité compétente en matière de circulation routière ordonne les mesures prévues par la législation
+fédérale à ('encontre des détenteurs et détentrices et des conducteurs et conductrices de véhicules, de
+même qu'à rencontre des moniteurs et monitrices de conduite.
 Art. 17
 Cours d’éducation routière
 L’autorité compétente en matière de circulation routière assure l’organisation des cours d’éducation
 routière pour les conducteurs et conductrices de véhicules qui ont commis des infractions.
+Art. 17a [Introduit le 18. 6. 2008]
+Tâches d'exécution relatives aux autorisations et certificats de capacité particuliers
+1 L'autorité compétente en matière de circulation routière exerce la surveillance, prévue par la législation
+
+fédérale, sur les titulaires d'autorisations et de certificats de capacité particuliers relevant du droit de la
+circulation routière, sur les organisateurs et organisatrices des cours de formation et de formation continue
+dans ces domaines, ainsi que sur le déroulement des cours.
+2 Elle assume les tâches mentionnées à l'article 26 de l'ordonnance fédérale du 15 juin 2007 réglant
+
+l'admission des conducteurs au transport de personnes et de marchandises par route (ordonnance réglant
+l'admission des chauffeurs, OACP) [RS 741.521].
+3 L'autorité compétente en matière de circulation routière peut, dans les limites des prescriptions
+
+fédérales, déléguer ces activités à des tiers. La délégation repose sur une autorisation attribuée par
+l'autorité compétente en matière de circulation routière ou sur un accord contractuel.
 Art. 18
 Mesures de prévention des accidents
 L’autorité compétente en matière de circulation routière soutient, de manière appropriée et dans le cadre
+
 des possibilités financières et du personnel à disposition, toutes les mesures qui permettent d’améliorer la
 sécurité routière et de prévenir les accidents.
 7. Admission des véhicules à la circulation routière
@@ -330,7 +346,6 @@ l’immatriculation de véhicules qui font partie d’un grand parc de véhicule
 ne peut être établi qu’au prix d'un très important travail administratif en raison de leur mise en service au
 niveau intercantonal ou international.
 Art. 20
-
 Contrôle des véhicules
 L’autorité compétente en matière de circulation routière est responsable de l’organisation correcte des
 contrôles de véhicules.
@@ -388,7 +403,6 @@ Art. 26
 1 Le détenteur ou la détentrice d’un véhicule peut demander que lui soient attribuées des plaques de
 
 contrôle portant un numéro d’immatriculation déterminé. La demande doit être adressée, par écrit et à
-
 l’aide du formulaire officiel, à l’autorité compétente en matière de circulation routière. Les formulaires qui
 ne sont pas remplis correctement ou qui ne sont pas annexés des documents nécessaires ne sont pas
 admis.
@@ -504,7 +518,6 @@ Autres véhicules
 
 Art. 26b [Introduit le 4. 4. 2007]
 4. Retrait d’un numéro d’immatriculation pour nouvelle attribution illimitée
-
 L’autorité compétente en matière de circulation routière peut retirer des plaques de contrôle pour effectuer
 une nouvelle attribution illimitée et échanger gratuitement ces plaques contre des plaques portant un autre
 numéro. Le retrait de plaques de contrôle pour nouvelle attribution peut être indemnisé par un montant
@@ -551,6 +564,7 @@ factures du nouveau détenteur ou de la nouvelle détentrice est exclue, à l’
 4 En plus des émoluments ordinaires dus pour l’établissement du permis de circulation, la remise des
 
 plaques de contrôle et le transfert administratif du numéro d’immatriculation, une taxe supplémentaire est
+
 perçue selon l’article 29a pour le transfert d’un numéro d’immatriculation particulier. Par l’apposition de sa
 signature sur le formulaire de demande, le requérant ou la requérante déclare accepter la perception de
 l’émolument ordinaire ainsi que de la taxe supplémentaire. [Teneur du 17. 5. 2006]
@@ -574,8 +588,6 @@ chiffre
 Immatriculation par nombre à
 deux ou trois chiffres
 
-200.– à 5 000. –
-
 b
 
 Motocycles
@@ -589,6 +601,8 @@ chiffre
 
 Immatriculation par nombre à
 deux chiffres
+
+200.– à 5 000. –
 
 100.– à 1 000. –
 
@@ -630,6 +644,7 @@ charge que les émoluments et autres taxes qu’il ou qu’elle a occasionnés.
 4 La totalité de la prime d’assurance, des émoluments et des autres taxes doit être payée pour les
 
 véhicules qui sont mis en circulation après le 31 mai.
+
 Art. 33
 Distribution des vignettes pour cycles et des marques de contrôle pour cyclomoteurs
 1 L’autorité compétente en matière de circulation routière peut conclure des contrats avec des tiers pour
@@ -646,7 +661,6 @@ de contrôle pour cyclomoteurs.
 
 contrôle pour cyclomoteurs qui leur sont confiés. L’autorité compétente en matière de circulation routière
 peut faire dépendre la désignation ou le maintien d’un point de distribution de garanties appropriées, du
-
 versement de sûretés et d’un système de décompte ordonné.
 5 Il n’existe aucun droit à la désignation ou au maintien d’un point de distribution.
 
@@ -679,7 +693,13 @@ Les autorités pénales, la police et les autorités communales assumant des tâ
 procédure d’appel électronique afin de contrôler si les conducteurs et conductrices de véhicules sont
 titulaires d’une autorisation de circuler et si les véhicules sont admis à la circulation, de même que pour
 identifier les détenteurs et détentrices de véhicules.
+Art. 38a [Introduit le 18. 6. 2008]
+Communication de données aux services d'aide sociale
+Les services d'aide sociale peuvent consulter par procédure d'appel électronique les données relatives
+aux véhicules auprès de l'autorité compétente en matière de circulation routière, afin de contrôler la
+légitimité de prestations d'aide sociale.
 Art. 39
+
 Communication des données pour des raisons de contrôle
 L’autorité compétente en matière de circulation routière peut permettre à des centres d’expertises privés
 ou extra-cantonaux qui effectuent le contrôle officiel des véhicules de consulter les données nécessaires
@@ -701,7 +721,6 @@ communication des données. La communication des données est réglée par voie 
 d’accès aux données aux compagnies d’assurance-responsabilité civile ou le retrait d’une telle
 autorisation. La validité des contrats conclus individuellement par des tiers avec des compagnies
 d’assurances dépend des termes de cette décision.
-
 Art. 41
 2. Transmission des données
 1 L’autorité compétente en matière de circulation routière détermine par écrit le contenu et le volume des
@@ -712,7 +731,7 @@ données.
 
 (permis de circulation, données relatives aux véhicules et aux plaques de contrôle) qui concernent les
 assurés d’une compagnie d’assurances. L’accès aux données inclut aussi le blocage des données,
-conformément à l’article 13 LPD [RS 235.1].
+conformément à l’article 13 LPD [RSB 152.04].
 3 Ne sont pas transmises les remarques internes, les décisions notifiées par l’autorité, les remarques
 
 faites par la police ou les experts ainsi que les données relatives à l'imposition.
@@ -836,6 +855,7 @@ plus mettre en danger leur santé ni les blesser.
 par centimètre de largeur de roue lorsqu’il s’agit de bandages en fer ou de caoutchouc plein. Elle ne doit
 pas dépasser 200 kilogrammes par centimètre de largeur de roue lorsqu’il s’agit de pneumatiques à
 chambre à air ou de bandages élastiques pleins. La charge tractée doit être en juste proportion par rapport
+
 à la force de l'attelage.
 4 Les entreprises de transport en calèche doivent faire en sorte que les animaux soient dételés durant une
 
@@ -857,7 +877,6 @@ sportives se déroulent sur des routes communales.
 4 L’octroi d’autorisations supplémentaires par d’autres autorités, qui s’avèrent requises sur la base de
 
 prescriptions légales particulières, est réservé.
-
 5 Il n’existe aucun droit à l’octroi d’une autorisation pour des manifestations ou compétitions sportives ou
 
 d'autres manifestations similaires qui ont lieu sur la voie publique ou hors de la voie publique.
@@ -907,6 +926,7 @@ de la protection de la nature, de l’environnement, du patrimoine et de la sant
 marche est régie par l’article 95 de l’ordonnance du 13 novembre 1962 sur les règles de la circulation
 routière (OCR) [RS 741.11] et les directives intercantonales.
 Art. 48
+
 Manifestations de sport motorisé
 1 Une manifestation de sport motorisé ne peut être autorisée que si elle présente un caractère traditionnel
 
@@ -929,7 +949,6 @@ certifiée lors d’une procédure de licence par les associations sportives con
 2 Il incombe à l’organisateur ou à l’organisatrice d’une manifestation de prouver que les conditions
 
 requises sont remplies.
-
 3 L’organisateur ou l’organisatrice d’une manifestation doit présenter toutes les indications relatives à la
 
 licence requise pour les catégories autorisées et concernant l’âge minimal exigé de la part des participants
@@ -972,6 +991,7 @@ Manifestations de course à pied et de marche
 1 L’autorité compétente en matière de circulation routière délivre l’autorisation requise pour les
 
 manifestations de course à pied et de marche qui se déroulent sur les routes cantonales. Si d’autres
+
 routes sont également empruntées, l’autorisation des communes concernées doit être annexée à la
 demande.
 2 Pour toutes les autres manifestations de course à pied et de marche qui ont lieu sur une autre surface,
@@ -990,7 +1010,6 @@ une sécurité de fonctionnement suffisante peut être garantie.
 2 Les autorisations spéciales ne sont délivrées que pour les véhicules dont les dimensions maximales ne
 
 dépassent pas celles prévues ci-après:
-
 a
 
 La hauteur du véhicule, superstructure ou chargement compris, ne doit pas excéder 4,50 mètres.
@@ -1046,6 +1065,7 @@ conclure une assurance-responsabilité civile particulière.
 3 L’article 47 s'applique par analogie à l’examen des critères qui doivent être observés pour l’octroi d’une
 
 autorisation.
+
 Art. 58
 Sentiers pédestres et de randonnées, pistes de ski
 Les sentiers pédestres et de randonnées étroits ainsi que les pistes de ski alpin, de ski de fond et de luge
@@ -1062,7 +1082,6 @@ circuler que s’ils répondent aux exigences de l’article 57, alinéa 2.
 2 Les véhicules à moteur considérés ne peuvent circuler que s’il y a suffisamment de neige.
 
 Art. 60
-
 Motoneiges et véhicules qui leur sont assimilés
 L’autorité compétente en matière de circulation routière peut fixer des critères d’autorisation restrictifs
 pour les motoneiges et les véhicules qui leur sont assimilés (quadricycles, etc.) qui peuvent porter atteinte
@@ -1096,6 +1115,7 @@ personnes à mobilité réduite ou de celles qui les transportent fréquemment.
 2 Les autorités compétentes des communes de domicile soutiennent l’autorité cantonale en tant
 
 qu’intermédiaires entre cette dernière et les personnes concernées.
+
 3 L’autorité compétente en matière de circulation routière règle les détails et édicte les directives qui
 
 s’imposent.
@@ -1117,7 +1137,6 @@ Art. 64c [Introduit le 17. 5. 2006]
 
 de contrôle, demander d’autres informations aux requérants ainsi qu’à d’autres personnes concernées et
 exiger des documents complémentaires.
-
 2 La demande n’est traitée qu’une fois que les documents exigés ont tous été remis et sont complets.
 
 Art. 64d [Introduit le 17. 5. 2006]
@@ -1160,6 +1179,7 @@ en collaboration avec la Police cantonale. L’article 48, alinéa 4 est réserv
 4 Une autorisation n'est pas requise s’il s’agit de manifestations sportives pour lesquelles une autorisation
 
 a été accordée conformément aux articles 45ss.
+
 Art. 67
 Conditions
 L’autorisation n’est délivrée que si les autorités responsables ont déterminé préalablement les mesures
@@ -1176,7 +1196,6 @@ Voies de droit
 1 Une opposition peut être formée contre les décisions rendues par l’autorité compétente en matière de
 
 circulation routière. La procédure d’opposition est régie par la loi du 23 mai 1989 sur la procédure et la
-
 juridiction administratives (LPJA) [RSB 155.21].
 2 Aucune opposition ne peut être formée contre le retrait d’un permis de conduire.
 
@@ -1207,6 +1226,7 @@ Art. 73
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 Berne, le 20 octobre 2004
+
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
@@ -1234,3 +1254,5 @@ les dispositions suivantes entrent en vigueur le 1er janvier 2007: les articles 
 ROB 07–44; en vigueur dès le 1. 7. 2007
 17.10.2007 O
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
+18.6.2008 O
+ROB 08–77; en vigueur dès le 1. 9. 2008
