@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/2329/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/2331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -917,29 +917,33 @@ und die materiellen Anträge.
 2
 …
 3
-Bei allen Vorlagen ist deren Rechtsgrundlage aufzuzeigen.
-§ 51
-Der Regierungsrat kann eine Vorlage vor Beginn der Behandlung im Rat Rückzug
-mit Zustimmung des Büros zurückziehen. Er hat den Rückzug zu einer Vorlage
-begründen.
-§§ 52–54 3)
-§ 55
-Sobald der Regierungsrat Vernehmlassungen an Bundesbehörden verab- Vernehmschiedet hat, teilt er dem Grossen Rat ihren Gegenstand und ihren Abgang lassungen
-mit.
-§ 56
-1
-Das für das traktandierte Geschäft zuständige Mitglied des Regierungs- Teilnahme
-rates nimmt an den Beratungen des Grossen Rates teil und hat das Recht,
-Anträge zu stellen.
+… 3)
+4
+Die Botschaft beinhaltet Angaben zu folgenden Themenbereichen: 4)
+a) Ausgangslage,
+b) Handlungsbedarf,
+c) Umsetzungsvorschlag,
+d) Rechtsgrundlagen,
+e) Personelle und finanzielle Auswirkungen,
+f) Auswirkungen auf die Wirtschaft,
+g) Auswirkungen auf die Gesellschaft,
+h) Auswirkungen auf die Umwelt,
+i) Auswirkungen auf die Gemeinden,
+k) Auswirkungen auf die Beziehungen zum Bund und zu anderen
+Kantonen.
+
 1) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 2) Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
-3) Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+3) Aufgehoben durch Gesetz vom 4. Dezember 2007, in Kraft seit 1. September
 
-(AGS 2005 S. 203).
+2008 (AGS 2008 S. 205).
+4) Eingefügt durch Gesetz vom 4. Dezember 2007, in Kraft seit 1. September 2008
+
+(AGS 2008 S. 205).
 
 17
 
@@ -947,10 +951,30 @@ Anträge zu stellen.
 
 Geschäftsverkehrsgesetz (GVG)
 
+Rückzug
+einer Vorlage
+
+§ 51
+Der Regierungsrat kann eine Vorlage vor Beginn der Behandlung im Rat
+mit Zustimmung des Büros zurückziehen. Er hat den Rückzug zu
+begründen.
+§§ 52–54 1)
+
+Vernehmlassungen
+
+Teilnahme
+
+§ 55
+Sobald der Regierungsrat Vernehmlassungen an Bundesbehörden verabschiedet hat, teilt er dem Grossen Rat ihren Gegenstand und ihren Abgang
+mit.
+§ 56
+Das für das traktandierte Geschäft zuständige Mitglied des Regierungsrates nimmt an den Beratungen des Grossen Rates teil und hat das Recht,
+Anträge zu stellen.
+2
 Mitarbeiter des Kantons und Sachverständige können auf Wunsch des
 zuständigen Mitgliedes des Regierungsrates und mit Zustimmung des
-Rates an den Verhandlungen teilnehmen. 1)
-2
+Rates an den Verhandlungen teilnehmen. 2)
+1
 
 II. Grossrätliche Kommissionen
 
@@ -963,42 +987,19 @@ zuständigen Departementes einzuladen.
 2
 Die Kommissionen können verwaltungsunabhängige Fachleute oder
 nach Absprache mit dem Departementsvorsteher Mitarbeiter des Kantons
-zur Mitwirkung beiziehen. 2)
+zur Mitwirkung beiziehen. 3)
 3
 Weicht eine Kommission in einem Geschäft von den Anträgen des
 Regierungrates ab, ist dieser spätestens nach Abschluss der Beratungen
 zur Stellungnahme einzuladen.
 
-III. Obergericht
-
-Vorlagen des
-Obergerichtes
-
-§ 58
-1
-Vorlagen des Obergerichtes sind dem Grossen Rat über den Regierungsrat unverändert zum Beschluss vorzulegen. 3)
-2
-Der Regierungsrat kann Bemerkungen und abweichende Anträge formulieren. 4)
-3
-Der Präsident des Obergerichtes ist bei den Beratungen des Rates über
-den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die
-weiteren Vorlagen der richterlichen Behörden anwesend und hat das
-Recht, Anträge zu stellen. Er ist in der Regel auch zu den Sitzungen der
-vorberatenden Kommission einzuladen. 5)
-
-1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+1) Aufgehoben durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 3) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
-
-(AGS 2005 S. 203).
-4) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
-
-(AGS 2005 S. 203).
-5) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 
@@ -1008,27 +1009,55 @@ Geschäftsverkehrsgesetz (GVG)
 
 152.200
 
-Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom
-11. Dezember 1984 1).
+III. Obergericht
+§ 58
+1
+Vorlagen des Obergerichtes sind dem Grossen Rat über den Regierungs- Vorlagen des
+Obergerichtes
+rat unverändert zum Beschluss vorzulegen. 1)
+2
+Der Regierungsrat kann Bemerkungen und abweichende Anträge formulieren. 2)
+3
+Der Präsident des Obergerichtes ist bei den Beratungen des Rates über
+den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die
+weiteren Vorlagen der richterlichen Behörden anwesend und hat das
+Recht, Anträge zu stellen. Er ist in der Regel auch zu den Sitzungen der
+vorberatenden Kommission einzuladen. 3)
 4
+Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom
+11. Dezember 1984 4).
 
 G. Übergangs- und Schlussbestimmungen
 § 59
 Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz wider- Aufhebung
 sprechenden Bestimmungen aufgehoben, insbesondere das Geschäfts- bisherigen Rechts
-reglement des Grossen Rates vom 16. September 1970 2).
+reglement des Grossen Rates vom 16. September 1970 5).
 § 60
 Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem Inkrafttreten
-vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung 3) in
+vom Grossen Rat zu erlassenden Dekret über die Geschäftsordnung 6) in
 Kraft.
 
 Angenommen in der Volksabstimmung vom 2. Dezember 1990.
 Inkrafttreten: 1. August 1991
+1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
-1) SAR 155.100
-2) AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S.
+(AGS 2005 S. 203).
+2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+
+(AGS 2005 S. 203).
+3) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+
+(AGS 2005 S. 203).
+4) SAR 155.100
+5) AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S.
 
 378; Bd. 11 S. 52, 449, 475; Bd. 13 S. 21, 171
-3) AGS Bd. 13 S. 570
+6) AGS Bd. 13 S. 570
 
 19
+
+152.200
+
+20
+
+Geschäftsverkehrsgesetz (GVG)
