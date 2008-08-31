@@ -4,8 +4,8 @@ sr: "641.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289"
 title: "Verordnung vom 15. Dezember 1969 über die Tabakbesteuerung (Tabaksteuerverordnung)"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-1274_1286_1289-20070501-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-1274_1286_1289-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ Verordnung
 641.311
 
 (Tabaksteuerverordnung)
-vom 15. Dezember 1969 (Stand am 1. Mai 2007)
+vom 15. Dezember 1969 (Stand am 1. September 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 48 des Bundesgesetzes vom 21. März 19691 über die Tabakbesteuerung,
+gestützt auf Artikel 48 des Bundesgesetzes vom 21. März 19691
+über die Tabakbesteuerung,
 beschliesst:
 
 Allgemeines
@@ -76,11 +77,13 @@ Steuern
 
 2 Als Zigarren gelten:
 
-a.4 Stumpen, Zigarillos, Kiele, Kopfzigarren, die ganz oder teilweise aus Tabakeinlage bestehen, mit oder ohne Umblatt, mit Deckblatt aus natürlichen Tabakblättern oder aus homogenisiertem Tabak, sofern solche Erzeugnisse
+a.4 Stumpen, Zigarillos, Kiele, Kopfzigarren, die ganz oder teilweise aus Tabakeinlage bestehen, mit oder ohne Umblatt, mit Deckblatt aus natürlichen
+Tabakblättern oder aus homogenisiertem Tabak, sofern solche Erzeugnisse
 nicht nach Absatz 4 Buchstabe b unter den Begriff der Zigaretten fallen;
 b.
 
-Toscani, d. h. Zigarren ohne Umblatt in doppelkonischer Form, nicht gepresst, aus Kentucky- oder ähnlichen Tabaken mit im Stock fermentierter
+Toscani, d. h. Zigarren ohne Umblatt in doppelkonischer Form, nicht
+gepresst, aus Kentucky- oder ähnlichen Tabaken mit im Stock fermentierter
 Einlage, die nach Fertigstellung einer Nachfermentation unterzogen wurden;
 
 c.
@@ -100,15 +103,17 @@ Absatz 2 Buchstabe b des Gesetzes.5
 
 a.
 
-Raucherwaren (Zigaretten im handelsüblichen Sinne), die ganz oder teilweise aus Tabakeinlage bestehen und mit einer Hülle versehen sind, die nicht
-aus natürlichen Tabakblättern hergestellt ist;
+Raucherwaren (Zigaretten im handelsüblichen Sinne), die ganz oder teilweise aus Tabakeinlage bestehen und mit einer Hülle versehen sind, die
+nicht aus natürlichen Tabakblättern hergestellt ist;
 
 b.
 
-zigarettenähnliche, in der Längsrichtung geradlinig zusammengefügte Erzeugnisse, die ganz oder teilweise aus Tabakeinlage bestehen und die eine
+zigarettenähnliche, in der Längsrichtung geradlinig zusammengefügte
+Erzeugnisse, die ganz oder teilweise aus Tabakeinlage bestehen und die eine
 einfache oder doppelte Hülle aufweisen, deren einzige oder äussere Hülle
-aus anderem Material als natürlichen Tabakblättern hergestellt ist. Als zigarettenähnliche Erzeugnisse sind insbesondere auch Tabakstränge sowie ähnlich vorgeformte Produkte zu verstehen, die durch einen einfachen nicht industriellen Vorgang in eine Zigarettenpapierhülse geschoben oder mit einem
-Zigarettenblättchen umhüllt werden können.6
+aus anderem Material als natürlichen Tabakblättern hergestellt ist. Als zigarettenähnliche Erzeugnisse sind insbesondere auch Tabakstränge sowie ähnlich vorgeformte Produkte zu verstehen, die durch einen einfachen nicht
+industriellen Vorgang in eine Zigarettenpapierhülse geschoben oder mit
+einem Zigarettenblättchen umhüllt werden können.6
 
 5 Als Zigarettenpapier gelten die unter den Zolltarifnummern 4813.1000/9000 aufge-
 
@@ -171,8 +176,8 @@ Festsetzung des Steuersatzes und Steuerberechnung9
 1 Die
 
 Hersteller und Importeure von Tabakfabrikaten haben auf Anordnung die
-Kleinhandelspreise der von ihnen hergestellten oder importierten Erzeugnisse sämtlicher Marken sowie für Zigarren und Zigaretten die Durchschnittsgewichte je 1000
-Stück in lagertrockenem Zustand zur Festsetzung des Steuersatzes oder für die
+Kleinhandelspreise der von ihnen hergestellten oder importierten Erzeugnisse sämtlicher Marken sowie für Zigarren und Zigaretten die Durchschnittsgewichte je
+1000 Stück in lagertrockenem Zustand zur Festsetzung des Steuersatzes oder für die
 Kontrolle des Materialverbrauchs mit amtlichem Formular anzumelden. Werden
 nachträglich diese Gewichte oder Preise geändert, die eine neue Festsetzung des
 Steuersatzes zur Folge haben, oder neue Marken eingeführt, ist dies der Oberzolldirektion zu melden, bevor die Ware in den Handel gelangt. Die Oberzolldirektion
@@ -328,7 +333,8 @@ für Rohtabak: die Sorte, die Verwendung und die Beschaffenheit;
 b.
 
 für Tabakfabrikate: die Art, die Marken sowie das Eigengewicht und den
-Kleinhandelspreis der Fabrikate jeder Marke, für Zigarren und Zigaretten zudem die Stückzahl sowie das Eigengewicht je 1000 Stück;
+Kleinhandelspreis der Fabrikate jeder Marke, für Zigarren und Zigaretten
+zudem die Stückzahl sowie das Eigengewicht je 1000 Stück;
 
 c.20 für verbrauchsfertiges Zigarettenpapier: die Anzahl der Heftchen-, Hülsenund Rollenpackungen und die darin enthaltene Anzahl Blättchen oder Hülsen.
 2 Das Eigengewicht je 1000 Zigaretten gemäss Absatz 1 Buchstabe b umfasst das
@@ -338,7 +344,8 @@ Gewicht des Tabakstrangs und das der Hülle auf der Länge des Tabakstrangs.
 IV.21 Bezugsprovision
 Art. 13a
 Die Zollverwaltung erhält 2,5 Prozent der Gesamteinnahmen (Bruttoertrag) als
-Entschädigung für ihren Aufwand beim Vollzug des Bundesgesetzes über die Tabakbesteuerung vom 21. März 1969.
+Entschädigung für ihren Aufwand beim Vollzug des Bundesgesetzes über die
+Tabakbesteuerung vom 21. März 1969.
 
 Dritter Abschnitt: Steuerrückerstattung und Vergütung
 Art. 1422
@@ -385,13 +392,15 @@ a.23 für ausgeführte Tabakfabrikate und Zigarettenpapiere innert eines Jahres
 nach der Ausfuhrveranlagung;
 b.
 
-für Tabakfabrikate und Zigarettenpapiere, die sich noch beim Hersteller befinden oder die dieser vom Tabakwarenhandel zurücknimmt, innert der in
+für Tabakfabrikate und Zigarettenpapiere, die sich noch beim Hersteller
+befinden oder die dieser vom Tabakwarenhandel zurücknimmt, innert der in
 Artikel 24 Absatz 1 Buchstabe b des Gesetzes vorgesehenen Frist;
 
 c.
 
 für Tabakfabrikate und Zigarettenpapiere, die nachweislich im Betrieb des
-Herstellers durch höhere Gewalt oder Zufall vernichtet worden oder unbrauchbar geworden sind, innerhalb eines Monats seit der Feststellung des
+Herstellers durch höhere Gewalt oder Zufall vernichtet worden oder
+unbrauchbar geworden sind, innerhalb eines Monats seit der Feststellung des
 Schadens.
 
 2 Die Oberzolldirektion kann die Rückerstattung ausnahmsweise auch Zwischen-
@@ -416,9 +425,16 @@ Betrag dem Anspruchsberechtigten überwiesen oder gutgeschrieben.
 2 In Fällen gemäss Artikel 15 Absatz 1 Buchstabe c wird die Rückerstattung nur
 gewährt, wenn für die Steuer kein anderweitiger Vergütungsanspruch besteht.
 
-...
 Art. 1726
 
+Vierter Abschnitt: Handelsvorschriften
+Art. 18
+
+Aufsicht über Gross- und Kleinhandel
+
+1 Der Gross- und Kleinhandel mit Tabakfabrikaten und Zigarettenpapier in Blättchen
+
+oder Hülsen untersteht der Aufsicht der Oberzolldirektion, soweit dies zur Sicherung
 23
 24
 25
@@ -438,14 +454,6 @@ Aufgehoben durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 590).
 
 Steuern
 
-Vierter Abschnitt: Handelsvorschriften
-Art. 18
-
-Aufsicht über Gross- und Kleinhandel
-
-1 Der Gross- und Kleinhandel mit Tabakfabrikaten und Zigarettenpapier in Blättchen
-
-oder Hülsen untersteht der Aufsicht der Oberzolldirektion, soweit dies zur Sicherung
 und Überwachung des Zoll- und Steuerbezuges sowie der Durchführung der sonstigen Regelungen des Gesetzes und dieser Verordnung notwendig ist.
 2 Zu diesen Zwecken haben die Gross- und Kleinhändler von Tabakfabrikaten und
 
@@ -477,7 +485,8 @@ Taxierung durch Kommissionen
 1 Der angebotene verarbeitungsfähige Tabak wird durch regionale Kommissionen
 
 auf Grund der Produzentenpreise nach der Qualität der abgelieferten Partien taxiert.
-Diese Kommissionen sind vom Verband der schweizerischen Tabakpflanzervereinigungen (FAPTA) und von der Einkaufsgenossenschaft der Tabakindustrie für Inlandtabak (SOTA) im Einverständnis mit der Oberzolldirektion zu bilden.
+Diese Kommissionen sind vom Verband der schweizerischen Tabakpflanzervereinigungen (FAPTA) und von der Einkaufsgenossenschaft der Tabakindustrie für
+Inlandtabak (SOTA) im Einverständnis mit der Oberzolldirektion zu bilden.
 2 Die Kommissionen bestehen aus einem Obmann und einem oder zwei Vertretern
 
 der FAPTA und der SOTA. Der Obmann wird abwechslungsweise von einer der
@@ -514,7 +523,8 @@ Kontrollmassnahmen
 
 1 Nach abgeschlossener Fermentation des Tabaks einer Ernteperiode hat die Organi-
 
-sation, die von der Tabakindustrie für die Vermittlung des Inlandtabaks an die Hersteller von Tabakfabrikanten eingesetzt ist, der Oberzolldirektion Bericht und Abrechnung mit allen zur Prüfung erforderlichen Belegen zuzustellen über:
+sation, die von der Tabakindustrie für die Vermittlung des Inlandtabaks an die Hersteller von Tabakfabrikanten eingesetzt ist, der Oberzolldirektion Bericht und
+Abrechnung mit allen zur Prüfung erforderlichen Belegen zuzustellen über:
 a.
 
 die den Pflanzern bezahlten Preise;
@@ -625,22 +635,15 @@ Finanzierung
 
 Abgabe von 0,13 Rappen je Zigarette in einen Tabakpräventionsfonds, der von einer
 Präventionsorganisation verwaltet wird.
-2 Die Abgabe wird auf Grund der in der Steuer- oder Zolldeklaration ausgewiesenen
+2 Die Abgabe wird aufgrund der in der Steuerdeklaration oder Zollanmeldung aus-
 
-Mengen berechnet und ist nach den gleichen Bestimmungen wie die Tabaksteuer zu
-entrichten.
-Art. 2835
-Art. 29–3236
+gewiesenen Mengen berechnet und ist nach den gleichen Bestimmungen wie die
+Tabaksteuer zu entrichten.35
+Art. 2836
+Art. 29–3237
 
-Siebenter Abschnitt:37 Schlussbestimmungen
-Art. 32a38
-
-Übergangsbestimmungen der Änderung vom 2. Juli 2003
-
-Bis zum Inkrafttreten einer Verordnung über den Tabakpräventionsfonds wird die in
-Artikel 27 vorgesehene Präventionsabgabe erhoben und in einen Übergangsfonds
-zur nachträglichen Speisung des Tabakpräventionsfonds überwiesen. Der Übergangsfonds wird vom EDI (BAG) in Zusammenarbeit mit dem VBS (BASPO)
-verwaltet.
+Siebenter Abschnitt:38 Schlussbestimmungen
+Art. 32a39
 Art. 33
 
 Inkrafttreten
@@ -649,7 +652,6 @@ Inkrafttreten
 2 Mit dem Inkrafttreten der Verordnung sind alle ihr widersprechenden Vorschriften
 
 aufgehoben, insbesondere:
-1.
 
 33
 34
@@ -659,43 +661,48 @@ aufgehoben, insbesondere:
 37
 38
 39
+40
+41
 
-die Verordnung vom 30. Dezember 194739 betreffend die fiskalische Belastung des Tabaks;
+1.
+
+die Verordnung vom 30. Dezember 194740 betreffend die fiskalische Belastung des Tabaks;
+
+2.
+
+der Bundesratsbeschluss vom 27. Oktober 195041 über die Rückerstattung
+von Zoll und Fabrikationsabgabe auf Tabakrippen;
 
 Fassung gemäss Ziff. I der V vom 2. Juli 2003 (AS 2003 2465).
 Aufgehoben durch Art. 4 Abs. 1 der V vom 15. Mai 1974 über die Änderung der Steuerermässigungen für Zigarren- und Schnittabakhersteller [AS 1974 1021]. Fassung gemäss
 Ziff. I der V vom 2. Juli 2003 (AS 2003 2465).
+Fassung gemäss Ziff. II der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3159).
 Aufgehoben durch Art. 4 Abs. 1 der V vom 15. Mai 1974 über die Änderung der Steuerermässigungen für Zigarren- und Schnittabakhersteller [AS 1974 1021].
 Aufgehoben durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2465).
 Ursprünglich vor Art. 33.
-Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2465).
-[BS 6 228; AS 1952 908, 1954 621, 1957 313, 1958 291 1430, 1959 1631, 1962 463,
-1965 1257, 1967 1320]
+Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2465). Aufgehoben durch
+Ziff. II der V vom 18. Juni 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 3159).
+[BS 6 228; AS 1952 908, 1954 621, 1957 313, 1958 291 1430, 1959 1631,
+1962 463, 1965 1257, 1967 1320]
+In der AS nicht veröffentlicht.
 
 11
 
 641.311
+3.
 
 Steuern
 
-2.
-
-der Bundesratsbeschluss vom 27. Oktober 195040 über die Rückerstattung
-von Zoll und Fabrikationsabgabe auf Tabakrippen;
-
-3.
-
-der Bundesratsbeschluss vom 22. Oktober 195241 über die Rückerstattung
+der Bundesratsbeschluss vom 22. Oktober 195242 über die Rückerstattung
 der Fiskalabgaben auf Tabaklauge zur Herstellung von Nikotin.
 
 3 Die aufgehobenen Vorschriften bleiben anwendbar auf alle während ihrer Gültig-
 
 keitsdauer eingetretenen Tatsachen.
 
-40
-41
+42
 
 12
 
-In der AS nicht veröffentlicht.
 In der AS nicht veröffentlicht.
