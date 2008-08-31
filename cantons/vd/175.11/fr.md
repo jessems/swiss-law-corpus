@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/118048/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/118113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "pdf"
 ---
 
-Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.01.2007 (en vigueur)
+Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.09.2008 (en vigueur)
 
 LOI
 sur les communes
@@ -70,6 +70,7 @@ e. la lutte contre le feu;
 f. les tâches assumées par la commune à ses frais exclusifs, par exemple, les services industriels;
 g. l'octroi de la bourgeoisie;
 h. la fixation des contributions et taxes communales.
+
 Art. 3
 1
 
@@ -78,7 +79,7 @@ cantonales et fédérales.
 Art. 3a 6, 21
 1
 
-Sauf disposition légale contraire, les communes peuvent confier l'exécution de leurs obligations de droit public ¿ un tiers
+Sauf disposition légale contraire, les communes peuvent confier l'exécution de leurs obligations de droit public à un tiers
 ou à une personne morale de droit privé ou de droit public moyennant l'autorisation du conseil général ou communal et du
 Conseil d'Etat.
 
@@ -92,42 +93,37 @@ Du conseil général et du conseil communal
 Art. 4
 Attributions 4, 6, 19, 21
 1
-Le conseil général ou communal délibère sur:
-1.
-le contrôle de la gestion;
-2.
-le projet de budget et les comptes;
-3.
-les propositions de dépenses extra-budgétaires;
-4.
-le projet d'arrêté d'imposition;
-5.
-...
-6.
-l'acquisition et l'aliénation d'immeubles, de droits réels immobiliers et d'actions ou parts de sociétés immobilières.
-L'article 44, chiffre 1, est réservé. Le conseil peut accorder à la municipalité l'autorisation générale de statuer sur les
-aliénations et les acquisitions en fixant une limite;
-6 bis. la constitution de sociétés commerciales, d'associations et de fondations, ainsi que l'acquisition de participations dans
-les sociétés commerciales. Pour de telles acquisitions, le conseil peut accorder à la municipalité une autorisation
-générale, le chiffre 6 s'appliquant par analogie. Une telle autorisation générale est exclue pour les sociétés et autres
-entités citées à l'article 3a;
-7.
-l'autorisation d'emprunter, le conseil pouvant laisser dans les attributions de la municipalité le choix du moment ainsi
-que la détermination des modalités de l'emprunt;
-8.
-l'autorisation de plaider (sous réserve d'autorisations générales qui peuvent être accordées à la municipalité);
-9.
-le statut des fonctionnaires communaux et la base de leur rémunération;
-10.
-les placements (achats, ventes, remplois) de valeurs mobilières qui ne sont pas de la compétence de la municipalité en
-vertu de l'article 44, ch. 2;
-11.
-l'acceptation de legs et de donations (sauf s'ils ne sont affectés d'aucune condition ou charge), ainsi que l'acceptation de
-successions, lesquelles doivent au préalable avoir été soumises au bénéfice d'inventaire;
-12.
-les reconstructions d'immeubles et les constructions nouvelles, ainsi que la démolition de bâtiments;
-13.
-l'adoption des règlements, sous réserve de ceux que le conseil a laissés dans la compétence de la municipalité.
+Le conseil général ou communal délibère sur :
+1. le contrôle de la gestion ;
+2. le projet de budget et les comptes ;
+3. les propositions de dépenses extra-budgétaires ;
+4. le projet d'arrêté d'imposition ;
+5. ...
+6. l'acquisition et l'aliénation d'immeubles, de droits réels immobiliers et
+d'actions ou parts de sociétés immobilières. L'article 44, chiffre 1, est
+réservé. Le conseil peut accorder à la municipalité l'autorisation générale
+de statuer sur les aliénations et les acquisitions en fixant une limite ;
+6 bis.la constitution de sociétés commerciales, d'associations et de fondations,
+ainsi que l'acquisition de participations dans les sociétés commerciales.
+Pour de telles acquisitions, le conseil peut accorder à la municipalité une
+autorisation générale, le chiffre 6 s'appliquant par analogie. Une telle
+autorisation générale est exclue pour les sociétés et autres entités citées à
+l'article 3a ;
+7. l'autorisation d'emprunter, le conseil pouvant laisser dans les attributions
+de la municipalité le choix du moment ainsi que la détermination des
+modalités de l'emprunt ;
+8. l'autorisation de plaider (sous réserve d'autorisations générales qui peuvent
+être accordées à la municipalité) ;
+9. le statut des fonctionnaires communaux et la base de leur rémunération ;
+10. les placements (achats, ventes, remplois) de valeurs mobilières qui ne sont
+pas de la compétence de la municipalité en vertu de l'article 44, ch. 2 ;
+11. l'acceptation de legs et de donations (sauf s'ils ne sont affectés d'aucune
+condition ou charge), ainsi que l'acceptation de successions, lesquelles
+doivent au préalable avoir été soumises au bénéfice d'inventaire ;
+12. les reconstructions d'immeubles et les constructions nouvelles, ainsi que la
+démolition de bâtiments ;
+13. l'adoption des règlements, sous réserve de ceux que le conseil a laissés
+dans la compétence de la municipalité.
 2
 
 Les délégations de compétence prévues aux chiffres 6, 6 bis et 8 sont accordées pour la durée d'une législature, à moins
@@ -165,12 +161,17 @@ Art. 9
 Serment
 1
 Avant d'entrer en fonctions, les membres du conseil général prêtent le serment suivant:
-– «Vous promettez d'être fidèles à la constitution fédérale Aet à la constitution du canton de Vaud B, de maintenir et de
-défendre la liberté et l'indépendance du pays.»
-– «Vous promettez d'exercer votre charge avec conscience, diligence et fidélité, de contribuer au maintien de l'ordre, de la
-sûreté et de la tranquillité publics, d'avoir, dans tout ce qui sera discuté, la justice et la vérité devant les yeux, de veiller
-à la conservation des biens communaux et de remplir avec intégrité et exactitude les diverses fonctions que la loi vous
-attribue ou pourra vous attribuer.»
+– «Vous promettez d'être fidèles à la constitution fédérale Aet à la constitution du canton de Vaud B, de maintenir
+et de défendre la liberté et l'indépendance du pays.»
+– «Vous promettez d'exercer votre charge avec conscience, diligence et fidélité, de contribuer au maintien de
+l'ordre, de la sûreté et de la tranquillité publics, d'avoir, dans tout ce qui sera discuté, la justice et la vérité
+devant les yeux, de veiller à la conservation des biens communaux et de remplir avec intégrité et exactitude les
+diverses fonctions que la loi vous attribue ou pourra vous attribuer.»
+
+175.11
+
+Communes
+
 Art. 10
 Bureau 21
 1
@@ -185,10 +186,6 @@ Il nomme pour la durée de la législature son secrétaire, lequel peut être ch
 3
 
 Il définit la composition du bureau dont font parties au minimum le président et les deux scrutateurs.
-
-175.11
-
-Communes
 
 Art. 11
 1
@@ -267,15 +264,19 @@ Cette décision est prise, en principe, une fois au moins par législature.
 
 SECTION II
 Art. 17
+1
 
 DU CONSEIL COMMUNAL
 
 9, 21
 
-1
-
 Le nombre des membres du conseil communal est fixé selon l'effectif de la population de la commune issu du
 recensement annuel.
+
+175.11
+
+L. communes
+
 2
 
 Le barème suivant en fixe le nombre :
@@ -289,7 +290,6 @@ Jusqu'à 1'000 habitants
 50
 10'001 et plus
 70
-3
 
 Maximum
 45
@@ -297,13 +297,10 @@ Maximum
 85
 100
 
+3
+
 Le conseil communal peut modifier le nombre de ses membres au plus tard le 30 juin de l'année précédant le
 renouvellement intégral des autorités communales.
-
-175.11
-
-L. communes
-
 Art. 18 7, 17, 21 …
 Art. 19 21
 
@@ -395,6 +392,10 @@ de l'huissier.
 
 Cette décision est prise, en principe, une fois au moins par législature.
 
+175.11
+
+Communes
+
 SECTION III
 
 DISPOSITIONS COMMUNES AU CONSEIL GÉNÉRAL ET AU CONSEIL COMMUNAL
@@ -403,20 +404,16 @@ Art. 30
 Droits des conseillers et de la municipalité
 1
 Au conseil général ou communal, le droit d'initiative appartient à tout membre de l'assemblée, ainsi qu'à la municipalité.
-
-175.11
-
-Communes
-
 Art. 31 21
 1
 
 Chaque membre du conseil général ou communal peut exercer son droit d'initiative :
-a. en déposant un postulat, c'est-à-dire en invitant la municipalité à étudier l'opportunité de prendre une mesure ou de faire
-une proposition dans un domaine particulier et de dresser un rapport;
-b. en déposant une motion, c'est-à-dire en chargeant la municipalité de présenter une étude sur un objet déterminé ou un
-projet de décision du conseil général ou communal;
+a. en déposant un postulat, c'est-à-dire en invitant la municipalité à étudier l'opportunité de prendre une mesure ou
+de faire une proposition dans un domaine particulier et de dresser un rapport;
+b. en déposant une motion, c'est-à-dire en chargeant la municipalité de présenter une étude sur un objet déterminé
+ou un projet de décision du conseil général ou communal;
 c. en proposant lui-même un projet de règlement ou un projet de décision du conseil.
+
 Art. 32
 1
 
@@ -434,11 +431,12 @@ Après avoir entendu la municipalité sur la proposition, l'assemblée statue im
 2
 
 Elle peut soit :
-– renvoyer la proposition à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi à la
-municipalité. Le règlement du conseil fixe le nombre de membres nécessaires pour demander le renvoi à une
-commission;
-– prendre en considération immédiatement la proposition et la renvoyer à la municipalité, éventuellement assortie d'un
-délai particulier.
+– renvoyer la proposition à l'examen d'une commission chargée de préaviser sur la prise en considération et le
+renvoi à la municipalité. Le règlement du conseil fixe le nombre de membres nécessaires pour demander le
+renvoi à une commission;
+– prendre en considération immédiatement la proposition et la renvoyer à la municipalité, éventuellement assortie
+d'un délai particulier.
+
 3
 
 L'auteur de la proposition peut la retirer jusqu'à ce que l'assemblée se prononce sur sa prise en considération.
@@ -474,6 +472,11 @@ Les propositions présentées par la municipalité au conseil général ou commu
 nécessairement renvoyées à l'examen d'une commission. La municipalité peut, d'elle-même ou sur demande de la
 commission, se faire représenter dans cette commission, avec voix consultative, par un de ses membres ou, si le règlement
 du conseil l'y autorise, par un fonctionnaire.
+
+175.11
+
+L. communes
+
 Art. 36 6
 
 …
@@ -511,38 +514,36 @@ L'exécution de tout ce qui a été définitivement arrêté par le conseil gén
 
 Celle-ci ne peut, en aucun cas, suspendre de son chef cette exécution.
 
-175.11
-
-L. communes
-
 Art. 42
 1
 
 Les attributions des municipalités s'exercent dans les limites déterminées par les lois et par les règlements communaux.
 Elles concernent spécialement:
 1. l'administration des services publics, y compris celle des services industriels;
-2. l'administration des biens communaux (voir art. 44), l'administration du domaine public et des biens affectés aux
-services publics;
-3. la nomination des fonctionnaires et employés de la commune, la fixation de leur traitement et l'exercice du pouvoir
-disciplinaire (voir art. 4, ch. 9);
+2. l'administration des biens communaux (voir art. 44), l'administration du domaine public et des biens affectés
+aux services publics;
+3. la nomination des fonctionnaires et employés de la commune, la fixation de leur traitement et l'exercice du
+pouvoir disciplinaire (voir art. 4, ch. 9);
 4. les tâches qui leur sont directement attribuées par la législation cantonale.
 Art. 43 22
 1
 
-Dans les limites des compétences de la commune, la police a pour objet:
-1. la sécurité, l'ordre et le repos publics, savoir, entre autres:
+Dans les limites des compétences de la commune, la police a pour objet :
+1.
+
+la sécurité, l'ordre et le repos publics, savoir, entre autres:
 a. la protection des personnes et des biens,
 b. la police des spectacles, divertissements et fêtes,
 c. la police des établissements publics et des débits de boissons alcooliques,
 d. la police de la circulation,
-e. les mesures relatives à la divagation des animaux;
-2. le service du feu;
+e. les mesures relatives à la divagation des animaux ;
+2. le service du feu ;
 3. la salubrité, savoir, notamment:
 a. le contrôle des denrées alimentaires et des objets usuels ainsi que des abattoirs,
 b. les mesures générales relatives à l'hygiène et à la santé des hommes et des animaux,
-c. les mesures relatives à la propreté des voies et places publiques;
-4. la police des inhumations, des incinérations et des cimetières;
-5. la police des moeurs;
+c. les mesures relatives à la propreté des voies et places publiques ;
+4. la police des inhumations, des incinérations et des cimetières ;
+5. la police des moeurs ;
 a. le contrôle de toutes les activités commerciales temporaires ou ambulantes,
 b. la police des foires et marchés,
 c. la protection du travail,
@@ -554,21 +555,31 @@ c. la protection du travail,
 d. l'ouverture et la fermeture des magasins,
 e. le commerce d'occasions,
 f. l'indication des prix,
-g. les appareils à paiement pr¿alable;
-7. le recensement et le contrôle des habitants, la police des étrangers, la délivrance des actes d'origine, la tenue du rôle des
-électeurs;
-8. la police des constructions et la surveillance des chantiers;
-9. la police rurale;
-10. les mesures à prendre en cas de sinistres causés par les forces naturelles;
+g. les appareils à paiement préalable ;
+7. le recensement et le contrôle des habitants, la police des étrangers, la délivrance des actes d'origine, la tenue du
+rôle des électeurs ;
+8. la police des constructions et la surveillance des chantiers ;
+9. la police rurale ;
+10. les mesures à prendre en cas de sinistres causés par les forces naturelles ;
 11. la délivrance des déclarations, attestations et permis.
+
+175.11
+
+Communes
+
 Art. 44 15
 1
 
-L'administration des biens de la commune comprend:
-1. l'administration du domaine privé; la municipalité a toutefois la compétence de statuer sur l'acquisition de servitudes ne
-comportant aucune charge pour la commune; la perception de tout revenu, contribution et taxe;
-2. le placement des capitaux (achats, ventes, remplois); la municipalité peut, sans autorisation spéciale du conseil, faire des
-placements:
+L'administration des biens de la commune comprend :
+1.
+2.
+
+3.
+
+l'administration du domaine privé ; la municipalité a toutefois la compétence de statuer sur l'acquisition de
+servitudes ne comportant aucune charge pour la commune ; la perception de tout revenu, contribution et taxe ;
+le placement des capitaux (achats, ventes, remplois) ; la municipalité peut, sans autorisation spéciale du conseil,
+faire des placements:
 a. à la Caisse d'épargne cantonale vaudoise,
 b. en obligations de la Banque cantonale vaudoise,
 c. sous forme de dépôts auprès de la Banque cantonale vaudoise,
@@ -579,16 +590,13 @@ g. en obligations des communes vaudoises,
 h. en toutes autres valeurs reconnues pupillaires par le Conseil d'Etat A,
 i. en actions de la Banque cantonale vaudoise ou de la Banque nationale suisse,
 j. en prêts hypothécaires en premier rang selon les normes pratiquées par la Banque cantonale vaudoise,
-– la municipalité peut réaliser des valeurs mobilières provenant de legs, donations ou successions, sauf les titres
-d'entreprises dans lesquelles la commune a un intérêt public;
-– la municipalité doit déposer les disponibilités de la commune auprès de la Banque cantonale vaudoise, de la
-Banque nationale suisse ou encore de tout autre établissement agré¿ par le conseil général ou communal;
-3. les dépenses relatives à l'administration de la commune, à la gestion du domaine public et privé et à celle des biens
-affectés aux services publics, dans le cadre du budget et des autres autorisations données par le conseil.
-
-175.11
-
-Communes
+– la municipalité peut réaliser des valeurs mobilières provenant de legs, donations ou successions, sauf
+les titres d'entreprises dans lesquelles la commune a un intérêt public ;
+– la municipalité doit déposer les disponibilités de la commune auprès de la Banque cantonale
+vaudoise, de la Banque nationale suisse ou encore de tout autre établissement agréé par le conseil
+général ou communal ;
+les dépenses relatives à l'administration de la commune, à la gestion du domaine public et privé et à celle des
+biens affectés aux services publics, dans le cadre du budget et des autres autorisations données par le conseil.
 
 Art. 45 3
 1
@@ -617,12 +625,12 @@ Art. 48
 Qualité 21, 25
 1
 Ne peuvent être simultanément membres d'une municipalité :
-a. les conjoints, les personnes liées par un partenariat enregistré ou menant de fait une vie commune, les parents et alliés
-en ligne ascendante ou descendante, ainsi que les frères et soeurs;
-b. les oncles, tantes, neveux et nièces de sang, cousins et cousines germains, dans les communes dont la population excède
-1'000 habitants;
-c. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une
-vie de couple avec elle, dans les communes dont la population excède 1'000 habitants.
+a. les conjoints, les personnes liées par un partenariat enregistré ou menant de fait une vie commune, les parents et
+alliés en ligne ascendante ou descendante, ainsi que les frères et soeurs;
+b. les oncles, tantes, neveux et nièces de sang, cousins et cousines germains, dans les communes dont la
+population excède 1'000 habitants;
+c. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de
+fait une vie de couple avec elle, dans les communes dont la population excède 1'000 habitants.
 Art. 49 21
 1
 
@@ -639,6 +647,11 @@ une vie de couple avec l'un de ces membres.
 Le département en charge des relations avec les communes (ci-après : le département) peut, sur demande de la
 municipalité, autoriser des dérogations à cette règle dans les communes de moins de 400 habitants, en cas de nécessité
 absolue.
+
+175.11
+
+L. communes
+
 3
 
 …
@@ -650,17 +663,13 @@ Le secrétaire de la municipalité ne peut être parent ou allié au syndic au d
 l'article 48 de la présente loi.
 Art. 52 21
 1
-2
 
 Les fonctions de secrétaire de la municipalité sont incompatibles avec celles de conseiller municipal.
 
+2
+
 Le département peut, sur demande de la municipalité, autoriser des dérogations à cette règle dans les communes de moins
 de 400 habitants, en cas de nécessité absolue.
-
-175.11
-
-L. communes
-
 Art. 53 7, 17, 21 …
 Art. 54 17
 
@@ -692,10 +701,10 @@ Art. 62
 Serment
 1
 Avant d'entrer en fonctions, les membres de la municipalité prêtent le serment prescrit à l'article 9, auquel on ajoute:
-– «Vous promettez également d'administrer avec fidélité et impartialité les biens communaux; de ne jamais taire les
-contraventions aux lois, ordonnances et règlements de police qui pourraient venir à votre connaissance; de nommer
-toujours le plus éclairé et le plus propre à l'emploi dont il s'agira; enfin de n'excéder jamais les attributions qui vous sont
-confiées.»
+– «Vous promettez également d'administrer avec fidélité et impartialité les biens communaux; de ne jamais taire
+les contraventions aux lois, ordonnances et règlements de police qui pourraient venir à votre connaissance; de
+nommer toujours le plus éclairé et le plus propre à l'emploi dont il s'agira; enfin de n'excéder jamais les
+attributions qui vous sont confiées.»
 Art. 63
 Vice-présidence 21
 1
@@ -721,7 +730,7 @@ Les décisions sont prises à la majorité; le président prend part au vote; en
 Art. 65a
 Récusation 21
 1
-Un membre de la municipalité ne peut prendre part à une décision lorsqu'il a un intérêt personnel ¿ l'affaire à traiter. Au
+Un membre de la municipalité ne peut prendre part à une décision lorsqu'il a un intérêt personnel à l'affaire à traiter. Au
 besoin, la municipalité statue sur la récusation.
 2
 
@@ -743,18 +752,17 @@ La municipalité peut se diviser en sections ou directions.
 
 Certaines attributions de la municipalité peuvent être réparties à ces sections ou directions.
 
+175.11
+
+Communes
 3
 
 Cette répartition peut faire l'objet soit d'un règlement ou d'une décision de la municipalité, soit d'un règlement pris par le
 conseil général ou communal.
 4
 
-Celui qui est au bénéfice d'une compétence au sens des alinéas qui pr¿cèdent peut, sous sa responsabilité, déléguer cette
+Celui qui est au bénéfice d'une compétence au sens des alinéas qui précèdent peut, sous sa responsabilité, déléguer cette
 compétence de cas en cas.
-
-175.11
-
-Communes
 
 SECTION III
 
@@ -838,6 +846,11 @@ Art. 73
 
 Le syndic préside la municipalité. Le syndic ou, à son défaut, le vice-président convoque la municipalité de son chef ou à
 la demande de la moitié des autres membres.
+
+175.11
+
+L. communes
+
 Art. 74
 1
 
@@ -848,11 +861,6 @@ Art. 75
 
 Le syndic surveille la rédaction et la tenue à jour du procès-verbal et, en général, tout le travail du secrétaire. Il veille aussi
 à la conservation et à la bonne tenue des archives communales.
-
-175.11
-
-L. communes
-
 Art. 76
 1
 
@@ -875,7 +883,7 @@ est tenu de la signaler immédiatement au juge informateur A.
 2
 
 Il prend les mesures conservatoires indispensables à la sauvegarde des preuves, surtout de celles dont les traces peuvent
-disparaître; il en dresse un procès-verbal, qu'il remet sans délai au juge informateur.
+disparaître ; il en dresse un procès-verbal, qu'il remet sans délai au juge informateur.
 Art. 78
 1
 
@@ -926,6 +934,11 @@ Rôle du préfet
 Avant de procéder à l'installation, le préfet s'assure, par l'inspection du tableau des citoyens assermentés s'il s'agit d'un
 conseil général, ou par les procès-verbaux d'élection s'il s'agit d'un conseil communal ou d'une municipalité, de la régularité
 de l'admission des citoyens qui se présentent et il fait inscription de cette reconnaissance au registre.
+
+175.11
+
+Communes
+
 Art. 87
 1
 
@@ -937,11 +950,6 @@ Assermentation
 1
 Le préfet donne ensuite lecture de la promesse prescrite par l'article 9, complétée pour la municipalité par l'article 62. A
 l'appel de son nom, chaque membre lève la main et dit: «Je le promets.»
-
-175.11
-
-Communes
-
 Art. 89
 1
 
@@ -1013,6 +1021,11 @@ Art. 93c 6, 18
 Le rapport de la municipalité sur la gestion, les comptes arrêtés au 31 décembre précédent, accompagnés cas échéant du
 rapport-attestation du réviseur, sont remis au conseil général ou communal au plus tard le 31 mai de chaque année et
 renvoyés à l'examen d'une commission.
+
+175.11
+
+L. communes
+
 Art. 93d 6, 18
 1
 
@@ -1028,10 +1041,6 @@ Art. 93f 6, 18
 1
 
 La municipalité est entendue sur la gestion et les comptes.
-
-175.11
-
-L. communes
 
 Art. 93g 18
 1
@@ -1068,7 +1077,7 @@ au sort est réglée par la LEDP A.
 Art. 96 21
 1
 
-Si une alliance au degré prohibé au sens des articles 12, alinéa 2, 48, 50 et 51 vient à se former en cours de p¿riode entre
+Si une alliance au degré prohibé au sens des articles 12, alinéa 2, 48, 50 et 51 vient à se former en cours de période entre
 le président et le secrétaire d'un conseil général ou d'un conseil communal ou entre deux membres d'une municipalité ou
 entre le boursier et l'un des membres de la municipalité ou entre le syndic et le secrétaire municipal, le dernier arrivé est
 réputé démissionnaire.
@@ -1079,7 +1088,7 @@ Les membres des conseils généraux, des conseils communaux et des municipalité
 domicile, aux termes du Code civil A, dans la commune où ils exercent leurs fonctions.
 2
 
-S'ils perdent la qualité d'électeurs, ils sont réputés démissionnaires; la municipalité en informe imm¿diatement le bureau
+S'ils perdent la qualité d'électeurs, ils sont réputés démissionnaires ; la municipalité en informe immédiatement le bureau
 du conseil.
 3
 
@@ -1103,6 +1112,10 @@ Art. 99
 
 Le bureau du conseil général ou communal, respectivement la municipalité, donne l'avertissement et prononce l'amende.
 
+175.11
+
+Communes
+
 Art. 100
 1
 
@@ -1110,12 +1123,8 @@ Lorsque le conseil général ou communal, la municipalité ou un membre de ces a
 trouvant dans la salle, le coupable est expulsé par les agents de la force publique.
 2
 
-S'il s'agit d'un fait paraissant constituer un délit, procès-verbal est dressé; la cause est instruite et jugée selon les règles de
+S'il s'agit d'un fait paraissant constituer un délit, procès-verbal est dressé ; la cause est instruite et jugée selon les règles de
 la procédure pénale A.
-
-175.11
-
-Communes
 
 Chapitre VII
 Art. 101 2
@@ -1207,6 +1216,11 @@ Département des finances. Celui-ci surseoit à statuer jusqu'à l'expiration de
 
 Quand la rectification des limites territoriales est liée à une procédure d'expropriation, l'autorité cantonale qui ordonne
 l'expropriation est compétente pour assurer en même temps l'application du présent article.
+
+175.11
+
+L. communes
+
 b) Modifications par décision de l'autorité cantonale 6
 Art. 104e
 1
@@ -1214,24 +1228,19 @@ Aux conditions fixées à l'article 104f, une modification des limites territori
 deux ou plusieurs communes dans les cas suivants:
 1. quand cette modification est étroitement liée à la réalisation de travaux qui présentent un intérêt général;
 2. quand elle est indispensable pour prévenir ou pour faire cesser un conflit de compétence entre communes.
-
-175.11
-
-L. communes
-
 Art. 104f 6
 1
 
 Toutefois, une modification des limites territoriales conforme à l'article 104e ne peut avoir lieu qu'aux conditions
 suivantes:
 1. les communes doivent avoir été sollicitées d'adopter conventionnellement la modification proposée;
-2. dans le cas de l'article 104e, chiffre1, la modification doit être indispensable à la réalisation des travaux dont il s'agit ou
-en être la conséquence nécessaire;
-3. le ou les fragments de territoire qui passent d'une commune à une autre doivent être relativement minimes, tant en
-chiffres absolus que par rapport à la superficie totale de la commune cédante; on tiendra compte, le cas échéant, de
-diminutions territoriales imposées à la commune ou consenties par elle antérieurement;
-4. l'autorité compétente doit s'assurer que le ou les fragments de territoire dont il s'agit n'ont pas une valeur idéale pour la
-commune cédante, notamment en tant que site historique.
+2. dans le cas de l'article 104e, chiffre1, la modification doit être indispensable à la réalisation des travaux dont il
+s'agit ou en être la conséquence nécessaire;
+3. le ou les fragments de territoire qui passent d'une commune à une autre doivent être relativement minimes, tant
+en chiffres absolus que par rapport à la superficie totale de la commune cédante; on tiendra compte, le cas
+échéant, de diminutions territoriales imposées à la commune ou consenties par elle antérieurement;
+4. l'autorité compétente doit s'assurer que le ou les fragments de territoire dont il s'agit n'ont pas une valeur idéale
+pour la commune cédante, notamment en tant que site historique.
 Art. 104g 6
 1
 
@@ -1286,6 +1295,11 @@ existante.
 
 Un tel fractionnement exige au préalable une décision du conseil général ou communal, que le Grand Conseil est appelé à
 ratifier par décret. Cette décision ne peut pas être soustraite au référendum.
+
+175.11
+
+Communes
+
 Art. 107 6, 20 …
 
 Chapitre IXbis
@@ -1307,9 +1321,6 @@ d. fédération de communes;
 e. agglomération;
 f. personnes morales de droit privé.
 
-175.11
-
-Communes
 3
 
 L'article 3a est réservé.
@@ -1378,7 +1389,10 @@ diligente, conformément aux dispositions du concordat intercantonal sur l'arbit
 
 Cette règle s'applique par analogie aux actes découlant de la décision de l'article106, alinéa 2.
 
+175.11
 Chapitre XI
+
+L. communes
 
 Associations de communes 6
 
@@ -1404,11 +1418,6 @@ commune.
 
 Après que chaque commune aura adhéré aux statuts, ceux-ci seront soumis à l'approbation du Conseil d'Etat qui en
 vérifiera la légalité. Le Conseil d'Etat accorde ou refuse son approbation.
-
-175.11
-
-L. communes
-
 3
 
 L'approbation du Conseil d'Etat donne existence légale à l'association et confère à celle-ci la personnalité morale de droit
@@ -1427,21 +1436,22 @@ Les statuts doivent déterminer:
 3. Le lieu où l'association a son siège;
 4. La tâche ou les tâches principales assumées par l'ensemble des communes membres;
 5. La tâche ou les tâches optionnelles et l'énumération des communes qui y participent;
-6. La représentation des communes au conseil intercommunal et l'autorité de nomination des délégués et cas échéant de
-leurs suppléants (conseil général ou communal et/ou municipalité);
+6. La représentation des communes au conseil intercommunal et l'autorité de nomination des délégués et cas
+échéant de leurs suppléants (conseil général ou communal et/ou municipalité);
 7. Les règles relatives à la convocation des délégués;
 8. La composition du comité de direction et la qualité de ses membres;
 9. Les compétences respectives du conseil intercommunal et du comité de direction;
-10. La proportion dans laquelle les communes associées participent à la constitution du capital de dotation et au bénéfice ou
-déficit éventuel de l'association;
+10. La proportion dans laquelle les communes associées participent à la constitution du capital de dotation et au
+bénéfice ou déficit éventuel de l'association;
 11. Les ressources de l'association;
-12. Le mode de répartition des charges financières entre les communes membres, selon qu'il s'agit de tâches principales ou
-de tâches optionnelles;
-13. La possibilité pour l'association d'emprunter, le plafond des emprunts d'investissements devant toutefois être précisé;
-14. La possibilité pour l'association d'offrir des prestations à d'autres associations, fédérations, agglomérations ou à d'autres
-communes par contrat de droit administratif;
-15. Les conditions à observer pour l'admission de nouvelles communes et pour le retrait d'une commune, y compris les
-droits et obligations de la commune sortante;
+12. Le mode de répartition des charges financières entre les communes membres, selon qu'il s'agit de tâches
+principales ou de tâches optionnelles;
+13. La possibilité pour l'association d'emprunter, le plafond des emprunts d'investissements devant toutefois être
+précisé;
+14. La possibilité pour l'association d'offrir des prestations à d'autres associations, fédérations, agglomérations ou à
+d'autres communes par contrat de droit administratif;
+15. Les conditions à observer pour l'admission de nouvelles communes et pour le retrait d'une commune, y compris
+les droits et obligations de la commune sortante;
 16. Lesrègles concernant la dissolution de l'association, le sort des biens et celui de ses dettes.
 Art. 116
 Organes 14, 21
@@ -1467,6 +1477,9 @@ général, il est de la même durée que celui des conseillers municipaux.
 
 La désignation des délégués a lieu au début de chaque législature communale, sauf dispositions contraires des statuts.
 
+175.11
+
+Communes
 3
 
 Les délégués peuvent être révoqués par l'autorité qui les a nommés.
@@ -1501,15 +1514,10 @@ Pour les décisions relatives aux tâches optionnelles, seuls les délégués de
 Sauf disposition contraire des statuts, les décisions se prennent à la majorité simple.
 
 Art. 120a
-Référendum 6, 21
+Initiative et référendum 6, 21, 26
 1
-Les décisions du conseil intercommunal sont susceptibles de référendum dans les cas et aux conditions prévus aux articles
-112 et suivants de la loi sur l'exercice des droits politiques A.
-
-175.11
-
-Communes
-
+Les droits d'initiative et de référendum s'exercent dans les cas et aux conditions prévus par la législation sur les droits
+politiques A.
 Art. 121
 Comité de direction 14
 1
@@ -1588,6 +1596,11 @@ donne son préavis.
 
 Le comité de direction fournit à la commission de gestion de l'association tous les documents et renseignements
 nécessaires à l'exercice de sa mission.
+
+175.11
+
+L. communes
+
 Art. 125b 14
 1
 
@@ -1626,11 +1639,6 @@ Art. 126
 Modification des statuts 6, 14, 21
 1
 Les statuts peuvent être modifiés par décision du conseil intercommunal.
-
-175.11
-
-L. communes
-
 2
 
 Cependant, la modification des buts principaux ou des tâches principales de l'association, la modification des règles de
@@ -1697,6 +1705,10 @@ sa gestion est soumise et les modalités de règlement des litiges éventuels.
 Pour la conclusion d'ententes intercommunales, sans personnalité morale, au sens de l'article 110, avec une ou des
 communes d'un autre canton, l'approbation du Conseil d'Etat est nécessaire.
 
+175.11
+
+Communes
+
 Chapitre XIbis
 
 Fédérations de communes 21
@@ -1735,10 +1747,6 @@ c. la commission de gestion.
 Le conseil de fédération est composé de délégués des communes membres de la fédération. Ils sont élus par le conseil
 général ou communal de la commune qu'ils représentent. Ils doivent être membres de cette autorité ou conseillers
 municipaux.
-
-175.11
-
-Communes
 3
 
 Le comité de fédération est composé de trois membres au moins. Il est élu par le conseil de fédération. Les membres du
@@ -1776,6 +1784,7 @@ communale, en particulier des tâches propres au milieu urbain.
 L'agglomération est composée de communes urbaines contiguës qui :
 a. ont en commun une ville-centre au moins, et
 b. sont étroitement liées entre elles, notamment des points de vue urbanistique, économique et socio-culturel.
+
 Art. 128h
 Organes 21
 1
@@ -1788,6 +1797,10 @@ Droit applicable 21
 1
 Au surplus, les dispositions relatives aux fédérations de communes, y compris l'article 128b, s'appliquent par analogie aux
 agglomérations.
+
+175.11
+
+L. communes
 
 Chapitre XIquaterAssociations et fondations de droit privé 21
 Art. 128j 21
@@ -1830,10 +1843,6 @@ Art. 130
 
 Le décret détermine le territoire et la dénomination de la fraction de commune.
 
-175.11
-
-L. communes
-
 Art. 131
 1
 
@@ -1874,6 +1883,10 @@ Art. 136 2, 10
 
 Les dispositions qui régissent l'élection des organes de la commune s'appliquent par analogie à l'élection des organes de la
 fraction.
+
+175.11
+
+Communes
 
 Chapitre XIII
 
@@ -1925,8 +1938,6 @@ Art. 140
 
 Le département en charge des relations avec les communes Adirige l'activité des autorités inférieures de surveillance. Il
 coordonne l'activité des autres départements en matière de surveillance des communes.
-
-Communes
 2
 
 Il peut adresser aux autorités communales des recommandations ou des avertissements.
@@ -1934,8 +1945,6 @@ Il peut adresser aux autorités communales des recommandations ou des avertissem
 3
 
 Il n'a de pouvoirs de décision et de direction que dans les cas expressément prévus par la loi.
-
-175.11
 
 Art. 140a 6, 8, 23…
 23
@@ -1969,6 +1978,11 @@ Immeubles 6, 21
 1
 Les décisions communales portant aliénation d'immeubles ou de droits réels immobiliers doivent être communiquées au
 préfet. Il en est de même des décisions portant aliénation d'actions ou parts de sociétés immobilières.
+
+175.11
+
+L. communes
+
 2
 
 …
@@ -1984,7 +1998,7 @@ Au début de chaque législature, les communes déterminent dans le cadre de la 
 d'endettement. Elles en informent le département en charge des relations avec les communes qui en prend acte.
 2
 
-Lorsque le plafond d'endettement est modifié en cours de législature, il fait l'objet d'une demande d'autorisation aupr¿s du
+Lorsque le plafond d'endettement est modifié en cours de législature, il fait l'objet d'une demande d'autorisation auprès du
 Conseil d'Etat qui examine la situation financière de la commune.
 3
 
@@ -2028,11 +2042,6 @@ Surveillance de l'Etat sur les collaborations intercommunales et les fractions d
 1
 Les dispositions du présent chapitre s'appliquent par analogie à la surveillance de l'Etat sur les fractions de communes, les
 associations et les fédérations de communes et les agglomérations.
-
-175.11
-
-L. communes
-
 2
 
 Si ces entités comprennent des communes de districts différents, le préfet compétent sera celui du district où l'entité a son
@@ -2064,15 +2073,19 @@ Le Conseil d'Etat, après enquête, met sous régie toute commune dont les autor
 
 S'écartent notamment de leurs devoirs, les autorités qui, soit sciemment, soit par imprudence ou négligence graves, soit
 par des imprudences ou des négligences répétées ont, par acte ou par abstention:
-– contrevenu aux lois, aux règlements ou, dans les cas expressément prévus par la loi, aux ordres donnés par le Conseil
-d'Etat;
-– diminué dans une grave mesure l'actif de la caisse communale, de fondations, legs, caisses, etc., ou de tous autres biens
-administrés par les autorités communales;
+– contrevenu aux lois, aux règlements ou, dans les cas expressément prévus par la loi, aux ordres donnés par le
+Conseil d'Etat;
+– diminué dans une grave mesure l'actif de la caisse communale, de fondations, legs, caisses, etc., ou de tous
+autres biens administrés par les autorités communales;
 – ou mis en péril l'équilibre des finances communales, de fondations, legs, caisses, etc., ou de tous autres biens
 administrés par les autorités communales.
 3
 
 L'article 139a est réservé.
+
+Communes
+
+175.11
 
 Art. 151
 1
@@ -2121,11 +2134,6 @@ Contrôle 21
 Le Conseil d'Etat contrôle l'activité du conseil de régie, par l'intermédiaire du département en charge des relations avec les
 communes. Ce département peut donner des directions au conseil de régie. Il peut en tout temps, mais sous réserve des
 droits des tiers, suspendre, annuler ou réformer, pour illégalité, les mesures prises par le conseil de régie.
-
-175.11
-
-Communes
-
 Art. 158
 Rôle du conseil de régie
 1
@@ -2164,6 +2172,11 @@ Art. 161
 En cas d'inobservation des articles 159 et 160, le Conseil d'Etat a le droit de modifier les décisions qui auraient été prises
 par le conseil général ou communal, de les annuler ou de prendre, en lieu et place de celui-ci, les arrêtés ou règlements
 nécessaires.
+
+175.11
+
+L. communes
+
 Art. 162
 Intervention du Conseil d'Etat
 1
@@ -2213,10 +2226,6 @@ Art. 166
 
 Le Conseil d'Etat fait rapport au Grand Conseil, lequel, dans sa prochaine session, confirme ou révoque la mesure prise.
 
-175.11
-
-L. communes
-
 Art. 167
 Commission de contrôle et commissaire
 1
@@ -2249,6 +2258,11 @@ ou indirectement les finances de la commune, un droit illimité d'investigation 
 
 Elle peut assister ou se faire représenter par un de ses membres aux séances de la municipalité. Elle y a voix consultative
 et droit d'initiative. Elle peut requérir communication ou copie, sans frais, des procès-verbaux et des pièces utiles.
+
+175.11
+
+Communes
+
 Art. 172
 1
 
@@ -2294,10 +2308,6 @@ Art. 177
 
 La commission de contrôle a la faculté de faire, dans les dix jours, opposition à toute décision d'une autorité communale.
 L'exécution de la décision est alors suspendue.
-
-175.11
-
-Communes
 2
 
 La municipalité ou, s'il s'agit d'une mesure du conseil général ou communal, ce conseil peut décider, dans sa prochaine
@@ -2336,6 +2346,11 @@ Art. 180
 
 Le Conseil d'Etat a le droit, dans un but d'économies, de dispenser, pour un temps déterminé, la commune sous régie ou
 sous contrôle de certaines de ses obligations légales.
+
+175.11
+
+L. communes
+
 Art. 181
 Référendum
 1
@@ -2367,330 +2382,308 @@ Art. 184
 1
 
 Le code rural du 22 novembre 1911 est complété comme il suit:
-a. Dans le cas où l'on est menacé d'un dommage, le syndic peut permettre les travaux de la campagne les dimanches et
-jours de fêtes religieuses.
+a. Dans le cas où l'on est menacé d'un dommage, le syndic peut permettre les travaux de la campagne les
+dimanches et jours de fêtes religieuses.
+
 Art. 185
 1
 
 La loi du 27 janvier 1920 sur les préfets est modifiée comme il suit:
-a. Les préfets ont le droit d'assister aux délibérations des conseils communaux et généraux, mais avec voix consultative
-seulement.
+a. Les préfets ont le droit d'assister aux délibérations des conseils communaux et généraux, mais avec voix
+consultative seulement.
+
+Communes
 
 175.11
-
-L. communes
 
 Art. 186
 1
 
-La loi sur l'exercice des droits politiques (LEDP) du 17 novembre 1948 est modifiée comme il suit:
-Art. Dans les communes qui ont un conseil communal, l'élection des membres et des suppléants a lieu en deux séries. Les
-55.- membres du conseil sont élus au scrutin de liste à la majorité absolue au premier tour et à la majorité relative au second
-tour. En cas d'égalité des suffrages, le sort décide (art. 93).
-– Les suppléants sont élus en un tour unique de scrutin à la majorité relative.
-– Il est pourvu aux vacances conformément à la loi sur les communes.
-– Les articles 62 et suivants règlent le dépôt des listes, les articles 76 à 81 le dépouillement du scrutin et l'attribution
-des sièges, et les articles 94 et suivants la proclamation des résultats.
-Election
-tacite
-selon
-le
-système
-majoritaire
-Art. Lors d'élections générales (deuxième tour de scrutin) et lors d'élections complémentaires (premier et deuxième tours de
-60.- scrutin) ayant lieu selon le système majoritaire, si le nombre des candidats dont les noms ont été déposés est égal à celui
-des sièges à repourvoir, ces candidats sont proclamés élus tacitement.
-– Lorsque le nombre des suppléants présentés aux élections générales ou complémentaires est égal ou inférieur au
-nombre de sièges à repourvoir, il n'y a pas lieu à élection.
-– Le bureau de l'assemblée de commune pour les élections communales, le bureau de cercle pour les élections au
-Grand Conseil, et le Conseil d'Etat pour les autres élections les proclament élus. L'arrêté de convocation est rapporté
-par l'autorité qui l'a pris.
-– Si le nombre des candidats de toutes les listes réunies est inférieur à celui des sièges à repourvoir, ces candidats sont
-proclamés ¿lus tacitement. Les sièges restants font l'objet d'une élection complémentaire.
-– Cette disposition ne s'applique pas aux élections des membres des municipalités des communes ayant un conseil
-général.
+La loi sur l'exercice des droits politiques (LEDP) du 17 novembre 1948 est modifiée comme il suit :
+Art. 55.Dans les communes qui ont un conseil communal, l'élection des
+membres et des suppléants a lieu en deux séries. Les membres
+du conseil sont élus au scrutin de liste à la majorité absolue au
+premier tour et à la majorité relative au second tour. En cas
+d'égalité des suffrages, le sort décide (art. 93).
+– Les suppléants sont élus en un tour unique de
+scrutin à la majorité relative.
+– Il est pourvu aux vacances conformément à la loi
+sur les communes.
+– Les articles 62 et suivants règlent le dépôt des
+listes, les articles 76 à 81 le dépouillement du
+scrutin et l'attribution des sièges, et les articles 94 et
+suivants la proclamation des résultats.
+Election tacite
+selon le
+système majoritaire
+Art. 60.Lors d'élections générales (deuxième tour de scrutin) et lors
+d'élections complémentaires (premier et deuxième tours de
+scrutin) ayant lieu selon le système majoritaire, si le nombre des
+candidats dont les noms ont été déposés est égal à celui des
+sièges à repourvoir, ces candidats sont proclamés élus
+tacitement.
+– Lorsque le nombre des suppléants présentés aux
+élections générales ou complémentaires est égal ou
+inférieur au nombre de sièges à repourvoir, il n'y a
+pas lieu à élection.
+– Le bureau de l'assemblée de commune pour les
+élections communales, le bureau de cercle pour les
+élections au Grand Conseil, et le Conseil d'Etat
+pour les autres élections les proclament élus.
+L'arrêté de convocation est rapporté par l'autorité
+qui l'a pris.
+– Si le nombre des candidats de toutes les listes
+réunies est inférieur à celui des sièges à repourvoir,
+ces candidats sont proclamés élus tacitement. Les
+sièges restants font l'objet d'une élection
+complémentaire.
+– Cette disposition ne s'applique pas aux élections des
+membres des municipalités des communes ayant un
+conseil général.
 Exceptions
-Art. Ne sont pas susceptibles de référendum les décisions par lesquelles le conseil communal rejette un projet ou une
-116.- proposition en maintenant l'état des chose existant et, en outre:
+Art. 116.Ne sont pas susceptibles de référendum les décisions par
+lesquelles le conseil communal rejette un projet ou une
+proposition en maintenant l'état des chose existant et, en outre:
 1)
-les nominations et les élections;
-1 bis) la détermination du nombre des membres de la municipalité;
+les nominations et les élections ;
+1 bis) la détermination du nombre des membres de la
+municipalité ;
 2) à 7) sans changements.
 Art. 187
 1
 
 Sont abrogées:
 1. La loi du 21 novembre 1850 sur les émoluments des municipalités;
-2. La loi du 18 mai 1876 sur les attributions et la compétence des autorités communales modifiée par les lois du 27 août
-1896, du 22 novembre 1899, du 14 mai 1907, du 23 avril 1923 et du 8 septembre 1954;
-3. La loi du 16 septembre 1885 sur l'organisation des autorités communales modifiée par les lois du 2 septembre 1908, du
-19 mai 1920, du 1er septembre 1941 et du 8 septembre 1954;
+2. La loi du 18 mai 1876 sur les attributions et la compétence des autorités communales modifiée par les lois du
+27 août 1896, du 22 novembre 1899, du 14 mai 1907, du 23 avril 1923 et du 8 septembre 1954;
+3. La loi du 16 septembre 1885 sur l'organisation des autorités communales modifiée par les lois du 2 septembre
+1908, du 19 mai 1920, du 1er septembre 1941 et du 8 septembre 1954;
 4. La loi du 25 novembre 1936 concernant la mise sous régie et la mise sous contrôle des communes;
-5. La loi du 1er décembre 1919 donnant aux autorités communales les compétences nécessaires pour fixer l'heure de
-fermeture des magasins;
+5. La loi du 1er décembre 1919 donnant aux autorités communales les compétences nécessaires pour fixer l'heure
+de fermeture des magasins;
 6. Toutes dispositions contraires à la présente loi.
+
 Art. 188
 1
 
 Le Conseil d'Etat est chargé de l'exécution de la présente loi qui entrera en vigueur le 1er juillet 1956.
 
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (LC)
+Tableau des modifications ( LC )
 
 175.11
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers actes liés
+Etat au 01.09.2008
 
 Loi sur les communes (LC)
-lien vers acte en vigueur
-
 du 28.02.1956
 
 (RA/FAO 1956 29)
 
-(RA/FAO 1956 29)
-
-Entrée en vigueur le 01.07.1956
+ev le 01.07.1956
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 30.08.1955 pm 801
 
-20.02.1956 pm 933, 21 02.1956 am 978
+1er débat :
+20.02.1956 pm 933, 21
+02.1956 am 978
 
+2ème débat :
 27.02.1956 pm 1195
 
+3ème débat :
 28.02.1956 pm 1256
 
 175.11-01
 
-(RA/FAO 1957 182)
-
-modif. en bloc le 02.09.1957
+modif. en
 
 (RA/FAO 1957 182)
 
 ev le 10.09.1957
 
+(RA/FAO 1956 29)
+
+(RA/FAO 1957 182)
+
+bloc le 02.09.1957
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 27.08.1957 pm 1158
 
+1er débat :
 27.08.1957 pm 1162
 
+2ème débat :
 02.09.1957 pm 1221
 
 Art.
 183bis
 
-Alinéa(s)
-
 En vigueur le
-
-175.11-02
-
-modif. en bloc le 16.05.1961
 
 Etat
 Modification
 
+Alinéa(s)
+
+175.11-02
+
+modif. en
+
 (RA/FAO 1961 197)
 
-historique article
+historique
 
 ev le 02.06.1961
 
 (RA/FAO 1961 197)
 
+bloc le 16.05.1961
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 10.05.1961 am 310
 
+1er débat :
 10.05.1961 am 333
 
+2ème débat :
 16.05.1961 am 499, 501
 
 Modifiés par loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents
-
 Art.
-101
-102
-103
-136
-182
-
 Alinéa(s)
-
 En vigueur le
-
 Etat
 Abrogation
+101
 Abrogation
-Modification
-Abrogation
-Modification
-
+102
 1
+Modification
+103
+Abrogation
+136
+Modification
+182
 
 175.11-03
 
+modif. en
+
 (RA/FAO 1969 232)
-
-modif. en bloc le 17.11.1969
-
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.04.1970
 
+historique
+historique
+historique
+historique
+historique
+
 (RA/FAO 1969 232)
 
+bloc le 17.11.1969
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 10.11.1969 pm 31, 40
 
+1er débat :
 10.11.1969 pm 109
 
+2ème débat :
 17.11.1969 pm 264, 265
 
 Modifiés par la loi du 17.11.1969 sur les sentences municipales
-
 Art.
-45
-70
-
 Alinéa(s)
+En vigueur le
+Etat
+Modification
+45
+Modification
+70
 
 175.11-04
 
-En vigueur le
-
-modif. en bloc le 23.02.1972
-
-Etat
-Modification
-Modification
+modif. en
 
 (RA/FAO 1972 64)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.04.1972
 
 (RA/FAO 1972 64)
 
+bloc le 23.02.1972
 EMPL :
-
 1er débat :
+15.02.1972 pm 954,956,964 15.02.1972 pm 977
 
 2ème débat :
-
-15.02.1972 pm 954,956,964
-
-15.02.1972 pm 977
-
 23.02.1972 am 1222
 
 Révision liée au transfert de compétences du Conseil d'Etat aux Départements
-
 Art.
-4
-
 Alinéa(s)
-1 ch.6
-
 En vigueur le
-
 Etat
+1 ch.6
 Modification
-
-historique article
+4
 
 175.11-05
 
-modif. en bloc le 25.11.1974
+modif. en
 
 (RA/FAO 1974 279)
 
-(RA/FAO )
+historique
 
 ev le 25.11.1974
 
+bloc le 25.11.1974
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 19.11.1974 pm 159
 
+1er débat :
 19.11.1974 pm 196
 
+2ème débat :
 25.11.1974 pm 312
 
 Art.
 2
 
-Alinéa(s)
-2c
-
-175.11-06
-
 En vigueur le
-
-modif. en bloc le 27.05.1975
 
 Etat
 Modification
 
-(RA/FAO 1975 92)
+Alinéa(s)
+2c
 
-historique article
+historique
+
+175.11-06
+
+modif. en
+
+(RA/FAO 1975 92)
 
 ev le 10.06.1975
 
 (RA/FAO 1975 92)
 
+bloc le 27.05.1975
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.05.1975 am 145
 
-06.05.1975 am 236 12.05.1975 pm 251
+1er débat :
+06.05.1975 am 236
+12.05.1975 pm 251
 
+2ème débat :
 27.05.1975 am 725
 
 Art.
@@ -2737,6 +2730,73 @@ C10BIS
 123
 124
 125
+126
+127
+128
+128a
+128b
+140a
+140b
+142
+142
+144
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+Introduction
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Abrogation
+Introduction
 
 Alinéa(s)
 
@@ -2749,151 +2809,93 @@ Alinéa(s)
 2
 2
 
-En vigueur le
-
-Etat
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Introduction
-Abrogation
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-Introduction
-
-126
-127
-128
-128a
-128b
-140a
-140b
-142
-142
-144
-
 1
 3
 2
 
 175.11-07
 
-modif. en bloc le 24.11.1980
+modif. en
 
 (RA/FAO 1980 370)
 
-(RA/FAO 1980 370)
-
-ev le 01.03.1981
-
+bloc le 24.11.1980
 EMPL :
+17.11.1980 pm 239
+18.11.1980 am 282
 
 1er débat :
-
-2ème débat :
-
-17.11.1980 pm 239 18.11.1980 am 282
-
 18.11.1980 pm 323
 
+2ème débat :
 24.11.1980 pm 461
 
 Art.
+
+En vigueur le
+
+Etat
+
+Alinéa(s)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.03.1981
+
+(RA/FAO 1980 370)
+
 18
 47
 53
@@ -2906,7 +2908,6 @@ Art.
 84
 92
 
-Etat
 Modification
 Introduction
 Modification
@@ -2919,117 +2920,107 @@ Modification
 Abrogation
 Modification
 
-Alinéa(s)
-
-En vigueur le
-
 2
 2
+
+(RA/FAO 1988 245)
 
 175.11-08
 
-(RA/FAO 1988 245)
-
-modif. en bloc le 13.09.1988
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-(RA/FAO 1988 245)
-
-ev le 01.01.1989
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 13.09.1988 am 2152
 
+1er débat :
 13.09.1988 am 2159, 2167
 
+2ème débat :
 13.09.1988 am 2172, 2179
 
 Art.
 140a
 
-Alinéa(s)
-
-175.11-09
-
 En vigueur le
 
 Etat
 Modification
 
-(RA/FAO 1988 271)
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
-modif. en bloc le 20.09.1988
+ev le 01.01.1989
 
-historique article
+(RA/FAO 1988 245)
+
+bloc le 13.09.1988
+
+Alinéa(s)
+
+historique
 
 (RA/FAO 1988 271)
 
 ev le 01.01.1989
 
-EMPL :
-
 1er débat :
-
-2ème débat :
-
-3ème débat :
-
-13.09.1988 am 2152
-
 13.09.1988 am 2159, 2167
 
+2ème débat :
 20.09.1988 am 2366
 
+3ème débat :
 20.09.1988 am 2367
-
-Art.
-17
-
-Alinéa(s)
-
-175.11-10
 
 En vigueur le
 
 Etat
 Modification
 
+175.11-09
+
+modif. en
+
+EMPL :
+13.09.1988 am 2152
+Art.
+17
+
+(RA/FAO 1988 271)
+
+bloc le 20.09.1988
+
+Alinéa(s)
+
+175.11-10
+
+modif. en
+
 (RA/FAO 1989 116)
 
-modif. en bloc le 07.03.1989
-
-historique article
+historique
 
 ev le 01.01.1990
 
 (RA/FAO 1989 116)
 
+bloc le 07.03.1989
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 20.02.1989 pm 1479
 
+1er débat :
 20.02.1989 pm 1574
 
+2ème débat :
 07.03.1989 am 2146
 
 Art.
@@ -3037,8 +3028,6 @@ Art.
 8
 136
 
-Alinéa(s)
-
 En vigueur le
 
 Etat
@@ -3046,134 +3035,131 @@ Modification
 Modification
 Modification
 
-historique article
-historique article
-historique article
+Alinéa(s)
+
+(RA/FAO 1989 211)
 
 175.11-11
 
-(RA/FAO 1989 211)
-
-modif. en bloc le 22.05.1989
-
-(RA/FAO 1989 211)
-
-ev le 25.07.1989
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 03.05.1989 am 242
 
+1er débat :
 03.05.1989 am 245, 249
 
+2ème débat :
 22.05.1989pm 661
 
 Art.
 68a
-
-Alinéa(s)
-
-175.11-12
 
 En vigueur le
 
 Etat
 Introduction
 
-(RA/FAO 1989 612)
+historique
+historique
+historique
 
-modif. en bloc le 18.12.1989
+ev le 25.07.1989
 
-historique article
+(RA/FAO 1989 211)
 
-(RA/FAO 1991 162)
-
-ev le 01.01.1991
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-21.11.1989 am 514, 575
-
-22.11.1989 am 814
-
-12.12.1989 pm 1951 18.12.1989 pm 2042
-
-Art.
-145
+bloc le 22.05.1989
 
 Alinéa(s)
 
-175.11-13
+(RA/FAO 1989 612)
+
+175.11-12
+
+modif. en
+
+EMPL :
+21.11.1989 am 514, 575
+
+1er débat :
+22.11.1989 am 814
+
+2ème débat :
+12.12.1989 pm 1951
+18.12.1989 pm 2042
+
+Art.
+145
 
 En vigueur le
 
 Etat
 Modification
 
-historique article
+historique
+
+ev le 01.01.1991
+
+(RA/FAO 1991 162)
+
+bloc le 18.12.1989
+
+Alinéa(s)
 
 (RA/FAO 1991 79)
 
-modif. en bloc le 27.02.1991
+175.11-13
 
-ev le 01.07.1991
-
-(RA/FAO 1991 79)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 20.02.1991 am 1899
 
+1er débat :
 20.02.1991 am 1943
 
+2ème débat :
 27.02.1991 pm 2311
 
 Art.
 149
 
-Alinéa(s)
-
-175.11-14
-
 En vigueur le
 01.01.1991
-
-modif. en bloc le 20.05.1996
 
 Etat
 Modification
 
-(RA/FAO 1996 106)
+historique
 
-historique article
+ev le 01.07.1991
+
+(RA/FAO 1991 79)
+
+bloc le 27.02.1991
+
+Alinéa(s)
+
+historique
+
+175.11-14
+
+modif. en
 
 (RA/FAO 1996 106)
 
 ev le 01.08.1996
 
+(RA/FAO 1996 106)
+
+bloc le 20.05.1996
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 08.05.1996 am 369
 
-08.05.1996 am 432, pm 455, 457
-
-20.05.1996 pm 749, 753
+1er débat :
+2ème débat :
+08.05.1996 am 432, pm 455, 20.05.1996 pm 749, 753
+457
 
 Art.
 C9BIS
@@ -3201,6 +3187,8 @@ C9BIS
 126a
 128
 
+En vigueur le
+
 Alinéa(s)
 
 1
@@ -3212,7 +3200,9 @@ Alinéa(s)
 2,3
 2
 
-En vigueur le
+175.11-15
+
+modif. en
 
 Etat
 Introduction
@@ -3240,50 +3230,45 @@ Modification
 Introduction
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-175.11-15
-
 (RA/FAO 1999 627)
 
-modif. en bloc le 02.11.1999
-
-(RA/FAO 1999 627)
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 14.01.2001
 
+(RA/FAO 1999 627)
+
+bloc le 02.11.1999
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 26.10.1999 am 4150
 
+1er débat :
 26.10.1999 am 4162
 
+2ème débat :
 02.11.1999 pm 4714
 
 Art.
@@ -3291,8 +3276,6 @@ Art.
 29
 44
 
-Alinéa(s)
-
 En vigueur le
 
 Etat
@@ -3300,45 +3283,42 @@ Modification
 Modification
 Modification
 
+Alinéa(s)
+
 1 ch.2 b,c,i,j
+
+(RA/FAO 1999 767)
 
 175.11-16
 
-modif. en bloc le 14.12.1999
-
-(RA/FAO 1999 767)
-
-historique article
-historique article
-historique article
-
-(RA/FAO 1999 767)
-
-ev le 01.01.2001
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 29.11.1999 pm 5185
 
-30.11.1999 am 5522, pm 5588, 1.12.99 am 5606, 5631
-
+1er débat :
+2ème débat :
+30.11.1999 am 5522, pm
 14.12.1999 am 6697, 6708
+5588, 1.12.99 am 5606, 5631
 
 Art.
 140c
 140b
 
-Alinéa(s)
-
-175.11-17
-
 En vigueur le
 
-modif. en bloc le 03.07.2001
+historique
+historique
+historique
+
+ev le 01.01.2001
+
+(RA/FAO 1999 767)
+
+bloc le 14.12.1999
+
+Alinéa(s)
 
 Etat
 Modification
@@ -3346,24 +3326,19 @@ Introduction
 
 (RA/FAO 2001 448)
 
-historique article
-historique article
+175.11-17
 
-(RA/FAO 2001 448)
-
-ev le 02.04.2002
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 26.06.2001 pm 1728
 
+1er débat :
 03.07.2001 am 1873, 1874
 
-03.07.2001 pm 2043, 2044, 2045
+2ème débat :
+03.07.2001 pm 2043, 2044,
+2045
 
 Art.
 6
@@ -3373,14 +3348,8 @@ Art.
 53
 53
 54
-57
-57
-58
-58
 
 En vigueur le
-
-Alinéa(s)
 
 Etat
 Modification
@@ -3390,58 +3359,81 @@ Abrogation
 Modification
 Abrogation
 Abrogation
+
+historique
+historique
+
+ev le 02.04.2002
+
+(RA/FAO 2001 448)
+
+bloc le 03.07.2001
+
+Alinéa(s)
+
+1
+2
+1
+2
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+57
+57
+58
+58
+
+1
+2
+1
+2
+
 Modification
 Abrogation
 Modification
 Abrogation
 
-1
-2
-1
-2
-1
-2
-1
-2
-
-175.11-18
-
-modif. en bloc le 12.03.2002
-
-(RA/FAO 2002 82)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 (RA/FAO 2002 82)
 
 ev le 01.01.2003
 
-EMPL :
-
 1er débat :
+05.02.2002 pm 8454, 8465,
+8480
 
 2ème débat :
-
-3ème débat :
-
-05.02.2002 pm 8442
-
-05.02.2002 pm 8454, 8465, 8480
-
 12.03.2002 am 9187, 9195
 
+3ème débat :
 12.03.2002 am 9195
 
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+175.11-18
+
+modif. en
+
+EMPL :
+05.02.2002 pm 8442
 Art.
 93b
 93c
@@ -3450,166 +3442,201 @@ Art.
 93f
 93g
 
+(RA/FAO 2002 82)
+
+bloc le 12.03.2002
+
 Alinéa(s)
 
-175.11-19
-
-En vigueur le
-
-modif. en bloc le 28.09.2004
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 2004 752)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.05.2005
 
-(RA/FAO 2004 752)
-
-lien vers version 19
-
-EMPL :
-
 1er débat :
-
-2ème débat :
-
-3ème débat :
-
-24.08.2004 pm 2769
-
 15.09.2004 pm 3644
 
+2ème débat :
 22.09.2004 pm 3906
 
+3ème débat :
 28.09.2004 am 3977
-
-Art.
 
 En vigueur le
 
-Alinéa(s)
-
 Etat
-
-4
-
-1, ch.5
-
-175.11-20
-
-historique article
-
 Abrogation
 
-modif. en bloc le 07.12.2004
+175.11-19
 
-(RA/FAO 2004 906)
+modif. en
+
+EMPL :
+24.08.2004 pm 2769
+Art.
+4
+
+(RA/FAO 2004 752)
+
+bloc le 28.09.2004
+
+Alinéa(s)
+1, ch.5
+
+historique
 
 (RA/FAO 2004 906)
 
 ev le 01.02.2005
 
-lien vers version 20
-
-EMPL :
-
 1er débat :
-
-2ème débat :
-
-3ème débat :
-
-02.11.2004 am 4409
-
 09.11.2004 am 4757
 
+2ème débat :
 23.11.2004 pm 5174
 
+3ème débat :
 07.12.2004 am 5271
 
-Art.
-107
-
 En vigueur le
-
-Alinéa(s)
-
-175.11-21
-
-modif. en bloc le 03.05.2005
 
 Etat
 Abrogation
 
-(RA/FAO 24.05.2005)
+175.11-20
 
-historique article
+modif. en
+
+EMPL :
+02.11.2004 am 4409
+Art.
+107
+
+(RA/FAO 2004 906)
+
+bloc le 07.12.2004
+
+Alinéa(s)
+
+historique
+
+(RA/FAO 24.05.2005)
 
 ev le 01.07.2005
 
-(RA/FAO 08.07.2005)
-
-lien vers version 21
-
-EMPL :
-
 1er débat :
+19.04.2005 pm 9265
+26.04.2005 pm 9502
 
 2ème débat :
-
-3ème débat :
-
-19.04.2005 pm 9071
-
-19.04.2005 pm 9265 26.04.2005 pm 9502
-
 03.05.2005 pm 75
 
+3ème débat :
 03.05.2005 pm 88
 
+En vigueur le
+
+Etat
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+
+175.11-21
+
+modif. en
+
+EMPL :
+19.04.2005 pm 9071
 Art.
+Alinéa(s)
 C11BIS
 C11TER
 C11QUATER
 1a
+2
 1
 3a
+1 ch.6
 4
 5
+2,3
 10
 12
+2,3
 17
 18
 19
 20
 21
+2
 26
 28
 31
 33
+2
 47
+1 a-b
 48
+1 c-d
 48
 49
+
+(RA/FAO 08.07.2005)
+
+bloc le 03.05.2005
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
 50
 50
-
-Alinéa(s)
-
 52
 53
 55
@@ -3624,104 +3651,6 @@ Alinéa(s)
 91
 92
 93h
-
-2
-1 ch.6
-2,3
-2,3
-
-2
-
-2
-1 a-b
-1 c-d
-1,2
-3
-
-En vigueur le
-
-Etat
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-2
-
 94
 96
 97
@@ -3743,18 +3672,6 @@ historique article
 128e
 128f
 128g
-
-2
-3
-1,2,t
-1
-t,1
-1 ch.14
-2
-1
-2,3
-5
-
 128h
 128i
 128j
@@ -3771,6 +3688,74 @@ t,1
 170
 182
 
+1,2
+3
+
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Abrogation
+Introduction
+Introduction
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+2
+2
+3
+1,2,t
+1
+t,1
+1 ch.14
+2
+1
+2,3
+5
+
 2
 
 1
@@ -3780,102 +3765,76 @@ t,1
 
 175.11-22
 
-modif. en bloc le 24.05.2005
-
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+modif. en
 
 (RA/FAO 21.06.2005)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2006
 
 (RA/FAO 30.08.2005)
 
-lien vers version 22
-
+bloc le 24.05.2005
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 17.05.2005 am 220
 
-17.05.2005 am 326 17.05.2005 pm 435
+1er débat :
+17.05.2005 am 326
+17.05.2005 pm 435
 
+2ème débat :
 24.05.2005 pm 494
 
 Art.
@@ -3884,128 +3843,215 @@ Art.
 
 En vigueur le
 
-Alinéa(s)
-1 ch.6 a
-1 ch.6 e-g
-
-175.11-23
-
-modif. en bloc le 28.06.2005
-
 Etat
 Modification
 Introduction
 
+175.11-23
+
+Alinéa(s)
+1 ch.6 a
+1 ch.6 e-g
+
+modif. en
+bloc le 28.06.2005
+
 (RA/FAO 12.07.2005)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2006
 
 (RA/FAO 07.10.2005)
 
-lien vers version 23
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 07.06.2005 pm 1217
 
-07.06.2005 pm 1270 21.06.2005 am 1542
+1er débat :
+07.06.2005 pm 1270
+21.06.2005 am 1542
 
+2ème débat :
 28.06.2005 pm 1974
 
 Art.
 140a
 140b
 
-Alinéa(s)
-
 En vigueur le
 
 Etat
 Abrogation
 Abrogation
 
-historique article
-historique article
+Alinéa(s)
 
 175.11-24
 
-modif. en bloc le 04.07.2006
+modif. en
 
 (RA/FAO 25.07.2006)
+
+historique
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 10.10.2006)
 
-lien vers version 24
-
+bloc le 04.07.2006
 EMPL :
-
-1er débat :
-
 20.06.2006 am 1349
-
-20.06.2006 am 1349, 1629, 27.06.2006 pm 1922
-
 Art.
 80
 
 Alinéa(s)
 
-175.11-25
-
+1er débat :
+20.06.2006 am 1349, 1629, 27.06.2006 pm 1922
 En vigueur le
 
-modif. en bloc le 19.12.2006
+175.11-25
+
+modif. en
+
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
 
 Etat
 Abrogation
 
 (RA/FAO 26.12.2006)
 
-lien vers version 25
-
-historique article
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
-lien vers texte FAO
 
-Selon l'art. 2 la présente loi ne s'applique pas à la composition des autorités au moment de son entrée en vigueur, mais
-uniquement à partir du renouvellement complet ou partiel des fonctions ou organes communaux concernés, postérieur à l'entrée
-en vigueur de la loi.
+bloc le 19.12.2006
+2ème débat :
+19.12.2006 pm 7105
 
+Selon l'art. 2 la présente loi ne s'applique pas à la composition des autorités au moment de son entrée en vigueur, mais uniquement à partir du
+renouvellement complet ou partiel des fonctions ou organes communaux concernés, postérieur à l'entrée en vigueur de la loi.
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+2
+Modification
+historique
 12
+Modification
+historique
 48
+1
+Modification
+historique
 50
 
+175.11-26
+
+modif. en
+
+(RA/FAO 10.06.2008)
+
+ev le 01.09.2008
+
+(RA/FAO 19.08.2008)
+
+bloc le 27.05.2008
+Actes liés
+Art.
+120a
+
 Alinéa(s)
+
+175.11-27
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 16.06.2009)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+45
+71
+77
+78
+79
+100
+
+Alinéa(s)
+
+En vigueur le
+
 2
+
+2
+
+175.11-28
+
+modif. en
+
+Etat
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+
+(RA/FAO 26.01.2010)
+
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+111
+
+Alinéa(s)
 1
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
 
-historique article
-historique article
-historique article
+historique
+
+Tableau des commentaires (LC)
 
 175.11
 
-Tableau des commentaires (LC)
+en vigueur
 
 lien vers acte en vigueur
 
@@ -4015,221 +4061,172 @@ Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Voir loi du 25.11.1974 sur la circulation routière ( RSV 741.01) et son règlement d'application
+du 02.11.1977 ( RSV 741.01.1), ainsi que règlement du 04.02.2009 désignant et colloquant les
+communes autorisées à exercer la police de la circulation ( RSV 741.21.1)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
 
 Art. 9
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 44
 
 lien vers article
 
-Comm. A :
+Comm. A : Voir règlement du 04.02.1977 sur la liste des établissements bancaires agrées pour le dépôts
+des fonds pupillaires et des établissements bancaires et négociants en valeurs mobilières agrées
+comme conseillers ( RSV 211.255.3)
 
 Art. 45
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15)
 
 Art. 46
 
 lien vers article
 
-Comm. A :
+Comm. A : Voir arrêté du 12.03.1993 fixant les émoluments administratifs des communes ( RSV 175.34.1)
 
 Art. 68
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 71
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Actuellement loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
 Art. 77
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement juge d’instruction
 
 Art. 78
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement juge d’instruction
 
 Art. 79
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement juge d’instruction
 
-en vigueur
+Art. 93a lien vers article
+Comm. A : Actuellement règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
 
-Art. 93a
-
-lien vers article
-
-Comm. A :
-
-Art. 93b
-
-lien vers article
-
-Comm. A :
+Art. 93b lien vers article
+Comm. A : Actuellement règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
 
 Art. 95
 
 lien vers article
 
-Comm. A :
+Comm. A : Art. 43 loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
 
 Art. 97
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210) art. 23 ss
 
-Art. 100
+Art. 100 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 104a lien vers article
+Comm. A : Actuellement Département de la sécurité et de l'environnement, Service des eaux, sols et
+assainissement
 
-Comm. A :
+Art. 104b lien vers article
+Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire (
+RSV 211.61)
 
-Art. 104a
+Art. 104c lien vers article
+Comm. A : Actuellement Inspectorat du registre foncier
 
-lien vers article
+Art. 104d lien vers article
+Comm. A : Actuellement Département des infrastructures, Service de l’information sur le territoire
+Comm. B : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Comm. A :
+Art. 104i lien vers article
+Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Art. 104b
+Art. 111 lien vers article
 
-lien vers article
+Comm. A : Concordat du 27.08.1969 sur l’arbitrage ( RSV 278.91)
 
-Comm. A :
+Art. 120a lien vers article
+Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
+Comm. A : Voir l'ensemble de la section 160
 
-Art. 104c
+Art. 125 lien vers article
+Comm. A : Règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
 
-lien vers article
+Art. 128j lien vers article
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-Comm. A :
+Art. 138 lien vers article
+Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Art. 104d
+Art. 139b lien vers article
+Comm. A : Loi du 16.05.1989 sur l’exercice des droits politiques ( RSV 160.01)
 
-lien vers article
+Art. 140 lien vers article
+Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Comm. A :
-Comm. B :
+Art. 141 lien vers article
+Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Art. 104i
+Art. 149 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
-lien vers article
+Art. 155 lien vers article
+Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Comm. A :
+Art. 156 lien vers article
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.01)
+Comm. B : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Art. 111
+Art. 169 lien vers article
+Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-lien vers article
+Art. 179 lien vers article
 
-Comm. A :
+Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
+24.05.2005)
 
-Art. 120a
-
-lien vers article
-
-Comm. A :
-
-Art. 125
-
-lien vers article
-
-Comm. A :
-
-Art. 128j
-
-lien vers article
-
-Comm. A :
-
-Art. 138
-
-lien vers article
-
-Comm. A :
-
-Art. 139b
-
-lien vers article
-
-Comm. A :
-
-Art. 140
-
-lien vers article
-
-Comm. A :
-
-Art. 141
-
-lien vers article
-
-Comm. A :
-
-Art. 149
-
-lien vers article
-
-Comm. A :
-
-Art. 155
-
-lien vers article
-
-Comm. A :
-
-Art. 156
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 169
-
-lien vers article
-
-Comm. A :
-
-Art. 179
-
-lien vers article
-
-Comm. A :
-
-Art. 182
-
-lien vers article
-
-Comm. A :
-Comm. B :
+Art. 182 lien vers article
+Comm. A : Loi du 16.05.1961 sur la responsabilité de l’Etat, des communes et de leurs agents ( RSV
+170.11)
+Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 173.31)
