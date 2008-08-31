@@ -1,616 +1,414 @@
 ---
 jurisdiction: "GR"
 number: "425.060"
-title: "Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen"
+title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "de"
-version: "2007-12-15"
-source: "https://www.lexfind.ch/tolv/47281/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/47285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
 
-425.060 Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen
-Gestützt auf Art. 19 und Art. 6 Abs. 2 in Verbindung mit Art. 14 Abs. 1 des Mittelschulgesetzes 1
-von der Regierung erlassen am 14. September 1999
+425.060 Verordnung über das Aufnahmeverfahren an den Mittelschulen (AufnahmeVO)
+Gestützt auf Art. 45 der Kantonsverfassung 1 sowie Art. 19 des Mittelschulgesetzes 2
+von der Regierung erlassen am 2 September 2008
 I.
+Art.
 
 Allgemeine Bestimmungen
-
-Art.
-1
-
 1
 
 Grundsatz
 
-2 Für den Eintritt in die Gymnasial-, Handelsmittelschul- oder Fachmittelschulabteilung einer Bündner Mittelschule ist
+1 Für den Eintritt in die Abteilung Gymnasium, Handels- oder Fachmittelschule einer Bündner Mittelschule ist ein
 
-eine Aufnahmeprüfung nach den Bestimmungen dieser Verordnung zu bestehen.
-2 Die privaten Mittelschulen können weitere Aufnahmevoraussetzungen festsetzen.
+Aufnahmeverfahren nach den Bestimmungen dieser Verordnung zu durchlaufen.
+2 Die privaten Mittelschulen können weitere Aufnahmevoraussetzungen festlegen, welche über jene dieser Verordnung
 
+hinausreichen.
 Art.
-1
 
 2
 
-Prüfungstermine, -orte, Anmeldefristen
+Zweck des Aufnahmeverfahrens
 
-3 Das Amt legt die Prüfungstermine, die Prüfungsanforderungen und die Prüfungsstandorte fest. Die Anmelde- und
+1 Mit dem Aufnahmeverfahren wird geprüft, ob die Kandidatinnen und Kandidaten dem Unterricht in einer
 
-Prüfungstermine werden veröffentlicht.
-2 Die Anmeldung zur Aufnahmeprüfung erfolgt an den einzelnen Prüfungsstandorten. Mit der Anmeldung zur
+Mittelschulabteilung folgen können.
+2 Dazu werden im Rahmen des Aufnahmeverfahrens die Aufnahmeprüfungsresultate stark gewichtet. In bestimmten
 
-Aufnahmeprüfung ist am Prüfungsstandort die Prüfungsgebühr zu entrichten.
+Fällen werden die Übertrittsnote sowie die Leistungen in dem der Aufnahmeprüfung folgenden Ausbildungsjahr
+berücksichtigt.
 Art.
 
-3 4
+3
 
-Zulassung zur Prüfung
+Aufnahmeverfahren mit Aufnahmeprüfung
 
-1 Für die Zulassung zur Aufnahmeprüfung sind nachzuweisen:
-
-1.
-
-der Zuweisungsentscheid für die Sekundarschule bei Prüfungen in die erste Klasse des Gymnasiums
-(Untergymnasium);
-
-2.
-
-…5
-
-3.
-
-der Besuch der Sekundarschule, in der Regel der zweiten Klasse, bei Prüfungen in die dritte Klasse des
-Gymnasiums;
-
-4.
-
-6 der Besuch der Sekundarschule, in der Regel der dritten Klasse, bei Prüfungen in die Fachmittelschule oder in die
-
-Handelsmittelschule.
-2
-
-7 Das Amt kann auf Gesuch die Prüfungszulassung ohne Anrechnung einer Übertrittsnote bei fehlendem
-
-Sekundarschulbesuch ausnahmsweise bewilligen.
-3 8 Aufnahmeprüfungen in die zweite Klasse des Gymnasiums (Untergymnasium) und in die sechste Klasse des
-
-Gymnasiums finden nicht statt.
+Kandidatinnen und Kandidaten können ein Aufnahmeverfahren mit Aufnahmeprüfung absolvieren für den Eintritt in die
+erste, dritte, vierte oder fünfte Gymnasialklasse sowie in die erste oder zweite Klasse der Handels- oder
+Fachmittelschule.
 Art.
-1
 
-4 9
+4
 
-Einschränkungen des Prüfungserfordernisses
+Einschränkung des Prüfungserfordernisses
 
-10 Alle Bündner Mittelschulen können Schülerinnen und Schüler auf Schuljahresbeginn in eine Mittelschulabteilung
+1 Alle Bündner Mittelschulen können Schülerinnen und Schüler auf Schuljahresbeginn in eine Mittelschulabteilung ohne
 
-ohne Ablegung einer Aufnahmeprüfung aufnehmen,
+Ablegung einer Aufnahmeprüfung aufnehmen:
 1.
 
-11 beim Übertritt von einer Abteilung einer Bündner Mittelschule in dieselbe Abteilung einer anderen, sofern die
-
+beim Übertritt von einer Abteilung einer Bündner Mittelschule in dieselbe Abteilung einer anderen, sofern die
 Schülerin oder der Schüler gemäss Promotionsreglement der abgebenden Schule in die nächsthöhere Klasse
 promoviert ist;
+
 2.
 
 beim Übertritt von einer ausserkantonalen Abteilung in dieselbe Abteilung einer Bündner Mittelschule, sofern der
-Übertritt mit einem Wohnsitzwechsel der Erziehungsberechtigten zusammenhängt;
+Übertritt mit einem Wohnsitzwechsel von Innehabenden der elterlichen Sorge zusammenhängt;
 
 3.
 
-beim Eintritt gestützt auf eine ausserhalb des Kantons bestandene Aufnahmeprüfung in die betroffene Abteilung;
+beim Eintritt gestützt auf ein ausserhalb des Kantons bestandenes Aufnahmeverfahren in die Abteilung;
 
 4.
 
-12 beim Übertritt von der dritten Klasse des Gymnasiums in die erste Klasse einer Fach- oder Handelsmittelschule,
+beim Übertritt in die fünfte Gymnasialklasse nach Erlangen des Abschlusses einer Handels- oder einer
+Fachmittelschule, wobei das Schwerpunktfach gemäss dem entsprechenden Abschluss zu wählen ist.
 
-sofern die Schülerin oder der Schüler in die vierte Klasse des Gymnasiums promoviert ist;
-5.
+2 Private Mittelschulen können Schülerinnen und Schüler ohne Wohnsitz im Kanton Graubünden nach eigenen
 
-13 beim Übertritt von der vierten Klasse des Gymnasiums in die zweite Klasse der Fachmittelschule, sofern die
+Bestimmungen aufnehmen und melden die Aufnahme dem Amt.
+3 Das Amt kann in weiteren Ausnahmefällen auf Gesuch über Aufnahmen, Abteilungs- oder Schulwechsel mit ganzem
 
-Schülerin oder der Schüler in die fünfte Klasse des Gymnasiums promoviert ist;
-6.
-
-14 beim Übertritt in die fünfte Gymnasialklasse nach Erlangen des Abschlusses einer Fachmittelschule oder einer
-
-Handelsmittelschule, wobei das Schwerpunktfach gemäss dem entsprechenden Abschluss zu wählen ist.
-2 Für die Aufnahme von Schülerinnen und Schülern ohne Wohnsitz im Kanton Graubünden können die privaten
-
-Mittelschulen eigene Regelungen erlassen.
-3
-
-15 Das Amt kann in weiteren Ausnahmefällen auf Gesuch über Aufnahmen mit ganzem oder teilweisem Prüfungserlass
-
-entscheiden.
-Art.
-
-4a 16
-
-Meldeerfordernis für Mutationen
-
-1 Neueintritte und Austritte von Bündner Schülerinnen und Schülern sind dem Amt durch die aufnehmende Schule innert
-
-10 Tagen seit Ein- oder Austritt zu melden.
-2 Das Ein- oder Austrittsdatum ist massgebend für die Berechnung des Kantonsbeitrages pro rata temporis. Erfolgt die
-
-Eintrittsmeldung verspätet, wird der Kantonsbeitrag für die Zeit nach Eingang der Mutationsmeldung berechnet und
-vergütet.
+oder teilweisem Prüfungserlass entscheiden und zusätzliche Auflagen verfügen.
 II.
-
-Aufnahmeverfahren
-
 Art.
-1
 
+Organisation der Aufnahmeprüfung
 5
 
-Prüfungskommission
+Vorbereitung
 
-17 Das Amt bestimmt eine Prüfungskommission, welche sich aus einer Steuerungsgruppe, je einer Prüfungsgruppe für
-
-das Gymnasium, die Fach- und Handelsmittelschule sowie für das Untergymnasium zusammensetzt.
-2
-
-18 Die Prüfungskommission regelt die Vorbereitung, Durchführung und Evaluation der Aufnahmeprüfungen an das
-
-Gymnasium, an die Fach- und Handelsmittelschule sowie an das Untergymnasium und ist für die Einhaltung des
-Prüfungsverfahrens verantwortlich.
-3 Für die Prüfungskommission gelten die Bestimmungen der Verordnung für die nebenamtlichen Mitarbeiter des Kantons
-
-Graubünden 19 .
+Das Amt legt die Prüfungstermine, die Prüfungsanforderungen und die Prüfungsstandorte fest.
 Art.
-1
 
 6
 
-Steuerungsgruppe
+Anmeldung
 
-20 Der Steuerungsgruppe gehören eine Vertretung der Inspektorate und je zwei Vertretungen der privaten
+1 Die Anmeldung zur Prüfung erfolgt unter Angabe der angestrebten Abteilungen an den einzelnen Prüfungsstandorten.
 
-Mittelschulen und des Amtes an.
-2
+Mit der Anmeldung zur Prüfung ist am Prüfungsstandort die Prüfungsgebühr zu entrichten.
+2 Innehabende der elterlichen Sorge bezeichnen gemeinsam mit den Schülerinnen und Schülern bei der Anmeldung zur
 
-21 Die Steuerungsgruppe regelt den Einsatz der Prüfungsgruppen, stellt die Übersetzung und die Verteilung der
-
-Prüfungsaufgaben sicher, bestimmt die Noten- und Punkteskala, organisiert die Nachkontrolle und erstellt die Liste aller
-Kandidatinnen und Kandidaten.
-Sie fällt die Aufnahmeentscheide und teilt diese den Kandidatinnen und Kandidaten mit. Der Steuerungsgruppe obliegt
-die Berichterstattung an das Departement.
-3 Die Steuerungsgruppe verfügt über Weisungsbefugnis gegenüber den Prüfungsgruppen.
-
+Prüfung eine der Kantonssprachen als ihre Erstsprache.
 Art.
-1
 
 7
 
-Prüfungsgruppen
+Zulassung
 
-22 Die Prüfungsgruppen für das Gymnasium sowie die Fach– und Handelsmittelschule setzen sich pro geprüftes Fach
+1 Zur Aufnahmeprüfung zugelassen wird, wer nachweist:
 
-in der Regel aus zwei Lehrpersonen der Bündner Kantonsschule, zwei Lehrpersonen der privaten Mittelschulen und zwei
-Sekundarlehrpersonen zusammen.
-2 23 Die Prüfungsgruppen für das Untergymnasium setzen sich pro geprüftes Fach in der Regel aus zwei Lehrpersonen
+1.
 
-der Bündner Kantonsschule, zwei Lehrpersonen der privaten Mittelschulen und zwei Primarlehrpersonen zusammen.
-3
+den Besuch der Primarschule, in der Regel der sechsten Klasse, bei einer Prüfung in die erste Klasse des
+sechsjährigen Gymnasiums;
 
-24 Die Prüfungsgruppen erarbeiten die Aufgabenstellungen mit Korrekturhinweisen und Bewertungstabellen,
+2.
 
-evaluieren die Prüfungsergebnisse und erstatten Bericht zuhanden der Steuerungsgruppe.
+den Besuch der Sekundarschule, in der Regel der zweiten Klasse, bei Prüfungen in die dritte Klasse des
+Gymnasiums sowie in die erste Klasse der Handels- oder Fachmittelschule.
+
+2 Das Amt kann auf Gesuch die Prüfungszulassung bei fehlendem Sekundarschulbesuch bewilligen.
+
 Art.
 
-8 25
+8
+
+Steuerungs- und Prüfungsgruppen
+
+1 Das Amt bestimmt eine Steuerungsgruppe, eine Prüfungsgruppe für die erste Gymnasialklasse sowie eine
+
+Prüfungsgruppe für die dritte Klasse des Gymnasiums, die erste Klasse der Handels- und der Fachmittelschule.
+2 Mitglieder der Steuerungsgruppe und der Prüfungsgruppen werden nach den für nebenamtliche Mitarbeitende des
+
+Kantons geltenden Bestimmungen entschädigt.
+Art.
+
+9
+
+Steuerungsgruppe
+
+1 Der Steuerungsgruppe gehören eine Vertretung der Inspektorate und je zwei Vertretungen der privaten Mittelschulen
+
+und des Amtes an.
+2 Die Steuerungsgruppe ist für die Vorbereitung, Durchführung und Evaluation der Aufnahmeprüfungen verantwortlich.
+
+Sie regelt den Einsatz der Prüfungsgruppen, stellt die Übersetzung und die Verteilung der Prüfungsaufgaben sicher,
+bestimmt die Noten- und Punkteskala, organisiert die Nachkontrolle und erstellt die Liste aller Kandidatinnen und
+Kandidaten. Sie verfügt über Weisungsbefugnis gegenüber den Prüfungsgruppen und ihr obliegt die Berichterstattung an
+das Amt.
+3 Die Steuerungsgruppe regelt in Absprache mit der aufnehmenden Schule die Aufnahmeprüfung in die vierte oder fünfte
+
+Gymnasialklasse sowie in die zweite Klasse der Handels- und Fachmittelschule.
+Art.
+
+10
+
+Prüfungsgruppen
+
+1 Die Prüfungsgruppe für die erste Gymnasialklasse setzt sich pro geprüftes Fach in der Regel aus zwei Lehrpersonen
+
+der Bündner Kantonsschule, zwei Lehrpersonen der privaten Mittelschulen und zwei Primarlehrpersonen zusammen.
+2 Die Prüfungsgruppe für die dritte Gymnasialklasse sowie die erste Klasse der Handels- und Fachmittelschule setzt sich
+
+pro geprüftes Fach in der Regel aus zwei Lehrpersonen der Bündner Kantonsschule, zwei Lehrpersonen der privaten
+Mittelschulen und zwei Sekundarlehrpersonen zusammen.
+3 Die Prüfungsgruppen erarbeiten die Aufgabenstellungen mit Korrekturhinweisen und Bewertungstabellen, evaluieren
+
+die Prüfungsergebnisse und erstatten Bericht zuhanden der Steuerungsgruppe.
+Art.
+
+11
 
 Prüfungsleitung
 
 Das Amt bestimmt die Leitung am Prüfungsstandort. Die Leitung des Prüfungsstandortes ist für die ordentliche
-Durchführung der Prüfung und der Korrekturarbeiten verantwortlich und meldet der Steuerungsgruppe die
-Kandidatenliste.
-Art.
-1
-
-9
-
-Korrektur und Aufnahmeentscheid
-
-26 Die Korrektur der Prüfungen erfolgt für jedes Prüfungsfach gemeinsam an einem durch die Steuerungsgruppe
-
-bezeichneten Ort nach den Vorgaben der Prüfungsgruppen. Die korrigierten Prüfungsarbeiten werden der
-Steuerungsgruppe zur Nachkontrolle und als Grundlage für den Aufnahmeentscheid zugestellt.
-2 Die Steuerungsgruppe informiert die Leitung der Prüfungsstandorte über die Aufnahmeentscheidungen.
-
-3
-
-27 An den Prüfungsstandorten werden aufgrund der Prüfungsresultate die Konferenzen durch die Prüfungsleitung
-
-durchgeführt und der Steuerungsgruppe allfällige Änderungen der Aufnahmeentscheide beantragt.
-Art.
-
-10 28
-
-Prüfungsaufsicht
-
-Zur Beaufsichtigung der Prüfung kann das Amt Aufsichtspersonen einsetzen.
-III.
-Art.
-1
-
-Prüfungsgegenstand und Bewertung
-11 29
-
-Prüfungsfächer Gymnasium
-
-30 Die Schülerinnen und Schüler, welche eine deutsch-, italienisch- oder romanischsprachige Grundschule besucht
-
-haben, werden ausschliesslich schriftlich geprüft für die Zulassung in die
-1.
-
-erste Klasse des Gymnasiums in Deutsch, Mathematik/matematica oder in italiano, tedesco,
-matematica/Mathematik oder in rumantsch, tudestg, matematica/Mathematik;
-
-2.
-
-… 31
-
-3.
-
-32 dritte Klasse des Gymnasiums in Deutsch, Italienisch oder Romanisch, Mathematik oder italiano, tedesco,
-
-matematica oder rumantsch, tudestg, Mathematik.
-2
-
-33 Schülerinnen und Schüler, welche nicht während der gesamten Schulzeit den Erstsprachunterricht in der Sprache
-
-des Schulortes besucht haben, wählen zwischen einer Prüfungsaufgabenkombination mit der Erstsprache Deutsch,
-italiano oder rumantsch . Das Amt kann weitere Ausnahmen bewilligen.
-3
-
-34 Für die Zulassung zur vierten oder fünften Klasse des Gymnasiums wird in den Fächern Erstsprache, Englisch,
-
-Mathematik und zwei weiteren durch das Amt auf Antrag der Schule zu bestimmenden Fächern geprüft.
-Art.
-
-11a 35
-
+Durchführung der Prüfung verantwortlich und meldet der Steuerungsgruppe die Kandidatinnen und Kandidaten für die
+Aufnahmeprüfung in einer Auflistung.
 Art.
 
 12
 
-Prüfungsfächer
-36 Fach- und Handelsmittelschule
+Prüfungsaufsicht
 
-37 Die Fächer für die Aufnahmeprüfung in die erste Klasse der Fach- und Handelsmittelschule entsprechen denjenigen
-für die Aufnahmeprüfung in die dritte Klasse des Gymnasiums.
-1
-
-38 Für die Zulassung zur zweiten Klasse gelangen die Bestimmungen über die Aufnahmeprüfungen in die oberen
-Klassen des Gymnasiums sinngemäss zur Anwendung.
-2
-
+Zur Beaufsichtigung der Prüfung kann das Amt Aufsichtspersonen einsetzen.
 Art.
 
-13 39
+13
 
-Bewertungsgrundlagen und Bewertung
-1. Übertrittsnote
+Korrektur
 
-1 Die Klassenlehrkraft der zuletzt besuchten Primar- oder Sekundarschule erteilt den zur Aufnahmeprüfung
+1 Die Korrektur der Prüfungen erfolgt für jedes Prüfungsfach gemeinsam an einem durch die Steuerungsgruppe
 
-Angemeldeten ausschliesslich in folgenden Konstellationen eine Übertrittsnote:
+bezeichneten Ort nach den Vorgaben der Prüfungsgruppen. Die korrigierten Prüfungsarbeiten werden der
+Steuerungsgruppe zur Nachkontrolle und als Grundlage für den Prüfungsentscheid zugestellt.
+2 An den Prüfungsstandorten führt die Prüfungsleitung aufgrund der Prüfungsresultate die Konferenzen durch und
+
+beantragt der Steuerungsgruppe allfällige Änderungen der Prüfungsentscheide.
+Art.
+
+14
+
+Prüfungsentscheid
+
+Die Steuerungsgruppe fällt unter Beachtung der Angaben bei der Anmeldung die Prüfungsentscheide und teilt diese den
+Kandidatinnen und Kandidaten mit. Sie informiert die Leitung der Prüfungsstandorte über die Ergebnisse.
+III.
+Art.
+
+Übertrittsnote
+15
+
+Grundsatz
+
+Die Klassenlehrperson der zuletzt besuchten Primar- oder Sekundarschule erteilt den zur Aufnahmeprüfung
+
+Angemeldeten eine Übertrittsnote:
 1.
 
-Für den Übertritt von der sechsten Primarklasse in die erste Klasse des Gymnasiums;
+bei einer Teilnahme an der Aufnahmeprüfung in die erste Gymnasialklasse unmittelbar aus der sechsten
+Primarklasse;
 
 2.
 
-für den Übertritt von der zweiten Sekundarklasse in die dritte Klasse des Gymnasiums;
+bei einer Teilnahme an der Aufnahmeprüfung in die dritte Gymnasialklasse beziehungsweise in die erste Klasse der
+Handels- oder der Fachmittelschule unmittelbar aus der zweiten Sekundarklasse.
 
-3.
+Art.
 
-für den Übertritt von der dritten Sekundarklasse in die erste Klasse der Fach- und Handelsmittelschule.
+16
 
-2 Die Übertrittsnote in die erste Klasse des Gymnasiums berechnet sich anhand des ersten Semesterzeugnisses der
+Berechnen der Übertrittsnote
+1. aus sechster Primarklasse
 
-sechsten Primarschulklasse als auf eine halbe Note gerundeter Durchschnitt der Noten in den Fächern Mathematik,
-Erstsprache und Zweitsprache sowie in den Fachbereichen "Mensch und Umwelt" mit den Fächern Geografie,
-Geschichte, Naturlehre und "Musische Fächer" mit Zeichnen und Gestalten, Singen und Musik, Sporterziehung. Die
+Die Übertrittsnote in die erste Gymnasialklasse berechnet sich anhand des ersten Semesterzeugnisses der sechsten
+Primarschulklasse als auf eine halbe Note gerundeter Durchschnitt der Noten in den Fächern Mathematik, Erstsprache
+und Zweitsprache sowie in den Fachbereichen "Mensch und Umwelt" mit den Fächern Geografie, Geschichte,
+Naturlehre und "Musische Fächer" mit Zeichnen und Gestalten, Singen und Musik, Sporterziehung. Die
 Notendurchschnitte der Fachbereiche "Mensch und Umwelt" sowie "Musische Fächer" fliessen als nicht gerundete
 Notendurchschnitte in die Berechnung ein.
-3 Die Übertrittsnote in die dritte Klasse des Gymnasiums sowie in die erste Klasse der Fach- und Handelsmittelschule
+Art.
 
+17
+
+2. aus zweiter Sekundarklasse
+
+Die Übertrittsnote in die dritte Gymnasialklasse beziehungsweise die erste Klasse der Handels- oder Fachmittelschule
 berechnet sich anhand des zuletzt ausgestellten Semesterzeugnisses als auf eine halbe Note gerundeter Durchschnitt
 der Noten in den Fächern Geografie, Geschichte/Staats- und Wirtschaftskunde, Naturlehre, Bildnerisches Gestalten,
 Singen und Musik sowie Sporterziehung.
-Art.
-
-13a 40
-
-Art.
-
-13b 41
-
-2. Prüfungsleistungen
-
-1 Die Leistungen in den Prüfungsfächern werden mit Viertelsnoten bewertet und als Prüfungsfachnoten bezeichnet. Bei
-
-der Aufnahmeprüfung in die erste Gymnasialklasse ergeben die Prüfungen in rumantsch und tudestg beziehungsweise
-in italiano und tedesco je eine Prüfungsfachnote.
-2 Der Prüfungsdurchschnitt berechnet sich als nicht gerundeter Durchschnitt aus den Prüfungsfachnoten und der
-
-Übertrittsnote, sofern eine Übertrittsnote vorliegt.
-14 42
-
-Art.
-
-Bestehen der Aufnahmeprüfung
-
-1 Die Aufnahme in die erste Gymnasialklasse erfolgt, wenn die Prüfungsfachnoten unter vier durch Noten über vier
-
-doppelt kompensiert werden.
-2 In allen anderen Fällen erfolgt die Aufnahme in eine Mittelschulabteilung, wenn der Prüfungsdurchschnitt den Wert von
-
-4.00 erreicht und die Abweichungen der Prüfungsfachnoten von der Note vier nach unten nicht mehr als 1.50
-Notenpunkte betragen.
-3 ... 43
-
-Art.
-
-14a 44
-
-Art.
-
-14b 45
-
-Wahl der Schule
-
-1 Die bestandene Aufnahmeprüfung in eine Mittelschulabteilung berechtigt Schülerinnen und Schüler zum Eintritt in die
-
-Mittelschule ihrer Wahl. Die Berechtigung gilt im Grundsatz nur für das direkt im Anschluss an die bestandene
-Aufnahmeprüfung folgende Schuljahr. Das Amt kann aus wichtigem Grund Ausnahmen bewilligen. Das entsprechende
-Gesuch ist vor Beginn des der Aufnahmeprüfung folgenden Schuljahres schriftlich einzureichen.
-2 Absolviert eine Schülerin oder ein Schüler im Anschluss an die bestandene Aufnahmeprüfung an einer
-
-Talschaftssekundarschule die classe preliceale, gilt die Berechtigung nach Absatz 1 auch für das dem erfolgreichen
-Besuch der classe preliceale folgende Schuljahr.
-Art.
 IV.
+Art.
 
-15 46
+Gegenstand der Aufnahmeprüfungen und Bewertung
+18
+
+Prüfungsfächer
+
+1 Es wird ausschliesslich schriftlich geprüft für die Zulassung in die
+
+1.
+
+erste Gymnasialklasse in Deutsch, Mathematik/matematica oder in rumantsch, tudestg, matematica/Mathematik
+oder in italiano, tedesco, matematica/Mathematik;
+
+2.
+
+dritte Gymnasialklasse, die erste Klasse der Handels- oder Fachmittelschule in der bei der Prüfungsanmeldung
+bezeichneten Erstsprache, in Englisch, Arithmetik und einem weiteren mathematisch-naturwissenschaftlich
+orientierten Fach. Als mathematisch-naturwissenschaftlich orientierte Fächer gelten Chemie, Biologie, Geometrie
+und Physik.
+
+2 Das Amt bezeichnet das mathematisch-naturwissenschaftlich orientierte Prüfungsfach bis am 30. September.
+3 Für die Zulassung in die vierte oder fünfte Gymnasialklasse sowie in die zweite Klasse der Handels- oder
+
+Fachmittelschule wird in der bei der Prüfungsanmeldung bezeichneten Erstsprache, in Englisch, Mathematik und zwei
+weiteren durch das Amt auf Antrag der Schule zu bestimmenden Fächern geprüft.
+Art.
+
+19
+
+Prüfungsfachnoten
+
+1 Die Leistungen in den Prüfungsfächern werden mit Viertelsnoten bewertet und als Prüfungsfachnoten bezeichnet.
+2 Bei der Aufnahmeprüfung in die erste Gymnasialklasse ergeben die Prüfungen in rumantsch und tudestg
+
+beziehungsweise in italiano und tedesco eine Prüfungsfachnote.
+Art.
+
+20
+
+Einbezug der Übertrittsnote
+
+Sofern eine Übertrtittsnote vorliegt, wird diese im Zusammenhang mit den Aufnahmeprüfungen berücksichtigt und zählt
+als zusätzliche Prüfungsfachnote.
+Art.
+
+21
+
+Prüfungsdurchschnitt
+
+Der Prüfungsdurchschnitt berechnet sich als nicht gerundeter Durchschnitt aus den Prüfungsfachnoten.
+Art.
+
+22
+
+Bestehensvoraussetzungen
+
+1 Die Aufnahmeprüfung in die erste Gymnasialklasse ist bestanden, wenn die Prüfungsfachnoten unter vier durch Noten
+
+über vier mindestens doppelt kompensiert werden.
+2 Die Aufnahmeprüfung in die dritte Gymnasialklasse ist bestanden, wenn der Prüfungsdurchschnitt den Wert von 4.50
+
+erreicht und die Abweichungen der Prüfungsfachnoten von der Note vier nach unten nicht mehr als 1.50 Notenpunkte
+betragen.
+3 Die Aufnahmeprüfung in die erste oder zweite Klasse der Handels- und Fachmittelschule sowie in die vierte oder fünfte
+
+Gymnasialklasse ist bestanden, wenn der Prüfungsdurchschnitt den Wert von 4.00 erreicht und die Abweichungen der
+Prüfungsfachnoten von der Note vier nach unten nicht mehr als 1.50 Notenpunkte betragen.
+V.
+
+Schulwahl und Abschluss des Aufnahmeverfahrens
+
+Art.
+
+23
+
+Schulwahl
+
+Die bestandene Aufnahmeprüfung berechtigt Schülerinnen und Schüler zum Eintritt in die Mittelschule ihrer Wahl.
+Art.
+
+24
+
+Abschluss des Aufnahmeverfahrens in die erste Gymnasialklasse
+
+1 Wer am Ende der ersten Gymnasialklasse die Promotion erreicht, hat das Aufnahmeverfahren erfolgreich
+
+abgeschlossen.
+2 Eine Nichtpromotion am Ende der ersten Gymnasialklasse hat eine Überweisung an die Volksschule zur Folge. Die
+
+Zuweisung erfolgt gemäss den Bestimmungen der das Übertrittsverfahren im Volksschulbereich regelnden
+Verordnung 3 .
+Art.
+
+25
+
+Meldeerfordernis
+
+1 Alle Neueintritte und Austritte von Bündner Schülerinnen und Schülern sind dem Amt durch die Schule innert 10 Tagen
+
+nach Ein- oder Austritt zu melden.
+2 Das Ein- oder Austrittsdatum ist massgebend für die Berechnung des Kantonsbeitrages pro rata temporis. Erfolgt die
+
+Eintrittsmeldung verspätet, wird der Kantonsbeitrag für die Zeit nach Eingang der Mutationsmeldung berechnet und
+vergütet.
+VI.
+
 Schlussbestimmungen
 
 Art.
 
-16 47
+26
 
 Vollzug
 
 Der Vollzug obliegt dem Amt.
 Art.
 
-17
-
-Änderung bisherigen Rechts, Inkrafttreten
-
-1 Die nachfolgenden Regierungsverordnungen werden wie folgt geändert:
-
-Verordnung über die Handelsmittelschule der Bündner Kantonsschule vom 8. Dezember 1992 48 :
-
-1.
-
-Art. 3 und 4
-Aufgehoben.
-2.
-
-Verordnung über die befristete versuchsweise Führung einer Kantonalen Diplommittelschule an der Bündner
-Kantonsschule vom 23. Dezember 1985 49 :
-Art. 4 bis 6
-Aufgehoben.
-
-2 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
-
-Art.
-
-18 50
-
-Endnoten
-1
-
-BR 425.000
-
-2
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-3
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-4
-
-Fassung gemäss RB vom 14. November 2000
-
-5
-
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
-
-6
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-7
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-8
-
-Einfügung gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
-
-9
-
-Fassung gemäss RB vom 14. November 2000
-
-10
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-11
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-12
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-13
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-14
-
-Einfügung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-15
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-16
-
-Einfügung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-17
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-18
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-19
-
-BR 170.420
-
-20
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-21
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-22
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-23
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-24
-
-Fassung gemäss RB vom 14. November 2000
-
-25
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-26
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
 27
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+Aufhebung bisherigen Rechts
+
+Die Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen vom 14. September 1999 4 wird
+aufgehoben.
+Art.
 
 28
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+Übergangsregelung für Handels- und Fachmittelschule
+
+1 Für Schülerinnen und Schüler, die im Schuljahr 2008/09 die dritte Klasse der Volksschuloberstufe, die dritte oder vierte
+
+Gymnasialklasse besuchen, richtet sich das Aufnahmeverfahren in die Handels- und Fachmittelschule nach bisherigem
+Recht.
+2 Diese Schülerinnen und Schüler absolvieren nach Aufnahme die im Schuljahr 2009/10 an der Handels- und
+
+Fachmittelschule beginnende Ausbildung gemäss den bisherigen Lehrplänen.
+Art.
 
 29
 
-Fassung gemäss RB vom 14. November 2000
+Inkrafttreten
 
-30
+Diese Verordnung tritt rückwirkend auf den 1. September 2008 in Kraft.
+Endnoten
+1
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+BR 110.100
 
-31
+2
 
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
+BR 425.000
 
-32
+3
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+BR 421.200
 
-33
+4
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-34
-
-Fassung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
-
-35
-
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
-
-36
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-37
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-38
-
-Fassung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
-
-39
-
-Fassung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
-
-40
-
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
-
-41
-
-Einfügung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
-
-42
-
-Fassung gemäss RB vom 14. November 2000
-
-43
-
-Aufgehoben gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
-
-44
-
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
-
-45
-
-Einfügung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
-
-46
-
-Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
-
-47
-
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
-
-48
-
-BR 425.130
-
-49
-
-Aufgehoben gemäss Art. 15 RV über die Diplommittelschule im Kanton Graubünden, BR 425.140
-
-50
-
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
+AGS 1999, 4531 und Änderungen gemäss Register zur AGS
