@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.110"
 title: "Geschäftsordnung des Kantonsrates Schaffhausen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/70789/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/70790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14019"
 format: "pdf"
 ---
@@ -99,12 +99,11 @@ Kommissionen
 Ständige Kommissionen
 1 Der Kantonsrat 7) wählt für die Amtsdauer folgende ständigen Aufsichtskommissionen:
 
-1.
-
-die Geschäftsprüfungskommission (7 Mitglieder) für die Prüfung und Vorberatung der Verwaltungsberichte, der Staatsrechnung und der
-Voranschläge, des Geschäftsberichts der Kantonalbank sowie anderer Geschäfte, die ihr vom Kantonsrat 7) zugewiesen werden. Der
-Regierungsrat hat die Geschäftsprüfungskommission zu konsultieren, bevor er festlegt, in welcher Weise er bei privatrechtlich organisierten
-juristischen Personen, an denen der Kanton eine Mehrheitsbeteiligung hält, die Mitgliedschaftsrechte ausübt. 12)
+1. die Geschäftsprüfungskommission (7 Mitglieder) für die Prüfung und Vorberatung der Verwaltungsberichte, der Staatsrechnung und der
+Voranschläge, des Geschäftsberichts der Kantonal-bank sowie anderer Geschäfte, die ihr vom Kantonsrat zuge-wiesen werden. Der
+Regierungsrat hat die Geschäftsprüfungs-kommission zu konsultieren, bevor er festlegt, in welcher Weise er bei privatrechtlich organisierten
+juristischen Personen, an denen der Kanton eine Mehrheitsbeteiligung hält, die Mitglied-schaftsrechte ausübt. Der Regierungsrat informiert
+die Ge-schäftsprüfungskommission regelmässig, frühzeitig und umfas-send über die Projekte zur Förderung der Regional- und Standortentwicklung. 14)
 2. die Justizkommission (5 Mitglieder) für die Prüfung und Vorberatung des Amtsberichts des Obergerichts und der Beschwerden über das
 Obergericht, die Vorberatung des Voranschlages des Regierungsrates und der Staatsrechnung, soweit sie die Gerichte betreffen, unter
 Vorbehalt der Zuständigkeit der Geschäftsprüfungskommission, die Vorberatung der Anträge des Obergerichtes an den Kantonsrat 7) , die
@@ -151,9 +150,9 @@ Vorsitz von Kommissionen
 Das erstgewählte Mitglied einer Kommission des Kantonsrates 7) beruft diese ein, worauf die Kommission den Vorsitz und dessen
 Stellvertretung in freier Wahl bestimmt.
 § 14
+
 Verhandlungsordnung
 1 Die Bestimmungen über die Ratsverhandlungen gelten für die Verhandlungen der Kommissionen sinngemäss.
-
 2 Die Kommissionen werden in der Regel spätestens 5 Tage vor dem Sitzungsdatum zu einer Sitzung eingeladen.
 3 Für Abstimmungen, auch bei Wahlvorschlägen, gilt ausschliesslich das einfache Mehr. Der Vorsitzende bzw. die Vorsitzende stimmt mit. Ist
 
@@ -226,8 +225,8 @@ Wort, wenn es von ihm verlangt wird; seine Redezeit ist nicht beschränkt.
 2 In Fällen, die eine Teilnahme verhindern, haben sich die Mitglieder des Regierungsrates rechtzeitig beim Präsidium oder Sekretariat zu
 
 entschuldigen.
-§ 21
 
+§ 21
 Vorlagen
 1 Entwürfe und Anträge zu Gesetzen, Dekreten oder Beschlüssen des Kantonsrates 7) sind vom Regierungsrat mit einem erläuternden Bericht
 
@@ -291,9 +290,9 @@ Offenlegung der Interessenbindungen
 1 Beim Eintritt in den Kantonsrat 7) unterrichtet jedes Mitglied das Büro über
 
 a) seine berufliche Tätigkeit;
+
 b) die Tätigkeit in Führungs- und Aufsichtsgremien kommunaler, kantonaler, schweizerischer und ausländischer Körperschaften, Anstalten und
 Stiftungen des privaten und öffentlichen Rechts;
-
 c) dauernde Leitungs- und Beratungsfunktionen für kommunale, kantonale, schweizerische und ausländische Interessengruppen;
 d) die Mitwirkung in Kommissionen und andern Organen des Bundes, des Kantons und der Gemeinden.
 2 Wesentliche Änderungen sind laufend zu melden.
@@ -350,6 +349,7 @@ Sitzungszeit
 2 Sitzungen können auch am Nachmittag oder Abend stattfinden. Sessionen sind ebenfalls möglich.
 
 V. Verhandlungen des Kantonsrates 4)
+
 1.
 
 Allgemeines Verfahren
@@ -418,10 +418,10 @@ vorgelesen werden.
 
 § 46
 Zweite Beratung
+
 1 Das Ergebnis der ersten Beratung eines Geschäftes wird mit Einschluss der Minderheitsanträge, die mindestens 15 Stimmen auf sich vereinigt
 
 haben, der zweiten Beratung zugrunde gelegt.
-
 2 Die zweite Beratung eines Geschäftes erfolgt frühestens in der nächsten Sitzung. Der Kantonsrat 7)
 
 kann jedoch mit einer
@@ -487,11 +487,11 @@ Haupt- und Abänderungsanträge
 a) Der Antrag der vorberatenden Kommission;
 b) Anträge, welche diesen Antrag integral ersetzen wollen;
 c) Anträge auf Streichung bzw. Ablehnung des Kommissionsantrages.
+
 2 Abänderungsanträge beziehen sich auf einen Hauptantrag, Unterabänderungsanträge auf einen Abänderungsantrag.
 3 Eventualanträge sind solche, die nach dem Willen des Antragstellenden bzw. der Antragstellenden nur zur Abstimmung kommen sollen, wenn
 
 eine bestimmte Bedingung erfüllt ist.
-
 § 55
 Abstimmungsverfahren
 1 Das Präsidium stellt zunächst fest, welche Anträge als Hauptanträge und welche als Abänderungs- bzw. Unterabänderungsanträge gelten.
@@ -623,10 +623,10 @@ nicht ausdrücklich ihre ganze oder teilweise Aufrechterhaltung beschliesst.
 
 Abschreibung einer nicht oder nur teilweise erledigten Motion Antrag stellt.
 5 Der Regierungsrat erstattet alljährlich über den Bearbeitungsstand der ihm überwiesenen Motionen Bericht.
+
 6 Die Erledigung erheblich erklärter Motionen zur Einreichung einer Standesinitiative auf Bundesebene und zur Ergreifung eines
 
 Kantonsreferendums erfolgt direkt durch die Einreichung der Standesinitiative beim Bund oder die Ergreifung des Kantonsreferendums durch
-
 den Regierungsrat. 6)
 § 70a 6)
 Volksmotion
@@ -768,8 +768,8 @@ Die Sitzungsgelder und Entschädigungen werden durch das Sekretariat in Zusammen
 überwiesen.
 
 VIII. Schlussbestimmungen
-§ 84
 
+§ 84
 Übermittlungen zum Vollzug
 1 Alle vom Kantonsrat 7) erlassenen Gesetze, Dekrete und Beschlüsse sind dem Regierungsrat zur Veröffentlichung und zum Vollzug zu
 übermitteln. Sie sind in die kantonale Gesetzessammlung aufzunehmen. 4)
@@ -806,7 +806,7 @@ September 2004 (Amtsblatt 2004, S. 695).
 2005 (Amtsblatt 2005, S. 153).
 11) Eingefügt durch KRB vom 14. November 2005, in Kraft getreten am 1.
 Januar 2006 (Amtsblatt 2005, S. 1565).
-12) Satz 2 eingefügt durch KRB vom 19. Dezember 2005, in Kraft getreten am 1.
-Januar 2006 (Amtsblatt 2005, S. 1762).
 13) Fassung gemäss G vom 22. November 2004, in Kraft getreten am 1. Januar
 2006 (Amtsblatt 2005, S. 1763, S. 1775).
+14) Fassung gemäss KRB vom 19. Mai 2008, in Kraft getreten am 1. September
+2008 (Amtsblatt 2008, S. 747).
