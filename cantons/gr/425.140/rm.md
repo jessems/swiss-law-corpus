@@ -3,385 +3,315 @@ jurisdiction: "GR"
 number: "425.140"
 title: "Verordnung über die Fachmittelschule"
 lang: "rm"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/47146/rm"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/47154/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8863"
 format: "pdf"
 ---
 
-425.140 Ordinaziun davart la scola media professiunala (OSMP) 1
-sa basond sin l'art. 19 en cumbinaziun cun ils art. 5 e 14 da la lescha davart las scolas medias 2 e sin il conclus dal
-cussegl grond dals 22 da matg 1996 3
-relaschada da la regenza ils 26 d'october 1999
+425.140
+
+Ordinaziun davart la scola media professiunala
+(OSMP)
+sa basond sin l'art. 45 da la constituziun chantunala 1) e sin l'art. 19 da la
+lescha davart las scolas medias 2)
+relaschada da la regenza ils 2 da settember 2008
+
 I.
 
 Disposiziuns generalas
 
-Art.
+Art. 1
+1
+Questa ordinaziun regla l'execuziun da las disposiziuns da la conferenza Object, champ
+svizra da las directuras e dals directurs chantunals da l'educaziun publica d'applicaziun
+per la scola media professiunala che sa basan sin la cunvegna da diploms,
+en spezial il cuntanscher il certificat da scola media professiunala e la
+maturitad spezialisada.
+2
+Reglaments da scolas medias privatas che divergeschan da disposiziuns
+en il champ d'applicaziun da questa ordinaziun basegnan l'approvaziun da
+la regenza.
+Art. 2
+Uschenavant che questa ordinaziun na cuntegna naginas regulaziuns Applitgabladad
+da la
+expressivas, vegnan applitgadas confurm al senn las disposiziuns da subsidiara
+OGim
+l'ordinaziun davart il gimnasi 3).
+Art. 3
+La scolaziun per cuntanscher il certificat da scola media professiunala Durada da la
+dura per regla 3 onns. Suenter la finiziun cun success po vegnir fatga la scolaziun
+maturitad spezialisada entaifer 1 onn.
+Art. 4
+L'instrucziun sto vegnir dada tenor ils plans d'instrucziun che vegnan Plan d'instrucziun
+relaschads u approvads da la regenza e ch'èn structurads tenor las
+prescripziuns da la conferenza svizra da las directuras e dals directurs
+chantunals da l'educaziun publica.
+
+1) DG 110.100
+2) DG 425.000
+3) DG 425.050
+
+1-1-2011
+
 1
 
-1
+425.140
 
-Champ d'applicaziun, applicaziun da l'ordinaziun davart il gimnasi
-
-4 Questa ordinaziun regla cunzunt la promoziun en la proxima classa pli auta ed ils examens finals per la scola media
-
-professiunala che vegn manada tenor las disposiziuns da la conferenza svizra dals directurs chantunals da l'educaziun
-publica (CDEP).
-2 Reglaments da scolas medias privatas che divergeschan da disposiziuns en il champ d'applicaziun da questa
-
-ordinaziun basegnan l'approvaziun da la regenza.
-3 Uschenavant che questa ordinaziun na cuntegna expressivamain naginas reglamentaziuns divergentas, vegnan
-
-applitgadas analogamain las disposiziuns da l'ordinaziun davart il gimnasi 5 .
-Art.
-
-2 6
-
-Durada da la scolaziun
-
-La scolaziun a la scola media professiunala dura per regla trais onns e po vegnir absolvida a la scola chantunala
-grischuna u ad ina scola media privata.
-Art.
-
-3
-
-Plan d'instrucziun
-
-L'instrucziun vegn dada tenor il plan d'instrucziun relaschà u approvà da la regenza e structurà tenor las
-recumandaziuns da la conferenza svizra dals directurs chantunals da l'educaziun publica.
-Art.
-
-3a 7
-
-Champs da professiun e praticum ordaifer la scola
-
-1 Ils champs da professiun purschids èn:
-
-1.
-
-pedagogia cun ils roms musica II, pedagogia/psicologia; furma e colur;
-
-2.
-
-lavur sociala cun ils roms economia e dretg, pedagogia/psicologia, economia da chasa;
-
-3.
-
-sanadad cun ils roms biologia umana, pedagogia/psicologia, fisica e chemia.
-
-2 A la fin dal segund onn da scolaziun absolveschan las scolaras ed ils scolars in praticum da quatter emnas ordaifer la
-
-scola. Il manaschi da praticum è activ en in dals champs da professiun da la scola media professiunala.
-Art.
-
-3b 8
-
-Lavur independenta
-
-1 En il terz onn da scolaziun fan las scolaras ed ils scolars – sulets u en ina gruppa – ina lavur independenta en scrit u
-
-commentada en scrit, e quai tenor las disposiziuns dal reglament davart la renconuschientscha dals diploms da las
-scolas medias professiunalas.
-2 La lavur independenta vegn valitada cun notas entiras e cun mesas notas. La direcziun da la scola regla ils detagls per
-
-far e per valitar questa lavur.
+Ordinaziun davart la scola media professiunala (OSMP)
 
 II.
+Champs da
+professiun,
+praticum ordaifer
+la scola
 
-Promoziun
+Roms da
+promoziun
 
-Art.
+Cundiziuns da
+promoziun
 
-4 9
+Lavur
+independenta
 
-Roms da promoziun
+Admissiun a
+l'examen final
 
-Ils roms da promoziun èn l'emprima lingua (rumantsch, tudestg, talian), la segunda lingua, la terza lingua, matematica,
-biologia, fisica e chemia, geografia, istorgia ed instrucziun civica, furmar creativ, musica, psicologia/tscherna da
-professiun sco er en il segund e terz onn ils trais roms dal champ da professiun elegì.
-Art.
-
-5 10
-
-Cundiziuns da promoziun
-
-Ina scolara u in scolar vegn promovì la fin da l'onn da scola, sch'i na vegnan betg cuntanschids en ils roms da promoziun
-dal segund attestat dapli che dus puncts e mez minus e sche la media da las notas da promoziun cuntanscha la valur
-4.00.
-
-III.
-
-Examen final 11
-
-6 12
-
-Art.
-
-Termin da l'examen final
-
-1 Ils examens en scrit han lieu avant las vacanzas da stad da l'ultim onn da scolaziun ed ils examens a bucca ston vegnir
-
-fatgs fin il pli tard avant il cumenzament dal proxim onn da scola. Singuls roms d'examen pon vegnir terminads in onn
-avant l'examen final.
-2 Il termin dals examens fixescha il departament.
-
-7 13
-
-Art.
-
-Premissas d'admissiun
-
-L'admissiun pretenda per regla d'avair frequentà ina scola media professiunala en il chantun Grischun durant almain ils
-dus ultims onns avant l'examen final e prestaziuns suffizientas per ina promoziun en la classa finala.
-8 14
-
-Art.
-
-Roms 15
-
-16 Per conceder il diplom d'ina scola media professiunala èn decisivas las prestaziuns en ils suandants roms:
-
-1.
-
-roms fundamentals: emprima lingua (rumantsch, tudestg, talian); duas da las linguas elegiblas tudestg, talian,
-rumantsch, franzos, englais; matematica; biologia; scienzas socialas (istorgia ed instrucziun civica, geografia);
-furmar creativ; musica.
-
-2.
-
-17 roms relativs al champ da professiun dals champs da professiun pedagogia, lavur sociala u sanadad.
-
-3.
-
-18 La prestaziun en la lavur idependenta.
-
-9 19
-
-Art.
-
-Roms d'examen
-
-1 Examinads en scrit vegnan l'emprima lingua, la segunda lingua, matematica, in rom fixà da l'uffizi sin proposta da la
-
-direcziun da la scola or dal sectur d'emprender da las scienzas natiralas, da las scienzas socialas u dal sectur
-d'emprender music ed in rom relativ al champ da professiun elegì da la candidata u dal candidat.
-2 Examinads a bucca vegnan l'emprima lingua, la segunda e la terza lingua; ultra da quai fixescha l'uffizi sin proposta da
-
-la direcziun da la scola in rom d'examen betg anc examinà en scrit or dals secturs d'emprender da las scienzas natiralas
-e da las scienzas socialas sco er in rom d'examen relativ al champ da professiun.
-10 20
-
-Art.
-1
-
-Notas
-
-21 Las prestaziuns a l'examen final vegnan valitadas cun notas entiras e cun mesas notas. Per ils roms ch'èn vegnids
-
-examinads en scrit ed a bucca vegn calculada la nota da l'examen sco media arrundada da las notas dals dus examens.
-2 22 En il diplom d'ina scola media professiunala vegnan messas notas entiras e mesas notas. Lur calculaziun vegn
-
-fatga:
-1.
-
-en ils roms, en ils quals ha lieu in examen final, mintgamai per la mesadad sin basa da las prestaziuns da l'ultim
-onn da scolaziun e da las prestaziuns a l'examen final;
-
-2.
-
-en ils ulteriurs roms sin basa da las prestaziuns da l'ultim onn da scolaziun, durant il qual quel rom è vegnì instruì.
-
-Art.
-
-11 23
-
-Reussida da l'examen
-
-Il diplom d'ina scola media professiunala vegn concedì sche la media importa almain 4.00, sche la summa dals puncts
-minus n'importa betg dapli che dus puncts e sch'i n'èn betg vegnidas cuntanschidas dapli che trais notas sut la nota 4.
-Art.
-
-12 24
-
-Art.
-
-13 25
-
-Concepziun dal certificat d'ina scola media professiunala
-
-La concepziun dal diplom sa drizza tenor las disposiziuns dal reglament davart la renconuschientscha dals diploms da
-las scolas medias professiunalas. El po cuntegnair supplementarmain la nota per l'instrucziun instrumentala sco er il
-renviament al lieu ed al manaschi dal praticum ordaifer la scola.
-
-IV.
-
-Disposiziuns finalas
-
-Art.
-
-14
-
-Execuziun
-
-L'execuziun è chaussa dal departament.
-Art.
-
-15
-
-Aboliziun dal dretg vertent, disposiziun transitorica
-
-1 L'ordinaziun per manar ina scola media da diplom chantunala a la scola chantunala grischuna per in temp limità
-
-d'emprova 26 vegn abolida.
-2 ... 27
-
-Art.
-
-16
-
-Entrada en vigur
-
-Questa ordinaziun entra en vigur retroactivamain per il 1. d'avust 1999.
-annotaziun finala
-1
-
-titel nov tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
+Roms da
+l'examen final
 
 2
 
-DG 425.000
+La scola media professiunala
+
+Art. 5
+1
+Ils champs da professiun èn:
+1. pedagogia cun ils roms musica II, pedagogia/psicologia; furma e
+colur;
+2. lavur sociala cun ils roms economia e dretg, pedagogia/psicologia,
+economia da chasa;
+3. sanadad cun ils roms biologia umana, pedagogia/psicologia, fisica e
+chemia.
+2
+A la fin dal segund onn da scolaziun absolvan las scolaras ed ils scolars
+in praticum da 4 emnas ordaifer la scola. Il manaschi da praticum è activ
+en in dals champs da professiun da la scola media professiunala.
+Art. 6
+Ils roms da promoziun èn l'emprima lingua (Deutsch, rumantsch, italiano),
+la segunda lingua, englais, matematica, biologia, fisica e chemia,
+geografia, istorgia ed instrucziun civica, furmar creativ, musica,
+psicologia/tscherna da professiun sco er en il segund e terz onn ils trais
+roms dal champ da professiun elegì.
+Art. 7
+Ina scolara u in scolar vegn promovì la fin da l'onn da scola, sch'i na
+vegnan betg fatgs en ils roms da promoziun dal segund attestat dapli che
+dus puncts e mez minus e sche la media da las notas da promoziun
+cuntanscha la valur 4.00.
+Art. 8
+1
+En il terz onn da scolaziun fan e preschentan las scolaras ed ils scolars –
+sulets u en ina gruppa – ina lavur independenta en scrit u commentada en
+scrit.
+2
+La direcziun da la scola regla ils detagls per far e per valitar questa lavur.
+Art. 9
+L'admissiun pretenda per regla d'avair frequentà ina scola media
+professiunala en il chantun Grischun durant almain ils 2 ultims onns avant
+l'examen final e prestaziuns suffizientas per ina promoziun en la classa
+finala.
+Art. 10
+1
+Examinads en scrit vegnan l'emprima lingua (Deutsch, rumantsch,
+italiano), la segunda lingua, matematica, in rom che vegn fixà da l'uffizi
+sin proposta da la direcziun da la scola or dals sectur d'emprender da las
+1-1-2011
+
+Ordinaziun davart la scola media professiunala (OSMP)
+
+425.140
+
+scienzas natiralas, da las scienzas socialas u da las activitads musicas e dal
+sport sco er in rom relativ al champ da professiun.
+2
+Examinads a bucca vegnan l'emprima lingua, la segunda e la terza
+lingua; ultra da quai fixescha l'uffizi sin proposta da la direcziun da la
+scola in rom d'examen che n'è betg anc vegnì examinà en scrit or dals
+secturs d'emprender da las scienzas natiralas e da las scienzas socialas sco
+er in rom d'examen relativ al champ da professiun.
+Art. 11
+1
+Per ils roms ch'èn vegnids examinads en scrit ed a bucca vegn calculada Notas dals
+la nota da l'examen sco media betg arrundada da las notas dals dus examens finals
+examens.
+2
+En il certificat da scola media professiunala vegnan messas notas entiras
+e mesas notas.
+Art. 12
+La reussida da l'examen final sa drizza tenor las disposiziuns da la Reussida da
+conferenza svizra da las directuras e dals directurs chantunals da l'examen
+l'educaziun publica.
+Art. 13
+En il certificat da scola media professiunala figurescha sco emprima Concepziun dal
+da scola
+lingua ina lingua chantunala, sco terza lingua l'englais, sco champs da certificat
+media
+professiun la pedagogia, la lavur sociala u la sanadad. El po cuntegnair professiunala
+supplementarmain la nota per l'instrucziun d'in instrument sco er il
+renviament al lieu ed al manaschi dal praticum ordaifer la scola.
+
+III.
+
+Las maturitads spezialisadas en sanadad ed en lavur
+sociala
+
+Art. 14
+Titularas e titulars d'in certificat d'ina scola media professiunala en ils Admissiun
+champs da professiun sanadad u lavur sociala pon far la maturitad
+spezialisada correspundenta tenor las directivas da la conferenza svizra da
+las directuras e dals directurs chantunals da l'educaziun publica.
+Art. 15
+1
+Il lieu da scola per far la maturitad spezialisada en sanadad è la scola Lieus da scola
+mercantila Surselva.
+2
+Il lieu da scola per far la maturitad spezialisada en lavur sociala è la
+scola chantunala grischuna.
+
+1-1-2011
 
 3
 
-DG 425.135
+425.140
+
+Plan
+d'instrucziun,
+examens, notas
+dal rom
+
+Prestaziuns en il
+praticum, lavur
+da maturitad
+spezialisada
+
+Ordinaziun davart la scola media professiunala (OSMP)
+
+Art. 16
+1
+La scolaziun ed ils examens sa basan sin las disposiziuns da la
+conferenza svizra da las directuras e dals directurs chantunals da
+l'educaziun publica per la maturitad spezialisada dal champ da professiun
+sanadad respectivamain dal champ da professiun lavur sociala. Il plan
+d'instrucziun vegn relaschà da la regenza.
+2
+Mintga rom da la scolaziun per la maturitad spezialisada vegn terminà
+cun in examen e dat ina nota dal rom che vegn arrundada sin mesas notas.
+Art. 17
+En directivas regla il departament en spezial ils detagls davart il praticum
+e davart la lavur da maturitad spezialisada.
+IV.
+
+La maturitad spezialisada en pedagogia
+
+Admissiun
+
+Art. 18
+Titularas e titulars d'in certificat d'ina scola media professiunala en il
+champ da professiun pedagogia pon far la maturitad spezialisada
+correspundenta.
+
+Lieu da scola
+
+Art. 19
+Il lieu da scola per far la maturitad spezialisada en pedagogia è la scola
+media evangelica da Schiers.
+
+Collavuraziun dal
+lieu da scola e da
+la scola auta da
+pedagogia dal
+Grischun
+
+Art. 20
+1
+La direcziun da la scola media evangelica da Schiers collavura cun la
+direcziun da la scola auta da pedagogia.
+2
+Suenter avair consultà la direcziun da la scola auta da pedagogia
+fixescha la scola media evangelica da Schiers il termin d'annunzia per la
+scolaziun per la maturitad spezialisada.
+
+Plan
+d'instrucziun,
+examens, notas
+dal rom
 
 4
 
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal num
-da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust 2005
+Art. 21
+1
+La scolaziun ed ils examens sa basan sin las disposiziuns da la
+conferenza svizra da las directuras e dals directurs chantunals da
+l'educaziun publica per la maturitad spezialisada dal champ da professiun
+pedagogia. La scolaziun è structurada en moda modulara. Il plan
+d'instrucziun vegn relaschà da la regenza.
+2
+Ils roms d'examen da l'emprima lingua e da la segunda lingua èn duas
+linguas chantunalas.
+3
+Mintga rom da la scolaziun per la maturitad spezialisada vegn terminà
+cun in examen e dat ina nota dal rom che vegn arrundada sin mesas notas.
+
+1-1-2011
+
+Ordinaziun davart la scola media professiunala (OSMP)
+
+425.140
+
+Art. 22
+1
+Durant la scolaziun han las candidatas ed ils candidats da rediger ina Lavur da
+lavur da maturitad spezialisada. La valitaziun da la prestaziun per la lavur maturitad
+spezialisada
+da maturitad spezialisada dat ina nota dal rom che vegn arrundada sin
+mesas notas.
+2
+Per l'admissiun als examens finals sto la lavur da maturitad spezialisada
+vegnir valitada almain cun la nota 4.0. Ina lavur da maturitad spezialisada
+ch'è insuffizienta po vegnir curregida ina giada.
+3
+En directivas regla il departament en spezial ils detagls davart la lavur da
+maturitad spezialisada.
+Art. 23
+1
+Ils examens vegnan organisads e realisads da la scola media evangelica Organisaziun da
+l'examen
+da Schiers.
+2
+L'uffizi determinescha las expertas ed ils experts da l'examen.
+
+V.
+
+Disposiziuns finalas
+
+Art. 24
+L'execuziun è chaussa da l'uffizi.
+
+Execuziun
+
+Art. 25
+L'ordinaziun davart la scola media professiunala dals 26 d'october 1999 1) Aboliziun dal
+dretg vertent
+vegn abolida.
+Art. 26
+Questa ordinaziun entra retroactivamain en vigur il 1. da settember 2008.
+
+Entrada en vigur
+
+1) CUL 1999, 4547; CUL 2003, FUC 2162; CUL 2004, FUC 2774 e CUL 2005,
+
+FUC 2406
+1-1-2011
 
 5
-
-DG 425.050
-
-6
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal num
-da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust 2005
-
-7
-
-integraziun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-8
-
-integraziun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-9
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal num
-da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust 2005
-
-10
-
-versiun tenor CR dals 14 da november 2000; entra en vigur il 1. da schaner 2001
-
-11
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-12
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-13
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-14
-
-versiun tenor CR dals 14 da november 2000; entra en vigur il 1. da schaner 2001
-
-15
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-16
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-17
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-18
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-19
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-20
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-21
-
-integraziun tenor CR dals 14 da november 2000; entra en vigur il 1. da schaner 2001
-
-22
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-23
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-24
-
-abolì tenor CR dals 10 d'avust 2004; entra en vigur ils 15 d'avust 2004
-
-25
-
-versiun tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal
-num da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust
-2005
-
-26
-
-CUL 1985, 1592 e 1991, 2518
-
-27
-
-abolì tenor l'ordinaziun davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza en connex cun la midada dal num
-da la scola media da diplom en scola media professiunala dals 5 da fanadur 2005; entrada en vigur il 1. d'avust 2005

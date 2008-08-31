@@ -3,364 +3,271 @@ jurisdiction: "GR"
 number: "425.140"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/47146/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/47154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8863"
 format: "pdf"
 ---
 
-425.140 Verordnung über die Fachmittelschule (FMSVO) 1
-Gestützt auf Art. 19 in Verbindung mit Art. 5 und 14 des Mittelschulgesetzes 2 und auf den Grossratsbeschluss vom 22.
-Mai 1996 3
-von der Regierung erlassen am 26. Oktober 1999
+425.140
+
+Verordnung über die Fachmittelschule (FMSVO)
+Gestützt auf Art. 45 der Kantonsverfassung 1) und Art. 19 des Mittelschulgesetzes 2)
+von der Regierung erlassen am 2. September 2008
+
 I.
 
 Allgemeine Bestimmungen
 
-Art.
+Art. 1
+1
+Diese Verordnung regelt den Vollzug der auf die Diplomanerkennungs- Gegenstand,
+vereinbarung abgestützten Bestimmungen der Erziehungsdirektorenkonfe- Geltungsbereich
+renz für die Fachmittelschule, insbesondere die Erlangung des Fachmittelschulausweises und der Fachmaturität.
+2
+Reglemente privater Mittelschulen, welche von Bestimmungen im Geltungsbereich dieser Verordnung abweichen, bedürfen der Genehmigung
+durch die Regierung.
+Art. 2
+Soweit diese Verordnung keine ausdrücklichen Regelungen enthält, gelan- Subsidiäre
+gen die Bestimmungen der Verordnung über das Gymnasium 3) sinnge- Anwendbarkeit
+der GymVO
+mäss zur Anwendung.
+Art. 3
+Die Ausbildung zur Erlangung des Fachmittelschulausweises dauert in der Ausbildungsdauer
+Regel drei Jahre. Im Anschluss an den erfolgreichen Abschluss kann innerhalb eines Jahres die Fachmaturität erlangt werden.
+Art. 4
+Der Unterricht ist nach den von der Regierung erlassenen oder genehmig- Lehrplan
+ten und gemäss den Vorgaben der Erziehungsdirektorenkonferenz aufgebauten Lehrplänen zu erteilen.
+
+1) BR 110.100
+2) BR 425.000
+3) BR 425.050
+
+1.01.2009
+
 1
 
-1
+425.140
 
-Geltungsbereich, Anwendbarkeit der Verordnung über das Gymnasium
+Verordnung über die Fachmittelschule (FMSVO)
 
-4 Diese Verordnung regelt für die nach den Bestimmungen der Erziehungsdirektorenkonferenz (EDK) geführte
-
-Fachmittelschule insbesondere die Promotion in die nächsthöhere Klasse und die Abschlussprüfungen.
-2 Reglemente privater Mittelschulen, welche von Bestimmungen im Geltungsbereich dieser Verordnung abweichen,
-
-bedürfen der Genehmigung durch die Regierung.
-3 Soweit diese Verordnung keine ausdrücklichen Regelungen enthält, gelangen die Bestimmungen der Verordnung über
-
-das Gymnasium 5 sinngemäss zur Anwendung.
-Art.
-
-2 6
-
-Ausbildungsdauer
-
-Die Ausbildung an der Fachmittelschule dauert in der Regel drei Jahre und kann an der Bündner Kantonsschule oder an
-einer privaten Mittelschule absolviert werden.
-Art.
-
-3
-
-Lehrplan
-
-Der Unterricht wird nach dem von der Regierung erlassenen oder genehmigten und gemäss den Empfehlungen der
-Erziehungsdirektorenkonferenz aufgebauten Lehrplan erteilt.
-Art.
-
-3a 7
-
-Berufsfelder und ausserschulisches Praktikum
-
-1 Die angebotenen Berufsfelder sind:
-
-1.
-
-Pädagogik mit den Fächern Musik II, Pädagogik/Psychologie, Form und Farbe;
-
-2.
-
-Soziale Arbeit mit den Fächern Wirtschaft und Recht, Pädagogik/Psychologie, Hauswirtschaft;
-
-3.
-
-Gesundheit mit den Fächern Humanbiologie, Pädagogik/Psychologie, Physik und Chemie.
-
-2 Am Ende des zweiten Ausbildungsjahres absolvieren die Schülerinnen und Schüler ein ausserschulisches,
-
-vierwöchiges Praktikum. Der Praktikumsbetrieb ist in einem der Berufsfelder der Fachmittelschule tätig.
-Art.
-
-3b 8
-
-Selbstständige Arbeit
-
-1 Im dritten Ausbildungsjahr erstellen Schülerinnen und Schüler alleine oder in einer Gruppe eine nach den
-
-Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen erstellte schriftliche oder
-schriftlich kommentierte selbstständige Arbeit.
-2 Die selbstständige Arbeit wird mit ganzen und halben Noten bewertet. Die Schulleitung regelt Einzelheiten zur
-
-Erstellung und Bewertung der Arbeit.
 II.
-
-Promotion
-
-Art.
-
-4 9
+Berufsfelder,
+ausserschulisches
+Praktikum
 
 Promotionsfächer
 
-Promotionsfächer sind die Erstsprache (Deutsch, italiano, rumantsch), die zweite Sprache, die dritte Sprache,
-Mathematik, Biologie, Physik und Chemie, Geographie, Geschichte und Staatskunde, Bildnerisches Gestalten, Musik,
-Psychologie/Berufswahl sowie im zweiten und dritten Jahr die drei Fächer des gewählten Berufsfeldes.
-Art.
-
-5 10
-
 Promotionsbedingungen
 
-Eine Schülerin oder ein Schüler ist am Ende des Schuljahres promoviert, wenn in den Promotionsfächern im zweiten
-Zeugnis nicht mehr als zweieinhalb Minuspunkte erzielt werden und der Durchschnitt der Promotionsnoten den Wert
-4.00 erreicht.
-III.
-Art.
+Selbständige
+Arbeit
 
-Abschlussprüfung 11
-6 12
+Zulassung zur
+Abschlussprüfung
 
-Zeitpunkt der Abschlussprüfung
+Die Fachmittelschule
 
-1 Die schriftlichen Prüfungen finden vor den Sommerferien des letzten Ausbildungsjahres statt und die mündlichen
-
-Prüfungen sind spätestens vor Beginn des nächsten Schuljahres durchzuführen. Einzelne Prüfungsfächer können ein
-Jahr vor der Abschlussprüfung abgeschlossen werden.
-2 Den Zeitpunkt der Prüfungen bestimmt das Departement.
-
-Art.
-
-7 13
-
-Zulassungsvoraussetzungen
-
-Die Zulassung erfordert den Besuch einer Fachmittelschule im Kanton Graubünden in der Regel während mindestens
-der letzten zwei Jahre vor der Abschlussprüfung und für eine Promotion ausreichende Leistungen in der
-Abschlussklasse.
-Art.
-
-8 14
-
-Fächer 15
-
-16 Für die Erteilung des Fachmittelschulausweises sind die Leistungen in folgenden Fächern massgebend:
-
-1.
-
-Grundlagenfächer: Erstsprache (Deutsch, Romanisch, Italienisch); zwei der wählbaren Sprachen Deutsch,
-Italienisch, Romanisch, Französisch, Englisch; Mathematik; Biologie; Gesellschaftswissenschaften (Geschichte
-und Staatskunde, Geographie); Bildnerisches Gestalten; Musik.
-
-2.
-
-17 Berufsfeldbezogene Fächer der Berufsfelder Pädagogik, Soziale Arbeit oder Gesundheit.
-
-3.
-
-18 Die Leistung in der selbstständigen Arbeit.
-
-Art.
-
-9 19
-
-Prüfungsfächer
-
-1 Schriftlich geprüft werden die Erstsprache, die zweite Sprache, Mathematik, ein vom Amt auf Antrag der Schulleitung
-
-festgelegtes Fach aus den Lernbereichen Naturwissenschaften, Gesellschaftswissenschaften oder dem musischen
-Lernbereich und ein durch die Kandidatin oder den Kandidaten gewähltes berufsfeldbezogenes Fach.
-2 Mündlich geprüft werden die Erstsprache, die zweite und die dritte Sprache; zudem bestimmt das Amt auf Antrag der
-
-Schulleitung ein nicht bereits schriftlich geprüftes Prüfungsfach aus den Lernbereichen Naturwissenschaften und
-Gesellschaftswissenschaften sowie ein berufsfeldbezogenes Prüfungsfach.
-Art.
+Art. 5
 1
-
-10 20
-
-Noten
-
-21 Die Leistungen an der Abschlussprüfung werden mit ganzen und halben Noten bewertet. Für schriftlich und
-
-mündlich geprüfte Fächer wird die Note der Prüfung als gerundeter Durchschnitt der Noten der beiden Prüfungen
-berechnet.
-2 22 Im Fachmittelschulausweis werden ganze und halbe Noten gesetzt. Deren Berechnung erfolgt:
-
-1.
-
-In den Fächern, in denen eine Abschlussprüfung stattfindet, je zur Hälfte aufgrund der Leistungen im letzten
-Ausbildungsjahr und der Leistungen an der Abschlussprüfung;
-
-2.
-
-in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet worden
-war.
-
-Art.
-
-11 23
-
-Prüfungserfolg
-
-Der Fachmittelschulausweis wird erteilt, wenn der Durchschnitt mindestens 4.00 beträgt, die Summe der Minuspunkte
-nicht mehr als zwei Punkte beträgt und nicht mehr als drei Noten unter 4 erzielt worden sind.
-Art.
-
-12 24
-
-Art.
-
-13 25
-
-Ausgestaltung des Fachmittelschulausweises
-
-Die Ausgestaltung des Ausweises richtet sich nach den Bestimmungen des Reglementes über die Anerkennung der
-Abschlüsse von Fachmittelschulen. Er kann zusätzlich die Note für Instrumentalunterricht sowie den Hinweis auf Ort und
-Betrieb des ausserschulischen Praktikums enthalten.
-IV.
-Art.
-
-Schlussbestimmungen
-14
-
-Vollzug
-
-Der Vollzug obliegt dem Departement.
-Art.
-
-15
-
-Aufhebung bisherigen Rechts, Übergangsbestimmung
-
-1 Die Verordnung über die befristete versuchsweise Führung einer Kantonalen Diplommittelschule an der Bündner
-
-Kantonsschule 26 wird aufgehoben.
-2 … 27
-
-Art.
-
-16
-
-Inkrafttreten
-
-Diese Verordnung tritt rückwirkend am 1. August 1999 in Kraft.
-Endnoten
-1
-
-Neuer Titel gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
+Die Berufsfelder sind:
+1. Pädagogik mit den Fächern Musik II, Pädagogik/Psychologie, Form
+und Farbe;
+2. Soziale Arbeit mit den Fächern Wirtschaft und Recht, Pädagogik/Psychologie, Hauswirtschaft;
+3. Gesundheit mit den Fächern Humanbiologie, Pädagogik/Psychologie,
+Physik und Chemie.
 2
+Am Ende des zweiten Ausbildungsjahres absolvieren die Schülerinnen
+und Schüler ein ausserschulisches, vierwöchiges Praktikum. Der Praktikumsbetrieb ist in einem der Berufsfelder der Fachmittelschule tätig.
+Art. 6
+Promotionsfächer sind die Erstsprache (Deutsch, rumantsch, italiano), die
+zweite Sprache, Englisch, Mathematik, Biologie, Physik und Chemie,
+Geographie, Geschichte und Staatskunde, Bildnerisches Gestalten, Musik,
+Psychologie/Berufswahl sowie im zweiten und dritten Jahr die drei Fächer
+des gewählten Berufsfeldes.
+Art. 7
+Eine Schülerin oder ein Schüler ist am Ende des Schuljahres promoviert,
+wenn in den Promotionsfächern im zweiten Zeugnis nicht mehr als zweieinhalb Minuspunkte erzielt werden und der Durchschnitt der Promotionsnoten den Wert 4.00 erreicht.
+Art. 8
+1
+Im dritten Ausbildungsjahr erstellen und präsentieren Schülerinnen und
+Schüler alleine oder in einer Gruppe eine schriftliche oder schriftlich
+kommentierte selbstständige Arbeit.
+2
+Die Schulleitung regelt Einzelheiten zur Erstellung und Bewertung der
+Arbeit.
+Art. 9
+Die Zulassung erfordert den Besuch einer Fachmittelschule im Kanton
+Graubünden in der Regel während mindestens der letzten zwei Jahre vor
+der Abschlussprüfung und für eine Promotion ausreichende Leistungen in
+der Abschlussklasse.
 
-BR 425.000
+Art. 10
+1
+Fächer der
+Schriftlich geprüft werden die Erstsprache (Deutsch, rumantsch, italiAbschlussprüfung ano), die zweite Sprache, Mathematik, ein vom Amt auf Antrag der Schul2
+
+1.01.2009
+
+Verordnung über die Fachmittelschule (FMSVO)
+
+425.140
+
+leitung festgelegtes Fach aus den Lernbereichen Naturwissenschaften, Sozialwissenschaften oder Musische Aktivitäten und Sport sowie ein berufsfeldbezogenes Fach.
+2
+Mündlich geprüft werden die Erstsprache, die zweite und die dritte Sprache; zudem bestimmt das Amt auf Antrag der Schulleitung ein nicht bereits schriftlich geprüftes Prüfungsfach aus den Lernbereichen Naturwissenschaften und Sozialwissenschaften sowie ein berufsfeldbezogenes Prüfungsfach.
+Art. 11
+1
+Für schriftlich und mündlich geprüfte Fächer wird die Note der Prüfung Noten der
+als nicht gerundeter Durchschnitt der Noten der beiden Prüfungen berech- Abschlussprüfungen
+net.
+2
+Im Fachmittelschulausweis werden ganze und halbe Noten gesetzt.
+Art. 12
+Das Bestehen der Abschlussprüfung richtet sich nach den Bestimmungen Prüfungserfolg
+der Erziehungsdirektorenkonferenz.
+Art. 13
+Im Fachmittelschulausweis figuriert als erste Sprache eine Kantonsspra- Ausgestaltung
+Fachmittelche, als dritte Sprache Englisch, als Berufsfelder Pädagogik, Soziale Ar- des
+schulausweises
+beit oder Gesundheit. Er kann zusätzlich die Note für Instrumentalunterricht sowie den Hinweis auf Ort und Betrieb des ausserschulischen Praktikums enthalten.
+
+III.
+
+Die Fachmaturitäten Gesundheit und Soziale Arbeit
+
+Art. 14
+Inhaberinnen und Inhaber eines Fachmittelschulabschlusses in den Be- Zulassung
+rufsfeldern Gesundheit oder Soziale Arbeit können die entsprechende
+Fachmaturität nach den Vorgaben der Erziehungsdirektorenkonferenz erlangen.
+Art. 15
+1
+Schulort zur Erlangung der Fachmaturität Gesundheit ist die Handels- Schul- und
+Abschlussorte
+schule Surselva.
+2
+Schulort zur Erlangung der Fachmaturität Soziale Arbeit ist die Bündner
+Kantonsschule.
+3
+Abschlussort ist die jeweilige Fachmittelschule.
+
+1.01.2009
 
 3
 
-BR 425.135
+425.140
+
+Lehrplan,
+Prüfungen,
+Fachnoten
+
+Leistungen im
+Praktikum, Fachmaturitätsarbeit
+
+Verordnung über die Fachmittelschule (FMSVO)
+
+Art. 16
+1
+Die Ausbildung und die Prüfungen basieren auf den Bestimmungen der
+Erziehungsdirektorenkonferenz für die Fachmaturität im Berufsfeld Gesundheit beziehungsweise im Berufsfeld Soziale Arbeit. Der Lehrplan
+wird von der Regierung erlassen.
+2
+Jedes Fach des Fachmaturitätslehrganges wird mit einer Prüfung abgeschlossen und ergibt eine auf halbe Noten gerundete Fachnote.
+Art. 17
+Das Departement regelt in Weisungen insbesondere Details zum Praktikum und zur Fachmaturitätsarbeit.
+
+IV.
+Zulassung
+
+Schul- und
+Abschlussort
+
+Zusammenarbeit
+von Schulort und
+Pädagogischer
+Hochschule
+Graubünden
+
+Art. 18
+Inhaberinnen und Inhaber eines Fachmittelschulabschlusses im Berufsfeld
+Pädagogik können die entsprechende Fachmaturität erlangen.
+Art. 19
+Schul- und Abschlussort zur Erlangung der Fachmaturität Pädagogik ist
+die Evangelische Mittelschule Schiers.
+Art. 20
+1
+Die Leitung der Evangelischen Mittelschule Schiers arbeitet mit der
+Leitung der Pädagogischen Hochschule zusammen.
+2
+Die Evangelische Mittelschule Schiers legt nach Rücksprache mit der
+Leitung der Pädagogischen Hochschule den Anmeldetermin für den Fachmaturitätsausbildungsgang fest.
+Art. 21
+Die Ausbildung und die Prüfungen basieren auf den Bestimmungen der
+Erziehungsdirektorenkonferenz für die Fachmaturität im Berufsfeld Pädagogik. Die Ausbildung ist modular aufgebaut. Der Lehrplan wird von der
+Regierung erlassen.
+2
+Prüfungsfächer in der Erst- und Zweitsprache sind zwei Kantonsprachen.
+3
+Jedes Fach des Fachmaturitätslehrganges wird mit einer Prüfung abgeschlossen und ergibt eine auf halbe Noten gerundete Fachnote.
+
+Lehrplan,
+Prüfungen,
+Fachnoten
+
+1
+
+Fachmaturitätsarbeit
+
+1
 
 4
 
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
+Die Fachmaturität Pädagogik
+
+Art. 22
+Während des Lehrganges haben die Kandidatinnen und Kandidaten eine
+Fachmaturitätsarbeit zu verfassen. Die Leistungsbewertung der Fachmaturitätsarbeit ergibt eine auf halbe Noten gerundete Fachnote.
+1.01.2009
+
+Verordnung über die Fachmittelschule (FMSVO)
+
+425.140
+
+Für die Zulassung zu den Abschlussprüfungen ist eine Bewertung der
+Fachmaturitätsarbeit mit mindestens der Note 4.0 erforderlich. Eine ungenügende Fachmaturitätsarbeit kann einmal nachgebessert werden.
+3
+Das Departement regelt in Weisungen insbesondere Details zur Fachmaturitätsarbeit.
+2
+
+Art. 23
+1
+Die Prüfungen werden durch die Evangelische Mittelschule Schiers or- Organisation der
+Prüfung
+ganisiert und durchgeführt.
+2
+Das Amt bestimmt die Prüfungsexpertinnen und –experten.
+
+V.
+
+Schlussbestimmungen
+
+Art. 24
+Der Vollzug obliegt dem Amt.
+
+Vollzug
+
+Art. 25
+Die Verordnung über die Fachmittelschule vom 26. Oktober 1999 1) wird Aufhebung
+bisherigen Rechts
+aufgehoben.
+Art. 26
+Diese Verordnung tritt rückwirkend auf den 1. September 2008 in Kraft.
+
+Inkrafttreten
+
+1) AGS 1999, 4547, AGS 2003, KA 2162, AGS 2004, KA 2774, AGS 2005, KA
+
+2406
+1.01.2009
 
 5
-
-BR 425.050
-
-6
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-7
-
-Einfügung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-8
-
-Einfügung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-9
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-10
-
-Fassung gemäss RB vom 14. November 2000; tritt am 1. Januar 2001 in Kraft.
-
-11
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-12
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-13
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-14
-
-Fassung gemäss RB vom 14. November 2000; tritt am 1. Januar 2001 in Kraft.
-
-15
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-16
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-17
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-18
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-19
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-20
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-21
-
-Einfügung gemäss RB vom 14. November 2000; tritt am 1. Januar 2001 in Kraft.
-
-22
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-23
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-24
-
-Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
-
-25
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
-
-26
-
-AGS 1985, 1592 und 1991, 2518
-
-27
-
-Aufgehoben gemäss Verordnung über die Anpassung von Regierungsverordnungen im Zusammenhang mit der
-Umbenennung der Diplommittelschule in Fachmittelschule vom 5. Juli 2005; am 1. August 2005 in Kraft getreten
