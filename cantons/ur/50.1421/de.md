@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "50.1421"
 title: "VERORDNUNG über die Erhebung von Perimeterbeiträgen an Strassen"
 lang: "de"
-version: "1983-03-01"
-source: "https://www.lexfind.ch/tolv/89641/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/89646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18091"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 VERORDNUNG
 über die Erhebung von Perimeterbeiträgen an Strassen
 (Perimeterordnung)
-(LRB vom 21. Februar 1979; Stand am 1. Januar 2007)
+(LRB vom 21. Februar 1979 1 ; Stand am 1. September 2008)
 
 Der Landrat des Kantons Uri,
-in Ausführung von Artikel 24 und Artikel 25 des kantonalen Strassenbaugesetzes vom 2. Mai 1971,
+in Ausführung von Artikel 24 und Artikel 25 des kantonalen Strassenbaugesetzes vom 2. Mai 1971 2 ,
 beschliesst:
 A. ALLGEMEINES
 Artikel 1
@@ -32,8 +32,20 @@ Vorbehaltenes Recht
 
 Kanton, den Korporationen und den Gemeinden beziehungsweise ihren
 Zweckverbänden, öffentlich-rechtlichen Körperschaften und Anstalten zur
-Erhebung von Perimeterabgaben bei Verbauungen, Kanalisationen oder andern öffentlichen Werken, die nicht Strassen sind, zusteht.
+Erhebung von Perimeterabgaben bei Verbauungen, Kanalisationen oder
+andern öffentlichen Werken, die nicht Strassen sind, zusteht.
 2 Vorbehalten bleibt ferner die Erhebung von Perimeterabgaben bei Strassen- und Wegbauten aller Art durch Bodenverbesserungsgenossenschaften.
+
+___________
+1
+2
+
+AB vom 29. März 1979
+RB 50.1111
+
+1
+
+50.1421
 B. PERIMETERPFLICHT UND PERIMETERBEMESSUNG
 I.
 
@@ -45,14 +57,9 @@ Pflichtige Grundstücke
 
 1 Die Perimeterpflicht besteht für die Grundstücke, denen aus dem Stras-
 
-senbau oder -ausbau über die allfälligen Nachteile hinaus wirtschaftlich ausnützbare Sondervorteile erwachsen.
-1
-
-50.1421
-2 Bei
-
-Grundstücken, die nur teilweise im Perimeter liegen, gilt nur diese
-Fläche als pflichtig.
+senbau oder -ausbau über die allfälligen Nachteile hinaus wirtschaftlich
+ausnützbare Sondervorteile erwachsen.
+2 Bei Grundstücken, die nur teilweise im Perimeter liegen, gilt nur diese Fläche als pflichtig.
 Artikel 4
 
 Pflichtige Person
@@ -74,16 +81,19 @@ Baukosten
 1 Als Baukosten, die nach dieser Verordnung auf die begünstigten Grundei-
 
 gentümer umgelegt werden können, gelten die totalen Aufwendungen gemäss Schlussabrechnung für
-— Unterbau, Belag, Böschungen, Brücken, Unterführungen, Galerien und
+– Unterbau, Belag, Böschungen, Brücken, Unterführungen, Galerien und
 andere Kunstbauten;
-— Beleuchtungsanlagen;
-— Strassenentwässerung, soweit sie der Strasse dient;
-— Personenunterführungen, Trottoirs, Gehwege (Strassenbaugesetz Artikel
+– Beleuchtungsanlagen;
+– Strassenentwässerung, soweit sie der Strasse dient;
+– Personenunterführungen, Trottoirs, Gehwege (Strassenbaugesetz Artikel
 2 Absatz 2);
-— Landerwerbskosten einschliesslich Beschaffung von Realersatz, Minderwerts- und Inkonvenienzentschädigungen;
-— Erwerb weiterer für Bau, Unterhalt und Betrieb erforderlicher Rechte;
-— Bauzinse, Projektierung, Bauleitung u. a.
+– Landerwerbskosten einschliesslich Beschaffung von Realersatz, Minderwerts- und Inkonvenienzentschädigungen;
+– Erwerb weiterer für Bau, Unterhalt und Betrieb erforderlicher Rechte;
+– Bauzinse, Projektierung, Bauleitung u. a.
 2 Nicht zu den Baukosten im Sinne dieser Verordnung gehören Aufwendungen, die nach Artikel 2 Absatz 3 des Strassenbaugesetzes nicht zur Strasseneinrichtung gehören.
+2
+
+50.1421
 Artikel 7
 
 Zu überwälzender Baukostenanteil
@@ -92,16 +102,8 @@ Zu überwälzender Baukostenanteil
 
 tiefer anzusetzen, je grösser das Interesse des bauenden Gemeinwesens
 am Bauwerk ist.
-2 Der Baukostenanteil beträgt im Maximum1 20 % der Baukostensumme
+2 Der Baukostenanteil beträgt im Maximum 3 20 % der Baukostensumme
 gemäss Artikel 6.
-___________
-1
-
-Im Amtsblatt steht infolge Versehen: «Minimum» statt «Maximum»
-
-2
-
-50.1421
 Artikel 8
 
 Beitragsklassen
@@ -111,7 +113,9 @@ Beitragsklassen
 abzustufen nach dem Mass des erzielten Sondervorteils nach Artikel 3 Absatz 1.
 2 Zu diesem Zwecke sind alle im Perimeterbereich liegenden Grundstücke
 beziehungsweise Grundstückteile je nach der Grösse der Vorteile, die ihnen
-erwachsen, in höchstens fünf Beitragsklassen einzuteilen, wobei die 5. Klasse die am meisten bevorzugten Grundstücke beziehungsweise Grundstückteile erfasst.
+erwachsen, in höchstens fünf Beitragsklassen einzuteilen, wobei die
+5. Klasse die am meisten bevorzugten Grundstücke beziehungsweise
+Grundstückteile erfasst.
 3 Bei dieser Einteilung in Beitragsklassen sind vor allem zu berücksichtigen:
 a) die Lage zur Strasse (anstossendes oder hinterliegendes Grundstück,
 Mass der Entfernung);
@@ -129,19 +133,24 @@ Artikel 9
 
 Bemessungsformel
 
-1 Die Quadratmeterfläche des beitragspflichtigen Grundstückes beziehungs-
+1 Die
 
-weise Grundstückteils multipliziert mit der Ordnungszahl der Beitragsklasse
-ergibt die Anzahl der Teiler-Einheiten.
+Quadratmeterfläche des beitragspflichtigen Grundstückes beziehungsweise Grundstückteils multipliziert mit der Ordnungszahl der Beitragsklasse ergibt die Anzahl der Teiler-Einheiten.
 2 Der Betrag des zu überwälzenden Baukostenanteils nach Artikel 7 dividiert
 durch die Gesamtzahl der im Perimeter liegenden Teiler-Einheiten ergibt
 den pro Teiler-Einheit zu leistenden Betrag.
-3 Der pro Teiler-Einheit zu leistende Betrag, multipliziert mit der Anzahl Teiler-Einheiten des Grundstückes beziehungsweise Grundstückteils, ergibt
-den für das betreffende Grundstück beziehungsweise Grundstückteil zu leistenden Grundeigentümerbeitrag.
+___________
+3
+
+Im Amtsblatt steht infolge Versehen: «Minimum» statt «Maximum»
 
 3
 
 50.1421
+3 Der pro Teiler-Einheit zu leistende Betrag, multipliziert mit der Anzahl Tei-
+
+ler-Einheiten des Grundstückes beziehungsweise Grundstückteils, ergibt
+den für das betreffende Grundstück beziehungsweise Grundstückteil zu leistenden Grundeigentümerbeitrag.
 C. ORGANISATIONS- UND VERFAHRENSBESTIMMUNGEN
 I.
 
@@ -174,7 +183,8 @@ Artikel 12
 
 Öffentliche Auflage
 
-Der Perimeterplan und das Perimeterverzeichnis sind während 30 Tagen öffentlich aufzulegen.
+Der Perimeterplan und das Perimeterverzeichnis sind während 30 Tagen
+öffentlich aufzulegen.
 Artikel 13
 
 Auskündung
@@ -182,17 +192,16 @@ Auskündung
 1 Auf die Auflage ist in der unmittelbar vor Beginn der Auflagefrist erschei-
 
 nenden Nummer des Amtblattes hinzuweisen.
-
 2 Die Publikation hat folgende Hinweise zu enthalten:
 
 a) Ort der Auflage;
+4
+
+50.1421
 b) örtliche Bezeichnung der Strasse und des betreffenden Gebietes;
 c) Beginn und Ende der Auflagefrist;
 d) Hinweis darauf, dass Einsprachen gegen den Perimeterplan beziehungsweise das Perimeterverzeichnis innert der Auflagefrist bei der genau zu bezeichnenden Planerstellungsbehörde nach Artikel 11 Absatz 1
 schriftlich einzureichen sind;
-4
-
-50.1421
 e) Hinweis darauf, dass bei unbenütztem Ablauf der Einsprachefrist die
 Feststellung der publizierten Plandaten rechtskräftig wird.
 Artikel 14
@@ -200,7 +209,8 @@ Artikel 14
 Persönliche Anzeige
 
 Die nach dem Plan Perimeterpflichtigen sind zudem mit eingeschriebenem
-Brief an das den Behörden letztbekannte Zustelldomizil, auf die Auflage hinzuweisen.
+Brief an das den Behörden letztbekannte Zustelldomizil, auf die Auflage
+hinzuweisen.
 b) Überprüfungsverfahren
 Artikel 15
 
@@ -208,12 +218,10 @@ Planbereinigung
 
 1 Nach Ablauf der Einsprachefrist prüft die Behörde den Auflageplan auf-
 
-grund der eingereichten Einsprachen. Gelangt sie dabei nicht zu einer
-Änderung des Planes, weist sie allfällige Einsprachen schriftlich und mit
-einer Rechtsmittelbelehrung versehen ab. Anderfalls legt sie den Plan neu
-auf.
+grund der eingereichten Einsprachen. Gelangt sie dabei nicht zu einer Änderung des Planes, weist sie allfällige Einsprachen schriftlich und mit einer
+Rechtsmittelbelehrung versehen ab. Anderfalls legt sie den Plan neu auf.
 2 Über Einsprachen entscheidet, allein oder auf Weiterzug hin, der Gemeinderat.
-3 Einspracheentscheide des Gemeinderates unterliegen der Verwaltungsbeschwerde an den Regierungsrat.2
+3 Einspracheentscheide des Gemeinderates unterliegen der Verwaltungsbeschwerde an den Regierungsrat. 4
 Artikel 16
 
 Beitragsverfügung
@@ -230,25 +238,18 @@ Zustellung und Weiterzug
 1 Die Beitragsverfügung ist dem Pflichtigen mit eingeschriebenem Brief und
 
 mit einer Rechtsmittelbelehrung versehen zuzustellen.
-
-2 Sie ist innert zehn Tagen seit der Zustellung an den Regierungsrat weiter-
-
-ziehbar, der endgültig entscheidet.3
-
-3 ...4
-
 ___________
-2
-3
 4
 
-Fassung gemäss Art. 86 Anh. II Ziff. 66 Organisationsverordnung (RB 2.3321)
-Fassung gemäss Art. 86 Anh. II Ziff. 66 Organisationsverordnung (RB 2.3321)
-Aufgehoben durch Art. 86 Anh. II Ziff. 66 Organisationsverordnung (RB 2.3321)
+Fassung gemäss LRB vom 9. November 1982, in Kraft gesetzt auf den 1. März 1983
+(AB vom 19. November 1982).
 
 5
 
 50.1421
+2 ... 5
+3 ... 6
+
 Artikel 18
 
 Vereinfachtes Verfahren
@@ -274,7 +275,6 @@ Ratenzahlung, Stundung
 1 Die zuständige Instanz kann auf begründetes Gesuch hin in Härtefällen
 
 Ratenzahlungen gestatten oder die Beiträge stunden.
-
 2 Eine Stundung ohne Leistung eines Verzugszinses ist auf Gesuch hin in
 
 jedem Fall zu gewähren, wenn der Perimeter ein Grundstück betrifft, das
@@ -289,16 +289,24 @@ Gesetzliches Pfandrecht
 Das perimetererhebende Gemeinwesen hat ein gesetzliches Pfandrecht am
 perimeterbelasteten Grundstück. Es erlischt, wenn nicht innert zwei Jahren
 nach Verfall die Betreibung auf Pfandverwertung angehoben oder eine gütliche Vereinbarung getroffen ist.
+___________
+5
+
+Aufgehoben durch LRB vom 20. Februar 2008, in Kraft gesetzt auf den
+1. September 2008 (AB vom 7. März 2008).
+6
+Aufgehoben durch LRB vom 9. November 1982, in Kraft gesetzt auf den 1. März 1983
+(AB vom 19. November 1982).
+
+6
+
+50.1421
 Artikel 23
 
 Vollstreckbarkeit
 
 Die rechtskräftige Beitragsverfügung ist einem rechtskräftigen Urteil nach
 Artikel 80 SchKG gleichgestellt.
-
-6
-
-50.1421
 D. SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
 Artikel 24
 
@@ -312,7 +320,6 @@ Inkrafttreten
 
 Diese Verordnung tritt nach Ablauf der Referendumsfrist auf den
 1. Juli 1979 in Kraft.
-Altdorf, den 21. Februar 1979
 Im Namen des Landrates des Kantons Uri
 Der Präsident: Hans Zgraggen
 Der Kanzleidirektor: Dr. Hans Muheim
