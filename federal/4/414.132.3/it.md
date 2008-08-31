@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2006-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20061023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20061023-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 22 agosto 2006)
+del 14 giugno 2004 (Stato 1° settembre 2008)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -180,7 +180,9 @@ umane e sociali.
 3 La durata massima degli studi nel ciclo bachelor è di quattro anni.
 4 Il ciclo bachelor è considerato superato con l’acquisizione di 120 crediti ECTS. Il
 
-superamento del ciclo bachelor è la condizione per passare al ciclo master.
+superamento del ciclo bachelor è la condizione per passare al ciclo master. È fatto
+salvo l’articolo 31 capoverso 1 dell’ordinanza del 14 giugno 20047 sulla verifica degli
+studi al PFL.8
 
 Sezione 3: Master
 Art. 9
@@ -189,6 +191,9 @@ Tappe della formazione
 
 1 Il master si suddivide in due tappe formative:
 
+7
+8
+
 a.
 
 il ciclo master;
@@ -196,6 +201,16 @@ il ciclo master;
 b.
 
 il progetto di master.
+
+RS 414.132.2
+Per. introdotto dal n. III dell’O della Direzione dell’PFL del 2 giu. 2008, in vigore dal
+1° set. 2008 (RU 2008 3721).
+
+3
+
+414.132.3
+
+Scuola universitaria
 
 2 Le due tappe devono essere portate a termine entro:
 
@@ -207,12 +222,7 @@ b.
 
 quattro anni, se per il ciclo master sono richiesti 90 crediti ECTS.
 
-3
-
-414.132.3
 Art. 10
-
-Scuola universitaria
 
 Ciclo master
 
@@ -231,8 +241,8 @@ Progetto di master
 1 Il superamento del progetto di master permette di acquisire 30 crediti ECTS.
 2 Per avviare il progetto di master è necessario dapprima portare a termine con
 
-successo il ciclo master. Il vicepresidente per gli affari accademici può accordare
-deroghe dopo aver consultato il direttore di sezione.
+successo il ciclo master. È fatto salvo l’articolo 31 capoverso 3 dell’ordinanza del
+14 giugno 20049 sulla verifica degli studi al PFL.10
 
 Sezione 4: Durata della formazione
 Art. 12
@@ -250,6 +260,19 @@ un’interruzione tra due cicli ad uno studente che possa addurre, non appena ne
 conoscenza o prima che termini la durata massima prevista, un motivo valido, quale
 una malattia prolungata, una maternità o un obbligo militare.
 
+9
+10
+
+4
+
+RS 414.132.2
+Nuovo testo giusta il n. III dell’O della Direzione dell’PFL del 2 giu. 2008, in vigore dal
+1° set. 2008 (RU 2008 3721).
+
+O sulla formazione al PFL
+
+414.132.3
+
 Sezione 5: Altre disposizioni
 Art. 13
 
@@ -265,13 +288,7 @@ campo di studio del PFL.
 2 Si applicano le direttive del vicepresidente per gli affari accademici (indirizzo
 
 internet: http://daawww.epfl.ch/daa/sac/textleg.htm).
-4
-
-O sulla formazione al PFL
-
 Art. 14
-
-414.132.3
 
 Modifica del diritto vigente
 
@@ -296,7 +313,7 @@ Entrata in vigore
 
 Scuola universitaria
 
-Allegato I7
+Allegato I11
 (art. 3 cpv. 5)
 
 Titoli e designazioni professionali
@@ -307,14 +324,20 @@ Sezione / Campo
 Designazione professionale
 del titolare del master
 
-Bachelor of Science BSc Ingegneria civile
-* Master of Science MSc Civil Engineering
+Bachelor of Science BSc
+Master* of Science MSc
+
+Ingegneria civile
+Civil Engineering
 
 Ingegnere civile
 (ing. civ. dipl. PF)
 
-Bachelor of Science BSc Scienze e ingegneria
-* Master of Science MSc ambientali
+Bachelor of Science BSc
+Master* of Science MSc
+
+Scienze e ingegneria
+ambientali
 Environmental Sciences
 and Engineering
 
@@ -350,16 +373,36 @@ Engineering
 Ingegnere elettronico
 (ing. el. dipl. PF)
 
-Bachelor of Science BSc Sistemi di comunicazione Ingegnere in sistemi di
-* Master of Science MSc Communication Systems comunicazione
+Bachelor of Science BSc
+Master* of Science MSc
+
+Sistemi di comunicazione Ingegnere in sistemi di
+Communication Systems comunicazione
 (ing. sist. com. dipl. PF)
+
 Bachelor of Science BSc
 Master of Science MSc
 
 Fisica
 Physics
 
+Master** of Science MSc Ingegneria nucleare
+EPF Lausanne – ETH
+Nuclear Engineering
+Zürich
 Bachelor of Science BSc
+
+Master of Science MSc
+
+11
+
+6
+
+Fisico (fis. dipl. PF) o a scelta
+del titolare ingegnere fisico
+(ing. fis. dipl. PF)
+Ingegnere nucleare
+(ing. nucl. dipl. PF)
 
 Chimica e ingegneria
 chimica
@@ -371,27 +414,9 @@ biologica
 Molecular and Biological
 Chemistry
 
-Master of Science MSc
-
-Master of Science MSc
-
-7
-
-6
-
-Fisico (fis. dipl. PF) o a scelta
-del titolare ingegnere fisico
-(ing. fis. dipl. PF)
-
-Ingegnere chimico
-Ingegneria chimica e
-(ing. chim. dipl. PF)
-biochimica
-Chemical and
-Biochemical Engineering
-
-Nuovo testo giusta il n. II dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal
-23 ott. 2006 (RU 2006 3307).
+Nuovo testo giusta il n. II dell’O della Direzione del PFL del 12 giu. 2006 (RU 2006 3307).
+Aggiornato dal n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
+1° set. 2008 (RU 2008 3729).
 
 414.132.3
 
@@ -400,6 +425,15 @@ O sulla formazione al PFL
 Bachelor e master
 
 Sezione / Campo
+
+Master of Science MSc
+
+Ingegneria chimica e
+Ingegnere chimico
+biochimica
+(ing. chim. dipl. PF)
+Chemical and
+Biochemical Engineering
 
 Bachelor of Science BSc
 
@@ -453,8 +487,11 @@ Architecture
 Architetto
 (arch. dipl. PF)
 
-Bachelor of Science BSc Scienze e
-* Master of Science MSc tecnologie della vita
+Bachelor of Science BSc
+Master* of Science MSc
+
+Scienze e
+tecnologie della vita
 Life Sciences and
 Technology
 
@@ -463,7 +500,9 @@ tecnologie della vita
 (ing. sc. e tecn. della vita
 dipl. PF)
 
-* Master of Science MSc Bioingegneria e
+Master* of Science MSc
+
+Bioingegneria e
 biotecnologia
 Bioengineering and
 Biotechnology
@@ -473,7 +512,15 @@ biotecnologia
 (ing. bioing. e biotecn.
 dipl. PF)
 
-** Master of Science MSc Gestione della tecnologia Ingegnere in gestione della
+Master* of Science MSc
+
+Ingegneria finanziaria
+Financial Engineering
+
+Ingegnere finanziario
+(ing. fin. dipl. PF)
+
+Master*** of Science MSc Gestione della tecnologia Ingegnere in gestione della
 tecnologia e imprenditoria
 e imprenditoria
 (ing. gest. tecn. imp. dipl. PF)
@@ -481,10 +528,9 @@ Management of
 Technology and
 Entrepreneurship
 *
-**
-
 per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
-studio riservato ai titolari di un MSc o di un MA in architettura
+** titolo conferito in comune con il PFZ
+*** master riservato ai titolari di un MSc
 
 7
 
@@ -498,39 +544,39 @@ Allegato II
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza dell’8 maggio 19958 sull’ammissione al Politecnico
+1. Ordinanza dell’8 maggio 199512 sull’ammissione al Politecnico
 federale di Losanna
 Sostituzione di un’espressione
 Negli articoli 9 capoversi 1, 3 e 4, 10 capoverso 2, 16 capoverso 2 e 26 capoverso 1
-l’espressione «vicepresidente della formazione» è sostituita con «...».
+l’espressione «vicepresidente della formazione» è sostituita con «…».
 
-2. Ordinanza del 26 gennaio 19989 sul dottorato conferito
+2. Ordinanza del 26 gennaio 199813 sul dottorato conferito
 dal Politecnico federale di Losanna
 Sostituzione di espressioni
-Nell’articolo 4 capoverso 1 lettera a l’espressione «diploma» è sostituita con «...».
+Nell’articolo 4 capoverso 1 lettera a l’espressione «diploma» è sostituita con «…».
 Nell’articolo 4 capoverso 1 lettera c l’espressione «diploma PFL» è sostituita con
-«...».
-Nell’articolo 6 capoverso 1 l’espressione «diploma PF» è sostituita con «...».
+«…».
+Nell’articolo 6 capoverso 1 l’espressione «diploma PF» è sostituita con «…».
 Negli articoli 1 capoverso 2, 5 capoverso 2, 6 capoversi 2, 3 e 4, 8 capoverso 2, 10
 capoversi 1 e 2, 12 capoverso 1, 13 capoverso 2, 15 capoverso 4, 16 capoverso 1, 17
 e 18 capoverso 3 l’espressione «vicepresidente dell’insegnamento» è sostituito con
-«...».
+«…».
 Nell’articolo 14 il termine «vicepresidente e direttore della formazione» è sostituito
-con «...».
+con «…».
 
-3. Ordinanza del 13 dicembre 199910 sulla postformazione
+3. Ordinanza del 13 dicembre 199914 sulla postformazione
 presso il Politecnico federale di Losanna
 Sostituzione di un’espressione
 Nell’articolo 4 capoversi 1 e 2 l’espressione «vicepresidente dell’insegnamento» è
-sostituita con «...».
-Nell’articolo 7 capoverso 1 l’espressione «diploma PF» è sostituita con «...».
+sostituita con «…».
+Nell’articolo 7 capoverso 1 l’espressione «diploma PF» è sostituita con «…».
 
-8
-9
-10
+12
+13
+14
 
 8
 
 RS 414.110.422.3. La modifica qui appresso é inserita nell’O menzionata.
 RS 414.133.2. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 414.134.2. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 2001 1499, 2002 2764, 2004 4335 all. II n. 3]
