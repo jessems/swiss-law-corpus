@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.215.1"
 title: "Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/104329/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/104331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20031"
 format: "pdf"
 ---
@@ -54,12 +54,14 @@ Akkreditierung (metas) zugelassen sind.
 2 Die Erst- und die jährliche Nacheichung sind in der Regel bei der Eichstelle für Abgasmessgeräte des
 
 Amts für Berner Wirtschaft (beco) durchzuführen.
-Art. 6
+Art. 6 [Fassung vom 25. 6. 2008]
 Mindesthöhe von Kaminen
-Für die Mindesthöhe von Kaminen sind die Empfehlungen des Bundes einzuhalten.
+Soweit die LRV die Mindesthöhe von Kaminen nicht festlegt, sind die Empfehlungen des Bundes
+(Empfehlungen über die Mindesthöhe von Kaminen über Dach vom 15. Dezember 1989, Stand 2001)
+verbindlich.
 2. Vollzug der Feuerungskontrolle
-Art. 7
 
+Art. 7
 Aufgaben der Gemeinden
 1 Die Gemeinden vollziehen die Feuerungskontrolle nach den Richtlinien des beco.
 2 Sie übermitteln deren Ergebnisse dem beco und melden ihm besondere Vorfälle.
@@ -115,10 +117,10 @@ Neue Anlagen
 1 Nach der Inbetriebnahme einer neuen Anlage ist der Inbetriebnahmerapport unverzüglich der Gemeinde
 
 zuzustellen.
+
 2 Er gilt als Abnahmekontrolle, sofern daraus ersichtlich ist, dass die lufthygienischen und energetischen
 
 Vorschriften eingehalten sind.
-
 3 Wird er nicht eingereicht oder ist die Einhaltung der Vorschriften nicht nachgewiesen, führt die
 
 Gemeinde eine Abnahmekontrolle durch.
@@ -168,12 +170,15 @@ Art. 19
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 Bern, 14. Juli 2004
+
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 13.
 Juli 2004
-
 Anhang
 14.7.2004 V
 BAG 04–28, in Kraft am 1. 7. 2004
+Änderungen
+25.6.2008 V
+zur Reinhaltung der Luft, BAG 08–80 (Art. 17), in Kraft am 1. 9. 2008
