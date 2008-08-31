@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumplanung, Umweltschutz und Bauwesen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/1310/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/1314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ vom 8. März 1960 4), Art. 50 Abs. 1 lit. b des Bundesgesetzes über den
 Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983 5) und
 Art. 61 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991 6).
 
-1) Eingefügt durch Ziff. I. / 6. des Gesetzes zur Umsetzung der Neugestaltung des
+1) Eingefügt durch Ziff. I./6. des Gesetzes zur Umsetzung der Neugestaltung des
 
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
 Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
@@ -338,7 +338,7 @@ werden dürfen, wenn von bestimmten Instrumenten der Sondernutzungsplanung Gebra
 
 1) Eingefügt
 
-durch Ziff. II. 1. des Gesetzes über die Gebäudeversicherung
+durch Ziff. II./1. des Gesetzes über die Gebäudeversicherung
 (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
 1. Januar 2008 (AGS 2007 S. 172).
 
@@ -737,21 +737,25 @@ Nutzungs-, Bau- und Schutzvorschriften
 A. Schutz von Umwelt, Natur und Heimat, Landschaft,
 Ortsbildern und Kulturdenkmälern
 § 39 1)
+§ 40 2)
 1
-Die Anwendung der Vorschriften über den Umweltschutz obliegt, soweit Umweltschutz
-Spezialgesetze keine andere Regelung vorsehen, grundsätzlich den
-Gemeinden. Der Grosse Rat legt die für einen wirksamen Vollzug nötigen
-Ausnahmen fest und erlässt die Ausführungsvorschriften.
-2
-Der Kanton führt die Aufsicht über den Vollzug der Umweltschutzgesetzgebung und berät Gemeinden und Private.
-3
-Kanton und Gemeinden können Vollzugsaufgaben an Private übertragen.
-Die Privaten sind in Pflicht zu nehmen, wenn es die Art der Aufgabe
-erfordert.
-4
-Ist die umweltgerechte Entsorgung von Abfällen durch Private oder
-durch öffentlich-rechtliche Organisationen nicht sichergestellt, so kann
-1) In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+Die Erhaltung, die Pflege und die Gestaltung von Landschaften, Gebie- Natur-, Heimat-,
+und
+ten und Objekten des Natur- und Heimatschutzes, von Ortsbildern, Aus- OrtsbildDenkmalschutz
+sichtspunkten sowie Kulturdenkmälern, im Folgenden Schutzobjekte
+genannt, sind Sache des Kantons und der Gemeinden. Sie treffen insbesondere Massnahmen, um
+1) Aufgehoben
+
+durch
+Ziff.
+III./2.
+des
+Einführungsgesetzes
+zur
+Bundesgesetzgebung über den Schutz von Umwelt und Gewässer (EG
+Umweltrecht, EG UWR) vom 4. September 2007, in Kraft seit 1. September
+2008 (AGS 2008 S. 201).
+2) In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
 
 15
 
@@ -759,19 +763,9 @@ durch öffentlich-rechtliche Organisationen nicht sichergestellt, so kann
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-der Kanton die erforderlichen Entsorgungsanlagen selbst errichten und
-betreiben oder sich an solchen beteiligen. Die Kosten trägt das für die
-Entsorgung verantwortliche Gemeinwesen, soweit nicht Dritte dafür
-aufzukommen haben.
+a)
 
-Natur-, Heimat-,
-Ortsbild- und
-Denkmalschutz
-
-§ 40 1)
-Die Erhaltung, die Pflege und die Gestaltung von Landschaften, Gebieten und Objekten des Natur- und Heimatschutzes, von Ortsbildern, Aussichtspunkten sowie Kulturdenkmälern, im Folgenden Schutzobjekte
-genannt, sind Sache des Kantons und der Gemeinden. Sie treffen insbesondere Massnahmen, um
-a) die einheimischen Pflanzen- und Tierarten zu erhalten, ihre Lebensräume zu bewahren, zu fördern und wo nötig neu zu schaffen;
+die einheimischen Pflanzen- und Tierarten zu erhalten, ihre Lebensräume zu bewahren, zu fördern und wo nötig neu zu schaffen;
 b) den natürlichen Landschaftshaushalt und den ökologischen Ausgleich
 zu ermöglichen, wobei regionale Gegebenheiten und die Interessen
 der landwirtschaftlichen Nutzung zu berücksichtigen sind;
@@ -797,19 +791,7 @@ a) Schutzzonen ausscheiden;
 b) Vorschriften oder Verfügungen über den Schutz, die Gestaltung und
 den Unterhalt von Schutzobjekten erlassen;
 c) Vereinbarungen über die Bewirtschaftung und die Erhaltung abschliessen;
-1
-
-1) In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-
-16
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
-d)
-
-die Kosten für den Schutz, die Gestaltung und den Unterhalt von
+d) die Kosten für den Schutz, die Gestaltung und den Unterhalt von
 Schutzobjekten ganz oder teilweise übernehmen.
 4
 Der Kanton sorgt für die langfristige Überwachung der Entwicklung der
@@ -819,9 +801,19 @@ Kanton und Gemeinden tragen die Kosten ihrer Schutz- und Bewirtschaftungsmassnah
 zwischen Kanton und Gemeinden fest.
 6
 Der Grosse Rat regelt die Einzelheiten durch Dekret.
+
+Materialabbau
+
+16
+
 § 41
-Der Grosse Rat erlässt Vorschriften über den Abbau von Materialien wie Materialabbau
+Der Grosse Rat erlässt Vorschriften über den Abbau von Materialien wie
 Kies, Sand, Steinen, Erden und dergleichen, soweit dies zum Schutz von
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
+
 Natur, Landschaft und Kulturland notwendig ist. Er kann namentlich die
 Verpflichtung zum gemeinsamen Abbau im gleichen Gebiet vorsehen.
 § 42
@@ -852,22 +844,23 @@ gebrachten ausgedienten Fahrzeuge zu übernehmen. Für die Deckung der
 Kosten der Entsorgung kann der Regierungsrat nach Massgabe der
 Bedürfnisse Gebühren festsetzen.
 
+B. Bauten in Landwirtschafts- und Weilerzonen
+§ 44 2)
+§ 45
+Die Gemeinden können in den Weilerzonen Bauten und Nutzungen zulas- Weilerzonen
+sen, die auch in Landwirtschaftszonen erlaubt sind, oder die im Interesse
+der Erhaltung und massvollen Entwicklung von traditionellen Kleinsiedlungen ausserhalb der Bauzone liegen.
+
 1) Heute: Departement Bau, Verkehr und Umwelt
+2) Aufgehoben durch Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
+
+(AGS 2002 S. 305).
 
 17
 
 713.100
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-B. Bauten in Landwirtschafts- und Weilerzonen
-§ 44 1)
-
-Weilerzonen
-
-§ 45
-Die Gemeinden können in den Weilerzonen Bauten und Nutzungen zulassen, die auch in Landwirtschaftszonen erlaubt sind, oder die im Interesse
-der Erhaltung und massvollen Entwicklung von traditionellen Kleinsiedlungen ausserhalb der Bauzone liegen.
 
 C. Abstände, Höhe und Ausnutzung
 
@@ -894,17 +887,27 @@ reduziert oder aufgehoben werden. Ausgenommen sind Abstände gegenüber Mehrfami
 
 Waldabstand
 
-Gegenüber Wäldern gelten folgende Abstände: 2)
+Bauhöhe
+
+Gegenüber Wäldern gelten folgende Abstände: 1)
 a) für Gebäude, gebäudeähnliche Bauten, Tankstellen, oberirdische
 Tanks und dergleichen mindestens 18 m;
 b) für Kleinbauten, Kies- und andere Gruben, Steinbrüche und unterirdische Tanks mindestens 8 m.
 2
 Die Nutzungsvorschriften können grössere, gegenüber einzelnen Waldparzellen innerhalb der Bauzonen auch kleinere Waldabstände vorsehen.
+3
+Die Waldabstände werden ab Waldgrenze gemessen und sind mit allen
+Bauteilen, ausgenommen denjenigen, welche die Baulinien überschreiten
+dürfen, einzuhalten. 2)
 1
 
-1) Aufgehoben durch Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
+§ 49
+Die Gemeinden bestimmen die zulässige Höhe von Gebäuden oder die
+Geschosszahlen.
 
-(AGS 2002 S. 305).
+1) Fassung gemäss § 42 Abs. 2 des Waldgesetzes des Kantons Aargau (AWaG)
+
+vom 1. Juli 1997, in Kraft seit 1. März 1999 (AGS 1999 S. 14).
 2) Fassung gemäss § 42 Abs. 2 des Waldgesetzes des Kantons Aargau (AWaG)
 
 vom 1. Juli 1997, in Kraft seit 1. März 1999 (AGS 1999 S. 14).
@@ -915,14 +918,6 @@ Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-3
-Die Waldabstände werden ab Waldgrenze gemessen und sind mit allen
-Bauteilen, ausgenommen denjenigen, welche die Baulinien überschreiten
-dürfen, einzuhalten. 1)
-
-§ 49
-Die Gemeinden bestimmen die zulässige Höhe von Gebäuden oder die Bauhöhe
-Geschosszahlen.
 § 50
 1
 Die Gemeinden können das zulässige Verhältnis von nutzbaren Flächen Ausnutzung
@@ -952,17 +947,6 @@ Alle Bauten müssen hinsichtlich Fundation, Konstruktion und Material Allgemeine
 die für ihren Zweck notwendige Festigkeit aufweisen, genügend sicher Anforderungen
 vor Naturgefahren sein und den Vorschriften des Brandschutzes
 entsprechen. Sie sind so anzulegen und zu unterhalten, dass ihre
-
-1) Fassung gemäss § 42 Abs. 2 des Waldgesetzes des Kantons Aargau (AWaG)
-
-vom 1. Juli 1997, in Kraft seit 1. März 1999 (AGS 1999 S. 14).
-
-19
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
 Benutzenden und diejenigen von benachbarten Liegenschaften sowie von
 Strassen nicht gefährdet werden. 1)
 2
@@ -971,13 +955,39 @@ entsprechen, namentlich in Bezug auf Raum-, Wohnungs- und Fenstergrössen, Beson
 3
 Der Regierungsrat kann Bestimmungen über die Wohnhygiene und
 technische Bauvorschriften, namentlich über rationelles, umweltschonendes und Energie sparendes Bauen erlassen. Er regelt die Details über die
-Anforderungen an Bauten in Bezug auf die Sicherheit vor
-Naturgefahren. 2)
+1) Fassung
+
+gemäss Ziff. II./1. des Gesetzes über die Gebäudeversicherung
+(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 172).
+
+19
+
+713.100
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+Anforderungen an
+Naturgefahren. 1)
 
 Vorkehren für
 Behinderte
 
 Spielplätze
+
+Bauten
+
+in
+
+Bezug
+
+auf
+
+die
+
+Sicherheit
+
+vor
 
 § 53
 1
@@ -1005,21 +1015,6 @@ Abstellplätzen
 1
 Bei Erstellung und eingreifender Umgestaltung, Erweiterung oder
 Zweckänderung von Bauten sind genügend Abstellplätze für die Fahrzeuge der Benutzer und Besucher sowie die erforderlichen Verkehrsflächen für den Zubringerdienst zu schaffen. Die Abstellplätze müssen auf
-1) Fassung
-
-gemäss Ziff. II. 1. des Gesetzes über die Gebäudeversicherung
-(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
-1. Januar 2008 (AGS 2007 S. 172).
-2) Fassung gemäss Ziff. II. 1. des Gesetzes über die Gebäudeversicherung
-(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
-1. Januar 2008 (AGS 2007 S. 172).
-
-20
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
 privatem Grund in nützlicher Distanz zur Liegenschaft, der sie zu dienen
 haben, liegen und dauernd als solche benutzt werden können.
 2
@@ -1032,13 +1027,26 @@ a) wichtige öffentliche Interessen, namentlich des Ortsbildschutzes oder
 der Verkehrssicherheit, entgegenstehen, oder
 b) der Aufwand für die Erstellung der Abstellplätze unzumutbar wäre.
 4
-Im Rahmen eines Gesamtkonzeptes des Gemeinderates kann die Nutzungsordnung für bestimmte Gebiete von dieser Pflicht ganz oder teilweise befreien oder die Erstellung von Parkplätzen ganz oder teilweise
+Im Rahmen eines Gesamtkonzeptes des Gemeinderates kann die Nutzungsordnung für bestimmte Gebiete von dieser Pflicht ganz oder teil1) Fassung
+
+gemäss Ziff. II./1. des Gesetzes über die Gebäudeversicherung
+(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 172).
+
+20
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
+
+weise befreien oder die Erstellung von Parkplätzen ganz oder teilweise
 untersagen,
 a) wenn das Strassennetz den durch die Erstellung von Abstellplätzen
 verursachten zusätzlichen Verkehr nicht aufzunehmen vermag, oder
 b) zum Schutz vor den Auswirkungen des Verkehrs, insbesondere in
 Zentren grosser Gemeinden oder in stark belasteten Gebieten.
 § 56
+1
 Die Abstellplätze und die Verkehrsflächen müssen so bemessen und Anzahl,
 gestaltet sein, dass die Fahrzeuge der Benutzer und der Besucher auf- Gestaltung
 genommen und der Zubringerdienst bewältigt werden können. Dabei sind
@@ -1049,8 +1057,6 @@ benutzen, zu berücksichtigen.
 Der Regierungsrat erlässt Richtlinien über Ausmass und technische
 Gestaltung der Abstellplätze und Verkehrsflächen. Im einzelnen Fall
 werden Anzahl und Gestaltung vom Gemeinderat festgelegt.
-1
-
 § 57
 1
 Die gemäss gesetzlicher Verpflichtung geschaffenen Abstellplätze und Sicherung
@@ -1065,12 +1071,7 @@ Abstellplätzen eintritt.
 1
 Wer keine Abstellplätze erstellt, hat der Gemeinde eine Ersatzabgabe zu Ersatzabgaben
 entrichten.
-21
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
+2
 Die Abgabepflicht entfällt, wenn die Erstellung von Parkplätzen untersagt ist und öffentliche Parkierungsanlagen in nützlicher Distanz zur
 Liegenschaft fehlen.
 3
@@ -1081,7 +1082,12 @@ Die Ersatzabgaben sind zu verwenden:
 a) für die Erstellung von öffentlichen Parkierungsanlagen oder
 b) für Anlagen des öffentlichen Verkehrs oder des nicht motorisierten
 Privatverkehrs, die den abgabepflichtigen Grundeigentümern dienen.
-2
+
+21
+
+713.100
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 F. Baubewilligung
 
@@ -1091,6 +1097,12 @@ Baugesuch
 
 Vereinfachtes
 Verfahren
+
+Vorentscheid
+
+Zustimmung und
+Bewilligung
+anderer Behörden
 
 22
 
@@ -1119,33 +1131,42 @@ Vor Veröffentlichung des Baugesuches sind Profile aufzustellen.
 Der Gemeinderat kann Bauvorhaben, die weder nachbarliche noch
 öffentliche Interessen berühren, nach schriftlicher Mitteilung an direkte
 Anstösser ohne Auflage, Veröffentlichung und Profilierung bewilligen.
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
 § 62
 1
-Der Gemeinderat kann um einen Vorentscheid über wichtige Bau- und Vorentscheid
+Der Gemeinderat kann um einen Vorentscheid über wichtige Bau- und
 Nutzungsfragen ersucht werden.
 2
 Der Vorentscheid ist im gleichen Verfahren zu treffen wie der Entscheid
 über das Baugesuch.
 § 63
-Der Gemeinderat hat Gesuche vor seinem Entscheid dem zuständigen Zustimmung und
-kantonalen Departement vorzulegen und darf sie nur mit dessen Zustim- Bewilligung
-anderer Behörden
-mung bewilligen, sofern sie zum Gegenstand haben:
+Der Gemeinderat hat Gesuche vor seinem Entscheid dem zuständigen
+kantonalen Departement vorzulegen und darf sie nur mit dessen Zustimmung bewilligen, sofern sie zum Gegenstand haben:
 a) Abbau von Materialien wie Kies, Sand, Steinen, Erden und dergleichen;
-b) Bauten, welche die Verkehrsverhältnisse auf Kantons- oder Nationalstrassen wesentlich beeinflussen können oder die im Bereich projektierter Kantonsstrassen liegen;
-c) Bauten, welche die Baulinien oder den gesetzlichen Abstand von
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+b)
+
+c)
+
+d)
+e)
+f)
+
+g)
+
+713.100
+
+Bauten, welche die Verkehrsverhältnisse auf Kantons- oder Nationalstrassen wesentlich beeinflussen können oder die im Bereich projektierter Kantonsstrassen liegen;
+Bauten, welche die Baulinien oder den gesetzlichen Abstand von
 Gewässern, Wäldern, Kantonsstrassen oder Nationalstrassen nicht
 einhalten;
-d) Bauten an bestehenden oder projektierten Linien von Nebenbahnen;
-e) Bauten ausserhalb von Bauzonen;
-f) Bauten, die aus Gründen des Umwelt-, Natur-, Landschafts-, Ortsbild- oder Denkmalschutzes durch Dekret des Grossen Rates einer
+Bauten an bestehenden oder projektierten Linien von Nebenbahnen;
+Bauten ausserhalb von Bauzonen;
+Bauten, die aus Gründen des Umwelt-, Natur-, Landschafts-, Ortsbild- oder Denkmalschutzes durch Dekret des Grossen Rates einer
 kantonalen Prüfung unterstellt werden;
-g) andere Bauten, sofern dieses oder ein anderes Gesetz eine Zustimmung des Kantons vorschreibt.
+andere Bauten, sofern dieses oder ein anderes Gesetz eine Zustimmung des Kantons vorschreibt.
+
 § 64
 1
 Gesuche für Bewilligungen und Zustimmungen kantonaler oder eidge- Koordination,
@@ -1163,32 +1184,26 @@ eidgenössischen Behörden.
 Die kantonalen und kommunalen Bewilligungsbehörden sind an ihre
 Stellungnahmen gebunden, solange sich die Voraussetzungen für die
 Beurteilung nicht ändern.
-
-23
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
+5
 Ist für eine Baute die Bewilligung oder Zustimmung kantonaler oder
 eidgenössischer Behörden erforderlich, so darf der Gemeinderat das
 Baugesuch nur gutheissen, wenn diese Bewilligung oder Zustimmung
 vorliegt. Der Gemeinderat eröffnet seinen Entscheid in der Regel gleichzeitig und gemeinsam mit den Entscheiden der kantonalen und eidgenössischen Behörden.
-
-5
-
-Geltungsdauer
-
-Ergänzende
-Vorschriften
-
 § 65
-Die Geltungsdauer der Baubewilligung und des Vorentscheides beträgt 2
+1
+Die Geltungsdauer der Baubewilligung und des Vorentscheides beträgt 2 Geltungsdauer
 Jahre, gerechnet ab Rechtskraft des Entscheides.
 2
 Während eines Beschwerdeverfahrens kann die Beschwerdebehörde den
 Baubeginn ganz oder teilweise bewilligen, sofern dadurch ihre Entscheidungsfreiheit nicht beeinträchtigt wird.
-1
+23
+
+713.100
+
+Ergänzende
+Vorschriften
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 § 66
 Der Regierungsrat regelt durch Verordnung die Einzelheiten der Koordination und des Baubewilligungsverfahrens.
@@ -1217,28 +1232,41 @@ der Auflage verbunden werden, dass die Eigentümer die Baute auf eigene
 Kosten und ohne Anspruch auf Entschädigung entfernen oder versetzen,
 sofern der Neu- oder Ausbau eines öffentlichen Werkes es erfordert.
 
+H. Altrechtliche Bauten 2)
+
+Kantonale
+Besitzstandsgarantie
+
+§ 68 3)
+Rechtmässig erstellte Bauten, die den geltenden Plänen oder Vorschriften
+widersprechen, dürfen
+a) unterhalten und zeitgemäss erneuert werden. Die Nutzungsordnung
+kann für bestimmte Schutzzonen die zeitgemässe Erneuerung einschränken oder verbieten;
+b) angemessen erweitert, umgebaut oder in ihrem Zweck geändert werden, wenn dadurch ihre Rechtswidrigkeit nicht wesentlich verstärkt
+wird und keine besonderen Nutzungsvorschriften entgegenstehen;
+
 1) Heute: Departement Bau, Verkehr und Umwelt
+2) Fassung gemäss Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
+
+(AGS 2002 S. 305).
+3) Fassung gemäss Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
+
+(AGS 2002 S. 305).
 
 24
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
+c)
+
 713.100
 
-H. Altrechtliche Bauten 1)
-§ 68 2)
-Rechtmässig erstellte Bauten, die den geltenden Plänen oder Vorschriften Kantonale
-Besitzstandswidersprechen, dürfen
-garantie
-a) unterhalten und zeitgemäss erneuert werden. Die Nutzungsordnung
-kann für bestimmte Schutzzonen die zeitgemässe Erneuerung einschränken oder verbieten;
-b) angemessen erweitert, umgebaut oder in ihrem Zweck geändert werden, wenn dadurch ihre Rechtswidrigkeit nicht wesentlich verstärkt
-wird und keine besonderen Nutzungsvorschriften entgegenstehen;
-c) bei Zerstörung durch Brand oder andere Katastrophen wieder aufgebaut werden, wenn an ihrer Nutzung ein ununterbrochenes Interesse
+bei Zerstörung durch Brand oder andere Katastrophen wieder aufgebaut werden, wenn an ihrer Nutzung ein ununterbrochenes Interesse
 besteht und keine überwiegenden Anliegen der Raumplanung entgegenstehen. Der Wiederaufbau hat der zerstörten Baute hinsichtlich
 Art, Umfang und Lage zu entsprechen. Eine Änderung ist möglich,
 sofern damit der bisherige Zustand verbessert wird.
-§ 69 3)
+
+§ 69 1)
 1
 In landwirtschaftlichen Wohnbauten werden im Rahmen des Bundes- Kantonalrechtliche Ausnahmen
 rechts landwirtschaftsfremde Wohnnutzungen bewilligt.
@@ -1247,7 +1275,7 @@ für Bauten
 Unter Schutz gestellte Bauten ausserhalb der Bauzonen dürfen im Rah- ausserhalb der
 Bauzonen
 men des Bundesrechts geändert werden.
-§§ 70 und 71 4)
+§§ 70 und 71 2)
 
 Fünfter Teil
 
@@ -1257,28 +1285,7 @@ Landumlegung und Grenzbereinigung
 Die Landumlegung besteht im Zusammenlegen und Neuverteilen von Begriff und
 Zweck
 Grundstücken. Sie hat zum Ziel,
-1) Fassung gemäss Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
-
-(AGS 2002 S. 305).
-2) Fassung gemäss Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
-
-(AGS 2002 S. 305).
-3) Fassung gemäss Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
-
-(AGS 2002 S. 305).
-4) Aufgehoben durch Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
-
-(AGS 2002 S. 305).
-
-25
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-a)
-
-die Nutzungsplanung und ihren Vollzug zu ermöglichen oder zu
+a) die Nutzungsplanung und ihren Vollzug zu ermöglichen oder zu
 erleichtern;
 b) Grundstücke zu formen, die sich für die vorgesehene Nutzung eignen;
 c) das Land auszuscheiden, das für die Bedürfnisse des Umlegungsgebietes, namentlich für Erschliessungsanlagen, benötigt wird;
@@ -1291,16 +1298,26 @@ Die Grenzbereinigung bezweckt, durch Flächenabtausch Grundstücksgrenzen neu fe
 Landwirtschaftliche Landumlegungen werden nach den Bestimmungen
 der Landwirtschaftsgesetzgebung durchgeführt.
 
+1) Fassung gemäss Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
+
+(AGS 2002 S. 305).
+2) Aufgehoben durch Gesetz vom 26. März 2002, in Kraft seit 1. Dezember 2002
+
+(AGS 2002 S. 305).
+
+25
+
+713.100
+
 Einleitung des
 Verfahrens
 
 Durchführung
 des Verfahrens
 
-Veränderungsverbot
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 § 73
-1
 Das Landumlegungsverfahren wird eingeleitet:
 a) durch Beschluss der Mehrheit der beteiligten Grundeigentümer, der
 mehr als die Hälfte des in die Umlegung einzubeziehenden Landes
@@ -1310,6 +1327,8 @@ b) durch Verfügung des Gemeinderates;
 c) durch Verfügung des Baudepartementes 1).
 2
 Die Grenzbereinigung wird vom Gemeinderat auf Antrag eines Grundeigentümers oder von Amtes wegen angeordnet.
+1
+
 § 74
 1
 Die beteiligten Grundeigentümer, der Gemeinderat oder das Baudepartement 2) führen die Landumlegung entweder selbst durch oder betrauen
@@ -1323,8 +1342,25 @@ wenn nötig auch der Grenzbereinigung, im Grundbuch.
 Nach Einleitung des Verfahrens bedürfen tatsächliche Änderungen an
 den einbezogenen Grundstücken der Zustimmung des durchführenden
 Organs.
+2
+Rechtsänderungen meldet das Grundbuchamt dem Gemeinderat zuhanden des durchführenden Organs.
+
+Veränderungsverbot
 
 1
+
+Grundsätze der
+Landzuteilung
+
+1
+
+§ 76
+Die nach den Abzügen für die Bedürfnisse des Umlegungsgebietes und
+für öffentliche oder im öffentlichen Interesse liegende Werke übrig bleibende Fläche wird auf die beteiligten Grundeigentümer verteilt. Jeder
+Anteil soll dem Verhältnis des eingeworfenen Teils zum Ganzen entsprechen und unter Berücksichtigung aller mit altem und neuem Besitzstand
+verbundenen Vor- und Nachteile annähernd gleichwertig sein.
+2
+Das durchführende Organ regelt die Eigentumsverhältnisse, die Dienstbarkeiten und Grundlasten in Zusammenarbeit mit dem Grundbuchamt.
 
 1) Heute: Departement Bau, Verkehr und Umwelt
 2) Heute: Departement Bau, Verkehr und Umwelt
@@ -1334,20 +1370,6 @@ Organs.
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
-
-Rechtsänderungen meldet das Grundbuchamt dem Gemeinderat zuhanden des durchführenden Organs.
-
-2
-
-§ 76
-Die nach den Abzügen für die Bedürfnisse des Umlegungsgebietes und Grundsätze der
-für öffentliche oder im öffentlichen Interesse liegende Werke übrig blei- Landzuteilung
-bende Fläche wird auf die beteiligten Grundeigentümer verteilt. Jeder
-Anteil soll dem Verhältnis des eingeworfenen Teils zum Ganzen entsprechen und unter Berücksichtigung aller mit altem und neuem Besitzstand
-verbundenen Vor- und Nachteile annähernd gleichwertig sein.
-2
-Das durchführende Organ regelt die Eigentumsverhältnisse, die Dienstbarkeiten und Grundlasten in Zusammenarbeit mit dem Grundbuchamt.
-1
 
 § 77
 1
@@ -1381,17 +1403,21 @@ Einspracheentscheide können mit Beschwerde an die Schätzungskommission weiterg
 Die Kosten des Verfahrens werden den Beteiligten nach Massgabe der Kosten
 ihnen erwachsenden Vor- und Nachteile auferlegt. Das durchführende
 Organ kann Abschlagszahlungen festsetzen.
+2
+Für die Kostenanteile besteht zu Gunsten des Unternehmens ohne Eintrag im Grundbuch ein gesetzliches Grundpfandrecht, das allen eingetragenen Belastungen vorgeht. 1)
+3
+Kanton und Gemeinden können Beiträge leisten, soweit sie ein Interesse
+an der Durchführung des Verfahrens haben.
+
+1) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+
+(AGS 1999 S. 387).
+
 27
 
 713.100
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-Für die Kostenanteile besteht zu Gunsten des Unternehmens ohne Eintrag im Grundbuch ein gesetzliches Grundpfandrecht, das allen eingetragenen Belastungen vorgeht. 1)
-3
-Kanton und Gemeinden können Beiträge leisten, soweit sie ein Interesse
-an der Durchführung des Verfahrens haben.
-2
 
 Sechster Teil
 
@@ -1419,13 +1445,16 @@ f) Anlagen für die Einpassung in die Landschaft und für die städtebauliche Ge
 § 81
 Eigentum des Kantons besteht an den Kantonsstrassen, Eigentum der
 Gemeinden an den Gemeindestrassen. Besondere Rechtsverhältnisse sind
-vorbehalten. 2)
+vorbehalten. 1)
+2
+Das Eigentum an einer Strasse erstreckt sich in der Regel auf deren
+sämtliche Bestandteile, nicht aber auf Bauten, die einer bewilligten Nutzung an der Strasse dienen.
+3
+Der Regierungsrat regelt das Eigentum an Brücken, die dem Kantonswie dem Gemeindestrassennetz dienen, und an Überführungen von
+Kantons- und Gemeindestrassen im Einzelfall nach Massgabe der Interessenlage.
 1
 
-1) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
-
-(AGS 1999 S. 387).
-2) Fassung gemäss Ziff. I. / 6. des Gesetzes zur Umsetzung der Neugestaltung des
+1) Fassung gemäss Ziff. I./6. des Gesetzes zur Umsetzung der Neugestaltung des
 
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
 Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
@@ -1436,13 +1465,6 @@ Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
-
-Das Eigentum an einer Strasse erstreckt sich in der Regel auf deren
-sämtliche Bestandteile, nicht aber auf Bauten, die einer bewilligten Nutzung an der Strasse dienen.
-3
-Der Regierungsrat regelt das Eigentum an Brücken, die dem Kantonswie dem Gemeindestrassennetz dienen, und an Überführungen von
-Kantons- und Gemeindestrassen im Einzelfall nach Massgabe der Interessenlage.
-2
 
 § 82
 Für die Nationalstrassen gelten die besonderen Vorschriften von Bund Nationalstrassen
@@ -1469,20 +1491,22 @@ dem Anschluss an Kantonsstrassen.
 2
 Fuss- und Radwege gelten als Gemeindestrassen, wenn sie nicht
 Bestandteile von Kantonsstrassen oder von dem Gemeingebrauch zugänglichen Privatstrassen sind.
+§ 85 1)
+Der Grosse Rat legt das kantonale Radrouten- und Wanderwegnetz fest. Radrouten und
+Das Radroutennetz von kantonaler Bedeutung wird im kantonalen Wanderwege
+Richtplan festgelegt.
+
+1) Fassung
+
+gemäss Gesetz über die National- und Kantonsstrassen und ihre
+Finanzierung (Strassengesetz, StrG) vom 5. September 2000, in Kraft seit
+1. Januar 2001 (AGS 2000 S. 311).
 
 29
 
 713.100
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-Radrouten und
-Wanderwege
-
-§ 85 1)
-Der Grosse Rat legt das kantonale Radrouten- und Wanderwegnetz fest.
-Das Radroutennetz von kantonaler Bedeutung wird im kantonalen
-Richtplan festgelegt.
 
 B. Zuständigkeiten und Finanzierung
 § 86
@@ -1491,8 +1515,11 @@ für den Bau
 
 Finanzierung
 
-Die Zuständigkeit für den Bau liegt 2)
-a) 3) beim Kanton für Kantonsstrassen, kantonale Radrouten und Wanderwege;
+Beiträge
+von Grundeigentümern
+
+Die Zuständigkeit für den Bau liegt 1)
+a) 2) beim Kanton für Kantonsstrassen, kantonale Radrouten und Wanderwege;
 b) bei den Gemeinden für Gemeindestrassen, für Radwege, soweit diese
 nicht Bestandteil des kantonalen Radroutennetzes sind, und für
 Fusswege.
@@ -1517,18 +1544,21 @@ Massgabe des öffentlichen Interesses Beiträge an Bau, Erneuerung und
 Änderung von dem Gemeingebrauch zugänglichen Privatstrassen.
 1
 
+§ 88 3)
+Die Grundeigentümer leisten Beiträge nach Massgabe der Vorschriften
+über die Erschliessungsanlagen.
+
 1) Fassung
 
 gemäss Gesetz über die National- und Kantonsstrassen und ihre
 Finanzierung (Strassengesetz, StrG) vom 5. September 2000, in Kraft seit
 1. Januar 2001 (AGS 2000 S. 311).
-2) Fassung gemäss Gesetz über die National- und Kantonsstrassen und ihre
-Finanzierung (Strassengesetz, StrG) vom 5. September 2000, in Kraft seit
-1. Januar 2001 (AGS 2000 S. 311).
-3) Fassung gemäss Ziff. I. / 6. des Gesetzes zur Umsetzung der Neugestaltung des
+2) Fassung gemäss Ziff. I./6. des Gesetzes zur Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
 Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
 1. Januar 2008 (AGS 2007 S. 335).
+3) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+(AGS 1999 S. 387).
 
 30
 
@@ -1536,10 +1566,6 @@ Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-§ 88 1)
-Die Grundeigentümer leisten Beiträge nach Massgabe der Vorschriften Beiträge
-von Grundüber die Erschliessungsanlagen.
-eigentümern
 § 89
 1
 Dient eine Gemeindestrasse in erheblichem Masse auch dem Verkehrs- Beiträge anderer
@@ -1570,11 +1596,12 @@ C. Projektierung und Ausführung
 1
 Strassen, Wege und Plätze sind ihrer Zweckbestimmung entsprechend Beschaffenheit
 und möglichst flächensparend zu erstellen, zu ändern und zu erneuern.
-Dabei sind insbesondere die Auswirkungen auf Anwohner, Natur, Land-
-
-1) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
-
-(AGS 1999 S. 387).
+Dabei sind insbesondere die Auswirkungen auf Anwohner, Natur, Landschaft und Ortsbild sowie wirtschaftliche Gesichtspunkte zu berücksichtigen.
+2
+Auf Strassen, die vorwiegend der Erschliessung dienen, sollen Motorfahrzeug-, Radfahrer- und Fussgängerverkehr grundsätzlich gemischt
+werden. Der Sicherheit der Fussgänger und Radfahrer ist Vorrang einzuräumen.
+3
+Auf Strassen, die den Verkehr sammeln und überregionale Verbindungen herstellen, sollen der Fussgängerverkehr in der Regel und die
 
 31
 
@@ -1582,12 +1609,6 @@ Dabei sind insbesondere die Auswirkungen auf Anwohner, Natur, Land-
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-schaft und Ortsbild sowie wirtschaftliche Gesichtspunkte zu berücksichtigen.
-2
-Auf Strassen, die vorwiegend der Erschliessung dienen, sollen Motorfahrzeug-, Radfahrer- und Fussgängerverkehr grundsätzlich gemischt
-werden. Der Sicherheit der Fussgänger und Radfahrer ist Vorrang einzuräumen.
-3
-Auf Strassen, die den Verkehr sammeln und überregionale Verbindungen herstellen, sollen der Fussgängerverkehr in der Regel und die
 übrigen Verkehrsarten nach Möglichkeit getrennt werden. Die Abwicklung des öffentlichen Verkehrs ist zu fördern.
 4
 Der Regierungsrat kann durch Verordnung die Beschaffenheit von
@@ -1627,6 +1648,15 @@ Bauprojekte
 Die Bauprojekte bestimmen Linienführung, Querschnitt und Beschaffenheit der Strassen sowie ihrer Bestandteile. Sie können im Interesse der
 Verkehrssicherheit auch Sichtzonen und seitliche Zutrittsbeschränkungen
 festlegen.
+2
+Die Bauprojekte werden in den Gemeinden während 30 Tagen öffentlich
+aufgelegt. Die Auflage ist den Eigentümern von Grundstücken, die an die
+Strasse angrenzen, schriftlich anzuzeigen. Die durch den Strassenbau
+verursachten Veränderungen sind im Gelände kenntlich zu machen.
+3
+Einsprachen gegen die Bauprojekte sind innerhalb der Auflagefrist
+einzureichen. Sie sind nur zulässig, wenn sie nicht bereits gegen einen
+Nutzungsplan hätten erhoben werden können.
 
 1) Heute: Departement Bau, Verkehr und Umwelt
 2) Heute: Departement Bau, Verkehr und Umwelt
@@ -1637,15 +1667,6 @@ Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-2
-Die Bauprojekte werden in den Gemeinden während 30 Tagen öffentlich
-aufgelegt. Die Auflage ist den Eigentümern von Grundstücken, die an die
-Strasse angrenzen, schriftlich anzuzeigen. Die durch den Strassenbau
-verursachten Veränderungen sind im Gelände kenntlich zu machen.
-3
-Einsprachen gegen die Bauprojekte sind innerhalb der Auflagefrist
-einzureichen. Sie sind nur zulässig, wenn sie nicht bereits gegen einen
-Nutzungsplan hätten erhoben werden können.
 4
 Der Regierungsrat entscheidet über die Einsprachen und die bereinigten
 Bauprojekte für Kantonsstrassen, der Gemeinderat über diejenigen für
@@ -1674,33 +1695,31 @@ verantworten ist.
 2
 Wo die öffentlichen Interessen die Offenhaltung einer Strasse nicht
 erfordern, kann auf den Winterdienst verzichtet werden.
-
-33
-
-713.100
-
-Unterhaltspflicht
-
-Ergänzende
-Vorschriften
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
 § 99
-Der Unterhalt der öffentlichen Strassen obliegt dem Strasseneigentümer.
+1
+Der Unterhalt der öffentlichen Strassen obliegt dem Strasseneigentümer. Unterhaltspflicht
 2
 Die Gemeinden besorgen die Beleuchtung, die Reinigung, die Pflege der
 Bepflanzung und in Zusammenarbeit mit dem Kanton den Winterdienst
 an den Innerortsstrecken der Kantonsstrassen. Sie leisten an die übrigen
 Unterhaltskosten dieser Strecken Beiträge nach Massgabe der Strassenbaugesetzgebung.
-3
+
+33
+
+713.100
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
 Der Unterhalt von Wanderwegen, die nicht Bestandteil von Gemeindestrassen oder von dem Gemeingebrauch zugänglichen Privatstrassen sind,
 ist Sache des Kantons.
 4
 Die Gemeinden gewähren nach Massgabe des öffentlichen Interesses
 Beiträge an den Unterhalt von dem Gemeingebrauch zugänglichen
 Privatstrassen.
-1
+3
+
+Ergänzende
+Vorschriften
 
 § 100
 Der Regierungsrat regelt durch Verordnung die Einzelheiten.
@@ -1724,9 +1743,14 @@ Die Organe der Strassenverwaltung haben darüber zu wachen, dass sich
 alle öffentlichen Strassen in einem Zustand befinden, der den bestimmungsgemässen Gebrauch erlaubt.
 § 102
 Die öffentlichen Strassen dürfen im Rahmen ihrer Zweckbestimmung,
-ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschrif1
+ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschriften durch jedermann unentgeltlich und ohne besondere Erlaubnis benutzt
+werden.
+2
+Der Gemeingebrauch kann allgemein verbindlichen Einschränkungen
+unterstellt werden, namentlich zur Wahrung der Sicherheit, zur Gewährleistung der Ausübung der Grundrechte sowie zum Vollzug der Umweltschutzvorschriften.
+1
 
-1) Fassung gemäss Ziff. I. / 6. des Gesetzes zur Umsetzung der Neugestaltung des
+1) Fassung gemäss Ziff. I./6. des Gesetzes zur Umsetzung der Neugestaltung des
 
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
 Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
@@ -1738,11 +1762,6 @@ Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-ten durch jedermann unentgeltlich und ohne besondere Erlaubnis benutzt
-werden.
-2
-Der Gemeingebrauch kann allgemein verbindlichen Einschränkungen
-unterstellt werden, namentlich zur Wahrung der Sicherheit, zur Gewährleistung der Ausübung der Grundrechte sowie zum Vollzug der Umweltschutzvorschriften.
 § 103
 1
 Jede über den Gemeingebrauch hinausgehende Benutzung einer öffent- Bewilligungspflichtige
@@ -1776,12 +1795,20 @@ Die Verleihung erfolgt für eine bestimmte Zeit und kann vor deren
 Ablauf nur aus den in der Urkunde genannten Gründen ohne Entschädigung entzogen werden.
 3
 Für die Verleihung ist zuständig:
+a) … 2)
+b) das Baudepartement 3), sofern Kantonsstrassen allein oder zusammen
+mit Gemeindestrassen von der Nutzung betroffen sind;
 
-1) Fassung gemäss Ziff. I. / 6. des Gesetzes zur Umsetzung der Neugestaltung des
+1) Fassung gemäss Ziff. I./6. des Gesetzes zur Umsetzung der Neugestaltung des
 
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
 Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
 1. Januar 2008 (AGS 2007 S. 335).
+2) Aufgehoben durch Ziff. I./6. des Gesetzes zur Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 335).
+3) Heute: Departement Bau, Verkehr und Umwelt
 
 35
 
@@ -1789,28 +1816,10 @@ Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-a)
-b)
 c)
 d)
 
-Bauten
-
-Beschmutzung,
-Beschädigung
-
-Verkehrsunterbrechungen
-
-… 1)
-das Baudepartement 2), sofern Kantonsstrassen allein oder zusammen
-mit Gemeindestrassen von der Nutzung betroffen sind;
-der Gemeinderat, sofern ausschliesslich Gemeindestrassen von der
-Nutzung betroffen sind;
-die Eigentümer mit Zustimmung des Gemeinderates, sofern dem
-Gemeingebrauch zugängliche Privatstrassen von der Nutzung betroffen sind.
-
 § 106
-1
 Die für die Ausübung einer bewilligungspflichtigen Nutzung erforderlichen Bauten stehen im Eigentum des Berechtigten. Er muss sie nach den
 bestehenden Vorschriften gestalten, unterhalten und bei Änderungen der
 Strasse den neuen Verhältnissen anpassen.
@@ -1820,14 +1829,29 @@ auch für jeden verursachten Schaden.
 3
 Zur Vermeidung von Unfällen sind auf Kosten des Berechtigten die
 nötigen Vorkehren, wie Signalisationen und Beleuchtungen, zu treffen.
+
+Bauten
+
+1
+
+Beschmutzung,
+Beschädigung
+
+1
+
+Verkehrsunterbrechungen
+
+der Gemeinderat, sofern ausschliesslich Gemeindestrassen von der
+Nutzung betroffen sind;
+die Eigentümer mit Zustimmung des Gemeinderates, sofern dem
+Gemeingebrauch zugängliche Privatstrassen von der Nutzung betroffen sind.
+
 § 107
 Wer eine öffentliche Strasse übermässig beschmutzt und sie nicht sofort
 reinigt, hat die Kosten der Reinigung zu tragen.
 2
 Wird eine Strasse beschädigt, so hat der Verursacher die Kosten der
 Instandstellung zu ersetzen.
-1
-
 § 108
 1
 Bei Verkehrsunterbrechungen auf öffentlichen Strassen kann der Verkehr auf andere Strassen umgeleitet werden.
@@ -1835,28 +1859,24 @@ Bei Verkehrsunterbrechungen auf öffentlichen Strassen kann der Verkehr auf ande
 Der Eigentümer einer unterbrochenen Strasse hat die Eigentümer der
 durch die Umleitung beanspruchten Strassen für den entstandenen Schaden zu entschädigen. Im Streitfall entscheidet die Schätzungskommission.
 
-1) Aufgehoben durch Ziff. I. / 6. des Gesetzes zur Umsetzung der Neugestaltung
+F. Öffentliche Strassen und benachbartes
+Grundeigentum
 
-des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
-im Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft
-seit 1. Januar 2008 (AGS 2007 S. 335).
-2) Heute: Departement Bau, Verkehr und Umwelt
+Grundsatz
 
 36
+
+§ 109
+1
+Bei Bau, Unterhalt und Benutzung öffentlicher Strassen ist auf die Interessen der Anstösser Rücksicht zu nehmen.
+2
+Die Anstösser dürfen die öffentlichen Strassen und den Verkehr auf
+ihnen weder durch Bauten, Einfriedigungen, Bäume, Sträucher und sonstige Objekte noch durch Zuleiten von Wasser oder andere Vorkehren
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-F. Öffentliche Strassen und benachbartes
-Grundeigentum
-§ 109
-1
-Bei Bau, Unterhalt und Benutzung öffentlicher Strassen ist auf die Inte- Grundsatz
-ressen der Anstösser Rücksicht zu nehmen.
-2
-Die Anstösser dürfen die öffentlichen Strassen und den Verkehr auf
-ihnen weder durch Bauten, Einfriedigungen, Bäume, Sträucher und sonstige Objekte noch durch Zuleiten von Wasser oder andere Vorkehren
 beeinträchtigen. Der Regierungsrat kann in einer Verordnung die unzulässigen Tätigkeiten, Einrichtungen und Zustände näher umschreiben.
 § 110
 1
@@ -1886,6 +1906,13 @@ Abstände
 Die vom Strassenmark gemessenen Abstände betragen:
 a) für Bauten gegenüber Kantonsstrassen 6 m, gegenüber Gemeindestrassen 4 m;
 b) für Wälder gegenüber Kantons- und Gemeindestrassen 4 m;
+c) für Einfriedigungen bis zu 80 cm Höhe gegenüber Kantonsstrassen
+1 m, gegenüber Gemeindestrassen 60 cm;
+d) für Einfriedigungen und Lärmschutzeinrichtungen von mehr als
+80 cm bis zu 1.80 m Höhe und für einzelne Bäume gegenüber Kantonsstrassen 2 m, gegenüber Gemeindestrassen 60 cm.
+2
+Durch Nutzungspläne sowie Sichtzonen können die Abstände erhöht
+oder, namentlich zum Schutz von Ortsbildern, herabgesetzt oder aufgehoben werden.
 
 1) Heute: Departement Bau, Verkehr und Umwelt
 
@@ -1895,29 +1922,18 @@ b) für Wälder gegenüber Kantons- und Gemeindestrassen 4 m;
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-c)
-
-für Einfriedigungen bis zu 80 cm Höhe gegenüber Kantonsstrassen
-1 m, gegenüber Gemeindestrassen 60 cm;
-d) für Einfriedigungen und Lärmschutzeinrichtungen von mehr als
-80 cm bis zu 1.80 m Höhe und für einzelne Bäume gegenüber Kantonsstrassen 2 m, gegenüber Gemeindestrassen 60 cm.
-2
-Durch Nutzungspläne sowie Sichtzonen können die Abstände erhöht
-oder, namentlich zum Schutz von Ortsbildern, herabgesetzt oder aufgehoben werden.
-3
 Die Strasseneigentümer haben auf Verlangen der Grundeigentümer den
 Unterhalt von Landstreifen zwischen Einfriedigungen und Strassengrenzen zu übernehmen.
 4
 Die für Wälder sowie einzelne Bäume vorgeschriebenen Abstände
 ermässigen sich um 1 m und der Abstand für Einfriedigungen wird aufgehoben, wo neben der Fahrbahn Geh- und Radwege liegen.
+3
 
 Bestehende
 Bauten
 
 Zugänge,
 Zufahrten
-
-38
 
 § 112
 1
@@ -1941,21 +1957,27 @@ Eigentümer Anspruch auf Entschädigung, sofern ihm nicht die dauernde
 Benutzung eines anderen Weges unentgeltlich ermöglicht wird.
 1
 
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
 Siebenter Teil
 
 Gewässer
 A. Einleitung
+
+Begriff
+
+38
+
 § 114
 1
-Jedes dauernd oder periodisch Wasser führende Gerinne gilt, wenn es Begriff
+Jedes dauernd oder periodisch Wasser führende Gerinne gilt, wenn es
 das Grundstück seines Ursprungs verlassen hat, als öffentliches Gewässer,
 sofern an ihm nicht privates Eigentum nachgewiesen ist. Streitigkeiten
 darüber, ob ein Gewässer öffentlicher oder privater Natur sei, entscheiden
 die Zivilgerichte.
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
+
 2
 Öffentliche Gewässer sind:
 a) Seen, Flüsse, Bäche und Kanäle;
@@ -1965,6 +1987,7 @@ d) Bachquellen.
 3
 Das Eigentum an anderen Quellen und weitere bestehende Privatrechte
 bleiben vorbehalten.
+
 § 115
 1
 An einem öffentlichen Gewässer können weder Eigentum noch andere Ausschluss des
@@ -1988,15 +2011,27 @@ Gewässer dienen und im Eigentum der Berechtigten stehen.
 Das für den Unterhalt, die Uferbepflanzung und die Anlage von Uferwegen erforderliche Land ist nach Möglichkeit der Gewässerparzelle
 zuzueignen.
 
+B. Beschaffenheit
+§ 117
+1
+Grundsatz
+Das Gewässerbett und seine Ufer müssen so beschaffen sein, dass
+a) das Wasser sowohl sich selbst reinigen und in für die Anreicherung
+von Grundwasser genügendem Masse versickern als auch möglichst
+unbehindert abfliessen kann, und
+b) das Landschaftsbild bereichert und die Entwicklung der einheimischen Tier- und Pflanzenwelt gefördert wird.
+2
+Ufergehölze sind zu erhalten und nach Möglichkeit zu vermehren. Ihre
+Beseitigung darf der Gemeinderat mit Zustimmung des Baudeparte-
+
 39
 
 713.100
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-B. Beschaffenheit
-
-Grundsatz
+mentes 1) nur bewilligen, wenn übergeordnete Interessen es erfordern.
+Vorbehalten bleiben die Vorschriften über den Wald.
 
 Wasserhaushalt
 im
@@ -2005,17 +2040,6 @@ Siedlungsgebiet
 Eindolungen von
 Gewässern
 
-§ 117
-1
-Das Gewässerbett und seine Ufer müssen so beschaffen sein, dass
-a) das Wasser sowohl sich selbst reinigen und in für die Anreicherung
-von Grundwasser genügendem Masse versickern als auch möglichst
-unbehindert abfliessen kann, und
-b) das Landschaftsbild bereichert und die Entwicklung der einheimischen Tier- und Pflanzenwelt gefördert wird.
-2
-Ufergehölze sind zu erhalten und nach Möglichkeit zu vermehren. Ihre
-Beseitigung darf der Gemeinderat mit Zustimmung des Baudepartementes 1) nur bewilligen, wenn übergeordnete Interessen es erfordern.
-Vorbehalten bleiben die Vorschriften über den Wald.
 § 118
 Die Gemeinden sorgen dafür, dass das im Siedlungsgebiet anfallende
 Regenwasser soweit möglich versickert oder zurückgehalten wird.
@@ -2037,8 +2061,25 @@ Die Bewilligung ist nach Möglichkeit davon abhängig zu machen, dass im
 gleichen Gebiet ein entsprechendes Gewässer offen gelegt wird.
 Vorbehalten bleiben die Bewilligungen für Wasserbau und Gewässernutzung.
 
+C. Bau und Unterhalt
+
+Bau
+
+§ 120
+1
+Zum Wasserbau gehören die Erstellung neuer und die Änderung bestehender Wasserläufe sowie die Neugestaltung von Ufern.
+2
+Die Eigentümer treffen die notwendigen baulichen Massnahmen an
+Gewässern. Das Baudepartement 3) kann wasserbauliche Aufgaben des
+Kantons auf Gemeinden, Bodenverbesserungsgenossenschaften oder
+Private übertragen.
+3
+Für die Planung, Projektierung und Ausführung von baulichen Massnahmen an Gewässern gelten die Bestimmungen für den Strassenbau
+sinngemäss.
+
 1) Heute: Departement Bau, Verkehr und Umwelt
 2) Heute: Departement Bau, Verkehr und Umwelt
+3) Heute: Departement Bau, Verkehr und Umwelt
 
 40
 
@@ -2046,22 +2087,10 @@ Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-C. Bau und Unterhalt
-§ 120
-1
-Zum Wasserbau gehören die Erstellung neuer und die Änderung beste- Bau
-hender Wasserläufe sowie die Neugestaltung von Ufern.
-2
-Die Eigentümer treffen die notwendigen baulichen Massnahmen an
-Gewässern. Das Baudepartement 1) kann wasserbauliche Aufgaben des
-Kantons auf Gemeinden, Bodenverbesserungsgenossenschaften oder
-Private übertragen.
-3
-Für die Planung, Projektierung und Ausführung von baulichen Massnahmen an Gewässern gelten die Bestimmungen für den Strassenbau
-sinngemäss.
 4
 Bauliche Veränderungen an Gewässern von Gemeinden und Privaten
-bedürfen der Zustimmung des Baudepartementes 2).
+bedürfen der Zustimmung des Baudepartementes 1).
+
 § 121
 Unterhalt
 Zum Gewässerunterhalt gehören:
@@ -2090,6 +2119,17 @@ Interessen Beiträge von 20 bis 60 Prozent zu leisten. Können sich Kanton
 und Gemeinden über die Beiträge nicht einigen, so entscheidet der Grosse
 Rat.
 
+D. Verwaltung und Benutzung
+§ 123
+1
+Die Organe der Gewässerverwaltung haben darüber zu wachen, dass sich Verwaltung
+alle öffentlichen Gewässer in einem Zustand befinden, der den bestimmungsgemässen Gebrauch erlaubt.
+2
+Unter Aufsicht des Regierungsrates werden ausgeübt:
+a) die Verwaltung der öffentlichen Gewässer des Kantons durch das
+Baudepartement 2);
+b) die Verwaltung der öffentlichen Gewässer der Gemeinden durch den
+Gemeinderat;
 1) Heute: Departement Bau, Verkehr und Umwelt
 2) Heute: Departement Bau, Verkehr und Umwelt
 
@@ -2099,28 +2139,16 @@ Rat.
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-D. Verwaltung und Benutzung
-
-Verwaltung
-
-Benutzung
-
-§ 123
-1
-Die Organe der Gewässerverwaltung haben darüber zu wachen, dass sich
-alle öffentlichen Gewässer in einem Zustand befinden, der den bestimmungsgemässen Gebrauch erlaubt.
-2
-Unter Aufsicht des Regierungsrates werden ausgeübt:
-a) die Verwaltung der öffentlichen Gewässer des Kantons durch das
-Baudepartement 1);
-b) die Verwaltung der öffentlichen Gewässer der Gemeinden durch den
-Gemeinderat;
 c) die Verwaltung der privaten Gewässer durch deren Eigentümer.
-3
 Bei Wassergefahr haben die Gemeinden auch an öffentlichen Gewässern
 des Kantons bis zum Eingreifen der sonst zuständigen Organe die
 sichernden Massnahmen zu treffen. Der Kanton ersetzt ihnen die dadurch
 entstehenden Auslagen.
+
+3
+
+Benutzung
+
 § 124
 Die Benutzung der öffentlichen Gewässer wird durch besondere Gesetzgebung geregelt.
 
@@ -2131,6 +2159,8 @@ Grundsatz
 
 Duldungspflichten der
 Anstösser
+
+42
 
 § 125
 1
@@ -2145,18 +2175,7 @@ umschreiben.
 § 126
 1
 Die Anstösser müssen folgende Eingriffe dulden:
-
-1) Heute: Departement Bau, Verkehr und Umwelt
-
-42
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
-a)
-
-den Durchfluss bestehender öffentlicher Gewässer und die mit ihrer
+a) den Durchfluss bestehender öffentlicher Gewässer und die mit ihrer
 Benutzung notwendig verbundenen, vom Bundesrecht zugelassenen
 Einwirkungen;
 b) Massnahmen des Wasserbaues und des Gewässerunterhaltes, wenn
@@ -2171,7 +2190,13 @@ wo der Gewässereigentümer dieses Pflanzungsrecht ausübt, haben
 die Anstösser ebenfalls das Recht, Bäume und Sträucher an die
 Grenze zu setzen;
 f) das Anbringen von Pegeln, Signalen, Pfählen und dergleichen.
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
+
 2
+
 Die Pflicht zum Ersatz des durch diese Eingriffe verursachten Schadens
 richtet sich nach den Vorschriften über die Enteignung.
 § 127
@@ -2198,12 +2223,6 @@ Die öffentlichen Gebäude des Kantons
 1
 Neue Räume für die Unterbringung von kantonalen Behörden, Amts- Bau- und
 stellen und unselbstständigen Anstalten werden in der Regel vom Kanton Raumstellungspflicht
-43
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
 gebaut. Die Bezirkshauptorte haben dem Kanton das dafür geeignete Land
 unentgeltlich zu überlassen.
 2
@@ -2215,6 +2234,12 @@ Entschädigung zu entrichten.
 3
 Der Kanton kann die ihm bisher von den Gemeinden zur Verfügung
 gestellten Räume gegen Entschädigung des reinen Gebäudewertes übernehmen.
+
+43
+
+713.100
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 Neunter Teil
 
@@ -2228,8 +2253,6 @@ Zwecke
 
 Erteilung des
 Enteignungsrechts
-
-44
 
 § 130
 Die Vorschriften dieses Abschnittes gelten für alle Enteignungen im
@@ -2249,28 +2272,38 @@ Rechtsfolge aufmerksam zu machen.
 2
 In allen anderen Fällen wird die Enteignung durch den Regierungsrat
 angeordnet.
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
 § 133
-1
-Gegenstand der Enteignung sind das Eigentum und dingliche Rechte an Gegenstand
+Gegenstand der Enteignung sind das Eigentum und dingliche Rechte an
 Grundstücken, daraus hervorgehende Nachbar- sowie die Miet- und
 Pachtrechte der von der Enteignung betroffenen Grundstücke.
 2
 Die Rechte können dauernd oder vorübergehend entzogen oder
 beschränkt werden.
-§ 134
+
+Gegenstand
+
 1
+
 Ausdehnung
+
+1
+
+44
+
+§ 134
 Auf Begehren des Enteigneten ist die Enteignung auszudehnen:
 a) auf das ganze Recht, wenn die angestrebte flächenmässige oder
 inhaltliche Teilenteignung die bestimmungsgemässe Verwendung des
 verbleibenden Teiles verunmöglicht oder unverhältnismässig
 erschwert;
-b) auf unbeschränkte Dauer, wenn das Recht durch die angestrebte
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
+
+b)
+
+auf unbeschränkte Dauer, wenn das Recht durch die angestrebte
 vorübergehende Enteignung seinen Hauptwert verliert.
 2
 Der Ausdehnungsanspruch steht in jedem Fall sowohl dem Enteigneten
@@ -2296,24 +2329,15 @@ Der Enteigner kann innert 60 Tagen seit der rechtskräftigen Festsetzung Verzich
 der Entschädigung dem Enteigneten schriftlich den Verzicht auf die Enteignung erklären, sofern er nicht von einer vorzeitigen Besitzeinweisung
 Gebrauch gemacht hat. Über Gesuche um Fristerstreckung von höchstens
 nochmals 60 Tagen entscheidet die Schätzungskommission endgültig.
-1
-
-45
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
+2
 Der Enteignete kann innert 6 Monaten seit der Verzichterklärung Ersatz
 des ihm durch das Enteignungsverfahren entstandenen Schadens geltend
 machen. Ferner kann er das im Grundbuch angemerkte Veränderungsverbot löschen lassen.
-2
-
-Rückübertragung
+1
 
 § 137
 1
-Der Enteignete kann die Rückübertragung seines Rechts verlangen,
+Der Enteignete kann die Rückübertragung seines Rechts verlangen, Rückübertragung
 wenn feststeht, dass es nicht zweckentsprechend verwendet wird. Er hat
 die erhaltene Entschädigung dem Enteigner zurückzuerstatten.
 2
@@ -2321,6 +2345,11 @@ Der Enteignete kann die Rückübertragung seines Rechts innert 25 Jahren
 seit dessen Erwerb durch den Enteigner verlangen. Die Rückübertragung
 ist bei der Schätzungskommission innerhalb eines Jahres seit dem Zeitpunkt geltend zu machen, in dem der Enteignete erkennen konnte, dass
 ein Anspruch auf Rückübertragung besteht.
+45
+
+713.100
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 II. Materielle Enteignung
 
@@ -2333,7 +2362,7 @@ Umwandlung
 in formelle
 Enteignung
 
-46
+Rückerstattung
 
 § 138
 Eine materielle Enteignung ist ein staatlicher Eingriff in vermögenswerte
@@ -2360,27 +2389,34 @@ Das Verfahren richtet sich nach den Vorschriften über die Ausdehnung
 der formellen Enteignung.
 1
 
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
 § 141
 1
-Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich Rückerstattung
+Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich
 gemildert, so hat sein Träger die Entschädigung samt Zins zurückzuerstatten.
 2
 Die Rückerstattung ist bei der Schätzungskommission innert eines Jahres
 seit der Aufhebung oder Milderung des Eingriffs geltend zu machen.
 
 B. Entschädigung
+
+Arten
+
+46
+
 § 142
 1
-Arten
 Die Entschädigung ist in der Regel in Geld zu entrichten.
 2
 Es kann ganz oder teilweise Sachleistung zugesprochen werden,
 a) wenn Enteigner und Enteigneter sich darauf geeinigt haben;
-b) auf Begehren des Enteigners oder des Enteigneten, wenn annähernd
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
+
+b)
+
+auf Begehren des Enteigners oder des Enteigneten, wenn annähernd
 gleichwertiger und gleichartiger Ersatz möglich und für beide Parteien nach den Umständen zumutbar ist.
 3
 Mehr- oder Minderwert der Sachleistung gibt Anspruch auf Geldausgleich.
@@ -2406,52 +2442,42 @@ Die für andere im Grundbuch vorgemerkten persönlichen Rechte, wie
 Vorkaufs-, Rückkaufs- und Kaufsrechte, an die persönlich Berechtigten
 zu leistenden Entschädigungen sind von der Entschädigung an den
 Grundeigentümer abzuziehen.
-
+§ 144
+1
+Für die Enteignung von Dienstbarkeiten, mit Ausnahme der Nutz- Bemessung bei
+von
+niessung, und für die im Grundbuch vorgemerkten persönlichen Rechte ist Enteignung
+Dienstbarkeiten
+den Berechtigten der ganze aus deren Beschränkung oder Erlöschen und persönlichen
+Rechten
+erwachsende Schaden zu vergüten.
+2
+Für Schaden aus der vorzeitigen Aufhebung von Miet- und Pachtverträgen besteht Anspruch auf Entschädigung, sofern der Eingriff bei
+Vertragsabschluss nicht voraussehbar war.
+§ 145
+1
+Den Grundpfand-, Grundlast- und Nutzniessungsberechtigten haftet an Ansprüche von
+Stelle der enteigneten Sache die dafür geleistete Entschädigung nach Grundpfand-,
+Grundlast- und
+Massgabe des Zivilrechtes. Sie haben das Recht zur selbstständigen Nutzniessungsberechtigten
+Antragstellung.
+2
+Die Nutzniessungsberechtigten können ausserdem selbstständig Ersatz
+für den Schaden verlangen, der ihnen aus dem Entzug des Nutzniessungsgegenstandes erwächst.
 47
 
 713.100
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-Bemessung bei
-Enteignung von
-Dienstbarkeiten
-und persönlichen
-Rechten
-
-1
-
-Ansprüche von
-Grundpfand-,
-Grundlast- und
-Nutzniessungsberechtigten
-
-1
-
 Auszahlung der
 Entschädigung
 
+1
+
 Rechtserwerb
 
-48
-
-§ 144
-Für die Enteignung von Dienstbarkeiten, mit Ausnahme der Nutzniessung, und für die im Grundbuch vorgemerkten persönlichen Rechte ist
-den Berechtigten der ganze aus deren Beschränkung oder Erlöschen
-erwachsende Schaden zu vergüten.
-2
-Für Schaden aus der vorzeitigen Aufhebung von Miet- und Pachtverträgen besteht Anspruch auf Entschädigung, sofern der Eingriff bei
-Vertragsabschluss nicht voraussehbar war.
-§ 145
-Den Grundpfand-, Grundlast- und Nutzniessungsberechtigten haftet an
-Stelle der enteigneten Sache die dafür geleistete Entschädigung nach
-Massgabe des Zivilrechtes. Sie haben das Recht zur selbstständigen
-Antragstellung.
-2
-Die Nutzniessungsberechtigten können ausserdem selbstständig Ersatz
-für den Schaden verlangen, der ihnen aus dem Entzug des Nutzniessungsgegenstandes erwächst.
 § 146
-1
 Die Entschädigung wird 20 Tage nach ihrer rechtskräftigen Festsetzung
 zur Zahlung fällig. Sie ist von diesem Zeitpunkt an, bei vorzeitiger Besitzeinweisung vom Tage der Besitzergreifung an, zu verzinsen.
 2
@@ -2466,15 +2492,18 @@ ausdrücklich übernommen hat.
 Er ist befugt, den Eintrag des Rechtserwerbs im Grundbuch zu veranlassen.
 1
 
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-713.100
-
 C. Organisation und Verfahren
 I. Allgemeines
+
+Schätzungskommission
+
+Organisationsund Verfahrensvorschriften
+
+48
+
 § 148
 1
-Der Grosse Rat wählt auf die Dauer seiner Amtsperiode eine Schät- Schätzungszungskommission, bestehend aus dem Präsidenten, dem Stellvertreter und kommission
+Der Grosse Rat wählt auf die Dauer seiner Amtsperiode eine Schätzungskommission, bestehend aus dem Präsidenten, dem Stellvertreter und
 10 Mitgliedern.
 2
 Die Schätzungskommission verhandelt in der Besetzung von 5 Mitgliedern unter der Leitung des Präsidenten oder seines Stellvertreters.
@@ -2482,13 +2511,17 @@ Die Schätzungskommission verhandelt in der Besetzung von 5 Mitgliedern unter de
 Die Schätzungskommission vollzieht die Vorschriften über die Enteignung und entscheidet über alle Streitigkeiten nach diesem Gesetz, soweit
 nicht eine andere Behörde als zuständig erklärt wird.
 § 149
-1
-Für die Organisation und das Verfahren der Schätzungskommission sind OrganisationsVerfahrensdie für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit und
-vorschriften
+Für die Organisation und das Verfahren der Schätzungskommission sind
+die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit
 keine anders lautende Regelung besteht.
 2
 In Enteignungsverfahren, in denen Entschädigungen zugesprochen
 werden, sind die Kosten des Verfahrens in der Regel vom entschädigungspflichtigen Gemeinwesen zu tragen.
+1
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
 
 II. Verfahren der formellen Enteignung
 § 150
@@ -2508,12 +2541,6 @@ Schätzungskommission einzureichen.
 2
 Der Präsident der Schätzungskommission ordnet an, dass die Werkpläne,
 die Enteignungspläne und Erwerbstabellen während 30 Tagen in den
-49
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
 betroffenen Gemeinden öffentlich aufgelegt werden. Er kann überdies
 anordnen, dass Veränderungen im Gelände markiert und profiliert
 werden.
@@ -2524,19 +2551,11 @@ sind vor Beginn der öffentlichen Auflage vom Enteigner zu benachrichtigen.
 Die öffentliche Auflage kann durch eine persönliche Anzeige mit den
 erforderlichen Angaben ersetzt werden, wenn der Kreis der Betroffenen
 genau bestimmbar ist.
-
-Eingaben der
-Betroffenen
-
-Einigungsverhandlung,
-Einigungsvertrag
-
-Entscheid
-
-50
-
 § 152
-Innerhalb der Auflagefrist sind beim Gemeinderat zuhanden der Schätzungskommission anzumelden:
+1
+Innerhalb der Auflagefrist sind beim Gemeinderat zuhanden der Schät- Eingaben der
+Betroffenen
+zungskommission anzumelden:
 a) Einsprachen gegen die Enteignung oder deren Umfang und Begehren
 um Planänderung;
 Anträge, die bereits mit einem Rechtsmittel gegen den Nutzungsplan
@@ -2547,7 +2566,15 @@ d) Begehren um Sachleistung.
 2
 Betroffene Rechte, die sich aus der Erwerbstabelle ergeben oder sonst
 offenkundig sind, werden von Amtes wegen berücksichtigt.
-1
+
+49
+
+713.100
+
+Einigungsverhandlung,
+Einigungsvertrag
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 § 153
 Die Schätzungskommission oder ihr Präsident versucht zunächst, eine
@@ -2562,16 +2589,24 @@ werden.
 Die Schätzungskommission entscheidet über die unerledigten Entschädigungsforderungen und Begehren um Ausdehnung der Enteignung sowie
 um Sachleistung. Die Höhe der Entschädigung ist nach den Verhältnissen
 im Zeitpunkt des Entscheides zu bemessen.
+
+Entscheid
+
 1
 
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
+Nachträgliche
+Forderungen
 
-713.100
+1
+
+Enteignungsbann
+
+1
+
+50
 
 § 155
-1
-Der Enteignete kann nachträgliche Forderungen und Begehren bei der Nachträgliche
-Forderungen
+Der Enteignete kann nachträgliche Forderungen und Begehren bei der
 Schätzungskommission geltend machen, wenn
 a) ihm der Bestand eines beanspruchten Rechtes erst nach der Auflagefrist zur Kenntnis gelangt oder ihm die Geltendmachung seiner Ansprüche wegen unverschuldeter Hindernisse unmöglich gewesen ist;
 b) der Enteigner ein Recht in Anspruch nimmt, das in den Unterlagen
@@ -2583,16 +2618,21 @@ Nachträgliche Forderungen und Begehren sind innerhalb von 6 Monaten
 geltend zu machen, seit der Enteignete vom Bestand oder von der Inanspruchnahme oder der Schädigung des Rechtes Kenntnis erhalten hat. Sie
 erlöschen jedenfalls 10 Jahre nach Vollendung des Werkes.
 § 156
-1
-Nach amtlicher Bekanntgabe der Planauflage oder nach Zustellung der Enteignungsbann
+Nach amtlicher Bekanntgabe der Planauflage oder nach Zustellung der
 persönlichen Anzeige darf der Enteignete ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen oder tatsächlichen
 Verfügungen mehr treffen.
 2
 Der Enteigner kann von diesem Zeitpunkt an den Enteignungsbann im
 Grundbuch anmerken lassen.
-3
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
+713.100
+
 Für Schaden aus dem Enteignungsbann hat der Enteigner Ersatz zu
 leisten.
+3
+
 § 157
 1
 Entstünden durch Zuwarten für das Werk bedeutende Nachteile, so kann Vorzeitige
@@ -2611,27 +2651,16 @@ zur
 Enteignung vorliegt. Bejaht sie die Frage, so setzt sie die Höhe der Ent- Pflicht
 Entschädigung
 schädigung fest.
-
-51
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
+2
 Für die Beurteilung ist der Zeitpunkt des Eingriffes oder des Inkrafttretens der Eigentumsbeschränkung massgebend. Die Entschädigung ist
 von diesem Zeitpunkt an zu verzinsen.
-2
 
 Zehnter Teil
 
 Verwaltungszwang und Verwaltungsstrafe
-Verwaltungszwang
-
-Verwaltungsstrafen
-
 § 159
 1
-Wird durch die Errichtung von Bauten ohne Bewilligung, unter Verletzung einer solchen oder auf andere Weise ein unrechtmässiger Zustand
+Wird durch die Errichtung von Bauten ohne Bewilligung, unter Verlet- Verwaltungszung einer solchen oder auf andere Weise ein unrechtmässiger Zustand zwang
 geschaffen, so können die Einstellung der Arbeiten, die Einreichung eines
 Baugesuches sowie die Herstellung des rechtmässigen Zustandes, insbesondere die Beseitigung oder Änderung der rechtswidrigen Bauten angeordnet werden.
 2
@@ -2639,11 +2668,18 @@ Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung
 über die Verwaltungsrechtspflege 1).
 § 160
 1
-Wer Bauten ohne Bewilligung oder unter Verletzung einer solchen
-erstellt, wer geschützte Naturobjekte und Heimatschutzobjekte ohne
+Wer Bauten ohne Bewilligung oder unter Verletzung einer solchen Verwaltungserstellt, wer geschützte Naturobjekte und Heimatschutzobjekte ohne strafen
+1) SAR 271.100
+
+51
+
+713.100
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
 Bewilligung oder unter Verletzung von Vorschriften beseitigt, wer sonst
 wie diesem Gesetz, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis zu
-Fr. 50'000.– bestraft. 2)
+Fr. 50'000.– bestraft. 1)
 2
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen
 durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser,
@@ -2657,35 +2693,40 @@ haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässig
 juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 5
 Die Verfolgungsverjährung beträgt 5 Jahre.
-1) SAR 271.100
-2) Fassung gemäss Ziffer I./13. der Übergangsverordnung über die Umsetzung der
+
+Verhältnis zum
+Verwaltungszwang
+
+Strafverfahren
+
+§ 161
+1
+Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Verwaltungszwanges angeordnet werden.
+2
+Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches 2) Anwendung.
+§ 162
+Für Untersuchung und Beurteilung der Übertretungen dieses Gesetzes
+sind die strafrichterlichen Behörden zuständig.
+2
+Der Gemeinderat kann Bussen bis Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 3). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
+Frage, so erstattet der Gemeinderat beim Bezirksamt Strafanzeige.
+3
+Kanton und Gemeinden haben in den Strafverfahren die Rechte einer
+Partei und können sich durch ihre Organe vertreten lassen.
+1
+
+1) Fassung gemäss Ziffer I./13. der Übergangsverordnung über die Umsetzung der
 
 neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
 November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 331).
+2) SR 311.0
+3) SAR 171.100
 
 52
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
-
-§ 161
-1
-Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Ver- Verhältnis zum
-Verwaltungswaltungszwanges angeordnet werden.
-zwang
-2
-Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches 1) Anwendung.
-§ 162
-Für Untersuchung und Beurteilung der Übertretungen dieses Gesetzes Strafverfahren
-sind die strafrichterlichen Behörden zuständig.
-2
-Der Gemeinderat kann Bussen bis Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 2). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
-Frage, so erstattet der Gemeinderat beim Bezirksamt Strafanzeige.
-3
-Kanton und Gemeinden haben in den Strafverfahren die Rechte einer
-Partei und können sich durch ihre Organe vertreten lassen.
-1
 
 Elfter Teil
 
@@ -2694,7 +2735,7 @@ Schluss- und Übergangsbestimmungen
 1
 Anmerkung von
 Im Grundbuch sind anzumerken:
-Eigentumsa) auf Begehren des Gemeinderates, des Baudepartementes 3) oder des beschränkungen
+Eigentumsa) auf Begehren des Gemeinderates, des Baudepartementes 1) oder des beschränkungen
 Grundeigentümers:
 Bedingungen und Auflagen, die gestützt auf Raumplanungs-,
 Umweltschutz- und Baurecht verfügt werden (wie Verfügungsbeschränkungen, Ausnützungsverschiebungen, Zweckentfremdungs-,
@@ -2706,12 +2747,29 @@ c) auf Begehren des Enteigners:
 der Enteignungsbann.
 2
 Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der
-Genehmigung durch den Bundesrat gemäss Art. 962 ZGB 4) weitere
+Genehmigung durch den Bundesrat gemäss Art. 962 ZGB 2) weitere
 Anmerkungen im Grundbuch vorsehen.
-1) SR 311.0
-2) SAR 171.100
-3) Heute: Departement Bau, Verkehr und Umwelt
-4) SR 210
+§ 164
+Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat Inkrafttreten
+in Kraft gesetzt 3).
+§ 165 4)
+Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Ausführung von
+Bestimmungen über die Organisation und das Verfahren zu erlassen, Bundesrecht
+soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet
+der Raumplanung, des Umwelt- oder des Natur- und Heimatschutzes
+erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
+§ 166
+Durch dieses Gesetz werden aufgehoben:
+a) das Baugesetz des Kantons Aargau vom 2. Februar 1971 5);
+
+Aufhebung
+bisherigen Rechts
+
+1) Heute: Departement Bau, Verkehr und Umwelt
+2) SR 210
+3) In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
+4) In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+5) AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
 
 53
 
@@ -2719,53 +2777,57 @@ Anmerkungen im Grundbuch vorsehen.
 
 Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
-Inkrafttreten
+b)
 
-§ 164
-Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat
-in Kraft gesetzt 1).
-
-Ausführung von
-Bundesrecht
-
-Aufhebung
+§ 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung
+der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969 1);
+c) das Gesetz über die Lagerung und Beseitigung von ausgedienten
+Fahrzeugen vom 17. August 1976 2);
+d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-,
+Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969 3);
+e) die Normalbauordnung vom 21. März 1972 4);
+f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974 5);
+g) das Dekret über das Verfahren vor der Schätzungskommission nach
+Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972 6);
+h) 7)§§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977 8).
+§ 167 9)
+Änderung
 bisherigen Rechts
 
-§ 165 2)
-Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende
-Bestimmungen über die Organisation und das Verfahren zu erlassen,
-soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet
-der Raumplanung, des Umwelt- oder des Natur- und Heimatschutzes
-erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
-§ 166
-Durch dieses Gesetz werden aufgehoben:
-a) das Baugesetz des Kantons Aargau vom 2. Februar 1971 3);
-b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung
-der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969 4);
-c) das Gesetz über die Lagerung und Beseitigung von ausgedienten
-Fahrzeugen vom 17. August 1976 5);
-d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-,
-Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969 6);
-e) die Normalbauordnung vom 21. März 1972 7);
-f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974 8);
-g) das Dekret über das Verfahren vor der Schätzungskommission nach
-Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972 9);
-10)
-h) §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977 11).
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 10) wird
+wie folgt geändert:
+1
 
-1) In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
-2) In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-3) AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
-4) SAR 751.100
-5) AGS Bd. 9 S. 402
-6) SAR 873.700
-7) AGS Bd. 8 S. 227
-8) AGS Bd. 8 S. 743
-9) AGS Bd. 8 S. 250
-10) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+Text im betreffenden Erlass eingefügt.
+Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und
+Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar
+1969 11), mit Abänderung vom 22. August 1972, wird wie folgt geändert:
+2
+
+Text im betreffenden Erlass eingefügt.
+Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz
+(EG GSchG) vom 11. Januar 1977 12) wird wie folgt geändert: 13)
+
+3
+
+Text im betreffenden Erlass eingefügt.
+1) SAR 751.100
+2) AGS Bd. 9 S. 402
+3) SAR 873.700
+4) AGS Bd. 8 S. 227
+5) AGS Bd. 8 S. 743
+6) AGS Bd. 8 S. 250
+7) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
 
 (AGS 1999 S. 387).
-11) AGS Bd. 9 S. 529; 1995 S. 145 (SAR 761.100)
+8) AGS Bd. 9 S. 529; 1995 S. 145 (SAR 761.100)
+9) In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+10) SAR 271.100
+11) SAR 873.700
+12) AGS Bd. 9 S. 529; 1995 S. 145 (SAR 761.100)
+13) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+
+(AGS 1999 S. 387).
 
 54
 
@@ -2773,24 +2835,6 @@ Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-§ 167 1)
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird Änderung
-bisherigen Rechts
-wie folgt geändert:
-1
-
-Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und
-Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar
-1969 3), mit Abänderung vom 22. August 1972, wird wie folgt geändert:
-2
-
-Text im betreffenden Erlass eingefügt.
-Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz
-(EG GSchG) vom 11. Januar 1977 4) wird wie folgt geändert: 5)
-3
-
-Text im betreffenden Erlass eingefügt.
 § 168
 1
 Die vor Inkrafttreten dieses Gesetzes aufgestellten Richt- und Nut- Wirkung auf
@@ -2818,21 +2862,7 @@ noch kein eigenes Reglement erlassen haben, bis zu dessen Inkrafttreten
 Anwendung findet.
 4
 Die nach bisherigem Recht festgelegte Pflicht, sich an der Finanzierung
-künftig zu erstellender Gemeinschaftsanlagen oder öffentlicher Abstell1) In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-2) SAR 271.100
-3) SAR 873.700
-4) AGS Bd. 9 S. 529; 1995 S. 145 (SAR 761.100)
-5) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
-
-(AGS 1999 S. 387).
-
-55
-
-713.100
-
-Gesetz über Raumplanung, Umweltschutz und Bauwesen
-
-plätze zu beteiligen, wird von den Gemeinden in eine Ersatzabgabe
+künftig zu erstellender Gemeinschaftsanlagen oder öffentlicher Abstellplätze zu beteiligen, wird von den Gemeinden in eine Ersatzabgabe
 umgewandelt. Beteiligungspflichten, die vor mehr als 25 Jahren rechtskräftig festgesetzt worden sind, gelten als erloschen.
 5
 Hängige Verfahren zur Festsetzung von Grundeigentümerbeiträgen an
@@ -2845,18 +2875,30 @@ Kraft, soweit sie ihm inhaltlich nicht widersprechen. 1)
 Die Einsprache- und Beschwerdeberechtigung von regionalen Organisationen § 4 Abs. 3 bleibt ab Inkraftsetzung dieses Gesetzes nach bisheriger Rechtsprechung bis zum Erlass eines entsprechenden Dekretes durch
 den Grossen Rat bestehen.
 
+1) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+
+(AGS 1999 S. 387).
+
+55
+
+713.100
+
 Übergangsrecht
 zur
 Nutzungsplanung
 
+Übergangsrecht
+betreffend NFA
+
+Gesetz über Raumplanung, Umweltschutz und Bauwesen
+
 § 170
-1
 Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
 2
-Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung 2) von der Bauzone ausgeschlossen
+Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung 1) von der Bauzone ausgeschlossen
 werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus
 überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten
-und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung 3) zulässig. Die Eigentümer können frühestens 10 Jahre nach der
+und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung 2) zulässig. Die Eigentümer können frühestens 10 Jahre nach der
 Genehmigung des allgemeinen Nutzungsplans (Zonenplans) eine Überprüfung der Zoneneinteilung verlangen.
 3
 Die bei Inkrafttreten dieses Gesetzes beim Grossen Rat hängigen Verfahren betreffend Genehmigung kommunaler Sondernutzungspläne und
@@ -2866,15 +2908,25 @@ Kantonale und kommunale Nutzungspläne und -vorschriften, die vor
 Inkrafttreten dieses Gesetzes in Kraft getreten sind, können dem Verwaltungsgericht nicht mehr zur Überprüfung unterbreitet werden.
 5
 Wer im Vertrauen auf § 213 Abs. 1 des Baugesetzes vom 2. Februar
-1971 4) für Grundstücke, die vor dem Inkrafttreten dieses Gesetzes einer
+1971 3) für Grundstücke, die vor dem Inkrafttreten dieses Gesetzes einer
 Grünzone oder einer Zone für öffentliche Bauten und Anlagen zugeteilt
 worden sind, noch keinen Entschädigungsanspruch geltend gemacht hat,
-kann innert 10 Jahren bei der Schätzungskommission nebst der Ent1) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+kann innert 10 Jahren bei der Schätzungskommission nebst der Entschädigung einen angemessenen Ausgleich für den Nachteil verlangen,
+der durch die Änderung des für die Bemessung der Entschädigung massgeblichen Zeitpunktes entstanden ist.
+1
 
-(AGS 1999 S. 387).
+§ 171 4)
+Die Zuständigkeiten für die vor dem 1. Januar 2008 von den Bundesbehörden genehmigten Ausbauten von Nationalstrassen richten sich nach
+bisherigem Recht.
+
+1) SR 700
 2) SR 700
-3) SR 700
-4) AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
+3) AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
+4) Eingefügt durch Ziff. I./6. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 335).
 
 56
 
@@ -2882,26 +2934,14 @@ Gesetz über Raumplanung, Umweltschutz und Bauwesen
 
 713.100
 
-schädigung einen angemessenen Ausgleich für den Nachteil verlangen,
-der durch die Änderung des für die Bemessung der Entschädigung massgeblichen Zeitpunktes entstanden ist.
-§ 171 1)
-Die Zuständigkeiten für die vor dem 1. Januar 2008 von den Bundesbe- Übergangsrecht
-hörden genehmigten Ausbauten von Nationalstrassen richten sich nach betreffend NFA
-bisherigem Recht.
-
 Angenommen in der Volksabstimmung vom 6. Juni 1993,
 23. November 1997, 28. November 1999.
-Inkrafttreten: 1. April 1994 2) (mit Ausnahme der §§ 34 und 35) 3)
-§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993 4)
+Inkrafttreten: 1. April 1994 1) (mit Ausnahme der §§ 34 und 35) 2)
+§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993 3)
 § 34 Abs. 5 vom Bund genehmigt am 13. Dezember 1999.
 
-1) Eingefügt durch Ziff. I. / 6. des Gesetzes zur Umsetzung der Neugestaltung des
-
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
-Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
-1. Januar 2008 (AGS 2007 S. 335).
-2) RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
-3) RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
-4) RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
+1) RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
+2) RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
+3) RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
 
 57
