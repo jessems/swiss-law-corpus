@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Legge federale del 4 ottobre 1991 sul diritto fondiario rurale (LDFR)"
 short: "LDFR"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20070101-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto fondiario rurale
 211.412.11
 
 (LDFR)
-del 4 ottobre 1991 (Stato 27 dicembre 2006)
+del 4 ottobre 1991 (Stato 1° settembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22ter, 31octies e 64 della Costituzione federale1, 2
@@ -175,11 +175,10 @@ Art. 5
 Riserve del diritto cantonale
 
 I Cantoni possono:
-a.7 sottoporre alle disposizioni sulle aziende agricole le aziende agricole che non
-adempiono le condizioni dell’articolo 7 in merito alle unità standard di
-manodopera; in tal caso la dimensione minima dell’azienda è fissata come
-frazione di un’unità standard di manodopera e non può essere inferiore alla
-metà di tale unità;
+a.7 sottoporre alle disposizioni sulle aziende agricole quelle che non adempiono
+le condizioni di cui all’articolo 7 in merito alle unità standard di manodopera; in tal caso la dimensione minima dell’azienda è fissata come frazione
+di un’unità standard di manodopera e non può essere inferiore a tre quarti di
+una siffatta unità;
 b.
 
 escludere l’applicazione della presente legge ai diritti di godimento e di partecipazione su almende, alpi, foreste e pascoli appartenenti a consorzi di
@@ -204,17 +203,17 @@ Azienda agricola; in generale
 1 È azienda agricola un insieme di fondi, costruzioni e impianti agricoli che serve da
 
 base alla produzione agricola e la cui gestione secondo gli usi del Paese necessita di
-almeno tre quarti di un’unità standard di manodopera. Il Consiglio federale determina, in consonanza con il diritto agricolo, i fattori e i valori per il calcolo di
-un’unità standard di manodopera.8
+almeno un’unità standard di manodopera. Il Consiglio federale determina, in consonanza con il diritto agricolo, i fattori e i valori per il calcolo di un’unità standard di
+manodopera.8
 2 Le aziende orticole sono considerate aziende agricole se adempiono le condizioni
 di cui al capoverso 1.
 7
 8
 
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).
 
 3
 
@@ -280,12 +279,15 @@ applicabile alle ipoteche di primo grado, corrisponde al reddito di un’azienda
 della stima.
 
 9
+
 10
 11
 
 4
 
-Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).ovo testo giusta il n. I della LF del 26 giu. 1998,
+in vigore dal 1° gen. 1999
 (RU 1998 3009 3011; FF 1996 IV 1).
 RS 221.213.2
 Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
@@ -592,7 +594,7 @@ defunto che intende procedere alla coltivazione diretta e ne sembra idoneo, o
 
 c.
 
-...16
+…16
 
 2 Se il diritto di compera è in concorso con un diritto ereditario all’attribuzione
 
@@ -1301,8 +1303,8 @@ Divieto di divisione materiale e di frazionamento
 divisione materiale).
 2 I fondi agricoli non possono essere suddivisi in particelle di meno di 25 are (divieto
 
-di frazionamento). Questa superficie minima è di 10 are per i fondi vignati. I Cantoni
-possono fissare superfici minime più estese.
+di frazionamento). Questa superficie minima è di 15 are per i fondi vignati. I Cantoni
+possono fissare superfici minime più estese.29
 3 Aziende e fondi agricoli non possono inoltre essere divisi in quote di comproprietà
 
 di superficie inferiore a un dodicesimo della superficie totale.
@@ -1311,6 +1313,9 @@ Art. 59
 Eccezioni
 
 I divieti di divisione materiale e di frazionamento non sono applicabili alle separazioni e divisioni effettuate:
+
+29
+
 a.
 
 nell’ambito di miglioramenti del suolo attuati con il concorso dell’autorità;
@@ -1318,6 +1323,9 @@ nell’ambito di miglioramenti del suolo attuati con il concorso dell’autorit�
 b.
 
 allo scopo di correggere i confini (art. 57) o di rettificarli in caso di costruzione di un’opera;
+
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).
 
 19
 
@@ -1348,9 +1356,9 @@ parte non attinente al campo d’applicazione della presente legge;
 
 b.
 
-... 29
+…30
 
-c.30
+c.31
 
 sono permutati fondi o parti di fondo di un’azienda agricola, con o senza
 sovrapprezzo, con terreni, edifici o impianti ubicati in una posizione più
@@ -1360,28 +1368,28 @@ d.
 
 la parte da separare serve ad arrotondare definitivamente un fondo non agricolo
 
-e.31 un edificio agricolo, con il relativo terreno circostante, non più necessario per
+e.32 un edificio agricolo, con il relativo terreno circostante, non più necessario per
 la gestione di un’azienda agricola o di un fondo agricolo, è trasferito al proprietario di un’azienda o di un fondo agricolo vicino per un uso conforme
 alla funzione prevista della zona, permettendo così di evitare la costruzione
 di un edificio che dovrebbe essere autorizzato in virtù dell’articolo 16a della
-legge del 22 giugno 197932 sulla pianificazione del territorio.
-f.33 deve essere costituito un diritto di superficie a favore dell’affittuario
+legge del 22 giugno 197933 sulla pianificazione del territorio.
+f.34 deve essere costituito un diritto di superficie a favore dell’affittuario
 dell’azienda agricola sulla parte da separare;
-g.34 l’esistenza finanziaria della famiglia contadina è fortemente minacciata e
+g.35 l’esistenza finanziaria della famiglia contadina è fortemente minacciata e
 un’imminente realizzazione forzata può essere evitata mediante l’alienazione
 di fondi o parti di fondi;
-h.35 dev’essere adempiuto un compito pubblico o di interesse pubblico.
-i.36 la separazione avviene per costruire un edificio di economia rurale che serva
+h.36 dev’essere adempiuto un compito pubblico o di interesse pubblico.
+i.37 la separazione avviene per costruire un edificio di economia rurale che serva
 alla gestione comune o un impianto corrispondente.
-29
 30
 31
 32
 33
-
 34
+
 35
 36
+37
 
 20
 
@@ -1420,7 +1428,7 @@ nessun’altra persona che potrebbe chiedere l’attribuzione nella divisione su
 
 c.
 
-il coniuge che ha gestito l’azienda con il proprietario acconsente alla divisione materiale.37
+il coniuge che ha gestito l’azienda con il proprietario acconsente alla divisione materiale.38
 
 Capitolo 2: Acquisto di aziende e fondi agricoli
 Art. 61
@@ -1441,11 +1449,6 @@ Art. 62
 Eccezioni
 
 L’autorizzazione non è necessaria in caso di acquisto:
-
-37
-38
-39
-
 a.
 
 per successione e attribuzione ereditaria;
@@ -1468,29 +1471,27 @@ e.
 nell’ambito di un’espropriazione o di un miglioramento del suolo operato
 con il concorso dell’autorità;
 
-f.
+f.39 allo scopo di rettificare o di migliorare i confini;
 
-allo scopo di rettificare i confini;
-
-g.38
-
-per trapasso di proprietà mediante fusione o scissione in virtù della legge del
-3 ottobre 200339 sulla fusione, se gli attivi del soggetto giuridico trasferente o
-del soggetto assuntore non sono costituiti principalmente da un’azienda o da
-un fondo agricoli.
+38
+39
 
 Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 3009 3011; FF 1996 IV 1).
-Introdotta dal n. 1 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
-(RS 221.301).
-RS 221.301
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).
 
 21
 
 211.412.11
-Art. 63
 
 Disposizioni di complemento e d’applicazione del CC
+
+g.40 per trapasso di proprietà mediante fusione o scissione in virtù della legge del
+3 ottobre 200341 sulla fusione, se gli attivi del soggetto giuridico trasferente o
+del soggetto assuntore non sono costituiti principalmente da un’azienda o da
+un fondo agricoli.
+Art. 63
 
 Motivi di rifiuto
 
@@ -1507,7 +1508,7 @@ b.
 
 c.
 
-...40
+…42
 
 d.
 
@@ -1516,7 +1517,7 @@ dell’acquirente secondo l’uso locale.
 
 2 Il motivo di rifiuto di cui al capoverso 1 lettera b non è pertinente se l’azienda o il
 
-fondo agricolo è acquistato nell’ambito di una procedura di realizzazione forzata.41
+fondo agricolo è acquistato nell’ambito di una procedura di realizzazione forzata.43
 Art. 64
 
 Eccezioni al principio della coltivazione diretta
@@ -1524,7 +1525,7 @@ Eccezioni al principio della coltivazione diretta
 1 Se non vi è coltivazione diretta, l’autorizzazione dev’essere rilasciata se l’acqui-
 
 rente prova che sussiste un grave motivo, segnatamente che:
-a.42 l’acquisto serve a preservare come azienda in affitto un’azienda da lungo
+a.44 l’acquisto serve a preservare come azienda in affitto un’azienda da lungo
 tempo integralmente affittata, a migliorare strutturalmente un’azienda in
 affitto o a istituire o preservare un’azienda sperimentale o scolastica;
 
@@ -1532,6 +1533,8 @@ affitto o a istituire o preservare un’azienda sperimentale o scolastica;
 41
 42
 43
+44
+45
 
 22
 
@@ -1539,7 +1542,7 @@ b.
 
 l’acquirente dispone di un’autorizzazione definitiva per un’utilizzazione non
 agricola del suolo a’ sensi dell’articolo 24 della legge federale del 22 giugno
-197943 sulla pianificazione del territorio;
+197945 sulla pianificazione del territorio;
 
 c.
 
@@ -1550,6 +1553,20 @@ materie prime o come sostituzione reale per una superficie nella zona d’estraz
 dall’acquisto, non è utilizzato secondo la destinazione prevista dev’essere
 alienato conformemente alle disposizioni della presente legge. Lo stesso vale
 a ricoltivazione avvenuta;
+
+Introdotta dal n. 1 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
+(RS 221.301).
+RS 221.301
+Abrogata dal n. I della LF del 26 giu. 1998 (RU 1998 3009; FF 1996 IV 1).
+Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
+(RU 1998 3009 3011; FF 1996 IV 1).
+Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
+(RU 1998 3009 3011; FF 1996 IV 1).
+RS 700
+
+Diritto fondiario rurale
+
+211.412.11
 
 d.
 
@@ -1566,18 +1583,7 @@ f.
 nonostante pubblico bando a un prezzo non esorbitante (art. 66) non vi sono
 offerte di coltivatori diretti.
 
-Abrogata dal n. I della LF del 26 giu. 1998 (RU 1998 3009; FF 1996 IV 1).
-Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
-(RU 1998 3009 3011; FF 1996 IV 1).
-Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
-(RU 1998 3009 3011; FF 1996 IV 1).
-RS 700
-
-Diritto fondiario rurale
-
-211.412.11
-
-g.44 un creditore che detiene un diritto di pegno sull’azienda o sul fondo acquisisce quest’ultimi nell’ambito di una procedura di realizzazione forzata.
+g.46 un creditore che detiene un diritto di pegno sull’azienda o sul fondo acquisisce quest’ultimi nell’ambito di una procedura di realizzazione forzata.
 2 L’autorizzazione può essere subordinata ad oneri.
 
 Art. 65
@@ -1603,9 +1609,13 @@ Art. 66
 
 Prezzo d’acquisto esorbitante
 
-Il prezzo d’acquisto è esorbitante se supera di oltre il 5 per cento il prezzo pagato in
+1 Il prezzo d’acquisto è esorbitante se supera di oltre il 5 per cento il prezzo pagato in
+
 media per aziende o fondi agricoli paragonabili della stessa regione durante gli ultimi
 cinque anni.
+2 I Cantoni possono aumentare questa percentuale sino al 15 per cento al massimo
+
+nella loro legislazione.47
 Art. 67
 
 Incanto forzato
@@ -1618,25 +1628,26 @@ dall’aggiudicazione.
 preposta all’incanto revoca l’aggiudicazione e ordina una nuova asta.
 3 Il primo aggiudicatario risponde delle spese della nuova asta.
 
-Art. 6845
-Art. 69
-
-Illiceità dell’asta volontaria
-
-Le aziende e i fondi agricoli non possono essere venduti all’asta volontaria.
-
-44
-45
+46
+47
 
 Introdotta dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 3009 3011; FF 1996 IV 1).
-Abrogato dal n. I della LF del 26 giu. 1998 (RU 1998 3009; FF 1996 IV 1).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).
 
 23
 
 211.412.11
 
 Disposizioni di complemento e d’applicazione del CC
+
+Art. 6848
+Art. 69
+
+Illiceità dell’asta volontaria
+
+Le aziende e i fondi agricoli non possono essere venduti all’asta volontaria.
 
 Capitolo 3: Conseguenze di diritto civile e di diritto amministrativo
 Art. 70
@@ -1672,9 +1683,21 @@ getto ad autorizzazione, ne avverte l’autorità competente ad accordare l’au
 siano trascorsi più di dieci anni dall’iscrizione del negozio giuridico nel registro fondiario.
 4 La rettificazione del registro fondiario è inoltre esclusa ove ledesse diritti di terzi di
 
-buona fede (art. 973 CC46). Prima di decidere, l’autorità competente ad accordare
+buona fede (art. 973 CC49). Prima di decidere, l’autorità competente ad accordare
 l’autorizzazione s’informa presso l’ufficiale del registro fondiario se esistano tali
 diritti.
+
+48
+49
+
+24
+
+Abrogato dal n. I della LF del 26 giu. 1998 (RU 1998 3009; FF 1996 IV 1).
+RS 210
+
+Diritto fondiario rurale
+
+211.412.11
 
 Titolo quarto: Misure destinate a prevenire l’indebitamento eccessivo
 Art. 73
@@ -1685,21 +1708,7 @@ Limite dell’aggravio
 
 renza del limite dell’aggravio. Il limite dell’aggravio corrisponde alla somma del
 valore di reddito agricolo aumentato del 35 per cento e del valore di reddito delle
-parti non agricole.47
-
-46
-47
-
-24
-
-RS 210
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-
-Diritto fondiario rurale
-
-211.412.11
-
+parti non agricole.50
 2 I limiti dell’aggravio devono essere rispettati per:
 
 a.
@@ -1718,14 +1727,14 @@ il reimpiego di un titolo ipotecario redento di cui il proprietario può disporr
 3 Per valutare se il limite dell’aggravio è raggiunto è determinante la somma dei
 
 diritti di pegno immobiliari iscritti, annotati e menzionati nel registro fondiario.
-I diritti di pegno immobiliari ai sensi dell’articolo 75 capoverso 1 non sono conteggiati.48
+I diritti di pegno immobiliari ai sensi dell’articolo 75 capoverso 1 non sono conteggiati.51
 Art. 74
 
 Diritti di pegno collettivi
 
 1 Se un pegno immobiliare è costituito su più fondi per garantire il medesimo credito
 
-(pegno collettivo; art. 798 cpv. 1 CC49), ogni fondo può essere gravato fino a concorrenza della somma dei limiti d’aggravio dei singoli fondi.
+(pegno collettivo; art. 798 cpv. 1 CC52), ogni fondo può essere gravato fino a concorrenza della somma dei limiti d’aggravio dei singoli fondi.
 2 La costituzione di un pegno collettivo su fondi che soggiacciono e su fondi che non
 
 soggiacciono alla presente legge non è ammessa.
@@ -1735,9 +1744,14 @@ Eccezioni al limite dell’aggravio
 
 1 Non vi è limite d’aggravio per:
 
+50
+51
+52
+53
+
 a.
 
-i diritti di pegno immobiliare legali previsti dagli articoli 808 e 810 del CC50,
+i diritti di pegno immobiliare legali previsti dagli articoli 808 e 810 del CC53,
 come pure le ipoteche legali previste dal diritto pubblico cantonale (art. 836
 CC);
 
@@ -1746,16 +1760,22 @@ b.
 i diritti di pegno immobiliare per miglioramenti del suolo (art. 820 e 821
 CC);
 
-c.51 i diritti di pegno immobiliare a garanzia di mutui accordati quali aiuti per la
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
+RS 210
+RS 210
+
+25
+
+211.412.11
+
+Disposizioni di complemento e d’applicazione del CC
+
+c.54 i diritti di pegno immobiliare a garanzia di mutui accordati quali aiuti per la
 conduzione aziendale o crediti d’investimento in virtù della legge del
-29 aprile 199852 sull’agricoltura;
-
-48
-49
-50
-51
-52
-
+29 aprile 199855 sull’agricoltura;
 d.
 
 i diritti di pegno immobiliare per mutui che la Confederazione o i Cantoni
@@ -1766,20 +1786,6 @@ e.
 
 i diritti di pegno immobiliare in forma di ipoteche per garantire il diritto
 all’utile, dei coeredi e dell’alienante.
-
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-RS 210
-RS 210
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-RS 910.1
-
-25
-
-211.412.11
-
-Disposizioni di complemento e d’applicazione del CC
 
 2 Le iscrizioni provvisorie di ipoteche legali giusta gli articoli 837 e 961 capoverso 1
 numero 1 del Codice civile possono essere annotate nel registro fondiario indipendentemente dal limite dell’aggravio.
@@ -1816,6 +1822,12 @@ Concessione di mutui garantiti da pegno
 1 Un mutuo garantito da un diritto di pegno che superi il limite d’aggravio può essere
 
 accordato soltanto se:
+
+54
+55
+
+26
+
 a.
 
 è utilizzato dal debitore per acquistare, estendere, mantenere o migliorare
@@ -1826,6 +1838,14 @@ b.
 
 non porti a un indebitamento insopportabile per il debitore.
 
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
+RS 910.1
+
+Diritto fondiario rurale
+
+211.412.11
+
 2 Per valutare se il mutuo resta sopportabile, deve essere stabilito un bilancio pre-
 
 ventivo d’esercizio. Bisogna tenere conto a tal fine di tutte le spese del debitore per
@@ -1834,14 +1854,7 @@ compresi nell’esame anche i mutui garantiti da diritti di pegno non sottoposti
 3 Le persone o istituzioni che garantiscono il mutuo, lo rimunerano o lo accordano
 
 senza interessi e l’autorità che l’ha controllato si accertano che il mutuo venga utilizzato per lo scopo fissato. Se tale non è il caso, la persona o l’istituzione che garantisce il mutuo o lo rimunera e l’autorità che l’ha controllato possono obbligare il creditore a denunciarlo.
-
-26
-
-Diritto fondiario rurale
-
 Art. 78
-
-211.412.11
 
 Obbligo di rimborso
 
@@ -1889,6 +1902,12 @@ d.
 escludono che agli organi siano versate prestazioni legate al reddito, quali
 percentuali d’interessenza (tantièmes);
 
+27
+
+211.412.11
+
+Disposizioni di complemento e d’applicazione del CC
+
 e.
 
 prevedono che il capitale di partecipazione e altri conferimenti dei membri
@@ -1906,13 +1925,6 @@ la decisione nel Foglio federale.
 3 Le disposizioni sul riconoscimento delle società cooperative e delle fondazioni si
 
 applicano per analogia al riconoscimento delle istituzioni cantonali.
-
-27
-
-211.412.11
-
-Disposizioni di complemento e d’applicazione del CC
-
 4 Le società cooperative, fondazioni e istituzioni cantonali riconosciute sono obbli-
 
 gate a fornire regolarmente al Dipartimento federale di giustizia e polizia un rapporto
@@ -1952,7 +1964,14 @@ sull’obbligo d’autorizzazione ed eventualmente sull’istanza.
 l’istanza di decisione sull’obbligo d’autorizzazione o di rilascio dell’autorizzazione
 medesima. Respinge la notificazione se il termine è trascorso infruttuosamente o se
 l’autorizzazione è stata rifiutata.
-Art. 8253
+
+28
+
+Diritto fondiario rurale
+
+211.412.11
+
+Art. 8256
 Art. 83
 
 Procedura d’autorizzazione
@@ -1963,16 +1982,6 @@ tente (art. 90 lett. a).
 2 Questa autorità comunica la sua decisione alle parti, all’ufficiale del registro fon-
 
 diario, all’autorità cantonale di vigilanza (art. 90 lett. b), all’affittuario nonché ai titolari di diritti di compera o di prelazione e agli aventi diritto all’attribuzione.
-53
-
-28
-
-Abrogato dal n. 3 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-
-Diritto fondiario rurale
-
-211.412.11
-
 3 Il rifiuto dell’autorizzazione può essere impugnato dalle parti davanti all’autorità
 cantonale di ricorso (art. 88). Presso la stessa autorità possono interporre ricorso
 contro il rilascio dell’autorizzazione l’autorità cantonale di vigilanza, l’affittuario,
@@ -1999,7 +2008,7 @@ Art. 85
 Modificazione di un piano d’utilizzazione
 
 Se, in una procedura d’esame di un piano d’utilizzazione ai sensi dell’articolo 21
-capoverso 2 della legge federale del 22 giugno 197954 sulla pianificazione del territorio, è coinvolta anche un’azienda agricola o un fondo agricolo, un processo pendente
+capoverso 2 della legge federale del 22 giugno 197957 sulla pianificazione del territorio, è coinvolta anche un’azienda agricola o un fondo agricolo, un processo pendente
 o una procedura in corso possono, a richiesta di un partecipante, essere sospesi fino
 alla nuova determinazione della zona d’utilizzazione, ma al massimo per cinque
 anni.
@@ -2013,10 +2022,21 @@ Menzione nel registro fondiario
 
 a.
 
+56
+57
+
 i fondi agricoli ubicati in zona edificabile e sottoposti alla presente legge
 (art. 2);
 
+Abrogato dal n. 3 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+RS 700
+
+29
+
+211.412.11
 b.
+
+Disposizioni di complemento e d’applicazione del CC
 
 i fondi non agricoli ubicati fuori zona edificabile e non sottoposti alla presente legge (art. 2).
 
@@ -2030,18 +2050,7 @@ Stima del valore di reddito
 1 Il valore di reddito è stimato da un’autorità, d’ufficio o a richiesta di un avente
 
 diritto. Per edifici o impianti progettati, l’autorità può procedere a una stima provvisoria.
-
-54
-
-RS 700
-
-29
-
-211.412.11
-
-Disposizioni di complemento e d’applicazione del CC
-
-1bis L’avente diritto legittimato a domandare la stima del valore di reddito può chiedere che le pertinenze siano stimate al loro valore d’uso.55
+1bis L’avente diritto legittimato a domandare la stima del valore di reddito può chiedere che le pertinenze siano stimate al loro valore d’uso.58
 2 Il valore di reddito può anche essere stimato da un perito; una tale stima è vinco-
 
 lante soltanto se approvata dall’autorità.
@@ -2068,28 +2077,19 @@ edificio, cambiamento di destinazione o per altra causa analoga.
 
 rio il nuovo valore di reddito; deve indicare anche quali importi sono attribuiti al
 valore delle parti non agricole. Indica inoltre il valore d’uso delle pertinenze, qualora
-questo sia stato stimato.56
+questo sia stato stimato.59
 
 Capitolo 2: Protezione giuridica
 Art. 88
 
-...57
+…60
 
 1 Le decisioni prese in virtù della presente legge (art. 80 cpv. 1 e 87) possono essere
 
 impugnate entro 30 giorni davanti all’autorità cantonale di ricorso (art. 90 lett. f).
-2 Le decisioni cantonali d’ultima istanza vanno comunicate al Dipartimento federale
-
-di giustizia e polizia.
-3 Per il rimanente, la tutela giurisdizionale è retta dalle disposizioni generali sull’am-
-
-ministrazione della giustizia federale.58
-
-55
-56
-57
-
 58
+59
+60
 
 30
 
@@ -2097,10 +2097,7 @@ Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4123 4126; FF 2002 4208).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4123 4126; FF 2002 4208).
-Abrogata dal n. I 5 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
-disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
-Introdotto dal n. I 5 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+Abrogata dal n. I 5 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
 disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
 federale (RU 2006 5599; FF 2006 7109).
 
@@ -2108,8 +2105,18 @@ Diritto fondiario rurale
 
 211.412.11
 
-Art. 8959
-...
+2 Le decisioni cantonali d’ultima istanza vanno comunicate al Dipartimento federale
+
+di giustizia e polizia.
+3 Per il rimanente, la tutela giurisdizionale è retta dalle disposizioni generali sull’am-
+
+ministrazione della giustizia federale.61
+Art. 8962
+
+Ricorso al Tribunale federale
+
+Le decisioni su ricorso pronunciate dalle autorità cantonali di ultima istanza soggiacciono al ricorso in materia di diritto pubblico conformemente agli articoli 82–89
+della legge federale del 17 giugno 200563 sul Tribunale federale.
 
 Titolo 6: Disposizioni finali
 Capitolo 1: Esecuzione
@@ -2146,7 +2153,7 @@ decidere sui ricorsi (autorità di ricorso).
 
 2 Gli atti normativi cantonali fondati sulla presente legge devono essere portati a
 
-conoscenza del Dipartimento federale di giustizia e polizia.60
+conoscenza del Dipartimento federale di giustizia e polizia.64
 Art. 91
 
 Competenza della Confederazione
@@ -2154,21 +2161,20 @@ Competenza della Confederazione
 1 Il Consiglio federale emana le disposizioni d’esecuzione degli articoli 10 capoverso
 
 2 e 86 capoverso 2.
-2 ... 61
-3 Il Dipartimento federale di giustizia e polizia decide del riconoscimento delle
-società cooperative e fondazioni di diritto privato come pure delle istituzioni cantonali ai sensi dell’articolo 79.
 
-59
-
-60
 61
 
-Abrogato dal n. I 5 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+62
+63
+64
+
+Introdotto dal n. I 5 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
 disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
 federale (RU 2006 5599; FF 2006 7109).
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).
+RS 173.110
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4123 4126; FF 2002 4208).
 
 31
@@ -2177,53 +2183,58 @@ Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
 
 Disposizioni di complemento e d’applicazione del CC
 
+2 …65
+3 Il Dipartimento federale di giustizia e polizia decide del riconoscimento delle
+società cooperative e fondazioni di diritto privato come pure delle istituzioni cantonali ai sensi dell’articolo 79.
+
 Capitolo 2: Modificazione e abrogazione del diritto federale
 Art. 92
 
 Modificazioni
 
-1. Il Codice civile62 è modificato come segue:
+1. Il Codice civile66 è modificato come segue:
 Art. 613a
-...
+…
 Art. 616
 Abrogato
 Art. 617
-...
+…
 Art. 619
-...
+…
 Art. 619bis–625bis
 Abrogati
 Art. 654a
-...
+…
 Art. 682a
-...
+…
 Art. 798a
-...
+…
 Art. 848
-...
-2. Il Codice delle obbligazioni63 è modificato come segue:
-Art. 218
-...
-Art. 218bis–218quinquies
-Abrogati
+…
 
-62
-63
+65
+66
 
 32
 
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
 RS 210. Le modifiche qui appresso sono inserite nel Codice menzionato.
-RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
 
 Diritto fondiario rurale
 
 211.412.11
 
-3. La legge federale del 4 ottobre 198564 sull’affitto agricolo è modificata
+2. Il Codice delle obbligazioni67 è modificato come segue:
+Art. 218
+…
+Art. 218bis–218quinquies
+Abrogati
+3. La legge federale del 4 ottobre 198568 sull’affitto agricolo è modificata
 come segue:
 Art. 51 cpv. 1
-...
-4. La legge sull’agricoltura del 3 ottobre 195165 è modificata come segue:
+…
+4. La legge sull’agricoltura del 3 ottobre 195169 è modificata come segue:
 Art. 81
 Abrogato
 Art. 93
@@ -2233,12 +2244,12 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-la legge federale del 12 giugno 195166 sulla conservazione della proprietà
+la legge federale del 12 giugno 195170 sulla conservazione della proprietà
 fondiaria agricola;
 
 b.
 
-la legge federale del 12 dicembre 194067 sullo sdebitamento di poderi agricoli.
+la legge federale del 12 dicembre 194071 sullo sdebitamento di poderi agricoli.
 
 Capitolo 3: Diritto transitorio
 Art. 94
@@ -2253,21 +2264,14 @@ presente legge, è applicabile soltanto il nuovo diritto.
 
 sciolta secondo il diritto anteriore se tale scioglimento è chiesto entro l’anno che
 segue l’entrata in vigore della presente legge.
-3 Un diritto legale o convenzionale all’utile, che esiste già al momento dell’entrata in
-
-vigore della presente legge, resta valido anche nel nuovo diritto. Salvo convenzione
-contraria, scadenza e computo sono tuttavia retti dal diritto in vigore al momento
-dell’alienazione. L’inclusione di un fondo agricolo in una zona edificabile (art. 29
-cpv. 1 lett. c) si ha per alienazione soltanto se la decisione d’azzonamento è posteriore all’entrata in vigore della presente legge.
-4 Il diritto di prelazione su aziende e fondi agricoli è retto dal nuovo diritto, se il caso
-
-di prelazione è sopraggiunto dopo l’entrata in vigore della presente legge.
-64
-65
-
-66
 67
+68
+69
 
+70
+71
+
+RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
 RS 221.213.2. Le modifiche qui appresso sono inserite nella L menzionata.
 [CS 2 189 disp. fin. trans. tit. X, art. 6 n. 7; RU 1953 1095, 1962 1185 art. 14, 1967 766,
 1968 92, 1974 763, 1975 1088, 1977 2249 n. I 921 942 931, 1979 2060, 1982 1676
@@ -2281,9 +2285,19 @@ n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 n. I 2, 1996 2588 allegato n. 2
 33
 
 211.412.11
-Art. 95
 
 Disposizioni di complemento e d’applicazione del CC
+
+3 Un diritto legale o convenzionale all’utile, che esiste già al momento dell’entrata in
+
+vigore della presente legge, resta valido anche nel nuovo diritto. Salvo convenzione
+contraria, scadenza e computo sono tuttavia retti dal diritto in vigore al momento
+dell’alienazione. L’inclusione di un fondo agricolo in una zona edificabile (art. 29
+cpv. 1 lett. c) si ha per alienazione soltanto se la decisione d’azzonamento è posteriore all’entrata in vigore della presente legge.
+4 Il diritto di prelazione su aziende e fondi agricoli è retto dal nuovo diritto, se il caso
+
+di prelazione è sopraggiunto dopo l’entrata in vigore della presente legge.
+Art. 95
 
 Altre disposizioni
 
@@ -2295,25 +2309,34 @@ frazionamento, sulla procedura d’autorizzazione e sul limite dell’aggravio s
 vigore della presente legge, sono liquidate secondo il nuovo diritto se, in quel
 momento, l’iscrizione del negozio giuridico non era ancora stata chiesta all’ufficio
 del registro fondiario.
-Art. 95a68
+Art. 95a72
 
 Disposizioni transitorie relative alla modifica del 20 giugno 2003
 
 Le disposizioni transitorie degli articoli 94 e 95 si applicano parimenti alla modifica
 della presente legge del 20 giugno 2003.
+Art. 95b73
+
+Disposizione transitoria della modifica del 5 ottobre 2007
+
+Gli articoli 94 e 95 si applicano anche alla modifica della presente legge del 5 ottobre
+2007.
 
 Capitolo 4: Referendum ed entrata in vigore
 Art. 96
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199469.
+Data dell’entrata in vigore: 1° gennaio 199474.
 
-68
-69
+72
+73
+74
 
 34
 
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4123 4126; FF 2002 4208).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3585 3586; FF 2006 5815).
 DCF del 3 feb. 1993 (RU 1993 1440).

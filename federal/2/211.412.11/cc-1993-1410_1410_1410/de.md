@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Bundesgesetz vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)"
 short: "BGBB"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20070101-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 211.412.11
 
 (BGBB)
-vom 4. Oktober 1991 (Stand am 27. Dezember 2006)
+vom 4. Oktober 1991 (Stand am 1. September 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22ter, 31octies und 64 der Bundesverfassung1, 2
@@ -33,7 +33,8 @@ a.
 
 das bäuerliche Grundeigentum zu fördern und namentlich Familienbetriebe
 als Grundlage eines gesunden Bauernstandes und einer leistungsfähigen, auf
-eine nachhaltige Bodenbewirtschaftung ausgerichteten Landwirtschaft zu erhalten und ihre Struktur zu verbessern;
+eine nachhaltige Bodenbewirtschaftung ausgerichteten Landwirtschaft zu
+erhalten und ihre Struktur zu verbessern;
 
 b.
 
@@ -176,17 +177,19 @@ zu einem landwirtschaftlichen Gewerbe gemäss Artikel 8 gehören;
 
 b.
 
-mit Genehmigung der Bewilligungsbehörde vom landwirtschaftlichen Gewerbe abgetrennt werden dürfen.
+mit Genehmigung der Bewilligungsbehörde vom landwirtschaftlichen
+Gewerbe abgetrennt werden dürfen.
 
 Art. 5
 
 Vorbehalte kantonalen Rechts
 
 Die Kantone können:
-a.7 landwirtschaftliche Betriebe, welche die Voraussetzungen von Artikel 7 hinsichtlich der Standardarbeitskraft nicht erfüllen, den Bestimmungen über die
-landwirtschaftlichen Gewerbe unterstellen; die minimale Betriebsgrösse ist
-dabei in einem Bruchteil einer Standardarbeitskraft festzulegen und darf die
-Hälfte einer Standardarbeitskraft nicht unterschreiten;
+a.7 landwirtschaftliche Betriebe, welche die Voraussetzungen nach Artikel 7
+hinsichtlich der Standardarbeitskräfte nicht erfüllen, den Bestimmungen über
+die landwirtschaftlichen Gewerbe unterstellen; die minimale Betriebsgrösse
+ist dabei in einem Bruchteil einer Standardarbeitskraft festzulegen und darf
+0,75 Standardarbeitskräfte nicht unterschreiten;
 b.
 
 die Anwendung dieses Gesetzes auf Anteils- und Nutzungsrechte an Allmenden, Alpen, Wald und Weiden, die im Eigentum von Allmendgenossenschaften, Alpgenossenschaften, Waldkorporationen oder ähnlichen Körperschaften stehen, ausschliessen, es sei denn, diese Rechte gehören zu einem
@@ -208,8 +211,8 @@ stehen.
 
 7
 
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585 3586; BBl 2006 6337).
 
 3
 
@@ -223,8 +226,9 @@ Landwirtschaftliches Gewerbe; im Allgemeinen
 1 Als landwirtschaftliches Gewerbe gilt eine Gesamtheit von landwirtschaftlichen
 
 Grundstücken, Bauten und Anlagen, die als Grundlage der landwirtschaftlichen
-Produktion dient und zu deren Bewirtschaftung, wenn sie landesüblich ist, mindestens drei Viertel einer Standardarbeitskraft nötig sind. Der Bundesrat legt die Faktoren und die Werte für die Berechnung einer Standardarbeitskraft in Abstimmung mit
-dem Landwirtschaftsrecht fest.8
+Produktion dient und zu deren Bewirtschaftung, wenn sie landesüblich ist, mindestens eine Standardarbeitskraft nötig ist. Der Bundesrat legt die Faktoren und die
+Werte für die Berechnung einer Standardarbeitskraft in Abstimmung mit dem
+Landwirtschaftsrecht fest.8
 2 Unter
 
 den gleichen Voraussetzungen gelten auch Betriebe des produzierenden
@@ -285,8 +289,8 @@ leitet.11
 
 4
 
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585 3586; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 3009 3011; BBl 1996 IV 1).
 SR 221.213.2
@@ -465,13 +469,7 @@ vor.
 2 Im Übrigen sind die persönlichen Verhältnisse des Erben für die Zuweisung mass-
 
 gebend.
-Art. 21
 
-Anspruch auf Zuweisung eines landwirtschaftlichen Grundstücks
-
-1 Befindet sich in der Erbschaft ein landwirtschaftliches Grundstück, das nicht zu
-
-einem landwirtschaftlichen Gewerbe gehört, so kann ein Erbe dessen Zuweisung
 14
 
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
@@ -480,9 +478,15 @@ Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
 7
 
 211.412.11
+Art. 21
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Anspruch auf Zuweisung eines landwirtschaftlichen Grundstücks
+
+1 Befindet sich in der Erbschaft ein landwirtschaftliches Grundstück, das nicht zu
+
+einem landwirtschaftlichen Gewerbe gehört, so kann ein Erbe dessen Zuweisung
 zum doppelten Ertragswert verlangen, wenn er Eigentümer eines landwirtschaftlichen Gewerbes ist oder über ein solches wirtschaftlich verfügt und das Grundstück
 im ortsüblichen Bewirtschaftungsbereich dieses Gewerbes liegt.
 2 Die Bestimmungen über die Erhöhung des Anrechnungswerts bei landwirtschaft-
@@ -501,7 +505,8 @@ der Miterben veräussern.
 
 a.
 
-ein Nachkomme das landwirtschaftliche Gewerbe erwirbt, der es selber bewirtschaften will und dafür als geeignet erscheint;
+ein Nachkomme das landwirtschaftliche Gewerbe erwirbt, der es selber
+bewirtschaften will und dafür als geeignet erscheint;
 
 b.
 
@@ -531,11 +536,19 @@ Aufwendungen; diese sind zum Zeitwert zu berechnen.
 
 nachdem der Kaufsberechtigte von der Aufgabe der Selbstbewirtschaftung Kenntnis
 erhalten hat, spätestens aber zwei Jahre nachdem die Selbstbewirtschaftung aufgegeben worden ist.
-4 Das Kaufsrecht kann nicht geltend gemacht werden, wenn:
 
 15
 
 8
+
+Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4123 4126; BBl 2002 4721).
+
+Bäuerliches Bodenrecht
+
+211.412.11
+
+4 Das Kaufsrecht kann nicht geltend gemacht werden, wenn:
 
 a.
 
@@ -546,13 +559,6 @@ b.
 
 der Erbe stirbt und einer seiner Erben das landwirtschaftliche Gewerbe zur
 Selbstbewirtschaftung übernehmen will und dafür als geeignet erscheint;
-
-Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
-
-Bäuerliches Bodenrecht
-
-211.412.11
 
 c.
 
@@ -593,9 +599,12 @@ Konkurrenz mit erbrechtlichem Zuweisungsanspruch
 
 1 Das Kaufsrecht kann nicht geltend gemacht werden, wenn:
 
+16
+
 a.
 
-das landwirtschaftliche Gewerbe bei der Erbteilung einem gesetzlichen Erben zugewiesen wird, der es selber bewirtschaften will und dafür als geeignet erscheint;
+das landwirtschaftliche Gewerbe bei der Erbteilung einem gesetzlichen
+Erben zugewiesen wird, der es selber bewirtschaften will und dafür als geeignet erscheint;
 
 b.
 
@@ -604,17 +613,7 @@ als geeignet erscheint, oder
 
 c.
 
-...16
-
-2 Konkurriert das Kaufsrecht mit einem erbrechtlichen Zuweisungsanspruch nach
-
-Artikel 11 Absatz 1, so sind die persönlichen Verhältnisse für die Zuweisung massgebend.
-3 Hinterlässt der Erblasser unmündige Nachkommen, so kann das Kaufsrecht solan-
-
-ge nicht geltend gemacht werden, bis entschieden werden kann, ob ein Nachkomme
-das Gewerbe zur Selbstbewirtschaftung übernehmen kann.
-
-16
+…16
 
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4123 4126; BBl 2002 4721).
@@ -622,9 +621,17 @@ Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
 9
 
 211.412.11
-Art. 27
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+2 Konkurriert das Kaufsrecht mit einem erbrechtlichen Zuweisungsanspruch nach
+
+Artikel 11 Absatz 1, so sind die persönlichen Verhältnisse für die Zuweisung massgebend.
+3 Hinterlässt
+
+der Erblasser unmündige Nachkommen, so kann das Kaufsrecht
+solange nicht geltend gemacht werden, bis entschieden werden kann, ob ein Nachkomme das Gewerbe zur Selbstbewirtschaftung übernehmen kann.
+Art. 27
 
 Voraussetzungen und Bedingungen
 
@@ -633,7 +640,9 @@ Voraussetzungen und Bedingungen
 übt werden, die für das Vorkaufsrecht gelten.
 2 Reicht der Preis, der für die Ausübung des Kaufsrechts nach den Bestimmungen
 
-über das Vorkaufsrecht zu zahlen ist, nicht aus, um die Erbschaftspassiven zu decken, so wird der Übernahmepreis entsprechend erhöht, höchstens aber bis zum Verkehrswert.
+über das Vorkaufsrecht zu zahlen ist, nicht aus, um die Erbschaftspassiven zu
+decken, so wird der Übernahmepreis entsprechend erhöht, höchstens aber bis zum
+Verkehrswert.
 
 3. Abschnitt: Gewinnanspruch der Miterben
 Art. 28
@@ -674,12 +683,19 @@ Bst. a);
 
 d.17 der Übergang von einer landwirtschaftlichen zu einer nichtlandwirtschaftlichen Nutzung; kein solcher Übergang liegt vor, wenn der Erbe, der ein
 landwirtschaftliches Gewerbe nach Artikel 28 übernommen und es während
-mindestens zehn Jahren selber bewirtschaftet hat, die Betriebsführung aufgibt und in einer zum Gewerbe gehörenden Wohnung verbleibt.
-2 Massgebend für den Zeitpunkt der Veräusserung sind:
-
 17
 
 10
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4123 4126; BBl 2002 4721).
+
+Bäuerliches Bodenrecht
+
+211.412.11
+
+mindestens zehn Jahren selber bewirtschaftet hat, die Betriebsführung aufgibt und in einer zum Gewerbe gehörenden Wohnung verbleibt.
+2 Massgebend für den Zeitpunkt der Veräusserung sind:
 
 a.
 
@@ -689,13 +705,6 @@ b.
 
 die Einleitung des Enteignungsverfahrens;
 
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
-
-Bäuerliches Bodenrecht
-
-211.412.11
-
 c.
 
 die Einleitung des Verfahrens für die Zuweisung eines landwirtschaftlichen
@@ -704,7 +713,8 @@ Grundstücks zu einer Bauzone;
 d.
 
 bei Zweckentfremdung das Geschäft, mit welchem dem Berechtigten die
-nichtlandwirtschaftliche Nutzung erlaubt wird, oder die Handlung des Eigentümers, welche die Nutzungsänderung bewirkt.
+nichtlandwirtschaftliche Nutzung erlaubt wird, oder die Handlung des
+Eigentümers, welche die Nutzungsänderung bewirkt.
 
 Art. 30
 
@@ -734,7 +744,8 @@ Gewinn
 1 Der
 
 Gewinn entspricht der Differenz zwischen dem Veräusserungs- und dem
-Anrechnungswert. Wertvermehrende Aufwendungen am landwirtschaftlichen Gewerbe oder Grundstück kann der Erbe zum Zeitwert abziehen.
+Anrechnungswert. Wertvermehrende Aufwendungen am landwirtschaftlichen
+Gewerbe oder Grundstück kann der Erbe zum Zeitwert abziehen.
 
 2 Bei Zuweisung eines landwirtschaftlichen Grundstücks zu einer Bauzone wird für
 
@@ -743,16 +754,24 @@ innert 15 Jahren keine Veräusserung erfolgt.
 3 Bei der Zweckentfremdung beträgt der Gewinn das Zwanzigfache des tatsäch-
 
 lichen oder möglichen jährlichen Ertrags der nichtlandwirtschaftlichen Nutzung.
-4 Der Erbe kann für jedes volle Jahr, während dessen das landwirtschaftliche Ge-
+4 Der
 
-werbe oder Grundstück in seinem Eigentum stand, zwei Hundertstel vom Gewinn
+Erbe kann für jedes volle Jahr, während dessen das landwirtschaftliche
+Gewerbe oder Grundstück in seinem Eigentum stand, zwei Hundertstel vom Gewinn
 abziehen (Besitzesdauerabzug).
+
 5 Sofern dies für den Veräusserer günstiger ist, wird der Gewinnberechnung an
 
 Stelle des Besitzesdauerabzugs ein erhöhter Anrechnungswert zugrunde gelegt. Der
 Anrechnungswert wird um den Prozentsatz erhöht, um den der Ertragswert infolge
 Änderung der Bemessungsgrundlagen zugenommen hat.
+
+11
+
+211.412.11
 Art. 32
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Abzug für Realersatz
 
@@ -762,13 +781,6 @@ benes landwirtschaftliches Gewerbe weiterzuführen, oder erwirbt er als Ersatz f
 das veräusserte Gewerbe ein anderes landwirtschaftliches Gewerbe in der Schweiz,
 so darf er vom Veräusserungspreis den Erwerbspreis für einen ertragsmässig gleichwertigen Ersatz abziehen. Der dabei bezahlte Preis darf nicht übersetzt sein
 (Art. 66).
-
-11
-
-211.412.11
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 Ein Abzug ist nur dann zulässig, wenn der Kauf in den zwei Jahren vor oder nach
 
 der Veräusserung oder innerhalb fünf Jahren nach der Enteignung stattgefunden hat.
@@ -810,6 +822,13 @@ Zeitpunkt der Vormerkung an dinglich wirksam wird.
 3 Die Vormerkung erfolgt auf einseitiges Begehren des Berechtigten. Der Grund-
 
 buchverwalter macht dem Eigentümer von der erfolgten Vormerkung Mitteilung.
+
+12
+
+Bäuerliches Bodenrecht
+
+211.412.11
+
 4 Die vorläufige Eintragung fällt dahin, wenn der Miterbe nicht innert dreier Monate
 
 seit Kenntnis der Veräusserung des Gewerbes oder Grundstücks die definitive Eintragung des Pfandrechts verlangt. Im Übrigen gelten die Bestimmungen des Zivilgesetzbuches18 über das Pfandrecht der Handwerker und Unternehmer.
@@ -819,16 +838,6 @@ Aufhebung oder Änderung des Gewinnanspruchs
 
 Der gesetzliche Gewinnanspruch kann durch schriftliche Vereinbarung aufgehoben
 oder geändert werden.
-
-18
-
-12
-
-SR 210
-
-Bäuerliches Bodenrecht
-
-211.412.11
 
 2. Kapitel:
 Aufhebung von vertraglich begründetem gemeinschaftlichem Eigentum
@@ -865,6 +874,11 @@ Anrechnungswert
 1 Bei der Auflösung von Mit- oder Gesamteigentum gelten folgende Anrechnungs-
 
 werte:
+
+18
+19
+20
+
 a.
 
 für ein landwirtschaftliches Gewerbe: der Ertragswert; für die Erhöhung des
@@ -876,21 +890,10 @@ für ein landwirtschaftliches Grundstück:
 1. für den Boden: der doppelte Ertragswert,
 2. für Gebäude und Anlagen: die Erstellungskosten abzüglich Abschreibungen, mindestens aber der doppelte Ertragswert.20
 
-2 Bei der Auflösung von Mit- oder Gesamteigentum unter Ehegatten, die dem Güter-
-
-stand der Errungenschaftsbeteiligung unterstehen, bleibt Artikel 213 des Zivilgesetzbuches21 über die Erhöhung des Ertragswerts vorbehalten.
-3 Bei der Auflösung einer Gütergemeinschaft kann der Anrechnungswert angemes-
-
-sen erhöht werden, wenn die besonderen Umstände nach Artikel 213 des Zivilgesetzbuches dies rechtfertigen.
-
-19
-20
-21
-
+SR 210
 SR 210
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4123 4126; BBl 2002 4721).
-SR 210
 
 13
 
@@ -898,6 +901,12 @@ SR 210
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+2 Bei der Auflösung von Mit- oder Gesamteigentum unter Ehegatten, die dem Güter-
+
+stand der Errungenschaftsbeteiligung unterstehen, bleibt Artikel 213 des Zivilgesetzbuches21 über die Erhöhung des Ertragswerts vorbehalten.
+3 Bei der Auflösung einer Gütergemeinschaft kann der Anrechnungswert angemes-
+
+sen erhöht werden, wenn die besonderen Umstände nach Artikel 213 des Zivilgesetzbuches dies rechtfertigen.
 4 Die Mit- oder Gesamteigentümer, denen das landwirtschaftliche Gewerbe oder
 Grundstück nicht zugewiesen worden ist, haben bei einer späteren Veräusserung
 Anspruch auf den Gewinn nach den Bestimmungen über den Gewinnanspruch der
@@ -927,14 +936,28 @@ Zustimmung des Ehegatten
 
 1 Der Eigentümer kann ein landwirtschaftliches Gewerbe, das er zusammen mit sei-
 
-nem Ehegatten bewirtschaftet, oder einen Miteigentumsanteil daran nur mit Zustimmung des Ehegatten veräussern.
+nem Ehegatten bewirtschaftet, oder einen Miteigentumsanteil daran nur mit
+Zustimmung des Ehegatten veräussern.
 2 Kann er diese Zustimmung nicht einholen oder wird sie ihm ohne triftigen Grund
 
 verweigert, so kann er den Richter anrufen.
 3 Zum Schutz der Wohnung der Familie bleibt Artikel 169 des Zivilgesetzbuches22
 
 vorbehalten.
+
+21
+22
+
+14
+
+SR 210
+SR 210
+
+Bäuerliches Bodenrecht
+
 Art. 41
+
+211.412.11
 
 Vertraglicher Gewinnanspruch und vertragliches Rückkaufsrecht
 
@@ -948,18 +971,6 @@ Gewinnanspruch der Miterben, sofern die Parteien nichts anderes vereinbart haben
 Verkehrswert veräussert, ohne dass ein Gewinnanspruch vereinbart worden ist, so
 bleiben zum Schutz der Erben die Bestimmungen über die Ausgleichung und die
 Herabsetzung (Art. 626–632 und Art. 522–533 ZGB23 vorbehalten. Die Klage auf
-22
-23
-
-14
-
-SR 210
-SR 210
-
-Bäuerliches Bodenrecht
-
-211.412.11
-
 Herabsetzung und Ausgleichung verjährt nicht, solange der Gewinn nicht fällig ist
 (Art. 30).
 3 Der Veräusserer kann mit dem Erwerber für den Fall, dass dieser die Selbstbewirt-
@@ -1001,8 +1012,17 @@ Vorkaufsfall
 Ein Verwandter kann das Vorkaufsrecht auch dann geltend machen, wenn ein landwirtschaftliches Gewerbe oder Grundstück:
 a.
 
+23
+
 in eine Gütergemeinschaft, eine Gesellschaft, eine Genossenschaft oder eine
 andere Körperschaft eingebracht wird;
+SR 210
+
+15
+
+211.412.11
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 b.
 
@@ -1019,13 +1039,7 @@ Art. 44
 Die Berechtigten können das Vorkaufsrecht an einem landwirtschaftlichen Gewerbe
 zum Ertragswert und an einem landwirtschaftlichen Grundstück zum doppelten
 Ertragswert geltend machen.
-
-15
-
-211.412.11
 Art. 45
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Gemeinschaftliches Eigentum
 
@@ -1038,9 +1052,10 @@ Berechtigte im gleichen Rang
 1 Machen mehrere Berechtigte im gleichen Rang ein Vorkaufsrecht geltend, so kann
 
 der Veräusserer denjenigen bezeichnen, der in den Kaufvertrag eintreten soll.
-2 Verzichtet der Veräusserer darauf, so sind die persönlichen Verhältnisse der Be-
+2 Verzichtet
 
-rechtigten für die Zuweisung eines landwirtschaftlichen Gewerbes massgebend.
+der Veräusserer darauf, so sind die persönlichen Verhältnisse der
+Berechtigten für die Zuweisung eines landwirtschaftlichen Gewerbes massgebend.
 
 3. Abschnitt: Vorkaufsrecht des Pächters
 Art. 47
@@ -1063,10 +1078,23 @@ die gesetzliche Mindestpachtdauer nach den Bestimmungen des Bundesgesetzes vom 4
 gegenstand ein Vorkaufsrecht, wenn:25
 a.
 
+24
+25
+
+16
+
 die gesetzliche Mindestpachtdauer nach den Bestimmungen des Bundesgesetzes vom 4. Oktober 1985 über die landwirtschaftliche Pacht abgelaufen
 ist und
 
+SR 221.213.2
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4123 4126; BBl 2002 4721).
+
+Bäuerliches Bodenrecht
+
 b.
+
+211.412.11
 
 der Pächter Eigentümer eines landwirtschaftlichen Gewerbes ist oder wirtschaftlich über ein solches verfügt und das gepachtete Grundstück im ortsüblichen Bewirtschaftungsbereich dieses Gewerbes liegt.
 
@@ -1080,22 +1108,6 @@ Verzicht auf das Vorkaufsrecht
 
 eines bestimmten bevorstehenden Vorkaufsfalls verzichten. Er hat seinen Verzicht in
 einer öffentlichen Urkunde zu erklären; diese hat die wesentlichen Bestimmungen
-24
-25
-26
-
-16
-
-SR 221.213.2
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
-
-Bäuerliches Bodenrecht
-
-211.412.11
-
 des Vertrags zu enthalten, der zwischen dem Verkäufer und dem Dritten abgeschlossen werden soll.
 2 Der Verzicht wird unwirksam, wenn der Kaufvertrag zwischen dem Verkäufer und
 
@@ -1124,26 +1136,27 @@ jeder andere Miteigentümer nach Artikel 682 des Zivilgesetzbuches27.
 2 Wird ein Miteigentumsanteil an einem landwirtschaftlichen Grundstück veräussert,
 
 so haben daran in folgender Rangordnung ein Vorkaufsrecht:
+
+26
+27
+
 1.
 
-jeder Miteigentümer, der bereits Eigentümer eines landwirtschaftlichen Gewerbes ist oder über ein solches wirtschaftlich verfügt und das Grundstück
-im ortsüblichen Bewirtschaftungsbereich dieses Gewerbes liegt;
+jeder Miteigentümer, der bereits Eigentümer eines landwirtschaftlichen
+Gewerbes ist oder über ein solches wirtschaftlich verfügt und das Grundstück im ortsüblichen Bewirtschaftungsbereich dieses Gewerbes liegt;
 
 2.
 
-jeder Nachkomme und der Pächter, unter den Voraussetzungen, zu den Bedingungen und in der Rangfolge, die für das Vorkaufsrecht an einem landwirtschaftlichen Grundstück gelten;
+jeder Nachkomme und der Pächter, unter den Voraussetzungen, zu den
+Bedingungen und in der Rangfolge, die für das Vorkaufsrecht an einem
+landwirtschaftlichen Grundstück gelten;
 
 3.
 
 jeder andere Miteigentümer nach Artikel 682 des Zivilgesetzbuches.
 
-3 Der Miteigentümer, der ein landwirtschaftliches Gewerbe zur Selbstbewirtschaf-
-
-tung oder ein landwirtschaftliches Grundstück im ortsüblichen Bewirtschaftungsbereich des Gewerbes beansprucht, kann das Vorkaufsrecht geltend machen an
-einem landwirtschaftlichen Gewerbe zum Ertragswert und an einem landwirtschaftlichen Grundstück zum doppelten Ertragswert.
-
-27
-
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4123 4126; BBl 2002 4721).
 SR 210
 
 17
@@ -1151,6 +1164,11 @@ SR 210
 211.412.11
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+3 Der Miteigentümer, der ein landwirtschaftliches Gewerbe zur Selbstbewirtschaf-
+
+tung oder ein landwirtschaftliches Grundstück im ortsüblichen Bewirtschaftungsbereich des Gewerbes beansprucht, kann das Vorkaufsrecht geltend machen an
+einem landwirtschaftlichen Gewerbe zum Ertragswert und an einem landwirtschaftlichen Grundstück zum doppelten Ertragswert.
 
 5. Abschnitt:
 Gemeinsame Bestimmungen zu den bundesrechtlichen
@@ -1193,7 +1211,18 @@ Gewinnanspruch des Veräusserers
 veräussert er es weiter, so hat der Veräusserer, gegen den das Vorkaufsrecht ausgeübt wurde, Anspruch auf den Gewinn.
 2 Die Bestimmungen über den Gewinnanspruch der Miterben gelten sinngemäss.
 
+28
+
+18
+
+Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4123 4126; BBl 2002 4721).
+
+Bäuerliches Bodenrecht
+
 Art. 54
+
+211.412.11
 
 Sicherung der Selbstbewirtschaftung; Veräusserungsverbot
 
@@ -1205,22 +1234,14 @@ nur mit Zustimmung des Verkäufers veräussern.
 
 a.
 
-28
-
-18
-
-ein Nachkomme das landwirtschaftliche Gewerbe erwirbt, der es selber bewirtschaften will und dafür als geeignet erscheint;
-Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
-
-Bäuerliches Bodenrecht
-
-211.412.11
+ein Nachkomme das landwirtschaftliche Gewerbe erwirbt, der es selber
+bewirtschaften will und dafür als geeignet erscheint;
 
 b.
 
-der Eigentümer das landwirtschaftliche Gewerbe dem Gemeinwesen zur Erfüllung einer öffentlichen Aufgabe gemäss Artikel 65 veräussert oder wenn
-es ihm zwangsweise entzogen wird;
+der Eigentümer das landwirtschaftliche Gewerbe dem Gemeinwesen zur
+Erfüllung einer öffentlichen Aufgabe gemäss Artikel 65 veräussert oder
+wenn es ihm zwangsweise entzogen wird;
 
 c.
 
@@ -1239,8 +1260,9 @@ wirtschaftliche Gewerbe selber bewirtschaften will und dafür als geeignet ersch
 kann das Rückkaufsrecht selbständig geltend machen.
 3 Wird das Rückkaufsrecht ausgeübt, so hat der Eigentümer Anspruch auf den Preis,
 
-zu dem er das landwirtschaftliche Gewerbe übernommen hat. Er hat zudem Anspruch auf Entschädigung für die wertvermehrenden Aufwendungen; diese sind zum
-Zeitwert zu berechnen.
+zu dem er das landwirtschaftliche Gewerbe übernommen hat. Er hat zudem
+Anspruch auf Entschädigung für die wertvermehrenden Aufwendungen; diese sind
+zum Zeitwert zu berechnen.
 4 Das Rückkaufsrecht erlischt drei Monate nachdem der Berechtigte von der Auf-
 
 gabe der Selbstbewirtschaftung Kenntnis erhalten hat, spätestens aber zwei Jahre
@@ -1259,8 +1281,9 @@ Selbstbewirtschaftung übernehmen will, der dafür als geeignet erscheint;
 
 c.
 
-der Eigentümer das landwirtschaftliche Gewerbe dem Gemeinwesen zur Erfüllung einer öffentlichen Aufgabe gemäss Artikel 65 veräussert oder wenn
-es ihm zwangsweise entzogen wird;
+der Eigentümer das landwirtschaftliche Gewerbe dem Gemeinwesen zur
+Erfüllung einer öffentlichen Aufgabe gemäss Artikel 65 veräussert oder
+wenn es ihm zwangsweise entzogen wird;
 
 d.
 
@@ -1321,17 +1344,12 @@ mit landwirtschaftlichen Gewerben und Grundstücken
 Realteilung landwirtschaftlicher Gewerbe und Zerstückelung
 landwirtschaftlicher Grundstücke
 Art. 58
+1 Von
 
 Realteilungs- und Zerstückelungsverbot
 
-1 Von
-
 landwirtschaftlichen Gewerben dürfen nicht einzelne Grundstücke oder
 Grundstücksteile abgetrennt werden (Realteilungsverbot).
-
-2 Landwirtschaftliche Grundstücke dürfen nicht in Teilstücke unter 25 Aren aufge-
-
-teilt werden (Zerstückelungsverbot). Für Rebgrundstücke beträgt diese Mindestfläche 10 Aren. Die Kantone können grössere Mindestflächen festlegen.
 
 20
 
@@ -1339,6 +1357,9 @@ Bäuerliches Bodenrecht
 
 211.412.11
 
+2 Landwirtschaftliche Grundstücke dürfen nicht in Teilstücke unter 25 Aren aufge-
+
+teilt werden (Zerstückelungsverbot). Für Rebgrundstücke beträgt diese Mindestfläche 15 Aren. Die Kantone können grössere Mindestflächen festlegen.29
 3 Landwirtschaftliche Gewerbe und Grundstücke dürfen zudem nicht in Miteigen-
 
 tumsanteile von weniger als einem Zwölftel aufgeteilt werden.
@@ -1372,7 +1393,7 @@ Bewilligung von Ausnahmen
 1
 
 Die kantonale Bewilligungsbehörde bewilligt Ausnahmen vom Realteilungs- und
-Zerstückelungsverbot, wenn:29
+Zerstückelungsverbot, wenn:30
 a.
 
 das landwirtschaftliche Gewerbe oder Grundstück in einen Teil innerhalb
@@ -1380,28 +1401,26 @@ und in einen Teil ausserhalb des Geltungsbereiches dieses Gesetzes aufgeteilt wi
 
 b.
 
-...30
+…31
 
-c.31
-
-Grundstücke oder Grundstücksteile eines landwirtschaftlichen Gewerbes mit
+c.32 Grundstücke oder Grundstücksteile eines landwirtschaftlichen Gewerbes mit
 oder ohne Aufpreis gegen Land, Gebäude oder Anlagen getauscht werden,
 die für den Betrieb des Gewerbes günstiger liegen oder geeigneter sind;
-
 d.
 
 der abzutrennende Teil der einmaligen Arrondierung eines nichtlandwirtschaftlichen Grundstücks ausserhalb der Bauzone dient. Das nichtlandwirtschaftliche Grundstück darf dadurch höchstens um 1000 m2vergrössert werden;
 
-e.32 ein landwirtschaftliches Gebäude mit notwendigem Umschwung, das zur
+e.33 ein landwirtschaftliches Gebäude mit notwendigem Umschwung, das zur
 Bewirtschaftung eines landwirtschaftlichen Gewerbes oder Grundstücks
-nicht mehr benötigt wird, zwecks zonenkonformer Verwendung an den Eigentümer eines benachbarten landwirtschaftlichen Gewerbes oder Grundstücks übertragen werden soll und dadurch die Erstellung einer Baute vermieden werden kann, die nach Artikel 16a des Raumplanungsgesetzes vom
-22. Juni 197933 bewilligt werden müsste;
+nicht mehr benötigt wird, zwecks zonenkonformer Verwendung an den
 29
 30
 31
 32
 33
 
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585 3586; BBl 2006 6337).
 Fassung gemäss Ziff. II des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
 (AS 2000 2042 2046; BBl 1996 III 513).
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
@@ -1410,7 +1429,6 @@ Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 3009 3011; BBl 1996 IV 1).
 Eingefügt durch Ziff. II des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
 (AS 2000 2042 2046; BBl 1996 III 513).
-SR 700
 
 21
 
@@ -1418,13 +1436,15 @@ SR 700
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-f.34 auf dem abzutrennenden Teil ein Baurecht zu Gunsten des Pächters des
+Eigentümer eines benachbarten landwirtschaftlichen Gewerbes oder Grundstücks übertragen werden soll und dadurch die Erstellung einer Baute vermieden werden kann, die nach Artikel 16a des Raumplanungsgesetzes vom
+22. Juni 197934 bewilligt werden müsste;
+f.35 auf dem abzutrennenden Teil ein Baurecht zu Gunsten des Pächters des
 landwirtschaftlichen Gewerbes errichtet werden soll;
-g.35 die finanzielle Existenz der bäuerlichen Familie stark gefährdet ist und durch
+g.36 die finanzielle Existenz der bäuerlichen Familie stark gefährdet ist und durch
 die Veräusserung von Grundstücken oder Grundstücksteilen eine drohende
 Zwangsverwertung abgewendet werden kann; oder
-h.36 eine öffentliche oder im öffentlichen Interesse liegende Aufgabe erfüllt werden soll;
-i.37 die Abtrennung erfolgt, um ein dem gemeinschaftlichen Betrieb dienendes
+h.37 eine öffentliche oder im öffentlichen Interesse liegende Aufgabe erfüllt werden soll;
+i.38 die Abtrennung erfolgt, um ein dem gemeinschaftlichen Betrieb dienendes
 Ökonomiegebäude oder eine entsprechende Anlage zu errichten.
 2 Die Behörde bewilligt ferner eine Ausnahme vom Realteilungsverbot, wenn:
 
@@ -1442,7 +1462,7 @@ und
 
 c.
 
-der Ehegatte, der das Gewerbe zusammen mit dem Eigentümer bewirtschaftet hat, der Realteilung zustimmt.38
+der Ehegatte, der das Gewerbe zusammen mit dem Eigentümer bewirtschaftet hat, der Realteilung zustimmt.39
 
 2. Kapitel:
 Erwerb von landwirtschaftlichen Gewerben und Grundstücken
@@ -1454,19 +1474,17 @@ Grundsatz
 
 dazu eine Bewilligung.
 2 Die Bewilligung wird erteilt, wenn kein Verweigerungsgrund vorliegt.
-3 Als Erwerb gilt die Eigentumsübertragung sowie jedes andere Rechtsgeschäft, das
-
-wirtschaftlich einer Eigentumsübertragung gleichkommt.
-
 34
-
 35
+
 36
 37
 38
+39
 
 22
 
+SR 700
 Eingefügt durch Ziff. I des BG vom 26. Juni 1998 (AS 1998 3009; BBl 1996 IV 1).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4123 4126; BBl 2002 4721).
@@ -1481,9 +1499,12 @@ Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 1999
 
 Bäuerliches Bodenrecht
 
-Art. 62
-
 211.412.11
+
+3 Als Erwerb gilt die Eigentumsübertragung sowie jedes andere Rechtsgeschäft, das
+
+wirtschaftlich einer Eigentumsübertragung gleichkommt.
+Art. 62
 
 Ausnahmen
 
@@ -1510,15 +1531,9 @@ e.
 im Rahmen einer Enteignung oder einer Bodenverbesserung, bei der eine
 Behörde mitwirkt;
 
-f.
-
-zum Zweck der Grenzbereinigung;
-
-g.39
-
-beim Übergang von Eigentum durch Fusion oder Spaltung nach dem Fusionsgesetz vom 3. Oktober 200340, wenn die Aktiven des übertragenden oder
+f.40 zum Zweck der Grenzbereinigung oder der Grenzverbesserung;
+g.41 beim Übergang von Eigentum durch Fusion oder Spaltung nach dem Fusionsgesetz vom 3. Oktober 200342, wenn die Aktiven des übertragenden oder
 des übernehmenden Rechtsträgers nicht zur Hauptsache aus einem landwirtschaftlichen Gewerbe oder aus landwirtschaftlichen Grundstücken bestehen.
-
 Art. 63
 
 Verweigerungsgründe
@@ -1536,7 +1551,7 @@ ein übersetzter Preis vereinbart wurde;
 
 c.
 
-...41
+…43
 
 d.
 
@@ -1544,7 +1559,7 @@ das zu erwerbende Grundstück ausserhalb des ortsüblichen Bewirtschaftungsberei
 
 2 Der Verweigerungsgrund von Absatz 1 Buchstabe b ist unbeachtlich, wenn ein
 
-landwirtschaftliches Gewerbe oder Grundstück in einem Zwangsvollstreckungsverfahren erworben wird.42
+landwirtschaftliches Gewerbe oder Grundstück in einem Zwangsvollstreckungsverfahren erworben wird.44
 Art. 64
 
 Ausnahmen vom Prinzip der Selbstbewirtschaftung
@@ -1554,11 +1569,14 @@ Ausnahmen vom Prinzip der Selbstbewirtschaftung
 fehlender Selbstbewirtschaftung ist die Bewilligung zu erteilen, wenn der
 Erwerber einen wichtigen Grund nachweist, namentlich wenn:
 
-39
 40
 41
 42
+43
+44
 
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585 3586; BBl 2006 6337).
 Eingefügt durch Anhang Ziff. 1 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 SR 221.301
@@ -1572,13 +1590,13 @@ Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 1999
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-a.43 der Erwerb dazu dient, ein Gewerbe, das seit langem als Ganzes verpachtet
+a.45 der Erwerb dazu dient, ein Gewerbe, das seit langem als Ganzes verpachtet
 ist, als Pachtbetrieb zu erhalten, einen Pachtbetrieb strukturell zu verbessern
 oder einen Versuchs- oder Schulbetrieb zu errichten oder zu erhalten;
 b.
 
 der Erwerber über eine rechtskräftige Bewilligung für eine nach Artikel 24
-des Raumplanungsgesetzes vom 22. Juni 197944 zulässige nichtlandwirtschaftliche Nutzung des Bodens verfügt;
+des Raumplanungsgesetzes vom 22. Juni 197946 zulässige nichtlandwirtschaftliche Nutzung des Bodens verfügt;
 
 c.
 
@@ -1602,7 +1620,7 @@ f.
 trotz öffentlicher Ausschreibung zu einem nicht übersetzten Preis (Art. 66)
 kein Angebot eines Selbstbewirtschafters vorliegt;
 
-g.45 ein Gläubiger, der ein Pfandrecht am Gewerbe oder am Grundstück hat, dieses in einem Zwangsvollstreckungsverfahren erwirbt.
+g.47 ein Gläubiger, der ein Pfandrecht am Gewerbe oder am Grundstück hat, dieses in einem Zwangsvollstreckungsverfahren erwirbt.
 2 Die Bewilligung kann mit Auflagen erteilt werden.
 
 Art. 65
@@ -1614,7 +1632,8 @@ Erwerb durch das Gemeinwesen
 er:
 a.
 
-zur Erfüllung einer nach Plänen des Raumplanungsrechts vorgesehenen öffentlichen Aufgabe benötigt wird;
+zur Erfüllung einer nach Plänen des Raumplanungsrechts vorgesehenen
+öffentlichen Aufgabe benötigt wird;
 
 b.
 
@@ -1626,9 +1645,9 @@ die Leistung von Realersatz vorschreibt oder erlaubt.
 
 stabe a.
 
-43
-44
 45
+46
+47
 
 24
 
@@ -1646,8 +1665,14 @@ Art. 66
 
 Übersetzter Erwerbspreis
 
-Der Erwerbspreis gilt als übersetzt, wenn er die Preise für vergleichbare landwirtschaftliche Gewerbe oder Grundstücke in der betreffenden Gegend im Mittel der
+1 Der Erwerbspreis gilt als übersetzt, wenn er die Preise für vergleichbare landwirt-
+
+schaftliche Gewerbe oder Grundstücke in der betreffenden Gegend im Mittel der
 letzten fünf Jahre um mehr als 5 Prozent übersteigt.
+2 Die
+
+Kantone können in ihrer Gesetzgebung diesen Prozentsatz auf maximal
+15 Prozent erhöhen.48
 Art. 67
 
 Zwangsversteigerung
@@ -1662,7 +1687,7 @@ hebt die Steigerungsbehörde den Zuschlag auf und ordnet eine neue Versteigerung
 an.
 3 Der erste Ersteigerer haftet für die Kosten einer erneuten Versteigerung.
 
-Art. 6846
+Art. 6849
 Art. 69
 
 Unzulässigkeit freiwilliger Versteigerung
@@ -1688,7 +1713,20 @@ falsche Angaben erschlichen hat.
 2 Sind seit der Eintragung des Rechtsgeschäfts im Grundbuch mehr als zehn Jahre
 
 vergangen, so kann der Entscheid nicht mehr widerrufen werden.
+
+48
+49
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585 3586; BBl 2006 6337).
+Aufgehoben durch Ziff. I des BG vom 26. Juni 1998 (AS 1998 3009; BBl 1996 IV 1).
+
+25
+
+211.412.11
 Art. 72
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Berichtigung des Grundbuchs
 
@@ -1696,16 +1734,6 @@ Berichtigung des Grundbuchs
 
 ligungsbehörde die Berichtigung des Grundbuchs an, nachdem sie ihren Entscheid
 widerrufen hat (Art. 71).
-46
-
-Aufgehoben durch Ziff. I des BG vom 26. Juni 1998 (AS 1998 3009; BBl 1996 IV 1).
-
-25
-
-211.412.11
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 Erfährt der Grundbuchverwalter nachträglich, dass ein Geschäft der Bewilligungs-
 
 pflicht unterliegt, so macht er die Bewilligungsbehörde darauf aufmerksam.
@@ -1714,7 +1742,7 @@ pflicht unterliegt, so macht er die Bewilligungsbehörde darauf aufmerksam.
 eine Berichtigung des Grundbuchs gemäss Absatz 1 nicht mehr möglich.
 4 Eine Berichtigung des Grundbuchs ist ferner ausgeschlossen, wenn dadurch Rechte
 
-gutgläubiger Dritter (Art. 973 ZGB47) verletzt würden. Die Bewilligungsbehörde
+gutgläubiger Dritter (Art. 973 ZGB50) verletzt würden. Die Bewilligungsbehörde
 erkundigt sich vor ihrem Entscheid beim Grundbuchverwalter darüber, ob solche
 Rechte bestehen.
 
@@ -1727,7 +1755,7 @@ Belastungsgrenze
 
 pfandrechten belastet werden. Die Belastungsgrenze entspricht der Summe des um
 35 Prozent erhöhten landwirtschaftlichen Ertragswerts und des Ertragswerts der
-nichtlandwirtschaftlichen Teile.48
+nichtlandwirtschaftlichen Teile.51
 2 Die Belastungsgrenze muss beachtet werden für:
 
 a.
@@ -1740,27 +1768,25 @@ die Bestellung eines Faustpfandes an einem Grundpfandtitel;
 
 c.
 
-die Wiederbelehnung eines abbezahlten Grundpfandtitels, über den der Eigentümer verfügen kann (Eigentümerschuldbrief).
+die Wiederbelehnung eines abbezahlten Grundpfandtitels, über den der
+Eigentümer verfügen kann (Eigentümerschuldbrief).
 
 3 Massgebend für die Beurteilung, ob die Belastungsgrenze erreicht wird, ist die
 
-Summe der im Grundbuch eingetragenen, vorgemerkten und angemerkten Grundpfandrechte. Nicht mitgezählt werden die Grundpfandrechte nach Artikel 75 Absatz 1.49
+Summe der im Grundbuch eingetragenen, vorgemerkten und angemerkten Grundpfandrechte. Nicht mitgezählt werden die Grundpfandrechte nach Artikel 75
+Absatz 1.52
 Art. 74
 
 Gesamtpfandrechte
 
 1 Wird für eine Forderung ein Grundpfand auf mehreren Grundstücken errichtet
 
-(Gesamtpfand; Art. 798 Abs. 1 ZGB50 ), so darf jedes Grundstück bis zum Betrag
+(Gesamtpfand; Art. 798 Abs. 1 ZGB53), so darf jedes Grundstück bis zum Betrag
 belastet werden, der der Summe der Belastungsgrenzen der verpfändeten Grundstücke entspricht.
-2 Die Errichtung eines Gesamtpfandrechtes auf Grundstücken, die diesem Gesetz
-
-unterstehen, und solchen, die diesem Gesetz nicht unterstehen, ist nicht zulässig.
-
-47
-48
-49
 50
+51
+52
+53
 
 26
 
@@ -1773,9 +1799,12 @@ SR 210
 
 Bäuerliches Bodenrecht
 
-Art. 75
-
 211.412.11
+
+2 Die Errichtung eines Gesamtpfandrechtes auf Grundstücken, die diesem Gesetz
+
+unterstehen, und solchen, die diesem Gesetz nicht unterstehen, ist nicht zulässig.
+Art. 75
 
 Ausnahmen von der Belastungsgrenze
 
@@ -1783,18 +1812,15 @@ Ausnahmen von der Belastungsgrenze
 
 a.
 
-die gesetzlichen Grundpfandrechte nach den Artikeln 808 und 810 des Zivilgesetzbuches51 sowie die gesetzlichen Grundpfandrechte nach kantonalem
+die gesetzlichen Grundpfandrechte nach den Artikeln 808 und 810 des Zivilgesetzbuches54 sowie die gesetzlichen Grundpfandrechte nach kantonalem
 öffentlichen Recht (Art. 836 ZGB);
 
 b.
 
 Grundpfandrechte für Bodenverbesserungen (Art. 820 und 821 ZGB);
 
-c.52
-
-Grundpfandrechte zur Sicherung von Darlehen, die nach dem Landwirtschaftsgesetz vom 29. April 199853 als Betriebshilfe oder Investitionskredite
+c.55 Grundpfandrechte zur Sicherung von Darlehen, die nach dem Landwirtschaftsgesetz vom 29. April 199856 als Betriebshilfe oder Investitionskredite
 gewährt werden;
-
 d.
 
 Grundpfandrechte zur Sicherung von Darlehen, die der Bund oder ein Kanton aufgrund der Gesetzgebung über die Wohnbauförderung gewährt oder
@@ -1811,7 +1837,8 @@ Absatz 1 Ziffer 1 des Zivilgesetzbuches dürfen ungeachtet der Belastungsgrenze 
 Grundbuch vorgemerkt werden.
 3 Durch Eintragung eines Grundpfandrechts nach Absatz 1 Buchstaben a und b wer-
 
-den bereits eingetragene Grundpfandrechte, die im Rang nachgehen, in ihrem Bestand nicht berührt.
+den bereits eingetragene Grundpfandrechte, die im Rang nachgehen, in ihrem
+Bestand nicht berührt.
 Art. 76
 
 Überschreitung der Belastungsgrenze
@@ -1831,13 +1858,10 @@ eine dritte Person dem Schuldner gewährt und das durch eine Genossenschaft, Sti
 2 Die kantonale Behörde kann ein Darlehen von Dritten, das durch ein die Belas-
 
 tungsgrenze übersteigendes Pfandrecht gesichert wird, unter Beachtung der Vorschriften nach den Artikeln 77 und 78 bewilligen.
-3 Der Grundbuchverwalter weist eine Anmeldung ab, die keine dieser Voraussetzun-
 
-gen erfüllt.
-
-51
-52
-53
+54
+55
+56
 
 SR 210
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
@@ -1847,9 +1871,13 @@ SR 910.1
 27
 
 211.412.11
-Art. 77
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+3 Der Grundbuchverwalter weist eine Anmeldung ab, die keine dieser Voraussetzun-
+
+gen erfüllt.
+Art. 77
 
 Gewährung von pfandgesicherten Darlehen
 
@@ -1899,7 +1927,6 @@ Zweck beim Grundbuchamt die Löschung zu beantragen.
 4 Der Pfandtitel darf dem Schuldner nicht herausgegeben werden, bevor die Erfor-
 
 dernisse nach Absatz 3 erfüllt sind.
-
 28
 
 Bäuerliches Bodenrecht
@@ -1916,7 +1943,9 @@ kantonalen Institutionen
 Statuten:
 a.
 
-vorsehen, Darlehen zu landwirtschaftlichen Zwecken unverzinslich zu gewähren oder solche Darlehen, wenn sie von Dritten gewährt werden, zu verbürgen oder zu verzinsen;
+vorsehen, Darlehen zu landwirtschaftlichen Zwecken unverzinslich zu
+gewähren oder solche Darlehen, wenn sie von Dritten gewährt werden, zu
+verbürgen oder zu verzinsen;
 
 b.
 
@@ -1995,7 +2024,7 @@ Bewilligungspflicht und allenfalls über das Gesuch entschieden ist.
 Grundbuchverwalter setzt eine Frist von 30 Tagen zur Einreichung eines
 Gesuchs um einen Entscheid über die Bewilligungspflicht oder um Bewilligungserteilung. Läuft die Frist unbenutzt ab oder wird die Bewilligung verweigert, so weist
 er die Anmeldung ab.
-Art. 8254
+Art. 8257
 
 Art. 83
 
@@ -2017,7 +2046,7 @@ Feststellungsverfügung
 
 Wer ein schutzwürdiges Interesse hat, kann von der Bewilligungsbehörde insbesondere feststellen lassen, ob:
 
-54
+57
 
 30
 
@@ -2043,7 +2072,8 @@ Art. 85
 Änderung eines Nutzungsplanes
 
 Wird bei der Überprüfung eines Nutzungsplanes im Sinne von Artikel 21 Absatz 2
-des Raumplanungsgesetzes vom 22. Juni 197955 auch ein landwirtschaftliches Gewerbe oder Grundstück erfasst, so kann ein hängiger Prozess oder ein hängiges
+des Raumplanungsgesetzes vom 22. Juni 197958 auch ein landwirtschaftliches
+Gewerbe oder Grundstück erfasst, so kann ein hängiger Prozess oder ein hängiges
 Verfahren auf Antrag eines Beteiligten bis zur Neufestsetzung der Nutzungszone,
 längstens aber für fünf Jahre, eingestellt werden.
 
@@ -2074,14 +2104,14 @@ Schätzung des Ertragswerts
 
 Berechtigten geschätzt. Bei geplanten Bauten oder Anlagen kann die Behörde eine
 vorläufige Schätzung vornehmen.
-1bis Wer berechtigt ist, die Schätzung des Ertragswerts zu verlangen, kann beantragen, dass das Inventar mit seinem Nutzwert geschätzt wird.56
+1bis Wer berechtigt ist, die Schätzung des Ertragswerts zu verlangen, kann beantragen, dass das Inventar mit seinem Nutzwert geschätzt wird.59
 2 Der Ertragswert kann auch von einem Experten geschätzt werden; eine solche
 
 Schätzung ist verbindlich, wenn die Behörde sie genehmigt hat.
 3 Die Schätzung des Ertragswerts können verlangen:
 
-55
-56
+58
+59
 
 a.
 
@@ -2113,12 +2143,12 @@ Ergänzungs- und Ausführungserlasse zum ZGB
 
 neuen Ertragswert mit; dabei muss sie auch angeben, welche Beträge auf den Wert
 der nichtlandwirtschaftlichen Teile entfallen. Sie gibt zudem den Nutzwert des
-Inventars an, wenn dieser geschätzt worden ist.57
+Inventars an, wenn dieser geschätzt worden ist.60
 
 2. Kapitel: Rechtsschutz
 Art. 88
 
-...58
+…61
 
 1 Gegen eine Verfügung aufgrund dieses Gesetzes (Art. 80 Abs. 1 und Art. 87) kann
 
@@ -2129,8 +2159,13 @@ erhoben werden.
 zeidepartement mitzuteilen.
 3 Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.59
-Art. 8960
+über die Bundesrechtspflege.62
+Art. 8963
+
+Beschwerde an das Bundesgericht
+
+Letztinstanzliche kantonale Beschwerdeentscheide unterliegen der Beschwerde in
+öffentlich-rechtlichen Angelegenheiten nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200564.
 
 6. Titel: Schlussbestimmungen
 1. Kapitel: Vollzug
@@ -2140,12 +2175,13 @@ Zuständigkeit der Kantone
 
 1 Die Kantone bezeichnen die Behörden, die zuständig sind:
 
-57
-58
-
-59
-
 60
+61
+
+62
+
+63
+64
 
 32
 
@@ -2157,26 +2193,28 @@ b.
 
 Entscheide der Bewilligungsbehörde gemäss Artikel 83 Absatz 3 anzufechten (Aufsichtsbehörde);
 
-c.
-
-eine Bewilligung nach Artikel 76 Absatz 2 für Darlehen zu erteilen, mit denen die Belastungsgrenze überschritten werden darf;
-
-d.
-
-eine Anmerkung nach Artikel 86 zu verlangen;
-
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4123 4126; BBl 2002 4721).
 Aufgehoben durch Ziff. I 5 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
 Eingefügt durch Ziff. I 5 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Aufgehoben durch Ziff. I 5 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585 3586; BBl 2006 6337).
+SR 173.110
 
 Bäuerliches Bodenrecht
 
 211.412.11
+
+c.
+
+eine Bewilligung nach Artikel 76 Absatz 2 für Darlehen zu erteilen, mit
+denen die Belastungsgrenze überschritten werden darf;
+
+d.
+
+eine Anmerkung nach Artikel 86 zu verlangen;
 
 e.
 
@@ -2189,7 +2227,7 @@ f.
 
 2 Kantonale Erlasse, die sich auf dieses Gesetz stützen, müssen dem Eidgenössi-
 
-schen Justiz- und Polizeidepartement zur Kenntnis gebracht werden.61
+schen Justiz- und Polizeidepartement zur Kenntnis gebracht werden.65
 Art. 91
 
 Zuständigkeit des Bundes
@@ -2197,7 +2235,7 @@ Zuständigkeit des Bundes
 1 Der Bundesrat erlässt die Vollzugsbestimmungen zu den Artikeln 10 Absatz 2 und
 
 86 Absatz 2.
-2 ...62
+2 …66
 3 Das Eidgenössische Justiz- und Polizeidepartement entscheidet über die Anerken-
 
 nung von Genossenschaften und Stiftungen des Privatrechts und von kantonalen
@@ -2208,23 +2246,21 @@ Art. 92
 
 Änderung bisherigen Rechts
 
-1. Das Zivilgesetzbuch63 wird wie folgt geändert:
+1. Das Zivilgesetzbuch67 wird wie folgt geändert:
 Art. 613a
-...
+…
 Art. 616
 Aufgehoben
 Art. 617
-...
+…
 Art. 619
-...
+…
 Art. 619bis–625bis
 Aufgehoben
-Art. 654a
-...
 
-61
-62
-63
+65
+66
+67
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4123 4126; BBl 2002 4721).
@@ -2238,22 +2274,24 @@ SR 210. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Art. 654a
+…
 Art. 682a
-...
+…
 Art. 798a
-...
+…
 Art. 848
-...
-2. Das Obligationenrecht64 wird wie folgt geändert:
+…
+2. Das Obligationenrecht68 wird wie folgt geändert:
 Art. 218
-...
+…
 Art. 218bis–218quinquies
 Aufgehoben
-3. Das Bundesgesetz vom 4. Oktober 198565 über die landwirtschaftliche Pacht
+3. Das Bundesgesetz vom 4. Oktober 198569 über die landwirtschaftliche Pacht
 wird wie folgt geändert:
 Art. 51 Abs. 1 zweiter Satz
-...
-4. Das Landwirtschaftsgesetz vom 3. Oktober 195166 wird wie folgt geändert:
+…
+4. Das Landwirtschaftsgesetz vom 3. Oktober 195170 wird wie folgt geändert:
 Art. 81
 Aufgehoben
 Art. 93
@@ -2262,23 +2300,23 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-64
-65
-66
-
-67
 68
+69
+70
+
+71
+72
 
 34
 
 a.
 
-das Bundesgesetz vom 12. Juni 195167 über die Erhaltung des bäuerlichen
+das Bundesgesetz vom 12. Juni 195171 über die Erhaltung des bäuerlichen
 Grundbesitzes;
 
 b.
 
-das Bundesgesetz vom 12. Dezember 194068 über die Entschuldung landwirtschaftlicher Heimwesen.
+das Bundesgesetz vom 12. Dezember 194072 über die Entschuldung landwirtschaftlicher Heimwesen.
 
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 221.213.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
@@ -2331,32 +2369,41 @@ Rechtsgeschäfte, die nach Inkrafttreten dieses Gesetzes beim Grundbuchamt angem
 
 den nach dem neuen Recht beurteilt, wenn das Rechtsgeschäft beim Inkrafttreten
 dieses Gesetzes noch nicht beim Grundbuchamt angemeldet war.
-Art. 95a69
+Art. 95a73
 
 Übergangsbestimmungen zur Änderung vom 20. Juni 2003
 
 Die übergangsrechtlichen Bestimmungen der Artikel 94 und 95 finden auch auf die
 Änderung vom 20. Juni 2003 Anwendung.
+Art. 95b74
+
+Übergangsbestimmung zur Änderung vom 5. Oktober 2007
+
+Die Artikel 94 und 95 gelten auch für die Änderung vom 5. Oktober 2007.
+
+73
+74
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4123 4126; BBl 2002 4721).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585 3586; BBl 2006 6337).
+
+35
+
+211.412.11
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 4. Kapitel: Referendum und Inkrafttreten
 Art. 96
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-69
+Datum des Inkrafttretens: 1. Januar 199475
 
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123 4126; BBl 2002 4721).
-
-35
-
-211.412.11
-Datum des Inkrafttretens: 1. Januar 199470
-
-70
+75
 
 36
 
 BRB vom 3. Febr. 1993 (AS 1993 1442).
-
-Ergänzungs- und Ausführungserlasse zum ZGB
