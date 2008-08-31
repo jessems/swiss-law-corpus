@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080801-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. August 2008)
+vom 7. Dezember 1998 (Stand am 1. September 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -951,9 +951,9 @@ Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539), Ziff. I der V vom 1. Mä
 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2507), Ziff. II 11 der V
 vom 28. Juni 2006 (AS 2006 2995), Ziff. II Abs. 1 der V vom 8. Nov. 2006 (AS 2006
 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III Abs. 1 der V
-vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V des EVD vom 22. Febr. 2008 (AS 2008
-711), Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559) und Ziff. I der V des BLW
-vom 22. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3689).
+vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008
+3559), Ziff. I der V des EVD vom 22. Aug. 2008 (AS 2008 4033) und der V des BLW
+vom 22. Aug. 2008, in Kraft seit 1. Sept. 2008 (AS 2008 4035)
 
 15
 
@@ -2241,8 +2241,8 @@ Tarif-Nr. Zollansatz
 0.25
 0.95
 28.35
-7.00 *
-11.00
+10.00 *
+12.00 *
 0.00
 
 Tarif-Nr. Zollansatz
@@ -2302,23 +2302,23 @@ Tarif-Nr. Zollansatz
 0.00
 4.00
 10.00
+10.00 *
+10.00 *
 7.00 *
-7.00 *
-6.00
-3.00
-6.00
+4.00 *
+8.00 *
 0.00
 43.00
-1.00
+8.00 *
 0.95
 3.35
 0.10
 0.95
 12.00
-8.00
-0.20 *
-9.00
-12.00 *
+10.00 *
+0.30 *
+10.00 *
+15.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2360,7 +2360,7 @@ Tarif-Nr. Zollansatz
 1103.1111
 
 0.00
-1.00
+8.00 *
 1.25
 0.00
 0.00
@@ -2377,22 +2377,22 @@ Tarif-Nr. Zollansatz
 8.00
 10.00
 0.00
+1.00 *
+1.00 *
 0.70 *
-0.70 *
-0.60
-0.20
-0.90
+0.25 *
+1.20 *
 45.90
 0.85
-0.10
+0.80 *
 0.00
 0.00
 0.95
 0.00
 0.35
-0.80
-12.00 *
-3.00
+1.00 *
+15.00 *
+10.00 *
 4.85
 
 Tarif-Nr. Zollansatz
@@ -2435,7 +2435,7 @@ Tarif-Nr. Zollansatz
 1103.1112
 
 11.00
-1.00
+8.00 *
 0.00
 0.35
 0.00
@@ -2455,10 +2455,10 @@ Tarif-Nr. Zollansatz
 40.00
 55.00
 51.50
-1.40
+1.85 *
 42.00
 0.00
-0.25
+2.00 *
 0.95
 3.35
 0.95
@@ -2466,9 +2466,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-9.00 *
-11.00
 12.00 *
+13.00 *
+15.00 *
 
 916.01
 
@@ -2651,16 +2651,16 @@ Tarif-Nr. Zollansatz
 1502.0011
 1504.1091
 
-12.00 *
-12.00
+15.00 *
+13.00 *
 1.00
-12.00 *
-14.00 *
-12.00 *
-18.00 *
-0.00
-2.00
+15.00 *
 17.00 *
+15.00 *
+21.00 *
+13.00 *
+2.00
+20.00 *
 82.70
 0.00
 6.00
@@ -2821,7 +2821,7 @@ Tarif-Nr. Zollansatz
 6.00
 14.00
 4.00
-0.00 *
+0.00
 0.00
 0.00
 
@@ -2885,15 +2885,15 @@ Tarif-Nr. Zollansatz
 1502.0019
 1504.3010
 
-6.00
+13.00 *
 10.00
+17.00 *
+13.00 *
+13.00
+16.00 *
+13.00
 14.00 *
-12.00
-13.00
-14.00
-13.00
-11.00 *
-14.00
+16.00 *
 60.90
 10.00
 12.00
@@ -2939,7 +2939,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 
 27
@@ -2984,7 +2984,7 @@ Tarif-Nr. Zollansatz
 15.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 34.00
@@ -2995,10 +2995,10 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
 7.00
-0.00
+1.00 *
 13.00
 12.00
 0.00
@@ -3051,14 +3051,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 14.00
-5.00 *
-5.00 *
+5.00
+5.00
 0.00
 1.00
-0.00
+1.00 *
 2.00
 0.00
-164.05 *
+164.25 *
 18.00
 0.00
 
@@ -3107,14 +3107,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 23.00
-5.00 *
+5.00
 0.00
 0.00
 0.00
 0.00
 6.00
 0.00
-3.50 *
+5.70 *
 24.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
@@ -3166,14 +3166,14 @@ Tarif-Nr. Zollansatz
 5.00
 0.00
 24.00
-9.00 *
+9.00
 0.00
 0.00
 0.00
 0.00
 3.00
-3.50 *
-3.50 *
+5.70 *
+5.70 *
 0.00
 
 916.01
@@ -3943,25 +3943,25 @@ je 100 kg brutto
 [1]
 (Fr.)
 
-37.00
-37.00
+30.00
+30.00
 18.70
 18.70
-37.00
-12.20
+30.00
+10.60
 61.00
-16.20
-33.90
-9.30
+14.10
+29.40
+8.80
 61.00
-33.90
-33.50
-15.00
-16.20
+29.40
+27.00
+10.90
+14.10
 18.70
 18.70
-20.50
-7.90
+16.30
+5.40
 10.00
 10.00
 
@@ -4018,14 +4018,8 @@ Ergänzender Text
 354.00
 
 2204. 2129
-2139
-2149
-2150
 
 300.00
-242.00
-245.00
-25.00 Keine GEB erforderlich [2]
 
 (je hl)
 
@@ -4048,9 +4042,15 @@ Ergänzender Text
 
 (Fr.)
 
+2139
+2149
+2150
 2929
 2939
 
+242.00
+245.00
+25.00 Keine GEB erforderlich [2]
 327.00
 108.00
 (je 100 kg brutto)
@@ -4099,6 +4099,12 @@ keine GEB erforderlich
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
+36
+
+916.01
+
+Agrareinfuhrverordnung
+
 20. Marktordnung Kasein
 Tarifnummer
 
@@ -4133,11 +4139,11 @@ Keine GEB erforderlich
 über die anwendbaren beweglichen Teilbeträge
 bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR 632.111.722.1) geregelt.
 
-36
+37
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Anhang 250
 (Art. 6)
@@ -4204,6 +4210,8 @@ Kartoffelprotein, zu Futterzwecken
 50
 51
 
+38
+
 Sojaschrot/-kuchen,
 zu Futterzwecken
 Dextrine und andere modifizierte
@@ -4251,12 +4259,9 @@ Fassung gemäss Ziff. I Abs. 2 der V vom 8. Nov. 2006, in Kraft seit 1. Juli 200
 (AS 2006 4845).
 SR 632.10 Anhang
 
-37
+Agrareinfuhrverordnung
 
 916.01
-
-Landwirtschaft
-
 Anhang 352
 (Art. 7)
 
@@ -4279,8 +4284,6 @@ Zolltarifnummer53 Warenbezeichnung
 52
 53
 54
-
-38
 
 Fr. je 100 kg
 
@@ -4415,7 +4418,9 @@ Fassung gemäss Ziff. I der V des EVD vom 16. Mai 2007, in Kraft seit 1. Juli 20
 SR 632.10 Anhang
 Zugleich Schwellenpreis
 
-Agrareinfuhrverordnung
+39
+
+916.01
 
 Zolltarifnummer
 
@@ -4424,6 +4429,24 @@ Zolltarifnummer
 4081
 4092
 5012
+
+1002.
+1003.
+1004.
+1005.
+1006.
+
+1007.
+1008.
+
+1101.
+
+55
+56
+
+40
+
+Fr. je 100 kg
 
 5092
 
@@ -4542,21 +4565,7 @@ Weizenfuttermehl
 
 1001.
 
-1002.
-1003.
-1004.
-1005.
-1006.
-
-1007.
-1008.
-
-1101.
-
-55
-56
-
-Fr. je 100 kg
+Warenbezeichnung
 
 Steinobst getrocknet
 Andere Früchte getrocknet
@@ -4572,21 +4581,17 @@ Andere, Früchte der Nr. 0813.4081 bis 0813.4099 enthaltend
 
 0901.
 
-Warenbezeichnung
+Landwirtschaft
 
-916.01
+Zugleich Schwellenpreis
+Zugleich Schwellenpreis
 
 39.00
 39.00
 50.00
 50.00
 
-Zugleich Schwellenpreis
-Zugleich Schwellenpreis
-
-39
-
-916.01
+Agrareinfuhrverordnung
 
 Zolltarifnummer
 
@@ -4634,12 +4639,8 @@ Zolltarifnummer
 
 1108.
 
-40
-
 1021
 2021
-
-Landwirtschaft
 
 Warenbezeichnung
 
@@ -4678,6 +4679,8 @@ Getreidekeime:
 zur Herstellung von Öl
 von Brotgetreide
 von anderem Getreide
+
+916.01
 
 Fr. je 100 kg
 
@@ -4761,7 +4764,9 @@ Reisstärke
 42.00
 44.00
 
-Agrareinfuhrverordnung
+41
+
+916.01
 
 Zolltarifnummer
 
@@ -4784,7 +4789,9 @@ Zolltarifnummer
 
 57
 
-916.01
+42
+
+Landwirtschaft
 
 Warenbezeichnung
 
@@ -4931,14 +4938,12 @@ Stroh verarbeitet
 1010
 1040
 
-48.00
-48.00
-
 Zugleich Schwellenpreis
 
-41
+48.00
+48.00
 
-916.01
+Agrareinfuhrverordnung
 
 Zolltarifnummer
 
@@ -4955,16 +4960,6 @@ Zolltarifnummer
 1505.
 
 1506.
-
-1509.
-1510.
-
-58
-59
-
-42
-
-Fr. je 100 kg
 
 Luzernenmehl
 Heu (Grossballen)
@@ -5053,7 +5048,13 @@ Andere (raffiniert)
 
 1508.
 
-Warenbezeichnung
+1509.
+1510.
+
+58
+59
+
+Fr. je 100 kg
 
 1010
 9011
@@ -5063,7 +5064,9 @@ Warenbezeichnung
 0019
 1507.
 
-Landwirtschaft
+Warenbezeichnung
+
+916.01
 
 1010
 9011
@@ -5084,6 +5087,7 @@ Erdnussölfraktionen mit höherem Schmelzpunkt (partiell
 hydriert/fraktioniert)
 Andere (raffiniert)
 
+66.00
 104.00
 84.00
 
@@ -5105,15 +5109,26 @@ Andere Öle aus Oliven, Mischungen
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
 
-66.00
+43
 
-Agrareinfuhrverordnung
+916.01
 
 Zolltarifnummer
 
 1511.
 
 1512.
+
+1515.
+
+1516.
+1517.
+
+1518.
+
+44
+
+Fr. je 100 kg
 
 Palmöl, roh
 Palmölfraktionen mit höherem Schmelzpunkt (fraktioniert)
@@ -5140,13 +5155,6 @@ Baumwollsamenöl, raffiniert
 1991
 2110
 2911
-
-1515.
-
-1516.
-1517.
-
-1518.
 
 104.00
 84.00
@@ -5236,7 +5244,7 @@ und Öle
 2991
 1514.
 
-Fr. je 100 kg
+Warenbezeichnung
 
 1010
 9011
@@ -5247,9 +5255,7 @@ Fr. je 100 kg
 2910
 1513.
 
-Warenbezeichnung
-
-916.01
+Landwirtschaft
 
 1110
 1910
@@ -5270,9 +5276,7 @@ Warenbezeichnung
 84.00
 66.00
 
-43
-
-916.01
+Agrareinfuhrverordnung
 
 Zolltarifnummer
 
@@ -5293,10 +5297,6 @@ Zolltarifnummer
 2304.
 2305.
 2306.
-
-44
-
-Warenbezeichnung
 
 Fr. je 100 kg
 
@@ -5433,12 +5433,9 @@ Raps- oder Rübsenschrot/-kuchen
 62
 63
 
-Landwirtschaft
+Warenbezeichnung
 
-Zugleich Schwellenpreis
-Zugleich Schwellenpreis
-Zugleich Schwellenpreis
-Zugleich Schwellenpreis
+916.01
 
 41.00
 57.00
@@ -5447,7 +5444,14 @@ Zugleich Schwellenpreis
 
 34.00
 
-Agrareinfuhrverordnung
+Zugleich Schwellenpreis
+Zugleich Schwellenpreis
+Zugleich Schwellenpreis
+Zugleich Schwellenpreis
+
+45
+
+916.01
 
 Zolltarifnummer
 
@@ -5467,6 +5471,8 @@ Zolltarifnummer
 0030
 0040
 
+Landwirtschaft
+
 Warenbezeichnung
 
 Andere:
@@ -5475,8 +5481,6 @@ Kokosnuss-, Kopraschrot/-kuchen
 Palmnuss- oder Palmkernschrot/-kuchen
 Maiskeimkuchen
 Andere
-
-916.01
 
 Fr. je 100 kg
 
@@ -5540,13 +5544,13 @@ Importrichtwerte plus/minus 3 Franken je 100 Kilogramm.
 
 64
 
-Zugleich Schwellenpreis
+46
 
-45
+Zugleich Schwellenpreis
 
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Anhang 465
 (Art. 10)
@@ -5588,8 +5592,6 @@ Tiere der Pferdegattung
 
 65
 
-46
-
 Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr
 (SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des BLW
 vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
@@ -5615,9 +5617,11 @@ der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V des BLW vom 14. Juni 2007
 Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V vom 14. März 2008
 (AS 2008 1797) und Ziff. I der V des EVD vom 7. Mai 2008 (AS 2008 2059) .
 
+47
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 2. Marktordnung Zucht- und Nutztiere und Rindersperma
 Nummer des
@@ -5745,15 +5749,15 @@ gattung
 05.2
 05.3
 
+48
+
 187
 
 770
 
-47
-
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Nummer des
 Zollkontingentes
@@ -5798,8 +5802,6 @@ Rindviehgattung
 
 Halalfleisch von Tieren der
 Schafgattung
-
-48
 
 2110
 2210
@@ -5849,9 +5851,11 @@ Schafgattung
 
 175
 
+49
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Nummer des
 Zollkontingentes
@@ -5934,17 +5938,17 @@ davon sogenanntes US-Style-Beef:
 
 05.711
 
+50
+
 2000
 [a]
 
 700
 [b]
 
-49
-
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Nummer des
 Zollkontingentes
@@ -6026,8 +6030,6 @@ Tarifnummern:
 
 06.2
 
-50
-
 [d] im Sinne einer Mindestmenge
 davon Pferdefleisch der folgenden Tarif- 0205. 0010
 nummern:
@@ -6060,9 +6062,11 @@ Dosen- und Kochschinken
 
 71
 
+51
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Nummer des
 Zollkontingentes
@@ -6106,6 +6110,10 @@ vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
 Schlachtschweine (Freizonen)
 
 66
+
+52
+
+SR 632.421.0
 
 1601. 0021
 1602. 4910
@@ -6157,13 +6165,9 @@ Schlachtschweine (Freizonen)
 8498
 [2]
 
-SR 632.421.0
-
-51
-
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Nummer des
 Zollkontingentes
@@ -6272,8 +6276,6 @@ Zollkontingentes
 07.41.1
 07.41.2
 
-52
-
 0405. 1011
 1091
 0405. 1011
@@ -6304,9 +6306,11 @@ ex
 [7]
 [8]
 
+53
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Nummer des
 Zollkontingentes
@@ -6373,11 +6377,11 @@ ex
 [7] in Milchäquivalenten: 26 240 Tonnen
 [8] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-53
+54
 
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 5. Marktordnung Eier und Eiprodukte
 Nummer des
@@ -6464,11 +6468,11 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-54
+55
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 7. Marktordnung Kartoffeln, inklusive Saatkartoffeln, sowie
 Kartoffelprodukte
@@ -6537,29 +6541,27 @@ Kartoffelprodukte
 
 4 000
 
-6 000
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 67
 68
 
+56
+
 gültig ab 5. Februar 2008
 gültig ab 7. Mai 2008
 
-55
+6 000
 
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 8. Marktordnung Gemüse
 Nummer des
 Zollkontingentes
 
 15
-
-56
 
 Erzeugnis
 
@@ -6631,12 +6633,14 @@ Zollkontingentes
 166 076
 [2]
 
-916.01
+57
 
-Agrareinfuhrverordnung
+916.01
 
 Nummer des
 Zollkontingentes
+
+Landwirtschaft
 
 Erzeugnis
 
@@ -6706,14 +6710,14 @@ Zollkontingentes
 9090
 ex
 
-57
+58
 
 916.01
 
+Agrareinfuhrverordnung
+
 Nummer des
 Zollkontingentes
-
-Landwirtschaft
 
 Erzeugnis
 
@@ -6782,14 +6786,14 @@ Zollkontingentes
 9061
 9070
 
-58
+59
 
 916.01
 
-Agrareinfuhrverordnung
-
 Nummer des
 Zollkontingentes
+
+Landwirtschaft
 
 Erzeugnis
 
@@ -6851,6 +6855,8 @@ Aprikosen, Kirschen, Pflaumen
 (einschliesslich Zwetschgen) und
 Schlehen, frisch
 
+60
+
 Tarifnummer(n)
 
 Umfang des
@@ -6888,16 +6894,14 @@ Zollkontingentes
 16 340
 [2]
 
-59
-
 916.01
+
+Agrareinfuhrverordnung
 
 Nummer des
 Zollkontingentes
 
 19
-
-Landwirtschaft
 
 Erzeugnis
 
@@ -7010,11 +7014,11 @@ ex
 
 240
 
-60
+61
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Nummer des
 Zollkontingentes
@@ -7115,17 +7119,17 @@ Ernährung
 1004. 0031
 1005. 9021
 
-70 000.00
-[2]
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-61
+62
+
+70 000.00
+[2]
 
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 13. Marktordnung Wein, Traubensaft und -most
 Nummer des
@@ -7226,11 +7230,11 @@ Kasein
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-62
+63
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Anhang 4a69
 (Art. 22a und 22b–22g)
@@ -7295,6 +7299,8 @@ Warenbezeichnung
 
 69
 
+64
+
 – – Mehl und Abfälle von Federn oder Federteilen:
 – – – zu Futterzwecken
 – – Garnelenschalen, auch gemahlen, zu Futterzwecken
@@ -7310,17 +7316,15 @@ Fische), Krebs- und Weichtiere, auch gemahlen, zu Futterzwecken
 Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
 (AS 2007 6225).
 
-63
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
 
 0708.
 0709.
 0712.
+
+916.01
 
 Warenbezeichnung
 
@@ -7420,13 +7424,13 @@ Wilczek:
 3911
 3912
 
-64
-
-Agrareinfuhrverordnung
-
-Tarifnummer
+65
 
 916.01
+
+Landwirtschaft
+
+Tarifnummer
 
 Warenbezeichnung
 
@@ -7464,6 +7468,8 @@ Warenbezeichnung
 3120
 3210
 3220
+
+66
 
 – – – – zur Herstellung von Bier
 – – – andere:
@@ -7522,11 +7528,7 @@ enthäutet:
 – – – zu Futterzwecken
 – – – zur Ölgewinnung
 
-65
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -7563,6 +7565,8 @@ Warenbezeichnung
 
 1003.
 
+916.01
+
 0010
 0020
 0030
@@ -7571,8 +7575,6 @@ Warenbezeichnung
 0069
 0070
 0080
-
-66
 
 Früchte, getrocknet, andere als solche der Nrn. 0801 bis 0806; Mischungen
 von getrockneten Früchten oder von Schalenfrüchten dieses Kapitels:
@@ -7629,7 +7631,11 @@ Gerste:
 – – zu Futterzwecken
 – – zu technischen Zwecken
 
-Agrareinfuhrverordnung
+67
+
+916.01
+
+Landwirtschaft
 
 Tarifnummer
 
@@ -7664,8 +7670,6 @@ Warenbezeichnung
 4020
 1007.
 
-916.01
-
 0010
 0030
 0040
@@ -7680,6 +7684,8 @@ Warenbezeichnung
 3010
 3030
 3040
+
+68
 
 Hafer:
 – zur Aussaat
@@ -7735,13 +7741,11 @@ Buchweizen, Hirse und Kanariensaat; anderes Getreide
 – – – zu Futterzwecken
 – – – zu technischen Zwecken
 
-67
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
+
+916.01
 
 Warenbezeichnung
 
@@ -7778,8 +7782,6 @@ Warenbezeichnung
 1932
 1991
 1993
-
-68
 
 – anderes Getreide:
 – – Triticale:
@@ -7837,11 +7839,13 @@ Grütze, Griess und Agglomerate in Form von Pellets, von Getreide:
 – – – – zur Herstellung von Braumalz oder Bier
 – – – – zu Futterzwecken
 
-Agrareinfuhrverordnung
-
-Tarifnummer
+69
 
 916.01
+
+Landwirtschaft
+
+Tarifnummer
 
 Warenbezeichnung
 
@@ -7880,6 +7884,8 @@ Warenbezeichnung
 3021
 3039
 3070
+
+70
 
 – Agglomerate in Form von Pellets:
 – – von Weizen:
@@ -7939,13 +7945,11 @@ technischen Zwecken:
 – – – andere
 – – zur Herstellung von Ölen oder Fetten zu Futterzwecken
 
-69
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
+
+916.01
 
 Warenbezeichnung
 
@@ -7978,8 +7982,6 @@ Warenbezeichnung
 1320
 1410
 1420
-
-70
 
 – – andere:
 – – – von Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder
@@ -8035,7 +8037,11 @@ Stärke; Inulin:
 – – – zur Herstellung von Bier
 – – – zu Futterzwecken
 
-Agrareinfuhrverordnung
+71
+
+916.01
+
+Landwirtschaft
 
 Tarifnummer
 
@@ -8072,14 +8078,14 @@ Warenbezeichnung
 2027
 1203.
 
-916.01
-
 0010
 0021
 0023
 0024
 0026
 0027
+
+72
 
 – – andere Stärke:
 – – – Reisstärke:
@@ -8136,15 +8142,13 @@ Kopra:
 – – – durch Extraktion
 – – – durch Pressen
 
-71
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
 
 1204.
+
+916.01
 
 Warenbezeichnung
 
@@ -8180,8 +8184,6 @@ Warenbezeichnung
 9054
 9056
 9057
-
-72
 
 Leinsamen, auch geschrotet:
 – zu Futterzwecken, andere als solche zur Ölgewinnung
@@ -8237,11 +8239,13 @@ Rübsen- oder Rapssamen, auch geschrotet:
 – – – – – durch Extraktion
 – – – – – durch Pressen
 
-Agrareinfuhrverordnung
-
-Tarifnummer
+73
 
 916.01
+
+Landwirtschaft
+
+Tarifnummer
 
 Warenbezeichnung
 
@@ -8278,6 +8282,8 @@ Warenbezeichnung
 5026
 5027
 9111
+
+74
 
 Sonnenblumensamen, auch geschrotet:
 – ungeschält:
@@ -8336,13 +8342,11 @@ Andere Ölsaaten und ölhaltige Früchte, auch geschrotet:
 – – – zu Futterzwecken, andere als solche zur Ölgewinnung
 – – – zur Ölgewinnung:
 
-73
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
+
+916.01
 
 Warenbezeichnung
 
@@ -8394,8 +8398,6 @@ ex
 
 9996
 9997
-
-74
 
 – – – – zu Futterzwecken
 – – – – zur Herstellung von Speiseöl:
@@ -8455,11 +8457,13 @@ ex
 – – – – – durch Extraktion
 – – – – – durch Pressen
 
-Agrareinfuhrverordnung
-
-Tarifnummer
+75
 
 916.01
+
+Landwirtschaft
+
+Tarifnummer
 
 Warenbezeichnung
 
@@ -8490,6 +8494,8 @@ Warenbezeichnung
 1010
 9011
 9019
+
+76
 
 Mehl von Ölsaaten oder ölhaltigen Früchten, ausgenommen Senfmehl:
 – von Sojabohnen:
@@ -8544,15 +8550,13 @@ auch agglomeriert in Form von Pellets:
 – – – Heu, roh
 – – – andere
 
-75
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
 
 1404.
+
+916.01
 
 Warenbezeichnung
 
@@ -8587,8 +8591,6 @@ Warenbezeichnung
 
 9011
 9091
-
-76
 
 Pflanzliche Erzeugnisse, anderweit weder genannt noch inbegriffen:
 – – Dattelkerne, Erzeugnisse und Abfälle davon, sowie Guarsplits, zu
@@ -8645,7 +8647,11 @@ Sojaöls liegt:
 – – andere:
 – – – zu Futterzwecken
 
-Agrareinfuhrverordnung
+77
+
+916.01
+
+Landwirtschaft
 
 Tarifnummer
 
@@ -8675,13 +8681,13 @@ Warenbezeichnung
 2110
 1513.
 
-916.01
-
 2910
 
 1110
 
 1911
+
+78
 
 Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch
 modifiziert:
@@ -8739,13 +8745,11 @@ auch raffiniert, aber nicht chemisch modifiziert:
 Kokosöls (Kopraöl) liegt:
 – – – – zu Futterzwecken
 
-77
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
+
+916.01
 
 Warenbezeichnung
 
@@ -8773,8 +8777,6 @@ Warenbezeichnung
 9021
 9031
 9091
-
-78
 
 – – – andere:
 – – – – zu Futterzwecken
@@ -8829,11 +8831,13 @@ modifiziert:
 – – andere:
 – – – zu Futterzwecken
 
-Agrareinfuhrverordnung
-
-Tarifnummer
+79
 
 916.01
+
+Landwirtschaft
+
+Tarifnummer
 
 Warenbezeichnung
 
@@ -8859,6 +8863,8 @@ Warenbezeichnung
 4011
 
 6022
+
+80
 
 Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, ganz oder
 teilweise hydriert, umgeestert, wiederverestert oder elaidiniert,
@@ -8915,11 +8921,7 @@ ausgenommen Invertzucker:
 – – – andere:
 – – – – zu Futterzwecken
 
-79
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -8948,6 +8950,8 @@ Warenbezeichnung
 
 .
 
+916.01
+
 1011
 1019
 2010
@@ -8956,8 +8960,6 @@ Warenbezeichnung
 
 1010
 3020
-
-80
 
 – andere, einschliesslich Invertzucker und andere Zucker und Zuckersirupe mit einem Gehalt an Fructose, auf die Trockensubstanz bezogen,
 von 50 Gewichtsprozent:
@@ -9010,11 +9012,13 @@ Form von Pellets:
 – von Weizen:
 – – zu Futterzwecken
 
-Agrareinfuhrverordnung
-
-Tarifnummer
+81
 
 916.01
+
+Landwirtschaft
+
+Tarifnummer
 
 Warenbezeichnung
 
@@ -9043,6 +9047,8 @@ Warenbezeichnung
 6010
 9011
 9021
+
+82
 
 – von anderem Getreide:
 – – von Reis:
@@ -9095,13 +9101,11 @@ ausgenommen solche der Nrn. 2304 oder 2305:
 – – andere:
 – – – zu Futterzwecken
 
-81
-
-916.01
-
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Tarifnummer
+
+916.01
 
 Warenbezeichnung
 
@@ -9131,8 +9135,6 @@ Warenbezeichnung
 1110
 1210
 1910
-
-82
 
 Pflanzliche Stoffe und pflanzliche Abfälle, pflanzliche Rückstände und
 pflanzliche Nebenprodukte der für die Tierfütterung verwendeten Art,
@@ -9182,9 +9184,11 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 – – andere (ausgenommen Tallölfettsäuren):
 – – – zu Futterzwecken
 
+83
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Anhang 4b70
 (Art. 22e)
@@ -9218,15 +9222,14 @@ Periode für die Einfuhr zum Kontingentszollansatz
 
 70
 
+84
+
 Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
 (AS 2007 6225).
 
-83
+Agrareinfuhrverordnung
 
 916.01
-
-Landwirtschaft
-
 Anhang 571
 (Art. 26)
 
@@ -9267,8 +9270,6 @@ Roter und weisser Naturwein
 
 71
 
-84
-
 Maximalmenge
 
 20 kg
@@ -9296,9 +9297,11 @@ unbeschränkt
 Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
 (AS 2007 6225).
 
+85
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Anhang 672
 (Art. 26)
@@ -9334,6 +9337,8 @@ von 17 Jahren
 
 72
 
+86
+
 Maximalmenge
 
 insgesamt 0,5 kg
@@ -9353,12 +9358,9 @@ insgesamt 20,0 l
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 
-85
+Agrareinfuhrverordnung
 
 916.01
-
-Landwirtschaft
-
 Anhang 773
 (Art. 29)
 
@@ -9378,8 +9380,6 @@ h.
 
 73
 
-86
-
 Gebühr pro
 veranlagte Warenpartie in Franken
 
@@ -9393,9 +9393,6 @@ Lebende Tiere, ohne Tiere der Pferdegattung, Fleisch und Schlachtnebenprodukte, 
 ähnliche Erzeugnisse, inkl. Trockenfleisch, Fleischkonserven usw.
 Weiss- und Rotwein, Süssweine und Traubensaft
 
-Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 6225).
-
 5.–
 5.–
 5.–
@@ -9405,9 +9402,15 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 5.–
 3.–
 
-Agrareinfuhrverordnung
+Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
+(AS 2007 6225).
+
+87
 
 916.01
+
+Landwirtschaft
+
 Anhang 874
 (Art. 1 Abs. 1)
 
@@ -9421,6 +9424,8 @@ Tarifnummer
 
 74
 
+88
+
 Warenbezeichnung
 
 – mit einem Gewicht von nicht mehr als 185 g:
@@ -9433,10 +9438,14 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 23. Juni 2004 (AS 2004 3055).
 Bereinigt gemäss Anhang 4 Ziff II 11 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 2995).
 
-87
+Agrareinfuhrverordnung
 
 916.01
 
-88
+89
+
+916.01
+
+90
 
 Landwirtschaft

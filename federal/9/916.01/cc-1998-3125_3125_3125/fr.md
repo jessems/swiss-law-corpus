@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080801-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er août 2008)
+du 7 décembre 1998 (Etat le 1er septembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -948,7 +948,8 @@ Annexe 149
 (art. 5 et 5a)
 
 Liste des droits de douane applicables lors de l’importation
-de produits agricoles de même que des exceptions au régime
+de produits agricoles et des éventuelles parts de droits de douane
+à affectation spéciale, de même que des exceptions au régime
 de l’autorisation
 1. Organisation de marché: animaux de l’espèce chevaline
 Numéro du tarif
@@ -1008,18 +1009,16 @@ le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II, al. 1 de l’O du 
 O du 8 mars 2002 (RO 2002 1482), du 26 juin 2002 (RO 2002 2506), le ch. I de l’O de
 l’OFAG du 23 sept. 2002 (RO 2002 3122), le ch. II de l’O du 16 oct. 2002 (RO 2002
 3486), le ch. 6 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529), le ch. II al. 1 des O du
-26 nov. 2003 (RO 2003 5397), du 23 juin 2004 (RO 2004 3055), le ch. I 1 de l’O du 10
-nov. 2004 (RO 2004 5473), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification
-du tarif des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes
-législatifs en relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE sur les
-produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O du 23 nov. 2005 (RO
+26 nov. 2003 (RO 2003 5397), du 23 juin 2004 (RO 2004 3055), le ch. I 1 de l’O du
+10 nov. 2004 (RO 2004 5473), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes
+législatifs en relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE sur les produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O du 23 nov. 2005 (RO
 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889), le ch. II al. 1 de l’O du 9 juin
 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995), le
 ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. II al. 1 de l’O du 16 mai 2007
-(RO 2007 2327), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225), le ch. I de l’O du
-DFE du 22 fév. 2008 (RO 2008 711), le ch. I de l'O du 25 juin 2008 (RO 2008 355), le
-ch. IV al. 1 de l'O du 25 juin 2008 (RO 2008 3559) et le ch. I de l'O de l'OFAG du
-22 juillet 2008, en vigueur depuis le 1er août 2008 (RO 2008 3689).
+(RO 2007 2327), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de
+l’O du 25 juin 2008 (RO 2008 3559), le ch. I de l’O du DFE du 22 août 2008 (RO 2008
+4033) et le ch. I de l’O de l’OFAG du 22 août 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 4035).
 
 16
 
@@ -2329,7 +2328,7 @@ douane
 0.25
 0.95
 28.35
-7.00 *
+10.00 *
 
 Numéro
 du tarif
@@ -2390,21 +2389,21 @@ douane
 0.00
 4.00
 10.00
+10.00 *
+10.00 *
 7.00 *
-7.00 *
-6.00
-3.00
-6.00
+4.00 *
+8.00 *
 0.00
 43.00
-1.00
+8.00 *
 0.95
 3.35
 0.10
 0.95
 12.00
-8.00
-0.20 *
+10.00 *
+0.30 *
 
 Numéro
 du tarif
@@ -2448,7 +2447,7 @@ douane
 [1]
 
 0.00
-1.00
+8.00 *
 1.25
 0.00
 0.00
@@ -2465,21 +2464,21 @@ douane
 8.00
 10.00
 0.00
+1.00 *
+1.00 *
 0.70 *
-0.70 *
-0.60
-0.20
-0.90
+0.25 *
+1.20 *
 45.90
 0.85
-0.10
+0.80 *
 0.00
 0.00
 0.95
 0.00
 0.35
-0.80
-12.00 *
+1.00 *
+15.00 *
 
 Numéro
 du tarif
@@ -2523,7 +2522,7 @@ douane
 [1]
 
 11.00
-1.00
+8.00 *
 0.00
 0.35
 0.00
@@ -2543,10 +2542,10 @@ douane
 40.00
 55.00
 51.50
-1.40
+1.85 *
 42.00
 0.00
-0.25
+2.00 *
 0.95
 3.35
 0.95
@@ -2554,20 +2553,11 @@ douane
 0.00
 57.00
 0.95
-9.00 *
+12.00 *
 
 27
 
 916.01
-
-Agriculture
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 Numéro
 du tarif
@@ -2629,7 +2619,15 @@ du tarif
 1213.0099
 1404.9010
 
-11.00
+28
+
+Agriculture
+
+Droit de
+douane
+[1]
+
+12.00 *
 0.00
 38.00
 38.00
@@ -2685,6 +2683,9 @@ du tarif
 14.00
 1.00
 3.00
+
+Numéro
+du tarif
 
 1102.1059
 1102.9062
@@ -2743,24 +2744,22 @@ du tarif
 1214.1010
 1501.0012
 
-28
-
 Droit de
 douane
 [1]
 
-9.00
-12.00 *
-12.00 *
-12.00
+10.00 *
+15.00 *
+15.00 *
+13.00 *
 1.00
-12.00 *
-14.00 *
-12.00 *
-18.00 *
-0.00
-2.00
+15.00 *
 17.00 *
+15.00 *
+21.00 *
+13.00 *
+2.00
+20.00 *
 82.70
 0.00
 6.00
@@ -2870,7 +2869,7 @@ Droit de
 douane
 [1]
 
-3.00
+10.00 *
 4.85
 4.85
 10.35
@@ -2925,7 +2924,7 @@ douane
 6.00
 14.00
 4.00
-0.00 *
+0.00
 
 Numéro
 du tarif
@@ -2991,17 +2990,17 @@ Droit de
 douane
 [1]
 
-11.00
-12.00 *
-6.00
+13.00 *
+15.00 *
+13.00 *
 10.00
+17.00 *
+13.00 *
+13.00
+16.00 *
+13.00
 14.00 *
-12.00
-13.00
-14.00
-13.00
-11.00 *
-14.00
+16.00 *
 60.90
 10.00
 12.00
@@ -3096,7 +3095,7 @@ douane
 15.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 34.00
@@ -3107,10 +3106,10 @@ douane
 0.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
 7.00
-0.00
+1.00 *
 13.00
 12.00
 0.00
@@ -3171,14 +3170,14 @@ douane
 0.00
 0.00
 14.00
-5.00 *
-5.00 *
+5.00
+5.00
 0.00
 1.00
-0.00
+1.00 *
 2.00
 0.00
-164.05 *
+164.25 *
 18.00
 0.00
 
@@ -3235,14 +3234,14 @@ douane
 0.00
 0.00
 23.00
-5.00 *
+5.00
 0.00
 0.00
 0.00
 0.00
 6.00
 0.00
-3.50 *
+5.70 *
 24.00
 
 Numéro
@@ -3280,7 +3279,7 @@ Droit de
 douane
 [1]
 
-0.00 *
+0.00
 0.00
 0.00
 9.00
@@ -3298,14 +3297,14 @@ douane
 5.00
 0.00
 24.00
-9.00 *
+9.00
 0.00
 0.00
 0.00
 0.00
 3.00
-3.50 *
-3.50 *
+5.70 *
+5.70 *
 0.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -4071,25 +4070,25 @@ par 100 kg brut
 [1]
 (Fr.)
 
-37.00
-37.00
+30.00
+30.00
 18.70
 18.70
-37.00
-12.20
+30.00
+10.60
 61.00
-16.20
-33.90
-9.30
+14.10
+29.40
+8.80
 61.00
-33.90
-33.50
-15.00
-16.20
+29.40
+27.00
+10.90
+14.10
 18.70
 18.70
-20.50
-7.90
+16.30
+5.40
 10.00
 10.00
 
