@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080801-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° agosto 2008)
+del 7 dicembre 1998 (Stato 1° settembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -888,8 +888,8 @@ Allegato 149
 (art. 5 e 5a)
 
 Elenco delle aliquote di dazio applicabili all’importazione
-di prodotti agricoli e delle eccezioni all’obbligo di ottenere
-un permesso
+di prodotti agricoli, delle eventuali quote doganali a destinazione
+vincolata e delle eccezioni all’obbligo di ottenere un permesso
 1. Disciplinamento del mercato: animali vivi della specie equina
 Voce di tariffa
 
@@ -957,10 +957,9 @@ i prodotti agricoli trasformati (RU 2005 503), dal n. II cpv. 1 dell’O del 23 
 del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2006
 (RU 2006 2995), dal n. I dell’O dell’8 nov. 2006 (RU 2006 4845), dal n. II cpv. 1
 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O del 14 nov. 2007
-(RU 2007 6225), dal n. I delle O del DFE del 22 feb. 2008 (RU 2008 711), dal n. I
-dell’O dell’UFAG del 23 mag. 2008 (RU 2008 3167), dal n. IV cpv. 1 dell’O del
-25 giu. 2008 (RU 2008 3559) e dal n. I dell'O dell'UFAG del 22 lug. 2008, in vigore dal
-1° ago. 2008 (RU 2008 3689).
+(RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), dal n. I dell'O
+del DFE del 22 ago. 2008 (RU 2008 4033) e dal n. I dell'O dell’UFAG del 22 ago. 2008,
+in vigore dal 1° set. 2009 (RU 2008 4035).
 
 15
 
@@ -1595,29 +1594,27 @@ Testo complementare
 9910
 9990
 3502. 1110
+1190
+1910
+1990
 
 255.00
 500.00
 79.00
 134.00
 255.00
+1596.00
+79.00
+420.00
 
-1190
-1910
-1990
-
 PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
-
-1596.00 PGI non necessario
-79.00 PGI non necessario
-420.00 PGI non necessario
-
-6. Piante vive
-Voce di tariffa
+PGI non necessario
+PGI non necessario
+PGI non necessario
 
 Aliquota
 di dazio per
@@ -1626,6 +1623,9 @@ lordi
 [1]
 
 Testo complementare
+
+6. Piante vive
+Voce di tariffa
 
 (Fr.)
 
@@ -1689,10 +1689,14 @@ Testo complementare
 0602. 2011
 2019
 2021
+2029
+2031
 
 500.00
 500.00
 350.00
+350.00
+400.00
 
 21
 
@@ -1712,8 +1716,6 @@ Testo complementare
 
 (Fr.)
 
-2029
-2031
 2039
 2041
 2049
@@ -1722,8 +1724,6 @@ Testo complementare
 2081
 2082
 
-350.00
-400.00
 400.00
 0.00
 0.00
@@ -1775,6 +1775,7 @@ Testo complementare
 1320, 1420,1921, 1929
 1320, 1420,1921, 1929
 1320, 1420,1921, 1929
+1320, 1420,1921, 1929
 
 22
 
@@ -1806,6 +1807,7 @@ Testo complementare
 552.00 dal 01.01.2012
 442.00 dal 01.01.2013
 354.00 dal 01.01.2014
+244.00 dal 01.01.2015
 
 916.01
 
@@ -1825,9 +1827,7 @@ Testo complementare
 
 1320, 1420,1921, 1929
 1320, 1420,1921, 1929
-1320, 1420,1921, 1929
 
-244.00 dal 01.01.2015
 134.00 dal 01.01.2016
 25.00 dal 01.01.2017
 
@@ -1877,6 +1877,7 @@ ex
 ex
 ex
 ex
+ex
 
 0019
 0029
@@ -1891,6 +1892,7 @@ ex
 9029
 9049
 9059
+9062
 
 Aliquota di
 dazio per
@@ -1912,9 +1914,11 @@ lordi
 100.00
 100.00
 120.00
+100.00
 
 Testo complementare
 
+periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
@@ -1937,7 +1941,6 @@ Agricoltura
 
 Voce di tariffa
 
-ex
 ex
 ex 0705.
 ex
@@ -1975,7 +1978,6 @@ ex
 ex
 ex
 
-9062
 9079
 1119
 1129
@@ -2021,7 +2023,6 @@ lordi
 [1]
 (Fr.)
 
-100.00
 150.00
 150.00
 150.00
@@ -2062,7 +2063,6 @@ lordi
 
 Testo complementare
 
-periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
 periodo d’approvvigionamento completo
@@ -2236,8 +2236,8 @@ Testo complementare
 
 Agricoltura
 
-13. Disciplinamento del mercato: cereali da semina, alimenti per
-animali e semi oleosi
+13. Disciplinamento del mercato: cereali da semina, alimenti
+per animali e semi oleosi
 13.1 Aliquote di dazio
 Voce di
 tariffa
@@ -2331,8 +2331,8 @@ di dazio
 0.25
 0.95
 28.35
-7.00 *
-11.00
+10.00 *
+12.00 *
 0.00
 38.00
 38.00
@@ -2426,33 +2426,33 @@ di dazio
 0.00
 4.00
 10.00
+10.00 *
+10.00 *
 7.00 *
-7.00 *
-6.00
-3.00
-6.00
+4.00 *
+8.00 *
 0.00
 43.00
-1.00
+8.00 *
 0.95
 3.35
 0.10
 0.95
 12.00
-8.00
-0.20 *
-9.00
-12.00 *
-12.00 *
-12.00
+10.00 *
+0.30 *
+10.00 *
+15.00 *
+15.00 *
+13.00 *
 1.00
-12.00 *
-14.00 *
-12.00 *
-18.00 *
-0.00
-2.00
+15.00 *
 17.00 *
+15.00 *
+21.00 *
+13.00 *
+2.00
+20.00 *
 82.70
 0.00
 6.00
@@ -2518,7 +2518,7 @@ di dazio
 [1]
 
 0.00
-1.00
+8.00 *
 1.25
 0.00
 0.00
@@ -2535,22 +2535,22 @@ di dazio
 8.00
 10.00
 0.00
+1.00 *
+1.00 *
 0.70 *
-0.70 *
-0.60
-0.20
-0.90
+0.25 *
+1.20 *
 45.90
 0.85
-0.10
+0.80 *
 0.00
 0.00
 0.95
 0.00
 0.35
-0.80
-12.00 *
-3.00
+1.00 *
+15.00 *
+10.00 *
 4.85
 4.85
 10.35
@@ -2627,7 +2627,7 @@ di dazio
 [1]
 
 11.00
-1.00
+8.00 *
 0.00
 0.35
 0.00
@@ -2647,10 +2647,10 @@ di dazio
 40.00
 55.00
 51.50
-1.40
+1.85 *
 42.00
 0.00
-0.25
+2.00 *
 0.95
 3.35
 0.95
@@ -2658,18 +2658,18 @@ di dazio
 0.00
 57.00
 0.95
-9.00 *
-11.00
 12.00 *
-6.00
+13.00 *
+15.00 *
+13.00 *
 10.00
+17.00 *
+13.00 *
+13.00
+16.00 *
+13.00
 14.00 *
-12.00
-13.00
-14.00
-13.00
-11.00 *
-14.00
+16.00 *
 60.90
 10.00
 12.00
@@ -2683,6 +2683,31 @@ Importazione di prodotti agricoli
 
 Voce di
 tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 1108.1120
 1108.1320
@@ -2741,10 +2766,6 @@ tariffa
 1702.4011
 1802.0010
 
-Aliquota
-di dazio
-[1]
-
 0.00
 0.00
 5.00
@@ -2792,7 +2813,7 @@ di dazio
 15.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 34.00
@@ -2801,16 +2822,6 @@ di dazio
 15.00
 0.00
 0.00
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
 
 1108.1210
 1108.1410
@@ -2983,10 +2994,6 @@ tariffa
 1702.9011
 2102.1091
 
-Aliquota
-di dazio
-[1]
-
 0.00
 3.00
 5.00
@@ -3025,7 +3032,7 @@ di dazio
 6.00
 14.00
 4.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -3043,9 +3050,6 @@ di dazio
 0.00
 0.00
 0.00
-
-Voce di
-tariffa
 
 1108.1310
 1108.1911
@@ -3104,10 +3108,6 @@ tariffa
 1703.9091
 2102.2011
 
-Aliquota
-di dazio
-[1]
-
 6.35
 6.35
 10.35
@@ -3147,7 +3147,7 @@ di dazio
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 9.00
@@ -3192,10 +3192,10 @@ di dazio
 
 0.00
 0.00
-5.00 *
+5.00
 0.00
 7.00
-0.00
+1.00 *
 13.00
 12.00
 0.00
@@ -3222,14 +3222,14 @@ di dazio
 [1]
 
 14.00
-5.00 *
-5.00 *
+5.00
+5.00
 0.00
 1.00
-0.00
+1.00 *
 2.00
 0.00
-164.05 *
+164.25 *
 18.00
 0.00
 
@@ -3252,14 +3252,14 @@ di dazio
 3809.1010
 
 23.00
-5.00 *
+5.00
 0.00
 0.00
 0.00
 0.00
 6.00
 0.00
-3.50 *
+5.70 *
 24.00
 
 Voce di
@@ -3281,14 +3281,14 @@ di dazio
 [1]
 
 24.00
-9.00 *
+9.00
 0.00
 0.00
 0.00
 0.00
 3.00
-3.50 *
-3.50 *
+5.70 *
+5.70 *
 0.00
 
 [1] Le nuove aliquote di dazio sono contrassegnate con «*»
@@ -3965,6 +3965,11 @@ Importazione di prodotti agricoli
 16. Disciplinamento del mercato: sementi
 Voce di tariffa
 
+Aliquota di dazio per
+100 kg lordi
+[1]
+(Fr.)
+
 0713. 5015
 5018
 1209. 1090
@@ -3979,11 +3984,6 @@ Voce di tariffa
 2980
 ex
 9100
-
-Aliquota di dazio per
-100 kg lordi
-[1]
-(Fr.)
 
 0.00
 0.00
@@ -4043,30 +4043,32 @@ Voce di tariffa
 9038
 [1]
 
-Aliquota di dazio Testo complementare
+Aliquota di
+Testo complementare
+dazio
 per 100 kg lordi
 [1]
 (Fr.)
 
-37.00
-37.00
+30.00
+30.00
 18.70
 18.70
-37.00
-12.20
+30.00
+10.60
 61.00
-16.20
-33.90
-9.30
+14.10
+29.40
+8.80
 61.00
-33.90
-33.50
-15.00
-16.20
+29.40
+27.00
+10.90
+14.10
 18.70
 18.70
-20.50
-7.90
+16.30
+5.40
 10.00
 10.00
 
