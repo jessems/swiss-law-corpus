@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.2"
 title: "Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2008-06-01"
-source: "https://zh.odat.ch/cc/414.410.2-061.html"
+version: "2008-09-01"
+source: "https://zh.odat.ch/cc/414.410.2-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23561"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -89,11 +89,13 @@ Ist die Verwendung eines immateriellen Gutes nicht zum Vornherein klar, entschei
 
 Die Schöpferin oder der Schöpfer unterstützt die PHZH bei der optimalen Verwendung des immateriellen Gutes sowie bei Schutzvorkehrungen und Verfolgung von Rechtsverletzungen.
 
-###### § 12 Verträge mit Dritten
+###### § 12[^3] Verträge mit Dritten
 
-<sup>1</sup> Verträge, in denen die PHZH Dritten Befugnisse an immateriellen Gütern einräumt (Lizenzverträge, Autorenverträge usw.), werden von der Verwaltungsdirektion unter Einbezug der Schöpferin bzw. des Schöpfers ausgehandelt. Sie sind vor ihrer Unterzeichnung dem Rechtsdienst vorzulegen.
+<sup>1</sup> Verträge, in denen die PHZH Dritten Befugnisse an immateriellen Gütern einräumt (Lizenzverträge, Autorenverträge usw.), werden vorbehältlich Abs. 2 von der Verwaltungsdirektion unter Einbezug der Schöpferin bzw. des Schöpfers ausgehandelt. Sie sind vor ihrer Unterzeichnung dem Rechtsdienst vorzulegen.
 
-<sup>2</sup> Verträge mit Sponsorinnen und Sponsoren bedürfen der vorgängigen Genehmigung der Hochschulleitung.
+<sup>2</sup> Die Schöpferin oder der Schöpfer meldet der zuständigen Abteilungs- bzw. Departementsleitung geplante Publikationen in Fachzeitschriften oder anderen Periodika, in Festschriften oder vergleichbaren Sammelbänden. Die Abteilungs- bzw. Departementsleitung zieht bei Bedarf weitere Stellen bei.
+
+<sup>3</sup> Verträge mit Sponsorinnen und Sponsoren bedürfen der vorgängigen Genehmigung der Hochschulleitung.
 
 ###### § 13 Abweichende Vereinbarungen
 
@@ -136,7 +138,7 @@ Der Gewinn ergibt sich aus der Differenz zwischen den Bruttoeinnahmen, bestehend
 - a. für die Entwicklung, den Schutz und die Verwertung von immateriellen Gütern und
 - b. allfälligen Steuern.
 
-###### § 17 Verteilungsgrundsätze
+###### § 17[^3] Verteilungsgrundsätze
 
 <sup>1</sup> Der bei der Verwertung von immateriellen Gütern durch die PHZH erzielte Gewinn wird in der Regel wie folgt verteilt:
 
@@ -155,7 +157,9 @@ Der Gewinn ergibt sich aus der Differenz zwischen den Bruttoeinnahmen, bestehend
 - a. der erzielte Gewinn aussergewöhnlich hoch ist,
 - b. die Anwendung der Bestimmungen aus anderen Gründen unangemessen erscheint.
 
-<sup>4</sup> Über Abweichungen entscheidet die Hochschulleitung.
+<sup>4</sup> Entschädigungen für Publikationen im Sinne von § 12 Abs. 2 stehen der Schöpferin oder dem Schöpfer zu.
+
+<sup>5</sup> Über Abweichungen vom Grundsatz gemäss Abs. 1 entscheidet die Hochschulleitung.
 
 ###### § 18 Abrechnung
 
@@ -183,3 +187,4 @@ Diese Weisung tritt auf den 1. Juni 2008 in Kraft und wird in der kantonalen Ges
 
 [^1]: OS 63, 307.
 [^2]: LS 414.10.
+[^3]: Fassung gemäss B vom 25. August 2008 (OS 63, 495). In Kraft seit 1. September 2008.
