@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20080701-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 1. Juli 2008)
+vom 2. Oktober 2000 (Stand am 1. September 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -290,11 +290,10 @@ Die originalsprachliche Schreibung gewisser Namen ist unter folgender Internetad
 6
 
 Fassung gemäss Ziff. I der V des EVD vom 25. April 2008 (AS 2008 1927). Siehe auch
-die Änd. vom 8. Mai 2008 (AS 2008 2161) und vom 23. Juni 2008 (AS 2008 3181). Der
-aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige
-Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen
-sind beim Staatssekretariat für Wirtschaft (SECO), Task Force Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich. Anhang 2 und seine Änderungen sind auch unter folgender
-Internetadresse abrufbar:
+die Änd. vom 8. Mai 2008 (AS 2008 2161), vom 23. Juni 2008 (AS 2008 3181) und vom
+27. Aug. 2008 (AS 2008 4091). Der aktualisierte Anhang 2 wird alle sechs Monate in der
+AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO),
+Task Force Sanktionen, Effingerstrasse 27, 3003 Bern erhältlich. Anhang 2 und seine Änderungen sind auch unter folgender Internetadresse abrufbar:
 http://www.seco.admin.ch/themen/00513/00620/00622/00623/index.html?lang=de
 Verbindlich ist die gedruckte Fassung.
 
