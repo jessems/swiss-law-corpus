@@ -4,8 +4,8 @@ sr: "0.632.313.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/645"
 title: "Accord de libre-échange du 27 janvier 2007 entre les États de l'AELE et la République arabe d'Égypte (avec annexes et prot.)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20070801-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,12 @@ Traduction1
 Accord de libre-échange
 entre les Etats de l’AELE et la République arabe d’Egypte2
 Conclu à Davos le 27 janvier 2007
-Déclaration d'application provisoire de la Suisse déposé le 25 juin 2007
-Appliqué provisoirement par la Suisse depuis le 1er août 20073
+Déclaration d’application provisoire de la Suisse déposé le 25 juin 2007
+Appliqué provisoirement par la Suisse depuis le 1er août 2007
+Approuvé par l'Assemblée fédérale le 29 mai 20083
+Entré en vigueur le 1er septembre 20084
 
-(Etat le 1er août 2007)
+(Etat le 1er septembre 2008)
 
 Préambule
 La République d’Islande, la Principauté du Liechtenstein, le Royaume de Norvège,
@@ -35,18 +37,15 @@ considérant l’importance des liens existant entre l’Egypte et les Etats de 
 particulier la Déclaration de coopération signée en décembre 1995 à Zermatt, et
 reconnaissant le vœu commun des Parties de renforcer ces liens afin d’établir entre
 elles des relations étroites et durables;
-rappelant l’appartenance de l’Egypte et des Etats de l’AELE à l’Organisation mondiale du commerce4 (ci-après «OMC») et leur engagement à respecter les droits et
+rappelant l’appartenance de l’Egypte et des Etats de l’AELE à l’Organisation mondiale du commerce5 (ci-après «OMC») et leur engagement à respecter les droits et
 les obligations découlant de l’Accord de Marrakech instituant l’OMC, notamment
 les principes de la nation la plus favorisée et du traitement national;
 rappelant leur intention de prendre une part active au processus d’intégration économique dans la région euro-méditerranéenne et affirmant leur volonté de coopérer
 en vue de renforcer ce processus;
 réaffirmant leur attachement aux principes et aux objectifs inscrits dans la Charte
-des Nations unies5 et dans la Déclaration universelle des droits de l’homme;
-désireux de créer des conditions propices au développement et à la diversification
-des échanges commerciaux entre eux, ainsi qu’à la promotion de la coopération
-commerciale et économique dans des zones d’intérêt commun, coopération fondée
+des Nations unies6 et dans la Déclaration universelle des droits de l’homme;
 
-RO 2007 4579
+RO 2007 4579; FF 2008 843
 1
 Traduction du texte original anglais.
 2
@@ -54,10 +53,12 @@ Les annexes à l’accord ne sont pas publiées au RO. Elles peuvent être obten
 de l’OFCL, vente des publications fédérales, 3003 Berne, et consultées sur le site Internet
 du Secrétariat de l’AELE: http://secretariat.efta.int.
 3
-Le champ d'application relatif à cet ac. sera publié lors de son entrée en vigueur.
+RO 2008 5255
 4
-RS 0.632.20
+RO 2008 5257
 5
+RS 0.632.20
+6
 RS 0.120
 
 1
@@ -66,6 +67,9 @@ RS 0.120
 
 Régime tarifaire AELE
 
+désireux de créer des conditions propices au développement et à la diversification
+des échanges commerciaux entre eux, ainsi qu’à la promotion de la coopération
+commerciale et économique dans des zones d’intérêt commun, coopération fondée
 sur les principes de l’égalité, du bénéfice mutuel, de la non-discrimination ainsi que
 sur le droit international;
 déterminés à contribuer au renforcement du système commercial multilatéral et à
@@ -96,14 +100,12 @@ prospérité et le développement économique dans leurs territoires.
 2. Les objectifs du présent Accord, lequel se fonde sur des relations commerciales
 entre économies de marché, sont les suivants:
 (a) réaliser la libéralisation des échanges, en conformité avec l’art. XXIV de
-l’Accord général sur les tarifs douaniers et le commerce6 (ci-après dénommé
+l’Accord général sur les tarifs douaniers et le commerce7 (ci-après dénommé
 «GATT 1994»);
 (b) développer graduellement un environnement propre à augmenter les flux
 d’investissements et à renforcer le commerce des services;
-(c) garantir une protection adéquate et effective des droits de propriété intellectuelle; et
-(d) soutenir le développement harmonieux des relations économiques entre les
-Parties par le biais de l’assistance technique et financière.
-6
+
+7
 
 2
 
@@ -111,9 +113,12 @@ RS 0.632.20, annexe 1C
 
 Ac. entre les Etats de l’AELE et l'Egypte
 
-Art. 2
-
 0.632.313.211
+
+(c) garantir une protection adéquate et effective des droits de propriété intellectuelle; et
+(d) soutenir le développement harmonieux des relations économiques entre les
+Parties par le biais de l’assistance technique et financière.
+Art. 2
 
 Relations commerciales régies par le présent Accord
 
@@ -123,7 +128,7 @@ Art. 3
 
 Champ d’application territorial
 
-Le présent Accord est applicable sur le territoire des Parties sous réserve des dispositions du Protocole C7.
+Le présent Accord est applicable sur le territoire des Parties sous réserve des dispositions du Protocole C8.
 
 II Commerce des marchandises
 Art. 4
@@ -133,7 +138,7 @@ Champ d’application matériel
 Le présent chapitre s’applique aux produits suivants originaires d’Egypte ou d’un
 Etat de l’AELE:
 (a) tous les produits relevant des chap. 25 à 97 du Système harmonisé de
-désignation et de codification des marchandises8 (ci-après «SH»), à l’exclusion des produits énumérés à l’Annexe I;
+désignation et de codification des marchandises9 (ci-après «SH»), à l’exclusion des produits énumérés à l’Annexe I;
 (b) les produits agricoles transformés figurant dans le Protocole A, compte tenu
 des modalités particulières prévues par ce Protocole;
 (c) le poisson et les autres produits de la mer qui figurent à l’Annexe II; et
@@ -151,12 +156,9 @@ Droits de douane à l’importation et taxes d’effet équivalent
 1. Aucun nouveau droit de douane à l’importation et aucune nouvelle taxe d’effet
 équivalent ne seront introduits dans les échanges commerciaux entre l’Egypte et les
 Etats de l’AELE à partir de l’entrée en vigueur du présent Accord.
-2. L’Egypte éliminera graduellement ses droits de douane à l’importation et toute
-taxe d’effet équivalent sur les produits originaires d’un Etat de l’AELE, conformément aux dispositions de l’Annexe IV.
-
-7
-
 8
+
+9
 
 Les annexes à l’accord ne sont pas publiées au RO. Elles peuvent être obtenues auprès
 de l’OFCL, vente des publications fédérales, 3003 Berne, et consultées sur le site Internet
@@ -169,6 +171,8 @@ RS 0.632.11
 
 Régime tarifaire AELE
 
+2. L’Egypte éliminera graduellement ses droits de douane à l’importation et toute
+taxe d’effet équivalent sur les produits originaires d’un Etat de l’AELE, conformément aux dispositions de l’Annexe IV.
 3. Les Etats de l’AELE élimineront, dès l’entrée en vigueur du présent Accord, tous
 les droits de douane à l’importation et toutes les taxes d’effet équivalent sur les
 produits originaires d’Egypte.
@@ -238,7 +242,7 @@ Règlements techniques
 
 1. Les droits et obligations des Parties en matière de règlements techniques, de
 normes et d’évaluation de la conformité, sont régis par les dispositions de l’Accord
-de l’OMC sur les obstacles techniques au commerce9 (ci-après «Accord OTC de
+de l’OMC sur les obstacles techniques au commerce10 (ci-après «Accord OTC de
 l’OMC»).
 2. Les Parties renforcent leur coopération dans le domaine des règlements techniques, des normes et de l’évaluation de la conformité, en vue d’accroître la compréhension mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés
 respectifs, en préparant le terrain pour des éventuels accords de reconnaissance
@@ -256,7 +260,7 @@ Mesures sanitaires et phytosanitaires
 discriminatoire et n’instaurent pas de mesures engendrant des obstacles indus au
 commerce.
 2. Les principes fixés à l’al. 1 sont appliqués conformément à l’Accord de l’OMC
-sur l’application des mesures sanitaires et phytosanitaires10, qui fait ainsi partie
+sur l’application des mesures sanitaires et phytosanitaires11, qui fait ainsi partie
 intégrante du présent Accord.
 Art. 15
 
@@ -267,8 +271,8 @@ d’Etat sont régis par l’art. XVII du GATT 1994 et le Mémorandum d’accord
 l’interprétation de l’art. XVII du GATT 1994, qui font ainsi partie intégrante du
 présent Accord.
 
-9
 10
+11
 
 RS 0.632.20, annexe 1A.6
 RS 0.632.20, annexe 1A.4
@@ -284,8 +288,8 @@ Subventions et mesures compensatoires
 
 1. Les droits et les obligations des Parties relatifs aux subventions et aux mesures
 compensatoires sont régis par les dispositions des art. VI et XVI du GATT 1994, de
-l’Accord de l’OMC sur les subventions et les mesures compensatoires11 et de
-l’Accord de l’OMC sur l’agriculture12.
+l’Accord de l’OMC sur les subventions et les mesures compensatoires12 et de
+l’Accord de l’OMC sur l’agriculture13.
 2. Si une Partie estime que des subventions accordées affectent les échanges avec
 une autre Partie, la Partie concernée peut prendre toute mesure appropriée sur la
 base des Accords ci-dessus mentionnés, de la législation et des règlements de mise
@@ -295,7 +299,7 @@ Art. 17
 Anti-dumping
 
 1. Les droits et les obligations des Parties relatifs à l’application des mesures antidumping sont régis par les dispositions de l’art. VI du GATT 1994 et de l’Accord
-relatif à la mise en œuvre de l’art. VI du GATT 199413.
+relatif à la mise en œuvre de l’art. VI du GATT 199414.
 2. Si une Partie estime qu’il y a dumping dans les échanges avec une autre Partie, la
 Partie concernée peut prendre toute mesure appropriée sur la base des Accords cidessus mentionnés et de la législation de mise en œuvre interne pertinente.
 Art. 18
@@ -303,7 +307,7 @@ Art. 18
 Mesures de sauvegarde
 
 1. Les dispositions de l’art. XIX du GATT 1994 et l’Accord de l’OMC sur les
-sauvegardes14 s’appliquent dans les relations entre les Parties.
+sauvegardes15 s’appliquent dans les relations entre les Parties.
 2. Avant d’appliquer des mesures de sauvegarde en vertu des dispositions de l’art.
 XIX du GATT de 1994 et de l’Accord de l’OMC sur les sauvegardes, la Partie qui
 entend appliquer des mesures de ce type doit fournir au Comité mixte toute information pertinente requise pour un examen complet de la situation en vue de la recherche d’une solution acceptable pour les Parties. Celles-ci s’engagent à tenir immédiatement des consultations au sein du Comité mixte en vue de trouver une solution. Si
@@ -318,10 +322,10 @@ du présent Accord.
 l’objet de consultations périodiques au sein de ce Comité, en particulier en vue de
 leur levée dès que les circonstances le permettent.
 
-11
 12
 13
 14
+15
 
 6
 
@@ -431,7 +435,7 @@ Protection de la propriété intellectuelle
 1. Les Parties accordent et assurent une protection adéquate, effective et non discriminatoire des droits de propriété intellectuelle et prévoient des mesures pour faire
 respecter ces droits en cas d’infraction, de contrefaçon et de piraterie, conformément
 aux dispositions du présent article, de l’Annexe V du présent Accord et de l’Accord
-de l’OMC sur les aspects des droits de propriété intellectuelle qui touchent au commerce15 (ci-après «Accord sur les ADPIC»).
+de l’OMC sur les aspects des droits de propriété intellectuelle qui touchent au commerce16 (ci-après «Accord sur les ADPIC»).
 2. Les Parties accordent aux ressortissants des autres Parties un traitement non
 moins favorable que celui qu’elles réservent à leurs propres ressortissants. Les
 exceptions à cette obligation doivent être conformes aux dispositions matérielles de
@@ -459,7 +463,7 @@ protection et de la sécurité, en conformité avec le droit international.
 d’y inclure l’établissement d’entreprises d’une Partie sur le territoire d’une autre
 Partie. Le Comité mixte fait des recommandations en vue d’atteindre cet objectif.
 
-15
+16
 
 RS 0.632.20, annexe 1C
 
@@ -488,7 +492,7 @@ Art. 26
 Commerce des services
 
 1. Les parties réaffirment leurs obligations respectives en vertu de l’Accord général
-sur le commerce des services16 (ci-après «AGCS») et, en particulier, l’engagement
+sur le commerce des services17 (ci-après «AGCS») et, en particulier, l’engagement
 de s’accorder mutuellement la clause de la nation la plus favorisée (ci-après «NPF»)
 dans le commerce des services couvert par ces obligations.
 2. Conformément à l’AGCS, ce traitement ne s’applique pas:
@@ -510,7 +514,7 @@ l’expérience acquise par l’application de l’octroi réciproque du traitem
 obligations respectives des Parties conformément à l’AGCS, et notamment celles de
 son art. V.
 
-16
+17
 
 10
 
@@ -857,10 +861,52 @@ l’interprétation du présent Accord, le texte anglais fait foi.
 
 Régime tarifaire AELE
 
+Champ d’application de l'Accord de libre-échange
+le 1er septembre 2008
+Etats parties
+
+Ratification
+
+Egypte
+Islande
+Norvège
+Suisse
+Liechtenstein
+
+29 juin
+7 juin
+15 juin
+21 juillet
+24 septembre
+
+18
+
+Entrée en vigueur
+
+2007
+2007
+2007
+2008
+2008
+
+1er août
+1er août
+1er août
+1er septembre
+1er novembre
+
+2007
+2007
+2007
+2008
+2008
+
+Ac. entre les Etats de l’AELE et l'Egypte
+
+0.632.313.211
+
 Arrangement sur le commerce de produits agricoles
 entre la Suisse et l’Egypte
-Conclu le 27 janvier 2007
-Appliqué provisoirement depuis le 1er août 2007
 
 Art. 1
 1. Le présent Arrangement porte sur le commerce de produits agricoles entre la
@@ -868,7 +914,7 @@ Suisse et l’Egypte complète l’Accord de libre-échange conclu en 2007 entre
 Etats de l’AELE et l’Egypte et (ci-après «Accord de libre-échange»), notamment
 son art. 4. Il constitue une partie des instruments instituant une zone de libreéchange entre les Etats de l’AELE et l’Egypte.
 2. Le présent Arrangement s’applique également à la Principauté du Liechtenstein
-tant que le Traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein17 reste en vigueur.
+tant que le Traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein18 reste en vigueur.
 Art. 2
 L’Egypte octroie des concessions douanières sur des produits agricoles originaires
 de Suisse conformément à l’Annexe 1 du présent Arrangement. La Suisse octroie
@@ -881,23 +927,25 @@ l’exportation), 11 (Imposition interne), 12 (Paiements et transferts), 15 (Ent
 commerciales d’Etat) et 21 (Exceptions générales) du chapitre Commerce des marchandises.
 Art. 4
 Les Parties confirment leurs droits et leurs obligations au titre de l’Accord de l’OMC
-sur l’agriculture18.
+sur l’agriculture19.
+Art. 5
+Les droits et obligations des Parties en matière sanitaire et phytosanitaire sont régis
+par l’Accord de l’OMC sur l’application des mesures sanitaires et phytosanitaires20.
 
-17
 18
-
-18
+19
+20
 
 RS 0.631.112.514
 RS 0.632.20, annexe 1A.3
+RS 0.632.20, annexe 1A.4
+
+19
 
 0.632.313.211
 
-Ac. entre les Etats de l’AELE et l'Egypte
+Régime tarifaire AELE
 
-Art. 5
-Les droits et obligations des Parties en matière sanitaire et phytosanitaire sont régis
-par l’Accord de l’OMC sur l’application des mesures sanitaires et phytosanitaires19.
 Art. 6
 1. Les Parties s’engagent à poursuivre leurs efforts pour favoriser la libéralisation
 de leurs échanges de produits agricoles dans le cadre de leurs politiques agricoles
@@ -930,16 +978,11 @@ Doris Leuthard
 
 Rachid Mohamed Rachid
 
-19
+20
 
-RS 0.632.20, annexe 1A.4
-
-19
+Ac. entre les Etats de l’AELE et l'Egypte
 
 0.632.313.211
-
-Régime tarifaire AELE
-
 Annexe I
 
 Concessions de l’Egypte sur les produits agricoles en provenance
@@ -1028,15 +1071,15 @@ elsewhere specified or included.
 04 02 29 91
 04 06 10 90
 
-20
-
 5000
 
 unlimited
 
-Ac. entre les Etats de l’AELE et l'Egypte
+21
 
 0.632.313.211
+
+Régime tarifaire AELE
 
 Egyptian Code
 
@@ -1055,13 +1098,13 @@ a weight over 5 kg net
 
 50 %
 
-100
+22
 
-21
+100
 
 0.632.313.211
 
-Régime tarifaire AELE
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Annexe II
 
@@ -1078,23 +1121,9 @@ suisse
 
 Désignation de la marchandise
 
-Taux du droit
-applicable
-Fr./100 kg brut
-
-Fr./100 kg brut
-
 1
 
 2
-
-3
-
-4
-
-Fr./par pièce
-
-Fr./par pièce
 
 0207.
 
@@ -1141,10 +1170,23 @@ ex409.000
 
 10 10
 
-22
+Taux du droit
+applicable
 
 Taux du droit
 NPF réduit de
+
+Fr./100 kg brut
+
+Fr./100 kg brut
+
+3
+
+4
+
+Fr./par pièce
+
+Fr./par pièce
 
 6.00
 
@@ -1158,9 +1200,9 @@ exempt
 
 17.00
 
-0.632.313.211
+23
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -1224,6 +1266,10 @@ imprégnés ou autrement préparés:
 90 10 – – séchés, à l’état naturel
 90 90 – – autres (blanchis, teints, imprégnés, etc.)
 
+24
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -1241,8 +1287,6 @@ Fr./100 kg brut
 exempt
 
 exempt
-
-1.40
 
 exempt
 exempt
@@ -1265,9 +1309,11 @@ exempt
 exempt
 exempt
 
-23
+1.40
 
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -1352,10 +1398,6 @@ ex90 10
 10 61
 10 70
 
-24
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -1391,9 +1433,9 @@ exempt
 exempt
 exempt
 
-0.632.313.211
+25
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -1458,6 +1500,10 @@ produits comestibles similaires du genre Brassica,
 90 20 – – – du 2 mai au 14 mai
 – – – du 15 mai au 1er mai:
 
+26
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -1495,9 +1541,9 @@ exempt
 exempt
 exempt
 
-25
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -1561,10 +1607,6 @@ spp.), à l’état frais ou réfrigéré:
 11 20 – – – – du 1er janvier à fin février
 – – – – du 1er mars au 31 décembre:
 
-26
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -1600,9 +1642,9 @@ exempt
 exempt
 exempt
 
-0.632.313.211
+27
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -1667,6 +1709,10 @@ similaires, à l’état frais ou réfrigéré:
 – – carottes:
 – – – en botte:
 
+28
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -1702,9 +1748,9 @@ exempt
 exempt
 exempt
 
-27
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -1770,10 +1816,6 @@ réfrigéré:
 – concombres:
 – – concombres pour la salade:
 
-28
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -1810,9 +1852,9 @@ exempt
 exempt
 5.00
 
-0.632.313.211
+29
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -1877,6 +1919,10 @@ haricots Coco):
 – – haricots extra-fins (min. 500 pces/kg):
 20 41 – – – du 16 novembre au 14 juin
 
+30
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -1914,9 +1960,9 @@ exempt
 exempt
 exempt
 
-29
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -1982,10 +2028,6 @@ Autres légumes, à l’état frais ou réfrigéré:
 – champignons et truffes:
 51 00 – – champignons du genre Agaricus
 
-30
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -2024,9 +2066,9 @@ exempt
 exempt
 exempt
 
-0.632.313.211
+31
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -2090,6 +2132,10 @@ spp.), trémelles (Tremella spp.) et truffes:
 31 00 – – champignons du genre Agaricus
 32 00 – – oreilles-de-Judas (Auricularia spp.)
 
+32
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -2130,9 +2176,9 @@ exempt
 exempt
 exempt
 
-31
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -2197,10 +2243,6 @@ Hepper ou Vigna radiata (L.) Wilczek:
 – – autres:
 40 99 – – – autres
 
-32
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -2239,17 +2281,15 @@ exempt
 exempt
 exempt
 
-0.632.313.211
+33
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
 suisse
 
 1
-
-Désignation de la marchandise
 
 2
 
@@ -2282,6 +2322,10 @@ Désignation de la marchandise
 0806.
 ex 10 12
 20 00
+
+34
+
+Désignation de la marchandise
 
 – fèves (Vicia faba var. major) et féveroles
 (Vicia faba var. equina, Vicia faba var. minor):
@@ -2333,6 +2377,8 @@ Raisins, frais ou secs:
 d’un contingent tarifaire annuel de 1200 t
 – secs
 
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -2372,9 +2418,9 @@ exempt
 exempt
 exempt
 
-33
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -2462,10 +2508,6 @@ ex30 20
 
 40 12
 
-34
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -2502,9 +2544,9 @@ exempt
 
 3.00
 
-0.632.313.211
+35
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -2515,6 +2557,8 @@ suisse
 Désignation de la marchandise
 
 2
+
+Régime tarifaire AELE
 
 Taux du droit
 applicable
@@ -2584,6 +2628,8 @@ présent Chapitre:
 30 00 – pommes
 – autres fruits:
 
+36
+
 3.00
 3.00
 10.00
@@ -2609,9 +2655,9 @@ exempt
 exempt
 29.00
 
-35
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -2679,10 +2725,6 @@ Riz:
 – riz en paille (riz paddy):
 10 90 – – autres
 
-36
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -2726,9 +2768,9 @@ exempt
 exempt
 exempt
 
-0.632.313.211
+37
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -2739,6 +2781,67 @@ suisse
 Désignation de la marchandise
 
 2
+
+– riz décortiqué (riz cargo ou riz brun):
+20 90 – – autres
+– riz semi-blanchi ou blanchi, même poli ou glacé:
+30 90 – – autres
+– riz en brisures:
+40 90 – – autres
+1008
+Sarrasin, millet et alpiste; autres céréales
+– alpiste
+– – autre
+30 90 – – – autre
+1108.
+Amidons et fécules; inuline:
+– amidons et fécules:
+– – amidon de maïs:
+12 90 – – – autres
+1202.
+Arachides non grillées ni autrement cuites,
+même décortiquées ou concassées:
+– en coques:
+– – autres:
+10 91 – – – pour l’alimentation humaine
+10 99 – – – autres
+– décortiquées, ou concassées:
+– – autres:
+20 91 – – – pour l’alimentation humaine
+20 99 – – – autres
+1209.
+Graines, fruits et spores à ensemencer:
+– graines de betteraves à sucre:
+10 90 – – autres
+– graines fourragères:
+21 00 – – de luzerne
+22 00 – – de trèfle (Trifolium spp.)
+23 00 – – de fétuque
+24 00 – – du pâturin des prés du Kentucky
+(Poa pratensis L.)
+– – autres:
+29 80 – – – de dactyle pelotonné, avoine jaunâtre,
+fromental, brôme et similaires
+29 90 – – – autres
+30 00 – graines de plantes herbacées utilisées
+principalement pour leurs fleurs
+– autres:
+91 00 – – graines de légumes
+– – autres:
+– – – autres:
+99 99 – – – – autres
+1211.
+Plantes, parties de plantes, graines et fruits des
+espèces utilisées principalement en parfumerie, en
+médecine ou à usages insecticides, parasiticides ou
+similaires, frais ou secs, même coupés, concassés
+ou pulvérisés:
+10 00 – racines de réglisse
+20 00 – racines de ginseng
+
+38
+
+Régime tarifaire AELE
 
 Taux du droit
 applicable
@@ -2754,87 +2857,35 @@ Fr./100 kg brut
 
 4
 
-– riz décortiqué (riz cargo ou riz brun):
-20 90 – – autres
 exempt
-– riz semi-blanchi ou blanchi, même poli ou glacé:
-30 90 – – autres
 exempt
-– riz en brisures:
-40 90 – – autres
-exempt
-1008
-Sarrasin, millet et alpiste; autres céréales
-– alpiste
-– – autre
-30 90 – – – autre
-exempt
-1108.
-Amidons et fécules; inuline:
-– amidons et fécules:
-– – amidon de maïs:
-12 90 – – – autres
-exempt
-1202.
-Arachides non grillées ni autrement cuites,
-même décortiquées ou concassées:
-– en coques:
-– – autres:
-10 91 – – – pour l’alimentation humaine
-exempt
-10 99 – – – autres
-exempt
-– décortiquées, ou concassées:
-– – autres:
-20 91 – – – pour l’alimentation humaine
-exempt
-20 99 – – – autres
-exempt
-1209.
-Graines, fruits et spores à ensemencer:
-– graines de betteraves à sucre:
-10 90 – – autres
-exempt
-– graines fourragères:
-21 00 – – de luzerne
-exempt
-22 00 – – de trèfle (Trifolium spp.)
-exempt
-23 00 – – de fétuque
-exempt
-24 00 – – du pâturin des prés du Kentucky
-exempt
-(Poa pratensis L.)
-– – autres:
-29 80 – – – de dactyle pelotonné, avoine jaunâtre,
-exempt
-fromental, brôme et similaires
-29 90 – – – autres
-exempt
-30 00 – graines de plantes herbacées utilisées
-exempt
-principalement pour leurs fleurs
-– autres:
-91 00 – – graines de légumes
-exempt
-– – autres:
-– – – autres:
-99 99 – – – – autres
-exempt
-1211.
-Plantes, parties de plantes, graines et fruits des
-espèces utilisées principalement en parfumerie, en
-médecine ou à usages insecticides, parasiticides ou
-similaires, frais ou secs, même coupés, concassés
-ou pulvérisés:
-10 00 – racines de réglisse
-exempt
-20 00 – racines de ginseng
 exempt
 
-37
+exempt
+
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
 
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -2900,10 +2951,6 @@ y compris la lanoline:
 – graisse de suint brute (suintine):
 00 19 – – autres
 
-38
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -2943,9 +2990,9 @@ exempt
 
 exempt
 
-0.632.313.211
+39
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -3011,6 +3058,10 @@ ex30 99 – – – autres, pour usages techniques
 – – huile brute
 ex50 19 – – – autres, pour usages techniques
 
+40
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -3049,9 +3100,9 @@ exempt
 155.20
 133.70
 
-39
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -3116,10 +3167,6 @@ fractions de différentes graisses ou huiles du
 présent Chapitre, non dénommés ni compris
 ailleurs
 
-40
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -3152,9 +3199,9 @@ Fr./100 kg brut
 1.00
 1.00
 
-0.632.313.211
+41
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -3223,6 +3270,10 @@ autres que les produits du no 2006:
 – – en récipients excédant 5 kg:
 90 12 – – – olives
 
+42
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -3261,9 +3312,9 @@ exempt
 
 exempt
 
-41
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -3349,10 +3400,6 @@ ex 10 00
 11 10
 11 20
 
-42
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -3387,9 +3434,9 @@ exempt
 exempt
 35.00
 
-0.632.313.211
+43
 
-Ac. entre les Etats de l’AELE et l'Egypte
+0.632.313.211
 
 Numéro du
 tarif douanier
@@ -3452,6 +3499,10 @@ Désignation de la marchandise
 édulcorants:
 80 81 – – – – de fruits tropicaux
 
+44
+
+Régime tarifaire AELE
+
 Taux du droit
 applicable
 
@@ -3489,9 +3540,9 @@ exempt
 
 exempt
 
-43
-
 0.632.313.211
+
+Ac. entre les Etats de l’AELE et l'Egypte
 
 Numéro du
 tarif douanier
@@ -3526,10 +3577,6 @@ d’autres édulcorants:
 90 98 – – – – – à base de fruits tropicaux
 90 99 – – – – – autres
 
-44
-
-Régime tarifaire AELE
-
 Taux du droit
 applicable
 
@@ -3556,3 +3603,11 @@ exempt
 
 exempt
 exempt
+
+45
+
+0.632.313.211
+
+46
+
+Régime tarifaire AELE

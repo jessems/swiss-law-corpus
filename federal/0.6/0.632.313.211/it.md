@@ -4,8 +4,8 @@ sr: "0.632.313.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/645"
 title: "Accordo di libero scambio del 27 gennaio 2007 tra gli Stati dell'AELS e la Repubblica araba d'Egitto (con all. e prot.)"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20070801-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,11 @@ Accordo di libero scambio
 tra gli Stati dell’AELS e la Repubblica araba d’Egitto2
 Concluso a Davos il 27 gennaio 2007
 Dichiarazione di applicazione provvisoria depositata dalla Svizzera il 25 giugno 2007
-Applicato provvisoriamente dalla Svizzera dal 1° agosto 20073
+Applicato provvisoriamente dalla Svizzera dal 1° agosto 2007
+Approuva dall'Assemblea federale il 29 maggio 20083
+Entrato in vigore il 1° settembre 20084
 
-(Stato 1° agosto 2007)
+(Stato 1° settembre 2008)
 
 Preambolo
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e
@@ -34,17 +36,16 @@ particolare la Dichiarazione di cooperazione firmata a Zermatt nel dicembre del
 1995, e riconosciuto il desiderio delle Parti di consolidare tali legami al fine di
 stabilire relazioni strette e durevoli;
 richiamata l’appartenenza dell’Egitto e degli Stati dell’AELS all’Organizzazione
-mondiale del commercio4 (di seguito denominata «OMC») e il loro impegno a
+mondiale del commercio5 (di seguito denominata «OMC») e il loro impegno a
 rispettare i diritti e gli obblighi derivanti dall’Accordo di Marrakech che istituisce
 l’OMC, segnatamente i principi della nazione più favorita e del trattamento nazionale;
 richiamata la loro intenzione di partecipare attivamente al processo di integrazione
 economica nella regione euromediterranea e disposti a collaborare nella ricerca delle
 soluzioni e dei mezzi atti a rafforzare tale processo;
 riaffermata la propria adesione ai principi e agli obiettivi sanciti nello Statuto delle
-Nazioni Unite5 e nella Dichiarazione universale dei diritti dell’uomo;
+Nazioni Unite6 e nella Dichiarazione universale dei diritti dell’uomo;
 animati dal desiderio di creare condizioni propizie allo sviluppo e alla diversificazione dei loro scambi commerciali, nonché alla promozione della cooperazione
-commerciale ed economica in zone di comune interesse, sulla base dei principi di
-equità, mutuo vantaggio e non discriminazione e sulla base del diritto internazionale;
+
 RU 2007 4579
 1
 Traduzione dal testo originale inglese.
@@ -53,11 +54,12 @@ Gli all. all’Acc. non sono pubblicati nella RU. Sono ottenibili presso l’Uff
 delle costruzioni e della logistica, 3003 Berna, nonché consultabili, in lingua
 inglese, sul sito Internet del Segretariato dell’AELS all’indirizzo: http//secretariat.efta.int.
 3
-Il campo d’applicazione relativo al presente Acc. sarà pubblicato in occasione della sua
-entrata in vigore.
+RU 2008 5255
 4
-RS 0.632.20
+RU 2008 5257
 5
+RS 0.632.20
+6
 RS 0.120
 
 1
@@ -66,6 +68,8 @@ RS 0.120
 
 Ordinamento tariffale AELS
 
+commerciale ed economica in zone di comune interesse, sulla base dei principi di
+equità, mutuo vantaggio e non discriminazione e sulla base del diritto internazionale;
 decisi a contribuire al consolidamento del sistema di scambi reciproci e a sviluppare
 le proprie relazioni verso la liberalizzazione degli scambi conformemente alle norme
 dell’OMC;
@@ -93,7 +97,7 @@ e le attività economiche nei rispettivi territori.
 2. Gli obiettivi del presente Accordo, che si fonda su relazioni commerciali fra
 economie di mercato, sono:
 (a) liberalizzare gli scambi di beni, conformemente all’articolo XXIV
-dell’Accordo generale sulle tariffe doganali e il commercio6 (denominato
+dell’Accordo generale sulle tariffe doganali e il commercio7 (denominato
 qui di seguito «GATT 1994»);
 (b) sviluppare progressivamente un contesto favorevole all’incremento dei flussi
 d’investimento e del commercio di servizi;
@@ -101,7 +105,7 @@ d’investimento e del commercio di servizi;
 (d) sostenere lo sviluppo armonico delle relazioni economiche tra le Parti
 mediante l’assistenza tecnica e finanziaria.
 
-6
+7
 
 2
 
@@ -122,7 +126,7 @@ Art. 3
 Campo d’applicazione territoriale
 
 Il presente Accordo è applicabile al territorio delle Parti, fatte salve le disposizioni
-del Protocollo C7.
+del Protocollo C8.
 
 II Commercio di merci
 Art. 4
@@ -132,7 +136,7 @@ Campo d’applicazione materiale
 Il presente capitolo si applica ai seguenti prodotti originari dell’Egitto o di uno Stato
 dell’AELS:
 (a) tutti i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di
-designazione e di codificazione delle merci8 (qui di seguito denominato
+designazione e di codificazione delle merci9 (qui di seguito denominato
 «SA»), esclusi i prodotti elencati nell’Allegato I;
 (b) i prodotti agricoli trasformati che figurano nel Protocollo A, tenuto debitamente conto delle disposizioni previste in tale Protocollo;
 (c) il pesce e gli altri prodotti del mare, figuranti nelle disposizioni dell’Allegato II; e
@@ -154,9 +158,9 @@ effetto equivalente.
 effetto equivalente sui prodotti originari di uno Stato dell’AELS, conformemente
 alle disposizioni contenute nell’Allegato IV.
 
-7
-
 8
+
+9
 
 Gli all. all’Acc. non sono pubblicati nella RU. Sono ottenibili presso l’Ufficio federale
 delle costruzioni e della logistica, 3000 Berna, e sono consultabili, in lingua
@@ -235,8 +239,8 @@ Regolamenti tecnici
 
 1. I diritti e gli obblighi delle Parti in materia di regolamenti tecnici, di norme e di
 procedure di valutazione della conformità sono retti dall’Accordo dell’OMC sugli
-ostacoli tecnici al commercio9 (denominato qui di seguito «Accordo dell’OMC sugli
-OTC»).
+ostacoli tecnici al commercio10 (denominato qui di seguito «Accordo dell’OMC
+sugli OTC»).
 2. Le Parti rafforzano la loro cooperazione in materia di regolamenti tecnici, norme
 e procedure di valutazione della conformità al fine di migliorare la comprensione
 reciproca dei rispettivi sistemi, di facilitare l’accesso ai rispettivi mercati e di preparare in tal modo una base per eventuali accordi di riconoscimento reciproco.
@@ -250,7 +254,7 @@ Misure sanitarie e fitosanitarie
 
 1. Le Parti applicano le loro misure sanitarie e fitosanitarie in maniera non discriminatoria e non introducono misure che possano ostacolare indebitamente il commercio.
 2. I principi sanciti dal paragrafo 1 si applicano conformemente all’Accordo
-dell’OMC sull’applicazione di misure sanitarie e fitosanitarie10, il quale è dichiarato
+dell’OMC sull’applicazione di misure sanitarie e fitosanitarie11, il quale è dichiarato
 parte integrante del presente Accordo.
 Art. 15
 
@@ -264,12 +268,12 @@ Art. 16
 Sovvenzioni e misure compensative
 
 1. I diritti e gli obblighi delle Parti relativi alle sovvenzioni e alle misure compensative sono retti dagli articoli VI e XVI del GATT 1994, dall’Accordo dell’OMC sulle
-sovvenzioni e sulle misure compensative11 e dall’Accordo dell’OMC sull’agricoltura12.
+sovvenzioni e sulle misure compensative12 e dall’Accordo dell’OMC sull’agricoltura13.
 
-9
 10
 11
 12
+13
 
 RS 0.632.20, all. 1A.6
 RS 0.632.20, all. 1A.4
@@ -289,7 +293,7 @@ Art. 17
 
 Misure antidumping
 
-1. I diritti e gli obblighi delle Parti quanto all’applicazione delle misure antidumping sono retti dall’articolo VI del GATT 1994 e dall’Accordo relativo all’applicazione dell’articolo VI del GATT 199413.
+1. I diritti e gli obblighi delle Parti quanto all’applicazione delle misure antidumping sono retti dall’articolo VI del GATT 1994 e dall’Accordo relativo all’applicazione dell’articolo VI del GATT 199414.
 2. Una Parte che ritenga che le sovvenzioni accordate incidano sugli scambi con
 un’altra Parte, può adottare misure adeguate sulla base degli Accordi summenzionati
 e della legislazione interna d’applicazione.
@@ -298,7 +302,7 @@ Art. 18
 Misure di salvaguardia
 
 1. Nelle relazioni tra le Parti si applicano le disposizioni dell’articolo XIX del
-GATT 1994 e quelle dell’Accordo dell’OMC sulle misure di salvaguardia14.
+GATT 1994 e quelle dell’Accordo dell’OMC sulle misure di salvaguardia15.
 2. Prima di applicare misure di salvaguardia in virtù dell’articolo XIX del GATT
 1994 e dell’Accordo dell’OMC sulle misure di salvaguardia, la Parte che intende
 adottare tali misure deve fornire al Comitato misto tutte le informazioni richieste per
@@ -324,8 +328,8 @@ misure straordinarie intese ad aumentare o a reintrodurre i dazi.
 2. Tali misure possono essere adottate soltanto a favore di nuove industrie o di
 alcuni settori in via di ristrutturazione o confrontati con gravi difficoltà, in particolare se queste sono all’origine di gravi problemi sociali.
 
-13
 14
+15
 
 6
 
@@ -423,8 +427,8 @@ Protezione della proprietà intellettuale
 discriminatoria dei diritti di proprietà intellettuale e adottano misure per far rispettare tali diritti in caso di violazioni, falsificazioni e pirateria, conformemente alle
 disposizioni del presente articolo, dell’Allegato V del presente Accordo e
 dell’Accordo dell’OMC sugli aspetti dei diritti di proprietà intellettuale attinenti al
-commercio15 (denominato qui di seguito «Accordo TRIPS»).
-15
+commercio16 (denominato qui di seguito «Accordo TRIPS»).
+16
 
 8
 
@@ -484,7 +488,7 @@ Art. 26
 Scambi di servizi
 
 1. Le Parti ribadiscono i rispettivi impegni assunti nel quadro dell’Accordo generale
-sul commercio dei servizi16 (qui di seguito denominato «GATS») e in particolare
+sul commercio dei servizi17 (qui di seguito denominato «GATS») e in particolare
 l’impegno ad accordarsi reciprocamente il trattamento di nazione più favorita (qui di
 seguito denominata «NPF») negli scambi nei settori dei servizi ai quali si applicano
 tali impegni.
@@ -515,7 +519,7 @@ Pagamenti per transazioni correnti
 Fatte salve le disposizioni dell’articolo 30, le Parti consentono che tutti i pagamenti
 per le transazioni correnti siano fatti in una valuta liberamente convertibile.
 
-16
+17
 
 10
 
@@ -849,10 +853,53 @@ presente Accordo, la versione inglese prevale.
 
 Ordinamento tariffale AELS
 
-Accordo tra la Confederazione Svizzera e la Repubblica
-araba d’Egitto relativo al commercio di prodotti agricoli
-Concluso il 27 gennaio 2007
-Applicato provvisoriamente dal 1° agosto 2007
+Campo d’applicazione dell’Accordo di libero scambio
+il 1° settembre 2008
+Stati partecipanti
+
+Ratifica
+
+Egitto
+Islanda
+Norvegia
+Svizzera
+Liechtenstein
+
+29 giugno
+7 giugno
+15 giugno
+21 giugno
+24 settembre
+
+18
+
+Entrata in vigore
+
+2007
+2007
+2007
+2008
+2008
+
+1° agosto
+1° agosto
+1° agosto
+1° settembre
+1° novembre
+
+2007
+2007
+2007
+2008
+2008
+
+Acc. tra gli Stati dell'AELS e l'Egitto
+
+0.632.313.211
+
+Accordo
+tra la Confederazione Svizzera e la Repubblica araba
+d’Egitto relativo al commercio di prodotti agricoli
 
 Art. 1
 1. Il presente Accordo relativo al commercio di prodotti agricoli tra la Svizzera e
@@ -861,7 +908,7 @@ dell’AELS e dall’Egitto (di seguito denominato «l’Accordo di libero scamb
 particolare in relazione con l’articolo 4. È parte integrante degli strumenti con i quali
 si istituisce una zona di libero scambio tra gli Stati dell’AELS e l’Egitto.
 2. Il presente Accordo si applica parimenti al Principato del Liechtenstein fintanto
-che è in vigore il Trattato di unione doganale del 29 marzo 192317 tra la Svizzera e il
+che è in vigore il Trattato di unione doganale del 29 marzo 192318 tra la Svizzera e il
 Principato del Liechtenstein.
 Art. 2
 L’Egitto accorda concessioni doganali per i prodotti agricoli originari della Svizzera
@@ -875,23 +922,25 @@ esportazioni), 11 (Imposizione interna), 12 (Pagamenti e trasferimenti), 15 (Imp
 commerciali di Stato) e 21 (Deroghe generali) del capitolo Commercio di merci.
 Art. 4
 Le Parti confermano i diritti e gli obblighi risultanti dall’Accordo dell’OMC
-sull’agricoltura18.
+sull’agricoltura19.
+Art. 5
+I diritti e gli obblighi delle Parti concernenti le misure sanitarie e fitosanitarie sono
+disciplinati dall’Accordo dell’OMC sull’applicazione di misure sanitarie e fitosanitarie20.
 
-17
 18
-
-18
+19
+20
 
 RS 0.631.112.514
 RS 0.632.20, all. 1A.3
+RS 0.632.20, all. 1A.4
+
+19
 
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
-Art. 5
-I diritti e gli obblighi delle Parti concernenti le misure sanitarie e fitosanitarie sono
-disciplinati dall’Accordo dell’OMC sull’applicazione di misure sanitarie e fitosanitarie19.
 Art. 6
 1. Le Parti si dichiarano disposte, ciascuna nell’ambito della propria politica agricola, a proseguire gli sforzi per una ulteriore liberalizzazione dei loro scambi di prodotti agricoli.
 2. La prima revisione ha luogo al più tardi quattro anni dopo l’entrata in vigore del
@@ -923,16 +972,11 @@ Doris Leuthard
 
 Rachid Mohamed Rachid
 
-19
+20
 
-RS 0.632.20, all. 1A.4
-
-19
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 0.632.313.211
-
-Ordinamento tariffale AELS
-
 Allegato I
 
 Concessioni doganali accordate dall’Egitto sui prodotti agricoli
@@ -1003,8 +1047,6 @@ specified or included.
 04 02 29 91
 04 06 10 90
 
-20
-
 Description
 
 Milk
@@ -1027,7 +1069,11 @@ matter
 
 100 % unlimited
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+21
+
+0.632.313.211
+
+Ordinamento tariffale AELS
 
 Egyptian Code
 
@@ -1039,7 +1085,7 @@ Tomatoes prepared or preserved otherwise than vinegar
 or acetic acid other than tomatoes whole or in pieces, of a
 weight over 5 kg net
 
-0.632.313.211
+22
 
 Reduction of
 Customs
@@ -1052,11 +1098,9 @@ Quota
 
 100
 
-21
-
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Allegato II
 
@@ -1130,8 +1174,6 @@ fr./pezzo
 
 0207.
 
-22
-
 6.00
 10.00
 
@@ -1144,15 +1186,33 @@ esente
 
 17.00
 
+23
+
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
 
-1
+Aliquota
+preferenziale
+applicabile
 
-Designazione della merce
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
+
+1
 
 2
 
@@ -1180,6 +1240,10 @@ ex 90 91
 10 99
 90 10
 90 90
+
+24
+
+Designazione della merce
 
 – bulbi, cipolle, tuberi, radici tuberose, zampe
 e rizomi, in vegetazione o fioriti; piantimi,
@@ -1229,28 +1293,7 @@ impregnati o altrimenti preparati:
 – – altri (per esempio, imbianchiti, tinti,
 impregnati)
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
-
 esente
-
-1.40
-
 esente
 esente
 esente
@@ -1272,31 +1315,13 @@ esente
 esente
 esente
 
-23
+1.40
 
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
-
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
 
 Designazione della merce
 
@@ -1373,7 +1398,23 @@ ex 9010
 
 10 60
 
-24
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 6.00
 
@@ -1395,11 +1436,31 @@ esente
 
 esente
 
+25
+
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -1455,23 +1516,7 @@ freschi o refrigerati:
 – cavoletti di Bruxelles:
 20 10 – – dal 1° febbraio al 31 agosto
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+26
 
 esente
 esente
@@ -1492,32 +1537,12 @@ esente
 esente
 esente
 esente
-
-25
 
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
-
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
 
 1
 
@@ -1572,7 +1597,23 @@ Designazione della merce
 – – cavoli ricci senza testa:
 90 80 – – – dall’11 maggio al 24 maggio
 
-26
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 esente
 
@@ -1593,12 +1634,32 @@ esente
 esente
 esente
 esente
+
+27
 
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -1655,23 +1716,7 @@ spp.), fresche o refrigerate:
 – – – altri:
 19 50 – – – – – dal 21 dicembre alla fine di febbraio
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+28
 
 esente
 5.00
@@ -1694,31 +1739,11 @@ esente
 esente
 esente
 
-27
-
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
-
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
 
 1
 
@@ -1776,7 +1801,23 @@ simili radici commestibili, freschi o refrigerati:
 – – – sedano da condimento (con foglia,
 con diametro della rapa inferiore a 7 cm):
 
-28
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 esente
 esente
@@ -1796,12 +1837,32 @@ esente
 esente
 esente
 esente
+
+29
 
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -1855,23 +1916,7 @@ superiore a 6 cm ma non eccedente 12 cm
 (n. cont. 15)
 0050 – cetriolini
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+30
 
 esente
 esente
@@ -1894,31 +1939,11 @@ esente
 esente
 esente
 
-29
-
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
-
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
 
 Designazione della merce
 
@@ -1990,7 +2015,23 @@ refrigerati:
 90 81
 90 90
 
-30
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 esente
 esente
@@ -2009,12 +2050,32 @@ esente
 esente
 esente
 esente
+
+31
 
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 Designazione della merce
 
@@ -2093,23 +2154,7 @@ giardini):
 60 11
 60 90
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+32
 
 esente
 esente
@@ -2132,34 +2177,16 @@ esente
 
 esente
 esente
-
-31
 
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
-
 1
+
+Designazione della merce
 
 2
 
@@ -2185,10 +2212,6 @@ ex 9090
 32 00
 33 00
 39 00
-
-32
-
-Designazione della merce
 
 – – spinaci, tetragonie (spinaci della Nuova
 Zelanda):
@@ -2239,6 +2262,24 @@ legumi:
 – – patate, anche tagliate in pezzi o a fette, ma
 non altrimenti preparate:
 
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
+
 esente
 esente
 esente
@@ -2260,12 +2301,32 @@ esente
 esente
 esente
 esente
+
+33
 
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -2320,23 +2381,7 @@ angularis):
 – – altri:
 40 99 – – – altri
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+34
 
 10.00
 esente
@@ -2359,31 +2404,11 @@ esente
 esente
 esente
 
-33
-
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
-
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
 
 1
 
@@ -2409,15 +2434,13 @@ lordi)
 50 00
 0805.
 
+Designazione della merce
+
 10 00
 20 00
 40 00
 50 00
 90 00
-
-34
-
-Designazione della merce
 
 – fave (Vicia faba var. major) e favette
 (Vicia faba var. equina, Vicia faba var. minor):
@@ -2463,6 +2486,24 @@ clementine, wilkings e simili ibridi di agrumi
 (Citrus aurantifolia, Citrus latifolia)
 – altri
 
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
+
 esente
 esente
 esente
@@ -2484,12 +2525,32 @@ esente
 esente
 esente
 esente
+
+35
 
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 Designazione della merce
 
@@ -2568,23 +2629,7 @@ ex 10 12
 20 10
 20 11
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+36
 
 esente
 esente
@@ -2606,14 +2651,40 @@ esente
 5.00
 3.00
 3.00
-
-35
 
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
+
+1
+
+ex 3010
+ex 3020
+
+40 12
+40 13
+40 15
+40 92
+40 93
+40 95
+0810.
+10 10
+10 11
+0811.
+10 00
+ex10
+00
+90 10
+90 21
+90 29
+90 90
+0812.
+
+90 10
+
+Designazione della merce
 
 Aliquota
 preferenziale
@@ -2684,37 +2755,6 @@ presentate:
 – – frutta tropicali
 
 esente
-
-1
-
-ex 3010
-ex 3020
-
-40 12
-40 13
-40 15
-40 92
-40 93
-40 95
-0810.
-10 10
-10 11
-0811.
-10 00
-ex10
-00
-90 10
-90 21
-90 29
-90 90
-0812.
-
-90 10
-
-36
-
-Designazione della merce
-
 esente
 
 3.00
@@ -2737,11 +2777,31 @@ esente
 
 esente
 
+37
+
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -2798,23 +2858,7 @@ coriandolo, di cumino, di carvi; bacche di ginepro:
 20 00 – semi di coriandolo
 30 00 – semi di cumino
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+38
 
 6.50
 3.50
@@ -2842,31 +2886,11 @@ esente
 esente
 esente
 
-37
-
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
-
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
 
 1
 
@@ -2925,7 +2949,23 @@ Semi, frutti e spore da sementa:
 – semi di barbabietole da zucchero:
 10 90 – – altri
 
-38
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 esente
 esente
@@ -2952,12 +2992,32 @@ esente
 esente
 
 esente
+
+39
 
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -2974,8 +3034,6 @@ Voce di tariffa
 
 1211.
 
-Designazione della merce
-
 99 99
 
 10 00
@@ -2991,6 +3049,10 @@ Designazione della merce
 30 00
 
 91 90
+
+40
+
+Designazione della merce
 
 – semi di piante foraggiere:
 – – di erba medica
@@ -3040,24 +3102,6 @@ compresi altrove:
 – – barbabietole da zucchero
 – – – altri
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
-
 esente
 esente
 esente
@@ -3080,34 +3124,16 @@ esente
 esente
 
 esente
-
-39
 
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
-
 1
+
+Designazione della merce
 
 2
 
@@ -3136,10 +3162,6 @@ ex 10 99
 ex 10 99
 
 ex 90 91
-
-40
-
-Designazione della merce
 
 – – altri:
 – – – radici di cicoria, essiccate:
@@ -3188,6 +3210,24 @@ annuo di 500 t
 – – – in recipienti di vetro di capacità non
 eccedente 2 l, per usi tecnici
 
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
+
 esente
 esente
 
@@ -3211,11 +3251,31 @@ esente
 
 esente
 
+41
+
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -3272,23 +3332,7 @@ ex 90 38 – – – – in cisterne o fusti metallici, per usi
 tecnici
 ex 90 39 – – – – altri, per usi tecnici
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+42
 
 5.50
 esente
@@ -3313,33 +3357,15 @@ esente
 145.00
 155.20
 
-41
-
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
-
 1
+
+Designazione della merce
 
 2
 
@@ -3364,10 +3390,6 @@ ex 00 19
 90 10
 90 20
 1522. 00 00
-
-42
-
-Designazione della merce
 
 – – altri
 – – – altri
@@ -3416,6 +3438,24 @@ colorate)
 Degras; residui provenienti dal trattamento delle
 sostanze grasse o delle cere animali o vegetali
 
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
+
 145.00
 155.20
 
@@ -3435,11 +3475,31 @@ esente
 esente
 esente
 
+43
+
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
+
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 1
 
@@ -3499,23 +3559,7 @@ dolcificanti
 dolcificanti
 99 21 – – – – frutta tropicale
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
+44
 
 esente
 esente
@@ -3536,32 +3580,12 @@ esente
 
 esente
 esente
-
-43
 
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
-
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
 
 Designazione della merce
 
@@ -3641,7 +3665,23 @@ dolcificanti
 19 30
 19 40
 
-44
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
 
 esente
 esente
@@ -3663,15 +3703,33 @@ esente
 esente
 35.00
 
+45
+
 0.632.313.211
 
-Acc. tra gli Stati dell'AELS e l'Egitto
+Ordinamento tariffale AELS
 
 Voce di tariffa
 
-1
+Aliquota
+preferenziale
+applicabile
 
-Designazione della merce
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
+
+1
 
 2
 
@@ -3695,6 +3753,10 @@ Designazione della merce
 80 89
 80 98
 80 99
+
+46
+
+Designazione della merce
 
 – succhi di pompelmo o di pomelo:
 – – d’un valore Brix non eccedente 20:
@@ -3744,24 +3806,6 @@ dolcificanti:
 – – – – di frutta tropicali
 – – – – altri
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
-
 35.00
 esente
 35.00
@@ -3783,33 +3827,15 @@ esente
 esente
 45.50
 
-45
-
 0.632.313.211
 
-Ordinamento tariffale AELS
+Acc. tra gli Stati dell'AELS e l'Egitto
 
 Voce di tariffa
 
-Aliquota
-preferenziale
-applicabile
-
-Aliquota NPF
-applicabile
-meno
-
-(fr. per 100 kg
-lordi)
-
-(fr. per 100 kg
-lordi)
-
-3
-
-4
-
 1
+
+Designazione della merce
 
 2
 
@@ -3821,10 +3847,6 @@ lordi)
 
 90 98
 90 99
-
-46
-
-Designazione della merce
 
 – miscugli di succhi:
 – – succhi di ortaggi o legumi:
@@ -3844,6 +3866,24 @@ dolcificanti:
 – – – – – a base di frutta tropicali
 – – – – – altri
 
+Aliquota
+preferenziale
+applicabile
+
+Aliquota NPF
+applicabile
+meno
+
+(fr. per 100 kg
+lordi)
+
+(fr. per 100 kg
+lordi)
+
+3
+
+4
+
 16.00
 13.00
 
@@ -3852,3 +3892,11 @@ esente
 
 esente
 esente
+
+47
+
+0.632.313.211
+
+48
+
+Ordinamento tariffale AELS
