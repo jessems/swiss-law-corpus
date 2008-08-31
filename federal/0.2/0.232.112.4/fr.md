@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20080513-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 

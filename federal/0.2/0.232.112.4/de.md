@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20080513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20080513-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
