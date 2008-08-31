@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2007-12-21"
-source: "https://www.lexfind.ch/tolv/115507/it"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/115520/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -788,13 +788,11 @@ I termini particolari quali tenuta, azienda, fattoria, castello e simili sono ri
 I termini laudativi e specificazioni quali riserva, crus e simili sono riservati ai vini DOC.
 6
 Non sono ammessi nomi di fantasia per eludere le norme di cui ai cpv. precedenti.
-Denominazione di provenienza (DP)
-1
-Art. 63
-Il limite di produzione previsto dall’art. 372 cpv. 2 dell’Ordinanza sulle derrate alimentari è
-fissato in 1,4 kg/m2 e concerne solo le uve di ceppo europeo, esclusi gli incroci interspecifici. 9)
-2 10)
-...
+Denominazione tradizionale9)
+Art. 6310)
+Per la produzione di vino con indicazione geograﬁca tipica e denominazione tradizionale
+propria «Nostrano», possono essere usate solo uve di ceppo europeo, esclusi gli incroci interspeciﬁci ad
+eccezione di varietà principali o complementari esplicitamente ammesse per la produzione di vini DOC.
 Capitolo IV
 Vini DOC
 Condizioni per l’uso delle DOC
@@ -1476,11 +1474,12 @@ vendemmia 2004 - BU 2004, 409.
 Art. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
 9)
-Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
-vendemmia 2004 - BU 2004, 409.
+
+Nota marginale modificata dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 582.
+
 10)
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
-vendemmia 2004 - BU 2004, 409.
+Art. modiﬁcato dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 582; precedente modiﬁca: BU
+2004, 409.
 11)
 Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
