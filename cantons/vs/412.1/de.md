@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "412.1"
-title: "Gesetz welches das Bundesgesetz über die Berufsbildung vollzieht"
+title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/98299/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/98303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19266"
 format: "pdf"
 ---
@@ -12,783 +12,1100 @@ format: "pdf"
 412.1
 -1-
 
-Gesetz
-welches das Bundesgesetz über die Berufsbildung
-vollzieht
-vom 14. November 1984
+Einführungsgesetz
+zum Bundesgesetz über die Berufsbildung
+(EGBBG)
+vom 13. Juni 2008
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
-eingesehen das Bundesgesetz über die Berufsbildung vom 19. April 1978;
-eingesehen Artikel 30, Ziffer 3, Buchstabe b der Kantonsverfassung vom
-8. März 1907
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002
+(BBG);
+eingesehen die Bundesverordnung über die Berufsbildung vom 19. November
+2003 (BBV);
+eingesehen die Artikel 13 Absatz 1, 15 Ziffer 2, 31 Absatz 3 Ziffer 1 und 42
+Absatz 2 der Kantonsverfassung;
+eingesehen den Artikel 43 des Gesetzes über die Organisation der Räte und
+die Beziehungen zwischen den Gewalten;
 auf Antrag des Staatsrates,
-beschliesst:
+verordnet:
 
-1. Titel: Geltungsbereich
+1. Kapitel: Allgemeine Bestimmungen
 Art. 1
+Zweck des Gesetzes
 1
-Der Geltungsbereich des Vollzugsgesetzes ist in Artikel 1 des Bundesgesetzes über die Berufsbildung vom 19. April 1978 umschrieben (nachfolgend mit
-BBG bezeichnet).
+Das vorliegende Gesetz (nachstehend: das Gesetz) regelt den Vollzug des
+Bundesgesetzes über die Berufsbildung (BBG) und der Bundesverordnung
+über die Berufsbildung (BBV).
 2
-Dieses Gesetz regelt namentlich:
-a) die Studien- und Berufsberatung;
-b) die berufliche Grundausbildung;
-c) die berufliche Fort- und Weiterbildung.
-3
-Das Walliser Zentrum für touristische Ausbildung und die Handelsmittelschulen sind zudem besonderen Vorschriften unterstellt.
-Art. 1bis1 Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
-auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben
-nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes
-nicht entgegenstehen.
-
-2. Titel: Vollzugsorgane
-1. Kapitel: Organisation
+Es enthält ausserdem die nötigen ergänzenden kantonalen Bestimmungen zur
+Umsetzung des Bundesrechts.
 Art. 2
+Geltungsbereich
 1
-Die Berufsbildung im Sinne des BBG untersteht dem Staatsrat der den Vollzug durch das Erziehungsdepartement ausübt (nachfolgend mit Departement
-bezeichnet).
+Das Gesetz regelt für sämtliche Berufsbereiche ausserhalb der Hochschulen:
+a) die berufliche Grundbildung, einschliesslich der eidgenössischen Berufsmaturität;
+b) die höhere Berufsbildung;
+c) die berufsorientierte Weiterbildung;
+d) die Berufs-, Studien- und Laufbahnberatung (nachstehend: die Beratung);
+e) die weiteren Massnahmen im Zusammenhang mit der Berufsbildung, namentlich die Vorbereitungsmassnahmen und die Anrechnung bereits erbrachter Bildungsleistungen.
+2
+Die allgemeine Weiterbildung wird in einem besonderen Gesetz geregelt.
 
 412.1
--22
-
-Dieses erfüllt seine Aufgabe in Mitarbeit:
-a) der kantonalen Berufsbildungskommission;
-b) des kantonalen Amtes für Berufsbildung;
-c) der Studien- und Berufsberatungsstellen;
-d) der Berufsschulen;
-e) der Berufsbildungskommissionen der Gemeinden;
-f) der Berufsverbände;
-g) des kantonalen Gesundheitsamtes.
-3
-Das Departement holt die Vormeinung des Lehrmeisters und der Eltern des
-Lehrlings ein, sofern sie unmittelbar betroffen sind.
-
-2. Kapitel: Erziehungsdepartement
-Art. 3
-Zuständigkeit
+-2Art. 3
+Ziele
 1
-Das Erziehungsdepartement ist die zuständige kantonale Behörde in allen
-Fragen, für die nicht ausdrücklich eine andere Stelle bezeichnet wurde (Art.
-65, Ziff. 1, BBG).
+Die kantonale Behörde arbeitet mit den Organisationen der Arbeitswelt zusammen und schafft mit ihrer Berufsbildungs- und Weiterbildungspolitik ein
+Bildungssystem, in dem sich die Einzelnen verwirklichen und ihre Fähigkeiten lebenslang so gut wie möglich entwickeln können. Dieses System ermöglicht den Einzelnen die Integration in die Gesellschaft und in die Arbeitswelt.
 2
-Der Vorsteher des Departements kann durch einen zu veröffentlichenden
-Beschluss bestimmte Kompetenzen dem Vorsteher des Amtes für Berufsbildung übertragen.
+Mit seiner Berufsbildungs-, Beratungs- und Weiterbildungspolitik will der
+Kanton insbesondere:
+a) die berufliche Grundbildung im dualen System (Lehre) und subsidiär in
+Lehrwerkstätten fördern, entwickeln, aufwerten, konsolidieren und
+kontrollieren;
+b) allen Ausbildungswilligen die Möglichkeit geben, einen anerkannten Titel
+der Sekundarstufe II zu erwerben;
+c) den Zugang zur Weiterbildung erleichtern und fördern, um die Qualifikationen der Erwachsenen zu entwickeln;
+d) ein Berufsbildungssystem, das der Wettbewerbsfähigkeit der Betriebe und
+Einrichtungen und dem Fortbestand des dem Kanton eigenen Know-hows
+dient und den Bedürfnissen der Wirtschaft des Kantons entspricht, fördern;
+e) den kantonalen Zusammenhalt mit Austauschen, Mobilität und Zweisprachigkeit und die Harmonisierung zwischen den Kantonen fördern.
 Art. 4
-Beschwerde
-1
-Gegen die Entscheide des Departements kann innert dreissig Tagen Beschwerde an den Staatsrat erhoben werden gemäss den Formvorschriften des
-Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-Ausgenommen hievon sind die Beschwerdeentscheide gemäss Artikel 9 des
-vorliegenden Gesetzes.
-2
-Ferner sind die Beschwerdewege gemäss Artikel 68 BBG vorbehalten.
-
-3. Kapitel: kantonale Berufsbildungskommission
+Vorbereitungsmassnahmen
+Der Kanton organisiert in Zusammenarbeit mit den betreffenden Organisationen und Einrichtungen eine angemessene Anzahl Vorbereitungsmassnahmen.
+Diese bereiten die Personen, die nach der obligatorischen Schulzeit Bildungsdefizite aufweisen, auf die berufliche Grundbildung vor.
 Art. 5
-Zusammensetzung
+Zusammenarbeit
 1
-Die kantonale Berufsbildungskommission besteht aus 13 bis 17 vom Staatsrat ernannten Mitgliedern. Der Vorsteher des Erziehungsdepartementes und
-der Vorsteher des kantonalen Amtes für Berufsbildung sind von Amtes wegen
-Mitglieder der Kommission.
+Im Rahmen dieses Gesetzes schafft und koordiniert die kantonale Behörde
+die nötige Zusammenarbeit für den guten Betrieb der Berufsbildung, insbesondere mit dem Bund, den anderen Kantonen und den interkantonalen Organisationen, den Gemeinden und den Organisationen der Arbeitswelt.
 2
-Die wichtigsten Wirtschaftszweige des Kantons sind durch einen Arbeitgeber und einen Arbeitnehmer vertreten, auch ein Vertreter des beruflichen Unterrichtes und ein Vertreter der Studien- und Berufsberatung sind Mitglied der
-Kommission. Das Vollzugsreglement umschreibt die Aufteilung nach regionalen und sprachlichen Eigenheiten.
-3
-Den Vorsitz führt der Vorsteher des Erziehungsdepartementes und, in seiner
-Abwesenheit, der Chef des kantonalen Amtes für Berufsbildung, der Sekretär
-der Kommission ist.
-4
-Die Kommission darf aus ihrer Mitte Subkommissionen bestellen.
-
-412.1
--3Art. 6
-Befugnisse
-1
-Die kantonale Berufsbildungskommission ist das beratende Organ des Erziehungsdepartementes in Fragen der Berufsbildung.
-2
-Ihre Befugnisse bestehen namentlich darin, dem Departement die Vormeinung zu unterbreiten über:
-a) Fragen der Studien- und Berufsberatung;
-b) Fragen, die ihr unterbreitet werden;
-c) Gesetzestexte in der Vorbereitung;
-d) Entwürfe, die in der Zuständigkeit des Grossen Rates liegen.
-3
-Die kantonale Berufsbildungskommission übt ihre Aufsicht über die Durchführung der Lehrabschlussprüfungen nach den Bestimmungen aus, die im
-Vollzugsreglement enthalten sind.
+Die Anbieter von Berufsbildung, die Organisationen der Arbeitswelt und die
+Gemeinden arbeiten untereinander zusammen.
+Art. 6
+Qualitätsentwicklung
+Die Anbieter von Berufsbildung stellen die Qualitätsentwicklung gemäss der
+Liste mit den Methoden des Bundesamtes für Berufsbildung und Technologie
+(BBT) für jeden der betreffenden Ausbildungssektoren sicher. Sie beachten
+die Qualitätsnormen, die vom BBT und allenfalls vom Departement herausgegeben werden.
 Art. 7
-Zuständigkeit
-1
-Die kantonale Berufsbildungskommission ist zuständig:
-a) um bei zivilrechtlichen Streitigkeiten aus dem Lehrvertrag eine Vermittlung zu versuchen;
-b) zur Ahndung strafbarer Handlungen (Art. 70 bis 72 BBG) im Rahmen des
-nachfolgenden Artikels 61.
-2
-Sie darf die Zuständigkeit von Buchstabe a des vorangehenden Abschnittes
-einer Subkommission übertragen.
+Übergang – Berufsprojekt
+Der Übergang vom Ende der obligatorischen Schulzeit zur Berufsbildung der
+Sekundarstufe II muss optimiert werden:
+a) indem während der obligatorischen Schulzeit die Risikogruppen ausgemacht und gezielt unterstützt werden;
+b) indem ein individuell abgestimmtes Berufsprojekt entwickelt wird;
 
-4. Kapitel: kantonales Amt für Berufsbildung
+412.1
+-3c) indem die Anforderungen der verschiedenen Beteiligten harmonisiert werden;
+d) indem eine langfristige Strategie zur Partnerschaft zwischen den verschiedenen Beteiligten entwickelt wird.
 Art. 8
-Zuständigkeit
-1
-Das kantonale Amt für Berufsbildung ist das Vollzugsorgan aller vom
-Staatsrat und vom Erziehungsdepartement im Rahmen dieses Gesetzes sowie
-von der kantonalen Berufsbildungskommission aufgrund des obigen Artikels
-7 gefassten Beschlüsse.
-2
-Seine eigenen Zuständigkeiten sind (Art. 65, Ziff. 2, BBG):
-1. den Lehrantritt nach Beginn des Schuljahres bewilligen und Jugendliche,
-die das 15. Altersjahr im laufenden Ziviljahr vollenden, als Lehrlinge zulassen (Art. 8, Ziff. 2 und Art. 9, Ziff. 2, BBG)
-2. in besonderen Fällen die Ausbildung von Lehrlingen bewilligen oder
-untersagen (Art. 10, Ziff. 3 und 4, BBG und Art. 9, Ziff. 5, BBV);
-3. Ausnahmen vom Besuch des obligatorischen Lehrmeisterkurses bewilligen (Art. 11, Ziff. 3, BBG);
-4. im Einzelfall die Höchstzahl der Lehrlinge, die gleichzeitig in einem Betrieb ausgebildet werden dürfen, vorübergehend erhöhen (Art. 15, Ziff. 3,
-BBG);
-5. Lehrlinge von bestimmten Betrieben vom Besuch der Einführungskurse
-befreien (Art. 16, Ziff. 3, BBG und Art. 15, Ziff. 2 und 3, BBV);
-6. die Lehrverträge genehmigen (Art. 20 BBG) und die Verlängerung der
-Probezeit auf sechs Monate bewilligen (Art. 21, Ziff. 2 BBG), in Einzelfällen die Dauer der Lehrzeit verlängern oder verkürzen (Art. 18, Ziff. 2,
-BBG);
-7. entscheiden, ob ein Lehrverhältnis im Sinne des Gesetzes vorliegt, wenn
-ein Behinderter wegen seines Gebrechens nicht alle im Ausbildungspro-
-
-412.1
--4gramm vorgeschriebenen Arbeiten ausführen kann und die notwendigen
-Massnahmen treffen (Art. 19, Ziff. 1 und 2, BBG);
-8. die Berufslehre und den beruflichen Unterricht überwachen, für den guten Lauf der Einführungskurse sorgen und soweit erforderlich die notwendigen Massnahmen treffen (Art. 24, Ziff. 1 und 3, Art. 65, Ziff. 2,
-Art. 16, Ziff. 4, BBG);
-9. bei wesentlichen Änderungen des Lehrvertrages oder bei Auflösung desselben die notwendigen Massnahmen treffen (Art. 25 Ziff. 1 und 3, BBG)
-oder ein Lehrverhältnis durch Widerruf der Genehmigung aufheben (Art.
-25, Ziff. 2, BBG);
-10. die Abschlussprüfungen der Berufsmittelschule durchführen und die Experten dafür ernennen;
-11. den Lehrling vom Besuch des Pflichtunterrichtes und von der betreffenden Lehrabschlussprüfung befreien (Art. 30, Ziff. 3 und Art. 43, Ziff. 3,
-BBG);
-12. bei ungenügenden Leistungen in der Berufsschule nach Anhören derselben notwendige Vorkehren treffen, damit dem Lehrling nach Möglichkeit
-eine Grundausbildung entsprechend seinen Anlagen und Neigungen vermittelt wird (Art. 31 BBG);
-13. den Besuch ausserkantonaler Schulen oder Kurse erleichtern (Art. 32,
-Ziff. 2, BBG);
-14. bei der Klassenbildung Ausnahmen von der Regel zulassen (Art. 33, Ziff.
-2, BBG);
-15. entscheiden, ob ein Lehrling die Voraussetzungen zum Besuch der Berufsmittelschule oder von Freifächern erfüllt, wenn darüber Uneinigkeit
-besteht (Art. 25, Ziff. 3, BBV);
-16. über Ausnahmen in der zeitlich begrenzten Durchführung von
-Fortbildungskursen für Lehrkräfte entscheiden (Art. 31, Ziff. 2 BBV);
-17. das Ausbildungsprogramm und den Anlehrvertrag genehmigen oder verweigern (Art. 40, Ziff. 3 und 6, BBV) sich vergewissern ob das Ausbildungsziel erreicht wurde und nötigenfalls eine Verlängerung des Anlehrverhältnisses genehmigen (Art. 42 BBV);
-18. Gesuche um Bundessubventionen prüfen und an das Bundesamt für Industrie, Gewerbe und Arbeit weiterleiten (Art. 71 Ziff. 1 BBV), die Rechnungen prüfen und genehmigen (Art. 74, Ziff. 1, BBV).
-3
-Der Chef des kantonalen Amtes für Berufsbildung kann durch einen zu veröffentlichenden Beschluss bestimmte Zuständigkeiten den Direktoren der
-Berufsschulen übertragen.
+Durchlässigkeit des Systems
+Die Bestimmungen des Gesetzes müssen mit den Bestimmungen der ganzen
+kantonalen Schulgesetzgebung verbunden werden, damit die grösstmögliche
+Durchlässigkeit sowohl innerhalb der Berufsbildung (Passerellen innerhalb
+des Systems) als auch zwischen der Berufsbildung und den übrigen Bildungsbereichen gewährleistet ist.
 Art. 9
+Unterstützung des Bundes
+Die Umsetzung der Bestimmungen und Mittel gemäss BBG im Hinblick auf
+die Erlangung einer Unterstützung durch den Bund, namentlich bei der Infrastruktur, der Ausbildung, der Qualitätsentwicklung, der Forschung, der Information und der Dokumentation im Berufsbildungsbereich, obliegt der kantonalen Behörde.
+Art. 10
+Angebot an Berufsfachschulen
 1
-
-Beschwerde
-
-Gegen Verfügungen des kantonalen Amtes für Berufsbildung kann innert
-30 Tagen nach den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege beim Vorsteher des Erziehungsdepartementes Beschwerde geführt werden; sein Entscheid ist endgültig.
+Der Kanton sorgt in Zusammenarbeit mit den Organisationen der Arbeitswelt dafür, dass das Angebot an Berufsfachschulen den Bedürfnissen der Gesellschaft und der Wirtschaft entspricht.
 2
-Ferner sind die Beschwerdewege gemäss Artikel 68 BBG vorbehalten.
+Für die Berufe, bei denen die praktische und/oder schulische Ausbildung im
+Kanton nicht organisiert wird, schliesst dieser die nötigen Vereinbarungen mit
+anderen Kantonen und/oder anderen Partnern ab.
+Art. 11
+Subventionen des Kantons
+Die Bestimmungen des kantonalen Subventionsgesetzes gelten direkt und
+vollständig für die Subventionen. Die Bestimmungen dieses Gesetzes gelten,
+soweit sie dem Subventionsgesetz nicht widersprechen.
+Art. 12
+Berufsbildungsfonds
+Der Berufsbildungsfonds wird in einem Spezialgesetz geregelt.
+Art. 13
+Gleichstellung
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der
+Funktion in gleicher Weise für Mann oder Frau.
+
+2. Kapitel: Vollzugsorgane
+1. Abschnitt: Direktionsorgane
+Art. 14
+Staatsrat
+1
+Die Berufsbildung untersteht der Leitung und der Oberaufsicht des Staatsrates, welcher diese über das Departement für Erziehung, Kultur und Sport
+(nachstehend: das Departement) ausübt.
 
 412.1
--5-
+-42
 
-5. Kapitel: Studien- und Berufsberatungsstellen
-Art. 10
-Auftrag und Mittel
-1
-Die Studien- und Berufsberatungsstellen (nachfolgend Berufsberatung genannt) helfen Jugendlichen und Erwachsenen, aus eigener Erkenntnis und
-Verantwortung eine ihren Fähigkeiten und Neigungen entsprechende Schul-,
-Berufs- oder Hochschulausbildung, eine Beschäftigung oder eine Berufslaufbahn zu wählen.
-2
-Die Berufsberatung erfolgt kontinuierlich und nach erzieherischen Gesichtspunkten. Sie ist freiwillig und unentgeltlich.
+Der Staatsrat sorgt für den Vollzug des Bundesrechts, der interkantonalen
+Vereinbarungen und des kantonalen Rechts. Er erlässt die nötigen Ausführungsbestimmungen.
 3
-Sie steht im Dienste des Ratsuchenden und enthält sich namentlich jeglicher
-Auslese im Auftrage Dritter.
+Er erlässt namentlich Verordnungen über:
+a) die Organisation und den Betrieb der Schulen der Berufsbildung, einschliesslich derjenigen, die eine Vollzeitausbildung oder in Lehrwerkstätten eine Ausbildung anbieten;
+b) die kantonale Berufsbildungskommission;
+c) die Aufgaben und den Betrieb der Beratung;
+d) die Organisationen der Arbeitswelt und deren Zusammenarbeit mit dem
+Staat;
+e) die Modalitäten zu den Qualifikationsverfahren bei der beruflichen Grundbildung und der eidgenössischen Berufsmaturität;
+f) die Anrechnung bereits erbrachter Bildungsleistungen;
+g) die Freikurse und die Stützkurse;
+h) die Modalitäten zum Übergang von einem Schuljahr zum nächsten;
+i) die Ausbildungen, die nur im Kanton angeboten werden.
+Art. 15
+Koordination der Zusammenarbeit
+Der Staatsrat definiert und koordiniert die nötige Zusammenarbeit zwischen
+dem Departement und den anderen Departementen, Dienststellen und anderen
+öffentlichen oder privaten Organen, die für einen besonderen Bereich der Berufsbildung zuständig sind.
+Art. 16
+Departement
+1
+Das Departement ist die zuständige Behörde in allen Fällen, in denen nicht
+ausdrücklich ein anderes Organ bezeichnet wird.
+2
+Der Departementsvorsteher kann mit einem veröffentlichten Entscheid gewisse Zuständigkeiten dem Chef der Dienststelle für Berufsbildung delegieren.
+Art. 17
+Dienststelle für Berufsbildung
+1
+Die Dienststelle für Berufsbildung (nachstehend: DB) ist das zuständige
+Organ für die Umsetzung der Berufsbildung und deren Aufsicht.
+2
+Sie ist ausserdem zuständig:
+a) nach Anhören der Berufsverbände die Ausbildung zu bewilligen bzw. die
+Bewilligung zu widerrufen, wenn der Anbieter die erforderlichen Bedingungen nicht mehr erfüllt;
+b) die Lehrverträge und Praktikumsverträge zu genehmigen und zu annullieren (Art. 24 BBG, Art. 14 Abs. 3 BBV und Art. 15 Abs. 4 BBV)
+c) die Bewilligung zur Ausbildung ausserhalb des Kantons zu erteilen;
+d) die Qualifikationsverfahren zu organisieren;
+e) die Dauer der beruflichen Grundbildung eines Lehrvertrages zu verkürzen
+oder zu verlängern (Art. 18 BBG) und die Verlängerung der Probezeit bis
+auf sechs Monate zu genehmigen;
+f) über Fälle von Gleichwertigkeiten von nicht formalisierten Berufsbildungen zu entscheiden (Art. 17 Abs. 5 BBG)
+g) den Lehrantritt nach Beginn des Schuljahres zu bewilligen;
+
+412.1
+-5h) die Ausnahmen vom Besuch des obligatorischen Ausbildungskurses für die
+Berufsbildner im Betrieb zu bewilligen;
+i) die Lernenden von gewissen Betrieben vom Besuch der überbetrieblichen
+Kurse zu befreien;
+j) den Lernenden von den Fächern des obligatorischen Unterrichts und von
+der entsprechenden Prüfung zu befreien;
+k) die Aufnahmekapazität in den Schulen für die Vollzeitausbildung festzusetzen;
+l) die Grundsätze bei der Zulassung von Personen in Ausbildung, die nicht
+im Kanton wohnhaft sind, festzulegen;
+m) das Angebot im Bereich der berufsorientierten Weiterbildung zu koordinieren und dafür zu sorgen, dass es den Bedürfnissen entspricht;
+n) dafür zu sorgen, dass die Beratung mit den arbeitsmarktlichen Massnahmen koordiniert wird;
+o) die privaten Institutionen, die vom Staatsrat zugelassen sind, zu beaufsichtigen und deren Qualität der schulischen und praktischen Ausbildungen sicherzustellen.
+p) Lehrstellen in Zusammenarbeit mit anderen Anbietern von Berufsbildung
+zu fördern;
+q) die kommunalen- oder interkommunalen Lehrlingskommissionen des
+Wohnorts der Lernenden im Falle einer Vertragsauflösung zu informieren.
+Art. 18
+Verschiedene Zusammenarbeit
+1
+Im Rahmen der Durchlässigkeit des kantonalen Bildungssystems arbeitet die
+DB mit den anderen Dienststellen des Departements, namentlich mit der
+Dienststelle für Unterrichtswesen bei Vorbereitungsmassnahmen und mit der
+Dienststelle für tertiäre Bildung, zusammen.
+2
+Die DB arbeitet mit den Dienststellen der anderen Departemente zusammen,
+namentlich mit denjenigen, die für die Beschäftigung, die Integration, die
+Wirtschaft, die Gesundheit und die berufliche Wiedereingliederung zuständig
+sind.
+Art. 19
+Beschwerde
+1
+Gegen Verfügungen der DB im Zusammenhang mit Artikel 17 kann innert
+30 Tagen nach Eröffnung beim Vorsteher des Departements Beschwerde geführt werden; sein Entscheid ist endgültig.
+2
+Gegen Verfügungen des Departements kann innert 30 Tagen nach Eröffnung
+beim Staatsrat Beschwerde geführt werden.
+3
+Das Beschwerdeverfahren wird im Gesetz über das Verwaltungsverfahren
+und die Verwaltungsrechtspflege geregelt.
+
+2. Abschnitt: Schulen – Berufsberatung
+Art. 20
+Berufsfachschulen
+1
+Die Berufsfachschulen vermitteln die schulische Bildung im Rahmen der
+beruflichen Grundbildung, einschliesslich der Stützkurse und der eidgenössischen Berufsmaturität. Sie können im Auftrag des Departements andere Koordinationsaufgaben wahrnehmen.
+
+412.1
+-62
+
+Sie arbeiten insbesondere für die überbetrieblichen Kurse, die Weiterbildungskurse, die Vorbereitung auf die eidgenössischen Berufs- und Fachprüfungen und die Vorbereitung auf die Fachhochschulen (FH) mit den Berufsverbänden zusammen.
+3
+
+Die Berufsfachschulen können subsidiär die – praktische und schulische –
+berufliche Grundbildung in Vollzeitausbildung oder in den Lehrwerkstätten
+anbieten.
 4
-Je nach Bedarf hilft sie bei der Lehrstellenvermittlung. Die Berufsberatung
-klärt die Jugendlichen über die Beschäftigungsaussichten, die von den Wirtschaftskreisen mitgeteilt werden, und über die Weiterbildungsmöglichkeiten
-in den einzelnen Berufen auf (Art. 3, Ziff. 1, BBV).
+
+Sie haben einen eigenen Erziehungsauftrag, insbesondere die Prävention und
+die Schulmediation.
 5
-Die Berufsberatung wird durch regelmässige Auskunftserteilung und Beratung ausgeübt. Die Mitarbeit der Eltern, der Schule, der Berufsverbände oder
-anderer Kreise wird angefordert, wenn es im Interesse des Ratsuchenden liegt.
-6
-Die Berufsberatung obliegt dem Staat.
-Art. 10bis2
+
+Sie arbeiten mit den verschiedenen Partnern der Berufsbildung zusammen
+und berücksichtigen im Rahmen des Möglichen und der zur Verfügung gestellten Mittel deren Bedürfnisse bei der Organisation des Bildungsangebots.
+Art. 21
+
+Berufsberatung
+
 1
-Die Studien- und Berufsberatungsstellen betreiben in jeder sozioökonomischen Region ein Berufsinformationszentrum (BIZ) für Erwachsene. Der
-Staatsrat kann die Tätigkeit eines BIZ jedoch auf mehrerer Regionen ausdehnen.
+
+Die Beratung unterstützt und hilft Jugendlichen und Erwachsenen unter ihrer
+eigenen Verantwortung und im Einklang mit ihrer Persönlichkeit bei der Studien-, Berufs- oder Laufbahnwahl sowie bei der Gestaltung der beruflichen
+Laufbahn. Die Beratung erfolgt durch Information und durch persönliche Beratung.
 2
-Die BIZ versehen die Beratung und die Neuorganisierung von Erwachsenen,
-insbesondere von Arbeitslosen, in Zusammenarbeit mit den regionalen Arbeitsvermittlungszentren (RAV). Sie nehmen eine berufliche Standortbestimmung vor und stellen die erworbenen Kenntnisse fest.
+Die Beratung leistet in Zusammenarbeit mit den Organisationen der Arbeitswelt und den Eltern/gesetzlichen Vertretern Hilfe bei der Lehrstellenvermittlung. Sie klärt die Jugendlichen und Erwachsenen über die Beschäftigungsaussichten, die von den Wirtschafts- und Berufskreisen mitgeteilt werden, und über die Weiterbildungsmöglichkeiten in den einzelnen Berufen auf.
 3
-Diese Leistungen werden einzeln oder gruppenweise erbracht.
+
+Die Beratung bietet ständige Leistungen in den diversen öffentlichen Schulen der Sekundarstufe I und II an und betreibt in jeder sozioökonomischen
+Region ein Berufsinformationszentrum (BIZ) für Erwachsene. Der Staatsrat
+kann die Tätigkeit eines BIZ jedoch auf mehrere Regionen ausdehnen.
 4
+
+Das BIZ kann die Beratung und die Neuorientierung von Erwachsenen, insbesondere von Arbeitssuchenden, auf Anordnung der regionalen Arbeitsvermittlungszentren (RAV) anbieten. Es nimmt eine berufliche Standortbestimmung vor und stellt mit den Berufsverbänden die erworbenen Kenntnisse fest.
+5
+
+Diese Leistungen werden einzeln oder gruppenweise erbracht.
+
+6
+
 Die betroffenen Gemeinden tragen die Kosten der Räumlichkeiten und ihrer
 Ausstattung. Diese Kosten werden nach dem in jeder sozio-ökonomischen
 Region geltenden Schlüssel verteilt.
-Art. 11
-Organisation und Ernennung
-Die Organisation der Berufsberatung und die Ernennung ihres Personals werden in einem eigenen Reglement des Staatsrates festgehalten.
+7
+8
 
-6. Kapitel: Berufsschulen
-Art. 12
-Auftrag
-1
-Die Berufsschulen haben einen eigenständigen Erziehungs-, Bildungs- und
-Informationsauftrag. Sie sind für den beruflichen Unterricht verantwortlich.
-Ihre Aufgabe ist in den Artikeln 27 und 29 BBG umschrieben, welche festsetzen, dass die Berufsschulen namentlich:
+Die Grundleistungen der Beratung sind kostenlos.
 
-412.1
--6a) den Lehrlingen die theoretischen Grundlagen vermitteln;
-b) durch eine allgemeine Bildung die Entfaltung ihrer Persönlichkeit fördern;
-c) Jugendlichen in der Anlehre den beruflichen Unterricht vermitteln;
-d) den Lehrlingen nach Möglichkeit Stützkurse, Freifächer und Vorbereitungskurse auf höhere Schulen anbieten;
-e) nach Bedarf Weiterbildungs- und berufliche Umschulungskurse organisieren;
-f) den Unterricht der Berufsmittelschule erteilen;
-g) unter anderem eine Information über die Rechte und Pflichten gemäss
-Lehrvertrag und Gesetzgebung der Berufsbildung erteilen.
-2
-Sie pflegen die Zusammenarbeit mit den Berufsverbänden namentlich im
-Bereich der Einführungskurse, der Weiterbildungskurse, der Vorbereitungskurse auf Meisterprüfungen, der Vorbereitungskurse für höhere Schulen.
-Art. 13
-Überwachung
-1
-Die in den Artikeln 27 und 29 BBG umschriebenen Berufsschulen sind dem
-kantonalen Amt für Berufsbildung unterstellt. Es überwacht den beruflichen
-Unterricht durch den Inspektor.
-2
-Das Vollziehungsreglement setzt die Befugnisse und Kompetenzen des Inspektors für Berufsbildung fest.
-Art. 14
-Ernennung
-1
-Die Direktoren, die Abteilungsleiter, das Verwaltungspersonal, das vollamtliche Lehrpersonal der Berufsschulen und die vollamtlichen Werkstattlehrer
-der Einführungskurse werden vom Staatsrat ernannt.
-2
-Die Hilfslehrer und die nebenamtlichen Werkstattlehrer der Einführungskurse werden vom Vorsteher des Erziehungsdepartementes ernannt.
-3
-Die interessierten Berufsverbände werden vor der Ernennung von voll- und
-nebenamtlichen Werkstattlehrern der Einführungskurse um ihre Vormeinung
-befragt.
-Art. 15
-Lehrpersonal
-1
-Das Departement trifft die notwendigen Massnahmen, damit das Lehrpersonal den Unterricht stets nach den neuesten Erkenntnissen der Wissenschaft
-und Technik erteilt.
-2
-Die Lehrer müssen die durch die Bundesgesetzgebung verlangten Voraussetzungen erfüllen (Art. 35 BBG und Art. 30 BBV).
-3
-Ein Reglement des Staatsrates umschreibt das Anstellungsverhältnis der Lehrer an den Berufsschulen.
-Art. 16
-Reglement
-Der Staatsrat erlasst das Reglement der Berufsschulen nachdem er die Vormeinung der kantonalen Berufsbildungskommission und diejenige der Berufsschulen und des Gewerbelehrerverbandes eingeholt hat.
+Die Beratung kann über das Grundangebot hinaus auch weitere, kostenpflichtige Leistungen anbieten.
+9
+Der Staatsrat erlässt eine Verordnung, welche das Grund- und Spezialangebot der Beratung definiert und ihre Organisation und Funktionsweise festlegt.
 
 412.1
 -7-
 
-7. Kapitel: Berufsbildungskommissionen der Gemeinden
-Art. 17
-Ernennung
+3. Kapitel: Berufsbildungskommissionen – Organisationen der
+Arbeitswelt
+1. Abschnitt: Berufsbildungskommissionen
+Art. 22
+Kantonale Berufsbildungskommission
 1
-Jede Gemeinde bestellt eine Berufsbildungskommission, die zu Beginn jeder
-Amtsperiode durch den Gemeinderat ernannt wird.
+Die kantonale Kommission besteht aus 13 bis 17 vom Staatsrat ernannten
+Mitgliedern. Der Vorsteher des Departements für Erziehung, Kultur und Sport
+und der Chef der DB sind von Amtes wegen Mitglieder der Kommission.
 2
-Mehrere Gemeinden können vereinbaren, gemeinsam eine interkommunale
-Kommission zu bestellen.
-Art. 18
-Zusammensetzung
-Die Berufsbildungskommission der Gemeinde besteht aus mindestens drei
-Mitgliedern. Der Gemeinderat ist durch mindestens ein Mitglied vertreten; die
-übrigen Mitglieder werden aus den Arbeitgebern und Arbeitnehmern gewählt.
-Art. 19
-Befugnisse
-Berufsbildungskommission überwacht die Lehrbetriebe welche Lehrlinge
-ausbilden, insbesondere:
-a) führt sie laufend das Verzeichnis der Personen, die in einem Betrieb des
-Gemeindegebietes ausgebildet werden. Das kantonale Amt für Berufsbildung liefert unaufgefordert alle nötigen Auskünfte;
-b) besucht sie die Betriebe und führt ein Gespräch mit den Lehrlingen und mit
-dem Lehrmeister mindestens einmal im Jahr sowie auf Antrag des kantonalen Amtes für Berufsbildung;
-c) erstattet sie dem kantonalen Amt für Berufsbildung jährlich Bericht über
-das Ergebnis der Betriebsbesuche;
-d) leistet sie der kantonalen Berufsbildungskommission und dem kantonalen
-Amt für Berufsbildung Unterstützung, namentlich bei Untersuchungen und
-bei Vermittlungsversuchen in Streitfällen zwischen den Vertragsparteien.
-
-8. Kapitel: Berufsverbände
-Art. 20
-Auftrag
-1
-Die Berufsverbände leisten ihren Beitrag zur Ausbildung von Arbeitskräften,
-jeder in seinem Tätigkeitsgebiete; dieses kann sich auf verschiedene Berufszweige erstrecken.
-2
-Der befähigte Vertreter eines jeden Berufes ist die Person oder das Organ,
-welches durch die paritätische Kommission des Berufsstandes bezeichnet
-wurde. Besteht eine solche Kommission noch nicht, haben die zuständigen
-Organe die Auffassung der Arbeitgeber und Arbeitnehmer zu erforschen.
-Art. 21
-Befugnisse
-1
-Der Verband ist gehalten, bei der Ausarbeitung der Lehrpläne im Rahmen
-der gesetzlichen Bestimmungen mitzuwirken.
-2
-Er darf die Bezahlung des im nachfolgenden Artikel 34 vorgesehenen Schulgeldes ganz oder teilweise übernehmen oder unter seinen Mitgliedern ein
-Ausgleichsystem einführen.
+Die wichtigsten Wirtschaftszweige des Kantons Wallis sind vertreten. Ein
+Vertreter des beruflichen Unterrichtes, ein Vertreter der Beratung und ein
+Vertreter der Sonderschulen sind ebenfalls Mitglied der Kommission. Die
+Verordnung umschreibt die Aufteilung nach regionalen und sprachlichen Eigenheiten.
 3
-Er sichert dem Departement seine Mitarbeit für die Durchführung von Ausbildungskursen für Lehrmeister zu (Art. 11, Ziff. 1, BBG). Das Departement
-kann ihn zur Durchführung von Lehrmeisterkursen verpflichten.
-
-412.1
--8Art. 22
-Einführungskurse
-1
-Der Kanton unterstützt die Durchführung der Einführungskurse durch die
-Berufsverbände (Art. 16 BBG). Auf Wunsch eines Verbandes oder falls kein
-Verband besteht, führt das Departement Einführungskurse durch.
-2
-Das Vollzugsreglement umschreibt die Art der Zusammenarbeit des Kantons
-und der Durchführung der Einführungskurse durch das Departement.
-3
-Nach Möglichkeit sind die Einführungskurse dezentralisiert durchzuführen.
-
-9. Kapitel: Zuständigkeit in besonderen Fragen
+Den Vorsitz führt der Vorsteher des Departements für Erziehung, Kultur und
+Sport und, in seiner Abwesenheit, der Chef der DB, der Sekretär der Kommission ist.
+4
+Die Kommission kann aus ihrer Mitte Unterkommissionen bestellen.
 Art. 23
-Schulen und Ausbildungsreglemente
+Befugnisse
 1
-Der Grosse Rat ist zuständig, um die Schaffung oder Aufhebung von Schulen im Sinne des BBG zu beschliessen.
+Die kantonale Kommission ist das beratende Organ des Departements in
+Fragen der Berufsbildung.
 2
-Der Staatsrat ist zuständig um in einem Beruf, der nur im Kanton ausgeübt
-wird, ein Ausbildungsreglement zu erlassen (Art. 12, Ziff. 2, BBG).
-
-3. Titel: berufliche Grundausbildung
-1. Kapitel: Berufslehre
+Ihre Befugnisse bestehen namentlich darin, dem Departement die Vormeinung zu unterbreiten über:
+a) Fragen, die ihr unterbreitet werden;
+b) Gesetzestexte in der Vorbereitung;
+c) Entwürfe, die in der Zuständigkeit des Grossen Rates liegen.
+3
+Sie übt ihre Aufsicht über die Durchführung der Lehrabschlussprüfungen
+nach den Bestimmungen aus, die in der Verordnung enthalten sind.
 Art. 24
-Aufsicht
+Zuständigkeit
 1
-Das Amt für Berufsbildung sorgt in Zusammenarbeit mit dem Inspektor oder
-gelernten Berufsleuten dafür, dass die Lehrlinge Lehrmeistern anvertraut werden, welche die gesetzlichen Anforderungen erfüllen und dass sie eine Ausbildung erhalten, die dem Ausbildungsprogramm des Berufsreglements entspricht.
+Die kantonale Kommission ist zuständig:
+a) um bei zivilrechtlichen Streitigkeiten aus dem Lehrvertrag eine Vermittlung zu versuchen;
+b) für die Ahndung strafbarer Handlungen (Art. 62 und 63 BBG) im Rahmen
+des nachfolgenden Artikels 95.
 2
-Es wird dabei durch die Berufsbildungskommission der Gemeinden und
-durch die Berufsverbände nach den Bestimmungen des Vollzugsreglements
-unterstützt.
+Sie darf die Zuständigkeit von Buchstabe a des vorangehenden Absatzes
+einer Unterkommission übertragen.
 Art. 25
-Entzug der Ausbildungsberechtigung
-Das kantonale Amt für Berufsbildung entzieht das Recht, Lehrlinge auszubilden, wenn die in Artikel 10 BBG vorgesehenen Bedingungen nicht mehr erfüllt sind, namentlich:
-a) den Lehrmeistern, von denen mehrere Lehrlinge bei den Prüfungen
-wesentlich durch das Verschulden des Meisters ungenügende Ergebnisse
-erzielt haben;
-b) den Lehrmeistern, die sich nicht an die gesetzlichen Vorschriften halten.
-Art. 26
-Lehrvertrag
-Das kantonale Amt für Berufsbildung druckt die Formulare für den Lehrvertrag und stellt sie zur Verfügung (Art. 19, Ziff. 1, BBV).
-Art. 27
-Versetzung
-Der Lehrmeister darf den Lehrling ohne die schriftliche Zustimmung seines
-gesetzlichen Vertreters und des kantonalen Amtes für Berufsbildung nicht zu
-einem anderen Arbeitgeber versetzen.
+Kommunale Berufsbildungskommission
+Jede Gemeinde bestellt eine Kommission, die zu Beginn jeder Amtsperiode
+durch den Gemeinderat ernannt wird. Mehrere Gemeinden können vereinbaren, gemeinsam eine interkommunale Kommission zu bestellen.
 
 412.1
--9Art. 28
+-8Art. 26
+Zusammensetzung
+Die Gemeinde- oder interkommunale Kommission besteht aus mindestens
+drei Mitgliedern und muss mindestens ein Mitglied eines Gemeinderats umfassen.
+Art. 27
+Befugnisse
+Die Gemeinde- oder interkommunale Kommission hat namentlich den Auftrag:
+a) in Zusammenarbeit mit der DB die nötigen Massnahmen zu treffen für
+Jugendliche, welche keine Lehrstelle gefunden haben;
+b) sich zu vergewissern, dass jede Lehre, die auf ihrem Gebiet ausgeführt
+wird, gut verläuft;
+c) die Liste der Personen in Ausbildung in einem Lehrbetrieb auf dem Gemeindegebiet nachzuführen: Die notwendigen Auskünfte werden ihr von
+Amtes wegen von der DB erteilt;
+d) die Lernenden des ersten oder des zweiten Lehrjahres mindestens einmal
+an ihrem Arbeitsort zu besuchen und sich mit dem Berufsbildner in Kontakt zu setzen;
+e) auf Ersuchen des Lernenden oder des Berufsbildners im Betrieb, auf Ersuchen der DB oder punktuell Lehrbetriebe zu besuchen und ein Gespräch
+mit den Lernenden und den Berufsbildnern im Betrieb zu führen;
+f) wenn nötig der DB Bericht über das Ergebnis ihrer Besuche zu erstatten;
+g) der kantonalen Kommission und der DB namentlich bei den Untersuchungen und den Vermittlungsversuchen bei Meinungsverschiedenheiten zwischen den Vertragsparteien zu helfen;
+h) bei der Förderung der Berufsbildung im Allgemeinen und der Schaffung
+von Lehrstellen mit den verschiedenen betroffenen Partnern zusammenzuarbeiten;
+i) Stützkurse für Jugendliche mit schulischen Schwierigkeiten in Zusammenarbeit mit der DB zu organisieren.
+
+2. Abschnitt: Organisationen der Arbeitswelt
+Art. 28
+Aufgaben
+Die Organisationen der Arbeitswelt tragen in ihrem jeweiligen Tätigkeitsgebiet zur Berufsbildung bei. Sie haben namentlich folgende Aufgaben:
+a) sie arbeiten an der Organisation von Unterrichtsprogrammen gemäss den
+Bundesverordnungen mit;
+b) sie beteiligen sich an der Organisation von Ausbildungskursen für Berufsbildner in beruflicher Praxis. Sie können von der DB beauftragt werden,
+diese Kurse selber zu organisieren;
+c) sie organisieren im Rahmen der gesetzlichen Bestimmungen und im Einvernehmen mit der DB die überbetrieblichen Kurse;
+d) sie arbeiten an den Vorbereitungsmassnahmen mit;
+e) sie können den Lernenden Stützkurse anbieten;
+f) sie sorgen dafür, dass es genügend Ausbildungsplätze für Bildung in beruflicher Praxis gibt und helfen bei der Vermittlung von Lehrstellen an Jugendliche;
+
+412.1
+-9g) sie beteiligen sich an der Aufsicht über die Ausbildung für die Berufspraxis gemäss den Weisungen des Departements;
+h) sie werden mit der Förderung der verschiedenen Wege und Ausbildungsgänge der Berufsbildung beauftragt;
+i) sie beteiligen sich an der Verwaltung des kantonalen Berufsbildungsfonds.
+Art. 29
+Branchenkommissäre
+1
+Jeder Berufsverband schlägt der DB mindestens eine qualifizierte Berufsperson pro Beruf zur Ernennung als Branchenkommissär vor. Existiert keine
+Organisation, so ernennt die DB den Kommissär.
+2
+Die Branchenkommissäre sind namentlich beauftragt:
+a) darauf zu achten, dass die Ausbildungsbetriebe die Vorschriften der Ausbildungsverordnungen beachten, und der DB Bericht über die Ergebnisse
+ihrer Besuche zu erstatten. Sie achten ausserdem darauf, dass die vertraglichen Verpflichtungen beachtet werden;
+b) bei der Vermittlung und der Bewältigung von Konflikten zwischen Lernenden und Betrieb mitzuarbeiten;
+c) mit den Gemeinde- oder interkommunalen Kommissionen zusammenzuarbeiten;
+d) den Lernenden bei der Lehrstellenvermittlung ihre Hilfe anzubieten.
+
+4. Kapitel: Berufliche Grundbildung
+1. Abschnitt: Allgemeines und Grundsätze
+Art. 30
+Gegenstand
+Die berufliche Grundbildung dient der Vermittlung und dem Erwerb der Fähigkeiten, Kenntnisse und Fertigkeiten, die zur Ausübung einer Tätigkeit in
+einem Beruf oder in einem Berufs- oder Tätigkeitsfeld (nachstehend: Berufstätigkeit) erforderlich sind.
+Art. 31
+Grundsätzliche Inhalte
+Die berufliche Grundbildung besteht aus:
+a) Bildung in beruflicher Praxis;
+b) allgemeiner und berufskundlicher schulischer Bildung gemäss den Vorschriften des BBT;
+c) Ergänzung der Bildung in beruflicher Praxis und schulischer Bildung, wo
+die zu erlernende Berufstätigkeit dies erfordert.
+Art. 32
+Lernorte
+1
+Die Bildung in beruflicher Praxis findet in der Regel im Lehrbetrieb oder im
+Lehrbetriebsverbund statt.
+2
+Die schulische Bildung wird im Allgemeinen in den Berufsfachschulen erteilt.
+3
+Die Ergänzungen zur Bildung in beruflicher Praxis und zur schulischen Bildung werden in überbetrieblichen Kursen und anderen vergleichbaren Orten
+angeboten.
+
+412.1
+- 10 4
+
+Die anderen Lernorte für die Bildung in beruflicher Praxis und die schulische
+Bildung sind:
+a) die Lehrwerkstätten;
+b) die Handelsmittelschulen;
+c) gegebenenfalls weitere Institutionen, die vom Staatsrat zugelassen werden.
+5
+Die Ausbildungsarten gemäss dem vorhergehenden Absatz werden je nachdem mit Praktika ausserhalb der Schule ergänzt.
+Art. 33
+Dauer
+Die berufliche Grundbildung dauert zwei bis vier Jahre. Besondere Fälle bleiben vorbehalten.
+Art. 34
+Beginn
+Die Berufsbildung schliesst grundsätzlich an die obligatorische Schule oder an
+eine gleichwertige Qualifikation an.
+Art. 35
+Unentgeltlichkeit des Unterrichts
+Die obligatorische schulische Bildung, die von den Berufsfachschulen erteilt
+wird, ist unentgeltlich.
+Art. 36
+Lernkanton
+1
+Die Personen in Ausbildung folgen der schulischen Bildung in den Berufsfachschulen des Kantons, in dem sie in beruflicher Praxis ausgebildet werden.
+2
+Die DB darf den Besuch des Unterrichtes ausserhalb des Kantons für die
+Lernenden eines Berufes obligatorisch erklären, wenn der Bestand an Lernenden, die Anforderungen des Unterrichtes oder Fragen finanzieller Art dies
+rechtfertigen.
+3
+Besondere Fälle bleiben vorbehalten.
+Art. 37
+Bildungsverordnungen
+Das BBT erlässt Bildungsverordnungen für den Bereich der beruflichen
+Grundbildung.
+Art. 38
 Gesundheit
 1
-Die Vorschriften über den Gesundheitsschutz der Lehrlinge sind im Vollzugsreglement enthalten (Art. 27, Ziff. 4, BBG und Art. 23, BBV).
+Der Lernende muss gegen die Folgen von Berufskrankheit, Betriebs- und
+Nichtbetriebsunfällen sowie gegen Erwerbsausfall versichert sein.
 2
-Der Lehrling muss gegen die Folgen von Krankheit, Betriebs- und Nichtbetriebsunfällen versichert sein.
+Für den Abschluss der Versicherungsverträge ist der Lehrbetrieb verantwortlich.
 3
-Für den Abschluss der Versicherungsverträge ist der Lehrmeister verantwortlich.
-4
 Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Unfallversicherung.
-Art. 29
+Art. 39
 Sozialleistungen
 1
-In Berufen mit einem Gesamtarbeitsvertrag sind die Leistungen, auf die der
-Lehrling in Sachen Reisevergütung, Krankenkassenversicherung, Betriebsund Nichtbetriebsunfallversicherung Anspruch hat, analog durch den Gesamtarbeitsvertrag des Berufes festgesetzt.
+Die Leistungen, auf die der Lernende Anspruch hat, sind durch den Normalarbeitsvertrag der Branche oder einen Gesamtarbeitsvertrag festgesetzt.
 2
-Gibt es keine derartigen Bestimmungen, sind die Normen des Vollzugsreglements anwendbar.
-3
-Der Ansatz dieser Leistungen und die Verteilung der Prämien entsprechen
-denjenigen der Arbeitnehmer.
-
-2. Kapitel: beruflicher Unterricht
-Art. 30
-Organisation
-Der berufliche Unterricht wird in den vom Staatsrat anerkannten Berufsschulen nach den Bestimmungen der Artikel 33 und 34, BBG sowie nach denjenigen der BBV erteilt.
-Art. 31
-Unterricht ausserhalb des Kantons
-1
-Das kantonale Amt für Berufsbildung darf den Besuch des Unterrichtes ausserhalb des Kantons für die Lehrlinge eines Berufes obligatorisch erklären,
-wenn der Lehrlingsbestand, die Anforderungen des Unterrichtes oder Fragen
-finanzieller Art dies rechtfertigen.
-2
-Bestehen im Kanton eigene Berufsklassen, dürfen Lehrlinge dieser Berufe
-den Unterricht an ausserkantonalen Schulen nur mit dem Einverständnis des
-kantonalen Amtes für Berufsbildung besuchen.
-Art. 32
-Zulassung
-1
-Der berufliche Unterricht ist für Lehrlinge bestimmt; diese sind verpflichtet,
-ihn regelmässig zu besuchen (Art. 30 BBG).
-2
-Das kantonale Amt für Berufsbildung darf Personen, welche die Bedingungen für die Zulassung zur Lehrabschlussprüfung nach Artikel 41 BBG erfüllen, zum Besuch dieses Unterrichtes ermächtigen; sie müssen eine Gebühr
-zahlen, die vom Staatsrat festgesetzt wird.
-3
-Die Zulassung von Hospitanten liegt in der Zuständigkeit des kantonalen
-Amtes für Berufsbildung welches nach den Bestimmungen des Vollzugsreglements entscheidet.
-
-412.1
-- 10 Art. 33
-
-Unentgeltlichkeit
-
-Der berufliche Unterricht ist für den Lehrling im Sinne des vorigen Artikels
-32, Ziffer 1, unentgeltlich.
-Art. 34
-
-Schulgeld
-
-Vom Lehrmeister wird ein jährliches Schulgeld verlangt, dessen Höhe vom
-Staatsrat auf Vormeinung der kantonalen Berufsbildungskommission und
-nach Anhören der Berufsverbände festgesetzt wird.
-Art. 35
-Beiträge der Gemeinden
-Die Gemeinden können verpflichtet werden, an die Kosten des im Kanton
-vermittelten Unterrichtes einen Beitrag zu leisten; die Höhe des Beitrages
-wird vom Grossen Rate festgelegt.
-Art. 36
-
-Reisespesen
-
-1
-
-Die zusätzlichen Reisespesen, die dem Lehrling aus dem Schulbesuch entstehen, werden vom Kanton vorgeschossen. Die Summe dieser Spesen wird
-auf die Anzahl Lehrlinge im Kanton verteilt und den Gemeinden fakturiert, in
-denen Lehrmeister ihren Arbeitsort haben, und zwar im Verhältnis der Anzahl
-Lehrlinge der entsprechenden Gemeinde.
-2
-Hat der Lehrmeister seinen Arbeitsort nicht im Wallis, gehen diese Kosten
-zu Lasten der Wohnsitzgemeinde des Lehrlings.
-3
-Die näheren Bestimmungen sind im Vollzugsreglement enthalten.
-
-3. Kapitel: Prüfungen
-1. Abschnitt: Zwischenprüfungen
-Art. 37
-
-Programm
-
-1
-
-Das Departement stellt im Einvernehmen mit den interessierten Berufsverbänden und mit den Berufsschulen das Programm der als nützlich empfundenen Zwischenprüfungen auf.
-2
-In der Regel sind diese Prüfungen für alle Lehrlinge des Berufes obligatorisch, für den sie durchgeführt werden.
-3
-Das Vollzugsreglement umschreibt die Durchführung dieser Prüfungen.
-Art. 38
-1
-
-Übertragung der Zuständigkeit
-
-Auf Begehren eines Berufsverbandes darf das Departement ihm die Durchführung der Zwischenprüfungen in Zusammenarbeit mit den Berufsschulen
-übertragen.
-2
-Die Kostenverteilung der Zwischenprüfungen erfolgt nach Artikel 40 dieses
-Gesetzes, der sinngemäss anwendbar ist.
+Andernfalls sind die in der Verordnung vorgesehenen Normen anwendbar.
 
 412.1
 - 11 -
 
-2. Abschnitt: Lehrabschlussprüfungen
-Art. 39
-Organisation
-Die Lehrabschlussprüfungen werden nach den Artikeln 38 bis 45 BBG durchgeführt:
-a) durch das Departement (Art. 42, Ziff. 1, BBG);
-b) durch den vom eidgenössischen Volkswirtschaftsdepartement ermächtigten
-Berufsverband (Art. 42, Ziff. 2, BBG);
-c) durch den vom Departement ermächtigten kantonalen Berufsverband, sofern die Umstände dies rechtfertigen und er die nötige Gewähr dafür bietet.
+2. Abschnitt: Besondere Fälle
 Art. 40
-Kosten
-Nach Abzug des Bundesbeitrages werden die Kosten der Lehrabschlussprüfungen getragen:
-a) vom Kanton im Rahmen des vorigen Artikels 39, Buchstabe a;
-b) vom Kanton und vom Berufsverband im Rahmen des vorigen Artikels 39,
-Buchstabe b;
-c) vom kantonalen Berufsverband im Rahmen des vorigen Artikels 39, Buchstabe c.
+Bildungsdefizit
+1
+Die kantonale Behörde ergreift Massnahmen, um Personen auf die berufliche
+Grundbildung vorzubereiten, die am Ende der obligatorischen Schulzeit individuelle Bildungsdefizite haben, mit denen sie keine berufliche Grundbildung
+beginnen können (Art. 7 BBV).
+2
+Die Massnahmen nach dem vorhergehenden Absatz können folgende Formen haben, namentlich:
+a) berufsvorbereitendes Schuljahr;
+b) Vorlehr- und Integrationsklasse;
+c) vorübergehende Massnahmen zur Verhinderung der Jugendarbeitslosigkeit
+oder zur Vorbereitung auf besondere Grundbildungen.
+3
+Bei diesen Massnahmen müssen die betroffenen Dienststellen, die Organisationen der Arbeitswelt, die anerkannten privaten Organisationen und gegebenenfalls die Gemeinden oder Gemeindeverbände, die für den Unterricht der
+Sekundarstufe I zuständig sind, mitwirken.
+4
+Die im Absatz 1 erwähnten Massnahmen sind für zugelassene Schüler kostenlos.
 Art. 41
-Prüfungssession
+Berücksichtigung individueller Bedürfnisse
 1
-Jedes Jahr wird eine ordentliche Prüfungssession durchgeführt. Eine ausserordentliche Session darf durchgeführt werden, wenn besondere Umstände es
-rechtfertigen.
+Für besonders befähigte oder vorgebildete Personen sowie für Personen mit
+Lernschwierigkeiten oder Behinderungen kann die Dauer der beruflichen
+Grundbildung angemessen verkürzt oder verlängert werden.
 2
-Die Einschreibungen und die Einberufungen erfolgen durch das Departement.
+Damit den Kandidaten für eine zweijährige Grundbildung die Bildung, die
+ihrer Situation am besten entspricht, ermöglicht werden kann, können sie von
+Amtes wegen oder auf Verlangen kostenlos einer Evaluation der Berufsberatung unterzogen werden, mit der sie allenfalls eine Grundbildung, die zu einem eidgenössischen Fähigkeitszeugnis (nachstehend: EFZ) führt, beginnen
+können.
 3
-Die Lehrabschlussprüfungen sind nicht öffentlich.
+Die Personen mit Lernschwierigkeiten in zweijährigen beruflichen Grundbildungen werden gemäss den Bestimmungen des Bundesrates individuell
+begleitet.
 Art. 42
-Vollzugsbestimmungen
-Das Vollzugsreglement enthält alle weiteren Bestimmungen über die Prüfungen.
+Lehrstellenmangel
+Die Vorbereitungsmassnahmen können sich auch an Personen richten, die
+eine bestimmte berufliche Grundbildung im Betrieb oder in einer Institution
+machen wollen und die keine Lehrstelle gefunden haben. Diese Massnahmen
+setzen voraus, dass ein berufliches Projekt, das von der Beratung anerkannt
+wurde, existiert.
 Art. 43
-Veröffentlichung
-1
-Die Namen der Lehrlinge, welche die Prüfung bestanden haben, und die
-Namen ihrer Lehrmeister werden jedes Jahr im Amtsblatt des Kantons Wallis
-veröffentlicht. Dasselbe gilt für die ausgestellten Anlehrausweise.
-2
-Das Departement ist zuständig, um ein Fähigkeitszeugnis, das auf unerlaubte
-Weise erworben wurde, zurückzuziehen; die Strafverfolgung bleibt vorbehalten.
-Art. 44
-Prüfungsgebühren
-1
-Vom Lehrling wird keine Gebühr erhoben (Art. 40, Ziff. 3 BBG).
-2
-Das gleiche gilt für die Wiederholung der Prüfung ausserhalb eines Lehrverhältnisses (Art. 44 BBG und Art. 36 BBV) und bei Prüfungen von Personen
-ohne Berufslehre (Art. 41 BBG). Jedoch wird eine Gebühr erhoben bei kurzfristiger Prüfungsabmeldung oder unentschuldigtem Wegbleiben.
+Sportler und Künstler
+Für Sportler und Künstler kann die DB die Schaffung eines von den individuellen Bedürfnissen abhängigen Bildungsprogramms bewilligen, die Bestimmungen der Bildungsverordnungen müssen aber eingehalten werden.
 
 412.1
-- 12 Art. 45
-Prüfungsmaterial
+- 12 Art. 44
+
+Nicht formalisierte Berufsbildung – Anrechnung bereits erbrachter
+Bildungsleistungen
 1
-Dem Lehrling wird das Prüfungsmaterial kostenlos zur Verfügung gestellt.
+Die berufliche Grundbildung kann auch durch eine nicht formalisierte Bildung erworben werden. Diese wird durch ein Qualifikationsverfahren abgeschlossen.
 2
-Der Lehrmeister kann verpflichtet werden, das notwendige Prüfungsmaterial
-zur Verfügung zu stellen oder eine entsprechende Vergütung nach den Weisungen des Departements zu entrichten (Art. 40, Ziff. 2, BBG).
-3
-Kandidaten, welche die Prüfung ausserhalb eines Lehrvertrages wiederholen
-(Art. 44 BBG) oder sie nach den Bestimmungen von Artikel 41 BBG ablegen,
-müssen, je nach Weisungen des Departements, entweder das erforderliche
-Material mitbringen oder eine entsprechende Vergütung entrichten (Art. 36,
-Ziff. 1, BBV).
+Die Anrechnung bereits erbrachter Bildungsleistungen verläuft gemäss der
+entsprechenden Verordnung. Die interkantonalen Vereinbarungen bleiben
+vorbehalten.
+Art. 45
+Kantonale Ausbildung
+1
+Die kantonale Ausbildung ermöglicht es den Jugendlichen, welche am Ende
+ihrer obligatorischen Schulzeit stehen und die Anforderungen für eine herkömmliche Lehre nicht erfüllen, sich die für die elementare Berufspraxis nötigen Kenntnisse anzueignen.
+2
+Sie muss der diesbezüglichen kantonalen Gesetzgebung entsprechen.
+
+3. Abschnitt: Ausbildungsbewilligung – Aufsicht
 Art. 46
-Beschwerde
+Ausbildungsbewilligung
 1
-Im Falle von Überschreitungen gesetzlicher Vorschriften darf beim Vorsteher des Erziehungsdepartementes innert 30 Tagen nach Eingang des Prüfungsergebnisses nach den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege Beschwerde eingereicht
-werden.
+Die DB stellt den Betrieben, die den Anforderungen der Bildungsverordnung
+genügen, eine Ausbildungsbewilligung aus. Der Branchenkommissär nimmt
+vorher Stellung. Die Bewilligung kann provisorisch erteilt werden und mit
+gewissen Auflagen verbunden werden.
 2
-Die Verfügung des Vorstehers des Erziehungsdepartementes ist endgültig.
+Im Rahmen eines Lehrbetriebsverbunds wird die Ausbildungsbewilligung
+dem federführenden Betrieb oder der federführenden Organisation erteilt.
 3
-Gegen die Semesternoten der Berufsschule, die nach Artikel 39 BBG ins
-Prüfungsergebnis einbezogen werden, darf innert 30 Tagen ab Rückgabe des
-Zeugnisses in der Berufsschule nach den Formvorschriften des Gesetzes über
-das Verwaltungsverfahren und die Verwaltungsrechtspflege beim Amt für
-Berufsbildung Beschwerde geführt werden.
+Die DB verweigert die Ausbildungsbewilligung oder entzieht sie nach Anhören der Berufsverbände, wenn die Bildung in beruflicher Praxis ungenügend
+ist, die Berufsbildner die gesetzlichen Anforderungen nicht oder nicht mehr
+erfüllen oder gegen ihre Verpflichtungen verstossen.
 4
-Die Verfügung des Amtes für Berufsbildung ist abschliessend.
-
-3. Abschnitt: Experten der Lehrabschlussprüfungen
+Ist der Erfolg der Grundbildung in Frage gestellt, trifft die DB nach Anhörung der Beteiligten die notwendigen Vorkehrungen, um dem Lernenden nach
+Möglichkeit eine Grundbildung entsprechend seinen Fähigkeiten und Neigungen zu vermitteln.
+5
+Sie empfiehlt nötigenfalls den Vertragsparteien, den Lehrvertrag anzupassen,
+oder unterstüt zt den Lernenden mit den Organisationen der Arbeitswelt bei
+der Suche nach einer anderen beruflichen Grundbildung oder einem anderen
+Bildungsort.
 Art. 47
-Ernennung
+Aufsicht
 1
-Die Experten der Lehrabschlussprüfungen werden durch den Vorsteher des
-Erziehungsdepartementes ernannt; er holt vorgängig die Meinung der zuständigen Berufsverbände ein.
+Die DB achtet darauf, dass die Lernenden eine Bildung erhalten, die dem
+Programm der entsprechenden Verordnung entspricht, und dass sie Berufsbildnern anvertraut werden, welche die Anforderungen gemäss Bestimmungen
+des Bundes erfüllen.
 2
-Soweit dies möglich ist, werden die Experten gleichmässig aus den Arbeitgebern und Arbeitnehmern gewählt.
+Die Gemeinde- oder interkommunalen Kommissionen und die Organisationen der Arbeitswelt wirken bei dieser Aufgabe mit.
 3
-Gewerbelehrer und Werkstattlehrer sind nach Möglichkeit zur Vorbereitung
-von Prüfungsaufgaben herbeizuziehen und als Experten einzusetzen (Art. 34,
-Ziff. 3, BBV).
-4
-In der Regel müssen die Experten Inhaber des in Artikel 55, Ziffer 2, BBG
-vorgesehenen Diplomes, eventuell des Diploms einer Höhern Technischen
-Lehranstalt oder eines Hochschuldiplomes sein.
-Art. 48
-Expertenkurse
-Zusätzlich zu den eidgenössischen Kursen darf das Departement allein oder in
-Zusammenarbeit mit den Berufsverbänden Expertenkurse durchführen; die
-Teilnahme an diesen Kursen darf obligatorisch erklärt werden.
+Die Betreuung, die Begleitung der Parteien des Lehr- und des Praktikums-
 
 412.1
-- 13 Art. 49
+- 13 vertrags und die Koordination der Tätigkeiten der Partner der beruflichen
+Grundbildung gehören zur Aufsicht.
+4
+Gegenstand der Aufsicht sind im Übrigen insbesondere:
+a) die Qualität der Bildung in beruflicher Praxis, einschliesslich der überbetrieblichen Kurse und vergleichbarer dritter Lernorte;
+b) die Qualität der schulischen Bildung;
+c) die Prüfungen und andere Qualifikationsverfahren;
+d) die Einhaltung der gesetzlichen Bestimmungen im Lehr- und im Praktikumsvertrag;
+e) die Einhaltung des Lehr- und des Praktikumsvertrags durch die Parteien.
 
-Entschädigungen
+4. Abschnitt: Bildung in beruflicher Praxis
+Art. 48
+Anbieter der Bildung in beruflicher Praxis
+1
+Die Anbieter der Bildung in beruflicher Praxis müssen dafür sorgen, dass die
+lernenden Personen ein Maximum an Kompetenzen erwerben, die sie periodisch evaluieren.
+2
+Sie müssen eine Bildungsbewilligung der DB erhalten haben und die lernenden Personen einem qualifizierten Verantwortlichen im Sinn des BBG anvertrauen (Art. 45 BBG und 40, 44 BBV)
+Art. 49
+Lehrvertrag
+1
+Zwischen den Lernenden und den Anbietern der Bildung in beruflicher Praxis wird ein Lehrvertrag abgeschlossen. Dieser richtet sich nach den Bestimmungen des Obligationenrechts über den Lehrvertrag (Art. 344–346a), soweit
+dieses Gesetz keine abweichende Regelung enthält.
+2
+Der Vertrag wird am Anfang für die ganze Ausbildungsdauer abgeschlossen.
+Erfolgt die Bildung in beruflicher Praxis nacheinander in verschiedenen Betrieben, so kann der Vertrag für die Dauer des jeweiligen Bildungsteils abgeschlossen werden.
+3
+Im Rahmen eines Lehrbetriebsverbunds muss der Lehrvertrag zwischen dem
+federführenden Betrieb oder der federführenden Organisation und der Person
+in Ausbildung abgeschlossen werden.
+4
+Der Vertrag muss von der DB genehmigt werden. Für die Genehmigung
+dürfen keine Gebühren erhoben werden.
+5
+Wird der Vertrag aufgelöst, so hat der Anbieter der Bildung umgehend die
+DB zu benachrichtigen.
+6
+Wird ein Betrieb geschlossen oder vermittelt er die berufliche Grundbildung
+nicht mehr nach den gesetzlichen Vorschriften, so sorgt die DB in Zusammenarbeit mit den Organisationen der Arbeitswelt dafür, dass eine begonnene
+Grundbildung nach Möglichkeit ordnungsgemäss beendet werden kann.
+7
+Eine lernende Person darf ohne die schriftliche Zustimmung des gesetzlichen
+Vertreters und der DB nicht zu einem anderen Arbeitgeber versetzt werden.
+8
+Wird der Abschluss eines Lehrvertrages unterlassen oder wird dieser nicht
+oder verspätet der kantonalen Behörde zur Genehmigung eingereicht, so unterliegt das Lehrverhältnis dennoch den Vorschriften dieses Gesetzes.
 
-Die Entschädigungen und die Reisevergütungen der Experten werden vom
-Staatsrat festgesetzt.
+412.1
+- 14 Art. 50
+Lehrbetriebsverbund
+1
+Die Betriebe, welche Mitglied eines Lehrbetriebsverbunds sind, bezeichnen
+den federführenden Betrieb oder die federführende Organisation, der/die für
+den Abschluss der Lehrverträge und die Vertretung des Verbunds gegenüber
+Dritten zuständig ist. Sie legen ihre jeweiligen Zuständigkeiten und Verantwortlichkeiten in einem schriftlichen Partnerschaftsvertrag fest.
+2
+Der Lehrvertrag und der Partnerschaftsvertrag bilden zusammen die vertragliche und rechtliche Grundlage zwischen den verschiedenen Partnern und
+ersetzen alle anderen Reglemente oder Statuten.
+Art. 51
+Lehrwerkstätten – Vertrag
+Personen, die in einer Lehrwerkstätte eine drei- oder vierjährige Grundbildung
+absolvieren, die zu einem EFZ führt, schliessen mit der Schule schriftlich
+einen Ausbildungsvertrag ab, der der DB unterbreitet wird. Dieser Vertrag
+umfasst die Bildung in beruflicher Praxis und den allgemein bildenden und
+beruflichen Unterricht.
+Art. 52
+Praktikumsvertrag
+1
+Die Praktika im Betrieb oder in einer Institution für den Erwerb der Bildung
+in beruflicher Praxis bilden Gegenstand eines schriftlichen Vertrags.
+2
+Personen, die im Rahmen ihrer beruflichen Grundbildung in der Schule ein
+oder mehrere Praktika absolvieren, schliessen unabhängig von der Dauer des
+Praktikums einen Vertrag mit den Betrieben und Institutionen ab.
+3
+Im Vertrag werden namentlich die Dauer, die Arbeitszeiten, die Entlöhnung
+und allfällige Naturalleistungen festgelegt. Dauert das Praktikum mehr als
+sechs Monate, wird der Vertrag von der zuständigen Dienststelle genehmigt.
+4
+Diese Personen unterstehen während des Praktikums weiterhin dem Reglement der Schule, die sie besuchen.
+5
+Die Schulen schliessen mit den Betrieben oder Institutionen eine Vereinbarung über die Beziehungen untereinander ab, die es den Schulen ermöglicht,
+dauerhaft über eine genügende Zahl von Praktikumsplätzen verfügen.
+Art. 53
+Formulare für den Lehr- und den Praktikumsvertrag
+Die DB gibt die Formulare für den Lehr- und den Praktikumsvertrag ab.
 
-4. Kapitel: Anlehre
-Art. 50
+5. Abschnitt: Schulische Bildung
+Art. 54
+Berufsfachschule
+1
+Die Berufsfachschule vermittelt die schulische Bildung. Diese besteht aus
+beruflichem und allgemein bildendem Unterricht. Sie erfüllt ausserdem den
+Auftrag gemäss Bundesgesetzgebung und diesem Gesetz.
+2
+Der Besuch der Berufsfachschule ist obligatorisch.
+Art. 55
+Modalitäten der schulischen Bildung
+Die Modalitäten der schulischen Bildung werden in den Artikeln 17 bis 21
+
+412.1
+- 15 BBV festgelegt.
+Art. 56
+Promotion ins nächste Schuljahr
+Regeln die Bildungsverordnungen die Frage der Promotion ins nächste Schuljahr nicht, so gelten die kantonalen Bestimmungen.
+Art. 57
 Zulassung
 1
-Zur Anlehre werden Jugendliche zugelassen, die den Anforderungen einer
-Lehre nicht gewachsen sind (Art. 49 BBG und Art. 40, Ziff. 3, BBV).
+Der schulische Unterricht muss regelmässig besucht werden und ist für Lernende bestimmt, die einen Lehrvertrag besitzen.
 2
-Das Vollzugsreglement umschreibt, welche Unterlagen vorgelegt werden
-müssen, um in den Genuss eines Anlehrverhältnisses zu gelangen.
-3
-Artikel 26 dieses Gesetzes ist sinngemäss anwendbar.
-Art. 51
-Ausbildungsberechtigung (Art. 40, Ziff. 6, BBV)
-Soweit das Reglement nicht andere Bedingungen vorschreibt, gelten für den
-Lehrmeister der Anlehre die Vorschriften von Artikel 10, Ziffern 1, 2 und 4,
-BBG.
-
-4. Teil: Berufliche Weiterbildung
-Art. 52
-
-Kurse
-
+Besondere Fälle bleiben vorbehalten und für sie ist die DB zuständig, namentlich für die Zulassung von Personen, die keinen Lehrvertrag besitzen.
+Art. 58
+Reisespesen
 1
-
-Fortbildungskurse, Vorbereitungskurse auf die Berufsprüfung und auf die
-höhere Fachprüfung, sowie Kaderkurse und Vorbereitungskurse auf Technikerschulen und Höhere Technische Lehranstalten werden vom Kanton oder
-von den Berufsverbänden in Zusammenarbeit mit den Berufsschulen organisiert. Von den Teilnehmern wird eine Gebühr erhoben.
+Die Reisespesen vom Wohnort bis zum Kursort für den Unterricht der Berufsschule und für die überbetrieblichen Kurse werden dem Lernenden zurückerstattet.
 2
-Berufsverbände dürfen mit der Unterstützung des Kantons andere Erwachsenenbildungs-Kurse durchführen.
-3
-Der Kanton darf auch die Durchführung von Kursen unterstützen, die von
-andern anerkannten Organisationen vorgeschlagen werden.
-Art. 53
+Die Ausführungsbestimmungen sind in der Vollzugsverordnung enthalten.
+
+6. Abschnitt: Überbetriebliche Kurse und vergleichbare andere
+Lernorte
+Art. 59
+Ziele
 1
-
-Andere Schulen
-
-Unter Vorbehalt der Bundesbeiträge und der Beiträge der interessierten Berufsverbände oder der Unternehmungen übernimmt der Kanton den Betrieb
-und den Ausbau von allen Schulen, die durch ein Dekret des Grossen Rates in
-Anwendung von Artikel 58 bis 61 BBG geschaffen werden können.
+Die überbetrieblichen Kurse und andere vergleichbare Angebote dienen der
+Vermittlung und dem Erwerb grundlegender Fertigkeiten. Sie ergänzen die
+Bildung in beruflicher Praxis und die schulische Bildung, wo die zu erlernende Berufstätigkeit dies erfordert.
 2
-Ein besonderes Reglement bestimmt das Programm und die Organisation
-dieser Schulen.
+Der Kanton sorgt unter Mitwirkung der Berufsverbände für ein ausreichendes Angebot an überbetrieblichen Kursen und vergleichbaren anderen Lernorten.
 3
-Der Kanton trifft alle weiteren Massnahmen zur Entwicklung der höheren
-Ausbildung, namentlich durch die Unterstützung von ausserkantonalen Schulen im Sinne von Artikel 58 bis 61 BBG, die von Schülern mit Wohnort im
-Wallis besucht werden.
+Der Besuch der überbetrieblichen Kurse ist obligatorisch. Die DB kann auf
+Gesuch des Anbieters von Bildung in beruflicher Praxis Lernende vom Besuch der Kurse befreien, wenn die Bildungsinhalte in einem betrieblichen
+Bildungszentrum oder in einer Lehrwerkstätte vermittelt werden.
+4
+Wer überbetriebliche Kurse oder vergleichbare Angebote durchführt, kann
+von den Lehrbetrieben oder den Bildungsinstitutionen eine angemessene Beteiligung an den Kosten verlangen. Berufsverbände, die überbetriebliche Kurse und vergleichbare Angebote durchführen, können zur Vermeidung von
+Wettbewerbsverzerrungen von Betrieben, die nicht Mitglied der Organisation
+sind, eine höhere Kostenbeteiligung verlangen.
+5
+Der Bundesrat legt die Voraussetzungen für die Kostenbeteiligung und deren
+Umfang fest.
+Art. 60
+Überbetriebliche Kurse
+1
+Der Kanton beteiligt sich an der Organisation der überbetrieblichen Kurse,
+dies zusammen mit den Berufsverbänden, welche dafür in erster Linie verantwortlich sind.
 
 412.1
-- 14 -
+- 16 2
 
-5. Titel: Verschiedene Vorschriften
-1. Kapitel: Förderung der beruflichen Ausbildung
-Art. 54
+Die Organisatoren erhalten Subventionen von Bund und Kanton. Es wird
+von Fall zu Fall eine Vereinbarung zwischen den Verbänden und dem Departement abgeschlossen.
+
+5. Kapitel: Qualifikationsverfahren, Ausweise und Titel
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 61
+Verordnungen
+Die Qualifikationsverfahren werden in den Verordnungen des Bundes oder
+des Kantons über die Bildung festgelegt oder bilden Gegenstand anderer Verfahren, mit denen die erforderlichen Qualifikationen geprüft werden können.
+Art. 62
+Zuständigkeit
+Das Departement trifft in Zusammenarbeit mit den Berufsverbänden alle nützlichen Bestimmungen und Massnahmen bei den Qualifikations- und Zertifizierungsverfahren, für die es zuständig ist.
+Art. 63
+Abschluss der Berufsbildung
+1
+Den Abschluss aller Berufsbildungen im Sinn dieses Gesetzes bildet ein
+Qualifikationsverfahren, das zum entsprechenden Titel führt.
+2
+Die Verfahren werden gemäss den einschlägigen Verordnungen und Regelungen des Bundes und des Kantons organisiert.
+Art. 64
+Prüfungen
+Die beruflichen Qualifikationen, die in der beruflichen Grundbildung erworben wurden, werden nachgewiesen durch eine Gesamtprüfung, eine Verbindung von Teilprüfungen oder durch andere vom BBT anerkannte Qualifikationsverfahren. Das BBT regelt ausserdem die Zulassungsvoraussetzungen für
+die Qualifikationsverfahren.
+Art. 65
+Wiederholungen
+1
+Wiederholungen von Qualifikationsverfahren sind höchstens zweimal möglich. Bereits früher bestandene Teile müssen nicht wiederholt werden. Die
+Bildungserlasse können für die Wiederholungspflicht strengere Anforderungen aufstellen.
+2
+Termine für die Wiederholung werden so angesetzt, dass den zuständigen
+Organen keine unverhältnismässigen Mehrkosten entstehen.
+Art. 66
+Bewertung
+1
+Die Leistungen in den Qualifikationsverfahren werden in ganzen oder halben
+Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note.
+2
+Noten unter 4 stehen für ungenügende Leistungen.
+Art. 67
+Eidgenössisches Berufsattest – Eidgenössisches Fähigkeitszeugnis
+1
+Die zweijährige berufliche Grundbildung wird im Allgemeinen mit einer
+Prüfung abgeschlossen, die – falls bestanden – Anrecht auf das Eidgenössi-
+
+412.1
+- 17 sche Berufsattest gibt.
+2
+Die drei- oder vierjährige berufliche Grundbildung wird im Allgemeinen mit
+einer Lehrabschlussprüfung abgeschlossen, die – falls bestanden – Anrecht
+auf das EFZ gibt.
+3
+Die nicht formalisierte berufliche Grundbildung wird ebenfalls durch ein
+Qualifikationsverfahren abgeschlossen.
+
+2. Abschnitt: Schlussprüfungen der beruflichen Grundbildung
+Art. 68
+Organisation
+1
+Das Departement sorgt dafür, dass die Qualifikationsverfahren durchgeführt
+werden.
+2
+Die Lehrabschlussprüfungen werden organisiert von der DB oder von der
+Organisation der Arbeitswelt, die vom BBT dazu ermächtigt wurde (Art. 40
+Abs. 2 BBG).
+Art. 69
+Prüfungssessionen
+1
+Grundsätzlich wird jedes Jahr eine ordentliche Prüfungssession durchgeführt.
+Eine ausserordentliche Session darf durchgeführt werden, wenn besondere
+Umstände es rechtfertigen.
+2
+Die Einschreibungen und die Einberufungen erfolgen über das Departement.
+3
+Die Lehrabschlussprüfungen sind nicht öffentlich.
+Art. 70
+Experten
+1
+Die Experten werden vom Departement ernannt. Die interessierten Berufsverbände haben ein Vorschlagsrecht. Die Experten werden aus den Arbeitgebern und Arbeitnehmern gewählt.
+2
+Die Prüfungsexperten halten schriftlich die von den Kandidaten erzielten
+Ergebnisse und die beim Qualifikationsverfahren gemachten Beobachtungen
+einschliesslich der Einwände der Kandidaten fest.
+3
+Der Staatsrat bestimmt die Entschädigung für die Experten.
+Art. 71
+Prüfungsmaterial
+1
+Dem Lernenden wird das Prüfungsmaterial kostenlos zur Verfügung gestellt.
+2
+Der Lehrbetrieb kann verpflichtet werden, das notwendige Prüfungsmaterial
+zur Verfügung zu stellen oder eine entsprechende Vergütung nach den Weisungen des Departements zu entrichten.
+3
+Kandidaten, welche die Prüfung ausserhalb eines Lehrvertrages wiederholen,
+müssen je nach Weisungen des Departements das erforderliche Material mitbringen.
+Art. 72
+Veröffentlichung
+Die Namen der Lernenden, welche die Qualifikationsverfahren bestanden
+haben, und die Namen der Lehrbetriebe werden jedes Jahr im Amtsblatt des
+Kantons Wallis veröffentlicht.
+
+412.1
+- 18 Art. 73
+Anrechnung bereits erbrachter Bildungsleistungen
+1
+Im Rahmen der Qualifikationsverfahren werden die formalisiert oder nicht
+formalisiert erworbenen Erfahrungen, namentlich durch Berufstätigkeit, nicht
+berufliche Tätigkeit oder den Besuch eines Bildungs gangs, berücksichtigt.
+2
+Die Berufsberatung hilft den Personen, gemäss den Verfahren, die in der
+Verordnung festgelegt werden, die Bilanz ihrer Kompetenzen und Qualifikationen zu erstellen. Die DB kann diese Aufgabe privaten Beratungsorganen
+übertragen.
+3
+Die Anrechnung bereits erbrachter Bildungsleistungen verläuft gemäss der
+Verordnung. Die interkantonalen Vereinbarungen bleiben vorbehalten.
+Art. 74
+Beschwerde
+1
+Im Falle von Übertretung gesetzlicher Vorschriften kann beim Vorsteher des
+Departements innert 30 Tagen nach Eingang der Ergebnisse der Qualifikationsverfahren nach den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege Beschwerde eingereicht werden.
+Sein Entscheid ist endgültig.
+2
+Gegen die Noten der Berufsfachschule oder andere Qualifikationen, die in
+die Lehrabschlussprüfung einbezogen werden, darf innert 30 Tagen ab Zustellung des fraglichen Ergebnisses nach den Formvorschriften des Gesetzes über
+das Verwaltungsverfahren und die Verwaltungsrechtspflege bei der DB Beschwerde geführt werden. Deren Entscheid ist endgültig.
+
+3. Abschnitt: Eidgenössische Berufsmaturität
+Art. 75
+Eidgenössische Berufsmaturität
+1
+Das EFZ und ein Zeugnis über eine erweiterte Allgemeinbildung bilden die
+eidgenössische Berufsmaturität.
+2
+Die eidgenössischen Berufsmaturitäten werden gemäss der Bundesverordnung über die eidgenössische Berufsmaturität organisiert.
+3
+Der Staatsrat legt die Aufnahmebedingungen und die Modalitäten der Organisation des Unterrichts und der Prüfung sowie den Rechtsweg bei einem
+Misserfolg in einer kantonalen Verordnung über die eidgenössische
+Berufsmaturität fest.
+4
+Die eidgenössischen Berufsmaturitätsklassen werden grundsätzlich einer
+kantonalen Berufsfachschule angeschlossen.
+5
+Der Unterricht zum Erlangen einer eidgenössischen Berufsmaturität ist in
+den kantonalen Berufsfachschulen unentgeltlich. Der Kanton kann private
+Institute unterstützen.
+Art. 76
+Vorbereitung auf die eidgenössische Berufsmaturität
+Die eidgenössische Berufsmaturität kann auf folgende Arten vorbereitet werden:
+a) während der beruflichen Grundbildung in den Berufsfachschulen gleichzeitig mit der Lehre; der Unterricht kann nach zwei Modellen organisiert
+
+412.1
+- 19 werden. Er kann in den obligatorischen Unterricht integriert werden (homogenes Modell) oder den obligatorischen Unterricht ergänzen (Zusatzmodell);
+b) nach der beruflichen Grundbildung in Vollzeit- oder Teilzeitausbildung.
+
+6. Kapitel: Bildung der Berufsbildner und der Lehrkräfte
+Art. 77
+Berufsbildner im Betrieb
+1
+Als Berufsbildner gilt, wer in der beruflichen Grundbildung die Bildung in
+beruflicher Praxis vermittelt.
+2
+Berufsbildner verfügen über eine qualifizierte fachliche Bildung sowie über
+angemessene pädagogische und methodisch-didaktische Fähigkeiten.
+3
+Berufsbildner in Lehrbetrieben verfügen über:
+a) ein EFZ auf dem Gebiet, in dem sie ausbilden, oder über eine gleichwertige Qualifikation;
+b) zwei Jahre berufliche Praxis im Lehrgebiet;
+c) eine berufspädagogische Qualifikation im Äquivalent von 100 Lernstunden.
+4
+Anstelle der Lernstunden nach Absatz 3 Buchstabe c können 40 Kursstunden
+treten. Diese werden durch einen Kursausweis bestätigt.
+Art. 78
+Berufsbildner in überbetrieblichen Kursen
+Berufsbildner in überbetrieblichen Kursen und vergleichbaren dritten Lernorten sowie in Lehrwerkstätten und anderen für die Bildung in beruflicher Praxis anerkannten Institutionen verfügen über:
+a) einen Abschluss der höheren Berufsbildung oder eine gleichwertige Qualifikation auf dem Gebiet, in dem sie unterrichten;
+b) zwei Jahre berufliche Praxis im Lehrgebiet;
+c) eine berufspädagogische Bildung von:
+1. 600 Lernstunden, wenn sie hauptberuflich tätig sind,
+2.300 Lernstunden, wenn sie nebenberuflich tätig sind.
+Art. 79
+Ausbildung der Lehrkräfte
+1
+Lehrkräfte, die in der beruflichen Grundbildung, der höheren Berufsbildung
+und der berufsorientierten Weiterbildung unterrichten, verfügen über eine
+fachliche und eine pädagogische und methodisch-didaktische Bildung.
+2
+Lehrkräfte für die schulische Grundbildung und die eidgenössische Berufsmaturität verfügen über eine Lehrbefähigung für die Sekundarstufe II mit folgenden Qualifikationen:
+a) berufspädagogische Bildung auf Hochschulstufe;
+b) Fachbildung mit einem Abschluss auf Tertiärstufe;
+c) betriebliche Erfahrung von sechs Monaten.
+3
+Die Lehrbefähigung für berufskundliche Bildung setzt voraus:
+a) einen entsprechenden Abschluss der höheren Berufsbildung oder einer
+Hochschule;
+b) eine berufspädagogische Bildung von:
+1. 1800 Lernstunden bei hauptamtlicher Tätigkeit,
+
+412.1
+- 20 2. 300 Lernstunden bei nebenamtlicher Tätigkeit.
+Für das Erteilen von allgemein bildendem Unterricht oder von Fächern, die
+ein Hochschulstudium voraussetzen, ist erforderlich:
+a) eine Lehrbefähigung für die obligatorische Schule, ergänzt durch eine Zusatzqualifikation für allgemein bildenden Unterricht gemäss dem entsprechenden Lehrplan sowie eine berufspädagogische Bildung von 300 Lernstunden; oder
+b) eine gymnasiale Lehrbefähigung, ergänzt durch eine berufspädagogische
+Bildung von 300 Lernstunden; oder
+c) ein entsprechendes Hochschulstudium, ergänzt durch eine berufspädagogische Bildung von 1800 Lernstunden.
+4
+
+Art. 80
+Nebenberufliche Bildungstätigkeit
+1
+Eine nebenberufliche Bildungstätigkeit üben Personen in Ergänzung zu ihrer
+Berufstätigkeit auf dem entsprechenden Gebiet aus.
+2
+Die Tätigkeit im Hauptberuf umfasst mindestens die Hälfte der wöchentlichen Arbeitszeit.
+3
+Wer weniger als durchschnittlich vier Wochenstunden unterrichtet, unterliegt
+nicht den Vorschriften nach den Artikeln 78 Buchstabe c und 79 Absatz 3
+Buchstabe b.
+Art. 81
+Dienstverhältnis und Gehalt
+Das Dienstverhältnis und das Gehalt der Lehrkräfte an Berufsfachschulen
+werden in Spezialgesetzen geregelt.
+
+7. Kapitel: Höhere Berufsbildung
+Art. 82
+Grundsatz
+1
+Die höhere Berufsbildung dient auf der Tertiärstufe der Vermittlung und dem
+Erwerb der Qualifikationen, die für die Ausübung einer anspruchs- oder einer
+verantwortungsvolleren Berufstätigkeit erforderlich sind.
+2
+Der Kandidat für eine höhere Berufsbildung muss über ein EFZ, den Abschluss einer höheren schulischen Allgemeinbildung oder eine gleichwertige
+Qualifikation und eine berufliche Erfahrung im entsprechenden Bereich verfügen.
+Art. 83
+Unterricht
+Die höhere Berufsbildung wird erworben durch:
+a) eine eidgenössische Berufsprüfung oder eine eidgenössische höhere Fachprüfung;
+b) eine eidgenössisch anerkannte Bildung an einer höheren Fachschule.
+Art. 84
+Organisation
+Im Einvernehmen mit den Organisationen der Arbeitswelt kann der Kanton
+über die Berufsfachschulen Vorbereitungskurse auf die Prüfungen nach dem
+vorhergehenden Artikel anbieten.
+
+412.1
+- 21 Art. 85
+Höhere Fachschulen
+Die höheren Fachschulen werden in einer Verordnung des zuständigen eidgenössischen Departements über die Bildungsgänge an den höheren Fachschulen
+geregelt.
+Art. 86
+Eidgenössische Berufsprüfungen
+Die eidgenössischen Berufsprüfungen und die eidgenössischen höheren Fachprüfungen werden in den einschlägigen Bestimmungen geregelt (Art. 28 Abs.
+2 BBG).
+Art. 87
+Fachausweis und Diplom, Registereintrag
+1
+Wer die eidgenössische Berufsprüfung bestanden hat, erhält einen Fachausweis. Wer die eidgenössische höhere Fachprüfung bestanden hat, erhält ein
+Diplom.
+2
+Der Fachausweis und das Diplom werden vom BBT ausgestellt.
+3
+Das BBT führt ein öffentliches Register mit den Namen der Inhaber der
+Fachausweise und der Diplome.
+
+8. Kapitel Berufsorientierte Weiterbildung
+Art. 88
+Gegenstand
+Die berufsorientierte Weiterbildung dient dazu, durch organisiertes Lernen:
+a) bestehende berufliche Qualifikationen zu erneuern, zu vertiefen und zu
+erweitern oder neue berufliche Qualifikationen zu erwerben;
+b) die berufliche Flexibilität zu unterstützen;
+c) den Wiedereinstieg zu vereinfachen.
+
+9. Kapitel Allgemeine Bestimmungen
+1. Abschnitt: Förderung der Berufsbildung
+Art. 89
 Unterstützung
 Stipendien, Ausbildungsdarlehen und Beiträge werden aufgrund der einschlägigen Gesetzesvorschriften ausgerichtet.
-Art. 55
-Heime
+Art. 90
+Unterkunft
 1
 Der Kanton kann durch Ausrichtung von Beiträgen die Schaffung und den
-Ausbau von Lehrlingsheimen unterstützen.
+Ausbau von Unterkünften für Lernende unterstützen.
 2
 Beiträge dürfen nur Institutionen öffentlichen Nutzens gewährt werden, die
-besonders für Lehrlinge bestimmt sind und die für die körperliche und seelische Gesundheit der Pensionäre jede Gewähr bieten; sie müssen überdies die
-Bedingungen erfüllen, um in den Genuss der Bundesbeiträge zu gelangen.
-3
-Das Vollzugsreglement setzt die Bedingungen und die Art der Beitragsleistung fest.
-
-2. Kapitel: Räumlichkeiten
-Art. 56
-Gebäude
-1
-Die Gebäude für die Berufsbildung, ihre Einrichtung und ihr Unterhalt gehen
-zu Lasten des Staates.
-2
-Die Gemeinden, auf deren Gebiet die Gebäude errichtet werden, stellen das
-erschlossene Bauland zur Verfügung. Sie leisten überdies an die Bau- und
-Ausbaukosten einen Beitrag von zehn Prozent
-Art. 57
-Anforderungen
-Die Räumlichkeiten für den beruflichen Unterricht müssen in bezug auf Sicherheit und Hygiene mindestens den Bedingungen des Gesetzes über das
-öffentliche Unterrichtswesen, des Gesetzes über Massnahmen zu Gunsten
-Behinderter und des Bundesgesetzes über die Arbeit in Industrie, Gewerbe
-und Handel entsprechen.
-
-3. Kapitel: Beiträge
-Art. 58
-Gegenstand
-1
-Der Kanton kann Beiträge leisten an Massnahmen zum Nutzen der Berufsbildung, der Umschulung und der beruflichen Wiedereingliederung, namentlich an:
-a) die Studien- und Berufsberatung, welche von Dritten geleistet wird;
-b) an den Besuch von Lehrwerkstätten für Vollausbildung ausserhalb des
-Kantons;
-c) an Ausbildungskurse für Lehrmeister;
-d) an Einführungskurse ;
-e) an Fortbildungs- und Kaderkurse;
-f) an Vorbereitungskurse auf Berufsprüfungen und höhere Fachprüfungen;
-g) an Vorbereitungskurse auf Schulen gemäss Artikel 58 bis 61 BBG;
+für die körperliche und seelische Gesundheit der Pensionäre jede Gewähr bieten und besonders für Lernende bestimmt sind, die den Unterricht der Berufsfachschulen besuchen (die überbetrieblichen Kurse sind ausgeschlossen).
 
 412.1
-- 15 h) an die Ausbildungskurse für Gewerbelehrer oder Prüfungsexperten;
-i) an Institutionen, die zum Schutze der Lehrlinge bestimmt sind (Heime,
-Foyers etc.).
-2
-Das Vollzugsreglement setzt die Anteile und Beitragsbedingungen fest.
-Art. 59
-Vorbehalt
-Der Beitrag wird herabgesetzt oder aufgehoben, wenn eine Institution die
-gesetzlichen Bedingungen nicht oder nicht mehr erfüllt.
+- 22 -
 
-4. Kapitel: Zivilgerichtsbarkeit
-Art. 60
-Zuständigkeit
-Die Zuständigkeit, bei zivilrechtlichen Streitigkeiten aus dem Lehrvertrag zu
-entscheiden, wird den ordentlichen Instanzen gemäss Vorschriften des kantonalen Arbeitsgesetzes und der Zivilprozessordnung übertragen. Vorbehalten
-bleiben die Bestimmungen der Artikel 7 Ziffer 1, Buchstabe a und Artikel 19,
-Buchstabe b dieses Gesetzes.
-
-5. Kapitel: Strafbestimmungen
-Art. 61
-Zuständigkeit
+2. Abschnitt: Subventionen des Staates – Beteiligung des Bundes –
+Gemeindebeitrag
+Art. 91
+Subventionen
 1
-Die in den Artikeln 70, 71 und 72 BBG vorgesehenen Strafen werden durch
-die kantonale Berufsbildungskommission ausgesprochen, sie untersucht die
-Angelegenheit und richtet nach den Bestimmungen der Strafprozessordnung,
+Der Kanton beteiligt sich im Rahmen der gewährten Kredite angemessen an
+den Kosten der Berufsbildung, die aus der Anwendung dieses Gesetzes entstehen. Der Kantonsbeitrag wird grundsätzlich ergänzend zu den Beiträgen
+des Bundes gewährt.
+2
+Er kann namentlich Hilfen/Subventionen für die Aufgaben nach Artikel 53
+Absatz 2 BBG gewähren.
+3
+Die finanziellen Beteiligungen des Bundes für Dritte werden wenn möglich
+gemäss einem Satz oder nach Methoden, die der interkantonalen Ebene angepasst sind, verteilt. Das gilt auch für die kantonalen Subventionen, die grundsätzlich den interkantonal vereinheitlichten Modalitäten folgen.
+4
+Der Kanton ist ermächtigt, einen Teil der finanziellen Beteiligungen des
+Bundes einzubehalten, damit er sie für ein Konto zur Finanzierung eines Sp ezialfonds gemäss Artikel 9 FHG verwenden und die langfristigen Investitionen im Zusammenhang mit den Zielen dieses Gesetzes, namentlich die Schulbauten, finanzieren kann.
+5
+Die Methoden und die Voraussetzungen für Beiträge werden in der Verordnung festgelegt.
+6
+Für die Fälle, die in diesem Gesetz nicht ausdrücklich erwähnt wurden, kann
+der Staatsrat Gebühren und Abgaben festlegen; diese werden im Amtsblatt
+veröffentlicht.
+Art. 92
+Zusammenarbeit mit dem BBT
+Die DB ist die Vollzugsinstanz, welche die Verantwortung für eine Zusammenarbeit mit dem BBT trägt, insbesondere bezüglich der Ausführung des
+Bundesgesetzes, der Hinterlegung der Projekte und der Subventionierungsgesuche. Sie verwaltet, in den Grenzen ihres Zuständigkeitsbereiches liegenden
+Kompetenzen, die Bundesbeiträge betreffend die Berufsbildung.
+Art. 93
+Beiträge der Gemeinden
+Die Gemeinden können verpflichtet werden, an die Kosten des in den Berufsfachschulen im Kanton vermittelten Unterrichtes einen Beitrag zu leisten. Die
+Höhe des Beitrages wird vom Grossen Rat festgelegt.
+
+3. Abschnitt: Zivilgerichtsbarkeit – Strafbestimmungen
+Art. 94
+Zivilgerichtsbarkeit
+Die Zivilgerichtsbarkeit bleibt bei Streitigkeiten aus dem Lehrvertrag vorbehalten. Artikel 24 Absatz 1 Buchstabe a (Zuständigkeiten der kantonalen
+Kommission) bleibt vorbehalten.
+Art. 95
+Strafbestimmungen
+1
+Die in den Artikeln 62 und 63 BBG vorgesehenen Strafen werden durch die
+
+412.1
+- 23 kantonale Berufsbildungskommission ausgesprochen. Diese untersucht die
+Angelegenheit und urteilt nach den Bestimmungen der Strafprozessordnung,
 die in Sachen massgebend ist, welche in die Zuständigkeit der Polizeigerichte
 fallen.
 2
-In Fällen, in denen die Kommission vermutet, das Verschulden könne eine
-Haftstrafe zur Folge haben, überweist sie die Akten dem Instruktionsrichter,
-der nach den Bestimmungen der Strafprozessordnung aburteilt oder die Akten
-an die Kommission zurückweist, damit sie eine Strafe in Form der Busse ausspricht.
+Gegen Strafmassnahmen, die von der Kommission ausgesprochen werden,
+kann nach den Vorschriften des Gesetzes über das Verwaltungsverfahren und
+die Verwaltungsrechtspflege und den Bestimmungen der Strafprozessordnung
+Beschwerde geführt werden.
 3
-Gegen Strafmassnahmen, die von der Kommission ausgesprochen sind, darf
-innert 30 Tagen nach den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege beim Staatsrat Beschwerde
-geführt werden.
-4
 Disziplinarbefugnisse der Schulbehörden und der Prüfungskommissionen
 bleiben vorbehalten.
 
-6. Titel: Schlussbestimmungen
-Art. 62
-Aufhebung bisherigen Rechts
-Das Vollzugsgesetz vom 10. Mai 1967 zum Bundesgesetz vom 20. September
-1963 über die Berufsbildung ist aufgehoben.
-Art. 63
-Übergangsbestimmungen
+4. Abschnitt: Räumlichkeiten der Berufsbildung
+Art. 96
+Gebäude und Einrichtungen
 1
-Bis zur Annahme neuer Bestimmungen durch den Staatsrat bleiben in Kraft:
+Die Gebäude für die Berufsbildung, ihre Einrichtung und ihr Unterhalt gehen
+zu Lasten des Staates. Die Organisationen der Arbeitswelt können zu einem
+Beitrag verpflichtet werden.
+2
+Die Gemeinden, auf deren Gebiet die Gebäude errichtet werden, stellen das
+erschlossene Bauland zur Verfügung. Sie leisten überdies an die Bau- und
+Ausbaukosten einen Beitrag von zehn Prozent.
+3
+Falls eine Miete bezahlt werden muss, wird eine Beteiligung der Standortgemeinden für die Mietobjekte erhoben und zwar von zehn Prozent der Jahresmieten.
+Art. 97
+Anforderungen
+Die Räumlichkeiten für den beruflichen Unterricht müssen in Bezug auf Sicherheit, Hygiene und Gesundheitsschutz mindestens den Bedingungen des
+Gesetzes über das öffentliche Unterrichtswesen, des Gesetzes über Massnahmen zu Gunsten Behinderter und des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel entsprechen.
+
+10. Kapitel: Übergangs- und Schlussbestimmungen
+Art. 98
+Aufhebung bestehenden Rechts
+Das Gesetz, welches das Bundesgesetz über die Berufsbildung vom 14. November 1984 vollzieht, wird aufgehoben.
+Art. 99
+Übergangsbestimmungen
+Bis der Staatsrat neue Bestimmungen erlässt, bleiben folgende Erlasse in
+Kraft:
+a) Vollziehungsreglement zum Gesetz, welches das Bundesgesetz über die
+Berufsbildung vom 20. Februar 1985 vollzieht;
+b) Reglement betreffend die Berufsschulen des Kantons Wallis vom 26. März
+1986;
+c) Reglement über die Organisation der Berufsmaturität vom 30. Juni 1999;
 
 412.1
-- 16 a) das Reglement vom 24. August 1983 über das Anstellungsverhältnis der
-Lehrer an den Berufsschulen;
-b) das Reglement vom 15. Dezember 1971 über die Berufsschulen des Kantons Wallis.
-2
-Bereits eingeleitete Verfahren werden von der Behörde, bei der sie hängig
-sind, nach den bisherigen Vorschriften durchgeführt. Hingegen unterliegt die
-Beschwerde den Bestimmungen dieses Gesetzes wenn sie nach seiner Inkraftsetzung eingereicht wurde.
-Art. 64
-Anwendung
-Der Staatsrat ist beauftragt, das Vollzugsreglement auf Antrag des Departements, das es vorgängig der kantonalen Berufsbildungskommission vorlegt,
-zu erlassen.
-Art. 65
-Inkrafttreten
-Gemäss Artikel 30, Ziffer 3, Buchstabe b der Kantonsverfassung ist dieses
-Gesetz nicht der Volksabstimmung zu unterbreiten; es tritt mit seiner Veröffentlichung in Kraft.
-So angenommen in zweiter Lesung, im Grossen Rate zu Sitten, den 14. November 1984.
-Der Präsident des Grossen Rates: R. Gertschen
-Die Schriftführer: P. Amherd, A. Burrin
-Titel und Änderungen
-G welches das Bundesgesetz über die Berufsbil dung vollzieht vom 14. November 1984
+- 24 d) Reglement über die institutionelle Anerkennung und die Validierung erworbener Fähigkeiten vom 20. Februar 2008.
+Art. 100 Inkrafttreten
 1
-Subventionsgesetz vom 13. November 1995: n.:
-Art. 1bis
+Dieses Gesetz, das in Anwendung des Bundesrechts erlassen wird, ist mit
+Ausnahme von Artikel 96 Absätze 2 und 3 nicht dem fakultativen Referendum unterstellt.
 2
-G über die Beschäftigung und die Massnahmen
-zugunsten von Arbeitslosen vom 23. November
-1995: n.: Art. 10bis
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Der Staatsrat legt das Inkrafttreten des Gesetzes fest.1
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 13. Juni
+2008.
+Der Präsident des Grossen Rates: Paul-André Roux
+Der Chef des Parlamentsdienstes: Claude Bumann
 
-Publikation
+1
 
-In Kraft
-
-GS/VS 1985, 2
-
-8.3.1985
-
-GS/VS 1996, 55
-
-1.5.1996
-
-GS/VS 1996, 63
-
-1.5.1996
+Inkrafttreten am 1. September 2008
