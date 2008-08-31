@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.4.21"
 title: "Verordnung über die Entschädigung der Schulleiterinnen und Schulleiter des Kindergartens und der Primarschule"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23829/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/23831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5383"
 format: "pdf"
 ---
@@ -44,12 +44,11 @@ Schulleiter mehr als 50 % ihres Arbeitspensums für die Schulleitung
 aufwenden.
 Bereits heute erhalten andere Lehrpersonen (Praxisausbildner an der PH
 Freiburg, Ausbildner im Projekt Fri-Tic) zusätzlich zu ihrem Gehalt eine
-
+Entschädigung unter der Voraussetzung, dass sie eine zertifizierte
+Ausbildung abgeschlossen haben.
 1
 
 415.4.21
-Entschädigung unter der Voraussetzung, dass sie eine zertifizierte
-Ausbildung abgeschlossen haben.
 Es ist angezeigt, die Schulleiterinnen und -leiter gleich zu behandeln und
 ihnen eine vergleichbare Entschädigung auszuzahlen.
 Als Berechnungsgrundlage für die Entschädigung dient die Differenz
@@ -61,16 +60,17 @@ Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 beschliesst:
 Art. 1
 1 Schulleiterinnen und Schulleiter mit einer zertifizierten und von der
-Direktion für Erziehung, Kultur und Sport anerkannten Ausbildung
-erhalten im Umfang der vom Kanton gewährten Entlastungsstunden
-zusätzlich zu ihrer Besoldung in der Klasse ihrer Funktion eine
-Entschädigung.
+Direktion für Erziehung, Kultur und Sport anerkannten Ausbildung erhalten
+im Umfang der vom Kanton gewährten Entlastungsstunden zusätzlich zu
+ihrer Besoldung in der Klasse ihrer Funktion eine Entschädigung.
 2 Für einen Beschäftigungsgrad als Schulleiter/in von 5,6 Wochenlektionen
 beträgt die Entschädigung 314.30 Franken monatlich (3771.60 Franken im
 Jahr, Index 105,4, Basis: Mai 2000 = 100 Punkte).
-3 Die Entschädigung wird im Verhältnis zur Anzahl Lektionen für die
-Schulleitungsaufgaben berechnet. Sie kann nicht höher sein als der
-entsprechende Betrag für 8,5 Lektionen.
+3 Die Entschädigung wird bis zu 8,5 Lektionen im Verhältnis zur Anzahl
+Entlastungslektionen für die Schulleitungsaufgaben berechnet. Bei mehr als
+8,5 Entlastungslektionen wird für jede zusätzliche Lektion eine
+Entschädigung von 15 Franken (Index 107,8 Punkte; Basis Mai 2000 = 100
+Punkte) ausgerichtet.
 4 Die Entschädigung wird der Teuerung angepasst und ist bei der
 Pensionskasse des Staates Freiburg versichert.
 Art. 2
