@@ -4,8 +4,8 @@ sr: "221.213.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/406_406_406"
 title: "Verordnung vom 11. Februar 1987 über die Bemessung des landwirtschaftlichen Pachtzinses (Pachtzinsverordnung, PZV)"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20040201-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des landwirtschaftlichen Pachtzinses
 221.213.221
 
 (Pachtzinsverordnung)
-vom 11. Februar 1987 (Stand am 20. Januar 2004)
+vom 11. Februar 1987 (Stand am 1. September 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 2 und 40 Absatz 1 des Bundesgesetzes
@@ -25,9 +25,7 @@ verordnet:
 
 1. Abschnitt: Grundlagen
 Art. 13
-1 Für die Verzinsung des Ertragswertes gilt der Satz von 4 Prozent. Er vermindert
-
-sich für Gewerbe um einen Viertel (Art. 40 Abs. 2 des Gesetzes).4
+1 Für die Verzinsung des Ertragswertes gilt der Satz von 3,5 Prozent.4
 2 Ertragswert, Mietwert, Normalbedarf an Wohnraum, bereinigte Bodenpunktzahl
 
 und Gesamtnutzungsdauer bestimmen sich nach der Verordnung vom 4. Oktober
@@ -38,13 +36,13 @@ Art. 2
 
 Elemente des Pachtzinses
 
-Der höchstzulässige Pachtzins für Gewerbe setzt sich aus der Verzinsung des Ertragswertes und der Abgeltung der Verpächterlasten zusammen.
+Der höchstzulässige Pachtzins für Gewerbe setzt sich aus der Verzinsung des
+Ertragswertes und der Abgeltung der Verpächterlasten zusammen.
 Art. 36
 
 Verzinsung
 
-Die Verzinsung beträgt 3 Prozent des Ertragswertes des Gewerbes unter Einschluss
-der Gebäude und allfälliger Dauerkulturen.
+Die Verzinsung beträgt 3,5 Prozent des Ertragswertes des Gewerbes unter Einschluss der Gebäude und allfälliger Dauerkulturen.
 
 AS 1987 406
 1
@@ -55,13 +53,13 @@ Fassung gemäss Ziff. I der V vom 13. Febr. 1991 (AS 1991 487).
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Febr. 1996
 (AS 1995 5150).
 4
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 303).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3593).
 5
 SR 211.412.110
 6
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 303).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3593).
 
 1
 
@@ -166,8 +164,8 @@ Pachtzins für Dauerkulturen
 
 1 Der höchstzulässige Pachtzins für Dauerkulturen (wie Reben und Obstanlagen) auf
 
-einzelnen Grundstücken setzt sich zusammen aus dem Pachtzins für den Boden (Art.
-7 bzw. 8) und dem Pachtzins für die Anlage.
+einzelnen Grundstücken setzt sich zusammen aus dem Pachtzins für den Boden
+(Art. 7 bzw. 8) und dem Pachtzins für die Anlage.
 2 Der Pachtzins für die Anlage setzt sich zusammen aus:
 
 a.11 der Verzinsung: sie beträgt in der Regel 4 Prozent des durchschnittlichen
@@ -234,9 +232,10 @@ Art. 14
 
 Ausnahmeregelung bei ausserordentlichen Verhältnissen
 
-Ist die Berechnung des Pachtzinses nach den Artikeln 2–12 nicht möglich, weil allgemeine Grundlagen für die Schätzung des Ertragswertes fehlen oder führt diese Berechnung in Anbetracht der besondern sachlichen Verhältnisse zu einem unbilligen
-Ergebnis, so kann der Pachtzins anders berechnet bzw. der berechnete Pachtzins angemessen erhöht oder vermindert werden. Die Grundsätze nach den Artikeln 36–40
-des Gesetzes bleiben in jedem Fall anwendbar.
+Ist die Berechnung des Pachtzinses nach den Artikeln 2–12 nicht möglich, weil allgemeine Grundlagen für die Schätzung des Ertragswertes fehlen oder führt diese
+Berechnung in Anbetracht der besondern sachlichen Verhältnisse zu einem unbilligen Ergebnis, so kann der Pachtzins anders berechnet bzw. der berechnete Pachtzins
+angemessen erhöht oder vermindert werden. Die Grundsätze nach den Artikeln 36–
+40 des Gesetzes bleiben in jedem Fall anwendbar.
 
 5. Abschnitt: Inkrafttreten
 Art. 15

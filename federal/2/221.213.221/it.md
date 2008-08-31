@@ -4,8 +4,8 @@ sr: "221.213.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/406_406_406"
 title: "Ordinanza dell'11 febbraio 1987 concernente la determinazione dei fitti agricoli (Ordinanza sui fitti agricoli, OFAgr)"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20040201-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la determinazione dei fitti agricoli
 221.213.221
 
 (Ordinanza sui fitti agricoli)
-dell’11 febbraio 1987 (Stato 20 gennaio 2004)
+dell’11 febbraio 1987 (Stato 1° settembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 36 capoverso 2 e 40 capoverso 1 della legge federale del 4 ottobre
@@ -24,9 +24,7 @@ ordina:
 
 Sezione 1: Basi
 Art. 13
-1 Il tasso di interesse del valore di reddito è fissato al 4 per cento. Per le aziende
-
-agricole esso è diminuito di un quarto (art. 40 cpv. 2 della legge).4
+1 Il tasso di interesse del valore di reddito è fissato al 3,5 per cento.4
 2 Il valore di reddito, il valore locativo, le esigenze normali di spazio abitabile, il
 
 punteggio rettificato del terreno e la durata totale di utilizzazione sono definiti conformemente all’ordinanza del 4 ottobre 19935 sul diritto fondiario rurale (ODFR).
@@ -42,7 +40,8 @@ Art. 36
 
 Interesse
 
-L’interesse ammonta al 3 per cento del valore di reddito dell’azienda agricola, compresi gli edifici ed eventuali colture permanenti.
+L’interesse ammonta al 3,5 per cento del valore di reddito dell’azienda agricola,
+compresi gli edifici ed eventuali colture permanenti.
 
 RU 1987 406
 1
@@ -53,20 +52,20 @@ Nuovo testo giusta il n. I dell’O del 13 feb. 1991 (RU 1991 487).
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996
 (RU 1995 5150).
 4
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2004 303).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3593).
 5
 RS 211.412.110
 6
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
-(RU 2004 303).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3593).
 
 1
 
 221.213.221
 Art. 4
 
-Disposizioni di complemento e d'applicazione del C
+Disposizioni di complemento e d’applicazione del CO
 
 Oneri del locatore
 
@@ -120,7 +119,10 @@ all’azienda.
 vantaggi generali derivanti da un affitto complementare (art. 38 cpv. 1 della legge).
 Esso ammonta al 9 per cento del valore di reddito del terreno al quale è attribuita la
 nota 4 per quanto concerne la qualità delle vie d’accesso, conformemente all’allegato dell’ODFR8.9
+3 Per tener conto delle condizioni locali particolari, cioè delle strutture o delle con-
 
+dizioni di sfruttamento esistenti in una regione o in una sezione di essa, l’autorità
+cantonale competente può ridurre o accrescere il fitto di base fino a concorrenza del
 7
 8
 9
@@ -137,10 +139,6 @@ Determinazione dei fitti agricoli
 
 221.213.221
 
-3 Per tener conto delle condizioni locali particolari, cioè delle strutture o delle con-
-
-dizioni di sfruttamento esistenti in una regione o in una sezione di essa, l’autorità
-cantonale competente può ridurre o accrescere il fitto di base fino a concorrenza del
 15%. La riduzione o l’aumento così fissato vale in ogni caso di determinazione del
 fitto nella regione o parte di essa.
 4 Al fitto risultante dai capoversi 2 e 3 possono essere aggiunti supplementi riferiti
@@ -154,7 +152,8 @@ permette all’affittuario un migliore raggruppamento dei terreni;
 b.
 
 si trova in una situazione favorevole rispetto all’azienda dell’affittuario,
-segnatamente la distanza da percorrere e il dislivello tra loro sono di poco rilievo.
+segnatamente la distanza da percorrere e il dislivello tra loro sono di poco
+rilievo.
 
 Art. 810
 
@@ -179,14 +178,28 @@ b.
 
 Art. 10
 
-l’ammortamento in base all’articolo 4 capoverso 2 se il rinnovo degli impianti incombe al locatore.
+l’ammortamento in base all’articolo 4 capoverso 2 se il rinnovo degli
+impianti incombe al locatore.
 Fitto per edifici
 
 Il fitto massimo autorizzato per edifici su singoli fondi corrisponde al valore locativo
 dell’edificio.
+Art. 11
+
+Fitto per pascoli d’estivazione
+
+1 Il fitto massimo autorizzato per pascoli d’estivazione comprende:
 
 10
 11
+
+a.
+
+Il fitto per il terreno;
+
+b.
+
+il fitto per gli edifici (art. 10).
 
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 2004
 (RU 2004 303).
@@ -196,21 +209,8 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° feb. 200
 3
 
 221.213.221
-Art. 11
 
-Disposizioni di complemento e d'applicazione del C
-
-Fitto per pascoli d’estivazione
-
-1 Il fitto massimo autorizzato per pascoli d’estivazione comprende:
-
-a.
-
-Il fitto per il terreno;
-
-b.
-
-il fitto per gli edifici (art. 10).
+Disposizioni di complemento e d’applicazione del CO
 
 2 Il fitto per il terreno comprende il fitto di base, corrispondente al 6,5 per cento del
 
@@ -232,7 +232,7 @@ Art. 13
 Supplemento per affitto di più lunga durata
 
 Se le parti convengono di protrarre l’affitto per almeno tre anni oltre la durata di
-protrazione legale, per tutta la durata della protrazione è ammissibile un supplemento del fitto, giusta gli articoli 2 a 12, del 15% (art. 41 della legge).
+protrazione legale, per tutta la durata della protrazione è ammissibile un supplemento del fitto, giusta gli articoli 2 a 12, del 15 % (art. 41 della legge).
 Art. 14
 
 Regolamento eccezionale in caso di condizioni fuori dalla norma
