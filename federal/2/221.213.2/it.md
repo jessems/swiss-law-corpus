@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/926_926_926"
 title: "Legge federale del 4 ottobre 1985 sull'affitto agricolo (LAAgr)"
 short: "LAAgr"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20070101-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’affitto agricolo
 221.213.2
 
 (LAAgr)1
-del 4 ottobre 1985 (Stato 13 giugno 2006)
+del 4 ottobre 1985 (Stato 1° settembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31octies e 64 della Costituzione federale2;3
@@ -34,7 +34,8 @@ fondi adibiti all’agricoltura;
 
 b.5
 
-aziende agricole ai sensi degli articoli 5 e 7 capoversi 1 e 2 della legge federale del 4 ottobre 19916 sul diritto fondiario rurale;
+aziende agricole ai sensi degli articoli 5 e 7 capoversi 1, 2, 3 e 5 della legge
+federale del 4 ottobre 19916 sul diritto fondiario rurale (LDFR);
 
 c.
 
@@ -62,8 +63,8 @@ Nuovo testo giusta il n. 7 dell’all. alla L del 24 mar. 2000 sul foro, in vigo
 4
 FF 1982 I 237
 5
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
 6
 RS 211.412.11
 
@@ -71,7 +72,7 @@ RS 211.412.11
 
 221.213.2
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
 4 Nella misura in cui la presente legge non è applicabile o non contiene disposizioni
 
@@ -99,6 +100,20 @@ un’estensione minore.
 3 Se più fondi sono affittati dallo stesso locatore allo stesso affittuario, le loro super-
 
 fici sono sommate. Lo stesso vale laddove un proprietario affitti un fondo suddividendolo fra più affittuari.
+Art. 2a9
+
+Fondi ubicati in una zona edificabile
+
+1 La presente legge non si applica all’affitto di fondi adibiti all’agricoltura qualora la
+
+cosa affittata sia interamente situata in una zona edificabile ai sensi dell’articolo 15
+della legge del 22 giugno 197910 sulla pianificazione del territorio.
+2 I contratti di affitto agricolo in cui la cosa affittata per la durata del contratto è
+
+situata interamente in una zona edificabile ai sensi dell’articolo 15 della legge del
+22 giugno 1979 sulla pianificazione del territorio rimangono sottoposti al diritto in
+materia di affitto agricolo per la durata legale dell’affitto o, se più lunga, per la
+durata stabilita nel contratto o protratta giudizialmente.
 Art. 3
 
 Alpi e pascoli
@@ -106,29 +121,31 @@ Alpi e pascoli
 I Cantoni possono emanare per l’affitto di alpi e di pascoli, come pure di diritti di
 godimento e di partecipazione ad essi relativi, disposizioni che deroghino alla presente legge.
 
-Capitolo 2: Il contratto di affitto agricolo
-Sezione 1: Definizione
-Art. 4
-1 L’affitto agricolo è un contratto con cui il locatore si obbliga a concedere all’affit-
-
-tuario un’azienda o un fondo, per uso agricolo e perché ne raccolga i frutti ed i proventi, e l’affittuario si obbliga a pagargli in corrispettivo un fitto.
-2 ...9
-
 7
 8
 9
+10
 
 2
 
 RS 220
 Nuovo testo giusta il n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione e
 affitto), in vigore dal 1° lug. 1990 (RS 220 in fine, disp. fin. tit. VIII e VIIIbis).
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
+RS 700
 
 221.213.2
 
 Affitto agricolo
+
+Capitolo 2: Il contratto di affitto agricolo
+Sezione 1: Definizione
+Art. 4
+1 L’affitto agricolo è un contratto con cui il locatore si obbliga a concedere all’affit-
+
+tuario un’azienda o un fondo, per uso agricolo e perché ne raccolga i frutti ed i proventi, e l’affittuario si obbliga a pagargli in corrispettivo un fitto.
+2 …11
 
 Sezione 2: Diritto preferenziale di affitto
 Art. 5
@@ -141,7 +158,7 @@ affitto in favore dei discendenti del locatore che intendono esercirle personalm
 ne sono idonei.
 2 Il discendente può opporre questo diritto a un terzo soltanto se ne è fatta menzione
 
-nel registro fondiario.10
+nel registro fondiario.12
 3 Per altro, i Cantoni regolano i particolari e la procedura.
 
 Art. 6
@@ -162,35 +179,30 @@ almeno sei anni per i singoli fondi.
 2 La pattuizione di una durata più breve è valida soltanto se approvata dall’autorità.
 
 La domanda deve essere presentata entro tre mesi dall’inizio dell’affitto.
-3 Una durata più breve è autorizzata:
+3 Una durata più breve è autorizzata quando circostanze personali o economiche di
 
-a.
-
-quando la cosa affittata sia ubicata, interamente o in parte, in una zona edificabile ai sensi dell’articolo 15 della legge federale del 22 giugno 197911 sulla pianificazione del territorio ed esistano, a favore di una durata più breve,
-importanti motivi pianificatori;
-
-b.
-
-quando circostanze personali od economiche di una parte o altri motivi
-obiettivi lo giustifichino.
-
-4 Se l’autorizzazione è negata o se la domanda è tardiva, l’affitto è soggetto alla
-
-durata minima legale.
-
-10
+una parte o altri motivi obiettivi lo giustifichino.13
 11
+12
+13
 
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4127 4130; FF 2002 4208).
-RS 700
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
 
 3
 
 221.213.2
-Art. 8
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
+
+4 Se l’autorizzazione è negata o se la domanda è tardiva, l’affitto è soggetto alla
+
+durata minima legale.
+Art. 8
 
 Rinnovazione dell’affitto
 
@@ -241,17 +253,19 @@ Adeguamento di altre clausole contrattuali
 Ognuna delle parti può chiedere che siano adeguate alle mutate circostanze altre
 clausole del contratto quando non possa più ragionevolmente pretendersi che essa lo
 adempia.
+
+4
+
+221.213.2
+
+Affitto agricolo
+
 Art. 13
 
 Riduzione del fitto
 
 Se il reddito consueto della cosa affittata è diminuito temporaneamente in misura
 considerevole per infortunio od evento naturale straordinario, l’affittuario può pretendere una riduzione adeguata del fitto per un periodo determinato.
-4
-
-221.213.2
-
-Affitto agricolo
 
 Sezione 5: Alienazione della cosa affittata
 Art. 14
@@ -296,6 +310,18 @@ possono convenire un termine più lungo.
 3 Salvo patto contrario, la disdetta può essere data soltanto per il termine primaverile
 
 od autunnale ammesso dall’uso locale.
+
+5
+
+221.213.2
+
+Disposizioni di complemento e d’applicazione del CO
+
+4 Se la cosa affittata è situata in parte in una zona edificabile ai sensi dell’articolo 15
+
+della legge del 22 giugno 197914 sulla pianificazione del territorio, la disdetta può
+essere data per i fondi che non rientrano nel campo d’applicazione della LDFR15 e il
+contratto d’affitto può essere continuato senza tali fondi.16
 Art. 17
 
 Risoluzione anticipata
@@ -304,13 +330,6 @@ Risoluzione anticipata
 
 pia il contratto, essa può dare la disdetta per il successivo termine primaverile od
 autunnale. La disdetta va data per scritto, con preavviso di sei mesi.
-
-5
-
-221.213.2
-
-Disposizioni di complemento e d'applicazione del CO
-
 2 Il giudice determina gli effetti patrimoniali della risoluzione tenendo conto di tutte
 
 le circostanze.
@@ -320,7 +339,7 @@ Morte dell’affittuario
 
 1 La disdetta va data per scritto, con preavviso di sei mesi.
 2 Se la disdetta è data dal locatore, un discendente, il coniuge o il partner registrato
-dell’affittuario può dichiarare entro 30 giorni di subentrare nel contratto.12 In caso di
+dell’affittuario può dichiarare entro 30 giorni di subentrare nel contratto.17 In caso di
 concorso di aventi diritto, il locatore designa colui che subentrerà nel contratto.
 3 Se il subentrante non offre garanzie sufficienti per una gestione normale della cosa
 
@@ -340,6 +359,25 @@ al locatore che intende continuare l’affitto complementare di un determinato l
 
 o non chiede la conclusione di un nuovo contratto d’affitto, l’assuntore subentra nel
 contratto.
+
+14
+15
+16
+17
+
+6
+
+RS 700
+RS 211.412.11
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
+Nuovo testo giusta il n. 12 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+
+221.213.2
+
+Affitto agricolo
+
 Art. 20
 
 Raggruppamento di fondi
@@ -362,19 +400,8 @@ può notificargli per scritto che, in caso di mancato pagamento entro sei mesi, 
 
 d’essere esente da colpa.
 
-12
-
-6
-
-Nuovo testo giusta il n. 12 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-
-221.213.2
-
-Affitto agricolo
-
-Sezione 7: Obblighi dell’affittuario e del locatore13
-Art. 21a14
+Sezione 7: Obblighi dell’affittuario e del locatore18
+Art. 21a19
 
 Obbligo di gestire la cosa affittata
 
@@ -402,10 +429,25 @@ alla fine dell’affitto.
 
 affittata. È tenuto alle piccole riparazioni in conformità degli usi locali, segnatamente all’ordinaria manutenzione delle strade, dei passaggi, dei fossi, delle dighe,
 delle siepi, dei tetti, degli acquedotti e simili.
+
+18
+19
+
+Originario titolo avanti l’art. 22. Nuovo testo giusta il n. I della LF del 20 giu. 2003,
+in vigore dal 1° gen. 2004 (RU 2003 4127 4130; FF 2002 4208).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
+
+7
+
+221.213.2
+
+Disposizioni di complemento e d’applicazione del CO
+
 4 Le parti possono convenire che l’affittuario sia tenuto ad un obbligo di manuten-
 
 zione più esteso e a provvedere anche a grandi riparazioni.
-Art. 22a15
+Art. 22a20
 
 Migliorie e modificazioni da parte dell’affittuario
 
@@ -416,25 +458,7 @@ nonché a cambiamenti nella gestione della cosa che potrebbero assumere un’imp
 2 Il locatore che ha dato il suo consenso può esigere il ripristino dello stato originale
 
 solo se ciò è stato convenuto per scritto.
-
-13
-14
-15
-
-Originario titolo avanti l’art. 22. Nuovo testo giusta il n. I della LF del 20 giu. 2003,
-in vigore dal 1° gen. 2004 (RU 2003 4127 4130; FF 2002 4208).
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-Introdotto dal n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione e affitto)
-(RS 220 in fine, disp. fin. tit. VIII e VIIIbis) Nuovo testo giusta il n. I della LF del
-20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127 4130; FF 2002 4208).
-
-7
-
-221.213.2
-Art. 22b16
-
-Disposizioni di complemento e d'applicazione del CO
+Art. 22b21
 
 Violazione degli obblighi dell’affittuario
 
@@ -478,6 +502,21 @@ Frutti
 
 frutti non ancora raccolti alla fine dell’affitto.
 2 Egli può nondimeno pretendere un’indennità adeguata per le sue spese.
+20
+
+21
+
+8
+
+Introdotto dal n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione e affitto)
+(RS 220 in fine, disp. fin. tit. VIII e VIIIbis) Nuovo testo giusta il n. I della LF del
+20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127 4130; FF 2002 4208).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
+
+221.213.2
+
+Affitto agricolo
 
 Art. 25
 
@@ -491,18 +530,7 @@ misura corrispondente ad un normale esercizio.
 
 vuto una minore quantità; se ne ha ricevuto una quantità maggiore, la deve compensare in natura od in denaro.
 
-16
-
-8
-
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-
-221.213.2
-
-Affitto agricolo
-
-Sezione 7bis 17: Diritto di ritenzione del locatore
+Sezione 7bis 22: Diritto di ritenzione del locatore
 Art. 25b
 A garanzia del fitto annuale scaduto e di quello in corso il locatore ha lo stesso diritto di ritenzione come in materia di locazione di locali commerciali.
 
@@ -537,37 +565,31 @@ b.
 
 l’affittuario è divenuto insolvente;
 
-c.18 il locatore, il suo coniuge o il suo partner registrato, un parente od affine
+c.23 il locatore, il suo coniuge o il suo partner registrato, un parente od affine
 stretto intende gestire personalmente la cosa affittata;
 d.
+22
+23
 
 non si giustifica di mantenere l’azienda;
-
-e.
-
-l’azienda o il fondo è ubicato interamente o in parte in una zona edificabile
-ai sensi dell’articolo 15 della legge federale del 22 giugno 197919 sulla pianificazione del territorio ed è destinato in un futuro prossimo all’edificazione.
-
-3 La decisione con cui l’autorità determina il fitto non vanifica in nessun caso la
-
-protrazione dell’affitto.
-
-17
-18
-19
 
 Introdotta dal n. II art. 2 della LF del 15 dic. 1989 che modifica il CO (locazione e
 affitto), in vigore dal 1° lug. 1990 (RS 220 in fine, disp. fin. tit. VIII e VIIIbis).
 Nuovo testo giusta il n. 12 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-RS 700
 
 9
 
 221.213.2
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
+e.24 la cosa affittata è situata in parte in una zona edificabile ai sensi dell’articolo
+15 della legge del 22 giugno 197925 sulla pianificazione del territorio per i
+fondi che non rientrano nel campo d’applicazione della LDFR26.
+3 La decisione con cui l’autorità determina il fitto non vanifica in nessun caso la
+
+protrazione dell’affitto.
 4 Il giudice protrae l’affitto per una durata compresa fra tre e sei anni. Egli valuta le
 
 circostanze personali e tien conto, in particolare, della natura della cosa affittata e di
@@ -583,8 +605,7 @@ Sezione 9: Disposizioni imperative
 Art. 29
 Salvo disposizione contraria della legge, l’affittuario non può rinunciare anticipatamente ai diritti conferiti a lui o ai suoi eredi dalle disposizioni del presente capitolo. Ogni altro patto è nullo.
 
-Capitolo 3: Affitto particella per particella e affitto complementare
-Sezione 1: Affitto particella per particella
+Capitolo 3: Affitto particella per particella27
 Art. 30
 
 Obbligo dell’autorizzazione
@@ -602,32 +623,42 @@ Motivi che giustificano l’autorizzazione
 1 Il locatore deve chiedere l’autorizzazione all’autorità cantonale competente prima
 
 dell’inizio dell’affitto.
-2 L’autorizzazione è rilasciata solo se è adempiuta una delle condizioni seguenti:
 
-a.20 ...
-b.21 già prima dell’affitto particella per particella era sufficiente meno di un’unità
-standard e mezzo di manodopera per gestire l’azienda agricola;
-c.
-
-20
-21
+24
+25
+26
+27
 
 10
 
-non si giustifica di mantenere l’azienda agricola;
-
-Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-
-221.213.2
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
+RS 700
+RS 211.412.11
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
 
 Affitto agricolo
 
+221.213.2
+
+2 L’autorizzazione è rilasciata solo se è adempiuta una delle condizioni seguenti:
+
+a.
+
+…28
+
+b.
+
+…29
+
+c.
+
+non si giustifica di mantenere l’azienda agricola;
+
 d.
 
-l’azienda agricola è ubicata interamente o prevalentemente in una zona edificabile ai sensi dell’articolo 15 della legge federale del 22 giugno 197922 sulla pianificazione del territorio;
+l’azienda agricola è ubicata interamente o prevalentemente in una zona edificabile ai sensi dell’articolo 15 della legge federale del 22 giugno 197930 sulla pianificazione del territorio;
 
 e.
 
@@ -640,7 +671,7 @@ il locatore non è più in grado per ragioni personali, quali malattia grave od
 età avanzata, di continuare ad esercire personalmente l’intera azienda, bensì
 solo parte della stessa.
 
-g.23 invece dei fondi o delle parti di fondo affittati particella per particella, altri
+g.31 invece dei fondi o delle parti di fondo affittati particella per particella, altri
 oggetti ubicati in una posizione più favorevole per l’azienda o più idonei
 sono affittati a titolo complementare.
 2bis L’autorità permette inoltre l’affitto particella per particella di un’azienda agricola
@@ -648,7 +679,7 @@ sono affittati a titolo complementare.
 se:
 a.
 
-...24
+…32
 
 b.
 
@@ -658,33 +689,27 @@ c.
 
 nessun parente titolare di un diritto di prelazione o di un diritto all’attribuzione intende riprendere l’azienda agricola per la coltivazione diretta o
 nessun’altra persona che potrebbe chiedere l’attribuzione nella divisione
-successoria (art. 11 cpv. 2 della LF del 4 ott. 199125 sul diritto fondiario
+successoria (art. 11 cpv. 2 della LF del 4 ott. 199133 sul diritto fondiario
 rurale) vuole riprendere integralmente l’azienda per affittarla;
 
-d.26 il coniuge o il partner registrato che ha gestito l’azienda con il proprietario
-acconsente all’affitto particella per particella.27
-3 ...28
+d.34 il coniuge o il partner registrato che ha gestito l’azienda con il proprietario
+acconsente all’affitto particella per particella.35
+3 …36
 
-Art. 32
-
-Effetti del diniego dell’autorizzazione
-
-1 Se nega l’autorizzazione, l’autorità competente scioglie il contratto d’affitto per il
-
-primo termine ragionevole, primaverile od autunnale, e ordina l’evacuazione del
-fondo.
-2 Le parti non hanno alcun diritto al risarcimento del danno loro derivato dallo scio-
-
-glimento del contratto di affitto.
-
-22
-23
-24
-25
-26
-27
 28
+29
+30
+31
+32
+33
+34
+35
+36
 
+Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
+Abrogata dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
 RS 700
 Introdotta dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 3012 3013; FF 1996 IV 1).
@@ -701,47 +726,26 @@ Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
 11
 
 221.213.2
+Art. 32
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
-Sezione 2: Affitto complementare
-Art. 3329
+Effetti del diniego dell’autorizzazione
 
-Opposizione
+1 Se nega l’autorizzazione, l’autorità competente scioglie il contratto d’affitto per il
 
-1 Può
-
-essere fatta opposizione contro l’affitto complementare di un fondo che,
-secondo l’uso locale, è situato fuori del raggio d’esercizio dell’azienda dell’affittuario complementare.
-
-2 Sono legittimate a fare opposizione le persone che hanno un interesse degno di
-
-protezione e le autorità designate dal Cantone.
-3 L’opposizione
-
-va fatta presso l’autorità competente entro tre mesi da quando
-l’interessato ha avuto conoscenza della conclusione del contratto. Dopo sei mesi
-dall’inizio dell’affitto, sono ammissibili soltanto le opposizioni fatte dalle autorità; il
-diritto d’opposizione delle autorità è perento dopo due anni dall’inizio dell’affitto.
-Art. 34
-
-Liceità dell’affitto complementare
-
-L’opposizione è respinta se l’affittuario prova che ha ragioni particolari di concludere il contratto d’affitto o se nessun altro s’interessa alla cosa affittata.
-Art. 35
-
-Effetti della decisione sull’opposizione
-
-1 Se accoglie l’opposizione, l’autorità competente scioglie il contratto d’affitto per la
-
-successiva scadenza primaverile od autunnale ammessa dall’uso locale, con un termine di almeno sei mesi.
+primo termine ragionevole, primaverile od autunnale, e ordina l’evacuazione del
+fondo.
 2 Le parti non hanno alcun diritto al risarcimento del danno loro derivato dallo scio-
 
-glimento del contratto.
+glimento del contratto di affitto.
 
-Capitolo 4: Fitto30
-Sezione 1: Principi31
-Art. 35a32
+…
+Art. 33 a 3537
+
+Capitolo 4: Fitto38
+Sezione 1: Principi39
+Art. 35a40
 
 Disposizioni contrattuali
 
@@ -751,27 +755,9 @@ zione in natura. Nella mezzadria il diritto dell’affittuario ai frutti è rego
 locale, salvo patto contrario.
 2 Salvo patto contrario, le spese accessorie sono a carico dell’affittuario.
 
-29
-30
-31
-32
-
-12
-
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-Originario titolo avanti l’art. 36.
-Originario titolo avanti l’art. 36.
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-
-221.213.2
-
-Affitto agricolo
-
 Art. 36
 
-Restrizioni di diritto pubblico33
+Restrizioni di diritto pubblico41
 
 1 Il fitto è soggetto al controllo dell’autorità; esso non deve eccedere la misura con-
 
@@ -787,17 +773,35 @@ computate nel fitto.
 
 per una cosa locata, o una cosa non agricola affittata, vincolata a un affitto prevalentemente agricolo.
 
+37
+38
+39
+40
+41
+
+12
+
+Abrogati dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
+Originario titolo avanti l’art. 36.
+Originario titolo avanti l’art. 36.
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
+
+221.213.2
+
+Affitto agricolo
+
 Sezione 2: Determinazione
 Art. 37
 
 Fitto per un’azienda agricola
 
 Il fitto per un’azienda agricola si compone di:
-a.
-
-un interesse adeguato del valore di reddito ai sensi dell’articolo 6 della legge
-federale del 12 dicembre 194034 sullo sdebitamento di poderi agricoli;
-
+a.42 una percentuale adeguata del valore di reddito secondo l’articolo 10
+LDFR43;
 b.
 
 un’indennità corrispondente alla media delle spese del locatore per gli
@@ -809,15 +813,10 @@ Fitto per singoli fondi
 
 1 Il fitto per singoli fondi si compone di:
 
-33
-34
-
-35
-
 a.
 
 un interesse adeguato del valore di reddito ai sensi dell’articolo 6 della legge
-federale del 12 dicembre 194035 sullo sdebitamento di poderi agricoli;
+federale del 12 dicembre 194044 sullo sdebitamento di poderi agricoli;
 
 b.
 
@@ -828,21 +827,6 @@ c.
 
 un supplemento per i vantaggi generali derivanti all’affittuario da un affitto
 complementare.
-
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-[CS 9 79; RU 1955 711, 1962 1323 art. 54 cpv. 1 n. 4, e cpv. 2, 1979 892. RU 1993 1410
-art. 93 lett. b]. Ora: dell’art. 10 della LF del 4 ott. 1991 sul diritto fondiario rurale
-(RS 211.412.11).
-[CS 9 79; RU 1955 711, 1962 1323 art. 54 cpv. 1 n. 4, e cpv. 2, 1979 892. RU 1993 1410
-art. 93 lett. b]. Ora: dell’art. 10 della LF del 4 ott. 1991 sul diritto fondiario rurale
-(RS 211.412.11).
-
-13
-
-221.213.2
-
-Disposizioni di complemento e d'applicazione del CO
 
 2 L’autorità competente può accordare, di caso in caso, supplementi riferiti all’azien-
 
@@ -872,7 +856,25 @@ Tasso d’interesse. Oneri del locatore
 
 medio delle ipoteche di primo grado secondo la media di più anni e lo adegua alle
 variazioni durevoli di quest’ultimo.
-2 Per le aziende agricole tale tasso è diminuito di un quarto.
+
+42
+43
+44
+
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
+RS 211.412.11
+[CS 9 79; RU 1955 711, 1962 1323 art. 54 cpv. 1 n. 4, e cpv. 2, 1979 892. RU 1993 1410
+art. 93 lett. b]. Ora: dell’art. 10 della LF del 4 ott. 1991 sul diritto fondiario rurale
+(RS 211.412.11).
+
+13
+
+221.213.2
+
+Disposizioni di complemento e d’applicazione del CO
+
+2 …45
 3 Il
 
 Consiglio federale fissa l’ammontare considerato degli oneri del locatore
@@ -900,13 +902,6 @@ una decisione con cui accerta in quale misura il fitto può essere adeguato.
 3 L’autorità designata dal Cantone, se viene a conoscenza che non è stata chiesta
 
 l’autorizzazione di un fitto, promuove la procedura autorizzativa.
-
-14
-
-221.213.2
-
-Affitto agricolo
-
 Art. 43
 
 Opposizione contro il fitto per fondi
@@ -918,7 +913,7 @@ sono fare opposizione presso l’autorità competente per l’autorizzazione.
 
 conoscenza della conclusione del contratto o dell’adeguamento del fitto, ma in ogni
 caso entro due anni dall’inizio dell’affitto o dal momento dell’adeguamento del
-fitto.36
+fitto.46
 Art. 44
 
 Decisione dell’autorità
@@ -931,6 +926,20 @@ l’azienda agricola o per il fondo sia lecito.
 2 Essa riduce il fitto eccessivo all’ammontare consentito.
 3 Essa notifica la sua decisione alle parti e la comunica all’autorità legittimata a fare
 opposizione.
+
+45
+46
+
+14
+
+Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
+
+221.213.2
+
+Affitto agricolo
 
 Art. 45
 
@@ -965,22 +974,12 @@ essere sentite.
 3 I Cantoni disciplinano la procedura nella misura in cui non sia regolata dalla pre-
 
 sente legge.
-36
-
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
-
-15
-
-221.213.2
 Art. 48
 
-Disposizioni di complemento e d'applicazione del CO
-
-Procedura civile37
+Procedura civile47
 
 1 Le controversie risultanti dal contratto d’affitto sono decise dal giudice.
-2 ...38
+2 …48
 
 Art. 49
 
@@ -993,7 +992,20 @@ particella, l’affitto complementare o l’ammontare del fitto possano essere a
 2 Essa può chiedere la decisione d’accertamento anche prima della conclusione del
 
 contratto.
+
+47
+48
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RS 272).
+Abrogato dal n. 7 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+
+15
+
+221.213.2
 Art. 50
+
+Disposizioni di complemento e d’applicazione del CO
 
 Ricorso all’autorità cantonale di ricorso
 
@@ -1003,7 +1015,7 @@ gnate nel termine di 30 giorni dinnanzi all’autorità cantonale di ricorso.
 2 L’autorità di ricorso notifica la propria decisione alle parti e all’opponente; la
 
 comunica altresì all’autorità inferiore.
-Art. 5139
+Art. 5149
 Art. 52
 
 Obbligo d’informazione
@@ -1016,13 +1028,6 @@ decisione su opposizione, su ricorso o d’accertamento.
 Sezione 2: Autorità cantonali
 Art. 53
 I Cantoni designano:
-
-37
-38
-39
-
-16
-
 a.
 
 le autorità competenti ad accordare le autorizzazioni;
@@ -1035,75 +1040,31 @@ c.
 
 l’autorità di ricorso.
 
-Nuovo testo giusta il n. 7 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RS 272).
-Abrogato dal n. 7 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-Abogato dal n. 18 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-
-221.213.2
-
-Affitto agricolo
-
-Capitolo 6: Disposizioni penali40
-Art. 54
-
-Infrazioni
-
-1 Il locatore che omette di chiedere l’autorizzazione per un affitto particella per par-
-
-ticella o continua un tale affitto dopo il diniego dell’autorizzazione,
-l’affittuario che, in caso di affitto particella per particella, inizia l’affitto senza che
-sia stata ottenuta l’autorizzazione o continua un tale affitto dopo il diniego dell’autorizzazione,
-chiunque continua un affitto complementare sciolto in seguito ad opposizione,
-chiunque esige o paga un fitto soggetto ad autorizzazione ma non autorizzato,
-chiunque esige o paga un ammontare maggiore del fitto autorizzato,
-è punito con la multa fino a diecimila franchi.
-2 Chiunque non adempie al proprio obbligo d’informazione, non ottemperando ad
-
-una decisione notificatagli dall’autorità competente con la comminatoria della sanzione prevista dal presente articolo, è punito con la multa.
-Art. 55
-
-Prescrizione
-
-L’azione penale si prescrive in due anni, la pena in cinque anni.
-Art. 56
-
-Applicazione alle persone giuridiche, alle società commerciali
-e agli enti di diritto pubblico
-
-È applicabile l’articolo 6 della legge federale del 22 marzo 197441 sul diritto penale
-amministrativo. Esso si applica anche alle infrazioni commesse nell’amministrazione di un ente di diritto pubblico.
-Art. 57
-
-Perseguimento penale
-
-Il perseguimento penale e il giudizio incombono ai Cantoni.
+Capitolo 6:50 …
+Art. 54 a 57
 
 Capitolo 7: Disposizioni finali
 Sezione 1: Disposizioni cantonali d’esecuzione
 Art. 58
 1 Gli atti normativi cantonali fondati sulla presente legge devono essere portati a
 
-conoscenza del Dipartimento federale di giustizia e polizia.42
+conoscenza del Dipartimento federale di giustizia e polizia.51
+49
+50
+51
 
-40
+16
 
-41
-42
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-RS 313.0
+Abogato dal n. 18 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4127 4130; FF 2002 4208).
 
-17
+Affitto agricolo
 
 221.213.2
-
-Disposizioni di complemento e d'applicazione del CO
 
 2 Per l’entrata in vigore della presente legge i Cantoni adeguano le loro disposizioni
 
@@ -1115,30 +1076,28 @@ nali contrarie.
 Sezione 2:
 Modificazione e abrogazione di disposizioni del diritto federale
 Art. 59
-1. La legge federale del 16 dicembre 194343 sull’organizzazione giudiziaria
+1. La legge federale del 16 dicembre 194352 sull’organizzazione giudiziaria
 è modificata come segue:
 Art. 100 lett. m
-...
-2. La legge federale del 12 giugno 195144 sulla conservazione della proprietà
+…
+2. La legge federale del 12 giugno 195153 sulla conservazione della proprietà
 fondiaria agricola è modificata come segue:
 Capo quinto: Del contratto d’affitto
 (art. 23–27)
 Abrogato
 Art. 44 cpv. 1
-...
-3. Il Codice delle obbligazioni45 è modificato come segue:
-Art. 275a46
-...
-Art. 281 marginale47
-...
-43
+…
+3. Il Codice delle obbligazioni54 è modificato come segue:
+Art. 275a55
+…
+Art. 281 marginale56
+…
+52
 
-44
-45
-46
-47
-
-18
+53
+54
+55
+56
 
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
@@ -1153,35 +1112,37 @@ all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1
 all. n. 7. RU 2006 1205 art. 131 cpv. 1]
 [RU 1552 419, 1973 93 n. I 3. RU 1993 1410 art. 93 lett. a].
 RS 220
-Questo articolo è abrogato.
-Questo articolo ha ora un nuovo testo.
+Questo art. è abrogato.
+Questo art. ha ora un nuovo testo.
+
+17
 
 221.213.2
 
-Affitto agricolo
+Disposizioni di complemento e d’applicazione del CO
 
-Art. 281bis e 281ter 48
+Art. 281bis e 281ter 57
 Abrogati
-Art. 284 cpv. 249
-...
-Art. 286 marginale50
-...
-Art. 28751
+Art. 284 cpv. 258
+…
+Art. 286 marginale59
+…
+Art. 28760
 Abrogato
-Art. 29052
-...
-Art. 29253
-...
-Art. 296, 300 e 30154
-...
-4. La legge federale del 21 dicembre 196055 concernente il controllo dei fitti agricoli
+Art. 29061
+…
+Art. 29262
+…
+Art. 296, 300 e 30163
+…
+4. La legge federale del 21 dicembre 196064 concernente il controllo dei fitti agricoli
 è abrogata.
 
 Sezione 3: Disposizioni transitorie
 Art. 60
 
 Disposizioni transitorie relative all’entrata in vigore
-il 20 ottobre 198656
+il 20 ottobre 198665
 
 1 Eccettuate le disposizioni sulla durata dell’affitto, sull’affitto particella per parti-
 
@@ -1191,17 +1152,19 @@ da questa regolata.
 2 Se la data in cui l’affitto è iniziato non può essere determinata, si presume che l’af-
 
 fitto sia iniziato al termine primaverile del 1973 previsto dall’uso locale.
-48
-49
-50
-51
-52
-53
-54
-55
-56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
-Questi articoli hanno ora un nuovo testo.
+18
+
+Questi arti. hanno ora un nuovo testo.
 Questo art. ha ora un nuovo testo.
 Questo art. ha ora un nuovo testo.
 Questo art. ha ora un nuovo testo.
@@ -1212,11 +1175,9 @@ Questi articoli hanno ora un nuovo testo.
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4127
 4130; FF 2002 4208).
 
-19
-
 221.213.2
 
-Disposizioni di complemento e d'applicazione del CO
+Affitto agricolo
 
 3 Se la disdetta è stata data prima dell’entrata in vigore della presente legge per un
 termine che coincide con la data dell’entrata in vigore della presente legge o ad essa
@@ -1225,7 +1186,7 @@ della presente legge la protrazione giudiziale dell’affitto secondo le nuove d
 4 Le azioni e le domande pendenti sono decise secondo il diritto in vigore al momen-
 
 to della sentenza o della decisione.
-Art. 60a57
+Art. 60a66
 
 Disposizioni transitorie relative alla modifica del 20 giugno 2003
 
@@ -1238,22 +1199,48 @@ per la durata dell’affitto protratto giudizialmente.
 
 chiede la protrazione giudiziale, l’intenzione del locatore di affittare l’azienda particella per particella non impedisce che si possa ragionevolmente pretendere da lui la
 protrazione dell’affitto.
+Art. 60b67
+
+Disposizioni transitorie relative alla modifica del 5 ottobre 2007
+
+1 I contratti d’affitto relativi a fondi adibiti all’agricoltura, qualora la cosa affittata
+
+sia interamente situata in una zona edificabile secondo l’articolo 15 della legge federale del 22 giugno 197968 sulla pianificazione del territorio, rimangono sottoposti al
+diritto in materia di affitto agricolo per la durata legale dell’affitto o, se più lunga,
+per la durata stabilita nel contratto o protratta giudizialmente.
+2 I contratti d’affitto relativi ad aziende agricole che non soddisfano più le esigenze
+
+quanto alla dimensione minima (art. 1 cpv. 1 lett. b) sussistono come contratti relativi ad aziende agricole per la durata legale dell’affitto o, se più lunga, per la durata
+stabilita nel contratto o protratta giudizialmente.
+
+66
+67
+68
+
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4127 4130; FF 2002 4208).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3589 3591; FF 2006 5815).
+RS 700
+
+19
+
+221.213.2
+
+Disposizioni di complemento e d’applicazione del CO
 
 Sezione 4: Referendum ed entrata in vigore
 Art. 61
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 20 ottobre 198658
-Art. 36 a 46, 54 cpv. 1 comma 4 e 5, 59 n. 4: 25 febbraio 198759.
+Data dell’entrata in vigore: 20 ottobre 198669
+Art. 36 a 46, 54 cpv. 1 comma 4 e 5, 59 n. 4: 25 febbraio 198770.
 
-57
-58
-59
+69
+70
 
 20
 
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4127 4130; FF 2002 4208).
 DCF del 2 giu. 1986 (RU 1986 943).
-O dell’11 feb. 1987 (RS 221.213.21).
+O dell’11 feb. 1987 (RU 1987 405).

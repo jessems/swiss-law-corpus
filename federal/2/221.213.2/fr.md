@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/926_926_926"
 title: "Loi fédérale du 4 octobre 1985 sur le bail à ferme agricole (LBFA)"
 short: "LBFA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20070101-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/926_926_926/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-926_926_926-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le bail à ferme agricole
 221.213.2
 
 (LBFA)
-du 4 octobre 1985 (Etat le 13 juin 2006)
+du 4 octobre 1985 (Etat le 1er septembre 2008)
 
 L’Assemblé fédérale de la Confédération suisse,
 vu les art. 31octies, et 64 de la constitution1,2
@@ -38,8 +38,7 @@ des immeubles affectés à l’agriculture;
 
 b.4
 
-des entreprises agricoles au sens des art. 5 et 7, al. 1 et 2, de la loi fédérale
-du 4 octobre 1991 sur le droit foncier rural5;
+des entreprises agricoles au sens des art. 5 et 7, al. 1 2, 3 et 5 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)5;
 
 c.
 
@@ -64,8 +63,8 @@ depuis le 1er janv. 2001 (RS 272).
 3
 FF 1982 I 269
 4
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
 5
 RS 211.412.11
 
@@ -73,7 +72,7 @@ RS 211.412.11
 
 221.213.2
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 4 Le code des obligations6 est applicable, à l’exception des dispositions relatives aux
 baux à ferme portant sur des habitations ou des locaux commerciaux, de celles relatives à la consignation du loyer et de celles relatives aux autorités et à la procédure.7
@@ -101,6 +100,21 @@ d’autres immeubles agricoles non bâtis de moins de 25 ares.
 
 surfaces s’additionnent. Il en est de même lorsqu’un propriétaire divise un immeuble
 entre plusieurs fermiers.
+Art. 2a8
+
+Immeubles situés dans une zone à bâtir
+
+1 La
+
+présente loi ne s’applique pas au bail à ferme des immeubles affectés à
+l’agriculture lorsque la chose affermée est située entièrement dans une zone à bâtir
+au sens de l’art. 15 de la loi du 22 juin 1979 sur l’aménagement du territoire9.
+
+2 Les contrats de bail à ferme agricole dont la chose affermée est entièrement incor-
+
+porée en cours de bail à une zone à bâtir au sens de l’art. 15 de la loi du 22 juin 1979
+sur l’aménagement du territoire restent soumis à la présente loi pendant la durée de
+bail légale ou, si elle est plus longue, la durée contractuelle ou prolongée judiciairement.
 Art. 3
 
 Alpages et pâturages
@@ -108,8 +122,28 @@ Alpages et pâturages
 Les cantons peuvent déroger aux règles de la présente loi pour l’affermage des
 alpages, des pâturages, ainsi que des droits de jouissance et de participation à ceuxci.
 
+6
+7
+
+8
+9
+
+2
+
+RS 220
+Nouvelle teneur selon le ch. II art. 2 de la LF du 15 déc. 1989 modifiant le CO
+(bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp.
+fin. tit. VIII et VIIIbis).
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+RS 700
+
+Bail à ferme agricole
+
 Chapitre 2
 Section 1
+
+221.213.2
 
 Le contrat de bail à ferme agricole
 Définition
@@ -118,23 +152,7 @@ Art. 4
 1 Le bail à ferme agricole est un contrat par lequel le bailleur s’oblige à remettre au
 fermier, moyennant un fermage, l’usage d’une entreprise ou d’un immeuble à des
 fins agricoles et à lui en laisser percevoir les fruits ou les produits.
-2 ...8
-
-6
-7
-
-8
-
-2
-
-RS 220
-Nouvelle teneur selon le ch. II art. 2 de la LF du 15 déc. 1989 modifiant le CO
-(bail à loyer et bail à ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp.
-fin. tit. VIII et VIIIbis).
-Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
-
-Bail à ferme agricole
+2 …10
 
 Section 2
 
@@ -144,15 +162,13 @@ Art. 5
 
 Droit de préaffermage des descendants du bailleur
 
-221.213.2
-
 1 Les cantons peuvent instituer un droit de préaffermage sur les entreprises agricoles
 
 pour les descendants du bailleur qui entendent les exploiter eux-mêmes et en sont
 capables.
 2 Le descendant ne pourra toutefois opposer le droit de préaffermage à un tiers que si
 
-ce droit est mentionné au registre foncier.9
+ce droit est mentionné au registre foncier.11
 3 Pour le surplus, les cantons règlent les détails et la procédure.
 
 Art. 6
@@ -176,19 +192,24 @@ agricoles et de six ans au moins pour les immeubles agricoles.
 
 l’autorité cantonale. L’approbation doit être demandée dans les trois mois à compter
 de l’entrée en jouissance de la chose affermée.
-3 L’accord est approuvé:
 
-a.
+10
+11
 
-si le bien affermé est situé, tout ou partie, dans une zone à bâtir au sens de
-l’art. 15 de la loi fédérale du 22 juin 197910 sur l’aménagement du territoire
-et que de justes motifs fondés sur cette loi exigent une durée plus courte;
+Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
 
-b.
+3
 
-si la situation personnelle ou économique d’une partie ou d’autres motifs
-objectifs le justifient.
+221.213.2
 
+Dispositions complémentaires et d’exécution du CO
+
+3 L’accord est approuvé si la situation personnelle ou économique d’une partie ou
+
+d’autres motifs objectifs le justifient.12
 4 Si l’approbation est refusée ou si la demande est présentée trop tard, le bail est
 
 réputé conclu pour la durée légale minimum.
@@ -200,20 +221,9 @@ Reconduction du bail
 
 a.
 
-9
-10
-
 s’il a été conclu pour une durée indéterminée et s’il n’a pas été résilié valablement;
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
-RS 700
 
-3
-
-221.213.2
 b.
-
-Dispositions complémentaires et d'exécution du CO
 
 s’il a été conclu pour une durée déterminée et s’il a été reconduit tacitement
 à l’échéance.
@@ -253,7 +263,18 @@ fermage pour le début de l’année de bail suivante, lorsque la valeur de l’
 ou de l’immeuble est modifiée durablement par suite d’événement naturel, d’amélioration foncière, d’augmentation ou de diminution de la surface, de construction nouvelle, de transformation, de démolition, de fermeture d’un bâtiment ou pour toutes
 autres causes. La révision de la valeur de rendement et l’adaptation du fermage peuvent également être demandées lors de la modification des éléments de base retenus
 pour l’estimation de la valeur de rendement.
+12
+
+4
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+
+Bail à ferme agricole
+
 Art. 12
+
+221.213.2
 
 Adaptation d’autres clauses du contrat
 
@@ -266,10 +287,6 @@ Remise du fermage
 
 Si, temporairement, le rendement habituel est notablement diminué par suite d’accident ou d’événement naturel extraordinaire, le fermier peut exiger une remise appropriée du fermage pour une période déterminée.
 
-4
-
-Bail à ferme agricole
-
 Section 5
 
 Aliénation de la chose affermée
@@ -277,8 +294,6 @@ Aliénation de la chose affermée
 Art. 14
 
 La vente ne rompt pas le bail
-
-221.213.2
 
 Si le bailleur aliène la chose affermée ou si elle lui est enlevée en raison de poursuites ou de faillite, l’acquéreur succède au bailleur dans le contrat.
 Art. 15
@@ -316,12 +331,23 @@ Résiliation
 1 La résiliation d’un bail à ferme ne vaut qu’en la forme écrite. L’intéressé peut
 
 demander que le congé soit motivé.
+5
+
+221.213.2
+
+Dispositions complémentaires et d’exécution du CO
+
 2 Le délai de congé est d’une année pour autant que la loi n’en dispose pas autre-
 
 ment; les parties peuvent convenir d’un délai plus long.
 3 A défaut de convention contraire, le congé ne peut être donné que pour le terme de
 
 printemps ou d’automne admis par l’usage local.
+4 Si l’objet affermé est situé en partie dans une zone à bâtir au sens de l’art. 15 de la
+
+loi du 22 juin 1979 sur l’aménagement du territoire13, le congé peut être donné pour
+les immeubles qui ne sont pas compris dans le champ d’application de la LDFR14 et
+le contrat peut être poursuivi sans ceux-ci.15
 Art. 17
 
 Résiliation anticipée
@@ -330,13 +356,6 @@ Résiliation anticipée
 
 des parties, celle-ci peut résilier le bail par écrit, dans un délai de six mois, pour le
 terme de printemps ou d’automne suivant.
-
-5
-
-221.213.2
-
-Dispositions complémentaires et d'exécution du CO
-
 2 Le juge statue sur les conséquences patrimoniales de la résiliation en tenant compte
 
 de tous les éléments.
@@ -350,7 +369,7 @@ par écrit, dans un délai de six mois, pour le terme de printemps ou d’automn
 2 Si la résiliation est le fait du bailleur, un descendant du fermier ou le conjoint ou le
 
 partenaire enregistré de celui-ci peut, dans les 30 jours, déclarer vouloir reprendre le
-bail.11 En cas de concours de prétendants, le bailleur peut désigner celui qui reprendra le bail.
+bail.16 En cas de concours de prétendants, le bailleur peut désigner celui qui reprendra le bail.
 3 Si le prétendant n’offre pas de garanties suffisantes quant à une exploitation nor-
 
 male de la chose affermée ou si d’autres motifs rendent la continuation du bail intolérable au bailleur, celui-ci peut, dans les 30 jours à compter de la réception de la
@@ -363,6 +382,25 @@ Reprise de baux en cas de remise d’exploitation
 
 priété et en partie de terres affermées, en remet l’exploitation à une autre personne,
 celle-ci peut déclarer par écrit au bailleur qu’elle entend reprendre le bail d’une parcelle déterminée.
+
+13
+14
+15
+16
+
+6
+
+RS 700
+RS 211.412.11
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
+Bail à ferme agricole
+
+221.213.2
+
 2 Si le bailleur ne refuse pas, dans les trois mois à compter de la réception de la
 
 déclaration, la transmission du bail au reprenant ou qu’il ne demande pas, dans le
@@ -390,24 +428,14 @@ résilié à ce terme.
 2 Si le bail est résilié, le fermier est tenu de réparer le dommage à moins qu’il ne
 
 puisse établir l’absence de toute faute.
-11
-
-6
-
-Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-Bail à ferme agricole
 
 Section 7
 
-Obligations du fermier et du bailleur12
+Obligations du fermier et du bailleur17
 
-Art. 21a13
+Art. 21a18
 
 Obligation d’exploiter
-
-221.213.2
 
 1 Le fermier doit exploiter la chose affermée avec soin et notamment maintenir
 
@@ -429,6 +457,20 @@ dant la durée du bail, dès que le fermier lui en a signalé la nécessité.
 
 que le bailleur, dûment avisé, ne les a pas entreprises dans un délai convenable et
 qu’il n’a pas contesté son obligation à cet égard. Le fermier peut en demander l’indemnisation au plus tard à la fin du bail.
+17
+18
+
+Anciennement avant l’art. 22. Nouvelle teneur selon le ch. I de la LF du 20 juin 2003,
+en vigueur depuis le 1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+
+7
+
+221.213.2
+
+Dispositions complémentaires et d’exécution du CO
+
 3 Le fermier est tenu de pourvoir à ses frais au bon entretien de la chose affermée. Il
 
 est tenu de procéder, conformément à l’usage local, aux menues réparations et, en
@@ -437,37 +479,18 @@ clôtures, toitures, aqueducs, etc.
 4 Les parties peuvent convenir que le fermier est tenu d’exécuter des travaux d’en-
 
 tretien plus importants, ainsi que les grosses réparations.
-Art. 22a14
+Art. 22a19
 
 Rénovation et modification par le fermier
 
 1 Le fermier ne peut entreprendre des travaux de rénovation ou de modification de la
 
-chose affermée allant au-delà de l’entretien ordinaire, ni apporter au mode
-d’exploitation de la chose un changement essentiel dont les effets s’étendraient
-au-delà de la durée du bail sans le consentement écrit du bailleur.
+chose affermée allant au-delà de l’entretien ordinaire, ni apporter au mode d’exploitation de la chose un changement essentiel dont les effets s’étendraient au-delà de la
+durée du bail sans le consentement écrit du bailleur.
 2 Lorsque le bailleur a donné son consentement, il ne peut exiger la remise en l’état
 
 de la chose que s’il en a été convenu ainsi par écrit.
-
-12
-13
-14
-
-Anciennement avant l’art. 22. Nouvelle teneur selon le ch. I de la LF du 20 juin 2003,
-en vigueur depuis le 1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
-Introduit par le ch. II art. 2 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
-ferme (RS 220 in fine, disp. fin. tit. VIII et VIIIbis). Nouvelle teneur selon le ch. I de la LF
-du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
-
-7
-
-221.213.2
-Art. 22b15
-
-Dispositions complémentaires et d'exécution du CO
+Art. 22b20
 
 Manquement du fermier à ses obligations
 
@@ -503,7 +526,24 @@ tat des soins qu’il devait à la chose.
 4 Il doit indemniser le bailleur des dégradations qu’il aurait pu prévenir par une
 
 administration diligente.
+
+19
+
+20
+
+8
+
+Introduit par le ch. II art. 2 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
+ferme (RS 220 in fine, disp. fin. tit. VIII et VIIIbis). Nouvelle teneur selon le ch. I de la LF
+du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+
+Bail à ferme agricole
+
 Art. 24
+
+221.213.2
 
 Fruits
 
@@ -524,18 +564,7 @@ contrat de bail ou l’usage local ne prévoie un régime différent.
 
 pour l’excédent; s’il en a reçu davantage, il doit remplacer ce qui manque ou compenser la moins-value.
 
-15
-
-8
-
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
-
-Bail à ferme agricole
-
-221.213.2
-
-Section 7bis 16 Droit de rétention du bailleur
+Section 7bis 21 Droit de rétention du bailleur
 Art. 25b
 Le bailleur a, pour la garantie du fermage de l’année écoulée et de l’année courante,
 le même droit de rétention qu’en matière de bail à loyer portant sur des locaux commerciaux.
@@ -567,6 +596,18 @@ juge prolonge le bail.
 bail ne peut raisonnablement lui être imposée, ou que, pour d’autres motifs, elle
 n’est pas justifiée. La prolongation du bail est notamment intolérable ou injustifiée,
 lorsque:
+
+21
+
+Introduit par le ch. II art. 2 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
+ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
+
+9
+
+221.213.2
+
+Dispositions complémentaires et d’exécution du CO
+
 a.
 
 le fermier a gravement négligé ses devoirs légaux ou conventionnels;
@@ -575,40 +616,22 @@ b.
 
 le fermier est insolvable;
 
-c. 17 le bailleur lui-même, son conjoint, son partenaire enregistré ou un proche
+c. 22 le bailleur lui-même, son conjoint, son partenaire enregistré ou un proche
 parent ou allié entend exploiter personnellement la chose affermée;
 d.
 
 le maintien de l’entreprise ne se justifie pas;
 
-e.
-
-l’entreprise ou l’immeuble est situé, en tout ou en partie, dans une zone à
-bâtir au sens de l’art. 15 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire18 et doit être affecté à la construction dans un proche avenir.
-
+e.23 l’objet affermé est situé en partie dans une zone à bâtir au sens de l’art. 15 de
+la loi fédérale du 22 juin 1979 sur l’aménagement du territoire24 pour les
+immeubles qui ne sont pas compris dans le champ d’application de la
+LDFR25.
 3 La décision de l’autorité fixant le fermage ne doit jamais faire obstacle à la conti-
 
 nuation du bail.
-
-16
-17
-18
-
-Introduit par le ch. II art. 2 de la LF du 15 déc. 1989 modifiant le CO (bail à loyer et bail à
-ferme), en vigueur depuis le 1er juillet 1990 (RS 220 in fine, disp. fin. tit. VIII et VIIIbis).
-Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-RS 700
-
-9
-
-221.213.2
-
-Dispositions complémentaires et d'exécution du CO
-
 4 Le juge prolonge le bail de trois à six ans. Il apprécie les situations personnelles et
-tient compte notamment de la nature de la chose affermée et d’une éventuelle réduction de la durée du bail.
 
+tient compte notamment de la nature de la chose affermée et d’une éventuelle réduction de la durée du bail.
 Art. 28
 
 Adaptation des clauses du contrat
@@ -625,10 +648,8 @@ droits conférés à lui ou à ses héritiers par les dispositions du présent c
 convention dérogatoire est nulle.
 
 Chapitre 3
-Section 1
 
-Affermage par parcelles et affermage complémentaire
-Affermage par parcelles
+Affermage par parcelles26
 
 Art. 30
 
@@ -637,6 +658,28 @@ Régime de l’autorisation
 1 Nul ne peut, sans autorisation, distraire d’une entreprise agricole des immeubles ou
 
 des parties d’immeubles en vue de leur affermage.
+
+22
+23
+24
+25
+26
+
+10
+
+Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+RS 700
+RS 211.412.11
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+
+Bail à ferme agricole
+
+221.213.2
+
 2 L’autorisation n’est pas nécessaire lorsque la surface totale affermée n’atteint pas
 
 10 pour cent de la surface initiale utile et que la chose affermée ne comprend aucun
@@ -650,36 +693,22 @@ Motifs d’autorisation
 demander l’autorisation à l’autorité cantonale.
 2 L’autorisation n’est accordée que si l’une des conditions suivantes est remplie:
 
-19
-20
-
-10
-
 a.
 
-...19
+…27
 
-b.20
+b.
 
-l’exploitation de l’entreprise agricole exigeait, avant l’affermage par parcelles déjà, moins d’une unité et demie de main-d’œuvre standard;
+…28
 
 c.
 
 le maintien de l’entreprise agricole ne se justifie plus;
 
-Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
-
-Bail à ferme agricole
-
-221.213.2
-
 d.
 
 l’entreprise agricole est située, en tout ou en majeure partie, dans une zone à
-bâtir au sens de l’art. 15 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire21;
+bâtir au sens de l’art. 15 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire29;
 
 e.
 
@@ -691,15 +720,22 @@ f.
 le bailleur n’est plus en mesure d’exploiter lui-même tout le domaine pour
 des raisons telles que maladie grave ou âge avancé;
 
-g.22 au lieu d’immeubles ou partie d’immeubles affermés par parcelles, d’autres
+g.30 au lieu d’immeubles ou partie d’immeubles affermés par parcelles, d’autres
 objets, mieux situés pour l’exploitation ou mieux adaptés à celle-ci, sont
 affermés à titre complémentaire.
 2bis L’autorité permet en outre l’affermage par parcelles d’une entreprise agricole si
 les conditions suivantes sont remplies:
 
+27
+28
+29
+30
+31
+32
+
 a.
 
-...23
+…31
 
 b.
 
@@ -710,11 +746,28 @@ c.
 
 aucun parent titulaire d’un droit de préemption ou d’un droit à l’attribution
 n’entend reprendre l’entreprise pour l’exploiter à titre personnel et aucune
-autre personne qui pourrait demander l’attribution dans le partage successoral (art. 11, al. 2, de la LF du 4 oct. 1991 sur le droit foncier rural24) ne veut
+autre personne qui pourrait demander l’attribution dans le partage successoral (art. 11, al. 2, de la LF du 4 oct. 1991 sur le droit foncier rural32) ne veut
 reprendre l’entreprise en entier pour l’affermer;
 
-d.25 le conjoint ou le partenaire enregistré qui a exploité l’entreprise avec le propriétaire approuve l’affermage par parcelles.26
-3 ...27
+Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+Abrogée par le ch. I de la LF du 5 oct. 2007, avec effet au 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+RS 700
+Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 3012 3013; FF 1996 IV 1).
+Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+RS 211.412.11
+
+11
+
+221.213.2
+
+Dispositions complémentaires et d’exécution du CO
+
+d.33 le conjoint ou le partenaire enregistré qui a exploité l’entreprise avec le propriétaire approuve l’affermage par parcelles.34
+3 …35
 
 Art. 32
 
@@ -727,75 +780,12 @@ chain terme raisonnable de printemps ou d’automne et ordonne l’évacuation d
 
 raient du fait de la résiliation du bail.
 
-21
-22
-23
-24
-25
-26
-27
+…
+Art. 33 à 3536
 
-RS 700
-Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 3012 3013; FF 1996 IV 1).
-Abrogée par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
-RS 211.412.11
-Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 3012 3013; FF 1996 IV 1).
-Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
-
-11
-
-221.213.2
-
-Dispositions complémentaires et d'exécution du CO
-
-Section 2
-
-Affermage complémentaire
-
-Art. 3328
-
-Opposition
-
-1 Opposition peut être formée contre l’affermage complémentaire d’un immeuble
-
-situé en dehors du rayon d’exploitation, usuel pour la localité, de l’entreprise du
-fermier.
-2 Ont qualité pour former opposition les personnes qui y ont un intérêt légitime ainsi
-que les autorités désignées par le canton.
-3 L’opposition doit être formée devant l’autorité compétente dans les trois mois à
-compter du jour où l’intéressé a eu connaissance de la conclusion du bail. Lorsque
-six mois se sont écoulés à compter de l’entrée en jouissance de la chose affermée,
-seules les autorités sont encore habilitées à faire opposition; leur droit d’opposition
-échoit deux ans après l’entrée en jouissance de la chose affermée.
-
-Art. 34
-
-Licéité de l’affermage complémentaire
-
-L’opposition est rejetée lorsque le fermier établit qu’il a des raisons particulières de
-conclure le contrat de bail à ferme ou que personne d’autre ne s’intéresse à la chose
-affermée.
-Art. 35
-
-Effets de l’admission de l’opposition
-
-1 Si elle admet l’opposition, l’autorité résilie le bail à ferme pour le prochain terme
-
-de printemps ou d’automne admis par l’usage local, moyennant un délai de six mois
-au moins.
-2 Les parties ne peuvent prétendre aucune réparation pour le dommage qu’elles subi-
-
-raient du fait de la résiliation du bail.
-
-Chapitre 429 Fermage
-Section 130 Principes
-Art. 35a31
+Chapitre 437 Fermage
+Section 138 Principes
+Art. 35a39
 
 Réglementations contractuelles
 
@@ -808,15 +798,25 @@ dans le métayage sont réglés par l’usage local, s’il n’en est pas conve
 2 Le fermier doit s’acquitter des frais accessoires, sauf s’il en a été convenu autre-
 
 ment.
-28
-29
-30
-31
+
+33
+34
+35
+36
+37
+38
+39
 
 12
 
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
+Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 3012 3013; FF 1996 IV 1).
+Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+Abrogés par le ch. I de la LF du 5 oct. 2007, avec effet au 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
 Anciennement avant l’art. 36
 Anciennement avant l’art. 36
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
@@ -828,7 +828,7 @@ Art. 36
 
 221.213.2
 
-Restrictions de droit public32
+Restrictions de droit public40
 
 1 Le fermage est soumis au contrôle de l’autorité; il ne peut dépasser la mesure licite.
 2 Le Conseil fédéral détermine le pourcentage de la valeur de rendement, l’indem-
@@ -851,30 +851,26 @@ Art. 37
 Fermage d’une entreprise agricole
 
 Le fermage d’une entreprise agricole comprend:
-a.
-
-un pourcentage approprié de la valeur de rendement au sens de l’art. 6 de la
-loi fédérale du 12 décembre 194033 sur le désendettement de domaines agricoles;
-
+a.41 un pourcentage approprié de la valeur de rendement au sens de l’art. 10 de la
+LDFR42;
 b.
-
-l’indemnisation de la moyenne des dépenses du bailleur pour les aménagements et les installations (charges du bailleur).
 
 Art. 38
 
+l’indemnisation de la moyenne des dépenses du bailleur pour les aménagements et les installations (charges du bailleur).
 Fermage d’un immeuble agricole
 
 1 Le fermage d’un immeuble agricole comprend:
 
-32
-33
-
-34
+40
+41
+42
+43
 
 a.
 
 un pourcentage approprié de la valeur de rendement au sens de l’art. 6 de la
-loi fédérale du 12 décembre 1940 sur le désendettement de domaines agricoles34;
+loi fédérale du 12 décembre 1940 sur le désendettement de domaines agricoles43;
 
 b.
 
@@ -886,9 +882,9 @@ un supplément pour les avantages généraux que procure au fermier l’affermag
 
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4127 4130; FF 2002 4395).
-[RS 9 79; RO 1955 703, 1962 1315 art. 54 al. 1 ch. 4 et al. 2, 1979 802. RO 1993 1410
-art. 93 let. b]. Actuellement «de l’art. 10 de la LF du 4 oct. 1991 sur le droit foncier rural»
-(RS 211.412.11).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+RS 211.412.11
 [RS 9 79; RO 1955 703, 1962 1315 art. 54 al. 1 ch. 4 et al. 2, 1979 802. RO 1993 1410
 art. 93 let. b]. Actuellement «de l’art. 10 de la LF du 4 oct. 1991 sur le droit foncier rural»
 (RS 211.412.11).
@@ -897,7 +893,7 @@ art. 93 let. b]. Actuellement «de l’art. 10 de la LF du 4 oct. 1991 sur le dr
 
 221.213.2
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 2 L’autorité cantonale peut, dans le cas d’espèce, accorder des suppléments de 15 %
 
@@ -928,7 +924,7 @@ Pourcentage. Charges du bailleur
 
 taux moyen des hypothèques de premier rang établi sur une moyenne de plusieurs
 années et l’adapte aux variations durables de ce taux.
-2 Ce pourcentage est diminué d’un quart pour les entreprises agricoles.
+2 ...44
 3 Le Conseil fédéral fixe le montant des charges du bailleur pris en considération
 
 d’après les charges moyennes de la période de référence retenue pour l’estimation de
@@ -957,16 +953,22 @@ fermage conclu avec le fermier. L’adaptation du fermage dans les limites de la
 modification des éléments de calcul fixés par le Conseil fédéral n’est pas soumise à
 approbation. A la requête d’une partie, l’autorité cantonale constate dans quelle
 mesure le fermage peut être adapté.
-3 Si l’autorité cantonale apprend qu’un fermage n’a pas été approuvé, elle ouvre la
-procédure d’approbation.
+
+44
 
 14
 
+Abrogé par le ch. I de la LF du 5 oct. 2007, avec effet au 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+
 Bail à ferme agricole
 
-Art. 43
-
 221.213.2
+
+3 Si l’autorité cantonale apprend qu’un fermage n’a pas été approuvé, elle ouvre la
+procédure d’approbation.
+
+Art. 43
 
 Opposition contre le fermage d’un immeuble
 
@@ -977,7 +979,7 @@ immeuble.
 
 eu connaissance de la conclusion du bail ou de l’adaptation du fermage, mais au plus
 tard deux ans après l’entrée en jouissance de la chose affermée ou après l’adaptation
-du fermage.35
+du fermage.45
 Art. 44
 
 Décision de l’autorité cantonale
@@ -1020,10 +1022,7 @@ Principes
 
 1 Les cantons prévoient une procédure simple et rapide.
 2 Le juge et les autorités administratives établissent les faits d’office. Les parties doivent être entendues.
-3 Les cantons règlent la procédure dans la mesure où la présente loi n’en dispose pas
-
-autrement.
-35
+45
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
@@ -1031,14 +1030,18 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 15
 
 221.213.2
+
+Dispositions complémentaires et d’exécution du CO
+
+3 Les cantons règlent la procédure dans la mesure où la présente loi n’en dispose pas
+
+autrement.
 Art. 48
 
-Dispositions complémentaires et d'exécution du CO
-
-Actions civiles36
+Actions civiles46
 
 1 Les litiges relevant du bail à ferme sont tranchés par le juge.
-2 ...37
+2 …47
 
 Art. 49
 
@@ -1061,7 +1064,7 @@ rées dans les 30 jours à l’autorité cantonale de recours.
 2 L’autorité de recours notifie sa décision aux parties au contrat et à l’opposant; elle
 
 la communique en outre à l’autorité inférieure.
-Art. 5138
+Art. 5148
 Art. 52
 
 Obligation de fournir des renseignements
@@ -1071,19 +1074,28 @@ renseignements requis et lui permettre de prendre connaissance des documents et 
 procéder à des visions locales pour autant que cela soit nécessaire pour accorder une
 autorisation ou rendre une décision sur opposition, sur recours ou en constatation.
 
+46
+47
+48
+
+16
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
+depuis le 1er janv. 2001 (RS 272).
+Abrogé par le ch. 7 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Abrogé par le ch. 18 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+Bail à ferme agricole
+
 Section 2
+
+221.213.2
 
 Autorités cantonales
 
 Art. 53
 Les cantons désignent:
-
-36
-37
-38
-
-16
-
 a.
 
 les autorités compétentes pour accorder les approbations et les autorisations;
@@ -1096,75 +1108,11 @@ c.
 
 l’autorité de recours.
 
-Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RS 272).
-Abrogé par le ch. 7 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-Abrogé par le ch. 18 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-Bail à ferme agricole
-
-Chapitre 6
-
-Dispositions pénales39
-
-Art. 54
-
-Infractions
-
-221.213.2
-
-1 Le bailleur qui omet de demander l’autorisation pour un affermage par parcelles ou
-
-qui continue un tel bail après refus de l’autorisation,
-le fermier qui, en cas d’affermage par parcelles, entre en jouissance de la chose
-affermée sans que l’autorisation ait été demandée ou qui continue un tel bail après
-refus de l’autorisation,
-celui qui continue un affermage complémentaire résilié par suite d’opposition,
-celui qui exige ou paie un fermage soumis à approbation mais non approuvé,
-celui qui exige ou paie plus que le fermage licite,
-sera puni de l’amende jusqu’à 10 000 francs.
-2 Celui qui ne s’acquitte pas de l’obligation qui lui incombe de fournir des renseig-
-
-nements ou de produire des documents en ne se conformant pas à la décision à lui
-notifiée par l’autorité compétente, sous la menace de la sanction prévue au présent
-article, sera puni de l’amende.
-Art. 55
-
-Prescription
-
-L’action pénale se prescrit par deux ans, la peine par cinq ans.
-Art. 56
-
-Application aux personnes morales, aux sociétés commerciales
-et aux collectivités
-
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif40 est
-applicable. Il vaut également pour les infractions commises dans l’administration
-d’une collectivité de droit public.
-Art. 57
-
-Poursuite pénale
-
-La poursuite pénale et le jugement incombent aux cantons.
-
-39
-
-40
-
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-RS 313.0
-
-17
-
-221.213.2
+Chapitre 649 …
+Art. 54 à 57
 
 Chapitre 7
 Section 1
-
-Dispositions complémentaires et d'exécution du CO
 
 Dispositions finales
 Dispositions cantonales d’exécution
@@ -1172,7 +1120,7 @@ Dispositions cantonales d’exécution
 Art. 58
 1 Les actes cantonaux qui se fondent sur la présente loi doivent être portés à la
 
-connaissance du Département fédéral de justice et police.41
+connaissance du Département fédéral de justice et police.50
 2 Les cantons adapteront leurs dispositions d’exécution et l’organisation de leurs
 
 autorités avant l’entrée en vigueur de la présente loi.
@@ -1180,31 +1128,54 @@ autorités avant l’entrée en vigueur de la présente loi.
 
 date de son entrée en vigueur.
 
+49
+50
+
+Abrogé par le ch. I de la LF du 5 oct. 2007, avec effet au 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
+
+17
+
+221.213.2
+
 Section 2
+
+Dispositions complémentaires et d’exécution du CO
 
 Modification et abrogation de dispositions légales
 
 Art. 59
-1. La loi fédérale d’organisation judiciaire du 16 décembre 194342 est modifiée
+1. La loi fédérale d’organisation judiciaire du 16 décembre 194351 est modifiée
 comme il suit:
 Art. 100, let. m
-...
-2. La loi fédérale du 12 juin 1951 sur le maintien de la propriété foncière rurale43
+…
+2. La loi fédérale du 12 juin 1951 sur le maintien de la propriété foncière rurale52
 est modifiée comme il suit:
 Chapitre V: Affermage
 (Art. 23 à 27)
 Abrogé
 Art. 44, al. 1
-...
-41
-42
+…
+3. Le code des obligations53 est modifié comme il suit:
+Art. 275a54
+…
+Art. 281, titre marginal55
+…
+Art. 281bis et 281ter 56
+Abrogés
 
-43
+51
+
+52
+53
+54
+55
+56
 
 18
 
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4127 4130; FF 2002 4395).
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13,
@@ -1219,62 +1190,29 @@ annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch.
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
 ch. III. RO 2006 1205 art. 131 al. 1].
 [RO 1952 415, 1973 93 ch. I 3. RO 1993 1410 art. 93 let. a]
+RS 220
+Cet article est abrogé.
+Cet article a actuellement une nouvelle teneur.
+Ces articles ont actuellement une nouvelle teneur.
 
 Bail à ferme agricole
 
 221.213.2
 
-3. Le code des obligations44 est modifié comme il suit:
-Art. 275a45
-...
-Art. 281, titre marginal46
-...
-Art. 281bis et 281ter 47
-Abrogés
-Art. 284, al 2.48
-...
-Art. 286, titre marginal49
-...
-Art. 28750
+Art. 284, al 2.57
+…
+Art. 286, titre marginal58
+…
+Art. 28759
 Abrogé
-Art. 29051
-...
-Art. 29252
-...
-Art. 296, 300 et 30153
+Art. 29060
+…
+Art. 29261
+…
+Art. 296, 300 et 30162
 Abrogés
-4. La loi fédérale du 21 décembre 196054 sur le contrôle des fermages agricoles
+4. La loi fédérale du 21 décembre 196063 sur le contrôle des fermages agricoles
 est abrogée.
-
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-
-RS 220
-Cet article est abrogé.
-Cet article a actuellement une nouvelle teneur.
-Ces articles ont actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-Ces articles ont actuellement une nouvelle teneur.
-[RO 1961 282, 1973 93 ch. I 4. RO 1987 405]
-
-19
-
-221.213.2
-
-Dispositions complémentaires et d'exécution du CO
 
 Section 3
 
@@ -1283,7 +1221,7 @@ Dispositions transitoires
 Art. 60
 
 Dispositions transitoires relatives à l’entrée en vigueur
-le 20 octobre 198655
+le 20 octobre 198664
 
 1 A l’exception des dispositions sur la durée du bail, l’affermage par parcelles et l’af-
 
@@ -1299,10 +1237,35 @@ prévu par l’usage local.
 congé coïncide avec cette entrée en vigueur ou tombe plus tard, la partie touchée
 peut encore intenter action en prolongation du bail dans les 30 jours à compter de
 l’entrée en vigueur de la présente loi.
+57
+58
+59
+60
+61
+62
+63
+64
+
+Cet article a actuellement une nouvelle teneur.
+Cet article a actuellement une nouvelle teneur.
+Cet article a actuellement une nouvelle teneur.
+Cet article a actuellement une nouvelle teneur.
+Cet article a actuellement une nouvelle teneur.
+Ces articles ont actuellement une nouvelle teneur.
+[RO 1961 282, 1973 93 ch. I 4. RO 1987 405]
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+
+19
+
+221.213.2
+
+Dispositions complémentaires et d’exécution du CO
+
 4 Les actions et les demandes pendantes seront jugées selon le droit en vigueur au
 
 moment du jugement ou de la décision.
-Art. 60a56
+Art. 60a65
 
 Dispositions transitoires relatives à la modification du 20 juin 2003
 
@@ -1315,22 +1278,23 @@ contractuelle plus longue ou encore pendant la durée d’un bail prolongé judi
 
 demande la prolongation, l’intention du bailleur d’affermer l’exploitation par parcelles n’empêche pas que l’on puisse raisonnablement exiger de lui qu’il prolonge
 l’affermage.
+Art. 60b66
 
-55
-56
+Disposition transitoire relative à la modification du 5 octobre 2007
 
-20
+1 Les contrats portant sur le bail à ferme d’immeubles affectés à l’agriculture dont la
 
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4127 4130; FF 2002 4395).
+chose affermée est entièrement située dans une zone à bâtir au sens de l’art. 15 de la
+loi du 22 juin 1979 sur l’aménagement du territoire67 restent soumis à la présente loi
+pendant la durée de bail légale ou, si elle est plus longue, la durée contractuelle ou
+prolongée judiciairement.
+2 Les contrats portant sur le bail à ferme d’entreprises agricoles ne satisfaisant plus
 
-Bail à ferme agricole
+aux exigences relatives à la taille minimale d’une entreprise agricole (art. 1, al. 1,
+let. b) conservent leur validité en tant que tels pendant la durée de bail légale ou, si
+elle est plus longue, la durée contractuelle ou prolongée judiciairement.
 
 Section 4
-
-221.213.2
 
 Référendum et entrée en vigueur
 
@@ -1338,19 +1302,21 @@ Art. 61
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 20 octobre 198657
-Art. 36 à 46, 54, al. 1, par. 4 et 5, 59, ch. 4: 25 février 198758
+Date de l’entrée en vigueur: 20 octobre 198668
+Art. 36 à 46, 54, al. 1, par. 4 et 5, 59, ch. 4: 25 février 198769
 
-57
-58
+65
+66
+67
+68
+69
 
+20
+
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4127 4130; FF 2002 4395).
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er sept. 2008
+(RO 2008 3589 3591; FF 2006 6027).
+RS 700
 ACF du 2 juin 1986 (RO 1986 943).
-O du 11 fév. 1987 (RS 221.213.21)
-
-21
-
-221.213.2
-
-22
-
-Dispositions complémentaires et d'exécution du CO
+O du 11 fév. 1987 (RO 1987 405)
