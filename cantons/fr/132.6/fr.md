@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.6"
 title: "Gesetz über die Jugendstrafrechtspflege"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23392/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/23394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5322"
 format: "pdf"
 ---
@@ -403,7 +403,7 @@ b) Garde à vue
 
 1 La garde à vue d’un mineur de moins de 15 ans révolus ne peut excéder
 
-six heures, celle d’un mineur de plus de 15 ans, douze heures.
+douze heures, celle d’un mineur de plus de 15 ans, vingt-quatre heures.
 2 La police avise immédiatement le juge de toute garde à vue. Elle informe
 également les parents, le tuteur ou la personne exerçant l’autorité
 domestique du fait que le mineur est momentanément retenu au poste.
