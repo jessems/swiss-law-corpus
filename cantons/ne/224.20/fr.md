@@ -3,56 +3,88 @@ jurisdiction: "NE"
 number: "224.20"
 title: "Arrêté désignant l'autorité compétente pour agréer les formules officielles de congé et de majoration du loyer"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/62261/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/62262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11765"
 format: "pdf"
 ---
 
 224.20
-6
-décembre
-1993
+13
+août
+2008
 
 Arrêté
 désignant l'autorité compétente pour agréer
-les formules officielles de congé
-et de majoration du loyer
-
-Etat au
-er
-1 janvier 2008
+les formules officielles de congé et de majoration du loyer
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 266 l et 269d du Code des obligations, du 30 mars 19111);
-vu l'article 2, alinéa 2, de la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale, du 22 mars 19832);
-sur la proposition du conseiller d'Etat, chef du Département de la santé et de la
-sécurité,
+vu les articles 266l et 269d de la loi fédérale complétant le code civil suisse
+(Livre cinquième: Droit des obligations), du 30 mars 19111);
+sur la proposition des conseillers d'Etat, chef du Département de la justice, de
+la sécurité et des finances et chef du Département de la gestion du territoire,
 arrête:
 
-Article premier3) Le Département de la gestion du territoire est l'autorité
-compétente pour agréer les formules prescrites par le code des obligations
-pour donner congé au locataire (art. 266oI CO) et pour lui signifier une
-majoration de loyer (art. 169d CO).
+Article premier Le Département de la gestion du territoire est l'autorité
+compétente pour agréer les formules prescrites par la loi fédérale complétant
+le code civil suisse (Livre cinquième: Droit des obligations), du 30 mars 1911,
+pour donner congé au locataire (art. 266l CO) et pour lui signifier une
+majoration de loyer (art. 269d CO).
 Art. 2
 
 1
 
-Le présent arrêté entre immédiatement en vigueur.
+Les arrêtés suivants sont abrogés:
+
+a) arrêté désignant l'autorité compétente pour agréer les formules officielles de
+congé et de majoration du loyer, du 6 décembre 19932);
+b) arrêté modifiant l'autorité compétente pour agréer des formules officielles de
+congé et majoration du loyer, du 13 février 20083).
+2
+
+La modification du droit en vigueur est réglée dans l'annexe.
+
+Art. 4
+
+1
+
+Le présent arrêté entre en vigueur le 1er septembre 2008.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
+législation neuchâteloise.
 
-FO 1993 No 96
+FO 2008 No 39
 1)
 RS 220
 2)
-RSN 152.100
+FO 1993 N° 96
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 13 février 2008 (FO 2008 N° 13)
-avec effet rétroactif au 1er janvier 2008
+FO 2008 N° 13
 
 1
+
+224.20
+ANNEXE
+(Art. 2)
+Les règlements ci-après sont modifiés comme suit:
+1. Règlement d'organisation du Département de la justice, de la sécurité
+et des finances, du 20 février 20064)
+Art. 7, al. 3, lettre c
+c) Abrogée
+2. Règlement d'organisation du Département de la gestion du territoire,
+du 8 mars 20065)
+Art. 7, al. 3 (nouveau)
+3
+
+Il exécute par délégation les tâches confiées au département en matière
+de protection des locataires.
+
+4)
+5)
+
+2
+
+RSN 152.100.01
+RSN 152.100.03
