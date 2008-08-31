@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/106629/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/106640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -243,7 +243,10 @@ Art. 12g [Eingefügt am 17. 5. 2006]
 7. Ausstand
 1 Die Beurteilung eigener Patientinnen und Patienten, von Verwandten oder nahen Bekannten ist den
 
-Vertrauensärztinnen und Vertrauensärzten untersagt.
+Vertrauensärztinnen und Vertrauensärzten untersagt. Erlaubt bleiben Kontrolluntersuchungen als
+behandelnde Ärztin oder behandelnder Arzt gemäss Artikel 27 Absatz 1 Buchstaben b und c der
+Verordnung des Bundesrates vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen
+zum Strassenverkehr (Verkehrszulassungsverordnung, VZV [SR 741.51]). [Fassung vom 18. 6. 2008]
 2 Kennt eine Vertrauensärztin oder ein Vertrauensarzt eine zu untersuchende Person aus einer anderen
 
 Tätigkeit, so darf sie oder er die Untersuchung nur durchführen, wenn keine Befangenheit vorliegt.
@@ -271,49 +274,63 @@ auf Ende des Jahres, in dem das 70. Altersjahr vollendet ist.
 2 Der Rücktritt kann jederzeit schriftlich, unter Wahrung einer Rücktrittsfrist von sechs Monaten,
 
 eingereicht werden.
+
 5. Fahrlehrerinnen und Fahrlehrer, Fahrschulen
-Art. 13
-
+Art. 13 [Fassung vom 18. 6. 2008]
 Zulassung
-1 Das Gesuch um Erteilung des Fahrlehrerausweises ist bei der Strassenverkehrsbehörde einzureichen.
-2 Erfüllt die Gesuchstellerin oder der Gesuchsteller die in der Verkehrszulassungsverordnung vom 27.
+1 Das Gesuch um Erteilung der Fahrlehrerbewilligung ist bei der Strassenverkehrsbehörde einzureichen.
+2 Die Strassenverkehrsbehörde überprüft, ob die Gesuchstellerin oder der Gesuchsteller die in der
 
-Oktober 1976 (VZV [SR 741.51]) geregelten Voraussetzungen, so überweist die Strassenverkehrsbehörde
-das Gesuch mit den Akten der interkantonalen Fahrlehrerprüfungskommission zur Durchführung der
-Prüfung. Werden die Voraussetzungen nicht erfüllt, erlässt die Strassenverkehrsbehörde eine Verfügung.
-3 Die Strassenverkehrsbehörde entscheidet über die Zulassung einer Kandidatin oder eines Kandidaten
+Verordnung des Bundesrates vom 28. September 2007 über die Zulassung von Fahrlehrern und
+Fahrlehrerinnen und ihre Berufsausübung (Fahrlehrerverordnung, FV [SR 741.522]) genannten
+Voraussetzungen erfüllt. Werden die Voraussetzungen nicht erfüllt, erlässt sie eine Verfügung.
+3 Die Strassenverkehrsbehörde erteilt die Fahrlehrerbewilligung.
 
-zum Fahrlehrerberuf und erteilt oder entzieht den Fahrlehrerausweis sowie die Bewilligung zur Eröffnung
-einer Fahrschule.
 Art. 14
 Aufsicht
-1 Die Tätigkeit der Fahlehrerinnen und Fahrlehrer sowie der Fahrschulen steht unter der Aufsicht der
+1 Die Überwachung der Tätigkeit der gemeldeten Fahrlehrerinnen und Fahrlehrer im praktischen und
 
-Strassenverkehrsbehörde.
-2 Die Strassenverkehrsbehörde überprüft die ordnungsgemässe Führung der Fahrschulbetriebe,
+theoretischen Unterricht sowie der Einrichtungen erfolgt durch die Strassenverkehrsbehörde oder die von
+ihr beauftragten Dritten unter anderem mittels Inspektionen, namentlich wenn über die
+Ordnungsmässigkeit Zweifel bestehen. [Fassung vom 18. 6. 2008]
+2 ... [Aufgehoben am 18. 6. 2008]
+3 Fahrlehrerinnen und Fahrlehrer, die vorwiegend im Kanton Bern tätig sind, haben sich, bevor sie ihre
 
-namentlich wenn über die Ordnungsmässigkeit Zweifel bestehen.
-3 Wer einen Fahrschulbetrieb eröffnet, den Standort einer bestehenden Fahrschullokalität verlegt oder
-
-eine Fahrlehrerin oder einen Fahrlehrer anstellt, hat dies der Strassenverkehrsbehörde umgehend zu
-melden.
-Art. 15
+berufliche Tätigkeit aufnehmen oder beenden, bei der Strassenverkehrsbehörde zu melden.
+Standortverlegungen von bestehenden Fahrschullokalitäten oder die Anstellung von Fahrlehrerinnen und
+Fahrlehrern sind umgehend zu melden. [Fassung vom 18. 6. 2008]
+Art. 15 [Fassung vom 18. 6. 2008]
 Verzeichnis der Fahrlehrerinnen und Fahrlehrer
-Die Strassenverkehrsbehörde führt eine Liste der zugelassenen Fahrlehrerinnen und Fahrlehrer. Die
-Adressen der Fahrlehrerinnen und Fahrlehrer dürfen zum Zweck des Angebots periodischer
-Weiterbildungskurse an Veranstalterinnen und Veranstalter von Weiterbildungskursen weitergegeben
-werden.
+Die Strassenverkehrsbehörde führt eine Liste der Inhaberinnen und Inhaber einer Fahrlehrerbewilligung.
+Die Adressen der Fahrlehrerinnen und Fahrlehrer dürfen zum Zwecke des Angebots von
+Weiterbildungskursen an Kursveranstalterinnen und Kursveranstalter weitergegeben werden.
 6. Massnahmen zur Verbesserung der Verkehrssicherheit
-Art. 16
+Art. 16 [Fassung vom 18. 6. 2008]
 Administrativmassnahmen
 Die Strassenverkehrsbehörde ordnet die in der eidgenössischen Gesetzgebung vorgesehenen
-Massnahmen gegenüber Fahrzeughalterinnen und Fahrzeughaltern sowie gegenüber
-Fahrzeugführerinnen und Fahrzeugführern an.
+Massnahmen gegenüber Fahrzeughalterinnen und Fahrzeughaltern, Fahrzeugführerinnen und
+Fahrzeugführern sowie gegenüber Fahrlehrerinnen und Fahrlehrern an.
 Art. 17
 Verkehrsunterricht
 Die Strassenverkehrsbehörde sorgt für die Durchführung des Verkehrsunterrichts für fehlbare
 Fahrzeugführerinnen und Fahrzeugführer.
+Art. 17a [Eingefügt am 18. 6. 2008]
+Vollzugsaufgaben bei besonderen strassenverkehrsrechtlicher Bewilligungen und Fähigkeitsausweise
+1 Die Strassenverkehrsbehörde führt die in der eidgenössischen Gesetzgebung vorgesehene Aufsicht
+
+über die Inhaberinnen und Inhaber von besonderen strassenverkehrsrechtlichen Bewilligungen und
+Fähigkeitsausweisen, die Veranstalter von diesbezüglichen Aus- und Weiterbildungskursen sowie die
+Durchführung der Kurse.
+2 Sie vollzieht die Aufgaben nach Artikel 26 der Verordnung des Bundesrates vom 15. Juni 2007 über die
+
+Zulassung von Fahrzeugführern und Fahrzeugführerinnen zum Personen- und Gütertransport auf der
+Strasse (Chauffeurzulassungsverordnung, CZV [SR 741.521]).
+3 Im Rahmen der eidgenössischen Vorschriften kann die Strassenverkehrsbehörde Dritte mit der
+
+Durchführung dieser Aufgaben beauftragen. Die Übertragung der Aufgaben erfolgt durch Ermächtigung
+der Strassenverkehrsbehörde oder aufgrund vertraglicher Vereinbarung.
 Art. 18
+
 Unfallverhütungsmassnahmen
 Die Strassenverkehrsbehörde unterstützt im Rahmen der finanziellen und personellen Möglichkeiten mit
 geeigneten Mitteln alle Massnahmen zur Verbesserung der Verkehrssicherheit und Unfallverhütung im
@@ -329,7 +346,6 @@ Strassenverkehrsbehörde zu immatrikulieren.
 Fahrzeuge aufgrund ihres interkantonalen oder internationalen Einsatzes nur mit sehr grossem
 Verwaltungsaufwand erheben lässt, pauschale Abkommen über die Immatrikulation dieser Fahrzeuge
 treffen.
-
 Art. 20
 Fahrzeugprüfung
 Die Strassenverkehrsbehörde ist für die ordnungsgemässe Durchführung der Fahrzeugprüfungen
@@ -369,6 +385,7 @@ Sie sind in sauberem Zustand und ohne Rahmen zurückzugeben.
 2 Es besteht kein Anspruch auf Zuteilung einer bestimmten Kontrollschildnummer. Die
 
 Kontrollschildnummer ist im Rahmen der Artikel 27 bis 29 übertragbar. Im Rahmen von Artikel 26 kann
+
 eine spezielle Kontrollschildnummer zugeteilt werden. In beiden Fällen bleibt Absatz 3 vorbehalten.
 3 Ist eine Nummernserie für bestimmte Fahrzeuge reserviert, so werden die entsprechenden
 
@@ -386,7 +403,6 @@ Art. 26
 
 Kontrollschildnummer beantragen. Das Gesuch ist schriftlich auf amtlichem Formular bei der
 Strassenverkehrsbehörde einzureichen. Unvollständig ausgefüllte Formulare oder solche mit fehlenden
-
 Unterlagen werden zurückgewiesen.
 2 Bei der Zuteilung einer bestimmten Kontrollschildnummer wird neben den ordentlichen Gebühren für die
 
@@ -503,7 +519,6 @@ Art. 26b [Eingefügt am 4. 4. 2007]
 4. Rücknahme einer Kontrollschildnummer zur unbeschränkten Neuzuteilung
 Die Strassenverkehrsbehörde kann eine Kontrollschildnummer zur unbeschränkten Neuzuteilung
 zurücknehmen und die Kontrollschilder kostenlos gegen solche mit anderer Nummer austauschen. Für die
-
 Rücknahme zur unbeschränkten Neuzuteilung kann sie zudem eine Entschädigung bis maximal 2000
 Franken ausrichten. Voraussetzung ist die gegenseitige Einigung über die Bedingungen der Rücknahme
 sowie eine schriftliche Verzichtserklärung der Fahrzeughalterin oder des Fahrzeughalters.
@@ -551,6 +566,7 @@ ausgeschlossen.
 
 Kontrollschilder sowie die administrative Übertragung der Kontrollschildnummer wird bei besonderen
 Kontrollschildnummern zusätzlich eine Sonderabgabe nach Artikel 29a für die Übertragung einer
+
 bestimmten Kontrollschildnummer geschuldet. Die Gesuchstellerin oder der Gesuchsteller anerkennt mit
 ihrer oder seiner Unterschrift auf dem Formular ausdrücklich diese ordentlichen Gebühren und die
 Sonderabgabe. [Fassung vom 17. 5. 2006]
@@ -573,8 +589,6 @@ Kontrollschild mit einstelliger Zahl 500.– bis 10 000. –
 Kontrollschild mit zwei- oder
 dreistelliger Zahlenkombination
 
-200.– bis 5 000. –
-
 b
 
 für Motorräder
@@ -587,6 +601,8 @@ Kontrollschild mit einstelliger Zahl 200.– bis 2 000. –
 
 Kontrollschild mit zweistelliger
 Zahlenkombination
+
+200.– bis 5 000. –
 
 100.– bis 1 000. –
 
@@ -627,6 +643,7 @@ von ihr oder ihm verursachten Gebühren und übrigen Kosten.
 und übrige Kosten voll zu bezahlen.
 Art. 33
 Ausgabe von Fahrradvignetten und Motorfahrradkontrollmarken
+
 1 Die Strassenverkehrsbehörde kann mit Dritten Verträge zum Vollzug der eidgenössischen Vorschriften,
 
 namentlich über die Organisation eines flächendeckenden Verteilnetzes für die Fahrradvignetten,
@@ -643,7 +660,6 @@ Abrechnungswesen abhängig machen.
 5 Auf die Bezeichnung als Ausgabestelle oder die Beibehaltung einer Ausgabestelle besteht kein
 
 Anspruch.
-
 Art. 34
 Entschädigung
 1 Den mit der Verteilung der Fahrradvignetten oder Motorfahrradkontrollmarken sowie mit der Abrechnung
@@ -674,11 +690,16 @@ Strafbehörden, Polizeistellen und mit Polizeiaufgaben betraute Bewilligungsbeh�
 Fahrzeuglenker, der Verkehrsberechtigung von Fahrzeugen sowie für die Identifikation der
 Fahrzeughalterinnen und Fahrzeughalter im elektronischen Abrufverfahren Lesezugriff auf die Daten der
 Strassenverkehrsbehörde.
+Art. 38a [Eingefügt am 18. 6. 2008]
+Bekanntgabe von Daten an Sozialdienste
+Die Sozialdienste erhalten für die Kontrolle der Berechtigung von Sozialhilfeleistungen im elektronischen
+Abrufverfahren Lesezugriff auf die Fahrzeugdaten der Strassenverkehrsbehörde.
 Art. 39
 Bekanntgabe von Daten zu Prüfungszwecken
 Die Strassenverkehrsbehörde kann privaten oder ausserkantonalen Prüfstellen, die amtliche Prüfungen
 an Fahrzeugen durchführen, zum Zweck der Fahrzeugprüfung die dafür notwendigen Daten im
 elektronischen Abrufverfahren zugänglich machen.
+
 Art. 40
 Bekanntgabe von Daten zu versicherungsrelevanten Zwecken
 1. Ermächtigung
@@ -698,7 +719,6 @@ Strassenverkehrsbehörde an die betroffenen Motorfahrzeughaftpflicht-Versicherun
 Verträge Dritter mit einzelnen Versicherungsgesellschaften entfalten oder verlieren ihre Gültigkeit mit dem
 Vorliegen oder der Aufhebung der entsprechenden Verfügung.
 Art. 41
-
 2. Datenlieferung
 1 Die Strassenverkehrsbehörde legt Inhalt und Umfang der Datenlieferung, Verwendungszweck sowie
 
@@ -834,6 +854,7 @@ Betriebsgewicht muss in einem angemessenen Verhältnis zur Leistungsfähigkeit d
 
 längere Ruhepause ausgespannt werden. Die Warteplätze müssen beschattet und eine Tränkemöglichkeit
 muss am Warteplatz oder in dessen Nähe vorhanden sein.
+
 12. Sportliche Veranstaltungen
 Art. 45
 Bewilligungspflicht
@@ -854,7 +875,6 @@ Rechtsgrundlage bleibt vorbehalten.
 
 öffentlichen oder ausserhalb öffentlicher Strassen.
 Art. 45a [Eingefügt am 17. 5. 2006]
-
 Verkehrskonzept
 Ist durch die Veranstaltung mit einem erheblichen Verkehrsaufkommen zu rechnen, hat die Veranstalterin
 oder der Veranstalter mit dem Gesuch um Bewilligungserteilung ein Verkehrskonzept einzureichen, in
@@ -907,6 +927,7 @@ oder die Verkehrssicherheit oder die Verkehrserziehung zum Inhalt hat.
 2 Als traditionell gilt eine Veranstaltung, wenn sie während mehrerer Jahre periodisch durchgeführt
 
 worden ist.
+
 3 Wird in einem Jahr eine traditionelle Veranstaltung nicht durchgeführt, kann an deren Stelle eine andere
 
 Veranstaltung bewilligt werden, wenn diese in der Dauer mit der traditionellen Veranstaltung vergleichbar
@@ -925,7 +946,6 @@ durch die Sportverbände nachweisbar geprüft worden sind.
 Lizenzen je zu berechtigende Kategorie und des für die Teilnahme festgelegten Mindestalters.
 Art. 50
 Kartveranstaltungen
-
 1 Die Verwendung von Kartfahrzeugen mit Verbrennungsmotor wird nur abseits von bewohnten Gebieten
 
 und auf speziell für diesen Zweck gebauten oder hergerichteten Pisten bewilligt.
@@ -969,6 +989,7 @@ durch die Gemeinden, deren Gebiet betroffen ist. Diese legen in Zusammenarbeit m
 die erforderlichen Bedingungen und Auflagen fest.
 Art. 54
 Sportliche Veranstaltungen mit fahrzeugähnlichen Geräten
+
 Für sportliche Veranstaltungen mit fahrzeugähnlichen Geräten gelten sinngemäss die Zuständigkeiten
 von Artikel 53.
 13. Sonderbewilligungen für Fahrzeuge an Umzügen
@@ -1040,6 +1061,7 @@ Das Befahren von Grünstreifen oder anderen Flächen, welche nicht für den Verk
 vorgesehen sind (z.B. Verkehrsteiler, Wies- und Ackerland), sowie das Parkieren auf diesen Flächen ist
 verboten. Vorbehalten bleibt die Genehmigung durch die Landeigentümerin oder den Landeigentümer.
 Art. 59
+
 Pistenbearbeitung
 1 Motorfahrzeuge für die Pisten- und Loipenbearbeitung dürfen nur unter den in Artikel 57 Absatz 2
 
@@ -1056,7 +1078,6 @@ Fahrräder und fahrzeugähnliche Geräte
 Für die Verwendung von Fahrrädern und fahrzeugähnlichen Geräten können die Gemeinden in
 Zusammenarbeit mit den örtlichen Tourismusorganisationen Verhaltensrichtlinien erlassen, empfohlene
 Routen bekannt geben sowie spezielle Routen festlegen und signalisieren. Die betroffenen kantonalen
-
 Amtsstellen sind anzuhören.
 15. Lautsprecher
 Art. 62
@@ -1113,7 +1134,6 @@ deren Haushalt sicherstellen, Parkierungserleichterungen gewähren.
 2 Die Bewilligungsbehörden orientieren sich hinsichtlich der Voraussetzungen und des Umfangs der
 
 Parkierungserleichterungen sowie des Ausstellens und des Entzugs der Parkkarten an den Richtlinien der
-
 Interkantonalen Kommission für den Strassenverkehr.
 3 Der Geltungsbereich der gewährten Erleichterungen beschränkt sich in der Regel auf das
 
@@ -1155,6 +1175,7 @@ Art. 68
 Bauliche Inanspruchnahme
 Für die besondere Inanspruchnahme der Strasse durch Anlagen, Gegenstände und andere Einrichtungen
 sowie für das Ablagern und Aufbrechen der Strasse gilt die Baugesetzgebung.
+
 17. Rechtspflege
 Art. 69
 Rechtsmittel
@@ -1203,6 +1224,7 @@ BAG 04–84, in Kraft am 1. 1. 2005
 17.5.2006 V
 BAG 06–66, in Kraft am 1. 8. 2006, bzw. 1. 1. 2007
 III.
+
 Übergangsbestimmungen
 Bestehende Vertrauensarztverhältnisse werden übernommen. Die Erneuerung richtet sich nach Artikel 12c
 Abs. 2.
@@ -1222,3 +1244,5 @@ die Artikel 26, 26a, 28, 29, 29a, 42a bis 42d
 BAG 07–44, in Kraft am 1. 7. 2007
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
+18.6.2008 V
+BAG 08–77, in Kraft am 1. 9. 2008
