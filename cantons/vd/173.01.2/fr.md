@@ -3,101 +3,56 @@ jurisdiction: "VD"
 number: "173.01.2"
 title: "ARRÊTÉ sur les arrondissements judiciaires et le siège des tribunaux d'arrondissement"
 lang: "fr"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/94826/fr"
+version: "2008-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.01.2?id=a70c38cb-f68b-4123-a6ca-612aa243bbcb"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18787"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 10.04.2000, entrée en vigueur le 01.10.2000 - Etat au 01.04.2004 (en vigueur)
-
 ARRÊTÉ
-sur les arrondissements judiciaires et le siège des tribunaux d'arrondissement
-(AAJTJ)
 
-173.01.2
+sur les arrondissements judiciaires et le siège des tribunaux d'arrondissement
+
+(AAJTJ)
 
 du 10 avril 2000
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 87 et 88 de la loi du 17 mai 1999 modifiant celle du 12 décembre 1979 d'organisation judiciaireA
+vu les articles 87 et 88 de la loi du 17 mai 1999 modifiant celle du 12 décembre 1979 d'organisation judiciaire[^1]
+
 vu le préavis du Tribunal cantonal
-vu le préavis du Département des institutions et des relations extérieures
+
+vu le préavis du Département des institutions et des relations extérieures[^2]
+
 arrête
 
-Art. 1
-1
+###### Art. 1[^3]
 
-Les arrondissements judiciaires sont constitués comme il suit :
-Arrondissements :
-Districts :
-Est vaudois
-Aigle, Lavaux, Oron, Pays-d'Enhaut et Vevey
-Lausanne
-Lausanne
-La Côte
-Aubonne, Cossonay, Morges, Nyon et Rolle
-Broye et Nord vaudois
-Avenches, Echallens, Grandson, La Vallée,
-Moudon, Orbe, Payerne et Yverdon.
-Art. 2
-1
+<sup>1</sup> Les arrondissements judiciaires sont constitués comme il suit :
 
-Le siège des tribunaux d'arrondissement est fixé comme il suit :
-Arrondissements :
-Communes sièges :
-Est vaudois
-Vevey
-Lausanne
-Lausanne
-La Côte
-Nyon
-Broye et Nord vaudois
-Yverdon-les-Bains.
-Art. 3
-1
+| Arrondissements | Districts |
+|---|---|
+| Est vaudois | Aigle, Lavaux–Oron et Riviera–Pays-d'Enhaut |
+| Lausanne | Lausanne et Ouest Lausannois |
+| La Côte | Morges et Nyon |
+| Broye et Nord vaudois | Broye–Vully, Gros-de-Vaud et Jura–Nord vaudois |
 
-Le Département des institutions et des relations extérieures est chargé de l'exécution du présent arrêté qui entre en vigueur
-le 1er octobre 2000.
+###### Art. 2
 
-Retour
+<sup>1</sup> Le siège des tribunaux d'arrondissement est fixé comme il suit :
 
-Table des matières > Aucun résultat
+| Arrondissements | Communes sièges |
+|---|---|
+| Est vaudois | Vevey |
+| Lausanne | Lausanne |
+| La Côte | Nyon |
+| Broye et Nord vaudois | Yverdon-les-Bains |
 
-Aucun résultat
+###### Art. 3
 
-Tableau des modifications (AAJTJ)
+<sup>1</sup> Le Département des institutions et des relations extérieures est chargé de l'exécution du présent arrêté qui entre en vigueur le 1er octobre 2000.
 
-173.01.2
-
-en vigueur
-Etat au 01.04.2004
-
-lien vers actes liés
-
-Arrêté sur les arrondissements judiciaires et le siège des tribunaux
-d'arrondissement (AAJTJ)
-lien vers acte en vigueur
-
-du 10.04.2000
-
-(RA/FAO 2000 149)
-
-Entrée en vigueur le 01.10.2000
-
-(RA/FAO 2000 149)
-
-173.01.2
-
-Tableau des commentaires (AAJTJ)
-
-lien vers acte en vigueur
-
-Arrêté sur les arrondissements judiciaires et le siège des tribunaux
-d'arrondissement (AAJTJ)
-du 10.04.2000
-Préambule
-Comm. A :
-
-en vigueur
+[^1]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 27.08.2008 (Modification Al. 1; entrée en vigueur au 01.09.2008)
