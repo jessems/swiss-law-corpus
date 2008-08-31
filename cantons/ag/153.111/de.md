@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/3740/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/3742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "pdf"
 ---
@@ -124,18 +124,14 @@ an das Departement Bau, Verkehr und Umwelt: 3)
 Erwerb und Veräusserung von Liegenschaften bis zum Preise von
 Fr. 20'000.–,
 Genehmigung von Abrechnungen über Strassenbauten,
-Verleihungen an ober- und unterirdischen Gewässern, sofern nicht
-grosse Energieversorgungsanlagen oder die Ableitung von Wasser in
-andere Kantone in Frage stehen,
-Löschung und Übertragung von Wasserrechten bis zu 100 PS,
-Festsetzung des Wasserzinses für die einzelnen Kraftwerke,
+… 4)
+… 5)
+… 6)
 Genehmigung der kommunalen Abwasserpläne,
 Genehmigung von Reglementen und Vorschriften der Gemeinden
 betreffend Wasserversorgung,
-Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 4),
+Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 7),
 Entscheid über Einsprachen und bereinigte Bauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 100'000.–,
-Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den
-Natur- und Landschaftsschutz vom 26. Februar 1985 5),
 
 1) Fassung
 
@@ -147,8 +143,13 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 3) Fassung gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 743).
-4) SAR 761.600
-5) SAR 785.110
+4) Aufgehoben durch Ziff. II./3. der Wassernutzungsverordnung (WnV) vom 23.
+April 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 239).
+5) Aufgehoben durch Ziff. II./3. der Wassernutzungsverordnung (WnV) vom 23.
+April 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 239).
+6) Aufgehoben durch Ziff. II./3. der Wassernutzungsverordnung (WnV) vom 23.
+April 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 239).
+7) SAR 761.600
 
 3
 
@@ -156,11 +157,13 @@ Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 
 Kompetenzdelegationen des Regierungsrates
 
+Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den
+Natur- und Landschaftsschutz vom 26. Februar 1985 1),
 Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum
-Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977 1), § 10 des Dekrets über
-den Schutz der Reuss und ihrer Ufer vom 17. März 1966 2), § 11 des
-Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 3) und § 13 des Dekrets über den
-Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989 4) bis zu einer Höhe von
+Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977 2), § 10 des Dekrets über
+den Schutz der Reuss und ihrer Ufer vom 17. März 1966 3), § 11 des
+Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 4) und § 13 des Dekrets über den
+Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989 5) bis zu einer Höhe von
 Fr. 10'000.–,
 Beschluss über Ausgaben für Einzelmassnahmen technischer Natur
 zu Gunsten des öffentlichen Verkehrs bis zum Betrag von
@@ -169,7 +172,7 @@ Bestimmung der Präsidentin oder des Präsidenten der Kommission
 für Landschafts- und Ortsbildschutz,
 Bewilligung von Globalkrediten bis 3 Mio. Franken für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und
 Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des
-Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 5),
+Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 6),
 Rodungsbewilligungen,
 Bewilligung zu zweckentfremdenden Entnahmen aus der Forstreserve,
 Entscheid über Einlagen und Entnahmen betreffend den kantonalen
@@ -177,19 +180,19 @@ Aufforstungsfonds,
 Bewilligung der Veräusserung von Gemeinde-, Gerechtigkeits- und
 Genossenschaftswaldungen,
 Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG, der Axpo Holding AG und der
-BDWM Transport AG; 6)
+BDWM Transport AG; 7)
 g)
 
 an das zuständige Departement, unter Vorbehalt der Zustimmung
 der Finanzverwaltung:
-Bewilligung von unbezahltem Urlaub an Beamte und Lehrer, Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
 
-1) SAR 787.320
-2) SAR 761.520
-3) SAR 787.350
-4) SAR 761.530
-5) SAR 751.100
-6) Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS
+1) SAR 785.110
+2) SAR 787.320
+3) SAR 761.520
+4) SAR 787.350
+5) SAR 761.530
+6) SAR 751.100
+7) Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS
 
 2007 S. 22).
 
@@ -199,6 +202,7 @@ Kompetenzdelegationen des Regierungsrates
 
 153.111
 
+Bewilligung von unbezahltem Urlaub an Beamte und Lehrer, Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
 Besoldungsbezug während Krankheit und Unfall;
 ... 1)
 h) 2) an das zuständige Departement:
