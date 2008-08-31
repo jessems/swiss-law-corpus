@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département de la gestion du territoire"
 lang: "fr"
-version: "2008-03-05"
-source: "https://www.lexfind.ch/tolv/55551/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/55552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 d'organisation du Département de la gestion du territoire
 
 Etat au
-5 mars 2008
+er
+1 septembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -126,7 +127,7 @@ prestations des entreprises de transports.
 
 Il gère en outre l'indemnisation de ces entreprises.
 
-Office du logement Art. 7
+Office du logement Art. 74)
 
 1
 
@@ -139,6 +140,10 @@ fédérale pour l’encouragement à la construction des logements et à l’acc
 la propriété, des mesures cantonales en matière d’aide au logement et de lutte
 contre la pénurie de logements et de la coordination des procédures
 nécessaires à la construction de logements.
+3
+
+Il exécute par délégation les tâches confiées au département en matière de
+protection des locataires.
 Service des ponts
 et chaussées
 
@@ -165,13 +170,18 @@ trafic, bruit, signalisation, informatique, géologie, planification, permis de
 construire);
 b) l’office des routes cantonales;
 c) l’office de construction de la route nationale;
+
+4)
+
+2
+
+Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+
+152.100.03
 d) l'office de l'entretien avec ses quatre divisions d'entretien et le garage de
 l'Etat;
 e) la section électromécanique;
 f) le bureau de l’économie des eaux;
-2
-
-152.100.03
 g) le bureau des affaires juridiques et des acquisitions de terrains.
 Service de la
 protection de
@@ -226,13 +236,12 @@ e) la gestion des éventuels programmes de subventions;
 f) l’information en matière d’énergie.
 3
 
+152.100.03
+3
+
 Il remplit en outre la fonction d'office cantonal de certification, selon le contrat
 de licence pour l'utilisation du label de qualité MINERGIE, conclu avec
 l'association MINERGIE.
-
-3
-
-152.100.03
 4
 
 Il est l’autorité chargée, en cas de litige, de fixer les conditions de
@@ -265,7 +274,7 @@ Service de la
 géomatique et du
 registre foncier
 
-Art. 124) Le service de la géomatique et du registre foncier est chargé de:
+Art. 125) Le service de la géomatique et du registre foncier est chargé de:
 a) gérer et vérifier les éléments de la mensuration officielle et d’en assurer la
 mise à jour;
 b) veiller à leur amélioration et à leur renouvellement, conformément aux
@@ -288,16 +297,16 @@ k) exécuter, dans les syndicats d’améliorations foncières, les tâches en
 relation avec le registre foncier, à l’exécution de toute autre tâche,
 notamment comptable;
 l) reporter les servitudes et mentions en cas de mutations cadastrales;
-m) assumer le secrétariat de la commission cantonale pour la sanction
-d’acquisitions immobilières par des personnes à l’étranger (COMACQ) et de
-la commission pour la mise en vente d’appartements loués (CVAL).
-4)
+5)
 
 4
 
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 
 152.100.03
+m) assumer le secrétariat de la commission cantonale pour la sanction
+d’acquisitions immobilières par des personnes à l’étranger (COMACQ) et de
+la commission pour la mise en vente d’appartements loués (CVAL).
 Service des forêts
 
 Art.13
@@ -322,7 +331,7 @@ Sont subordonnés au service des forêts, les arrondissements forestiers.
 
 Est rattaché au service des forêts, l’office de la conservation de la nature, qui
 est l’organe cantonal d’exécution institué par la loi sur la protection de la
-nature, du 22 juin 19945), et qui a notamment pour champ d’activité:
+nature, du 22 juin 19946), et qui a notamment pour champ d’activité:
 a) l’examen des questions liées à la protection de la nature;
 b) la surveillance et la gestion des milieux naturels d’importance nationale et
 régionale;
@@ -360,18 +369,18 @@ a) la construction, l’entretien et la réparation des bâtiments appartenant �
 l’Etat;
 b) l’organisation et l’aménagement des locaux destinés à l’administration
 cantonale ainsi que l’achat et l’entretien du mobilier;
-c) la direction des services et du personnel de conciergerie.
-2
-
-Il tient le registre neuchâtelois des architectes et ingénieurs.
-
-5)
+6)
 
 RSN 461.10
 
 5
 
 152.100.03
+c) la direction des services et du personnel de conciergerie.
+2
+
+Il tient le registre neuchâtelois des architectes et ingénieurs.
+
 Service des
 automobiles et de
 la navigation
@@ -379,41 +388,16 @@ la navigation
 Art. 16 Le service des automobiles et de la navigation accomplit les tâches
 qui lui sont attribuées:
 a) par la loi d’introduction des prescriptions fédérales sur la circulation routière,
-du 1er octobre 19686);
+du 1er octobre 19687);
 b) par la loi d’introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 19867).
+intérieure, du 14 octobre 19868).
 
-Service du registre Art. 17
+Service du registre Art. 179)
 foncier
-
-1
-
-Le service du registre foncier veille à la bonne gestion des droits du
-registre foncier, à la conservation des pièces justificatives, conformément aux
-prescriptions légales et exerce la surveillance des offices du registre foncier.
-
-2
-
-Il dirige l’introduction du registre foncier fédéral.
-
-3
-
-Il exécute, dans les syndicats d’améliorations foncières, les tâches en relation
-avec le registre foncier, à l’exclusion de toute autre tâche, notamment
-comptable.
-4
-
-Il est chargé du report des servitudes et mentions en cas de mutations
-cadastrales.
-5
-
-Il assume le secrétariat de la commission cantonale pour la sanction
-d’acquisitions immobilières par des personnes à l’étranger (COMACQ) et de la
-commission pour la mise en vente d’appartements loués (CVAL).
 Abrogation
 
 Art. 18 Le règlement d’organisation du Département de la gestion du
-territoire, du 5 juillet 19938), est abrogé.
+territoire, du 5 juillet 199310), est abrogé.
 
 Dispositions
 finales
@@ -425,12 +409,14 @@ entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
 7)
-8)
-
-6
 
 RSN 761.10
 RSN 766.10
+9)
+Abrogé par A du 2 juillet 2008 (FO 2008 N° 33)
+10)
 FO 1993 N° 53
+8)
+
+6
