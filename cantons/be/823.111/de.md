@@ -1,374 +1,189 @@
 ---
 jurisdiction: "BE"
 number: "823.111"
-title: "Verordnung über den Vollzug des Gesetzes zur Reinhaltung der Luft"
+title: "Verordnung zur Reinhaltung der Luft"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104426/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/104437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20040"
 format: "pdf"
 ---
 
 823.111
-23. Mai 1990
+25. Juni 2008
 
 Verordnung
-über den Vollzug des Gesetzes zur Reinhaltung der Luft (LHV)
+zur Reinhaltung der Luft (Lufthygieneverordnung, LHV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 7 des Gesetzes vom 16. November 1989 zur Reinhaltung der Luft (Lufthygienegesetz
-[BSG 823.1]),
+gestützt auf Artikel 7 Buchstabe d des Gesetzes vom 16. November 1989 zur Reinhaltung der Luft
+(Lufthygienegesetz, LHG [BSG 823.1]),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
-I. Allgemeines
+1. Allgemeines
 Art. 1
-Geltungsbereich
-1 Diese Verordnung regelt den Vollzug des Lufthygienegesetzes.
-2 Der Vollzug der Luftreinhaltung bei Feuerungsanlagen mit Heizöl «Extra-leicht» und Gas mit einer
+Gegenstand
+1 Diese Verordnung regelt den Vollzug der eidgenössischen Vorschriften zur Luftreinhaltung sowie des
 
-Feuerungswärmeleistung bis zu einem Megawatt, die gemäss der eidgenössischen LuftreinhalteVerordnung (LRV [SR 814.318.142.1]) kontrollpflichtig sind, wird in einer besonderen Verordnung geregelt.
+LHG.
+2 Der Vollzug der Luftreinhaltung bei Feuerungsanlagen mit einer Feuerungswärmeleistung bis zu einem
+
+Megawatt, die mit Heizöl «Extra-leicht» oder Gas betrieben werden, wird in der Verordnung vom 14. April
+2004 über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas (VKF [BSG 823.215.1])
+geregelt.
 Art. 2
-Überwachung der Luftverunreinigung
-Das Amt für Berner Wirtschaft (beco) [Fassung vom 26. 2. 2003] überwacht den Stand und die Entwicklung
-der Luftverunreinigung im Kanton.
+Zuständigkeit
+1 Das Amt für Berner Wirtschaft (beco) ist die zuständige Stelle der Volkswirtschaftsdirektion (Art. 9 LHG).
+2 Es überwacht den Stand sowie die Entwicklung der Luftverunreinigung und orientiert die Öffentlichkeit.
+
 Art. 3
-Luftverunreinigende Tätigkeiten im Freien
-1 Als luftverunreinigende Tätigkeiten im Freien gelten Arbeiten, bei denen schädliche oder lästige
+Übertragung von Aufgaben an Private
+1 Das beco kann mit einer Leistungsvereinbarung Aufgaben an Unternehmen oder Organisationen
 
-Immissionen auftreten, wie es insbesondere beim Sandstrahlen, Spritzlackieren oder
-mechanischemSchleifen der Fall sein kann.
-2 Die Gemeinde
+übertragen, sofern diese über die notwendigen fachlichen, instrumentellen und personellen
+Voraussetzungen verfügen.
+2 Die Leistungsvereinbarung regelt, ob und in welchem Umfang der Kanton Beiträge an die übertragenen
 
-a
-
-bewilligt umfangreiche luftverunreinigende Tätigkeiten im Freien,
-
-b
-
-legt die notwendigen Schutzmassnahmen fest.
-
-3 Die Bewilligung wird nur erteilt, wenn die Tätigkeit zwingend im Freien ausgeführt werden muss.
-
+Aufgaben leistet.
 Art. 4
-Mindesthöhe von Kaminen und Abluftkanälen
-Für die Mindesthöhe von Kaminen und Abluftkanälen, die nicht nach der LRV [SR 814.318.142.1]
-berechnet werden können, gelten die Empfehlungen des Bundes.
-II. Emissionsbegrenzung bei Neuanlagen
+Messungen
+Messungen sind aufgrund der Messempfehlungen des Bundes durchzuführen (Empfehlungen über die
+Emissionsmessung von Luftfremdstoffen bei stationären Anlagen vom 25. Januar 1996, Stand: Mai 2001).
 Art. 5
-Grundsatz
-1 Stationäre Anlagen werden im Rahmen der massgebenden Bewilligungsverfahren beurteilt.
-2 ... [Aufgehoben am 19. 5. 1993]
+Massnahmenpläne
+1 Das beco bereitet die Massnahmenpläne vor und führt das Konsultationsverfahren durch.
+2 Das Verfahren zum Erlass und zur Genehmigung der Richtpläne ist sinngemäss anwendbar.
+3 Das beco führt ein Controlling über die Zielerreichung.
 
+2. Finanzhilfen
 Art. 6
-Massgebendes Bewilligungsverfahren
-Die Auflagen zur Reinhaltung der Luft werden im folgenden Bewilligungsverfahren festgelegt:
+Durchsetzen der Massnahmenpläne
+1 Finanzhilfen für das Durchsetzen der Massnahmenpläne stützen sich auf Artikel 17 Absatz 2 Buchstabe
 
-a
+a LHG.
 
-im Plangenehmigungsverfahren gemäss eidgenössischem Arbeitsgesetz für Anlagen in
-Industriebetrieben;
+2 Ihr Umfang richtet sich nach der Bedeutung des Vorhabens für die Erreichung der Ziele der
 
-b
+Massnahmenpläne.
+3 Für kleinere Vorhaben können sie in der Form einer Pauschale bis höchstens 10'000 Franken
 
-im Anlagegenehmigungsverfahren für Anlagen in Gewerbebetrieben; [Fassung vom 19. 5. 1993]
-
-c
-
-im Baubewilligungsverfahren, wenn weder eine industrielle Plangenehmigung noch eine
-Gewerbebewilligung notwendig ist.
-
-III. Emissionsbegrenzung bei bestehenden Anlagen (Sanierung)
+ausgerichtet werden.
 Art. 7
-Grundsatz
-1 Anlagen, die nicht der LRV [SR 814.318.142.1] entsprechen, sind zu sanieren.
-2 Für die Verfügung und Durchsetzung von Sanierungen sind zuständig:
-
-a
-
-das beco [Fassung vom 26. 2. 2003] für Anlagen gemäss Artikel 6 Buchstaben a und b;
-
-b
-
-die Gemeinde für Anlagen gemäss Artikel 6 Buchstaben a und b, sofern eine
-Aufgabenübertragung gemäss Artikel 15 vorgenommen wurde;
-
-c
-
-alle Gemeinden für Anlagen gemäss Artikel 6 Buchstabe c.
-
+Aus- und Weiterbildung
+Finanzhilfen für die Aus- und Weiterbildung können an Berufsorganisationen für Kurse und
+Veranstaltungen ausgerichtet werden, soweit sich diese nach Abzug angemessener Teilnahmebeiträge
+nicht kostendeckend durchführen lassen.
 Art. 8
-Sanierungsmassnahmen und -fristen
-1 Bevor erhebliche Sanierungsmassnahmen angeordnet werden, müssen vom Inhaber einer Anlage
-
-Sanierungsvorschläge eingeholt werden.
-2 Die Sanierungsmassnahmen und -fristen werden nach den Bestimmungen der LRV [SR 814.318.142.1]
-
-festgelegt.
+Forschungsprojekte
+Finanzhilfen für Forschungsprojekte können ausgerichtet werden, wenn diese entweder Untersuchungen
+im Kanton Bern zum Gegenstand haben oder wichtige Erkenntnisse für den Vollzug der
+Massnahmenpläne liefern.
 Art. 9
-Sanierungsverfügung
-Sanierungsfrist und Umfang der Sanierung werden dem Inhaber mit Verfügung eröffnet.
+Ausserordentliche Aktionen
+Ausserordentliche Aktionen zur Reinhaltung der Luft sind Aktionen von Behörden, Branchenverbänden
+oder Nonprofit-Organisationen, die die Bevölkerung für die Luftreinhaltung sensibilisieren oder ein
+umweltgerechtes Verhalten fördern.
 Art. 10
-Erleichterungen
-Erleichterungen für Anlagen gemäss Artikel 6 Buchstaben a bis c werden gewährt durch:
-a
-
-das beco [Fassung vom 26. 2. 2003] ,
-
-b
-
-die Gemeinde, sofern eine Aufgabenübertragung gemäss Artikel 15 vorgenommen wurde.
-
-IV. Kontrolle der Anlagen
+Rechtsanspruch
+Es besteht kein Rechtsanspruch auf Finanzhilfen.
 Art. 11
-Grundsatz
-Für Messungen und Kontrollen bei Anlagen gemäss Anhang gilt die Zuständigkeitsregelung von Artikel 7
-Absatz 2.
-Art. 12
-Messungen und Kontrollen
-1 Die erste Messung oder Kontrolle einer neuerstellten oder sanierten Anlage soll wenn möglich innert
-
-drei, spätestens jedoch innert zwölf Monaten nach deren Inbetriebnahme erfolgen.
-2 Die periodischen Messungen und Kontrollen sind gemäss LRV [SR 814.318.142.1] vorzunehmen.
-3 Umfang und technische Durchführung von Messungen und Kontrollen richten sich nach den
-
-Empfehlungen des Bundes.
-Art. 13
-Messbericht
-
-Dem Inhaber einer Anlage ist nach jeder Messung ein Messprotokoll zu übergeben.
-Art. 14
-Messungen und Kontrollen durch Private
-1 Für die Durchführung von Messungen und Kontrollen können Private beauftragt werden.
-2 Messungen und Kontrollen durch Private können nur anerkannt werden, wenn sie nach den
-
-Empfehlungen des Bundes durchgeführt werden.
-V. Übertragung von Aufgaben
-Art. 15
-Vollzugsdelegation an Gemeinden
-1 Die Volkswirtschaftsdirektion kann im Rahmen von Artikel 8 Absatz 3 des Lufthygienegesetzes [BSG
-
-823.1] mit Vertrag Aufgaben an die Gemeinden übertragen, in denen die notwendigen fachlichen,
-
-personellen und instrumentellen Voraussetzungen vorhanden sind.
-2 Die Delegation des Vollzugs
-
-a
-
-kann ganz, teilweise oder befristet vorgenommen werden,
-
-b
-
-ist von der Volkswirtschaftsdirektion im Amtsblatt zu publizieren.
-
-Art. 16
-Kostenregelung
-1 An den Vollzug delegierter Aufgaben im Emissionsbereich (Artikel 3 bis 16 LRV [SR 814.318.142.1])
-
-leistet der Kanton keine Beiträge.
-2 Das Anlegen und Nachführen von Emissionsverzeichnissen sowie die dauernde oder periodische
-
-Überwachung der Luftverschmutzung wird nur entschädigt, wenn diese Aufgaben im Auftrag der
-Volkswirtschaftsdirektion und nach Weisungen des beco [Fassung vom 26. 2. 2003] ausgeführt werden.
-VI. Massnahmenpläne
-Art. 17
-Feststellung und Bezeichnung der Gebiete
-1 Das beco [Fassung vom 26. 2. 2003] stellt fest, in welchen Gebieten übermässige Immissionen auftreten.
-2 Der Regierungsrat bezeichnet die Gebiete, für die Massnahmenpläne mit verschärften
-
-Emissionsbestimmungen für Anlagen zu erstellen sind.
-Art. 18
-Mitarbeit der betroffenen Gemeinden
-Die betroffenen Gemeinden sind zur Mitarbeit bei der Ausarbeitung und Durchsetzung der
-Massnahmenpläne verpflichtet.
-Art. 19
-Ausarbeitung der Massnahmenpläne
-1 Das beco [Fassung vom 26. 2. 2003] leitet und koordiniert die Ausarbeitung der Massnahmenpläne.
-2 Es arbeitet mit den betroffenen kantonalen Amtsstellen zusammen, insbesondere mit
-
-a
-
-dem Amt für Umweltkoordination und Energie, [Fassung vom 26. 10. 2005]
-
-b
-
-dem Amt für öffentlichen Verkehr,
-
-c
-
-dem Wasserwirtschaftsamt, [Fassung vom 26. 10. 2005]
-
-d
-
-dem Tiefbauamt,
-
-e
-
-dem Amt für Gemeinden und Raumordnung [Fassung vom 30. 6. 1993] ,
-
-f
-
-dem Strassenverkehrs- und Schiffahrtsamt,
-
-g
-
-dem Polizeikommando,
-
-h
-
-... [Aufgehoben am 30. 6. 1993]
-
-Art. 20
-Organisation
-1 Das beco [Fassung vom 26. 2. 2003] bildet für die Ausarbeitung der Massnahmenpläne begleitende
-
-Kommissionen, in denen die betroffenen Gemeinden angemessen vertreten sind.
-2 Die begleitenden Kommissionen leiten die fachlichen Informationen an die Gemeinden weiter und
-
-vertreten die Anliegen der Gemeinden bei der Massnahmenplanung.
-3 Die Kommissionen konstituieren sich selbst.
-
-Art. 21
-Prüfung und Genehmigung der Massnahmenpläne
-1 Die Massnahmenpläne sind der Volkswirtschaftsdirektion zur Prüfung vorzulegen.
-2 Der Regierungsrat genehmigt die Massnahmenpläne nach Anhörung der betroffenen Gemeinden.
-3 Sind innerhalb der Massnahmenpläne Massnahmen vorgesehen, welche in die Zuständigkeit des
-
-Bundes fallen oder die Mitwirkung eines andern Kantons voraussetzen, unterbreitet er den
-Massnahmenplan mit seinen Anträgen dem Bundesrat.
-Art. 22
-Durchsetzung der Massnahmenpläne
-Der Regierungsrat legt für die Durchsetzung der einzelnen Massnahmen innerhalb der Massnahmenpläne
-die Prioritäten, den Zeitplan und die Beitragssätze fest.
-VII. Gebühren
-Art. 23
-1 Das beco [Fassung vom 26. 2. 2003] und die Gemeinden können für Bewilligungen, Kontrollen,
-
-Messungen und besondere Dienstleistungen Gebühren erheben.
-2 ... [Aufgehoben am 22. 2. 1995]
-
-VIII. Kantonsbeiträge
-Art. 24
-Kosten für die Ausarbeitung der Massnahmenpläne
-1 Für die Ausarbeitung der Massnahmenpläne übernimmt der Kanton 70 Prozent der Kosten; die übrigen
-
-Kosten sind von den gestützt auf Artikel 18 betroffenen Gemeinden zu tragen.
-2 Der Anteil der einzelnen Gemeinden wird nach der absoluten Steuerkraft berechnet.
-3 Massgebend für die Steuerkraft ist der Durchschnitt der drei dem Rechnungsjahr vorangehenden Jahre.
-
-Art. 25
-Aufnahme der Kantonsbeiträge in den Voranschlag
-Für die Aufnahme der Kantonsbeiträge in den Voranschlag sind die für die Realisierung der einzelnen
-Massnahmen zuständigen Direktionen besorgt.
-Art. 26
-Weitere Vorhaben
-1 Gesuche für Vorhaben gemäss Artikel 17 Absatz 2 Buchstabe b bis d des Lufthygienegesetzes [BSG
-
-823.1] sind bis zum 1. März des Vorjahres schriftlich und begründet beim beco [Fassung vom 26. 2. 2003]
+Verfahren
+1 Gesuche um Finanzhilfe sind mindestens drei Monate vor dem Beginn des Projekts beim beco
 
 einzureichen.
-2 Das beco [Fassung vom 26. 2. 2003] legt die Beiträge im Rahmen seines jährlichen Budgets fest.
+2 Dem Gesuch sind insbesondere ein Projektbeschrieb und der Finanzierungsnachweis beizulegen.
+3 Nach Abschluss des Projekts ist über dessen Umsetzung und über die Verwendung der Finanzhilfe
 
-Art. 27
-Aus- und Weiterbildung
+Bericht zu erstatten.
+3. Feste Brennstoffe
+Art. 12
+Kontrolle zur Einhaltung der Brennstoffvorschriften
+1 Die Kreisinhaberinnen und -Inhaber des Kaminfegerkreises kontrollieren anlässlich der
 
-Kantonsbeiträge an die Aus- und Weiterbildung können für Personen ausgerichtet werden, die mit dem
-Vollzug des Lufthygienegesetzes [BSG 823.1] betraut sind.
-Art. 28
-Forschungsprojekte
-Forschungsprojekte können mit Beiträgen gefördert werden, wenn sie Untersuchungen im Kanton Bern
-zum Gegenstand haben, die der Reinhaltung der Luft dienen.
-IX. Schlussbestimmungen
-Art. 29
+brandschutztechnischen Kontrolle alle Feuerungsanlagen für feste Brennstoffe, indem sie
+a
+
+den Feuerraum und die Asche auf Rückstände kontrollieren, die auf die Verbrennung
+unzulässiger Brennstoffe hinweisen,
+
+b
+
+die Brennstoffvorräte kontrollieren.
+
+2 Zusatzanlagen wie Cheminées oder Schwedenöfen, die nur gelegentlich in Betrieb sind und deshalb nur
+
+in Absprache mit den Benutzerinnen und Benutzern gereinigt werden, sind mindestens einmal in vier
+Jahren zu kontrollieren.
+Art. 13
+Beanstandungen
+1 Die Kreisinhaberinnen und -Inhaber orientieren bei Beanstandungen die Anlagebetreiberin oder den
+
+Anlagenbetreiber über die Vorschriften.
+2 Muss die Anlage bei der nächsten Kontrolle wieder beanstandet werden, orientieren sie die Gemeinden
+
+mit einem Kontrollformular und entnehmen eine Ascheprobe.
+
+Art. 14
+Abklärungen und Massnahmen
+1 Bei Hinweisen aus der Bevölkerung oder Orientierung über Beanstandungen gemäss Artikel 13 treffen
+
+die Gemeinden die erforderlichen Abklärungen.
+2 Dazu können sie die Kreisinhaberinnen und -Inhaber beiziehen. Diese sind nach den Stundenansätzen
+
+der Verordnung vom 1. November 2006 über die Kaminfegertarife [BSG 871.56] zu entschädigen.
+3 Liegt ein falsches Verhalten vor, erlassen die Gemeinden eine kostenpflichtige Ermahnung oder
+
+erstatten Strafanzeige und treffen die weiteren erforderlichen Massnahmen.
+4 Sie orientieren das beco über die getroffenen Massnahmen.
+
+Art. 15
+Gebühren
+1 Die Gebühren der Kreisinhaberinnen und -Inhaber betragen für
+
+a
+b
+c
+
+Kontrollen je Haushalt
+Beanstandungen (inkl. Kontrolle)
+Meldung an die Gemeinde (inkl. Aschenprobe und
+Kontrolle)
+
+CHF 10.CHF 10.- bis 30.CHF 60.-
+
+2 Soweit die Gemeinden keine eigene Regelung getroffen haben, betragen ihre Gebühren für
+
+a
+b
+
+Ermahnungen
+Strafanzeigen
+
+CHF 50.CHF 100.-
+
+3 Zusätzlich zu den Gebühren nach Absatz 2 sind die Aufwendungen für Abklärungen gemäss Artikel 14
+
+Absatz 2 und für Expertisen in Rechnung zu stellen.
+4. Mindesthöhe von Kaminen
+Art. 16
+Soweit die eidgenössische Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV [SR 814.318.142.1])
+die Mindesthöhe von Kaminen nicht festlegt, sind die Empfehlungen des Bundes (Empfehlungen über die
+Mindesthöhe von Kaminen über Dach vom 15. Dezember 1989, Stand 2001) verbindlich.
+5. Schlussbestimmungen
+Art. 17
+Änderung eines Erlasses
+Die Verordnung vom 14. April 2004 über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht»
+und Gas (VKF [BSG 823.215.1]) wird wie folgt geändert:
+Art. 18
+Aufhebung eines Erlasses
+Die Verordnung vom 23. Mai 1990 über den Vollzug des Gesetzes zur Reinhaltung der Luft (LHV) (BSG
+823.111) wird aufgehoben.
+Art. 19
 Inkrafttreten
-Diese Verordnung tritt auf den 1. September 1990 in Kraft.
-Bern, 23. Mai 1990
+Diese Verordnung tritt am 1. September 2008 in Kraft.
+Bern, 25. Juni 2008
 Im Namen des Regierungsrates
-Die Vizepräsidentin: Robert
+Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
-Vom Bundesrat genehmigt am 21. August 1990
-Anhang I
-Beurteilungspflichtige Anlagen gemäss Artikel 5 Absatz 2
-1. Feuerungsanlagen
-Heizöl “Extra-leicht”:
-
-Anlagen mit einer Feuerungswärmeleistung
-(Brennstoffverbrauch pro Zeiteinheit der Anlage)
-von mehr als 1 Megawatt
-
-Heizöl “Mittel” und “Schwer”:
-
-Anlagen mit einer Feuerungswärmeleistung von
-mehr als 5 Megawatt (Das Verbrennen dieser Öle
-ist in Anlagen mit einer Feuerungswärmeleistung
-von weniger als 5 Megawatt nicht gestattet)
-
-Kohle:
-
-Anlagen mit einer Feuerungswärmeleistung von
-mehr als 70 Kilowatt
-
-Holz (naturbelassen):
-
-Anlagen mit einer Feuerungswärmeleistung von
-mehr als 70 Kilowatt
-
-Holzabfälle:
-
-alle Anlagen
-
-Gas:
-
-Anlagen mit einer Feuerungswärmeleistung von
-mehr als 1 Megawatt
-
-2. Steine und Erden
-Abbau und Bearbeitung von Natursteinen. Gewinnung von Sand, Kies, Ton und sonstigen Erden.
-Herstellung von Zement, Kalk, Gips, Beton. Herstellung von Ziegeleiwaren, Grob- und Feinkeramik,
-Porzellan. Verarbeitung von Glas. Belagsaufbereitung.
-3. Chemie
-Herstellung oder Weiterverarbeitung von chemischen Grundstoffen, Zwischen- oder Endprodukten.
-4. Kunststoffe
-Herstellung von Kunststoffwaren aller Art.
-5. Mineralölindustrie
-Herstellung oder Weiterverarbeitung von Erdölerzeugnissen. Grosstankanlagen
-6. Metalle
-Eisen-, Stahl- und Buntmetallwerke. Giessereien und Umschmelzwerke, Metallverformung, -veredelung, härtung. Herstellung von Eisen-, Blech- und Metallwaren.
-Herstellung von mechanischen, optischen, elektrischen oder elektronischen Geräten. Gewerbliche
-Metallbearbeitung (Schlosserei, Schmiede, mechanische Werkstätte).
-7. Nahrungsmittel
-
-Herstellung von Fleischwaren, Konserven, Speiseölen und -fetten. Verarbeitung von Kaffee, Kakao oder
-Gewürzen.
-8. Holz
-Säge-, Hobel-, Furnier-, Imprägnier-, Sperrholz-, Spanplatten-, Holzfaserplattenwerke. Holzwaren- und
-Möbelherstellung.
-9. Beschichten und Bedrucken
-Beschichten und Bedrucken von Oberflächen mit organischen Stoffen wie Farben, Lacke, Kunststoffe.
-10. Abfälle
-Sortieren, Behandeln, Verwerten, Trocknen, Verbrennen von Siedlungs- oder Sonderabfällen.
-11. Motorfahrzeuge
-Herstellung oder Unterhalt von Motorfahrzeugen. Tankstellen, Selbstbedienungs- und
-Durchlaufwaschanlagen. Fahrzeugeinstellräume ab 20 Einstellplätzen.
-12. Landwirtschaft
-Trocknen von Grünfutter oder landwirtschaftlichen Erzeugnissen. Tierkörperverwertung. Kottrockung,
-Futtermittelherstellung. Tierhaltung (bäuerlich oder intensiv).
-13. Übrige Anlagen
-Stationäre Verbrennungsmotoren oder Gasturbinen (ausgenommen Notstromanlagen). Chemische
-Textilreinigung. Reinigungs- oder Entfettungsanlagen mit Kohlenwasserstoffen.
-Weitere Anlagen, die wegen der besonderen Art der von ihr ausgehenden Emissionen (z.B. Gerüche) oder
-wegen ihrer speziellen Standorte (z.B. Hanglagen) zu Luftreinhalteproblemen Anlass geben könnten.
-Anhang II
-23.5.1990 V
-GS 1990/288, in Kraft am 1. 9. 1990
-Änderungen
-19.5.1993 V
-über die Arbeit, Betriebe und Anlagen, GS 1993/363 (Art. 7), in Kraft am 1. 7. 1993
-30.6.1993 V
-GS 1993/483, in Kraft am 1. 1. 1994
-22.2.1995 V
-über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
-26.2.2003 V
-über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in Kraft am 1. 5.
-2003
-26.10.2005 V
-über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
-Kraft am 1. 1. 2006
+Anhang
+25.6.2008 V
+BAG 08–80, in Kraft am 1. 9. 2008
