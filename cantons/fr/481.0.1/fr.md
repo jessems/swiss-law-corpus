@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.0.1"
 title: "Gesetz über die kulturellen Institutionen des Staates"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28987/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/28988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6124"
 format: "pdf"
 ---
@@ -63,20 +63,30 @@ statut approprié.
 3 Il peut aussi décider de la participation de l’Etat à la création, au
 financement ou à la gestion d’institutions culturelles fondées par des tiers.
 Art. 5
+
 Service au public et animation culturelle
+
 1 En plus de leurs attributions spécifiques, les institutions remplissent un
+
 rôle de service au public.
-2 Elles contribuent également à la vie culturelle, chacune selon sa
+Elles contribuent également à la vie culturelle, chacune selon sa
 spécificité, par des expositions, visites, recherches, publications, concerts,
 manifestations ou tout autre moyen approprié correspondant au but de
 l’institution.
+
+2
+
 CHAPITRE II
 Organisation
 Art. 6
+
 Attributions du Conseil d’Etat
+
 1 Le Conseil d’Etat exerce la haute surveillance sur les institutions et il
+
 accomplit les autres tâches que lui attribuent les lois et les règlements.
 2 Il peut confier aux institutions des tâches particulières en relation avec
+
 leurs buts spécifiques.
 Art. 7
 Attributions de la Direction
@@ -126,8 +136,10 @@ délibérer sans le directeur de l’institution lorsque l’objet traité le co
 personnellement.
 Art. 11
 b) Rôle
-1 La commission veille au bon fonctionnement et contribue au
+La commission veille au bon fonctionnement et contribue au
 développement de l’institution.
+
+1
 
 3
 
@@ -140,20 +152,27 @@ Institutions culturelles de l'Etat – L
 peut également la consulter.
 Art. 12
 c) Attributions
-1 La commission donne son avis sur les aspects importants du
+La commission donne son avis sur les aspects importants du
 fonctionnement et du développement de l’institution.
 2 Le Conseil d’Etat édicte des dispositions sur les autres attributions de
 chacune des commissions.
+1
+
 Art. 13
 Personnel
 Les collaborateurs de l’institution sont soumis à la législation sur le
 personnel de l’Etat.
 Art. 14
+
 Utilisation de locaux par des tiers
+
 1 L’utilisation de locaux et de terrains par des tiers peut être autorisée
+
 lorsqu’il n’en résulte aucun préjudice pour l’institution.
 2 Le directeur est compétent pour délivrer l’autorisation.
-3 L’autorisation est assortie des conditions et des charges exigées par
+3
+
+L’autorisation est assortie des conditions et des charges exigées par
 l’intérêt de l’institution.
 Art. 15
 Taxes
@@ -165,10 +184,14 @@ documents ;
 c) l’utilisation de locaux ou de terrains par des tiers ;
 d) les cours et les examens du Conservatoire.
 Art. 16
+
 Prêts, dépôts, échanges et aliénations
+
 1 Le Conseil d’Etat édicte des dispositions sur les prêts, dépôts, échanges
+
 et aliénations d’objets, de documents et de collections des institutions.
 2 Il peut restreindre ces opérations ou les interdire pour des motifs tirés de
+
 la protection du patrimoine culturel, de la protection de la personnalité, de
 la volonté de déposants ou de la gestion de l’institution.
 
@@ -185,10 +208,12 @@ fonds destinés à recevoir des dons, des legs et d’autres attributions.
 2 Le Conseil d’Etat règle l’utilisation de ces fonds.
 Art. 18
 Voies de droit
-1 Les décisions d’un directeur d’institution peuvent faire l’objet d’un
+Les décisions d’un directeur d’institution peuvent faire l’objet d’un
 recours à la Direction.
 2 Les décisions de la Direction sont sujettes à recours conformément au
 code de procédure et de juridiction administrative.
+1
+
 CHAPITRE III
 Buts et fonctionnement des institutions
 1. Archives de l’Etat
@@ -232,10 +257,14 @@ documents des Archives de l’Etat.
 précieux et frapper certains documents d’une réserve de consultation, dont
 la durée est adaptée aux besoins mais qui ne peut dépasser cent ans.
 Art. 21
+
 Inspection
+
 1 Les Archives de l’Etat contrôlent périodiquement le préarchivage des
+
 documents d’archives appartenant à l’Etat et à ses établissements.
 2 Elles peuvent être requises par les autorités chargées de la surveillance
+
 d’un organe judiciaire, d’une commune, d’une paroisse ou d’une autre
 personne morale de droit public d’en inspecter les archives.
 2. Bibliothèque cantonale et universitaire
@@ -281,9 +310,11 @@ consultation dont la durée est adaptée aux besoins mais qui ne peut
 dépasser cent ans.
 Art. 24
 Décentralisation
-1 La Bibliothèque se compose d’une bibliothèque centrale et de
+La Bibliothèque se compose d’une bibliothèque centrale et de
 bibliothèques décentralisées, sises à l’Université.
 2 La Bibliothèque peut offrir des services décentralisés.
+1
+
 Art. 25
 
 Relations avec l’Université
@@ -292,8 +323,11 @@ La Bibliothèque tient compte, dans son organisation et ses prestations de
 services, des nécessités de l’enseignement universitaire et de la recherche
 scientifique.
 Art. 26
+
 b) Modalités de la décentralisation
+
 1 Les modalités de la décentralisation doivent préserver l’identité de la
+
 Bibliothèque comme centre de documentation à vocation générale ; elles
 tiennent compte des spécificités respectives des bibliothèques
 décentralisées.
@@ -301,8 +335,11 @@ décentralisées.
 restreint d’emplacements.
 Art. 27
 c) Gestion des bibliothèques sises à l’Université
-1 Toutes les bibliothèques sont gérées selon les mêmes principes
+Toutes les bibliothèques sont gérées selon les mêmes principes
 bibliothéconomiques fixés par le directeur de la Bibliothèque.
+
+1
+
 7
 
 Institutions culturelles de l'Etat – L
@@ -322,12 +359,16 @@ de l’Université.
 3. Conservatoire
 Art. 29
 But
-Le Conservatoire a pour but l’enseignement de la musique chorale et
-instrumentale à tous les degrés, et celui de la danse et de l’art dramatique.
+Le Conservatoire a pour but l’enseignement de la musique vocale et
+instrumentale, de la danse et de l’art dramatique aux degrés amateur et
+préprofessionnel.
 Art. 30
+
 Décentralisation
+
 1 L’enseignement du Conservatoire est décentralisé dans chaque district.
 2 L’organisation territoriale relève de la Direction, qui décide sur le préavis
+
 de la commission.
 Art. 31
 Organisation
@@ -339,13 +380,16 @@ Etudes
 L’admission des élèves, les promotions, les examens et la délivrance des
 diplômes sont régis par des dispositions édictées par le Conseil d’Etat.
 Art. 33
+
 Financement
+
 1 Les charges du Conservatoire sont réparties par moitiés entre l’Etat et les
+
 communes. L’Etat supporte toutefois seul les charges relatives aux élèves
 domiciliés hors du canton.
 2 La part de chaque commune est calculée en fonction du nombre et de la
-durée des leçons prises par les jeunes élèves non professionnels domiciliés
-sur son territoire. Le Conseil d’Etat définit la notion de jeune élève.
+durée des leçons prises par les jeunes élèves domiciliés sur son territoire.
+Le Conseil d’Etat définit la notion de jeune élève.
 
 8
 
@@ -366,8 +410,11 @@ Le statut des professeurs du Conservatoire est régi par les dispositions
 applicables aux professeurs de l’enseignement secondaire supérieur. Les
 articles 35 à 37 demeurent réservés.
 Art. 35
+
 b) Portée de l’engagement
+
 1 Le professeur engagé ne peut pas prétendre au strict maintien du nombre
+
 d’heures d’enseignement fixé dans le contrat si la réduction est due à une
 diminution du nombre de ses élèves. Toutefois, la direction du
 Conservatoire doit veiller à lui attribuer en priorité, dans la mesure du
