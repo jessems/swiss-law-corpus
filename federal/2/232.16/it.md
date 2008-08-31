@@ -4,8 +4,8 @@ sr: "232.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/862_862_862"
 title: "Legge federale del 20 marzo 1975 sulla protezione delle novità vegetali"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20080801-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/862_862_862/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-862_862_862-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla protezione delle novità vegetali1
 
 232.16
 
-del 20 marzo 1975 (Stato 1° agosto 2008)
+del 20 marzo 1975 (Stato 1° settembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale2;3
@@ -22,37 +22,38 @@ visto il messaggio del Consiglio federale del 15 maggio 19744,
 decreta:
 
 Capitolo I. Disposizioni generali
-Sezione I. Campo d’applicazione
-Art. 1
+...5
+Art. 16
 
-Campo d’applicazione materiale
+Oggetto
 
-1 La creazione di nuove varietà vegetali (varietà) è protetta nei limiti della Conven-
+La presente legge disciplina la protezione delle nuove varietà in esecuzione della
+Convenzione internazionale del 2 dicembre 19617 per la protezione delle novità
+vegetali.
+Art. 28
 
-zione internazionale del 2 dicembre 19615 «per la protezione delle nuove piante
-(Convenzione)», come pure della presente legge e delle prescrizioni d’esecuzione.
-2 Il termine varietà si applica a qualsiasi cultivar, clone, linea, ceppo e ibrido, indi-
+Definizioni
 
-pendentemente dall’origine artificiale o naturale della varietà iniziale da cui procede.
-3 La nuova varietà protetta è determinata dalla sua descrizione ufficiale e dalla sua
+1 Per varietà s’intende una comunità vegetale all’interno di un unico taxon botanico
 
-presenza nella collezione di riferimento del servizio di controllo.
-Art. 2
-
-Campo d’applicazione personale
-
-1 I diritti derivanti dalla presente legge spettano a:
-
+del grado più basso conosciuto il quale può essere:
 a.
 
-i cittadini svizzeri e le persone aventi domicilio o sede in Svizzera;
+definito mediante le caratteristiche risultanti da un determinato genotipo o da
+una determinata combinazione di genotipi;
 
 b.
 
-i cittadini di un altro Stato dell’Unione internazionale per la protezione delle
-novità vegetali (Stato dell’Unione), se questo protegge varietà della stessa
-specie o se la varietà appartiene a una specie citata nell’elenco di cui all’articolo 4 capoverso 3 della Convenzione6.
+distinto almeno per una delle caratteristiche di cui alla lettera a da ogni altra
+comunità vegetale; e
 
+c.
+
+considerato un’unità, data la sua idoneità a moltiplicarsi senza alterazioni.
+
+2 Una varietà s’intende derivata essenzialmente da un’altra varietà (varietà iniziale)
+
+quando:
 RU 1977 862
 1
 Nuovo tit. giusta il n. I della LF del 10 ott. 1980, in vigore dal 5 apr. 1983
@@ -66,10 +67,16 @@ Nuovo testo giusta il n. 12 dell’all. della L del 24 mar. 2000 sul foro, in vi
 4
 FF 1974 I 1399
 5
-RS 0.232.161. Vedi anche la convenzione riveduta a Ginevra il 10 nov. 1972 e il
-23 ott. 1978 (RS 0.232.162).
+Abrogata dall'art. 2 n. 1 del DF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 6
-Vedi anche l’art. 4 cpv. 2 della convenzione riveduta nel 1972 e nel 1978 (RS 0.232.162).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+7
+RS 0.232.161/.163
+8
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 
 1
 
@@ -77,10 +84,24 @@ Vedi anche l’art. 4 cpv. 2 della convenzione riveduta nel 1972 e nel 1978 (RS 
 
 Proprietà intellettuale
 
-2 Sono parificati agli Stati dell’Unione gli Stati che concedono la reciprocità alla
-Svizzera. Le persone aventi domicilio o sede in uno di questi Stati sono trattate come
-i cittadini.
+a.
 
+è derivata in maniera preponderante dalla varietà iniziale o da una varietà
+che a sua volta proviene in maniera preponderante dalla varietà iniziale;
+
+b.
+
+si distingue nettamente dalla varietà iniziale; e
+
+c.
+
+a prescindere dalle differenze risultanti dal processo di derivazione, corrisponde alla varietà iniziale nelle caratteristiche essenziali riconducibili al
+genotipo o alla combinazione di genotipi della varietà iniziale.
+
+3 Per materiale di riproduzione o moltiplicazione s’intendono le sementi, i tuberi-
+
+seme, i nesti, i portainnesto e tutte le altri parti di piante, compreso il materiale prodotto in vitro, che sono previsti per la moltiplicazione, la semina, l’impianto o il
+reimpianto di una coltura.
 Art. 3
 
 Mandatario in Svizzera
@@ -100,80 +121,170 @@ possono invocare le disposizioni del testo, ratificato da ultimo dalla Svizzera,
 convenzioni multilaterali, se siffatte disposizioni sono più favorevoli di quelle della
 presente legge.
 
-Sezione II. Condizioni per la protezione delle varietà
+Capitolo Ia: Protezione delle varietà9
+Sezione I:10 Effetti della protezione delle varietà
 Art. 5
 
-Varietà suscettibili di protezione
+Principio
 
-1 La protezione è ammessa e dev’essere concessa per le varietà nuove, stabili e suf-
+1 La protezione delle varietà garantisce che nessuno, senza il consenso del suo
 
-ficientemente omogenee; esse devono inoltre appartenere a un genere o a una specie
-che il Consiglio federale ha iscritto nell’elenco delle specie.
-2 È nuova la varietà che si distingue nettamente, per una o più caratteristiche impor-
+titolare, possa:
 
-tanti, da qualsiasi altra varietà l’esistenza della quale, al momento in cui è chiesta la
-protezione, è notoria.
-3 Il fatto che una varietà sia di per sé notoria non ne infirma il carattere di novità, a
-
-meno che essa, al momento in cui è chiesta la protezione, con l’accordo del costitutore o del suo avente causa, non sia già stata offerta o commercializzata in Svizzera
-o, da oltre quattro anni, all’estero. Il Consiglio federale può, per alcuni generi o
-specie, prolungare questo termine a sei anni al massimo.7
-Art. 6
-
-Denominazione della varietà
-
-1 La varietà dev’essere designata con una denominazione.
-2 La denominazione non deve:
-
-a.
-
-7
+9
+10
 
 2
 
-indurre in errore, né poter essere confusa con un’altra denominazione depositata o registrata in uno Stato dell’Unione per una varietà della stessa specie
-botanica o di un’altra vicina;
-Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 5 apr. 1983
-(RU 1983 269 270; FF 1980 I 1150).
+a.
 
-Protezione delle novità vegetali – LF
-
-232.16
+produrre, moltiplicare o preparare a scopo di riproduzione o moltiplicazione,
 
 b.
 
-essere contraria all’ordine pubblico, ai buoni costumi, al diritto federale o
-alle convenzioni internazionali;
+offrire,
 
 c.
 
-essere composta unicamente di cifre.
+vendere o distribuire in altro modo,
 
-3 Se la stessa varietà è già stata depositata o registrata in un altro Stato dell’Unione,
+d.
 
-dev’essere ripresa la denominazione quivi impiegata salvo se inadatta per motivi
-linguistici o d’altra natura.
+esportare o importare e
+
+Introdotto dall'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Originaria Sez. II del Cap. I. Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in
+vigore dal 1° set. 2008 (RU 2008 3897 3908; FF 2004 3723).
+
+Protezione delle novità vegetali. LF
+
+e.
+
+232.16
+
+conservare per uno degli scopi menzionati nelle lettere a–d,
+
+materiale di riproduzione o moltiplicazione della varietà protetta.
+2 Il capoverso 1 si applica pure a:
+
+a.
+
+varietà derivate essenzialmente dalla varietà protetta, nella misura in cui la
+varietà protetta, a sua volta, non sia essenzialmente una varietà derivata;
+
+b.
+
+varietà che non si distinguono chiaramente dalla varietà protetta;
+
+c.
+
+varietà la cui produzione richiede l’utilizzazione costante della varietà protetta;
+
+d.
+
+prodotto del raccolto della varietà protetta o di una varietà di cui alle lettere a–c, se, per la sua produzione, è stato utilizzato materiale di riproduzione o moltiplicazione senza il consenso del titolare della protezione della
+varietà e questi non aveva un’adeguata opportunità per far valere il suo
+diritto riguardo a tale utilizzazione.
+
+Art. 6
+
+Eccezioni
+
+Il consenso del titolare della protezione della varietà non è necessario per operazioni
+di cui all’articolo 5:
+a.
+
+in ambito privato a scopi non commerciali;
+
+b.
+
+a fini sperimentali;
+
+c.
+
+allo scopo di creare nuove varietà mediante una varietà protetta, nonché per
+operazioni menzionate nell’articolo 5 capoverso 1 riguardanti queste varietà,
+tranne nel caso in cui si tratti di varietà di cui all’articolo 5 capoverso 2 lettere a–c.
+
 Art. 7
 
-Marchio
+Privilegio degli agricoltori
 
-1 Oltre alla denominazione, per la stessa varietà può essere impiegato un marchio di
+1 Gli agricoltori che hanno acquistato dal titolare della protezione della varietà o con
 
-dicitura diversa.
-2 Il depositante, se notifica una denominazione di varietà che corrisponde o può
+il suo consenso materiale di riproduzione o moltiplicazione di una varietà agricola
+protetta possono moltiplicare nella propria azienda il prodotto del raccolto ivi ottenuto mediante la coltivazione di questo materiale.
+2 Il Consiglio federale stabilisce le specie vegetali che beneficiano del privilegio
 
-essere confusa col marchio registrato per questa o per un’altra varietà della stessa
-specie botanica o di un’altra vicina, non può più far valere un diritto derivante dal
-marchio, nei limiti della protezione risultante dalla denominazione della varietà, dal
-momento in cui ha ottenuto la protezione della varietà in uno Stato dell’Unione.
+degli agricoltori; a tale proposito considera in particolare la loro importanza quale
+materia prima per le derrate alimentari e i foraggi.
 Art. 8
 
-Uso della denominazione della varietà
+Nullità di intese
 
-1 Chiunque offre o commercializza il materiale di riproduzione o moltiplicazione
+Le intese contrattuali che limitano o sopprimono le eccezioni alla protezione delle
+varietà previste negli articoli 6 e 7 sono nulle.
 
-d’una varietà protetta deve usare la denominazione della varietà anche dopo la scadenza della protezione.
-2 Sono riservati i diritti di terzi.
+3
+
+232.16
+Art. 8a
+
+Proprietà intellettuale
+
+Esaurimento della protezione delle varietà
+
+1 La protezione delle varietà di cui all’articolo 5 è esaurita quando il materiale è
+
+venduto o distribuito in altro modo dal titolare della protezione della varietà o con il
+suo consenso.
+2 La protezione delle varietà non è esaurita se:
+
+a.
+
+si procede a una nuova riproduzione o moltiplicazione della relativa varietà
+senza che, al momento della consegna, il materiale fosse destinato a tale
+scopo;
+
+b.
+
+vi è stata un’esportazione di materiale della varietà in un Paese che non protegge le varietà della relativa specie e il materiale esportato non è destinato
+al consumo finale.
+
+Sezione II:11 Varietà suscettibili di protezione
+Art. 8b
+1 La protezione è concessa a tutte le varietà nuove, distinguibili, omogenee e stabili.
+2 La varietà è nuova se non è stato venduto o consegnato in altro modo dal costitu-
+
+tore o con il suo consenso, a fini di utilizzazione della varietà, alcun materiale di
+riproduzione o moltiplicazione o prodotto del raccolto della varietà in Svizzera per
+più di un anno e all’estero per più di quattro anni prima del deposito della domanda
+di protezione della varietà. Per gli alberi e le viti venduti o consegnati in altro modo
+all’estero il termine è di sei anni.
+3 La varietà è distinguibile se si contraddistingue chiaramente da qualsiasi altra
+
+varietà la cui esistenza è generalmente nota al momento in cui è depositata la
+domanda di protezione.
+4 La varietà è omogenea se, a prescindere da differenze prevedibili legate alle parti-
+
+colarità della sua riproduzione o moltiplicazione, è sufficientemente uniforme nelle
+sue caratteristiche essenziali.
+5 La varietà è stabile se le sue caratteristiche essenziali rimangono inalterate dopo
+
+diverse riproduzioni o moltiplicazioni successive o, nel caso di un particolare ciclo
+di riproduzione o moltiplicazione, alla fine di ogni ciclo.
+
+11
+
+4
+
+Introdotta dall'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+Protezione delle novità vegetali. LF
+
+232.16
 
 Sezione III. Diritto alla protezione
 Art. 9
@@ -182,7 +293,7 @@ Principio
 
 1 Il diritto alla protezione di una varietà spetta al costitutore o al suo avente causa.
 
-Gli articoli 332 del Codice delle obbligazioni8 e 16 della legge federale del 30 giugno 19279 sull’ordinamento dei funzionari federali sono applicabili per analogia.
+L’articolo 332 del Codice delle obbligazioni12 è applicabile per analogia.13
 2 Se più persone hanno creato insieme una varietà, il diritto spetta loro in comune.
 3 Se la varietà è stata creata da più persone indipendentemente l’una dall’altra, il
 diritto spetta a quella che può invocare un deposito anteriore, ovvero un deposito che
@@ -194,150 +305,173 @@ Posizione del depositante
 
 Il depositante di una varietà è, fino a prova del contrario, legittimato a chiedere la
 protezione.
-8
-9
-
-RS 220
-[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853,
-2001 894 art. 39 cpv. 1 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]. Vedi ora la L del
-24 mar. 2000 sul personale federale (RS 172.220.1).
-
-3
-
-232.16
-Art. 11
-
-Proprietà intellettuale
+Art. 1114
 
 Diritto di priorità
 
 1 Chiunque deposita una varietà entro dodici mesi a decorrere dal momento in cui
 
-egli stesso o il suo avente causa ha depositato regolarmente la prima domanda in un
-altro Stato dell’Unione fruisce di un diritto di priorità per il primo deposito. In tal
-caso non sono opponibili al secondo deposito i fatti sopravvenuti posteriormente al
-primo deposito.
+egli stesso o il suo dante causa ha depositato regolarmente la prima domanda
+all’estero fruisce di un diritto di priorità per il primo deposito. In tal caso non sono
+opponibili al secondo deposito i fatti sopravvenuti posteriormente al primo deposito.
 2 Il diritto di priorità dev’essere rivendicato al momento del deposito della varietà.
 
-Copie autenticate dei documenti che compongono la prima domanda devono essere
-presentate all’Ufficio entro il termine di tre mesi. Non verificandosi queste premesse, il diritto di priorità è perento.
+L’Ufficio può esigere i documenti che comprovano il deposito della prima domanda.
 
-Sezione IV. Effetti della protezione delle varietà
+Sezione IV:15 Denominazione della varietà e marchi
 Art. 12
 
-In generale
+Denominazione della varietà
 
-1 Per effetto della protezione delle varietà nessuno può, senza l’autorizzazione del
+1 La varietà dev’essere provvista di una denominazione.
+2 La denominazione della varietà non può:
 
-possessore del titolo di protezione, produrre ai fini di smercio commerciale materiale
-di riproduzione o moltiplicazione della varietà protetta, né offrirlo sul mercato o
-commercializzarlo.
-2 È materiale di riproduzione o moltiplicazione per la produzione di piante:
-
-a.
-
-il materiale riprodotto per via generativa (sementi, frutti ecc.);
-
-b.
-
-il materiale moltiplicato per via vegetativa (piante o parti di piante come
-talee, tuberi, bulbi ecc.).
-
-3 Il materiale di riproduzione o moltiplicazione di una varietà protetta può essere
-
-impiegato per la creazione o lo smercio di una nuova varietà senza l’autorizzazione
-del costitutore o del suo avente causa. L’autorizzazione è nondimeno necessaria se il
-materiale di riproduzione o moltiplicazione della varietà protetta dev’essere reiteratamente impiegato per la creazione della nuova varietà.
-Art. 13
-
-Piante ornamentali
-
-1 Senza
-
-l’autorizzazione del possessore del titolo di protezione, nessuno può,
-mediante moltiplicazione vegetativa, produrre commercialmente piante ornamentali
-o fiori recisi con piante o parti di piante abitualmente messe in commercio a scopi
-diversi dalla moltiplicazione.
-
-2 Il Consiglio federale può, per singole specie di piante ornamentali, estendere que-
-
-sta protezione fino al prodotto commercializzato, se lo esigono gli interessi del
-possessore del titolo di protezione. In tal caso la protezione ampliata è limitata al
-titolare svizzero e ai cittadini degli Stati che concedono un diritto uguale.
-
-4
-
-Protezione delle novità vegetali – LF
-
-232.16
-
-Sezione V. Modificazioni nell’esistenza della protezione
-Art. 14
-
-Scadenza della durata di protezione
-
-La protezione termina alla fine del ventesimo anno civile successivo al rilascio del
-titolo. Il Consiglio federale può, per singole specie e piante, prorogare la protezione
-fino a venticinque anni al massimo.
-Art. 15
-
-Estinzione prematura
-
-1 Il titolo di protezione si estingue se:
+12
+13
+14
+15
 
 a.
 
-il titolare vi rinuncia mediante dichiarazione scritta all’Ufficio;
+essere fuorviante o confondibile con un’altra denominazione depositata o
+iscritta in uno Stato o in un’organizzazione interstatale che fa parte dell’Unione internazionale per la protezione delle novità vegetali, per una varietà della stessa specie o di una specie botanica affine;
 
 b.
 
-una tassa annuale scaduta non è pagata in tempo utile.
+violare l’ordine pubblico, i buoni costumi, il diritto federale o i trattati internazionali;
 
-2 La rinuncia può essere revocata finché l’Ufficio non l’ha pubblicata.
-
-Art. 16
-
-Dichiarazione di nullità
-
-1 A domanda, il giudice dichiara nullo il titolo di protezione se è accertato che la
-
-varietà non è nuova o è già protetta in seguito a un deposito anteriore o ad un deposito che fruisce di una priorità anteriore.
-2 Ha diritto all’azione chiunque dimostri interesse alla dichiarazione di nullità.
-3 Se il titolo di protezione è stato rilasciato con riconoscimento della priorità derivata
-
-da un deposito all’estero, senza che sia tuttavia stato ottenuto il titolo estero, il
-possessore del titolo è tenuto a specificare e a documentare i motivi per cui il titolo
-estero non è stato rilasciato. In caso di rifiuto, il giudice decide secondo libero
-apprezzamento.
-Art. 17
-
-Revoca
-
-1 L’Ufficio revoca il titolo di protezione se il possessore:
-
-a.
-
-non è in grado di presentare il materiale di riproduzione o moltiplicazione
-che permetta di ottenere la nuova varietà con le caratteristiche morfologiche
-e fisiologiche definite al momento in cui è stato rilasciato il titolo di protezione;
-
-b.
-
-non presenta, entro il termine prescritto dall’Ufficio e dopo intimazione, il
-materiale di riproduzione o moltiplicazione, i documenti e le informazioni
-necessari al controllo della nuova varietà o non permette la verifica dei
-provvedimenti presi per conservare la varietà.
-
-2 La revoca del titolo di protezione diviene efficace con l’iscrizione nel registro dei
-titoli di protezione delle varietà.
+RS 220
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 
 5
 
 232.16
+c.
 
 Proprietà intellettuale
 
-Sezione VI. Modificazioni concernenti il diritto al rilascio del titolo
+consistere unicamente in cifre, tranne nel caso in cui la denominazione
+mediante cifre sia una prassi consolidata per le varietà.
+
+3 Se la stessa varietà è già stata depositata o iscritta in uno Stato o un’organizzazione
+
+interstatale di cui al capoverso 2 lettera a, la denominazione della varietà ivi utilizzata va ripresa, sempre che non risulti inadeguata per motivi linguistici o per altri
+motivi.
+Art. 13
+
+Utilizzazione della denominazione della varietà
+
+1 Chi offre o commercializza professionalmente materiale di riproduzione o moltipli-
+
+cazione deve utilizzare la denominazione della varietà anche qualora la durata della
+protezione sia scaduta.
+2 Sono fatti salvi i diritti di terzi.
+
+Art. 13a
+
+Modifica della denominazione della varietà
+
+Una volta rilasciata la protezione della varietà, l’Ufficio può modificare la denominazione della varietà soltanto:
+a.
+
+sulla base di una sentenza passata in giudicato;
+
+b.
+
+se un terzo rende verosimile un diritto contrario e il titolare della protezione
+acconsente alla modifica.
+
+Art. 13b
+
+Marchio
+
+Una varietà protetta può essere messa in commercio anche con un marchio o un’altra
+denominazione commerciale che si distingue nettamente dalla denominazione della
+varietà. A questo riguardo, la denominazione della varietà dev’essere chiaramente
+riconoscibile.
+
+Sezione V: Modifiche nell'esistenza della protezione
+Art. 1416
+
+Scadenza della durata di protezione
+
+La protezione della varietà termina alla fine del 25° anno civile successivo al suo
+rilascio, ma per varietà di viti e specie arboree alla fine del 30°.
+Art. 15
+
+Estinzione prematura
+
+1 Il titolo di protezione della varietà si estingue se il titolare vi rinuncia mediante
+
+dichiarazione scritta all’Ufficio.17
+2 La rinuncia può essere revocata finché l’Ufficio non l’ha pubblicata.
+16
+17
+
+6
+
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+Protezione delle novità vegetali. LF
+
+Art. 16
+
+232.16
+
+Dichiarazione di nullità
+
+1 Su istanza, il giudice dichiara nullo il titolo di protezione se è accertato che:
+
+a.
+
+al momento del rilascio della protezione, la varietà non era nuova o non era
+distinguibile;
+
+b.
+
+al momento del rilascio della protezione, la varietà non era omogenea o non
+era stabile e il rilascio della protezione era avvenuto essenzialmente sulla
+base delle informazioni fornite dal richiedente e dei documenti presentati;
+
+c.
+
+la protezione della varietà era stata rilasciata a un non avente diritto e questi
+non l’ha trasferita all’avente diritto.18
+
+2 Ha diritto all’azione chiunque dimostri interesse alla dichiarazione di nullità.
+3 ...19
+
+Art. 17
+
+Revoca
+
+1 Il titolo di protezione della varietà è revocato dall’Ufficio se:
+
+a.
+
+il titolare non presenta, entro il termine prescritto dall’Ufficio e dopo intimazione, il materiale di riproduzione o moltiplicazione, i documenti e le informazioni necessari al controllo;
+
+b.
+
+il titolare non paga l’emolumento annuo nemmeno dopo l’avvenuta intimazione;
+
+c.
+
+si constata che la varietà non è più omogenea o non è più stabile.20
+
+2 La revoca del titolo di protezione diviene efficace con l’iscrizione nel registro dei
+
+titoli di protezione delle varietà.
+
+Sezione VI: Modifiche concernenti il diritto al rilascio del titolo
 di protezione e il diritto alla protezione delle varietà
 Art. 18
 
@@ -349,7 +483,24 @@ ribile e suscettibile tutto o in parte.
 2 All’acquirente in buona fede di diritti alla protezione, i diritti dei terzi sono oppo-
 
 nibili soltanto se iscritti nel registro dei titoli di protezione delle varietà.
+
+18
+19
+20
+
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Abrogato dall'art. 2 n. 1 del DF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+7
+
+232.16
 Art. 19
+
+Proprietà intellettuale
 
 Cessione
 
@@ -370,12 +521,12 @@ Espropriazione
 l’espropriazione totale o parziale del titolo di protezione.
 2 L’espropriato ha diritto a indennità piena. In caso di contestazione, essa è stabilita
 
-dal Tribunale federale. Il capo II della legge federale del 20 giugno 193010 sull’espropriazione è applicabile per analogia.
+dal Tribunale federale. Il capo II della legge federale del 20 giugno 193021 sull’espropriazione è applicabile per analogia.
 
-Sezione VII. Licenze
+Sezione VII: Licenze
 Art. 21
 
-Concessione di licenze in generale
+Concessione contrattuale di licenze22
 
 1 Il possessore del titolo di protezione può autorizzare terzi a utilizzare la varietà
 
@@ -384,77 +535,111 @@ licenza può essere concessa solo con il consenso di tutti gli interessati.
 2 All’acquirente in buona fede di diritti sul titolo di protezione le licenze sono oppo-
 
 nibili soltanto se iscritte nel registro dei titoli della protezione delle varietà.
+Art. 2223
 
-10
+Licenza d’interesse pubblico
 
-6
+Se richiesto dall’interesse pubblico, la persona la cui domanda di licenza è stata
+respinta senza sufficienti motivi dal titolare della protezione della varietà può rivolgersi al giudice per ottenere una licenza non esclusiva e non trasferibile.
+Art. 22a24
+
+Licenza per brevetto dipendente
+
+1 Se il brevetto relativo a un’invenzione che concerne materiale biologico non può
+
+essere utilizzato senza violare un diritto di protezione della varietà rilasciato precedentemente, il titolare del brevetto ha diritto a una licenza non esclusiva nella
+21
+22
+23
+24
+
+8
 
 RS 711
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Introdotto dall'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 
-Protezione delle novità vegetali – LF
-
-Art. 22
+Protezione delle novità vegetali. LF
 
 232.16
 
-Licenza imposta
+misura necessaria all’utilizzazione del suo brevetto, sempre che l’invenzione rappresenti un progresso rilevante di notevole importanza economica rispetto alla varietà
+vegetale protetta.
+2 In compenso, il titolare della protezione della varietà può esigere che il titolare del
 
-1 Se il possessore del titolo di protezione ha respinto senza motivi sufficienti una
+brevetto gli rilasci una licenza per l’utilizzazione del suo diritto di brevetto.
+Art. 22b25
 
-domanda di licenza, il richiedente può promuovere davanti al giudice l’azione per la
-concessione della licenza. La licenza può essere imposta soltanto se l’interesse
-pubblico lo esiga.
-2 Il giudice determina la portata e la durata della licenza, come pure l’indennità da
+Procedura giudiziaria
 
-pagare. La licenza imposta non può essere esclusiva e non è trasferibile.
-3 Se l’azione appare fondata, il giudice, udito il convenuto e riservata la sentenza
+1 Le licenze secondo gli articoli 22 e 22a sono rilasciate se gli sforzi del richiedente
 
-definitiva, può concedere la licenza all’attore che ne faccia domanda e presti al convenuto adeguate garanzie.
+per ottenere una licenza contrattuale ad adeguate condizioni di mercato entro un
+adeguato termine sono rimasti infruttuosi. Simili sforzi non sono necessari in caso di
+emergenza nazionale o di assoluta urgenza.
+2 Portata e durata delle licenze sono limitate allo scopo per il quale le licenze sono
 
-Capitolo II. Organizzazione e procedura
-Sezione I. Organizzazione e competenze
-Art. 23
+state concesse.
+3 Le licenze possono essere trasferite solo con la parte dell’azienda a cui si riferisce
+
+la loro utilizzazione. Ciò vale anche per le sottolicenze.
+4 Le licenze sono rilasciate prevalentemente per l’approvvigionamento del mercato
+
+interno.
+5 A richiesta, il giudice revoca la licenza all’avente diritto se le circostanze che
+
+hanno portato al suo rilascio non sono più date e non vi è da prevedere che si verifichino nuovamente. È fatta salva un’adeguata protezione dei legittimi interessi dell’avente diritto.
+6 Il titolare della protezione della varietà ha diritto a un adeguato compenso. Nel cal-
+
+colo sono considerate le circostanze del singolo caso e il valore economico della
+licenza.
+7 Il giudice decide circa il rilascio e la revoca della licenza, la sua portata e durata
+
+nonché il compenso da versare.
+8 Se l’azione appare giustificata, il giudice può, dopo aver sentito il convenuto, con-
+
+cedere la licenza con riserva della decisione definitiva, se l’attore lo richiede e fornisce al convenuto un’adeguata garanzia.
+
+Capitolo II: Organizzazione e procedura
+Sezione I: Organizzazione e competenze
+Art. 2326
 
 Ufficio della protezione delle varietà
 
-L’Ufficio è aggregato all’Ufficio dell’agricoltura11 del Dipartimento federale
-dell’economia12. A meno che la presente legge non disponga altrimenti, l’Ufficio è
-competente per il rilascio del titolo di protezione e per tutte le questioni connesse.
-Art. 24
+Salvo che la presente legge non disponga altrimenti, l’Ufficio è competente per il
+rilascio del titolo di protezione e per tutte le questioni connesse.
+25
+26
 
-Servizio incaricato dell’esame
+Introdotto dall'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 
-1 Il compito di esaminare se la varietà sia nuova, sufficientemente omogenea e stabi-
-
-le spetta alle stazioni federali di ricerca. Se si tratta di loro proprie novità vegetali,
-l’Ufficio affida il compito ad un altro servizio appropriato. Sono riservati gli accordi
-internazionali giusta l’articolo 30 capoverso 2 della Convenzione13.
-2 Con l’approvazione dell’Ufficio, il servizio incaricato dell’esame può far capo alla
-
-collaborazione di periti esterni e tener conto dei risultati di esami svolti all’estero.
-Art. 2514
-
-11
-
-12
-13
-14
-
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato).
-Nuova demominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Vedi anche l’art. 29 della convenzione riveduta nel 1972 e nel 1978 (RS 0.232.162)
-Abrogato dal n. 24 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-in vigore dal 1° gen. 2007 (RS 173.32).
-
-7
+9
 
 232.16
 
 Proprietà intellettuale
 
-Sezione II. Deposito della domanda e esame della varietà
+Art. 2427
+
+Servizio incaricato dell’esame
+
+1 L’Ufficio affida a una stazione federale di ricerche agrarie o a un altro servizio
+
+appropriato il compito di esaminare se la varietà è distinguibile, omogenea e stabile.
+2 L’Ufficio può riconoscere i risultati di esami condotti da servizi esteri, sempre che
+
+i loro metodi d’esame siano conformi alle esigenze della presente legge e alle disposizioni che ne derivano.
+Art. 2528
+
+Sezione II: Deposito della domanda, esame della varietà e rilascio della
+protezione della varietà29
 Art. 26
 
 Forma della domanda e data del deposito
@@ -485,6 +670,13 @@ Pubblicazione della domanda
 
 domanda depositata regolarmente è pubblicata dall’Ufficio. Devono per lo
 meno essere pubblicati:
+
+27
+28
+29
+
+10
+
 a.
 
 la data del deposito;
@@ -504,8 +696,18 @@ la proposta per la denominazione della varietà;
 e.
 
 il genere o la specie cui appartiene la varietà;
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Abrogato dal n. 24 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+Protezione delle novità vegetali. LF
 
 f.
+
+232.16
 
 all’occorrenza, il Paese e la data di priorità.
 
@@ -522,36 +724,28 @@ tro il deposito della domanda. Le obiezioni devono essere presentate per scritto
 motivate. I documenti e le piante probatori devono essere allegati o indicati.
 2 Le obiezioni possono fondarsi soltanto sull’allegazione che la varietà depositata
 
-non è suscettibile di protezione secondo l’articolo 5 o che la denominazione non è
-ammissibile secondo l’articolo 6.
+non è suscettibile di protezione secondo l’articolo 8b o che la denominazione non è
+ammissibile secondo l’articolo 12.30
 3 Il depositante può esprimersi sulle obiezioni. Deve dichiarare se mantiene, modi-
 
 fica o ritira la domanda.
-
-8
-
-Protezione delle novità vegetali – LF
-
-Art. 30
-
-232.16
+Art. 3031
 
 Esame della varietà
 
-1 Dopo
-
-la pubblicazione, l’Ufficio trasmette la domanda al servizio incaricato
-dell’esame della varietà e lo informa delle eventuali obiezioni.
-
-2 Entro il termine prescritto, il depositante trasmette al servizio incaricato dell’esame
+1 Entro il termine prescritto, il depositante trasmette al servizio incaricato dell’esame
 
 il materiale di riproduzione o moltiplicazione indispensabile e gli fornisce tutte le
-informazioni necessarie, autorizzandolo a verificarle. Il costitutore o il suo avente
-causa che rivendica la priorità del deposito deve fornire il materiale di riproduzione
-o moltiplicazione entro quattro anni dalla scadenza del termine di priorità.
+informazioni necessarie, autorizzandolo a verificarle. Il depositante che rivendica la
+priorità del deposito secondo l’articolo 11 deve fornire il materiale di riproduzione o
+moltiplicazione entro due anni dalla scadenza del termine di priorità.
+2 Il servizio incaricato dell’esame raccoglie i risultati in un rapporto d’esame. Se la
+
+varietà è suscettibile di protezione, ne descrive le caratteristiche in una descrizione
+ufficiale della varietà.
 3 Se il servizio incaricato dell’esame sottopone la varietà a prove di coltura, il depo-
 
-sitante ha diritto di seguire le prove sul posto e di esprimersi sui risultati dell’esame.
+sitante ha diritto di seguire le prove sul posto e di esprimersi sui risultati dell’esame
 Art. 31
 
 Concessione della protezione
@@ -566,7 +760,28 @@ titolo di protezione della varietà nel registro. Come titolo di protezione, il 
 
 l’avente diritto.
 
-Sezione III. Registro dei titoli di protezione, pubblicazioni e tasse
+30
+31
+
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+11
+
+232.16
+
+Proprietà intellettuale
+
+Art. 31a32
+
+Titolo estero di protezione delle varietà
+
+Il Consiglio federale disciplina il riconoscimento di titoli di protezione delle varietà
+rilasciati da Stati con esigenze comparabili.
+
+Sezione III: Registro dei titoli di protezione, pubblicazioni e tasse
 Art. 32
 
 Contenuto del registro
@@ -600,17 +815,10 @@ f.
 
 all’occorrenza, il Paese e la data di priorità.
 
-2 Sono inoltre iscritte tutte le modificazioni inerenti all’esistenza del titolo di pro-
+2 Sono inoltre iscritte tutte le modifiche inerenti all’esistenza del titolo di protezione
 
-tezione o al diritto alla protezione. I tribunali trasmettono gratuitamente all’Ufficio
-una copia integrale delle sentenze passate in giudicato riferentesi a siffatte modificazioni.
-
-9
-
-232.16
-
-Proprietà intellettuale
-
+o al diritto alla protezione. I tribunali trasmettono gratuitamente all’Ufficio una
+copia integrale delle sentenze passate in giudicato riferentesi a siffatte modifiche.
 3 L’Ufficio, previa comunicazione al possessore del titolo di protezione, può com-
 
 pletare la descrizione di una varietà se la descrizione di un’altra varietà lo rende
@@ -632,7 +840,19 @@ suo contenuto e chiedere estratti.
 2 I documenti del registro, eccetto il rapporto del servizio incaricato dell’esame, sono
 
 confidenziali. I terzi possono prenderne visione soltanto con il consenso del possessore del titolo di protezione. Ai tribunali non occorre tale consenso.
+
+32
+
+12
+
+Introdotto dall'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+Protezione delle novità vegetali. LF
+
 Art. 35
+
+232.16
 
 Conservazione degli atti
 
@@ -662,26 +882,19 @@ le tasse annuali per la durata della protezione.
 come pure sui termini di pagamento. Esso può dichiarare tassabili altre prestazioni
 dei servizi incaricati della protezione delle varietà.
 
-Capitolo III. Protezione di diritto civile
-Sezione I. Pretese
+Capitolo III: Protezione di diritto civile
+...33
 Art. 37
 
-Azione per cessazione dell’atto, per soppressione dello stato di fatto
-e per risarcimerito di danni
+Azione per cessazione dell’atto e per soppressione dello stato
+di fatto 34
 
 1 Chiunque è minacciato o leso nel suo diritto derivante dal titolo di protezione o nel
 
 suo diritto alla denominazione della varietà può domandare la cessazione dell’atto o
 la soppressione dello stato di fatto illeciti.
-10
+2 ...35
 
-Protezione delle novità vegetali – LF
-
-232.16
-
-2 Se vi è colpa, la parte lesa ha inoltre diritto al risarcimento; l’ammontare del risar-
-
-cimento non dev’essere necessariamente indicato nelle conclusioni della domanda.
 Art. 38
 
 Diritto d’azione prima del rilascio del titolo di protezione
@@ -693,6 +906,24 @@ dello stato di fatto illeciti, se fornisce alla controparte garanzie adeguate.
 2 L’azione per risarcimento di danni può essere proposta soltanto dopo il rilascio del
 
 titolo di protezione, ma il convenuto può essere obbligato a risarcire il danno cagionato con colpa a decorrere dal momento della pubblicazione della domanda.
+
+33
+34
+35
+
+Abrogata dall'art. 2 n. 1 del DF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Abrogato dall'art. 2 n. 1 del DF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+13
+
+232.16
+
+Proprietà intellettuale
+
 Art. 39
 
 Azione d’accertamento
@@ -708,7 +939,7 @@ Tutela del segreto di produzione o d’affari
 
 sibili alla controparte solo per quanto compatibile con la tutela dei segreti di cui si
 tratta.
-Art. 4115
+Art. 4136
 Art. 42
 
 Istanza cantonale unica
@@ -716,96 +947,68 @@ Istanza cantonale unica
 1 Ciascun Cantone designa un tribunale incaricato di pronunciarsi, come istanza
 
 cantonale unica, sulle azioni previste dalla presente legge.
-2 …16
+2 …37
 
-Sezione II. Provvedimenti d’urgenza
-Art. 43
+...38
+Art. 4339
 
-Condizioni
+Misure cautelari
 
-1 A richiesta di una persona che ha diritto di promuovere un’azione, possono essere
+1 Chi rende verosimile di essere stato leso nel suo diritto relativo a una varietà o a
 
-ordinati provvedimenti d’urgenza segnatamente al fine di assicurare le prove, di
-conservare lo stato di fatto o di permettere l’esercizio provvisorio di diritti concernenti la cessazione dell’atto o la soppressione dello stato di fatto.
+una denominazione della varietà o di temere un simile pregiudizio e che da una tale
+lesione potrebbe derivargli un danno non facilmente riparabile, può chiedere
+l’adozione di misure cautelari.
+2 Egli può esigere in particolare che il giudice prenda provvedimenti per assicurare
 
-15
-16
+le prove, per accertare la provenienza del materiale designato mediante una denominazione di una varietà protetta in Svizzera, per salvaguardare lo stato di fatto o per
+permettere l’esercizio provvisorio di diritti concernenti la cessazione dell’atto o la
+soppressione dello stato di fatto.
+3 L’adozione di misure cautelari compete:
+
+a.
+
+36
+37
+38
+39
+
+14
+
+al giudice del luogo in cui è pendente l’azione;
 
 Abrogato dal n. 12 dell’all. della L del 24 mar. 2000 sul foro (RS 272).
 Abgrogato dal n. II 12 della LF del 20 mar. 2008 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+Abrogata dall'art. 2 n. 1 del DF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 
-11
+Protezione delle novità vegetali. LF
+
+b.
 
 232.16
 
-Proprietà intellettuale
+nel caso in cui non sia pendente un’azione, al giudice competente secondo la
+legge federale del 24 marzo 200040 sul foro in materia civile.
 
-2 Il richiedente deve rendere verosimile che la controparte viola o ha l’intenzione di
+4 Per il resto si applicano per analogia gli articoli 28c–28f del Codice civile41.
 
-violare la presente legge, per cui gli sovrasta un danno difficilmente riparabile, che
-solo un provvedimento d’urgenza può prevenire.
-3 La controparte dev’essere udita; in caso di pericolo imminente possono essere
+Art. 44 a 4642
+Art. 4743
 
-ordinate misure provvisorie già in precedenza.
-Art. 44
-
-Garanzie
-
-1 I provvedimenti d’urgenza che potrebbero danneggiare la controparte sono subor-
-
-dinati alla prestazione di garanzie.
-2 Si può prescindere da un provvedimento d’urgenza o revocarne uno già ordinato se
-
-la controparte fornisce al richiedente garanzie adeguate.
-Art. 45
-
-Termine per promuovere l’azione
-
-Se un provvedimento d’urgenza è ordinato prima dell’introduzione dell’azione, l’autorità assegna al richiedente un termine di sessanta giorni al massimo per promuovere l’azione e lo avverte che il provvedimento sarà revocato se non osserva il termine.
-Art. 46
-
-Responsabilità del richiedente
-
-1 Il danno risultante da provvedimenti d’urgenza dev’essere risarcito se la pretesa
-
-per la quale i provvedimenti sono stati autorizzati non è giuridicamente fondata.
-2 L’azione per risarcimento di danni si prescrive in un anno dal momento in cui i
-
-provvedimenti d’urgenza sono divenuti caduchi.
-3 Le garanzie sono liberate quando sia certo che non sarà promossa un’azione per
-
-risarcimento di danni; in caso d’incertezza, il giudice può, anche senza proposta del
-richiedente, fissare un termine per promuovere l’azione.
-Art. 4717
-
-Capitolo IV. Protezione di diritto pende
+Capitolo IV: Protezione di diritto pende
 Art. 48
-1.
 
 Violazione della protezione delle varietà
-Chiunque, senza averne diritto,
-produce a scopo commerciale, offre o commercializza materiale di riproduzione o moltiplicazione di una varietà protetta,
-usa reiteratamente materiale di riproduzione o moltiplicazione di una varietà
-protetta per produrre materiale di riproduzione o moltiplicazione di una
-nuova varietà,
 
-17
-
-12
-
-Abrogato dal n. 12 dell’all. della L del 24 mar. 2000 sul foro (RS 272).
-
-Protezione delle novità vegetali – LF
-
-232.16
-
-impiega per mestiere piante o parti di piante di una varietà protetta, abitualmente messe in commercio a scopi diversi dalla moltiplicazione, per produrre piante ornamentali o fiori recisi,
-commercializza piante ornamentali o fiori recisi, appartenenti alle specie per
-le quali la portata della protezione, conformemente all’articolo 13 capoverso
-2, è stata estesa al prodotto commercializzato,
+1.44 Chiunque, senza averne diritto, commette atti di cui all’articolo 5 capoverso 1 con materiale di riproduzione o moltiplicazione o prodotto del raccolto di una varietà protetta o di una varietà secondo l’articolo 5 capoverso 2
+lettere a–c o usa reiteratamente questo materiale per produrre materiale di
+riproduzione o moltiplicazione di una nuova varietà,
 è punito, se ha agito intenzionalmente e a querela di chi è stato leso nei suoi
-diritti, con una pena detentiva sino a un anno o con una pena pecuniaria.18
+diritti, con una pena detentiva sino a un anno o con una pena pecuniaria.
 2.
 
 Se l’autore ha agito per negligenza, la pena è della multa.
@@ -829,10 +1032,31 @@ della stessa specie botanica o di una specie botanica vicina,
 chiunque viola altrimenti la presente legge o le pertinenti prescrizioni d’esecuzione,
 è punito con la multa se ha agito intenzionalmente.
 
+40
+41
+42
+43
+44
+
+RS 272
+RS 210
+Abrogati dall'art. 2 n. 1 del DF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+Abrogato dal n. 12 dell’all. della L del 24 mar. 2000 sul foro (RS 272).
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
+
+15
+
+232.16
 2.
-Art. 50
+
+Proprietà intellettuale
 
 Il tentativo e la complicità sono punibili.
+
+Art. 50
+
 Confisca di oggetti
 
 Il giudice, indipendentemente dalla punibilità di una data persona, può ordinare la
@@ -843,53 +1067,36 @@ Procedimento penale
 
 Il procedimento penale incombe ai Cantoni.
 
-18
-
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
-13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-
-13
-
-232.16
-
-Proprietà intellettuale
-
-Capitolo V. Disposizioni finali
+Capitolo V: Disposizioni finali
 Art. 52
 
 Modifica del diritto vigente
 
-1. La legge federale dell’11 aprile 188919 sull’esecuzione e sul fallimento
+1. La legge federale dell’11 aprile 188945 sull’esecuzione e sul fallimento
 è modificata come segue:
 Art. 132 cpv. 2
 …
-2. La legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria
+2. La legge federale del 16 dicembre 194346 sull’organizzazione giudiziaria
 è modificata come segue:
 Art. 100 lett. n
 …
-Art. 53
+Art. 5347
 
-Protezione di varietà note
+Disposizioni transitorie relative alla modifica del 5 ottobre 2007
 
-1 In deroga all’articolo 5 capoverso 3, durante un periodo transitorio di un anno a
+1 In deroga all’articolo 8b capoverso 2, durante un periodo transitorio di un anno a
 
-decorrere dall’entrata in vigore della legge, possono essere notificate per la protezione anche quelle varietà che, con l’autorizzazione del costitutore o del suo avente
-causa, sono state offerte da meno di quattro anni oppure commercializzate in Svizzera. Se la protezione è concessa, la durata di questa è ridotta del numero di anni
-interi trascorsi dal momento in cui la varietà è stata offerta o commercializzata per la
-prima volta fino al momento in cui è stata notificata.
-2 Lo stesso disciplinamento è applicabile per analogia alle varietà delle specie iscrit-
+decorrere dall’entrata in vigore della modifica del 5 ottobre 2007, sono considerate
+nuove anche le varietà il cui materiale di moltiplicazione o riproduzione o prodotto
+del raccolto è stato venduto o consegnato in altro modo in Svizzera, con il consenso
+del costitutore a scopo di utilizzazione della varietà, da meno di un anno prima
+dell’entrata in vigore della presente modifica.
+45
+46
 
-te a nuovo nell’elenco delle varietà dopo l’entrata in vigore della legge.
-Art. 54
+47
 
-Esecuzione
-
-Il Consiglio federale emana le necessarie disposizioni esecutive.
-
-19
-20
-
-14
+16
 
 RS 281.1. La modifica qui appresso è inserita nella LF menzionata.
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
@@ -903,18 +1110,22 @@ all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40
 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
+Nuovo testo giusta l'art. 2 n. 1 del DF del 5 ott. 2007, in vigore dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 
-Protezione delle novità vegetali – LF
-
-Art. 55
+Protezione delle novità vegetali. LF
 
 232.16
 
-Commissione di specialisti per la protezione delle varietà
+2 L’articolo 5 capoverso 2 lettera a non è applicabile a varietà essenzialmente derivate che erano già note prima dell’entrata in vigore della modifica del 5 ottobre
+2007.
 
-Il Consiglio federale nomina una Commissione di specialisti per la protezione delle
-varietà, nella quale siano adeguatamente rappresentate le cerchie interessate. La
-Commissione ha il compito di assistere le autorità con consigli e proposte nell’esecuzione della legge.
+Art. 54
+
+Esecuzione
+
+Il Consiglio federale emana le necessarie disposizioni esecutive.
+Art. 5548
 Art. 56
 
 Referendum ed entrata in vigore
@@ -922,16 +1133,19 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 197721
+Data dell’entrata in vigore: 1° giugno 197749
 
-21
+48
+49
 
+Abrogato dall'art. 2 n. 1 del DF del 5 ott. 2007, con effetto dal 1° set. 2008
+(RU 2008 3897 3908; FF 2004 3723).
 Cpv. 2 del DCF dell’11 mag. 1977 (RU 1977 879).
 
-15
+17
 
 232.16
 
-16
+18
 
 Proprietà intellettuale
