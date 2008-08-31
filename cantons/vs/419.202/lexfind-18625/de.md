@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.202"
 title: "Reglement über die Besoldung des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS)"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/93715/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/93717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18625"
 format: "pdf"
 ---
@@ -251,7 +251,7 @@ R über die Besoldung des Personals der FHW GS vom 4. Dezember 2002
 2
 Änderung vom 27. Juni 2007: n.: Art. 7bis
 3
-Änderung vom 30. April 2008: n.: Art. 10
+Änderung vom 30. April 2008: n.W.: Art. 10
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
