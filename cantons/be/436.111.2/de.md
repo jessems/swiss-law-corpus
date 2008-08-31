@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/114088/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/114093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -469,10 +469,10 @@ Zugehörigkeit und Organisation
 
 Art. 38
 Austritt
-1 Der Austritt aus der SUB ist jeweils auf den Beginn des Akademischen Jahres möglich. Wer austreten
+1 Der Austritt aus der SUB ist jeweils auf den Beginn eines Semesters möglich. Wer austreten will, hat ein
 
-will, hat ein schriftliches Austrittsbegehren innerhalb der Immatrikulationsfrist an die Universitätsleitung zu
-richten.
+schriftliches Austrittsbegehren innerhalb der Voranmeldefrist an die Universitätsleitung zu richten.
+[Fassung vom 25. 6. 2008]
 2 Die Universitätsleitung teilt der SUB nach Ablauf der Austrittsfrist mit, welche Studierenden frist- und
 
 formgerecht aus der SUB ausgetreten sind.
@@ -1626,3 +1626,5 @@ Die bisherigen Inhaberinnen und Inhaber von Titularprofessuren, die hauptamtlich
 sind, erhalten per 1. März 2008 grundsätzlich anstelle der Titularprofessur die assoziierte Professur. Über
 Ausnahmen aus wichtigen Gründen entscheidet die Universitätsleitung.
 Die übrigen bisherigen Titularprofessorinnen und Titularprofessoren behalten ihren bisherigen Titel.
+25.6.2008 St
+BAG 08–79, in Kraft am 1. 9. 2008

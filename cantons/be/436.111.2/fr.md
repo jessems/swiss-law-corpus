@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/114088/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/114093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -468,9 +468,9 @@ l'Université de Berne (AEB). L'AEB est une corporation de droit public dotée d
 
 Art. 38
 Retrait
-1 Il est possible de se retirer de l'AEB pour le début de l'année universitaire, à condition d'adresser une
+1 Il est possible de se retirer de l’AEB pour le début d’un semestre, à condition d’adresser une demande
 
-demande écrite à la direction de l'Université dans le délai prévu pour l'immatriculation.
+écrite à la direction de l’Université dans le délai prévu pour l’inscription préalable. [Teneur du 25. 6. 2008]
 2 A l'expiration du délai de retrait, la direction de l'Université indique à l'AEB quels étudiants et quelles
 
 étudiantes se sont retirés de l'association en bonne et due forme.
@@ -1642,3 +1642,5 @@ de professeur associé ou professeure associée au 1er mars 2008. La direction d
 les exceptions pour des motifs importants.
 
 Les autres professeurs et professeures titulaires actuellement en exercice continuent de porter leur titre.
+25.6.2008 St
+ROB 08–79; en vigueur dès le 1. 9. 2008
