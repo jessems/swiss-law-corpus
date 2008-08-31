@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Legge federale del 23 giugno 2006 sulle professioni mediche universitarie (Legge sulle professioni mediche, LPMed)"
 short: "LPMed"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20070901-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
