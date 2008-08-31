@@ -1,296 +1,386 @@
 ---
 jurisdiction: "FR"
 number: "44.1"
-title: "Gesetz über die Stipendien und Ausbildungsdarlehen"
+title: "Gesetz über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29174/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/29178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6151"
 format: "pdf"
 ---
 
 44.1
 Loi
-du 28 novembre 1990
+du 14 février 2008
 
-sur les bourses et prêts de formation
+sur les bourses et les prêts d’études (LBPE)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 19 mars 1965 sur l’allocation de subventions pour les
-dépenses des cantons en faveur de bourses d’études ;
-Vu l’ordonnance fédérale du 9 juillet 1965 d’exécution de la loi précitée ;
-Vu le message du Conseil d’Etat du 19 décembre 1989 ;
+Vu l’article 65 al. 4 de la Constitution du canton de Fribourg du 16 mai
+2004 ;
+Vu la loi fédérale du 6 octobre 2006 sur les contributions aux cantons pour
+l’octroi de bourses et de prêts d’études dans le domaine de la formation du
+degré tertiaire ;
+Vu le message du Conseil d’Etat du 8 octobre 2007 ;
 Sur la proposition de cette autorité,
 
 Décrète :
 CHAPITRE PREMIER
 Principes
 Art. 1
-But
-La présente loi a pour but de favoriser la formation en réglant l’octroi par
-l’Etat de bourses et prêts personnels pour les frais de formation (ci-après :
-les subsides).
+Objet
+La présente loi règle l’octroi de bourses et de prêts d’études (ci-après : les
+subsides) aux personnes en formation dont les ressources sont limitées.
 Art. 2
-Formation
-1 Par formation on entend :
-a) la préparation à la formation, pour autant qu’elle débute après
-l’achèvement de la scolarité obligatoire ;
-b) la formation elle-même ;
-c) la formation complémentaire.
-2 Seules les formations reconnues par la Commission des subsides de
-formation permettent de bénéficier de subsides.
+
+Buts
 
 1
 
-Bourses et prêts de formation – L
+Les subsides contribuent à la démocratisation des études et à
+l’épanouissement de la personne en formation. Ils permettent en outre au
+canton d’être compétitif et attrayant sur les plans économique, intellectuel
+et culturel.
+2 En contribuant à assurer la subsistance matérielle de la personne en
+formation, les subsides visent, en particulier, à :
+a) faciliter l’accès à la formation post-obligatoire ;
+b) favoriser le libre choix de la voie et du lieu de formation.
+Art. 3
+
+Formations reconnues
+
+Peuvent faire l’objet d’un subside de formation :
+1
+
+Bourses et prêts d'études – L
 
 44.1
 
-Art. 3
-Frais de formation
-Les frais de formation comprennent les frais d’instruction et d’entretien.
+a) la préparation à la formation, à la condition qu’elle débute après
+l’achèvement de la scolarité obligatoire. Le règlement d’exécution
+définit les diverses préparations à la formation reconnues ;
+b) la formation secondaire du deuxième degré ;
+c) la formation du degré tertiaire ;
+d) toute formation complémentaire permettant l’obtention d’une
+certification de niveau plus élevé.
+Etablissements de formation reconnus
 Art. 4
-Caractère subsidiaire
-Des subsides sont accordés lorsque les possibilités financières du
-requérant, de ses parents et de son conjoint ou de son partenaire enregistré
-ne suffisent pas à couvrir les frais de formation.
+Les établissements de formation suivants sont reconnus :
+a) les établissements de formation publics en Suisse reconnus par la
+Confédération, un organe intercantonal ou un canton ;
+b) les établissements de formation privés en Suisse, dans la mesure où ils
+conduisent à une certification reconnue par la Confédération ;
+c) les établissements de formation à l’étranger, reconnus par l’Etat
+étranger ou par un organisme international, pour la formation du degré
+tertiaire ainsi que pour les programmes d’échanges scolaires aux
+niveaux secondaire du deuxième degré et tertiaire. La personne en
+formation doit toutefois satisfaire aux exigences requises pour
+entreprendre une formation analogue en Suisse.
 Art. 5
+Frais de formation reconnus
+Les frais de formation reconnus comprennent les frais d’instruction et les
+frais d’entretien. Les frais d’instruction sont fixés sur la base des coûts
+d’écolage de l’établissement de formation concerné et d’un montant
+forfaitaire pour les frais accessoires. Les frais d’entretien sont calculés sur
+la base de valeurs de référence officielles.
+Art. 6
+Caractère subsidiaire
+Des subsides sont accordés, sur demande, lorsque les possibilités
+financières de la personne en formation, de ses parents, de son conjoint ou
+de son partenaire enregistré et d’autres personnes légalement tenues à son
+entretien ne suffisent pas à couvrir les frais de formation.
+Art. 7
 
 Types de subsides
-a) En général
-1 Les subsides sont alloués sous forme de bourses.
-2 Toutefois, les subsides peuvent être alloués sous forme de prêts, dans les
-cas prévus par le règlement.
-Art. 6
-b) Bourses
-Les bourses sont des prestations en espèces, uniques ou périodiques,
-attribuées à fonds perdu.
-Art. 7
-c) Prêts
-1 Les prêts sont des subsides qui doivent être remboursés après
-l’achèvement de la formation.
-2 Le règlement fixe les modalités d’octroi et de remboursement.
-CHAPITRE II
-Conditions et modalités d’octroi de subsides
-Art. 8
-Bénéficiaires
-1 Peuvent bénéficier de subsides, sur requête, les personnes qui ont leur
-domicile déterminant en matière de subsides dans le canton de Fribourg.
-2 Le règlement définit la notion de domicile déterminant en matière de
-subsides et fixe la procédure d’octroi des subsides.
-3 Le requérant garde son domicile déterminant dans le canton tant qu’il
-n’en a pas créé un nouveau en Suisse.
-Art. 9
-Choix de la voie de formation
-1 Le requérant a le libre choix de sa voie de formation.
-
+a) Bourses
+1 Les bourses sont des prestations en espèces, uniques ou périodiques,
+attribuées à fonds perdu. L’article 15 est réservé.
+2 Les subsides sont alloués sous forme de bourses pour :
+a) la préparation à une formation au sens de l’article 3 let. a ;
 2
 
-Bourses et prêts de formation – L
+Bourses et prêts d'études – L
 
 44.1
 
-2 Les subsides ne sont toutefois alloués que si le requérant satisfait aux
+b) la formation secondaire du deuxième degré ;
+c) la formation initiale du degré tertiaire. Le master fait partie de la
+formation initiale.
+Art. 8
 
-exigences requises pour entreprendre la formation choisie.
+b) Prêts
+
+1 Les prêts sont des prestations en espèces, uniques ou périodiques, qui
+
+doivent être remboursées après l’achèvement ou l’abandon de la formation.
+2 Les subsides sont alloués sous forme de prêts en particulier pour :
+
+a) le temps de formation dépassant la durée d’octroi des bourses prévue à
+l’article 9 ;
+b) les formations du degré tertiaire subséquentes ;
+c) des compléments de formation ;
+d) le financement complémentaire d’une formation dans des situations de
+rigueur.
+Art. 9
+
+Durée des subsides
+
+1 Les bourses sont accordées pour la durée réglementaire de la formation
+
+concernée, prolongeable dans la mesure fixée par le règlement d’exécution.
+2 L’interruption ou la prolongation de la formation pour cause de maladie
+
+ou d’accident ou en raison d’autres circonstances spéciales n’est pas
+comptée dans la durée réglementaire des études.
+3 Il est tenu compte des voies d’études qui présentent des particularités
+quant à leur organisation dans le temps ou à leur contenu. Le règlement
+d’exécution en précise les modalités.
+4 En cas de changement de formation, les bourses peuvent être refusées ou
+réduites.
+5 Pour la formation ou la part de formation qui se déroule après l’âge de 40
+ans et pour toute formation entreprise ou suivie après une durée totale de
+onze ans de formation post-obligatoire, le subside prend la forme du prêt.
+CHAPITRE 2
+Conditions et modalités d’octroi des subsides
 Art. 10
 
-Choix du lieu de la formation
-a) en Suisse
-1 Le requérant a le libre choix du lieu de sa formation en Suisse.
-2 Toutefois, lorsqu’une même formation peut être poursuivie en divers
-lieux, les subsides ne peuvent être supérieurs au montant qui serait alloué
-pour la formation la moins coûteuse. Les accords intercantonaux
-demeurent réservés.
+Bénéficiaires
 
-Art. 11
-b) à l’étranger
-1 Des subsides sont alloués pour une formation poursuivie à l’étranger.
-2 Toutefois, lorsque la formation poursuivie à l’étranger est également
-dispensée en Suisse, les subsides ne peuvent être supérieurs au montant qui
-serait alloué pour la formation la moins coûteuse en Suisse. Les accords
-internationaux demeurent réservés.
-Art. 12
-Montant des subsides
-1 Le montant des subsides est calculé en tenant compte, d’une part :
-a) des frais effectifs de la formation,
-b) des possibilités financières des parents du requérant,
-c) des possibilités financières du requérant et de son conjoint ou de son
-partenaire enregistré,
-et, d’autre part, des moyens de financement à disposition.
-2 Les possibilités financières sont déterminées en principe sur la base de
-tous les revenus et la fortune imposables. Toutefois, la fortune n’est prise
-en compte que dans les limites prévues par le règlement.
-3 Lorsque le requérant est âgé de plus de 25 ans et a déjà terminé une
-première formation avant le début de celle pour laquelle il demande des
-subsides, les revenus de ses parents sont pris en compte partiellement.
-Art. 13
-Système de calcul
-Le règlement détermine le système de calcul des subsides. Celui-ci doit
-être le même pour toutes les voies de formation.
+1
+
+Peuvent bénéficier des subsides, sur requête et à la condition que le
+domicile déterminant se trouve dans le canton :
+a) les citoyens et citoyennes suisses ;
 
 3
 
-Bourses et prêts de formation – L
+Bourses et prêts d'études – L
 
 44.1
 
-Art. 14
-Durée des subsides
-1 Les subsides sont accordés pour la durée normale de la formation et pour
-autant que le bénéficiaire satisfasse aux exigences requises pour la
-poursuite de la formation.
-2 L’interruption ou la prolongation de la formation pour cause de maladie,
-d’accident ou d’autres circonstances spéciales n’est pas comptée dans la
-durée normale des études.
-3 En cas de changement de voie de formation, les subsides peuvent être
-refusés, réduits ou prolongés.
-Art. 15
-Devoir de renseigner
-Le requérant est tenu de fournir les indications et les documents
-nécessaires à l’examen de sa demande et de signaler tout changement dans
-sa situation personnelle ou financière.
-Art. 16
-Restitution
-La restitution totale ou partielle des subsides est exigée lorsque :
-a) les subsides ont été obtenus à tort, sur la base d’indications fausses ou
-incomplètes ;
-b) les subsides n’ont pas été utilisés en vue de la formation pour laquelle
-ils ont été accordés ;
-c) le bénéficiaire interrompt prématurément sa formation sans motif
-valable.
-CHAPITRE III
-Organisation et financement
-Art. 17
-Conseil d’Etat
-Le Conseil d’Etat exerce les attributions suivantes :
-a) il exerce la haute surveillance en matière de subsides de formation ;
-b) il adopte le règlement d’exécution ;
-c) il fixe les montants minimaux et maximaux des subsides de formation ;
-d) il prend les mesures utiles pour assurer la collaboration intercantonale
-en matière de subsides de formation.
+b) les personnes de nationalité étrangère bénéficiaires d’un permis
+d’établissement en Suisse ou d’un permis de séjour annuel ;
+c) les réfugié-e-s ou les apatrides résidant en Suisse et reconnus par elle ;
+d) les ressortissants et ressortissantes d’Etats membres de l’Union
+européenne et de l’Association européenne de libre-échange (AELE), à
+condition qu’ils soient assimilés aux citoyens et citoyennes suisses dans
+le domaine des bourses et prêts d’études par les accords internationaux.
+2 Le règlement d’exécution précise la notion de domicile déterminant en
+matière de subsides.
+Art. 11
+
+Choix de la voie et du lieu de formation
+
+1
+
+La personne en formation a le libre choix de la voie et du lieu de
+formation.
+2 Les subsides ne sont toutefois alloués que si la personne en formation
+satisfait aux exigences requises pour entreprendre et suivre la formation
+choisie.
+3 Si la formation secondaire du deuxième degré est poursuivie hors du
+canton ou auprès d’un établissement de formation privé, les subsides ne
+peuvent être supérieurs au montant qui serait alloué pour l'accomplissement
+de cette voie d'études dans un établissement de formation public du canton.
+4 Si la formation du degré tertiaire est poursuivie auprès d’un établissement
+de formation privé, les subsides ne peuvent être supérieurs au montant qui
+serait alloué pour l'accomplissement de cette voie d'études dans un
+établissement de formation public.
+5 Lorsque la formation poursuivie à l’étranger est également dispensée en
+Suisse, les subsides ne peuvent être supérieurs au montant qui serait alloué
+pour cette même formation en Suisse.
+6 Les programmes d’échanges scolaires des établissements de formation
+ainsi que les accords intercantonaux et internationaux sont réservés.
+Art. 12
+
+Système de calcul des subsides
+
+1 Le montant du subside est calculé compte tenu :
+
+a) des frais de formation cités à l’article 5 ;
+b) des possibilités financières de la personne en formation, de ses parents,
+de son conjoint ou de son partenaire enregistré et d’autres personnes
+légalement tenues à son entretien ;
+c) d’une participation financière raisonnablement exigible de la personne
+en formation ;
 
 4
 
-Bourses et prêts de formation – L
+Bourses et prêts d'études – L
 
 44.1
 
-Art. 18
-Direction
-La Direction compétente en matière de subsides de formation 1) (ci-après :
-la Direction) exerce les attributions suivantes :
-a) elle élabore le règlement d’exécution ;
-b) elle veille à l’application de la présente loi et du règlement
-d’exécution ;
-c) elle traite au sein de l’Etat les questions qui relèvent des subsides de
-formation et qui ne sont pas placées dans la compétence d’une autre
-autorité ;
-d) elle assure la liaison avec les autorités fédérales, les communes et les
-institutions bénéficiant de subventions fédérales.
-1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
+d) des disponibilités budgétaires de l’Etat.
+2 Les possibilités financières prévues à l’alinéa 1 let. b sont déterminées en
+principe sur la base de tous les revenus et de la fortune.
+3 La participation financière qui peut être exigée des parents, du conjoint ou
+du partenaire enregistré et d’autres personnes légalement tenues à
+l’entretien de la personne en formation est déterminée après déduction des
+frais d’entretien calculés sur la base de valeurs de référence officielles.
+4 Lorsque la personne en formation est âgée de plus de 25 ans, les
+possibilités financières de ses parents et des autres personnes légalement
+tenues à son entretien ne sont prises en compte que partiellement.
+5 Le règlement d’exécution détermine le système de calcul des subsides et
+en fixe la procédure d’octroi.
+Art. 13
 
-Art. 19
+Couverture du manque identifié
 
-Commission des subsides de formation
-a) Attributions
-1 Il est institué une commission des subsides de formation (ci-après : la
-Commission).
-2 La Commission exerce les attributions suivantes :
-a) elle décide de l’octroi et de la restitution des subsides et en fixe le
-montant et les modalités ;
-b) elle administre le Fonds cantonal de la formation ;
-c) elle donne son avis sur les projets de lois et de règlements relatifs aux
-subsides ;
-d) elle fait des propositions à la Direction sur toutes les mesures à prendre
-en matière de subsides ;
-e) elle remet au Conseil d’Etat un rapport annuel sur sa gestion ;
-f) elle exerce les autres attributions que lui confèrent la loi et le règlement
-d’exécution.
-Art. 20
-b) Composition
-1 La Commission se compose d’un président, d’un vice-président et de
-onze membres nommés par le Conseil d’Etat.
-2 Elle comprend :
-a) un représentant du service chargé de la formation professionnelle 1) ;
-b) un représentant des écoles secondaires supérieures ;
-c) un représentant de l’Ecole du personnel soignant ;
+La différence entre les frais de formation cités à l’article 5 et les moyens
+qui peuvent être pris en compte selon l’article 12 al. 1 let. b et c constitue le
+manque identifié. Celui-ci est couvert par l’octroi d’un subside à hauteur
+des montants maximaux fixés par le règlement d’exécution.
+Art. 14
+Devoirs de la personne en formation
+L’obtention de subsides implique les obligations suivantes :
+a) la personne en formation est tenue de fournir les indications et les
+documents nécessaires à l’examen de sa demande ;
+b) la personne en formation doit s’engager par écrit à utiliser le subside
+perçu dans le seul but de la formation envisagée et signaler tout
+changement dans sa situation personnelle ou financière.
+Art. 15
+
+Restitution
+
+La restitution totale ou partielle des subsides est exigée lorsque :
+a) les subsides ont été obtenus à tort, sur la base d’indications fausses,
+incomplètes ou qui se sont modifiées ;
+b) les subsides n’ont pas été utilisés en vue de la formation pour laquelle
+ils ont été accordés ;
+c) la personne en formation interrompt sa formation avant la fin de la
+période pour laquelle un subside a déjà été perçu.
+
 5
 
-Bourses et prêts de formation – L
+Bourses et prêts d'études – L
 
 44.1
 
-d) un représentant de l’Institut agricole de l’Etat de Fribourg ;
-e) un représentant de la Haute Ecole fribourgeoise de technique et de
-gestion ;
-f) un représentant de l’Université ;
-g) un conseiller en orientation.
-3 Le conseiller d’Etat-Directeur ou le représentant désigné par lui peut
-assister aux séances avec voix consultative.
-1) Actuellement : Service de la formation professionnelle.
+CHAPITRE 3
+Organisation et financement
+Art. 16
+Conseil d’Etat
+1 Le Conseil d’Etat définit la politique générale en matière de subsides de
+formation et il en exerce la haute surveillance.
+2 Il édicte le règlement d’exécution et peut déléguer à la Direction en
+charge des subsides de formation 1) (ci-après : la Direction) la compétence
+d’édicter des dispositions d’exécution dans des domaines particuliers.
+3 Il prend les mesures utiles pour favoriser la collaboration intercantonale.
+4 Il exerce les autres attributions que lui confèrent la loi et le règlement
+d’exécution.
+1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
+
+Art. 17
+Direction
+1 La Direction est l’autorité d’application de la présente loi.
+2 Elle assure la liaison avec les autorités fédérales, les organes
+intercantonaux et les communes.
+3 Elle édicte, conformément à l’article 16 al. 2, les dispositions d’exécution
+nécessaires dans des domaines particuliers.
+4 Elle exerce les compétences que la présente loi ou le règlement
+d’exécution ne réservent pas expressément à une autre autorité.
+Art. 18
+
+Commission des subsides de formation
+a) Composition
+1 Il est institué une Commission des subsides de formation (ci-après : la
+Commission) rattachée administrativement à la Direction.
+2 Le Conseil d’Etat fixe la composition de la Commission dont il nomme la
+présidence, la vice-présidence et les membres.
+Art. 19
+
+b) Attributions
+
+1 La Commission a les attributions suivantes :
+
+a) elle donne son avis sur les projets de lois et de règlements relatifs aux
+subsides, sur toute question de portée générale dont la Direction la
+saisit ainsi que sur les cas spéciaux non réglés par les dispositions
+d’exécution de la Direction que le Service lui soumet ;
+b) elle peut formuler des propositions à la Direction sur les mesures à
+prendre dans le domaine des subsides ;
+6
+
+Bourses et prêts d'études – L
+
+44.1
+
+c) elle élabore à l’intention de la Direction les dispositions d’exécution
+nécessaires dans des domaines particuliers ;
+d) elle statue sur les réclamations ;
+e) elle statue, en cas d’ambiguïté, sur la reconnaissance d’une formation ;
+f) elle décide de l’utilisation du Fonds cantonal de la formation ;
+g) elle exerce les attributions que lui confèrent la loi et le règlement
+d’exécution ou qui lui sont déléguées.
+2 Le règlement d’exécution peut confier à la Commission d’autres
+compétences décisionnelles sur des objets particuliers.
+Art. 20
+
+Service
+
+1 La Direction comprend un service chargé des subsides de formation 1) (ci-
+
+après : le Service).
+2 Le Service exerce les attributions suivantes :
+a) il décide de l’octroi et de la restitution des subsides ;
+b) il prend l’avis de la Commission lors de cas spéciaux non réglés par les
+dispositions d’exécution de la Direction ;
+c) il assure le secrétariat de la Commission ;
+d) il exerce les attributions que lui confèrent la loi et le règlement
+d’exécution ou qui lui sont déléguées.
+1) Actuellement : Service des subsides de formation.
 
 Art. 21
-c) Organisation
-1 La Commission est rattachée administrativement à la Direction.
-2 Elle peut siéger en sous-commissions chargées d’examiner les dossiers et
-de traiter des cas spécifiques à une voie de formation ainsi que des
-questions particulières relatives aux subsides.
-Art. 22
-Service
-1 La Direction comprend un service chargé des subsides de formation 1) (ciaprès : le Service).
-2 Le Service est l’organe exécutif de la Commission dont il assure le
-secrétariat.
-1) Actuellement : Service des subsides de formation..
-
-Art. 23
-Moyens de financement
-1 L’attribution des subsides est financée principalement par :
+Financement
+1 Le financement est assuré par :
 a) les montants prévus chaque année dans ce but au budget de l’Etat ;
-b) les subventions fédérales,
-et, subsidiairement, par le Fonds cantonal de la formation (ci-après : le
-Fonds).
+b) les subventions fédérales pour les formations du degré tertiaire ;
+c) subsidiairement, le Fonds cantonal de la formation (ci-après : le Fonds).
 2 Le Fonds est alimenté par :
 a) les legs, les dons et toutes les autres ressources qui peuvent lui être
 affectées ;
 b) le produit de la fortune du Fonds ;
 c) le versement éventuel du capital ou du revenu de fonds spéciaux
-constitués pour répondre aux mêmes objets que la présente loi.
+constitués pour répondre aux mêmes objets que ceux de la présente loi.
 
-6
+7
 
-Bourses et prêts de formation – L
+Bourses et prêts d'études – L
 
 44.1
 
-CHAPITRE IV
+CHAPITRE 4
 Voies de droit
-Art. 24
+Art. 22
 Réclamation
-Les décisions de la Commission peuvent, dans les trente jours, faire l’objet
-d’une réclamation écrite et motivée à la Commission.
-Art. 25
+Les décisions du Service peuvent, dans les trente jours dès leur
+communication, faire l’objet d’une réclamation écrite et motivée à la
+Commission.
+Art. 23
 Recours
-Les décisions sur réclamation sont sujettes à recours conformément au
-code de procédure et de juridiction administrative.
-CHAPITRE V
-Dispositions finales et transitoires
-Art. 26
-Abrogations
-Sont abrogés :
-a) la loi du 6 mai 1966 sur les bourses d’études ;
-b) les articles 4 let. g et 5 de la loi du 19 septembre 1985 d’application de
-la loi fédérale sur la formation professionnelle ;
-c) les articles 33 à 36 de la loi du 19 décembre 1919 sur l’enseignement
-agricole.
-Art. 27
+Les décisions sur réclamation de la Commission sont sujettes à recours,
+conformément au code de procédure et de juridiction administrative.
+CHAPITRE 5
+Dispositions finales
+Art. 24
 Droit transitoire
-Les dispositions de l’ancien droit demeurent applicables aux décisions
-rendues avant l’entrée en vigueur de la présente loi.
-Art. 28
-Exécution et entrée en vigueur
-Le Conseil d’Etat est chargé de l’exécution de cette loi, dont il fixe la date
-d’entrée en vigueur. 1)
-1) Date d'entrée en vigueur : 1er septembre 1992 (ACE 23.4.1991).
+1 La présente loi s’applique à toute formation ou part de formation débutant
+après son entrée en vigueur.
+2 Les formations reconnues sous l’ancien droit restent reconnues jusqu’à la
+fin réglementaire de la formation.
+Art. 25
 
-7
+Abrogation
+
+La loi du 28 novembre 1990 sur les bourses et prêts de formation (RSF
+44.1) est abrogée.
+Art. 26
+
+Entrée en vigueur et referendum
+
+1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
+2 La présente loi est soumise au referendum législatif. Elle n’est pas
+soumise au referendum financier.
+1) Date d’entrée en vigueur : 1er septembre 2008 (ACE 8.4.2008).
+
+8

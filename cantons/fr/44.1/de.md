@@ -1,335 +1,430 @@
 ---
 jurisdiction: "FR"
 number: "44.1"
-title: "Gesetz über die Stipendien und Ausbildungsdarlehen"
+title: "Gesetz über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29174/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/29178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6151"
 format: "pdf"
 ---
 
 44.1
 Gesetz
-vom 28. November 1990
+vom 14. Februar 2008
 
-über die Stipendien und Ausbildungsdarlehen
+über die Stipendien und Studiendarlehen (StiG)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 19. März 1965 über die Gewährung
-von Beiträgen an die Aufwendungen der Kantone für Stipendien;
-gestützt auf die Vollziehungsverordnung vom 9. Juli 1965 zu diesem
-Bundesgesetz;
-nach Einsicht in die Botschaft des Staatsrates vom 19. Dezember 1989;
+gestützt auf Artikel 65 Abs. 4 der Verfassung des Kantons Freiburg vom
+16. Mai 2004;
+gestützt auf das Bundesgesetz vom 6. Oktober 2006 über Beiträge an die
+Aufwendungen der Kantone für Stipendien und Studiendarlehen im
+tertiären Bildungsbereich;
+nach Einsicht in die Botschaft des Staatsrats vom 8. Oktober 2007;
 auf Antrag dieser Behörde,
 
 beschliesst:
-ERSTES KAPITEL
+1. KAPITEL
 Grundsätze
 Art. 1
-Zweck
-Dieses Gesetz bezweckt, die Ausbildung zu fördern, indem es die
-Gewährung von persönlichen Stipendien und Darlehen an die
-Ausbildungskosten
-durch
-den
-Staat
-(im
-Folgenden:
-die
-Ausbildungsbeiträge) regelt.
+Gegenstand
+Dieses Gesetz regelt die Gewährung von Stipendien und Studiendarlehen
+(die Ausbildungsbeiträge) für Personen in Ausbildung, deren Mittel
+beschränkt sind.
 Art. 2
-Ausbildung
-1 Als Ausbildung gilt:
-a) die nach der obligatorischen Schulzeit beginnende Vorbereitung auf
-eine Ausbildung;
-b) die Ausbildung als solche;
-c) die Weiterbildung.
-2 Ausbildungsbeiträge werden nur für eine Ausbildung bezahlt, die von der
-Kommission für Ausbildungsbeiträge anerkannt wurde.
+Zweck
+1 Die Ausbildungsbeiträge tragen zur Demokratisierung der Ausbildung
+sowie zur Entfaltung der Person in Ausbildung bei. Sie tragen ferner dazu
+bei, dass der Kanton wirtschaftlich, intellektuell und kulturell
+konkurrenzfähig und attraktiv bleibt.
+2 Die Ausbildungsbeiträge tragen zur Deckung der materiellen Bedürfnisse
+von Personen in Ausbildung bei; sie dienen insbesondere dazu:
+a) den Zugang zur nachobligatorischen Ausbildung zu erleichtern;
+b) die freie Wahl von Ausbildungsrichtung und Ausbildungsort zu fördern.
 
 1
 
-44.1
-
-Stipendien und Ausbildungsdarlehen – G
+Stipendien und Studiendarlehen – G
 
 Art. 3
-Ausbildungskosten
-Die
-Ausbildungskosten
-umfassen
-Lebenshaltungskosten.
-
-die
-
-Unterrichts-
-
-und
-
-Art. 4
-Subsidiarität
-Die Ausbildungsbeiträge werden gewährt, wenn die finanziellen
-Möglichkeiten des Bewerbers, seiner Eltern und seines Ehegatten oder
-seines eingetragenen Partners nicht ausreichen, um die Ausbildungskosten
-zu decken.
-Art. 5
-
-Arten von Ausbildungsbeiträgen
-a) Grundsatz
-1 Die Ausbildungsbeiträge werden als Stipendien gewährt.
-2 In den vom Ausführungsreglement vorgesehenen Fällen jedoch können
-die Ausbildungsbeiträge als Darlehen gewährt werden.
-Art. 6
-b) Stipendien
-Die Stipendien sind einmalige oder wiederkehrende Geldleistungen, die
-nicht zurückbezahlt werden müssen.
-Art. 7
-c) Darlehen
-Die Darlehen sind Ausbildungsbeiträge, die nach Abschluss der
-Ausbildung zurückbezahlt werden müssen.
-2 Das Ausführungsreglement setzt die Bedingungen für die Gewährung und
-die Rückzahlung fest.
-1
-
-2. KAPITEL
-Bedingungen und Verfahren für die Gewährung von
-Ausbildungsbeiträgen
-Art. 8
-Empfänger
-1 Ausbildungsbeiträge kann, auf Gesuch hin, erhalten, wer seinen
-stipendienrechtlichen Wohnsitz im Kanton Freiburg hat.
-2
-Das
-Ausführungsreglement
-bestimmt
-den
-Begriff
-des
-stipendienrechtlichen Wohnsitzes und legt das Verfahren für die
-Gewährung von Ausbildungsbeiträgen fest.
-3 Der Bewerber behält seinen stipendienrechtlichen Wohnsitz im Kanton,
-solange er in der Schweiz nicht einen neuen gegründet hat.
-
-2
-
-Stipendien und Ausbildungsdarlehen – G
 
 44.1
 
+Anerkannte Ausbildungen
+
+Ausbildungsbeiträge können gewährt werden an:
+a) die Vorbereitung auf eine Ausbildung, soweit sie nach Abschluss der
+obligatorischen Schule beginnt; das Ausführungsreglement legt die
+verschiedenen anerkannten Vorbereitungen auf eine Ausbildung fest;
+b) die Ausbildung der Sekundarstufe II;
+c) die Ausbildung im tertiären Bildungsbereich;
+d) jede Zusatzausbildung, die dazu dient einen höheren Abschluss zu
+erlangen.
+Anerkannte Ausbildungsstätten
+Art. 4
+Anerkannt sind die folgenden Ausbildungsstätten:
+a) öffentliche Ausbildungsstätten in der Schweiz, die vom Bund, einem
+interkantonalen Organ oder vom Kanton anerkannt sind;
+b) private Ausbildungsstätten in der Schweiz, soweit sie zu einem vom
+Bund anerkannten Abschluss führen;
+c) Ausbildungsstätten im Ausland, die vom ausländischen Staat oder einer
+internationalen Körperschaft für eine Ausbildung im tertiären
+Bildungsbereich sowie für Austauschprogramme auf der Sekundarstufe
+II oder im tertiären Bildungsbereich anerkannt sind; die Person in
+Ausbildung muss aber die Bedingungen für eine entsprechende
+Ausbildung in der Schweiz erfüllen.
+Art. 5
+Anerkannte Ausbildungskosten
+Als Ausbildungskosten gelten die Schulkosten und die Unterhaltskosten.
+Die Schulkosten werden auf der Basis des Schulgelds der betreffenden
+Ausbildungsstätte und einer Pauschale für weitere Auslagen für die Schule
+berechnet. Die Unterhaltskosten werden auf der Basis von offiziellen
+Referenzwerten berechnet.
+Art. 6
+Subsidiarität
+Die Ausbildungsbeiträge werden auf Gesuch hin gewährt, wenn die
+finanziellen Möglichkeiten der Person in Ausbildung, ihrer Eltern, ihres
+Ehegatten oder registrierten Partners und anderer gesetzlich für ihren
+Unterhalt verpflichteter Personen nicht ausreichen, um die
+Ausbildungskosten zu decken.
+
+2
+
+Stipendien und Studiendarlehen – G
+
+44.1
+
+Art. 7
+
+Arten von Ausbildungsbeiträgen
+a) Stipendien
+1 Die Stipendien sind einmalige oder wiederkehrende Geldleistungen, die
+nicht zurückbezahlt werden müssen. Artikel 15 bleibt vorbehalten.
+2 Die Ausbildungsbeiträge werden in Form von Stipendien gewährt für:
+a) die Vorbereitung auf eine Ausbildung nach Artikel 3 Bst. a;
+b) die Ausbildung auf Sekundarstufe II;
+c) die Erstausbildung im tertiären Bildungsbereich;. ein Masterabschluss
+gilt als Teil der Erstausbildung.
+Art. 8
+
+b) Darlehen
+
+1 Die Darlehen sind Ausbildungsbeiträge, die nach Abschluss oder Abbruch
+
+der Ausbildung zurückbezahlt werden müssen.
+2 Insbesondere werden Ausbildungsbeiträge in Form von Darlehen gewährt
+
+für:
+a) die Zeit der Ausbildung, die die Stipendiengewährungsdauer nach
+Artikel 9 übersteigt;
+b) Ausbildungen, die an einen Abschluss im tertiären Bildungsbereich
+anschliessen;
+c) Ausbildungsergänzungen;
+d) eine ergänzende Finanzierung einer Ausbildung in Härtefällen.
 Art. 9
-Wahl der Ausbildungsrichtung
-1 Der Bewerber kann die Ausbildungsrichtung frei wählen.
-2 Die Ausbildungsbeiträge werden aber nur gewährt, wenn der Bewerber
-die für die gewählte Ausbildung gestellten Anforderungen erfüllt.
-Art. 10
-
-Wahl des Ausbildungsortes
-a) in der Schweiz
-1 Der Bewerber kann den Ausbildungsort in der Schweiz frei wählen.
-2 Kann eine Ausbildung an mehreren Orten erlangt werden, so sind die
-Ausbildungsbeiträge nicht höher als der Betrag, der für die
-kostengünstigste Ausbildung gewährt würde. Die interkantonalen
-Vereinbarungen bleiben vorbehalten.
-Art. 11
-
-b) im Ausland
-
-1 Für eine Ausbildung im Ausland werden Ausbildungsbeiträge gewährt.
-2
-
-Wird die Ausbildung, die im Ausland erworben wird, auch in der
-Schweiz angeboten, so sind die Ausbildungsbeiträge nicht höher als der
-Betrag, der für die kostengünstigste Ausbildung in der Schweiz gewährt
-würde. Die internationalen Vereinbarungen bleiben vorbehalten.
-
-Art. 12
-Höhe der Ausbildungsbeiträge
-Für die Berechnung der Höhe der Ausbildungsbeiträge werden
-berücksichtigt einerseits:
-a) die tatsächlichen Ausbildungskosten;
-b) die finanziellen Möglichkeiten der Eltern des Bewerbers;
-c) die finanziellen Möglichkeiten des Bewerbers und seines Ehegatten
-oder seines eingetragenen Partners,
-und anderseits die zur Verfügung stehenden finanziellen Mittel.
-2
-Die finanziellen Möglichkeiten werden grundsätzlich unter
-Berücksichtigung aller steuerbaren Einkommen und des steuerbaren
-Vermögens bestimmt. Das Vermögen wird jedoch nur in den vom
-Ausführungsreglement vorgesehenen Grenzen berücksichtigt.
-3 Hat der Bewerber vor Beginn der Ausbildung, für die er
-Ausbildungsbeiträge anfordert, das 25. Altersjahr erfüllt und eine erste
-Ausbildung abgeschlossen, so werden die Einkommen der Eltern teilweise
-berücksichtigt.
+Dauer der Ausbildungsbeiträge
+Die Stipendien werden für die reguläre Dauer der betreffenden
+Ausbildung gewährt. Sie können in dem im Ausführungsreglement
+festgelegten Rahmen verlängert werden.
+2 Wird die Ausbildung wegen Krankheit, Unfall oder anderen besonderen
+Umständen unterbrochen oder verlängert sie sich aus einem solchen Grund,
+so wird diese Zeit nicht zur regulären Ausbildungsdauer gerechnet.
+3 Bei den Ausbildungsgängen, die zeitlich oder inhaltlich einer besonderen
+Struktur unterliegen, wird dieser Umstand berücksichtigt. Das
+Ausführungsreglement regelt die Einzelheiten.
+4 Bei einem Ausbildungswechsel können die Stipendien verweigert oder
+gekürzt werden.
+5 Für Ausbildungen oder Teile davon, die nach dem 40. Altersjahr oder
+nach insgesamt elf Jahren nachobligatorischer Ausbildung aufgenommen
+oder besucht werden, können nur Darlehen gewährt werden
 1
 
 3
 
-Stipendien und Ausbildungsdarlehen – G
+Stipendien und Studiendarlehen – G
 
 44.1
 
-Art. 13
-Art der Berechnung
-Das Ausführungsreglement bestimmt die Art der Berechnung der
-Ausbildungsbeiträge. Diese muss für alle Ausbildungsrichtungen dieselbe
-sein.
-Art. 14
-Dauer der Beitragsgewährung
-1 Die Ausbildungsbeiträge werden für die übliche Dauer der Ausbildung
-gewährt und wenn der Bewerber die Anforderungen der gewählten
-Ausbildung erfüllt.
-2 Eine Unterbrechung oder Verlängerung der Ausbildung wegen Krankheit,
-Unfall oder anderen besonderen Umständen wird nicht zur üblichen
-Studiendauer hinzugerechnet.
-3 Wechselt der Bewerber die Ausbildungsrichtung, so können die
-Ausbildungsbeiträge verweigert, herabgesetzt oder verlängert werden.
-Art. 15
-Auskunftspflicht
-Der Bewerber hat die für die Prüfung seines Gesuchs erforderlichen
-Angaben und Unterlagen zu liefern und alle Änderungen in seinen
-persönlichen oder finanziellen Verhältnissen zu melden.
-Art. 16
-Rückerstattung
-Die Ausbildungsbeiträge sind ganz oder teilweise zurückzuerstatten, wenn:
-a) die Ausbildungsbeiträge aufgrund falscher oder unvollständiger
-Angaben erlangt worden sind;
-b) die Ausbildungsbeiträge nicht für die Ausbildung verwendet wurden,
-für die sie gewährt worden sind;
-c) der Empfänger seine Ausbildung ohne triftigen Grund vorzeitig
-aufgibt.
-3. KAPITEL
-Organisation und Finanzierung
-Art. 17
-Staatsrat
-Der Staatsrat hat folgende Befugnisse:
-a) Er übt die Oberaufsicht im Bereich der Ausbildungsbeiträge aus.
-b) Er erlässt das Ausführungsreglement.
-c) Er setzt die Mindest- und Höchstbeträge der Ausbildungsbeiträge fest.
+2. KAPITEL
+Bedingungen und Verfahren für die Gewährung von
+Ausbildungsbeiträgen
+Art. 10
+Empfänger
+1 Ausbildungsbeiträge können auf Gesuch hin folgenden Personen, die
+ihren stipendienrechtlichen Wohnsitz im Kanton haben, gewährt werden:
+a) Schweizer Bürgerinnen und Schweizer Bürgern;
+b) Personen mit ausländischem Bürgerrecht, die über eine
+Niederlassungsbewilligung
+für
+die
+Schweiz
+oder
+eine
+Jahresaufenthaltsbewilligung verfügen;
+c) in der Schweiz wohnhaften und von ihr anerkannten Flüchtlingen oder
+Staatenlosen;
+d) Angehörigen von Mitgliedstaaten der Europäischen Union (EU) und der
+Europäischen Freihandelsassoziation (EFTA), soweit sie den Schweizer
+Bürgerinnen und Bürgern im Stipendien- und Studiendarlehensbereich
+durch internationale Abkommen gleichgestellt sind.
+2 Das Ausführungsreglement legt den Begriff des stipendienrechtlichen
+Wohnsitzes genauer fest.
+Art. 11
+Wahl von Ausbildungsrichtung und Ausbildungsort
+Die Person in Ausbildung kann die Ausbildungsrichtung und den
+Ausbildungsort frei wählen.
+2 Die Ausbildungsbeiträge werden jedoch nur gewährt, wenn die Person in
+Ausbildung die Anforderungen der gewählten Ausbildungsrichtung erfüllt.
+3 Wird eine Ausbildung der Sekundarstufe II ausserhalb des Kantons oder
+an einer privaten Ausbildungsstätte besucht, so können die
+Ausbildungsbeiträge nicht höher sein als für diese Ausbildung an einer
+öffentlichen Ausbildungsstätte des Kantons.
+4 Wird eine Ausbildung der Tertiärstufe an einer privaten Ausbildungsstätte
+besucht, so können die Ausbildungsbeiträge nicht höher sein als für diese
+Ausbildung an einer öffentlichen Ausbildungsstätte.
+5 Wird eine Ausbildung, die auch in der Schweiz angeboten wird, im
+Ausland besucht, so können die Ausbildungsbeiträge nicht höher sein als
+für diese Ausbildung in der Schweiz.
+6 Austauschprogramme der Ausbildungsstätten und interkantonale und
+internationale Abkommen bleiben vorbehalten.
+1
+
 4
 
-Stipendien und Ausbildungsdarlehen – G
+Stipendien und Studiendarlehen – G
+
+Art. 12
 
 44.1
 
-d) Er trifft die notwendigen Massnahmen zur Gewährleistung der
-interkantonalen Zusammenarbeit im Bereich der Ausbildungsbeiträge.
-Art. 18
-Direktion
-Die Direktion, die für Stipendien und Ausbildungsdarlehen zuständig ist 1)
-(die Direktion), hat folgende Befugnisse:
-a) Sie arbeitet das Ausführungsreglement aus.
-b) Sie sorgt für den Vollzug dieses Gesetzes und des
-Ausführungsreglements.
-c) Sie behandelt innerhalb des Staates die Fragen, die im Zusammenhang
-mit den Ausbildungsbeiträgen stehen und nicht in den
-Zuständigkeitsbereich einer anderen Behörde fallen.
-d) Sie sorgt für die Verbindung zum Bund, zu den Gemeinden sowie zu
-den Institutionen, die Bundesbeiträge erhalten.
-1) Heute: Direktion für Erziehung, Kultur und Sport.
+Berechnung der Ausbildungsbeiträge
 
-Art. 19
+1 Für die Berechnung des Ausbildungsbeitrags werden berücksichtigt:
 
-Kommission für Ausbildungsbeiträge
-a) Befugnisse
-1 Es wird eine Kommission für Ausbildungsbeiträge (im folgenden: die
-Kommission) eingesetzt.
-2 Die Kommission hat folgende Befugnisse:
-a) Sie entscheidet über die Gewährung und die Rückerstattung der
-Ausbildungsbeiträge und setzt deren Höhe und die Einzelheiten fest.
-b) Sie verwaltet den kantonalen Ausbildungsfonds.
-c) Sie begutachtet die Gesetzes- und Reglementsentwürfe im
-Zusammenhang mit den Ausbildungsbeiträgen.
-d) Sie macht der Direktion Vorschläge für alle Massnahmen, die sich im
-Bereich der Ausbildungsbeiträge aufdrängen.
-e) Sie erstattet dem Staatsrat jährlich Bericht über ihre Geschäftsführung.
-f) Sie übt die weiteren Befugnisse aus, die ihr das Gesetz und das
-Ausführungsreglement übertragen.
-Art. 20
-b) Zusammensetzung
-1 Die Kommission setzt sich zusammen aus einem Präsidenten, einem
-Vizepräsidenten und elf Mitgliedern, die vom Staatsrat ernannt werden.
-2 Ihr gehören an:
-a) ein Vertreter des Amtes, das für die Berufsbildung zuständig ist 1);
+a) die Ausbildungskosten nach Artikel 5;
+b) die finanziellen Möglichkeiten der Person in Ausbildung, ihrer Eltern,
+ihres Ehepartners oder registrierten Partners oder anderer gesetzlich für
+ihren Unterhalt verpflichteter Personen;
+c) eine zumutbare finanzielle Beteiligung der Person in Ausbildung;
+d) die budgetären Möglichkeiten des Staates.
+2 Die finanziellen Möglichkeiten nach Absatz 1 Bst. b werden grundsätzlich
+aufgrund aller Einkünfte und des Vermögens festgelegt.
+3 Die finanzielle Beteiligung, die von den Eltern, dem Ehegatten oder
+registrierten Partner und anderen gesetzlich für den Unterhalt verpflichteten
+Personen
+verlangt
+werden
+kann,
+wird
+nach
+Abzug
+der
+Lebenshaltungskosten, die aufgrund der offiziellen Referenzwerte
+berechnet werden, festgelegt.
+4 Ist die Person in Ausbildung über 25 Jahre alt, so werden die finanziellen
+Möglichkeiten ihrer Eltern und weiterer Personen, die gesetzlich zu ihrem
+Unterhalt verpflichtet sind, nur noch teilweise berücksichtigt.
+5 Das Ausführungsreglement legt das System für die Berechnung der
+Ausbildungsbeiträge sowie das Verfahren für die Gewährung fest.
+Art. 13
+
+Deckung des festgestellten Fehlbetrags
+
+Die Differenz zwischen den Ausbildungskosten nach Artikel 5 und den
+Mitteln nach Artikel 12 Abs. 1 Bst. b und c bildet den festgestellten
+Fehlbetrag. Dieser wird durch den Ausbildungsbeitrag in den Grenzen der
+im Ausführungsreglement festgelegten Höchstbeträge gedeckt.
+Art. 14
+Pflichten der Person in Ausbildung
+Der Bezug von Ausbildungsbeiträgen ist mit den folgenden Pflichten
+verbunden:
+a) die Person in Ausbildung muss die zur Prüfung ihres Gesuchs
+erforderlichen Angaben und Unterlagen vorlegen;
+b) die Person in Ausbildung muss sich schriftlich dazu verpflichten, den
+bezogenen Ausbildungsbeitrag ausschliesslich zum Zweck der
+vorgesehenen Ausbildung zu verwenden und jede Änderung ihrer
+persönlichen oder finanziellen Situation zu melden.
+
 5
 
-Stipendien und Ausbildungsdarlehen – G
+Stipendien und Studiendarlehen – G
+
+Art. 15
 
 44.1
 
-b) ein Vertreter der Mittelschulen;
-c) ein Vertreter der Krankenpflegeschule;
-d) ein Vertreter des Landwirtschaftlichen Instituts des Kantons Freiburg;
-e) ein Vertreter der Fachhochschule Freiburg für Technik und Wirtschaft;
-f) ein Vertreter der Universität;
-g) ein Berufsberater.
-3 Der Direktionsvorsteher oder der von ihm bezeichnete Vertreter kann mit
-beratender Stimme an den Sitzungen teilnehmen.
-1) Heute: Amt für Berufsbildung.
+Rückerstattung
 
-Art. 21
-c) Organisation
-1 Die Kommission ist der Direktion administrativ zugewiesen.
-2 Sie kann in Subkommissionen tagen, die beauftragt sind, die Akten zu
-prüfen und typische Fälle einer Ausbildungsrichtung sowie besondere
-Fragen im Zusammenhang mit den Ausbildungsbeiträgen zu behandeln.
-Art. 22
+Ausbildungsbeiträge müssen ganz oder teilweise zurückerstattet werden,
+wenn:
+a) die Ausbildungsbeiträge auf Grund von falschen oder aufgrund von
+unvollständigen oder geänderten Angaben zu Unrecht erlangt wurden;
+b) die Ausbildungsbeiträge nicht für die Ausbildung verwendet wurden,
+für die sie gewährt worden waren;
+c) die Person in Ausbildung ihre Ausbildung vor Ende des Zeitraums
+abbricht, für den sie bereits einen Ausbildungsbeitrag bezogen hat.
+3. KAPITEL
+Organisation und Finanzierung
+Art. 16
+
+Staatsrat
+
+1
+
+Der Staatsrat legt die allgemeine Politik im Bereich der
+Ausbildungsbeiträge fest und übt die Oberaufsicht aus.
+2 Er erlässt das Ausführungsreglement und kann der für die
+Ausbildungsbeiträge zuständigen Direktion 1) (die Direktion) die Befugnis
+übertragen, in besonderen Bereichen Vollzugsbestimmungen zu erlassen.
+3 Er trifft die der Förderung der interkantonalen Zusammenarbeit dienenden
+Massnahmen.
+4 Er übt die weiteren Befugnisse aus, die ihm das Gesetz und das
+Ausführungsreglement übertragen.
+1) Heute: Direktion für Erziehung, Kultur und Sport.
+
+Art. 17
+Direktion
+1 Die Direktion ist Vollzugsbehörde dieses Gesetzes.
+2 Sie sorgt für die Verbindung zu Bundesbehörden, interkantonalen
+Organen und Gemeinden.
+3 Sie erlässt die Vollzugsbestimmungen in den besonderen Bereichen nach
+Artikel 16 Abs. 2.
+4 Sie übt die Zuständigkeiten aus, die dieses Gesetz und das
+Ausführungsreglement nicht ausdrücklich einer anderen Behörde
+vorbehalten.
+
+6
+
+Stipendien und Studiendarlehen – G
+
+44.1
+
+Art. 18
+
+Kommission für Ausbildungsbeiträge
+a) Zusammensetzung
+1 Es wird eine Kommission für Ausbildungsbeiträge (die Kommission)
+eingesetzt, die der Direktion administrativ zugewiesen ist.
+2 Der Staatsrat legt die Zusammensetzung der Kommission fest; er
+bezeichnet den Vorsitz, den stellvertretenden Vorsitz und die Mitglieder.
+Art. 19
+
+b) Befugnisse
+
+1 Die Kommission hat die folgenden Befugnisse:
+
+a) Sie nimmt Stellung zu den Gesetzesentwürfen und Reglementen, soweit
+sie die Ausbildungsbeiträge betreffen, zu jeder allgemeinen Frage, mit
+der die Direktion sie betraut, sowie zu besonderen Fällen, die das Amt
+ihr unterbreitet und die nicht in den Vollzugsbestimmungen der
+Direktion geregelt sind.
+b) Sie kann der Direktion Vorschläge für Massnahmen unterbreiten, die
+sich im Bereich der Ausbildungsbeiträge aufdrängen.
+c) Sie
+erarbeitet
+zuhanden
+der
+Direktion
+die
+nötigen
+Vollzugsbestimmungen für die besonderen Bereiche.
+d) Sie entscheidet über Einsprachen.
+e) Sie entscheidet in unklaren Fällen über die Anerkennung einer
+Ausbildung.
+f) Sie entscheidet über die Verwendung des kantonalen Ausbildungsfonds.
+g) Sie übt die Befugnisse aus, die ihr das Gesetz und das
+Ausführungsreglement verleihen oder die ihr übertragen wurden.
+2
+Das Ausführungsreglement kann der Kommission weitere
+Entscheidungskompetenzen über besondere Geschäfte übertragen.
+Art. 20
+
 Amt
-1 Die Direktion umfasst ein Amt, das für die Ausbildungsbeiträge
+
+1
+
+Die Direktion verfügt über ein Amt, das für die Ausbildungsbeiträge
 zuständig ist 1) (das Amt).
-2 Das Amt ist das ausführende Organ der Kommission; es besorgt deren
-Sekretariat.
+2 Das Amt übt die folgenden Befugnisse aus:
+a) Es entscheidet über Gewährung und Rückerstattung von
+Ausbildungsbeiträgen.
+b) Es holt in den Fällen, die nicht in den Vollzugsbestimmungen der
+Direktion geregelt sind, die Meinung der Kommission ein.
+c) Es besorgt das Sekretariat der Kommission.
+
+7
+
+Stipendien und Studiendarlehen – G
+
+44.1
+
+d) Es übt die Befugnisse aus, die ihm Gesetz und Ausführungsreglement
+verleihen oder die ihm übertragen wurden.
 1) Heute: Amt für Ausbildungsbeiträge.
 
-Art. 23
-Finanzielle Mittel
-1 Die Ausbildungsbeiträge werden in erster Linie finanziert durch:
-a) die jährlichen im Staatsvoranschlag dafür vorgesehenen Beträge;
-b) die Bundesbeiträge,
-und subsidiär durch den kantonalen Ausbildungsfonds (im Folgenden: der
-Fonds).
+Art. 21
+
+Finanzierung
+
+1 Die Finanzierung wird gesichert:
+
+a) durch jährlich im Staatsvoranschlag vorgesehene Beträge;
+b) durch die Bundesbeiträge für die Ausbildungen im tertiären
+Bildungsbereich;
+c) subsidiär durch den kantonalen Ausbildungsfonds (der Fonds).
 2 Der Fonds wird geäufnet durch:
-a) die Vermächtnisse, die Schenkungen und alle andern Geldmittel, die
-ihm zugeführt werden;
+a) Vermächtnisse, Schenkungen und alle andern Geldmittel, die ihm
+zugeführt werden;
 b) die Erträge des Vermögens des Fonds;
 c) die allfällige Einzahlung des Kapitals oder des Einkommens von
 Spezialfonds, die mit dem gleichen Zweck wie dieses Gesetz errichtet
 wurden.
-6
+4. KAPITEL
+Rechtsmittel
+Art. 22
+Einsprache
+Entscheide des Amts können innert dreissig Tagen nach Mitteilung bei der
+Kommission schriftlich mit begründeter Einsprache angefochten werden.
+Art. 23
 
-Stipendien und Ausbildungsdarlehen – G
+Beschwerde
+
+Die Einspracheentscheide der Kommission können nach dem Gesetz über
+die Verwaltungsrechtspflege angefochten werden.
+5. KAPITEL
+Schlussbestimmungen
+Art. 24
+
+Übergangsbestimmungen
+
+1 Dieses Gesetz gilt für jede Ausbildung und jeden Teil einer Ausbildung,
+
+die nach seinem Inkrafttreten beginnen.
+2 Die nach bisherigem Recht anerkannten Ausbildungen bleiben bis zum
+
+regulären Ende der Ausbildung anerkannt.
+
+8
+
+Stipendien und Studiendarlehen – G
+
+Art. 25
 
 44.1
 
-4. KAPITEL
-Rechtsmittel
-Art. 24
-Einsprache
-Die Entscheide der Kommission können innert dreissig Tagen mit einer
-schriftlichen und begründeten Einsprache bei der Kommission angefochten
-werden.
-Art. 25
-Beschwerde
-Die Einspracheentscheide sind mit Beschwerde gemäss dem Gesetz über
-die Verwaltungsrechtspflege anfechtbar.
-5. KAPITEL
-Schluss- und Übergangsbestimmungen
-Art. 26
 Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a) das Gesetz vom 6. Mai 1966 betreffend die Studienbeihilfen;
-b) die Artikel 4 Bst. g und 5 des Einführungsgesetzes vom 19. September
-1985 zum Bundesgesetz über die Berufsbildung;
-c) die Artikel 33–36 des Gesetzes vom 19. Dezember 1919 über den
-landwirtschaftlichen Unterricht.
-Art. 27
-Übergangsrecht
-Die Bestimmungen des bisherigen Rechts bleiben auf die Entscheide
-anwendbar, die vor dem Inkrafttreten dieses Gesetzes gefasst worden sind.
-Art. 28
-Ausführung und Inkrafttreten
-Der Staatsrat wird mit der Ausführung dieses Gesetzes beauftragt. Er setzt
-den Zeitpunkt des Inkrafttretens fest. 1)
-1) Datum des Inkrafttretens: 1. September 1992 (StRB 23.4.1991).
 
-7
+Das Gesetz vom 28. November 1990 über die Stipendien und
+Ausbildungsdarlehen (SGF 44.1) wird aufgehoben.
+Art. 26
+
+Inkrafttreten und Referendum
+
+1 Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 1)
+2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
+
+dem Finanzreferendum.
+1) Datum des Inkrafttretens: 1. September 2008 (StRB 8.4.2008).
+
+9
