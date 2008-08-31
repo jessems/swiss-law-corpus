@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080701-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,21 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Fischerei
 (VBGF)
-vom 24. November 1993 (Stand am 1. Juli 2008)
+vom 24. November 1993 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und
-21 Absatz 1 des Bundesgesetzes vom 21. Juni 19911 über die Fischerei (Gesetz),
-Artikel 33 des Tierschutzgesetzes vom 9. März 19782,
-Artikel 53 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19663,
-in Ausführung des Übereinkommens vom 19. September 19794 über die Erhaltung
-der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume (Berner Konvention),
-in Ausführung des Übereinkommens vom 12. April 19995 zum Schutz des Rheins,6
+gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und 21 Absatz 1
+des Bundesgesetzes vom 21. Juni 19911 über die Fischerei (Gesetz),
+auf Artikel 33 des Tierschutzgesetzes vom 9. März 19782,
+auf Artikel 53 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19663,
+und auf Artikel 29f Absatz 2 Buchstaben c und d des Umweltschutzgesetzes vom
+7. Oktober 19834,
+in Ausführung des Übereinkommens vom 19. September 19795 über die Erhaltung
+der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume (Berner Konvention)
+und des Übereinkommens vom 12. April 19996 zum Schutze des Rheins,7
 verordnet:
 
-1. Abschnitt: Schutz und Nutzung der Fische und Krebse7
+1. Abschnitt: Schutz und Nutzung der Fische und Krebse8
 Art. 1
 
 Schonzeiten
@@ -41,8 +43,6 @@ Forellen (Salmo trutta, alle Unterarten)
 Seesaibling (Salvelinus alpinus)
 Felchen (Coregonus spp.)
 Äsche (Thymallus thymallus)
-Alborella (Alburnus alburnus alborella)
-einheimische Krebse (Reptantia)
 
 Wochen
 
@@ -51,31 +51,27 @@ Wochen
 8
 6
 10
-4
-40.8
 
-2 Die Kantone legen Beginn und Ende der Schonzeit so fest, dass diese jeweils die
-
-Fortpflanzungsperiode umfassen.
 AS 1993 3384
 1
 SR 923.0
 2
-SR 455
+[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
+2003 4181, 2006 1425 2197 Anhang Ziff. 45. 2008 2965 Art. 43]. Siehe heute: das BG
+vom 16. Dez. 2005 (SR 455).
 3
 SR 916.40
 4
-SR 0.455
+SR 814.01
 5
-SR 0.814.284
+SR 0.455
 6
-Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
+SR 0.814.284
 7
-Fassung gemäss Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
+Fassung gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008, in
+Kraft seit 1. Okt. 2008 (SR 814.911).
 8
-Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
 
 1
 
@@ -83,6 +79,15 @@ Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 
 Fischerei
 
+Alborella (Alburnus alburnus alborella)
+einheimische Krebse (Reptantia)
+
+4
+40.9
+
+2 Die Kantone legen Beginn und Ende der Schonzeit so fest, dass diese jeweils die
+
+Fortpflanzungsperiode umfassen.
 3 Sie können die Schonzeiten verlängern und auf weitere Fischarten ausdehnen. Sie
 
 sind dazu verpflichtet, wenn dies zur Wahrung der nachhaltigen Nutzung einheimischer Fisch- und Krebsbestände notwendig ist.
@@ -114,7 +119,7 @@ cm
 28
 12
 9
-9.9
+9.10
 
 2 Fische werden von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten
 
@@ -125,7 +130,7 @@ untermassige Fische einen möglichst kleinen Fanganteil ausmachen.
 4 Die Kantone können die Fangmindestmasse erhöhen und auf weitere Fisch- und
 
 Krebsarten ausdehnen. Sie sind dazu verpflichtet, wenn dies zur Wahrung der nachhaltigen Nutzung einheimischer Fisch- und Krebsbestände notwendig ist.
-Art. 2a10
+Art. 2a11
 
 Fangverbote
 
@@ -135,12 +140,7 @@ für die keine Schonzeiten oder Fangmindestmasse nach den Artikeln 1 oder 2 best
 2 Zurückversetzte oder beim Angeln festgestellte Lachse (Salmo salar) sind der
 kantonalen Fischereifachstelle unverzüglich zu melden.
 
-Art. 311
-
-Sonderfänge
-
-Die Kantone können Sonderfänge durchführen oder durchführen lassen, insbesondere zum Abfischen vor technischen Eingriffen, zur Bekämpfung von Krankheiten,
-zur Laichgewinnung, zum Abfischen von Aufzuchtgewässern oder für fischereibio9
+9
 10
 11
 
@@ -148,17 +148,24 @@ zur Laichgewinnung, zum Abfischen von Aufzuchtgewässern oder für fischereibio9
 
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
-Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3951).
+Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 
 923.01
 
 Verordnung
 
-logische Erhebungen. Dabei kann von den Schonzeiten, Fangmindestmassen und
-Fangverboten abgewichen werden.
+Art. 312
+
+Sonderfänge
+
+Die Kantone können Sonderfänge durchführen oder durchführen lassen, insbesondere zum Abfischen vor technischen Eingriffen, zur Bekämpfung von Krankheiten,
+zur Laichgewinnung, zum Abfischen von Aufzuchtgewässern oder für fischereibiologische Erhebungen. Dabei kann soweit notwendig von den Artikeln 1–2a dieser
+Verordnung sowie von den Artikeln 23 Absatz 1 Buchstaben a–d und 100 Absatz 2
+erster Satz der Tierschutzverordnung vom 23. April 200813 (TSchV) abgewichen
+werden.14
 Art. 4
 
 Generelle Ausnahmen von den Schonzeiten und Fangmindestmassen
@@ -176,47 +183,116 @@ Anhang 1 mit dem Gefährdungsstatus 1–4 bezeichneten Fische und Krebse.
 
 Gesetzes) werden unter Berücksichtigung des schweizerischen und europäischen
 Gefährdungs- und Schutzstatus nach Anhang 1 sowie der Art der lokalen Gefährdung durchgeführt.
-Art. 5a12
+Art. 5a15
 
-Schutz des Lachses
+Anforderungen an die Fangberechtigung
 
-Der Lachs (Salmo salar) darf nicht gefangen werden. Zurückversetzte oder beim
-Angeln festgestellte Lachse sind der kantonalen Fischereifachstelle unverzüglich zu
-melden.
-Art. 5b13
+Wer eine Berechtigung zum Fang von Fischen oder Krebsen erwerben will, muss
+nachweisen, dass er oder sie ausreichende Kenntnisse über Fische und Krebse und
+die tierschutzgerechte Ausübung der Fischerei hat.
+Art. 5b16
 
-Lebende Köderfische
+Tierschutz bei der Fangausübung
 
-1 Es ist verboten, lebende Köderfische zu verwenden.14
-2 Die Kantone dürfen lebende einheimische Köderfische (Anhang 1) für den Fang
+1 Abweichend von Artikel 100 Absatz 2 erster Satz TSchV17 müssen folgende zum
 
-von Raubfischen in Gewässern oder in Teilen von Gewässern zulassen, in denen
-Raubfische anders kaum gefangen werden können. Die lebenden Köderfische dürfen
-nur am Maul befestigt werden.
-Art. 5c15
-
-Bekämpfung von Tierseuchen
-
-Die Kantone sorgen dafür, dass durch den Besatz von Fischen oder Krebsen keine
-Tierseuchen verbreitet werden.
+Verzehr gefangene Fische nicht unverzüglich getötet werden:
+a.
 
 12
 13
 14
 15
+16
 
-Eingefügt durch Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 93).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2003 (AS 2001 93).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2003
-(AS 2001 2482).
-Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
+17
+
+Fische, die von Berufsfischerinnen und Berufsfischern sowie von Anglerinnen und Anglern, welche über einen Sachkundenachweis nach Artikel 5a
+
+Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
+SR 455.1
+Fassung des zweiten Satzes gemäss Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23.
+April 2008, in Kraft seit 1. Jan. 2009 (SR 455.1).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss Ziff. I der
+V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2009 (AS 2006 3951).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss
+Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23. April 2008, in Kraft seit 1. Jan.
+2009 (SR 455.1).
+SR 455.1
 
 3
 
 923.01
 
 Fischerei
+
+verfügen, kurzfristig gehältert werden; die Fische dürfen durch die Hälterung
+nicht leiden;
+b.
+
+Fische, die von Berufsfischerinnen und Berufsfischern gefangen worden
+sind, wenn die unverzügliche Tötung wegen widriger Witterungsverhältnisse
+oder Massenfang nicht möglich ist; solche Fische dürfen abweichend von
+Artikel 23 Absatz 1 Buchstabe d TSchV auf Eis oder in Eiswasser transportiert werden und sind zum frühestmöglichen Zeitpunkt, jedoch spätestens bei
+Ankunft im Betrieb zu töten.
+
+2 Zum Verzehr gefangene Fische, die den Schonbestimmungen nicht entsprechen
+
+und von den Anglerinnen und Anglern als nicht mehr lebensfähig beurteilt werden,
+müssen sofort getötet und zurückversetzt werden. Werden sie als lebensfähig beurteilt, so dürfen sie abweichend von Artikel 100 Absatz 2 erster Satz TSchV nicht
+getötet werden und müssen ebenfalls sofort zurückversetzt werden.
+3 Abweichend von Artikel 23 Absatz 1 Buchstabe b TSchV können die Kantone das
+
+Verwenden von lebenden einheimischen Köderfischen (Anhang 1) für den Fang von
+Raubfischen durch Anglerinnen und Angler, welche über einen Sachkundenachweis
+nach Artikel 5a verfügen, in Gewässern oder in Teilen von Gewässern zulassen, in
+denen Raubfische anders kaum gefangen werden können. Die lebenden Köderfische
+dürfen nur am Maul befestigt werden.
+4 Abweichend von Artikel 23 Absatz 1 Buchstabe c TSchV können die Kantone das
+
+Verwenden von Angeln mit Widerhaken durch Anglerinnen und Angler, welche über
+einen Sachkundenachweis nach Artikel 5a verfügen, zulassen für:
+a.
+
+die Hegenenfischerei;
+
+b.
+
+die Schleppangelfischerei;
+
+c.
+
+das Angeln, wenn dies die befischten Tiere insgesamt weniger belastet.
+
+Art. 5c18
+
+Bekämpfung von Tierseuchen
+
+Die Kantone sorgen dafür, dass durch den Besatz von Fischen oder Krebsen keine
+Tierseuchen verbreitet werden.
+Art. 5d19
+
+Strafbestimmung
+
+Widerhandlungen gegen Artikel 5b werden nach Artikel 26 des Tierschutzgesetzes
+vom 16. Dezember 200520 geahndet.
+
+18
+19
+20
+
+4
+
+Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3951).
+Eingefügt durch Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23. April 2008, in
+Kraft seit 1. Jan. 2009 (SR 455.1).
+SR 455
+
+923.01
+
+Verordnung
 
 2. Abschnitt:
 Bewilligung für das Einführen und Einsetzen fremder Fische
@@ -247,7 +323,7 @@ genetisch nicht ausreichend verwandt sind.
 
 3 Als Aquarienfische gelten Fische und Krebse, die:
 
-a.16 ausschliesslich in Aquarien eingesetzt werden, deren allfälliger Auslauf in
+a.21 ausschliesslich in Aquarien eingesetzt werden, deren allfälliger Auslauf in
 eine Kanalisation mit Anschluss an eine Abwasserreinigungsanlage mündet;
 und
 b.
@@ -257,11 +333,11 @@ weder als Köderfische noch als Speisefische oder -krebse genutzt werden.
 4 Als Gartenteiche gelten kleine künstliche Gewässer ohne Zu- und Abfluss, in denen
 
 keine Fische oder Krebse gehalten werden, die als Köderfische oder als Speisefische
-oder -krebse genutzt werden.17
+oder -krebse genutzt werden.22
 5 Als Einsetzen gilt jedes Einbringen von Fischen und Krebsen in natürliche oder
 
 künstliche, öffentliche oder private Gewässer, einschliesslich Fischzuchtanlagen,
-Gartenteiche und Aquarien.18
+Gartenteiche und Aquarien.23
 Art. 7
 
 Bewilligungsvoraussetzungen
@@ -269,11 +345,9 @@ Bewilligungsvoraussetzungen
 Die Voraussetzungen von Artikel 6 Absatz 2 des Gesetzes sind in der Regel erfüllt,
 wenn:
 
-16
-17
-18
-
-4
+21
+22
+23
 
 a.
 
@@ -292,14 +366,16 @@ Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 
+5
+
 923.01
 
-Verordnung
+Fischerei
 
-c.19 landesfremde Fische, die in Anhang 3 nicht aufgeführt sind, als Speisefische
+c.24 landesfremde Fische, die in Anhang 3 nicht aufgeführt sind, als Speisefische
 in geschlossenen Fischzuchtanlagen, deren allfälliger Auslauf in eine Kanalisation mit Anschluss an eine Abwasserreinigungsanlage mündet, eingesetzt
 werden;
-d.20 landesfremde Fische und Krebse nach Anhang 3 für öffentliche Ausstellungen und Zoos oder für die Forschung in Aquarien eingesetzt werden, aus
+d.25 landesfremde Fische und Krebse nach Anhang 3 für öffentliche Ausstellungen und Zoos oder für die Forschung in Aquarien eingesetzt werden, aus
 denen sie nicht in ein anderes Gewässer entweichen können, und der allfällige Auslauf des Aquariums in eine Kanalisation mit Anschluss an eine
 Abwasserreinigungsanlage mündet.
 Art. 8
@@ -319,11 +395,11 @@ Meerfische und -krebse, die in Süsswasser nicht überleben können;
 c.
 
 Fische zum Halten in Gartenteichen und Aquarienfische, die nicht in Anhang
-3 aufgeführt sind.21
+3 aufgeführt sind.26
 
 2 Ohne Bewilligung nach Artikel 6 Absatz 1 des Gesetzes dürfen eingesetzt wer-
 
-den:22
+den:27
 a.
 
 Fische und Krebse nach Anhang 1 in offene Gewässer, wenn ihr Einsatzort
@@ -339,17 +415,19 @@ c.
 Fische nach Anhang 2, wenn ihr Einsatzort innerhalb des erlaubten Einsatzbereichs liegt und die notwendigen Massnahmen gegen das Entweichen
 getroffen werden;
 
-d.23 Fische, die nicht in Anhang 3 aufgeführt sind, in Gartenteiche und Aquarien.
+d.28 Fische, die nicht in Anhang 3 aufgeführt sind, in Gartenteiche und Aquarien.
 3 Die Kantone können in Fällen nach Absatz 2 Buchstaben a–c Vorschriften über das
 
 Einsetzen erlassen, wenn dies zur Erhaltung lokaler Rassen oder zur Wahrung der
 nachhaltigen Nutzung notwendig ist.
 
-19
-20
-21
-22
-23
+24
+25
+26
+27
+28
+
+6
 
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
@@ -361,29 +439,35 @@ Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
-
-5
 
 923.01
 
-Fischerei
+Verordnung
 
 Art. 9
 
 Verfahren
 
-1 Die Bewilligung für das Einführen und nachfolgende Einsetzen landes- oder stand-
+1
 
-ortfremder Arten, Rassen und Varietäten von Fischen und Krebsen richtet sich nach
-Artikel 25 der Verordnung vom 20. April 198824 über die Ein-, Durch- und Ausfuhr
-von Tieren und Tierprodukten.
-2 Eine Bewilligung des Bundesamtes für Umwelt25 (Bundesamt) ist erforderlich für
+Die Bewilligung für das Einführen und nachfolgende Einsetzen landes- oder standortfremder Arten, Rassen und Varietäten von Fischen und Krebsen richtet sich nach
+Artikel 12 der Artenschutzverordnung vom 18. April 200729.30
+
+2 Eine Bewilligung des Bundesamtes für Umwelt31 (Bundesamt) ist erforderlich für
+
 das Einsetzen landes- und standortfremder Arten, Rassen und Varietäten von Fischen
 und Krebsen.
 3 Die Bewilligungsgesuche für das Einsetzen müssen der kantonalen Behörde mit
 
 begründetem Antrag eingereicht werden. Diese leitet sie mit ihrer Stellungnahme an
 das Bundesamt weiter.
+
+2a. Abschnitt:32 Bekämpfung landesfremder Fische und Krebse
+Art. 9a
+1 Die Kantone treffen Massnahmen, damit landesfremde Fische und Krebse nach
+
+Anhang 3, die in Gewässer gelangt sind, sich nicht ausbreiten; soweit möglich entfernen sie diese.
+2 Das Bundesamt koordiniert, soweit erforderlich, die Massnahmen.
 
 3. Abschnitt: Grundlagenbeschaffung und Förderung
 Art. 10
@@ -396,6 +480,12 @@ und Krebse mit dem Gefährdungsstatus 1–3 leben.
 2 Sie liefern dem Bundesamt bis Ende August die Angaben über die im Vorjahr ein-
 
 gesetzten und gefangenen Fische und Krebse. Sie gliedern diese nach:
+
+29
+30
+31
+32
+
 a.
 
 Seen und Fliessgewässer;
@@ -408,10 +498,25 @@ c.
 
 Berufs- und Angelfischerei.
 
-3 Überdies
+SR 453
+Fassung gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008, in
+Kraft seit 1. Okt. 2008 (SR 814.911).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008, in
+Kraft seit 1. Okt. 2008 (SR 814.911).
 
-teilen sie dem Bundesamt die Resultate ihrer Erhebungen über die
-Zusammensetzung der Fisch- und Krebsbestände mit.
+7
+
+923.01
+
+Fischerei
+
+3
+
+Überdies teilen sie dem Bundesamt die Ergebnisse ihrer Erhebungen über die
+Zusammensetzung der Fisch- und Krebsbestände sowie ihrer Massnahmen nach
+Artikel 9a mit.33
 Art. 11
 
 Erhebungen über Fisch- und Krebsbestände
@@ -419,13 +524,6 @@ Erhebungen über Fisch- und Krebsbestände
 1 Bevor die Kantone bei fischereispezifischen Erhebungen Fische oder Krebse mar-
 
 kieren, teilen sie dem Bundesamt folgende Angaben mit:
-
-24
-
-25
-
-6
-
 a.
 
 den Zweck der Markierung;
@@ -442,19 +540,6 @@ d.
 
 die Bezeichnungen bei individueller Markierung;
 
-[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
-Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
-Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2, 2003
-1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104, 2007
-1469 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]. Siehe heute: die V
-vom 18. April 2007 (SR 916.443.10).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-923.01
-
-Verordnung
-
 e.
 
 den Beginn und die Dauer der Erhebung;
@@ -465,12 +550,12 @@ die Organisation der Auswertung.
 
 2 Das Bundesamt erlässt im Einvernehmen mit dem Bundesamt für Veterinärwesen
 
-Richtlinien über Markierungsmethoden, die nicht der Melde- und Bewilligungspflicht nach Artikel 13a des Tierschutzgesetzes vom 9. März 197826 unterstehen.
+Richtlinien über Markierungsmethoden, die nicht der Melde- und Bewilligungspflicht nach Artikel 13a des Tierschutzgesetzes vom 9. März 197834 unterstehen.
 3 Elektrofanggeräte,
 
 die für die Erhebungen eingesetzt werden, dürfen nur mit
 Gleich- oder Impulsstrom betrieben werden.
-Art. 1227
+Art. 1235
 
 Finanzhilfen
 
@@ -495,6 +580,12 @@ die Information der gesamten Bevölkerung oder einer ganzen Sprachregion.
 
 2 Die Beitragssätze betragen höchstens:
 
+33
+34
+35
+
+8
+
 a.
 
 40 Prozent bei der Erfüllung von völkerrechtlichen Fischereiverträgen;
@@ -508,6 +599,15 @@ c.
 
 25 Prozent für Projekte, die Fisch- und Krebsarten mit Gefährdungsstatus 3
 und 4 betreffen oder der Information der Bevölkerung dienen.
+Fassung gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008, in
+Kraft seit 1. Okt. 2008 (SR 814.911).
+Siehe heute das BG vom 16. Dez. 2005 (SR 455).
+Fassung gemäss Ziff. I 24 der V vom 7. Nov. 2007 über Anpassungen des Verordnungsrechts an die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
+Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+
+923.01
+
+Verordnung
 
 3 Der Bund gewährt keine Beiträge:
 
@@ -524,21 +624,7 @@ soweit ein Verursacher die Kosten zu tragen hat.
 Informationen betreffend die Art des Projekts, die beabsichtigte Wirkung, die veranschlagten Gesamtkosten, die Kostenverteilung und den Ausführungszeitpunkt eingereicht werden. Bei Gesuchen von Dritten ist überdies eine Stellungnahme der kantonalen Fischereifachstelle beizulegen.
 5 Das Bundesamt gewährt die Finanzhilfen.
 
-26
-27
-
-SR 455
-Fassung gemäss Ziff. I 24 der V vom 7. Nov. 2007 über die Neugestaltung des
-Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-7
-
-923.01
-
-Fischerei
-
-4. Abschnitt:28 Internationale Gewässer
+4. Abschnitt:36 Internationale Gewässer
 Art. 13
 
 Vertretung der Schweiz in internationalen Organen
@@ -547,80 +633,71 @@ Vertretung der Schweiz in internationalen Organen
 
 Fischerei in den schweizerischen Grenzgewässern nach Artikel 25 des Gesetzes
 (Fischereiabkommen) vorsehen, wie folgt vertreten:
-a. Genfersee29:
+a. Genfersee37:
 in der Beratenden Kommission durch eine vom Bund und je eine von den
 Kantonen Waadt, Wallis und Genf ernannte Person;
-b. Doubs30:
+b. Doubs38:
 in der Gemischten Kommission durch eine vom Bund und je eine von den
 Kantonen Neuenburg und Jura ernannte Person;
-c. Bodensee-Obersee31:
+c. Bodensee-Obersee39:
 in der Internationalen Bevollmächtigtenkonferenz durch eine vom Bund und
 je eine von den Kantonen St. Gallen und Thurgau ernannte Person;
-d. Untersee und Seerhein32:
+d. Untersee und Seerhein40:
 1. durch eine vom Bund ernannte Person,
-2. in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
-für die kantonale Fischereiaufsicht zuständige Person sowie durch die
-weiteren Personen nach § 33 des Vertrages33;
-e. Hochrhein34:
-1. durch eine vom Bund ernannte Person,
-2. in der Fischereikommission für den Hochrhein durch eine vom Bund
-und je eine von den Kantonen Zürich, Basel-Stadt, Basel-Land, Aargau,
-Schaffhausen und Thurgau ernannte Person,
-28
-29
-30
 
-31
+36
+37
+38
 
-32
-33
-34
+39
 
-8
+40
 
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997
 (AS 1997 2278).
 Abk. vom 20. Nov. 1980 zwischen dem Schweizerischen Bundesrat und der Regierung
-der Französischen Republik über die Fischerei im Genfersee (SR 0.923.21)
+der Französischen Republik über die Fischerei im Genfersee (SR 0.923.21).
 Abk. vom 29. Juli 1991 zwischen dem Schweizerischen Bundesrat und der Regierung der
 Französischen Republik über die Ausübung der Fischerei und den Schutz des aquatischen
-Lebensraumes im Grenzabschnitt des Doubs (SR 0.923.22)
+Lebensraumes im Grenzabschnitt des Doubs (SR 0.923.22).
 Übereink. vom 5. Juli 1893 zwischen dem Schweizerischen Bundesrat und den
 Regierungen von Baden, Bayern, Liechtenstein, Österreich-Ungarn und Württemberg
 betreffend die Anwendung gleichartiger Bestimmungen für die Fischerei im Bodensee
-(Bregenzer Übereinkunft, SR 0.923.31)
+(Bregenzer Übereinkunft, SR 0.923.31).
 Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
-Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411)
-Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
-Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411)
-Übereink. vom 18. Mai 1887 zwischen der Schweiz, Baden und Elsass-Lothringen über
-die Anwendung gleichartiger Bestimmungen für die Fischerei im Rhein und seinen
-Zuflüssen einschliesslich des Bodensees (Luzerner Übereinkunft, SR 0.923.412);
-Übereink. vom 1. Nov. 1957 zwischen der Schweiz und dem Land Baden-Württemberg
-über die Fischerei in den Stauhaltungen des Rheins beim Kraftwerk Rheinau
-(SR 0.923.413); Staatsvertrag vom 30. Juni 1885 zwischen der Schweiz, Deutschland und
-den Niederlanden betreffend Regelung der Lachsfischerei im Stromgebiet des Rheins
-(SR 0.923.414)
+Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411).
+
+9
 
 923.01
 
-Verordnung
+Fischerei
 
-3.
+2.
 
-im Bewirtschaftungsausschuss über die Fischerei in den Stauhaltungen
+e.
+
+f.
+
+in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
+für die kantonale Fischereiaufsicht zuständige Person sowie durch die
+weiteren Personen nach § 33 des Vertrages41;
+Hochrhein42:
+1. durch eine vom Bund ernannte Person,
+2. in der Fischereikommission für den Hochrhein durch eine vom Bund
+und je eine von den Kantonen Zürich, Basel-Stadt, Basel-Land, Aargau,
+Schaffhausen und Thurgau ernannte Person,
+3. im Bewirtschaftungsausschuss über die Fischerei in den Stauhaltungen
 bei Rheinau durch je eine von den Kantonen Zürich und Schaffhausen
 ernannte Person;
-Langensee, Luganersee und Tresa35:
+Langensee, Luganersee und Tresa43:
 1. in der Schweizerisch-italienischen Fischereikommission durch eine vom
 Bund ernannte Person und zwei vom Kanton Tessin ernannte Personen,
 2. in der Unterkommission durch die Personen, welche die den Bund vertretende Person ernennt.
 
-f.
-
 2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion36 (Departement) ernennt die den Bund vertretende Person und teilt die Ernennung den Vertragsparteien mit. Die den Bund vertretende Person teilt den Vertragsparteien die von den Kantonen ernannten Personen mit.
+tion44 (Departement) ernennt die den Bund vertretende Person und teilt die Ernennung den Vertragsparteien mit. Die den Bund vertretende Person teilt den Vertragsparteien die von den Kantonen ernannten Personen mit.
 3 Die den Bund vertretende Person ist verhandlungsbevollmächtigt und leitet die
 
 schweizerische Delegation.
@@ -628,6 +705,36 @@ schweizerische Delegation.
 
 Gesetz in die Regelungskompetenz der Kantone fällt, so ist die den Bund vertretende
 Person bei der Stimmabgabe an eine einvernehmliche Haltung der die Kantone vertretenden Personen gebunden. Können sich diese nicht einigen und bestehen wichtige Gründe, so kann die den Bund vertretende Person über die Stimmabgabe entscheiden.
+
+41
+42
+
+43
+
+44
+
+10
+
+Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
+Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411).
+Übereink. vom 18. Mai 1887 zwischen der Schweiz, Baden und Elsass-Lothringen über
+die Anwendung gleichartiger Bestimmungen für die Fischerei im Rhein und seinen
+Zuflüssen einschliesslich des Bodensees (Luzerner Übereinkunft, SR 0.923.412);
+Übereink. vom 1. Nov. 1957 zwischen der Schweiz und dem Land Baden-Württemberg
+über die Fischerei in den Stauhaltungen des Rheins beim Kraftwerk Rheinau
+(SR 0.923.413); Staatsvertrag vom 30. Juni 1885 zwischen der Schweiz, Deutschland und
+den Niederlanden betreffend Regelung der Lachsfischerei im Stromgebiet des Rheins
+(SR 0.923.414).
+Abk. vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der
+Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern
+(SR 0.923.51).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+923.01
+
+Verordnung
+
 Art. 14
 
 Genehmigung und Erlass von Bestimmungen
@@ -651,28 +758,12 @@ dung der nach Absatz 1 genehmigten Bestimmungen.
 5 Soweit die Fischereiabkommen den Erlass strengerer oder ergänzender Vorschrif-
 
 ten durch die Vertragsstaaten zulassen, sind dafür die Kantone zuständig.
-
-35
-
-36
-
-Abk. vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der
-Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern
-(SR 0.923.51)
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-9
-
-923.01
 Art. 15
-
-Fischerei
 
 Anwendung von Bundesrecht
 
 Das Gesetz und diese Verordnung sind anwendbar, soweit sie den Fischereiabkommen und ihren Ausführungsbestimmungen nicht widersprechen.
-Art. 1637
+Art. 1645
 Art. 17
 
 Strafbestimmungen
@@ -683,18 +774,33 @@ rungsbestimmungen sowie gegen Vorschriften des Departements und der Kantone
 nach Artikel 14 Absätze 3–5 werden nach den Artikeln 16–19 des Gesetzes geahndet.
 2 Die Strafverfolgung ist Sache der Kantone.
 
-4a. Abschnitt:38 Vollzug
+4a. Abschnitt:46 Vollzug
 Art. 17a
 1 Die Kantone vollziehen diese Verordnung und die Fischereiabkommen, soweit
 
 diese Verordnung den Vollzug nicht dem Bund überträgt.
 2 Wenden
 
-Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung oder der Fischereiabkommen betreffen, so vollziehen sie dabei auch diese Verordnung oder die
+Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung oder der Fische-
+
+45
+46
+
+Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
+die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
+die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+11
+
+923.01
+
+Fischerei
+
+reiabkommen betreffen, so vollziehen sie dabei auch diese Verordnung oder die
 Fischereiabkommen. Für die Mitwirkung des Bundesamtes und der Kantone gilt
 Artikel 21 Absatz 4 des Gesetzes; gesetzliche Geheimhaltungspflichten bleiben
 vorbehalten.
-
 3 Die Bundesbehörden berücksichtigen auf Antrag der Kantone deren Vorschriften
 
 und Massnahmen, soweit dadurch die Erfüllung der Aufgaben des Bundes nicht verunmöglicht oder unverhältnismässig erschwert wird.
@@ -704,29 +810,10 @@ sungen, welche die Fischerei betreffen, so hören sie das Bundesamt an.
 5 Das Departement beaufsichtigt den Vollzug der Fischereiabkommen.
 6 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
 
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200839 als Fachstelle des Bundes bezeichnet ist.40
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200847 als Fachstelle des Bundes bezeichnet ist.48
 
-37
-38
-39
-40
-
-10
-
-Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
-die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
-die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 510.620
-Eingefügt durch Anhang 2 Ziff. 15 der V vom 21. Mai 2008 über Geoinformation, in
-Kraft seit 1. Juli 2008 (SR 510.620).
-
-923.01
-
-Verordnung
-
-5. Abschnitt:41 Schlussbestimmungen
-Art. 1842
+5. Abschnitt:49 Schlussbestimmungen
+Art. 1850
 
 Aufhebung und Änderung bisherigen Rechts
 
@@ -734,53 +821,61 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 8. Dezember 197543 zum Bundesgesetz über die
+die Verordnung vom 8. Dezember 197551 zum Bundesgesetz über die
 Fischerei;
 
 b.
 
-die Verordnung vom 27. September 197644 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
+die Verordnung vom 27. September 197652 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
 
 c.
 
-die Verordnung des EDI vom 11. November 197645 über die Weiterbildung
+die Verordnung des EDI vom 11. November 197653 über die Weiterbildung
 von Berufsfischern;
 
 d.
 
-die Verordnung des EDI vom 7. November 197746 über die Elektrofischerei.
+die Verordnung des EDI vom 7. November 197754 über die Elektrofischerei.
 
-2 Änderungen des geltenden Bundesrechts finden sich in Anhang 4.
+2 ...55
 
-Art. 1947
+Art. 1956
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-41
-42
-43
-44
-45
-46
 47
+48
+49
+50
+51
+52
+53
+54
+55
+56
 
+12
+
+SR 510.620
+Eingefügt durch Anhang 2 Ziff. 15 der V vom 21. Mai 2008 über Geoinformation, in
+Kraft seit 1. Juli 2008 (SR 510.620).
 Ursprünglich 4. Abschn.
 Ursprünglich Art. 13.
 [AS 1975 2361, 1980 691, 1985 670 Ziff. I 10]
 [AS 1976 1988]
 [AS 1976 2558]
 [AS 1977 1974, 1980 1010]
+Aufgehoben gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
+mit Wirkung seit 1. Okt. 2008 (SR 814.911).
 Ursprünglich Art. 14.
-
-11
 
 923.01
 
-Fischerei
+Verordnung
 
-Anhang 148
+Anhang 157
 (Art. 2a, 5, 5b, 6–8)
 
 Einheimische Arten von Fischen und Krebsen
@@ -826,9 +921,7 @@ Moderlieschen
 Alet
 Hasel
 
-48
-
-12
+57
 
 Wissenschaftliche Bezeichnung
 
@@ -926,9 +1019,6 @@ Rhein
 Rhein, Rhone, Doubs, Ticino
 Rhein, Rhone, Doubs, Ticino
 
-Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
-
 4
 NG
 3, E
@@ -946,9 +1036,14 @@ NG
 NG
 NG
 
+Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3951).
+
+13
+
 923.01
 
-Verordnung
+Fischerei
 
 Name
 deutsch/lokal
@@ -1028,34 +1123,6 @@ Ticino
 
 Gymnocephalus cernuus
 Perca fluviatilis
-
-Gadidae:
-Trüsche
-Gasterosteidae:
-Stichling
-Gobiidae:
-Ghiozzo
-Percidae:
-Kaulbarsch
-Flussbarsch, Egli
-
-2, E
-3, E
-3E
-NG
-NG
-NG
-
-Rhonestreber
-Petromyzontidae:
-Flussneunauge
-Bachneunauge
-Salmonidae:
-Felchen (alle Taxa)
-Huchen
-Lachs
-Bachforelle
-
 Zingel asper
 
 Rhein, Rhone
@@ -1079,10 +1146,48 @@ Hucho hucho
 Salmo salar
 Salmo trutta fario
 
+seespezifisch
+Inn
+Hochrhein
+Rhein, Rhone, Doubs, Ticino,
+Inn
+seespezifisch
+Ticino
+Hochrhein
+seespezifisch
+Rhein, Rhone, Doubs, Ticino,
+Inn
+
 4, E
 0, E
 0, E
 4
+
+Gadidae:
+Trüsche
+Gasterosteidae:
+Stichling
+Gobiidae:
+Ghiozzo
+Percidae:
+Kaulbarsch
+Flussbarsch, Egli
+Rhonestreber
+Petromyzontidae:
+Flussneunauge
+Bachneunauge
+Salmonidae:
+Felchen (alle Taxa)
+Huchen
+Lachs
+Bachforelle
+
+2, E
+3, E
+3E
+NG
+NG
+NG
 
 Seeforelle
 Trota marmorata
@@ -1095,18 +1200,6 @@ Salmo trutta marmoratus
 Salmo trutta trutta
 Salvelinus alpinus
 Thymallus thymallus
-
-seespezifisch
-Inn
-Hochrhein
-Rhein, Rhone, Doubs, Ticino,
-Inn
-seespezifisch
-Ticino
-Hochrhein
-seespezifisch
-Rhein, Rhone, Doubs, Ticino,
-Inn
 
 Siluridae:
 Wels
@@ -1124,6 +1217,8 @@ Astacus astacus
 Rhein, Rhone, Doubs, Ticino, 3, E
 Inn
 
+14
+
 2
 1
 0
@@ -1131,11 +1226,9 @@ Inn
 3, E
 4, E
 
-13
-
 923.01
 
-Fischerei
+Verordnung
 
 Name
 deutsch/lokal
@@ -1160,22 +1253,25 @@ Inn
 
 a
 
+b
+
 Gefährdungsstatusb
 
-Bei den Angaben «Rhein», «Rhone», «Doubs», «Ticino» und «Inn» handelt es sich jeweils um
-die schweizerischen hydrologischen Einzugsgebiete dieser Flüsse. Die Einzugsgebiete von
-Adda und Etsch werden nicht separat erwähnt; sie sind der Angabe «Ticino» gleichgestellt.
-b Gefährdungsstatus: 0 = ausgestorben, 1 = vom Aussterben bedroht, 2 = stark gefährdet,
-3 = gefährdet, 4 = potenziell gefährdet, NG = nicht gefährdet, E = europäisch geschützt nach
-Berner Konvention, S = europäisch stark geschützt nach Berner Konvention.
+Bei den Angaben «Rhein», «Rhone», «Doubs», «Ticino» und «Inn» handelt es sich jeweils
+um die schweizerischen hydrologischen Einzugsgebiete dieser Flüsse. Die Einzugsgebiete
+von Adda und Etsch werden nicht separat erwähnt; sie sind der Angabe «Ticino»
+gleichgestellt.
+Gefährdungsstatus: 0 = ausgestorben, 1 = vom Aussterben bedroht, 2 = stark gefährdet,
+3 = gefährdet, 4 = potenziell gefährdet, NG = nicht gefährdet, E = europäisch geschützt
+nach Berner Konvention, S = europäisch stark geschützt nach Berner Konvention.
 
-14
+15
 
 923.01
 
-Verordnung
+Fischerei
 
-Anhang 249
+Anhang 258
 (Art. 7 und 8)
 
 Fische, für welche die Bewilligungspflicht für das Einsetzen
@@ -1228,7 +1324,9 @@ Goldorfe
 Cyprinus carpio
 (Zuchtformen)
 
-49
+58
+
+16
 
 Salvelinus fontinalis
 
@@ -1244,14 +1342,12 @@ Leuciscus idus (Zuchtform)
 Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 
-15
-
 923.01
 
-Fischerei
+Verordnung
 
-Anhang 350
-(Art. 7 und 8)
+Anhang 359
+(Art. 7, 8 und 9)
 
 Arten, Rassen und Varietäten von Fischen und Krebsen, deren
 Anwesenheit als unerwünschte Veränderung der Fauna gilt
@@ -1283,45 +1379,23 @@ Micropterus salmoides
 Micropterus dolomieu
 Reptantia ohne Astacus astacus, Austropotamobius pallipes, Austropotamobius torrentium
 
-50
+59
 
-16
-
-Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
-
-Verordnung
-
-923.01
-Anhang 451
-(Art. 18)
-
-Änderung anderer Erlasse
-1.–5. ...
-6. Verordnung vom 20. April 198852 über die Ein-, Durch- und Ausfuhr
-von Tieren und Tierprodukten
-Art. 1 Ziff. 1 Bst. n
-...
-Art. 25 Abs. 1 Bst. c und 3 Bst. e
-...
-Art. 50 Abs. 2 Bst. c
-...
-
-51
-52
-
-Bereinigt gemäss Ziff. II der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997
-(AS 1997 2278).
-[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
-Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
-Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2, 2003
-1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104, 2007
-1469 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50].
+Fassung gemäss Ziff. II der V vom 30. Aug. 2006 (AS 2006 3951). Bereinigt gemäss
+Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt.
+2008 (SR 814.911).
 
 17
 
 923.01
 
+Fischerei
+
+Anhang 460
+
+60
+
 18
 
-Fischerei
+Aufgehoben gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
+mit Wirkung seit 1. Okt. 2008 (SR 814.911).
