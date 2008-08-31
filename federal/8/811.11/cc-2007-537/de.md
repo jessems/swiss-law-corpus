@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)"
 short: "MedBG"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20070901-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
