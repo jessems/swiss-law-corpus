@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.3"
 title: "Gesetz über die Hilfs- und Sonderschulen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94802/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/94804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18784"
 format: "pdf"
 ---
@@ -64,13 +64,14 @@ L'enseignement spécialisé qui ne relève pas de la compétence des communes
 est assuré par l'Etat ou par des établissements privés ou publics avec lesquels
 l'Etat a passé convention.
 L'article 31 de la loi et ses dispositions d'exécution sont applicables.
-Art. 6
+Art. 63
 Qualifications du personnel enseignant
 Les personnes auxquelles sont confiées les responsabilités de l'enseignement
-ou l'application des mesures scolaires particulières, doivent être au bénéfice de
-la formation de base et de la formation continue prévues par le règlement.
+ou l'application des mesures scolaires particulières doivent être au bénéfice, en
+règle générale, d’un titre de base reconnu en enseignement ordinaire pour le
+degré préscolaire ou la scolarité obligatoire et d’un titre « d’enseignant spécialisé diplômé (CDIP) » ou d’un titre jugé équivalent par le département. Celuici statue sur les cas particuliers.
 Art. 7
-Conseillers pédago giques
+Conseillers pédagogiques
 L'Office de l'enseignement spécialisé est assisté de conseillers nommés par le
 Conseil d'Etat.
 
@@ -85,11 +86,11 @@ l'école.
 Art. 9
 Organes spécialisés
 Les organes spécialisés qui peuvent être sollicités sont notamment:
-– le service éducatif itinérant;
-– le service médico-pédagogique;
 
 411.3
--3– les médecins scolaires;
+-3– le service éducatif itinérant;
+– le service médico-pédagogique;
+– les médecins scolaires;
 – les services médicaux scolaires communaux;
 – l'Office d'orientation scolaire et professionnelle;
 – l'Association valaisanne des handicapés physiques et mentaux;
@@ -225,7 +226,7 @@ L’organisation et l’exploitation des institutions scolaires spécialisées s
 réglées par les règlements en la matière et les directives du département.
 Alinéa 2: abrogé
 
-Chapitre 5: Mesures particulières
+Chapi tre 5: Mesures particulières
 Art. 291
 Motion
 Les mesures particulières, destinées à favoriser le développement, l'intégration
@@ -335,9 +336,11 @@ L sur l’enseignement spécialisé du 25 juin 1986
 1
 O sur différentes structures en faveur de la jeunesse: a.: art. 31; n.t.: art. 29
 2
-Modification du 13 septembre 2007: n.: art.
+modification du 13 septembre 2007: n.: art.
 39bis; n.t.: art. 27, 28 (valable jusqu’au
 31.12.2008)
+3
+modification du 14 février 2008: n.t.: art. 6
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 RO/VS 1986, 84
@@ -350,6 +353,8 @@ RO/VS 2001, 123
 
 1.6.2001
 
-BO No 52/2007
+RO/VS 2007, 168
+BO No 10/2008
 
 1.1.2008
+1.9.2008
