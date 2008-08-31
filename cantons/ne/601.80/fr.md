@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/54838/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/54840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les subventions (RELSub)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
@@ -293,13 +293,17 @@ subventions requiert ces informations.
 Organe de
 révision
 
-Art. 18 1L'organe de révision doit avoir les qualifications nécessaires à
-l'accomplissement de son mandat.
+Art. 185) 1L'organe de révision doit répondre aux conditions prévues par la loi
+fédérale sur l'agrément et la surveillance des réviseurs (loi sur la surveillance
+de la révision, LSR), du 16 décembre 20056).
 2
 
-Selon l'importance des institutions subventionnées, l'organe de révision doit
-posséder des qualifications professionnelles propres aux réviseurs
-particulièrement qualifiés.
+Il procède en principe à un contrôle ordinaire.
+
+3
+
+Le département compétent peut décider, pour les subventions de moindre
+importance, de soumettre les institutions concernées à un contrôle restreint.
 Intérêt moratoire
 
 Art. 19 Les montants à restituer portent intérêt au taux de 5% l'an.
@@ -317,6 +321,8 @@ et publication
 
 Art. 21
 
+1
+
 Le présent règlement entre en vigueur immédiatement.
 
 2
@@ -325,9 +331,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 4)
+5)
+6)
 
 4
 
-1
-
 RSN 150.30
+Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+RS 221.302
