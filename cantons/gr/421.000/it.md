@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47747/it"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/47754/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -154,9 +154,9 @@ Ammissione alla scuola, frequenza scolastica
 2 Il consiglio scolastico può ammettere anticipatamente una ragazza rispettivamente un ragazzo alla scuola o rinviare il
 
 suo obbligo scolastico.
-3 Quanti esercitano l’autorità parentale sono obbligati a mandare regolarmente a scuola le ragazze e i ragazzi. Il
+3 5 Quanti esercitano l'autorità parentale sono obbligati a mandare regolarmente a scuola le ragazze e i ragazzi. Il
 
-consiglio scolastico decide in via definitiva sui motivi di giustificazione.
+consiglio scolastico decide sui motivi di giustificazione.
 4 I comuni possono stabilire che quanti esercitano l’autorità parentale possono fissare liberamente giorni di congedo fino
 
 ad un massimo di tre giorni scolastici.
@@ -244,7 +244,7 @@ Speciale aiuto
 
 aiuto nella lingua d’insegnamento. Il sussidio del Cantone comporta dal 20 al 50 per cento delle spese riconosciute. In
 base al credito accordato dal Gran Consiglio, il Governo fissa i sussidi. Il Governo stabilisce i particolari in
-un’ordinanza 5 .
+un’ordinanza 6 .
 2 Il Cantone può assumersi i costi d’istruzione per ragazze e ragazzi ammessi provvisoriamente alla scuola e
 
 appartenenti a famiglie di nomadi. Il Governo disciplina i particolari nel singolo caso.
@@ -268,10 +268,10 @@ Art.
 
 Materie d’insegnamento e programmi didattici
 
-1 Il Gran Consiglio stabilisce in un’ordinanza d’esecuzione 6 le materie obbligatorie, le materie d’opzione obbligatoria e le
+1 Il Gran Consiglio stabilisce in un’ordinanza d’esecuzione 7 le materie obbligatorie, le materie d’opzione obbligatoria e le
 
 materie opzionali.
-2 Il Governo fissa nei programmi didattici 7 gli obiettivi, le istruzioni, le discipline e agli ambiti di apprendimento, il numero
+2 Il Governo fissa nei programmi didattici 8 gli obiettivi, le istruzioni, le discipline e agli ambiti di apprendimento, il numero
 
 delle lezioni settimanali obbligatorie nonché il numero massimo delle lezioni settimanali.
 Art.
@@ -295,7 +295,7 @@ delle docenti e dei docenti in fase di perfezionamento giusta un’aliquota mass
 
 didattici. In virtù dell’articolo 54 capoverso 1 numero 3 esso versa sussidi per l’indennizzo della docente o del docente in
 fase di perfezionamento e si assume le spese per la supplenza computabili giusta l’ordinanza sullo stipendio degli
-insegnanti 8 . La durata della supplenza viene fissata dal Dipartimento.
+insegnanti 9 . La durata della supplenza viene fissata dal Dipartimento.
 Art.
 
 22
@@ -316,17 +316,15 @@ Pagella, promozione
 nell’apprendimento, il comportamento nel lavoro e il comportamento sociale delle allieve e degli allievi almeno alla fine
 dell’anno scolastico mediante la pagella nonché, se la promozione appare compromessa o per altre ragioni, durante
 l’anno scolastico tramite un rapporto scritto inviato per tempo.
-2
-
-9 Le scolare e gli scolari che hanno conseguito l’obiettivo didattico di una classe passano nella classe seguente
+2 10 Le scolare e gli scolari che hanno conseguito l'obiettivo didattico di una classe passano nella classe seguente
 
 (promozione). La promozione o la bocciatura è decisa dalle docenti rispettivamente dai docenti competenti in base alla
-competenza specifica come pure al comportamento nell’apprendimento, al comportamento nel lavoro e al
-comportamento sociale dell’allieva rispettivamente dell’allievo. I ricorsi contro tali decisioni, che vengono inoltrati al
+competenza specifica come pure al comportamento nell'apprendimento, al comportamento nel lavoro e al
+comportamento sociale dell'allieva rispettivamente dell'allievo. I ricorsi contro tali decisioni, che vengono inoltrati al
 competente ispettorato scolastico entro dieci giorni dalla comunicazione scritta, sono da esso giudicati dopo aver
-consultato il consiglio scolastico. Le decisioni dell’ispettorato scolastico possono essere impugnate entro dieci giorni
-presso il Dipartimento. Quest’ultimo decide in via definitiva.
-3 Il Governo emana un’ordinanza sulla promozione 10 .
+consultato il consiglio scolastico. Le decisioni dell'ispettorato scolastico possono essere impugnate entro dieci giorni
+presso il Dipartimento.
+3 Il Governo emana un’ordinanza sulla promozione 11 .
 
 Art.
 
@@ -439,16 +437,16 @@ Ammissione alla scuola secondaria e alla scuola di avviamento pratico
 1 L’ammissione e il passaggio alla scuola secondaria e alla scuola di avviamento pratico (grado superiore della scuola
 
 popolare) avvengono tenendo conto dell’idoneità delle allieve e degli allievi. Il Governo regola in un’ordinanza
-l’ammissione e il passaggio al grado superiore della scuola popolare 11 .
-12 Valutazioni negative di opposizioni della commissione d'assegnazione, nonché decisioni d'assegnazione degli
+l’ammissione e il passaggio al grado superiore della scuola popolare 12 .
+13 Valutazioni negative di opposizioni della commissione d'assegnazione, nonché decisioni d'assegnazione degli
 insegnanti di scuola secondaria possono essere impugnate entro dieci giorni presso l'ispettorato scolastico competente.
 2
 
 3
 
-13 Decisioni dell'ispettorato scolastico concernenti la procedura di passaggio possono essere impugnate entro dieci
+14 Decisioni dell'ispettorato scolastico concernenti la procedura di passaggio possono essere impugnate entro dieci
 
-giorni presso il Dipartimento. Quest'ultimo decide in via definitiva.
+giorni presso il Dipartimento.
 Art.
 
 31
@@ -472,7 +470,7 @@ V.
 Art.
 
 Insegnanti delle scuole pubbliche
-32 14
+32 15
 
 Requisiti di assunzione
 
@@ -483,7 +481,7 @@ un diploma riconosciuto a livello nazionale o di un permesso d’insegnamento ri
 
 insegnante specializzato chi è in possesso di un diploma riconosciuto a livello nazionale o dal Governo o è in possesso
 di un permesso d’insegnamento rilasciato dall’Ufficio.
-3 ... 15
+3 ... 16
 
 Art.
 1
@@ -492,17 +490,17 @@ Art.
 
 Revoca dell'autorizzazione all'insegnamento
 
-16 Il Dipartimento può revocare l'autorizzazione all'insegnamento e annotare la revoca nel diploma di insegnante, se
+17 Il Dipartimento può revocare l'autorizzazione all'insegnamento e annotare la revoca nel diploma di insegnante, se
 
 manca l'idoneità all'insegnamento. In caso di sostanziali modifiche della situazione, il Dipartimento può annullare la
 revoca e rilasciare alla persona interessata un diploma di insegnante senza annotazione.
 2
 
-17 Il Dipartimento può rendere note alle autorità scolastiche cantonali di assunzione la revoca e la nuova concessione
+18 Il Dipartimento può rendere note alle autorità scolastiche cantonali di assunzione la revoca e la nuova concessione
 
 dell'autorizzazione all'insegnamento e le notifica all'ufficio incaricato della gestione di una lista nazionale degli insegnanti
 ai quali è stata ritirata l'autorizzazione all'insegnamento.
-3 … 18
+3 … 19
 
 Art.
 
@@ -525,7 +523,7 @@ Art.
 
 Stipendio, cassa pensioni
 
-19 Il Gran Consiglio stabilisce nell’ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola dell'infanzia
+20 Il Gran Consiglio stabilisce nell’ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola dell'infanzia
 
 nel Cantone dei Grigioni (OSIns) lo stipendio minimo delle e degli insegnanti di scuola popolare. Lo stipendio minimo
 annuo senza la tredicesima mensilità va fissato per le singole categorie di insegnanti tra i 58'000 ed i 109'000 franchi.
@@ -545,9 +543,9 @@ designare una supplente o un supplente che disponga di un’idonea formazione sp
 2 La retribuzione della docente o del docente e della supplente o del supplente è compito dell’ente responsabile. Per le
 
 supplenze dovute all’aggiornamento e al perfezionamento professionali dell’insegnante il Cantone può versare, per una
-durata massima da esso stabilita, sussidi pari al 20–55 percento delle spese computabili a favore delle rispettivamente
+durata massima da esso stabilita, sussidi pari al 20-55 percento delle spese computabili a favore delle rispettivamente
 degli insegnanti e delle rispettivamente dei loro supplenti.
-3 Il Gran Consiglio regola i particolari nell’ordinanza sullo stipendio degli insegnanti 20 .
+3 Il Gran Consiglio regola i particolari nell’ordinanza sullo stipendio degli insegnanti 21 .
 
 Art.
 
@@ -584,7 +582,7 @@ esercitare speciali funzioni scolastiche e compiti particolari nelle scuole alla
 e)
 
 collaborare a manifestazioni scolastiche.
-38 21
+38 22
 
 Art.
 
@@ -613,7 +611,7 @@ dagli ispettorati;
 
 3.
 
-… 22
+… 23
 
 4.
 
@@ -658,7 +656,7 @@ Ispettorati
 
 1 Le ispettrici scolastiche e gli ispettori scolastici vigilano e promuovono tutti i rami della scuola popolare.
 2 Le ispettrici scolastiche e gli ispettori scolastici sono impiegate rispettivamente impiegati del Cantone.
-3 Il Governo stabilisce il numero dei distretti d’ispezione e regola i dettagli in un’ordinanza 23 .
+3 Il Governo stabilisce il numero dei distretti d’ispezione e regola i dettagli in un’ordinanza 24 .
 
 Art.
 
@@ -670,7 +668,7 @@ Il Dipartimento prende i provvedimenti e le decisioni che gli spettano secondo l
 legge.
 Art.
 
-44 24
+44 25
 
 Art.
 
@@ -680,11 +678,11 @@ Art.
 
 Vie legali
 
-25 I provvedimenti e le decisioni del consiglio scolastico per questioni concernenti la scuola possono essere impugnati
+26 I provvedimenti e le decisioni del consiglio scolastico per questioni concernenti la scuola possono essere impugnati
 
 dalla persona direttamente interessata presso il Dipartimento entro 30 giorni dalla comunicazione, per quanto la legge
 non disponga altrimenti.
-2 ... 26
+2 ... 27
 
 Art.
 
@@ -723,7 +721,7 @@ accogliere le scolare e gli scolari nella sua scuola, per quanto lo consentano i
 comune di domicilio si assume le tasse scolastiche e le spese di trasporto, a meno che l’ente scolastico responsabile
 non adotti un’altra soluzione che non prevede la partecipazione alle spese delle scolare e degli scolari. In casi
 controversi il Dipartimento decide sull’assegnazione e sulle tasse scolastiche. Resta riservata la possibilità di una
-decisione di adesione ai sensi della legge sui comuni 27 .
+decisione di adesione ai sensi della legge sui comuni 28 .
 Art.
 
 49
@@ -783,30 +781,30 @@ dell’educazione fisica come pure per l’acquisto di mobilio scolastico e mate
 a costruzioni.
 2
 
-28 In casi motivati può essere versato un contributo cantonale anche alle pigioni per locali scolastici e strutture
+29 In casi motivati può essere versato un contributo cantonale anche alle pigioni per locali scolastici e strutture
 
 necessarie all’insegnamento dell’educazione fisica se il loro importo è notevolmente inferiore ai costi di una nuova
 costruzione o di un ampliamento risp. di una trasformazione. E determinante il tasso di sussidio per gli edifici.
 3
 
-29 I sussidi vengono versati unicamente per edifici costruiti a regola d’arte. Nel determinare le sovvenzioni non si tiene
+30 I sussidi vengono versati unicamente per edifici costruiti a regola d’arte. Nel determinare le sovvenzioni non si tiene
 
 conto di spese superiori alla media né di spese per progetti edilizi eccedenti gli effettivi bisogni scolastici né di costi per
 locali estranei alla scuola.
 
 4
 
-30 Il Gran Consiglio può sospendere il versamento di nuovi contributi cantonali a progetti di costruzione di edifici
+31 Il Gran Consiglio può sospendere il versamento di nuovi contributi cantonali a progetti di costruzione di edifici
 
 scolastici e strutture necessarie all’insegnamento dell’educazione fisica entro dieci anni per al massimo cinque anni
 consecutivi.
 5
 
-31 Il Governo fissa il sussidio caso per caso tenendo conto della capacità finanziaria del comune.
+32 Il Governo fissa il sussidio caso per caso tenendo conto della capacità finanziaria del comune.
 
 6
 
-32 Il Governo regola i dettagli in una speciale ordinanza 33 .
+33 Il Governo regola i dettagli in una speciale ordinanza 34 .
 
 Art.
 
@@ -827,10 +825,10 @@ la consulenza psicoscolastica;
 
 3.
 
-34 le scuole elementari, di avviamento pratico e secondarie, nonché per le classi ridotte, pari al 20 fino al 55
+35 le scuole elementari, di avviamento pratico e secondarie, nonché per le classi ridotte, pari al 20 fino al 55
 
-percento degli importi forfettari fissati dal Gran Consiglio nell’OSIns. Gli importi forfettari vanno fissati tra i 75 000
-ed i 115 000 franchi. Questi importi corrispondono allo stato dell’indice nazionale dei prezzi al consumo di 109,1
+percento degli importi forfettari fissati dal Gran Consiglio nell’OSIns. Gli importi forfettari vanno fissati tra i 75'000
+ed i 115'000 franchi. Questi importi corrispondono allo stato dell’indice nazionale dei prezzi al consumo di 109,1
 punti (indice base maggio 1993);
 4.
 
@@ -847,7 +845,7 @@ secondaria nonché delle e degli insegnanti di attività manuali e economia dome
 
 7.
 
-… 35
+… 36
 
 8.
 
@@ -860,7 +858,7 @@ le spese di trasporto computabili per scolare e scolari.
 2 Il Cantone può versare sussidi allo stipendio di insegnanti di comuni aventi diritto al conguaglio finanziario e alla
 
 remunerazione delle direzioni scolastiche.
-3 Il Gran Consiglio stabilisce l’ammontare dei sussidi ai sensi dei capoversi 1 e 2 nell’ordinanza d’esecuzione 36 o in
+3 Il Gran Consiglio stabilisce l’ammontare dei sussidi ai sensi dei capoversi 1 e 2 nell’ordinanza d’esecuzione 37 o in
 
 speciali ordinanze.
 4 I sussidi ai sensi del capoverso 1 numeri 1 e 2 sono versati anche a scuole private costituite su base di utilità pubblica.
@@ -921,7 +919,7 @@ Art.
 
 Esecuzione
 
-Il Gran Consiglio emana un’ordinanza d’esecuzione 37 e disciplina in particolare:
+Il Gran Consiglio emana un’ordinanza d’esecuzione 38 e disciplina in particolare:
 1.
 
 l’età di ammissione alla scuola;
@@ -964,10 +962,10 @@ Art.
 
 Abrogazione del diritto previgente
 
-La legge scolastica del 19 novembre 1961 38 è abrogata.
+La legge scolastica del 19 novembre 1961 39 è abrogata.
 Art.
 
-59a 39
+59a 40
 
 Modifica del diritto previgente
 
@@ -986,7 +984,7 @@ Art.
 
 Entrata in vigore
 
-La legge è dichiarata in vigore 40 dal Governo dopo l’accettazione da parte del Popolo.
+La legge è dichiarata in vigore 41 dal Governo dopo l’accettazione da parte del Popolo.
 Note finali
 1
 
@@ -1006,37 +1004,35 @@ Ord. GC concernente il Servizio psicologico scolastico nel Cantone dei Grigioni,
 
 5
 
-CSC 421.900
+Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato in vigore il 1° settembre 2008
 
 6
 
-CSC 421.010
+CSC 421.900
 
 7
 
-Non contenuti nella CSC
+CSC 421.010
 
 8
 
-CSC 421.080
+Non contenuti nella CSC
 
 9
 
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3408; entrato in vigore il 1° gen.
-2007.
+CSC 421.080
 
 10
 
-CSC 421.180
+Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato in vigore il 1° settembre 2008
 
 11
 
-CSC 421.200
+CSC 421.180
 
 12
 
-Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3408; entrata in vigore
-il 1° gen. 2007.
+CSC 421.200
 
 13
 
@@ -1045,85 +1041,85 @@ il 1° gen. 2007.
 
 14
 
-Testo giusta art. 26 della legge sull'Alta scuola pedagogica; CSC 427.200; entra in vigore il 1° gen. 2006
+Testo giusta art. 19bis n. 1 della legge sulle scuole medie, CSC 425.000, entrato in vigore il 1° settembre 2008
 
 15
+
+Testo giusta art. 26 della legge sull'Alta scuola pedagogica; CSC 427.200; entra in vigore il 1° gen. 2006
+
+16
 
 Abrogazione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posta in vigore per l'inizio
 dell'anno scolastico 2005/2006 con DG del 1° mar. 2005
 
-16
+17
 
 Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento dei
 diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1797; entrato in vigore il 1° gen. 2007.
 
-17
+18
 
 Introduzione giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento
 dei diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1797; entrata in vigore il 1° gen. 2007.
 
-18
+19
 
 Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3408; entrata in vigore
 il 1° gen. 2007.
 
-19
+20
 
 Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno
 scolastico 2005/2006 con DG del 1° mar. 2005
 
-20
+21
 
 Ora ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola dell'infanzia nel Cantone dei Grigioni;
 CSC 421.080
 
-21
+22
 
 Testo giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
-22
+23
 
 Abrogazione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posta in vigore il 1° mar. 2005
 con DG del 1° mar. 2005
-
-23
-
-Ordinanza governativa sulle ispezioni scolastiche nel Cantone dei Grigioni, CSC 421.400
 
 24
 
+Ordinanza governativa sulle ispezioni scolastiche nel Cantone dei Grigioni, CSC 421.400
+
+25
+
 Abrogazione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posta in vigore il 1° mar. 2005
 con DG del 1° mar. 2005
 
-25
+26
 
 Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3408; entrato in vigore il
 1° gen. 2007.
 
-26
+27
 
 Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3408; entrata in vigore
 il 1° gen. 2007.
 
-27
+28
 
 CSC 175.050
 
-28
-
-Introduzione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
-
 29
 
-Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
+Introduzione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
 30
 
-Introduzione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
+Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
 31
 
-Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
+Introduzione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
 32
 
@@ -1131,20 +1127,20 @@ Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra in v
 
 33
 
-CSC 421.300
+Nuova numerazione capoverso giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
 34
+
+CSC 421.300
+
+35
 
 Testo giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posto in vigore per l'inizio dell'anno
 scolastico 2005/2006 con DG del 1° mar. 2005
 
-35
-
-Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
-
 36
 
-CSC 421.010
+Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
 37
 
@@ -1152,14 +1148,18 @@ CSC 421.010
 
 38
 
+CSC 421.010
+
+39
+
 vDG 1962, 17 e modifiche vDG 1966, 137, 1967, 353, 1970, 182 e 278, 1973, 342 e 370, nonché modifiche giusta indice
 alfabetico dell’AGS 1976-2000.
 
-39
+40
 
 Introduzione giusta DGC del 21 ott. 2004; M del 22 giu. 2004, 935; PGC 2004/2005, 643; posta in vigore il 1° mar. 2005
 con DG del 1° mar. 2005
 
-40
+41
 
 Dichiarata in vigore con DG del 20 feb. 2001 per il 1° ago. 2001.
