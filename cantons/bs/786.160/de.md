@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.160"
 title: "Verordnung über Abfallgebühren"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/17845/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/17846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4155"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ durch denselben RRB wurde der bisherige § 5 zu § 6.
 3)
 
 1
-1. 1. 2007 75
+1. 10. 2008 80
 
 786.160
 
@@ -134,59 +134,64 @@ Abfallgebühren: V
 
 iii. gebühren der kehrichtverbrennungsanlagen
 § 6.9) Die Gebühren für Abfälle, die der Kehrichtverwertungsanlage
-(KVA) übergeben werden, betragen (Gebühren ohne Mehrwertsteuer):
-Tarifstufe I10)
-Anlieferung per Bahn:
-– Siedlungsabfälle sowie ähnliche Abfälle aus dem Fr. 170.–/t
-Gewerbe und der Industrie, die keine besondere Behandlung in der KVA erfordern
-– Brennbare Fraktion aus Sortieranlagen ohne sperrige
-Komponenten und Wertstoffanteile
-Tarifstufe II
-Anlieferung per LKW:
-– Siedlungsabfälle sowie ähnliche Abfälle aus dem Ge- Fr. 190.–/t
-werbe und der Industrie, die keine besondere Behandlung in der KVA erfordern
-– Brennbare Fraktion aus Sortieranlagen ohne sperrige
-Komponenten und Wertstoffanteile
-Tarifstufe III
-– Sperrige Abfälle, die für eine einwandfreie Verbren- Fr. 255.–/t
-nung zerkleinert werden müssen
-– Einmalige Annahme von Abfällen mit übermässigem
-Wertstoffanteil10)
-– Sonderabfälle10) mit einem geringen Schadstoffanteil10)
-– Handablad (Minimaltarif Fr. 80.–/Lieferung)
-Tarifstufe IV
-– Sonderabfälle mit einem hohen Schadstoffanteil10)
-Fr. 510.–/t
-– Abfälle, die unter Begleitung des KVA-Personals direkt
-dem Ofen zugegeben werden müssen
-– Abfälle und Schlämme mit erhöhten Wasseranteilen
-(Trockensubstanz <30%)
-– Abfälle die im Verbrennungsprozess korrosive Verbrennungsgase bilden oder solche, die zu hohen Staubfrachten im Abgas führen10)
-2
-
-Unsortierte Abfälle mit hohen Wertstoffanteilen müssen den Sortieranlagen der Region zugewiesen werden.
+(KVA) Basel übergeben werden, betragen (exkl. MWSt.):
+Für brennbare Abfälle, die in der KVA keine besondere Behandlung
+erfordern:
+Tarifstufe I: CHF 140/t
+Anlieferung per Bahn
+– Siedlungsabfälle, die von Gemeinden oder Abfallzweckverbänden
+angeliefert werden
+– Abfälle von Betrieben, die mit der KVA Basel eine mehrjährige Liefervereinbarung abgeschlossen haben und ein vom Amt für Umwelt
+und Energie anerkanntes Abfallkonzept vorweisen können
+Tarifstufe II: CHF 160/t
+Anlieferung per LKW
+– Siedlungsabfälle, die von Gemeinden oder Abfallzweckverbänden
+angeliefert werden
+– Abfälle von Betrieben, die mit der KVA Basel eine mehrjährige Liefervereinbarung abgeschlossen haben und ein vom Amt für Umwelt
+und Energie anerkanntes Abfallkonzept vorweisen können
+Tarifstufe III: CHF 175/t
+Anlieferung per LKW
+– Abfälle von Betrieben, die mit der KVA Basel keine Liefervereinbarung abgeschlossen haben oder kein vom Amt für Umwelt und Energie anerkanntes Abfallkonzept vorweisen können
+Für Abfälle, die eine besondere Behandlung erfordern, schlecht brennen, oder die Anlage übermässig abnutzen:
+Tarifstufe IV: CHF 225/t
+– Sperrige Abfälle, die für eine einwandfreie Verbrennung zerkleinert
+werden müssen
+– Einmalige Annahme von Abfällen mit übermässigem Wertstoffanteil10)
+– Sonderabfälle mit einem geringen Schadstoffanteil10)
+– Handablad (Minimaltarif CHF 80.–/Lieferung)
 
 9)
 
 10)
 
 § 6 (früher § 5, siehe Fussnote 5) samt Fussnote 10 in der Fassung des RRB vom
-4. 11. 2003 (wirksam seit 1. 1. 2004).
-Die Kriterien für die Einordnung in die Tarifstufe III oder IV werden zusammen mit den Umweltfachstellen beider Basel definiert und werden bereits in
-das Zulassungsverfahren einfliessen. (Fussnote ist Bestandteil des Erlasses.)
+26. 8. 2008 (wirksam seit 1. 9. 2008).
+§ 6: Die Kriterien für die Einordnung in die Tarifstufe IV oder V werden zusammen mit den Umweltfachstellen beider Basel definiert und werden bereits
+in das Zulassungsverfahren einfliessen (Fussnote ist Bestandteil des Erlasses).
 
 3
-1. 1. 2007 75
+1. 10. 2008 80
 
 786.160
 
 Abfallbeseitigung
 
-§ 6a.11) Ist die KVA mit den Anlieferungen der Vertragspartner nicht
-ausgelastet, kann sie ihre Verbrennungspreise für vorsortierte, geschredderte Abfälle aus privaten Abfallsortieranlagen vorübergehend
-flexibel festlegen. Richtgrösse ist dabei die Tarifstufe I. Diese Preisgestaltung unterliegt der Genehmigung durch die Aufsichtsbehörde.
-§ 6b.12) Von Anfang Oktober bis Ende März kann die KVA heizwertreiche Abfälle als Brennstoffersatz zu Marktpreisen annehmen. Diese
-Preisgestaltung obliegt der Genehmigung der Aufsichtsbehörde.
+Tarifstufe V: CHF 480/t
+– Sonderabfälle mit einem hohen Schadstoffanteil10)
+– Abfälle, die unter Begleitung des KVA-Personals direkt dem Ofen
+zugegeben werden müssen
+– Abfälle und Schlämme mit erhöhten Wasseranteilen (Trockensubstanz < 30%)
+– Abfälle die beim Verbrennungsprozess korrosive Verbrennungsgase
+bilden oder solche, die zu hohen Staubfrachten im Abgas führen10)
+2
+Unsortierte Abfälle mit hohen Wertstoffanteilen müssen den Sortieranlagen der Region zugewiesen werden.
+§ 6a.11) Die KVA Basel kann für vorsortierte Abfälle aus privaten Abfallsortieranlagen die Verbrennungspreise flexibel festlegen. Sie berücksichtigt dabei deren Bereitschaft zu längerfristiger vertraglicher
+Bindung und die Höhe der zu erwartenden Abfalllieferungen. Die
+Preisgestaltung erfolgt in Anlehnung an die Tarifstufe II, in Absprache
+mit der Aufsichtsbehörde.
+§ 6b.12) Ist die KVA zwischen Oktober und März nicht ausgelastet,
+kann sie heizwertreiche Abfälle als Brennstoffersatz annehmen. Die
+Preisgestaltung erfolgt in Absprache mit der Aufsichtsbehörde.
 § 6c.13) Werden mehr Abfälle angeliefert, als die KVA Basel verbrennen kann, so kann sie für Abfälle aus Industrie und Gewerbe einen Zuschlag zum regulären Verbrennungspreis erheben.
 2
 Die KVA Basel legt den Zuschlag in Absprache mit der Aufsichtsbehörde so fest, dass er die Kosten für die Umleitung der überschüssigen
@@ -196,25 +201,20 @@ Von einem solchen Zuschlag ausgenommen sind Anlieferungen von
 Abfällen aus kommunalen Sammlungen sowie von Betrieben, die eine
 mehrjährige Liefervereinbarung mit der KVA Basel unterzeichnet
 haben.
-
-iv. gebühr bei widerhandlungen14)
-§ 7.15) Die Gebühr für die Ermittlung des Verursachers und die
-Entsorgung nicht ordnungsgemäss bereitgestellten Abfalls beträgt
-Fr. 200.–.
-2
-Das Tiefbauamt kann in begründeten Fällen die Gebühr reduzieren.
+§ 6d.14) Ist die KVA Basel mit Abfällen aus ihrem Einzugsgebiet nicht
+ausgelastet, so kann sie in Absprache mit der Aufsichtsbehörde kurzzeitig Abfälle ausserhalb ihres Einzugsgebietes akquirieren und die
+Preise für diese Abfälle flexibel festlegen.
 
 11)
 
-§§ 6a und 6b eingefügt durch RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004).
+§§ 6a und 6b (eingefügt durch RRB vom 6. 7. 2004) in der Fassung des RRB
+vom 26. 8. 2008 (wirksam seit 1. 9. 2008).
 § 6b: Siehe Fussnote 11.
+13)
 § 6c eingefügt durch RRB vom 29. 11. 2005 (wirksam seit 4. 12. 2005).
 14)
-Abschn. IV beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
-15)
-§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
+§ 6d eingefügt durch RRB vom 26. 8. 2008 (wirksam seit 1. 9. 2008).
 12)
-13)
 
 4
 
@@ -222,8 +222,15 @@ Abfallgebühren: V
 
 786.160
 
-v. mahngebühren16)
-§ 8.16) Die Zahlungsfrist von Gebühren beträgt 30 Tage.
+iv. gebühr bei widerhandlungen15)
+§ 7.16) Die Gebühr für die Ermittlung des Verursachers und die
+Entsorgung nicht ordnungsgemäss bereitgestellten Abfalls beträgt
+Fr. 200.–.
+2
+Das Tiefbauamt kann in begründeten Fällen die Gebühr reduzieren.
+
+v. mahngebühren17)
+§ 8.17) Die Zahlungsfrist von Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
 3
 Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
@@ -238,10 +245,14 @@ Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betre
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
 
-16)
+15)
 
+Abschn. IV beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
+§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
+17)
 Abschn. V mit § 8 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
 2003); § 8 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+16)
 
 5
-1. 1. 2007 75
+1. 10. 2008 80
