@@ -4,8 +4,8 @@ sr: "221.213.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/406_406_406"
 title: "Ordonnance du 11 février 1987 concernant le calcul des fermages agricoles (Ordonnance sur les fermages, OFerm)"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20040201-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/406_406_406/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-406_406_406-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant le calcul des fermages agricoles
 221.213.221
 
 (Ordonnance sur les fermages)
-du 11 février 1987 (Etat le 20 janvier 2004)
+du 11 février 1987 (Etat le 1er septembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 36, al. 2, et 40, al. 1, de la loi fédérale du 4 octobre 1985
@@ -27,11 +27,11 @@ Section 1
 Bases
 
 Art. 13
-1 Le pourcentage de la valeur de rendement est calculé au taux de 4 %. Il est diminué
-d’un quart pour les entreprises agricoles (art. 40, al. 2, de la loi).4
+1 Le pourcentage de la valeur de rendement est calculé au taux de 3,5 %.4
 2 La valeur de rendement, la valeur locative, la place normalement nécessaire en
 
-unités de logement, le pointage épuré du sol et la durée d’utilisation totale sont définis par l’ordonnance du 4 octobre 1993 sur le droit foncier rural (ODFR) 5.
+unités de logement, le pointage épuré du sol et la durée d’utilisation totale sont
+définis par l’ordonnance du 4 octobre 1993 sur le droit foncier rural (ODFR)5.
 
 Section 2
 
@@ -47,8 +47,7 @@ Art. 36
 
 Pourcentage
 
-Le pourcentage correspond à 3 % de la valeur de rendement de l’entreprise agricole,
-bâtiments et cultures permanentes éventuelles compris.
+Le pourcentage correspond à 3,5 % de la valeur de rendement de l’entreprise agricole, bâtiments et cultures permanentes éventuelles compris.
 
 RO 1987 406
 1
@@ -59,20 +58,20 @@ Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991 (RO 1991 487).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1995 5150).
 4
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 303).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3593).
 5
 RS 211.412.110
 6
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 303).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3593).
 
 1
 
 221.213.221
 Art. 4
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 Indemnisation des charges du bailleur
 
@@ -151,19 +150,19 @@ O sur les fermages
 
 221.213.221
 
-qu’à concurrence de 15 pour cent. La réduction ou l’augmentation vaut lors de chaque fixation d’un fermage dans la région ou la partie de région concernée.
-4 Des suppléments de 15 pour cent au plus accordés en raison du rapport de l’im-
+qu’à concurrence de 15 %. La réduction ou l’augmentation vaut lors de chaque
+fixation d’un fermage dans la région ou la partie de région concernée.
+4 Des suppléments de 15 % au plus accordés en raison du rapport de l’immeuble
 
-meuble avec l’exploitation (art. 38, 2e al., de la loi), peuvent être ajoutés au fermage
-résultant de l’application des al. 2 et 3, lorsque l’immeuble:
+avec l’exploitation (art. 38, al. 2, de la loi), peuvent être ajoutés au fermage résultant
+de l’application des al. 2 et 3, lorsque l’immeuble:
 a.
 
 Permet au fermier de mieux regrouper ses terres;
 
 b.
 
-Est bien situé par rapport à l’exploitation du fermier, notamment si la distance à parcourir et la différence d’altitude entre ledit immeuble et
-l’exploitation sont minimes.
+Est bien situé par rapport à l’exploitation du fermier, notamment si la distance à parcourir et la différence d’altitude entre ledit immeuble et l’exploitation sont minimes.
 
 Art. 810
 
@@ -196,17 +195,10 @@ Fermage des bâtiments
 
 Le fermage licite le plus élevé des bâtiments, affermés séparément, correspond à leur
 valeur locative.
-Art. 11
 
-Fermage des pâturages utilisés pour l’estivage
-
-1 Le fermage licite le plus élevé des pâturages utilisés pour l’estivage comprend:
-
-a.
 10
 11
 
-Le fermage des terres;
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er fév. 2004
 (RO 2004 303).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er fév. 2004
@@ -215,9 +207,19 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 3
 
 221.213.221
-b.
+Art. 11
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
+
+Fermage des pâturages utilisés pour l’estivage
+
+1 Le fermage licite le plus élevé des pâturages utilisés pour l’estivage comprend:
+
+a.
+
+Le fermage des terres;
+
+b.
 
 Le fermage des bâtiments (art. 10).
 
@@ -239,31 +241,28 @@ du fermier
 Lorsqu’il est convenu que le fermier fournisse d’autres prestations, l’obligation
 d’entretien par exemple, et que celles-ci excèdent ce qui est prévu par la loi,
 l’indemnisation des charges du bailleur comprises dans le fermage licite le plus
-élevé doivent être réduites en proportion. Lorsqu’il s’agit de bâtiments affermés séparément (art. 10), le fermage licite le plus élevé peut être réduit de 50 pour cent au
+élevé doivent être réduites en proportion. Lorsqu’il s’agit de bâtiments affermés
+séparément (art. 10), le fermage licite le plus élevé peut être réduit de 50 % au
 maximum.
 Art. 13
 
 Supplément pour le bail de plus longue durée
 
 Lorsque les parties conviennent de prolonger la durée du bail de trois ans au moins
-au-delà de la durée de prolongation légale, un supplément de 15 pour cent aux fermages faisant l’objet des art. 2 à 12 est autorisé pour toute la durée de la prolongation (art. 41 de la loi).
+au-delà de la durée de prolongation légale, un supplément de 15 % aux fermages
+faisant l’objet des art. 2 à 12 est autorisé pour toute la durée de la prolongation
+(art. 41 de la loi).
 Art. 14
 
 Réglementation d’exception dans le cas de conditions particulières
 
 Lorsque les procédés de calcul définis aux art. 2 à 12 ne sont pas applicables, parce
 que des éléments de base pour l’estimation de la valeur de rendement font défaut, ou
-qu’en raison de conditions objectives particulières, ces procédés conduisent à un résultat jugé inéquitable, il est loisible de calculer le fermage d’une autre manière ou
+qu’en raison de conditions objectives particulières, ces procédés conduisent à un
+résultat jugé inéquitable, il est loisible de calculer le fermage d’une autre manière ou
 de corriger le résultat soit en l’augmentant soit en le réduisant dans une proportion
 raisonnable. Les principes énoncés aux art. 36 à 40 de la loi demeurent applicables
 dans chaque cas.
-
-Section 5
-
-Entrée en vigueur
-
-Art. 15
-La présente ordonnance entre en vigueur le 25 février 1987.
 
 12
 
@@ -271,3 +270,22 @@ La présente ordonnance entre en vigueur le 25 février 1987.
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er fév. 2004
 (RO 2004 303).
+
+O sur les fermages
+
+Section 5
+
+221.213.221
+
+Entrée en vigueur
+
+Art. 15
+La présente ordonnance entre en vigueur le 25 février 1987.
+
+5
+
+221.213.221
+
+6
+
+Dispositions complémentaires et d’exécution du CO
