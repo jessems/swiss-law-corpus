@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.6"
 title: "Gesetz über die Jugendstrafrechtspflege"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23392/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/23394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5322"
 format: "pdf"
 ---
@@ -434,9 +434,9 @@ a) Zuständigkeit im Allgemeinen
 …
 Art. 37
 b) Polizeigewahrsam
-1 Der Polizeigewahrsam darf bei einem Jugendlichen, der das 15.
-Altersjahr nicht vollendet hat, nicht länger als 6 Stunden und bei einem
-über 15 Jahre alten Jugendlichen nicht länger als 12 Stunden dauern.
+1 Der Polizeigewahrsam darf bei einem Jugendlichen, der das
+15. Altersjahr nicht vollendet hat, nicht länger als 12 Stunden und bei
+einem über 15 Jahre alten Jugendlichen nicht länger als 24 Stunden dauern.
 2 Die Polizei verständigt unverzüglich den Richter von jedem
 Polizeigewahrsam. Sie benachrichtigt ebenfalls die Eltern, den Vormund
 oder die Person, der die Hausgewalt zusteht, darüber, dass der
