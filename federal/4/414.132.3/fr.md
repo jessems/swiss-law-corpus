@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2006-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20061023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20061023-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 22 août 2006)
+du 14 juin 2004 (Etat le 1er septembre 2008)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -188,7 +188,8 @@ domaine d’études et à un secteur des sciences humaines et sociales.
 3 Sa durée ne peut excéder quatre ans.
 4 Le cycle bachelor est réputé réussi par l’acquisition de 120 crédits ECTS. La réus-
 
-site du cycle bachelor est la condition pour entrer au cycle master.
+site du cycle bachelor est la condition pour entrer au cycle master. L’art. 31, al. 1, de
+l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL7 est réservé.8
 
 Section 3
 
@@ -200,6 +201,9 @@ Etapes de formation
 
 1 Le master est composé de deux étapes successives de formation:
 
+7
+8
+
 a.
 
 le cycle master;
@@ -207,6 +211,16 @@ le cycle master;
 b.
 
 le projet de master.
+
+RS 414.132.2
+Phrase introduite par le ch. III de l’O de la direction de l’EPFL du 2 juin 2008, en vigueur
+depuis le 1er sept. 2008 (RO 2008 3721).
+
+3
+
+414.132.3
+
+Haute école
 
 2 Ces deux étapes doivent être réussies en l’espace de:
 
@@ -218,12 +232,7 @@ b.
 
 quatre ans lorsque le cycle master comporte 90 crédits.
 
-3
-
-414.132.3
 Art. 10
-
-Haute école
 
 Cycle master
 
@@ -241,10 +250,9 @@ Art. 11
 Projet de master
 
 1 La réussite du projet de master permet d’acquérir 30 crédits ECTS.
-2 La réussite du cycle master est une condition pour entamer le projet de master. Le
-
-vice-président pour les affaires académiques peut accorder des dérogations après
-avoir consulté le directeur de section.
+2 La réussite du cycle master est la condition pour entamer le projet de master.
+L’art. 31, al. 3, de l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL9
+est réservé.10
 
 Section 4
 
@@ -266,6 +274,17 @@ deux cycles à un étudiant qui fait valoir un motif valable, notamment une long
 maladie, une maternité, une période de service militaire, dès qu’il en a connaissance
 et avant l’échéance de la durée maximale.
 
+9
+10
+
+4
+
+RS 414.132.2
+Nouvelle teneur selon le ch. III de l’O de la direction de l’EPFL du 2 juin 2008,
+en vigueur depuis le 1er sept. 2008 (RO 2008 3721).
+
+Ordonnance sur la formation à l'EPFL
+
 Section 5
 
 Autres modalités
@@ -273,6 +292,8 @@ Autres modalités
 Art. 13
 
 Mobilité
+
+414.132.3
 
 1 Au titre de la mobilité, l’EPFL peut autoriser les étudiants à étudier un semestre ou
 
@@ -285,14 +306,7 @@ responsable du domaine d’études de l’EPFL.
 
 directives du vice-président pour les affaires académiques s’appliquent
 (adresse Internet: http://daawww.epfl.ch/daa/sac/textleg.htm).
-
-4
-
-Ordonnance sur la formation à l'EPFL
-
 Art. 14
-
-414.132.3
 
 Modification du droit en vigueur
 
@@ -319,7 +333,7 @@ l’al. 2.
 
 Haute école
 
-Annexe I7
+Annexe I11
 (art. 3, al. 5)
 
 Titres et désignations professionnelles
@@ -330,14 +344,20 @@ Sections / Domaines
 Désignation professionnelle
 accompagnant le master
 
-Bachelor of Science BSc Génie civil
-* Master of Science MSc Civil Engineering
+Bachelor of Science BSc
+Master* of Science MSc
+
+Génie civil
+Civil Engineering
 
 Ingénieur civil
 (ing. civ. dipl. EPF)
 
-Bachelor of Science BSc Sciences et ingénierie
-* Master of Science MSc de l’environnement
+Bachelor of Science BSc
+Master* of Science MSc
+
+Sciences et ingénierie
+de l’environnement
 Environmental Sciences
 and Engineering
 
@@ -373,8 +393,11 @@ Engineering
 Ingénieur électricien
 (ing. él. dipl. EPF)
 
-Bachelor of Science BSc Systèmes de
-* Master of Science MSc communication
+Bachelor of Science BSc
+Master* of Science MSc
+
+Systèmes de
+communication
 Communication Systems
 
 Ingénieur en systèmes
@@ -393,7 +416,16 @@ ou
 Ingénieur physicien
 (ing. phys. dipl. EPF)
 
+Master** of Science MSc Génie nucléaire
+Nuclear Engineering
+EPF Lausanne – ETH
+Zürich
 Bachelor of Science BSc
+Master of Science MSc
+
+11
+
+6
 
 Chimie et génie chimique
 Chemistry and Chemical
@@ -403,26 +435,15 @@ biologique
 Molecular and Biological
 Chemistry
 
-Master of Science MSc
-
-Master of Science MSc
-
-7
-
-6
+Ingénieur en génie nucléaire
+(ing. nucl. dipl. EPF)
 
 Chimiste
 (chim. dipl. EPF)
 
-Ingénieur chimiste
-Génie chimique et
-biochimique
-(ing. chim. dipl. EPF)
-Chemical and Biochemical
-Engineering
-
 Nouvelle teneur selon le ch. II de l’O de la Direction de l’EPFL du 12 juin 2006,
-en vigueur depuis le 23 oct. 2006 (RO 2006 3307).
+(RO 2006 3307). Mise à jour selon le ch. I de l’O de la Direction de l’EPFL du
+2 juin 2008, en vigueur depuis le 1er sept. 2008 (RO 2008 3729).
 
 414.132.3
 
@@ -431,6 +452,15 @@ Ordonnance sur la formation à l'EPFL
 Bachelor et master
 
 Sections / Domaines
+
+Master of Science MSc
+
+Génie chimique et
+Ingénieur chimiste
+biochimique
+(ing. chim. dipl. EPF)
+Chemical and Biochemical
+Engineering
 
 Bachelor of Science BSc
 
@@ -476,53 +506,61 @@ Architecture
 Architecte
 (arch. dipl. EPF)
 
-Master of Science MSc
-Master of Science MSc
+Bachelor of Science BSc
+Master* of Science MSc
 
-Désignation professionnelle
-accompagnant le master
-
-Bachelor of Science BSc Sciences et technologies
-* Master of Science MSc du vivant
-Life Sciences and
-Technology
 Sciences et technologies
 du vivant
 Life Sciences and
 Technology
+Bioingénierie et
+biotechnologie
+Bioengineering and
+Biotechnology
 
 Ingénieur en sciences et
 technologies du vivant
 (ing. sc. technol. viv. dipl.
 EPF)
-
-* Master of Science MSc Bioingénierie et
-
 Ingénieur en bioingénierie et
 biotechnologie
 (ing. bioing. & biotech. dipl.
 EPF)
 
-** Master of Science MSc Management de la tech-
+Master* of Science MSc
+
+Ingénierie financière
+Financial Engineering
+
+Ingénieur en sciences
+financières
+(ing. fin. dipl. EPF)
+
+Master*** of Science
+MSc
+
+Management de la technologie et entrepreneuriat
+Management of
+Technology and
+Entrepreneurship
 
 Ingénieur en management
 de la technologie et entrepreneuriat
 (ing. manag. techn. entrepr.
 dipl. EPF)
 
-biotechnologie
-Bioengineering and
-Biotechnology
-nologie et entrepreneuriat
-Management of
-Technology and
-Entrepreneurship
+Master of Science MSc
+Master of Science MSc
+
+Master* of Science MSc
+
+Désignation professionnelle
+accompagnant le master
 
 *
-**
-
 master à 120 crédits ECTS (cycle master à 90 crédits)
-ce master n’est ouvert qu’aux titulaires d’un MSc ou d’un MA en architecture
+** master décerné en commun avec l’EPFZ
+*** master ouvert uniquement aux titulaires d’un MSc
 
 7
 
@@ -537,28 +575,28 @@ Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1. Ordonnance du 8 mai 1995 concernant l’admission
-à l’Ecole polytechnique fédérale de Lausanne8
+à l’Ecole polytechnique fédérale de Lausanne12
 Aux art. 9, al. 1, 3 et 4, 10, al. 2, 16, al. 2, et. 26, al. 1, l’expression «vice-président
-pour la formation» est remplacée par «...».
+pour la formation» est remplacée par «…».
 
 2. Ordonnance du 26 janvier 1998 sur le doctorat délivré
-par l’Ecole polytechnique fédérale de Lausanne9
-A l’art. 4, al. 1, let. a, le terme «diplôme» est remplacé par «...».
-A l’art. 4, al. 1, let. c, le terme «diplôme EPF» est remplacé par «...».
-A l’art. 6, al. 1, le terme «diplôme EPF» est remplacé par «...».
+par l’Ecole polytechnique fédérale de Lausanne13
+A l’art. 4, al. 1, let. a, le terme «diplôme» est remplacé par «…».
+A l’art. 4, al. 1, let. c, le terme «diplôme EPF» est remplacé par «…».
+A l’art. 6, al. 1, le terme «diplôme EPF» est remplacé par «…».
 Aux art. 1, al. 2, 5, al. 2, 6, al. 2, 3 et 4, 8, al. 2, 10, al. 1 et 2, 12, al. 1, 13, al. 2, 14,
 15, al. 4, 16, al. 1, 17, et 18, al. 3, l’expression «vice-président pour la formation»
-est remplacée par «...».
+est remplacée par «…».
 
 3. Ordonnance du 13 décembre 1999 sur la postformation
-à l’Ecole polytechnique fédérale de Lausanne10
+à l’Ecole polytechnique fédérale de Lausanne14
 A l’art. 4, al. 1 et 2, l’expression «vice-président pour la formation» est remplacée
-par «...».
-A l’art.7, al. 1, le terme «diplôme EPF» est remplacé par «...».
+par «…».
+A l’art.7, al. 1, le terme «diplôme EPF» est remplacé par «…».
 
-8
-9
-10
+12
+13
+14
 
 8
 
