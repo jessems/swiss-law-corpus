@@ -1,423 +1,259 @@
 ---
 jurisdiction: "UR"
 number: "20.2311"
-title: "VERORDNUNG über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung"
+title: "Verordnung über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89571/de"
+version: "2008-09-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2311/versions/767/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18079"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.2311
-VERORDNUNG
-über die Arbeitsvermittlung, die Arbeitsbeschaffung und
-die Arbeitslosenversicherung (Arbeitsmassnahmeverordnung, AMV)
-(vom 11. Februar 19981; Stand am 1. Januar 2008)
+
+Verordnung<br>über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung
+
+(Arbeitsmassnahmeverordnung, AMV)
+
+Vom 11.02.1998 (Stand 01.09.2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 32 des Bundesgesetzes über die Arbeitsvermittlung und
-den Personalverleih (AVG)2, auf Artikel 8 des Bundesgesetzes über die Vorbereitung der Krisenbekämpfung und Arbeitsbeschaffung3, auf Artikel 113
-des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und
-die Insolvenzentschädigung (AVIG)4 und Artikel 90 Absatz 2 der Kantonsverfassung (KV)5,
+
+gestützt auf Artikel 32 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (AVG, SR 823.11), auf Artikel 8 des Bundesgesetzes über die Vorbereitung der Krisenbekämpfung und Arbeitsbeschaffung (SR 823.31), auf Artikel 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG, SR 837.0) und Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Kapitel:
 
-GEGENSTAND
+# 1 Gegenstand
 
-Artikel 1
-1 Diese Verordnung vollzieht die Bundesgesetzgebung in den Bereichen der
+###### Artikel 1
 
-Arbeitsvermittlung, der Arbeitsbeschaffung und der Arbeitslosenversicherung.
-2 Sie regelt die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung von arbeitslosen Stellensuchenden.
-2. Kapitel:
+<sup>1</sup> Diese Verordnung vollzieht die Bundesgesetzgebung in den Bereichen der Arbeitsvermittlung, der Arbeitsbeschaffung und der Arbeitslosenversicherung.
 
-ORGANISATION UND ZUSTÄNDIGKEIT
+<sup>2</sup> Sie regelt die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung von arbeitslosen Stellensuchenden.
 
-Artikel 2
+# 2 Organisation und Zuständigkeit
 
-Regierungsrat
+###### Artikel 2 Regierungsrat
 
-1 Der Regierungsrat übt die Oberaufsicht über den Vollzug der eidgenössi-
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung aus.
 
-schen und kantonalen Gesetzgebung über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung aus.
-2 Er erlässt die notwendigen Ausführungsbestimmungen.
-___________
-1
+<sup>2</sup> Er erlässt die notwendigen Ausführungsbestimmungen.
 
-AB vom 20. Februar 1998
-SR 823.11
-3
-SR 823.31
-4
-SR 837.0
-5
-RB 1.1101
-2
+###### Artikel 3 Zuständige Direktion
 
-1
+<sup>1</sup> Die zuständige Direktion[^1] übt die unmittelbare Aufsicht über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung aus.
 
-20.2311
-Artikel 3
+<sup>2</sup> Sie leitet und koordiniert die Massnahmen, die zur Verbesserung des Arbeitsmarktes und zur Bekämpfung der Arbeitslosigkeit getroffen werden (Arbeitsbeschaffungsmassnahmen).
 
-Zuständige Direktion
+###### Artikel 4 Zuständiges Amt
 
-1 Die zuständige Direktion6 übt die unmittelbare Aufsicht über den Vollzug
+<sup>1</sup> Das zuständige Amt[^2] vollzieht die Vorschriften über die öffentliche und private Arbeitsvermittlung und über die Arbeitslosenversicherung, soweit das eidgenössische oder kantonale Recht nicht ausdrücklich eine andere Behörde für zuständig erklären.
 
-der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung aus.
-2 Sie leitet und koordiniert die Massnahmen, die zur Verbesserung des Arbeitsmarktes und zur Bekämpfung der Arbeitslosigkeit getroffen werden (Arbeitsbeschaffungsmassnahmen).
-Artikel 4
+<sup>2</sup> Es:
 
-Zuständiges Amt
+- a) ist das kantonale Arbeitsamt im Sinne von Artikel 32 Absatz 2 AVG
+- b) betreibt für die öffentliche Arbeitsvermittlung und die Arbeitsmarktbeobachtung ein Informationssystem für gemeldete Stellensuchende und offene Stellen (AVAM)
+- c) ist die kantonale Amtsstelle im Sinne von Artikel 85 AVIG
+- d) führt das regionale Arbeitsvermittlungszentrum (RAV) nach Artikel 85b AVIG
+- e) führt die öffentliche Arbeitslosenkasse im Sinne von Artikel 77 AVIG
 
-1 Das zuständige Amt7 vollzieht die Vorschriften über die öffentliche und pri-
+# 3 Arbeitsvermittlung
 
-vate Arbeitsvermittlung und über die Arbeitslosenversicherung, soweit das
-eidgenössische oder kantonale Recht nicht ausdrücklich eine andere Behörde für zuständig erklären.
-2 Es
-a) ist das kantonale Arbeitsamt im Sinne von Artikel 32 Absatz 2 AVG;
-b) betreibt für die öffentliche Arbeitsvermittlung und die Arbeitsmarktbeobachtung ein Informationssystem für gemeldete Stellensuchende und
-offene Stellen (AVAM);
-c) ist die kantonale Amtsstelle im Sinne von Artikel 85 AVIG;
-d) führt das regionale Arbeitsvermittlungszentrum (RAV) nach Artikel 85b
-AVIG;
-e) führt die öffentliche Arbeitslosenkasse im Sinne von Artikel 77 AVIG.
-3. Kapitel:
+## 3.1 Private Arbeitsvermittlung und Personalverleih
 
-ARBEITSVERMITTLUNG
+###### Artikel 5 Bewilligungsverfahren
 
-1. Abschnitt:
+<sup>1</sup> Gesuche um Erteilung einer Betriebsbewilligung für die private Arbeitsvermittlung und den privaten Personalverleih sind von der Gesuchstellerin oder vom Gesuchsteller schriftlich dem zuständigen Amt[^3] einzureichen.
 
-Private Arbeitsvermittlung und Personalverleih
+<sup>2</sup> Es entscheidet über die Erteilung, den Entzug und die Aufhebung der Bewilligung. Es kann die Bewilligung unter Auflagen und Bedingungen erteilen.
 
-Artikel 5
+###### Artikel 6 Kaution und Bewilligungsgebühr
 
-Bewilligungsverfahren
+<sup>1</sup> Ist eine Kaution erforderlich, ist diese beim zuständigen Amt[^4] zu hinterlegen.
 
-1 Gesuche um Erteilung einer Betriebsbewilligung für die private Arbeitsver-
+<sup>2</sup> Das zuständige Amt[^5] setzt die Bewilligungsgebühr und die Kaution nach Massgabe der Gebührenverordnung zum Arbeitsvermittlungsgesetz (SR 823.113) fest.
 
-mittlung und den privaten Personalverleih sind von der Gesuchstellerin oder
-vom Gesuchsteller schriftlich dem zuständigen Amt8 einzureichen.
-2 Es entscheidet über die Erteilung, den Entzug und die Aufhebung der Bewilligung. Es kann die Bewilligung unter Auflagen und Bedingungen erteilen.
+## 3.2 Öffentliche Arbeitsvermittlung
 
-___________
-6
-7
-8
+###### Artikel 7 Zweck
 
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+<sup>1</sup> Die öffentliche Arbeitsvermittlung bezweckt eine dauerhafte Wiedereingliederung der Stellensuchenden sowie eine rasche Besetzung offener Stellen.
 
-2
+###### Artikel 8 Meldepflicht
 
-20.2311
-Artikel 6
+<sup>1</sup> Die Arbeitgeberinnen und Arbeitgeber melden dem zuständigen Amt[^6] Entlassungen und Betriebsschliessungen, wenn sechs oder mehr Arbeitnehmer davon betroffen sind[^7].
 
-Kaution und Bewilligungsgebühr
+###### Artikel 9 Organe der öffentlichen Arbeitsvermittlung
 
-1 Ist eine Kaution erforderlich, ist diese beim zuständigen Amt9 zu hinterle-
+<sup>1</sup> Die Organe der öffentlichen Arbeitsvermittlung vollziehen die ihnen von der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung und die Arbeitslosenversicherung zugewiesenen Aufgaben, insbesondere in den Bereichen Vermittlung, Beratung und Kontrolle.
 
-gen.
+<sup>2</sup> Organe der öffentlichen Arbeitsvermittlung sind:
 
-2 Das zuständige Amt10 setzt die Bewilligungsgebühr und die Kaution nach
+- a) das zuständige Amt[^8]
+- b) das regionale Arbeitsvermittlungszentrum (RAV)
+- c) die Gemeindearbeitsämter
+- d) die tripartite Kommission
 
-Massgabe der Gebührenverordnung zum Arbeitsvermittlungsgesetz11 fest.
+###### Artikel 10 Zuständiges Amt
 
-2. Abschnitt:
+<sup>1</sup> Das zuständige Amt[^9] sorgt für die Bereitstellung des Mindestangebotes an arbeitsmarktlichen Massnahmen.
 
-Öffentliche Arbeitsvermittlung
+<sup>2</sup> Es sorgt für eine wirksame Zusammenarbeit insbesondere:
 
-Artikel 7
+- a) zwischen den für die Arbeitsvermittlung und die Arbeitslosenversicherung zuständigen Organen
+- b) mit den Arbeitgeber- und Arbeitnehmervereinigungen sowie mit anderen Berufsorganisationen und Fachverbänden
+- c) mit den privaten Arbeitsvermittlungen und Personalverleihungen
+- d) mit anderen interessierten Organisationen, insbesondere im Bereich der Sozialhilfe, der Berufsberatung und der Invalidenversicherung
 
-Zweck
+<sup>3</sup> Es regelt die Zusammenarbeit zwischen den privaten Vermittlungsstellen und dem regionalen Arbeitsvermittlungszentrum schriftlich in Verträgen.
 
-Die öffentliche Arbeitsvermittlung bezweckt eine dauerhafte Wiedereingliederung der Stellensuchenden sowie eine rasche Besetzung offener Stellen.
-Artikel 8
+###### Artikel 11 Regionales Arbeitsvermittlungszentrum Uri
 
-Meldepflicht
+<sup>1</sup> Das regionale Arbeitsvermittlungszentrum Uri (RAV Uri) erfüllt die ihm von der Bundesgesetzgebung und dem zuständigen Amt[^10] zugewiesenen Aufgaben.
 
-Die Arbeitgeberinnen und Arbeitgeber melden dem zuständigen Amt12 Entlassungen und Betriebsschliessungen, wenn sechs oder mehr Arbeitnehmer
-davon betroffen sind13.
-Artikel 9
+<sup>2</sup> Es steht den Stellensuchenden und den Arbeitslosen sowie den Unternehmen, die Personal suchen, zur Verfügung. Es berät die Stellensuchenden, gewährleistet den ständigen Kontakt mit den Arbeitgeberinnen und Arbeitgebern und sorgt für eine wirksame Zusammenarbeit mit den betroffenen Kreisen.
 
-Organe der öffentlichen Arbeitsvermittlung
+<sup>3</sup> Der Regierungsrat kann nach Anhörung der tripartiten Kommission und mit Zustimmung des Bundes dem regionalen Arbeitsvermittlungszentrum Entscheidungskompetenzen nach Artikel 85b AVIG übertragen.
 
-1 Die
+###### Artikel 12 Gemeindearbeitsamt
 
-Organe der öffentlichen Arbeitsvermittlung vollziehen die ihnen von
-der eidgenössischen und kantonalen Gesetzgebung über die Arbeitsvermittlung und die Arbeitslosenversicherung zugewiesenen Aufgaben, insbesondere in den Bereichen Vermittlung, Beratung und Kontrolle.
-2 Organe der öffentlichen Arbeitsvermittlung sind:
-a) das zuständige Amt14;
-b) das regionale Arbeitsvermittlungszentrum (RAV);
-c) die Gemeindearbeitsämter;
-d) die tripartite Kommission.
-Artikel 10
+<sup>1</sup> Jede Einwohnergemeinde erfüllt die von der Bundesgesetzgebung zugewiesenen Aufgaben und unterstützt die Arbeitsvermittlung nach Weisung des zuständigen Amtes[^11].
 
-Zuständiges Amt
+<sup>2</sup> Die Gemeinden informieren das zuständige Amt[^12] und die Arbeitslosenkasse über alle Tatsachen, die für die Beurteilung der Anspruchsberechtigung erheblich sind. Sie melden ihnen bekannte offene Stellen unverzüglich dem zuständigen Amt[^13].
 
-1 Das zuständige Amt15 sorgt für die Bereitstellung des Mindestangebotes
+###### Artikel 13 Tripartite Kommission
 
-an arbeitsmarktlichen Massnahmen.
-___________
+<sup>1</sup> Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum und erteilt die Zustimmung nach Artikel 16 Absatz 2 Buchstabe i AVIG.
 
-9
+<sup>2</sup> Der Regierungsrat wählt auf eine vierjährige Amtsdauer die tripartite Kommission. Diese konstituiert sich im Rahmen des Bundesrechts selbst.
 
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-SR 823.113
-12
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-13
-Im Einvernehmen mit dem Eidg. Volkswirtschaftsdepartement vom 14. Oktober 1997.
-14
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-15
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-10
-11
+<sup>3</sup> Die tripartite Kommission erfüllt die Aufgaben, die die Bundesgesetzgebung ihr überträgt. Im Einverständnis mit den Sozialpartnern kann der Regierungsrat der tripartiten Kommission Aufgaben nach Artikel 85 AVIG übertragen.
 
-3
+###### Artikel 14 \* Kosten
 
-20.2311
-2 Es sorgt für eine wirksame Zusammenarbeit insbesondere:
+<sup>1</sup> Die nach Abzug allfälliger Bundesbeiträge und Leistungen Dritter verbleibenden Kosten für die arbeitsmarktlichen Massnahmen und für den Betrieb des regionalen Arbeitsvermittlungszentrums gehen zulasten des Kantons.
 
-a) zwischen den für die Arbeitsvermittlung und die Arbeitslosenversicherung zuständigen Organen;
-b) mit den Arbeitgeber- und Arbeitnehmervereinigungen sowie mit anderen
-Berufsorganisationen und Fachverbänden;
-c) mit den privaten Arbeitsvermittlungen und Personalverleihungen;
-d) mit anderen interessierten Organisationen, insbesondere im Bereich der
-Sozialhilfe, der Berufsberatung und der Invalidenversicherung.
-3 Es regelt die Zusammenarbeit zwischen den privaten Vermittlungsstellen
-und dem regionalen Arbeitsvermittlungszentrum schriftlich in Verträgen.
-Artikel 11
+# 4 Verhütung und Bekämpfung der Arbeitslosigkeit
 
-Regionales Arbeitsvermittlungszentrum Uri
+###### Artikel 15
 
-1 Das regionale Arbeitsvermittlungszentrum Uri (RAV Uri) erfüllt die ihm von
+<sup>1</sup> Der Kanton trifft die in der Bundesgesetzgebung vorgesehenen Vorbereitungen für die Arbeitsbeschaffung.
 
-der Bundesgesetzgebung und dem zuständigen Amt16 zugewiesenen Aufgaben.
-2 Es steht den Stellensuchenden und den Arbeitslosen sowie den Unternehmen, die Personal suchen, zur Verfügung. Es berät die Stellensuchenden,
-gewährleistet den ständigen Kontakt mit den Arbeitgeberinnen und Arbeitgebern und sorgt für eine wirksame Zusammenarbeit mit den betroffenen
-Kreisen.
-3 Der Regierungsrat kann nach Anhörung der tripartiten Kommission und
-mit Zustimmung des Bundes dem regionalen Arbeitsvermittlungszentrum
-Entscheidungskompetenzen nach Artikel 85b AVIG übertragen.
-Artikel 12
+<sup>2</sup> Der Kanton kann weitere Massnahmen treffen zur Verhütung von Arbeitslosigkeit und zu deren Bekämpfung. Insbesondere kann er Beiträge leisten für die vorübergehende Beschäftigung von Arbeitslosen.
 
-Gemeindearbeitsamt
+<sup>3</sup> Die hiefür erforderlichen Mittel werden nach den Bestimmungen der Kantonsverfassung und der Finanzhaushaltsverordnung (RB 3.2111) bereitgestellt.
 
-1 Jede Einwohnergemeinde erfüllt die von der Bundesgesetzgebung zuge-
+# 5 Arbeitslosenversicherung
 
-wiesenen Aufgaben und unterstützt die Arbeitsvermittlung nach Weisung
-des zuständigen Amtes17.
-2 Die Gemeinden informieren das zuständige Amt18 und die Arbeitslosenkasse über alle Tatsachen, die für die Beurteilung der Anspruchsberechtigung erheblich sind. Sie melden ihnen bekannte offene Stellen unverzüglich
-dem zuständigen Amt19.
-Artikel 13
+###### Artikel 16 Öffentliche Arbeitslosenkasse
 
-Tripartite Kommission
+<sup>1</sup> Der Kanton führt eine öffentliche Arbeitslosenkasse im Sinne von Artikel 77 AVIG. Die Kasse trägt die Bezeichnung «Kantonale Arbeitslosenkasse Uri».
 
-1 Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum
+<sup>2</sup> Der Regierungsrat ordnet die Einzelheiten in einem Reglement (RB 20.2315).
 
-und erteilt die Zustimmung nach Artikel 16 Absatz 2 Buchstabe i AVIG.
+###### Artikel 17 Entschädigungsanspruch an Feiertagen
 
-2 Der Regierungsrat wählt auf eine vierjährige Amtsdauer die tripartite Kom-
+<sup>1</sup> Anspruch auf Arbeitslosenentschädigung besteht für die im Bundesgesetz über die Arbeitslosenversicherung festgesetzten Feiertage sowie für die folgenden kantonalen Feiertage, soweit sie auf einen Arbeitstag fallen: Karfreitag, Fronleichnam, Maria-Himmelfahrt, Allerheiligen und Maria-Empfängnis.
 
-mission. Diese konstituiert sich im Rahmen des Bundesrechts selbst.
-___________
+# 6 Ergänzende kantonale Massnahmen zur Beruflichen Wiedereingliederung
 
-16
+###### Artikel 18 Zweck
 
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-18
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-19
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-17
+<sup>1</sup> Die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung haben den Zweck, den arbeitslosen Stellensuchenden im Kanton Uri zusätzlich zu den Leistungen des Bundes oder ohne Bundesunterstützung Leistungen zu gewähren, die es der betroffenen Person ermöglicht, wieder Arbeit zu finden.
 
-4
+<sup>2</sup> Es besteht kein Rechtsanspruch für die Gewährung von ergänzenden kantonalen Massnahmen.
 
-20.2311
-3 Die tripartite Kommission erfüllt die Aufgaben, die die Bundesgesetzge-
+###### Artikel 19 Massnahmen
 
-bung ihr überträgt. Im Einverständnis mit den Sozialpartnern kann der Regierungsrat der tripartiten Kommission Aufgaben nach Artikel 85 AVIG
-übertragen.
-Artikel 1420
+<sup>1</sup> Als ergänzende kantonale Massnahmen zur beruflichen Wiedereingliederung von arbeitslosen Stellensuchenden sind namentlich vorgesehen:
 
-Kosten
+- a) Einarbeitungszuschüsse und Zuschüsse, welche Berufspraktika ermöglichen
+- b) Eingliederungs-/Umschulungs- und Weiterbildungszuschüsse
+- c) die vorübergehende Beschäftigung beim Kanton und bei den Gemeinden oder bei gemeinnützigen Institutionen
+- d) individuelle finanzielle Hilfen für die Verbesserung der beruflichen Fähigkeiten der betroffenen Person in Härtefällen
 
-Die nach Abzug allfälliger Bundesbeiträge und Leistungen Dritter verbleibenden Kosten für die arbeitsmarktlichen Massnahmen und für den Betrieb
-des regionalen Arbeitsvermittlungszentrums gehen zulasten des Kantons.
-4. Kapitel:
+<sup>2</sup> Die kantonalen Massnahmen können unter Auflagen und Bedingungen gewährt werden.
 
-VERHÜTUNG UND BEKÄMPFUNG
-DER ARBEITSLOSIGKEIT
+###### Artikel 20 Finanzierung
 
-Artikel 15
-1 Der Kanton trifft die in der Bundesgesetzgebung vorgesehenen Vorberei-
+<sup>1</sup> Der Kanton unterhält zur Finanzierung der ergänzenden kantonalen Massnahmen einen «Fonds für berufliche Wiedereingliederung».
 
-tungen für die Arbeitsbeschaffung.
+<sup>2</sup> Übergangsbestimmung: Das Vermögen des bisherigen Arbeitslosenfürsorgefonds wird in diesen Fonds überführt.
 
-2 Der Kanton kann weitere Massnahmen treffen zur Verhütung von Arbeits-
+###### Artikel 21 Entscheid über Leistungen
 
-losigkeit und zu deren Bekämpfung. Insbesondere kann er Beiträge leisten
-für die vorübergehende Beschäftigung von Arbeitslosen.
-3 Die hiefür erforderlichen Mittel werden nach den Bestimmungen der Kantonsverfassung und der Finanzhaushaltsverordnung21 bereitgestellt.
-5. Kapitel:
+<sup>1</sup> Über Gesuche um Leistungen ergänzender kantonaler Massnahmen entscheidet die zuständige Direktion[^14].
 
-ARBEITSLOSENVERSICHERUNG
+<sup>2</sup> … \*
 
-Artikel 16
+###### Artikel 22 Rückforderung von Leistungen
 
-Öffentliche Arbeitslosenkasse
+<sup>1</sup> Für die Rückforderung von zu Unrecht bezogenen Leistungen gelten die Bestimmungen des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) sinngemäss.
 
-1 Der Kanton führt eine öffentliche Arbeitslosenkasse im Sinne von Artikel
+###### Artikel 23 Ausführungsrecht
 
-77 AVIG. Die Kasse trägt die Bezeichnung «Kantonale Arbeitslosenkasse
-Uri».
-2 Der Regierungsrat ordnet die Einzelheiten in einem Reglement22.
-Artikel 17
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen. Er regelt insbesondere Voraussetzungen und Umfang der Leistungen.
 
-Entschädigungsanspruch an Feiertagen
+# 7 Schlussbestimmungen
 
-Anspruch auf Arbeitslosenentschädigung besteht für die im Bundesgesetz
-über die Arbeitslosenversicherung festgesetzten Feiertage sowie für die
-folgenden kantonalen Feiertage, soweit sie auf einen Arbeitstag fallen: Karfreitag, Fronleichnam, Maria-Himmelfahrt, Allerheiligen und Maria-Empfängnis.
-___________
-20
+###### Artikel 24 Rechtspflege
 
-Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-21
-RB 3.2111
-22
-RB 20.2315
+<sup>1</sup> Verfügungen der Gemeindearbeitsämter können innert zehn Tagen bei der kantonalen Amtsstelle[^15] mit Beschwerde angefochten werden.
 
-5
+<sup>2</sup> Erstinstanzliche Verfügungen der kantonalen Amtsstelle im Sinne von Artikel 85 AVIG, des regionalen Arbeitsvermittlungszentrums und der Arbeitslosenkasse können mit Einsprache innert dreissig Tagen angefochten werden.
 
-20.2311
-6. Kapitel:
+<sup>3</sup> Beschwerdeentscheide nach Absatz 1 sowie Einspracheentscheide nach Absatz 2 unterliegen unmittelbar der Verwaltungsgerichtsbeschwerde an das Obergericht, soweit kein Unzulässigkeitsgrund besteht. Die Beschwerdefrist beträgt dreissig Tage.
 
-ERGÄNZENDE KANTONALE MASSNAHMEN
-ZUR BERUFLICHEN WIEDEREINGLIEDERUNG
+<sup>4</sup> Soweit das Bundesrecht und diese Verordnung keine abweichenden Bestimmungen enthalten, richtet sich das Verfahren nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Artikel 18
+###### Artikel 25 Aufhebung bisherigen Rechts
 
-Zweck
+<sup>1</sup> Es werden aufgehoben:
 
-1 Die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereinglie-
+- a) die Verordnung über die Arbeitslosenversicherung und die Arbeitsbeschaffung und die Arbeitsvermittlung vom 14. Dezember 1983
+- b) das Reglement der tripartiten Kommission regionales Arbeitsvermittlungszentrum (RAV) Uri vom 29. Juli 1996
 
-derung haben den Zweck, den arbeitslosen Stellensuchenden im Kanton Uri
-zusätzlich zu den Leistungen des Bundes oder ohne Bundesunterstützung
-Leistungen zu gewähren, die es der betroffenen Person ermöglicht, wieder
-Arbeit zu finden.
-2 Es besteht kein Rechtsanspruch für die Gewährung von ergänzenden kantonalen Massnahmen.
-Artikel 19
+###### Artikel 26 Genehmigungsvorbehalt
 
-Massnahmen
+<sup>1</sup> Diese Verordnung bedarf der Genehmigung des Bundes[^16].
 
-1 Als ergänzende kantonale Massnahmen zur beruflichen Wiedereingliede-
+###### Artikel 27 Inkrafttreten
 
-rung von arbeitslosen Stellensuchenden sind namentlich vorgesehen:
-a) Einarbeitungszuschüsse und Zuschüsse, welche Berufspraktika ermöglichen;
-b) Eingliederungs-/Umschulungs- und Weiterbildungszuschüsse;
-c) die vorübergehende Beschäftigung beim Kanton und bei den Gemeinden oder bei gemeinnützigen Institutionen;
-d) individuelle finanzielle Hilfen für die Verbesserung der beruflichen Fähigkeiten der betroffenen Person in Härtefällen.
-2 Die kantonalen Massnahmen können unter Auflagen und Bedingungen
-gewährt werden.
-Artikel 20
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Finanzierung
+<sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 1998 in Kraft.
 
-Der Kanton unterhält zur Finanzierung der ergänzenden kantonalen Massnahmen einen «Fonds für berufliche Wiedereingliederung».
-Übergangsbestimmung
-Das Vermögen des bisherigen Arbeitslosenfürsorgefonds wird in diesen Fonds
-überführt.
+AB 20.02.1998
 
-Artikel 21
+# Änderungstabelle - Nach Beschluss
 
-Entscheid über Leistungen
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 11.02.1998 | 01.01.1998 | Erlass | Erstfassung | AB 20.02.1998 |
+| 24.09.2007 | 01.01.2008 | Artikel 14 | totalrevidiert | AB 05.10.2007 |
+| 20.02.2008 | 01.09.2008 | Artikel 21 Abs. 2 | aufgehoben | AB 07.03.2008 |
 
-1 Über Gesuche um Leistungen ergänzender kantonaler Massnahmen ent-
+# Änderungstabelle - Nach Artikel
 
-scheidet die zuständige Direktion23.
-2 Entscheide der zuständigen Direktion24 können mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. Dieser entscheidet endgültig.
-___________
-23
-24
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.02.1998 | 01.01.1998 | Erstfassung | AB 20.02.1998 |
+| Artikel 14 | 24.09.2007 | 01.01.2008 | totalrevidiert | AB 05.10.2007 |
+| Artikel 21 Abs. 2 | 20.02.2008 | 01.09.2008 | aufgehoben | AB 07.03.2008 |
 
-6
-
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
-
-20.2311
-Artikel 22
-
-Rückforderung von Leistungen
-
-Für die Rückforderung von zu Unrecht bezogenen Leistungen gelten die Bestimmungen des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) sinngemäss.
-Artikel 23
-
-Ausführungsrecht
-
-Der Regierungsrat erlässt die Ausführungsbestimmungen. Er regelt insbesondere Voraussetzungen und Umfang der Leistungen.
-7. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 24
-
-Rechtspflege
-
-1 Verfügungen
-
-der Gemeindearbeitsämter können innert zehn Tagen bei
-der kantonalen Amtsstelle25 mit Beschwerde angefochten werden.
-2 Erstinstanzliche Verfügungen der kantonalen Amtsstelle im Sinne von Artikel 85 AVIG, des regionalen Arbeitsvermittlungszentrums und der Arbeitslosenkasse können mit Einsprache innert dreissig Tagen angefochten werden.
-3 Beschwerdeentscheide nach Absatz 1 sowie Einspracheentscheide nach
-Absatz 2 unterliegen unmittelbar der Verwaltungsgerichtsbeschwerde an
-das Obergericht, soweit kein Unzulässigkeitsgrund besteht. Die Beschwerdefrist beträgt dreissig Tage.
-4 Soweit das Bundesrecht und diese Verordnung keine abweichenden Bestimmungen enthalten, richtet sich das Verfahren nach den Vorschriften der
-Verordnung über die Verwaltungsrechtspflege26.
-Artikel 25
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-a) die Verordnung über die Arbeitslosenversicherung und die Arbeitsbeschaffung und die Arbeitsvermittlung vom 14. Dezember 198327;
-b) das Reglement der tripartiten Kommission regionales Arbeitsvermittlungszentrum (RAV) Uri vom 29. Juli 199628.
-Artikel 26
-
-Genehmigungsvorbehalt
-
-Diese Verordnung bedarf der Genehmigung des Bundes29.
-___________
-25
-
-Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
-RB 2.2345
-27
-RB 20.2311
-28
-RB 20.2316
-29
-Vom Bund genehmigt am 25. März 1998.
-26
-
-7
-
-20.2311
-Artikel 27
-
-Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Sie tritt rückwirkend auf den 1. Januar 1998 in Kraft.
-
-Im Namen des Landrates
-Die Präsidentin: Maria Baumann
-Der Kanzleidirektor: Dr. Peter Huber
-
-8
+[^1]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^3]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^4]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^5]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^6]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^7]: Im Einvernehmen mit dem Eidg. Volkswirtschaftsdepartement vom 14. Oktober 1997.
+[^8]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^9]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^10]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^11]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^12]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^13]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^14]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^15]: Amt für Arbeit und Migration; siehe Organisationsreglement (RB 2.3322).
+[^16]: Vom Bund genehmigt am 25. März 1998.
