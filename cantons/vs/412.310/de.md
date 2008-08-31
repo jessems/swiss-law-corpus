@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.310"
 title: "Verordnung über das Anstellungsverhältnis und die Besoldung der Lehrer an den Berufsschulen"
 lang: "de"
-version: "2000-09-01"
-source: "https://www.lexfind.ch/tolv/95240/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/95241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18848"
 format: "pdf"
 ---
@@ -249,26 +249,15 @@ Franken
 
 412.310
 -6– Klasse 3
-
 61 448.–
-
 89 100.–
-
 – Klasse 4
-
 65 595.–
-
 95 113.–
-
 – Klasse 5
-
 71 560.–
-
 103 762.–
-
-412.310
--72
-
+2
 Die Dauer von achtunddreissig effektiven Wochen dient als Grundlage für
 die Berechnung des Stundenansatzes sowie für die Gehaltsberechnung der
 Lehrer, deren Tätigkeit im Verlaufe des Schuljahres beginnt oder endet. Diese
@@ -319,7 +308,9 @@ Pensionskasse des Personals des Kantons Wallis angeschlossen sind, ihren
 Beruf mindestens 20 Jahre lang an öffentlichen Schulen des Kantons oder an
 Privatschulen, die vom Staat anerkannt und subventioniert werden, ausgeübt
 haben und in den letzten fünf Jahren mindestens ein Pensum im Umfang von
-durchschnittlich
+
+412.310
+-7durchschnittlich
 75
 Prozent
 unterrichtet
@@ -328,9 +319,7 @@ Für
 die
 Ausführungsbestimmungen zu dieser Massnahme, namentlich die
 etappenweise Einführung, ist das Departement für Erziehung, Kultur und
-
-412.310
--8Sport zuständig.
+Sport zuständig.
 
 3. Kapitel: Nebenamtliche Lehrer
 Art. 17
@@ -377,13 +366,13 @@ Beförderungen
 Für die Beförderungen (Änderung der Lohnklassen gemäss Artikel 10, Zuerkennung von Erfahrungsanteilen usw.) ist der Vorsteher des Departements für
 Erziehung, Kultur und Sport zuständig.
 
+412.310
+-8-
+
 4. Kapitel: Direktion
 Art. 221
-
 Statut
-
-412.310
--9Direktoren und Abteilungsleiter der Berufsschulen sind den Bestimmungen
+Direktoren und Abteilungsleiter der Berufsschulen sind den Bestimmungen
 dieser Verordnung unterstellt. Ihr Pflichtenheft muss vom Staatsrat genehmigt
 werden.
 Art. 23
@@ -439,14 +428,12 @@ seiner wöchentlichen Stundenzahl, einen Kollegen zu vertreten.
 Art. 28
 Informationssitzungen
 Die Schuldirektion kann eine monatliche Informationssitzung einberufen; sie
-gibt keinen Anspruch auf Entschädigung.
-Art. 29
-
-Vorsorgekasse
 
 412.310
-- 10 1
-
+-9gibt keinen Anspruch auf Entschädigung.
+Art. 29
+Vorsorgekasse
+1
 Hauptamtlich angestellte Lehrpersonen müssen zwangsläufig Mitglied der
 Vorsorgekasse des Staates sein.
 2
@@ -485,73 +472,52 @@ Disziplinarstrafen
 Die im kantonalen Gesetz über das öffentliche Unterrichtswesen vorgesehenen Disziplinarstrafen und das Strafverfahren sind sinngemäss auf die Lehrer
 der Berufsschulen anwendbar.
 
+412.310
+- 10 -
+
 6. Kapitel: Schlussbestimmungen
 Art. 351
 Streitigkeiten
 Streitigkeiten, welche bei der Auslegung und Anwendung dieser Verordnung
-könnten, werden vom Departement für Erziehung, Kultur und Sport entschie-
-
-412.310
-- 11 den, unter Vorbehalt des Beschwerderechtes an den Staatsrat innert 30 Tagen
+könnten, werden vom Departement für Erziehung, Kultur und Sport entschieden, unter Vorbehalt des Beschwerderechtes an den Staatsrat innert 30 Tagen
 ab Zustellung des Entscheides.
 Art. 361
-
 Unvorhergesehenes
-
 Nicht eigens in dieser Verordnung behandelte Sachfragen werden einerseits in
 Anlehnung an die Bestimmungen des kantonalen Gesetzes über das öffentliche Unterrichtswesen, die Dekrete, Verordnungen und diesbezüglichen Reglemente, und anderseits aufgrund der vom Staatsrat erlassenen Vollzugsentscheide behandelt.
 Art. 371
-
 Aufhebung geltenden Rechts
-
 Die vorliegende Verordnung hebt das Reglement vom 24. August 1983, abgeändert am 22. August 1990, und sämtliche ihr widersprechenden Beschlüsse
 auf.
 Art. 381
-
 Vollzug und Inkraftsetzung
-
 Das Departement für Erziehung, Kultur und Sport ist mit dem Vollzug der
 vorliegenden Verordnung, welche am 1. September 1991 in Kraft tritt, beauftragt.
 So beschlossen im Staatsrat in Sitten am 21. August 1991.
 Der Staatsratspräsident: Dr. Bernard Comby
 Der Staatskanzler: Henri v. Roten
-
 Titel und Änderungen
-
 Publikation
-
 V über das Anstellungsverhältnis und Besoldung
 der Lehrer an den Berufsschulen vom 21. August
 1991
 GS/VS 1991, 339
-
-In Kraft
-
-1.1.1991
-
 1
-
 Änderung vom 13. Dezember 1995: neuer Titel; a.:
 Art. 16; n.W.: Art. 11 bis 13, 21, 22, 25, 30, 35 bis
 38
 GS/VS 1995, 216
 2
-
-1.1.1996
-
 Änderung vom 6. September 2000: n.W.: Art. 11
-
 GS/VS 2000, 172
-
-1.9.2000
-
+3
 Änderung vom 23./30. April 2008: n.: Art. 16,
 16bis
-
 Abl. Nr. 28/2008
-
-1.9.2008
-
-3
-
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+In Kraft
+1.1.1991
+1.1.1996
+1.9.2000
+1.9.2008
