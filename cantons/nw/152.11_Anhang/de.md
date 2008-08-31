@@ -3,17 +3,17 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/68033/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/68034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
 
-152.11_Anhang zur Regierungsratsverordnung
-AUFGABEN UND GLIEDERUNG DER DIREKTIONEN 1
+152.11_Anhang Aufgaben und Gliederung der Direktionen 1
 I.
 
 Staatskanzlei
+
 1 Der Staatskanzlei (STK) sind folgende Aufgabenbereiche zugeteilt:
 
 a.
@@ -79,8 +79,8 @@ Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften
 
 3.
 
-Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von
-Deposita öffentlich-rechtlicher Körperschaften und Privater
+Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita
+öffentlich-rechtlicher Körperschaften und Privater
 
 4.
 
@@ -135,11 +135,11 @@ Finanzverwaltung
 
 Finanz- und Rechnungswesen
 
-c.
-
 2.
 
 Voranschlag, Staatsrechnung, Finanzplanung
+
+c.
 
 3.
 
@@ -270,11 +270,11 @@ Direktionssekretariat
 
 Planung und Organisation
 
-b.
-
 2.
 
 Vorbereitung von Geschäften
+
+b.
 
 3.
 
@@ -408,15 +408,15 @@ Kommunikation und Öffentlichkeitsarbeit
 
 Controlling
 
+6.
+
+Aussenbeziehungen
+
 b.
 
 c.
 
 d.
-
-6.
-
-Aussenbeziehungen
 
 7.
 
@@ -549,19 +549,17 @@ Seepolizei
 
 Sprengstoffe
 
-e.
-
 4.
 
 Waffen
 
 5.
+e. 3
+
+f. 3
 
 Strafregister
-
-Amt für Militär
-
-f.
+Amt für Militär und Bevölkerungsschutz
 
 1.
 
@@ -573,24 +571,25 @@ Wehr- und Dienstpflicht (Kreiskommando, Wehrpflichtersatz)
 
 3.
 
-Militärbetriebe (Zeughaus, Waffenplatz)
+Militärbetriebe (Waffenplatz, Zeughaus)
 
 4.
 
 Schiesswesen
 
-Amt für Bevölkerungsschutz
-1.
+5.
 
 Zivilschutz
 
-2.
+6.
 
 Notorganisation, Führungsstab
 
-3.
+7.
 
 Gesamtverteidigung
+
+...
 
 2 Der Justiz- und Sicherheitsdirektion sind zugewiesen:
 
@@ -685,12 +684,11 @@ Ausbildungsbeiträge (Stipendien und Darlehen)
 Aufsicht über private Bildungsinstitutionen
 
 Amt für Volksschulen und Sport
-
-c.
-
 1.
 
 Volksschulen
+
+c.
 
 2.
 
@@ -823,14 +821,13 @@ Controlling
 Beziehungen zu den Korporationen
 
 Amt für Landwirtschaft
+1.
+
+Förderung der Landwirtschaft
 
 c.
 
 d.
-
-1.
-
-Förderung der Landwirtschaft
 
 2.
 
@@ -1222,39 +1219,39 @@ Arbeitsinspektorat, Arbeitssicherheit
 6.
 
 Gewerbe, Handel, Dienstleistungen mit:
--
+–
 
 Preisbekanntgabe
 
--
+–
 
 Gastgewerbe, Handel mit alkoholischen Getränken
 
--
+–
 
 Reisendengewerbe, Markt
 
--
+–
 
 Heimarbeit
+
+–
+
+Spielbanken, Spiellokale, Spielautomaten
 
 e.
 
 f.
 
--
-
-Spielbanken, Spiellokale, Spielautomaten
-
--
+–
 
 Lotterien, Wetten
 
--
+–
 
 öffentliche Sammlungen
 
--
+–
 
 transnationale Ehe- und Partnerschaftsvermittlung
 
@@ -1298,3 +1295,7 @@ Fassung gemäss Regierungsratsbeschluss vom 18. Mai 2004, A 2004, 919; in Kraft 
 2
 
 Fassung gemäss Regierungsratsbeschluss vom 21. September 2004, A 2004, 2032; in Kraft seit 1. Januar 2006
+
+3
+
+Fassung gemäss Regierungsratsbeschluss vom 11. März 2008, A 2008, 695; in Kraft seit 1. September 2008
