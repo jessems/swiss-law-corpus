@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordinanza del 26 maggio 1999 concernente la produzione e la messa in commercio degli alimenti per animali (Ordinanza sugli alimenti per animali)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20080101-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ degli alimenti per animali
 916.307
 
 (Ordinanza sugli alimenti per animali)
-del 26 maggio 1999 (Stato 1° gennaio 2008)
+del 26 maggio 1999 (Stato 1° settembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27a capoverso 2, 148a capoverso 3, 158 capoverso 2,
@@ -42,13 +42,7 @@ Oggetto e campo di applicazione
 duzione degli alimenti per animali da reddito e per gli animali da compagnia.7
 2 L’ordinanza non è applicabile:
 
-a.8 salvo disposizione contraria, alle materie prime e agli alimenti semplici per
-animali prodotti in un’azienda agricola e utilizzati da quest’ultima;
-b.
-
-agli alimenti per animali destinati esclusivamente all’esportazione verso i
-Paesi con i quali non vi è alcun riconoscimento reciproco delle prescrizioni
-sugli alimenti per animali o della valutazione della loro conformità;
+a.8 salvo disposizione contraria, alle materie prime prodotte in un’azienda agricola e utilizzate da quest’ultima;
 
 RU 1999 1780
 1
@@ -68,14 +62,19 @@ Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 20
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4065).
 8
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 
 1
 
 916.307
+b.
 
 Agricoltura
+
+agli alimenti per animali destinati esclusivamente all’esportazione verso i
+Paesi con i quali non vi è alcun riconoscimento reciproco delle prescrizioni
+sugli alimenti per animali o della valutazione della loro conformità;
 
 c.9 all’importazione, per uso privato, di alimenti destinati a animali da compagnia;
 d.10 all’importazione di alimenti per animali che non sono destinati all’elaborazione o alla trasformazione bensì alla riesportazione verso i Paesi con i quali
@@ -91,20 +90,13 @@ Definizioni
 
 parzialmente trasformati o non trasformati, destinati all’alimentazione per via orale
 degli animali da reddito o degli animali da compagnia; per tali si intendono:12
-a.
-
-materie prime di alimenti per animali (materie prime): i diversi prodotti di
+a.13 materie prime di alimenti per animali (materie prime): i diversi prodotti di
 origine vegetale o animale allo stato naturale, freschi o conservati, i derivati
-della loro trasformazione industriale nonché le sostanze organiche o inorganiche, comprendenti o no additivi, destinati ad essere messi in commercio
-come alimenti semplici, per la preparazione di alimenti composti oppure
-come supporto delle premiscele;
-
+della loro trasformazione industriale nonché le sostanze organiche o inorganiche, contenenti o no additivi, destinate ad essere utilizzate nell’alimentazione per via orale degli animali come tali, trasformate per la preparazione di
+alimenti composti per animali oppure come supporto delle premiscele;
 b.
 
-alimenti semplici per animali: i diversi prodotti di origine vegetale o animale
-allo stato naturale, freschi o conservati, i derivati della loro trasformazione
-industriale nonché le sostanze organiche o inorganiche, comprendenti o no
-additivi, destinati come tali all’alimentazione degli animali;
+…14
 
 c.
 
@@ -114,17 +106,18 @@ loro trasformazione industriale nonché le sostanze organiche o inorganiche,
 comprendenti o no additivi, destinati all’alimentazione degli animali sotto
 forma di alimenti completi o di alimenti complementari;
 
-d.13 additivi: le sostanze, i microorganismi o le preparazioni, che non sono materie prime di alimenti per animali e premiscele, deliberatamente incorporati
+d.15 additivi: le sostanze, i microorganismi o le preparazioni, che non sono materie prime di alimenti per animali e premiscele, deliberatamente incorporati
 negli alimenti per animali o nell’acqua per svolgere segnatamente una o più
 funzioni di seguito elencate:
 1. avere un effetto positivo sulle caratteristiche degli alimenti per animali,
-2. avere un effetto positivo sulle caratteristiche dei prodotti d’origine animale,
-3. avere un effetto positivo sul colore dei pesci e degli uccelli da ornamento,
+
 9
 10
 11
 12
 13
+14
+15
 
 2
 
@@ -134,25 +127,34 @@ Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 200
 (RU 2002 4065).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Abrogata dal n. I dell’O del 25 giu. 2008, con effetto dal 1° set. 2008 (RU 2008 3655).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 
 Ordinanza sugli alimenti per animali
 
+2.
+3.
 4.
 5.
 6.
 7.
 
+16
+
 916.307
 
+avere un effetto positivo sulle caratteristiche dei prodotti d’origine animale,
+avere un effetto positivo sul colore dei pesci e degli uccelli da ornamento,
 soddisfare il fabbisogno nutritivo degli animali,
 avere un effetto positivo sulle conseguenze ambientali della produzione
 animale,
 avere un effetto positivo sulla produzione, sul rendimento o sul benessere degli animali, soprattutto agendo sulla flora gastrointestinale o sulla digeribilità degli alimenti per animali, o
 avere un effetto coccidiostatico o istomonostatico;
 
-e.14
+e.16
 
 premiscele: le miscele di additivi per l’alimentazione animale o le miscele di
 uno o più additivi per l’alimentazione animale con materie prime di alimenti
@@ -199,15 +201,7 @@ loro modalità di preparazione si distinguono chiaramente sia dai comuni
 alimenti, sia dagli alimenti medicinali, secondo le disposizioni dell’Istituto
 svizzero per gli agenti terapeutici (Istituto) e sono destinati a soddisfare particolari bisogni nutrizionali;
 
-m.15 coccidiostatici e istomonostatici: le sostanze destinate a distruggere o inibire
-i protozoi.
-
-14
-15
-
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 
 3
@@ -216,6 +210,15 @@ Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 
 Agricoltura
 
+m.17 coccidiostatici e istomonostatici: le sostanze destinate a distruggere o inibire
+i protozoi.
+n.18 additivi tecnologici: le sostanze aggiunte agli alimenti per animali per scopi
+tecnologici;
+o.19 additivi organolettici: le sostanze la cui aggiunta agli alimenti per animali
+migliora o modifica le proprietà organolettiche degli alimenti per animali o
+le caratteristiche visive delle derrate alimentari di origine animale;
+p.20 additivi zootecnici: le sostanze che influiscono positivamente sui parametri
+produttivi degli animali sani o sull’ambiente.
 2 Ai sensi della presente ordinanza si intende per:
 
 a.
@@ -233,8 +236,17 @@ c.
 
 produzione: la fabbricazione, la trasformazione, il confezionamento e l’imballaggio;
 
-d.16 messa in commercio: la detenzione di alimenti per animali a scopo di vendita, compresa l’offerta di vendita o di cessione sotto altra forma, a titolo
+d.21 messa in commercio: la detenzione di alimenti per animali a scopo di vendita, compresa l’offerta di vendita o di cessione sotto altra forma, a titolo
 oneroso o gratuito, nonché la vendita, la distribuzione e le altre forme di cessione propriamente dette;
+
+17
+18
+19
+20
+21
+
+4
+
 e.
 
 razione giornaliera: il quantitativo totale di alimenti, calcolato con un tenore
@@ -254,45 +266,37 @@ g.
 componenti: le sostanze contenute in un alimento per animali e che influiscono in modo considerevole sul suo valore nutritivo; non sono considerati
 componenti gli additivi e le sostanze indesiderabili;
 
-h.
-
-sostanze indesiderabili: le sostanze – ad eccezione degli agenti responsabili
-di epizoozie – presenti negli o sugli alimenti per animali e che possono
-influire negativamente sulla salute e sul rendimento degli animali o, in quanto residui, sulla qualità dei prodotti ottenuti dagli animali da reddito agricoli,
-soprattutto riguardo alla loro innocuità per la salute dell’uomo;
-
-i.
-
-partita: la quantità di alimenti per animali che costituisce un’unità che si
-presuppone possieda caratteristiche uniformi comuni;
-
-j.17 intermediario: chiunque metta in commercio alimenti per animali ad uno
-stadio intermedio tra la produzione e l’utilizzazione;
-k.18 prodotti a partire da organismi geneticamente modificati: prodotti completamente o parzialmente ottenuti a partire da un organismo geneticamente
-modificato, tuttavia non contenenti o costituiti da simili organismi;
-
-16
-17
-18
-
-4
-
+Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
-Introdotta dal n. I dell’O del 26 nov. 2003 (RU 2003 4927). Nuovo testo giusta il n. I
-dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-Introdotta dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
 
 Ordinanza sugli alimenti per animali
 
 916.307
 
-l.19 produzione primaria di alimenti per animali: la produzione di prodotti agricoli, compresi in particolare la coltivazione, il raccolto, la mungitura, l’allevamento di animali (precedente la macellazione), da cui si ricavano
+h.22 sostanze indesiderabili: le sostanze o i prodotti, ad eccezione degli agenti
+patogeni, presenti nei e/o sui prodotti destinati all’alimentazione degli animali e che rappresentano un potenziale rischio per la salute degli animali,
+dell’uomo o per l’ambiente oppure possono influire negativamente sulla
+produzione animale;
+i.
+
+partita: la quantità di alimenti per animali che costituisce un’unità che si
+presuppone possieda caratteristiche uniformi comuni;
+
+j.23 intermediario: chiunque metta in commercio alimenti per animali ad uno
+stadio intermedio tra la produzione e l’utilizzazione;
+k.24 prodotti a partire da organismi geneticamente modificati: prodotti completamente o parzialmente ottenuti a partire da un organismo geneticamente
+modificato, tuttavia non contenenti o costituiti da simili organismi;
+l.25 produzione primaria di alimenti per animali: la produzione di prodotti agricoli, compresi in particolare la coltivazione, il raccolto, la mungitura, l’allevamento di animali (precedente la macellazione), da cui si ricavano
 esclusivamente prodotti che non vengono sottoposti ad alcuna operazione
 successiva al raccolto, ad eccezione del semplice trattamento fisico.
 
-Capitolo 2:20 Omologazione di alimenti per animali
-Sezione 1: Materie prime e alimenti semplici21
+Capitolo 2:26 Omologazione di alimenti per animali
+Sezione 1: Materie prime e alimenti semplici27
 Art. 3
 
 Importazione e messa in commercio
@@ -303,8 +307,34 @@ sono omologati.
 2 Al momento dell’importazione o della messa in commercio, gli alimenti per anima-
 
 li omologati devono essere sicuri, genuini, di qualità commerciale ed etichettati
-conformemente alle prescrizioni.22
+conformemente alle prescrizioni.28
+
+22
+23
+24
+25
+26
+27
+28
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Introdotta dal n. I dell’O del 26 nov. 2003 (RU 2003 4927). Nuovo testo giusta il n. I
+dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Introdotta dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Originario avanti l’art. 5.
+Introdotta dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+
+5
+
+916.307
 Art. 4
+
+Agricoltura
 
 Condizioni generali d’omologazione
 
@@ -340,29 +370,9 @@ b.
 non influire negativamente sulla qualità dei prodotti ottenuti dagli animali da
 reddito agricoli.;
 
-c.23 non rendere pericolose per il consumo umano le derrate alimentari ottenute
+c.29 non rendere pericolose per il consumo umano le derrate alimentari ottenute
 dagli animali da reddito.
-
-19
-20
-21
-22
-23
-
-Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-Originario avanti l’art. 5.
-Introdotta dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-
-5
-
-916.307
-Art. 4a24
-
-Agricoltura
+Art. 4a30
 
 Misure precauzionali
 
@@ -372,23 +382,34 @@ di un alimento per animali nelle liste di cui agli articoli 5 e 7 o corredarla d
 2 Se sono soddisfatte le condizioni previste nell’articolo 148a LAgr, l’Ufficio fede-
 
 rale dell’agricoltura (Ufficio federale) può:
-a.
-
-revocare l’omologazione di un alimento per animali, un additivo o un
-alimento dietetico che figura sulle liste di cui agli articoli 5 e 7 o fissare
-esigenze supplementari;
-
-b.
-
-rifiutare l’ammissione di una materia prima o di un alimento semplice modificato geneticamente nella lista degli alimenti OMG per animali di cui
-all’articolo 6;
-
+a.31 revocare l’omologazione di una materia prima, un additivo o un alimento
+dietetico che figura sulle liste di cui agli articoli 5 e 7 o fissare esigenze supplementari;
+b.32 rifiutare l’ammissione di una materia prima geneticamente modificata nella
+lista degli alimenti OGM per animali di cui all’articolo 6;
 c.
+
+29
+30
+31
+32
+
+6
 
 rifiutare, revocare o corredare di condizioni o oneri l’autorizzazione di cui
 all’articolo 8.
 
-Art. 4b25
+Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4927).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+
+Ordinanza sugli alimenti per animali
+
+Art. 4b33
+
+916.307
 
 Misure in caso di mancato rispetto delle esigenze relative alla messa
 in commercio
@@ -417,33 +438,16 @@ nenti alla partita o al carico per cui le esigenze non sono soddisfatte.
 zioni della presente ordinanza, un alimento per animali sia pericoloso, l’Ufficio
 federale può adottare le misure di cui al capoverso 1.
 
-Sezione 1a:26 Materie prime e alimenti semplici per animali
+Sezione 1a:34 Materie prime35
 Art. 5
 
 Lista degli alimenti per animali
 
-1 Le materie prime e gli alimenti semplici sono omologati27 se figurano sulla lista
+1 Le materie prime sono omologate se figurano sulla lista delle materie prime per
 
-delle materie prime e degli alimenti semplici omologati per animali (lista degli
-alimenti per animali) e presentano le proprietà richieste.
+animali (lista degli alimenti per animali) e presentano le proprietà richieste.36
+2 La lista stabilisce le proprietà richieste per ogni materia prima, in particolare:37
 
-24
-25
-26
-
-6
-
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4927).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-Originario sez. 2.
-
-Ordinanza sugli alimenti per animali
-
-916.307
-
-2 La lista stabilisce le proprietà richieste per ogni materia prima e alimento semplice,
-
-in particolare:
 a.
 
 la designazione specifica;
@@ -462,57 +466,29 @@ domanda nuovi alimenti per animali.
 4 L’Ufficio
 
 federale può omologare provvisoriamente, per sei mesi al massimo,
-materie prime e alimenti semplici, se soddisfano le esigenze di cui all’articolo 3.
+materie prime se soddisfano le esigenze di cui all’articolo 3 capoverso 2.38
 
 5 Se risulta ulteriormente che, nonostante un’utilizzazione conforme alle prescri-
 
 zioni, l’alimento ha importanti effetti secondari nocivi o presenta rischi per l’uomo,
 gli animali o l’ambiente, l’Ufficio federale può fissare temporaneamente esigenze
-supplementari per un alimento per animali che figura sulla lista o annullare
-l’omologazione28.
-6 L’Ufficio federale può omologare materie prime e alimenti semplici che non figurano sulla lista degli alimenti per animali se sono messi in commercio in quantità
-limitata o in un raggio limitato.
+33
+34
+35
+36
+37
+38
 
-Art. 6
-
-Lista delle materie prime e degli alimenti semplici
-modificati geneticamente
-
-1 Le materie prime e gli alimenti semplici costituiti, contenenti o prodotti a partire da
-
-organismi geneticamente modificati sono omologati se figurano sulla lista delle
-materie prime e degli alimenti semplici omologati, geneticamente modificati (lista
-degli alimenti OGM per animali I) e se soddisfano le rispettive esigenze. Queste
-condizioni si applicano anche agli alimenti che figurano già sulla lista in virtù
-dell’articolo 5.29
-2 Le materie prime e gli alimenti semplici geneticamente modificati sono ammessi
-
-sulla lista degli alimenti OGM per animali I se:
-
-27
-28
-29
-30
-31
-
-a.
-
-soddisfano le esigenze di cui all’articolo 4;
-
-b.
-
-soddisfano le esigenze poste dall’ordinanza del 25 agosto 199930 sull’emissione deliberata nell’ambiente, nel caso in cui le materie prime o gli alimenti
-semplici siano costituiti da organismi geneticamente modificati o contengano detti organismi.31
-
-Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
-Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
-(RU 2005 973).
-RS 814.911
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
-(RU 2005 973).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Originaria Sez. 1.
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 
 7
 
@@ -520,15 +496,75 @@ Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 20
 
 Agricoltura
 
+supplementari per un alimento per animali che figura sulla lista o annullare
+l’omologazione39.
+6 L’Ufficio federale può omologare materie prime che non figurano sulla lista degli
+alimenti per animali se sono messe in commercio in quantità limitata o in un raggio
+limitato.40
+
+Art. 6
+
+Lista delle materie prime geneticamente modificate41
+
+1 Le materie prime costituite, contenenti o prodotte a partire da organismi geneticamente modificati sono omologate se figurano sulla lista delle materie prime geneticamente modificate (lista degli alimenti OGM per animali I) e se soddisfano le
+rispettive esigenze. Queste condizioni si applicano anche agli alimenti che figurano
+già sulla lista in virtù dell’articolo 5.42
+2 Le materie prime geneticamente modificate sono ammesse sulla lista degli alimenti
+
+OGM per animali I se:
+a.
+
+soddisfano le esigenze di cui all’articolo 4;
+
+b.
+
+soddisfano le esigenze poste dall’ordinanza del 25 agosto 199943 sull’emissione deliberata nell’ambiente, nel caso in cui le materie prime siano costituite da organismi geneticamente modificati o contengano detti organismi.44
+
 3 L’Ufficio federale pubblica la lista degli alimenti OGM per animali I. Accetta, su
 
-domanda, di includervi nuovi alimenti.32
+domanda, di includervi nuovi alimenti.45
 4 L’omologazione è limitata ad un periodo di 10 anni. Essa viene rinnovata, su
 
-domanda, per altri 10 anni, se le condizioni di cui al capoverso 2 continuano ad essere adempiute.33
+domanda, per altri 10 anni, se le condizioni di cui al capoverso 2 continuano ad essere adempiute.46
 5 L’Ufficio federale può omologare con una procedura semplificata le materie prime
 
-e gli alimenti semplici già autorizzati all’estero, costituiti di organismi geneticamente modificati, incapaci di riprodursi, o che ne contengono.
+già autorizzate all’estero, costituite o contenenti organismi geneticamente modificati
+incapaci di riprodursi.47
+
+39
+40
+41
+42
+43
+44
+45
+46
+47
+
+8
+
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065). Di tale modifica è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+RS 814.911
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
+(RU 2005 973).
+Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
+(RU 2005 973).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
 6 L’Ufficio federale può esigere dati supplementari dopo l’omologazione e in qual-
 
 siasi momento limitare o revocare l’omologazione se l’alimento ha importanti effetti
@@ -541,10 +577,11 @@ Lista degli additivi e degli alimenti dietetici omologati
 
 1 Gli additivi, eccettuati gli additivi secondo l’articolo 8 capoverso 1 e gli alimenti
 
-dietetici, sono omologati se figurano sulla lista degli additivi e degli alimenti dietetici omologati (lista degli additivi e degli alimenti dietetici) e se presentano le proprietà richieste.
+dietetici, sono omologati se figurano sulla lista degli additivi e degli alimenti dietetici omologati48 (lista degli additivi e degli alimenti dietetici) e se presentano le
+proprietà richieste.
 2 Il Dipartimento emana la lista degli additivi e degli alimenti dietetici. La lista stabilisce le proprietà richieste per ogni additivo e alimento dietetico e le prescrizioni
 d’utilizzazione. Di regola il Dipartimento iscrive i nuovi additivi e alimenti dietetici
-su richiesta.34
+su richiesta.49
 3 Se risulta ulteriormente che un additivo o un alimento dietetico, nonostante un’uti-
 
 lizzazione conforme alle prescrizioni, ha importanti effetti secondari nocivi o presenta rischi per l’uomo, gli animali o l’ambiente, l’Ufficio federale può fissare temporaneamente le esigenze supplementari per un additivo o per un alimento dietetico
@@ -554,24 +591,11 @@ omologato o ritirare l’omologazione.
 federale può omologare provvisoriamente, per sei mesi al massimo,
 additivi e alimenti dietetici se soddisfano le esigenze di cui agli articoli 3 e 12.
 
-32
-33
-34
+5 Per le miscele di additivi destinate a essere vendute direttamente al consumatore
 
-8
-
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
-(RU 2005 973).
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
-(RU 2005 973).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-
-Ordinanza sugli alimenti per animali
-
-Art. 7a35
-
-916.307
+finale non è richiesta alcuna omologazione specifica se le condizioni di utilizzo
+poste nell’omologazione rilasciata per ciascun additivo sono rispettate.50
+Art. 7a51
 
 Lista degli additivi e degli alimenti dietetici geneticamente
 modificati
@@ -583,6 +607,23 @@ condizioni si applicano anche agli additivi e agli alimenti dietetici che figura
 sulla lista in virtù dell’articolo 7 capoverso 1.
 2 Gli additivi e gli alimenti dietetici geneticamente modificati sono ammessi sulla
 lista degli alimenti OGM per animali II se:
+48
+49
+50
+51
+
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+
+9
+
+916.307
+
+Agricoltura
 
 a.
 
@@ -590,7 +631,7 @@ soddisfano le esigenze di cui all’articolo 4;
 
 b.
 
-soddisfano le esigenze poste dall’ordinanza del 25 agosto 199936 sull’emissione deliberata nell’ambiente, nel caso in cui siano costituiti da organismi
+soddisfano le esigenze poste dall’ordinanza del 25 agosto 199952 sull’emissione deliberata nell’ambiente, nel caso in cui siano costituiti da organismi
 geneticamente modificati o contengano detti organismi.
 
 3 L’Ufficio federale pubblica la lista degli alimenti OGM per animali II. Accetta, su
@@ -607,7 +648,7 @@ Autorizzazione
 1 Gli additivi per l’insilamento, i coccidiostatici, gli istomonostatici e gli additivi
 
 zootecnici sono omologati soltanto se sono autorizzati dall’Ufficio federale e se
-soddisfano le esigenze richieste.37
+soddisfano le esigenze richieste.53
 1bis Gli additivi giusta il capoverso 1 costituiti, contenenti o prodotti a partire da
 
 organismi geneticamente modificati sono autorizzati soltanto se soddisfano inoltre:
@@ -617,7 +658,7 @@ le esigenze di cui all’articolo 4;
 
 b.
 
-le esigenze poste dall’ordinanza del 25 agosto 199938 sull’emissione deliberata nell’ambiente, nel caso in cui siano costituiti da organismi geneticamente modificati o contengano detti organismi.39
+le esigenze poste dall’ordinanza del 25 agosto 199954 sull’emissione deliberata nell’ambiente, nel caso in cui siano costituiti da organismi geneticamente modificati o contengano detti organismi.55
 
 2 L’autorizzazione è personale e inalienabile.
 3 L’Ufficio federale può limitare nel tempo la validità dell’autorizzazione, corredarla
@@ -627,29 +668,31 @@ di oneri e condizioni e prescrivere caratterizzazioni particolari.
 
 autorizzazione non è ancora definitivamente confermata e per ragioni indipendenti
 dal richiedente si deve prevedere che l’esame della domanda durerà a lungo,
-35
-36
-37
-38
-39
+l’Ufficio federale può rilasciare un’autorizzazione provvisoria per una durata di cinque anni al massimo, a condizione che il prodotto risulti almeno adeguato e non presenti rischi per l’uomo, gli animali e l’ambiente.
+5 Nelle fasi commerciali successive, gli additivi e i coadiuvanti per l’insilamento che
 
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+sono stati importati o messi in commercio56 con un’autorizzazione non ne necessitano un’altra.
+
+52
+53
+54
+55
+56
+
+10
+
 RS 814.911
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 RS 814.911
 Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065). Di tale modifica è tenuto conto in tutto il presente testo.
 
-9
+Ordinanza sugli alimenti per animali
 
 916.307
 
-Agricoltura
-
-l’Ufficio federale può rilasciare un’autorizzazione provvisoria per una durata di cinque anni al massimo, a condizione che il prodotto risulti almeno adeguato e non presenti rischi per l’uomo, gli animali e l’ambiente.
-5 Nelle fasi commerciali successive, gli additivi e i coadiuvanti per l’insilamento che
-
-sono stati importati o messi in commercio40 con un’autorizzazione non ne necessitano un’altra.
 6 Anche dopo il rilascio dell’autorizzazione, le nuove conoscenze concernenti il pro-
 
 dotto devono essere comunicate regolarmente e spontaneamente all’Ufficio federale.
@@ -662,7 +705,7 @@ Art. 9
 
 Seconda autorizzazione
 
-1 Chiunque intende importare o mettere in commercio41 un additivo o un coadiu-
+1 Chiunque intende importare o mettere in commercio57 un additivo o un coadiu-
 
 vante per l’insilamento già autorizzato, senza essere egli stesso titolare dell’autorizzazione, deve depositare una domanda conformemente all’articolo 17.
 2 L’Ufficio federale può rinunciare alle indicazioni e ai mezzi di prova da parte del
@@ -694,24 +737,7 @@ e di alimenti dietetici già omologati all’estero
 omologato in un Paese le cui esigenze in materia sono riconosciute come equivalenti, i risultati degli esami effettuati sono presi in considerazione nella misura in
 cui, oltre ai documenti che accompagnano la domanda secondo l’articolo 17, siano
 presentati anche il certificato di omologazione di questo Paese e una copia dei
-documenti di omologazione.42
-40
-41
-42
-
-10
-
-Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
-Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-
-Ordinanza sugli alimenti per animali
-
-916.307
-
+documenti di omologazione.58
 2 L’Ufficio pubblica una lista dei Paesi le cui esigenze in materia di omologazione
 
 sono riconosciute come equivalenti.
@@ -722,6 +748,21 @@ Esigenze in materia di prodotti
 1 Gli additivi devono essere efficaci, vale a dire avere un effetto positivo sulle carat-
 
 teristiche degli alimenti, sulla produzione animale o sulla qualità delle derrate d’origine animale.
+
+57
+58
+
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+
+11
+
+916.307
+
+Agricoltura
+
 2 I coadiuvanti per l’insilamento devono favorire la conservazione dell’insilato con
 
 almeno uno degli effetti seguenti:
@@ -750,7 +791,7 @@ f.
 
 aumento del numero dei microorganismi utili.
 
-3 e 4 ...43
+3 e 4 …59
 5 Il Dipartimento disciplina le altre condizioni per l’omologazione di additivi e di
 
 alimenti dietetici
@@ -763,29 +804,14 @@ Messa in commercio
 reclamizzati o importati o messi in commercio soltanto se sono omologati definitivamente o provvisoriamente.
 2 Gli additivi, i coadiuvanti per l’insilamento e gli alimenti dietetici possono essere
 
-importati o messi in commercio soltanto per l’uso previsto e unicamente se presentano le proprietà menzionate nell’omologazione.44
-3 Chiunque importa o mette in commercio45 additivi e alimenti dietetici omologati
-secondo l’articolo 7 deve notificarlo alla Stazione federale di ricerche per la produzione animale, a Posieux (Stazione federale di ricerche). Il Dipartimento disciplina
-le modalità della procedura di notifica.
+importati o messi in commercio soltanto per l’uso previsto e unicamente se presentano le proprietà menzionate nell’omologazione.60
+3 Chiunque importa o mette in commercio additivi o alimenti dietetici omologati
+
+secondo l’articolo 7 deve notificarlo all’Ufficio federale. Il Dipartimento disciplina
+le modalità della procedura di notifica.61
 4 Il Dipartimento può limitare la consegna e l’utilizzazione di determinati additivi e
 
 di determinate premiscele.
-
-43
-44
-45
-
-Abrogati dal n. I dell’O del 16 ott. 2002 (RU 2002 4065).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
-
-11
-
-916.307
-
-Agricoltura
 
 Sezione 3: Alimenti composti e premiscele
 Art. 14
@@ -794,13 +820,29 @@ Art. 14
 messa in commercio se sono composti esclusivamente di sostanze o organismi
 contenuti nella lista degli alimenti per animali secondo l’articolo 5, nella lista degli
 alimenti OMG per animali I secondo l’articolo 6, nella lista degli additivi e degli
+
+59
+60
+61
+
+12
+
+Abrogati dal n. I dell’O del 16 ott. 2002 (RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
 alimenti dietetici secondo l’articolo 7 o nella lista degli alimenti OMG per animali II
-secondo l’articolo 7a oppure se sono autorizzati secondo l’articolo 8.46
+secondo l’articolo 7a oppure se sono autorizzati secondo l’articolo 8.62
 2 Il Dipartimento disciplina le esigenze relative ai tenori degli alimenti composti e
 delle premiscele.
-3 Chiunque importa o mette in commercio premiscele deve notificarlo alla Stazione
-
-federale di ricerche. Il Dipartimento disciplina le modalità della procedura di notifica.47
+3 Chiunque importa o mette in commercio premiscele deve notificarlo all’Ufficio
+federale. Il Dipartimento disciplina le modalità della procedura di notifica.63
 
 Sezione 4: Procedura d’omologazione
 Art. 15
@@ -823,35 +865,45 @@ Art. 17
 
 Procedura d’omologazione
 
-1 I documenti completi che accompagnano la domanda devono essere presentati alla
+1 Le
 
-Stazione federale di ricerche.
-2 La Stazione federale di ricerche sottopone la domanda di omologazione per parere
+domande presentate all’Ufficio federale devono essere accompagnate dei
+documenti completi.64
 
-ad altri servizi federali e alla Commissione speciale dell’Istituto se il loro campo di
-attività è interessato.48
+2 L’Ufficio federale sottopone la domanda d’omologazione per parere ad altri servizi
 
-46
-47
-48
+federali e alla Commissione speciale dell’Istituto se i loro campi di attività sono
+interessati.65
+3 Gli alimenti per animali composti di o che contengono organismi geneticamente
 
-12
+modificati possono essere omologati soltanto se, oltre alle esigenze poste dalla presente ordinanza, sono soddisfatte le esigenze dell’ordinanza del 25 agosto 199966
+sull’emissione deliberata nell’ambiente.67
+
+62
+63
+64
+65
+66
+67
 
 Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
 (RU 2005 973).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+RS 814.911
+Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
 
-Ordinanza sugli alimenti per animali
+13
 
 916.307
 
-3 Gli alimenti per animali composti di o che contengono organismi geneticamente
+Agricoltura
 
-modificati possono essere omologati soltanto se, oltre alle esigenze poste dalla presente ordinanza, sono soddisfatte le esigenze dell’ordinanza del 25 agosto 199949
-sull’emissione deliberata nell’ambiente.50
 4 Il Dipartimento può disciplinare altri dettagli della procedura di omologazione, in
 particolare le esigenze relative ai documenti che accompagnano la domanda.
 
@@ -880,117 +932,127 @@ d.
 informazioni precise e complete sulla composizione, le proprietà e l’idoneità
 all’uso previsto;
 
-e.
-
-prova che l’alimento per animali, se è utilizzato conformemente alle prescrizioni, non produce importanti effetti secondari nocivi e non rischia di mettere in pericolo l’uomo, l’animale o l’ambiente.
-
+e.68 prova che l’alimento per animali, se è utilizzato conformemente alle prescrizioni, non produce effetti secondari nocivi inaccettabili e non rischia di mettere in pericolo l’uomo, l’animale o l’ambiente.
 2 I documenti delle domande relative agli alimenti per animali composti di o che
 
 contengono organismi geneticamente modificati, devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle previste dall’articolo 14 dell’ordinanza
-del 25 agosto 199951 sull’emissione deliberata nell’ambiente.52
-2bis I documenti che accompagnano le domande relative agli alimenti per animali
+del 25 agosto 199969 sull’emissione deliberata nell’ambiente.70
+2bis 2bis I documenti che accompagnano le domande relative agli alimenti per animali
 costituiti, contenenti o prodotti a partire da organismi geneticamente modificati
-devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle
-dell’allegato dell’ordinanza del 19 novembre 199653 concernente la procedura di
-autorizzazione per le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG.54
+devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle previste
+dall’allegato 1 dell’ordinanza del DFI del 23 novembre 200571 concernente le derrate alimentari geneticamente modificate.72
 3 Il richiedente è tenuto a menzionare nella sua domanda o ad allegare alla stessa i
 mezzi di prova come pubblicazioni scientifiche, verbali di esperimenti, perizie,
 comunicazioni ufficiali; queste indicazioni non sono richieste per le domande relative agli alimenti dietetici.
+4 Se la domanda non soddisfa le esigenze, l’Ufficio federale impartisce al richiedente
 
-49
-50
-51
-52
-53
-54
+un termine per completarla. Se le indicazioni richieste non sono fornite entro questo
+termine, la domanda non è esaminata.73
 
+68
+69
+70
+71
+72
+
+73
+
+14
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 RS 814.911
 Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
-RS 814.911
-Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
-[RU 1996 2983. RU 2005 6353 art. 11]. Vedi ora l'O del DFI del 23 nov. 2005
-concernente le derrate alimentari geneticamente modificate (RS 817.022.51).
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+RS 817.022.51
+Introdotto dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. I
+dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 
-13
+Ordinanza sugli alimenti per animali
+
+Art. 1974
 
 916.307
 
-Agricoltura
-
-4 Se la domanda non soddisfa le esigenze, la Stazione federale di ricerche impartisce
-
-al richiedente un termine per completarla. Se le indicazioni richieste non sono fornite entro questo termine, la domanda non è esaminata.
-Art. 19
-
 Esame della domanda
 
-1 La Stazione federale di ricerche non è tenuta a completare d’ufficio le indicazioni e
+1 L’Ufficio federale non è tenuto a completare le indicazioni e i mezzi di prova del
 
-i mezzi di prova del richiedente; essa si limita di massima al controllo dei documenti. A questo scopo può effettuare e far effettuare esperimenti o altre investigazioni.
-2 Rinuncia a questi esperimenti e a queste investigazioni e decide in merito alla
+richiedente; esso si limita di massima al controllo dei documenti. A questo scopo,
+può effettuare e far effettuare esperimenti o altre investigazioni.
+2 Rinuncia ad effettuare esperimenti o investigazioni e decide in merito alla doman-
 
-domanda in base ai documenti disponibili se il richiedente:
+da in base ai documenti disponibili se il richiedente:
 a.
 
 non collabora agli esperimenti e alle investigazioni rifiutando per esempio di
 fornire gratuitamente la quantità necessaria dell’alimento per animali o, in
-caso di esperimenti che esulano dall’ambito abituale, il personale, gli strumenti, gli impianti richiesti, ecc.;
+caso di esperimenti che esulano dall’ambito abituale, il personale, gli strumenti, gli impianti richiesti ecc.;
 
 b.
 
-rifiuta di assumere la responsabilità per i danni che questi esperimenti o queste investigazioni potrebbero occasionare senza colpa della Stazione federale
-di ricerche o di un terzo.
+rifiuta di assumere la responsabilità per i danni che questi esperimenti o queste investigazioni potrebbero occasionare senza colpa dell’Ufficio federale o
+di un terzo.
 
-3 La Stazione federale di ricerche prende in considerazione d’ufficio i fatti general-
+3 L’Ufficio federale prende in considerazione i fatti noti concernenti l’alimento per
 
-mente noti concernenti l’alimento per animali.
-4 La Stazione federale di ricerche esamina la domanda secondo i principi dell’analisi
+animali.
+4 L’Ufficio
 
-del rischio.55
+federale esamina la domanda alla luce dei principi dell’analisi del
+
+rischio.
 
 Capitolo 3:
 Registrazione e omologazione dei produttori e dei responsabili
-della messa in commercio56
-Art. 2057
+della messa in commercio75
+Art. 2076
 
 Obbligo di registrazione
 
 1 Chiunque produce, anche ad uso privato, importa, immagazzina, trasporta o mette
 
 in commercio alimenti per animali deve notificare la propria attività all’Ufficio
-federale.
+federale. Tale obbligo non si applica al commercio al minuto di alimenti per animali
+da compagnia.77
 2 Chiunque produce, anche ad uso privato, o mette in commercio a titolo d’intermediario alimenti composti contenenti determinati additivi deve indicare specificatamente tale attività all’atto della notifica all’Ufficio federale. Il Dipartimento federale
 designa tali additivi.
 3 L’Ufficio federale tiene un registro degli stabilimenti notificati.
-55
-56
-57
 
-14
+74
+75
+76
+77
 
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 
-Ordinanza sugli alimenti per animali
+15
 
 916.307
 
+Agricoltura
+
 4 Per le persone dedite alla produzione primaria di alimenti per animali, l’obbligo di
 
-registrazione e la procedura di notifica sono disciplinati nell’articolo 3 dell’ordinanza del 23 novembre 200558 concernente la produzione primaria.
+registrazione e la procedura di notifica sono disciplinati nell’articolo 3 dell’ordinanza del 23 novembre 200578 concernente la produzione primaria.
 5 Nel corso della procedura di registrazione, ai produttori o agli intermediari è assegnato un numero di registrazione.
+5bis Le registrazioni effettuate da Paesi con i quali la Svizzera ha concluso un accordo sul reciproco riconoscimento delle disposizioni legislative sugli alimenti per
+animali sono considerate equivalenti alle registrazioni effettuate in Svizzera.79
 6 L’Ufficio federale può revocare la registrazione, in via provvisoria o definitiva,
 
 oppure vincolarla a condizioni o a oneri se le esigenze della presente ordinanza non
 sono più rispettate.
-Art. 20a59
+Art. 20a80
 
 Omologazione
 
@@ -1032,32 +1094,37 @@ fattori di crescita.
 3 L’Ufficio federale omologa gli stabilimenti se, a seguito di un’ispezione in loco, si
 
 sono rivelati conformi alle esigenze della presente ordinanza.
+78
+79
+80
+
+16
+
+RS 916.020
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
+dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
 4 Nel
 
 corso della procedura d’omologazione, ai produttori e agli intermediari è
 assegnato un numero d’omologazione.
 
-58
-59
-
-RS 916.020
-Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
-dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-
-15
-
-916.307
-
-Agricoltura
-
+4bis Le omologazioni effettuate da Paesi con i quali la Svizzera ha concluso un
+accordo sul reciproco riconoscimento delle disposizioni legislative sugli alimenti per
+animali sono considerate equivalenti alle omologazioni effettuate in Svizzera.81
 5 L’Ufficio federale può revocare l’omologazione, in via provvisoria o definitiva,
 
 oppure vincolarla a condizioni o a oneri se le esigenze della presente ordinanza non
 sono più rispettate.
 
 Capitolo 3a:
-Obblighi dei produttori e dei responsabili della messa in commercio60
-Art. 20b61
+Obblighi dei produttori e dei responsabili della messa in commercio82
+Art. 20b83
 
 Controllo autonomo
 
@@ -1065,12 +1132,12 @@ Chiunque produce, importa o mette in commercio alimenti per animali deve adottar
 adempiano le esigenze poste dalla legge, siano di qualità ineccepibile e non siano
 alterati da condizioni igieniche o imballaggi inadeguati. Il controllo ufficiale non
 esonera dall’obbligo del controllo autonomo.
-Art. 20c62
+Art. 20c84
 
 Ottenimento di alimenti per animali
 
 I produttori possono procurarsi soltanto alimenti per animali provenienti da stabilimenti registrati o omologati secondo le disposizioni degli articoli 20 e 20a.
-Art. 20d63
+Art. 20d85
 
 Obbligo di tenere un registro
 
@@ -1079,27 +1146,19 @@ Obbligo di tenere un registro
 tiene un registro dove sono riportate le indicazioni pertinenti per la tracciabilità degli
 alimenti per animali.
 2 Il Dipartimento può fissare delle esigenze relative al registro.
-3 Le indicazioni di cui al capoverso 1 devono essere conservate per almeno tre anni e
-presentate, su richiesta, alla Stazione federale di ricerche.
+3 Le indicazioni di cui al capoverso 1 devono essere conservate per almeno tre anni
 
-Art. 20e64
+e, su richiesta, presentate all’Ufficio federale.86
 
-Sistema d’analisi dei rischi e controllo dei punti critici (HACCP)
+81
+82
+83
+84
+85
 
-1 Chiunque produce, trasporta, immagazzina o mette in commercio alimenti per
+86
 
-animali, deve disporre di una procedura scritta basata sui principi HACCP (Hazard
-Analysis Critical Control Point):
-
-60
-61
-62
-63
-
-64
-
-16
-
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555)
 Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
@@ -1109,13 +1168,23 @@ Originario art. 21. Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vig
 Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 
-Ordinanza sugli alimenti per animali
+17
 
 916.307
+Art. 20e87
 
+Agricoltura
+
+Sistema d’analisi dei rischi e controllo dei punti critici (HACCP)
+
+1 Chiunque produce, trasporta, immagazzina o mette in commercio alimenti per
+
+animali deve disporre di una procedura scritta basata sui principi HACCP (Hazard
+Analysis Critical Control Point). Tale obbligo non si applica al commercio al minuto
+di alimenti per animali da compagnia.88
 2 Il capoverso 1 non si applica alla produzione primaria di alimenti per animali, al
 
 suo immagazzinamento in seno all’azienda agricola e al suo trasporto in un’altra
@@ -1154,11 +1223,13 @@ descritte alle lettere a–e;
 stabilimenti allestiscono una documentazione relativa all’attuazione delle
 misure di cui al capoverso 3 e la tengono costantemente aggiornata. La documentazione va presentata su richiesta all’Ufficio federale.
 
-5 L’obbligo di applicare i principi HACCP si applica altresì alla produzione di mi-
+5 L’obbligo
 
-scele di alimenti per animali in un’azienda agricola in vista di un loro utilizzo
+di applicare i principi HACCP si applica altresì alla produzione di
+miscele di alimenti per animali in un’azienda agricola in vista di un loro utilizzo
 all’interno di quest’ultima qualora vengano utilizzati additivi o premiscele di additivi
 per la preparazione di miscele ad eccezione delle operazioni d’insilamento. Il Dipartimento può prevedere agevolazioni per tali aziende agricole.
+
 6 Le persone interessate devono essere in grado di dimostrare all’Ufficio federale
 
 che si avvalgono di:
@@ -1173,6 +1244,21 @@ una guida di buona pratica approvata dall’Ufficio federale.
 7 Le guide di buona pratica devono essere elaborate dalla categoria professionale
 
 interessata previa consultazione delle cerchie interessate. Sono approvate dall’Ufficio federale se:
+
+87
+88
+
+18
+
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
 a.
 
 consentono un’applicazione corretta delle disposizioni della presente sezione, segnatamente dei principi HACCP, e delle altre disposizioni in materia
@@ -1182,7 +1268,7 @@ b.
 
 tengono conto dei pertinenti codici d’uso di cui al Codex Alimentarius.
 
-Art. 20f65
+Art. 20f89
 
 Ritiro dal mercato di alimenti per animali
 
@@ -1190,17 +1276,6 @@ Ritiro dal mercato di alimenti per animali
 
 no o hanno motivo di ritenere che un alimento per animali importato, prodotto o
 messo in commercio non sia conforme alle prescrizioni relative alla sicurezza degli
-65
-
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-
-17
-
-916.307
-
-Agricoltura
-
 alimenti per animali, devono immediatamente ritirarlo dal mercato ed informarne le
 competenti autorità. Essi informano gli utilizzatori dell’alimento per animali dei
 motivi del ritiro e, se necessario, richiamano gli alimenti per animali già forniti,
@@ -1211,7 +1286,7 @@ salute.
 i limiti delle rispettive attività, le procedure per ritirare dal mercato i prodotti non
 conformi alle prescrizioni relative alla sicurezza degli alimenti per animali. Trasmettono le informazioni necessarie ai fini della tracciabilità di un alimento per animali e
 collaborano alle misure adottate dai produttori o dall’Ufficio federale.
-Art. 20g66
+Art. 20g90
 
 Esigenze particolari poste ai produttori e ai responsabili della messa
 in commercio di alimenti per animali
@@ -1253,10 +1328,24 @@ alla produzione di miscele di alimenti per animali in un’azienda agricola in v
 un loro utilizzo all’interno di quest’ultima, qualora vengano utilizzati additivi o
 premiscele di additivi.
 
-Capitolo 3b:67
+89
+90
+
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+
+19
+
+916.307
+
+Agricoltura
+
+Capitolo 3b:91
 Disposizioni particolari concernente l’impiego di organismi
-geneticamente modificati68
-Art. 2169
+geneticamente modificati92
+Art. 2193
 
 Separazione del flusso delle merci
 
@@ -1264,24 +1353,6 @@ Separazione del flusso delle merci
 
 tengono o sono costituiti da organismi geneticamente modificati è tenuto a stabilire
 disposizioni e ad adottare provvedimenti per separare il flusso delle merci e per
-
-66
-67
-68
-69
-
-18
-
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-Originario capitolo 3a.
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
-
-Ordinanza sugli alimenti per animali
-
-916.307
-
 evitare che essi si mescolino in modo indesiderato con organismi che non sono stati
 modificati geneticamente.
 2 A tale scopo, deve disporre di un adeguato sistema di assicurazione della qualità,
@@ -1318,17 +1389,37 @@ e.
 3 All’Ufficio federale va concessa, su richiesta, la possibilità di prendere visione di
 
 tutti i provvedimenti relativi all’assicurazione della qualità.
-Art. 21a70
+Art. 21a94
 
 Obbligo di informare e di tenere un registro
 
-1 Chiunque, in qualità di persona assoggettata all’obbligo di notifica giusta l’arti-
+1 Chiunque, in qualità di persona assoggettata all’obbligo di registrazione giusta
 
-colo 20a, importa o mette in commercio materie prime, alimenti semplici, coadiuvanti per l’insilamento, alimenti dietetici, additivi o alimenti composti, costituiti o
-contenenti organismi geneticamente modificati nonché materie prime, alimenti
-semplici, coadiuvanti per l’insilamento, alimenti dietetici o alimenti composti
-prodotti a partire da organismi geneticamente modificati all’atto della messa in
-commercio è tenuto a:
+l’articolo 20 capoverso 1, importa o mette in commercio materie prime, coadiuvanti
+per l’insilamento, alimenti dietetici, additivi o alimenti composti, costituiti o contenenti organismi geneticamente modificati nonché materie prime, coadiuvanti per
+l’insilamento, alimenti dietetici o alimenti composti prodotti a partire da organismi
+geneticamente modificati all’atto della messa in commercio è tenuto a:95
+
+91
+92
+93
+94
+95
+
+20
+
+Originario cap. 3a.
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
+dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
 a.
 
 comunicare per scritto all’acquirente che il prodotto contiene, è costituito o è
@@ -1342,50 +1433,99 @@ riconosciuti o, laddove non ve ne fossero, l’identità degli organismi indican
 2 Le indicazioni ai sensi del capoverso 1 vanno trasmesse per scritto all’acquirente
 
 ad ogni fase successiva della messa in commercio.
-3 Chiunque, in qualità di persona o produttore assoggettato all’obbligo di notifica,
+3 Chiunque, in qualità di persona o produttore assoggettato all’obbligo di registra-
 
-importa o mette in commercio alimenti per animali costituiti, contenenti o prodotti a
-partire da organismi geneticamente modificati deve adempiere l’obbligo di tenere un
-registro ai sensi del capoverso 1 o 2 dell’articolo 20b.
+zione, importa o mette in commercio alimenti per animali costituiti, contenenti o
+prodotti a partire da organismi geneticamente modificati deve adempiere l’obbligo di
+tenere un registro ai sensi dell’articolo 20d.96
+4 Le indicazioni di cui ai capoversi 1–3 vanno conservate per almeno 5 anni e, su
 
-70
+richiesta, presentate all’Ufficio federale.97
+5 Gli obblighi citati nel presente articolo non si applicano agli alimenti per animali
 
-Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
-dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+che non sono assoggettati all’obbligo di dichiarazione secondo l’articolo 23 capoverso 2.98
+Art. 21b99
 
-19
+Alimenti per animali con tracce di organismi geneticamente
+modificati
+
+1 Gli alimenti per animali che contengono tracce involontarie di organismi geneti-
+
+camente modificati non omologati o che sono stati prodotti a partire da simili materie prime possono essere messi in commercio se:
+a.
+
+la percentuale di tracce di organismi geneticamente modificati non omologati non supera lo 0,5 per cento di massa;
+
+b.
+
+può essere comprovato che sono stati adottati provvedimenti adeguati per
+evitare contaminazioni indesiderate; e
+
+c.
+
+gli organismi geneticamente modificati possono essere messi in commercio
+conformemente al regolamento 1829/2003 del Parlamento europeo e del
+Consiglio del 22 settembre 2003100 relativo agli alimenti e ai mangimi geneticamente modificati, se tracce di questi organismi geneticamente modificati
+sono tollerati nella CE o se gli organismi sono tollerati giusta l’articolo 23
+dell’ordinanza del 23 novembre 2005101 sulle derrate alimentari e gli oggetti
+d’uso (ODerr).
+
+96
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+97
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+98
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+99
+Introdotto dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. I
+dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+100 GU L 268 del 18 ottobre 2003, pag. 1; modificato dal regolamento (CE) n. 298/2008 del
+Parlamento europeo e del Consiglio, dell’11 marzo 2008, GU L 97 del 9 aprile 2008,
+pag. 64.
+101 RS 817.02
+
+21
 
 916.307
 
 Agricoltura
 
-4 Le indicazioni di cui ai capoversi da 1 a 3 vanno conservate per almeno 5 anni e, su
-richiesta, presentate alla Stazione federale di ricerche cui viene concessa la possibilità di prenderne visione.
-5 Gli obblighi citati nel presente articolo non si applicano agli alimenti per animali
+2 Se una partita di materia prima importata contiene tracce involontarie di organismi
 
-che non sono assoggettati all’obbligo di dichiarazione secondo l’articolo 23 capoverso 2.71
-Art. 21b72
-
-Alimenti per animali con tracce di organismi geneticamente
-modificati
-
-Gli alimenti per animali che contengono tracce involontarie di organismi geneticamente modificati non omologati o che sono stati prodotti a partire da tali organismi possono essere messi in commercio se:
+geneticamente modificati non omologati diversi da quelli menzionati nel capoverso 1, l’Ufficio federale può autorizzare, in via eccezionale e su richiesta, la messa
+in commercio di alimenti per animali contenenti tali tracce a condizione che:
 a.
 
-la percentuale di tracce di organismi geneticamente modificati non omologati non supera lo 0,5 per cento di massa,
+il grado di contaminazione non superi lo 0,5 per cento;
 
 b.
 
-può essere comprovato che sono stati adottati provvedimenti adeguati per
-evitare contaminazioni indesiderate, e
+questi organismi possano essere messi legalmente in commercio come
+alimenti per animali in Canada o negli Stati Uniti;
 
 c.
 
-gli organismi geneticamente modificati sono autorizzati in virtù della Direttiva 90/220/CEE del Consiglio del 23 aprile 199073, della Direttiva
-2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 200174 o
-del Regolamento 1829/2003 del Parlamento europeo e del Consiglio del
-22 settembre 200375, oppure se gli alimenti per animali possono essere messi
-in commercio giusta l’articolo 47 del Regolamento 1829/2003 del Parlamento europeo e del Consiglio del 22 settembre 2003.
+i metodi di determinazione e i materiali di riferimento appropriati siano
+disponibili;
+
+d.
+
+il richiedente possa escludere mediante provvedimenti adeguati qualsiasi
+contaminazione di derrate alimentari; e
+
+e.
+
+il richiedente fornisca le informazioni necessarie a verificare se le condizioni
+di cui alle lettere a–d sono soddisfatte.
+
+3 L’Ufficio federale decide in merito alle disposizioni concernenti il trattamento
+
+delle tracce di organismi geneticamente modificati la cui omologazione in Svizzera è
+stata radiata.
 
 Capitolo 4: Designazioni, caratterizzazione
 Art. 22
@@ -1394,37 +1534,23 @@ Prescrizioni generali in materia di caratterizzazione
 
 1 Sull’etichetta e sull’imballaggio di alimenti per animali non devono figurare indi-
 
-cazioni inesatte o incomplete o sottaciute particolarità del prodotto che possano
-ingannare l’acquirente circa la natura, il genere della composizione o l’utilizzabilità
-di un alimento per animali. La pubblicità e la presentazione degli alimenti per animali sottostanno alle medesime regole.76
-2 Su tutti gli imballaggi o le relative etichette, sul bollettino di consegna in caso di
+cazioni inesatte o incomplete. Non vanno sottaciuti i fatti che potrebbero ingannare
+l’acquirente sulla natura, il genere della composizione o l’utilizzabilità di un alimento per animali. Etichetta e imballaggio non devono attribuire all’alimento effetti o
+proprietà che in realtà non possiede né suggerire che esso possiede caratteristiche
+particolari rispetto agli alimenti analoghi. La pubblicità e la presentazione degli
+alimenti per animali sottostanno alle medesime regole.102
+2 Sugli imballaggi o sulle relative etichette, sui documenti di accompagnamento in
 
-forniture sciolte o sulla fattura in caso di materie prime e di alimenti semplici per
-animali devono figurare almeno le seguenti indicazioni:
-71
-72
-73
-74
-75
-76
+caso di forniture sfuse o sulla fattura in caso di materie prime devono figurare almeno le seguenti indicazioni:
 
-20
+102
 
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
-GU n. L 117 dell’8 mag. 1990, pag. 15
-GU n. L 106 del 17 apr. 2001, pag. 1
-GU n. L 268 del 18 ott. 2003, pag. 1
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+22
 
-Ordinanza sugli alimenti per animali
+a.
 
-916.307
+la designazione dell’alimento per animali secondo l’articolo 2 capoverso 1;
 
-a.77 la designazione dell’alimento per animali giusta l’articolo 2 capoverso 1;
-questa indicazione non è necessaria in caso di additivi e di materie prime;
 b.
 
 il nome e l’indirizzo della ditta responsabile della messa in commercio;
@@ -1436,29 +1562,43 @@ il genere e il tenore delle componenti e degli additivi;
 d.
 
 le prescrizioni sull’utilizzabilità dell’alimento per animali e le condizioni di
-utilizzazione, salvo per gli alimenti semplici per animali e le materie prime.;
+utilizzazione, salvo per le materie prime;
 
-e.78 designazione del lotto.
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+
+Ordinanza sugli alimenti per animali
+
+e.
+
+916.307
+
+la designazione della partita o le informazioni a garanzia della tracciabilità
+della materia prima.103
+
+2bis In caso di frazionamento della partita al momento della messa in commercio, le
+indicazioni di cui al capoverso 2 devono essere riportate su imballaggio, contenitore
+e documento di accompagnamento di ogni frazione della partita e far riferimento alla
+partita iniziale.104
 3 Le indicazioni devono essere ben leggibili, indelebili e redatte almeno in una lin-
 
 gua ufficiale.
 4 Il Dipartimento disciplina le indicazioni specifiche complementari per le singole
 
 categorie di alimenti per animali.
-Art. 2379
+Art. 23105
 
 Caratterizzazione degli organismi geneticamente modificati
 negli alimenti per animali
 
-1 Per la caratterizzazione delle materie prime e degli alimenti semplici, dei coadiu-
+1 Per la caratterizzazione delle materie prime, dei coadiuvanti per l’insilamento,
 
-vanti per l’insilamento, degli alimenti dietetici nonché degli alimenti composti per
-animali costituiti, contenenti o prodotti a partire da organismi geneticamente modificati deve essere utilizzata l’indicazione «ottenuto da X geneticamente modificato».
-2 Sono esentati dall’obbligo di caratterizzazione le materie prime, gli alimenti sem-
+degli alimenti dietetici nonché degli alimenti composti per animali costituiti, contenenti o prodotti a partire da organismi geneticamente modificati deve essere utilizzata l’indicazione «ottenuto da X geneticamente modificato».106
+2 Sono esentati dall’obbligo di caratterizzazione le materie prime, i coadiuvanti per
+l’insilamento o gli alimenti dietetici che contengono tracce involontarie di organismi
+geneticamente modificati omologati o che sono stati prodotti a partire da simili
+organismi se:
 
-plici, i coadiuvanti per l’insilamento o gli alimenti dietetici che contengono tracce
-involontarie di organismi geneticamente modificati autorizzati o che sono stati
-involontariamente prodotti a partire da simili organismi, se
 a.
 
 la loro percentuale non supera lo 0,9 per cento di massa; e
@@ -1466,7 +1606,7 @@ la loro percentuale non supera lo 0,9 per cento di massa; e
 b.
 
 può essere comprovato che sono stati adottati provvedimenti adeguati per
-evitare contaminazioni indesiderate.
+evitare contaminazioni indesiderate.107
 
 3 Gli
 
@@ -1477,26 +1617,31 @@ essere caratterizzati ai sensi dei capoversi 1 e 2.
 
 assoggettata all’obbligo di caratterizzazione, tale componente deve essere caratterizzata in modo adeguato.
 
-77
-78
-79
+103
+104
+105
+106
+107
 
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-Introdotta dal . I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
 Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
 (RU 2005 973).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3655).
 
-21
+23
 
 916.307
 
 Agricoltura
 
 Capitolo 4a:
-Disposizioni concernenti l’utilizzazione degli alimenti per animali80
-Art. 23a81
+Disposizioni concernenti l’utilizzazione degli alimenti per animali108
+Art. 23a109
 
 Divieto di utilizzazione
 
@@ -1508,7 +1653,7 @@ zione quali alimenti per animali è vietata.
 revoca l’omologazione di cui agli articoli 5 e 7 o l’autorizzazione di cui
 all’articolo 8, l’Ufficio federale può emanare un divieto di utilizzazione immediato
 per il prodotto in questione, qualora vi siano da attendersi effetti secondari con conseguenze gravi.
-Art. 23b82
+Art. 23b110
 
 Esigenze relative all’utilizzazione
 
@@ -1532,6 +1677,13 @@ b.
 
 all’utilizzazione degli alimenti per animali.
 
+Art. 23c111
+
+Autorizzazione limitata a fini scientifici
+
+L’Ufficio federale può autorizzare l’utilizzo a fini scientifici di alimenti non omologati per animali. I servizi competenti controllano queste attività di ricerca. Gli animali oggetto di esperimenti possono essere utilizzati per la produzione di derrate
+alimentari soltanto se i servizi competenti si accertano che tale impiego non comporta effetti nocivi per la salute degli animali, dell’uomo o per l’ambiente.
+
 Capitolo 5: Esecuzione
 Art. 24
 
@@ -1541,30 +1693,28 @@ Competenze del Dipartimento
 
 valore misurato (tolleranze).
 2 Può emanare prescrizioni sul prelievo di campioni e le analisi.
-3 Può fissare i tenori massimi e le soglie d’intervento al disotto dei tenori massimi di
 
-sostanze indesiderabili negli alimenti per animali nonché stabilire in quali mezzi di
-trasporto e contenitori è vietato trasportare alimenti per animali.83
-
-80
-81
-82
-83
-
-22
+108
+109
+110
 
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4927).
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
+111 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+
+24
 
 Ordinanza sugli alimenti per animali
 
-Art. 2584
-
 916.307
+
+3 Può fissare i tenori massimi e le soglie d’intervento al disotto dei tenori massimi di
+
+sostanze indesiderabili negli alimenti per animali nonché stabilire in quali mezzi di
+trasporto e contenitori è vietato trasportare alimenti per animali.112
+Art. 25113
 
 Competenze dell’Ufficio federale
 
@@ -1585,22 +1735,17 @@ fabbrica, importa, fornisce in un nuovo imballaggio, trasforma o confeziona gli
 alimenti per animali.
 5 L’Ufficio federale pubblica la lista dei produttori e degli intermediari omologati e
 
-registrati.85
+registrati.114
 6 L’Ufficio federale può, dopo aver sentito gli Uffici interessati, stabilire tenori massimi provvisori di sostanze indesiderabili presenti negli alimenti per animali. In
 seguito sottopone la richiesta di modifica dell’allegato 10 al Dipartimento.
 
-Art. 25a86
+Art. 25a115
 
 Esigenze relative ai controlli
 
 1 Nell’esecuzione della presente ordinanza, l’Ufficio federale provvede in particolare
 
 affinché:
-
-84
-85
-86
-
 a.
 
 i controlli siano svolti regolarmente e in maniera proporzionata al rischio
@@ -1611,6 +1756,23 @@ b.
 sia assicurato un coordinamento efficace con le autorità competenti, quando i
 controlli previsti dalla presente ordinanza possono essere effettuati congiuntamente con quelli previsti da altre disposizioni;
 
+112
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+113 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+114 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+115 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5555).
+
+25
+
+916.307
+
+Agricoltura
+
 c.
 
 i laboratori incaricati dell’analisi ufficiale degli alimenti per animali lavorino
@@ -1619,7 +1781,8 @@ analisi convalidati;
 
 d.
 
-siano adottate misure adeguate in caso d’inosservanza delle disposizioni della presente ordinanza;
+siano adottate misure adeguate in caso d’inosservanza delle disposizioni
+della presente ordinanza;
 
 e.
 
@@ -1628,19 +1791,8 @@ siano allestiti piani di controllo e un piano di gestione della crisi;
 f.
 
 i controlli siano effettuati in linea generale senza preavviso;
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
 
-23
-
-916.307
 g.
-
-Agricoltura
 
 siano disponibili impianti e apparecchiature adeguati e sottoposti a corretta
 manutenzione che consentano al personale di effettuare i controlli ufficiali in
@@ -1651,12 +1803,12 @@ modo efficace ed efficiente.
 adeguate alla luce dei relativi risultati per garantire il raggiungimento degli obiettivi
 fissati dalla presente ordinanza. Tali audit sono oggetto di un esame indipendente e
 sono svolti in maniera trasparente.
-Art. 25b87
+Art. 25b116
 
 Esigenze relative ai laboratori
 
 I laboratori incaricati dell’analisi ufficiale degli alimenti per animali sono accreditati
-ed esercitano le loro attività in base alla norma europea EN ISO/CEI 17025 «Prescrizioni generali concernenti la competenza dei laboratori di taratura e di prova»88.
+ed esercitano le loro attività in base alla norma europea EN ISO/CEI 17025 «Prescrizioni generali concernenti la competenza dei laboratori di taratura e di prova»117.
 Art. 26
 
 Collaborazione tra autorità
@@ -1665,51 +1817,41 @@ Collaborazione tra autorità
 2 Nell’esecuzione
 
 di disposizioni concernenti alimenti per animali contenenti o
-costituiti di organismi geneticamente modificati, l’Ufficio federale conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM)89 e
-dell’Ufficio federale per la salute pubblica (UFAM). L’Ufficio federale decide con il
-consenso dell’UFAFP e dell’UFAM. 90
-3 Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli
+costituiti di organismi geneticamente modificati, l’Ufficio federale conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM)118
+e dell’Ufficio federale per la salute pubblica (UFAM). L’Ufficio federale decide con
+il consenso dell’UFAFP e dell’UFAM.119
 
-definiti al capoverso 1, la partecipazione dell’UFAFP è retta dagli articoli 62a e 62b
-della legge del 21 marzo 199791 sull’organizzazione del Governo e dell’Amministrazione.92
-
-87
-88
-
-89
-90
-
-91
-92
-
-24
+116
 
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
-Il testo della presente norma può essere richiesto all’Associazione svizzera di normazione,
+117 Il testo della presente norma può essere richiesto all’Associazione svizzera di normazione,
 Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
 fax 052 224 54 74, e-mail: verkauf@snv.ch
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
+118 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
 stato tenuto conto in tutto il presente testo.
-Abrogato dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. II 19
+119 Abrogato dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. II 19
 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con
 l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005
 (RU 2005 2695).
-RS 172.010
-Introdotto dal n. II 19 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+
+26
 
 Ordinanza sugli alimenti per animali
 
-Art. 27
-
 916.307
 
-Consultazione dell’Istituto svizzero per gli agenti terapeutici93
+3 Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli
+
+definiti al capoverso 1, la partecipazione dell’UFAFP è retta dagli articoli 62a e 62b
+della legge del 21 marzo 1997120 sull’organizzazione del Governo e dell’Amministrazione.121
+Art. 27
+
+Consultazione dell’Istituto svizzero per gli agenti terapeutici122
 
 Nel settore degli additivi giusta l’articolo 2 capoverso 1 lettera d, segnatamente dei
 coccidiostatici, degli istomonostatici e dei probiotici, occorre sentire, come organo
-consultivo, l’Istituto:94
+consultivo, l’Istituto:123
 a.
 
 sulle questioni di principio concernenti le condizioni del rilascio e della
@@ -1720,7 +1862,7 @@ b.
 sulle questioni concernenti la delimitazione tra siffatti additivi e i medicinali
 per animali.
 
-Art. 27a95
+Art. 27a124
 
 Cooperazione con organismi di controllo
 
@@ -1729,7 +1871,7 @@ Cooperazione con organismi di controllo
 federale può delegare i controlli previsti dalla presente ordinanza a
 organismi di controllo accreditati conformemente alla norma europea ISO/IEC
 17020 «Criteri generali per il funzionamento di vari tipi di organismi che effettuano
-attività di ispezione»96 o ad altra norma più pertinente ai fini dei compiti delegati in
+attività di ispezione»125 o ad altra norma più pertinente ai fini dei compiti delegati in
 materia.
 2 L’Ufficio federale provvede affinché tali organismi:
 
@@ -1745,24 +1887,19 @@ trasmettano in maniera adeguata i risultati di tali controlli.
 3 L’Ufficio federale può precisare mediante istruzioni le esigenze e gli obblighi
 
 relativi agli organismi e ai controlli.
-4 L’Ufficio federale dispone audit ed ispezioni di tali organismi. Se da un audit o da
 
-un’ispezione emerge che tali organismi non svolgono correttamente i compiti loro
-delegati, la delega può essere revocata. La delega è revocata immediatamente qualora l’organismo di controllo non adotti per tempo misure correttive adeguate.
-Art. 2897
+120
+121
 
-Statistica della cifra d’affari
+122
+123
+124
+125
 
-Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano e/o mettono in
-commercio o importano alimenti per animali sono tenute a fornire informazioni sui
-quantitativi da loro messi in commercio.
-93
-94
-95
-96
-
-97
-
+RS 172.010
+Introdotto dal n. II 19 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3294).
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
@@ -1772,22 +1909,99 @@ Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 Il testo della presente norma può essere richiesto all’Associazione svizzera di
 normazione, Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
 fax 052 224 54 74, e-mail: verkauf@snv.ch
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
 
-25
+27
 
 916.307
 
 Agricoltura
+
+4 L’Ufficio federale dispone audit ed ispezioni di tali organismi. Se da un audit o da
+
+un’ispezione emerge che tali organismi non svolgono correttamente i compiti loro
+delegati, la delega può essere revocata. La delega è revocata immediatamente qualora l’organismo di controllo non adotti per tempo misure correttive adeguate.
+Art. 28126
+
+Statistica della cifra d’affari
+
+Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano e/o mettono in
+commercio o importano alimenti per animali sono tenute a fornire informazioni sui
+quantitativi da loro messi in commercio.
+Art. 28a127
+
+Trattamento confidenziale dei dati
+
+1 Le autorità esecutive trattano in modo confidenziale i dati di cui vengono a cono-
+
+scenza nel quadro della procedura di omologazione degli additivi e che vanno tenuti
+segreti in virtù di un interesse degno di protezione, sempre che non vi sia un interesse pubblico preponderante alla loro pubblicazione.
+2 È segnatamente considerato degno di protezione l’interesse a preservare il segreto
+
+commerciale, il segreto di fabbricazione e il segreto d’affari, incluse le indicazioni
+sulla composizione completa e le quantità immesse sul mercato.
+3 Se informazioni ritenute confidenziali sono state lecitamente divulgate da altre
+
+autorità, l’autorità che riceve le informazioni sulla registrazione o l’omologazione
+non è più tenuta a trattarle in modo confidenziale.
+4 Non sono considerati in alcun caso confidenziali:
+
+a.
+
+il nome commerciale;
+
+b.
+
+il nome e l’indirizzo della persona soggetta all’obbligo di notifica, comunicazione o annuncio;
+
+c.
+
+le proprietà fisico-chimiche;
+
+d.
+
+le procedure di smaltimento conformi alle prescrizioni, le possibilità di riutilizzazione e altri metodi di neutralizzazione;
+
+e.
+
+la sintesi dei risultati degli esami tossicologici ed ecotossicologici;
+
+f.
+
+il grado di purezza di una sostanza e l’identità delle impurità e degli additivi
+rilevanti per la classificazione;
+
+g.
+
+le raccomandazioni relative alle precauzioni d’uso e alle misure d’urgenza in
+caso di incidenti;
+
+h.
+
+i metodi d’analisi appropriati per stabilire il rischio d’esposizione dell’essere
+umano e il rischio di dispersione nell’ambiente.
+
+5 L’Ufficio federale può rendere accessibili al pubblico i dati della lista degli additivi
+e degli alimenti dietetici omologati (art. 7) che non sono considerati confidenziali.
+
+126
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+127 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+
+28
+
+Ordinanza sugli alimenti per animali
+
+916.307
 
 Capitolo 6: Disposizioni finali
 Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza sugli alimenti per animali del 26 gennaio 199498 è abrogata.
-Art. 3099
+L’ordinanza sugli alimenti per animali del 26 gennaio 1994128 è abrogata.
+Art. 30129
 
 Disposizioni transitorie relative alla modifica del 23 novembre 2005
 
@@ -1799,16 +2013,27 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-Disposizione finale della modifica del 26 gennaio 2005100
+Disposizione finale della modifica del 26 gennaio 2005130
+Disposizione transitoria della modifica del 25 giugno 2008131
+Gli alimenti per animali possono essere messi in commercio alle condizioni del
+diritto anteriore fino al 31 dicembre 2008 e somministrati agli animali fino alla data
+di scadenza, ma al più tardi fino al 31 maggio 2009.
 
-98
-99
+128
+129
 
 [RU 1994 708, 1999 303 n. I 18]
 Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I dell’O
 del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-100 RU 2005 973. Abrogata dal n. IV 70 dell’O del 22 ago. 2007 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007
-4477).
+130 RU 2005 973. Abrogata dal n. IV 70 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
+(RU 2007 4477).
+131 RU 2008 3655
 
-26
+29
+
+916.307
+
+30
+
+Agricoltura
