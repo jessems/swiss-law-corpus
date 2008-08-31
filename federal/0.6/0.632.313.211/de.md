@@ -4,8 +4,8 @@ sr: "0.632.313.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/645"
 title: "Freihandelsabkommen vom 27. Januar 2007 zwischen den EFTA-Staaten und der Arabischen Republik Ägypten (mit Anhängen und Prot.)"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20070801-de-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/645/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-645-20080901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,11 @@ zwischen den EFTA-Staaten und
 der Arabischen Republik Ägypten2
 Abgeschlossen in Davos am 27. Januar 2007
 Schweizerische Erklärung über die provisorische Anwendung hinterlegt am 25. Juni 2007
-Von der Schweiz provisorisch angewendet ab 1. August 20073
+Von der Schweiz provisorisch angewendet ab 1. August 2007
+Von der Bundesversammlung genehmigt am 29. Mai 20083
+In Kraft getreten am 1. September 20084
 
-(Stand am 1. August 2007)
+(Stand am 1. September 2008)
 
 Präambel
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen und
@@ -34,13 +36,12 @@ andererseits,
 im Folgenden «die Parteien» genannt:
 in Erwägung der Bedeutung der zwischen Ägypten und den EFTA-Staaten bestehenden Bande, insbesondere der im Dezember 1995 in Zermatt unterzeichneten
 Zusammenarbeitserklärung, und des gemeinsamen Wunsches, diese Bande zu festigen und enge und dauerhafte Beziehungen herzustellen;
-eingedenk der Mitgliedschaft Ägyptens und der EFTA-Staaten in der Welthandelsorganisation4 (im Folgenden «WTO» genannt) sowie ihrem Bekenntnis, die Rechte
+eingedenk der Mitgliedschaft Ägyptens und der EFTA-Staaten in der Welthandelsorganisation5 (im Folgenden «WTO» genannt) sowie ihrem Bekenntnis, die Rechte
 und Pflichten zu befolgen, welche sich aus dem Abkommen von Marrakesch zur
 Errichtung der WTO ergeben, einschliesslich der Prinzipien der Meistbegünstigung
 und der Inländerbehandlung;
 eingedenk ihrer Absicht, sich am Prozess der wirtschaftlichen Integration innerhalb
-der Region Europa-Mittelmeer aktiv zu beteiligen, und ihre Bereitschaft ausdrückend, bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses
-zusammenzuarbeiten;
+der Region Europa-Mittelmeer aktiv zu beteiligen, und ihre Bereitschaft ausdrückend, bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten;
 
 AS 2007 4579
 1
@@ -48,11 +49,12 @@ AS 2007 4579
 2
 Die Anhänge zum Abkommen werden in der AS nicht veröffentlicht. Sie können beim
 Bundesamt für Bauten und Logistik, 3003 Bern bezogen oder auf der Internet-Seite des
-EFTA-Sekretariats http://secretariat.efta.int in englischer Sprache konsultiert werden
+EFTA-Sekretariats http://secretariat.efta.int in englischer Sprache konsultiert werden.
 3
-Der Geltungsbereich für dieses Abkommen wird anlässlich seines Inkrafttretens
-veröffentlicht.
+AS 2008 5255
 4
+AS 2008 5257
+5
 SR 0.632.20
 
 1
@@ -62,7 +64,7 @@ SR 0.632.20
 Zollbehandlung EFTA
 
 unter Bekräftigung ihrer Verpflichtungen hinsichtlich der Ziele und Prinzipien der
-Charta der Vereinten Nationen5 und der Allgemeinen Erklärung der Menschenrechte;
+Charta der Vereinten Nationen6 und der Allgemeinen Erklärung der Menschenrechte;
 in der Absicht, günstige Voraussetzungen zur Ausweitung und Diversifizierung des
 gegenseitigen Handels zu schaffen sowie die handels- und wirtschaftspolitische
 Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage der
@@ -94,11 +96,10 @@ den Bestimmungen dieses Abkommens, um den Wohlstand und die wirtschaftliche
 Entwicklung in ihren Hoheitsgebieten zu fördern.
 2. Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern fusst, sind:
 (a) den Warenhandel in Übereinstimmung mit Artikel XXIV des Allgemeinen
-Zoll- und Handelsabkommens6 (im Folgenden «GATT 1994» genannt) zu
-liberalisieren;
+Zoll- und Handelsabkommens7 (im Folgenden «GATT 1994» genannt) zu liberalisieren;
 
-5
 6
+7
 
 2
 
@@ -122,7 +123,7 @@ Art. 3
 
 Räumlicher Anwendungsbereich
 
-Dieses Abkommen findet, unter Vorbehalt von Protokoll C7, im Hoheitsgebiet der
+Dieses Abkommen findet, unter Vorbehalt von Protokoll C8, im Hoheitsgebiet der
 Parteien Anwendung.
 
 II Warenverkehr
@@ -132,8 +133,7 @@ Geltungsbereich
 
 Dieses Kapitel gilt für die folgenden Erzeugnisse mit Ursprung in Ägypten oder in
 einem EFTA-Staat:
-(a) für alle Erzeugnisse, die unter die Kapitel 25−97 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren8 (im Folgenden «HS»
-genannt) fallen, mit Ausnahme der in Anhang I aufgezählten Erzeugnisse;
+(a) für alle Erzeugnisse, die unter die Kapitel 25−97 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren9 (im Folgenden «HS» genannt) fallen, mit Ausnahme der in Anhang I aufgezählten Erzeugnisse;
 (b) für im Protokoll A aufgeführte verarbeitete landwirtschaftliche Erzeugnisse,
 unter gebührender Beachtung der in diesem Protokoll erhaltenen Bestimmungen;
 (c) für Fische und andere Meeresprodukte, die in Anhang II aufgeführt sind; und
@@ -144,16 +144,15 @@ Art. 5
 Ursprungsregeln und Zusammenarbeit im Bereich
 der Zollverwaltung
 
-Protokoll B legt die Ursprungsregeln und die Verfahren für die administrative
-Zusammenarbeit fest.
-
-7
+Protokoll B legt die Ursprungsregeln und die Verfahren für die administrative Zusammenarbeit fest.
 
 8
 
+9
+
 Die Anhänge zum Abkommen werden in der AS nicht veröffentlicht. Sie können beim
 Bundesamt für Bauten und Logistik, 3003 Bern bezogen oder auf der Internet-Seite des
-EFTA-Sekretariats http://secretariat.efta.int in englischer Sprache konsultiert werden
+EFTA-Sekretariats http://secretariat.efta.int in englischer Sprache konsultiert werden.
 SR 0.632.11
 
 3
@@ -231,12 +230,11 @@ Art. 13
 
 Technische Vorschriften
 
-1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf technische Vorschriften, Normen und Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über die technischen Handelshemmnisse9 (im Folgenden «WTO-TBTÜbereinkommen» genannt).
+1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf technische Vorschriften, Normen und Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über die technischen Handelshemmnisse10 (im Folgenden «WTO-TBTÜbereinkommen» genannt).
 2. Die Parteien verstärken ihre Zusammenarbeit in den Bereichen der technischen
 Vorschriften, der Normen und der Konformitätsbewertung mit dem Ziel, das gegenseitige Verständnis der jeweiligen Systeme zu vertiefen und den Zugang zu ihren
 jeweiligen Märkten zu erleichtern und somit eine Grundlage für mögliche Abkommen über die gegenseitige Anerkennung vorzubereiten.
-3. Unbeschadet von Absatz 1 stimmen die Parteien überein, im Rahmen des
-Gemischten Ausschusses Konsultationen durchzuführen, wenn Ägypten oder ein
+3. Unbeschadet von Absatz 1 stimmen die Parteien überein, im Rahmen des Gemischten Ausschusses Konsultationen durchzuführen, wenn Ägypten oder ein
 EFTA-Staat der Meinung sind, ein oder mehrere EFTA-Staaten oder Ägypten hätten
 Massnahmen ergriffen, die ein Handelshemmnis bilden oder zu bilden drohen, um in
 Übereinstimmung mit dem WTO-TBT-Übereinkommen eine angemessene Lösung
@@ -248,7 +246,7 @@ Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen
 1. In den Bereichen des Pflanzen- und Gesundheitsschutzes wenden die Parteien
 ihre Vorschriften in nicht diskriminierender Weise an und treffen keine neuen Massnahmen, die eine unangemessene Beeinträchtigung des Handels zur Folge haben.
 
-9
+10
 
 SR 0.632.20, Anhang 1A.6
 
@@ -259,7 +257,7 @@ SR 0.632.20, Anhang 1A.6
 Zollbehandlung EFTA
 
 2. Die Anwendung der in Absatz 1 genannten Grundsätze erfolgt in Übereinstimmung mit dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher
-und pflanzenschutzrechtlicher Massnahmen10, welches hiermit zum Bestandteil
+und pflanzenschutzrechtlicher Massnahmen11, welches hiermit zum Bestandteil
 dieses Abkommens erklärt wird.
 Art. 15
 
@@ -272,8 +270,8 @@ Art. 16
 Subventionen und Ausgleichsmassnahmen
 
 1. Die Rechte und Pflichten der Parteien in Bezug auf Subventionen und Ausgleichsmassnahmen richten sich nach den Artikeln VI und XVI des GATT 1994,
-dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen11 sowie
-dem WTO-Übereinkommen über die Landwirtschaft12.
+dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen12 sowie
+dem WTO-Übereinkommen über die Landwirtschaft13.
 2. Ist eine Partei der Auffassung, dass sich gewährte Subventionen auf den Handel
 mit einer anderen Partei auswirken, so kann die betroffene Partei in Übereinstimmung mit den oben genannten Übereinkommen und mit den relevanten internen
 Gesetzen und Umsetzungsbestimmungen angemessene Massnahmen ergreifen.
@@ -281,23 +279,23 @@ Art. 17
 
 Antidumping
 
-1. Die Rechte und Pflichten der Parteien bezüglich der Anwendung von Antidumpingmassnahmen werden durch Artikel VI des GATT 1994 und durch das Abkommen über die Durchführung von Artikel VI des GATT 199413 geregelt.
+1. Die Rechte und Pflichten der Parteien bezüglich der Anwendung von Antidumpingmassnahmen werden durch Artikel VI des GATT 1994 und durch das Abkommen über die Durchführung von Artikel VI des GATT 199414 geregelt.
 2. Stellt eine Partei im Warenverkehr mit einer anderen Partei Dumping-Praktiken
 fest, kann die betroffene Partei in Übereinstimmung mit den oben genannten Übereinkommen und mit den relevanten internen Umsetzungsbestimmungen angemessene Massnahmen ergreifen.
 Art. 18
 
 Schutzmassnahmen
 
-1. Die Bestimmungen des Artikels XIX des GATT 1994 und des WTOÜbereinkommens über Schutzmassnahmen14 sind zwischen den Parteien anwendbar.
+1. Die Bestimmungen des Artikels XIX des GATT 1994 und des WTOÜbereinkommens über Schutzmassnahmen15 sind zwischen den Parteien anwendbar.
 2. Bevor Schutzmassnahmen gemäss den Bestimmungen des Artikels XIX des
 GATT 1994 und des WTO-Übereinkommens über Schutzmassnahmen angewendet
 werden, lässt die Partei, die Schutzmassnahmen zu ergreifen beabsichtigt, dem
 Gemischten Ausschuss alle relevanten Informationen zukommen, die für eine eingehende Prüfung im Hinblick auf eine für die Parteien akzeptable Lösung notwendig
-10
 11
 12
 13
 14
+15
 
 6
 
@@ -340,8 +338,7 @@ ausser der Gemischte Ausschuss genehmigt eine Verlängerung. Sie können höchst
 5. Es kann keine derartigen Massnahmen für eine bestimmte Ware ergriffen werden, für die seit der Beseitigung sämtlicher Zölle und mengenmässigen Beschränkungen oder anderer Abgaben und Massnahmen gleicher Wirkung mehr als drei
 Jahre vergangen sind.
 6. Ägypten unterrichtet den Gemischten Ausschuss über jegliche Ausnahmemassnahmen, die es zu ergreifen beabsichtigt, und vor deren Umsetzung werden auf
-Gesuch eines EFTA-Staates Konsultationen über solche Massnahmen und die
-betroffenen Wirtschaftszweige abgehalten. Bei der Einführung solcher Massnahmen
+Gesuch eines EFTA-Staates Konsultationen über solche Massnahmen und die betroffenen Wirtschaftszweige abgehalten. Bei der Einführung solcher Massnahmen
 unterbreitet Ägypten dem Gemischten Ausschuss einen Zeitplan für die Aufhebung
 der gestützt auf diesen Artikel eingeführten oder erhöhten Zölle. Dieser Zeitplan
 gewährleistet einen schrittweisen Abbau dieser Zölle in gleichen jährlichen Raten,
@@ -423,7 +420,7 @@ Schutz des geistigen Eigentums
 nicht diskriminierenden Schutz der Rechte an geistigem Eigentum und treffen in
 Übereinstimmung mit den Vorschriften dieses Artikels, des Anhangs V dieses
 Abkommens und des WTO-Abkommens über handelsbezogene Aspekte der Rechte
-an geistigem Eigentum15 (im Folgenden «TRIPS-Abkommen» genannt) Massnahmen zum Schutz solcher Rechte vor Verletzung, Fälschung und Nachahmung.
+an geistigem Eigentum16 (im Folgenden «TRIPS-Abkommen» genannt) Massnahmen zum Schutz solcher Rechte vor Verletzung, Fälschung und Nachahmung.
 2. Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen Staatsangehörigen
 gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen
 mit den materiellen Bestimmungen von Artikel 3 des TRIPS-Abkommens.
@@ -434,7 +431,7 @@ Hinblick auf ihre effektive Umsetzung und ihre zukünftige Entwicklung regelmäs
 überprüfen. Falls Probleme im Bereich der Rechte an geistigem Eigentum auftreten
 sollten, welche die Handelsbedingungen beeinträchtigen, werden dringende Konsultationen abgehalten, um eine für alle Parteien befriedigende Lösung zu finden.
 
-15
+16
 
 SR 0.632.20, Anhang 1C
 
@@ -469,8 +466,7 @@ Investitionsförderung
 1. Die Parteien anerkennen die Wichtigkeit der Förderung von grenzüberschreitenden Investitionen und Technologieflüssen als ein Mittel, um Wirtschaftswachstum
 und Entwicklung zu erreichen. In dieser Hinsicht kann die Zusammenarbeit Folgendes beinhalten:
 (a) angemessene Massnahmen für die Identifizierung von Investitionsmöglichkeiten sowie Informationskanäle bezüglich investitionsrelevanter Regelungen;
-(b) die Bereitstellung von Informationen über Massnahmen der Parteien bezüglich der Förderung von Auslandinvestitionen (technische Unterstützung,
-finanzieller Beistand, Investitionsversicherung usw.);
+(b) die Bereitstellung von Informationen über Massnahmen der Parteien bezüglich der Förderung von Auslandinvestitionen (technische Unterstützung, finanzieller Beistand, Investitionsversicherung usw.);
 (c) die Förderung eines rechtlichen Umfelds, das vermehrten Investitionsflüssen
 förderlich ist, einschliesslich des Abschlusses bilateraler Abkommen; und
 (d) die Entwicklung von Mechanismen für gemeinsame Investitionen, insbesondere im Bereich kleiner und mittlerer Unternehmen.
@@ -487,7 +483,7 @@ Art. 26
 
 Dienstleistungshandel
 
-1. Die Parteien bekräftigen ihre jeweiligen Verpflichtungen im Rahmen des Allgemeinen Übereinkommens über den Handel mit Dienstleistungen16 (im Folgenden
+1. Die Parteien bekräftigen ihre jeweiligen Verpflichtungen im Rahmen des Allgemeinen Übereinkommens über den Handel mit Dienstleistungen17 (im Folgenden
 «GATS» genannt) und insbesondere die Verpflichtung, einander im Handel in den
 von diesen Verpflichtungen abgedeckten Dienstleistungssektoren die Meistbegünstigung zu gewähren.
 2. In Übereinstimmung mit dem GATS gilt diese Behandlung nicht für:
@@ -524,7 +520,7 @@ Kapitalverkehr
 1. Die Parteien sorgen dafür, dass Kapital für Investitionen in gemäss ihrem Recht
 gebildeten Unternehmen, daraus erzielte Erträge sowie Beträge, welche aus der
 Liquidation von Investitionen stammen, frei transferiert werden können.
-16
+17
 
 SR 0.632.20, Anhang 1B
 
@@ -556,8 +552,7 @@ geeignet sind, den Handel zwischen Ägypten und einem EFTA-Staat zu beeinträcht
 (a) jegliche Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und aufeinander abgestimmte Verhaltensweisen zwischen Unternehmen, die eine Verhinderung, Einschränkung oder Verzerrung
 des Wettbewerbs bezwecken oder bewirken;
 (b) der Missbrauch einer beherrschenden Stellung auf dem Hoheitsgebiet der
-Parteien oder auf einem wesentlichen Teil davon durch ein oder mehrere
-Unternehmen.
+Parteien oder auf einem wesentlichen Teil davon durch ein oder mehrere Unternehmen.
 2. Der Gemischte Ausschuss beschliesst innerhalb von fünf Jahren nach Inkrafttreten dieses Abkommens die notwendigen Regeln für die Umsetzung von Absatz 1.
 3. Ist eine Partei, solange die in Absatz 2 erwähnten Regeln noch nicht in Kraft
 sind, der Auffassung, dass eine bestimmte Verhaltensweise eines oder mehrerer
@@ -623,8 +618,7 @@ Zollbehandlung EFTA
 
 4. Die Unterstützung kann folgende Instrumente umfassen:
 (a) Informationsaustausch, Wissenstransfer und Ausbildung;
-(b) Zuschüsse, Vorzugsdarlehen, Entwicklungsfonds und andere finanzielle
-Instrumente;
+(b) Zuschüsse, Vorzugsdarlehen, Entwicklungsfonds und andere finanzielle Instrumente;
 (c) die Durchführung gemeinsamer Tätigkeiten wie Seminare und Workshops;
 (d) die technische und administrative Unterstützung.
 Art. 36
@@ -640,11 +634,7 @@ Märkte;
 (c) Fischfang und Fischzucht;
 (d) technische Vorschriften sowie gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen, einschliesslich der Standardisierung und Zertifizierung;
 (e) Handels- und Investitionsstatistiken;
-(f)
-
-regulatorische Unterstützung und Unterstützung bei der Umsetzung von
-Gesetzen in Bereichen wie geistiges Eigentum und öffentliches Beschaffungswesen;
-
+(f) regulatorische Unterstützung und Unterstützung bei der Umsetzung von Gesetzen in Bereichen wie geistiges Eigentum und öffentliches Beschaffungswesen;
 (g) Entwicklung lokaler Unternehmen.
 
 VIII Institutionelle und verfahrensrechtliche Bestimmungen
@@ -836,8 +826,7 @@ Art. 50
 Depositar
 
 Die Regierung Norwegens handelt als Depositar für die EFTA-Staaten.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses
-Abkommen unterschrieben.
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Abkommen unterschrieben.
 Geschehen zu Davos, am 27. Januar 2007, in zwei Urschriften in arabischer und
 englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist. Bei unterschiedlicher Auslegung dieses Abkommens ist der englische Wortlaut massgebend.
 (Es folgen die Unterschriften)
@@ -848,11 +837,47 @@ Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 0.632.313.211
 
+Geltungsbereich des Übereinkommens am 1. September 2008
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Ägypten
+Island
+Norwegen
+Schweiz
+Liechtenstein
+
+29. Juni
+2007
+7. Juni
+2007
+15. Juni
+2007
+21. Juli
+2008
+24. September 2008
+
+1. August
+2007
+1. August
+2007
+1. August
+2007
+1. September 2008
+1. November 2008
+
+19
+
+0.632.313.211
+
+Zollbehandlung EFTA
+
 Vereinbarung
 zwischen der Schweiz und Ägypten über den Handel
 mit landwirtschaftlichen Erzeugnissen
-Abgeschlossen am 27. Januar 2007
-Provisorisch angewendet ab 1. August 2007
 
 Art. 1
 1. Diese Vereinbarung zwischen der Schweiz und Ägypten über den Handel mit
@@ -860,7 +885,7 @@ landwirtschaftlichen Erzeugnissen wird in Ergänzung zum Freihandelsabkommen
 zwischen den EFTA-Staaten und Ägypten von 2007 (im Folgenden «das Freihandelsabkommen» genannt), und insbesondere bezugnehmend auf Artikel 4 jenes
 Abkommens abgeschlossen. Sie ist Teil der Instrumente, welche eine Freihandelszone zwischen den EFTA-Staaten und Ägypten einrichten.
 2. Diese Vereinbarung findet gleichermassen auf das Fürstentum Liechtenstein
-Anwendung, solange der Zollunionsvertrag vom 29. März 192317 zwischen der
+Anwendung, solange der Zollunionsvertrag vom 29. März 192318 zwischen der
 Schweiz und dem Fürstentum Liechtenstein in Kraft ist.
 Art. 2
 Ägypten gewährt die Zollkonzessionen für landwirtschaftliche Erzeugnisse mit
@@ -874,24 +899,24 @@ Massnahmen gleicher Wirkung), 10 (Ausfuhrzölle und mengenmässige Ausfuhrbeschr
 Warenverkehr.
 Art. 4
 Die Parteien bekräftigen ihre Rechte und Pflichten gemäss dem WTO-Abkommen
-über die Landwirtschaft18.
+über die Landwirtschaft19.
 
-17
 18
+19
+
+20
 
 SR 0.631.112.514
 SR 0.632.20, Anhang 1A.3
 
-19
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 0.632.313.211
-
-Zollbehandlung EFTA
 
 Art. 5
 Die Rechte und Pflichten der Parteien hinsichtlich gesundheitspolizeilicher und
 pflanzenschutzrechtlicher Massnahmen unterliegen dem WTO-Übereinkommen
-über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen19.
+über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen20.
 Art. 6
 1. Die Parteien erklären sich bereit, im Rahmen ihrer jeweiligen Landwirtschaftspolitik ihre Bemühungen für eine weitergehende Liberalisierung des Handels mit
 landwirtschaftlichen Erzeugnissen fortzusetzen.
@@ -920,15 +945,16 @@ Doris Leuthard
 
 Rachid Mohamed Rachid
 
-19
-
 20
 
 SR 0.632.20, Anhang 1A.4
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+21
 
 0.632.313.211
+
+Zollbehandlung EFTA
+
 Anhang I
 
 Zollkonzessionen Ägyptens für landwirtschaftliche Erzeugnisse
@@ -1017,15 +1043,15 @@ elsewhere specified or included.
 04 02 29 91
 04 06 10 90
 
+22
+
 5000
 
 unlimited
 
-21
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 0.632.313.211
-
-Zollbehandlung EFTA
 
 Egyptian Code
 
@@ -1044,13 +1070,13 @@ a weight over 5 kg net
 
 50 %
 
-22
-
 100
+
+23
 
 0.632.313.211
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+Zollbehandlung EFTA
 
 Anhang II
 
@@ -1084,6 +1110,8 @@ ex 0406.90
 ex 0409.000
 ex 0409.000
 0601.
+
+24
 
 Fleisch und geniessbare Schlachtnebenprodukte
 von Geflügel der Nr. 0105, frisch, gekühlt oder
@@ -1144,9 +1172,9 @@ frei
 frei
 19.00
 
-23
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -1209,10 +1237,6 @@ gebleicht, gefärbt, imprägniert oder anders behandelt:
 – andere:
 90 10 – – getrocknet, im Naturzustand
 
-24
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -1234,6 +1258,11 @@ brutto
 frei
 
 frei
+
+17.00
+
+1.40
+
 frei
 frei
 frei
@@ -1254,13 +1283,9 @@ frei
 frei
 frei
 
-17.00
-
-1.40
+25
 
 0.632.313.211
-
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -1318,6 +1343,8 @@ von 70 mm oder mehr:
 10 51 – – – – – innerhalb des Zollkontingents
 (K-Nr. 15)
 
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -1340,6 +1367,12 @@ frei
 
 0701.
 
+– – – Speisezwiebeln mit einem Durchmesser
+von weniger als 70 mm, rote und weisse
+Sorten, andere als solche der
+
+26
+
 6.00
 
 frei
@@ -1358,13 +1391,9 @@ frei
 frei
 frei
 
-– – – Speisezwiebeln mit einem Durchmesser
-von weniger als 70 mm, rote und weisse
-Sorten, andere als solche der
-
-25
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -1428,10 +1457,6 @@ frisch oder gekühlt:
 – andere:
 – – Rotkohl:
 
-26
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -1472,9 +1497,9 @@ frei
 frei
 frei
 
-0.632.313.211
+27
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -1532,6 +1557,16 @@ Zolltarifs
 90 90 – – andere
 0705
 
+28
+
+Salate (Lactuca sativa) und Zichorien
+(Cichorium spp.), frisch oder gekühlt:
+– Salate:
+– – Kopfsalat:
+– – – Eisbergsalat ohne Umblatt:
+
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -1570,15 +1605,9 @@ frei
 frei
 5.00
 
-Salate (Lactuca sativa) und Zichorien
-(Cichorium spp.), frisch oder gekühlt:
-– Salate:
-– – Kopfsalat:
-– – – Eisbergsalat ohne Umblatt:
-
-27
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -1639,10 +1668,6 @@ Zolltarifs
 – – Witloof-Zichorie (Cichorium intybus var.
 foliosum):
 
-28
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -1683,9 +1708,9 @@ frei
 
 frei
 
-0.632.313.211
+29
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -1747,6 +1772,10 @@ oder gekühlt:
 – – Rettiche (ausgenommen Meerrettich):
 90 50 – – – vom 16. Januar bis Ende Februar
 
+30
+
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -1786,9 +1815,9 @@ frei
 frei
 frei
 
-29
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -1851,10 +1880,6 @@ Hülsenfrüchte, auch ausgelöst, frisch oder gekühlt
 – – Schwertbohnen (sog. Piattoni- oder Cocobohnen)
 20 21 – – – vom 16. November bis 14. Juni
 
-30
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -1896,9 +1921,9 @@ frei
 frei
 frei
 
-0.632.313.211
+31
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -1957,6 +1982,8 @@ Andere Gemüse, frisch oder gekühlt:
 40 10 – – – vom 1. Januar bis 30. April
 – – – vom 1. Mai bis 31. Dezember:
 
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -2001,9 +2028,11 @@ frei
 frei
 – – – vom 1. Mai bis 31. Dezember:
 
-31
+32
 
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -2059,8 +2088,6 @@ Gartenmelde
 40 00
 51 00
 
-32
-
 Gemüse, vorläufig haltbar gemacht (z.B. durch
 Schwefeldioxid oder in Wasser mit Zusatz von
 Salz, Schwefeldioxid oder anderen vorläufig
@@ -2070,8 +2097,6 @@ konservierenden Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nich
 – Gurken und Cornichons
 – Pilze und Trüffeln
 – – Pilze der Gattung Agaricus
-
-Zollbehandlung EFTA
 
 Angewendeter
 präferenzieller
@@ -2115,9 +2140,9 @@ frei
 frei
 frei
 
-0.632.313.211
+33
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -2180,6 +2205,10 @@ angularis):
 33 19 – – – – andere
 – – – andere:
 
+34
+
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -2223,9 +2252,9 @@ frei
 frei
 frei
 
-33
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -2287,10 +2316,6 @@ getrocknet:
 40 00 – Avocadosbirnen
 50 00 – Guaven, Mangofrüchte und Mangostanen
 
-34
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -2333,9 +2358,9 @@ frei
 frei
 frei
 
-0.632.313.211
+35
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -2401,6 +2426,10 @@ Brugnolen und Nektarinen), Pflaumen (einschliesslich Zwetschgen) und Schlehen, f
 – – in anderer Packung:
 10 91 – – – vom 1. September bis 30. Juni
 
+36
+
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -2443,9 +2472,9 @@ frei
 3.00
 5.00
 
-35
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -2506,10 +2535,6 @@ ex10 00 – Erdbeeren, ohne Zusatz von Zucker oder anderen Süssstoffen, zur ind
 90 29 – – – andere
 90 90 – – andere
 
-36
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -2552,9 +2577,9 @@ frei
 frei
 frei
 
-0.632.313.211
+37
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -2646,6 +2671,10 @@ ex 50 29
 20 00
 0907. 0000
 
+38
+
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -2688,9 +2717,9 @@ frei
 frei
 frei
 
-37
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -2759,8 +2788,6 @@ poliert oder glasiert:
 10 91
 10 99
 
-38
-
 Buchweizen, Hirse und Kanariensaat; anderes
 Getreide
 – Kanariensaat
@@ -2778,8 +2805,6 @@ hitzebehandelt, auch geschält oder geschrotet:
 – – – andere
 – Geschält oder geschrotet:
 – – andere:
-
-Zollbehandlung EFTA
 
 Angewendeter
 präferenzieller
@@ -2823,9 +2848,9 @@ frei
 frei
 frei
 
-0.632.313.211
+39
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -2862,6 +2887,8 @@ Zolltarifs
 10 99
 20 90
 30 00
+
+40
 
 Samen, Früchte und Sporen, zur Aussaat:
 – Samen von Zuckerrüben:
@@ -2909,6 +2936,8 @@ weder genannt noch inbegriffen:
 oder Pflaumen
 – andere:
 
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -2952,9 +2981,9 @@ frei
 frei
 frei
 
-39
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -3020,10 +3049,6 @@ Zollkontingents von 500 Tonnen pro Jahr:
 – andere:
 – – andere
 
-40
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -3067,9 +3092,9 @@ frei
 frei
 frei
 
-0.632.313.211
+41
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -3119,6 +3144,8 @@ ex90 19
 ex90 28
 ex90 29
 
+42
+
 – Sesamöl und seine Fraktionen
 – – rohes Öl
 – – – anderes, zu technischen Zwecken
@@ -3141,6 +3168,8 @@ technischen Zwecken
 – – – – andere, zu technischen Zwecken
 – – Tungöl (Holzöl) und seine Fraktionen
 – – – andere
+
+Zollbehandlung EFTA
 
 Angewendeter
 präferenzieller
@@ -3183,9 +3212,9 @@ frei
 145.00
 155.20
 
-41
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -3248,10 +3277,6 @@ Walrat, auch raffiniert oder gefärbt
 1522. 00 00 Gerberfett (Degras); Rückstände aus der Verarbeitung von Fettstoffen oder von tierischen oder
 pflanzlichen Wachsen
 
-42
-
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -3291,9 +3316,9 @@ frei
 frei
 frei
 
-0.632.313.211
+43
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -3360,6 +3385,10 @@ Süssstoffen
 2008.
 Früchte und andere geniessbare Pflanzenteile, in
 
+44
+
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -3397,9 +3426,9 @@ frei
 frei
 frei
 
-43
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -3431,8 +3460,6 @@ Zolltarifs
 12 20
 19 30
 19 40
-
-44
 
 anderer Weise zubereitet oder haltbar gemacht,
 auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit weder
@@ -3482,8 +3509,6 @@ Süssstoffen: konzentriert
 Süssstoffen: konzentriert
 – Pampelmusen- oder Grapefruitsaft:
 
-Zollbehandlung EFTA
-
 Angewendeter
 präferenzieller
 Zollansatz
@@ -3523,9 +3548,9 @@ frei
 frei
 35.00
 
-0.632.313.211
+45
 
-Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
+0.632.313.211
 
 Nr. des
 Warenbezeichnung
@@ -3587,6 +3612,10 @@ Süssstoffen
 90 11 – – – – innerhalb des Zollkontingents
 (K-Nr. 21) eingeführt
 
+46
+
+Zollbehandlung EFTA
+
 Angewendeter
 präferenzieller
 Zollansatz
@@ -3629,9 +3658,9 @@ frei
 
 16.00
 
-45
-
 0.632.313.211
+
+Freihandelsabk. zwischen den EFTA-Staaten und Ägypten
 
 Nr. des
 Warenbezeichnung
@@ -3656,10 +3685,6 @@ anderen Süssstoffen:
 90 98 – – – – – auf der Grundlage von tropischen
 Früchten
 90 99 – – – – – andere
-
-46
-
-Zollbehandlung EFTA
 
 Angewendeter
 präferenzieller
@@ -3686,3 +3711,11 @@ frei
 
 frei
 frei
+
+47
+
+0.632.313.211
+
+48
+
+Zollbehandlung EFTA
