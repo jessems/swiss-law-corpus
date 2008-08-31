@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.121"
 title: "Verordnung über Vollzugszuständigkeiten im Bereich der Landwirtschaftsgesetzgebung des Bundes"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2389/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/2391/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/813"
 format: "pdf"
 ---
@@ -102,22 +102,23 @@ Gesundheit und Soziales (Amt für Verbraucherschutz) zuständig für die
 Kontrolle der Verwendung der geschützten Bezeichnungen im Rahmen
 seiner Kompetenzen nach der Lebensmittelgesetzgebung.
 § 6 3)
-Gestützt auf Art. 5 lit. b der Verordnung über die Kontrolle des Handels Handel mit Wein
-mit Wein vom 28. Mai 1997 4) ist das Departement Gesundheit und Soziales (Amt für Verbraucherschutz) zuständig für die Kontrolle der in der
-genannten Bestimmung aufgeführten Produzentengruppe.
 § 7
 1
 Für Verfügungen im Rahmen des Vollzugs der Landwirtschaftlichen Rechtsschutz
 Deklarationsverordnung, der Bio-Verordnung, der GUB/GGA-Verordnung und der Verordnung über die Kontrolle des Handels mit Wein gelten
 die Rechtsschutzbestimmungen gemäss § 11 der Verordnung über den
-Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Lebensmittelverordnung) vom 21. Juni 1995 5).
+Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Lebensmittelverordnung) vom 21. Juni 1995 4).
 2
 Für die übrigen Verfügungen gelten die Rechtsbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 6).
+VRPG) vom 9. Juli 1968 5).
 § 8
 Die Vollziehungsverordnung zum Bundesratsbeschluss über die Aus- Aufhebung
 bisherigen Rechts
-übung des Handels mit Wein vom 11. Januar 1945 7) wird aufgehoben.
+übung des Handels mit Wein vom 11. Januar 1945 6) wird aufgehoben.
+§ 9
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
+Inkrafttreten
+am 1. Oktober 2003 in Kraft.
 
 1) Fassung
 
@@ -125,25 +126,11 @@ gemäss Ziffer 34 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 770).
 2) SR 910.12
-3) Fassung gemäss Ziffer 34 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 770).
-4) SR 916.146
-5) SAR 361.111
-6) SAR 271.100
-7) AGS Bd. 3 S. 340; Bd. 6 S. 524 (SAR 965.351)
+3) Aufgehoben durch Ziff. II./2. der Verordnung über den Weinbau
+(Weinbauverordnung) vom 25. Juni 2008, in Kraft seit 1. September 2008 (AGS
+2008 S. 287).
+4) SAR 361.111
+5) SAR 271.100
+6) AGS Bd. 3 S. 340; Bd. 6 S. 524 (SAR 965.351)
 
 3
-
-910.121
-
-Publikation und
-Inkrafttreten
-
-4
-
-Landwirtschaftliche Zuständigkeits-Verordnung
-
-§ 9
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. Oktober 2003 in Kraft.
