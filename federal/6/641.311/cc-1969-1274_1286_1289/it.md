@@ -4,8 +4,8 @@ sr: "641.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289"
 title: "Ordinanza del 15 dicembre 1969 sull'imposizione del tabacco"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-1274_1286_1289-20070501-it-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-1274_1286_1289-20080901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’imposizione del tabacco
 
 641.311
 
-del 15 dicembre 1969 (Stato 1° maggio 2007)
+del 15 dicembre 1969 (Stato 1° settembre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 della legge federale del 21 marzo 19691 sull’imposizione
@@ -69,7 +69,7 @@ RU 1969 1289
 1
 RS 641.31
 2
-RS 632.10, Allegato
+RS 632.10, All.
 3
 Nuovo testo giusta il n. I dell’O del 30 nov. 1987, in vigore dal 1° gen. 1988
 (RU 1987 2479).
@@ -86,16 +86,19 @@ Imposte
 b.
 
 toscani, ovverosia sigari a forma di doppio tronco di cono, senza sottofascia,
-non pressati, di Kentucky o tabacchi analoghi, con interno fermentato in fastelli, i quali, a fabbricazione finita, sono sottoposti a una fermentazione ulteriore;
+non pressati, di Kentucky o tabacchi analoghi, con interno fermentato in
+fastelli, i quali, a fabbricazione finita, sono sottoposti a una fermentazione
+ulteriore;
 
 c.
 
 i Virginia, vale a dire i sigari di formato lungo e sottile, composti di tabacchi
-Virginia, Kentucky o analoghi, che hanno dapprima subito un bagno di estrazione, non pressati, il cui bocchino è di paglia, o di succedanei della paglia, ed è inserito all’atto della confezione del ripieno.
+Virginia, Kentucky o analoghi, che hanno dapprima subito un bagno di
+estrazione, non pressati, il cui bocchino è di paglia, o di succedanei della
+paglia, ed è inserito all’atto della confezione del ripieno.
 
 3 Per tabacco trinciato s’intendono le foglie di tabacco naturale o omogeneizzato,
-trinciate o frammentate in altro modo, pronte al consumo e destinate ad essere
-utilizzate come tabacco da pipa o per la preparazione di sigarette arrotolate a mano,
+trinciate o frammentate in altro modo, pronte al consumo e destinate ad essere utilizzate come tabacco da pipa o per la preparazione di sigarette arrotolate a mano,
 anche con l’aggiunta di costole di tabacco, di succedanei del tabacco, di sostanze di
 concia o d’aromatizzazione. Il tabacco trinciato d’una larghezza fino a 1,2 mm è
 considerato trinciato fino secondo l’articolo 16 capoverso 2 lettera b della legge.5
@@ -119,12 +122,8 @@ della tariffa d’uso, come anche i foglietti e i tubetti di tabacco omogeneizza
 
 sono utilizzati come il tabacco o i tabacchi manufatti, anche se non devono essere
 accesi per il consumo.9
-Art. 4
 
-Imballaggi d’assortimenti e imballaggi speciali
-
-Sono considerati imballaggi d’assortimenti quelli contenenti tabacchi manufatti di
-sorte diverse o di diverse categorie di prezzo, o ancora di marche commerciali diver5
+5
 6
 7
 8
@@ -144,9 +143,14 @@ Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996 (RU 1
 
 Imposizione del tabacco – O
 
+Art. 4
+
 641.311
 
-sificate. Sono considerati imballaggi speciali quelli che, riguardo alla quantità contenuta o alla presentazione, differiscono dagli imballaggi utilizzati abitualmente nel
+Imballaggi d’assortimenti e imballaggi speciali
+
+Sono considerati imballaggi d’assortimenti quelli contenenti tabacchi manufatti di
+sorte diverse o di diverse categorie di prezzo, o ancora di marche commerciali diversificate. Sono considerati imballaggi speciali quelli che, riguardo alla quantità contenuta o alla presentazione, differiscono dagli imballaggi utilizzati abitualmente nel
 commercio.
 
 Capitolo I: Esenzione dall’imposta
@@ -162,9 +166,7 @@ doganale, sono ammessi in franchigia di diritti doganali;
 
 b.
 
-la carta da sigarette per reclames o campioni resa impropria alla
-fabbricazione di sigarette mediante perforazione o incollamento su fogli di
-campione, oppure in altro modo.
+la carta da sigarette per reclames o campioni resa impropria alla fabbricazione di sigarette mediante perforazione o incollamento su fogli di campione, oppure in altro modo.
 
 Capitolo II: Riscossione dell’imposta
 I. Riscossione dell’imposta sui tabacchi manufatti
@@ -188,18 +190,14 @@ dell’avvolgimento longitudinale attorno a quest’ultimo.
 
 sti dei prezzi al minuto diversificati, il tasso d’imposta è stabilito secondo il prezzo
 più elevato.
-3bis Se un prodotto secondo l’articolo 3 capoverso 4 lettera b permette d’ottenere
-diverse unità per il consumo, ognuna di esse è determinante ai fini dell’imposizione.12
 
 10
 11
-12
 
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
 (RU 1996 590).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
 (RU 1996 590).
-Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996 (RU 1996 590).
 
 3
 
@@ -207,6 +205,8 @@ Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996 (RU 1
 
 Imposte
 
+3bis Se un prodotto secondo l’articolo 3 capoverso 4 lettera b permette d’ottenere
+diverse unità per il consumo, ognuna di esse è determinante ai fini dell’imposizione.12
 4 La Direzione generale delle dogane comunica per scritto ai fabbricanti e agli im-
 
 portatori il tasso d’imposta da essa stabilito.
@@ -228,9 +228,9 @@ minuto che sarebbe stabilito per la loro vendita in Svizzera.
 
 essere allegati alla dichiarazione o inoltrati entro il 15 di ogni mese.14
 4 Qualora la dichiarazione d’imposta non concordi con i documenti giustificativi,
-
 non risulti compilata conformemente alle prescrizioni o contenga dati insufficienti o
 equivoci, essa è restituita per essere completata.
+
 Art. 8
 
 Misure di controllo
@@ -250,19 +250,15 @@ vista di fascette applicate dal fabbricante prima della vendita.
 2 La carta da sigarette in foglietti o tubetti, importata dall’estero, deve già essere
 
 provvista di fascette al momento in cui la persona soggetta all’obbligo di dichiarazione presenta la dichiarazione doganale.15
-Art. 10
 
-Acquisto delle fascette
-
-1 Le fascette sono rilasciate per le bustine di foglietti e i pacchetti di tubetti o di
-
-rotoli da 50 e 100 pezzi. Se un imballaggio per la vendita al minuto di tubetti,
+12
 13
 14
 15
 
 4
 
+Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996 (RU 1996 590).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
 (RU 1996 590).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
@@ -272,9 +268,16 @@ Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 
 Imposizione del tabacco – O
 
+Art. 10
+
 641.311
 
-quadernetti o rotoli contiene un numero di foglietti non divisibile per 50, è determinante per l’imposta il numero arrotondato alla cinquantina superiore.16
+Acquisto delle fascette
+
+1 Le fascette sono rilasciate per le bustine di foglietti e i pacchetti di tubetti o di
+
+rotoli da 50 e 100 pezzi. Se un imballaggio per la vendita al minuto di tubetti, quadernetti o rotoli contiene un numero di foglietti non divisibile per 50, è determinante
+per l’imposta il numero arrotondato alla cinquantina superiore.16
 2 Le ordinazioni delle fascette devono essere fatte alla Direzione generale delle
 
 dogane. Nel traffico postale, nel traffico turistico e in quello di confine, le fascette
@@ -292,9 +295,8 @@ Art. 1118
 
 Apposizione delle fascette
 
-La fascetta deve essere incollata sui libretti contenenti i foglietti, sui pacchetti
-contenenti i tubetti o i rotoli in modo che non si possa né toglierla, né prelevare
-foglietti e tubetti senza romperla.
+La fascetta deve essere incollata sui libretti contenenti i foglietti, sui pacchetti contenenti i tubetti o i rotoli in modo che non si possa né toglierla, né prelevare foglietti
+e tubetti senza romperla.
 Art. 12
 
 Fascette danneggiate
@@ -314,15 +316,6 @@ dichiarazioni d’importazione, oltre alle indicazioni richieste per l’imposiz
 19
 20
 
-a.
-
-per il tabacco greggio: la sorte, l’impiego e il condizionamento;
-
-b.
-
-per i tabacchi manufatti: la sorte e le marche come anche il peso effettivo e il
-prezzo al minuto per i prodotti di ciascuna marca; inoltre, per i sigari e le sigarette, il numero dei pezzi e il peso effettivo di 1000 pezzi;
-
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
 (RU 1996 590).
 Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
@@ -340,6 +333,16 @@ Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 
 Imposte
 
+a.
+
+per il tabacco greggio: la sorte, l’impiego e il condizionamento;
+
+b.
+
+per i tabacchi manufatti: la sorte e le marche come anche il peso effettivo e il
+prezzo al minuto per i prodotti di ciascuna marca; inoltre, per i sigari e le
+sigarette, il numero dei pezzi e il peso effettivo di 1000 pezzi;
+
 c.21 per la carta da sigarette pronta per il consumo: il numero di quadernetti, di
 pacchetti di tubetti o di rotoli, come anche il numero di foglietti o di tubetti
 contenuti in ciascun imballaggio.
@@ -349,8 +352,8 @@ avvolge.
 IV.22 Provvigione di riscossione
 Art. 13a
 L’Amministrazione delle dogane riceve il 2,5 per cento degli introiti complessivi
-(proventi lordi) a titolo di indennità per le spese derivanti dall’esecuzione della
-legge federale del 21 marzo 1969 sull’imposizione del tabacco.
+(proventi lordi) a titolo di indennità per le spese derivanti dall’esecuzione della legge
+federale del 21 marzo 1969 sull’imposizione del tabacco.
 
 Capitolo III:23 Rimborso dell’imposta; indennità
 Art. 14
@@ -371,15 +374,12 @@ Domande di rimborso
 1 Il rimborso dell’imposta, conformemente all’articolo 24 capoverso 1 della legge,
 
 dev’essere chiesto dal fabbricante alla Direzione generale delle dogane entro i termini seguenti:
-a.26 per i tabacchi manufatti e la carta da sigarette esportati: un anno a contare
-dall’imposizione all’esportazione;
 
 21
 22
 23
 24
 25
-26
 
 6
 
@@ -392,13 +392,13 @@ Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
 
 Imposizione del tabacco – O
 
 641.311
 
+a.26 per i tabacchi manufatti e la carta da sigarette esportati: un anno a contare
+dall’imposizione all’esportazione;
 b.
 
 per i tabacchi manufatti e la carta da sigarette che si trovano ancora presso il
@@ -408,7 +408,8 @@ nell’articolo 24 capoverso 1 lettera b della legge;
 c.
 
 per i tabacchi manufatti e le carte da sigarette che sono stati evidentemente
-distrutti o resi inutilizzabili, sia per forza maggiore sia fortuitamente; un mese a contare dal momento dell’accertamento del danno.
+distrutti o resi inutilizzabili, sia per forza maggiore sia fortuitamente; un
+mese a contare dal momento dell’accertamento del danno.
 
 2 In via eccezionale, la Direzione generale delle dogane può concedere il rimborso
 
@@ -433,7 +434,7 @@ tata all’avente diritto.
 
 l’imposta da terzi.
 
-...
+…
 Art. 1729
 
 Capitolo IV: Prescrizioni di commercio
@@ -445,13 +446,13 @@ Vigilanza sul commercio all’ingrosso e al minuto
 
 sigarette in foglietti o in tubi sottostanno alla vigilanza della Direzione generale delle
 dogane, in quanto tale vigilanza sia necessaria per garantire la riscossione dei diritti
-doganali e dell’imposta, come anche per assicurare l’esecuzione di altre disposizioni
-della legge e della presente ordinanza.
-
+26
 27
 28
 29
 
+Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. 25 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
@@ -464,6 +465,8 @@ Abrogato dal n. I dell’O del 18 dic. 1995 (RU 1996 590).
 
 Imposte
 
+doganali e dell’imposta, come anche per assicurare l’esecuzione di altre disposizioni
+della legge e della presente ordinanza.
 2 Per tale scopo, i grossisti e i dettaglianti di tabacchi manufatti e di carta da sigarette
 
 devono fornire alla Direzione generale delle dogane tutte le informazioni e i documenti d’affari richiesti. Inoltre, la Direzione generale delle dogane ha facoltà di far
@@ -502,20 +505,10 @@ due organizzazioni.
 
 zione, il presidente decide irrevocabilmente.
 
-II.31 Conteggio del raccolto e controllo
-Art. 22
-
-Bollettini di ricezione
-
-La commissione allestisce per ciascuna delle partite di tabacco tassata un bollettino
-di ricezione sul quale iscrive il nome del coltivatore, la varietà, il prezzo e il peso
 30
-31
 
 8
 
-Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
-(RU 1996 590).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
 (RU 1996 590).
 
@@ -523,6 +516,13 @@ Imposizione del tabacco – O
 
 641.311
 
+II.31 Conteggio del raccolto e controllo
+Art. 22
+
+Bollettini di ricezione
+
+La commissione allestisce per ciascuna delle partite di tabacco tassata un bollettino
+di ricezione sul quale iscrive il nome del coltivatore, la varietà, il prezzo e il peso
 netto del tabacco. I bollettini vanno firmati dal presidente e, a richiesta, inoltrati per
 il controllo alla Direzione generale delle dogane. Le ricapitolazioni concernenti il
 raccolto, contenenti le indicazioni in merito alla superficie coltivata e alla varietà
@@ -562,16 +562,12 @@ Art. 24
 1 I fabbricanti e gli importatori di sigarette destinate al mercato interno versano un
 contributo di 0,13 centesimi per sigaretta al fondo della Società cooperativa per
 l’acquisto del tabacco indigeno istituito per il cofinanziametno del tabacco indigeno.
-2 Il contributo è calcolato in base alle quantità indicate nella dichiarazione d’imposta
 
-o nella dichiarazione doganale e è dovuto conformemente alle disposizioni applicabili all’imposta sul tabacco.
-3 All’atto della fissazione dei prezzi per i fabbricanti ci si può fondare sui prezzi
-
-medi dei tabacchi greggi importati per la fabbricazione di sigarette o di tabacco da
-pipa destinati al mercato interno, calcolati su un periodo di diversi anni.
-
+31
 32
 
+Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996
+(RU 1996 590).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1996, in vigore dal 1° mar. 1997
 (RU 1997 376).
 
@@ -580,6 +576,14 @@ Nuovo testo giusta il n. I dell’O del 18 dic. 1996, in vigore dal 1° mar. 199
 641.311
 
 Imposte
+
+2 Il contributo è calcolato in base alle quantità indicate nella dichiarazione d’imposta
+
+o nella dichiarazione doganale e è dovuto conformemente alle disposizioni applicabili all’imposta sul tabacco.
+3 All’atto della fissazione dei prezzi per i fabbricanti ci si può fondare sui prezzi
+
+medi dei tabacchi greggi importati per la fabbricazione di sigarette o di tabacco da
+pipa destinati al mercato interno, calcolati su un periodo di diversi anni.
 
 IV. Collaborazione di organi
 Art. 25
@@ -608,6 +612,11 @@ rimunerare adeguatamente la collaborazione degli organi della FAPTA e della
 SOTA.
 3 L’indennità da versare conformemente al capoverso 2 è ridotta come segue, rispettivamente soppressa a partire dal raccolto 2001:
 
+33
+34
+
+10
+
 a.
 
 per i raccolti 1997 e 1998 al 75 per cento;
@@ -615,6 +624,14 @@ per i raccolti 1997 e 1998 al 75 per cento;
 b.
 
 per i raccolti 1999 e 2000 al 50 per cento.34
+
+Nuovo testo giusta il n. I 5 dell’O del 14 dic. 1992 concernente la riduzione di aiuti
+finanziari e di indennità [RU 1993 331].
+Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996 (RU 1996 590).
+
+Imposizione del tabacco – O
+
+641.311
 
 Capitolo VI: Fondo per la prevenzione del tabagismo35
 Art. 2736
@@ -625,25 +642,6 @@ Finanziamento
 
 tassa di 0,13 centesimi per sigaretta su un fondo per la prevenzione del tabagismo,
 gestito da un organismo di prevenzione.
-
-33
-34
-35
-36
-
-10
-
-Nuovo testo giusta il n. I 5 dell’O del 14 dic. 1992 concernente la riduzione di aiuti
-finanziari e di indennità [RU 1993 331].
-Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° mar. 1996 (RU 1996 590).
-Nuovo testo giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2465).
-Abrogato dall’art. 4 cpv. 1 dell’O del 15 mag. 1974 che modifica la riduzione d’imposta
-in favore dei fabbricanti di sigari e di tabacco trinciato [RU 1974 1021]. Nuovo testo giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2465).
-
-Imposizione del tabacco – O
-
-641.311
-
 2 La tassa è calcolata sulla base dei quantitativi indicati nella dichiarazione fiscale o
 
 doganale ed è versata conformemente alle disposizioni vigenti per l’imposta sul
@@ -653,15 +651,6 @@ Art. 29 a 3238
 
 Capitolo VII:39 Disposizioni finali
 Art. 32a40
-
-Disposizioni transitorie relative alla modifica del 2 luglio 2003
-
-Sino all’entrata in vigore di un’ordinanza concernente il fondo per la prevenzione
-del tabagismo, la tassa di prevenzione di cui all’articolo 27 è riscossa e versata su un
-fondo transitorio destinato alla successiva alimentazione del fondo per la prevenzione del tabagismo. Il fondo transitorio è gestito dal Dipartimento federale
-dell’interno/Ufficio federale della sanità pubblica (UFSP) in collaborazione con il
-Dipartimento federale della difesa, della protezione della popolazione e dello
-sport/Ufficio federale dello sport (UFSPO).
 Art. 33
 
 Entrata in vigore
@@ -675,17 +664,18 @@ l’ordinanza del 30 dicembre 194741 concernente l’imposizione sul tabacco;
 
 2.
 
-il decreto del Consiglio federale del 27 ottobre 195042 concernente il
-rimborso dei dazi e della tassa di fabbricazione sulle costole di tabacco;
+il decreto del Consiglio federale del 27 ottobre 195042 concernente il rimborso dei dazi e della tassa di fabbricazione sulle costole di tabacco;
 
 3.
 
-il decreto del Consiglio federale del 22 ottobre 195243 concernente il
-rimborso dei diritti fiscali sull’acqua di tabacco impiegata nella fabbricazione di nicotina.
+il decreto del Consiglio federale del 22 ottobre 195243 concernente il rimborso dei diritti fiscali sull’acqua di tabacco impiegata nella fabbricazione di
+nicotina.
 
 3 Le disposizioni abrogate restano applicabili a tutti i fatti occorsi durante la loro
 
 validità.
+35
+36
 
 37
 38
@@ -695,11 +685,16 @@ validità.
 42
 43
 
+Nuovo testo giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2465).
+Abrogato dall’art. 4 cpv. 1 dell’O del 15 mag. 1974 che modifica la riduzione d’imposta
+in favore dei fabbricanti di sigari e di tabacco trinciato [RU 1974 1021]. Nuovo testo
+giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2465).
 Abrogato dall’art. 4 cpv. 1 dell’O del 15 mag. 1974 che modifica la riduzione d’imposta
 in favore dei fabbricanti di sigari e di tabacco trinciato [RU 1974 1021].
 Abrogati dal n. I dell’O del 2 lug. 2003 (RU 2003 2465).
 Originario avanti art. 33.
-Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2465).
+Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2465). Abrogato dal n. II dell’O del
+18 giu. 2008, con effetto dal 1° set. 2008 (RU 2008 3159).
 [CS 6 234; RU 1952 924, 1954 521, 1957 325, 1958 303 1508, 1959 1684, 1962 483,
 1965 1258, 1967 1354]
 Non pubblicato nella RU

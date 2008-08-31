@@ -4,8 +4,8 @@ sr: "641.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289"
 title: "Ordonnance du 15 décembre 1969 sur l'imposition du tabac"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-1274_1286_1289-20070501-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-1274_1286_1289-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ réglant l’imposition du tabac
 
 641.311
 
-du 15 décembre 1969 (Etat le 1er mai 2007)
+du 15 décembre 1969 (Etat le 1er septembre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 48 de la loi fédérale du 21 mars 1969 sur l’imposition du tabac1,
@@ -167,7 +167,8 @@ douanière, sont admis en franchise de droits de douane;
 
 b.
 
-le papier à cigarettes pour réclames ou échantillons, rendu impropre à la fabrication de cigarettes par perforation, collage sur des cartes d’échantillons
+le papier à cigarettes pour réclames ou échantillons, rendu impropre à la
+fabrication de cigarettes par perforation, collage sur des cartes d’échantillons
 ou d’une autre manière.
 
 Chapitre II Perception de l’impôt
@@ -180,7 +181,8 @@ Fixation du taux d’impôt et calcul de l’impôt10
 
 fabricants et les importateurs de tabacs manufacturés doivent, à chaque demande de
 la Direction générale des douanes, annoncer à celle-ci sur formule officielle les prix
-de vente au détail de toutes les marques de produits qu’ils fabriquent ou qu’ils importent et, pour les cigares et les cigarettes, les poids moyens par 1000 pièces (à
+de vente au détail de toutes les marques de produits qu’ils fabriquent ou qu’ils
+importent et, pour les cigares et les cigarettes, les poids moyens par 1000 pièces (à
 l’humidité normale de stockage). Si ces poids ou ces prix sont modifiés par la suite
 et entraînent la fixation d’un autre taux d’impôt, ou si on introduit de nouvelles
 marques, la Direction générale des douanes doit en être avisée avant que la marchandise soit mise sur le marché. La Direction générale des douanes peut exiger que
@@ -207,11 +209,10 @@ Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1
 Impôts
 
 3bis Si un produit selon l’art. 3, al. 4, let. b, permet d’obtenir plusieurs unités pour la
-consommation, chacune d’entre elles doit être considérée séparément pour
-l’imposition.12
-4 La Direction générale des douanes communique par écrit aux fabricants et aux im-
+consommation, chacune d’entre elles doit être considérée séparément pour l’imposition.12
+4 La Direction générale des douanes communique par écrit aux fabricants et aux
 
-portateurs le taux d’impôt qu’elle a fixé.
+importateurs le taux d’impôt qu’elle a fixé.
 Art. 7
 
 Obligation de déclarer
@@ -307,14 +308,12 @@ III. Taxation à l’importation18
 Art. 13
 1 Les déclarations d’importation doivent mentionner notamment, outre les indications requises pour le placement sous régime douanier:19
 
-a.
 15
 16
 17
 18
 19
 
-pour le tabac brut: la variété, l’emploi et le conditionnement;
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er mars 1996
 (RO 1996 590).
 Nouvelle teneur selon le ch. 25 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
@@ -329,9 +328,14 @@ en vigueur depuis le 1er mai 2007 (RS 631.01).
 5
 
 641.311
-b.
 
 Impôts
+
+a.
+
+pour le tabac brut: la variété, l’emploi et le conditionnement;
+
+b.
 
 pour les tabacs manufacturés: la sorte et les marques ainsi que le poids effectif et le prix de détail pour les produits de chaque marque; en outre, pour les
 cigares et cigarettes, le nombre de pièces et le poids effectif par 1000 pièces;
@@ -370,7 +374,6 @@ Demande de remboursement
 demandé par le fabricant à la Direction générale des douanes, dans les délais suivants:
 a.24 tabacs manufacturés et papiers à cigarettes exportés: une année à compter de
 la taxation à l’exportation;
-
 20
 21
 22
@@ -395,8 +398,9 @@ Imposition du tabac – O
 
 b.
 
-tabacs manufacturés et papiers à cigarettes qui se trouvent encore chez le fabricant ou que ce dernier retire du marché: délai prévu à l’art. 24, al. 1, let. b,
-de la loi;
+tabacs manufacturés et papiers à cigarettes qui se trouvent encore chez le
+fabricant ou que ce dernier retire du marché: délai prévu à l’art. 24, al. 1,
+let. b, de la loi;
 
 c.
 
@@ -426,7 +430,7 @@ l’ayant droit ou porté au crédit de son compte.
 
 l’impôt doit être supporté par un tiers.
 
-...
+…
 Art. 1727
 
 Chapitre IV Prescriptions de commerce
@@ -638,22 +642,17 @@ Financement
 
 redevance de 0,13 centime par cigarette dans un fonds de prévention du tabagisme,
 géré par une organisation de prévention.
-2 La redevance est calculée sur la base des quantités indiquées dans la déclaration
+2
 
-fiscale ou de douane, et est acquittée selon les mêmes modalités que l’impôt sur le
-tabac.
-Art. 2836
-Art. 29 à 3237
+La redevance est calculée sur la base des quantités indiquées dans la déclaration
+fiscale ou dans la déclaration en douane, et est acquittée selon les mêmes modalités
+que l’impôt sur le tabac.36
 
-Chapitre VII38 Dispositions finales
-Art. 32a39
+Art. 2837
+Art. 29 à 3238
 
-Dispositions transitoires de la modification du 2 juillet 2003
-
-Jusqu’à l’entrée en vigueur d’une ordonnance sur le fonds de prévention du tabagisme, la redevance de prévention prévue à l’art. 27 est perçue et versée dans un
-fonds transitoire qui alimentera après coup le fonds de prévention du tabagisme. Le
-fonds transitoire est géré par le DFI (OFSP) en collaboration avec le DDPS
-(OFSPO).
+Chapitre VII39 Dispositions finales
+Art. 32a40
 Art. 33
 
 Entrée en vigueur
@@ -662,7 +661,6 @@ Entrée en vigueur
 2 Sont abrogées, dès l’entrée en vigueur de la présente ordonnance, toutes les dispo-
 
 sitions contraires, notamment:
-1.
 
 34
 35
@@ -672,42 +670,50 @@ sitions contraires, notamment:
 38
 39
 40
+41
+42
 
-l’ordonnance du 30 décembre 194740 réglant l’imposition du tabac;
+1.
+
+l’ordonnance du 30 décembre 194741 réglant l’imposition du tabac;
+
+2.
+
+l’arrêté du Conseil fédéral du 27 octobre 195042 concernant le remboursement du droit de douane et de la taxe de fabrication frappant les côtes de
+tabac;
 
 Nouvelle teneur selon le ch. I de l’O du 2 juillet 2003 (RO 2003 2465).
-Abrogé par l’art. 4 al. 1 de l’O du 15 mai 1974 modifiant les réductions d’impôt accordées aux fabricants de cigares et de tabac à pipe [RO 1974 1021]. Nouvelle teneur selon le
-ch. I de l’O du 2 juillet 2003 (RO 2003 2465).
-Abrogé par l’art. 4 al. 1 de l’O du 15 mai 1974 modifiant les réductions d’impôt accordées aux fabricants de cigares et de tabac à pipe [RO 1974 1021].
+Abrogé par l’art. 4 al. 1 de l’O du 15 mai 1974 modifiant les réductions d’impôt
+accordées aux fabricants de cigares et de tabac à pipe [RO 1974 1021]. Nouvelle teneur
+selon le ch. I de l’O du 2 juillet 2003 (RO 2003 2465).
+Nouvelle teneur selon le ch. II de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3159).
+Abrogé par l’art. 4 al. 1 de l’O du 15 mai 1974 modifiant les réductions d’impôt
+accordées aux fabricants de cigares et de tabac à pipe [RO 1974 1021].
 Abrogés par le ch. I de l’O du 2 juillet 2003 (RO 2003 2465).
 Anciennement avant art. 33.
-Introduit par le ch. I de l’O du 2 juillet 2003 (RO 2003 2465).
+Introduit par le ch. I de l’O du 2 juillet 2003 (RO 2003 2465). Abrogé par le ch. II de l’O
+du 18 juin 2008, avec effet au 1er sept. 2008 (RO 2008 3159).
 [RS 6 232; RO 1952 928, 1954 635, 1957 312, 1958 297 1500, 1959 1684, 1962 469,
 1965 1270, 1967 1360]
+Non publié au RO.
 
 11
 
 641.311
+3.
 
 Impôts
 
-2.
-
-l’arrêté du Conseil fédéral du 27 octobre 195041 concernant le remboursement du droit de douane et de la taxe de fabrication frappant les côtes de tabac;
-
-3.
-
-l’arrêté du Conseil fédéral du 22 octobre 195242 concernant le remboursement des droits fiscaux frappant la sauce de tabac utilisée à la fabrication de
+l’arrêté du Conseil fédéral du 22 octobre 195243 concernant le remboursement des droits fiscaux frappant la sauce de tabac utilisée à la fabrication de
 nicotine.
 
 3 Les dispositions abrogées restent applicables à tous les faits qui se sont produits
 
 durant leur validité.
 
-41
-42
+43
 
 12
 
-Non publié au RO.
 Non publié au RO.
