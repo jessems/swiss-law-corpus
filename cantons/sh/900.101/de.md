@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "900.101"
 title: "Verordnung zum Wirtschaftsförderungsgesetz"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/73927/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/73929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14631"
 format: "pdf"
 ---
@@ -104,7 +104,7 @@ Bürgschaften für längstens acht Jahre;
 Zinskostenzuschüssen für höchstens fünf Jahre;
 Darlehen für höchstens fünf Jahre;
 Beiträgen zur Ermässigung von Gebühren und Tarifen;
-Beiträgen zur wesentlichen Verbesserung der Rahmenbedingungen. 4)
+… 6)
 
 2 Die Förderungsbeiträge werden pro Vorhaben beschränkt auf:
 
@@ -209,3 +209,5 @@ Amtsblatt 1999, S. 281
 2002 (Amtsblatt 2001, S. 1930).
 5) Fassung gemäss RRB vom 9. Mai 2006, in Kraft getreten am 1. Mai 2006
 (Amtsblatt 2006, S. 679).
+6) Aufgehoben durch RRB vom 26. August 2008, in Kraft getreten am 1.
+September 2008 (Amtsblatt 2008, S. 1211).
