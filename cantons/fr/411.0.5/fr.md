@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.5"
 title: "Dekret über die Finanzierung und den Betrieb der Anschlussklassen und der schulinternen Massnahmen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/18356/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/18359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4293"
 format: "pdf"
 ---
@@ -14,7 +14,10 @@ Décret
 du 13 décembre 2005
 
 relatif au fonctionnement et au financement des classes
-relais et des mesures internes aux établissements scolaires
+relais et des mesures internes aux établissements scolaires 1)
+1) Prorogé jusqu’à l’entrée en vigueur de la nouvelle loi scolaire par la loi du
+
+8.10.2008.
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d’Etat du 31 octobre 2005 ;
@@ -45,12 +48,11 @@ enfantine, l'école primaire et l'école du cycle d'orientation (loi scolaire).
 2 Pour les actions conduites en leur sein, les établissements scolaires
 peuvent, en lieu et place d’une décharge d’enseignement, augmenter la
 dotation horaire du personnel socio-éducatif engagé pour eux par les
-communes. Les coûts supplémentaires qui en découlent font partie des
-
+communes. Les coûts supplémentaires qui en découlent font partie des frais
 1
 
 411.0.5
-frais répartis entre l’Etat et les communes, au sens de l’article 94 de la loi
+répartis entre l’Etat et les communes, au sens de l’article 94 de la loi
 scolaire.
 Art. 3
 L’Etat paie les frais mentionnés à l’article 2 et récupère les montants dus
@@ -68,8 +70,8 @@ Le placement d’un élève dans une classe relais relève de la compétence de
 l’inspection des écoles du cycle d’orientation. La décision est sujette à
 recours, conformément à l’article 113 de la loi scolaire.
 Art. 6
-La surveillance des classes relais est confiée à la Direction, qui l’exerce
-par l’intermédiaire de l’inspection des écoles du cycle d’orientation.
+La surveillance des classes relais est confiée à la Direction, qui l’exerce par
+l’intermédiaire de l’inspection des écoles du cycle d’orientation.
 Art. 7
 Ce décret entre en vigueur le 1er janvier 2006 et expire le 31 août 2008.
 
