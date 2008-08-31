@@ -3,18 +3,18 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119652/de"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/119655/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
 
-Verordnung zum Sozialhilfegesetz
+Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
 Verordnung
-zum Sozialhilfegesetz
+zum Sozialhilfegesetz (SHV)14
 (vom 21. Oktober 1981)1
 Der Regierungsrat beschliesst:
 A. Behörden und ihre Aufgaben
@@ -37,8 +37,7 @@ II. Bezirksrat
 die Fürsorgesich nach dem Gemeindegesetz2.
 behörden
 2 Die vom Bezirksrat nach dem Gesetz betreffend die Organisation
-3
-der Bezirksbehörden bestellten Referenten überprüfen mindestens
+der Bezirksbehörden3 bestellten Referenten überprüfen mindestens
 alle zwei Jahre die Hilfstätigkeit der Fürsorgebehörden. Sie sind
 berechtigt, Hilfeempfänger zu besuchen.
 § 5. 1 Die der Aufsicht im Sinne von § 8 Abs. 3 des Sozialhilfe- Heimaufsicht
@@ -46,13 +45,13 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 1. 07 - 55
+1. 10. 08 - 62
 
 1
 
 851.11
 
-Verordnung zum Sozialhilfegesetz
+Verordnung zum Sozialhilfegesetz (SHV)
 
 Behebung
 von Mängeln
@@ -105,7 +104,7 @@ einer persönlichen Notlage Beratung und Betreuung brauchen.
 
 2
 
-Verordnung zum Sozialhilfegesetz
+Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
@@ -137,13 +136,13 @@ I. Art und Umfang
 Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner des Hilfesuchenden
 Familienangehörigen nicht ausreichen.
 
-1. 1. 07 - 55
+1. 10. 08 - 62
 
 3
 
 851.11
 
-Verordnung zum Sozialhilfegesetz
+Verordnung zum Sozialhilfegesetz (SHV)
 
 2 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen
 a. der hilfesuchenden Person,
@@ -151,14 +150,18 @@ b. des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners di
 3 Von der Verwendung des Vermögens kann abgesehen werden,
 soweit dadurch für die hilfesuchende Person und ihre Angehörigen
 eine Härte entstünde.
+4 Führt eine hilfesuchende Person den Haushalt für nicht mit wirtschaftlicher Hilfe unterstützte Personen, wird ihr eine angemessene
+Entschädigung für die Haushaltsführung als Einkommen angerechnet.
+Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Personen zu berücksichtigen. Bei
+nicht unterstützten unmündigen Kindern wird nur deren Erwerbseinkommen berücksichtigt.13
 
 Soziales
 Existenzminimum
 
-§ 17.10 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
-der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in
-der Fassung vom Dezember 2004. Vorbehalten bleiben begründete
-Abweichungen im Einzelfall.
+§ 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
+der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien*) in
+der Fassung der 4. überarbeiteten Ausgabe April 2005 mit den Ergänzungen 12/05 und 12/07. Vorbehalten bleiben begründete Abweichungen
+im Einzelfall.14
 2 Nicht zur Anwendung gelangt die in den SKOS-Richtlinien vorgesehene Teuerungsanpassung. Über diese entscheidet jeweils der
 Regierungsrat.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung der SKOS-Richtlinien.
@@ -178,6 +181,16 @@ a. Zweck
 § 19. 1 Mit der Gutsprache verpflichtet sich die zuständige
 Behörde, die Kosten notwendiger Leistungen zu übernehmen, soweit
 dafür keine Kostendeckung besteht.
+
+* Bezugsquelle: Schweizerische Konferenz für Sozialhilfe, Monbijoustrasse 22,
+Postfach, 3000 Bern 14. Einsicht in die Richtlinien unter www.skos.ch.
+
+4
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
 2 Subsidiäre Gutsprache wird erteilt, wenn zu erwarten ist, dass die
 Kosten anderweitig gedeckt werden können. Der Gesuchsteller ist in
 diesem Fall weiterhin verpflichtet, sich um eine Kostendeckung zu
@@ -187,20 +200,11 @@ besteht kein Anspruch auf Kostenübernahme. Vorbehalten bleiben
 besondere Vereinbarungen zwischen der zuständigen Fürsorgestelle
 und den Leistungserbringern.9
 
-b. Gesuche im
+§ 20. 1 Die Gesuche um Kostengutsprache sind im Voraus an die b. Gesuche im
 Allgemeinen
-
-§ 20. 1 Die Gesuche um Kostengutsprache sind im Voraus an die
 Fürsorgebehörde der Wohn- oder Aufenthaltsgemeinde zu richten.
 2 Sie bezeichnen allfällige Garanten und enthalten Angaben über
 Notwendigkeit, Art, Umfang und Dauer der Leistungen.
-
-4
-
-Verordnung zum Sozialhilfegesetz
-
-851.11
-
 § 21.10 1 Gesuche um Übernahme von medizinischen Behand- c. Gesuche für
 Krankheitslungskosten sind innert folgender Fristen zu stellen:
 kosten
@@ -226,26 +230,30 @@ b. ärztliche oder therapeutische Untersuchung oder Behandlung,
 c. Verwaltung der Einkünfte durch eine geeignete Person oder Stelle,
 d. Bestimmungen über die Verwendung der wirtschaftlichen Hilfe,
 die Aufnahme einer zumutbaren Arbeit oder ähnliche Verhaltensmassregeln, die nach den Umständen angebracht erscheinen.
-§ 24.10 Werden Anordnungen nicht befolgt und wurde vorgängig Kürzung von
-oder wird in der Folge schriftlich auf die Möglichkeit einer Leistungs- Leistungen
-kürzung hingewiesen, können die Leistungen so weit gekürzt werden,
-als dadurch der Lebensunterhalt des Hilfeempfängers und seiner
-Angehörigen nicht gefährdet wird.
 
-II. Verfahren
-§ 25. 1 Wirtschaftliche Hilfe wird in der Regel auf Gesuch hin Einleitung
-gewährt.
-2 Erfährt die Fürsorgebehörde anderweitig von hilfebedürftigen
-Personen, klärt sie von sich aus ab, ob wirtschaftliche Hilfe notwendig
-ist. Die Hilfe darf jedoch nicht aufgezwungen werden.
-
-1. 1. 07 - 55
+1. 10. 08 - 62
 
 5
 
 851.11
+Kürzung von
+Leistungen
 
-Verordnung zum Sozialhilfegesetz
+Verordnung zum Sozialhilfegesetz (SHV)
+
+§ 24.10 Werden Anordnungen nicht befolgt und wurde vorgängig
+oder wird in der Folge schriftlich auf die Möglichkeit einer Leistungskürzung hingewiesen, können die Leistungen so weit gekürzt werden,
+als dadurch der Lebensunterhalt des Hilfeempfängers und seiner
+Angehörigen nicht gefährdet wird.
+
+II. Verfahren
+Einleitung
+
+§ 25. 1 Wirtschaftliche Hilfe wird in der Regel auf Gesuch hin
+gewährt.
+2 Erfährt die Fürsorgebehörde anderweitig von hilfebedürftigen
+Personen, klärt sie von sich aus ab, ob wirtschaftliche Hilfe notwendig
+ist. Die Hilfe darf jedoch nicht aufgezwungen werden.
 
 Zuständigkeit
 
@@ -256,8 +264,8 @@ Gemeinde und macht ihr gleichzeitig Mitteilung.
 2 Rechtfertigen es die Umstände, kann die zuständige Fürsorgebehörde eine andere Fürsorgebehörde zur Hilfeleistung auf ihre Kosten ermächtigen. Sie kann auch eine soziale Institution beauftragen,
 die den Hilfesuchenden betreut.
 
-Abklärung
-der Verhältnisse
+Abklärung der
+Verhältnisse
 
 § 27. 1 Die Abklärung der Verhältnisse erfolgt in erster Linie
 durch Befragung des Hilfesuchenden und Prüfung seiner Unterlagen.
@@ -277,30 +285,24 @@ zu melden.
 2 Der Hilfesuchende muss seine Angaben schriftlich bestätigen. Er
 wird auf die Folgen falscher Auskunft hingewiesen.
 
-Zusammenarbeit mit
-andern Stellen
+6
 
-§ 29. 1 Besteht gegenüber dem Hilfesuchenden oder seinen Familienangehörigen eine vormundschaftliche Massnahme, setzt sich die
-Fürsorgebehörde mit dem zuständigen vormundschaftlichen Organ in
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
+§ 29. 1 Besteht gegenüber dem Hilfesuchenden oder seinen Fami- Zusammenlienangehörigen eine vormundschaftliche Massnahme, setzt sich die arbeit mit
+Fürsorgebehörde mit dem zuständigen vormundschaftlichen Organ in andern Stellen
 Verbindung.
 2 Leisten dem Hilfesuchenden bereits andere soziale Institutionen
 Hilfe, ist mit diesen nach Möglichkeit zusammenzuarbeiten.
-
-Planmässige
+§ 30. 1 Die Fürsorgebehörde plant unter Mitwirkung des Hilfe- Planmässige
 Hilfe
-
-§ 30. 1 Die Fürsorgebehörde plant unter Mitwirkung des Hilfesuchenden die notwendige Hilfe. Der Hilfeplan umfasst:
+suchenden die notwendige Hilfe. Der Hilfeplan umfasst:
 a. die zur Verbesserung der gegenwärtigen und Abwendung künftiger Notlagen erforderlichen Massnahmen,
 b. eine Bedarfsrechnung, in der das soziale Existenzminimum ermittelt und die anrechenbaren eigenen Mittel des Hilfesuchenden festgestellt werden,
 c. Angaben über Art, Umfang und Dauer der vorgesehenen Hilfe.
 2 Die Hilfe wird veränderten Verhältnissen angepasst.
-
-6
-
-Verordnung zum Sozialhilfegesetz
-
-851.11
-
 § 31. 1 Sind die Verhältnisse hinreichend geklärt, trifft die Für- Entscheid
 sorgebehörde ihren Entscheid. Für die Mitteilung gilt § 10 des Verwaltungsrechtspflegegesetzes4.
 2 In dringenden Fällen wird die Hilfe sofort geleistet.
@@ -317,27 +319,31 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
+
+1. 10. 08 - 62
+
+7
+
+851.11
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
 3 Nimmt die Wohngemeinde ihre Hilfeleistung nach einem Unterbruch von weniger als einem Jahr wieder auf, ist keine neue Anzeige
 erforderlich.
 4 Vom Kanton zu übernehmende Kosten sind der Sicherheitsdirektion11 halbjährlich in Rechnung zu stellen. Die Sicherheitsdirektion11 kann dafür ein vereinfachtes Verfahren vorsehen. Für
 andere Kostenträger sind quartalsweise Rechnungen erforderlich.
 Innert 30 Tagen nach Ablauf der jeweiligen Rechnungsperiode ist der
 zuständigen Behörde Rechnung zu stellen.9
-§ 35. 1 Erachtet eine Gemeinde die Voraussetzungen zur Ein- b. Einsprache
-sprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständig- nach Bundeskeit für die Unterstützung Bedürftiger6 für gegeben, teilt sie dies der recht
+
+b. Einsprache
+nach Bundesrecht
+
+§ 35. 1 Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger6 für gegeben, teilt sie dies der
 Sicherheitsdirektion11 innert zehn Tagen seit Empfang der Anzeige,
 der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe
 der Gründe schriftlich mit.
 2 Das gleiche gilt sinngemäss für Abweisungsbeschluss und
 Beschwerde nach Art. 34 des Bundesgesetzes6.
-
-1. 1. 07 - 55
-
-7
-
-851.11
-
-Verordnung zum Sozialhilfegesetz
 
 c. Ersatzpflicht
 des Staates
@@ -364,9 +370,14 @@ Dritter zugunsten eines Hilfeempfängers sowie Rückerstattungen.
 oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen
 über den Kostenersatz tragen muss.9
 
-c. Bemessung
+8
 
-§ 39.8 Die Kostenanteile werden auf Grund des Finanzkraftindexes bemessen, welcher für das dem Rechnungsjahr folgende Jahr
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
+§ 39.8 Die Kostenanteile werden auf Grund des Finanzkraft- c. Bemessung
+indexes bemessen, welcher für das dem Rechnungsjahr folgende Jahr
 gilt:
 Finanzkraftindex
 
@@ -379,27 +390,17 @@ bis 103
 107 und mehr
 5
 Staatsbeiträge unter Fr. 1000 werden nicht ausgerichtet.
-d. Beitragsgesuch
-
-§ 40. Beitragsgesuche sind der Sicherheitsdirektion11 innert sechs
-Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie müssen
+§ 40. Beitragsgesuche sind der Sicherheitsdirektion11 innert sechs d. BeitragsMonaten nach Ablauf des Rechnungsjahres einzureichen. Sie müssen gesuch
 die erforderlichen Angaben und Unterlagen enthalten, deren Umfang
 die Sicherheitsdirektion11 bestimmt. Diese kann Einblick in die Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
 
 E. Schlussbestimmungen
-Betriebsbewilligungen
-für private
+§ 41. Bestehende private Heime, die nach neuem Recht einer Be- Betriebstriebsbewilligung bedürfen, haben innert sechs Monaten seit Inkraft- bewilligungen
+private
+treten dieser Verordnung bei der Sicherheitsdirektion11 um eine Bewil- für
 Heime;
+ligung nachzusuchen.
 Übergangsfrist
-
-§ 41. Bestehende private Heime, die nach neuem Recht einer Betriebsbewilligung bedürfen, haben innert sechs Monaten seit Inkrafttreten dieser Verordnung bei der Sicherheitsdirektion11 um eine Bewilligung nachzusuchen.
-
-8
-
-Verordnung zum Sozialhilfegesetz
-
-851.11
-
 § 42. Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kos- Vorläufige
 tentragung für wirtschaftliche Hilfe nach neuem Recht auf sie über- Hilfepflicht
 Streitiggeht, bleibt die bisher unterstützungspflichtige Gemeinde bis zum Ent- bei
@@ -422,6 +423,15 @@ Rechts
 1927 / 2. Februar 1928,
 b. die Verordnung über die Armenfürsorge für Kantonsfremde und
 für auswärtige Kantonsbürger vom 1. November 1928,
+
+1. 10. 08 - 62
+
+9
+
+851.11
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
 c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. November 1928,
 d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
 1978.
@@ -440,19 +450,8 @@ Anfang April bis Ende September 2005 gilt.
 OS 48, 255.
 LS 131.1.
 3 Heute: Gesetz über die Bezirksverwaltung vom 10. März 1985 (LS 173.1).
-2
-
-1. 1. 07 - 55
-
-9
-
-851.11
-4
-
-Verordnung zum Sozialhilfegesetz
-
-LS 175.2.
-LS 851.1.
+4 LS 175.2.
+5 LS 851.1.
 6 SR 851.1.
 7 OS 33, 511; heute aufgehoben.
 8 Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit
@@ -464,6 +463,10 @@ LS 851.1.
 seit 1. Mai 2006.
 12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
-5
+13 Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
+seit 1. September 2008.
+14 Fassung gemäss RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
+seit 1. September 2008.
+2
 
 10
