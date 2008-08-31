@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/192"
 title: "Ordonnance du 5 mars 2004 sur le fonds de prévention du tabagisme (OFPT)"
 short: "OFPT"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20040101-fr-pdf-a.pdf"
+version: "2008-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20080901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le fonds de prévention du tabagisme
 641.316
 
 (OFPT)
-du 5 mars 2004 (Etat le 30 mars 2004)
+du 5 mars 2004 (Etat le 1er septembre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 28, al. 2, let. c, de la loi fédérale du 21 mars 1969 sur l’imposition
@@ -186,6 +186,7 @@ ses aux requérants en leur demandant de les compléter ou de les préciser.
 jets de prévention concernant le domaine du sport et de l’activité physique. Toute
 décision contraire à la prise de position de cet office doit faire l’objet d’une justification complémentaire.
 3 Il peut solliciter l’avis d’experts.
+3bis Il soumet les demandes à la Commission d’experts selon l’art. 7a.3
 4 Il statue sur les demandes en rendant des décisions.
 5 La
 
@@ -201,6 +202,75 @@ Versement
 
 tions ont été fournies.
 
+Section 2a4
+Commission d’experts du fonds de prévention du tabagisme
+Art. 7a
+
+Statut
+
+La Commission d’experts du fonds de prévention du tabagisme (commission
+d’experts) est une commission consultative permanente au sens des art. 4, let. b, et 5,
+al. 2, de l’ordonnance du 3 juin 1996 sur les commissions5.
+Art. 7b
+
+Institution, composition et organisation
+
+1 Le Département fédéral de l’intérieur (DFI) institue la commission d’experts et en
+
+nomme les membres.
+2 La commission d’experts se compose de cinq à sept spécialistes du domaine de la
+
+prévention et de la promotion sanitaires.
+
+3
+4
+5
+
+Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3159).
+Introduite par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3159).
+RS 172.31
+
+3
+
+641.316
+
+Impôts
+
+3 Elle détermine son mode d’organisation et de fonctionnement dans un règlement
+
+interne.
+4 Le secrétariat de la commission d’experts est géré par le service.
+
+Art. 7c
+
+Tâches
+
+1 Les
+
+demandes de contributions financières pour des projets de prévention du
+tabagisme sont soumises à l’appréciation de la commission d’experts, qui émet des
+recommandations à l’attention du service.
+
+2 Dans le cadre de l’appréciation, la commission d’experts tient compte des avis de
+
+l’Office fédéral du sport et des experts externes.
+Art. 7d
+
+Récusation et confidentialité
+
+1 Les membres de la commission d’experts se récusent en cas de conflit d’intérêts.
+2 Ils sont soumis aux prescriptions applicables au personnel de la Confédération
+
+concernant l’obligation de garder le secret et de témoigner.
+Art. 7e
+
+Droit applicable
+
+Au surplus, les dispositions de l’ordonnance du 3 juin 1996 sur les commissions6
+sont applicables.
+
 Section 3
 
 Finances
@@ -210,10 +280,16 @@ Art. 8
 Financement
 
 Le fonds est financé par:
+
+6
+7
+
+4
+
 a.
 
 la redevance au sens de l’art. 27 de l’ordonnance du 15 décembre 1969 sur
-l’imposition du tabac3;
+l’imposition du tabac7;
 
 b.
 
@@ -228,29 +304,23 @@ d.
 
 le produit des intérêts et autres produits provenant de la gestion des actifs.
 
+RS 172.31
+RS 641.311
+
+Fonds de prévention du tabagisme
+
 Art. 9
+
+641.316
 
 Gestion des actifs
 
 1 Les actifs du fonds sont gérés séparément par l’Administration fédérale des finan-
 
-ces (art. 35, al. 1, de la LF du 6 oct. 1989 sur les finances de la confédération4).
-
-3
-4
-
-RS 641.311
-RS 611.0
-
-3
-
-641.316
-
-Impôts
-
+ces (art. 35, al. 1, de la LF du 6 oct. 1989 sur les finances de la confédération8).
 2 Le taux d’intérêt applicable au fonds est régi par l’art. 46, al. 2, de l’ordonnance du
 
-11 juin 1990 sur les finances de la Confédération5.
+11 juin 1990 sur les finances de la Confédération9.
 3 Le produit des intérêts et autres produits sont crédités chaque année au fonds.
 
 Art. 10
@@ -261,10 +331,12 @@ Utilisation des ressources
 2 Elles doivent être utilisées de manière à satisfaire à un bon rapport coût-efficacité.
 3 A titre indicatif, une valeur approximative de 20 à 30 % des entrées annuelles peuvent être utilisés pour des projets dans le domaine du sport et de l’activité physique.
 
-Art. 11
-Frais de gestion
-Les frais de gestion du fonds et du service le gérant sont couverts par les ressources
-du fonds.
+Art. 1110
+
+Frais de gestion et émoluments
+
+Les frais de gestion du fonds et du service ainsi que les émoluments des membres de
+la commission d’experts sont couverts par les ressources du fonds.
 
 Section 4
 
@@ -274,10 +346,18 @@ Art. 12
 
 Surveillance générale
 
-1 Le Département fédéral de l’intérieur (département) exerce son droit de surveil-
+1 Le DFI exerce son droit de surveillance sur le service.11
+2
 
-lance sur le service.
-2 Le service établit les rapports suivants à l’attention du département:
+Le service établit les rapports suivants à l’attention du DFI:12
+
+8
+
+9
+
+10
+11
+12
 
 a.
 
@@ -291,69 +371,49 @@ c.
 
 bilan annuel.
 
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la
+LF du 7 oct. 2005 (RS 611.0).
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
+RO 2006 1295 art. 76]. Voir actuellement l'O du 5 avril 2006 (RS 611.01).
+Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3159).
+Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3159).
+Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3159).
+
+5
+
+641.316
 Art. 13
+
+Impôts
 
 Contrôle des finances
 
 Le Contrôle fédéral des finances exerce son droit de surveillance conformément à la
-loi fédérale du 28 juin 1967 sur le Contrôle des finances6.
+loi fédérale du 28 juin 1967 sur le Contrôle des finances13.
 
 Section 5
 
 Dispositions finales
 
-Art. 14
-
-Evaluation
-
-1 Le service fera l’objet d’une évaluation trois ans après l’entrée en vigueur de la
-
-présente ordonnance. Seront notamment évalués: son organisation, l’utilisation des
-ressources du fonds et la réalisation des objectifs de prévention.
-
-5
-6
-
-4
-
-RS 611.01
-RS 614.0
-
-Fonds de prévention du tabagisme
-
-641.316
-
-2 Le département adresse au Conseil fédéral, au plus tard quatre ans après l’entrée en
-
-vigueur de cette ordonnance, un rapport sur le résultat de l’évaluation et propose des
-mesures appropriées.
-Art. 15
-
-Dispositions transitoires
-
-1 Dès l’entrée en vigueur de la présente ordonnance, le fonds transitoire au sens de
-
-l’art. 32a de l’ordonnance du 15 décembre 1969 sur l’imposition du tabac7 sera dissous et transféré dans le fonds de prévention du tabagisme. L’Office fédéral de la
-santé publique est responsable de ce transfert.
-2 Les projets d’intervention en cours et les campagnes de prévention du Programme
-
-national de prévention du tabagisme 2001–2005 pourront être financés jusqu’au
-31 décembre 2005 au moyen des ressources du fonds sans que les art. 4 à 7 ne soient
-appliqués.
+Art. 14 et 1514
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif le 1er janvier 2004.
 
-7
-
-RS 641.311
-
-5
-
-641.316
+13
+14
 
 6
 
-Impôts
+RS 614.0
+Abrogés par le ch. I de l’O du 18 juin 2008, avec effet au 1er sept. 2008
+(RO 2008 3159).
