@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.215.1"
 title: "Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/104329/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/104331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20031"
 format: "pdf"
 ---
@@ -55,12 +55,13 @@ métrologie et d’accréditation (metas).
 
 laboratoire de vérification d’appareils mesureurs de gaz de chauffage de l’Office de l’économie bernoise
 (beco).
-Art. 6
+Art. 6 [Teneur du 25. 6. 2008]
 Hauteur minimale des cheminées
-Les recommandations de la Confédération relatives à la hauteur minimale des cheminées doivent être
-respectées.
-2. Exécution du contrôle des installations de combustion
+Pour autant que l’OPair ne définisse pas la hauteur minimale des cheminées, les recommandations de la
+Confédération (Recommandations du 15 décembre 1989 sur la hauteur minimale des cheminées sur toit,
+état: 2001) sont contraignantes.
 
+2. Exécution du contrôle des installations de combustion
 Art. 7
 Tâches des communes
 1 Les communes exécutent le contrôle des installations de combustion d’après les directives du beco.
@@ -117,6 +118,7 @@ l’OPair.
 
 d’assainissement doit être adapté en conséquence.
 Art. 13
+
 Nouvelles installations
 1 Après la mise en service d’une nouvelle installation, le rapport de mise en service doit être remis
 
@@ -176,8 +178,8 @@ Art. 18
 Abrogation d’un texte législatif
 L’ordonnance du 23 mai 1990 sur le contrôle des installations de combustion alimentées à l’huile «extralégère» et au gaz d’une puissance calorifique ne dépassant pas un mégawatt (OCIC) (RSB 823.215.1) est
 abrogée.
-Art. 19
 
+Art. 19
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 2004.
 Berne, le 14 avril 2004
@@ -189,3 +191,6 @@ communication le 13 juillet 2004
 Appendice
 14.4.2004 O
 ROB 04–28; en vigueur dès le 1. 7. 2004
+Modification
+25.6.2008 O
+ROB 08–80 (art. 17); O sur la protection de l'air (OCPAIR); en vigueur dès le 1. 9. 2008
