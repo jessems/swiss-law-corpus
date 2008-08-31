@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.16"
 title: "Règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l’enseignement secondaire"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/175722/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/175724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31449"
 format: "pdf"
 ---
@@ -21,37 +21,32 @@ du 30 août 2000
 (Entrée en vigueur : 7 septembre 2000)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance d'application, du 19 novembre 2003; (4)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, en particulier ses articles 45 à 48, et son ordonnance d'application du 19 novembre 2003, en particulier ses
+articles 44 à 52;(6)
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, du 18 février 1993, et son règlement concernant la reconnaissance des diplômes d’enseignement pour les
 écoles de maturité, du 4 juin 1998;
-vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 153 et 154;
-vu le règlement fixant le statut des membres du corps enseignant, du 12 juin 2002, (1)
+vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier son article 154, alinéa 3; (6)
+vu le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002, (5)
 arrête :
 
 Titre I Dispositions applicables aux maîtresses et maîtres en formation professionnelle initiale
 Chapitre I Dispositions générales
-Art. 1 Objet
-Le présent titre s’applique :
-a) à la formation des maîtresses et maîtres secondaires d’enseignement général ou technique, et d’enseignement spécial qui conduit au certificat d’aptitude à l’enseignement
-secondaire;
-b) à la formation des maîtresses et maîtres d’enseignement professionnelqui conduitau certificat de formation pédagogique.
-Art. 2 Maîtresses et maîtres en formation professionnelle initiale
-Sont soumis à la formation professionnelle initiale (ci-après : la formation) les maîtresses et maîtres en formation, soit :
-a) en formation professionnelle initiale : la maîtresse ou le maître de l’enseignement secondaire chargé d’un enseignement général, technique ou spécial au bénéfice du titre
-universitaire, ou le cas échéant d’un titre jugé équivalent par l’université de Genève, ou du diplôme requis pour l’enseignement qui prépare, dès l’engagement et en cours
-d’emploi, au certificat d’aptitude à l’enseignement secondaire;
-b) en formation pédagogique : la maîtresse ou le maître de l’enseignement secondaire chargé d’enseignement professionnel, au bénéfice du titre professionnel reconnu selon
-l’article 153, alinéa 2, de la loi sur l’instruction publique, du 6 novembre 1940, et d’une expérience professionnelle, qui prépare le certificat de formation pédagogique.
+Art. 1 (6) Objet
+Le présent titre s'applique à la formation des maîtresses et maîtres secondaires d'enseignement général ou technique, et d'enseignement spécial qui conduit au certificat d'aptitude à
+l'enseignement secondaire.
+Art. 2 (6) Maîtresses et maîtres en formation professionnelle initiale
+Est soumis à la formation professionnelle la maîtresse ou le maître de l'enseignement secondaire chargé d'un enseignement général, technique ou spécial au bénéfice du titre d'une
+haute école, requis pour l'enseignement, qui prépare, dès l'engagement et en cours d'emploi, au certificat d'aptitude à l'enseignement secondaire.
 Art. 3 Nature de la formation professionnelle
 1 La formation des maîtresses et maîtres suit en principe la formation universitaire ou professionnelle certifiant la maîtrise des disciplines ou des branches professionnelles enseignées.
-Elle s’effectue en emploi dans le cadre de l’institut de formation des maîtresses et maîtres de l’enseignement secondaire (ci-après : l’institut).
+Elle s’effectue en emploi dans le cadre de l’institut de formation des maîtres et maîtresses de l’enseignement secondaire (ci-après : institut).
 2 L’institut et les directions générales concernées sont responsables de l’aménagement du temps de travail à l’institut comme dans les établissements scolaires. En cas de
 chevauchement d’activités et sous réserve du respect du cahier des charges de la maîtresse ou du maître de l’enseignement secondaire, les activités de formation sont prioritaires.
 Art. 4 Formation dans deux disciplines
 1 La maîtresse ou le maître d’enseignement général ou technique, et d’enseignement spécial se forme en principe pour dispenser les cours dans deux disciplines. La formation dans
 chacune des disciplines est réalisée, en règle générale, simultanément.
-2 En cas de manque de possibilités d’enseignement, la formation pour l’une des deux disciplines peut être retardée par décision du département sur préavis des directions générales
-concernées.
+2 En cas de manque de possibilités d’enseignement, la formation pour l’une des deux disciplines peut être retardée par décision du département de l’instruction publique (ci-après :
+département) sur préavis des directions générales concernées.
 3 Les situations particulières sont réglées dans les dispositions internes de l’institut.
 Art. 5 Durée et phases de la formation
 1 La formation comprend deux phases dont chacune se déroule dans le cadre d’une année scolaire.
@@ -63,19 +58,12 @@ Enseignement général ou technique, et enseignement spécial
 
 1 Dans le cadre de la formation, la maîtresse ou le maître en formation d’enseignement général ou technique, ou d’enseignement spécial, enseigne sa ou ses disciplines en qualité de
 titulaire au cycle d’orientation et dans l’enseignement postobligatoire.
-Enseignements professionnels
-
-2 La maîtresse ou le maître d’enseignement professionnel effectue un stage d’observation prolongé au cycle d’orientation.
+2 (6)
 Modalités d’application et cas particuliers
 
 3 Les dispositions internes de l’institut précisent les modalités d’application et les adaptations liées aux cas particuliers, notamment lorsqu’une discipline n’est enseignée que dans l’un
 des niveaux d’enseignement.
-Art. 7 Reconnaissance des titres professionnels d’enseignantes et d’enseignants
-1 Le certificat d’aptitude à l’enseignement secondaire des maîtresses et maîtres secondaires d’enseignement général ou technique et d’enseignement spécial est soumis à la procédure
-de reconnaissance intercantonale prévue dans le règlement de la conférence suissedes directrices et directeurs de l’instruction publique concernant la reconnaissance des diplômes
-d’enseignement pour les écoles de maturité.
-2 Le certificat de formation pédagogique des maîtresses et maîtres d’enseignement professionnel est conforme aux exigences définies par la législation fédérale sur la formation
-professionnelle.
+Art. 7 (6)
 
 Chapitre II Objectifs généraux de la formation professionnelle initiale
 Art. 8 Objectifs généraux
@@ -83,7 +71,7 @@ Art. 8 Objectifs généraux
 a) analyser son action professionnelle et l’infléchir en fonction de l’expérience acquise en formation;
 b) respecter le cahier des charges fixé par l’autorité scolaire en faisant preuve d’autonomie, de responsabilité et de discernement;
 c) respecter l’intégrité et le développement des élèves en incluant dans toutes ses actions professionnelles une perspective éthique;
-d) assumer la dimension éducative de l’école publique au sens des articles 4, 5 et 6, de loi sur l’instruction publique;
+d) assumer la dimension éducative de l’école publique au sens des articles 4, 5 et 6, de loi sur l’instruction publique, du 6 novembre 1940;
 e) maîtriser ses disciplines ou branches professionnelles d’enseignement en parvenant à transposer ses propres connaissances et ses savoir-faire dans des situations favorisant
 chez les élèves un apprentissage actif;
 f) utiliser les apports des sciences de l’éducation;
@@ -99,7 +87,6 @@ Art. 9 Formation professionnelle modulaire
 facultatifs.
 Art. 10 Domaines de formation
 1 Les modules constitutifs de la formation recouvrent en particulier les domaines suivants :
-
 – sensibilisation à la profession;
 – didactiques disciplinaires et enseignement supervisé ou en duo;
 – observation et évaluation de l’enseignement;
@@ -110,6 +97,7 @@ Art. 10 Domaines de formation
 – conduite de la carrière professionnelle et plan de formation continue;
 – stage hors école secondaire.
 2 L’institut publie et met régulièrement à jour le contenu précis des modules, ainsi que leur répartition dans les phases I et II de la formation.
+
 Art. 11 Reconnaissance des acquis
 1 La formation personnalisée et différenciée de chaque maîtresse ou maître en formation tient compte, le cas échéant, de son expérience professionnelle et personnelle.
 2 Il incombe à la maîtresse ou au maître en formation de solliciter la reconnaissance de ses acquis en conformité avec la procédure mise en place par l’institut.
@@ -151,15 +139,14 @@ responsables de la formation au sein de la direction d’établissement et aux m
 5 L’évaluation sommative permet de déterminer la réussite ou l’échec de chaque phase de la formation.
 Art. 15A(2) Commission de délibération
 1 La composition, ainsi que le fonctionnement de la « commission de délibération » sont précisés dans les dispositions internes de l'institut. Dans tous les cas, cette commission
-comprend la ou le responsable de la formation à la direction de l'établissement de rattachement, la maîtresse formatrice ou le maître formateur responsable rattaché à l'institut de
-formationet la maîtresse ou le maître en formation. Cette dernière ou ce dernier est en principe accompagné par une représentante ou un représentant d'une association
-professionnelle.
+comprend la ou le responsable de la formation à la direction de l'établissement de rattachement, la maîtresse formatrice ou le maître formateur responsable rattaché à l'institut et la
+maîtresse ou le maître en formation. Cette dernière ou ce dernier est en principe accompagné par une représentante ou un représentant d'une association professionnelle.
 2 La commission est présidée par la directrice ou le directeur de l'institut lorsqu'elle donne son avis sur les situations suivantes :
 a) promotion ou non à la phase II de la formation;
-b) attribution ou non du certificat d'aptitude à l'enseignement secondaire ou du certificat pédagogique;
+b) attribution ou non du certificat d'aptitude à l'enseignement secondaire; (6)
 c) fin définitive de la formation en emploi entraînant la fin des rapports de service.
-Dans les cas visés aux lettres a à c, la directrice ou le directeur de l'institut de formation et, le cas échéant, la directrice ou le directeur de l'établissement de rattachement s'abstiennent
-de prendre position.
+Dans les cas visés aux lettres a à c, la directrice ou le directeur de l'institut et, le cas échéant, la directrice ou le directeur de l'établissement de rattachement s'abstiennent de prendre
+position.
 Chaque membre formatrice ou formateur conclut la délibération par une prise de position figurant au procès-verbal et signée.
 
 Chapitre V Promotion en phase II et certification
@@ -174,51 +161,51 @@ Art. 17(2) Remédiations éventuelles ou échec au terme de chaque phase de la f
 a) un dispositif destiné à remédier aux compétences jugées insuffisantes;
 b) de mettre fin à la formation.
 2 L'échec au terme de la phase I ou II de la formation entraînant la fin des rapports de service est régi par l'article 19, alinéa 1, lettre c, et alinéa 3.
-Art. 18 Certification
-Les titres délivrés certifient que les compétences professionnelles fixées à l’article 8 ont fait l’objet d’un travail de formation évalué comme offrant les garanties d’une aptitude à exercer
-la profession de maîtresse ou maître dans l’enseignement secondaire.
+Art. 18(6) Certification
+Le titre délivré certifie que les compétences professionnelles fixées à l'article 8 ont fait l'objet d'un travail de formation évalué comme offrant les garanties d'une aptitude à exercer la
+profession de maîtresse ou maître dans l'enseignement secondaire.
 
 Chapitre VI Compétences de la direction de l’institut
 Art. 19(2) Décisions et mesures à l'égard des maîtresses et maîtres en formation
 1 Les décisions suivantes sont prises à la fin d'une phase de formation, conjointement par la directrice ou le directeur de l'institut et la directrice ou le directeur de l'établissement de
 rattachement :
 a) promotion ou non à la phase II de la formation;
-b) attribution ou non du certificat d'aptitude à l'enseignement secondaire ou du certificat pédagogique;
+b) attribution ou non du certificat d'aptitude à l'enseignement secondaire; (6)
 c) fin définitive de la formation au terme de la phase I ou II de la formation entraînant la fin des rapports de service.
 2 La direction de l'institut est compétente :
 a) pour prendre les autres décisions et mesures à l'égard de la maîtresse ou du maître en formation;
 b) pour élaborer, en consultant les associations professionnelles dans le cadre du conseil de l'institut, les procédures à suivre par les maîtresses et maîtres en formation et leurs
-
 formatrices et formateurs, qui préparent aux décisions et mesures visées à la lettre a.
 Procédure en cas de décision négative
 
-3 Une décision négative est motivée et repose sur des documents constatant une ou plusieurs insuffisances dans les domaines cités à l'article 8 alinéa 1, y compris celles découlant des
-exigences de la loi sur l'instruction publique et du règlement fixant le statut des membres du corps enseignant. Ces insuffisances et/ou inadéquations sont communiquées à l'intéressée
-ou à l'intéressé et soumises, pour avis, à la commission de délibération, puis aux autorités de décision et le cas échéant aux autorités de recours. Des directives internes, élaborées
-d'entente avec les directions générales concernées, et après consultation des associations professionnelles dans le cadre du conseil de l'institut, précisent cette procédure.
-Art. 20 Mise en oeuvre de la formation
+3 Une décision négative est motivée et repose sur des documents constatant une ou plusieurs insuffisances dans les domaines cités à l'article 8, alinéa 1, y compris celles découlant
+des exigences de la loi sur l'instruction publique, du 6 novembre 1940, et du règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas
+des hautes écoles, du 12 juin 2002.(5) Ces insuffisances et/ou inadéquations sont communiquées à l'intéressée ou à l'intéressé et soumises, pour avis, à la commission de délibération,
+puis aux autorités de décision et le cas échéant aux autorités de recours. Des directives internes, élaborées d'entente avec les directions générales concernées, et après consultation
+des associations professionnelles dans le cadre du conseil de l'institut, précisent cette procédure.
+Art. 20 Mise en œuvre de la formation
 La direction de l’institut établit les dispositions internes nécessaires à la mise en oeuvre de la formation, en particulier :
+
 a) la charte de formation visée à l’article 12, alinéa 3;
 b) les unités de formation obligatoires, à options et facultatives proposées;
 c) les règles relatives à la rédaction de tous les écrits d'évaluation formative et sommative, et à la diffusion de ces derniers d'entente avec les directions générales du cycle
-d'orientation et de l'enseignement secondaire postobligatoire, conformément à l'article 19, alinéa 3.(2)
+d'orientation et de l'enseignement secondaire postobligatoire, conformément à l'article 19, alinéa 3;(2)
 d) les règles relatives à la coordination des actions de formation de l’institut.
 
 Chapitre VII Voies de droit
 Art. 21(2) Recours en première et/ou dernière instance
 1 Peuvent faire l'objet d'un recours :
 a) auprès du Tribunal administratif :
-1° l'interruption définitive de la formation au terme de la phase I ou II entraînant la fin des rapports de service;
+1° l'interruption définitive de la formation au terme de la phase I ou II entraînant la fin des rapports de service,
 2° le refus de l'attribution du certificat d'aptitude à l'enseignement secondaire ou du certificat de formation pédagogique;
-b) auprès de la direction générale concernée: les autres décisions dans les limites fixées à l'alinéa 2.
-2 La non-validation d'unités de formation et de constat d'insuffisance en matière de compétence professionnelle ne sont pas susceptibles de recours. Toutefois, en cas de nonpromotion au terme de la phase I, d'interruption définitive de la formation au terme de la phase I ou II ou de refus de certificat, un recours peut être formé pour violation du droit.
+b) auprès de la direction générale concernée : les autres décisions dans les limites fixées à l'alinéa 2. (6)
+2 La non-validation d'unités de formation et le constat d'insuffisance en matière de compétence professionnelle ne sont pas susceptibles de recours. Toutefois, en cas de nonpromotion au terme de la phase I, d'interruption définitive de la formation au terme de la phase I ou II ou de refus de certificat, un recours peut être formé pour violation du droit.
 L'établissement arbitraire d'un point de faits est assimilé à la violation de droit.
 3 Le délai de recours est de 30 jours dès communication de la décision attaquée.
-Art. 22(2) Recours en deuxième et/ou dernière instance
-1 Les décisions d'une direction générale peuvent faire l'objet d'un recours auprès de la conseillère ou du conseiller d'Etat chargé du département, qui statue définitivement, sous réserve
-des décisions citées à l'alinéa 2 ouvrant la voie de recours au Tribunal administratif.
-2 La décision sur recours de la conseillère ou du conseiller d'Etat chargé du département portant sur la non-promotion au terme de la phase I de la formation, peut faire l'objet d'un
-recours au Tribunal administratif, conformément aux articles 20C et 20D de la loi sur l'instruction publique.
+Art. 22(6) Recours en dernière instance
+1 Les décisions d'une direction générale sont définitives, sous réserve des décisions citées à l'alinéa 2 ouvrant la voie de recours au Tribunal administratif.
+2 La décision sur recours portant sur la non-promotion au terme de la phase I de la formation peut faire l'objet d'un recours au Tribunal administratif, conformément aux articles 20C et
+20D de la loi sur l'instruction publique, du 6 novembre 1940.
 3 Les dispositions de l'article 21, alinéas 2 et 3, sont applicables.
 
 Titre II Formatrices et formateurs
@@ -226,21 +213,21 @@ Chapitre I Statut, fonctions et mandats
 Art. 23 Statut – fonctions
 Les formatrices et formateurs sont regroupés dans les trois catégories suivantes :
 a) enseignantes et enseignants rattachés à l’établissement scolaire où ils exercent les fonctions de :
-1° responsables de la formation à la direction d’un établissement;
-2° maîtresses ou maîtres-mentors;
-3° maîtresses ou maîtres de stage.
-b) enseignantes et enseignants rattachés à l’institut de formation où ils exercent les fonctions de :
-1° maîtresses formatrices ou maîtres formateurs responsables;
-2° maîtresses formatrices didacticiennes ou maîtres formateurs didacticiens de discipline;
-3° maîtresses formatrices ou maîtres formateurs en approches transversales de l’acte pédagogique;
-4° maîtresses formatrices ou maîtres formateurs en médias et technologies de l’information et de la communication.
-c) spécialistes de niveau universitaire mandatés par l’institut de formation où ils exercent les fonctions de responsables de cours, de séminaires et/ou d’ateliers en particulier dans
-les domaines :
-1° des approches transversales de l’acte pédagogique;
-2° de la psychologie de l’éducation;
-3° de la sociologie de l’éducation;
-4° de l’histoire de l’éducation;
-5° de la communication interpersonnelle;
+1° responsables de la formation à la direction d’un établissement,
+2° maîtresses ou maîtres-mentors,
+3° maîtresses ou maîtres de stage;
+b) enseignantes et enseignants rattachés à l’institut où ils exercent les fonctions de :
+1° maîtresses formatrices ou maîtres formateurs responsables,
+2° maîtresses formatrices didacticiennes ou maîtres formateurs didacticiens de discipline,
+3° maîtresses formatrices ou maîtres formateurs en approches transversales de l’acte pédagogique,
+4° maîtresses formatrices ou maîtres formateurs en médias et technologies de l’information et de la communication;
+c) spécialistes de niveau universitaire mandatés par l’institut où ils exercent les fonctions de responsables de cours, de séminaires et/ou d’ateliers en particulier dans les
+domaines :
+1° des approches transversales de l’acte pédagogique,
+2° de la psychologie de l’éducation,
+3° de la sociologie de l’éducation,
+4° de l’histoire de l’éducation,
+5° de la communication interpersonnelle,
 6° des médias et technologies de l’information et de la communication.
 
 Chapitre II Désignation et durée des fonctions et mandats
@@ -264,39 +251,39 @@ Art. 25 Durée et renouvellement des mandats
 La durée des mandats et leurs conditions de reconduction sont les suivantes :
 a) enseignantes et enseignants rattachés à l’établissement scolaire :
 1° responsables de la formation à la direction d’un établissement :
-Après un premier mandat probatoire de deux ans, un nouveau mandat de quatre ans peut être accordé; un second et dernier mandat de quatre ans peut être confié sur la
-base des résultats positifs d’une évaluation des prestations.
+après un premier mandat probatoire de deux ans, un nouveau mandat de quatre ans peut être accordé; un second et dernier mandat de quatre ans peut être confié sur la
+base des résultats positifs d’une évaluation des prestations,
 2° maîtresses ou maîtres-mentors :
-Le mandat correspond à la durée d’une année scolaire et concerne, en principe, l’encadrement d’une seule maîtresse ou d’un seul maître en formation. Le mandat est
-renouvelable sans limite fixée préalablement.
+le mandat correspond à la durée d’une année scolaire et concerne, en principe, l’encadrement d’une seule maîtresse ou d’un seul maître en formation; le mandat est
+renouvelable sans limite fixée préalablement,
 3° maîtresses ou maîtres de stages :
-Le mandat correspondant à la durée du stage est renouvelable sans limite fixée préalablement.
-b) enseignantes et enseignants rattachés à l’institut de formation :
-Après un premier mandat probatoire de deux ans, un nouveau mandat de quatre ans peut être accordé; un second et dernier mandat de quatre ans peut être confié sur la base
-des résultats positifs d’une évaluation des prestations.
-c) doyennes et doyens à l’institut régis par l’article 162 de la loi sur l’instruction publique.
+le mandat correspondant à la durée du stage est renouvelable sans limite fixée préalablement;
+b) enseignantes et enseignants rattachés à l’institut :
+après un premier mandat probatoire de deux ans, un nouveau mandat de quatre ans peut être accordé; un second et dernier mandat de quatre ans peut être confié sur la base
+des résultats positifs d’une évaluation des prestations;
+c) doyennes et doyens à l’institut régis par l’article 162 de la loi sur l’instruction publique, du 6 novembre 1940.
 Art. 26 Profils, mises au concours, cahiers des charges, formation, évaluation des prestations, perfectionnement professionnel
 Font l’objet de dispositions internes élaborées par l’institut et soumis pour avis au conseil de l’institut :
 a) la description des profils des différentes fonctions et des cahiers des charges de formatrices et formateurs, et les modalités de leur désignation;
 b) la formation spécifique, l’évaluation des prestations et le perfectionnement professionnel des formatrices et formateurs d’enseignantes et enseignants.
 
-Titre III Institut de formation
+Titre III Institut
 Chapitre I Statut et mandat
-
 Art. 27 Statut
-1 L’institut de formation des maîtresses et maîtres de l’enseignement secondaire, de niveau universitaire, est rattaché au département de l’instruction publique.
+1 L’institut, de niveau universitaire, est rattaché au département.
 2 Au plan organique, il est directement lié à la direction générale du cycle d’orientation d’une part, et à la direction générale de l’enseignement secondaire postobligatoire, d’autre part.
 3 Il dispose de son propre budget qui est notamment fonction du nombre de maîtresses et maîtres en formation professionnelle.
 Art. 28 Mandat
-L’institut de formation a pour mandat :
+L’institut a pour mandat :
 a) d’organiser et conduire la formation des maîtresses et maîtres de l’enseignement secondaire menant au certificat d’aptitudes à l’enseignement secondaire et au certificat de
 formation pédagogique, selon l’article 1 du présent règlement;
+
 b) sur mandat spécifique, d’organiser et conduire tout ou partie de la formation en emploi des maîtresses et maîtres de l’enseignement tertiaire ne relevant pas de l’université, et
 d’assurer, le cas échéant, la certification y relative;
 c) d’organiser les éléments de formation professionnelle indispensables pour d’autres catégories d’enseignantes et d’enseignants tels que suppléantes et suppléants, et chargées
 et chargés d’enseignement dans l’enseignement professionnel;
 d) d’assurer la cohérence et l’articulation des activités de formation professionnelle initiale avec les buts, l’orientation et les principes généraux définis par la commission paritaire
-selon l’article 64 du règlement fixant le statut des membres du corps enseignant;
+selon l’article 64 du règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002; (5)
 e) d’assurer la qualité et l’évaluation de la formation dont il est chargé par l’organisation et la conduite de travaux d’analyse, de recherches appliquées et de développement
 concernant les objectifs, les principes généraux, les contenus et les modalités de la formation décrite au titre I du présent règlement;
 f) d’organiser et conduire la formation spécifique et le perfectionnement professionnel des formatrices et formateurs.
@@ -367,9 +354,40 @@ formation des formatrices et formateurs et pour la collaboration entre l’insti
 3 L’institut établit des partenariats ponctuels ou suivis, en particulier avec les instituts de formation et les hautes écoles pédagogiques des cantons romand, et avec l’institut suisse de
 pédagogie pour la formation professionnelle de Lausanne.
 
-Chapitre V Dispositions finales et transitoires
+Titre IV(6) Dispositions finales et transitoires
 Art. 36 Clause abrogatoire
 Le règlement concernant l’obtention du certificat d’aptitude à l’enseignement secondaire, du 7 mai 1965, est abrogé.
+Art. 37(6) Dispositions transitoires pour l'année scolaire 2008-2009
+1 Les articles 3 à 20 du présent règlement ne s'appliquent pas aux maîtresses et maîtres en formation engagés avec effet dès le 1 er septembre 2008, hormis la formation à une 2 e
+discipline et les détenteurs d'une maîtrise en éducation physique pour l'enseignement de cette discipline.
+Evaluation
+
+2 Les résultats de l'évaluation correspondant à la phase I de la formation sont arrêtés par l'Université de Genève, conformément au règlement d'études du diplôme de certificat
+complémentaire (CC) en didactique de la discipline et en sciences de l'éducation dans les branches enseignées au secondaire I et II (non professionnel) de l'Université de Genève ou
+une formation jugée équivalente par l'Université et dispensée par elle.
+3 Le directeur ou la directrice de l'établissement scolaire de rattachement fait parvenir à l'institut de formation des maîtres et maîtresses de l’enseignement secondaire, à l'intention de
+l'Université, pour le 15 mai 2009 au plus tard, un rapport contenant ses observations factuelles pertinentes sur les prestations de la maîtresse ou du maître en formation, selon la forme
+et les critères définis par l'université.
+Coordination entre l'Université de Genève et le département de l'instruction publique
+
+4 La direction de l'institut de formation est responsable, d'entente avec les directions générales concernées, de la coordination entre l'Université de Genève et les établissements
+scolaires du cycle d'orientation et de l'enseignement postobligatoire.
+Art. 38(6) Disposition transitoire – Fin définitive de la formation en emploi
+
+Principe
+
+1 L'élimination de la formation universitaire ou l'échec définitif au diplôme de certificat complémentaire (CC) en didactique de la discipline et en sciences de l'éducation entraîne la fin
+définitive de la formation en emploi et la fin des rapports de service.
+Procédure
+
+2 L'Université communique dans les meilleurs délais copie de toute décision d'élimination de la formation à la direction de l'institut de formation des maîtres et maîtresses de
+l’enseignement secondaire qui constate, par décision conjointe avec la direction de l'établissement scolaire de rattachement, l'élimination ou l'échec définitif au diplôme de certificat
+complémentaire (CC) en didactique de la discipline et en sciences de l'éducation entraînant la fin des rapports de service. La formation et l'emploi étant intrinsèquement liés, la reprise
+de la formation au diplôme de certificat complémentaire (CC) en didactique de la discipline et en sciences de l'éducation, suite à une décision sur opposition ou recours contre
+élimination ou l'échec définitif, donne droit à une reprise de l'emploi indispensable.
+3 Lorsqu'une décision universitaire d'élimination intervient en cours d'année scolaire, la maîtresse ou le maître est en principe libéré immédiatement de ses obligations de travail et le
+département renonce en règle générale à ses services avec effet immédiat. Dans ce cas, le salaire est versé pendant 3 mois supplémentaires jusqu'à la fin d'un mois. Les dispositions
+de l'article 94, alinéa 5, du règlement fixant le statut des membres du corps enseignant, du 12 juin 2002, restent réservées.
 
 RSG
 
@@ -392,14 +410,22 @@ l'enseignement secondaire
 21.04.2004
 23.03.2005
 17.03.2008
+25.06.2008
+23.07.2008
 
 01.09.2002
 29.04.2004
 02.04.2005
 01.04.2008
+03.07.2008
+01.09.2008
 
 Modifications :
 1. n.t. : 4°cons.
 2. n.t. : 15A, 17, 19, 20/1c, 21-22
 3. n.t. : 35/1e
 4. n.t. : 1°cons.
+5. n.t. : 4°cons., 19/3 phr. 1, 28/d
+6. n. : titre IV, 37, 38;
+n.t. : 1°cons., 3°cons., 1, 2, 15A/2b, 18, 19/1b, 21/1b, 22;
+a. : 6/2, 7, chap. V du titre III
