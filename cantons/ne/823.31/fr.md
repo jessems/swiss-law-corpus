@@ -1,107 +1,86 @@
 ---
 jurisdiction: "NE"
 number: "823.31"
-title: "Règlement fixant l'organisation de la Caisse cantonale neuchâteloise d'assurance-chômage"
+title: "Règlement relatif à la Caisse cantonale neuchâteloise d'assurance-chômage"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60505/fr"
+version: "2008-09-01"
+source: "https://www.lexfind.ch/tolv/60506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11450"
 format: "pdf"
 ---
 
 823.31
-12
-mars
-1997
+3
+novembre
+2008
 
 Règlement
-fixant l'organisation de la Caisse cantonale neuchâteloise
-d'assurance-chômage
-
-Etat au
-24 mai 2006
+relatif à la Caisse cantonale neuchâteloise
+d'assurance-chômage (RCCNAC)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
 d'insolvabilité (LACI), du 25 juin 19821);
 vu l'ordonnance fédérale sur l'assurance-chômage obligatoire et l'indemnité en
 cas d'insolvabilité (OACI), du 31 août 19832);
-vu la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 19963);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
+vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20043);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
+CHAPITRE PREMIER
+Généralités
 Fondateur et nom
 de la caisse
 
 Article premier Le canton de Neuchâtel, en tant que fondateur, gère sous le
 nom de Caisse cantonale neuchâteloise d'assurance-chômage (ci-après:
-CCNAC) une caisse de chômage publique conformément aux prescriptions de
-la LACI.
+CCNAC) une caisse de chômage publique au sens de la LACI.
 
 Statut
 
-Art. 24) 1La CCNAC est un établissement de droit public autonome rattaché
-au chef du Département de l'économie (ci-après: le département).
+Art. 2 1La CCNAC est un établissement de droit public autonome rattaché au
+chef du Département de l'économie (ci-après: le département).
 2
 
-La CCNAC n'est pas dotée de la personnalité juridique.
-
+La CCNAC n'est pas dotée de la personnalité juridique. Elle traite cependant
+à l’extérieur en son propre nom et a qualité pour agir en justice conformément
+à l’article 79, alinéa 2, LACI.
 3
 
 L'administration de la CCNAC est séparée de celle de l'Etat. Elle possède sa
 propre comptabilité qui est soumise aux instructions du Secrétariat d’Etat à
-l’économie (ci-après: seco). Celui-ci détermine entre autres le plan comptable
-et en contrôle l'exécution sur la base des comptes mensuels d'exploitation et
-de la clôture annuelle.
+l’économie (ci-après: seco).
 Champ d'activité
 
-Art. 35) 1La CCNAC est ouverte à tous les assurés domiciliés dans le canton,
-ainsi qu'aux frontaliers assurés qui travaillent dans le canton.
-2
+Art. 3 La CCNAC est accessible à:
+a) tous les assurés en principe domiciliés dans le canton;
+b) tous les frontaliers assurés;
+c) toutes les entreprises sises dans le canton.
 
-Elle est en outre à la disposition des entreprises sises dans le canton pour
-verser à l'intention de tous les travailleurs touchés, quel que soit leur lieu de
-domicile, les indemnités en cas de réduction de l'horaire de travail, les
-indemnités en cas d'intempéries et les indemnités en cas d'insolvabilité de
-l'employeur.
+CHAPITRE 2
+Organisation et compétences
+CCNAC
+a) Composition et
+siège
 
-FO 1997 No 22
-1)
-RS 837.0
-2)
-RS 837.02
-3)
-FO 1996 No 75; actuellement L du 28 mai 2004 (RSN 813.10)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-1
-
-823.31
-3
-
-Le département peut confier à la CCNAC l'exécution d'autres tâches, avec
-l'accord du seco.
-4
-
-La CCNAC assume, sur mandat du seco, la gestion du Centre de formation
-des caisses latines de chômage.
-5
-
-D'entente avec le seco, elle gère le Centre suisse de microfilmage
-conformément à l'article 106, alinéas 5 et 6, de l'ordonnance sur l'assurancechômage (OACI).
-Organisation
-
-Art. 46)
+Art. 4
 
 1
 
 La CCNAC comprend:
 
 a) l'administration centrale;
+FO 2008 No 51
+1)
+RS 837.0
+2)
+RS 837.02
+3)
+RSN 813.10
+
+1
+
+823.31
 b) les agences subordonnées.
 2
 
@@ -113,20 +92,81 @@ Les agences sont réparties géographiquement de manière à couvrir les
 besoins des demandeurs d'emploi. Toute modification doit faire l'objet d'une
 demande préalable auprès du seco et être approuvée par le chef du
 département.
+b) Tâches
+
+Art. 5
+
+1
+
+La CCNAC a notamment pour tâches de:
+
+a) verser les indemnités prévues par la LACI et la LEmpl en faveur des
+assurés;
+b) verser les prestations prévues par la LACI en faveur des employeurs;
+c) gérer, d’entente avec le seco, le Centre suisse de microfilmage
+conformément à l'article 106, alinéas 5 et 6, OACI;
+d) exécuter d’autres tâches confiées par le département, avec l'accord du
+seco.
+2
+
+Elle peut en outre, avec l’agrément du seco, mettre en place dans des
+domaines spécifiques des collaborations avec d’autres caisses qui seront
+réglées dans le cadre d’une convention.
+c) Droit de
+signature
+
+Art. 6 1La CCNAC est engagée, de manière générale, par la signature du
+directeur ou, en son absence, de son remplaçant.
+2
+
+En matière financière, elle est engagée par la signature collective à deux du
+directeur et d’un des collaborateurs conformément à l’article 8, alinéa 1,
+lettre d.
 Direction
 
-Art. 57) 1Le directeur, le ou les sous-directeurs, les responsables d'agence et
-le comptable sont nommés par le Conseil d'Etat et sont titulaires de fonctions
-publiques au sens de la loi sur le statut de la fonction publique, du 28 juin
-19958).
+Art. 7 1Le directeur, le ou les sous-directeurs, les responsables d'agence et le
+comptable sont nommés par le Conseil d'Etat et sont titulaires de fonctions
+publiques au sens de la loi sur le statut de la fonction publique (LST), du 28
+juin 19954).
 2
 
 La désignation par le directeur de son remplaçant ainsi que des membres du
 groupe de direction est soumise à la ratification du chef du département.
+Compétences du
+directeur
+
+Art. 8
+
+1
+
+Le directeur est compétent pour:
+
+a) diriger la CCNAC dans les limites fixées par la législation fédérale et
+cantonale et ses dispositions d’exécution, ainsi que dans le cadre des
+instructions et directives édictées par le seco;
+b) fixer la répartition des tâches entre l’administration centrale et les agences;
+c) représenter la CCNAC envers les tiers et ordonner toutes les mesures
+qu'exige l'accomplissement des tâches de cette dernière;
+d) désigner les collaborateurs de la CCNAC qui ont droit de signature
+individuelle ou collective à deux, déterminer leur sphère de compétence et
+informer le département des modalités retenues;
+e) défendre les intérêts du fondateur.
+
+4)
+
+2
+
+RSN 152.510
+
+823.31
+2
+
+En cas d’absence du directeur, les compétences prévues à l’alinéa 1, lettres a
+à c, sont dévolues à son suppléant.
 Personnel
 
-Art. 6 1Le directeur engage le personnel de la CCNAC sur la base d'un
-contrat de droit privé soumis au code des obligations.
+Art. 9 1Le personnel de la CCNAC est engagé par le directeur sur la base
+d'un contrat de droit privé soumis au code des obligations.
 2
 
 L'ordonnance fédérale concernant l'indemnisation des frais d'administration
@@ -138,122 +178,77 @@ L'effectif du personnel n'est pas inclus dans l'organigramme de l'Etat.
 Prévoyance
 professionnelle
 
-Art. 7 Le personnel de la CCNAC est affilié à la Caisse de pensions de l'Etat
+Art. 10 Le personnel de la CCNAC est affilié à la Caisse de pensions de l'Etat
 de Neuchâtel aux conditions octroyées aux fonctionnaires de l'Etat.
 
-Droit de signature
-1. En général
+CHAPITRE 3
+Gestion et responsabilité
+Gestion
 
-Art. 8 1La CCNAC est engagée par la signature du directeur, ou, en son
-absence, de son remplaçant.
-2
-
-Le directeur peut conférer par délégation de compétence le droit de signature
-aux collaborateurs qu'il désigne.
-2. En matière
-financière
-
-Art. 99) 1La CCNAC est engagée par la signature collective à deux du
-directeur ou des collaborateurs qu'il désigne.
-2
-
-Le directeur désigne les collaborateurs qui peuvent engager la CCNAC avec
-une signature collective à deux et leur sphère de compétence. Le département
-est informé des modalités retenues par le directeur.
-6)
-7)
-8)
-9)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RSN 152.510
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-823.31
-Tâches
-1. Directeur
-
-Art. 10 1Le directeur représente la CCNAC envers les tiers et ordonne toutes
-les mesures qu'exige l'accomplissement des tâches de cette dernière. En son
-absence, cette compétence est dévolue à son remplaçant.
-2
-
-Il défend les intérêts du fondateur.
-
-2. Administration
-centrale et
-agences
-
-Art. 11 1L'administration centrale et les agences assument les tâches qui leur
-sont dévolues en application de:
-a) la LACI;
-b) la loi cantonale concernant le marché du travail, le service de l'emploi,
-l'assurance-chômage et les mesures de crise.
-2
-
-Le directeur fixe la répartition des tâches entre l'administration centrale et les
-agences.
-Droit fédéral
-
-Art. 1210) La CCNAC accomplit les tâches qui lui incombent en vertu de la
-LACI en respectant les instructions et directives qui lui sont adressées par le
-seco, autorité de surveillance en matière d'assurance-chômage.
-
-Contrôle, révision
-
-Art. 13 1Le contrôle de la gestion, la révision des paiements et la surveillance
-sont effectués conformément aux dispositions contenues aux articles 83,
-alinéa 1, lettres c et d, 110 et 111 LACI.
-2
-
-La CCNAC établit annuellement un rapport de gestion.
+Art. 11 Le contrôle de la gestion, la révision des paiements et la surveillance
+sont effectués conformément aux articles 83, alinéa 1, lettres c à h, et 110
+LACI.
 
 Responsabilité
 
-Art. 14 La responsabilité du canton en tant que fondateur de la CCNAC est
-régie par l'article 82 LACI.
+Art. 12 1La responsabilité de la CCNAC envers les assurés et les tiers est
+régie par l’article 82a LACI.
+2
 
+En cas de collaboration avec d'autres fondateurs de caisses de chômage au
+sens de l'article 5, alinéa 1, chaque fondateur répond du dommage selon les
+articles 82 et 82a LACI.
+3
+
+Les modalités de la responsabilité entre les parties à la convention de
+collaboration sont réglées dans la convention visée à l'article 5, alinéa 2.
 Fonds de réserve
 
-Art. 1511) Un fonds de réserve pour risque de responsabilité de la CCNAC est
-constituée. Cette réserve ne peut être utilisée que pour la prise en charge du
-montant contesté par le seco lors de révision comptable ou des dossiers
-d'indemnisation.
+Art. 13 1Un fonds de réserve pour risque de responsabilité de la CCNAC est
+constitué et géré de manière autonome par la CCNAC.
+2
 
+Il ne peut être en principe utilisé que pour la prise en charge du montant
+contesté par le seco lors de révision comptable ou des dossiers
+d'indemnisation.
+3
+
+L’état du fonds de réserve fait l’objet d’une communication régulière au
+fondateur.
+
+CHAPITRE 4
+Dispositions finales
 Approbation
 
-Art. 1612) Le présent règlement est soumis à l'approbation du seco,
+Art. 14 Le présent règlement est soumis à l'approbation du seco,
 conformément à l'article 79, alinéa 1, LACI.
 
 Abrogation
 
-Art. 17 Le règlement de la Caisse cantonale neuchâteloise d'assurance
-contre le chômage, du 2 juillet 198613), est abrogé.
+Art. 15 Le règlement fixant l'organisation de la Caisse cantonale
+neuchâteloise d'assurance-chômage, du 12 mars 19975), est abrogé.
 
+5)
+
+FO 1997 N° 22
+
+3
+
+823.31
 Entrée en vigueur
 
-Art. 18
+Art. 16
+2008.
 
 1
 
-Le présent règlement entre en vigueur avec effet au 1er janvier 1997.
+Le présent règlement entre en vigueur avec effet au 1er septembre
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-10)
+Règlement approuvé par le Secrétariat à l'économie le 20 novembre 2008.
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-13)
-RLN XII 10
-11)
-
-3
+4
