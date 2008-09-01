@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2005-08-30"
-source: "https://www.lexfind.ch/tolv/177505/fr"
+version: "2008-09-02"
+source: "https://www.lexfind.ch/tolv/177507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31612"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ LOI
 du .............
 LE GRAND CONSEIL (1)
 vu ............ (considérants éventuels),
-Décrète ce qui suit:
+Décrète ce qui suit :
 (texte)
 Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
 Fait et donné à Genève, le ............., sous le sceau de la République et les signatures du président et du secrétaire du Grand Conseil.
@@ -104,15 +104,15 @@ Les textes nouveaux doivent comporter :
 a) des notes marginales;
 la numérotation des articles et des alinéas.
 Art. 7A (8) Vérification
-La chancellerie d’Etat et le service du Grand Conseil vérifient les textes de lois à l'occasion de leur dépôt, puis lorsque le Grand Conseil est saisi du rapport recommandant leur
-adoption. Ils saisissent le bureau du Grand Conseil de leurs propositions éventuelles de rectification.
+La chancellerie d'Etat et le secrétariat général du Grand Conseil vérifient les textes de lois à l'occasion de leur dépôt, puis lorsque le Grand Conseil est saisi du rapport recommandant
+leur adoption.(9) Ils saisissent le bureau du Grand Conseil de leurs propositions éventuelles de rectification.
 Art. 7B (8) Rectifications formelles
-1 Après l’adoption d’une loi et avant la première publication de l’acte législatif, au sens de l’article 8 de la présente loi, le service du Grand Conseil peut, en coordination avec la
-chancellerie d'Etat, procéder de lui-même à la rectification d'erreurs orthographiques, grammaticales, typographiques ou légistiques, pour autant que ces erreurs soient manifestes et ne
-modifient en rien l'acte législatif sur le fond. La commission législative en est immédiatement informée.
-2 Lorsque la rectification doit intervenir après la première publication de l’acte législatif, au sens de l’article 8 de la présente loi, le service du Grand Conseil ou la chancellerie d'Etat la
-signale au bureau du Grand Conseil, qui la transmet à la commission législative. Celle-ci fait part de ses objections éventuelles au bureau du Grand Conseil dans les plus brefs délais.
-La rectification est alors intégrée dans l’acte législatif promulgué.
+1 Après l'adoption d'une loi et avant la première publication de l'acte législatif, au sens de l'article 8 de la présente loi, le secrétariat général du Grand Conseil peut, en coordination
+avec la chancellerie d'Etat, procéder de lui-même à la rectification d'erreurs orthographiques, grammaticales, typographiques ou légistiques, pour autant que ces erreurs soient
+manifestes et ne modifient en rien l'acte législatif sur le fond.(9) La commission législative en est immédiatement informée.
+2 Lorsque la rectification doit intervenir après la première publication de l'acte législatif, au sens de l'article 8 de la présente loi, le secrétariat général du Grand Conseil ou la
+chancellerie d'Etat la signale au bureau du Grand Conseil, qui la transmet à la commission législative.(9) Celle-ci fait part de ses objections éventuelles au bureau du Grand Conseil
+dans les plus brefs délais. La rectification est alors intégrée dans l’acte législatif promulgué.
 3 Lorsque la rectification doit intervenir après la publication définitive de l'acte législatif, au sens de l’article 13 de la présente loi, la chancellerie d'Etat la signale avant chaque mise à
 jour du recueil systématique de la législation genevoise au bureau du Grand Conseil, qui la transmet à la commission législative. Celle-ci fait part de ses objections éventuelles au
 bureau du Grand Conseil dans les plus brefs délais. La chancellerie d'Etat intègre alors les rectifications au texte consolidé publié dans le recueil systématique de la législation
@@ -172,9 +172,9 @@ l’exclusion des actes qui concernent :
 a) une personne privée considérée isolément;
 b) un événement considéré isolément;
 c) une chose ou un lieu considérés isolément;
-d) l’applicabilité d’un acte, d’un texte ou d’un plan déterminés;
 
-e) l’expression d’un voeu ou ne créant pas de droit;
+d) l’applicabilité d’un acte, d’un texte ou d’un plan déterminés;
+e) l’expression d’un vœu ou ne créant pas de droit;
 f) les questions de détail relatives au fonctionnement du Conseil d’Etat et de l’administration.
 2 En dérogation à l’alinéa 1, le Conseil d’Etat peut ordonner l’insertion d’actes en raison de l’intérêt qu’ils présentent.
 Art. 20 Tenue à jour
@@ -212,32 +212,30 @@ Entrée en vigueur
 
 25.03.1960
 15.07.1960
-
-06.05.1960
-26.08.1960
-
 12.09.1964
 18.12.1980
 18.09.1987
 01.04.1993
 23.06.2005
+26.06.2008
 
+06.05.1960
+26.08.1960
 23.10.1964
 31.01.1981
 14.11.1987
 22.05.1993
 30.08.2005
+02.09.2008
 
 Modifications :
 1. n.t. : 4/1 préambule
 Création du RSG
 2. n.t. : 3/1 préambule, 4/1, 11, 12/1-3, 14/1, 17/a
-3. n. : (d. : 8/3
-8/4) 8/3; n.t. : 13/1
+3. n. : (d. : 8/3 >> 8/4) 8/3; n.t. : 13/1
 4. n.t. : 5-6, 8/1
 5. n. : 14A; n.t. : 8/2; a. : 2
 6. n. : 20A
 7. n. : 6A-6B; n.t. : 1, 3/2, 4/2, 5-6
-8. n. : 7A-7D, ( d. : 8/4
-
-8/5) 8/4
+8. n. : 7A-7D, ( d. : 8/4 >> 8/5) 8/4
+9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1
