@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.03"
 title: "Règlement relatif aux traducteurs-jurés"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/175546/fr"
+version: "2008-09-04"
+source: "https://www.lexfind.ch/tolv/175548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31435"
 format: "pdf"
 ---
@@ -18,16 +18,16 @@ Tableau historique
 du 6 décembre 2004
 (Entrée en vigueur : 14 décembre 2004)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Principe et conditions
 Art. 1 Principe
 1 L'activité de traducteur-juré consiste à traduire par écrit, principalement à partir d'une langue étrangère vers le français, ou subsidiairement, du français vers une langue étrangère, tout
 document nécessitant une certification officielle.
-2 L'assermentation n'est pas accordée pour le seul exercice de la traduction du français vers une ou plusieurs langues étrangères.
+2 L’assermentation n’est pas accordée pour le seul exercice de la traduction du français vers une ou plusieurs langues étrangères.
 Art. 2 Conditions
-1 Selon le principe défini à l'article 1, l'assermentation en qualité de traducteur-juré peut être sollicitée par toute personne remplissant les conditions suivantes :
+1 Selon le principe défini à l’article 1, l’assermentation en qualité de traducteur-juré peut être sollicitée par toute personne remplissant les conditions suivantes :
 a) être titulaire d'un diplôme universitaire de traduction et justifier, postérieurement à son obtention, d'une pratique de la traduction, essentiellement dans le domaine juridique,
 exercée à titre d'activité professionnelle régulière pendant 3 ans, compris dans un délai de 5 ans précédant immédiatement la demande d'assermentation;
 b) ou être titulaire d'une licence universitaire notamment en droit, en économie, en sciences politiques ou en lettres et justifier, postérieurement à son obtention, d'une pratique de
@@ -38,9 +38,9 @@ d) être domicilié en Suisse depuis 3 ans dont la dernière année à Genève;
 e) offrir par ses antécédents et son comportement toute garantie d'honorabilité et de solvabilité;
 f) ne pas être au bénéfice d'un contrat de travail ou de tout autre rapport contractuel impliquant un lien de subordination, pour une part importante de son activité professionnelle,
 auprès d'une collectivité ou administration publique locale, nationale ou internationale, ou encore auprès d'une représentation diplomatique étrangère.
-2 Les conditions énoncées à l'alinéa 1 doivent être maintenues pendant toute la période durant laquelle le traducteur-juré est autorisé à exercer cette activité et à en porter le titre. Le
+2 Les conditions énoncées à l’alinéa 1 doivent être maintenues pendant toute la période durant laquelle le traducteur-juré est autorisé à exercer cette activité et à en porter le titre. Le
 traducteur-juré doit en particulier conserver son domicile à Genève.
-3 L'assermentation peut être sollicitée pour 4 langues au maximum.
+3 L’assermentation peut être sollicitée pour 4 langues au maximum.
 
 Chapitre II Procédure d'assermentation
 Art. 3 Requête au Conseil d'Etat
@@ -51,40 +51,43 @@ a) une lettre de candidature, présentée dans toutes les langues sollicitées y
 souhaite être assermenté en qualité de traducteur-juré, et mentionnant si possible toute personne de référence;
 b) toutes pièces justificatives permettant d'établir que les conditions énumérées à l'article 2 sont remplies, ainsi que toutes précisions sur le statut professionnel actuel du
 candidat.
-3 La procédure décrite aux alinéas 1 et 2 du présent article s'applique également aux demandes d'assermentation complémentaire.
+3 La procédure décrite aux alinéas 1 et 2 du présent article s’applique également aux demandes d’assermentation complémentaire.
 Art. 4 Instruction
 1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 sont remplies, la chancellerie d'Etat soumet la candidature au département des
 institutions(1) pour préavis.
 2 Si le préavis du département des institutions (1) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés, prévue à l'article
 14.
-3 Cette commission vérifie l'admissibilité du candidat à l'examen d'aptitude, au regard des documents produits et visés à l'article 2 du présent règlement.
-Art. 5 Examen d'aptitude
-1 La commission d'examen des traducteurs-jurés contrôle les connaissances du candidat en français et dans les langues pour lesquelles ce dernier sollicite l'assermentation.
-2 Les modalités de l'examen d'aptitude sont définies par la commission et portées à la connaissance du candidat lors de la convocation à l'examen.
-3 A l'issue de la procédure d'examen, la commission émet un préavis à l'intention de la chancellerie d'Etat.
+3 Cette commission vérifie l’admissibilité du candidat à l’examen d’aptitude, au regard des documents produits et visés à l’article 2 du présent règlement.
+Art. 5 Examen d’aptitude
+1 La commission d’examen des traducteurs-jurés contrôle les connaissances du candidat en français et dans les langues pour lesquelles ce dernier sollicite l’assermentation.
+2 Les modalités de l’examen d’aptitude sont définies par la commission et portées à la connaissance du candidat lors de la convocation à l’examen.
+3 A l’issue de la procédure d’examen, la commission émet un préavis à l’intention de la chancellerie d’Etat.
 Art. 6 Emolument
-1 Lors de la convocation à l'examen d'aptitude, le candidat est invité à s'acquitter d'un émolument qui s'élève à :
+1 Lors de la convocation à l’examen d’aptitude, le candidat est invité à s’acquitter d’un émolument qui s’élève à :
 a) émolument de base pour la première combinaison linguistique
 
 300 F
 
-b) émolument complémentaire pour chaque combinaison linguistique supplémentaire 150 F
-2 Le candidat doit s'acquitter de l'émolument dû avant le début de la session d'examens pour laquelle il est convoqué. A défaut, il n'est pas admis à participer à cette session.
-3 L'émolument est acquis à la chancellerie d'Etat, sauf absence à l'examen d'aptitude pour justes motifs dûment établis par pièces justificatives.
+b) émolument complémentaire pour chaque combinaison linguistique supplémentaire
+
+150 F
+
+2 Le candidat doit s’acquitter de l’émolument dû avant le début de la session d’examens pour laquelle il est convoqué. A défaut, il n’est pas admis à participer à cette session.
+3 L’émolument est acquis à la chancellerie d’Etat, sauf absence à l’examen d’aptitude pour justes motifs dûment établis par pièces justificatives.
 Art. 7 Assermentation
 1 En cas de préavis favorable de la commission d'examen des traducteurs-jurés, la chancellerie d'Etat soumet la candidature de l'intéressé au Conseil d'Etat en vue de son
 assermentation.
-2 Le Conseil d'Etat statue souverainement, notamment en fonction des besoins.
-3 La personne dont la candidature a été admise par le Conseil d'Etat prête le serment suivant :
+2 Le Conseil d’Etat statue souverainement, notamment en fonction des besoins.
+3 La personne dont la candidature a été admise par le Conseil d’Etat prête le serment suivant :
 « Je jure ou je promets solennellement :
-- de remplir avec dévouement les devoirs de la fonction à laquelle je suis appelé;
-- de me conformer complètement à ce qu'exigent les lois et règlements qui la concernent;
-- et, en général, d'apporter à l'exécution des travaux qui me sont confiés, fidélité, discrétion, zèle et exactitude. »
+– de remplir avec dévouement les devoirs de la fonction à laquelle je suis appelé;
+– de me conformer complètement à ce qu’exigent les lois et règlements qui la concernent;
+– et, en général, d’apporter à l’exécution des travaux qui me sont confiés, fidélité, discrétion, zèle et exactitude. »
 4 Dès qu'il a été assermenté, le traducteur-juré est autorisé à porter ce titre et à exercer cette activité.
 Art. 8 Refus d'assermentation
-1 Lorsque la demande d'un candidat est écartée pour un motif autre que l'échec à l'examen d'aptitude, le Conseil d'Etat déclare sa demande irrecevable. Il en va de même lorsqu'un
+1 Lorsque la demande d’un candidat est écartée pour un motif autre que l’échec à l’examen d’aptitude, le Conseil d’Etat déclare sa demande irrecevable. Il en va de même lorsqu'un
 candidat n'a pas été admis à participer à la session d'examen en raison du non-paiement de l'émolument, ou lorsqu'il ne s'est pas présenté à l'examen d'aptitude sans motif valable, ou,
-en cas de nouvelle requête, si le délai fixé à l'alinéa 2 n'est pas respecté.
+en cas de nouvelle requête, si le délai fixé à l’alinéa 2 n’est pas respecté.
 2 Lorsque le Conseil d'Etat a refusé l'assermentation en raison de l'échec à l'examen d'aptitude, l'intéressé peut présenter une nouvelle requête, pour les mêmes combinaisons
 linguistiques, après écoulement d'au minimum une année dès l'entrée en force de la décision de rejet.
 3 Trois échecs à l'examen d'aptitude excluent définitivement l'assermentation pour la ou les combinaisons linguistiques considérées.
@@ -95,9 +98,9 @@ Art. 9 Sceau
 2 Ils sont tenus de restituer d'office ce sceau à la chancellerie d'Etat, si leur autorisation est suspendue ou prend fin.
 Art. 10 Tableau
 La chancellerie d'Etat dresse un tableau des traducteurs-jurés, qui est publié mensuellement dans la Feuille d'avis officielle.
-
 Art. 11 Obligations et responsabilités
 1 Les traducteurs-jurés ne peuvent apposer leur sceau que sur les traductions réalisées dans les combinaisons linguistiques pour lesquelles ils ont été assermentés.
+
 2 Ils sont tenus de procéder en priorité aux traductions qui leur sont demandées par les services de l'Etat.
 3 Ils sont également tenus d'effectuer en priorité les traductions, ainsi que les révisions de traductions réalisées par des tiers, qui leur sont demandées par les particuliers lorsqu'elles
 nécessitent une certification officielle.
@@ -115,29 +118,27 @@ Art. 12 Tarif
 entières. Les chiffres et tableaux sont convertis en lignes normalisées. Le texte de la langue d'aboutissement fait foi pour le calcul des lignes. Toutefois pour les langues
 idéographiques, le décompte des lignes est effectué à partir du français.
 2 Le prix minimum par document unique est de 75 F.
-3 Le tarif des traductions est fixé par groupe de langues. Le prix du groupe de langues le plus élevé est toujours déterminant pour le calcul. Les fourchettes suivantes sont applicables:
+3 Le tarif des traductions est fixé par groupe de langues. Le prix du groupe de langues le plus élevé est toujours déterminant pour le calcul. Les fourchettes suivantes sont applicables :
+Langues indo-européennes
+
+Langues non indo‑européennes
+
 Groupe de langues
-
+Langues latines et germaniques Autres langues indo‑européennes
 Prix par ligne
-
-1. langues latines et germaniques
 
 3,50 F à 4,50 F
 
-2. autres langues européennes
-
 4,50 F à 5,50 F
-
-3. langues non-européennes
 
 5,00 F à 8,00 F
 
-Le montant le plus bas de la fourchette correspond au prix minimum conseillé et le montant le plus élevé au prix maximum autorisé.
-4 Lorsqu'une mise en page identique à l'original est demandée, un supplément jusqu'à 20 F par page peut être facturé.
+Le montant le plus bas de la fourchette correspond au prix minimum conseillé et le montant le plus élevé au prix maximum autorisé. (3)
+4 Lorsqu'une mise en page identique à l'original est demandée, un supplément jusqu’à 20 F par page peut être facturé.
 5 Les traducteurs-jurés peuvent, sur devis écrit uniquement, exiger un supplément de 50 à 100% pour les travaux urgents ou pour ceux qui exigent un travail de nuit ou durant les jours
 fériés.
 6 Les travaux de vérification et de certification conforme de traductions effectuées par d'autres traducteurs sont de 50% du tarif applicable selon les dispositions du présent article.
-7 Lorsque le traducteur-juré est appelé, dans le cadre d'un même mandat, à traduire plusieurs documents dont seules les références et/ou les noms propres varient, sans modification
+7 Lorsque le traducteur-juré est appelé, dans le cadre d’un même mandat, à traduire plusieurs documents dont seules les références et/ou les noms propres varient, sans modification
 du corps du texte, le premier document traduit est facturé conformément au tarif ci-dessus, les autres documents ne peuvent être facturés qu'à la moitié du prix de la première
 traduction.
 8 Lorsque le traducteur-juré est appelé à établir plusieurs exemplaires originaux identiques pour un seul client, le premier document traduit est facturé conformément au tarif ci-dessus,
@@ -147,7 +148,7 @@ Art. 13 Validité et renouvellement de l'autorisation
 nécessaires à exercer cette activité et à en porter le titre.
 2 Elle contrôle notamment le domicile de celui-ci, son statut professionnel et s'il a une pratique régulière de la traduction dans les combinaisons linguistiques pour lesquelles il a été
 assermenté.
-3 La confirmation de l'autorisation pour une nouvelle période de cinq ans a lieu par lettre de la chancellerie d'Etat. (2)
+3 La confirmation de l’autorisation pour une nouvelle période de cinq ans a lieu par lettre de la chancellerie d’Etat. (2)
 4 Il est perçu un émolument de 100 F. (2)
 Art. 14 Commission d'examen des traducteurs-jurés
 1 Les membres de la commission d'examen des traducteurs-jurés sont nommés pour 4 ans par le Conseil d'Etat, au début de chaque législature.
@@ -170,7 +171,7 @@ Elle peut en particulier proposer au Conseil d'Etat la suspension de son autoris
 4 Les litiges entre les traducteurs-jurés d'une part et leurs clients d'autre part relèvent des tribunaux civils ordinaires.
 Art. 16 Réclamation et recours
 1 Les décisions de la chancellerie d'Etat peuvent faire l'objet d'une réclamation dans un délai de 30 jours dès leur notification.
-2 Le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du
+2 Le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du
 12 septembre 1985.
 
 Chapitre V Dispositions finales et transitoires
@@ -180,7 +181,7 @@ Art. 18 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 19 Dispositions transitoires
 1 Le présent règlement s'applique aux faits survenus postérieurement à sa date d'entrée en vigueur.
-2 L'article 2, alinéa 1, lettres a et b, ne s'applique pas aux traducteurs-jurés assermentés avant le 13 juillet 2000, sous réserve des demandes d'assermentation déposées après cette
+2 L’article 2, alinéa 1, lettres a et b, ne s'applique pas aux traducteurs-jurés assermentés avant le 13 juillet 2000, sous réserve des demandes d'assermentation déposées après cette
 date pour une ou des combinaisons linguistiques complémentaires.
 
 RSG
@@ -201,10 +202,13 @@ Entrée en vigueur
 
 28.02.2006
 10.01.2007
+27.08.2008
 
 28.02.2006
 01.07.2007
+04.09.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 14)
 2. n. : 13/4; n.t. : 13/3
+3. n.t. : 12/3
