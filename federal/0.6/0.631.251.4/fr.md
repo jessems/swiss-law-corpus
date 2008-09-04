@@ -4,8 +4,8 @@ sr: "0.631.251.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/719_749_752"
 title: "Convention douanière du 4 juin 1954 relative à l'importation temporaire de véhicules routiers privés (avec acte final)"
 lang: "fr"
-version: "1958-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/719_749_752/19580605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-719_749_752-19580605-fr-pdf-a.pdf"
+version: "2008-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/719_749_752/20080905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-719_749_752-20080905-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,15 @@ Approuvée par l’Assemblée fédérale le 6 mars 19561
 Instrument de ratification déposé par la Suisse le 23 mai 1956
 Entrée en vigueur pour la Suisse le 15 décembre 1957
 
-(Etat le 10 août 2004)
+(Etat le 5 septembre 2008)
 
 Les Parties contractantes 2,
 Désireuses de faciliter le développement du tourisme international,
 Considérant les objets de la Convention sur la circulation routière adoptée par la
-Conférence des Nations Unies sur les transports routiers et les transports automobiles tenue à Genève, du 23 août au 19 septembre 1949, et ouverte à la signature à
-Genève le 19 septembre 1949.
-Ont décidé de conclure une Convention et sont convenues des dispositions suivantes:
+Conférence des Nations Unies sur les transports routiers et les transports automobiles tenue à Genève, du 23 août au 19 septembre 1949, et ouverte à la signature
+à Genève le 19 septembre 1949.
+Ont décidé de conclure une Convention et sont convenues des dispositions
+suivantes:
 
 Chapitre I
 Définitions
@@ -41,12 +42,9 @@ présente Convention, à l’exclusion des redevances et impositions dont le
 montant est limité au coût approximatif des services rendus;
 b.
 
-Par «véhicules», à moins que le contraire ne résulte du contexte, tous véhicules routiers à moteur (y compris les cycles à moteur) et les remorques (importées avec le véhicule ou séparément), ainsi que leurs pièces de rechange,
-leurs accessoires et équipement normaux importés avec le véhicule;
-
-c.
-
-Par «usage privé», l’utilisation à des fins autres que le transport des personnes moyennant rémunération, prime ou autre avantage matériel, et autres que
+Par «véhicules», à moins que le contraire ne résulte du contexte, tous véhicules routiers à moteur (y compris les cycles à moteur) et les remorques
+(importées avec le véhicule ou séparément), ainsi que leurs pièces de
+rechange, leurs accessoires et équipement normaux importés avec le véhicule;
 
 RO 1958 749; FF 1955 II 713
 1
@@ -65,7 +63,11 @@ depuis le 30 oct. 1992 (RO 1993 1159).
 
 Régime général
 
+c.
+
+Par «usage privé», l’utilisation à des fins autres que le transport des personnes moyennant rémunération, prime ou autre avantage matériel, et autres que
 le transport industriel ou commercial de marchandises avec ou sans rémunération;
+
 d.
 
 Par «titre d’importation temporaire», le document douanier permettant de
@@ -77,16 +79,17 @@ f .6 Par «association émettrice», une association autorisée à émettre des 
 d’importation temporaire;
 g.7 Par «association garante», une association agréée par les autorités douanières d’une Partie contractante pour se porter caution des personnes qui utilisent des titres d’importation temporaire;
 h.8 Par «organisation internationale», une organisation à laquelle sont affiliées
-des associations nationales qui sont habilitées à émettre et à garantir des titres d’importation temporaire;
+des associations nationales qui sont habilitées à émettre et à garantir des
+titres d’importation temporaire;
 i.9
 
 Par «Partie contractante», un Etat ou une organisation d’intégration économique régionale, partie à la présente Convention;
 
 j.10 Par «organisation d’intégration économique régionale», une organisation
-instituée et composée par des Etats visés au paragraphe 1 de l’article 33 de la
-présente Convention et ayant compétence pour adopter sa propre législation
-qui est obligatoire pour ses Etats membres dans les matières couvertes par la
-présente Convention et pour décider, selon ses procédures internes, d’adhérer à la présente Convention.
+instituée et composée par des Etats visés au par. 1 de l’art. 33 de la présente
+Convention et ayant compétence pour adopter sa propre législation qui est
+obligatoire pour ses Etats membres dans les matières couvertes par la présente Convention et pour décider, selon ses procédures internes, d’adhérer à
+la présente Convention.
 
 4
 
@@ -133,8 +136,9 @@ personnes qui ont leur résidence normale en dehors de son territoire.
 2.11 Les Parties contractantes peuvent, dans les conditions fixées dans la présente
 Convention, prescrire que ces véhicules soient placés sous le couvert d’un titre
 d’importation temporaire garantissant le paiement des droits et taxes à l’importation
-ou d’une somme équivalente, sous réserve des dispositions spéciales du paragraphe 4 de l’article 27, en cas de non-réexportation dans les délais impartis du
-véhicule couvert par le titre en question.
+ou d’une somme équivalente, sous réserve des dispositions spéciales du par. 4 de
+l’art. 27, en cas de non-réexportation dans les délais impartis du véhicule couvert par
+le titre en question.
 Art. 3
 Sont admis en franchise des droits et taxes à l’importation, et sans prohibitions ni
 restrictions d’importation, les combustibles et carburants contenus dans les réservoirs normaux des véhicules importés temporairement, étant entendu que le réservoir normal est celui prévu par le constructeur pour le type (Je véhicule en question.
@@ -180,7 +184,8 @@ de leur délivrance.
 Art. 7
 1. Les titres d’importation temporaire valables pour les territoires de toutes les Parties contractantes ou de plusieurs d’entre elles seront désignés sous le nom de «carnets de passages en douane» et doivent être conformes au modèle qui figure à
 l’annexe 1 de la présente Convention.
-2. Si le carnet de passages en douane n’est pas valable pour un ou plusieurs territoires, l’association qui délivre le titre doit en faire mention sur la couverture et les volets d’entrée du carnet.
+2. Si le carnet de passages en douane n’est pas valable pour un ou plusieurs territoires, l’association qui délivre le titre doit en faire mention sur la couverture et les
+volets d’entrée du carnet.
 3.12 Les titres d’importation temporaire valables exclusivement pour le territoire
 d’une seule Partie contractante peuvent être conformes au modèle figurant à
 l’annexe 2 de la présente Convention. Il est loisible aux Parties contractantes
@@ -269,19 +274,21 @@ Dans le cas des véhicules loués, les autorités douanières des Parties contra
 le droit d’exiger la réexportation du véhicule au moment où le locataire quitte le
 pays d’importation temporaire.
 2. La preuve de réexportation est fournie par le visa de sortie apposé régulièrement
-sur un titre d’importation temporaire par les autorités douanières du pays où les véhicules ont été importés temporairement.
+sur un titre d’importation temporaire par les autorités douanières du pays où les
+véhicules ont été importés temporairement.
 Art. 13
-1. Nonobstant l’obligation de réexportation prévue à l’article 12, en cas d’accident
+1. Nonobstant l’obligation de réexportation prévue à l’art. 12, en cas d’accident
 dûment établi, la réexportation des véhicules gravement endommagés n’est pas exigée, pourvu qu’ils soient, suivant ce que les autorités douanières exigent:
-a.
 
 6
 
-Soit soumis aux droits et taxes à l’importation dus en l’espèce;
-
 Importation temporaire de véhicules routiers privés
 
+a.
+
 0.631.251.4
+
+Soit soumis aux droits et taxes à l’importation dus en l’espèce;
 
 b.17 Soit abandonnés francs de tous frais au Trésor public du pays d’importation
 temporaire, auquel cas le titulaire du titre d’importation temporaire sera exonéré des droits et taxes à l’importation;
@@ -296,16 +303,22 @@ saisies pratiquées par elles ou sur leur initiative sur des véhicules placés 
 mesures qu’elles entendent adopter.
 Art. 14
 Les véhicules se trouvant dans le territoire de l’une des Parties contractantes, sous le
-couvert d’un titre d’importation temporaire, ne peuvent pas être utilisés, même accessoirement, à des transports s’effectuant contre rémunération, prime ou autre
+couvert d’un titre d’importation temporaire, ne peuvent pas être utilisés, même
+accessoirement, à des transports s’effectuant contre rémunération, prime ou autre
 avantage matériel, entre des points situés à l’intérieur des frontières de ce territoire.
 Art. 15
 Les bénéficiaires de l’importation temporaire ont le droit d’importer autant de fois
 que de besoin, pendant la durée de validité des titres d’importation temporaire, les
-véhicules repris sur ces titres, sous la réserve de faire constater chaque passage (entrée et sortie), si les autorités douanières l’exigent, par un visa des agents des douanes intéressés. Toutefois, il peut être émis des titres valables pour un seul voyage.
+véhicules repris sur ces titres, sous la réserve de faire constater chaque passage
+(entrée et sortie), si les autorités douanières l’exigent, par un visa des agents des
+douanes intéressés. Toutefois, il peut être émis des titres valables pour un seul
+voyage.
 Art. 16
-Lorsqu’il est fait usage de titres d’importation temporaire ne comportant pas de volets détachables à chaque passage, les visas apposés par les agents des douanes entre
-la première entrée et la dernière sortie ont un caractère provisoire. Néanmoins, lorsque le dernier visa apposé est un visa de sortie provisoire, ce visa est admis comme
-justification de la réexportation du véhicule ou des pièces détachées importées temporairement.
+Lorsqu’il est fait usage de titres d’importation temporaire ne comportant pas de
+volets détachables à chaque passage, les visas apposés par les agents des douanes
+entre la première entrée et la dernière sortie ont un caractère provisoire. Néanmoins,
+lorsque le dernier visa apposé est un visa de sortie provisoire, ce visa est admis
+comme justification de la réexportation du véhicule ou des pièces détachées importées temporairement.
 
 17
 18
@@ -322,10 +335,13 @@ depuis le 30 oct. 1992 (RO 1993 1159).
 Régime général
 
 Art. 17
-Lorsqu’il est fait usage de titres d’importation temporaire comportant des volets détachables à chaque passage, chaque constatation d’entrée comporte prise en charge
-du titre par la douane et chaque constatation de sortie ultérieure comporte sa décharge définitive, sous réserve des dispositions de l’article 18.
+Lorsqu’il est fait usage de titres d’importation temporaire comportant des volets
+détachables à chaque passage, chaque constatation d’entrée comporte prise en
+charge du titre par la douane et chaque constatation de sortie ultérieure comporte sa
+décharge définitive, sous réserve des dispositions de l’art. 18.
 Art. 18
-Lorsque les autorités douanières d’un pays ont déchargé définitivement et sans réserve un titre d’importation temporaire, elles ne peuvent plus réclamer à l’association garante le paiement des droits et taxes à l’importation à moins que le certificat de décharge n’ait été obtenu abusivement ou frauduleusement.
+Lorsque les autorités douanières d’un pays ont déchargé définitivement et sans
+réserve un titre d’importation temporaire, elles ne peuvent plus réclamer à l’association garante le paiement des droits et taxes à l’importation à moins que le certificat de décharge n’ait été obtenu abusivement ou frauduleusement.
 Art. 19
 Les visas des titres d’importation temporaire utilisés dans les conditions prévues par
 la présente Convention ne donnent pas lieu au paiement d’une rémunération pour le
@@ -336,8 +352,9 @@ Chapitre VI
 Prolongation de validité et renouvellement des titres d’importation
 temporaire
 Art. 2019
-Il est passé outre au défaut de constatation de la réexportation, dans les délais impartis, des véhicules temporairement importés lorsque ceux-ci sont présentés aux
-autorités douanières pour réexportation dans les quatorze jours à partir de l’expiration du délai d’admission temporaire de ces véhicules et qu’il est donné des explications satisfaisantes pour justifier ce retard.
+Il est passé outre au défaut de constatation de la réexportation, dans les délais impartis, des véhicules temporairement importés lorsque ceux-ci sont présentés aux autorités douanières pour réexportation dans les quatorze jours à partir de l’expiration du
+délai d’admission temporaire de ces véhicules et qu’il est donné des explications
+satisfaisantes pour justifier ce retard.
 Art. 2120
 En ce qui concerne les carnets de passages en douane, chacune des Parties contractantes reconnaît comme valables les prolongations de validité accordées par l’une
 quelconque d’entre elles, conformément à la procédure établie à l’annexe 3 de la
@@ -401,7 +418,8 @@ Régime général
 cule ou des pièces détachées des visas de passage apposés par les autorités douanières des pays postérieurement visités.23
 2. En cas de destruction, perte ou vol d’un titre d’importation temporaire, qui n’a
 pas été régulièrement déchargé mais qui se rapporte à un véhicule ou à des pièces
-détachées qui ont été réexportés, les autorités douanières du pays d’importation acceptent, comme justification de la réexportation, la présentation d’un certificat
+détachées qui ont été réexportés, les autorités douanières du pays d’importation
+acceptent, comme justification de la réexportation, la présentation d’un certificat
 conforme au modèle figurant à l’annexe 424 de la présente Convention délivré par
 une autorité officielle (consul, douane, police, maire, huissier, etc.) et attestant que le
 véhicule ou les pièces détachées précités ont été présentés à ladite autorité et se
@@ -409,22 +427,25 @@ trouvent hors du pays d’importation postérieurement à la date d’échéance
 En lieu et place, elles acceptent toute autre justification valable établissant que le
 véhicule ou les pièces détachées se trouvent hors du pays d’importation temporaire.25
 3. En cas de destruction, perte ou vol d’un carnet de passages en douane se rapportant à un véhicule ou à des pièces détachées se trouvant dans le territoire d’une des
-Parties contractantes, les autorités douanières de cette Partie effectueront, à la demande de l’association intéressée, la prise en charge d’un titre de remplacement dont
-la validité expire à la date d’expiration de la validité du carnet remplacé. Cette prise
-en charge annule la prise en charge effectuée antérieurement sur le carnet détruit,
-perdu ou volé. En cas d’utilisation abusive d’un carnet après l’annulation de sa validité par les autorités douanières et l’association émettrice, cette dernière ne pourra
-être tenue pour responsable des droits et taxes à l’importation à payer.26 Si, en vue
-de la réexportation du véhicule ou des pièces détachées, il est délivré, au lieu d’un
-titre de remplacement, une licence d’exportation ou un document analogue, le visa
-de sortie apposé sur cette licence ou sur ce document est accepté comme justification
-de la réexportation.
+Parties contractantes, les autorités douanières de cette Partie effectueront, à la
+demande de l’association intéressée, la prise en charge d’un titre de remplacement
+dont la validité expire à la date d’expiration de la validité du carnet remplacé. Cette
+prise en charge annule la prise en charge effectuée antérieurement sur le carnet
+détruit, perdu ou volé. En cas d’utilisation abusive d’un carnet après l’annulation de
+sa validité par les autorités douanières et l’association émettrice, cette dernière ne
+pourra être tenue pour responsable des droits et taxes à l’importation à payer.26 Si,
+en vue de la réexportation du véhicule ou des pièces détachées, il est délivré, au lieu
+d’un titre de remplacement, une licence d’exportation ou un document analogue, le
+visa de sortie apposé sur cette licence ou sur ce document est accepté comme justification de la réexportation.
 4. Lorsqu’un véhicule est volé après avoir été réexporté du pays d’importation, sans
 que la sortie ait été régulièrement constatée sur le titre d’importation temporaire et
 sans que figurent sur le titre des visas d’entrée apposés par les autorités douanières
 des pays postérieurement visités, ce titre peut être néanmoins régularisé à condition
-que l’association garante le présente et fournisse des preuves du vol qui seront jugées satisfaisantes. Si le titre n’est pas périmé, son dépôt peut être exigé par les autorités douanières.
+que l’association garante le présente et fournisse des preuves du vol qui seront
+jugées satisfaisantes. Si le titre n’est pas périmé, son dépôt peut être exigé par les
+autorités douanières.
 Art. 25
-Dans les cas visés à l’article 24, les autorités douanières se réservent le droit de percevoir une taxe de régularisation.
+Dans les cas visés à l’art. 24, les autorités douanières se réservent le droit de percevoir une taxe de régularisation.
 
 23
 24
@@ -433,8 +454,8 @@ Dans les cas visés à l’article 24, les autorités douanières se réservent 
 
 10
 
-Nouvelle teneur des 2e à 4e phrases selon la modification approuvée par le CF le 20 janv.
-1993, en vigueur depuis le 30 oct. 1992 (RO 1993 1159).
+Nouvelle teneur des 2e à 4e phrases selon la modification approuvée par le CF le
+20 janv. 1993, en vigueur depuis le 30 oct. 1992 (RO 1993 1159).
 Nouveau ch. selon la modification approuvée par le CF le 20 janv. 1993, en vigueur
 depuis le 30 oct. 1992 (RO 1993 1159).
 Nouvelle teneur de la dernière phrase selon la modification approuvée par le CF
@@ -448,12 +469,15 @@ Importation temporaire de véhicules routiers privés
 
 Art. 25bis 27
 Les autorités douanières compétentes renonceront à exiger le paiement des droits et
-taxes à l’importation lorsqu’il aura été justifié à leur satisfaction qu’un véhicule importé sous le couvert d’un titre d’importation temporaire ne pourra plus être exporté
-parce qu’il aura été détruit ou irrémédiablement perdu pour cause de force majeure.
+taxes à l’importation lorsqu’il aura été justifié à leur satisfaction qu’un véhicule
+importé sous le couvert d’un titre d’importation temporaire ne pourra plus être
+exporté parce qu’il aura été détruit ou irrémédiablement perdu pour cause de force
+majeure.
 Art. 26
 Les autorités douanières n’ont pas le droit d’exiger le paiement des droits et taxes à
-l’importation de l’association garante à raison des véhicules ou pièces détachées importés temporairement lorsque la non-décharge du titre d’importation temporaire n’a
-pas été notifiée à cette association dans un délai d’un an à compter de la date
+l’importation de l’association garante à raison des véhicules ou pièces détachées
+importés temporairement lorsque la non-décharge du titre d’importation temporaire
+n’a pas été notifiée à cette association dans un délai d’un an à compter de la date
 d’expiration de la validité de ce titre. Les autorités douanières fournissent aux associations garantes des renseignements sur le montant des droits et taxes à l’importation dans un délai d’un an à partir de la notification de la non-décharge. La responsabilité de l’association garante au titre de ces sommes prend fin si ces renseignements ne sont pas fournis dans ce délai d’un an.28
 Art. 27
 1. Les associations garantes ont un délai d’un an à compter de la date de notification
@@ -468,7 +492,8 @@ droits et taxes à l’importation à recouvrer.30 Cette consignation ou ce vers
 encore, en vue de la restitution des sommes consignées ou versées, bénéficier des
 facilités prévues au paragraphe précédent.
 3. Pour les pays dont la réglementation ne comporte pas le régime de la consignation ou du versement provisoire des droits et taxes à l’importation, les perceptions
-qui seraient faites en conformité avec les dispositions du paragraphe précédent auront un caractère définitif, étant étendu que les sommes perçues pourront être remboursées lorsque les conditions prévues par le présent article se trouveront remplies.
+qui seraient faites en conformité avec les dispositions du paragraphe précédent
+
 27
 28
 29
@@ -489,6 +514,7 @@ depuis le 30 oct. 1992 (RO 1993 1159).
 
 Régime général
 
+auront un caractère définitif, étant étendu que les sommes perçues pourront être remboursées lorsque les conditions prévues par le présent article se trouveront remplies.
 4. En cas de non-décharge d’un titre d’importation temporaire, l’association garante
 ne peut être tenue de verser une somme supérieure au montant des droits et taxes
 d’entrée applicables aux véhicules ou pièces détachées non réexportés, augmenté
@@ -511,12 +537,10 @@ douane correspondants.
 Art. 31
 Toute infraction aux dispositions de la présente Convention, toute substitution,
 fausse déclaration ou manoeuvre ayant pour effet de faire bénéficier indûment une
-personne ou un objet du régime d’importation prévu par la présente Convention, expose le contrevenant, dans le pays où l’infraction a été commise, aux sanctions prévues par la législation de ce pays.
-Art. 32
-Aucune disposition de la présente Convention n’exclut le droit pour les Parties
-contractantes qui forment une union douanière ou économique de prévoir des règles
-particulières applicables aux personnes qui résident dans les pays faisant partie de
-cette union.
+personne ou un objet du régime d’importation prévu par la présente Convention,
+expose le contrevenant, dans le pays où l’infraction a été commise, aux sanctions
+prévues par la législation de ce pays.
+
 31
 
 12
@@ -528,6 +552,11 @@ Importation temporaire de véhicules routiers privés
 
 0.631.251.4
 
+Art. 32
+Aucune disposition de la présente Convention n’exclut le droit pour les Parties
+contractantes qui forment une union douanière ou économique de prévoir des règles
+particulières applicables aux personnes qui résident dans les pays faisant partie de
+cette union.
 Art. 32bis 32
 La présente Convention ne fait pas obstacle à l’application des facilités plus grandes
 que les Parties contractantes accordent ou voudraient accorder, soit par des dispositions unilatérales, soit en vertu d’accords bilatéraux ou multilatéraux, sous réserve
@@ -544,22 +573,21 @@ tenue à New York en mai et juin 1954 et ci-après dénommée «la Conférence»
 2. La présente Convention devra être ratifiée et les instruments de ratification seront
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 34
-1. A partir du 1er janvier 1955, tout Etat visé au paragraphe 1 de l’article 33 et tout
-autre Etat qui y aura été invité par le Conseil économique et social des Nations
-Unies pourront adhérer à la présente Convention. L’adhésion sera également possible au nom de tout Territoire sous tutelle dont l’Organisation des Nations Unies est
-l’Autorité administrante.
-1bis. Toute organisation d’intégration économique régionale peut, conformément aux
-dispositions du paragraphe 1 du présent article, devenir Partie contractante à la présente Convention. Une telle organisation ayant adhéré à la présente Convention informe le Secrétaire général de l'Organisation des Nations Unies sur sa compétence
-ainsi que sur tout changement ultérieur de cette compétence en relation avec les matières couvertes par la présente Convention. L’organisation et ses Etats membres
-peuvent décider, sans dérogation des obligations découlant de la présente Convention, sur leurs responsabilités respectives pour l’accomplissement de leurs obligations en relation avec la présente Convention.33
-2. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
-général de l’Organisation des Nations Unies.
+1. A partir du 1er janvier 1955, tout Etat visé au par. 1 de l’art. 33 et tout autre Etat
+qui y aura été invité par le Conseil économique et social des Nations Unies pourront
+adhérer à la présente Convention. L’adhésion sera également possible au nom de
+tout Territoire sous tutelle dont l’Organisation des Nations Unies est l’Autorité
+administrante.
+1bis. Toute organisation d’intégration économique régionale peut, conformément
+aux dispositions du par. 1 du présent article, devenir Partie contractante à la présente
+Convention. Une telle organisation ayant adhéré à la présente Convention informe le
+Secrétaire général de l’Organisation des Nations Unies sur sa compétence ainsi que
+sur tout changement ultérieur de cette compétence en relation avec les matières
+couvertes par la présente Convention. L’organisation et ses Etats membres peuvent
+décider, sans dérogation des obligations découlant de la présente Convention, sur
 
 32
-33
 
-Introduit par la modification approuvée par le CF le 20 janv. 1993, en vigueur depuis
-le 30 oct. 1992 (RO 1993 1159).
 Introduit par la modification approuvée par le CF le 20 janv. 1993, en vigueur depuis
 le 30 oct. 1992 (RO 1993 1159).
 
@@ -569,14 +597,20 @@ le 30 oct. 1992 (RO 1993 1159).
 
 Régime général
 
+leurs responsabilités respectives pour l’accomplissement de leurs obligations en
+relation avec la présente Convention.33
+2. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
+général de l’Organisation des Nations Unies.
 Art. 35
-1. La présente Convention entrera en vigueur le quatre-vingt-dixième jour qui suivra la date du dépôt du quinzième instrument de ratification ou d’adhésion non assorti de réserves ou avec réserves acceptées selon les conditions prévues à l’article 39.
+1. La présente Convention entrera en vigueur le quatre-vingt-dixième jour qui suivra la date du dépôt du quinzième instrument de ratification ou d’adhésion non
+assorti de réserves ou avec réserves acceptées selon les conditions prévues à
+l’art. 39.
 2. Pour chaque Etat ou chaque organisation d’intégration économique régionale34
 qui l’aura ratifiée ou y aura adhéré après la date du dépôt du quinzième instrument
 de ratification ou d’adhésion prévu au paragraphe précédent, la Convention entrera
 en vigueur le quatre-vingt-dixième jour qui suivra la date du dépôt, par cet Etat ou
 cette organisation d’intégration économique régionale35 de son instrument de ratification ou d’adhésion non assorti de réserves ou avec réserves acceptées selon les
-conditions prévues à l’article 39.
+conditions prévues à l’art. 39.
 Art. 36
 1. Après que la présente Convention aura été en vigueur pendant trois ans, toute
 Partie contractante pourra la dénoncer par notification adressée au Secrétaire général
@@ -593,17 +627,14 @@ ou à tout moment ultérieur, déclarer, par notification adressée au Secrétai
 de l’Organisation des Nations Unies, que la présente Convention sera applicable à
 tout ou partie des territoires qu’il représente sur le plan international. La Convention
 sera applicable aux territoires mentionnés dans la notification soit à dater du quatre-vingt-dixième jour après réception de cette notification par le Secrétaire général
-si la notification n’est pas assortie d’une réserve, soit à dater du quatre-vingtdixième jour après que la notification aura pris effet, conformément à l’article 39,
-soit à la date à laquelle la Convention sera entrée en vigueur pour l’Etat en question,
-la plus tardive de ces dates étant déterminante.
-2. Tout Etat qui aura fait, conformément au paragraphe précédent, une déclaration
-ayant pour effet de rendre la présente Convention applicable à un territoire qu’il
-
+33
 34
 35
 
 14
 
+Introduit par la modification approuvée par le CF le 20 janv. 1993, en vigueur depuis
+le 30 oct. 1992 (RO 1993 1159).
 Terme introduit par la modification approuvée par le CF le 20 janv. 1993, en vigueur
 depuis le 30 oct. 1992 (RO 1993 1159).
 Terme introduit par la modification approuvée par le CF le 20 janv. 1993, en vigueur
@@ -613,36 +644,43 @@ Importation temporaire de véhicules routiers privés
 
 0.631.251.4
 
-représente sur le plan international pourra, conformément à l’article 36, dénoncer la
+si la notification n’est pas assortie d’une réserve, soit à dater du quatre-vingtdixième jour après que la notification aura pris effet, conformément à l’art. 39, soit à
+la date à laquelle la Convention sera entrée en vigueur pour l’Etat en question, la
+plus tardive de ces dates étant déterminante.
+2. Tout Etat qui aura fait, conformément au paragraphe précédent, une déclaration
+ayant pour effet de rendre la présente Convention applicable à un territoire qu’il
+représente sur le plan international pourra, conformément à l’art. 36, dénoncer la
 Convention en ce qui concerne ce seul territoire.
 Art. 39
-1. Les réserves à la présente Convention faites avant la signature de l’Acte final seront recevables si elles ont été acceptées par la Conférence à la majorité de ses
+1. Les réserves à la présente Convention faites avant la signature de l’Acte final
+seront recevables si elles ont été acceptées par la Conférence à la majorité de ses
 membres et consignées dans l’Acte final.
-2. Les réserves à la présente Convention présentées après la signature de l’Acte final
-ne seront pas recevables si un tiers des Etats signataires ou des Parties contractantes
-y fait objection dans les conditions prévues ci-après.
+2. Les réserves à la présente Convention présentées après la signature de l’Acte
+final ne seront pas recevables si un tiers des Etats signataires ou des Parties contractantes y fait objection dans les conditions prévues ci-après.
 3. Le texte de toute réserve présentée par un Etat ou une organisation d’intégration
 économique régionale au Secrétaire général de l’Organisation des Nations Unies lors
 d’une signature, du dépôt d’un instrument de ratification ou d’adhésion, ou de toute
-notification prévue à l’article 38, sera communiqué par le Secrétaire général à toutes
-les Parties contractantes qui auront signé ou ratifié la Convention ou qui y auront
-adhéré.36 La réserve ne sera pas acceptée si un tiers de ces Parties contractantes formule une objection dans les quatre-vingt-dix jours de la date de la communication.
-Le Secrétaire général informera toutes les Parties contractantes visées dans le présent paragraphe de toute objection qui lui aura été signifiée ainsi que de l’acceptation ou du rejet de la réserve.
+notification prévue à l’art. 38, sera communiqué par le Secrétaire général à toutes les
+Parties contractantes qui auront signé ou ratifié la Convention ou qui y auront adhéré.36 La réserve ne sera pas acceptée si un tiers de ces Parties contractantes formule
+une objection dans les quatre-vingt-dix jours de la date de la communication. Le
+Secrétaire général informera toutes les Parties contractantes visées dans le présent
+paragraphe de toute objection qui lui aura été signifiée ainsi que de l’acceptation ou
+du rejet de la réserve.
 4. Toute objection formulée par un Etat qui aura signé la Convention, mais ne l’aura
 pas ratifiée, cessera d’avoir effet si l’Etat auteur de l’objection ne ratifie pas la
 Convention dans un délai de neuf mois à dater de ladite objection. Si le fait qu’une
-objection cesse d’avoir effet a pour conséquence d’entraîner l’acceptation de la réserve en application du paragraphe précédent, le Secrétaire général en informera les
-Parties contractantes visées à ce paragraphe. Nonobstant les dispositions du paragraphe précédent, le texte d’une réserve ne sera pas communiqué à un Etat signataire
-qui n’aura pas ratifié la Convention dans les trois ans qui suivent la date de la signature apposée en son nom.
+objection cesse d’avoir effet a pour conséquence d’entraîner l’acceptation de la
+réserve en application du paragraphe précédent, le Secrétaire général en informera
+les Parties contractantes visées à ce paragraphe. Nonobstant les dispositions du
+paragraphe précédent, le texte d’une réserve ne sera pas communiqué à un Etat
+signataire qui n’aura pas ratifié la Convention dans les trois ans qui suivent la date
+de la signature apposée en son nom.
 5. La Partie contractante qui présente la réserve pourra la retirer dans un délai de
-douze mois à dater de la communication du Secrétaire général visée au paragraphe
-3, annonçant le rejet de la réserve selon la procédure prévue à ce paragraphe.
+douze mois à dater de la communication du Secrétaire général visée au par. 3,
+annonçant le rejet de la réserve selon la procédure prévue à ce paragraphe.
 L’instrument de ratification ou d’adhésion ou, selon le cas, la notification prévue à
-l’article 38, prendra alors effet pour cette Partie contractante à dater du retrait. En
+l’art. 38, prendra alors effet pour cette Partie contractante à dater du retrait. En
 attendant le retrait, l’instrument ou, selon le cas, la notification, sera sans effet, à
-moins qu’en application des dispositions du paragraphe 4 la réserve ne soit ultérieurement acceptée.
-6. Les réserves acceptées conformément au présent article pourront être retirées à
-tout moment par notification adressée au Secrétaire général.
 
 36
 
@@ -655,6 +693,10 @@ depuis le 30 oct. 1992 (RO 1993 1159).
 
 Régime général
 
+moins qu’en application des dispositions du par. 4 la réserve ne soit ultérieurement
+acceptée.
+6. Les réserves acceptées conformément au présent article pourront être retirées à
+tout moment par notification adressée au Secrétaire général.
 7.37 Les Parties contractantes ne sont pas tenues d’accorder à la Partie contractante
 auteur d’une réserve les avantages prévus dans les dispositions de la Convention qui
 ont fait l’objet de ladite réserve. Toute Partie contractante qui aura recours à cette
@@ -679,14 +721,9 @@ Partie contractante pourra, par notification adressée au Secrétaire général 
 réviser la présente Convention. Le Secrétaire général notifiera cette demande à toutes les Parties contractantes et convoquera une conférence de révision si, dans un
 délai de quatre mois à dater de la notification adressée par lui, la moitié au moins des
 Parties contractantes lui signifient leur assentiment à cette demande.
-2. Si une conférence est convoquée conformément au paragraphe précédent, le Secrétaire général en avisera toutes les Parties contractantes et les invitera à présenter,
-dans un délai de trois mois, les propositions qu’ils souhaiteraient voir examiner par
-la conférence. Le Secrétaire général communiquera à toutes les Parties contractantes
-l’ordre du jour provisoire de la conférence, ainsi que le texte de ces propositions,
-trois mois au moins avant la date d’ouverture de la conférence.
-3. Le Secrétaire général invitera à toute conférence convoquée conformément au
-présent article toutes les Parties contractantes et tous les autres Etats Membres de
-l’Organisation des Nations Unies ou d’une des institutions spécialisées.
+2. Si une conférence est convoquée conformément au paragraphe précédent, le
+Secrétaire général en avisera toutes les Parties contractantes et les invitera à présenter, dans un délai de trois mois, les propositions qu’ils souhaiteraient voir examiner
+par la conférence. Le Secrétaire général communiquera à toutes les Parties contractantes l’ordre du jour provisoire de la conférence, ainsi que le texte de ces propositions, trois mois au moins avant la date d’ouverture de la conférence.
 
 37
 
@@ -699,6 +736,9 @@ Importation temporaire de véhicules routiers privés
 
 0.631.251.4
 
+3. Le Secrétaire général invitera à toute conférence convoquée conformément au
+présent article toutes les Parties contractantes et tous les autres Etats Membres de
+l’Organisation des Nations Unies ou d’une des institutions spécialisées.
 Art. 42
 1. Toute Partie contractante pourra proposer un ou plusieurs amendements à la présente Convention. Le texte de tout projet d’amendement sera communiqué au Secrétaire général de l’Organisation des Nations Unies, qui le transmettra à toutes les
 Parties contractantes.
@@ -718,11 +758,11 @@ Art. 43
 Le Secrétaire général de l’Organisation des Nations Unies notifiera à toutes les Parties contractantes et à tous les Etats membres de l’Organisation des Nations Unies:39
 a.
 
-Les signatures, ratifications et adhésions reçues conformément aux articles
-33 et 34;
+Les signatures, ratifications et adhésions reçues conformément aux art. 33 et
+34;
 
-abis. 40 Toute information sur la compétence des organisations d’intégration économique régionale et sur tout changement ultérieur de cette compétence
-conformément au paragraphe 1bis de l’article 34;
+abis.40 Toute information sur la compétence des organisations d’intégration économique régionale et sur tout changement ultérieur de cette compétence
+conformément au par. 1bis de l’art. 34;
 
 38
 39
@@ -731,23 +771,11 @@ conformément au paragraphe 1bis de l’article 34;
 b.
 
 La date à laquelle la présente Convention entrera en vigueur conformément à
-l’article 35;
+l’art. 35;
 
 c.
 
-Les dénonciations reçues conformément à l’article 36;
-
-d.
-
-L’abrogation de la présente Convention conformément à l’article 37;
-
-e.
-
-Les notifications reçues conformément à l’article 38;
-
-f.
-
-L’entrée en vigueur de tout amendement conformément à l’article 42.
+Les dénonciations reçues conformément à l’art. 36;
 
 2e et 3e phrases introduites par la modification approuvée par le CF le 20 janv. 1993,
 en vigueur depuis le 30 oct. 1992 (RO 1993 1159).
@@ -762,17 +790,30 @@ depuis le 30 oct. 1992 (RO 1993 1159).
 
 Régime général
 
+d.
+
+L’abrogation de la présente Convention conformément à l’art. 37;
+
+e.
+
+Les notifications reçues conformément à l’art. 38;
+
+f.
+
+L’entrée en vigueur de tout amendement conformément à l’art. 42.
+
 Art. 4441
 L’original de la présente Convention sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes
-à toutes les Parties contractantes et à tous les Membres de l’Organisation des Nations Unies.
+à toutes les Parties contractantes et à tous les Membres de l’Organisation des
+Nations Unies.
 En foi de quoi, les soussignés, à ce dûment autorisés, ont signé la présente Convention.
 Fait à New York, le quatre juin mil neuf cent cinquante-quatre, en un seul exemplaire, en langues anglaise, espagnole et française, les trois textes faisant également
 foi.
 Le Secrétaire général est invité à établir, de la présente Convention, une traduction
 en langues chinoise et russe faisant autorité, et à joindre les textes chinois et russe
 aux textes anglais, espagnol et français lorsqu’il transmettra aux Etats les copies
-certifiées conformes visées à l’article 44 de la présente Convention.
+certifiées conformes visées à l’art. 44 de la présente Convention.
 (Suivent les signatures)
 
 41
@@ -1178,20 +1219,23 @@ cette demande se conforment à la procédure indiquée ci-après:
 a.
 
 Dès que le titulaire d’un carnet de passages en douane s’aperçoit qu’il est
-contraint de demander une prolongation du délai de validité de son document, il remet avec son carnet, à l’association garante, une demande de prolongation expliquant les circonstances qui l'ont obligé à formuler cette requête. A titre justificatif, il joint à la demande, selon le cas, un certificat
-médical, une attestation de l’atelier de réparation, ou toute autre pièce authentique établissant que la force majeure invoquée est réelle.
+contraint de demander une prolongation du délai de validité de son document, il remet avec son carnet, à l’association garante, une demande de prolongation expliquant les circonstances qui l’ont obligé à formuler cette
+requête. A titre justificatif, il joint à la demande, selon le cas, un certificat
+médical, une attestation de l’atelier de réparation, ou toute autre pièce
+authentique établissant que la force majeure invoquée est réelle.
 
 b.
 
 Si l’association garante estime que la demande de prolongation peut être présentée à la douane, elle imprime, au moyen d’un timbre humide, la formule
-visée au paragraphe 1 sur la couverture du carnet de passages en douane, à
-l'endroit spécialement réservé à cet effet.
+visée au par. 1 sur la couverture du carnet de passages en douane, à l’endroit
+spécialement réservé à cet effet.
 
 c.
 
 L’association garante indique, dans la partie gauche de la formule, jusqu’à
-quelle date (en lettres et en chiffres) la prolongation est sollicitée. Y sont apposés la signature du président de l'association ou de son délégué ainsi que le
-cachet officiel de l’association.
+quelle date (en lettres et en chiffres) la prolongation est sollicitée. Y sont
+apposés la signature du président de l’association ou de son délégué ainsi
+que le cachet officiel de l’association.
 
 d.
 
@@ -1205,7 +1249,7 @@ L’association garante transmet ensuite le carnet à l’autorité douanière c
 
 f.
 
-L'autorité douanière décide si la prolongation doit être accordée. Elle peut
+L’autorité douanière décide si la prolongation doit être accordée. Elle peut
 réduire la durée de la prolongation demandée ou refuser d’accorder toute
 prolongation. Si la prolongation est accordée, le fonctionnaire compétent de
 la douane complète la formule imprimée sur la couverture du carnet par l’association garante, lui donne un numéro d’ordre ou d’enregistrement, fait
@@ -1243,7 +1287,7 @@ jusqu’au .............................................
 
 (en lettres et en chiffres)
 
-........................., le ................ 19 .......
+........................., le ................ 19 ......
 
 Cachet officiel
 de l’association
@@ -1254,7 +1298,7 @@ de l’association garante
 
 26
 
-..........................., le .............. 19 .......
+..........................., le .............. 19 ......
 
 Cachet
 du bureau
@@ -1270,13 +1314,13 @@ Importation temporaire de véhicules routiers privés
 Annexe 445
 
 Modèle de certificat pour la régularisation
-des titres d'importation temporaire
+des titres d’importation temporaire
 non déchargés, détruits, perdus ou volés
 
 45
 
 Introduite par la modification approuvée par le CF le 20 janv. 1993, en vigueur depuis le
-30 oct. 1992 (RO 1993 1159). Le modèle publié au RO 1993 1159 n'est pas repris dans le
+30 oct. 1992 (RO 1993 1159). Le modèle publié au RO 1993 1159 n’est pas repris dans le
 présent recueil.
 
 27
@@ -1329,7 +1373,8 @@ ii)
 
 f.
 
-D’inviter, comme il le jugera bon, les institutions spécialisées, les organisations intergouvernementales et les organisations internationales dans ce domaine à envoyer des observateurs à cette conférence;
+D’inviter, comme il le jugera bon, les institutions spécialisées, les organisations intergouvernementales et les organisations internationales dans ce
+domaine à envoyer des observateurs à cette conférence;
 
 RO 1958 764
 
@@ -1338,7 +1383,8 @@ RO 1958 764
 D’inviter à participer à la conférence tous les Etats Membres de
 l’Organisation des Nations Unies ou d’une institution spécialisée;
 De prier les gouvernements des Etats qui sont invités à la conférence de
-donner à leurs délégués pleins pouvoirs pour signer, sous réserve de ratification, les conventions qui pourront être conclues à la conférence;
+donner à leurs délégués pleins pouvoirs pour signer, sous réserve de
+ratification, les conventions qui pourront être conclues à la conférence;
 
 Importation temporaire de véhicules routiers privés
 
@@ -1355,8 +1401,8 @@ h.
 De nommer un secrétaire de la conférence et de fournir à la conférence le
 personnel de secrétariat et les services nécessaires.»
 
-2. En conformité des dispositions du point i) de l’alinéa e du premier paragraphe de
-la résolution précitée, les Etats suivants ont été invités par le Secrétaire général à
+2. En conformité des dispositions du point i) de l’al. e du premier paragraphe de la
+résolution précitée, les Etats suivants ont été invités par le Secrétaire général à
 participer à la Conférence:
 (Suit la liste des Etats)
 3. La Conférence des Nations Unies sur les formalités douanières concernant
@@ -1370,8 +1416,8 @@ observateurs:
 (Suit la liste des Etats)
 Les organisations ci-après étaient représentées à la Conférence:
 (Suit la liste des organisations)
-5. En conformité des articles 52, 54 et 55 du règlement intérieur adopté par la
-Conférence, les observateurs délégués par les Etats et les représentants des organisations susdites ont participé, sans droit de vote, aux travaux de la Conférence.
+5. En conformité des art. 52, 54 et 55 du règlement intérieur adopté par la Conférence, les observateurs délégués par les Etats et les représentants des organisations
+susdites ont participé, sans droit de vote, aux travaux de la Conférence.
 6. La Conférence a élu M. Philippe de Seynes (France), Président, M. A. S. Lall
 (Inde), premier Vice-Président, et M. Orencio Nodarse (Cuba), second Vice-Président.
 7. La Conférence a constitué un Comité de vérification des pouvoirs, qui a élu M. H.
@@ -1380,16 +1426,18 @@ Un Comité juridique a également été constitué; il a élu M. G. de Sydow (Su
 Président.
 8. Le Groupe de travail 1 a adopté pour base de discussion les dispositions du projet
 de convention douanière internationale sur le tourisme établi par la Commission
+économique pour l’Europe: dispositions relatives aux formalités douanières visant
+l’importation temporaire des véhicules de tourisme; le Groupe de travail II a adopté
+pour base de discussion le projet de convention sur les tolérances et facilités à
+accorder aux touristes, établi par le Gouvernement français, en partie d’après le
 29
 
 0.631.251.4
 
 Régime général
 
-économique pour l’Europe: dispositions relatives aux formalités douanières visant
-l’importation temporaire des véhicules de tourisme; le Groupe de travail II a adopté
-pour base de discussion le projet de convention sur les tolérances et facilités à accorder aux touristes, établi par le Gouvernement français, en partie d’après le projet
-de convention de la Commission économique pour l’Europe, mentionné ci-dessus.
+projet de convention de la Commission économique pour l’Europe, mentionné
+ci-dessus.
 9. Les délibérations de la Conférence sont rapportées dans les comptes rendus des
 Groupes de travail ainsi que dans ceux des séances plénières.
 10. La Conférence a adopté et ouvert à la signature les instruments ci-après:
@@ -1398,7 +1446,8 @@ Un Protocole additionnel à la Convention sur les facilités douanières en fave
 tourisme, relatif à l’importation de documents et de matériel de propagande touristique47;
 Une Convention douanière relative à l’importation temporaire des véhicules routiers
 privés.
-11. Au cours de ses travaux, la Conférence a adopté certaines autres décisions, recommandations ou déclarations qui sont enregistrées ci-après:
+11. Au cours de ses travaux, la Conférence a adopté certaines autres décisions,
+recommandations ou déclarations qui sont enregistrées ci-après:
 
 46
 47
@@ -1422,39 +1471,39 @@ II.
 En ce qui concerne la Convention sur les facilités douanières en faveur du
 tourisme:
 a. Les Etats contractants s’efforceront de prendre toutes dispositions pour
-faire connaître aux touristes, par tous moyens appropriés (dépliants, affiches, notices, haut-parleurs dans les gares, etc.), la réglementation applicable dans leurs territoires respectifs et les facilités qui leur y sont
+faire connaître aux touristes, par tous moyens appropriés (dépliants,
+affiches, notices, haut-parleurs dans les gares, etc.), la réglementation
+applicable dans leurs territoires respectifs et les facilités qui leur y sont
 consenties;
 b. Les Etats contractants s’efforceront de ne pas exiger de déclaration
 écrite pour les objets ou produits visés par la Convention;
+c. i) Admission d’une réserve faite par l’Egypte à la Convention sur les
+facilités douanières en faveur du tourisme, et formulée comme
+suit:
+«La délégation égyptienne réserve le droit de son gouvernement de
+ne pas admettre au bénéfice des dispositions de la Convention sur
 
 RS 0.631.250.21
 RS 0.631.250.211
 
 Importation temporaire de véhicules routiers privés
 
-c.
-
 0.631.251.4
 
-i)
-
-Admission d’une réserve faite par l’Egypte à la Convention sur les
-facilités douanières en faveur du tourisme, et formulée comme
-suit:
-«La délégation égyptienne réserve le droit de son gouvernement de
-ne pas admettre au bénéfice des dispositions de la Convention sur
 les facilités douanières en faveur du tourisme les personnes qui,
 lorsqu’elles visitent l’Egypte en qualité de touristes, prennent un
 emploi, rémunéré ou non.»
-ii) Admission d’une réserve faite par le Guatémala aux articles premier et 19 de la Convention sur les facilités douanières en faveur
-du tourisme, et formulée comme suit:
+ii) Admission d’une réserve faite par le Guatémala aux art. 1 et 19 de
+la Convention sur les facilités douanières en faveur du tourisme, et
+formulée comme suit:
 «Le Gouvernement du Guatémala se réserve le droit:
 1. Nonobstant les termes de l’article premier, de ne pas considérer comme touristes les personnes qui se rendent dans le pays
 pour affaires;
-2. De considérer que les dispositions de l’article 19 ne s’appliquent pas aux territoires dont la situation fait l’objet d’une
-contestation et qui sont administrés de facto par un autre
-Etat.»
-iii) Admission d’une réserve faite par Haiti à la Convention sur les facilités douanières en faveur du tourisme, et formulée comme suit:
+2. De considérer que les dispositions de l’art. 19 ne s’appliquent
+pas aux territoires dont la situation fait l’objet d’une contestation et qui sont administrés de facto par un autre Etat.»
+iii) Admission d’une réserve faite par Haiti à la Convention sur les
+facilités douanières en faveur du tourisme, et formulée comme
+suit:
 «La délégation d’Haiti réserve le droit de son gouvernement de ne
 pas admettre au bénéfice des avantages prévus par la Convention
 sur les facilités douanières en faveur du tourisme les personnes
@@ -1463,36 +1512,44 @@ un emploi salarié ou une quelconque occupation rémunérée.»
 iv) Admission d’une réserve faite par le Liban à la Convention sur les
 facilités douanières en faveur du tourisme, et formulée comme
 suit:
-«La délégation du Liban réserve le droit de ne pas admettre au bénéfice des avantages prévus par la Convention sur les facilités
+«La délégation du Liban réserve le droit de ne pas admettre au
+bénéfice des avantages prévus par la Convention sur les facilités
 douanières en faveur du tourisme les personnes qui, au cours de
 leur visite comme touristes au Liban, accepteraient un emploi salarié ou une quelconque occupation rémunérée.»
-v) Admission d’une réserve faite par la Suède à l’article 3 de la
-Convention sur les facilités douanières en faveur du tourisme, et
-formulée comme suit:
-«Nonobstant les dispositions de l’article 3 de la Convention sur les
+v) Admission d’une réserve faite par la Suède à l’art. 3 de la Convention sur les facilités douanières en faveur du tourisme, et formulée
+comme suit:
+«Nonobstant les dispositions de l’art. 3 de la Convention sur les
 facilités douanières en faveur du tourisme, les pays scandinaves
 pourront édicter des règles particulières applicables aux personnes
 qui résident dans ces pays.»
-
-31
-
-0.631.251.4
-
-Régime général
-
 III. En ce qui concerne le Protocole additionnel à la Convention sur les facilités
 douanières en faveur du tourisme, relatif à l’importation de documents et de
 matériel de propagande touristique:
 a. La Conférence a constaté que deux accords concernant des sujets analogues avaient déjà été conclus, à savoir l’Accord pour l’importation
 d’objets de caractère éducatif, scientifique et culturel48, adopté sous les
 auspices de l’Organisation des Nations Unies pour l’éducation, la
-science et la culture et entré en vigueur le 21 mai 1952, et la Convention internationale pour faciliter l’importation d’échantillons commerciaux et du matériel publicitaire49, conclue sous les auspices de l’Organisation des Nations Unies, signée à Genève le 7 novembre 1952;
-b. Admission d’une réserve faite par le Royaume-Uni de Grande-Bretagne
-et d’Irlande du Nord à l’article 2 du Protocole additionnel à la Convention sur les facilités douanières en faveur du tourisme, relatif à l’importation de documents et de matériel de propagande touristique et formulée comme suit:
-«Le Royaume-Uni n’est pas lié par les dispositions de l’article 2 du
-Protocole additionnel en ce qui concerne les photographies et agrandissements photographiques non encadrés visés audit article; cependant, il
+science et la culture et entré en vigueur le 21 mai 1952, et la Conven48
+
+RS 0.631.145.141
+
+31
+
+0.631.251.4
+
+b.
+
+Régime général
+
+tion internationale pour faciliter l’importation d’échantillons commerciaux et du matériel publicitaire49, conclue sous les auspices de l’Organisation des Nations Unies, signée à Genève le 7 novembre 1952;
+Admission d’une réserve faite par le Royaume-Uni de Grande-Bretagne
+et d’Irlande du Nord à l’art. 2 du Protocole additionnel à la Convention
+sur les facilités douanières en faveur du tourisme, relatif à l’importation
+de documents et de matériel de propagande touristique et formulée
+comme suit:
+«Le Royaume-Uni n’est pas lié par les dispositions de l’art. 2 du Protocole additionnel en ce qui concerne les photographies et agrandissements photographiques non encadrés visés audit article; cependant, il
 s’engage à admettre ces articles en franchise temporaire des droits et
-taxes d’entrée en application des dispositions de l’article 3 du Protocole.»
+taxes d’entrée en application des dispositions de l’art. 3 du Protocole.»
+
 IV. En ce qui concerne la Convention douanière relative à l’importation temporaire des véhicules routiers privés:
 a. Les autorités douanières des Etats contractants s’efforceront de généraliser l’emploi, pour les visas des titres d’importation temporaire, de
 composteurs-dateurs marquant la date du passage et le nom du bureau
@@ -1506,59 +1563,67 @@ taxes d’entrée réclamés par les autorités douanières d’un des Etats
 contractants pour non-décharge des titres d’importation temporaire
 prévus par la Convention;
 ii) Le transfert des devises lorsqu’il y a restitution de droits ou taxes
-d’entrée en conformité des dispositions de l’article 27 de la
-Convention; et
-
-48
-49
-
-32
-
-RS 0.631.145.141
-RS 0.631.244.52
-
-Importation temporaire de véhicules routiers privés
-
-d.
-
-50
-
-0.631.251.4
-
+d’entrée en conformité des dispositions de l’art. 27 de la Convention; et
 iii) Le transfert des devises nécessaires au paiement des formulaires
 d’importation temporaire ou de circulation internationale, envoyés
 aux associations autorisées par leurs associations ou fédérations
 correspondantes.
-i) Admission d’une réserve faite par Ceylan50 à l’article 2 de la
-Convention douanière relative à l’importation temporaire des véhicules routiers privés, et formulée comme suit:
-«Nonobstant les dispositions de l’article 2 de la présente Convention, le Gouvernement de Ceylan se réserve le droit de ne pas admettre au bénéfice des dispositions dudit article les personnes qui
-résident normalement hors de Ceylan et qui, à l’occasion d’une visite temporaire dans ce pays, prennent un emploi rémunéré ou se
-livrent à une occupation quelconque donnant lieu à rémunération.»
-ii) Admission d’une réserve faite par le Guatémala aux articles premier, 4 et 38 de la Convention relative à l’importation temporaire
-des véhicules routiers privés, et formulée comme suit:
+d. i) Admission d’une réserve faite par Ceylan50 à l’art. 2 de la Convention douanière relative à l’importation temporaire des véhicules
+routiers privés, et formulée comme suit:
+«Nonobstant les dispositions de l’art. 2 de la présente Convention,
+le Gouvernement de Ceylan se réserve le droit de ne pas admettre
+au bénéfice des dispositions dudit article les personnes qui résident
+49
+50
+
+32
+
+RS 0.631.244.52
+Actuellement «Sri Lanka».
+
+Importation temporaire de véhicules routiers privés
+
+0.631.251.4
+
+normalement hors de Ceylan et qui, à l’occasion d’une visite temporaire dans ce pays, prennent un emploi rémunéré ou se livrent à
+une occupation quelconque donnant lieu à rémunération.»
+ii) Admission d’une réserve faite par le Guatémala aux art. 1, 4 et 38
+de la Convention relative à l’importation temporaire des véhicules
+routiers privés, et formulée comme suit:
 «Le Gouvernement du Guatémala se réserve le droit:
 1. De considérer que les dispositions de la Convention ne
 s’appliquent qu’aux seules personnes physiques, et non pas
 aux personnes physiques et morales comme le prévoit
 l’article premier du chapitre premier;
 2. De ne pas appliquer sur son territoire les dispositions de
-l’article 4;
-3. De considérer que les dispositions de l’article 38 ne s’appliquent pas aux territoires dont la situation fait l’objet d’une
-contestation et qui sont administrés de facto par un autre
-Etat.»
+l’art. 4;
+3. De considérer que les dispositions de l’art. 38 ne s’appliquent
+pas aux territoires dont la situation fait l’objet d’une contestation et qui sont administrés de facto par un autre Etat.»
 iii) Admission d’une réserve faite par l’Inde à des dispositions de la
 Convention relative à l’importation temporaire des véhicules routiers privés, formulée comme suit:
-En ce qui concerne l’alinéa e de l’article premier:
-«Le Gouvernement de l’Inde se réserve le droit de ne pas faire bénéficier les personnes morales des facilités accordées par la présente Convention.»
-En ce qui concerne l’article 2:
-«Nonobstant les dispositions de l’article 2 de la présente Convention, le Gouvernement de l’Inde se réserve le droit de ne pas admettre au bénéfice de cet article les personnes qui résident normalement hors de l’Inde et qui, à l’occasion d’une visite temporaire
-dans ce pays, prennent un emploi rémunéré ou se livrent à une occupation quelconque donnant lieu à rémunération.»
+En ce qui concerne l’alinéa e de l’art. 1:
+«Le Gouvernement de l’Inde se réserve le droit de ne pas faire
+bénéficier les personnes morales des facilités accordées par la présente Convention.»
+En ce qui concerne l’art. 2:
+«Nonobstant les dispositions de l’art. 2 de la présente Convention,
+le Gouvernement de l’Inde se réserve le droit de ne pas admettre
+au bénéfice de cet article les personnes qui résident normalement
+hors de l’Inde et qui, à l’occasion d’une visite temporaire dans ce
+pays, prennent un emploi rémunéré ou se livrent à une occupation
+quelconque donnant lieu à rémunération.»
 Actuellement «Sri Lanka».
-iv) Admission d’une réserve faite par le Mexique à l’article 4 et à
-d’autres articles de la Convention douanière relative à l’importa-
-
-Actuellement «Sri Lanka».
-
+iv) Admission d’une réserve faite par le Mexique à l’art. 4 et à
+d’autres articles de la Convention douanière relative à l’importation temporaire des véhicules routiers privés, et formulée comme
+suit:
+«Comme elle a eu l’occasion de le faire remarquer, lorsque la
+question est venue en discussion devant le Groupe de travail I, la
+délégation du Mexique réserve sa position en ce qui concerne
+l’art. 4 qui autorise l’importation temporaire des pièces détachées
+destinées à la réparation des véhicules automobiles; elle ne peut
+accepter cet article parce que le système qui y est prévu va à
+l’encontre de la législation du Mexique et parce qu’il n’est généralement pas possible de donner des pièces détachées une description qui permette de les identifier à la sortie. La délégation du
+Mexique estime que, de ce fait, le système prévu risque de porter
+atteinte aux intérêts financiers de ce pays, en ce sens qu’il permettrait à un touriste d’importer des pièces neuves, sans payer de
 33
 
 0.631.251.4
@@ -1567,16 +1632,6 @@ e.
 
 Régime général
 
-tion temporaire des véhicules routiers privés, et formulée comme
-suit:
-«Comme elle a eu l’occasion de le faire remarquer, lorsque la
-question est venue en discussion devant le Groupe de travail I, la
-délégation du Mexique réserve sa position en ce qui concerne
-l’article 4 qui autorise l’importation temporaire des pièces détachées destinées à la réparation des véhicules automobiles; elle ne
-peut accepter cet article parce que le système qui y est prévu va à
-l’encontre de la législation du Mexique et parce qu’il n’est généralement pas possible de donner des pièces détachées une description qui permette de les identifier à la sortie. La délégation du
-Mexique estime que, de ce fait, le système prévu risque de porter
-atteinte aux intérêts financiers de ce pays, en ce sens qu’il permettrait à un touriste d’importer des pièces neuves, sans payer de
 taxes, en réexportant des pièces usagées sur un véhicule autre que
 le sien; il serait donc préférable de prévoir, en pareils cas, le paiement des taxes exigibles.
 «La délégation du Mexique formule la même réserve en ce qui
@@ -1585,10 +1640,11 @@ mention des pièces détachées destinées à la réparation des véhicules.»
 Admission d’une recommandation formulée comme suit:
 «La Conférence recommande à tout Etat contractant qui autorise l’entrée et l’utilisation, en circulation internationale, des véhicules routiers
 commerciaux transportant des touristes, d’employer, relativement à ces
-véhicules, des documents conformes aux modèles prévus dans les annexes à la Convention douanière relative à l’importation temporaire des
-véhicules routiers privés.»
+véhicules, des documents conformes aux modèles prévus dans les
+annexes à la Convention douanière relative à l’importation temporaire
+des véhicules routiers privés.»
 
-12. La Conférence a pris acte des dispositions de l’article V de l’Accord relatif à
+12. La Conférence a pris acte des dispositions de l’art. V de l’Accord relatif à
 l’application provisoire des projets de conventions internationales douanières sur le
 tourisme, sur les véhicules routiers commerciaux et sur le transport international des
 marchandises par la route, fait à Genève le 16 juin 194951 lequel article stipule ce
@@ -1602,6 +1658,13 @@ conventions auxquelles il sera devenu partie.»
 13. L’original du présent Acte final sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes
 aux Etats qui ont été invités à se faire représenter à la Conférence.
+En foi de quoi, les représentants et les observateurs soussignés ont signé le présent
+Acte final au Siège de l’Organisation des Nations Unies, à New York, le quatre juin
+mil neuf cent cinquante-quatre, en un seul exemplaire, en langues anglaise, espagnole et française, chaque texte faisant également foi.
+Le Secrétaire général est invité à établir, du présent Acte final, une traduction en
+langues chinoise et russe faisant autorité et à joindre les textes chinois et russe aux
+textes anglais, espagnol et français lorsqu’il transmettra aux Etats les copies certifiées conformes en exécution des dispositions du par. 13 ci-dessus.
+(Suivent les signatures)
 
 51
 
@@ -1609,30 +1672,19 @@ aux Etats qui ont été invités à se faire représenter à la Conférence.
 
 [RO 1950 I 97]
 
+0.631.251.4
+
 Importation temporaire de véhicules routiers privés
 
-0.631.251.4
-
-En foi de quoi, les représentants et les observateurs soussignés ont signé le présent
-Acte final au Siège de l’Organisation des Nations Unies, à New York, le quatre juin
-mil neuf cent cinquante-quatre, en un seul exemplaire, en langues anglaise, espagnole et française, chaque texte faisant également foi.
-Le Secrétaire général est invité à établir, du présent Acte final, une traduction en
-langues chinoise et russe faisant autorité et à joindre les textes chinois et russe aux
-textes anglais, espagnol et français lorsqu’il transmettra aux Etats les copies certifiées conformes en exécution des dispositions du paragraphe 13 ci-dessus.
-(Suivent les signatures)
-
-35
-
-0.631.251.4
-
-Régime général
-
-Champ d’application de la convention le 6 mai 2004
+Champ d'application le 5 septembre 200852
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
 
 Albanie
 Algérie*
@@ -1657,6 +1709,7 @@ Cuba*
 Danemark
 Egypte
 El Salvador*
+Emirats arabes unis
 Equateur
 Espagne
 Etats-Unis
@@ -1671,35 +1724,27 @@ Ghana
 Haïti
 Hongrie*
 Inde*
-Iran
-Irlande
-Israël*
-Italie
 
-5 septembre
+5 septembre 2003 A
 31 octobre
-16 septembre
-23 janvier
-6 janvier
-30 mars
-5 mars
-21 février
-1er septembre
-7 octobre
-1er juin
-15 août
-
-2003 A
 1963 A
-1957
+16 septembre 1957
+23 janvier
 2003 A
+6 janvier
 1967 A
+30 mars
 1956
+5 mars
 1971
+21 février
 1955
-1993 S
+1er septembre 1993 S
+7 octobre
 1959 A
+1er juin
 1955 A
+15 août
 1974 A
 
 4 décembre
@@ -1747,6 +1792,7 @@ Italie
 13 octobre
 4 avril
 18 juin
+10 janvier
 30 août
 18 août
 25 juillet
@@ -1761,10 +1807,6 @@ Italie
 12 février
 4 mai
 5 mai
-3 avril
-14 août
-1er août
-12 février
 
 1996 A
 1963
@@ -1773,6 +1815,7 @@ Italie
 1955 A
 1957
 1958 A
+2007 A
 1962
 1958
 1956
@@ -1787,10 +1830,6 @@ Italie
 1958
 1983 A
 1958
-1968 A
-1967 A
-1957 A
-1958
 
 1er mai
 3 décembre
@@ -1799,6 +1838,7 @@ Italie
 15 décembre
 15 décembre
 16 septembre
+10 avril
 28 novembre
 16 novembre
 15 décembre
@@ -1813,10 +1853,6 @@ Italie
 13 mai
 2 août
 3 août
-2 juillet
-12 novembre
-15 décembre
-13 mai
 
 1996
 1963
@@ -1825,6 +1861,7 @@ Italie
 1957
 1957
 1958
+2007
 1962
 1958
 1957
@@ -1839,28 +1876,35 @@ Italie
 1958
 1983
 1958
-1968
-1967
-1957
-1958
 
-36
+52
 
-Entrée en vigueur
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+35
 
 0.631.251.4
 
-Importation temporaire de véhicules routiers privés
+Régime général
 
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Iran
+Irlande
+Israël*
+Italie
 Jamaïque
 Japon
 Jordanie
+Libéria
 Lituanie
 Luxembourg
 Macédoine
@@ -1870,6 +1914,7 @@ Malte
 Maroc
 Maurice
 Mexique*
+Monténégro
 Népal
 Nigéria
 Norvège
@@ -1889,112 +1934,98 @@ Roumanie*
 Royaume-Uni
 Anguilla
 Gibraltar
-Grenade
 Iles Vierges britanniques
 Montserrat
 Sainte-Hélène
 Russie*
 Rwanda
 Salomon, Iles
-Sénégal*
-Serbie-et-Monténégro
-Sierra Leone
-Singapour
-Slovénie
 
-11 novembre
+3 avril
+1968 A
+14 août
+1967 A
+1er août
+1957 A
+12 février
+1958
+11 novembre 1963
 8 juin
-18 décembre
+1964
+18 décembre 1957 A
+16 septembre 2005 A
 3 janvier
-21 novembre
-20 décembre
-7 mai
-11 juin
-3 juin
-25 septembre
-18 juillet
-13 juin
-21 septembre
-26 juin
-10 octobre
-17 août
-21 mai
-21 mai
-15 avril
-7 mars
-7 mars
-7 mars
-16 janvier
-9 février
-16 mars
-18 septembre
-15 octobre
-26 janvier
-27 février
-9 janvier
-14 janvier
-14 janvier
-14 janvier
-14 janvier
-14 janvier
-17 août
-1er décembre
-3 septembre
-19 avril
-12 mars
-13 mars
-15 août
-6 juillet
-
-Entrée en vigueur
-
-1963
-1964
-1957 A
 2003 A
-1956
-1999 S
+21 novembre 1956
+20 décembre 1999 S
+7 mai
 1958
+11 juin
 1974 A
+3 juin
 1966
-1957 A
+25 septembre 1957 A
+18 juillet
 1969
+13 juin
 1957
-1960 A
+23 octobre
+2006 S
+21 septembre 1960 A
+26 juin
 1961
+10 octobre
 1961 A
+17 août
 1962 A
+21 mai
 1963 A
+21 mai
 1963 A
+15 avril
 1965 A
+7 mars
 1958
+7 mars
 1958 A
+7 mars
 1958 A
+16 janvier
 1959 A
+9 février
 1960
+16 mars
 1960 A
-1958
+18 septembre 1958
+15 octobre
 1962 A
+26 janvier
 1961 A
+27 février
 1956
+9 janvier
 1961 A
+14 janvier
 1958 A
+14 janvier
 1958 A
+14 janvier
 1958 A
+14 janvier
 1958 A
-1958 A
+17 août
 1959 A
-1964
-1981 S
-1972 A
-2001 S
-1962
-1966
-1992 S
+1er décembre 1964 S
+3 septembre 1981 S
 
+2 juillet
+12 novembre
+15 décembre
+13 mai
 6 août
 6 septembre
 18 mars
+15 décembre
 3 avril
 15 décembre
 17 novembre
@@ -2004,6 +2035,7 @@ Entrée en vigueur
 24 décembre
 12 mars
 15 décembre
+3 juin
 20 décembre
 1er octobre
 8 janvier
@@ -2026,19 +2058,20 @@ Entrée en vigueur
 14 avril
 14 avril
 14 avril
-14 avril
 15 novembre
 1er juillet
 7 juillet
-18 juillet
-27 avril
-27 avril
-9 août
-25 juin
 
+36
+
+1968
+1967
+1957
+1958
 1962
 1964
 1958
+2005
 2003
 1957
 1991
@@ -2048,6 +2081,7 @@ Entrée en vigueur
 1957
 1968
 1957
+2006
 1960
 1960
 1962
@@ -2070,28 +2104,26 @@ Entrée en vigueur
 1958
 1958
 1958
-1958
 1959
 1962
 1978
-1972
-1992
-1961
-1965
-1991
-
-37
 
 0.631.251.4
 
-Régime général
+Importation temporaire de véhicules routiers privés
 
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Sénégal*
+Serbie
+Sierra Leone
+Singapour
+Slovénie
 Soudan
 Sri Lanka*
 Suède
@@ -2104,6 +2136,11 @@ Tunisie*
 Turquie
 Vietnam
 
+19 avril
+12 mars
+13 mars
+15 août
+6 juillet
 16 octobre
 28 novembre
 11 juin
@@ -2116,8 +2153,18 @@ Vietnam
 26 avril
 31 janvier
 
+*
+a
+
+b
+
 Entrée en vigueur
 
+1972 A
+2001 S
+1962
+1966
+1992 S
 2003 A
 1955
 1957
@@ -2130,6 +2177,11 @@ Entrée en vigueur
 1983 A
 1956 A
 
+18 juillet
+27 avril
+27 avril
+9 août
+25 juin
 14 janvier
 15 décembre
 15 décembre
@@ -2142,6 +2194,11 @@ Entrée en vigueur
 25 juillet
 15 décembre
 
+1972
+1992
+1961
+1965
+1991
 2004
 1957
 1957
@@ -2154,33 +2211,58 @@ Entrée en vigueur
 1983
 1957
 
-*
-
 Réserves et déclarations, voir ci-après.
-Du 9 février 1960 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b Au 1er janvier 1986 l'île d'Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n'affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume.
+Du 9 février 1960 au 30 juin 1997, la Convention était applicable à Hong Kong sur la
+base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
+1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la
+Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis
+son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
-a
+37
+
+0.631.251.4
+
+Régime général
 
 Réserves et déclarations
 Algérie
-L’Algérie ne se considère pas comme liée par l’article 40 de la convention et déclare
-qu’un différend ne peut être soumis à l'arbitrage qu’avec l’accord de toutes les parties.
+L’Algérie ne se considère pas comme liée par l’art. 40 de la convention et déclare
+qu’un différend ne peut être soumis à l’arbitrage qu’avec l’accord de toutes les parties.
 Cuba
-Cuba ne se considère pas comme engagée par rapport à l’arbitrage visé à l’article 40,
-paragraphes 2 et 3. (La Suisse a fait opposition à cette réserve.)
+Cuba ne se considère pas comme engagée par rapport à l’arbitrage visé à l’art. 40,
+par. 2 et 3. (La Suisse a fait opposition à cette réserve.)
 El Salvador
-El Salvador réserve ses droits en ce qui concerne l’article 4, dans la mesure où il se
+El Salvador réserve ses droits en ce qui concerne l’art. 4, dans la mesure où il se
 réfère à l’importation temporaire de pièces détachées devant servir à la réparation
 d’automobiles, en raison de la difficulté qu’il peut y avoir à identifier ces pièces de
 rechange à la sortie du pays et il considère que cette importation doit donner lieu au
 paiement des impôts prévus par la loi. La même réserve est faite en ce qui concerne
 les autres articles de la même convention où il est fait mention de pièces détachées
 devant servir à des réparations.
+Hongrie
+La République populaire hongroise ne se considère pas liée par les dispositions
+contenues dans l’art. 40, par. 2, de la convention.
+Inde
+Concerne lettre e de l’art. 1: Le Gouvernement de l’Inde se réserve le droit de ne pas
+faire bénéficier les personnes morales des facilités accordées par la présente convention.
+Concerne art. 2: Nonobstant les dispositions de l’art. 2 de la présente convention, le
+Gouvernement de l’Inde se réserve le droit de ne pas admettre au bénéfice de cet
+article les personnes qui résident normalement hors de l’Inde et qui, à l’occasion
+d’une visite temporaire dans ce pays, prennent un emploi rémunéré ou se livrent à
+une occupation quelconque donnant lieu à rémunération.
+Israël
+Art. 4, al. 1: Le Gouvernement d’Israël ne sera pas tenu d’admettre en franchise des
+droits et taxes d’entrée les pièces détachées destinées à. la réparation de véhicules
+importés temporairement; de même, il se réserve le droit de soumettre l’importation
+de ces pièces détachées aux prohibitions et restrictions en vigueur en Israël.
+Art. 24, al. 1 et 2: Comme les frontières terrestres avec les Etats limitrophes sont
+actuellement fermées et qu’en conséquence les véhicules privés routiers ne peuvent
+pas être réexportés si ce n’est par un port israélien, le Gouvernement d’Israël ne sera
+pas tenu d’accepter comme justification de la réexportation de véhicules ou de
+pièces détachées, l’un quelconque des documents visés aux al. 1 et 2 de l’art. 24.
 
 38
 
@@ -2188,28 +2270,10 @@ Importation temporaire de véhicules routiers privés
 
 0.631.251.4
 
-Hongrie
-La République populaire hongroise ne se considère pas liée par les dispositions
-contenues dans l’article 40, paragraphe 2, de la convention.
-Inde
-Concerne lettre e de l’article premier: Le Gouvernement de l’Inde se réserve le droit
-de ne pas faire bénéficier les personnes morales des facilités accordées par la présente convention.
-Concerne article 2: Nonobstant les dispositions de l’article 2 de la présente convention, le Gouvernement de l’Inde se réserve le droit de ne pas admettre au bénéfice de
-cet article les personnes qui résident normalement hors de l’Inde et qui, à l’occasion
-d’une visite temporaire dans ce pays, prennent un emploi rémunéré ou se livrent à
-une occupation quelconque donnant lieu à rémunération.
-Israël
-Art. 4, alinéa 1: Le Gouvernement d’Israël ne sera pas tenu d’admettre en franchise
-des droits et taxes d’entrée les pièces détachées destinées à. la réparation de véhicules importés temporairement; de même, il se réserve le droit de soumettre l’importation de ces pièces détachées aux prohibitions et restrictions en vigueur en Israël.
-Art. 24, alinéas 1 et 2: Comme les frontières terrestres avec les Etats limitrophes
-sont actuellement fermées et qu’en conséquence les véhicules privés routiers ne
-peuvent pas être réexportés si ce n’est par un port israélien, le Gouvernement
-d’Israël ne sera pas tenu d’accepter comme justification de la réexportation de véhicules ou de pièces détachées, l’un quelconque des documents visés aux alinéas 1 et 2
-de l’article 24.
 Mexique
 Comme elle a eu l’occasion de le faire remarquer, lorsque la question a été discutée
 au sein du Groupe de travail I, la délégation du Mexique réserve sa position en ce
-qui concerne l’article 4 qui autorise l’importation temporaire des pièces détachées
+qui concerne l’art. 4 qui autorise l’importation temporaire des pièces détachées
 destinées à la réparation des véhicules automobiles; elle ne peut accepter cet article
 parce que le système qui y est prévu va à l’encontre de la législation du Mexique et
 parce qu’il n’est généralement pas possible de donner des pièces détachées une description qui permette de les identifier à la sortie. La délégation du Mexique estime
@@ -2219,71 +2283,56 @@ payer de taxes, en réexportant des pièces usagées sur un véhicule autre que 
 est donc indiqué d’exiger, en pareils cas, le paiement des taxes prescrites.
 La délégation du Mexique formule la même réserve en ce qui concerne les autres
 articles de la présente convention où il est fait mention des pièces détachées destinées à la réparation des véhicules.
-
-39
-
-0.631.251.4
-
-Régime général
-
 Roumanie
-La Roumanie ne se considère pas comme liée par l’article 40, alinéas 2 et 3, de la
-convention. La Roumanie estime qu’un différend concernant l’interprétation ou
-l’application de la convention ne peut être soumis à l’arbitrage qu’avec l’accord de
-toutes les parties au différend et que seules les personnes choisies d’un commun accord par toutes ces parties peuvent exercer les fonctions d’arbitre. (La Suisse a fait
-opposition à cette réserve.)
+La Roumanie ne se considère pas comme liée par l’art. 40, al. 2 et 3, de la convention. La Roumanie estime qu’un différend concernant l’interprétation ou l’application de la convention ne peut être soumis à l’arbitrage qu’avec l’accord de toutes
+les parties au différend et que seules les personnes choisies d’un commun accord par
+toutes ces parties peuvent exercer les fonctions d’arbitre. (La Suisse a fait opposition
+à cette réserve.)
 Russie
-Le Gouvernement de la Russie, considérant que les différends touchant
-l’interprétation ou l’application de la convention douanière relative à l’importation
-temporaire des véhicules routiers privés peuvent être réglés par voie d’arbitrage, déclare qu’un différend ne peut être soumis à l’arbitrage que moyennant l’accord de
-toutes les parties en litige et que seules des personnes choisies d’un commun accord
-par toutes ces parties peuvent exercer les fonctions d’arbitre. (La Suisse a fait opposition à cette réserve.)
+Le Gouvernement de la Russie, considérant que les différends touchant l’interprétation ou l’application de la convention douanière relative à l’importation temporaire des véhicules routiers privés peuvent être réglés par voie d’arbitrage, déclare
+qu’un différend ne peut être soumis à l’arbitrage que moyennant l’accord de toutes
+les parties en litige et que seules des personnes choisies d’un commun accord par
+toutes ces parties peuvent exercer les fonctions d’arbitre. (La Suisse a fait opposition
+à cette réserve.)
 Sénégal
-1. Nonobstant les dispositions de l’article 2 de ladite convention, le Gouvernement
-du Sénégal se réserve le droit de ne pas admettre au bénéfice dudit article les personnes qui résident normalement hors du Sénégal et qui, à l’occasion d’une visite
-temporaire dans le pays, prennent un emploi rémunéré ou se livrent à une occupation
+1. Nonobstant les dispositions de l’art. 2 de ladite convention, le Gouvernement du
+Sénégal se réserve le droit de ne pas admettre au bénéfice dudit article les personnes
+qui résident normalement hors du Sénégal et qui, à l’occasion d’une visite temporaire dans le pays, prennent un emploi rémunéré ou se livrent à une occupation
 quelconque donnant lieu à rémunération;
 2. Le Gouvernement du Sénégal se réserve le droit:
 a)
 
 De considérer que les dispositions de la convention ne s’appliquent qu’aux
 seules personnes physiques et non pas aux personnes physiques et morales,
-comme le prévoit l’article premier du chapitre premier;
+comme le prévoit l’art. 1 du chapitre premier;
 
 b)
 
-De ne pas appliquer sur son territoire les dispositions de l’article 4;
+De ne pas appliquer sur son territoire les dispositions de l’art. 4;
 
+39
+
+0.631.251.4
 c)
 
-De considérer que les dispositions de l’article 38 ne s’appliquent pas aux territoires dont la situation fait l’objet d’une contestation et qui sont administrés
+Régime général
+
+De considérer que les dispositions de l’art. 38 ne s’appliquent pas aux territoires dont la situation fait l’objet d’une contestation et qui sont administrés
 de facto par un autre Etat.
 
 Sri Lanka
-Nonobstant les dispositions de l’article 2 de la présente convention, le Gouvernement du Sri Lanka se réserve le droit de ne pas admettre au bénéfice des dispositions
-dudit article les personnes qui résident normalement hors du Sri Lanka et qui, à
-l’occasion d’une visite temporaire dans ce pays, prennent un emploi rémunéré ou se
-livrent à une occupation quelconque donnant lieu à rémunération.
-
-40
-
-Importation temporaire de véhicules routiers privés
-
-0.631.251.4
-
+Nonobstant les dispositions de l’art. 2 de la présente convention, le Gouvernement
+du Sri Lanka se réserve le droit de ne pas admettre au bénéfice des dispositions dudit
+article les personnes qui résident normalement hors du Sri Lanka et qui, à l’occasion
+d’une visite temporaire dans ce pays, prennent un emploi rémunéré ou se livrent à
+une occupation quelconque donnant lieu à rémunération.
 Suisse
-La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière52.
+La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière53.
 Tunisie
 Même réserve que l’Algérie.
 
-52
+53
+
+40
 
 RS 0.631.112.514
-
-41
-
-0.631.251.4
-
-42
-
-Régime général
