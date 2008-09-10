@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Verordnungen und Reglemente über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/68466/de"
+version: "2008-09-11"
+source: "https://www.lexfind.ch/tolv/68467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "pdf"
 ---
@@ -41,28 +41,32 @@ a. Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4
 b. Reglement über die Anerkennung der Diplome im Bereich der
 Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom
 12. Juni 2008,
-c. Reglement über die Anerkennung von Hochschuldiplomen für
-Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999,
+c. Richtlinien für den Vollzug des Reglements über die Anerkennung der
+Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung
+Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische
+Heilpädagogik) vom 11. September 2008,5
 d. Reglement über die Anerkennung von Hochschuldiplomen für
+Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999,
+e. Reglement über die Anerkennung von Hochschuldiplomen für
 Lehrkräfte der Sekundarstufe I vom 26. August 1999,
-e. Reglement über die Anerkennung der Hochschuldiplome in
+f. Reglement über die Anerkennung der Hochschuldiplome in
 Logopädie und der Hochschuldiplome in Psychomotoriktherapie vom
 3. November 2000,
-f. Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen
+g. Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen
 der Bologna-Reform (Titelreglement) vom 28. Oktober 2005,
-g. Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004,
+h. Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004,
 – Profil für die Zusatzausbildungen für Ausbildende im Bereich
 Medienpädagogik/ICT vom 10. Dezember 2004,
-– Profil für die Zusatzausbildung „Fachlehrerin/Fachlehrer Berufswahlunterricht“ vom 25. Oktober 2007,
-h. Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und
-Lehrerbildung vom 15. Dezember 2005,
 
-Verordnungen und Reglemente über die Anerkennung
-von Ausbildungsabschlüssen
+Verordnungen und Reglemente über die Anerkennung von
+Ausbildungsabschlüssen
 
 410.411
 
-i. Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse vom 27. Oktober 2006.
+– Profil für die Zusatzausbildung „Fachlehrerin/Fachlehrer Berufswahlunterricht“ vom 25. Oktober 2007,
+i. Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und
+Lehrerbildung vom 15. Dezember 2005,
+k. Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse vom 27. Oktober 2006.
 Art. 2
 
 Verordnungen und Reglemente GDK
@@ -103,33 +107,38 @@ Art. 4
 Einsichtnahme und Bezug
 
 Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK)5 bzw. bei der Schweizerischen Konferenz der
+Erziehungsdirektoren (EDK)6 bzw. bei der Schweizerischen Konferenz der
 kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz, GDK) eingesehen und bezogen werden.
 Art. 5
 
 Inkrafttreten
 
 Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom
-26. August 20036. Das Inkrafttreten der einzelnen Verordnungen und
+26. August 20037. Das Inkrafttreten der einzelnen Verordnungen und
 Reglemente richtet sich nach den in den Erlassen angegebenen
 Zeitpunkten.
 
-Verordnungen und Reglemente über die Anerkennung
-von Ausbildungsabschlüssen
+Verordnungen und Reglemente über die Anerkennung von
+Ausbildungsabschlüssen
 
 1
+
 2
 3
 4
 5
 6
+7
 
 410.411
 
 ABl 2007, 2112; geändert durch Nachtrag vom 16. Juli 2008, in Kraft seit 1. August
-2008 (ABl 2008, 1208)
+2008 (ABl 2008, 1208), und Nachtrag vom 13. Oktober 2008, in Kraft rückwirkend seit
+11. September 2008 (ABl 2008, 1645)
 GDB 410.4
 GDB 131.1
 Fassung von Ziff. 2 gemäss Nachtrag vom 16. Juli 2008
+Bst. c eingefügt gemäss Nachtrag vom 13. Oktober 2008 (Absatzbezeichnungen Bst. d
+bis k angepasst)
 www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
 ABl 2003, 1023
