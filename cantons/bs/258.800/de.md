@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.800"
 title: "Verordnung über das Ausschaffungsgefängnis"
 lang: "de"
-version: "2000-11-23"
-source: "https://www.lexfind.ch/tolv/14202/de"
+version: "2008-09-14"
+source: "https://www.lexfind.ch/tolv/14204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3419"
 format: "pdf"
 ---
@@ -15,69 +15,77 @@ Ausschaffungsgefängnis: V
 
 Verordnung über das Ausschaffungsgefängnis
 Vom 14. November 2000
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 13d
-des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer
-vom 26. März 19311) sowie auf § 13 Abs. 5 des Einführungsgesetzes zum
-Bundesgesetz über Zwangsmassnahmen im Ausländerrecht vom
-20. November 19962), beschliesst:
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 81
+Abs. 2 und Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 20051) sowie auf § 13
+Abs. 5 des Einführungsgesetzes zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht vom 20. November 19962), beschliesst:3)
 
 I. Abschnitt
 Organisation
-§ 1. Das Ausschaffungsgefängnis des Kantons Basel-Stadt untersteht
-dem Polizei- und Militärdepartement (PMD).
+§ 1.4) Das Ausschaffungsgefängnis des Kantons Basel-Stadt ist eine
+Abteilung des Bereichs Bevölkerungsdienste und Migration (BdM) im
+Sicherheitsdepartement (SiD)5).
 2
-Das Ausschaffungsgefängnis ist ein Bestandteil der Hauptabteilung
-Gefängniswesen.
-3
-Das Ausschaffungsgefängnis wird von einer Abteilungsleiterin oder
-oder einem Abteilungsleiter geführt.
+Es wird von einer Gefängnisleiterin oder einem Gefängnisleiter geleitet.
 
 II. Abschnitt
-inhaftierte / eintritt und entlassung
+inhaftierte / eintritt und austritt6)
 Ausschaffungsgefängnis
-§ 2. In das Ausschaffungsgefängnis werden Personen eingewiesen,
-die zuhanden der Fremdenpolizeibehörden in Vorbereitungs- und Ausschaffungshaft genommen werden müssen.
+§ 2.7) Im Ausschaffungsgefängnis wird von der Migrationsbehörde
+verfügte Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft vollzogen.
 Eintritt
-§ 3. Der Eintritt in das Ausschaffungsgefängnis erfolgt über das Journal der Kantonspolizei.
+§ 3. Der Eintritt in das Ausschaffungsgefängnis erfolgt nach Anordnung der Migrationsbehörde über die Haftleitstelle der Kantonspolizei8).
 2
 Die Inhaftierten werden bei Eintritt über die im Gefängnis geltende
 Hausordnung und die dazugehörigen Merkblätter informiert. Die
 Hausordnung und die Merkblätter sind, wenn immer möglich, in einer
 für sie verständlichen Sprache auszuhändigen.
-3
-Inhaftierten, denen die Hausordnung und die Merkblätter nicht in
-einer für sie verständlichen Sprache ausgehändigt werden können, dürfen dadurch keine Nachteile erwachsen; vorbehalten bleiben Handlungen und Unterlassungen, deren Rechts- und/oder Pflichtwidrigkeit für
-jedermann erkennbar sind (z. B. Drohungen, Tätlichkeiten, Nichtbefolgung der Personalanweisungen usw.).
 
 1)
-2)
 
 SR 142.20.
 SG 122.300.
+3)
+Ingress in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+4)
+§§ 1, 2, 4, 5 samt Titel, 8, 9 samt Titel, 10, 13, 16, 23, 27, 32, 35, 36 und 37 in der
+Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+5)
+§ 1: Jetzt Justiz- und Sicherheitsdepartement (JSD).
+6)
+Titel des II. Abschn. in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
+2008).
+7)
+§ 2: Siehe Fussnote 4.
+8)
+§ 3 Abs. 1: in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+2)
 
 1
-1. 1. 2001 57
+1. 10. 2008 80
 
 258.800
 
 Stafvollzug · Gefängniswesen
 
+3
+
+Inhaftierten, denen die Hausordnung und die Merkblätter nicht in
+einer für sie verständlichen Sprache ausgehändigt werden können, dürfen dadurch keine Nachteile erwachsen; vorbehalten bleiben Handlungen und Unterlassungen, deren Rechts- und/oder Pflichtwidrigkeit für
+jedermann erkennbar sind (z. B. Drohungen, Tätlichkeiten, Nichtbefolgung der Personalanweisungen usw.).
 Benachrichtigung
-§ 4. Die Benachrichtigung einer von der oder dem Inhaftierten bezeichneten Person in der Schweiz erfolgt nach den jeweils geltenden
-bundesrechtlichen Bestimmungen durch die Abteilungsleitung.
-Freiheitsbeschränkungen der Vorbereitungs- und
-Ausschaffungshäftlinge
-§ 5. Die Persönlichkeitsrechte der Inhaftierten dürfen nur insoweit
-eingeschränkt werden, als es der Zweck der Haft oder die Aufrechterhaltung des Gefängnisbetriebs erfordert.
+§ 4.9) Die Benachrichtigung einer von der oder dem Inhaftierten bezeichneten Person in der Schweiz erfolgt nach den entsprechenden
+bundesrechtlichen Bestimmungen durch die Migrationsbehörde.
+Freiheitsbeschränkungen10)
+§ 5.10) Die Persönlichkeitsrechte der Inhaftierten dürfen nur insoweit
+eingeschränkt werden, als es der Zweck der Haft oder die Aufrechterhaltung eines geordneten Gefängnisbetriebs erfordert.
 Medizinische Untersuchung
-§ 6. Jede neu eintretende Person kann zur Abklärung allfälliger Beeinträchtigungen der Gesundheit einer medizinischen Untersuchung
+§ 6.11) Jede neu eintretende Person kann zur Abklärung allfälliger Beeinträchtigungen der Gesundheit einer medizinischen Untersuchung
 unterzogen werden.
 2
-Die Inhaftierten können auf persönliches Gesuch hin zu jeder Zeit
-eine medizinische Untersuchung verlangen.
+Die Inhaftierten können zu jeder Zeit ein Gesuch um medizinische
+Untersuchung durch den medizinischen Dienst des Ausschaffungsgefängnisses stellen.
 3
-Die medizinische Untersuchung erfolgt durch eine Ärztin oder durch
-einen Arzt.
+Erscheint es angezeigt, erfolgt eine weitergehende medizinische Untersuchung durch eine Ärztin oder einen Arzt des Gesundheitsdepartements.
 Körperliche Untersuchung und Kontrollen
 § 7. Jede neu eintretende Person kann zur Vermeidung der Einschleusung von verbotenen Gegenständen oder von Deliktsgut einer
 körperlichen Untersuchung unterzogen werden.
@@ -87,13 +95,15 @@ eine Aufseherin vorgenommen. Zur Unterstützung können Polizeiorgane des gleich
 3
 Intime Leibesvisitationen dürfen nur durch medizinisch geschulte
 Fachleute gleichen Geschlechts vorgenommen werden.
-4
-Die Abteilungsleitung kann die persönlichen Effekten und die Unterkünfte der Inhaftierten kontrollieren, wenn dies zur Gewährleistung
-der Ordnung und Sicherheit notwendig ist. Bei begründetem Verdacht
-auf Konsum verbotener Stoffe können Urinproben, Atemluftkontrollen, Blutproben und Kontrollen von Körperöffnungen angeordnet
-werden.
-5
-Analysekosten bei positiven Blut- und Urinproben sowie Atemlufttests werden den Betroffenen in Rechnung gestellt.
+
+9)
+
+§ 4: Siehe Fussnote 4.
+§ 5 samt Titel: Siehe Fussnote 4.
+11)
+§ 6 Abs. 2 und 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
+2008).
+10)
 
 2
 
@@ -101,23 +111,46 @@ Ausschaffungsgefängnis: V
 
 258.800
 
+4
+
+Die Gefängnisleitung kann die persönlichen Effekten und die Unterkünfte der Inhaftierten kontrollieren, wenn dies zur Gewährleistung
+der Ordnung und Sicherheit notwendig ist. Bei begründetem Verdacht
+auf Konsum verbotener Stoffe können Urinproben, Atemluftkontrollen, Blutproben und Kontrollen von Körperöffnungen angeordnet werden12).
+5
+Analysekosten bei positiven Blut- und Urinproben sowie Atemlufttests werden den Betroffenen in Rechnung gestellt.
 Sicherheit / Besondere Massnahmen
-§ 8. Die Abteilungsleitung trifft geeignete Massnahmen zur Gewährleistung der Ruhe Ordnung und Sicherheit.
+§ 8.13) Die Gefängnisleitung trifft geeignete Massnahmen zur Gewährleistung der Ruhe, Ordnung und Sicherheit.
 2
 Für Personen, bei denen in erhöhtem Masse Fluchtgefahr, die Gefahr der Gewaltanwendung gegen sich selbst, gegen Dritte oder Sachen
-besteht, kann die Abteilungsleitung besondere Sicherheitsmassnahmen anordnen.
+besteht, kann die Gefängnisleitung besondere Sicherheitsmassnahmen
+anordnen.
 3
 Als solche kommen in erster Linie in Betracht:
 a) Unterbringung in einer hierfür speziell eingerichteten Zelle;
-b) das Spazierengehen ohne Kontakt mit anderen Inhaftierten.
-Entlassung
-§ 9. Die Entlassung aus der Vorbereitungs- und Ausschaffungshaft
-erfolgt über das Journal der Kantonspolizei.
+b) Spazierengehen ohne Kontakt mit anderen Inhaftierten.
+Austritt14)
+§ 9.14) Der Austritt aus dem Ausschaffungsgefängnis erfolgt nach Anordnung der Migrationsbehörde über die Haftleitstelle der Kantonspolizei.
 Haftkosten
-§ 10. Die Haftkosten gehen zu Lasten des Polizei- und Militärdepartements.
-2
-Die Rechnungsstellung an den Bund, an andere Kantone oder an
-Drittstaaten bleibt vorbehalten.
+§ 10.15) Die Haftkosten gehen zu Lasten des Sicherheitsdepartements16), sofern sie nicht anderen Kantonen, dem Bund oder Drittstaaten in Rechnung gestellt werden können.
+
+12)
+
+§ 7 Abs. 4 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+§ 8: Siehe Fussnote 4.
+§ 9 samt Titel: Siehe Fussnote 4.
+15)
+§ 10: Siehe Fussnote 4.
+16)
+§ 10: Jetzt Justiz- und Sicherheitsdepartement.
+13)
+14)
+
+3
+1. 10. 2008 80
+
+258.800
+
+Stafvollzug · Gefängniswesen
 
 III. Abschnitt
 verpflegung
@@ -135,29 +168,36 @@ IV. Abschnitt
 spaziergang, sport, arbeit, entschädigung und
 unfallversicherung
 Spaziergang
-§ 13. Die Inhaftierten haben Anspruch darauf, täglich mindestens
-zwei Stunden spazierengehen zu können.
-
-3
-1. 1. 2001 57
-
-258.800
-
-Stafvollzug · Gefängniswesen
-
+§ 13.17) Die Inhaftierten haben Anspruch darauf, täglich mindestens
+zwei Stunden im Rahmen der baulichen Möglichkeiten spazieren zu
+gehen.
 Sport
 § 14. Im Rahmen der Möglichkeiten ist den Inhaftierten Gelegenheit
 zur sportlichen Betätigung zu geben.
 Arbeit
-§ 15. Den Inhaftierten wird im Rahmen des vorhandenen Arbeitsangebots die Möglichkeit zur Arbeitsleistung gegeben.
+§ 15.18) Den Inhaftierten wird im Rahmen des vorhandenen Arbeitsangebots die Möglichkeit zur Arbeitsleistung gegeben.
 2
-Die Inhaftierten sind nicht zur Arbeit verpflichtet. Eine angemessene Mitwirkung bei der Verrichtung der Arbeiten im Verpflegungsund Reinigungsbereich bleibt vorbehalten.
+Es steht den Inhaftierten frei, das Arbeitsangebot abzulehnen.
+3
+Sie sind zur angemessenen Mitwirkung bei der Verrichtung der Arbeiten im Reinigungsbereich verpflichtet.
 Entschädigung
-§ 16. Die Inhaftierten erhalten für ihre Arbeit eine finanzielle Entschädigung.
-2
-Die Höhe der Entschädigung wird durch das Polizei- und Militärdepartement festgelegt.
+§ 16.19) Die Inhaftierten erhalten für ihre Arbeit eine finanzielle Entschädigung. Deren Höhe wird durch die Gefängnisleitung festgelegt.
 Unfallversicherung
 § 17. Die Inhaftierten sind gegen Unfälle versichert.
+17)
+
+§ 13: Siehe Fussnote 4.
+§ 15 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008);
+Abs. 3 beigefügt durch denselben RRB.
+19)
+§ 16: Siehe Fussnote 4.
+18)
+
+4
+
+Ausschaffungsgefängnis: V
+
+258.800
 
 V. Abschnitt
 persönliche und übrige effekten und gegenstände
@@ -172,60 +212,67 @@ ohne Inventarisierung des Inhalts im Effektenverzeichnis aufgenommen werden.
 3
 Gegenstände, deren Lagerung die betrieblichen Möglichkeiten übersteigen, können zurückgewiesen oder auf Kosten der Inhaftierten aufbewahrt werden.
 
-4
-
-Ausschaffungsgefängnis: V
-
-258.800
-
 VI. Abschnitt
-bücher, zeitungen und geräte
+bücher, zeitungen und elektronische geräte20)
 Bibliothek
 § 20. Den Inhaftierten steht eine Gefängnisbibliothek zur Verfügung.
 Eigener Lesestoff
 § 21. Die Inhaftierten können auf eigene Kosten Zeitungen und Zeitschriften kaufen.
 2
-Die Inhaftierten können auf eigene Kosten durch die Abteilungsleitung Zeitungen und Zeitschriften abonnieren sowie Bücher bei einer
-Buchhandlung beziehen lassen.
-Geräte
+Die Inhaftierten können auf eigene Kosten durch die Gefängnisleitung Zeitungen und Zeitschriften abonnieren sowie Bücher bei einer
+Buchhandlung beziehen lassen.21)
+Elektronische Geräte22)
 § 22. Den Inhaftierten stehen Fernsehgeräte zur Verfügung.
-Die Hausordnung legt fest, welche Geräte zulässig sind; sie kann die
-konkrete Benutzung weiter regeln.
+Die Hausordnung legt fest, welche elektronischen Geräte zulässig
+sind; sie kann deren Benutzung regeln22).
 2
 
-VII. Abschnitt
-besuche, korrespondenz, telefongespräche, warenannahme
-und taschengeld
-Besuche
-§ 23. Die Abteilungsleitung regelt die Durchführung der Besuche.
-Die Inhaftierten können während der Besuchszeiten unbeschränkt
-Besuche empfangen.
-2
+20)
 
-Korrespondenz
-§ 24. Die Inhaftierten können auf Kosten des Staates Briefe versenden.
-2
-Der uneingeschränkte Empfang von Briefen und Paketen ist gewährleistet.
-3
-Die Abteilungsleitung kann bei Verdacht auf strafbare Handlungen
-eine Behältniskontrolle anordnen; dabei ist das Schriftgeheimnis
-strikte zu wahren.
-Telefongespräche
-§ 25. Die Inhaftierten können bei Gefängniseintritt auf Kosten des
-Staates telefonieren.
-2
-Der darüber hinausgehende private Telefonverkehr geht auf eigene
-Kosten (vgl. § 27).
-3
-Telefongespräche, die der Durchführung des Wegweisungsverfahrens dienen (z. B. Beschaffung von Dokumenten), sowie solche mit Anwältinnen und Anwälten gehen auf Kosten des Staates.
+Titel des VI. Abschn. in der Fassung des RRB vom 9. 9. 2008 (wirksam seit
+14. 9. 2008).
+§ 21 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+22)
+§§ 22 Titel sowie Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit
+14. 9. 2008).
+21)
 
 5
-1. 1. 2001 57
+1. 10. 2008 80
 
 258.800
 
 Stafvollzug · Gefängniswesen
 
+VII. Abschnitt
+besuche, korrespondenz, telefongespräche, warenannahme
+und taschengeld
+Besuche
+§ 23.23) Während der von der Gefängnisleitung festgelegten Besuchszeiten und unter Berücksichtigung der räumlichen Gegebenheiten im
+Ausschaffungsgefängnis, können die Inhaftierten unbeschränkt Besuche empfangen.
+2
+Vorbehalten bleiben Einschränkungen, die zur Aufrechterhaltung
+eines geordneten Anstaltsbetriebs erforderlich sind.
+3
+Die Gefängnisleitung regelt die Durchführung von Besuchen in der
+Hausordnung.
+Korrespondenz
+§ 24.24) Die Inhaftierten können auf Kosten des Kantons Basel-Stadt
+Briefe versenden.
+2
+Der uneingeschränkte Empfang von Briefen und Paketen ist gewährleistet.
+3
+Die Gefängnisleitung kann bei Verdacht auf strafbare Handlungen
+eine Behältniskontrolle anordnen; dabei ist das Schriftgeheimnis
+strikte zu wahren.
+Telefongespräche
+§ 25.25) Die Inhaftierten können bei Gefängniseintritt auf Kosten des
+Kantons Basel-Stadt telefonieren.
+2
+Der darüber hinausgehende private Telefonverkehr geht auf eigene
+Kosten (vgl. § 27).
+3
+Telefongespräche, die der Durchführung des Wegweisungsverfahrens dienen (z.B. Beschaffung von Dokumenten), sowie solche mit Anwältinnen und Anwälten gehen auf Kosten des Kantons Basel-Stadt.
 Warenannahme
 § 26. Für Inhaftierte werden nur Waren angenommen, welche die
 Aufrechterhaltung der Ruhe, Ordnung und Sicherheit im Gefängnis
@@ -235,10 +282,29 @@ Das Nähere wird in der Hausordnung geregelt.
 3
 Die Waren werden kontrolliert. Zu umfangreiche oder verbotene
 Waren werden auf Kosten des Absenders zurückgeschickt.
+
+23)
+
+§ 23: Siehe Fussnote 4.
+§ 24 Abs. 1 und 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
+2008).
+25)
+§ 25 Abs. 1 und 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
+2008).
+24)
+
+6
+
+Ausschaffungsgefängnis: V
+
+258.800
+
 Taschengeld
-§ 27. Die Inhaftierten erhalten ab dem ersten Hafttag ein Taschengeld.
+§ 27.26) Während der ersten vier Tage im Ausschaffungsgefängnis erhalten die Inhaftierten alles, was während eines kurzen Gefängnisaufenthalts in der Regel benötigt wird, unentgeltlich (Hygieneset, Telefonkarte, Zigaretten usw.).
 2
-Die Höhe des Taschengelds wird durch das Polizei- und Militärdepartement festgelegt.
+Ab dem fünften Tag wird den Inhaftierten ein Taschengeld abgegeben, sofern ihnen keine Arbeit angeboten werden kann.
+3
+Die Höhe des Taschengelds wird durch die Gefängnisleitung festgelegt.
 
 VIII. Abschnitt
 betreuung
@@ -247,8 +313,9 @@ betreuung
 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar
 sind.
 3
-Die Kosten für ärztliche Behandlung von Krankheiten oder Gebrechen, insbesondere solcher, die schon vor dem Eintritt in das Gefängnis
-bestanden haben, werden in der Regel den Betroffenen überbunden.
+Die Kosten für ärztliche Behandlung von Krankheiten, insbesondere
+solcher, die schon vor dem Eintritt in das Gefängnis bestanden haben,
+werden in der Regel den Betroffenen belastet27).
 2
 
 Seelsorgerische Betreuung
@@ -256,16 +323,23 @@ Seelsorgerische Betreuung
 Psychosoziale Betreuung und Beratung
 § 30. Die psychosoziale Betreuung und Beratung ist gewährleistet.
 
-6
+26)
+27)
 
-Ausschaffungsgefängnis: V
+§ 27: Siehe Fussnote 4.
+§ 28 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+
+7
+1. 10. 2008 80
 
 258.800
+
+Stafvollzug · Gefängniswesen
 
 IX. Abschnitt
 disziplinarrecht
 Pflichtverletzungen
-§ 31. Die Inhaftierten können bei folgenden Pflichtverletzungen disziplinarisch gemassregelt werden:
+§ 31. Die Inhaftierten können bei folgenden Pflichtverletzungen diszipliniert werden28):
 a) Nichtbeachten von Anordnungen des Personals sowie von Weisungen und Regelungen der Hausordnung sowie der Merkblätter
 (insbesondere bei Sachbeschädigung, bei Ein- und Ausführen verbotener Gegenstände, bei Vermittlung und Besitz von verbotenen
 Gegenständen, Waffen, Alkohol und Drogen sowie Schriftstücken
@@ -277,55 +351,34 @@ c) Vorbereitung und Beihilfe zur Flucht, Fluchtversuch, Flucht.
 2
 Die strafrechtliche Verfolgung bleibt vorbehalten.
 Disziplinarmassnahmen
-§ 32. Die Abteilungsleitung kann folgende Disziplinarmassnahmen
-anordnen:
-a) eine Verwarnung;
-b) einen schriftlichen Verweis;
-c) eine Besuchersperre bis zu 14 Tagen;
-d) einen Arrest bis zu 5 Tagen.
+§ 32.29) Nach Abklärung des Sachverhalts und Gewährung des rechtlichen Gehörs kann die Gefängnisleitung gegenüber der betroffenen
+inhaftierten Person folgende Disziplinarmassnahmen anordnen:
+a) einen schriftlichen Verweis;
+b) eine Beschränkung oder einen Entzug von Vergünstigungen (wie
+der Besitz von elektronischen Geräten etc.) für die Dauer von bis
+zu 20 Tagen;
+c) eine Besuchssperre bis zu einem Monat;
+d) einen Zelleneinschluss bis zu zehn Tagen;
+e) einen Arrest bis zu fünf Tagen.
 2
-Nach Abklärung des Sachverhalts und nach Anhörung der oder des
-Betroffenen wird der Disziplinarentscheid mit Begründung und
-Rechtsmittelbelehrung schriftlich mitgeteilt.
+Der Disziplinarentscheid ist als Verfügung zu bezeichnen. Er ist zu
+begründen, mit einer Rechtsmittelbelehrung zu versehen und schriftlich mitzuteilen.
+3
+Die Migrationsbehörde wird über Disziplinarentscheide informiert.
 Arrest
 § 33. Der Arrest wird in einer dafür besonders bestimmten Zelle vollzogen. Während des Arrests sind Arbeit, sportliche Betätigung, Briefkontakte (vorbehalten Anwaltspost), private Besuche (vorbehalten
 Anwaltsbesuche), Bezug von nicht gefängniseigenen Waren, Wareneinkauf sowie Besitz von persönlichen Gegenständen untersagt.
 2
-Nach dem dritten Arresttag besteht ein Anspruch, täglich mindestens eine Stunde spazierengehen zu können.
+Ab dem zweiten Arresttag besteht ein Anspruch, täglich mindestens
+eine Stunde spazieren zu gehen zu30).
+28)
 
-7
-1. 1. 2001 57
-
-258.800
-
-Stafvollzug · Gefängniswesen
-
-X. Abschnitt
-rechte und pflichten der inhaftierten
-Hausordnung / Merkblätter
-§ 34. Die Rechtsstellung der Inhaftierten darf nur insoweit eingeschränkt werden, als es der Haftzweck oder die Aufrechterhaltung
-eines geordneten Betriebsablaufs erforderlich macht.
-2
-Gestützt auf diese Verordnung erlässt die Hauptabteilung Gefängniswesen eine Hausordnung, welche der Rechtsstellung der Inhaftierten (Administrativhaft) Rechnung trägt.
-3
-Die Abteilungsleitung verfasst für die Inhaftierten Merkblätter, welche diese über ihre Rechte und Pflichten informieren sowie den Betriebs- und Tagesablauf festlegen.
-4
-Weder in der Hausordnung noch in den Merkblättern dürfen die in
-dieser Verordnung statuierten Rechte der Inhaftierten weiter eingeschränkt werden.
-Aufsichtsrechtliche Anzeige
-§ 35. Die Inhaftierten können Umstände und Tatsachen, wie namentlich eine unkorrekte persönliche Behandlung, die ein Einschreiten der
-Abteilungsleitung erforderlich machen, dieser anzeigen. Sie erhalten
-innert nützlicher Frist Auskunft über die Erledigung der Anzeige.
-2
-Ist die Anzeigestellerin oder der Anzeigesteller mit der Behandlung
-oder mit der Erledigung der Anzeige nicht zufrieden, kann dies mit
-einer kurzen Begründung der Hauptabteilungsleitung angezeigt werden.
-
-XI. Abschnitt
-kontrollbesuche / rekursrecht
-Kontrollbesuche
-§ 36. Die Vorsteherin oder der Vorsteher des Polizei- und Militärdepartements sowie Mitglieder des Appellationsgerichts als Verwaltungsgericht besuchen die Inhaftierten im Ausschaffungsgefängnis und
-prüfen die ihnen vorgebrachten Anliegen und Beanstandungen, insbesondere bezüglich Unterkunft, Verpflegung und Behandlung. Rechtshängige Verfahren werden nicht behandelt.
+§ 31 Abs. 1 Einleitungssatz in der Fassung des RRB vom 9. 9. 2008 (wirksam
+seit 14. 9. 2008).
+29)
+§ 32: Siehe Fussnote 4.
+30)
+§ 33 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 
 8
 
@@ -333,23 +386,71 @@ Ausschaffungsgefängnis: V
 
 258.800
 
-Rekursrecht
-§ 37. Verfügungen der Abteilungsleitung können bei der Hauptabteilungsleitung angefochten werden.
+X. Abschnitt
+rechte und pflichten der inhaftierten
+Hausordnung / Merkblätter
+§ 34.31) Die Rechtsstellung der Inhaftierten darf nur insoweit eingeschränkt werden, als es der Haftzweck oder die Aufrechterhaltung
+eines geordneten Gefängnisbetriebs erforderlich macht.
 2
-Entscheide der Hauptabteilungsleitung können beim Polizei- und
-Militärdepartement angefochten werden.
+Gestützt auf diese Verordnung erlässt die Gefängnisleitung eine
+Hausordnung, welche der Rechtsstellung von Personen in Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft (Administrativhaften)
+Rechnung trägt.
 3
-Rekurse sind innert 10 Tagen seit der Eröffnung der Verfügung bei
+Die Gefängnisleitung verfasst für die Inhaftierten Merkblätter, welche diese über ihre Rechte und Pflichten informieren sowie den Betriebs- und Tagesablauf festlegen.
+4
+Weder in der Hausordnung noch in den Merkblättern dürfen die in
+dieser Verordnung statuierten Rechte der Inhaftierten weiter eingeschränkt werden.
+Aufsichtsrechtliche Anzeige
+§ 35.32) Die Inhaftierten können Umstände und Tatsachen, wie namentlich eine unkorrekte persönliche Behandlung, die ein Einschreiten der Gefängnisleitung erforderlich machen, dieser anzeigen. Sie erhalten innert nützlicher Frist Auskunft über die Erledigung der Anzeige.
+2
+Ist die Anzeigestellerin oder der Anzeigesteller mit der Behandlung
+oder mit der Erledigung der Anzeige nicht zufrieden, kann dies mit
+einer kurzen Begründung der Bereichsleitung angezeigt werden.
+
+XI. Abschnitt
+kontrollbesuche / rekursrecht
+Kontrollbesuche
+§ 36.33) Die Vorsteherin oder der Vorsteher des Sicherheitsdepartements34) sowie Mitglieder des Appellationsgerichts als Verwaltungsgericht besuchen die Inhaftierten im Ausschaffungsgefängnis und prüfen
+die ihnen vorgebrachten Anliegen und Beanstandungen, insbesondere
+bezüglich Unterkunft, Verpflegung und Behandlung. Rechtshängige
+Verfahren werden nicht behandelt.
+
+31)
+
+§ 34: Abs. 1–3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+§ 35: Siehe Fussnote 4.
+33)
+§ 36: Siehe Fussnote 4.
+34)
+§ 36: Jetzt Justiz- und Sicherheitsdepartement.
+32)
+
+9
+1. 10. 2008 80
+
+258.800
+
+Stafvollzug · Gefängniswesen
+
+Rekursrecht
+§ 37.35) Verfügungen der Gefängnisleitung können bei der Bereichsleitung angefochten werden.
+2
+Entscheide der Bereichsleitung können beim Sicherheitsdepartement36) angefochten werden.
+3
+Rekurse sind innert zehn Tagen seit der Eröffnung der Verfügung bei
 der Rekursinstanz anzumelden. Innert 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen, welche
 die Anträge der rekurrierenden Person und die Begründung mit Angabe der Beweismittel zu enthalten hat.
 
 XII. Abschnitt
 Schlussbestimmung
-§ 38. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3)
+§ 38. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.37)
 
-3)
+35)
 
+§ 37: Siehe Fussnote 4.
+§ 37 Abs. 2: Jetzt Justiz- und Sicherheitsdepartement.
+37)
 Wirksam seit 23. 11. 2000.
+36)
 
-9
-1. 1. 2001 57
+10
