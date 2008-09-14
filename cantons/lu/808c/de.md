@@ -1,216 +1,271 @@
 ---
 jurisdiction: "LU"
 number: "808c"
-title: "Reglement über die Ausbildung zur diplomierten Pflegefachfrau oder zum diplomierten Pflegefachmann am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern"
+title: "Reglement über die Ausbildung zur diplomierten Pflegefachfrau HF oder zum diplomierten Pflegefachmann HF an der Höheren Fachschule Gesundheit Zentralschweiz"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/58979/de"
+version: "2008-09-15"
+source: "https://www.lexfind.ch/tolv/58982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11167"
 format: "pdf"
 ---
 
+SRL-Nummer
+
+808c
+
+Titel
+
+Reglement über die Ausbildung zur diplomierten Pflegefachfrau HF oder zum
+diplomierten Pflegefachmann HF an der Höheren Fachschule Gesundheit
+Zentralschweiz
+
+Abkürzung
+Datum
+
+3. Februar 2009
+
+Inkrafttreten
+
+15. September 2008
+
+Fundstelle
+
+G 2009 43
+
+Änderungen
+Rechtstext
+
+HTML
+
+PDF (115KB)
+
+SRL Nr. 808c
 Reglement
-über die Ausbildung zur diplomierten Pflegefachfrau oder zum diplomierten Pflegefachmann am
-Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern
-vom 29. November 2005 *
+über die Ausbildung zur diplomierten Pflegefachfrau HF oder zum diplomierten Pflegefachmann HF
+an der Höheren Fachschule Gesundheit Zentralschweiz
+vom 3. Februar 2009*
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 2 und 55 des Gesundheitsgesetzes vom 29. Juni 1981 1 ,
-auf Antrag des Bildungs- und Kulturdepartementes,
-
+gestützt auf § 29 des Gesundheitsgesetzes vom 13. September 20051 und auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20052,
 beschliesst:
 
-I. Ausbildung, Prüfungen und Promotion
+I. Ausbildung, Leistungs- und Kompetenznachweise,
+Promotion
 §1
 
 Ausbildung
 
-Die Ausbildung richtet sich nach den Bestimmungen des Schweizerischen Roten Kreuzes (SRK) für die
-Ausbildung zur diplomierten Pflegefachfrau oder zum diplomierten Pflegefachmann vom 6. Juni 2002.
+Die Ausbildung richtet sich nach dem Rahmenlehrplan BBT für den Bildungsgang zur
+diplomierten Pflegefachfrau HF / zum diplomierten Pflegefachmann HF vom 1. Januar
+2008.
+
 §2
 
 Ausbildungsdauer
 
-Die Ausbildung dauert drei Jahre. Ein Ausbildungsjahr umfasst 1800 Lernstunden. Besitzt die auszubildende
-Person bereits einen Berufsabschluss im Gesundheits- oder in einem verwandten Bereich, kann die
-Ausbildung um höchstens zwölf Monate verkürzt werden. Bisherige Lebens- und Berufserfahrungen werden
-angemessen berücksichtigt.
+Die Ausbildung dauert drei Jahre. Ein Ausbildungsjahr umfasst 1800 Lernstunden. Besitzt die auszubildende Person bereits einen Berufsabschluss im Gesundheits- oder in ei* G 2009 43
+1
+SRL Nr. 800
+2
+SRL Nr. 430
+
+2
+
+Nr. 808c
+
+nem verwandten Bereich, kann die Ausbildung um höchstens zwölf Monate verkürzt
+werden. Bisherige Lebens- und Berufserfahrungen werden angemessen berücksichtigt.
+
 §3
 
-Lernorte
+Lernbereiche
+Die Ausbildung wird in drei Lernbereichen absolviert:
+a. Lernbereich Schule,
+b. Lernbereich Praktikumsbetrieb,
+c. Lernbereich Training und Transfer (LTT) in der Schule und im Praktikumsbetrieb.
 
-Die Ausbildung wird an drei Lernorten absolviert:
-a.
-
-Lernort Schule,
-
-b. Lernort Praktikumsbetrieb,
-c.
 §4
 
-Lernort Training und Transfer (LTT) in der Schule und im Praktikumsbetrieb.
 Leistungs- und Kompetenznachweise
 
-1 An allen drei Lernorten wird der Erfolg mit Leistungs- und Kompetenznachweisen festgestellt und belegt.
+1
 
-2 Die Schulleitung kann bei nachgewiesener genügender Leistungsfähigkeit die Auszubildenden von
+In allen drei Lernbereichen wird der Erfolg mit Leistungs- und Kompetenznachweisen
+festgestellt und bewertet.
+2
 
-Leistungs- und Kompetenznachweisen befreien und die Qualifikation aufgrund der nachgewiesenen
-Leistungsfähigkeit festsetzen.
+Wird ein Leistungs- oder Kompetenznachweis ohne zwingende Gründe nicht absolviert, gilt er ohne Bewertung als nicht bestanden.
+3
+Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel im Zusammenhang mit Qualifikationsschritten, Diplomprüfungen und Diplomarbeiten, wird der
+entsprechende Leistungs- oder Kompetenznachweis nicht bewertet und gilt als nicht bestanden.
+
 §5
 
 Beurteilungssystem
 
-1 Die Leistungen und Kompetenzen werden anhand folgender Notenskala beurteilt:
+Die Leistungen und Kompetenzen werden anhand folgender Skala bewertet:
+Raster
+
+Note
+
+Attribut
+
+A
+B
+C
+D
+E
+F
 
 6
+5,5
+5
+4,5
+4
+<4
 
 hervorragend
-
-5,5
-
 sehr gut
-
-5
-
 gut
-
-4,5
-
-ziemlich gut
-
-4
-
-genügend
-
-3,9–1
-
+befriedigend
+ausreichend
 ungenügend
 
-2 Die Noten werden auf eine Dezimalstelle gerundet.
-
-3 Die Leistungen und Kompetenzen am LTT im Praktikumsbetrieb werden mit «erreicht» oder «nicht
-
-erreicht» beurteilt.
 §6
 
 Promotion während des ersten Ausbildungsjahres
 
 Die Ausbildung kann nur dann weitergeführt werden, wenn
-a. nach dem ersten Schulblock höchstens eine modulübergreifende Prüfung mit einer Note unter 4 bewertet
-wird und der Durchschnitt aller modulübergreifenden Prüfungen mindestens die Note 4 ergibt,
-b. nach den ersten drei Praktikumsmonaten mindestens 50 Prozent der Kompetenzen des ersten
-Praktikumsblockes erreicht wurden,
-c.
+a. alle Leistungs- und Kompetenznachweise bewertet sind,
+b. während des ersten Schulblocks höchstens eine Prüfung als ungenügend (F) bewertet wird, und der Durchschnitt aller Prüfungen mindestens die Note 4 ergibt,
+c. nach den ersten drei Praktikumsmonaten mindestens 50 Prozent der Kompetenzen
+des ersten Praktikumsblockes erreicht wurden,
+d. die physischen und psychischen Voraussetzungen eine Fortsetzung der Ausbildung
+zulassen.
+
+Nr. 808c
+
 §7
 
-die physischen und psychischen Voraussetzungen eine Fortsetzung der Ausbildung zulassen.
+3
 Promotion am Ende eines Ausbildungsjahres
 
 Ein Ausbildungsjahr gilt als erfolgreich abgeschlossen, wenn
-a. über alle Schulblöcke hinweg höchstens eine modulübergreifende Prüfung mit einer Note unter 4
-bewertet wird und der Durchschnitt aller modulübergreifenden Prüfungen mindestens die Note 4 ergibt,
-b. der Kompetenznachweis am Ende der gesamten Praktikumszeit eine Durchschnittsnote von mindestens 4
-ergibt,
-c.
+a. alle Leistungs- und Kompetenznachweise bewertet sind,
+b. über alle Schulblöcke hinweg höchstens eine Prüfung als ungenügend (F) bewertet
+wird und der Durchschnitt aller Prüfungen mindestens die Note 4 ergibt,
+c. der Kompetenznachweis am Ende der gesamten Praktikumszeit mindestens mit E
+beurteilt wird,
+d. der Leistungs- und Kompetenznachweis LTT Praxis mindestens mit E bewertet wird
+und
+e. die physischen und psychischen Voraussetzungen eine Fortsetzung der Ausbildung
+zulassen.
 
-der Leistungs- und Kompetenznachweis LTT im Praktikumsbetrieb mit «erreicht» bewertet wird und
-
-d. die physischen und psychischen Voraussetzungen eine Fortsetzung der Ausbildung zulassen.
 §8
 
-Wiederholungsmöglichkeiten
+Wiederholungen
 
-1 Werden am Ende eines Ausbildungsjahres die Voraussetzungen für die Promotion an einem Lernort nicht
+1
 
-erfüllt, kann das Ausbildungsjahr einmal wiederholt werden.
+Werden am Ende eines Ausbildungsjahres die Voraussetzungen für die Promotion in
+einem Lernbereich nicht erfüllt, kann das Ausbildungsjahr einmal wiederholt werden.
+2
 
-2 Werden am Ende eines Ausbildungsjahres die Voraussetzungen für die Promotion an mehr als einem
-
-Lernort nicht erfüllt, kann die Ausbildung nicht weitergeführt werden.
-
-3 Lassen die physischen und psychischen Voraussetzungen eine Fortsetzung der Ausbildung nicht zu, kann
-
-die Ausbildung nicht weitergeführt werden.
+Die Wiederholung ist ausgeschlossen, wenn am Ende eines Ausbildungsjahres die
+Voraussetzungen für die Promotion in mehr als einem Lernbereich nicht erfüllt sind
+oder die physischen oder psychischen Voraussetzungen für die Fortsetzung der Ausbildung fehlen.
 
 II. Abschliessendes Qualifikationsverfahren
 §9
 
 Zulassung
 
-1 Zum abschliessenden Qualifikationsverfahren werden Studierende zugelassen, die
+1
 
-a. während der Schulblöcke des letzten Ausbildungsjahres höchstens eine modulübergreifende Prüfung mit
-einer Note unter 4 abgeschlossen haben,
-b. in allen modulübergreifenden Prüfungen des letzten Ausbildungsjahres mindestens einen
-Notendurchschnitt von 4 erreicht haben und
-c.
+Zum abschliessenden Qualifikationsverfahren werden Studierende zugelassen, die
+nicht mehr als 10 Prozent der gesamten Ausbildungszeit versäumt haben.
+2
+Kann die Ausbildung aus zwingenden Gründen nicht zu Ende geführt werden oder
+wurden mehr als 10 Prozent der Ausbildungszeit versäumt, entscheidet die Schule über
+die Zulassung zum Qualifikationsverfahren sowie über mögliche Ausbildungsverlängerungen.
 
-nicht mehr als 10 Prozent der vorgeschriebenen Ausbildungszeit versäumt haben.
-
-2 Studierende, welche die Zulassungsvoraussetzungen zum abschliessenden Qualifikationsverfahren nicht
-
-erfüllen, können das letzte Ausbildungsjahr einmal wiederholen.
 § 10
 
 Qualifikationselemente
-
 Das abschliessende Qualifikationsverfahren besteht aus folgenden Elementen:
-a.
+a. praxisorientierte Diplom- oder Projektarbeit,
+b. Prüfungsgespräch,
+c. Abschlusspraktikum.
 
-schriftliche Prüfung (Bearbeitung einer oder mehrerer Fallstudien),
+4
 
-b. praktische Prüfung (Beobachtung der Studierenden in verschiedenen Pflegesituationen im beruflichen
-Alltag),
-c. mündliche Prüfung von mindestens 30 Minuten (Fachgespräch über die Pflegesituation der praktischen
-Prüfung und Anschlussfragen),
-d. Praktikumsbericht (Beurteilung des sechsmonatigen Abschlusspraktikums).
+Nr. 808c
+
 § 11
 
 Diplom
 
-Das Diplom wird erteilt, wenn bei allen vier Qualifikationselementen mindestens die Note 4 erreicht wurde.
+Das Diplom wird erteilt, wenn alle drei Qualifikationselemente mindestens mit E beurteilt worden sind.
+
 § 12
 
 Wiederholung
 
-1 Studierende, welche die Voraussetzungen für die Diplomierung nicht erfüllen, haben folgende
+1
 
-Wiederholungsmöglichkeiten:
-a. einmalige Wiederholung eines einzigen nicht bestandenen Qualifikationselementes gemäss § 10
-Unterabsätze a–c ohne Verlängerung der Ausbildungszeit,
-b. einmalige Wiederholung mehrerer Qualifikationselemente gemäss § 10 Unterabsätze a–c nach
-zusätzlicher Ausbildungszeit von drei Monaten,
-c.
+Studierende, die das Qualifikationsverfahren nicht bestanden haben, können die nicht
+bestandene Diplom- oder Projektarbeit einmal verbessern und das nicht bestandene Prüfungsgespräch oder das nicht bestandene Abschlusspraktikum einmal wiederholen. Das
+Wiederholungsabschlusspraktikum dauert mindestens sechs Monate.
+2
 
-einmalige Wiederholung des gesamten nicht bestandenen Abschlusspraktikums.
+Der Zeitpunkt der Wiederholung wird von der Schule festgelegt.
 
-2 Der Zeitpunkt der Wiederholung wird von der Schulleitung festgelegt.
+3
 
-3 Ist das Resultat der Wiederholung ungenügend, gilt die abschliessende Qualifikation definitiv als nicht
-
-bestanden.
+Wird einer der Prüfungsteile zum zweiten Mal nicht bestanden, ist das Qualifikationsverfahren definitiv nicht bestanden.
 
 III. Schlussbestimmungen
 § 13
 
 Rechtsmittel
 
-Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes
-über die Verwaltungsrechtspflege 2 schriftlich und begründet Beschwerde geführt werden. Die
-Beschwerdefrist beträgt 20 Tage.
+Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Berufsbildung und die Weiterbildung3 sowie des Gesetzes über die Verwaltungsrechtspflege4 schriftlich und begründet Beschwerde geführt
+werden.
+
 § 14
 
+Aufhebung eines Erlasses
+Das Reglement über die Ausbildung zur diplomierten Pflegefachfrau oder zum diplomierten Pflegefachmann am Ausbildungszentrum für Gesundheitsberufe des Kantons
+Luzern vom 29. November 20055 wird aufgehoben.
+
+§ 15
+
+Übergangsbestimmungen
+Für Studierende, die sich in einem Ausbildungsgang befinden, der vor dem 15. September 2008 begonnen hat, gilt bis zum Abschluss der Ausbildung das Reglement über die
+Ausbildung zur diplomierten Pflegefachfrau oder zum diplomierten Pflegefachmann am
+Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern vom 29. November
+20056.
+
+3
+
+SRL Nr. 430
+SRL Nr. 40
+G 2005 433 (SRL Nr. 808c)
+6
+G 2005 433 (SRL Nr. 808c)
+4
+5
+
+Nr. 808c
+
+§ 16
+
+5
 Inkrafttreten
 
-Das Reglement tritt rückwirkend auf den 1. Oktober 2005 in Kraft. Es ist zu veröffentlichen.
+Das Reglement tritt rückwirkend auf den 15. September 2008 in Kraft. Es ist zu veröffentlichen.
 
-Luzern, 29. November 2005
-
+Luzern, 3. Februar 2009
 Im Namen des Regierungsrates
-Der Schultheiss: Max Pfister
-Der Staatsschreiber: Viktor Baumeler
-
-* G 2005 433
-1 SRL Nr. 800
-2 SRL Nr. 40
+Der Präsident: Max Pfister
+Der Staatsschreiber: Markus Hodel
