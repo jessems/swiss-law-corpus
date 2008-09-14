@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.200"
 title: "Studienreglement für die Studiengänge der Fachhochschule Wallis für Gesundheit und Soziale Arbeit"
 lang: "de"
-version: "2007-05-25"
-source: "https://www.lexfind.ch/tolv/98898/de"
+version: "2008-09-15"
+source: "https://www.lexfind.ch/tolv/98900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19359"
 format: "pdf"
 ---
@@ -255,7 +255,7 @@ ungenügend sind, gilt dieses Modul als definitiv nicht bestanden.
 2
 Vorbehalten bleiben besondere Umstände, die eindeutig belegt werden
 müssen.
-Art. 18
+Art. 181
 Ausschluss vom Studiengang
 1
 Der Student des Studiengangs Pflege und Physiotherapie, der eine der folgenden Bedingungen erfüllt, wird endgültig vom Studiengang ausgeschlossen:
@@ -269,7 +269,7 @@ Bachelordiploms obligatorischen ECTS-Credits erworben;
 b) Er hat einen der folgenden Ausbildungsbestandteile zweimal hintereinander nicht bestanden:
 eines der Praxisausbildungsmodule;
 seine Bachelorarbeit;
-c) Er hat Unterrichtsmodule im Umfang von 20 ECTS-Credits definitiv nicht
+c) Er hat Unterrichtsmodule im Umfang von 15 ECTS-Credits definitiv nicht
 bestanden.
 3
 Sonderfälle bleiben vorbehalten.
@@ -352,7 +352,7 @@ muss ein ärztliches Zeugnis oder ein offizielles Dokument vorgelegt werden.
 419.200
 -72
 
-Bei entschuldigt em Fernbleiben muss der Student an einem vom Leiter des
+Bei entschuldigtem Fernbleiben muss der Student an einem vom Leiter des
 Studiengangs festgelegten Datum Nachprüfungen ablegen. Diese
 Nachprüfungen können ausserhalb des normalen Stundenplans stattfinden.
 3
@@ -437,7 +437,7 @@ unterliegen grundsätzlich dem bisherigen Recht.
 2
 Im Falle des Nichtbestehens eines Moduls des FH-Programms wird die
 Gleichwertigkeit der Credits des nicht bestandenen Moduls garantiert; die
-Modalitäten bezüglich der Wiederholung des Moduls, insbesondere bezüglich
+M odalitäten bezüglich der Wiederholung des Moduls, insbesondere bezüglich
 der Form des Unterrichts, werden von der Direktion auf Vorschlag des Leiters
 des Studiengangs festgelegt.
 3
@@ -461,7 +461,29 @@ Der Präsident des Staatsrats: Thomas Burgener
 Der Staatskanzler: Henri v. Roten
 
 419.200
--9-
+-9Titel und Änderungen
+Studienreglement für die Studiengänge der
+Fachhochschule Wallis für Gesundheit und
+Soziale Arbeit vom 4. April 2007
+1
+Änderung vom 17. September 2008: n.W.: Art.
+18
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
+
+In Kraft
+
+GS/VS 2007, 386
+
+15.9.2006
+
+Abl. Nr. 40/2008
+
+15.9.2008
+
+419.200
+- 10 -
 
 Anhang 1
 Richtlinien des Studiengangs Bachelor of Science HES -SO in Pflege
@@ -502,9 +524,9 @@ Die Unterrichtsveranstaltungen des Bachelorstudiengangs in Pflege werden
 in französischer Sprache abgehalten.
 
 419.200
-- 10 2
+- 11 2
 
-Die Standorte können darüber hinaus eine zweisprachige Ausbildung (französisch/deutsch)oder eine Ausbildung in deutscher Sprache anbieten.
+Die Standorte können darüber hinaus eine zweisprachige Ausbildung (französisch/deutsch)oder eine Ausbildung in deutscher Sp rache anbieten.
 Art. 3
 Ausbildungsart
 Der Studiengang wird als Vollzeitstudium und zu gegebener Zeit als Teilzeitoder berufsbegleitendes Studium (Mischform) angeboten.
@@ -556,7 +578,7 @@ Die Ausbildung beruht auf dem im Rahmenstudienplan des Studiengangs
 definierten Kompetenzprofil.
 
 419.200
-- 11 2
+- 12 2
 
 Die Programme aller Standorte entsprechen dem Rahmenstudienplan des
 Studiengangs.
@@ -607,7 +629,7 @@ Es handelt sich um eine umfangreiche Arbeit, deren Niveau den Anforderungen eine
 ausgewählt und verfasst.
 
 419.200
-- 12 Art. 12
+- 13 Art. 12
 Kompetenzen
 Die Bachelor-Thesis ist eine Einführung in die Forschung. Unabhängig von
 der Form muss der/die Verfasser/in eine bestimmte Anzahl Kompetenzen
@@ -662,7 +684,7 @@ C=
 gut: insgesamt gute und solide Arbeit, jedoch mit einigen grundlegenden Fehlern;
 
 419.200
-- 13 D=
+- 14 D=
 E=
 
 befriedigend: mittelmässig, jedoch deutliche Mängel;
@@ -716,7 +738,7 @@ In Ausnahmefällen können Sonderregelungen getroffen werden.
 Der Beschluss über den Ausschluss aus dem Studiengang wird dem Studenten/der Studentin von der Direktion des Standortes schriftlich mitgeteilt.
 
 419.200
-- 14 Art. 21
+- 15 Art. 21
 Titel
 1
 Der/die Student/in, der/die innerhalb der vorgeschriebenen Zeit die obligatorischen 180 ECTS-Credits erworben hat, erhält das Diplom „Bachelor of
@@ -754,7 +776,7 @@ vom 6. Juli 2001,
 gestützt auf das Entscheidungsprotokoll der HES-SO Nr. 28-2004 vom 2. Juli
 
 419.200
-- 15 2004 über die Ratifikation des Bologna-Prozesses,
+- 16 2004 über die Ratifikation des Bologna-Prozesses,
 gestützt auf die Rahmenrichtlinien über die Organisation der Bachelorstudien
 der HES-SO vom 10. März 2006,
 gestützt auf die Rahmenrichtlinien für die Stellung der Bachelorstudierenden
@@ -803,7 +825,7 @@ Beim studiengangsinternen Wechsel werden die an einem Ausbildungsstandort erworb
 Studiengangs anerkannt.
 
 419.200
-- 16 Art. 5
+- 17 Art. 5
 Praxisausbildung
 1
 Die Praxisausbildung unterliegt dem Praxisausbildungssystem HES-S2 der
@@ -846,7 +868,7 @@ Die Praxisausbildungsmodule ermöglichen den Erwerb von 50 ECTSCredits und umfas
 Die für die Praxisausbildung vorgesehene Zeit berechnet sich auf der Grundlage von 40 Wochenarbeitsstunden.
 
 419.200
-- 17 -
+- 18 -
 
 III. Bachelor -Thesis
 Art. 11
@@ -896,7 +918,7 @@ der Betreuungs- und Evaluationsmodalitäten in einem Ad-Hoc-Dokument.
 Der Standort führt die vom Studiengang bestimmten Tätigkeiten aus.
 
 419.200
-- 18 Art. 15
+- 19 Art. 15
 Jury
 1
 Die für die Bewertung der Bachelor-Thesis verantwortliche Jury setzt sich
@@ -948,7 +970,7 @@ Im Falle einer gerechtfertigten Abwesenheit wird der/die Student/in zu neuen
 Prüfungen vorgeladen.
 
 419.200
-- 19 Art. 18
+- 20 Art. 18
 Zusatzleistung
 1
 Wenn der/die Student/in die Note FX bekommt, besteht die Möglichkeit der
@@ -996,7 +1018,7 @@ Die vorliegenden Richtlinien treten am 18. September 2006 in Kraft.
 Diese Richtlinien wurden vom Leitungsausschuss der HES-SO am 8. September 2006 genehmigt.
 
 419.200
-- 20 -
+- 21 -
 
 Anhang 3
 Richtlinien des Studiengangs Bachelor of Science in Sozialer Arbeit
@@ -1034,7 +1056,7 @@ Soziale Arbeit der HES-SO zugelassen wurden, um ein Bachelor-Diplom zu
 erwerben.
 
 419.200
-- 21 Art. 2
+- 22 Art. 2
 Unterrichtssprache
 1
 Die Unterrichtsveranstaltungen des Bachelorstudiengangs Soziale Arbeit
@@ -1089,7 +1111,7 @@ Es obliegt dem Standort, die Fragen insbesondere im Zusammenhang mit der
 Entschädigung der Betreuung einer Praxisausbildungsperiode eines Studen-
 
 419.200
-- 22 ten/einer Studentin, der/die zwischen Ausbildungsformen wechselt, zu regeln.
+- 23 ten/einer Studentin, der/die zwischen Ausbildungsformen wechselt, zu regeln.
 Der Standort kann bei Bedarf besondere Bedingungen für diesen Wechsel
 festlegen.
 Art. 6
@@ -1134,7 +1156,7 @@ stehen. Sie wird am Anfang der Ausbildung in Absprache mit der Direktion
 der betreffenden Arbeitgeberorganisation angekündigt.
 
 419.200
-- 23 Art. 8
+- 24 Art. 8
 Organisation des Studienjahrs
 Zum Ausgleich für die Feiertage während des Studienjahrs umfasst das Frühlingssemester eine siebzehnte Woche.
 
@@ -1158,7 +1180,7 @@ Die Ausbildung besteht aus zwei Teilen mit jeweils drei Semestern.
 Der erste Teil umfasst allgemeine Lehrveranstaltungen in Sozialer Arbeit
 und eine Praxisausbildungsperiode.
 3
-Der zweite Teil umfasst die Module der Vertiefungsrichtung, die OASISModule, ein freies Modul, eine Praxisausbildungsperiode sowie die BachelorThesis.
+Der zweite Teil umfasst die Module der Vertiefungsrichtung, die OASI SModule, ein freies Modul, eine Praxisausbildungsperiode sowie die BachelorThesis.
 Art. 12
 Umfang der Vertiefungsrichtungen
 Jede Vertiefungsrichtung umfasst 55 ECTS-Credits einschliesslich einer Praxisausbildungsperiode.
@@ -1181,7 +1203,7 @@ Die Studierenden wählen ihr freies Modul aus dem Angebot der Standorte
 im Bereich Soziale Arbeit aus.
 
 419.200
-- 24 2
+- 25 2
 
 Sie können ebenfalls aus dem Angebot anderer Hochschulen (Fachhochschulen, Universitäten) oder Fachbereiche der HES-SO wählen, sofern diese für
 den Erwerb der Kompetenzen des Kompetenzprofils des Studiengangs relevant sind und einem Umfang von mindestens 5 ECTS-Credits entsprechen.
@@ -1194,7 +1216,7 @@ das in Bezug auf das Kompetenzprofil des Studiengangs relevant sein und
 einem Aktivitätsvolumen eines Moduls von 5 ECTS-Credits entsprechen
 muss.
 5
-Alle Vorschläge unabhängi ger Ausbildungsprojekte müssen sechs Monate
+Alle Vorschläge unabhängiger Ausbildungsprojekte müssen sechs Monate
 vor dem Beginn des Semesters, in dem das Projekt durchgeführt werden soll,
 dem/der örtlichen Leiter/in des Studiengangs unterbreitet werden.
 6
@@ -1236,7 +1258,7 @@ Beschäftigungsgrad von 50% für Teilzeitstudierende.
 Die Anwesenheit am beruflichen Einsatzort ist obligatorisch.
 
 419.200
-- 25 -
+- 26 -
 
 III. Bachelor -Thesis
 Art. 18
@@ -1287,7 +1309,7 @@ Der Standort führt die vom Studiengang bestimmten Tätigkeiten aus und
 bestimmt Form und Art dieser Leistung.
 
 419.200
-- 26 Art. 22
+- 27 Art. 22
 Jury
 1
 Die für die Bewertung der Bachelor-Thesis verantwortliche Jury setzt sich
@@ -1346,7 +1368,7 @@ Wenn ein/e Student/in die Note Fx bekommt, hat er/sie das Recht, sich durch
 eine Zusatzleistung um eine Notenverbesserung zu bemühen, sofern der Modulbeschrieb dies ausdrücklich vorsieht. Letzterer regelt ebenfalls die Modalitäten der Zusatzleistung (Ergänzungsprüfung oder Zusatzarbeit).
 
 419.200
-- 27 2
+- 28 2
 
 Der/die Student/in kann mit Hilfe der Zusatzleistung bei Bestehen die Note
 D oder E bekommen oder bei Nichtbestehen die Note F.
@@ -1393,7 +1415,7 @@ Der/die Student/in kann bei der Direktion des Standorts eine Bescheinigung
 über den Abschluss der Ausbildung beantragen, sobald er/sie die erforderlichen 180 ECTS-Credits erworben hat.
 
 419.200
-- 28 -
+- 29 -
 
 IV. Schlussbestimmungen
 Art. 29
@@ -1432,7 +1454,7 @@ der Westschweiz (CUSO) und dem strategischen Ausschuss der HES-S2 vom
 30. November 2001,
 
 419.200
-- 29 beschliesst:
+- 30 beschliesst:
 
 I. Allgemeine Bestimmungen
 Art. 1
@@ -1480,7 +1502,7 @@ Die Bewerber/innen müssen der Unterrichtssprache mächtig sein und bei
 zweisprachigen Studiengängen über eine gute Kenntnis der Zweitsprache verfügen.
 
 419.200
-- 30 Art. 5
+- 31 Art. 5
 Persönliche Befähigung
 1
 Mit Ausnahme der Inhaber/innen eines EFZ im betreffenden Bereich müssen
@@ -1524,7 +1546,7 @@ Vorbereitungsjahrs (Zusatzmodule) zum Studium an der Fachhochschule zugelassen w
 Diese Bestimmung betrifft Bewerber/innen, die über eine der folgenden Zugangsberechtigungen verfügen:
 
 419.200
-- 31 a) EFZ in einem dem gewählten Studiengang nicht verwandten Berufsbereich
+- 32 a) EFZ in einem dem gewählten Studiengang nicht verwandten Berufsbereich
 + Berufsmaturität;
 b) gymnasiale Maturität;
 c) Fachmittelschulausweis Gesundheit;
@@ -1571,7 +1593,7 @@ Der Leitungsausschuss erlässt Vorschriften zur genauen Organisation der
 qualifizierten Berufserfahrung.
 
 419.200
-- 32 -
+- 33 -
 
 IV. Zulassungsbedingungen für die Inhaber/innen anderer Zugangsberechtigungen
 Art. 11
@@ -1618,7 +1640,7 @@ Die Zulassung von Inhabern/Inhaberinnen eines Mittelschuldiploms richtet
 sich nach den bundesrechtlichen Vorschriften.
 
 419.200
-- 33 Art. 15
+- 34 Art. 15
 
 Hochschulstudenten / Hochschulstudentinnen und
 Hochschulabsolventen / Hochschulabsolventinnen
@@ -1667,7 +1689,7 @@ Bewerber/innen zum Studiengang. Sie sind für den Versand der Zulassungsbescheid
 Ausnahmefälle werden den Bereichen zur Stellungnahme vorgelegt.
 
 419.200
-- 34 Art. 20
+- 35 Art. 20
 Liste der Studiengänge und der EFZ
 Jeder Bereich erstellt, veröffentlicht und aktualisiert die Liste der EFZ und
 anderen Titel, die Voraussetzung für die Zulassung in diesem Bereich sind.
@@ -1703,7 +1725,7 @@ Bereich Soziale Arbeit wie die Inhaber/innen der Abschlüsse unter Art. 9 Abs.
 2 der vorliegenden Richtlinien.
 
 419.200
-- 35 -
+- 36 -
 
 VII. Schlussbestimmung
 Art. 26

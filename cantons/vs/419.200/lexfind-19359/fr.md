@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.200"
 title: "Studienreglement für die Studiengänge der Fachhochschule Wallis für Gesundheit und Soziale Arbeit"
 lang: "fr"
-version: "2007-05-25"
-source: "https://www.lexfind.ch/tolv/98898/fr"
+version: "2008-09-15"
+source: "https://www.lexfind.ch/tolv/98900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19359"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ vu la loi fédérale sur les hautes écoles spécialisées (LHES) du 6 octobre 1
 vu la loi d'adhésion du canton du Valais à la convention intercantonale créant
 la Haute école spécialisée santé-social de Suisse romande (HES-S2) du 12
 septembre 2001;
-vu la loi créant la Haute école spécialisée santé-social (HEVs2) du 22 mars
-2002;
+vu la loi créant la Haute école spécialisée santé-social Valais (HEVs2) du 22
+mars 2002;
 vu les directives-cadres édictées par le Comité directeur de la Haute école
 spécialisée de Suisse occidentale (HES-SO) sur les études bachelor;
 sur la proposition du Département de l’éducation, de la culture et du sport,
@@ -236,11 +236,11 @@ Echec définitif
 L’échec définitif à un module est prononcé lorsque l’évaluation après répétition demeure insuffisante.
 2
 Sont réservées des circonstances particulières explicitement documentées.
-Art. 18
+Art. 181
 Exclusion de la filière
 1
 Est exclu des filières en soins infirmiers et physiothérapie l’étudiant qui,
-alternativement :
+alternativement:
 a) n’a pas obtenu les crédits ECTS nécessaires à l’obtention du diplôme bachelor dans le délai imparti;
 b) est en échec définitif dans un module obligatoire.
 2
@@ -249,7 +249,7 @@ a) n’a pas obtenu les crédits ECTS nécessaires à l’obtention du diplôme 
 b) a échoué deux fois consécutivement:
 à l’un des modules de formation pratique;
 à son travail de bachelor;
-c) a échoué définitivement, à hauteur de 20 crédits ECTS, dans les modules
+c) a échoué définitivement, à hauteur de 15 crédits ECTS, dans les modules
 d’enseignement.
 3
 Les cas particuliers demeurent réservés.
@@ -414,6 +414,25 @@ avec effet rétroactif au début de l'année académique 2006/2007.
 Ainsi adopté en Conseil d’Etat, à Sion, le 4 avril 2007.
 Le président du Conseil d'Etat: Thomas Burgener
 Le chancelier d'Etat: Henri v. Roten
+Intitulé et modification
+
+Publication
+
+Entrée en
+vigueur
+
+R d’études concernant les filières de la Haute
+école spécialisée santé-social Valais du 4 avril
+2007
+1
+modification du 17 septembre 2008: n.t.: art. 18
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+RO/VS 2007, 375
+BO No. 40/2008
+
+15.9.2006
+15.9.2008
 
 419.200
 -9-
@@ -464,7 +483,7 @@ ou une formation en langue allemande.
 
 419.200
 - 10 Art. 3
-Modes de formation
+M odes de formation
 La filière dispense une formation à plein temps et, à terme, à temps partiel ou
 en cours d’emploi (forme mixte).
 Art. 4
@@ -572,7 +591,7 @@ nombre de compétences par:
 a) l’élaboration d’un questionnement professionnellement pertinent;
 
 419.200
-- 12 b) un choix approprié et l’utilisation pertinente de références théoriques;
+- 12 b) un choix approprié et l’utilisation pert inente de références théoriques;
 c) l’utilisation d’une méthodologie appropriée;
 d) des capacités d’analyse et d’argumentation;
 e) une mise en perspective fondée sur les résultats obtenus et les conclusions
@@ -995,12 +1014,11 @@ Art. 2
 Langue d’enseignement
 1
 La formation bachelor en travail social est dispensée en langue française.
+2
+Les sites peuvent proposer en sus une formation bilingue français/allemand
 
 419.200
-- 20 2
-
-Les sites peuvent proposer en sus une formation bilingue français/allemand
-et une formation en allemand.
+- 20 et une formation en allemand.
 Art. 3
 Modes de formation
 1
@@ -1055,12 +1073,11 @@ c) le « Contrat pédagogique tripartite ».
 2
 Les périodes s’effectuent, en principe, dans les institutions romandes qui ont
 signé la Convention.
+3
+A titre exceptionnel, les périodes de formation pratique peuvent s’effectuer
 
 419.200
-- 21 3
-
-A titre exceptionnel, les périodes de formation pratique peuvent s’effectuer
-dans des institutions romandes qui n’ont pas encore adhéré au dispositif mais
+- 21 dans des institutions romandes qui n’ont pas encore adhéré au dispositif mais
 qui font l’objet de dispositions particulières.
 4
 Les périodes de formation pratique effectuées en Suisse alémanique, au Tessin ou à l’étranger doivent satisfaire aux exigences pédagogiques du dispositif.
@@ -1109,11 +1126,11 @@ site et des temps de formation sur les lieux d’exercice de la pratique profess
 Art. 11
 Composition de la formation
 1
-La formation est composée de deux parties comprenant chacune trois semes-
+La formation est composée de deux parties comprenant chacune trois semestres.
 
 419.200
-- 22 tres.
-2
+- 22 2
+
 La première partie comprend des enseignements génériques en travail social
 et une période de formation pratique.
 3
