@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.330"
 title: "Règlement d'études et d'examens de la faculté de droit"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/53747/fr"
+version: "2008-09-15"
+source: "https://www.lexfind.ch/tolv/53748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10108"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d'études et d'examens de la faculté de droit
 
 Etat au
-er
-1 octobre 2006
+15 septembre 2008
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -152,19 +151,23 @@ d'études.
 Langues de
 l'enseignement
 
-2
-
-Art. 6
-2
+Art. 65)
 
 1
 
 L'enseignement est dispensé, en règle générale, en français.
 
-Les enseignements de la filière du Master en droit qui ne sont pas spécifiques
-à une orientation peuvent, sur requête de la personne titulaire de
-l'enseignement et avec l'accord du décanat, être dispensés en anglais ou dans
-une des langues officielles suisses autres que le français (allemand ou italien).
+2
+
+Les enseignements de la filière du Master en droit peuvent, sur requête de la
+personne titulaire de l'enseignement et avec l'accord du décanat, être
+dispensés en anglais ou dans une des langues officielles suisses autres que le
+français (allemand ou italien).
+5)
+
+2
+
+Teneur selon A du 19 juin 2008 (FO 2008 N° 49)
 
 416.330
 3
@@ -217,7 +220,7 @@ conditions de
 réussite des
 examens
 
-Art. 105) 1L'examen "Introduction au droit" doit être passé à la fin du premier
+Art. 106) 1L'examen "Introduction au droit" doit être passé à la fin du premier
 semestre. En cas d'échec, il doit être présenté à nouveau à la session
 d’examens immédiatement suivante.
 2
@@ -238,7 +241,7 @@ inscrit des examens.
 
 L'étudiant doit obtenir la note 4 au moins à chaque examen, sous peine
 d’échec.
-5)
+6)
 
 Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
 
@@ -374,14 +377,14 @@ par le plan d’études.
 Mémoire de
 master
 
-Art. 196) 1L'étudiant présente, avant la fin de ses études de master, un
+Art. 197) 1L'étudiant présente, avant la fin de ses études de master, un
 mémoire sur un sujet de son choix, préalablement agréé par la personne
 titulaire de l'enseignement concerné.
 2
 
 Le mémoire est rédigé en principe en français. Toutefois, avec l'accord du
 professeur responsable, il peut l'être en anglais ou dans l'une des langues
-officielles suisses (allemand ou italien)7).
+officielles suisses (allemand ou italien)8).
 3
 
 Le plan d'études fixe les objectifs et les exigences du mémoire.
@@ -401,8 +404,8 @@ L’étudiant doit obtenir la note 4 au moins au mémoire de master.
 Le décanat peut accorder une dispense, totale ou partielle, aux personnes qui
 ont présenté un travail analogue dans une autre faculté, en principe de droit.
 
-6)
 7)
+8)
 
 Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
 Le mémoire rédigé dans la partie "neuchâteloise" du Master commun bilingue institué par la
@@ -415,7 +418,7 @@ rédigé en français.
 416.330
 Stages pratiques
 
-Art. 208) 1Un stage pratique de quatre semaines au moins, accomplies d'un
+Art. 209) 1Un stage pratique de quatre semaines au moins, accomplies d'un
 seul bloc, dans un milieu juridique, peut remplacer un module du séminaire
 thématique (art. 18).
 2
@@ -460,7 +463,7 @@ supplément au diplôme.
 
 CHAPITRE 4
 Doctorat en droit
-Conditions d'accès Art. 239)
+Conditions d'accès Art. 2310)
 au doctorat
 
 1
@@ -477,7 +480,7 @@ note du mémoire prévues à l’alinéa 1 si la formation complémentaire ou
 l’expérience professionnelle de la personne paraît appropriée pour mener à
 bien le doctorat prévu.
 Approbation du
-Art. 2410) 1Le sujet de la thèse de doctorat doit être accepté par un membre
+Art. 2411) 1Le sujet de la thèse de doctorat doit être accepté par un membre
 sujet et
 du corps professoral de la faculté, puis approuvé par le Conseil des
 désignation du jury
@@ -487,13 +490,13 @@ de thèse
 
 Lors de l'approbation du sujet de la thèse, le Conseil des professeurs désigne
 le directeur de la thèse, parmi les membres du corps professoral, ainsi que
-8)
+9)
 
 Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
 Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
-10)
+11)
 Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
-9)
+10)
 
 6
 
@@ -503,7 +506,7 @@ dehors de la faculté. Ensemble, ils forment le jury de la thèse.
 Directeur de la
 thèse et jury
 
-Art. 2511)
+Art. 2512)
 
 Langue de la
 thèse
@@ -574,7 +577,7 @@ d'études correspondantes relèvent.
 
 Au moment de s’inscrire dans une filière d’études, l’étudiant peut toutefois
 adresser au décanat une demande écrite de comptabilisation de crédits ECTS
-11)
+12)
 
 Abrogé par A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
 
@@ -747,7 +750,7 @@ En cas de fraude à un mode alternatif d’évaluation, l’étudiant est réput
 3
 
 Demeurent réservées les autres sanctions prévues par le règlement général
-de l'Université (RGU), du 10 septembre 199712).
+de l'Université (RGU), du 10 septembre 199713).
 
 Section 3: Déroulement des examens, évaluation et communication des
 résultats
@@ -825,7 +828,7 @@ résultat en faveur de l’étudiant.
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
 leur propre chef les notes décernées.
-12)
+13)
 
 10
 
@@ -851,7 +854,7 @@ Seul ce procès-verbal fait foi.
 Section 4: Mention, remise du titre et supplément au diplôme
 Mention
 
-Art. 4413) 1Tout titre de Bachelor en droit ou de Master en droit délivré porte la
+Art. 4414) 1Tout titre de Bachelor en droit ou de Master en droit délivré porte la
 mention "excellent (summa cum laude)" si la moyenne générale est d'au moins
 5,75, la mention "très bien (magna cum laude)" si la moyenne générale est
 d'au moins 5,5 et la mention "bien (cum laude)" si la moyenne générale est
@@ -895,15 +898,15 @@ Les procès-verbaux d'examens valent dans tous les cas décision.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197914).
+et la juridiction administratives (LPJA), du 27 juin 197915).
 Voies de recours
 
 Art. 47 Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au rectorat, conformément à l'article 80 de la loi sur
 l'Université, du 5 novembre 2002.
 
-13)
 14)
+15)
 
 Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
 RSN 152.130
@@ -922,7 +925,7 @@ faite de l'article 49 qui entre en vigueur le 1er juin 2004.
 2
 
 Il remplace le règlement des examens de la faculté de droit et des sciences
-économiques, du 1er juillet 199915).
+économiques, du 1er juillet 199916).
 3
 
 Le règlement des examens, du 1er juillet 1999, reste applicable aux étudiants
@@ -939,7 +942,7 @@ Art. 49 1"N" représente l'année académique de l'entrée en vigueur du présen
 règlement, soit l'année universitaire 2004/2005.
 2
 
-Conformément à l'article 2 de l'arrêté I du rectorat, du 16 juin 200316),
+Conformément à l'article 2 de l'arrêté I du rectorat, du 16 juin 200317),
 concernant les mesures transitoires dues à l'introduction du système de
 Bologne (arrêté I), les étudiants ayant commencé leurs études à N-1 sont
 automatiquement soumis au présent règlement dès son entrée en vigueur,
@@ -975,8 +978,8 @@ transition entre l'ancien et le nouveau régime. Cette commission peut rendre
 des décisions, susceptibles de recours au rectorat selon l'article 80 de la loi sur
 l'Université, du 5 novembre 2002.
 
-15)
 16)
+17)
 
 12
 
@@ -989,7 +992,7 @@ transitoires de la
 modification du
 1er juin 2006
 
-Art. 5017) 1Les modifications introduites par la révision du présent règlement
+Art. 5018) 1Les modifications introduites par la révision du présent règlement
 en date du 1er juin 2006 s’appliquent dès leur entrée en vigueur à tous les
 étudiants. Les prestations d’études acquises sous l'empire du régime antérieur
 le restent sous le nouveau régime. Les alinéas 2 et 3 sont réservés.
@@ -1014,7 +1017,7 @@ l’ancien et le nouveau régime.
 Sanctionné par arrêté du chef du Département de l'instruction publique et des
 affaires culturelles, du 12 août 2004.
 
-17)
+18)
 
 Introduit par A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
 
