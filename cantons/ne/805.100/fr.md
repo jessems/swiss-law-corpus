@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.100"
 title: "Règlement d'exécution de la loi sur la protection des eaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59560/fr"
+version: "2008-09-15"
+source: "https://www.lexfind.ch/tolv/59563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11275"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ février
 1987
 
 Règlement d'exécution
-de la loi sur la protection des eaux
+de la loi sur la protection des eaux (RLCPE)
 
 Etat au
-24 mai 2006
+15 septembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux contre la pollution, du 8 octobre
@@ -88,27 +88,26 @@ eaux;
 e) veiller à l'exécution des tâches confiées aux communes.
 c) communes
 
-Art. 3 1Les communes assurent sur leur territoire la police de la protection
-des eaux.
+Art. 34) 1Les communes assurent sur leur territoire la police de la protection
+des eaux et informent le service des mesures prises en cas d'infractions. Cas
+échéant, le service en informe le service de l’agriculture (SAGR).
 2
 
-Elles ont notamment pour tâche de:
+Les communes ont notamment pour tâche de:
 
 a) établir un plan directeur des égouts et les projets d'installations d'épuration;
-b) construire, exploiter et entretenir les ouvrages et installations communaux
+b) veiller au respect des zones et périmètres de protection;
+c) établir un plan directeur des égouts et les projets d'installations d'épuration;
+d) construire, exploiter et entretenir les ouvrages et installations communaux
 servant à la protection des eaux, ainsi qu'à l'évacuation et à l'épuration des
 eaux usées;
-c) contrôler la construction, l'exploitation et l'entretien des installations privées
+e) contrôler la construction, l'exploitation et l'entretien des installations privées
 de protection des eaux telles que stations d'épuration, séparateurs
 d'hydrocarbures et fosses de décantation notamment, y compris
 l'évacuation des boues et des vidanges;
-d) contrôler la construction et l'entretien des fosses à purin et silos agricoles, y
-compris l'épandage du purin;
-e) veiller au respect des zones et périmètres de protection;
-f) fixer les zones de protection des captages communaux et veiller à
-l'établissement des zones de protection des captages privés qui sont
-destinés à l'approvisionnement en eaux potables d'autres personnes que
-leur propriétaire.
+f) contrôler la construction, l'entretien et l'exploitation des installations de
+stockage des engrais de ferme;
+g) surveiller l'épandage des engrais de ferme.
 Autorisation
 a) département
 
@@ -124,12 +123,16 @@ d) déversement d'eau usée dans les eaux superficielles;
 e) exploitation d'une entreprise de révision des installations d'entreposage;
 f) exploitation d'installations de neutralisation, détoxication ou recyclage des
 eaux usées et liquides résiduaires de l'industrie et de l'artisanat;
-g) introduction de matières solides dans les eaux ou dépôt dans leur
-voisinage;
+
+4)
 
 2
 
+Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
+
 805.100
+g) introduction de matières solides dans les eaux ou dépôt dans leur
+voisinage;
 h) construction et transformation d'entreprises artisanales et industrielles et
 exécution des travaux dans des régions considérées comme
 particulièrement menacées;
@@ -190,17 +193,13 @@ Art. 9 En cas d'inexécution totale ou partielle de mesures de protection des
 eaux, le département ou la commune peut ordonner, après sommation restée
 sans effet, l'exécution aux frais de ceux qui en avaient la charge.
 
-Définitions
-
-Art. 104) 1Les eaux usées sont celles qui, en raison de leur nature, de leur
-quantité ou de leur provenance, doivent être collectées, évacuées et traitées
-4)
-
-Teneur selon A du 24 mars 2003 (FO 2003 No 25) avec effet rétroactif au 1er janvier 2003
-
 3
 
 805.100
+Définitions
+
+Art. 105) 1Les eaux usées sont celles qui, en raison de leur nature, de leur
+quantité ou de leur provenance, doivent être collectées, évacuées et traitées
 aux fins de répondre aux exigences fixées pour leur déversement dans les
 eaux.
 2
@@ -281,18 +280,22 @@ future ou pour un éventuel enrichissement des nappes souterraines.
 
 Les périmètres de protection des eaux font l'objet d'une mise à l'enquête
 publique avant leur adoption par le Conseil d'Etat.
+5)
+
+4
+
+Teneur selon A du 24 mars 2003 (FO 2003 No 25) avec effet rétroactif au 1er janvier 2003
+
+805.100
 Mesures d'urgence Art. 16
 
 1
 
 Lorsqu'un captage d'eaux souterraines ou de source pour lequel une
 zone de protection doit être établie se trouve mis en danger par un projet, celui
-
-4
-
-805.100
 qui en a la jouissance ou son propriétaire doit former opposition, de même que
 le service en cas d'inaction de ce dernier.
+
 2
 
 L'opposition suspend la procédure de délivrance du permis de construire.
@@ -352,6 +355,9 @@ procédure prévue pour les plans et règlement d'aménagement.
 
 Il est soumis à la sanction du Conseil d'Etat.
 
+5
+
+805.100
 CHAPITRE 2
 Elimination des eaux usées
 Section 1: Ouvrages d'évacuation et d'épuration publics
@@ -359,9 +365,6 @@ Principes
 
 Art. 21 1Les communes établissent des réseaux de canalisations publiques
 conformément au plan directeur des égouts sanctionné par le Conseil d'Etat.
-5
-
-805.100
 2
 
 Elles construisent, exploitent et entretiennent les ouvrages et installations
@@ -411,7 +414,7 @@ a) évacuation et
 épuration des
 eaux usées
 
-Art. 24a5) 1Les taxes prévues à l'article 25 de la loi sont perçues auprès des
+Art. 24a6) 1Les taxes prévues à l'article 25 de la loi sont perçues auprès des
 propriétaires d'immeubles raccordés au réseau d'égouts; ils peuvent, le cas
 échéant, les répercuter sur leurs locataires.
 2
@@ -429,10 +432,19 @@ Parmi ces critères, sont admis en particulier la surface des logements, le taux
 d'occupation au sol et les équivalents-habitants; en revanche, sont notamment
 exclus l'impôt ainsi que les valeurs cadastrales ou d'assurance incendie des
 immeubles.
+
+6)
+
+6
+
+Introduit par A du 28 juin 2000 (FO 2000 N° 50) avec effet au 1er janvier 2001; teneur selon A
+du 21 septembre 2005 (FO 2005 No 74) avec effet au 1er janvier 2006
+
+805.100
 b) évacuation des
 eaux claires
 
-Art. 24b6) 1En vertu de l’article 10, alinéa 2, lettre a, du présent règlement,
+Art. 24b7) 1En vertu de l’article 10, alinéa 2, lettre a, du présent règlement,
 l’évacuation des eaux claires est financée, en principe, par l’impôt.
 2
 
@@ -442,17 +454,6 @@ la taxe prévue à l’article 24a.
 
 En revanche, le financement mixte, impôt et taxe, est exclu.
 
-5)
-
-6)
-
-6
-
-Introduit par A du 28 juin 2000 (FO 2000 N° 50) avec effet au 1er janvier 2001; teneur selon A
-du 21 septembre 2005 (FO 2005 No 74) avec effet au 1er janvier 2006
-Introduit par A du 21 septembre 2005 (FO 2005 No 74) avec effet au 1er janvier 2006
-
-805.100
 4
 
 Dans tous les cas, la comptabilisation doit distinguer les charges et les
@@ -512,6 +513,14 @@ dans le sol.
 Si les conditions locales ne permettent pas l'infiltration, les eaux non polluées
 doivent être déversées dans une eau superficielle selon les directives du
 département.
+
+7)
+
+Introduit par A du 21 septembre 2005 (FO 2005 No 74) avec effet au 1er janvier 2006
+
+7
+
+805.100
 Evacuation d'eaux
 usées
 a) dans les
@@ -531,10 +540,6 @@ par épandage souterrain, est interdite.
 Les puits perdus existants doivent être abandonnés dans un délai fixé par le
 département sous réserve de leur affectation à l'évacuation des eaux épurées
 et pluviales.
-
-7
-
-805.100
 Ouvrages
 communs
 
@@ -589,11 +594,14 @@ réutilisation des boues le permettent.
 Exploitation de
 matériaux
 
+8
+
 Art. 35 Les eaux usées provenant du lavage dans les exploitations de
 matériaux à ciel ouvert et dans les eaux ne peuvent être réintroduites dans le
+
+805.100
 sol ou les eaux qu'après un traitement les rendant conformes aux exigences
 de la législation fédérale.
-
 Garages
 
 Art. 36 Les garages professionnels doivent notamment être équipés
@@ -601,9 +609,6 @@ d'installations de traitement des eaux huileuses en fonction de leur système
 d'exploitation (nettoyage des châssis et des moteurs) conformément aux
 directives du département.
 
-8
-
-805.100
 Section 3: Evacuation des boues
 Art. 37 1Les boues des ouvrages d'épuration, liquides, déshydratées ou
 compostées peuvent être utilisées comme engrais, tant qu'elles ne menacent
@@ -651,29 +656,27 @@ Art. 41 Le passage par les biens-fonds du domaine public est franc et aucune
 collectivité publique ne peut exiger plus que les frais de pose et de remise en
 état des lieux.
 
+9
+
+805.100
 CHAPITRE 3
 Agriculture
-Fosses à purin et
-fumières
+Stockage des
+engrais de ferme
 
-Art. 42 1Les bâtiments agricoles avec installation de garde d'animaux doivent
-disposer de fosses à purin et de fumières de dimensions suffisantes pour
-éviter que des épandages doivent être entrepris en violation des instructions
-pratiques pour la protection des eaux dans l'agriculture édictées par la
-Confédération.
+Art. 428) 1Les exploitations agricoles pratiquant la garde d'animaux de rente
+doivent disposer d'installations de stockage d'engrais de ferme d'une capacité
+suffisante permettant notamment d'éviter que des épandages doivent être
+entrepris en violation des instructions pratiques pour la protection des eaux
+dans l'agriculture, édictées par la Confédération.
 2
 
-Des normes de dimensionnement sont fixées en commun par les services de
-l'économie agricole et de la protection de l'environnement.
+Les exigences de capacité sont fixées par le SAGR.
 
 Silos
 
 Art. 43 1Tous les silos doivent faire l'objet d'une demande de permis de
 construire.
-
-9
-
-805.100
 2
 
 Exceptionnellement, les silos provisoires peuvent être autorisés par la
@@ -692,27 +695,42 @@ Confédération.
 
 Interdictions
 
-Art. 45 Sont notamment interdits:
+Art. 459) Sont notamment interdits:
 a) l'entreposage provisoire de fumier sur des fonds non étanches en zone S
 de protection des eaux et à moins de 20 mètres d'une eau superficielle;
-b) l'épandage de purin dans la zone S I de protection des eaux;
-c) le déversement de purin dans une canalisation ou dans les eaux.
+b) l'épandage de lisier dans les zones S1 et S2 de protection des eaux;
+c) le déversement de purin dans une canalisation ou dans les eaux;
+d) l'épandage d'engrais de ferme sur sol saturé d’eau, gelé, couvert de neige
+ou desséché.
 
 Epandage
 d'urgence
 
-Art. 46 1Si un épandage de purin, lors de conditions météorologiques
-défavorables, ne peut être évité, les précautions suivantes doivent être
-respectées:
-a) l'épandage de purin dans la zone S II de protection des eaux et sur des sols
-dépourvus de couverture végétale est interdit;
+Art. 4610) 1En cas de conditions météorologiques exceptionnelles et sur
+préavis du SAGR, le service peut accorder des dérogations à l'interdiction de
+l'épandage d'engrais de ferme sur sol gelé ou enneigé dans le respect des
+conditions suivantes:
+a) l'épandage d'engrais de ferme sur des sols dépourvus de couverture
+végétales est interdit;
 b) l'épandage de purin à moins de 20 mètres de la rive d'un cours d'eau ou
 d'un lac et aux endroits comportant un danger de ruissellement dans les
 eaux (par exemple sur des sols inclinés ou en présence de drainages peu
 profonds) est interdit;
 c) l'épandage doit être restreint à un minimum dans l'attente de meilleures
 conditions;
-d) le volume du purin épandu ne doit pas être supérieur à 30 m3 à l'hectare;
+d) le volume de lisier répandu ne doit pas être supérieur à 10 m3 à l'hectare;
+
+8)
+
+Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
+Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
+10)
+Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
+9)
+
+10
+
+805.100
 e) l'épandage ne peut être fait que sur des sols peu ou pas inclinés disposant
 d'une couverture végétale.
 2
@@ -729,34 +747,31 @@ des pénalités prévues par le droit fédéral et cantonal.
 Section 2: Dispositions finales
 Abrogation
 
-10
-
 Art. 48 Sont abrogés:
-
-805.100
 – l'arrêté d'application des législations fédérale et cantonale relatives à la
-protection des eaux, du 20 février 19857);
+protection des eaux, du 20 février 198511);
 – l'arrêté concernant la révision périodique des réservoirs d'hydrocarbures et
-autres liquides toxiques, du 21 janvier 19668);
+autres liquides toxiques, du 21 janvier 196612);
 – les articles 1 à 10, 36 à 76, 87 et 88 du règlement de la police sanitaire des
-eaux, du 24 mars 19599);
-– l'arrêté concernant le plan directeur des égouts, du 28 novembre 195810).
+eaux, du 24 mars 195913);
+– l'arrêté concernant le plan directeur des égouts, du 28 novembre 195814).
+
 Entrée en vigueur
 
-Art. 4911) Le département est chargé de l'application du présent arrêté qui
+Art. 4915) Le département est chargé de l'application du présent arrêté qui
 entre immédiatement en vigueur. Il sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
 
-7)
+11)
 
 RLN X 527
 RLN III 682
-9)
+13)
 RSN 805.11
-10)
+14)
 RLN II 750
-11)
+15)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
+12)
 
 11
