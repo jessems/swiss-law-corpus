@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2006"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2007"
 lang: "fr"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/21513/fr"
+version: "2008-09-16"
+source: "https://www.lexfind.ch/tolv/21514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
 Ordonnance
-du 18 septembre 2007
+du 16 septembre 2008
 
-indiquant les effectifs au 31 décembre 2006 de la
+indiquant les effectifs au 31 décembre 2007 de la
 population dite « légale » et de la population résidante des
 communes du canton de Fribourg
 
@@ -22,27 +22,27 @@ Vu l’arrêté du Conseil d’Etat du 9 septembre 1980 concernant le
 recensement fédéral de la population en 1980 et les relevés statistiques s’y
 rapportant ;
 Considérant :
-Les effectifs au 31 décembre 2006 de la population dite « légale » et de la
-population résidante des communes du canton ont été calculés par le
-Service de la statistique à partir des effectifs de la population résidante
-permanente, établis par l’Office fédéral de la statistique.
+Les effectifs au 31 décembre 2007 de la population dite « légale » et de la
+population résidante des communes ont été calculés par le Service de la
+statistique à partir des effectifs de la population résidante permanente,
+établis par l’Office fédéral de la statistique.
 Sur la proposition de la Direction de l’économie et de l’emploi,
 
 Arrête :
 Art. 1
-Les effectifs au 31 décembre 2006 de la population dite « légale » et de la
+Les effectifs au 31 décembre 2007 de la population dite « légale » et de la
 population résidante des communes du canton de Fribourg sont publiés en
 annexe de la présente ordonnance.
 Art. 2
-Cette ordonnance entre en vigueur le 1er octobre 2007.
+Cette ordonnance entre en vigueur immédiatement.
 
 1
 
 111.13
 
-Effectifs de la population au 31 décembre 2006 – O
+Effectifs de la population au 31 décembre 2007 – O
 
-Effectifs de la population au 31 décembre 2006
+Effectifs de la population au 31 décembre 2007
 Population
 légale
 
@@ -55,17 +55,17 @@ Autigny
 Avry
 Belfaux
 
-694
-71
-645
-1 510
-2 294
+719
+69
+675
+1 642
+2 350
 
-693
-79
-643
-1 484
-2 300
+718
+77
+673
+1 616
+2 356
 
 La Brillaz
 Chénens
@@ -73,17 +73,17 @@ Chésopelloz
 Corminbœuf
 Corpataux-Magnedens
 
-1 534
-607
-115
-2 025
-963
+1 636
+618
+120
+2 114
+1 022
 
-1 543
-610
-118
-2 012
-943
+1 645
+621
+123
+2 101
+1 002
 
 Corserey
 Cottens
@@ -91,17 +91,17 @@ Ependes
 Farvagny
 Ferpicloz
 
-301
-1 139
-1 046
-1 927
-228
+303
+1 150
+1 048
+1 991
+227
 
-297
-1 157
-1 031
-1 905
-223
+299
+1 168
+1 033
+1 969
+222
 
 Fribourg
 Givisiez
@@ -109,17 +109,17 @@ Le Glèbe
 Granges-Paccot
 Grolley
 
-33 418
-2 603
-1 046
-2 218
-1 541
+33 836
+2 758
+1 048
+2 322
+1 576
 
-36 974
-2 946
-1 054
-2 282
-1 541
+37 392
+3 101
+1 056
+2 386
+1 576
 
 Hauterive (FR)
 Marly
@@ -127,20 +127,34 @@ Matran
 Le Mouret
 Neyruz
 
-1 982
-7 346
-1 440
-2 793
-1 926
+2 018
+7 383
+1 486
+2 846
+1 996
 
-1 988
-7 550
-1 420
-2 805
-1 884
+2 024
+7 587
+1 466
+2 858
+1 954
+
+Noréaz
+Pierrafortscha
+Ponthaux
+Prez-vers-Noréaz
+
+524
+151
+565
+838
+
+526
+148
+553
+828
 
 Communes
-
 DISTRICT DE LA SARINE
 36 communes
 
@@ -148,31 +162,18 @@ DISTRICT DE LA SARINE
 
 111.13
 
-Effectifs de la population au 31 décembre 2006 – O
-
+Effectifs de la population au 31 décembre 2007 – O
 Population
 légale
 
 Population
 résidante
 
-Noréaz
-Pierrafortscha
-Ponthaux
-Prez-vers-Noréaz
 Rossens
 
-511
-146
-566
-860
-1 197
+1 211
 
-513
-143
-554
-850
-1 153
+1 167
 
 Senèdes
 La Sonnaz
@@ -180,27 +181,27 @@ Treyvaux
 Villarsel-sur-Marly
 Villars-sur-Glâne
 
-121
-934
-1 371
-84
-10 185
+117
+959
+1 391
+79
+10 407
 
-122
-927
-1 347
-93
-10 413
+118
+952
+1 367
+88
+10 635
 
 Vuisternens-en-Ogoz
 
-774
+782
 
-772
+780
 
-88 161
+89 977
 
-92 369
+94 185
 
 Alterswil
 Bösingen
@@ -208,17 +209,17 @@ Brünisried
 Düdingen
 Giffers
 
-1 913
-3 291
-581
-7 136
-1 387
+1 890
+3 254
+588
+7 171
+1 375
 
-1 915
-3 289
-582
-7 131
-1 459
+1 892
+3 252
+589
+7 166
+1 447
 
 Heitenried
 Oberschrot
@@ -226,17 +227,17 @@ Plaffeien
 Plasselb
 Rechthalten
 
-1 205
-1 030
-1 895
-1 006
-1 056
+1 223
+1 035
+1 925
+1 001
+1 079
 
-1 200
-1 037
-1 901
-998
-1 052
+1 218
+1 042
+1 931
+993
+1 075
 
 St. Antoni
 St. Silvester
@@ -244,17 +245,38 @@ St. Ursen
 Schmitten
 Tafers
 
-1 918
-925
-1 236
-3 542
-2 616
+1 935
+924
+1 239
+3 566
+2 659
 
-1 895
-921
-1 213
-3 524
-2 744
+1 912
+920
+1 216
+3 548
+2 787
+
+Tentlingen
+Ueberstorf
+Wünnewil-Flamatt
+Zumholz
+
+1 199
+2 323
+5 104
+427
+
+1 200
+2 302
+5 050
+419
+
+TOTAL
+
+39 917
+
+39 959
 
 Communes
 
@@ -266,34 +288,12 @@ DISTRICT DE LA SINGINE
 
 111.13
 
-Effectifs de la population au 31 décembre 2006 – O
-
+Effectifs de la population au 31 décembre 2007 – O
 Population
 légale
 
 Population
 résidante
-
-Tentlingen
-Ueberstorf
-Wünnewil-Flamatt
-Zumholz
-
-1 200
-2 295
-5 067
-428
-
-1 201
-2 274
-5 013
-420
-
-TOTAL
-
-39 727
-
-39 769
 
 Bas-Intyamon
 Botterens
@@ -301,17 +301,17 @@ Broc
 Bulle
 Cerniat
 
-1 048
-460
-2 134
-16 272
-349
+1 057
+472
+2 206
+16 850
+340
 
-1 062
-454
-2 159
-16 521
-331
+1 071
+466
+2 231
+17 099
+322
 
 Charmey
 Châtel-sur-Montsalvens
@@ -319,17 +319,17 @@ Corbières
 Crésuz
 Echarlens
 
-1 679
-216
-384
-282
-643
+1 719
+217
+382
+284
+656
 
-1 690
-223
-379
-280
-634
+1 730
+224
+377
+282
+647
 
 Grandvillard
 Gruyères
@@ -337,17 +337,17 @@ Hauteville
 Haut-Intyamon
 Jaun
 
-652
-1 661
-538
-1 429
-714
+678
+1 687
+547
+1 435
+719
 
-642
-1 672
-532
-1 416
-685
+668
+1 698
+541
+1 422
+690
 
 Marsens
 Morlon
@@ -355,29 +355,50 @@ Le Pâquier
 Pont-en-Ogoz
 Pont-la-Ville
 
-1 539
-594
-1 048
-1 538
-539
+1 536
+618
+1 060
+1 562
+555
 
-1 620
-590
-1 032
-1 530
-539
+1 617
+614
+1 044
+1 554
+555
 
 Riaz
 La Roche
 Sâles
+Sorens
+Vaulruz
 
-1 927
-1 315
-1 315
+1 995
+1 377
+1 328
+911
+940
 
-1 903
-1 347
-1 312
+1 971
+1 409
+1 325
+926
+940
+
+Villarvolard
+Vuadens
+
+271
+1 865
+
+270
+1 882
+
+TOTAL
+
+43 267
+
+43 575
 
 Communes
 
@@ -388,34 +409,12 @@ DISTRICT DE LA GRUYÈRE
 
 111.13
 
-Effectifs de la population au 31 décembre 2006 – O
-
+Effectifs de la population au 31 décembre 2007 – O
 Population
 légale
 
 Population
 résidante
-
-860
-915
-
-875
-915
-
-Villarvolard
-Vuadens
-
-268
-1 789
-
-267
-1 806
-
-TOTAL
-
-42 108
-
-42 416
 
 Barberêche
 Bas-Vully
@@ -423,17 +422,17 @@ Büchslen
 Courgevaux
 Courlevon
 
-518
-1 817
-150
-1 129
-282
+526
+1 833
+162
+1 151
+283
 
-529
-1 887
-152
-1 112
-277
+537
+1 903
+164
+1 134
+278
 
 Courtepin
 Cressier
@@ -441,17 +440,17 @@ Fräschels
 Galmiz
 Gempenach
 
-2 881
-796
-492
-597
-306
+2 974
+800
+486
+613
+310
 
-2 905
-803
-483
-594
-305
+2 998
+807
+477
+610
+309
 
 Greng
 Gurmels
@@ -459,17 +458,17 @@ Haut-Vully
 Jeuss
 Kerzers
 
-167
-3 685
-1 258
-427
-4 393
+160
+3 762
+1 294
+417
+4 416
 
-157
-3 660
-1 241
-446
-4 409
+150
+3 737
+1 277
+436
+4 432
 
 Kleinbösingen
 Lurtigen
@@ -477,30 +476,49 @@ Meyriez
 Misery-Courtion
 Morat
 
-575
-180
-612
-1 311
-5 843
+570
+187
+607
+1 331
+5 903
 
-571
-180
-603
-1 325
-5 797
+566
+187
+598
+1 345
+5 857
 
 Muntelier
 Ried bei Kerzers
+Salvenach
+Ulmiz
+Villarepos
 
-891
-886
+920
+937
+488
+405
+528
 
-870
-886
+899
+937
+487
+414
+521
+
+Wallenried
+
+434
+
+436
+
+TOTAL
+
+31 497
+
+31 496
 
 Communes
-Sorens
-Vaulruz
 
 DISTRICT DU LAC
 26 communes
@@ -509,7 +527,7 @@ DISTRICT DU LAC
 
 111.13
 
-Effectifs de la population au 31 décembre 2006 – O
+Effectifs de la population au 31 décembre 2007 – O
 
 Communes
 
@@ -519,47 +537,25 @@ légale
 Population
 résidante
 
-Salvenach
-Ulmiz
-Villarepos
-
-486
-406
-524
-
-485
-415
-517
-
-Wallenried
-
-405
-
-407
-
-TOTAL
-
-31 017
-
-31 016
-
+DISTRICT DE LA GLÂNE
+20 communes
 Auboranges
 Billens-Hennens
 Chapelle
 Le Châtelard
 Châtonnaye
 
-252
+253
 608
-230
-353
-610
+247
+341
+643
 
-250
+251
 644
-229
-347
-601
+246
+335
+634
 
 Ecublens
 La Folliaz
@@ -567,17 +563,17 @@ Grangettes
 Massonnens
 Mézières
 
-274
-893
-133
-424
-942
+268
+908
+151
+422
+959
 
-281
-882
-131
-421
-927
+275
+897
+149
+419
+944
 
 Montet
 Romont
@@ -585,139 +581,53 @@ Rue
 Siviriez
 Torny
 
-314
-4 107
-1 153
-1 932
-721
+342
+4 169
+1 188
+1 957
+746
 
-314
-4 184
-1 144
-1 946
-714
+342
+4 246
+1 179
+1 971
+739
 
 Ursy
 Villaz-Saint-Pierre
 Villorsonnens
-
-1 601
-913
-1 165
-
-1 582
-962
-1 162
-
-DISTRICT DE LA GLÂNE
-20 communes
-
-6
-
-111.13
-
-Effectifs de la population au 31 décembre 2006 – O
-
-Population
-légale
-
-Population
-résidante
-
 Vuarmarens
 Vuisternens-devant-Romont
 
-580
-1 838
+1 643
+942
+1 198
+595
+1 835
 
-579
-1 836
+1 624
+991
+1 195
+594
+1 833
 
 TOTAL
 
-19 043
+19 415
 
-19 136
-
-320
-584
-323
-346
-884
-
-319
-580
-328
-347
-881
-
-1 282
-781
-2 310
-687
-4 564
-
-1 257
-770
-2 312
-681
-4 760
-
-Fétigny
-Font
-Gletterens
-Léchelles
-Lully
-
-772
-323
-696
-565
-813
-
-756
-334
-696
-564
-808
-
-Ménières
-Montagny
-Les Montets
-Morens
-Murist
-
-303
-1 965
-1 142
-141
-495
-
-310
-1 936
-1 204
-145
-493
-
-Nuvilly
-Prévondavaux
-Rueyres-les-Prés
-Russy
-Saint-Aubin
+19 508
 
 332
-61
-282
-215
-1 337
+608
+327
+351
+963
 
-329
-66
-276
-210
-1 322
-
-Communes
+331
+604
+332
+352
+960
 
 DISTRICT DE LA BROYE
 31 communes
@@ -726,25 +636,83 @@ Châbles
 Châtillon
 Cheiry
 Cheyres
-Cugy
-Delley-Portalban
-Domdidier
-Dompierre
-Estavayer-le-Lac
 
-7
+6
 
 111.13
 
-Effectifs de la population au 31 décembre 2006 – O
-
-Communes
-
+Effectifs de la population au 31 décembre 2007 – O
 Population
 légale
 
 Population
 résidante
+
+1 304
+816
+2 358
+678
+4 717
+
+1 279
+805
+2 360
+672
+4 913
+
+Fétigny
+Font
+Gletterens
+Léchelles
+Lully
+
+786
+335
+745
+594
+824
+
+770
+323
+745
+593
+819
+
+Ménières
+Montagny
+Les Montets
+Morens
+Murist
+
+301
+1 965
+1 195
+150
+510
+
+308
+1 936
+1 257
+154
+508
+
+Nuvilly
+Prévondavaux
+Rueyres-les-Prés
+Russy
+Saint-Aubin
+
+336
+60
+303
+219
+1 340
+
+333
+65
+297
+214
+1 325
 
 Sévaz
 Surpierre
@@ -752,85 +720,92 @@ Vallon
 Vernay
 Villeneuve
 
-204
-293
-305
-964
-280
-
-196
-294
+229
+289
+315
+959
 306
-956
-272
+
+221
+290
+316
+951
+298
 
 Vuissens
 
-159
+164
 
-152
+157
 
 TOTAL
 
-23 728
+24 379
 
-23 860
+24 488
 
+2 779
+1 220
+5 222
+964
+
+2 759
+1 207
+5 218
+951
+
+Communes
+Cugy
+Delley-Portalban
+Domdidier
+Dompierre
+Estavayer-le-Lac
+
+DISTRICT DE LA VEVEYSE
+9 communes
 Attalens
 Bossonnens
 Châtel-Saint-Denis
 Le Flon
+
+7
+
+111.13
+
+Effectifs de la population au 31 décembre 2007 – O
+Population
+légale
+
+Communes
 Granges
 
-2 761
-1 205
-5 064
-962
-745
+Population
+résidante
 
-2 741
-1 192
-5 060
-949
-728
+787
+
+770
 
 Remaufens
 Saint-Martin
 Semsales
 La Verrerie
 
-804
-872
-1 056
-976
+837
+880
+1 098
+1 002
 
-803
-855
-1 050
-960
+836
+863
+1 092
+986
 
 TOTAL
 
-14 445
+14 789
 
-14 338
-
-DISTRICT DE LA VEVEYSE
-9 communes
-
-*****
-
-8
-
-111.13
-
-Effectifs de la population au 31 décembre 2006 – O
-
-Population
-légale
-
-Population
-résidante
+14 682
 
 District de la Sarine
 District de la Singine
@@ -840,32 +815,32 @@ District de la Glâne
 District de la Broye
 District de la Veveyse
 
-88 161
-39 727
-42 108
-31 017
-19 043
-23 728
-14 445
+89 977
+39 917
+43 267
+31 497
+19 415
+24 379
+14 789
 
-92 369
-39 769
-42 416
-31 016
-19 136
-23 860
-14 338
+94 185
+39 959
+43 575
+31 496
+19 508
+24 488
+14 682
 
 Canton de Fribourg
 
-258 229
+263 241
 
-262 904
+267 893
 
-Communes
+*****
 
 RÉCAPITULATION GÉNÉRALE
 Districts
 168 communes
 
-9
+8
