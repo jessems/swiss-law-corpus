@@ -1,17 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "K 1 70.22"
-title: "Règlement sur les émoluments du service cantonal de toxicologie industrielle et protection contre les pollutions intérieures"
+title: "Règlement sur les émoluments du service de toxicologie de l’environnement bâti"
 lang: "fr"
-version: "2007-05-31"
-source: "https://www.lexfind.ch/tolv/179059/fr"
+version: "2008-09-18"
+source: "https://www.lexfind.ch/tolv/179060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31762"
 format: "pdf"
 ---
 
-Règlement sur les émoluments du service
-cantonal de toxicologie industrielle et de
-protection contre les pollutions intérieures
+Règlement sur les émoluments du service de
+toxicologie de l’environnement bâti(1)
 (REmTox)
 
 K 1 70.22
@@ -27,9 +26,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Champ d’application
-Le présent règlement régit les émoluments relatifs aux prestations du service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures (ci-après : service)
-dans le cadre de la toxicologie industrielle et de la pollution intérieure, ainsi que du contrôle du marché des substances dangereuses pour l’environnement selon l’ordonnance sur la
-réduction des risques liés à l’utilisation de substances, de préparations et d’objets particulièrement dangereux, du 18 mai 2005 (ci-après : ordonnance).
+Le présent règlement régit les émoluments relatifs aux prestations du service de toxicologie de l’environnement bâti (ci-après : service) dans le cadre de la toxicologie industrielle et de
+la pollution intérieure, ainsi que du contrôle du marché des substances dangereuses pour l’environnement selon l’ordonnance sur la réduction des risques liés à l’utilisation de
+substances, de préparations et d’objets particulièrement dangereux, du 18 mai 2005 (ci-après : ordonnance).
 Art. 2 Compétence
 Le service perçoit les émoluments fixés par le présent règlement.
 Art. 3 Définitions
@@ -156,6 +155,9 @@ k) pour l’analyse de PCP et de TeCP dans bois, cuir et textiles, par échantil
 
 l) pour d’autres analyses selon l’ordonnance ou autres selon devis, en fonction du tarif horaire.
 
+Art. 14A(1) Emoluments des mesures d'enlèvement de substances dangereuses dans un bâtiment
+1 L'émolument relatif à la mesure ordonnant l'enlèvement des substances dangereuses dans un bâtiment est de 115 F.
+2 L'application du tarif horaire de l'article 12 est cependant réservée en cas de dossiers nécessitant des investigations complémentaires.
 Art. 15 Emoluments pour expertises particulières
 1 L'émolument relatif à des travaux spéciaux ou à des expertises particulières est calculé selon le tarif horaire.
 2 Lorsqu’une expertise technique demande l’engagement ou l'immobilisation d'instruments et de matériel de mesure tels qu’instrumentation servant au monitoring pendant une période
@@ -175,17 +177,21 @@ RSG
 
 Intitulé
 
+K 1 70.22
+
+R sur les émoluments du service de toxicologie de l’environnement bâti
+
 Date d'adoption
 
 Entrée en vigueur
-
-K 1 70.22
-
-R sur les émoluments du service cantonal de toxicologie industrielle et de protection contre les
-pollutions intérieures
 
 23.05.2007
 
 31.05.2007
 
-Modification : néant
+10.09.2008
+
+18.09.2008
+
+Modifications :
+1. n. : 14A; n.t. : intitulé du règlement
