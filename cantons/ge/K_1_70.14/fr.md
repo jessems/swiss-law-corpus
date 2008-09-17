@@ -1,322 +1,140 @@
 ---
 jurisdiction: "GE"
 number: "K 1 70.14"
-title: "Règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal"
+title: "Règlement sur les substances dangereuses dans l'environnement bâti"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/170533/fr"
+version: "2008-09-18"
+source: "https://www.lexfind.ch/tolv/170535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
 format: "pdf"
 ---
 
-Règlement fixant le tarif applicable aux analyses
-effectuées par le service de l'écotoxicologue
-cantonal
+Règlement sur les substances dangereuses dans
+l'environnement bâti
+(RSDEB)
 
 K 1 70.14
 
 Tableau historique
-du 30 mars 1994
-(Entrée en vigueur : 9 avril 1994)
+du 10 septembre 2008
+(Entrée en vigueur : 18 septembre 2008)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la constitution de la République et canton de Genève, du 24 mai 1847;
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
+vu la loi fédérale sur la protection contre les substances et les préparations dangereuses, du 15 décembre 2000;
+vu la loi fédérale sur l’assurance-accidents, du 20 mars 1981;
+vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964;
+vu l'ordonnance sur la protection de l'air, du 16 décembre 1985;
+vu l'ordonnance sur le traitement des déchets, du 10 décembre 1990;
+vu l'ordonnance sur les mouvements de déchets, du 22 juin 2005;
+vu l'ordonnance sur la réduction des risques liés aux produits chimiques, du 18 mai 2005;
+vu l'ordonnance sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005;
+vu l'ordonnance sur la radioprotection, du 22 juin 1994;
+vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997,
 arrête :
-Art. 1 Tarif applicable
-1 Le tarif appliqué par le service de l'écotoxicologue cantonal pour la prise d'échantillons, les enquêtes, les inspections, les contrôles et les analyses en laboratoire est le suivant :
-a)
 
-intervention de l'écotoxicologue cantonal et de ses adjoints :
-par heure
-
-b)
-
-160 F
-
-intervention d'un chef de section :
-par heure
-
-c)
-
-135 F
-
-intervention d'un chimiste, d'un pharmacien, d'un physicien, d'un biologiste, d'un acousticien ou d'un statisticien :
-par heure
-
-d)
-
-115 F
-
-intervention d'un ingénieur-technicien, d'un chef de secteur ou d'un inspecteur II :
-par heure
-
-e)
-
-95 F
-
-intervention d'un technicien, d'un laborant ou d'un inspecteur I :
-par heure
-
-f)
-
-80 F
-
-intervention d'un assistant technique :
-par heure
-
-g)
-
-65 F
-
-intervention du chef de secrétariat :
-par heure
-
-h)
-
-85 F
-
-travaux de secrétariat :
-par heure
-
-80 F
-
-2 Pour le premier contrôle d'une installation de chauffage, un émolument de 55 F est perçu auprès du propriétaire de ladite installation; l'émolument pour les interventions ultérieures
-doit être calculé sur la base du tarif horaire mentionné à l'alinéa 1.
-3 Lors du contrôle d'une piscine, un émolument de 50 F est perçu pour l'examen physico-chimique d'un bassin. Un émolument de 20 F est perçu par bassin supplémentaire. Le montant
-d'un contrôle bactériologique s'élève à 80 F.
-4 Pour les analyses chimiques nécessitant l'utilisation d'appareillages spéciaux, un émolument par demi-journée ou fraction de demi-journée est perçu selon le barème ci-après :
-a)
-
-analyses par microsonde laser
-
-525 F
-
-b)
-
-analyse par chromatographie en phase gazeuse couplée à la spectrométrie de masse 525 F
-
-5 Pour les analyses de la qualité de l'air, à l'aide du laboratoire mobile d'écotoxicologie, un émolument est perçu selon le barème :
-a)
-
-par jour ou pour moins de 3 jours, par paramètre mesuré
-
-b)
-
-par semaine ou fraction de semaine supplémentaire, par paramètre mesuré 440 F
-
-210 F
-
-6 Pour les travaux d'acoustique, les émoluments à percevoir sont les suivants :
-a)
-
-analyse statistique des niveaux sonores : fourniture d'information sur les niveaux d'immission en vue d'implantation de nouvelles constructions
-
-b)
-
-établissement du cadastre des immissions par km de route (recommandations OFEFP, cahier de l'environnement 77) :
-
-c)
-
-200 F
-
-1° situation simple
-
-1 650 F
-
-2° situation urbaine
-
-3 150 F
-
-mesurage de l'isolation acoustique, utilisation de l'appareillage, par demi-journée ou fraction de demi-journée
-
-275 F
-
-d) les travaux de dépouillement, d'analyses des résultats, de préparation des documents ainsi que des mesures ponctuelles sont facturés en plus, selon le tarif horaire de l'alinéa
-1.
-7 Pour les contrôles bactériologiques, les émoluments à percevoir sont les suivants :
-a)
-
-piscine privée, forfait sans prélèvement
-
-80 F
-
-b)
-
-piscine soumise au contrôle
-
-80 F
-
-c)
-
-Legionella
-
-480 F
-
-d)
-
-germes aérobies mésophiles
-
-45 F
-
-e)
-
-entérobactériacées
-
-65 F
-
-f) pour les autres cas, l'émolument est calculé sur la base du tarif horaire prévu à l'alinéa 1 pour l'intervention d'un laborant.
-8 Pour les analyses biologiques, les émoluments à percevoir sont les suivants :
-a)
-
-indice de qualité biologique générale des eaux, IQBG forfait (prélèvement compris dans les limites du canton)
-1 100 F
-
-b) examen biologique d'un sédiment (examen microscopique); l'émolument est calculé sur la base du tarif horaire prévu à l'alinéa 1 pour l'intervention d'un biologiste;
-c) rapport avec commentaires (expertises): l'émolument est calculé sur la base du tarif horaire prévu à l'alinéa 1 pour l'intervention d'un biologiste.
-9 Pour les tests d'écotoxicité, les émoluments à percevoir sont les suivants :
-a) essai d'immobilisation immédiate sur Daphnia sp :
-1°
-
-pour une eau ou un effluent :
-
-2°
-
-1.1 test préliminaire
-
-210 F
-
-1.2 test complet
-
-420 F
-
-pour une substance
-
-700 F
-
-b) essai de reproduction sur Daphnia sp :
-test sur 14 et 21 jours 2 750 F
-c) essai de toxicité vis-à-vis de Photobacterium phosphoreum,
-test Microtex R 380 F
-d) essai d'inhibition de la croissance des algues en particulier de Scenedesmus subspicatus :
-1°
-
-pour une eau ou un effluent
-
-2°
-
-pour une substance
-
-850 F
-1 750 F
-
-e) détermination de la toxicité aiguë et de la toxicité prolongée vis-à-vis du poisson, étude sur 14 jours, l'émolument est calculé sur la base du tarif horaire prévu à l'alinéa 1;
-f) détermination de la biodégradabilité intrinsèque, essai Zahn-Wellen, l'émolument est calculé sur la base du tarif horaire prévu à l'alinéa 1.
-10 Pour les analyses selon l'ordonnance sur les substances dangereuses pour l'environnement (Osubst), les émoluments suivants sont perçus :
-a) annexe 3.1 (composés organiques halogénés), annexe 4.4 (produits organiques pour la conservation du bois), annexe 4.8 (condensateurs et transformateurs), annexes 4.1 et
-4.2 (lessives et produits de nettoyage), par échantillon :
-1°
-
-pour un composé
-
-270 F
-
-2°
-
-par composé supplémentaire
-
-55 F
-
-b)
-
-annexes 3.2 et 4.4 (mercure et composés inorganiques dans les produits pour la conservation du bois), par échantillon
-
-150 F
-
-c)
-
-annexe 3.3 (amiante), par échantillon
-
-160 F
-
-d) annexe 3.4 (CFC et halons), annexe 4.9 (bombes aérosols), par échantillon :
-1°
-
-pour un composé
-
-160 F
-
-2°
-
-par composé supplémentaire
-
-55 F
-
-e)
-
-annexe 4.6 (produits à dégeler), par échantillon
-
-210 F
-
-f) annexe 4.11 (matières plastiques) :
-1°
-
-pour un composé
-
-220 F
-
-2°
-
-par composé supplémentaire
-
-55 F
-
-g) pour les examens en relation avec les annexes non mentionnées d'Osubst ainsi que pour les analyses en conformité selon l'ordonnance sur les toxiques (Otox), l'émolument
-est calculé sur la base du tarif horaire prévu à l'alinéa 1.
-11 Pour l'établissement de rapports ou d'autres documents, les émoluments suivants sont perçus :
-a)
-
-copie de rapports (à l'exclusion des expéditions faites d'office) par page
-
-5 à 10 F
-
-b)
-
-documentations diverses (ou copies) relatives aux ordonnances fédérales, règlements, directives cantonales, par page 20 à 50 F
-
-c)
-
-tout autre document entraînant des frais administratifs, par page
-
-d)
-
-plans du cadastre des immissions de bruit par feuille A4, échelle 1 /2500, originaux couleur, par page
-
-350 F
-
-e)
-
-plans du cadastre des immissions de bruit par feuille A4, à toute autre échelle, originaux couleur, par page
-
-450 F
-
-5 à 50 F
-
-12 Pour l'ouverture de dossiers relatifs aux études d'impact sur l'environnement :
-a)
-
-enquête préliminaire 200 F
-
-b)
-
-rapport d'impact
-
-500 F
-
-Art. 2 Etudes et expertises
-Les études, expertises et tous les travaux de laboratoire ne figurant pas dans le tarif fixé par le présent règlement sont facturés au prix convenu entre le requérant et le département du
-territoire.(1)
-Art. 3 Remboursement des frais
-Le département du territoire (1) peut exiger des personnes ou des propriétaires d'immeubles ou d'installations, responsables de l'état de fait ayant rendu nécessaire l'intervention du
-service de l'écotoxicologue cantonal, le remboursement de tout ou partie des frais encourus.
+Chapitre I Dispositions générales
+Art. 1 But
+Le présent règlement a pour but de désigner les autorités d'exécution en matière de substances dangereuses et autres substances dans l'environnement bâti et de définir les
+prestations fournies par le canton sur la base des législations fédérale et cantonale en la matière.
+Art. 2 Compétences
+1 Le département chargé de la protection de l'environnement (ci-après : département) est chargé de l’exécution du présent règlement.
+2 Le service de toxicologie de l'environnement bâti (ci-après : service) est le service spécialisé de la protection de l'environnement.
+3 Les compétences des autres services du domaine de la protection de l'environnement et du service du pharmacien cantonal sont réservées.
+4 Le service peut confier certaines tâches d'exécution à des tiers, notamment des analyses et prélèvements.
+Art. 3 Missions du service
+1 Le service s'assure du respect de la législation en matière de substances dangereuses et autres substances dans l'environnement bâti et de l'application correcte des directives
+émises par les autorités fédérales; il élabore les éventuelles directives cantonales complémentaires.
+2 Il accomplit les tâches et prend les mesures prévues dans le présent règlement.
+3 Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des relations du travail, l'office des autorisations de construire, les services de la
+sécurité civile, du pharmacien cantonal, de géologie, sols et déchets et le secteur santé du personnel de l'Etat.
+Art. 4 Définitions
+1 Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et les substances figurant dans l'annexe 1 de l'ordonnance sur la réduction
+des risques liés aux produits chimiques, du 18 mai 2005.
+2 Les autres substances sont celles qui se trouvent dans l'air ambiant et qui, à certaines doses, présentent un danger pour les personnes. Ce sont, en particulier, les composés
+organiques volatils (COV), le monoxyde de carbone (CO), le formaldéhyde, le gaz radon et les poussières de métaux.
+Art. 5 Accès aux bâtiments et chantiers
+1 Le département est habilité à effectuer les visites, les prélèvements et les enquêtes nécessaires à l'application du présent règlement, sur l'ensemble du territoire cantonal.
+2 Les détenteurs des bâtiments et les exploitants des chantiers doivent permettre en tout temps l'accès aux représentants du département.
+
+Chapitre II Prestations
+Art. 6 Plan de mesures
+1 Le département établit le plan des mesures nécessaires en matière de substances dangereuses et autres substances dans l'environnement bâti.
+2 Le Conseil d'Etat arrête le plan de mesures proposé, après soumission au conseil du développement durable institué par la loi d'application de la loi fédérale sur la protection de
+l'environnement, du 2 octobre 1997.
+3 Le département est en charge du suivi du plan de mesures.
+4 Il prépare, à l'intention du Conseil d'Etat, un bilan tous les 4 ans et, au besoin, une révision du plan de mesures.
+Art. 7 Information du public et des autorités
+1 Le département informe et conseille les particuliers, les autorités cantonales et communales et les établissements publics en matière de substances dangereuses et autres
+substances dans l'environnement bâti.
+2 Il informe des résultats des relevés et des analyses portant sur la qualité de l'air ambiant des locaux l'organe fédéral de réception des notifications des produits chimiques
+conformément à l'ordonnance sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005.
+Art. 8 Campagnes d'information des corps de métier concernés
+Le département organise, en coordination avec l'office cantonal de l'inspection et des relations du travail, des campagnes d'information et de sensibilisation des corps de métier
+concernés par les substances dangereuses dans l'environnement bâti.
+Art. 9 Expertises
+1 Le département peut effectuer, en tout temps ou sur demande, des expertises des matériaux présents dans l'environnement bâti, y compris lors de travaux portant sur des bâtiments
+existants.
+2 Il peut effectuer, en tout temps ou sur demande, des expertises de la qualité de l'air ambiant des locaux.
+3 Il rend un rapport d'expertise qui comprend une analyse des risques et des propositions d'éléments de gestion du risque; le rapport est transmis aux services fédéraux et cantonaux
+concernés.
+4 Il peut établir des directives, des normes techniques et des listes de spécialistes recommandés en matière d'expertise de substances dangereuses et d'autres substances dans
+l'environnement bâti.
+Art. 10 Analyses et prélèvements
+1 Le département procède aux analyses qui lui sont confiées par le service du pharmacien cantonal dans le cadre de l'application de la loi fédérale sur la protection contre les
+substances et les préparations dangereuses, du 15 décembre 2000, et de ses ordonnances d'application.
+2 Il participe, en collaboration avec le service du pharmacien cantonal, aux choix des campagnes fédérales d'analyses et à leur mise en œuvre.
+3 Il peut effectuer des analyses et des prélèvements en tout temps ou sur demande des autorités fédérales, cantonales et communales ainsi que des particuliers.
+4 Les analyses suivantes sont notamment effectuées par le service :
+a) amiante dans les matériaux;
+b) amiante dans l'air, prélèvement VDI;
+c) solvants dans l'air;
+d) brouillards d'huile;
+e) composés organiques volatils (COV) dans l'air;
+f) composés carbonylés dans l'air;
+g) métaux dans l'air prélevés sur filtre (ICP/MS);
+h) métaux dans plastiques, bois, peintures (ICP/MS);
+i) biphényles polychlorés (PCB) dans joints de mastic;
+j) biphényles polychlorés (PCP) et tétrachlorophénol (TeCP) dans bois, cuir et textiles;
+
+k) poussières fines et ultrafines dans l'air.
+Art. 11 Experts agréés en matière de diagnostic amiante
+1 Le département établit une liste des experts agréés en matière de diagnostic de présence d'amiante.
+2 Les conditions pour obtenir l'agrément du département sont les suivantes :
+a) être au bénéfice d'une formation reconnue par le service;
+b) établir son diagnostic sur la base du cahier des charges de l'expertise établi par le service.
+3 Le département peut en tout temps contrôler la qualité du diagnostic d'un expert agréé. En cas de mauvais diagnostic répété, le département peut retirer son agrément et retirer
+l'expert de la liste.
+Art. 12 Liste des bâtiments contenant de l'amiante floqué
+1 Le département met à jour, en fonction des nouveaux assainissements, la liste élaborée par l'office fédéral de l'environnement en mars 1985 répertoriant un certain nombre de
+bâtiments contenant de l'amiante floqué sur le territoire du canton.
+2 Le département la met à jour en fonction des nouveaux assainissements.
+
+Chapitre III Mesures et émoluments
+Art. 13 Nature des mesures
+1 Le département prend les mesures nécessaires en cas de présence ou de suspicion de présence de substances dangereuses et d'autres substances dans l'environnement bâti.
+2 Il peut notamment ordonner :
+a) la mesure de la concentration de fibres d'amiante respirables (FAR) dans l'air selon la méthode VDI;
+b) la mesure de la concentration de gaz radon et les assainissements nécessaires selon l'ordonnance fédérale sur la radioprotection, du 22 juin 1994;
+c) les mesures nécessaires selon l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques, du 18 mai 2005.
+3 En cas de diagnostic de présence de substances dangereuses dans l'environnement bâti, le département peut notamment ordonner :
+a) la pose d'une étiquette d'avertissement sur les éléments de construction contenant des substances dangereuses;
+b) la prise de mesures permettant de rendre les substances dangereuses inaccessibles;
+c) la prise de précautions particulières lors de travaux ou de la maintenance des bâtiments;
+d) l'arrêt d'un chantier;
+e) l'enlèvement des substances dangereuses.
+4 Il notifie aux intéressés les mesures qu'il ordonne par lettre recommandée. Il fixe un délai pour leur exécution, à moins que l'urgence ne soit invoquée.
+5 Le département peut également émettre des recommandations.
+Art. 14 Frais des mesures
+Le propriétaire d'une construction ou d'une installation supporte les frais des mesures ordonnées en cas de présence de substances dangereuses ou pour en déterminer la présence
+dans ladite construction ou installation.
+Art. 15 Emoluments
+Le règlement sur les émoluments du service de toxicologie de l’environnement bâti, du 23 mai 2007, régit la perception des émoluments.
+
+Chapitre IV Dispositions finales et transitoires
+Art. 16 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
 
@@ -324,21 +142,12 @@ Intitulé
 
 K 1 70.14
 
-R fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal
+R sur les substances dangereuses dans l’environnement bâti
+
+Modification : néant
 
 Date d'adoption
+10.09.2008
 
 Entrée en vigueur
-
-30.03.1994
-
-09.04.1994
-
-28.02.2006
-
-28.02.2006
-
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (2, 3)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+18.09.2008
