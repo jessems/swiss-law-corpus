@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "834.350"
 title: "Regolamento di applicazione dell’Ordinanza contro l’inquinamento atmosferico"
 lang: "it"
-version: "2006-10-27"
-source: "https://www.lexfind.ch/tolv/124889/it"
+version: "2008-09-19"
+source: "https://www.lexfind.ch/tolv/124906/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22407"
 format: "pdf"
 ---
+
+9.2.1.1.4: R di applicazione dell'Ordinanza contro l'inquinamento atmosferico (ROIAt) - 12 luglio 2005
 
 9.2.1.1.4
 Regolamento
@@ -20,9 +22,9 @@ DELLA REPUBBLICA E CANTONE TICINO
 Richiamati:
 la legge federale sulla protezione dell’ambiente del 7 ottobre 1983 (LPAmb);
 l’ordinanza contro l’inquinamento atmosferico del 16 dicembre 1985 (OIAt);
-la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del
-24 marzo 2004, in particolare l’art. 4, ed il relativo regolamento d’applicazione (RLaLPAmb) del 17
-maggio 2005
+la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24
+marzo 2004, in particolare l’art. 4, ed il relativo regolamento d’applicazione (RLaLPAmb) del 17 maggio
+2005
 d e c r e t a :
 Titolo I
 Generalità
@@ -77,7 +79,9 @@ Comuni
 Art. 5
 I Comuni sono competenti, in generale:
 a) per gli impianti a combustione alimentati a gasolio e/o a gas con una potenza termica pari o inferiore a
-1 MW;
+1 MW e per gli impianti a combustione alimentati a legna con una potenza termica pari o inferiore a 70
+kW;
+[1]
 b) per l’applicazione dell’art. 10 e la relativa sorveglianza.
 2
 In particolare, i Municipi:
@@ -140,23 +144,30 @@ eventuali interventi connessi ai controlli;
 b)
 notiﬁcare al Municipio la messa in funzione di ogni impianto nuovo, le modiﬁche sostanziali degli
 impianti esistenti come pure tutti i dati necessari all’allestimento del catasto degli impianti.
-Titolo IIIa1)
+[2]
+Titolo IIIa
 Esecuzione dei controlli periodici degli impianti di recupero dei vapori di benzina
-Art. 9a2)
+[3]
+Art. 9a
 Il Dipartimento è autorizzato a stipulare accordi con privati per la delega dell’esecuzione di
 compiti relativi alla veriﬁca dell’applicazione delle prescrizioni federali e cantonali in materia di protezione
-dell’aria per quanto riguarda l’installazione e l’esercizio dei distributori di benzina.
 
-Art. 9b3)
+dell’aria per quanto riguarda l’installazione e l’esercizio dei distributori di benzina.
+[4]
+Art. 9b
 Per i sistemi di recupero dei vapori di benzina, per i controlli e la manutenzione che devono
 essere eseguiti periodicamente su questi sistemi nonché per la loro sorveglianza automatica fa stato il
 «Manuale per il controllo dei distributori di carburante con sistemi di recupero dei vapori di benzina»
 emesso dall’Ufficio federale dell’ambiente e le raccomandazioni del Cercl’Air.
 Titolo IV
-Fuochi all’aperto
+Provvedimenti per il risanamento dell’aria
+
+[5]
+
 Divieto di fuochi all’aperto
+[6]
 1
-Art. 104)
+Art. 10
 L’accensione di fuochi all’aperto e l’incenerimento di riﬁuti naturali secchi provenienti da
 boschi, campi, giardini e orti sono vietati al di sotto della quota di 600 m/slm.
 2
@@ -173,6 +184,34 @@ altri scopi analoghi.
 5
 Restano riservate le disposizioni di cui all’art. 4 del regolamento sull’organizzazione della lotta contro gli
 incendi, gli inquinamenti e i danni della natura.
+Risanamento di impianti a gasolio e a gas
+[7]
+Art. 10a
+Il risanamento di impianti alimentati a gasolio e a gas non può essere eﬀettuato con la sola
+sostituzione del bruciatore qualora ciò contempli l’utilizzo di un combustibile diverso da quello previsto per
+la caldaia.
+Limite di rendimento per impianti a legna
+[8] 1
+Art. 10b
+Per quanto concerne i nuovi impianti alimentati a legna che sono o potrebbero essere utilizzati
+come riscaldamento primario di un ediﬁcio, devono essere rispettati i seguenti valori minimi per il
+rendimento termico (η):
+impianti a legna in pezzi,
+η = 83%;
+impianti a cippato,
+η = 85%;
+impianti a pellets,
+η = 85%;
+caminetti e stufe da camera, η = 78%;
+cucine economiche,
+η = 60 - 75%;
+stufe a pellets,
+η = 83%.
+2
+I nuovi impianti, o quelli considerati tali secondo quanto stabilito dall’art. 2 cpv. 4 OIAt, messi in esercizio
+dopo il 31 dicembre 2008 che non soddisfano i succitati valori minimi dovranno essere adeguati entro un
+anno o messi fuori servizio. L’adeguamento potrà avvenire mediante inserimento di una sonda lambda per
+la regolazione automatica dell’afflusso di aria comburente e/o con la posa di un filtro per il particolato.
 Titolo V
 Disposizioni finali e transitorie
 Contravvenzioni
@@ -182,33 +221,37 @@ la multa ﬁno al massimo di fr. 20'000.--. La procedura è regolata dagli art. 
 comunale.
 Entrata in vigore
 Art. 12
-Ottenuta l’approvazione federale, 5)il presente regolamento è pubblicato nel Bollettino uﬃciale
-delle leggi e degli atti esecutivi ed entra in vigore6)contemporaneamente alla Legge cantonale di
+
+Ottenuta l’approvazione federale,
+
+[9]
+
+il presente regolamento è pubblicato nel Bollettino uﬃciale
+[10]
+delle leggi e degli atti esecutivi ed entra in vigore
+contemporaneamente alla Legge cantonale di
 applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
 
 Pubblicato nel BU 2005, 347.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
 
+Cpv. modificato dal R 16.9.2008; in vigore dal 19.9.2008 - BU 2008, 544.
 Titolo introdotto dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 184.
-
-2)
-
 Art. introdotto dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 184.
-
-3)
-
 Art. introdotto dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 184.
-
-4)
-
+Titolo modificato dal R 16.9.2008; in vigore dal 19.9.2008 - BU 2008, 544.
 Art. modificato dal R 24.10.2006; in vigore dal 27.10.2006 - BU 2006, 460.
-
-5)
-
+Art. introdotto dal R 16.9.2008; in vigore dal 19.9.2008 - BU 2008, 544.
+Art. introdotto dal R 16.9.2008; in vigore dal 19.9.2008 - BU 2008, 544.
 Approvazione federale 28 settembre 2005 - BU 2005, 349.
-
-6)
-
 Entrata in vigore: 1.1.2006 - BU 2005, 341.
