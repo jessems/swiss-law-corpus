@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "414.100"
 title: "Legge sulle scuole medie superiori"
 lang: "it"
-version: "2004-12-17"
-source: "https://www.lexfind.ch/tolv/120443/it"
+version: "2008-09-23"
+source: "https://www.lexfind.ch/tolv/120448/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21804"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Collegio dei direttori
 Art. 4
 6)
 superiori , i direttori dei diversi istituti costituiscono il Collegio dei direttori.
-2Le competenze, l’organizzazione e il funzionamento del Collegio dei direttori sono deﬁniti dal regolamento.
+2Le competenze, l’organizzazione e il funzionamento del Collegio dei direttori sono definiti dal regolamento.
 Gratuità dell’insegnamento
 1L’insegnamento impartito nelle scuole medie superiori 7)è gratuito per gli studenti domiciliati o
 Art. 5
@@ -162,7 +162,7 @@ Art. 2319)20) Lo scopo del liceo è quello deﬁnito dall'Ordinanza del Consigli
 Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE) concernente il riconoscimento
 degli attestati liceali di maturità (O/RRM), del 16 gennaio 1995/15 febbraio 1995.
 Sistema a opzioni21)
-Art. 2422)23) 1L'insieme delle materie di maturità è costituito da sette discipline fondamentali, dall'opzione
+Art. 2422)23)1L'insieme delle materie di maturità è costituito da sette discipline fondamentali, dall'opzione
 specifica e dall'opzione complementare in base all'art. 9 dell'O/RRM.
 2Il Consiglio di Stato decide quali insegnamenti sono offerti dagli istituti liceali.
 3Deve essere salvaguardata l'autonomia dei singoli istituti nei modi fissati dal regolamento.
@@ -220,71 +220,12 @@ perfezionamento professionale, in collaborazione con enti e associazioni profess
 possibilità previste dalla legislazione federale in materia.
 CAPITOLO III
 La scuola magistrale
-Finalità
-Art. 3528)
-La scuola magistrale ha lo scopo di formare professionalmente i maestri delle scuole
-elementari, i maestri delle scuole dell’infanzia e i maestri di economia familiare e di attività tessili.
-Sezioni
-1La scuola magistrale organizza i curricoli di studio e di preparazione pratica delle seguenti
-Art. 36
-sezioni:
-a) la sezione per i maestri di scuola elementare (A),
-b) la sezione per i maestri delle scuole dell’infanzia (B),
-c) la sezione per i maestri di economia familiare e di attività tessili (C). 29)
-2I curricoli della formazione magistrale hanno durata biennale.
-3Il Consiglio di Stato può decretare la temporanea sospensione di una o più sezioni.
-Ammissione
-1Possono iscriversi alla scuola magistrale gli studenti in possesso di un certiﬁcato di maturità
-Art. 37
-conseguito ai sensi della vigente legislazione federale, i quali adempiano le altre condizioni particolari
-previste dalla legge e dal regolamento.
-2Gli studenti in possesso della maturità commerciale rilasciata dalla scuola cantonale di commercio o del
-diploma di ingegnere o architetto rilasciato dalla scuola tecnica superiore possono iscriversi alla scuola
-magistrale previo esame di ammissione.
-3Candidati privi di un certificato di maturità possono iscriversi alle seguenti condizioni:
-a) aver compiuto 23 anni di età o compierli entro l’anno civile;
-b)
-possedere un certiﬁcato di capacità professionale riconosciuto dalla Confederazione o un certiﬁcato
-equipollente;
-c) adempiere le condizioni particolari di cui al cpv. 4;
-d) superare un esame di ammissione.
-4Per essere ammesso alla scuola magistrale come allievo regolare e agli esami ﬁnali il candidato
-dev’essere ritenuto idoneo all’esercizio dell’insegnamento dal profilo medico.
-5Per la frequenza della scuola magistrale è prelevata una tassa semestrale stabilita dal Dipartimento 30).
-Titoli di studio
+Art. 35-36-37-38-39-40-41
 
-Art. 3831) 1Al termine degli studi il Dipartimento rilascia allo studente promosso uno dei seguenti titoli di
-studio:
-a) patente di maestro di scuola elementare;
-b) patente di maestro di scuola dell’infanzia;
-c) patente di maestro di economia familiare e di attività tessili.
-2La patente di maestro di economia familiare e di attività tessili abilita all’insegnamento delle attività tessili
-nella scuola elementare. Per l’insegnamento dell’economia familiare e delle attività tessili nella scuola
-media è richiesta l’abilitazione conferita dall’Istituto cantonale per l’abilitazione e l’aggiornamento dei
-docenti.
-3Coloro ai quali non può essere rilasciata una patente stante l’impedimento dell’art. 37 cpv. 4, ricevono un
-attestato di frequenza della sezione della scuola magistrale nella quale hanno portato a termine gli studi.
-Sede
-Art. 39
-
-La scuola magistrale ha sede a Locarno.
-
-Scuola per esercitazioni pratiche
-1Alla scuola magistrale è annessa una scuola cantonale con sezioni del settore prescolastico e
-Art. 40
-primario, l’ammissione alla quale è regolata dal Consiglio di Stato.
-2Essa serve per esercitazioni pratiche degli allievi maestri ed è diretta dalla scuola.
-3Sezioni comunali di scuola elementare e di scuola dell’infanzia possono integrare la scuola per
-esercitazioni pratiche alle condizioni stabilite in una convenzione sottoscritta dal Consiglio di Stato e dal
-municipio del comune interessato.32)
-Assistenza e aggiornamento
-1La scuola magistrale è incaricata dell’assistenza al primo impiego dei docenti del settore
-Art. 41
-prescolastico ed elementare.
-2Alla scuola magistrale è aﬃdato l’aggiornamento dei maestri delle scuole elementari e delle scuole
-dell’infanzia.33)
+…28)
 TITOLO III
 La scuola tecnica superiore (Scuola d’ingegneria)
+
 Art. 42
 Art. 43
 Art. 44
@@ -294,21 +235,21 @@ Art. 48
 Art. 49
 Art. 50
 
+...29)
+...30)
+...31)
+...32)
+...33)
 ...34)
 ...35)
 ...36)
-...37)
-...38)
-...39)
-...40)
-...41)
 TITOLO IV
 Disposizioni finali, transitorie e abrogative
 
 Regolamento di applicazione
 Art. 51
 Il Consiglio di Stato emana il regolamento di applicazione della presente legge.
-Art. 52-56...42)
+Art. 52-56...37)
 Disposizioni abrogate
 Art. 57
 Sono abrogati:
@@ -320,13 +261,16 @@ di Bellinzona;
 4.
 l’art. 1 del decreto legislativo del 1° luglio 1980 concernente l’istituzione di un secondo liceo nel
 Luganese con sede provvisoria a Lugano-Trevano;
-5. ...43)
+
+5.
+
+...38)
 
 Pubblicazione ed entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 58
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore. 44)
+2Il Consiglio di Stato ne fissa l’entrata in vigore. 39)
 
 Pubblicata nel BU 1982, 181.
 
@@ -346,8 +290,8 @@ Titolo modificato dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468.
 Nota marginale modificata dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468.
 
 3)
-Art. modiﬁcato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 453; pecedenti modiﬁche:
-BU 1991, 287; BU 1995, 416; BU 1996, 468.
+Art. modiﬁcato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 453; precedenti
+modifiche: BU 1991, 287; BU 1995, 416; BU 1996, 468.
 4)
 
 Frase modificata dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468.
@@ -443,64 +387,43 @@ Art. modificato dalla L 18.5.1992; in vigore dal 1.7.1992 - BU 1992, 231.
 Art. abrogato con la ﬁne dell’anno scolastico 1996-1997 - BU 1995, 416; precedente modiﬁca:
 BU 1992, 231.
 28)
-
-Art. modificato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
+Art. abrogati dall’art. 31 L Alta scuola pedagogica; entrata in vigore il 23.9.2008 - BU 2008, 553;
+BU 2002, 104; precedenti modifiche: BU 1991, 287; BU 1997, 404.
 29)
-
-Cpv. modificato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-30)
-
-Cpv. introdotto dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 404.
-
-31)
-
-Art. modificato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-32)
-
-Cpv. modificato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-33)
-
-Cpv. modificato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-34)
 
 Art. abrogato dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468.
 
-35)
+30)
 Art. abrogato dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468; precedenti modiﬁche:
 BU 1985, 433; BU 1993, 227.
-36)
+31)
 Art. abrogato dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468; precedente modiﬁca: BU
 1992, 231.
-37)
+32)
 Art. abrogati dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468; precedenti modiﬁche: BU
 1985, 433; BU 1993, 227.
-38)
+33)
 
 Art. abrogati dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468.
 
-39)
+34)
 Art. abrogato dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468; precedente modiﬁca BU
 1986, 109.
-40)
+35)
 
 Art. abrogati dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468.
 
-41)
+36)
 Art. abrogato dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468; precedente modiﬁca: BU
 1993, 227.
-42)
+37)
 
 Art. abrogati dalla L 2.10.1996; in vigore dal 1.1.1997 - BU 1996, 468.
 
-43)
+38)
 
 Cifra abrogata dalla L 4.10.1993; in vigore dal 19.11.1993 - BU 1993, 397.
 
-44)
+39)
 
 Entrata in vigore: 1° settembre 1982 - BU 1982, 181.
