@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge"
 lang: "de"
-version: "2008-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20080402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20080402-de-pdf-a.pdf"
+version: "2008-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20080923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20080923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2003
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 2. April 2008)
+(Stand am 23. September 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend
@@ -501,7 +501,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Auslieferung
 
-Geltungsbereich am 2. April 20084
+Geltungsbereich am 23. September 20084
 Vertragsstaaten
 
 Ratifikation
@@ -520,6 +520,7 @@ Armenien
 Aserbaidschan
 Äthiopien*
 Australien* **
+Bahamas
 Bahrain*
 Bangladesch
 Barbados
@@ -546,9 +547,8 @@ Dominica
 Dschibuti
 El Salvador*
 Estland*
+Fidschi
 Finnland**
-Frankreich* **
-Gabun
 
 24. September 2003 B
 9. August
@@ -568,6 +568,8 @@ Gabun
 2003 B
 9. August
 2002 B
+5. Mai
+2008 B
 21. September 2004 B
 20. Mai
 2005 B
@@ -610,12 +612,10 @@ Gabun
 2003 B
 10. April
 2002
+15. Mai
+2008 B
 28. Mai
 2002
-19. August
-1999
-10. März
-2005 B
 
 24. Oktober
 2003
@@ -636,6 +636,8 @@ Gabun
 16. Mai
 2003
 8. September 2002
+4. Juni
+2008
 21. Oktober
 2004
 19. Juni
@@ -680,12 +682,10 @@ Gabun
 2003
 10. Mai
 2002
+14. Juni
+2008
 27. Juni
 2002
-23. Mai
-2001
-9. April
-2005
 
 4
 
@@ -705,12 +705,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Frankreich* **
+Gabun
 Georgien
 Ghana
 Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Indien* **
@@ -727,11 +730,13 @@ Kamerun
 Kanada* **
 Kap Verde
 Kasachstan
+Katar*
 Kenia
 Kirgisistan
 Kiribati
 Kolumbien*
 Komoren
+Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
@@ -745,12 +750,11 @@ Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
-Malawi
-Malaysia*
-Malediven
-Mali
-Malta
 
+19. August
+1999
+10. März
+2005 B
 18. Februar
 2004 B
 6. September 2002 B
@@ -760,6 +764,8 @@ Malta
 12. Februar
 2002 B
 7. September 2000 B
+6. August
+2008 B
 12. September 2007 B
 25. März
 2003 B
@@ -788,12 +794,16 @@ Malta
 10. Mai
 2002 B
 6. November 2002 B
+27. Juni
+2008 B
 16. November 2001 B
 1. Mai
 2001 B
 15. September 2005 B
 14. September 2004 B
 25. September 2003
+27. Juni
+2008 B
 17. Februar
 2004
 2. Juni
@@ -814,14 +824,11 @@ Malta
 6. Februar
 2004
 24. September 2003
-11. August
-2003 B
-24. September 2003 B
-7. September 2000 B
-28. März
-2002 B
-11. November 2001 B
 
+23. Mai
+2001
+9. April
+2005
 19. März
 2004
 6. Oktober
@@ -834,6 +841,7 @@ Malta
 2002
 23. Mai
 2001
+5. September 2008
 12. Oktober
 2007
 24. April
@@ -863,6 +871,8 @@ Malta
 9. Juni
 2002
 6. Dezember 2002
+27. Juli
+2008
 16. Dezember 2001
 31. Mai
 2001
@@ -872,6 +882,8 @@ Malta
 2004
 25. Oktober
 2003
+27. Juli
+2008
 18. März
 2004
 2. Juli
@@ -893,14 +905,6 @@ Malta
 2004
 24. Oktober
 2003
-10. September 2003
-24. Oktober
-2003
-23. Mai
-2001
-27. April
-2002
-11. Dezember 2001
 13
 
 0.353.21
@@ -914,6 +918,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Malawi
+Malaysia*
+Malediven
+Mali
+Malta
 Marokko
 Marshallinseln
 Mauretanien
@@ -954,12 +963,14 @@ Saudi-Arabien*
 Schweden**
 Schweiz
 Senegal
-Serbien
-Seychellen
-Sierra Leone
-Singapur*
-Slowakei
 
+11. August
+2003 B
+24. September 2003 B
+7. September 2000 B
+28. März
+2002 B
+11. November 2001 B
 9. Mai
 2007 B
 27. Januar
@@ -1024,14 +1035,15 @@ Slowakei
 23. September 2003 B
 27. Oktober
 2003 B
-31. Juli
-2003 B
-22. August
-2003 B
-26. September 2003 B
-31. Dezember 2007 B
-8. Dezember 2000
 
+10. September 2003
+24. Oktober
+2003
+23. Mai
+2001
+27. April
+2002
+11. Dezember 2001
 8. Juni
 2007
 26. Februar
@@ -1098,15 +1110,6 @@ Slowakei
 23. Oktober
 2003
 26. November 2003
-30. August
-2003
-21. September 2003
-26. Oktober
-2003
-30. Januar
-2008
-23. Mai
-2001
 
 14
 
@@ -1121,6 +1124,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Serbien
+Seychellen
+Sierra Leone
+Singapur*
+Slowakei
 Slowenien
 Spanien* **
 Sri Lanka
@@ -1150,6 +1158,13 @@ Vereinigtes Königreich**
 Zentralafrikanische Republik
 Zypern*
 
+31. Juli
+2003 B
+22. August
+2003 B
+26. September 2003 B
+31. Dezember 2007 B
+8. Dezember 2000
 25. September 2003
 30. April
 1999
@@ -1197,6 +1212,15 @@ Zypern*
 24. Januar
 2001
 
+30. August
+2003
+21. September 2003
+26. Oktober
+2003
+30. Januar
+2008
+23. Mai
+2001
 25. Oktober
 2003
 23. Mai
@@ -1260,10 +1284,10 @@ c
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. gilt nicht für die Färöer-Inseln und Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
