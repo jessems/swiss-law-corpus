@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Convention internationale du 15 décembre 1997 pour la répression des attentats terroristes à l'explosif"
 lang: "fr"
-version: "2008-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20080402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20080402-fr-pdf-a.pdf"
+version: "2008-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20080923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20080923-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 2 avril 2008)
+(Etat le 23 septembre 2008)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -486,7 +486,7 @@ de l’Organisation des Nations Unies à New York, le 12 janvier 1998.
 
 Extradition
 
-Champ d’application le 2 avril 20083
+Champ d’application le 23 septembre 20083
 Etats parties
 
 Ratification
@@ -504,6 +504,7 @@ Arménie
 Australie* **
 Autriche**
 Azerbaïdjan
+Bahamas
 Bahreïn*
 Bangladesh
 Barbade
@@ -529,9 +530,8 @@ Macao
 Chypre*
 Colombie*
 Comores
+Congo (Kinshasa)
 Corée (Sud)
-Costa Rica
-Côte d’Ivoire
 
 24 septembre
 1er mai
@@ -545,6 +545,7 @@ Côte d’Ivoire
 9 août
 6 septembre
 2 avril
+5 mai
 21 septembre
 20 mai
 18 septembre
@@ -570,9 +571,8 @@ Côte d’Ivoire
 24 janvier
 14 septembre
 25 septembre
+27 juin
 17 février
-20 septembre
-13 mars
 
 3
 
@@ -592,6 +592,7 @@ Entrée en vigueur
 2002 A
 2000
 2001 A
+2008 A
 2004 A
 2005 A
 2002 A
@@ -617,9 +618,8 @@ Entrée en vigueur
 2001
 2004 A
 2003
+2008 A
 2004
-2001
-2002
 
 24 octobre
 31 mai
@@ -633,6 +633,7 @@ Entrée en vigueur
 8 septembre
 23 mai
 23 mai
+4 juin
 21 octobre
 19 juin
 18 octobre
@@ -658,9 +659,8 @@ Entrée en vigueur
 23 mai
 14 octobre
 25 octobre
+27 juillet
 18 mars
-20 octobre
-12 avril
 
 2003
 2003
@@ -674,6 +674,7 @@ Entrée en vigueur
 2002
 2001
 2001
+2008
 2004
 2005
 2002
@@ -699,9 +700,8 @@ Entrée en vigueur
 2001
 2004
 2003
+2008
 2004
-2001
-2002
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -715,6 +715,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark* ** a
@@ -727,6 +729,7 @@ Espagne* **
 Estonie*
 Etats-Unis* **
 Ethiopie*
+Fidji
 Finlande**
 France* **
 Gabon
@@ -736,6 +739,7 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
 Honduras
@@ -756,11 +760,9 @@ Kiribati
 Koweït*
 Laos*
 Lesotho
-Lettonie
-Libéria
-Libye
-Liechtenstein
 
+20 septembre
+13 mars
 2 juin
 15 novembre
 31 août
@@ -773,6 +775,7 @@ Liechtenstein
 10 avril
 26 juin
 16 avril
+15 mai
 28 mai
 19 août
 10 mars
@@ -782,6 +785,7 @@ Liechtenstein
 13 décembre
 12 février
 7 septembre
+6 août
 7 février
 12 septembre
 25 mars
@@ -802,13 +806,11 @@ Liechtenstein
 19 avril
 22 août
 12 novembre
-25 novembre
-5 mars
-22 septembre
-26 novembre
 
 Entrée en vigueur
 
+2001
+2002
 2005 A
 2001 A
 2001
@@ -821,6 +823,7 @@ Entrée en vigueur
 2002
 2002
 2003 A
+2008 A
 2002
 1999
 2005 A
@@ -830,6 +833,7 @@ Entrée en vigueur
 2001 A
 2002 A
 2000 A
+2008 A
 2003 A
 2007 A
 2003 A
@@ -850,11 +854,9 @@ Entrée en vigueur
 2004 A
 2002 A
 2001 A
-2002 A
-2003 A
-2000 A
-2002 A
 
+20 octobre
+12 avril
 2 juillet
 15 décembre
 30 septembre
@@ -867,6 +869,7 @@ Entrée en vigueur
 10 mai
 26 juillet
 16 mai
+14 juin
 27 juin
 23 mai
 9 avril
@@ -876,6 +879,7 @@ Entrée en vigueur
 12 janvier
 14 mars
 23 mai
+5 septembre
 9 mars
 12 octobre
 24 avril
@@ -896,11 +900,9 @@ Entrée en vigueur
 19 mai
 21 septembre
 12 décembre
-25 décembre
-4 avril
-23 mai
-26 décembre
 
+2001
+2002
 2005
 2001
 2001
@@ -913,6 +915,7 @@ Entrée en vigueur
 2002
 2002
 2003
+2008
 2002
 2001
 2005
@@ -922,6 +925,7 @@ Entrée en vigueur
 2002
 2002
 2001
+2008
 2003
 2007
 2003
@@ -942,10 +946,6 @@ Entrée en vigueur
 2004
 2002
 2001
-2002
-2003
-2001
-2002
 13
 
 0.353.21
@@ -957,6 +957,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lettonie
+Libéria
+Libye
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
@@ -995,14 +999,14 @@ Pérou
 Philippines
 Pologne**
 Portugal*
+Qatar*
 République centrafricaine
 République tchèque
-Roumanie
-Royaume-Uni**
-Russie
-Rwanda
-Saint-Kitts-et-Nevis
 
+25 novembre
+5 mars
+22 septembre
+26 novembre
 17 mars
 6 février
 30 août
@@ -1041,18 +1045,18 @@ Saint-Kitts-et-Nevis
 7 janvier
 3 février
 10 novembre
+27 juin
 19 février
 6 septembre
-29 juillet
-7 mars
-8 mai
-13 mai
-16 novembre
 
 14
 
 Entrée en vigueur
 
+2002 A
+2003 A
+2000 A
+2002 A
 2004
 2004
 2004
@@ -1092,13 +1096,15 @@ Entrée en vigueur
 2004
 2001
 2008 A
+2008 A
 2000
-2004
-2001
-2001
-2002 A
-2001 A
 
+25 décembre 2002
+4 avril
+2003
+23 mai
+2001
+26 décembre 2002
 16 avril
 2004
 7 mars
@@ -1162,18 +1168,12 @@ Entrée en vigueur
 4 mars
 2004
 10 décembre 2001
+27 juillet
+2008
 20 mars
 2008
 23 mai
 2001
-28 septembre 2004
-23 mai
-2001
-7 juin
-2001
-12 juin
-2002
-16 décembre 2001
 
 0.353.21
 
@@ -1184,6 +1184,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Roumanie
+Royaume-Uni**
+Russie
+Rwanda
+Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
@@ -1213,6 +1218,11 @@ Uruguay*
 Venezuela*
 Yémen
 
+29 juillet
+7 mars
+8 mai
+13 mai
+16 novembre
 12 mars
 15 septembre
 12 avril
@@ -1251,6 +1261,11 @@ c
 
 Entrée en vigueur
 
+2004
+2001
+2001
+2002 A
+2001 A
 2002 A
 2005 A
 2006 A
@@ -1280,6 +1295,11 @@ Entrée en vigueur
 2003
 2001 A
 
+28 septembre
+23 mai
+7 juin
+12 juin
+16 décembre
 11 avril
 15 octobre
 12 mai
@@ -1309,6 +1329,11 @@ Entrée en vigueur
 23 octobre
 23 mai
 
+2004
+2001
+2001
+2002
+2001
 2002
 2005
 2006
