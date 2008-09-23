@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61955/fr"
+version: "2008-09-24"
+source: "https://www.lexfind.ch/tolv/61956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les indemnités versées
 aux titulaires de fonctions publiques
 
 Etat au
-24 mai 2006
+24 septembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -338,13 +338,23 @@ Art. 24 Les indemnités spéciales versées aux membres de la police
 cantonale sont fixées par le règlement d'exécution de la loi sur la police
 cantonale, du 19 avril 198912).
 
+CHAPITRE 7BIS13)
+Office et musée d’archéologie
+Indemnité de
+départ
+
+Art. 24a14) En cas de licenciement inhérent à une suppression de poste, les
+membres du personnel de l’office et musée d’archéologie engagés sous
+contrat de droit privé sont mis au bénéfice d’une indemnité de départ égale à
+un mois de traitement par tranche de cinq années de service ininterrompu.
+
 CHAPITRE 8
 Dispositions finales
-Abrogation du
-droit antérieur
+Abrogation du droit Art. 25
+antérieur
 
-Art. 25 Le règlement transitoire concernant les indemnités versées aux
-titulaires de fonctions publiques, du 18 décembre 199613), est abrogé.
+Le règlement transitoire concernant les indemnités versées aux
+titulaires de fonctions publiques, du 18 décembre 199615), est abrogé.
 
 Entrée en vigueur
 
@@ -360,9 +370,13 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 12)
-13)
 
 RSN 561.10
+Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+14)
+Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+15)
 FO 1996 N° 97
+13)
 
 5
