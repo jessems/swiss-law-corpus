@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "841.110"
 title: "Regolamento di applicazione della Legge cantonale sul lavoro"
 lang: "it"
-version: "2008-05-09"
-source: "https://www.lexfind.ch/tolv/118665/it"
+version: "2008-09-26"
+source: "https://www.lexfind.ch/tolv/118674/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21524"
 format: "pdf"
 ---
+
+10.1.1.1.1: R di applicazione della L cantonale sul lavoro - 22 gennaio 1970
 
 10.1.1.1.1
 Regolamento
@@ -19,13 +21,11 @@ vista la legge cantonale sul lavoro dell’11 novembre 1968;
 d e c r e t a :
 CAPITOLO I
 Norme diverse
+[1]
 1
-
-Art. 11)
+Art. 1
 L’Ufficio dell’ispettorato del lavoro è incaricato di applicare:
 la legge federale sul lavoro nell’industria, nell’artigianato e nel commercio e le relative ordinanze,
-la legge federale concernente le condizioni lavorative e salariali minime per lavoratori distaccati in
-Svizzera e misure collaterali, (Legge sui distaccati),
 la legge cantonale di applicazione alla legge federale sul lavoro nell’industria, nell’artigianato e nel
 commercio e le relative ordinanze,
 la legge cantonale sul lavoro.
@@ -38,13 +38,9 @@ a) la classificazione delle aziende,
 b) la concessione di deroghe agli orari di apertura dei negozi in occasione di esposizioni, inaugurazioni di
 nuove attività o giubilei,
 c) le decisioni di multa in materia di apertura e chiusura dei negozi fino a fr. 5000.--.
-4
-L’Uﬃcio dell’ispettorato del lavoro è l’autorità cantonale competente per l’applicazione della legge federale
-concernente condizioni lavorative e salariali minime per lavoratori distaccati in Svizzera e misure collaterali,
-dell’8 ottobre 1999 (Legge sui lavoratori distaccati).
-Rimangono riservate le competenze attribuite ad altre autorità dalle speciali legislazioni. 2)
 Elenco delle aziende
-Art. 2
+Art.
+2
 Il Dipartimento tiene l’elenco delle aziende industriali e non industriali, soggette alla legge
 federale e a quella cantonale.
 Lavoro notturno
@@ -58,13 +54,16 @@ I turni di servizio notturno delle stazioni di vendita di carburanti, lubrifican
 preventivamente autorizzati dal Dipartimento.
 Art. 5
 
-…3)
+…
+
+[2]
 
 Tasse
+[3]
 1
-Art. 5a4)
-Per i permessi rilasciati dall’autorità di cui all’art. 1 del presente regolamento, sono percepite le
-tasse seguenti:
+Art. 5a
+Per i permessi rilasciati dall’autorità di cui all’art. 1 del presente regolamento, sono percepite
+le tasse seguenti:
 a) permesso di lavoro notturno o domenicale (art. 17 e 19 della Legge federale sul lavoro):
 fr. 75.-- per una notte o una domenica e massimo cinque lavoratori occupati;
 supplementi: fr. 20.-- per ogni gruppo o frazione di gruppo di cinque lavoratori e fr. 10.-- per ogni notte o
@@ -76,12 +75,13 @@ supplemento: fr.100.--, per un massimo di fr. 300.--;
 c)
 autorizzazione di deroga agli orari d’apertura dei negozi senza necessità di permesso per
 l’occupazione di personale:
-
 fr. 100.-- più un supplemento di fr. 20.-- per ogni giorno supplementare, per un massimo di fr. 200.--;
+d)
 approvazione piani di costruzione, sistemazione o trasformazione (art. 7 della Legge federale sul
 lavoro):
 fr. 100.-- per progetti con al massimo dieci lavoratori occupati in attività senza pericoli particolari
 (tabella dei pericoli particolari definiti nella direttiva CFSL N. 6508);
+
 supplementi: fr. 50.-- per ogni gruppo o frazione di gruppo di dieci lavoratori e fr. 50.-- per ogni pericolo
 particolare rilevato, fino ad un massimo di fr.1000.--;
 e) permessi d’esercizio (inizio attività):
@@ -100,25 +100,27 @@ ogni gruppo o frazione di gruppo di dieci lavoratori, per un massimo di fr. 500.
 Per i corsi di formazione proposti dall’Uﬃcio dell’ispettorato del lavoro è percepita una tassa di cancelleria
 proporzionata alla durata, pari a fr. 50.-- la mezza giornata e per partecipante. Per corsi di postformazione,
 tariffa oraria/lezione di fr. 140.-- e spese amministrative e di logistica a carico dell’organizzatore.
-d)
-
 Art. 6
 
-...5)
+...
+
+[4]
 CAPITOLO II
 Zone turistiche e di confine
 
 Deroghe agli orari di apertura:
 Zone turistiche
 a) delimitazione
-Art. 76)
+[5]
+Art. 7
 Sono considerate zone turistiche, secondo l’art. 22 della legge cantonale, tutti i Comuni del
 Cantone.
 b) prolungamento di orario
 Art. 8
 Nel periodo turistico, compreso tra il Sabato Santo e la seconda domenica di ottobre, in deroga a
 quanto stabilito dagli articoli 20 e 21 della legge cantonale, sono ammessi i seguenti prolungamenti di
-orario:7)
+[6]
+orario:
 a) negozi di tabacchi ed edicole di giornali:
 apertura ammessa ﬁno alle ore 22.00 tanto nei giorni feriali quanto nelle domeniche e nei giorni festivi
 ufficiali;
@@ -133,20 +135,25 @@ e) negozi di articoli turistici e di ricordi:
 apertura ammessa ﬁno alle ore 20.00 tanto nei giorni feriali quanto nelle domeniche e nei giorni festivi
 ufficiali;
 f) altri generi di negozi (previsti dall’art. 21 cpv. 1 lett. a, b e c della legge cantonale):
-apertura ammessa fino alle ore 18.30 del sabato; 8)
+[7]
+apertura ammessa fino alle ore 18.30 del sabato;
 g) panettiere:
-apertura ammessa la domenica e nei giorni festivi ufficiali fino alle ore 12.00. 9)
+[8]
+apertura ammessa la domenica e nei giorni festivi ufficiali fino alle ore 12.00.
 Zone di confine
 a) delimitazione
-Art. 910)
+[9]
+Art. 9
 Sono considerate zone di conﬁne, secondo l’art. 22 della legge cantonale, i Comuni di
 Borgnone, Brissago, Caviano, Indemini, Monteggio, Ponte Tresa, Mendrisio, Coldrerio, Genestrerio,
 Balerna, Castel San Pietro, Chiasso, Morbio Inferiore, Caneggio, Cabbio, Vacallo, Sagno, Morbio
 Superiore, Bruzella, Muggio, Stabio, Novazzano, Ligornetto, Riva San Vitale, Meride, Arzo, Besazio,
 Tremona, Rancate, Capolago, Arogno, Brusino Arsizio e Lugano.
-
 b) prolungamento di orario
-Art. 1011) Nelle zone di conﬁne, in deroga a quanto stabilito dagli articoli 20 e 21 della legge cantonale,
+
+[10]
+Art. 10
+Nelle zone di conﬁne, in deroga a quanto stabilito dagli articoli 20 e 21 della legge cantonale,
 sono ammessi i seguenti prolungamenti d’orari:
 a) negozi di tabacchi, edicole di giornali e stazioni di vendita di carburanti, lubrificati e affini:
 apertura ammessa ﬁno alle ore 22.00 nei primi 5 giorni della settimana e ﬁno alle ore 23.00 al sabato,
@@ -172,7 +179,8 @@ cartoleria:
 ad autorizzazione rilasciata dal Dipartimento delle ﬁnanze e dell’economia su esplicita richiesta. In
 questo caso l’autorizzazione viene concessa la prima volta per un periodo di 6 mesi; potrà in seguito
 essere rinnovata di anno in anno, se l’attrattività economica dell’apertura domenicale verrà
-debitamente comprovata.12)
+[11]
+debitamente comprovata.
 CAPITOLO III
 Commissione cantonale del lavoro
 Supplenti
@@ -205,13 +213,14 @@ Per l’esame di questioni che concernono il regolamento delle condizioni di lav
 rami di attività, il presidente convoca alle sedute della Commissione i rappresentanti delle associazioni e dei
 gruppi professionali interessati degli imprenditori e dei lavoratori.
 Indennità
-Art. 1713)
+[12]
+Art. 17
 I membri della Commissione ricevono le diarie e le trasferte previste dal Regolamento
 concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti cantonali di nomina del
 Consiglio di Stato.
 CAPITOLO IV
-
 Norme finali
+
 Norme abrogative
 Art. 18
 Sono abrogati:
@@ -219,59 +228,46 @@ a) il decreto esecutivo in applicazione della legge sul lavoro dell’11 maggio 
 b) il regolamento sull’organizzazione della Commissione cantonale del lavoro, del 30 luglio 1969.
 Entrata in vigore
 Art. 19
-Il presente regolamento entra in vigore 14)con la pubblicazione nel Bollettino uﬃciale delle leggi e
-degli atti esecutivi.
+Il presente regolamento entra in vigore
+e degli atti esecutivi.
+
+[13]
+
+con la pubblicazione nel Bollettino uﬃciale delle leggi
 
 Pubblicato nel BU 1970, 27.
 
-Note:
-1)
-Art. modiﬁcato dal R 7.12.2004; in vigore dal 10.12.2004 - BU 2004, 443; precedenti modiﬁche:
-BU 1994, 198 e 657; BU 1999, 307.
-2)
+[1]
 
-Cpv. introdotto dal R 15.6.2004; in vigore dal 18.6.2004 - BU 2004, 261.
-
-3)
-Art. abrogato dal R 16.6.1999; in vigore dal 18.6.1999 - BU 1999, 150; precedente modiﬁca: BU
-1982, 266.
-4)
-Art. modiﬁcato dal R 30.1.2008; in vigore dal 1.1.2008 - BU 2008, 99; precedenti modiﬁche: BU
-1982, 266; BU 1994, 198; BU 2004, 443.
-5)
-
+Art. modiﬁcato dal R 24.9.2008; in vigore dal 26.9.2008 - BU 2008, 562; precedenti modiﬁche: BU 1994, 198 e
+657; BU 1999, 307; BU 2004, 261 e 443.
+[2]
+Art. abrogato dal R 16.6.1999; in vigore dal 18.6.1999 - BU 1999, 150; precedente modifica: BU 1982, 266.
+[3]
+Art. modiﬁcato dal R 30.1.2008; in vigore dal 1.1.2008 - BU 2008, 99; precedenti modiﬁche: BU 1982, 266; BU
+1994, 198; BU 2004, 443.
+[4]
 Art. abrogato dal DE 7.2.1984; in vigore dal 10.2.1984 - BU 1984, 57.
-
-6)
-
+[5]
 Art. modificato dal R 14.6.1994; in vigore dal 1.7.1994 - BU 1994, 198.
-
-7)
-
+[6]
 Frase modificata dal R 14.6.1994; in vigore dal 1.7.1994 - BU 1994, 198.
-
-8)
-
+[7]
 Lett. modificata dal R 14.7.1993; in vigore dal 16.7.1993 - BU 1993, 313.
-
-9)
-Lett. introdotta dal R 9.7.1996; in vigore dal 12.7.1996 - BU 1996, 211. Essa ha carattere
-transitorio e avrà effetto al più tardi fino all’entrata in vigore della nuova legge.
-10)
-Art. modiﬁcato dal R 7.12.2004; in vigore dal 10.12.2004 - BU 2004, 443; precedenti modiﬁche:
-BU 1994, 198 e 217; BU 1996, 85, 87 e 459; BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376;
-BU 2001, 389; BU 2002, 395; BU 2003, 419; BU 2004, 163.
-11)
-
+[8]
+Lett. introdotta dal R 9.7.1996; in vigore dal 12.7.1996 - BU 1996, 211. Essa ha carattere transitorio e avrà
+effetto al più tardi fino all’entrata in vigore della nuova legge.
+[9]
+Art. modiﬁcato dal R 7.12.2004; in vigore dal 10.12.2004 - BU 2004, 443; precedenti modiﬁche: BU 1994, 198
+e 217; BU 1996, 85, 87 e 459; BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376; BU 2001, 389; BU
+2002, 395; BU 2003, 419; BU 2004, 163.
+[10]
 Art. modificato dal R 14.6.1994; in vigore dal 1.7.1994 - BU 1994, 198.
-
-12)
-Lett. modiﬁcata dal R 3.4.1996; in vigore dal 5.4.1996 - BU 1996, 85; successive modiﬁche: BU
-1996, 459; BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376; BU 2001, 389; BU 2002, 395; BU
-2003, 419; BU 2004, 443.
-13)
-Art. modiﬁcato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 236; precedente modiﬁca: BU
-1997, 113.
-14)
-
+[11]
+Lett. modiﬁcata dal R 3.4.1996; in vigore dal 5.4.1996 - BU 1996, 85; successive modiﬁche: BU 1996, 459;
+BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376; BU 2001, 389; BU 2002, 395; BU 2003, 419; BU
+2004, 443.
+[12]
+Art. modificato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 236; precedente modifica: BU 1997, 113.
+[13]
 Entrata in vigore: 3 febbraio 1970 - BU 1970, 27.
