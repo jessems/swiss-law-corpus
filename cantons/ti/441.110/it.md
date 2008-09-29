@@ -3,274 +3,342 @@ jurisdiction: "TI"
 number: "441.110"
 title: "Regolamento della Legge delle biblioteche"
 lang: "it"
-version: "2003-11-25"
-source: "https://www.lexfind.ch/tolv/115647/it"
+version: "2008-09-30"
+source: "https://www.lexfind.ch/tolv/115670/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21170"
 format: "pdf"
 ---
 
 5.5.2.2.1
 Regolamento
-della Legge delle biblioteche1)
+della Legge delle biblioteche1
 (del 19 maggio 1993)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la Legge delle biblioteche dell’ 11 marzo 1991,
-d e c r e t a :
+richiamata la Legge delle biblioteche dell’11 marzo 1991,
+decreta:
 TITOLO I
 Generalità
 Gli istituti del SBT
-Art. 12)
-Il Consiglio di Stato stabilisce con risoluzione governativa l’ elenco delle biblioteche coordinate
-nel Sistema Bibliotecario Ticinese (SBT).
-Ammissione al SBT
-1L’ ammissione al SBT avviene tenuto conto della natura, della consistenza e dell’
-Art. 2
-organizzazione del patrimonio librario e documentario del richiedente nonché della sua disponibilità a
-mettere le proprie risorse al servizio del pubblico.
 2
-La domanda di ammissione è presentata al Consiglio di Stato per il tramite del Dipartimento dell’
-educazione, della cultura e dello sport (detto in seguito: Dipartimento).3)
-3Sono prioritariamente ammissibili le biblioteche che contribuiscono alla pubblica lettura o che forniscono
-apporti a nuovi settori dell’ informazione e della ricerca.
-4
-L’ adesione è regolamentata con una convenzione che contempla gli apporti e gli impegni specifici. 4)
-Accesso all’ informazione
+Art. 1
+Il Consiglio di Stato stabilisce con risoluzione governativa l’elenco delle biblioteche
+coordinate nel Sistema Bibliotecario Ticinese (SBT).
+Ammissione al SBT
+1L’ammissione al SBT avviene tenuto conto della natura, della consistenza e
+Art. 2
+dell’organizzazione del patrimonio librario e documentario del richiedente nonché della sua disponibilità
+a mettere le proprie risorse al servizio del pubblico.
+2La domanda di ammissione è presentata al Consiglio di Stato per il tramite del Dipartimento
+3
+dell’educazione, della cultura e dello sport (detto in seguito: Dipartimento).
+3Sono prioritariamente ammissibili le biblioteche che contribuiscono alla pubblica lettura o che
+forniscono apporti a nuovi settori dell’informazione e della ricerca.
+4L’adesione è regolamentata con una convenzione che contempla gli apporti e gli impegni specifici.4
+5Le biblioteche ammesse sono tenute a rispettare le regole comuni fissate dal SBT. 5
+Accesso all’informazione
 Art. 3
-L’ accesso all’ informazione bibliograﬁca e documentaria è adeguatamente favorito, in particolare
-con l’ organizzazione a libero accesso, compatibilmente con le esigenze della conservazione e della natura
-della biblioteca.
+L’accesso all’informazione bibliografica e documentaria è adeguatamente favorito, in
+particolare con l’organizzazione a libero accesso, compatibilmente con le esigenze della
+conservazione e della natura della biblioteca.
 TITOLO II
 Le biblioteche pubbliche
 Patrimonio bibliografico
-1Ciascuna biblioteca pubblica mette a disposizione opere di consultazione (come enciclopedie,
+6
+1Ciascuna bliblioteca pubblica mette a disposizione opere di consultazione (come
 Art. 4
-dizionari, repertori, cataloghi), fondi librari e documentari per le diverse discipline, secondo le caratteristiche
-di un istituto di cultura generale e di studio.
+enciclopedie, dizionari, repertori, cataloghi), fondi librari e documentari per le diverse discipline,
+secondo le caratteristiche di un istituto di cultura generale e di studio.
 2Si dota pure di un fondo per la promozione della pubblica lettura.
-3Persegue inoltre specializzazioni funzionali riferibili alla Classiﬁcazione decimale universale (CDU), come
-segue:
-a) Biblioteca cantonale di Bellinzona: Scienze sociali (CDU: 3); Geografia. Biografia. Storia (CDU): 9).
-b) Biblioteca cantonale di Locarno: Filosofia (CDU: 1); Musica (CDU: 7.8); Cinema (CDU: 7.7).
-c)
-Biblioteca cantonale di Lugano: Religione. Teologia (CDU: 2); Arti. Architettura (CDU: 7.1/7.6);
-Linguaggio. Filologia. Linguistica. Letteratura (CDU: 8), con particolare riferimento alla cultura italiana.
-d) Biblioteca cantonale di Mendrisio: Matematica. Scienze naturali (CDU: 5); Scienze applicate. Medicina.
-Tecnologia (CDU: 6).
+3Persegue inoltre specializzazioni funzionali riferibili alla Classificazione decimale, stabilite dal SBT.
+4Ogni biblioteca partecipa, nell’ambito della propria specializzazione, al prestito interbibliotecario fra i
+vari istituti del SBT.
 Collegio dei direttori
-1Il Collegio dei direttori coordina l’ attività delle biblioteche pubbliche cantonali, assicurando in
-Art. 5
-particolare la complementarità fra gli istituti.
-2La presidenza del Collegio è assunta a turno da uno dei suoi membri.
+1
+
+Titolo modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
 3
-Il presidente rappresenta il Collegio e ne organizza le sedute. 5)
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368; precdente modifica: BU 2002,
+195.
+4
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+5
+Cpv. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+6
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+2
+
+1
+
+7
+
+1Il Collegio dei direttori sovrintende al coordinamento delle biblioteche pubbliche cantonali,
+Art. 5
+assicurando in particolare la complementarità fra gli istituti.
+2La presidenza del Collegio è assunta da uno dei suoi membri.
+3Il presidente rappresenta il Collegio e ne organizza le sedute.
+
 TITOLO III
 Le biblioteche specializzate e le biblioteche scolastiche
-
 Basi legali
 Art. 6
-Disposizioni legislative o esecutive speciﬁche deﬁniscono le caratteristiche del patrimonio librario
-e documentario delle biblioteche specializzate e di quelle scolastiche, la loro organizzazione e il loro
-funzionamento.
+Disposizioni legislative o esecutive specifiche definiscono le caratteristiche del patrimonio
+librario e documentario delle biblioteche specializzate e di quelle scolastiche, la loro organizzazione e il
+loro funzionamento.
 TITOLO IV
 I servizi delle biblioteche pubbliche
 Generalità
-1Le persone residenti in Svizzera possono far capo a tutti i servizi delle biblioteche pubbliche del
+1Le persone residenti in Svizzera possono far capo a tutti i servizi delle biblioteche
 Art. 7
-Cantone; la direzione dell’ istituto può estendere l’ accesso ai servizi anche a persone residenti all’ estero.
-2Per accedere ai beni e servizi della biblioteca l’ utente deve declinare le proprie generalità; per il prestito
-egli deve essere in possesso della tessera di lettore, valida per tutte le biblioteche pubbliche cantonali.
+pubbliche del Cantone; la direzione dell’istituto può estendere l’accesso ai servizi anche a persone
+residenti all’estero.
+2Per accedere ai beni e servizi della biblioteca l’utente deve essere in possesso della tessera di lettore
+8
+valida per tutte le biblioteche del SBT.
 Gratuità e costi del servizio
-1La consultazione e il prestito di libri e riviste di proprietà delle biblioteche cantonali sono gratuiti.
+1La consultazione e il prestito di libri e riviste di proprietà delle biblioteche cantonali sono
 Art. 8
-2
-Possono essere soggette a contributi finanziari le altre prestazioni, in particolare:
+gratuiti.
+2Possono essere soggette a contributi finanziari le altre prestazioni, in particolare:
 a) il prestito di materiale audiovisivo;
 b) la consultazione di banche dati;
-c)
-il prestito interbibliotecario con istituti al di fuori del Cantone, secondo gli accordi stabiliti in sede
+c) il prestito interbibliotecario con istituti al di fuori del Cantone, secondo gli accordi stabiliti in sede
 nazionale e internazionale;
-d) la riproduzione di documenti. 6)
-3Il Dipartimento ﬁssa l’ importo di questi contributi, il prezzo della tessera di lettore e le modalità della
-riscossione.
+9
+d) la riproduzione di documenti.
+3Il Dipartimento fissa l’importo dei contributi e delle tasse di ritardo, il prezzo della tessera di lettore e le
+10
+modalità della riscossione.
 Prestito
-1Il Regolamento di ogni istituto stabilisce l’ organizzazione del prestito.
+11
+1Il Regolamento di ogni istituto stabilisce l’organizzazione del prestito, tenendo presente i
 Art. 9
+criteri generali fissati dal SBT.
 2La direzione della biblioteca decide sulle opere escluse dal prestito.
-3Il prestito dura normalmente un mese ed è rinnovabile secondo le possibilità delle singole sedi; la direzione
-può, in casi particolari, limitarne la durata.
-4Il prestito è personale; l’ utente è responsabile dei beni che gli sono affidati.
+3Il prestito dura normalmente un mese ed è rinnovabile secondo i criteri generali fissati dal SBT; la
+direzione può, in casi particolari, limitarne la durata.
+4Il prestito è personale; l’utente è responsabile dei beni che gli sono affidati.
 Sanzioni
-1In caso di intempestiva o mancata restituzione del materiale prestato, la direzione dell’ istituto
+1In caso di intempestiva o mancata restituzione del materiale prestato, la direzione
 Art. 10
-applica i seguenti provvedimenti:
-a) la rifusione delle spese di richiamo;
-b) la sospensione a tempo determinato del prestito;
-c) la revoca della tessera di lettore.
-2In caso di danneggiamento o di perdita del materiale, l’ utente è tenuto al risarcimento.
+dell’istituto applica i seguenti provvedimenti:
+a) l’applicazione della tassa di ritardo;
+12
+b) la revoca della tessera di lettore e l’esclusione a tempo indeterminato dal prestito SBT.
+2In caso di danneggiamento o di perdita del materiale, l’utente è tenuto al risarcimento.
+7
+
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569; precedente modifica: BU 2003,
+368.
+8
+Cpv. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+9
+Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+10
+Cpv. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+11
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+12
+Cpv. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+
+2
+
 TITOLO V
-L’ organizzazione delle biblioteche pubbliche
+L’organizzazione delle biblioteche pubbliche
 Regolamento di sede
+13
 Art. 11
 Ogni biblioteca è dotata di un proprio regolamento che contempla:
-a) la struttura organizzativa dell’ istituto;
-b) le modalità d’ uso della biblioteca;
-c) gli orari d’ apertura;
-d) le norme per la consultazione, il prestito, i contributi finanziari richiesti e le sanzioni applicabili.
+a) la struttura organizzativa dell’istituto;
+b) le modalità d’uso della biblioteca;
+c) gli orari d’apertura.
 Organizzazione
-1L’ organigramma della biblioteca, tenuto conto delle diverse tipologie e situazioni locali, di regola
+1L’organigramma della biblioteca, tenuto conto delle diverse tipologie e situazioni locali, di
 Art. 12
-comprende: un direttore, bibliotecari e documentaristi diplomati, assistenti di biblioteca, personale tecnico e
-personale amministrativo.
-2Per speciali fondi e servizi, all’ istituto può essere assegnato personale qualificato ad hoc.
-3 7)
-…
+regola comprende: un direttore, bibliotecari e documentaristi diplomati, assistenti di biblioteca,
+personale tecnico e personale amministrativo.
+2Per speciali fondi e servizi, all’istituto può essere assegnato personale qualificato ad hoc.
+3…14
+4La responsabilità operativa di un istituto può essere affidata a un responsabile di sede, che opera
+15
+sotto la direzione di un altro istituto cantonale.
 Direttore
-1
+1Al direttore spetta la conduzione generale dell’istituto nei suoi aspetti culturale, tecnico e
 Art. 13
-Al direttore spetta la conduzione generale dell’ istituto nei suoi aspetti culturale, tecnico e
-amministrativo.8)
+16
+amministrativo.
 2In particolare sono di sua competenza:
+a) la conservazione e l’accrescimento del patrimonio librario e documentario;
+b) l’informazione al pubblico;
+17
+c) …
+d) la cura delle attività della biblioteca in rapporto al SBT;
+e) la promozione dell’attività culturale.
+18
 
-a)
-b)
-c)
-d)
-e)
-
-la conservazione e l’ accrescimento del patrimonio librario e documentario;
-l’ informazione al pubblico;
-…9)
-la cura delle attività della biblioteca in rapporto al SBT;
-la promozione dell’ attività culturale.
-
+Art. 13a Il responsabile di sede ha i seguenti compiti:
+a) garantire il funzionamento del servizio all’utenza, conformemente alle direttive del SBT;
+b) provvedere alla gestione corrente del personale;
+c) provvedere, con il consenso del Direttore, alla gestione dei crediti assegnati all’istituto, alla
+conservazione e all’accrescimento del patrimonio librario e documentario dell’istituto;
+d) promuovere l’attività culturale della biblioteca;
+e) curare l’applicazione del Regolamento di sede;
+f) sottoporre per approvazione al direttore responsabile la programmazione annuale delle attività, il
+preventivo e un rapporto di gestione con l’indicazione delle attività svolte e della contabilizzazione
+dei crediti assegnati.
 Commissione esterna di consulenza
-1La Commissione esterna di consulenza è nominata dal Consiglio di Stato per un quadriennio;
+19
+1La Commissione esterna di consulenza, laddove è richiesta la sua istituzione, è nominata
 Art. 14
-essa è composta di un numero di membri variante da 5 a 7.
-2Essa è convocata almeno due volte all’ anno dal direttore, il quale ne presiede le sedute.
-3La Commissione presta consulenza al direttore in particolare nella politica degli acquisti e negli
-orientamenti dell’ attività culturale.
+dal Consiglio di Stato per un quadriennio; essa è composta di un numero di membri variante da 5 a 7.
+2Essa è convocata dal direttore, il quale ne presiede le sedute.
+3La Commissione presta consulenza al direttore in particolare nella politica delle acquisizioni e negli
+orientamenti dell’attività culturale.
 Commissioni speciali
 Art. 15
 Per la valorizzazione dei fondi speciali il Consiglio di Stato può istituire commissioni ad hoc.
+13
+
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+15
+Cpv. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+16
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+17
+Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+18
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+19
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+14
+
+3
+
 TITOLO VI
 Donazione e scarto
 Donazioni
-1Il Consiglio di Stato decide l’ accettazione delle donazioni e ne determina la destinazione previo
+1Il Consiglio di Stato decide l’accettazione delle donazioni e ne determina la destinazione
 Art. 16
-accertamento della qualità, della consistenza, degli oneri e dei vantaggi.
-2Per donazioni non vincolanti e non destinate a incidere sui costi complessivi o a condizionare la politica
-dell’ istituto, la decisione di accettazione è di competenza del direttore della biblioteca.
+previo accertamento della qualità, della consistenza, degli oneri e dei vantaggi.
+2Per donazioni non vincolanti e non destinate a incidere sui costi complessivi o a condizionare la
+politica dell’istituto, la decisione di accettazione è di competenza del direttore della biblioteca.
 Scarto
 Art. 17
-Il direttore della biblioteca è delegato a provvedere al normale sfoltimento dei fondi di libri e di
-documenti non librari, mediante, vendita, donazione o di distruzione.
+Il direttore della biblioteca è delegato a provvedere al normale sfoltimento dei fondi di libri e
+di documenti non librari, mediante, vendita, donazione o di distruzione.
+20
+
+Art. 17a Al Sistema bibliotecario ticinese è affidato il compito di gestione dell’area dell’informazione
+e della documentazione.
+In particolare esso provvede a:
+a) implementare, coordinare e aggiornare i programmi informatici per le biblioteche del SBT;
+b) coordinare e razionalizzare, definendone le norme, i servizi bibliotecari offerti dal SBT, nonché il
+loro potenziamento nelle differenti regioni;
+c) partecipare ai collegamenti nazionali e internazionali;
+d) definire le necessità di formazione e di aggiornamento professionale del personale delle
+biblioteche e predisporre le modalità di intervento;
+e) provvedere alla raccolta dei dati statistici del SBT;
+f) provvedere al collegamento dell’informazione verso l’esterno e l’interno, in particolare su internet;
+g) sviluppare nuovi programmi nel campo della digitalizzazione e della didattica;
+h) preavvisare all’autorità superiore le donazioni importanti.
 TITOLO VII
 Il sistema bibliotecario ticinese
 Automazione
-1
-Art.1810)
-Nell’ ambito dell’ automazione l’ adesione al SBT comporta l’ uso di un medesimo applicativo,
+21
+1Nell’ambito dell’automazione l’adesione al SBT comporta l’uso di un medesimo applicativo,
+Art. 18
 nonché la partecipazione al catalogo automatizzato gestito attraverso la Direzione SBT.
-2
-Eventuali eccezioni, se giustificate, sono regolate nell’ ambito delle convenzioni di adesione.
+2Eventuali eccezioni, se giustificate, sono regolate nell’ambito delle convenzioni di adesione.
 Documentazione regionale ticinese
+22
 Art. 19
-Il catalogo automatizzato della Documentazione Regionale Ticinese (DRT) è realizzato nell’
-ambito del progetto di automazione; esso contiene i riferimenti bibliograﬁci e le informazioni sui contenuti e
-sulla reperibilità del materiale documentario che si riferisce al Ticino.
+Il catalogo automatizzato della Documentazione Regionale Ticinese (DRT) è realizzato
+nell’ambito del progetto di automazione del SBT; esso contiene i riferimenti bibliografici e le
+informazioni sui contenuti e sulla reperibilità del materiale documentario che si riferisce al Ticino.
+23
+
+Art. 19a 1L’archivio dei quotidiani e dei periodici è realizzato in digitale, nell’ambito del progetto di
+automazione del SBT.
+2I rapporti con gli editori e con altri enti sono regolamentati da un’apposita convenzione.
 Formazione
-Art. 2011) Il Consiglio di Stato può istituire corsi di formazione e di aggiornamento per il personale delle
-biblioteche.
+24
+Art. 20
+Il Consiglio di Stato può istituire corsi di formazione e di aggiornamento per il personale
+delle biblioteche.
 Direzione del SBT
-1Il Collegio dei direttori delle biblioteche pubbliche cantonali costituisce la direzione del SBT.
+
+20
+
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+22
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+23
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+24
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+21
+
+4
+
+25
+
+1Il Collegio dei direttori delle biblioteche pubbliche cantonali preavvisa all’Autorità superiore
 Art. 21
-2All’ interno della direzione del SBT il presidente assume compiti di coordinamento e di rappresentanza; ai
-singoli membri è delegata la responsabilità della gestione del progetto di automazione, della realizzazione
-del DRT e dei corsi di formazione e di aggiornamento professionale.
+la nomina di un Direttore SBT, avente la funzione di dirigere e coordinare l’area dell’informazione e
+della comunicazione del SBT.
+2Il Collegio dei direttori sovrintende all’operato del Direttore SBT.
+26
+
+Art 21a
+Il Direttore SBT provvede a:
+a) assolvere i compiti del SBT, indicati all’Art. 17 a;
+b) coordinare l’attività biblioteconomica delle biblioteche pubbliche cantonali;
+c) coordinare l’attività dei Gruppi di lavoro, di cui all’Art. 22;
+d) decidere sulle proposte di formazione e di aggiornamento professionale del personale di
+biblioteca;
+e) gestire i crediti assegnati al Sbt;
+f) informare il Collegio dei direttori sulla gestione dell’area dell’informazione e della documentazione;
+g) proporre eventuali modifiche di regolamento.
 Gruppi di lavoro
-1Il Consiglio di Stato istituisce i seguenti gruppi di lavoro, presieduti dal delegato della direzione
+27
 Art. 22
-del SBT:
-a) Gruppo dell’ automazione delle biblioteche, con il compito di realizzare il sistema automatizzato delle
-biblioteche del Cantone e di assicurarne la manutenzione e lo sviluppo;
-b)
-Gruppo della Documentazione Regionale Ticinese, con il compito di curare l’ attuazione e l’
-aggiornamento del catalogo automatizzato della DRT; il direttore dell’ Archivio cantonale o un suo
-delegato è membro di diritto del gruppo;
-c)
-Gruppo della formazione dei bibliotecari, con il compito di organizzare e gestire la formazione e l’
-aggiornamento professionale del personale di biblioteca.
-2
-
-2
-
-…12)
-
+Il Consiglio di Stato istituisce i seguenti gruppi di lavoro, presieduti dal Direttore Sbt:
+a) L’Equipe centrale (Equipe SBT), composta da un bibliotecario del sistema e da un informatico,
+avente il compito di gestire il sistema automatizzato delle biblioteche del Cantone, di assicurarne
+la manutenzione e lo sviluppo e di implementare nuovi programmi informatici e statistici. Per la
+gestione delle attrezzature informatiche presenti nei vari istituti, essa si avvale dei servizi del
+Centro Sistemi Informatici (CSI) dello Stato.
+b) Il Gruppo della formazione e dell’aggiornamento (GFA), composto da 5 bibliotecari, avente il
+compito di sottoporre alla Direzione del Sbt le proposte di formazione e di aggiornamento
+professionale del personale di biblioteca.
 Conferenza dei rappresentanti
-1La Conferenza dei rappresentanti delle biblioteche che compongono il SBT si organizza con
+1La Conferenza dei rappresentanti delle biblioteche che compongono il SBT si organizza
 Art. 23
-deliberazioni proprie.
-2I costi della partecipazione ai lavori della Conferenza sono assunti dalle singole istituzioni rappresentate; il
-Cantone si assume i costi di segreteria.
+con deliberazioni proprie.
+2I costi della partecipazione ai lavori della Conferenza sono assunti dalle singole istituzioni
+rappresentate; il Cantone si assume i costi di segreteria.
 TITOLO VIII
 Disposizioni finali
 Entrata in vigore
 Art. 24
-Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.13)
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+28
+ed entra immediatamente in vigore.
 
 Pubblicato nel BU 1993, 207.
 
-Note:
-1)
+25
 
-Titolo modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-2)
-
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-3)
-Cpv. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368; precdente modiﬁca:
-BU 2002, 195.
-4)
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-5)
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-6)
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-7)
-
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-8)
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-9)
-
-Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-10)
-
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-11)
-
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-12)
-
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-
-13)
-
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+27
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569 - precedente modifica: BU 2003,
+368.
+28
 Entrata in vigore: 25 maggio 1993 - BU 1993, 207.
+26
+
+5
