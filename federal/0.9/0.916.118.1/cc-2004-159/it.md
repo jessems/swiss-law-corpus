@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/159"
 title: "Accordo internazionale del 2001 sul cacao del 2 marzo 2001 (con allegati)"
 lang: "it"
-version: "2006-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20060309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20060309-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,15 @@ format: "pdf"
 
 Traduzione1
 
-Accordo internazionale del 2001 sul cacao
+Accordo internazionale del 2001
+sul cacao
 Concluso a Ginevra il 2 marzo 2001
 Approvato dall’Assemblea federale il 19 marzo 20032
 Ratificato dalla Svizzera con strumento depositato il 3 giugno 2003
 Entrato in vigore per la Svizzera a titolo provvisorio il 1° ottobre 2003
 Entrato in vigore per la Svizzera a titolo definitivo il 2 novembre 20053
 
-(Stato 6 giugno 2006)
+(Stato 1° ottobre 2008)
 
 Capitolo I
 Obiettivi
@@ -134,14 +135,13 @@ sono ritenuti eccezionali, prodotto nei Paesi elencati nell’allegato C del pre
 11. per Paese importatore o membro importatore si intendono, rispettivamente,
 un Paese o un membro le cui importazioni di cacao, convertite in equivalente
 cacao in grani, superano le esportazioni;
-
+12. per membro s’intende una Parte contraente secondo la definizione di cui sopra;
 2
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
-12. per membro s’intende una Parte contraente secondo la definizione di cui sopra;
 13. per Organizzazione s’intende l’Organizzazione internazionale del cacao di
 cui all’articolo 5;
 14. per settore privato si intendono tutti gli operatori del settore privato le cui
@@ -232,7 +232,7 @@ il Direttore esecutivo e gli altri membri del personale.
 
 [RU 1973 1405]
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -301,13 +301,14 @@ raccomandazione di modifiche ai membri conformemente all’articolo 64.
 4. Il Consiglio può, con votazione speciale, decidere di aggiungere altre eccezioni al
 paragrafo 3 di cui sopra. Può revocare una delega di poteri mediante una decisione
 presa anch’essa con votazione speciale.
-5. Il Consiglio adotta, con votazione speciale, i regolamenti necessari all’applicazione delle disposizioni del presente Accordo e compatibili con le medesime, in
+
 5
 
 0.916.118.1
 
 Agricoltura
 
+5. Il Consiglio adotta, con votazione speciale, i regolamenti necessari all’applicazione delle disposizioni del presente Accordo e compatibili con le medesime, in
 particolare il suo regolamento interno e quello dei suoi comitati, il regolamento
 finanziario e il regolamento del personale dell’Organizzazione. Nel suo regolamento
 interno può definire una procedura che gli consenta di prendere decisioni su questioni specifiche senza doversi riunire.
@@ -356,10 +357,9 @@ dal Direttore esecutivo, ai fini degli articoli 23 e 60.
 4. Le sessioni si svolgono presso la sede dell’Organizzazione, a meno che il Consiglio non decida diversamente con votazione speciale. Se il Consiglio si riunisce, su
 invito di un membro, in un luogo diverso dalla sede dell’Organizzazione, le spese
 supplementari che ne derivano sono a carico del membro suddetto.
-
 6
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 Art. 10
 
@@ -460,7 +460,7 @@ dei suoi programmi di lavoro.
 
 8
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -559,7 +559,7 @@ c)
 
 studia e raccomanda i bilanci amministrativi annuali;
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -659,7 +659,7 @@ si trovano nel territorio del Regno Unito di Gran Bretagna e Irlanda del Nord pe
 esercitare le loro funzioni, continuano a essere disciplinati dall’Accordo relativo alla
 12
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -705,18 +705,18 @@ interessati.
 5. Se le finanze dell’Organizzazione sono o sembrano insufficienti per finanziare le
 spese del resto dell’anno cacao, il Direttore esecutivo indice una sessione straordinaria del Consiglio entro venti giorni lavorativi, a meno che non sia già prevista una
 riunione entro trenta giorni civili.
+
+13
+
+0.916.118.1
 Art. 24
+
+Agricoltura
 
 Responsabilità dei membri
 
 Le responsabilità di un membro nei confronti del Consiglio e degli altri membri si
 limitano agli obblighi inerenti ai contributi espressamente previsti nel presente
-13
-
-0.916.118.1
-
-Agricoltura
-
 Accordo. Si considera che i terzi che trattano con il Consiglio siano al corrente delle
 disposizioni del presente Accordo relative ai poteri del Consiglio e agli obblighi dei
 membri, segnatamente l’articolo 7 paragrafo 2 e il primo periodo del presente articolo.
@@ -753,16 +753,16 @@ dopo che il Consiglio ha fissato la loro quota, un membro non ha versato integra
 di effettuare al più presto il pagamento. Se, trascorsi due mesi dalla data della richiesta del Direttore esecutivo, il contributo non è stato versato, il membro viene sospeso
 dal diritto di voto al Consiglio e al Comitato esecutivo fino al versamento integrale
 del contributo, a meno che il Consiglio non decida altrimenti.
-4. Un membro i cui diritti di voto siano stati sospesi conformemente al paragrafo 3
-del presente articolo non può essere privato di altri diritti né dispensato dagli obblighi che gli impone il presente Accordo, a meno che il Consiglio non decida altrimenti con votazione speciale. Il membro è comunque tenuto a versare il suo contri-
 
 14
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
-buto e ad adempiere a tutti gli altri obblighi finanziari derivanti dal presente Accordo.
+4. Un membro i cui diritti di voto siano stati sospesi conformemente al paragrafo 3
+del presente articolo non può essere privato di altri diritti né dispensato dagli obblighi che gli impone il presente Accordo, a meno che il Consiglio non decida altrimenti con votazione speciale. Il membro è comunque tenuto a versare il suo contributo e ad adempiere a tutti gli altri obblighi finanziari derivanti dal presente
+Accordo.
 5. Il Consiglio riconsidera la questione della partecipazione di qualsiasi membro in
 ritardo di due anni nel pagamento dei contributi e può decidere, con votazione
 speciale, di revocargli i diritti conferiti dalla qualità di membro e/o di non prenderlo
@@ -797,18 +797,19 @@ prodotti di base al fine di contribuire alla preparazione e al finanziamento dei
 nonché con istituti di finanziamento multilaterali e bilaterali al fine di ottenere il
 finanziamento dei programmi e dei progetti che rivestono interesse per l’economia
 del cacao, a seconda delle necessità.
+
+15
+
+0.916.118.1
+
+Agricoltura
+
 3. In nessun caso, l’Organizzazione assume obblighi finanziari legati ai progetti, né
 a nome proprio né a nome dei suoi membri. Nessun membro dell’Organizzazione
 può essere considerato responsabile, in virtù della sua appartenenza alla stessa, di
 debiti contratti o prestiti concessi da un altro membro o da qualsiasi altro organo in
 relazione a tali progetti.
-
-15
-
-0.916.118.1
 Art. 29
-
-Agricoltura
 
 Ruolo dell’Organizzazione per quanto riguarda i progetti
 
@@ -861,17 +862,18 @@ altre associazioni o istituti del settore privato che hanno un interesse
 nell’economia del cacao.
 
 2. Tali esperti agiscono a titolo personale o per conto delle loro rispettive associazioni.
+
+16
+
+Cacao. Acc. del 2001
+
+0.916.118.1
+
 3. I membri dell’Organizzazione vi possono partecipare in veste di osservatori.
 4. La Commissione è composta di sette membri originari di Paesi esportatori e di
 sette membri originari di Paesi importatori, secondo la definizione del paragrafo 1
 del presente articolo, designati dal Consiglio ogni due anni cacao. I membri possono
 designare uno o più consiglieri e supplenti. Alla luce dell’esperienza della Commissione, il Consiglio può aumentare il numero di membri della Commissione.
-16
-
-Cacao - Acc. del 2001
-
-0.916.118.1
-
 5. La Commissione può anche invitare a partecipare ai suoi lavori esperti o personalità del settore pubblico e privato noti per le loro competenze in uno dei settori di
 attività.
 6. Il Presidente della Commissione viene scelto tra i membri della Commissione. La
@@ -921,7 +923,6 @@ in questione.
 3. Il Presidente della Commissione redige l’ordine del giorno delle sue riunioni in
 concertazione con il Direttore esecutivo.
 4. La Commissione riferisce regolarmente al Consiglio sui suoi lavori.
-
 17
 
 0.916.118.1
@@ -968,7 +969,7 @@ ai membri sulla base di detta valutazione.
 
 18
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 Art. 35
 
@@ -1065,7 +1066,7 @@ e lo sviluppo (UNCED) il 14 giugno 1992.
 
 20
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -1172,7 +1173,7 @@ Il Consiglio pubblica una relazione annuale.
 
 22
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -1272,7 +1273,7 @@ iii) un Presidente scelto all’unanimità dalle quattro persone designate confo
 Presidente del Consiglio.
 I cittadini dei membri possono far parte del gruppo consultivo ad hoc.
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -1385,7 +1386,7 @@ depositare il suo strumento, può notificare in qualsiasi momento al depositario
 [RU 1996 61, 1999 1697, 2002 2594]
 [RU 1996 61, 1999 1697, 2002 2594]
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
@@ -1483,14 +1484,15 @@ paragrafo 4 del presente articolo.
 speciale, di avviare nuove trattative affinché il nuovo Accordo negoziato possa
 entrare in vigore alla fine del quinto anno cacao di cui al paragrafo 1 del presente
 articolo, o alla fine dell’eventuale periodo di proroga deciso dal Consiglio conformemente al paragrafo 3 del presente articolo.
-3. Il Consiglio può, con votazione speciale, prorogare totalmente o parzialmente il
-presente Accordo per due periodi non superiori a due anni cacao ciascuno. Il Consiglio notifica la proroga al depositario.
+
 28
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 0.916.118.1
 
+3. Il Consiglio può, con votazione speciale, prorogare totalmente o parzialmente il
+presente Accordo per due periodi non superiori a due anni cacao ciascuno. Il Consiglio notifica la proroga al depositario.8
 4. Il Consiglio può decidere in qualsiasi momento, con votazione speciale, di metter
 fine al presente Accordo, che cessa di applicarsi alla data stabilita dal Consiglio.
 Rimane inteso che gli obblighi assunti dai membri a norma dell’articolo 26 sussistono fintantoché non sono stati adempiuti gli impegni finanziari relativi al funzionamento del presente Accordo. Il Consiglio notifica la decisione al depositario.
@@ -1523,6 +1525,17 @@ copia della modifica al depositario, a cui fornisce anche le informazioni necess
 per stabilire se il numero delle notifiche di accettazione ricevute è sufficiente per
 l’entrata in vigore della modifica.
 
+8
+
+Prorogato fino al 30 set. 2010 dalla Dec. del Consiglio internazionale del cacao
+dei 16/17 gen. 2008 (RU 2008 4019).
+
+29
+
+0.916.118.1
+
+Agricoltura
+
 Capitolo XVII
 Disposizioni supplementari e transitorie
 Art. 65
@@ -1531,18 +1544,12 @@ Fondo di riserva speciale
 
 1. Viene istituito un Fondo di riserva speciale, che servirà unicamente a far fronte
 alle spese di liquidazione dell’Organizzazione eventualmente necessarie. Il Consiglio decide sull’impiego degli interessi percepiti su tale Fondo.
-29
-
-0.916.118.1
-
-Agricoltura
-
-2. L’importo del Fondo di riserva speciale, fissato dal Consiglio ai sensi dell’Accordo internazionale del 19938 sul cacao, sarà trasferito al presente Accordo in virtù
+2. L’importo del Fondo di riserva speciale, fissato dal Consiglio ai sensi dell’Accordo internazionale del 19939 sul cacao, sarà trasferito al presente Accordo in virtù
 del paragrafo 1.
-3. I membri che non hanno aderito all’Accordo internazionale del 19939 sul cacao e
-che aderiscono al presente Accordo devono fornire un contributo al Fondo di riserva
-speciale. Il contributo di tali membri è fissato dal Consiglio in funzione del numero
-di voti che essi detengono.
+3. I membri che non hanno aderito all’Accordo internazionale del 199310 sul cacao
+e che aderiscono al presente Accordo devono fornire un contributo al Fondo di
+riserva speciale. Il contributo di tali membri è fissato dal Consiglio in funzione del
+numero di voti che essi detengono.
 Art. 66
 
 Altre disposizioni supplementari e transitorie
@@ -1556,8 +1563,8 @@ precisato che scadono a tale data, rimarranno applicabili a meno che non vengano
 modificate dalle disposizioni del presente Accordo.
 (Seguono le firme)
 
-8
 9
+10
 
 30
 
@@ -1566,9 +1573,7 @@ modificate dalle disposizioni del presente Accordo.
 
 0.916.118.1
 
-Cacao - Acc. del 2001
-
-Allegati
+Cacao. Acc. del 2001
 
 Allegato A
 
@@ -1621,6 +1626,7 @@ Congo
 Giamaica
 Colombia
 Trinidad e Tobago
+Gabon
 
 Quota
 in %
@@ -1764,6 +1770,7 @@ m
 1 248
 5 567
 809
+700
 
 3 187
 1 679
@@ -1776,6 +1783,7 @@ m
 1 034
 804
 973
+542
 
 2 482
 2 766
@@ -1788,6 +1796,7 @@ m
 496
 –3 809
 615
+668
 
 2 507
 2 394
@@ -1800,6 +1809,7 @@ m
 926
 854
 799
+637
 
 0,10
 0,10
@@ -1812,7 +1822,9 @@ m
 0,04
 0,03
 0,03
+0,03
 
+m
 m
 m
 m
@@ -1836,7 +1848,6 @@ Media su tre anni
 
 (mia di ton)
 
-Gabon
 Cuba
 Dominica
 Nicaragua
@@ -1849,12 +1860,9 @@ Totalec
 
 m
 
-m
-
 Quota
 in %
 
-700
 387
 230
 98
@@ -1864,7 +1872,6 @@ in %
 1
 7
 
-542
 466
 165
 49
@@ -1874,7 +1881,6 @@ in %
 22
 2
 
-668
 180
 100
 159
@@ -1884,7 +1890,6 @@ in %
 2
 –
 
-637
 344
 165
 102
@@ -1894,7 +1899,6 @@ in %
 8
 3
 
-0,03
 0,01
 0,01
 –
@@ -1926,13 +1930,13 @@ Elenco limitato ai Paesi che hanno esportato singolarmente cacao nel corso del p
 c
 Dato che le cifre sono arrotondate, il loro totale non corrisponde sempre alla somma
 esatta degli elementi.
-m Membro dell’Accordo internazionale del 199310 sul cacao, al 31 gennaio 2001.
+m Membro dell’Accordo internazionale del 199311 sul cacao, al 31 gennaio 2001.
 –
 Quantità nulla, trascurabile o inferiore all’unità utilizzata.
 Fonte: Organizzazione internazionale del cacao, Bollettino trimestrale delle statistiche
 del cacao, vol. XXVII, n. 1, anno cacao 2000/2001.
 
-10
+11
 
 32
 
@@ -1940,7 +1944,7 @@ del cacao, vol. XXVII, n. 1, anno cacao 2000/2001.
 
 0.916.118.1
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 Allegato B
 
@@ -1993,7 +1997,6 @@ Repubblica di Corea
 Finlandia
 Grecia
 Cile
-Norvegia
 
 m
 m
@@ -2014,7 +2017,6 @@ m
 m
 m
 
-m
 m
 m
 m
@@ -2053,7 +2055,6 @@ m
 12 110
 6 863
 9 622
-9 349
 
 Quota
 in %
@@ -2092,7 +2093,6 @@ in %
 11 020
 14 065
 11 004
-8 755
 
 652 266
 364 642
@@ -2128,7 +2128,6 @@ in %
 10 147
 12 124
 9 972
-9 225
 
 642 732
 421 261
@@ -2164,7 +2163,6 @@ in %
 11 092
 11 017
 10 199
-9 110
 
 19,20
 12,59
@@ -2200,7 +2198,6 @@ in %
 0,33
 0,33
 0,30
-0,27
 
 33
 
@@ -2221,6 +2218,8 @@ Media su tre anni
 
 (mia di ton)
 
+Norvegia
+m
 Romania
 Nuova Zelanda
 Slovacchia
@@ -2262,13 +2261,13 @@ Bolivia
 Sri Lankac
 Uzbekistan
 Zimbabwe
-Jamahiriya Araba Libica
 
 34
 
 Quota
 in %
 
+9 349
 8 943
 8 585
 8 846
@@ -2295,6 +2294,7 @@ in %
 873
 1 343
 
+8 755
 9 226
 8 322
 9 080
@@ -2321,6 +2321,7 @@ in %
 1 079
 819
 
+9 225
 8 194
 9 231
 8 176
@@ -2347,6 +2348,7 @@ in %
 1 433
 801
 
+9 110
 8 788
 8 713
 8 701
@@ -2373,6 +2375,7 @@ in %
 1 128
 988
 
+0,27
 0,26
 0,26
 0,26
@@ -2411,7 +2414,6 @@ in %
 176
 87
 54
-59
 
 1 114
 965
@@ -2425,7 +2427,6 @@ in %
 302
 133
 141
-42
 
 960
 602
@@ -2439,7 +2440,6 @@ in %
 355
 173
 142
-224
 
 907
 727
@@ -2453,7 +2453,6 @@ in %
 278
 131
 112
-108
 
 0,03
 0,02
@@ -2467,11 +2466,10 @@ in %
 0,01
 –
 –
-–
 
 0.916.118.1
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
 Paese o territoriob
 
@@ -2486,6 +2484,7 @@ Media su tre anni
 
 (mia di ton)
 
+Jamahiriya Araba Libica
 Albania
 Guatemalac
 Bosnia-Erzegovina
@@ -2500,6 +2499,7 @@ Totaled
 Quota
 in %
 
+59
 83
 –29
 116
@@ -2510,6 +2510,7 @@ in %
 13
 12
 
+42
 116
 –38
 53
@@ -2520,6 +2521,7 @@ in %
 5
 9
 
+224
 122
 376
 135
@@ -2530,6 +2532,7 @@ in %
 18
 5
 
+108
 107
 103
 101
@@ -2540,6 +2543,7 @@ in %
 12
 9
 
+–
 –
 –
 –
@@ -2574,13 +2578,13 @@ Paese che può essere considerato un Paese esportatore.
 d
 Dato che le cifre sono arrotondate, il loro totale non corrisponde sempre alla somma
 esatta degli elementi.
-m Membro dell’Accordo internazionale del 199311 sul cacao, al 31 gennaio 2001.
+m Membro dell’Accordo internazionale del 199312 sul cacao, al 31 gennaio 2001.
 –
 Quantità nulla, trascurabile o inferiore all’unità utilizzata.
 Fonte: Organizzazione internazionale del cacao, Bollettino trimestrale delle statistiche
 del cacao, vol. XXVII, n. 1, anno cacao 2000/2001.
 
-11
+12
 
 [RU 1996 61, 1999 1697, 2002 2594]
 
@@ -2617,9 +2621,9 @@ Venezuela
 
 0.916.118.1
 
-Cacao - Acc. del 2001
+Cacao. Acc. del 2001
 
-Campo d’applicazione il 9 marzo 200612
+Campo d’applicazione il 9 marzo 200613
 Stati partecipanti
 
 Ratifica
@@ -2665,6 +2669,7 @@ Sloveniaa b
 Spagnaa b
 Sveziaa b
 Svizzeraa
+Togoc d
 
 12 dicembre
 12 dicembre
@@ -2722,6 +2727,7 @@ Svizzeraa
 12 dicembre
 12 dicembre
 3 giugno
+26 ottobre
 
 2002
 2002
@@ -2755,6 +2761,7 @@ Svizzeraa
 2002
 2002
 2003
+2001 ap
 
 2 novembre
 2 novembre
@@ -2822,11 +2829,11 @@ Svizzeraa
 2005
 2005
 
-12
+13
 
 Entrata in vigore
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
 DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 37
@@ -2842,12 +2849,10 @@ Adesione (A)
 Applicazione a titolo
 provvisorio (ap)
 
-Togoc d
 Trinidad e Tobago
 Ungheriaa b
 Venezuelac
 
-26 ottobre
 17 febbraio
 12 dicembre
 20 aprile
@@ -2861,7 +2866,6 @@ d
 
 Entrata in vigore
 
-2001 ap
 2004 A
 2002
 2005 A

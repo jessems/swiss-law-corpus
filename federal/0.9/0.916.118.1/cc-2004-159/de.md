@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/159"
 title: "Internationales Kakao-Übereinkommen von 2001 vom 2. März 2001 (mit Anlagen)"
 lang: "de"
-version: "2006-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20060309/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20060309-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 3. Juni 2003
 Vorläufig in Kraft getreten für die Schweiz am 1. Oktober 2003
 Definitiv in Kraft getreten für die Schweiz am 2. November 20053
 
-(Stand am 6. Juni 2006)
+(Stand am 1. Oktober 2008)
 
 Kapitel I
 Zielsetzung
@@ -51,7 +51,9 @@ i) der Förderung einer nachhaltigen Kakaowirtschaft,
 ii) der Förderung der Forschung und der Umsetzung ihrer Ergebnisse,
 iii) der Förderung der Transparenz in der Weltkakaowirtschaft durch die
 Sammlung, Analyse und Verbreitung einschlägiger statistischer Angaben und die Durchführung entsprechender Untersuchungen und
-iv) der Förderung und Belebung des Verbrauchs von Schokolade und Erzeugnissen auf Kakaogrundlage, um die Nachfrage nach Kakao in enger Zusammenarbeit mit dem Privatsektor zu steigern.
+iv) der Förderung und Belebung des Verbrauchs von Schokolade und
+Erzeugnissen auf Kakaogrundlage, um die Nachfrage nach Kakao in
+enger Zusammenarbeit mit dem Privatsektor zu steigern.
 
 2. Bei der Verfolgung dieser Ziele fördern die Mitglieder im geeigneten Rahmen
 eine grössere Mitwirkung des Privatsektors an der Arbeit der Organisation.
@@ -123,7 +125,8 @@ verbracht, und Kakaoeinfuhr jeden Kakao, der in das Zollgebiet eines Landes verb
 10. ist Edelkakao Kakao, der wegen seines einzigartigen Geschmacks und seiner
 einzigartigen Farbe geschätzt und in den in Anlage C bezeichneten Ländern
 erzeugt wird;
-11. bedeutet Einfuhrland oder Einfuhrmitglied ein Land oder ein Mitglied, dessen Kakaoeinfuhr, ausgedrückt in Kakaobohnenmengen, seine Ausfuhr übersteigt;
+11. bedeutet Einfuhrland oder Einfuhrmitglied ein Land oder ein Mitglied, dessen Kakaoeinfuhr, ausgedrückt in Kakaobohnenmengen, seine Ausfuhr
+übersteigt;
 12. bedeutet Mitglied eine Vertragspartei im obigen Sinne;
 13. bedeutet Organisation die in Artikel 5 bezeichnete Internationale KakaoOrganisation;
 
@@ -139,11 +142,14 @@ Einrichtungen, die in bestimmten Ländern die Aufgaben wahrnehmen, die in
 anderen Ländern von privaten Rechtsträgern übernommen werden;
 15. bedeutet Erzeugerland ein Land, das Kakao in wirtschaftlich bedeutenden
 Mengen erzeugt;
-16. bedeutet einfache beiderseitige Mehrheit die Mehrheit der von den Ausfuhrmitgliedern und die Mehrheit der von den Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen;
+16. bedeutet einfache beiderseitige Mehrheit die Mehrheit der von den Ausfuhrmitgliedern und die Mehrheit der von den Einfuhrmitgliedern abgegebenen
+und getrennt gezählten Stimmen;
 17. bedeutet Sonderziehungsrecht (SZR) das Sonderziehungsrecht des Internationalen Währungsfonds;
-18. bedeutet besondere Abstimmung zwei Drittel der von den Ausfuhrmitgliedern und zwei Drittel der von den Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen, vorausgesetzt, dass mindestens fünf Ausfuhrmitglieder und die Mehrheit der Einfuhrmitglieder anwesend sind;
+18. bedeutet besondere Abstimmung zwei Drittel der von den Ausfuhrmitgliedern und zwei Drittel der von den Einfuhrmitgliedern abgegebenen und
+getrennt gezählten Stimmen, vorausgesetzt, dass mindestens fünf Ausfuhrmitglieder und die Mehrheit der Einfuhrmitglieder anwesend sind;
 19. ist nachhaltige Kakaowirtschaft ein System, bei dem alle Beteiligten die
-Produktivität auf einem Niveau halten, das durch die effiziente Bewirtschaftung der Ressourcen wirtschaftlich, umweltverträglich und kulturell annehmbar ist;
+Produktivität auf einem Niveau halten, das durch die effiziente Bewirtschaftung der Ressourcen wirtschaftlich, umweltverträglich und kulturell
+annehmbar ist;
 20. bedeutet Tonne eine Masse von 1 000 Kilogramm oder 2204,6 englischen
 Pfund und englisches Pfund 453,597 Gramm;
 21. bedeutet Kakaobohnenbestände alle getrockneten Kakaobohnen, die am
@@ -178,11 +184,12 @@ Landwirtschaft
 
 Mitgliedschaft zwischenstaatlicher Organisationen
 
-1. Jede Bezugnahme in diesem Übereinkommen auf «eine Regierung» oder «Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Union und jede zwischenstaatliche Organisation, die für das Aushandeln, den Abschluss und die Anwendung internationaler Übereinkünfte, insbesondere von Grundstoffübereinkünften, verantwortlich ist. Entsprechend gilt jede Bezugnahme in diesem
-Übereinkommen auf die Unterzeichnung, Ratifikation, Annahme oder Genehmigung, auf die Notifikation der vorläufigen Anwendung oder auf den Beitritt hinsichtlich einer solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf
-die Unterzeichnung, Ratifikation, Annahme oder Genehmigung, auf die Notifikation
-der vorläufigen Anwendung oder auf den Beitritt durch die zwischenstaatlichen
-Organisationen.
+1. Jede Bezugnahme in diesem Übereinkommen auf «eine Regierung» oder «Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Union und jede zwischenstaatliche Organisation, die für das Aushandeln, den Abschluss und die
+Anwendung internationaler Übereinkünfte, insbesondere von Grundstoffübereinkünften, verantwortlich ist. Entsprechend gilt jede Bezugnahme in diesem Übereinkommen auf die Unterzeichnung, Ratifikation, Annahme oder Genehmigung, auf die
+Notifikation der vorläufigen Anwendung oder auf den Beitritt hinsichtlich einer
+solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf die
+Unterzeichnung, Ratifikation, Annahme oder Genehmigung, auf die Notifikation der
+vorläufigen Anwendung oder auf den Beitritt durch die zwischenstaatlichen Organisationen.
 2. Bei einer Abstimmung über Angelegenheiten, die in ihren Zuständigkeitsbereich
 fallen, geben diese zwischenstaatlichen Organisationen die Anzahl von Stimmen ab,
 die der Gesamtzahl der ihren Mitgliedstaaten nach Artikel 10 zuerkannten Stimmen
@@ -276,7 +283,8 @@ der Ausschluss eines Mitglieds nach Artikel 61;
 
 i)
 
-die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach Artikel 63 und
+die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach
+Artikel 63 und
 
 j)
 
@@ -309,7 +317,8 @@ Vorsitzender und stellvertretende Vorsitzende des Rates
 einen zweiten stellvertretenden Vorsitzenden, die nicht von der Organisation besoldet werden.
 2. Der Vorsitzende und der erste stellvertretende Vorsitzende werden aus der Mitte
 der Delegierten der Ausfuhrmitglieder oder aus der Mitte der Delegierten der Einfuhrmitglieder gewählt; der zweite stellvertretende Vorsitzende wird aus der Mitte
-der Delegierten der anderen Gruppe gewählt. Diese Ämter wechseln in jedem Kakaojahr zwischen den beiden Gruppen.
+der Delegierten der anderen Gruppe gewählt. Diese Ämter wechseln in jedem
+Kakaojahr zwischen den beiden Gruppen.
 3. Bei vorübergehender Abwesenheit des Vorsitzenden und der beiden stellvertretenden Vorsitzenden oder bei ständiger Abwesenheit eines oder mehrerer von ihnen
 kann der Rat aus der Mitte der Delegierten der Ausfuhrmitglieder bzw. aus der Mitte
 der Delegierten der Einfuhrmitglieder je nach Bedarf für eine vorübergehende oder
@@ -363,14 +372,15 @@ Stimmen
 1. Die Ausfuhrmitglieder und die Einfuhrmitglieder haben insgesamt jeweils 1000
 Stimmen, die innerhalb jeder Mitgliedergruppe – d. h. unter den Ausfuhr- bzw.
 Einfuhrmitgliedern – nach Massgabe der folgenden Bestimmungen verteilt werden.
-2. Die Stimmen der Ausfuhrmitglieder verteilen sich für jedes Kakaojahr wie folgt:
-Jedes Ausfuhrmitglied hat fünf Grundstimmen. Die restlichen Stimmen werden auf
+
 6
 
 Kakao-Übereinkommen von 2001
 
 0.916.118.1
 
+2. Die Stimmen der Ausfuhrmitglieder verteilen sich für jedes Kakaojahr wie folgt:
+Jedes Ausfuhrmitglied hat fünf Grundstimmen. Die restlichen Stimmen werden auf
 alle Ausfuhrmitglieder im Verhältnis der Durchschnittsmenge ihrer jeweiligen
 Kakaoausfuhren in den vorausgegangenen drei Kakaojahren, für welche die Organisation in der jüngsten Ausgabe des Vierteljährlichen Bulletins der Kakaostatistiken
 Angaben veröffentlicht hat, verteilt. Zu diesem Zweck werden die Ausfuhren als
@@ -381,7 +391,8 @@ Stimmen auf- oder abgerundet werden. Die restlichen Stimmen werden auf der
 Grundlage des Anteils verteilt, den der Durchschnitt der Jahreseinfuhren jedes
 Einfuhrmitglieds in den vorausgegangenen drei Kakaojahren, für die bei der Organisation endgültige Zahlen vorliegen, am Gesamtdurchschnitt für alle Einfuhrmitglieder ausmacht. Zu diesem Zweck werden die Einfuhren als Nettoeinfuhren von
 Kakaobohnen zuzüglich der Bruttoeinfuhren von Kakaoerzeugnissen, die unter
-Zugrundelegung der in Artikel 41 bezeichneten Umrechnungsfaktoren in das Kakaobohnen-Äquivalent umgerechnet werden, berechnet.
+Zugrundelegung der in Artikel 41 bezeichneten Umrechnungsfaktoren in das
+Kakaobohnen-Äquivalent umgerechnet werden, berechnet.
 4. Sollten sich aus irgendeinem Grund Schwierigkeiten bei der Bestimmung oder
 Aktualisierung der statistischen Grundlage für die Berechnung der Stimmen nach
 den Absätzen 2 und 3 ergeben, so kann der Rat durch besondere Abstimmung eine
@@ -397,22 +408,25 @@ Art. 11
 
 Abstimmungsverfahren des Rates
 
-1. Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen abzugeben; ein Mitglied ist nicht berechtigt, seine Stimmen zu teilen. Es kann jedoch
-mit den Stimmen, zu deren Abgabe es nach Absatz 2 ermächtigt ist, anders stimmen.
+1. Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen
+abzugeben; ein Mitglied ist nicht berechtigt, seine Stimmen zu teilen. Es kann
+jedoch mit den Stimmen, zu deren Abgabe es nach Absatz 2 ermächtigt ist, anders
+stimmen.
 2. Durch eine schriftliche Notifikation an den Vorsitzenden des Rates kann jedes
 Ausfuhrmitglied ein anderes Ausfuhrmitglied und jedes Einfuhrmitglied ein anderes
-Einfuhrmitglied ermächtigen, auf einer Sitzung des Rates seine Interessen zu vertreten und seine Stimmen abzugeben. In diesem Fall findet die in Artikel 10 Absatz 5
-vorgesehene Begrenzung keine Anwendung.
-3. Ein Mitglied, das von einem anderen Mitglied zur Abgabe der Stimmen, die dem
-ermächtigenden Mitglied nach Artikel 10 zustehen, ermächtigt wird, gibt diese
-Stimmen entsprechend den Weisungen des ermächtigenden Mitglieds ab.
+Einfuhrmitglied ermächtigen, auf einer Sitzung des Rates seine Interessen zu vertreten und seine Stimmen abzugeben. In diesem Fall findet die in Artikel 10
+Absatz 5 vorgesehene Begrenzung keine Anwendung.
 
 7
 
 0.916.118.1
-Art. 12
 
 Landwirtschaft
+
+3. Ein Mitglied, das von einem anderen Mitglied zur Abgabe der Stimmen, die dem
+ermächtigenden Mitglied nach Artikel 10 zustehen, ermächtigt wird, gibt diese
+Stimmen entsprechend den Weisungen des ermächtigenden Mitglieds ab.
+Art. 12
 
 Beschlüsse des Rates
 
@@ -427,19 +441,22 @@ Abstimmung vorschreibt, wird folgendes Verfahren angewendet:
 a)
 
 Wird die erforderliche Mehrheit wegen der Ablehnung durch höchstens drei
-Ausfuhr- oder höchstens drei Einfuhrmitglieder nicht erzielt, so wird der Antrag, wenn der Rat dies mit einfacher beiderseitiger Mehrheit beschliesst,
+Ausfuhr- oder höchstens drei Einfuhrmitglieder nicht erzielt, so wird der
+Antrag, wenn der Rat dies mit einfacher beiderseitiger Mehrheit beschliesst,
 binnen 48 Stunden erneut zur Abstimmung gestellt;
 
 b)
 
 wird die erforderliche Mehrheit wegen der Ablehnung durch höchstens zwei
 Ausfuhr- oder höchstens zwei Einfuhrmitglieder wiederum nicht erzielt, so
-wird der Antrag, wenn der Rat dies mit einfacher beiderseitiger Mehrheit beschliesst, binnen 24 Stunden erneut zur Abstimmung gestellt;
+wird der Antrag, wenn der Rat dies mit einfacher beiderseitiger Mehrheit
+beschliesst, binnen 24 Stunden erneut zur Abstimmung gestellt;
 
 c)
 
-wird die erforderliche Mehrheit in der dritten Abstimmung wegen der Ablehnung durch ein Ausfuhr- oder ein Einfuhrmitglied nicht erzielt, so gilt der
-Antrag als angenommen;
+wird die erforderliche Mehrheit in der dritten Abstimmung wegen der
+Ablehnung durch ein Ausfuhr- oder ein Einfuhrmitglied nicht erzielt, so gilt
+der Antrag als angenommen;
 
 d)
 
@@ -460,17 +477,18 @@ Organisationen.
 im Hinblick auf ihre besondere Bedeutung im internationalen Grundstoffhandel in
 angemessener Weise über seine Tätigkeit und seine Arbeitsprogramme auf dem
 Laufenden.
-3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Kakaoerzeugern, -händlern und
--verarbeitern zu unterhalten.
-4. Der Rat ist bestrebt, die internationalen Finanzierungsgremien und andere an der
-Weltkakaowirtschaft interessierte Stellen in seine Arbeit auf dem Gebiet der Kakaoerzeugungs- und -verbrauchspolitik einzubeziehen.
+
 8
 
 Kakao-Übereinkommen von 2001
 
-Art. 14
-
 0.916.118.1
+
+3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Kakaoerzeugern, -händlern und
+-verarbeitern zu unterhalten.
+4. Der Rat ist bestrebt, die internationalen Finanzierungsgremien und andere an der
+Weltkakaowirtschaft interessierte Stellen in seine Arbeit auf dem Gebiet der Kakaoerzeugungs- und -verbrauchspolitik einzubeziehen.
+Art. 14
 
 Zulassung von Beobachtern
 
@@ -482,7 +500,8 @@ Art. 15
 
 Zusammensetzung des Exekutivausschusses
 
-1. Der Exekutivausschuss setzt sich aus zehn Ausfuhrmitgliedern und zehn Einfuhrmitgliedern zusammen. Jedoch kann der Rat, wenn die Zahl der Ausfuhrmitglieder oder die Zahl der Einfuhrmitglieder der Organisation weniger als zehn beträgt, unter Aufrechterhaltung der Parität zwischen den beiden Mitgliedergruppen
+1. Der Exekutivausschuss setzt sich aus zehn Ausfuhrmitgliedern und zehn Einfuhrmitgliedern zusammen. Jedoch kann der Rat, wenn die Zahl der Ausfuhrmitglieder oder die Zahl der Einfuhrmitglieder der Organisation weniger als zehn
+beträgt, unter Aufrechterhaltung der Parität zwischen den beiden Mitgliedergruppen
 durch besondere Abstimmung die Gesamtzahl der Mitglieder des Exekutivausschusses bestimmen. Die Mitglieder des Exekutivausschusses werden nach Artikel 16 für
 jeweils ein Kakaojahr gewählt; Wiederwahl ist zulässig.
 2. Jedes gewählte Mitglied ist im Exekutivausschuss durch einen Delegierten und
@@ -499,7 +518,13 @@ nimmt an der Abstimmung teil. Sein/e Stellvertreter/in kann das Stimmrecht des v
 ihm/ihr vertretenen Mitglieds ausüben.
 4. Der Exekutivausschuss tritt am Sitz der Organisation zusammen, sofern er nicht
 durch besondere Abstimmung etwas anderes beschliesst. Tagt der Exekutivausschuss auf Einladung eines Mitglieds an einem anderen Ort als dem Sitz der Organisation, so trägt dieses Mitglied die dadurch verursachten zusätzlichen Kosten.
+
+9
+
+0.916.118.1
 Art. 16
+
+Landwirtschaft
 
 Wahl des Exekutivausschusses
 
@@ -509,12 +534,7 @@ von den Ausfuhr- bzw. Einfuhrmitgliedern gewählt. Die Wahl innerhalb jeder Grup
 einzigen Bewerber ab. Stimmen, zu deren Abgabe ein Mitglied nach Artikel 11
 Absatz 2 ermächtigt ist, kann es auch für einen anderen Bewerber abgeben.
 3. Die Bewerber, welche die meisten Stimmen erhalten, gelten als gewählt.
-9
-
-0.916.118.1
 Art. 17
-
-Landwirtschaft
 
 Abstimmungsverfahren und Beschlüsse des Exekutivausschusses
 
@@ -545,17 +565,21 @@ Zuständigkeit des Exekutivausschusses
 allgemeinen Weisungen.
 2. Der Exekutivausschuss verfolgt die verwaltungsmässigen, finanziellen und
 strukturellen Angelegenheiten der Organisation; insbesondere
+a)
 
 10
-
-a)
 
 prüft er den Entwurf des jährlichen Arbeitsprogramms der Organisation zur
 Vorlage an den Rat zur Genehmigung;
 
+Kakao-Übereinkommen von 2001
+
 b)
 
-überprüft und beurteilt er den vom Exekutivdirektor vorgelegten Bericht über die Durchführung des Arbeitsprogramms sowie die Prioritätenliste;
+0.916.118.1
+
+überprüft und beurteilt er den vom Exekutivdirektor vorgelegten Bericht
+über die Durchführung des Arbeitsprogramms sowie die Prioritätenliste;
 
 c)
 
@@ -576,11 +600,7 @@ f)
 genehmigt er Vorhaben zur Finanzierung durch den Gemeinsamen Fonds für
 Rohstoffe und andere Geberorganisationen zwischen den Ratstagungen.
 
-Kakao-Übereinkommen von 2001
-
 Art. 19
-
-0.916.118.1
 
 Beschlussfähigkeit des Rates und des Exekutivausschusses
 
@@ -612,22 +632,22 @@ ist dem Rat für die Anwendung und Durchführung dieses Übereinkommens in
 3. Das Personal der Organisation ist dem Exekutivdirektor verantwortlich.
 4. Der Exekutivdirektor stellt das Personal nach vom Rat festzusetzenden Vorschriften ein. Bei der Ausarbeitung der Vorschriften berücksichtigt der Rat die
 Vorschriften für Bedienstete ähnlicher zwischenstaatlicher Organisationen. Das
-Personal ist soweit wie möglich aus den Ausfuhrmitgliedern und Einfuhrmitgliedern
-auszuwählen.
-5. Der Exekutivdirektor und das Personal dürfen an der Kakaowirtschaft, am Kakaohandel, an der Kakaobeförderung oder an der Kakaowerbung nicht finanziell
-beteiligt sein.
-6. Bei der Erfüllung ihrer Aufgaben dürfen der Exekutivdirektor und das Personal
-von keinem Mitglied und von keiner Stelle ausserhalb der Organisation Weisungen
-einholen oder entgegennehmen. Sie haben alle Handlungen zu unterlassen, die ihre
-Stellung als internationale Bedienstete, die nur der Organisation verantwortlich sind,
-beeinträchtigen könnten. Jedes Mitglied verpflichtet sich, den ausschliesslich internationalen Charakter der Obliegenheiten des Exekutivdirektors und des Personals zu
-
 11
 
 0.916.118.1
 
 Landwirtschaft
 
+Personal ist soweit wie möglich aus den Ausfuhrmitgliedern und Einfuhrmitgliedern
+auszuwählen.
+5. Der Exekutivdirektor und das Personal dürfen an der Kakaowirtschaft, am
+Kakaohandel, an der Kakaobeförderung oder an der Kakaowerbung nicht finanziell
+beteiligt sein.
+6. Bei der Erfüllung ihrer Aufgaben dürfen der Exekutivdirektor und das Personal
+von keinem Mitglied und von keiner Stelle ausserhalb der Organisation Weisungen
+einholen oder entgegennehmen. Sie haben alle Handlungen zu unterlassen, die ihre
+Stellung als internationale Bedienstete, die nur der Organisation verantwortlich sind,
+beeinträchtigen könnten. Jedes Mitglied verpflichtet sich, den ausschliesslich internationalen Charakter der Obliegenheiten des Exekutivdirektors und des Personals zu
 achten und nicht zu versuchen, sie bei der Wahrnehmung ihrer Aufgaben zu beeinflussen.
 7. Der Exekutivdirektor oder das Personal der Organisation dürfen keine Informationen über die Durchführung oder Anwendung dieses Übereinkommens enthüllen,
 ausser wenn sie vom Rat dazu ermächtigt werden oder wenn dies für die ordnungsgemässe Wahrnehmung ihrer Pflichten nach diesem Übereinkommen erforderlich
@@ -648,6 +668,12 @@ dient als Grundlage für die Ausarbeitung des jährlichen Arbeitsprogramms. Wäh
 Grundlage eines Berichts des Exekutivdirektors diese Prioritätenliste und aktualisiert
 sie, wobei der Schwerpunkt auf dem folgenden Jahr liegt.
 
+12
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 Kapitel V
 Vorrechte und Immunitäten
 Art. 22
@@ -661,13 +687,6 @@ Exekutivdirektors, ihres Personals und ihrer Sachverständigen sowie der Delegie
 der Mitglieder für die Zeit, in der sie sich in Wahrnehmung ihrer Aufgaben im
 Hoheitsgebiet des Vereinigten Königreichs Grossbritannien und Nordirland aufhalten, werden weiterhin durch das am 26. März 1975 in London zwischen der Regierung des Vereinigten Königreichs Grossbritannien und Nordirland (im Folgenden als
 Gastregierung bezeichnet) und der Internationalen Kakao-Organisation geschlossene
-
-12
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
 Sitzstaatabkommen mit den für die ordnungsgemässe Durchführung dieses Übereinkommens erforderlichen Änderungen geregelt.
 3. Wird der Sitz der Organisation in ein anderes Land verlegt, so schliesst die neue
 Gastregierung so bald wie möglich mit der Organisation ein vom Rat zu genehmigendes Sitzstaatabkommen.
@@ -696,9 +715,17 @@ Art. 23
 
 Finanzfragen
 
-1. Zur Anwendung dieses Übereinkommens wird eine Verwaltungsrechnung geführt. Die für die Anwendung dieses Übereinkommens erforderlichen Ausgaben
+1. Zur Anwendung dieses Übereinkommens wird eine Verwaltungsrechnung
+geführt. Die für die Anwendung dieses Übereinkommens erforderlichen Ausgaben
 laufen über die Verwaltungsrechnung und werden aus den nach Artikel 25 festgesetzten Jahresbeiträgen der Mitglieder bestritten. Verlangt jedoch ein Mitglied
 besondere Dienstleistungen, so kann der Rat beschliessen, dem Verlangen zu entsprechen, und fordert dieses Mitglied auf, dafür zu zahlen.
+
+13
+
+0.916.118.1
+
+Landwirtschaft
+
 2. Der Rat kann getrennte Rechnungen für bestimmte Zwecke einführen, die er in
 Übereinstimmung mit den Zielen dieses Übereinkommens festlegen kann. Diese
 Rechnungen werden durch freiwillige Beiträge der Mitglieder oder anderer Gremien
@@ -716,13 +743,7 @@ Art. 24
 Haftung der Mitglieder
 
 Die Haftung eines Mitglieds gegenüber dem Rat und den anderen Mitgliedern ist auf
-den in diesem Übereinkommen ausdrücklich vorgesehenen Umfang seiner Ver13
-
-0.916.118.1
-
-Landwirtschaft
-
-pflichtungen in Bezug auf die Beiträge zum Verwaltungshaushalt beschränkt. Bei
+den in diesem Übereinkommen ausdrücklich vorgesehenen Umfang seiner Verpflichtungen in Bezug auf die Beiträge zum Verwaltungshaushalt beschränkt. Bei
 mit dem Rat in Geschäftsbeziehungen stehenden Dritten wird angenommen, dass sie
 die Bestimmungen dieses Übereinkommens über die Befugnisse des Rates und die
 Verpflichtungen der Mitglieder, insbesondere Artikel 7 Absatz 2 und Satz 1 des
@@ -745,7 +766,14 @@ anderen Mitglieder festgesetzten Beiträge zu ändern.
 4. Tritt dieses Übereinkommen vor Beginn des ersten vollen Rechnungsjahrs in
 Kraft, so genehmigt der Rat auf seiner ersten Tagung einen Verwaltungshaushalt,
 der den Zeitabschnitt bis zum Beginn des ersten vollen Rechnungsjahrs umfasst.
+
+14
+
+Kakao-Übereinkommen von 2001
+
 Art. 26
+
+0.916.118.1
 
 Zahlung von Beiträgen zum Verwaltungshaushalt
 
@@ -764,14 +792,8 @@ leisten. Hat das Mitglied seinen Beitrag binnen zwei Monaten nach dem Ersuchen
 des Exekutivdirektors noch nicht gezahlt, so wird dem Mitglied sein Stimmrecht im
 Rat und im Exekutivausschuss so lange entzogen, bis der volle Beitrag entrichtet ist.
 4. Ein Mitglied, dem sein Stimmrecht nach Absatz 3 zeitweilig entzogen worden ist,
-geht dadurch seiner sonstigen Rechte nicht verlustig und wird von seinen Verpflich14
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
-tungen aufgrund dieses Übereinkommens nicht entbunden, sofern nicht der Rat
-durch besondere Abstimmung etwas anderes beschliesst. Es bleibt zur Zahlung
+geht dadurch seiner sonstigen Rechte nicht verlustig und wird von seinen Verpflichtungen aufgrund dieses Übereinkommens nicht entbunden, sofern nicht der
+Rat durch besondere Abstimmung etwas anderes beschliesst. Es bleibt zur Zahlung
 seines Beitrags verpflichtet und hat weiterhin alle sonstigen finanziellen Verpflichtungen aufgrund dieses Übereinkommens zu erfüllen.
 5. Der Rat überprüft die Frage der Mitgliedschaft eines Mitglieds, das mit zwei
 Jahresbeiträgen im Rückstand ist, und kann durch besondere Abstimmung beschliessen, dass dieses Mitglied der Rechte der Mitgliedschaft verlustig geht und/oder für
@@ -791,6 +813,13 @@ bezeichnete Rechnung geprüft. Die Prüfung erfolgt durch einen unabhängigen
 Rechnungsprüfer von anerkanntem Ruf in Zusammenarbeit mit zwei vom Rat für
 jedes Rechnungsjahr gewählten qualifizierten Rechnungsprüfern der Mitgliedsregierungen, von denen einer einem Ausfuhrmitglied und der andere einem Einfuhrmitglied angehören muss. Die Rechnungsprüfer der Mitgliedsregierungen werden für
 die geleisteten Dienste nicht von der Organisation bezahlt. Fahrt- und Aufenthaltskosten können jedoch von der Organisation zu vom Rat festzulegenden Bedingungen erstattet werden.
+
+15
+
+0.916.118.1
+
+Landwirtschaft
+
 2. Die Vertragsbedingungen des unabhängigen Rechnungsprüfers von anerkanntem
 Ruf sowie die der Prüfung zugrunde liegenden Absichten und Ziele werden in der
 Finanzordnung der Organisation festgelegt. Die geprüfte Abrechnung und Bilanz der
@@ -807,13 +836,6 @@ Kakaowirtschaft von Interesse sind, zu unterstützen.
 2. Die Organisation wird bestrebt sein, mit anderen internationalen Organisationen
 sowie mit multilateralen und bilateralen Geberorganisationen zusammenzuarbeiten,
 um gegebenenfalls Finanzmittel für Programme und Vorhaben, die für die Kakaowirtschaft von Interesse sind, zu beschaffen.
-
-15
-
-0.916.118.1
-
-Landwirtschaft
-
 3. Die Organisation geht unter keinen Umständen, weder im eigenen Namen noch
 im Namen von Mitgliedern, finanzielle Verpflichtungen im Zusammenhang mit
 Vorhaben ein. Ein Mitglied der Organisation haftet aufgrund seiner Mitgliedschaft
@@ -824,9 +846,12 @@ Art. 29
 Rolle der Organisation bei Vorhaben
 
 1. Die Organisation wird bestrebt sein, Mitglieder bei der Erarbeitung von durch
-andere Organisationen oder Gremien zu finanzierenden Vorhaben, die für die Kakaowirtschaft von Interesse sind, zu unterstützen.
+andere Organisationen oder Gremien zu finanzierenden Vorhaben, die für die
+Kakaowirtschaft von Interesse sind, zu unterstützen.
 2. Der Rat genehmigt in Ausnahmefällen die Beteiligung der Organisation bei der
-Durchführung genehmigter Vorhaben. Diese Beteiligung bringt unter keinen Umständen zusätzliche Kosten für den Verwaltungshaushalt der Organisation mit sich.
+Durchführung genehmigter Vorhaben. Diese Beteiligung bringt unter keinen
+Umständen zusätzliche Kosten für den Verwaltungshaushalt der Organisation mit
+sich.
 
 Kapitel VII
 Der Beirat der Weltkakaowirtschaft
@@ -836,6 +861,13 @@ Einsetzung des Beirats der Weltkakaowirtschaft
 
 1. Der Rat setzt den Beirat der Weltkakaowirtschaft ein, um die aktive Mitwirkung
 von Sachverständigen aus dem in Artikel 2 dieses Übereinkommens näher bestimmten Privatsektor an der Arbeit der Organisation sowie einen ständigen Dialog zwischen Sachverständigen aus dem öffentlichen und dem Privatsektor zu fördern.
+
+16
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 2. Der Beirat ist ein beratendes Gremium, das dem Rat Empfehlungen in jeder
 Angelegenheit im Rahmen des Geltungsbereichs dieses Übereinkommens geben
 kann.
@@ -851,7 +883,8 @@ Verbände aus Handel und Industrie;
 
 b)
 
-nationale und regionale Kakaoerzeugerorganisationen sowohl aus dem öffentlichen als auch aus dem Privatsektor;
+nationale und regionale Kakaoerzeugerorganisationen sowohl aus dem
+öffentlichen als auch aus dem Privatsektor;
 
 c)
 
@@ -863,17 +896,12 @@ Kakaoforschungsinstitute und
 
 e)
 
-sonstige Verbände oder Einrichtungen aus dem Privatsektor, die an der Kakaowirtschaft interessiert sind.
+sonstige Verbände oder Einrichtungen aus dem Privatsektor, die an der
+Kakaowirtschaft interessiert sind.
 
 2. Diese Sachverständigen üben ihre Tätigkeit in persönlicher Eigenschaft oder im
 Namen ihrer jeweiligen Verbände aus.
 3. Mitglieder der Organisation können als Beobachter teilnehmen.
-16
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
 4. Der Beirat setzt sich aus sieben Mitgliedern aus den Ausfuhrländern und sieben
 Mitgliedern aus den Einfuhrländern nach Massgabe des Absatzes 1 zusammen, die
 vom Rat alle zwei Kakaojahre ernannt werden. Die Mitglieder können einen oder
@@ -905,7 +933,12 @@ c)
 er erleichtert den Austausch von Informationen über Produktion, Verbrauch
 und Bestände und
 
+17
+
+0.916.118.1
 d)
+
+Landwirtschaft
 
 er berät in sonstigen kakaorelevanten Angelegenheiten im Geltungsbereich
 des Übereinkommens.
@@ -920,17 +953,12 @@ Sitzungen des Beirats der Weltkakaowirtschaft
 
 1. Der Beirat tritt in der Regel zweimal jährlich zur gleichen Zeit wie die ordentlichen Tagungen des Rates am Sitz der Organisation zusammen. Der Beirat kann mit
 Genehmigung des Rates zusätzliche Sitzungen abhalten.
-2. Nimmt der Rat die Einladung eines Mitglieds an, eine Sitzung in seinem Hoheitsgebiet abzuhalten, so tritt der Beirat in diesem Hoheitsgebiet zusammen. In
+2. Nimmt der Rat die Einladung eines Mitglieds an, eine Sitzung in seinem
+Hoheitsgebiet abzuhalten, so tritt der Beirat in diesem Hoheitsgebiet zusammen. In
 diesem Fall werden die zusätzlich anfallenden Kosten, d. h. die Kosten, die über
 diejenigen hinausgehen, die angefallen wären, wenn die Sitzung am Sitz der Organisation stattgefunden hätte, von diesem Mitglied getragen.
 3. Der Vorsitzende des Beirats stellt zusammen mit dem Exekutivdirektor die
 Tagesordnung für seine Sitzungen auf.
-17
-
-0.916.118.1
-
-Landwirtschaft
-
 4. Der Beirat berichtet dem Rat regelmässig über seine Tätigkeit.
 
 Kapitel VIII
@@ -951,7 +979,13 @@ erforderlichenfalls jedes Jahr überprüft und geändert.
 3. Ausserdem legt der Exekutivdirektor rein zu Erläuterungszwecken verschiedene
 Szenarien vor auf der Grundlage von Richtwerten für das jährliche Niveau der
 weltweiten Erzeugung, das erforderlich ist, um ein Gleichgewicht zwischen Angebot
-und Nachfrage bei einem vorgegebenen Realpreisniveau zu erreichen und aufrechtzuerhalten. Zu den Faktoren, die berücksichtigt werden müssen, gehören die erwarteten Schwankungen von Erzeugung und Verbrauch entsprechend den Veränderungen der realen Preise und den geschätzten Schwankungen in der Höhe der Bestände.
+und Nachfrage bei einem vorgegebenen Realpreisniveau zu erreichen und aufrecht18
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
+zuerhalten. Zu den Faktoren, die berücksichtigt werden müssen, gehören die erwarteten Schwankungen von Erzeugung und Verbrauch entsprechend den Veränderungen der realen Preise und den geschätzten Schwankungen in der Höhe der Bestände.
 4. Auf der Grundlage dieser Schätzungen und um mittel- und langfristig die Probleme des Marktungleichgewichts zu lösen, können sich die Ausfuhrmitglieder verpflichten, ihre nationalen Erzeugungspolitiken zu koordinieren.
 5. Alle Mitglieder werden bestrebt sein, den Kakaoverbrauch in ihren Ländern zu
 fördern. Jedes Mitglied ist für die Mittel und Methoden verantwortlich, die es zu
@@ -962,15 +996,8 @@ innerstaatliche Vorschriften und Massnahmen sowie sonstige Informationen über
 den Kakaoverbrauch, einschliesslich der nationalen Steuern und Zölle, zur Verfügung.
 6. Der Ausschuss unterbreitet jeder ordentlichen Tagung des Rates genaue Berichte,
 auf deren Grundlage der Rat die allgemeine Lage überprüft, indem er insbesondere
-im Licht dieses Artikels die Entwicklung des weltweiten Angebots und der weltwei-
-
-18
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
-ten Nachfrage bewertet. Auf der Grundlage dieser Bewertung kann der Rat Empfehlungen an die Mitglieder richten.
+im Licht dieses Artikels die Entwicklung des weltweiten Angebots und der weltweiten Nachfrage bewertet. Auf der Grundlage dieser Bewertung kann der Rat
+Empfehlungen an die Mitglieder richten.
 7. Der Ausschuss stellt seine eigenen Vorschriften und Regelungen auf.
 8. Der Exekutivdirektor unterstützt den Ausschuss nach Bedarf.
 Art. 35
@@ -988,7 +1015,13 @@ ersuchen, die Gründe hierfür anzugeben. Stellt sich heraus, dass in der Angele
 der Nichteinhaltung dieses Artikels zu begegnen.
 4. Der Rat trifft geeignete Massnahmen zur regelmässigen Sammlung sonstiger
 Informationen, die er für sachdienlich erachtet, um Marktentwicklungen zu beobachten und die gegenwärtige und potentielle Kakaoerzeugungs- und -verbrauchskapazität zu bewerten.
+
+19
+
+0.916.118.1
 Art. 36
+
+Landwirtschaft
 
 Bestände
 
@@ -1004,12 +1037,6 @@ dass in der Angelegenheit Hilfe benötigt wird, so kann der Rat die notwendigen
 Unterstützungsmassnahmen anbieten, um bestehende Schwierigkeiten zu überwinden.
 3. Der Exekutivdirektor strebt die volle Mitwirkung des Privatsektors bei dieser
 Aufgabe an, wobei den mit den genannten Angaben verbundenen Fragen der Vertraulichkeit gewerblicher Informationen uneingeschränkt Rechnung getragen wird.
-19
-
-0.916.118.1
-
-Landwirtschaft
-
 4. Die Angaben beziehen sich auf Kakaobohnenbestände.
 5. Der Exekutivdirektor legt dem Marktausschuss einen Jahresbericht vor, in dem
 die eingegangenen Informationen über das Niveau der Weltkakaobestände aufgeführt sind.
@@ -1031,6 +1058,13 @@ seiner Aktivitäten an.
 finanziert, die von Mitgliedern, Nichtmitgliedern, anderen Organisationen und dem
 Privatsektor zugesagt werden können. Im Einklang mit der vom Ausschuss festzulegenden Verfahrensweise können auch Teilnehmer oder Institutionen aus dem
 Privatsektor einen Beitrag zu den Verbrauchsförderungsprogrammen leisten.
+
+20
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 7. Alle Entscheidungen des Ausschusses über Massnahmen und Tätigkeiten zur
 Verbrauchsförderung werden von Mitgliedern getroffen, die einen Beitrag zum
 Fonds leisten.
@@ -1047,13 +1081,7 @@ auf die Ausweitung des Kakaoverbrauchs und die Entwicklung einer nachhaltigen
 Kakaowirtschaft auswirken kann. Im Hinblick darauf berücksichtigen die Mitglieder
 in vollem Umfang die Empfehlungen und Beschlüsse der zuständigen internationalen Einrichtungen.
 2. Der Exekutivdirektor legt dem Marktausschuss regelmässig Berichte über die
-Entwicklung der Lage vor. Auf der Grundlage dieser Berichte bewertet der Markt20
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
-ausschuss die Lage und richtet nötigenfalls Empfehlungen an den Rat, damit dieser
+Entwicklung der Lage vor. Auf der Grundlage dieser Berichte bewertet der Marktausschuss die Lage und richtet nötigenfalls Empfehlungen an den Rat, damit dieser
 geeignete Beschlüsse fasst.
 
 Kapitel IX
@@ -1074,6 +1102,12 @@ Kakaowirtschaft zu fördern.
 eine nachhaltige Kakaowirtschaft und überprüft diese regelmässig.
 4. Hierbei stimmt sich der Rat nötigenfalls mit anderen Gremien ab, um Doppelarbeit zu vermeiden.
 
+21
+
+0.916.118.1
+
+Landwirtschaft
+
 Kapitel X
 Marktbeobachtungsbestimmungen
 Art. 40
@@ -1088,13 +1122,6 @@ für sechsmonatige Devisentermingeschäfte bei Londoner Börsenschluss in USDoll
 umgerechnet. Der Rat beschliesst, welches Berechnungsverfahren angewendet
 werden soll, wenn nur die Notierungen eine dieser beiden Kakaobörsen verfügbar
 sind oder wenn die Londoner Devisenbörse geschlossen hat. Der Zeitpunkt für den
-
-21
-
-0.916.118.1
-
-Landwirtschaft
-
 Übergang auf den nächsten Dreimonatsabschnitt ist der 15. des dem nächsten aktiv
 gehandelten Fälligkeitsmonat unmittelbar vorhergehenden Monats.
 3. Der Rat kann durch besondere Abstimmung ein anderes Verfahren zur Errechnung des Tagespreises beschliessen, wenn er es für geeigneter hält als das in diesem
@@ -1109,7 +1136,8 @@ folgende Umrechnungsfaktoren angewendet: Kakaobutter 1,33; Kakaokuchen und
 bestimmen, dass andere kakaohaltige Erzeugnisse als Kakaoerzeugnisse gelten. Die
 Umrechnungsfaktoren für andere Kakaoerzeugnisse als diejenigen, für die in diesem
 Absatz Umrechnungsfaktoren festgelegt sind, werden vom Rat festgesetzt.
-2. Der Rat kann durch besondere Abstimmung die Umrechnungsfaktoren in Absatz 1 ändern.
+2. Der Rat kann durch besondere Abstimmung die Umrechnungsfaktoren in
+Absatz 1 ändern.
 
 Kapitel XI
 Information, Untersuchungen und Forschung
@@ -1120,6 +1148,12 @@ Information
 1. Die Organisation dient als weltweite Informationszentrale, die auf wirksame
 Weise Angaben über alle Faktoren in Bezug auf Kakao und Kakaoerzeugnisse
 sammelt, abgleicht, austauscht und veröffentlicht. Zu diesen Angaben gehören
+22
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 a)
 
 statistische Angaben über Welterzeugung, -preise, -ausfuhren und -einfuhren, -verbrauch und -bestände von Kakao;
@@ -1127,7 +1161,8 @@ statistische Angaben über Welterzeugung, -preise, -ausfuhren und -einfuhren, -v
 b)
 
 technische Angaben über Anbau, Vermarktung, Transport, Verarbeitung,
-Verwendung und Verbrauch von Kakao, soweit dies für zweckdienlich erachtet wird und
+Verwendung und Verbrauch von Kakao, soweit dies für zweckdienlich
+erachtet wird und
 
 c)
 
@@ -1143,13 +1178,7 @@ Untersuchungen
 Soweit es der Rat für notwendig hält, fördert er Untersuchungen über die Wirtschaft
 der Kakaoerzeugung und -vermarktung einschliesslich der Entwicklungstendenzen
 und Vorausschätzungen, die Auswirkung staatlicher Massnahmen in den Ausfuhrund Einfuhrländern auf die Erzeugung und den Verbrauch von Kakao, Möglichkeiten der Ausweitung des Kakaoverbrauchs sowohl für herkömmliche Zwecke als
-auch für etwaige neue Verwendungsarten sowie die Auswirkungen der Durchfüh22
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
-rung dieses Übereinkommens auf Kakaoausführer und -einführer einschliesslich
+auch für etwaige neue Verwendungsarten sowie die Auswirkungen der Durchführung dieses Übereinkommens auf Kakaoausführer und -einführer einschliesslich
 ihrer Handelsbedingungen. Er kann Empfehlungen über die Themen dieser Untersuchungen an die Mitglieder richten. Bei der Förderung dieser Untersuchungen kann
 der Rat mit internationalen Organisationen und anderen geeigneten Einrichtungen
 und dem Privatsektor zusammenarbeiten. Der Rat kann auch Untersuchungen fördern, die voraussichtlich zu einer grösseren Markttransparenz beitragen.
@@ -1175,6 +1204,12 @@ Edelkakao
 
 1. Auf seiner ersten Tagung nach dem Inkrafttreten dieses Übereinkommens überprüft der Rat Anlage C dieses Übereinkommens und ändert sie, falls erforderlich,
 durch besondere Abstimmung, indem er feststellt, zu welchen Teilen die darin
+23
+
+0.916.118.1
+
+Landwirtschaft
+
 aufgeführten Länder ausschliesslich oder teilweise Edelkakao erzeugen und ausführen. Danach kann der Rat jederzeit während der Laufzeit dieses Übereinkommens
 Anlage C überprüfen und, falls erforderlich, durch besondere Abstimmung ändern.
 Der Rat lässt sich in dieser Angelegenheit durch Sachverständige beraten, soweit
@@ -1185,12 +1220,6 @@ unterbreiten.
 3. Unter gebührender Berücksichtigung der Bedeutung von Edelkakao prüfen die
 Mitglieder Vorhaben in Bezug auf Edelkakao nach den Artikeln 37 und 39 und
 beschliessen sie, soweit dies zweckdienlich ist.
-
-23
-
-0.916.118.1
-
-Landwirtschaft
 
 Kapitel XIII
 Befreiung von Verpflichtungen sowie differenzierte
@@ -1217,6 +1246,16 @@ In der Entwicklung befindliche Einfuhrmitglieder und Mitglieder aus dem Kreis de
 am wenigsten entwickelten Länder, deren Interessen durch nach diesem Übereinkommen ergriffene Massnahmen nachhaltig beeinflusst werden, können den Rat um
 geeignete differenzierte und Abhilfemassnahmen ersuchen. Der Rat erwägt das
 Ergreifen solcher geeigneten Massnahmen im Licht der von der Konferenz der
+5
+
+24
+
+SR 0.120
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 Vereinten Nationen für Handel und Entwicklung angenommenen Entschliessung 93
 (IV).
 
@@ -1232,16 +1271,6 @@ ihm angemessene Konsultationsmöglichkeiten. Im Verlauf dieser Konsultationen
 legt der Exekutivdirektor auf Antrag der einen und mit Zustimmung der anderen
 Partei ein geeignetes Vergleichsverfahren fest. Die Kosten dieses Verfahrens gehen
 nicht zu Lasten der Organisation. Führt ein solches Verfahren zu einer Lösung, so
-5
-
-24
-
-SR 0.120
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
 wird ein Bericht darüber dem Exekutivdirektor vorgelegt. Wird keine Lösung erzielt, so kann die Angelegenheit auf Antrag einer Partei nach Artikel 50 an den Rat
 verwiesen werden.
 Art. 50
@@ -1258,18 +1287,21 @@ werden, von einer nach Absatz 3 einzusetzenden Ad-hoc-Beratungsgruppe ein
 Gutachten über die strittigen Fragen einzuholen, bevor er seine Entscheidung trifft.
 3. a)
 
-Sofern der Rat nicht durch besondere Abstimmung etwas anderes beschliesst, setzt sich die Ad-hoc-Beratungsgruppe zusammen
+Sofern der Rat nicht durch besondere Abstimmung etwas anderes
+beschliesst, setzt sich die Ad-hoc-Beratungsgruppe zusammen
 i) aus zwei von Ausfuhrmitgliedern benannten Personen, von denen eine
 ausgedehnte Erfahrungen in Fragen der strittigen Art und die andere
 Ansehen und Erfahrung als Jurist besitzt;
 ii) aus zwei von den Einfuhrmitgliedern benannten Personen, von denen
 eine ausgedehnte Erfahrungen in Fragen der strittigen Art und die andere Ansehen und Erfahrung als Jurist besitzt;
 iii) aus einem Vorsitzenden, der einvernehmlich von den nach den Ziffern i
-und ii benannten vier Personen oder, falls diese zu keiner Einigung gelangen, von dem Vorsitzenden des Rates bestellt wird.
+und ii benannten vier Personen oder, falls diese zu keiner Einigung
+gelangen, von dem Vorsitzenden des Rates bestellt wird.
 
 b)
 
-Der Ad-hoc-Beratungsgruppe können Staatsangehörige von Mitgliedern angehören.
+Der Ad-hoc-Beratungsgruppe können Staatsangehörige von Mitgliedern
+angehören.
 
 c)
 
@@ -1279,6 +1311,11 @@ Eigenschaft und ohne Weisungen irgendeiner Regierung tätig.
 d)
 
 Die Kosten der Ad-hoc-Beratungsgruppe trägt die Organisation.
+25
+
+0.916.118.1
+
+Landwirtschaft
 
 4. Das Gutachten der Ad-hoc-Beratungsgruppe wird mit einer Begründung dem Rat
 vorgelegt; dieser fasst nach Prüfung aller erheblichen Unterlagen einen Beschluss
@@ -1293,13 +1330,8 @@ Beschwerden und Massnahmen des Rates
 diesem Übereinkommen verletzt hat, ist die einfache beiderseitige Mehrheit erforderlich; die Art der Verletzung ist anzugeben.
 3. Stellt der Rat als Ergebnis einer Beschwerde oder auf andere Weise fest, dass ein
 Mitglied seine Verpflichtungen aus diesem Übereinkommen verletzt hat, so kann er
-25
-
-0.916.118.1
-
-Landwirtschaft
-
-unbeschadet aller sonstigen in anderen Artikeln dieses Übereinkommens einschliesslich des Artikel 61 ausdrücklich vorgesehenen Massnahmen durch besondere Abstimmung
+unbeschadet aller sonstigen in anderen Artikeln dieses Übereinkommens einschliesslich des Artikel 61 ausdrücklich vorgesehenen Massnahmen durch besondere
+Abstimmung
 a)
 
 dem Mitglied sein Stimmrecht im Rat und im Exekutivausschuss zeitweilig
@@ -1324,6 +1356,12 @@ Lebensstandard und Arbeitsbedingungen
 Die Mitglieder prüfen eine Verbesserung des Lebensstandards und der Arbeitsbedingungen der im Kakaosektor tätigen Bevölkerung in Einklang mit ihrem Entwicklungsstand, wobei sie die international anerkannten Grundsätze hierzu beachten. Die Mitglieder stimmen ferner darin überein, dass Arbeitsnormen nicht für
 protektionistische Zwecke im Handel verwendet werden.
 
+26
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 Kapitel XVI
 Schlussbestimmungen
 Art. 53
@@ -1337,20 +1375,11 @@ Art. 54
 Unterzeichnung
 
 Dieses Übereinkommen liegt vom 1. Mai 2001 bis zum 31. Dezember 2002 am Sitz
-der Vereinten Nationen für die Vertragsparteien des Internationalen KakaoÜbereinkommens von 19936 und für die zur Kakaokonferenz der Vereinten Nationen von 2000 eingeladenen Regierungen zur Unterzeichnung auf. Der Rat des
-Internationalen Kakao-Übereinkommens von 1993 oder der Rat dieses Übereinkommens kann jedoch die Frist für die Unterzeichnung dieses Übereinkommens
-einmal verlängern. Der Rat notifiziert diese Verlängerung umgehend dem Verwahrer.
-6
-
-26
-
-[AS 1996 61, 1999 1697, 2002 2594]
-
-Kakao-Übereinkommen von 2001
-
+der Vereinten Nationen für die Vertragsparteien des Internationalen Kakao-Übereinkommens von 19936 und für die zur Kakaokonferenz der Vereinten Nationen von
+2000 eingeladenen Regierungen zur Unterzeichnung auf. Der Rat des Internationalen Kakao-Übereinkommens von 1993 oder der Rat dieses Übereinkommens kann
+jedoch die Frist für die Unterzeichnung dieses Übereinkommens einmal verlängern.
+Der Rat notifiziert diese Verlängerung umgehend dem Verwahrer.
 Art. 55
-
-0.916.118.1
 
 Ratifikation, Annahme, Genehmigung
 
@@ -1371,7 +1400,19 @@ Beitritt
 2. Der Rat bestimmt, in welcher Anlage zu diesem Übereinkommen der beitretende
 Staat als aufgeführt gilt, wenn dieser Staat in keiner Anlage aufgeführt ist.
 3. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Verwahrer.
+
+6
+7
+
+[AS 1996 61, 1999 1697, 2002 2594]
+[AS 1996 61, 1999 1697, 2002 2594]
+
+27
+
+0.916.118.1
 Art. 57
+
+Landwirtschaft
 
 Notifikation der vorläufigen Anwendung
 
@@ -1389,22 +1430,11 @@ Art. 58
 
 Inkrafttreten
 
-1. Dieses Übereinkommen tritt am 1. Oktober 2003 oder an irgendeinem Tag danach endgültig in Kraft, wenn bis dahin Regierungen, die mindestens fünf Ausfuhrländer mit mindestens 80 von Hundert der Gesamtausfuhren der in Anlage A aufgeführten Länder vertreten, sowie Regierungen, die Einfuhrländer mit mindestens
-7
-
-[AS 1996 61, 1999 1697, 2002 2594]
-
-27
-
-0.916.118.1
-
-Landwirtschaft
-
-60 von Hundert der Gesamteinfuhren nach Anlage B vertreten, ihre Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde beim Verwahrer hinterlegt haben.
-Es tritt auch endgültig in Kraft, sobald es vorläufig in Kraft getreten ist und die
-erforderlichen Hundertsätze durch die Hinterlegung von Ratifikations-, Annahme-,
-Genehmigungs- oder Beitrittsurkunden erfüllt sind.
+1. Dieses Übereinkommen tritt am 1. Oktober 2003 oder an irgendeinem Tag
+danach endgültig in Kraft, wenn bis dahin Regierungen, die mindestens fünf Ausfuhrländer mit mindestens 80 von Hundert der Gesamtausfuhren der in Anlage A
+aufgeführten Länder vertreten, sowie Regierungen, die Einfuhrländer mit mindestens 60 von Hundert der Gesamteinfuhren nach Anlage B vertreten, ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Verwahrer hinterlegt
+haben. Es tritt auch endgültig in Kraft, sobald es vorläufig in Kraft getreten ist und
+die erforderlichen Hundertsätze durch die Hinterlegung von Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erfüllt sind.
 2. Dieses Übereinkommen tritt am 1. Januar 2002 vorläufig in Kraft, wenn bis dahin
 Regierungen, die mindestens fünf Ausfuhrländer mit mindestens 80 von Hundert der
 Gesamtausfuhren der in Anlage A aufgeführten Länder vertreten, sowie Regierungen, die Einfuhrländer mit mindestens 60 von Hundert der Gesamteinfuhren nach
@@ -1418,6 +1448,13 @@ Beitrittsurkunde hinterlegt oder dem Verwahrer notifiziert haben, dass sie diese
 Übereinkommen vorläufig anwenden werden. Diese Regierungen können entscheiden, ob sie dieses Übereinkommen im Verhältnis untereinander ganz oder teilweise
 vorläufig oder endgültig an einem von ihnen festzulegenden Tag in Kraft setzen
 oder eine andere Regelung treffen wollen, die sie für notwendig halten.
+
+28
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 4. Für eine Regierung, für die eine Ratifikations-, Annahme-, Genehmigungs- oder
 Beitrittsurkunde oder eine Notifikation der vorläufigen Anwendung nach Inkrafttreten dieses Übereinkommens gemäss Absatz 1, Absatz 2 oder Absatz 3 hinterlegt
 wird, wird die Urkunde oder die Notifikation am Tag der Hinterlegung und in Bezug
@@ -1438,14 +1475,7 @@ ihm getroffenen Massnahmen.
 2. Der Rücktritt wird neunzig Tage nach Eingang der Anzeige beim Verwahrer
 wirksam. Sinkt infolge eines Rücktritts die Zahl der Mitglieder dieses Übereinkommens unter die nach Artikel 58 Absatz 1 für sein Inkrafttreten erforderliche Zahl, so
 tritt der Rat zu einer ausserordentlichen Tagung zusammen, um die Lage zu überprüfen und geeignete Beschlüsse zu fassen.
-
-28
-
-Kakao-Übereinkommen von 2001
-
 Art. 61
-
-0.916.118.1
 
 Ausschluss
 
@@ -1465,7 +1495,13 @@ Zahlung der bei Wirksamwerden des Rücktritts oder des Ausschlusses fälligen
 Beträge verpflichtet; jedoch kann der Rat in Fällen, in denen eine Vertragspartei eine
 Änderung nicht annehmen kann und deshalb nach Artikel 64 Absatz 2 nicht länger
 an diesem Übereinkommen teilnimmt, eine von ihm für angemessen erachtete Kontenabrechnung festlegen.
+
+29
+
+0.916.118.1
 Art. 63
+
+Landwirtschaft
 
 Geltungsdauer, Verlängerung und Ausserkraftsetzung
 
@@ -1477,7 +1513,7 @@ besondere Abstimmung beschliessen, es neu auszuhandeln mit dem Ziel, das neu
 ausgehandelte Übereinkommen am Ende des in Absatz 1 bezeichneten fünften
 Kakaojahrs oder am Ende eines vom Rat nach Absatz 3 beschlossenen Verlängerungszeitraums in Kraft treten zu lassen.
 3. Der Rat kann durch besondere Abstimmung dieses Übereinkommen ganz oder
-teilweise um zwei Zeiträume verlängern, die jeweils zwei Kakaojahre nicht überschreiten. Der Rat notifiziert dem Verwahrer jede derartige Verlängerung.
+teilweise um zwei Zeiträume verlängern, die jeweils zwei Kakaojahre nicht überschreiten. Der Rat notifiziert dem Verwahrer jede derartige Verlängerung.8
 4. Der Rat kann jederzeit durch besondere Abstimmung die Ausserkraftsetzung
 dieses Übereinkommens beschliessen. Es wird zu einem vom Rat zu beschliessenden Zeitpunkt ausser Kraft gesetzt; jedoch bleiben die Verpflichtungen der Mitglieder nach Artikel 26 bestehen, bis die finanziellen Verbindlichkeiten in Bezug auf die
 Durchführung dieses Übereinkommens erfüllt worden sind. Der Rat notifiziert dem
@@ -1486,13 +1522,6 @@ Verwahrer jeden derartigen Beschluss.
 welche Weise, bleibt der Rat so lange weiter bestehen, wie es zur Auflösung der
 Organisation, zur Abrechnung der Konten und zur Veräusserung ihrer Vermögenswerte notwendig ist. Der Rat hat während dieser Zeit die notwendigen Befugnisse
 für die Erledigung aller Verwaltungs- und Finanzangelegenheiten.
-
-29
-
-0.916.118.1
-
-Landwirtschaft
-
 6. Ungeachtet des Artikels 60 Absatz 2 setzt ein Mitglied, das sich nicht an diesem
 Übereinkommen in der nach diesem Artikel verlängerten Fassung beteiligen möchte,
 den Verwahrer und den Rat davon in Kenntnis. Dieses Mitglied hört mit Beginn des
@@ -1510,6 +1539,17 @@ der den Einfuhrmitgliedern zustehenden Stimmen vertreten, beim Verwahrer eingega
 die Vertragsparteien dem Verwahrer die Annahme der Änderung zu notifizieren
 haben; ist die Änderung bis zum Ablauf dieser Frist nicht wirksam geworden, so gilt
 sie als zurückgenommen.
+8
+
+30
+
+Verlängert bis zum 30. Sept. 2010 gemäss Beschluss des internationalen Kakaorats vom
+16./17. Jan. 2008 (AS 2008 4019).
+
+Kakao-Übereinkommen von 2001
+
+0.916.118.1
+
 2. Ein Mitglied, für das bis zu dem Zeitpunkt, zu dem eine Änderung wirksam wird,
 deren Annahme nicht notifiziert worden ist, scheidet von diesem Zeitpunkt an von
 der Teilnahme an diesem Übereinkommen aus, sofern nicht der Rat beschliesst, die
@@ -1529,19 +1569,8 @@ Sonderreservefonds
 1. Ein Sonderreservefonds wird zum alleinigen Zweck der Deckung von Kosten
 einer möglichen Auflösung der Organisation unterhalten. Der Rat beschliesst, wie
 die Zinsen aus diesem Fonds zu verwenden sind.
-2. Der vom Rat nach dem Internationalen Kakao-Übereinkommen von 19938 eingerichtete Sonderreservefonds wird für den nach Absatz 1 aufgeführten Zweck in
+2. Der vom Rat nach dem Internationalen Kakao-Übereinkommen von 19939 eingerichtete Sonderreservefonds wird für den nach Absatz 1 aufgeführten Zweck in
 dieses Übereinkommen übernommen.
-
-8
-
-30
-
-[AS 1996 61, 1999 1697, 2002 2594]
-
-Kakao-Übereinkommen von 2001
-
-0.916.118.1
-
 3. Ein Nichtmitglied des Internationalen Kakao-Übereinkommens von 1993, das
 Mitglied dieses Übereinkommens wird, muss einen Beitrag zum Sonderreservefonds
 leisten. Der Beitrag dieses Mitglieds wird vom Rat auf der Grundlage der Anzahl
@@ -1550,14 +1579,16 @@ Art. 66
 
 Sonstige Zusatz- und Übergangsbestimmungen
 
-1. Dieses Übereinkommen wird als an die Stelle des Internationalen KakaoÜbereinkommens von 19939 tretend angesehen.
+1. Dieses Übereinkommen wird als an die Stelle des Internationalen Kakao-Übereinkommens von 199310 tretend angesehen.
 2. Alle durch oder für die Organisation oder eines ihrer Organe aufgrund des Internationalen Kakao-Übereinkommens von 1993 getroffenen Massnahmen, die am Tag
 des Inkrafttretens dieses Übereinkommens in Kraft sind und deren Wirksamkeit
 nicht an jenem Tag enden soll, bleiben in Kraft, sofern sie nicht nach diesem Übereinkommen geändert werden.
 (Es folgen die Unterschriften)
 
 9
+10
 
+[AS 1996 61, 1999 1697, 2002 2594]
 [AS 1996 61, 1999 1697, 2002 2594]
 
 31
@@ -1770,11 +1801,6 @@ Kuba
 466
 180
 344
-Dominica
-230
-165
-100
-165
 
 47,72
 14,91
@@ -1810,7 +1836,6 @@ Dominica
 0,03
 0,03
 0,01
-0,01
 
 32
 
@@ -1831,6 +1856,7 @@ Dreijahresdurchschnitt
 
 (Tonnen)
 
+Dominica
 Nicaragua
 Belize
 Benin
@@ -1847,8 +1873,9 @@ c
 m
 –
 
-10
+11
 
+230
 98
 40
 –5
@@ -1861,6 +1888,7 @@ m
 Anteil
 in Prozent
 
+165
 49
 140
 193
@@ -1868,6 +1896,7 @@ in Prozent
 22
 2
 
+100
 159
 50
 –5
@@ -1875,6 +1904,7 @@ in Prozent
 2
 –
 
+165
 102
 77
 61
@@ -1882,6 +1912,7 @@ in Prozent
 8
 3
 
+0,01
 –
 –
 –
@@ -1892,13 +1923,13 @@ in Prozent
 2 394 158 2 386 883 2 696 446 2 492 496 100,00
 
 Dreijahresdurchschnitt – 1996/97 – 1998/99 – der Nettoausfuhren von Kakaobohnen
-zuzüglich der Nettoausfuhren von Kakaoerzeugnissen – umgerechnet in das Kakaobohnen-Äquivalent unter Zugrundelegung der folgenden Umrechnungsfaktoren: Kakaobutter
-1,33; Kakaopulver und -kuchen 1,18; Kakaomasse 1,25.
+zuzüglich der Nettoausfuhren von Kakaoerzeugnissen – umgerechnet in das Kakaobohnen-Äquivalent unter Zugrundelegung der folgenden Umrechnungsfaktoren: Kakaobutter 1,33; Kakaopulver und -kuchen 1,18; Kakaomasse 1,25.
 Die Liste ist auf die Länder beschränkt, die in dem Dreijahreszeitraum von 1996/97 bis
-1998/99 individuell ausgeführt haben, gestützt auf die dem ICCO-Sekretariat vorliegenden Informationen.
+1998/99 individuell ausgeführt haben, gestützt auf die dem ICCO-Sekretariat
+vorliegenden Informationen.
 Infolge Auf- oder Abrundung können die Gesamtmengen von der Summe der einzelnen
 Posten abweichen.
-Mitglied des Internationalen Kakao-Übereinkommens von 199310, am 31. Jan. 2001.
+Mitglied des Internationalen Kakao-Übereinkommens von 199311, am 31. Jan. 2001.
 Null, unerheblich oder weniger als die verwendete Einheit.
 Quelle: Internationale Kakao-Organisation, Vierteljährliches Bulletin der KakaoStatistiken, Band XXVII, Nr. 1, Kakaojahr 2000/2001.
 
@@ -2466,7 +2497,7 @@ d
 m
 –
 
-11
+12
 
 36
 
@@ -2536,15 +2567,14 @@ in Prozent
 3 366 573 3 368 717 3 305 565 3 346’952 100,00
 
 Dreijahresdurchschnitt – 1996/97 – 1998/99 – der Nettoeinfuhren von Kakaobohnen
-zuzüglich der Bruttoeinfuhren von Kakaoerzeugnissen – umgerechnet in das Kakaobohnen-Äquivalent unter Zugrundelegung der folgenden Umrechnungsfaktoren: Kakaobutter
-1,33; Kakaopulver und -kuchen 1,18; Kakaomasse 1,25.
+zuzüglich der Bruttoeinfuhren von Kakaoerzeugnissen – umgerechnet in das Kakaobohnen-Äquivalent unter Zugrundelegung der folgenden Umrechnungsfaktoren: Kakaobutter 1,33; Kakaopulver und -kuchen 1,18; Kakaomasse 1,25.
 Die Liste ist auf die Länder beschränkt, die in dem Dreijahreszeitraum von 1996/97 bis
 1998/99 individuell eingeführt haben, gestützt auf die dem ICCO-Sekretariat
 vorliegenden Informationen.
 Länder, die als Ausfuhrland betrachtet werden können.
 Infolge Auf- oder Abrundung können die Gesamtmengen von der Summe der einzelnen
 Posten abweichen.
-Mitglied des Internationalen Kakao-Übereinkommens von 199311, am 31. Jan. 2001.
+Mitglied des Internationalen Kakao-Übereinkommens von 199312, am 31. Jan. 2001.
 Null, unerheblich oder weniger als die verwendete Einheit.
 Quelle: Internationale Kakao-Organisation, Vierteljährliches Bulletin der KakaoStatistiken, Band XXVII, Nr. 1, Kakaojahr 2000/2001.
 
@@ -2583,13 +2613,14 @@ Venezuela
 
 Landwirtschaft
 
-Geltungsbereich am 9. März 200612
+Geltungsbereich am 9. März 200613
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Vorläufige Anwendung
-(vA)
+Vorläufige Anwendung (vA)
+
+Inkrafttreten
 
 Belgiena b
 Brasilienc
@@ -2631,174 +2662,101 @@ Trinidad und Tobago
 Tschechische Republika b
 Ungarna b
 
-12. Dezember
-24. September
-14. November
-12. Dezember
-12. Dezember
-2. November
+12. Dezember 2002
+24. September 2004
+14. November 2002
+12. Dezember 2002
+12. Dezember 2002
+2. November 2005
 13. Oktober
-12. Dezember
-
-2002
-2004
-2002
-2002
-2002
-2005
 2003 B
-2002
+12. Dezember 2002
 
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
 
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-12. Dezember
-12. Dezember
-12. Dezember
+12. Dezember 2002
+12. Dezember 2002
+12. Dezember 2002
 25. Februar
+2003 B
 21. Februar
-12. Dezember
-12. Dezember
-12. Dezember
+2003
+12. Dezember 2002
+12. Dezember 2002
+12. Dezember 2002
 30. Juni
-12. Dezember
-12. Dezember
-12. Dezember
+2003
+12. Dezember 2002
+12. Dezember 2002
+12. Dezember 2002
 16. Mai
-12. Dezember
-12. Dezember
-11. März
-12. Dezember
-27. September
-12. Dezember
-12. Dezember
-24. Dezember
-12. Dezember
-3. Juni
-28. März
-12. Dezember
-12. Dezember
-26. Oktober
-17. Februar
-12. Dezember
-12. Dezember
-
-2002
-2002
-2002
-2003 B
-2003
-2002
-2002
-2002
-2003
-2002
-2002
-2002
 2002 vA
-2002
-2002
+12. Dezember 2002
+12. Dezember 2002
+11. März
 2003 B
-2002
-2004
-2002
-2002
-2002 B
-2002
+12. Dezember 2002
+27. September 2004
+12. Dezember 2002
+12. Dezember 2002
+24. Dezember 2002 B
+12. Dezember 2002
+3. Juni
 2003
+28. März
 2003
-2002
-2002
+12. Dezember 2002
+12. Dezember 2002
+26. Oktober
 2001 vA
+17. Februar
 2004 B
-2002
-2002
+12. Dezember 2002
+12. Dezember 2002
 
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
 
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-2. November
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-2. November
-2. November
-2. November
-
-2005
-2005
-2005
-
-12
+13
 
 38
 
-Inkrafttreten
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
+2. November 2005
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.916.118.1
 
@@ -2808,35 +2766,27 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Vorläufige Anwendung
-(vA)
+Vorläufige Anwendung (vA)
+
+Inkrafttreten
 
 Venezuelac
 Vereinigtes Königreicha b
 Zypern
 
 20. April
-12. Dezember
-12. Dezember
+2005 B
+12. Dezember 2002
+12. Dezember 2002
+
+2. November 2005
+2. November 2005
+2. November 2005
 
 a
 b
 c
 d
-
-Inkrafttreten
-
-2005 B
-2002
-2002
-
-2. November
-2. November
-2. November
-
-2005
-2005
-2005
 
 Als importierendes Mitglied.
 Europäische Union mitsamt den neuen Mitgliedsstaaten seit dem 1. Mai 2004.
