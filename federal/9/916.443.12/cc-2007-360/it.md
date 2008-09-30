@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/360"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di animali provenienti da Paesi terzi (OITA)"
 short: "OITA"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20080601-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione e il transito per via aerea
 di animali provenienti da Paesi terzi
 (OITA)
-del 18 aprile 2007 (Stato 1° giugno 2008)
+del 18 aprile 2007 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 9 della legge del 9 marzo 19781 sulla protezione degli animali;
@@ -53,7 +53,8 @@ nell’ordinanza del 18 aprile 20075 concernente l’importazione di animali da 
 
 RU 2007 2743
 1
-RS 455
+[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3,
+2006 2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
 2
 RS 916.40
 3
@@ -79,26 +80,18 @@ Art. 4
 Persona soggetta all’obbligo di dichiarazione
 
 La persona soggetta all’obbligo di dichiarazione deve:
-a.
-
-notificare per fax al servizio veterinario di confine gli animali soggetti a
-visita obbligatoria, almeno 24 ore prima del loro arrivo oppure il giorno
-feriale precedente se essi arrivano di domenica o in un giorno festivo;
-
-b.
-
-notificare al servizio veterinario di confine l’arrivo degli animali e portarli al
-controllo secondo le istruzioni dello stesso;
-
+a.7 notificare al servizio veterinario di confine le partite soggette all’obbligo di
+controllo, prima del loro arrivo;.
+abis.8 se l’arrivo delle partite è previsto fuori dagli orari di presenza del servizio
+veterinario di confine, comunicare telefonicamente l’arrivo al servizio di
+picchetto del servizio veterinario di confine dell’aeroporto, prima dell’atterraggio dell’aereo;
+b.9 portare le partite al servizio veterinario di confine per il controllo, secondo le
+istruzioni dello stesso;
 c.
 
 consegnare al servizio veterinario di confine i documenti prescritti;
 
-d.
-
-coadiuvare il servizio veterinario di confine preparando gli animali per la
-visita e riprendendone possesso dopo la stessa; e
-
+d.10 coadiuvare il servizio veterinario di confine presentandogli le partite da controllare e riprendendone possesso al termine; e
 e.
 
 trasmettere le istruzioni del servizio veterinario di confine alle persone competenti.
@@ -107,22 +100,65 @@ Art. 5
 
 Imprese che prestano servizi di sdoganamento
 
-1 Le imprese che prestano servizi di sdoganamento su incarico degli esercenti di
+1 Le imprese che prestano servizi di sdoganamento su incarico dagli esercenti di
 
-aeroporti sono considerate persone soggette all’obbligo di dichiarazione.
+aeroporti sono considerate persone soggette all’obbligo di dichiarazione.11
 2 Esse devono fornire al servizio veterinario di confine, su richiesta, i manifesti di
 
 carico, le lettere di vettura aerea e altri documenti in formato cartaceo ed elettronico.
 3 Gli esercenti di aeroporti notificano all’Ufficio federale di veterinaria (UFV) le
 
-imprese incaricate e segnalano loro gli obblighi di cui ai capoversi 1 e 2.
-Art. 6
+imprese incaricate e segnalano alle stesse gli obblighi di cui ai capoversi 1 e 2.12
 
-Servizi postali e di corriere
+6
+7
+8
+9
+10
+11
+12
 
-Le imprese che offrono servizi postali e di corriere devono presentare gli animali
-soggetti a controllo al servizio veterinario di confine al posto d’ispezione frontaliero
-designato dall’UFV.
+2
+
+RS 916.443.10
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Introdotta dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+
+Importazione e transito per via aerea di animali provenienti da Paesi terzi
+
+Art. 5a13
+
+916.443.12
+
+Obbligo d’informazione
+
+1 Le imprese che prestano servizi di sdoganamento sono tenute a fornire in tempo
+
+utile al servizio veterinario di confine le informazioni e i documenti prescritti dalla
+presente ordinanza.
+2 Per quanto riguarda le partite di cui agli articoli 14 e 14a, la compagnia aerea che
+effettua il trasporto è tenuta a fornire in tempo utile all’impresa che presta servizio di
+sdoganamento le informazioni e i documenti necessari.
+3 Per
+
+tutte le altre partite l’importatore o lo spedizioniere che agisce in nome
+dell’importatore è tenuto a fornire in tempo utile all’impresa che presta servizio di
+sdoganamento le informazioni e i documenti necessari.
+Art. 614
+
+Partite trasportate per posta nell’ambito del servizio universale
+
+L’importazione di animali mediante spedizione per pacco è vietata secondo l’articolo 16 capoverso 2 lettera k dell’ordinanza del 23 aprile 200815 sulla protezione
+degli animali.
 
 Sezione 2: Importazione
 Art. 7
@@ -133,19 +169,7 @@ Condizioni d’importazione
 
 aziende riconosciute dall’Unione europea se quest’ultima richiede una procedura di
 riconoscimento secondo le disposizioni del diritto in materia di epizoozie. L’UFV
-pubblica in Internet l’elenco delle aziende riconosciute7.
-6
-7
-
-2
-
-RS 916.443.10
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
-
-Importazione e transito per via aerea di animali provenienti da Paesi terzi
-
-916.443.12
-
+pubblica in Internet l’elenco delle aziende riconosciute16.
 2 Le aziende devono soddisfare i requisiti del diritto svizzero in materia di epizoozie.
 3 La provenienza degli animali e il rispetto dei requisiti devono essere attestati in un
 certificato conformemente alle disposizioni della Comunità europea, qualora un
@@ -153,6 +177,13 @@ simile certificato sia prescritto.
 4 Il Dipartimento federale dell’economia pubblica i riferimenti dei testi legislativi
 
 della Comunità europea concernenti:
+
+13
+14
+15
+16
+17
+
 a.
 
 i Paesi e le regioni specificamente designate da cui è autorizzata l’importazione di animali, incluse le misure cautelative da adottare;
@@ -161,13 +192,32 @@ b.
 
 i certificati; e
 
-c.
+c.17
 
-le misure di quarantena prescritte prima e dopo l’introduzione degli animali.
+le misure di quarantena prescritte prima e dopo l’introduzione degli animali
+nel territorio d’importazione.
+
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+RS 455.1
+http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+
+3
+
+916.443.12
+
+Agricoltura
 
 5 Se i testi legislativi o le modifiche di testi legislativi di cui al
 
-capoverso 4 riguardano dettagli tecnici d’importanza secondaria, i riferimenti possono essere pubblicati dall’UFV.8
+capoverso 4 riguardano dettagli tecnici d’importanza secondaria, i riferimenti possono essere pubblicati dall’UFV.18
+
+6 La
+
+notificazione preventiva delle partite deve essere effettuata secondo l’articolo 19 capoversi 1–3.19
 
 Art. 8
 
@@ -199,27 +249,12 @@ in una stazione di quarantena riconosciuta dall’UFV; quest’ultima deve soddi
 b.
 
 in un effettivo di animali che soddisfi i requisiti dell’articolo 67 o 68
-dell’ordinanza del 27 giugno 19959 sulle epizoozie.
+dell’ordinanza del 27 giugno 199520 sulle epizoozie.
 
 2 Per gli uccelli ornamentali e quelli selvatici la quarantena deve essere effettuata in
 
-un’installazione conforme all’allegato B della decisione 2000/666/CE della Commissione del 16 ottobre 200010 relativa alle condizioni di polizia sanitaria, alla
+un’installazione conforme all’allegato B della decisione 2000/666/CE della Commissione del 16 ottobre 200021 relativa alle condizioni di polizia sanitaria, alla
 certificazione veterinaria e alle condizioni di quarantena per l’importazione di animali diversi dal pollame.
-
-8
-9
-10
-
-Introdotto dal n. II 4 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
-RS 916.401
-GU L 278 del 31 ott. 2000, pag. 26.
-
-3
-
-916.443.12
-
-Agricoltura
-
 3 Il veterinario cantonale stabilisce il modo in cui gli animali devono essere traspor-
 
 tati dall’ufficio doganale al luogo di quarantena e le condizioni ad essa relative.
@@ -231,6 +266,23 @@ nario cantonale prima che gli animali siano importati.
 5 Se non è prescritta la quarantena, il veterinario cantonale può disporre una sorve-
 
 glianza veterinaria ufficiale.
+18
+19
+20
+21
+
+4
+
+Introdotto dal n. II 4 dell’O del 14 mag. 2008 (RU 2008 2275).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167 4867).
+RS 916.401
+GU L 278 del 31 ott. 2000, pag. 26.
+
+Importazione e transito per via aerea di animali provenienti da Paesi terzi
+
+916.443.12
+
 6 Tutti i costi derivanti dalla quarantena e dalla sorveglianza veterinaria ufficiale
 
 sono a carico dell’importatore.
@@ -239,7 +291,7 @@ Art. 11
 Identificazione degli animali
 
 L’identificazione e la registrazione degli animali secondo gli articoli 7–19
-dell’ordinanza del 27 giugno 199511 sulle epizoozie devono essere effettuate nel
+dell’ordinanza del 27 giugno 199522 sulle epizoozie devono essere effettuate nel
 luogo di destinazione o, se del caso, nella stazione di quarantena. Gli animali da
 macello e i cavalli già registrati non devono essere identificati e registrati.
 Art. 12
@@ -249,7 +301,7 @@ Certificato genealogico e d’allevamento
 Nel momento in cui sono immessi in libera pratica, gli animali d’allevamento della
 specie equina, bovina, ovina, caprina e suina devono essere accompagnati da un
 certificato genealogico e d’allevamento secondo l’articolo 20 dell’ordinanza del
-7 dicembre 199812 concernente l’allevamento di animali.
+7 dicembre 199823 concernente l’allevamento di animali.
 
 Sezione 3: Transito
 Art. 13
@@ -259,63 +311,85 @@ Partite destinate a Stati membri dell’Unione europea
 1 Per quanto riguarda il transito di animali provenienti da Paesi terzi e destinati a uno
 
 Stato membro dell’Unione europea, si applica l’articolo 7 capoversi 1, 3 e 4.
-2 A eccezione di quelli che non lasciano l’aeromobile, tali animali devono essere
+1bis La notificazione preventiva delle partite deve essere effettuata secondo l’arti-
 
-presentati al servizio veterinario di confine.
+colo 19 capoversi 1–3 e, in caso di trasbordo da un aeromobile a un altro, deve
+contenere indicazioni sull’ora prevista del trasbordo.24
+2 Immediatamente dopo l’atterraggio, gli animali, a eccezione di quelli che non
+
+lasciano l’aeromobile, devono essere portati dalle imprese che prestano servizi di
+sdoganamento nei locali indicati dal servizio veterinario di confine per il controllo.25
 3 All’interno dell’aeroporto gli animali non possono lasciare il perimetro delimitato
 
 dall’Amministrazione delle dogane, salvo che ne sia stato autorizzato il trasporto
 con un veicolo stradale.
 
-11
-12
-
-4
+22
+23
+24
+25
 
 RS 916.401
 [RU 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 n. III 4861. RU 2007 6411
 art. 33]. Vedi ora l’O del 14 nov. 2007 sull’allevamento di animali (RS 916.310).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
 
-Importazione e transito per via aerea di animali provenienti da Paesi terzi
-
-Art. 14
+5
 
 916.443.12
+Art. 1426
 
-Partite destinate a un Paese terzo
+Agricoltura
 
-1 Il transito di una partita proveniente da un Paese terzo e destinata a un altro Paese
+Partite destinate a un Paese terzo in transito per gli Stati membri
+dell’Unione europea
 
-terzo necessita di un permesso del servizio veterinario di confine. La relativa
-domanda deve essere presentata almeno 48 ore prima del transito previsto.
-2 Il permesso viene rilasciato se:
+1 Alle partite provenienti da un Paese terzo e destinate a un altro Paese terzo che
+transitano attraverso uno Stato membro dell’Unione europea, si applica l’articolo 7
+capoversi 1 e 3.
+2 La
+
+notificazione preventiva delle partite deve essere effettuata secondo l’articolo 19 capoversi 1–3 e, in caso di trasbordo da un aeromobile a un altro, deve
+contenere indicazioni sull’ora prevista del trasbordo.
+
+3 Le partite possono transitare se:
 
 a.
 
-è comprovato che la situazione epizooziologica nel territorio di provenienza
-è favorevole oppure sono state prese misure appropriate contro l’introduzione delle epizoozie;
+provengono da un Paese terzo da cui l’importazione non è vietata per ragioni
+di polizia sanitaria;
 
 b.
 
-gli animali provengono da un Paese terzo dal quale non è vietato importare
-animali;
+in caso di respingimento, la persona soggetta all’obbligo di dichiarazione si
+impegna a riprendere possesso della partita e a rispedirla;
 
 c.
 
-la persona soggetta all’obbligo di dichiarazione fornisce la prova che il
-Paese di destinazione si impegna a una presa in consegna incondizionata e al
-rispetto delle norme sulla protezione degli animali durante il trasporto; e
+qualora necessario, è possibile esibire un certificato attestante il rispetto
+delle garanzie sanitarie; l’UFV pubblica l’elenco dei certificati necessari in
+Internet.
 
-d.
+4 Immediatamente dopo l’atterraggio, gli animali, a eccezione di quelli che non
 
-per il trasbordo in un altro aeromobile esiste un piano logistico che descriva
-lo scarico, il trasbordo e il ricovero temporaneo.
+lasciano l’aeromobile, devono essere portati dalle imprese che prestano servizi di
+sdoganamento nei locali indicati dal servizio veterinario di confine per il controllo.
+5 Gli animali non possono lasciare il perimetro dell’aeroporto definito dall’Am-
 
-3 In
+ministrazione delle dogane, salvo che siano stati rilasciati per il trasporto a bordo di
+un veicolo stradale o ferroviario.
+Art 14a27
 
-caso di ulteriore trasporto gli animali restano sotto sorveglianza doganale.
-L’alimentazione, l’abbeveraggio e le altre attività concernenti gli animali possono
-essere eseguite soltanto nei luoghi indicati dall’UFV.
+Partite destinate direttamente a un Paese terzo
+
+1 Alle partite provenienti da Paesi terzi e trasportate direttamente dal territorio d’im-
+
+portazione in un Paese terzo, si applica l’articolo 14 capoversi 1 e 3–5.
+2 L’UFV indica in una direttiva tecnica come effettuare la notificazione preventiva
+
+per tali partite.
 
 Sezione 4: Controlli e misure
 Art. 15
@@ -325,17 +399,31 @@ Controllo veterinario di confine
 1 Gli animali devono essere controllati dal servizio veterinario di confine presso il
 
 posto d’ispezione frontaliero designato dal servizio stesso.
-2 L’UFV può ridurre le frequenza dei controlli d’identità e dei controlli fisici per gli
+2 L’UFV può ridurre le frequenza dei controlli fisici e d’identità per gli animali
 
-animali provenienti dai Paesi definiti nell’articolo 16 della direttiva 91/496/CEE13.
+provenienti dai Paesi di cui all’articolo 16 della direttiva 91/496/CEE28.29
+
+26
+27
+
+6
+
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4167).
+
+Importazione e transito per via aerea di animali provenienti da Paesi terzi
+
+916.443.12
+
 3 Gli animali che soddisfano le condizioni d’importazione o di transito vengono
 
 rilasciati dal servizio veterinario di confine.
-Art. 16
+Art. 1630
 
-Partite destinate alla Svizzera
+Partite destinate al territorio d’importazione
 
-Se sono destinati alla Svizzera, gli animali vengono sottoposti al controllo documentale, al controllo d’identità e al controllo fisico.
+Gli animali destinati al territorio d’importazione devono essere sottoposti al controllo documentale, al controllo d’identità e al controllo fisico.
 Art. 17
 
 Partite destinate a Stati membri dell’Unione europea
@@ -343,19 +431,6 @@ Partite destinate a Stati membri dell’Unione europea
 1 Il controllo documentale, il controllo d’identità e il controllo fisico sono obbliga-
 
 tori per le partite destinate a uno Stato membro dell’Unione europea le quali:
-13
-
-Direttiva del Consiglio 91/496/CEE del 15.7.1991 che fissa i principi relativi
-all’organizzazione dei controlli veterinari per gli animali che provengono da paesi terzi e
-che sono introdotti nella Comunità e che modifica le direttive 89/662/CEE, 90/425/CEE e
-90/675/CEE, GU L 268 del 24 set. 1991, pag. 56.
-
-5
-
-916.443.12
-
-Agricoltura
-
 a.
 
 vengono scaricate dall’aeromobile, salvo che venga preso un accordo secondo il capoverso 2;
@@ -372,8 +447,7 @@ sono trasportate su strada a partire dall’aeroporto.
 
 controllo d’identità e il controllo fisico vengano eseguiti presso un posto d’ispezione
 frontaliero riconosciuto del Paese di destinazione secondo le disposizioni
-dell’articolo 8 numero 1 lettera b della direttiva 91/496/CEE del Consiglio del
-15 luglio 199114 che fissa i principi relativi all’organizzazione dei controlli veterinari per gli animali che provengono dai Paesi terzi e che sono introdotti nella Comunità e che modifica le direttive 89/662/CEE, 90/425/CEE e 90/675/CEE.
+dell’articolo 8 numero 1 lettera b della direttiva 91/496/CEE31.
 3 Se gli animali restano a bordo dell’aeromobile viene effettuato soltanto un control-
 
 lo documentale.
@@ -386,19 +460,42 @@ effettuare un controllo d’identità o un controllo fisico se ciò si rende nec
 ragioni di salute degli animali, di sicurezza alimentare o di protezione degli animali.
 6 Il servizio veterinario di confine:
 
-a.
+a.32 rilascia alla persona soggetta all’obbligo di dichiarazione una copia autenticata del certificato veterinario e ne conserva l’originale; e
 
-rilascia alla persona soggetta all’obbligo di dichiarazione una o, in caso di
-frazionamento delle partite, più copie autenticate dei certificati veterinari e
-conserva gli originali;
+28
 
+29
+30
+31
+
+32
+
+Direttiva del Consiglio 91/496/CEE del 15 lug. 1991 che fissa i principi relativi
+all’organizzazione dei controlli veterinari per gli animali che provengono dai paesi terzi e
+che sono introdotti nella Comunità e che modifica le direttive 89/662/CEE, 90/425/CEE e
+90/675/CEE, GU L 268 del 24.9.1991, pag. 56.
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Direttiva del Consiglio 91/496/CEE del 15 lug. 1991 che fissa i principi relativi
+all’organizzazione dei controlli veterinari per gli animali che provengono dai Paesi
+terzi e che sono introdotti nella Comunità e che modifica le direttive 89/662/CEE,
+90/425/CEE e 90/675/CEE, GU L 268 del 24 set. 1991, pag. 56.
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+
+7
+
+916.443.12
 b.
-
-attesta che i controlli non hanno dato adito a contestazioni; se sono stati prelevati campioni indica i risultati o, in loro assenza, il termine entro cui
-saranno disponibili.
 
 Art. 18
 
+Agricoltura
+
+attesta che i controlli non hanno dato adito a contestazioni; se sono stati prelevati campioni indica i risultati o, in loro assenza, il termine entro cui
+saranno disponibili.
 Partite destinate a Paesi terzi
 
 1 Il servizio veterinario di confine effettua un controllo documentale e un controllo
@@ -412,34 +509,25 @@ degli animali.
 effettuare un controllo documentale, un controllo d’identità e un controllo fisico se
 ciò si rende necessario per ragioni di salute degli animali, di sicurezza alimentare o
 di protezione degli animali.
-
-14
-
-6
-
-GU L 268 del 24 set. 1991, pag. 56.
-
-Importazione e transito per via aerea di animali provenienti da Paesi terzi
-
 Art. 19
-
-916.443.12
 
 DVCE
 
-1 Il documento veterinario comune di entrata (DVCE) è compilato in tutte le sue
+1 Il documento veterinario comune di entrata (DVCE) va compilato in tutte le sue
 
 parti per ogni partita che deve essere controllata dal servizio veterinario di confine.
-La parte 1 è compilata dalla persona soggetta all’obbligo di dichiarazione o da un
-suo incaricato, le parti restanti dal servizio veterinario di confine.
-2 La parte 1 del DVCE deve essere compilata elettronicamente tramite Traces prima
-dell’importazione.
-3 La
+La parte 1 viene compilata dalla persona soggetta all’obbligo di dichiarazione, le
+parti restanti dal servizio veterinario di confine. Per le partite di cui all’articolo 14a
+capoverso 1 il DVCE non deve essere compilato.33
+2 Per quanto riguarda le partite importate da un importatore con sede nel territorio
 
-persona soggetta all’obbligo di dichiarazione trasmette per fax, a titolo di
-dichiarazione, la parte 1 del DVCE al servizio veterinario di confine al più tardi
-24 ore prima dell’arrivo degli animali.
+d’importazione o fatte transitare attraverso uno Stato membro dell’Unione europea,
+la parte 1 del DVCE deve essere compilata elettronicamente mediante Traces. Per le
+altre partite la parte 1 del DVCE può essere presentata in formato cartaceo.34
+3 La persona soggetta all’obbligo di dichiarazione trasmette per fax, a titolo di noti-
 
+ficazione preventiva, la parte 1 del DVCE al servizio veterinario di confine prima
+dell’arrivo degli animali.35
 4 Il servizio veterinario di confine:
 
 a.
@@ -458,13 +546,30 @@ di dichiarazione affinché questa lo inoltri all’ufficio doganale.
 5 L’ufficio doganale restituisce il DVCE alla persona soggetta all’obbligo di dichia-
 
 razione dopo l’imposizione doganale.
-6 Il DVCE accompagna gli animali fino alla prima azienda di destinazione in Sviz-
+33
+34
+35
 
-zera o in uno Stato membro dell’Unione europea.
+8
+
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+
+Importazione e transito per via aerea di animali provenienti da Paesi terzi
+
+916.443.12
+
+6 Il Il DVCE accompagna gli animali fino alla prima azienda di destinazione nel
+
+territorio d’importazione o in uno Stato membro dell’Unione europea.36
 7 In caso di transito verso un Paese terzo, il DVCE accompagna gli animali fino al
 
-confine esterno dell’Unione europea, salvo in caso di trasporto aereo diretto dalla
-Svizzera in un Paese terzo.
+confine esterno dell’Unione europea, salvo in caso di trasporto aereo diretto dal
+territorio d’importazione in un Paese terzo.37
 8 Nel caso di animali sotto sorveglianza doganale o sotto sorveglianza speciale,
 
 l’esito del controllo viene annotato nel DVCE.
@@ -472,12 +577,9 @@ Art. 20
 
 Controllo del trasporto e degli oneri
 
-1 Il
+1 Il servizio veterinario di confine sorveglia il trasporto degli animali di cui all’arti-
 
-servizio veterinario di confine sorveglia il trasporto degli animali di cui
-all’articolo 8 e l’adempimento degli oneri nel luogo di destinazione. Lo svolgimento
-dei controlli nel territorio svizzero spetta al veterinario cantonale.
-
+colo 8. Lo svolgimento dei controlli all’interno del Paese spetta al veterinario cantonale.38
 2 Il servizio veterinario di confine informa mediante Traces l’autorità competente
 
 del luogo di destinazione se:
@@ -497,12 +599,7 @@ si tratta di animali destinati a determinati scopi debitamente autorizzati per i
 quali si devono fornire informazioni complementari all’autorità competente;
 oppure
 
-7
-
-916.443.12
 d.
-
-Agricoltura
 
 dopo una sosta intermedia gli animali sono stati trasferiti per via aerea in un
 altro posto d’ispezione frontaliero prima di concludere il controllo veterinario di confine.
@@ -521,11 +618,27 @@ competente dell’arrivo di una partita conformemente al capoverso 2 lettera d.
 al posto d’ispezione frontaliero entro i termini previsti, oppure che non siano stati
 adempiuti gli oneri, il servizio veterinario di confine informa l’autorità di controllo
 competente.
-6 Se
+36
+37
+38
 
-ricevono una notificazione da parte di un posto d’ispezione frontaliero
-dell’Unione europea concernente una partita destinata alla Svizzera, le autorità di
-controllo gli confermano l’arrivo e il risultato dei controlli.
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+
+9
+
+916.443.12
+
+Agricoltura
+
+6 Se ricevono una notificazione da un posto d’ispezione frontaliero dell’Unione
+
+europea concernente una partita destinata al territorio d’importazione, le autorità di
+controllo confermano allo stesso l’arrivo e il risultato dei controlli.39
 Art. 21
 
 Controllo del trasporto di partite destinate a Paesi terzi
@@ -535,27 +648,29 @@ Controllo del trasporto di partite destinate a Paesi terzi
 colo 14.
 2 Esso informa mediante Traces il posto d’ispezione frontaliero dal quale gli animali
 
-lasceranno la Svizzera o l’Unione europea a destinazione di un Paese terzo. Il posto
-d’ispezione frontaliero informa il servizio veterinario di confine svizzero quando gli
-animali hanno lasciato l’Unione europea.
-3 Se ha motivo di ritenere che una partita non abbia lasciato il territorio della Svizze-
-
-ra o dell’Unione europea entro i termini previsti, il servizio veterinario di confine
-informa l’Amministrazione delle dogane. Quest’ultima compie ulteriori accertamenti. Se l’esportazione dalla Svizzera o l’uscita dall’Unione europea non possono
-essere dimostrate, l’UFV informa gli Stati membri dell’Unione europea attraverso
-cui doveva transitare la partita.
+lasceranno il territorio d’importazione o l’Unione europea a destinazione di un Paese
+terzo. Il posto d’ispezione frontaliero informa il servizio veterinario di confine
+svizzero quando gli animali hanno lasciato l’Unione europea.40
+3 Se ha motivo di ritenere che una partita non abbia lasciato il territorio d’importazione o dell’Unione europea entro i termini previsti, il servizio veterinario di confine
+informa l’Amministrazione delle dogane. Quest’ultima compie ulteriori accertamenti. Se l’esportazione dal territorio d’importazione o l’uscita dall’Unione europea non
+possono essere dimostrate, l’UFV informa gli Stati membri dell’Unione europea
+attraverso cui doveva transitare la partita.41
 4 Se
 
 ricevono una notificazione da parte di un posto d’ispezione frontaliero
-dell’Unione europea concernente una partita in transito attraverso la Svizzera, le
-autorità di controllo gli confermano l’arrivo e il risultato dei controlli.
+dell’Unione europea concernente una partita in transito attraverso il territorio d’importazione, le autorità di controllo gli confermano l’arrivo e il risultato dei controlli.42
 Art. 22
 
 Partite non conformi
 
 1 L’importazione e il transito sono vietati se dai controlli risulta che:
 
-8
+39
+40
+41
+42
+
+10
 
 a.
 
@@ -565,10 +680,6 @@ b.
 
 gli animali sono infetti oppure si sospetta che siano infetti o portatori di un
 agente epizootico;
-
-Importazione e transito per via aerea di animali provenienti da Paesi terzi
-
-916.443.12
 
 c.
 
@@ -588,6 +699,19 @@ f.
 i certificati veterinari ufficiali o il DVCE non sono conformi alle norme
 vigenti;
 
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4167).
+
+Importazione e transito per via aerea di animali provenienti da Paesi terzi
+
+916.443.12
+
 g.
 
 il posto d’ispezione frontaliero non è riconosciuto per il controllo della specie animale in questione; oppure
@@ -606,7 +730,7 @@ un isolamento preventivo;
 
 b.
 
-le misure previste nell’ordinanza del 27 giugno 199515 sulle epizoozie se:
+le misure previste nell’ordinanza del 27 giugno 199543 sulle epizoozie se:
 1. gli animali sono infetti,
 2. si sospetta un’epizoozia,
 3. si sospetta che gli animali possano veicolare un agente epizootico,
@@ -640,17 +764,7 @@ rischio della persona soggetta all’obbligo di dichiarazione.
 3 A seconda della situazione, esso decide una misura di cui all’articolo 24 o 25
 
 oppure il rilascio degli animali.
-
-15
-
-RS 916.401
-
-9
-
-916.443.12
 Art. 24
-
-Agricoltura
 
 Respingimento
 
@@ -662,6 +776,16 @@ Art. 25
 Confisca
 
 1 Il servizio veterinario di confine confisca:
+
+43
+
+RS 916.401
+
+11
+
+916.443.12
+
+Agricoltura
 
 a.
 
@@ -682,14 +806,13 @@ gli animali morti.
 2 Il servizio veterinario di confine può ordinare, dopo aver effettuato un’ispezione
 
 sanitaria ante mortem, la macellazione degli animali secondo le disposizioni
-dell’ordinanza del 23 novembre 200516 concernente la macellazione e il controllo
+dell’ordinanza del 23 novembre 200544 concernente la macellazione e il controllo
 delle carni.
 3 Il servizio veterinario ordina l’uccisione degli animali considerati non atti alla
 
 macellazione in seguito a tale esame e di tutti gli altri animali.
 4 La persona soggetta all’obbligo di dichiarazione è tenuta a eliminare le carcasse
-
-secondo le disposizioni dell’OESA. Il servizio veterinario di confine sorveglia
+secondo le disposizioni dell’ordinanza del 23 giugno 200445 concernente l’eliminazione dei sottoprodotti di origine animale. Il servizio veterinario di confine sorveglia
 l’eliminazione.
 5 Le carcasse degli animali senza proprietario che sono stati confiscati vengono
 
@@ -708,33 +831,34 @@ procedura qualora le condizioni e gli oneri della decisione di quarantena non ve
 3 Per
 
 quanto riguarda gli animali da macello, si applicano le disposizioni
-dell’ordinanza del 23 novembre 200517 concernente la macellazione e il controllo
+dell’ordinanza del 23 novembre 200546 concernente la macellazione e il controllo
 delle carni.
-
-16
-17
-
-10
-
-RS 817.190
-RS 817.190
-
-Importazione e transito per via aerea di animali provenienti da Paesi terzi
-
 Art. 27
-
-916.443.12
 
 Costi
 
 I costi per le misure di cui agli articoli 23–26 sono a carico della persona soggetta
 all’obbligo di dichiarazione.
 
+44
+45
+46
+
+12
+
+RS 817.190
+RS 916.441.22
+RS 817.190
+
+Importazione e transito per via aerea di animali provenienti da Paesi terzi
+
+916.443.12
+
 Sezione 5: Entrata in vigore
 Art. 28
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-11
+13
 
 916.443.12
 
@@ -761,7 +885,7 @@ disporre di un sistema sufficiente di controllo degli animali.
 
 2 Essa deve disporre:
 
-12
+14
 
 a.
 
