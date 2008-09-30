@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Verordnung vom 26. Mai 1999 über die Produktion und das Inverkehrbringen von Futtermitteln (Futtermittel-Verordnung)"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20080901-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Futtermitteln
 916.307
 
 (Futtermittel-Verordnung)
-vom 26. Mai 1999 (Stand am 1. September 2008)
+vom 26. Mai 1999 (Stand am 1. Oktober 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 27a Absatz 2, 148a Absatz 3, 158 Absatz 2, 160
@@ -523,7 +523,7 @@ die Anforderungen nach Artikel 4 erfüllen;
 
 b.
 
-die Anforderungen der Freisetzungsverordnung vom 25. August 199943
+die Anforderungen der Freisetzungsverordnung vom 10. September 200843
 erfüllen, falls Ausgangsprodukte aus gentechnisch veränderten Organismen
 bestehen oder solche enthalten.44
 
@@ -533,19 +533,16 @@ der Regel auf Gesuch hin in die Liste auf.45
 4 Die Zulassung ist 10 Jahre befristet. Sie wird auf Gesuch hin jeweils um 10 Jahre
 
 verlängert, wenn die Anforderungen nach Absatz 2 weiterhin erfüllt sind.46
-5 Das Bundesamt kann im Ausland bereits bewilligte Ausgangsprodukte, die aus
 
-nicht vermehrungsfähigen gentechnisch veränderten Organismen bestehen oder
-solche enthalten, nach einem vereinfachten Verfahren zulassen.47
 39
 40
 41
 42
 43
+
 44
 45
 46
-47
 
 8
 
@@ -557,20 +554,24 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
-SR 814.911
+SR 814.911. Ausdruck gemäss Anhang 5 Ziff. 14 der Freisetzungsverordnung vom
+10. Sept. 2008, in Kraft seit 1. Okt. 2008 (SR 814.911). Diese Änd. ist im ganzen
+Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
 Fassung gemäss Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
 (AS 2005 973).
 Fassung gemäss Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
 (AS 2005 973).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3655).
 
 Futtermittel-Verordnung
 
 916.307
 
+5 Das Bundesamt kann im Ausland bereits bewilligte Ausgangsprodukte, die aus
+
+nicht vermehrungsfähigen gentechnisch veränderten Organismen bestehen oder
+solche enthalten, nach einem vereinfachten Verfahren zulassen.47
 6 Das Bundesamt kann nach der Zulassung zusätzliche Daten verlangen und jeder-
 
 zeit die Zulassung begrenzen oder zurückziehen, wenn wesentliche nachteilige
@@ -602,34 +603,33 @@ erfüllen.
 5 Für Mischungen von Zusatzstoffen, die unmittelbar an den Endverbraucher ver-
 
 kauft werden sollen, bedarf es keiner besonderen Zulassung, sofern die in der Zulassung für jeden einzelnen Zusatzstoff festgelegten Verwendungsbedingungen eingehalten werden.50
-Art. 7a51
 
-Liste der gentechnisch veränderten Zusatzstoffe
-und Diätfuttermittel
-
-1 Zusatzstoffe, ausgenommen Zusatzstoffe nach Artikel 8 Absatz 1bis, und Diätfuttermittel, die aus gentechnisch veränderten Organismen bestehen, solche enthalten
-oder aus solchen hergestellt wurden, sind zugelassen, wenn sie in der Liste der
-
+47
 48
 49
 50
-51
 
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3655).
 Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4065).
 Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4065).
 Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
-Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 973).
 
 9
 
 916.307
+Art. 7a51
 
 Landwirtschaft
 
+Liste der gentechnisch veränderten Zusatzstoffe
+und Diätfuttermittel
+
+1 Zusatzstoffe, ausgenommen Zusatzstoffe nach Artikel 8 Absatz 1bis, und Diätfuttermittel, die aus gentechnisch veränderten Organismen bestehen, solche enthalten
+oder aus solchen hergestellt wurden, sind zugelassen, wenn sie in der Liste der
 zugelassenen gentechnisch veränderten Zusatzstoffe und Diätfuttermittel (GVOFuttermittelliste II) enthalten sind. Diese Voraussetzungen gelten auch für Zusatzstoffe und Diätfuttermittel, die schon in der Zusatzstoffliste nach Artikel 7 Absatz 1
 enthalten sind.
 2 Gentechnisch veränderte Zusatzstoffe und Diätfuttermittel werden in die GVO-
@@ -641,7 +641,7 @@ die Anforderungen nach Artikel 4 erfüllen;
 
 b.
 
-die Anforderungen der Freisetzungsverordnung vom 25. August 199952
+die Anforderungen der Freisetzungsverordnung vom 10. September 200852
 erfüllen, falls sie aus gentechnisch veränderten Organismen bestehen oder
 solche enthalten.
 
@@ -667,7 +667,7 @@ die Anforderungen nach Artikel 4 erfüllen;
 
 b.
 
-die Anforderungen der Freisetzungsverordnung vom 25. August 199954
+die Anforderungen der Freisetzungsverordnung vom 10. September 200854
 erfüllen, falls sie aus gentechnisch veränderten Organismen bestehen oder
 solche enthalten.55
 
@@ -675,13 +675,7 @@ solche enthalten.55
 3 Das Bundesamt kann die Bewilligung befristen, mit Auflagen versehen und an
 
 Bedingungen knüpfen sowie besondere Kennzeichnungen vorschreiben.
-4 Ist die Eignung eines bewilligungspflichtigen Zusatzstoffes oder Silierungszusatzes
-
-noch nicht definitiv abgeklärt und ist aus Gründen, die nicht dem Gesuchsteller
-anzulasten sind, ein lange andauerndes Bewilligungsverfahren zu erwarten, so kann
-das Bundesamt während maximal fünf Jahren eine provisorische Bewilligung erteilen, wenn das Produkt wenigstens geeignet erscheint und weder Mensch, Tier noch
-Umwelt gefährden kann.
-
+51
 52
 53
 54
@@ -689,6 +683,8 @@ Umwelt gefährden kann.
 
 10
 
+Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 973).
 SR 814.911
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5555).
@@ -700,6 +696,12 @@ Futtermittel-Verordnung
 
 916.307
 
+4 Ist die Eignung eines bewilligungspflichtigen Zusatzstoffes oder Silierungszusatzes
+
+noch nicht definitiv abgeklärt und ist aus Gründen, die nicht dem Gesuchsteller
+anzulasten sind, ein lange andauerndes Bewilligungsverfahren zu erwarten, so kann
+das Bundesamt während maximal fünf Jahren eine provisorische Bewilligung erteilen, wenn das Produkt wenigstens geeignet erscheint und weder Mensch, Tier noch
+Umwelt gefährden kann.
 5 Zusatzstoffe und Silierungszusätze, die mit einer Bewilligung eingeführt oder in
 
 Verkehr gebracht56 worden sind, brauchen auf den nachfolgenden Handelsstufen
@@ -745,29 +747,28 @@ Silierungszusätzen und Diätfuttermitteln
 1 Ist ein Zusatzstoff, Silierungszusatz oder Diätfuttermittel bereits in einem anderen
 
 Land mit vergleichbaren Vorschriften zugelassen, so werden die Ergebnisse der
-dafür durchgeführten Prüfungen berücksichtigt, soweit neben den Gesuchsunterlagen nach Artikel 17 auch die Zulassungsbescheinigung dieses Landes und eine
-Kopie der Zulassungsunterlagen eingereicht werden.58
-2 Das Bundesamt erlässt eine Liste jener Länder, deren Anforderungen an die Zulas-
-
-sung als gleichwertig anerkannt werden.
+dafür durchgeführten Prüfungen berücksichtigt, soweit neben den Gesuchsunter-
 
 56
 57
-58
 
 Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4065). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Ausdruck gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4065).
-Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4065).
 
 11
 
 916.307
-Art. 12
 
 Landwirtschaft
+
+lagen nach Artikel 17 auch die Zulassungsbescheinigung dieses Landes und eine
+Kopie der Zulassungsunterlagen eingereicht werden.58
+2 Das Bundesamt erlässt eine Liste jener Länder, deren Anforderungen an die Zulas-
+
+sung als gleichwertig anerkannt werden.
+Art. 12
 
 Anforderungen an die Produkte
 
@@ -823,16 +824,16 @@ Zulassung festgelegten Eigenschaften und nur für den vorgesehenen Verwendungszw
 
 Verkehr bringen will, muss diese dem Bundesamt anmelden. Das Departement
 regelt die Einzelheiten des Anmeldeverfahrens.61
-4 Das Departement kann die Abgabe und die Verwendung von bestimmten Zusatz-
 
-stoffen und Vormischungen einschränken.
-
+58
 59
 60
 61
 
 12
 
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4065).
 Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065).
 Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4065).
@@ -842,6 +843,10 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 Futtermittel-Verordnung
 
 916.307
+
+4 Das Departement kann die Abgabe und die Verwendung von bestimmten Zusatz-
+
+stoffen und Vormischungen einschränken.
 
 3. Abschnitt: Mischfuttermittel und Vormischungen
 Art. 14
@@ -884,20 +889,12 @@ Zulassungsverfahren
 Gesuch ist zusammen mit den vollständigen Unterlagen dem Bundesamt
 einzureichen.64
 
-2 Das Bundesamt unterbreitet das Zulassungsgesuch weiteren Bundesstellen und der
-
-Fachkommission des Instituts zur Stellungnahme, wenn deren Aufgabenbereich
-berührt ist.65
-
 62
 63
 64
-65
 
 Fassung gemäss Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
 (AS 2005 973).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3655).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
@@ -909,10 +906,15 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 
 Landwirtschaft
 
+2 Das Bundesamt unterbreitet das Zulassungsgesuch weiteren Bundesstellen und der
+
+Fachkommission des Instituts zur Stellungnahme, wenn deren Aufgabenbereich
+berührt ist.65
 3 Futtermittel, die aus gentechnisch veränderten Organismen bestehen oder solche
 
 enthalten, dürfen nur zugelassen werden, wenn zusätzlich zu dieser Verordnung die
-Anforderungen der Freisetzungsverordnung vom 25. August 199966 erfüllt sind.67
+Anforderungen der Freisetzungsverordnung vom 10. September 200866 erfüllt
+sind.67
 4 Das Departement kann weitere Einzelheiten des Zulassungsverfahrens regeln, ins-
 
 besondere die Anforderungen an die Gesuchsunterlagen.
@@ -944,19 +946,15 @@ e.68 den Nachweis, dass das Futtermittel bei vorschriftsgemässem Gebrauch keine
 Tier noch Umwelt gefährden kann.
 2 Für Futtermittel, die aus gentechnisch veränderten Organismen bestehen oder sol-
 
-che enthalten, müssen die Gesuchsunterlagen zusätzlich zu den Anforderungen dieser Verordnung diejenigen nach Artikel 14 der Freisetzungsverordnung vom
-25. August 199969 erfüllen.70
+che enthalten, müssen die Gesuchsunterlagen zusätzlich zu den Anforderungen dieser Verordnung diejenigen nach Artikel 28 der Freisetzungsverordnung vom
+10. September 200869 erfüllen.70
 2bis Für Futtermittel, die aus gentechnisch veränderten Organismen bestehen, solche
 enthalten oder aus solchen hergestellt wurden, müssen die Gesuchsunterlagen
 zusätzlich zu den Angaben nach dieser Verordnung die Angaben nach dem
 Anhang 1 der Verordnung des EDI vom 23. November 200571 über gentechnisch
 veränderte Lebensmittel enthalten.72
-3 Der
 
-Gesuchsteller hat Beweismittel, wie wissenschaftliche Publikationen, Versuchsprotokolle, Gutachten, amtliche Veröffentlichungen im Gesuch zu nennen oder
-diesem beizulegen; diese Angaben sind bei Gesuchen für Diätfuttermittel nicht
-erforderlich.
-
+65
 66
 67
 68
@@ -967,14 +965,16 @@ erforderlich.
 
 14
 
-SR 814.911
-Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.911).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.911).
+in Kraft seit 1. Nov. 1999 [AS 1999 2748].
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3655).
+SR 814.911
+Fassung gemäss Anhang 5 Ziff. 14 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 SR 817.022.51
 Eingefügt durch Ziff. I der V vom 26. Jan. 2005 (AS 2005 973). Fassung gemäss Ziff. I
 der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3655).
@@ -982,6 +982,12 @@ der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3655).
 Futtermittel-Verordnung
 
 916.307
+
+3 Der
+
+Gesuchsteller hat Beweismittel, wie wissenschaftliche Publikationen, Versuchsprotokolle, Gutachten, amtliche Veröffentlichungen im Gesuch zu nennen oder
+diesem beizulegen; diese Angaben sind bei Gesuchen für Diätfuttermittel nicht
+erforderlich.
 
 4 Genügt
 
@@ -1024,14 +1030,11 @@ Registrierungspflicht
 1 Wer Futtermittel, auch für den Eigengebrauch, produziert, importiert, lagert, beför-
 
 dert oder in Verkehr bringt, muss für seine Tätigkeit beim Bundesamt registriert
-sein. Diese Vorschrift gilt nicht für die Abgabe von Heimtierfuttermitteln an den
-Endverbraucher im Detailhandel.77
 
 73
 74
 75
 76
-77
 
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
@@ -1041,8 +1044,6 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5555).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5555).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3655).
 
 15
 
@@ -1050,6 +1051,8 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 
 Landwirtschaft
 
+sein. Diese Vorschrift gilt nicht für die Abgabe von Heimtierfuttermitteln an den
+Endverbraucher im Detailhandel.77
 2 Wer Mischfuttermittel, die bestimmte Zusatzstoffe enthalten, produziert, auch für
 
 den Eigenbedarf, oder solche als zwischengeschaltete Person in Verkehr bringt,
@@ -1079,6 +1082,7 @@ Zulassung
 
 in Verkehr bringt, muss vom Bundesamt zugelassen sein:
 
+77
 78
 79
 80
@@ -1102,9 +1106,9 @@ b.
 Vormischungen mit folgenden Zusatzstoffen:
 1. Kokzidiostatika und Histomonostatika,
 2. Wachstumsförderer,
-3. Vitamin A und Vitamin D,
-4. die Spurenelemente Kupfer und Selen.
 
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3655).
 SR 916.020
 Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3655).
@@ -1113,7 +1117,13 @@ der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
 
 Futtermittel-Verordnung
 
+3.
+4.
+
 916.307
+
+Vitamin A und Vitamin D,
+die Spurenelemente Kupfer und Selen.
 
 2 Wer für das Inverkehrbringen oder für den ausschliesslichen Bedarf des eigenen
 
@@ -1592,7 +1602,8 @@ die Bezeichnung der Partie oder jede andere Angabe zur Gewährleistung der
 Rückverfolgbarkeit der Ausgangsprodukte.103
 
 2bis Wird eine in Verkehr gebrachte Partie aufgeteilt, so sind die Angaben nach
-Absatz 2, zusammen mit einem Hinweis auf die ursprüngliche Partie, auf der Verpackung, dem Behältnis oder im Begleitpapier von jedem Teil der Partie anzugeben.104
+Absatz 2, zusammen mit einem Hinweis auf die ursprüngliche Partie, auf der Verpackung, dem Behältnis oder im Begleitpapier von jedem Teil der Partie
+anzugeben.104
 3 Die Angaben müssen gut lesbar, unverwischbar und in mindestens einer Amtsspra-
 
 che gemacht werden.
@@ -2031,8 +2042,8 @@ werden.
 129
 
 [AS 1994 708, 1999 303 Ziff. I 18]
-Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff.
-I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
+Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065). Fassung gemäss
+Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
 130 AS 2005 973. Aufgehoben durch Ziff. IV 70 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 131 AS 2008 3655
