@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/129925/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/129928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn sie sich hier, ungeachtet vorübergehender Unterbrechung, bei Ausübung ein
 Steuergesetz für weibliche und männliche Personen, ausser wenn sich aus der
 Natur der Sache ergibt, dass ein Begriff ausschliesslich auf Angehörige eines
 bestimmten Geschlechts ausgelegt werden kann.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 1
 
@@ -134,7 +134,7 @@ oder eine Einschränkung durch ein Doppelbesteuerungsabkommen.
 Für den Steuersatz ist, unter Anwendung des Verheiratetentarifs und
 der Sozialabzüge für Verheiratete, auf das gesamte eheliche Einkommen und Vermögen abzustellen.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 3
 
@@ -192,7 +192,6 @@ Steuerpflichtigen aus dem Kanton oder mit dem Wegfall der im Kanton steuerbaren 
 werden im interkantonalen Verhältnis durch das Bundesgesetz über
 die Harmonisierung der direkten Steuern der Kantone und Gemeinden9 sowie durch die Grundsätze des Bundesrechts über das Verbot
 der interkantonalen Doppelbesteuerung bestimmt.18
-
 4
 
 Steuergesetz (StG)
@@ -229,7 +228,7 @@ solche gesicherte Forderungen veräussern oder verwerten, bis
 zum Betrag des Reinerlöses, wenn der Steuerpflichtige keinen
 steuerrechtlichen Wohnsitz in der Schweiz hat.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 5
 
@@ -314,7 +313,7 @@ a. Grundsatz
 2 Zu den Einkünften aus selbstständiger Erwerbstätigkeit zählen
 auch alle Kapitalgewinne aus Veräusserung, Verwertung oder buchmässiger Aufwertung von Geschäftsvermögen. Der Veräusserung gleichgestellt ist die Überführung von Geschäftsvermögen in das Privatvermögen oder in ausländische Betriebe oder Betriebsstätten.19
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 7
 
@@ -361,7 +360,6 @@ rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im
 Erlebensfall oder bei Rückkauf, ausser wenn diese Kapitalversicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt
 die Auszahlung der Versicherungsleistung ab dem vollendeten
 60. Altersjahr des Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei,
-
 8
 
 Steuergesetz (StG)
@@ -404,7 +402,7 @@ Person, an welcher der Veräusserer oder Einbringer nach der
 soweit die gesamthaft erhaltene Gegenleistung den Nennwert der
 übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch,
 wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 9
 
@@ -495,7 +493,7 @@ i.
 die bei Glücksspielen in Spielbanken im Sinn des Spielbankengesetzes vom 18. Dezember 199815 erzielten Gewinne.
 a.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 11
 
@@ -590,7 +588,7 @@ b. die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten, Einkommens
 unabhängige
 Abzüge
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 13
 
@@ -669,7 +667,7 @@ Stehen Kinder unter gemeinsamer elterlicher
 Sorge nicht gemeinsam besteuerter Eltern,
 kommt der Kinderabzug demjenigen Elternteil
 zu, aus dessen versteuerten Einkünften der Unterhalt des Kindes zur Hauptsache bestritten wird.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 15
 
@@ -783,7 +781,7 @@ der einmaligen eine jährliche Leistung von einem Zehntel der Kapitalleistung au
 mindestens 2 Prozent. Es wird stets eine volle Jahressteuer erhoben.
 2 Die Sozialabzüge gemäss § 34 werden nicht gewährt.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 17
 
@@ -868,7 +866,7 @@ lagung aufgeschoben worden, gilt § 219 Abs. 2–5 sinngemäss.
 zwischen dem Mittel der Ertragswerte und dem Mittel der tatsächlichen Verkehrswerte des Grundstücks je am Anfang und am Ende der
 massgebenden Besitzesdauer.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 19
 
@@ -979,7 +977,7 @@ Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
 § 51. 1 Das steuerbare Vermögen bemisst sich nach dem Stand am III. Vermögensbesteuerung
 Ende der Steuerperiode oder der Steuerpflicht.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 21
 
@@ -1077,7 +1075,7 @@ die im Kanton steuerbaren Werte nach dem Steuersatz, der ihrem beschränkter
 Steuerpflicht
 gesamten Gewinn und Kapital entspricht. Vorbehalten bleibt jedoch
 Abs. 2.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 23
 
@@ -1127,7 +1125,6 @@ vermittelnde juristische Person in der Schweiz weder ihren Sitz noch
 ihre tatsächliche Verwaltung hat; Käufer und Verkäufer haften jedoch
 nur solidarisch, soweit sie einer juristischen Person mit Sitz im Ausland
 einen entsprechenden Auftrag erteilt haben.
-
 24
 
 Steuergesetz (StG)
@@ -1169,7 +1166,7 @@ deren Anleger ausschliesslich steuerbefreite Einrichtungen der
 beruflichen Vorsorge nach lit. e oder steuerbefreite inländische
 Sozialversicherungs- und Ausgleichskassen nach lit. f sind.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 25
 
@@ -1248,7 +1245,7 @@ fortbesteht und die bisher für die Gewinnsteuer massgeblichen Werte
 a. bei der Umwandlung in ein Personenunternehmen oder in eine
 andere juristische Person,
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 27
 
@@ -1328,7 +1325,7 @@ kollektiven
 2 Von den steuerbaren Erträgen der Vereine können die zu deren Kapitalanlagen46
 Erzielung erforderlichen Aufwendungen in vollem Umfang abgezogen
 werden, andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 29
 
@@ -1415,7 +1412,7 @@ Gesellschaften
 tätigkeit ausüben, entrichten die Gewinnsteuer wie folgt:
 a. Erträge aus Beteiligungen gemäss § 72 sowie Kapital- und Aufwertungsgewinne auf solchen Beteiligungen sind steuerfrei,
 b. die übrigen Einkünfte aus der Schweiz werden ordentlich besteuert,
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 31
 
@@ -1518,7 +1515,7 @@ mille, für alle anderen juristischen Personen 0,75 Promille des steuerbaren Eig
 Personen, einschliesslich der kollektiven Kapitalanlagen mit direktem
 Grundbesitz, unter Fr. 100 000 wird nicht besteuert.46
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 33
 
@@ -1618,7 +1615,7 @@ den Steuerabzug auszustellen,
 c. die Steuern periodisch dem kantonalen Steueramt abzuliefern, mit
 ihm darüber abzurechnen und ihm zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 35
 
@@ -1702,7 +1699,7 @@ Kanton erhalten, werden für diese Leistungen nach den §§ 88–90 besteuert.
 Bundessteuer
 sprechenden Ansätze für die direkte Bundessteuer.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 37
 
@@ -1792,7 +1789,7 @@ c. das Grundpfand liegt.
 in welcher der Schuldner der steuerbaren Leistung bei Fälligkeit Sitz
 oder Betriebsstätte hat.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 39
 
@@ -1883,7 +1880,7 @@ Gegenpartei einen abweichenden Antrag gestellt hat.25
 3 Im Übrigen treffen die Rekurskommissionen ihre Entscheide in
 Dreierbesetzung.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 41
 
@@ -1964,8 +1961,8 @@ und die staatlichen Sparkassenkontrolleure.
 § 122. 1 Die Gemeindesteuerämter stellen gegen Gebühr Aus- 4. Steuerweise über das steuerbare Einkommen und Vermögen, den steuer- ausweise
 baren Reingewinn und das steuerbare Kapital gemäss letzter rechtskräftiger Einschätzung oder auf Grund der letzten Steuererklärung
 aus. Ausnahmsweise können auch Ausweise über frühere Einschätzungen ausgestellt werden.
-2 Die Bestimmungen des kantonalen Datenschutzgesetzes3 bleiben
-vorbehalten.
+2 Die Bestimmungen des Gesetzes über die Information und den
+Datenschutz2, 48 bleiben vorbehalten.
 3 Sind die Daten im Steuerregister gesperrt, kann ein Steuerausweis nur ausgestellt werden, wenn die gesuchstellende Person glaubhaft macht, dass die Sperrung sie in der Verfolgung eigener Rechte
 gegenüber dem Steuerpflichtigen behindert. Das Begehren ist dem
 Steuerpflichtigen zur Stellungnahme zu unterbreiten. Der Entscheid
@@ -1980,7 +1977,7 @@ aus.
 2 Sie unterschreiben die Steuererklärung gemeinsam.
 3 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein Ehegatte innert Frist handelt.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 43
 
@@ -2078,7 +2075,7 @@ Einschätzung rechtskräftig geworden ist.
 3 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des
 Jahres ein, in dem die Steuern rechtskräftig festgesetzt worden sind.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 45
 
@@ -2165,7 +2162,7 @@ seine Erträgnisse,
 h. Personen, die mit dem Steuerpflichtigen Geschäfte tätigen oder getätigt haben, über die beiderseitigen Ansprüche und Leistungen.
 2 Reicht der Steuerpflichtige trotz Mahnung die nötigen Bescheinigungen nicht ein, kann sie die Steuerbehörde vom Dritten einfordern.
 Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 47
 
@@ -2263,7 +2260,7 @@ scheids und des vorangegangenen Verfahrens gerügt werden.
 eine kurze, nicht erstreckbare Nachfrist zur Behebung des Mangels angesetzt unter der Androhung, sonst auf den Rekurs nicht einzutreten.
 Die Beweismittel sollen der Rekursschrift beigelegt oder, soweit dies
 nicht möglich ist, genau bezeichnet werden.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 49
 
@@ -2349,7 +2346,7 @@ hat.
 
 * Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die Beschwerde in öffenlich-rechtlichen Angelegenheiten an das Bundesgericht zu
 verstehen (OS 61, 480).
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 51
 
@@ -2442,7 +2439,7 @@ festgestellt und im Inventar vorgemerkt.
 verwalten oder verwahren, dürfen über dieses vor Aufnahme des In- der Inventaraufnahme
 ventars nur mit Zustimmung der Inventarbehörde verfügen.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 53
 
@@ -2517,7 +2514,7 @@ und Schlussder letzten Steuererklärung oder der letzten Einschätzung oder der 
 mutmassliche Steuerbetrag für die laufende Steuerperiode.
 3 Nach Vornahme der Einschätzung wird die Schlussrechnung zugestellt.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 55
 
@@ -2610,7 +2607,7 @@ Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs8.
 Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 2 Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs8 ist nicht zulässig.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 57
 
@@ -2713,7 +2710,7 @@ den Periode anzumelden. Später angemeldete Ansprüche sind verwirkt.
 § 194. 1 Das Steueramt der Einschätzungsgemeinde oder, auf sein b. Ermittlung
 Verlangen, das kantonale Steueramt ermittelt die Ausscheidungs- der Grundlagen
 grundlagen gestützt auf die Einschätzung für die Staatssteuer und allfällige weitere Erhebungen.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 59
 
@@ -2824,7 +2821,7 @@ lichen Grundstücken ein gesetzliches Pfandrecht zu.
 
 Grundstücken
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 61
 
@@ -2922,7 +2919,7 @@ der Erlös innert angemessener Frist zum Erwerb eines neuen
 oder zur Verbesserung eines eigenen Ersatzgrundstücks im Kanton mit gleicher Funktion verwendet wird,
 h. vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstücks, soweit der Erlös innert angemessener Frist zum Erwerb eines selbst bewirtschafteten Ersatzgrundstücks oder zur Verbesserung der eigenen, selbst bewirtschafteten
 land- oder forstwirtschaftlichen Grundstücke im Kanton verwendet wird,
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 63
 
@@ -3003,7 +3000,7 @@ nach dem gesamten Gewinn.
 anzurechnen.
 2 Aufwendungen sind anrechenbar, soweit sie die veräusserte Parzelle betreffen; unausscheidbare Aufwendungen sind anteilmässig anrechenbar.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 65
 
@@ -3116,7 +3113,7 @@ wird mit Busse bestraft.
 Steuer. Sie kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem Verschulden bis auf das Dreifache erhöht werden.
 3 Bei Selbstanzeige wird die Busse auf einen Fünftel der hinterzogenen Steuer ermässigt.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 67
 
@@ -3218,7 +3215,7 @@ dachts schriftlich eröffnet.
 2 Die Einleitung des Strafverfahrens wegen Verletzung von Verfahrenspflichten kann direkt durch Erlass eines Strafbescheids erfolgen.
 § 245.
 ziehen.
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 1
 
@@ -3319,7 +3316,7 @@ Partei die nötigen Vorkehren zur Ergänzung der Untersuchung.
 waltungsgericht von sich aus oder auf Antrag einer Partei die Öffentlichkeit von den Verhandlungen ganz oder teilweise ausschliessen.
 2 Soweit erforderlich führt das Verwaltungsgericht ein Beweisverfahren durch.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 71
 
@@ -3412,7 +3409,7 @@ von Steuerabkommen
 
 * Unter der Nichtigkeitsbeschwerde an das Bundesgericht ist die Beschwerde in
 Strafsachen an das Bundesgericht zu verstehen (OS 61, 480).
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 73
 
@@ -3515,7 +3512,7 @@ Rückstellungen und die Unterlassung geschäftsmässig begründeter
 Abschreibungen und Rückstellungen.
 3 Für den Satz der Jahressteuer ist auf das Gesamteinkommen abzustellen, das sich nach dem alten Steuergesetz in der Ende 1998 massgeblichen Fassung ergibt. Im Übrigen gelten jedoch die neuen Sozialabzüge und Tarife gemäss §§ 34 und 35.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 75
 
@@ -3608,7 +3605,7 @@ endet, als Gestehungskosten.
 
 * Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die Beschwerde in öffenlich-rechtlichen Angelegenheiten an das Bundesgericht zu
 verstehen (OS 61, 480).
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 77
 
@@ -3646,7 +3643,7 @@ VI. Änderung
 bisherigen
 Rechts
 
-§ 284. Das EG zum ZGB vom 2. April 19112 wird wie folgt geändert: . . .17
+§ 284. Das EG zum ZGB vom 2. April 19113 wird wie folgt geändert: . . .17
 
 VII. Inkrafttreten des
 neuen Gesetzes
@@ -3657,8 +3654,8 @@ am 1. Januar 1999 in Kraft.
 1
 
 OS 54, 193.
-LS 230.
-3 LS 236.1.
+LS 170.4.
+3 LS 230.
 2
 
 78
@@ -3711,7 +3708,7 @@ Kraft seit 1. Januar 2005.
 seit 1. Juli 2005 (OS 59, 289).
 5
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 79
 
@@ -3753,5 +3750,7 @@ seit 1. Januar 2008.
 seit 1. Januar 2008.
 47 Aufgehoben durch G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In
 Kraft seit 1. Januar 2008.
+48 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
+317).
 
 80
