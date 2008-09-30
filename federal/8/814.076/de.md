@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO)"
 short: "VBO"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20080101-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,20 +16,21 @@ Verordnung
 des Umweltschutzes sowie des Natur- und Heimatschutzes
 beschwerdeberechtigten Organisationen
 (VBO)1
-vom 27. Juni 1990 (Stand am 1. Januar 2008)
+vom 27. Juni 1990 (Stand am 1. Oktober 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 55 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832
-(USG)
-und auf Artikel 12 Absatz 2 des Bundesgesetzes vom 1. Juli 19663 über
-den Natur- und Heimatschutz (NHG),4
+gestützt auf die Artikel 55 Absatz 3 und 55f Absatz 2 des Umweltschutzgesetzes
+vom 7. Oktober 19832 (USG),
+auf Artikel 28 Absatz 2 des Gentechnikgesetzes vom 21. März 20033 (GTG)
+und auf Artikel 12 Absatz 3 des Bundesgesetzes vom 1. Juli 19664 über den
+Natur- und Heimatschutz (NHG),5
 verordnet:
-Art. 15
+Art. 16
 
 Beschwerdeberechtigte Umweltschutzorganisationen
 
-Beschwerdeberechtigt nach Artikel 55 USG oder Artikel 12 NHG sind die im
-Anhang aufgeführten Organisationen.
+Beschwerdeberechtigt nach den Artikeln 55 und 55f USG, 28 GTG oder 12 NHG
+sind die im Anhang aufgeführten Organisationen.
 Art. 2
 
 Kontrolle
@@ -37,11 +38,11 @@ Kontrolle
 1 Ändern
 
 beschwerdeberechtigte Organisationen ihren statutarischen Zweck, ihre
-Rechtsform oder ihre Bezeichnung, so müssen sie dies dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (Departement) unverzüglich mitteilen.6
+Rechtsform oder ihre Bezeichnung, so müssen sie dies dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (Departement) unverzüglich mitteilen.7
 
 2 Das Departement kontrolliert, ob die beschwerdeberechtigten Organisationen die
 
-Voraussetzungen für das Beschwerderecht erfüllen.7 Stellt es fest, dass eine Organisation diesen nicht mehr genügt, so beantragt es dem Bundesrat, den Anhang entsprechend zu ändern.
+Voraussetzungen für das Beschwerderecht erfüllen.8 Stellt es fest, dass eine Organisation diesen nicht mehr genügt, so beantragt es dem Bundesrat, den Anhang entsprechend zu ändern.
 
 AS 1990 1086
 1
@@ -49,14 +50,18 @@ Fassung des Tit. gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
 2
 SR 814.01
 3
-SR 451
+SR 814.91
 4
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
+SR 451
 5
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
+Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 6
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
+Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 7
+Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
+8
 Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
 
 1
@@ -68,41 +73,40 @@ Schutz des ökologischen Gleichgewichts
 
 Gesuche weiterer Organisationen
 
-1 Organisationen, welche die Voraussetzungen nach Artikel 55 Absatz 1 USG oder
+1 Organisationen, welche die Voraussetzungen nach den Artikeln 55 Absatz 1 und
 
-Artikel 12 Absatz 1 NHG erfüllen, werden auf Gesuch in das Verzeichnis der
-beschwerdeberechtigten Organisationen aufgenommen (Anhang).8
+55f Absatz 1 USG, 28 Absatz 1 GTG oder 12 Absatz 1 NHG erfüllen, werden auf
+Gesuch in das Verzeichnis der beschwerdeberechtigten Organisationen aufgenommen (Anhang).9
 2 Sie müssen ihr Gesuch dem Bundesrat mindestens 18 Monate vor dem Zeitpunkt
 
 einreichen, auf den sie das Beschwerderecht erlangen wollen.
-Art. 49
+Art. 410
 Art. 5
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1990 in Kraft.
 
-8
 9
+10
 
 2
 
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
+Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 Aufgehoben durch Ziff. IV 29 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
+814.076
+
 Bezeichnung der beschwerdeberechtigten Umweltschutzorganisationen
 
-814.076
-Anhang10
+Anhang11
 (Art. 1)
 
-Verzeichnis der nach dem USG oder dem NHG
+Verzeichnis der nach dem USG, dem GTG oder dem NHG
 beschwerdeberechtigten Organisationen
 Organisationen
-
-beschwerdeberech- beschwerdeberechtigt nach USGa
-tigt nach NHGb
 
 1. Rheinaubund (Schweizerische Arbeitsgemeinschaft
 für Natur u. Heimat)
@@ -134,101 +138,111 @@ Schutze der Flüsse und Seen)
 Pflege ländlicher Bau- und Wohnkultur
 25. Schweizerische Greina-Stiftung (SGS)
 26. Dachverband Schweizerischer Jagdverbände
-(CHJV)11
+(CHJV)12
 27. Schweizerische Gesellschaft für Höhlenforschung
 28. Gesellschaft für Schweizerische Kunstgeschichte
 (GSK)
-29. Ärztinnen und Ärzte für Umweltschutz
-30. Alpen-Initiative
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-
-x
-x
-x
-x
-
-x
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-
-x
-
-a
-b
-
-Die mit x bezeichneten Organisationen sind nach Artikel 55 USG beschwerdeberechtigt.
-Die mit x bezeichneten Organisationen sind nach Artikel 12 NHG beschwerdeberechtigt.
-
-10
-
-Fassung gemäss Ziff. II der V vom 15. Juni 1998 (AS 1998 1570). Bereinigt gemäss
-Ziff. I der V vom 18. Okt. 2000 (AS 2000 2671) und vom 16. April 2003, in Kraft seit
-1. Juni 2003 (AS 2003 1142).
-Heute: JagdSchweiz.
 
 11
+
+12
+
+beschwerdeberech- beschwerdeberechtigt nach NHGb
+tigt nach USGa
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+
+x
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+
+Fassung gemäss Ziff. II der V vom 15. Juni 1998 (AS 1998 1570). Bereinigt gemäss
+Ziff. I der V vom 18. Okt. 2000 (AS 2000 2671), vom 16. April 2003 (AS 2003 1142)
+und Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit
+1. Okt. 2008 (SR 814.911).
+Heute: JagdSchweiz.
 
 3
 
 814.076
 
+Organisationen
+
+29. Alpen-Initiative
+30. Mountain Wilderness
+a
+b
+
 4
 
 Schutz des ökologischen Gleichgewichts
+
+beschwerdeberech- beschwerdeberechtigt nach NHGb
+tigt nach USGa
+
+x
+x
+
+x
+x
+
+Die mit x bezeichneten Organisationen sind nach Artikel 55 USG beschwerdeberechtigt.
+Die mit x bezeichneten Organisationen sind nach Artikel 12 NHG beschwerdeberechtigt.
