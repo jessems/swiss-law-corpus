@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale (OSF)"
 short: "OSF"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20080101-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité relevant de la compétence fédérale
 120.72
 
 (OSF)
-du 27 juin 2001 (Etat le 1er janvier 2008)
+du 27 juin 2001 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 23, al. 1, 29 et 30 de la loi fédérale du 21 mars 1997 instituant
@@ -50,9 +50,9 @@ Art. 3
 
 Recours à des services privés
 
-1 Les services fédéraux mentionnés à l’art. 23, al. 2, LMSI peuvent confier leurs tâ-
+1 Les services fédéraux mentionnés à l’art. 23, al. 2, LMSI peuvent confier leurs
 
-ches de protection à des services privés.
+tâches de protection à des services privés.
 2 Le service peut confier à des services privés:
 
 a.
@@ -74,7 +74,7 @@ Sécurité de la Confédération
 la protection de manifestations de la Confédération en vue, le cas échéant,
 d’épauler la police.
 
-3 ...2
+3 …2
 
 Art. 4
 
@@ -198,8 +198,7 @@ fonctionnaires de police relèvent de l’autorité de la Confédération durant
 nance LMSI sur les prestations financières5. Si le plafond prévu à l’art. 3, al. 1, de
 l’ordonnance n’est pas atteint, la Confédération dédommage les cantons de leurs
 frais de salaires, y compris les contributions d’employeur et les primes de
-l’assurance obligatoire contre les accidents professionnels, pour la durée de
-l’engagement. Elle prend également en charge les frais et dépenses courants liés à
+l’assurance obligatoire contre les accidents professionnels, pour la durée de l’engagement. Elle prend également en charge les frais et dépenses courants liés à
 l’engagement.
 3
 4
@@ -243,11 +242,9 @@ organisationnelles ordonnées par les départements et les offices.
 
 tion compétentes en matière de construction, dans toutes les questions relevant de la
 protection des bâtiments.
-L’appréciation de la menace, et toutes les mesures de sécurité en découlant sont
+3 L’appréciation de la menace, et toutes les mesures de sécurité en découlant sont
+
 exécutées de manière indépendante, pour leurs bâtiments par:
-
-3
-
 a.
 
 les écoles polytechniques fédérales et les instituts qui leur sont rattachés, les
@@ -384,44 +381,58 @@ Les personnes physiques ou morales qui, à titre de détentrices de secrets ou d
 cadre de l’attribution d’un mandat, entrent en contact avec des informations visées à
 l’art. 2, al. 1, de l’ordonnance du 10 décembre 1990 sur la classification et le traitement d’informations de l’administration civile7 peuvent être tenues de signer un
 accord concernant le maintien du secret.
-Art. 15
+Art. 158
 
 Vidéosurveillance et enregistrement
 
 1 Le service peut utiliser des appareils de prise de vues et d’enregistrement d’images
 
 dans des lieux publics et accessibles à tous, afin de déceler les dangers qui menacent
-des personnes et leurs biens, des bâtiments de la Confédération ainsi que des représentations étrangères et des organisations internationales pour autant que celles-ci
+des personnes et leurs biens, des bâtiments de la Confédération, ainsi que des représentations étrangères et des organisations internationales pour autant que celles-ci
 consentent à l’enregistrement de ces données.
 2 Il peut, à l’initiative des personnes exerçant le droit de police dans les bâtiments de
 
 la Confédération (art. 23, al. 2, LMSI), utiliser des appareils de prise de vues et
 d’enregistrement d’images dans ces bâtiments, pour autant que la mesure soit nécessaire pour la protection des bâtiments et de ses occupants.
+3 Si les signaux d’image enregistrés contiennent des données concernant des person-
 
+nes, ils doivent être protégés contre tout traitement abusif par des mesures organisationnelles et techniques appropriées. La sécurité des données est garantie par
+l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
 7
+
+8
 
 6
 
 [RO 1991 44, 1999 2424 art. 27 ch. 1. RO 2007 3401 art. 22 al. 1 let. a]. Voir
 actuellement l’O du 4 juillet 2007 concernant la protection des informations
 (RS 510.411).
+Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 4295).
 
 Sécurité relevant de la compétence fédérale
 
 120.72
 
-3 Si des données concernant des personnes figurent dans les enregistrements sur
+des données9 et par l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans l’administration fédérale10.
+4 Les signaux d’image enregistrés sont saisis à la demande des autorités de poursuite
 
-supports d’images ou de données, ceux-ci ne peuvent être utilisés qu’aux fins précisées aux al. 1 et 2 et doivent être détruits au plus tard après 24 heures. Leur utilisation dans une procédure pénale ou civile est réservée. Les enregistrements doivent
-être transmis aux autorités compétentes en même temps que la dénonciation ou la
-plainte.
+pénale, des autorités civiles ou des autorités administratives. Lorsqu’ils contiennent
+des données concernant des personnes, ils ne peuvent être mis à disposition qu’en
+vertu d’une décision judiciaire dans le cadre de procédures pénales, civiles ou administratives.
+5 Les signaux d’image enregistrés contenant des données concernant des personnes
+
+doivent être détruits au sein du service au plus tard deux semaines après leur enregistrement, même s’ils ont fait l’objet d’une saisie.
+6 Une directive du service règle les détails, notamment la manière de conserver les
+
+signaux d’image enregistrés et de les protéger contre tout abus.
 Art. 16
 
 Archivage
 
 1 Les données devenues inutiles sont proposées aux Archives fédérales conformé-
 
-ment à la loi fédérale du 26 juin 1998 sur l’archivage8, indépendamment d’autres
+ment à la loi fédérale du 26 juin 1998 sur l’archivage11, indépendamment d’autres
 prescriptions de radiation.
 2 Les documents jugés sans valeur archivistique par les Archives fédérales sont
 
@@ -434,8 +445,12 @@ Entrée en vigueur
 Art. 17
 La présente ordonnance entre en vigueur le 1er août 2001.
 
-8
+9
+10
+11
 
+RS 235.11
+RS 172.010.58
 RS 152.1
 
 7
