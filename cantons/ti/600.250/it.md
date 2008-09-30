@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "600.250"
 title: "Regolamento del controllo cantonale delle finanze"
 lang: "it"
-version: "2005-01-04"
-source: "https://www.lexfind.ch/tolv/101017/it"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/101032/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19704"
 format: "pdf"
 ---
+
+2.5.1.1.2: R del controllo cantonale delle finanze (RCCF) - 21 dicembre 2004
 
 2.5.1.1.2
 Regolamento
@@ -110,10 +112,11 @@ delle ﬁnanze. Il Consiglio di Stato prende allora tutte le misure per permette
 finanze di portare a termine il suo mandato.
 2
 Se il riﬁuto da parte dell’entità concerne dati personali sensibili, il Controllo cantonale delle ﬁnanze informa
-dapprima l’Autorità cantonale di vigilanza (il Responsabile alla protezione dei dati), la quale fornirà in tempi
-brevi il suo preavviso; se le veriﬁche necessitano di un intervento immediato o in presenza di divergenze tra
-l’autorità citata e il Controllo cantonale delle ﬁnanze, quest’ultimo si rivolgerà direttamente al Consiglio di
-Stato e, se necessario, al Presidente della Commissione della gestione e delle finanze.
+dapprima l’Autorità cantonale di vigilanza (l’Incaricato cantonale della protezione dei dati), la quale fornirà in
+tempi brevi il suo preavviso; se le veriﬁche necessitano di un intervento immediato o in presenza di
+divergenze tra l’autorità citata e il Controllo cantonale delle ﬁnanze, quest’ultimo si rivolgerà direttamente al
+[1]
+Consiglio di Stato e, se necessario, al Presidente della Commissione della gestione e delle finanze.
 3
 Il Controllo cantonale delle finanze tiene un registro degli accessi alle diverse raccolte di dati personali.
 Doveri e segreto d’ufficio
@@ -282,11 +285,13 @@ della gestione e delle finanze nonché al Direttore del Controllo cantonale dell
 Disposizione finale
 Art. 24
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.1)
+[2]
+entra immediatamente in vigore.
 
 Pubblicato nel BU 2005, 8.
 
-Note:
-1)
+[1]
+[2]
 
+Cpv. modificato dal R 17.9.2008; in vigore dal 1.10.2008 - BU 2008, 556.
 Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
