@@ -4,8 +4,8 @@ sr: "822.111.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/127"
 title: "Ordinanza del DEFR del 20 marzo 2001 sui lavori pericolosi o gravosi durante la gravidanza e la maternità (Ordinanza sulla protezione della maternità)"
 lang: "it"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20010401-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,17 @@ durante la gravidanza e la maternità
 822.111.52
 
 (Ordinanza sulla protezione della maternità)
-del 20 marzo 2001 (Stato 27 marzo 2001)
+del 20 marzo 2001 (Stato 1° ottobre 2008)
 
 Il Dipartimento federale dell’economia,
-visto l’articolo 62 capoverso 4 dell’ordinanza 1 del 10 maggio 20001 concernente la
-legge sul lavoro (OLL 1),
+visto l’articolo 62 capoverso 4 dell’ordinanza 1 del 10 maggio 20001 concernente
+la legge sul lavoro (OLL 1),
 ordina:
 
 Capitolo 1: Disposizioni generali
 Sezione 1: Oggetto
 Art. 1
-1 La presente ordinanza disciplina i criteri di valutazione dei lavori pericolosi o gra-
-
-vosi (valutazione dei rischi) secondo l’articolo 62 capoverso 3 OLL 1 e definisce le
+1 La presente ordinanza disciplina i criteri di valutazione dei lavori pericolosi o gravosi (valutazione dei rischi) secondo l’articolo 62 capoverso 3 OLL 1 e definisce le
 sostanze, i microrganismi e i lavori che presentano un potenziale di pericolo elevato
 per la madre e il bambino (motivi di esclusione) giusta l’articolo 62 capoverso 4
 OLL 1.
@@ -37,7 +35,8 @@ OLL 1.
 a.
 
 gli esperti competenti secondo l’articolo 63 capoverso 1 OLL 1 a cui occorre
-far ricorso per valutare i rischi che corrono la madre e il bambino o per determinare i motivi di esclusione (divieti di occupazione);
+far ricorso per valutare i rischi che corrono la madre e il bambino o per
+determinare i motivi di esclusione (divieti di occupazione);
 
 b.
 
@@ -45,7 +44,7 @@ le persone incaricate di verificare l’efficacia delle misure di protezione pre
 conformemente all’articolo 62 capoverso 1 OLL 1.
 
 Sezione 2: Verifica delle misure di protezione
-Art. 2
+Art. 22
 
 Principio
 
@@ -54,10 +53,12 @@ Principio
 nell’ambito della verifica dell’efficacia delle misure di protezione adottate giusta
 l’articolo 62 capoverso 2 OLL 1 spetta al medico curante che segue la lavoratrice
 durante la gravidanza.
-
 RU 2001 935
 1
 RS 822.111
+2
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
 
 1
 
@@ -67,39 +68,42 @@ Tutela dei lavoratori
 
 2 Il medico effettua un esame medico di idoneità della donna incinta o della madre
 
-allattante. Per la valutazione, egli considera diversi elementi:
+allattante. Per la valutazione, egli considera:
 a.
 
-i risultati della valutazione dei rischi dell’azienda;
+gli esiti del colloquio con la lavoratrice e dell’esame medico di quest’ultima;
 
 b.
 
-gli esiti del colloquio con la lavoratrice e della visita medica di quest’ultima;
+i risultati della valutazione dei rischi effettuata per l’azienda da parte di un
+esperto competente secondo l’articolo 17;
 
 c.
 
-l’elenco dei criteri definiti nella presente ordinanza;
+le eventuali informazioni supplementari raccolte in occasione di un colloquio con l’esperto che ha effettuato la valutazione dei rischi o con il datore
+di lavoro.
+
+3
+Una donna incinta o una madre allattante non deve essere occupata nell’azienda o
+nella parte dell’azienda che presenta un pericolo se, sulla base del colloquio con la
+lavoratrice e dell’esame medico della stessa, il medico constata che:
+
+a.
+
+non è stata effettuata alcuna valutazione dei rischi o la valutazione effettuata
+è insufficiente;
+
+b.
+
+è stata effettuata una valutazione dei rischi ma le misure di protezione necessarie non sono attuate o rispettate;
+
+c.
+
+è stata effettuata una valutazione dei rischi ma le misure di protezione adottate non sono sufficientemente efficaci; o
 
 d.
 
-le eventuali informazioni supplementari raccolte in occasione di un colloquio con l’autore della valutazione dei rischi e/o con il datore di lavoro.
-
-3 Una donna incinta o una madre allattante non deve essere occupata nell’azienda o
-nella parte dell’azienda che presenta un pericolo se, nell’ambito del colloquio con la
-lavoratrice o dell’esame medico della stessa, emerge che:
-
-a.
-
-una valutazione dei rischi da parte di un esperto competente secondo l’articolo 17 non è stata effettuata o è stata effettuata in modo insufficiente;
-
-b.
-
-esiste uno o più motivi di esclusione giusta gli articoli 15 e 16; o
-
-c.
-
-una misura di protezione adottata non si rivela efficace o sufficientemente
-efficace.
+vi sono indizi di un pericolo per la salute della madre o del bambino.
 
 Art. 3
 
@@ -110,46 +114,49 @@ Certificato medico
 medico che ha visitato la lavoratrice precisa in un certificato medico se
 quest’ultima può proseguire senza riserve la propria attività al posto di lavoro in
 questione o se deve continuarla a determinate condizioni oppure se essa deve interromperla.
-2 Il medico che ha visitato la lavoratrice comunica a quest’ultima e al datore di la-
 
-voro i risultati della valutazione ai sensi del capoverso 1 affinché il datore di lavoro
-possa, all’occorrenza, prendere le misure necessarie nell’azienda o nella parte di
-azienda soggetta a un pericolo.
+2 Il medico che ha visitato la lavoratrice comunica a quest’ultima e al datore di
+
+lavoro i risultati della valutazione ai sensi del capoverso 1 affinché il datore di
+lavoro possa, all’occorrenza, prendere le misure necessarie nell’azienda o nella parte
+di azienda soggetta a un pericolo.
 Art. 4
 
 Assunzione dei costi
 
 Il datore di lavoro si assume i costi per le spese di cui agli articoli 2 e 3.
 
-Capitolo 2: Valutazione dei rischi e motivi di esclusione
-Sezione 1: Criteri di valutazione della pericolosità
-Art. 5
-
-Sospetto di pericolo
-
-Se i valori indicativi e le grandezze menzionati agli articoli 7 a 10 sono raggiunti, si
-presume un pericolo per la salute della madre e del bambino.
-Art. 6
-
-Valutazione dei criteri
-
-Nella valutazione dei criteri occorre considerare anche le condizioni concrete di lavoro nell’azienda come, in particolare, l’interazione di diversi aggravi, la durata di
 2
 
 Protezione della maternità
 
 822.111.52
 
-esposizione, la frequenza dell’aggravio o della pericolosità e altri fattori che possono
-esercitare un influsso positivo o negativo sul potenziale di rischio da valutare.
+Capitolo 2: Valutazione dei rischi e motivi di esclusione
+Sezione 1: Criteri di valutazione del pericolo3
+Art. 54
+
+Sospetto di pericolo
+
+Se i criteri di valutazione di cui agli articoli 7–13 sono adempiuti, si presume un
+pericolo per la salute della madre e del bambino.
+Art. 65
+
+Valutazione dei criteri
+
+Nella valutazione dei criteri occorre considerare anche le condizioni concrete di
+lavoro nell’azienda come, in particolare, l’interazione di diversi aggravi, la durata di
+esposizione, la frequenza dell’aggravio o del pericolo e altri fattori che possono
+esercitare un influsso positivo o negativo sul potenziale di pericolo da valutare.
 Art. 7
 
 Spostamento di carichi pesanti
 
-1 È considerato pericoloso o gravoso per le donne incinte lo spostamento regolare di
+1 Sono considerati pericolosi o gravosi per le donne incinte, durante i primi sei mesi
 
-carichi superiori ai 5 kg e lo spostamento occasionale di carichi superiori ai 10 kg
-durante i primi sei mesi di gravidanza. Questi valori si applicano anche all’azionamento di strumenti meccanici come le leve o le manovelle.
+di gravidanza, lo spostamento regolare di carichi superiori ai 5 kg e lo spostamento
+occasionale di carichi superiori ai 10 kg, nonché l’azionamento di strumenti meccanici come leve o manovelle richiedente l’esercizio in qualsiasi direzione di una forza
+massima corrispondente al sollevamento o al trasporto di un carico superiore rispettivamente a 5 o 10 kg.6
 2 A partire dal 7° mese di gravidanza, le donne incinte non devono più spostare cari-
 
 chi pesanti giusta il capoverso 1.
@@ -163,7 +170,27 @@ temperature situate tra 10oC e –5 °C sono autorizzati a condizione che il dat
 lavoro metta a disposizione della lavoratrice un abbigliamento adeguato alla situazione termica e all’attività praticata. Nella valutazione della temperatura ambiente
 occorre inoltre tenere conto di fattori quali l’umidità dell’aria, l’aerazione e la durata
 di esposizione.
+
+3
+4
+5
+6
+
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+
+3
+
+822.111.52
 Art. 9
+
+Tutela dei lavoratori
 
 Movimenti e posizioni del corpo che provocano una fatica precoce
 
@@ -172,63 +199,90 @@ alla 16a settimana successiva al parto che comportano movimenti o posizioni sfav
 continuamente rannicchiato o di stare piegato in avanti, nonché le attività che implicano una posizione fissa del corpo senza possibilità di movimento. Rientrano in
 questo contesto anche gli effetti di forze esterne sul corpo provocati da urti, scosse e
 vibrazioni.
-Art. 10
+Art. 107
 
 Microrganismi
 
-1 Una donna incinta o una madre allattante può essere occupata in attività con mi-
+1 In
 
-crorganismi del gruppo 2 ai sensi dell’ordinanza del 25 agosto 19992 sulla protezione dei lavoratori dal pericolo derivante da microrganismi (OPLM) soltanto se è
-provato che non vi è alcun pericolo per la salute della madre e del bambino.
-2 Questa precauzione vale anche per i lavori che implicano un’eventuale esposizione
+caso di esposizione a microrganismi dei gruppi 2–4 secondo l’allegato 2.1
+dell’ordinanza del 25 agosto 19998 sulla protezione dei lavoratori dal pericolo derivante da microorganismi (OPLM) occorre valutare, nell’ambito di una valutazione
+dei rischi, il pericolo per la salute della madre e del bambino in considerazione delle
+attività, del sistema immunitario della lavoratrice e delle misure di protezione adottate. Occorre garantire che una tale esposizione non sia pregiudizievole alla madre o
+al bambino.
+2 In
 
-ai microrganismi dei gruppi 2 a 4.
+caso di utilizzazione di microrganismi del gruppo 2 reputati dannosi per
+l’embrione e il feto, come il virus della rosolia o della toxoplasmosi, è vietata
+l’occupazione di donne incinte e di madri allattanti; sono eccettuati i casi in cui è
+provato che la lavoratrice è sufficientemente protetta mediante immunizzazione.
+Una donna incinta o una madre allattante può essere occupata nei lavori con gli altri
+microrganismi del gruppo 2 soltanto se, in base alla valutazione dei rischi, è provato
+che non vi è alcun pericolo per la salute della madre e del bambino.
 
-2
+3 In caso di utilizzazione di microrganismi del gruppo 3 o 4 è vietata l’occupazione
 
-RS 832.321
+di donne incinte e di madri allattanti; sono eccettuati i casi in cui è provato che la
+lavoratrice è sufficientemente protetta mediante immunizzazione.
 
-3
-
-822.111.52
-
-Tutela dei lavoratori
-
-Sezione 2: Valori limite
-Art. 11
+...9
+Art. 1110
 
 Lavori sottoposti al rumore
 
 Le donne incinte non devono essere occupate in posti di lavoro in cui il livello della
-pressione acustica è superiore o uguale a 85 dB(A) (Leq 8 h). Le esposizioni agli infrasuoni e agli ultrasuoni devono essere valutate separatamente.
+pressione acustica è superiore o uguale a 85 dB(A) (LEX 8 h). Le esposizioni agli
+infrasuoni o agli ultrasuoni devono essere valutate separatamente.
+
+7
+8
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+RS 832.321
+Abrogato dal n. I dell'O del DFE del 17 set. 2008, con effetto dal 1° ott. 2008
+(RU 2008 4487).
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+
+Protezione della maternità
+
 Art. 12
+
+822.111.52
 
 Lavori sottoposti agli effetti di radiazioni ionizzanti
 
 1 Per le donne professionalmente esposte a radiazioni, dal momento in cui è costa-
 
 tato lo stato di gravidanza e fino al termine della stessa, l’equivalente di dose alla
-superficie dell’addome non deve superare 2 mSv, e la dose efficace in seguito a incorporazione, 1 mSv (art. 36 cpv. 2 dell’O del 22 giu. 19943 sulla radioprotezione).
-2 Le donne allattanti non possono svolgere lavori con sostanze radioattive che possono comportare il rischio di un’incorporazione o di una contaminazione radioattiva
-(art. 36 cpv. 2 dell’O del 22 giu. 1994 sulla radioprotezione).
+superficie dell’addome non deve superare 2 mSv, e la dose efficace in seguito a
+incorporazione, 1 mSv (art. 36 cpv. 2 dell’O del 22 giu. 199411 sulla radioprotezione).
+2 Le donne allattanti non possono svolgere lavori con sostanze radioattive che pos-
 
-Art. 13
+sono comportare il rischio di un’incorporazione o di una contaminazione radioattiva
+(art. 36 cpv. 2 dell’O del 22 giu. 1994 sulla radioprotezione).
+Art. 1312
 
 Lavori che espongono agli effetti di sostanze chimiche pericolose
 
-1 Occorre garantire che l’esposizione a queste sostanze non sia pregiudizievole alla
+1 Occorre garantire che l’esposizione a sostanze pericolose non sia pregiudizievole
 
-madre o al bambino e, in particolare, che l’esposizione alle sostanze pericolose per
-la salute iscritte nella lista dei valori limite dell’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) senza caratterizzazione di pericolo A, B o D
-rispettino i valori limite corrispondenti.
+alla madre o al bambino. In particolare, occorre rispettare i valori limite
+d’esposizione in vigore in Svizzera iscritti nella lista dei valori limite dell’Istituto
+nazionale svizzero di assicurazione contro gli infortuni (INSAI).
 2 Sono considerati particolarmente pericolosi per la madre e per il bambino:
 
 a.
 
-le sostanze con la caratterizzazione R40, R45, R46, R49, R61 e quelle che
-combinano queste differenti caratterizzazioni conformemente all’articolo 5
-dell’ordinanza del 10 gennaio 19944 sulla caratterizzazione particolare dei
-veleni destinati all’artigianato;
+le sostanze classificate con le frasi R40, R45, R46, R49, R60, R61, R62,
+R63, R64 o le relative combinazioni che, secondo l’ordinanza del 18 maggio
+200513 sui prodotti chimici, sono designate come cancerogene, mutagene o
+tossiche per la riproduzione;
 
 b.
 
@@ -242,66 +296,51 @@ d.
 
 il monossido di carbonio.
 
-Sezione 3:
+Sezione 2:14
 Lavori che si basano su un sistema di organizzazione molto gravoso
 Art. 14
 Durante tutta la gravidanza e durante il periodo di allattamento, le donne non possono svolgere lavoro notturno né lavoro a squadre se tali lavori sono direttamente
-legati ad attività pericolose o gravose ai sensi degli articoli 7 a 13 o se si è in pre3
-4
+legati ad attività pericolose o gravose ai sensi degli articoli 7 a 13 o se si è in presenza di un sistema a squadre particolarmente pregiudizievole alla salute. Sono considerati tali i sistemi a squadre che prevedono una rotazione regolare in senso inverso (notte - sera - mattino) o quelli con più di tre notti di lavoro consecutive.
 
-4
+11
+12
+13
+14
 
 RS 814.501
-RS 814.842.21
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+RS 813.11
+Originaria Sez. 3.
 
-Protezione della maternità
+5
 
 822.111.52
 
-senza di un sistema a squadre particolarmente pregiudizievole alla salute. Sono considerati tali i sistemi a squadre che prevedono una rotazione regolare in senso inverso (notte - sera - mattino) o quelli con più di tre notti di lavoro consecutive.
+Tutela dei lavoratori
 
-Sezione 4: Motivi d’esclusione
+Sezione 3:15 Motivi d’esclusione
 Art. 15
 
 Lavoro a cottimo e lavoro cadenzato
 
 Il lavoro a cottimo o il lavoro cadenzato non sono autorizzati se il ritmo di lavoro è
-dettato da una macchina o da un’installazione tecnica e non può essere regolato
-dalla lavoratrice stessa.
-Art. 16
+dettato da una macchina o da un’installazione tecnica e non può essere regolato dalla
+lavoratrice stessa.
+Art. 1616
 
 Occupazioni particolari vietate
 
-Le donne incinte e le madri allattanti non devono essere occupate:
-a.
+1 Le donne incinte non devono essere occupate in lavori che implicano una sovrap-
 
-in lavori che implicano una sovrappressione, come in camera di compressione, in immersioni, ecc.;
+pressione, come in camera di compressione o in immersioni.
+2 Le donne incinte non devono accedere a locali con un’atmosfera sotto-ossigenata.
+3 Il datore di lavoro deve informare in modo adeguato tutte le donne, in vista di
 
-b.
-
-in attività con microrganismi dei gruppi 3 o 4 ai sensi dell’OPLM5 o con microrganismi del gruppo 2, che sono reputati dannosi per il feto, come il virus
-della rosolia o della toxoplasmosi. Sono eccettuati i casi in cui è provato che
-la lavoratrice è sufficientemente protetta mediante immunizzazione;
-
-c.
-
-in lavori che le mettono a contatto con pazienti colpiti da malattie contagiose
-causate da un microrganismo dei gruppi 3 o 4 ai sensi dell’OPLM o da un
-microrganismo del gruppo 2 che è reputato dannoso per il feto, come il virus
-della rosolia o della toxoplasmosi. Sono eccettuati i casi in cui è provato che
-la lavoratrice è sufficientemente protetta mediante immunizzazione;
-
-d.
-
-in posti di lavoro in cui non può essere esclusa un’esposizione a sostanze
-dannose per il feto dei gruppi A, B e D secondo la lista dei valori limite
-dell’INSAI, emanata in virtù dell’articolo 50 capoverso 3 dell’ordinanza del
-19 dicembre 19836 sulla prevenzione degli infortuni;
-
-e.
-
-in posti di lavoro in cui non può essere esclusa un’esposizione al piombo e
-ai suoi derivati.
+un’occupazione secondo i capoversi 1 e 2, dei pericoli comportati da simili attività
+durante la gravidanza. Nel farlo, attira la loro attenzione sul fatto che i pericoli
+esistono dal primo giorno della gravidanza. Se la donna manifesta dubbi su una
+presunta gravidanza, tali occupazioni sono in ogni caso vietate.
 
 Capitolo 3: Esperti competenti e informazione
 Art. 17
@@ -311,24 +350,10 @@ Esperti competenti
 1 Gli esperti competenti secondo l’articolo 63 capoverso 1 dell’ordinanza 1 sono i
 
 medici del lavoro e gli igienisti del lavoro ai sensi dell’ordinanza del 25 novembre
-19967 sulla qualifica degli specialisti della sicurezza sul lavoro nonché altri speciali5
-6
-7
+199617 sulla qualifica degli specialisti della sicurezza sul lavoro nonché altri specialisti come gli ergonomi, che hanno acquisito le conoscenze e le esperienze necessarie per valutare i rischi secondo gli articoli 4 e 5 di tale ordinanza.
+2 Occorre garantire che, per la valutazione dei rischi, tutti i settori specifici da valu-
 
-RS 832.321
-RS 832.30
-RS 822.116
-
-5
-
-822.111.52
-
-Tutela dei lavoratori
-
-sti come gli ergonomi, che hanno acquisito le conoscenze e le esperienze necessarie
-per valutare i rischi secondo gli articoli 4 e 5 di tale ordinanza.
-2 Occorre garantire che, per la valutazione dei rischi, tutti i settori specifici da valutare siano coperti.
-
+tare siano coperti.
 Art. 18
 
 Informazione
@@ -341,8 +366,29 @@ rischi abbiano accesso a tutte le informazioni necessarie alla valutazione della
 accesso a tutte le informazioni necessarie per valutare se la donna incinta o la madre
 allattante può essere occupata.
 
+15
+16
+17
+
+6
+
+Originaria Sez. 4.
+Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+RS 822.116
+
+Protezione della maternità
+
+822.111.52
+
 Capitolo 4: Disposizione finale
 Art. 19
 La presente ordinanza entra in vigore il 1° aprile 2001.
 
-6
+7
+
+822.111.52
+
+8
+
+Tutela dei lavoratori
