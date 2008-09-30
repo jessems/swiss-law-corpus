@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080901-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° settembre 2008)
+del 27 gennaio 2005 (Stato 1° ottobre 2008)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -173,39 +173,36 @@ BUT
 225.95
 603.20
 
-223.05
-266.55
-681.70
+214.25
+272.20
+705.85
+
+214.25
+242.20
+645.85
+
+3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 
 4
-
 5
 6
 7
 
 2
 
-223.05
-236.55
-621.70
-
-Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2006
-(RU 2006 4131), del 27 mar. 2007 (RU 2007 1303), del 14 mag. 2007 (RU 2007 2415) e
-del 31 lug. 2008 (RU 2008 4149) e del 1° set. 2008, in vigore dal 1° set. 2008
-(RU 2008 4449).
-RS 632.10, All.
+Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 31 lug. 2008
+(RU 2008 4149) e del 30 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4695).
+RS 632.10, all.
 N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
 e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
-il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
-taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
-Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2).
+il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del 22 lug.
+1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
 632.111.723.1
 
-3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -269,11 +266,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-402.00
+449.00
 
 =
 
-648.10
+621.90
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso.
 Esportazioni verso gli Stati membri dell’UE
@@ -334,11 +331,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-828.90
+858.40
 
 =
 
-204.20
+196.10
 
 3
 
@@ -453,26 +450,26 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-45.80
-45.80
-45.80
-45.80
-45.80
-45.80
+52.80
+52.80
+52.80
+52.80
+52.80
+52.80
 28.80
-30.30c
-30.15c
+17.17c
+17.09c
 14.65c, d
 18.89c
 0.00
-11.66c
+8.36c
 61.61c
-14.24c
-32.34c
-9.68c
+10.20c
+23.21c
+8.47c
 61.61c
 53.55c
-32.34c
+23.21c
 18.89c
 53.55c
 
@@ -520,13 +517,13 @@ Per le esportazioni
 verso altri Paesi
 
 11.00c
-27.27c
-11.01c
-14.24c
+17.17c
+3.33c
+10.20c
 18.89c
 53.55c
-17.93c
-5.94c
+9.46c
+0.77c
 11.00c
 11.00c
 53.55c
