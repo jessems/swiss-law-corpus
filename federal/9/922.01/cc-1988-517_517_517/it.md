@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080701-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,12 @@ e degli uccelli selvatici
 922.01
 
 (Ordinanza sulla caccia OCP)
-del 29 febbraio 1988 (Stato 1° luglio 2008)
+del 29 febbraio 1988 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 24 della legge del 20 giugno 19861 sulla caccia (legge),
+visto l’articolo 24 della legge del 20 giugno 19861 sulla caccia (legge);
+visto l’articolo 29f capoverso 2 lettere a, c e d della legge del 7 ottobre 19832
+sulla protezione dell’ambiente,3
 ordina:
 
 Sezione 1: Caccia
@@ -46,7 +48,7 @@ le armi da fuoco, eccettuate quelle da pugno:
 
 2 Alle armi da fuoco non chiaramente riconoscibili come armi da caccia da parte
 
-dello specialista si applica la legge federale del 30 giugno 19722 sul materiale bellico.
+dello specialista si applica la legge federale del 30 giugno 19724 sul materiale bellico.
 Art. 2
 
 Mezzi ausiliari vietati per l’esercizio della caccia
@@ -59,16 +61,15 @@ a.
 lacci, calappi metallici, reti, panioni nonché ami, pinze o pali per la caccia da
 tana;
 
-b.
-
-apparecchi per la riproduzione del suono, ricetrasmittenti, apparecchi elettrici
-che possono uccidere o stordire; fonti luminose artificiali, specchi o altri
-oggetti abbaglianti, apparecchi d’illuminazione di bersagli, dispositivi di
-
 RU 1988 517
 1
 RS 922.0
 2
+RS 814.01
+3
+Nuovo testo giusta il n. 17 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+4
 [RU 1973 107. RU 1998 794 art. 44]. Vedi ora la LF del 13 dic. 1996 (RS 514.51).
 
 1
@@ -77,8 +78,14 @@ RS 922.0
 
 Caccia
 
+b.
+
+apparecchi per la riproduzione del suono, ricetrasmittenti, apparecchi elettrici
+che possono uccidere o stordire; fonti luminose artificiali, specchi o altri
+oggetti abbaglianti, apparecchi d’illuminazione di bersagli, dispositivi di
 mira con convertitore elettronico d’immagine (apparecchi agli infrarossi,
 intensificatori della luce residua) e silenziatori;
+
 c.
 
 esplosivi, veleni, sostanze soporifere, esche avvelenate o soporifere;
@@ -93,7 +100,7 @@ animali vivi da richiamo;
 
 f.
 
-armi semiautomatiche con magazzino con oltre due colpi; armi automatiche3,
+armi semiautomatiche con magazzino con oltre due colpi; armi automatiche5,
 fucili a pallini d’un calibro superiore a 18,2 mm (calibro 12); balestre, archi,
 fionde, lance, fucili e pistole ad aria compressa;
 
@@ -103,7 +110,7 @@ sparare da imbarcazioni a motore con potenza superiore a 6 kW; sparare da
 veicoli a motore in moto, da teleferiche, da funicolari, da seggiovie e sciovie,
 da ferrovie e da aeromobili.
 
-h.4 pallini di piombo nelle zone di acque poco profonde e nelle zone umide.
+h.6 pallini di piombo nelle zone di acque poco profonde e nelle zone umide.
 2 Le armi da pugno possono essere utilizzate solamente per dare il colpo di grazia.
 3 I Cantoni possono vietare l’impiego di altri mezzi ausiliari.
 
@@ -131,10 +138,10 @@ d.
 ritrovare animali feriti.
 
 2 Allestiscono un elenco delle persone autorizzate.
-3 L’Ufficio federale dell’ambiente5 (Ufficio federale) può autorizzare per ricerche
-scientifiche e azioni di marcatura l’uso di mezzi ausiliari vietati.
+3 L’Ufficio federale dell’ambiente (UFAM) può autorizzare per ricerche scientifiche
 
-Art. 3bis 6
+e azioni di marcatura l’uso di mezzi ausiliari vietati.7
+Art. 3bis 8
 
 Limitazione ed estensione delle specie cacciabili e dei periodi di
 protezione
@@ -144,18 +151,17 @@ protezione
 
 bosco durante il periodo di protezione i cinghiali nati nell’anno in corso oppure
 l’anno precedente. I Cantoni emanano le necessarie direttive.
-
-3
-4
 5
 6
+7
+8
 
 2
 
 RU 1988 634
 Introdotta dal n. I dell’O del 15 dic. 1997, in vigore dal 1° apr. 1998 (RU 1998 708).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Nuovo testo giusta il n. 17 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° apr. 1998 (RU 1998 708).
 
 Protezione dei mammiferi e degli uccelli selvatici - O
@@ -167,10 +173,10 @@ Art. 4
 
 Regolazione degli effettivi di specie protette
 
-1 Previa approvazione dell’Ufficio federale, i Cantoni possono prendere provvedi-
+1 Previa
 
-menti temporanei per la regolazione delle specie animali protette se animali di una
-determinata specie:7
+approvazione dell’UFAM9, i Cantoni possono prendere provvedimenti
+temporanei per la regolazione delle specie animali protette se animali di una determinata specie:10
 a.
 
 nocciono al proprio biotopo;
@@ -191,7 +197,7 @@ e.
 
 propagano epizoozie.
 
-2 Nella loro istanza, i Cantoni indicano all’Ufficio federale:8
+2 Nella loro istanza, i Cantoni indicano all’UFAM:11
 
 a.
 
@@ -209,12 +215,10 @@ d.
 
 il genere di intervento previsto.
 
-3 Comunicano annualmente all’Ufficio federale il luogo, il momento e il risultato
-
-degli interventi.
+3 Comunicano annualmente all’UFAM il luogo, il momento e il risultato degli interventi.
 4 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
-zioni (Dipartimento)9 stabilisce in un’ordinanza la regolazione dell’effettivo degli
+zioni (Dipartimento)12 stabilisce in un’ordinanza la regolazione dell’effettivo degli
 stambecchi. Consulta previamente i Cantoni.
 Art. 5
 
@@ -230,9 +234,11 @@ Cantone.
 
 all’amministrazione della caccia del Cantone da cui proviene l’animale:
 
-7
-8
 9
+
+10
+11
+12
 
 a.
 
@@ -245,7 +251,9 @@ tutti i podicipidi e le strolaghe;
 c.
 
 l’airone purpureo, l’airone nano, la cicogna bianca;
-
+Nuova espr. giusta il n. 17 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911). Di detta modifica é stato tenuto
+conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
 La designazione dell’unità amministrativa è stata adattata in applicazione
@@ -313,7 +321,7 @@ conservazione delle specie.
 2 L’autorizzazione di prodigare cure è inoltre accordata solamente se è provato che
 
 un animale ne ha bisogno. La durata è limitata.
-3 L’Ufficio federale emana direttive sulle cure di rapaci diurni e di strigiformi.
+3 L’UFAM emana direttive sulle cure di rapaci diurni e di strigiformi.
 
 Art. 7
 
@@ -324,10 +332,10 @@ Commercio di animali protetti
 animali nati in cattività per i quali esiste un attestato di allevamento oppure che sono
 adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4
 capoverso 4.
-2 Sono salve le disposizioni dell’ordinanza del 19 agosto 198110 sulla conservazione
+2 Sono salve le disposizioni dell’ordinanza del 19 agosto 198113 sulla conservazione
 delle specie relative all’importazione, al transito e all’esportazione.
 
-10
+13
 
 4
 
@@ -345,29 +353,34 @@ Messa in libertà di animali
 
 1 Gli animali che non appartengono alla varietà delle specie indigene o causano
 
-danni ingenti non possono essere messi in libertà. Ciò vale in particolare per le
-seguenti specie:
-Latino
+danni ingenti non possono essere messi in libertà. Questo divieto vale in particolare
+per le seguenti specie:
+Nome scientifico
 
-Italiano
+Nome italiano
 
-Oryctolagus cuniculus
 Sylvilagus spec.
 Tamias sibiricus
+Sciurius carolinensis
 Ondatra zibethicus
 Myocastor coypus
 Nyctereutes procyonoides
 Procyon lotor
-Cervus dama
+Dama dama
 Cervus nippon
 Odocoileus virginianus
-Ovis ammon musimon
+Ovis aries
 Alectoris chukar
 Alectoris rufa
+Tadorna ferruginea
+Alopochen aegytiaca
+Oxyura jamaicensis
+Branta canadensis
+Cygnus atratus
 
-coniglio selvatico
 coniglio coda di cotone
 tamia striato
+scoiattolo grigio
 topo muschiato
 nutria
 cane procione
@@ -378,8 +391,22 @@ cervo coda bianca
 muflone
 pernice chukan
 pernice rossa
+casarca
+oca egiziana
+gobbo della Giamaica
+oca del Canada
+cigno nero
+ibridi di rapace e ibridi fra animali selvatici e
+animali domestici. 14
 
-2 I Cantoni prendono provvedimenti affinché gli animali di cui al capoverso 1 ritornati allo stato selvatico non si propaghino e non si moltiplichino.
+1bis Chi intende importare animali secondo il capoverso 1 necessita dell’autorizzazione dell’Ufficio federale di veterinaria. L’autorizzazione viene rilasciata,
+previa approvazione dell’UFAM, se il richiedente può provare che gli animali e i
+loro discendenti non possono ritornare allo stato selvatico.15
+2 I Cantoni prendono provvedimenti affinché gli effettivi degli animali di cui al
+
+capoverso 1 ritornati allo stato selvatico siano regolati e non si propaghino; nella
+misura del possibile, li allontanano se minacciano la diversità delle specie indigene.
+Essi ne informano l’UFAM. Per quanto necessario, l’UFAM coordina dette misure.16
 3 Il
 
 Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare la
@@ -387,7 +414,23 @@ messa in libertà di animali di specie indigene ormai scomparse dalla Svizzera. 
 provato che:
 a.
 
+14
+15
+16
+
 esiste un biotopo sufficientemente grande adatto alla specie;
+Nuovo testo giusta il n. 17 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Introdotto dal n. 17 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata nell'ambiente,
+in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 17 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+
+5
+
+922.01
+
+Caccia
 
 b.
 
@@ -398,9 +441,10 @@ c.
 non ne deriva pregiudizio per la salvaguardia della diversità delle specie e
 per le peculiarità genetiche e nemmeno per l’agricoltura e la silvicoltura.
 
-4 L’Ufficio federale può, con l’approvazione dei Cantoni, autorizzare la messa in
+4 L’UFAM può, con l’approvazione dei Cantoni, autorizzare la messa in libertà di
 
-libertà di animali di specie protette già esistenti in Svizzera ma minacciate d’estinzione. L’autorizzazione è rilasciata solo se sono adempiute le condizioni del capoverso 3.
+animali di specie protette già esistenti in Svizzera ma minacciate d’estinzione.
+L’autorizzazione è rilasciata solo se sono adempiute le condizioni del capoverso 3.
 5 Chi vuole mettere in libertà animali deve marcarli e annunciarli (art. 13 cpv. 4).
 
 Sezione 3: Danni causati dalla selvaggina
@@ -414,13 +458,7 @@ mattugi e passeri domestici, stornelli, cesene e merli.
 2 I Cantoni designano i mezzi autorizzati e determinano chi può prendere misure di
 
 autodifesa, in quale regione e in quale momento.
-5
-
-922.01
-
-Caccia
-
-Art. 1011
+Art. 1017
 
 Risarcimento e prevenzione dei danni
 
@@ -441,13 +479,25 @@ costi rimanenti.
 4 La Confederazione può promuovere misure nell’ambito di progetti regionali desti-
 
 nati alla prevenzione dei danni da selvaggina causati da linci, orsi o lupi..
-5 L’Ufficio federale può ordinare misure contro castori, lontre e aquile che causano
+5 L’UFAM può ordinare misure contro castori, lontre e aquile che causano danni
 
-danni rilevanti.12
-6 L’Ufficio federale elabora strategie di tutela delle specie animali ai sensi del capo-
+rilevanti.18
+6 L’UFAM elabora strategie di tutela delle specie animali ai sensi del capoverso 1. Si
 
-verso 1. Si tratta segnatamente di definire principi che reggono la protezione, l’abbattimento o la cattura di dette specie, nonché la prevenzione e l’accertamento dei
-danni e il risarcimento delle spese causate dalle misure di prevenzione.
+tratta segnatamente di definire principi che reggono la protezione, l’abbattimento o la
+cattura di dette specie, nonché la prevenzione e l’accertamento dei danni e il risarcimento delle spese causate dalle misure di prevenzione.
+
+17
+18
+
+6
+
+Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
+Nuovo testo giusta il n. I dell’O del 15 gen. 2003 (RU 2003 269).
+
+Protezione dei mammiferi e degli uccelli selvatici - O
+
+922.01
 
 Sezione 4: Ricerca
 Art. 11
@@ -458,47 +508,34 @@ Ricerca su mammiferi e uccelli selvatici
 
 portanza nazionale per attività d’interesse pubblico. Gli aiuti possono essere vincolati
 a condizioni.
-2 Nell’ambito dei crediti accordatigli, l’Ufficio federale promuove la ricerca, orien-
+2 Nell’ambito dei crediti accordatigli, l’UFAM promuove la ricerca, orientata verso
 
-tata verso la pratica, di biologia della fauna selvatica e d’ornitologia, in particolare le
-ricerche sulla protezione delle specie, sui pregiudizi arrecati ai biotopi, sui danni
-della selvaggina e sulle malattie degli animali selvatici.
-3 Per promuovere la ricerca scientifica, l’Ufficio federale può, d’intesa con gli organi
+la pratica, di biologia della fauna selvatica e d’ornitologia, in particolare le ricerche
+sulla protezione delle specie, sui pregiudizi arrecati ai biotopi, sui danni della selvaggina e sulle malattie degli animali selvatici.
+3 Per promuovere la ricerca scientifica, l’UFAM può, d’intesa con gli organi canto-
 
-cantonali della caccia, rivolgersi a guardacaccia o a persone autorizzate alla caccia.
+nali della caccia, rivolgersi a guardacaccia o a persone autorizzate alla caccia.
 Art. 12
 
 Centro svizzero di documentazione per la ricerca sulla selvaggina
 
 Il Dipartimento stabilisce i compiti del Centro svizzero di documentazione per la
 ricerca sulla selvaggina.
-
-11
-12
-
-6
-
-Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
-Nuovo testo giusta il n. I dell’O del 15 gen. 2003 (RU 2003 269).
-
-Protezione dei mammiferi e degli uccelli selvatici - O
-
 Art. 13
-
-922.01
 
 Marcatura di mammiferi e uccelli selvatici
 
 1 I Cantoni possono autorizzare campagne di marcatura di mammiferi e uccelli che
 
 possono essere cacciati purché queste campagne servano a scopi scientifici, alla pianificazione della caccia o alla conservazione della diversità della specie.
-2 L’Ufficio federale, sentiti i Cantoni, può autorizzare campagne di marcatura di
+2 L’UFAM, sentiti i Cantoni, può autorizzare campagne di marcatura di mammiferi e
 
-mammiferi e uccelli protetti purché queste campagne servano a scopi scientifici o
-alla conservazione della diversità delle specie.
-3 L’Ufficio federale designa gli organi che coordinano le campagne di marcatura.
-Questi stabiliscono il tipo di marcatura, disciplinano l’informazione reciproca sugli
-animali marcati e informano i servizi e le persone partecipanti. Allestiscono annualmente un rapporto per l’Ufficio federale.
+uccelli protetti purché queste campagne servano a scopi scientifici o alla conservazione della diversità delle specie.
+3 L’UFAM designa gli organi che coordinano le campagne di marcatura. Questi
+
+stabiliscono il tipo di marcatura, disciplinano l’informazione reciproca sugli animali
+marcati e informano i servizi e le persone partecipanti. Allestiscono annualmente un
+rapporto per l’UFAM.
 4 Tutti gli animali marcati e messi in libertà devono essere annunciati agli organi di
 
 coordinazione.
@@ -508,6 +545,12 @@ Art. 14
 La somma minima di copertura dell’assicurazione per la responsabilità civile del
 cacciatore è di 2 milioni di franchi.
 
+7
+
+922.01
+
+Caccia
+
 Sezione 6: Esecuzione
 Art. 15
 
@@ -515,98 +558,77 @@ Esecuzione della legge da parte dei Cantoni
 
 I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in vigore
 della legge.
-Art. 15a13
+Art. 15a19
 
 Esecuzione della legge da parte della Confederazione
 
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
-in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’Ufficio federale è retta dagli articoli 62a e
-62b della legge federale del 21 marzo 199714 sull’organizzazione del Governo e
-dell’Amministrazione.
+in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62a e 62b
+della legge federale del 21 marzo 199720 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 16
 
 Statistica federale della caccia
 
-1 Ogni anno entro il 30 giugno i Cantoni comunicano all’Ufficio federale l’effettivo
+1 Ogni anno entro il 30 giugno i Cantoni comunicano all’UFAM l’effettivo delle più
 
-delle più importanti specie animali cacciabili e protette, il numero degli animali
-13
-14
-
-Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-RS 172.010
-
-7
-
-922.01
-
-Caccia
-
-uccisi e morti nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati
-usati e sui mezzi impiegati per la prevenzione e il risarcimento dei danni causati
-dalla selvaggina.
+importanti specie animali cacciabili e protette, il numero degli animali uccisi e morti
+nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul
+numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati usati e sui
+mezzi impiegati per la prevenzione e il risarcimento dei danni causati dalla selvaggina.
 2 In casi particolari, soprattutto quando l’effettivo di una specie aumenta o diminui-
 
-sce fortemente, l’Ufficio federale può esigere dai Cantoni altre informazioni statistiche ed emanare direttive sul censimento degli effettivi. Consulta previamente i
-Cantoni.
+sce fortemente, l’UFAM può esigere dai Cantoni altre informazioni statistiche ed
+emanare direttive sul censimento degli effettivi. Consulta previamente i Cantoni.
 Art. 17
 
 Ritiro dell’autorizzazione di caccia
 
-L’Ufficio federale consegna ogni anno ai Cantoni un elenco delle persone cui è stata
-ritirata l’autorizzazione di caccia giusta l’articolo 20 capoverso 1 della legge.
+L’UFAM consegna ogni anno ai Cantoni un elenco delle persone cui è stata ritirata
+l’autorizzazione di caccia giusta l’articolo 20 capoverso 1 della legge.
 Art. 18
 
-Ufficio federale15
+UFAM
 
-1 L’Ufficio federale vigila sull’esecuzione della legge.
+1 L’UFAM vigila sull’esecuzione della legge.
 2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
 
-capoverso 1.16
+capoverso 1.21
 3 Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
+
+19
+20
+21
+
+8
+
+Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+RS 172.010
+Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
+decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+
+Protezione dei mammiferi e degli uccelli selvatici - O
+
+922.01
+
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200817 sulla geoinformazione.18
+200822 sulla geoinformazione.23
 
 Sezione 7: Disposizioni finali
 Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 197119, della legge federale su la caccia e la
+L’ordinanza d’esecuzione, del 7 giugno 197124, della legge federale su la caccia e la
 protezione degli uccelli è abrogata.
-
-15
-
-16
-17
-18
-19
-
-8
-
-Nuovo testo giusta il n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
-competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
-(RU 1996 2243).
-Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
-decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-RS 510.620
-Introdotto dal n. 14 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
-dal 1° lug. 2008 (RS 510.620).
-[RU 1971 851]
-
-Protezione dei mammiferi e degli uccelli selvatici - O
-
 Art. 20
-
-922.01
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 19 agosto 198120 sulla conservazione delle specie è modificata
+1. L’ordinanza del 19 agosto 198125 sulla conservazione delle specie è modificata
 come segue:
 Ingresso, terzo comma
 ...
@@ -618,19 +640,43 @@ Art. 7
 ...
 Art. 7a
 ...
-2 . ...21
-3. L’ordinanza del 19 agosto 198122 sulle bandite federali è modificata come segue:
+2 . ...26
+3. L’ordinanza del 19 agosto 198127 sulle bandite federali è modificata come segue:
 Art. 1 cpv. 2
 ...
+
+22
+23
+24
+25
+
+26
+27
+
+RS 510.620
+Introdotto dal n. 14 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RS 510.620).
+[RU 1971 851]
+[RU 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1998 708 n. II 1822 art. 27, 2000
+312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33, 2007 1469 all. 4 n. 8. RU 2007 2661 art.
+42].
+Abrogato dall’art. 6 cpv. 2 dell’O del 1° nov. 1989 sulla comunicazione [RU 1989 2328].
+[RU 1981 1452, 1986 1440. RU 1991 2304 art. 18].
+
+9
+
+922.01
 Art. 21
+
+Caccia
 
 Diritto transitorio
 
-1 ...23
+1 ...28
 2 La pernice, comunemente detta starna, non può essere cacciata sino al 1° aprile
 
-2008.24
-3 ...25
+2008.29
+3 ...30
 
 Art. 22
 
@@ -638,29 +684,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1988.
 
-20
+28
+29
+30
 
-21
-22
-23
-24
-25
+10
 
-[RU 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1998 708 n. II 1822 art. 27, 2000
-312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33, 2007 1469 all. 4 n. 8. RU 2007 2661 art.
-42].
-Abrogato dall’art. 6 cpv. 2 dell’O del 1° nov. 1989 sulla comunicazione [RU 1989 2328].
-[RU 1981 1452, 1986 1440. RU 1991 2304 art. 18].
 Abrogato dal n. IV 77 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° apr. 1998 (RU 1998 708).
 Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1005). Abrogato dal n. I dell’O del
 15 gen. 2003 (RU 2003 269).
-
-9
-
-922.01
-
-10
-
-Caccia
