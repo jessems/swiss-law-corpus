@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2007-06-01"
-source: "https://zh.odat.ch/cc/170.4-057.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/170.4-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -278,17 +278,17 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Beauftragte oder den Beauftragten und sein Personal Anwendung. Die Bestimmungen dieses Gesetzes bleiben vorbehalten.
 
-<sup>2</sup> Die oder der Beauftragte ist für Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten Voranschlags zuständig.
+<sup>2</sup> Die oder der Beauftragte ist für die Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten Budgets zuständig.[^5]
 
 <sup>3</sup> Aufsichtsbehörde über die oder den Beauftragten ist die Geschäftsleitung des Kantonsrates.
 
-###### § 32[^4] Voranschlag und Haushaltführung
+###### § 32[^5] Haushaltführung, Controlling und Rechnungslegung
 
-<sup>1</sup> Die oder der Beauftragte erstellt einen Entwurf zu einem Globalbudget, den der Regierungsrat unverändert in seinen Entwurf zum Voranschlag übernimmt.
+<sup>1</sup> Die oder der Beauftragte ist dem Gesetz über Contolling und Rechnungslegung (CRG)[^6] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
-<sup>2</sup> Die oder der Beauftragte ist bezüglich Ausgabenkompetenzen einer Direktion des Regierungsrates gleichgestellt. Übersteigen Ausgaben die Zuständigkeit der oder des Beauftragten, sind sie auf Antrag der Geschäftsleitung des Kantonsrates zu bewilligen.
+<sup>2</sup> Sie oder er ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG[^6] gelten sinngemäss.
 
-<sup>3</sup> Kreditüberschreitungen bewilligt die Geschäftsleitung.
+<sup>3</sup> Die oder der Beauftragte führt eine eigene Rechnung. Sie oder er unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie die Rechnung.
 
 ###### § 33[^4] Beauftragte in Gemeinden und Organisationen
 
@@ -320,7 +320,7 @@ Die oder der Beauftragte
 
 <sup>2</sup> Will das öffentliche Organ einer Empfehlung nicht folgen, erlässt es eine Verfügung.
 
-<sup>3</sup> Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^5] anzufechten.
+<sup>3</sup> Die oder der Beauftragte ist berechtigt, die Verfügung nach Massgabe des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^7] anzufechten.
 
 ###### § 37[^3] Zusammenarbeit
 
@@ -352,13 +352,13 @@ Informationsbestände mit besonderen Personendaten, die bei Inkrafttreten dieses
 
 <sup>1</sup> In den folgenden Gesetzen wird der Ausdruck «Datenschutzgesetz» oder «Gesetz über den Schutz der Personendaten» ersetzt durch den Ausdruck «Gesetz über die Information und den Datenschutz»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^6]: § 3 Abs. 1 und 2,
-- b. Steuergesetz[^7]: § 122 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^8]: § 3 Abs. 1 und 2,
+- b. Steuergesetz[^9]: § 122 Abs. 2.
 
 <sup>2</sup> In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten» ersetzt durch den Ausdruck «besondere Personendaten»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^6]: § 3 Abs. 1,
-- b. Finanzkontrollgesetz[^8]: § 25 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^8]: § 3 Abs. 1,
+- b. Finanzkontrollgesetz[^10]: § 25 Abs. 2.
 
 ###### § 43[^3] Aufhebung bisherigen Rechts
 
@@ -368,27 +368,29 @@ Mit Inkrafttreten dieses Gesetzes wird das Datenschutzgesetz vom 6. Juni 1993 au
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^9]: . . .[^10]
-- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^11]: . . .[^10]
-- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^5]: . . .[^10]
-- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^12]: . . .[^10]
-- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^13]: . . .[^10]
-- f. Archivgesetz vom 24. September 1995[^14]: . . .[^10]
-- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^15]: . . .[^10]
-- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006: . . .[^10]
+- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^11]: . . .[^12]
+- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^13]: . . .[^12]
+- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^7]: . . .[^12]
+- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^14]: . . .[^12]
+- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^15]: . . .[^12]
+- f. Archivgesetz vom 24. September 1995[^16]: . . .[^12]
+- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^17]: . . .[^12]
+- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^6]: . . .[^12]
 
 [^1]: OS 62, 121.
 [^2]: ABl 2005, 1283.
-[^3]: Noch nicht in Kraft.
+[^3]: In Kraft seit 1. Oktober 2008 (OS 63, 317).
 [^4]: §§ 30–33 in Kraft seit 1. Juni 2007 (OS 62, 136).
-[^5]: LS 175.2.
-[^6]: LS 172.71.
-[^7]: LS 631.1.
-[^8]: LS 614.
-[^9]: LS 131.1.
-[^10]: Text siehe OS 62, 121.
-[^11]: LS 171.1.
-[^12]: LS 177.10.
-[^13]: LS 177.201.
-[^14]: LS 432.11.
-[^15]: LS 740.1.
+[^5]: Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^6]: LS 611.
+[^7]: LS 175.2.
+[^8]: LS 172.71.
+[^9]: LS 631.1.
+[^10]: LS 614.
+[^11]: LS 131.1.
+[^12]: Text siehe OS 62, 121.
+[^13]: LS 171.1.
+[^14]: LS 177.10.
+[^15]: LS 177.201.
+[^16]: LS 432.11.
+[^17]: LS 740.1.
