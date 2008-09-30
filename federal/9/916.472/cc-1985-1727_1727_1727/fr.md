@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070701-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ par l’Office vétérinaire fédéral
 916.472
 
 (OEmol-OVF)1
-du 30 octobre 1985 (Etat le 1er juillet 2007)
+du 30 octobre 1985 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 5 de la loi fédérale du 9 mars 1978 sur la protection des animaux2,
@@ -46,7 +46,9 @@ RO 1985 1727
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2709).
 2
-RS 455
+[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du
+16 déc. 2005 (RS 455).
 3
 RS 817.0
 4
@@ -163,7 +165,7 @@ Art. 719
 
 Perception des émoluments
 
-1 Les émoluments sont perçus par l’office ou le bureau qui les fixe.
+1 Les émoluments sont perçus par l’Office fédéral ou le bureau qui les fixe.
 2 Les émoluments pour l’autorisation d’importation, de transit ou d’exportation et
 
 leurs suppléments éventuels (art. 4) sont perçus par le bureau de douane, d’après les
@@ -266,16 +268,23 @@ Lots en transit de pays tiers à pays tiers
 Les émoluments pour les lots transitant de pays tiers à pays tiers sont fixés à
 48 francs par lot; un montant de 32 francs est perçu en sus par quart d’heure et par
 personne chargée du contrôle.
-Art. 18
+Art. 17a26
 
-Autorisations et permis
+Lots importés ou en transit sans avoir été préannoncés
 
-Les émoluments perçus pour la délivrance des autorisations et des permis sont
-compris dans les tarifs fixés aux art. 15 à 17.
+Un émolument additionnel de 150 francs est prélevé pour les lots qui sont importés
+ou qui transitent sans avoir été préalablement annoncés, contrairement à ce qu’exige
+l’art. 4, let. a de l’ordonnance du 18 avril 2007 concernant l’importation et le transit
+d’animaux par voie aérienne en provenance de pays tiers27 ou l’art. 4, let. a de
+l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits
+animaux par voie aérienne en provenance de pays tiers28.
 
 23
 24
 25
+26
+27
+28
 
 4
 
@@ -283,12 +292,23 @@ Nouvelle teneur selon le ch. I de l’O du 18 avril 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2785).
 RS 453
 RS 632.10
+Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 4193).
+RS 916.443.12
+RS 916.443.13
 
 916.472
 
 Emoluments perçus par l'Office vétérinaire fédéral
 
-Section 226
+Art. 18
+
+Autorisations et permis
+
+Les émoluments perçus pour la délivrance des autorisations et des permis sont
+compris dans les tarifs fixés aux art. 15 à 17.
+
+Section 229
 
 Certificats d’exportation
 
@@ -336,24 +356,17 @@ avec ou sans visite d’exploitation
 
 2 Les débours ci-après sont facturés en plus des émoluments:
 
-26
-27
-
-28
+29
+30
 
 a.
 
 les débours pour nuitées en cas de visites d’exploitations de plusieurs jours
-d’après le règlement des fonctionnaires (1) du 10 novembre 195927;
+d’après le règlement des fonctionnaires (1) du 10 novembre 195930;
 
 b.
 
 les débours pour matériel;
-
-c.
-
-les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du
-27 mai 1981 sur la protection des animaux28).
 
 Nouvelle teneur selon le ch. I de l’O du 18 avril 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2785).
@@ -363,15 +376,18 @@ Nouvelle teneur selon le ch. I de l’O du 18 avril 2007, en vigueur depuis le
 1380 1642, 1992 3, 1993 820 annexe ch. 1 1565 art. 13 al. 1 2812, 1994 2 269 364,
 1995 3 3867 annexe ch. 8 5067, 1997 230 299, 1998 726, 2000 419 annexe ch. 1 2953.
 RO 2001 2197 annexe ch. I 2]
-RS 455.1
 
 5
 
 916.472
+c.
 
 Agriculture
 
-Section 3a29 Approbation des plans d’abattoirs
+les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du
+27 mai 1981 sur la protection des animaux31).
+
+Section 3a32 Approbation des plans d’abattoirs
 Art. 20a
 1 L’Office fédéral perçoit pour l’approbation des plans d’abattoirs les émoluments et
 
@@ -387,15 +403,15 @@ b.
 pour l’examen des documents accompagnant les
 demandes de transformation, un émolument de base de
 
+c.
+
+pour l’approbation des plans
+
 Fr.
 
 200.–– à 1000.––
 
 100.–– à 1000.––
-c.
-
-pour l’approbation des plans
-
 100.–– à 500.––
 
 2 Un émolument selon le temps consacré et les débours sont perçus pour des conseils
@@ -403,34 +419,51 @@ pour l’approbation des plans
 en dehors de la procédure d’approbation.
 
 Section 4
-Contrôles en vue de l’exportation d’animaux et de produits animaux30
-Art. 2131
-Art. 21a32
+Contrôles en vue de l’exportation d’animaux et de produits animaux33
+Art. 2134
+Art. 21a35
 
-Prestations de l’office fédéral
+Prestations de l’Office fédéral
 
-Pour ses prestations de service, l’office fédéral perçoit les émoluments ci-après:
+Pour ses prestations de service, l’Office fédéral perçoit les émoluments ci-après:
 Fr.
 
-29
-30
+a.
+b.
+
 31
+
 32
+33
+34
+35
 
 6
-
-a.
 
 Vérification de conditions d’exportation et de textes
 de certificats
 
 20.— à 100.—
 
-b.
-
 Légalisation de certificats
 
 10.— à 20.—
+
+[RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
+2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1.
+RO 2008 2965 annexe 6 ch. I]. Voir actuellement l’O du 23 avril 2008 (RS 455.1).
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
+en vigueur depuis le 1er juillet 1995 [RO 1995 1666].
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Abrogé par le ch. I de l’O du 18 avril 2007, avec effet au 1er juillet 2007 (RO 2007 2785).
+Introduit par l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation, le transit et
+l’exportation d’animaux et de produits animaux (RO 1988 800). Nouvelle teneur selon le
+ch. I de l’O du 18 avril 2007, en vigueur depuis 1er juillet 2007 (RO 2007 2785).
+
+916.472
+
+Emoluments perçus par l'Office vétérinaire fédéral
 
 c.
 
@@ -438,20 +471,7 @@ Emoluments en fonction du temps consacré pour:
 1. l’examen des plans de construction,
 2. les examens d’ensemble.
 
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
-en vigueur depuis le 1er juillet 1995 [RO 1995 1666].
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-Abrogé par le ch. I de l’O du 18 avril 2007, avec effet au 1er juillet 2007 (RO 2007 2785).
-Introduit par l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation, le transit et
-l’exportation d’animaux et de produits animaux [RO 2007 1847]. Nouvelle teneur selon le
-ch. I de l’O du 18 avril 2007, en vigueur depuis 1er juillet 2007 (RO 2007 2785).
-
-916.472
-
-Emoluments perçus par l'Office vétérinaire fédéral
-
-Section 533
+Section 536
 
 Contrôle des produits immunologiques
 
@@ -487,89 +507,34 @@ entre 400.– et 3000.–
 
 à part.
 
-Section 6
-Travaux exécutés par le Service de diagnostic des maladies des poissons
+Section 637
+
+...
+
 Art. 23
-1 Les émoluments pour les prestations du Service de diagnostic des maladies des
 
-poissons se montent à:
+Section 738
 
-Fr.
+...
 
-a.
+Art. 24
 
-autopsie avec examen parasitologique
-
-25.—
-
-b.
-
-examen bactériologique
-
-15.—
-
-c.
-
-examen histologique
-
-15.—
-
-d.
-
-sérologie virale
-
-30.—
-
-e.
-
-isolement du virus
-
-80.—
-
-f.
-
-examen chimique d’échantillons d’eau
-
-10.—
-
-g.
-
-examen d’échantillons d’eau avec test sur animaux:
-pour le premier échantillon
-pour chacun des suivants
-
-80.—
-40.—
-
-visites d’exploitations et de cours d’eau:
-par demi journée
-
-200.—
-
-h.
-
-2 Pour l’établissement de rapports et d’expertises, l’émolument est perçu en fonction
-
-du temps consacré; en plus, il est facturé un émolument d’écritures de 10 francs par
-page.
-33
+36
+37
+38
 
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1422).
+Abrogée par le ch. I de l’O du 27 août 2008, avec effet au 1er oct. 2008 (RO 2008 4193).
+Abrogée par le ch. I de l’O du 8 mars 2002 (RO 2002 1422).
 
 7
 
 916.472
 
-Section 7
-
 Agriculture
 
-...
-
-Art. 2434
-
-Section 835
+Section 839
 Formation qualifiante et examens des organes chargés d’assumer
 des fonctions dans le Service vétérinaire public
 Art. 24a
@@ -583,8 +548,6 @@ Fr.
 a.
 
 formation de vétérinaire officiel
-
-4000.–
 
 b.
 
@@ -605,6 +568,8 @@ formation d’auxiliaire officiel
 1000.–
 
 2 Pour l’examen, il prélève les taxes suivantes:
+
+4000.–
 
 Fr.
 
@@ -643,20 +608,6 @@ que l’examen de recherche des trichinelles
 
 il prélève un émolument de 50 francs.
 
-34
-35
-
-8
-
-Abrogé par le ch. I de l’O du 8 mars 2002 (RO 2002 1422).
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
-[RO 1995 1666]. Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
-concernant la formation de base, la formation qualifiante et la formation continue des
-personnes travaillant dans le Service vétérinaire public, en vigueur depuis le
-1er avril 2007 (RS 916.402).
-
-Emoluments perçus par l'Office vétérinaire fédéral
-
 Chapitre 3
 
 Dispositions finales
@@ -665,35 +616,47 @@ Art. 25
 
 Abrogation du droit en vigueur
 
-916.472
-
 Sont abrogés:
 1.
 
-l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral36;
+39
+
+40
+
+8
+
+l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral40;
+
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
+[RO 1995 1666]. Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
+concernant la formation de base, la formation qualifiante et la formation continue des
+personnes travaillant dans le Service vétérinaire public, en vigueur depuis le
+1er avril 2007 (RS 916.402).
+[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
+
+Emoluments perçus par l'Office vétérinaire fédéral
 
 2.
 
-le tarif des taxes du 1er avril 1972 pour les visites vétérinaires à la frontière
-concernant le bétail d’estivage et d’hivernage exporté temporairement en
-République fédérale d’Allemagne ou en Autriche37.
-
 Art. 26
 
+916.472
+
+le tarif des taxes du 1er avril 1972 pour les visites vétérinaires à la frontière
+concernant le bétail d’estivage et d’hivernage exporté temporairement en
+République fédérale d’Allemagne ou en Autriche41.
 Disposition transitoire
 
-L’ordonnance du 13 juin 197738 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 197742 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1986.
 
-36
-37
-38
+41
+42
 
-[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
 [RO 1972 791]
 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
 
@@ -703,9 +666,9 @@ La présente ordonnance entre en vigueur le 1er janvier 1986.
 
 Agriculture
 
-Annexe39
+Annexe43
 
-39
+43
 
 10
 
