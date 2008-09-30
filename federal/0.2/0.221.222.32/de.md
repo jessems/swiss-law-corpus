@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/189"
 title: "Budapester Übereinkommen vom 22. Juni 2001 über den Vertrag über die Güterbeförderung in der Binnenschifffahrt (CMNI)"
 short: "CMNI"
 lang: "de"
-version: "2007-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20070302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20070302-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Originaltext
 
-Budapester Übereinkommen
+Übereinkommen
 über den Vertrag über die Güterbeförderung
 in der Binnenschifffahrt (CMNI)
 Abgeschlossen in Budapest am 22. Juni 2001
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20031
 Ratifikationsurkunde von der Schweiz hinterlegt am 13. Mai 2004
 Inkrafttreten für die Schweiz am 1. April 2005
 
-(Stand am 2. März 2007)
+(Stand am 1. Dezember 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Erwägung der Empfehlungen der Schlussakte der Konferenz für die Sicherheit
@@ -86,9 +86,8 @@ oder jeder anderen im Handel gebräuchlichen Urkunde ausgestellt wird;
 
 schliesst der Begriff «Güter» weder geschleppte oder geschobene Schiffe
 noch Gepäck und Fahrzeuge der beförderten Personen ein; sind die Güter in
-einem Container, auf einer Palette oder in oder auf einem ähnlichen Beförderungsgerät zusammengefasst oder sind sie verpackt, so umfasst der
-Begriff «Güter» auch diese Beförderungsgeräte oder die Verpackung, falls
-sie vom Absender gestellt werden;
+einem Container, auf einer Palette oder in oder auf einem ähnlichen Beförderungsgerät zusammengefasst oder sind sie verpackt, so umfasst der Begriff «Güter» auch diese Beförderungsgeräte oder die Verpackung, falls sie
+vom Absender gestellt werden;
 
 8.
 
@@ -145,10 +144,8 @@ Art. 3
 in demselben Zustand, in dem er sie erhalten hat, an den Empfänger abzuliefern.
 (2) Sofern nicht etwas anderes vereinbart wird, erfolgt die Übernahme der Güter
 und ihre Ablieferung im Schiff.
-(3) Der Frachtführer bestimmt das zu verwendende Schiff. Er hat vor und bei
-Antritt der Reise die gehörige Sorgfalt anzuwenden, damit das Schiff im Hinblick
-auf die zu befördernden Güter in ladetüchtigem Zustand, fahrtüchtig, gemäss den
-geltenden Bestimmungen ausgerüstet und bemannt ist und über die erforderlichen
+(3) Der Frachtführer bestimmt das zu verwendende Schiff. Er hat vor und bei Antritt der Reise die gehörige Sorgfalt anzuwenden, damit das Schiff im Hinblick auf
+die zu befördernden Güter in ladetüchtigem Zustand, fahrtüchtig, gemäss den geltenden Bestimmungen ausgerüstet und bemannt ist und über die erforderlichen
 nationalen und internationalen Genehmigungen für die Beförderung der betroffenen
 Güter verfügt.
 (4) Der Frachtführer darf, wenn die Beförderung mit einem bestimmten Schiff oder
@@ -158,9 +155,9 @@ umladen,
 a)
 
 wenn Umstände wie etwa niedrige Wasserstände, Schiffszusammenstösse
-oder andere Schifffahrtshindernisse eintreten, die zum Zeitpunkt des
-Abschlusses des Frachtvertrags unvorhersehbar waren und die die Verladung oder Umladung der Güter zur Durchführung des Frachtvertrags erforderlich machen, und wenn der Frachtführer Weisungen des Absenders in
-angemessener Frist nicht erlangen kann, oder
+oder andere Schifffahrtshindernisse eintreten, die zum Zeitpunkt des Abschlusses des Frachtvertrags unvorhersehbar waren und die die Verladung
+oder Umladung der Güter zur Durchführung des Frachtvertrags erforderlich
+machen, und wenn der Frachtführer Weisungen des Absenders in angemessener Frist nicht erlangen kann, oder
 
 b)
 
@@ -233,8 +230,7 @@ Natur, besondere Merkmale und Eigenschaften der Güter;
 
 d)
 
-Weisungen für die zollrechtliche oder sonstige amtliche Behandlung der
-Güter;
+Weisungen für die zollrechtliche oder sonstige amtliche Behandlung der Güter;
 
 e)
 
@@ -378,8 +374,7 @@ bleiben die Bestimmungen des Frachtvertrags massgebend.
 (5) Die Frachturkunde enthält ausser ihrer Bezeichnung folgende Angaben:
 a)
 
-den Namen, Wohnsitz, Sitz oder Aufenthalt des Frachtführers und des
-Absenders;
+den Namen, Wohnsitz, Sitz oder Aufenthalt des Frachtführers und des Absenders;
 
 b)
 
@@ -496,8 +491,7 @@ Verfügungsberechtigter
 
 (1) Der Absender ist berechtigt, über die Güter zu verfügen; er kann insbesondere
 verlangen, dass der Frachtführer die Güter nicht weiterbefördert, den Ablieferungsort ändert oder die Güter an einen anderen als den in der Frachturkunde angegebenen Empfänger abliefert.
-(2) Das Verfügungsrecht des Absenders erlischt, sobald der Empfänger nach
-Ankunft der Güter an dem für die Ablieferung vorgesehenen Ort die Ablieferung der
+(2) Das Verfügungsrecht des Absenders erlischt, sobald der Empfänger nach Ankunft der Güter an dem für die Ablieferung vorgesehenen Ort die Ablieferung der
 Güter verlangt hat und,
 a)
 
@@ -505,8 +499,7 @@ bei Beförderungen unter Verwendung eines Frachtbriefs, sobald die Originalausfe
 
 b)
 
-bei Beförderungen unter Verwendung eines Konnossements, sobald der
-Absender alle Originalausfertigungen in seinem Besitz einer anderen Person
+bei Beförderungen unter Verwendung eines Konnossements, sobald der Absender alle Originalausfertigungen in seinem Besitz einer anderen Person
 übergeben hat und nicht mehr darüber verfügt.
 
 (3) Der Absender kann durch einen entsprechenden Vermerk im Frachtbrief von
@@ -677,8 +670,7 @@ hinsichtlich deren die Haftung entstanden ist.
 (4) Die in Absatz 1 genannten Haftungshöchstbeträge gelten nicht, wenn
 a)
 
-in der Frachturkunde die Natur und der höhere Wert der Güter oder des
-Beförderungsgeräts ausdrücklich angegeben sind und der Frachtführer diese
+in der Frachturkunde die Natur und der höhere Wert der Güter oder des Beförderungsgeräts ausdrücklich angegeben sind und der Frachtführer diese
 Angaben nicht widerlegt hat oder
 
 b)
@@ -701,13 +693,10 @@ in der Binnenschifffahrt (CMNI)
 0.221.222.32
 
 selbst den Schaden durch eine Handlung oder Unterlassung verursacht hat, die in der
-Absicht, einen solchen Schaden herbeizuführen, oder leichtfertig und in dem
-Bewusstsein begangen wurde, dass ein solcher Schaden mit Wahrscheinlichkeit
-eintreten werde.
+Absicht, einen solchen Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen wurde, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
 (2) Die für den Frachtführer oder ausführenden Frachtführer handelnden Bediensteten und Beauftragten können sich ebenfalls nicht auf die in diesem Übereinkommen
 oder im Frachtvertrag vereinbarten Haftungsbefreiungen und Haftungsgrenzen
-berufen, wenn nachgewiesen wird, dass sie den Schaden in einer in Absatz 1
-beschriebenen Weise verursacht haben.
+berufen, wenn nachgewiesen wird, dass sie den Schaden in einer in Absatz 1 beschriebenen Weise verursacht haben.
 Art. 22
 
 Anwendung der Haftungsbefreiungen und Haftungsgrenzen
@@ -803,8 +792,7 @@ dem Bewusstsein begangen, dass ein solcher Schaden mit Wahrscheinlichkeit eintre
 b)
 
 durch Feuer oder Explosion an Bord des Schiffes verursacht werden, ohne
-dass nachgewiesen wird, dass das Feuer oder die Explosion durch ein Verschulden des Frachtführers, des ausführenden Frachtführers oder ihrer
-Bediensteten oder Beauftragten oder durch einen Mangel des Schiffes verursacht wurde;
+dass nachgewiesen wird, dass das Feuer oder die Explosion durch ein Verschulden des Frachtführers, des ausführenden Frachtführers oder ihrer Bediensteten oder Beauftragten oder durch einen Mangel des Schiffes verursacht wurde;
 
 c)
 
@@ -876,8 +864,7 @@ Art. 30
 Beförderungen auf bestimmten Wasserstrassen
 
 (1) Jeder Staat kann bei Unterzeichnung dieses Übereinkommens oder der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass er dieses
-Übereinkommen nicht auf Verträge über Beförderungen anwendet, die über
-bestimmte Wasserstrassen seines Hoheitsgebiets führen, die keinem internationalen
+Übereinkommen nicht auf Verträge über Beförderungen anwendet, die über bestimmte Wasserstrassen seines Hoheitsgebiets führen, die keinem internationalen
 Schifffahrtsregime unterliegen und keine Verbindung zwischen solchen internationalen Wasserstrassen darstellen. Eine solche Erklärung darf jedoch nicht alle wichtigen Wasserstrassen dieses Staates benennen.
 (2) Hat der Frachtvertrag die Beförderung von Gütern ohne Umladung sowohl auf
 in der Erklärung nach Absatz 1 nicht genannten Wasserstrassen als auch auf in
@@ -908,8 +895,7 @@ der Annahme, der Genehmigung oder dem Beitritt oder jederzeit danach erklären,
 dass er dieses Übereinkommen
 a)
 
-auch auf Frachtverträge anwendet, nach denen der Ladehafen oder Übernahmeort und der Löschhafen oder Ablieferungsort innerhalb seines
-Hoheitsgebiets liegen;
+auch auf Frachtverträge anwendet, nach denen der Ladehafen oder Übernahmeort und der Löschhafen oder Ablieferungsort innerhalb seines Hoheitsgebiets liegen;
 
 b)
 
@@ -920,15 +906,13 @@ Art. 32
 Regionale Haftungsvorschriften
 
 (1) Jeder Staat kann bei der Unterzeichnung dieses Übereinkommens, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt oder jederzeit danach erklären, dass bei Beförderungen von Gütern zwischen Ladehäfen oder Übernahmeorten
-und Löschhäfen oder Ablieferungsorten, von denen entweder beide in seinem
-Hoheitsgebiet oder die einen in seinem Hoheitsgebiet sowie die anderen in dem
-Hoheitsgebiet eines Staates liegen, der dieselbe Erklärung abgegeben hat, der
-Frachtführer nicht für Schäden haftet, die durch eine Handlung oder Unterlassung
-des Schiffsführers, Lotsen oder sonstiger Personen im Dienste des Schiffes oder
-eines Schub- oder Schleppbootes bei der nautischen Führung oder der Zusammenstellung oder Auflösung eines Schub- oder Schleppverbandes verursacht werden,
-vorausgesetzt, der Frachtführer hat seine Pflichten nach Artikel 3 Absatz 3 hinsichtlich der Besatzung erfüllt, es sei denn, die Handlung oder Unterlassung wird in der
-Absicht, den Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein
-begangen, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
+und Löschhäfen oder Ablieferungsorten, von denen entweder beide in seinem Hoheitsgebiet oder die einen in seinem Hoheitsgebiet sowie die anderen in dem Hoheitsgebiet eines Staates liegen, der dieselbe Erklärung abgegeben hat, der Frachtführer nicht für Schäden haftet, die durch eine Handlung oder Unterlassung des
+Schiffsführers, Lotsen oder sonstiger Personen im Dienste des Schiffes oder eines
+Schub- oder Schleppbootes bei der nautischen Führung oder der Zusammenstellung
+oder Auflösung eines Schub- oder Schleppverbandes verursacht werden, vorausgesetzt, der Frachtführer hat seine Pflichten nach Artikel 3 Absatz 3 hinsichtlich der
+Besatzung erfüllt, es sei denn, die Handlung oder Unterlassung wird in der Absicht,
+den Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen,
+dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
 (2) Die Haftungsvorschrift nach Absatz 1 tritt zwischen zwei Vertragsstaaten mit
 dem Inkrafttreten des Übereinkommens für den zweiten Staat, der dieselbe Erklärung abgegeben hat, in Kraft. Hat ein Staat die Erklärung abgegeben, nachdem für
 ihn das Übereinkommen in Kraft getreten ist, so tritt die Haftungsvorschrift nach
@@ -984,9 +968,7 @@ dieses Übereinkommen ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung 
 der Ratifikation, Annahme oder Genehmigung unterzeichnet oder die Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde beim Depositar hinterlegt hat, tritt
 das Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
-von drei Monaten nach der Unterzeichnung ohne Vorbehalt der Ratifikation,
-Annahme oder Genehmigung oder nach der Hinterlegung der Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde folgt.
+von drei Monaten nach der Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung oder nach der Hinterlegung der Ratifikations-, Annahme, Genehmigungs- oder Beitrittsurkunde folgt.
 Art. 35
 
 Kündigung
@@ -1040,9 +1022,9 @@ einer früheren Änderung auf Grund dieses Artikels beraten werden.
 b)
 
 Ein Betrag darf nicht so weit erhöht werden, dass er den Betrag übersteigt,
-der den in dem Übereinkommen festgesetzten Haftungshöchstbeträgen,
-zuzüglich 6 v.H. pro Jahr, errechnet nach dem Zinseszinsprinzip von dem
-Tag an, an dem dieses Übereinkommen zur Unterzeichnung aufgelegt wurde, entspricht.
+der den in dem Übereinkommen festgesetzten Haftungshöchstbeträgen, zuzüglich 6 v.H. pro Jahr, errechnet nach dem Zinseszinsprinzip von dem Tag
+an, an dem dieses Übereinkommen zur Unterzeichnung aufgelegt wurde,
+entspricht.
 
 c)
 
@@ -1108,7 +1090,8 @@ ihm beigetreten sind, beglaubigte Abschriften des Übereinkommens;
 
 f)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind,
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
+oder ihm beigetreten sind,
 
 Budapester Übereink. über den Vertrag über die Güterbeförderung
 in der Binnenschifffahrt (CMNI)
@@ -1145,61 +1128,86 @@ SR 0.120
 
 Obligationenrecht
 
-Geltungsbereich des Übereinkommens am 2. März 20073
+Geltungsbereich des Übereinkommens am 1. Dezember 20083
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Belgien
 Bulgarien
+Deutschland
+Frankreich
 Kroatien
 Luxemburg
+Moldau
 Niederlande
 Rumänien
+Russland
 Schweiz*
+Slowakei
 Tschechische Republik
 Ungarn*
 
-19. März
-7. Dezember
+5. August
+2008
+19. April
+2006
+10. Juli
+2007
+11. Mai
+2007
+7. Dezember 2004
 25. Mai
+2004
+21. April
+2008
 20. Juni
+2006
 3. April
+2004
+11. April
+2007 B
 13. Mai
-7. November
+2004
+27. November 2007
+14. November 2005
 7. Mai
+2002
+
+1. Dezember 2008
+1. August
+2006
+1. November 2007
+1. September 2007
+1. April
+2005
+1. April
+2005
+1. August
+2008
+1. Oktober
+2006
+1. April
+2005
+1. August
+2007
+1. April
+2005
+1. März
+2008
+1. März
+2006
+1. April
+2005
 
 *
 
-In-Kraft-Treten
-
-2006
-2004
-2004
-2006
-2004
-2004
-2005
-2002
-
-1. August
-1. April
-1. April
-1. Oktober
-1. April
-1. April
-1. März
-1. April
-
-2006
-2005
-2005
-2006
-2005
-2005
-2006
-2005
-
-Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden mit Ausnahme der Schweiz in der AS nicht
+veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärungen
 Schweiz
@@ -1214,5 +1222,5 @@ dem Rhein zwischen der Schweizergrenze und Rheinfelden an.
 
 22
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
