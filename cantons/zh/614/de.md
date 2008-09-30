@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/121924/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/121931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Gemeindegesetz3.
 3 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo
 nach Gesetz oder Statuten eine eigene Revisionsstelle oder Kontrollstelle eingerichtet ist.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 1
 
@@ -124,7 +124,7 @@ sionsstelle mit der Prüfung der Rechnung der Finanzkontrolle.
 § 12. Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, Geschäftsverkehr
 die ihrer Finanzaufsicht unterstehen.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 3
 
@@ -207,7 +207,7 @@ auf, innert dreier Monate einen schriftlichen Bericht über die Behebung der Mä
 2 Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle
 der geprüften Stelle eine Frist von drei Monaten, um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 5
 
@@ -276,18 +276,18 @@ der Amtsstellen sowie der selbstständigen öffentlichrechtlichen An- Datenzugri
 stalten, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
 2 Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der
 Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus
-den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders
-schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart
-zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des
-Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die
-verschiedenen Datensammlungen und die damit verfolgten Zwecke
-müssen dokumentiert werden.
+den Datensammlungen der Direktionen und Amtsstellen, der Gerichte
+sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen.
+Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich
+sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten9. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens
+aufbewahren oder speichern. Die Zugriffe auf die verschiedenen
+Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
 § 26. Wer der Aufsicht durch die Finanzkontrolle untersteht, un- Mitwirkungsterstützt sie bei der Durchführung ihrer Aufgaben. Insbesondere legt pflicht
 er auf Verlangen die notwendigen Unterlagen vor und erteilt die erforderlichen Auskünfte.
 § 27. Mängel von wesentlicher finanzieller Bedeutung sind auf Anzeigepflicht
 dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
 
-1. 4. 08 - 60
+1. 10. 08 - 62
 
 7
 
@@ -324,6 +324,8 @@ In Kraft seit 1. Juli 2001 (OS 56, 500).
 7 Text siehe OS 56, 472 ff.
 8 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+9 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
+317).
 2
 
 8
