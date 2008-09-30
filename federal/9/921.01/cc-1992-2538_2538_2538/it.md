@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordinanza del 30 novembre 1992 sulle foreste (Ofo)"
 short: "OFo"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20080701-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle foreste
 921.01
 
 (OFo)
-del 30 novembre 1992 (Stato 1° luglio 2008)
+del 30 novembre 1992 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visti l’articolo 49 della legge federale del 4 ottobre 19911 sulle foreste (LFo)
@@ -70,7 +70,7 @@ RS 921.0
 RS 814.01
 3
 Le indicazioni che seguono i tit. dei cap. e degli art. si riferiscono agli art. corrispondenti
-della L forestale.
+della legge sulle foreste.
 4
 RU 1993 706
 
@@ -432,13 +432,13 @@ segnatamente degli interessi di gestione della foresta, di protezione della natu
 
 6
 
-Introdotto dal n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
+Introdotto dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (RU 2007 5823).
-Nuovo testo giusta il n. 13 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in
+Nuovo testo giusta il n. 13 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in
 vigore dal 1° lug. 2008 (RS 510.620).
-Introdotto dal n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
+Introdotto dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (RU 2007 5823).
-Nuovo testo giusta il n. 13 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in
+Nuovo testo giusta il n. 13 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in
 vigore dal 1° lug. 2008 (RS 510.620).
 
 921.01
@@ -625,8 +625,8 @@ utilizzato esclusivamente fuori della foresta.
 2bis Per
 
 l’autorizzazione dell’importazione di materiale di riproduzione forestale
-geneticamente modificato si applicano le disposizioni dell’ordinanza del 25 agosto
-199917 sull’emissione deliberata nell’ambiente; in questi casi sono tenute in considerazione pure le disposizioni della presente ordinanza.18
+geneticamente modificato si applicano le disposizioni dell’ordinanza del 10 settembre 200817 sull’emissione deliberata nell’ambiente; in questi casi sono tenute in
+considerazione pure le disposizioni della presente ordinanza.18
 3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
 zioni (Dipartimento)19 emana disposizioni concernenti la stesura di documenti
@@ -659,11 +659,13 @@ riale di riproduzione forestale le cui idoneità e provenienza non sono comprova
 
 17
 18
+
 19
 
 RS 814.911
-Introdotto dall’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
-in vigore dal 1° lug. 2001 (RS 916.20).
+Introdotto dall’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali
+(RS 916.20). Nuovo testo giusta il n. 16 dell'all. 5 all'O del 10 set. 2008 sull'emissione
+deliberata nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
@@ -882,7 +884,7 @@ per la formazione forestale.
 
 12
 
-Nuovo testo giusta il n. 13 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in
+Nuovo testo giusta il n. 13 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in
 vigore dal 1° lug. 2008 (RS 510.620).
 Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sulla formazione
 professionale, in vigore dal 1° gen. 2004 (RS 412.101).
@@ -956,7 +958,7 @@ degli ecosistemi forestali.
 33
 
 Nuovo testo giusta il n. I dell’O del 13 set. 2006 (RU 2006 3865).
-Introdotta dal n. 13 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in
+Introdotta dal n. 13 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in
 vigore dal 1° lug. 2008 (RS 510.620).
 
 13
@@ -1041,9 +1043,9 @@ a un massimo del 65 per cento dei costi dei provvedimenti.
 
 14
 
-Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 921.01
 
@@ -1493,7 +1495,7 @@ l’anno successivo.
 all. n. 27, 1992 288 all. n. 47 2104. RU 1998 3033 all. lett. f]
 [RU 1975 392, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43.
 RU 1997 2995 art. 25]. Vedi ora: la LF del 6 ott. 2006 sulla politica regionale (RS 901.0)
-Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
+Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
 1° gen. 2008 (RU 2007 5823).
 
@@ -1568,12 +1570,12 @@ considerazione delle possibilità economiche del beneficiario del credito.
 
 41
 
-Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 21
 
@@ -1635,7 +1637,7 @@ sodamenti.44
 
 22
 
-Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
+Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
 1° gen. 2008 (RU 2007 5823).
 Introdotto dal n. II 17 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
@@ -1712,7 +1714,7 @@ Abrogata
 52
 53
 
-Introdotto dal n. 13 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in
+Introdotto dal n. 13 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in
 vigore dal 1° lug. 2008 (RS 510.620).
 RS 510.620
 [RU 1965 862, 1971 1192, 1977 n. I 18.1, 1985 670 n. I 3, 685 n. I 6, 2022]
@@ -1778,7 +1780,7 @@ Allegato58
 
 58
 
-Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
+Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
 1° gen. 2008 (RU 2007 5823).
 

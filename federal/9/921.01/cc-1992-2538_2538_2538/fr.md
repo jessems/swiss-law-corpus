@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordonnance du 30 novembre 1992 sur les forêts (OFo)"
 short: "OFo"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20080701-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les forêts
 921.01
 
 (OFo)
-du 30 novembre 1992 (Etat le 1er juillet 2008)
+du 30 novembre 1992 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 49 de la loi du 4 octobre 1991 sur les forêts (LFo)1,
@@ -649,10 +649,10 @@ b.
 
 la personne qui l’importe déclare par écrit que le matériel forestier de reproduction sera utilisé exclusivement hors de la forêt.
 
-2bis Les dispositions de l’ordonnance du 25 août 1999 sur la dissémination dans
+2bis Les dispositions de l’ordonnance du 10 septembre 2008 sur la dissémination dans
 l’environnement17 sont applicables pour l’autorisation d’importation de matériel
 forestier de reproduction génétiquement modifié; en pareil cas, les dispositions de la
-présente ordonnance doivent également être considérées.18
+présente ordonnance doivent également être observées.18
 3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication19 (département) édicte des prescriptions sur l’établissement de documents d’exportation du matériel forestier de reproduction.
@@ -683,11 +683,13 @@ riel forestier de reproduction dont l’aptitude et la provenance ne sont pas at
 
 17
 18
+
 19
 
 RS 814.911
 Introduit par l’art. 51 ch. 3 de l’O du 28 fév. 2001 sur la protection des végétaux,
-en vigueur depuis le 1er juillet 2001 (RS 916.20).
+(RS 916.20). Nouvelle teneur selon le ch. 16 de l’annexe 5 à l’O du 10 sept. 2008 sur la
+dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
@@ -1755,7 +1757,7 @@ Abrogée
 
 Introduit par le ch. 13 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
 vigueur depuis le 1er juillet 2008 (RS 510.620).
-RS 510.620; RO 2008 2809
+RS 510.620
 [RO 1965 869, 1971 1193, 1977 2273 ch. I 18.1, 1985 670 ch. I 3 685 ch. I 6 2022]
 [RO 1973 964, 1987 608 art. 16 al. 1 let. e]
 [RO 1988 2057, 1990 874 ch. I, II]
