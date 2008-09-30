@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20080901-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -200,7 +200,7 @@ Veterinärbescheinigung
 1 Die Veterinärbescheinigung ist ein Dokument, das für Hunde, Katzen und Frett-
 
 chen aus Ländern nach Artikel 1 Absatz 1 Buchstaben c und d ausgestellt wird. Sie
-muss den Bestimmungen der Entscheidung 2004/824/EG13entsprechen.
+muss den Bestimmungen der Entscheidung 2004/824/EG 13entsprechen.
 
 10
 
@@ -220,7 +220,8 @@ Entscheidung der Kommission 2003/803/EG vom 26. November 2003 zur Festlegung
 eines Musterausweises für die Verbringung von Hunden, Katzen und Frettchen zwischen
 Mitgliedstaaten, ABl. L 312 vom 27.11.2003, S. 1.
 Entscheidung der Kommission 2004/824/EG vom 1. Dezember 2004 zur Festlegung des
-Musters einer Gesundheitsbescheinigung für nicht gewerbliche Verbringungen von Hunden, Katzen und Frettchen aus Drittländern in die Gemeinschaft, ABl. L 358 vom
+Musters einer Gesundheitsbescheinigung für nicht gewerbliche Verbringungen von
+Hunden, Katzen und Frettchen aus Drittländern in die Gemeinschaft, ABl. L 358 vom
 3.12.2004, S. 12.
 
 3
@@ -387,9 +388,10 @@ Landtiere16 hergestellt wurde; und
 
 b.
 
-eine Titrierung von Antikörpern auf Tollwut in einem Laboratorium durchgeführt worden ist, das von der Kommission der Europäischen Gemeinschaft
-anerkannt ist; das BVET publiziert eine Liste der anerkannten Laboratorien
-im Internet17.
+eine Titrierung von Antikörpern auf Tollwut in einem Laboratorium
+durchgeführt worden ist, das von der Kommission der Europäischen
+Gemeinschaft anerkannt ist; das BVET publiziert eine Liste der anerkannten
+Laboratorien im Internet17.
 
 3 Die Titrierung muss auf der Grundlage neutralisierender Antikörper von mindes-
 
@@ -405,9 +407,11 @@ Europäischen Union verlassen hat.18
 Buchstabe b nicht wiederholt werden.
 6 Keine Veterinärbescheinigung ist erforderlich für Hunde, Katzen und Frettchen:
 
-a.19 die aus dem Einfuhrgebiet oder aus Staaten nach Artikel 1 Absatz 1 Buchstaben a und b stammen;
-b.20 bei denen die Tollwutimpfung und die Titrierung nach Absatz 3 im Einfuhrgebiet oder einem Staat nach Artikel 1 Absatz 1 Buchstaben a und b erfolgt
-sind; und
+a.19 die aus dem Einfuhrgebiet oder aus Staaten nach Artikel 1 Absatz 1
+Buchstaben a und b stammen;
+b.20 bei denen die Tollwutimpfung und die Titrierung nach Absatz 3 im
+Einfuhrgebiet oder einem Staat nach Artikel 1 Absatz 1 Buchstaben a und b
+erfolgt sind; und
 
 15
 16
@@ -458,7 +462,7 @@ Einfuhr von Heimtieren, die nach Mitgliedstaaten
 der Europäischen Union verbracht werden
 Art. 18
 Für die Einfuhr von Heimtieren, die anschliessend nach Mitgliedstaaten der Europäischen Union mit zusätzlichen Einfuhrbeschränkungen wegen der Tollwut verbracht werden, gelten die Bestimmungen der Artikel 6 und 16 der Verordnung (EG)
-Nr. 998/200321.
+Nr. 998/2003 21.
 
 5. Abschnitt: Kontrollen und Massnahmen
 Art. 19
@@ -471,7 +475,8 @@ Kontrollorgane.
 21
 
 Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom
-26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates,
+26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu
+anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates,
 ABl. L 146 vom 13.6.2003, S. 1.
 
 7
