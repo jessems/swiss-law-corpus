@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/189"
 title: "Convenzione di Budapest del 22 giugno 2001 concernente il contratto di trasporto di merci per navigazione interna (CMNI)"
 short: "CMNI"
 lang: "it"
-version: "2007-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20070302/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20070302-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvata dall’Assemblea federale il 19 dicembre 20032
 Ratificata con strumenti depositati dalla Svizzera il 13 maggio 2004
 Entrata in vigore per la Svizzera il 1° aprile 2005
 
-(Stato 2 marzo 2007)
+(Stato 1° dicembre 2008)
 
 Gli Stati contraenti della presente Convenzione,
 considerate le raccomandazioni contenute nell’Atto finale del 1° agosto 1975 della
@@ -137,7 +137,7 @@ nave alla navigazione marittima o alla navigazione interna e indipendentemente
 dalla nazionalità, dal domicilio, dalla sede o residenza del vettore, mittente o destinatario.
 2
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
 0.221.222.32
@@ -255,7 +255,7 @@ trasporto non disponga altrimenti, il mittente deve caricare, stivare e fissare 
 conformemente agli usi della navigazione interna.
 4
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
 Art. 7
@@ -368,7 +368,7 @@ quale il documento di trasporto è rilasciato.
 contenuto del contratto di trasporto, nonché la presa in consegna delle merci da parte
 6
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
 0.221.222.32
@@ -499,7 +499,7 @@ e:
 
 8
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
 0.221.222.32
@@ -557,18 +557,18 @@ potuto evitare e alle cui conseguenze egli non avrebbe potuto ovviare.
 (2) La responsabilità del vettore per danni risultanti dalla perdita o danneggiamento
 delle merci avvenuti nel periodo precedente alla loro caricazione a bordo o successivo alla loro scaricazione è disciplinata dalla legislazione dello Stato applicabile al
 contratto di trasporto.
+
+9
+
+0.221.222.32
 Art. 17
+
+Diritto delle obbligazioni
 
 Agenti e mandatari
 
 (1) Il vettore risponde degli atti e delle omissioni dei propri agenti e mandatari, ai
 quali fa capo in occasione dell’esecuzione del contratto di trasporto, come di atti e
-9
-
-0.221.222.32
-
-Diritto delle obbligazioni
-
 omissioni propri, qualora queste persone abbiano agito nell’adempimento delle loro
 funzioni.
 (2) Qualora il trasporto sia eseguito da un vettore effettivo ai sensi dell’articolo 4, il
@@ -629,18 +629,18 @@ trasporto di animali vivi, salvo che il vettore non abbia osservato i provvedime
 
 (2) Qualora si verifichi un danno, che nella fattispecie potrebbe essere stato causato
 da una delle circostanze o da uno dei rischi elencati nel paragrafo 1 del presente
+10
+
+Contratto di trasporto di merci per navigazione interna.
+Conv. di Budapest
+
+0.221.222.32
+
 articolo, si suppone che tale danno sia dovuto a detta circostanza o detto rischio.
 Tale supposizione viene a cadere se il danneggiato dimostra che il pregiudizio non
 risulta, o non risulta esclusivamente, da una delle circostanze o da uno dei rischi
 elencati al paragrafo 1 del presente articolo.
-10
-
-Contratto di trasporto di merci per navigazione interna –
-Conv. di Budapest
-
 Art. 19
-
-0.221.222.32
 
 Calcolo dell’indennità
 
@@ -677,10 +677,6 @@ unità di carico. In altri casi, le merci incluse in tale dispositivo sono consi
 come una sola unità di carico. Se il dispositivo stesso è stato perso o danneggiato,
 esso è considerato, qualora non appartenga al vettore o non sia stato fornito dallo
 stesso, come un’unità di carico distinta.
-(3) Per danni causati da ritardi nella consegna il vettore risponde soltanto fino al
-semplice ammontare del nolo. Tuttavia, il cumulo delle indennità dovute conformemente al paragrafo 1 e al primo periodo del presente paragrafo non può superare il
-limite applicabile secondo il paragrafo 1 nel caso di perdita totale delle merci per le
-quali risulta la responsabilità.
 
 11
 
@@ -688,6 +684,10 @@ quali risulta la responsabilità.
 
 Diritto delle obbligazioni
 
+(3) Per danni causati da ritardi nella consegna il vettore risponde soltanto fino al
+semplice ammontare del nolo. Tuttavia, il cumulo delle indennità dovute conformemente al paragrafo 1 e al primo periodo del presente paragrafo non può superare il
+limite applicabile secondo il paragrafo 1 nel caso di perdita totale delle merci per le
+quali risulta la responsabilità.
 (4) I limiti di responsabilità previsti nel paragrafo 1 non si applicano se:
 a)
 
@@ -736,17 +736,17 @@ Notificazione del danno
 (1) L’accettazione senza riserve delle merci da parte del destinatario fa presumere
 che il vettore abbia consegnato le merci nello stato e nella quantità in cui gli sono
 state consegnate per il trasporto.
-(2) Il vettore e il destinatario possono esigere che lo stato e la quantità delle merci
-siano constatati al momento della consegna in presenza di entrambe le parti.
-(3) Se la perdita o i danni alle merci sono visibili esteriormente, ogni riserva del
-destinatario, sempre che la constatazione dello stato delle merci del destinatario e
 12
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
 0.221.222.32
 
+(2) Il vettore e il destinatario possono esigere che lo stato e la quantità delle merci
+siano constatati al momento della consegna in presenza di entrambe le parti.
+(3) Se la perdita o i danni alle merci sono visibili esteriormente, ogni riserva del
+destinatario, sempre che la constatazione dello stato delle merci del destinatario e
 quella del vettore siano in contraddizione, è formulata per scritto con l’indicazione
 della natura generale del danno, al più tardi al momento della consegna.
 (4) Se la perdita e i danni alle merci non sono visibili esteriormente, qualsiasi riserva del destinatario dev’essere espressa per scritto con l’indicazione della natura
@@ -779,6 +779,12 @@ lungo previsto dalla legislazione dello Stato nel quale la procedura è intentat
 (5) Le pretese prescritte non possono essere fatte valere sotto forma di domanda
 riconvenzionale o di eccezione.
 
+13
+
+0.221.222.32
+
+Diritto delle obbligazioni
+
 Capitolo VII
 Limiti della libertà contrattuale
 Art. 25
@@ -787,12 +793,6 @@ Patti nulli
 
 (1) Qualsiasi accordo contrattuale volto a escludere, a limitare o, fatte salve le disposizioni dell’articolo 20 paragrafo 4, ad aggravare la responsabilità del vettore, del
 vettore effettivo o dei loro agenti o mandatari ai sensi della presente Convenzione, a
-13
-
-0.221.222.32
-
-Diritto delle obbligazioni
-
 invertire l’onere della prova o a ridurre i termini di ricorso e di prescrizione previsti
 negli articoli 23 e 24, è considerato nullo. Ogni clausola stipulata allo scopo di
 cedere al vettore il beneficio dell’assicurazione delle merci è parimenti considerata
@@ -833,18 +833,17 @@ Altre disposizioni applicabili e danni nucleari
 (1) La presente Convenzione non pregiudica i diritti e gli obblighi del vettore derivanti da convenzioni internazionali o da disposizioni del diritto interno concernenti
 la limitazione della responsabilità dei proprietari di navi della navigazione interna o
 marittima.
+14
+
+Contratto di trasporto di merci per navigazione interna.
+Conv. di Budapest
+
+0.221.222.32
+
 (2) Il vettore è liberato dalla responsabilità, secondo la presente Convenzione, per
 un danno causato da un evento nucleare se il titolare di un impianto nucleare o
 un’altra persona autorizzata risponde di detto danno in virtù delle leggi e prescrizioni di uno Stato in materia di responsabilità nel settore dell’energia nucleare.
-
-14
-
-Contratto di trasporto di merci per navigazione interna –
-Conv. di Budapest
-
 Art. 28
-
-0.221.222.32
 
 Unità di conto
 
@@ -885,16 +884,15 @@ Trasporti su determinate vie navigabili
 relativi a trasporti effettuati su determinate vie navigabili del proprio territorio, che
 non sono soggette a un regime internazionale di navigazione e che non rappresentano un collegamento fra vie navigabili internazionali. Tale dichiarazione non può
 tuttavia menzionare la totalità delle principali vie navigabili dello Stato interessato.
-(2) Se il contratto di trasporto ha per oggetto il trasporto di merci senza trasbordo
-effettuato sia su vie navigabili non indicate nella dichiarazione menzionata nel
-paragrafo 1 del presente articolo sia su vie navigabili indicate in suddetta dichiarazione, la presente Convenzione è parimenti applicabile al contratto in questione ad
-
 15
 
 0.221.222.32
 
 Diritto delle obbligazioni
 
+(2) Se il contratto di trasporto ha per oggetto il trasporto di merci senza trasbordo
+effettuato sia su vie navigabili non indicate nella dichiarazione menzionata nel
+paragrafo 1 del presente articolo sia su vie navigabili indicate in suddetta dichiarazione, la presente Convenzione è parimenti applicabile al contratto in questione ad
 eccezione che la distanza da percorrere su queste ultime costituisca il tratto più
 lungo.
 (3) Qualora una dichiarazione sia redatta conformemente al paragrafo 1, qualsiasi
@@ -935,17 +933,17 @@ un convoglio spinto o rimorchiato, a condizione che il vettore adempia i suoi ob
 l’atto o l’omissione non sia commesso nell’intento di causare tale danno o temerariamente con la consapevolezza che ne sarebbe probabilmente risultato un danno.
 (2) La disposizione relativa alla responsabilità conformemente al paragrafo 1 entra
 in vigore tra due Stati contraenti al momento dell’entrata in vigore della presente
-Convenzione per il secondo Stato che ha consegnato la stessa dichiarazione. Se uno
-Stato consegna tale dichiarazione dopo l’entrata in vigore della Convenzione per
-quanto gli attiene, la disposizione relativa alla responsabilità di cui al paragrafo 1
-entra in vigore il primo giorno del mese seguente un periodo di tre mesi dalla notifi16
+16
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
 0.221.222.32
 
-cazione della dichiarazione al depositario. La disposizione relativa alla responsabilità è applicabile unicamente ai contratti di trasporto conclusi dopo la sua entrata in
+Convenzione per il secondo Stato che ha consegnato la stessa dichiarazione. Se uno
+Stato consegna tale dichiarazione dopo l’entrata in vigore della Convenzione per
+quanto gli attiene, la disposizione relativa alla responsabilità di cui al paragrafo 1
+entra in vigore il primo giorno del mese seguente un periodo di tre mesi dalla notificazione della dichiarazione al depositario. La disposizione relativa alla responsabilità è applicabile unicamente ai contratti di trasporto conclusi dopo la sua entrata in
 vigore.
 (3) Una dichiarazione consegnata conformemente al paragrafo 1 può essere ritirata
 in qualsiasi momento mediante notificazione al depositario. In caso di ritiro, la
@@ -989,15 +987,15 @@ un periodo di tre mesi dalla data in cui cinque Stati hanno firmato la presente 
 loro strumenti di ratifica, accettazione o approvazione o adesione presso il depositario.
 (2) Per lo Stato che firma la presente Convenzione senza riserva di ratifica, accettazione o approvazione o che deposita gli strumenti di ratifica, accettazione, approvazione o adesione presso il depositario dopo l’entrata in vigore della presente Convenzione, quest’ultima entra in vigore il primo giorno del mese successivo a un
 periodo di tre mesi dalla firma senza riserva di ratifica, accettazione o approvazione
-oppure dopo il deposito degli strumenti di ratifica, accettazione, approvazione o
-adesione.
-
 17
 
 0.221.222.32
-Art. 35
 
 Diritto delle obbligazioni
+
+oppure dopo il deposito degli strumenti di ratifica, accettazione, approvazione o
+adesione.
+Art. 35
 
 Denuncia
 
@@ -1036,16 +1034,15 @@ risultano, delle fluttuazioni del valore monetario e dell’influenza dell’eme
 proposto sui costi assicurativi.
 (6) a) Un emendamento degli importi conformemente al presente articolo può
 intervenire al più presto dopo un periodo di cinque anni dalla data di apertura della presente Convenzione alla firma e al più presto dopo un periodo di
-cinque anni dall’entrata in vigore di un emendamento anteriore adottato in
-virtù del presente articolo.
-
 18
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
 0.221.222.32
 
+cinque anni dall’entrata in vigore di un emendamento anteriore adottato in
+virtù del presente articolo.
 b)
 
 Un importo non può essere aumentato in modo da eccedere un importo corrispondente al limite di responsabilità fissato nella presente Convenzione,
@@ -1093,16 +1090,16 @@ b)
 
 informa tutti gli Stati citati nella lettera a) di ogni proposta di emendamento
 al testo comunicato conformemente alla lettera a);
-
-c)
-
-attesta la data in cui tutte le versioni ufficiali della presente Convenzione
-sono rese conformi e da considerare autentiche;
 19
 
 0.221.222.32
 
 Diritto delle obbligazioni
+
+c)
+
+attesta la data in cui tutte le versioni ufficiali della presente Convenzione
+sono rese conformi e da considerare autentiche;
 
 d)
 
@@ -1145,29 +1142,42 @@ RS 0.120
 
 0.221.222.32
 
-Contratto di trasporto di merci per navigazione interna –
+Contratto di trasporto di merci per navigazione interna.
 Conv. di Budapest
 
-Campo d'applicazione il 2 marzo 20074
+Campo d'applicazione il 1° dicembre 20084
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Belgio
 Bulgaria
 Ceca, Repubblica
 Croazia
+Francia
+Germania
 Lussemburgo
+Moldova
 Paesi Bassi
 Romania
+Russia
+Slovacchia
 Svizzera*
 Ungheria*
 
-19 marzo
-7 novembre
+5 agosto
+19 aprile
+14 novembre
 7 dicembre
+11 maggio
+10 luglio
 25 maggio
+21 aprile
 20 giugno
 3 aprile
+11 aprile
+27 novembre
 13 maggio
 7 maggio
 
@@ -1175,31 +1185,45 @@ Ungheria*
 
 Entrata in vigore
 
+2008
 2006
 2005
 2004
+2007
+2007
 2004
+2008
 2006
 2004
+2007 A
+2007
 2004
 2002
 
+1° dicembre 2008
 1° agosto
+2006
 1° marzo
+2006
 1° aprile
+2005
+1° settembre 2007
+1° novembre 2007
 1° aprile
+2005
+1° agosto
+2008
 1° ottobre
-1° aprile
-1° aprile
-1° aprile
-
 2006
-2006
+1° aprile
 2005
+1° agosto
+2007
+1° marzo
+2008
+1° aprile
 2005
-2006
-2005
-2005
+1° aprile
 2005
 
 Riserve e dichiarazioni.
@@ -1217,8 +1241,8 @@ La Svizzera applica la Convenzione anche ai trasporti di merci sul Reno tra la f
 
 4
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 21
 

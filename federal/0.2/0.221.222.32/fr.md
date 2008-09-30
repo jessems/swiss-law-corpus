@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/189"
 title: "Convention de Budapest du 22 juin 2001 relative au contrat de transport de marchandises en navigation intérieure (CMNI)"
 short: "CMNI"
 lang: "fr"
-version: "2007-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20070302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20070302-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 19 décembre 20031
 Instrument de ratification déposé par la Suisse le 13 mai 2004
 Entrée en vigueur pour la Suisse le 1er avril 2005
 
-(Etat le 2 mars 2007)
+(Etat le 1er décembre 2008)
 
 Les Etats Contractants à la présente Convention,
 considérant les recommandations de l’Acte final de la Conférence sur la Sécurité et
@@ -1145,58 +1145,88 @@ textes en allemand, anglais, français, néerlandais et russe font également fo
 
 Droit des obligations
 
-Champ d'application le 2 mars 20073
+Champ d’application le 1er décembre 20083
 Etats parties
 
 Ratification
 
+Allemagne
+Belgique
 Bulgarie
 Croatie
+France
 Hongrie*
 Luxembourg
+Moldova
 Pays-Bas
 République tchèque
 Roumanie
+Russie
+Slovaquie
 Suisse*
 
+10 juillet
+5 août
 19 mars
 7 décembre
+11 mai
 7 mai
 25 mai
+21 avril
 20 juin
-7 novembre
+14 novembre
 3 avril
+11 avril
+27 novembre
 13 mai
 
 *
 
 Entrée en vigueur
 
+2007
+2008
 2006
 2004
+2007
 2002
 2004
+2008
 2006
 2005
 2004
+2007 A
+2007
 2004
 
+1er novembre
+1er décembre
 1er août
 1er avril
+1er septembre
 1er avril
 1er avril
+1er août
 1er octobre
 1er mars
 1er avril
+1er août
+1er mars
 1er avril
 
+2007
+2008
 2006
 2005
+2007
 2005
 2005
+2008
 2006
 2006
 2005
+2007
+2008
 2005
 
 Réserves et déclarations
@@ -1218,4 +1248,4 @@ Rhin entre la frontière suisse et Rheinfelden.
 22
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
