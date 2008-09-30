@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "755.111"
 title: "Verordnung über die Steuern, Abgaben und Gebühren im Strassenverkehr"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/531/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/119"
 format: "pdf"
 ---
@@ -28,26 +28,36 @@ Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgesetzt. Grundsatz
 Der Stundenansatz beträgt für
 a) Führerprüfungen
 Fr. 125.–
-b) Fahrzeugprüfungen
-Fr. 150.–
+b) … 5)
 c) Technische Expertisen
 Fr. 150.–
-d) 5) Fahreignungstests
+d) 6) Fahreignungstests
 Fr. 150.–
-
+2
+Für Fahrzeugprüfungen gelten folgende Gebühren: 7)
 1) SAR 991.100
 2) SAR 755.110
 3) SAR 661.110
 4) Fassung gemäss Verordnung vom 21. November 2001, in Kraft seit 1. Januar
 
 2002 (AGS 2001 S. 273).
-5) Eingefügt durch Verordnung vom 8. Januar 2003, in Kraft seit 1. April 2003
-
+durch Verordnung vom 24. September 2008, in Kraft seit 1.
+Oktober 2008 (AGS 2008 S. 327).
+6) Eingefügt durch Verordnung vom 8. Januar 2003, in Kraft seit 1. April 2003
 (AGS 2003 S. 18).
+7) Eingefügt durch Verordnung vom 24. September 2008, in Kraft seit 1. Oktober
+2008 (AGS 2008 S. 327).
+5) Aufgehoben
 
 1
 
 755.111
+
+V Verkehrssteuern und Gebühren
+
+a)
+b)
+c)
 
 Funktions-,
 Berufs- und
@@ -56,12 +66,25 @@ Personenbezeichnungen
 Führer- und
 Fahrzeugprüfungen
 
-V Verkehrssteuern und Gebühren
+leichte Fahrzeuge (bis 3,5 t Gesamtgewicht)
+pro Prüfeinheit
+schwere Fahrzeuge (über 3,5 t Gesamtgewicht)
+pro Prüfeinheit
+landwirtschaftliche Fahrzeuge und Arbeitsfahrzeuge pro Prüfeinheit
+
+58.–
+
+Fr.
+
+62.50
+
+Fr.
+
+62.50
 
 § 1a 1)
 Funktions-, Berufs- und Personenbezeichnungen in dieser Verordnung
 beziehen sich auf beide Geschlechter.
-
 § 2
 Das Strassenverkehrsamt setzt die Dauer der Führer- und Fahrzeugprüfungen fest.
 2
@@ -78,8 +101,7 @@ Prüfungen,
 Einsatz von
 Begleitfahrzeugen
 
-Fernbleiben von
-einer Prüfung
+Fr.
 
 Fr. 30.–
 Fr. 125.–
@@ -100,10 +122,6 @@ Zuschläge gemäss Absatz 1 pauschalisieren, namentlich bei der Abnahme
 von mehreren Fahrzeugen am gleichen Ort oder am gleichen Tag.
 1
 
-§ 5 5)
-Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer
-Prüfung ist die Gebühr für die reservierte Zeit zu entrichten.
-
 1) Eingefügt durch Verordnung vom 20. November 1996, in Kraft seit 1. Januar
 
 1997 (AGS 1996 S. 389).
@@ -116,22 +134,23 @@ Prüfung ist die Gebühr für die reservierte Zeit zu entrichten.
 4) Fassung gemäss Verordnung vom 21. November 2001, in Kraft seit 1. Januar
 
 2002 (AGS 2001 S. 273).
-5) Fassung gemäss Verordnung vom 3. November 1993, in Kraft seit 1. Januar
-
-1994 (AGS Bd. 14 S. 483).
 
 2
 
-755.111
-
 V Verkehrssteuern und Gebühren
 
-§ 6 1)
+755.111
+
+§ 5 1)
+Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer Fernbleiben von
+einer Prüfung
+Prüfung ist die Gebühr für die reservierte Zeit zu entrichten.
+§ 6 2)
 Die Gebühren für Fahrlehrerprüfungen, die von der Interkantonalen Prü- Fahrlehrerfungskommission abgenommen werden, betragen je nach Umfang der prüfungen
 Prüfung Fr. 50.– bis Fr. 1'500.–.
 
 B. Gebühren für Führer- und Fahrzeugausweise
-§ 7 2)
+§ 7 3)
 1
 Führerausweise
 Die Gebühren für Führerausweise betragen:
@@ -158,54 +177,56 @@ Fr. 60.–
 Für die Verarbeitung von Adressänderungen sind keine Gebühren zu
 entrichten. Vorbehalten bleibt Art. 151d Abs. 2 lit. a der Verordnung über
 die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (VZV)
-vom 27. Oktober 1976 3).
-§ 8
-1
-Die Gebühren für Fahrzeugausweise betragen:
-a) 4) Fahrzeugausweis für alle Kategorien
-b) 5) Versicherungswechsel
+vom 27. Oktober 1976 4).
 
-Fr. 41.–
-Fr. 35.–
+1) Fassung gemäss Verordnung vom 3. November 1993, in Kraft seit 1. Januar
 
-Fahrzeugausweise
-
-1) Fassung gemäss Verordnung vom 21. November 2001, in Kraft seit 1. Januar
+1994 (AGS Bd. 14 S. 483).
+2) Fassung gemäss Verordnung vom 21. November 2001, in Kraft seit 1. Januar
 
 2002 (AGS 2001 S. 273).
-2) Fassung gemäss Verordnung vom 8. Januar 2003, in Kraft seit 1. April 2003
+3) Fassung gemäss Verordnung vom 8. Januar 2003, in Kraft seit 1. April 2003
 
 (AGS 2003 S. 18).
-3) SR 741.51
-4) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
-
-1999 (AGS 1998 S. 321).
-5) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
-
-1999 (AGS 1998 S. 321).
+4) SR 741.51
 
 3
 
 755.111
 
+Fahrzeugausweise
+
 V Verkehrssteuern und Gebühren
 
-c) 1) Duplikat, internationaler Zulassungsschein
-d) 2) Änderung des Fahrzeugausweises auf Grund einer Fahrzeugprüfung (Gewichtserhöhung, Beschränkungen, usw.),
+§ 8
+1
+Die Gebühren für Fahrzeugausweise betragen:
+a) 1) Fahrzeugausweis für alle Kategorien
+b) 2) Versicherungswechsel
+c) 3) Duplikat, internationaler Zulassungsschein
+d) 4) Änderung des Fahrzeugausweises auf Grund einer Fahrzeugprüfung (Gewichtserhöhung, Beschränkungen, usw.),
 Verlängerung eines internationalen Zulassungsscheines,
 Bescheinigung der Immatrikulationsdauer,
 Adressänderungen bei juristischen Personen infolge
 Änderung des Firmennamens, Änderungen infolge Heirat
 oder Einbürgerung
 
+Fr. 41.–
+Fr. 35.–
 Fr. 30.–
 
 Fr. 23.–
 
-1) Fassung gemäss Verordnung vom 20. November 1996, in Kraft seit 1. Januar
+1) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+
+1999 (AGS 1998 S. 321).
+2) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+
+1999 (AGS 1998 S. 321).
+3) Fassung gemäss Verordnung vom 20. November 1996, in Kraft seit 1. Januar
 
 1997 (AGS 1996 S. 389).
-2) Fassung gemäss Verordnung vom 20. November 1996, in Kraft seit 1. Januar
+4) Fassung gemäss Verordnung vom 20. November 1996, in Kraft seit 1. Januar
 
 1997 (AGS 1996 S. 389).
 
