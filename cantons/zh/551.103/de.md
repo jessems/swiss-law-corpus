@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.103"
 title: "Verordnung über das Polizei-Informationssystem POLIS"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/120240/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/120242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21770"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Verordnung
 (vom 13. Juli 2005)1
 Der Regierungsrat,
 gestützt auf § 35 Abs. 1 lit. c des Polizeiorganisationsgesetzes (POG)
-vom 29. November 20045,
+vom 29. November 20046,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -28,7 +28,7 @@ Datenbearbeitungs- und Informationssystems POLIS der Kantonspolizei und der Stad
 § 2. Betreiber von POLIS sind die Kantonspolizei und die Stadt- Betreiber
 polizeien Zürich und Winterthur.
 § 3. 1 Die Betreiber gewähren auf Gesuch weiteren kommunalen Weitere beteiPolizeien den Zugriff auf POLIS, soweit dies zur Erfüllung der polizei- ligte Polizeien
-lichen Aufgaben notwendig ist, insbesondere bei Übernahme kriminalpolizeilicher Aufgaben gemäss § 20 des Polizeiorganisationsgesetzes5.
+lichen Aufgaben notwendig ist, insbesondere bei Übernahme kriminalpolizeilicher Aufgaben gemäss § 20 des Polizeiorganisationsgesetzes6.
 Das Gesuch ist bei der Kantonspolizei einzureichen.
 2 Für den Umgang mit den in POLIS gespeicherten Daten unterstehen die weiteren kommunalen Polizeien den gleichen Vorschriften
 wie die Betreiber.
@@ -36,11 +36,12 @@ wie die Betreiber.
 ihrer gesetzlichen Aufgaben zur Rationalisierung der Arbeitsabläufe, POLIS
 dem Informations- und Datenaustausch, der gemeinsamen Datenhaltung sowie statistischen Erhebungen.
 2 POLIS dient folgenden Zwecken:
-a. Erfüllung der Aufgaben gemäss § 72 a Abs. 1–3 des Gerichtsverfassungsgesetzes2,
+a. Erfüllung der Aufgaben gemäss § 72 a Abs. 1–3 des Gerichtsverfassungsgesetzes4,
 b. Erstellen von Berichten und Lagebeurteilungen,
 c. Festhalten von ungesicherten Sachverhalten (Arbeitsregister),
+d. Dokumentation polizeilichen Handelns,
 
-1. 7. 06 - 53
+1. 10. 08 - 62
 
 1
 
@@ -48,15 +49,9 @@ c. Festhalten von ungesicherten Sachverhalten (Arbeitsregister),
 
 POLIS-Verordnung
 
-d.
-e.
-f.
-g.
-
-Dokumentation polizeilichen Handelns,
-Recherche,
-Erstellen von Täterschaftsprofilen,
-Datenübermittlung in Systeme des Bundes, insbesondere in
+e. Recherche,
+f. Erstellen von Täterschaftsprofilen,
+g. Datenübermittlung in Systeme des Bundes, insbesondere in
 RIPOL, JANUS und ISA,
 h. Datenaustausch mit weiteren Justiz-, Polizei- und Verwaltungsbehörden,
 i. Datenübernahme von Polizeien, die nicht an POLIS beteiligt sind,
@@ -101,6 +96,7 @@ g. Infotext (Bezeichnung des Geschäfts oder der Akten zur Person),
 h. Angabe Sachgebiet (Einbruch, Verkehr, unbestimmt usw.),
 i. Geschäfts-Nummer Hauptgeschäft, Anzahl Nebengeschäfte,
 j. Geschäftstyp (Fall oder Akten zur Person),
+
 2
 
 POLIS-Verordnung
@@ -144,7 +140,7 @@ w. Freitext (Bemerkungen),
 x. Erfassungsdatum, Erfassungs-Sachbearbeiter,
 y. Mutationsdatum, Mutations-Sachbearbeiter.
 
-1. 7. 06 - 53
+1. 10. 08 - 62
 
 3
 
@@ -220,8 +216,7 @@ Person oder deren Vollmacht.
 werden, wenn
 a. in laufenden Verfahren der Untersuchungszweck gefährdet würde
 oder
-b. eine der Voraussetzungen gemäss § 10 des Datenschutzgesetzes3
-gegeben ist.
+b.9 eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)2 gegeben ist.
 4 Gesuche werden von derjenigen Polizei bearbeitet, die für die
 entsprechenden Daten verantwortlich ist. Entspricht die Polizei dem
 Gesuch nicht, erlässt sie einen begründeten Entscheid.
@@ -229,11 +224,12 @@ Gesuch nicht, erlässt sie einen begründeten Entscheid.
 werden.
 
 IV. Rechte der Betroffenen
-§ 12. 1 Die Wahrnehmung des Auskunftsrechts gemäss § 17 des Auskunftsrecht
-Datenschutzgesetzes3 erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11 dieser Verordnung. Gesuche müssen die Angaben
-gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten.
+§ 12. 1 Die Wahrnehmung des Auskunftsrechts gemäss § 20 Auskunftsrecht
+Abs. 2 IDG2 erfolgt im gleichen Verfahren wie die Akteneinsicht nach
+§ 11 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11
+Abs. 2 lit. a und lit. e oder lit. f enthalten.9
 
-1. 7. 06 - 53
+1. 10. 08 - 62
 
 5
 
@@ -255,8 +251,8 @@ zurückziehen.
 
 Andere Rechte
 
-§ 13. 1 Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 19 des Datenschutzgesetzes3,
-sind schriftlich bei einer der an POLIS beteiligten Polizeien einzureichen.
+§ 13. 1 Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 21 IDG2, sind schriftlich bei
+einer der an POLIS beteiligten Polizeien einzureichen.9
 2 Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e
 oder lit. f enthalten sowie den Nachweis eines schützenswerten Interesses.
 3 Insbesondere in Fällen von Freispruch, Einstellung des Strafverfahrens, Nichtanhandnahme des Strafverfahrens oder von Sistierung kann die betroffene Person unter Vorlage des entsprechenden
@@ -271,8 +267,8 @@ Verantwortung
 und Aufsicht
 
 § 14. 1 Für die Datenhaltung und -pflege ist die Polizei verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet
-oder bearbeiten lässt. Die Hauptverantwortung im Sinne von § 6
-Abs. 2 des Datenschutzgesetzes3 trägt die Kantonspolizei.
+oder bearbeiten lässt. Die Hauptverantwortung im Sinne von § 5 Abs. 1
+IDG2 und § 27 der Verordnung über die Information und den Datenschutz vom 28. Mai 20083 trägt die Kantonspolizei.9
 
 6
 
@@ -288,7 +284,7 @@ zuständigen Datenschutzbeauftragten.
 
 § 15. 1 Die Benutzerinnen oder Benutzer haben auf diejenigen Datenzugriff
 Daten Zugriff, die sie zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben benötigen.
-2 Die Sicherheitsdirektion7 regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen
+2 Die Sicherheitsdirektion8 regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen
 und Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
 3 Die an POLIS beteiligten Polizeien erlassen Weisungen über die
 Form der Datenbearbeitung und legen Benutzergruppen fest.
@@ -311,7 +307,7 @@ den mit den Geschäftsdaten gelöscht.
 oder die Verfolgungsverjährung eingetreten ist. Die Löschfrist beginnt
 mit dem Datum des Ereignisses.
 
-1. 7. 06 - 53
+1. 10. 08 - 62
 
 7
 
@@ -361,7 +357,7 @@ q. Andere Ereignisse
 Geschäftes gelöscht. Dokumente über ungeklärt gebliebene Straftaten
 sind gemäss Verjährungsfrist des Straftatbestandes zu löschen.
 7 Vorbehalten bleiben die gesetzlichen Bestimmungen über die
-Archivierung4.
+Archivierung5.
 
 VI. Schlussbestimmungen
 Kostentragung
@@ -382,21 +378,24 @@ POLIS eine Entschädigung zu entrichten. Diese wird in einer Vereinbarung mit de
 § 20. Die Aufbewahrungsdauer von vor Inkrafttreten dieser ÜbergangsVerordnung in POLIS erfassten Daten ist innert zweier Jahre an die bestimmung
 Regelung von § 18 anzupassen.
 § 21. Diese Verordnung tritt zusammen mit dem Polizeiorgani- Inkrafttreten
-sationsgesetz5 in Kraft6.
+sationsgesetz6 in Kraft7.
 
 1
 
 OS 60, 484; ABl 2005, 1563.
-LS 211.1.
-3 LS 236.1.
-4 LS 432.11; LS 432.111.
-5 LS 551.1.
-6 In Kraft seit 1. Januar 2006 (OS 60, 472).
-7 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
+LS 170.4.
+3 LS 170.41.
+4 LS 211.1.
+5 LS 432.11; LS 432.111.
+6 LS 551.1.
+7 In Kraft seit 1. Januar 2006 (OS 60, 472).
+8 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+9 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft
+seit 1. Oktober 2008.
 2
 
-1. 7. 06 - 53
+1. 10. 08 - 62
 
 9
 
@@ -507,7 +506,7 @@ Strasse, Hausnummer
 Ort
 PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis)
 
-1. 7. 06 - 53
+1. 10. 08 - 62
 
 11
 
