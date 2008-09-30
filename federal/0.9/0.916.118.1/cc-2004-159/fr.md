@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/159"
 title: "Accord international de 2001 sur le cacao du 2 mars 2001 (avec annexes)"
 lang: "fr"
-version: "2006-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20060309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20060309-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 3 juin 2003
 Entré en vigueur provisoire pour la Suisse le 1er octobre 2003
 Entré en vigueur définitive pour la Suisse le 2 novembre 20052
 
-(Etat le 6 juin 2006)
+(Etat le 1er octobre 2008)
 
 Chapitre I
 Objectifs
@@ -137,7 +137,7 @@ et la couleur sont réputées exceptionnelles et qui est produit dans les pays
 équivalent de cacao en fèves dépassent les exportations;
 2
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -229,7 +229,7 @@ présent Accord et en contrôle l’application.
 
 [RO 1973 1405]
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -368,7 +368,7 @@ Soit par le Directeur exécutif, aux fins des art. 23 et 60.
 en cas d’urgence.
 6
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -470,7 +470,7 @@ Coopération avec d’autres organisations
 1. Le Conseil prend toutes dispositions appropriées pour procéder à des consultations ou coopérer avec l’Organisation des Nations Unies et ses organes, en particulier la Conférence des Nations Unies sur le commerce et le développement, et avec
 8
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -564,7 +564,7 @@ appel peut être fait.
 
 10
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 Art. 18
 
@@ -674,7 +674,7 @@ pour la durée de l’Accord, compte tenu des objectifs de celui-ci. Cette liste
 base pour l’élaboration du programme de travail annuel. A sa dernière réunion de
 12
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -776,7 +776,7 @@ allant jusqu’au début de ce premier exercice complet.
 
 14
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 Art. 26
 
@@ -872,7 +872,7 @@ privé.
 
 16
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -993,7 +993,7 @@ scénarios basés sur les chiffres indicatifs des niveaux annuels de production 
 des niveaux déterminés des prix réels. Les facteurs à prendre en considération sont
 18
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -1078,7 +1078,7 @@ contribuer aux programmes de promotion selon les modalités arrêtées par le Co
 
 20
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -1181,7 +1181,7 @@ c)
 Des informations sur les politiques gouvernementales, sur les taxes ainsi que
 sur les normes et les lois et règlements nationaux applicables au cacao.
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -1286,7 +1286,7 @@ présent Accord, et il lui donne des possibilités adéquates de consultations. 
 
 RS 0.120
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -1405,7 +1405,7 @@ sur le cacao, au Siège de l’Organisation des Nations Unies, du 1er mai 2001 a
 
 [RO 1996 61, 1999 1697, 2002 2594]
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -1437,13 +1437,13 @@ Art. 57
 
 Notification d’application à titre provisoire
 
-1. Un gouvernement signataire qui a l’intention de ratifier, d’accepter ou
-d’approuver le présent Accord ou un gouvernement qui a l’intention d’y adhérer,
-mais qui n’a pas encore pu déposer son instrument, peut à tout moment notifier au
-dépositaire que, conformément à sa procédure constitutionnelle et/ou à ses lois et
-règlements nationaux, il appliquera le présent Accord à titre provisoire soit quand
-celui-ci entrera en vigueur conformément à l’art. 58 soit, s’il est déjà en vigueur, à
-une date spécifiée. Chaque gouvernement qui fait cette notification déclare, au moment où il la fait, s’il sera Membre exportateur ou Membre importateur.
+1. Un gouvernement signataire qui a l’intention de ratifier, d’accepter ou d’approuver le présent Accord ou un gouvernement qui a l’intention d’y adhérer, mais qui n’a
+pas encore pu déposer son instrument, peut à tout moment notifier au dépositaire
+que, conformément à sa procédure constitutionnelle et/ou à ses lois et règlements
+nationaux, il appliquera le présent Accord à titre provisoire soit quand celui-ci
+entrera en vigueur conformément à l’art. 58 soit, s’il est déjà en vigueur, à une date
+spécifiée. Chaque gouvernement qui fait cette notification déclare, au moment où il
+la fait, s’il sera Membre exportateur ou Membre importateur.
 2. Un gouvernement qui a notifié, conformément au par. 1 du présent article, qu’il
 appliquera le présent Accord soit quand celui-ci entrera en vigueur soit à une date
 spécifiée est, dès lors, Membre à titre provisoire. Il reste Membre à titre provisoire
@@ -1506,7 +1506,7 @@ informe immédiatement le Conseil de sa décision.
 
 28
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
@@ -1548,11 +1548,15 @@ qu’il fera l’objet de nouvelles négociations afin que le nouvel accord nég
 conformément au par. 3 du présent article.
 3. Le Conseil peut, par un vote spécial, proroger le présent Accord, en totalité ou en
 partie, pour deux périodes n’excédant pas deux années cacaoyères chacune. Le
-Conseil notifie cette prorogation au dépositaire.
+Conseil notifie cette prorogation au dépositaire.7
 4. Le Conseil peut à tout moment, par un vote spécial, décider de mettre fin au présent Accord, lequel prend alors fin à la date fixée par le Conseil, étant entendu que
 les obligations assumées par les Membres en vertu de l’art. 26 subsistent jusqu’à ce
 que les engagements financiers relatifs au fonctionnement du présent Accord aient
 été remplis. Le Conseil notifie cette décision au dépositaire.
+7
+
+Prorogé jusqu’au 30 sept. 2010 par la D du Conseil international du cacao des
+16/17 janv. 2008 (RO 2008 4019).
 
 29
 
@@ -1599,12 +1603,12 @@ décide de la façon dont les intérêts perçus sur ce Fonds seront utilisés.
 
 30
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 0.916.118.1
 
 2. Le montant du Fonds de réserve spécial, fixé par le Conseil aux termes de
-l’Accord international de 1993 sur le cacao7, sera transféré au présent Accord en
+l’Accord international de 1993 sur le cacao8, sera transféré au présent Accord en
 vertu du par. 1.
 3. Un Membre qui n’a pas adhéré à l’Accord international de 1993 sur le cacao et
 qui adhère au présent Accord doit apporter une contribution au Fonds de réserve
@@ -1614,15 +1618,15 @@ Art. 66
 Autres dispositions supplémentaires et transitoires
 
 1. Il est considéré que le présent Accord remplace l’Accord international de 1993
-sur le cacao8.
+sur le cacao9.
 2. Toutes les dispositions prises en vertu de l’Accord international de 1993 sur le
 cacao, soit par l’Organisation ou par l’un de ses organes, soit en leur nom, qui sont
 en vigueur à la date d’entrée en vigueur du présent Accord, et dont il n’est pas précisé que l’effet expire à cette date, restent applicables à moins qu’elles ne soient
 modifiées par les dispositions du présent Accord.
 (Suivent les signatures)
 
-7
 8
+9
 
 [RO 1996 61, 1999 1697, 2002 2594]
 [RO 1996 61, 1999 1697, 2002 2594]
@@ -1632,8 +1636,6 @@ modifiées par les dispositions du présent Accord.
 0.916.118.1
 
 Agriculture
-
-Annexes
 
 Annexe A
 
@@ -1885,7 +1887,7 @@ m
 
 0.916.118.1
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 Paysb
 
@@ -1916,7 +1918,7 @@ c
 m
 –
 
-9
+10
 
 230
 98
@@ -1972,7 +1974,7 @@ Liste limitée aux pays ayant individuellement exporté du cacao au cours de la 
 1996/97–1998/99, d’après les renseignements dont disposait le secrétariat de l’OIC.
 Les chiffres étant arrondis, leur total ne représente pas toujours la somme exacte de ses
 éléments.
-Membre de l’Accord international de 1993 sur le cacao9, au 31 janvier 2001.
+Membre de l’Accord international de 1993 sur le cacao10, au 31 janvier 2001.
 Quantité nulle, négligeable ou inférieure à l’unité utilisée.
 Source: Organisation internationale du cacao, Quarterly Bulletin of Cocoa Statistics,
 vol. XXVII, No 1, année cacaoyère 2000/2001.
@@ -2248,7 +2250,7 @@ Part en %
 
 0.916.118.1
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 Paysb
 
@@ -2552,7 +2554,7 @@ d
 m
 –
 
-10
+11
 
 36
 
@@ -2609,20 +2611,21 @@ Liste limitée aux pays ayant individuellement importé du cacao au cours de la 
 Pays pouvant aussi être considéré comme pays exportateur.
 Les chiffres étant arrondis, leur total ne représente pas toujours la somme exacte de ses
 éléments.
-Membre de l’Accord international de 1993 sur le cacao10, au 31 janvier 2001.
+Membre de l’Accord international de 1993 sur le cacao11, au 31 janvier 2001.
 Quantité nulle, négligeable ou inférieure à l’unité utilisée.
 Source: Organisation internationale du cacao, Quarterly Bulletin of Cocoa Statistics,
 vol. XXVII, No 1, année cacaoyère 2000/2001.
 
 [RO 1996 61, 1999 1697, 2002 2594]
 
-Cacao - Ac. international de 2001
-
 0.916.118.1
+
+Cacao – Ac. international de 2001
+
 Annexe C
 
-Pays producteurs exportant exclusivement ou en partie du cacao fin
-(«fine» ou «flavour»)
+Pays producteurs exportant exclusivement ou en partie
+du cacao fin («fine» ou «flavour»)
 Costa Rica
 Dominique
 Equateur
@@ -2648,7 +2651,7 @@ Venezuela
 
 Agriculture
 
-Champ d’application le 9 mars 200611
+Champ d’application le 9 mars 200612
 Etats parties
 
 Ratification
@@ -2856,7 +2859,7 @@ Suissea
 2005
 2005
 
-11
+12
 
 38
 
@@ -2867,7 +2870,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.916.118.1
 
-Cacao - Ac. international de 2001
+Cacao – Ac. international de 2001
 
 Etats parties
 
