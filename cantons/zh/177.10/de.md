@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/124391/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/124398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ gesehen ist.
 Staatsschreiber, das Kassationsgericht, das Obergericht, das Sozialversicherungsgericht, das Verwaltungsgericht, die Ombudsperson, die
 Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.
 
-1. 7. 07 - 57
+1. 10. 08 - 62
 
 1
 
@@ -123,7 +123,7 @@ sich diese nicht aus der Verfassung oder besondern gesetzlichen
 Bestimmungen ergibt. Er bezeichnet ferner die Fälle, in denen ein
 Vertrag zulässig ist, und regelt das Verfahren der Anstellung.
 
-1. 7. 07 - 57
+1. 10. 08 - 62
 
 3
 
@@ -226,7 +226,7 @@ oder mit dem
 frist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann Verhalten
 ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren
 Zweck nicht erfüllen kann.
-1. 7. 07 - 57
+1. 10. 08 - 62
 
 5
 
@@ -281,7 +281,7 @@ a. das Verfahren bei Entlassung invaliditäts- und altershalber,
 b. den Zeitpunkt der Entlassung altershalber und des Altersrücktritts.
 2 Die Leistungen bei Invalidität, bei der Entlassung altershalber
 sowie beim Altersrücktritt richten sich nach den Bestimmungen der
-Vorsorgeeinrichtung für das Staatspersonal3.
+Vorsorgeeinrichtung für das Staatspersonal4.
 
 Angestellte
 auf Amtsdauer
@@ -328,7 +328,7 @@ neuen Stelle wird das Anstellungsverhältnis aufgelöst und eine reduzierte Abfi
 7 Wer eine Abfindung zugesprochen erhalten hat, informiert die
 verfügende Stelle über das Einkommen während der Abfindungsdauer. Die verfügende Stelle fordert Abfindungen, die sich als ungerechtfertigt erweisen, zurück.
 
-1. 7. 07 - 57
+1. 10. 08 - 62
 
 7
 
@@ -399,7 +399,7 @@ werden, oder wenn sich zur Wahrung ihrer Rechte gegenüber Dritten
 die Beschreitung des Rechtswegs als notwendig erweist.
 § 33. Soweit dieses Gesetz nichts Abweichendes regelt, richtet Weiterzug
 sich der Weiterzug von personalrechtlichen Entscheidungen durch das personalrechtlicher
-Staatspersonal nach dem Verwaltungsrechtspflegegesetz2.
+Staatspersonal nach dem Verwaltungsrechtspflegegesetz3.
 Entscheidungen
 G. Datenschutz
 § 34. 1 Der Staat bearbeitet nur Personendaten seiner Angestell- Bearbeiten von
@@ -420,11 +420,11 @@ daten
 a. wenn eine gesetzliche Grundlage es erlaubt, oder wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der Empfänger
 notwendig ist,
 b. wenn die betroffene Person im Einzelfall eingewilligt hat,
-c. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke im Sinne der Bestimmungen über den Datenschutz4.
+c. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke im Sinne der Bestimmungen über den Datenschutz2.
 2 Nach dem Austritt von Angestellten aus dem Staatsdienst ist die
 Bekanntgabe ihrer Personendaten nur nach Abs. 1 lit. a und b zulässig.
 
-1. 7. 07 - 57
+1. 10. 08 - 62
 
 9
 
@@ -521,7 +521,7 @@ Leistungen und ihr Verhalten Auskunft gibt.
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
 
-1. 7. 07 - 57
+1. 10. 08 - 62
 
 11
 
@@ -571,24 +571,23 @@ sich versprechen lassen.
 
 Amtsgeheimnis
 
-§ 51. 1 Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss
-besonderer Vorschrift geheim zu halten sind.
+§ 51. 1 Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein
+überwiegendes öffentliches oder privates Interesse gemäss § 23 des
+Gesetzes über die Information und den Datenschutz2 besteht oder
+wenn eine besondere Vorschrift dies vorsieht.12
 2 Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
-Arbeitszeit
-
-§ 52. 1 Der Regierungsrat regelt die Arbeitszeit, deren Einteilung
-und die Ruhetage.
 12
 
 Personalgesetz
 
 177.10
 
+§ 52. 1 Der Regierungsrat regelt die Arbeitszeit, deren Einteilung Arbeitszeit
+und die Ruhetage.
 2 Die Angestellten können auch ausserhalb der ordentlichen Dienstzeit und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen werden, wenn es der Dienst erfordert und soweit es zumutbar ist.
 3 Der Regierungsrat regelt den Anspruch auf den Ausgleich oder
 die Vergütung von Überzeit, Nacht-, Sonntags- und Pikettdienst.
-
 § 53. 1 Die Ausübung einer Nebenbeschäftigung ist nur zulässig, Nebenwenn sie die amtliche Aufgabenerfüllung nicht beeinträchtigt und mit beschäftigung
 der dienstlichen Stellung vereinbar ist.
 2 Eine Bewilligung ist erforderlich, sofern vereinbarte Arbeitszeit
@@ -608,12 +607,8 @@ IV. Schlussbestimmungen
 17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrkräfte an den Mittelschulen, an Seminaren und an den Berufsschulen. Diese Verordnungen bedürfen der
 Genehmigung des Kantonsrates.
 2 Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
-3 Die vom Regierungsrat erlassenen Verordnungen gelten auch für
-das Personal der Rechtspflege, soweit die obersten kantonalen Gerichte nicht in von ihnen gemeinsam erlassenen Verordnungen für ihr
-Personal ergänzende oder abweichende Regelungen treffen. Die Genehmigungspflicht richtet sich nach Abs. 1. Der Regierungsrat und die
-obersten kantonalen Gerichte hören einander vor dem Erlass ihrer
-Verordnungen an.
-1. 7. 07 - 57
+
+1. 10. 08 - 62
 
 13
 
@@ -621,6 +616,11 @@ Verordnungen an.
 
 Personalgesetz
 
+3 Die vom Regierungsrat erlassenen Verordnungen gelten auch für
+das Personal der Rechtspflege, soweit die obersten kantonalen Gerichte nicht in von ihnen gemeinsam erlassenen Verordnungen für ihr
+Personal ergänzende oder abweichende Regelungen treffen. Die Genehmigungspflicht richtet sich nach Abs. 1. Der Regierungsrat und die
+obersten kantonalen Gerichte hören einander vor dem Erlass ihrer
+Verordnungen an.
 4 Das Personalamt bearbeitet die personalpolitischen Fragen für den
 Regierungsrat und bereitet personalrechtliche Erlasse vor. Es wirkt
 auf den rechtsgleichen und einheitlichen Vollzug des Personalrechts
@@ -652,13 +652,8 @@ Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt8.
 1
 
 OS 54, 752.
-LS 175.2.
-3 LS 177.21.
-4 LS 236.1; LS 236.11.
-5 SR 151.
-6 SR 220.
-7 Text siehe OS 54, 765.
-8 In Kraft seit 1. Juli 1999 (OS 55, 62).
+LS 170.4.
+3 LS 175.2.
 2
 
 14
@@ -667,9 +662,14 @@ Personalgesetz
 
 177.10
 
-9
+4
 
-Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom
+LS 177.21.
+SR 151.1.
+6 SR 220.
+7 Text siehe OS 54, 765.
+8 In Kraft seit 1. Juli 1999 (OS 55, 62).
+9 Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom
 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59,
 302).
 10 Fassung gemäss G vom 26. September 2005 (OS 60, 517; ABl 2005, 4). In Kraft
@@ -677,7 +677,10 @@ seit 1. Januar 2006.
 11 Fassung gemäss G über die Verselbstständigung der Versicherungskasse für
 das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft
 seit 1. Mai 2007 (OS 62, 152).
+12 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
+317).
+5
 
-1. 7. 07 - 57
+1. 10. 08 - 62
 
 15
