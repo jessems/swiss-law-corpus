@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Verordnung vom 7. Dezember 1998 über die Produktion und das Inverkehrbringen von pflanzlichem Vermehrungsmaterial (Vermehrungsmaterial-Verordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20080101-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von pflanzlichem Vermehrungsmaterial
 916.151
 
 (Saatgut-Verordnung)
-vom 7. Dezember 1998 (Stand am 1. Januar 2008)
+vom 7. Dezember 1998 (Stand am 1. Oktober 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 148a Absatz 3, 159a, 160 Absätze 1–5, 161, 162, 164 und
@@ -278,9 +278,9 @@ wenn Bestimmungen dieser Verordnung oder gestützt darauf erlassene Vorschriften
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 943).
 
-Saatgut-Verordnung
-
 916.151
+
+Saatgut-Verordnung
 
 b.
 
@@ -289,7 +289,7 @@ oder irreführende Angaben gemacht worden sind;
 
 c.
 
-auf Gesuch des Züchters oder seines Vertreters, ausser wenn eine Erhaltungszüchtung weiterhin gewährleistet bleibt.
+auf Gesuch des Züchters oder seines Vertreters, ausser wenn eine Erhaltungszüchtung weiterhin gewährleistet bleibt;
 
 d.7 wenn die Sorte unannehmbare Nebenwirkungen auf Mensch, Tier oder
 Umwelt hat;
@@ -328,9 +328,11 @@ Art. 9b12
 
 Bewilligungsverfahren für gentechnisch veränderte Sorten
 
-1 Bewilligungsgesuche für gentechnisch veränderte Sorten sind dem Bundesamt für
+1 Bewilligungsgesuche
 
-Landwirtschaft (Bundesamt) einzureichen.
+für gentechnisch veränderte Sorten sind dem Bundesamt
+
+einzureichen.
 
 7
 8
@@ -344,11 +346,11 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4921).
 Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.911).
+in Kraft seit 1. Nov. 1999 [AS 1999 2748].
 Fassung gemäss Ziff. I der V vom 5. Juni 2000 (AS 2000 1646).
 Fassung gemäss Ziff. I der V vom 5. Juni 2000 (AS 2000 1646).
 Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (SR 814.911).
+in Kraft seit 1. Nov. 1999 [AS 1999 2748].
 
 5
 
@@ -358,13 +360,9 @@ Landwirtschaft
 
 2 Die Gesuchsunterlagen müssen zusätzlich zu den Anforderungen dieser Verord-
 
-nung auch diejenigen nach Artikel 14 der Freisetzungsverordnung vom 25. August
-199913 erfüllen.
-3 Das Bundesamt leitet und koordiniert das Bewilligungsverfahren unter Berück-
-
-sichtigung der Freisetzungsverordnung. Es führt die für die Erteilung der Bewilligung allenfalls erforderlichen Freilandprüfungen nur durch, wenn dabei weder der
-Mensch noch die Umwelt gefährdet werden; dazu hört es vorgängig das Bundesamt
-für Umwelt (BAFU)14 an.
+nung auch diejenigen nach Artikel 28 der Freisetzungsverordnung vom 10. September 200813 erfüllen.14
+3 Das Bundesamt leitet und koordiniert das Bewilligungsverfahren unter Berücksichtigung der Freisetzungsverordnung. Es führt die für die Erteilung der Bewilligung
+allenfalls erforderlichen Freilandprüfungen nur durch, wenn dabei die Anforderungen der Freisetzungsverordnung erfüllt sind.15
 4 Das Bundesamt erteilt die Bewilligung für das Inverkehrbringen nur, wenn:
 
 a.
@@ -381,11 +379,11 @@ Inverkehrbringen als Lebensmittel oder Futtermittel bewilligt worden ist.
 
 kann das Bundesamt die Bewilligung verweigern, mit Auflagen oder Bedingungen
 versehen oder für eine sich bereits im Handel befindende gentechnisch veränderte
-Sorte zurückziehen.15
+Sorte zurückziehen.16
 
 3. Abschnitt:
 Anerkennung, Produktion, Inverkehrbringen und
-Verwendungsverbot16
+Verwendungsverbot17
 Art. 10
 
 Materialkategorien
@@ -422,16 +420,17 @@ CAC (Conformitas Agragria Communitatis)-Material.
 Arten auf gewisse Kategorien beschränken.
 13
 14
-
 15
 16
+17
 
 6
 
 SR 814.911
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
+Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
+Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4921).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -484,7 +483,7 @@ Produktion von anerkanntem Material
 
 1 Wer anerkanntes Material produzieren will, muss um eine Zulassung im Sinne von
 
-Artikel 160 Absatz 2 des LwG vom 29. April 199817 ersuchen.
+Artikel 160 Absatz 2 des LwG vom 29. April 199818 ersuchen.
 2 Zur Produktion von anerkanntem Material wird zugelassen, wer über Personal und
 
 Ausrüstungen verfügt, die eine zufrieden stellende Arbeitsqualität auf allen Produktionsstufen sicherstellen.
@@ -504,7 +503,7 @@ delsmaterial, Standardmaterial, CAC-Material oder für Mischungen und Materialpo
 
 stellen und Anforderungen an die Produktionsparzellen festlegen. Es regelt das entsprechende Verfahren.
 
-17
+18
 
 SR 910.1
 
@@ -549,7 +548,7 @@ nach Artikel 17 verpackt und etikettiert ist.
 
 Sorte nach Ablauf ihrer Aufnahme in den Sortenkatalog noch in Verkehr gebracht
 werden darf.
-Art. 14a18
+Art. 14a19
 
 Verunreinigungen mit gentechnisch veränderten Organismen
 
@@ -565,31 +564,34 @@ Massnahmen nach Absatz 1 zu treffen, um eine Verunreinigung mit nicht bewilligte
 3 Ein Posten Material, der weniger als 0,5 Prozent Material einer nicht bewilligten
 
 gentechnisch veränderten Sorte enthält und dessen Umweltverträglichkeit nach der
-Freisetzungsverordnung vom 25. August 199919 oder in einem gleichwertigen ausländischen Verfahren unter vergleichbaren Bedingungen festgestellt worden ist, darf
-ohne Bewilligung nach Artikel 9a in Verkehr gebracht werden, falls:
+Freisetzungsverordnung vom 10. September 200820 oder in einem gleichwertigen
+ausländischen Verfahren unter vergleichbaren Bedingungen festgestellt worden ist,
+darf ohne Bewilligung nach Artikel 9a in Verkehr gebracht werden, falls:21
 
-18
 19
+20
+21
 
 8
 
 Eingefügt durch Ziff. I der V vom 5. Juni 2000 (AS 2000 1646).
 SR 814.911
+Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 
 Saatgut-Verordnung
 
 916.151
 
-a.
-
-die gentechnisch veränderten Organismen nach Artikel 15 Absatz 2 der
-Lebensmittelverordnung vom 1. März 199520 bewilligt sind, wenn die entsprechende Sorte zur Herstellung von Lebensmitteln, Zusatzstoffen oder
-Verarbeitungshilfsstoffen nach der Lebensmittelverordnung oder von Produkten, die dazu verarbeitet werden, bestimmt ist; oder
-
+a.22 die gentechnisch veränderten Organismen nach Artikel 22 der Lebensmittelund Gebrauchsgegenständeverordnung vom 23. November 200523 bewilligt
+sind, sofern die entsprechende Sorte zur Herstellung von Lebensmitteln,
+Zusatzstoffen oder Verarbeitungshilfsstoffen nach der Lebensmittel- und
+Gebrauchsgegenständeverordnung oder von Produkten, die dazu verarbeitet
+werden, bestimmt ist; oder
 b.
 
 die gentechnisch veränderten Organismen in der GVO-Futtermittelliste nach
-Artikel 6 Absatz 1 der Futtermittel-Verordnung vom 26. Mai 199921 enthalten sind, wenn die entsprechende Sorte zur Herstellung von Ausgangsprodukten oder Einzelfuttermittel nach der Futtermittel-Verordnung bestimmt
+Artikel 6 Absatz 1 der Futtermittel-Verordnung vom 26. Mai 199924 enthalten sind, wenn die entsprechende Sorte zur Herstellung von Ausgangsprodukten oder Einzelfuttermittel nach der Futtermittel-Verordnung bestimmt
 ist; oder
 
 c.
@@ -597,10 +599,9 @@ c.
 die entsprechende Sorte nur zur Herstellung von nachwachsendem Rohstoff
 bestimmt ist oder nur im produzierenden Gartenbau verwendet wird.
 
-4 Das Bundesamt veröffentlicht nach Zustimmung des BAFU und des Bundesamtes
+4 Das Bundesamt veröffentlicht nach Zustimmung des Bundesamtes für Umwelt
 
-für Gesundheit ein Verzeichnis derjenigen gentechnisch veränderten Organismen,
-die die Anforderungen nach Absatz 3 erfüllen.22
+(BAFU)25 und des Bundesamtes für Gesundheit ein Verzeichnis derjenigen gentechnisch veränderten Organismen, die die Anforderungen nach Absatz 3 erfüllen.26
 5 Gilt für eine Art eine höhere minimale Sortenreinheit als 99,5 Prozent, verringert
 
 sich die Toleranz entsprechend.
@@ -632,16 +633,18 @@ die Sorte in den Sortenkatalog aufgenommen worden ist.
 
 Buchstabe a als gleichwertig anerkannt werden.
 
-20
-
-21
 22
+23
+24
+25
+26
 
-[AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108, 1999 303 Ziff. I 8
-1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1, 2005 1057 1063 2695
-Ziff. II 15. AS 2005 5451 Anhang 2 Ziff. I 1]. Siehe heute: die Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (SR 817.02).
+Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
+SR 817.02
 SR 916.307
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
 im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
 
@@ -654,7 +657,7 @@ Landwirtschaft
 3 Das Departement kann für gewisse Arten zulassen, dass Material von Sorten, die in
 
 einem ausländischen oder internationalen Katalog aufgenommen sind, in Verkehr
-gebracht wird, wenn die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog mit den Bestimmungen dieser Verordnung gleichwertig sind.23
+gebracht wird, wenn die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog mit den Bestimmungen dieser Verordnung gleichwertig sind.27
 4 Wenn die Anforderungen des Herkunftslandes den Bedingungen nach Absatz 1
 
 Buchstabe a nicht entsprechen, kann das Departement die Einfuhr von Material
@@ -683,15 +686,15 @@ offiziellen Etikette versehen oder von einem Lieferantendokument begleitet in Ve
 3 Jede chemische Beizung oder andere Behandlung von Material muss entweder auf
 
 der offiziellen Etikette oder auf einer Etikette des Lieferanten oder auf der Verpackung nach den Bestimmungen der Pflanzenschutzmittel-Verordnung vom
-23. Juni 199924 erwähnt werden.25
+23. Juni 199928 erwähnt werden.29
 4 Die Etiketten von Packungen mit Aushilfsmaterial müssen den Hinweis enthalten,
 
 dass es sich um Material handelt, das geringeren Anforderungen entspricht.
 
-23
-24
+27
+28
 
-25
+29
 
 10
 
@@ -709,7 +712,7 @@ Saatgut-Verordnung
 
 4bis Etiketten von Packungen mit gentechnisch verändertem Material müssen den
 Hinweis «X gentechnisch verändert» oder «X genetisch verändert» enthalten. Auf
-den Hinweis kann verzichtet werden bei Packungen von Material, die unbeabsichtigte Spuren von bewilligten oder nach Artikel 14a Absatz 3 zugelassenen gentechnisch veränderten Organismen enthalten und deren Anteil nicht 0,5 Prozent überschreitet.26
+den Hinweis kann verzichtet werden bei Packungen von Material, die unbeabsichtigte Spuren von bewilligten oder nach Artikel 14a Absatz 3 zugelassenen gentechnisch veränderten Organismen enthalten und deren Anteil nicht 0,5 Prozent überschreitet.30
 5 Die Verpackungen von anerkanntem Material müssen derart verschlossen werden,
 
 dass der Verschluss oder die Etikette beim Öffnen der Verpackung beschädigt wird.
@@ -717,7 +720,7 @@ dass der Verschluss oder die Etikette beim Öffnen der Verpackung beschädigt wi
 
 packung und Verschluss festlegen. Es kann bei bestimmten Arten Ausnahmen für
 Verpackung und Verschluss vorsehen.
-Art. 17a27
+Art. 17a31
 
 Verwendungsverbot
 
@@ -725,27 +728,27 @@ Wird eine Sorte gemäss Artikel 8 Buchstabe d oder e aus dem Sortenkatalog gestr
 oder zurückgezogen, so kann das Bundesamt ein unverzügliches Verwendungsverbot für die betreffende Sorte erlassen, wenn Nebenwirkungen mit schwerwiegenden
 Folgen zu erwarten sind.
 
-4. Abschnitt: Finanzhilfe für die Saatgutproduktion28
+4. Abschnitt: Finanzhilfe für die Saatgutproduktion32
 Art. 18
 
-Finanzhilfen für Mais und Futterpflanzen29
+Finanzhilfen für Mais und Futterpflanzen33
 
 1 Um eine angemessene inländische Saatgutproduktion von Mais und Futterpflanzen
 
-sicherzustellen, leistet das Bundesamt Finanzhilfen an geeignete Organisationen.30
+sicherzustellen, leistet das Bundesamt Finanzhilfen an geeignete Organisationen.34
 2 Es entscheidet auf Gesuch hin über die Aufteilung der Finanzhilfen auf die interes-
 
 sierten Organisationen und schliesst mit diesen Verträge über die mit diesen Hilfen
 verbundenen Leistungen, Bedingungen und Auflagen ab.
 3 Die Finanzhilfen betragen pro Jahr insgesamt höchstens:
 
-26
-
-27
-28
-29
 30
+
 31
+32
+33
+34
+35
 
 a.
 
@@ -753,12 +756,12 @@ a.
 
 b.
 
-300 000 Franken für Futterpflanzen.31
+300 000 Franken für Futterpflanzen.35
 
 Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999
-(SR 814.911). Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von
-Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004
-(AS 2003 4793).
+[AS 1999 2748]. Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung
+von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit
+1. Jan. 2004 (AS 2003 4793).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4921).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
@@ -773,7 +776,7 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
 11
 
 916.151
-Art. 18a32
+Art. 18a36
 
 Landwirtschaft
 
@@ -833,7 +836,7 @@ Kontrolltätigkeit beiziehen.
 
 Kreise ernennen, die es beim Vollzug dieser Verordnung und der gestützt darauf
 erlassenen Vorschriften beraten.
-32
+36
 
 12
 
@@ -850,23 +853,23 @@ in Verkehr bringen, Proben nehmen, nehmen lassen oder einfordern und sie untersu
 5 Es kann gewisse Aufgaben an unabhängige Kontrollorgane delegieren. Die Kon-
 
 trollorgane dürfen zur Deckung ihrer Kosten angemessene Gebühren erheben.
-Art. 2333
-Art. 23a34
+Art. 2337
+Art. 23a38
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-33
-34
+37
+38
 
 Aufgehoben durch Ziff. IV 68 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
 im Zusammenhang mit dem Gentechnikgesetz (AS 2003 4793). Aufgehoben durch
-Ziff. IV 68 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit
-Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Ziff. IV 68 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
+mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 13
 
