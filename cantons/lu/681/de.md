@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/61340/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/61342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11591"
 format: "pdf"
 ---
@@ -335,9 +335,11 @@ Fr.
 1%
 
 Fr.
-50.–
-Fr. 2 400.–
 Fr.
+Fr.
+
+50.–
+2 400.–
 260.–
 
 Fr.
