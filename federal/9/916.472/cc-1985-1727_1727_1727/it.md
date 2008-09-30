@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070701-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle tasse dell’Ufficio federale di veterinaria
 916.472
 
 (OT-UFV)1
-del 30 ottobre 1985 (Stato 1° luglio 2007)
+del 30 ottobre 1985 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 9 marzo 19782 sulla protezione
@@ -46,7 +46,8 @@ RU 1985 1727
 Nuovo testo giusta il n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2709).
 2
-RS 455
+[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006
+2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
 3
 RS 817.0
 4
@@ -257,12 +258,30 @@ Partite in transito da Paesi terzi verso Paesi terzi
 Per le partite in transito da Paesi terzi verso Paesi terzi la tassa ammonta a 48 franchi
 per partita; per ogni quarto d’ora vengono fatturati inoltre 32 franchi per persona che
 partecipa al controllo.
+Art. 17a26
+
+Partite in entrata o in transito senza notificazione preventiva
+
+Per le partite importate o fatte transitare senza la necessaria notificazione preventiva
+di cui all’articolo 4 lettera a dell’ordinanza del 18 aprile 200727 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi o di cui
+all’articolo 4 lettera a dell’ordinanza del 27 agosto 200828 concernente
+l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi
+terzi è riscossa una tassa supplementare di 150 franchi.
 Art. 18
 
 Estivazione e svernamento, pascolo giornaliero
 
 Le tasse per la visita veterinaria al confine ammontano a 1,60 franchi per ogni animale delle specie bovina, ovina, caprina e suina, ma almeno a 16 franchi per singoli
 animali e al massimo a 160 franchi per intere mandrie:
+
+24
+25
+26
+27
+28
+
+4
+
 a.
 
 in caso di reimportazione di animali svizzeri dopo l’estivazione o lo svernamento;
@@ -271,29 +290,24 @@ b.
 
 in caso di importazione di animali stranieri per l’estivazione o lo svernamento;
 
+RS 453
+RS 632.10
+Introdotto dal n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4193).
+RS 916.443.12
+RS 916.443.13
+
+916.472
+
+Tasse dell'Ufficio federale di veterinaria
+
 c.
 
 ogni anno al primo passaggio del confine di animali svizzeri e stranieri per il
 pascolo giornaliero.
 
-Sezione 2:26 Autorizzazione d’esportazione
+Sezione 2:29 Autorizzazione d’esportazione
 Art. 19
 Le tasse per l’autorizzazione d’esportazione sono comprese tra 10 e 60 franchi.
-
-24
-25
-26
-
-4
-
-RS 453
-RS 632.10
-Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2785).
-
-916.472
-
-Tasse dell'Ufficio federale di veterinaria
 
 Sezione 3:
 Autorizzazione di sistemi di stabulazione e impianti di stabulazione
@@ -336,10 +350,15 @@ visita all’azienda
 
 2 Oltre alle tasse sono computate le spese seguenti:
 
+29
+30
+
+31
+
 a.
 
 spese per pernottamenti in caso di visite di più giorni all’azienda giusta il
-regolamento dei funzionari (1) del 10 novembre 195927;
+regolamento dei funzionari (1) del 10 novembre 195930;
 
 b.
 
@@ -348,9 +367,27 @@ le spese per il materiale;
 c.
 
 le spese per l’eventuale esame pratico (art. 28 cpv. 2 dell’O del 27 mag.
-198128 sulla protezione degli animali).
+198131 sulla protezione degli animali).
 
-Sezione 3a:29 Approvazione dei progetti di macelli
+Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2785).
+[RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 139, 1974 5,
+1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
+1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
+1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364,1995 3 3867 all.
+n. 8 5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953. RU 2001 2197
+all. n. I 2]
+[RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
+2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1. RU 2008 2985 all. 6 n. I]. Vedi ora l'O del
+23 apr. 2008 (RS 455.1).
+
+5
+
+916.472
+
+Agricoltura
+
+Sezione 3a:32 Approvazione dei progetti di macelli
 Art. 20a
 1 Per l’approvazione dei progetti inerenti ai macelli, l’Ufficio federale riscuote le
 
@@ -358,10 +395,6 @@ tasse e le spese seguenti:
 a.
 b.
 c.
-27
-
-28
-29
 
 Fr.
 
@@ -379,28 +412,13 @@ per l’approvazione dei progetti
 
 100.– a 500.–
 
-[RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 139, 1974 5,
-1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
-1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
-1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364,1995 3 3867 all. n. 8
-5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953]
-RS 455.1
-Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
-1° lug. 1995 [RU 1995 1666].
-
-5
-
-916.472
-
-Agricoltura
-
 2 Per la consulenza che esula dalla procedura d’approvazione è riscossa una tassa in
 
 funzione del tempo impiegato più le spese.
 
-Sezione 4: Controlli per l’esportazione di animali e di prodotti animali30
-Art. 2131
-Art. 21a32
+Sezione 4: Controlli per l’esportazione di animali e di prodotti animali33
+Art. 2134
+Art. 21a35
 
 Prestazioni di servizio dell’Ufficio federale
 
@@ -408,6 +426,13 @@ Per le sue prestazioni di servizio l’Ufficio federale riscuote le tasse seguen
 Fr.
 
 a.
+
+32
+33
+34
+35
+
+6
 
 verifica delle condizioni d’esportazione e dei testi
 dei certificati
@@ -426,7 +451,20 @@ tassa in base al tempo impiegato e spese per:
 1. l’esame dei piani edilizi;
 2. gli esami sistematici delle merci.
 
-Sezione 5: 33 Controllo di prodotti immunologici
+Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
+1° lug. 1995 [RU 1995 1666].
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
+Abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
+Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione,
+il transito e l’esportazione di animali e prodotti animali [RU 1988 800]. Nuovo testo
+giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007 (RU 2007 2785).
+
+916.472
+
+Tasse dell'Ufficio federale di veterinaria
+
+Sezione 5: 36 Controllo di prodotti immunologici
 Art. 22
 1 Le tasse per gli esami e i controlli di prodotti immunologici ammontano secondo la
 
@@ -456,95 +494,13 @@ controllo di un lotto di fabbricazione
 
 tamente.
 
-30
-31
-32
-
-33
-
-6
-
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1422).
-Abrogato dal n. I dell’O del 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
-Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione,
-il transito e l’esportazione di animali e prodotti animali [RU 1988 800]. Nuovo testo
-giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 2007 (RU 2007 2785).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1422).
-
-916.472
-
-Tasse dell'Ufficio federale di veterinaria
-
-Sezione 6:
-Lavori eseguiti dal Laboratorio di ricerca sulle malattie dei pesci
+Sezione 6: 37 ...
 Art. 23
-1 Le
 
-tasse per le prestazioni del Laboratorio di ricerca sulle malattie dei pesci
-ammontano a:
-Fr.
+Sezione 7: 38 ...
+Art. 24
 
-a.
-
-autopsia con esame parassitologico
-
-25.–
-
-b.
-
-esame batteriologico
-
-15.–
-
-c.
-
-esame istologico
-
-15.–
-
-d.
-
-sierologia virale
-
-30.–
-
-e.
-
-isolamento del virus
-
-80.–
-
-f.
-
-esame chimico di campioni d’acqua
-
-10.–
-
-g.
-
-esame di campioni d’acqua con prova su animali:
-per il primo campione
-per ogni campione successivo
-
-80.–
-40.–
-
-visite di aziende e distese d’acqua: per mezza giornata
-
-200.–
-
-h.
-
-2 Per la stesura di rapporti e perizie, la tassa è calcolata in base al tempo impiegato;
-
-inoltre è fatturata una tassa di copiatura di 10 franchi alla pagina.
-
-...
-Art. 2434
-
-Sezione 8:35
+Sezione 8:39
 Perfezionamento ed esami degli organi incaricati di assumere
 le varie funzioni nel Servizio veterinario pubblico
 Art. 24a
@@ -553,10 +509,15 @@ Art. 24a
 Servizio veterinario pubblico, l’Ufficio federale riscuote i seguenti importi massimi
 per coprire le spese dei corsi:
 
-34
-35
+36
+37
+38
+39
 
-Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
+Abrogata dal n. I dell'O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4193).
+Abrogata dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
 Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
 1° lug. 1995 [RU 1995 1666]. Nuovo testo giusta il n. 6 dell’all. 2 dell’O del 24 gen. 2007
 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate
@@ -641,27 +602,27 @@ Diritto previgente: abrogazioni
 Sono abrogate:
 1.
 
-La tariffa del 13 giugno 197736 delle tasse dell’Ufficio federale di veterinaria;
+La tariffa del 13 giugno 197740 delle tasse dell’Ufficio federale di veterinaria;
 
 2.
 
-La tariffa delle tasse del 1° aprile 197237 per la visita veterinaria di confine
+La tariffa delle tasse del 1° aprile 197241 per la visita veterinaria di confine
 del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
 
 Art. 26
 
 Disposizione transitoria
 
-La tariffa del 13 giugno 197738 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
+La tariffa del 13 giugno 197742 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1986.
 
-36
-37
-38
+40
+41
+42
 
 8
 
@@ -672,9 +633,9 @@ La presente ordinanza entra in vigore il 1° gennaio 1986.
 Tasse dell'Ufficio federale di veterinaria
 
 916.472
-Allegato39
+Allegato43
 
-39
+43
 
 Introdotto dal n. II dell’O dell’8 mar. 2002 (RU 2002 1422). Abrogato dal n. I dell’O del
 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
