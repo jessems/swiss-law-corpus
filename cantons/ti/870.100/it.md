@@ -3,16 +3,19 @@ jurisdiction: "TI"
 number: "870.100"
 title: "Legge sull’armonizzazione e il coordinamento delle prestazioni sociali"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119381/it"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/119397/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21634"
 format: "pdf"
 ---
 
+6.4.1.2: L sull'armonizzazione e il coordinamento delle prestazioni sociali (Laps) - del 5 giugno 2000
+
 6.4.1.2
 Legge
 sull’armonizzazione e il coordinamento delle prestazioni
-sociali (Laps)1)
+[1]
+sociali (Laps)
 del 5 giugno 2000
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -39,10 +42,13 @@ Sono prestazioni sociali ai sensi della legge:
 a)
 la partecipazione al premio dell’assicurazione contro le malattie previsto dalla Legge federale
 sull’assicurazione malattie (LAMal) del 18 marzo 1994 e dalla relativa legge cantonale di applicazione;
-b) l’aiuto sociale allo studio previsto dalla Legge della scuola del 1° febbraio 1990; 2)
-l’assegno di studio previsto dalla Legge della scuola del 1° febbraio 1990; 3)
-l’assegno complementare per il perfezionamento e la riqualificazione professionale previsto dalla Legge
-della scuola del 1° febbraio 1990;4)
+[2]
+b) l’aiuto sociale allo studio previsto dalla Legge della scuola del 1° febbraio 1990;
+[3]
+c) l’assegno di studio previsto dalla Legge della scuola del 1° febbraio 1990;
+d) l’assegno complementare per il perfezionamento e la riqualificazione professionale previsto dalla Legge
+[4]
+della scuola del 1° febbraio 1990;
 e) l’indennità straordinaria ai disoccupati prevista dalla Legge sul rilancio dell’occupazione e sul sostegno
 ai disoccupati del 13 ottobre 1997;
 f) l’assegno integrativo previsto dalla Legge sugli assegni di famiglia dell’11 giugno 1996;
@@ -54,9 +60,6 @@ La Legge sull’assistenza sociale dell’8 marzo 1971 deﬁnisce in quale misur
 3
 Alle prestazioni sociali ai sensi di questa legge non si applica la Legge sui sussidi cantonali del 22 giugno
 1994.
-c)
-d)
-
 TITOLO II
 Prestazioni sociali di complemento coordinate
 A. Definizioni
@@ -74,8 +77,8 @@ Il titolare del diritto alla partecipazione al premio dell’assicurazione contr
 della stessa sono deﬁniti dalla Legge federale sull’assicurazione malattie (LAMal) del 18 marzo 1994 e dalla
 relativa legge cantonale di applicazione.
 TITOLO III
-Prestazioni sociali armonizzate
 
+Prestazioni sociali armonizzate
 CAPITOLO 1
 Prestazioni sociali di complemento
 A. Definizioni
@@ -84,22 +87,30 @@ Art. 3
 Sono prestazioni sociali di complemento armonizzate quelle elencate all’art. 2 cpv. 1 dalla lett. d)
 alla lett. h).
 II. Unità di riferimento
-1. In generale5)
+[5]
+1. In generale
 1
 Art. 4
 L’unità di riferimento è costituita:
 a) dal titolare del diritto;
-b) dal coniuge o dal partner registrato; 6)
-c) dal partner convivente, se la convivenza è considerata stabile; 7)
-d) dai figli minorenni di cui essi hanno l’autorità parentale;
-e) dai figli maggiorenni, se questi non sono economicamente indipendenti.
-2-7 8)
+[6]
+b) dal coniuge o dal partner registrato;
+[7]
+dal partner convivente, se la convivenza è considerata stabile;
+dai figli minorenni di cui essi hanno l’autorità parentale;
+dai figli maggiorenni, se questi non sono economicamente indipendenti.
+2-7 [8]
 …
+c)
+d)
+e)
+
 2. Titolare del diritto economicamente dipendente
+[9]
 1
-Art. 4a9)
-Se il titolare del diritto non è economicamente indipendente, dell’unità di riferimento fanno pure
-parte:
+Art. 4a
+Se il titolare del diritto non è economicamente indipendente, dell’unità di riferimento fanno
+pure parte:
 a) i suoi genitori,
 b) i suoi fratelli minorenni o non economicamente indipendenti.
 2
@@ -107,11 +118,14 @@ I ﬁgli e i titolari del diritto maggiorenni economicamente dipendenti fanno pa
 genitore con il quale condividono il domicilio; se hanno domicilio per conto proprio essi fanno parte dell’unità
 di riferimento del genitore da loro indicato.
 3. Genitori privati dell’autorità parentale
-Art. 4b10) Se entrambi i genitori sono privati dell’autorità parentale, il minorenne fa parte dell’uni tà di
+[10]
+Art. 4b
+Se entrambi i genitori sono privati dell’autorità parentale, il minorenne fa parte dell’uni tà di
 riferimento della madre.
 4. Coniugi separati di fatto
+[11]
 1
-Art. 4c11)
+Art. 4c
 Se i coniugi sono separati di fatto, ciascuno di essi costituisce un’unità di riferimento se,
 cumulativamente:
 a) non vi è un’abitazione coniugale (art. 162 CC);
@@ -129,21 +143,28 @@ protezione dell’unione coniugale (art. 171 CC).
 L’anno di separazione di cui al cpv. 1 decorre dal momento in cui i coniugi hanno costituito domicilio
 proprio, attestato dal contratto di locazione oppure dalla cancelleria del Comune.
 5. Persone domiciliate all’estero
-1
-Art. 4d12) Non fanno parte dell’unità di riferimento le persone domiciliate all’estero.
+[12] 1
+Art. 4d
+Non fanno parte dell’unità di riferimento le persone domiciliate all’estero.
 2
 Il Consiglio di Stato deﬁnisce a quali condizioni i frontalieri hanno diritto alle prestazioni previste dalla
 legge.
 6. Studenti
-Art. 4e13) Se i genitori del ﬁglio maggiorenne ed economicamente indipendente partecipano alle spese di
-mantenimento, l’importo viene considerato nel calcolo del reddito disponibile residuale della sua unità di
+[13]
+Art. 4e
+Se i genitori del ﬁglio maggiorenne ed economicamente indipendente partecipano alle spese
+di mantenimento, l’importo viene considerato nel calcolo del reddito disponibile residuale della sua unità di
 riferimento.
 7. Altri casi particolari
-Art. 4f14) Il Regolamento definisce e disciplina ulteriori casi particolari.
+
+[14]
+Art. 4f
+
+Il Regolamento definisce e disciplina ulteriori casi particolari.
+
 III. Reddito disponibile residuale
 Art. 5
 Il reddito disponibile residuale è pari alla diﬀerenza tra la somma dei redditi computabili e la
-
 somma delle spese computabili delle persone componenti l’unità di riferimento.
 IV. Reddito computabile
 1
@@ -160,10 +181,12 @@ tutte le rendite riconosciute ai sensi della Legge federale sull’assicurazione
 giugno 1992;
 f)
 1/15 della sostanza, mobiliare ed immobiliare, imponibile; la deduzione sociale per i coniugi giusta la
-legge tributaria si applica anche alle famiglie monoparentali ed alle coppie conviventi.15)
+[15]
+legge tributaria si applica anche alle famiglie monoparentali ed alle coppie conviventi.
 2
 Fanno parte dei redditi computabili le entrate e le parti di sostanza, mobiliare e immobiliare, alle quali il
-richiedente ha rinunciato.16)
+[16]
+richiedente ha rinunciato.
 3
 Non sono considerati redditi le prestazioni sociali ai sensi della presente legge.
 4
@@ -177,7 +200,8 @@ La spesa computabile è costituita dalla somma delle spese vincolate e dalla spe
 Art. 8
 La spesa vincolata è costituita dalle seguenti spese:
 a) le spese ai sensi degli art. 25-31 LT. Il Consiglio di Stato determina in quale misura vengono computate
-le spese per il conseguimento del reddito delle persone con attività lucrativa salariata;17)
+[17]
+le spese per il conseguimento del reddito delle persone con attività lucrativa salariata;
 b) gli interessi maturati su debiti ammessi in deduzione di cui all’art. 32 cpv. 1 lett. a) LT;
 c) le rendite e gli oneri permanenti di cui all’art. 32 cpv. 1 lett. b) LT;
 d) gli alimenti di cui all’art. 32 cpv. 1 lett. c) LT;
@@ -192,9 +216,11 @@ g) i premi ordinari per l’assicurazione obbligatoria contro le malattie vigent
 al massimo fino al raggiungimento dell’importo della quota cantonale media ponderata;
 h)
 i premi per l’assicurazione della perdita di guadagno in caso di malattia o in caso di infortunio delle
-persone non obbligatoriamente assicurate.18)
+[18]
+persone non obbligatoriamente assicurate.
 i) ...
-j) …19)
+[19]
+j) …
 2
 Le spese di cui all’art. 31 LT e gli interessi maturati sui debiti di cui al cpv. 1 lett. b) vengono riconosciuti
 sino ai seguenti importi:
@@ -206,9 +232,11 @@ b) per i debiti derivanti dall’esercizio dell’attività professionale, l’i
 1
 Art. 9
 La spesa per l’alloggio è computata fino ad un massimo di:
+
 a) per le unità di riferimento
-importo riconosciuto dalla
 composte da una persona:
+
+importo riconosciuto dalla
 legislazione sulle prestazioni
 complementari all’AVS/AI per la
 persona sola
@@ -226,9 +254,6 @@ persone:
 complementari all’AVS/AI per i
 coniugi maggiorato del 20%.
 2
-
-2
-
 Se una persona che non fa parte dell’unità di riferimento convive con uno dei suoi membri, dalla spesa per
 l’alloggio viene dedotta la quota-parte imputabile al convivente.
 VI. Soglia di intervento
@@ -273,11 +298,13 @@ a) fr. 16’540.-- con riferimento all’art. 10 cpv. 1 lett. a);
 b) fr. 8’270.-- con riferimento all’art. 10 cpv. 1 lett. b);
 c) fr. 8’680.-- con riferimento all’art. 10 cpv. 1 lett. c);
 d) fr. 5’787.-- con riferimento all’art. 10 cpv. 1 lett. d);
-e) fr. 2’893.-- con riferimento all’art. 10 cpv. 1 lett. e). 20)
+[20]
+e) fr. 2’893.-- con riferimento all’art. 10 cpv. 1 lett. e).
 3
 I limiti dell’art. 10 cpv. 2 vengono adeguati contemporaneamente ai limiti della legislazione sulle prestazioni
 complementari all’AVS/AI e nella misura dell’incremento deciso dall’autorità federale per le prestazioni
-complementari all’AVS/AI.21)
+[21]
+complementari all’AVS/AI.
 B. Determinazione del reddito disponibile reale
 1
 Art. 10a
@@ -296,6 +323,7 @@ della sua unità di riferimento e le prestazioni sociali di complemento di cui e
 soglia di intervento.
 2
 Se, nell’ambito della medesima prestazione sociale, la somma delle prestazioni di cui potrebbero
+
 beneﬁciare i singoli membri dell’unità di riferimento che ne hanno fatto richiesta supera la soglia
 d’intervento, ad ogni membro spetta una quota proporzionale.
 II. Titolare del diritto e importo
@@ -311,14 +339,14 @@ prima dell’erogazione delle prestazioni sociali di complemento vanno erogate l
 premio dell’assicurazione contro le malattie a cui i membri dell’unità di riferimento hanno diritto;
 b)
 ogni prestazione va erogata sino al massimo dell’importo previsto dalla legge speciale prima di
-
-c)
-
 concedere una prestazione che segue nell’ordine;
+c)
 nel calcolo di ogni prestazione vengono computate quelle che la precedono nell’ordine, anche se il
 titolare del diritto o un’altra persona dell’unità di riferimento vi ha rinunciato.
 Capitolo 2
-Prestazioni sociali per la formazione 22)
+Prestazioni sociali per la formazione
+
+[22]
 
 A. Definizioni
 I. Prestazioni sociali per la formazione
@@ -355,12 +383,14 @@ sono definiti dalla relativa legge speciale.
 2
 La legge speciale determina in quale misura il costo riconosciuto della formazione debba essere coperto
 dal reddito dei genitori del titolare non facenti parte della unità di riferimento, se essi sono tenuti al
-mantenimento conformemente all’art. 277 CC.23)
+[23]
+mantenimento conformemente all’art. 277 CC.
 Capitolo 3
 Disposizioni comuni
 Sezione 1
 Procedura
-A. Informazione e consulenza24)
+[24]
+A. Informazione e consulenza
 1
 Art. 18
 Il Consiglio di Stato provvede aﬃnché il cittadino disponga di una rete di informazione sulle
@@ -370,9 +400,13 @@ Scopo dell’informazione è di:
 a) informare e orientare l’utente sulle sue possibilità di accesso alle prestazioni sociali;
 b) mettere a disposizione dell’utente la necessaria documentazione e in particolare i moduli di richiesta e
 di accertamento del reddito disponibile residuale;
-c) indirizzare ed accompagnare l’utente verso altri servizi pubblici o privati operanti nel settore.
+
+c)
+
+indirizzare ed accompagnare l’utente verso altri servizi pubblici o privati operanti nel settore.
+[25]
 3
-La consulenza in merito ai propri diritti ed obblighi è, di regola, fornita gratuitamente. 25)
+La consulenza in merito ai propri diritti ed obblighi è, di regola, fornita gratuitamente.
 B. Richiesta
 1
 Art. 19
@@ -384,13 +418,11 @@ componenti della sua unità di riferimento non abbiano già provveduto personalm
 3
 Se una domanda non rispetta le esigenze di forma o è trasmessa ad un servizio incompetente, per quanto
 riguarda l’osservanza dei termini e gli eﬀetti giuridici collegati alla domanda è determinante la data in cui
-essa è stata consegnata alla posta oppure è stata inoltrata a tale servizio.26)
+[26]
+essa è stata consegnata alla posta oppure è stata inoltrata a tale servizio.
 C. Rinuncia a prestazioni
-1
-
-1
-
-Art. 2027)
+[27] 1
+Art. 20
 Il titolare del diritto può rinunciare alle prestazioni previste dalla legge. La rinuncia può essere
 revocata in qualsiasi momento con effetto per il futuro. La rinuncia e la revoca esigono la forma scritta.
 2
@@ -400,8 +432,8 @@ istituzioni assicurative o assistenziali oppure se si propongono di eludere le p
 L’organo amministrativo competente deve confermare per iscritto all’avente diritto la rinuncia e la revoca.
 Nella conferma occorre stabilire l’oggetto, l’ampiezza e le conseguenze della rinuncia o della revoca.
 D. Collaborazione nell’esecuzione
-1
-Art. 2128)
+[28] 1
+Art. 21
 Le persone che compongono l’unità di riferimento ed i loro datori di lavoro devono collaborare
 gratuitamente all’esecuzione della legge e delle leggi speciali.
 2
@@ -414,15 +446,21 @@ informazioni ed i documenti, sempre che siano necessari per accertare il diritto
 persone e questi servizi sono tenuti a fornire le informazioni richieste.
 Art. 22
 
-…29)
+…
+
+[29]
 
 E. Decorrenza delle prestazioni
-Art. 2330) Il diritto al pagamento delle prestazioni sociali decorre dal primo giorno del mese successivo il
+[30]
+Art. 23
+Il diritto al pagamento delle prestazioni sociali decorre dal primo giorno del mese successivo il
 deposito della domanda e se sono adempiute le condizioni legali a cui esso è subordinato.
 F. Revisione e riconsiderazione
-I. Principio31)
+[31]
+I. Principio
+[32]
 1
-Art. 2432)
+Art. 24
 Le decisioni e le decisioni su reclamo formalmente passate in giudicato devono essere
 sottoposte a revisione se il titolare del diritto o un membro della sua unità di riferimento o l’organo
 amministrativo competente scoprono successivamente nuovi fatti rilevanti o nuovi mezzi di prova che non
@@ -436,15 +474,17 @@ b) la rettifica ha una notevole importanza.
 L’organo amministrativo competente può riconsiderare una decisione o una decisione su reclamo contro la
 quale è stato inoltrato ricorso, fino all’invio del suo preavviso all’autorità di ricorso.
 II. Decorrenza
-1
-Art. 2533)
-In caso di revisione, l’adeguamento ha effetto dal primo giorno del mese successivo a quello in
-cui si è verificato l’evento all’origine della revisione.
+[33] 1
+Art. 25
+In caso di revisione, l’adeguamento ha eﬀetto dal primo giorno del mese successivo a quello
+in cui si è verificato l’evento all’origine della revisione.
 2
 In caso di riconsiderazione, l’adeguamento ha eﬀetto a partire dal momento in cui è stata emanata la
 decisione oggetto di riconsiderazione.
 G. Restituzione di prestazioni
-indebitamente percepite34)
+
+[34]
+indebitamente percepite
 1
 Art. 26
 La prestazione sociale indebitamente percepita deve essere restituita.
@@ -456,9 +496,11 @@ prestazione.
 La restituzione è condonata, in tutto od in parte, se il titolare del diritto ha percepito la prestazione indebita
 in buona fede e se, tenuto conto delle condizioni economiche dell’unità di riferimento al momento della
 restituzione, il provvedimento costituirebbe un onere troppo grave.
+[35]
 4
-I coniugati e i conviventi sono solidalmente tenuti alla restituzione. 35)
-H. Revisione periodica e revisione straordinaria 36)
+I coniugati e i conviventi sono solidalmente tenuti alla restituzione.
+[36]
+H. Revisione periodica e revisione straordinaria
 1
 Art. 27
 Il diritto alle prestazioni sociali è soggetto a revisione su iniziativa dell’organo amministrativo
@@ -469,22 +511,22 @@ a) revisioni periodiche delle prestazioni sociali ricorrenti di durata superiore
 e
 b)
 revisioni straordinarie in caso di segnalazione di cambiamenti rilevanti ai sensi dell’art. 30 e di
-
 prestazioni indebitamente percepite.
+3
 L’utente può sempre chiedere una revisione straordinaria.
 4
 Ogni revisione periodica o nuova domanda che aggiorna il reddito disponibile residuale o l’importo di una
 prestazione sociale di complemento armonizzata o della partecipazione al premio dell’assicurazione
-malattia comporta, per principio, l’adeguamento delle prestazioni sociali già assegnate.37)
+[37]
+malattia comporta, per principio, l’adeguamento delle prestazioni sociali già assegnate.
 5
 L’adeguamento delle prestazioni interviene:
 a) dal primo giorno del mese successivo alla revisione periodica;
 b) dal primo giorno del mese successivo a quello in cui si è veriﬁcato l’evento all’origine della revisione in
 caso di revisione straordinaria ad opera dell’organo amministrativo competente;
 c) dal primo giorno del mese successivo a quello in cui è stata depositata la domanda in caso di revisione
-chiesta dall’utente.38)
-3
-
+[38]
+chiesta dall’utente.
 Sezione 2
 Norme generali
 A. Accesso ai dati protetti
@@ -496,9 +538,11 @@ accedere a tutte le informazioni loro necessarie.
 Allo scopo di garantire un’elaborazione razionale dei dati conservati presso gli organi amministrativi
 cantonali e quelli delle cancellerie comunali, necessari all’applicazione della legge e delle leggi speciali, è
 autorizzato il flusso automatizzato delle informazioni.
-B. Assistenza giudiziaria e amministrativa39)
+[39]
+B. Assistenza giudiziaria e amministrativa
+[40]
 1
-Art. 2940)
+Art. 29
 Le autorità giudiziarie e amministrative della Confederazione, dei Cantoni, dei Distretti, dei
 Circoli ed i Comuni comunicano gratuitamente agli organi chiamati all’applicazione della legge e delle leggi
 speciali, su richiesta scritta e motivata nei singoli casi, tutte le informazioni ed i documenti utili a:
@@ -508,9 +552,10 @@ b) prevenire versamenti indebiti.
 Alle stesse condizioni gli organi amministrativi competenti chiamati ad applicare la legge e le leggi speciali
 si prestano reciproca assistenza.
 C. Notificazione in caso di cambiamento
-delle condizioni41)
-1
-Art. 3042)
+[41]
+delle condizioni
+[42] 1
+Art. 30
 Le persone che compongono l’unità di riferimento sono tenute a notiﬁcare tempestivamente
 agli organi amministrativi competenti per l’applicazione della legge e delle leggi speciali qualsiasi
 cambiamento importante sopraggiunto nelle condizioni determinanti per l’erogazione di una prestazione.
@@ -518,9 +563,10 @@ cambiamento importante sopraggiunto nelle condizioni determinanti per l’erogaz
 Qualsiasi persona o servizio che partecipa all’esecuzione della legge o delle leggi speciali ha l’obbligo di
 informare l’organo amministrativo competente se apprende che le condizioni determinanti per l’erogazione
 delle prestazioni hanno subito modifiche.
+
 D. Obbligo del segreto
-1
-Art. 3143)
+[43] 1
+Art. 31
 Le persone che partecipano all’esecuzione e al controllo o alla sorveglianza dell’esecuzione
 della legge e delle leggi speciali devono mantenere il segreto nei confronti di terzi.
 2
@@ -541,11 +587,9 @@ Alla procedura sono applicabili le disposizioni emanate dall’Uﬃcio federale 
 materia di prestazioni AVS e AI.
 Sezione 3
 Rimedi di diritto
-Rimedi di diritto e procedura44)
+[44]
+Rimedi di diritto e procedura
 1
-
-1
-
 Art. 33
 Contro le decisioni emesse in virtù della legge e delle leggi speciali, è data facoltà di reclamo
 all’organo amministrativo che le ha emesse entro 30 giorni dalla data di notificazione.
@@ -553,9 +597,10 @@ all’organo amministrativo che le ha emesse entro 30 giorni dalla data di notif
 Contro le decisioni su reclamo di cui al cpv. 1, è data facoltà di ricorso diretto al Tribunale cantonale delle
 assicurazioni entro 30 giorni dalla data di notificazione.
 3
-È applicabile la legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni del 6
-aprile 1961. Per quanto non disposto da questa legge, si applica la legge federale sulla parte generale del
-diritto delle assicurazioni sociali del 6 ottobre 2000 (LPGA).45)
+È applicabile la legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni; per
+quanto non disposto da questa legge, si applica la legge federale sulla parte generale del diritto delle
+[45]
+assicurazioni sociali del 6 ottobre 2000 (LPGA).
 Sezione 4
 Disposizioni penali
 A. Diffida
@@ -576,7 +621,8 @@ Art. 36
 Chi con indicazioni incomplete od inveritiere od in qualsiasi altro modo ottiene o tenta di
 ottenere, per sé o per altri, una prestazione che non gli spetta;
 chi contravviene all’obbligo di serbare il segreto;
-è punito con la multa fino a centomila franchi; è riservata l’azione penale. 46)
+[46]
+è punito con la multa fino a centomila franchi; è riservata l’azione penale.
 2
 Le contravvenzioni sono perseguite dal Dipartimento competente; i casi di particolare gravità sono deferiti
 al Ministero pubblico.
@@ -592,15 +638,20 @@ La legge si applica alle richieste inoltrate dopo la sua entrata in vigore.
 2
 Le prestazioni sociali erogate in virtù del previgente diritto vengono adeguate al nuovo diritto entro il
 termine stabilito dal Consiglio di Stato. L’adeguamento può avvenire anche durante il periodo di decorrenza
+
 delle decisioni emanate in virtù del previgente diritto; in nessun caso queste decisioni conferiscono diritti
 acquisiti.
 3
 In deroga all’art. 10, per l’anno 2005 fanno stato i limiti previsti dalla legislazione sulle prestazioni
-complementari all’AVS/AI per gli anni 2003 e 2004.47)
+[47]
+complementari all’AVS/AI per gli anni 2003 e 2004.
 4
 In deroga all’art. 10, per l’anno 2007 fanno stato i limiti previsti dalla legislazione sulle prestazioni
-complementari all’AVS/AI per gli anni 2003 e 2004.48)
-Art. 37a49) Le prestazioni erogate secondo i limiti applicati nell’anno 2007 o calcolate computando
+[48]
+complementari all’AVS/AI per gli anni 2003 e 2004.
+[49]
+Art. 37a
+Le prestazioni erogate secondo i limiti applicati nell’anno 2007 o calcolate computando
 l’importo degli assegni familiari di base e per giovani in formazione o invalidi in vigore ﬁno al 31 dicembre
 2007, vengono adeguate in caso di revisione periodica o straordinaria (art. 27 Laps).
 B. Entrata in vigore
@@ -608,209 +659,111 @@ B. Entrata in vigore
 Art. 38
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata sul
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore. 50)
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore. [50]
 
 Pubblicata nel BU 2003, 13 e BU 2003, 28.
 
-Note:
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
 
-1)
-2003, 28.
-
-Entrata in vigore, unitamente alla modiﬁca del 26.6.2002: 1° febbraio 2003 - BU 2003, 13 e BU
-
-2)
-
+Entrata in vigore, unitamente alla modifica del 26.6.2002: 1° febbraio 2003 - BU 2003, 13 e BU 2003, 28.
 Art. 2 cpv. 1 lett. b) e c), entrata in vigore sospesa - BU 2003, 28.
-
-3)
-
 Art. 2 cpv. 1 lett. b) e c), entrata in vigore sospesa - BU 2003, 28.
-
-4)
-
 Art. 2 cpv. 1 lett. d), entrata in vigore sospesa - BU 2005, 51.
-
-5)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-6)
-
 Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
-
-7)
-
 Lett. modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-8)
-
 Cpv. abrogati dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-9)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-10)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-11)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-12)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-13)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-14)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-15)
-
 Lett. modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-16)
-
 Cpv. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-17)
-
 Lett. modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-18)
-
 Lett. modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-19)
-
 Lett. abrogata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-20)
-
 Cpv. introdotto dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 110.
-
-21)
-
 Cpv. introdotto dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 110.
-
-22)
-
 Capitolo 2, entrata in vigore sospesa - BU 2003, 28.
-
-23)
-
 Cpv. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-24)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
 
-25)
+[25]
+[26]
+[27]
+[28]
+[29]
+[30]
+[31]
+[32]
+[33]
+[34]
+[35]
+[36]
+[37]
+[38]
+[39]
+[40]
+[41]
+[42]
+[43]
+[44]
+[45]
+317.
+[46]
+[47]
+[48]
+[49]
+[50]
 
 Cpv. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-26)
-
 Cpv. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-27)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-28)
-
 Art. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-29)
-
 Art. abrogato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 28.
-
-30)
-
 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-31)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-32)
-
 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-33)
-
 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-34)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-35)
-
 Cpv. introdotto dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-36)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-37)
-
 Cpv. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-38)
-
 Cpv. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-39)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-40)
-
 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-41)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-42)
-
 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-43)
-
 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-44)
-
 Nota marginale modificata dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-45)
-
-Cpv. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 317.
-
-46)
-
+Cpv. modiﬁcato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 517; precedente modiﬁca: BU 2006,
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
-
-47)
-
 Cpv. introdotto dal DL 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 56.
-
-48)
-Cpv. modiﬁcato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 49; precedente modiﬁca:
-BU 2006, 41.
-49)
-
+Cpv. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 49; precedente modifica: BU 2006, 41.
 Art. introdotto dal DL 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 113.
-
-50)
-2003, 28.
-
-Entrata in vigore, unitamente alla modiﬁca del 26.6.2002: 1° febbraio 2003 - BU 2003, 13 e BU
+Entrata in vigore, unitamente alla modifica del 26.6.2002: 1° febbraio 2003 - BU 2003, 13 e BU 2003, 28.
