@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/97092/fr"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/97094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -673,8 +673,7 @@ L'autorité de recours peut accorder, pour de justes motifs, au recourant qui le
 demande, un délai convenable pour compléter son recours.
 
 4. Effets du recours et instructions
-Art. 514
-Effet suspensif
+Art. 514,12 Effet suspensif
 1
 Le recours a effet suspensif.
 2
@@ -682,17 +681,15 @@ Sauf si elle porte sur une prestation pécuniaire, la décision de l'autorité i
 suspensif d'un éventuel recours. L'autorité de recours, ou son président s'il
 s'agit d'un collège, a le même droit après le dépôt du recours.
 3
-L'autorité de recours, ou son président, peut restituer l'effet suspensif à un
-recours auquel l'autorité inférieure l'avait retiré. La demande de restitution de
-l'effet suspensif est traitée sans délai.
+L'autorité de recours, ou son président, peut d'office ou sur demande restituer
+l'effet suspensif à un recours auquel l'autorité inférieure l'avait retiré.
 4
-Dans tous les cas, le retrait de l'effet suspensif n'interviendra qu'au terme du
-délai pour en demander la restitution. Si une telle demande est formulée, et
-jusqu'à son traitement, la décision attaquée bénéficiera de l'effet suspensif.
+Lorsque le retrait de l'effet suspensif résulte de la décision au fond, la demande de restitution ne peut être formulée qu'avec le recours contre cette décision ou postérieurement. Cette demande ou le recours séparé contre la décision incidente de refus ou de retrait de l'effet suspensif n'ont pas d'effet suspensif et doivent être traités sans délai.
 5
-Si l'effet suspensif est arbitrairement retiré ou si une demande de restitution
-de l'effet suspensif est arbitrairement rejetée ou accordée tardivement, la collectivité ou l'établissement autonome au nom de qui l'autorité a statué répond
-du dommage qui en résulte.
+Si, d'une part, l'effet suspensif est arbitrairement retiré ou si, d'autre part, une
+demande d'effet suspensif ou un recours séparé contre la décision incidente de
+refus ou de retrait de l'effet suspensif sont arbitrairement rejetés ou traités
+tardivement, la collectivité ou l'établissement autonome au nom de qui l'autorité a statué répond du dommage qui en résulte.
 Art. 524
 Abrogé.
 Art. 53
@@ -717,10 +714,10 @@ Les réponses sont portées à la connaissance du recourant.
 Art. 55
 c) échange d'écritures et conciliation
 L'autorité de recours invite les parties à un nouvel échange d'écritures, si elle
-le juge utile. Elle recherche la conciliation des parties, si l'affaire s'y prête.
 
 172.6
-- 15 Art. 564
+- 15 le juge utile. Elle recherche la conciliation des parties, si l'affaire s'y prête.
+Art. 564
 d) dispositions applicables
 1
 Les règles générales de procédure, notamment celles relatives à l'établissement des faits (art. 17 à 28a) sont applicables.
@@ -766,12 +763,13 @@ Pouvoir de décision
 1
 L'autorité de recours n'est pas liée par les motifs et conclusions des parties.
 Elle peut modifier la décision attaquée à l'avantage d'une partie.
-2
-Elle peut modifier la décision attaquée au détriment d'une partie, lorsque
-celle-là viole la loi ou repose sur une constatation inexacte ou incomplète des
 
 172.6
-- 16 faits.
+- 16 2
+
+Elle peut modifier la décision attaquée au détriment d'une partie, lorsque
+celle-là viole la loi ou repose sur une constatation inexacte ou incomplète des
+faits.
 3
 Si l'autorité de recours envisage de modifier la décision attaquée au détriment de la partie recourante, elle l'informe de son intention et lui donne l'occasion de s'exprimer.
 Art. 61a4 Délai pour statuer
@@ -1225,7 +1223,7 @@ Les secrétaires: E. Rossier, P. Pfammater
 
 172.6
 - 26 Intitulé et modifications
-L sur la procédure et la juridi ction administratives
+L sur la procédure et la juridiction administratives
 du 6 octobre 1976
 1
 L sur le régime communal du 13 novembre 1980: a.:
@@ -1261,6 +1259,8 @@ modification du 14 septembre 2006: n.t.: art. 34h34l
 11
 modification du 9 novembre 2006: n.: art. 77bis,
 81bis, 87bis; n.t.: art. 1, 2, 65, 66, 72, 74-76
+12
+modification du 13 mars 2008: n.t.: art. 51
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -1306,10 +1306,12 @@ RO/VS 2000, 55
 
 1.1.2001
 
-BO No 38/2006
+RO/VS 2006, 24
 
 1.1.2007
 
-BO No 48/2006
+RO/VS 2007, 64
+BO No 14/2008
 
 1.7.2007
+1.10.2008
