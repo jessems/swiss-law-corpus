@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "178.200"
 title: "Legge sulla tariffa giudiziaria"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125078/it"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/125082/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22429"
 format: "pdf"
 ---
@@ -290,23 +290,22 @@ Art. 26
 ...29)
 
 Tribunale cantonale delle assicurazioni
-1Per i giudizi o gli atti del Tribunale cantonale delle assicurazioni la tassa, quando è dovuta, è
+1
 Art. 27
-fissata nei limiti seguenti:
-a) per le decisioni del presidente, da fr. 10.-- a fr. 500.--;
-b) per le decisioni del tribunale, da fr. 10.-- a fr. 1000.--;
-c) per lo stralcio della causa o del ricorso, da fr. 10.-- a fr. 1000.--.
-2Per le decisioni del Tribunale arbitrale (art. 25 LAMI), oltre alle spese, è dovuta una tassa da fr. 100.-- a fr.
-10 000.--.
+Per le cause davanti al Tribunale cantonale delle assicurazioni, la tassa di giustizia, quando è
+dovuta, è fissata fra 200.-- e 1000.-- franchi.30)
+2
+Per le decisioni del Tribunale arbitrale (art. 25 LAMI), oltre alle spese, è dovuta una tassa da fr. 100.-- a fr.
+10’000.--.
 Nota professionale e disciplina
-dei notai30)
+dei notai31)
 1Per ogni decisione del Consiglio di disciplina notarile e del Tribunale di appello in materia di
 Art. 28
-reclamo circa gli onorari e le spese e di disciplina dei notai, la tassa va da fr. 50.-- a fr. 4000.--.31)
+reclamo circa gli onorari e le spese e di disciplina dei notai, la tassa va da fr. 50.-- a fr. 4000.--.32)
 2Per lo stralcio dell’istanza o del reclamo in conseguenza di ritiro degli stessi o di transazione o di mancato
 pagamento dell’anticipazione, fa stato l’art. 21.
 Procedure speciali
-Art. 2932)
+Art. 2933)
 Sono dovute le seguenti tasse:
 a) per la decisione di ammissione alla pratica notarile fr. 50.--;
 b) per l’ammissione agli esami di notaio fr. 250.--.
@@ -314,18 +313,18 @@ Altre decisioni
 Art. 30
 Per ogni altra decisione del Tribunale di appello, di una sua camera o commissione per cui non
 sia prevista una particolare tariffa, la tassa va da fr. 50.-- a fr. 2000.--.
-
 CAPITOLO V
 Onorari degli arbitri
+
 Art. 31
 
-...33)
+...34)
 CAPITOLO VI
 Emolumenti degli uscieri
 
 Art. 32
 
-…34)
+…35)
 CAPITOLO VII
 Indennità ai periti, testimoni, interpreti e traduttori
 
@@ -336,11 +335,11 @@ secondo il suo libero apprezzamento, tenendo conto della natura e della diﬃcol
 presentato per iscritto, il perito deve presentare la sua nota scritta.
 Testimonio
 1Il testimonio riceve un’indennità di fr 40.-- per mezza giornata e di fr 80.- per giornata intera.
-Art. 3435)
+Art. 3436)
 2
-L’edizione di documenti non dà diritto ad alcuna indennità. 36)
+L’edizione di documenti non dà diritto ad alcuna indennità. 37)
 Municipali
-Art. 3537)
+Art. 3538)
 Al municipale chiamato ad assistere al compimento di atti esecutivi (art. 498 e 500 Codice di
 procedura civile) spetta un’indennità di fr. 40.-- per mezza giornata e di fr. 80.-- per giornata intera.
 CAPITOLO VIII
@@ -349,9 +348,9 @@ Art. 36
 Art. 37
 Art. 38
 
-…38)
 …39)
 …40)
+…41)
 TITOLO III
 Giustizia penale
 
@@ -360,7 +359,7 @@ a) Processi
 1
 Art. 39
 La tassa di giustizia è fissata dal giudice, nella sentenza, nei limiti seguenti:
-a) per i processi di competenza del giudice della Pretura penale, da fr. 20.-- a fr. 2000.--; 41)
+a) per i processi di competenza del giudice della Pretura penale, da fr. 20.-- a fr. 2000.--; 42)
 b) per i processi davanti alle Assise correzionali, da fr. 100.-- a fr. 5000.--;
 c) per i processi davanti alle Assise criminali, da fr. 500.-- a fr. 20'000.--;
 d) per i procedimenti di cassazione e di revisione, da fr. 100.-- a fr. 5000.--;
@@ -369,44 +368,46 @@ per i procedimenti deferiti ai tribunali cantonali sulla base della legge federa
 amministrativo, da fr. 50.-- a fr. 10 000.--;
 f)
 per i reclami al giudice dell’istruzione e dell’arresto e per i procedimenti davanti alla Camera dei ricorsi
-penali, da fr. 50.-- a fr. 10'000.--.42)43)
+penali, da fr. 50.-- a fr. 10'000.--.43)44)
 2
 La tassa di giustizia per le azioni concernenti l’indennità dell’accusato prosciolto e l’indennità per la
-detenzione illegale è fissata nei limiti stabiliti nell’articolo 14 capoverso 1 numero 1 e nell’articolo 17.44)45)
+detenzione illegale è fissata nei limiti stabiliti nell’articolo 14 capoverso 1 numero 1 e nell’articolo 17.45)46)
 b) Decreti del Magistrato della Procura pubblica
-e dell’Istruzione giudiziaria46)
+e dell’Istruzione giudiziaria47)
 1Per il decreto di accusa, di non luogo a procedere, di desistenza, di abbandono, la tassa va da
 Art. 40
 fr. 20.-- a fr. 2000.--.
 2
 Per i decreti processuali e i procedimenti relativi alla cauzione preventiva giusta l’articolo 66 del codice
-penale svizzero, la tassa va da fr. 20.-- a fr. 2000.--.47)
+penale svizzero, la tassa va da fr. 20.-- a fr. 2000.--.48)
 3La tassa per i decreti processuali di cui al cpv. 2 è stabilita all’atto dell’emanazione degli stessi, ma viene
-riscossa dopo la condanna dell’accusato nel giudizio di merito.48)
+riscossa dopo la condanna dell’accusato nel giudizio di merito.49)
 c) Decisioni del Giudice dell’applicazione
-
-della pena49)
+della pena50)
 1
-Art. 40bis50)
+Art. 40bis51)
 Il Giudice dell’applicazione della pena preleva una tassa di giustizia da fr. 20.-- a fr. 500.-per le decisioni di cui all’articolo 339 capoverso 1 lettere a-c del codice di procedura penale.
 2
+
+2
+
 In casi particolari, il Giudice dell’applicazione della pena può prelevare una tassa di giustizia, nei limiti del
 capoverso precedente, anche per le altre decisioni di sua competenza.
 Anticipazioni
 1Nei procedimenti promossi per delitti di azione privata il procuratore pubblico può chiedere alle
 Art. 41
 parti di anticipare, entro un termine da dieci a trenta giorni, le spese che saranno cagionate dalle prove da
-loro richieste. L’anticipazione è domandata alla parte che chiede la prova.51)
+loro richieste. L’anticipazione è domandata alla parte che chiede la prova.52)
 2Se l’anticipazione non è prestata entro il termine assegnato, l’atto per il quale è chiesta non è eseguito.
 3Non può essere chiesta l’anticipazione alle persone che giustiﬁcano di essere inabilitate a sopperire alla
 spesa.
 4La parte che ha fatto l’anticipazione non può chiedere allo Stato il rimborso delle somme usate per
 l’assunzione delle prove, fuorché nel caso in cui dette prove siano state determinanti per la condanna.
 Giudice di pace
-Art. 4252) Il Giudice di pace, per il compimento del tentativo di conciliazione nei reati a querela di parte,
+Art. 4253) Il Giudice di pace, per il compimento del tentativo di conciliazione nei reati a querela di parte,
 ha diritto ad un’indennità da fr. 50.-- a fr. 200.--.
 Sindaci e municipali
-Art. 4353)
+Art. 4354)
 Il sindaco, il municipale e chiunque sia chiamato ad assistere a visite in luogo, constatazioni,
 arresti, perquisizioni, ecc. ha diritto a un’indennità di fr. 40.-- per mezza giornata e di fr. 80.-- per giornata
 intera.
@@ -416,18 +417,18 @@ Art. 44
 I testimoni ricevono un’indennità in conformità dell’art. 34.
 
 Perito, interprete e traduttore
-Art. 4554)
+Art. 4555)
 L’indennità del perito, dell’interprete e del traduttore è stabilita inappellabilmente dal giudice o
 dal procuratore pubblico in conformità dell’art. 33.
 Art. 46
 
-…55)
+…56)
 TITOLO IV
 Trasferte
 
-Giudice di pace, testimone56)
+Giudice di pace, testimone57)
 1
-Art. 4757)
+Art. 4758)
 Il Giudice di pace e il testimone hanno diritto alle seguenti trasferte:
 costo del biglietto di seconda classe delle ferrovie, dei battelli, degli autopostali, o 55 centesimi per
 chilometro se sono stati usati mezzi propri di trasporto;
@@ -437,7 +438,7 @@ fr. 80.-- per il pernottamento.
 Essi hanno inoltre diritto al rimborso delle spese vive, come le spese postali, telefoniche o altre.
 Art. 48
 
-…58)
+…59)
 
 Norma transitoria e finale
 1Le disposizioni della presente legge si applicano anche ai procedimenti ed alle cause in corso al
@@ -450,9 +451,7 @@ Pubblicata nel BU 1966, 5.
 
 Note:
 1)
-
 In applicazione dell’art. 3 della L 13.12.1976, il presente testo è comprensivo delle modiﬁcazioni
-
 apportate a quello originale in data 3.11.1970 (BU 1970, 163), 10.11.1970 (BU 1971, 3), 25.3.1975 (BU
 1975, 321), 13.12.1976 (BU 1977, 3e 31.3.1982 (BU 1982, 104).
 2)
@@ -565,109 +564,113 @@ Art. abrogato dalla L 13.12.1976; in vigore dal 1.2.1977 - BU 1977, 35.
 
 30)
 
-Nota marginale modificata dalla L 23.10.1989; in vigore dal 1°.1.1990 - BU 1989, 333.
+Cpv. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 517.
 
 31)
 
-Cpv. modificato dalla L 23.10.1989, in vigore dal 1.1.1990 - BU 1989, 333.
+Nota marginale modificata dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
 32)
 
-Art. modificato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
+Cpv. modificato dalla L 23.10.1989, in vigore dal 1.1.1990 - BU 1989, 333.
 
 33)
 
-Art. abrogato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
+Art. modificato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
 34)
 
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510.
+Art. abrogato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
 35)
 
-Art. modificato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510.
 
 36)
 
-Cpv. introdotto dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510.
+Art. modificato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
 37)
 
-Art. modificato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
+Cpv. introdotto dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510.
 
 38)
 
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
+Art. modificato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
 39)
-Art. abrogato dalla L 3.11.2003; in vigore dal 30.12.2003 - BU 2003, 440; precedenti modiﬁche:
-BU 1989, 333; BU 2002, 220 e 374.
-40)
 
 Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
 
+40)
+Art. abrogato dalla L 3.11.2003; in vigore dal 30.12.2003 - BU 2003, 440; precedenti modiﬁche:
+BU 1989, 333; BU 2002, 220 e 374.
 41)
+
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
+
+42)
 
 Lett. modificata dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128.
 
-42)
+43)
 Lett. modiﬁcata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 297; precedente modiﬁca:
 BU 1992, 349.
-43)
+44)
 Norma transitoria (20 giugno 2006 - BU 2006, 297).
 La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
-44)
+45)
 
 Cpv. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 297.
 
-45)
+46)
 Norma transitoria (20 giugno 2006 - BU 2006, 297).
 La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
-46)
+47)
 
 Nota marginale modificata dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
-47)
+48)
 Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 12; precedente modiﬁca:
 BU 1989, 333.
-48)
+49)
 
 Cpv. introdotto dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
-49)
+50)
 
 Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 12.
 
-50)
+51)
 Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 12; precedente modiﬁca:
 BU 1989, 333.
-51)
+52)
 
 Cpv. modificato dalla L 23.2.1992; in vigore dal 1.1.1993 - BU 1992, 349.
 
-52)
+53)
 Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510; precedente
 modifica: BU 1995, 544.
-53)
+54)
 
 Art. modificato dalla L 23.10.1989; in vigore dal 1.1.1990 - BU 1989, 333.
 
-54)
+55)
 
 Art. modificato dalla L 23.9.1992; in vigore dal 1.1.1993 - BU 1992, 349.
 
-55)
+56)
 
 Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
 
-56)
+57)
 
 Nota marginale modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510.
 
-57)
+58)
 
 Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510.
 
-58)
+59)
 
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 510.
