@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2008-07-31"
-source: "https://www.lexfind.ch/tolv/169597/fr"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/169598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -28,6 +28,15 @@ Titre I Généralités
 Art. 1 Champ d’application
 1 Le présent règlement s’applique aux catégories de personnel énoncées aux articles 1 et 4 de la loi pour autant que d’autres réglementations particulières n’y dérogent.
 2 Il détermine les devoirs et les droits ainsi que les caractéristiques de chaque catégorie des membres du personnel.
+Art. 1A (14) Autorité compétente
+1 Le Conseil d'Etat est l'autorité compétente pour les secrétaires généraux et les directeurs généraux.
+2 Le chef du département est l’autorité compétente pour l’engagement des autres cadres supérieurs et de ses proches collaborateurs. Il peut déléguer cette compétence par arrêté
+départemental au secrétaire général, respectivement au directeur général.
+3 Le chef du département est l’autorité compétente pour la catégorie des fonctionnaires sous sa responsabilité.
+4 Le secrétaire général, respectivement le directeur général, est l'autorité compétente pour les autres catégories de personnel sous sa responsabilité. L’engagement et l'augmentation
+du taux d'activité peuvent être soumis à l'accord du secrétaire général par le chef du département.
+5 Demeurent réservées les compétences spécifiques prévues par le présent règlement.
+6 L'autorité compétente agit d'entente avec l'office du personnel. En cas de divergences, le Conseil d'Etat tranche.
 
 Titre II Conditions générales de travail du personnel
 Art. 2 Organisation du travail
@@ -82,7 +91,8 @@ b) à titre exceptionnel, sur décision du chef du département intéressé, en 
 Art. 9 Incompatibilité
 Personnel à temps plein
 
-1 Les membres du personnel engagés à plein temps ne peuvent exercer aucune activité rémunérée sans l’autorisation du Conseil d’Etat.
+1 Les membres du personnel engagés à plein temps ne peuvent exercer aucune activité rémunérée sans autorisation du secrétaire général, respectivement du directeur général. (14)
+
 2 L’autorisation est refusée lorsque l’activité envisagée est incompatible avec la fonction de l’intéressé ou qu’elle peut porter préjudice à l’accomplissement des devoirs de service.
 3 Une réduction de traitement peut être opérée lorsque l’activité accessoire empiète notablement sur l’activité professionnelle.
 Art. 10 Incompatibilité
@@ -91,9 +101,8 @@ Personnel à temps partiel
 Les membres du personnel occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs de
 service.
 Art. 11 Exercice d’un mandat électif
-1 Les conditions de l’exercice d’un mandat électif font l’objet d’un accord entre le membre du personnel et l’office du personnel, d’entente avec le chef du département intéressé.
+1 Les conditions de l'exercice d'un mandat électif font l'objet d'un accord entre le membre du personnel et le chef du département. (14)
 2 Cet accord fixe, notamment, le temps de congé nécessaire et une éventuelle réduction de traitement.
-
 Art. 12 Perfectionnement professionnel
 1 Le perfectionnement professionnel des membres du personnel de l’administration est garanti; à cet effet, ils peuvent demander ou être appelés à suivre des cours ou à effectuer des
 stages :
@@ -115,17 +124,19 @@ restent passibles des peines prévues par les dispositions pénales fédérales 
 Art. 15 Inventions
 1 Les inventions, brevetables ou non, qu’un membre du personnel a faites ou auxquelles il a participé dans l’exercice de son activité au service de l’Etat, et en exécution de son cahier
 des charges, appartiennent à l’Etat.
-2 Si l’invention a une réelle importance économique pour l’Etat, son auteur a droit à une récompense spéciale équitable fixée par le Conseil d’Etat.
+2 Si l'invention a une réelle importance économique pour l'Etat, son auteur a droit à une récompense spéciale équitable fixée par le chef du département. (14)
 3 Par accord écrit, l’Etat peut se réserver un droit sur les inventions qu’un membre du personnel a faites dans l’exercice de son activité au service de l’Etat, mais en dehors de
 l’exécution de son cahier des charges.
-4 L’auteur de l’invention visée à l’alinéa 3 en informe par écrit l’office du personnel; celui-ci fait savoir par écrit dans les 6 mois s’il entend acquérir l’invention ou la lui laisser.
-5 Lorsque le Conseil d’Etat acquiert une invention conformément à l’alinéa 4, il verse à son auteur une rétribution spéciale équitable compte tenu de toutes les circonstances,
-notamment de la valeur économique de l’invention, de la collaboration de l’Etat et des membres de son personnel, de l’usage qui a été fait de ses installations ainsi que des dépenses
-de l’inventeur.
+4 L'auteur de l'invention visée à l'alinéa 3 en informe par écrit le chef du département; celui-ci fait savoir par écrit dans les 6 mois si l'Etat entend acquérir l'invention ou la lui laisser.
+
+(14)
+
+5 Lorsque l'Etat acquiert une invention conformément à l'alinéa 4, il verse à son auteur une rétribution spéciale équitable compte tenu de toutes les circonstances, notamment de la
+valeur économique de l'invention, de la collaboration de l'Etat et des membres de son personnel, de l'usage qui a été fait de ses installations ainsi que des dépenses de l'inventeur. (14)
 Art. 16 Suggestions
 1 Tout membre du personnel est invité à formuler des suggestions en vue d’améliorations organiques, techniques ou économiques.
-2 Les suggestions originales, présentant des avantages durables pour un service, donnent lieu à une prime équitable fixée par le Conseil d’Etat.
-3 Les suggestions doivent être formulées par écrit auprès de l’office du personnel.
+2 Les suggestions originales, présentant des avantages durables pour un service, donnent lieu à une prime équitable fixée par le chef du département. (14)
+3 Les suggestions doivent être formulées par écrit auprès du secrétaire général, respectivement du directeur général. (14)
 Art. 17 Dossier administratif
 1 Tout membre du personnel peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé fonctionnaire ou fait acte
 de candidature à un autre poste de l’administration.
@@ -167,6 +178,7 @@ Art. 22 Exécution du travail
 de perfectionnement prévus à l’article 12.
 Art. 23 Devoirs d’autorité
 Les membres du personnel chargés de fonctions d’autorité sont tenus, en outre :
+
 a) d’organiser le travail de leur service;
 b) de diriger leurs subordonnés, d’en coordonner et contrôler l’activité;
 c) de veiller à la réalisation des tâches incombant à leur service;
@@ -177,7 +189,6 @@ Art. 23A(13) Utilisation des ressources informatiques
 1 Le personnel de la fonction publique qui dispose de l'accès à un poste de travail informatique, à Internet ou à un compte de messagerie électronique doit utiliser ces ressources
 informatiques à des fins professionnelles.
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
-
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
 décence.
 3 Toute propagande politique ou religieuse est interdite.
@@ -188,9 +199,9 @@ mesures respectent, dans toute la mesure du possible, la sphère privée des mem
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives.
 Art. 24 Absences
 1 Un membre du personnel empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
-2 Tout accident doit être signalé dans le plus bref délai à l’office des assurances de l’Etat.
+2 Tout accident doit être signalé dans le plus bref délai au service des assurances de l'Etat. (14)
 3 La production d’un certificat médical peut être exigée.
-4 L’office du personnel effectue le contrôle des absences sur la base des rapports de service ou d’enquêtes particulières.
+4 Le secrétaire général, respectivement le directeur général, effectue le contrôle des absences sur la base des rapports de service ou d'enquêtes particulières. (14)
 Art. 25 Interdiction d’accepter des dons
 Il est interdit aux membres du personnel de solliciter ou d’accepter pour eux-mêmes, ou pour autrui, des dons ou d’autres avantages en raison de leur situation officielle.
 Art. 26 Obligation de garder le secret
@@ -218,10 +229,10 @@ Art. 28 Réductions
 2 En cas d’absence pour cause de service militaire, de service civil, de maladie ou d’accident non professionnel, le droit aux vacances annuelles est réduit proportionnellement après 5
 mois d’absence. Il s’éteint après une année d’absence.
 Art. 29 Dates et plans
-1 Les chefs des départements fixent les dates des vacances annuelles des secrétaires généraux et des chefs de service.
+1 Le chef du département fixe les dates des vacances annuelles du secrétaire général et des directeurs généraux. (14)
 2 Les chefs de services établissent avant le 1 er avril le plan des vacances de leurs collaborateurs.
-3 Ce plan de vacances est adressé au secrétaire général pour approbation par le chef du département intéressé. Il peut être ultérieurement modifié si les besoins du service le
-permettent ou l’exigent.
+3 Ce plan de vacances est adressé au secrétaire général, respectivement au directeur général, pour approbation. Il peut être ultérieurement modifié si les besoins du service le
+permettent ou l'exigent.(14)
 4 Les vacances annuelles sont prises en une seule fois lorsque les conditions du service le permettent; elles peuvent toutefois être fractionnées en plusieurs périodes et à condition que
 l’une d’elles représente au moins 3 semaines. En cas de nécessité, un étalement des vacances et une rotation entre les collaborateurs sont organisés.
 5 Les vacances doivent être prises en totalité dans l’année pour laquelle elles sont accordées, à moins que les besoins du service ne le permettent pas; dans ce cas, le report ne peut
@@ -269,13 +280,10 @@ c)
 naissance d’un enfant
 
 5
-jours (4)
 
 d)
 
 dècès du conjoint ou partenaire enregistré
-
-5
 
 e)
 
@@ -336,6 +344,8 @@ n)
 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
 obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
 
+jours (4)
+5
 jours (9)
 
 jours (9)
@@ -368,15 +378,15 @@ Art. 35 Congés syndicaux
 professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par ces organisations.
 2 Les membres du personnel qui entendent bénéficier de ces congés doivent transmettre leur demande, par voie de service, au secrétaire général de leur département au moins un
 mois à l’avance, sauf cas d’urgence.
-Art. 36(4) Congés extraordinaires
-Le chef ou la cheffe du département peut accorder aux membres du personnel qui lui sont subordonnés un congé extraordinaire, sans traitement, n’excédant pas 3 mois.
+Art. 36(14) Congés extraordinaires
+Un congé extraordinaire, sans traitement, n'excédant pas 3 mois peut être accordé.
 Art. 37 Congés sans salaire d’un an
-1 Le Conseil d’Etat peut, si la bonne marche du service le permet et sur préavis du département, accorder à tout fonctionnaire, nommé depuis 1 an au moins, un congé sans traitement
-d’une durée d’une année, renouvelable trois fois au cours d’une carrière et à des intervalles de 4 ans au minimum.
+1 Si la bonne marche du service le permet, un congé sans traitement d'une durée d'une année, renouvelable trois fois au cours d'une carrière et à des intervalles de 4 ans au minimum,
+peut être accordé par le secrétaire général, respectivement le directeur général, à tout fonctionnaire nommé depuis 1 an au moins.(14)
 2 La demande de congé doit être présentée 6 mois d’avance, par la voie hiérarchique, sauf cas d’urgence.
 3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités, la progression de la prime de fidélité et du droit aux vacances sont interrompues. Elles
 reprennent dès leur retour en fonction.
-4 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d’activité rémunérée de nature concurrente sans l’accord du Conseil d’Etat.
+4 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord du chef du département. (14)
 5 A l’expiration du congé, le droit au travail est garanti. Il ne comprend pas la réintégration dans le poste occupé précédemment.
 6 Les membres du personnel qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction.
 
@@ -394,17 +404,17 @@ Chapitre II Traitements
 Art. 40 Compensation
 L’Etat ne peut compenser le traitement avec une créance contre le membre du personnel que dans la mesure où le traitement est saisissable; toutefois, les créances dérivant d’un
 dommage causé intentionnellement peuvent être compensées sans restriction.
+
 Art. 41 Service obligatoire
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoires, le membre du personnel de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l’école de recrues.
-3 Le Conseil d’Etat peut réduire ou supprimer le traitement lorsque le membre du personnel accomplit un service volontaire ou subit une peine d’arrêts en dehors du service, ou si l’Etat
-devait être mis abusivement à contribution en payant le traitement entier.
+3 Le chef du département peut réduire ou supprimer le traitement lorsque le membre du personnel accomplit un service volontaire ou subit une peine d'arrêts en dehors du service, ou
+si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(14)
 4 Durant une période d’avancement le membre du personnel a droit à la totalité de son traitement. Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins 2 ans après
 cette période.
 
 Chapitre III Assurances
-
 Art. 42(7)
 Art. 43 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
@@ -430,7 +440,7 @@ Art. 45 Conditions
 1 Peut être nommée fonctionnaire, toute personne définie à l’article 5 de la loi et qui remplit les conditions suivantes :
 a) avoir, en règle générale, occupé un emploi au sein de l'administration cantonale durant 2 ans et avoir accompli à satisfaction les tâches qui lui incombaient à ce titre; (10)
 b) être capable d’exercer ses droits civils;
-c) être, en principe, domiciliée dans le canton au sens de l’article 15 de la loi.
+c) être, si la fonction occupée ou un intérêt public le commande, domiciliée dans le canton. (14)
 2 Tout fonctionnaire peut, avec motifs à l’appui, demander son transfert dans un autre service de l’administration. Les dispositions relatives à la mise au concours des fonctions
 permanentes restent réservées.
 3 Le fonctionnaire peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la mesure où l’activité exigée de lui est en rapport avec ses aptitudes, ses
@@ -453,43 +463,39 @@ autant qu’un poste soit disponible au sein de l’administration et que l’in
 7 Le service des ressources humaines du département, agissant d’entente avec l’office du personnel de l’Etat, est l’organe responsable.
 
 Chapitre II Nomination
-Art. 47 Procédure
-1 La demande de nomination est soumise au Conseil d’Etat par le chef du département dont dépend le service dans lequel l’intéressé travaille.
-2 La nomination intervient au terme d'une période probatoire de 2 ans, sous réserve de prolongation de cette dernière. (10)
-3 La nomination peut cependant être proposée ou sollicitée en tout temps dès le début de l’engagement au service de l’Etat.
-4 L’auxiliaire ayant occupé un poste sans interruption depuis 3 ans peut également être nommé.
-5 Si la demande est agréée, le Conseil d’Etat prend un arrêté de nomination.
-6 Si la demande est refusée, le Conseil d’Etat en informe l’intéressé.
-Art. 48 Arrêté de nomination
-1 L’arrêté de nomination mentionne notamment :
+Art. 47(14) Procédure
+1 La nomination intervient au terme d'une période probatoire de 2 ans, sous réserve de prolongation de cette dernière.
+2 La nomination peut cependant être proposée ou sollicitée en tout temps dès le début de l'engagement au service de l'Etat.
+3 L'auxiliaire ayant occupé un poste sans interruption depuis 3 ans peut également être nommé.
+4 La décision de nomination fait l'objet d'une lettre à l'intéressé.
+Art. 48(14) Lettre de nomination
+1 La lettre de nomination mentionne notamment :
 a) la fonction occupée par le fonctionnaire;
-b) le taux d’activité;
+b) le taux d'activité;
 c) la classe et le traitement correspondant.
-2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'un nouvel arrêté du Conseil d'Etat. (8)
-Art. 49 Remise de l’arrêté de nomination
-Chaque fonctionnaire reçoit au moment de sa nomination une copie certifiée conforme de l’arrêté de nomination du Conseil d’Etat .
+2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre du chef du département pour les lettres a et c, du secrétaire général, respectivement
+du directeur général, avec accord du secrétaire général, lorsque cet accord est exigé par le chef du département, pour la lettre b.
+Art. 49(14)
 
 Chapitre III Mise au concours des fonctions permanentes
 Art. 50 Ouverture d’inscription
 1 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration.
-2 Le Conseil d’Etat, ou le chef du département intéressé, peut aussi ouvrir une inscription publique.
-3 Lors de toute inscription, le Conseil d’Etat, ou le chef du département intéressé, peut pressentir la candidature d’une personne qu’il estime avoir la qualification requise pour occuper
-le poste.
-4 L’office du personnel prend toutes les mesures pour la publication des inscriptions internes ou publiques; cette publication doit permettre au candidat de prendre connaissance du
-cahier des charges de la fonction, de son classement dans l’échelle des traitements et de toutes conditions d’accès à la fonction fixées par le Conseil d’Etat ou le chef du département
-intéressé.
+2 Une inscription publique peut aussi être ouverte. (14)
+3 Lors de toute inscription, le chef du département peut pressentir la candidature d'une personne qu'il estime avoir la qualification requise pour occuper le poste. (14)
+
+4 L'office du personnel prend toutes les mesures pour la publication des inscriptions internes ou publiques; cette publication doit permettre au candidat de prendre connaissance du
+cahier des charges de la fonction, de son classement dans l'échelle des traitements et de toutes conditions d'accès à la fonction.(14)
 Art. 51 Concours
 1 Un concours ou des examens auxquels la totalité ou une partie seulement des candidats inscrits sont appelés peuvent être organisés même après la clôture de l’inscription. Si de tels
 examens ont lieu, les candidats qui y sont soumis sont informés des résultats et peuvent demander à consulter leurs travaux annotés.
 2 L’office du personnel organise ces concours en collaboration avec les départements intéressés. Il peut déléguer cette compétence à une commission d’experts.
-
 Art. 52 Choix
 1 A compétences et qualités égales, la préférence est donnée aux candidats qui sont déjà fonctionnaires ou employés.
-2 Les candidats sont informés de la décision du Conseil d’Etat ou du chef du département intéressé.
+2 Les candidats sont informés de la décision. (14)
 
 Chapitre IV Traitement
 Art. 53 Principe
-1 Le traitement du fonctionnaire est fixé par le Conseil d’Etat dans les limites des lois et règlements.
+1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (14)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
 Art. 54 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
@@ -507,8 +513,7 @@ Art. 55 Conditions
 1 Peut être engagée comme employé, toute personne définie à l’article 6 de la loi et qui remplit les conditions suivantes :
 a) avoir 18 ans révolus;
 b) être capable, en règle générale, d’exercer ses droits civils;
-c) être, en principe, domiciliée dans le canton au sens de l’article 15 de la loi. L’office du personnel et les services administratifs et financiers du département de l’instruction
-publique peuvent accorder des dérogations.
+c) être, si la fonction à occuper ou un intérêt public le commande, domiciliée dans le canton. (14)
 Affectation
 
 2 Tout employé peut, avec motifs à l’appui, demander son transfert dans un autre service de l’administration. Les dispositions relatives à la mise au concours des fonctions
@@ -517,11 +522,11 @@ permanentes restent réservées.
 connaissances professionnelles et sa situation.
 
 Chapitre II Engagement
-Art. 56 Engagement
-L’engagement fait l’objet d’une lettre de l’office du personnel ou des services administratifs et financiers du département de l’instruction publique qui mentionne notamment :
-a) la fonction occupée par l’employé;
-b) le taux d’activité;
-c) l’indication du traitement et, éventuellement, des indemnités spéciales qui sont attribuées;
+Art. 56(14) Engagement
+L'engagement fait l'objet d'une lettre qui mentionne notamment :
+a) la fonction occupée par l'employé;
+b) le taux d'activité;
+c) l'indication du traitement et, éventuellement, des indemnités spéciales qui sont attribuées;
 d) la durée des vacances;
 e) les délais de congé.
 Art. 57 Période d’essai
@@ -529,17 +534,15 @@ Tout employé est soumis à une période d’essai de 3 mois.
 
 Chapitre III Traitement
 Art. 58 Principe
-1 Le traitement de l’employé est fixé par l’office du personnel d’entente avec le département intéressé, ou les services administratifs et financiers du département de l’instruction
-publique conformément aux dispositions applicables aux fonctionnaires.
+1 Le traitement de l'employé est fixé conformément aux dispositions applicables aux fonctionnaires. (14)
 2 L’employé a droit à son traitement dès le jour où il occupe son emploi et jusqu’au jour où il cesse de l’occuper pour cause de démission ou pour toute autre cause.
 Art. 59 Absence pour cause de maladie ou d’accident
 1 Pendant la première année de service, le traitement est :
 a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
-1° 2 semaines de travail durant les 3 premiers mois;
+1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
 b) supprimé après 3 mois d’absence continue ou discontinue.
-2 L’office du personnel ou les services administratifs et financiers du département de l’instruction publique peut, sur proposition des supérieurs directs, réduire ou supprimer le
-traitement en cas d’abus ou lorsque la maladie est due à une faute grave de l’employé.
+2 En cas d'abus ou lorsque la maladie est due à une faute grave de l'employé, le traitement peut être réduit ou supprimé. (14)
 3 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
 
 Titre VIII Dispositions particulières aux auxiliaires
@@ -548,25 +551,22 @@ Art. 60 Conditions
 1 Peut être engagée comme auxiliaire, toute personne définie à l’article 7 de la loi et, pour les personnes majeures, capable, en règle générale, d’exercer ses droits civils.
 2 L’engagement d’un mineur est soumis à l’accord écrit de ses parents ou de son représentant légal.
 3 L’engagement d’une personne sous patronage est possible avec l’accord écrit de l’autorité de patronage.
-Art. 61 Autorités d’engagement
-L’engagement d’un auxiliaire est du ressort de l’office du personnel, agissant d’entente avec le département intéressé, ou des services administratifs et financiers du département de
-l’instruction publique.
-Art. 62 Engagement
-L’engagement dont la durée excède une semaine fait l’objet d’une lettre de l’office du personnel ou des services administratifs et financiers du département de l’instruction publique qui
-mentionne notamment :
-a) l’indication du service auquel l’auxiliaire est affecté;
-b) la durée de l’engagement et, s’il y a lieu, du temps d’essai;
-c) le taux d’activité;
+Art. 61(14)
+Art. 62(14) Engagement
+L'engagement dont la durée excède une semaine fait l'objet d'une lettre qui mentionne notamment :
+a) l'indication du service auquel l'auxiliaire est affecté;
+b) la durée de l'engagement et, s'il y a lieu, du temps d'essai;
+c) le taux d'activité;
 d) le montant du salaire;
-e) si l’engagement est de durée indéterminée, les délais de congé.
+e) si l'engagement est de durée indéterminée, les délais de congé.
 
 Chapitre II Rémunération
 Art. 63 Rémunération
 1 Le salaire de l’auxiliaire est fixé au mois, à défaut à la journée ou à l’heure.
+
 2 Il n’est dû que pour autant que l’auxiliaire soit présent à son travail et est supprimé en cas d’absence.
 3 Le barème des salaires est fixé par l’office du personnel.
 Art. 64 Absences
-
 1 En cas d’absence pour cause de maladie ou d’accident, attestée par un certificat médical, ou pour cause de service militaire, de service civil, ou de protection civile, seul l’auxiliaire
 exerçant une activité régulière faisant l’objet d’une rétribution mensuelle a droit à une indemnité remplaçant le salaire.
 2 Dans ce cas, les articles 41 et 59 s’appliquent.
@@ -615,20 +615,20 @@ Art. 75 Durée
 1 La durée du stage est de 6 mois à 2 ans au maximum.
 2 Elle est fixée au début du stage par l’office du personnel qui, dans des cas spéciaux, peut la prolonger ou l’abréger sur préavis du directeur de stage.
 3 En principe, le stagiaire doit tout son temps à l’Etat.
-Art. 76 Engagement
-L’engagement fait l’objet d’une lettre de l’office du personnel ou des services administratifs et financiers du département de l’instruction publique qui mentionne notamment :
+Art. 76(14) Engagement
+L'engagement fait l'objet d'une lettre de l'office du personnel qui mentionne notamment :
 a) le genre de formation à acquérir;
 b) la durée du stage;
 c) la désignation du directeur de stage;
-d) le cas échéant, le montant de l’indemnité;
+d) le cas échéant, le montant de l'indemnité;
 e) la durée des vacances;
 f) les délais de congé.
 
 Chapitre II Organisation
 Art. 77 Organisation
 1 Le genre de formation et le programme du stage sont déterminés par l’office du personnel, d’entente avec le directeur du stage.
-2 Dans la mesure du possible, le stage est organisé de façon à permettre au stagiaire de se présenter aux examens de fin de formation prévus à l'article 33 de la loi fédérale sur la
-formation professionnelle, du 13 décembre 2002.(12)
+2 Dans la mesure du possible, le stage est organisé de façon à permettre au stagiaire de se présenter aux examens de fin d'apprentissage prévus par la loi fédérale sur la formation
+professionnelle, du 13 décembre 2002.(14)
 3 A l’exception des cas où la formation à acquérir est très spécialisée, le stage s’effectue successivement dans plusieurs services de l’administration.
 Art. 78 Surveillance
 1 L’office du personnel surveille l’accomplissement du stage et désigne pour chaque stagiaire un directeur de stage.
@@ -639,6 +639,7 @@ Art. 79 Directeur de stage
 stagiaire.
 
 Chapitre III Indemnités
+
 Art. 80 Principe
 1 L’indemnité mensuelle du stagiaire est fixée par l’office du personnel.
 2 Le stagiaire a droit à son indemnité dès le jour où il occupe sa fonction et jusqu’au jour où, pour toute raison, il cesse de l’occuper.
@@ -659,19 +660,19 @@ Peut être engagée comme agent spécialisé toute personne, définie à l’art
 Art. 84 Durée
 1 L’agent spécialisé peut être engagé pour une durée de 4 ans au maximum.
 2 L’engagement est renouvelable, la durée totale ne pouvant toutefois excéder 8 ans.
-Art. 85 Engagement
-L’engagement fait l’objet d’une lettre du Conseil d’Etat qui mentionne notamment :
+Art. 85(14) Engagement
+L'engagement fait l'objet d'une lettre qui mentionne notamment :
 a) la description de la mission;
-b) la durée de l’engagement;
-c) le taux d’activité;
-d) la mention du département dont relève l’agent spécialisé et de sa subordination hiérarchique;
+b) la durée de l'engagement;
+c) le taux d'activité;
+d) la mention du département dont relève l'agent spécialisé et de sa subordination hiérarchique;
 e) le montant du traitement;
 f) la durée de ses vacances annuelles;
-g) si l’engagement est de durée indéterminée, le délai de congé.
+g) si l'engagement est de durée indéterminée, le délai de congé.
 
 Chapitre II Traitement
 Art. 86 Principe
-1 Le traitement de l’agent spécialisé est fixé par le Conseil d’Etat, sous réserve des compétences du Grand Conseil à l’occasion du vote du budget.
+1 Le traitement de l'agent spécialisé est fixé sous réserve des compétences du Grand Conseil à l'occasion du vote du budget. (14)
 2 L’agent spécialisé a droit à son traitement dès le jour où il occupe sa fonction, jusqu’au jour où il cesse de l’occuper.
 Art. 87 Absence pour cause de maladie ou d’accident
 1 Pendant la première année de service, le traitement de l’agent spécialisé est :
@@ -715,8 +716,11 @@ groupements.
 de ses membres. (3)
 
 Titre XIII Dispositions finales et transitoires
-Art. 93 Chancellerie d’Etat
-La chancellerie d’Etat est assimilée à un département au sens du présent règlement.
+Art. 93(14) Chancellerie d'Etat et autres autorités
+1 La chancellerie d'Etat est assimilée à un département au sens du présent règlement.
+2 Le bureau du Grand Conseil exerce les compétences d'un conseiller d'Etat au sens du présent règlement.
+3 La commission de gestion du pouvoir judiciaire exerce les compétences d'un conseiller d'Etat au sens du présent règlement.
+
 Art. 94 Clause abrogatoire
 Le règlement d’application de la loi générale relative au personnel de l’administration cantonale, du 7 décembre 1987, est abrogé.
 Art. 95 Entrée en vigueur
@@ -771,9 +775,11 @@ vigueur
 
 17.03.2008
 23.07.2008
+23.07.2008
 
 01.04.2008
 31.07.2008
+01.10.2008
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -792,9 +798,11 @@ a. : 34/2c
 8. n.t. : 48/2
 9. n.t. : 33/1a, 33/1b, 33/1d, 33/1g, 33/1h, 33/1n
 10. n.t. : 45/1a, 47/2
-11. n. : (d. : 44
+11. n. : (d. : 44 >> 44A) 44, 46A;
 n.t. : chap. IV du titre V
 12. n.t. : 66/1, 77/2
 13. n. : 23A
-
-44A) 44, 46A;
+14. n. : 1A;
+n.t. : 9/1, 11/1, 15/2, 15/4, 15/5, 16/2, 16/3, 24/2, 24/4, 29/1, 29/3, 36, 37/1, 37/4, 41/3, 45/1c, 47, 48, 50/2, 50/3, 50/4, 52/2, 53/1, 55/1c, 56, 58/1, 59/2, 62, 76, 77/2,
+85, 86/1, 93;
+a. : 49, 61
