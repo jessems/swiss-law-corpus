@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "432.11"
 title: "Archivgesetz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/122349/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/122352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22074"
 format: "pdf"
 ---
@@ -18,38 +18,38 @@ Archivgesetz
 § 1. Dieses Gesetz regelt die Übergabe von Akten der öffent- Gegenstand
 lichen Organe an die Archive, die Archivierung, den Datenschutz im
 Archivbereich und die Organisation des Archivwesens.
-§ 2. Öffentliche Organe sind die Behörden und Amtsstellen des Begriffe
-Kantons und der Gemeinden, andere öffentliche Einrichtungen sowie a) Öffentliche
+§ 2. 1 Öffentliche Organe sind die Behörden und Amtsstellen des Begriffe
+Kantons und der Gemeinden, andere öffentliche Einrichtungen sowie a. Öffentliche
 natürliche und juristische Personen des Zivilrechts, soweit sie mit Organe
 öffentlichen Aufgaben betraut sind.
-Die Zürcher Kantonalbank untersteht diesem Gesetz nicht.
-§ 3. Akten sind schriftliche, elektronische und andere Aufzeich- b) Akten
+2 Die Zürcher Kantonalbank untersteht diesem Gesetz nicht.
+§ 3. Akten sind schriftliche, elektronische und andere Aufzeich- b. Akten
 nungen der öffentlichen Organe sowie ergänzende Unterlagen.
-§ 4. Archive sind Einrichtungen zur Bewahrung, Erschliessung c) Archive
+§ 4. Archive sind Einrichtungen zur Bewahrung, Erschliessung c. Archive
 und Vermittlung einer dauerhaften dokumentarischen Überlieferung,
 welche rechtlichen, administrativen, kulturellen und wissenschaftlichen Zwecken dient.
-§ 5. Das Staatsarchiv ist das zentrale Archiv des Kantons und Archivorganisation
+§ 5. 1 Das Staatsarchiv ist das zentrale Archiv des Kantons und Archivorganisation
 seiner Rechtsvorgänger.
-Es berät die öffentlichen Organe und übt die fachliche Aufsicht a) Staatsarchiv
+2 Es berät die öffentlichen Organe und übt die fachliche Aufsicht a. Staatsarchiv
 über die andern Archive aus.
-§ 6. Die Gerichte, Notariate, Bezirke, Gemeinden, staatlich aner- b) Andere
-kannten Kirchen und selbständigen Anstalten führen eigene Archive. Archive
-Die älteren Archivteile der Gerichte, Notariate und Bezirke werden im Staatsarchiv aufbewahrt.
-Der Regierungsrat kann andern öffentlichen Organen die Führung
-von Archiven bewilligen oder sie dazu verpflichten.
-§ 7. Die Akten werden zunächst von den öffentlichen Organen Aktenablage bei
+§ 6. 1 Die Gerichte, Notariate, Bezirke, Gemeinden, staatlich b. Andere
+anerkannten Kirchen und selbständigen Anstalten führen eigene Archive
+Archive.
+2 Die älteren Archivteile der Gerichte, Notariate und Bezirke
+werden im Staatsarchiv aufbewahrt.
+3 Der Regierungsrat kann andern öffentlichen Organen die Führung von Archiven bewilligen oder sie dazu verpflichten.
+§ 7. 1 Die Akten werden zunächst von den öffentlichen Organen Aktenablage bei
 den öffentlichen
 verwaltet.
 Organen
-Das Staatsarchiv unterstützt die öffentlichen Organe bei der Organisation ihrer Aktenablage.
-§ 8. Die öffentlichen Organe im Zuständigkeitsbereich des AktenüberStaatsarchivs, der Stadtarchive von Zürich und Winterthur und der üb- nahme durch
+2 Das Staatsarchiv unterstützt die öffentlichen Organe bei der
+Organisation ihrer Aktenablage.
+§ 8. 1 Die öffentlichen Organe im Zuständigkeitsbereich des Staats- Aktenüberarchivs, der Stadtarchive von Zürich und Winterthur und der übrigen nahme durch
 mit
-rigen Archive mit Fachpersonal bieten ihre Akten mit den Registern Archive
+Archive mit Fachpersonal bieten ihre Akten mit den Registern diesen Archive
 Fachpersonal
-diesen Archiven zur Übernahme an, wenn sie die Akten nicht mehr
-benötigen, in der Regel aber spätestens 30 Jahre nach ihrer Anlage.
-
-1.4.00 - 28
+Archiven zur Übernahme an, wenn sie die Akten nicht mehr benötigen, in der Regel aber spätestens 10 Jahre danach.5
+1. 10. 08 - 62
 
 1
 
@@ -57,39 +57,43 @@ benötigen, in der Regel aber spätestens 30 Jahre nach ihrer Anlage.
 
 Archivgesetz
 
-Über Akten, welche die Archive nicht übernehmen, verfügen die
+2 Über Akten, welche die Archive nicht übernehmen, verfügen die
 Organe gemäss den für sie geltenden Vorschriften.
-Das Archiv trägt bei der Auswahl der Bedeutung der Akten und
+3 Das Archiv trägt bei der Auswahl der Bedeutung der Akten und
 den Abgabebedürfnissen der öffentlichen Organe Rechnung.
+
 Aktenabgabe
 an Archive ohne
 Fachpersonal
 
-§ 9. Die andern öffentlichen Organe legen ihre Akten in eigenen
-Archiven ab, wenn sie jene nur noch ausnahmsweise brauchen. § 8
-Abs. 2 und 3 gilt sinngemäss.
+§ 9.5 Die anderen öffentlichen Organe legen ihre Akten in eigenen Archiven ab, wenn sie jene nur noch ausnahmsweise brauchen, in
+der Regel aber spätestens 10 Jahre danach. § 8 Abs. 2 und 3 gilt sinngemäss.
+
+Einsichtnahme
+
+§ 10.5 1 Die Einsichtnahme in die Archivbestände richtet sich
+nach den Bestimmungen des Gesetzes über die Information und den
+Datenschutz2.
+2 Informationen, die nach dem Gesetz über die Information und
+den Datenschutz2 zugänglich sind, bleiben es auch nach ihrer Archivierung.
 
 Schutzfristen
-a) Grundsatz
 
-§ 10. Für Akten in den Archiven gelten Amtsgeheimnis und Datenschutz während einer Schutzfrist von 30 Jahren, von ihrer Anlage
-an gerechnet. Für Akten mit Personendaten beträgt diese Schutzfrist
-30 Jahre seit dem Tod der Betroffenen und, falls der Tod ungewiss ist,
-100 Jahre seit ihrer Geburt.
-Während der Schutzfrist können die öffentlichen Organe aus wichtigen Gründen die Akteneinsicht bewilligen.
-
-b) Ablauf der
-Schutzfrist
-
-§ 11. Nach Ablauf der Schutzfrist können die Akten in den Archiven im Rahmen der Benützungsbestimmungen eingesehen werden.
+§ 11.5 1 Für archivierte Akten, die Personendaten verstorbener
+Personen enthalten, gilt eine Schutzfrist von 30 Jahren seit dem Tod
+der Betroffenen und, falls der Tod ungewiss ist, 100 Jahre seit ihrer
+Geburt.
+2 Während der Schutzfristen können die öffentlichen Organe aus
+wichtigen Gründen die Akteneinsicht bewilligen.
 § 12. Jedes Archiv hat eine verantwortliche Leitung.
 
 Leitung
 Aufbewahrung
 
-§ 13. Die Archive unterhalten die Akten sorgfältig, fachgerecht
-und reproduzierbar, sie sichern sie gegen Verderb und Verlust und führen über sie ausführliche Verzeichnisse.
-Die Ausleihe an Private ist grundsätzlich untersagt.
+§ 13. 1 Die Archive unterhalten die Akten sorgfältig, fachgerecht
+und reproduzierbar, sie sichern sie gegen Verderb und Verlust und
+führen über sie ausführliche Verzeichnisse.
+2 Die Ausleihe an Private ist grundsätzlich untersagt.
 
 Vernichtung
 
@@ -111,41 +115,41 @@ Ausführungsbestimmungen
 § 17. Der Regierungsrat und die kantonalen Gerichte erlassen
 Ausführungsbestimmungen, welche sie, soweit erforderlich, aufeinander abstimmen.
 
-Besondere
-Anordnungen
-
-§ 18. Der Regierungsrat und die kantonalen Gerichte können
-a) aus wichtigen Gründen für einzelne Aktengruppen die Schutzfrist
-nach § 10 verkürzen oder verlängern sowie ein teilweises Einsichtsrecht gewähren oder das vorgesehene Einsichtsrecht beschränken;
-
 2
 
 Archivgesetz
 
 432.11
 
-b) einzelne Aktengruppen aus wichtigen Gründen von der Anbietungs- oder Ablieferungspflicht nach §§ 8 und 9 ausnehmen oder
-die Fristen ändern;
-c) die Hinterlegung wichtiger, aber gefährdeter oder mangelhaft erschlossener Akten aus andern Archiven im Staatsarchiv anordnen.
-§ 19. Der Regierungsrat bestellt eine beratende Archivkommis- Archivsion, in der die interessierten Einrichtungen und Personenkreise ver- kommission
-treten sind.
-§ 20. Die nachstehend genannten Gesetze werden wie folgt ge- Änderungen
+§ 18. Der Regierungsrat und die kantonalen Gerichte können
+Besondere
+a.5 aus wichtigen Gründen für einzelne Aktengruppen die Schutzfrist Anordnungen
+nach § 11 verkürzen oder verlängern sowie ein teilweises Einsichtsrecht gewähren oder das vorgesehene Einsichtsrecht beschränken,
+b. einzelne Aktengruppen aus wichtigen Gründen von der Anbietungsoder Ablieferungspflicht nach §§ 8 und 9 ausnehmen oder die Fristen ändern,
+c. die Hinterlegung wichtiger, aber gefährdeter oder mangelhaft
+erschlossener Akten aus andern Archiven im Staatsarchiv anordnen.
+§ 19. Der Regierungsrat bestellt eine beratende Archivkommis- Archivsion, in der die interessierten Einrichtungen und Personenkreise kommission
+vertreten sind.
+§ 20. Die nachstehend genannten Gesetze werden wie folgt Änderungen
 bisherigen
-ändert: . . .2
+geändert: . . .3
 Rechts
 
-§ 21. Dieses Gesetz untersteht der Volksabstimmung.
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens3.
+§ 21. 1 Dieses Gesetz untersteht der Volksabstimmung.
+2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens4.
 
 Inkrafttreten
 
 1
 
 OS 53, 267.
-Text siehe OS 53, 269.
-3 In Kraft seit 1. Januar 1999 (OS 54, 912).
+LS 170.4.
+3 Text siehe OS 53, 269.
+4 In Kraft seit 1. Januar 1999 (OS 54, 912).
+5 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
+317).
 2
 
-1.4.00 - 28
+1. 10. 08 - 62
 
 3
