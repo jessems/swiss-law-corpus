@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.05"
 title: "Règlement d'exécution sur l'interdiction des chiens dangereux"
 lang: "fr"
-version: "2008-02-25"
-source: "https://www.lexfind.ch/tolv/179251/fr"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/179252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31788"
 format: "pdf"
 ---
@@ -70,8 +70,13 @@ autorisation et intervention.
 Art. 8 Entrée en vigueur
 Le présent règlement entre en vigueur le 25 février 2008.
 Art. 9 Dispositions transitoires
-Les détenteurs de chiens appartenant à des races dites d'attaque au sens de l'article 4, alinéa 2, lettre a, du présent règlement doivent obtenir une carte d'autorisation de détention et
+1 Les détenteurs de chiens appartenant à des races dites d'attaque au sens de l'article 4, alinéa 2, lettre a, du présent règlement doivent obtenir une carte d'autorisation de détention et
 faire castrer/stériliser leur animal dans le délai d'une année dès l'entrée en vigueur du présent règlement.
+Modification du 15 septembre 2008
+
+2 Dès le 1 er octobre 2008, l'importation, la détention, la reproduction et l'élevage des chiens appartenant aux races dites Dogue de Bordeaux, Bullmastiff et Thaï Ridgeback Dog sont
+interdits sur le territoire du canton. Les chiens se trouvant légalement sur le territoire du canton au moment de l'entrée en vigueur doivent obtenir une carte d'autorisation de détention et
+être castrés/stérilisés dans le délai d'une année. Leurs détenteurs sont immédiatement soumis aux autres obligations définies à l'article 5 du présent règlement.(1)
 
 RSG
 
@@ -81,10 +86,17 @@ M 3 45.05
 
 R d’exécution sur l’interdiction des chiens dangereux
 
-Modification : néant
-
 Date d'adoption
-23.04.2008
 
 Entrée en vigueur
+
+23.04.2008
+
 25.02.2008
+
+15.09.2008
+
+01.10.2008
+
+Modification :
+1. n. : 9/2
