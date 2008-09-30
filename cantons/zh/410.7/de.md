@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.7"
 title: "Verordnung über Datenbearbeitung im Bildungsbereich"
 lang: "de"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/128929/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/128932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22970"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ daten
 aufgeführt.
 2 Drei Wochen nach Beginn des Schuljahres sind die Daten für die
 Haupterhebung der Bildungsstatistik zu aktualisieren.
-§ 3. Bei der Weitergabe von Daten an die in Anhang 1 aufgeführ- Bekanntgabe
+§ 3.4 Bei der Weitergabe von Daten an die in Anhang 1 aufgeführ- Bekanntgabe
 ten regelmässigen Datenempfänger kann auf die Prüfung von deren von Daten
-Berechtigung im Sinne von § 8 Datenschutzgesetz2 verzichtet werden.
+Berechtigung im Sinne von §§ 16 und 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 20072 verzichtet werden.
 § 4. 1 Die Bildungsdirektion führt eine Bildungsstatistik.
 Bildungs2 Die in § 1 genannten Bildungsinstitutionen liefern der mit der statistik
 Führung der Bildungsstatistik betrauten Stelle auf Anfrage die im
@@ -43,7 +43,7 @@ definitivem Ausscheiden aus dem Schuldienst aufgehoben.
 5 Die Verwendung von Ausbildungsverlaufsdaten aus der Bildungsstatistik im Rahmen der Qualifikation von einzelnen Lehrpersonen ist
 untersagt.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 1
 
@@ -58,9 +58,11 @@ Inkrafttreten
 1
 
 OS 55, 346.
-LS 236.1.
+LS 170.4.
 3 Fassung gemäss RRB vom 6. Juni 2007 (OS 62, 175; ABl 2007, 1019). In Kraft
 seit 20. August 2007.
+4 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 333; ABl 2008, 916). In Kraft
+seit 1. Oktober 2008.
 2
 
 2
@@ -151,8 +153,6 @@ x
 x
 
 x
-
-x
 x
 
 x
@@ -217,6 +217,8 @@ Ausbildung, Weiterbildung)
 x
 
 x
+
+x
 x
 x
 x
@@ -227,7 +229,7 @@ Schulorganisatorische Angaben:
 2. Raumdaten
 
 * Nur Daten über Lernende und Lehrpersonen aus Schulklassen der Sekundarstufe I.
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 3
 
@@ -463,7 +465,7 @@ Schulorganisatorische Angaben:
 2. Studiengang
 3. Finanzdaten
 4. Raumdaten
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 5
 
@@ -1939,6 +1941,6 @@ Datenquellen: Vorerhebung (Statistkbereiche 1, 2), Haupterhebung (1-8), Zusatzer
 Personal-Informations-System (PALAS) des Kantons abgerufen werden (gilt nur für Lehrkräfte an öffentlichen Schulen). Die Zeichen *
 und  bedeuten, dass die Aufnahme der Merkmale erst geplant ist (z.B. für die Kantonalisierung der Kindergärten ab 2008).
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 7
