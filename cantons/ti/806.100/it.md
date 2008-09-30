@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "806.100"
 title: "Legge sull’assistenza sociopsichiatrica"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100276/it"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/100277/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19572"
 format: "pdf"
 ---
@@ -209,7 +209,7 @@ Alla CG è data facoltà di richiedere l’edizione dei dati catamnestici per i 
 dopo la conclusione della procedura ricorsuale.
 b) Composizione
 Art. 15
-La CG è nominata dal Consiglio di Stato ogni 4 anni e si compone di un Presidente scelto
+L a CG è nominata dal Consiglio di Stato ogni 4 anni e si compone di un Presidente scelto
 nell’ambito dell’ordine giudiziario ordinario, uno specialista FMH in psichiatria e psicoterapia, un operatore
 sociale e i rispettivi supplenti.
 Ha sede presso l’ufficio del Presidente.
@@ -423,7 +423,7 @@ Nel caso di prevenuti e detenuti, ogni ulteriore restrizione della libertà pers
 dalla competente Autorità.
 Protezione dei dati
 1
-Art. 39
+Art. 392)
 Salvo irrinunciabili necessità terapeutiche, le UTR e le autorità previste dalla presente legge
 garantiscono, nell’ambito della loro attività sia terapeutica che amministrativa, la totale segretezza circa
 l’identità degli utenti e tutto quanto attiene alla loro relazione con gli stessi.
@@ -432,10 +432,10 @@ Il responsabile dell’UTR assicura la conservazione dei dati e l’inaccessibil
 precise esigenze terapeutiche o scientiﬁche. In quest’ultimo caso essi devono essere anonimizzati;
 eccezioni possono essere autorizzate in applicazione del pertinente diritto federale e cantonale.
 3
-Sono in particolare applicabili gli art. 35 e 36 della legge sulla protezione dei dati personali.
-4
-In casi particolari, il CPSC può autorizzare la distruzione di dati concernenti un singolo utente su motivata
+In casi particolari il CPSC può autorizzare la distruzione di dati concernenti un singolo utente su motivata
 richiesta di quest’ultimo.
+4
+Per il resto è applicabile la legge sulla protezione dei dati personali del 9 marzo 1987.
 Costrizione
 1
 Art. 40
@@ -617,7 +617,7 @@ Entrata in vigore
 Art. 59
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-Il Consiglio di Stato fissa la data di entrata in vigore. 2)
+Il Consiglio di Stato fissa la data di entrata in vigore. 3)
 
 Pubblicata nel BU 2000, 121.
 
@@ -627,5 +627,9 @@ Note:
 Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
 
 2)
+
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 552.
+
+3)
 
 Entrata in vigore: 1° maggio 2000 - BU 2000, 130.
