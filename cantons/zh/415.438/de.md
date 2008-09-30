@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.438"
 title: "Habilitationsordnung der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-11-01"
-source: "https://zh.odat.ch/cc/415.438-055.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/415.438-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21803"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,9 +44,9 @@ Die Habilitandin oder der Habilitand hat sich durch folgende Qualifikationen und
 
 - a. in der Krankenversorgung tätige Habilitandinnen oder Habilitanden sollen sich über eine hochgradige und anerkannte klinische Kompetenz in ihrem Spezialgebiet auszeichnen,
 - b. die Habilitandin oder der Habilitand muss ihre oder seine Eigenleistung in Wissenschaft, Lehre, Vortragstätigkeit und gegebenenfalls Krankenversorgung darlegen,
-- c. mindestens fünfzehn Originalpublikationen müssen in ausgewiesenen Zeitschriften erschienen oder zur Publikation angenommen sein. Falls weniger als fünfzehn Publikationen vorgelegt werden, müssen sich diese durch eine besondere Qualität auszeichnen. «Case reports» können nur in Ausnahmefällen als Originalarbeiten angerechnet werden, wenn es sich um einen innovativen Beitrag handelt. Bei ungefähr der Hälfte der Publikationen muss die Habilitandin oder der Habilitand Erst-, Zweit- oder Letztautorin oder Letztautor sein,
+- c. [^2] mindestens fünfzehn Originalpublikationen müssen in ausgewiesenen Zeitschriften erschienen oder zur Publikation angenommen sein. Falls weniger als fünfzehn Publikationen vorgelegt werden, müssen sich diese durch eine besondere Qualität auszeichnen. «Case reports» können nur in Ausnahmefällen als Originalarbeiten angerechnet werden, wenn es sich um einen innovativen Beitrag handelt. Bei mindestens sechs der Publikationen muss die Habilitandin bzw. der Habilitand Erst- oder Letztautorin bzw. Erst- oder Letztautor sein,
 - d. die Habilitandin oder der Habilitand muss eine Schulung in Didaktik nachweisen,
-- e. die Habilitandin oder der Habilitand hat sich über ihre oder seine bisherige Lehrtätigkeit detailliert auszuweisen,
+- e. [^2] die Habilitandin oder der Habilitand muss den Nachweis erbringen, dass sie oder er in den letzten drei Jahren Lehrveranstaltungen von insgesamt mindestens 14 Stunden im Rahmen der Aus-, Weiter- oder Fortbildung der Humanmedizin erbracht hat,
 - f. das Habilitationsgesuch ist in der Regel vor Vollendung des 40. Altersjahres einzureichen.
 
 ###### § 6 Habilitationsgesuch
@@ -58,13 +58,13 @@ Die Habilitandin oder der Habilitand reicht der zuständigen Fachvertreterin ode
 Nach Stellungnahme der Fachbereichsversammlung hat die Habilitandin oder der Habilitand dem Dekanat der Medizinischen Fakultät einzureichen:
 
 - a. je vier Exemplare der Habilitationsschrift,
-- b. die Zusammenfassung der Habilitationsschrift auf höchstens drei A4-Seiten (13fach),
-- c. eine Auswahl von drei Arbeiten hoher wissenschaftlicher Qualität (3fach in Kopien). Bei einer kumulativen Habilitationsschrift dürfen diese nicht identisch mit denen der kumulativen Habilitationsschrift sein,
-- d. die Publikationsliste (13fach),
+- b. [^2] die Zusammenfassung der Habilitationsschrift auf maximal drei A4-Seiten (13-fach),
+- c. [^2] eine Auswahl von drei Arbeiten hoher wissenschaftlicher Qualität (3-fach in Kopien). Bei einer kumulativen Habilitationsschrift dürfen diese nicht identisch mit denen der kumulativen Habilitationsschrift sein und müssen entsprechend markiert werden,
+- d. die Publikationsliste (13-fach),
 - e. bei kumulativen Habilitationsschriften müssen die verwendeten Arbeiten in der Publikationsliste gekennzeichnet sein. Die besten drei Orginalpublikationen der kumulativen Habilitationsschrift sind zusätzlich zu markieren,
-- f. das Curriculum vitae (13fach),
+- f. das Curriculum vitae (13-fach),
 - g. drei Themenvorschläge für die Probevorlesung, von denen nur eines aus dem engeren Gebiet der Habilitationsschrift stammen darf,
-- h. einen ausführlichen Antrag der Fachvertreterin oder des Fachvertreters (13fach).
+- h. einen ausführlichen Antrag der Fachvertreterin oder des Fachvertreters (13-fach).
 
 ###### § 8 Gutachtervorschläge
 
@@ -82,7 +82,7 @@ Falls die formalen Voraussetzungen erfüllt sind, bestimmt die Beförderungskomm
 
 <sup>1</sup> Nach Eintreffen der Gutachten, welche zu der Habilitationsschrift und den weiteren eingereichten Unterlagen Stellung nehmen, wird deren Ergebnis durch die Beförderungskommission besprochen und eine schriftliche Empfehlung an die Fakultät verfasst.
 
-<sup>2</sup> Bei Annahme unter Vorbehalt oder Ablehnung begründet dies die Beförderungskommission zusätzlich schriftlich und eröffnet ihre Empfehlung zudem der Fachvertreterin oder dem Fachvertreter der Habilitandin oder des Habilitanden sowie der Fakultätsversammlung.
+<sup>2</sup> Bei Annahme unter Vorbehalt oder Ablehnung teilt dies die Beförderungskommission der Fachvertreterin oder dem Fachvertreter der Habilitandin oder des Habilitanden mit.[^2]
 
 ###### § 12 Überarbeitung der Habilitationsschrift
 
@@ -131,9 +131,11 @@ Ein Rückzug des Habilitationsgesuchs muss schriftlich durch die Habilitandin od
 
 <sup>2</sup> Wenn die Habilitation aus einer oder mehreren Publikationen besteht, muss dazu eine Titelseite erstellt und daran anschliessend die Zusammenfassung mit eingebunden werden.
 
-###### § 19[^2] Lehrtätigkeit
+###### § 19[^3] Lehrtätigkeit
 
 Die Privatdozentinnen und Privatdozenten sind verpflichtet, jährlich Lehrveranstaltungen von mindestens 14 Stunden im Rahmen der human- oder zahnmedizinischen Ausbildung durchzuführen. In fachlich begründeten und von der Prodekanin oder dem Prodekan Lehre anerkannten Ausnahmefällen kann die Lehrverpflichtung im gleichen Umfang in der ärztlichen Weiter- und Fortbildung und an anderen Fakultäten der Universität Zürich erfolgen. Die Dekanin oder der Dekan kann die Privatdozentinnen und Privatdozenten von der Lehrverpflichtung auf begründetes Gesuch hin entbinden.
+
+<sup>2</sup> Bei wiederholter qualitativ oder quantitativ unzureichender Lehrtätigkeit kann die Fakultätsversammlung Antrag auf Entzug der Venia Legendi zuhanden der Erweiterten Universitätsleitung stellen.[^4]
 
 ###### § 20 Antrittsvorlesung
 
@@ -144,4 +146,6 @@ Innerhalb eines Jahres nach Erteilung der Venia Legendi sind die Privatdozentinn
 Diese Habilitationsordnung tritt am 1. September 2004 in Kraft.
 
 [^1]: OS 59, 435.
-[^2]: Fassung gemäss URB vom 23. Oktober 2006 (OS 61, 383). In Kraft seit 1. November 2006.
+[^2]: Fassung gemäss URB vom 25. August 2008 (OS 63, 513). In Kraft seit 1. Oktober 2008.
+[^3]: Fassung gemäss URB vom 23. Oktober 2006 (OS 61, 383). In Kraft seit 1. November 2006.
+[^4]: Eingefügt durch URB vom 25. August 2008 (OS 63, 513). In Kraft seit 1. Oktober 2008.
