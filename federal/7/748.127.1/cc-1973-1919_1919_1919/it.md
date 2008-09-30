@@ -5,16 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919"
 title: "Ordinanza del DATEC del 23 novembre 1973 concernente le norme d'esercizio per il traffico aereo commerciale (ONE I)"
 short: "ONE I"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20070801-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-748.127.1
 Ordinanza del DATEC
-concernente le norme d’esercizio per il traffico aereo commerciale
+concernente le norme d’esercizio per il traffico
+aereo commerciale
+
+748.127.1
+
 (ONE I)1
-del 23 novembre 1973 (Stato 1° agosto 2007)
+del 23 novembre 1973 (Stato 1° ottobre 2008)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni2,
@@ -37,19 +40,18 @@ CAME (Continuing Airworthiness Management Exposition):
 Vedi «Manuale per la gestione del mantenimento della navigabilità».
 CAMO (Continuing Airworthiness Management Organisation):
 Vedi «Impresa di gestione del mantenimento della navigabilità».
-Certificato di manutenzione («maintenance release»):
-Conferma che i lavori di manutenzione intrapresi su un aeromobile sono
-stati eseguiti e terminati conformemente ai documenti di manutenzione
-determinanti.
 
 RU 1973 1919
 1
 Testo aggiornato dal n. I delle O del DFTCE del 10 nov. 1975 (RU 1975 2196),
 dell’8 lug. 1985 (RU 1985 1545), del 26 giu. 1986 (RU 1986 1252), del 23 giu. 1992,
 in vigore dal 1° ago. 1992 (RU 1992 1366), giusta l’art. 8 dell’O del DATEC
-dell’8 set. 1997 (RS 748.127.8), giusta il n. 1 dell’all. 2 all’O 2 del 19 mar. 2004
-concernente le imprese di manutenzione di aeromobili (RS 748.127.4) e giusta il n. I
-dell’O del DATEC del 20 lug. 2007 (RU 2007 3653).
+dell’8 set. 1997 [RU 1997 2268], giusta il n. 1 dell’all. 2 all’O 2 del 19 mar. 2004
+concernente le imprese di manutenzione di aeromobili (RS 748.127.4), giusta il n. I
+dell’O del DATEC del 20 lug. 2007 (RU 2007 3653) e giusta l'art. 24 dell'O del DATEC
+del 26 set. 2008 relativa ai periodi di volo e di servizio e all’organizzazione dell’orario
+di lavoro nel traffico aereo commerciale mediante velivoli, in vigore dal 1° ott. 2008
+(RS 748.127.8).
 2
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 3
@@ -63,6 +65,10 @@ RS 748.0
 
 Aviazione
 
+Certificato di manutenzione («maintenance release»):
+Conferma che i lavori di manutenzione intrapresi su un aeromobile sono
+stati eseguiti e terminati conformemente ai documenti di manutenzione
+determinanti.
 Comandante (PIC):
 Pilota responsabile della condotta e della sicurezza dell’aeromobile
 durante il tempo di volo.
@@ -91,9 +97,6 @@ considerati come lavori di manutenzione.
 Le direttive emanate dall’Ufficio federale dell’aviazione civile (UFAC)
 permettono di distinguere i grandi lavori di manutenzione da quelli
 piccoli ed i lavori di manutenzione da quelli di preparazione.
-Manuale d’esercizio (FOM/OM):
-Raccolta di documenti nei quali l’esercente regola in particolare l’organizzazione, lo svolgimento e la sorveglianza dell’esercizio, segnatamente
-i compiti del personale operativo e le procedure che esso deve applicare.
 
 2
 
@@ -101,6 +104,9 @@ Norme d’esercizio I
 
 748.127.1
 
+Manuale d’esercizio (FOM/OM):
+Raccolta di documenti nei quali l’esercente regola in particolare l’organizzazione, lo svolgimento e la sorveglianza dell’esercizio, segnatamente
+i compiti del personale operativo e le procedure che esso deve applicare.
 Manuale di volo dell’aeromobile (AFM):
 Prescrizioni di servizio allegate al certificato di navigabilità in cui sono
 prescritti i limiti entro i quali un aeromobile è da considerarsi in condizioni di navigabilità, nonché le informazioni e le prescrizioni necessarie
@@ -129,9 +135,6 @@ picchetto.
 Pausa:
 Periodo di tempo considerato tempo di lavoro, libero da obblighi di
 servizio ma più breve di un periodo di riposo.
-Periodo di riposo:
-Periodo di tempo trascorso a terra, durante il quale un membro dell’equipaggio è liberato dall’esercente dell’aeromobile da qualsiasi obbligo e
-può riposarsi in modo ininterrotto in un luogo adatto.
 
 3
 
@@ -139,6 +142,9 @@ può riposarsi in modo ininterrotto in un luogo adatto.
 
 Aviazione
 
+Periodo di riposo:
+Periodo di tempo trascorso a terra, durante il quale un membro dell’equipaggio è liberato dall’esercente dell’aeromobile da qualsiasi obbligo e
+può riposarsi in modo ininterrotto in un luogo adatto.
 Periodo di riserva (Standby):
 Periodo nel quale il membro d’equipaggio, su ordine dell’esercente, si
 mantiene a disposizione per l’immediato svolgimento di un servizio di
@@ -168,9 +174,6 @@ Registratore dei dati di volo, registratore delle conversazioni e altri apparecc
 Regolamento d’esercizio:
 Raccolta di documenti nei quali l’esercente regola in particolare l’organizzazione dell’impresa, l’esercizio (Manuale d’esercizio), la manutenzione degli aeromobili (Manuale dell’organizzazione di manutenzione) e
 l’addestramento del personale d’esercizio.
-Rotazioni:
-Voli ripetuti con elicotteri con lo scopo di trasportare persone o cose tra
-due punti con ritorno al punto di partenza.
 
 4
 
@@ -178,6 +181,9 @@ Norme d’esercizio I
 
 748.127.1
 
+Rotazioni:
+Voli ripetuti con elicotteri con lo scopo di trasportare persone o cose tra
+due punti con ritorno al punto di partenza.
 Servizio di picchetto:
 Periodo in cui il membro d’equipaggio, su ordine dell’esercente, deve
 essere costantemente raggiungibile e mantenersi a disposizione per il
@@ -211,15 +217,14 @@ Velivolo piccolo:
 Aeroplano con un peso massimo ammissibile in volo minore di 5700 kg
 o che non è stato classificato nella categoria di navigabilità standard,
 sottocategoria degli aeroplani da trasporto o che dispone di meno di undici sedili, compresi quelli dell’equipaggio.
-Volo IFR:
-Volo effettuato conformemente alle regole del volo strumentale.
-
 5
 
 748.127.1
 
 Aviazione
 
+Volo IFR:
+Volo effettuato conformemente alle regole del volo strumentale.
 Volo VFR:
 Volo effettuato conformemente alle regole del volo a vista.
 
@@ -231,35 +236,58 @@ Principi
 
 2.1.1
 
-Fatta salva l’ordinanza dell’8 settembre 19975 concernente l’esercizio di
-aeromobili nel trasporto aereo commerciale, la presente ordinanza disciplina l’esercizio di aeromobili immatricolati in Svizzera che un’impresa
-di trasporti aerei adibisce al trasporto commerciale di persone e di beni
-in virtù di una concessione o di un’autorizzazione. Essa disciplina parimenti i voli effettuati da un esercente e nel corso dei quali sono trasportati passeggeri o merci a titolo gratuito, nonché i voli effettuati a vuoto.
-All’estero ha effetto soltanto quando, nei territori considerati, non siano
-tassativamente applicabili prescrizioni contrarie.
+La presente ordinanza disciplina l’esercizio di aeromobili:
+
+2.1.1.1
+
+a.
+
+registrati nella Matricola svizzera degli aeromobili; e
+
+b.
+
+che un’impresa di trasporti aerei con sede in Svizzera adibisce al
+trasporto commerciale di persone o beni in virtù di una concessione o di un’autorizzazione concernente tutti i voli, compresi
+quelli nel corso dei quali:
+1. sono trasportati passeggeri o merci a titolo gratuito,
+2. non sono trasportati né passeggeri né merci (voli a vuoto).
+
+Essa non è applicabile all’esercizio di velivoli. Per tale esercizio si
+applicano:
+a.
+
+il regolamento (CEE) n. 3922/91 (in particolare all’allegato III)
+nella versione vincolante per la Svizzera conformemente al
+numero 3 dell’allegato all’Accordo del 21 giugno 19995 tra la
+Confederazione Svizzera e la Comunità europea sul trasporto
+aereo;
+
+b.
+
+l’ordinanza del 26 settembre 20086 sui periodi di volo e di
+servizio.
 
 2.1.2
 
-Fatta salva l’ordinanza dell’8 settembre 19976 concernente l’esercizio di
-aeromobili nel trasporto aereo commerciale, la presente ordinanza disciplina anche l’esercizio di aeromobili non immatricolati in Svizzera ma
-che un’impresa di trasporti aerei svizzera adibisce al trasporto commerciale di persone e di beni in virtù di una concessione o di un’autorizzazione. L’UFAC può, riservandosi la reciprocità, rinunciare alle
-presenti direttive d’esercizio,
-finché l’esercizio degli aeromobili si svolge conformemente alle direttive d’esercizio dello Stato d’immatricolazione, in quanto le stesse concordino con le norme e le pratiche internazionali raccomandate, riconosciute in Svizzera.
+Nel caso di aeromobili non registrati nella Matricola svizzera degli
+aeromobili, ma che un’impresa di trasporti aerei con sede in Svizzera
+adibisce al trasporto commerciale di persone o beni in virtù di una concessione o di un’autorizzazione, l’UFAC può, fatta salva la reciprocità,
+rinunciare alle vigenti direttive d’esercizio se l’esercizio degli aeromobili si svolge conformemente alle direttive d’esercizio dello Stato
+d’immatricolazione e se le stesse concordano con le norme e le raccomandazioni internazionali riconosciute in Svizzera.
 
 2.1.3
 
+...
+
 5
-6
 
 6
 
-Per gli aeromobili non immatricolati in Svizzera e che sono impiegati da
-un esercente straniero per il trasporto professionale di persone o cose da
-e per la Svizzera, sono applicabili le direttive d’esercizio dello Stato
-d’immatricolazione, in quanto le stesse concordino con le norme e le
-pratiche internazionali raccomandate, riconosciute in Svizzera.
+6
 
-RS 748.127.8
+RS 0.748.127.192.68. La versione vincolante per la Svizzera è menzionata nell’All.
+all’Acc. e può essere consultata o richiesta all’UFAC. Indirizzo: Ufficio federale
+dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
 RS 748.127.8
 
 Norme d’esercizio I
@@ -385,7 +413,8 @@ dell’aeromobile di tutte le informazioni indispensabili riguardanti i servizi 
 
 8
 
-RS 748.411
+[RU 1952 1090, 1953 25 art. 2, 1963 697, 1994 3028 n. II 2, 1997 2779 n. II 54.
+RU 2005 4243 all. n. I]. Vedi ora l'O del 17 ago. 2005 sul trasporto aereo (RS 748.411).
 
 Norme d’esercizio I
 
@@ -2228,10 +2257,12 @@ aeromobili e di prodotti aeronautici, parti e pertinenze, nonché sull’approva
 
 Per il resto, per la manutenzione di aeromobili e di parti di aeromobili si
 applicano:
+
+8.2
+
 a.
 
-l’ordinanza del 18 settembre 199518 concernente la navigabilità
-degli aeromobili (ODNA);
+l’ODNA18;
 
 b.
 
@@ -2242,8 +2273,6 @@ c.
 
 l’ordinanza del 25 agosto 200020 concernente il personale di
 manutenzione d’aeromobili.
-
-8.2
 
 Manuale per la gestione del mantenimento della navigabilità
 (CAME)
@@ -2289,7 +2318,8 @@ La versione del Reg. più aggiornata e valida per la Svizzera è indicata nell�
 la Confederazione Svizzera e la Comunità europea sul trasporto aereo
 (RS 0.748.127.192.68).
 RS 748.215.1
-RS 748.127.4
+RS 748.127.4. Ora: O del DATEC concernente le imprese di manutenzione di aeromobili
+(OIMA).
 RS 748.127.2
 GU L 315 del 28.11.2003, pag. 1; il Reg. può essere ottenuto presso l’Ufficio federale
 dell’aviazione civile, 3003 Berna (www.aviation.admin.ch).

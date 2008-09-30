@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919"
 title: "Ordonnance du DETEC du 23 novembre 1973 sur les règles d'exploitation dans le trafic aérien commercial (ORE I)"
 short: "ORE I"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20070801-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ commercial
 748.127.1
 
 (ORE I)1
-du 23 novembre 1973 (Etat le 1er août 2007)
+du 23 novembre 1973 (Etat le 1er octobre 2008)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication2,
-vu l’art. 77 de l’ordonnance du 14 novembre 1973 sur la navigation aérienne3;
+vu l’art. 77 de l’ordonnance du 14 novembre 1973 sur la navigation aérienne3,
 vu l’art. 57 de la loi fédérale du 21 décembre 1948 sur l’aviation4,
 arrête:
 
@@ -44,10 +44,12 @@ RO 1973 1919
 1
 Texte mis à jour selon le ch. I des O du DFTCE du 10 nov. 1975 (RO 1975 2196),
 du 8 juillet 1985 (RO 1985 1545), du 26 juin 1986 (RO 1986 1252), du 23 juin 1992
-(RO 1992 1366), l’art. 8 de l’O du DETEC du 8 sept. 1997 (RS 748.127.8), le ch. 1
+(RO 1992 1366), l’art. 8 de l’O du DETEC du 8 sept. 1997 [RO 1997 2268], le ch. 1
 de l’annexe 2 de l’O 2 du 19 mars 2004 sur les entreprises d’entretien d’aéronefs
-(RS 748.127.4), le ch. I de l’O du DETEC du 20 juillet 2007 (RO 2007 3653) et le
-ch. I de l’O du DETEC du 20 juillet 2007 (RO 2007 3653).
+(RS 748.127.4), le ch. I de l’O du DETEC du 20 juillet 2007 (RO 2007 3653) le
+ch. I de l’O du DETEC du 20 juillet 2007 (RO 2007 3653) et l’art. 24 de l’O du DETEC
+du 26 sept. 2008 relative aux temps de vol et de service, en vigueur depuis le 1er oct. 2008
+(RS 748.127.8).
 2
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 3
@@ -90,19 +92,17 @@ plus ou qui est rangé dans la catégorie de navigabilité standard, souscatégo
 compris ceux de l’équipage.
 IFR:
 Abréviation pour règles de vol aux instruments.
-
+Jour local:
+Période allant de 00 h 00 à 24 h 00 heures locales que le membre d’équipage peut passer sur son lieu de résidence en service.
 2
 
 Règles d’exploitation I
 
 748.127.1
 
-Jour local:
-Période allant de 00 h 00 à 24 h 00 heures locales que le membre d’équipage peut passer sur son lieu de résidence en service.
 Manuel d’exploitation (FOM/OM):
 Recueil de documents dans lesquels l’exploitant règle en particulier
-l’organisation, le déroulement et la surveillance de l’exploitation,
-notamment les tâches du personnel d’exploitation et les procédures qu’il
+l’organisation, le déroulement et la surveillance de l’exploitation, notamment les tâches du personnel d’exploitation et les procédures qu’il
 doit appliquer.
 Manuel de vol de l’aéronef (AFM):
 Instructions de service associées au certificat de navigabilité où sont
@@ -128,6 +128,7 @@ Période exempte de tout service, qui est comptée comme temps de
 travail, étant inférieure à un temps de repos.
 Période de repos:
 Période de temps au sol pendant laquelle un membre d’équipage est libéré de tout service par l’exploitant et peut se reposer de façon ininterrompue en un endroit approprié.
+
 3
 
 748.127.1
@@ -229,44 +230,65 @@ Principes
 
 2.1.1
 
-Sous réserve de l’ordonnance du 8 septembre 1997 sur l’exploitation
-d’avions dans le transport aérien commercial5, la présente ordonnance
-règle l’exploitation des aéronefs qui sont immatriculés en Suisse et employés par une entreprise de transport aérien en vertu d’une concession
-ou d’une autorisation pour le transport commercial de personnes et de
-biens. Elle s’applique également aux vols effectués par un exploitant au
-cours desquels sont transportés des passagers ou du fret à titre gratuit,
-ainsi qu’aux vols effectués à vide. A l’étranger, elle ne s’applique que si,
-dans les territoires considérés, d’autres prescriptions de droit impératif
-ne sont pas applicables.
+La présente ordonnance règle l’exploitation des aéronefs qui sont:
 
-2.1.2
-
-Sous réserve de l’ordonnance du 8 septembre 1997 sur l’exploitation
-d’avions dans le transport aérien commercial6, la présente ordonnance
-s’applique aux aéronefs qui ne sont pas immatriculés en Suisse mais qui
-sont employés par une entreprise de transport aérien suisse en vertu
-d’une concession ou d’une autorisation pour le transport commercial de
-personnes et de biens. Sous réserve de réciprocité, l’OFAC peut renoncer à l’application des présentes règles d’exploitation aussi longtemps
-que les aéronefs sont employés conformément aux règles d’exploitation
-de l’Etat d’immatriculation, en tant qu’elles concordent avec les normes
-et pratiques recommandées internationales reconnues par la Suisse.
+2.1.1.1
 
 5
-6
 
 6
 
-RS 748.127.8
+6
+
+a.
+
+immatriculés en Suisse; et
+
+b.
+
+employés pour le transport aérien commercial de personnes et de
+marchandises par une entreprise de transport aérien sise en
+Suisse ayant l’obligation de détenir une autorisation d’exploitation ou une concession; cela pour tous les vols, y compris ceux
+au cours desquels:
+1. sont transportés des passagers ou du fret à titre gratuit,
+2. ne sont transportés ni passagers ni fret (vols à vide).
+
+Elle ne s’applique pas à l’exploitation d’avions. Ces derniers sont régis
+par:
+a.
+
+la version contraignante pour la Suisse du règlement (CEE)
+no 3922/91 (en particulier de son annexe III) conformément au
+ch. 3 de l’annexe de l’accord entre la Confédération suisse et la
+Communauté européenne sur le transport aérien conclu le 21 juin
+19995.
+
+b.
+
+l’ordonnance relative aux temps de vol et de service du 26 septembre 20086.
+
+RS 0.748.127.192.68. La version contraignante pour la Suisse est mentionnée dans
+l’annexe de cet accord et peut être consultée ou obtenue auprès de l’OFAC. Adresse:
+Office fédéral de l’aviation civile, 3003 Berne (www.bazl.admin.ch).
 RS 748.127.8
 
 Règles d’exploitation I
 
 748.127.1
 
+2.1.2
+
+S’agissant des aéronefs qui ne sont pas immatriculés en Suisse, mais qui
+sont employés, pour le transport aérien commercial de personnes et de
+marchandises, par une entreprise de transport aérien sise en Suisse ayant
+l’obligation de détenir une autorisation d’exploitation ou une concession,
+l’OFAC peut, sous réserve de réciprocité, renoncer à l’application des
+règles d’exploitation en vigueur si tant est que les aéronefs soient exploités conformément aux règles d’exploitation de l’Etat d’immatriculation
+et que celles-ci soient conformes aux normes et recommandations internationales reconnues par la Suisse.
+
 2.1.3
 
-Pour les aéronefs qui ne sont pas immatriculés en Suisse et qui sont employés par un exploitant étranger pour le transport commercial de personnes et de biens à destination ou en provenance de la Suisse, sont applicables les règles d’exploitation de l’Etat d’immatriculation, en tant
-qu’elles concordent avec les normes et pratiques recommandées internationales reconnues par la Suisse.
+...
 
 2.2
 
@@ -323,6 +345,12 @@ l’OFAC peut en tout temps prescrire certaines modifications du règlement d’
 
 Dans des cas spéciaux, l’OFAC peut soumettre les modifications du règlement d’exploitation à des procédures d’approbation différentes.
 
+7
+
+748.127.1
+
+Aviation
+
 3.2
 
 Responsabilité du contrôle d’exploitation
@@ -336,13 +364,7 @@ L’exploitant ou un service désigné par lui ont la responsabilité de la dire
 Le genre et l’étendue de la surveillance de l’exploitation seront fixés
 dans le règlement d’exploitation.
 
-7
-
-748.127.1
-
 3.3
-
-Aviation
 
 Application des prescriptions étrangères
 L’exploitant veillera à ce que son personnel soit informé, qu’il doit, à
@@ -386,6 +408,16 @@ Renseignements sur les services de recherches et de sauvetage
 L’exploitant doit faire en sorte que le commandant dispose à bord de
 l’aéronef de tous les renseignements indispensables concernant les services de recherches et de sauvetage des régions survolées.
 
+7
+
+8
+
+[RO 1952 1087, 1953 25 art. 2, 1963 676, 1994 3028 ch. II 2, 1997 2779 ch. II 54.
+RO 2005 4243 annexe ch. I]. Voir actuellement l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+
+Règles d’exploitation I
+
 4
 
 Exploitation
@@ -396,20 +428,12 @@ Sécurité de l’exploitation
 
 4.1.1
 
+748.127.1
+
 Disponibilité des installations d’aérodrome et de sécurité aérienne
 L’exploitant veillera à ce qu’aucun vol ne soit entrepris avant qu’il
 puisse être admis sur le vu des documents disponibles, que les installations d’aérodrome et de sécurité aérienne soient à disposition et fonctionnent correctement, en tant qu’elles sont nécessaires à la sécurité de
 l’aéronef et à la protection des passagers.
-
-7
-
-8
-
-RS 748.411
-
-Règles d’exploitation I
-
-748.127.1
 
 4.1.2
 
@@ -468,6 +492,11 @@ FOM et dans le manuel de vol de l’aéronef (AFM) seront observées.
 
 L’exploitant doit établir pour chaque grand avion une liste de contrôle
 dans l’éventualité d’un attentat à l’explosif.
+9
+
+748.127.1
+
+Aviation
 
 4.4
 
@@ -478,13 +507,7 @@ Fixation des altitudes de vol
 L’exploitant doit prévoir dans le FOM, pour chaque route parcourue régulièrement, les altitudes minima de vol et, pour les routes parcourues
 non régulièrement, la procédure propre à fixer ces altitudes. Elles ne seront pas inférieures à celles prescrites par les différents Etats, sauf si elles sont autorisées par ces Etats et par l’OFAC.
 
-9
-
-748.127.1
-
 4.4.2
-
-Aviation
 
 Pour fixer les altitudes minima de vol, il y a lieu de tenir compte en particulier des facteurs suivants:
 a.
@@ -557,6 +580,10 @@ e.
 
 Equipement de l’aéronef disponible pour les approches aux instruments;
 
+Règles d’exploitation I
+
+748.127.1
+
 f.
 
 Obstacles dans les aires d’approche et d’approche manquée, ainsi que hauteur limite de franchissement d’obstacles («obstacle
@@ -570,10 +597,6 @@ météorologique;
 h.
 
 Obstacles dans l’aire de montée au décollage et marges de franchissement nécessaires.
-
-Règles d’exploitation I
-
-748.127.1
 
 4.6
 
@@ -602,13 +625,12 @@ Droit applicable et exceptions
 
 L’organisation du temps de travail est régie par la directive 2000/79/CE
 du Conseil du 27 novembre 20008 concernant la mise en oeuvre de
-l’accord européen relatif à l’aménagement du temps de travail du
-personnel mobile dans l’aviation civile, conclu par l’Association des
-compagnies européennes de navigation aérienne (AEA), la Fédération
-européenne des travailleurs des transports (ETF), l’Association européenne des personnels navigants techniques (ECA), l’Association européenne des compagnies d’aviation des régions d’Europe (ERA) et
-l’Association internationale des charters aériens (AICA) (Directive
-2000/79/CE). A cet égard, la version la plus récente de la directive
-applicable en Suisse fait foi.9
+l’accord européen relatif à l’aménagement du temps de travail du personnel mobile dans l’aviation civile, conclu par l’Association des compagnies européennes de navigation aérienne (AEA), la Fédération européenne des travailleurs des transports (ETF), l’Association européenne
+des personnels navigants techniques (ECA), l’Association européenne
+des compagnies d’aviation des régions d’Europe (ERA) et l’Association
+internationale des charters aériens (AICA) (Directive 2000/79/CE). A cet
+égard, la version la plus récente de la directive applicable en Suisse fait
+foi.9
 
 4.7.1.2
 
@@ -621,6 +643,21 @@ EMS, à l’aide d’urgence et en cas de catastrophe ainsi qu’aux opérations
 
 L’exploitant règle d’éventuelles exceptions aux dispositions du présent
 ch. 4.7 dans l’OM.
+
+8
+9
+
+Journal officiel no L 302 du 1.12.2000 p. 57. Le texte de la directive peut être obtenu
+auprès de l’Office fédéral de l’aviation civile, 3003 Berne (www.aviation.admin.ch).
+La version la plus récente de la directive applicable en Suisse est indiquée dans l’annexe
+de l’Accord entre la Confédération suisse et la Communauté européenne sur le transport
+aérien (RS 0.748.127.192.68).
+
+11
+
+748.127.1
+
+Aviation
 
 4.7.2
 
@@ -643,21 +680,6 @@ que possible sur l’année civile.
 4.7.2.4
 
 Des valeurs standard peuvent être utilisées pour les activités au sol.
-
-8
-9
-
-Journal officiel no L 302 du 1.12.2000 p. 57. Le texte de la directive peut être obtenu
-auprès de l’Office fédéral de l’aviation civile, 3003 Berne (www.aviation.admin.ch).
-La version la plus récente de la directive applicable en Suisse est indiquée dans l’annexe
-de l’Accord entre la Confédération suisse et la Communauté européenne sur le transport
-aérien (RS 0.748.127.192.68).
-
-11
-
-748.127.1
-
-Aviation
 
 4.7.3
 
@@ -717,6 +739,13 @@ Périodes de service de vol
 
 Sous réserve des ch. 4.7.3.2 et 4.7.4.2 à 4.7.4.11, les périodes de service
 de vol des membres d’équipage de conduite sont limitées comme suit:
+
+12
+
+748.127.1
+
+Règles d’exploitation I
+
 Equipage minimum de conduite Nombre
 selon l’AFM et l’OM
 d’atterrissages
@@ -725,7 +754,6 @@ d’atterrissages
 
 2 pilotes ou
 2 pilotes et
-12
 
 jusqu’à
 4
@@ -746,10 +774,6 @@ d’heures)
 9
 14
 13
-
-748.127.1
-
-Règles d’exploitation I
 
 Equipage minimum de conduite Nombre
 selon l’AFM et l’OM
@@ -809,7 +833,7 @@ après le vol.
 
 4.7.4.5
 
-Il y a lieu de tenir équitablement compte des mises à contribution supplémentaires, telles que services de nuit, décalages horairesou conditions
+Il y a lieu de tenir équitablement compte des mises à contribution supplémentaires, telles que services de nuit, décalages horaires, conditions
 climatiques inhabituelles, en réduisant les périodes de service de vol ou
 en prolongeant les périodes de repos.
 
@@ -822,6 +846,12 @@ au-delà de 3 heures est considérée comme période de service de vol.
 
 La durée d’un voyage de service ordonné par l’exploitant avant un vol
 est considérée comme période de service de vol.
+
+13
+
+748.127.1
+
+Aviation
 
 4.7.4.8
 
@@ -841,12 +871,6 @@ Dans la mesure où un pilote d’hélicoptère effectue des vols successifs
 d’une durée à chaque fois inférieure à 30 minutes, il doit interrompre son
 engagement au plus tard après 4 heures de vol cale à cale et au moins
 pour 1 heure.
-
-13
-
-748.127.1
-
-Aviation
 
 4.7.4.11
 
@@ -900,9 +924,19 @@ ch. 4.7.5.2.
 
 4.7.5.4
 
-Le droit aux périodes de repos prévu au ch. 4.7.5.2 diminue prorata
+Le droit aux périodes de repos prévu au ch. 4.7.5.2 diminue pro rata
 temporis en cas de vacances, de travail à temps partiel ou de service
 militaire.
+
+10
+
+14
+
+RS 220
+
+748.127.1
+
+Règles d’exploitation I
 
 4.7.5.5
 
@@ -915,17 +949,6 @@ incluse. Cette règle ne s’applique pas à l’engagement de pilotes d’héli
 
 Lors de l’engagement d’un hélicoptère avec un seul pilote, la période de
 repos est réglée de la façon suivante:
-
-10
-
-14
-
-RS 220
-
-748.127.1
-
-Règles d’exploitation I
-
 Jours de service de vol consécutifs
 du pilote
 
@@ -995,9 +1018,6 @@ Instructions de sécurité aux passagers
 
 L’exploitant doit veiller à ce que les passagers soient mis au courant de
 l’emplacement et du mode d’utilisation:
-
-4.8.2
-
 a.
 
 Des ceintures de sécurité;
@@ -1010,6 +1030,12 @@ c.
 
 Des gilets de sauvetage;
 
+15
+
+748.127.1
+
+Aviation
+
 d.
 
 Des installations pour l’alimentation en oxygène;
@@ -1018,14 +1044,10 @@ e.
 
 De tout autre équipement de secours.
 
+4.8.2
+
 En cas d’urgence, les passagers recevront des instructions appropriées
 aux circonstances.
-
-15
-
-748.127.1
-
-Aviation
 
 4.9
 
@@ -1085,6 +1107,12 @@ Un siège de passager au moins doit être mis à la disposition de chaque
 membre d’un équipage de conduite avec effectif augmenté, pour le
 temps durant lequel il n’est pas engagé à la conduite.
 
+16
+
+Règles d’exploitation I
+
+748.127.1
+
 4.10.3
 
 Calcul du poids («Load sheet»)
@@ -1101,13 +1129,7 @@ avions à hélices, les poids et la position des centres de gravité doivent
 Si le calcul se fait sur la base de poids unitaires, ceux-ci doivent être
 fixés dans le FOM.
 
-16
-
-Règles d’exploitation I
-
 4.10.3.3
-
-748.127.1
 
 L’OFAC peut édicter des directives sur le calcul du poids pour les hélicoptères.
 
@@ -1181,6 +1203,11 @@ Plan de vol exploitation («Operational flight plan»)
 
 Pour chaque vol, sous réserve du chiffre 4.11.2.2, il y a lieu d’établir un
 plan de vol qui sera contrôlé et signé par le commandant.
+17
+
+748.127.1
+
+Aviation
 
 4.11.2.2
 
@@ -1196,12 +1223,6 @@ jusqu’à ce que le vol ait régulièrement pris fin, excepté:
 a.
 
 Lors de l’utilisation d’un plan de vol exploitation standard;
-
-17
-
-748.127.1
-
-Aviation
 
 b.
 
@@ -1255,6 +1276,10 @@ météorologiques à disposition laissent prévoir que les conditions météorol
 prévu sur l’aérodrome de destination et, sous réserve du chiffre 4.11.3.2,
 sur au moins un aérodrome de dégagement répondent aux minima météorologiques d’aérodrome fixés dans le FOM.
 
+18
+
+Règles d’exploitation I
+
 4.11.5
 
 Réserves de carburant et de lubrifiant
@@ -1263,16 +1288,11 @@ Réserves de carburant et de lubrifiant
 
 Principes
 
+748.127.1
+
 4.11.5.1.1 Un vol ne doit être entrepris qu’avec une quantité de carburant et de lubrifiant qui, pour les conditions météorologiques données et pour les retards prévisibles survenant pendant le vol, en garantisse l’achèvement
 sûr.
 4.11.5.1.2 Il y a en outre lieu d’emporter une réserve supplémentaire selon le chiffre 4.11.5.4 pour parer aux circonstances imprévues.
-
-18
-
-Règles d’exploitation I
-
-748.127.1
-
 4.11.5.1.3 Lors d’une modification du plan de vol exploitation en cours de vol, il
 faut pouvoir satisfaire aux conditions du chiffre 4.11.5.2 lettres a à c, ou
 du chiffre 4.11.5.3 lettres a à c, dès le début du changement.
@@ -2293,8 +2313,7 @@ S’appliquent par ailleurs à l’entretien des aéronefs et des éléments
 d’aéronef:
 a.
 
-l’ordonnance du 18 septembre 1995 sur la navigabilité des
-aéronefs (ONAE)18;
+l’ordonnance du 18 septembre 1995 sur la navigabilité des aéronefs (ONAE)18;
 
 b.
 
@@ -2370,7 +2389,8 @@ membres d’équipage de conduite doivent être occupés le plus uniformément p
 21
 
 RS 748.215.1
-RS 748.127.4
+RS 748.127.4. Actuellement "O du DETEC sur les organismes de maintenance d’aéronefs
+(OOMA)"
 RS 748.127.2
 Journal officiel L 315 du 28.11.2003, p.1; Le texte du règlement peut être obtenu auprès
 de l’Office fédéral de l’aviation civile, 3003 Berne (www.aviation.admin.ch).
