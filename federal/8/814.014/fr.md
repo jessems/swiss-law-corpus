@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20070101-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les émoluments de l’Office fédéral de l’environnement
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)1
-du 3 juin 2005 (Etat le 1er janvier 2007)
+du 3 juin 2005 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection de
@@ -65,8 +65,9 @@ RS 172.010
 Nouvelle teneur selon le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de
 l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05).
 7
-Nouvelle expression selon le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05). Il a été tenu compte
-de cette modification dans tout le présent texte.
+Nouvelle expression selon le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les
+émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05). Il a été tenu
+compte de cette modification dans tout le présent texte.
 8
 RS 172.041.1
 
@@ -170,7 +171,7 @@ Section 6 (art. 36 à 39)
 Abrogée
 2. Ordonnance du 28 février 2001 sur la protection des végétaux12
 Art. 48, al. 6
-...
+…
 Art. 8a13
 
 Disposition transitoire relative à la modification du 22 novembre 2006
@@ -187,12 +188,15 @@ La présente ordonnance entre en vigueur le 1er août 2005.
 9
 10
 11
+
 12
 13
 
 [RO 1996 272, 2000 548]
 [RO 2001 2877]
-RS 814.911
+[RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2,
+2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
+2006 4705 ch. II 81. RO 2008 4377 art. 60]
 RS 916.20. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 Introduit par le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
 en vigueur depuis le 1er janv. 2007 (RS 730.05).
@@ -248,8 +252,8 @@ de l’impact sur l’environnement19 (art. 12, al. 2)
 (art. 35, al. 3 et 48, al. 1)
 – loi fédérale du 21 mars 2003 sur le génie génétique21
 (art. 21, al. 1)
-– ordonnance du 25 août 1999 sur la dissémination
-dans l’environnement22 (art. 24, al. 1)
+– ordonnance du 10 septembre 2008 sur la dissémination
+dans l’environnement22 (art. 44, al. 1)
 
 14
 
@@ -265,8 +269,9 @@ dans l’environnement22 (art. 24, al. 1)
 4
 
 Mise à jour selon le ch. II 3 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
-déchets (RS 814.610) et le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments
-de l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05; RO 2007 2267).
+déchets (RS 814.610), le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de
+l’OFEN (RS 730.05; RO 2007 2267) et le ch. 4 de l’annexe 5 à l’O du 10 sept. 2008 sur la
+dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 RS 451
 RS 748.0
 RS 748.01
@@ -282,11 +287,8 @@ Emoluments de l'OFEV
 
 francs
 
-–
-
-ordonnance du 25 août 1999 sur l’utilisation confinée23
+– ordonnance du 25 août 1999 sur l’utilisation confinée23
 (art. 17, al. 1 et 3, et art. 18, al. 1)
-
 – ordonnance du 18 mai 2005 sur les produits
 phytosanitaires24 (art. 56, al. 1 à 4)
 – ordonnance du 10 janvier 2001 sur les engrais25
@@ -359,8 +361,9 @@ francs
 
 3.
 
-Actes administratifs selon l’ordonnance du 25 août 1999
-sur la dissémination dans l’environnement33:
+Actes administratifs selon l’ordonnance du
+10 septembre 2008 sur la dissémination dans
+l’environnement:
 a. autorisation de disséminations expérimentales
 
 1000–20 000
@@ -368,27 +371,27 @@ a. autorisation de disséminations expérimentales
 b. surveillance de disséminations expérimentales,
 par demi-journée et par personne
 
-600–
+600–900
 
-c. autorisation de mise dans le commerce
+c. autorisation de mise en circulation
 
 2000–40 000
 
 d. décision relative à d’autres mesures
 
-1000– 5 000
+1000–5000
 
 4.
 
 Contrôle de la gestion du matériel forestier de reproduction
-selon l’ordonnance du 30 novembre 1992 sur les forêts34
+selon l’ordonnance du 30 novembre 1992 sur les forêts33
 
 200– 1 000
 
 5.
 
 Autorisations selon l’ordonnance du 29 février 1988 sur la
-chasse35
+chasse34
 
 500
 
@@ -396,19 +399,15 @@ chasse35
 
 Autorisation pour l’introduction de poissons et d’écrevisses
 étrangers au pays ou à la région selon l’ordonnance
-du 24 novembre 1993 relative à la loi fédérale sur la pêche36
+du 24 novembre 1993 relative à la loi fédérale sur la pêche35
 
-500
+7.
 
 Séances d’information et de formation continue,
 par personne et par jour
 
+500
 200
-
-7.
-
-900
-
 francs par station
 et par an
 
@@ -416,9 +415,9 @@ et par an
 
 Travaux administratifs dans le domaine de l’hydrologie
 (art. 57 de la LF du 24 janv. 1991 sur la protection des
-eaux37, art. 13 de la LF du 21 juin 1991 sur l’aménagement
-des cours d’eau38 et art. 26 de l’O du 2 nov. 1994 sur
-l’aménagement des cours d’eau39):
+eaux36, art. 13 de la LF du 21 juin 1991 sur l’aménagement
+des cours d’eau37 et art. 26 de l’O du 2 nov. 1994 sur
+l’aménagement des cours d’eau38):
 
 8.1
 
@@ -441,11 +440,9 @@ supplément pour
 36
 37
 38
-39
 
 6
 
-RS 814.911
 RS 921.01
 RS 922.01
 RS 923.01

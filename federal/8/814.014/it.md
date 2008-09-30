@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20070101-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’Ufficio federale dell’ambiente
 814.014
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)1
-del 3 giugno 2005 (Stato 1° gennaio 2007)
+del 3 giugno 2005 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 2 della legge federale del 7 ottobre 19832
@@ -56,8 +56,8 @@ Per quanto la presente ordinanza non preveda una regolamentazione specifica, si
 applicano le disposizioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
 RU 2005 2603
 1
-Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE, in
-vigore dal 1° gen. 2007 (RS 730.05).
+Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
+in vigore dal 1° gen. 2007 (RS 730.05).
 2
 RS 814.01
 3
@@ -67,11 +67,11 @@ RS 814.91
 5
 RS 172.010
 6
-Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE, in
-vigore dal 1° gen. 2007 (RS 730.05).
+Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
+in vigore dal 1° gen. 2007 (RS 730.05).
 7
-Nuova espr. giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE, in
-vigore dal 1° gen. 2007 (RS 730.05). Di detta modifica é stato tenuto conto in tutto il
+Nuova espr. giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
+in vigore dal 1° gen. 2007 (RS 730.05). Di detta modifica é stato tenuto conto in tutto il
 presente testo.
 8
 RS 172.041.1
@@ -81,7 +81,7 @@ RS 172.041.1
 814.014
 Art. 3
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Riscossione di emolumenti da parte di altri organi di esecuzione
 
@@ -174,7 +174,7 @@ Sezione 6 (art. 36–39)
 Abrogata
 2. Ordinanza del 28 febbraio 200112 sulla protezione dei vegetali
 Art. 48 cpv. 6
-...
+…
 Art. 8a13
 
 Disposizione transitoria relativa alla modifica del 22 novembre 2006
@@ -190,12 +190,15 @@ La presente ordinanza entra in vigore il 1° agosto 2005.
 9
 10
 11
+
 12
 13
 
 [RU 1996 272, 2000 548]
 [RU 2001 2877]
-RS 814.911
+[RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2,
+2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 n. II 14 3035 art. 69 n. 2,
+2006 4705 n. II 81. RU 2008 4377 art. 60]
 RS 916.20. La modifica qui appresso é inserita nell’O menzionata.
 Introdotto dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE, in vigore
 dal 1° gen. 2007 (RS 730.05).
@@ -204,7 +207,7 @@ dal 1° gen. 2007 (RS 730.05).
 
 814.014
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato14
 (art. 4 cpv. 1 lett. a e b)
@@ -261,9 +264,10 @@ delle acque (art. 35 cpv. 3 e 48 cpv. 1)
 
 4
 
-Aggiornato dal n. II 3 dell’all. 3 dell’O del 22 giu. 2005 sul traffico di rifiuti (RS 814.610)
-e dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE, in vigore dal
-1° gen. 2007 (RS 730.05; RU 2007 2267).
+Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di rifiuti (RS 814.610),
+dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE (RS 730.05;
+RU 2007 2267) e dal n. 4 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 RS 451
 RS 748.0
 RS 748.01
@@ -280,8 +284,8 @@ franchi
 
 –
 
-ordinanza del 25 agosto 199922 sull’emissione deliberata
-nell’ambiente (art. 24 cpv. 1)
+ordinanza del 10 settembre 200822 sull’emissione
+deliberata nell’ambiente (art. 44 cpv. 1)
 
 – ordinanza del 25 agosto 199923 sull’impiego confinato
 (art. 17 cpv. 1 e 3 nonché art. 18 cpv. 1)
@@ -352,23 +356,22 @@ RS 814.610
 
 814.014
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 franchi
 
-Atti amministrativi secondo l’ordinanza 25 agosto 199933
-
 3.
 
-sull’emissione deliberata nell’ambiente:
+Atti amministrativi secondo l’ordinanza del 10 settembre
+2008 sull’emissione deliberata nell’ambiente:
 a. autorizzazione di disseminazioni sperimentali
+
+1000–20 000
+
 b. sorveglianza di disseminazioni sperimentali, per mezza
 giornata e per persona
 
-1000–20 000
 600–
-
-900
 
 c. autorizzazione di immissione sul mercato
 
@@ -381,14 +384,14 @@ d. decisione relativa ad altre misure
 4.
 
 Controllo della gestione del materiale forestale di
-riproduzione secondo l’ordinanza del 30 novembre 199234
+riproduzione secondo l’ordinanza del 30 novembre 199233
 sulle foreste
 
 200– 1 000
 
 5.
 
-Autorizzazioni secondo l’ordinanza del 29 febbraio 198835
+Autorizzazioni secondo l’ordinanza del 29 febbraio 198834
 sulla caccia
 
 500
@@ -396,7 +399,7 @@ sulla caccia
 6.
 
 Autorizzazione per l’introduzione di pesci e gamberi non
-indigeni secondo l’ordinanza del 24 novembre 199336
+indigeni secondo l’ordinanza del 24 novembre 199335
 relativa alla legge federale sulla pesca
 
 500
@@ -410,9 +413,9 @@ per giorno
 8.
 
 Atti amministrativi nel settore dell’idrologia (art. 57 della LF
-del 24 gen. 199137 sulla protezione delle acque, art. 13 della
-LF del 21 giu. 199138 sulla sistemazione dei corsi d’acqua e
-art. 26 dell’O del 2 nov. 199439 sulla sistemazione dei corsi
+del 24 gen. 199136 sulla protezione delle acque, art. 13 della
+LF del 21 giu. 199137 sulla sistemazione dei corsi d’acqua e
+art. 26 dell’O del 2 nov. 199438 sulla sistemazione dei corsi
 d’acqua):
 
 8.1
@@ -428,6 +431,8 @@ Invio settimanale
 Invio mensile
 – emolumento di base
 Supplemento per
+– registrazioni limnigrafiche, delle temperature o NADUF
+– per ogni copia supplementare
 
 33
 34
@@ -435,11 +440,9 @@ Supplemento per
 36
 37
 38
-39
 
 6
 
-RS 814.911
 RS 921.01
 RS 922.01
 RS 923.01
@@ -447,9 +450,13 @@ RS 814.20
 RS 721.100
 RS 721.100.1
 
+900
+
 540
 24
 140
+96
+24
 
 814.014
 
@@ -457,14 +464,16 @@ Emolumenti dell’UFAM
 
 franchi
 
-– registrazioni limnigrafiche, delle temperature o NADUF
-– per ogni copia supplementare
 – per medie giornaliere o orarie o idrogrammi su supporti
 informatici
 Invio non appena disponibili dei risultati idrometrici
 – emolumento di base
 Supplemento per idrometria
 8.1.2
+
+8.1.3
+
+8.2
 
 Invio senza abbonamento
 Emolumento di base per ordinazione
@@ -478,12 +487,6 @@ tabelle NADUF
 – registrazioni limnigrafiche, delle
 temperature o NADUF
 
-8.1.3
-
-8.2
-
-96
-24
 12
 70
 15
@@ -541,11 +544,12 @@ dispendio
 800
 540
 1100
+
 7
 
 814.014
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 franchi
 
@@ -573,6 +577,8 @@ Uso del canale di taratura
 8.5.1
 
 Taratura dei mulinelli idrometrici
+
+8
 
 100
 15
@@ -648,11 +654,13 @@ Genere del fissaggio del mulinello
 
 140.–
 
+Emolumenti dell’UFAM
+
+814.014
+
 franchi
 
 8.5.2
-
-8
 
 Taratura di apparecchi di misura induttivi
 v = 3,5 m/s
@@ -662,11 +670,6 @@ Per ogni certificato supplementare
 325
 140–325
 9
-
-Emolumenti dell’UFAM
-
-814.014
-
 franchi
 
 8.5.3
@@ -684,4 +687,4 @@ per giorno (max. 9 ore)
 
 10
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
