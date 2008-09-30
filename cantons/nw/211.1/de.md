@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/67321/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/67322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -657,11 +657,10 @@ Todesbescheinigung sowie die weiteren eingereichten Dokumente sind beizulegen.
 
 Art. 18e
 
-Mitteilungen 32
+Mitteilungen 38
 
-1 Die Eintragung, Änderung und Löschung von Personenstandsdaten von ausländischen Personen mit Wohnsitz oder
-Aufenthalt im Kanton werden an die kantonale Fremdenpolizei zur Führung der Kontrollen gemeldet:
-
+Die Eintragung, Änderung und Löschung von Personenstandsdaten von ausländischen Personen mit Wohnsitz oder
+Aufenthalt im Kanton werden an das zuständige kantonale Amt zur Führung der Kontrollen gemeldet:
 1.
 
 durch das kantonale Zivilstandsamt, wenn es für die Beurkundung zuständig ist;
@@ -2179,3 +2178,7 @@ Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraf
 37
 
 SR 211.231
+
+38
+
+Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1403, 1845; in Kraft seit 1. Oktober 2008
