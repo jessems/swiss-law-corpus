@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2008-04-01"
-source: "https://zh.odat.ch/cc/614-060.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/614-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -202,7 +202,7 @@ Bis zur endgültigen Erledigung einer Beanstandung und solange eine Untersuchung
 
 <sup>1</sup> Beschlüsse und Verfügungen des Kantonsrates, des Regierungsrates, der Rechtspflege, der Direktionen, der Staatskanzlei und der Amtsstellen sowie der selbstständigen öffentlichrechtlichen Anstalten, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
 
-<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten[^8]. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
 
 ###### § 26 Mitwirkungspflicht
 
@@ -218,13 +218,13 @@ Mängel von wesentlicher finanzieller Bedeutung sind auf dem Dienstweg unverzüg
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . .[^8]
-- b. Das Wahlgesetz vom 4. September 1983: . . .[^8]
-- c. Das Haftungsgesetz vom 14. September 1969: . . .[^8]
-- d. Das Kantonsratsgesetz vom 5. April 1981: . . .[^8]
-- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^8]
-- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^8]
-- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^8]
+- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . .[^9]
+- b. Das Wahlgesetz vom 4. September 1983: . . .[^9]
+- c. Das Haftungsgesetz vom 14. September 1969: . . .[^9]
+- d. Das Kantonsratsgesetz vom 5. April 1981: . . .[^9]
+- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^9]
+- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^9]
+- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^9]
 
 [^1]: OS 56, 465.
 [^2]: In Kraft seit 1. Juli 2001 (OS 56, 500).
@@ -233,4 +233,5 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^5]: LS 211.1.
 [^6]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^7]: LS 611.
-[^8]: Text siehe OS 56, 472 ff.
+[^8]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^9]: Text siehe OS 56, 472 ff.
