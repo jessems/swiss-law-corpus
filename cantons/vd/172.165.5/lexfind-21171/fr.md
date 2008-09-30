@@ -3,182 +3,129 @@ jurisdiction: "VD"
 number: "172.165.5"
 title: "ARRÊTÉ fixant les émoluments à percevoir par les préfectures"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/115677/fr"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/209160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21171"
 format: "pdf"
 ---
 
-Adopté le 01.10.1993, entrée en vigueur le 01.10.1993 - Etat au 01.01.2006 (en vigueur)
+Entrée en vigueur dès le 01.10.2008 (Actuelle)
+Document généré le : 06.10.2021
 
 ARRÊTÉ
+172.165.5
 fixant les émoluments à percevoir par les préfectures
 (AE-Préf)
-
-172.165.5
-
 du 1 octobre 1993
-
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu la loi du 18 décembre 1934 chargeant le Conseil d'Etat de fixer, par voie d'arrêtés, les émoluments à percevoir pour les
-actes ou décisions émanant du Conseil d'Etat ou de ses départements{a}
-vu la loi du 18 décembre 1969 sur les contraventions{b}
-vu la loi du 26 novembre 1973 d'application du Code pénal suisse{c}
-vu le préavis du Département de l'intérieur et de la santé publique{d}
+vu la loi du 18 décembre 1934 chargeant le Conseil d'Etat de fixer, par voie d'arrêtés, les
+émoluments à percevoir pour les actes ou décisions émanant du Conseil d'Etat ou de ses
+départements [A]
+vu la loi du 18 décembre 1969 sur les contraventions [B]
+vu la loi du 26 novembre 1973 d'application du Code pénal suisse
+vu le préavis du Département de l'intérieur et de la santé publique [C]
 arrête
+[A] Loi du 18.12.1934 chargeant le Conseil d’Etat de fixer, par voie d’arrêtés, les émoluments à
 
-Art. 1 1, 2
-1
+percevoir pour les actes ou décisions émanant du Conseil d’Etat ou de ses départements (BLV
+172.55)
+[B] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[C] Voir l'organigramme de l'Etat de Vaud
 
-Les préfectures perçoivent les émoluments suivants:
+Art. 1
+
+1, 2
+
+1 Les préfectures perçoivent les émoluments suivants:
+
 1.
-Prononcé sans citation
-Fr. 30.- à Fr. 300.2.
-Citation, audience, rédaction et signification du
-Fr. 30.- à Fr. 300.prononcé
+
+Prononcé sans citation : Fr. 30.- à Fr. 300.-
+
+2.
+
+Citation, audience, rédaction et signification du prononcé : Fr. 30.- à Fr. 300.-
+
 3.
-Opérations spéciales (visite domiciliaire, séquestre,
-Fr. 30.- à Fr. 300.inspection locale, reconstitution, etc.)
+
+Opérations spéciales (visite domiciliaire, séquestre, inspection locale, reconstitution, etc.) : Fr. 30.- à
+Fr. 300.-
+
 4.
-Sommation
-Fr. 30.5.
-Réquisition de poursuite
-Fr. 30.6.
-Requête de mainlevée
-Fr. 30.6bis. Conversion d'une amende en arrêts
-Fr. 0.- à Fr. 50.7.
-Mandat requérant l'intervention de la police cantonale
-Fr. 30.8.
-Frais complémentaires lorsque le pli n'a pas été retiré
-Fr. 30.à la poste par faute de l'intéressé
-9.
-Encaissement des amendes d'ordre
-Fr. 50.Art. 2
-1
 
-Les frais de port et ceux de notification ou de communication au représentant légal ou au détenteur de l'autorité
-domestique sont compris dans les montants fixés à l'article premier.
-Art. 3
-1
+Sommation : Fr. 30.-
 
-Les débours, soit les dépenses effectives des préfectures, telles qu'indemnités aux témoins ou aux interprètes et aux
-experts, etc., sont perçus à part.
+5.
+
+Réquisition de poursuite : Fr. 30.-
+
+6.
+
+Requête de mainlevée : Fr. 30.-
+
+6bis. Conversion d'une amende en arrêts : Fr. 0.- à Fr. 50.1
 2
 
-Le tarif des frais en matière judiciaire pénale aest applicable par analogie.
+Modifié par le arrêté du 22.09.1999 entré en vigueur le 22.09.1999
+Modifié par le arrêté du 14.12.2005 entré en vigueur le 01.01.2006
+
+1
+
+7.
+
+Mandat requérant l'intervention de la police cantonale : Fr. 30.-
+
+8.
+
+Frais complémentaires lorsque le pli n'a pas été retiré à la poste par faute de l'intéressé : Fr. 30.-
+
+9.
+
+Encaissement des amendes d'ordre : Fr. 50.-
+
+Art. 2
+
+3
+
+1 Les frais de port et ceux de notification ou de communication au représentant légal ou au détenteur
+
+de l'autorité domestique sont compris dans les montants fixés à l'article premier.
+
+2 Pour le surplus, les articles 15 et suivants du tarif des frais judiciaires pénaux [D] sont applicables à la
+
+consultation et aux copies des dossiers. La préfecture peut renoncer à percevoir tout ou partie de
+l'émolument.
+[D] Tarif du 28.09.2010 des frais judiciaires pénaux (BLV 312.03.1)
+
+Art. 3
+1 Les débours, soit les dépenses effectives des préfectures, telles qu'indemnités aux témoins ou aux
+
+interprètes et aux experts, etc., sont perçus à part.
+
+2 Le tarif des frais en matière judiciaire pénale [D] est applicable par analogie.
+
+[D] Tarif du 28.09.2010 des frais judiciaires pénaux (BLV 312.03.1)
 
 Art. 4
-1
-
-Le paiement des frais doit faire l'objet d'une quittance.
+1 Le paiement des frais doit faire l'objet d'une quittance.
 
 Art. 5
-1
+1 Les préfets peuvent dispenser le condamné de payer tout ou partie des émoluments prévus par le
 
-Les préfets peuvent dispenser le condamné de payer tout ou partie des émoluments prévus par le présent arrêté lorsque
-l'équité l'exige, notamment en cas d'indigence dûment constatée.
+présent arrêté lorsque l'équité l'exige, notamment en cas d'indigence dûment constatée.
+
 Art. 6
-1
+1 L'arrêté du 15 décembre 1989 fixant les émoluments à percevoir par les préfectures en matière de
 
-L'arrêté du 15 décembre 1989 fixant les émoluments à percevoir par les préfectures en matière de répression des
-contraventions est abrogé.
-Art. 7
-1
-
-Le Département de l'intérieur et de la santé publique Aest chargé de l'exécution du présent arrêté qui entre immédiatement
-en vigueur.
-
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (AE-Préf)
-
-172.165.5
-
-en vigueur
-Etat au 01.01.2006
-
-lien vers actes liés
-
-Arrêté fixant les émoluments à percevoir par les préfectures (AE-Préf)
-lien vers acte en vigueur
-
-du 01.10.1993
-
-172.165.5-01
-Art.
-1
-
-Alinéa(s)
-1 ch.1
-
-172.165.5-02
-
-(RA/FAO 1993 381)
-
-modif. en bloc le 22.09.1999
-
-En vigueur le
-
-modif. en bloc le 14.12.2005
-
-(RA/FAO 1993 381)
-
-Entrée en vigueur le 01.10.1993
-
-(RA/FAO 1999 557)
-
-Etat
-Modification
-
-(RA/FAO 27.12.2005)
-
-ev le 22.09.1999
-
-(RA/FAO 1999 557)
-
-historique article
-
-ev le 01.01.2006
-
-(RA/FAO 27.12.2005)
-
-lien vers version 2
-
-Art.
-1
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-
-historique article
-
-172.165.5
-
-Tableau des commentaires (AE-Préf)
-
-lien vers acte en vigueur
-
-Arrêté fixant les émoluments à percevoir par les préfectures (AE-Préf)
-du 01.10.1993
-Art. 3
-
-lien vers article
-
-Comm. a :
+répression des contraventions est abrogé.
 
 Art. 7
+1 Le Département de l'intérieur et de la santé publique est chargé de l'exécution du présent arrêté qui
 
-lien vers article
+entre immédiatement en vigueur.
 
-Comm. A :
+3
 
-en vigueur
+Modifié par le arrêté du 24.09.2008 entré en vigueur le 01.10.2008
+
+2
