@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74715/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/74716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Regierung
 Art. 1.
 1 Die Regierung:
 a) plant eine bedarfsgerechte Spitalversorgung 4;
-b) setzt das Globalbudget für Spitäler und Pflegeheime fest5.
+b) setzt das Globalbudget für Spitäler und Pflegeheime fest 5.
 2 Sie erlässt Vollzugsbestimmungen und kann im Rahmen des Vollzugs mit
 anderen Kantonen und Staaten Vereinbarungen abschliessen.
 Departement
@@ -162,100 +162,89 @@ Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen
 werden die Verfahrensbestimmungen der Bundesgesetzgebung über den
 Allgemeinen Teil des Sozialversicherungsrechts12 sachgemäss angewendet.
 
+IIbis. Mammographie-Screening-Programm 13
+Mammographie-Screening-Programm
+Art. 16bis.14
+1
+Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach
+der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen
+zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni
+199915.
+2 Die Regierung kann die Durchführung des Programms mit
+Leistungsvereinbarung einer privaten Organisation übertragen.
+Datenherausgabe
+Art. 16ter.16
+1
+Die politischen Gemeinden liefern dem Kanton oder der von ihm
+bezeichneten privaten Organisation die zur Durchführung des Programms
+erforderlichen Personendaten.
+
 III. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) G über die Verwaltungsrechtspflege
 Art. 17.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 13 wird wie
-folgt geändert:
+17
 
-Art. 42 lit. b bis und b ter.
-1
-Beim Versicherungsgericht können mit Rekurs angefochten
-werden:
-b bis) Verfügungen der Kontrollstelle für Krankenversicherung;
-b ter)Einspracheentscheide der Sozialversicherungsanstalt des
-Kantons St.Gallen über Prämienverbilligungen für
-Versicherte in bescheidenen wirtschaftlichen Verhältnissen;
-Art. 65 lit. a.
-1 Das Versicherungsgericht beurteilt:
-a)Streitigkeiten nach Art. 57 Abs. 3 sowie Art. 59, 86 und 89
-eidgKVG;
 b) EG zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und
 Invalidenversicherung
 Art. 18.
-Das Einführungsgesetz zur Bundesgesetzgebung über die Alters-,
-Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994 14 wird wie
-folgt geändert:
-Invalidenversicherung
+18
 
-Art. 15.
-1 Die politischen Gemeinden beteiligen sich im Verhältnis ihrer
-Einwohnerzahl zu zwei Fünfteln am kantonalen Beitrag an die
-Leistungen nach der Bundesgesetzgebung über die
-Invalidenversicherung15.
 Aufhebung bisherigen Rechts
 Art. 19.
 1
 Aufgehoben werden:
-a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966 16;
-b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979 17;
+a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966 19;
+b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979 20;
 c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai
-196418.
+196421.
 Übergangsbestimmungen
 a) Kantonsbeiträge zur Ermässigung der Kinderprämien
-Art. 20.19
+Art. 20.22
 1
 Kantonsbeiträge zur Ermässigung der Kinderprämien werden den nach
 bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1995
 ausgerichtet.
-
 b) Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege
-Art. 21.20
-1 Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege werden
+Art. 21.23
+1
+Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege werden
 den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im
 Jahr 1996 ausgerichtet.
+
 2
+
 Grundlage bilden die anrechenbaren Leistungen des Jahres 1995.
-3
 Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch
 die Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre
 Kantonsbeiträge nach bisherigem Recht.
+3
+
 Vollzugsbeginn
 Art. 22.
 1
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
-Die Präsidentin des Grossen Rates:
-Verena Koller
-Der Staatssekretär:
-Dr. Dieter J. Niedermann
-Landammann und Regierung des Kantons St.Gallen
-erklären:21
-Das Einführungsgesetz zur Bundesgesetzgebung über die
-Krankenversicherung wurde am 9. November 1995 rechtsgültig, nachdem
-innerhalb der Referendumsfrist vom 9. Oktober 1995 bis 8. November 1995
-kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.22
-Das Einführungsgesetz wird ab 1. Januar 1996 angewendet.
-St.Gallen, 21. November 1995
-Der Landammann:
-lic. iur. Peter Schönenberger
-Im Namen der Regierung,
-Der Staatssekretär:
-Dr. Dieter J. Niedermann
 
-1 Vom Grossen Rat erlassen am 28. September 1995; nach unbenützter
-Referendumsfrist rechtsgültig geworden am 9. November 1995; in Vollzug ab
-1. Januar 1996. Geändert durch Abschnitt II Ziff. 9 des V. Nachtrags zur VRP
-vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Nachtrag vom 29. November
-2006, nGS 42-66; Art. 4 des G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
-vom 23. September 2007, nGS 43-40 (sGS 813.6).
+Schlussbestimmungen des II. Nachtrags vom 29. Juli 200824
+II.
+Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses. Danach wird
+der Erlass solange angewendet, als die Krankenversicherer nach Bundesrecht
+verpflichtet sind, die Kosten der Screening-Mammographie zu übernehmen.25
+
+1 nGS 30-121. Vom Grossen Rat erlassen am 28. September 1995; nach
+unbenützter Referendumsfrist rechtsgültig geworden am 9. November 1995;
+in Vollzug ab 1. Januar 1996. Geändert durch Abschnitt II Ziff. 9 des
+V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1);
+Nachtrag vom 29. November 2006, nGS 42-66; Art. 4 des G über die
+Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung
+zwischen Bund und Kantonen vom 23. September 2007, nGS 43-40 (sGS
+813.6); II. Nachtrag vom 29. Juli 2008, nGS 43-130.
 2 ABl 1995, 1511.
 3 eidgKVG und eidgenössische Vollzugserlasse dazu.
 4 Art. 39 Abs. 1 lit. d des BG über die Krankenversicherung vom 18. März
-1994 (Referendumsvorlage BBl 1994 II, 236).
+1994 (Referendumsvorlage BBl 1994 ll, 236).
 5 Art. 51 und 54 des BG über die Krankenversicherung vom 18. März 1994
-(Referendumsvorlage BBl 1994 II, 236).
+(Referendumsvorlage BBl 1994 ll, 236).
 6 Gesundheitsdepartement, Art. 26bis lit. o GeschR, sGS 141.3.
 7 Art. 89 des BG über die Krankenversicherung vom 18. März 1994
 (Referendumsvorlage BBl 1994 II, 236).
@@ -269,22 +258,16 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den
 Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR
 830.11.
-13 sGS 951.1.
-14 sGS 350.1.
-15 Art. 78 Abs. 2 des BG über die Invalidenversicherung vom 19. Juni
-1959, SR 831.20.
-16 nGS 26-130 (sGS 331.11).
-
-17
-18
-19
-20
-21
-22
-
-sGS 311.1.
-sGS 381.1.
-Fassung gemäss Nachtrag.
-Fassung gemäss Nachtrag.
-ABl 1995, 2844.
-Referendumsvorlage siehe ABl 1995, 2281.
+13 Eingefügt durch II. Nachtrag.
+14 Eingefügt durch II. Nachtrag.
+15 SR 832.102.4.
+16 Eingefügt durch II. Nachtrag.
+17 Überholt durch V. Nachtrag zum VRP, nGS 42-55 (sGS 951.1).
+18 Überholt durch SHG, nGS 33-104 (sGS 381.1).
+19 nGS 26-130 (sGS 331.11).
+20 sGS 311.1.
+21 sGS 381.1.
+22 Fassung gemäss Nachtrag.
+23 Fassung gemäss Nachtrag.
+24 nGS 43-130.
+25 Art. 12e Bst. c KLV, SR 832.112.31.
