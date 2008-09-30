@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Verordnung vom 17. Oktober 2001 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20070701-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.21
 
 (Arzneimittelverordnung, VAM)
-vom 17. Oktober 2001 (Stand am 1. Juli 2007)
+vom 17. Oktober 2001 (Stand am 1. Oktober 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Heilmittelgesetz vom 15. Dezember 20001 (HMG),
@@ -54,7 +54,7 @@ f.
 
 die Marktüberwachung und die Vigilance;
 
-g.6 ...
+g.6 …
 1bis Sie gilt sinngemäss auch für Transplantatprodukte nach Artikel 3 Buchstabe d
 des Transplantationsgesetzes vom 8. Oktober 20047.8
 
@@ -131,8 +131,8 @@ mit gentechnisch veränderten Organismen
 1 Das
 
 Gesuch für die Zulassung zum Inverkehrbringen eines Arzneimittels mit
-gentechnisch veränderten Organismen (GVO) muss zusätzlich zu den Anforderungen nach dem HMG auch diejenigen nach Artikel 14 der Freisetzungsverordnung
-vom 25. August 199911 erfüllen.
+gentechnisch veränderten Organismen (GVO) muss zusätzlich zu den Anforderungen nach dem HMG auch diejenigen nach Artikel 28 der Freisetzungsverordnung
+vom 10. September 200811 erfüllen.12
 
 2 Unter
 
@@ -142,6 +142,7 @@ zuständige Behörde das Zulassungsverfahren.
 9
 10
 11
+12
 
 2
 
@@ -149,6 +150,8 @@ Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2
 in Kraft seit 1. Juli 2007 (SR 810.211).
 SR 812.212.1
 SR 814.911
+Fassung gemäss Anhang 5 Ziff. 1 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 
 Arzneimittelverordnung
 
@@ -183,14 +186,15 @@ Voranzeige
 2 Es räumt der Gesuchstellerin eine angemessene Frist für die Einreichung allfällig
 
 noch notwendiger Unterlagen ein.
-Art. 712
+Art. 713
 
 Zulassung
 
 1 Das Institut erteilt die Zulassung, wenn das Arzneimittel die Anforderungen der
 
-Heilmittelgesetzgebung erfüllt; Artikel 44 bleibt vorbehalten. Enthält das Arzneimittel gentechnisch veränderte Organismen, müssen für eine Zulassung zum Inverkehrbringen zusätzlich die Voraussetzungen der Freisetzungsverordnung vom
-25. August 199913 erfüllt sein.
+Heilmittelgesetzgebung erfüllt; Artikel 44 bleibt vorbehalten. Enthält das Arzneimittel gentechnisch veränderte Organismen, so müssen für eine Zulassung zum
+Inverkehrbringen zusätzlich die Voraussetzungen der Freisetzungsverordnung vom
+10. September 200814 erfüllt sein.15
 2 Das Institut erteilt für Tierarzneimittel, die zur Behandlung von der Lebensmittelgewinnung dienenden Tieren bestimmt sind, die Zulassung nur, wenn diese Arzneimittel so beschaffen sind, dass die gewonnenen Lebensmittel die Gesundheit nicht
 gefährden. Er konsultiert das Bundesamt für Gesundheit, falls für die betreffenden
 Wirkstoffe noch keine Rückstandsregelung besteht.
@@ -207,12 +211,14 @@ Art. 8
 
 1 Die Zulassung ist übertragbar.
 2 Die Zulassung darf nicht als Zertifikat verwendet werden.
-
-12
 13
+14
+15
 
 Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 SR 814.911
+Fassung gemäss Anhang 5 Ziff. 1 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 
 3
 
@@ -292,9 +298,9 @@ Art. 13
 1 Das Institut überprüft die Arzneimittel einzeln oder als Gruppe nach Artikel 16
 
 Absatz 3 HMG periodisch.
-2 Es bestimmt die Periodizität der Überprüfung für die Arzneimittel oder Arzneimit-
+2 Es bestimmt die Periodizität der Überprüfung für die Arzneimittel oder Arznei-
 
-telgruppen, indem es insbesondere folgende Kriterien berücksichtigt:
+mittelgruppen, indem es insbesondere folgende Kriterien berücksichtigt:
 a.
 
 das Anwendungsgebiet des Arzneimittels;
@@ -317,9 +323,9 @@ Art. 14
 
 Sprache
 
-1 Die Angaben und Texte auf dem Behälter und dem Packungsmaterial sind mindes-
+1 Die Angaben und Texte auf dem Behälter und dem Packungsmaterial sind min-
 
-tens in zwei Amtssprachen abzufassen.
+destens in zwei Amtssprachen abzufassen.
 2 Die Arzneimittel-Fachinformation muss mindestens in deutscher und in französi-
 
 scher Sprache abgefasst werden.
@@ -341,9 +347,9 @@ gekennzeichnet sein.
 
 der Packungsbeilage (Patienteninformation) ist der Hinweis «enthält gentechnisch
 verändertes X», «enthält genetisch verändertes X», «besteht aus gentechnisch verändertem X» oder «besteht aus genetisch verändertem X» anzubringen. In der Arzneimittel-Fachinformation muss die Art des GVO und der gentechnischen Veränderung
-angegeben werden.14
+angegeben werden.16
 
-14
+16
 
 Fassung gemäss Ziff. I 1 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
 im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
@@ -358,7 +364,7 @@ Heilmittel
 
 die Kennzeichnung von Stoffen und Stoffgemischen, die Bestandteil von
 Arzneimitteln und von Lebensmitteln sein können, gelten die Bestimmungen der
-Lebensmittelverordnung vom 1. März 199515.
+Lebensmittelverordnung vom 1. März 199517.
 
 Art. 16
 
@@ -367,7 +373,7 @@ Anpassung der Arzneimittelinformation
 Die Zulassungsinhaberin ist verpflichtet, die Arzneimittelinformation dem aktuellen
 Stand von Wissenschaft und Technik sowie neuen Ereignissen und Bewertungen
 anzupassen. Sie hat die Änderungen vorgängig dem Institut vorzulegen. Das Verfahren richtet sich nach den Artikeln 10 und 11.
-Art. 16a16
+Art. 16a18
 
 Veröffentlichung
 
@@ -404,9 +410,9 @@ weg, eine neue Darreichungsform, eine neue Dosierung oder die Anwendung auf
 eine neue Zieltierart zugelassen, so kann sich ein Gesuch nach Absatz 1 auf die
 entsprechenden Prüfungsergebnisse abstützen, sofern:
 
-15
+17
 
-16
+18
 
 6
 
@@ -464,14 +470,14 @@ Absatz 1 angesetzten Frist von 30 Tagen nicht geäussert, so wird das Zulassungs
 Art. 19
 
 Verfahren zur Inaktivierung oder Eliminierung
-von Krankheitserregern17
+von Krankheitserregern19
 
 1 Wer Blut oder labile Blutprodukte mit einem Verfahren behandeln will, mit dem
 
 bestimmte Krankheitserreger inaktiviert oder eliminiert werden, braucht für dieses
 Verfahren eine Zulassung des Instituts.
 
-17
+19
 
 Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2007,
 in Kraft seit 1. Juli 2007 (SR 810.211).
@@ -489,7 +495,7 @@ die Sicherheit noch die Qualität des Produktes beeinträchtigt.
 3 Werden am Verfahren Änderungen vorgenommen, so müssen diese dem Institut
 
 vorgängig zur Genehmigung unterbreitet werden.
-Art. 19a18
+Art. 19a20
 
 Verfahren für nichtstandardisierbare Transplantatprodukte
 
@@ -540,16 +546,16 @@ die Notwendigkeit einer ärztlichen oder tierärztlichen Diagnose oder Überwach
 
 3 Das Institut publiziert die Stofflisten und passt diese kontinuierlich dem Stand von
 
-Wissenschaft und Technik an.19
+Wissenschaft und Technik an.21
 Art. 21
 
 Betäubungsmittel und psychotrope Stoffe
 
 Für Betäubungsmittel und psychotrope Stoffe gelten die besonderen Bestimmungen
-der Betäubungsmittelverordnung vom 29. Mai 199620.
-18
-19
+der Betäubungsmittelverordnung vom 29. Mai 199622.
 20
+21
+22
 
 8
 
@@ -660,14 +666,14 @@ wenn wesentliche Anwendungseinschränkungen oder wichtige unerwünschte Arzneimi
 3 Diese Arzneimittel können von Medizinalpersonen ohne ärztliche oder tierärztliche
 Verschreibung abgegeben werden.
 
-Art. 25a21
+Art. 25a23
 
 Abgabe durch Fachleute der Komplementärmedizin
 
 Neben den Personen nach Artikel 25 Absatz 1 HMG dürfen Personen mit einem
 Diplom einer eidgenössisch anerkannten Ausbildung in einem Bereich der Komplementärmedizin bei der Ausübung ihres Berufs durch das Institut bezeichnete, nicht
 verschreibungspflichtige Arzneimittel selbstständig abgeben.
-Art. 25b22
+Art. 25b24
 
 Erweiterte Abgabekompetenz für Drogistinnen und Drogisten
 
@@ -682,7 +688,7 @@ erneuert werden.
 3 Sind die Voraussetzungen nach Absatz 1 nicht mehr gegeben, ist die Ermächtigung
 
 zu widerrufen. Den Betroffenen ist eine angemessene Anpassungsfrist zu gewähren.
-Art. 25c23
+Art. 25c25
 
 Familienplanungsstellen
 
@@ -691,9 +697,9 @@ eine entsprechende kantonal anerkannte Ausbildung verfügen, ermächtigen, im
 Rahmen ihrer Tätigkeit die «Pille danach» abzugeben. Er sorgt bei der Abgabe für
 ein einheitliches und sicheres Verfahren unter direkter Aufsicht einer Medizinalperson.
 
-21
-22
 23
+24
+25
 
 10
 
@@ -749,7 +755,7 @@ seine Anwendung keine Fachberatung erfordert.
 
 allen Personen abgegeben werden.
 
-3a. Kapitel:24 Anwendung verschreibungspflichtiger Arzneimittel
+3a. Kapitel:26 Anwendung verschreibungspflichtiger Arzneimittel
 Art. 27a
 
 Fachleute mit eidgenössisch anerkannter Ausbildung
@@ -790,7 +796,7 @@ Personen angewendet werden dürfen.
 
 eine geeignete Medizinalperson.
 
-24
+26
 
 Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
 
@@ -869,8 +875,8 @@ Arzneimittelverordnung
 
 3 Die für die Verschreibung, Abgabe und Anwendung von Tierarzneimitteln gelten-
 
-den Anforderungen nach der Tierarzneimittelverordnung vom 18. August 200425
-müssen eingehalten werden.26
+den Anforderungen nach der Tierarzneimittelverordnung vom 18. August 200427
+müssen eingehalten werden.28
 Art. 30
 
 Informationspflicht der kantonalen Behörden
@@ -902,7 +908,7 @@ die Vorschriften über die Arzneimittelwerbung befolgt werden;
 
 c.
 
-die Arzneimittel richtig gekennzeichnet sind.27
+die Arzneimittel richtig gekennzeichnet sind.29
 
 3 Ergibt
 
@@ -922,9 +928,9 @@ Kontrolle der Rechtmässigkeit des Vertriebs durch das Institut
 
 sungspflichtigen Arzneimitteln sowie labilen Blutprodukten ist das Institut zuständig. Es überwacht insbesondere, ob:
 
-25
-26
 27
+28
+29
 
 a.
 
@@ -984,7 +990,7 @@ dies für erforderlich erachtet.
 2 Die Durchführung von Inspektionen im Ausland sowie die Befugnisse der Ins-
 
 pektorinnen und Inspektoren richten sich nach den Artikeln 42 Absätze 2 und 3 und
-43 der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200128.
+43 der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200130.
 
 2. Abschnitt: Periodischer Bericht über die Arzneimittelsicherheit
 Art. 34
@@ -1002,7 +1008,7 @@ Meldepflicht für die Herstellerin oder die Zulassungsinhaberin
 
 festgestellten vermuteten Arzneimittelrisiken melden:
 
-28
+30
 
 14
 
@@ -1034,19 +1040,19 @@ ungewöhnliche Einschränkungen des Vertriebs.
 
 2 Die Informationen nach Absatz 1 Buchstaben a–c müssen als anonymisierte Ein-
 
-zelmeldungen eingereicht werden, alle verfügbaren relevanten Informationen enthalten und insbesondere darlegen, ob die unerwünschte Arzneimittelwirkung bekannt
-ist und ob risikomindernde Massnahmen vorgesehen sind.
+zelmeldungen eingereicht werden, alle verfügbaren relevanten Informationen enthalten und insbesondere darlegen, ob die unerwünschte Arzneimittelwirkung
+bekannt ist und ob risikomindernde Massnahmen vorgesehen sind.
 3 Die Meldung von Qualitätsmängeln (Art. 35 Abs. 1 Bst. d) richtet sich bei labi-
 
 len Blutprodukten nach Artikel 25 der Arzneimittel-Bewilligungsverordnung vom
-17. Oktober 200129.
+17. Oktober 200131.
 4 Von Arzneimittelrisiken, die im Ausland festgestellt werden, müssen die Herstel-
 
 lerin oder die Zulassungsinhaberin dem Institut melden:
 a.
 
-bisher nicht bekannte unerwünschte Arzneimittelwirkungen, wenn Massnahmen zur Wahrung der Arzneimittelsicherheit oder weitere Abklärungen
-im Hinblick auf solche Massnahmen erforderlich sind;
+bisher nicht bekannte unerwünschte Arzneimittelwirkungen, wenn Massnahmen zur Wahrung der Arzneimittelsicherheit oder weitere Abklärungen im
+Hinblick auf solche Massnahmen erforderlich sind;
 
 b.
 
@@ -1069,7 +1075,7 @@ Meldefristen
 
 Kenntnisnahme durch die Herstellerin oder die Zulassungsinhaberin gemeldet werden:
 
-29
+31
 
 a.
 
@@ -1078,8 +1084,7 @@ unverzüglich und auf keinen Fall später als 15 Tage nach Erhalt der Kenntnis b
 b.
 
 unverzüglich und auf keinen Fall später als 15 Tage nach Feststellung des
-Problems bei Häufungen bekannter oder bisher nicht bekannter unerwünschter Arzneimittelwirkungen, einschliesslich schwerwiegenden Missbrauchs
-und schwerwiegender Intoxikationen (Art. 35 Abs. 1 Bst. c);
+Problems bei Häufungen bekannter oder bisher nicht bekannter unerwünschter Arzneimittelwirkungen, einschliesslich schwerwiegenden Missbrauchs und schwerwiegender Intoxikationen (Art. 35 Abs. 1 Bst. c);
 
 c.
 
@@ -1182,12 +1187,11 @@ Meldestelle nach Absatz 1 muss die vorschriftsgemässe Weiterleitung der
 meldepflichtigen Informationen an das Institut sicherstellen. Sie ist für die vollständige und fristgerechte Beantwortung von Fragen des Instituts im Zusammenhang mit
 Risiken des Arzneimittels verantwortlich.
 
-3 Die Zulassungsinhaberin oder die Herstellerin bezeichnet eine fachlich qualifizier-
+3 Die Zulassungsinhaberin oder die Herstellerin bezeichnet eine fachlich qualifi-
 
-te Person, die für die Erfüllung der Meldepflicht für unerwünschte Arzneimittelwirkungen verantwortlich ist. Sie kann diese Pflicht einer geeigneten dritten Person
-übertragen. Die Anforderungen an die fachkompetente Person sind in Artikel 7
-Absatz 3 Buchstabe f der Arzneimittel-Bewilligungsverordnung vom 17. Oktober
-200130 festgelegt.
+zierte Person, die für die Erfüllung der Meldepflicht für unerwünschte Arzneimittelwirkungen verantwortlich ist. Sie kann diese Pflicht einer geeigneten dritten
+Person übertragen. Die Anforderungen an die fachkompetente Person sind in Artikel 7 Absatz 3 Buchstabe f der Arzneimittel-Bewilligungsverordnung vom
+17. Oktober 200132 festgelegt.
 4 Institutionen, die labile Blutprodukte anwenden, richten ein System der Qualitäts-
 
 sicherung für die Anwendung von labilen Blutprodukten nach dem aktuellen Stand
@@ -1197,7 +1201,7 @@ für die Erfüllung der Meldepflichten verantwortlich ist.
 7. Kapitel: Grundsätze der Guten Laborpraxis
 Art. 40
 
-...31
+…33
 
 1 Die Gesuchstellerin muss sicherstellen, dass die Prüfprogramme, die Durchführung
 
@@ -1206,7 +1210,7 @@ Prüfergebnisse dem Stand von Wissenschaft und Technik entsprechen.
 2 Nichtklinische Prüfungen zur Bestimmung der Eigenschaften oder der Sicherheit
 
 von Prüfgegenständen sind unter Einhaltung der Grundsätze der Guten Laborpraxis
-nach der Verordnung vom 18. Mai 200532 über die Gute Laborpraxis durchzuführen.33
+nach der Verordnung vom 18. Mai 200534 über die Gute Laborpraxis durchzuführen.35
 3 Absatz 2 gilt nicht für Untersuchungen zur Wirkungsweise (primäre und sekundäre
 
 Pharmakodynamik).
@@ -1216,11 +1220,11 @@ nicht oder nicht vollständig einhalten, so begründet sie das gegenüber dem In
 In begründeten Fällen bewertet das Institut die Qualität und Zuverlässigkeit der
 Prüfung sowie die Einhaltung der Anforderungen nach Absatz 1 und entscheidet
 über den Einbezug der entsprechenden nicht-klinischen Prüfungen zur Begutachtung.
-30
-31
-
 32
 33
+
+34
+35
 
 SR 812.212.1
 Aufgehoben durch Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Änderung
@@ -1237,7 +1241,7 @@ in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 Heilmittel
 
-Art. 41-4234
+Art. 41–4236
 
 8. Kapitel: Vollzug
 Art. 43
@@ -1262,33 +1266,60 @@ b.
 erteilt die behördliche Chargenfreigabe für immunologische Arzneimittel für
 den tierärztlichen Gebrauch nach Artikel 17 HMG.
 
-Art. 44a35
+Art. 44a37
 
-Mitwirkung des BUWAL
+Mitwirkung des Bundesamts für Umwelt (BAFU)38
 
 1 Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Tierarzneimittels zuge-
 
-lassen wird, ist die Zustimmung des BUWAL einzuholen.
-2 Beim übrigen Vollzug ist das BUWAL in Zweifelsfällen oder auf dessen Antrag
+lassen wird, ist die Zustimmung des BAFU einzuholen. Beim übrigen Vollzug ist
+das BAFU in Fällen mit besonderer Umweltrelevanz oder auf dessen Antrag anzuhören.
+2 Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Humanarzneimittels
+zugelassen wird, sind die Umweltrisiken zu beurteilen. Die Beurteilung richtet sich
+nach der Leitlinie der Europäischen Arzneimittel-Agentur (EMEA) vom 1. Juni
+200639 über die Beurteilung des Umweltrisikos von Arzneimitteln zum menschlichen Gebrauch. Das BAFU ist in Fällen mit besonderer Umweltrelevanz oder auf
+dessen Antrag anzuhören.
+3 Beim Vollzug von Bestimmungen über Arzneimittel mit gentechnisch veränderten
 
-anzuhören; Differenzen sind im Verfahren nach Artikel 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199736 zu bereinigen.
-Art. 44b37
+Organismen richtet sich die Mitwirkung nach der Freisetzungsverordnung vom
+10. September 200840.
+36
+
+37
+
+38
+
+39
+
+40
+
+18
+
+Aufgehoben durch Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
+Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037). Fassung gemäss
+Anhang 5 Ziff. 2 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit
+1. Okt. 2008 (SR 814.911).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+Doc.Ref.EMEA/CHMP/SWP/4447/00 vom 1. Juni 2006. Das Dokument kann bei der
+Europäischen Arzneimittel-Agentur (EMEA) unter folgender Internetadresse bezogen
+werden: http://www.emea.europa.eu.
+SR 814.911
+
+Arzneimittelverordnung
+
+Art. 44b41
+
+812.212.21
 
 Bearbeiten von Personendaten
 
 1 Die für den Vollzug zuständigen Organe sind befugt, die Personendaten zu bear-
 
 beiten, die sie benötigen, um alle ihnen nach dieser Verordnung übertragenen Aufgaben zu erfüllen. Dazu gehören auch:
-
-34
-
-35
-36
-37
-
-18
-
 a.
 
 Daten über die Gesundheit, die im Zusammenhang mit der behördlichen
@@ -1297,26 +1328,16 @@ Marktüberwachung (Art. 58 und 59 HMG) erhoben werden;
 b.
 
 Daten über administrative und strafrechtliche Verfolgungen und Sanktionen,
-die für die Beurteilung von Bewilligungsgesuchen, namentlich bei der Beurteilung, ob eine fachtechnisch verantwortliche Person für diese Aufgabe
+die für die Beurteilung von Bewilligungsgesuchen, namentlich bei der
+Beurteilung, ob eine fachtechnisch verantwortliche Person für diese Aufgabe
 geeignet ist, wesentlich sind.
 
-Aufgehoben durch Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
-Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
-SR 172.010
-Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-Arzneimittelverordnung
-
-812.212.21
-
-2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199238 über
+2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199242 über
 
 den Datenschutz.
 
-9. Kapitel: Schlussbestimmungen39
-Art. 44c40
+9. Kapitel: Schlussbestimmungen43
+Art. 44c44
 
 Drogistinnen und Drogisten ohne eidgenössisches Diplom
 
@@ -1344,35 +1365,39 @@ Pharmakotherapie abhängig gemacht werden.
 lichen Übergangsfrist (Art. 95 Abs. 6 HMG) Arzneimittel nach Artikel 26 nur noch
 abgeben, wenn sie oder er eine vom Kanton festgelegte Weiterbildung und Prüfung
 über Pharmakotherapie absolviert hat.
-Art. 44d41
+
+41
+42
+43
+44
+
+Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
+SR 235.1
+Ursprünglich vor Art. 45. Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004
+(AS 2004 4037).
+Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+19
+
+812.212.21
+Art. 44d45
+
+Heilmittel
 
 Übergangsbestimmung für Transplantatprodukte
 
 Wer Transplantatprodukte bereits in Verkehr bringt, muss dem Institut das Zulassungsgesuch bis zum 31. Dezember 2007 einreichen. Sie oder er darf die Transplantatprodukte bis zum Entscheid des Instituts weiter in Verkehr bringen.
 Art. 45
 
-Inkrafttreten42
+Inkrafttreten46
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-38
-39
-40
-41
-42
-
-SR 235.1
-Ursprünglich vor Art. 45. Fassung gemäss Ziff. I 3 der V vom 18. Aug. 2004
-(AS 2004 4037).
-Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
-Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2007,
-in Kraft seit 1. Juli 2007 (SR 810.211).
-Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-19
-
-812.212.21
+45
+46
 
 20
 
-Heilmittel
+Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2007,
+in Kraft seit 1. Juli 2007 (SR 810.211).
+Eingefügt durch Ziff. I 3 der V vom 18. Aug. 2004 (AS 2004 4037).
