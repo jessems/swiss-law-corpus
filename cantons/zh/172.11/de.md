@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/123509/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/123511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 1
 
@@ -140,7 +140,7 @@ des laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 3
 
@@ -235,7 +235,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 5
 
@@ -326,7 +326,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 7
 
@@ -413,7 +413,7 @@ d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 f. Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 9
 
@@ -504,7 +504,7 @@ Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 11
 
@@ -599,7 +599,7 @@ besondere Vollmachten erteilen.
 Beschlüssen
 oder ausnahmsweise durch besondere Mitteilung eröffnet.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 13
 
@@ -626,13 +626,15 @@ Aufgaben
 wahr:
 a. Herausgabe der amtlichen Publikationsorgane,
 b. Förderung und Koordination der Nutzung von elektronischen
-Mitteln zur Kommunikation und für den Geschäftsverkehr mit der
-Öffentlichkeit (e-Government),
-c. Vereinheitlichung des Zugangs zu den Informationen im Sinne von
-§ 20 Abs. 1 des Gesetzes über die Information und den Datenschutz vom 12. Februar 20072,
+Mitteln zur Kommunikation und für den Geschäftsverkehr mit
+der Öffentlichkeit (e-Government),
+c.5 Koordination der Umsetzung des Gesetzes über die Information
+und den Datenschutz vom 12. Februar 2007 (IDG)2 durch die
+kantonale Verwaltung,
 d. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
 e. Postdienst und Weibeldienst,
-f. Beglaubigungen,
+f.
+Beglaubigungen,
 g. weitere Aufgaben gemäss dieser Verordnung.
 
 Ausserordentliche
@@ -699,7 +701,7 @@ der Mittel von Fonds.
 weiteren, in Anhang 2 dieser Verordnung bezeichneten Verwaltungseinheiten gegliedert.
 2 Änderungen der Gliederung einer Direktion, welche die Verwaltungseinheiten mit Amtsstruktur betreffen, beschliesst der Regierungsrat.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 15
 
@@ -711,7 +713,8 @@ VOG RR
 Wirken sich solche Änderungen auf die Zuständigkeitsbereiche anderer Direktionen aus, sind sie vom Regierungsrat zu genehmigen. Die
 Staatskanzlei führt Anhang 2 entsprechend nach.
 
-Direktionsvorsteherin oder
+Direktionsvorsteherin
+oder
 Direktionsvorsteher
 
 § 60. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
@@ -723,7 +726,8 @@ b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss
 Anhang 2 dieser Verordnung,
 c. die Zuweisung der einzelnen Aufgabenbereiche,
 d. Vertretungsbefugnisse und Finanzkompetenzen,
-e. Grundsätze der Information und Kommunikation der Direktion.
+e.5 Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG2 erforderlichen
+Regelungen.
 2 Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann ein
 Globalbudget mittels Leistungsaufträgen auf einen oder mehrere
@@ -750,7 +754,6 @@ d. Finanzen,
 e. Logistik,
 f. Controlling,
 g. Information und Kommunikation.
-
 16
 
 VOG RR
@@ -791,7 +794,7 @@ gegenüber ihren Vorgesetzten für die Führung der ihnen unterstellten
 Einheiten sowie für die Erfüllung der diesen übertragenen Aufgaben
 verantwortlich.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 17
 
@@ -875,7 +878,7 @@ Staatskanzlei zusammen, die mit Fragen der Aussenbeziehungen ver- Aussenbeziehun
 traut ist. Die Vertreterin oder der Vertreter der Staatskanzlei leitet das
 Gremium.
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 19
 
@@ -922,6 +925,8 @@ OS 62, 273; Begründung siehe ABl 2007, 1333.
 LS 170.4.
 3 LS 170.7.
 4 LS 172.1.
+5 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
+seit 1. Oktober 2008.
 2
 
 20
@@ -932,7 +937,6 @@ VOG RR
 
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
-
 A. Direktion der Justiz und des Innern
 1. Justizvollzug einschliesslich Begnadigungen
 2. Strafverfolgung Erwachsene einschliesslich Rechtshilfe und Auslieferungen
@@ -955,13 +959,16 @@ A. Direktion der Justiz und des Innern
 19. Aufsicht über die Vermittlung von Wohn- und Geschäftsräumen
 20. Intervention gegen häusliche Gewalt
 21. Schlichtung gemäss Gleichstellungsgesetz
-22. Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen Aussenbeziehungen
-23. Verfassungsrecht, Gerichtsorganisation, Zivil- und Strafrecht, Zivil-, Strafund Verwaltungsverfahrensrecht, Schuldbetreibungsrecht und Konkursrecht, je unter Vorbehalt der Zuständigkeit anderer Direktionen
+22. Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen
+Aussenbeziehungen
+23. Verfassungsrecht, Gerichtsorganisation, Zivil- und Strafrecht, Zivil-, Straf- und
+Verwaltungsverfahrensrecht, Schuldbetreibungsrecht und Konkursrecht, je
+unter Vorbehalt der Zuständigkeit anderer Direktionen
 24. Politische Rechte
 25. Enteignungsrecht
 26. Rechtsetzungstechnik
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 21
 
@@ -992,8 +999,7 @@ C. Finanzdirektion
 Finanz- und Rechnungswesen sowie Finanzcontrolling
 Vermögensverwaltung und Tresorerie
 Steuerwesen und Steuerverwaltung
-Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und
-Kantonen
+Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen
 5. Versicherungswesen und Staatshaftung
 6. Salz- und Bergregal
 7. Aufsicht über den Gebührenbezug der Notariate
@@ -1003,7 +1009,8 @@ Kantonen
 11. Zentrale Beschaffung von Drucksachen und Material
 12. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 D. Volkswirtschaftsdirektion
-1. Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
+1. Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung
+Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
 2. Öffentlicher Verkehr
 
 22
@@ -1012,17 +1019,20 @@ VOG RR
 
 172.11
 
-3. Strassenverkehr (Strategisch-politische Gesamtverantwortung, insbesondere: Verkehrsrecht einschliesslich Grundlagen der Verkehrsfinanzierung:
-Erarbeitung von Strategien in den Bereichen Hochleistungsstrassen,
-Hauptverkehrsstrassen, Radwege, Verkehrsmanagement sowie der Werterhaltung der Infrastruktur; Ausarbeitung von Programmen für Planung,
-Projektierung und Realisierung; Projektierung bis zur Kredit- und Baubewilligung; Bauherrenfunktion; Strassenfonds; Budgetierung sowie mittel- und langfristige Finanzplanung; Controlling; Beitragswesen; Baupolizei; Planung und Projektierung von Lärmschutzmassnahmen)
+3. Strassenverkehr (Strategisch-politische Gesamtverantwortung, insbesondere:
+Verkehrsrecht einschliesslich Grundlagen der Verkehrsfinanzierung: Erarbeitung von Strategien in den Bereichen Hochleistungsstrassen, Hauptverkehrsstrassen, Radwege, Verkehrsmanagement sowie der Werterhaltung der Infrastruktur; Ausarbeitung von Programmen für Planung, Projektierung und
+Realisierung; Projektierung bis zur Kredit- und Baubewilligung; Bauherrenfunktion; Strassenfonds; Budgetierung sowie mittel- und langfristige Finanzplanung; Controlling; Beitragswesen; Baupolizei; Planung und Projektierung
+von Lärmschutzmassnahmen)
 4. Luftverkehr, Flughafen
 5. Stärkung des Wirtschaftsstandortes Kanton Zürich (Standortförderung)
 6. Arbeitsbewilligungen für Ausländerinnen und Ausländer
-7. Vollzug der flankierenden Massnahmen zum Personenfreizügigkeitsabkommen und Geschäftsstelle Tripartite Kommission (TPK)
-8. Arbeitnehmerschutz (betriebliche Unfallverhütung und Gesundheitsschutz), Arbeitszeitbewilligungen (Vollzug ArG und UVG)
+7. Vollzug der flankierenden Massnahmen zum Personenfreizügigkeitsabkommen
+und Geschäftsstelle Tripartite Kommission (TPK)
+8. Arbeitnehmerschutz (betriebliche Unfallverhütung und Gesundheitsschutz),
+Arbeitszeitbewilligungen (Vollzug ArG und UVG)
 9. Belange des Aussenlärms von Industrie und Gewerbe (Umweltschutzgesetz)
-10. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
+10. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung
+und den Personalverleih
 11. Öffentliche Arbeitsvermittlung, Arbeitslosenversicherung (Vollzug AVIG)
 12. Führung der Arbeitslosenkasse des Kantons Zürich
 13. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIGAnspruch (EG AVIG)
@@ -1030,8 +1040,7 @@ Projektierung und Realisierung; Projektierung bis zur Kredit- und Baubewilligung
 15. Wohnbauförderung
 16. Wirtschaftliche Landesversorgung
 E. Gesundheitsdirektion
-1. Gesundheitswesen einschliesslich Prävention und Gesundheitsförderung,
-Aufsicht und Bewilligungen
+1. Gesundheitswesen einschliesslich Prävention und Gesundheitsförderung, Aufsicht und Bewilligungen
 2. Somatische und Psychiatrische Versorgung
 3. Spitalwesen und -finanzierung
 4. Medizinisches und pharmazeutisches Berufswesen
@@ -1040,7 +1049,8 @@ Aufsicht und Bewilligungen
 7. Gift-, Heil-, Betäubungsmittelwesen
 8. Lebensmittelkontrolle
 9. Veterinärwesen, Viehhandel, Tierseuchen und Tierschutz
-1. 10. 07 - 58
+
+1. 10. 08 - 62
 
 23
 
@@ -1051,7 +1061,8 @@ VOG RR
 F. Bildungsdirektion
 1. Bildungswesen einschliesslich Aufsicht
 2. Bildungsplanung, -controlling und -statistik
-3. Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen und Berufsfachschulen
+3. Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen
+und Berufsfachschulen
 4. Controlling der Hochschulinstitutionen
 5. Jugend- und Familienhilfe
 6. Stipendien
@@ -1061,15 +1072,12 @@ F. Bildungsdirektion
 10. Aufsicht über die Lehrbetriebe
 G. Baudirektion
 1. Strassenbau und -unterhalt
-2. Öffentlicher Grund einschliesslich Bewilligungen (im Bereich Strassen
-beschränkt auf Vorhaben ohne strategische Bedeutung wie Leitungen
-Reklamen/Plakataushang, Ablagerungen, Sicht- und Schallschutzwände,
-Sendeanlagen)
-3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen,
-Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
+2. Öffentlicher Grund einschliesslich Bewilligungen (im Bereich Strassen beschränkt auf Vorhaben ohne strategische Bedeutung wie Leitungen Reklamen/Plakataushang, Ablagerungen, Sicht- und Schallschutzwände, Sendeanlagen)
+3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen, Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
 4. Bewirtschaftung der Betriebsliegenschaften des Kantons
 5. Liegenschaftengeschäfte des Finanzvermögens
-6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
+6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung
+bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 7. Öffentliches Baurecht
 8. Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer
 Beiträge)
@@ -1099,14 +1107,13 @@ VOG RR
 25. Fischerei und Jagd
 26. Lärmschutz
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 25
 
 172.11
 Anhang 2: Gliederung der Direktionen
 (§ 59)
-
 1. Justiz und Inneres
 1.1 Verwaltungseinheiten mit Amtsstruktur
 a. Amt für Justizvollzug
@@ -1172,7 +1179,7 @@ c. Verkehr und Infrastruktur Strasse
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 27
 
@@ -1218,7 +1225,6 @@ VOG RR
 Anhang 3: Selbstständige Entscheidkompetenzen
 der Verwaltungseinheiten
 (§ 66)
-
 Verwaltungseinheit
 
 Sachbereiche mit Entscheidungskompetenz
@@ -1236,16 +1242,17 @@ Bürgerrechts, Entlassung aus dem Kantonsbürgerrecht und dem Schweizer
 Bürgerrecht,
 b. Aufsicht über das Zivilstandswesen,
 c. Beschwerden gegen Anordnungen der
-Zivilstandsämter gemäss Art. 90 Abs. 1
-der eidgenössischen Zivilstandsverordnung vom 28. April 2004,
+Zivilstandsämter gemäss Art. 90 Abs. 1 der
+eidgenössischen Zivilstandsverordnung vom
+28. April 2004,
 d. Anordnungen gegenüber Gemeinden
 gestützt auf das Finanzausgleichsgesetz,
-e. Aufsichtsrechtliche Anordnungen und
-Massnahmen gegenüber den Gemeinden.
+e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden.
 Ordnungsbussen gemäss Art. 943 OR.
 
 4. Volkswirtschaftsdirektion
 4.1 Amt für Wirtschaft und Arbeit
+
 4.2 Amt für Verkehr
 
 Gesamter Aufgabenbereich, ausgenommen
@@ -1259,7 +1266,7 @@ Gesamter Aufgabenbereich.
 5.2 Kantonales Laboratorium
 5.3 Kantonsapotheke
 
-1. 10. 07 - 58
+1. 10. 08 - 62
 
 Gesamter Aufgabenbereich, ausgenommen
 Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Tierärztin oder
@@ -1278,20 +1285,25 @@ Verwaltungseinheit
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
-5.4 Heilmittelkontrolle
+5.4
 
 Gesamter Aufgabenbereich, ausgenommen
 Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Apothekerin,
-Apotheker, Drogistin, Drogist, Augenoptikerin oder Augenoptiker.
+Apotheker, Drogistin, Drogist, Augenoptikerin
+oder Augenoptiker.
 Gesamter Aufgabenbereich.
 
-5.5 Psychiatrische Universitätsklinik
-5.5 Zürich
+Heilmittelkontrolle
+
+5.5
+
+Psychiatrische Universitätsklinik
+Zürich
 5.6 Psychiatriezentrum Rheinau
 5.7 Psychiatrie-Zentrum Hard
 5.8 Integrierte Psychiatrie Winterthur
 5.9 Kinder- und Jugendpsychiatrischer
-5.9 Dienst
+Dienst
 5.10 Zentralwäscherei Zürich
 
 Gesamter Aufgabenbereich.
@@ -1302,18 +1314,22 @@ Gesamter Aufgabenbereich.
 
 6. Bildungsdirektion
 6.1 Hochschulamt
+6.2 Mittelschul- und Berufsbildungsamt
+
+6.3 Volksschulamt
+
+6.4 Amt für Jugend und Berufsberatung
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
-6.2 Mittelschul- und Berufsbildungsamt Anordnungen betreffend Lohneinstufung,
-Urlaub, Entlassung, Stundenreduktion,
-Dienstaltersgeschenke und die damit zusammenhängenden Besoldungsregelungen.
-6.3 Volksschulamt
+Anordnungen betreffend Lohneinstufung,
+Urlaub, Entlassung, Stundenreduktion, Dienstaltersgeschenke und die damit zusammenhängenden Besoldungsregelungen.
 Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999,
 ausgenommen Anordnungen gemäss
 §§ 3 Abs. 1 und 4, 10, 14 Abs. 2 und 20.
-6.4 Amt für Jugend und Berufsberatung a. Ausrichtung und Rückforderung von
+a. Ausrichtung und Rückforderung von
 Ausbildungsbeiträgen,
 b. Aufsicht über die Adoptionsvermittlung.
+
 7. Baudirektion
 7.1 Amt für Landschaft und Natur
 
@@ -1321,6 +1337,5 @@ b. Aufsicht über die Adoptionsvermittlung.
 
 Gesamter Aufgabenbereich, ausgenommen
 Erlasse von Schutzanordnungen im Bereich
-Naturschutz, Entscheide über Einsprachen
-im landwirtschaftlichen Pachtrecht sowie
-Festsetzung von Waldentwicklungsplänen.
+Naturschutz, Entscheide über Einsprachen im
+landwirtschaftlichen Pachtrecht sowie Festsetzung von Waldentwicklungsplänen.
