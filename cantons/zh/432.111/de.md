@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "432.111"
 title: "Archivverordnung"
 lang: "de"
-version: "2005-08-01"
-source: "https://zh.odat.ch/cc/432.111-050.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/432.111-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21867"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,75 +18,86 @@ Archivverordnung
 
 ###### § 1 Geltungsbereich
 
-Diese Verordnung regelt
+<sup>1</sup> Diese Verordnung regelt
 
-- a) die Aufbewahrung von Akten der öffentlichen Organe der kantonalen Verwaltung im Hinblick auf die Übernahme und Archivierung durch das Staatsarchiv,
-- b) die Organisation, die Aufgaben und die Rechte des Staatsarchivs. Sie gilt sinngemäss für die öffentlichen Organe der Gemeinden, soweit diese keine eigenen Regelungen erlassen haben.
+- a. die Aufbewahrung von Akten der öffentlichen Organe der kantonalen Verwaltung im Hinblick auf die Übernahme und Archivierung durch das Staatsarchiv,
+- b. die Organisation, die Aufgaben und die Rechte des Staatsarchivs.
+
+<sup>2</sup> Sie gilt sinngemäss für die öffentlichen Organe der Gemeinden, soweit diese keine eigenen Regelungen erlassen haben.
 
 ###### § 2 Begriffe
 
-Elektronische und andere Aufzeichnungen sind insbesondere digital und analog gespeicherte Informationen auf magnetischen, optischen oder anderweitigen Speichermedien.
+<sup>1</sup> Elektronische und andere Aufzeichnungen sind insbesondere digital und analog gespeicherte Informationen auf magnetischen, optischen oder anderweitigen Speichermedien.
 
-Ergänzende Unterlagen sind insbesondere
+<sup>2</sup> Ergänzende Unterlagen sind insbesondere
 
-- a) Steuerungs- und Findmittel wie Verzeichnisse, Registraturpläne, Geschäftskontrollen, Karteien, Listen in jeglicher Aufzeichnungsform,
-- b) technische Hilfsmittel und Daten, die notwendig sind, um Informationen verständlich zu machen und zu nutzen. Aktenablagen sind Einrichtungen der öffentlichen Organe, die der geordneten Aufbewahrung der Akten dienen, bevor sie einem Archiv mit Fachpersonal zur Übernahme angeboten werden. Amtsdruckschriften sind einmalig oder periodisch erscheinende Publikationen, die im Auftrag oder unter Mitwirkung von öffentlichen Organen erstellt wurden und für die Öffentlichkeit bestimmt oder einem eingeschränkten Empfängerkreis zugänglich sind. Als Amtsdruckschriften gelten namentlich folgende Publikationen öffentlicher Organe:[^2]
-- a) öffentlich zugängliche Druckpublikationen,
-- b) Handbücher und Dienstanweisungen,
-- c) Kommissions- und Expertenberichte,
-- d) Gutachten und Studien.
+- a. Steuerungs- und Findmittel wie Verzeichnisse, Registraturpläne, Geschäftskontrollen, Karteien, Listen in jeglicher Aufzeichnungsform,
+- b. technische Hilfsmittel und Daten, die notwendig sind, um Informationen verständlich zu machen und zu nutzen.
+
+<sup>3</sup> Aktenablagen sind Einrichtungen der öffentlichen Organe, die der geordneten Aufbewahrung der Akten dienen, bevor sie einem Archiv mit Fachpersonal zur Übernahme angeboten werden.
+
+<sup>4</sup> Amtsdruckschriften sind einmalig oder periodisch erscheinende Publikationen, die im Auftrag oder unter Mitwirkung von öffentlichen Organen erstellt wurden und für die Öffentlichkeit bestimmt oder einem eingeschränkten Empfängerkreis zugänglich sind. Als Amtsdruckschriften gelten namentlich folgende Publikationen öffentlicher Organe:[^2]
+
+- a. öffentlich zugängliche Druckpublikationen,
+- b. Handbücher und Dienstanweisungen,
+- c. Kommissions- und Expertenberichte,
+- d. Gutachten und Studien.
 
 ###### § 3 Archive mit Fachpersonal
 
-Als Archive mit Fachpersonal gelten neben dem Staatsarchiv die Stadtarchive von Zürich und Winterthur, das Universitätsarchiv sowie die von der Direktion der Justiz und des Innern bezeichneten weiteren Archive.[^3]
+<sup>1</sup> Als Archive mit Fachpersonal gelten neben dem Staatsarchiv die Stadtarchive von Zürich und Winterthur, das Universitätsarchiv sowie die von der Direktion der Justiz und des Innern bezeichneten weiteren Archive.[^3]
 
-Ihnen stehen gegenüber den öffentlichen Organen in ihrem Zuständigkeitsbereich sinngemäss die Rechte des Staatsarchivs zu.
+<sup>2</sup> Ihnen stehen gegenüber den öffentlichen Organen in ihrem Zuständigkeitsbereich sinngemäss die Rechte des Staatsarchivs zu.
 
-###### § 4 Schutzfristen
+###### § 4[^4] Schutzfristen
 
-Als Anlage gilt der Zeitpunkt, in dem die Akten geschlossen wurden.
+<sup>1</sup> Sind weder Todes- noch Geburtsdatum einer Person feststellbar, endet die Schutzfrist 80 Jahre, nachdem die Akten geschlossen wurden.
 
-Sind weder Todes- noch Geburtsdatum einer Person feststellbar, endet die Schutzfrist 80 Jahre nach der Anlage.
+<sup>2</sup> Wichtige Gründe für die Einsichtnahme in archivierte Akten mit Personendaten verstorbener Personen im Sinn von § 11 Abs. 2 des Archivgesetzes[^5] liegen vor, wenn
 
-Wichtige Gründe für die Einsichtnahme in archivierte Akten mit Personendaten im Sinn von § 10 Abs. 2 des Archivgesetzes[^4] liegen vor, wenn
+- a. die Einsichtnahme im überwiegenden Interesse der Rechtsnachfolgerin oder des Rechtsnachfolgers der verstorbenen Person erfolgt oder diese zugestimmt haben oder deren Zustimmung nach den Umständen vorausgesetzt werden kann,
+- b. die Akten für Gesetzgebung, Rechtsprechung, statistische oder wissenschaftliche Zwecke oder einen Entscheid über die Rechte der Rechtsnachfolgerinnen oder -nachfolger verstorbener Personen benötigt werden.
 
-- a) die Einsichtnahme im überwiegenden Interesse der betroffenen Person erfolgt oder diese zugestimmt hat oder ihre Zustimmung nach den Umständen vorausgesetzt werden kann,
-- b) die Akten für Gesetzgebung, Rechtsprechung, statistische oder wissenschaftliche Zwecke oder einen Entscheid über die Rechte betroffener Personen benötigt werden. Das Archiv entscheidet über Gesuche um Einsichtnahme.
+<sup>3</sup> Das Archiv entscheidet über Gesuche um Einsichtnahme.
 
-###### § 5 Übergang der datenschutzrechtlichen Verantwortung
+###### § 5[^4] Übergang der datenschutzrechtlichen Verantwortung
 
-Mit der Übernahme von Akten wird das Staatsarchiv zum verantwortlichen Organ im Sinn des Datenschutzgesetzes. Die Aufbewahrung im Auftrag im Sinn von § 13 bleibt vorbehalten.
+Mit der Übernahme von Akten wird das Staatsarchiv zum verantwortlichen Organ im Sinn des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^6]. Die Aufbewahrung im Auftrag im Sinne von § 13 bleibt vorbehalten.
 
 ###### § 6 Archivwürdigkeit
 
-Akten sind archivwürdig, wenn sie voraussichtlich von dauerndem Wert sind für
+<sup>1</sup> Akten sind archivwürdig, wenn sie voraussichtlich von dauerndem Wert sind für
 
-- a) die Dokumentierung der Organisation und der Tätigkeit des öffentlichen Organs,
-- b) die Sicherung berechtigter Interessen betroffener Personen oder Dritter,
-- c) das Verständnis der Gegenwart und der Geschichte,
-- d) die Gesetzgebung, die Verwaltungstätigkeit oder die Rechtsprechung,
-- e) die Wissenschaft und die Forschung. Das Staatsarchiv bewertet nach Anhörung der öffentlichen Organe die Archivwürdigkeit der Akten. Es entscheidet abschliessend.
+- a. die Dokumentierung der Organisation und der Tätigkeit des öffentlichen Organs,
+- b. die Sicherung berechtigter Interessen betroffener Personen oder Dritter,
+- c. das Verständnis der Gegenwart und der Geschichte,
+- d. die Gesetzgebung, die Verwaltungstätigkeit oder die Rechtsprechung,
+- e. die Wissenschaft und die Forschung.
+
+<sup>2</sup> Das Staatsarchiv bewertet nach Anhörung der öffentlichen Organe die Archivwürdigkeit der Akten. Es entscheidet abschliessend.
 
 # II. Grundsätze für die Aktenablage der öffentlichen Organe
 
 ###### § 7 Leitung
 
-Das öffentliche Organ bezeichnet eine für die Aktenablage verantwortliche Person.
+<sup>1</sup> Das öffentliche Organ bezeichnet eine für die Aktenablage verantwortliche Person.
 
-Diese arbeitet mit dem Staatsarchiv zusammen.
+<sup>2</sup> Diese arbeitet mit dem Staatsarchiv zusammen.
 
 ###### § 8 Organisation
 
-Akten werden nach Möglichkeit im Original aufbewahrt.
+<sup>1</sup> Akten werden nach Möglichkeit im Original aufbewahrt.
 
-Hilfsmittel, die für die Reproduzierung erforderlich sind, werden mitaufbewahrt.
+<sup>2</sup> Hilfsmittel, die für die Reproduzierung erforderlich sind, werden mitaufbewahrt.
 
-Bei der Ablage wird darauf geachtet, dass
+<sup>3</sup> Bei der Ablage wird darauf geachtet, dass
 
-- a) die Akten vollständig und verlässlich sind, so dass die Geschäftsvorgänge daraus jederzeit nachvollziehbar sind,
-- b) die Akten nach Verfahrensart, Sachgebiet, Eingangs-, Erledigungsdatum oder anderen geeigneten und eindeutigen Kriterien geordnet sind,
-- c) die eingesetzten technischen Hilfsmittel, insbesondere im Bereich der Büroautomation, mit den technischen Vorgaben des Kantons übereinstimmen,
-- d) alterungsbeständige Informationsträger sowie Beschreibstoffe und sonstige Hilfsmittel verwendet werden, die Gewähr für eine ausreichende Lebensdauer bieten. Öffentliche Organe führen Registraturpläne und Verzeichnisse zum Zweck der Erschliessung ihrer Akten.
+- a. die Akten vollständig und verlässlich sind, so dass die Geschäftsvorgänge daraus jederzeit nachvollziehbar sind,
+- b. die Akten nach Verfahrensart, Sachgebiet, Eingangs-, Erledigungsdatum oder anderen geeigneten und eindeutigen Kriterien geordnet sind,
+- c. die eingesetzten technischen Hilfsmittel, insbesondere im Bereich der Büroautomation, mit den technischen Vorgaben des Kantons übereinstimmen,
+- d. alterungsbeständige Informationsträger sowie Beschreibstoffe und sonstige Hilfsmittel verwendet werden, die Gewähr für eine ausreichende Lebensdauer bieten.
+
+<sup>4</sup> Öffentliche Organe führen Registraturpläne und Verzeichnisse zum Zweck der Erschliessung ihrer Akten.
 
 ###### § 9 Räumliche Anforderungen
 
@@ -94,23 +105,23 @@ Die Räume für Aktenablagen müssen abschliessbar sein und die Akten vor schäd
 
 ###### § 10 Anbietungspflicht
 
-Die öffentlichen Organe bieten ihre Akten dem Staatsarchiv an, sobald sie diese nicht mehr benötigen, in der Regel periodisch, spätestens aber 30 Jahre nach ihrer Anlage. In begründeten Fällen kann das Staatsarchiv mit den öffentlichen Organen längere Aufbewahrungsfristen vereinbaren.
+<sup>1</sup> Die öffentlichen Organe bieten ihre Akten dem Staatsarchiv an, sobald sie diese nicht mehr benötigen, in der Regel periodisch, spätestens aber zehn Jahre danach.[^4]
 
-Fällt eine öffentliche Aufgabe durch die Auflösung des Organs oder seine Überführung ins Zivilrecht dahin, bietet das Organ die bis zu diesem Zeitpunkt entstandenen Akten dem Staatsarchiv an.
+<sup>2</sup> Fällt eine öffentliche Aufgabe durch die Auflösung des Organs oder seine Überführung ins Zivilrecht dahin, bietet das Organ die bis zu diesem Zeitpunkt entstandenen Akten dem Staatsarchiv an.
 
-Die öffentlichen Organe sorgen für den Transport der Akten ins Staatsarchiv.
+<sup>3</sup> Die öffentlichen Organe sorgen für den Transport der Akten ins Staatsarchiv.
 
-Das Staatsarchiv kann ein öffentliches Organ verpflichten, angebotene archivwürdige Akten weiter aufzubewahren, wenn sie aus Kapazitätsgründen nicht sofort übernommen werden können.
+<sup>4</sup> Das Staatsarchiv kann ein öffentliches Organ verpflichten, angebotene archivwürdige Akten weiter aufzubewahren, wenn sie aus Kapazitätsgründen nicht sofort übernommen werden können.
 
 ###### § 10a[^2] Ablieferungspflicht
 
-Die öffentlichen Organe stellen dem Staatsarchiv von jeder Amtsdruckschrift unmittelbar nach derer Fertigstellung ein Exemplar zu. Von der Ablieferungspflicht ausgenommen sind Drucksachen mit geringem Informationsgehalt wie Werbematerial, Einladungen und Formulare.
+<sup>1</sup> Die öffentlichen Organe stellen dem Staatsarchiv von jeder Amtsdruckschrift unmittelbar nach derer Fertigstellung ein Exemplar zu. Von der Ablieferungspflicht ausgenommen sind Drucksachen mit geringem Informationsgehalt wie Werbematerial, Einladungen und Formulare.
 
-Handbücher und Dienstanweisungen sind ablieferungspflichtig, wenn sie bereichsübergreifend oder für mindestens 50 Personen verbindlich sind. Die Ablieferungspflicht bezieht sich auch auf deren Änderungen und Aktualisierungen.
+<sup>2</sup> Handbücher und Dienstanweisungen sind ablieferungspflichtig, wenn sie bereichsübergreifend oder für mindestens 50 Personen verbindlich sind. Die Ablieferungspflicht bezieht sich auch auf deren Änderungen und Aktualisierungen.
 
-Das ablieferungspflichtige öffentliche Organ kann für Amtsdruckschriften, die nicht für die Öffentlichkeit bestimmt sind, eine Schutzfrist von bis zu 30 Jahren festlegen. Während der Schutzfrist werden die Druckschriften wie geschützte Akten behandelt.
+<sup>3</sup> Das ablieferungspflichtige öffentliche Organ kann für Amtsdruckschriften, die nicht für die Öffentlichkeit bestimmt sind, eine Schutzfrist von bis zu 30 Jahren festlegen. Während der Schutzfrist werden die Druckschriften wie geschützte Akten behandelt.
 
-In begründeten Fällen kann das Staatsarchiv mit dem ablieferungspflichtigen Organ abweichende Vereinbarungen schliessen. Es regelt insbesondere die Ablieferung von Amtsdruckschriften in elektronischer Form.
+<sup>4</sup> In begründeten Fällen kann das Staatsarchiv mit dem ablieferungspflichtigen Organ abweichende Vereinbarungen schliessen. Es regelt insbesondere die Ablieferung von Amtsdruckschriften in elektronischer Form.
 
 # III. Staatsarchiv
 
@@ -124,19 +135,19 @@ Das Staatsarchiv ist ein Amt der Direktion der Justiz und des Innern und wird vo
 
 Das Staatsarchiv hat die Aufgabe:
 
-- a) die archivwürdigen Akten auszuwählen, zu bewerten und zu verzeichnen,
-- b) die Bestände zu erhalten,
-- c) die Benützbarkeit der Bestände zu gewährleisten,
-- d) Forschungen zur Landes-, Orts- und Personengeschichte durch Beratung, durch Erarbeitung von Registern und Dokumentationen sowie durch Publikation von Quellen und Inventaren zu fördern und zu erleichtern,
-- e) seine Bestände durch Öffentlichkeitsarbeit bekannt zu machen,
-- f) die fachliche Aufsicht über die Archive auszuüben sowie die öffentlichen Organe in Fragen der Aktenablage zu beraten und zu unterstützen,
-- g) Aufzeichnungen und Überlieferungsgut privater Herkunft zu übernehmen, wo dies für die Ergänzung der Bestände und die zürcherische Geschichte von Bedeutung ist.
+- a. die archivwürdigen Akten auszuwählen, zu bewerten und zu verzeichnen,
+- b. die Bestände zu erhalten,
+- c. die Benützbarkeit der Bestände zu gewährleisten,
+- d. Forschungen zur Landes-, Orts- und Personengeschichte durch Beratung, durch Erarbeitung von Registern und Dokumentationen sowie durch Publikation von Quellen und Inventaren zu fördern und zu erleichtern,
+- e. seine Bestände durch Öffentlichkeitsarbeit bekannt zu machen,
+- f. die fachliche Aufsicht über die Archive auszuüben sowie die öffentlichen Organe in Fragen der Aktenablage zu beraten und zu unterstützen,
+- g. Aufzeichnungen und Überlieferungsgut privater Herkunft zu übernehmen, wo dies für die Ergänzung der Bestände und die zürcherische Geschichte von Bedeutung ist.
 
 ###### § 13 Aufbewahrung im Auftrag
 
-Das Staatsarchiv kann im Einvernehmen mit einem öffentlichen Organ Akten aufbewahren, für die noch keine Anbietungspflicht besteht und über deren Archivwürdigkeit noch nicht entschieden worden ist.
+<sup>1</sup> Das Staatsarchiv kann im Einvernehmen mit einem öffentlichen Organ Akten aufbewahren, für die noch keine Anbietungspflicht besteht und über deren Archivwürdigkeit noch nicht entschieden worden ist.
 
-Bis zur Übernahme in das Archivgut des Staatsarchivs bleibt das öffentliche Organ für den Datenschutz verantwortlich. Dem Staatsarchiv ist nur eine Bearbeitung im Hinblick auf künftige Archivierung erlaubt.
+<sup>2</sup> Bis zur Übernahme in das Archivgut des Staatsarchivs bleibt das öffentliche Organ für den Datenschutz verantwortlich. Dem Staatsarchiv ist nur eine Bearbeitung im Hinblick auf künftige Archivierung erlaubt.
 
 ###### § 14 Benützungsordnung
 
@@ -150,9 +161,9 @@ Das Staatsarchiv kann für die Anbietung und die Übernahme von Akten Weisungen 
 
 ###### § 16 Zugang zu den Aktenablagen
 
-Das Staatsarchiv hat zu den Aktenablagen der öffentlichen Organe Zugang, soweit es zur sachgerechten und rationellen Erfüllung seiner Aufgaben notwendig ist.
+<sup>1</sup> Das Staatsarchiv hat zu den Aktenablagen der öffentlichen Organe Zugang, soweit es zur sachgerechten und rationellen Erfüllung seiner Aufgaben notwendig ist.
 
-Es wird bei Projekten zur elektronischen Aktenverwaltung angehört.
+<sup>2</sup> Es wird bei Projekten zur elektronischen Aktenverwaltung angehört.
 
 ###### § 17 Auslagerung
 
@@ -164,50 +175,50 @@ Dem Staatsarchiv ist von Werken, die ganz oder teilweise auf der Benützung sein
 
 ###### § 19 Ältere Archivteile
 
-Als ältere Archivteile im Sinn von § 6 Abs. 2 des Archivgesetzes[^4] gelten die mehr als 50 Jahre alten Bestände.
+<sup>1</sup> Als ältere Archivteile im Sinn von § 6 Abs. 2 des Archivgesetzes[^5] gelten die mehr als 50 Jahre alten Bestände.
 
-Nach der Übernahme dieser Bestände verfügt das Staatsarchiv selbständig darüber.
+<sup>2</sup> Nach der Übernahme dieser Bestände verfügt das Staatsarchiv selbstständig darüber.
 
 ## 3. Zugänglichkeit des Archivguts
 
-###### § 20 Einsichtnahme – a) Allgemein
+###### § 20[^4] Einsichtnahme – a. Allgemein
 
-Die Archivbestände des Staatsarchivs stehen der Öffentlichkeit nach Ablauf der Schutzfrist im Rahmen der Benützungsordnung grundsätzlich unentgeltlich zur Einsichtnahme zur Verfügung.
+<sup>1</sup> Die Archivbestände des Staatsarchivs stehen der Öffentlichkeit im Rahmen der Benützungsordnung und unter Beachtung gesetzlicher Schutzfristen grundsätzlich unentgeltlich zur Einsichtnahme zur Verfügung.
 
-Teile von archivierten Akten können vom Staatsarchiv vor Ablauf der Schutzfrist öffentlich zugänglich gemacht werden, wenn dadurch keine schützenswerten öffentlichen und privaten Interessen beeinträchtigt werden und die Aufteilung nur geringen betrieblichen Aufwand erfordert.
+<sup>2</sup> Die Einsichtnahme geschieht unter Aufsicht. Das Staatsarchiv kann verlangen, dass sich die Benützerin oder der Benützer ausweist.
 
-Die Einsichtnahme geschieht unter Aufsicht. Das Staatsarchiv kann verlangen, dass sich die Benützerin oder der Benützer ausweist.
+###### § 21[^4] b. Einschränkung und Verweigerung
 
-###### § 21 b) Einschränkung und Verweigerung
+<sup>1</sup> Einschränkung und Verweigerung der Einsichtnahme richten sich nach dem IDG[^6]. Darüber hinaus kann das Staatsarchiv die Einsichtnahme einschränken oder verweigern, wenn
 
-Die Einsichtnahme kann eingeschränkt oder verweigert werden, wenn
+- a. der Zustand der Archivalien es erfordert,
+- b. die Vereinbarung mit den Deponenten von Archivalien privater Herkunft dies verlangt.
 
-- a) schützenswerte öffentliche oder private Interessen entgegenstehen,
-- b) durch die Einsichtnahme ein unverhältnismässiger Verwaltungsaufwand entstehen würde,
-- c) der Zustand der Archivalien es erfordert,
-- d) die Vereinbarung mit den Deponenten von Archivalien privater Herkunft dies verlangt. Wo es zum Schutz der Archivalien notwendig ist, können anstelle von Originalen Kopien zur Verfügung gestellt werden.
+<sup>2</sup> Wo es zum Schutz der Archivalien notwendig ist, können anstelle von Originalen Kopien zur Verfügung gestellt werden.
 
 ###### § 22 Ausleihe
 
-Ausleihe von Archivalien an Dritte ist in der Regel nur für Ausstellungen und unter den folgenden Voraussetzungen möglich:
+<sup>1</sup> Ausleihe von Archivalien an Dritte ist in der Regel nur für Ausstellungen und unter den folgenden Voraussetzungen möglich:
 
-- a) der Zustand der Archivalien erlaubt die Ausleihe,
-- b) die Ausstellungsbedingungen entsprechen hinsichtlich Transport, Sicherheit und konservatorischen Verhältnissen den Archivierungsbedingungen,
-- c) die Urheberrechte an den Archivalien sind gewährleistet,
-- d) der Leihnehmer oder die Leihnehmerin trägt die Kosten für Sicherheitskopien,
-- e) die Ausleihe verursacht keinen unverhältnismässigen Aufwand. Für die Ausleihe von Archivalien privater Herkunft gelten die bei der Übernahme getroffenen Vereinbarungen.
+- a. der Zustand der Archivalien erlaubt die Ausleihe,
+- b. die Ausstellungsbedingungen entsprechen hinsichtlich Transport, Sicherheit und konservatorischen Verhältnissen den Archivierungsbedingungen,
+- c. die Urheberrechte an den Archivalien sind gewährleistet,
+- d. der Leihnehmer oder die Leihnehmerin trägt die Kosten für Sicherheitskopien,
+- e. die Ausleihe verursacht keinen unverhältnismässigen Aufwand.
+
+<sup>2</sup> Für die Ausleihe von Archivalien privater Herkunft gelten die bei der Übernahme getroffenen Vereinbarungen.
 
 ###### § 23 Nutzung zu gewerblichen Zwecken
 
-Die Nutzung von Archivalien zu gewerblichen Zwecken bedarf einer Bewilligung.
+<sup>1</sup> Die Nutzung von Archivalien zu gewerblichen Zwecken bedarf einer Bewilligung.
 
-Die Bewilligung kann von einer vertraglichen Regelung des Nutzungsumfangs und einer Gewinnbeteiligung des Staatsarchivs abhängig gemacht werden.
+<sup>2</sup> Die Bewilligung kann von einer vertraglichen Regelung des Nutzungsumfangs und einer Gewinnbeteiligung des Staatsarchivs abhängig gemacht werden.
 
 ###### § 24 Verstösse gegen die Benützungsordnung
 
-Das Staatsarchiv kann bei schweren Verstössen gegen die Benützungsordnung das Benützungsrecht entziehen oder einschränken.
+<sup>1</sup> Das Staatsarchiv kann bei schweren Verstössen gegen die Benützungsordnung das Benützungsrecht entziehen oder einschränken.
 
-Als schwere Verstösse gelten insbesondere vorsätzliche oder grobfahrlässige Beschädigung und Veränderung von Archivalien sowie wiederholte Veränderung des Ordnungszustands von Archivalien.
+<sup>2</sup> Als schwere Verstösse gelten insbesondere vorsätzliche oder grobfahrlässige Beschädigung und Veränderung von Archivalien sowie wiederholte Veränderung des Ordnungszustands von Archivalien.
 
 ###### § 25 Rechte betroffener Personen
 
@@ -229,15 +240,15 @@ Die Archivkommission berät den Regierungsrat und die obersten kantonalen Gerich
 
 Die nachstehenden Verordnungen werden aufgehoben:
 
-- a) Verordnung über die Gemeindearchive vom 21. April 1960;
-- b) Verordnung für die Archive der Bezirksbehörden vom 24. November 1921;
-- c) Verordnung über das Staatsarchiv vom 10. April 1974.
+- a. Verordnung über die Gemeindearchive vom 21. April 1960;
+- b. Verordnung für die Archive der Bezirksbehörden vom 24. November 1921;
+- c. Verordnung über das Staatsarchiv vom 10. April 1974.
 
 ###### § 29 Übergangsbestimmungen
 
-Abgelieferte Akten öffentlicher Organe, welche das Staatsarchiv noch nicht übernommen hat, werden bis zur Übernahme oder Rückgabe nach den Bestimmungen über das Aufbewahren im Auftrag behandelt.
+<sup>1</sup> Abgelieferte Akten öffentlicher Organe, welche das Staatsarchiv noch nicht übernommen hat, werden bis zur Übernahme oder Rückgabe nach den Bestimmungen über das Aufbewahren im Auftrag behandelt.
 
-Für die aus den Gerichts- und Gemeindearchiven dem Staatsarchiv übergebenen Prozessakten und Spruchbücher gelten bis zur Änderung der Verordnung des Obergerichts über die Archive der Gerichte, der Friedensrichter-, Gemeindeammann-, Stadtammann- und der Betreibungsämter vom 29. Juni 1994[^5] die Schutzfristen des Archivgesetzes[^4] und dieser Verordnung.
+<sup>2</sup> Für die aus den Gerichts- und Gemeindearchiven dem Staatsarchiv übergebenen Prozessakten und Spruchbücher gelten bis zur Änderung der Verordnung des Obergerichts über die Archive der Gerichte, der Friedensrichter-, Gemeindeammann-, Stadtammann- und der Betreibungsämter vom 29. Juni 1994[^7] die Schutzfristen des Archivgesetzes[^5] und dieser Verordnung.
 
 ###### § 30 Inkrafttreten
 
@@ -246,5 +257,7 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 [^1]: OS 54, 956.
 [^2]: Eingefügt durch RRB vom 22. Juni 2005 (OS 60, 258). In Kraft seit 1. August 2005.
 [^3]: Fassung gemäss RRB vom 22. September 2004 (OS 59, 288). In Kraft seit 1. November 2004.
-[^4]: 432.11.
-[^5]: 211.16.
+[^4]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 334; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
+[^5]: LS 432.11.
+[^6]: LS 170.4.
+[^7]: LS 211.16.
