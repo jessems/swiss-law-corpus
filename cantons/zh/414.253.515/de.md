@@ -1,0 +1,172 @@
+---
+jurisdiction: "ZH"
+number: "414.253.515"
+title: "Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
+lang: "de"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/414.253.515-062.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23588"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften
+
+(vom 8. August 2008)[^1]
+
+Die Hochschulleitung,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+
+beschliesst:
+
+# A. Allgemeine Bestimmungen
+
+###### § 1 Gegenstand
+
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang in Angewandter Psychologie des Departements Angewandte Psychologie.
+
+###### § 2 Anhang
+
+Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
+
+###### § 3 Vollzeit- und Teilzeitstudium
+
+<sup>1</sup> Der Masterstudiengang in Angewandter Psychologie kann als Vollzeit- oder Teilzeitstudium belegt werden.
+
+<sup>2</sup> Der Regelstudienverlauf entspricht dem Vollzeitstudium. Die Studierenden legen im Teilzeitstudium die Belegung pro Semester und die Abfolge der Module im Rahmen des Angebots fest.
+
+<sup>3</sup> Ein Wechsel vom Vollzeit- ins Teilzeitstudium oder umgekehrt ist schriftlich bei der Studiengangleitung zu beantragen.
+
+###### § 4 Anrechnung von Credits
+
+<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
+
+<sup>2</sup> Die Leitung Studium entscheidet über Ausnahmen.
+
+# B. Zulassung zum Studium
+
+###### § 5 Allgemeine Voraussetzungen
+
+<sup>1</sup> Bewerberinnen und Bewerber mit folgendem Abschluss werden zum Studium zugelassen:
+
+- a. Bachelorabschluss von 180 Credits,
+- b. gleichwertiger Hochschulabschluss in Psychologie oder in einem psychologienahen Studiengang.
+
+<sup>2</sup> Alle Bewerberinnen und Bewerber müssen den Nachweis einer mindestens einjährigen für das Studium massgeblichen Arbeitspraxis erbringen.
+
+<sup>3</sup> Die Leitung Studium entscheidet aufgrund des Abschlusses, ob im Verlauf des Masterstudiums zusätzliche Module zu belegen sind.
+
+###### § 6 Eignungsabklärung
+
+<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung durchlaufen.
+
+<sup>2</sup> Fällt der Aufnahmeentscheid positiv aus, wird während der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
+
+# C. Module
+
+###### § 7 Angebot
+
+Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpflicht- und Wahlmodulen.
+
+###### § 8 Überzählige Wahl- und Wahlpflichtmodule
+
+<sup>1</sup> Überzählige Module oder Credits werden nicht berücksichtigt.
+
+<sup>2</sup> Massgebend sind die zuerst absolvierten Module. Bei Modulen, die im gleichen Semester abgelegt wurden, fallen jene mit den tieferen Noten als überzählig weg.
+
+# D. Prüfungen und andere Leistungsnachweise
+
+###### § 9 Zeitpunkt der Leistungsnachweise
+
+<sup>1</sup> Leistungsnachweise werden laufend erbracht.
+
+<sup>2</sup> In den Modulbeschreibungen können für bestimmte Module zeitlich abgesetzte Prüfungen vorgesehen werden.
+
+###### § 10 Expertinnen und Experten
+
+<sup>1</sup> Mündliche Prüfungen finden unter Beizug einer Expertin oder eines Experten statt.
+
+<sup>2</sup> Expertinnen und Experten haben Beisitzfunktion und führen ein Stichwortprotokoll. Sie achten auf die korrekte Durchführung der Prüfung.
+
+###### § 11 Praktikum
+
+<sup>1</sup> Das Praktikum dient der Umsetzung und Vertiefung der im Verlauf des Studiums erworbenen Kenntnisse und Kompetenzen.
+
+<sup>2</sup> Die Studierenden absolvieren das Praktikum in der gewählten Vertiefungsrichtung.
+
+<sup>3</sup> Mit dem Praktikum kann nach Erreichen von 60 Credits begonnen werden.
+
+<sup>4</sup> Die Studienleitung kann in begründeten Fällen Ausnahmen von Abs. 2 und 3 zulassen.
+
+###### § 12 Nachbesserung – a. Allgemein
+
+<sup>1</sup> Für die als ungenügend bewerteten Leistungsnachweise eines Moduls kann eine Nachbesserung erbracht werden, wenn
+
+- a. die Gesamtbewertung des Moduls zwischen 3,5 und 3,9 liegt oder
+- b. mit dem Prädikat «nicht bestanden, Nachbesserung möglich» versehen wird.
+
+<sup>2</sup> Für eine erfolgreiche Nachbesserung wird die Note 4,0 oder das Prädikat «bestanden» erteilt.
+
+<sup>3</sup> Führt die Nachbesserung nicht zu einer genügenden Gesamtbewertung des Moduls, wird die ursprünglich erzielte Note oder das ursprünglich erzielte Prädikat ausgewiesen.
+
+<sup>4</sup> Die Modulbeschreibung sieht vor, in welchen Modulen die Leistungsnachweise nachgebessert werden können.
+
+###### § 13 b. Besuch von Anschlussmodulen
+
+<sup>1</sup> Anschlussmodule dürfen unter Vorbehalt der Nachbesserung des vorangehenden Moduls besucht werden.
+
+<sup>2</sup> Wird auf eine Nachbesserung verzichtet, ist der Besuch eines Anschlussmoduls erst nach erfolgreicher Wiederholung des vorangehenden Moduls möglich.
+
+###### § 14 Wiederholung
+
+<sup>1</sup> Am nächsten regulären Termin müssen wiederholt werden:
+
+- a. Module mit einer Bewertung unter 3,5,
+- b. Module mit dem Prädikat «nicht bestanden»,
+- c. Module nach einer erfolglosen Nachbesserung,
+- d. Module, bei denen auf eine Nachbesserung verzichtet wurde.
+
+<sup>2</sup> Es sind sämtliche ungenügenden Leistungsnachweise des Moduls zu wiederholen.
+
+###### § 15 Masterarbeit
+
+<sup>1</sup> Die Masterarbeit wird in der gewählten Vertiefungsrichtung geschrieben. Die Studienleitung entscheidet über begründete Ausnahmen.
+
+<sup>2</sup> Mit der Masterarbeit kann begonnen werden, wenn
+
+- a. 60 Credits insgesamt sowie
+- b. sämtliche Credits aus der Modulkategorie Forschung erreicht sind.
+
+<sup>3</sup> Die Masterarbeit kann einzeln oder zu zweit geschrieben werden.
+
+# E. Studienabschluss und Masterdiplom
+
+###### § 16 Titel
+
+Das Masterstudium wird mit dem Titel «Master of Science ZFH in Angewandter Psychologie mit Vertiefung in [Bezeichnung der gewählten Vertiefungsrichtung]» abgeschlossen.
+
+###### § 17 Abschluss des Studiums
+
+Das Masterstudium ist abgeschlossen, wenn 120 Credits in den vorgeschriebenen Pflicht- und Wahlpflichtmodulen erworben wurden.
+
+###### § 18 Abschlussnote
+
+Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Noten in Pflicht- und Wahlpflichtmodulen. Die Note der Masterarbeit wird doppelt gewichtet.
+
+###### § 19 ECTS-Grade
+
+<sup>1</sup> Für die Abschlussnote wird ein ECTS-Grade vergeben.
+
+<sup>2</sup> Umfasst die Gruppe der Absolventinnen und Absolventen eines Jahrgangs 80 Personen oder mehr, wird der ECTS-Grade gemäss § 57 Abs. 2 RPO berechnet.
+
+<sup>3</sup> Umfasst die Gruppe der Absolventinnen und Absolventen weniger als 80 Personen, wird folgende Zuteilung des ECTS-Grades vorgenommen: Note: ECTS-Grade: 5,75–6,00 A 5,25–5,74 B 4,75–5,24 C 4,25–4,74 D 4,00–4,24 E
+
+# F. Schlussbestimmung
+
+###### § 20 Genehmigung und Inkrafttreten
+
+Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Oktober 2008 in Kraft.
+
+[^1]: OS 63, 503. Vom Fachhochschulrat genehmigt am 26. August 2008.
+[^2]: LS 414.252.3.
