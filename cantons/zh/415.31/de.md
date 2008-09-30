@@ -1,24 +1,28 @@
 ---
 jurisdiction: "ZH"
 number: "415.31"
-title: "Reglement über die Zulassung zum Studium an der Universität Zürich"
+title: "Verordnung über die Zulassung zum Studium an der Universität Zürich"
 lang: "de"
-version: "2000-03-01"
-source: "https://zh.odat.ch/cc/415.31-028.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/415.31-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22399"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)
+Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS)
 
-(vom 10. Januar 2000)[^1]
+(vom 25. August 2008)[^1]
 
-# 1. Teil: Begriffe
+Der Universitätsrat beschliesst:
+
+# 1. Teil: Allgemeines
+
+## 1. Abschnitt: Definitionen
 
 ###### § 1 Immatrikulation
 
-Die Immatrikulation ist die Einschreibung in die Liste der Studierenden an der Universität Zürich.
+Die Immatrikulation ist die Einschreibung in die Liste der Studierenden.
 
 ###### § 2 Semestereinschreibung
 
@@ -26,313 +30,440 @@ Die Semestereinschreibung ist die semesterweise erforderliche Bestätigung der I
 
 ###### § 3 Ordentliche Studierende
 
-Als ordentliche Studierende der Universität Zürich gelten die von der Universität durch Immatrikulation aufgenommenen Personen.
+Als ordentliche Studierende gelten die von der Universität durch Immatrikulation aufgenommenen Personen, welche in einem Bachelor- oder Masterstudiengang oder einer Mastervorbereitungsphase eingeschrieben sind.
 
 ###### § 4 Doktorierende
 
-Als Doktorierende der Universität Zürich gelten Studierende mit Universitätsabschluss, die sich auf ein Doktorat vorbereiten.
+Als Doktorierende gelten die von der Universität durch Immatrikulation aufgenommenen Personen, die ein Doktorat absolvieren.
 
 ###### § 5 Gaststudierende
 
-Als Gaststudierende der Universität Zürich gelten Studierende, die, ohne die regulären Immatrikulationsvoraussetzungen zu erfüllen, für eine beschränkte Zeit immatrikuliert sind.
+<sup>1</sup> Als Gaststudierende gelten Personen, die, ohne die regulären Immatrikulationsvoraussetzungen zu erfüllen, für eine beschränkte Zeit immatrikuliert sind.
 
-Sie sind nicht berechtigt, akademische Prüfungen abzulegen.
+<sup>2</sup> Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
 
 ###### § 6 Studierende in besonderen Studiengängen
 
-Als Studierende in besonderen Studiengängen gelten Studierende, die, ohne die regulären Immatrikulationsvoraussetzungen zu erfüllen, für ein bestimmtes Lehrveranstaltungs- oder Weiterbildungsprogramm immatrikuliert sind.
+<sup>1</sup> Als Studierende in besonderen Studiengängen gelten Personen, die, ohne die regulären Immatrikulationsvoraussetzungen zu erfüllen, für ein bestimmtes Lehrveranstaltungsprogramm immatrikuliert sind.
 
-Sie sind nicht berechtigt, akademische Prüfungen abzulegen.
+<sup>2</sup> Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
 
-###### § 7 Auditorinnen und Auditoren
+###### § 7 Studierende in Weiterbildungsstudiengängen
 
-Als Auditorinnen und Auditoren der Universität Zürich gelten Personen, die ohne Immatrikulation für die Teilnahme an einzelnen Lehrveranstaltungen eingeschrieben sind.
+Als Studierende in Weiterbildungsstudiengängen gelten Personen, die für einen Zertifikats-, Diplom- oder MAS-Weiterbildungsstudiengang immatrikuliert sind.
 
-Sie sind nicht berechtigt, akademische Prüfungen abzulegen.
+###### § 8 Auditorinnen und Auditoren
 
-# 2. Teil: Studierende
+<sup>1</sup> Als Auditorinnen und Auditoren gelten Personen, die ohne Immatrikulation für die Teilnahme an einzelnen Lehrveranstaltungen registriert sind.
 
-## 1. Abschnitt: Immatrikulation
+<sup>2</sup> Sie sind nicht berechtigt, Punkte gemäss ECTS (European Credit Transfer System) oder akademische Abschlüsse zu erwerben.
 
-###### § 8 Grundsatz
+## 2. Abschnitt: Allgemeine Bestimmungen
 
-Die Immatrikulation ist die Voraussetzung für ein Studium an der Universität Zürich.
+###### § 9 Datenschutz
 
-Die Immatrikulation erfolgt für eine bestimmte Fakultät. Deren Immatrikulationsvoraussetzungen gemäss §§ 17–21 müssen erfüllt sein.
+<sup>1</sup> Persönliche Daten der Studierenden dürfen nur dann von den universitären Stellen bearbeitet werden, wenn sich dies aus der universitären Gesetzgebung ergibt, insbesondere, wenn dies mit dem Studium in einem direkten Zusammenhang steht.
 
-Die Universitätsleitung erlässt administrativ-organisatorische Richtlinien zu den Modalitäten des Immatrikulationsverfahrens.
+<sup>2</sup> Für weitere universitäre Angelegenheiten sowie für Zwecke, welche im Interesse der Studierenden sind oder sich aus der Zusammenarbeit mit anderen staatlichen und gemeinnützigen Institutionen ergeben, kann die Universität die persönlichen Daten gemäss Freigabe der Studierenden bei der Immatrikulation oder der Semestereinschreibung bearbeiten und bekannt geben.
 
-Die Immatrikulation kann für Engpassbereiche verweigert werden, wenn der Studienbewerberin oder dem Studienbewerber ein Studienplatz mit inhaltlich vergleichbarer Ausrichtung an einer anderen schweizerischen Universität zugewiesen werden kann.
+<sup>3</sup> Die Universität veröffentlicht die erworbenen Titel und akademischen Grade mit den persönlichen Daten der Studierenden.
 
-###### § 9 Doppelstudium
+###### § 10 Änderung persönlicher Daten und Adressänderungen
 
-Der gleichzeitige Besuch eines vollen Lehrveranstaltungsprogramms einer anderen Fakultät (Doppelstudium) bedarf der Zustimmung beider Fakultäten.
+<sup>1</sup> Die Studierenden sind verpflichtet, Änderungen ihrer persönlichen Daten umgehend der Universitätskanzlei unter Vorlage der entsprechenden amtlichen Ausweise persönlich zu melden.
 
-Diese haben auch über eine allfällige Anrechnung der auf diese Weise absolvierten Semester und Prüfungen zu entscheiden, falls ein Abschluss angestrebt wird.
+<sup>2</sup> Adressänderungen sind innert zehn Tagen der Universitätskanzlei bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht angezeigt wurde.
 
-###### § 10 Immatrikulation an mehreren Hochschulen
+###### § 11 E-Mail-Konto
 
-Studierende können in der Regel nicht gleichzeitig an mehreren Hochschulen immatrikuliert sein.
+<sup>1</sup> Mit der Immatrikulation wird den Studierenden ein persönliches UniAccess-Konto mit entsprechender E-Mailbox zugeteilt, welches wöchentlich zu konsultieren ist.
 
-Ausnahmen bedürfen der Bewilligung durch die Universitätsleitung nach Anhörung der betroffenen Fakultät. Eine Immatrikulation an derselben Fakultät an mehreren Hochschulen ist ausgeschlossen.
+<sup>2</sup> Informationen, welche das Studium betreffen, gelten als verbindlich zugestellt, sobald sie von der UniAccess-Mailbox abrufbar sind.
 
-Besondere Regelungen gelten für Gaststudierende und für Studierende im Rahmen eines Austauschprogramms sowie für Studierende anderer Hochschulen, die an der Universität Zürich ein Nebenfach belegen.
+## 3. Abschnitt: Allgemeine Bestimmungen zur Immatrikulation
 
-###### § 11 Durch Immatrikulation erlangte Rechte
+###### § 12 Grundsätze
 
-Die Immatrikulation berechtigt die Studierenden insbesondere,
+<sup>1</sup> Die Immatrikulation ist die Voraussetzung für die Teilnahme an Studiengängen. Die Immatrikulation erfolgt für eine bestimmte Fakultät.
 
-- 1. die universitären Lehrveranstaltungen zu besuchen, soweit nicht besondere Bestimmungen gemäss § 12 gelten,
-- 2. die universitären Einrichtungen zu benützen,
-- 3. akademische Prüfungen abzulegen, sofern die erforderlichen Voraussetzungen gemäss den Prüfungs- und Promotionsordnungen der Fakultäten erfüllt sind.
+<sup>2</sup> Ist die Zulassungskommission für die Anerkennung von Vorbildungsausweisen zuständig, entscheidet sie im Rahmen der Zulassungsstrategie der Erweiterten Universitätsleitung.
 
-###### § 12 Lehrveranstaltungen mit beschränkter Zulassung
+<sup>3</sup> Die Universitätsleitung erlässt administrativ-organisatorische Vorschriften zu den Modalitäten des Immatrikulationsverfahrens.
 
-Sofern der Besuch von Lehrveranstaltungen gemäss den Prüfungs- und Promotionsordnungen sowie Studienordnungen, Studienplänen, Wegleitungen oder weitere Reglemente der Fakultäten bestimmte Vorkenntnisse oder bestandene Prüfungen voraussetzt, haben die Studierenden die entsprechenden Nachweise zu erbringen.
+###### § 13 Anmeldung
 
-Die Dozierenden sind berechtigt, die Zulassung zu solchen Lehrveranstaltungen zu verweigern, wenn dieser Nachweis nicht erbracht wird.
+<sup>1</sup> Das Immatrikulationsverfahren wird mit der Anmeldung eröffnet.
 
-Die Fakultäten können den Besuch von Lehrveranstaltungen für Studierende einer bestimmten Fachrichtung reservieren.
+<sup>2</sup> Die Modalitäten (verbindlicher Anmeldetermin und -ort sowie erforderliche Unterlagen) werden von der Universitätsleitung in geeigneter Weise, insbesondere auf der Webseite der Universität, bekannt gegeben.
 
-## 2. Abschnitt: Immatrikulationspflicht
+<sup>3</sup> Eine verspätete Anmeldung kann nur erfolgen, wenn für die Verspätung wichtige Gründe nachgewiesen werden. Als solche gelten insbesondere Krankheit und Unfall.
 
-###### § 13 Studierende
+<sup>4</sup> Für die Anmeldung ist eine Kanzleigebühr zu entrichten.
 
-Die Studierenden haben so lange an der Universität immatrikuliert zu bleiben, als sie Leistungen der Universität beanspruchen.
+###### § 14 Vollzogene Immatrikulation
 
-Dazu gehören insbesondere die Teilnahme an Lehrveranstaltungen, die Inanspruchnahme von Beratung und Betreuung, die Benutzung von Bibliotheken und Sammlungen, die Benutzung des Zentrums Informatikdienste, die Anmeldung zu Prüfungen und das Absolvieren von Prüfungen.
+<sup>1</sup> Der Bescheid über die vollzogene Immatrikulation wird den Bewerberinnen und Bewerbern zusammen mit den Semesterunterlagen zugestellt.
 
-###### § 14 Doktorierende
+<sup>2</sup> Für die Teilnahme an einem Studiengang sind eine Kollegiengeldpauschale sowie die obligatorischen Semesterbeiträge zu entrichten.
 
-Doktorierende haben während der ganzen Doktoratszeit bis zum Abschluss des Promotionsverfahrens immatrikuliert zu bleiben.
+###### § 15 Immatrikulationsnachweis
 
-Nach Vorlage einer durch die betreuende Dozentin oder den betreuenden Dozenten visierten Bestätigung bezahlen sie eine reduzierte Kollegiengeldpauschale.
+<sup>1</sup> Personen, die Leistungen der Universität in Anspruch nehmen, sind verpflichtet, sich mittels Legitimationskarte über die Berechtigung zur Benutzung der Universität und ihrer Dienstleistungen auszuweisen.
 
-Die Einhaltung der Immatrikulationspflicht wird bei der offiziellen Anmeldung zur Promotion durch die Dekanate überprüft.
+<sup>2</sup> Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen, nicht nachweisen kann, wird von der entsprechenden Leistung ausgeschlossen.
 
-Bei unbegründeten Immatrikulationslücken kann die Annahme der Dissertation verweigert werden. In begründeten Fällen kann die Universitätsleitung den Doktorierenden gestatten, durch Nachzahlung die Immatrikulationslücken zu schliessen.
+###### § 16 Urlaub
 
-###### § 15 Kandidatinnen und Kandidaten des Höheren Lehramts
+<sup>1</sup> Studierenden, die infolge Krankheit, Schwangerschaft, Kinderbetreuung, Militärdienst oder Zivildienst an der Teilnahme an Lehrveranstaltungen verhindert sind, kann ein maximal zwei Jahre dauernder Urlaub gewährt werden.
 
-Für Kandidatinnen und Kandidaten des Höheren Lehramts, die das fachwissenschaftliche Studium abgeschlossen haben, gelten die Bestimmungen nach § 14 sinngemäss.
+<sup>2</sup> Während des Urlaubs bleiben die betreffenden Studierenden immatrikuliert, haben jedoch keine Kollegiengeldpauschale sowie keine obligatorischen Semesterbeiträge zu entrichten.
 
-###### § 16 Immatrikulationsnachweis
+<sup>3</sup> Urlaubsgesuche sind, soweit der Urlaubsgrund bereits nachgewiesen werden kann, zusammen mit den entsprechenden Belegen innerhalb der Zahlungsfrist gemäss besonderen Richtlinien der Universitätsleitung zu stellen.
 
-Personen, die Leistungen der Universität in Anspruch nehmen, sind verpflichtet, sich mittels Legitimationskarte über die Berechtigung zur Benutzung der Universität und ihrer Dienstleistungen auszuweisen.
+<sup>4</sup> Andernfalls ist die Semesterrechnung innerhalb der vorgegebenen Zahlungsfrist zu bezahlen und das Urlaubsgesuch sofort nach Bekanntwerden des Urlaubsgrundes, spätestens jedoch bis zum Beginn der Lehrveranstaltungen bei der Universitätskanzlei mit den entsprechenden Belegen einzureichen. Bei Bewilligung des Urlaubsgesuchs werden die bereits bezahlten Gebühren zurückerstattet.
 
-Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen, nicht nachweisen kann, wird von der entsprechenden Leistung ausgeschlossen.
+###### § 17 Sistierung der Immatrikulation
 
-## 3. Abschnitt: Immatrikulationsvoraussetzungen
+<sup>1</sup> Studierenden, die infolge eines nicht obligatorischen, jedoch empfohlenen Praktikums oder eines empfohlenen Sprachaufenthaltes, für welche keine ECTS-Punkte angerechnet werden, an der Teilnahme an Lehrveranstaltungen verhindert sind, kann die Immatrikulation während maximal zwei Semestern sistiert werden.
 
-### A. Ordentliche Studierende
+<sup>2</sup> Die betreffenden Studierenden haben während der Sistierung keine Kollegiengeldpauschale und keine obligatorischen Semesterbeiträge zu entrichten. Sie erhalten eine entsprechende Bestätigung.
 
-###### § 17 Allgemeine Voraussetzungen
+<sup>3</sup> Sistierungsgesuche sind zusammen mit den entsprechenden Belegen innerhalb der Zahlungsfrist gemäss den besonderen Richtlinien der Universitätsleitung zu stellen.
 
-Für die Immatrikulation müssen die Bedingungen gemäss § 13 Abs. 2 des Universitätsgesetzes[^2] erfüllt sein:
+###### § 18 Lehrveranstaltungen mit beschränkter Zulassung
 
-- 1. Besitz eines eidgenössischen oder eidgenössisch anerkannten gymnasialen Maturitätsausweises oder
-- 2. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-- 3. eine bestandene Aufnahmeprüfung. Ferner ist der Nachweis einer gegebenenfalls erforderten Voranmeldung gemäss § 27 zu erbringen. Personen, die an einer Hochschule eine Prüfung wiederholt nicht bestanden haben und deswegen endgültig abgewiesen worden sind, bleiben von der Immatrikulation in der gleichen Studienrichtung ausgeschlossen. Besondere Regelungen im Rahmen von Konventionen zur Förderung der studentischen Mobilität bleiben vorbehalten.
+<sup>1</sup> Sofern der Besuch von Lehrveranstaltungen gemäss den Bestimmungen der Fakultäten bestimmte Vorkenntnisse oder bestandene Prüfungen voraussetzt, haben die Studierenden die entsprechenden Nachweise zu erbringen.
 
-###### § 18 Schweizerische Ausweise mit Zugang zu allen Fakultäten
+<sup>2</sup> Die Dozierenden sind berechtigt, die Zulassung zu solchen Lehrveranstaltungen zu verweigern, wenn dieser Nachweis nicht erbracht wird.
 
-Zur Immatrikulation an allen Fakultäten der Universität Zürich berechtigen folgende Ausweise:
+<sup>3</sup> Die Fakultäten können den Besuch von Lehrveranstaltungen Studierenden eines bestimmten Studienganges vorbehalten.
 
-- 1. Eidgenössisch bzw. schweizerisch anerkannte gymnasiale Maturitätsausweise,
-- 2. Maturitätszeugnisse der Eidgenössischen bzw. Schweizerischen Maturitätskommission,
-- 3. Lizentiate, Diplome und gleichwertige Abschlusszeugnisse schweizerischer Universitäten und der Eidgenössischen Technischen Hochschulen.
+###### § 19 Sprachkenntnisse
 
-###### § 19 Schweizerische Ausweise mit Zugang zu einzelnen Fakultäten
+<sup>1</sup> Fremdsprachige Studierende haben ausreichende Deutschkenntnisse nachzuweisen und gegebenenfalls eine Deutschprüfung gemäss besonderen Richtlinien der Erweiterten Universitätsleitung abzulegen.
 
-Zur Immatrikulation an allen Fakultäten der Universität Zürich, mit Ausnahme der Medizinischen und der Veterinärmedizinischen Fakultät, berechtigen zusätzlich folgende Ausweise:
+<sup>2</sup> Auf Antrag der Fakultät können die Studienbewerberinnen und Studienbewerber für Masterstudiengänge, MAS-Weiterbildungsstudiengänge und zu Doktoratsstudien, deren Unterrichtssprache eine Fremdsprache ist, vom Nachweis ausreichender Deutschkenntnisse befreit werden.
 
-- 1. Maturitätszeugnisse der Zürcher Kantonalen Maturitätskommission bzw. Zeugnisse über die bestandene Aufnahmeprüfung der Universität Zürich,
-- 2. Zürcher Lehramtsmaturitätszeugnisse und Abschlusszeugnisse von Unterseminaren des Kantons Zürich,
-- 3. schweizerische Lehramtsmaturitäten und Primarlehrerpatente, soweit sie vom Universitätsrat anerkannt sind,
-- 4. ausserkantonale Lehramtsmaturitäten und Primarlehrerpatente, die vom Universitätsrat nicht anerkannt sind, nach Bestehen einer reduzierten Aufnahmeprüfung gemäss besonderem Reglement des Universitätsrats,
-- 5. ausserkantonale Handelsmaturitätszeugnisse, nach Bestehen einer reduzierten Aufnahmeprüfung gemäss besonderem Reglement des Universitätsrats,
-- 6. kantonale Sekundar- oder Bezirkslehrerdiplome,
-- 7. Zeugnis über die bestandene umfassende Aufnahmeprüfung an eine Eidgenössische Technische Hochschule,
-- 8. Abschlusszeugnis einer schweizerischen Fachhochschule.
+<sup>3</sup> Für Studiengänge, welche nicht oder nur teilweise in Deutsch angeboten werden, kann der Nachweis genügender Kenntnisse der Unterrichtssprache verlangt werden. Dies gilt auch für das Doktorat.
 
-###### § 20 Andere Ausweise und Besitzstandsgarantie
+## 4. Abschnitt: Exmatrikulation, Streichung
 
-Inhaberinnen und Inhaber von Hochschulzulassungsausweisen, die bis zum Inkrafttreten des vorliegenden Reglements zum Studium an der Universität Zürich zugelassen waren, können sich weiterhin im Umfang ihrer damaligen Berechtigung immatrikulieren.
-
-###### § 21 Ausländische Ausweise
-
-Die Beurteilung ausländischer Vorbildungsausweise erfolgt nach der Liste der schweizerischen Hochschulrektorenkonferenz über die Bewertung ausländischer Vorbildungsausweise für das Studium an schweizerischen Hochschulen.
-
-Die Voraussetzungen, unter denen im Einzelfall die Immatrikulation erfolgen kann, werden Gesuchstellerinnen und Gesuchstellern schriftlich mitgeteilt.
-
-###### § 22 Gaststudierende
-
-Sind die Immatrikulationsvoraussetzungen gemäss §§ 17–21 nicht erfüllt, werden Gesuchstellerinnen und Gesuchsteller für die Dauer von zwei Semestern zur Immatrikulation als Gaststudierende zugelassen, sofern sie bereits mindestens zwei Semester an einer anderen Universität studiert haben.
-
-Die Immatrikulation als Gaststudierende beschränkt sich auf die bisherige Fachrichtung.
-
-Sie kann in begründeten Fällen auf höchstens vier Semester verlängert werden.
-
-###### § 23 Deutschkenntnisse fremdsprachiger Studierender
-
-Fremdsprachige Studierende haben ausreichende Deutschkenntnisse nachzuweisen und gegebenenfalls eine Deutschprüfung gemäss besonderen Richtlinien der Erweiterten Universitätsleitung abzulegen.
-
-### B. Studierende in besonderen Studiengängen
-
-###### § 24 Examen für Fachlehrerinnen und Fachlehrer
-
-Voraussetzungen für die Immatrikulation als Studierende in besonderen Studiengängen zur Vorbereitung auf das Fachlehrerexamen auf der Sekundarstufe sind:
-
-- 1. Ausweise über einen mindestens dreijährigen Besuch einer an die Sekundarschule bzw. über einen mindestens fünfjährigen Besuch einer an die sechste Primarschulklasse anschliessenden Mittelschule,
-- 2. die Anmeldung bei der Direktion der Sekundar- und Fachlehrerausbildung an der Universität Zürich.
-
-###### § 25 Notariats- und Anwaltsexamen
-
-Voraussetzungen für die Immatrikulation als Studierende in besonderen Studiengängen zur Vorbereitung auf das Notariatsexamen sind ein Ausweis über die abgeschlossene Berufslehre auf einem Notariat oder Ausweise über eine entsprechende gleichwertige Ausbildung.
-
-Voraussetzung für die Immatrikulation als Studierende in besonderen Studiengängen zur Vorbereitung auf das Anwaltsexamen ist die vom jeweiligen Kanton bewilligte Zulassung zum Anwaltsexamen.
-
-###### § 26 Andere Lehrveranstaltungs- und Weiterbildungsprogramme
-
-Zulassungen zu anderen Lehrveranstaltungs- und Weiterbildungsprogrammen richten sich nach den Bestimmungen der jeweiligen Kurse.
-
-## 4. Abschnitt: Immatrikulationsverfahren
-
-### A. Ordentliche Studierende
-
-###### § 27 Voranmeldung
-
-Die Universitätsleitung kann nach Rücksprache mit der Fakultät für bestimmte Fachrichtungen eine obligatorische Voranmeldung einführen.
-
-Allfällige Voranmeldefristen werden im Vorlesungsverzeichnis bekannt gegeben.
-
-###### § 28 Umleitung an andere Universitäten
-
-Für die Aufnahme des Studiums in Fachrichtungen mit obligatorischer Voranmeldung und gleichzeitig beschränkter Aufnahmekapazität können Bewerberinnen und Bewerber an eine andere Universität umgeleitet werden.
-
-Dabei ist die spezielle Situation im Einzelfall angemessen zu berücksichtigen.
-
-Die spätere Fortsetzung des Studiums an der Universität Zürich bleibt vorbehalten und richtet sich nach den Aufnahmekapazitäten im betreffenden Studienjahr.
-
-###### § 29 Anmeldung
-
-Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet.
-
-Die Modalitäten (verbindlicher Anmeldetermin und -ort sowie erforderliche Unterlagen) werden von der Universitätsleitung im Vorlesungsverzeichnis bekannt gegeben.
-
-Eine verspätete Anmeldung kann nur erfolgen, wenn für die Verspätung wichtige Gründe nachgewiesen werden. Als solche gelten insbesondere Krankheit und Unfall.
-
-Für die Anmeldung ist eine Kanzleigebühr zu entrichten.
-
-###### § 30 Erforderliche Unterlagen
-
-Für die Anmeldung haben die Bewerberinnen und Bewerber der Universitätskanzlei folgende Unterlagen einzureichen:
-
-- 1. das ausgefüllte Anmeldeformular,
-- 2. einen gemäss §§ 18–21 zulassungsberechtigenden Vorbildungsausweis, allfällige Ausweise über abgelegte Aufnahme- oder Ergänzungsprüfungen sowie allenfalls den schriftlichen Zulassungsbescheid der Universität Zürich,
-- 3. ein Passfoto,
-- 4. Nachweis über die Bezahlung der Anmeldegebühr,
-- 5. allfällige weitere von der Universitätskanzlei im Einzelfall verlangte Unterlagen. Bewerberinnen und Bewerber, die zuvor eine andere Hochschule besuchten, haben die Bescheinigung der Exmatrikulation einzureichen. Sie haben zu bestätigen, dass sie in der gewählten Fachrichtung nicht infolge Nichtbestehens von Prüfungen aus einer zuvor besuchten Hochschule ausgeschlossen wurden. Alle Unterlagen sind im Original einzureichen. Falls sie nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst sind, ist ausserdem eine beglaubigte Übersetzung in eine der genannten Sprachen beizulegen.
-
-###### § 31 Vollzogene Immatrikulation
-
-Der Bescheid über die vollzogene Immatrikulation wird den Bewerberinnen und Bewerbern zusammen mit den Semesterunterlagen zugestellt.
-
-### B. Studierende in besonderen Studiengängen
-
-###### § 32 Gesuchstellung
-
-Für die Immatrikulation als Studierende in besonderen Studiengängen haben die Bewerberinnen und Bewerber ein schriftliches Gesuch unter Beilage der verlangten Nachweise an die Universitätskanzlei zu richten.
-
-Für die Anmeldung ist eine Kanzleigebühr zu entrichten.
-
-Einzelne Lehrprogramme können eigene Anmeldemodalitäten festlegen.
-
-###### § 33 Erforderliche Unterlagen
-
-Mit dem Gesuch haben die Bewerberinnen und Bewerber folgende Unterlagen einzureichen:
-
-- 1. das ausgefüllte Anmeldeformular,
-- 2. die gemäss §§ 24–26 zulassungsberechtigenden Ausweise und Unterlagen im Original,
-- 3. ein Passfoto,
-- 4. Nachweis über die Bezahlung der Anmeldegebühr,
-- 5. allfällige weitere von der Universitätskanzlei im Einzelfall verlangte Unterlagen,
-- 6. allfällige weitere von der jeweiligen Kursleitung verlangte Unterlagen.
-
-## 5. Abschnitt: Exmatrikulation, Streichung
-
-###### § 34 Grundsatz
+###### § 20 Grundsatz
 
 Durch Exmatrikulation oder durch Streichung aus der Liste der Studierenden erlöschen alle mit der Immatrikulation erworbenen Rechte.
 
-###### § 35 Exmatrikulation
+###### § 21 Exmatrikulation
 
 Die Exmatrikulation wird vorgenommen:
 
-- 1. von der oder dem betreffenden Studierenden durch schriftliche Erklärung oder persönliche Vorsprache bei der Universitätskanzlei auf Ende des Semesters,
-- 2. durch Verfügung der Erweiterten Universitätsleitung auf Grund von Verstössen gegen die Weisungen der Universität, basierend auf der Disziplinarordnung, oder durch die Universitätsleitung im Falle von schwerer psychischer Krankheit.
+- a. durch die Universität nach erfolgreichem Abschluss eines Masterstudienganges oder eines Doktoratsstudiums,
+- b. von der oder dem betreffenden Studierenden, mit Ausnahme der Studierenden in Weiterbildungsstudiengängen, durch schriftliche Erklärung oder persönliche Vorsprache bei der Universitätskanzlei auf Ende des Semesters,
+- c. durch Verfügung der Erweiterten Universitätsleitung aufgrund von Verstössen gegen die Weisungen der Universität, basierend auf der Disziplinarordnung, oder durch die Universitätsleitung im Falle einer ärztlich attestierten Studierunfähigkeit. Die Universitätsleitung ist befugt, auf Antrag der Fakultät eine vertrauensärztliche Untersuchung anzuordnen und einzuleiten. Wird diese verweigert, entscheidet die Universitätsleitung abschliessend.
 
-###### § 36 Streichung aus der Liste der Studierenden
+###### § 22 Streichung aus der Liste der Studierenden
 
-Werden die Zahlungsfristen für Gebühren nicht eingehalten, erfolgt die Streichung aus der Liste der Studierenden.
+Werden die Zahlungsfristen für die Bezahlung der Kollegiengeldpauschale und der obligatorischen Semesterbeiträge nicht eingehalten, erfolgt die Streichung aus der Liste der Studierenden.
 
-## 6. Abschnitt: Allgemeine Bestimmungen
+# 2. Teil: Ordentliche Studierende
 
-###### § 37 Änderung persönlicher Daten
+## 1. Abschnitt: Immatrikulation
 
-Die Studierenden sind verpflichtet, Namens-, Bürgerrechts- und Bürgerortsänderungen der Universitätskanzlei unter Vorlage der Legitimationskarte und der entsprechenden amtlichen Ausweise persönlich zu melden.
+###### § 23 Zulassung
 
-Adressänderungen sind innert zehn Tagen der Universitätskanzlei bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht angezeigt wurde.
+Die Immatrikulation kann für Fächer mit Zulassungsbeschränkung verweigert werden.
 
-###### § 38 Hauptfach- und Fakultätswechsel
+###### § 24 Doppelstudium
 
-Die Studierenden sind berechtigt, das Hauptfach oder die Fakultät zu wechseln, sofern die entsprechenden Immatrikulationsvoraussetzungen erfüllt sind.
+<sup>1</sup> Die gleichzeitige Immatrikulation in zwei Studiengänge auf derselben Studienstufe bedarf der Zustimmung der Fakultät bzw. der Fakultäten.
 
-Das Verfahren richtet sich nach dem Immatrikulationsverfahren gemäss §§ 27–33.
+<sup>2</sup> Werden mehrere Studiengänge gleichzeitig absolviert, ist für jeden einzelnen Studiengang die volle Kollegiengeldpauschale geschuldet.
 
-Zusätzlich sind die Legitimationskarte und das Testatheft einzureichen.
+###### § 25 Immatrikulation an mehreren Hochschulen
 
-###### § 39 Urlaub
+<sup>1</sup> Studierende können in der Regel nicht gleichzeitig an mehreren Hochschulen immatrikuliert sein. Ausnahmen bedürfen der Bewilligung durch die Universitätsleitung nach Anhörung der betroffenen Fakultät.
 
-Studierenden, die infolge Krankheit, Schwangerschaft, Militärdienstes, Zivildienstes oder im Studienablauf integrierten, obligatorischen Praktikums (Wahlstudienjahr, Feldforschung) an der Teilnahme an Lehrveranstaltungen verhindert sind, kann Urlaub gewährt werden.
+<sup>2</sup> Ein Studium des gleichen Studienganges an mehreren Hochschulen ist in der Regel ausgeschlossen. Ausnahmen bedürfen der Bewilligung durch die Universitätsleitung nach Anhörung der betroffenen Fakultät.
 
-Während des Urlaubs bleiben die betreffenden Studierenden immatrikuliert, haben jedoch keine Gebühren zu entrichten.
+<sup>3</sup> Besondere Regelungen gelten für Gaststudierende und für Studierende im Rahmen eines Austauschprogramms, hochschulübergreifende Studiengänge sowie für Studierende anderer universitärer Hochschulen, die an der Universität Zürich ein Nebenfach belegen.
 
-Urlaubsgesuche sind, soweit der Urlaubsgrund bereits nachgewiesen werden kann, zusammen mit den entsprechenden Belegen innerhalb der Zahlungsfrist gemäss besonderen Richtlinien der Universitätsleitung zu stellen.
+###### § 26 Studiengangs- und Fakultätswechsel
 
-Andernfalls ist die Semesterrechnung innerhalb der vorgegebenen Zahlungsfrist zu bezahlen und das Urlaubsgesuch sofort nach Bekanntwerden des Urlaubsgrundes, spätestens jedoch bis zum Beginn der Lehrveranstaltungen bei der Universitätskanzlei mit den entsprechenden Belegen einzureichen. Bei Bewilligung des Urlaubsgesuchs werden die bereits bezahlten Gebühren zurückerstattet.
+<sup>1</sup> Die Studierenden sind berechtigt, den Studiengang oder die Fakultät zu wechseln, sofern die entsprechenden Voraussetzungen erfüllt sind.
 
-# 3. Teil: Auditorinnen und Auditoren
+<sup>2</sup> Das Verfahren richtet sich nach dem Immatrikulationsverfahren gemäss §§ 38–40.
 
-###### § 40 Umfang der Einschreibung
+###### § 27 Durch Immatrikulation erlangte Rechte
 
-Die Einschreibung als Auditorin oder Auditor beschränkt sich auf höchstens 12 Wochenstunden und auf den Besuch von Vorlesungen der Theologischen, der Rechtswissenschaftlichen, der Wirtschaftswissenschaftlichen, der Philosophischen und der Mathematisch-naturwissenschaftlichen Fakultät.
+Die Immatrikulation berechtigt die ordentlichen Studierenden insbesondere,
 
-Der Besuch von anderen Lehrveranstaltungen der genannten Fakultäten bedarf der Zustimmung der oder des Dozierenden.
+- a. die universitären Lehrveranstaltungen zu besuchen, soweit nicht besondere Bestimmungen gemäss § 18 gelten,
+- b. die universitären Einrichtungen zu benützen,
+- c. ECTS-Punkte und akademische Grade zu erwerben, sofern die erforderlichen Voraussetzungen der Fakultäten erfüllt sind.
 
-Der Besuch von Lehrveranstaltungen der Medizinischen und der Veterinärmedizinischen Fakultät ist nur mit schriftlicher Zustimmung der oder des Dozierenden und des Dekanats der betreffenden Fakultät gestattet, soweit es sich nicht um Vorlesungen handelt, die von den Dekanaten der Medizinischen oder der Veterinärmedizinischen Fakultät semesterweise als öffentlich zugänglich erklärt werden.
+###### § 28 Immatrikulationsobligatorium
 
-Der Besuch von Laboratorien bedarf der Zustimmung des zuständigen Instituts.
+<sup>1</sup> Die ordentlichen Studierenden haben so lange an der Universität immatrikuliert zu bleiben, wie sie Leistungen der Universität beanspruchen.
 
-Von Auditorinnen und Auditoren erbrachte Studienleistungen werden für ein Studium nicht angerechnet.
+<sup>2</sup> Dazu gehören insbesondere die Teilnahme an Lehrveranstaltungen, die Inanspruchnahme von Beratung und Betreuung, die Benutzung von Bibliotheken und Sammlungen, die Inanspruchnahme von Informatikdienstleistungen, die Anmeldung zu Leistungsnachweisen und der Erwerb von ECTS-Punkten.
 
-###### § 41 Voraussetzungen für die Einschreibung
+## 2. Abschnitt: Zulassung zu einem Studiengang mit Bachelorabschluss
 
-Voraussetzung für die Einschreibung als Auditorin oder Auditor ist das zurückgelegte 17. Altersjahr.
+###### § 29 Voraussetzungen
 
-In begründeten Ausnahmefällen kann auch jüngeren Personen die Einschreibung als Auditorin oder Auditor gestattet werden.
+<sup>1</sup> Für die Immatrikulation müssen die Bedingungen gemäss § 13 Abs. 2 des Universitätsgesetzes[^2] erfüllt sein:
 
-###### § 42 Einschreibeverfahren
+- a. Besitz eines eidgenössischen bzw. schweizerischen oder eidgenössisch bzw. schweizerisch anerkannten gymnasialen Maturitätsausweises oder
+- b. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
+- c. eine bestandene Aufnahmeprüfung.
 
-Die Einschreibung erfolgt semesterweise bei der Finanzabteilung der Universität.
+<sup>2</sup> Ferner ist der Nachweis einer gegebenenfalls erforderten Voranmeldung gemäss § 38 zu erbringen.
 
-# 4. Teil: Schlussbestimmung
+<sup>3</sup> Personen, die an einer Hochschule endgültig abgewiesen worden sind, bleiben von der Immatrikulation in der gleichen Studienrichtung ausgeschlossen.
 
-###### § 43 Inkrafttreten
+<sup>4</sup> Besondere Regelungen im Rahmen von Konventionen zur Förderung der studentischen Mobilität bleiben vorbehalten.
 
-Dieses Reglement tritt am 1. März 2000 in Kraft.
+###### § 30 Schweizerische Ausweise mit Zugang zu allen Fakultäten
 
-Es ersetzt das Reglement für die Studierenden und Auditoren der Universität Zürich vom 17. Januar 1967.
+Zur Immatrikulation an allen Fakultäten berechtigen folgende Ausweise:
 
-[^1]: OS 56, 63.
-[^2]: 415.11.
+- a. eidgenössisch bzw. schweizerisch anerkannte gymnasiale Maturitätsausweise,
+- b. Maturitätszeugnisse der Eidgenössischen bzw. Schweizerischen Maturitätskommission,
+- c. Bachelordiplome, Masterdiplome, Lizenziate, Diplome einer universitären Hochschule,
+- d. Abschlusszeugnisse eines mindestens dreijährigen ordentlichen Studiengangs einer schweizerischen Fachhochschule gemäss Bundesgesetz über die Fachhochschulen vom 6. Oktober 1995[^3].
+
+###### § 31 Schweizerische Ausweise mit Zugang zu einzelnen Fakultäten
+
+Zur Immatrikulation an allen Fakultäten in einen Studiengang mit Bachelorabschluss, mit Ausnahme der Medizinischen Fakultät und der Vetsuisse-Fakultät, berechtigen zusätzlich folgende Ausweise:
+
+- a. Maturitätszeugnisse der Zürcher Kantonalen Maturitätskommission bzw. Zeugnisse über die bestandene Aufnahmeprüfung der Universität Zürich,
+- b. Lehramtsmaturitätszeugnisse und Abschlusszeugnisse von Unterseminaren des Kantons Zürich,
+- c. schweizerische Lehramtsmaturitäten und Primarlehrerpatente, wenn die Dauer der gesamten Ausbildung mindestens 12,5 Jahre betragen hat (davon mindestens vier Jahre an einer Mittelschule),
+- d. kantonale Sekundar- oder Bezirkslehrerdiplome,
+- e. Zeugnis über die bestandene umfassende Aufnahmeprüfung an eine Eidgenössische Technische Hochschule.
+
+###### § 32 Ausländische Ausweise
+
+<sup>1</sup> Die Zulassungskommission legt unter Berücksichtigung der Gleichwertigkeit mit einer schweizerischen gymnasialen Maturität und gesamtschweizerischen Richtlinien fest, welche ausländischen gymnasialen Vorbildungsausweise anerkannt oder zum Teil anerkannt sind.
+
+<sup>2</sup> Die Beurteilung ausländischer Vorbildungsausweise wird in der Liste der Rektorenkonferenz der Schweizer Universitäten über die Bewertung ausländischer Vorbildungsausweise für das Studium an schweizerischen Hochschulen veröffentlicht.
+
+###### § 33 Andere Ausweise und Besitzstandsgarantie
+
+<sup>1</sup> Die Zulassungskommission kann andere Ausweise zur Immatrikulation anerkennen. Sie kann zuvor die Stellungnahme der zuständigen Fakultät einholen.
+
+<sup>2</sup> Inhaberinnen und Inhaber von Hochschulzulassungsausweisen, die bis zum Inkrafttreten des vorliegenden Reglements zum Studium zugelassen waren, können sich weiterhin im Umfang ihrer damaligen Berechtigung immatrikulieren.
+
+###### § 34 Gaststudierende
+
+<sup>1</sup> Sind die Immatrikulationsvoraussetzungen gemäss §§ 29– 32 nicht erfüllt, werden Gesuchstellerinnen und Gesuchsteller für die Dauer von zwei Semestern zur Immatrikulation als Gaststudierende zugelassen, sofern sie bereits mindestens zwei Semester an einer anderen Universität studiert haben.
+
+<sup>2</sup> Die Immatrikulation als Gaststudierende beschränkt sich auf die bisherige Studienrichtung.
+
+<sup>3</sup> Sie kann in begründeten Fällen auf höchstens vier Semester verlängert werden.
+
+## 3. Abschnitt: Zulassung zu einem Studiengang mit Masterabschluss
+
+###### § 35 Voraussetzungen
+
+<sup>1</sup> Die Immatrikulation an allen Fakultäten in einen Studiengang mit Masterabschluss erfolgt für Inhaberinnen und Inhaber eines Bachelordiploms der entsprechenden Studienrichtung einer schweizerischen universitären Hochschule ohne weitere Bedingungen.
+
+<sup>2</sup> Von Inhaberinnen und Inhabern eines Bachelordiploms einer anderen Studienrichtung kann vor der Zulassung/Immatrikulation der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
+
+<sup>3</sup> Für die Zulassung zu den Spezialisierten Masterstudiengängen können zusätzliche, für alle Bewerberinnen und Bewerber identische Bedingungen gestellt werden.
+
+<sup>4</sup> In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflagen).
+
+<sup>5</sup> Für Absolventinnen und Absolventen von Bachelorstudiengängen an Fachhochschulen und Pädagogischen Hochschulen gilt die Vereinbarung der Rektorenkonferenz der Schweizer Universitäten mit der Rektorenkonferenz der Fachhochschulen der Schweiz und der Schweizerischen Konferenz der Rektorinnen und der Rektoren der Pädagogischen Hochschulen betreffend die Durchlässigkeit zwischen den Hochschultypen.
+
+<sup>6</sup> Personen, die an einer Hochschule endgültig abgewiesen worden sind, bleiben von der Immatrikulation in der gleichen Studienrichtung ausgeschlossen.
+
+###### § 36 Studierende in der Mastervorbereitungsphase
+
+<sup>1</sup> Inhaberinnen und Inhaber eines Bachelordiploms, welchen für die Zulassung zu einem Masterstudium Bedingungen gemäss § 35 Abs. 2 oder 3 auferlegt wurden, können in eine Mastervorbereitungsphase immatrikuliert werden.
+
+<sup>2</sup> Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
+
+<sup>3</sup> Die zuständige Fakultät entscheidet über eine Zuweisung in den entsprechenden Bachelorstudiengang, wenn der Umfang der zu erfüllenden Bedingungen 60 ECTS-Punkte des Bachelorabschlusses überschreiten würde.
+
+<sup>4</sup> Eine entsprechende Immatrikulation ist auf sechs Semester beschränkt.
+
+###### § 37 Ausländische Ausweise
+
+<sup>1</sup> Ein Bachelordiplom einer ausländischen Universität berechtigt nur zum Masterstudium, wenn dieses, zusätzlich zu den Voraussetzungen unter § 35, an der Universität, an welcher der Bachelor erworben wurde, zum Masterstudium berechtigen würde.
+
+<sup>2</sup> Auf begründeten Antrag der zuständigen Fakultät kann auf den Nachweis verzichtet werden.
+
+<sup>3</sup> In Ausnahmefällen kann auf begründeten Antrag der zuständigen Fakultät auf das Bachelordiplom verzichtet werden. Die Zulassung ohne Bachelordiplom ist nur möglich, wenn die Vorbildung inhaltlich gleichwertig ist und den Vorgaben von Abs. 1 und 2 entspricht. Das Masterdiplom kann nur verliehen werden, wenn vorgängig das Bachelordiplom erworben wurde. Die Zulassung ohne Bachelordiplom ist in einer Rahmenordnung zu regeln.
+
+## 4. Abschnitt: Immatrikulationsverfahren
+
+###### § 38 Voranmeldung
+
+<sup>1</sup> Die Universitätsleitung kann nach Rücksprache mit der zuständigen Fakultät für bestimmte Studiengänge eine obligatorische Voranmeldung einführen.
+
+<sup>2</sup> Allfällige Voranmeldefristen werden in geeigneter Weise, insbesondere auf der Webseite der Universität, bekannt gegeben.
+
+###### § 39 Umleitung an andere Universitäten
+
+<sup>1</sup> Für die Aufnahme des Studiums in Studiengängen mit obligatorischer Voranmeldung und gleichzeitig beschränkter Aufnahmekapazität können Bewerberinnen und Bewerber an eine andere Universität umgeleitet werden.
+
+<sup>2</sup> Dabei ist die spezielle Situation im Einzelfall angemessen zu berücksichtigen.
+
+<sup>3</sup> Die spätere Fortsetzung des Studiums bleibt vorbehalten und richtet sich nach den Aufnahmekapazitäten im betreffenden Studienjahr.
+
+###### § 40 Erforderliche Unterlagen für die Immatrikulation
+
+<sup>1</sup> Für die Anmeldung haben die Bewerberinnen und Bewerber der Universitätskanzlei folgende Unterlagen einzureichen:
+
+- a. das ausgefüllte Anmeldeformular,
+- b. einen zur Zulassung berechtigenden Vorbildungsausweis, allfällige Ausweise über abgelegte Aufnahme- oder Ergänzungsprüfungen sowie allenfalls den schriftlichen Zulassungsbescheid,
+- c. ein Passfoto,
+- d. Nachweis über die Bezahlung der Anmeldegebühr,
+- e. allfällige weitere von der Universitätskanzlei im Einzelfall verlangte Unterlagen.
+
+<sup>2</sup> Bewerberinnen und Bewerber, die zuvor eine andere Hochschule besuchten, haben die Bescheinigung der Exmatrikulation einzureichen. Sie haben zu bestätigen, dass sie in der gewählten Studienrichtung nicht aus einer zuvor besuchten Hochschule definitiv ausgeschlossen wurden.
+
+<sup>3</sup> Alle Unterlagen sind im Original einzureichen.
+
+<sup>4</sup> Falls ein Ausweis nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst ist, ist ausserdem eine beglaubigte Übersetzung in eine der genannten Sprachen beizulegen.
+
+# 3. Teil: Doktorierende
+
+###### § 41 Immatrikulationsvoraussetzungen
+
+Die Immatrikulation in eine Doktoratsstufe erfolgt unter folgenden Voraussetzungen:
+
+- a. Besitz eines anerkannten schweizerischen universitären Abschlusses auf Masterstufe,
+- b. ein Ausweis über eine zum schweizerischen universitären Masterabschluss gemäss Ziff. 1 gleichwertig anerkannte Vorbildung,
+- c. weitere Voraussetzungen, welche die Fakultäten in den Promotionsordnungen vorsehen können.
+
+###### § 42 Erforderliche Unterlagen für die Immatrikulation
+
+<sup>1</sup> Für die Anmeldung haben die Bewerberinnen und Bewerber der Universitätskanzlei folgende Unterlagen einzureichen:
+
+- a. das ausgefüllte Anmeldeformular,
+- b. einen zur Zulassung berechtigenden Vorbildungsausweis,
+- c. eine durch die betreuende Dozentin oder den betreuenden Dozenten visierte Bestätigung. Nach Vorlegen einer solchen Bestätigung bezahlen Doktorierende eine reduzierte Kollegiengeldpauschale,
+- d. ein Passfoto,
+- e. Nachweis über die Bezahlung der Anmeldegebühr,
+- f. allfällige weitere von der Universitätskanzlei im Einzelfall verlangte Unterlagen.
+
+<sup>2</sup> Bewerberinnen und Bewerber, die zuvor eine andere Hochschule besuchten, haben die Bescheinigung der Exmatrikulation einzureichen. Sie haben zu bestätigen, dass sie in der gewählten Studienrichtung nicht aus einer zuvor besuchten Hochschule definitiv ausgeschlossen wurden.
+
+<sup>3</sup> Alle Unterlagen sind im Original einzureichen.
+
+<sup>4</sup> Falls ein Ausweis nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst ist, ist eine beglaubigte Übersetzung in eine der genannten Sprachen beizulegen.
+
+###### § 43 Immatrikulationsobligatorium
+
+<sup>1</sup> Doktorierende haben während der ganzen Doktoratszeit bis zum Abschluss des Promotionsverfahrens immatrikuliert zu bleiben.
+
+<sup>2</sup> Die Einhaltung des Immatrikulationsobligatoriums wird bei der offiziellen Anmeldung zur Promotion durch die Dekanate überprüft.
+
+<sup>3</sup> Bei unbegründeten Immatrikulationslücken kann die Annahme der Dissertation verweigert werden. In begründeten Fällen kann die Universitätsleitung den Doktorierenden gestatten, durch Nachzahlung die Immatrikulationslücken zu schliessen.
+
+# 4. Teil: Studierende in besonderen Studiengängen
+
+###### § 44 Notariatsexamen
+
+Voraussetzungen für die Immatrikulation als Studierende in besonderen Studiengängen zur Vorbereitung auf das Notariatsexamen sind ein Ausweis über die abgeschlossene Berufslehre auf einem Notariat oder Ausweise über eine entsprechende gleichwertige Ausbildung.
+
+###### § 45 Gesuchstellung
+
+<sup>1</sup> Für die Immatrikulation als Studierende in besonderen Studiengängen haben die Bewerberinnen und Bewerber ein schriftliches Gesuch unter Beilage der verlangten Nachweise an die Universitätskanzlei zu richten.
+
+<sup>2</sup> Für die Anmeldung ist eine Kanzleigebühr zu entrichten.
+
+<sup>3</sup> Einzelne Lehrprogramme können eigene Anmeldemodalitäten festlegen.
+
+###### § 46 Erforderliche Unterlagen
+
+Mit dem Gesuch haben die Bewerberinnen und Bewerber folgende Unterlagen einzureichen:
+
+- a. das ausgefüllte Anmeldeformular,
+- b. die gemäss § 44 zur Zulassung berechtigenden Ausweise und Unterlagen im Original,
+- c. ein Passfoto,
+- d. Nachweis über die Bezahlung der Anmeldegebühr,
+- e. allfällige weitere von der Universitätskanzlei im Einzelfall verlangte Unterlagen,
+- f. allfällige weitere von der jeweiligen Kursleitung verlangte Unterlagen.
+
+# 5. Teil: Studierende in Weiterbildungsstudiengängen
+
+###### § 47 Zulassung
+
+<sup>1</sup> Die Voraussetzungen zur Zulassung zu den Weiterbildungsstudiengängen und Fortbildungskursen richten sich nach dem Reglement des jeweiligen Weiterbildungsstudienganges. Die Leitungen der Weiterbildungsstudiengänge melden der Universität die zur Immatrikulation vorgesehenen Studierenden in Weiterbildungsstudiengängen.
+
+<sup>2</sup> Die Immatrikulation ist die Voraussetzung für die Teilnahme an einem Weiterbildungsstudiengang. Die Immatrikulation erfolgt für eine bestimmte Fakultät und für die gesamte Dauer des jeweiligen Weiterbildungsstudienganges.
+
+###### § 48 Durch Immatrikulation erlangte Rechte
+
+Die Immatrikulation berechtigt die Studierenden in Weiterbildungsstudiengängen insbesondere:
+
+- a. am ausgewählten Weiterbildungsstudiengang teilzunehmen und die dort vorgesehenen Leistungsnachweise abzulegen bzw. ECTS-Punkte zu erwerben,
+- b. die universitären Einrichtungen zu benützen.
+
+###### § 49 Immatrikulationsverfahren
+
+<sup>1</sup> Die Anmeldung erfolgt bei der Leitung des jeweiligen Weiterbildungsstudienganges, die der zuständigen Stelle die notwendigen Unterlagen zur Immatrikulation überweist.
+
+<sup>2</sup> Die Leitung des Weiterbildungsstudienganges teilt den Studierenden in Weiterbildungsstudiengängen die vollzogene Immatrikulation mit.
+
+###### § 50 Gebühren
+
+<sup>1</sup> Studierende in einem Weiterbildungsstudiengang bezahlen eine individuelle, durch das jeweilige Reglement des Weiterbildungsstudienganges festgelegte Gebühr sowie die obligatorischen Semesterbeiträge.
+
+<sup>2</sup> Mit der Immatrikulation zum Weiterbildungsstudiengang verpflichten sie sich grundsätzlich zur Bezahlung des gesamten, im jeweiligen Reglement vorgesehenen Betrages.
+
+###### § 51 Exmatrikulation
+
+<sup>1</sup> Die Exmatrikulation erfolgt mit dem Abschluss des Weiterbildungsstudienganges oder dem definitiven Ausschluss aus dem Weiterbildungsstudiengang.
+
+<sup>2</sup> Die Leitung des Weiterbildungsstudiengangs teilt der zuständigen Stelle der Universität den Abschluss mit.
+
+###### § 52 Reguläre Immatrikulationsvorschriften
+
+<sup>1</sup> Für Studierende im Studiengang Master of Advanced Studies in Secondary and Higher Education gelten anstelle der §§ 49–51 die regulären Immatrikulationsvorschriften, 1. Teil, 3. und 4. Abschnitt.
+
+<sup>2</sup> Diese Regelung gilt auch für andere Weiterbildungsstudiengänge, in deren Reglementen die regulären Immatrikulationsvorschriften, 1. Teil, 3. und 4. Abschnitt, vorgesehen sind.
+
+# 6. Teil: Auditorinnen und Auditoren
+
+###### § 53 Umfang der Einschreibung
+
+<sup>1</sup> Die Einschreibung als Auditorin oder Auditor beschränkt sich auf höchstens 12 Wochenstunden und auf den Besuch von Vorlesungen der Theologischen, der Rechtswissenschaftlichen, der Wirtschaftswissenschaftlichen, der Philosophischen und der Mathematisch-Naturwissenschaftlichen Fakultät.
+
+<sup>2</sup> Der Besuch von anderen Lehrveranstaltungen der genannten Fakultäten bedarf der Zustimmung der oder des Dozierenden.
+
+<sup>3</sup> Der Besuch von Lehrveranstaltungen der Medizinischen Fakultät und der Vetsuisse-Fakultät ist nur mit schriftlicher Zustimmung der oder des Dozierenden und des Dekanats der betreffenden Fakultät gestattet, soweit es sich nicht um Vorlesungen handelt, die von den Dekanaten der Medizinischen Fakultät oder der Vetsuisse-Fakultät semesterweise als öffentlich zugänglich erklärt werden.
+
+<sup>4</sup> Der Besuch von Laboratorien bedarf der Zustimmung des zuständigen Instituts.
+
+<sup>5</sup> Von Auditorinnen und Auditoren erbrachte Studienleistungen werden für ein Studium nicht angerechnet.
+
+###### § 54 Voraussetzungen für die Einschreibung
+
+<sup>1</sup> Voraussetzung für die Einschreibung als Auditorin oder Auditor ist das zurückgelegte 17. Altersjahr.
+
+<sup>2</sup> In begründeten Ausnahmefällen kann auch jüngeren Personen die Einschreibung als Auditorin oder Auditor gestattet werden.
+
+###### § 55 Einschreibeverfahren
+
+Die Einschreibung erfolgt semesterweise bei der Abteilung Rechnungswesen.
+
+# 7. Teil: Schlussbestimmungen
+
+###### § 56 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
+
+<sup>2</sup> Sie ersetzt das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS) vom 10. Januar 2000.
+
+###### § 57 Übergangsregelung
+
+<sup>1</sup> Für ordentliche Studierende, die sich in einem Studiengang befinden, welcher nicht gemäss den Bologna-Richtlinien der Schweizerischen Universitätskonferenz geführt wird, gilt das bisherige Recht.
+
+<sup>2</sup> Für die Studierenden gemäss Abs. 1 gelten die Bestimmungen des 1. Teils, 2.–4. Abschnitt und des 2. Teils, 1. Abschnitt der neuen Verordnung.
+
+[^1]: OS 63, 515.
+[^2]: LS 415.11.
+[^3]: SR 414.71.
