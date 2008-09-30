@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)"
 short: "WaV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20080701-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 921.01
 
 (Waldverordnung, WaV)
-vom 30. November 1992 (Stand am 1. Juli 2008)
+vom 30. November 1992 (Stand am 1. Oktober 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 49 des Waldgesetzes vom 4. Oktober 19911 (WaG)
@@ -548,9 +548,8 @@ die Holznutzung und -bringung.
 
 4 Massnahmen der minimalen Pflege zur Erhaltung der Schutzfunktion sind Pflege-
 
-eingriffe, die sich auf die nachhaltige Sicherung der Stabilität des Bestandes
-beschränken; anfallendes Holz wird an Ort und Stelle verbaut oder bleibt liegen,
-sofern davon keine Gefährdung ausgeht.
+eingriffe, die sich auf die nachhaltige Sicherung der Stabilität des Bestandes beschränken; anfallendes Holz wird an Ort und Stelle verbaut oder bleibt liegen, sofern
+davon keine Gefährdung ausgeht.
 Art. 20
 
 Kahlschlag
@@ -620,8 +619,7 @@ b.
 
 die Importeurin oder der Importeur schriftlich erklärt, dass das Vermehrungsgut ausschliesslich ausserhalb des Waldes Verwendung findet.
 
-2bis Für die Bewilligung der Einfuhr von gentechnisch verändertem forstlichem
-Vermehrungsgut ist die Freisetzungsverordnung vom 25. August 199917 anwendbar;
+2bis Für die Bewilligung der Einfuhr von gentechnisch verändertem forstlichem Vermehrungsgut ist die Freisetzungsverordnung vom 10. September 200817 anwendbar;
 dabei sind auch die Vorgaben dieser Verordnung zu berücksichtigen.18
 3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
@@ -652,11 +650,13 @@ eingeführt und verwendet werden darf, dessen Eignung und Herkunft nicht nachgew
 
 17
 18
+
 19
 
 SR 814.911
-Eingefügt durch Art. 51 Ziff. 3 der Pflanzenschutzverordnung vom 28. Febr. 2001,
-in Kraft seit 1. Juli 2001 (SR 916.20).
+Eingefügt durch Art. 51 Ziff. 3 der Pflanzenschutzverordnung vom 28. Febr. 2001
+(SR 916.20). Fassung gemäss Anhang 5 Ziff. 16 der Freisetzungsverordnung vom
+10. Sept. 2008, in Kraft seit 1. Okt. 2008 (SR 814.911).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
@@ -686,14 +686,13 @@ die Erstellung dauerhafter technischer Anlagen zur Verhütung von Feuer;
 
 b.
 
-die Anschaffung, den Betrieb, die Überwachung und den Unterhalt von
-Geräten und Einrichtungen, wie Käferfallen und Fangbäume, zur Bekämpfung von schädlichen Organismen;
+die Anschaffung, den Betrieb, die Überwachung und den Unterhalt von Geräten und Einrichtungen, wie Käferfallen und Fangbäume, zur Bekämpfung
+von schädlichen Organismen;
 
 c.
 
 die Schlagräumung einschliesslich die Vernichtung des geräumten Materials,
-wenn eine Gefahr der Ausbreitung von Schädlingen oder Krankheiten
-besteht;
+wenn eine Gefahr der Ausbreitung von Schädlingen oder Krankheiten besteht;
 
 d.
 
@@ -736,13 +735,10 @@ in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
 Waldverordnung
 
-200524 am Schlagort, wenn es ausnahmsweise nicht auf geeignete Plätze
-geführt werden kann;
+200524 am Schlagort, wenn es ausnahmsweise nicht auf geeignete Plätze geführt werden kann;
 c.
 
-die Schlagräumung sowie die Nutzung und Vernichtung von Rinde und
-Astmaterial, wenn eine Gefahr der Ausbreitung von Schädlingen und
-Krankheiten besteht;
+die Schlagräumung sowie die Nutzung und Vernichtung von Rinde und Astmaterial, wenn eine Gefahr der Ausbreitung von Schädlingen und Krankheiten besteht;
 
 d.
 
@@ -776,10 +772,9 @@ c.
 sie berät die kantonalen Forstdienste in Forstschutzfragen.
 
 3 Die WSL arbeitet mit dem Eidgenössischen Pflanzenschutzdienst zusammen.
-4 Ausserdem
+4 Ausserdem gelten die Bestimmungen der Pflanzenschutzverordnung vom 28. Feb-
 
-gelten die Bestimmungen der Pflanzenschutzverordnung vom
-28. Februar 200126.27
+ruar 200126.27
 
 5. Abschnitt: Wildschäden
 (Art. 27 Abs. 2)
@@ -841,8 +836,7 @@ dafür notwendigen höheren Fachschulen;
 
 b.
 
-zusammen mit den zuständigen Organisationen der Arbeitswelt für die
-berufsorientierte Weiterbildung des Forstpersonals.
+zusammen mit den zuständigen Organisationen der Arbeitswelt für die berufsorientierte Weiterbildung des Forstpersonals.
 
 2 Vor dem Erlass beziehungsweise der Genehmigung von Vorschriften im Bereich
 
@@ -1044,8 +1038,7 @@ Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 2 ausnahms
 
 a.
 
-Massnahmen, die zum Schutz von Neubauten und -anlagen in erheblich
-gefährdeten Gebieten erforderlich sind;
+Massnahmen, die zum Schutz von Neubauten und -anlagen in erheblich gefährdeten Gebieten erforderlich sind;
 
 b.
 
@@ -1157,10 +1150,9 @@ c.
 den Betrieb von Samenplantagen und Saatgutvermittlungsstellen, die der
 Versorgung mit kontrolliertem Saatgut dienen.
 
-3 Sie
+3 Sie wird zugesichert, wenn ein vom Kanton genehmigtes Bauprojekt oder Be-
 
-wird zugesichert, wenn ein vom Kanton genehmigtes Bauprojekt oder
-Betriebskonzept mit Kostenvoranschlag und Finanzierungsausweis vorliegt.
+triebskonzept mit Kostenvoranschlag und Finanzierungsausweis vorliegt.
 Art. 43
 
 Waldwirtschaft
@@ -1483,7 +1475,7 @@ bedarf für das kommende Jahr.
 20
 
 [AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857
-Anhang Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]]
+Anhang Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]
 [AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288
 Anhang Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute: das BG vom 6. Okt. 2006 über Regionalpolitik (SR 901.0).
 Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
@@ -1685,11 +1677,11 @@ Art. 5 Bst. A
 Aufgehoben
 2. Die Mitteilungsverordnung vom 1. November 198953 wird wie folgt geändert:
 Art. 3 Ziff. 24
-...
+…
 3. Die Verordnung vom 19. Oktober 198854 über die Umweltverträglichkeitsprüfung
 wird wie folgt geändert:
 Art. 21 Abs. 1 Bst. a
-...
+…
 46
 47
 48
@@ -1722,9 +1714,9 @@ Forstwesen
 
 4. Die Stoffverordnung vom 9. Juni 198655 wird wie folgt geändert:
 Anhang 4.3, Ziff. 3, Abs. 3
-...
+…
 Anhang 4.5, Ziff. 33, Abs. 3
-...
+…
 
 3. Abschnitt: Inkrafttreten
 Art. 69
