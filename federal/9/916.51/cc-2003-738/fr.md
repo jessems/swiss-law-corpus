@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Ordonnance du 26 novembre 2003 relative à la déclaration de produits agricoles issus de modes de production interdits en Suisse (Ordonnance agricole sur la déclaration, OAgrD)"
 short: "OAgrD"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20080101-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de modes de production interdits en Suisse
 916.51
 
 (Ordonnance agricole sur la déclaration, OAgrD)
-du 26 novembre 2003 (Etat le 1er janvier 2008)
+du 26 novembre 2003 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 1, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -114,10 +114,10 @@ la production d’œufs visés à l’art. 1, al. 1, let. b, sans que les exigen
 matière d’élevage de poules domestiques figurant à l’annexe 1, tableau 13,
 de l’ordonnance du 27 mai 1981 sur la protection des animaux6 soient remplies.
 
-4 Les art. 6 et 8 règlent la preuve à fournir qu’un produit ou qu’une préparation n’est
+4 Pour établir la preuve qu’un produit ou qu’une préparation n’est pas issu d’un
 
-pas issu d’un mode de production interdit en Suisse (preuve que l’interdiction d’un
-mode de production est équivalente).
+mode de production interdit en Suisse (preuve de l’équivalence des interdictions
+concernant le mode de production), il convient de se référer aux art. 6, 7a ou 8.7
 Art. 3
 
 Déclaration de la viande
@@ -132,17 +132,23 @@ Déclaration des œufs
 
 Les œufs et les préparations à base de ces œufs doivent porter la mention «élevage
 en batteries non admis en Suisse».
-
 4
 5
 6
+
+7
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6441).
 RS 812.212.27
-RS 455.1
+[RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
+2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1.
+RO 2008 2985 annexe 6 ch. 1]. Voir actuellement l’O du 23 avril 2008 (RS 455.1).
+Nouvelle teneur selon l’annexe 2 de l’O du 27 août 2008 concernant l’importation et le
+transit de produits animaux par voie aérienne en provenance de pays tiers, en vigueur
+depuis le 1er oct. 2008 (RS 916.443.13).
 
 Ordonnance agricole sur la déclaration
 
@@ -154,7 +160,7 @@ Forme de la déclaration
 
 1 La déclaration doit être conforme aux dispositions des art. 26 à 28 de l’ordonnance
 
-du 23 novembre 2005 sur les denrées alimentaires et les objets usuels7.8
+du 23 novembre 2005 sur les denrées alimentaires et les objets usuels8.9
 2 Elle doit figurer sur chaque emballage ou étiquette des produits agricoles préem-
 
 ballés. Pour les produits agricoles non emballés, elle doit figurer à l’endroit où ces
@@ -180,8 +186,8 @@ le produit ou la préparation provient d’un pays dans lequel il existe, selon 
 liste des pays visés à l’art. 7, une interdiction légale équivalente du mode de
 production de la matière première correspondante; et
 
-b.9 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
-DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires10 est traçable.
+b.10 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
+DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires11 est traçable.
 Art. 7
 
 Liste des pays
@@ -197,10 +203,10 @@ de toute la documentation nécessaire.
 
 d’interdiction des modes de production.
 
-7
 8
 9
 10
+11
 
 RS 817.02
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -218,6 +224,30 @@ Agriculture
 4 L’office vérifie chaque année si les pays remplissent toujours les conditions leur
 
 permettant de figurer sur la liste. Si tel n’est pas le cas, il les radie.
+Art. 7a12
+
+Preuve de l’équivalence des interdictions concernant le mode de
+production, sur la base des programmes nationaux pour le bétail non
+traité aux hormones
+
+La preuve de l’équivalence des interdictions concernant le mode de production, sur
+la base des programmes nationaux pour le bétail non traité aux hormones est fournie:
+a.
+
+si la viande, les préparations de viandes ou les produits à base de viande
+proviennent d’animaux faisant partie d’un programme pour le bétail non
+traité aux hormones reconnu par la Commission européenne;
+
+b.
+
+si chaque lot de marchandise importé est accompagné d’un certificat sanitaire reconnu par la Communauté européenne; et
+
+c.
+
+si le flux de marchandises peut être entièrement reconstitué grâce aux lots au
+sens des art. 19 à 21 de l’ordonnance du DFE du 23 novembre 2005 sur
+l’étiquetage et la publicité des denrées alimentaires13.
+
 Art. 8
 
 Preuve de l’équivalence des interdictions concernant le mode
@@ -226,20 +256,44 @@ de production, sur la base de directives de production
 1 La preuve de l’équivalence des interdictions concernant le mode de production, sur
 
 la base de directives de production, est fournie si:
-a.11 l’importateur dispose d’une décision exécutoire visée à l’art. 9, al. 3, laquelle
+a.14 l’importateur dispose d’une décision exécutoire visée à l’art. 9, al. 3, laquelle
 reconnaît l’équivalence quant à l’interdiction concernée d’un mode de production;
 b.
 
 toute marchandise importée est accompagnée de l’attestation délivrée par
 l’organisme de certification; et
 
-c.12 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
-DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires13 est traçable.
+c.15 le flux de marchandises par lot au sens des art. 19 à 21 de l’ordonnance du
+DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires16 est traçable.
 2 L’attestation de l’organisme de certification doit contenir notamment le nom des
 
 entreprises de production, de transformation et de commercialisation et confirmer
 que l’interdiction de production reconnue comme équivalente par l’office est respectée.
+
+12
+
+13
+14
+15
+16
+
+4
+
+Introduit par l'annexe 2 de l’O du 27 août 2008 concernant l’importation et le transit de
+produits animaux par voie aérienne en provenance de pays tiers, en vigueur depuis le
+1er oct. 2008 (RS 916.443.13).
+RS 817.022.21
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6441).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6441).
+RS 817.022.21
+
+Ordonnance agricole sur la déclaration
+
 Art. 9
+
+916.51
 
 Reconnaissance des directives de production
 
@@ -267,23 +321,6 @@ le rapport visé à l’art. 13, let. d, constitue la base de la déclaration d�
 
 l’importateur lui-même.
 3 L’office notifie à l’importateur le résultat de l’examen par voie de décision.
-
-11
-12
-13
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6441).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6441).
-RS 817.022.21
-
-Ordonnance agricole sur la déclaration
-
-916.51
-
 4 La reconnaissance des directives de production est valable une année, sous réserve
 
 d’une reconsidération ou d’une révocation.
@@ -297,7 +334,7 @@ Publication
 1 L’office établit périodiquement une liste des produits qui, en vertu de la reconnais-
 
 sance des directives de production relevant du droit privé, sont reconnus comme
-équivalents quant à l’interdiction d’un mode de production.14
+équivalents quant à l’interdiction d’un mode de production.17
 2 Cette liste mentionne notamment l’importateur, le produit, le pays de production de
 la matière première et l’entreprise de production.
 3 L’office est libre de choisir la forme de la publication.
@@ -307,9 +344,13 @@ Art. 11
 Organismes de certification
 
 Pour le domaine spécifique concerné, les organismes de certification doivent être:
+
+17
+18
+
 a.
 
-accrédités en Suisse en vertu de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation15;
+accrédités en Suisse en vertu de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation18;
 
 b.
 
@@ -318,6 +359,16 @@ reconnus par la Suisse dans le cadre d’un accord international; ou
 c.
 
 habilités ou reconnus d’une autre manière selon le droit suisse.
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4927).
+RS 946.512
+
+5
+
+916.51
+
+Agriculture
 
 Art. 12
 
@@ -334,10 +385,6 @@ Exigences supplémentaires auxquelles les organismes
 de certification doivent satisfaire
 
 Les organismes de certification doivent:
-
-14
-15
-
 a.
 
 être indépendants des entreprises qu’ils certifient sur les plans juridique,
@@ -349,20 +396,10 @@ disposer de leurs propres auditeurs qui ont suivi une formation universitaire
 complète dans le domaine en question ou acquis une qualification comparable ainsi que de l’expérience, et qui veillent à leur formation continue. Ces
 personnes doivent connaître la législation suisse pertinente;
 
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4927).
-RS 946.512
-
-5
-
-916.51
-
-Agriculture
-
 c.
 
-garantir que les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données16 et celles de l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données17 sont observées;
+garantir que les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données19 et celles de l’ordonnance du 14 juin 1993 relative à la loi
+fédérale sur la protection des données20 sont observées;
 
 d.
 
@@ -390,23 +427,38 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 3 novembre 1999 relative à la déclaration de produits agricoles
-issus de modes de production interdits en Suisse18 est abrogée.
-Art. 1619
-Art. 17
+issus de modes de production interdits en Suisse21 est abrogée.
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2004.
-
-16
-17
-18
 19
+20
+21
 
 6
 
 RS 235.1
 RS 235.11
 [RO 1999 2854]
+
+Ordonnance agricole sur la déclaration
+
+916.51
+
+Art. 1622
+Art. 17
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2004.
+
+22
+
 Abrogés par le ch. IV 76 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+7
+
+916.51
+
+8
+
+Agriculture
