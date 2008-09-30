@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/71460/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/71462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -193,18 +193,16 @@ e)
 f)
 g)
 h)
+i)
 
 Sekretariat
 Rechtsdienst
-Bauinspektorat
-Planungs- und Naturschutzamt (mit Denkmalpflege)
+… 24)
+Planungs- und Naturschutzamt (mit Denkmalpflege, Bauinspektorat) 25)
 Tiefbauamt
 Strassenverkehrs- und Schifffahrtsamt
 Hochbauamt (mit Energiefachstelle und Kantonsarchäologie)
 Kantonsforstamt
-
-i)
-
 Koordinationsstelle öffentlicher Verkehr 7)
 
 3 Dem Baudepartement werden zugeordnet: 7)
@@ -305,8 +303,8 @@ Gebäudeversicherung und Feuerwehr
 2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
 
 a) Sekretariat
-
 b) Personalamt
+
 c) ... 9)
 d) Finanzverwaltung
 e) Steuerverwaltung
@@ -373,8 +371,8 @@ Amtsblatt 1986, S. 435
 2005 (Amtsblatt 2005, S. 115).
 12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2005, S. 115).
-
 13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
+
 2005 (Amtsblatt 2004, S. 1919).
 14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2004, S. 1919).
@@ -396,3 +394,7 @@ Januar 2006 (Amtsblatt 2005, S. 1785).
 (Amtsblatt 2007, S. 901).
 23) Fassung gemäss RRB vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008
 (Amtsblatt 2007, S.1031).
+24) Aufgehoben gemäss RRB vom 2. September 2008, in Kraft getreten am 1.
+Oktober 2008 (Amtsblatt 2008, S. 1249).
+25) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am 1.
+Oktober 2008 (Amtsblatt 2008, S. 1249).
