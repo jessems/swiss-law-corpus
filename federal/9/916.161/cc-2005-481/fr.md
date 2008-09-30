@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Ordonnance du 18 mai 2005 sur la mise en circulation des produits phytosanitaires (Ordonnance sur les produits phytosanitaires, OPPh)"
 short: "OPPh"
 lang: "fr"
-version: "2008-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20080525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20080525-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la mise en circulation des produits phytosanitaires
 (Ordonnance sur les produits phytosanitaires, OPPh1)
-du 18 mai 2005 (Etat le 25 mai 2008)
+du 18 mai 2005 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)2,
@@ -200,8 +200,7 @@ d’un fabricant déterminé.
 
 pement sont exemptés de l’obligation fixée à l’al. 1. Si les produits phytosanitaires
 sont des organismes ou contiennent des organismes, les dispositions de l’ordonnance
-du 25 août 1999 sur l’utilisation confinée (OUC)7 et de l’ordonnance du 25 août
-1999 sur la dissémination dans l’environnement (ODE)8 sont réservées.
+du 25 août 1999 sur l’utilisation confinée (OUC)7 et de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement (ODE)8 sont réservées.9
 4 Les produits phytosanitaires peuvent être importés sans homologation si, après
 
 l’importation, ils sont modifiés de façon telle qu’ils satisfont aux exigences requises
@@ -238,9 +237,12 @@ duits phytosanitaires.
 
 7
 8
+9
 
 RS 814.912
 RS 814.911
+Nouvelle teneur selon le ch. 11 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 
 3
 
@@ -277,7 +279,7 @@ active. Les considérations et les décisions de la Communauté européenne, pou
 autant qu’elles soient accessibles au public, doivent être jointes à la demande.
 5 Le service d’homologation examine la demande selon l’art. 12. Si la situation le
 
-justifie, il peut impartir un délai pour compléter le dossier.9
+justifie, il peut impartir un délai pour compléter le dossier.10
 6 Les services d’évaluation évaluent les dossiers conformément à l’art. 13.
 
 Art. 8
@@ -286,7 +288,7 @@ Radiation de substances actives de l’annexe 1
 
 Le département radie une substance active de l’annexe 1:
 
-9
+10
 
 4
 
@@ -350,10 +352,25 @@ qui concerne:
 la contamination du sol et des eaux, eaux potables et eaux souterraines y comprises,
 – son effet sur les organismes qui ne sont pas visés;
 
+bbis. 11 s’il ne contient pas d’organismes considérés comme des organismes exotiques envahissants au sens de l’art. 3, let. h, ODE12 ou figurant à l’annexe 2
+de l’ODE;
 c.
+
+11
+12
 
 lorsque la nature et la quantité de ses substances actives et, le cas échéant,
 les impuretés et les autres composants significatifs du point de vue toxicologique et écotoxilogique peuvent être déterminés à l’aide de méthodes appropriées;
+
+Introduite par le ch. 11 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+RS 814.911
+
+5
+
+916.161
+
+Agriculture
 
 d.
 
@@ -366,12 +383,6 @@ lorsqu’il ne contient pas de mélange de substances actives destinées à lutt
 contre des groupes différents d’organismes nuisibles tels que des insectes,
 des champignons ou des mauvaises herbes;
 
-5
-
-916.161
-
-Agriculture
-
 f.
 
 lorsque les résidus significatifs des points de vue toxicologique et écotoxicologique qui apparaissent lors d’utilisations autorisées peuvent être déterminés à l’aide de méthodes appropriées et usuelles;
@@ -381,7 +392,7 @@ g.
 lorsque ses propriétés physico-chimiques permettent d’assurer une utilisation
 et un stockage adéquats du produit;
 
-h.10 le cas échéant, des teneurs maximales en résidus ont été déterminées dans ou
+h.13 le cas échéant, des teneurs maximales en résidus ont été déterminées dans ou
 sur des denrées alimentaires.
 2 Les dispositions fixées à l’annexe 6 définissent précisément les exigences visées à
 
@@ -393,7 +404,7 @@ pour traiter le bois coupé.
 4 Les produits phytosanitaires consistant en des organismes génétiquement modifiés
 
 ou contenant de tels organismes ne sont autorisés que s’ils satisfont aux exigences de
-l’ODE11.
+l’ODE14.
 5 L’office peut refuser d’octroyer une autorisation, ou assortir cette autorisation de
 
 charges ou de conditions, s’il apparaît que des mesures de précaution sont applicables en vertu de l’art. 148a LAgr.
@@ -403,7 +414,7 @@ mum, un produit phytosanitaire dont la substance active ne figure pas encore à
 l’annexe 1, si le produit en question répond aux exigences mentionnées aux al. 1,
 let. b à h, 2 et 4. Il transmet préalablement à l’Office fédéral de l’environnement les
 documents pertinents et le résultat de son examen pour avis. Cette disposition ne
-s’applique pas aux produits phytosanitaires qui consistent en des organismes pathogènes ou qui contiennent de tels organismes.12
+s’applique pas aux produits phytosanitaires qui consistent en des organismes pathogènes ou qui contiennent de tels organismes.15
 
 Section 4
 
@@ -416,11 +427,21 @@ Demande
 1 La demande d’autorisation doit être déposée auprès du service d’homologation.
 2 Elle doit contenir notamment les indications suivantes:
 
-10
-11
-12
+13
+14
+15
 
 6
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+RS 814.911
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+
+Produits phytosanitaires
+
+916.161
 
 a.
 
@@ -434,15 +455,6 @@ en circulation;
 c.
 
 lieu de fabrication, de conditionnement ou de réemballage du produit phytosanitaire;
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-RS 814.911
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-
-Produits phytosanitaires
-
-916.161
 
 d.
 
@@ -470,7 +482,7 @@ que ces documents ne sont pas nécessaires à l’évaluation du produit phytosa
 7 Si la demande d’autorisation porte sur un produit phytosanitaire consistant en des
 
 organismes génétiquement modifiés ou contenant de tels organismes, elle doit
-répondre aux exigences supplémentaires fixées à l’art. 14, al. 1 et 3, ODE13.
+répondre aux exigences supplémentaires fixées aux art. 28 et 34, al. 2, ODE16.17
 8 Les documents joints à la demande doivent être produits:
 
 a.
@@ -494,29 +506,30 @@ impartit au demandeur un délai approprié pour le compléter. Si les indication
 3 Il transmet la demande et les documents déterminants aux services d’évaluation
 
 pour qu’ils les apprécient.
-4 Si la demande porte sur un produit phytosanitaire consistant en des organismes
 
-génétiquement modifiés ou contenant de tels organismes, le service d’homologation
-engage la procédure d’homologation en tenant compte de l’ODE14.
-5 Si elle porte sur un produit phytosanitaire qui consiste en des organismes pathogè-
-
-nes non génétiquement modifiés, ou qui contient de tels organismes, l’art. 23 ODE
-est applicable, pour autant que lesdits organismes ne figurent pas à l’annexe 1.15
-13
-14
-15
+16
+17
 
 RS 814.911
-RS 814.911
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
+Nouvelle teneur selon le ch. 11 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 
 7
 
 916.161
-Art. 13
 
 Agriculture
+
+4 Si la demande porte sur un produit phytosanitaire consistant en des organismes
+
+génétiquement modifiés ou contenant de tels organismes, le service d’homologation
+engage la procédure d’homologation en tenant compte de l’ODE18.
+5 Si elle porte sur un produit phytosanitaire qui consiste en des organismes pathogè-
+
+nes non génétiquement modifiés, ou qui contient de tels organismes, la publication,
+la consultation des documents non confidentiels et la procédure sont régies par les
+art. 42 et 43 ODE19 dans la mesure où les organismes ne figurent pas à l’annexe 1. 20
+Art. 13
 
 Evaluation du dossier
 
@@ -526,7 +539,7 @@ plies et évaluent les documents à la lumière des critères fixés à l’anne
 2 Lors de l’évaluation d’une substance active figurant à l’annexe I de la Directive
 
 91/414/CEE du Conseil, du 15 juillet 1991, concernant la mise sur le marché des
-produits phytosanitaires16, le service d’homologation et les services d’évaluation
+produits phytosanitaires21, le service d’homologation et les services d’évaluation
 tiennent compte des considérations et des décisions de la Commission de la Communauté européenne concernant l’inscription de la substance active à l’annexe précitée et des considérations et des décisions des Etats membres concernant l’autorisation de mise sur le marché du produit phytosanitaire contenant la substance
 active concernée, pour autant que ces documents soient présentés au service
 d’homologation ou portés à sa connaissance.
@@ -550,10 +563,33 @@ Délais
 1 Les délais de traitement des dossiers sont régis par l’ordonnance du 17 novembre
 
 1999 sur les délais d’ordre impartis pour le traitement des demandes de première
-instance dans les procédures de droit fédéral de l’économie17.
-2 Si le service d’homologation exige que le dossier soit complété, les délais cessent
-de courir ’tant que les compléments d’information n’ont pas été déposés.
+instance dans les procédures de droit fédéral de l’économie22.
 
+18
+19
+20
+21
+
+22
+
+8
+
+RS 814.911
+RS 814.911
+Nouvelle teneur selon le ch. 11 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+JOCE no L 230 du 19.08.1991, p. 1, dans la teneur en vigueur. Le texte de cette directive
+peut être obtenu auprès du service d’homologation des produits phytosanitaires,
+3003 Berne.
+RS 172.010.14
+
+Produits phytosanitaires
+
+916.161
+
+2 Si le service d’homologation exige que le dossier soit complété, les délais cessent
+
+de courir ’tant que les compléments d’information n’ont pas été déposés.
 Art. 16
 
 Décision
@@ -567,22 +603,6 @@ durée de validité plus courte.
 3 La décision, pour autant que la demande soit acceptée, comprend notamment les
 
 indications suivantes:
-
-16
-
-17
-
-8
-
-JOCE no L 230 du 19.08.1991, p. 1, dans la teneur en vigueur. Le texte de cette directive
-peut être obtenu auprès du service d’homologation des produits phytosanitaires,
-3003 Berne.
-RS 172.010.14
-
-Produits phytosanitaires
-
-916.161
-
 a.
 
 domicile, siège social ou succursale du demandeur;
@@ -602,7 +622,7 @@ pour les micro-organismes et les macro-organismes: identité de chaque substance
 
 e.
 
-...18
+...23
 
 f.
 
@@ -612,7 +632,7 @@ g.
 
 possibilités d’utilisation du produit phytosanitaire et charges liées à cette utilisation;
 
-h.19 numéro fédéral d’autorisation.
+h.24 numéro fédéral d’autorisation.
 4 L’autorisation vaut pour le détenteur mentionné dans la décision et est incessible.
 5 Le service d’homologation peut assortir l’autorisation de charges et de conditions
 
@@ -628,6 +648,10 @@ un produit phytosanitaire destiné à
 n’apparaissant que sporadiquement ou dans des zones géographiques délimitées
 (usage mineur), le service d’homologation peut renoncer à vérifier le respect des
 conditions fixées à l’art. 10, al. 1, let. b à g et al. 2 et 3, et autoriser le produit phytosanitaire:
+
+23
+24
+
 a
 
 s’il est autorisé, pour les usages mineurs considérés, dans un pays membre
@@ -636,6 +660,16 @@ de l’UE dans lequel les conditions agronomiques, climatiques et environnementa
 b.
 
 s’il existe déjà, en Suisse, une homologation pour des usages semblables.
+
+Abrogée par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 4851).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+
+9
+
+916.161
+
+Agriculture
 
 2 La demande doit indiquer les conditions auxquelles il y a usage mineur et contenir
 
@@ -648,19 +682,7 @@ ces d’ordre général laissent supposer que les conditions exigées à l’art
 pas remplies.
 4 Le présent article ne s’applique pas aux organismes génétiquement modifiés.
 
-18
-19
-
-Abrogée par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 4851).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-
-9
-
-916.161
 Art. 18
-
-Agriculture
 
 Certificats
 
@@ -691,6 +713,9 @@ Obligation d’informer
 Le détenteur de l’ autorisation est tenu de communiquer au service d’homologation,
 spontanément et immédiatement, toute nouvelle information susceptible d’avoir un
 effet sur le maintien de l’autorisation, notamment:
+
+10
+
 a.
 
 toute nouvelle connaissance concernant les effets du produit phytosanitaire
@@ -714,7 +739,11 @@ e.
 
 toute modification de nature administrative.
 
+Produits phytosanitaires
+
 Art. 21
+
+916.161
 
 Réexamen
 
@@ -726,14 +755,7 @@ indices laissent penser que les conditions d’octroi de l’autorisation ne son
 
 service d’évaluation, qu’il fournisse les informations, les documents ou les résultats
 d’investigations supplémentaires nécessaires à la procédure de réexamen.
-
-10
-
-Produits phytosanitaires
-
 Art. 22
-
-916.161
 
 Modification
 
@@ -742,12 +764,12 @@ Modification
 service d’homologation peut modifier une autorisation ou l’assortir de charges pour
 autant que les conditions d’octroi de l’autorisation continuent d’être respectées.
 1bis Le service d’homologation peut modifier une autorisation ou l’assortir de nouvelles charges sur la base des résultats disponibles de la procédure de réévaluation
-des substances actives dans la CE.20
+des substances actives dans la CE.25
 2 Le service d’homologation peut, de son propre chef ou sur demande d’un service
 
 d’évaluation, modifier une autorisation si de nouvelles connaissances scientifiques et
 techniques révèlent que cette modification est nécessaire à la protection de l’être
-humain, de l’animal ou de l’environnement.21
+humain, de l’animal ou de l’environnement.26
 3 Le service d’homologation interdit à un fabricant ou à un commerçant de céder un
 
 produit phytosanitaire si cette cession contrevient à l’autorisation modifiée.
@@ -759,8 +781,8 @@ Retrait
 
 d’un service d’évaluation lorsque:
 
-20
-21
+25
+26
 
 a.
 
@@ -787,6 +809,17 @@ f.
 
 le détenteur de l’autorisation n’étiquette pas le produit phytosanitaire conformément aux prescriptions ou, en dépit d’un avertissement ou d’une condamnation judiciaire, propage des indications fausses ou fallacieuses;
 
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+
+11
+
+916.161
+
+Agriculture
+
 g.
 
 les indications supplémentaires demandées par le service d’homologation en
@@ -806,17 +839,7 @@ des produits phytosanitaires nouveaux ont été autorisés pour lesquels il est
 établi qu’ils se prêtent aussi bien à l’usage prévu, en produisant moins
 d’effets secondaires;
 
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-
-11
-
-916.161
 j.
-
-Agriculture
 
 les conditions de mise en oeuvre des mesures de précaution visées à
 l’art. 148a LAgr sont remplies.
@@ -857,7 +880,14 @@ Demandes
 Quiconque veut mettre en circulation sous son propre nom un produit phytosanitaire
 déjà autorisé, sans être lui-même détenteur de l’autorisation, doit déposer une
 demande complète; les art. 26 et 30 sont réservés.
+
+12
+
+Produits phytosanitaires
+
 Art. 26
+
+916.161
 
 Utilisation de documents provenant de dossiers de demande déposés
 antérieurement
@@ -868,9 +898,6 @@ et recourir aux documents produits à l’appui d’une demande antérieure si c
 critères reconnus au niveau international, ne présente pas de différences majeures
 par rapport à celle qui fait l’objet de la nouvelle demande en ce qui concerne le
 degré de pureté et la nature des impuretés, et si:
-
-12
-
 a.
 
 l’auteur de la demande antérieure a donné son accord, ou
@@ -879,10 +906,6 @@ b.
 
 une période d’au moins dix ans s’est écoulée depuis la première autorisation
 d’un produit phytosanitaire contenant cette substance active.
-
-Produits phytosanitaires
-
-916.161
 
 2 Le service d’homologation peut renoncer à exiger les documents visés aux annexes
 
@@ -922,7 +945,13 @@ sont déjà disponibles.
 2 Lorsqu’il dépose sa demande préalable, le demandeur doit prouver qu’il entend
 
 demander lui-même une autorisation.
+
+13
+
+916.161
 Art. 28
+
+Agriculture
 
 Utilisation de données provenant d’essais antérieurs sur
 des vertébrés
@@ -937,12 +966,6 @@ sur des vertébrés par l’auteur de la première demande ou, éventuellement, 
 auteurs de demandes ultérieures et que la durée de protection de ces données n’est
 pas encore échue (art. 26, al. 1, let. b, et al. 3), le service d’homologation procède
 comme suit:
-13
-
-916.161
-
-Agriculture
-
 a.
 
 il communique aux auteurs des demandes antérieures dont il compte utiliser
@@ -989,6 +1012,11 @@ la nouvelle demande, une indemnité équitable pour l’utilisation des données
 
 dans un délai de six mois, le service d’homologation fixe ce montant par voie de
 décision à la demande de l’un ou l’autre des demandeurs. Ce faisant, il tient notamment compte:
+
+14
+
+Produits phytosanitaires
+
 a.
 
 des dépenses liées à l’obtention des résultats d’examen;
@@ -1001,18 +1029,14 @@ c.
 
 du nombre de demandes déposées dans l’intervalle.
 
+916.161
+
 6 Les auteurs des demandes antérieures peuvent exiger du service d’homologation
 
 qu’il interdise la mise en circulation du produit phytosanitaire tant que l’auteur de la
 nouvelle demande ne leur a pas versé l’indemnité.
 
-14
-
-Produits phytosanitaires
-
 Section 6
-
-916.161
 
 Permission de vente
 
@@ -1023,7 +1047,7 @@ commercial autre que celui du produit autorisé. La permission de vente n’est 
 que pour les applications mentionnées dans l’autorisation.
 2 La permission de vente est octroyée si le détenteur de l’autorisation a donné son
 
-accord. La permission est munie d’un numéro fédéral d’homologation.22
+accord. La permission est munie d’un numéro fédéral d’homologation.27
 3 Elle devient sans objet dès lors que l’autorisation s’éteint ou que le détenteur de
 
 l’autorisation retire son consentement. Le détenteur de l’autorisation doit signaler au
@@ -1053,14 +1077,7 @@ visée à l’al. 1.
 4 Pour ce type d’homologation, le service d’homologation s’appuie sur les faits et les
 
 données généralement connus.
-5 Il émet une décision de portée générale qui est publiée dans la Feuille fédérale. La
-
-durée de validité de cette décision est limitée en règle générale à une année.
-6 Il informe l’autorité cantonale d’exécution des homologations qu’il a accordées
-
-pour maîtriser des situations d’exception.
-
-22
+27
 
 Phrase introduite par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4851).
@@ -1070,6 +1087,13 @@ Phrase introduite par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er
 916.161
 
 Agriculture
+
+5 Il émet une décision de portée générale qui est publiée dans la Feuille fédérale. La
+
+durée de validité de cette décision est limitée en règle générale à une année.
+6 Il informe l’autorité cantonale d’exécution des homologations qu’il a accordées
+
+pour maîtriser des situations d’exception.
 
 Section 8
 Homologation du fait de l’inscription sur une liste des produits
@@ -1099,37 +1123,23 @@ d’exigences équivalentes aux conditions suisses et que les conditions agronom
 
 c.
 
-...23
+...28
 
 d.
 
 lorsque le produit phytosanitaire ne consiste pas en des organismes pathogènes ou génétiquement modifiés ni ne contient de tels organismes, et
 
-e.24 lorsque le détenteur de l’autorisation du produit phytosanitaire autorisé en
+e.29 lorsque le détenteur de l’autorisation du produit phytosanitaire autorisé en
 Suisse (produit de référence) n’a pas pu établir de manière plausible que ce
 produit est breveté et, si tel est le cas, que le produit homologué à l’étranger
 a été mis en circulation sans le consentement du titulaire du brevet au sens
 de l’art. 27b de la LAgr.
 3 Dans le cas d’un produit de référence non breveté, le produit homologué est inscrit
-sur la liste si le délai visé à l’art. 26, al. 2, let b, est échu.25
+sur la liste si le délai visé à l’art. 26, al. 2, let b, est échu.30
 
-Art. 33
-
-Procédure
-
-1 Le service d’homologation examine si les conditions sont remplies. Il s’en remet
-
-aux données figurant sur la liste des produits phytosanitaires du pays d’origine. Il
-prend en considération des informations plus approfondies lorsqu’elles sont à sa disposition.
-2 Il
-
-impartit au détenteur de l’autorisation du produit de référence un délai de
-60 jours pour établir de manière plausible, le cas échéant, l’existence d’un brevet
-protégeant le produit de référence et, si tel est le cas, pour établir de manière plausi-
-
-23
-24
-25
+28
+29
+30
 
 16
 
@@ -1142,11 +1152,24 @@ Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 
 
 Produits phytosanitaires
 
+Art. 33
+
 916.161
 
-ble que le produit phytosanitaire homologué à l’étranger est mis en circulation à
+Procédure
+
+1 Le service d’homologation examine si les conditions sont remplies. Il s’en remet
+
+aux données figurant sur la liste des produits phytosanitaires du pays d’origine. Il
+prend en considération des informations plus approfondies lorsqu’elles sont à sa disposition.
+2 Il
+
+impartit au détenteur de l’autorisation du produit de référence un délai de
+60 jours pour établir de manière plausible, le cas échéant, l’existence d’un brevet
+protégeant le produit de référence et, si tel est le cas, pour établir de manière plausible que le produit phytosanitaire homologué à l’étranger est mis en circulation à
 l’étranger sans le consentement du titulaire du brevet au sens de l’art. 27b de la
-LAgr.26
+LAgr.31
+
 3 Le service d’homologation inscrit le produit phytosanitaire sur la liste par une
 
 décision de portée générale.
@@ -1160,7 +1183,7 @@ b.
 
 le nom commercial sous lequel le produit phytosanitaire peut être mis en circulation;
 
-c.27 le nom du détenteur de l’autorisation étrangère;
+c.32 le nom du détenteur de l’autorisation étrangère;
 d.
 
 les indications complètes concernant les possibilités d’utilisation du produit
@@ -1174,7 +1197,7 @@ f.
 
 le type de préparation;
 
-g.28
+g.33
 
 le numéro fédéral d’homologation du produit phytosanitaire;
 
@@ -1188,6 +1211,11 @@ Radiation de la liste
 
 Le service d’homologation ordonne la radiation d’un produit phytosanitaire de la
 liste:
+
+31
+32
+33
+
 a.
 
 lorsqu’il n’est plus autorisé dans le pays d’origine;
@@ -1196,7 +1224,19 @@ b.
 
 lorsque plus aucun produit phytosanitaire présentant des propriétés déterminantes similaires n’est autorisé en Suisse.
 
-Art. 34a29
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6291).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+
+17
+
+916.161
+Art. 34a34
+
+Agriculture
 
 Obligation de communiquer
 
@@ -1206,29 +1246,7 @@ doit le communiquer à l’autorité compétente dans un délai de trois mois ap
 première mise en circulation.
 2 Le contenu et la forme de la communication sont fixés aux art. 64, 65 et 66 de
 
-l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)30.
-26
-27
-28
-29
-30
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6291).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6291).
-RS 813.11
-
-17
-
-916.161
-
-Agriculture
-
+l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)35.
 3 L’obligation visée à l’al. 1 ne concerne pas les produits importés par les utilisateurs
 
 finaux.
@@ -1256,7 +1274,11 @@ façon dont le matériel traité devra être utilisé.
 4 S’il est prévu d’effectuer des essais pour lesquels des organismes génétiquement
 
 modifiés ou des organismes pathogènes seront utilisés, la procédure d’autorisation
-est régie par l’ODE31.
+est régie par l’ODE36.
+5 S’il est prévu d’effectuer des essais pour lesquels des macro-organismes seront
+
+utilisés, et pour lesquels la procédure d’autorisation n’est pas régie par l’al. 4, le
+service d’homologation consulte l’OFEV avant toute décision. 37
 Art. 36
 
 Obligation d’enregistrement
@@ -1264,6 +1286,14 @@ Obligation d’enregistrement
 1 Quiconque utilise un produit phytosanitaire non homologué à des fins de recherche
 
 ou de développement doit enregistrer:
+
+34
+35
+36
+37
+
+18
+
 a.
 
 l’identité et la provenance du produit phytosanitaire;
@@ -1275,6 +1305,16 @@ les indications concernant l’étiquetage;
 c.
 
 les quantités livrées;
+Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6291).
+RS 813.11
+RS 814.911
+Introduit par le ch. 11 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+
+Produits phytosanitaires
+
+916.161
 
 d.
 
@@ -1293,29 +1333,22 @@ les indications concernant le type, le lieu et le moment de l’utilisation.
 
 service d’homologation.
 
-31
-
-18
-
-RS 814.911
-
-Produits phytosanitaires
-
 Chapitre 4
-
-916.161
 
 Secret d’affaires et secret de fabrication
 
 Art. 37
 1 Les données relatives aux produits phytosanitaires doivent être traitées de manière
 confidentielle conformément à l’art. 85, al. 1 à 4, de l’ordonnance du 18 mai 2005
-sur les produits chimiques (OChim)32; l’accès aux données qui concernent des produits phytosanitaires ou des substances actives consistant en organismes pathogènes
+sur les produits chimiques (OChim)38; l’accès aux données qui concernent des produits phytosanitaires ou des substances actives consistant en organismes pathogènes
 ou génétiquement modifiés, contenant de tels organismes ou issus d’organismes génétiquement modifiés est régi respectivement par l’art. 18 LGG et par l’art. 29h
 LPE.
 2 Les données cessent d’être confidentielles dès lors que le produit phytosanitaire a
 
 été homologué:
+
+38
+
 a.
 
 nom et ’adresse du détenteur de l’autorisation;
@@ -1359,6 +1392,13 @@ j.
 
 méthodes et mesures de précaution à prendre pour réduire les risques lors de
 l’utilisation du produit phytosanitaire, et en cas d’incendie ou d’autre danger;
+RS 813.11
+
+19
+
+916.161
+
+Agriculture
 
 k.
 
@@ -1373,17 +1413,7 @@ en cas de lésions corporelles;
 m. méthodes d’élimination du produit et de son emballage;
 n.
 
-32
-
 informations contenues dans la fiche de données de sécurité.
-
-RS 813.11
-
-19
-
-916.161
-
-Agriculture
 
 Chapitre 5
 Classification, emballage, étiquetage et fiches de données de sécurité
@@ -1394,7 +1424,7 @@ Classification
 1 Les produits phytosanitaires qui consistent en des préparations ou des substances
 
 actives dangereuses ou qui contiennent des substances actives dangereuses doivent
-être classifiés et conformément aux art. 8 à 14 OChim33, qui s’appliquent par analogie.
+être classifiés et conformément aux art. 8 à 14 OChim39, qui s’appliquent par analogie.
 2 Les
 
 substances actives utilisées dans les produits phytosanitaires qui sont des
@@ -1403,13 +1433,13 @@ qui s’appliquent par analogie.
 
 3 Le détenteur de l’autorisation visé dans la présente ordonnance est assimilable au
 
-fabricant d’une préparation visé dans l’OChim.34
+fabricant d’une préparation visé dans l’OChim.40
 Art. 39
 
 Emballage
 
 Les produits phytosanitaires doivent être emballés et conformément aux art. 35 à 37
-OChim35, qui s’appliquent par analogie; tous les produits phytosanitaires régis par la
+OChim41, qui s’appliquent par analogie; tous les produits phytosanitaires régis par la
 présente ordonnance sont assimilables aux substances et préparations dangereuses
 visées dans l’OChim.
 Art. 40
@@ -1423,35 +1453,33 @@ acheteurs quant à la nature et à la composition ou aux possibilités d’utili
 produit phytosanitaire.
 2 Les produits phytosanitaires doivent être étiquetés conformément aux art. 39, 40 et
 
-43 à 49 OChim36, qui s’appliquent par analogie, et aux dispositions des annexes 4 et
-5 de la présente ordonnance; le terme «détenteur d’autorisation» utilisé dans la présente ordonnance est assimilable au terme «fabricant» utilisé dans l’OChim. Si
-l’OChim et les annexes 4 et 5 de la présente ordonnance prévoient un étiquetage différent, les dispositions fixées dans les annexes 4 et 5 sont applicables.
-3 Tout emballage de produit phytosanitaire doit porter de manière lisible et indélé-
-
-bile les indications suivantes:
-a.37 la quantité de remplissage;
-b.
-33
-34
-35
-36
-37
+43 à 49 OChim42, qui s’appliquent par analogie, et aux dispositions des annexes 4 et
+5 de la présente ordonnance; le terme «détenteur d’autorisation» utilisé dans la pré39
+40
+41
+42
 
 20
 
-symboles de danger et mises en garde selon l’annexe 1, ch. 1, OChim;
-
 RS 813.11
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4851).
 RS 813.11
 RS 813.11
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
 
 Produits phytosanitaires
 
 916.161
+
+sente ordonnance est assimilable au terme «fabricant» utilisé dans l’OChim. Si
+l’OChim et les annexes 4 et 5 de la présente ordonnance prévoient un étiquetage différent, les dispositions fixées dans les annexes 4 et 5 sont applicables.
+3 Tout emballage de produit phytosanitaire doit porter de manière lisible et indélé-
+
+bile les indications suivantes:
+a.43 la quantité de remplissage;
+b.
+
+symboles de danger et mises en garde selon l’annexe 1, ch. 1, OChim;
 
 c.
 
@@ -1466,7 +1494,10 @@ e.
 
 nom et ’adresse du détenteur de l’autorisation;
 
-f.38 le numéro fédéral d’homologation;
+f.44
+
+le numéro fédéral d’homologation;
+
 g.
 
 nom commercial de chaque substance active, quantité de la substance active
@@ -1501,7 +1532,8 @@ l’application du produit phytosanitaire et
 4. la récolte,
 5. l’usage ou la consommation;
 
-38
+43
+44
 
 n.
 
@@ -1513,7 +1545,17 @@ o.
 phrase: «Lire la notice ci-jointe avant l’emploi» lorsque le produit est
 accompagné d’une notice explicative;
 
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+
+21
+
+916.161
 p.
+
+Agriculture
 
 instructions pour l’élimination, en toute sécurité, du produit phytosanitaire et
 de son emballage;
@@ -1536,15 +1578,6 @@ t.
 modalités des précautions à prendre lors de l’utilisation, de l’entreposage et
 du transport;
 
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-
-21
-
-916.161
-
-Agriculture
-
 u.
 
 le cas échéant, catégories de personnes habilitées à utiliser le produit phytosanitaire;
@@ -1552,12 +1585,12 @@ le cas échéant, catégories de personnes habilitées à utiliser le produit ph
 v.
 
 pour les produits phytosanitaires consistant en des organismes microbiologiques: règles d’étiquetage fixées dans l’ordonnance du 25 août 1999 sur la
-protection des travailleurs contre les risques liés à l’exposition à des microorganismes (OPTM)39.
+protection des travailleurs contre les risques liés à l’exposition à des microorganismes (OPTM)45.
 
 4 Les produits phytosanitaires qui sont homologués selon l’art. 32 doivent être éti-
 
 quetés conformément aux dispositions étrangères pertinentes. L’étiquette doit en
-outre porter les indications suivantes:40
+outre porter les indications suivantes:46
 a.
 
 les utilisations du produit phytosanitaire qui sont indiquées dans la décision
@@ -1571,11 +1604,11 @@ c.
 
 la teneur en composés organiques volatils (teneur en COV);
 
-d.41 le nom et l’adresse de l’importateur.
+d.47 le nom et l’adresse de l’importateur.
 5 Concernant l’étiquetage visé à l’al. 4, il est possible d’utiliser les notices d’emploi
 
-délivrées par le service d’homologation.42
-6 ...43
+délivrées par le service d’homologation.48
+6 ...49
 7 Les produits phytosanitaires importés peuvent déroger aux prescriptions concer-
 
 nant l’étiquetage avant leur première remise à des tiers en Suisse.
@@ -1586,27 +1619,12 @@ Emplacement des indications
 1 Les indications visées à l’art. 40, al. 3, doivent être apposées sur l’étiquette du pro-
 
 duit phytosanitaire.
-2 Les indications visées à l’art. 40, al. 3, let. h, m, n, s et u peuvent aussi figurer à un
 
-autre endroit de l’emballage ou sur une notice d’emploi accompagnant l’emballage.
-Art. 42
-
-Langue utilisée pour l’étiquetage
-
-1 L’étiquetage doit être formulé dans deux langues officielles au moins, une de ces
-
-deux langues devant être celle en usage dans la région de vente.
-2 L’étiquetage
-
-des produits phytosanitaires qui ont été homologués en vertu de
-l’art. 32 doit être libellé dans au moins une langue officielle en usage dans le rayon
-de vente.
-
-39
-40
-41
-42
-43
+45
+46
+47
+48
+49
 
 22
 
@@ -1622,9 +1640,24 @@ Abrogé par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 200
 
 Produits phytosanitaires
 
-Art. 43
-
 916.161
+
+2 Les indications visées à l’art. 40, al. 3, let. h, m, n, s et u peuvent aussi figurer à un
+autre endroit de l’emballage ou sur une notice d’emploi accompagnant l’emballage.
+
+Art. 42
+
+Langue utilisée pour l’étiquetage
+
+1 L’étiquetage doit être formulé dans deux langues officielles au moins, une de ces
+
+deux langues devant être celle en usage dans la région de vente.
+2 L’étiquetage
+
+des produits phytosanitaires qui ont été homologués en vertu de
+l’art. 32 doit être libellé dans au moins une langue officielle en usage dans le rayon
+de vente.
+Art. 43
 
 Déclaration des produits phytosanitaires constituant ou contenant des
 organismes génétiquement modifiés
@@ -1636,22 +1669,38 @@ qui contiennent de tels organismes doivent porter sur l’étiquette la mention 
 2 En accord avec les services d’évaluation participant à la procédure d’homolo-
 
 gation, le service d’homologation peut accorder exceptionnellement une dérogation
-à l’obligation de déclarer lorsque le produit phytosanitaire contient, indépendamment de la volonté du fabricant ou de l’importateur, des traces d’organismes génétiquement modifiés autorisés, à raison de moins de 1 % masse.
+à l’obligation de déclarer lorsque le produit phytosanitaire contient, indépendamment de la volonté du fabricant ou de l’importateur, des traces d’organismes génétiquement modifiés autorisés, à raison de moins de 0,1 % masse. 50
 Art. 44
 
 Fiche de données de sécurité
 
 1 Des fiches de données de sécurité doivent être établies et remises pour les produits
 
-phytosanitaires conformément aux art. 52 à 55 OChim44; le détenteur de l’autorisation visé dans la présente ordonnance est assimilable au fabricant visé dans
-l’OChim.45
+phytosanitaires conformément aux art. 52 à 55 OChim51; le détenteur de l’autorisation visé dans la présente ordonnance est assimilable au fabricant visé dans
+l’OChim.52
 2 Les fiches de données de sécurité doivent être conservées conformément à l’art. 56
 
 OChim.
 
+50
+51
+52
+
+Nouvelle teneur selon le ch. 11 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+RS 813.11
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+
+23
+
+916.161
+
+Agriculture
+
 Chapitre 6
 Dispositions particulières concernant l’utilisation et la remise
-de produits phytosanitaires46
+de produits phytosanitaires53
 Art. 45
 
 Devoir de diligence
@@ -1668,39 +1717,23 @@ de données de sécurité ainsi que les indications concernant les possibilités
 
 Pour l’application, seuls peuvent être utilisés des équipements qui permettent un
 usage ciblé et conforme à la bonne pratique des produits phytosanitaires.
-
-44
-45
-46
-
-RS 813.11
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-
-23
-
-916.161
 Art. 46
-
-Agriculture
 
 Conservation
 
 1 Les
 
 produits phytosanitaires doivent être conservés conformément à l’art. 72
-OChim47.
+OChim54.
 
 2 L’art. 77 OChim s’applique par analogie à la conservation de produits phytosani-
 
-taires en dehors de l’exploitation agricole.48
-Art. 46a49
+taires en dehors de l’exploitation agricole.55
+Art. 46a56
 
 Remise
 
-1 Les art. 73, 78 à 81 et 83 OChim50 s’appliquent par analogie aux produits phyto-
+1 Les art. 73, 78 à 81 et 83 OChim57 s’appliquent par analogie aux produits phyto-
 
 sanitaires.
 2 L’art. 74 OChim s’applique par analogie aux entreprises qui mettent en circulation
@@ -1708,14 +1741,41 @@ sanitaires.
 des produits phytosanitaires.
 3 Les produits phytosanitaires qui sont classés toxiques au sens de l’art. 5, let. b,
 
-OChim51 ne doivent pas être remis au grand public.52
+OChim58 ne doivent pas être remis au grand public.59
+
+53
+54
+55
+56
+57
+58
+59
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+RS 813.11
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+RS 813.11
+RS 813.11
+Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6291).
+
+Produits phytosanitaires
+
 Art. 47
+
+916.161
 
 Vol, perte, mise en circulation par erreur
 
 En cas de vol, de perte ou de mise en circulation par erreur d’un produit phytosanitaire toxique ou très toxique, la personne victime du vol, celle qui a subi la perte ou
-celle qui a mis par erreur un produit en circulation doit en avertir la police immédiatement. L’art. 82, al. 2 et 3, OChim53 est applicable.
-Art. 47a54
+celle qui a mis par erreur un produit en circulation doit en avertir la police immédiatement. L’art. 82, al. 2 et 3, OChim60 est applicable.
+Art. 47a61
 
 Prescriptions générales d’utilisation
 
@@ -1729,60 +1789,49 @@ Si l’effet dangereux potentiel d’un produit phytosanitaire est jugé inaccep
 service d’homologation ou par un service d’évaluation et que l’homologation est
 retirée, le service d’homologation peut interdire l’utilisation du produit phytosanitaire. Il publie l’interdiction d’utilisation dans la Feuille fédérale sous la forme d’une
 décision de portée générale.
-
-47
-48
-49
-50
-51
-52
-53
-54
-
-24
-
-RS 813.11
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-RS 813.11
-RS 813.11
-Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6291).
-RS 813.11
-Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6291).
-
-Produits phytosanitaires
-
 Art. 49
-
-916.161
 
 Restrictions d’utilisation
 
 1 Les produits phytosanitaires ne doivent pas être utilisés dans la zone de protection
 
 des eaux souterraines S2 visée à l’art. 29, al. 2, de l’ordonnance du 28 octobre 1998
-sur la protection des eaux (OEaux)55 si le produit lui-même ou ses métabolites ayant
+sur la protection des eaux (OEaux)62 si le produit lui-même ou ses métabolites ayant
 un effet biologique risquent d’aboutir dans les captages d’eau potable en raison de
 leur mobilité et de leur mauvaise dégradabilité.
 2 Le service d’homologation fixe une charge y relative lorsque l’examen du dossier
 
 montre qu’il faut s’attendre, dans les eaux souterraines, au dépassement de la concentration maximale fixée pour l’eau potable au ch. 4 de l’annexe de l’ordonnance
-du 26 juin 1995 sur les substances étrangères et les composants56.
+du 26 juin 1995 sur les substances étrangères et les composants63.
 3 L’office publie et tient à jour une liste des produits phytosanitaires qu’il est interdit
 
 d’utiliser dans la zone de protection S2.
 4 L’annexe 2.5, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux
 
-produits chimiques (ORRChim)57 est applicable aux autres interdictions et restrictions relatives à l’utilisation de produits phytosanitaires.
+produits chimiques (ORRChim)64 est applicable aux autres interdictions et restrictions relatives à l’utilisation de produits phytosanitaires.
 5 L’annexe 2.5 (ORRChim) s’applique par analogie aux produits phytosanitaires qui
 ne consistent pas en des organismes non génétiquement modifiés ni ne contiennent
 des organismes génétiquement modifiés.
 
-Art. 49a58
+60
+61
+62
+63
+64
+
+RS 813.11
+Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6291).
+RS 814.201
+RS 817.021.23
+RS 814.81
+
+25
+
+916.161
+Art. 49a65
+
+Agriculture
 
 Utilisation de produits phytosanitaires en cas de retrait
 de l’autorisation
@@ -1797,32 +1846,12 @@ Importation de matériel végétal de multiplication
 1 Les semences ne peuvent pas être importées à titre de marchandise commerciale
 
 lorsqu’elles sont traitées avec des substances actives non autorisées en Suisse pour
-l’usage en question.59
+l’usage en question.66
 2 Le service d’homologation peut accorder des dérogations. Il émet une décision de
 
 portée générale qui est publiée dans la Feuille fédérale. La durée de validité de cette
 décision est limitée en règle générale à une année.
-
-55
-56
-57
-58
-59
-
-RS 814.201
-RS 817.021.23
-RS 814.81
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6291).
-
-25
-
-916.161
 Art. 51
-
-Agriculture
 
 Obligation de reprendre
 
@@ -1838,7 +1867,7 @@ Art. 52
 Publicité
 
 1 Seuls les produits phytosanitaires homologués peuvent bénéficier de publicité.
-2 Les art. 75 et 83 OChim60 s’appliquent à la publicité concernant les produits phy-
+2 Les art. 75 et 83 OChim67 s’appliquent à la publicité concernant les produits phy-
 
 tosanitaires.
 3 La publicité ne doit contenir aucun terme du type «non toxique» ou «inoffensif» ni
@@ -1847,12 +1876,29 @@ aucune indication fallacieuse ou trompeuse.
 4 Dans la publicité pour un produit phytosanitaire, il faut indiquer les substances
 actives qu’il contient.
 
-Art. 5361
+Art. 5368
 
 Statistique de commercialisation
 
 Toute personne mettant en circulation des produits phytosanitaires est tenue de
 fournir des renseignements sur les quantités des préparations mises en circulation.
+
+65
+66
+67
+68
+
+26
+
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6291).
+RS 813.11
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6291).
+
+Produits phytosanitaires
 
 Chapitre 7
 Section 1
@@ -1863,6 +1909,8 @@ Confédération
 Art. 54
 
 Service d’homologation et comité de pilotage
+
+916.161
 
 1 L’office fédéral de l’agriculture (OFAG) est le service d’homologation des pro-
 
@@ -1880,29 +1928,13 @@ Office fédéral de l’agriculture (OFAG);
 
 c.
 
-Office fédéral de l’environnement (OFEV)62;
+Office fédéral de l’environnement (OFEV)69;
 
 d.
 
 Secrétariat d’Etat à l’économie (SECO).
 
 3 Le comité de pilotage a les tâches et les compétences suivantes:
-60
-61
-62
-
-26
-
-RS 813.11
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6291).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-
-Produits phytosanitaires
-
-916.161
 
 a.
 
@@ -1951,6 +1983,18 @@ animaux ni sur l’environnement lorsqu’il est utilisé conformément aux pres
 
 3 L’OFSP a les tâches suivantes:
 
+69
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+27
+
+916.161
+
+Agriculture
+
 a.
 
 il s’assure qu’un produit phytosanitaire, lorsqu’il est utilisé conformément
@@ -1978,20 +2022,10 @@ fonction de la menace qu’il présente pour l’environnement.
 sanitaire soumis à autorisation ou lorsqu’une substance active est réévaluée, le service d’homologation fournit à l’OFEV, pour avis, les documents pertinents ainsi que
 les conclusions de son évaluation. La collaboration de l’OFEV est régie par les
 art. 62a et 62b de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration63.
-63
-
-RS 172.010
-
-27
-
-916.161
-
-Agriculture
-
+l’administration70.
 6 Si le produit phytosanitaire consiste en des organismes génétiquement modifiés ou
 
-contient de tels organismes, les tâches de l’OFEV sont régies par l’ODE64.
+contient de tels organismes, les tâches de l’OFEV sont régies par l’ODE71.
 7 Le SECO évalue les produits phytosanitaires en fonction des exigences de la santé
 
 et de la sécurité des utilisateurs lorsque les produits sont utilisés à des fins professionnelles ou commerciales. Pour ce faire, il se fonde sur l’appréciation toxicologique du produit phytosanitaire effectuée par l’OFSP et sur les données relatives à
@@ -2023,7 +2057,19 @@ relevant de l’art. 31, il requiert l’avis des services d’évaluation dont 
 compétence est concerné.
 3 Il dirige et coordonne la procédure d’homologation des produits phytosanitaires
 
-consistant en des organismes génétiquement modifiés ou contenant de tels organismes en tenant compte de l’ODE65. Si des essais sur le terrain doivent être effectués
+consistant en des organismes génétiquement modifiés ou contenant de tels organis70
+71
+
+28
+
+RS 172.010
+RS 814.911
+
+Produits phytosanitaires
+
+916.161
+
+mes en tenant compte de l’ODE72. Si des essais sur le terrain doivent être effectués
 pour la délivrance de l’autorisation, il ne procède à ces essais que si les exigences de
 l’ODE sont remplies.
 4 Il statue sur la modification ou le retrait d’une autorisation:
@@ -2050,18 +2096,6 @@ Information du public
 1 Chaque année, le service d’homologation publie une liste des produits phytosani-
 
 taires homologués en vertu de la présente ordonnance. Cette liste ne doit pas contenir de données confidentielles.
-64
-65
-
-28
-
-RS 814.911
-RS 814.911
-
-Produits phytosanitaires
-
-916.161
-
 2 Il peut publier, pour ces produits phytosanitaires, une fiche récapitulative mention-
 
 nant les applications possibles ainsi que leurs propriétés particulières. Cette fiche
@@ -2087,7 +2121,16 @@ Art. 60
 Experts
 
 Le service d’homologation peut faire appel à des experts pour l’exécution de la présente ordonnance.
+72
+
+RS 814.911
+
+29
+
+916.161
 Art. 61
+
+Agriculture
 
 Importation et permis général d’importation
 
@@ -2104,34 +2147,23 @@ renoncent à ces exigences.
 en cas d’utilisation abusive, il peut être retiré.
 4 La personne assujettie à l’obligation de déclarer doit indiquer le numéro du PGI de
 
-l’importateur dans la déclaration en douane.66
+l’importateur dans la déclaration en douane.73
 5 Le service d’homologation informe les autorités cantonales des titulaires d’un PGI
 
 qui ont leur domicile ou ont leur siège sur le territoire de leur canton.
-
-66
-
-Nouvelle teneur selon le ch. 54 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-
-29
-
-916.161
-Art. 6267
-
-Agriculture
+Art. 6274
 
 Compétences des bureaux de douane
 
 A la demande du service d’homologation, les bureaux de douane vérifient que les
 produits phytosanitaires sont conformes aux dispositions sur l’importation de la
-présente ordonnance. Pour le reste, l’art. 97, al. 3, OChim68 est applicable.
+présente ordonnance. Pour le reste, l’art. 97, al. 3, OChim75 est applicable.
 Art. 63
 
 Emoluments
 
 Les émoluments perçus pour les actes administratifs relevant de la présente ordonnance et le mode de calcul sont régis par l’ordonnance du 7 décembre 1998 sur les
-émoluments perçus par l’Office fédéral de l’agriculture69.
+émoluments perçus par l’Office fédéral de l’agriculture76.
 
 Section 2
 
@@ -2147,6 +2179,13 @@ veiller à ce que ces derniers soient utilisés conformément aux prescriptions.
 n’exécute ces tâches qu’à titre subsidiaire.
 2 Les cantons contrôlent notamment le respect:
 
+73
+74
+75
+76
+
+30
+
 a.
 
 des décisions rendues en vertu des art. 16 et 33;
@@ -2156,7 +2195,19 @@ b.
 des prescriptions concernant l’emballage, l’étiquetage et la fiche de données
 de sécurité (art. 39 à 44);
 
-c.70 des prescriptions concernant le devoir de diligence (art. 45), la conservation
+Nouvelle teneur selon le ch. 54 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 54 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.01).
+RS 813.11
+[RO 1998 3088. RO 2000 2698 art. 14 ch. 2]. Voir actuellement l’O du 16 juin 2006
+(RS 910.11).
+
+Produits phytosanitaires
+
+916.161
+
+c.77 des prescriptions concernant le devoir de diligence (art. 45), la conservation
 (art. 46), la remise (art. 46a), le vol, la perte et la mise en circulation par
 erreur (art. 47), les restrictions d’utilisation (art. 49) et la publicité (art. 52).
 3 Elles veillent à ce que les interdictions d’utilisation visées à l’art. 48 soient exécu-
@@ -2172,26 +2223,6 @@ Art. 65
 
 culation ou destiné à l’être n’est pas conforme aux dispositions de la LAgr, de la
 LChim, de la LPE, de la LGG, de la présente ordonnance ni aux dispositions
-
-67
-68
-69
-70
-
-30
-
-Nouvelle teneur selon le ch. 54 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-RS 813.11
-[RO 1998 3088. RO 2000 2698 art. 14 ch. 2]. Voir actuellement l’O du 16 juin 2006
-(RS 910.11).
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-
-Produits phytosanitaires
-
-916.161
-
 d’exécution de ces actes, l’autorité compétente peut saisir les moyens de preuve,
 bloquer ou confisquer la marchandise ou exiger que l’importateur la réexporte.
 2 Quiconque détient des moyens de preuve relevant de l’al. 1 est tenu de les produire
@@ -2215,13 +2246,17 @@ Art. 66
 
 Transmission de données
 
-Les art. 86 à 88 OChim71 s’appliquent par analogie à la transmission des données
+Les art. 86 à 88 OChim78 s’appliquent par analogie à la transmission des données
 concernant les produits phytosanitaires.
 Art. 67
 
 Documentation
 
 Le service d’homologation établit une documentation interdisciplinaire sur les produits phytosanitaires, qui comprend notamment:
+
+77
+78
+
 a.
 
 l’ensemble des documents déposés à l’appui de la demande;
@@ -2230,6 +2265,16 @@ b.
 
 l’ensemble des documents produits par les services d’évaluation qui sont
 pertinents pour l’appréciation;
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+RS 813.11
+
+31
+
+916.161
+
+Agriculture
 
 c.
 
@@ -2254,35 +2299,40 @@ Art. 68
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 juin 1999 sur les produits phytosanitaires72 est abrogée.
-
-71
-72
-
-RS 813.11
-[RO 1999 2045 2748 annexe 5 ch. 4, 2003 4793 ch. I 6 5421, 2004 627 4089, 2005 81]
-
-31
-
-916.161
+L’ordonnance du 23 juin 1999 sur les produits phytosanitaires79 est abrogée.
 Art. 69
-
-Agriculture
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 18 octobre 200073 sur les émoluments perçus par l’Office fédéral
-de l’agriculture74
+1. Ordonnance du 18 octobre 200080 sur les émoluments perçus par l’Office fédéral
+de l’agriculture81
 Annexe, ch. 7
 ...
-2. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement75
+2. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement82
 Art. 2, al. 4
 ...
 Art. 13, al. 2, let. e
 ...
 Art. 28, al. 1, let. e
 ...
+
+79
+80
+81
+82
+
+32
+
+[RO 1999 2045 2748 annexe 5 ch. 4, 2003 4793 ch. I 6 5421, 2004 627 4089, 2005 81]
+[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319. RO 2006 2689 art. 6]
+RS 910.11. La modification mentionnée ci-dessous est insérée dans ladite
+ordonnance.
+[RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2,
+2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14, 2006 4705 ch. II 81.
+RO 2008 4377 art. 60].
+
+Produits phytosanitaires
 
 Section 2
 
@@ -2293,11 +2343,13 @@ Art. 70
 Autorisations délivrées avant l’entrée en vigueur de la
 présente ordonnance
 
+916.161
+
 Les autorisations délivrées avant l’entrée en vigueur de la présente ordonnance restent valables. Elles prennent fin au plus tard le 31 juillet 2015, à moins qu’elles ne
 soient renouvelées conformément à l’art. 24. La durée de validité des autorisations
 qui ont été délivrées avant le 1er août 2005 et dont la durée de validité prend fin
 avant le 1er août 2007 est prolongée au 31 juillet 2008.
-Art. 7176
+Art. 7183
 
 Produits phytosanitaires emballés et étiquetés selon le droit
 en vigueur
@@ -2305,14 +2357,6 @@ en vigueur
 1 Les produits phytosanitaires qui ont été étiquetés et emballés selon le droit en
 
 vigueur peuvent être:
-
-73
-74
-75
-76
-
-32
-
 a.
 
 mis en circulation jusqu’au 31 juillet 2008;
@@ -2324,17 +2368,6 @@ remis à l’utilisateur final jusqu’au 31 juillet 2009;
 c.
 
 utilisés jusqu’au 31 juillet 2011.
-[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319. RO 2006 2689 art. 6]
-RS 910.11. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
-RS 814.911. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
-
-Produits phytosanitaires
-
-916.161
 
 2 Les propositions concernant la classification et l’étiquetage doivent être présentées
 
@@ -2342,7 +2375,7 @@ au service d’homologation avant le 1er mars 2007.
 Art. 72
 
 Vérification de la possibilité d’utiliser des produits phytosanitaires
-dans la zone de protection des eaux souterraines S277
+dans la zone de protection des eaux souterraines S284
 
 1 La possibilité d’utiliser, dans la zone de protection des eaux souterraines S2, des
 
@@ -2360,28 +2393,37 @@ au détenteur de l’autorisation de lui fournir le dossier nécessaire au plus 
 ressort de l’examen du dossier qu’une restriction d’utilisation selon l’art. 49 est indiquée ou qu’il n’a pas été fourni de dossier, ou encore que le dossier présenté est
 insuffisant, le service d’homologation ordonne l’interdiction d’utiliser le produit
 phytosanitaire dans la zone S2 des zones de protection des eaux souterraines visées à
-l’art. 29, al. 2, OEaux78.
+l’art. 29, al. 2, OEaux85.
+83
+84
+85
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4851).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6291).
+RS 814.201
+
+33
+
+916.161
+
+Agriculture
+
 4 Si le dossier nécessaire à l’évaluation du produit phytosanitaire n’a pas été présenté
 
 à l’échéance du délai de dix ans fixé à l’al. 1, les produits phytosanitaires concernés
 ne peuvent plus être utilisés dans la zone de protection S2. Le service d’homologation adapte les autorisations en conséquence.
 
-Section 2a79
+Section 2a86
 Dispositions transitoires relatives à la modification du 28 février 2007
 Art. 72a
 1 Les
 
 produits phytosanitaires dont la classification et l’étiquetage doivent être
-adaptés en raison de la modification du 28 février 200780 de l’ordonnance du 18 mai
-2005 sur les produits chimiques81 peuvent être, pour autant qu’ils soient classifiés et
+adaptés en raison de la modification du 28 février 200787 de l’ordonnance du 18 mai
+2005 sur les produits chimiques88 peuvent être, pour autant qu’ils soient classifiés et
 étiquetés selon le droit en vigueur:
-
-77
-78
-79
-80
-81
-
 a.
 
 mis en circulation jusqu’au 31 juillet 2010;
@@ -2389,20 +2431,6 @@ mis en circulation jusqu’au 31 juillet 2010;
 b.
 
 remis à l’utilisateur final jusqu’au 31 juillet 2011.
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6291).
-RS 814.201
-Introduite par le ch. III de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-RO 2007 821
-RS 813.11
-
-33
-
-916.161
-
-Agriculture
 
 2 Les propositions de nouvelle classification et de nouvel étiquetage doivent être
 
@@ -2417,13 +2445,22 @@ Entrée en vigueur
 Art. 73
 La présente ordonnance entre en vigueur le 1er août 2005
 
+86
+87
+88
+
 34
+
+Introduite par le ch. III de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+RO 2007 821
+RS 813.11
 
 916.161
 
 Produits phytosanitaires
 
-Annexe 182
+Annexe 189
 (art. 6 à 11, 23, 26)
 
 Substances actives dont l’incorporation est autorisée
@@ -2440,7 +2477,7 @@ inscrire la date à laquelle un produit phytosanitaire contenant la substance ac
 considérée a été autorisé pour la première fois après l’entrée en vigueur de la présente ordonnance, ou pour lequel l’autorisation a été renouvelée pour la première
 fois après l’entrée en vigueur de la présente ordonnance.
 
-82
+89
 
 Mise à jour selon le ch. I de l’O du DFE du 7 nov. 2005 (RO 2005 5211), le ch. II de l’O
 du 8 nov. 2006 (RO 2006 4851), le ch. I des O du DFE du 19 avril 2007
@@ -4556,7 +4593,7 @@ Orbencarb
 S-2-chlorobenzyl diethylthiocarbamate
 34622-58-7
 Orthophénylphénol
-[1,1'-biphenyl]-2-ol
+[1,1’-biphenyl]-2-ol
 90-43-7
 Oryzalin
 3,5-dinitro-N4,N4-dipropylsulfanilamide
@@ -5817,12 +5854,12 @@ Dispositions spécifiques
 
 Agriculture
 
-Annexe 2
+Annexe 290
 (art. 10, 11, 26, 37)
 
 Conditions que doivent remplir les dossiers de demande
 concernant l’inscription d’une substance active à l’annexe 1
-Partie A: Substances chimiques83
+Partie A: Substances chimiques91
 Introduction
 2A-1
 2A-1.1
@@ -5853,46 +5890,39 @@ avec la formule développée et la teneur exprimée en grammes par kilogramme
 2A-2.1
 2A-2.2
 2A-2.3
-2A-2.4
-2A-2.5
-2A-2.6
-2A-2.7
-2A-2.8
-2A-2.9
-2A-2.10
-2A-2.11
-2A-2.12
-2A-2.13
-83
-
-66
 
 Propriétés physiques et chimiques de la substance active
 Point de fusion et point d’ébullition
 Densité relative
 Pression de vapeur (en Pa), volatilité (par exemple constante de la loi de
 Henry)
-Aspect (état physique, couleur et odeur, s’ils sont connus)
-Spectres (UV/visible, IR, RMN, SM), extinction moléculaire aux
+2A-2.4 Aspect (état physique, couleur et odeur, s’ils sont connus)
+2A-2.5 Spectres (UV/visible, IR, RMN, SM), extinction moléculaire aux
 longueurs d’onde adéquates
-Solubilité dans l’eau, notamment influence du pH (4 à 10) sur la solubilité
-Solubilité dans les solvants organiques
-Coefficient de partage n-octanol/eau, notamment influence du pH (4 à 10)
-Stabilité dans l’eau, taux d’hydrolyse, dégradation photochimique,
+2A-2.6 Solubilité dans l’eau, notamment influence du pH (4 à 10) sur la solubilité
+2A-2.7 Solubilité dans les solvants organiques
+2A-2.8 Coefficient de partage n-octanol/eau, notamment influence du pH (4 à 10)
+2A-2.9 Stabilité dans l’eau, taux d’hydrolyse, dégradation photochimique,
 proportion et identité du (des) produit(s) de dégradation, constante de
 dissociation, notamment influence du pH (4 à 9)
-Stabilité dans l’air, dégradation photochimique, identité du (des)
+2A-2.10 Stabilité dans l’air, dégradation photochimique, identité du (des)
 produit(s) de dégradation
-Inflammabilité, y compris auto-inflammabilité
-Point d’éclair
-Propriétés explosives
+2A-2.11 Inflammabilité, y compris auto-inflammabilité
+2A-2.12 Point d’éclair
+90
+91
 
+66
+
+Mise à jour selon le ch. 11 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 Substances au sens de la définition fixée à l’art. 3, al. 2, let. a
 
 Produits phytosanitaires
 
 916.161
 
+2A-2.13 Propriétés explosives
 2A-2.14 Tension superficielle
 2A-2.15 Propriétés oxydantes
 2A-3
@@ -6020,7 +6050,7 @@ Résumé et évaluation des ch. 7 et 8
 2A-10
 
 Propositions comportant une justification concernant la classification
-et l’étiquetage de la substance active conformément à l’OChim84
+et l’étiquetage de la substance active conformément à l’OChim92
 
 2A-11
 
@@ -6030,8 +6060,8 @@ un produit phytosanitaire représentatif
 Introduction
 1 L’information doit:
 
-84
-85
+92
+93
 
 68
 
@@ -6046,7 +6076,7 @@ b.
 
 être recueillie conformément à des lignes directrices ou à des méthodes validées à l’échelon international (par ex. OCDE, UE (Directive 67/548/CEE du
 Conseil du 27 juin 1967 concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification,
-l’emballage et l’étiquetage des substances dangereuses85), EPPO, CIPAC,
+l’emballage et l’étiquetage des substances dangereuses93), EPPO, CIPAC,
 SETAC), conformément à la version actualisée des textes;
 
 RS 813.11
@@ -6083,12 +6113,12 @@ qui en sont proposées ne sont pas fournies, ou
 f.
 
 le cas échéant, avoir été recueillie conformément aux dispositions de la loi
-fédérale du 9 mars 1978 sur la protection des animaux (LPA)86.
+fédérale du 9 mars 1978 sur la protection des animaux (LPA)94.
 
 2 Les essais et analyses doivent être effectués conformément aux principes fixés
 
 dans l’Ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire
-(OBPL)87, lorsqu’ils ont pour but de recueillir des données sur les propriétés intéressant la santé humaine et animale ou l’environnement et/ou sur la sécurité dans ces
+(OBPL)95, lorsqu’ils ont pour but de recueillir des données sur les propriétés intéressant la santé humaine et animale ou l’environnement et/ou sur la sécurité dans ces
 domaines.
 
 2A-1
@@ -6106,10 +6136,13 @@ Demandeur
 Le demandeur doit avoir son domicile ou son siège social ou une succursale en
 Suisse, ou être ressortissant d’un Etat avec lequel la Suisse a conclu un accord prévoyant que les deux pays renoncent réciproquement à ces exigences. D’autres conditions figurent à l’art. 11 de la présente ordonnance.
 
-86
-87
+94
 
-RS 455
+95
+
+[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du
+16 déc. 2005 (RS 455).
 RS 813.112.1
 
 69
@@ -6584,7 +6617,7 @@ de 90 % au moins de la radio-activité appliquée et indiquer la demie-vie photo
 
 Rendement quantique
 
-Si cela est nécessaire pour étudier la phototransformation directe, déterminer et indiquer le rendement quantique88 de la photodégradation directe dans l’eau, les calculs
+Si cela est nécessaire pour étudier la phototransformation directe, déterminer et indiquer le rendement quantique96 de la photodégradation directe dans l’eau, les calculs
 permettant d’estimer la durée de vie théorique de la substance active dans la couche
 supérieure des systèmes aqueux et la durée de vie réelle de la substance. La méthode
 est décrite dans les directives modifiées de la FAO relatives aux critères écotoxicologiques d’homologation des pesticides.
@@ -6606,7 +6639,7 @@ identité des produits de dégradation
 
 Présenter une estimation de la dégradation photochimique oxydative (autotransformation indirecte) de la substance active.
 
-88
+96
 
 Une méthode appropriée est décrite dans le «FAO Revised Guidelines on Environmental
 Criteria for the Registration of Pesticides», Rome, décembre 1989, Food and Agriculture
@@ -6631,7 +6664,7 @@ solides, gazeuses ou qui dégagent des gaz très inflammables.
 
 Auto-inflammabilité
 
-Déterminer l’auto-inflammabilité des substances actives manufacturées conformément à des méthodes reconnues89 et l’indiquer.
+Déterminer l’auto-inflammabilité des substances actives manufacturées conformément à des méthodes reconnues97 et l’indiquer.
 
 2A-2.12
 
@@ -6664,7 +6697,7 @@ exothermiquement avec une matière combustible. Dans ces cas, il suffit de fourn
 ces informations pour justifier la non-détermination des propriétés oxydantes de la
 substance.
 
-89
+97
 
 78
 
@@ -6922,16 +6955,18 @@ a.
 
 les procédés, mécanismes et réactions impliqués;
 
+81
+
+916.161
+
+Agriculture
+
 b.
 
 les données cinétiques et autres données concernant la vitesse de conversion
 et, s’il est connu, le facteur limitant pour la vitesse;
-81
 
-916.161
 c.
-
-Agriculture
 
 les facteurs environnementaux et ceux ayant une incidence sur la vitesse et
 l’importance de la conversion.
@@ -7298,7 +7333,7 @@ expérimentalement et mentionnés pour chaque degré de supplémentation.
 
 l’eau potable, la limite de détermination proposée ne doit pas dépasser
 0,1 µg/l par substance individuelle. Sont réservées d’autres valeurs résultant de
-l’appréciation de substances déterminées dans le cadre de la procédure d’homologation (OEaux90, annexe 2, ch. 22).
+l’appréciation de substances déterminées dans le cadre de la procédure d’homologation (OEaux98, annexe 2, ch. 22).
 
 5 Pour l’eau de surface, elle ne doit pas dépasser une concentration qui a un impact
 
@@ -7332,7 +7367,7 @@ Résidus présents dans les liquides et tissus organiques
 
 active est classée comme toxique ou hautement toxique.
 
-90
+98
 
 88
 
@@ -7947,7 +7982,7 @@ tumeurs bénignes et celle des tumeurs malignes ne doivent pas être combinées,
 s’il existe une preuve évidente que les tumeurs bénignes se transforment en tumeurs
 malignes avec le temps. De même, des tumeurs dissemblables, non associées, bénignes ou malignes, apparaissant dans le même organe, ne doivent pas être combinées
 pour l’établissement des rapports. Pour prévenir toute confusion, une terminologie
-telle que celle mise au point par l’American Society of Toxicologic Pathologists91
+telle que celle mise au point par l’American Society of Toxicologic Pathologists99
 ou le Hannover Tumour Registry (RENI) devrait être utilisée dans la nomenclature
 et l’établissement des rapports concernant les tumeurs. Le système utilisé doit être
 identifié.
@@ -7958,12 +7993,7 @@ conviennent pour élucider le mécanisme d’action et si elles sont disponibles
 techniques histologiques spécifiques (coloration), des techniques histochimiques et
 des examens au microscope électronique doivent être effectués et relatés.
 
-2A-5.6
-
-Test de reproduction
-
-1 Les effets néfastes pour la reproduction sont de deux types:
-91
+99
 
 Standardized System of Nomenclature and Diagnostic Criteria Guides for Toxicologic
 Pathology.
@@ -7972,7 +8002,13 @@ Pathology.
 
 916.161
 
+2A-5.6
+
 Agriculture
+
+Test de reproduction
+
+1 Les effets néfastes pour la reproduction sont de deux types:
 
 a.
 
@@ -8033,15 +8069,18 @@ Etudes sur plusieurs générations
 
 sur la substance active, doivent être suffisantes pour permettre de déceler les effets
 pour la reproduction découlant d’une exposition répétée à la substance active et doivent notamment être suffisantes pour:
+a.
 
 98
-
-a.
 
 identifier les effets directs et indirects sur la reproduction d’une exposition à
 la substance active;
 
+Produits phytosanitaires
+
 b.
+
+916.161
 
 identifier le taux d’accroissement des effets toxiques globaux (constatés lors
 des essais de toxicité chronique et à court terme);
@@ -8049,10 +8088,6 @@ des essais de toxicité chronique et à court terme);
 c.
 
 fixer la relation dose-réponse;
-
-Produits phytosanitaires
-
-916.161
 
 d.
 
@@ -8134,17 +8169,16 @@ e.
 
 fixer le NOAEL.
 
-2 Par ailleurs, les essais donneront des informations supplémentaires sur toute aggra-
-
-vation des effets toxiques globaux chez les animaux gravides.
-3 Les essais doivent toujours être effectués.
-
 99
 
 916.161
 
 Agriculture
 
+2 Par ailleurs, les essais donneront des informations supplémentaires sur toute aggra-
+
+vation des effets toxiques globaux chez les animaux gravides.
+3 Les essais doivent toujours être effectués.
 4 La toxicité pour le développement doit être déterminée chez le rat et chez le lapin
 après une exposition par voie orale. Noter séparément les malformations et les altérations. Un glossaire terminologique et les principes de diagnostic doivent être donnés dans le rapport pour toutes les malformations et altérations.
 5 Les essais de tératogénicité doivent être effectués sur des rongeurs et des non-ron-
@@ -8216,7 +8250,8 @@ Données médicales
 
 1 Si elles sont disponibles, et sans préjudice des dispositions de l’ordonnance 3 du
 
-18 août 1993 relative à la loi sur le travail (Hygiène OLT3)92, qui régissent la protection des travailleurs contre les risques liés à une exposition à des agents chimiques, physiques et biologiques pendant le travail, les données et informations pratiques importantes pour la reconnaissance des symptômes d’empoisonnement et sur
+18 août 1993 relative à la loi sur le travail (Hygiène OLT3)100, qui régissent la
+protection des travailleurs contre les risques liés à une exposition à des agents chimiques, physiques et biologiques pendant le travail, les données et informations pratiques importantes pour la reconnaissance des symptômes d’empoisonnement et sur
 l’efficacité des premiers soins et mesures thérapeutiques doivent être présentées. Des
 références plus spécifiques concernant l’étude sur animaux de la pharmacologie relative aux antidotes ou à la sécurité doivent être fournies. S’il y a lieu, l’efficacité
 d’antidotes potentiels à l’empoisonnement doit être étudiée et relatée.
@@ -8255,7 +8290,7 @@ et cas d’empoisonnement
 
 nant des cas cliniques et des cas d’empoisonnement doivent, s’ils sont empruntés à
 des revues autorisées ou à des rapports officiels, être présentés avec les rapports de
-toutes les études de suivi entreprises. Ces rapports doivent comporter des descrip92
+toutes les études de suivi entreprises. Ces rapports doivent comporter des descrip100
 
 RS 822.113
 
@@ -8278,7 +8313,7 @@ particuliers à l’homme.
 Observations sur l’exposition de la population en général
 et, le cas échéant, études épidémiologiques
 
-Lorsqu’elles existent et qu’elles sont étayées par des données sur les degrés et la durée d’exposition, et réalisées conformément à des normes93 reconnues, des études
+Lorsqu’elles existent et qu’elles sont étayées par des données sur les degrés et la durée d’exposition, et réalisées conformément à des normes101 reconnues, des études
 épidémiologiques présentent un intérêt particulier et doivent être soumises.
 
 2A-5.9.4
@@ -8305,9 +8340,8 @@ cas de contamination des yeux doivent être prévus.
 
 mination des yeux, y compris, éventuellement, l’utilisation d’antidote, doivent faire
 l’objet d’une description détaillée. Les informations fondées sur l’expérience pratique, éventuellement disponible, et, dans d’autres cas, sur des considérations théoriques, telles que l’efficacité de traitements thérapeutiques de remplacement, doivent
-être fournies le cas échéant. Les contre-indications liées à certains traitements, parti-
 
-93
+101
 
 102
 
@@ -8320,7 +8354,7 @@ Produits phytosanitaires
 
 916.161
 
-culièrement ceux touchant les «problèmes médicaux généraux» et les conditions,
+être fournies le cas échéant. Les contre-indications liées à certains traitements, particulièrement ceux touchant les «problèmes médicaux généraux» et les conditions,
 doivent être décrites.
 
 2A-5.9.6
@@ -8375,7 +8409,6 @@ a.
 
 permettre d’arrêter une décision relative à la possibilité d’inclusion de la
 substance active dans l’annexe 1;
-
 103
 
 916.161
@@ -8790,7 +8823,13 @@ nir compte de l’importance toxicologique des composés, des quantités pouvant
 présentes et de l’applicabilité des méthodes d’analyse proposées pour le contrôle
 après autorisation et à des fins de suivi.
 
+110
+
+Produits phytosanitaires
+
 2A-6.8
+
+916.161
 
 Propositions relatives aux délais d’attente avant récolte
 pour les utilisations envisagées, ou aux délais
@@ -8799,13 +8838,7 @@ postérieures à la récolte
 
 Les propositions doivent être entièrement justifiées.
 
-110
-
-Produits phytosanitaires
-
 2A-6.9
-
-916.161
 
 Estimation de l’exposition potentielle ou réelle imputable
 au régime alimentaire ou à d’autres causes
@@ -8819,8 +8852,8 @@ Résumé et évaluation du comportement des résidus
 
 1 Un résumé et une évaluation de toutes les données exposées dans le présent chiffre
 
-doivent être effectués conformément aux lignes directrices établies par l’UE94 ou
-l’OCDE95 au sujet du format de tels résumés et évaluations. Le document doit comprendre une estimation détaillée et critique de ces données dans le contexte des
+doivent être effectués conformément aux lignes directrices établies par l’UE102 ou
+l’OCDE103 au sujet du format de tels résumés et évaluations. Le document doit comprendre une estimation détaillée et critique de ces données dans le contexte des
 lignes directrices et critères importants pour l’évaluation et la prise de décision, une
 importance particulière étant accordée aux risques éventuels ou réels pour l’homme
 et les animaux et à l’importance, la qualité et la fiabilité de la base de données.
@@ -8839,22 +8872,13 @@ Devenir et comportement dans l’environnement
 
 contenant la substance active, devront être suffisantes pour permettre une évaluation
 du devenir et du comportement de la substance active dans l’environnement, ainsi
-que du comportement des espèces non cibles pouvant être menacées par une exposition à la substance active, ses métabolites et produits de dégradation et de réaction
-quand ils peuvent avoir une incidence toxicologique ou environnementale.
-2 En particulier les informations fournies relatives à la substance active, jointes à
-
-d’autres informations pertinentes concernant une ou plusieurs préparations contenant
-la substance active, devront être suffisantes pour:
-
-94
-
-95
+102
 
 Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Art. 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22 avril 1998.
-Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
+103 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
@@ -8865,6 +8889,12 @@ Revision 1, March 2001.
 
 Agriculture
 
+que du comportement des espèces non cibles pouvant être menacées par une exposition à la substance active, ses métabolites et produits de dégradation et de réaction
+quand ils peuvent avoir une incidence toxicologique ou environnementale.
+2 En particulier les informations fournies relatives à la substance active, jointes à
+
+d’autres informations pertinentes concernant une ou plusieurs préparations contenant
+la substance active, devront être suffisantes pour:
 a.
 
 permettre une décision quant à l’inclusion éventuelle de la substance active
@@ -8923,7 +8953,13 @@ informations des ch. 5 et 6.
 base de méthodes statistiques appropriées. Les analyses statistiques doivent être
 décrites en détail.
 
+112
+
+Produits phytosanitaires
+
 2A-7.1
+
+916.161
 
 Devenir et comportement dans le sol
 
@@ -8931,12 +8967,6 @@ Devenir et comportement dans le sol
 
 lisé pour les études, y compris le pH, la teneur en carbone organique, la capacité
 d’échange cationique, la granulométrie et la capacité de rétention d’eau à pF=0 et
-112
-
-Produits phytosanitaires
-
-916.161
-
 pF=2,5 doivent être rapportées conformément aux normes ISO ou autres normes
 internationales applicables.
 2 La biomasse microbienne des sols utilisés pour les études de dégradation en labo-
@@ -8977,8 +9007,14 @@ sols devront être prélevés et manipulés conformément aux normes ISO
 possible de la pratique agricole normale sur une gamme de types de sol et de conditions climatiques représentative de la (des) zone(s) d’utilisation. Les conditions
 météorologiques doivent être indiquées dans le cas d’études en champ.
 
+113
+
+916.161
+
 2A-7.1.1
 2A-7.1.1.1
+
+Agriculture
 
 Voie et vitesse de dégradation
 Voie de dégradation
@@ -8986,13 +9022,6 @@ Voie de dégradation
 1 Les données et informations fournies, jointes à d’autres données et informations
 
 pertinentes, devront être suffisantes pour permettre:
-
-113
-
-916.161
-
-Agriculture
-
 a.
 
 d’identifier, dans la mesure du possible, l’importance relative des types de
@@ -9060,19 +9089,18 @@ f.
 
 les résidus non extractibles présents dans le sol.
 
-4 L’étude des voies de dégradation doit comprendre toutes les opérations possibles
-
-permettant de caractériser et de quantifier les résidus non extractibles formés au bout
-d’une période de 100 jours quand ils dépassent 70 % de la substance active appliquée. Le choix des meilleures techniques et méthodologies à appliquer s’effectue cas
-par cas. Une justification doit être fournie quand les composants impliqués ne sont
-pas caractérisés.
-
 114
 
 Produits phytosanitaires
 
 916.161
 
+4 L’étude des voies de dégradation doit comprendre toutes les opérations possibles
+
+permettant de caractériser et de quantifier les résidus non extractibles formés au bout
+d’une période de 100 jours quand ils dépassent 70 % de la substance active appliquée. Le choix des meilleures techniques et méthodologies à appliquer s’effectue cas
+par cas. Une justification doit être fournie quand les composants impliqués ne sont
+pas caractérisés.
 5 La durée normale de l’étude est de 120 jours, sauf quand au bout d’une période
 
 plus courte les taux de résidus non extractibles et de CO2 peuvent être extrapolés
@@ -9120,19 +9148,18 @@ d.
 
 Des études similaires pour trois types de sols doivent être rapportées pour
 tous les métabolites et produits de dégradation et de réaction qui sont présents dans les sols et qui représentent à tout moment de l’étude plus de 10 %
-de la quantité de substance active ajoutée, sauf quand il est possible de calculer leurs valeurs de DT50 à partir des résultats des études de dégradation
-réalisées avec la substance active.
-
-3 La vitesse de dégradation en conditions anaérobies de la substance active doit être
-
-étudiée quand une étude anaérobie doit être effectuée conformément au
-ch. 7.1.1.1.2:
 115
 
 916.161
 
 Agriculture
 
+de la quantité de substance active ajoutée, sauf quand il est possible de calculer leurs valeurs de DT50 à partir des résultats des études de dégradation
+réalisées avec la substance active.
+3 La vitesse de dégradation en conditions anaérobies de la substance active doit être
+
+étudiée quand une étude anaérobie doit être effectuée conformément au
+ch. 7.1.1.1.2:
 a.
 
 La vitesse de dégradation en conditions anaérobies de la substance active
@@ -9183,14 +9210,14 @@ Les études de résidus dans le sol doivent être rapportées quand la DT50lab e
 supérieure à un tiers de la période qui va de l’application à la récolte et
 quand l’absorption par la culture suivante est possible, sauf quand les résidus
 dans le sol au moment du semis ou de la mise en place de la culture suivante
-peuvent être évalués avec fiabilité à partir des données fournies par les études de dissipation dans le sol ou quand il peut être justifié que ces résidus ne
-peuvent pas être phytotoxiques ni atteindre un niveau de résidus inacceptable dans les rotations culturales.
 
 Produits phytosanitaires
 
-b.
-
 916.161
+
+peuvent être évalués avec fiabilité à partir des données fournies par les études de dissipation dans le sol ou quand il peut être justifié que ces résidus ne
+peuvent pas être phytotoxiques ni atteindre un niveau de résidus inacceptable dans les rotations culturales.
+b.
 
 Les études doivent être poursuivies jusqu’à la récolte ou jusqu’au semis ou
 la mise en place des cultures suivantes, à moins que plus de 90 % de la quantité appliquée ne se soient dissipés.
@@ -9234,8 +9261,14 @@ tous les métabolites et produits de dégradation et de réaction ayant une inci
 toxicologique et environnementale qui, dans les études de dégradation dans le sol,
 représentent à tout moment plus de 10 % de la quantité de substance active ajoutée.
 
+117
+
+916.161
+
 2A-7.1.3
 2A-7.1.3.1
+
+Agriculture
 
 Mobilitié dans le sol
 Etudes de lixiviation sur colonne
@@ -9248,13 +9281,8 @@ dégradation et de réaction.
 
 ble d’obtenir des valeurs fiables des coefficients d’adsorption dans les études
 d’adsorption et de désorption fournies par l’application du ch. 7.1.2.
-117
-
-916.161
 
 2A-7.1.3.2
-
-Agriculture
 
 Lixiviation sur colonne de résidus vieillis
 
@@ -9303,6 +9331,13 @@ des études de dégradation et d’autres études de mobilité et des concentrat
 plus grand soin afin de garantir que les résultats obtenus puissent être utilisés à des
 fins d’évaluation. Les études doivent inclure la situation du cas réaliste le plus défavorable compte tenu du type de sol, des conditions climatiques, de la dose
 d’application, et de la fréquence et de la période d’application.
+
+118
+
+Produits phytosanitaires
+
+916.161
+
 4 Il convient d’analyser l’eau percolée au travers des colonnes de sol à intervalles
 
 appropriés et de déterminer les résidus dans les végétaux à la récolte. Les résidus
@@ -9313,13 +9348,6 @@ agricole normale) et de carottes de sol influence le processus de lixiviation.
 5 Il convient d’effectuer des relevés de précipitations, de température du sol et de
 
 l’air à intervalles réguliers (au moins une fois par semaine).
-
-118
-
-Produits phytosanitaires
-
-916.161
-
 6 La profondeur minimale des lysimètres doit être de 100 cm. La profondeur maxi-
 
 male doit être de 130 cm. Les monolithes de sol doivent être intactes. Les températures du sol doivent être similaires aux température du terrain. Une irrigation supplémentaire doit éventuellement être pratiquée afin de garantir une croissance optimale
@@ -9369,6 +9397,11 @@ relative de la dégradation chimique et de la dégradation biologique);
 b.
 
 identifier dans la mesure du possible les différents composés;
+119
+
+916.161
+
+Agriculture
 
 c.
 
@@ -9379,13 +9412,7 @@ d.
 
 permettre de définir les résidus auxquels les espèces non cibles sont exposées ou peuvent l’être.
 
-119
-
-916.161
-
 2A-7.2.1.1
-
-Agriculture
 
 Dégradation hydrolytique
 
@@ -9421,17 +9448,18 @@ Dégradation dans la zone saturée
 
 métabolites, des produits de dégradation et de réaction ayant une incidence toxicologique et environnementale peuvent fournir des informations utiles sur le devenir de
 ces substances dans les eaux souterraines.
-2 L’avis des spécialistes est requis pour déterminer si ces informations sont néces-
-
-saires.
 
 120
 
 Produits phytosanitaires
 
-2A-7.2.2
-
 916.161
+
+2 L’avis des spécialistes est requis pour déterminer si ces informations sont néces-
+
+saires.
+
+2A-7.2.2
 
 Voie et vitesse de dégradation dans l’air
 (autres aspects qu’au ch. 2.10)
@@ -9488,17 +9516,17 @@ cas);
 d.
 
 classer la substance active en fonction du danger;
+121
+
+916.161
+
+Agriculture
 
 e.
 
 préciser les précautions à prendre pour protéger les espèces non cibles;
 
-121
-
-916.161
 f.
-
-Agriculture
 
 définir les symboles des dangers, les indications du danger et les phrases
 relatives à la nature des risques ainsi qu’aux conseils de prudence pour la
@@ -9545,6 +9573,12 @@ moyen d’un seul lot de substance active, si la stabilité de celle-ci le perme
 Si une étude comporte l’utilisation de doses différentes, la relation entre
 dose et effet néfaste doit être notée.
 
+122
+
+Produits phytosanitaires
+
+916.161
+
 d.
 
 Dans toutes les études d’alimentation, il y a lieu d’indiquer la dose moyenne
@@ -9552,13 +9586,7 @@ administrée, voire, si possible, la dose en mg/kg de poids corporel. Lorsque
 l’administration s’effectue par les rations alimentaires, le composé d’essai
 doit y être distribué uniformément.
 
-122
-
-Produits phytosanitaires
-
 e.
-
-916.161
 
 Des études séparées sur les métabolites et les produits de dégradation ou de
 réaction peuvent s’imposer lorsque ces composés peuvent présenter un risque non négligeable pour les organismes non cibles et que les résultats des
@@ -9605,17 +9633,18 @@ toujours être testée sur une espèce, sauf lorsqu’il est fait état d’une 
 selon les dispositions du ch. 8.1.3. Lorsque le NSEO oral aigu est < 500 mg/kg de
 poids corporel ou lorsque la CSEO à court terme est < 500 mg/kg d’aliment, l’essai
 doit être répété sur une deuxième espèce.
-3 La première espèce étudiée doit être la caille ou le canard colvert. Si une deuxième
-
-espèce doit être testée, elle ne doit pas être apparentée à la première.
 
 123
 
 916.161
 
-2A-8.1.3
-
 Agriculture
+
+3 La première espèce étudiée doit être la caille ou le canard colvert. Si une deuxième
+
+espèce doit être testée, elle ne doit pas être apparentée à la première.
+
+2A-8.1.3
 
 Toxicité subchronique et reproduction
 
@@ -9635,7 +9664,7 @@ Effets sur les organismes aquatiques
 1 Les données des essais visés aux ch. 8.2.1, 8.2.4 et 8.2.6 doivent être soumises
 
 pour toutes les substances actives, même s’il n’est pas attendu que les produits phytosanitaires qui la contiennent puissent atteindre les eaux de surface dans les conditions d’emploi proposées. Ces données sont nécessaires en vertu des dispositions des
-art. 8 à 14 OChim96 et de l’annexe 4 de la présente ordonnance concernant la classification de la substance active.
+art. 8 à 14 OChim104 et de l’annexe 4 de la présente ordonnance concernant la classification de la substance active.
 2 Les données rapportées doivent être étayées par des données analytiques sur les
 
 concentrations de la substance d’essai dans les milieux d’essai.
@@ -9662,11 +9691,8 @@ Toxicité chronique pour les poissons
 1 Une étude de toxicité chronique doit toujours être effectuée, sauf s’il est prouvé
 
 que l’exposition continue ou répétée des poissons est improbable ou que l’on dispose d’une étude adéquate de microcosme ou de mésocosme.
-2 Un essai de toxicité pour les poissons dans les premières phases de la vie peut être
 
-approprié lorsque le IBC est compris entre 100 et 1000 ou que la CL50 de la substance active est < 0.1 mg/l.
-
-96
+104
 
 124
 
@@ -9676,6 +9702,9 @@ Produits phytosanitaires
 
 916.161
 
+2 Un essai de toxicité pour les poissons dans les premières phases de la vie peut être
+
+approprié lorsque le IBC est compris entre 100 et 1000 ou que la CL50 de la substance active est < 0.1 mg/l.
 3 Un essai du cycle biologique des poissons peut être approprié:
 
 a.
@@ -9732,16 +9761,17 @@ pour chaque substance d’essai, ainsi que les limites de confiance correspondan
 2 Le potentiel de bioconcentration des substances actives, des métabolites et des
 
 produits de dégradation ou de réaction, susceptibles de se déposer dans les tissus
-adipeux (tel que le log POE ≥ 3, voir chiffre 2.8 ou d’autres indications relatives à la
-bioconcentration), doivent être déterminés et rapportés, à moins qu’il ne soit prouvé
-qu’une exposition entraînant une bioconcentration est improbable.
 125
 
 916.161
 
-2A-8.2.4
-
 Agriculture
+
+adipeux (tel que le log POE ≥ 3, voir chiffre 2.8 ou d’autres indications relatives à la
+bioconcentration), doivent être déterminés et rapportés, à moins qu’il ne soit prouvé
+qu’une exposition entraînant une bioconcentration est improbable.
+
+2A-8.2.4
 
 Toxicité aiguë pour les invertébrés aquatiques
 
@@ -9788,17 +9818,18 @@ correspondantes et les valeurs des CSEO.
 2 Lorsque les données sur le sort et le comportement dans l’environnement prescrites
 
 au ch. 7 indiquent qu’une substance active risque de se répartir et de persister dans
-les sédiments aquatiques, un avis d’expert est nécessaire pour décider s’il faut réaliser un essai de toxicité aiguë ou chronique pour les sédiments. Cet avis devra établir
-la probabilité des effets sur les invertébrés vivant dans les sédiments par une comparaison des valeurs des CE50 relatives à la toxicité pour les invertébrés aquatiques
-visées aux ch. 8.2.4 et 8.2.5 avec les niveaux prédits de la substance active dans les
-sédiments tirés des données visées à l’annexe 3, partie A, ch. 9.
 126
 
 Produits phytosanitaires
 
-2A-8.2.8
-
 916.161
+
+les sédiments aquatiques, un avis d’expert est nécessaire pour décider s’il faut réaliser un essai de toxicité aiguë ou chronique pour les sédiments. Cet avis devra établir
+la probabilité des effets sur les invertébrés vivant dans les sédiments par une comparaison des valeurs des CE50 relatives à la toxicité pour les invertébrés aquatiques
+visées aux ch. 8.2.4 et 8.2.5 avec les niveaux prédits de la substance active dans les
+sédiments tirés des données visées à l’annexe 3, partie A, ch. 9.
+
+2A-8.2.8
 
 Plantes aquatiques
 
@@ -9853,16 +9884,12 @@ Essai d’alimentation du couvain d’abeilles
 1 L’essai devrait permettre d’obtenir des informations suffisantes pour évaluer les
 
 risques éventuels que présente le produit phytosanitaire pour les larves d’abeilles.
-2 L’essai97 doit être réalisé lorsque la substance active peut agir comme régulateur
+2 L’essai105 doit être réalisé lorsque la substance active peut agir comme régulateur
 
 de la croissance des insectes, sauf s’il est établi que l’exposition du couvain
 d’abeilles est improbable.
 
-2A-8.3.2
-
-97
-
-Autres arthropodes
+105
 
 Par exemple: P.A. Oomen, A. de Ruijter et J. van der Steen. Method for honeybee brood
 feeding tests with insect growth-regulating insecticides. Bulletin OEPP, volume 22,
@@ -9872,7 +9899,11 @@ feeding tests with insect growth-regulating insecticides. Bulletin OEPP, volume 
 
 916.161
 
+2A-8.3.2
+
 Agriculture
+
+Autres arthropodes
 
 1 L’essai devrait permettre d’obtenir des informations suffisantes pour évaluer la
 
@@ -9913,7 +9944,7 @@ grands groupes en cause, les prédateurs vivant dans le sol et les prédateurs v
 dans le feuillage. Si des effets sont observés sur les espèces appropriées à l’utilisation envisagée pour le produit, d’autres essais peuvent être effectués en condition
 semi-naturelle. La sélection des espèces à soumettre à l’essai sera conforme aux
 propositions formulées dans le Guidance document on regulatory testing procedures
-for pesticides with non-target arthropodes98 du SETAC. Les essais utiliseront des
+for pesticides with non-target arthropodes106 du SETAC. Les essais utiliseront des
 doses équivalentes à la dose la plus élevée des applications recommandées sur le
 terrain.
 
@@ -9925,9 +9956,8 @@ Toxicité aiguë
 
 1 L’essai devrait permettre d’établir la valeur de la CL50 de la substance active à
 l’égard des vers de terre et, dans la mesure du possible, la concentration la plus élevée ne provoquant pas de mortalité et la concentration la plus faible provoquant
-100 % de mortalité; il mentionnera les effets observés sur la morphologie et le comportement.
 
-98
+106
 
 128
 
@@ -9938,6 +9968,7 @@ Produits phytosanitaires
 
 916.161
 
+100 % de mortalité; il mentionnera les effets observés sur la morphologie et le comportement.
 2 La détermination des effets sur les vers de terre est obligatoire lorsque les prépara-
 
 tions contenant la substance active sont appliquées sur le sol ou sont susceptibles de
@@ -9986,7 +10017,6 @@ Il est obligatoire de fournir un résumé des données résultant des essais pr�
 effectués pour évaluer l’activité biologique et les doses exploratrices, qu’elles soient
 positives ou négatives, de nature à fournir des renseignements sur l’impact éventuel
 sur d’autres espèces non cibles (flore et faune) et de les accompagner d’un avis critique sur la pertinence d’un impact potentiel sur les espèces non cibles.
-
 129
 
 916.161
@@ -10009,7 +10039,7 @@ Résumé et évaluation des ch. 7 et 8
 
 Propositions comportant une justification des propositions
 en matière de classification et d’étiquetage de la substance
-active, conformément à l’OChim99
+active, conformément à l’OChim107
 
 a.
 
@@ -10057,11 +10087,13 @@ Informations sur l’organisme cible/les organismes cibles
 Gamme de spécificité de l’hôte et effets sur des espèces autres que
 l’organisme nuisible cible
 Phase de développement/cycle de vie du micro-organisme
+Infectiosité, capacité de propagation, capacité de colonisation
 
 2B-2.2
 2B-2.3
 2B-2.4
-99
+2B-2.5
+107
 
 130
 
@@ -10069,7 +10101,6 @@ RS 813.11
 
 Produits phytosanitaires
 
-2B-2.5
 2B-2.6
 2B-2.7
 2B-2.8
@@ -10087,7 +10118,6 @@ Produits phytosanitaires
 
 916.161
 
-Infectiosité, capacité de propagation, capacité de colonisation
 Parenté avec des pathogènes connus des plantes, des animaux ou des
 personnes humaines
 Stabilité génétique du micro-organisme et facteurs susceptibles de
@@ -10209,7 +10239,7 @@ les eaux souterraines, et n’a aucune incidence inacceptable sur l’environnem
 
 3 Les informations requises seront obtenues en appliquant les procédures de test
 
-adoptées par l’autorité compétente (comme celles de l’USEPA, par exemple100). Le
+adoptées par l’autorité compétente (comme celles de l’USEPA, par exemple108). Le
 cas échéant, il y a lieu d’adapter les procédures décrites à l’annexe 2, partie A, pour
 qu’elles puissent convenir aux micro-organismes. Les tests doivent porter sur des
 micro-organismes viables, et, le cas échéant, non viables, et comporter un contrôle à
@@ -10219,7 +10249,7 @@ blanc.
 tions techniques) du matériel utilisé et des impuretés qu’il contient, conformément
 aux dispositions du ch. 1.4. Le matériel utilisé doit correspondre aux spécifications
 techniques définies pour la fabrication des préparations à autoriser. Si des études
-sont effectuées avec des micro-organisnes obtenus en laboratoire ou dans une installation pilote, elles doivent être répétées avec des micro-organismes obtenus indus100
+sont effectuées avec des micro-organisnes obtenus en laboratoire ou dans une installation pilote, elles doivent être répétées avec des micro-organismes obtenus indus108
 
 132
 
@@ -10232,10 +10262,9 @@ Produits phytosanitaires
 
 triellement, sauf s’il peut être démontré que le matériel utilisé aux fins des tests et
 des évaluations est essentiellement le même.
-5 Dans le cas de micro-organismes génétiquement modifiés au sens de l’ODE101, il y
-a lieu de fournir une copie de l’évaluation des données relatives à l’estimation du
-risque pour l’environnement, conformément à l’annexe 4 de l’ordonnance sur la
-dissémination dans l’environnement.
+5 Dans le cas de micro-organismes génétiquement modifiés au sens de l’ODE109, il y
+a lieu de fournir une copie de l’évaluation des données relatives à l’évaluation du
+risque pour l’environnement, conformément à l’annexe 4 de l’ODE.
 6 Les données sont analysées à l’aide de méthodes statistiques appropriées. Les ana-
 
 lyses statistiques doivent être rapportées de manière exhaustive.
@@ -10273,7 +10302,8 @@ Le nom et l’adresse du ou des producteur(s) du micro-organisme doivent être f
 micro-organisme. Indiquer un point de contact (de préférence central, avec nom et
 numéro de téléphone), auquel seront envoyées les données d’actualisation et où il
 sera répondu aux questions concernant la technologie de production, les procédés et
-la qualité du produit (y compris, le cas échéant, en ce qui concerne les lots indivi101
+la qualité du produit (y compris, le cas échéant, en ce qui concerne les lots individuels). Si la localisation ou le nombre des producteurs viennent à être modifiés après
+109
 
 RS 814.911
 
@@ -10283,7 +10313,6 @@ RS 814.911
 
 Agriculture
 
-duels). Si la localisation ou le nombre des producteurs viennent à être modifiés après
 l’inscription de la substance active dans l’annexe I, l’information requise doit être à
 nouveau notifiée au service d’homologation.
 
@@ -10316,7 +10345,7 @@ est un mutant spontané ou induit;
 d.
 
 a été modifié au moyen de techniques décrites aux annexes I A, partie 2, et
-I B de la Directive 2001/18/CE102.
+I B de la Directive 2001/18/CE110.
 
 4 Dans les cas visés aux let. c et d, il convient d’indiquer toutes les différences
 
@@ -10342,7 +10371,8 @@ Teneur en micro-organisme
 fabrication des produits formulés doit être indiquée, et ce en termes appropriés, tels
 que le nombre d’unités actives par unité de volume ou de poids, ou de toute autre
 manière adéquate pour le micro-organisme considéré.
-102
+
+110
 
 134
 
@@ -10429,7 +10459,7 @@ isolé), en précisant le mode d’isolement utilisé. La présence naturelle du
 de la souche.
 2 Dans le cas d’un micro-organisme mutant ou génétiquement modifié (au sens de
 
-l’annexes I A, partie 2 ou I B, de la Directive 2001718/CE103), fournir une description détaillée du mode de production et d’isolement, ainsi que des moyens permettant de le distinguer clairement de la souche sauvage initiale.
+l’annexes I A, partie 2 ou I B, de la Directive 2001718/CE111), fournir une description détaillée du mode de production et d’isolement, ainsi que des moyens permettant de le distinguer clairement de la souche sauvage initiale.
 
 2B-2.2
 2B-2.2.1
@@ -10462,7 +10492,7 @@ du micro-organisme [faculté de diffusion dans la population cible, mais égalem
 d’une espèce cible à une autre espèce (cible)] après application dans les conditions
 d’utilisation proposées.
 
-103
+111
 
 136
 
@@ -10999,7 +11029,7 @@ Produits phytosanitaires
 916.161
 
 test disponibles (directives US EPA OPPTS, Series 885 Microbial Pesticide
-Test Guidelines104, p.ex.).
+Test Guidelines112, p.ex.).
 b.
 
 une deuxième phase d’études (phase II) doit être menée si les tests de la première phase mettent au jour des effets nocifs sur la santé. Le type d’études à
@@ -11021,7 +11051,7 @@ Données médicales
 
 1 Si elles sont disponibles, et sans préjudice des dispositions de l’ordonnance du
 
-25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes (OPTM)105, les données et les informations pratiques concernant la reconnaissance des symptômes d’infection ou de pathogénicité et l’efficacité des premiers
+25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes (OPTM)113, les données et les informations pratiques concernant la reconnaissance des symptômes d’infection ou de pathogénicité et l’efficacité des premiers
 soins et des mesures thérapeutiques doivent être présentées. S’il y a lieu, l’efficacité
 d’antidotes potentiels doit être étudiée et relatée, et les méthodes permettant de tuer
 ou d’inactiver le micro-organisme doivent être indiquées (ch. 3.8).
@@ -11043,11 +11073,11 @@ vail, étayés d’informations détaillées sur la conception du programme et l
 au micro-organisme, doivent être soumis. Ces rapports doivent comprendre, dans la
 mesure du possible, des informations relatives au mécanisme d’action du microorganisme. De même, ils doivent comporter les données éventuellement disponibles
 
-104
+112
 
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
-105 RS 832.321
+113 RS 832.321
 
 145
 
@@ -11167,7 +11197,9 @@ l’élimination du micro-organisme.
 2 Les effets toxiques ou pathogènes aigus peuvent être accompagnés d’une infectio-
 
 sité et/ou d’autres effets à long terme qui ne peuvent être observés immédiatement.
-En vue de l’évaluation sanitaire, il est donc nécessaire d’étudier la capacité d’in147
+En vue de l’évaluation sanitaire, il est donc nécessaire d’étudier la capacité d’in-
+
+147
 
 916.161
 
@@ -11926,7 +11958,7 @@ organismes non visés ou encore aux effets sur leur reproduction.
 
 Synthèse et évaluation des incidences sur l’environnement
 
-Il convient d’élaborer une synthèse et une évaluation de toutes les données concernant l’incidence sur l’environnement, conformes aux directives UE106 ou OCDE107
+Il convient d’élaborer une synthèse et une évaluation de toutes les données concernant l’incidence sur l’environnement, conformes aux directives UE114 ou OCDE115
 au sujet du format de telles synthèses et évaluations. Le document doit comprendre
 une évaluation critique et détaillée de ces données dans la perspective des lignes
 directrices et des critères importants pour l’évaluation et la prise de décision, en
@@ -11947,13 +11979,13 @@ c.
 l’identification des précautions nécessaires pour éviter ou réduire au minimum la contamination de l’environnement et protéger les espèces non
 visées.
 
-106
+114
 
 Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Art. 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-107 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
+115 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
@@ -11964,7 +11996,7 @@ Revision 1, March 2001.
 
 Produits phytosanitaires
 
-Annexe 3108
+Annexe 3116
 (art. 10, 11, 37)
 
 Conditions à remplir pour introduire le dossier d’autorisation
@@ -12016,7 +12048,7 @@ produits phytosanitaires avec lesquels son usage sera autorisé
 3A-3.6
 3A-3.7
 
-108
+116
 
 Données relatives à l’application
 Domaine d’utilisation
@@ -12184,7 +12216,7 @@ Autres informations
 3A-12.2 Information sur les limites maximales de résidus (LMR) existant dans
 d’autres pays
 3A-12.3 Propositions comportant une justification de classification et d’étiquetage
-du produit phytosanitaire conformément à l’OChim109
+du produit phytosanitaire conformément à l’OChim117
 3A-12.4 Propositions concernant les phrases types relatives à la nature des risques
 et aux conseils de prudence conformément aux annexes 4 et 5 et
 étiquetage proposé
@@ -12195,7 +12227,7 @@ Introduction
 
 a.
 
-109
+117
 
 comprendre un dossier technique fournissant les informations nécessaires
 pour évaluer l’efficacité et les risques prévisibles, immédiats ou à plus long
@@ -12214,7 +12246,7 @@ b.
 
 être recueillie conformément aux lignes directrices et aux méthodes adéquates, validées à l’échelon international (p.ex. OCDE, UE (Directive
 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des
-dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses110), EPPO,
+dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses118), EPPO,
 CIPAC, SETAC), dans leur version actualisée;
 
 c.
@@ -12242,11 +12274,11 @@ qui en sont proposées ne sont pas fournies, ou
 f.
 
 le cas échéant, avoir été recueillie conformément aux dispositions de la
-LPA111.
+LPA119.
 
 2 Les essais et analyses doivent être effectués conformément aux principes fixés
 
-dans l’OBPL112, lorsqu’ils ont pour but de recueillir des données sur les propriétés
+dans l’OBPL120, lorsqu’ils ont pour but de recueillir des données sur les propriétés
 intéressant la santé humaine et animale ou l’environnement et/ou sur la sécurité dans
 ces domaines.
 3 L’information demandée doit comprendre la classification et l’étiquetage proposés
@@ -12259,12 +12291,12 @@ l’annexe 2, partie A. Préalablement à toute demande d’informations concern
 tel produit il est procédé à l’examen de toute information mise à la disposition du
 service d’homologation, notamment:
 
-110
+118
 
 J.O. no B 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la Directive 01/59/CE J.O.
 no L 225 du 21.8.2001, p. 1).
-111 RS 455
-112 RS 813.112.1
+119 RS 455.
+120 RS 813.112.1
 
 164
 
@@ -12483,13 +12515,13 @@ Type et code de la préparation
 1 Le type et le code de la préparation doivent être spécifiés conformément au Cata-
 
 logue des types de formulation de pesticides et système de code international
-(Monographie technique GIFAP no 2113, 1989).
+(Monographie technique GIFAP no 2121, 1989).
 2 Si une préparation spécifique n’est pas définie précisément dans la présente publi-
 
 cation, donner une description complète de la nature physique et de l’état de la préparation en même temps qu’une proposition de description convenable du type de
 préparation et une proposition de définition y relative.
 
-113
+121
 
 GIFAP Technical Monograph No. 2, 1989, Catalogue of Pesticide Formulation Types and
 International Coding System); l’organisation initiale «International Group of National
@@ -12566,7 +12598,7 @@ Propriétés physiques, chimiques et techniques
 du produit phytosanitaires
 
 Indiquer dans quelle mesure les produits phytosanitaires pour lesquels l’autorisation
-est demandée sont conformes aux spécifications FAO pertinentes114. Donner une
+est demandée sont conformes aux spécifications FAO pertinentes122. Donner une
 description détaillée et justifier les différences par rapport aux spécifications FAO.
 
 3A-2.1
@@ -12584,7 +12616,7 @@ Propriétés explosives
 Les propriétés explosives des préparations doivent être relatées. Si des informations
 thermodynamiques disponibles indiquent avec un degré de certitude suffisant que la
 préparation ne peut produire de réaction exothermique, ces informations suffisent à
-114
+122
 
 168
 
@@ -12715,7 +12747,7 @@ Durée de conservation de la préparation
 
 Indiquer la durée de conservation de la préparation à température ambiante. Si elle
 est inférieure à deux ans, indiquer cette durée en mois en donnant les spécifications
-de température appropriées. La monographie nº 17115 du GIFAP contient des informations utiles.
+de température appropriées. La monographie nº 17123 du GIFAP contient des informations utiles.
 
 3A-2.8
 
@@ -12752,7 +12784,7 @@ Stabilité de la dilution
 
 Déterminer et indiquer la stabilité de la dilution de poudres hydrosolubles.
 
-115
+123
 
 GIFAP Technical Monograph Nr. 17, Guidelines for specitying the shelf life of plant
 protection products, Brussels, May 1993.
@@ -13044,7 +13076,7 @@ Emballage, compatibilité de la préparation avec
 les matériaux d’emballage proposés
 Description de l’emballage
 
-Décrire de manière exhaustive l’emballage à utiliser et le spécifier quant aux matériaux utilisés. Il doit être conçu par analogie aux art. 35 à 37 OChim116.
+Décrire de manière exhaustive l’emballage à utiliser et le spécifier quant aux matériaux utilisés. Il doit être conçu par analogie aux art. 35 à 37 OChim124.
 
 3A-4.1.2
 
@@ -13076,7 +13108,7 @@ et les animaux
 
 Les informations fournies doivent découler et être corroborées par des données fournies pour la (les) substance(s) active(s) et celles visées aux ch. 7 et 8.
 
-116
+124
 
 176
 
@@ -13839,7 +13871,7 @@ Produits phytosanitaires
 2 Si l’accent doit être placé sur l’estimation des niveaux de toxicité considérés, les
 
 informations obtenues doivent aussi permettre de classer le produit phytosanitaire
-selon les art. 8 à 14 OChim117.
+selon les art. 8 à 14 OChim125.
 
 3A-7.1.1
 
@@ -13871,7 +13903,7 @@ Toxicité inhalatoire
 sanitaire ou de la fumée qu’il dégage.
 2 L’essai doit être effectué lorsque le produit phytosanitaire:
 
-117
+125
 
 a.
 
@@ -13982,7 +14014,7 @@ Pour la mesure de l’exposition à un produit phytosanitaire dans l’air que r
 opérateurs, les personnes présentes ou les travailleurs, il y a lieu de prendre en
 considération les exigences sur la protection des travailleurs contre les dangers dus à
 des influences physiques, chimiques ou biologiques sur le lieu de travail, indiquées
-dans l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail118 (Hygiène,
+dans l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail126 (Hygiène,
 OLT3).
 
 3A-7.2.1
@@ -14011,7 +14043,7 @@ sera probablement soumis dans les conditions d’utilisation proposées.
 
 estimation doit être faite pour toute méthode d’application et tout type
 d’équipement d’application proposés pour le produit phytosanitaire compte tenu des
-exigences résultant de l’application des dispositions prévues par l’OChim119 en
+exigences résultant de l’application des dispositions prévues par l’OChim127 en
 matière de classification et d’étiquetage pour la manipulation du produit éventuellement dilué ainsi que des différents types et tailles de récipients à utiliser, des
 opérations de mélange et de chargement, de l’application du produit phytosanitaire,
 des conditions climatiques et du nettoyage et de l’entretien habituel de l’équipement
@@ -14025,8 +14057,8 @@ estimation doit être faite dans l’hypothèse où l’opérateur utilise un é
 protection efficace, disponible sur le marché et utilisable sans problèmes. Si les
 mesures de protection sont spécifiées sur l’étiquette, l’estimation en tiendra compte.
 
-118
-119
+126
+127
 
 RS 822.113
 RS 813.11
@@ -14222,9 +14254,9 @@ Données toxicologiques disponibles concernant
 des substances non actives
 
 Pour chaque adjuvant, une copie de la fiche de données de sécurité visée aux art. 52
-à 56 OChim120, doit être produite, dans la mesure où elle est disponible.
+à 56 OChim128, doit être produite, dans la mesure où elle est disponible.
 
-120
+128
 
 194
 
@@ -14448,8 +14480,8 @@ Résumé et évaluation du comportement des résidus
 
 1 Un résumé et une évaluation de toutes les données exposées dans la présente sec-
 
-tion doivent être effectués conformément aux lignes directrices établies par l’UE121
-ou l’OCDE122 au sujet du format de tels résumés et évaluations. Le document doit
+tion doivent être effectués conformément aux lignes directrices établies par l’UE129
+ou l’OCDE130 au sujet du format de tels résumés et évaluations. Le document doit
 comprendre une estimation détaillée et critique de ces données dans le contexte des
 lignes directrices et critères importants pour l’évaluation et la prise de décision, une
 importance particulière étant accordée aux risques éventuels ou réels pour l’homme
@@ -14476,13 +14508,13 @@ espèces non cibles susceptibles d’être menacées à la suite de l’expositi
 informations pertinentes, et les informations fournies relatives à la substance active
 devront notamment être suffisantes pour:
 
-121
+129
 
 Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Art. 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-122 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
+130 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
@@ -14556,7 +14588,7 @@ les informations pertinentes concernant le produit phytosanitaire et la substanc
 
 Agriculture
 
-tèmes OEPP d’évaluation des risques environnementaux123. Il conviendra le
+tèmes OEPP d’évaluation des risques environnementaux131. Il conviendra le
 cas échéant d’utiliser les paramètres prévus au présent chapitre.
 d.
 
@@ -14600,7 +14632,7 @@ ayant une incidence toxicologique et environnementale conformément aux exigence
 
 active sont dégradés avant l’expiration de cette période.
 
-123
+131
 
 200
 
@@ -15595,8 +15627,8 @@ sur la pertinence d’un impact potentiel sur les espèces non cibles.
 Résumé et évaluation des chiffres 9 et 10
 
 Il y a lieu d’établir un résumé et une évaluation de toutes les données visées dans les
-ch. 9 et 10, dont le format soit conforme aux directives correspondantes de l’UE124
-ou de l’OCDE125. Ils doivent être accompagnés d’une évaluation détaillée et critique
+ch. 9 et 10, dont le format soit conforme aux directives correspondantes de l’UE132
+ou de l’OCDE133. Ils doivent être accompagnés d’une évaluation détaillée et critique
 desdites données qui réponde aux orientations et critères d’appréciation et de décision en mettant l’accent, en particulier, sur les risques et dangers réels et potentiels
 présentés pour l’environnement et pour les espèces non cibles, et apprécie l’ampleur,
 la qualité et la fiabilité de la base de données. Une attention particulière doit être
@@ -15626,13 +15658,13 @@ e.
 la définition des précautions nécessaires pour éviter ou réduire au minimum
 la contamination de l’environnement et pour assurer la protection des espèces non cibles.
 
-124
+132
 
 Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Art. 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-125 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
+133 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
@@ -15662,7 +15694,7 @@ phrases types relatives aux conseils de prudence (phrases S).
 
 3A-12.5
 
-126
+134
 
 Autres informations
 Informations sur les autorisations accordées dans
@@ -15671,7 +15703,7 @@ Informations sur les limites maximales de résidus (LMR)
 existant dans d’autres pays
 Propositions comportant une justification de classification
 et d’étiquetage du produit phytosanitaire, conformément
-à l’OChim126
+à l’OChim134
 
 a.
 
@@ -15848,9 +15880,9 @@ terme «micro-organisme» est défini à l’art. 3, al. 3, let. b, de la prése
 analyses statistiques doivent être rapportées de manière circonstanciée.
 3 Les informations requises seront obtenues en appliquant les procédures de test
 
-adoptées par l’autorité compétente (comme celles de l’USEPA, par exemple127); le
+adoptées par l’autorité compétente (comme celles de l’USEPA, par exemple135); le
 cas échéant, il y a lieu d’adapter les procédures décrites à l’annexe 2, partie A, pour
-127
+135
 
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
@@ -16096,7 +16128,7 @@ Nature et état physiques de la préparation
 
 1 Le type et le code de la préparation doivent être spécifiés conformément au GIFAP
 
-Monograph n° 2128 de 1989.
+Monograph n° 2136 de 1989.
 2 Lorsqu’une préparation donnée n’est pas définie précisément dans cette publica-
 
 tion, il y a lieu de fournir une description complète de la nature et de l’état physiques
@@ -16145,7 +16177,7 @@ Propriétés physiques, chimiques et techniques
 du produit phytosanitaire
 
 Il y a lieu d’indiquer dans quelle mesure les produits phytosanitaires pour lesquels
-l’autorisation est demandée sont conformes aux spécifications FAO129 correspondantes. Toute différence par rapport aux spécifications FAO doit être décrite en
+l’autorisation est demandée sont conformes aux spécifications FAO137 correspondantes. Toute différence par rapport aux spécifications FAO doit être décrite en
 détail et justifiée.
 
 3B-2.1
@@ -16154,11 +16186,11 @@ Aspect (couleur et odeur)
 
 Une description de la couleur et de l’odeur, le cas échéant, ainsi que de l’état physique de la préparation doit être fournie.
 
-128
+136
 
 GIFAP Technical Monograph No. 2, 1989, Catalogue of Pesticide Formulation Types and
 International Coding System.
-129 Manual on Development and Use of FAO Specifications for Plant Protection Products.
+137 Manual on Development and Use of FAO Specifications for Plant Protection Products.
 
 223
 
@@ -16528,9 +16560,9 @@ la solidité, de l’imperméabilité et de la résistance à des conditions de 
 manutention normales doit être déterminée et décrite et, si des fermetures de sécurité
 pour les enfants sont nécessaires pour la préparation considérée.
 2 La résistance du matériau d’emballage à son contenu doit être spécifiée ainsi
-qu’indiqué dans la monographie GIFAP no 17130.
+qu’indiqué dans la monographie GIFAP no 17138.
 
-130
+138
 
 GIFAP Technical Monograph Nr. 17, Guidelines for specifying the shelf life of plant
 protection products, Brussels, May 1993.
@@ -16843,9 +16875,9 @@ les risques relatifs liés aux diverses voies d’exposition.
 2 Si l’accent doit être placé sur l’estimation des niveaux de toxicité considérés, les
 
 informations obtenues doivent aussi permettre la classification du produit phytosanitaire conformément à l’annexe 4 de la présente ordonnance et aux art. 8 à 14
-OChim131.
+OChim139.
 
-131
+139
 
 234
 
@@ -17183,7 +17215,7 @@ Synthèse et évaluation des incidences
 sur l’environnement
 
 Il convient d’effectuer une synthèse et une évaluation de toutes les données concernant l’incidence sur l’environnement, conformément aux lignes directrices établies
-par l’UE132 ou par l’OCDE133 au sujet du format de telles synthèses et évaluations.
+par l’UE140 ou par l’OCDE141 au sujet du format de telles synthèses et évaluations.
 Le document doit comprendre une évaluation critique et détaillée de ces données
 dans la perspective des lignes directrices et des critères importants pour l’évaluation
 et la prise de décision, en prêtant une attention particulière aux risques éventuels ou
@@ -17191,7 +17223,7 @@ effectifs pour l’environnement et les espèces non visées ainsi qu’à l’i
 qualité et à la fiabilité de la base de données. Les thèmes suivants doivent notamment être traités:
 a.
 
-132
+140
 
 la dissémination et le devenir dans l’environnement, ainsi que les durées correspondantes;
 
@@ -17199,7 +17231,7 @@ Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Art. 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-133 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
+141 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
@@ -17234,7 +17266,7 @@ l’homme ou l’environnement
 Introduction
 1 Les produits phytosanitaires (les préparations et leurs substances actives) doivent
 
-être évalués et classés conformément aux art. 8 à 14 OChim134. Au cas où les phrases R et les phrases S visées à l’annexe 1, ch. 2 et 3, OChim ne suffiraient pas à
+être évalués et classés conformément aux art. 8 à 14 OChim142. Au cas où les phrases R et les phrases S visées à l’annexe 1, ch. 2 et 3, OChim ne suffiraient pas à
 décrire certains risques particuliers susceptibles d’apparaître lors de l’utilisation de
 produits phytosanitaires, il convient de signaler, conformément à l’art. 40, al. 3, let.
 j, de la présente ordonnance, les risques particuliers pour la santé humaine, la santé
@@ -17275,7 +17307,7 @@ le risque doit également être utilisée lorsque
 la preuve de la toxicité systémique chez
 l’homme après contact oculaire est établie.
 
-134
+142
 
 242
 
@@ -17331,10 +17363,10 @@ protection individuelle dans ces cas, comme
 indiqué dans les dispositions générales de
 l’annexe 5.
 Dans les cas où R 34 ou R 35 s’appliquent
-conformément à l’OChim135, la phrase ne
+conformément à l’OChim143, la phrase ne
 doit pas être utilisée.
 
-135
+143
 
 RS 813.11
 
@@ -17377,7 +17409,7 @@ approprié pour les utilisateurs et prescrire des éléments spécifiques dudit 
 (combinaison, tablier, gants, chaussures robustes, bottes en caoutchouc, protection
 du visage, écran facial, lunettes de protection, chapeau, cagoule ou masque à gaz
 d’un type spécifié). Ces précautions supplémentaires à prendre s’appliquent sans
-préjudice des phrases types prévues par l’OChim136.
+préjudice des phrases types prévues par l’OChim144.
 2 Il peut également préciser les actions qui requièrent un équipement de protection
 particulier, telles que le mélange, le chargement ou la manipulation du produit non
 dilué, l’application ou la vaporisation du produit dilué, la manipulation des matières
@@ -17398,7 +17430,7 @@ c.
 
 les contrôles techniques peuvent remplacer l’équipement de protection individuelle s’ils fournissent un degré de protection égal ou supérieur.
 
-136
+144
 
 244
 
@@ -17737,7 +17769,7 @@ pas les jeter dans les poubelles ni les décharges.
 Produits phytosanitaires
 
 916.161
-Annexe 6137
+Annexe 6145
 (art. 10 et 13)
 
 Principes uniformes pour l’évaluation et l’autorisation
@@ -17812,7 +17844,7 @@ en matière de protection de la santé humaine et animale et de l’environnemen
 luation et le service d’homologation:
 a.
 
-137
+145
 
 s’assurent que le dossier fourni est conforme aux exigences de la partie A
 des annexes 2 et 3;
@@ -18406,11 +18438,11 @@ Sort et diffusion dans le sol
 
 atteigne le sol dans les conditions d’utilisation proposées; si cette possibilité est
 réelle, ils évaluent la vitesse et les voies de dégradation dans le sol, la mobilité dans
-le sol et l’évolution de la concentration totale (extractible et non extractible138) de la
+le sol et l’évolution de la concentration totale (extractible et non extractible146) de la
 substance active, des métabolites et des produits de dégradation et de réaction qui
 devrait se produire dans le sol de la zone d’utilisation envisagée après l’application
 du produit phytosanitaire selon les conditions proposées.
-138
+146
 
 258
 
@@ -19160,7 +19192,7 @@ Agriculture
 
 à ce que l’étiquette du produit phytosanitaire satisfasse aux exigences des art. 40 et
 41 de la présente ordonnance et à ce que l’emballage réponde aux critères fixés aux
-art. 35 à 37 OChim139.
+art. 35 à 37 OChim147.
 7 La délivrance d’une autorisation est subordonnée à la satisfaction de toutes les exi-
 
 gences énoncées au ch. 2 (principes spécifiques). Toutefois:
@@ -19211,7 +19243,7 @@ b.
 définir, si possible, en étroite collaboration avec le détenteur de l’autorisation, des mesures propres à réduire davantage les risques d’exposition après
 et pendant l’utilisation du produit phytosanitaire.
 
-139
+147
 
 270
 
@@ -19400,7 +19432,7 @@ NAEO.
 
 limite établie pour la substance active et/ou les composants toxiques du produit en
 application de l’ordonnance du 26 juin 1995 sur les substances étrangères et les
-composants140.
+composants148.
 
 6C-2.4.1.2
 
@@ -19430,7 +19462,7 @@ active ou ses composantes significatives sur le plan toxicologique ni, le cas é
 les valeurs limites fixées pour lesdites composantes conformément aux dispositions
 visées au ch. 2.4.1.1.
 
-140
+148
 
 274
 
@@ -19480,7 +19512,7 @@ et le mode d’application.
 2 Se fondant sur l’évaluation de la teneur potentielle en résidus dans et sur les parties
 
 de végétaux et les produits végétaux comestibles (établie par les services d’évaluation compétents) et sur l’ordonnance du 26 juin 1995 sur les substances étrangères et
-les composants141, l’OFSP établit la teneur maximale en substances actives.
+les composants149, l’OFSP établit la teneur maximale en substances actives.
 
 6C-2.4.2.3
 
@@ -19491,7 +19523,7 @@ DJA
 accompagnée d’une évaluation du risque qui s’appuie sur l’hypothèse d’exposition
 la plus défavorable des consommateurs, mais fondée sur la bonne pratique agricole.
 
-141
+149
 
 RS 817.021.23
 
@@ -19562,7 +19594,7 @@ Sort et comportement dans les eaux souterraines
 Il n’est pas accordé d’autorisation lorsque la concentration de la substance active ou
 des métabolites pertinents et produits de dégradation ou de réaction dans les eaux
 souterraines utilisées comme eau de boisson ou destinées à l’être ne satisfait pas aux
-exigences de l’annexe 2, ch. 22, OEaux142.
+exigences de l’annexe 2, ch. 22, OEaux150.
 
 6C-2.5.1.3
 
@@ -19575,7 +19607,7 @@ métabolites pertinents ou des produits pertinents de dégradation ou de réacti
 les eaux superficielles:
 a.
 
-utilisées comme eau de boisson ou destinées à la production d’eau de boisson, ne satisfait pas aux exigences visées à l’annexe 2, ch. 22, OEaux143;
+utilisées comme eau de boisson ou destinées à la production d’eau de boisson, ne satisfait pas aux exigences visées à l’annexe 2, ch. 22, OEaux151;
 
 b.
 
@@ -19607,8 +19639,8 @@ Il n’est pas accordé d’autorisation en cas d’exposition potentielle d’o
 vertébrés terrestres non visés si:
 a.
 
-142
-143
+150
+151
 
 le ratio toxicité aiguë et à court terme/exposition pour les oiseaux et vertébrés terrestres non visés est inférieur à 10 sur la base de la DL50 ou le ratio
 toxicité à long terme/exposition inférieur à 5, à moins qu’une évaluation appropriée du risque n’établisse concrètement l’absence d’impact inacceptable
@@ -19926,7 +19958,7 @@ Experts on Pesticide Specifications, Registration Requirements and Application S
 Produits phytosanitaires
 
 916.161
-Annexe 8144
+Annexe 8152
 (art. 7 et 8)
 
 Substances actives homologuées qui doivent être réévaluées
@@ -19935,7 +19967,7 @@ Introduction
 mentionnées dans la présente annexe.
 2 Le département met à jour cette liste.
 
-144
+152
 
 Mise à jour selon le ch. I de l’O du DFE du 7 nov. 2005 (RO 2005 5211), le ch. II de l’O
 du 8 nov. 2006 (RO 2006 4851), le ch. I des O du DFE du 19 avril 2007
