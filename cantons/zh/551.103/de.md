@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.103"
 title: "Verordnung über das Polizei-Informationssystem POLIS"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/551.103-053.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/551.103-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21770"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -172,7 +172,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 <sup>3</sup> Die Akteneinsicht kann eingeschränkt oder ganz verweigert werden, wenn
 
 - a. in laufenden Verfahren der Untersuchungszweck gefährdet würde oder
-- b. eine der Voraussetzungen gemäss § 10 des Datenschutzgesetzes[^4] gegeben ist.
+- b. [^4] eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^5] gegeben ist.
 
 <sup>4</sup> Gesuche werden von derjenigen Polizei bearbeitet, die für die entsprechenden Daten verantwortlich ist. Entspricht die Polizei dem Gesuch nicht, erlässt sie einen begründeten Entscheid.
 
@@ -182,7 +182,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 ###### § 12 Auskunftsrecht
 
-<sup>1</sup> Die Wahrnehmung des Auskunftsrechts gemäss § 17 des Datenschutzgesetzes[^4] erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten.
+<sup>1</sup> Die Wahrnehmung des Auskunftsrechts gemäss § 20 Abs. 2 IDG[^5] erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten.[^4]
 
 <sup>2</sup> Die Auskunftserteilung erfolgt kostenlos. Eine angemessene Beteiligung an den Kosten kann verlangt werden, wenn
 
@@ -195,7 +195,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 ###### § 13 Andere Rechte
 
-<sup>1</sup> Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 19 des Datenschutzgesetzes[^4], sind schriftlich bei einer der an POLIS beteiligten Polizeien einzureichen.
+<sup>1</sup> Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 21 IDG[^5], sind schriftlich bei einer der an POLIS beteiligten Polizeien einzureichen.[^4]
 
 <sup>2</sup> Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten sowie den Nachweis eines schützenswerten Interesses.
 
@@ -205,7 +205,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 ###### § 14 Verantwortung und Aufsicht
 
-<sup>1</sup> Für die Datenhaltung und -pflege ist die Polizei verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet oder bearbeiten lässt. Die Hauptverantwortung im Sinne von § 6 Abs. 2 des Datenschutzgesetzes[^4] trägt die Kantonspolizei.
+<sup>1</sup> Für die Datenhaltung und -pflege ist die Polizei verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet oder bearbeiten lässt. Die Hauptverantwortung im Sinne von § 5 Abs. 1 IDG[^5] und § 27 der Verordnung über die Information und den Datenschutz vom 28. Mai 2008[^6] trägt die Kantonspolizei.[^4]
 
 <sup>2</sup> Die an POLIS beteiligten Polizeien bestimmen je eine Datenverantwortliche oder einen Datenverantwortlichen. Diese koordinieren die Tätigkeiten unter der Hauptverantwortung der oder des Datenverantwortlichen der Kantonspolizei. Die Datenverantwortlichen überwachen die Einhaltung dieser Verordnung und der gestützt darauf erlassenen Weisungen.
 
@@ -215,7 +215,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 <sup>1</sup> Die Benutzerinnen oder Benutzer haben auf diejenigen Daten Zugriff, die sie zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben benötigen.
 
-<sup>2</sup> Die Sicherheitsdirektion[^5] regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen und Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
+<sup>2</sup> Die Sicherheitsdirektion[^7] regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen und Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
 
 <sup>3</sup> Die an POLIS beteiligten Polizeien erlassen Weisungen über die Form der Datenbearbeitung und legen Benutzergruppen fest.
 
@@ -265,7 +265,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in das Fahndungssystem 
 
 <sup>6</sup> Nach dem Festhalten von ungesicherten Sachverhalten (Arbeitsregister) sind Dokumente über geklärte Straftaten dem entsprechenden POLIS-Geschäft beizufügen; sie werden mit der Lauffrist des Geschäftes gelöscht. Dokumente über ungeklärt gebliebene Straftaten sind gemäss Verjährungsfrist des Straftatbestandes zu löschen.
 
-<sup>7</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Archivierung[^6].
+<sup>7</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Archivierung[^8].
 
 # VI. Schlussbestimmungen
 
@@ -283,7 +283,7 @@ Die Aufbewahrungsdauer von vor Inkrafttreten dieser Verordnung in POLIS erfasste
 
 ###### § 21 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Polizeiorganisationsgesetz[^2] in Kraft[^7].
+Diese Verordnung tritt zusammen mit dem Polizeiorganisationsgesetz[^2] in Kraft[^9].
 
 # Anhang
 
@@ -318,9 +318,7 @@ Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Per
 | Vorname | Zuerst Rufname dann alle übrigen Vornamen |
 | Geboren | Tag, Monat, Jahr |
 | Heimatort | Nur bei schweizerischen Staatsangehörigen zu erfassen, wobei alle Bürgerorte aufzuführen sind |
-| Nationalität Beruf Strasse, Hausnummer | Bei allen Personen die Staatsangehörigkeit |
-| Ort | PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) |
-| Adresszusatz |  |
+| Nationalität Bei allen Personen die Staatsangehörigkeit Beruf Strasse, Hausnummer Ort PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) Adresszusatz |  |
 | Telefon, Fax | Hierunter fallen auch E-Mail-Adressen |
 | Weitere nach Bedarf zur Verfügung stehende Untertitel: |  |
 | Sprache | Nur bei Fremdsprachigen. Die Verständigungssprache ist aufzuführen |
@@ -353,9 +351,10 @@ Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Per
 | Strasse, Hausnummer |  |
 | Ort | PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) |
 
-| Adresszusatz |  |
-|---|---|
+Adresszusatz
+
 | Telefon, Fax | Hierunter fallen auch E-Mail-Adressen |
+|---|---|
 | Ausweis | Bei Ausländern/Ausländerinnen: ausländerrechtlicher Status (illegal, B, C, F, N), Ausweis-Nr., Ausstellungsort und -datum, Gültigkeitsdauer |
 | Weitere nach Bedarf zur Verfügung stehende Untertitel: |  |
 | Sprache | Nur bei Fremdsprachigen. Die Verständigungssprache ist aufzuführen |
@@ -367,7 +366,9 @@ Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Per
 [^1]: OS 60, 484; ABl 2005, 1563.
 [^2]: LS 551.1.
 [^3]: LS 211.1.
-[^4]: LS 236.1.
-[^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^6]: LS 432.11; LS 432.111.
-[^7]: In Kraft seit 1. Januar 2006 (OS 60, 472).
+[^4]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
+[^5]: LS 170.4.
+[^6]: LS 170.41.
+[^7]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^8]: LS 432.11; LS 432.111.
+[^9]: In Kraft seit 1. Januar 2006 (OS 60, 472).
