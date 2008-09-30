@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF)"
 short: "OSF"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20080101-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui Servizi di sicurezza di competenza federale
 120.72
 
 (OSF)
-del 27 giugno 2001 (Stato 1° gennaio 2008)
+del 27 giugno 2001 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23 capoverso 1, 29 e 30 della legge federale del 21 marzo 19971
@@ -70,7 +70,7 @@ Sicurezza della Confederazione
 per manifestazioni della Confederazione, eventualmente per rafforzare la
 polizia.
 
-3 ...2
+3 …2
 
 Art. 4
 
@@ -364,7 +364,7 @@ Persone fisiche e giuridiche che, in quanto titolari di segreti o nell’ambito 
 mandato, vengono a contatto con informazioni ai sensi dell’articolo 2 capoverso 1
 dell’ordinanza del 10 dicembre 19907 sulla classificazione e il trattamento delle
 informazioni nel settore civile dell’amministrazione, possono essere obbligate a firmare una convenzione di tutela del segreto.
-Art. 15
+Art. 158
 
 Sorveglianza e registrazione video
 
@@ -377,11 +377,41 @@ agli edifici della Confederazione nonché alle rappresentanze straniere e alle o
 LMSI) il Servizio può collocare all’interno di questi edifici videocamere per riprese
 e registrazioni visive, nella misura in cui ciò sia necessario per la protezione degli
 edifici e dei loro utenti.
-3 Se le registrazioni su supporti d’immagini o di dati contengono dati personali, essi
+3 I segnali di immagine registrati che contengono dati personali vanno protetti con
 
-possono essere utilizzati soltanto per le finalità di cui ai capoversi 1 e 2 e devono
-essere distrutte al più tardi entro 24 ore. Resta salvo l’uso per una procedura di
-diritto penale o civile. Le registrazioni devono essere consegnate alle autorità competenti assieme alla denuncia o all’azione.
+adeguate misure tecniche e organizzative per evitare il trattamento non autorizzato.
+Per garantire la sicurezza dei dati sono applicabili l’articolo 20 dell’ordinanza del
+14 giugno 19939 relativa alla legge federale sulla protezione dei dati e l’ordinanza
+del 26 settembre 200310 concernente l’informatica e la telecomunicazione
+nell’Amministrazione federale.
+4 I segnali di immagine registrati vanno messi al sicuro su richiesta delle autorità di
+
+perseguimento penale, civili o di quelle amministrative. Se contengono dati personali, possono essere messi a disposizione solo in virtù di un’autorizzazione giudiziaria
+nell’ambito di un procedimento penale, civile e amministrativo.
+7
+8
+9
+10
+
+6
+
+[RU 1991 44, 1999 2424 art. 27 n. 1. RU 2007 3401 art. 22 cpv. 1 lett. a]
+Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4295).
+RS 235.11
+RS 172.010.58
+
+Servizi di sicurezza di competenza federale
+
+120.72
+
+5 I segnali di immagine registrati che contengono dati personali, sono da distruggere
+
+presso il Servizio entro 14 giorni dalla loro registrazione, anche se sono stati messi
+al sicuro.
+6 Un’istruzione del Servizio disciplina i particolari, segnatamente come conservare i
+
+segnali di immagine registrati e come proteggerli da abusi..
 Art. 16
 
 Archiviazione
@@ -389,25 +419,17 @@ Archiviazione
 1 Indipendentemente da altre prescrizioni di distruzione, i dati non più necessari
 
 sono proposti per archiviazione all’Archivio federale secondo la legge federale del
-26 giugno 19988 sull’archiviazione.
+26 giugno 199811 sull’archiviazione.
 2 I documenti che l’Archivio federale non reputa degni di archiviazione sono
 distrutti.
-
-7
-8
-
-6
-
-[RU 1991 44, 1999 2424 art. 27 n. 1. RU 2007 3401 art. 22 cpv. 1 lett. a]
-RS 152.1
-
-Servizi di sicurezza di competenza federale
-
-120.72
 
 Sezione 5: Entrata in vigore
 Art. 17
 La presente ordinanza entra in vigore il 1° agosto 2001.
+
+11
+
+RS 152.1
 
 7
 
