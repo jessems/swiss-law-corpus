@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/97092/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/97094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -671,8 +671,7 @@ Dem Beschwerdeführer kann auf begründetes Verlangen eine angemessene
 Nachfrist zur Beschwerdeergänzung eingeräumt werden.
 
 4. Wirkung der Beschwerde und Instruktion
-Art. 514
-Aufschiebende Wirkung
+Art. 514,12 Aufschiebende Wirkung
 1
 Die Beschwerde hat aufschiebende Wirkung.
 
@@ -682,16 +681,16 @@ Die Beschwerde hat aufschiebende Wirkung.
 Hat die Verfügung nicht eine Geldleistung zum Gegenstand, so kann die Vorinstanz aus hinreichenden Gründen einer allfälligen Beschwerde die aufschiebende Wirkung ganz oder teilweise entziehen; dieselbe Befugnis steht der Beschwerdeinstanz oder, wenn es sich um eine Kollegialbehörde handelt, ihrem
 Vorsitzenden nach Einreichung der Beschwerde zu.
 3
-Die Beschwerdeinstanz oder ihr Vorsitzender kann die von der Vorinstanz
-entzogene aufschiebende Wirkung wiederherstellen. Über ein Begehren um
-Wiederherstellung der aufschiebenden Wirkung ist ohne Verzug zu entscheiden.
+Die Beschwerdeinstanz oder ihr Vorsitzender kann von Amtes wegen oder
+auf Begehren hin die einer Beschwerde von der Vorinstanz entzogene aufschiebende Wirkung wieder herstellen.
 4
-Der Entzug der aufschiebenden Wirkung tritt in allen Fällen erst nach Ablauf
-der Frist für das Wiederherstellungs-Begehren in Kraft. Wenn ein solches Begehren gestellt wird, kommt die angefochtene Entscheidung in den Genuss der
-aufschiebenden Wirkung.
+Ergibt sich der Entzug der aufschiebenden Wirkung aus dem Sachentscheid,
+kann das Begehren um Wiederherstellung nur zusammen mit der Beschwerde
+gegen diesen Entscheid oder später gestellt werden. Dieses Begehren oder die
+selbständige Beschwerde gegen die Zwischenverfügung betreffend Verweigerung oder Entzug der aufschiebenden Wirkung haben keine aufschiebende Wirkung und sind ohne Verzug zu entscheiden.
 5
-Wird die aufschiebende Wirkung willkürlich entzogen oder einem Begehren
-um Wiederherstellung der aufschiebenden Wirkung willkürlich nicht oder verspätet entsprochen, so haftet für den daraus erwachsenen Schaden die Körperschaft oder autonome Anstalt, in deren Namen die Behörde verfügt hat.
+Wird einerseits die aufschiebende Wirkung willkürlich entzogen oder andererseits ein Begehren um aufschiebende Wirkung oder eine selbständige Beschwerde gegen eine Zwischenverfügung betreffend Verweigerung oder Entzug
+der aufschiebenden Wirkung willkürlich abgewiesen oder verspätet entschieden, haftet für den daraus erwachsenen Schaden die Körperschaft oder autonome Anstalt, in deren Namen die Behörde verfügt hat.
 Art. 524
 Aufgehoben.
 Art. 53
@@ -717,15 +716,14 @@ c) Schriftenwechsel und gütliche Verständigung
 Die Beschwerdeinstanz lädt, sofern sie es als tunlich erachtet, die Parteien zu
 einem weitern Schriftenwechsel ein. Sie verursacht in geeigneten Fällen eine
 gütliche Verständigung.
-Art. 564
+
+172.6
+- 17 Art. 564
 d) anwendbares Recht
 1
 Die allgemeinen Verfahrensgrundsätze, insbesondere die Bestimmungen über
 die Ermittlung des Sachverhalts (Art. 17-28a) sind anwendbar.
-
-172.6
-- 17 2
-
+2
 Die Beschwerdebehörde stellt den Parteien die Aktennotiz oder das Protokoll
 über die Einvernahme von Auskunftspersonen zu, wenn diese zu den Akten
 gelegt werden, nachdem die Parteien ins Dossier Einsicht genommen haben.
@@ -772,11 +770,10 @@ Art. 61
 Entscheidungskompetenz
 1
 Die Beschwerdeinstanz ist an die Begehren der Parteien und deren Begründung nicht gebunden. Sie kann die angefochtene Verfügung zugunsten einer
-Partei ändern.
 
 172.6
-- 18 2
-
+- 18 Partei ändern.
+2
 Zuungunsten einer Partei kann sie die angefochtene Verfügung ändern, soweit
 die Verfügung rechtswidrig ist oder auf einer unrichtigen oder unvollständigen
 Feststellung des Sachverhalts beruht.
@@ -822,11 +819,11 @@ Das Revisionsbegehren ist der Beschwerdeinstanz innert 90 Tagen seit Entdeckung 
 2
 Nach Ablauf von zehn Jahren seit Eröffnung des Beschwerdeentscheides ist
 ein Revisionsbegehren nur aus dem Grunde von Artikel 62, Absatz 1 zulässig.
-3
-Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsbegehrens fin-
 
 172.6
-- 19 den die Artikel 48 bis 50 Anwendung; die Begründung hat insbesondere den
+- 19 3
+
+Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsbegehrens finden die Artikel 48 bis 50 Anwendung; die Begründung hat insbesondere den
 Revisionsgrund und die Rechtzeitigkeit des Revisionsbegehrens darzutun. Dieses hat auch die Begehren für den Fall eines neuen Beschwerdeentscheides zu
 enthalten.
 
@@ -1359,6 +1356,8 @@ n.W.: Art. 34h, k, l; n.: Art. 34m
 Änderung vom 9. November 2006: n.: Art.
 77bis, 81bis, 87bis; n.W.: Art. 1, 2, 65, 66, 72,
 74-76
+12
+Änderung vom 13. März 2008: n.W.: Art. 51
 a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
 
 GS/VS 1998, 178
@@ -1377,10 +1376,15 @@ GS/VS 2000, 55
 
 1.1.2001
 
-Abl. Nr. 38/2006
+GS/VS 2006, 25
 
 1.1.2007
 
-Abl. Nr. 48/2006
+GS/VS 2006, 64
 
 1.7.2007
+
+Abl. Nr. 14/2008
+
+1.10.200
+8
