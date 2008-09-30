@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2007-05-01"
-source: "https://zh.odat.ch/cc/177.10-057.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/177.10-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -415,7 +415,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Rechte und Freiheiten
 
 ###### § 51 Amtsgeheimnis
 
-<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
+<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss § 23 des Gesetzes über die Information und den Datenschutz[^8] besteht oder wenn eine besondere Vorschrift dies vorsieht.[^10]
 
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
@@ -467,22 +467,23 @@ Die Angestellten können in begründeten Fällen verpflichtet werden, sich einer
 
 ###### § 58 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^10]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^11]
 
 ###### § 59 Inkrafttreten
 
 Dieses Gesetz untersteht der Volksabstimmung.
 
-Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^11].
+Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^12].
 
 [^1]: OS 54, 752.
 [^2]: Fassung gemäss G vom 26. September 2005 (OS 60, 517; ABl 2005, 4). In Kraft seit 1. Januar 2006.
 [^3]: SR 220.
-[^4]: SR 151.
+[^4]: SR 151.1.
 [^5]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
 [^6]: LS 177.21.
 [^7]: LS 175.2.
-[^8]: LS 236.1; LS 236.11.
+[^8]: LS 170.4.
 [^9]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 302).
-[^10]: Text siehe OS 54, 765.
-[^11]: In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^10]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^11]: Text siehe OS 54, 765.
+[^12]: In Kraft seit 1. Juli 1999 (OS 55, 62).
