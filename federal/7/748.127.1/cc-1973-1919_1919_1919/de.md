@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919"
 title: "Verordnung des UVEK vom 23. November 1973 über die Betriebsregeln im gewerbsmässigen Luftverkehr (VBR I)"
 short: "VBR I"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20070801-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,8 +17,7 @@ gewerbsmässigen Luftverkehr
 748.127.1
 
 (VBR I)1
-
-vom 23. November 1973 (Stand am 1. August 2007)
+vom 23. November 1973 (Stand am 1. Oktober 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK)2
@@ -40,17 +39,14 @@ Im Flugplan bezeichneter Flugplatz, der angeflogen werden kann, wenn
 eine Landung auf dem Zielflugplatz nicht als angezeigt erscheint.
 Bereitschaftszeit (Standby):
 Zeit, in der sich das Besatzungsmitglied auf Anordnung des Flugbetriebsunternehmers unmittelbar zum Flugdienst bereithält.
-Besatzungsmitglied:
-Person, die vom Flugbetriebsunternehmer bestimmt ist, während der
-Flugzeit Aufgaben in einem Luftfahrzeug zu erfüllen.
 
 AS 1973 1919
 1
-Bereinigt gemäss Ziff. I der V des UVEK vom 10. Nov. 1975 (AS 1975 2196), 8. Juli
-1985 (AS 1985 1545), 26. Juni 1986 (AS 1986 1252), 23. Juni 1992 (AS 1992 1366),
-Art. 8 der V des UVEK vom 8. Sept. 1997 über den Betrieb von Flugzeugen im gewerbsmässigen Lufttransport (SR 748.127.8), Anhang 2 Ziff. 1 der V 2 vom 19. März 2004
-über Luftfahrzeug-Unterhaltsbetriebe (SR 748.127.4) und Ziff. I der V des UVEK vom
-20. Juli 2007 (AS 2007 3653).
+Bereinigt gemäss Ziff. I der V des UVEK vom 10. Nov. 1975 (AS 1975 2196),
+8. Juli 1985 (AS 1985 1545), 26. Juni 1986 (AS 1986 1252), 23. Juni 1992
+(AS 1992 1366), Art. 8 der V des UVEK vom 8. Sept. 1997 über den Betrieb von Flugzeugen im gewerbs-mässigen Lufttransport (AS 1997 2268), Anhang 2 Ziff. 1 der V 2
+vom 19. März 2004 über Luftfahrzeug-Unterhaltsbetriebe (SR 748.127.4), Ziff. I der V
+des UVEK vom 20. Juli 2007 (AS 2007 3653) und Art. 24 der Flug- und Dienstzeitverordnung des UVEK vom 26. Sept. 2008, in Kraft seit 1. Okt. 2008 (SR 748.127.8).
 2
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
@@ -65,6 +61,9 @@ SR 748.01
 
 Luftfahrt
 
+Besatzungsmitglied:
+Person, die vom Flugbetriebsunternehmer bestimmt ist, während der
+Flugzeit Aufgaben in einem Luftfahrzeug zu erfüllen.
 Besatzungszeit:
 Oberbegriff für Flugdienstzeit, Blockzeit und Ruhezeit.
 Betriebsflugplan (Operational flight plan):
@@ -94,7 +93,6 @@ Zeit zwischen dem Abheben und dem Aufsetzen eines Luftfahrzeugs.
 EMS (Emergency Medical Service):
 Einsätze mit Flugzeugen und Hubschraubern, welche der Versorgung
 von medizinischen Notfällen dienen.
-
 2
 
 Betriebsregeln I
@@ -214,7 +212,6 @@ Nach den Sichtflugregeln durchgeführter Flug.
 Wetterinformationen (Meteorological information):
 Oberbegriff für Wettermeldungen, Wetterauswertungen und Wettervorhersagen (Meteorological reports, analysis and forecasts).
 
-2
 2.1
 
 Geltungsbereich
@@ -222,43 +219,66 @@ Grundsätze
 
 2.1.1
 
-Diese Verordnung regelt unter Vorbehalt der Verordnung vom 8. September 19975 über den Betrieb von Flugzeugen im gewerbsmässigen
-Lufttransport den Betrieb von Luftfahrzeugen, die im schweizerischen
-Luftfahrzeugregister eingetragen sind und von einem Flugbetriebsunternehmen aufgrund einer Konzession oder einer Bewilligung für die gewerbsmässige Beförderung von Personen und Sachen eingesetzt werden.
-Sie findet auch Anwendung auf Flüge eines Flugbetriebsunternehmens,
-bei denen Fluggäste oder Fracht unentgeltlich befördert werden, sowie
-auf Leerflüge. Im Ausland gilt die Verordnung nur, soweit in den betreffenden Gebieten nicht entgegenstehende Vorschriften zwingend anzuwenden sind.
+Diese Verordnung regelt den Betrieb von Luftfahrzeugen, die:
+
+2.1.1.1
 
 2.1.2
 
-Die Verordnung gilt unter Vorbehalt der Verordnung vom 8. September
-19976 über den Betrieb von Flugzeugen im gewerbsmässigen Lufttransport ebenfalls für Luftfahrzeuge, die nicht im schweizerischen Luftfahrzeugregister eingetragen sind, aber von einem schweizerischen
-Flugbetriebsunternehmen aufgrund einer Konzession oder Bewilligung
-für die gewerbsmässige Beförderung von Personen und Sachen eingesetzt werden. Das BAZL kann, unter Vorbehalt des Gegenrechts, solange auf die Anwendbarkeit dieser Betriebsregeln verzichten, als die
-Luftfahrzeuge in Übereinstimmung mit den Betriebsregeln des Eintragungsstaates betrieben werden und diese mit den von der Schweiz anerkannten internationalen Normen und Empfehlungen übereinstimmen.
+5
 
-2.1.3
+6
+
+6
+
+a.
+
+im schweizerischen Luftfahrzeugregister eingetragen sind; und
+
+b.
+
+von einem Flugbetriebsunternehmen mit Sitz in der Schweiz
+eingesetzt werden, das eine Bewilligung für die gewerbsmässige
+Beförderung von Personen oder Gütern haben muss, und zwar
+für alle Flüge einschliesslich der Flüge, mit denen:
+1. Fluggäste oder Fracht unentgeltlich befördert werden;
+2. weder Fluggäste noch Fracht befördert werden (Leerflüge).
+
+Sie gilt nicht für den Betrieb von Flugzeugen. Für diesen gelten:
+a.
+
+die Verordnung (EWG) Nr. 3922/91 (insbesondere Anhang III)
+in der für die Schweiz jeweils verbindlichen Fassung gemäss
+Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 19995 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr;
+
+b.
+
+die Flug- und Dienstzeitenverordnung vom 26. September
+20086.
 
 Für Luftfahrzeuge, die nicht im schweizerischen Luftfahrzeugregister
-eingetragen sind und von einem ausländischen Flugbetriebsunternehmer
-für die gewerbsmässige Beförderung von Personen und Sachen in die
-Schweiz oder aus der Schweiz betrieben werden, gelten die Betriebsregeln des Eintragungsstaates, soweit sie mit den von der Schweiz anerkannten internationalen Normen und Empfehlungen übereinstimmen.
+eingetragen sind, aber von einem Flugbetriebsunternehmen mit Sitz in
+der Schweiz eingesetzt werden, das eine Bewilligung für die gewerbsmässige Beförderung von Personen oder Gütern haben muss, kann das
+BAZL, unter Vorbehalt des Gegenrechts, so lange auf die Anwendbarkeit der jeweils geltenden Betriebsregeln verzichten, als die Luftfahrzeuge in Übereinstimmung mit den Betriebsregeln des Eintragungsstaates betrieben werden und diese mit den von der Schweiz anerkannten
+internationalen Normen und Empfehlungen übereinstimmen.
 
-5
-6
-
-6
-
-SR 748.127.8
+SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu
+diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden.
+Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
 SR 748.127.8
 
 Betriebsregeln I
 
+2.1.3
+
+...
+
 2.2
+
+Ausnahmen
 
 748.127.1
 
-Ausnahmen
 Das BAZL kann in begründeten Fällen, namentlich um Härtefälle abzuwenden oder der technischen Entwicklung Rechnung zu tragen, Ausnahmen von einzelnen Bestimmungen dieser Verordnung bewilligen. Es
 kann Ausnahmen befristen und mit Auflagen oder Bedingungen versehen. Die Ausnahmen sind im Betriebsreglement festzulegen.
 
@@ -312,7 +332,8 @@ die Verantwortung für die Flugbetriebsleitung.
 
 3.2.2
 
-Die Art und der Umfang der Aufsicht über den Flugbetrieb sind im Betriebsreglement zu regeln.
+Die Art und der Umfang der Aufsicht über den Flugbetrieb sind im
+Betriebsreglement zu regeln.
 
 7
 
@@ -366,7 +387,8 @@ Der Flugbetriebsunternehmer hat dafür zu sorgen, dass dem Kommandanten alle une
 
 8
 
-SR 748.411
+[AS 1952 1060, 1963 679, 1994 3028 Ziff. II 2, 1997 2779 Ziff. II 54.
+AS 2005 4243 Anhang Ziff. I] Siehe heute: die V vom 17. Aug. 2005 über den Lufttransport (SR 748.411).
 
 Betriebsregeln I
 
@@ -429,9 +451,11 @@ Prüflisten (Check lists)
 
 4.3.1
 
-Der Flugbetriebsunternehmer hat für jedes Luftfahrzeug Prüflisten zu erstellen, welche die Besatzungsmitglieder vor dem Abflug, beim Abflug,
-während des Fluges, bei der Landung, nach der Landung und in Notfällen anzuwenden haben. Durch die Prüflisten ist sicherzustellen, dass die
-im FOM und im Luftfahrzeug-Flughandbuch (AFM) enthaltenen Betriebsverfahren eingehalten werden.
+Der Flugbetriebsunternehmer hat für jedes Luftfahrzeug Prüflisten zu
+erstellen, welche die Besatzungsmitglieder vor dem Abflug, beim
+Abflug, während des Fluges, bei der Landung, nach der Landung und in
+Notfällen anzuwenden haben. Durch die Prüflisten ist sicherzustellen,
+dass die im FOM und im Luftfahrzeug-Flughandbuch (AFM) enthaltenen Betriebsverfahren eingehalten werden.
 
 9
 
@@ -456,10 +480,12 @@ Mindestflughöhen dürfen nicht tiefer angesetzt werden, als die betreffenden St
 
 4.4.2
 
-Bei der Bestimmung der Mindestflughöhen sind insbesondere zu berücksichtigen:
+Bei der Bestimmung der Mindestflughöhen sind insbesondere zu
+berücksichtigen:
 a.
 
-Genauigkeit, mit welcher der Standort des Luftfahrzeuges bestimmt werden kann;
+Genauigkeit, mit welcher der Standort des Luftfahrzeuges
+bestimmt werden kann;
 
 b.
 
@@ -533,7 +559,8 @@ verfügbare Ausrüstung des Luftfahrzeuges für Instrumentenanflüge;
 f.
 
 Hindernisse in den Anflug- und Fehlanflugsektoren sowie die
-Hindernisfreigrenze (Obstacle Clearance Limit, OCL) für das Instrumentenanflugverfahren;
+Hindernisfreigrenze (Obstacle Clearance Limit, OCL) für das
+Instrumentenanflugverfahren;
 
 g.
 
@@ -1020,8 +1047,12 @@ Betriebsregeln I
 
 4.10.2.2
 
-Ausnahmsweise können zwei Kinder von zwei bis zwölf Jahren zusammen auf einem Sitz reisen, wenn die Ausmasse des Sitzes und der Anschnallgurte dies zulassen und die Vertreter der Kinder zugestimmt haben. Es dürfen jedoch höchstens auf der Hälfte der zulässigen Anzahl
-Fluggastsitze je zwei Kinder befördert werden. Die Kinder müssen wenigstens von einer erwachsenen Person, die nicht der Flugbesatzung angehören darf, beaufsichtigt sein.
+Ausnahmsweise können zwei Kinder von zwei bis zwölf Jahren zusammen auf einem Sitz reisen, wenn die Ausmasse des Sitzes und der
+Anschnallgurte dies zulassen und die Vertreter der Kinder zugestimmt
+haben. Es dürfen jedoch höchstens auf der Hälfte der zulässigen Anzahl
+Fluggastsitze je zwei Kinder befördert werden. Die Kinder müssen
+wenigstens von einer erwachsenen Person, die nicht der Flugbesatzung
+angehören darf, beaufsichtigt sein.
 
 4.10.2.3
 
@@ -1035,8 +1066,8 @@ Gewichtsberechnung (Load sheet)
 4.10.3.1
 
 Bei Grossflugzeugen sowie bei Kleinflugzeugen mit Strahltriebwerken
-ist eine Gewichtsberechnung zu erstellen, aus der für Abflug und Landung die Gewichte und Schwerpunktlagen hervorgehen. Bei Kleinflugzeugen mit Propellertriebwerken sind für Abflug und Landung die Gewichte und die Schwerpunktlagen mindestens anhand von Diagrammen
-oder Tabellen zu überprüfen.
+ist eine Gewichtsberechnung zu erstellen, aus der für Abflug und Landung die Gewichte und Schwerpunktlagen hervorgehen. Bei Kleinflugzeugen mit Propellertriebwerken sind für Abflug und Landung die
+Gewichte und die Schwerpunktlagen mindestens anhand von Diagrammen oder Tabellen zu überprüfen.
 
 4.10.3.2
 
@@ -1087,7 +1118,8 @@ für das Luftfahrzeug eine gültige Unterhaltsbescheinigung
 
 d.
 
-die Gewichte und die Schwerpunktlagen des Luftfahrzeuges innerhalb der im AFM festgelegten Grenzen liegen (Load sheet);
+die Gewichte und die Schwerpunktlagen des Luftfahrzeuges
+innerhalb der im AFM festgelegten Grenzen liegen (Load sheet);
 
 17
 
@@ -1155,16 +1187,26 @@ Ausweichflugplatz anzugeben.
 4.11.3.2
 
 Auf die Angabe von Ausweichflugplätzen kann verzichtet werden, wenn
+
+18
+
 a.
 
 nach der Flugdauer, den herrschenden Wetterverhältnissen und
 den neuesten verfügbaren Wetterinformationen mit Gewissheit
-angenommen werden kann, dass bei der voraussichtlichen Ankunftszeit auf dem Zielflugplatz und während einer angemessenen Zeitspanne vor und nach diesem Zeitpunkt der Anflug und
-die Landung unter Sichtwetterbedingungen erfolgen können, oder
+angenommen werden kann, dass bei der voraussichtlichen
+Ankunftszeit auf dem Zielflugplatz und während einer angemessenen Zeitspanne vor und nach diesem Zeitpunkt der Anflug und
+die Landung unter Sichtwetterbedingungen erfolgen können,
+oder
 
 b.
 
-der Zielflugplatz so abseits liegt, dass die Bestimmung eines geeigneten Ausweichflugplatzes nicht möglich ist.
+der Zielflugplatz so abseits liegt, dass die Bestimmung eines
+geeigneten Ausweichflugplatzes nicht möglich ist.
+
+748.127.1
+
+Betriebsregeln I
 
 4.11.4
 
@@ -1173,18 +1215,12 @@ Wettermindestbedingungen
 4.11.4.1
 
 VFR-Flüge
-
-18
-
-748.127.1
-
-Betriebsregeln I
-
 Ein VFR-Flug darf erst begonnen werden, wenn sich auf Grund der
 neuesten verfügbaren Wetterinformationen voraussehen lässt, dass die
 Wetterverhältnisse längs der Strecke, auf dem Zielflugplatz und unter
 Vorbehalt von Ziffer 4.11.3.2 auf wenigstens einem Ausweichflugplatz
 einen solchen Flug erlauben.
+
 4.11.4.2
 
 IFR-Flüge
@@ -1214,33 +1250,37 @@ a.
 wenn nach Ziffer 4.11.3.2 Buchstabe a kein Ausweichflugplatz
 vorgesehen werden muss, bis zum Zielflugplatz und anschliessend noch während 45 Minuten zu fliegen;
 
-b.
-
-wenn ein Ausweichflugplatz vorgesehen werden muss, entweder
-bis zum Zielflugplatz und nachher zum entferntesten im Betriebsflugplan angegebenen Ausweichflugplatz sowie anschliessend noch während 45 Minuten zu fliegen oder von einem im
-Betriebsflugplan zum voraus bestimmten Punkt direkt zum
-Ausweichflugplatz sowie anschliessend noch während 45 Minuten zu fliegen. Der Treib- und Schmierstoffvorrat für die letztgenannte Möglichkeit darf jedoch nicht kleiner sein, als erforderlich ist, um zum Zielflugplatz und anschliessend noch
-während 45 Minuten zuzüglich 15 Prozent der geplanten Flugzeit auf Reiseflughöhen, jedoch höchstens während zweier Stunden, zu fliegen;
-
 19
 
 748.127.1
 
+4.11.5.3
+
 Luftfahrt
+
+b.
+
+wenn ein Ausweichflugplatz vorgesehen werden muss, entweder
+bis zum Zielflugplatz und nachher zum entferntesten im
+Betriebsflugplan angegebenen Ausweichflugplatz sowie
+anschliessend noch während 45 Minuten zu fliegen oder von einem im Betriebsflugplan zum voraus bestimmten Punkt direkt
+zum Ausweichflugplatz sowie anschliessend noch während
+45 Minuten zu fliegen. Der Treib- und Schmierstoffvorrat für die
+letztgenannte Möglichkeit darf jedoch nicht kleiner sein, als
+erforderlich ist, um zum Zielflugplatz und anschliessend noch
+während 45 Minuten zuzüglich 15 Prozent der geplanten Flugzeit auf Reiseflughöhen, jedoch höchstens während zweier Stunden, zu fliegen;
 
 c.
 
-4.11.5.3
-
 wenn nach Ziffer 4.11.3.2 Buchstabe b kein Ausweichflugplatz
-vorgesehen werden kann, bis zum Zielflugplatz und anschliessend noch während 45 Minuten zuzüglich 15 Prozent der geplanten Flugzeit auf Reiseflughöhen, jedoch höchstens während
-zweier Stunden, zu fliegen.
+vorgesehen werden kann, bis zum Zielflugplatz und anschliessend noch während 45 Minuten zuzüglich 15 Prozent der
+geplanten Flugzeit auf Reiseflughöhen, jedoch höchstens während zweier Stunden, zu fliegen.
 
 Luftfahrzeuge mit Strahltriebwerken
 In Luftfahrzeugen, die mit Strahltriebwerken ausgerüstet sind, ist ein
 Treib- und Schmierstoffvorrat mitzuführen, der ausreicht, um:
 
-4.11.5.4
+20
 
 a.
 
@@ -1266,12 +1306,15 @@ c.
 wenn nach Ziffer 4.11.3.2 Buchstabe b kein Ausweichflugplatz
 vorgesehen werden kann, bis zum Zielflugplatz und anschliessend noch während zwei Stunden bei normalem Reiseflugverbrauch zu fliegen.
 
+748.127.1
+
+Betriebsregeln I
+
+4.11.5.4
+
 Treib- und Schmierstoffzusatzvorrat
 Bei der Berechnung des Treib- und Schmierstoffzusatzvorrates sind in
 Übereinstimmung mit dem FOM wenigstens zu berücksichtigen:
-
-20
-
 a.
 
 die Wettervorhersagen;
@@ -1293,10 +1336,6 @@ e.
 
 ein Kabinendruckabfall oder der Ausfall eines Triebwerkes;
 
-748.127.1
-
-Betriebsregeln I
-
 f.
 
 weitere Umstände, welche die Landung verzögern oder den
@@ -1311,23 +1350,32 @@ Sauerstoffvorrat
 Ein Flug, bei dem der atmosphärische Druck in den Besatzungs- und
 Fluggastabteilen unter 700 mb (Druckhöhe 10000 ft) absinkt, darf nicht
 begonnen werden, wenn nicht genügend Sauerstoff vorhanden ist, um:
+
+4.11.6.2
+
 a.
 
-die Besatzungsmitglieder und wenigstens 10 Prozent der Fluggäste während der Zeit zu versorgen, in welcher der atmosphärische Druck in den von ihnen benützten Abteilen länger als 30
-Minuten zwischen 700 mb (Druckhöhe 10 000 ft) und 620 mb
+die Besatzungsmitglieder und wenigstens 10 Prozent der Fluggäste während der Zeit zu versorgen, in welcher der atmosphärische Druck in den von ihnen benützten Abteilen länger als
+30 Minuten zwischen 700 mb (Druckhöhe 10 000 ft) und 620 mb
 (Druckhöhe 13 000 ft) liegt.
 
 b.
 
 die Besatzungsmitglieder und Fluggäste während der Zeit zu
-versorgen, in welcher der atmosphärische Druck in den von ihnen benützten Abteilen weniger als 620 mb (Druckhöhe 13 000
-ft) beträgt.
-
-4.11.6.2
+versorgen, in welcher der atmosphärische Druck in den von
+ihnen benützten Abteilen weniger als 620 mb (Druckhöhe
+13 000 ft) beträgt.
 
 Ein Flug mit einem Luftfahrzeug, das mit einer Druckkabine ausgerüstet
 ist, darf nicht begonnen werden, wenn nicht genügend Sauerstoff mitgeführt wird, um im Falle eines Kabinendruckabfalles die Besatzungsmitglieder und in angemessenem Umfang die Fluggäste während der Zeit zu
-versorgen, in welcher der atmosphärische Druck in den von ihnen benützten Abteilen unter 700 mb (Druckhöhe 10 000 ft) absinkt.
+versorgen, in welcher der atmosphärische Druck in den von ihnen
+benützten Abteilen unter 700 mb (Druckhöhe 10 000 ft) absinkt.
+
+21
+
+748.127.1
+
+Luftfahrt
 
 4.12
 
@@ -1355,14 +1403,7 @@ vorgesehenen Ankunftszeit erfüllt sind.
 4.12.1.2.2 Ausgenommen in Notfällen müssen Landeanflüge auf der im FOM festgesetzten Entscheidungshöhe abgebrochen werden, wenn die im FOM
 für den betreffenden Flugplatz festgelegten Wettermindestbedingungen
 nicht erfüllt sind.
-
-21
-
-748.127.1
-
 4.12.2
-
-Luftfahrt
 
 Wetterbeobachtungen
 Wetterbeobachtungen an Bord eines Luftfahrzeuges sind nach den internationalen Normen und Empfehlungen vorzunehmen und zu übermitteln.
@@ -1370,7 +1411,8 @@ Wetterbeobachtungen an Bord eines Luftfahrzeuges sind nach den internationalen N
 4.12.3
 
 Meldung von Fluggefahren
-Auf der Flugstrecke festgestellte Fluggefahren sind der zuständigen Bodenfunkstelle mit den Angaben zu melden, die für die Flugsicherheit
+Auf der Flugstrecke festgestellte Fluggefahren sind der zuständigen
+Bodenfunkstelle mit den Angaben zu melden, die für die Flugsicherheit
 anderer Luftfahrzeuge nützlich sein können.
 
 4.12.4
@@ -1379,7 +1421,8 @@ Besetzung der Arbeitsplätze durch die Flugbesatzungsmitglieder
 
 4.12.4.1
 
-Jedes Flugbesatzungsmitglied hat während der Flugzeit an seinem Arbeitsplatz zu sein.
+Jedes Flugbesatzungsmitglied hat während der Flugzeit an seinem
+Arbeitsplatz zu sein.
 
 4.12.4.2
 
@@ -1391,13 +1434,20 @@ zu verlassen; ein Pilotensitz muss ständig besetzt sein.
 An ihrem Arbeitsplatz müssen die Flugbesatzungsmitglieder während
 der Flugzeit angeschnallt sein, ausgenommen bei besonderen dienstlichen Verrichtungen.
 
+22
+
+748.127.1
+
+Betriebsregeln I
+
 4.12.5
 
 Benützung von Sauerstoff durch die Flugbesatzung
 
 4.12.5.1
 
-Jedes im Einsatz stehende Flugbesatzungsmitglied hat Sauerstoff zu benützen, wenn der atmosphärische Druck im Führerraum unter 620 mb
+Jedes im Einsatz stehende Flugbesatzungsmitglied hat Sauerstoff zu
+benützen, wenn der atmosphärische Druck im Führerraum unter 620 mb
 (Druckhöhe 13 000 ft) oder länger als 30 Minuten in den Bereich zwischen 700 mb (Druckhöhe 10 000 ft) und 620 mb (Druckhöhe 13 000 ft)
 absinkt.
 
@@ -1405,8 +1455,9 @@ absinkt.
 
 Alle Flugbesatzungsmitglieder von Luftfahrzeugen mit Druckkabinen,
 die sich auf Flughöhen befinden, in denen der atmosphärische Druck
-weniger als 376 mb (Druckhöhe 25 000 ft) beträgt, müssen an ihrem Arbeitsplatz über eine sofort anziehbare Sauerstoffmaske verfügen, die bei
-Bedarf unverzüglich Sauerstoff abgibt. Wenn sich nur ein Pilot am
+weniger als 376 mb (Druckhöhe 25 000 ft) beträgt, müssen an ihrem
+Arbeitsplatz über eine sofort anziehbare Sauerstoffmaske verfügen, die
+bei Bedarf unverzüglich Sauerstoff abgibt. Wenn sich nur ein Pilot am
 Steuer befindet, muss dieser in Flughöhen, in denen der atmosphärische
 Druck weniger als 23911 mb (Druckhöhe 35 000 ft) beträgt, die Sauerstoffmaske benützen.
 
@@ -1415,23 +1466,14 @@ Druck weniger als 23911 mb (Druckhöhe 35 000 ft) beträgt, die Sauerstoffmaske 
 Schutz der Fluggäste und der Kabinenbesatzung bei Druckverlust
 Die Fluggäste und die Kabinenbesatzung sind für den Fall eines Druckverlustes durch zweckmässige technische Vorkehren und Notsinkflugverfahren angemessen zu schützen.
 
-11
-
-22
-
-AS 1977 1458
-
-748.127.1
-
-Betriebsregeln I
-
 4.12.7
 
 Anweisungen der Flugbetriebsleitung während des Fluges
 
 4.12.7.1
 
-Eine Anweisung, welche die Flugbetriebsleitung während des Fluges erteilt und die eine Abweichung vom geltenden Flugplan bewirkt, ist vor
+Eine Anweisung, welche die Flugbetriebsleitung während des Fluges
+erteilt und die eine Abweichung vom geltenden Flugplan bewirkt, ist vor
 der Übermittlung an das Luftfahrzeug nach Möglichkeit mit der zuständigen Flugverkehrsleitstelle abzusprechen.
 
 4.12.7.2
@@ -1450,6 +1492,9 @@ Fluggäste dürfen unter Vorbehalt der Ziffern 4.9.1 und 4.10.2.1 im Führerraum
 4.12.8.2
 
 Keiner Zutrittserlaubnis bedürfen:
+
+11
+
 a.
 
 Inspektoren des BAZL für Zivilluftfahrt in dienstlicher Funktion;
@@ -1465,6 +1510,14 @@ die im FOM festgelegten Flugbesatzungsmitglieder und Flugdienstberater;
 d.
 
 das Unterhaltspersonal, das für den entsprechenden Flug benötigt wird.
+
+AS 1977 1458
+
+23
+
+748.127.1
+
+Luftfahrt
 
 4.12.8.3
 
@@ -1488,7 +1541,8 @@ Besondere Einsatzarten
 Der Flugbetriebsunternehmer regelt im FOM die besonderen Einsatzarten, insbesondere:
 a.
 
-den Einsatz auf Gebirgslandeplätzen, Winterflugplätzen und Aussenlandeplätzen;
+den Einsatz auf Gebirgslandeplätzen, Winterflugplätzen und
+Aussenlandeplätzen;
 
 b.
 
@@ -1501,12 +1555,6 @@ das Absetzen von Fallschirmspringern;
 d.
 
 das Aufnehmen und Abwerfen von Gegenständen oder Stoffen;
-
-23
-
-748.127.1
-
-Luftfahrt
 
 e.
 
@@ -1545,6 +1593,17 @@ Schutz der Gesundheit und der Sicherheit der Besatzungsmitglieder zu
 gewährleisten. Zu diesem Zweck stellt der Flugbetriebsunternehmer den
 Besatzungsmitgliedern jederzeit angemessene Schutz- und Präventionsvorkehrungen oder -einrichtungen zur Verfügung.
 
+12
+
+24
+
+ABl. L 302 vom 1.12.2000, S. 57; die Richtlinie kann beim Bundesamt für Zivilluftfahrt,
+3003 Bern, bezogen werden (www.aviation.admin.ch).
+
+748.127.1
+
+Betriebsregeln I
+
 4.15.3
 
 Der Flugbetriebsunternehmer, welcher beabsichtigt, die Arbeit nach
@@ -1567,12 +1626,6 @@ Arbeit im Flugbetriebsunternehmen.
 4.15.6
 
 Die übrigen Untersuchungen erfolgen:
-
-12
-13
-
-24
-
 a.
 
 für Flugbesatzungsmitglieder: nach den im JAR-FCL-3-Reglement13 vorgeschriebenen Abständen;
@@ -1581,16 +1634,6 @@ b.
 
 für die übrigen Besatzungsmitglieder: bis zum 41. Lebensjahr
 alle 5 Jahre, danach alle 2 Jahre und ab dem 51. Lebensjahr jährlich.
-
-ABl. L 302 vom 1.12.2000, S. 57; die Richtlinie kann beim Bundesamt für Zivilluftfahrt,
-3003 Bern, bezogen werden (www.aviation.admin.ch).
-Joint Aviation Requirements, Flight Crew Licensing Medical. JAR-FCL-3 kann auf der
-Homepage der Joint Aviation Authorities
-(http://www.jaa.nl/publications/publications.html) eingesehen werden.
-
-Betriebsregeln I
-
-748.127.1
 
 4.15.7
 
@@ -1612,13 +1655,26 @@ Ein Flug darf nur durchgeführt werden, wenn sichergestellt ist, dass die
 im AFM und den dazugehörigen Unterlagen enthaltenen Flugleistungsund Betriebsgrenzen und die in den Luftfahrt-Handbüchern (AIP) veröffentlichten Verfahren unter den gegebenen Flugbedingungen eingehalten
 werden können.
 
+13
+
+Joint Aviation Requirements, Flight Crew Licensing Medical. JAR-FCL-3 kann auf der
+Homepage der Joint Aviation Authorities
+(http://www.jaa.nl/publications/publications.html) eingesehen werden.
+
+25
+
+748.127.1
+
 5.2
+
+Luftfahrt
 
 Luftfahrzeuge mit einem Triebwerk
 Ein Luftfahrzeug, das nur mit einem Triebwerk ausgerüstet ist, darf nur
 nach Sichtflugregeln bei Tag eingesetzt werden und nur, wenn es nach
 den Strecken- und Wetterverhältnissen auf dem vorgesehenen Flug bei
-Ausfall des Triebwerkes möglich ist, jederzeit eine Notlandung ohne besondere Gefährdung der Insassen oder Dritter auszuführen.
+Ausfall des Triebwerkes möglich ist, jederzeit eine Notlandung ohne
+besondere Gefährdung der Insassen oder Dritter auszuführen.
 
 5.3
 
@@ -1639,17 +1695,12 @@ Bei Ausfall eines Triebwerkes unterwegs muss gewährleistet sein, dass
 der Flug ohne Unterschreitung der Mindestflughöhen bis zu einem Flugplatz, auf dem eine Landung nach Ziffer 5.3.4 möglich ist, weitergeführt
 werden kann.
 
-25
-
-748.127.1
-
 5.3.3
 
-Luftfahrt
-
 Ausfall eines zweiten Triebwerkes unterwegs
-Bei einem Luftfahrzeug mit drei und mehr Triebwerken muss gewährleistet sein, dass der Flug nach Ausfall eines zweiten Triebwerkes unterwegs ohne Unterschreitung der Mindestflughöhen bis zum nächsten geeigneten Flugplatz, auf dem eine Landung nach Ziffer 5.3.4 möglich ist,
-weitergeführt werden kann.
+Bei einem Luftfahrzeug mit drei und mehr Triebwerken muss gewährleistet sein, dass der Flug nach Ausfall eines zweiten Triebwerkes unterwegs ohne Unterschreitung der Mindestflughöhen bis zum nächsten
+geeigneten Flugplatz, auf dem eine Landung nach Ziffer 5.3.4 möglich
+ist, weitergeführt werden kann.
 
 5.3.4
 
@@ -1669,6 +1720,12 @@ Je nach den Besonderheiten eines Luftfahrzeuges oder eines Fluges
 muss die in den Lufttüchtigkeitsanforderungen vorgeschriebene Mindestausrüstung entsprechend den Ziffern 6.2–6. 10 oder den ergänzenden
 Weisungen des BAZL, vervollständigt werden.
 
+26
+
+748.127.1
+
+Betriebsregeln I
+
 6.1.2
 
 Der Flugbetriebsunternehmer legt im FOM fest, unter welchen Bedingungen ein Flug durchgeführt oder weitergeführt werden darf, wenn einzelne Instrumente, Systeme oder Teile der Luftfahrzeugausrüstung nicht
@@ -1685,47 +1742,53 @@ Allgemeines
 6.2.1.1
 
 Jedes Luftfahrzeug muss ausgerüstet sein mit:
-a. einem Sitz oder einer Liegegelegenheit sowie mit Anschnallgurten für
-jede Person an Bord, ausgenommen für Kinder unter zwei Jahren, die
-in Übereinstimmung mit Ziffer 4.9.2 befördert werden;
-b. wenigstens einer leicht zugänglichen, für die erste Hilfe zweckmässigen und den Verhältnissen angepassten Bordapotheke;
-c. wenigstens einem tragbaren, leicht zugänglichen und den Verhältnissen angepassten Feuerlöscher im Führerraum und in jedem von
-diesem getrennten Fluggastabteil; die Feuerlöscher dürfen bei ihrer
-Verwendung die Luft im Luftfahrzeug nicht in gefährlicher Weise
-verunreinigen;
-d. geeigneten Mitteln für Bekanntmachungen an die Fluggäste, insbesondere über:
+
+6.2.1.2
+
+a.
+
+einem Sitz oder einer Liegegelegenheit sowie mit Anschnallgurten für jede Person an Bord, ausgenommen für Kinder unter
+zwei Jahren, die in Übereinstimmung mit Ziffer 4.9.2 befördert
+werden;
+
+b.
+
+wenigstens einer leicht zugänglichen, für die erste Hilfe zweckmässigen und den Verhältnissen angepassten Bordapotheke;
+
+c.
+
+wenigstens einem tragbaren, leicht zugänglichen und den Verhältnissen angepassten Feuerlöscher im Führerraum und in jedem von diesem getrennten Fluggastabteil; die Feuerlöscher dürfen bei ihrer Verwendung die Luft im Luftfahrzeug nicht in
+gefährlicher Weise verunreinigen;
+
+d.
+
+geeigneten Mitteln für Bekanntmachungen an die Fluggäste, insbesondere über:
 – den Zeitpunkt des Anschnallens,
-
-26
-
-748.127.1
-
-Betriebsregeln I
-
-–
-–
-–
-–
-–
-–
-
-die Benützung der Sauerstoffversorgungsanlagen,
-das Rauchverbot,
-das Verhalten in Notlagen,
-den Aufbewahrungsort und die Benützung der
+– die Benützung der Sauerstoffversorgungsanlagen,
+– das Rauchverbot,
+– das Verhalten in Notlagen,
+– den Aufbewahrungsort und die Benützung der
 Schwimmwesten,
-die Anordnung und die Benützung der Notausgänge,
-das Verbot der Benützung privater elektronischer
+– die Anordnung und die Benützung der Notausgänge,
+– das Verbot der Benützung privater elektronischer
 Geräte an Bord;
 
-e. einem genügenden Vorrat an elektrischen Schmelzsicherungen jeder
-im Luftfahrzeug verwendeten und im Fluge zugänglichen Art, wenigstens aber drei Stück von jeder Art.
-6.2.1.2
+e.
+
+einem genügenden Vorrat an elektrischen Schmelzsicherungen
+jeder im Luftfahrzeug verwendeten und im Fluge zugänglichen
+Art, wenigstens aber drei Stück von jeder Art.
 
 Bei Grossflugzeugen, die zur Beförderung von Fluggästen eingesetzt
 werden, muss die Türe zwischen Führer- und Fluggastraum vom Führerraum aus abgeschlossen werden können.
 
+27
+
+748.127.1
+
 6.2.2
+
+Luftfahrt
 
 Bordpapiere
 Zusätzlich zu den in Artikel 22 der Verordnung vom 18. September
@@ -1764,9 +1827,6 @@ Flugschreiber (Flight recorder)
 
 Grossflugzeuge mit Turbinentriebwerken müssen in Übereinstimmung
 mit den anerkannten internationalen Normen und Empfehlungen ausgerüstet sein mit:
-
-14
-
 a.
 
 einem Flugdatenschreiber (Flight data recorder);
@@ -1774,14 +1834,6 @@ einem Flugdatenschreiber (Flight data recorder);
 b.
 
 einem Gesprächsaufzeichner (Cockpit voice recorder).
-
-SR 748.215.1
-
-27
-
-748.127.1
-
-Luftfahrt
 
 Die Flugschreiber müssen geeignet sein, die Angaben aufzuzeichnen, die
 erlauben, nach einem Unfall oder Zwischenfall den Flugverlauf zu
@@ -1807,6 +1859,16 @@ Notrutschen und ähnliche Vorrichtungen
 Luftfahrzeuge, bei denen sich die Schwelle der Ausgänge mehr als 2 m
 über Boden befinden, müssen mit Notrutschen oder gleichwertigen Vorrichtungen ausgerüstet sein.
 
+14
+
+28
+
+SR 748.215.1
+
+748.127.1
+
+Betriebsregeln I
+
 6.3
 
 Zusätzliche Ausrüstung für Flüge über Wasser
@@ -1827,33 +1889,29 @@ betrieben werden und die sich nicht weiter als 50 Seemeilen
 
 b.
 
-Flügen von Luftfahrzeugen, die nur für den Abflug, den Anfangssteigflug und den Landeanflug über Wasser fliegen müssen
-oder die sich nicht weiter als die Gleitflugstrecke von einer Notlandemöglichkeit an Land entfernen.
+Flügen von Luftfahrzeugen, die nur für den Abflug, den
+Anfangssteigflug und den Landeanflug über Wasser fliegen
+müssen oder die sich nicht weiter als die Gleitflugstrecke von
+einer Notlandemöglichkeit an Land entfernen.
 
 Langstreckenflüge über Wasser
 In Luftfahrzeugen, die nach den Ziffern 5.3.2 und 5.3.3 betrieben werden
-und sich dabei weiter als 120 Minuten Reiseflug oder weiter als 400
-Seemeilen (NM) von einer Notlandemöglichkeit an Land entfernen, und
-in allen anderen Luftfahrzeugen, die sich mehr als 30 Minuten Reiseflug
-oder mehr als 100 Seemeilen (NM) von einer Notlandemöglichkeit an
-Land entfernen, ist zusätzlich zu der in Ziffer 6.3.1 vorgeschriebenen
-Ausrüstung folgende Seenotausrüstung mitzuführen:
+und sich dabei weiter als 120 Minuten Reiseflug oder weiter als
+400 Seemeilen (NM) von einer Notlandemöglichkeit an Land entfernen,
+und in allen anderen Luftfahrzeugen, die sich mehr als 30 Minuten
+Reiseflug oder mehr als 100 Seemeilen (NM) von einer Notlandemöglichkeit an Land entfernen, ist zusätzlich zu der in Ziffer 6.3.1 vorgeschriebenen Ausrüstung folgende Seenotausrüstung mitzuführen:
 a.
 
-28
-
-Rettungsboote, die für die Aufnahme aller mitgeführten Personen genügen. Die Boote sind so unterzubringen, dass sie in einem Notfall unverzüglich betriebsbereit gemacht werden können. Ferner müssen in den Booten, der Strecke entsprechend,
+Rettungsboote, die für die Aufnahme aller mitgeführten Personen genügen. Die Boote sind so unterzubringen, dass sie in
+einem Notfall unverzüglich betriebsbereit gemacht werden können. Ferner müssen in den Booten, der Strecke entsprechend,
 geeignete Lebensmittel, Sanitätsmaterial, Rettungsausrüstungen
 und pyrotechnische Signalgeräte mitgeführt werden;
-
-748.127.1
-
-Betriebsregeln I
 
 b.
 
 mindestens zwei geeignete tragbare, wassertaugliche und selbstschwimmende VHF-Notsender, die unabhängig vom Luftfahrzeug durch ungeschultes Personal betrieben werden können. Die
-Notsender sind so unterzubringen, dass sie in einem Notfall unverzüglich betriebsbereit gemacht werden können.
+Notsender sind so unterzubringen, dass sie in einem Notfall
+unverzüglich betriebsbereit gemacht werden können.
 
 6.3.3
 
@@ -1873,6 +1931,12 @@ Schwimmgürtel gelten nicht als gleichwertige Schwimmvorrichtungen.
 
 Für Kinder unter zwei Jahren sind besondere Schwimmwesten oder
 gleichwertige Schwimmvorrichtungen mitzuführen.
+
+29
+
+748.127.1
+
+Luftfahrt
 
 6.4
 
@@ -1923,13 +1987,8 @@ Luftfahrzeuge mit Druckkabine, mit denen Flüge in Höhen vorgesehen
 sind, in denen der atmosphärische Druck unter (Druckhöhe 25 000 ft)
 absinken kann, sind mit einer auffälligen Warnvorrichtung auszurüsten,
 die der Flugbesatzung einen gefährlichen Druckverlust anzeigt.
-29
-
-748.127.1
 
 6.6
-
-Luftfahrt
 
 Zusätzliche Ausrüstung für Flüge unter Vereisungsgefahr
 Luftfahrzeuge müssen für Flüge, bei denen Vereisung zu erwarten ist,
@@ -1942,9 +2001,13 @@ Zusätzliche Ausrüstung für IFR-Flüge
 6.7.1
 
 Luftfahrzeuge sind für IFR-Flüge auszurüsten mit:
+
+30
+
 a.
 
-einem Wendezeiger mit Libelle oder einem gleichwertigen Instrument;
+einem Wendezeiger mit Libelle oder einem gleichwertigen
+Instrument;
 
 b.
 
@@ -1958,6 +2021,10 @@ d.
 
 einem Instrument, das anzeigt, ob die Kreiselgeräte ordnungsgemäss angetrieben werden;
 
+748.127.1
+
+Betriebsregeln I
+
 e.
 
 zwei hochempfindlichen Druckhöhenmessern, wobei der in den
@@ -1966,7 +2033,8 @@ angerechnet werden kann;
 
 f.
 
-einem Instrument, das im Führerraum die Aussentemperatur anzeigt;
+einem Instrument, das im Führerraum die Aussentemperatur
+anzeigt;
 
 g.
 
@@ -1997,26 +2065,19 @@ einzubauen, dass die Piloten diese von ihren Arbeitsplätzen mit Blickrichtung n
 
 6.7.4
 
-Die unter Ziffer 6.7. 1, insbesondere die unter den Buchstaben a-c genannten Instrumente, können in einer Einheit zusammengefasst werden.
+Die unter Ziffer 6.7. 1, insbesondere die unter den Buchstaben a–c
+genannten Instrumente, können in einer Einheit zusammengefasst werden.
 
 6.7.5
 
-Alle Instrumente, insbesondere die unter Ziffer 6.7.1 Buchstaben a-c genannten, sind so einzubauen, dass bei normalem Betrieb und bei Ausfall
-eines Instrumentes die übrigen nicht beeinträchtigt werden.
-
-30
-
-748.127.1
-
-Betriebsregeln I
+Alle Instrumente, insbesondere die unter Ziffer 6.7.1 Buchstaben a–c
+genannten, sind so einzubauen, dass bei normalem Betrieb und bei
+Ausfall eines Instrumentes die übrigen nicht beeinträchtigt werden.
 
 6.8
 
 Zusätzliche Ausrüstung für Nachtflüge
 Luftfahrzeuge sind für Nachtflüge auszurüsten mit:
-
-6.9
-
 a.
 
 den in Ziffer 6.7 aufgeführten Instrumenten;
@@ -2042,9 +2103,22 @@ Beleuchtungsanlagen in den Fluggastabteilen;
 
 f.
 
-einer elektrischen, bordnetzunabhängigen Handlampe am Arbeitsplatz jedes Besatzungsmitgliedes;
+einer elektrischen, bordnetzunabhängigen
+Arbeitsplatz jedes Besatzungsmitgliedes;
+
+Handlampe
+
+am
+
+31
+
+748.127.1
+
+Luftfahrt
 
 g.
+
+6.9
 
 mit einem oder mehreren Zusammenstosswarnlichtern (Anticollision lights) entsprechend den anerkannten internationalen
 Normen und Empfehlungen.
@@ -2076,12 +2150,6 @@ b.
 
 jederzeit während des Fluges Wetterinformationen aufzunehmen;
 
-31
-
-748.127.1
-
-Luftfahrt
-
 c.
 
 jederzeit während des Fluges eine gegenseitige Funkverbindung
@@ -2101,15 +2169,23 @@ Bei Ausfall eines Teiles der Übermittlungsanlagen müssen die Bedingungen nach 
 Ausgenommen von den Anforderungen nach den Ziffern 7.1.1 und 7.1.2
 sind Luftfahrzeuge, die ausschliesslich für VFR-Flüge am Tage zugelassen sind.
 
+32
+
+Betriebsregeln I
+
+748.127.1
+
 7.2
 
 Streckennavigationsanlagen
 
 7.2.1
 
-Luftfahrzeuge, die nach Instrumentenflugregeln oder nach Sichtflugregeln auf Strecken eingesetzt werden, auf denen nicht anhand von Bodenmerkmalen navigiert werden kann, sind mit Navigationsanlagen auszurüsten, die gestatten, das Luftfahrzeug nach Betriebsflugplan und in
-Übereinstimmung mit den Anforderungen der Flugverkehrsleitstellen zu
-führen.
+Luftfahrzeuge, die nach Instrumentenflugregeln oder nach Sichtflugregeln auf Strecken eingesetzt werden, auf denen nicht anhand von
+Bodenmerkmalen navigiert werden kann, sind mit Navigationsanlagen
+auszurüsten, die gestatten, das Luftfahrzeug nach Betriebsflugplan und
+in Übereinstimmung mit den Anforderungen der Flugverkehrsleitstellen
+zu führen.
 
 7.2.2
 
@@ -2122,7 +2198,8 @@ Anflug- und Landenavigationsanlagen
 
 7.3.1
 
-Für Landungen unter Instrumentenflugbedingungen muss das Luftfahrzeug mit Navigationsanlagen ausgerüstet sein, um auf allen vorgesehenen Ziel- und Ausweichflugplätzen die Signale zu empfangen, die es gestatten, das Luftfahrzeug bis zu einem Punkt zu führen, von dem aus
+Für Landungen unter Instrumentenflugbedingungen muss das Luftfahrzeug mit Navigationsanlagen ausgerüstet sein, um auf allen vorgesehenen Ziel- und Ausweichflugplätzen die Signale zu empfangen, die es
+gestatten, das Luftfahrzeug bis zu einem Punkt zu führen, von dem aus
 eine Landung nach Sicht ausgeführt werden kann.
 
 7.3.2
@@ -2136,16 +2213,17 @@ unter Einhaltung der in Ziffer 7.3.1 festgelegten Bedingungen durchgeführt werd
 Zusätzliche Übermittlungs- und Navigationsanlagen
 Das BAZL kann je nach Einsatz und Streckenführung den Einbau weiterer Anlagen anordnen.
 
-32
-
-748.127.1
-
-Betriebsregeln I
-
 7.5
 
 Einbau der Übermittlungs- und Navigationsanlagen
-Sämtliche Anlagen müssen derart eingebaut sein, dass bei Ausfall irgendeiner Einheit der Betrieb der übrigen nicht beeinträchtigt wird.
+Sämtliche Anlagen müssen derart eingebaut sein, dass bei Ausfall
+irgendeiner Einheit der Betrieb der übrigen nicht beeinträchtigt wird.
+
+33
+
+748.127.1
+
+Luftfahrt
 
 8
 8.1
@@ -2201,20 +2279,21 @@ Das CAME hat den Anforderungen nach Anhang I Abschnitt A Unterabschnitt G der Ve
 19
 20
 
+34
+
 ABl. L 315 vom 28.11.2003, S.1; die Verordnung kann beim Bundesamt für Zivilluftfahrt, 3003 Bern, bezogen werden (www.aviation.admin.ch).
 Die jeweils aktuellste für die Schweiz anwendbare EG-Verordnung ist im Anhang zum
 Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über den Luftverkehr (SR 0.748.127.192.68) genannt.
 SR 748.215.1
-SR 748.127.4
+SR 748.127.4. Siehe heute: die V des UVEK über Luftfahrzeug-Instandhaltungsbehörde
+(VLIb).
 SR 748.127.2
 ABl. L 315 vom 28.11.2003, S.1; die Verordnung kann beim Bundesamt für Zivilluftfahrt, 3003 Bern, bezogen werden (www.aviation.admin.ch).
 
-33
+Betriebsregeln I
 
 748.127.1
-
-Luftfahrt
 
 9
 9.1
@@ -2275,7 +2354,8 @@ Flugzeit verantwortlich ist.
 
 9.2.2.2
 
-Der Kommandant kann die Führung des Luftfahrzeuges einem dazu befugten Piloten übertragen.
+Der Kommandant kann die Führung des Luftfahrzeuges einem dazu
+befugten Piloten übertragen.
 
 9.2.2.3
 
@@ -2283,13 +2363,13 @@ Bei einer erweiterten Flugbesatzung ist der Kommandant für die Zuteilung der Ar
 
 21
 
-34
-
 SR 748.225.1
+
+35
 
 748.127.1
 
-Betriebsregeln I
+Luftfahrt
 
 9.2.3
 
@@ -2346,6 +2426,9 @@ Der Flugbetriebsunternehmer hat im Trainingshandbuch oder anderen
 zum Betriebsreglement gehörenden Unterlagen ein theoretisches und
 fliegerisches Trainingsprogramm festzulegen. Das Programm umfasst
 insbesondere:
+
+36
+
 a.
 
 Flugverfahren;
@@ -2377,11 +2460,10 @@ drillmässiges Üben der Notverfahren;
 h.
 
 drillmässiges Üben der Rettungsverfahren;
-35
 
 748.127.1
 
-Luftfahrt
+Betriebsregeln I
 
 i.
 
@@ -2391,8 +2473,10 @@ bei widerrechtlichen Handlungen an Bord.
 9.4.3
 
 Der Flugbetriebsunternehmer ist dafür verantwortlich, dass sich jedes
-Flugbesatzungsmitglied wenigstens einmal im Kalenderjahr und in Abständen von höchstens 16 Monaten diesem Training unterzieht. Dabei
-sind alle Luftfahrzeugmuster zu berücksichtigen, auf denen das Flugbesatzungsmitglied eingesetzt wird. Luftfahrzeugmuster, die im Führerausweis in einem zusammenfassenden Eintrag enthalten sind, sowie einmotorige Flugzeugmuster mit Kolbenmotoren bis zu einem höchstzulässigen Abfluggewicht von 2500 kg, gelten als ein Muster.
+Flugbesatzungsmitglied wenigstens einmal im Kalenderjahr und in
+Abständen von höchstens 16 Monaten diesem Training unterzieht. Dabei
+sind alle Luftfahrzeugmuster zu berücksichtigen, auf denen das Flugbesatzungsmitglied eingesetzt wird. Luftfahrzeugmuster, die im Führerausweis in einem zusammenfassenden Eintrag enthalten sind, sowie
+einmotorige Flugzeugmuster mit Kolbenmotoren bis zu einem höchstzulässigen Abfluggewicht von 2500 kg, gelten als ein Muster.
 
 9.4.4
 
@@ -2401,8 +2485,10 @@ nach einem Prüfungsprogramm, das in einem theoretischen und fliegerischen Teil 
 Sachgebiete umfassen muss, durchzuführen und im Trainingshandbuch
 oder anderen zum Betriebsreglement gehörenden Unterlagen zu regeln.
 Ein Flugbesatzungsmitglied, das auf verschiedenen Luftfahrzeugmustern
-eingesetzt wird, muss die betriebsinterne Prüfung auf jedem Muster wenigstens einmal innert 20 Monaten bestehen. Luftfahrzeugmuster, die im
-Führerausweis in einem zusammenfassenden Eintrag enthalten sind, sowie einmotorige Flugzeugmuster mit Kolbenmotoren bis zu einem
+eingesetzt wird, muss die betriebsinterne Prüfung auf jedem Muster
+wenigstens einmal innert 20 Monaten bestehen. Luftfahrzeugmuster, die
+im Führerausweis in einem zusammenfassenden Eintrag enthalten sind,
+sowie einmotorige Flugzeugmuster mit Kolbenmotoren bis zu einem
 höchstzulässigen Abfluggewicht von 2500 kg, gelten als ein Muster.
 
 9.4.5
@@ -2428,11 +2514,11 @@ Flüge mit Fluggästen an Bord
 Der Flugbetriebsunternehmer ist dafür verantwortlich, dass auf Flügen,
 bei denen Notlagen simuliert werden, keine Fluggäste befördert werden.
 
-36
-
-Betriebsregeln I
+37
 
 748.127.1
+
+Luftfahrt
 
 9.6
 
@@ -2461,7 +2547,8 @@ eingesetzt werden, für welche sie ausgebildet und geprüft worden sind.
 
 Flugerfahrung des Kommandanten
 Der Flugbetriebsunternehmer ist dafür verantwortlich, dass als Kommandanten auf VFR- und IFR-Flügen nur Piloten eingesetzt werden, die
-auf dem betreffenden Luftfahrzeugmuster in den letzten 90 Tagen wenigstens drei Starte und drei Landungen ausgeführt haben. Luftfahrzeugmuster, die im Führerausweis in einem zusammenfassenden Eintrag
+auf dem betreffenden Luftfahrzeugmuster in den letzten 90 Tagen
+wenigstens drei Starte und drei Landungen ausgeführt haben. Luftfahrzeugmuster, die im Führerausweis in einem zusammenfassenden Eintrag
 enthalten sind, sowie einmotorige Flugzeugmuster mit Kolbenmotoren
 bis zu einem höchstzulässigen Abfluggewicht von 2500 kg, gelten als
 ein Muster.
@@ -2492,11 +2579,11 @@ Bevor ein Kommandant erstmals auf einer bestimmten Strecke eingesetzt wird, hat 
 der Pilot entweder über ausreichende Kenntnisse verfügt oder die nötigen Unterlagen besitzt, die es ihm erlauben, sich innert nützlicher Frist
 ausreichende Kenntnisse zu verschaffen über:
 
-37
+38
 
 748.127.1
 
-Luftfahrt
+Betriebsregeln I
 
 a.
 
@@ -2558,8 +2645,6 @@ Ausnahmen von dieser Vorschrift sind gestattet, sofern entweder
 
 9.6.4.3.3
 
-38
-
 a.
 
 der Anflug nicht über schwieriges Gelände führt und die Navigations- und Anflugverfahren gleich oder ähnlich sind wie diejenigen, mit denen der Kommandant vertraut ist, oder
@@ -2567,7 +2652,8 @@ der Anflug nicht über schwieriges Gelände führt und die Navigations- und Anfl
 b.
 
 die Flugplatzwettermindestbedingungen mit einem vom BAZL
-genehmigten Zuschlag erhöht werden, ausgenommen, wenn damit gerechnet werden kann, dass Anflug und Landung unter
+genehmigten Zuschlag erhöht werden, ausgenommen, wenn
+damit gerechnet werden kann, dass Anflug und Landung unter
 Sichtflugbedingungen erfolgen werden, oder
 
 c.
@@ -2584,11 +2670,13 @@ Für den Einsatz auf regelmässig beflogenen Luftverkehrslinien hat der
 Kommandant für diejenigen Strecken oder Teile davon, auf denen ausschliesslich nach Bodenmerkmalen navigiert werden muss, in jedem Fall
 einen Einführungsflug als Flugbesatzungsmitglied oder Beobachter auszuführen.
 
-Betriebsregeln I
+39
+
+748.127.1
 
 9.6.4.4
 
-748.127.1
+Luftfahrt
 
 Gültigkeit der Streckenbefähigung
 Der Befähigungsnachweis zum Einsatz als Kommandant ist zwölf Monate gültig, vom Tage an gerechnet, an dem der Pilot letztmals als Flugbesatzungsmitglied, Prüfpilot oder Beobachter auf der betreffenden
@@ -2621,7 +2709,8 @@ IFR-Kontrollflug (Proficiency check)
 Der Flugbetriebsunternehmer hat dafür zu sorgen, dass die Piloten, die
 im Instrumentenflug eingesetzt werden, durch das BAZL überprüft
 werden. Der Pilot hat den Nachweis zu erbringen, dass er die Führung
-des Luftfahrzeuges im Instrumentenflug sowie die Notverfahren beherrscht. Das BAZL kann gestatten, dass der Kontrollflug ganz oder
+des Luftfahrzeuges im Instrumentenflug sowie die Notverfahren
+beherrscht. Das BAZL kann gestatten, dass der Kontrollflug ganz oder
 teilweise unter Verwendung eines geeigneten, von ihm anerkannten
 Übungsgerätes durchgeführt wird.
 
@@ -2653,11 +2742,11 @@ Flugsbetriebsunternehmers anerkannt hat.
 Der Flugbetriebsunternehmer hat die Prüfungsergebnisse dem BAZL
 mitzuteilen. Die Prüfungsunterlagen sind während der Dauer des Anstellungsverhältnisses und nach dessen Auflösung noch fünf Jahre aufzubewahren oder dem BAZL zu übergeben.
 
-39
+40
 
 748.127.1
 
-Luftfahrt
+Betriebsregeln I
 
 9.7.7
 
@@ -2694,15 +2783,14 @@ Die Pflichten des Flugdienstberaters sind im FOM zu regeln und umfassen insbeson
 
 22
 
-40
-
 a.
 
 Beschaffung der Unterlagen für den Flug;
 
 b.
 
-Aufstellung und Unterzeichnung des Flugplanes und des Betriebsflugplanes;
+Aufstellung und Unterzeichnung des Flugplanes und des
+Betriebsflugplanes;
 
 c.
 
@@ -2723,12 +2811,14 @@ in Notfällen Einleitung der im FOM festgelegten Verfahren.
 
 SR 748.222.1
 
-748.127.1
+41
 
-Betriebsregeln I
+748.127.1
 
 11
 11.1
+
+Luftfahrt
 
 Handbücher und Verzeichnisse
 Flugbetriebshandbuch (FOM)
@@ -2757,7 +2847,8 @@ Strekken und ein Verfahren zur Ermittlung der Mindestflughöhen für nicht regel
 f.
 
 die Wettermindestbedingungen für jeden regelmässig benützten
-Start-, Ziel- und Ausweichflugplatz und ein Verfahren zur Ermittlung der Wettermindestbedingungen für nicht regelmässig
+Start-, Ziel- und Ausweichflugplatz und ein Verfahren zur
+Ermittlung der Wettermindestbedingungen für nicht regelmässig
 benützte Start-, Ziel- und Ausweichflugplätze;
 
 g.
@@ -2785,10 +2876,14 @@ l.
 die für den Flug benötigten Streckenunterlagen (Route guide);
 
 m. die Bedingungen, unter denen Sauerstoff zu verwenden ist;
+
+42
+
 n.
 
-das Verhalten des Kommandanten bei Wahrnehmung eines Unfalles, in Übereinstimmung mit den internationalen Normen und
-Empfehlungen;
+das Verhalten des Kommandanten bei Wahrnehmung eines
+Unfalles, in Übereinstimmung mit den internationalen Normen
+und Empfehlungen;
 
 o.
 
@@ -2808,11 +2903,9 @@ die Sicherheitsvorschriften für die Betankung der Luftfahrzeuge
 während des Ein- und Aussteigens von Fluggästen sowie mit
 Fluggästen an Bord;
 
-41
-
 748.127.1
 
-Luftfahrt
+Betriebsregeln I
 
 s.
 
@@ -2839,7 +2932,7 @@ Das CAME hat den Anforderungen nach Anhang I Abschnitt A Unterabschnitt G der Ve
 11.3
 
 Flugreisebuch (Journey log book)
-...
+…
 
 11.4
 
@@ -2871,17 +2964,18 @@ die Mitglieder der Kabinenbesatzung festzulegen.
 
 23
 
-42
-
 ABl. L 315 vom 28.11.2003, S.1; die Verordnung kann beim Bundesamt für Zivilluftfahrt, 3003 Bern, bezogen werden (www.aviation.admin.ch).
+
+43
 
 748.127.1
 
-Betriebsregeln I
+Luftfahrt
 
 12.1.4
 
-Der Flugbetriebsunternehmer darf nur solche Kabinenbesatzungsmitglieder einsetzen, die auf der von BAZL genehmigten Liste der Kabinenbesatzungen aufgeführt sind.
+Der Flugbetriebsunternehmer darf nur solche Kabinenbesatzungsmitglieder einsetzen, die auf der von BAZL genehmigten Liste der
+Kabinenbesatzungen aufgeführt sind.
 
 12.2
 
@@ -2904,7 +2998,9 @@ Training
 
 12.3.2.1
 
-Jedes Kabinenbesatzungsmitglied muss sich einmal im Kalenderjahr einem Training unterziehen, das insbesondere die in Ziffer 12.3.3.2 genannten Sachgebiete umfasst.
+Jedes Kabinenbesatzungsmitglied muss sich einmal im Kalenderjahr
+einem Training unterziehen, das insbesondere die in Ziffer 12.3.3.2
+genannten Sachgebiete umfasst.
 
 12.3.2.2
 
@@ -2927,6 +3023,9 @@ Die Ausbildungs-, Prüfungs- und Trainingsprogramme sind vom Flugbetriebsunterne
 12.3.3.2
 
 Die Programme umfassen insbesondere:
+
+44
+
 a.
 
 allgemeine Obliegenheiten des Kabinenpersonals in Notfällen;
@@ -2949,11 +3048,9 @@ e.
 Betreuung der Fluggäste in Luftfahrzeugen ohne Druckkabine in
 Höhen von 10 000 ft und mehr;
 
-43
-
 748.127.1
 
-Luftfahrt
+Betriebsregeln I
 
 f.
 
@@ -3026,11 +3123,11 @@ Schlussbestimmung zur Änderung vom 20. Juli 2007
 Die Flugbetriebsunternehmer haben bis zum 31. Dezember 2007 ihren
 Betrieb der Änderung vom 1. August 2007 dieser Verordnung anzupassen.
 
-44
-
-Betriebsregeln I
+45
 
 748.127.1
+
+Luftfahrt
 
 13.2.2
 
@@ -3056,13 +3153,7 @@ bleibt das bisherige anwendbar.
 24
 25
 
-AS 1975 2196
-AS 1992 1366
-
-45
-
-748.127.1
-
 46
 
-Luftfahrt
+AS 1975 2196
+AS 1992 1366
