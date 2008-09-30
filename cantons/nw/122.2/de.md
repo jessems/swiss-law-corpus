@@ -1,204 +1,136 @@
 ---
 jurisdiction: "NW"
 number: "122.2"
-title: "Einführungsverordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer"
+title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68326/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/68328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13329"
 format: "pdf"
 ---
 
-122.2 Einführungsverordnung zum Bundesgesetz über Aufenthalt und Niederlassung
-der Ausländer (Ausländerkontrollverordnung)
-vom 25. September 1996 1
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 25 Abs. 3 des Bundesgesetzes über Aufenthalt und
-Niederlassung der Ausländer vom 26. März 1931 (ANAG) 2 ,
+122.2 Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
+sowie zum Asylgesetz (EG zum Ausländerrecht)
+vom 25. Juni 2008 1
+Der Landrat von Nidwalden,
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 16. Dezember 2005 über die
+Ausländerinnen und Ausländer (AuG) 2 und des Asylgesetzes vom 26. Juni 1998 (AsylG) 3 ,
 beschliesst:
 I.
 
 ORGANISATION UND ZUSTÄNDIGKEITEN
 
-§ 1
+Art. 1
 
-Direktion
+Kanton
 
-Die zuständige Direktion übt unter dem Vorbehalt der Befugnisse des Bundes die Leitung und die Aufsicht über den
-Vollzug der Bundesgesetzgebung über Aufenthalt und Niederlassung der Ausländer aus.
-§ 2
+Der Kanton vollzieht unter Vorbehalt der Zuständigkeiten des Bundes das Ausländerrecht, soweit die Gesetzgebung den
+Vollzug nicht den Gemeinden überträgt.
+Art. 2
 
-Fremdenpolizei
+Gemeinden
 
-1 Die Fremdenpolizei ist die kantonale Fremdenpolizeibehörde im Sinne von Art. 15 ANAG.
-2 Die Fremdenpolizei hat die dem Kanton obliegenden Aufgaben im Sinne der Bundesgesetzgebung über Aufenthalt
-und Niederlassung der Ausländer zu vollziehen; sie hat alle Massnahmen zum Vollzug der eidgenössischen und
-kantonalen Gesetzgebung über Aufenthalt und Niederlassung der Ausländer anzuordnen, die nicht andern Organen
-übertragen sind.
-3 Sie ist insbesondere zuständig für:
-
+Die Gemeinden erbringen die ihnen durch die Gesetzgebung übertragenen Aufgaben, insbesondere:
 1.
 
-die Erteilung und den Widerruf von Bewilligungen betreffend Aufenthalt oder Niederlassung (Art. 4 und 9 ANAG);
+sorgen sie in Zusammenarbeit mit dem Kanton und geeigneten Stellen für die Integration ihrer ausländischen
+Bevölkerung;
 
 2.
 
-die Ausweisung (Art. 10 ANAG);
-
-3.
-
-die Wegweisung (Art. 12 ANAG);
-
-4.
-
-die Anordnung der Vorbereitungshaft (Art. 13a ANAG);
-
-5.
-
-die Anordnung und Verlängerung der Ausschaffungshaft (Art. 13b ANAG);
-
-6.
-
-die Überprüfung der Haft von Amtes wegen (Art. 13c Abs. 5 lit. a ANAG);
-
-7.
-
-die Anordnung der Ein- oder Ausgrenzung (Art. 13e ANAG);
-
-8.
-
-die Ausschaffung (Art. 14 Abs. 1 ANAG);
-
-9.
-
-die Durchsuchung von Personen und Sachen (Art. 14 Abs. 3 ANAG);
-
-10.
-
-die Beantragung und Verlängerung der vorläufigen Aufnahme (Art. 14b Abs. 1 und Art. 14c Abs. 1 ANAG).
-
-§ 3
-
-Kantonspolizei
-
-1 Die Kantonspolizei hat die Aufgaben der Ortspolizei im Sinne von Art. 2 Abs. 2 ANAG zu erfüllen.
-2 Die Kantonspolizei führt im Auftrag der Fremdenpolizei oder des Verwaltungsgerichtspräsidiums Abklärungen sowie
-Durchsuchungen im Sinne von Art. 14 Abs. 3 und 4 ANAG durch. Sie vollzieht die von der Fremdenpolizei verfügten
-Verhaftungen und Ausschaffungen.
-3 Die Kantonspolizei kann bei Haftverfahren von der Fremdenpolizei zu Sicherheitszwecken und zur Unterstützung
-beigezogen werden.
-4 Die Kantonspolizei meldet der Fremdenpolizei alle Tatsachen, die den fremdenpolizeilichen Vorschriften
-zuwiderlaufen; sie stellt insbesondere die einschlägigen Polizeirapporte der Fremdenpolizei zu.
-
-§ 4
-
-Verwaltungsgerichtspräsidium
-
-1 Das Verwaltungsgerichtspräsidium als Einzelrichter oder Einzelrichterin beziehungsweise die Stellvertretung ist
-zuständig zur richterlichen Anordnung oder Überprüfung von Zwangsmassnahmen im Sinne des ANAG.
-2 Das Verwaltungsgerichtspräsidium ist insbesondere zuständig für:
-
-1.
-
-die Überprüfung der Rechtmässigkeit und der Angemessenheit der Vorbereitungs- und der Ausschaffungshaft (Art.
-13c ANAG);
-
-2.
-
-die Zustimmung zur Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG);
-
-3.
-
-die Beurteilung eines Haftentlassungsgesuches während der Dauer der Vorbereitungs- oder der Ausschaffungshaft
-(Art. 13c Abs. 4 ANAG);
-
-4.
-
-den Entscheid über Beschwerden betreffend die Anordnung der Ein- oder Ausgrenzung (Art. 13e Abs. 3 ANAG);
-
-5.
-
-die Anordnung der Durchsuchung einer Wohnung oder anderer Räume (Art. 14 Abs. 4 ANAG);
-
-6.
-
-die Erfüllung der weiteren Aufgaben im Sinne des ANAG, die durch eine richterliche Behörde ausgeübt werden
-müssen.
+gewährleisten sie die Sozialhilfe an Personen, die gestützt auf das Ausländer- oder das Asylrecht Wohnsitz in der
+Gemeinde haben, soweit dafür nicht der Kanton aufkommt (Art. 48 Sozialhilfegesetz 4 ).
 
 II.
 
-VERFAHREN
+INTEGRATION
 
-§ 5
+Art. 3
 
-Einreichung der Gesuche
+Ansprechstelle für Integrationsfragen
 
-1 Gesuche für eine Anwesenheitsbewilligung sind gemäss Art. 2 Abs. 1 ANAG binnen der vorgeschriebenen Frist bei
-der Fremdenpolizei einzureichen.
-2 Erwerbstätige haben vorgängig beim Arbeitsamt das Gesuch betreffend einer Bewilligung gemäss der kantonalen
+1 Die kantonale Ansprechstelle für Integrationsfragen gemäss Art. 57 AuG 2 koordiniert die kommunalen und
 
-Gastarbeiterverordnung 3 einzureichen.
-3 Heimatliche Ausweispapiere sowie ein allenfalls vorhandener Ausländerausweis sind der Fremdenpolizei vorzulegen.
-Nach Regelung des Aufenthaltes sind die Ausweispapiere umgehend zurückzugeben; sie sind nicht zu hinterlegen.
+kantonalen Integrationsmassnahmen, insbesondere in den Bereichen Schule, Berufsbildung, Sozialdienste und
+Gesundheitswesen.
+2 Sie vertritt den Kanton in regionalen und nationalen Fachgremien.
 
-§ 6
+Art. 4
 
-Einreise zum Stellenantritt
+Information
 
-Bei der Einreise zum Stellenantritt sind die Vorschriften des Bundesratsbeschlusses über die Zusicherung der
-Aufenthaltsbewilligung zum Stellenantritt 4 zu beachten.
-§ 7
+1 Der Kanton informiert die Bevölkerung über die Migrationspolitik und die besondere Situation der ausländischen
+Bevölkerung im Kanton.
+2 Die Gemeinden informieren Ausländerinnen und Ausländer über das Leben in der Schweiz, über ihre Rechte und
+Pflichten und über Integrationsangebote. Sie werden dabei von der Ansprechstelle für Integrationsfragen unterstützt.
 
-Orts- und Wohnungswechsel
+Art. 5
 
-Der Orts- und Wohnungswechsel innerhalb des Kantons ist binnen acht Tagen der Fremdenpolizei zu melden.
-§ 8
+Integrationsprojekte
+1. allgemein
 
-Erneuerung der fremdenpolizeilichen Bewilligung
+1 Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer, indem sie Projekte im Sinne von
+Art. 53 AuG 2 mit Beiträgen unterstützen oder selber durchführen.
+2 Der Kanton fördert Projekte von kantonaler Bedeutung. Die politischen Gemeinden sind für Integrationsangebote von
+kommunaler Bedeutung zuständig. Die Schulgemeinden fördern oder realisieren Projekte im Bereich der Schule. Sie
+werden dabei von der Ansprechstelle für Integrationsfragen unterstützt.
 
-1 Das schriftliche Gesuch um Erneuerung der Bewilligung ist zusammen mit dem Ausländerausweis spätestens 14
-Tage vor dem Ablauf der Aufenthaltsbewilligung oder der Kontrollfrist für Niedergelassene bei der Fremdenpolizei
-einzureichen.
-2 Besteht ein Arbeits- oder Angestelltenverhältnis, hat die Arbeitgeberseite das Gesuch zu stellen oder zu bestätigen.
+Art. 6
 
-§ 9
+2. für besondere Gruppen
 
-Abmeldung
+1 Der Kanton:
 
-Die Abmeldung bei der Fremdenpolizei bei Aufgabe des Wohnsitzes im Kanton hat spätestens am Tage des Wegzuges
-zu erfolgen.
-§ 10
+1.
 
-Meldepflicht der Zivilstandsämter und der Strafbehörden
+organisiert Bildungs- und Beschäftigungsprogramme für Asylsuchende;
 
-1 Die Meldepflicht an die Fremdenpolizei im Zivilstandswesen richtet sich nach der Einführungsgesetzgebung zum
-Zivilgesetzbuch. Die für die Eintragung notwendigen Belege können auf Verlangen an die kantonale Fremdenpolizei in
-Kopie weitergeleitet werden. 12
-2 Die kantonalen Strafbehörden orientieren die Fremdenpolizei über rechtskräftige Strafbefehle und Strafurteile gegen
-erwachsene ausländische Personen.
+2.
 
-§ 11
+stellt für vorläufig Aufgenommene und Flüchtlinge Programme zur Förderung ihrer beruflichen und sprachlichen
+Integration zur Verfügung.
+2 Die Kosten dieser Programme werden vom Kanton getragen.
 
-Gebühren
-
-Der Regierungsrat setzt im Rahmen der bundesrechtlichen Vorschriften 5 die Gebühren in einem Gebührentarif 6 fest.
 III.
-§ 12
 
-ZWANGSMASSNAHMEN IM AUSLÄNDERRECHT
-Verfügungen
+SOZIALHILFE UND NOTHILFE
 
-1 Die Fremdenpolizei erlässt die Verfügungen über die Ein- oder Ausgrenzung sowie die Vorbereitungs- und
-Ausschaffungshaft.
-2 Sie ordnet diese Massnahmen erst an, wenn mildere Vorkehren nicht ausreichen; ihre Dauer ist auf das notwendige
+Art. 7
 
-Mindestmass zu beschränken.
-§ 13
+Anspruch
+
+1 Die persönliche und wirtschaftliche Sozialhilfe richtet sich nach der kantonalen Sozialhilfegesetzgebung 4 sowie
+
+nach Art. 86 AuG 2 und Art. 80 ff. AsylG 3 .
+2 Der Regierungsrat erlässt besondere Vorschriften, die von der Sozialhilfegesetzgebung abweichen können, über Art
+und Umfang:
+
+1.
+
+der wirtschaftlichen Sozialhilfe an Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig
+aufgenommene Personen;
+
+2.
+
+der Nothilfe an Personen, die gestützt auf Bundesrecht nur Nothilfe erhalten beziehungsweise von der Sozialhilfe
+ausgeschlossen werden können.
+
+IV.
+
+ZWANGSMASSNAHMEN
+
+Art. 8
+
+Einzelrichterin oder Einzelrichter für Zwangsmassnahmen
+
+Einzelrichterin oder Einzelrichter für die richterliche Anordnung oder Überprüfung von Zwangsmassnahmen im Sinne des
+AuG 2 ist das Verwaltungsgerichtspräsidium beziehungsweise dessen Stellvertretung.
+Art. 9
 
 Hafteröffnung
 
-1 Die Fremdenpolizei hat die inhaftierte Person in einer ihr verständlichen Sprache, nötigenfalls unter Beizug eines
-Dolmetschers:
+1 Die inhaftierte Person ist in einer ihr verständlichen Sprache, nötigenfalls unter Beizug einer Dolmetscherin oder
+eines Dolmetschers:
 
 1.
 
@@ -219,8 +151,7 @@ beizuziehen;
 
 5.
 
-anzufragen, ob eine Person in der Schweiz über die Inhaftierung benachrichtigt werden soll und diese umgehend
-zu benachrichtigen;
+anzufragen, ob eine Person in der Schweiz über die Inhaftierung benachrichtigt werden soll;
 
 6.
 
@@ -229,74 +160,61 @@ zu benachrichtigen;
 7.
 
 über die Umstände des Haftvollzuges zu orientieren.
-2 Die Fremdenpolizei führt über die Orientierung und Befragung ein Protokoll; § 156 und § 157 der Zivilprozessordnung
+2 Es ist ein Protokoll zu führen, welches von der inhaftierten Person zu unterzeichnen ist.
+3 Die anordnende Instanz überweist die Haftakten sofort der Einzelrichterin oder dem Einzelrichter.
 
-7 sind sinngemäss anwendbar.
+Art. 10
 
-§ 14
+Haftüberprüfung
+1. mündliche Gerichtsverhandlung
 
-Benachrichtigung
-
-1 Die Fremdenpolizei meldet den zuständigen Bundesbehörden unverzüglich die angeordnete Vorbereitungs- und
-Ausschaffungshaft sowie die Anordnung einer Ein- oder Ausgrenzung (Art. 13a, 13b und 13c ANAG).
-2 Die Fremdenpolizei überweist die Haftakten sofort dem Verwaltungsgerichtspräsidium.
-
-§ 15
-
-Vorbereitung der mündlichen Gerichtsverhandlung
-
-1 Der Richter oder die Richterin bestimmt unverzüglich den Termin für die mündliche Gerichtsverhandlung, erlässt die
-Vorladung und bietet, soweit erforderlich, einen Dolmetscher auf.
-2 Die Fremdenpolizei ist zur mündlichen Gerichtsverhandlung einzuladen.
-3 Akteneinsicht wird auf Verlangen gewährt; in der Vorladung ist darauf hinzuweisen.
-
-§ 16
-
-Mündliche Gerichtsverhandlung
-
-1 Die inhaftierte Person hat an der Verhandlung zu erscheinen; für die Zuführung ist die Kantonspolizei zuständig.
-2 Der inhaftierten Person, ihrem allfälligen Rechtsbeistand und der Fremdenpolizei ist Gelegenheit zu geben, sich
+1 Die Einzelrichterin oder der Einzelrichter bestimmt unverzüglich den Termin für die mündliche Gerichtsverhandlung,
+erlässt die Vorladung und bietet nötigenfalls eine Dolmetscherin oder einen Dolmetscher auf.
+2 Akteneinsicht wird auf Verlangen gewährt; in der Vorladung ist darauf hinzuweisen.
+3 Der inhaftierten Person, ihrem allfälligen Rechtsbeistand und der anordnenden Instanz ist Gelegenheit zu geben, sich
 zu äussern.
 
-§ 17
+Art. 11
 
-Entscheidgrundlagen
+2. Entscheidgrundlagen
 
-Die Entscheidung erfolgt aufgrund der Akten und der Vorbringen; die erforderlichen Massnahmen zur Feststellung des
+Der Entscheid erfolgt aufgrund der Akten und der Vorbringen; die erforderlichen Massnahmen zur Feststellung des
 Sachverhalts sind von Amtes wegen zu treffen.
-§ 18
+Art. 12
 
-Entscheid und Eröffnung
+3. Entscheid und Eröffnung
 
-1 Der Entscheid ist in der Regel unmittelbar nach der mündlichen Verhandlung zu fällen. Er wird den
-Verfahrensbeteiligten im Anschluss an die Verhandlung nach Möglichkeit mündlich eröffnet.
-2 Der Entscheid wird den Verfahrensbeteiligten umgehend schriftlich und begründet zugestellt.
+1 Der Entscheid ist den Verfahrensbeteiligten in der Regel unmittelbar im Anschluss an die Verhandlung mündlich zu
+eröffnen.
+2 Er wird den Verfahrensbeteiligten umgehend schriftlich und begründet zugestellt.
 3 Im Entscheid ist auf das Recht, ein Haftentlassungsgesuch zu stellen, aufmerksam zu machen.
 
-§ 19
+Art. 13
 
-Verlängerung der Ausschaffungshaft
+Haftverlängerung
 
-1 Beabsichtigt die Fremdenpolizei eine Haftverlängerung nach Art. 13b Abs. 2 ANAG, hört sie dazu die inhaftierte
-Person an und erstellt darüber ein Protokoll. Der Antrag auf Zustimmung ist zusammen mit dem Anhörungsprotokoll
-spätestens vier Arbeitstage vor Ablauf der bereits bewilligten Haft dem Verwaltungsgerichtspräsidium einzureichen.
-2 Die inhaftierte Person kann auf eine Teilnahme an der Verhandlung über die Haftverlängerung verzichten. Der
+1 Vor der Verlängerung der Ausschaffungshaft nach Art. 73 Abs. 3 AuG 2 oder der Durchsetzungshaft nach Art. 78
+
+Abs. 2 AuG 2 ist die inhaftierte Person anzuhören. Es ist ein Protokoll zu erstellen.
+2 Der Antrag auf Zustimmung ist zusammen mit dem Anhörungsprotokoll spätestens vier Arbeitstage vor Ablauf der
+bereits bewilligten Haft der Einzelrichterin oder dem Einzelrichter einzureichen.
+3 Die inhaftierte Person kann auf eine Teilnahme an der Verhandlung über die Haftverlängerung verzichten. Der
 Verzicht ist im Anhörungsprotokoll festzuhalten.
+4 Die Vorschriften der Art. 9–12 finden sinngemäss Anwendung.
 
-3 Die Vorschriften der Paragraphen 13-16 finden sinngemäss Anwendung.
-
-§ 20
+Art. 14
 
 Haftvollzug
 1. Grundsatz
 
-1 Beim Vollzug der Vorbereitungs- und Ausschaffungshaft ist die Menschenwürde der inhaftierten Person zu wahren.
+1 Beim Vollzug der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft ist die Menschenwürde der inhaftierten
+Person zu wahren.
 2 Die Persönlichkeitsrechte der inhaftierten Person dürfen nur soweit beschränkt werden, als es der Zweck der Haft
 und die Aufrechterhaltung des Betriebes der Haftanstalt erfordern.
-3 Die Haft wird nach Art. 13d ANAG 2 und sinngemäss nach den Vorschriften des kantonalen Gefängnisgesetzes
+3 Die Haft wird nach Art. 81 AuG 2 und sinngemäss nach den Vorschriften des kantonalen Gefängnisgesetzes 5
 
-vollzogen. 13
-§ 21
+vollzogen.
+Art. 15
 
 2. Rechte der inhaftierten Person
 
@@ -304,11 +222,11 @@ vollzogen. 13
 
 1.
 
-unbeschränkt Besuch empfangen;
+ohne Einschränkungen Besuch empfangen;
 
 2.
 
-unbeschränkt telefonieren;
+auf eigene Kosten unbeschränkt telefonieren;
 
 3.
 
@@ -317,92 +235,106 @@ unbeschränkt Briefe empfangen und Briefe versenden;
 4.
 
 sich im Freien aufhalten.
-2 Die inhaftierte Person ist nicht zur Arbeit verpflichtet.
+2 Sie ist nicht zur Arbeit verpflichtet.
 
-§ 22
+Art. 16
 
 Haftentlassungsgesuch
 
-1 Sofern die Fremdenpolizei auf ein Haftentlassungsgesuch hin die inhaftierte Person nicht entlässt, hat sie das
-Gesuch mit ihrer Stellungnahme unverzüglich dem Verwaltungsgerichtspräsidium zu überweisen.
-2 Die Fremdenpolizei kann an der mündlichen Verhandlung teilnehmen und Anträge stellen.
-3 Im übrigen finden die Paragraphen 13-17 sinngemäss Anwendung.
-4 Bei einem negativen Entscheid ist die inhaftierte Person auf die Möglichkeit eines weiteren Haftentlassungsgesuchs
-aufmerksam zu machen.
-
-IV.
-
-RECHTSPFLEGE
-
-1.
-
-Verwaltungsrechtspflege
-
-§ 23
-
-Rechtsmittel
-
-1 Verfügungen der Fremdenpolizei können unter Vorbehalt der Verfügungen gemäss § 2 Abs. 3 Ziff. 4, 5 und 7 binnen
-20 Tagen nach erfolgter Zustellung schriftlich und begründet bei der zuständigen Direktion angefochten werden.
-2 Entscheide der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet
-beim Verwaltungsgericht angefochten werden.
-3 Verfügungen der Fremdenpolizei gemäss § 2 Abs. 3 Ziff. 7 können binnen 20 Tagen nach erfolgter Zustellung
-schriftlich und begründet beim Verwaltungsgerichtspräsidium mit Beschwerde angefochten werden.
-4 Verfügungen und Entscheide des Verwaltungsgerichtspräsidiums als Einzelrichter oder Einzelrichterin gemäss § 4
-sind unter Vorbehalt der Verwaltungsgerichtsbeschwerde an das Bundesgericht endgültig.
-
-§ 24
-
-Aufschiebende Wirkung
-
-Die Rechtsmittel haben keine aufschiebende Wirkung, sofern ihr diese durch die jeweilige Rechtsmittelinstanz oder
-dessen Präsidium nicht gewährt wird.
-§ 25
-
-Ergänzende Bestimmungen
-
-Das Verfahren richtet sich im übrigen nach den Vorschriften der Verwaltungsrechtspflegeverordnung 9 .
-2.
-
-Strafrechtspflege
-
-§ 26
-
-Strafverfolgung, Verzeigung
-
-1 Widerhandlungen gegen fremdenpolizeiliche Vorschriften werden nach Art. 23-24 ANAG verfolgt.
-
-2 Die Strafverfolgung von Widerhandlungen gegen die Bestimmungen der Bundesgesetzgebung über Aufenthalt und
-Niederlassung der Ausländer obliegt den ordentlichen Strafverfolgungsbehörden.
-3 Die Fremdenpolizeibehörden sind zur Erstattung einer Strafanzeige verpflichtet, sofern die Widerhandlung nicht
-geringfügig ist.
+1 Sofern die anordnende Instanz auf ein Haftentlassungsgesuch hin die inhaftierte Person nicht entlässt, hat sie das
+Gesuch mit ihrer Stellungnahme unverzüglich der Einzelrichterin oder dem Einzelrichter zu überweisen.
+2 Die anordnende Instanz kann an der mündlichen Verhandlung teilnehmen und Anträge stellen.
+3 Im Übrigen finden die Art. 9–12 sinngemäss Anwendung.
+4 Wird das Gesuch abgewiesen, ist auf die Möglichkeit eines weiteren Haftentlassungsgesuchs aufmerksam zu
+machen.
 
 V.
 
+RECHTSPFLEGE
+
+Art. 17
+
+Rechtsmittel
+
+1 Verfügungen des Amtes können unter Vorbehalt der Verfügungen gestützt auf Art. 74-78 AuG 2 binnen 20 Tagen
+nach erfolgter Zustellung mit Beschwerde bei der Direktion angefochten werden.
+2 Entscheide der Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
+Verwaltungsgericht angefochten werden.
+3 Verfügungen gestützt auf Art. 74 AuG 2 können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der
+Einzelrichterin oder beim Einzelrichter für Zwangsmassnahmen angefochten werden.
+4 Verfügungen und Entscheide der Einzelrichterin oder des Einzelrichters für Zwangsmassnahmen sowie Entscheide
+des Verwaltungsgerichts sind unter Vorbehalt der Beschwerde an das Bundesgericht endgültig.
+
+Art. 18
+
+Aufschiebende Wirkung
+
+Die Rechtsmittel haben keine aufschiebende Wirkung, sofern diese durch die Rechtsmittelinstanz oder dessen
+Präsidium nicht gewährt wird.
+
+Art. 19
+
+Kosten des Gerichtsverfahrens
+
+1 Die Verlegung und Bemessung der Prozesskosten richtet sich nach der Verwaltungsrechtspflegeverordnung 6 und
+
+der Prozesskostenverordnung 7 .
+2 Die Einzelrichterin oder Einzelrichter für Zwangsmassnahmen kann im Entscheid festlegen, dass auf die
+
+Rückvergütung der Gerichts- und Verbeiständungskosten, die im Rahmen der unentgeltlichen Rechtspflege 8 gewährt
+wurden, verzichtet wird, sofern die Person die Schweiz zu verlassen hat.
+Art. 20
+
+Verfahren
+
+Das Verfahren richtet sich im Übrigen nach den Vorschriften der Verwaltungsrechtspflegeverordnung 6 .
+VI.
+
 SCHLUSSBESTIMMUNGEN
 
-§ 27
+Art. 21
 
-Änderung der Gefängnisverordnung
+Vollzug
 
-1 § 2 Abs. 1 Ziff. 2 der Verordnung vom 20. September 1989 über das kantonale Gefängnis (Gefängnisverordnung) 8
+1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
+2 Er setzt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest.
 
-wird aufgehoben.
-2 Die Gefängnisverordnung lautet neu: ...
+Art. 22
 
-§ 28
+Änderung bisherigen Rechts
+1. Einführungsgesetz zum Zivilgesetzbuch
 
-Rechtskraft
+Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum
+Zivilgesetzbuch) 9 wird wie folgt geändert: ...
+Art. 23
 
-1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 10 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Ausführungsbestimmungen
+2. Steuergesetz
 
-vom 27. September 1952 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer 11 .
+Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz) 10 wird wie folgt
+geändert: ...
+Art. 24
+
+3. Sozialhilfegesetz
+
+Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 4 wird wie folgt geändert: ...
+Art. 25
+
+Aufhebung bisherigen Rechts
+
+Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die
+Einführungsverordnung vom 25. September 1996 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer
+(Ausländerkontrollverordnung) 11 .
+Art. 26
+
+Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
+
 Endnoten
 1
 
-A 1996, 1861, 2332
+A 2008, 1403, 1845; Datum des Inkrafttretens: 1. Oktober 2008
 
 2
 
@@ -410,44 +342,36 @@ SR 142.20
 
 3
 
-NG 732.1
+SR 142.31
 
 4
 
-SR 142.261
+NG 761.1
 
 5
 
-SR 142.241
+NG 273.4
 
 6
 
-NG 122.21
+NG 265.1
 
 7
 
-NG 262.1 (heute Art. 160 und 161)
+NG 261.11
 
 8
 
-NG 273.41
+NG 262.1, Art. 51 ff.
 
 9
 
-NG 265.1
+NG 211.1
 
 10
 
-NG 151.1 (heute aufgehoben)
+NG 521.1
 
 11
 
-A 1952, 811
-
-12
-
-Fassung gemäss Landratsbeschluss vom 25. Juni 2003, A 2003, 825, 1221; in Kraft seit 1. Oktober 2003
-
-13
-
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1745, A 2007, 5; in Kraft seit 1. Januar 2007
+A 1996, 1861, 2332
