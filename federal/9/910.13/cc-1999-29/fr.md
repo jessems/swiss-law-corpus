@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/29"
 title: "Ordonnance du 7 décembre 1998 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20080101-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les paiements directs versés dans l’agriculture
 910.13
 
 (Ordonnance sur les paiements directs, OPD)
-du 7 décembre 1998 (Etat le 1er janvier 2008)
+du 7 décembre 1998 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 70, al. 5 et 6, 73, al. 4 et 5, 74, al. 4 et 5, 75, al. 2, 170, al. 3, et 177 de la
@@ -65,17 +65,7 @@ contributions pour la culture biologique;
 
 d.
 
-... 4
-
-4 Par contributions éthologiques, on entend:
-
-a.
-
-les contributions pour les systèmes de stabulation particulièrement respectueux des animaux;
-
-b.
-
-les contributions pour les sorties régulières en plein air. 5
+…4
 
 RO 1999 229
 1
@@ -94,6 +84,16 @@ Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO
 910.13
 
 Agriculture
+
+4 Par contributions éthologiques, on entend:
+
+a.
+
+les contributions pour les systèmes de stabulation particulièrement respectueux des animaux;
+
+b.
+
+les contributions pour les sorties régulières en plein air.5
 
 Chapitre 2
 
@@ -119,7 +119,7 @@ ont suivi une formation professionnelle initiale d’agriculteur sanctionnée pa
 une attestation fédérale de formation professionnelle au sens de l’art. 37 ou
 par un certificat fédéral de capacité au sens de l’art. 38 de la loi du
 13 décembre 2002 sur la formation professionnelle (LFPr)6 ou une formation
-de paysanne sanctionnée par un brevet au sens de l’art. 42 LFPr ou une formation équivalente dans une profession agricole spécialisée. 7
+de paysanne sanctionnée par un brevet au sens de l’art. 42 LFPr ou une formation équivalente dans une profession agricole spécialisée.7
 
 1bis Est assimilée à la formation professionnelle initiale au sens de l’al. 1, let. c, toute
 
@@ -136,32 +136,22 @@ dans un délai de 2 ans, ou
 b.
 
 une activité pratique exercée pendant au moins trois ans, preuve à l’appui, en
-tant qu’exploitant, co-exploitant ou employé d’une entreprise agricole. 8
+tant qu’exploitant, co-exploitant ou employé d’une entreprise agricole.8
 
 1ter Ne sont pas tenus de remplir les conditions visées à l’al. 1, let. c, les exploitants
 
 d’entreprises situées dans la région de montagne et nécessitant moins de 0,5 unité de
-main-d’œuvre standard (UMOS). 9
+main-d’œuvre standard (UMOS).9
 1quater Pendant les trois années au plus qui suivent le décès d’un exploitant, l’héritier
 ou la communauté héréditaire ne sont pas tenus de remplir les conditions visées à
 l’al. 1, let. c, si:
-
 5
 6
 7
 8
 9
-10
 
 2
-
-a.
-
-l’héritier ou la communauté héréditaire gèrent l’exploitation, et que
-
-b.
-
-l’exploitant décédé remplissait lesdites conditions.10
 
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
@@ -172,10 +162,16 @@ Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5321). Nouvelle teneur 
 ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 883).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2007
 (RO 2003 5321).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2007
-(RO 2003 5321).
 
 Paiements directs
+
+a.
+
+l’héritier ou la communauté héréditaire gèrent l’exploitation, et que
+
+b.
+
+l’exploitant décédé remplissait lesdites conditions.10
 
 910.13
 
@@ -222,10 +218,10 @@ moins deux tiers des actifs de la SA ou de la S.à.r.l.13
 sonnes qui exploitent l’entreprise d’une SA ou d’une S.à.r.l., si la SA ou la S.à.r.l. a
 pris en affermage cette entreprise:
 
+10
 11
 12
 13
-14
 
 a.
 
@@ -233,22 +229,20 @@ d’une personne n’ayant pas droit aux contributions ou d’une personne dont
 les contributions seraient réduites ou refusées en vertu des art. 19, 22 ou 23,
 lorsque cette personne ou son représentant:
 1. assume une fonction dirigeante dans la SA ou dans la S.à.r.l., ou
-2. détient plus de 50% du capital total de la SA ou de la S.à.r.l.;
+2. détient plus de 50 % du capital total de la SA ou de la S.à.r.l.;
 
 b.
 
 d’une personne morale, dans laquelle la personne physique ou la société de
 personnes:
 1. assume une fonction dirigeante, ou
-2. participe pour plus de 30% au capital-actions ou au capital social, ou
-aux votes.14
 
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2007
+(RO 2003 5321).
 [RO 1999 452, 2000 403. RO 2003 4933 art. 21]. Voir actuellement l’O du 26 nov. 2003
 (RS 916.344).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 883).
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3539).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3539).
 
@@ -257,6 +251,11 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1
 910.13
 
 Agriculture
+
+2.
+
+participe pour plus de 30% au capital-actions ou au capital social, ou
+aux votes.14
 
 5 N’ont pas droit aux contributions les personnes physiques ou les sociétés de per-
 
@@ -298,14 +297,8 @@ interdit.19
 droit qu’aux contributions à la surface, aux contributions pour la culture biologique
 et aux contributions pour la production extensive de céréales et de colza. Les taux
 des contributions correspondent à 75 % des taux appliqués dans le pays.
-3 En ce qui concerne les contributions pour la garde d’animaux consommant des
 
-fourrages grossiers et pour la garde d’animaux dans des conditions difficiles, seule la
-surface des terres exploitées par tradition dans la zone limitrophe étrangère est prise
-en compte.
-4 Les surfaces à l’étranger qui ne sont pas exploitées par tradition ne donnent pas
-
-droit aux paiements directs.
+14
 15
 16
 17
@@ -314,6 +307,8 @@ droit aux paiements directs.
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3539).
 Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3539).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -328,14 +323,22 @@ Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 
 
 Paiements directs
 
+3 En ce qui concerne les contributions pour la garde d’animaux consommant des
+
+fourrages grossiers et pour la garde d’animaux dans des conditions difficiles, seule la
+surface des terres exploitées par tradition dans la zone limitrophe étrangère est prise
+en compte.
+4 Les surfaces à l’étranger qui ne sont pas exploitées par tradition ne donnent pas
+
+droit aux paiements directs.
 5 Les surfaces visées à l’art. 45, al. 3bis, qui ne font pas chaque année l’objet d’une
+
 utilisation, donnent droit à des contributions écologiques ainsi qu’à deux tiers des
 contributions à la surface, les années où ces surfaces ne sont pas utilisées. Les surfaces visées à l’art. 45, al. 3bis, sur lesquelles une bande herbeuse, occupant 10 % de
 la surface au plus, est laissée en l’état (herbe sur pied), les paiements directs ne sont
 pas réduits. Ces dispositions ne s’appliquent pas aux surfaces qui sont exclues de la
 surface agricole utile (SAU) au sens de l’art. 16 de l’ordonnance du 7 décembre
 1998 sur la terminologie agricole (OTerm)20.21
-
 Art. 4a22
 
 Prise en compte des paiements directs étrangers
@@ -373,20 +376,13 @@ pas excédentaires.
 
 apports autorisés en phosphore et en azote sont calculés en fonction des
 besoins des plantes et du potentiel de production de l’exploitation.
-Art. 7
-
-Part équitable de surfaces de compensation écologique
-
-1 Les surfaces de compensation écologique doivent représenter au moins 3,5 % de la
-
-surface agricole utile de l’exploitation vouée aux cultures spéciales et 7 % de la surface agricole utile exploitée sous d’autres formes.
 
 20
 21
 22
 
 RS 910.91
-Introduit par le ch. I de l'O du 26 nov. 2003 (RO 2003 5321). Nouvelle teneur selon
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5321). Nouvelle teneur selon
 le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6117).
 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 883).
@@ -397,6 +393,13 @@ Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril
 
 Agriculture
 
+Art. 7
+
+Part équitable de surfaces de compensation écologique
+
+1 Les surfaces de compensation écologique doivent représenter au moins 3,5 % de la
+
+surface agricole utile de l’exploitation vouée aux cultures spéciales et 7 % de la surface agricole utile exploitée sous d’autres formes.
 2 Sont imputables les surfaces de compensation écologique mentionnées au ch. 3.1
 
 de l’annexe:
@@ -443,15 +446,10 @@ Assolement régulier
 1 L’assolement doit être conçu de façon à prévenir l’apparition de ravageurs et de
 
 maladies.
-2 Les quotes-parts de cultures et l’assolement doivent être conçus de façon à prévenir
-
-autant que possible l’érosion, le tassement et la perte du sol, ainsi que la lixiviation
-et le ruissellement d’engrais et de produits phytosanitaires26.
 
 23
 24
 25
-26
 
 6
 
@@ -461,14 +459,15 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 (RO 2007 6117).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6117).
-Nouvelle expression selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
-le 1er janv. 2008 (RO 2007 6117). Il a été tenu compte de cette modification dans tout le
-présent texte.
 
 910.13
 
 Paiements directs
 
+2 Les quotes-parts de cultures et l’assolement doivent être conçus de façon à prévenir
+
+autant que possible l’érosion, le tassement et la perte du sol, ainsi que la lixiviation
+et le ruissellement d’engrais et de produits phytosanitaires26.
 Art. 9
 
 Protection appropriée du sol
@@ -512,13 +511,32 @@ Prestations écologiques requises dans la culture biologique
 
 Les prestations écologiques requises sont considérées comme étant fournies dans la
 culture biologique dans les conditions suivantes:
+26
 
 27
 28
 29
 30
 31
-32
+
+Nouvelle expression selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6117). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6117).
+RS 916.161
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6117).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6117).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6117).
+
+7
+
+910.13
+
+Agriculture
 
 a.
 
@@ -530,23 +548,7 @@ b.
 les exigences en matière de compensation écologique prévues à l’art. 7 et au
 ch. 3 de l’annexe sont remplies;
 
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6117).
-RS 916.161; RO 2007 6291
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6117).
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6117).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6117).
-RS 910.18; RO 2007 6181
-
-7
-
-910.13
 c.
-
-Agriculture
 
 les exigences posées au bilan de fumure équilibré selon le ch. 2 de l’annexe
 sont satisfaites.
@@ -579,7 +581,7 @@ Règles techniques
 1 Les règles techniques liées aux prestations écologiques requises sont décrites dans
 
 l’annexe.
-2 ...33
+2 …33
 
 Art. 15
 
@@ -588,7 +590,7 @@ Dérogations
 1 Des modes d’exploitation autres que ceux qui s’appliquent aux prestations écolo-
 
 giques requises sont autorisés pour les cultures secondaires aménagées sur des surfaces ne dépassant pas 20 ares au total.
-2 à 4 ...34
+2 à 4 …34
 
 Section 2
 
@@ -599,30 +601,28 @@ Art. 1635
 
 cantonale la preuve qu’il exploite l’ensemble de son exploitation conformément aux
 exigences des prestations écologiques requises.
-2 Est
-
-considérée comme preuve l’attestation établie par un organe d’inspection
-accrédité, pour le domaine d’application correspondant, conformément à la norme
-européenne ISO/IEC 1702036 «Critères généraux pour le fonctionnement de diffé-
-
+32
 33
 34
 35
-36
 
 8
 
+RS 910.18
 Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6117).
 Abrogés par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5321).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6117).
-Association Suisse de normalisation (www.snv.ch)
 
 910.13
 
 Paiements directs
 
-rents types d’organismes procédant à l’inspection» ou à l’ordonnance du 17 juin
+2 Est
+
+considérée comme preuve l’attestation établie par un organe d’inspection
+accrédité, pour le domaine d’application correspondant, conformément à la norme
+européenne ISO/IEC 1702036 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection» ou à l’ordonnance du 17 juin
 1996 sur l’accréditation et la désignation37.
 
 Chapitre 4
@@ -650,8 +650,8 @@ l’exploitation pendant les douze mois précédant le jour de référence;
 
 c.
 
-les surfaces et les arbres donnant droit aux paiements directs en vertu des art.
-35, 54 et 57.41
+les surfaces et les arbres donnant droit aux paiements directs en vertu des
+art. 35, 54 et 57.41
 
 Art. 19
 
@@ -665,13 +665,13 @@ avant le 1er janvier de l’année de contributions.
 plus jeune est déterminant. 42
 3 La disposition énoncée à l’al. 2 n’est applicable que si les sociétaires:
 
+36
 37
 38
 39
 40
 41
 42
-43
 
 a.
 
@@ -681,6 +681,7 @@ b.
 
 ne travaillent pas en dehors de l’exploitation à raison de plus de 75 %.43
 
+Association Suisse de normalisation (www.snv.ch)
 RS 946.512
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5321).
 RS 910.91
@@ -688,8 +689,6 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 (RO 2003 5321).
 Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5321).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
 
 9
@@ -765,6 +764,28 @@ en unités de main-d’œuvre standard
 dard s’élève à 65 000 francs.47
 2 Les unités de main-d’œuvre standard sont calculées conformément à l’art. 18, al. 2.
 
+43
+44
+45
+46
+47
+
+10
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5321).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5321).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6117).
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5321).
+
+910.13
+
+Paiements directs
+
 Art. 2248
 
 Plafonnement des paiements directs en fonction
@@ -773,27 +794,6 @@ du revenu déterminant
 1 La somme des paiements directs est réduite à partir d’un revenu déterminant de
 
 80 000 francs. Le revenu déterminant est le revenu imposable calculé selon la loi
-44
-45
-46
-47
-48
-
-10
-
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5321).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6117).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5321).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
-
-910.13
-
-Paiements directs
-
 fédérale du 14 décembre 1990 sur l’impôt fédéral direct49, déduction faite de 40 000
 francs pour les exploitants mariés.50
 2 La déduction équivaut à un dixième de la différence entre le revenu déterminant de
@@ -836,10 +836,7 @@ mariés.54
 
 800 000 francs jusqu’à une fortune déterminante de 1 million de francs. La déduction équivaut à un dixième de la différence entre la fortune déterminante de
 l’exploitant et le montant de 800 000 francs.
-3 L’exploitant dont la fortune déterminante dépasse 1 million de francs n’a pas droit
-
-aux paiements directs.
-
+48
 49
 50
 51
@@ -847,6 +844,7 @@ aux paiements directs.
 53
 54
 
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 RS 642.11
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
@@ -865,6 +863,9 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 
 Agriculture
 
+3 L’exploitant dont la fortune déterminante dépasse 1 million de francs n’a pas droit
+
+aux paiements directs.
 4 Pour calculer la limite de fortune d’une exploitation gérée par une société de per-
 
 sonnes, il convient d’additionner la fortune déterminante de chacun des exploitants,
@@ -911,19 +912,14 @@ contributions.
 3 Les contributions allouées à une exploitation membre seront réduites ou suppri-
 
 mées si:
-a.60 le revenu déterminant de l’exploitant dépasse la limite de revenu; ou
-b.
 
 55
 56
 57
 58
 59
-60
 
 12
-
-la fortune déterminante de l’exploitant dépasse la limite de fortune.
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
@@ -933,11 +929,15 @@ Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 
 (RO 2003 5321).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 
 910.13
 
 Paiements directs
+
+a.60 le revenu déterminant de l’exploitant dépasse la limite de revenu; ou
+b.
+
+la fortune déterminante de l’exploitant dépasse la limite de fortune.
 
 Art. 2661
 
@@ -985,21 +985,13 @@ Droit aux contributions et nombre d’animaux déterminant
 rente consommant des fourrages grossiers (UGBFG), recensés dans son exploitation
 le jour de référence, et qu’il garde sans interruption depuis au moins le 1er janvier de
 l’année de contributions. La condition relative à la durée de garde ne s’applique pas:
-
+60
 61
 62
 63
 64
 
-a.
-
-aux veaux achetés à des tiers et aux jeunes animaux nés dans l’exploitation;
-
-b.
-
-aux animaux dont il est prouvé qu’ils ont été achetés pour remplacer ceux
-qui ont été vendus ou abattus d’urgence entre le 1er janvier et le jour de référence.
-
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4827).
@@ -1013,6 +1005,15 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 910.13
 
 Agriculture
+
+a.
+
+aux veaux achetés à des tiers et aux jeunes animaux nés dans l’exploitation;
+
+b.
+
+aux animaux dont il est prouvé qu’ils ont été achetés pour remplacer ceux
+qui ont été vendus ou abattus d’urgence entre le 1er janvier et le jour de référence.
 
 2 Le nombre déterminant d’UGBFG d’une exploitation est fixé comme suit:
 
@@ -1052,6 +1053,12 @@ Plafonnement des contributions
 1 Les contributions sont allouées par hectare de surface herbagère pour les charges
 
 en bétail maximales suivantes:
+
+65
+66
+
+14
+
 a.65 zone de plaine
 
 2,0 UGBFG
@@ -1090,22 +1097,6 @@ g.
 
 ...66
 
-2 Lorsque des animaux sont estivés, l’effectif d’animaux maximum donnant droit
-
-aux contributions est majoré du supplément d’estivage. Le supplément d’estivage,
-exprimé en pour-cent des animaux estivés convertis en UGBFG, est fixé comme
-suit:
-a.
-
-65
-66
-
-14
-
-pour une durée d’estivage de 60 à 90 jours
-
-25 %
-
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6117).
 Abrogée par le ch. I de l’O du 21 sept. 2001 (RO 2001 3539).
@@ -1113,6 +1104,17 @@ Abrogée par le ch. I de l’O du 21 sept. 2001 (RO 2001 3539).
 910.13
 
 Paiements directs
+
+2 Lorsque des animaux sont estivés, l’effectif d’animaux maximum donnant droit
+
+aux contributions est majoré du supplément d’estivage. Le supplément d’estivage,
+exprimé en pour-cent des animaux estivés convertis en UGBFG, est fixé comme
+suit:
+a.
+
+pour une durée d’estivage de 60 à 90 jours
+
+25 %
 
 b.
 
@@ -1137,16 +1139,17 @@ Déduction pour le lait commercialisé
 
 art. 29 et 30 est réduit d’une UGBFG par 4400 kg de lait commercialisé.68
 2 L’année laitière écoulée est déterminante pour la fixation des quantités de lait. Si la
-
 production de lait est abandonnée entre le 1er janvier et le jour de référence de
 l’année de contributions, la quantité de lait déterminante équivaudra à un tiers du lait
 commercialisé au cours de l’année laitière écoulée. Il n’y a pas de déduction pour le
 lait commercialisé si la production de lait est abandonnée avant le 1er janvier de
 l’année de contributions. En cas de démarrage ou de reprise de la production de lait
 avant le jour de référence, on se fondera proportionnellement sur le contingent.69
-3 Les communautés partielles d’exploitation constituées aux fins d’éluder cette dé-
+3 Les
 
-duction ne sont pas reconnues. 70
+communautés partielles d’exploitation constituées aux fins d’éluder cette
+déduction ne sont pas reconnues. 70
+
 Art. 32
 
 Contributions
@@ -1174,11 +1177,6 @@ d’animaux au sens de l’art. 31, al. 1.72
 2 Pour le calcul des contributions, il est d’abord tenu compte des UGBFG mention-
 
 nées à l’al. 1, let. a.
-3 Les vaches taries ne sont prises en compte dans le calcul des contributions que si
-
-l’exploitation produisant du lait à des fins de commercialisation les garde pendant la
-période de tarissement et la période de lactation. L’exploitant n’a pas droit aux
-
 67
 68
 69
@@ -1204,8 +1202,12 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 
 Agriculture
 
+3 Les vaches taries ne sont prises en compte dans le calcul des contributions que si
+
+l’exploitation produisant du lait à des fins de commercialisation les garde pendant la
+période de tarissement et la période de lactation. L’exploitant n’a pas droit aux
 contributions pour les vaches taries déplacées sur des exploitations tierces ou par
-celles-ci. 73
+celles-ci.73
 
 Chapitre 3
 Contributions pour la garde d’animaux dans des conditions difficiles
@@ -1280,9 +1282,6 @@ Droit aux contributions
 1 Des contributions générales pour des terrains en pente sont versées pour les surfa-
 
 ces donnant droit aux paiements directs en vertu de l’art. 4, qui sont situées dans la
-région de montagne et dans la zone des collines et ont une déclivité de 18 % ou plus
-(terrains en pente et en forte pente).
-2 Ces contributions ne sont pas versées pour:
 
 73
 74
@@ -1297,6 +1296,10 @@ Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1
 910.13
 
 Paiements directs
+
+région de montagne et dans la zone des collines et ont une déclivité de 18 % ou plus
+(terrains en pente et en forte pente).
+2 Ces contributions ne sont pas versées pour:
 
 a.
 
@@ -1368,6 +1371,13 @@ les contributions sont versées pour 10 % d’entre elles, mais pour 1000 m2 au 
 5 Les contributions ne sont versées que si la surface viticole exploitée, qui donne
 
 droit à des contributions, dépasse 10 ares par exploitation et 2 ares par parcelle.
+
+17
+
+910.13
+
+Agriculture
+
 Art. 38
 
 Montant des contributions
@@ -1382,19 +1392,14 @@ vignobles en forte pente ayant une déclivité de
 
 1500 francs
 
-17
-
-910.13
-
 b.
-c.
-
-Agriculture
 
 vignobles en forte pente ayant une déclivité de
 plus de 50 %
 
 3000 francs
+
+c.
 
 vignobles en terrasses ayant une déclivité de
 30 % ou plus
@@ -1459,13 +1464,13 @@ f.
 
 jachères tournantes;
 
-g.
-
-bandes culturales extensives;
-
 910.13
 
 Paiements directs
+
+g.
+
+bandes culturales extensives;
 
 h.75 ourlets sur terres assolées;
 i.76 arbres fruitiers haute-tige.
@@ -1495,6 +1500,14 @@ Aucune contribution n’est versée pour:
 a.80 les surfaces ou parties de surfaces fortement envahies par des plantes posant
 des problèmes (p. ex. rumex, chardon des champs, folle avoine, chiendent ou
 plantes néophytes envahissantes);
+
+75
+76
+77
+78
+79
+80
+
 b.
 
 les arbres fruitiers haute-tige ne se trouvant pas sur la surface agricole utile
@@ -1503,20 +1516,6 @@ en propriété ou affermée;
 c.
 
 les surfaces dont un mode d’exploitation inapproprié ou une utilisation temporairement non agricole diminuent la qualité.
-
-Art. 43
-
-Autres exploitants ayant droit aux contributions
-
-1 Les exploitants qui sont exclus des paiements directs en vertu de l’art. 2, al. 1,
-
-let. c, al. 2, 4 ou 5, ont droit aux contributions pour la compensation écologique.81
-75
-76
-77
-78
-79
-80
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6117).
@@ -1532,9 +1531,15 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 19
 
 910.13
+Art. 43
 
 Agriculture
 
+Autres exploitants ayant droit aux contributions
+
+1 Les exploitants qui sont exclus des paiements directs en vertu de l’art. 2, al. 1,
+
+let. c, al. 2, 4 ou 5, ont droit aux contributions pour la compensation écologique.81
 2 Les exploitants qui sont exclus des paiements directs en vertu des art. 22 ou 23 ou
 
 dont les paiements directs sont réduits en vertu desdits articles touchent au moins les
@@ -1590,17 +1595,6 @@ peut avoir lieu:84
 
 20
 
-a.
-
-le 15 juin en région de plaine;
-
-b.
-
-le 1er juillet dans les zones de montagne I et II;
-
-c.
-
-le 15 juillet dans les zones de montagne III et IV.
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5321).
@@ -1613,7 +1607,20 @@ Nouvelle teneur selon l’art. 22 ch. 1 de l’O du 4 avril 2001 sur la qualité
 
 Paiements directs
 
+a.
+
+le 15 juin en région de plaine;
+
+b.
+
+le 1er juillet dans les zones de montagne I et II;
+
+c.
+
+le 15 juillet dans les zones de montagne III et IV.
+
 2bis Le canton peut, d’entente avec le service cantonal de protection de la nature,
+
 avancer de deux semaines au plus les dates de fauche dans les régions du versant sud
 des Alpes à végétation particulièrement précoce.85
 3 Seule la fauche est autorisée sur ces surfaces; toutefois, la dernière repousse peut
@@ -1624,9 +1631,8 @@ d’automne ne peut commencer avant le 1er septembre.86
 3bis Les surfaces pour lesquelles sont versées des contributions au sens de
 l’ordonnance du 4 avril 2001 sur la qualité écologique87 ou en vertu de la loi sur la
 protection de la nature et du paysage du 1er juillet 196688, peuvent faire l’objet de
-prescriptions d’utilisation dérogeant aux dispositions énoncées aux al. 2 à 3 peuvent
-être établies. Le service cantonal de protection de la nature fixe, dans une convention
-écrite, la dérogation par rapport aux prescriptions d’utilisation.89
+prescriptions d’utilisation dérogeant aux dispositions énoncées aux al. 2 à 3. Le
+service cantonal de protection de la nature fixe, dans une convention écrite, la dérogation par rapport aux prescriptions d’utilisation.89
 4 Les autorités cantonales peuvent, d’entente avec le service cantonal de protection
 
 de la nature, autoriser que les surfaces dont la composition botanique n’est pas
@@ -1649,10 +1655,6 @@ l’ensemble de l’exploitation est seulement équipé de systèmes à lisier c
 petits apports de lisier complet dilué sont autorisés (au maximum 15 kg N par ha et
 par épandage), mais pas avant la première fauche.90 Une fumure d’au maximum
 30 kg d’azote assimilable est autorisée par hectare et par an.
-2bis Les surfaces pour lesquelles sont versées des contributions au sens de
-l’ordonnance du 4 avril 2001 sur la qualité écologique91 ou en vertu de la loi sur la
-protection de la nature et du paysage du 1er juillet 196692, peuvent faire l’objet de
-prescriptions de fumure dérogeant à celles de l’al. 2. Le service cantonal de protec-
 
 85
 86
@@ -1660,20 +1662,16 @@ prescriptions de fumure dérogeant à celles de l’al. 2. Le service cantonal d
 88
 89
 90
-91
-92
 
 Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
 RS 910.14
 RS 451
-Introduit par l'art. 22 ch. 1 de l'O du 4 avril 2001 (RS 910.14). Nouvelle teneur selon le
+Introduit par l’art. 22 ch. 1 de l’O du 4 avril 2001 (RS 910.14). Nouvelle teneur selon le
 ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6117).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5321).
-RS 910.14
-RS 451
 
 21
 
@@ -1681,8 +1679,9 @@ RS 451
 
 Agriculture
 
-tion de la nature fixe, dans une convention écrite, la dérogation par rapport aux
-prescriptions d’utilisation.93
+2bis Les surfaces pour lesquelles sont versées des contributions au sens de l’ordonnance du 4 avril 2001 sur la qualité écologique91 ou en vertu de la loi sur la protection de la nature et du paysage du 1er juillet 196692, peuvent faire l’objet de prescriptions de fumure dérogeant à celles de l’al. 2. Le service cantonal de protection de la
+nature fixe, dans une convention écrite, la dérogation par rapport aux prescriptions
+d’utilisation.93
 3 Sont par ailleurs applicables les conditions et charges prévues à l’art. 45, al. 2 à 5.
 
 Art. 47
@@ -1720,12 +1719,16 @@ par des moyens mécaniques.
 d’une manière appropriée. Cet entretien se fait pendant la période de repos de la
 végétation.
 
+91
+92
 93
 94
 
 22
 
-Introduit par le ch. I de l'O du 26 nov. 2003 (RO 2003 5321). Nouvelle teneur selon
+RS 910.14
+RS 451
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5321). Nouvelle teneur selon
 le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6117).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6117).
@@ -1767,7 +1770,7 @@ zones de montagne III et IV
 2 Le montant des contributions allouées pour les prairies peu intensives s’élève à
 
 300 francs par hectare et par an.96
-3 ...97
+3 …97
 
 Section 3:
 Jachères florales, jachères tournantes, bandes culturales extensives
@@ -1798,7 +1801,10 @@ ont une largeur de 3 m au moins.
 2 Aucune fumure ni aucun produit phytosanitaire ne peuvent être utilisés. Les traite-
 
 ments de foyers sont autorisés pour les plantes posant des problèmes, s’il est impossible de les combattre raisonnablement par des moyens mécaniques.99
+3 Toute surface mise en jachère florale doit être maintenue telle quelle pendant deux
 
+ans au moins et six ans au plus. Son maintien en place est exigé au moins jusqu’au
+15 février de l’année suivant l’année de contributions.100
 95
 96
 97
@@ -1822,10 +1828,6 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 
 Agriculture
 
-3 Toute surface mise en jachère florale doit être maintenue telle quelle pendant deux
-
-ans au moins et six ans au plus. Son maintien en place est exigé au moins jusqu’au
-15 février de l’année suivant l’année de contributions.100
 3bis Après une jachère florale, la même parcelle peut être réaffectée à cette fin mais
 au plus tôt à partir de la quatrième période de végétation. Aux emplacements appropriés, le service cantonal de protection de la nature peut autoriser un réensemencement ou le maintien prolongé de la jachère florale au même endroit.101
 4 Dès l’année suivant celle de la mise en place, la surface de jachère florale ne peut
@@ -1861,7 +1863,6 @@ d.
 ont une largeur minimale de 6 m et comprennent 20 ares au moins.
 
 2 Les surfaces doivent être ensemencées entre le 1er septembre et le 30 avril et être
-
 maintenues jusqu’au 15 février de l’année qui suit l’année de contributions (jachères
 tournantes d’une année) ou jusqu’au 15 septembre de la deuxième année de contributions (jachères tournantes de deux ans). Une prolongation d’une période de végétation au plus est autorisée pour les jachères tournantes d’un ou de deux ans.104
 3 Les autorités cantonales peuvent, d’entente avec le service cantonal de protection
@@ -1871,6 +1872,7 @@ spécial des surfaces qui s’y prêtent.
 4 Après une jachère tournante, la même parcelle ne peut être réaffectée à cette fin
 
 qu’à partir de la quatrième période de végétation au plus tôt.
+
 100
 101
 102
@@ -1911,7 +1913,7 @@ considérées comme bandes culturales extensives les bordures de culture
 exploitées de manière extensive qui:
 a.
 
-...107
+…107
 
 b.
 
@@ -2026,6 +2028,10 @@ Arbres fruitiers haute-tige
 Art. 54
 1 Sont réputés arbres fruitiers haute-tige:
 
+109
+110
+111
+
 a.
 
 les arbres de fruits à noyau ou à pépins dont le nombre à l’hectare est inférieur à celui d’une culture fruitière;
@@ -2033,14 +2039,7 @@ les arbres de fruits à noyau ou à pépins dont le nombre à l’hectare est in
 b.
 
 les cerisiers dont le nombre à l’hectare est inférieur à celui d’une culture
-fruitière et les châtaigneraies et noiseraies entretenues.112
-
-1bis Les arbres doivent être plantés à une distance l’un de l’autre garantissant un
-développement et un rendement normaux. Le cas échéant, des mesures phytosanitaires doivent être mises en œuvre conformément aux instructions des cantons.113
-
-109
-110
-111
+fruitière et les châtaigneraies et noiseraies entretenues.112$
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
@@ -2055,6 +2054,8 @@ Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv.
 
 Paiements directs
 
+1bis Les arbres doivent être plantés à une distance l’un de l’autre garantissant un
+développement et un rendement normaux. Le cas échéant, des mesures phytosanitaires doivent être mises en œuvre conformément aux instructions des cantons.113
 2 Le tronc des arbres de fruits à noyau doit avoir une hauteur minimale de 1,2 m,
 celui des autres arbres de 1,6 m au minimum.
 3 Aucun herbicide ne peut être utilisé au pied des arbres, sauf pour les arbres de
@@ -2100,6 +2101,7 @@ d’insecticides.116
 l’ensemble de l’exploitation pour:
 a.117 le blé sans le blé fourrager, le seigle, le millet, l’épeautre, l’amidonnier,
 l’engrain et le méteil de ces espèces de céréales;
+b.
 
 113
 114
@@ -2107,8 +2109,6 @@ l’engrain et le méteil de ces espèces de céréales;
 116
 117
 118
-
-b.
 
 l’avoine, l’orge, le triticale ainsi que le méteil de ces espèces de céréales ou
 le méteil des espèces de céréales selon les let. a, b et c;
@@ -2280,7 +2280,7 @@ Art. 61
 
 Sorties régulières en plein air
 
-1 Pour les sorties régulières en plein air, il convient:
+1 Pour les sorties régulières en plein air (SRPA), il convient:
 
 a.
 
@@ -2302,12 +2302,8 @@ Agriculture
 au moins 13 sorties réglementaires en plein air par mois, à des jours différents;
 b.
 
-d’assurer aux porcs au moins trois sorties réglementaires par semaine, à des
-jours différents; et
-
-c.
-
-de permettre aux lapins et à la volaille de rente de sortir en plein air quotidiennement.
+de permettre aux porcs, aux lapins et à la volaille de rente de sortir en plein
+air quotidiennement.125
 
 2 Le pâturage, le parcours, l’aire à climat extérieur et l’étable doivent répondre aux
 
@@ -2343,21 +2339,21 @@ Contributions
 1 Le montant des contributions allouées pour les systèmes de stabulation particuliè-
 
 rement respectueux des animaux s’élève, par unité de gros bétail et par an, à:
-a.125 bovins sans les veaux, chèvres et lapins
+a.126 bovins sans les veaux, chèvres et lapins
 
 90 francs
 
-b.126 porcs
+b.127 porcs
 
 155 francs
 
-c.127 poules pondeuses, poulettes, poules et coqs d’élevage
+c.128 poules pondeuses, poulettes, poules et coqs d’élevage
 (souches ponte et engraissement), jeunes coqs et
 poussins (sauf les poulets de chair)
 
 280 francs
 
-d.128 poulets de chair et dindes
+d.129 poulets de chair et dindes
 
 280 francs.
 
@@ -2365,44 +2361,49 @@ d.128 poulets de chair et dindes
 
 montant des contributions allouées pour les sorties régulières en plein air
 s’élève, par unité de gros bétail et par an, à:
-a.129 bovins et équidés, bisons, moutons, chèvres, daims
+a.130 bovins et équidés, bisons, moutons, chèvres, daims
 et cerfs rouges, lapins
 
 125
 126
 127
+128
+129
+130
+
+30
 
 180 francs
 
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 3777).
 Nouvelle teneur selon le ch. I de l’O du 26 janv. 2005 (RO 2005 735).
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. II de l’O du 21 sept. 2001, en vigueur depuis
 le 1er janv. 2002 (RO 2001 2513).
-128 Introduite par le ch. II de l’O du 21 sept. 2001 (RO 2001 2513). Nouvelle teneur selon le
+Introduite par le ch. II de l’O du 21 sept. 2001 (RO 2001 2513). Nouvelle teneur selon le
 ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6117).
-129 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
-
-30
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 
 910.13
 
 Paiements directs
 
-b.130 porcs
+b.131 porcs
 
 155 francs
 
-c.131 poules pondeuses, poulettes, poules et coqs d’élevage
+c.132 poules pondeuses, poulettes, poules et coqs d’élevage
 (souches ponte et engraissement), jeunes coqs et
 poussins (sauf les poulets de chair)
 
 280 francs
 
-d.132 poulets de chair et dindes
+d.133 poulets de chair et dindes
 
 280 francs.
 
-Art. 62a133
+Art. 62a134
 
 Compensation du faible montant des contributions éthologiques
 en 2006
@@ -2441,7 +2442,7 @@ Données
 
 1 En complément aux données portant sur les structures des exploitations, prévues
 
-dans l’ordonnance du 7 décembre 1998 sur les données agricoles134, l’exploitant
+dans l’ordonnance du 7 décembre 1998 sur les données agricoles135, l’exploitant
 communique ou transmet notamment à l’autorité désignée par son canton de domicile:
 a.
 
@@ -2452,17 +2453,17 @@ b.
 la preuve, selon le titre 1, chapitre 3, qu’il fournit les prestations écologiques
 requises;
 
-130
 131
+132
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 232).
 Nouvelle teneur selon le ch. II de l’O du 21 sept. 2001, en vigueur depuis
 le 1er janv. 2002 (RO 2001 2513).
-132 Introduite par le ch. II de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+133 Introduite par le ch. II de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2513).
-133 Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur du 1er janv. 2007 au 31 déc. 2007
+134 Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur du 1er janv. 2007 au 31 déc. 2007
 (RO 2006 4827).
-134 RS 919.117.71
+135 RS 919.117.71
 
 31
 
@@ -2473,7 +2474,7 @@ Agriculture
 c.
 
 les surfaces pour lesquelles il souhaite recevoir des contributions en vertu de
-la LPN135;
+la LPN136;
 
 d.
 
@@ -2485,11 +2486,11 @@ e.
 la confirmation de l’exactitude des données par le requérant et par le service
 de contrôle associé;
 
-f.136 les paiements directs de l’UE octroyés au titre des surfaces exploitées par
+f.137 les paiements directs de l’UE octroyés au titre des surfaces exploitées par
 tradition à l’étranger, pour l’année précédente.
 1bis A la demande du canton, les exploitants d’entreprises agricoles ayant des surfaces exploitées par tradition dans la zone limitrophe étrangère doivent produire une
 attestation du service officiel étranger chargé du versement, sur laquelle figure le
-montant des paiements directs octroyés par l’UE.137
+montant des paiements directs octroyés par l’UE.138
 2 Le canton établit une liste récapitulative des paiements directs couvrant l’ensemble
 
 du territoire cantonal. L’office édicte des directives à cette fin.
@@ -2499,7 +2500,7 @@ du territoire cantonal. L’office édicte des directives à cette fin.
 4 Le canton annonce chaque année à l’office les formations continues en agriculture
 
 qui, au sens de l’art. 2, al. 1bis, let. a, donnent droit aux paiements directs. L’office
-publie une liste ad hoc valable pour toute la Suisse.138
+publie une liste ad hoc valable pour toute la Suisse.139
 Art. 65
 
 Délai de demande et d’inscription
@@ -2514,22 +2515,16 @@ l’al. 1.
 
 la garde d’animaux de rente particulièrement respectueuse de l’espèce et des prestations écologiques requises doit être remise avant le 31 août de l’année précédant
 l’année de contributions.
-Art. 66
 
-Contrôles
-
-1 Pour l’exécution des contrôles, les cantons peuvent associer des organisations pré-
-
-sentant toutes garanties de compétence et d’indépendance; ils supervisent, par sondage, les activités de contrôle des organisations associées ou accréditées. Pour ce
-135
 136
+137
 
 RS 451
 Introduite par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 883).
-137 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 883).
 138 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 883).
+139 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 883).
 
 32
@@ -2538,14 +2533,21 @@ Introduite par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avri
 
 Paiements directs
 
+Art. 66
+
+Contrôles
+
+1 Pour l’exécution des contrôles, les cantons peuvent associer des organisations pré-
+
+sentant toutes garanties de compétence et d’indépendance; ils supervisent, par sondage, les activités de contrôle des organisations associées ou accréditées. Pour ce
 faire, les cantons sont habilités à édicter des instructions pour l’exécution
-des contrôles.139
+des contrôles.140
 1bis Le contrôle des programmes de production extensive, culture biologique, contributions éthologiques et prestations écologiques requises a lieu entre le 1er octobre de
-l’année qui précède l’année de contribution et le 30 septembre de l’année de contribution.140
+l’année qui précède l’année de contribution et le 30 septembre de l’année de contribution.141
 2 Les exploitants qui demandent des contributions pour la culture biologique selon le
 
 titre 3, chap. 3, doivent être contrôlés par un organisme de certification accrédité
-conformément à l’art. 28 ou 29 de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique141. Les cantons surveillent les contrôles. Les organismes de
+conformément à l’art. 28 ou 29 de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique142. Les cantons surveillent les contrôles. Les organismes de
 certification mettent les documents nécessaires à la prise de la décision concernant
 l’octroi des contributions à la disposition des cantons.
 3 Le canton ou l’organisation contrôle les données fournies par l’exploitant, le res-
@@ -2553,12 +2555,12 @@ l’octroi des contributions à la disposition des cantons.
 pect des conditions et des charges et le droit aux paiements directs.
 4 Les cantons font le nécessaire pour que:
 
-a.142 la fréquence et la coordination des inspections soient régies par l’ordonnance
-du 14 novembre 2007 sur la coordination des inspections dans les exploitations agricoles143;
+a.143 la fréquence et la coordination des inspections soient régies par l’ordonnance
+du 14 novembre 2007 sur la coordination des inspections dans les exploitations agricoles144;
 b.
 
 les contrôles, notamment en matière de garde d’animaux, soient en partie
-effectués sans préavis.144
+effectués sans préavis.145
 
 5 Le canton ou l’organisation informe immédiatement l’exploitant des manquements
 
@@ -2568,6 +2570,30 @@ canton ou l’organisation procède à un nouveau contrôle dans les 48 heures.
 6 Les cantons établissent, selon les instructions de l’office, un rapport annuel relatif à
 
 leur activité de contrôle et aux sanctions qu’ils ont arrêtées.
+
+140
+141
+142
+143
+144
+145
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5321).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6117).
+RS 910.18
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6117).
+RS 910.15
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5321).
+
+33
+
+910.13
+
+Agriculture
 
 Chapitre 2
 
@@ -2581,39 +2607,15 @@ Montant et décompte
 
 celles-ci en fonction de la situation le jour de référence. Pour les animaux de rente
 consommant des fourrages grossiers, les contributions sont fixées en fonction de
-139
-140
-141
-142
-143
-144
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5321).
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6117).
-RS 910.18
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6117).
-RS 910.15; RO 2007 6167
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5321).
-
-33
-
-910.13
-
-Agriculture
-
 l’effectif déterminant selon l’art. 29. En ce qui concerne les autres animaux de rente,
 est déterminant l’effectif moyen gardé dans l’exploitation pendant les douze mois
-précédant le jour de référence.145
+précédant le jour de référence.146
 2 Le jour de référence est la date de relevé fixée selon l’ordonnance du 7 décembre
 
-1998 sur les données agricoles146.
+1998 sur les données agricoles147.
 3 Le montant versé pour chaque mesure est calculé en fonction des classes de gran-
 
-deur prévues à l’art. 20.147
+deur prévues à l’art. 20.148
 4 Pour le calcul du montant total versé à l’exploitant, il est tenu compte de l’ordre
 
 suivant:
@@ -2629,7 +2631,7 @@ c.
 
 la réduction des contributions en vertu de l’art. 70;
 
-d.148 la déduction des paiements directs de l’UE conformément à l’art. 4a.149
+d.149 la déduction des paiements directs de l’UE conformément à l’art. 4a.150
 Art. 68
 
 Versement des paiements directs
@@ -2649,11 +2651,11 @@ lui avancer les fonds nécessaires à cet effet.
 
 principal accompagné de la liste récapitulative et avant le 1er mars de l’année suivante le décompte final accompagné des listes des paiements.
 
-145
 146
 147
 148
 149
+150
 
 34
 
@@ -2685,7 +2687,7 @@ Réduction et refus des contributions
 
 1 Les cantons réduisent ou refusent les paiements directs conformément à la Direc-
 
-tive du 27 janvier 2005 sur la réduction des paiements directs, édictée par la Conférence des directeurs cantonaux de l’agriculture, lorsque le requérant:150
+tive du 27 janvier 2005 sur la réduction des paiements directs, édictée par la Conférence des directeurs cantonaux de l’agriculture, lorsque le requérant:151
 a.
 
 donne, intentionnellement ou par négligence, des indications fausses;
@@ -2714,7 +2716,7 @@ décision ayant force exécutoire.
 3 En cas de violation intentionnelle ou répétée des dispositions, les cantons peuvent
 
 refuser le versement des contributions pendant cinq ans au maximum.
-Art. 70a151
+Art. 70a152
 
 Force majeure
 
@@ -2737,11 +2739,11 @@ c.
 
 la destruction accidentelle d’étables faisant partie de l’exploitation;
 
-150
+151
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6117).
-151 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+152 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
 
 35
@@ -2773,7 +2775,7 @@ valeurs moyennes dans le passé.
 
 par écrit, à l’autorité cantonale compétente dans un délai de dix jours à partir du
 moment où ils ont été constatés.
-Art. 70b152
+Art. 70b153
 
 Prescriptions en matière de prophylaxie des épizooties
 
@@ -2801,13 +2803,13 @@ combe pas aux cantons.
 3 Il surveille l’exécution dans les cantons.
 4 Il peut édicter des instructions concernant la présentation des enregistrements et
 
-des documents nécessaires au contrôle. 153
+des documents nécessaires au contrôle.154
 
-152
+153
 
 Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4827).
-153 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+154 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
 
 36
@@ -2816,11 +2818,11 @@ Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2
 
 Paiements directs
 
-Art. 73154
-Art. 73a155
+Art. 73155
+Art. 73a156
 
 Dispositions transitoires concernant la modification
-du 26 novembre 2003156
+du 26 novembre 2003157
 
 1 Les dispositions du droit en vigueur dans l’annexe s’appliquent à l’année de mise
 
@@ -2851,7 +2853,7 @@ c.
 qu’il a reçu des paiements directs en 2003 et satisfait en 2004 aux autres
 conditions requises pour l’octroi des paiements directs.
 
-Art. 73b157
+Art. 73b158
 
 Dispositions transitoires de la modification du 14 novembre 2007
 
@@ -2868,14 +2870,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-154
 155
+156
 
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5321).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5321).
-156 RO 2003 5321
-157 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+157 RO 2003 5321
+158 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6117).
 
 37
@@ -2884,7 +2886,7 @@ Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 
 
 Agriculture
 
-Annexe158
+Annexe159
 (titre 1, chap. 3)
 
 Prestations écologiques requises: règles techniques
@@ -2942,7 +2944,7 @@ preuve que, malgré cet accroissement, le bilan de phosphore reste équilibré s
 marge de tolérance, grâce aux mesures techniques prises et aux contrats de prise en
 charge d’engrais de ferme.
 
-158
+159
 
 38
 
@@ -2964,7 +2966,7 @@ prairies peu intensives. L’al. 4 est réservé.
 4 Eu égard à la problématique du phosphore, les exploitations situées dans une aire
 
 d’alimentation (Z) que le canton a délimitée conformément à l’art. 29, al. 1, let. d de
-l’ordonnance du 28 octobre 1998 sur la protection des eaux (OPE)159, et qui présentent selon «Suisse-Bilan» un taux d’auto-fertilisation en phosphore (production
+l’ordonnance du 28 octobre 1998 sur la protection des eaux (OPE)160, et qui présentent selon «Suisse-Bilan» un taux d’auto-fertilisation en phosphore (production
 d’éléments fertilisants avant la cession des engrais de ferme, divisée par le besoin
 des cultures en éléments fertilisants) supérieur à 100 %, peuvent épandre au maximum 80 % de leurs besoins en phosphore. Les dispositions visées à l’al. 3
 s’appliquent si l’exploitant prouve à l’aide d’échantillons de sol prélevés par les
@@ -2995,7 +2997,7 @@ dans la zone de montagne II; 0,9 UGBF/ha dans la zone de montagne III et
 lorsqu’il s’agit d’exploitations pratiquant des cultures spéciales et la garde d’animaux sans base fourragère, les cantons peuvent exiger un bilan de fumure même si
 les limites mentionnées ci-dessus ne sont pas atteintes.
 
-159
+160
 
 RS 814.201
 
@@ -3054,24 +3056,24 @@ surface agricole utile qu’elle y exploite sous d’autres formes.
 2 Lorsqu’il s’agit de surfaces de compensation écologique réparties entre plusieurs
 exploitants, le service compétent délimite les différents éléments et spécifie les
 surfaces partielles attribuées à chacun des exploitants.
+3 Des bandes de surface herbagère d’une largeur minimale de 0,5 m doivent être
 
+maintenues le long des chemins. L’apport d’engrais et l’application de produits
+phytosanitaires ne sont pas autorisés sur ces bandes herbeuses.
 40
 
 910.13
 
 Paiements directs
 
-3 Des bandes de surface herbagère d’une largeur minimale de 0,5 m doivent être
-
-maintenues le long des chemins. L’apport d’engrais et l’application de produits
-phytosanitaires ne sont pas autorisés sur ces bandes herbeuses.
 4 Le canton peut autoriser le non-aménagement de bandes de surface herbagère ou
 
 de surface à litière le long de haies, de bosquets champêtres et des berges boisées
 selon l’art. 7, al.5, let. a,
 a.
 
-lorsque des conditions techniques particulières l’exigent (p. ex. largeur insuffisante entre deux haies), ou
+lorsque des conditions techniques particulières l’exigent (p. ex. largeur
+insuffisante entre deux haies), ou
 
 b.
 
@@ -3086,7 +3088,7 @@ surfaces faisant l’objet d’une autorisation selon l’al. 4.
 Surfaces de compensation écologique imputables
 
 Les types de surface de compensation écologique décrits ci-après sont imputables à
-la part de compensation écologique exigée à l’art. 7, al. 1, pour autant que les conditions et les charges qui y ont trait soient respectées. Ne sont imputables ni les surfaces exclues de la surface agricole utile en vertu de l’art. 16 OTerm160, ni celles qui
+la part de compensation écologique exigée à l’art. 7, al. 1, pour autant que les conditions et les charges qui y ont trait soient respectées. Ne sont imputables ni les surfaces exclues de la surface agricole utile en vertu de l’art. 16 OTerm161, ni celles qui
 sont exclues du droit aux contributions selon l’art. 42.
 
 3.1.1
@@ -3108,7 +3110,7 @@ Pâturages extensifs
 Pâturages maigres
 Conditions et charges:
 
-160
+161
 
 –
 
@@ -3122,6 +3124,10 @@ surface minimale d’un seul tenant: 20 ares;
 
 principale utilisation: pâture une fois par an au minimum (fauche de nettoyage autorisée);
 
+–
+
+produits phytosanitaires (PPS): uniquement traitement plante par plante (traitement modéré des arbres autorisé);
+
 RS 910.91
 
 41
@@ -3129,10 +3135,6 @@ RS 910.91
 910.13
 
 Agriculture
-
-–
-
-produits phytosanitaires (PPS): uniquement traitement plante par plante (traitement modéré des arbres autorisé);
 
 –
 
@@ -3168,7 +3170,7 @@ l’accord de l’autorité forestière cantonale,
 –
 
 PPS: uniquement avec l’accord de l’autorité forestière cantonale (O du
-30 nov. 1992 sur les forêts161),
+30 nov. 1992 sur les forêts162),
 
 –
 
@@ -3194,24 +3196,26 @@ selon l’art. 54)
 Arbre avec fruits à noyau ou à pépins, noyers
 Conditions et charges:
 Les prescriptions formulées à l’art. 54 s’appliquent avec les dérogations suivantes:
-–
-161
+
+162
 
 42
 
+–
+
 le nombre minimum de 20 arbres par exploitation n’est pas exigé,
+
+–
+
+les arbres fruitiers haute-tige se trouvant dans les cultures fruitières sont
+imputables à la part de compensation écologique prévue à l’art. 7, al. 1.
 RS 921.01
 
 910.13
 
 Paiements directs
 
-–
-
 3.1.2.4
-
-les arbres fruitiers haute-tige se trouvant dans les cultures fruitières sont
-imputables à la part de compensation écologique prévue à l’art. 7, al. 1.
 
 Arbres isolés indigènes adaptés au site et allées d’arbres
 
@@ -3313,10 +3317,9 @@ surface de l’exploitation ou qu’ils n’ont une bande de surface herbagère 
 Surfaces viticoles présentant une biodiversité naturelle
 
 Conditions et charges:
+–
 
 44
-
-–
 
 couverture du sol entre les rangs: végétation naturelle sur au moins 50 % de
 la surface viticole,
@@ -3376,7 +3379,7 @@ part de néophytes envahissantes excédant 5 % de la surface totale.
 Des parties de surfaces peuvent être exclues.
 Exceptions:
 Pour les surfaces remplissant les critères de qualité de l’ordonnance du 4 avril 2001
-sur la qualité écologique (OQE)162, il est possible de déroger à l’exigence concernant
+sur la qualité écologique (OQE)163, il est possible de déroger à l’exigence concernant
 la couverture du sol et le travail du sol dans la mesure où toutes les autres conditions
 sont remplies. D’entente avec le service cantonal de protection de la nature, le canton peut accorder d’autres dérogations aux principes énoncés ci-dessus afin de
 promouvoir des espèces particulières.
@@ -3409,8 +3412,9 @@ comptent comme une culture si elles dépassent 10 % des terres assolées.
 20 % ou de 30 % au moins, elles comptent respectivement comme deux et trois
 cultures, indépendamment du nombre d’années pendant lesquelles les terres ont été
 utilisées pour les cultures principales. Les cultures maraîchères qui comprennent
-
-162
+plusieurs espèces appartenant à au moins deux familles sont prises en compte de la
+même manière que les prairies artificielles.
+163
 
 RS 910.14
 
@@ -3419,9 +3423,6 @@ RS 910.14
 910.13
 
 Agriculture
-
-plusieurs espèces appartenant à au moins deux familles sont prises en compte de la
-même manière que les prairies artificielles.
 
 4.2
 
@@ -3435,8 +3436,6 @@ En %
 a.
 
 céréales, au total (maïs et avoine non compris)
-
-66
 
 b.
 
@@ -3458,12 +3457,13 @@ prairies artificielles
 
 50
 
+e.
+
 prairies à maïs (autorisation d’utiliser des herbicides dans
 les lignes uniquement)
 
 60
 
-e.
 f.
 
 avoine
@@ -3507,6 +3507,8 @@ tabac
 25
 
 m. pois protéagineux
+
+66
 
 15
 
@@ -3764,7 +3766,7 @@ et à la culture fourragère
 1 Dans le cadre des prestations écologiques requises, les produits phytosanitaires
 
 autorisés selon l’ordonnance du 18 mai 2005 sur les produits phytosanitaires
-(OPPh)163 et qui ne sont pas mentionnés à l’al. 2 peuvent être utilisés librement
+(OPPh)164 et qui ne sont pas mentionnés à l’al. 2 peuvent être utilisés librement
 conformément aux prescriptions d’utilisation.
 2 Dans le cadre des prestations écologiques requises, l’utilisation des produits phyto-
 
@@ -3811,7 +3813,7 @@ spécifiques à chaque espèce.
 – Protection
 phytosanitaire
 
-163
+164
 
 50
 
