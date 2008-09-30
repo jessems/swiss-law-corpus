@@ -1,64 +1,72 @@
 ---
 jurisdiction: "ZG"
 number: "651.31"
-title: "Anforderungsprofil für die Mitglieder des Bankrates und der Revisionsstelle der Zuger Kantonalbank"
+title: "Anforderungsprofil für die vom Kanton delegierten Mitglieder des Bankrates der Zuger Kantonalbank"
 lang: "de"
-version: "2001-05-01"
-source: "https://www.lexfind.ch/tolv/112958/de"
+version: "2008-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/651.31/versions/781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20905"
-format: "pdf"
+format: "lexwork"
 ---
 
 651.31
 
-Anforderungsprofil
-für die Mitglieder des Bankrates
-und der Revisionsstelle
-der Zuger Kantonalbank
-vom 6. März 2001
+Anforderungsprofil für die vom Kanton delegierten Mitglieder des Bankrates der Zuger Kantonalbank
+
+Vom 23. September 2008 (Stand 1. Oktober 2008)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 35 Abs. 2 des Gesetzes über die Zuger Kantonalbank vom
-20. Dezember 19731), in der Fassung vom 25. Mai 20002),
+
+gestützt auf § 35 Abs. 2 des Gesetzes über die Zuger Kantonalbank vom 20. Dezember 1973[^1],
+
 beschliesst:
-§1
-Als Mitglieder des Bankrates können Personen gewählt werden, die bei
-ganzheitlicher Beurteilung im Wesentlichen folgendem Anforderungsprofil
-entsprechen:
-– Keine Interessenbindung, welche die Tätigkeit als Mitglied des Bankrates
-beeinträchtigen könnte
-– Führungserfahrung zwecks Unterstützung und Kontrolle der Geschäftsleitung
-– Teamfähigkeit
-– Verständnis für volkswirtschaftliche und betriebswirtschaftliche Zusammenhänge sowie für das Banken- und Finanzwesen
-– Genügend Zeit für die Mitarbeit im Bankrat
-– Alter, welches es ermöglicht, mindestens eine Amtsdauer von 4 Jahren
-dem Bankrat anzugehören.
 
-1)
-2)
+###### § 1 Grundsatz
 
-BGS 651.1
-GS 27, 105
+<sup>1</sup> Zur Wahrnehmung seiner Aufgaben muss der Bankrat als Gremium die dafür notwendigen Voraussetzungen, insbesondere Fachkenntnisse, Erfahrung sowie zeitliche Verfügbarkeit aufweisen.
 
-1
-2. A. – 1. 1. 2007 – 0
+###### § 2 Kompetenzfelder
 
-651.31
-§2
-Als Mitglieder der Revisionsstelle können Personen gewählt werden, die
-bei ganzheitlicher Beurteilung im Wesentlichen folgendem Anforderungsprofil entsprechen:
-– Keine Interessenbindung, welche die Tätigkeit als Mitglied der Revisionsstelle beeinträchtigen könnte
-– Rechtskenntnisse im Bereich des Rechnungswesens und der Revision,
-Kenntnisse der Rechnungslegung
-– Praktische Erfahrung im Bereich des Revisionswesens
-– Kenntnisse im Bereich der Betriebswirtschaft aufgrund der Ausbildung
-oder der Tätigkeit, insbesondere im Bereich Banken- und Finanzwesen
-– Genügend Zeit für die Mitarbeit in der Revisionsstelle
-– Alter, welches es ermöglicht, mindestens eine Amtsdauer von 4 Jahren der
-Revisionsstelle anzugehören.
-§3
-Dieses Anforderungsprofil gilt ab dem 1. Mai 2001.
-§4
-Die Beschlussfassung erfolgt unter dem Vorbehalt, dass die Generalversammlung 2001 der Zuger Kantonalbank der Änderung vom 25. Mai 2000
-des Gesetzes über die Zuger Kantonalbank zustimmt.
+<sup>1</sup> Der Regierungsrat wirkt bei der Wahl der von ihm delegierten Mitglieder darauf hin, dass der Bankrat folgende sieben Kompetenzfelder abdeckt:
 
-2
+- a) Strategische Bankführung / Unternehmensführung;
+- b) Finanzrecht / Compliance / Regulation;
+- c) Rechnungslegung / Controlling;
+- d) Strategische Informatiktechnologie (IT);
+- e) Risikomanagement;
+- f) Vertiefte Branchenkenntnisse;
+- g) Kommunikation / Marketing.
+
+###### § 3 Anforderungsprofil
+
+<sup>1</sup> Die Mitglieder des Bankrates haben im Wesentlichen folgende Anforderungen zu erfüllen:
+
+- a) Fachkenntnisse und Erfahrung in mindestens einem der in § 2 genannten Kompetenzfelder;
+- b) Führungserfahrung;
+- c) Unabhängigkeit zur Vermeidung von Interessenkonflikten;
+- d) Sozialkompetenz;
+- e) Zeitliche Verfügbarkeit;
+- f) Alter, welches mindestens eine Amtsdauer von vier Jahren ermöglicht.
+
+###### § 4 Schlussbestimmungen
+
+<sup>1</sup> Durch diesen Beschluss wird das Anforderungsprofil vom 6. März 2001[^2] aufgehoben.
+
+<sup>2</sup> Dieses Anforderungsprofil gilt ab dem 1. Oktober 2008.
+
+GS 29, 911
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 23.09.2008 | 01.10.2008 | Erlass | Erstfassung | GS 29, 911 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.09.2008 | 01.10.2008 | Erstfassung | GS 29, 911 |
+
+[^1]: BGS 651.1
+[^2]: GS 27, 109
