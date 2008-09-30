@@ -4,8 +4,8 @@ sr: "420.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/847"
 title: "Verordnung vom 22. November 2006 über die Begleitmassnahmen für die Beteiligung der Schweiz an den Forschungsrahmenprogrammen der Europäischen Gemeinschaften"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20070101-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Europäischen Gemeinschaften
 
 420.132
 
-vom 22. November 2006 (Stand am 27. Dezember 2006)
+vom 22. November 2006 (Stand am 1. Oktober 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 1 des Forschungsgesetzes vom 7. Oktober 19831
@@ -54,27 +54,29 @@ b.
 
 Überprüfung der Wirksamkeit der Schweizer Beteiligung an den Forschungsrahmenprogrammen;
 
-c.
-
-Vertretung von Schweizer Anliegen in Gremien und Institutionen der Europäischen Gemeinschaften im Bereich der Forschung, der technologischen
-Entwicklung und der Demonstration;
-
+c.2 Vertretung von Schweizer Anliegen in Gremien und Institutionen der Europäischen Gemeinschaften im Bereich der Forschung, der technologischen
+Entwicklung und Demonstration sowie in Gremien und Institutionen des
+internationalen Projekts ITER/Broader Approach;
 d.
 
 Gewährung von Beiträgen für die Vorbereitung von Projektvorschlägen im
-Rahmen der Forschungsrahmenprogramme.
+Rahmen der Forschungsrahmenprogramme;
 
 AS 2006 5699
 1
 SR 420.1
+2
+Fasssung gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4143).
 
 1
 
 420.132
 
-Art. 3
-
 Wissenschaft und Forschung
+
+e.3 Gewährung von Beiträgen im Rahmen der Schweizer Teilnahme am internationalen Projekt ITER/Broader Approach.
+Art. 3
 
 Information und Beratung
 
@@ -111,40 +113,47 @@ b.
 
 bei der administrativen Vorbereitung von Strukturen gemäss Artikel 169
 oder 171 des Vertrags zur Gründung der Europäischen Gemeinschaft in der
-Fassung vom 24. Dezember 20022, an der sich ein Forschungsorgan, eine
-Organisation oder ein Unternehmen mit Sitz in der Schweiz beteiligt.
+Fassung vom 24. Dezember 20024, an der sich ein Forschungsorgan, eine
+Organisation oder ein Unternehmen mit Sitz in der Schweiz beteiligt;
 
+c.5 bei der Vertretung von Schweizer Anliegen in Gremien und Institutionen des
+internationalen Projektes ITER/Broader Approach oder der technischen und
+administrativen Vorbereitung von Forschungs- und Entwicklungsprojekten
+im Rahmen des internationalen Projektes ITER/Broader Approach.
 2 Die entstehenden Zusatzkosten können durch das Staatssekretariat vergütet wer-
 
 den. Die Vergütung richtet sich nach:
 
-2
 3
 4
+5
 
 2
 
-a.
-
-den Bestimmungen des 6. Abschnitts des 4. Kapitels (Art. 41–54) der Verordnung des EFD vom 6. Dezember 20013 zur Bundespersonalverordnung;
-und
-
-b.
-
-den Bestimmungen der Richtlinien des Bundesrates vom 1. Februar 20064
-für die Entsendung von Delegationen an internationale Konferenzen sowie
-für deren Vorbereitung und Folgearbeiten.
-
-ABl. C 325 vom 24. Dezember 2002, S. 33 (Internet: http://europa.eu.int/eurlex/lex/de/treaties/index.htm).
-SR 172.220.111.31
-BBl 2006 2455
+Eingefügt gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4143).
+ABl. C 325 vom 24. Dezember 2002, S. 33 oder
+http://eur-lex.europa.eu/de/treaties/index.htm
+Eingefügt gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4143).
 
 Begleitmassnahmen für die Beteiligung der Schweiz an den
 Forschungsrahmenprogrammen der Europäischen Gemeinschaften
 
-Art. 6
-
 420.132
+
+a.
+
+den Bestimmungen des 6. Abschnitts des 4. Kapitels (Art. 41–54) der Verordnung des EFD vom 6. Dezember 20016 zur Bundespersonalverordnung;
+und
+
+b.
+
+den Bestimmungen der Richtlinien des Bundesrates vom 1. Februar 20067
+für die Entsendung von Delegationen an internationale Konferenzen sowie
+für deren Vorbereitung und Folgearbeiten.
+
+Art. 6
 
 Gewährung von Beiträgen für die Vorbereitung
 von Projektvorschlägen
@@ -182,11 +191,110 @@ einer Jahresbilanzsumme von höchstens 66,7 Millionen Franken.
 4 Das Staatssekretariat erstellt eine Wegleitung über die Gesuchseinreichung und
 
 stellt die entsprechenden Formulare zur Verfügung.
+Art. 6a8
+
+Gewährung von Beiträgen im Rahmen der Schweizer Teilnahme
+am internationalen Projekt ITER/Broader Approach
+
+1 Das Departement oder das Staatssekretariat kann für Forschungs- und Entwick-
+
+lungsarbeiten im Hinblick auf die Schweizer Teilnahme am internationalen Projekt
+ITER/Broader Approach Beiträge gewähren.
+
+6
+7
+8
+
+SR 172.220.111.31
+BBl 2006 2455
+Eingefügt gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4143).
+
+3
+
+420.132
+
+Wissenschaft und Forschung
+
+2 Beiträge werden auf Gesuch hin an Forschungsinstitutionen, Organisationen und
+
+Unternehmen mit Sitz in der Schweiz gewährt, welche mindestens eine der folgenden Bedingungen erfüllen:
+a.
+
+einen bereits bestehenden Technologievorsprung im Bereich der Fusionsenergie ausbauen und sich damit aktiv an der Entwicklung der Fusionstechnologie beteiligen;
+
+b.
+
+durch eine Valorisierung des Wissens die Zusammenarbeit und den Technologietransfer in andere Technologiebereiche fördern und damit die Leistung
+des Forschungs- und Produktionsstandortes Schweiz stärken;
+
+c.
+
+durch die Bereitstellung von Komponenten, Anlagen oder Dienstleistungen
+im Rahmen der Schweizer Teilnahme am internationalen Projekt ITER/
+Broader Approach zur Förderung der Industrie im Bereich der Fusionsenergie und verwandter Forschungsinfrastrukturen beitragen.
+
+3 Die Beiträge werden für die folgenden Kostenarten ausgerichtet:
+
+a.
+
+Personalkosten unter Verwendung der effektiven Lohnansätze bis zu den
+Maximalansätzen der Kommission für Technologie und Innovation (KTI);
+
+b.
+
+Abschreibungskosten gemäss Handbuch für die Haushalt- und Rechnungsführung in der Bundesverwaltung;
+
+c.
+
+Kosten für Verbrauchsmaterial;
+
+d.
+
+Reisekosten gemäss den Bestimmungen nach Artikel 5 Absatz 2 Buchstabe a;
+
+e.
+
+Gemeinkosten, die nachweislich durch die Vorbereitung oder Durchführung
+von Forschungs- und Entwicklungsarbeiten im Rahmen der Schweizer Teilnahme am internationalen Projekt ITER/Broader Approach entstehen;
+
+f.
+
+Kosten von Untervertragsnehmern, die im Rahmen der Vorbereitung oder
+Durchführung von Forschungs- und Entwicklungsarbeiten im Rahmen der
+Schweizer Teilnahme am internationalen Projekt ITER/Broader Approach
+anfallen.
+
+4 Die Beitragsgesuche sind auf den dafür vorgesehenen Formularen beim Staatssek-
+
+retariat einzureichen.
+5 Die
+
+Kostenangaben im Beitragsgesuch müssen in Schweizerfranken und ohne
+Zuschlag der Mehrwertssteuer beziehungsweise mit Zuschlag der Mehrwertssteuer
+bei Projektkosten für Untervertragsnehmer gemacht werden.
+
+6 Über die Gewährung von Beiträgen bis 1 Million Franken entscheidet das Staats-
+
+sekretariat. Für Beiträge über 1 Million Franken entscheidet das Departement.
+Beiträge ab 2 Millionen Franken bedürfen der Zustimmung der Eidgenössischen
+Finanzverwaltung.
+7 Das Staatssekretariat erstellt eine Wegleitung über die Gesuchseinreichung und
+
+stellt die entsprechenden Formulare zur Verfügung.
+
+4
+
+Begleitmassnahmen für die Beteiligung der Schweiz an den
+Forschungsrahmenprogrammen der Europäischen Gemeinschaften
+
 Art. 7
+
+420.132
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 20035 über die Begleitmassnahmen für die
+Die Verordnung vom 19. November 20039 über die Begleitmassnahmen für die
 Beteiligung der Schweiz an den Sechsten Rahmenprogrammen der Europäischen
 Gemeinschaften in den Jahren 2002–2006 wird aufgehoben.
 Art. 8
@@ -195,14 +303,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-5
+9
 
 [AS 2003 4595, 2004 5293]
 
-3
+5
 
 420.132
 
-4
+6
 
 Wissenschaft und Forschung
