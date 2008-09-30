@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20080101-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e della carne
 916.341
 
 (Ordinanza sul bestiame da macello, OBM)
-del 26 novembre 2003 (Stato 1° gennaio 2008)
+del 26 novembre 2003 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoverso 2, 22 capoverso 4, 23 capoverso 1, 48 capoverso 2, 49,
@@ -185,9 +185,7 @@ necessita del consenso dell’Ufficio federale.
 
 1° luglio e il 30 giugno precedente il rispettivo anno civile, sono stati portati mediamente almeno 50 animali per essere venduti all’asta conformemente all’articolo 7
 capoverso 2.
-3 Possono essere designati anche due mercati che, sommati, raggiungono le dimen-
 
-sioni minime previste al capoverso 2, se hanno avuto luogo nella stessa regione e
 7
 8
 9
@@ -203,6 +201,9 @@ Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 
 Agricoltura
 
+3 Possono essere designati anche due mercati che, sommati, raggiungono le dimen-
+
+sioni minime previste al capoverso 2, se hanno avuto luogo nella stessa regione e
 durante la stessa mezza giornata e se sono stati sorvegliati dagli stessi impiegati
 dell’organizzazione incaricata.
 4 Le esigenze di cui al capoverso 2 sono applicabili ai nuovi mercati soltanto a
@@ -244,6 +245,12 @@ provengano direttamente dalla regione di montagna.12
 50 000 franchi per progetto.
 4 Sono computabili le spese seguenti:
 
+10
+11
+12
+
+4
+
 a.
 
 spese d’acquisto e d’installazione, comprese le prestazioni proprie e le forniture di materiale;
@@ -252,18 +259,6 @@ b.
 
 spese di progettazione e di direzione dei lavori.
 
-5 Non sono considerate spese computabili in particolare:
-
-a.
-
-10
-11
-12
-
-4
-
-le spese amministrative, i gettoni di presenza, gli interessi, i premi assicurativi e gli emolumenti;
-
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2539).
 RS 912.1
@@ -271,6 +266,14 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6427).
 
 Bestiame da macello
+
+916.341
+
+5 Non sono considerate spese computabili in particolare:
+
+a.
+
+le spese amministrative, i gettoni di presenza, gli interessi, i premi assicurativi e gli emolumenti;
 
 b.
 
@@ -281,8 +284,6 @@ c.
 le spese di un eventuale acquisto di terreni.
 
 Art. 9
-
-916.341
 
 Domande per l’ottenimento di contributi d’infrastruttura
 
@@ -326,6 +327,9 @@ Adozione di provvedimenti volti a sgravare il mercato
 1 In caso d’offerta eccedentaria o di altre eccedenze temporanee, l’organizzazione
 
 incaricata dei compiti definiti nell’articolo 26 capoverso 1 lettere b e c può:
+
+13
+
 a.
 
 decidere ed eseguire lo sgombero dei mercati pubblici sorvegliati;
@@ -335,13 +339,6 @@ b.
 decidere e organizzare azioni d’immagazzinamento e di vendita a prezzo
 ridotto.
 
-2 Sentite le cerchie interessate, l’organizzazione incaricata stabilisce il momento, il
-
-tipo e la portata dei provvedimenti volti a sgravare il mercato e, nel quadro dei crediti stanziati, l’importo dei contributi per le azioni d’immagazzinamento e di vendita
-a prezzo ridotto.
-
-13
-
 RS 451
 
 5
@@ -350,6 +347,10 @@ RS 451
 
 Agricoltura
 
+2 Sentite le cerchie interessate, l’organizzazione incaricata stabilisce il momento, il
+
+tipo e la portata dei provvedimenti volti a sgravare il mercato e, nel quadro dei crediti stanziati, l’importo dei contributi per le azioni d’immagazzinamento e di vendita
+a prezzo ridotto.
 3 I provvedimenti stagionali volti a sgravare il mercato possono essere adottati, per
 
 ciascuna categoria di animali, per una durata massima di sei mesi all’anno.
@@ -664,8 +665,23 @@ l’indicazione è redatta almeno in una lingua ufficiale compresa dalla popolaz
 
 3 Il periodo di contingentamento è suddiviso in quattro periodi di importazione,
 corrispondenti ai trimestri.
+4 Per ogni asta, a ciascun titolare di quote del contingente doganale può essere assegnato al massimo il 40 per cento del quantitativo del contingente doganale parziale
+messo all’asta, se:
 
-Art. 18a20
+a.
+
+partecipano all’asta più di un avente diritto a quote del contingente doganale;
+e
+
+b.
+
+il quantitativo totale offerto che può essere tenuto in considerazione è maggiore del quantitativo del contingente doganale parziale messo all’asta.20
+
+5 Se, per effetto del capoverso 4, il quantitativo di contingente doganale messo
+all’asta non viene completamente assegnato, il quantitativo rimanente è immediatamente oggetto di un nuovo bando generale senza che siano previste quote massime
+di assegnazione.21
+
+Art. 18a22
 
 Condizioni e disposizioni particolari per l’assegnazione delle quote
 del contingente doganale di carne halal
@@ -697,6 +713,38 @@ fanno in modo che l’indicazione «halal» o «carne halal» sia indicata in fo
 3 Il periodo di contingentamento è suddiviso in quattro periodi di importazione,
 corrispondenti ai trimestri.
 
+20
+21
+22
+
+10
+
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2539).
+
+Bestiame da macello
+
+916.341
+
+4 Per ogni asta, a ciascun titolare di quote del contingente doganale può essere
+
+assegnato al massimo il 40 per cento del quantitativo del contingente doganale
+parziale messo all’asta, se:
+a.
+
+partecipano all’asta più di un avente diritto a quote del contingente doganale;
+e
+
+b.
+
+il quantitativo totale offerto che può essere tenuto in considerazione è maggiore del quantitativo del contingente doganale parziale messo all’asta.23
+
+5 Se, per effetto del capoverso 4, il quantitativo di contingente doganale messo
+all’asta non viene completamente assegnato, il quantitativo rimanente è immediatamente oggetto di un nuovo bando generale senza che siano previste quote massime
+di assegnazione.24
+
 Art. 19
 
 Termine di pagamento
@@ -707,27 +755,11 @@ zero è consentita soltanto dopo che è stato pagato l’intero prezzo di aggiud
 2 Sono escluse dalla disposizione del capoverso 1 le quote del contingente doganale
 
 assegnate per la durata di un periodo di contingentamento (anno civile) e le quote
-del contingente doganale dei contingenti doganali 101, 102 e 301 secondo l’allegato 2 dell’ordinanza dell’8 marzo 200221 sul libero scambio.22 In questi casi,
+del contingente doganale dei contingenti doganali 101, 102 e 301 secondo l’allegato 2 dell’ordinanza dell’8 marzo 200225 sul libero scambio.26 In questi casi,
 l’importazione all’ADC o all’aliquota di dazio zero è consentita solo se:
 a.
 
-20
-21
-22
-
-10
-
 il primo terzo del prezzo di aggiudicazione è stato pagato prima dell’importazione del primo terzo della quota del contingente doganale assegnato;
-
-Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-RS 632.421.0
-Nuovo testo giusta il n. III cov. 1 dell’O del 27 giu. 2007, in vigore dal 1° gen. 2008
-(RU 2007 3417).
-
-Bestiame da macello
-
-916.341
 
 b.
 
@@ -743,6 +775,11 @@ l’ultimo terzo del prezzo di aggiudicazione è stato pagato prima dell’impor
 
 a.
 
+23
+24
+25
+26
+
 per le quote del contingente doganale assegnate per la durata del periodo di
 contingentamento e per le quote del contingente doganale dei contingenti
 doganali 101 e 102 secondo l’allegato 2 dell’ordinanza dell’8 marzo 2002
@@ -750,27 +787,35 @@ sul libero scambio: 90 giorni per il primo terzo del prezzo di aggiudicazione,
 120 giorni per il secondo terzo e 150 giorni per l’ultimo terzo, a decorrere
 dalla data di rilascio della decisione;
 
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
+RS 632.421.0
+Nuovo testo giusta il n. III cov. 1 dell’O del 27 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 3417).
+
+11
+
+916.341
 b.
 
+Agricoltura
+
 per le altre quote del contingente doganale: 30 giorni dalla data di rilascio
-della decisione.23
+della decisione.27
 
-4 Quando si tratta di valutare se le condizioni elencate al capoverso 1 o 2 sono rispet-
+4 …28
 
-tate, si suppone che la quota acquistata all’asta sia sempre importata prima della
-quota assegnata in base a una prestazione all’interno del Paese.24
 Art. 20
 
 Garanzia
 
 1 Chiunque fa pervenire all’Ufficio federale una garanzia bancaria o un’altra garan-
 
-zia ammessa dall’articolo 49 dell’ordinanza del 5 aprile 200625 sulle finanze della
+zia ammessa dall’articolo 49 dell’ordinanza del 5 aprile 200629 sulle finanze della
 Confederazione prima dell’importazione all’ADC o all’aliquota di dazio zero, può
-essere esentato dalle disposizioni dell’articolo 19 capoversi 1 e 2.26
-2 La garanzia corrisponde alla cifra d’affari media mensile, realizzata dal richiedente
-
-sulla base delle quote del contingente doganale di bestiame da macello e carne assegnategli nel secondo anno precedente il corrispondente periodo di contingentamento.
+essere esentato dalle disposizioni dell’articolo 19 capoversi 1 e 2.30
+2 La garanzia corrisponde a un sesto delle fatture complessive per le quote di contingente doganale carne messe all’asta nel secondo anno civile precedente il rispettivo
+periodo di contingentamento.31
 3 Per le persone che nel secondo anno precedente il corrispondente periodo di con-
 
 tingentamento non avevano diritto a una parte del contingente doganale, la garanzia
@@ -778,25 +823,6 @@ corrisponde alla media del prezzo di aggiudicazione determinante del corrisponde
 periodo di contingentamento. Il prezzo di aggiudicazione determinante corrisponde
 al totale dei prezzi di aggiudicazione fissati nelle decisioni.
 4 L’Ufficio federale determina in una decisione formale l’ammontare della garanzia.
-
-23
-24
-25
-26
-
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-RS 611.01
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6427).
-
-11
-
-916.341
-
-Agricoltura
 
 Sezione 3:
 Assegnazione delle quote del contingente doganale in funzione
@@ -814,7 +840,30 @@ del Paese.
 quota percentuale della prestazione all’interno del Paese del singolo avente diritto a
 quote del contingente doganale rispetto alla prestazione complessiva all’interno del
 Paese fatta valere in modo legittimo.
+
+27
+28
+29
+30
+31
+
+12
+
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2539).
+Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dal n. I dell’O del
+9 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2539).
+RS 611.01
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6427).
+Nuovo testo giusta il n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008
+(RU 2008 3559).
+
+Bestiame da macello
+
 Art. 22
+
+916.341
 
 Prestazione all’interno del Paese
 
@@ -850,21 +899,31 @@ Art. 25
 
 industriale di minestre e salse istantanee, della farina, della polvere e simili
 (ex 0210.1991, ex 0210.2010, 0210.9911, 0210.9912, ex 0210.9961, ex 0210.9971,
-12
-
-Bestiame da macello
-
-916.341
-
 ex 0210.9981, 1602.2071, ex 1602.3110, ex 1602.3210, ex 1602.3910,
-ex 1602.4191, ex 1602.4210, ex 1602.4910, ex 1602.5091, 1602.9011) dei contingenti doganali n. 05 e 06 non è disciplinata.27
+ex 1602.4191, ex 1602.4210, ex 1602.4910, ex 1602.5091, 1602.9011) dei contingenti doganali n. 05 e 06 non è disciplinata.32
 2 La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per
 
 animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e
 ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle
-disposizioni dell’articolo 14 della legge del 18 marzo 200528 sulle dogane.29
+disposizioni dell’articolo 14 della legge del 18 marzo 200533 sulle dogane.34
 
-Sezione 5:30
+32
+33
+34
+
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2539).
+RS 631.0
+Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6427).
+
+13
+
+916.341
+
+Agricoltura
+
+Sezione 5:35
 Controllo della carne bovina di prima qualità in caso
 di importazione per via aerea
 Art. 25a
@@ -872,7 +931,7 @@ Art. 25a
 Carne bovina di prima qualità
 
 Il servizio veterinario di confine controlla le partite di carne bovina di alta qualità in
-base ai criteri fissati negli Obblighi assunti dalla Svizzera il 12 aprile 197931 in
+base ai criteri fissati negli Obblighi assunti dalla Svizzera il 12 aprile 197936 in
 materia d’importazione di carne bovina, conformemente alle istruzioni dell’Ufficio
 federale dell’agricoltura.
 
@@ -901,27 +960,7 @@ l’organizzazione di azioni d’immagazzinamento e di vendita a prezzo ridotto.
 
 2 L’Ufficio federale pubblica i bandi nel Foglio ufficiale svizzero di commercio.
 
-27
-28
-29
-30
-31
-
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-RS 631.0
-Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6427).
-Introdotta dal n. 3 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
-e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RS 916.443.10).
-RS 0.632.231.53
-
-13
-
-916.341
 Art. 27
-
-Agricoltura
 
 Accordi di prestazioni
 
@@ -937,6 +976,19 @@ di costo e per unità finali d’imputazione che permetta di attribuire univocam
 ricavi e i costi d’esercizio ai singoli accordi di prestazioni.
 4 I fornitori di prestazioni sottostanno alla sorveglianza dell’Ufficio federale.
 
+35
+36
+
+14
+
+Introdotta dal n. 3 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
+e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RS 916.443.10).
+RS 0.632.231.53
+
+Bestiame da macello
+
+916.341
+
 Capitolo 7: Disposizioni finali
 Art. 28
 
@@ -948,10 +1000,10 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199832 concernente il mercato del bestiame da macello e
+L’ordinanza del 7 dicembre 199837 concernente il mercato del bestiame da macello e
 della carne è abrogata.
-Art. 30 a 3533
-Art. 35a34
+Art. 30 a 3538
+Art. 35a39
 
 Disposizioni transitorie relative alla modifica del 9 giugno 2006
 
@@ -965,24 +1017,7 @@ previgente.
 
 2006 si applicano i termini di pagamento previsti all’articolo 19 capoversi 3 e 4 del
 diritto previgente.
-
-32
-33
-34
-
-14
-
-[RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
-Abrogati dal n. IV 72 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2539).
-
-Bestiame da macello
-
 Art. 36
-
-916.341
 
 Entrata in vigore
 
@@ -992,13 +1027,23 @@ Entrata in vigore
 2 L’articolo 7 capoverso 2 entra in vigore il 1° luglio 2004.
 3 Gli articoli 8, 9 e 17 capoverso 3 entrano in vigore il 1° gennaio 2007.
 
+37
+38
+39
+
+[RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
+Abrogati dal n. IV 72 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2539).
+
 15
 
 916.341
 
 Agricoltura
 
-Allegato35
+Allegato40
 (art. 1)
 Voce di tariffa
 
@@ -1075,7 +1120,7 @@ animali menzionati nelle voci di tariffa 0102 e 0103
 (eccettuati quelli di cinghiale e gli alimenti dietetici e per
 bambini)
 
-35
+40
 
 16
 
