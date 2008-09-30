@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2007-09-01"
-source: "https://zh.odat.ch/cc/172.11-058.html"
+version: "2008-10-01"
+source: "https://zh.odat.ch/cc/172.11-062.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -487,7 +487,7 @@ Die Staatskanzlei nimmt insbesondere folgende Aufgaben wahr:
 
 - a. Herausgabe der amtlichen Publikationsorgane,
 - b. Förderung und Koordination der Nutzung von elektronischen Mitteln zur Kommunikation und für den Geschäftsverkehr mit der Öffentlichkeit (e-Government),
-- c. Vereinheitlichung des Zugangs zu den Informationen im Sinne von § 20 Abs. 1 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^3],
+- c. [^3] Koordination der Umsetzung des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^4] durch die kantonale Verwaltung,
 - d. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
 - e. Postdienst und Weibeldienst,
 - f. Beglaubigungen,
@@ -551,7 +551,7 @@ Die Direktionen des Regierungsrates sind:
 - b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss Anhang 2 dieser Verordnung,
 - c. die Zuweisung der einzelnen Aufgabenbereiche,
 - d. Vertretungsbefugnisse und Finanzkompetenzen,
-- e. Grundsätze der Information und Kommunikation der Direktion.
+- e. [^3] Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG[^4] erforderlichen Regelungen.
 
 <sup>2</sup> Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
 
@@ -693,7 +693,7 @@ Das Generalsekretariat führt eine Geschäftskontrolle über die Direktionsgesch
 
 ###### § 76 Kantonales IT-Team
 
-Das Kantonale IT-Team (KITT) setzt sich aus je einer Vertretung der Direktionen und der Staatskanzlei zusammen. Es erfüllt die Aufgaben gemäss Verordnung über die direktionsübergreifende Informatik vom 14. Dezember 2005[^4].
+Das Kantonale IT-Team (KITT) setzt sich aus je einer Vertretung der Direktionen und der Staatskanzlei zusammen. Es erfüllt die Aufgaben gemäss Verordnung über die direktionsübergreifende Informatik vom 14. Dezember 2005[^5].
 
 # 4. Teil: Schlussbestimmung
 
@@ -943,19 +943,32 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 (§ 66)
 
-| Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
-|---|---|
+Verwaltungseinheit
+
+Sachbereiche mit Entscheidungskompetenz im eigenen Namen
+
 | 1. Direktion der Justiz und des Innern |  |
+|---|---|
 | 1.1 Jugendstaatsanwaltschaft 1.2 Gemeindeamt | Vollzug der Filmgesetzgebung. a. Erteilung und Verweigerung des Kantonsbürgerrechts, Feststellung des Schweizer Bürgerrechts, Entlassung aus dem Kantonsbürgerrecht und dem Schweizer Bürgerrecht, b. Aufsicht über das Zivilstandswesen, c. Beschwerden gegen Anordnungen der Zivilstandsämter gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004, d. Anordnungen gegenüber Gemeinden gestützt auf das Finanzausgleichsgesetz, e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden. |
 | 1.3 Handelsregisteramt | Ordnungsbussen gemäss Art. 943 OR. |
-| 4. Volkswirtschaftsdirektion |  |
+
+### 4. Volkswirtschaftsdirektion
+
 | 4.1 Amt für Wirtschaft und Arbeit | Gesamter Aufgabenbereich, ausgenommen Anordnungen betreffend die Erwerbstätigkeit kontrollpflichtiger Ausländer. |
+|---|---|
 | 4.2 Amt für Verkehr | Gesamter Aufgabenbereich. |
-| 5. Gesundheitsdirektion |  |
+
+### 5. Gesundheitsdirektion
+
 | 5.1 Veterinäramt | Gesamter Aufgabenbereich, ausgenommen Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Tierärztin oder Tierarzt. |
-| 5.2 Kantonales Laboratorium 5.3 Kantonsapotheke | Gesamter Aufgabenbereich. Gesamter Aufgabenbereich. |
+|---|---|
+| 5.2 Kantonales Laboratorium | Gesamter Aufgabenbereich. |
+| 5.3 Kantonsapotheke | Gesamter Aufgabenbereich. |
+
+| Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
+|---|---|
 | 5.4 Heilmittelkontrolle | Gesamter Aufgabenbereich, ausgenommen Bewilligungen zur Ausübung der eigenverantwortlichen Tätigkeit als Apothekerin, Apotheker, Drogistin, Drogist, Augenoptikerin oder Augenoptiker. |
-| 5.5 Psychiatrische Universitätsklinik Zürich | Gesamter Aufgabenbereich. |
+| 5.5 Psychiatrische Universitätsklinik Gesamter Zürich | Aufgabenbereich. |
 | 5.6 Psychiatriezentrum Rheinau | Gesamter Aufgabenbereich. |
 | 5.7 Psychiatrie-Zentrum Hard | Gesamter Aufgabenbereich. |
 | 5.8 Integrierte Psychiatrie Winterthur | Gesamter Aufgabenbereich. |
@@ -977,5 +990,6 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 [^1]: OS 62, 273; Begründung siehe ABl 2007, 1333.
 [^2]: LS 172.1.
-[^3]: LS 170.4.
-[^4]: LS 170.7.
+[^3]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
+[^4]: LS 170.4.
+[^5]: LS 170.7.
