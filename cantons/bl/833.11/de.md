@@ -3,21 +3,48 @@ jurisdiction: "BL"
 number: "833.11"
 title: "Verordnung zum Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/14607/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/14609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3492"
 format: "pdf"
 ---
 
+833.11
+
 1
+Erlasstitel
+
+Verordnung
+zum Ergänzungsleistungsgesetz zur AHV und IV
+
+SGS-Nr.
 
 833.11
+
+GS-Nr.
+
+36.0471
+
+Erlass-Datum
+
+18. Dezember 2007
+
+In Kraft seit
+
+1. Januar 2008
+
+Inkrafttreten der
+letzten Änderung
+
+1. Oktober 2008
 
 Verordnung
 zum Ergänzungsleistungsgesetz zur AHV und IV
 Vom 18. Dezember 2007
 
 GS 36.0471
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf die §§ 2, 2a
 Absatz 1, 2c Absatz 1 sowie 16 Absatz 2 des Ergänzungsleistungsgesetzes vom
@@ -28,8 +55,9 @@ Allgemeine Bestimmungen
 
 §1
 Geltendmachung des Anspruchs
+1
 Der Anspruch auf eine Ergänzungsleistung wird durch Einreichung des ausgefüllten und unterschriebenen Anmeldeformulars und der erforderlichen Unterlagen und Ausweise bei der Gemeindezweigstelle der kantonalen Ausgleichskasse
-am W ohnsitz der anspruchsberechtigten Person geltend gemacht.
+am Wohnsitz der anspruchsberechtigten Person geltend gemacht.
 2
 Zur Einreichung des Anmeldeformulars befugt sind die oder der Rentenberechtigte, die gesetzliche Vertreterin oder der gesetzliche Vertreter, die Ehegattin
 oder der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, die
@@ -41,36 +69,47 @@ und wirtschaftlichen Verhältnisse der versicherten Person an die kantonale
 Ausgleichskasse weiter.
 4
 Die kantonale Ausgleichskasse entscheidet durch Verfügung.
-
-1
-
 §2
 Aufgaben der Gemeindezweigstellen
 1
 Die Gemeindezweigstelle hat derjenigen Person, die für sich oder einer Drittperson eine Ergänzungsleistung geltend macht, nötigenfalls beim Ausfüllen des
 Anmeldeformulars behilflich zu sein.
 2
-Erhält die Gemeindezweigstelle am W ohnsitz der anspruchsberechtigten
+Erhält die Gemeindezweigstelle am Wohnsitz der anspruchsberechtigten
 Person Kenntnis von Änderungen der persönlichen Verhältnisse, von wesentlichen Änderungen der wirtschaftlichen Verhältnisse oder von Adressänderungen
-der anspruchsberechtigten Person oder derjenigen Familienglieder, die in die
 1
 
 GS 25.130, SGS 833
 
-80 - 1.1.2008
-
-2
+82 - 1.1.2009
 
 833.11
 
+3
+
+der anspruchsberechtigten Person oder derjenigen Familienglieder, die in die
 Berechnung der Ergänzungsleistung einbezogen werden, so hat sie diese von
 sich aus der kantonalen Ausgleichskasse zu melden.
+
+C.
+
 §3
 Publikationen, Formulare
 Die kantonale Ausgleichskasse erlässt die für die Durchführung des Gesetzes
 erforderlichen Publikationen und erstellt die amtlichen Formulare.
 
+§6
+Regelungsbereich
+Die §§ 7 - 24 regeln die Kosten, die gemäss Artikel 14 Absatz 1 die Bundesgesetzes vom 6. Oktober 2006 1 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vergütet werden.
+
 B.
+
+§7
+Zeitlich massgebende Kosten
+Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden für
+dasjenige Kalenderjahr vergütet, in dem sie entstanden sind.
+
+2
 
 Heime
 
@@ -112,35 +151,21 @@ Persönliche Auslagen
 Der anrechenbare Betrag für persönliche Auslagen der in Heimen oder Spitälern
 lebenden Personen beträgt 360 Franken pro Monat.
 
-C.
 I.
 
+833.11
 Vergütung von Krankheits- und Behinderungskosten
 Allgemeine Bestimmungen
 
-80 - 1.1.2008
-
-3
-
-833.11
-
-§6
-Regelungsbereich
-Die §§ 7 - 24 regeln die Kosten, die gemäss Artikel 14 Absatz 1 die Bundesgesetzes vom 6. Oktober 2006 1 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vergütet werden.
-§7
-Zeitlich massgebende Kosten
-Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden für
-dasjenige Kalenderjahr vergütet, in dem sie entstanden sind.
 §8
 Einreichungsfrist
 Die Kosten gemäss § 7 werden vergütet, wenn:
-a. die Vergütung innert 12 Monaten nach Rechnungsstellung geltend gemacht
+a.2 die Vergütung innert 15 Monaten nach Rechnungsstellung geltend gemacht
 wird; und
 b. die Kosten in einem Zeitabschnitt entstanden sind, während dem Anspruch
 auf Ergänzungsleistungen bestanden hat.
 §9
 Höchstbeträge (Artikel 14 Absätze 3 und 4 ELG)
-1
 Für die zusätzlich zur jährlichen Ergänzungsleistung vergütungsberechtigten
 Krankheits- und Behinderungskosten gelten folgende Höchstbeträge pro Jahr:
 a. bei zu Hause lebenden Personen:
@@ -154,6 +179,9 @@ den Personen
 10'000 Fr.
 b. bei in Heimen oder Spitälern lebenden Personen
 6'000 Fr.
+
+1
+
 2
 
 Bei zu Hause lebenden Personen mit einem Anspruch auf eine Hilflosenentschädigung der IV oder der Unfallversicherung erhöht sich der Betrag gemäss
@@ -163,33 +191,38 @@ a. bei mittelschwerer Hilflosigkeit auf
 60'000 Fr.
 b. bei schwerer Hilflosigkeit auf
 90'000 Fr.
+
 3
 
-Bei zu Hause lebenden Ehepaaren mit Anspruch auf eine Hilflosenentschädigung der IV oder der Unfallversicherung erhöht sich der Betrag gemäss Absatz
-1 Buchstabe a Ziffer 3, soweit die Kosten für Pflege und Betreuung durch die
-Hilflosenentschädigung nicht gedeckt sind, wie folgt:
-
 1
+2
 
-SR 831.30
+Bei zu Hause lebenden Ehepaaren mit Anspruch auf eine HilflosenentschädiSR 831.30
+Fassung vom 16. September 2008 (GS 36.773), in Kraft seit 1. Oktober 2008.
 
-80 - 1.1.2008
-
-4
+82 - 1.1.2009
 
 833.11
 
-a. bei schwerer Hilflosigkeit beider Ehegatten auf
-b. bei mittelschwerer Hilflosgkeit beider Ehegatten auf
-c. bei mittelschwerer und schwerer Hilflosigkeit beider Ehegatten auf
-d. bei schwerer Hilflosigkeit eines Ehegatten auf
-e. bei mittelschwerer Hilflosigkeit eines Ehegatten auf
+5
 
+gung der IV oder der Unfallversicherung erhöht sich der Betrag gemäss Absatz
+1 Buchstabe a Ziffer 3, soweit die Kosten für Pflege und Betreuung durch die
+Hilflosenentschädigung nicht gedeckt sind, wie folgt:
+a. bei schwerer Hilflosigkeit beider Ehegatten auf
 180'000 Fr.
+b. bei mittelschwerer Hilflosgkeit beider Ehegatten auf
 120'000 Fr.
-150'000 Fr.
+c. bei mittelschwerer und schwerer Hilflosigkeit beider Ehe150'000 Fr.
+gatten auf
+d. bei schwerer Hilflosigkeit eines Ehegatten auf
 115'000 Fr.
+e. bei mittelschwerer Hilflosigkeit eines Ehegatten auf
 85'000 Fr.
+
+3
+
+4
 
 § 10
 Verhältnis zu Leistungen anderer Versicherungen
@@ -218,12 +251,7 @@ werden vergütet.
 2
 Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie
 während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
-3
-Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte
-werden nicht vergütet.
-4
-W ird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so
-ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
+
 1
 
 1
@@ -236,36 +264,26 @@ SR 831.30
 SR 831.301
 SR 831.30
 
-80 - 1.1.2008
-
-5
-
 833.11
 
-6
-
-833.11
-
-Kosten für Arzt, Zahnarzt, Arznei, Pflege und Betreuung
-
-Artikel 10 Absatz 2 Buchstabe a ELG 1 begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
-
-§ 12
-Kostenbeteiligung
-Die Beteiligung gemäss Artikel 64 des Bundesgesetzes vom 18. März 1994 1 über
-die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
-
-§ 17
-Kosten bei vorübergehendem Aufenthalt in einem Heilbad
-Kosten für ärztlich verordnete Badekuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt berücksichtigt, wenn die versicherte
-Person während des Kuraufenthaltes unter ärztlicher Kontrolle gestanden hat.
+Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte
+werden nicht vergütet.
+4
+Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so
+ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
 
 II.
 
+Kosten für Arzt, Zahnarzt, Arznei, Pflege und Betreuung
+
+§ 12
+Kostenbeteiligung
+Die Beteiligung gemäss Artikel 64 des Bundesgesetzes vom 18. März 19941 über
+die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
 § 13
 Versicherung mit wählbaren Franchisen
 Wird eine Versicherung mit höherer Franchise gemäss Artikel 93 der Verordnung
-vom 27. Juni 1995 2 über die Krankenversicherung (KVV) gewählt, so wird eine
+vom 27. Juni 19952 über die Krankenversicherung (KVV) gewählt, so wird eine
 Kostenbeteiligung vergütet, die pro Jahr höchstens der Summe aus ordentlicher
 Franchise und Selbstbehalt gemäss Artikel 103 Absatz 2 KVV entspricht.
 § 14
@@ -281,15 +299,50 @@ Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als
 3'000 Fr., so ist der kantonalen Ausgleichskasse vor der Behandlung ein Kostenvoranschlag einzureichen.
 4
 Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
+
 1
 
+§ 15
+Diätkosten
+Ausgewiesene Mehrkosten für ärztlich verordnete, lebensnotwendige Diät für
+Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten.
+2
+Sie werden als jährlicher Pauschalbetrag von 2'100 Fr. vergütet.
+1
+
+1
+2
+3
+
+SR 832.10
+SR 832.102
+Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
+
+82 - 1.1.2009
+
+833.11
+
+6
+
+§ 16
+Kosten von Erholungskuren
+1
+Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem
+Heim oder Spital durchgeführt worden ist.
+2
+Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss
+Artikel 10 Absatz 2 Buchstabe a ELG 1 begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
+§ 17
+Kosten bei vorübergehendem Aufenthalt in einem Heilbad
+Kosten für ärztlich verordnete Badekuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt berücksichtigt, wenn die versicherte
+Person während des Kuraufenthaltes unter ärztlicher Kontrolle gestanden hat.
 § 18
 Kosten für Hilfe, Pflege und Betreuung zu Hause
 Kosten für Hilfe, Pflege und Betreuung, die wegen Alter, Invalidität, Unfall oder
 Krankheit notwendig sind und die von öffentlichen oder gemeinnützigen Trägern
 erbracht werden, werden vergütet.
 2
-W enden die Träger gemäss Absatz 1 einen nach den Einkommens- oder
+Wenden die Träger gemäss Absatz 1 einen nach den Einkommens- oder
 Vermögensverhältnissen abgestuften Tarif an, wird nur der tiefste Tarif angerechnet.
 3
 Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen
@@ -304,42 +357,30 @@ werden bis höchstens 4'800 Fr. pro Kalenderjahr vergütet, wenn die Hilfe von
 einer Person erbracht wird, welche:
 a. nicht im gleichen Haushalt lebt, oder
 b. nicht durch die Spitex eingesetzt ist.
-
 1
 
 6
-
-§ 15
-Diätkosten
-1
-Ausgewiesene Mehrkosten für ärztlich verordnete, lebensnotwendige Diät für
-Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten.
-2
-Sie werden als jährlicher Pauschalbetrag von 2'100 Fr. vergütet.
-§ 16
-Kosten von Erholungskuren
-Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem
-Heim oder Spital durchgeführt worden ist.
-2
-Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss
-1
-
-1
-2
-3
-
-SR 832.10
-SR 832.102
-Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
-
-80 - 1.1.2008
 
 Bei einer Vergütung gemäss Absatz 5 werden Kosten bis 25 Fr. pro Stunde
 angerechnet.
 7
 Bei Personen, die Hilfe, Pflege oder Betreuung durch eine gemäss § 30a des
 Sozialhilfegesetzes 21. Juni 20012 anerkannte Einrichtung beziehen, werden
-höchstens die im Leistungs-auftrag festgelegten Höchstwerte vergütet.
+höchstens die im Leistungs-auftrag festgelegten Höchstwerte vergütet. Die
+Höchstwerte dürfen höchstens bei 60'000 Fr. pro Jahr festgelegt werden3 .
+
+1
+2
+3
+
+SR 831.30
+GS 34.143, SGS 850
+Ergänzung vom 16. September 2008 (GS 36.773), in Kraft seit 1. Oktober 2008.
+
+833.11
+
+7
+
 § 19
 Kosten für direkt angestelltes Pflegepersonal
 Kosten für direkt angestelltes Pflegepersonal werden zu Hause lebenden
@@ -349,28 +390,9 @@ vergütet, der nicht durch die Spitex erbracht werden kann.
 2
 Der Spitex-Verband Baselland legt die Pflege und Betreuung, die im konkreten
 Fall nicht von der Spitex erbracht werden kann, sowie das Anforderungsprofil der
-anzustellenden Person fest. W ird der Spitex-Verband Baselland nicht beigezo-
-
-1
-
-1
-2
-
-SR 831.30
-GS 34.143, SGS 850
-
-80 - 1.1.2008
-
-7
-
-833.11
-
-8
-
-gen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht
+anzustellenden Person fest. Wird der Spitex-Verband Baselland nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht
 vergütet.
-
-III.
+1
 
 § 20
 Kosten für Pflege und Betreuung durch Familienangehörige
@@ -400,13 +422,28 @@ behinderte Person in der Tagesstruktur aufgehalten hat.
 3
 Bei Personen, die Hilfe, Pflege oder Betreuung durch eine gemäss § 30a des
 Sozialhilfegesetzes 21. Juni 2001 1 anerkannte Einrichtung beziehen, werden
-höchstens die im Leistungs-auftrag festgelegten Höchstwerte vergütet.
+höchstens die im Leistungs-auftrag festgelegten Höchstwerte vergütet. Die
+Höchstwerte dürfen höher als die Höchstbeträge gemäss § 9 Absatz 1 Buchstabe a festgelegt werden2 .
 4
-Bei Heimaufenthalt mit EL-Berechnung gemäss Artikel 10 Absatz 2 ELG 2
+Bei Heimaufenthalt mit EL-Berechnung gemäss Artikel 10 Absatz 2 ELG 3
 werden keine Kosten vergütet.
+
+1
+2
+3
+
+GS 34.143, SGS 850
+Ergänzung vom 16. September 2008 (GS 36.773), in Kraft seit 1. Oktober 2008.
+SR 831.30
+
+82 - 1.1.2009
+
+833.11
+
+8
+
 § 22
 Transportkosten
-1
 Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz
 durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden
 sind.
@@ -420,14 +457,31 @@ Tagesstrukturen gemäss § 21 sind den medizinischen Behandlungsorten
 gemäss Absatz 2 gleichgestellt.
 
 1
+
+§ 24
+Abklärung
+Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder
+dessen Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
+die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 2
+Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
+von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
+anerkannten Expertenperson bescheinigt sein.
+3
+Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14
+Absatz 1 Buchstabe f ELG 1 .
 
-GS 34.143, SGS 850
-SR 831.30
+1
 
-80 - 1.1.2008
+D.
+III.
 
 833.11
+
+9
+
+Schlussbestimmungen
+
 Hilfsmittel und Hilfsgeräte
 
 § 23
@@ -442,6 +496,18 @@ in Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln,
 a. die im Anhang zur Verordnung vom 28. August 1978 2 über die Abgabe von
 Hilfsmitteln durch die Altersversicherung aufgeführt sind; und
 b. an welche die AHV einen Kostenbeitrag geleistet hat.
+
+§ 25
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a. die Verordnung vom 23. Dezember 1997 2 über die Einführung eines Freibetrages für selbstbewohnte Liegenschaften bei der Vermögensanrechung
+bezüglich Abklärung des Ergänzungsleistungsanspruches,
+b. die Verordnung vom 2. März 1999 3 zum Ergänzungsleistungsgesetz zur AHV
+und IV.
+§ 26
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
 3
 
 Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen
@@ -455,93 +521,44 @@ Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des
 Hilfsmittels einfach und zweckmässig ist.
 6
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-§ 24
-Abklärung
-W o es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder
-dessen Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
-die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-2
-Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
-von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
-anerkannten Expertenperson bescheinigt sein.
-3
-Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14
-Absatz 1 Buchstabe f ELG 3 .
-1
-
-D.
 
 1
 2
-3
-
-Schlussbestimmungen
 
 SR 831.30
 SR 831.135.1
+
+1
+2
+3
+
 SR 831.30
+GS 32.1092, SGS 833.22
+GS 33.631, SGS 833.11
 
-80 - 1.1.2008
-
-9
+82 - 1.1.2009
 
 833.11
-
-§ 25
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. die Verordnung vom 23. Dezember 1997 1 über die Einführung eines Freibetrages für selbstbewohnte Liegenschaften bei der Vermögensanrechung
-bezüglich Abklärung des Ergänzungsleistungsanspruches,
-b. die Verordnung vom 2. März 1999 2 zum Ergänzungsleistungsgesetz zur AHV
-und IV.
 
 10
-
-833.11
-
 Anhang
-
 I.
+
+16.03*
 
 Hilfsmittel
 
 2
 2.03
 
-Orthesen
-Rumpforthesen
-sofern eine funktionelle Insuffizienz der W irbelsäule mit erheblichen
-Rückenbeschwerden sowie klinisch und radiologisch nachweisbaren
-Veränderungen der W irbelsäule vorliegt, die durch medizinische Massnahmen nicht oder nur ungenügend zu beeinflussen ist.
-
 4
 4.02
 
-Schuhwerk
-Kostspielige orthopädische Änderungen / Schuhzurichtungen an Konfektionsschuhen
-
 7
-
-Starbrillen oder Kontaktlinsen nach Staroperationen
-Für provisorische Starbrillen direkt nach der Operation wird nur eine
-Leihgebühr von höchstens 60 Franken vergütet.
 
 11
 11.01*
 11.02*
-
-Hilfsmittel für Blinde und hochgradig Sehschwache
-Blindenlangstöcke
-Blindenführhunde
-sofern die Eignung des Versicherten als Führhundehalter erwiesen ist
-und er sich dank dieser Hilfe ausserhalb des Hauses selbständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
-Punktschriftschreibmaschinen
-Tonbandgeräte
-für Blinde und hochgradig Sehschwache zum Abspielen von auf Tonband gesprochener Literatur.
-
-§ 26
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 11.03*
 11.04*
@@ -551,33 +568,22 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 16.02*
 
-1
-2
+Orthesen
+Rumpforthesen
+sofern eine funktionelle Insuffizienz der Wirbelsäule mit erheblichen
+Rückenbeschwerden sowie klinisch und radiologisch nachweisbaren
+Veränderungen der Wirbelsäule vorliegt, die durch medizinische Massnahmen nicht oder nur ungenügend zu beeinflussen ist.
+Schuhwerk
+Kostspielige orthopädische Änderungen / Schuhzurichtungen an Konfektionsschuhen
 
-GS 32.1092, SGS 833.22
-GS 33.631, SGS 833.11
-
-80 - 1.1.2008
-
-Hilfsmittel für den Kontakt mit der Umwelt
-Elektrische Schreibmaschinen
-sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der
-oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche
-Schreibmaschine bedienen kann.
-Automatische Schreibgeräte
-sofern eine versicherte Persone wegen Lähmung sprech- und schreibunfähig ist und nur mit Hilfe eines solchen Gerätes mit der Umwelt in
-Kontakt treten kann.
-
-80 - 1.1.2008
+833.11
 
 11
-16.03*
 
 16.04*
 
 16.05*
 
-833.11
 Tonbandgeräte
 sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbständig
 Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur auf einen solchen Behelf angewiesen ist.
@@ -590,6 +596,11 @@ oder einer spezialisierten Institution für Chronischkranke untergebracht
 ist, nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
 
 II. Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte)
+
+Starbrillen oder Kontaktlinsen nach Staroperationen
+Für provisorische Starbrillen direkt nach der Operation wird nur eine
+Leihgebühr von höchstens 60 Franken vergütet.
+
 20*
 
 Atmungsapparate bei Ateminsuffizienz
@@ -597,6 +608,15 @@ Atmungsapparate bei Ateminsuffizienz
 21*
 
 Inhalationsapparate
+
+Hilfsmittel für Blinde und hochgradig Sehschwache
+Blindenlangstöcke
+Blindenführhunde
+sofern die Eignung des Versicherten als Führhundehalter erwiesen ist
+und er sich dank dieser Hilfe ausserhalb des Hauses selbständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
+Punktschriftschreibmaschinen
+Tonbandgeräte
+für Blinde und hochgradig Sehschwache zum Abspielen von auf Tonband gesprochener Literatur.
 
 22*
 
@@ -609,6 +629,15 @@ Körperhygiene fähig ist.
 Krankenheber
 sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege
 notwendig ist.
+
+Hilfsmittel für den Kontakt mit der Umwelt
+Elektrische Schreibmaschinen
+sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der
+oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche
+Schreibmaschine bedienen kann.
+Automatische Schreibgeräte
+sofern eine versicherte Persone wegen Lähmung sprech- und schreibunfähig ist und nur mit Hilfe eines solchen Gerätes mit der Umwelt in
+Kontakt treten kann.
 
 24*
 
@@ -630,4 +659,4 @@ Aufzugständer (Bettgalgen)
 
 * Nur Vergütung der Mietkosten
 
-80 - 1.1.2008
+82 - 1.1.2009
