@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.06"
 title: "Règlement sur les cadres intermédiaires de l’administration cantonale"
 lang: "fr"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/175244/fr"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/175245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31403"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ du 23 septembre 1981
 
 Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
-Art. 1 (1) Statut
-En plus des dispositions de la loi générale relative au personnel de l’administration cantonale, du 4 décembre 1997, et de son règlement d’application, du 24 février 1999, qui leur sont
-applicables, les cadres intermédiaires sont soumis au présent règlement.
+Art. 1 (2) Statut
+En plus des dispositions de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement
+d'application, du 24 février 1999, qui leur sont applicables, les cadres intermédiaires sont soumis au présent règlement.
 Art. 2 Définition
 Sont considérés comme cadres intermédiaires les membres du personnel de l’administration cantonale qui occupent :
 a) soit une fonction d’autorité se situant dans les classes 14 à 22 incluses de l’échelle fixée par la loi concernant le traitement et les diverses prestations alloués aux membres du
@@ -78,8 +78,11 @@ Entrée en vigueur
 01.01.1982
 
 26.10.1988
+23.07.2008
 
 01.01.1988
+01.10.2008
 
-Modification :
+Modifications :
 1. n.t. : 1
+2. n.t. : 1
