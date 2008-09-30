@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordinanza del 26 maggio 1999 concernente la produzione e la messa in commercio degli alimenti per animali (Ordinanza sugli alimenti per animali)"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20080901-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ degli alimenti per animali
 916.307
 
 (Ordinanza sugli alimenti per animali)
-del 26 maggio 1999 (Stato 1° settembre 2008)
+del 26 maggio 1999 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27a capoverso 2, 148a capoverso 3, 158 capoverso 2,
@@ -56,7 +56,7 @@ RS 814.20
 5
 RS 946.51
 6
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
+Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005
 (RU 2005 973).
 7
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
@@ -266,8 +266,7 @@ g.
 componenti: le sostanze contenute in un alimento per animali e che influiscono in modo considerevole sul suo valore nutritivo; non sono considerati
 componenti gli additivi e le sostanze indesiderabili;
 
-Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
 Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
 Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
@@ -321,11 +320,10 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 200
 (RU 2008 3655).
 Introdotta dal n. I dell’O del 26 nov. 2003 (RU 2003 4927). Nuovo testo giusta il n. I
 dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-Introdotta dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotta dal n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 973).
 Introdotta dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Originario avanti l’art. 5.
-Introdotta dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
+Introdotta dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4065).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 
@@ -518,7 +516,9 @@ soddisfano le esigenze di cui all’articolo 4;
 
 b.
 
-soddisfano le esigenze poste dall’ordinanza del 25 agosto 199943 sull’emissione deliberata nell’ambiente, nel caso in cui le materie prime siano costituite da organismi geneticamente modificati o contengano detti organismi.44
+soddisfano le esigenze poste dall’ordinanza del 10 settembre 200843
+sull’emissione deliberata nell’ambiente, nel caso in cui le materie prime siano costituite da organismi geneticamente modificati o contengano detti
+organismi.44
 
 3 L’Ufficio federale pubblica la lista degli alimenti OGM per animali I. Accetta, su
 
@@ -530,12 +530,12 @@ domanda, per altri 10 anni, se le condizioni di cui al capoverso 2 continuano ad
 
 già autorizzate all’estero, costituite o contenenti organismi geneticamente modificati
 incapaci di riprodursi.47
-
 39
 40
 41
 42
 43
+
 44
 45
 46
@@ -551,12 +551,14 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 200
 (RU 2008 3655).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
-RS 814.911
+RS 814.911. Nuova espr. giusta il n. 14 dell’all. 5 all’O del 10 set. 2008 sull’emissione
+deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911). Di detta modifica é
+stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
+Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005
 (RU 2005 973).
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
+Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005
 (RU 2005 973).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
@@ -617,7 +619,7 @@ Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4065).
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 973).
 
 9
 
@@ -631,8 +633,9 @@ soddisfano le esigenze di cui all’articolo 4;
 
 b.
 
-soddisfano le esigenze poste dall’ordinanza del 25 agosto 199952 sull’emissione deliberata nell’ambiente, nel caso in cui siano costituiti da organismi
-geneticamente modificati o contengano detti organismi.
+soddisfano le esigenze poste dall’ordinanza del 10 settembre 200852
+sull’emissione deliberata nell’ambiente, nel caso in cui siano costituiti da
+organismi geneticamente modificati o contengano detti organismi.
 
 3 L’Ufficio federale pubblica la lista degli alimenti OGM per animali II. Accetta, su
 
@@ -658,7 +661,8 @@ le esigenze di cui all’articolo 4;
 
 b.
 
-le esigenze poste dall’ordinanza del 25 agosto 199954 sull’emissione deliberata nell’ambiente, nel caso in cui siano costituiti da organismi geneticamente modificati o contengano detti organismi.55
+le esigenze poste dall’ordinanza del 10 settembre 200854 sull’emissione
+deliberata nell’ambiente, nel caso in cui siano costituiti da organismi geneticamente modificati o contengano detti organismi.55
 
 2 L’autorizzazione è personale e inalienabile.
 3 L’Ufficio federale può limitare nel tempo la validità dell’autorizzazione, corredarla
@@ -672,6 +676,9 @@ l’Ufficio federale può rilasciare un’autorizzazione provvisoria per una dur
 5 Nelle fasi commerciali successive, gli additivi e i coadiuvanti per l’insilamento che
 
 sono stati importati o messi in commercio56 con un’autorizzazione non ne necessitano un’altra.
+6 Anche dopo il rilascio dell’autorizzazione, le nuove conoscenze concernenti il pro-
+
+dotto devono essere comunicate regolarmente e spontaneamente all’Ufficio federale.
 
 52
 53
@@ -685,7 +692,7 @@ RS 814.911
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 RS 814.911
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 973).
 Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4065). Di tale modifica è tenuto conto in tutto il presente testo.
 
@@ -693,9 +700,6 @@ Ordinanza sugli alimenti per animali
 
 916.307
 
-6 Anche dopo il rilascio dell’autorizzazione, le nuove conoscenze concernenti il pro-
-
-dotto devono essere comunicate regolarmente e spontaneamente all’Ufficio federale.
 7 L’autorizzazione è valida unicamente finché il prodotto presenta le proprietà che
 
 figurano nell’autorizzazione. L’Ufficio federale può autorizzare, senza un nuovo
@@ -748,6 +752,9 @@ Esigenze in materia di prodotti
 1 Gli additivi devono essere efficaci, vale a dire avere un effetto positivo sulle carat-
 
 teristiche degli alimenti, sulla produzione animale o sulla qualità delle derrate d’origine animale.
+2 I coadiuvanti per l’insilamento devono favorire la conservazione dell’insilato con
+
+almeno uno degli effetti seguenti:
 
 57
 58
@@ -763,9 +770,6 @@ Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 200
 
 Agricoltura
 
-2 I coadiuvanti per l’insilamento devono favorire la conservazione dell’insilato con
-
-almeno uno degli effetti seguenti:
 a.
 
 ottenimento di una concentrazione ottimale di ioni di idrogeno;
@@ -820,10 +824,12 @@ Art. 14
 messa in commercio se sono composti esclusivamente di sostanze o organismi
 contenuti nella lista degli alimenti per animali secondo l’articolo 5, nella lista degli
 alimenti OMG per animali I secondo l’articolo 6, nella lista degli additivi e degli
-
+alimenti dietetici secondo l’articolo 7 o nella lista degli alimenti OMG per animali II
+secondo l’articolo 7a oppure se sono autorizzati secondo l’articolo 8.62
 59
 60
 61
+62
 
 12
 
@@ -832,13 +838,13 @@ Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 200
 (RU 2002 4065).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
+Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005
+(RU 2005 973).
 
 Ordinanza sugli alimenti per animali
 
 916.307
 
-alimenti dietetici secondo l’articolo 7 o nella lista degli alimenti OMG per animali II
-secondo l’articolo 7a oppure se sono autorizzati secondo l’articolo 8.62
 2 Il Dipartimento disciplina le esigenze relative ai tenori degli alimenti composti e
 delle premiscele.
 3 Chiunque importa o mette in commercio premiscele deve notificarlo all’Ufficio
@@ -876,18 +882,17 @@ federali e alla Commissione speciale dell’Istituto se i loro campi di attivit�
 interessati.65
 3 Gli alimenti per animali composti di o che contengono organismi geneticamente
 
-modificati possono essere omologati soltanto se, oltre alle esigenze poste dalla presente ordinanza, sono soddisfatte le esigenze dell’ordinanza del 25 agosto 199966
+modificati possono essere omologati soltanto se, oltre alle esigenze poste dalla presente ordinanza, sono soddisfatte le esigenze dell’ordinanza del 10 settembre 200866
 sull’emissione deliberata nell’ambiente.67
+4 Il Dipartimento può disciplinare altri dettagli della procedura di omologazione, in
+particolare le esigenze relative ai documenti che accompagnano la domanda.
 
-62
 63
 64
 65
 66
 67
 
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
-(RU 2005 973).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
@@ -895,19 +900,15 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 200
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
 RS 814.911
-Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+Nuovo testo giusta l’all. 5 n. 6 all’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 [RU 1999 2748].
 
 13
 
 916.307
+Art. 18
 
 Agricoltura
-
-4 Il Dipartimento può disciplinare altri dettagli della procedura di omologazione, in
-particolare le esigenze relative ai documenti che accompagnano la domanda.
-
-Art. 18
 
 Documenti che accompagnano la domanda
 
@@ -935,8 +936,9 @@ all’uso previsto;
 e.68 prova che l’alimento per animali, se è utilizzato conformemente alle prescrizioni, non produce effetti secondari nocivi inaccettabili e non rischia di mettere in pericolo l’uomo, l’animale o l’ambiente.
 2 I documenti delle domande relative agli alimenti per animali composti di o che
 
-contengono organismi geneticamente modificati, devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle previste dall’articolo 14 dell’ordinanza
-del 25 agosto 199969 sull’emissione deliberata nell’ambiente.70
+contengono organismi geneticamente modificati, devono soddisfare, oltre ai requisiti
+posti dalla presente ordinanza, quelli previsti dall’articolo 28 dell’ordinanza del
+10 settembre 200869 sull’emissione deliberata nell’ambiente.70
 2bis 2bis I documenti che accompagnano le domande relative agli alimenti per animali
 costituiti, contenenti o prodotti a partire da organismi geneticamente modificati
 devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle previste
@@ -954,7 +956,6 @@ termine, la domanda non è esaminata.73
 70
 71
 72
-
 73
 
 14
@@ -962,12 +963,11 @@ termine, la domanda non è esaminata.73
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
 RS 814.911
-Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+Nuovo testo giusta il n. 14 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 RS 817.022.51
 Introdotto dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. I
-dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3655).
+dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
 
@@ -1018,8 +1018,9 @@ Obbligo di registrazione
 in commercio alimenti per animali deve notificare la propria attività all’Ufficio
 federale. Tale obbligo non si applica al commercio al minuto di alimenti per animali
 da compagnia.77
-2 Chiunque produce, anche ad uso privato, o mette in commercio a titolo d’intermediario alimenti composti contenenti determinati additivi deve indicare specificatamente tale attività all’atto della notifica all’Ufficio federale. Il Dipartimento federale
-designa tali additivi.
+2 Chiunque produce, anche ad uso privato, o mette in commercio a titolo d’inter-
+
+mediario alimenti composti contenenti determinati additivi deve indicare specificatamente tale attività all’atto della notifica all’Ufficio federale. Il Dipartimento federale designa tali additivi.
 3 L’Ufficio federale tiene un registro degli stabilimenti notificati.
 
 74
@@ -1159,13 +1160,12 @@ e, su richiesta, presentate all’Ufficio federale.86
 86
 
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555)
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
 dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Originario art. 21. Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal
 1° gen. 2006 (RU 2005 5555).
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 973).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
@@ -1250,8 +1250,7 @@ interessata previa consultazione delle cerchie interessate. Sono approvate dall�
 
 18
 
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
 
@@ -1331,10 +1330,8 @@ premiscele di additivi.
 89
 90
 
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 
 19
 
@@ -1409,8 +1406,8 @@ geneticamente modificati all’atto della messa in commercio è tenuto a:95
 20
 
 Originario cap. 3a.
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
-Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 973).
+Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 973).
 Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
 dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
@@ -1483,8 +1480,8 @@ Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 99
 Introdotto dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. I
 dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
-100 GU L 268 del 18 ottobre 2003, pag. 1; modificato dal regolamento (CE) n. 298/2008 del
-Parlamento europeo e del Consiglio, dell’11 marzo 2008, GU L 97 del 9 aprile 2008,
+100 GU L 268 del 18 ott. 2003, pag. 1; modificato dal regolamento (CE) n. 298/2008 del
+Parlamento europeo e del Consiglio, dell’11 mar. 2008, GU L 97 del 9 apr. 2008,
 pag. 64.
 101 RS 817.02
 
@@ -1626,7 +1623,7 @@ assoggettata all’obbligo di caratterizzazione, tale componente deve essere car
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
-Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005
+Nuovo testo giusta il n. I dell’O del 26 gen. 2005, in vigore dal 1° mar. 2005
 (RU 2005 973).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3655).
@@ -1697,14 +1694,14 @@ valore misurato (tolleranze).
 108
 109
 110
+111
+
+24
 
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4927).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-111 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
-
-24
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
 
 Ordinanza sugli alimenti per animali
 
@@ -1756,6 +1753,12 @@ b.
 sia assicurato un coordinamento efficace con le autorità competenti, quando i
 controlli previsti dalla presente ordinanza possono essere effettuati congiuntamente con quelli previsti da altre disposizioni;
 
+c.
+
+i laboratori incaricati dell’analisi ufficiale degli alimenti per animali lavorino
+secondo procedure approvate a livello internazionale e utilizzino metodi di
+analisi convalidati;
+
 112
 
 Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
@@ -1764,22 +1767,14 @@ Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 200
 (RU 2002 4065).
 114 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5555).
-115 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
+115 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 
 25
 
 916.307
+d.
 
 Agricoltura
-
-c.
-
-i laboratori incaricati dell’analisi ufficiale degli alimenti per animali lavorino
-secondo procedure approvate a livello internazionale e utilizzino metodi di
-analisi convalidati;
-
-d.
 
 siano adottate misure adeguate in caso d’inosservanza delle disposizioni
 della presente ordinanza;
@@ -1820,32 +1815,42 @@ di disposizioni concernenti alimenti per animali contenenti o
 costituiti di organismi geneticamente modificati, l’Ufficio federale conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM)118
 e dell’Ufficio federale per la salute pubblica (UFAM). L’Ufficio federale decide con
 il consenso dell’UFAFP e dell’UFAM.119
-
-116
-
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-117 Il testo della presente norma può essere richiesto all’Associazione svizzera di normazione,
-Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
-fax 052 224 54 74, e-mail: verkauf@snv.ch
-118 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-119 Abrogato dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. II 19
-dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con
-l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005
-(RU 2005 2695).
-
-26
-
-Ordinanza sugli alimenti per animali
-
-916.307
-
 3 Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli
 
 definiti al capoverso 1, la partecipazione dell’UFAFP è retta dagli articoli 62a e 62b
 della legge del 21 marzo 1997120 sull’organizzazione del Governo e dell’Amministrazione.121
+
+116
+117
+
+118
+119
+
+120
+121
+
+26
+
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Il testo della presente norma può essere richiesto all’Associazione svizzera di normazione,
+Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
+fax 052 224 54 74, e-mail: verkauf@snv.ch
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
+Abrogato dal n. I dell’O del 26 gen. 2005 (RU 2005 973). Nuovo testo giusta il n. II 19
+dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con
+l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005
+(RU 2005 2695).
+RS 172.010
+Introdotto dal n. II 19 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+
+Ordinanza sugli alimenti per animali
+
 Art. 27
+
+916.307
 
 Consultazione dell’Istituto svizzero per gli agenti terapeutici122
 
@@ -1887,35 +1892,6 @@ trasmettano in maniera adeguata i risultati di tali controlli.
 3 L’Ufficio federale può precisare mediante istruzioni le esigenze e gli obblighi
 
 relativi agli organismi e ai controlli.
-
-120
-121
-
-122
-123
-124
-125
-
-RS 172.010
-Introdotto dal n. II 19 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
-Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3294).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5555).
-Il testo della presente norma può essere richiesto all’Associazione svizzera di
-normazione, Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
-fax 052 224 54 74, e-mail: verkauf@snv.ch
-
-27
-
-916.307
-
-Agricoltura
-
 4 L’Ufficio federale dispone audit ed ispezioni di tali organismi. Se da un audit o da
 
 un’ispezione emerge che tali organismi non svolgono correttamente i compiti loro
@@ -1927,7 +1903,31 @@ Statistica della cifra d’affari
 Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano e/o mettono in
 commercio o importano alimenti per animali sono tenute a fornire informazioni sui
 quantitativi da loro messi in commercio.
+
+122
+123
+124
+125
+
+126
+
+Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3294).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Il testo della presente norma può essere richiesto all’Associazione svizzera di
+normazione, Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
+fax 052 224 54 74, e-mail: verkauf@snv.ch
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+
+27
+
+916.307
 Art. 28a127
+
+Agricoltura
 
 Trattamento confidenziale dei dati
 
@@ -1983,25 +1983,26 @@ umano e il rischio di dispersione nell’ambiente.
 5 L’Ufficio federale può rendere accessibili al pubblico i dati della lista degli additivi
 e degli alimenti dietetici omologati (art. 7) che non sono considerati confidenziali.
 
-126
-
-Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4065).
-127 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
-
-28
-
-Ordinanza sugli alimenti per animali
-
-916.307
-
 Capitolo 6: Disposizioni finali
 Art. 29
 
 Diritto previgente: abrogazione
 
 L’ordinanza sugli alimenti per animali del 26 gennaio 1994128 è abrogata.
+
+127
+128
+
+28
+
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3655).
+[RU 1994 708, 1999 303 n. I 18]
+
+Ordinanza sugli alimenti per animali
+
 Art. 30129
+
+916.307
 
 Disposizioni transitorie relative alla modifica del 23 novembre 2005
 
@@ -2019,12 +2020,10 @@ Gli alimenti per animali possono essere messi in commercio alle condizioni del
 diritto anteriore fino al 31 dicembre 2008 e somministrati agli animali fino alla data
 di scadenza, ma al più tardi fino al 31 maggio 2009.
 
-128
 129
 
-[RU 1994 708, 1999 303 n. I 18]
-Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I dell’O
-del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
+Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I
+dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
 130 RU 2005 973. Abrogata dal n. IV 70 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
