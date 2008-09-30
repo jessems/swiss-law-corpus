@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/64019/de"
+version: "2008-10-01"
+source: "https://www.lexfind.ch/tolv/64020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "pdf"
 ---
@@ -546,13 +546,12 @@ Art. 48
 
 Zuständigkeit 12
 
-1 Unter dem Vorbehalt der eidgenössischen Ausländer– und Asylgesetzgebung 5 ist der Kanton während 12 Jahren
+1 Unter dem Vorbehalt der eidgenössischen Ausländer- und Asylgesetzgebung ist der Kanton während 12 Jahren seit
 
-seit der erstmaligen Ausstellung einer Aufenthaltsbewilligung zuständig für die persönliche Beratung, Integration und
-Betreuung sowie die wirtschaftliche Sozialhilfe gegenüber:
+der Einreise zuständig für die persönliche Beratung und Betreuung sowie die wirtschaftliche Sozialhilfe gegenüber:
 1.
 
-Asylbewerberinnen und Asylbewerbern;
+Asylsuchenden und Schutzbedürftigen;
 
 2.
 
@@ -564,7 +563,7 @@ vorläufig aufgenommenen Personen;
 
 4.
 
-anerkannten Flüchtlingen.
+anerkannten Flüchtlingen. 15
 2 Die Politische Gemeinde ist nach Ablauf der Frist gemäss Abs. 1 zuständig.
 
 D.
@@ -759,10 +758,9 @@ beitragsberechtigten Kosten.
 
 3 Die Investitionsbeiträge gemäss Abs. 2 werden ausgerichtet, wenn das Heim für den Kanton von regionaler
 Bedeutung ist und der kantonalen Sozialplanung entspricht.
-
 4 Einmalige Investitionsbeiträge an die Renovierung von Heimen werden nur entrichtet, wenn für den betreffenden
-Gebäudeteil bisher keine Investitionsbeiträge geleistet wurden und wenn die Renovierung wertvermehrend ist.
 
+Gebäudeteil bisher keine Investitionsbeiträge geleistet wurden und wenn die Renovierung wertvermehrend ist.
 Art. 59
 
 2. Beitragsvoraussetzungen
@@ -932,7 +930,6 @@ Art. 74
 
 Gegen Entscheide des kantonalen Sozialamtes sowie der zuständigen Direktion kann binnen 20 Tagen nach erfolgter
 Zustellung beim Regierungsrat Verwaltungsbeschwerde eingereicht werden.
-
 Art. 75
 
 Verwaltungsgerichtsbeschwerde
@@ -1005,10 +1002,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die
 Gesetzessammlung aufzunehmen.
 2 Es tritt auf den 1. Januar 1998 in Kraft.
-
 3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
 
 1978 über die Sozialhilfe (Sozialhilfegesetz) 11 .
+
 Endnoten
 1
 
@@ -1065,3 +1062,7 @@ Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in
 14
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+15
+
+Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1403, 1845; in Kraft seit 1. Oktober 2008
