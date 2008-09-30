@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/443"
 title: "Ordinanza del 25 agosto 1999 sull'utilizzazione di organismi in sistemi chiusi (Ordinanza sull'impiego confinato, OIConf)"
 short: "OIConf"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20080101-it-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20081001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’utilizzazione di organismi in sistemi chiusi
 814.912
 
 (Ordinanza sull’impiego confinato, OIConf)
-del 25 agosto 1999 (Stato 1° gennaio 2008)
+del 25 agosto 1999 (Stato 1° ottobre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29b capoversi 2 e 3, 29f, 38 capoverso 3, 39 capoverso 1, 41
@@ -46,9 +46,9 @@ Oggetto e campo d’applicazione
 
 zione di organismi geneticamente modificati o patogeni, in sistemi chiusi. Per la messa
 in commercio di organismi in sistemi chiusi valgono soltanto gli articoli 4, 13 e 14.
-2 Per l’utilizzazione di organismi nell’ambiente si applica l’ordinanza del 25 agosto
+2 Per l’utilizzazione di organismi nell’ambiente si applica l’ordinanza del 10 settem-
 
-19995 sull’emissione deliberata nell’ambiente.
+bre 20085 sull’emissione deliberata nell’ambiente.6
 
 RU 1999 2783
 1
@@ -63,6 +63,9 @@ in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 200
 (RU 2003 4793).
 5
 RS 814.911
+6
+Nuovo testo giusta il n. 6 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 
 1
 
@@ -72,11 +75,11 @@ Protezione dell’equilibrio ecologico
 
 3 Per la protezione della popolazione e dell’ambiente da gravi danni in seguito a
 
-incidenti rilevanti con microrganismi si applica l’ordinanza del 27 febbraio 19916
+incidenti rilevanti con microrganismi si applica l’ordinanza del 27 febbraio 19917
 sulla protezione contro gli incidenti rilevanti.
 4 Per la protezione dei lavoratori in caso di utilizzazione di microrganismi vale
 
-l’ordinanza del 25 agosto 19997 sulla protezione dei lavoratori dal pericolo derivante
+l’ordinanza del 25 agosto 19998 sulla protezione dei lavoratori dal pericolo derivante
 da microrganismi.
 Art. 3
 
@@ -129,8 +132,8 @@ pericolo l’uomo e l’ambiente.
 
 e le raccomandazioni del fornitore.
 
-6
 7
+8
 
 2
 
@@ -147,7 +150,9 @@ Obbligo di utilizzazione in sistemi chiusi
 
 1 L’utilizzazione di organismi geneticamente modificati o patogeni deve avvenire in
 
-sistemi chiusi salvo quando, in virtù dell’ordinanza del 25 agosto 19998 sull’emissione deliberata nell’ambiente, è permesso utilizzare tali organismi nell’ambiente.
+sistemi chiusi salvo quando, in virtù dell’ordinanza del 10 settembre 20089
+sull’emissione deliberata nell’ambiente, è permesso utilizzare tali organismi
+nell’ambiente.10
 2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
 cazioni (DATEC) può prescrivere che la presente ordinanza o singole disposizioni
@@ -198,7 +203,8 @@ Classi di attività
 da del rischio che presentano per l’uomo e per l’ambiente.
 2 Le classi sono definite nel modo seguente:
 
-8
+9
+10
 
 a.
 
@@ -217,6 +223,8 @@ d.
 classe 4: attività che presenta un rischio elevato.
 
 RS 814.911
+Nuovo testo giusta il n. 6 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 
 3
 
@@ -271,15 +279,15 @@ volmente l’attività o vi siano importanti conoscenze nuove.
 4 Nel caso di un’attività nella quale i lavoratori possono essere esposti a microrgani-
 
 smi, si può combinare la valutazione dei rischi ai sensi della presente ordinanza con
-la valutazione dei rischi secondo gli articoli 5 a 7 dell’ordinanza del 25 agosto 19999
-sulla protezione dei lavoratori dal pericolo derivante da microrganismi.
+la valutazione dei rischi secondo gli articoli 5 a 7 dell’ordinanza del 25 agosto
+199911 sulla protezione dei lavoratori dal pericolo derivante da microrganismi.
 Art. 9
 
 Obbligo di verbalizzazione, notificazione e autorizzazione
 
 1 Chi utilizza organismi geneticamente modificati o patogeni deve:
 
-9
+11
 
 4
 
@@ -384,7 +392,7 @@ Garanzia della responsabilità civile
 
 1 Chi esegue attività della classe 3 o 4 in sistemi chiusi deve garantire la responsabi-
 
-lità civile prevista dalla legge (art. 59a e 59abis LPAmb, art. 30 LIG)10 per un
+lità civile prevista dalla legge (art. 59a e 59abis LPAmb, art. 30 LIG)12 per un
 ammontare di 20 milioni di franchi.
 2 L’obbligo di garanzia può essere adempiuto mediante:
 
@@ -443,7 +451,7 @@ quelle relative alla caratterizzazione e all’imballaggio.
 animali e piante geneticamente modificati, nonché di microrganismi fitopatogeni si
 applicano per analogia tali prescrizioni sul trasporto.
 
-10
+12
 
 6
 
@@ -463,17 +471,18 @@ Centro di contatto «Biotecnologia» della Confederazione
 
 1 La Confederazione gestisce un centro di contatto «Biotecnologia» presso l’Ufficio
 
-federale dell’ambiente (UFAM)11.
+federale dell’ambiente (UFAM)13.
 2 Il centro di contatto è incaricato di svolgere i seguenti compiti amministrativi:
 
-11
+13
 
-12
+14
+15
 
 a.
 
 riceve le notifiche e le domande d’autorizzazione secondo gli articoli 9 e 10
-nonché le notifiche secondo l’ordinanza del 25 agosto 199912 sulla protezione dei lavoratori dal pericolo derivante da microrganismi;
+nonché le notifiche secondo l’ordinanza del 25 agosto 199914 sulla protezione dei lavoratori dal pericolo derivante da microrganismi;
 
 b.
 
@@ -484,10 +493,10 @@ c.
 
 trasmette le notifiche e le domande d’autorizzazione complete all’Ufficio
 federale della sanità pubblica (UFSP), all’UFAM, all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI), alla Commissione federale di esperti per la sicurezza biologica (CFSB), al servizio competente
-designato dal Cantone di domicilio, nonché al Segretariato di Stato dell’economia (SECO), se questi lo richiede; per attività con organismi patogeni per
-gli animali o le piante; esso trasmette i documenti anche all’Ufficio federale
-di veterinaria (UFV) e all’Ufficio federale dell’agricoltura (UFAG); per attività con animali e piante, esso trasmette inoltre per parere i documenti alla
-Commissione federale d’etica per l’ingegneria genetica nel settore non umano (CENU);
+designato dal Cantone di domicilio, nonché alla Segreteria di Stato dell’economia15 (SECO), se questi lo richiede; per attività con organismi patogeni
+per gli animali o le piante; esso trasmette i documenti anche all’Ufficio federale di veterinaria (UFV) e all’Ufficio federale dell’agricoltura (UFAG); per
+attività con animali e piante, esso trasmette inoltre per parere i documenti alla Commissione federale d’etica per l’ingegneria genetica nel settore non
+umano (CENU);
 
 d.
 
@@ -504,7 +513,7 @@ f.
 
 trasmette al richiedente, all’UFSP, all’UFAM, all’INSAI, alla CFSB, alla
 CENU, al servizio competente designato dal Cantone di domicilio nonché
-eventualmente all’UFV, all’UFAG e al SECO le decisioni sulle notifiche e
+eventualmente all’UFV, all’UFAG e alla SECO le decisioni sulle notifiche e
 sulle domande d’autorizzazione prese dall’Ufficio federale competente;
 
 g.
@@ -512,10 +521,12 @@ g.
 tiene un elenco delle attività notificate e autorizzate e raccoglie i risultati delle indagini secondo l’articolo 23; i verbali non devono contenere informazioni di carattere confidenziale, sono accessibili al pubblico e possono
 essere pubblicati per intero o per estratti;
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 RS 832.321
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 7
 
@@ -664,7 +675,7 @@ Art. 22
 Elenco degli organismi classificati e dei sistemi di sicurezza
 biologica
 
-1 L’UFAM, d’intesa con l’UFSP, il SECO, l’UFV, l’UFAG e l’INSAI nonché dopo
+1 L’UFAM, d’intesa con l’UFSP, la SECO, l’UFV, l’UFAG e l’INSAI nonché dopo
 
 aver sentito la CFSB, tiene un elenco accessibile al pubblico nel quale figurano:
 a.
@@ -792,21 +803,21 @@ fino al 50 per cento delle aliquote fissate.
 4 Per le prestazioni non previste nel tariffario, gli emolumenti sono calcolati in base
 
 al tempo impiegato.
+
+11
+
+814.912
 Art. 27
+
+Protezione dell’equilibrio ecologico
 
 Spese
 
 Sono considerate spese i costi supplementari in relazione alla singola prestazione,
 segnatamente:
-11
-
-814.912
-
-Protezione dell’equilibrio ecologico
-
 a.
 
-gli onorari versati in virtù dell’ordinanza del 12 dicembre 199613 sulle diarie
+gli onorari versati in virtù dell’ordinanza del 12 dicembre 199616 sulle diarie
 e indennità dei membri delle commissioni extraparlamentari;
 
 b.
@@ -848,43 +859,45 @@ Art. 29
 1 L’UFAM può, se necessario, emanare direttive per l’esecuzione della presente
 
 ordinanza, in particolare per la valutazione dei rischi, per le misure di sicurezza e per
-la loro garanzia di qualità. Consulta previamente l’UFSP, il SECO, l’INSAI, la
+la loro garanzia di qualità. Consulta previamente l’UFSP, la SECO, l’INSAI, la
 CFSB e i Cantoni.
 2 In collaborazione con l’UFSP, provvede affinché siano organizzate periodicamente
 
 manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
 
-Capitolo 3a:14 ...
-Art. 29a
-Le decisioni prese dall’UFAM sono impugnabili dinanzi alla Commissione di ricorso del DATEC. Lo stesso vale per le decisioni prese dalle autorità cantonali di
-ultima istanza o da terzi che adempiono compiti esecutivi dell’UFAM.
-13
-14
+16
 
 12
 
 RS 172.311
-Introdotto dal n. I 3 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
-relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II 82
-dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale
-alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007
-(RU 2006 4705).
 
 Impiego confinato
 
 814.912
 
+Capitolo 3a:17 ...
+Art. 29a
+Le decisioni prese dall’UFAM sono impugnabili dinanzi alla Commissione di ricorso del DATEC. Lo stesso vale per le decisioni prese dalle autorità cantonali di
+ultima istanza o da terzi che adempiono compiti esecutivi dell’UFAM.
+
 Capitolo 4: Disposizioni finali
-Art. 3015
+Art. 3018
 Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1999.
 
-15
+17
 
-Abrogato dal n. IV 35 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+18
+
+Introdotto dal n. I 3 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
+relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II 82
+dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale
+alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007
+(RU 2006 4705).
+Abrogato dal n. IV 35 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 13
@@ -1086,10 +1099,11 @@ e.
 
 non deve potere, nel caso di vettori virali, ricuperare mediante ricombinazione la contagiosità o la capacità di riprodursi.
 
+814.912
+
 Impiego confinato
 
-814.912
-Allegato 2.3
+Allegato 2.319
 (art. 8 cpv. 2 lett. c)
 
 Assegnazione delle attività alle classi
@@ -1133,8 +1147,8 @@ sono dimostrati altrettanto sicuri degli organismi del gruppo 1;
 
 c.
 
-le attività con organismi geneticamente non modificati, patogeni per le piante, i funghi o i licheni, se adempiono i criteri dell’allegato 2 dell’ordinanza
-del 25 agosto 199916 sull’emissione deliberata nell’ambiente.
+le attività con organismi geneticamente non modificati, patogeni per le piante, i funghi o i licheni, se adempiono i criteri dell’articolo 18 capoverso 2
+dell’ordinanza del 10 settembre 200820 sull’emissione deliberata nell’ambiente.
 
 4 Le analisi di materiale clinico (diagnostica medico-microbiologica) vanno di regola
 
@@ -1142,8 +1156,11 @@ assegnate alla classe 2. Se organismi patogeni del gruppo 3 vengono arricchiti p
 scopi diagnostici e se in tal modo vi è connesso un rischio accresciuto per l’uomo e
 per l’ambiente, l’attività va assegnata alla classe di rischio 3. Se si lavora con organismi del gruppo 4, l’attività va assegnata alla classe 4.
 
-16
+19
+20
 
+Aggiornato dal n. 6 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 RS 814.911
 
 17
@@ -1388,13 +1405,13 @@ tipo di rifiuti e loro smaltimento.
 Attività
 a.
 
-17
+21
 
 Nominativi e qualifiche delle persone responsabili dell’attività;
 nominativi e qualifiche delle persone responsabili della sorveglianza
 della sicurezza biologica.
 
-Verbalizzazione comprensibile della valutazione dei rischi17 richiesta
+Verbalizzazione comprensibile della valutazione dei rischi21 richiesta
 secondo l’articolo 8;
 classe dell’attività.
 
@@ -1452,7 +1469,7 @@ b.
 3
 31
 
-Verbalizzazione comprensibile della valutazione dei rischi18 richiesta
+Verbalizzazione comprensibile della valutazione dei rischi22 richiesta
 secondo l’articolo 8;
 classe dell’attività.
 
@@ -1461,7 +1478,7 @@ Responsabilità
 a.
 b.
 
-18
+22
 
 814.912
 
@@ -1597,7 +1614,7 @@ impiegare in numero sufficiente personale adeguatamente formato nelle questioni 
 d.
 
 rispettare i principi della buona prassi microbiologica secondo l’allegato 3
-cifra 1 capoverso 1 dell’ordinanza del 25 agosto 199919 sulla protezione dei
+cifra 1 capoverso 1 dell’ordinanza del 25 agosto 199923 sulla protezione dei
 lavoratori dal pericolo derivante da microrganismi, così come predisporre
 per il personale strutture per l’igiene individuale e la decontaminazione;
 
@@ -1626,7 +1643,7 @@ predisporre efficaci procedure e mezzi di disinfezione nel caso di una fuoriusci
 rispondenti ai livelli di sicurezza 1–4, a seconda del genere d’impianto e della classe
 dell’attività:
 
-19
+23
 
 24
 
@@ -1677,7 +1694,7 @@ Livello di sicurezza
 Edificio
 1
 
-Settore di lavoro separato20
+Settore di lavoro separato24
 
 –
 
@@ -1725,7 +1742,7 @@ alle persone autorizzate
 
 5
 
-Camera di separazione22 per accedere
+Camera di separazione26 per accedere
 al settore di lavoro
 
 –
@@ -1765,7 +1782,7 @@ quella dei locali adiacenti
 
 8
 
-Filtraggio con HEPA23 dell’aria
+Filtraggio con HEPA27 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -1777,14 +1794,14 @@ lavoro
 
 +
 
-20
-21
-22
-
-23
 24
+25
+26
 
-21
+27
+28
+
+25
 
 17
 
@@ -1800,7 +1817,7 @@ emessa)
 (per
 l’aria
 immessa ed
-emessa)24
+emessa)28
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
@@ -1927,12 +1944,12 @@ al minimo
 gli aerosol)
 (nell’edificio)
 
-25
+29
 
 (impedire
 gli aerosol)
 
-(nel laboratorio)26
+(nel laboratorio)30
 
 21
 
@@ -1978,7 +1995,7 @@ lavoro
 
 –
 
-25
+29
 
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
@@ -1987,9 +2004,9 @@ permettono un trasferimento sicuro di materiale contaminato in un’autoclave es
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
-26
+30
 
-27
+31
 
 26
 
@@ -2022,7 +2039,7 @@ di uscire)
 
 +
 
-27
+31
 
 814.912
 
@@ -2114,7 +2131,7 @@ bloccate
 
 2
 
-Settore di lavoro separato28
+Settore di lavoro separato32
 
 –
 
@@ -2126,7 +2143,7 @@ Settore di lavoro separato28
 
 –
 
-+29
++33
 
 +
 
@@ -2174,14 +2191,14 @@ che possono essere bloccate
 
 +
 
-28
+32
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
 
-29
+33
 
 27
 
@@ -2248,7 +2265,7 @@ quella dei locali adiacenti
 
 9
 
-Filtraggio con HEPA30 dell’aria
+Filtraggio con HEPA34 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -2266,7 +2283,7 @@ microrganismi)
 (per
 l’aria
 immessa
-ed emessa)31
+ed emessa)35
 
 Equipaggiamento
 10
@@ -2282,7 +2299,7 @@ Settore di lavoro con equipaggiamento proprio completo
 
 –
 
-+32
++36
 
 +
 
@@ -2337,8 +2354,8 @@ Docce
 
 +
 
-30
-31
+34
+35
 
 HEPA = High Efficiency Particulate Air.
 Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
@@ -2349,8 +2366,8 @@ Oppure fuori del laboratorio nel settore controllato mediante procedure convalid
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
 
-32
-33
+36
+37
 
 28
 
@@ -2373,7 +2390,7 @@ pavimento)
 
 (impedire gli
 aerosol)
-(nel laboratorio)33
+(nel laboratorio)37
 
 (banco
 di lavoro,
@@ -2424,7 +2441,7 @@ Guanti
 
 –
 
-+34
++38
 
 +
 
@@ -2466,7 +2483,7 @@ docce
 
 –
 
-+35
++39
 
 +
 
@@ -2510,8 +2527,8 @@ e parassiti
 
 +
 
-34
-35
+38
+39
 
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
@@ -2601,7 +2618,7 @@ Impianto con animali separato
 
 I locali dove vengono tenuti animali
 devono essere separati da porte
-che possono essere bloccate36
+che possono essere bloccate40
 
 +
 
@@ -2627,7 +2644,7 @@ da rendere possibile le fumigazioni
 
 –
 
-+37
++41
 
 +
 
@@ -2663,7 +2680,7 @@ alle persone autorizzate
 
 7
 
-Camera di separazione38 per accedere
+Camera di separazione42 per accedere
 al settore di lavoro
 
 –
@@ -2687,8 +2704,8 @@ l’osservazione del settore di lavoro
 
 +
 
-36
-37
+40
+41
 
 Locali in cui di norma vengono tenuti animali da riproduzione o da esperimento.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
@@ -2698,7 +2715,7 @@ attraverso una camera di separazione. Il lato «pulito» di detta camera deve es
 dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
 possono essere chiuse a chiave.
 
-38
+42
 
 30
 
@@ -2727,7 +2744,7 @@ Livello di sicurezza
 
 –
 
-+40
++44
 
 +
 
@@ -2749,7 +2766,7 @@ quella dei locali adiacenti
 
 10
 
-Filtraggio con HEPA39 dell’aria
+Filtraggio con HEPA43 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -2768,7 +2785,7 @@ emessa)
 
 (per l’aria
 immessa ed
-emessa)41
+emessa)45
 
 Equipaggiamento
 11
@@ -2820,7 +2837,7 @@ in materiale impermeabile all’acqua)
 
 15
 
-Isolatori muniti di filtro42 o locale
+Isolatori muniti di filtro46 o locale
 isolato
 
 –
@@ -2844,8 +2861,8 @@ aerosol
 
 +
 
-39
-40
+43
+44
 
 HEPA = High Efficiency Particulate Air.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
@@ -2856,8 +2873,8 @@ Isolatore = Contenitore trasparente nel quale gli animali sono tenuti all’inte
 all’esterno di una gabbia; per animali di grossa taglia può essere necessario un locale
 isolato.
 
-41
-42
+45
+46
 
 (banco
 di lavoro)
@@ -2932,7 +2949,7 @@ Livello di sicurezza
 
 –
 
-+44
++48
 
 +
 
@@ -2948,7 +2965,7 @@ Livello di sicurezza
 
 (nell’edificio)
 
-(nel laboratorio)43
+(nel laboratorio)47
 
 (nel laboratorio,
 autoclave
@@ -2966,7 +2983,7 @@ Guanti
 
 –
 
-+45
++49
 
 +
 
@@ -3014,7 +3031,7 @@ e sugli apparecchi contaminati
 
 +
 
-43
+47
 
 Oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
@@ -3023,8 +3040,8 @@ Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio f
 competente lo autorizza (art. 19).
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
-44
-45
+48
+49
 
 32
 
@@ -3087,14 +3104,14 @@ Livello di sicurezza
 Edificio
 1
 
-Settore di lavoro separato46
+Settore di lavoro separato50
 
 2
 
 Settore di lavoro sigillato in modo tale –
 da rendere possibile le fumigazioni
 
-+47
++51
 
 3
 
@@ -3123,7 +3140,7 @@ alle persone autorizzate
 
 5
 
-Camera di separazione48 per accedere
+Camera di separazione52 per accedere
 al settore di lavoro
 
 –
@@ -3163,7 +3180,7 @@ quella dei locali adiacenti
 
 8
 
-Filtraggio con HEPA49 dell’aria
+Filtraggio con HEPA53 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -3175,7 +3192,7 @@ lavoro
 
 +
 
-46
+50
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
@@ -3189,11 +3206,11 @@ HEPA = High Efficiency Particulate Air.
 Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
 necessarie ulteriori misure di sicurezza per l’aria in uscita.
 
-47
-48
+51
+52
 
-49
-50
+53
+54
 
 (per l’aria
 emessa)
@@ -3203,7 +3220,7 @@ immessa)
 
 (per l’aria
 immessa ed
-emessa)50
+emessa)54
 
 33
 
@@ -3289,7 +3306,7 @@ una contaminazione dell’aria
 
 –
 
-+51
++55
 
 +47
 
@@ -3374,7 +3391,7 @@ Autoclave
 
 +
 
-51
+55
 
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
@@ -3398,7 +3415,7 @@ pavimento)
 (impedire
 gli aerosol)
 
-(nel laboratorio)52
+(nel laboratorio)56
 
 (banco
 di lavoro,
@@ -3477,7 +3494,7 @@ uscire dal settore di lavoro
 
 –
 
-+53
++57
 
 +
 
@@ -3487,7 +3504,7 @@ Guanti
 
 –
 
-+54
++58
 
 +
 
@@ -3568,7 +3585,7 @@ definitiva
 
 +
 
-52
+56
 
 oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
@@ -3577,8 +3594,8 @@ Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio f
 competente lo autorizza (art. 19).
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
-53
-54
+57
+58
 
 (tuta da
 laboratorio)
@@ -3621,13 +3638,13 @@ Protezione dell’equilibrio ecologico
 Allegato 5
 
 Modifica del diritto vigente
-1. Ordinanza del 19 ottobre 198855 concernente l’esame dell’impatto
+1. Ordinanza del 19 ottobre 198859 concernente l’esame dell’impatto
 sull’ambiente
 Allegato
 N. 80.8
 ...
 
-2. Ordinanza del 27 febbraio 199156 sulla protezione contro gli incidenti
+2. Ordinanza del 27 febbraio 199160 sulla protezione contro gli incidenti
 rilevanti
 Art. 1 cpv. 2 lett. b nonché cpv. 3 e 5
 ...
@@ -3644,8 +3661,8 @@ Allegato 3.2 periodo introduttivo e lett. e ed f
 Allegato 4.2 cifra 1 cpv. 3 secondo periodo
 ...
 
-55
-56
+59
+60
 
 36
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/443"
 title: "Ordonnance du 25 août 1999 sur l'utilisation des organismes en milieu confiné (Ordonnance sur l'utilisation confinée, OUC)"
 short: "OUC"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20080101-fr-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20081001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’utilisation des organismes en milieu confiné
 814.912
 
 (Ordonnance sur l’utilisation confinée, OUC)
-du 25 août 1999 (Etat le 1er janvier 2008)
+du 25 août 1999 (Etat le 1er octobre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 29b, al. 2 et 3, 29f, 38, al. 3, 39, al. 1, 41, al. 2 et 3, 44, al. 3, 46, al. 2 et 3,
@@ -49,9 +49,7 @@ ticulier l’utilisation d’organismes génétiquement modifiés ou pathogènes
 dans le commerce d’organismes en milieu confiné est réglée par les art. 4, 13 et 14.
 2 L’utilisation d’organismes dans l’environnement est réglée par l’ordonnance du
 
-25 août 1999 sur la dissémination dans l’environnement5.
-3 La protection de la population et de l’environnement des graves dommages résultant d’accidents majeurs avec des microorganismes est réglée par l’ordonnance du
-27 février 1991 sur la protection contre les accidents majeurs6.
+10 septembre 2008 sur la dissémination dans l’environnement5.6
 
 RO 1999 2783
 1
@@ -67,7 +65,8 @@ d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1
 5
 RS 814.911
 6
-RS 814.012
+Nouvelle teneur selon le ch. 6 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 
 1
 
@@ -75,10 +74,12 @@ RS 814.012
 
 Protection de l'équilibre écologique
 
+3 La protection de la population et de l’environnement des graves dommages résultant d’accidents majeurs avec des microorganismes est réglée par l’ordonnance du
+27 février 1991 sur la protection contre les accidents majeurs7.
 4 La protection des travailleurs qui utilisent des microorganismes est réglée par
 
 l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés
-aux microorganismes.7
+aux microorganismes.8
 Art. 3
 
 Définitions
@@ -128,11 +129,12 @@ que la situation exige afin que les organismes, leurs métabolites et les déche
 2 En particulier, il y a lieu de respecter les directives ainsi que les instructions et les
 
 recommandations des fournisseurs.
-
 7
+8
 
 2
 
+RS 814.012
 RS 832.321
 
 Utilisation confinée
@@ -145,8 +147,8 @@ Obligation de travailler en milieu confiné
 
 1 L’utilisation d’organismes génétiquement modifiés ou pathogènes doit s’effectuer
 
-en milieu confiné sauf si de tels organismes peuvent être utilisés dans l’environnement en vertu de l’ordonnance du 25 août 1999 sur la dissémination dans
-l’environnement8.
+en milieu confiné sauf si de tels organismes peuvent être utilisés dans l’environnement en vertu de l’ordonnance du 10 septembre 2008 sur la dissémination dans
+l’environnement9.10
 2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication (DETEC) peut prescrire que cette ordonnance ou certaines de ses
@@ -199,7 +201,8 @@ Classes d’activité
 tre classes en fonction du risque qu’elles présentent pour l’homme et l’environnement.
 2 Les classes sont définies comme suit:
 
-8
+9
+10
 
 a.
 
@@ -218,6 +221,8 @@ d.
 classe 4: activité à risque élevé.
 
 RS 814.911
+Nouvelle teneur selon le ch. 6 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 
 3
 
@@ -277,7 +282,7 @@ de nouvelles connaissances sont acquises.
 
 du risque au sens de la présente ordonnance et l’évaluation du risque au sens des
 art. 5 à 7 de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre
-les risques liés aux microorganismes9 peuvent être combinées.
+les risques liés aux microorganismes11 peuvent être combinées.
 Art. 9
 
 Enregistrement, notification et autorisation obligatoires
@@ -286,7 +291,7 @@ Enregistrement, notification et autorisation obligatoires
 
 conformément à l’annexe 3:
 
-9
+11
 
 4
 
@@ -373,7 +378,7 @@ Garantie couvrant la responsabilité civile
 1 Quiconque exerce des activités en milieu confiné des classes 3 ou 4 est tenu de
 
 fournir une garantie couvrant la responsabilité civile légale (art. 59a et 59abis LPE,
-art. 30 LGG)10 d’un montant de 20 millions de francs.
+art. 30 LGG)12 d’un montant de 20 millions de francs.
 2 L’obligation de fournir des garanties peut être remplie par:
 
 a.
@@ -430,7 +435,7 @@ ganismes génétiquement modifiés ou pathogènes, en particulier de plantes et
 d’animaux génétiquement modifiés, ainsi que de microorganismes pathogènes pour
 les plantes.
 
-10
+12
 
 6
 
@@ -451,18 +456,18 @@ Bureau de Biotechnologie de la Confédération
 
 1 La Confédération gère un Bureau de Biotechnologie auprès de l’Office fédéral de
 
-l’environnement (OFEV)11.
+l’environnement (OFEV)13.
 2 Les tâches administratives de ce bureau sont les suivantes:
 
-11
+13
 
-12
+14
 
 a.
 
 recevoir les notifications et les demandes d’autorisation prévues aux art. 9 et
 10 ainsi que les notifications au sens de l’ordonnance du 25 août 1999 sur la
-protection des travailleurs contre les risques liés aux microorganismes12;
+protection des travailleurs contre les risques liés aux microorganismes14;
 
 b.
 
@@ -819,7 +824,7 @@ notamment:
 a.
 
 les honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
-commissions extraparlementaires13;
+commissions extraparlementaires15;
 
 b.
 
@@ -869,7 +874,7 @@ la CNA, la CFSB et les cantons.
 formation et du perfectionnement des personnes qui effectuent des tâches en vertu de
 la présente ordonnance.
 
-13
+15
 
 12
 
@@ -879,23 +884,23 @@ Utilisation confinée
 
 814.912
 
-Chapitre 3a14 ...
+Chapitre 3a16 ...
 Art. 29a
 
 Chapitre 4
 
 Dispositions finales
 
-Art. 3015
+Art. 3017
 Art. 31
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 1999.
 
-14
+16
 
-15
+17
 
 Introduit par le ch. I 3 de l’O du 19 nov. 2003 sur les modifications d’ordonnances dues
 à la loi sur le génie génétique (RO 2003 4793). Abrogé par le ch. II 82 de l’O
@@ -1108,7 +1113,7 @@ de reproduction qui ne peuvent être réactivées par recombinaison.
 
 Utilisation confinée
 
-Annexe 2.3
+Annexe 2.318
 (art. 8, al. 2, let. c)
 
 Classification des activités
@@ -1154,8 +1159,8 @@ d’une longue pratique, aussi sûrs que les organismes du groupe 1;
 c.
 
 les activités impliquant des organismes non génétiquement modifiés, qui
-sont pathogènes pour les plantes, les champignons ou les lichens, lorsqu’elles sont conformes aux critères de l’annexe 2 de l’ordonnance du
-25 août 1999 sur la dissémination dans l’environnement16.
+sont pathogènes pour les plantes, les champignons ou les lichens, lorsqu’elles sont conformes aux critères de l’art. 18, al. 2, de l’ordonnance du
+10 septembre 2008 sur la dissémination dans l’environnement19.
 
 4 Les analyses de matériel clinique (diagnostic microbiologique médical) sont, en
 règle générale, attribuées à la classe 2. Si des organismes pathogènes du groupe 3
@@ -1163,8 +1168,11 @@ sont enrichis à des fins de diagnostic et s’il en résulte un risque accru po
 et l’environnement, alors cette activité doit être attribuée à la classe 3. Si l’on travaille avec des organismes du groupe 4, l’activité doit être attribuée, dans tous les
 cas, à la classe 4.
 
-16
+18
+19
 
+Mise à jour selon le ch. 6 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 RS 814.911
 
 17
@@ -1413,13 +1421,13 @@ Nature des déchets et type de traitement.
 Activité
 a.
 
-17
+20
 
 Noms et qualifications des personnes responsables de l’activité;
 Noms et qualifications des personnes responsables de la surveillance de
 la sécurité biologique.
 
-Description détaillée de l’évaluation du risque prévue à l’art. 817;
+Description détaillée de l’évaluation du risque prévue à l’art. 820;
 Classe de l’activité.
 
 Dans le cas d’une notification, un résumé de l’évaluation du risque suffit.
@@ -1464,7 +1472,7 @@ Evaluation du risque
 a.
 b.
 
-Description détaillée de l’évaluation du risque prévue à l’art. 818;
+Description détaillée de l’évaluation du risque prévue à l’art. 821;
 Classe de l’activité.
 
 Informations concernant les activités des classes 3 et 4
@@ -1472,7 +1480,7 @@ Responsabilités
 a.
 b.
 
-18
+21
 
 Noms et qualifications des personnes responsables de l’activité;
 Noms et qualifications des personnes responsables de la surveillance de
@@ -1623,7 +1631,7 @@ d.
 
 le respect des principes des bonnes pratiques microbiologiques au sens de
 l’annexe 3, ch. 1, al. 1, de l’ordonnance du 25 août 1999 sur la protection des
-travailleurs contre les risques liés aux microorganismes19, mise à disposition
+travailleurs contre les risques liés aux microorganismes22, mise à disposition
 de douches et de dispositifs de décontamination pour le personnel compris;
 
 e.
@@ -1655,7 +1663,7 @@ Mesures de sécurité supplémentaires
 rité suivantes, correspondant aux niveaux de sécurité 1 à 4, doivent être prises en
 plus des mesures générales:
 
-19
+22
 
 24
 
@@ -1710,7 +1718,7 @@ Niveau de sécurité
 Bâtiment
 1
 
-Zone de travail séparée20
+Zone de travail séparée23
 
 –
 
@@ -1761,7 +1769,7 @@ travail
 5
 
 Accès à la zone de travail à travers un
-sas22
+sas25
 
 –
 
@@ -1799,7 +1807,7 @@ l’environnement immédiat
 
 +
 
-20
+23
 
 Située dans un bâtiment séparé ou dans le même bâtiment mais séparée des autres zones
 de travail.
@@ -1809,10 +1817,10 @@ Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée.
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches, et de préférence
 par des portes verrouillables.
 
-21
-22
+24
+25
 
-21
+24
 
 17
 
@@ -1832,7 +1840,7 @@ Mesures de sécurité
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA23
+HEPA26
 
 Protection de l'équilibre écologique
 
@@ -1939,7 +1947,7 @@ sortant)
 
 (pour l’air
 entrant et
-sortant)24
+sortant)27
 
 Equipement
 9
@@ -1982,7 +1990,7 @@ Douches
 
 (paillasse)
 
-25
+28
 
 (minimiser
 les aérosols)
@@ -1994,7 +2002,7 @@ bâtiment)
 (empêcher
 les aérosols)
 (dans le
-laboratoire)26
+laboratoire)29
 
 22
 
@@ -2027,8 +2035,8 @@ travail
 
 –
 
-23
-24
+26
+27
 
 HEPA = High Efficiency Particulate Air
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
@@ -2040,10 +2048,10 @@ permettant de transférer sans danger le matériel contaminé vers un autoclave 
 dehors du laboratoire et offrant un niveau de protection équivalent.
 Requis si le contact cutané avec les organismes ne peut être évité
 
-25
-26
+28
+29
 
-27
+30
 
 26
 
@@ -2053,7 +2061,7 @@ laboratoire)
 (tenue de
 laboratoire)
 
-27
+30
 
 814.912
 
@@ -2144,7 +2152,7 @@ Construction en dur à toit imperméable et disposant de portes automatiques ver
 
 2
 
-Zone de travail séparée28
+Zone de travail séparée31
 
 –
 
@@ -2167,7 +2175,7 @@ manière à permettre les fumigations
 
 +
 
-29
+32
 
 4
 
@@ -2226,14 +2234,14 @@ zone de travail
 
 +
 
-28
+31
 
 Située dans un bâtiment séparé ou dans le même bâtiment mais séparée des autres zones
 de travail.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
-29
+32
 
 25
 
@@ -2276,7 +2284,7 @@ l’environnement immédiat
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA330
+HEPA333
 
 –
 
@@ -2340,7 +2348,7 @@ sortant)
 
 (pour l’air
 entrant et
-sortant)31
+sortant)34
 
 Equipement
 +
@@ -2379,8 +2387,8 @@ Autoclave
 
 Douches
 
-30
-31
+33
+34
 
 HEPA = High Efficiency Particulate Air
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
@@ -2391,8 +2399,8 @@ Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédu
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
 
-32
-33
+35
+36
 
 28
 
@@ -2409,7 +2417,7 @@ les aérosols)
 (dans le
 bâtiment)
 
-32
+35
 
 (empêcher
 les aérosols)
@@ -2420,7 +2428,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)33
+laboratoire)36
 
 (dans le
 laboratoire,
@@ -2515,7 +2523,7 @@ laboratoire)
 (tenue de
 laboratoire)
 
-34
+37
 
 (minimiser)
 
@@ -2591,7 +2599,7 @@ et la vermine
 
 +
 
-34
+37
 
 Requis si le contact cutané avec les organismes ne peut être évité
 
@@ -2649,7 +2657,7 @@ animaux
 2
 
 Animalerie séparée par une porte
-verrouillable35
+verrouillable38
 
 +
 
@@ -2716,7 +2724,7 @@ travail
 7
 
 Accès à la zone de travail à travers un
-sas37
+sas40
 
 –
 
@@ -2754,7 +2762,7 @@ l’environnement immédiat
 
 +
 
-35
+38
 
 Locaux dans lesquels sont normalement gardés des animaux de laboratoire ou de
 reproduction.
@@ -2764,8 +2772,8 @@ Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée.
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches et de préférence
 par des portes verrouillables
 
-36
-37
+39
+40
 
 30
 
@@ -2777,7 +2785,7 @@ par des portes verrouillables
 la dissémination de
 microorganismes)
 
-36
+39
 
 32
 
@@ -2803,7 +2811,7 @@ Niveau de sécurité
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA38
+HEPA41
 
 11
 
@@ -2831,7 +2839,7 @@ désinfectants
 la dissémination de
 microorganismes)
 
-39
+42
 (pour l’air
 sortant)
 
@@ -2882,7 +2890,7 @@ matériel imperméable)
 
 (pour l’air
 entrant et
-sortant)40
+sortant)43
 
 Equipement
 (paillasse)
@@ -2907,7 +2915,7 @@ Equipement
 
 +
 
-Cages d’isolement41 équipées de
+Cages d’isolement44 équipées de
 filtres ou locaux isolés
 
 –
@@ -2949,8 +2957,8 @@ Douches
 
 –
 
-38
-39
+41
+42
 
 HEPA = High Efficiency Particulate Air
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
@@ -2964,10 +2972,10 @@ Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédu
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
 
-40
-41
+43
+44
 
-42
+45
 
 +
 
@@ -2991,7 +2999,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)42
+laboratoire)45
 
 (dans le
 laboratoire,
@@ -3111,9 +3119,9 @@ inoffensive)
 (tenue de
 laboratoire)
 
-43
+46
 
-44
+47
 
 Tableau 4
 Mesures de sécurité supplémentaires applicables aux activités effectuées dans
@@ -3147,7 +3155,7 @@ Niveau de sécurité
 Bâtiment
 1
 
-Zone de travail séparée45
+Zone de travail séparée48
 
 –
 
@@ -3162,8 +3170,8 @@ manière à permettre les fumigations
 
 +
 
-43
-44
+46
+47
 
 Requis si le contact cutané avec les organismes ne peut être évité.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
@@ -3173,12 +3181,12 @@ de travail.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
-45
-46
+48
+49
 
 32
 
-46
+49
 
 42
 
@@ -3227,7 +3235,7 @@ travail
 5
 
 Accès à la zone de travail à travers un
-sas47
+sas50
 
 –
 
@@ -3269,7 +3277,7 @@ l’environnement immédiat
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA48
+HEPA51
 
 –
 
@@ -3304,7 +3312,7 @@ travail
 +
 (pour l’air
 entrant et
-sortant)49
+sortant)52
 
 +
 
@@ -3342,7 +3350,7 @@ collecté et retenu en cas de déversement
 
 +
 
-47
+50
 
 Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée. Le côté propre
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches et de préférence
@@ -3353,11 +3361,11 @@ particulières concernant l’air sortant sont nécessaires
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
-48
-49
-50
+51
+52
+53
 
-50
+53
 
 33
 
@@ -3464,7 +3472,7 @@ Autoclave
 
 Exigences en matière d’étanchéité
 
-51
+54
 
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
 particulières concernant l’air sortant sont nécessaires
@@ -3472,7 +3480,7 @@ Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédu
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
 
-52
+55
 
 34
 
@@ -3499,7 +3507,7 @@ et murs)
 
 +46
 (minimiser
-les aérosols)51
+les aérosols)54
 
 +
 
@@ -3539,7 +3547,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)52
+laboratoire)55
 
 (dans le
 laboratoire,
@@ -3670,13 +3678,13 @@ contaminés, y compris les solutions
 utilisées dans le processus, avant
 l’évacuation finale
 
-53
+56
 
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 Requis si le contact cutané avec les organismes ne peut être évité.
 
-54
+57
 
 (tenue de
 laboratoire)
@@ -3684,11 +3692,11 @@ laboratoire)
 (tenue de
 laboratoire)
 
-54
+57
 
 +
 
-53
+56
 
 (minimiser
 la dissémination
@@ -3745,11 +3753,11 @@ Annexe 5
 
 Modification du droit en vigueur
 1. Ordonnance du 19 octobre 1988 relative à l’étude de l’impact
-sur l’environnement55
+sur l’environnement58
 Annexe
 ...
 
-2. Ordonnance du 27 février 1991 sur les accidents majeurs56
+2. Ordonnance du 27 février 1991 sur les accidents majeurs59
 Art. 1, al. 2, let. b, al. 3 et 5
 ...
 Art. 5, al. 1, let. c
@@ -3765,8 +3773,8 @@ Annexe 3.2, phrase introductive, et let. e et f
 Annexe 4.2, ch. 1, al. 3, 2e phrase
 ...
 
-55
-56
+58
+59
 
 36
 
