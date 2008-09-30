@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080901-de-pdf-a.pdf"
+version: "2008-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20081001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. September 2008)
+vom 4. April 2007 (Stand am 1. Oktober 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -741,8 +741,8 @@ der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
 vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
 vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
-vom 28. Juli 2008 (AS 2008 3677) und vom 29. Aug. 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 4147).
+vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147) und vom 30.
+Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4693).
 SR 632.10 Anhang
 
 631.012
@@ -1113,8 +1113,8 @@ Futtermittelanfall
 4.50
 frei
 6. ––
-5.––
-5.––
+6.––
+6.––
 
 13
 
@@ -1425,7 +1425,7 @@ Futtermittelanfall
 40.—
 
 10.—
-9.60
+12.00
 10.—
 10.—
 10.—
@@ -2449,16 +2449,16 @@ zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-15.36
+6.49
 
 zur Raffinierung
 
-24.78
+13.26
 
 zu technischen
 Zwecken
 
-5.28
+3.79
 
 als Nährstoff für
 Bakterien bei der
@@ -2467,7 +2467,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.75
+––.54
 
 zur industriellen
 Weiterverarbeitung
