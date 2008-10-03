@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.151"
 title: "Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102998/de"
+version: "2008-10-04"
+source: "https://www.lexfind.ch/tolv/102999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19901"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 414.11
 2)
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.151
 §2
@@ -73,7 +73,7 @@ Prüfungskommission
 1
 Die Direktion für Bildung und Kultur wählt die Prüfungskommission.
 Sie setzt sich zusammen aus der Leiterin bzw. dem Leiter des Amtes für
-Mittelschulen (Präsidentin bzw. Präsident), zwei Vertreterinnen und Vertretern der Schulkommission und einer Vertretung der Schulleitung.
+Mittelschulen (Präsidium), zwei Vertreterinnen und Vertretern der Schulkommission und einer Vertretung der Schulleitung.
 2
 Die Prüfungskommission hat insbesondere folgende Aufgaben:
 a) Beaufsichtigung der Prüfungen;
@@ -90,14 +90,14 @@ Expertinnen und Experten.
 2
 
 414.151
-§4
+§ 41)
 Prüfungskonferenz
 1
-Die Schulleitung leitet die Prüfungskonferenz mit einem Mitglied der
-Prüfungskommission sowie mit jenen Lehrpersonen, welche die Prüfungen
-abgenommen und in den für die Abschlussprüfungen relevanten Fächern den
-abschliessenden Unterricht erteilt haben.
+Die Prüfungskonferenz setzt sich zusammen aus der Rektorin bzw. dem
+Rektor, einem Mitglied der Prüfungskommission sowie aus jenen Lehrpersonen, welche die Prüfungen abgenommen oder in den für die Fachnoten relevanten Fächern den abschliessenden Unterricht erteilt haben.
 2
+Die Rektorin bzw. der Rektor leitet die Prüfungskonferenz.
+3
 Die Prüfungskonferenz stellt die Ergebnisse fest und prüft diese auf
 Korrektheit.
 §5
@@ -126,8 +126,12 @@ Fachhochschulreife erlangt haben.
 Die Fachhochschulreife besteht im sicheren Besitz der grundlegenden
 Kenntnisse, im selbständigen Denken und in der Fähigkeit, Probleme von
 angemessener Schwierigkeit sachgemäss zu bearbeiten.
+1)
+
+Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
+
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.151
 §8
@@ -144,7 +148,7 @@ Die Prüfungstermine sind dem Bundesamt für Berufsbildung und Technologie sowie
 4
 Die Anmeldung ist innerhalb der festgesetzten Frist dem Rektorat einzureichen. Gleichzeitig ist die Prüfungsgebühr zu entrichten.
 
-§9
+§ 91)
 Fächer
 Für die Erteilung des Handelsdiploms sind die Noten in folgenden Fächern
 massgebend:
@@ -158,14 +162,16 @@ g) Geschichte
 h) Geografie
 i) Mathematik
 j) Naturwissenschaften
-k) Kunst und Kultur
-
 § 10
 Schriftliche Prüfungen
 1
 Die schriftlichen Prüfungen erstrecken sich auf die Fächer Deutsch,
 Französisch, Englisch, Wirtschaft und Recht, Rechungswesen, IKA (Information, Kommunikation, Administration) und Mathematik.
+1)
+
 4
+
+Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
 
 414.151
 2
@@ -209,7 +215,7 @@ Noten
 Prüfungsfreie Fächer: Die Fachnote dieser Fächer wird berechnet, indem
 der Durchschnitt der Semesternoten aus den letzten beiden Zeugnisnoten, in
 5
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.151
 denen das Fach unterrichtet wurde, gerundet wird. Liegt der Durchschnitt
@@ -220,7 +226,8 @@ Prüfungsfächer
 a) Die Erfahrungsnote entspricht dem arithmetischen Mittel aus den letzten
 beiden Semestern, in denen das Fach unterrichtet wurde. Die Erfahrungsnote wird auf eine Dezimale gerundet.
 b) Wird ein Fach schriftlich und mündlich geprüft, ist die Prüfungsnote das
-arithmetische Mittel der Noten der schriftlichen und mündlichen Prüfung.
+arithmetische Mittel der Noten der schriftlichen und mündlichen Prüfung;
+sie wird auf halbe Noten gerundet.1)
 c) Die Prüfungsnote in den nur schriftlich oder mündlich geprüften Fächern
 entspricht der in der Prüfung erteilten Note (auf halbe Noten gerundet).
 d) Die Fachnote entspricht dem arithmetischen Mittel aus der Erfahrungsund der Prüfungsnote und wird auf eine Dezimale gerundet.
@@ -235,12 +242,11 @@ Mittelschulen geregelt.
 Bestehensnorm
 Das Handelsdiplom wird erteilt, wenn
 a) der Durchschnitt aus allen Noten (= Gesamtnote) mindestens den Wert
-von 4,00 erreicht;
+von 4,0 erreicht;
 b) nicht mehr drei Fachnoten ungenügend sind;
 c) die Summe aller Notenabweichungen von 4,0 nach unten nicht mehr als 3
 Punkte beträgt. Falls die Notenabweichung bereits bei den früher angesetzten Prüfungen mehr als 3 Punkte beträgt, muss das entsprechende
 Schuljahr wiederholt werden.
-
 § 15
 Wiederholen der Prüfung
 1
@@ -249,8 +255,12 @@ dürfen zu einer zweiten Prüfung erst zugelassen werden, nachdem sie den
 Unterricht des letzten Jahres wiederholt haben.
 2
 Bei der zweiten Prüfung sind sie von jenen Fächern befreit, in denen sie
-bei der ersten Prüfung mindestens die Fachnote 5,00 erreicht haben.
+bei der ersten Prüfung mindestens die Fachnote 5,0 erreicht haben.
+1)
+
 6
+
+Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
 
 414.151
 3
@@ -274,7 +284,7 @@ und Kultur.
 2
 Das Handelsdiplom für Absolventinnen und Absolventen der Abteilung
 Berufsmaturität enthält zusätzlich Titel und Bezeichnung der beurteilenden
-Fächer der Interdisziplinären Projektarbeit (IDPA).
+Fächer sowie die Bewertung der Interdisziplinären Projektarbeit (IDPA).1)
 
 4. Abschnitt
 Kaufmännische Berufsmaturitätsprüfung
@@ -288,8 +298,12 @@ Zu den Prüfungen für die Berufsmaturität werden Kandidatinnen und
 Kandidaten zugelassen, die
 a) das Handelsdiplom der Wirtschaftsmittelschule Zug erworben haben.
 b) den Nachweis einer den zeitlich und qualitativen Anforderungen genügenden Praxisdauer erbringen.
+1)
+
+Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
+
 7
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.151
 3
@@ -331,7 +345,7 @@ Diese Note zählt für das Bestehen der Berufsmaturität doppelt.
 Bestehensnorm
 Die Berufsmaturitätsprüfung ist bestanden, wenn die Noten im Fach
 «Praktische Arbeiten/Kenntnis aus Praxisbetrieb und Branche» im einzelnen
-nicht unter 3,50 liegen und im Durchschnitt mindestens 4,00 betragen.
+nicht unter 3,5 liegen und im Durchschnitt mindestens 4,0 betragen.
 8
 
 414.151
@@ -353,9 +367,10 @@ c) Fächernoten gemäss § 9 und § 19;
 d) die Punktzahl;
 e) die Unterschriften der Vorsteherin oder des Vorstehers der Direktion für
 Bildung und Kultur und der Rektorin oder des Rektors der Wirtschaftsmittelschule sowie den Amtsstempel der kantonalen Direktion für Bildung und Kultur;
-f) Titel und Bezeichnung der beurteilenden Fächer der Interdisziplinären
-Projektarbeit (IDPA).
-
+f) Titel und Bezeichnung der beurteilenden Fächer sowie die Bewertung der
+Interdisziplinären Projektarbeit (IDPA);1)
+g) Praktikumsfirma, Dauer des Praktikums, Bezeichnung und Beurteilung
+der Facharbeit.1)
 5. Abschnitt
 Schlussbestimmungen
 § 23
@@ -363,10 +378,12 @@ Inkrafttreten
 1
 Dieses Reglement gilt erstmals für die Prüfungen, die Ende des Schuljahres 2007/08 für die 5. Klassen stattfinden.
 2
-Das Reglement über die Abschlussprüfungen an der Handelsmittelschule der Kantonsschule Zug vom 15. März 19961) ist aufgehoben.
+Das Reglement über die Abschlussprüfungen an der Handelsmittelschule der Kantonsschule Zug vom 15. März 19962) ist aufgehoben.
 1)
+2)
 
+Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
 GS 25, 653
 
 9
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
