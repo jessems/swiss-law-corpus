@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20081001-fr-pdf-a.pdf"
+version: "2008-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20081006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20081006-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er octobre 2008)
+du 16 mai 2007 (Etat le 6 octobre 2008)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -233,14 +233,13 @@ Décision 79/542/CEE du Conseil, du 21 décembre 1976,
 Etats membres autorisent l’importation d’animaux des espèces
 bovine et porcine et de viandes fraîches
 (JO L 146 du 14.6.1979, p. 15)
-modifiée en dernier lieu par la décision 2008/642/CE de la
-Commission du 31 juillet 2008 modifiant l’annexe II de la
-décision 79/542/CEE du Conseil en ce qui concerne les
-inscriptions relatives à l’Argentine, au Brésil et au Paraguay
-dans la liste des pays tiers et des parties de pays tiers en
-provenance desquels les importations de certaines viandes
-fraîches sont autorisées dans la Communauté
-(JO L 207 du 5.8.2008, p. 36)
+modifiée en dernier lieu par la décision 2008/752/CE du
+27 juin 2008 modifiant les annexes I et II de la décision
+79/542/CEE du Conseil en ce qui concerne les exigences en
+matière de certification applicables à l’importation dans la
+Communauté de certains ongulés vivants et des viandes
+fraîches qui en sont issues
+(JO L 261 du 30.9.2008, p. 1)
 Décision 2004/432/CE de la Commission du 29 avril 2004
 concernant l’approbation des plans de surveillance des résidus
 présentés par les pays tiers conformément à la directive
@@ -255,22 +254,22 @@ présentés par les pays tiers conformément à la directive
 
 2. bovins vivants
 
-11
-
-4
-
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB
 (JO L 172 du 30.6.2007, p. 84)
 
+11
+
+4
+
 Mise à jour selon le ch. I des O du DFE du 5 sept. 2007 (RO 2007 4385), du
 29 oct. 2007 (RO 2007 5053), du 30 oct. 2007 (RO 2007 5051), du 19 déc. 2007
 (RO 2008 83), du 28 janv. 2008 (RO 2008 333), du 10 mars 2008 (RO 2008 713), le
 ch. I des O de l’OVF du 4 juin 2008 (RO 2008 2639), du 30 juin 2008 (RO 2008 3171),
-du 6 août 2008 (RO 2008 3849) et du 26 août 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 4039).
+du 6 août 2008 (RO 2008 3849), du 26 août 2008 (RO 2008 4039) et du 3 oct. 2008, en
+vigueur depuis le 6 oct. 2008 (RO 2008 4661).
 
 Ordonnance sur les contrôles OITE
 
@@ -1154,12 +1153,27 @@ Texte législatif communautaire
 Directive 2004/68/CE du Conseil du 26 avril 2004 établissant
 les règles de police sanitaire relatives à l’importation et au
 transit, dans la Communauté, de certains ongulés vivants,
-modifiant les directives 90/426/CEE et 92/65/CEE et abrogeant la directive 72/462/CEE
+modifiant les directives 90/426/CEE et 92/65/CEE et abrogeant
+la directive 72/462/CEE
 (JO L 139 du 30.4.2004, p. 321)
 rectifiée par le Rectificatif à la directive 2004/68/CE du Conseil
-du 26 avril 2004 établissant les règles de police sanitaire relatives à l’importation et au transit, dans la Communauté, de certains ongulés vivants, modifiant les directives 90/426/CEE et
+du 26 avril 2004 établissant les règles de police sanitaire relatives
+à l’importation et au transit, dans la Communauté, de certains
+ongulés vivants, modifiant les directives 90/426/CEE et
 92/65/CEE et abrogeant la directive 72/462/CEE
 (JO L 226 du 25.6.2004, p. 128)
+Décision 79/542/CEE du Conseil, du 21 décembre 1976,
+établissant une liste des pays tiers en provenance desquels les
+Etats membres autorisent l’importation d’animaux des espèces
+bovine et porcine et de viandes fraîches
+(JO L 146 du 14.6.1979, p. 15)
+modifiée en dernier lieu par la décision 2008/752/CE du
+27 juin 2008 modifiant les annexes I et II de la décision
+79/542/CEE du Conseil en ce qui concerne les exigences en
+matière de certification applicables à l’importation dans la
+Communauté de certains ongulés vivants et des viandes
+fraîches qui en sont issues
+(JO L 261 du 30.9.2008, p. 1)
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention,
 le contrôle et l’éradication de certaines encéphalopathies
@@ -1177,6 +1191,7 @@ règlement (CE) no 999/2001 du Parlement européen et du
 Conseil fixant les règles pour la prévention, le contrôle et
 l’éradication de certaines encéphalopathies spongiformes
 transmissibles
+(JO L 161 du 20.6.2008, p. 49)
 
 2. équidés
 
@@ -1185,6 +1200,17 @@ aux conditions de police sanitaire régissant les mouvements
 d’équidés et les importations d’équidés en provenance des
 pays tiers
 (JO L 224 du 18.8.1990, p. 42)
+
+18
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par la Directive 2008/73/CE du
 Conseil du 15 juillet 2008 simplifiant les procédures
 d’établissement des listes et de publication de l’information
@@ -1196,17 +1222,6 @@ les directives 64/432/CEE, 77/504/CEE, 88/407/CEE,
 92/119/CEE, 94/28/CE, 2000/75/CE, la décision 2000/258/CE
 et les directives 2001/89/CE, 2002/60/CE et 2005/94/CE
 (JO L 219 du 14.8.2008, p. 40)
-
-18
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
-
 3. chevaux enregistrés
 
 Décision 92/260/CEE de la Commission du 10 avril 1992,
@@ -1258,6 +1273,17 @@ modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
 la libre circulation des marchandises, de la libre circulation des
+
+19
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif communautaire
+
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
@@ -1265,17 +1291,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
-
-19
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
-
 6. équidés enregistrés,
 équidés d’élevage et
 de rente
@@ -1330,19 +1345,19 @@ reproducteurs de Gallus gallus dans certains pays tiers
 conformément au règlement (CE) no 2160/2003 du Parlement
 européen et du Conseil et modifiant la décision 2006/696/CE
 en ce qui concerne certaines conditions de police sanitaire
-applicables aux importations de volailles et d’œufs à couver
-(JO L 332 du 18.12.2007, p. 81)
 
 20
 
 Ordonnance sur les contrôles OITE
 
-916.443.106
-
 Catégorie
+
+916.443.106
 
 Texte législatif communautaire
 
+applicables aux importations de volailles et d’œufs à couver
+(JO L 332 du 18.12.2007, p. 81)
 9. ratites vivants et leurs
 œufs à couver
 
@@ -1402,9 +1417,6 @@ modifiée en dernier lieu par la décision 2007/158/CE de la
 Commission du 7 mars 2007 modifiant les décisions
 2003/804/CE et 2003/858/CE de la Commission en ce qui
 concerne l’importation de poissons et de mollusques vivants
-destinés à la consommation humaine en provenance des pays
-tiers dont la liste figure dans le règlement (CE) no 2076/2005
-(JO L 68 du 8.3.2007, p. 10)
 
 21
 
@@ -1416,6 +1428,9 @@ Agriculture
 
 Texte législatif communautaire
 
+destinés à la consommation humaine en provenance des pays
+tiers dont la liste figure dans le règlement (CE) no 2076/2005
+(JO L 68 du 8.3.2007, p. 10)
 Règlement (CE) no 2074/2005 de la Commission du
 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le règlement (CE) no 853/2004
 du Parlement européen et du Conseil et à l’organisation des
@@ -1529,6 +1544,10 @@ Commission du 16 avril 2007 établissant de nouveaux
 certificats vétérinaires d’introduction des animaux vivants, de
 la semence, des embryons, des ovules et des produits d’origine
 animale dans la Communauté dans le cadre des décisions
+79/542/CEE, 92/260/CEE, 93/195/CEE, 93/196/CEE,
+93/197/CEE, 95/328/CE, 96/333/CE, 96/539/CE, 96/540/CE,
+2000/572/CE, 2000/585/CE, 2000/666/CE, 2002/613/CE,
+2003/56/CE, 2003/779/CE, 2003/804/CE, 2003/858/CE,
 
 23
 
@@ -1540,10 +1559,6 @@ Agriculture
 
 Texte législatif communautaire
 
-79/542/CEE, 92/260/CEE, 93/195/CEE, 93/196/CEE,
-93/197/CEE, 95/328/CE, 96/333/CE, 96/539/CE, 96/540/CE,
-2000/572/CE, 2000/585/CE, 2000/666/CE, 2002/613/CE,
-2003/56/CE, 2003/779/CE, 2003/804/CE, 2003/858/CE,
 2003/863/CE, 2003/881/CE, 2004/407/CE, 2004/438/CE,
 2004/595/CE, 2004/639/CE et 2006/168/CE
 (JO L 104 du 21.4.2007, p. 37)
@@ -1601,6 +1616,12 @@ conditions de police sanitaire, aux réglementations
 communautaires spécifiques visées à l’annexe A section I de la
 directive 90/425/CEE
 (JO L 268 du 14.9.1992, p. 54)
+modifiée en dernier lieu par la Directive 2008/73/CE du
+Conseil du 15 juillet 2008 simplifiant les procédures
+d’établissement des listes et de publication de l’information
+dans les domaines vétérinaire et zootechnique, et modifiant
+les directives 64/432/CEE, 77/504/CEE, 88/407/CEE,
+88/661/CEE, 89/361/CEE, 89/556/CEE, 90/426/CEE,
 
 24
 
@@ -1612,12 +1633,6 @@ Catégorie
 
 Texte législatif communautaire
 
-modifiée en dernier lieu par la Directive 2008/73/CE du
-Conseil du 15 juillet 2008 simplifiant les procédures
-d’établissement des listes et de publication de l’information
-dans les domaines vétérinaire et zootechnique, et modifiant
-les directives 64/432/CEE, 77/504/CEE, 88/407/CEE,
-88/661/CEE, 89/361/CEE, 89/556/CEE, 90/426/CEE,
 90/427/CEE, 90/428/CEE, 90/429/CEE, 90/539/CEE,
 91/68/CEE, 91/496/CEE, 92/35/CEE, 92/65/CEE, 92/66/CEE,
 92/119/CEE, 94/28/CE, 2000/75/CE, la décision 2000/258/CE
@@ -1667,6 +1682,19 @@ Décision 79/542/CEE du Conseil, du 21 décembre 1976,
 Etats membres autorisent l’importation d’animaux des espèces
 bovine et porcine et de viandes fraîches
 (JO L 146 du 14.6.1979, p. 15)
+modifiée en dernier lieu par la décision 2008/752/CE du
+27 juin 2008 modifiant les annexes I et II de la décision
+79/542/CEE du Conseil en ce qui concerne les exigences en
+matière de certification applicables à l’importation dans la
+Communauté de certains ongulés vivants et des viandes
+fraîches qui en sont issues
+(JO L 261 du 30.9.2008, p. 1)
+
+21. viandes de volaille
+
+Décision 2006/696/CE de la Commission du 28 août 2006
+établissant une liste des pays tiers en provenance desquels les
+volailles, les œufs à couver, les poussins d’un jour, les viandes
 
 25
 
@@ -1678,19 +1706,6 @@ Agriculture
 
 Texte législatif communautaire
 
-modifiée en dernier lieu par la décision 2008/642/CE de la
-Commission du 31 juillet 2008 modifiant l’annexe II de la
-décision 79/542/CEE du Conseil en ce qui concerne les
-inscriptions relatives à l’Argentine, au Brésil et au Paraguay
-dans la liste des pays tiers et des parties de pays tiers en
-provenance desquels les importations de certaines viandes
-fraîches sont autorisées dans la Communauté
-(JO L 207 du 5.8.2008, p. 36)
-21. viandes de volaille
-
-Décision 2006/696/CE de la Commission du 28 août 2006
-établissant une liste des pays tiers en provenance desquels les
-volailles, les œufs à couver, les poussins d’un jour, les viandes
 de volaille, de ratite et de gibier à plumes sauvage, les œufs et
 ovoproduits et les œufs exempts de micro-organismes
 pathogènes spécifiés peuvent être importés et transiter dans la
@@ -1707,7 +1722,6 @@ européen et du Conseil et modifiant la décision 2006/696/CE
 en ce qui concerne certaines conditions de police sanitaire
 applicables aux importations de volailles et d’œufs à couver
 (JO L 332 du 18.12.2007, p. 81)
-
 22. viandes de gibier
 sauvage, de gibier
 d’élevage et de lapin
@@ -1731,17 +1745,9 @@ douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
 
-26
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
-
 23. produits à base de viande
+
+26
 
 Décision 2007/777/CE de la Commission du 29 novembre
 2007 établissant les conditions sanitaires et de police sanitaire
@@ -1755,6 +1761,14 @@ modifiée par la décision 2008/638/CE de la Commission du
 concerne l’autorisation d’importer de Chine des produits à
 base de viande de volaille traités thermiquement
 (JO L 207 du 5.8.2008, p. 24)
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
 
 24. préparations de viandes
 
@@ -1807,17 +1821,6 @@ la certification vétérinaire requises à l’introduction dans la
 Communauté de lait traité thermiquement, de produits à base
 de lait et de lait cru destinés à la consommation humaine
 (JO L 154 du 30.4.2004, p. 76)
-
-27
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif communautaire
-
 modifiée en dernier lieu par la Décision 2008/338/CE de la
 Commission du 24 avril 2008 portant modification de
 l’annexe I de la décision 2004/438/CE en ce qui concerne le
@@ -1826,6 +1829,17 @@ d’Australie ainsi que le lait et les produits à base de lait en
 provenance de Serbie, et actualisant dans cette annexe la
 rubrique concernant la Suisse
 (JO L 115 du 29.4.2008, p. 35)
+
+27
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 26. boyaux d’animaux
 
 Décision 2003/779/CE de la Commission du 31 octobre 2003
@@ -1857,8 +1871,6 @@ Conseil établissant des règles sanitaires applicables aux sousproduits animaux
 29. produits d’origine
 animale
 
-28
-
 Décision 2002/994/CE de la Commission du
 20 décembre 2002 relative à certaines mesures de protection à
 l’égard des produits d’origine animale importés de Chine
@@ -1868,14 +1880,6 @@ Commission du 30 juillet 2008 modifiant la décision
 2002/994/CE relative à certaines mesures de protection à
 l’égard des produits d’origine animale importés de Chine
 (JO L 207 du 5.8.2008, p. 30)
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
 
 30. produits de la pêche et
 de l’aquaculture
@@ -1894,6 +1898,17 @@ modifié en dernier lieu par le Règlement (CE) no 1244/2007
 de la Commission du 24 octobre 2007 modifiant le règlement
 (CE) no 2074/2005 en ce qui concerne les mesures
 d’application relatives à certains produits d’origine animale
+
+28
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
 destinés à la consommation humaine et établissant des règles
 spécifiques concernant les contrôles officiels relatifs à
 l’inspection des viandes
@@ -1922,17 +1937,6 @@ Règlement (CE) no 601/2008 de la Commission du
 certains produits de la pêche importés du Gabon et destinés à
 la consommation humaine
 (JO L 165 du 26.6.2008, p. 3)
-
-29
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
-
 31. cuisses de grenouilles et
 escargots
 
@@ -1962,11 +1966,21 @@ ovine et caprine
 Décision 2008/635/CE de la Commission du 22 juillet 2008
 établissant les listes des pays tiers, des centres de collecte de
 sperme et des équipes de collecte d’embryons en provenance
+
+29
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif communautaire
+
 desquels les importations de sperme, d’ovules et d’embryons
 des espèces ovine et caprine dans la Communauté sont autorisées, ainsi que les conditions de certification applicables à
 ces importations
 (JO L 206 du 2.8.2008, p. 17)
-
 33. poissons d’ornement
 
 Décision 2006/656/CE de la Commission du 20 septembre
@@ -1994,17 +2008,6 @@ règlement (CE) no 852/2004 du Parlement européen et du
 Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004
 (JO L 338 du 22.12.2005, p. 27)
-
-30
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif communautaire
-
 modifié en dernier lieu par le Règlement (CE) no 1244/2007
 de la Commission du 24 octobre 2007 modifiant le règlement
 (CE) no 2074/2005 en ce qui concerne les mesures
@@ -2014,12 +2017,11 @@ spécifiques concernant les contrôles officiels relatifs à
 l’inspection des viandes
 (JO L 281 du 25.10.2007, p. 12)
 
-31
+30
+
+Ordonnance sur les contrôles OITE
 
 916.443.106
-
-Agriculture
-
 Annexe 213
 (art. 5)
 
@@ -2057,8 +2059,6 @@ ex 9508
 13
 14
 
-32
-
 Chevaux, ânes, mulets et bardots
 Animaux de l’espèce bovine
 Animaux de l’espèce porcine
@@ -2079,9 +2079,11 @@ Mise à jour selon le ch. I de l’O du DFE du 18 août 2008, en vigueur depuis 
 1er sept. 2008 (RO 2008 3941).
 JO L 116 du 04.05.2007, p. 9.
 
-Ordonnance sur les contrôles OITE
+31
 
 916.443.106
+
+Agriculture
 
 Numéro du tarif des douanes Désignation de la marchandise
 
@@ -2145,11 +2147,11 @@ ex 4206.9000
 Ouvrages en boyaux, baudruches, vessies ou tendons: destinés à
 servir d’enveloppes à saucisses
 
-33
+32
+
+Ordonnance sur les contrôles OITE
 
 916.443.106
-
-Agriculture
 
 Numéro du tarif des douanes Désignation de la marchandise
 
@@ -2225,11 +2227,11 @@ Produits de la boulangerie d’une teneur de viande, d’abats, de sang,
 de saucisse ou une combinaison de ces produits excédant 10 % mais
 n’excédant pas 20 %
 
-34
-
-Ordonnance sur les contrôles OITE
+33
 
 916.443.106
+
+Agriculture
 
 Numéro du tarif des douanes Désignation de la marchandise
 
@@ -2294,12 +2296,11 @@ Germes pathogènes pour les animaux, produits contenant du sang
 animal et produits immunologiques à l’exception des médicaments
 pour le dernier utilisateur
 
-35
+34
+
+Ordonnance sur les contrôles OITE
 
 916.443.106
-
-Agriculture
-
 Annexe 315
 (art. 5a)
 
@@ -2311,8 +2312,6 @@ certificats sanitaires suivants:
 
 15
 16
-
-36
 
 1.
 
@@ -2362,22 +2361,17 @@ JO L 273 du 10.10.2002, p. 1, modifié par le règlement (CE) 829/2007 de la Com
 du 28 juin 2007 modifiant les annexes I, II, VII, VIII, X et XI du règlement (CE)
 no 1774/2002.
 
-Ordonnance sur les contrôles OITE
-
-8.
+35
 
 916.443.106
+8.
+
+36
+
+Agriculture
 
 Certificat sanitaire selon le modèle fixé à l’annexe X, chap. 4C du règlement
 (CE) no 1774/2002 pour les importations de produits sanguins bruts, à
 l’exception du sérum d’équidés et des produits intermédiaires visés à
 l’article 1 du règlement (CE) no 2007/2006 de la Commission utilisés à des
 fins techniques.
-
-37
-
-916.443.106
-
-38
-
-Agriculture
