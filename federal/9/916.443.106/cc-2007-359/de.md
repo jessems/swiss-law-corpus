@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20081001-de-pdf-a.pdf"
+version: "2008-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20081006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20081006-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Oktober 2008)
+vom 16. Mai 2007 (Stand am 6. Oktober 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -228,14 +228,12 @@ zur Aufstellung einer Liste der Drittländer, aus denen die
 Mitgliedstaaten die Einfuhr von Rindern und Schweinen und
 von frischem Fleisch zulassen
 (ABl. L 146 vom 14.06.1979, S. 15)
-zuletzt geändert durch Entscheidung 2008/642/EG der
-Kommission vom 31. Juli 2008 zur Änderung von Anhang II
+zuletzt geändert durch Entscheidung 2008/752/EG der Kommission vom 27. Juni 2008 zur Änderung der Anhänge I und II
 der Entscheidung 79/542/EWG des Rates hinsichtlich der
-Einträge für Argentinien, Brasilien und Paraguay in der Liste
-von Drittländern und Teilen von Drittländern, aus denen die
-Einfuhr von bestimmtem frischem Fleisch in die Gemeinschaft
-zugelassen ist
-(ABl. L 207 vom 5.8.2008, S. 36)
+Bescheinigungsanforderungen für die Einfuhr bestimmter
+lebender Huftiere und von frischem Fleisch dieser Tiere in die
+Gemeinschaft
+(ABl. L 261 vom 30.9.2008, S. 1)
 Entscheidung 2004/432/EG der Kommission vom
 29. April 2004 zur Genehmigung der von Drittländern gemäss
 der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
@@ -248,24 +246,25 @@ der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
 
 2. lebende Rinder
 
+Entscheidung 2007/453/EG der Kommission vom
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
+BSE-Risiko
+(ABl. L 172 vom 30.6.2007, S. 84)
+Entscheidung 2007/453/EG der Kommission vom
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
+BSE-Risiko
+(ABl. L 172 vom 30.6.2007, S. 84)
+
 11
 
 4
 
-Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
-BSE-Risiko
-(ABl. L 172 vom 30.6.2007, S. 84)
-Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
-BSE-Risiko
-(ABl. L 172 vom 30.6.2007, S. 84)
-
-Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385),
-29. Okt. 2007 (AS 2007 5053), 30. Okt. 2007 (AS 2007 5051), 19. Dez. 2007
-(AS 2008 83), 28. Jan. 2008 (AS 2008 333), 10. März 2008 (AS 2008 713), des BVET
-vom 4. Juni 2008 (AS 2008 2639), vom 30. Juni 2008 (AS 2008 3171), vom 6. Aug. 2008
-(AS 2008 3849) und vom 26. Aug. 2008, in Kraft seit 1. Sept. 2008 (AS 2008 4039).
+Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385), 29. Okt.
+2007 (AS 2007 5053), 30. Okt. 2007 (AS 2007 5051), 19. Dez. 2007 (AS 2008 83),
+28. Jan. 2008 (AS 2008 333), 10. März 2008 (AS 2008 713), des BVET vom 4. Juni 2008
+(AS 2008 2639), vom 30. Juni 2008 (AS 2008 3171), vom 6. Aug. 2008 (AS 2008 3849),
+vom 26. Aug. 2008 (AS 2008 4039) und vom 3. Okt. 2008, in Kraft sei 6. Okt. 2008 (AS
+2008 4661).
 
 916.443.106
 
@@ -334,7 +333,7 @@ Kategorie
 
 EU-Erlass
 
-a. frisches Fleisch von
+4a. frisches Fleisch von
 Geflügel, Laufvögeln,
 Zuchtwildvögeln und
 Wildvögeln; Fleischzubereitungen und Fleischerzeugnisse daraus; rohes
@@ -1033,17 +1032,22 @@ lebender Huftiere in bzw. durch die Gemeinschaft, zur
 Änderung der Richtlinien 90/426/EWG und 92/65/EWG und
 zur Aufhebung der Richtlinie 72/462/EWG
 (ABl. L 226 vom 25.6.2004, S. 128)
+Entscheidung 79/542/EWG des Rates vom 21. Dezember 1976
+zur Aufstellung einer Liste der Drittländer, aus denen die
+Mitgliedstaaten die Einfuhr von Rindern und Schweinen und
+von frischem Fleisch zulassen
+(ABl. L 146 vom 14.06.1979, S. 15)
+zuletzt geändert durch Entscheidung 2008/752/EG der Kommission vom 27. Juni 2008 zur Änderung der Anhänge I und II
+der Entscheidung 79/542/EWG des Rates hinsichtlich der
+Bescheinigungsanforderungen für die Einfuhr bestimmter
+lebender Huftiere und von frischem Fleisch dieser Tiere in die
+Gemeinschaft
+(ABl. L 261 vom 30.9.2008, S. 1)
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
 und des Rates vom 22. Mai 2001 mit Vorschriften zur
 Verhütung, Kontrolle und Tilgung bestimmter transmissibler
 spongiformer Enzephalopathien
 (ABl. L 147 vom 31.5.2001, S. 1)
-zuletzt geändert durch Verordnung (EG) Nr. 571/2008 der
-Kommission vom 19. Juni 2008 zur Änderung des Anhangs III
-der Verordnung (EG) Nr. 999/2001 des Europäischen
-Parlaments und des Rates hinsichtlich der Kriterien für die
-Überprüfung der jährlichen BSE-Überwachungsprogramme
-(ABl. L 161 vom 20.6.2008, S. 4)
 
 17
 
@@ -1055,6 +1059,12 @@ Landwirtschaft
 
 EU-Erlass
 
+zuletzt geändert durch Verordnung (EG) Nr. 571/2008 der
+Kommission vom 19. Juni 2008 zur Änderung des Anhangs III
+der Verordnung (EG) Nr. 999/2001 des Europäischen
+Parlaments und des Rates hinsichtlich der Kriterien für die
+Überprüfung der jährlichen BSE-Überwachungsprogramme
+(ABl. L 161 vom 20.6.2008, S. 4)
 berichtigt durch Berichtigung der Verordnung (EG)
 Nr. 553/2008 der Kommission vom 17. Juni 2008 zur
 Änderung von Anhang VII der Verordnung (EG) Nr. 999/2001
@@ -1511,14 +1521,12 @@ zur Aufstellung einer Liste der Drittländer, aus denen die
 Mitgliedstaaten die Einfuhr von Rindern und Schweinen und
 von frischem Fleisch zulassen
 (ABl. L 146 vom 14.06.1979, S. 15)
-zuletzt geändert durch Entscheidung 2008/642/EG der
-Kommission vom 31. Juli 2008 zur Änderung von Anhang II
+zuletzt geändert durch Entscheidung 2008/752/EG der Kommission vom 27. Juni 2008 zur Änderung der Anhänge I und II
 der Entscheidung 79/542/EWG des Rates hinsichtlich der
-Einträge für Argentinien, Brasilien und Paraguay in der Liste
-von Drittländern und Teilen von Drittländern, aus denen die
-Einfuhr von bestimmtem frischem Fleisch in die Gemeinschaft
-zugelassen ist
-(ABl. L 207 vom 5.8.2008, S. 36)
+Bescheinigungsanforderungen für die Einfuhr bestimmter
+lebender Huftiere und von frischem Fleisch dieser Tiere in die
+Gemeinschaft
+(ABl. L 261 vom 30.9.2008, S. 1)
 
 21. Geflügelfleisch
 
