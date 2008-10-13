@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.04"
 title: "Règlement concernant le protocole"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/172273/fr"
+version: "2008-10-14"
+source: "https://www.lexfind.ch/tolv/172275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31128"
 format: "pdf"
 ---
@@ -43,10 +43,17 @@ Section 1 Prestation de serment
 Art. 2 Prestation de serment
 La cérémonie de la prestation de serment du Conseil d’Etat est organisée par la chancellerie d’Etat, en accord avec le bureau du Grand Conseil, selon le protocole traditionnel.
 
-Section 2 Réceptions offertes par le Conseil d’Etat
-Art. 3 Forme des invitations
+Section 2 Réceptions officielles (7)
+Art. 3 (7) Invitations
+Forme
+
 1 Le Conseil d’Etat peut inviter seul ou en commun avec le Conseil fédéral ou le Conseil administratif de la Ville de Genève.
 2 En principe, le Conseil d’Etat n’offre pas de réceptions le dimanche.
+Réceptions de représentation
+
+3 A des fins de représentation, le Conseil d’Etat, l’un de ses membres ou le chancelier d’Etat invitent les personnalités de marque du monde diplomatique, politique ou économique.
+4 Ces réceptions ou invitations peuvent se dérouler tant dans les lieux habituellement dévolus aux réceptions protocolaires que dans des établissements destinés à ces fins ou d’autres
+lieux privés.
 Art. 4 Visite d’un gouvernement confédéré
 1 Lors de la visite d’un gouvernement confédéré, une réception, offerte par le Conseil d’Etat, a lieu à l’Hôtel de Ville. (1)
 2 Les drapeaux suisse, genevois et du canton concerné sont arborés à l’entrée de l’Hôtel de Ville.
@@ -89,7 +96,6 @@ commercial privé.
 Chapitre III Ordre des discours
 Art. 13 Ordre des discours
 1 En règle générale, l’orateur qui a le rang le plus élevé prononce son discours le dernier.
-
 2 Toutefois, lorsqu’un conseiller fédéral prononce un discours dans une manifestation ou une réception, la parole lui est donnée, en principe, en premier lieu. Les orateurs qui le suivent
 parlent dans l’ordre prévu à l’alinéa 1.
 
@@ -140,11 +146,12 @@ Officier supérieur
 
 6 Si le défunt est genevois ou s’il avait sous son commandement des unités genevoises, une délégation du Conseil d’Etat assiste aux obsèques.
 Art. 18 Autorités genevoises
-1 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée selon le protocole établi par la chancellerie d’Etat.
 Conseiller d’Etat
+
+1 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée selon le protocole établi par la chancellerie d’Etat.
 Président du Grand Conseil
 
-2 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée en accord avec le bureau de Grand Conseil, selon le protocole établi par la chancellerie d’Etat.
+2 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée en accord avec le bureau du Grand Conseil, selon le protocole établi par la chancellerie d’Etat.
 Procureur général
 
 3 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée en accord avec le président de la Cour de justice, selon le protocole établi par la chancellerie d’Etat. (1)
@@ -193,11 +200,11 @@ Art. 20 Définition
 Le corps consulaire de Genève est constitué par l’ensemble des consuls généraux, consuls et vice-consuls en poste dans le canton, qu’ils soient ou non de carrière.
 
 Section 1 Arrivée et entrée en fonctions d’un chef de poste consulaire
+
 Art. 21 Arrivée du chef de poste
 1 Dès son arrivée à Genève ou dès qu’il est admis à exercer ses fonctions, le chef de poste consulaire rend visite au chef du protocole qui lui expose le cérémonial de l’audience
 officielle d’entrée en fonctions. Le chef de poste indique, le cas échéant, le nom des collaborateurs dont il désire se faire accompagner à cette cérémonie.
 2 Le chef du protocole fournit, à la demande du chef de poste consulaire, tous les renseignements nécessaires sur l’organisation politique genevoise et sur les administrations
-
 cantonale et municipale; il lui indique également les visites de courtoisie qu’il est d’usage de faire après l’entrée en fonctions.
 Art. 22 Exequatur et audience d’entrée en fonctions
 1 Le Conseil d’Etat est informé de l’octroi de l’exequatur fédéral au nouveau chef de poste consulaire et fixe l’audience officielle d’entrée en fonctions.
@@ -268,10 +275,6 @@ Rang
 Autorités
 Administration
 
-Corps diplomatique
-Organisations internationales
-Corps consulaire
-
 1.
 
 Président du
@@ -282,7 +285,16 @@ Conseil d’Etat
 Président du
 Grand Conseil
 
+Corps diplomatique
+Organisations internationales
+Corps consulaire
+
 Ambassadeurs accrédités auprès du Conseil fédéral
+
+Eglises et
+corps enseignant
+
+Armée
 
 3.
 
@@ -294,23 +306,12 @@ généraux des organisations intergouvernementales ayant leur siège à Genève.
 Mission permanente de la Suisse auprès des organisations internationales à Genève.
 Représentants permanents auprès de ces organisations internationales (5)
 
-Eglises et
-corps enseignant
-
-Armée
-
 4.
 
 Vice-président
 du Conseil d’Etat
 et conseillers
 d’Etat
-
-Secrétaire général du Conseil œcuménique des
-Eglises.
-Conseil de la fédération des Eglises nationales
-protestantes.
-Evêques
 
 5.
 
@@ -350,6 +351,12 @@ administratif,
 e) collège des
 juges
 d’instruction,(1)
+
+Secrétaire général du Conseil œcuménique des
+Eglises.
+Conseil de la fédération des Eglises nationales
+protestantes.
+Evêques
 
 Commandants de
 corps(2)
@@ -429,11 +436,6 @@ communes
 Conseil
 municipal de la
 Ville de Genève
-18. Conseillers
-administratifs
-des communes
-et adjoints aux
-maires
 
 Président du Consistoire. Président du Conseil
 exécutif de l’Eglise nationale protestante.
@@ -447,6 +449,11 @@ Membres du rectorat et doyens des facultés
 
 Colonels
 
+18. Conseillers
+administratifs
+des communes
+et adjoints aux
+maires
 19. Présidents des
 conseils
 municipaux des
@@ -545,12 +552,14 @@ R concernant le protocole
 26.01.1996
 11.03.1996
 28.02.2006
+08.10.2008
 
 03.06.1982
 01.01.1994
 23.03.1996
 21.03.1996
 28.02.2006
+14.10.2008
 
 Modifications :
 1. n. : 19/5;
@@ -561,3 +570,4 @@ a. : 23
 4. n.t. : dénomination du département (annexe I : ch. 14h)
 5. n.t. : annexe I : ch. 3
 6. n.t. : rectification selon 7C/1, B 2 05 (18)
+7. n.t. : section 2 du chap. II, 3
