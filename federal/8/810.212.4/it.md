@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordinanza del 16 marzo 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza sull'attribuzione di organi)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20070701-it-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20081015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente l’attribuzione di organi per il trapianto
 (Ordinanza sull’attribuzione di organi)
-del 16 marzo 2007 (Stato 1° luglio 2007)
+del 16 marzo 2007 (Stato 15 ottobre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 2, 18 capoverso 3, 19 capoverso 4, 21 capoversi 1 e 4,
@@ -69,10 +69,6 @@ isole di Langerhans: l’insieme delle cellule situate nel pancreas, responsabil
 per la produzione e la secrezione dell’insulina; nella presente ordinanza le
 isole di Langerhans sono parificate agli organi;
 
-c.
-
-trapianto combinato: il trapianto simultaneo di due organi diversi sulla stessa persona;
-
 RU 2007 1995
 1
 RS 810.21
@@ -80,9 +76,14 @@ RS 810.21
 1
 
 810.212.4
-d.
 
 Medicina e dignità umana
+
+c.
+
+trapianto combinato: il trapianto simultaneo di due organi diversi sulla stessa persona;
+
+d.
 
 multitrapianto: il trapianto simultaneo di almeno tre organi diversi sulla
 stessa persona.
@@ -107,6 +108,13 @@ c.
 non vi sono altre ragioni di ordine medico in grado di compromettere il successo del trapianto.
 
 2 L’iscrizione nella lista d’attesa presuppone il consenso scritto del paziente.
+
+I pazienti che figurano in una lista d’attesa all’estero non vengono iscritti nella
+lista d’attesa. Una doppia iscrizione è tuttavia ammissibile nell’ambito di un accordo
+di reciprocità sullo scambio di organi.2
+
+2bis
+
 3 Il Dipartimento federale dell’interno (DFI) può disciplinare le indicazioni e con-
 
 troindicazioni mediche per un trapianto.
@@ -115,8 +123,7 @@ Art. 4
 Condizioni supplementari per le persone non domiciliate in Svizzera
 
 Le persone non domiciliate in Svizzera sono iscritte nella lista d’attesa se adempiono
-le condizioni di cui all’articolo 3, se non sono iscritte in una lista d’attesa all’estero e
-se:
+le condizioni di cui all’articolo 3 e se:3
 a.
 
 durante il loro soggiorno in Svizzera si rende necessario un trapianto in
@@ -124,7 +131,7 @@ seguito a un’urgenza medica;
 
 b.
 
-sottostanno all’obbligo d’assicurazione conformemente all’articolo 1 dell’ordinanza del 27 giugno 19952 sull’assicurazione malattie; o
+sottostanno all’obbligo d’assicurazione conformemente all’articolo 1 dell’ordinanza del 27 giugno 19954 sull’assicurazione malattie; o
 
 c.
 
@@ -137,7 +144,23 @@ Cancellazione dalla lista d’attesa
 
 I pazienti sono immediatamente cancellati dalla lista d’attesa se non adempiono più
 le condizioni di cui agli articoli 3 e 4.
+
+2
+3
+4
+
+2
+
+Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4467).
+RS 832.102
+
+O sull’attribuzione di organi
+
 Art. 6
+
+810.212.4
 
 Decisione in merito all’iscrizione o alla cancellazione
 
@@ -146,17 +169,7 @@ Decisione in merito all’iscrizione o alla cancellazione
 di un paziente nella lista d’attesa e sulla sua cancellazione dalla stessa.
 2 Essi conservano le pratiche per dieci anni.
 
-2
-
-2
-
-RS 832.102
-
-O sull’attribuzione di organi
-
 Art. 7
-
-810.212.4
 
 Notifica dei dati dei pazienti al servizio nazionale di attribuzione
 
@@ -219,8 +232,18 @@ Principio
 bilità di successo per il trapianto.
 2 Un organo può essere attribuito unicamente se il suo trapianto è autorizzato con-
 
-formemente all’allegato 5 numero 6 dell’ordinanza del 16 marzo 20073 sui trapianti.
+formemente all’allegato 5 numero 6 dell’ordinanza del 16 marzo 20075 sui trapianti.
+
+5
+
+RS 810.211
+
+3
+
+810.212.4
 Art. 10
+
+Medicina e dignità umana
 
 Compatibilità del gruppo sanguigno
 
@@ -230,16 +253,6 @@ identico o compatibile con quello del donatore.
 2 Il DFI stabilisce a quali condizioni un organo può essere attribuito a un paziente il
 
 cui gruppo sanguigno non è compatibile con quello del donatore.
-3
-
-RS 810.211
-
-3
-
-810.212.4
-
-Medicina e dignità umana
-
 3 Il DFI può stabilire che i pazienti i quali, a causa del loro gruppo sanguigno,
 
 devono attendere a lungo un organo abbiano la precedenza al momento dell’attribuzione.
@@ -298,6 +311,22 @@ Calcolo del tempo d’attesa
 
 Il DFI disciplina il calcolo del tempo d’attesa.
 
+4
+
+O sull’attribuzione di organi
+
+Art. 13a6
+
+810.212.4
+
+Computo del tempo d’attesa all’estero
+
+1 Il
+
+tempo d’attesa all’estero è computato dal giorno dell’iscrizione nella lista
+d’attesa estera.
+2 Il DFI disciplina le condizioni per il computo del tempo d’attesa.
+
 Sezione 2: Attribuzione di un cuore
 Art. 14
 
@@ -309,13 +338,7 @@ imminente pericolo di morte.
 2 Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la
 
 durata della stessa.
-4
-
-O sull’attribuzione di organi
-
 Art. 15
-
-810.212.4
 
 Efficacia del trapianto dal profilo medico
 
@@ -350,6 +373,16 @@ mette la maggiore efficacia dal profilo medico.
 profilo medico. A tale scopo considera in particolare le caratteristiche mediche del
 donatore e del ricevente.
 
+6
+
+Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+
+5
+
+810.212.4
+
+Medicina e dignità umana
+
 Sezione 4: Attribuzione di un fegato
 Art. 18
 
@@ -375,12 +408,6 @@ urgenza entro i tre mesi successivi.
 
 attribuendo loro un punteggio.
 
-5
-
-810.212.4
-
-Medicina e dignità umana
-
 Sezione 5: Attribuzione di un rene
 Art. 20
 
@@ -391,42 +418,48 @@ Urgenza medica
 imminente pericolo di morte.
 2 Il DFI disciplina le condizioni che determinano un’urgenza medica.
 
-Art. 21
+Art. 217
 
-Compatibilità del gruppo sanguigno e corrispondenza dell’età
+Attribuzione in mancanza di urgenza medica
 
-1 Il rene è attribuito in seconda priorità a un paziente il cui gruppo sanguigno è
+1 Il DFI stabilisce le priorità per l’attribuzione nei casi in cui non vi è un’urgenza
 
-identico a quello del donatore.
-2 Il rene è attribuito in terza priorità a un paziente di età inferiore a 12 anni.
-
-Art. 22
-
-Compatibilità delle caratteristiche tissutali e immunizzazione
-
-1 Il rene è attribuito in quarta priorità:
-
+medica. Tiene conto:
 a.
 
-a un paziente le cui caratteristiche tissutali corrispondono integralmente a
-quelle del donatore; o
+della compatibilità del gruppo sanguigno e della corrispondenza dell’età;
 
 b.
 
-a un paziente che, a causa di un’immunizzazione, deve contare su un tempo
-d’attesa molto lungo.
+della compatibilità delle caratteristiche tissutali;
 
-2 Il DFI stabilisce l’ordine nel quale si applicano i criteri di cui al capoverso 1.
+c.
 
-Art. 23
+del fatto che determinati pazienti, a causa di un’immunizzazione, devono
+contare su un tempo d’attesa molto lungo;
 
-Attribuzione secondo un sistema a punti
+d.
 
-1 Il rene è attribuito in quinta priorità al paziente per il quale il trapianto promette la
+dell’efficacia del trapianto dal profilo medico;
 
-maggiore efficacia dal profilo medico; i criteri che permettono di valutare il grado di
-efficacia comprendono in particolare il tempo d’attesa.
+e.
+
+del tempo d’attesa.
+
 2 Il DFI può ponderare i criteri di cui al capoverso 1 attribuendo loro un punteggio.
+
+7
+
+6
+
+Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4467).
+
+O sull’attribuzione di organi
+
+810.212.4
+
+Art. 22 e 238
 
 Sezione 6: Attribuzione di un pancreas e di isole di Langerhans
 Art. 24
@@ -439,12 +472,6 @@ causa dell’età o del peso del donatore, il pancreas è attribuito in primo lu
 paziente in attesa di un trapianto di isole di Langerhans.
 3 Il DFI stabilisce le priorità per l’attribuzione di isole di Langerhans ai pazienti in
 attesa di trapianto.
-
-6
-
-O sull’attribuzione di organi
-
-810.212.4
 
 Sezione 7: Attribuzione di un intestino tenue
 Art. 25
@@ -477,6 +504,8 @@ prelievo di organi.
 una decisione di attribuzione.
 3 Sono considerati necessari in particolare i seguenti dati:
 
+8
+
 a.
 
 cognome, nome, data di nascita e sesso del donatore;
@@ -484,6 +513,14 @@ cognome, nome, data di nascita e sesso del donatore;
 b.
 
 gruppo sanguigno;
+
+Abrogati dal n. I dell'O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4467).
+
+7
+
+810.212.4
+
+Medicina e dignità umana
 
 c.
 
@@ -509,13 +546,7 @@ ogni persona che si è offerta di donare un organo, da viva, a una persona a lei
 necessari secondo il capoverso 3, l’identità di ogni persona che si è offerta di donare
 un organo, da viva, a una persona a lei sconosciuta e che adempie le condizioni per
 un prelievo di organi.
-
-7
-
-810.212.4
 Art. 28
-
-Medicina e dignità umana
 
 Selezione del ricevente
 
@@ -566,7 +597,14 @@ il paziente corrispondente al grado di priorità più alto vi consente.
 3 Se non può essere selezionato un ricevente per la seconda parte del fegato, al
 
 paziente corrispondente al grado di priorità più alto viene attribuito il fegato intero.
+
+8
+
+O sull’attribuzione di organi
+
 Art. 30
+
+810.212.4
 
 Attribuzione dell’organo
 
@@ -579,9 +617,6 @@ Modifica dell’attribuzione
 1 L’ospedale che effettua il prelievo o il centro di trapianto informa immediatamente
 
 il servizio nazionale di attribuzione se:
-
-8
-
 a.
 
 l’organo non può essere trapiantato con ragionevoli possibilità di successo
@@ -591,13 +626,10 @@ b.
 
 il trapianto non ha potuto essere effettuato o non ha avuto successo.
 
-O sull’attribuzione di organi
+2 Se l’organo può essere trapiantato a un’altra persona, il servizio nazionale di attri-
 
-810.212.4
-
-2 Se l’organo può essere trapiantato a un’altra persona, il servizio nazionale di attribuzione lo attribuisce al paziente con il grado di priorità più alto. In caso d’urgenza
+buzione lo attribuisce al paziente con il grado di priorità più alto. In caso d’urgenza
 può rinunciare a consultare i centri di trapianto.
-
 Art. 32
 
 Trapianto non effettuato per motivi imputabili al centro
@@ -639,6 +671,12 @@ un organo attribuito.
 
 trapianto ne comunica le ragioni al servizio nazionale di attribuzione.
 
+9
+
+810.212.4
+
+Medicina e dignità umana
+
 Capitolo 4: Scambio internazionale di organi
 Art. 35
 
@@ -659,12 +697,8 @@ la qualità, la sicurezza e la rintracciabilità dell’organo sono garantite;
 b.
 
 il prelievo dell’organo è avvenuto in condizioni paragonabili a quelle applicate in Svizzera;
-9
 
-810.212.4
 c.
-
-Medicina e dignità umana
 
 l’organo è stato donato gratuitamente e non è stato oggetto di compravendita.
 
@@ -698,19 +732,32 @@ nazionale svizzera per il dono e il trapianto di organi (Swisstransplant).
 2 A tale scopo, l’Ufficio federale della sanità pubblica conclude con Swisstransplant
 
 una convenzione, che disciplina in particolare la rimunerazione, da parte della Confederazione, dei compiti delegati.
+
+10
+
+O sull’attribuzione di organi
+
 Art. 39
+
+810.212.4
 
 Protezione dei dati
 
 Il trattamento dei dati personali e la sicurezza dei dati si conformano agli articoli 48
-e 49 dell’ordinanza del 16 marzo 20074 sui trapianti.
+e 49 dell’ordinanza del 16 marzo 20079 sui trapianti.
 
 Capitolo 6: Entrata in vigore
 Art. 40
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-4
-
-10
+9
 
 RS 810.211
+
+11
+
+810.212.4
+
+12
+
+Medicina e dignità umana
