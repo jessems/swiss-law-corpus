@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20070101-it-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20081015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Istrumento di ratificazione depositato il 20 giugno 1972
 Entrata in vigore per la Svizzera il 20 luglio 1972
 Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 9 gennaio 2007)
+(Stato 15 ottobre 2008)
 
 Le parti contraenti,
 nell’intento di accrescere la sicurezza dei trasporti internazionali su strada,
@@ -405,7 +405,7 @@ federali, 3003 Berna. (vedi RU 1972 1258 1556, 1973 1339, 1974 843 1395,
 
 Circolazione stradale
 
-Campo d’applicazione dell’accordo il 24 giugno 2004
+Campo d'applicazione il 15 ottobre 20085
 Stati partecipanti
 
 Ratifica
@@ -413,12 +413,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Albania
 Austria
 Azerbaigian
 Belarus
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica*
 Cipro
 Croazia
 Danimarca
@@ -427,6 +431,7 @@ Finlandia
 Francia*
 Germania*
 Grecia
+Irlanda
 Italia
 Kazakstan
 Lettonia
@@ -434,106 +439,99 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Malta
 Marocco
 Moldova
+Montenegro
 Norvegia
-Paesi Bassi*
+Paesi Bassi* a
 Polonia
 Portogallo
-Regno Unito*
-Repubblica Ceca*
+Regno Unito
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Slovacchia*
 Slovenia
 Spagna
-Svezia
 
-20 settembre
-28 settembre
+26 gennaio
+2005 A
+20 settembre 1973
+28 settembre 2000 A
 5 aprile
-25 agosto
-1° settembre
-12 maggio
-19 aprile
-23 novembre
-1° luglio
-25 giugno
-28 febbraio
-2 febbraio
-1° dicembre
-27 maggio
-3 giugno
-26 luglio
-11 aprile
-12 dicembre
-7 dicembre
-21 luglio
-18 aprile
-11 maggio
-14 luglio
-5 febbraio
-1° novembre
-6 maggio
-29 dicembre
-29 giugno
-2 giugno
-8 giugno
-28 aprile
-12 marzo
-28 maggio
-6 luglio
-22 novembre
-1° marzo
-
-10
-
-Entrata in vigore
-
-1973
-2000 A
 1993 A
+25 agosto
 1960
-1993 S
+1° settembre 1993 S
+12 maggio
 1995 A
+2 giugno
+1993 S
+19 aprile
 2004 A
-1992 S
+23 novembre 1992 S
+1° luglio
 1981 A
+25 giugno
 1996 A
+28 febbraio
 1979 A
+2 febbraio
 1960
-1969
+1° dicembre 1969
+27 maggio
 1988 A
+12 ottobre
+2006 A
+3 giugno
 1963
+26 luglio
 2001 A
+11 aprile
 1996 A
-1994 A
-1995 A
+12 dicembre 1994 A
+7 dicembre 1995 A
+21 luglio
 1970
+18 aprile
 1997 S
+8 maggio
+2007 A
+11 maggio
 2001 A
+14 luglio
 1998 A
+23 ottobre
+2006 S
+5 febbraio
 1976 A
-1963
+1° novembre 1963
+6 maggio
 1975 A
-1967 A
+29 dicembre 1967 A
+29 giugno
 1968
-1993 S
+8 giugno
 1994 A
+28 aprile
 1994 A
+12 marzo
 2001 S
+28 maggio
 1993 S
+6 luglio
 1992 S
-1972 A
-1974 A
+22 novembre 1972 A
 
+26 febbraio
 20 ottobre
 28 ottobre
 5 maggio
 29 gennaio
 6 marzo
 12 giugno
+1° gennaio
 19 maggio
 8 ottobre
 1° agosto
@@ -542,6 +540,7 @@ Entrata in vigore
 29 gennaio
 1° gennaio
 27 giugno
+12 novembre
 29 gennaio
 26 agosto
 11 maggio
@@ -549,28 +548,34 @@ Entrata in vigore
 7 gennaio
 21 agosto
 17 settembre
+8 giugno
 11 giugno
 14 agosto
+3 giugno
 5 marzo
 29 gennaio
 6 giugno
 29 gennaio
 29 luglio
-1° gennaio
 8 luglio
 28 maggio
 27 aprile
 1° gennaio
 25 giugno
 22 dicembre
-1° aprile
 
+5
+
+10
+
+2005
 1973
 2000
 1993
 1968
 1992
 1995
+1993
 2004
 1991
 1981
@@ -579,6 +584,7 @@ Entrata in vigore
 1968
 1970
 1988
+2006
 1968
 2001
 1996
@@ -586,21 +592,24 @@ Entrata in vigore
 1996
 1970
 1991
+2007
 2001
 1998
+2006
 1976
 1968
 1975
 1968
 1968
-1993
 1994
 1994
 1992
 1993
 1991
 1972
-1974
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.741.621
 
@@ -613,35 +622,48 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svezia
 Svizzera
+Tunisia
 Ucraina
 Ungheria*
 
+1° marzo
 20 giugno
+3 settembre
 1° maggio
 19 luglio
 
 *
 
+a
+
 Entrata in vigore
 
+1974 A
 1972
+2008 A
 2000 A
 1979 A
 
+1° aprile
 20 luglio
+3 ottobre
 1° giugno
 19 agosto
 
+1974
 1972
+2008
 2000
 1979
 
-Riserve e dichiarazioni..
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
+Al Regno in Europa.
 
 11
 
