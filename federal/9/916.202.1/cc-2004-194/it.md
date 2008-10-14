@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/194"
 title: "Ordinanza dell'UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (OMFT)"
 short: "OMFT"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20050301-it-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20081015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza dell’UFAG
 concernente le misure fitosanitarie a carattere temporaneo
 (OMFT)
-del 25 febbraio 2004 (Stato 1° marzo 2005)
+del 25 febbraio 2004 (Stato 15 ottobre 2008)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 4 capoverso 2 e 41 capoverso 6 dell’ordinanza del 28 febbraio 20011
@@ -52,41 +52,56 @@ Allegato 12
 (art. 1)
 
 Sezione 1
-Misure volte ad impedire l’introduzione e la propagazione di
-Phytophthora ramorum Werres, De Cock & Man in’t Veld sp. nov.
+Misure volte a impedire l’introduzione e la diffusione di Phytophthora
+ramorum Werres, De Cock & Man in’t Veld sp. nov.
 I
 Ai fini della presente sezione, si intende per:
 a.
 
 organismo nocivo: Phytophthora ramorum Werres, De Cock & Man
-in ’t Veld sp. nov;
+in’t Veld sp. nov;
 
 b.
 
-«piante sensibili»: vegetali, ad eccezione dei frutti e delle sementi, di Acer
-macrophyllum Pursh, Aesculus californica Nutt., Aesculus hippocastanum
-L., Arbutus menziesii Pursch., Arbutus unedo L., Arctostaphylos spp. Adans,
-Camellia spp., Castanea sativa Mill., Fagus sylvatica L., Hamamelis virginiana L., Heteromeles arbutifolia (Lindley) M. Roemer, Kalmia latifolia L.,
-Leucothoe fontanesiana (Steudel) Sleumer, Lithocarpus densiflorus (H &
-A), Lonicera hispidula (Dougl.), Pieris spp., Pseudotsuga menziesii (Mirbel)
-Franco, Quercus spp L., Rhamnus californica (Esch), Rhododendron spp. L.,
-ad eccezione di Rhododendron simsii Planch., Sequoia sempervirens
-(D.Don) Endl., Syringa vulgaris L., Taxus spp., Trientalis latifolia (Hook),
-Umbellularia californica (Pursch.), Vaccinium vitis-idaea Britt., Vaccinium
-ovatum (Hook & Arn) Nutt. e Viburnum spp L;
+piante sensibili: vegetali, ad eccezione dei frutti e delle sementi, di Acer
+macrophyllum Pursh., Acer pseudoplatanus L., Adiantum aleuticum (Rupr.)
+Paris, Adiantum jordanii C. Muell., Aesculus californica (Spach) Nutt.,
+Aesculus hippocastanum L., Arbutus menziesii Pursh., Arbutus unedo L.,
+Arctostaphylos spp. Adans, Calluna vulgaris (L.) Hull, Camellia spp. L.,
+Castanea sativa Mill., Fagus sylvatica L., Frangula californica (Eschsch.)
+Gray, Frangula purshiana (DC.) Cooper, Fraxinus excelsior L., Griselinia
+littoralis (Raoul), Hamamelis virginiana L., Heteromeles arbutifolia (Lindley) M. Roemer, Kalmia latifolia L., Laurus nobilis L., Leucothoe spp. D.
+Don, Lithocarpus densiflorus (Hook. & Arn.) Rehd., Lonicera hispidula
+(Lindl.) Dougl. ex Torr. & Gray, Magnolia spp. L., Michelia doltsopa
+Buch.-Ham. ex DC, Nothofagus obliqua (Mirbel) Blume, Osmanthus heterophyllus (G. Don) P. S. Green, Parrotia persica (DC) C.A. Meyer, Photinia
+x fraseri Dress, Pieris spp. D. Don, Pseudotsuga menziesii (Mirbel) Franco,
+Quercus spp. L., Rhododendron spp. L. – ad eccezione di Rhododendron
+simsii Planch. –, Rosa gymnocarpa Nutt., Salix caprea L., Sequoia sempervirens (Lamb. ex D. Don) Endl., Syringa vulgaris L., Taxus spp. L., Trientalis latifolia (Hook), Umbellularia californica (Hook. & Arn.) Nutt., Vaccinium ovatum Pursh. e Viburnum spp. L.;
 
 c.
 
-legname sensibile: il legname di Acer macrophyllum Pursch., Aesculus californica Nutt., Lithocarpus densiflorus (H & A) e Quercus L.;
+legname sensibile: il legname di Acer macrophyllum Pursh., Aesculus californica (Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd., Quercus spp. L. e Taxus brevifolia Nutt.;
 
 d.
 
-cortecce sensibili: cortecce isolate di Acer macrophyllum Pursch., Aesculus
-californica Nutt., Lithocarpus densiflorus (H & A) e Quercus L.
+cortecce sensibili: cortecce isolate di Acer macrophyllum Pursh., Aesculus
+californica (Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd.,
+Quercus spp. L. e Taxus brevifolia Nutt.
 
 II
-L’introduzione e la propagazione di isolati non europei o europei dell’organismo
-nocivo sono vietate.
+Sono vietate l’introduzione e la diffusione di isolati non europei o europei
+dell’organismo nocivo.
+2
+
+2
+
+Nuovo testo giusta il n. I lett. a dell’O dell’UFAG del 1° ott. 2008, in vigore dal 15 ott.
+2008 (RU 2008 4521).
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
 III
 1 Le piante sensibili e il legname sensibile originari di Paesi terzi diversi dagli Stati
 
@@ -95,49 +110,40 @@ conformi alle misure fitosanitarie di cui ai punti 1A e 2 dell’appendice della
 sezione. Devono essere sottoposti a ispezione al momento dell’ingresso in Svizzera
 per individuare l’eventuale presenza di isolati non europei dell’organismo nocivo,
 conformemente all’articolo 10 OPV, e risultare indenni da tale organismo.
+2 Le
 
-2
+disposizioni di cui ai punti 1A e 2 dell’appendice della presente sezione
+si applicano unicamente alle piante sensibili e al legname sensibile originari degli
+Stati Uniti d’America e destinati alla Svizzera che lasciano il territorio americano
+dal 1° aprile 2004.
 
-2
-
-Aggiornato dal n. I dell'O dell'UFAG del 10 feb. 2005 (RU 2005 1121).
-
-Misure fitosanitarie a carattere temporaneo
-
-916.202.1
-
-2 Le disposizioni di cui ai punti 1A e 2 dell’appendice della presente sezione si
-
-applicano unicamente alle piante sensibili e al legname sensibile destinati alla Svizzera e originari degli Stati Uniti d’America a partire dal 1° aprile 2004.
-3 Le misure stabilite nell’allegato 4 parte A sezione I punto 3 OPV per quanto
+3 Le misure stabilite nell’allegato 4 parte A sezione 1 punto 3 OPV per quanto
 
 riguarda il legname di Quercus L., compreso il legname che non ha conservato la
-superficie rotonda naturale, proveniente dagli Stati Uniti d’America, non si applicano al legname sensibile di Quercus L. conforme ai requisiti del punto 2 lettera b
+superficie rotonda naturale, originario degli Stati Uniti d’America, non si applicano
+al legname sensibile di Quercus L. conforme ai requisiti del punto 2 lettera b
 dell’appendice della presente sezione.
 4 A decorrere dal 1° marzo 2005, le piante destinate alla piantagione di Viburnum
 
 spp., Camellia spp. e Rhododendron spp., ad eccezione di Rhododendron simsii
-Planch., tranne le sementi, provenienti da Paesi terzi diversi dagli Stati Uniti
-d’America possono essere trasportate a partire dal luogo di produzione solo se
-accompagnate da un passaporto delle piante di cui all’allegato 8 OPV redatto e
-rilasciato conformemente agli articoli 20 a 22 dell’OPV. Gli articoli 17, 19 e 23 a 25
-OPV si applicano per analogia.
+Planch., tranne le sementi, originarie di Paesi terzi diversi dagli Stati Uniti
+d’America possono essere messe in commercio solo se scortate dal passaporto delle
+piante di cui all’allegato 8 OPV rilasciato conformemente agli articoli 20–22 OPV.
+Gli articoli 17, 19 e 23–25 OPV si applicano per analogia.
 IV
-Le cortecce sensibili originarie degli Stati Uniti d’America non possono essere
-introdotte in Svizzera.
+È vietata l’importazione di cortecce sensibili originarie degli Stati Uniti d’America.
 V
 Le piante destinate alla piantagione di Viburnum spp., Camellia spp. e Rhododendron spp., ad eccezione di Rhododendron simsii Planch., tranne le sementi, prodotte
-in Svizzera o originarie della Comunità europea possono essere trasferite dal loro
-luogo di produzione solo se soddisfano le condizioni di cui al punto 3 dell’appendice
-della presente sezione. I produttori di queste piante sono registrati conformemente
+in Svizzera o originarie della Comunità europea possono essere messe in commercio
+solo se soddisfano le condizioni di cui al punto 3 dell’appendice della presente
+sezione. I produttori di queste piante sono tenuti all’omologazione conformemente
 all’articolo 23 OPV.
 VI
-Il Servizio fitosanitario federale effettua indagini ufficiali, concernenti tanto le
-piante coltivate quanto quelle non coltivate/non utilizzate, per individuare la presenza dell’organismo nocivo e determinare eventuali segni di contaminazione da parte
-di quest’ultimo.
-VII
-Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
-31 dicembre 2005.
+L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
+riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
+eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
+accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
+da parte dei servizi competenti dei Cantoni interessati.
 
 3
 
@@ -145,49 +151,9 @@ Le misure stabilite nella presente sezione sono riesaminate al più tardi entro 
 
 Agricoltura
 
-Appendice
-1A.
-
-Fatto salvo il disposto dell’allegato 3 parte A punto 2 e dell’allegato 4 parte
-A sezione I, punti 11.1, 39 e 40 OPV, le piante sensibili originarie degli Stati
-Uniti d’America sono scortate dal certificato di cui all’articolo 8 OPV. Tale
-certificato
-a. attesta che le piante provengono da zone in cui non è nota la presenza di
-isolati non europei dell’organismo nocivo; il nome della zona deve
-essere indicato nel certificato nella casella «Luogo di origine», oppure
-b. è rilasciato a seguito di una verifica ufficiale attestante che non è stato
-osservato alcun segno di presenza di isolati non europei dell’organismo
-nocivo sulle piante sensibili nel luogo di produzione nel corso di ispezioni ufficiali, inclusi esami di laboratorio di ogni sintomo sospetto
-effettuati a partire dall’ultimo ciclo vegetativo completo.
-Inoltre, il certificato è rilasciato solo dopo che campioni rappresentativi delle
-piante prelevati prima della spedizione siano stati esaminati e riconosciuti
-indenni da isolati non europei dell’organismo nocivo nel corso delle ispezioni. La menzione «Riconosciuto indenne da isolati non europei di Phytophthora ramorum Werres, De Cock & Man in ’t Veld sp. nov.» deve figurare nel suddetto certificato nella casella «Dichiarazione supplementare».
-
-1B.
-
-Le piante sensibili importate di cui al punto 1A possono essere trasportate
-all’interno della Svizzera solo se sono scortate da un passaporto delle piante
-di cui all’allegato 8 OPV e rilasciato conformemente agli articoli 21 e 22
-OPV che attesti che le ispezioni di cui al paragrafo III, capoverso 1 della
-presente sezione, sono state effettuate.
-
-2.
-
-Il legname sensibile originario degli Stati Uniti d’America può essere importato solo a condizione di essere scortato dal certificato di cui all’articolo 8
-OPV, il quale
-a. attesti che le piante provengono da zone in cui non è nota la presenza di
-isolati non europei dell’organismo nocivo; il nome della zona deve
-essere indicato nel certificato nella casella «Luogo di origine», oppure
-b. sia rilasciato a seguito di un controllo ufficiale che attesti che il legname è stato privato della corteccia e che
-i) è stato squadrato in modo da eliminare completamente la superficie arrotondata, oppure
-ii) il suo tenore di acqua, espresso in percentuale della materia secca,
-è inferiore al 20 %, oppure
-iii) il legname è stato disinfettato mediante un adeguato trattamento
-termico ad aria o ad acqua, oppure
-c. nel caso di legname segato con o senza residui di corteccia attaccati, se
-sia provato da un marchio «Kiln-dried», «KD» o un altro marchio riconosciuto a livello internazionale, apposto sul legno o sul suo imballaggio conformemente all’uso commerciale attuale, che tale legname è
-stato essiccato al forno al fine di portare il suo tenore di acqua, espresso
-in percentuale della materia secca, al disotto del 20 % nel corso del trat-
+VII
+Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
+31 ottobre 2010.
 
 4
 
@@ -195,45 +161,44 @@ Misure fitosanitarie a carattere temporaneo
 
 916.202.1
 
-tamento, effettuato secondo norme adeguate in materia di tempo e temperatura.
-3.
+Appendice della sezione 1
+1A.
 
-Le piante destinate alla piantagione di Viburnum spp., Camellia spp. e
-Rhododendron spp., ad eccezione di Rhododendron simsii Planch., tranne le
-sementi, prodotte in Svizzera o originarie della Comunità europea possono
-essere trasportate a partire dal luogo di produzione solo se sono accompagnate dal passaporto delle piante di cui all’allegato 8 OPV e rilasciato
-conformemente all’articolo 20 OPV e:
-a. provengono da zone in cui non è nota la presenza dell’organismo nocivo, oppure
-b. nessun segno indicante la presenza dell’organismo nocivo è stato osservato nelle piante nel luogo di produzione dall’inizio dell’ultimo ciclo
-vegetativo completo nel corso delle ispezioni ufficiali, compresi esami
-di laboratorio di ogni sintomo sospetto effettuati almeno una volta al
-momento opportuno durante il periodo di crescita attiva delle piante,
-oppure
-c. qualora la presenza dell’organismo nocivo sia stata constatata nelle
-piante nel luogo di produzione, sono state applicate adeguate procedure
-di eradicazione del suddetto organismo, ossia la distruzione almeno delle piante infette e di tutte le piante sensibili in un raggio di 2 metri dalle
-piante infette, e
-i) per tutte le piante sensibili situate in un raggio di 10 metri dalle
-piante infette e tutte le altre piante della partita contaminata:
-– rimaste nel luogo di produzione, e
-– sono state effettuate ispezioni ufficiali complementari almeno
-due volte nei tre mesi successivi all’adozione delle misure di
-eradicazione durante il periodo di crescita attiva delle piante,
-e
-– nel corso del summenzionato periodo trimestrale non sono
-stati svolti trattamenti che potrebbero eliminare i sintomi
-dell’organismo nocivo, e
-– le piante sono state riconosciute indenni dall’organismo nocivo in occasione di tali ispezioni ufficiali;
-ii) per tutte le altre piante sensibili presenti nel luogo di produzione,
-esse sono state sottoposte ad una nuova ispezione ufficiale approfondita a seguito della constatazione e in occasione di tali ispezioni
-sono state riconosciute indenni dall’organismo nocivo.
+Fermo restando quanto disposto dall’allegato 3 parte A punto 2 e
+dall’allegato 4 parte A sezione 1 punti 11.1, 39 e 40 OPV, le piante sensibili
+originarie degli Stati Uniti d’America sono scortate dal certificato di cui
+all’articolo 8 OPV. Tale certificato:
+a. attesta che le piante provengono da zone in cui non è nota la presenza di
+isolati non europei dell’organismo nocivo; il nome della zona deve essere indicato nel certificato nella rubrica «Luogo di origine»; oppure
+b. è rilasciato a seguito di un’ispezione ufficiale attestante che non è stato
+osservato alcun segno di presenza di isolati non europei dell’organismo
+nocivo sulle piante sensibili nel luogo di produzione nel corso di ispezioni ufficiali, inclusi esami di laboratorio di ogni sintomo sospetto effettuati a partire dall’inizio dell’ultimo ciclo vegetativo completo.
+Inoltre, il certificato è rilasciato solo dopo che campioni rappresentativi delle
+piante prelevati prima della spedizione siano stati esaminati e riconosciuti
+indenni da isolati non europei dell’organismo nocivo nel corso delle ispezioni. La menzione «Riconosciuto indenne da isolati non europei di Phytophthora ramorum Werres, De Cock & Man in ’t Veld sp. nov.» deve figurare nel suddetto certificato nella rubrica «Dichiarazione supplementare».
 
-4.
+1B.
 
-Qualora siano riscontrati segni indicanti la presenza dell’organismo nocivo
-sulle piante in luoghi diversi da quelli di produzione, vengono adottate le
-misure idonee almeno a tenere sotto controllo l’organismo nocivo. Esse possono comprendere la delimitazione della zona interessata in cui sono state
-adottate le misure.
+Le piante sensibili importate di cui al punto 1A possono essere messe in
+commercio solo se scortate dal passaporto delle piante di cui all’allegato 8
+OPV rilasciato conformemente agli articoli 21 e 22 OPV che attesti che le
+ispezioni di cui al paragrafo III capoverso 1 della presente sezione sono state
+effettuate.
+
+2.
+
+Il legname sensibile originario degli Stati Uniti d’America può essere importato solo a condizione di essere scortato dal certificato di cui all’articolo 8
+OPV, il quale
+a. attesti che il legname sensibile provenga da zone in cui non è nota la
+presenza di isolati non europei dell’organismo nocivo; il nome della
+zona deve essere indicato nel certificato nella rubrica «Luogo
+d’origine»; oppure
+b. sia rilasciato a seguito di un’ispezione ufficiale che attesti che il legname è stato privato della corteccia e che:
+i) è stato squadrato in modo da eliminare completamente la superficie arrotondata, oppure
+ii) il suo tenore di acqua, espresso in percentuale della materia secca,
+è inferiore al 20 per cento, oppure
+iii) il legname è stato disinfettato mediante un adeguato trattamento
+termico ad aria o ad acqua; oppure
 
 5
 
@@ -241,73 +206,64 @@ adottate le misure.
 
 Agricoltura
 
-Sezione 2
-Misure contro l’introduzione e la propagazione del virus
-del mosaico del pepino
-I
-Sono vietati l’importazione e il trasporto di sementi di pomodoro (Lycopersicon
-lycopersicum [L.] Karsten ex Farw.), contaminate dal virus del mosaico del pepino.
-II
-Le sementi di pomodoro originarie da Paesi terzi diversi dagli Stati membri della
-Comunità europea possono essere importate solo se soddisfano le condizioni di cui
-al punto 1 dell’appendice della presente sezione. Esse sono ispezionate e, se necessario, sottoposte a controllo al loro ingresso in Svizzera per individuare la presenza
-del virus del mosaico del pepino, conformemente alle disposizioni dell’articolo 10
-OPV.
-III
-1 Le sementi di pomodoro prodotte in Svizzera o originarie della Comunità europea
+c.
 
-possono essere trasportate dal luogo di produzione unicamente se soddisfino le
-condizioni stabilite al punto 2 dell’appendice della presente sezione.
-2 Il capoverso 1 non si applica al trasporto delle sementi destinate alla vendita a
+è rilasciato, nel caso di legname segato con o senza residui di corteccia
+attaccati, se è attestato da un marchio «Kiln-dried», «KD» o un altro
+marchio riconosciuto a livello internazionale, apposto sul legname o sul
+suo imballaggio conformemente all’uso commerciale attuale, che tale
+legname è stato essiccato al forno al fine di portare il suo tenore di
+acqua, espresso in percentuale della materia secca, al di sotto del 20 per
+cento nel corso del trattamento, effettuato secondo norme adeguate in
+materia di tempo e temperatura.
 
-consumatori finali che non si occupano della produzione di vegetali a titolo professionale, purché l’imballaggio delle stesse o altro dispositivo indichino chiaramente
-tale destinazione.
-IV
-Il Servizio fitosanitario federale effettua studi ufficiali per individuare la presenza
-del virus del mosaico del pepino negli impianti adibiti alla produzione di pomodori e
-di piante di pomodori.
-V
-L’applicazione delle misure stabilite nella presente sezione è riesaminata al più tardi
-entro il 31 dicembre 2005.
+3.
 
 6
+
+Le piante destinate alla piantagione di Viburnum spp., Camellia spp. e
+Rhododendron spp., ad eccezione di Rhododendron simsii Planch., tranne le
+sementi, prodotte in Svizzera o originarie della Comunità europea possono
+essere messe in commercio solo se scortate dal passaporto delle piante di cui
+all’allegato 8 OPV rilasciato conformemente all’articolo 20 OPV e se:
+a. provengono da zone in cui non è nota la presenza dell’organismo nocivo; oppure
+b. nessun segno indicante la presenza dell’organismo nocivo è stato osservato nelle piante nel luogo di produzione all’inizio dell’ultimo ciclo vegetativo completo nel corso delle ispezioni ufficiali, inclusi esami di laboratorio di ogni sintomo sospetto effettuati almeno una volta al
+momento opportuno durante il periodo di crescita attiva delle piante, e,
+a decorrere dal 1° maggio 2009, effettuati almeno due volte al momento
+opportuno durante il periodo di crescita attiva delle piante; l’intensità di
+tali ispezioni dovrebbe tener conto del particolare sistema di produzione
+delle piante; oppure
+c. qualora la presenza di segni dell’organismo nocivo sia stata constatata
+nelle piante nel luogo di produzione, sono state applicate adeguate procedure di eradicazione del suddetto organismo, ossia almeno:
+i) distruzione delle piante infette e di tutte le piante sensibili in un
+raggio di 2 metri dalle piante infette compresi i substrati di coltivazione e i residui di piante, e
+ii) per tutte le piante sensibili in un raggio di 10 metri dalle piante infette e tutte le altre piante della partita contaminata; le seguenti
+condizioni sono adempiute:
+– le piante sono rimaste nel luogo di produzione,
+– sono state effettuate ispezioni ufficiali complementari almeno
+due volte nei tre mesi successivi all’adozione delle misure di
+eradicazione durante il periodo di crescita attiva delle piante,
+– nel corso del summenzionato periodo trimestrale non sono
+stati svolti trattamenti che potrebbero eliminare i sintomi
+dell’organismo nocivo,
+– le piante sono state riconosciute indenni dall’organismo nocivo in occasione di tali ispezioni ufficiali,
+iii) per tutte le altre piante sensibili presenti nel luogo di produzione,
+esse sono state sottoposte ad una nuova ispezione ufficiale approfondita a seguito della constatazione e in occasione di tali ispezioni
+sono state riconosciute indenni dall’organismo nocivo,
 
 Misure fitosanitarie a carattere temporaneo
 
 916.202.1
 
-Appendice
-Condizioni di cui ai paragrafi II e III
-1.
+iv) sono state prese le misure fitosanitarie del caso sulla superficie di
+vegetazione in un raggio di 2 metri dalle piante infette.
+4.
 
-Le sementi di pomodoro originarie di Paesi terzi diversi dagli Stati membri
-della Comunità europea sono accompagnate dal certificato fitosanitario di
-cui all’articolo 8 OPV attestante che esse sono state ottenute con un idoneo
-metodo di estrazione mediante acido e che:
-a. dette sementi provengono da zone indenni dal virus del mosaico del
-pepino, o
-b. nessun sintomo del virus del mosaico del pepino è stato osservato sui
-vegetali nel luogo di produzione durante un ciclo vegetativo completo,
-o
-c. le sementi sono state oggetto di un controllo ufficiale per individuare la
-presenza del virus del mosaico del pepino, effettuato su un campione
-rappresentativo con metodi adeguati, e sono risultate indenni dal virus
-suddetto.
-
-2.
-
-Le sementi di pomodoro prodotte in Svizzera o originarie della Comunità
-europea possono essere trasportate unicamente se sono state ottenute con un
-idoneo metodo di estrazione mediante acido e se:
-a. dette sementi provengono da zone indenni dal virus del mosaico del
-pepino, o
-b. nessun sintomo del virus del mosaico del pepino è stato osservato sui
-vegetali nel luogo di produzione durante un ciclo vegetativo completo,
-o
-c. le sementi sono state oggetto di un controllo ufficiale per individuare la
-presenza del virus del mosaico del pepino, effettuato su un campione
-rappresentativo con metodi adeguati, e sono risultate indenni dal virus
-suddetto.
+Qualora siano riscontrati segni indicanti la presenza dell’organismo nocivo
+sulle piante in luoghi diversi da quelli di produzione, sono adottate le misure
+idonee almeno a tenere sotto controllo la diffusione dell’organismo nocivo.
+Esse possono comprendere la delimitazione della zona interessata in cui
+sono adottate le misure.
 
 7
 
@@ -315,16 +271,30 @@ suddetto.
 
 Agricoltura
 
-Sezione 3
-Misure contro l’introduzione e la propagazione di Thrips palmi Karny
-per quanto concerne la Thailandia
+Sezione 2
+Misure volte a impedire l’introduzione e la diffusione del virus del
+mosaico del pepino
 I
-I fiori recisi di Orchidaceae originari della Thailandia possono essere importati
-soltanto a condizione che siano rispettate le misure fissate nell’appendice della
-presente sezione. Dette misure si applicano soltanto alle partite che hanno lasciano la
-Thailandia dopo il 1° aprile 2004.
+Sono vietate l’importazione e la messa in commercio di sementi di pomodoro
+(Lycopersicon lycopersicum [L.] Karsten ex Farw.) contaminate dal virus del mosaico del pepino.
 II
-La presente sezione è riesaminata al più tardi entro il 31 dicembre 2005.
+Le sementi di pomodoro originarie di Paesi diversi dagli Stati membri della Comunità europea possono essere importate solo se soddisfano le condizioni di cui al punto
+1 dell’appendice della presente sezione. Esse sono ispezionate e, se necessario,
+sottoposte a controllo al loro ingresso in Svizzera per riscontrare la presenza del
+virus del mosaico del pepino, conformemente alle disposizioni dell’articolo 10 OPV.
+III
+1 Le sementi di pomodoro prodotte in Svizzera o originarie della Comunità europea
+
+possono essere messe in commercio solo se soddisfano le condizioni di cui al punto
+2 dell’appendice della presente sezione.
+2 Il capoverso 1 non si applica agli spostamenti di sementi destinate alla vendita a
+consumatori finali che non si occupano della produzione di vegetali a titolo professionale, purché l’imballaggio delle stesse o altre indicazioni mostrino chiaramente
+tale destinazione.
+
+IV
+Il Servizio fitosanitario federale effettua indagini per riscontrare la presenza del
+virus del mosaico del pepino negli impianti adibiti alla produzione di pomodori e di
+piante di pomodoro.
 
 8
 
@@ -332,40 +302,562 @@ Misure fitosanitarie a carattere temporaneo
 
 916.202.1
 
-Appendice
-Ai fini di quanto disposto al paragrafo I, devono essere rispettate le seguenti
-misure fitosanitarie:
+Appendice della sezione 2
+Condizioni di cui ai paragrafi II e III
 1.
 
-I fiori recisi di Orchidaceae devono:
-a. provenire da un luogo di produzione risultato indenne dal Thrips palmi
-Karny nel corso di ispezioni ufficiali effettuate almeno una volta al
-mese nei tre mesi precedenti l’esportazione, oppure
-b. essere stati sottoposti, come partita destinata all’esportazione, ad un
-idoneo trattamento di fumigazione inteso a garantire l’assenza di
-Thysanoptera.
+Le sementi di pomodoro originarie di Paesi diversi dagli Stati membri della
+Comunità europea sono scortate dal certificato fitosanitario di cui all’articolo
+8 OPV attestante che esse sono state ottenute con un idoneo metodo di estrazione mediante acido e che:
+a. provengono da zone indenni dal virus del mosaico del pepino; oppure
+b. nessun sintomo del virus del mosaico del pepino è stato osservato sui
+vegetali nel luogo di produzione durante il ciclo vegetativo completo;
+oppure
+c. sono state oggetto di un controllo ufficiale per riscontrare la presenza
+del virus del mosaico del pepino, effettuato su campioni rappresentativi
+con metodi adeguati, e sono risultate indenni dal virus suddetto.
 
 2.
 
-I fiori recisi di Orchidaceae devono essere accompagnati da un certificato
-fitosanitario rilasciato in Thailandia ai sensi dell’articolo 8 OPV, sulla base
-delle condizioni indicate al punto 1.
-Il certificato precisa nella rubrica «Dichiarazione supplementare» se è stata
-seguita la procedura del punto 1 lettera a oppure quella del punto 1 lettera b;
-nei casi in cui sia stata seguita la procedura di cui al punto 1 lettera b, viene
-indicato nella rubrica «Disinfestazione e/o trattamento di disinfezione» il
-trattamento di fumigazione effettuato prima dell’esportazione.
-
-3.
-
-Le ispezioni sui fiori recisi di Orchidaceae da introdurre in Svizzera sono
-effettuate conformemente alle disposizioni dell’articolo 10 OPV.
+Le sementi di pomodoro prodotte in Svizzera o originarie della Comunità
+europea possono essere messe in commercio solo se sono state ottenute con
+un idoneo metodo di estrazione mediante acido e se:
+a. provengono da zone indenni dal virus del mosaico del pepino; oppure
+b. nessun sintomo del virus del mosaico del pepino è stato osservato sui
+vegetali nel luogo di produzione durante il ciclo vegetativo completo;
+oppure
+c. sono stato oggetto di un controllo ufficiale per riscontrare la presenza
+del virus del mosaico del pepino, effettuato su campioni rappresentativi
+con metodi adeguati, e sono risultate indenni dal virus suddetto.
 
 9
 
 916.202.1
 
 Agricoltura
+
+Sezione 3
+Misure volte a impedire l’introduzione e la diffusione di Thrips palmi
+Karny, nei confronti della Thailandia
+I fiori recisi di Orchidaceae originari della Thailandia possono essere importati solo
+a condizione che siano rispettate le misure fissate nell’appendice della presente
+sezione. Dette misure si applicano soltanto alle partite che hanno lasciato la Thailandia dopo il 1° aprile 2004.
+
+10
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+Appendice della sezione 3
+Ai fini dell’applicazione delle disposizioni del paragrafo I, devono essere rispettate le seguenti misure fitosanitarie:
+1.
+
+I fiori recisi di Orchidaceae devono:
+a. provenire da un luogo di produzione risultato indenne da Thrips palmi
+Karny nel corso di ispezioni ufficiali effettuate almeno una volta al
+mese nei tre mesi precedenti l’esportazione; oppure
+b. essere stati sottoposti, come partita destinata all’esportazione e prima
+della stessa, ad un idoneo trattamento di fumigazione inteso a garantire
+l’assenza di Thysanoptera.
+
+2.
+
+I fiori recisi di Orchidaceae devono essere scortati da un certificato fitosanitario rilasciato in Thailandia ai sensi dell’articolo 8 OPV, sulla base delle
+condizioni di cui al punto 1.
+Il certificato precisa nella rubrica «Dichiarazione supplementare» se è stata
+seguita la procedura del punto 1 lettera a oppure quella del punto 1 lettera b;
+nei casi in cui sia stata seguita la procedura di cui al punto 1 lettera b, viene
+indicato nella rubrica «Disinfestazione e/o trattamento di disinfestazione» il
+trattamento di fumigazione effettuato prima dell’esportazione.
+
+3.
+
+Le ispezioni sui fiori recisi di Orchidaceae sono effettuate conformemente
+alle disposizioni di cui all’articolo 10 OPV.
+
+11
+
+916.202.1
+
+Agricoltura
+
+Sezione 4
+Misure volte a impedire l’introduzione e la diffusione di Dryocosmus
+kuriphilus Yasumatsu
+I
+Ai fini della presente sezione, si intende per:
+a.
+
+organismo nocivo: Dryocosmus kuriphilus Yasumatsu;
+
+b.
+
+vegetali: vegetali o parti di vegetali del genere Castanea Mill., destinati alla
+piantagione, ad eccezione dei frutti e delle sementi;
+
+c.
+
+luogo di produzione: luogo di produzione definito dalla norma internazionale per le misure fitosanitarie n. 5 approvata dalla FAO;
+
+d.
+
+Comunità: Paesi diversi dagli Stati membri della Comunità europea, tranne i
+loro territori d’oltremare;
+
+e.
+
+Paesi terzi: Paesi diversi dagli Stati membri della Comunità europea, tuttavia compresi i territori d’oltremare degli Stati membri della Comunità.
+
+II
+Sono vietate l’introduzione e la diffusione dell’organismo nocivo.
+III
+Possono essere importati da Paesi terzi solo i vegetali:
+a.
+
+che soddisfano le esigenze specifiche di cui al punto 1 dell’appendice della
+presente sezione; e
+
+b.
+
+che al momento dell’ingresso in Svizzera o nella Comunità sono sottoposti a
+un controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo
+nocivo e ne sono dichiarati indenni.
+
+IV
+I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo III possono essere spostati dal loro luogo di produzione,
+compresi, se necessario, i centri di giardinaggio, soltanto se soddisfano le condizioni
+di cui al punto 2 dell’appendice della presente sezione.
+V
+L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
+riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
+eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
+12
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
+da parte dei servizi competenti dei Cantoni interessati.
+VI
+Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
+31 ottobre 2010.
+
+13
+
+916.202.1
+
+Agricoltura
+
+Appendice della sezione 4
+1.
+
+Esigenze specifiche relative all’importazione
+Fermo restando quanto disposto dall’allegato 3 parte A punto 2 e
+dall’allegato 4 parte A sezione I punti 11.1, 11.2, 33, 36.1, 39 e 40 OPV, i
+vegetali originari di Paesi terzi devono essere scortati dal certificato di cui
+all’articolo 8 OPV, il quale attesta nella rubrica «Dichiarazione supplementare» che i vegetali:
+a. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
+in Paesi dove l’organismo non è presente; oppure
+b. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
+che il servizio fitosanitario nazionale del Paese di origine ha riconosciuto indenni conformemente alle pertinenti norme internazionali per le
+misure fitosanitarie; il nome della zona indenne è menzionato nella
+rubrica «Luogo d’origine».
+
+2.
+
+Condizioni relative alla messa in commercio
+Fermo restando quanto disposto dall’allegato 4 parte A, sezione II punto 7 e
+dall’allegato 5 parte A sezione I punto 2.1 OPV, tutti i vegetali originari della Svizzera, della Comunità o importati conformemente al paragrafo III della
+presente sezione possono essere spostati dal luogo di produzione solo se
+scortati dal passaporto delle piante di cui all’allegato 8 OPV rilasciato conformemente agli articoli 20–22 OPV e se:
+a. i vegetali originari del luogo di produzione sono stati coltivati per tutto
+il ciclo di vita o dal momento della loro introduzione nella Comunità in
+uno Stato membro dove l’organismo è assente; oppure
+b. i vegetali originari del luogo di produzione sono stati coltivati per tutto
+il ciclo di vita o dal momento della loro introduzione nella Comunità in
+un luogo di produzione che il servizio fitosanitario nazionale dello Stato
+membro ha riconosciuto indenne conformemente alle norme internazionali per le misure fitosanitarie.
+
+14
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+Sezione 5
+Misure volte a impedire l’introduzione e la diffusione di Rhynchophorus
+ferrugineus (Olivier)
+I
+Ai fini della presente sezione, si intende per:
+a.
+
+organismo nocivo: Rhynchophorus ferrugineus (Olivier);
+
+b.
+
+piante sensibili: vegetali, ad eccezione dei frutti e delle sementi, il cui fusto
+alla base ha un diametro superiore a 5 cm, di Areca catechu, Arenga pinnata, Borassus flabellifer, Calamus merillii, Caryota maxima, Caryota cumingii, Cocos nucifera, Corypha gebanga, Corypha elata, Elaeis guineensis,
+Livistona decipiens, Metroxylon sagu, Oreodoxa regia, Phoenix canariensis,
+Phoenix dactylifera, Phoenixtheophrasti, Phoenix sylvestris, Sabal umbraculifera, Trachycarpus fortunei e Washingtonia spp.;
+
+c.
+
+luogo di produzione: luogo di produzione definito dalla norma internazionale per le misure fitosanitarie n. 5 approvata dalla FAO;
+
+d.
+
+Comunità: Paesi diversi dagli Stati membri della Comunità europea, tranne i
+loro territori d’oltremare;
+
+e.
+
+Paesi terzi: Paesi diversi dagli Stati membri della Comunità europea, tuttavia compresi i territori d’oltremare degli Stati membri della Comunità.
+
+II
+Sono vietate l’introduzione e la diffusione dell’organismo nocivo.
+III
+Possono essere importate da Paesi terzi solo le piante sensibili:
+a.
+
+che soddisfano le esigenze specifiche di cui al punto 1 dell’appendice della
+presente sezione; e
+
+b.
+
+che al momento dell’ingresso in Svizzera o nella Comunità sono sottoposte a
+un controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo
+nocivo e ne sono dichiarate indenni.
+
+IV
+I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo III possono essere spostati dal loro luogo di produzione,
+compresi, se necessario, i centri di giardinaggio, soltanto se soddisfano le condizioni
+di cui al punto 2 dell’appendice della presente sezione.
+
+15
+
+916.202.1
+
+Agricoltura
+
+V
+L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
+riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
+eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
+accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
+da parte dei servizi competenti dei Cantoni interessati.
+VI
+Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
+31 ottobre 2010.
+
+16
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+Appendice della sezione 5
+1.
+
+Esigenze specifiche relative all’importazione
+Le piante sensibili originarie di Paesi terzi devono essere scortate dal certificato di cui all’articolo 8 OPV il quale attesta nella rubrica «Dichiarazione
+supplementare» che le piante sensibili, comprese quelle raccolte in habitat
+naturali:
+a. sono state coltivate per tutto il loro ciclo di vita in un Paese in cui non è
+nota la presenza dell’organismo nocivo; oppure
+b. sono state coltivate per tutto il loro ciclo di vita in luoghi di produzione
+che il servizio fitosanitario nazionale del Paese di origine ha riconosciuto indenni conformemente alle pertinenti norme internazionali per le
+misure fitosanitarie; il nome della zona indenne è menzionato nella
+rubrica «Luogo d’origine»; oppure
+c. durante un periodo di almeno un anno prima dell’esportazione sono state coltivate in un luogo di produzione:
+i) registrato e controllato dal servizio fitosanitario nazionale nel Paese d’origine,
+ii) in cui i vegetali erano situati in un sito a protezione fisica totale
+per impedire l’introduzione dell’organismo nocivo oppure sottoposti ad applicazione di trattamenti preventivi adeguati,
+iii) in cui non è stato osservato alcun segno dell’organismo nocivo nel
+corso dei controlli ufficiali effettuati almeno ogni tre mesi e
+immediatamente prima dell’esportazione.
+
+2.
+
+Condizioni relative alla messa in commercio
+Tutte le piante sensibili originarie della Svizzera, della Comunità o importate
+conformemente al paragrafo III della presente sezione possono essere
+messe in commercio sul territorio svizzero solo se scortate dal passaporto
+delle piante di cui all’allegato 8 OPV rilasciato conformemente agli articoli 20–22 OPV e se:
+a. sono state coltivate per tutto il loro ciclo di vita in Svizzera, nella
+Comunità o in un Paese terzo in cui non è nota la presenza dell’organismo nocivo; oppure
+b. sono state coltivate per tutto il loro ciclo di vita in luoghi di produzione
+che il servizio fitosanitario nazionale di uno Stato membro della Comunità o di un Paese terzo ha riconosciuto indenni conformemente alle
+pertinenti norme internazionali per le misure fitosanitarie; oppure
+c. sono state coltivate in un luogo di produzione in Svizzera o nella
+Comunità durante un periodo di due anni prima di essere nuovamente
+messe in commercio durante i quali:
+i) le piante sensibili erano situate in un sito a protezione fisica totale
+per impedire l’introduzione dell’organismo nocivo oppure sottoposte ad applicazione di trattamenti preventivi adeguati, e
+
+17
+
+916.202.1
+
+Agricoltura
+
+ii)
+
+d.
+
+18
+
+non è stato osservato alcun segno dell’organismo nocivo nel corso
+dei controlli ufficiali effettuati almeno ogni tre mesi; oppure
+qualora importate conformemente al punto 1 lettera c della presente
+appendice, sono state coltivate dal momento dell’importazione in Svizzera o dell’introduzione nella Comunità in un luogo di produzione
+durante un periodo di almeno un anno prima di essere nuovamente
+messe in commercio, durante il quale:
+i) le piante sensibili erano situate in un sito a protezione fisica totale
+per impedire l’introduzione dell’organismo nocivo oppure sottoposte ad applicazione di trattamenti preventivi adeguati, e
+ii) non è stato osservato alcun segno dell’organismo nocivo nel corso
+dei controlli ufficiali effettuati almeno ogni tre mesi.
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+Sezione 6
+Misure volte a impedire l’introduzione e la diffusione del viroide
+dell’affusolamento dei tuberi di patata (Potato spindle tuber viroid)
+I
+Ai fini della presente sezione, si intende per:
+a.
+
+vegetali: vegetali del genere Brugmansia Pers. spp. e della specie Solanum
+jasminoides Paxton destinati alla piantagione, comprese le sementi;
+
+b.
+
+Comunità: Stati membri della Comunità europea, tranne i loro territori
+d’oltremare;
+
+c.
+
+Paesi terzi: Paesi diversi dagli Stati membri della Comunità europea, tuttavia compresi i territori d’oltremare degli Stati membri della Comunità.
+
+II
+Possono essere importati solo i vegetali:
+a.
+
+che soddisfano le esigenze specifiche di cui al punto 1 dell’appendice della
+presente sezione; e
+
+b.
+
+che al momento dell’ingresso in Svizzera o nella Comunità sono sottoposti a
+un controllo fitosanitario ufficiale per riscontrare la presenza del viroide del
+potato spindle tuber viroid e ne sono dichiarati indenni.
+
+III
+I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo II possono essere messi in commercio soltanto se soddisfano
+le condizioni di cui al punto 2 dell’appendice della presente sezione.
+IV
+L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
+riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
+eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
+accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
+da parte dei servizi competenti dei Cantoni interessati.
+V
+Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
+31 ottobre 2010.
+
+19
+
+916.202.1
+
+Agricoltura
+
+Appendice della sezione 6
+1.
+
+Esigenze specifiche relative all’importazione
+Fermo restando quanto disposto dall’allegato 3 parte A punto 13 OPV, i
+vegetali originarie di paesi terzi saranno accompagnate dal certificato di cui
+all’articolo 8 OPV il quale attesta nella rubrica «Dichiarazione supplementare» che i vegetali provengono e sono state coltivate ininterrottamente in un
+luogo di produzione tra quelli definiti dalla Norma internazionale per le misure fitosanitarie n. 5 della FAO (di seguito «luogo di produzione»), registrato e sorvegliato dall’organismo fitosanitario ufficiale del paese d’origine,
+
+2.
+
+a.
+
+in paesi in cui il viroide del potato spindle tuber viroid è assente; o
+
+b.
+
+in una zona definita dall’organismo fitosanitario ufficiale del paese
+d’origine ai sensi delle ISPM (norme internazionali per le misure fitosanitarie) indenne da organismi nocivi. Il nome della zona indenne va
+indicato alla rubrica «Luogo d’origine»; oppure
+
+c.
+
+in cui tutti i lotti delle piante specificate siano stati controllati e trovati
+esenti del , prima del trasporto; oppure
+
+d.
+
+in cui tutte le piante madri delle partite sono state controllate e trovate
+esenti dell’potato spindle tuber viroid, prima del trasporto delle piante.
+Dopo l’ispezione, le condizioni di cultura sono tali che le piante madri
+associate e le piante specificate resteranno esenti dal viroide del potato
+spindle tuber viroid prima del trasporto.
+
+Condizioni relative alla messa in commercio
+Tutti i vegetali originari della Svizzera, della Comunità o importati conformemente al paragrafo I della presente sezione, escluse piccole
+quantità di piante usate personalmente dal proprietario o dal destinatario a
+scopo non commerciale purché non esistano rischi di diffusione del potato
+spindle tuber viroid, possono essere messi in commercio solo se scortati dal
+passaporto delle piante di cui all’allegato 8 OPV rilasciato conformemente
+agli articoli 20–22 OPV e se sono stati coltivati per tutto il loro ciclo di vita
+o dal momento dell’importazione in Svizzera o dell’introduzione nella Comunità in un luogo di produzione:
+a. in un Paese in cui il potato spindle tuber viroid è assente;
+b. che il servizio fitosanitario nazionale ha riconosciuto indenne conformemente alle pertinenti norme internazionali per le misure fitosanitarie;
+c. in cui tutte le partite sono state controllate e trovate esenti dal viroide
+del potato spindle tuber viroid, prima dello spostamento; oppure
+
+20
+
+Misure fitosanitarie a carattere temporaneo
+
+d.
+
+916.202.1
+
+in cui tutte le piante madri associate delle partite sono state controllate e
+trovate esenti dal viroide del potato spindle tuber viroid, prima dello
+spostamento delle partite. Dopo l’ispezione, le condizioni di crescita
+sono tali che le piante madri associate e le piante specificate resteranno
+esenti dal viroide dell’affusolametno dei tuberi di patata prima dello
+spostamento.
+
+21
+
+916.202.1
+
+Agricoltura
+
+Sezione 7
+Misure volte a impedire l’introduzione e la diffusione di Gibberella
+circinata Nirenberg & O’Donnell
+I
+Ai fini della presente sezione, si intende per:
+a.
+
+vegetali: vegetali del genere Pinus L. e Pseudotsuga menziesii, destinati alla
+piantagione, compresi le sementi e i coni utilizzati ai fini della moltiplicazione;
+
+b.
+
+organismo: Gibberella circinata Nirenberg & O’Donnell;
+
+c.
+
+luogo di produzione: un terreno o un insieme di campi gestito come singola
+unità di produzione di vegetali (un luogo di produzione può comprendere siti
+di produzione gestiti separatamente a fini fitosanitari) o un’estensione forestale delimitata;
+
+d.
+
+Comunità: Stati membri della Comunità europea, tranne i loro territori
+d’oltremare;
+
+e.
+
+Paesi terzi: Paesi diversi dagli Stati membri della Comunità europea, tuttavia compresi i territori d’oltremare degli Stati membri della Comunità.
+
+II
+Sono vietate l’introduzione e la diffusione dell’organismo nocivo.
+III
+Possono essere importati solo i vegetali:
+a.
+
+che soddisfano le esigenze specifiche di cui al punto 1 dell’appendice della
+presente sezione; e
+
+b.
+
+che al momento dell’ingresso in Svizzera o nella Comunità sono sottoposti a
+un controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo
+nocivo e ne sono dichiarati indenni.
+
+IV
+I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo III possono essere messi in commercio soltanto se soddisfano
+le condizioni di cui al punto 2 dell’appendice della presente sezione.
+
+22
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+V
+L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
+riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
+eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
+accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
+da parte dei servizi competenti dei Cantoni interessati.
+VI
+Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
+31 ottobre 2010.
+
+23
+
+916.202.1
+
+Agricoltura
+
+Appendice della sezione 7
+1.
+
+Esigenze specifiche relative all’importazione
+Fermo restando quanto disposto dall’allegato 3 parte A punto 1 e
+dall’allegato 4 parte A sezione I punti 8.1, 8.2, 9 e 10 OPV, i vegetali originari di Paesi terzi devono essere scortati dal certificato di cui all’articolo 8
+OPV il quale attesta nella rubrica «Dichiarazione supplementare» che i vegetali provengono da un luogo di produzione registrato e controllato dal servizio fitosanitario nazionale nel Paese d’origine e:
+a. sono stati coltivati per tutto il loro ciclo di vita in un Paese in cui non è
+nota la presenza dell’organismo; o
+b. sono stati coltivati per tutto il loro ciclo di vita in una zona indenne da
+organismi nocivi stabilita dal servizio fitosanitario nazionale del Paese
+d’origine conformemente alle pertinenti norme internazionali per le
+misure fitosanitarie; il nome della zona indenne da organismi nocivi è
+menzionato nella rubrica «Luogo d’origine»; o
+c. sono originari di un luogo di produzione in cui non è stato osservato
+alcun segno dell’organismo nocivo nel corso dei controlli ufficiali effettuati nei due anni precedenti l’esportazione o immediatamente prima
+dell’esportazione.
+
+2.
+
+Condizioni relative alla messa in commercio
+Fermo restando quanto disposto dall’allegato 4 parte A sezione II punti 4 e 5
+e dall’allegato 5 parte A sezione I punto 2.1 OPV, tutti i vegetali originari
+della Svizzera, della Comunità o importati conformemente al paragrafo III
+della presente sezione, escluse piccole quantità di piante usate personalmente dal proprietario o dal destinatario a scopo non commerciale purché non
+esistano rischi di diffusione dell’organismo nocivo, possono essere messi in
+commercio solo se scortati dal passaporto delle piante di cui all’allegato 8
+OPV rilasciato conformemente agli articoli 20–22 OPV e se:
+a. sono stati coltivati per tutto il loro ciclo di vita o dal momento
+dell’importazione in Svizzera o dell’introduzione nella Comunità in un
+luogo di produzione di uno Stato membro in cui non è nota la presenza
+dell’organismo; o
+b. sono stati coltivati per tutto il loro ciclo di vita o dal momento
+dell’importazione in Svizzera o dell’introduzione nella Comunità in un
+luogo di produzione situato in una zona indenne da organismi nocivi
+stabilita dal servizio fitosanitario nazionale del Paese d’origine conformemente alle pertinenti norme internazionali per le misure fitosanitarie;
+o
+c. sono originari di un luogo di produzione in cui non è stato osservato
+alcun segno dell’organismo nocivo nel corso dei controlli ufficiali effettuati nei due anni precedenti la messa in commercio o immediatamente
+prima dello spostamento.
+
+24
+
+916.202.1
+
+Misure fitosanitarie a carattere temporaneo
 
 Allegato 23
 (art. 2)
@@ -390,29 +882,30 @@ Periodi
 
 Chamaecyparis
 
-dal 1° marzo 2005 al 31 dicembre 2006
+fino al 31 dicembre 2010
 
 Juniperus
 
-dal 1° al 31 marzo 2005 e
-dal 1° novembre 2005 al 31 marzo 2006
+dal 1° novembre 2008 al 31 marzo 2009
+dal 1° novembre 2009 al 31 marzo 2010
 
 Pinus
 
-dal 1° marzo 2005 al 31 dicembre 2006
+fino al 31 dicembre 2010
 
 IV
-Le presenti disposizioni sono riesaminate al più tardi entro il 31 dicembre 2006.
+Le presenti disposizioni sono riesaminate al più tardi entro il 31 ottobre 2010.
 
 3
 
-10
+Aggiornato dal n. I dell'O dell’UFAG del 10 feb. 2005 (RU 2005 1121) e dal n. I lett. b
+dell'O dell'UFAG del 1° ott. 2008, in vigore dal 15 ott. 2008 (RU 2008 4521).
 
-Aggiornato dal n. I dell'O dell'UFAG del 10 feb. 2005 (RU 2005 1121).
-
-Misure fitosanitarie a carattere temporaneo
+25
 
 916.202.1
+
+Agricoltura
 
 Appendice
 Disposizioni specifiche applicabili ai vegetali originari del Giappone che
@@ -465,13 +958,15 @@ iv) Popillia japonica Newman;
 v) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera;
 
-11
+26
 
-916.202.1
-
-Agricoltura
+Misure fitosanitarie a carattere temporaneo
 
 b.
+
+c.
+
+916.202.1
 
 per i vegetali di Chamaecyparis:
 i) Popillia japonica Newman;
@@ -490,8 +985,6 @@ ix) Popillia japonica Newman;
 x) Thecodiplosis japonensis Uchida & Inouye;
 xi) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera.
-
-c.
 
 Durante queste ispezioni i vegetali esaminati debbono risultare esenti dagli
 organismi nocivi sopra menzionati. I vegetali infetti debbono essere eliminati. Quelli rimanenti debbono essere sottoposti a un trattamento adeguato.
@@ -521,12 +1014,11 @@ Zucc., avere un portinnesto ottenuto da materiale ufficialmente riconosciuto san
 d. devono recare ciascuno un marchio specifico ed esclusivo, notificato
 all’organismo ufficiale di protezione dei vegetali del Giappone, che
 consenta di identificare il vivaio riconosciuto, nonché l’anno di invasatura.
-
-12
-
-Misure fitosanitarie a carattere temporaneo
+27
 
 916.202.1
+
+Agricoltura
 
 7.
 
@@ -553,8 +1045,7 @@ dell’UFAG del 25 febbraio 2004».
 9.
 
 Le domande d’autorizzazione all’importazione devono essere inoltrate
-all’UFAG almeno 30 giorni prima di introdurre materiale in Svizzera,
-indicando:
+all’UFAG almeno 30 giorni prima di introdurre materiale in Svizzera, indicando:
 a. il tipo di materiale;
 b. il quantitativo;
 c. la data dichiarata d’importazione;
@@ -578,13 +1069,13 @@ strutture adeguate, sufficienti per tenere sotto controllo gli organismi
 nocivi e conservare il materiale secondo modalità atte ad eliminare
 qualsiasi rischio di diffusione di organismi nocivi;
 
-13
+28
 
-916.202.1
-
-Agricoltura
+Misure fitosanitarie a carattere temporaneo
 
 c.
+
+916.202.1
 
 comprendere, per ogni elemento del materiale:
 i) esami visivi, effettuati all’arrivo e successivamente ad intervalli
@@ -618,11 +1109,11 @@ pertinenti disposizioni dell’ordinanza suddetta, e tale passaporto sia stato
 fissato sul materiale, sull’imballaggio o sul veicolo che trasporta il materiale.
 Il passaporto delle piante deve indicare il nome del Paese d’origine.
 
-14
-
-Misure fitosanitarie a carattere temporaneo
+29
 
 916.202.1
+
+Agricoltura
 
 Sezione 2
 Importazione di vegetali di Chamaecyparis Spach, Juniperus L. e Pinus
@@ -640,30 +1131,31 @@ presente sezione, oltre o in deroga ai requisiti previsti nell’allegato 1, nel
 e nell’allegato 4 parte A, sezione I, punto 43 OPV.
 III
 Il regime d’autorizzazione è applicabile durante i periodi seguenti:
-Pflanzen
+Vegetali
 
-Zeitraum
-
-Pinus
-
-dal 1° marzo 2005 al 31 dicembre 2005
+Periodi
 
 Chamaecyparis
 
-dal 1° marzo al 31 dicembre 2005
+fino al 31 dicembre 2010
 
 Juniperus
 
-dal 1° al 31 marzo 2005
+dal 1° novembre 2008 al 31 marzo 2009
+dal 1° novembre 2009 al 31 marzo 2010
+
+Pinus
+
+fino al 31 dicembre 2010
 
 IV
-Le presenti disposizioni sono riesaminate al più tardi entro il 31 dicembre 2005.
+Le presenti disposizioni sono riesaminate al più tardi entro il 31 ottobre 2010.
 
-15
+30
+
+Misure fitosanitarie a carattere temporaneo
 
 916.202.1
-
-Agricoltura
 
 Appendice
 Disposizioni specifiche applicabili ai vegetali originari della Repubblica di
@@ -717,15 +1209,13 @@ iv) Popillia japonica Newman;
 v) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera;
 
-16
-
-Misure fitosanitarie a carattere temporaneo
-
-b.
-
-c.
+31
 
 916.202.1
+
+Agricoltura
+
+b.
 
 per i vegetali di Chamaecyparis:
 i) Popillia japonica Newman;
@@ -744,6 +1234,8 @@ ix) Popillia japonica Newman;
 x) Thecodiplosis japonensis Uchida & Inouye;
 xi) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera.
+
+c.
 
 Durante queste ispezioni i vegetali esaminati debbono risultare esenti dagli
 organismi nocivi sopra menzionati. I vegetali infetti debbono essere eliminati. Quelli rimanenti debbono essere sottoposti a un trattamento adeguato.
@@ -775,11 +1267,12 @@ d. devono recare ciascuno un marchio specifico ed esclusivo, notificato
 all’organismo ufficiale di protezione dei vegetali della Repubblica di
 Corea, che consenta di identificare il vivaio riconosciuto, nonché l’anno
 di invasatura.
-17
+
+32
+
+Misure fitosanitarie a carattere temporaneo
 
 916.202.1
-
-Agricoltura
 
 7.
 
@@ -803,8 +1296,7 @@ dell’UFAG del 25 febbraio 2004».
 9.
 
 Le domande d’autorizzazione all’importazione devono essere inoltrate
-all’UFAG almeno 30 giorni prima di introdurre materiale in Svizzera,
-indicando:
+all’UFAG almeno 30 giorni prima di introdurre materiale in Svizzera, indicando:
 a. il tipo di materiale;
 b. il quantitativo;
 c. la data dichiarata d’importazione;
@@ -828,13 +1320,13 @@ strutture adeguate, sufficienti per tenere sotto controllo gli organismi
 nocivi e conservare il materiale secondo modalità atte ad eliminare
 qualsiasi rischio di diffusione di organismi nocivi;
 
-18
-
-Misure fitosanitarie a carattere temporaneo
-
-c.
+33
 
 916.202.1
+
+Agricoltura
+
+c.
 
 comprendere, per ogni elemento del materiale:
 i) esami visivi, effettuati all’arrivo e successivamente ad intervalli
@@ -867,10 +1359,4 @@ suddetta, e tale passaporto sia stato fissato sul materiale, sull’imballaggio 
 sul veicolo che trasporta il materiale. Il passaporto delle piante deve indicare
 il nome del Paese d’origine.
 
-19
-
-916.202.1
-
-20
-
-Agricoltura
+34

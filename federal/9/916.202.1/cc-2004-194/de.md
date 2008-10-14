@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/194"
 title: "Verordnung des BLW vom 25. Februar 2004 über die vorübergehenden Pflanzenschutzmassnahmen (VvPM)"
 short: "VvPM"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20050301-de-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20081015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des BLW
 über die vorübergehenden Pflanzenschutzmassnahmen
 (VvPM)
-vom 25. Februar 2004 (Stand am 1. März 2005)
+vom 25. Februar 2004 (Stand am 15. Oktober 2008)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 4 Absatz 2 und 41 Absatz 6 der Verordnung vom
@@ -64,28 +64,48 @@ in ’t Veld sp. nov;
 
 b.
 
-anfällige Pflanzen: Pflanzen, ausser Früchten und Samen, von Acer macrophyllum Pursh, Aesculus californica Nutt., Aesculus hippocastanum L.,
-Arbutus menziesii Pursch, Arbutus unedo L., Arctostaphylos spp. Adans,
-Camellia spp., Castanea sativa Mill., Fagus sylvatica L., Hamamelis virginiana L., Heteromeles arbutifolia (Lindley) M. Roemer, Kalmia latifolia L.,
-Leucothoe fontanesiana (Steudel) Sleumer, Lithocarpus densiflorus (H &
-A), Lonicera hispidula (Dougl.), Pieris spp., Pseudotsuga menziesii (Mirbel)
-Franco, Quercus spp. L., Rhamnus californica (Esch), Rhododendron spp.
-L., ausser Rhododendron simsii Planch., Sequoia sempervirens (D. Don)
-Endl., Syringa vulgaris L., Taxus spp., Trientalis latifolia (Hook), Umbellularia californica (Pursch.), Vaccinium vitis-idaea Britt., Vaccinium ovatum
-(Hook & Arn) Nutt. und Viburnum spp. L.;
+anfällige Pflanzen: Pflanzen, ausser Früchten und Samen, von Acer macrophyllum Pursh., Acer pseudoplatanus L., Adiantum aleuticum (Rupr.)
+Paris, Adiantum jordanii C. Muell., Aesculus californica (Spach) Nutt.,
+Aesculus hippocastanum L., Arbutus menziesii Pursh., Arbutus unedo L.,
+Arctostaphylos spp. Adans, Calluna vulgaris (L.) Hull, Camellia spp. L.,
+Castanea sativa Mill., Fagus sylvatica L., Frangula californica (Eschsch.)
+Gray, Frangula purshiana (DC.) Cooper, Fraxinus excelsior L., Griselinia
+littoralis (Raoul), Hamamelis virginiana L., Heteromeles arbutifolia (Lindley) M. Roemer, Kalmia latifolia L., Laurus nobilis L., Leucothoe spp. D.
+Don, Lithocarpus densiflorus (Hook. & Arn.) Rehd., Lonicera hispidula
+(Lindl.) Dougl. ex Torr. & Gray, Magnolia spp. L., Michelia doltsopa
+Buch.-Ham. ex DC, Nothofagus obliqua (Mirbel) Blume, Osmanthus heterophyllus (G. Don) P. S. Green, Parrotia persica (DC) C.A. Meyer, Photinia
+x fraseri Dress, Pieris spp. D. Don, Pseudotsuga menziesii (Mirbel) Franco,
+Quercus spp. L., Rhododendron spp. L. – à l’exception des végétaux de
+l’espèce Rhododendron simsii Planch. –, Rosa gymnocarpa Nutt., Salix
+caprea L., Sequoia sempervirens (Lamb. ex D. Don) Endl., Syringa vulgaris
+L., Taxus spp. L., Trientalis latifolia (Hook), Umbellularia californica
+(Hook. & Arn.) Nutt., Vaccinium ovatum Pursh. und Viburnum spp. L.;
 
 c.
 
-anfälliges Holz: Holz von Acer macrophyllum Pursch., Aesculus californica
-Nutt., Lithocarpus densiflorus (H & A) und Quercus L.;
+anfälliges Holz: Holz von Acer macrophyllum Pursh., Aesculus californica
+(Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd., Quercus spp.
+L. und Taxus brevifolia Nutt.;
 
 d.
 
-anfällige Rinde: lose Rinde von Acer macrophyllum Pursch., Aesculus californica Nutt., Lithocarpus densiflorus (H & A) und Quercus L.
+anfällige Rinde: lose Rinde von Acer macrophyllum Pursh., Aesculus californica (Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd., Quercus spp. L. und Taxus brevifolia Nutt.
 
 II
 Die Einschleppung und Ausbreitung aussereuropäischer oder europäischer Isolate
 des Schadorganismus sind verboten.
+2
+
+2
+
+Fassung gemäss Ziff. I Bst. a der V des BLW vom 1.Okt. 2008, in Kraft seit 15. Okt.
+2008
+(AS 2008 4521).
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
 III
 1 Anfällige Pflanzen und anfälliges Holz mit Ursprung in anderen Ländern als den
 
@@ -94,16 +114,6 @@ eingeführt werden, wenn sie die Anforderungen der phytosanitären Massnahmen
 gemäss den Punkten 1A und 2 der Anlage zu diesem Abschnitt erfüllen. Sie müssen
 zudem bei der Einfuhr Untersuchungen nach Artikel 10 PSV auf Befall mit aussereuropäischen Isolaten des Schadorganismus unterzogen und dabei als frei von dem
 Schadorganismus befunden werden.
-2
-
-2
-
-Bereinigt durch Ziff. I der V des BLW vom 10. Febr. 2005 (AS 2005 1121).
-
-Vorübergehende Pflanzenschutzmassnahmen
-
-916.202.1
-
 2 Die Bestimmungen gemäss den Ziffern 1A und 2 der Anlage zu diesem Abschnitt
 
 gelten nur für anfällige Pflanzen und anfälliges Holz, die ihren Ursprung in den
@@ -130,13 +140,6 @@ Schweiz erzeugt wurden oder mit Ursprung in der Europäischen Gemeinschaft,
 dürfen nur in Verkehr gebracht werden, wenn sie die Voraussetzungen gemäss
 Punkt 3 der Anlage zu diesem Abschnitt erfüllen. Die Erzeuger dieser Pflanzen
 müssen gemäss den Bestimmungen nach Artikel 23 PSV zugelassen sein.
-VI
-Der Eidgenössische Pflanzenschutzdienst stellt die Durchführung amtlicher Erhebungen zum Auftreten des Schadorganismus sowohl an Kulturpflanzen als auch an
-Wildpflanzen sicher, um festzustellen, ob es nachweislich einen Befall durch diesen
-Schadorganismus gibt.
-VII
-Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
-31. Dezember 2005 überprüft.
 
 3
 
@@ -144,13 +147,27 @@ Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
 
 Landwirtschaft
 
-Anlage
+VI
+Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
+Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
+Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
+auf das Auftreten des Schadorganismus dem BLW.
+VII
+Die in diesem Abschnitt verordneten Massnahmen werden spätestens am 31. Oktober 2010 überprüft.
+
+4
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+Anlage zu Abschnitt 1
 1A.
 
 Unbeschadet der Bestimmungen von Anhang 3 Teil A Punkt 2 und
 Anhang 4 Teil A Abschnitt 1 Punkte 11.1, 39 und 40 PSV müssen anfällige
 Pflanzen mit Ursprung in den Vereinigten Staaten von Amerika von einem
-Pflanzenschutzzeugnis gemäss Artikel 8 PSV begleitet sein, dass:
+Pflanzenschutzzeugnis gemäss Artikel 8 PSV begleitet sein, das:
 a. bescheinigt, dass sie aus Gebieten stammen, in denen aussereuropäische
 Isolate des Schadorganismus bekanntermassen nicht auftreten; der
 Name des Gebiets wird unter der Rubrik «Ursprungsort» in dem
@@ -173,31 +190,35 @@ gemäss Ziffer III Absatz 1 erfolgt sind.
 
 Anfälliges Holz mit Ursprung in den Vereinigten Staaten von Amerika darf
 nur eingeführt werden, wenn es von einem Pflanzenschutzzeugnis nach
-Artikel 8 PSV begleitet ist, dass:
+Artikel 8 PSV begleitet ist, das:
 a. bescheinigt, dass es aus Gebieten stammt, in denen aussereuropäische
 Isolate des Schadorganismus bekanntermassen nicht aufgetreten sind;
 der Name des Gebiets wird unter der Rubrik «Ursprungsort» in dem
-genannten Zeugnis vermerkt;
+genannten Zeugnis vermerkt; oder
 b. erteilt wird, nachdem eine amtliche Prüfung ergeben hat, dass das Holz
 entrindet und:
 i) bis zur völligen Beseitigung der Rundung seiner Oberfläche vierseitig zugerichtet wurde,
-ii) der Feuchtigkeitsgehalt des Holzes 20 Prozent, ausgedrückt in
-Prozent der Trockenmasse, nicht übersteigt, oder
-iii) das Holz mit Hilfe einer geeigneten Heissluft- oder Heisswasserbehandlung desinfiziert wurde, oder
-c. erteilt wird bei Schnittholz mit oder ohne Rindenreste, bei dem durch
-die Handelsklasse «Kiln-dried», «KD» oder eine andere international
+ii) der Feuchtigkeitsgehalt des Holzes 20 Prozent, ausgedrückt in Prozent der Trockenmasse, nicht übersteigt, oder
+iii) das Holz mit Hilfe einer geeigneten Heissluft- oder Heisswasserbehandlung desinfiziert wurde; oder
 
-4
-
-Vorübergehende Pflanzenschutzmassnahmen
+5
 
 916.202.1
 
+Landwirtschaft
+
+c.
+
+erteilt wird bei Schnittholz mit oder ohne Rindenreste, bei dem durch
+die Handelsklasse «Kiln-dried», «KD» oder eine andere international
 anerkannte Handelsklasse, anzugeben nach üblichem Handelsbrauch
 auf dem Holz oder seiner Verpackung, nachgewiesen wird, dass das
-Holz einer künstlichen Trocknung bei geeigneter Temperatur/ZeitRelation bis auf einen Feuchtigkeitsgehalt von weniger als 20 Prozent
-TS zur Zeit der Behandlung unterzogen wurde.
+Holz einer künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 Prozent TS
+zur Zeit der Behandlung unterzogen wurde.
+
 3.
+
+6
 
 Zum Anpflanzen bestimmte Pflanzen von Viburnum spp., Camellia spp. und
 Rhododendron spp., ausser Rhododendron simsii Planch., ausser Samen, die
@@ -206,34 +227,42 @@ Gemeinschaft, dürfen nur dann in Verkehr gebracht werden, wenn sie von
 einem Pflanzenpass gemäss Anhang 8 PSV begleitet sind, der im Einklang
 mit den Bestimmungen nach Artikel 20 PSV ausgestellt wurde, und
 a. die Pflanzen aus Gebieten stammen, in denen europäische Isolate des
-Schadorganismus bekanntermassen nicht auftreten, oder
+Schadorganismus bekanntermassen nicht auftreten; oder
 b. an den Pflanzen am Ort der Erzeugung seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen des Schadorganismus
 bei amtlichen Untersuchungen, einschliesslich Laboruntersuchungen
 verdächtiger Symptome, die wenigstens einmal zu einem geeigneten
 Zeitpunkt während des aktiven Wachstums der Pflanzen erfolgt sind,
-festgestellt wurden, oder
-c. bei Anzeichen des Schadorganismus auf den oben genannten Pflanzen
-am Erzeugungsort geeignete Verfahren zur Ausrottung des Schadorganismus durchgeführt und dabei mindestens die befallenen Pflanzen und
-alle anfälligen Pflanzen im Umkreis von 2 m von den befallenen Pflanzen vernichtet worden sind, und
-i) alle anfälligen Pflanzen im Umkreis von 10 m von den befallenen
+festgestellt wurden und vom 1. Mai 2009 an wenigstens zweimal während der Anbauzeit zu geeigneten Zeitpunkten im Verlauf des aktiven
+Wachstums der Pflanzen erfolgt sind; wie detailliert diese Untersuchungen sein sollen, richtet sich nach dem jeweiligen Pflanzenproduktionssystem; oder
+c. bei Anzeichen des Schadorganismus auf den Pflanzen am Erzeugungsort geeignete Verfahren zur Ausrottung des Schadorganismus durchgeführt worden sind, die mindestens Folgendes umfassen:
+i) Vernichtung der befallenen Pflanzen und aller anfälligen Pflanzen
+im Umkreis von 2 m von den befallenen Pflanzen einschliesslich
+zugehöriger Kultursubstrate und Pflanzenreste,
+ii) alle anfälligen Pflanzen im Umkreis von 10 m von den befallenen
 Pflanzen sowie die restlichen Pflanzen der betroffenen Partie
-– am Erzeugungsort zurückbehalten wurden und
+– am Erzeugungsort zurückbehalten wurden, und
 – wenigstens zweimal in den drei Monaten nach Durchführung
 der Ausrottungsmassnahmen zusätzliche amtliche Untersuchungen während des aktiven Wachstums der Pflanzen
-erfolgten und
+erfolgten, und
 – während des genannten Dreimonatszeitraums keine Behandlung vorgenommen wurde, die die Symptome des Schadorganismus unterdrücken kann, und
 – die Pflanzen bei diesen amtlichen Untersuchungen als frei
 von dem Schadorganismus befunden wurden,
-ii) alle anderen anfälligen Pflanzen am Erzeugungsort nach der Feststellung des Befalls einer weiteren intensiven amtlichen Überprüfung unterzogen und dabei als frei von dem Schadorganismus
-befunden wurden.
 
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+iii) alle anderen anfälligen Pflanzen am Erzeugungsort nach der Feststellung des Befalls einer weiteren intensiven amtlichen Überprüfung mit negativem Befund unterzogen und dabei als frei von dem
+Schadorganismus befunden wurden,
+iv) angemessene phythosanitäre Massnahmen auf der Anbaufläche im
+Umkreis von 2 m von befallenen Pflanzen getroffen wurden.
 4.
 
 Wurden an anderen Orten als den Erzeugungsorten Anzeichen des Schadorganismus auf Pflanzen festgestellt, so sind geeignete Massnahmen zu treffen, um den Schadorganismus wenigstens einzudämmen. Dies kann die
 Abgrenzung des betreffenden Gebietes beinhalten, in dem die Massnahmen
 durchgeführt werden sollen.
 
-5
+7
 
 916.202.1
 
@@ -261,17 +290,14 @@ auf Grund der Verpackung oder anderer Kennzeichen offenkundig ist, dass die
 Samen für diese Gruppe von Verbrauchern bestimmt sind.
 IV
 Der Eidgenössische Pflanzenschutzdienst stellt sicher, dass in den Erzeugungseinrichtungen für Tomatenpflanzen und -früchte amtliche Erhebungen über das Auftreten des Pepino Mosaic Virus durchgeführt werden.
-V
-Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
-31. Dezember 2005 überprüft.
 
-6
+8
 
 Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
 
-Anlage
+Anlage zu Abschnitt 2
 Voraussetzungen gemäss den Ziffern II und III
 1.
 
@@ -280,9 +306,9 @@ Europäischen Gemeinschaft müssen von einem Pflanzenschutzzeugnis nach
 Artikel 8 PSV begleitet sein, aus dem hervorgeht, dass die Samen nach einer
 geeigneten Säureextraktionsmethode gewonnen wurden und
 a. dass sie aus Gebieten stammen, in denen das Pepino Mosaic Virus
-bekanntermassen nicht vorkommt, oder
+bekanntermassen nicht vorkommt; oder
 b. dass bei den Pflanzen am Erzeugungsort während des gesamten Vegetationszyklus keine Hinweise auf einen Befall mit dem Pepino Mosaic
-Virus festgestellt wurden, oder
+Virus festgestellt wurden; oder
 c. dass sie anhand einer repräsentativen Probe und nach geeigneten
 Methoden amtlich auf das Pepino Mosaic Virus untersucht und für
 virusfrei befunden wurden.
@@ -293,14 +319,14 @@ Tomatensamen, die in der Schweiz gewonnen wurden oder mit Ursprung in
 der Europäischen Gemeinschaft, dürfen nur in Verkehr gebracht werden,
 wenn sie nach einer geeigneten Säureextraktionsmethode gewonnen wurden
 und
-a. aus Gebieten stammen, in denen das Pepino Mosaic Virus bekanntermassen nicht vorkommt, oder
-b. bei den Pflanzen am Erzeugungsort während des gesamten Vegetationszyklus keine Hinweise auf einen Befall mit dem Pepino Mosaic
-Virus festgestellt wurden, oder
+a. aus Gebieten stammen, in denen das Pepino Mosaic Virus bekanntermassen nicht vorkommt; oder
+b. bei den Pflanzen am Erzeugungsort während des gesamten Vegetationszyklus keine Hinweise auf einen Befall mit dem Pepino Mosaic Virus
+festgestellt wurden; oder
 c. anhand einer repräsentativen Probe und nach geeigneten Methoden
 amtlich auf das Pepino Mosaic Virus untersucht und für virusfrei
 befunden wurden.
 
-7
+9
 
 916.202.1
 
@@ -309,20 +335,17 @@ Landwirtschaft
 Abschnitt 3
 Massnahmen hinsichtlich Thailands zum Schutz gegen die
 Einschleppung und Ausbreitung von Thrips palmi Karny
-I
 Schnittblumen der Familie der Orchidaceae mit Ursprung in Thailand dürfen nur
 eingeführt werden, wenn den in der Anlage zu diesem Abschnitt festgelegten Massnahmen entsprochen wird. Die besagten Massnahmen betreffen nur Sendungen, die
 Thailand nach dem 1. April 2004 verlassen.
-II
-Dieser Abschnitt wird spätestens am 31. Dezember 2005 überprüft.
 
-8
+10
 
 Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
 
-Anlage
+Anlage zu Abschnitt 3
 Für die Anwendung von Ziffer I gelten folgende phytosanitäre Massnahmen:
 1.
 
@@ -347,12 +370,494 @@ Ausfuhr durchgeführte Begasung einzutragen.
 
 Die Schnittblumen von Orchidaceae werden anlässlich ihrer Einfuhr Kontrollen unterworfen, die nach Artikel 10 PSV durchgeführt werden.
 
-9
+11
 
 916.202.1
 
 Landwirtschaft
 
+Abschnitt 4
+Massnahmen zum Schutz gegen die Einschleppung und
+Ausbreitung von Dryocosmus kuriphilus Yasumatsu
+I
+In diesem Abschnitt bedeuten:
+a.
+
+Schadorganismus: Dryocosmus kuriphilus Yasumatsu;
+
+b.
+
+Pflanzen: die zur Anpflanzung bestimmten Pflanzen oder Teile von Pflanzen
+der Gattung Castanea Mill., ausser Früchte oder Samen;
+
+c.
+
+Erzeugungsort: Erzeugungsort gemäss Definition nach der einschlägigen
+internationalen Norm für phytosanitäre Massnahmen Nr. 5 der FAO;
+
+d.
+
+Gemeinschaft: Mitgliedstaaten der Europäischen Gemeinschaft, jedoch ohne
+deren Überseegebiete;
+
+e.
+
+Drittländer: andere Länder als die Mitgliedstaaten der Europäischen
+Gemeinschaft, jedoch einschliesslich die Überseegebiete von Mitgliedstaaten der Europäischen Gemeinschaft.
+
+II
+Die Einschleppung und Ausbreitung des Schadorganismus sind verboten.
+III
+Pflanzen aus Drittländern dürfen nur dann eingeführt werden, wenn sie:
+a.
+
+den besonderen Anforderungen gemäss Punkt 1 der Anlage genügen; und
+
+b.
+
+bei der Einfuhr in die Schweiz oder in die Gemeinschaft einer amtlichen
+phytosanitären Kontrolle zur Feststellung des Schadorganismus unterzogen
+werden, anlässlich welcher sie als frei vom betreffenden Schadorganismus
+befunden werden.
+
+IV
+Die in der Schweiz oder in der Gemeinschaft erzeugten oder aus Drittländern
+gemäss Ziffer III eingeführten Pflanzen dürfen nur dann von ihrem Erzeugungsort,
+einschliesslich gegebenenfalls Gärtnereien, (weiter) in Verkehr gebracht werden,
+wenn sie den Bedingungen nach Punkt 2 der Anlage genügen.
+
+12
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+V
+Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
+Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
+Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
+auf das Auftreten des Schadorganismus dem BLW.
+VI
+Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
+31. Oktober 2010 überprüft.
+
+13
+
+916.202.1
+
+Landwirtschaft
+
+Anlage zu Abschnitt 4
+1.
+
+Besondere Anforderungen bei der Einfuhr
+Unbeschadet der Bestimmungen von Anhang 3 Teil A Punkt 2 und
+Anhang 4 Teil A Abschnitt I Punkte 11.1, 11.2, 33, 36.1, 39 und 40 der PSV
+werden Pflanzen mit Ursprung in Drittländern von einem Pflanzenschutzzeugnis gemäss Artikel 8 PSV begleitet, in dem im Feld «Zusätzliche Erklärung» erklärt wird,
+a. dass die Pflanzen ununterbrochen an Erzeugungsorten in Ländern
+gestanden haben, in denen ein Auftreten des Schadorganismus nicht
+bekannt ist; oder
+b. die Pflanzen ununterbrochen an Erzeugungsorten in einem von der
+nationalen Pflanzenschutzorganisation des Ursprungslandes nach den
+einschlägigen internationalen Normen für phytosanitäre Massnahmen
+anerkannten schadorganismenfreien Gebiet standen, und im Feld
+«Ursprung» der Name des schadorganismenfreien Gebiets angegeben ist.
+
+2.
+
+Bedingungen für das Inverkehrbringen
+Unbeschadet der Bestimmungen nach Anhang 4 Teil A Abschnitt II Punkt 7
+sowie Anhang 5 Teil A Abschnitt I Punkt 2.1 der PSV können alle aus der
+Schweiz oder der Gemeinschaft stammenden oder gemäss Ziffer III dieses
+Abschnitts eingeführten Pflanzen nur dann vom Erzeugungsort, einschliesslich gegebenenfalls Gärtnereien, (weiter) in Verkehr gebracht werden, wenn
+sie von einem nach Anhang 8 und gemäss den Artikeln 20–22 PSV ausgestellten Pflanzenpass begleitet sind und
+a. die Pflanzen mit Ursprung im genannten Erzeugungsgebiet ununterbrochen oder seit ihrer Einfuhr in die Gemeinschaft an einem Erzeugungsort in einem Mitgliedstaat standen, in dem ein Auftreten des Schadorganismus nicht bekannt ist; oder
+b. die Pflanzen ununterbrochen oder seit ihrer Einfuhr in die Gemeinschaft an einem Erzeugungsort in einem Gebiet standen, das vom nationalen Pflanzenschutzdienst in einem Mitgliedstaat nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen als
+schadorganismenfrei anerkannt wurde.
+
+14
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+Abschnitt 5
+Massnahmen zum Schutz gegen die Einschleppung und
+Ausbreitung von Rhynchophorus ferrugineus (Olivier)
+I
+In diesem Abschnitt bedeuten:
+a.
+
+Schadorganismus: Rhynchophorus ferrugineus (Olivier);
+
+b.
+
+Anfällige Pflanzen: Pflanzen, ausgenommen Früchte und Samen, deren
+Stamm an der Basis einen Durchmesser von über 5 cm aufweist, der Spezies
+Areca catechu, Arenga pinnata, Borassus flabellifer, Calamus merillii,
+Caryota maxima, Caryota cumingii, Cocos nucifera, Corypha gebanga,
+Corypha elata, Elaeis guineensis, Livistona decipiens, Metroxylon sagu,
+Oreodoxa regia, Phoenix canariensis, Phoenix dactylifera, Phoenixtheophrasti, Phoenix sylvestris, Sabal umbraculifera, Trachycarpus fortunei und
+Washingtonia spp.;
+
+c.
+
+Erzeugungsort: Erzeugungsort gemäss Definition nach der einschlägigen
+internationalen Norm für phytosanitäre Massnahmen Nr. 5 der FAO;
+
+d.
+
+Gemeinschaft: Mitgliedstaaten der Europäischen Gemeinschaft, jedoch ohne
+deren Überseegebiete;
+
+e.
+
+Drittländer: andere Länder als die Mitgliedstaaten der Europäischen
+Gemeinschaft, jedoch einschliesslich die Überseegebiete von Mitgliedstaaten der Europäischen Gemeinschaft.
+
+II
+Die Einschleppung und Ausbreitung des Schadorganismus sind verboten.
+III
+Anfällige Pflanzen aus Drittländern dürfen nur dann eingeführt werden, wenn sie:
+a.
+
+den besonderen Anforderungen gemäss Punkt 1 der Anlage genügen; und
+
+b.
+
+bei der Einfuhr in die Schweiz oder in die Gemeinschaft einer amtlichen
+phytosanitären Kontrolle zur Feststellung des Schadorganismus unterzogen
+werden, anlässlich welcher sie als frei vom betreffenden Schadorganismus
+befunden werden.
+
+IV
+Die in der Schweiz oder in der Gemeinschaft erzeugten oder aus Drittländern
+gemäss Ziffer III eingeführten anfälligen Pflanzen dürfen nur dann von ihrem
+Erzeugungsort, einschliesslich gegebenenfalls Gärtnereien, (weiter) in Verkehr
+gebracht werden, wenn sie den Bedingungen nach Punkt 2 der Anlage genügen.
+15
+
+916.202.1
+
+Landwirtschaft
+
+V
+Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
+Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
+Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
+auf das Auftreten des Schadorganismus dem BLW.
+VI
+Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
+31. Oktober 2010 überprüft.
+
+16
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+Anlage zu Abschnitt 5
+1.
+
+Besondere Anforderungen bei der Einfuhr
+Anfällige Pflanzen mit Ursprung in Drittländern müssen von einem Pflanzenschutzzeugnis gemäss Artikel 8 PSV begleitet sein, in dem im Feld
+«Zusätzliche Erklärung» angegeben wird, dass die anfälligen Pflanzen, auch
+wenn sie aus natürlichen Lebensräumen stammen,
+a. ununterbrochen an Erzeugungsorten in Ländern gestanden haben, in denen ein Auftreten des Schadorganismus nicht bekannt ist; oder
+b. ununterbrochen in einem von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen anerkannten schadorganismenfreien Gebiet gestanden haben, und im Feld «Ursprung» der Name
+des schadorganismenfreien Gebiets angegeben ist; oder
+c. vor dem Export mindestens ein Jahr lang an einem Erzeugungsort
+gestanden haben,
+i) der eingetragen ist und von der Pflanzenschutzstelle des
+Ursprungslandes überwacht wird, und
+ii) dessen Umgebung durch einen vollständigen physischen Schutz
+vor der Einschleppung des Schadorganismus oder durch die
+Anwendung geeigneter Präventivbehandlungen gekennzeichnet
+war, und
+iii) an dem im Zuge amtlicher Kontrollen, die mindestens alle drei
+Monate und unmittelbar vor dem Export durchgeführt wurden,
+keine Anzeichen des Schadorganismus beobachtet wurden.
+
+2.
+
+Bedingungen für das Inverkehrbringen
+Anfällige Pflanzen, die entweder in der Schweiz oder in der Gemeinschaft
+erzeugt wurden oder gemäss Ziffer 3 des vorliegenden Abschnitts eingeführt
+wurden, dürfen innerhalb der Schweiz nur in Verkehr gebracht werden,
+wenn sie von einem nach Anhang 8 und gemäss den Artikeln 20–22 PSV
+ausgestellten Pflanzenpass begleitet sind, und wenn sie
+a. ununterbrochen in der Schweiz oder in der Gemeinschaft oder einem
+Drittland gestanden haben, in dem das Auftreten des Schadorganismus
+nicht bekannt ist; oder
+b. ununterbrochen an einem Erzeugungsort in einem Gebiet gestanden
+haben, das von der zuständigen amtlichen Stelle in einem Mitgliedstaat
+oder von einer nationalen Pflanzenschutzorganisation eines Drittlandes
+nach den einschlägigen internationalen Normen für phytosannitäre
+Massnahme als schadorganismenfrei anerkannt wurde; oder
+c. vor dem Inverkehrbringen zwei Jahre lang an einem Erzeugungsort in
+der Schweiz oder in der Gemeinschaft gestanden haben, und wenn in
+dieser Zeit
+
+17
+
+916.202.1
+
+Landwirtschaft
+
+i)
+
+d.
+
+18
+
+die anfälligen Pflanzen an einem Ort standen, der durch einen vollständigen physischen Schutz vor der Einschleppung des Schadorganismus oder durch die Anwendung geeigneter Präventivbehandlungen gekennzeichnet war, und
+ii) im Zuge amtlicher Kontrollen, die mindestens alle drei Monate
+durchgeführt wurden, keine Anzeichen des Schadorganismus
+beobachtet wurden; oder
+im Fall der Einfuhr gemäss Nummer 1 Buchstabe c dieser Anlage seit
+ihrer Einfuhr in die Schweiz oder die Gemeinschaft vor der Verbringung mindestens ein Jahr lang an einem Erzeugungsort gestanden
+haben, und wenn in dieser Zeit
+i) die Umgebung, in der die anfälligen Pflanzen gestanden haben,
+durch einen vollständigen physischen Schutz vor der Einschleppung des Schadorganismus oder durch die Anwendung geeigneter
+Präventivbehandlungen gekennzeichnet war, und
+ii) im Zuge amtlicher Kontrollen, die mindestens alle drei Monate
+durchgeführt wurden, keine Anzeichen des Schadorganismus
+beobachtet wurden.
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+Abschnitt 6
+Massnahmen zum Schutz gegen die Einschleppung und
+Ausbreitung von (Potato spindle tuber viroid)
+I
+In diesem Abschnitt bedeuten:
+a.
+
+Pflanzen: die zur Anpflanzung bestimmten Pflanzen der Gattung Brugmansia Pers. spp. und der Art Solanum jasminoides Paxton sowie deren Saatgut;
+
+b.
+
+Gemeinschaft: Mitgliedstaaten der Europäischen Gemeinschaft, jedoch ohne
+deren Überseegebiete;
+
+c.
+
+Drittländer: andere Länder als die Mitgliedstaaten der Europäischen
+Gemeinschaft, jedoch einschliesslich die Überseegebiete von Mitgliedstaaten der Europäischen Gemeinschaft.
+
+II
+Pflanzen dürfen in die Schweiz nur dann eingeführt werden, wenn sie:
+a.
+
+den besonderen Anforderungen gemäss Punkt 1 der Anlage genügen; und
+
+b.
+
+bei der Einfuhr in die Schweiz oder in die Gemeinschaft einer amtlichen
+phytosanitären Kontrolle zur Feststellung des Potato spindle tuber viroids
+unterzogen werden, anlässlich welcher sie als frei vom betreffenden Schadorganismus befunden werden.
+
+III
+Die in der Schweiz oder in der Gemeinschaft erzeugten oder aus Drittländern
+gemäss Ziffer II eingeführten Pflanzen dürfen nur dann in Verkehr gebracht werden,
+wenn sie den Bedingungen nach Punkt 2 der Anlage genügen.
+IV
+Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
+Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
+Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
+auf das Auftreten des Schadorganismus dem BLW.
+V
+Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
+31. Oktober 2010 überprüft.
+
+19
+
+916.202.1
+
+Landwirtschaft
+
+Anlage zu Abschnitt 6
+1.
+
+Besondere Anforderungen bei der Einfuhr
+Unbeschadet der Bestimmungen von Anhang 3 Teil A Punkt 13 der PSV
+werden Pflanzen mit Ursprung in Drittländern von einem Pflanzenschutzzeugnis gemäss Artikel 8 PSV begleitet, in dem im Feld «Zusätzliche Erklärung» erklärt wird, dass die Pflanzen von einem Erzeugungsort nach der
+Definition der internationalen Norm für phytosanitäre Massnahmen Nr. 5
+der FAO stammen oder ununterbrochen an einem solchen Erzeugungsort
+(nachstehend «der Erzeugungsort») standen, der eingetragen ist und von der
+nationalen Pflanzenschutzorganisation des Ursprungslandes überwacht wird,
+und:
+a. der in einem Land liegt, in dem ein Auftreten von Potato spindle tuber
+viroid nicht bekannt ist; oder
+b. in einem von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen internationalen Normen für Pflanzenschutzmassnahmen anerkannten schadorganismenfreien Gebiet standen.
+Der Name des schadorganismusfreien Gebiets ist in der Rubrik
+«Ursprungsort» einzutragen; oder
+c. an dem alle Partien der genannten Pflanzen vor dem Inverkehrbringen
+untersucht worden sind und frei von Potato spindle tuber viroid waren;
+oder
+d. an dem alle Mutterpflanzen der genannten Pflanzen vor dem Inverkehrbringen der genannten Pflanzen untersucht worden sind und frei
+von Potato spindle tuber viroid waren; nach der Untersuchung müssen
+die Wachstumsbedingungen dergestalt sein, dass die implizierten Mutterpflanzen und die genannten Pflanzen vor der Verbringung frei von
+Potato spindle tuber viroid bleiben.
+
+2.
+
+Bedingungen für das Inverkehrbringen
+Alle aus der Schweiz oder der Gemeinschaft stammenden oder gemäss
+Ziffer II dieses Abschnitts eingeführten Pflanzen dürfen mit Ausnahme
+geringer Mengen, die vom Eigentümer oder Empfänger zu nicht gewerblichen Zwecken verwendet werden und wenn eine Ausbreitung des Potato
+spindle tuber viroids ausgeschlossen ist, nur dann in Verkehr gebracht werden, wenn sie von einem nach Anhang 8 und gemäss den Artikeln 20–22
+PSV ausgestellten Pflanzenpass begleitet sind und ununterbrochen oder seit
+ihrer Einfuhr in die Schweiz an einem Erzeugungsort standen,
+a. der in einem Land liegt, in dem das Auftreten von Potato spindle tuber
+viroid nicht bekannt ist; oder
+b. der von der nationalen Pflanzenschutzorganisation nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen als frei von
+Potato spindle tuber viroid anerkannt ist oder
+
+20
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+c.
+d.
+
+916.202.1
+
+an dem alle Partien der genannten Pflanzen vor dem Inverkehrbringen
+untersucht worden sind und frei von Potato spindle tuber viroid waren;
+oder
+an dem alle Mutterpflanzen der genannten Pflanzen vor der Verbringung der genannten Pflanzen untersucht worden sind und frei von Potato spindle tuber viroid waren; nach der Untersuchung müssen die
+Wachstumsbedingungen dergestalt sein, dass die implizierten Mutterpflanzen und die genannten Pflanzen vor dem Inverkehrbringen frei
+von Potato spindle tuber viroid bleiben.
+
+21
+
+916.202.1
+
+Landwirtschaft
+
+Abschnitt 7
+Massnahmen zum Schutz gegen die Einschleppung und
+Ausbreitung von Gibberella circinata Nirenberg & O’Donnell
+I
+In diesem Abschnitt bedeuten:
+a.
+
+Schadorganismus: Gibberella circinata Nirenberg & O’Donnell;
+
+b.
+
+Pflanzen: die zur Anpflanzung bestimmten Pflanzen der Gattung Pinus L.
+und der Art Pseudotsuga menziesii sowie deren Saatgut;
+
+c.
+
+Erzeugungsort: Betriebsgelände oder Reihe von Feldern, das/die als eine
+Pflanzenerzeugungseinheit betrieben wird; dazu können auch Erzeugungsorte zählen, die aus phytosanitären Gründen getrennt bewirtschaftet werden
+oder ein abgegrenzter Forstbestand;
+
+d.
+
+Gemeinschaft: Mitgliedstaaten der Europäischen Gemeinschaft, jedoch ohne
+deren Überseegebiete;
+
+e.
+
+Drittländer: andere Länder als die Mitgliedstaaten der Europäischen
+Gemeinschaft, jedoch einschliesslich die Überseegebiete von Mitgliedstaaten der Europäischen Gemeinschaft.
+
+II
+Die Einschleppung und Ausbreitung des Schadorganismus in der Schweiz sind
+verboten.
+III
+Pflanzen dürfen nur dann eingeführt werden, wenn sie:
+a.
+
+den besonderen Anforderungen gemäss Punkt 1 der Anlage genügen;
+
+b.
+
+bei der Einfuhr in die Schweiz oder in die Gemeinschaft einer amtlichen
+phytosanitären Kontrolle zur Feststellung des Schadorganismus unterzogen
+werden, anlässlich welcher sie als frei vom betreffenden Schadorganismus
+befunden werden.
+
+IV
+Die in der Schweiz oder in der Gemeinschaft erzeugten oder aus Drittländern
+gemäss Ziffer III eingeführten Pflanzen dürfen nur dann in Verkehr gebracht werden, wenn sie den Bedingungen nach Punkt 2 der Anlage genügen.
+
+22
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+V
+Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
+Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
+Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
+auf das Auftreten des Schadorganismus dem BLW.
+VI
+Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
+31. Oktober 2010 überprüft.
+
+23
+
+916.202.1
+
+Landwirtschaft
+
+Anlage zu Abschnitt 7
+1.
+
+Besondere Anforderungen bei der Einfuhr
+Unbeschadet der Bestimmungen von Anhang 3 Teil A Punkt 1 und
+Anhang 4 Teil A Abschnitt I Punkte 8.1, 8.2, 9 und 10 der PSV werden
+Pflanzen mit Ursprung in Drittländern von einem Pflanzenschutzzeugnis
+gemäss Artikel 8 PSV begleitet, in dem im Feld «Zusätzliche Erklärung»
+erklärt wird, dass die Pflanzen von einem Erzeugungsort stammen, der
+eingetragen ist und von der nationalen Pflanzenschutzorganisation des
+Ursprungslandes überwacht wird, und
+a. dass die Pflanzen ununterbrochen an Erzeugungsorten in Ländern
+gestanden haben, in denen ein Auftreten des Schadorganismus nicht
+bekannt ist; oder
+b. die Pflanzen ununterbrochen an Erzeugungsorten in einem von der
+nationalen Pflanzenschutzorganisation des Ursprungslandes nach den
+einschlägigen internationalen Normen für phytosanitäre Massnahmen
+anerkannten schadorganismenfreien Gebiet standen, und im Feld
+«Ursprung» der Name des schadorganismenfreien Gebiets angegeben
+ist; oder
+c. von einem Erzeugungsort stammen, an dem bei amtlichen Inspektionen
+innerhalb von zwei Jahren vor der Ausfuhr keine Anzeichen des Schadorganismus festgestellt wurden, und die Pflanzen unmittelbar vor der
+Ausfuhr untersucht wurden.
+
+2.
+
+Bedingungen für das Inverkehrbringen
+Unbeschadet der Bestimmungen nach Anhang 4 Teil A Abschnitt II Punkte
+4 und 5 sowie Anhang 5 Teil A Abschnitt I Punkt 2.1 der PSV können alle
+aus der Schweiz oder der Gemeinschaft stammenden oder gemäss Ziffer III
+dieses Abschnitts eingeführten Pflanzen, mit Ausnahme von Kleinstmengen,
+die vom Besitzer oder Empfänger für nicht erwerbsmässige Zwecke verwendet werden und von denen keine Gefahr der Verbreitung des Schadorganismus ausgeht, nur dann in Verkehr gebracht werden, wenn sie von einem
+nach Anhang 8 und gemäss den Artikeln 20–22 PSV ausgestellten Pflanzenpass begleitet sind und
+a. ununterbrochen oder seit ihrer Einfuhr in die Schweiz oder in die
+Gemeinschaft an einem Erzeugungsort in einem Mitgliedstaat standen,
+in dem ein Auftreten des Schadorganismus nicht bekannt ist; oder
+b. ununterbrochen oder seit ihrer Einfuhr in die Schweiz oder in die
+Gemeinschaft an einem Erzeugungsort in einem Gebiet gestanden
+haben, das von der nationalen Pflanzenschutzorganisation in einem
+Mitgliedstaat nach den einschlägigen internationalen Normen für Pflanzenschutzmassnahmen als schadorganismenfrei anerkannt wurde; oder
+c. von einem Erzeugungsort stammen, an dem bei amtlichen Inspektionen
+innerhalb von zwei Jahren vor der Ausfuhr keine Anzeichen des Schadorganismus festgestellt wurden, und die Pflanzen unmittelbar vor der
+Ausfuhr untersucht wurden.
+
+24
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
 Anhang 23
 (Art. 2)
 
@@ -376,29 +881,30 @@ Zeitraum
 
 Chamaecyparis
 
-1. März 2005 bis 31. Dezember 2006
+bis 31.12.2010
 
 Juniperus
 
-1. bis 31. März 2005 und
-1. November 2005 bis 31. März 2006
+vom 1.11.2008 bis 31.3.2009
+vom 1.11.2009 bis 31.3.2010
 
 Pinus
 
-1. März 2005 bis 31. Dezember 2006
+bis 31.12.2010
 
 IV
-Diese Bestimmungen werden spätestens am 31. Dezember 2006 überprüft.
+Diese Bestimmungen werden spätestens am 31. Oktober 2010 überprüft.
 
 3
 
-10
+Bereinigt durch Ziff. I der V des BLW vom 10. Febr. 2005 (AS 2005 1121) und durch
+Ziff. I Bst. b der V vom 1.Okt. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4521).
 
-Bereinigt durch Ziff. I der V des BLW vom 10. Febr. 2005 (AS 2005 1121).
-
-Vorübergehende Pflanzenschutzmassnahmen
+25
 
 916.202.1
+
+Landwirtschaft
 
 Anlage
 Voraussetzungen für Pflanzen mit Ursprung in Japan,
@@ -451,13 +957,15 @@ iv) Popillia japonica Newman;
 v) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen;
 
-11
+26
 
-916.202.1
-
-Landwirtschaft
+Vorübergehende Pflanzenschutzmassnahmen
 
 b.
+
+c.
+
+916.202.1
 
 im Falle von Chamaecyparis-Pflanzen:
 i) Popillia japonica Newman;
@@ -477,15 +985,12 @@ x) Thecodiplosis japonensis Uchida & Inouye
 xi) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen.
 
-c.
-
 Die Pflanzen müssen bei diesen Untersuchungen als frei von den betreffenden Schadorganismen befunden worden sein. Befallene Pflanzen sind zu
 entfernen. Die verbleibenden Pflanzen sind wirksam zu behandeln.
 5.
 
-Wird einer der unter Punkt 4 aufgeführten Schadorganismen bei den Untersuchungen gemäss Punkt 4 nachgewiesen, so ist dies amtlich zu protokollieren und das Protokoll dem BLW auf Verlangen zur Verfügung zu stellen.
-Wurde einer der unter Punkt 4 aufgeführten Schadorganismen nachgewiesen, so wird der betreffenden Baumschule die Zulassung gemäss Punkt 3
-entzogen. Das BLW ist unverzüglich davon zu unterrichten. In diesem Fall
+Wird einer der unter Punkt 4 aufgeführten Schadorganismen bei den Untersuchungen gemäss Punkt 4 nachgewiesen, so ist dies amtlich zu protokollieren und das Protokoll dem BLW auf Verlangen zur Verfügung zu stellen. Wurde einer der unter Punkt 4 aufgeführten Schadorganismen nachgewiesen, so wird der betreffenden Baumschule die Zulassung gemäss Punkt
+3 entzogen. Das BLW ist unverzüglich davon zu unterrichten. In diesem Fall
 kann die Wiederzulassung frühestens im darauf folgenden Jahr erfolgen.
 
 6.
@@ -505,11 +1010,11 @@ stammen;
 d. mit einer an jeder Einzelpflanze anzubringenden Markierung gekennzeichnet sein, die der Pflanzenschutzbehörde Japans mitgeteilt worden
 ist und aus der die zugelassene Baumschule und das Eintopfjahr ersichtlich sind.
 
-12
-
-Vorübergehende Pflanzenschutzmassnahmen
+27
 
 916.202.1
+
+Landwirtschaft
 
 7.
 
@@ -536,8 +1041,7 @@ Einfuhrbewilligungen müssen beim BLW mindestens 30 Tage vor der Einfuhr unter A
 a. Art des Materials;
 b. Menge;
 c. vorgesehener Zeitpunkt der Einfuhr;
-d. amtlich zugelassener Ort, an dem die Pflanzen unter die Quarantäne
-gemäss Punkt 10 gestellt werden.
+d. amtlich zugelassener Ort, an dem die Pflanzen unter die Quarantäne gemäss Punkt 10 gestellt werden.
 Bei der Erteilung der Einfuhrbewilligung werden die Importeure amtlich
 über die Voraussetzungen gemäss den Punkten 1–12 unterrichtet.
 
@@ -558,13 +1062,14 @@ b. an einem amtlich zugelassenen Ort durchgeführt, der mit den geeigneten Einri
 Gefahr der Ausbreitung von Schadorganismen ausgeschlossen ist;
 c. an jeder Einzelpflanze vorgenommen durch:
 i) visuelle Erfassung der Schadorganismen oder der von ihnen verursachten Symptome bei der Ankunft und danach in regelmässigen
-13
 
-916.202.1
+28
 
-Landwirtschaft
+Vorübergehende Pflanzenschutzmassnahmen
 
 ii)
+
+916.202.1
 
 Abständen unter Berücksichtigung der Art des Materials und seines Entwicklungsstadiums während der Quarantänezeit;
 geeignete Tests zur Bestimmung des Schadorganismus, der das
@@ -589,11 +1094,11 @@ Verkehr gebracht werden, wenn ein Pflanzenpass gemäss den Artikeln 21
 und 22 PSV entsprechend den einschlägigen Bestimmungen dieser Verordnung ausgestellt und dem Material , seiner Verpackung oder dem Transportfahrzeug beigefügt wurde. Auf dem Pflanzenpass muss der Name des
 Ursprungslandes vermerkt sein.
 
-14
-
-Vorübergehende Pflanzenschutzmassnahmen
+29
 
 916.202.1
+
+Landwirtschaft
 
 Abschnitt 2
 Einfuhr von auf natürliche oder künstliche Weise kleinwüchsig
@@ -615,24 +1120,25 @@ Zeitraum
 
 Pinus
 
-1. März 2005 bis 31. Dezember 2005
+bis 31.12.2010
 
 Chamaecyparis
 
-1. März 2005 bis 31. Dezember 2005
+bis 31.12.2010
 
 Juniperus
 
-1. bis 31. März 2005
+vom 1.11.2008 bis 31.3.2009
+vom 1.11.2009 bis 31.3.2010
 
 IV
-Diese Bestimmungen werden spätestens am 31. Dezember 2005 überprüft.
+Diese Bestimmungen werden spätestens am 31. Oktober 2010 überprüft.
 
-15
+30
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 Anlage
 Voraussetzungen für Pflanzen mit Ursprung in der Republik Korea,
@@ -682,15 +1188,13 @@ iv) Popillia japonica Newman
 v) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen;
 
-16
-
-Vorübergehende Pflanzenschutzmassnahmen
-
-b.
-
-c.
+31
 
 916.202.1
+
+Landwirtschaft
+
+b.
 
 im Falle von Chamaecyparis-Pflanzen:
 i) Popillia japonica Newman;
@@ -710,13 +1214,14 @@ x) Thecodiplosis japonensis Uchida & Inouye;
 xi) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen.
 
+c.
+
 Die Pflanzen müssen bei diesen Untersuchungen als frei von den betreffenden Schadorganismen befunden worden sein. Befallene Pflanzen sind zu
 entfernen. Die verbleibenden Pflanzen sind wirksam zu behandeln.
 5.
 
-Wird einer der unter Punkt 4 aufgeführten Schadorganismen bei den Untersuchungen gemäss Punkt 4 nachgewiesen, so ist dies amtlich zu protokollieren und das Protokoll dem BLW auf Verlangen zur Verfügung zu stellen.
-Wurde einer der unter Punkt 4 aufgeführten Schadorganismen nachgewiesen, so wird der betreffenden Baumschule die Zulassung gemäss Punkt 3
-entzogen. Das BLW ist unverzüglich davon zu unterrichten. In diesem Fall
+Wird einer der unter Punkt 4 aufgeführten Schadorganismen bei den Untersuchungen gemäss Punkt 4 nachgewiesen, so ist dies amtlich zu protokollieren und das Protokoll dem BLW auf Verlangen zur Verfügung zu stellen. Wurde einer der unter Punkt 4 aufgeführten Schadorganismen nachgewiesen, so wird der betreffenden Baumschule die Zulassung gemäss Punkt
+3 entzogen. Das BLW ist unverzüglich davon zu unterrichten. In diesem Fall
 kann die Wiederzulassung frühestens im darauf folgenden Jahr erfolgen.
 
 6.
@@ -734,11 +1239,11 @@ Unterlagen anderer Pinus-Arten als Pinus parviflora Sieb. & Zucc. Unterlagen auf
 stammen;
 d. mit einer an jeder Einzelpflanze anzubringenden Markierung gekennzeichnet sein, die der Pflanzenschutzbehörde der Republik Korea mitzuteilen ist und aus der die zugelassene Baumschule und das Eintopfjahr ersichtlich sind.
 
-17
+32
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 7.
 
@@ -765,8 +1270,7 @@ Einfuhr unter Angabe folgender Einzelheiten beantragt werden:
 a. Art des Materials;
 b. Menge;
 c. vorgesehener Zeitpunkt der Einfuhr;
-d. amtlich zugelassener Ort, an dem die Pflanzen unter die Quarantäne
-gemäss Punkt 10 gestellt werden.
+d. amtlich zugelassener Ort, an dem die Pflanzen unter die Quarantäne gemäss Punkt 10 gestellt werden.
 Bei der Erteilung der Einfuhrbewilligung werden die Importeure amtlich
 über die Voraussetzungen gemäss den Punkten 1–12 unterrichtet.
 
@@ -787,14 +1291,13 @@ b. an einem amtlich zugelassenen Ort durchgeführt, der mit den geeigneten Einri
 Gefahr der Ausbreitung von Schadorganismen ausgeschlossen ist;
 c. an jeder Einzelpflanze vorgenommen durch:
 i) visuelle Erfassung der Schadorganismen oder der von ihnen verursachten Symptome bei der Ankunft und danach in regelmässigen
-
-18
-
-Vorübergehende Pflanzenschutzmassnahmen
-
-ii)
+33
 
 916.202.1
+
+Landwirtschaft
+
+ii)
 
 Abständen unter Berücksichtigung der Art des Materials und seines Entwicklungsstadiums während der Quarantänezeit;
 geeignete Tests zur Bestimmung des Schadorganismus, der das
@@ -817,10 +1320,4 @@ Material, das der Einfuhrquarantäneuntersuchung gemäss Punkt 10 unterzogen wur
 21 und 22 PSV entsprechend den einschlägigen Bestimmungen dieser Verordnung ausgestellt und dem Material, seiner Verpackung oder dem Transportfahrzeug beigefügt wurde. Im Pflanzenpass muss der Name des
 Ursprungslandes vermerkt sein.
 
-19
-
-916.202.1
-
-20
-
-Landwirtschaft
+34
