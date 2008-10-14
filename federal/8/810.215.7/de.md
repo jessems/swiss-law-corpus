@@ -4,8 +4,8 @@ sr: "810.215.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/284"
 title: "Verordnung vom 16. März 2007 über Gebühren für den Bundesvollzug der Transplantationsgesetzgebung (Transplantationsgebührenverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/284/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-284-20070701-de-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/284/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-284-20081015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Transplantationsgesetzgebung
 810.215.7
 
 (Transplantationsgebührenverordnung)
-vom 16. März 2007 (Stand am 1. Juli 2007)
+vom 16. März 2007 (Stand am 15. Oktober 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 67 Absatz 2 des Transplantationsgesetzes vom 8. Oktober 20041,
@@ -62,9 +62,11 @@ werden die Gebühren nach Zeitaufwand berechnet.
 3 Der Stundenansatz für die Berechnung des Zeitaufwands richtet sich nach den von
 
 der Eidgenössischen Finanzverwaltung ermittelten direkten Personal- und Arbeitsplatzkosten der Bundesverwaltung.
-4 Für Verwaltungshandlungen nach Artikel 5 Absatz 3 AllgGebV3 können Zuschlä-
+4 Für
 
-ge bis zu 50 Prozent der ordentlichen Gebühr erhoben werden.
+Verwaltungshandlungen nach Artikel 5 Absatz 3 AllgGebV3 können
+Zuschläge bis zu 50 Prozent der ordentlichen Gebühr erhoben werden.
+
 AS 2007 2035
 1
 SR 810.21
@@ -97,13 +99,14 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 [AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82. AS 2007 1961 Art. 54]
 
+810.215.7
+
 Transplantationsgebührenverordnung
 
-810.215.7
-Anhang
+Anhang5
 (Art. 3 Abs. 1)
 
-I. Gebühren nach der Transplantationsverordnung vom 16. März 20075
+I. Gebühren nach der Transplantationsverordnung vom 16. März 20076
 Franken
 
 1
@@ -115,13 +118,13 @@ Erteilung oder Erneuerung einer Bewilligung
 für Transplantationszentren nach Artikel 16 (je nach Art
 und Anzahl der Transplantationsprogramme)
 
-10 000–30 000
+5 000–30 000
 
 1.2
 
 für die Lagerung von Geweben oder Zellen nach Artikel 17
 
-5 000–20 000
+500–20 000
 
 1.3
 
@@ -135,7 +138,7 @@ von Organen, die nicht nach den Artikeln 16–23 des Transplantationsgesetzes zu
 für den Umgang mit gentechnisch veränderten Organen,
 Geweben oder Zellen im Rahmen einer Standardbehandlung nach Artikel 19
 
-5 000–20 000
+1 000–20 000
 
 1.5
 
@@ -159,7 +162,7 @@ für die Transplantation embryonaler oder fötaler Gewebe
 oder Zellen im Rahmen einer Standardbehandlung nach
 Artikel 34
 
-5 000–20 000
+1 000–20 000
 
 2
 
@@ -193,20 +196,13 @@ Geweben oder Zellen im Rahmen einer Standardbehandlung nach Artikel 19
 
 200– 1 000
 
-2.5
-
-für einen klinischen Versuch der Transplantation
-gentechnisch veränderter Organe, Gewebe oder Zellen
-nach Artikel 31
-
-200–
-
 5
+6
 
 500
 
-500
-
+Bereinigt gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4473).
 SR 810.211
 
 3
@@ -216,6 +212,16 @@ SR 810.211
 Medizin und Menschenwürde
 
 Franken
+
+2.5
+
+für einen klinischen Versuch der Transplantation
+gentechnisch veränderter Organe, Gewebe oder Zellen
+nach Artikel 31
+
+200–
+
+500
 
 2.6
 
@@ -227,13 +233,13 @@ Artikel 34
 
 500
 
-2.7
-
 für die Transplantation embryonaler oder fötaler Gewebe
 oder Zellen im Rahmen einer Standardbehandlung nach
 Artikel 34
 
 200– 1 000
+
+2.7
 
 3
 
@@ -303,8 +309,6 @@ von Organen, Geweben oder Zellen nach Artikel 28
 
 500– 1 000
 
-4.2
-
 Entgegennahme und Prüfung der Unterlagen einer
 wesentlichen Änderung einer bereits geprüften Meldung
 für einen klinischen Versuch der Transplantation von
@@ -312,7 +316,11 @@ Organen, Geweben oder Zellen nach Artikel 32
 
 200–
 
+4.2
+
 4.3
+
+4
 
 Inspektionen nach Artikel 40 nach Aufwand pro
 Inspektorin oder Inspektor und pro halben Tag (ohne
@@ -321,6 +329,12 @@ Vorbereitung und Bericht)
 500
 
 800
+
+Transplantationsgebührenverordnung
+
+810.215.7
+
+Franken
 
 4.4
 
@@ -344,28 +358,19 @@ Ausstellen von Mahnungen
 
 300
 
-4
-
-Transplantationsgebührenverordnung
-
-810.215.7
-
-Franken
-
 4.7
 
-Zusätzlicher Aufwand6 des Bundesamts für Gesundheit
+Zusätzlicher Aufwand7 des Bundesamts für Gesundheit
+(BAG) für die manuelle Datenerfassung und -übertragung
+von Meldungen8 und Gesuchen9, die nicht in der vom BAG
+vorgegebenen Form eingereicht werden
 
 100–
 
 300
 
-(BAG) für die manuelle Datenerfassung und -übertragung
-von Meldungen7 und Gesuchen8, die nicht in der vom BAG
-vorgegebenen Form eingereicht werden
-
 II. Gebühren nach der Xenotransplantationsverordnung
-vom 16. März 20079
+vom 16. März 200710
 Franken
 
 1
@@ -381,6 +386,9 @@ Artikel 3
 
 für Xenotransplantationen im Rahmen einer Standardbehandlung nach Artikel 13
 
+500–20 000
+1 000–30 000
+
 2
 
 Sistierung oder Entzug einer Bewilligung
@@ -392,11 +400,13 @@ Artikel 3
 
 200–
 
-2.2
-
 für Xenotransplantationen im Rahmen einer Standardbehandlung nach Artikel 13
 
 200– 1 000
+
+2.2
+
+500
 
 3
 
@@ -415,35 +425,12 @@ für Xenotransplantationen im Rahmen einer Standardbehandlung nach Artikel 13
 
 200–10 000
 
-4
-
-Weitere Gebühren
-
-4.1
-
-Inspektionen nach Artikel 30 nach Aufwand
-pro Inspektorin oder Inspektor und pro halben Tag
-(ohne Vorbereitung und Bericht)
-
-4.2
-
-Erstellen von Berichten
-
-6
-
 7
 
 8
+
 9
-
-500–20 000
-5 000–30 000
-
-500
-
-800
-
-500– 1 000
+10
 
 Für den Vollzug des Transplantationsgesetzes vom 8. Okt. 2004 besteht ein
 elektronisches System mit Formularen, mit denen die meldepflichtigen Personen sowie
@@ -463,6 +450,23 @@ Medizin und Menschenwürde
 
 Franken
 
+4
+
+Weitere Gebühren
+
+4.1
+
+Inspektionen nach Artikel 30 nach Aufwand
+pro Inspektorin oder Inspektor und pro halben Tag
+(ohne Vorbereitung und Bericht)
+
+4.2
+
+800
+
+Erstellen von Berichten
+500– 1 000
+
 4.3
 
 Ausstellen von Bestätigungen und Zertifikaten
@@ -473,16 +477,16 @@ Ausstellen von Bestätigungen und Zertifikaten
 
 4.4
 
-Zusätzlicher Aufwand10 des BAG für die manuelle Datenerfassung und -übertragung von Gesuchen11, die nicht in
+Zusätzlicher Aufwand11 des BAG für die manuelle Datenerfassung und -übertragung von Gesuchen12, die nicht in
 der vom BAG vorgegebenen Form eingereicht werden
 
 100–
 
 300
 
-10
-
 11
+
+12
 
 6
 

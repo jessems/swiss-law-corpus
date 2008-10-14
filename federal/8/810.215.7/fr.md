@@ -4,8 +4,8 @@ sr: "810.215.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/284"
 title: "Ordonnance du 16 mars 2007 sur les émoluments perçus en application de la législation sur la transplantation (Ordonnance sur les émoluments en rapport avec les transplantations)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/284/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-284-20070701-fr-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/284/20081015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-284-20081015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les émoluments perçus en application de la législation
 sur la transplantation
 (Ordonnance sur les émoluments en rapport avec les
 transplantations)
-du 16 mars 2007 (Etat le 1er juillet 2007)
+du 16 mars 2007 (Etat le 15 octobre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 67, al. 2, de la loi du 8 octobre 2004 sur la transplantation1,
@@ -102,11 +102,11 @@ RS 172.041.1
 Ordonnance sur les émoluments en rapport avec les transplantations
 
 810.215.7
-Annexe
+Annexe5
 (art. 3, al. 1)
 
 I. Emoluments perçus en application de l’ordonnance du 16 mars 2007
-sur la transplantation5
+sur la transplantation6
 Francs
 
 1
@@ -118,13 +118,11 @@ Octroi ou renouvellement d’une autorisation concernant:
 les centres de transplantation selon l’art. 16 (en fonction
 du type et du nombre de programmes de transplantation)
 
-10 000–30 000
-
 1.2
 
 le stockage de tissus ou de cellules selon l’art. 17
 
-5 000–20 000
+500–20 000
 
 1.3
 
@@ -137,10 +135,10 @@ sur la transplantation
 
 1.4
 
-l’utilisation d’organes, de tissus ou de cellules génétiquement modifiés dans le cadre d’un traitement standard selon
+l’utilisation d’organes, de tissus et de cellules génétiquement modifiés dans le cadre d’un traitement standard selon
 l’art. 19
 
-5 000–20 000
+1 000–20 000
 
 1.5
 
@@ -162,7 +160,9 @@ la transplantation de tissus ou de cellules issus d’embryons
 ou de fœtus dans le cadre d’un traitement standard selon
 l’art. 34
 
-5 000–20 000
+1 000–20 000
+
+5 000–30 000
 
 2
 
@@ -190,26 +190,20 @@ la transplantation
 
 200–
 
-2.4
-
 l’utilisation d’organes, de tissus ou de cellules génétiquement modifiés dans le cadre d’un traitement standard selon
 l’art. 19
 
 200– 1 000
 
-2.5
-
-un essai clinique de transplantation d’organes, de tissus
-ou de cellules génétiquement modifiés selon l’art. 31
-
-200–
+2.4
 
 5
+6
 
 500
 
-500
-
+Mise à jour selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4473).
 RS 810.211
 
 3
@@ -220,7 +214,16 @@ Médecine et dignité humaine
 
 Francs
 
+2.5
 2.6
+2.7
+
+un essai clinique de transplantation d’organes, de tissus
+ou de cellules génétiquement modifiés selon l’art. 31
+
+200–
+
+500
 
 un essai clinique de transplantation de tissus ou de cellules
 issus d’embryons ou de fœtus selon l’art. 34
@@ -228,8 +231,6 @@ issus d’embryons ou de fœtus selon l’art. 34
 200–
 
 500
-
-2.7
 
 la transplantation de tissus ou de cellules issus d’embryons
 ou de fœtus dans le cadre d’un traitement standard selon
@@ -270,27 +271,25 @@ l’art. 19
 
 200–10 000
 
-3.5
-
 un essai clinique de transplantation d’organes, de tissus ou
 de cellules génétiquement modifiés selon l’art. 31
 
 200– 2 000
-
-3.6
 
 un essai clinique de transplantation de tissus ou de cellules
 issus d’embryons ou de fœtus selon l’art. 34
 
 200– 5 000
 
-3.7
-
 la transplantation de tissus ou de cellules issus d’embryons
 ou de fœtus dans le cadre d’un traitement standard selon
 l’art. 34
 
 200–10 000
+
+3.5
+3.6
+3.7
 
 4
 
@@ -319,6 +318,10 @@ Inspections selon l’art. 40 par demi-journée et par
 inspecteur (sans préparation ni rapport), en fonction
 du travail occasionné
 
+500
+
+800
+
 4.4
 
 Etablissement de rapports
@@ -331,7 +334,15 @@ Etablissement d’attestations et de certificats
 
 100–
 
+4
+
 200
+
+Ordonnance sur les émoluments en rapport avec les transplantations
+
+810.215.7
+
+Francs
 
 4.6
 
@@ -341,32 +352,19 @@ Etablissement de rappels
 
 300
 
-4
-
-500
-
-800
-
-Ordonnance sur les émoluments en rapport avec les transplantations
-
-810.215.7
-
-Francs
-
 4.7
 
-Dépense supplémentaire6 de l’Office fédéral de la santé
+Dépense supplémentaire7 de l’Office fédéral de la santé
+publique (OFSP) pour la saisie manuelle et le transfert de
+données concernant les déclarations8 et les demandes9 qui
+ne sont pas remises sous la forme prescrite par l’OFSP.
 
 100–
 
 300
 
-publique (OFSP) pour la saisie manuelle et le transfert de
-données concernant les déclarations7 et les demandes8 qui
-ne sont pas remises sous la forme prescrite par l’OFSP.
-
 II. Emoluments perçus en application de l’ordonnance du 16 mars 2007
-sur la xénotransplantation9
+sur la xénotransplantation10
 Francs
 
 1
@@ -384,7 +382,7 @@ un essai clinique de xénotransplantation selon l’art. 3
 des xénotransplantations dans le cadre d’un traitement
 standard selon l’art. 13
 
-5 000–30 000
+1 000–30 000
 
 2
 
@@ -402,6 +400,8 @@ des xénotransplantations dans le cadre d’un traitement
 standard selon l’art. 13
 
 200– 1 000
+
+500
 
 3
 
@@ -430,6 +430,8 @@ Inspections selon l’art. 30 par demi-journée et par
 inspecteur (sans préparation ni rapport), en fonction
 du travail occasionné
 
+800
+
 4.2
 
 Etablissement de rapports
@@ -442,16 +444,12 @@ Etablissement d’attestations et de certificats
 
 100–
 
-6
-
 7
 
 8
+
 9
-
-500
-
-800
+10
 
 200
 
@@ -475,21 +473,20 @@ Francs
 
 4.4
 
-Dépense supplémentaire10 de l’OFSP pour la saisie
+Dépense supplémentaire11 de l’OFSP pour la saisie
+manuelle et le transfert de données concernant les
+demandes12 qui ne sont pas déposées sous la forme
+prescrite par l’OFSP.
+
+11
+
+12
+
+6
 
 100–
 
 300
-
-manuelle et le transfert de données concernant les
-demandes11 qui ne sont pas déposées sous la forme
-prescrite par l’OFSP.
-
-10
-
-11
-
-6
 
 Des formulaires sous forme électronique sont à disposition pour l’exécution de la loi du
 8 oct. 2004 sur la transplantation; ces formulaires permettent aux personnes qui déposent
