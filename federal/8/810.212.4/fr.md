@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordonnance du 16 mars 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance sur l'attribution d'organes)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20070701-fr-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20081015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20081015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur l’attribution d’organes destinés à une transplantation
 (Ordonnance sur l’attribution d’organes)
-du 16 mars 2007 (Etat le 1er juillet 2007)
+du 16 mars 2007 (Etat le 15 octobre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 16, al. 2, 18, al. 3, 19, al. 4, 21, al. 1 et 4, 22, al. 1, et 50, al. 2, de la loi
@@ -116,6 +116,8 @@ si aucune autre raison médicale n’est susceptible de menacer le succès de la
 transplantation.
 
 2 L’inscription du patient sur la liste d’attente présuppose l’accord écrit de celui-ci.
+2bis Les patients dont le nom figure sur une liste d’attente établie à l’étranger ne sont
+pas inscrits sur la liste d’attente. Une double inscription dans le cadre d’une convention sur l’échange réciproque d’organes est cependant admissible.2
 3 Le Département fédéral de l’intérieur (DFI) peut fixer les indications et contreindications médicales à une transplantation.
 
 Art. 4
@@ -124,8 +126,7 @@ Conditions supplémentaires applicables aux personnes
 non domiciliées en Suisse
 
 Les personnes non domiciliées en Suisse sont inscrites sur la liste d’attente si elles
-remplissent les conditions fixées à l’art. 3, si elles ne figurent pas sur une liste
-d’attente à l’étranger et si:
+remplissent les conditions fixées à l’art. 3 et si: 3
 a.
 
 elles doivent subir une transplantation qui relève d’une urgence médicale
@@ -134,7 +135,7 @@ pendant leur séjour en Suisse;
 b.
 
 elles sont tenues de s’assurer en vertu de l’art. 1 de l’ordonnance du 27 juin
-1995 sur l’assurance-maladie2; ou si
+1995 sur l’assurance-maladie4; ou si
 
 c.
 
@@ -147,7 +148,24 @@ Radiation de la liste d’attente
 
 Un patient est immédiatement radié de la liste d’attente lorsqu’il cesse de remplir les
 conditions visées aux art. 3 et 4.
+
+2
+3
+4
+
+2
+
+Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4467).
+Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4467).
+RS 832.102
+
+Ordonnance sur l’attribution d’organes
+
 Art. 6
+
+810.212.4
 
 Décisions d’inscription et de radiation
 
@@ -157,17 +175,7 @@ recours, sur l’inscription d’un patient sur la liste d’attente et sur sa r
 liste.
 2 Ils conservent le dossier pendant dix ans.
 
-2
-
-2
-
-RS 832.102
-
-Ordonnance sur l’attribution d’organes
-
 Art. 7
-
-810.212.4
 
 Communication des données des patients au service national
 des attributions
@@ -235,20 +243,17 @@ Principe
 1 Un organe ne peut être attribué à un patient que si les chances de réussite de la
 
 transplantation sont réelles.
-2 Un organe ne peut être attribué que si sa transplantation est autorisée en vertu de
-
-l’annexe 5, ch. 6, de l’ordonnance du 16 mars 2007 sur la transplantation3.
-
-3
-
-RS 810.211
 
 3
 
 810.212.4
-Art. 10
 
 Médecine et dignité humaine
+
+2 Un organe ne peut être attribué que si sa transplantation est autorisée en vertu de
+
+l’annexe 5, ch. 6, de l’ordonnance du 16 mars 2007 sur la transplantation5.
+Art. 10
 
 Compatibilité du groupe sanguin
 
@@ -308,15 +313,29 @@ de la compatibilité des caractéristiques tissulaires.
 
 3 Il peut pondérer les critères visés à l’al. 2 en leur attribuant des points.
 
+5
+
+4
+
+RS 810.211
+
+Ordonnance sur l’attribution d’organes
+
 Art. 13
+
+810.212.4
 
 Calcul du temps d’attente
 
 Le DFI précise les modalités de calcul du temps d’attente.
+Art. 13a6
 
-4
+Comptabilisation du temps d’attente à l’étranger
 
-Ordonnance sur l’attribution d’organes
+1 Le temps d’attente à l’étranger est comptabilisé à partir du jour d’inscription sur la
+
+liste établie dans le pays concerné.
+2 Le DFI règle les modalités de la comptabilisation.
 
 Section 2
 
@@ -325,8 +344,6 @@ Attribution d’un cœur
 Art. 14
 
 Urgence médicale
-
-810.212.4
 
 1 Le cœur est attribué en priorité à un patient qui est exposé à un risque de mort
 
@@ -369,6 +386,16 @@ tation laisse présumer la plus grande efficacité du point de vue médical.
 
 médical. Ce faisant, il tient notamment compte des caractéristiques médicales du
 donneur et du receveur.
+6
+
+Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4467).
+
+5
+
+810.212.4
+
+Médecine et dignité humaine
 
 Section 4
 
@@ -387,12 +414,7 @@ patient de moins de 18 ans.
 3 Le DFI fixe les conditions qui déterminent l’existence d’une urgence médicale,
 ainsi que sa durée.
 
-5
-
-810.212.4
 Art. 19
-
-Médecine et dignité humaine
 
 Attribution selon un système de points
 
@@ -416,41 +438,48 @@ Urgence médicale
 immédiate s’il ne bénéficie pas d’une transplantation.
 2 Le DFI fixe les conditions qui déterminent l’existence d’une urgence médicale.
 
-Art. 21
+Art. 217
 
-Compatibilité du groupe sanguin et adéquation de l’âge
+Attribution d’organes en l’absence d’urgence médicale
 
-1 Le rein est attribué en deuxième priorité à un patient dont le groupe sanguin est
+1 Le DFI règle les priorités de l’attribution aux patients pour lesquels il n’y a pas
 
-identique à celui du donneur.
-2 Le rein est attribué en troisième priorité à un patient âgé de moins de 12 ans.
-
-Art. 22
-
-Compatibilité des caractéristiques tissulaires et immunisation
-
-1 Le rein est attribué en quatrième priorité:
-
+urgence médicale. Pour ce faire, il tient compte:
 a.
 
-à un patient dont les caractéristiques tissulaires correspondent intégralement
-à celles du donneur; ou
+de la compatibilité du groupe sanguin et de l’adéquation de l’âge;
 
 b.
 
-à un patient qui doit, en raison d’une immunisation, s’attendre à un temps
-d’attente très long.
+de la compatibilité des caractéristiques tissulaires;
 
-2 Le DFI fixe l’ordre dans lequel les critères mentionnés à l’al. 1 s’appliquent.
+c.
 
-Art. 23
+du fait que certains patients doivent compter avec un délai d’attente très long
+en raison d’une immunisation;
 
-Attribution selon un système de points
+d.
 
-1 Le rein est attribué en cinquième priorité au patient pour lequel la transplantation
+de l’efficacité du point de vue médical;
 
-laisse présumer la plus grande efficacité du point de vue médical; les critères permettant d’évaluer le degré d’efficacité incluent notamment le temps d’attente.
-2 Le DFI peut pondérer les critères visés à l’al. 1 en leur attribuant des points.
+e.
+
+du temps d’attente.
+
+2 Il peut pondérer les critères définis à l’al. 1 en leur attribuant des points.
+
+7
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4467).
+
+Ordonnance sur l’attribution d’organes
+
+810.212.4
+
+Art. 22 et 238
 
 Section 6
 
@@ -459,13 +488,6 @@ Attribution d’un pancréas ou d’îlots pancréatiques
 Art. 24
 1 Les patients qui ont besoin d’un pancréas ou d’un segment de pancréas ont priorité
 sur les patients en attente d’une transplantation d’îlots pancréatiques.
-
-6
-
-Ordonnance sur l’attribution d’organes
-
-810.212.4
-
 2 Lorsque les chances de réussite d’une transplantation pancréatique sont fortement
 
 amoindries en raison de l’âge ou du poids du donneur, le pancréas est attribué en
@@ -508,6 +530,18 @@ Communication des données concernant les donneurs
 service national des attributions le décès de toute personne remplissant les conditions du prélèvement d’organes.
 2 Ils joignent à leur communication toutes les données concernant cette personne qui
 sont nécessaires à la décision d’attribution.
+
+8
+
+Abrogés par le ch. I de l’O du 10 sept. 2008, avec effet au 15 oct. 2008
+(RO 2008 4467).
+
+7
+
+810.212.4
+
+Médecine et dignité humaine
+
 3 Sont notamment considérées comme nécessaires les données suivantes:
 
 a.
@@ -538,13 +572,6 @@ les données cliniques.
 
 l’identité de toute personne qui s’est déclarée prête à faire don, de son vivant, d’un
 de ses organes à un inconnu.
-
-7
-
-810.212.4
-
-Médecine et dignité humaine
-
 5 Les centres de transplantation communiquent au service national des attributions
 
 l’identité de toute personne qui s’est déclarée prête à faire don, de son vivant, d’un
@@ -587,6 +614,13 @@ Transplantation d’un greffon hépatique partiel
 
 que l’âge et le poids du donneur laissent présumer que le foie peut être divisé, le
 service national des attributions entreprend immédiatement les vérifications nécessaires avec les centres de transplantation entrant en ligne de compte.
+
+8
+
+Ordonnance sur l’attribution d’organes
+
+810.212.4
+
 2 Le foie peut être divisé:
 
 a.
@@ -608,14 +642,7 @@ Attribution de l’organe
 Sur la base des éléments communiqués par les centres de transplantation, le service
 national des attributions attribue l’organe au patient correspondant au degré de
 priorité le plus élevé. L’art. 32 est réservé.
-
-8
-
-Ordonnance sur l’attribution d’organes
-
 Art. 31
-
-810.212.4
 
 Modification de l’attribution
 
@@ -668,7 +695,12 @@ b.
 des éventuelles objections émises par les centres de transplantation contre la
 décision d’attribution.
 
+9
+
+810.212.4
 Art. 34
+
+Médecine et dignité humaine
 
 Communications requises de la part des centres de transplantation
 
@@ -690,12 +722,7 @@ Offres d’organes adressées aux pays étrangers
 Si un organe n’a pas trouvé de receveur en Suisse, le service national des attributions
 le propose à des organismes d’attribution étrangers; il leur communique sous une
 forme anonymisée les données relatives au donneur visées à l’art. 27, al. 3.
-9
-
-810.212.4
 Art. 36
-
-Médecine et dignité humaine
 
 Offres d’organes provenant de pays étrangers
 
@@ -744,12 +771,18 @@ nale suisse pour le don et la transplantation d’organes (Swisstransplant).
 2 L’Office fédéral de la santé publique conclut avec Swisstransplant un accord qui
 
 règle notamment la rémunération, par la Confédération, des tâches déléguées.
+10
+
+Ordonnance sur l’attribution d’organes
+
 Art. 39
+
+810.212.4
 
 Protection des données
 
 Le traitement des données personnelles et la sécurité des données sont régis par les
-art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation4.
+art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation9.
 
 Chapitre 6
 
@@ -758,8 +791,14 @@ Entrée en vigueur
 Art. 40
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-4
-
-10
+9
 
 RS 810.211
+
+11
+
+810.212.4
+
+12
+
+Médecine et dignité humaine
