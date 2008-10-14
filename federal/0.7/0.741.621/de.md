@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20070101-de-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20081015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 9. Januar 2007)
+(Stand am 15. Oktober 2008)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -184,17 +184,18 @@ Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches �
 
 Art. 12
 1. Jede Vertragspartei kann bei Unterzeichnung, Ratifikation oder Beitritt zu diesem
-Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die einen
-solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
+Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die
+einen solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 Vorbehalt jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen
 zurückziehen.
 Art. 13
-1. Ist dieses Übereinkommen Jahre lang in Kraft gewesen, so kann jede Vertragspartei durch Mitteilung an den Generalsekretär der Vereinten Nationen die Einberufung einer Konferenz zur Überprüfung (Revision) des Übereinkommens beantragen.
-Der Generalsekretär teilt diesen Antrag allen Vertragsparteien mit und beruft eine
-Revisionskonferenz ein, wenn innerhalb von vier Monaten seit dieser Mitteilung
-mindestens ein Viertel der Vertragsparteien ihm ihre Zustimmung zu dem Antrag
-mitteilt.
+1. Ist dieses Übereinkommen drei Jahre lang in Kraft gewesen, so kann jede Vertragspartei durch Mitteilung an den Generalsekretär der Vereinten Nationen die
+Einberufung einer Konferenz zur Überprüfung (Revision) des Übereinkommens
+beantragen. Der Generalsekretär teilt diesen Antrag allen Vertragsparteien mit und
+beruft eine Revisionskonferenz ein, wenn innerhalb von vier Monaten seit dieser
+Mitteilung mindestens ein Viertel der Vertragsparteien ihm ihre Zustimmung zu dem
+Antrag mitteilt.
 2. Wird eine Konferenz nach Absatz 1 einberufen, so setzt der Generalsekretär alle
 Vertragsparteien davon in Kenntnis und ersucht sie, innerhalb von drei Monaten die
 Vorschläge vorzulegen, deren Prüfung durch die Konferenz sie wünschen. Der
@@ -349,7 +350,9 @@ auf der Strasse entsprechen;
 Empfohlen, dass die Änderungsvorschläge zu diesem Übereinkommen oder
 seinen Anlagen möglichst vor der Vorlage nach Artikel 14 Absatz 1 oder Artikel 13 Absatz 2 in Tagungen von Sachverständigen der Vertragsparteien
 und nötigenfalls der anderen nach Artikel 6 Absatz 1 des Übereinkommens
-in Betracht kommenden Staaten sowie der nach Artikel 14 Absatz 5 des Übereinkommens in Betracht kommenden internationalen Organisationen besprochen werden.
+in Betracht kommenden Staaten sowie der nach Artikel 14 Absatz 5 des
+Übereinkommens in Betracht kommenden internationalen Organisationen
+besprochen werden.
 
 (Es folgen die Unterschriften)
 
@@ -395,13 +398,14 @@ sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikati
 
 Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 24. Juni 2004
+Geltungsbereich des Übereinkommens am 15. Oktober 20087
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Albanien
 Aserbaidschan
 Belarus
 Belgien
@@ -413,6 +417,7 @@ Estland
 Finnland
 Frankreich*
 Griechenland
+Irland
 Italien
 Kasachstan
 Kroatien
@@ -420,10 +425,12 @@ Lettland
 Liechtenstein
 Litauen
 Luxemburg
+Malta
 Marokko
 Mazedonien
 Moldau
-Niederlande*
+Montenegro
+Niederlande* a
 Norwegen
 Österreich
 Polen
@@ -432,13 +439,13 @@ Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei*
 Slowenien
 Spanien
 Tschechische Republik*
-Ukraine
 
+26. Januar
 28. September
 5. April
 25. August
@@ -450,6 +457,7 @@ Ukraine
 28. Februar
 2. Februar
 27. Mai
+12. Oktober
 3. Juni
 26. Juli
 23. November
@@ -457,9 +465,11 @@ Ukraine
 12. Dezember
 7. Dezember
 21. Juli
+8. Mai
 11. Mai
 18. April
 14. Juli
+23. Oktober
 1. November
 5. Februar
 20. September
@@ -474,10 +484,12 @@ Ukraine
 6. Juli
 22. November
 2. Juni
-1. Mai
 
-In-Kraft-Treten
+7
 
+Inkrafttreten
+
+2005 B
 2000 B
 1993 B
 1960
@@ -489,6 +501,7 @@ In-Kraft-Treten
 1979 B
 1960
 1988 B
+2006 B
 1963
 2001 B
 1992 N
@@ -496,9 +509,11 @@ In-Kraft-Treten
 1994 B
 1995 B
 1970
+2007 B
 2001 B
 1997 N
 1998 B
+2006 N
 1963
 1976 B
 1973
@@ -513,8 +528,8 @@ In-Kraft-Treten
 1992 N
 1972 B
 1993 N
-2000 B
 
+26. Februar
 28. Oktober
 5. Mai
 29. Januar
@@ -526,6 +541,7 @@ In-Kraft-Treten
 28. März
 29. Januar
 27. Juni
+12. November
 29. Januar
 26. August
 8. Oktober
@@ -533,9 +549,11 @@ In-Kraft-Treten
 12. Januar
 7. Januar
 21. August
+8. Juni
 11. Juni
 17. September
 14. August
+3. Juni
 29. Januar
 5. März
 20. Oktober
@@ -550,8 +568,8 @@ In-Kraft-Treten
 25. Juni
 22. Dezember
 1. Januar
-1. Juni
 
+2005
 2000
 1993
 1968
@@ -563,6 +581,7 @@ In-Kraft-Treten
 1979
 1968
 1988
+2006
 1968
 2001
 1991
@@ -570,9 +589,11 @@ In-Kraft-Treten
 1995
 1996
 1970
+2007
 2001
 1991
 1998
+2006
 1968
 1976
 1973
@@ -587,7 +608,9 @@ In-Kraft-Treten
 1991
 1972
 1993
-2000
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 11
 
@@ -601,34 +624,46 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Tunesien
+Ukraine
 Ungarn*
-Vereinigtes Königreich*
+Vereinigtes Königreich
 Zypern
 
+3. September
+1. Mai
 19. Juli
 29. Juni
 19. April
 
 *
 
+a
+
 12
 
-In-Kraft-Treten
+Inkrafttreten
 
+2008 B
+2000 B
 1979 B
 1968
 2004 B
 
+3. Oktober
+1. Juni
 19. August
 29. Juli
 19. Mai
 
+2008
+2000
 1979
 1968
 2004
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Für das Königreich Europa.
