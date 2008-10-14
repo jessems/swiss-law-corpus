@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Verordnung des EDI vom 2. Mai 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung EDI)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20070701-de-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20081015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Transplantation
 810.212.41
 
 (Organzuteilungsverordnung EDI)
-vom 2. Mai 2007 (Stand am 1. Juli 2007)
+vom 2. Mai 2007 (Stand am 15. Oktober 2008)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Verordnung vom 16. März 20071 über die Zuteilung von Organen
@@ -75,6 +75,9 @@ so wird die Zeit ab der Streichung als Wartezeit angerechnet.
 4 Ist bei einer Patientin oder einem Patienten eine erneute Transplantation indiziert,
 
 so beginnt die Wartezeit mit dem Tag der erneuten Aufnahme in die Warteliste.
+4bis Ist bei einer Patientin oder einem Patienten innerhalb von 90 Tagen nach der
+
+Transplantation einer Niere eine erneute Transplantation indiziert, so wird als Wartezeit die gesamte Zeit angerechnet, während deren sie oder er auf die Transplantation einer Niere gewartet hat.2
 5 Die Zeit, während deren eine Transplantation vorübergehend nicht möglich ist, gilt
 
 als Wartezeit.
@@ -88,6 +91,10 @@ nur die Zeit angerechnet, während deren sie in diesem Status auf eine Transplan
 
 die gesamte Zeit angerechnet, während deren sie auf eine Transplantation gewartet
 haben.
+9 Die Wartezeit im Ausland wird ab dem Tag der Aufnahme in die ausländische
+
+Warteliste angerechnet, wenn die Patientin oder der Patient über deren Dauer eine
+schriftliche Bestätigung der zuständigen ausländischen Stelle vorlegt.3
 
 2. Abschnitt: Zuteilung von Herzen
 Art. 4
@@ -95,6 +102,11 @@ Art. 4
 Medizinische Dringlichkeit
 
 1 Eine unmittelbare Bedrohung des Lebens liegt vor bei Patientinnen und Patienten:
+
+2
+3
+
+2
 
 a.
 
@@ -110,7 +122,16 @@ c.
 
 die ein transplantiertes Herz akut abgestossen haben;
 
+Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+Organzuteilungsverordnung EDI
+
 d.
+
+810.212.41
 
 die die Kriterien nach den Buchstaben a–c nicht erfüllen, ohne Transplantation aber eine ähnlich schlechte Prognose haben.
 
@@ -124,18 +145,10 @@ Medizinischer Nutzen
 Liegt keine medizinische Dringlichkeit vor, so gilt folgende Reihenfolge:
 a.
 
-2
-
 Ist die Spenderin oder der Spender weniger als 16 Jahre alt, so ist das Herz
 einer Patientin oder einem Patienten unter 16 Jahren zuzuteilen.
 
-Organzuteilungsverordnung EDI
-
 b.
-
-Art. 6
-
-810.212.41
 
 Ist eine Zuteilung nach Buchstabe a nicht möglich oder ist die Spenderin
 oder der Spender 16 oder mehr Jahre alt, so sind Herzen Patientinnen und
@@ -144,6 +157,9 @@ Patienten zuzuteilen:
 um höchstens 25 Prozent abweicht, und
 2. deren Alter von demjenigen der Spenderin oder des Spenders um
 höchstens 15 Jahre abweicht.
+
+Art. 6
+
 Zuteilung bei gleicher Priorität
 
 1 Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist das
@@ -179,6 +195,13 @@ Medizinische Dringlichkeit
 
 Patienten, bei denen die Notwendigkeit einer invasiven mechanischen Beatmung auf
 der Intensivpflegestation besteht.
+
+3
+
+810.212.41
+
+Medizin und Menschenwürde
+
 2 Eine medizinische Dringlichkeit gilt während 28 Tagen. Sie bleibt für jeweils
 
 weitere 28 Tage bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
@@ -197,18 +220,21 @@ b.
 
 an zweiter Stelle Patientinnen und Patienten mit pulmonaler Hypertonie;
 
-3
+c.4
 
-810.212.41
-c.
+an dritter Stelle Patientinnen und Patienten unter 35 Jahren, wenn die Spenderin oder der Spender weniger als 35 Jahre alt ist;
 
-Medizin und Menschenwürde
+d.5 an vierter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.
+2 Lungen von adäquater Qualität sind wie folgt zuzuteilen:
 
-an dritter Stelle Patientinnen und Patienten unter 35 Jahren, wenn die Spenderin oder der Spender weniger als 35 Jahre alt ist.
+a.
 
-2 Lungen von adäquater Qualität sind Patientinnen und Patienten unter 35 Jahren
+an erster Stelle Patientinnen und Patienten unter 35 Jahren, wenn die Spenderin oder der Spender weniger als 35 Jahre alt ist;
 
-zuzuteilen, wenn die Spenderin oder der Spender weniger als 35 Jahre alt ist.
+b.
+
+an zweiter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.6
+
 Art. 9
 
 Zuteilung bei gleicher Priorität
@@ -235,6 +261,23 @@ an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 nach Artikel 7 Absatz 1 vor, so ist die Lunge der Patientin oder dem Patienten mit
 der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach
 Absatz 1.
+
+4
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+Organzuteilungsverordnung EDI
+
+810.212.41
 
 4. Abschnitt: Zuteilung von Lebern
 Art. 10
@@ -264,42 +307,31 @@ nach Ablauf von jeweils zwei Tagen bestehen, wenn das zuständige Transplantatio
 3 Ist eine Zuteilung nach der Identität oder Kompatibilität der Blutgruppe nicht
 
 möglich, so kann eine Leber einer Patientin oder einem Patienten mit nicht kompatibler Blutgruppe zugeteilt werden, wenn sie oder er darin einwilligt.
-
-4
-
-Organzuteilungsverordnung EDI
-
-Art. 11
-
-810.212.41
+Art. 117
 
 Zuteilung nach Punktesystem
 
-Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor, so
-gilt folgende Reihenfolge:
+1 Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und
+
+ist die Spenderin oder der Spender weniger als 18 Jahre alt, so ist die Leber wie folgt
+zuzuteilen:
 a.
 
-Ist die Spenderin oder der Spender 18 oder mehr Jahre alt, so ist die Leber
-wie folgt zuzuteilen:
-1. an erster Stelle einer Patientin oder einem Patienten von zwölf oder
-mehr Jahren, der oder dem nach Anhang 1 die meisten Punkte zugeordnet wurden,
-2. an zweiter Stelle einer Patientin oder einem Patienten unter zwölf Jahren, die oder der innerhalb der nächsten drei Monate am dringlichsten
-eine Leber benötigt;
+an erster Stelle einer Patientin oder einem Patienten unter zwölf Jahren;
 
 b.
 
-Ist die Spenderin oder der Spender weniger als 18 Jahre alt, so ist die Leber
-wie folgt zuzuteilen:
-1. an erster Stelle einer Patientin oder einem Patienten unter zwölf Jahren,
-die oder der innerhalb der nächsten 3 Monate am dringlichsten eine
-Leber benötigt,
-2. an zweiter Stelle einer Patientin oder einem Patienten zwischen zwölf
-und unter 18 Jahren, der oder dem nach Anhang 1 die meisten Punkte
-zugeordnet wurden,
-3. an dritter Stelle einer Patientin oder einem Patienten von 18 oder mehr
-Jahren, der oder dem nach Anhang 1 die meisten Punkte zugeordnet
-wurden.
+an zweiter Stelle einer Patientin oder einem Patienten ab zwölf und unter
+18 Jahren;
 
+c.
+
+an dritter Stelle einer Patientin oder einem Patienten ab 18 Jahren.
+
+2 Innerhalb der Alterskategorien nach Absatz 1 und bei Spenderinnen und Spendern
+
+ab 18 Jahren ist die Leber der Patientin oder dem Patienten zuzuteilen, der oder dem
+nach Anhang 1 die meisten Punkte zugeordnet wurden.
 Art. 12
 
 Zuteilung bei gleicher Priorität
@@ -308,8 +340,19 @@ Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist
 Leber wie folgt zuzuteilen:
 a.
 
+7
+
 an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
 ist;
+
+Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+5
+
+810.212.41
+
+Medizin und Menschenwürde
 
 b.
 
@@ -326,20 +369,68 @@ Medizinische Dringlichkeit
 
 Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und
 Patienten, bei denen eine Dialyse nicht oder nicht mehr möglich ist.
+Art. 13a8
 
-5
+Übereinstimmung der Blutgruppe und des Alters
 
-810.212.41
+1 Liegt keine medizinische Dringlichkeit nach Artikel 13 vor und ist die Spenderin
+
+oder der Spender 60 oder weniger Jahre alt, so sind Nieren in zweiter Priorität wie
+folgt zuzuteilen:
+a.
+
+an erster Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+
+b.
+
+an zweiter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
+
+c.
+
+an dritter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+
+d.
+
+an vierter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
+
+2 Ist die Spenderin oder der Spender mehr als 60 Jahre alt, so sind Nieren wie folgt
+
+zuzuteilen:
+
+8
+
+6
+
+a.
+
+an erster Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+
+b.
+
+an zweiter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
+
+c.
+
+an dritter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+
+d.
+
+an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
+
+Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+Organzuteilungsverordnung EDI
+
 Art. 14
 
-Medizin und Menschenwürde
+810.212.41
 
 Immunisierung, Infektionsstatus und Übereinstimmung
 der Gewebemerkmale
 
-1 Nieren sind innerhalb einer Priorität nach Artikel 22 der Organzuteilungsverord-
+1 Nieren sind in dritter Priorität wie folgt zuzuteilen:9
 
-nung wie folgt zuzuteilen:
 a.
 
 an erster Stelle Patientinnen und Patienten, die:
@@ -377,10 +468,10 @@ g.
 an siebter Stelle Patientinnen und Patienten, deren Gewebemerkmale mit
 denjenigen der Spenderin oder des Spenders vollständig übereinstimmen.
 
-2 Für eine Zuteilung in den Fällen nach Absatz 1 Buchstaben a–d und f ist zusätzlich
+2 Für eine Zuteilung in den Fällen nach Absatz 1 Buchstaben a–d ist zusätzlich
 
 erforderlich, dass die Patientinnen und Patienten in Bezug auf mindestens drei
-Gewebemerkmale mit der Spenderin oder dem Spender wie folgt übereinstimmen:
+Gewebemerkmale mit der Spenderin oder dem Spender wie folgt übereinstimmen:10
 a.
 
 je eine Übereinstimmung auf dem HLA-A-, HLA-B- und HLA-DR-Locus;
@@ -393,21 +484,37 @@ c.
 
 zwei Übereinstimmungen auf dem HLA-B-Locus und eine Übereinstimmung auf dem HLA-DR-Locus.
 
-Art. 15
+Art. 1511
 
 Zuteilung nach Punktesystem
 
-Die Zuordnung von Punkten für die Zuteilung von Nieren nach Artikel 23 der
-Organzuteilungsverordnung richtet sich nach Anhang 2. Die Niere ist der Patientin
-oder dem Patienten zuzuteilen, der oder dem die meisten Punkte zugeordnet wurden.
+Nieren sind in vierter Priorität der Patientin oder dem Patienten zuzuteilen, der oder
+dem nach Anhang 2 die meisten Punkte zugeordnet wurden.
 
-6
+9
+10
+11
 
-Organzuteilungsverordnung EDI
+Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+Fassung gemäss Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
 
-Art. 16
+7
 
 810.212.41
+Art. 15a12
+
+Medizin und Menschenwürde
+
+Zuteilung bei ungenügender Übereinstimmung
+der Gewebemerkmale
+
+Nieren sind in fünfter Priorität Patientinnen und Patienten nach Artikel 14 Absatz 1
+Buchstabe a, b oder d zuzuteilen, bei denen keine Übereinstimmung der Gewebemerkmale im Sinne von Artikel 14 Absatz 2 vorliegt.
+Art. 16
 
 Zuteilung bei gleicher Priorität
 
@@ -453,6 +560,18 @@ Zuteilung bei gleicher Priorität
 1 Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so sind die
 
 Bauchspeicheldrüse oder die Inseln wie folgt zuzuteilen:
+
+12
+
+8
+
+Eingefügt durch Ziff. I der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+
+Organzuteilungsverordnung EDI
+
+810.212.41
+
 a.
 
 an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
@@ -466,12 +585,7 @@ c.
 
 an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit;
 
-7
-
-810.212.41
 d.
-
-Medizin und Menschenwürde
 
 an vierter Stelle der Patientin oder dem Patienten, deren oder dessen Gewebemerkmale mit denjenigen der Spenderin oder des Spenders am besten
 übereinstimmen.
@@ -521,20 +635,19 @@ ist;
 b.
 
 an zweiter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
+9
+
+810.212.41
+
+Medizin und Menschenwürde
 
 2 Liegt bei mehreren Patientinnen und Patienten keine medizinische Dringlichkeit
 
 vor, so ist ein Dünndarm wie folgt zuzuteilen:
 a.
 
-8
-
 an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
 ist;
-
-Organzuteilungsverordnung EDI
-
-810.212.41
 
 b.
 
@@ -549,13 +662,12 @@ an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 Art. 22
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-9
+10
+
+Organzuteilungsverordnung EDI
 
 810.212.41
-
-Medizin und Menschenwürde
-
-Anhang 1
+Anhang 113
 (Art. 11)
 
 Punktesystem für die Zuteilung von Lebern
@@ -564,7 +676,8 @@ Punktesystem für die Zuteilung von Lebern
 Die für die Zuteilung von Lebern nach Artikel 11 relevanten Punkte sind
 nach dem Model for End-Stage Liver Disease (MELD) Scoring System
 gemäss Ziffer 3.6.4.1 der Organ Distribution Policy: Allocation of Livers in
-der Fassung vom 14. Dezember 20062 des United Network for Organ Sharing (UNOS) zu ermitteln.
+der Fassung vom 20. Juni 200814 des United Network for Organ Sharing
+(UNOS) zu ermitteln.
 
 2.
 
@@ -580,17 +693,26 @@ c. einer pulmonalen Hypertension;
 d. metabolischen Erkrankungen der Leber;
 e. einer länger dauernden oralen Antikoagulation.
 
-2
+3.
 
-Der Text der Organ Distribution Policy: Allocation of Livers kann beim BAG, Abteilung
-Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der
-Internetadresse http://www.bag.admin.ch/transplantation/ abgerufen werden.
+Die Nationale Zuteilungsstelle legt die Punktezahl nach Konsultation von
+Expertinnen und Experten auch für Patientinnen und Patienten unter 12 Jahren im Einzelfall fest.
 
-10
+13
+14
+
+Bereinigt gemäss Ziff. II der V der EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4469).
+Der Text der Organ Distribution Policy: Allocation of Livers kann beim Bundesamt für
+Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos
+eingesehen oder unter der Internetadresse http://www.bag.admin.ch/transplantation/
+abgerufen werden.
+
+11
 
 810.212.41
 
-Organzuteilungsverordnung EDI
+Medizin und Menschenwürde
 
 Anhang 2
 (Art. 15 und 19)
@@ -633,11 +755,11 @@ der Wartezeit zu berücksichtigen.
 Für die Ermittlung der besten Übereinstimmung der Gewebemerkmale nach
 Artikel 19 Absatz 2 ist das Kriterium der Wartezeit nicht zu berücksichtigen.
 
-11
+12
 
 810.212.41
 
-Medizin und Menschenwürde
+Organzuteilungsverordnung EDI
 
 Anhang 3
 (Art. 21 Abs. 2 Bst. b)
@@ -683,13 +805,19 @@ Dünndarm:
 – Kurzdarmsyndrom beim Kind oder angeborene Enteropathie mit
 Malabsorption
 
-12
+0
+1
+2
+3
+0
+1
+2
+3
 
-0
-1
-2
-3
-0
-1
-2
-3
+13
+
+810.212.41
+
+14
+
+Medizin und Menschenwürde
