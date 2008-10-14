@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20070101-fr-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20081015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20081015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Entré en vigueur pour la Suisse le 20 juillet 1972
 Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le
 30 décembre 1971
 
-(Etat le 9 janvier 2007)
+(Etat le 15 octobre 2008)
 
 Les Parties contractantes,
 désireuses d’accroître la sécurité des transports internationaux par route,
@@ -366,13 +366,12 @@ l’art. 14 de l’Accord.
 
 8
 
-0.741.621
-
 Transport international de marchandises dangereuses - Ac. européen
 
+0.741.621
 Annexes A et B4
 
-Champ d’application de l’accord le 24 juin 2004
+Champ d'application le 15 octobre 20085
 Etats parties
 
 Ratification
@@ -380,7 +379,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Allemagne
+Entrée en vigueur
+
+Albanie
+Allemagne*
 Autriche
 Azerbaïdjan
 Bélarus
@@ -396,6 +398,7 @@ Finlande
 France*
 Grèce
 Hongrie*
+Irlande
 Italie
 Kazakhstan
 Lettonie
@@ -403,89 +406,68 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Malte
 Maroc
 Moldova
+Monténégro
 Norvège
-Pays-Bas*
-Pologne
-Portugal
-République tchèque*
-Roumanie
-Royaume-Uni*
-Russie
+Pays-Bas* a
 
-1er décembre
-20 septembre
-28 septembre
+26 janvier
+2005 A
+1er décembre 1969
+20 septembre 1973
+28 septembre 2000 A
 5 avril
-25 août
-1er septembre
-12 mai
-19 avril
-23 novembre
-1er juillet
-22 novembre
-25 juin
-28 février
-2 février
-27 mai
-19 juillet
-3 juin
-26 juillet
-11 avril
-12 décembre
-7 décembre
-21 juillet
-18 avril
-11 mai
-14 juillet
-5 février
-1er novembre
-6 mai
-29 décembre
-2 juin
-8 juin
-29 juin
-28 avril
-
-4
-
-Entrée en vigueur
-
-1969
-1973
-2000 A
 1993 A
+25 août
 1960
-1993 S
+1er septembre 1993 S
+12 mai
 1995 A
+19 avril
 2004 A
-1992 S
+23 novembre 1992 S
+1er juillet
 1981 A
-1972 A
+22 novembre 1972 A
+25 juin
 1996 A
+28 février
 1979 A
+2 février
 1960
+27 mai
 1988 A
+19 juillet
 1979 A
+12 octobre
+2006 A
+3 juin
 1963
+26 juillet
 2001 A
+11 avril
 1996 A
-1994 A
-1995 A
+12 décembre 1994 A
+7 décembre 1995 A
+21 juillet
 1970
+18 avril
 1997 S
+8 mai
+2007 A
+11 mai
 2001 A
+14 juillet
 1998 A
+23 octobre
+2006 S
+5 février
 1976 A
-1963
-1975 A
-1967 A
-1993 S
-1994 A
-1968
-1994 A
+1er novembre 1963
 
+26 février
 1er janvier
 20 octobre
 28 octobre
@@ -502,6 +484,7 @@ Entrée en vigueur
 29 janvier
 27 juin
 19 août
+12 novembre
 29 janvier
 26 août
 11 mai
@@ -509,17 +492,18 @@ Entrée en vigueur
 7 janvier
 21 août
 17 septembre
+8 juin
 11 juin
 14 août
+3 juin
 5 mars
 29 janvier
-6 juin
-29 janvier
-1er janvier
-8 juillet
-29 juillet
-28 mai
 
+4
+
+5
+
+2005
 1970
 1973
 2000
@@ -536,6 +520,7 @@ Entrée en vigueur
 1968
 1988
 1979
+2006
 1968
 2001
 1996
@@ -543,16 +528,12 @@ Entrée en vigueur
 1996
 1970
 1991
+2007
 2001
 1998
+2006
 1976
 1968
-1975
-1968
-1993
-1994
-1968
-1994
 
 Les annexes A et B et leurs modifications ne sont plus publiées au RO, ni dans le présent
 recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications
@@ -560,6 +541,8 @@ fédérales, 3003 Berne (voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
 1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
 1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201,
 2007 69).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 9
 
@@ -574,45 +557,82 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Serbie-et-Monténégro
+Pologne
+Portugal
+République tchèque*
+Roumanie
+Royaume-Uni
+Russie
+Serbie
 Slovaquie*
 Slovénie
 Suède
 Suisse
+Tunisie
 Ukraine
 
+6 mai
+29 décembre
+2 juin
+8 juin
+29 juin
+28 avril
 12 mars
 28 mai
 6 juillet
 1er mars
 20 juin
+3 septembre
 1er mai
 
 *
+
+a
 
 10
 
 Entrée en vigueur
 
+1975 A
+1967 A
+1993 S
+1994 A
+1968
+1994 A
 2001 S
 1993 S
 1992 S
 1974 A
 1972
+2008 A
 2000 A
 
+6 juin
+29 janvier
+1er janvier
+8 juillet
+29 juillet
+28 mai
 27 avril
 1er janvier
 25 juin
 1er avril
 20 juillet
+3 octobre
 1er juin
 
+1975
+1968
+1993
+1994
+1968
+1994
 1992
 1993
 1991
 1974
 1972
+2008
 2000
 
 Réserves et déclarations.
@@ -620,3 +640,4 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe
