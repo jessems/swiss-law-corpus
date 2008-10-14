@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20070701-it-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20081015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente il trapianto di organi, tessuti e cellule umani
 (Ordinanza sui trapianti)
-del 16 marzo 2007 (Stato 1° luglio 2007)
+del 16 marzo 2007 (Stato 15 ottobre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 8 capoverso 8, 9 capoverso 2, 10 capoverso 3,
@@ -51,10 +51,10 @@ a.
 
 dagli articoli 2, 19, 26–33, 37–44, 48, 49 e 56;
 
-b.
+b.2
 
-inoltre dagli articoli 13 e 14 capoversi 2 e 3, qualora gli organi, i tessuti o le
-cellule siano preparati prima del trapianto.
+inoltre dagli articoli 13, 14 capoversi 2 e 3 e 15a, qualora gli organi, i tessuti
+o le cellule siano preparati prima del trapianto.
 
 3 La
 
@@ -66,6 +66,9 @@ articoli 3–12.
 RU 2007 1961
 1
 RS 810.21
+2
+Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4461).
 
 1
 
@@ -336,7 +339,7 @@ Copertura assicurativa
 1 Chi preleva organi, tessuti o cellule da una persona vivente deve accertarsi che la
 
 stessa abbia concluso un contratto di assicurazione in virtù della legge federale del
-2 aprile 19082 sul contratto d’assicurazione, a copertura, durante almeno 12 mesi dal
+2 aprile 19083 sul contratto d’assicurazione, a copertura, durante almeno 12 mesi dal
 prelievo, dei rischi di morte e invalidità che potrebbero insorgere in questo periodo
 in conseguenza del prelievo.
 2 In caso di morte la prestazione assicurativa ammonta a 250 000 franchi. Ne hanno
@@ -344,7 +347,7 @@ in conseguenza del prelievo.
 diritto i superstiti.
 3 In caso di invalidità dev’essere assicurata una somma di 250 000 franchi. La pre-
 
-stazione assicurativa si calcola secondo le disposizioni sulle indennità per menomazione dell’integrità di cui all’allegato 3 dell’ordinanza del 20 dicembre 19823
+stazione assicurativa si calcola secondo le disposizioni sulle indennità per menomazione dell’integrità di cui all’allegato 3 dell’ordinanza del 20 dicembre 19824
 sull’assicurazione contro gli infortuni.
 Art. 12
 
@@ -354,8 +357,8 @@ Sono considerate altre spese secondo l’articolo 14 capoverso 2 lettera b della
 sui trapianti tutte le spese debitamente comprovate che il prelievo di organi, tessuti o
 cellule comporta per il donatore, segnatamente:
 
-2
 3
+4
 
 a.
 
@@ -409,6 +412,9 @@ in caso di esito reattivo dei test, dall’allegato 5 numero 6.
 
 Sezione 2: Obblighi di notifica
 Art. 15
+
+Prelievo di organi, tessuti e cellule5
+
 La notifica concernente il prelievo di organi, tessuti o cellule, rispettivamente il
 trapianto di tessuti o cellule deve aver luogo ogni volta entro la fine di aprile per
 l’anno civile precedente e deve indicare:
@@ -428,15 +434,33 @@ d.
 
 il tipo di cellule trapiantate e il numero dei trapianti di cellule.
 
+Art. 15a6
+
+Conservazione di cellule staminali del sangue del cordone
+ombelicale destinate a un trapianto autogeno
+
+Chi intende conservare cellule staminali del sangue del cordone ombelicale destinate
+a un trapianto autogeno deve annunciarlo all’Ufficio federale della sanità pubblica
+(UFSP) prima dell’inizio della conservazione.
+
+5
+6
+
+6
+
+Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+
+810.211
+
+O sui trapianti
+
 Sezione 3: Obbligo d’autorizzazione e condizioni d’autorizzazione
 Art. 16
 
 Trapianto di organi
 
 L’autorizzazione per un trapianto di organi è rilasciata se:
-
-6
-
 a.
 
 la struttura dispone di un responsabile tecnico con le conoscenze specifiche e
@@ -447,10 +471,6 @@ b.
 
 vi sono persone dei settori specifici richiesti di cui all’allegato 6 numero 1
 nonché personale medico;
-
-810.211
-
-O sui trapianti
 
 c.
 
@@ -497,6 +517,13 @@ sui trapianti
 L’autorizzazione per l’importazione e l’esportazione di tessuti o cellule nonché di
 organi, la cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui
 trapianti è rilasciata se:
+
+7
+
+810.211
+
+Medicina e dignità umana
+
 a.
 
 la struttura dispone di un responsabile tecnico con le conoscenze specifiche e
@@ -513,14 +540,7 @@ Impiego di organi, tessuti o cellule geneticamente modificati
 
 1 Chi, nell’ambito di un trattamento standard, intende trapiantare o consegnare a
 
-terzi organi, tessuti o cellule geneticamente modificati, necessita di un’autorizzazione dell’Ufficio federale della sanità pubblica (UFSP).
-
-7
-
-810.211
-
-Medicina e dignità umana
-
+terzi organi, tessuti o cellule geneticamente modificati, necessita di un’autorizzazione dell’UFSP.7
 2 L’autorizzazione è rilasciata se:
 
 a.
@@ -546,6 +566,10 @@ Obblighi dei centri di trapianto
 precedente ogni volta entro la fine di giugno e trasmetterli all’UFSP.
 2 I risultati devono contenere segnatamente:
 
+7
+
+8
+
 a.
 
 il tipo e il numero di primi trapianti e di ritrapianti nonché i tassi di ritrapianto;
@@ -557,11 +581,29 @@ dodici mesi, dopodichè annualmente;
 
 c.
 
-importanti conoscenze riguardanti gli effetti e gli effetti secondari della terapia immunosoppressiva, dell’incidenza dei tumori e dell’influsso della compatibilità delle caratteristiche istologiche sulla funzione degli organi;
+i tassi di sopravvivenza degli organi dopo un mese, dopo sei mesi e dopo
+dodici mesi, dopodichè annualmente;
 
 d.
 
-tutti i dati ulteriori rilevati dai centri di trapianto nell’ambito di studi internazionali o registri nonché le relative valutazioni.
+importanti conoscenze riguardanti gli effetti e gli effetti secondari della terapia immunosoppressiva e dell’influsso della compatibilità delle caratteristiche tissutali sulla funzione degli organi;
+
+Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4461).
+
+810.211
+
+O sui trapianti
+
+e.
+
+il numero di pazienti colpiti da malattie cancerogene dopo il trapianto, il tipo
+di malattia cancerogena e il tempo trascorso fra il trapianto e l’insorgere
+della malattia cancerogena;
+
+f.
+
+tutti i dati ulteriori rilevati dai centri di trapianto nell’ambito di studi nazionali e internazionali o registri nonché le relative valutazioni.8
 
 3 Il Dipartimento federale dell’interno può:
 
@@ -576,9 +618,6 @@ prescrivere che i centri di trapianto trasmettano all’UFSP ulteriori dati, qua
 4 Il centro di trapianto che sospende temporaneamente o durevolmente un program-
 
 ma di trapianto deve:
-
-8
-
 a.
 
 prendere senza indugio le misure necessarie affinché i trapianti possano aver
@@ -587,10 +626,6 @@ luogo, per i pazienti che lo desiderino, in un altro centro;
 b.
 
 informarne i pazienti interessati nonché il servizio nazionale di attribuzione.
-
-810.211
-
-O sui trapianti
 
 Art. 21
 
@@ -627,6 +662,9 @@ organi in virtù della legislazione del Paese di provenienza o di destinazione.
 2 Egli notifica annualmente all’UFSP, entro la fine di aprile, i seguenti dati per
 
 l’anno civile precedente:
+
+8
+
 a.
 
 il tipo e il numero di tessuti o organi importati o esportati;
@@ -638,6 +676,14 @@ il tipo di cellule importate o esportate e il loro numero in unità d’applicaz
 c.
 
 il Paese rispettivamente di provenienza o di destinazione.
+Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4461).
+
+9
+
+810.211
+
+Medicina e dignità umana
 
 Sezione 5: Obblighi di diligenza
 Art. 23
@@ -663,12 +709,6 @@ mediante metodi idonei.
 2 La comunicazione dev’essere correlata all’offerta di una consulenza e di un’assis-
 
 tenza idonee.
-9
-
-810.211
-
-Medicina e dignità umana
-
 3 Il donatore può rinunciare alla comunicazione di un esito reattivo dei test soltanto
 
 se non presenta rischi di infezione per altre persone.
@@ -687,12 +727,23 @@ Applicabilità della legislazione in materia di agenti terapeutici
 
 1 Gli articoli 6, 7, 8 capoverso 1, 9–12, 20–23, 25, nonché 26a dell’ordinanza del
 
-17 ottobre 20014 sulle sperimentazioni cliniche con agenti terapeutici (OClin) sono
+17 ottobre 20019 sulle sperimentazioni cliniche con agenti terapeutici (OClin) sono
 applicabili.
 2 Nel quadro delle sperimentazioni cliniche di trapianti di organi, tessuti o cellule,
 
 gli obblighi di cui agli articoli 12 e 20–23 OClin nei confronti dell’Istituto svizzero
 degli agenti terapeutici si applicano nei confronti dell’UFSP.
+
+9
+
+10
+
+RS 812.214.2
+
+810.211
+
+O sui trapianti
+
 Art. 27
 
 Direttive della Buona prassi clinica
@@ -715,11 +766,6 @@ Documenti
 1 Ciascuna notifica di una sperimentazione clinica dev’essere corredata di documenti
 
 completi. Gli stessi includono:
-
-4
-
-10
-
 a.
 
 la documentazione secondo le direttive della Buona prassi clinica (all. 1
@@ -728,12 +774,6 @@ n. 2);
 b.
 
 il preavviso favorevole della commissione d’etica competente nonché ulteriori documenti approvati dalla medesima.
-
-RS 812.214.2
-
-810.211
-
-O sui trapianti
 
 2 Se il promotore o lo sperimentatore delega taluni compiti a un’organizzazione di
 
@@ -759,6 +799,13 @@ Art. 31
 1 Chi intende eseguire sperimentazioni cliniche di trapianti con organi, tessuti o
 
 cellule geneticamente modificati necessita di un’autorizzazione dell’UFSP.
+
+11
+
+810.211
+
+Medicina e dignità umana
+
 2 L’autorizzazione è rilasciata se:
 
 a.
@@ -791,13 +838,6 @@ l’articolo 29.
 
 zione dopo l’inizio della sperimentazione clinica, lo sperimentatore deve chiedere il
 parere della commissione d’etica competente.
-
-11
-
-810.211
-
-Medicina e dignità umana
-
 3 Sono considerate essenziali segnatamente le modifiche che:
 
 a.
@@ -809,7 +849,6 @@ b.
 influiscono sugli altri dati e documenti valutati dalla commissione d’etica;
 
 4 L’UFSP esamina le modifiche di cui al capoverso 2 entro 30 giorni dacché ne ha
-
 ricevuto notifica. Se non vi sono opposizioni o se le stesse hanno potuto essere
 risolte l’UFSP dà il suo assenso all’esecuzione della sperimentazione secondo il
 protocollo modificato.
@@ -825,6 +864,13 @@ Ispezioni e misure amministrative
 
 tutti i documenti e ai dati concernenti una sperimentazione clinica. Esso può affidare
 l’esecuzione di ispezioni ai Cantoni o a terzi.
+
+12
+
+810.211
+
+O sui trapianti
+
 2 L’UFSP
 
 può sospendere la sperimentazione clinica, vincolarne l’esecuzione a
@@ -856,15 +902,9 @@ L’autorizzazione per il trapianto di tessuti o cellule provenienti da embrioni
 rilasciata se:
 a.
 
-12
-
 la struttura dispone di un responsabile tecnico con le conoscenze specifiche e
 l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo
 campo d’attività e risponde della qualità;
-
-810.211
-
-O sui trapianti
 
 b.
 
@@ -900,8 +940,12 @@ a.
 
 allo scopo e alle modalità d’impiego dei tessuti o delle cellule provenienti
 dall’embrione soprannumerario;
+13
 
+810.211
 b.
+
+Medicina e dignità umana
 
 agli esami diagnostici eseguiti su di essa o sull’embrione soprannumerario a
 tutela del ricevente.
@@ -919,29 +963,19 @@ Domanda
 2 Per il trapianto di organi, tessuti o cellule geneticamente modificati nell’ambito di
 
 una sperimentazione clinica devono essere presentati:
-
-5
-
 a.
 
 i documenti di cui all’articolo 29;
 
 b.
 
-i dati concernenti i rischi che essi comportano per gli esseri umani, gli animali e l’ambiente, incluse le analisi dei rischi eseguite a norma dell’ordinanza del 25 agosto 19995 sull’impiego confinato o nell’ambito di una procedura estera concernente l’utilizzazione di microrganismi in ambienti confinati;
+i dati concernenti i rischi che essi comportano per gli esseri umani, gli animali e l’ambiente, incluse le analisi dei rischi eseguite a norma dell’ordinanza del 25 agosto 199910 sull’impiego confinato o nell’ambito di una procedura estera concernente l’utilizzazione di microrganismi in ambienti confinati;
 
 c.
 
 una valutazione del rischio insito nel trapianto per gli esseri umani, gli animali e l’ambiente;
 
-RS 814.912
-
-13
-
-810.211
 d.
-
-Medicina e dignità umana
 
 una descrizione delle misure di sicurezza necessarie per la protezione degli
 esseri umani, degli animali e dell’ambiente, segnatamente al fine di impedire
@@ -976,16 +1010,25 @@ standard devono essere presentati:
 
 a.
 
+10
+
+14
+
 una documentazione scientifica contenente i risultati delle sperimentazioni
 cliniche e precliniche;
 
-b.
+RS 814.912
 
-i documenti e i moduli concernenti l’informazione e il consenso della donna
-donatrice o della coppia interessata.
+810.211
+
+O sui trapianti
+
+b.
 
 Art. 38
 
+i documenti e i moduli concernenti l’informazione e il consenso della donna
+donatrice o della coppia interessata.
 Valutazione scientifica di domande d’autorizzazione
 
 1 L’UFSP può, per la valutazione scientifica di domande di autorizzazione, ricorrere
@@ -1015,13 +1058,6 @@ Ispezione
 
 rilascio di un’autorizzazione. Può rinunciare a un’ispezione qualora sia provato
 altrimenti che le condizioni d’autorizzazione sono adempiute.
-
-14
-
-810.211
-
-O sui trapianti
-
 2 L’UFSP può eseguire in ogni momento altre ispezioni. Può affidare l’esecuzione
 
 delle ispezioni ai Cantoni o a terzi.
@@ -1052,7 +1088,12 @@ c.
 
 lo esigono nuove informazioni sull’innocuità o sulla base scientifica.
 
+15
+
+810.211
 Art. 43
+
+Medicina e dignità umana
 
 Pubblicazione
 
@@ -1087,13 +1128,6 @@ Definizione e garanzia di procedimenti
 
 niscano segnatamente i seguenti procedimenti e ne garantiscano lo svolgimento
 24 ore su 24:
-
-15
-
-810.211
-
-Medicina e dignità umana
-
 a.
 
 individuazione e assistenza di possibili donatori di organi, tessuti o cellule
@@ -1119,6 +1153,9 @@ Compiti nei centri di trapianto
 1 La persona competente del coordinamento locale deve assicurare l’avvio e il coor-
 
 dinamento corretti dei seguenti procedimenti nel centro di trapianto interessato:
+
+16
+
 a.
 
 notifica dei pazienti che devono essere iscritti nella lista d’attesa o cancellati
@@ -1131,6 +1168,10 @@ individuazione e assistenza di possibili donatori di organi, tessuti o cellule;
 c.
 
 accertamento della morte;
+
+810.211
+
+O sui trapianti
 
 d.
 
@@ -1190,12 +1231,6 @@ prelievo.
 2 Essa è altresì competente della garanzia della qualità e del controllo dei procedi-
 
 menti di cui al capoverso 1.
-16
-
-810.211
-
-O sui trapianti
-
 3 Collabora con il servizio nazionale di attribuzione, i centri di trapianto nonché con
 
 le banche dei tessuti e delle cellule.
@@ -1213,8 +1248,18 @@ necessitano per adempiere i compiti loro attribuiti dalla legge sui trapianti.
 organizzazioni internazionali.
 3 Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati, sono
 
-retti dalla legge federale del 19 giugno 19926 sulla protezione dei dati.
+retti dalla legge federale del 19 giugno 199211 sulla protezione dei dati.
+
+11
+
+RS 235.1
+
+17
+
+810.211
 Art. 49
+
+Medicina e dignità umana
 
 Sicurezza dei dati
 
@@ -1222,7 +1267,7 @@ I servizi incaricati dell’esecuzione prendono le misure organizzative e tecnic
 necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati
 personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i
 necessari regolamenti per il trattamento dei dati secondo l’ordinanza del 14 giugno
-19937 relativa alla legge federale sulla protezione dei dati.
+199312 relativa alla legge federale sulla protezione dei dati.
 
 Sezione 3: Registro delle cellule staminali
 Art. 50
@@ -1247,18 +1292,7 @@ ricerca di cellule staminali del sangue compatibili con i tessuti di un paziente
 sangue e assicura le cure successive dello stato di salute del donatore.
 3 Adempie i suoi compiti secondo le direttive di cui all’allegato 1 numero 3.
 
-6
-7
-
-RS 235.1
-RS 235.11
-
-17
-
-810.211
 Art. 52
-
-Medicina e dignità umana
 
 Obbligo di notifica
 
@@ -1266,6 +1300,10 @@ Obbligo di notifica
 
 tali dati alla Fondazione.
 2 La notifica ha luogo in forma pseudonimizzata e include segnatamente:
+
+12
+
+18
 
 a.
 
@@ -1287,6 +1325,12 @@ e.
 
 le caratteristiche dei tessuti.
 
+RS 235.11
+
+810.211
+
+O sui trapianti
+
 Capitolo 9: Disposizioni finali
 Art. 53
 
@@ -1298,7 +1342,7 @@ Art. 54
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 19968 concernente il controllo degli espianti è abrogata.
+L’ordinanza del 26 giugno 199613 concernente il controllo degli espianti è abrogata.
 Art. 55
 
 Modifica del diritto vigente
@@ -1312,30 +1356,31 @@ Disposizioni transitorie
 
 dell’entrata in vigore della presente ordinanza, possono essere proseguite fino alla
 seguente modifica essenziale del protocollo delle sperimentazioni o fino alla scadenza dell’autorizzazione, ma al più tardi fino al 1° luglio 2012, secondo le disposizioni
-dell’ordinanza del 26 giugno 19969 concernente il controllo degli espianti.
-2 Chi, al momento dell’entrata in vigore della presente ordinanza, ha già notificato o
+dell’ordinanza del 26 giugno 199614 concernente il controllo degli espianti.
+2 ...15
 
-iniziato una sperimentazione clinica di trapianti di tessuti o cellule provenienti da
-embrioni o feti, deve presentare all’UFSP la domanda per il rilascio dell’autorizzazione entro il 31 dicembre 2007. Può proseguire la sperimentazione clinica fino
-alla decisione dell’UFSP.
+Art. 56a16
 
-8
-9
+Disposizione transitoria della modifica del 10 settembre 2008
 
-18
-
-[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
-[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
-
-810.211
-
-O sui trapianti
-
+Chi, al momento dell’entrata in vigore della modifica del 10 settembre 2008 della
+presente ordinanza, conserva cellule staminali del sangue del cordone ombelicale
+destinate a un trapianto autogeno deve annunciarlo all’UFSP entro il 15 prile 2009.
 Art. 57
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
+
+13
+14
+15
+16
+
+[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
+[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
+Abrogato dal n. I dell'O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4461).
+Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
 
 19
 
@@ -1351,23 +1396,23 @@ Direttive
 
 Direttive medico-etiche dell’Accademia svizzera delle scienze mediche
 concernenti l’accertamento della morte nel contesto del trapianto di organi,
-nella versione del 24 maggio 200510.
+nella versione del 24 maggio 200517.
 
 2.
 
 Direttive della Buona prassi clinica della Conferenza internazionale di
-armonizzazione, nella versione del 10 giugno 199611 (Direttive ICH).
+armonizzazione, nella versione del 10 giugno 199618 (Direttive ICH).
 
 3.
 
 Direttive della World Marrow Donor Association nella versione del
-15 dicembre 200512.
+15 dicembre 200519.
 
-10
+17
 
-11
+18
 
-12
+19
 
 20
 
@@ -1391,10 +1436,10 @@ Allegato 2
 Norme internazionali concernenti la sicurezza e la garanzia
 della qualità nell’impiego di organi, tessuti e cellule
 La guida del Consiglio d’Europa concernente la sicurezza e la garanzia della qualità
-di organi, tessuti e cellule nella versione di gennaio 200713 è applicabile come
+di organi, tessuti e cellule nella versione di gennaio 200720 è applicabile come
 segue:
 
-13
+20
 
 1.
 
@@ -1419,36 +1464,39 @@ lingue francese o inglese.
 
 Medicina e dignità umana
 
-Allegato 3
+Allegato 321
 (art. 14 cpv. 2)
 
 Norme internazionali della Buona prassi di fabbricazione
 Quali norme della Buona prassi di fabbricazione (Good Manufacturing Practice;
 GMP) sono applicabili le seguenti disposizioni:
 
-14
+21
+22
 
-15
+23
 
-16
+24
 
 22
 
 1.
 
-Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200314, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
+Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200322, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
 
 2.
 
 Guida per la Buona prassi di fabbricazione, medicinali per uso umano e
 medicamenti per uso veterinario della Commissione europea (EudraLex,
-volume 4)15;
+volume 4)23;
 
 3.
 
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197016 per il riconoscimento reciproco delle ispezioni concernenti la fabbricazione dei prodotti farmaceutici, nella versione
-del 1° agosto 2006.
+Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197024 per il riconoscimento reciproco delle ispezioni
+concernenti la fabbricazione dei prodotti farmaceutici, nella versione del settembre 2007.
 
+Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4461).
 GUCE n. L 262 del 14.10.2003, pag. 22. Il testo della direttiva può essere ottenuto dietro
 fattura presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, visionato
 gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
@@ -1457,46 +1505,46 @@ Medicinal Products for Human and Veterinary Use – Good Manufacturing Practices
 (2006)» può essere ottenuta dietro fattura presso l’Ufficio federale della sanità pubblica,
 Divisione biomedicina, 3003 Berna, visionata gratuitamente o richiamata sul sito Internet
 www.bag.admin.ch/transplantation/.
-RS 0.812.101. Il testo di questi principi e di queste direttrici possono essere ottenuti dietro
-fattura presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, visionati
-gratuitamente o richiamati sul sito Internet www.bag.admin.ch/transplantation/.
+RS 0.812.101. Il testo di questi principi e di queste direttrici può essere ottenuto dietro
+fattura presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna,
+visionato gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
 
 O sui trapianti
 
 810.211
-Allegato 4
+Allegato 425
 (art. 14 cpv. 3)
 
-Norme internazionali concernenti l’utilizzazione di
-cellule staminali del sangue
-Quali norme per l’impiego di cellule staminali del sangue sono applicabili le seguenti disposizioni:
+Norme internazionali concernenti l’utilizzazione
+di cellule staminali del sangue
+Quali norme per l’impiego di cellule staminali del sangue sono applicabili le
+seguenti disposizioni:
 
-17
+25
+26
 
-18
+27
 
 1.
 
-norme concernenti il prelievo, il test, la preparazione e il trapianto di cellule
-staminali ematopoietiche (JACIE Standard), seconda pubblicazione nella
-versione di giugno 2003, adeguata in gennaio 200517;
+norme concernenti il prelievo, la preparazione e il trapianto di cellule staminali ematopoietiche, terza versione del 19 febbraio 200726;
 
 2.
 
 norme internazionali concernenti il prelievo, la preparazione, l’analisi, la
-conservazione, la selezione e la consegna di sangue del cordone ombelicale
-(NETCORD/FACT Standard), seconda pubblicazione nella versione del
-200218.
+conservazione, la selezione e la consegna di sangue del cordone ombelicale,
+terza versione del dicembre 200627.
 
-Il testo degli JACIE Standard («Standards for Hematopoietic Progenitor Cell Collection,
-Processing and Transplantation») può essere ottenuto dietro fattura presso l’Ufficio
-federale della sanità pubblica, Divisione biomedicina, 3003 Berna e richiamato
-gratuitamente dal sito Internet www.bag.admin.ch/transplantation/.
-Il testo degli NETCORD/FACT Standards («International Standards for Cord Blood
-Collection, Processing, Testing, Banking, Selection and Release, Foundation for the
-Accreditation of Cellular Therapy») può essere ottenuto dietro fattura presso l’Ufficio
-federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamato
-gratuitamente dal sito Internet www.bag.admin.ch/transplantation/.
+Nuovo testo giusta il n. II cpv. 2 dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4461).
+Il testo dei «FACT-JACIE International Standards for Cellular Therapy Product
+Collection, Processing, and Administration» può essere ottenuto dietro fattura presso
+l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna, visionato
+gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
+Il testo dei «NetCord FACT International Standards for Cord Blood Collection,
+Processing, Testing, Banking, Selection and Release » può essere ottenuto dietro fattura
+presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna,
+visionato gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
 
 23
 
@@ -1504,7 +1552,7 @@ gratuitamente dal sito Internet www.bag.admin.ch/transplantation/.
 
 Medicina e dignità umana
 
-Allegato 5
+Allegato 528
 (art. 14 cpv. 3, 23 cpv. 2)
 
 Valutazione dell’idoneità alla donazione, esclusione dalla
@@ -1536,10 +1584,23 @@ una tale malattia, il sospetto di un’infezione con il virus della rabbia o
 con un’altra malattia degenerativa del sistema nervoso centrale di origine sconosciuta;
 c. con neoplasie maligne, indipendentemente dalla loro localizzazione, ad
 eccezione di singoli tumori primari del sistema nervoso centrale che
-non danno metastasi, del carcinoma primario baso cellulare della cute e
+non danno metastasi, del carcinoma primario basocellulare della cute e
 del carcinoma in situ del collo dell’utero. È possibile prescindere da
-un’esclusione nel caso di persone in fase di remissione da almeno 5
-anni.
+un’esclusione:
+1. nel caso di persone in fase di remissione da almeno cinque anni;
+2. nel caso di donatori di cornea che soffrono di affezioni maligne,
+purché non si tratti di persone affette da retinoblastoma, da neoplasie ematologiche o da tumori maligni del fondo dell’occhio.
+
+28
+
+24
+
+Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4461).
+
+O sui trapianti
+
+810.211
 
 3
 
@@ -1557,12 +1618,6 @@ Il campione di sangue necessario per l’esecuzione dei test è prelevato, se
 possibile, prima di una trasfusione o di una emodiluizione. Se il campione di
 sangue è prelevato successivamente, tale circostanza dev’essere considerata
 nella valutazione dei risultati dei test sierologici.
-
-24
-
-O sui trapianti
-
-810.211
 
 3.3
 
@@ -1582,10 +1637,10 @@ in ogni caso.
 Mediante i test sono determinati:
 a. gli anticorpi contro l’HIV 1 e l’HIV 2 per i donatori di organi, tessuti o
 cellule;
-b. il genoma virale HIV 1 e HIV 2, mediante una tecnica appropriata di
-amplificazione degli acidi nucleici per i donatori di tessuti o cellule, ad
-eccezione delle isole di Langerhans trapiantate direttamente, nonché per
-i donatori viventi di organi;
+abis. l’antigene p24 dell’HIV 1 per i donatori di tessuti o cellule, ad
+eccezione delle isole di Langerhans trapiantate direttamente;
+b. il genoma virale HIV 1 e HIV 2 mediante una tecnica appropriata di
+amplificazione degli acidi nucleici per i donatori viventi di organi;
 c. l’antigene di superficie dell’HBV (HBsAg) e gli anticorpi anti-HBc per
 i donatori di organi, tessuti o cellule;
 d. gli anticorpi contro l’HCV per i donatori di organi, tessuti o cellule;
@@ -1610,6 +1665,12 @@ d. toxoplasma gondii;
 e. virus herpes-simplex;
 f. virus herpes-zoster.
 
+25
+
+810.211
+
+Medicina e dignità umana
+
 5
 
 Requisiti dei test su tessuti e cellule
@@ -1623,16 +1684,23 @@ cellule.
 5.2
 
 In caso di persone viventi, i campioni necessari per l’esecuzione dei test
-devono essere prelevati al momento del prelievo oppure al massimo sette
-giorni prima o dopo lo stesso. Un ulteriore campione deve essere prelevato
-ed esaminato dopo sei mesi, qualora non possa essere provato che tutti gli
-agenti patogeni sono stati inattivati. I tessuti e le cellule possono essere trapiantati soltanto se l’esito del secondo test non esclude il trapianto.
+devono essere prelevati al momento del prelievo dei tessuti o delle cellule
+oppure al massimo sette giorni prima o dopo lo stesso.
 
-25
+5.2.1
 
-810.211
+180 giorni dopo il primo prelievo di campioni deve esserne effettuato un
+secondo, da sottoporre a esame sierologico secondo il numero 4.2 lettere a, c
+e d. I tessuti e le cellule possono essere trapiantati soltanto se l’esito del
+secondo test non esclude il trapianto.
 
-Medicina e dignità umana
+5.2.2
+
+Si può rinunciare al secondo test di cui al numero 5.2.1 se:
+a. i virus HIV 1 e HIV 2 nonché HBV e HCV sono stati determinati, oltre
+che dai test sierologici, anche mediante una tecnica appropriata di
+amplificazione degli acidi nucleici; o
+b. è applicato un procedimento per eliminare o inattivare gli agenti patogeni, convalidato per i virus in questione.
 
 6
 
@@ -1676,8 +1744,18 @@ In caso di esito reattivo del test all’HBV, gli organi e le isole di Langerhan
 possono essere trapiantati se:
 a. il test eseguito sul donatore e sul ricevente ha esito positivo all’antigene
 di superficie del virus dell’HBV (HBsAg);
-b. il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc; o
-c. il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc e per il rilevamento degli antigeni di superficie dell’HBV
+
+26
+
+810.211
+
+O sui trapianti
+
+b.
+c.
+
+il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc; o
+il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc e per il rilevamento degli antigeni di superficie dell’HBV
 (HBsAg) e il ricevente è risultato positivo al test per il rilevamento di
 antigeni di superficie dell’HBV (HBsAg).
 
@@ -1693,16 +1771,7 @@ b. il donatore vivente e il ricevente sono risultati positivi o negativi al test
 per il rilevamento di anticorpi anti-HCV e su entrambi sia stata provata
 la presenza di acido ribonucleico dell’HCV mediante una tecnica
 appropriata di amplificazione degli acidi nucleici;
-
-26
-
-810.211
-
-O sui trapianti
-
-c.
-
-il donatore vivente è risultato positivo al test per il rilevamento di anticorpi anti-HCV e sul donatore vivente non è stata provata la presenza di
+c. il donatore vivente è risultato positivo al test per il rilevamento di anticorpi anti-HCV e sul donatore vivente non è stata provata la presenza di
 acido ribonucleico dell’HCV mediante una tecnica appropriata di
 amplificazione degli acidi nucleici e il ricevente:
 1. è risultato positivo al test per il rilevamento di anticorpi anti-HCV,
@@ -1834,29 +1903,29 @@ Allegato 7
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 17 ottobre 200119 sull’autorizzazione dei medicamenti
+1. Ordinanza del 17 ottobre 200129 sull’autorizzazione dei medicamenti
 Art. 1
-...
+…
 Art. 48a
-...
+…
 
-2. Ordinanza del 17 ottobre 200120 sui medicamenti
+2. Ordinanza del 17 ottobre 200130 sui medicamenti
 Art. 1 cpv. 1bis e 1ter
-...
+…
 Art. 44d
-...
+…
 Art. 19 rubrica
-...
+…
 Art. 19a
-...
+…
 
-3. Ordinanza del 17 ottobre 200121 sulla pubblicità dei medicamenti
+3. Ordinanza del 17 ottobre 200131 sulla pubblicità dei medicamenti
 Art. 1 rubrica e cpv. 1bis
-...
+…
 
-19
-20
-21
+29
+30
+31
 
 30
 
@@ -1868,12 +1937,12 @@ O sui trapianti
 
 810.211
 
-4. Ordinanza del 17 ottobre 200122 sulle sperimentazioni cliniche con
+4. Ordinanza del 17 ottobre 200132 sulle sperimentazioni cliniche con
 agenti terapeutici
 Art. 2 cpv. 1bis
-...
+…
 
-22
+32
 
 RS 812.214.2. La modifica qui appresso é inserita nell’O menzionata.
 
