@@ -4,8 +4,8 @@ sr: "810.215.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/284"
 title: "Ordinanza del 16 marzo 2007 sugli emolumenti per l'esecuzione da parte delle autorità federali della legislazione in materia di trapianti (Ordinanza sugli emolumenti in materia di trapianti)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/284/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-284-20070701-it-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/284/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-284-20081015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sugli emolumenti per l’esecuzione da parte delle autorità
 federali della legislazione in materia di trapianti
 (Ordinanza sugli emolumenti in materia di trapianti)
-del 16 marzo 2007 (Stato 1° luglio 2007)
+del 16 marzo 2007 (Stato 15 ottobre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 67 capoverso 2 della legge dell’8 ottobre 20041 sui trapianti,
@@ -95,10 +95,10 @@ RS 172.041.1
 Ordinanza sugli emolumenti in materia di trapianti
 
 810.215.7
-Allegato
+Allegato5
 (art. 3 cpv. 1)
 
-I. Emolumenti secondo l’ordinanza del 16 marzo 20075 sui trapianti
+I. Emolumenti secondo l’ordinanza del 16 marzo 20076 sui trapianti
 Franchi
 
 1
@@ -107,16 +107,16 @@ Rilascio o rinnovo di un’autorizzazione per:
 
 1.1
 
-i centri di trapianto di cui all’articolo 16 (secondo
-il tipo e il numero dei programmi di trapianto)
+i centri di trapianto di cui all’articolo 16 (secondo il tipo
+e il numero dei programmi di trapianto)
 
-10 000–30 000
+5 000–30 000
 
 1.2
 
 la conservazione di tessuti o cellule, secondo l’articolo 17
 
-5 000–20 000
+500–20 000
 
 1.3
 
@@ -129,17 +129,13 @@ disciplinata dagli articoli 16–23 della legge sui trapianti.
 1.4
 
 l’impiego di organi, tessuti e cellule geneticamente
-modificati nell’ambito di un trattamento standard, secondo
-l’articolo 19
-
-5 000–20 000
+modificati nell’ambito di un trattamento standard,
+secondo l’articolo 19
 
 1.5
 
 una sperimentazione clinica con organi, tessuti o cellule
 geneticamente modificati, secondo l’articolo 31
-
-500– 5 000
 
 1.6
 
@@ -151,10 +147,13 @@ provenienti da embrioni o feti, secondo l’articolo 34
 1.7
 
 il trapianto di tessuti o cellule provenienti da embrioni o
-feti nell’ambito di un trattamento standard, secondo
-l’articolo 34
+feti nell’ambito di un trattamento standard,
+secondo l’articolo 34
 
-5 000–20 000
+1 000–20 000
+
+1 000–20 000
+500– 5 000
 
 2
 
@@ -177,7 +176,7 @@ la conservazione di tessuti o cellule, secondo l’articolo 17
 
 l’importazione o l’esportazione, secondo l’articolo 18,
 di tessuti, cellule e organi la cui attribuzione non è
-disciplinata dagli articoli 16–23 della legge sui trapianti.
+disciplinata dagli articoli 16–23 della legge sui trapianti
 
 200–
 
@@ -189,16 +188,12 @@ l’articolo 19
 
 200– 1 000
 
-2.5
-
 una sperimentazione clinica con organi, tessuti o cellule
 geneticamente modificati, secondo l’articolo 31
 
 200–
 
 500
-
-2.6
 
 una sperimentazione clinica di trapianto di tessuti o cellule
 provenienti da embrioni o feti, secondo l’articolo 34
@@ -207,10 +202,15 @@ provenienti da embrioni o feti, secondo l’articolo 34
 
 500
 
+2.5
+2.6
+
 5
+6
 
 500
 
+Aggiornato dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4473).
 RS 810.211
 
 3
@@ -227,6 +227,8 @@ il trapianto di tessuti o cellule provenienti da embrioni o
 feti nell’ambito di un trattamento standard, secondo
 l’articolo 34
 
+200– 1 000
+
 3
 
 Modifica di un’autorizzazione per:
@@ -235,8 +237,6 @@ Modifica di un’autorizzazione per:
 
 i centri di trapianto di cui all’articolo 16 (secondo
 il tipo e il numero dei programmi di trapianto)
-
-200– 1 000
 
 200–10 000
 
@@ -250,7 +250,7 @@ la conservazione di tessuti o cellule, secondo l’articolo 17
 
 l’importazione o l’esportazione, secondo l’articolo 18,
 di tessuti, cellule e organi la cui attribuzione non è
-disciplinata dagli articoli 16–23 della legge sui trapianti.
+disciplinata dagli articoli 16–23 della legge sui trapianti
 
 200– 2 000
 
@@ -267,20 +267,19 @@ l’articolo 19
 una sperimentazione clinica con organi, tessuti o cellule
 geneticamente modificati, secondo l’articolo 31
 
-200– 2 000
-
 3.6
 
 una sperimentazione clinica di trapianto di tessuti o cellule
 provenienti da embrioni o feti, secondo l’articolo 34
-
-200– 5 000
 
 3.7
 
 il trapianto di tessuti o cellule provenienti da embrioni o
 feti nell’ambito di un trattamento standard, secondo
 l’articolo 34
+
+200– 2 000
+200– 5 000
 
 200–10 000
 
@@ -296,14 +295,16 @@ tessuti o cellule, secondo l’articolo 28
 
 500– 1 000
 
-4.2
-
 Ricezione ed esame del fascicolo concernente la modifica
 essenziale di una notifica già esaminata in precedenza per
 una sperimentazione clinica del trapianto di organi, tessuti
 o cellule, secondo l’articolo 32
 
 200–
+
+4.2
+
+500
 
 4.3
 
@@ -333,10 +334,7 @@ Emissione di diffide
 
 4
 
-500
-
 800
-
 500– 1 000
 
 Ordinanza sugli emolumenti in materia di trapianti
@@ -347,17 +345,16 @@ Franchi
 
 4.7
 
-Spese supplementari6 sostenute dall’Ufficio federale della
+Spese supplementari7 sostenute dall’Ufficio federale della
+sanità pubblica (UFSP) per il rilevamento e la trasmissione
+manuali di dati relativi a notifiche8 e a domande9 che non
+sono state presentate nella forma prevista dall’UFSP.
 
 100–
 
 300
 
-sanità pubblica (UFSP) per il rilevamento e la trasmissione
-manuali di dati relativi a notifiche7 e a domande8 che non
-sono state presentate nella forma prevista dall’UFSP.
-
-II. Emolumenti secondo l’ordinanza del 16 marzo 20079
+II. Emolumenti secondo l’ordinanza del 16 marzo 200710
 sugli xenotrapianti
 Franchi
 
@@ -372,13 +369,12 @@ l’articolo 3
 
 500–20 000
 
-1.2
-
 xenotrapianti nell’ambito di un trattamento standard
 secondo l’articolo 13
 
-5 000–30 000
+1 000–30 000
 
+1.2
 2
 
 Sospensione o revoca di un’autorizzazione per:
@@ -397,6 +393,8 @@ secondo l’articolo 13
 
 200– 1 000
 
+500
+
 3
 
 Modifica o di un’autorizzazione per:
@@ -408,13 +406,12 @@ l’articolo 3
 
 200– 5 000
 
-3.2
-
 xenotrapianti nell’ambito di un trattamento standard
 secondo l’articolo 13
 
 200–10 000
 
+3.2
 4
 
 Altri emolumenti
@@ -427,25 +424,22 @@ la preparazione e il rapporto)
 
 4.2
 
-Stesura di rapporti
-
-6
-
 7
+
 8
 9
+10
 
-500
+Stesura di rapporti
 
 800
-
 500– 1 000
 
 Per agevolare l’esecuzione della L dell’8 ott. 2004 sui trapianti è disponibile un sistema
 elettronico dotato di moduli mediante i quali le persone soggette all’obbligo di notifica
 e i richiedenti possono introdurre direttamente le loro indicazioni e i loro dati
 (www.transplantationsdaten.admin.ch).
-Sono incluse sia le notifiche di cui agli articoli 15, 21 cpv. 2, 22 cpv. 2 e 28 dell’O del
+Sono incluse sia le notifiche di cui agli art. 15, 21 cpv. 2, 22 cpv. 2 e 28 dell’O del
 16 mar. 2007 sui trapianti sia la modifica di notifiche già esaminate in precedenza.
 Sono incluse anche le domande di modifica per attività per le quali è già stata rilasciata
 un’autorizzazione.
@@ -469,18 +463,18 @@ Rilascio di conferme e certificati
 
 4.4
 
-Spese supplementari10 sopportate dall’UFSP per il
+Spese supplementari11 sopportate dall’UFSP per il
 rilevamento e la trasmissione manuali di dati relativi a
-domande11 che non sono state presentate nella forma
+domande12 che non sono state presentate nella forma
 prevista dall’UFSP.
 
 100–
 
 300
 
-10
-
 11
+
+12
 
 6
 
