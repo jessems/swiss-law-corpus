@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Verordnung vom 16. März 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20070701-de-pdf-a.pdf"
+version: "2008-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20081015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Transplantation
 810.212.4
 
 (Organzuteilungsverordnung)
-vom 16. März 2007 (Stand am 1. Juli 2007)
+vom 16. März 2007 (Stand am 15. Oktober 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 2, 18 Absatz 3, 19 Absatz 4, 21 Absätze 1 und 4,
@@ -112,6 +112,9 @@ keine anderen medizinischen Gründe vorliegen, die den Transplantationserfolg ge
 
 2 Die Aufnahme in die Warteliste setzt das schriftliche Einverständnis der Patientin
 oder des Patienten voraus.
+2bis Patientinnen und Patienten, die im Ausland in einer Warteliste eingetragen sind,
+werden nicht in die Warteliste aufgenommen. Im Rahmen einer Vereinbarung über
+den gegenseitigen Organaustausch ist die doppelte Eintragung jedoch zulässig.2
 3 Das Eidgenössische Departement des Innern (EDI) kann die medizinischen Indi-
 
 kationen und Kontraindikationen für eine Transplantation regeln.
@@ -121,8 +124,14 @@ Zusätzliche Voraussetzungen für Personen ohne Wohnsitz
 in der Schweiz
 
 Personen ohne Wohnsitz in der Schweiz werden in die Warteliste aufgenommen,
-wenn sie die Voraussetzungen nach Artikel 3 erfüllen, im Ausland nicht in einer
-Warteliste eingetragen sind und wenn:
+wenn sie die Voraussetzungen nach Artikel 3 erfüllen und wenn:3
+
+2
+3
+4
+
+2
+
 a.
 
 bei ihnen während des Aufenthalts in der Schweiz eine medizinische Dringlichkeit für eine Transplantation entsteht;
@@ -130,31 +139,30 @@ bei ihnen während des Aufenthalts in der Schweiz eine medizinische Dringlichkei
 b.
 
 sie der Versicherungspflicht nach Artikel 1 der Verordnung vom 27. Juni
-19952 über die Krankenversicherung unterstehen; oder
+19954 über die Krankenversicherung unterstehen; oder
 
 c.
 
 sie im Grenzgebiet zur Schweiz Wohnsitz haben und in einem Schweizer
 Spital längere Zeit medizinisch betreut worden sind.
 
+Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4467).
+Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4467).
+SR 832.102
+
+Organzuteilungsverordnung
+
 Art. 5
+
+810.212.4
 
 Streichung aus der Warteliste
 
 Aus der Warteliste unverzüglich zu streichen sind Patientinnen und Patienten, bei
 denen die Voraussetzungen nach den Artikeln 3 und 4 nicht mehr erfüllt sind.
-
-2
-
-2
-
-SR 832.102
-
-Organzuteilungsverordnung
-
 Art. 6
-
-810.212.4
 
 Aufnahme- oder Streichungsentscheid
 
@@ -238,7 +246,7 @@ Grundsatz
 auf eine erfolgreiche Transplantation besteht.
 2 Organe dürfen nur zugeteilt werden, wenn sie nach Anhang 5 Ziffer 6 der Trans-
 
-plantationsverordnung vom 16. März 20073 transplantiert werden dürfen.
+plantationsverordnung vom 16. März 20075 transplantiert werden dürfen.
 Art. 10
 
 Übereinstimmung der Blutgruppe
@@ -273,7 +281,7 @@ festlegen, dass Patientinnen und Patienten, die nur die Niere benötigen, bevorz
 werden, wenn sie wegen einer Immunisierung mit sehr langen Wartezeiten rechnen
 müssen.
 
-3
+5
 
 4
 
@@ -316,6 +324,14 @@ Art. 13
 Berechnung der Wartezeit
 
 Das EDI regelt die Berechnung der Wartezeit.
+Art. 13a6
+
+Anrechnung der Wartezeit im Ausland
+
+1 Die Wartezeit im Ausland wird ab dem Tag der Aufnahme in die ausländische
+
+Warteliste angerechnet.
+2 Das EDI regelt die Voraussetzungen für die Anrechnung.
 
 2. Abschnitt: Zuteilung von Herzen
 Art. 14
@@ -340,6 +356,17 @@ den grössten medizinischen Nutzen erwarten lässt.
 
 EDI bestimmt den notwendigen Grad an Übereinstimmung von Körpergewicht und Alter.
 
+6
+
+Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4467).
+
+5
+
+810.212.4
+
+Medizin und Menschenwürde
+
 3. Abschnitt: Zuteilung von Lungen
 Art. 16
 
@@ -351,13 +378,7 @@ ohne Transplantation unmittelbar bedroht ist.
 2 Das EDI regelt die Voraussetzungen für das Vorliegen einer medizinischen Dring-
 
 lichkeit sowie deren Dauer.
-
-5
-
-810.212.4
 Art. 17
-
-Medizin und Menschenwürde
 
 Medizinischer Nutzen
 
@@ -404,50 +425,44 @@ ohne Transplantation unmittelbar bedroht ist.
 2 Das EDI regelt die Voraussetzungen für das Vorliegen einer medizinischen Dring-
 
 lichkeit.
-Art. 21
-
-Übereinstimmung der Blutgruppe und des Alters
-
-1 Nieren sind in zweiter Priorität Patientinnen und Patienten zuzuteilen, deren Blut-
-
-gruppe mit derjenigen der Spenderin oder des Spenders identisch ist.
-2 Nieren sind in dritter Priorität Patientinnen und Patienten zuzuteilen, die weniger
-
-als 12 Jahre alt sind.
 
 6
 
 Organzuteilungsverordnung
 
-Art. 22
+Art. 217
 
 810.212.4
 
-Übereinstimmung der Gewebemerkmale und Immunisierung
+Zuteilung bei fehlender medizinischer Dringlichkeit
 
-1 Nieren sind in vierter Priorität Patientinnen und Patienten zuzuteilen:
+1 Das EDI regelt die Prioritäten der Zuteilung an Patientinnen und Patienten, bei
 
+denen keine medizinische Dringlichkeit vorliegt. Es berücksichtigt dabei:
 a.
 
-deren Gewebemerkmale mit denjenigen der Spenderin oder des Spenders
-vollständig übereinstimmen; oder
+die Übereinstimmung der Blutgruppe und des Alters;
 
 b.
 
-die wegen einer Immunisierung mit sehr langen Wartezeiten rechnen müssen.
+die Übereinstimmung der Gewebemerkmale;
 
-2 Das EDI legt fest, in welcher Reihenfolge die Kriterien nach Absatz 1 anzuwenden
+c.
 
-sind.
-Art. 23
+den Umstand, dass bestimmte Patientinnen und Patienten wegen einer
+Immunisierung mit sehr langen Wartezeiten rechnen müssen;
 
-Zuteilung nach Punktesystem
+d.
 
-1 Nieren sind in fünfter Priorität Patientinnen und Patienten zuzuteilen, bei denen die
+den medizinischen Nutzen;
 
-Transplantation den grössten medizinischen Nutzen erwarten lässt; als Kriterium für
-dessen Ermittlung gilt namentlich die Wartezeit.
-2 Das EDI kann die Kriterien nach Absatz 1 mit Punkten gewichten.
+e.
+
+die Wartezeit.
+
+2 Es kann die Kriterien nach Absatz 1 mit Punkten gewichten.
+
+Art. 22 und 238
 
 6. Abschnitt: Zuteilung von Bauchspeicheldrüsen und Inseln
 Art. 24
@@ -473,6 +488,14 @@ Leben ohne Transplantation unmittelbar bedroht ist.
 2 Das EDI regelt die Voraussetzungen für das Vorliegen einer medizinischen Dring-
 
 lichkeit.
+
+7
+8
+
+Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4467).
+Aufgehoben durch Ziff. I der V vom 10. Sept. 2008, mit Wirkung seit 15. Okt. 2008
+(AS 2008 4467).
 
 7
 
@@ -735,13 +758,13 @@ Art. 39
 Datenschutz
 
 Für das Bearbeiten von Personendaten und die Datensicherheit gelten die Artikel 48
-und 49 der Transplantationsverordnung vom 16. März 20074.
+und 49 der Transplantationsverordnung vom 16. März 20079.
 
 6. Kapitel: Inkrafttreten
 Art. 40
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-4
+9
 
 SR 810.211
 
