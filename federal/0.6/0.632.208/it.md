@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accordo del 9 dicembre 2002 che istituisce in organizzazione intergovernativa l'Agenzia di cooperazione e d'informazione per il commercio internazionale (ACICI) (con all.)"
 lang: "it"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20070307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20070307-it-pdf-a.pdf"
+version: "2008-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20081017/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20081017-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 12 marzo 2004
 Entrato in vigore per la Svizzera il 30 aprile 2004
 
-(Stato 30 marzo 2007)
+(Stato 19 ottobre 2008)
 
 Le Parti al presente Accordo
 prendendo atto dell’importanza crescente del commercio internazionale quale motore
@@ -108,7 +108,7 @@ spagnolo, informazioni sotto forma di sintesi concernenti i negoziati e gli altr
 lavori dell’OMC che interessano i Membri partecipanti;
 2
 
-Istituzione dell'ACICI in organizzazione intergovernativa – Acc.
+Istituzione dell'ACICI in organizzazione intergovernativa. Acc.
 
 0.632.208
 
@@ -206,7 +206,7 @@ progetti finanziati mediante fonti non previste nel bilancio preventivo;
 (f) sorvegliare l’elaborazione del rapporto d’attività annuale dell’ACICI;
 4
 
-Istituzione dell'ACICI in organizzazione intergovernativa – Acc.
+Istituzione dell'ACICI in organizzazione intergovernativa. Acc.
 
 0.632.208
 
@@ -306,7 +306,7 @@ suo personale beneficiano in Svizzera dei privilegi e delle immunità generalmen
 accordati alle organizzazioni internazionali.
 6
 
-Istituzione dell'ACICI in organizzazione intergovernativa – Acc.
+Istituzione dell'ACICI in organizzazione intergovernativa. Acc.
 
 Art. 14
 
@@ -415,7 +415,7 @@ Deposito e registrazione
 
 RS 0.120
 
-Istituzione dell'ACICI in organizzazione intergovernativa – Acc.
+Istituzione dell'ACICI in organizzazione intergovernativa. Acc.
 
 0.632.208
 
@@ -479,11 +479,11 @@ Nota: le equivalenze in franchi svizzeri sono basate sui tassi di cambio medi de
 
 10
 
-Istituzione dell'ACICI in organizzazione intergovernativa – Acc.
+Istituzione dell'ACICI in organizzazione intergovernativa. Acc.
 
 0.632.208
 
-Campo d’applicazione il 30 marzo 20075
+Campo d'applicazione il 19 ottobre 20085
 Stati partecipanti
 
 Ratifica
@@ -494,6 +494,7 @@ di ratificazione (F)
 Afghanistan
 Algeria
 Antigua e Barbuda
+Azerbaigian
 Barbados
 Benin
 Bhutan
@@ -505,8 +506,8 @@ Ciad
 Congo (Brazzaville)
 Congo (Kinshasa)
 Cuba
-Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Etiopia
 Finlandia
@@ -517,23 +518,23 @@ Giamaica
 Giordania
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 Irlanda
 Kirghizistan
 Laos
-Madagascar
+Madagascara
 Mali
 Marocco
 Mauritania
 Maurizio
-Moldova
-Mongolia
 
 22 dicembre
 10 gennaio
 6 ottobre
+27 agosto
 31 dicembre
 14 febbraio
 9 dicembre
@@ -545,8 +546,8 @@ Mongolia
 3 febbraio
 23 novembre
 27 febbraio
-9 dicembre
 19 ottobre
+9 dicembre
 11 novembre
 9 dicembre
 4 febbraio
@@ -557,6 +558,7 @@ Mongolia
 7 luglio
 13 dicembre
 20 ottobre
+25 giugno
 13 settembre
 9 dicembre
 9 dicembre
@@ -568,8 +570,6 @@ Mongolia
 14 giugno
 23 luglio
 24 marzo
-17 dicembre
-18 marzo
 
 5
 
@@ -578,6 +578,7 @@ Entrata in vigore
 2004 F
 2003 F
 2005 A
+2008 A
 2004 F
 2003 F
 2002 F
@@ -589,8 +590,8 @@ Entrata in vigore
 2003 F
 2006
 2007
-2002 F
 2005 A
+2002 F
 2005
 2002 F
 2005
@@ -601,6 +602,7 @@ Entrata in vigore
 2003 F
 2004 F
 2003 F
+2008 A
 2003 F
 2002 F
 2002 F
@@ -612,12 +614,11 @@ Entrata in vigore
 2005 A
 2003 F
 2003 F
-2004
-2005
 
 21 gennaio
 30 aprile
 5 novembre
+26 settembre
 30 gennaio
 30 aprile
 30 aprile
@@ -629,8 +630,8 @@ Entrata in vigore
 30 aprile
 23 dicembre
 29 marzo
-30 aprile
 18 novembre
+30 aprile
 11 dicembre
 30 aprile
 6 marzo
@@ -641,6 +642,7 @@ Entrata in vigore
 30 aprile
 12 gennaio
 30 aprile
+25 luglio
 30 aprile
 30 aprile
 30 aprile
@@ -652,12 +654,11 @@ Entrata in vigore
 14 luglio
 30 aprile
 30 aprile
-16 gennaio
-17 aprile
 
 2005
 2004
 2005
+2008
 2005
 2004
 2004
@@ -669,8 +670,8 @@ Entrata in vigore
 2004
 2006
 2007
-2004
 2005
+2004
 2005
 2004
 2005
@@ -681,6 +682,7 @@ Entrata in vigore
 2004
 2005
 2004
+2008
 2004
 2004
 2004
@@ -692,11 +694,9 @@ Entrata in vigore
 2005
 2004
 2004
-2005
-2005
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -711,18 +711,22 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Moldova
+Mongolia
 Montenegro
 Mozambico
 Nicaragua
 Nigeria
 Paesi Bassi
-Regno Unito
 Rep. Centrafricana
-Repubblica Dominicana
 Ruanda
 Saint Lucia
 Samoa
+Seicelle
+Senegal
 Sri Lanka
+Sudan
+Suriname
 Svezia
 Svizzera
 Togo
@@ -733,18 +737,22 @@ Vanuatu
 Yemen
 Zambia
 
+17 dicembre
+18 marzo
 2 giugno
 11 marzo
 10 ottobre
 31 gennaio
 22 gennaio
-8 febbraio
 30 marzo
-9 dicembre
 17 dicembre
 21 giugno
 17 giugno
+8 aprile
+11 aprile
 20 maggio
+19 settembre
+20 luglio
 20 dicembre
 12 marzo
 9 dicembre
@@ -759,40 +767,48 @@ Zambia
 
 Entrata in vigore
 
-2005 A
-2004 F
-2003 F
-2003 F
 2004
 2005
 2005 A
-2002 F
+2004 F
+2003 F
+2003 F
+2004
+2005 A
 2004 F
 2005 A
 2005 A
+2008 A
+2008
 2003 F
+2008
+2007 A
 2002
 2004
 2002 F
-2002 A
+2007 A
 2006
 2004 F
 2003 F
 2003 F
 2002 F
 
+16 gennaio
+17 aprile
 2 luglio
 30 aprile
 30 aprile
 30 aprile
 30 aprile
-10 marzo
 29 aprile
-30 aprile
 16 gennaio
 21 luglio
 17 luglio
+8 maggio
+11 maggio
 30 aprile
+19 ottobre
+19 agosto
 30 aprile
 30 aprile
 30 aprile
@@ -804,17 +820,21 @@ Entrata in vigore
 30 aprile
 
 2005
+2005
+2005
 2004
 2004
 2004
 2004
 2005
 2005
+2005
+2005
+2008
+2008
 2004
-2005
-2005
-2005
-2004
+2008
+2007
 2004
 2004
 2004

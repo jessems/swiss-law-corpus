@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Übereinkommen vom 9. Dezember 2002 zur Gründung der Agentur für Internationale Handelsinformation und -kooperation (AITIC) als zwischenstaatliche Organisation (mit Anhang)"
 lang: "de"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20070307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20070307-de-pdf-a.pdf"
+version: "2008-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20081017/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20081017-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. März 2004
 In Kraft getreten für die Schweiz am 30. April 2004
 
-(Stand am 30. März 2007)
+(Stand am 19. Oktober 2008)
 
 Die Parteien an diesem Übereinkommen,
 in Anbetracht der zunehmenden Bedeutung des internationalen Handels als Motor
@@ -322,19 +322,18 @@ bei der Erreichung der Ziele dieses Übereinkommens gemäss Artikel 2, ob die
 Dienste der AITIC weiterhin nötig sind. Der Rat kann in der Folge entscheiden, das
 Übereinkommen aufzulösen. Bei der Auflösung wird das Vermögen der AITIC
 unter die gegenwärtigen und früheren Gebermitglieder verteilt, und zwar im Verhältnis zum Gesamtbeitrag jedes Mitglieds an den Haushalt der AITIC.
+
+7
+
+0.632.208
 Art. 16
+
+Zolltarife
 
 Zustimmung zur Bindung und Inkrafttreten
 
 1. Dieses Übereinkommen liegt vom 9. Dezember 2002 bis zum 31. Dezember
 2003 für jedes WTO-Mitglied und jeden Staat oder jedes unabhängige Zollgebiet in
-
-7
-
-0.632.208
-
-Zolltarife
-
 einem Beitrittsverfahren zur WTO zur Unterzeichnung auf. Sie können ihre Zustimmung, gebunden zu sein, erklären durch:
 (a) Unterschrift; oder
 (b) Unterschrift unter Vorbehalt der Ratifizierung, Annahme oder Genehmigung.
@@ -366,19 +365,19 @@ nicht vor dem Datum gemäss Paragraph 1 von Artikel 16 hinterlegt haben.
 2. Jeder andere Staat oder jedes unabhängige Zollgebiet kann diesem Übereinkommen nach zwischen ihm und der AITIC ausgehandelten Umständen und Voraussetzungen beitreten.
 3. Die Beitrittsurkunden sind beim Depositar zu hinterlegen. Der Beitritt wird am
 30. Tag nach dem Datum wirksam, an dem die Beitrittsurkunde hinterlegt wurde.
-Art. 18
-
-Vorbehalte
-
-Vorbehalte zu Bestimmungen dieses Übereinkommens sind nicht zulässig.
 
 8
 
 Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
 
-Art. 19
+Art. 18
 
 0.632.208
+
+Vorbehalte
+
+Vorbehalte zu Bestimmungen dieses Übereinkommens sind nicht zulässig.
+Art. 19
 
 Anhänge
 
@@ -458,7 +457,7 @@ Wechselkursen vom 12. Sept. 2002. Es handelt sich ausschliesslich um Richtwerte.
 
 Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
 
-Geltungsbereich am 30. März 20075
+Geltungsbereich am 19. Oktober 20085
 Vertragsstaaten
 
 Ratifikation
@@ -471,13 +470,13 @@ Inkrafttreten
 Afghanistan
 Algerien
 Antigua und Barbuda
+Aserbaidschan
 Äthiopien
 Barbados
 Benin
 Bhutan
 Bolivien
 Burundi
-Dänemark
 Dominica
 Dominikanische Republik
 Ecuador
@@ -487,6 +486,7 @@ Gambia
 Georgien
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -505,13 +505,14 @@ Madagaskar
 Mali
 Marokko
 Mauretanien
-Mauritius
 
 22. Dezember 2004 U
 10. Januar
 2003 U
 6. Oktober
 2005 B
+27. August
+2008 B
 9. Dezember 2002 U
 31. Dezember 2004 U
 14. Februar
@@ -520,7 +521,6 @@ Mauritius
 9. Dezember 2002 U
 19. Juni
 2003 U
-9. Dezember 2002 U
 19. Oktober
 2005 B
 9. Dezember 2002 U
@@ -535,6 +535,8 @@ Mauritius
 13. Dezember 2004 U
 20. Oktober
 2003 U
+25. Juni
+2008 B
 13. September 2003 U
 9. Dezember 2002 U
 9. Dezember 2002 U
@@ -562,20 +564,17 @@ Mauritius
 2005 B
 23. Juli
 2003 U
-24. März
-2003 U
 
 21. Januar
 2005
 30. April
 2004
 5. November 2005
+26. September 2008
 30. April
 2004
 30. Januar
 2005
-30. April
-2004
 30. April
 2004
 30. April
@@ -600,6 +599,8 @@ Mauritius
 2005
 30. April
 2004
+25. Juli
+2008
 30. April
 2004
 30. April
@@ -634,13 +635,11 @@ Mauritius
 2005
 30. April
 2004
-30. April
-2004
 
 5
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 11
 
@@ -657,6 +656,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Mauritius
 Moldau
 Mongolei
 Montenegro
@@ -669,17 +669,22 @@ Sambia
 Samoa
 Schweden
 Schweiz
+Senegal
+Seychellen
 Sri Lanka
 St. Lucia
+Sudan
+Suriname
 Togo
 Trinidad und Tobago
 Tschad
 Tunesien
 Uganda
 Vanuatu
-Vereinigtes Königreich
 Zentralafrikanische Republik
 
+24. März
+2003 U
 17. Dezember 2004
 18. März
 2005
@@ -700,10 +705,17 @@ Zentralafrikanische Republik
 20. Dezember 2002
 12. März
 2004
+11. April
+2008
+8. April
+2008 B
 20. Mai
 2003 U
 21. Juni
 2005 B
+19. September 2008
+20. Juli
+2007 B
 9. Dezember 2002 U
 28. Februar
 2007 B
@@ -713,11 +725,10 @@ Zentralafrikanische Republik
 2006
 13. Dezember 2004 U
 12. September 2003 U
-8. Februar
-2005
 30. März
 2005 B
 
+30. April
 16. Januar
 17. April
 2. Juli
@@ -730,38 +741,45 @@ Zentralafrikanische Republik
 17. Juli
 30. April
 30. April
+11. Mai
+8. Mai
 30. April
 21. Juli
+19. Oktober
+19. August
 30. April
 30. März
 28. Mai
 11. August
 12. Januar
 30. April
-10. März
 29. April
 
 12
 
+2004
 2005
 2005
 2005
 2004
-2004
-2004
-2004
-2005
-2004
-2005
 2004
 2004
 2004
 2005
+2004
+2005
+2004
+2004
+2008
+2008
+2004
+2005
+2008
+2007
 2004
 2007
 2004
 2006
 2005
 2004
-2005
 2005
