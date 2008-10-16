@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accord du 9 décembre 2002 instituant l'Agence de coopération et d'information pour le commerce international (ACICI) en tant qu'organisation intergouvernementale (avec annexe)"
 lang: "fr"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20070307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20070307-fr-pdf-a.pdf"
+version: "2008-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20081017/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20081017-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20031
 Instrument de ratification déposé par la Suisse le 12 mars 2004
 Entré en vigueur pour la Suisse le 30 avril 2004
 
-(Etat le 30 mars 2007)
+(Etat le 19 octobre 2008)
 
 Les Parties au présent Accord,
 prenant note de l’importance grandissante du commerce international en tant que
@@ -472,7 +472,7 @@ Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
-Champ d’application le 30 mars 20074
+Champ d’application le 19 octobre 20084
 Etats parties
 
 Ratification
@@ -486,6 +486,7 @@ Entrée en vigueur
 Afghanistan
 Algérie
 Antigua-et-Barbuda
+Azerbaïdjan
 Barbade
 Bénin
 Bhoutan
@@ -496,7 +497,6 @@ Cap-Vert
 Congo (Brazzaville)
 Congo (Kinshasa)
 Cuba
-Danemark
 Dominique
 Equateur
 Ethiopie
@@ -506,6 +506,7 @@ Gambie
 Géorgie
 Guatemala
 Guinée
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -520,11 +521,11 @@ Maroc
 Maurice
 Mauritanie
 Moldova
-Mongolie
 
 22 décembre
 10 janvier
 6 octobre
+27 août
 31 décembre
 14 février
 9 décembre
@@ -535,7 +536,6 @@ Mongolie
 3 février
 23 novembre
 27 février
-9 décembre
 19 octobre
 11 novembre
 9 décembre
@@ -545,6 +545,7 @@ Mongolie
 10 avril
 13 décembre
 20 octobre
+25 juin
 13 septembre
 9 décembre
 9 décembre
@@ -559,11 +560,11 @@ Mongolie
 24 mars
 23 juillet
 17 décembre
-18 mars
 
 21 janvier
 30 avril
 5 novembre
+26 septembre
 30 janvier
 30 avril
 30 avril
@@ -574,7 +575,6 @@ Mongolie
 30 avril
 23 décembre
 29 mars
-30 avril
 18 novembre
 11 décembre
 30 avril
@@ -584,6 +584,7 @@ Mongolie
 10 mai
 12 janvier
 30 avril
+25 juillet
 30 avril
 30 avril
 30 avril
@@ -598,13 +599,13 @@ Mongolie
 30 avril
 30 avril
 16 janvier
-17 avril
 
 4
 
 2004 Si
 2003 Si
 2005 A
+2008 A
 2004 Si
 2003 Si
 2002 Si
@@ -615,7 +616,6 @@ Mongolie
 2003 Si
 2006
 2007
-2002 Si
 2005 A
 2005
 2002 Si
@@ -625,6 +625,7 @@ Mongolie
 2006 A
 2004 Si
 2003 Si
+2008 A
 2003 Si
 2002 Si
 2002 Si
@@ -639,11 +640,11 @@ Mongolie
 2003 Si
 2003 Si
 2004
-2005
 
 2005
 2004
 2005
+2008
 2005
 2004
 2004
@@ -654,7 +655,6 @@ Mongolie
 2004
 2006
 2007
-2004
 2005
 2005
 2004
@@ -664,6 +664,7 @@ Mongolie
 2006
 2005
 2004
+2008
 2004
 2004
 2004
@@ -677,11 +678,10 @@ Mongolie
 2005
 2004
 2004
-2005
 2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 11
 
@@ -697,6 +697,7 @@ Signature sans
 réserve de ratification
 (Si)
 
+Mongolie
 Monténégro
 Mozambique
 Nicaragua
@@ -705,13 +706,16 @@ Ouganda
 Pays-Bas
 République centrafricaine
 République dominicaine
-Royaume-Uni
 Rwanda
 Sainte-Lucie
 Samoa
+Sénégal
+Seychelles
+Soudan
 Sri Lanka
 Suède
 Suisse
+Suriname
 Tchad
 Togo
 Trinité-et-Tobago
@@ -720,6 +724,7 @@ Vanuatu
 Yémen
 Zambie
 
+18 mars
 2 juin
 11 mars
 10 octobre
@@ -728,13 +733,16 @@ Zambie
 22 janvier
 30 mars
 9 décembre
-8 février
 17 décembre
 21 juin
 17 juin
+11 avril
+8 avril
+19 septembre
 20 mai
 20 décembre
 12 mars
+20 juillet
 28 avril
 9 décembre
 28 février
@@ -747,6 +755,7 @@ Zambie
 
 Entrée en vigueur
 
+2005
 2005 A
 2004 Si
 2003 Si
@@ -755,13 +764,16 @@ Entrée en vigueur
 2004
 2005 A
 2002 Si
-2005
 2004 Si
 2005 A
 2005 A
+2008
+2008 A
+2008
 2003 Si
 2002
 2004
+2007 A
 2004 Si
 2002 Si
 2007 A
@@ -770,6 +782,7 @@ Entrée en vigueur
 2003 Si
 2002 Si
 
+17 avril
 2 juillet
 30 avril
 30 avril
@@ -778,13 +791,16 @@ Entrée en vigueur
 30 avril
 29 avril
 30 avril
-10 mars
 16 janvier
 21 juillet
 17 juillet
+11 mai
+8 mai
+19 octobre
 30 avril
 30 avril
 30 avril
+19 août
 28 mai
 30 avril
 30 mars
@@ -794,6 +810,7 @@ Entrée en vigueur
 30 avril
 
 2005
+2005
 2004
 2004
 2004
@@ -804,10 +821,13 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
+2008
+2008
+2008
 2004
 2004
 2004
+2007
 2004
 2004
 2007
