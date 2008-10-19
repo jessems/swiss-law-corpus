@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2008-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20080104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20080104-fr-pdf-a.pdf"
+version: "2008-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20081020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20081020-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 5 mars 2008)
+(Etat le 20 octobre 2008)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -441,7 +441,7 @@ tous les Etats qui l’ont signée.
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application le 5 mars 20087
+Champ d’application le 20 octobre 20087
 Etats parties
 
 Ratification
@@ -462,7 +462,7 @@ Azerbaïdjan
 Bahreïn
 Bangladesh
 Bélarus
-Belgique* a
+Belgique*
 Belize
 Bénin
 Bolivie
@@ -477,7 +477,7 @@ Cambodge
 Canada
 Cap-Vert
 Chili
-Chineb
+Chine a
 Macao
 Chypre**
 Colombie*
@@ -537,7 +537,7 @@ Entrée en vigueur
 
 2002 A
 2003 A
-2008
+2008 A
 2006 A
 2001
 2005 A
@@ -671,7 +671,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Danemark* c
+Danemark* b
 Dominique
 Egypte
 El Salvador*
@@ -683,12 +683,15 @@ Etats-Unis*
 France**
 Gabon
 Géorgie
+Grèce
 Guatemala
 Guinée équatoriale
 Honduras
 Inde
 Iran
+Iraq
 Islande
+Israël
 Italie
 Japon
 Jordanie
@@ -708,13 +711,10 @@ Mali
 Maroc
 Mauritanie
 Mexique
-Moldova
+Moldova*
+Monaco
 Mongolie
 Monténégro
-Mozambique
-Namibie
-Népal
-Nicaragua
 
 24 juillet
 20 septembre
@@ -728,12 +728,15 @@ Nicaragua
 5 février
 1er octobre
 28 juin
+22 février
 9 mai
 7 février
 8 mai
 16 août
 26 septembre
+24 juin
 9 juillet
+23 juillet
 9 mai
 24 janvier
 4 décembre
@@ -754,12 +757,9 @@ Nicaragua
 23 avril
 15 mars
 12 avril
+24 septembre
 27 juin
 23 octobre
-6 mars
-16 avril
-20 janvier
-2 décembre
 
 Entrée en vigueur
 
@@ -775,12 +775,15 @@ Entrée en vigueur
 2003
 2007
 2005 A
+2008
 2002
 2003 A
 2002 A
 2005
 2007 A
+2008 A
 2001
+2008
 2002
 2005
 2006
@@ -801,12 +804,9 @@ Entrée en vigueur
 2007 A
 2002
 2007
+2008
 2003
 2006 S
-2003 A
-2002
-2006
-2004 A
 
 24 août
 20 octobre
@@ -820,12 +820,15 @@ Entrée en vigueur
 5 mars
 1er novembre
 28 juillet
+22 mars
 9 juin
 7 mars
 8 juin
 16 septembre
 26 octobre
+24 juillet
 18 janvier
+23 août
 9 juin
 24 février
 4 janvier
@@ -846,12 +849,9 @@ Entrée en vigueur
 23 mai
 15 avril
 12 mai
+24 octobre
 27 juillet
 3 juin
-6 avril
-16 mai
-20 février
-2 janvier
 
 2003
 2002
@@ -865,12 +865,15 @@ Entrée en vigueur
 2003
 2007
 2005
+2008
 2002
 2003
 2002
 2005
 2007
+2008
 2002
+2008
 2002
 2005
 2007
@@ -891,12 +894,9 @@ Entrée en vigueur
 2007
 2002
 2007
+2008
 2003
 2006
-2003
-2002
-2006
-2005
 11
 
 0.107.2
@@ -908,19 +908,23 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mozambique
+Namibie
+Népal
+Nicaragua
 Niger
 Norvège**
 Oman*
 Ouganda
 Panama
 Paraguay
-Pays-Bas
+Pays-Bas c
 Aruba
 Pérou
 Philippines
 Pologne
 Portugal
-Qatar*
+Qatar
 République dominicaine
 Roumanie
 Rwanda
@@ -950,6 +954,10 @@ Uruguay
 Vanuatu
 Venezuela
 
+6 mars
+16 avril
+20 janvier
+2 décembre
 26 octobre
 2 octobre
 17 septembre
@@ -996,6 +1004,10 @@ Venezuela
 
 Entrée en vigueur
 
+2003 A
+2002
+2006
+2004 A
 2004
 2001
 2004 A
@@ -1038,6 +1050,10 @@ Entrée en vigueur
 2007
 2002
 
+6 avril
+16 mai
+20 février
+2 janvier
 26 novembre
 18 janvier
 17 octobre
@@ -1080,6 +1096,10 @@ Entrée en vigueur
 17 juin
 8 juin
 
+2003
+2002
+2006
+2005
 2004
 2002
 2004
@@ -1156,15 +1176,15 @@ Entrée en vigueur
 2002
 2005
 
-Réserves et déclarations
-Objections
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Pour le Royaume de Belgique.
 Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+Pour le Royaume en Europe.
 
 13
 

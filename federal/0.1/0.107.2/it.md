@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2008-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20080104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20080104-it-pdf-a.pdf"
+version: "2008-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20081020/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20081020-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
 Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-(Stato 5 marzo 2008)
+(Stato 20 ottobre 2008)
 
 Gli Stati parti al presente Protocollo,
 considerato che per proseguire nella realizzazione degli obiettivi della Convenzione
@@ -111,7 +111,7 @@ Non pubblicato nella RU.
 RS 0.822.728.2
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia – Prot. fac.
+e pedopornografia. Prot. fac.
 
 0.107.2
 
@@ -214,7 +214,7 @@ condizioni previste dalla normativa dello Stato richiesto.
 fossero stati commessi non solo nel luogo della perpetrazione, ma anche sul territo4
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia – Prot. fac.
+e pedopornografia. Prot. fac.
 
 0.107.2
 
@@ -321,7 +321,7 @@ effetti nefasti che derivano da tali pratiche. Per adempiere gli obblighi che sc
 6
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia – Prot. fac.
+e pedopornografia. Prot. fac.
 
 0.107.2
 
@@ -403,7 +403,7 @@ tale Conferenza, il Segretario Generale convoca la Conferenza sotto gli auspici
 dell’Organizzazione delle Nazioni Unite. Ogni emendamento adottato da una mag8
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia – Prot. fac.
+e pedopornografia. Prot. fac.
 
 0.107.2
 
@@ -427,14 +427,14 @@ Stati che l’hanno firmata.
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d’applicazione il 5 marzo 20088
+Campo d’applicazione il 20 ottobre 20088
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Albania
 Afghanistan
+Albania
 Algeria
 Andorra
 Angola
@@ -446,8 +446,8 @@ Austria**
 Azerbaigian
 Bahrein
 Bangladesh
-Bielarus
-Belgioa*
+Belarus
+Belgio*
 Belize
 Benin
 Bolivia
@@ -463,7 +463,7 @@ Canada
 Capo Verde
 Ciad
 Cile
-Cinab
+Cinaa
 Macao
 Cipro**
 Colombia*
@@ -472,8 +472,8 @@ Congo (Kinshasa)
 Corea (Sud)*
 Costa Rica
 
-5 febbraio
 19 settembre
+5 febbraio
 27 dicembre
 30 aprile
 24 marzo
@@ -517,8 +517,8 @@ Costa Rica
 
 Entrata in vigore
 
-2008
 2002 A
+2008 A
 2006 A
 2001
 2005 A
@@ -556,8 +556,8 @@ Entrata in vigore
 2004
 2002
 
-5 marzo
 19 ottobre
+5 marzo
 27 gennaio
 18 gennaio
 24 aprile
@@ -598,8 +598,8 @@ Entrata in vigore
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
-2008
 2002
+2008
 2007
 2002
 2005
@@ -640,7 +640,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 0.107.2
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia – Prot. fac.
+e pedopornografia. Prot. fac.
 
 Stati partecipanti
 
@@ -649,7 +649,7 @@ Adesione (A)
 
 Croazia
 Cuba
-Danimarcac*
+Danimarcab*
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -663,12 +663,15 @@ Gabon
 Georgia
 Giappone
 Giordania
+Grecia
 Guatemala
 Guinea equatoriale
 Honduras
 India
 Iran
+Iraq
 Islanda
+Israele
 Italia
 Kazakistan
 Kirghizistan
@@ -686,11 +689,6 @@ Mali
 Marocco
 Mauritania
 Messico
-Moldova
-Mongolia
-Montenegro
-Mozambico
-Namibia
 
 13 maggio
 25 settembre
@@ -708,12 +706,15 @@ Namibia
 28 giugno
 24 gennaio
 4 dicembre
+22 febbraio
 9 maggio
 7 febbraio
 8 maggio
 16 agosto
 26 settembre
+24 giugno
 9 luglio
+23 luglio
 9 maggio
 24 agosto
 12 febbraio
@@ -731,11 +732,6 @@ Namibia
 2 ottobre
 23 aprile
 15 marzo
-12 aprile
-27 giugno
-23 ottobre
-6 marzo
-16 aprile
 
 Entrata in vigore
 
@@ -755,12 +751,15 @@ Entrata in vigore
 2005 A
 2005
 2006
+2008
 2002
 2003 A
 2002 A
 2005
 2007 A
+2008 A
 2001
+2008
 2002
 2001
 2003 A
@@ -777,11 +776,6 @@ Entrata in vigore
 2002 A
 2001
 2007 A
-2002
-2007
-2003
-2006 S
-2003 A
 2002
 
 13 giugno
@@ -800,12 +794,15 @@ Entrata in vigore
 28 luglio
 24 febbraio
 4 gennaio
+22 marzo
 9 giugno
 7 marzo
 8 giugno
 16 settembre
 26 ottobre
+24 luglio
 18 gennaio
+23 agosto
 9 giugno
 18 gennaio
 12 marzo
@@ -823,11 +820,6 @@ Entrata in vigore
 18 gennaio
 23 maggio
 15 aprile
-12 maggio
-27 luglio
-3 giugno
-6 aprile
-16 maggio
 
 2002
 2002
@@ -845,12 +837,15 @@ Entrata in vigore
 2005
 2005
 2007
+2008
 2002
 2003
 2002
 2005
 2007
+2008
 2002
+2008
 2002
 2002
 2003
@@ -868,11 +863,7 @@ Entrata in vigore
 2002
 2007
 2002
-2007
-2003
-2006
-2003
-2002
+
 11
 
 0.107.2
@@ -884,19 +875,25 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Moldova*
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Namibia
 Nepal
 Nicaragua
 Niger
 Norvegia**
 Oman*
-Paesi Bassid
+Paesi Bassic
 Aruba
 Panama
 Paraguay
 Perù
 Polonia
 Portogallo
-Qatar*
+Qatar
 Romania
 Ruanda
 Saint Vincent e Grenadine
@@ -921,12 +918,13 @@ Timor Este
 Togo
 Tunisia
 Turchia*
-Turkmenistan
-Ucraina
-Uganda
-Uruguay
-Vanuatu
 
+12 aprile
+24 settembre
+27 giugno
+23 ottobre
+6 marzo
+16 aprile
 20 gennaio
 2 dicembre
 26 ottobre
@@ -964,16 +962,17 @@ Vanuatu
 2 luglio
 13 settembre
 19 agosto
-28 marzo
-3 luglio
-30 novembre
-3 luglio
-17 maggio
 
 12
 
 Entrata in vigore
 
+2007
+2008
+2003
+2006 S
+2003 A
+2002
 2006
 2004 A
 2004
@@ -1011,12 +1010,13 @@ Entrata in vigore
 2004
 2002
 2002
-2005 A
-2003
-2001 A
-2003
-2007
 
+12 maggio
+24 ottobre
+27 luglio
+3 giugno
+6 aprile
+16 maggio
 20 febbraio
 2 gennaio
 26 novembre
@@ -1054,12 +1054,13 @@ Entrata in vigore
 2 agosto
 13 ottobre
 19 settembre
-28 aprile
-3 agosto
-18 gennaio
-3 agosto
-17 giugno
 
+2007
+2008
+2003
+2006
+2003
+2002
 2006
 2005
 2004
@@ -1097,26 +1098,31 @@ Entrata in vigore
 2004
 2002
 2002
-2005
-2003
-2002
-2003
-2007
 
 0.107.2
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia – Prot. fac.
+e pedopornografia. Prot. fac.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Turkmenistan
+Ucraina
+Uganda
+Uruguay
+Vanuatu
 Venezuela
 Vietnam*
 Yemen
 
+28 marzo
+3 luglio
+30 novembre
+3 luglio
+17 maggio
 8 maggio
 20 dicembre
 15 dicembre
@@ -1127,18 +1133,32 @@ Yemen
 a
 b
 c
-d
 
 Entrata in vigore
 
+2005 A
+2003
+2001 A
+2003
+2007
 2002
 2001
 2004 A
 
+28 aprile
+3 agosto
+18 gennaio
+3 agosto
+17 giugno
 8 giugno
 18 gennaio
 15 gennaio
 
+2005
+2003
+2002
+2003
+2007
 2002
 2002
 2005
@@ -1149,7 +1169,6 @@ Le riserve, dichiarazioni e le obiezioni, non sono pubblicate nella RU. I testi 
 inglesi si possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
 http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
-Per il Regno del Belgio.
 Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong.
 Il Prot. non si applica alle Isole Faroer alla Groenlandia.
 Per il Regno in Europa.
