@@ -4,12 +4,14 @@ sr: "0.510.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/428"
 title: "Convenzione del 19 giugno 1995 tra gli Stati parti del Trattato dell'Atlantico del Nord e gli altri Stati partecipanti al Partenariato per la pace relativa allo statuto delle loro forze (Statuto delle truppe del PPP) (con allegato)"
 lang: "it"
-version: "2003-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20030509/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20030509-it-pdf-a.pdf"
+version: "2008-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20081020/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20081020-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
+
+0.510.1
 
 Convenzione
 tra gli Stati parti del Trattato dell’Atlantico del Nord
@@ -19,6 +21,8 @@ relativa allo statuto delle loro forze
 Conclusa a Bruxelles il 19 giugno 1995
 Ratificata con strumenti depositati dalla Svizzera il 9 aprile 2003
 Entrata in vigore per la Svizzera il 9 maggio 2003
+
+(Stato 20 ottobre 2008)
 
 Gli Stati parti del Trattato dell’Atlantico del Nord,
 firmato a Washington il 4 aprile 1949, e gli Stati che accettano l’invito a partecipare
@@ -49,6 +53,8 @@ Il testo è pubblicato in allegato, dopo le riserve e dichiarazioni svizzere con
 Statuto delle truppe della NATO.
 
 1
+
+0.510.1
 
 Statuto dei militari
 
@@ -86,6 +92,8 @@ dopo la data del deposito del suo strumento di ratifica, di accettazione o di ap
 
 Statuto delle truppe del PPP
 
+0.510.1
+
 Art. VI
 La presente Convenzione può essere denunciata da ogni Parte mediante una notifica
 scritta indirizzata al governo degli Stati Uniti d’America, il quale informerà al
@@ -104,6 +112,8 @@ gli Stati firmatari.
 (Seguono le firme)
 
 3
+
+0.510.1
 
 Statuto dei militari
 
@@ -311,6 +321,8 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2000
 2000
 
+0.510.1
+
 Statuto delle truppe del PPP
 
 Stati partecipanti
@@ -341,6 +353,8 @@ Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubb
 nella RU. Il testo, in inglese, può essere ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 5
+
+0.510.1
 
 Statuto dei militari
 
@@ -386,6 +400,7 @@ Convenzione
 tra gli Stati parti del Trattato dell’Atlantico del Nord
 relativa allo statuto delle loro forze
 
+0.510.1
 Allegato
 
 (Statuto delle truppe della NATO)
@@ -424,6 +439,8 @@ d)
 «Stato d’invio» significa la Parte contraente da cui la forza armata dipende;
 
 7
+
+0.510.1
 
 Statuto dei militari
 
@@ -477,6 +494,8 @@ Statuto delle truppe del PPP
 
 b)
 
+0.510.1
+
 ordine di missione collettivo o individuale nella lingua dello Stato d’invio,
 nonché in inglese ed in francese, rilasciato dal servizio competente dello Stato d’invio o dell’Organizzazione del Trattato dell’Atlantico del Nord e attestante lo statuto della persona o dell’unità in quanto membro o parte di una
 forza armata, nonché l’ordine di movimento. Lo Stato ricevente può esigere
@@ -516,6 +535,8 @@ devono presentarsi in divisa alle frontiere che esse varcano.
 2. I veicoli di una forza o di un elemento civile immatricolati nell’esercito, portano,
 oltre al loro numero di matricola, un contrassegno distinto della loro nazionalità.
 9
+
+0.510.1
 
 Statuto dei militari
 
@@ -572,6 +593,8 @@ membro della forza armata o di un elemento civile di questo Stato, nonché di un
 del servizio;
 
 Statuto delle truppe del PPP
+
+0.510.1
 
 b)
 
@@ -635,6 +658,8 @@ delle autorità dello Stato d’invio al fine di fornire loro assistenza per l�
 
 11
 
+0.510.1
+
 Statuto dei militari
 
 8. Quando un accusato è stato giudicato conformemente alle disposizioni del presente articolo dalle autorità di una Parte contraente ed è stato prosciolto, o, in caso di
@@ -696,6 +721,8 @@ Statuto delle truppe del PPP
 
 (i)
 
+0.510.1
+
 se il danno è causato da un membro delle forze armate dell’altra Parte contraente, o da un dipendente di quest’ultima, nell’esercizio delle sue funzioni
 nell’ambito del Trattato dell’Atlantico del Nord; o
 
@@ -751,6 +778,8 @@ Lussemburgo: Fr.l. 70 000
 Paesi Bassi: FL 5320
 
 13
+
+0.510.1
 
 Statuto dei militari
 
@@ -812,6 +841,8 @@ contraenti secondo le seguenti condizioni:
 
 Statuto delle truppe del PPP
 
+0.510.1
+
 (i)
 
 quando è responsabile un solo Stato d’invio, l’ammontare dell’indennità è suddiviso fino a concorrenza del 25 % per lo Stato ricevente e del
@@ -865,6 +896,8 @@ indugio se procedere ad un indennizzo a titolo gratuito, ed in tal caso, ne fiss
 
 15
 
+0.510.1
+
 Statuto dei militari
 
 c)
@@ -915,6 +948,8 @@ RU 2009 5321
 
 Statuto delle truppe del PPP
 
+0.510.1
+
 intese saranno per quanto possibile conformi ai regolamenti concernenti l’alloggio e
 l’acquartieramento del personale analogo dello Stato ricevente. In assenza di una
 convenzione che stipuli il contrario, i diritti e gli obblighi nascenti dall’occupazione
@@ -954,6 +989,8 @@ Stato.
 2. Il presente articolo non esonera in alcun modo il membro di una forza armata o di
 un elemento civile dalle imposte relative alle attività generatrici di profitti, diverse
 17
+
+0.510.1
 
 Statuto dei militari
 
@@ -1004,6 +1041,8 @@ in tal modo prevista in franchigia è subordinata al deposito presso l’Ufficio
 
 Statuto delle truppe del PPP
 
+0.510.1
+
 dogane – a sostegno dei documenti doganali che si sarà convenuto di fornire – di un
 attestato la cui forma sia stata accettata dallo Stato ricevente e dallo Stato d’invio,
 firmato da una persona abilitata a tal fine dallo Stato d’invio. La designazione della
@@ -1049,6 +1088,8 @@ utile.
 
 19
 
+0.510.1
+
 Statuto dei militari
 
 delle aeronavi e dei battelli militari di una forza armata o di un elemento civile,
@@ -1090,6 +1131,8 @@ autorità competenti di tale forza armata.
 
 Statuto delle truppe del PPP
 
+0.510.1
+
 Art. XIV
 1. Una forza, un elemento civile, i loro membri nonché le persone a loro carico sono
 assoggettate alle regole del controllo dei cambi dello Stato d’invio e devono conformarsi ai regolamenti dello Stato ricevente.
@@ -1121,6 +1164,8 @@ Art. XVIII
 la data di questi depositi a ciascun Stato firmatario.
 
 21
+
+0.510.1
 
 Statuto dei militari
 
@@ -1161,6 +1206,8 @@ detta entrata in vigore avviene dopo questo termine.
 
 Statuto delle truppe del PPP
 
+0.510.1
+
 3. Uno Stato che ha reso la dichiarazione prevista al paragrafo 2 precedente del presente articolo al fine di estendere la Convenzione ad un territorio di cui esso cura le
 relazioni internazionali, può denunciare la Convenzione alle condizioni previste
 all’articolo 19 separatamente per quanto concerne questo territorio.
@@ -1173,6 +1220,8 @@ trasmetterà copie autentiche a tutti i governi firmatari ed aderenti.
 
 23
 
-Statuto dei militari
+0.510.1
 
 24
+
+Statuto dei militari
