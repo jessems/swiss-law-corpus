@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2008-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20080104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20080104-de-pdf-a.pdf"
+version: "2008-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20081020/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20081020-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 5. März 2008)
+(Stand am 20. Oktober 2008)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -435,7 +435,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 1. März 20089
+Geltungsbereich am 20. Oktober 20089
 Vertragsstaaten
 
 Ratifikation
@@ -458,7 +458,7 @@ Australien
 Bahrain
 Bangladesch
 Belarus
-Belgien* a
+Belgien*
 Belize
 Benin
 Bolivien
@@ -470,10 +470,10 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-Chinab
+Chinaa
 Macau
 Costa Rica
-Dänemark* c
+Dänemark* b
 Dominica
 Dominikanische Republik
 Ecuador
@@ -486,7 +486,7 @@ Georgien
 
 19. September 2002 B
 5. Februar
-2008
+2008 B
 12. Juli
 2002 B
 27. Dezember 2006 B
@@ -633,7 +633,7 @@ Georgien
 10
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+(http://www.eda.admin.ch/vertraege).
 
 0.107.2
 
@@ -646,12 +646,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Griechenland
 Guatemala
 Heiliger Stuhl
 Honduras
 Indien
+Irak
 Iran
 Island
+Israel
 Italien
 Japan
 Jemen
@@ -660,7 +663,7 @@ Kambodscha
 Kanada
 Kap Verde
 Kasachstan
-Katar*
+Katar
 Kirgisistan
 Kolumbien*
 Komoren
@@ -683,13 +686,13 @@ Mauretanien
 Mazedonien
 Mexiko
 Moldau*
+Monaco
 Mongolei
 Montenegro
 Mosambik
-Namibia
-Nepal
-Nicaragua
 
+22. Februar
+2008
 9. Mai
 2002
 24. Oktober
@@ -698,9 +701,13 @@ Nicaragua
 2002 B
 16. August
 2005
+24. Juni
+2008 B
 26. September 2007 B
 9. Juli
 2001
+23. Juli
+2008
 9. Mai
 2002
 24. Januar
@@ -751,18 +758,16 @@ Nicaragua
 2002
 12. April
 2007
+24. September 2008
 27. Juni
 2003
 23. Oktober
 2006 N
 6. März
 2003 B
-16. April
-2002
-20. Januar
-2006
-2. Dezember 2004 B
 
+22. März
+2008
 9. Juni
 2002
 18. Januar
@@ -770,10 +775,14 @@ Nicaragua
 8. Juni
 2002
 16. September 2005
+24. Juli
+2008
 26. Oktober
 2007
 18. Januar
 2002
+23. August
+2008
 9. Juni
 2002
 24. Februar
@@ -831,18 +840,14 @@ Nicaragua
 2002
 12. Mai
 2007
+24. Oktober
+2008
 27. Juli
 2003
 3. Juni
 2006
 6. April
 2003
-16. Mai
-2002
-20. Februar
-2006
-2. Januar
-2005
 
 11
 
@@ -857,7 +862,10 @@ Beitritt (B)
 
 Inkrafttreten
 
-Niederlanded
+Namibia
+Nepal
+Nicaragua
+Niederlandec
 Aruba
 Niger
 Norwegen**
@@ -899,6 +907,11 @@ Uruguay
 Vanuatu
 Venezuela
 
+16. April
+2002
+20. Januar
+2006
+2. Dezember 2004 B
 23. August
 2005
 17. Oktober
@@ -971,6 +984,12 @@ Venezuela
 8. Mai
 2002
 
+16. Mai
+2002
+20. Februar
+2006
+2. Januar
+2005
 23. September 2005
 17. Oktober
 2006
@@ -1077,7 +1096,6 @@ Zypern**
 a
 b
 c
-d
 
 2003
 2002
@@ -1089,7 +1107,6 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Für das Königreich Belgien.
 Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
 Das Protokoll gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
