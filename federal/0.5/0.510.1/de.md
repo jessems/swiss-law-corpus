@@ -4,8 +4,8 @@ sr: "0.510.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/428"
 title: "Übereinkommen vom 19. Juni 1995 zwischen den Vertragsstaaten des Nordatlantikvertrags und den anderen an der Partnerschaft für den Frieden teilnehmenden Staaten über die Rechtsstellung ihrer Truppen (PfP-Truppenstatut) (mit Anhang)"
 lang: "de"
-version: "2003-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20030509/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20030509-de-pdf-a.pdf"
+version: "2008-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20081020/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20081020-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen in Brüssel am 19. Juni 1995
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. April 2003
 In Kraft getreten für die Schweiz am 9. Mai 2003
 
-(Stand am 2. September 2003)
+(Stand am 20. Oktober 2008)
 
 Die Vertragsstaaten
 des am 4. April 1949 in Washington beschlossenen Nordatlantikvertrags
@@ -35,16 +35,16 @@ dort aufgenommen werden können;
 eingedenk dessen, dass die Beschlüsse zur Entsendung und Aufnahme von Truppen
 auch weiterhin Gegenstand von Sondervereinbarungen zwischen den betroffenen
 Vertragsstaaten sein werden;
-in dem Wunsch jedoch, die Rechtsstellung dieser Truppen während ihres Aufenthaltes im Hoheitsgebiet eines andern Vertragsstaates festuzulegen;
+in dem Wunsch jedoch, die Rechtsstellung dieser Truppen während ihres Aufenthaltes im Hoheitsgebiet eines andern Vertragsstaates festzulegen;
 eingedenk des am 19. Juni 19512 in London beschlossenen Abkommens zwischen
 den Parteien des Nordatlantikvertrags über die Rechtsstellung ihrer Truppen,
 sind wie folgt übereingekommen:
-
 Art. I
 Soweit in diesem Übereinkommen und in einem etwaigen Zusatzprotokoll in Bezug
 auf dessen Vertragsparteien nichts anderes bestimmt ist, wenden alle Vertragsstaaten
 dieses Übereinkommens die Bestimmungen des am 19. Juni 1951 in London beschlossenen Abkommens zwischen den Parteien des Nordatlantikvertrags über die
 Rechtsstellung ihrer Truppen, im folgenden als NATO-Truppenstatut bezeichnet, so
+
 AS 2003 3105
 1
 Übersetzung des englischen Originaltextes.
@@ -72,9 +72,10 @@ als Bezugnahmen auf die Partnerschaft für den Frieden.
 Art. III
 Zur Durchführung dieses Übereinkommens im Hinblick auf Angelegenheiten, die
 Vertragsparteien betreffen, welche nicht Vertragsparteien des NATO-Truppenstatuts
-sind, werden die Bestimmungen des NATO-Truppenstatuts, die vorsehen, dass Anträge oder Meinungsverscheidenheiten dem Nordatlantikrat, dem Vorsitzenden der
-Nordatlantikratsstellvertreter oder einem Schiedsrichter zu unterbreiten sind, so ausgelegt, dass die betroffenen Vertragsparteien diese Angelegenheiten untereinander
-durch Verhandlungen ohne Inanspruchnahme aussenstehender Gerichte regeln.
+sind, werden die Bestimmungen des NATO-Truppenstatuts, die vorsehen, dass
+Anträge oder Meinungsverschiedenheiten dem Nordatlantikrat, dem Vorsitzenden
+der Nordatlantikratsstellvertreter oder einem Schiedsrichter zu unterbreiten sind, so
+ausgelegt, dass die betroffenen Vertragsparteien diese Angelegenheiten untereinander durch Verhandlungen ohne Inanspruchnahme aussenstehender Gerichte regeln.
 Art. IV
 Dieses Übereinkommen kann in Übereinstimmung mit dem Völkerrecht ergänzt
 oder anderweitig abgeändert werden.
@@ -85,8 +86,11 @@ Frieden unterzeichnet.
 Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden bei der Regierung der Vereinigten Staaten von Amerika hinterlegt, die allen Unterzeichnerstaaten
 jede Hinterlegung notifiziert.
 3. Dreissig Tage nach dem Tag, an dem drei Unterzeichnerstaaten, darunter mindestens eine Vertragspartei des NATO-Truppenstatuts und ein Staat, der die Einladung
-zur Partnerschaft für den Frieden angenommen und das Rahmendokument der Partnerschaft für den Frieden unterzeichnet hat, ihre Ratifikations-, Annahme- oder Genehmigungsurkunden hinterlegt haben, tritt dieses Übereinkommen für diese Staaten
-in Kraft. Es tritt für jeden andern Unterzeichnerstaat dreissig Tage nach Hinterlegung seiner Urkunde in Kraft.
+zur Partnerschaft für den Frieden angenommen und das Rahmendokument der
+Partnerschaft für den Frieden unterzeichnet hat, ihre Ratifikations-, Annahme- oder
+Genehmigungsurkunden hinterlegt haben, tritt dieses Übereinkommen für diese
+Staaten in Kraft. Es tritt für jeden andern Unterzeichnerstaat dreissig Tage nach
+Hinterlegung seiner Urkunde in Kraft.
 
 2
 
@@ -97,12 +101,15 @@ PfP-Truppenstatut
 Art. VI
 Dieses Übereinkommen kann von jeder Vertragspartei desselben durch schriftliche
 Kündigungsanzeige an die Regierung der Vereinigten Staaten von Amerika gekündigt werden; diese wird allen Unterzeichnerstaaten jede Kündigung notifizieren. Die
-Kündigung wird ein Jahr nach Eingang der Anzeige bei der Regierung der Vereinigten Staaten von Amerika wirksam. Nach Ablauf dieses Jahres tritt das Übereinkommen für die kündigende Vertragspartei ausser in Bezug auf die Regelung offener Ansprüche, die vor dem Wirksamwerden der Kündigung entstanden sind, ausser
+Kündigung wird ein Jahr nach Eingang der Anzeige bei der Regierung der Vereinigten Staaten von Amerika wirksam. Nach Ablauf dieses Jahres tritt das Übereinkommen für die kündigende Vertragspartei ausser in Bezug auf die Regelung offener
+Ansprüche, die vor dem Wirksamwerden der Kündigung entstanden sind, ausser
 Kraft, bleibt jedoch für die übrigen Vertragsparteien weiterhin in Kraft.
-Zu Urkund dessen haben die von ihren Regierungen gehörig bevollmächtigten Unterzeichneten dieses Übereinkommen unterschrieben.
+Zu Urkund dessen haben die von ihren Regierungen gehörig bevollmächtigten
+Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen in Brüssel am 19. Juni 1995 in englischer und französischer Sprache,
-wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv der Regierung der Vereinigten Staaten von Amerika hinterlegt wird. Die Regierung der Vereinigten Staaten von Amerika übermittelt allen Unterzeichnerstaaten
-beglaubigte Abschriften.
+wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
+Archiv der Regierung der Vereinigten Staaten von Amerika hinterlegt wird. Die
+Regierung der Vereinigten Staaten von Amerika übermittelt allen Unterzeichnerstaaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 3
@@ -111,234 +118,231 @@ beglaubigte Abschriften.
 
 Status von Angehörigen der Armee
 
-Geltungsbereich des Übereinkommens am 5. Mai 2003
+Geltungsbereich am 20. Oktober 20083
 Vertragsstaaten
 
 Ratifikation
 
+In-Kraft-Treten
+
 Albanien
 Aserbaidschan
-Belgien
+Belgien*
 Bulgarien
 Dänemark*
 Deutschland*
-Estland
+Estland*
 Finnland*
-Frankreich
+Frankreich*
 Georgien
-Griechenland
+Griechenland*
 Italien
-Kanada
+Kanada*
 Kasachstan
-Kroatien
-Lettland
-Litauen
+Kroatien*
+Lettland*
+Litauen*
 Luxemburg
 Mazedonien
 Moldau
 Niederlande*
 Norwegen*
 Österreich*
-Polen
-Portugal
-Rumänien
+Polen*
+Portugal*
+Rumänien*
+Russland*
 Schweden*
-Schweiz**
-Slowakei
-Slowenien
+Schweiz*
+Slowakei*
+Slowenien*
 Spanien*
 Tschechische Republik
-Türkei
+Türkei*
 Ukraine
 Ungarn
 Usbekistan
-Vereinigte Staaten
-Vereinigtes Königreich*
+Vereinigte Staaten*
 
 9. Mai
+1996
 3. März
+2000
 10. Oktober
+1997
 29. Mai
+1996
 8. Juli
-24. September
+1999
+24. September 1998
 7. August
+1996
 2. Juli
+1997
 1. Februar
+2000
 19. Mai
+1997
 30. Juni
-23. September
+2000
+23. September 1998
 2. Mai
-6. November
+1996
+6. November 1997
 11. Januar
+2002
 19. April
+1996
 15. August
-14. September
+1996
+14. September 2001
 19. Juni
+1996
 1. Oktober
+1997
 26. Juni
+1997
 4. Oktober
+1996
 3. August
+1998
 4. April
+1997
 4. Februar
+2000
 5. Juni
-13. November
+1996
+28. August
+2007
+13. November 1996
 9. April
-13. Dezember
+2003
+13. Dezember 1995
 18. Januar
+1996
 4. Februar
+1998
 27. März
+1996
 20. April
+2000
 26. April
-14. Dezember
+2000
+14. Dezember 1995
 30. Januar
+1997
 9. August
-22. Juni
+1995
 
-*
+8. Juni
+1996
+2. April
+2000
+9. November 1997
+28. Juni
+1996
+7. August
+1999
+24. Oktober
+1998
+6. September 1996
+1. August
+1997
+2. März
+2000
+18. Juni
+1997
+30. Juli
+2000
+23. Oktober
+1998
+1. Juni
+1996
+6. Dezember 1997
+10. Februar
+2002
+19. Mai
+1996
+14. September 1996
+14. Oktober
+2001
+19. Juli
+1996
+31. Oktober
+1997
+26. Juli
+1997
+3. November 1996
+2. September 1998
+4. Mai
+1997
+5. März
+2000
+5. Juli
+1996
+27. September 2007
+13. Dezember 1996
+9. Mai
+2003
+13. Januar
+1996
+17. Februar
+1996
+6. März
+1998
+26. April
+1996
+20. Mai
+2000
+26. Mai
+2000
+13. Januar
+1996
+1. März
+1997
+13. Januar
+1996
 
-**
+3
 
 4
 
-In-Kraft-Treten
-
-1996
-2000
-1997
-1996
-1999
-1998
-1996
-1997
-2000
-1997
-2000
-1998
-1996
-1997
-2002
-1996
-1996
-2001
-1996
-1997
-1997
-1996
-1998
-1997
-2000
-1996
-1996
-2003
-1995
-1996
-1998
-1996
-2000
-2000
-1995
-1997
-1995
-1999
-
-8. Juni
-2. April
-9. November
-28. Juni
-7. August
-24. Oktober
-6. September
-1. August
-2. März
-18. Juni
-30. Juli
-23. Oktober
-1. Juni
-6. Dezember
-10. Februar
-19. Mai
-14. September
-14. Oktober
-19. Juli
-31. Oktober
-26. Juli
-3. November
-2. September
-4. Mai
-5. März
-5. Juli
-13. Dezember
-9. Mai
-13. Januar
-17. Februar
-6. März
-26. April
-20. Mai
-26. Mai
-13. Januar
-1. März
-13. Januar
-22. Juli
-
-1996
-2000
-1997
-1996
-1999
-1998
-1996
-1997
-2000
-1997
-2000
-1998
-1996
-1997
-2002
-1996
-1996
-2001
-1996
-1997
-1997
-1996
-1998
-1997
-2000
-1996
-1996
-2003
-1996
-1996
-1998
-1996
-2000
-2000
-1996
-1997
-1996
-1999
-
-Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht
-veröffentlicht. Die englischen Texte können bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden
-Vorbehalte und Erklärungen siehe hiernach
-
-PfP-Truppenstatut
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.510.1
 
+PfP-Truppenstatut
+
+Vereinigtes Königreich*
+*
+
+22. Juni
+
+1999
+
+22. Juli
+
+1999
+
+Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht
+veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
+
 Vorbehalte und Erklärung der Schweiz zum NATO-Truppenstatut
 Vorbehalt zu Artikel VII Absätze 5 und 6
-I. Die Schweiz wird Mitglieder einer Truppe, eines zivilen Gefolges oder deren Angehörige nur dann an die nach Artikel VII Absatz 5 des NATO-Truppenstatuts zuständigen Behörden des Entsende- oder des Aufnahmestaates übergeben oder in solchen Fällen nach Absatz 6 Rechtshilfe leisten, wenn der ersuchende Staat die Garantie abgibt, dass die Todesstrafe gegenüber diesen Personen weder ausgesprochen
-noch vollzogen wird.
+I. Die Schweiz wird Mitglieder einer Truppe, eines zivilen Gefolges oder deren
+Angehörige nur dann an die nach Artikel VII Absatz 5 des NATO-Truppenstatuts
+zuständigen Behörden des Entsende- oder des Aufnahmestaates übergeben oder in
+solchen Fällen nach Absatz 6 Rechtshilfe leisten, wenn der ersuchende Staat die
+Garantie abgibt, dass die Todesstrafe gegenüber diesen Personen weder ausgesprochen noch vollzogen wird.
 II. Die Schweiz wird Mitglieder einer Truppe eines zivilen Gefolges oder deren
-Angehörige nicht an die nach Artikel VII Absatz 5 des NATO-Truppenstatuts zuständigen Behörden des Entsende- oder des Aufnahmestaates übergeben und in solchen Fällen nach Absatz 6 Rechtshilfe leisten,
+Angehörige nicht an die nach Artikel VII Absatz 5 des NATO-Truppenstatuts zuständigen Behörden des Entsende- oder des Aufnahmestaates übergeben und in
+solchen Fällen nach Absatz 6 Rechtshilfe leisten,
 i.
 
 wenn ernstliche Gründe für die Annahme bestehen, dass diese Personen der
-Folter oder unmenschlichen oder erniedrigender Strafe oder Behandlung
-unterworfen sein würden,
+Folter oder unmenschlichen oder erniedrigender Strafe oder Behandlung unterworfen sein würden,
 
 ii.
 
@@ -348,13 +352,13 @@ einem dieser Gründe erschwert werden könnte.
 
 Vorbehalt zu Artikel XIII
 Die Schweiz gewährt Amts- oder Rechtshilfe in Fiskalsachen. Gegenstand der
-Amtshilfe bildt die richtige Anwendung der Abkommen zur Vermeidung der Doppelbesteuerung und die Vermeidung einer missbräuchlichen Anwendung derselben.
-Rechtshilfe gewährt die Schweiz nur bei Abgabebetrug und unter der Voraussetzung
-der Reziprozität.
+Amtshilfe bildet die richtige Anwendung der Abkommen zur Vermeidung der
+Doppelbesteuerung und die Vermeidung einer missbräuchlichen Anwendung derselben. Rechtshilfe gewährt die Schweiz nur bei Abgabebetrug und unter der Voraussetzung der Reziprozität.
 Erklärung zu Artikel VII
-Die Akzeptierung der Straf- und Disziplinargerichtsbarkeit ausländischer Militärbehörden eines Entsendestaates nach Artikel VII des NATO-Truppenstatus durch die
-Schweiz bezieht sich nicht auf die Verhandlung, die Urteilsberatung und die Verkündung des Urteils durch ein Strafgericht des Entsendestaates auf dem Gebiet der
-Schweiz.
+Die Akzeptierung der Straf- und Disziplinargerichtsbarkeit ausländischer Militärbehörden eines Entsendestaates nach Artikel VII des NATO-Truppenstatus durch
+die Schweiz bezieht sich nicht auf die Verhandlung, die Urteilsberatung und die
+Verkündung des Urteils durch ein Strafgericht des Entsendestaates auf dem Gebiet
+der Schweiz.
 
 5
 
@@ -362,21 +366,24 @@ Schweiz.
 
 Status von Angehörigen der Armee
 
-Anhang
-
 Abkommen
 zwischen den Parteien des Nordatlantikvertrags
 über die Rechtsstellung ihrer Truppen
+
+Anhang
+
 (NATO-Truppenstatut)
 vom 19. Juni 1951
 
 Die Parteien des am 4. April 1949 in Washington unterzeichneten Nordatlantikvertrags,
-In Anbetracht der Tatsache, dass die Truppen einer Vertragspartei nach Vereinbarung zur Ausübung des Dienstes in das Hoheitsgebiet einer anderen Vertragspartei entsandt werden können;
+In Anbetracht der Tatsache, dass die Truppen einer Vertragspartei nach Vereinbarung zur Ausübung des Dienstes in das Hoheitsgebiet einer anderen Vertragspartei
+entsandt werden können;
 Im Bewusstsein, dass der Beschluss, sie zu entsenden, und die Bedingungen, unter
-denen sie entsandt werden, auch weiterhin Sondervereinbarungen zwischen den beteiligten Vertragsparteien unterliegen, soweit die Bedingungen nicht in diesem Abkommen festgelegt sind;
+denen sie entsandt werden, auch weiterhin Sondervereinbarungen zwischen den
+beteiligten Vertragsparteien unterliegen, soweit die Bedingungen nicht in diesem
+Abkommen festgelegt sind;
 In dem Wunsche jedoch, die Rechtsstellung dieser Truppen während ihres Aufenthaltes im Hoheitsgebiet einer anderen Vertragspartei festzulegen,
 sind wie folgt übereingekommen:
-
 Art. I
 1. In diesem Abkommen bedeutet der Ausdruck:
 
@@ -387,16 +394,14 @@ a.
 «Truppe» das zu den Land-, See- und Luftstreitkräften gehörende Personal
 einer Vertragspartei, wenn es sich im Zusammenhang mit seinen Dienstobliegenheiten in dem Hoheitsgebiet einer anderen Vertragspartei innerhalb
 des Gebietes des Nordatlantikvertrags befindet, mit der Massgabe jedoch,
-dass die beiden beteiligten Vertragsparteien vereinbaren können, dass gewisse Personen, Einheiten oder Verbände nicht als eine «Truppe» im Sinne
-dieses Abkommens oder als deren Bestandteil anzusehen sind;
+dass die beiden beteiligten Vertragsparteien vereinbaren können, dass gewisse Personen, Einheiten oder Verbände nicht als eine «Truppe» im Sinne dieses Abkommens oder als deren Bestandteil anzusehen sind;
 
 b.
 
 «Ziviles Gefolge» das die Truppe einer Vertragspartei begleitende Zivilpersonal, das bei den Streitkräften dieser Vertragspartei beschäftigt ist, soweit
 es sich nicht um Staatenlose handelt oder um Staatsangehörige eines Staates,
 der nicht Partei des Nordatlantikvertrags ist, oder um Staatsangehörige des
-Staates, in welchem die Truppe stationiert ist, oder um Personen, die dort
-ihren gewöhnlichen Aufenthalt haben;
+Staates, in welchem die Truppe stationiert ist, oder um Personen, die dort ihren gewöhnlichen Aufenthalt haben;
 
 c.
 
@@ -427,10 +432,11 @@ g.
 «Nordatlantikrat» den gemäss Artikel 9 des Nordatlantikvertrags errichteten
 Rat oder die zum Handeln in seinem Namen befugten nachgeordneten Stellen.
 
-2. Dieses Abkommen gilt für die Behörden politischer Untergliederungen der Vertragsparteien innerhalb der Hoheitsgebiete, auf die das Abkommen gemäss Artikel XX angewendet oder erstreckt wird, ebenso wie für die Zentralbehörden dieser
-Vertragsparteien, jedoch mit der Massgabe, dass Vermögenswerte, die politischen
-Untergliederungen gehören, nicht als Vermögenswerte einer Vertragspartei im Sinne
-des Artikels VIII anzusehen sind.
+2. Dieses Abkommen gilt für die Behörden politischer Untergliederungen der
+Vertragsparteien innerhalb der Hoheitsgebiete, auf die das Abkommen gemäss
+Artikel XX angewendet oder erstreckt wird, ebenso wie für die Zentralbehörden
+dieser Vertragsparteien, jedoch mit der Massgabe, dass Vermögenswerte, die politischen Untergliederungen gehören, nicht als Vermögenswerte einer Vertragspartei
+im Sinne des Artikels VIII anzusehen sind.
 Art. II
 Eine Truppe und ihr ziviles Gefolge, ihre Mitglieder sowie deren Angehörige haben
 die Pflicht, das Recht des Aufnahmestaates zu achten und sich jeder mit dem Geiste
@@ -438,7 +444,9 @@ dieses Abkommens nicht zu vereinbarenden Tätigkeit, insbesondere jeder politisc
 Entsendestaates, die hierfür erforderlichen Massnahmen zu treffen.
 Art. III
 1. Unter den in Absatz 2 festgelegten Bedingungen und vorbehältlich der Erfüllung
-der von dem Aufnahmestaat für die Ein- und Ausreise einer Truppe oder ihrer Mitglieder vorgeschriebenen Förmlichkeiten sind diese Mitglieder von Pass- und Sichtvermerksbestimmungen sowie von der Einreisekontrolle beim Betreten oder Verlassen des Hoheitsgebietes eines Aufnahmestaates befreit. Sie sind ferner von den Bestimmungen des Aufnahmestaates über die Registrierung und Kontrolle von Ausländern befreit, erwerben jedoch keinerlei Recht auf ständigen Aufenthalt oder
+der von dem Aufnahmestaat für die Ein- und Ausreise einer Truppe oder ihrer Mitglieder vorgeschriebenen Förmlichkeiten sind diese Mitglieder von Pass- und Sichtvermerksbestimmungen sowie von der Einreisekontrolle beim Betreten oder Verlassen des Hoheitsgebietes eines Aufnahmestaates befreit. Sie sind ferner von den
+Bestimmungen des Aufnahmestaates über die Registrierung und Kontrolle von
+Ausländern befreit, erwerben jedoch keinerlei Recht auf ständigen Aufenthalt oder
 Wohnsitz in den Hoheitsgebieten des Aufnahmestaates.
 2. Für Mitglieder einer Truppe sind nur die folgenden Urkunden erforderlich. Sie
 sind auf Verlangen vorzuweisen:
@@ -450,8 +458,7 @@ Lichtbild;
 b.
 
 ein Einzel- oder Sammelmarschbefehl in der Sprache des Entsendestaates
-sowie in englischer und französischer Sprache, ausgestellt von einer zuständigen Dienststelle des Entsendestaates oder der Nordatlantikvertrags-Organisation; er muss die Stellung der Einzelperson oder Gruppe als Mitglied
-einer Truppe bescheinigen und die befohlene Marschbewegung bezeichnen.
+sowie in englischer und französischer Sprache, ausgestellt von einer zuständigen Dienststelle des Entsendestaates oder der Nordatlantikvertrags-Organisation; er muss die Stellung der Einzelperson oder Gruppe als Mitglied einer Truppe bescheinigen und die befohlene Marschbewegung bezeichnen.
 7
 
 0.510.1
@@ -462,8 +469,9 @@ Der Aufnahmestaat kann verlangen, dass Marschbefehle von seinem zuständigen Ver
 3. Mitglieder eines zivilen Gefolges und Angehörige sind in ihren Pässen als solche
 zu bezeichnen.
 4. Scheidet ein Mitglied einer Truppe oder eines zivilen Gefolges aus dem Dienst
-des Entsendestaates aus, ohne heimgeschafft zu werden, so benachrichtigen die Behörden des Entsendestaates unverzüglich die Behörden des Aufnahmestaates unter
-Angabe aller etwa geforderten Einzelheiten. In entsprechender Weise benachrichtigen die Behörden des Entsendestaates die Behörden des Aufnahmestaates,
+des Entsendestaates aus, ohne heimgeschafft zu werden, so benachrichtigen die
+Behörden des Entsendestaates unverzüglich die Behörden des Aufnahmestaates
+unter Angabe aller etwa geforderten Einzelheiten. In entsprechender Weise benachrichtigen die Behörden des Entsendestaates die Behörden des Aufnahmestaates,
 wenn ein Mitglied sich länger als 21 Tage unerlaubt entfernt hat.
 5. Hat der Aufnahmestaat verlangt, dass ein Mitglied einer Truppe oder eines zivilen Gefolges aus seinem Hoheitsgebiet entfernt wird, oder hat er einen Ausweisungsbefehl gegen ein früheres Mitglied einer Truppe oder eines zivilen Gefolges
 oder gegen einen Angehörigen eines Mitglieds oder früheren Mitglieds erlassen, so
@@ -532,8 +540,7 @@ sind.
 
 c.
 
-Im Sinne dieses Absatzes und des Absatzes 3 sind strafbare Handlungen
-gegen die Sicherheit eines Staates:
+Im Sinne dieses Absatzes und des Absatzes 3 sind strafbare Handlungen gegen die Sicherheit eines Staates:
 i. Hochverrat,
 ii. Sabotage, Spionage oder Verletzung eines Gesetzes, das sich auf Amtsgeheimnisse dieses Staates oder auf Geheimnisse im Zusammenhang
 mit der Landesverteidigung dieses Staates bezieht.
@@ -555,8 +562,8 @@ Status von Angehörigen der Armee
 
 ii.
 
-strafbare Handlungen, die sich aus einer Handlung oder Unterlassung
-in Ausübung des Dienstes ergeben.
+strafbare Handlungen, die sich aus einer Handlung oder Unterlassung in
+Ausübung des Dienstes ergeben.
 
 b.
 
@@ -575,9 +582,9 @@ Entsendestaates nicht das Recht, die Gerichtsbarkeit über Personen auszuüben, 
 Staatsangehörige des Aufnahmestaates sind oder dort ihren gewöhnlichen Aufenthalt haben, es sei denn, dass diese Personen Mitglieder der Truppe des Entsendestaates sind.
 5. a.
 
-Die Behörden des Aufnahme- und des Entsendestaates unterstützen sich gegenseitig bei der Festnahme von Mitgliedern einer Truppe oder eines zivilen
-Gefolges oder von deren Angehörigen im Hoheitsgebiet des Aufnahmestaates und bei der Übergabe dieser Personen an die Behörde, die gemäss den
-obigen Bestimmungen die Gerichtsbarkeit auszuüben hat.
+Die Behörden des Aufnahme- und des Entsendestaates unterstützen sich
+gegenseitig bei der Festnahme von Mitgliedern einer Truppe oder eines zivilen Gefolges oder von deren Angehörigen im Hoheitsgebiet des Aufnahmestaates und bei der Übergabe dieser Personen an die Behörde, die gemäss
+den obigen Bestimmungen die Gerichtsbarkeit auszuüben hat.
 
 b.
 
@@ -587,20 +594,22 @@ Truppe oder eines zivilen Gefolges oder eines Angehörigen.
 
 c.
 
-Ein einer strafbaren Handlung beschuldigtes Mitglied einer Truppe oder
-eines zivilen Gefolges, über das der Aufnahmestaat die Gerichtsbarkeit auszuüben hat, verbleibt, falls es sich in den Händen des Entsendestaates befindet, in dessen Gewahrsam, bis es von dem Aufnahmestaat unter Anklage gestellt wird.
+Ein einer strafbaren Handlung beschuldigtes Mitglied einer Truppe oder eines zivilen Gefolges, über das der Aufnahmestaat die Gerichtsbarkeit auszuüben hat, verbleibt, falls es sich in den Händen des Entsendestaates befindet,
+in dessen Gewahrsam, bis es von dem Aufnahmestaat unter Anklage gestellt
+wird.
 
 6. a.
 
-Die Behörden des Aufnahme- und des Entsendestaates unterstützen sich gegenseitig bei der Durchführung aller erforderlichen Ermittlungen in Strafsachen sowie bei der Beschaffung von Beweismitteln, einschliesslich der Beschlagnahme und geeignetenfalls der Aushändigung von Gegenständen, die
-mit einer strafbaren Handlung im Zusammenhang stehen. Die Aushändigung
-derartiger Gegenstände kann jedoch von deren Rückgabe innerhalb einer
-von der aushändigenden Behörde bestimmten Frist abhängig gemacht werden.
+Die Behörden des Aufnahme- und des Entsendestaates unterstützen sich
+gegenseitig bei der Durchführung aller erforderlichen Ermittlungen in Strafsachen sowie bei der Beschaffung von Beweismitteln, einschliesslich der
+Beschlagnahme und geeignetenfalls der Aushändigung von Gegenständen,
+die mit einer strafbaren Handlung im Zusammenhang stehen. Die Aushändigung derartiger Gegenstände kann jedoch von deren Rückgabe innerhalb einer von der aushändigenden Behörde bestimmten Frist abhängig gemacht
+werden.
 
 b.
 
-Die Behörden der Vertragsparteien unterrichten sich in allen Fällen, in
-denen ihre Gerichtsbarkeit konkurriert, darüber, was veranlasst worden ist.
+Die Behörden der Vertragsparteien unterrichten sich in allen Fällen, in denen
+ihre Gerichtsbarkeit konkurriert, darüber, was veranlasst worden ist.
 
 7. a.
 
@@ -623,7 +632,9 @@ Behörden einer Vertragspartei gegen ihn durchgeführt wurde, freigesprochen wor
 Strafe verbüsst oder verbüsst hat oder begnadigt worden ist, kann er nicht wegen
 derselben Handlung innerhalb desselben Hoheitsgebietes von den Behörden einer
 anderen Vertragspartei erneut vor Gericht gestellt werden. Dieser Absatz schliesst
-nicht aus, dass die Militärbehörden des Entsendestaats ein Mitglied der Truppe dieses Staates wegen eines Dienstvergehens belangen, das in einer Handlung oder Unterlassung liegt, deretwegen von den Behörden einer anderen Vertragspartei ein
+nicht aus, dass die Militärbehörden des Entsendestaats ein Mitglied der Truppe
+dieses Staates wegen eines Dienstvergehens belangen, das in einer Handlung oder
+Unterlassung liegt, deretwegen von den Behörden einer anderen Vertragspartei ein
 Strafverfahren gegen dieses Mitglied durchgeführt wurde.
 9. Wird ein Mitglied einer Truppe oder eines zivilen Gefolges oder ein Angehöriger
 unter der Gerichtsbarkeit eines Aufnahmestaates strafrechtlich verfolgt, so hat er das
@@ -696,7 +707,8 @@ mit der Durchführung des Nordatlantikvertrags verwendet wurden.
 Auf Ansprüche einer Vertragspartei gegen eine andere Vertragspartei aus Bergung
 und Hilfeleistung zur See wird verzichtet, vorausgesetzt, dass das geborgene Schiff
 oder die geborgene Ladung einer Vertragspartei gehörte und von ihren Streitkräften
-im Zusammenhang mit der Durchführung des Nordatlantikvertrags verwendet wurde.
+im Zusammenhang mit der Durchführung des Nordatlantikvertrags verwendet
+wurde.
 2. a.
 
 Im Falle von Schäden, die an anderen einer Vertragspartei gehörenden und
@@ -712,9 +724,9 @@ b.
 Der unter Buchstabe a vorgesehene Schiedsrichter wird im Einvernehmen
 zwischen den beteiligten Vertragsparteien aus den Staatsangehörigen des
 Aufnahmestaates ausgewählt, die hohe richterliche Ämter innehaben oder
-innegehabt haben. Können die betreffenden Vertragsparteien sich nicht innerhalb von zwei Monaten über den Schiedsrichter einigen, so kann jede
-von ihnen den Vorsitzenden der Stellvertreter im Nordatlantikrat ersuchen,
-eine Person auszuwählen, die die obengenannten Voraussetzungen erfüllt,
+innegehabt haben. Können die betreffenden Vertragsparteien sich nicht innerhalb von zwei Monaten über den Schiedsrichter einigen, so kann jede von
+ihnen den Vorsitzenden der Stellvertreter im Nordatlantikrat ersuchen, eine
+Person auszuwählen, die die obengenannten Voraussetzungen erfüllt,
 
 c.
 
@@ -757,14 +769,15 @@ Vereinigte Staaten: $ 1400.
 
 g.
 
-Jede andere Vertragspartei, deren Vermögenswerte bei dem gleichen Ereignis beschädigt worden sind, verzichtet ebenfalls bis zur Höhe des obengenannten Betrages auf ihren Anspruch. Im Falle beträchtlicher Veränderung
-in den Wechselkursen zwischen diesen Währungen einigen sich die Vertragsparteien über die entsprechende Berichtigung der oben genannten Beträge.
+Jede andere Vertragspartei, deren Vermögenswerte bei dem gleichen Ereignis beschädigt worden sind, verzichtet ebenfalls bis zur Höhe des obengenannten Betrages auf ihren Anspruch. Im Falle beträchtlicher Veränderung in den Wechselkursen zwischen diesen Währungen einigen sich die
+Vertragsparteien über die entsprechende Berichtigung der oben genannten
+Beträge.
 
 3. Im Sinne der Absätze 1 und 2 umfasst der Ausdruck «einer Vertragspartei gehörend» auch Schiffe, die von der Vertragspartei als unbemannte Schiffe gechartert
-oder in Anspruch genommen oder von ihr als Prise beschlagnahmt worden sind (jedoch nur, soweit die Gefahr des Verlustes oder der Haftung nicht von einer anderen
-Person als dieser Vertragspartei getragen wird).
-4. Jede Vertragspartei verzichtet auf alle Ansprüche gegen eine andere Vertragspartei, die darauf beruhen, dass ein Mitglied ihrer Streitkräfte in Ausübung des
-Dienstes eine Körperverletzung oder den Tod erlitten hat.
+oder in Anspruch genommen oder von ihr als Prise beschlagnahmt worden sind
+(jedoch nur, soweit die Gefahr des Verlustes oder der Haftung nicht von einer anderen Person als dieser Vertragspartei getragen wird).
+4. Jede Vertragspartei verzichtet auf alle Ansprüche gegen eine andere Vertragspartei, die darauf beruhen, dass ein Mitglied ihrer Streitkräfte in Ausübung des Dienstes
+eine Körperverletzung oder den Tod erlitten hat.
 5. Ansprüche (ausgenommen vertragliche Ansprüche und Ansprüche, auf welche
 die Absätze 6 und 7 Anwendung finden), die sich daraus ergeben, dass durch Handlungen oder Unterlassungen von Mitgliedern einer Truppe oder eines zivilen Gefolges in Ausübung des Dienstes oder durch eine andere Handlung, Unterlassung oder
 Begebenheit, für die eine Truppe oder ein ziviles Gefolge rechtlich verantwortlich
@@ -793,8 +806,7 @@ c.
 
 Eine derartige Zahlung, gleichviel ob sie auf Grund einer aussergerichtlichen
 Regelung der Sache oder einer Entscheidung eines zuständigen Gerichtes
-des Aufnahmestaates erfolgt, oder ein rechtskräftiges, klageabweisendes
-Urteil eines solchen Gerichtes ist für die Vertragsparteien bindend und endgültig.
+des Aufnahmestaates erfolgt, oder ein rechtskräftiges, klageabweisendes Urteil eines solchen Gerichtes ist für die Vertragsparteien bindend und endgültig.
 
 d.
 
@@ -813,8 +825,7 @@ Anteil die Hälfte des Anteils, der auf jeden Entsendestaat entfällt.
 iii. Wurde der Schaden von den Streitkräften der Vertragsparteien verursacht und ist es nicht möglich, ihn mit Bestimmtheit einer oder mehreren dieser Streitkräfte zuzurechnen, so wird der Entschädigungsbetrag
 gleichmässig auf die beteiligten Vertragsparteien aufgeteilt; ist jedoch
 der Aufnahme-Staat nicht unter den Staaten, durch deren Streitkräfte
-der Schaden verursacht wurde, so beträgt sein Anteil die Hälfte des
-Anteils, der auf jeden der beteiligten Entsendestaaten entfällt.
+der Schaden verursacht wurde, so beträgt sein Anteil die Hälfte des Anteils, der auf jeden der beteiligten Entsendestaaten entfällt.
 iv. Jedes halbe Jahr übermittelt der Aufnahmestaat den beteiligten Entsendestaaten mit dem Ersuchen um Erstattung eine Aufstellung der Beträge, die er im Laufe des Halbjahres in den Fällen gezahlt hat, in denen
 die vorgeschlagene prozentuale Aufteilung angenommen wurde. Die
 Erstattung erfolgt innerhalb der kürzestmöglichen Zeit in der Währung
@@ -853,8 +864,7 @@ zukommenden Betrag und fertigen einen Bericht über die Angelegenheit an.
 
 b.
 
-Der Bericht wird den Behörden des Entsendestaates übergeben, die dann
-unverzüglich entscheiden, ob, und bejahendenfalls in welcher Höhe sie eine
+Der Bericht wird den Behörden des Entsendestaates übergeben, die dann unverzüglich entscheiden, ob, und bejahendenfalls in welcher Höhe sie eine
 Abfindung ohne Anerkennung einer Rechtspflicht (ex grada payment) anbieten wollen.
 
 c.
@@ -879,37 +889,46 @@ Unterlassung eines Mitgliedes einer Truppe oder eines zivilen Gefolges in Ausüb
 der Streitkräfte eines Entsendestaates unbefugt war, so ist die Frage einem gemäss
 Absatz 2 Buchstabe b ernannten Schiedsrichter vorzulegen, dessen Entscheidung
 über diesen Punkt endgültig und unanfechtbar ist.
-9. Hinsichtlich der Zivilgerichtsbarkeit des Aufnahmestaates darf der Entsendestaat
-für Mitglieder einer Truppe oder eines zivilen Gefolges keine Befreiung von der Gerichtsbarkeit des Aufnahmestaates über Absatz 5 Buchstabe g hinaus beanspruchen.
+
 15
 
 0.510.1
 
 Status von Angehörigen der Armee
 
+9. Hinsichtlich der Zivilgerichtsbarkeit des Aufnahmestaates darf der Entsendestaat
+für Mitglieder einer Truppe oder eines zivilen Gefolges keine Befreiung von der
+Gerichtsbarkeit des Aufnahmestaates über Absatz 5 Buchstabe g hinaus beanspruchen.
 10. Die Behörden des Entsendestaates und des Aufnahmestaates arbeiten bei der
 Beschaffung von Beweismitteln für eine gerechte Untersuchung und Erledigung von
 Ansprüchen, welche die Vertragsparteien betreffen, zusammen.
 Art. IX
 1. Die Mitglieder einer Truppe oder eines zivilen Gefolges und ihre Angehörigen
-können unter den gleichen Bedingungen wie die Staatsangehörigen des Aufnahmestaates an Ort und Stelle die für ihren eigenen Verbrauch erforderlichen Waren erwerben und sich die von ihnen benötigten Leistungen erbringen lassen.
-2. Die aus örtlichen Quellen für den Unterhalt einer Truppe oder eines zivilen Gefolges benötigten Waren werden in der Regel durch die Behörden beschafft, die solche Waren für die Streitkräfte des Aufnahmestaates beschaffen. Um Beschaffungen
-zu vermeiden, die sich auf die Wirtschaft des Aufnahmestaates schädlich auswirken
-würden, benennen die zuständigen Behörden dieses Staates erforderlichenfalls diejenigen Waren, deren Beschaffung eingeschränkt oder untersagt werden sollte.
-3. Vorbehältlich von Vereinbarungen, die bereits in Kraft sind oder zwischen bevollmächtigten Vertretern der Entsende- und der Aufnahmestaaten hernach etwa geschlossen werden, übernehmen allein die Behörden des Aufnahmestaates die Verantwortung dafür, dass geeignete Massnahmen getroffen werden, um einer Truppe
-oder einem zivilen Gefolge die von ihnen benötigten Liegenschaften sowie die zugehörigen Einrichtungen und Leistungen zur Verfügung zu stellen. Diese Vereinbarungen und Massnahmen haben soweit wiemöglich den Vorschriften über die Unterbringung des vergleichbaren Personals des Aufnahmestaates zu entsprechen. Soweit keine besondere entgegenstehende Vereinbarung getroffen ist, sind für die
-Rechte und Pflichten aus der Belegung oder der Benutzung der Liegenschaften, Einrichtungen oder Leistungen die Gesetze des Aufnahmestaates massgebend.
+können unter den gleichen Bedingungen wie die Staatsangehörigen des Aufnahmestaates an Ort und Stelle die für ihren eigenen Verbrauch erforderlichen Waren
+erwerben und sich die von ihnen benötigten Leistungen erbringen lassen.
+2. Die aus örtlichen Quellen für den Unterhalt einer Truppe oder eines zivilen
+Gefolges benötigten Waren werden in der Regel durch die Behörden beschafft, die
+solche Waren für die Streitkräfte des Aufnahmestaates beschaffen. Um Beschaffungen zu vermeiden, die sich auf die Wirtschaft des Aufnahmestaates schädlich auswirken würden, benennen die zuständigen Behörden dieses Staates erforderlichenfalls diejenigen Waren, deren Beschaffung eingeschränkt oder untersagt werden
+sollte.
+3. Vorbehältlich von Vereinbarungen, die bereits in Kraft sind oder zwischen bevollmächtigten Vertretern der Entsende- und der Aufnahmestaaten hernach etwa
+geschlossen werden, übernehmen allein die Behörden des Aufnahmestaates die
+Verantwortung dafür, dass geeignete Massnahmen getroffen werden, um einer
+Truppe oder einem zivilen Gefolge die von ihnen benötigten Liegenschaften sowie
+die zugehörigen Einrichtungen und Leistungen zur Verfügung zu stellen. Diese
+Vereinbarungen und Massnahmen haben soweit wie möglich den Vorschriften über
+die Unterbringung des vergleichbaren Personals des Aufnahmestaates zu entsprechen. Soweit keine besondere entgegenstehende Vereinbarung getroffen ist, sind für
+die Rechte und Pflichten aus der Belegung oder der Benutzung der Liegenschaften,
+Einrichtungen oder Leistungen die Gesetze des Aufnahmestaates massgebend.
 4. Der örtliche Bedarf einer Truppe oder eines zivilen Gefolges an zivilen Arbeitskräften wird in gleicher Weise wie der vergleichbare Bedarf des Aufnahmestaates
-und mit Unterstützung seiner Behörde über die Arbeitsvermittlungsstellen befriedigt. Die Anstellungs- und Arbeitsbedingungen, insbesondere die Löhne und Gehälter, die Zuschläge und die Arbeitsschutzbedingungen, bestimmen sich nach dem
-Recht des Aufnahmestaates. Solche bei einer Truppe oder einem zivilen Gefolge beschäftigten zivilen Arbeitnehmer gelten in keiner Beziehung als Mitglieder dieser
-Truppe oder dieses zivilen Gefolges.
+und mit Unterstützung seiner Behörde über die Arbeitsvermittlungsstellen befriedigt.
+Die Anstellungs- und Arbeitsbedingungen, insbesondere die Löhne und Gehälter,
+die Zuschläge und die Arbeitsschutzbedingungen, bestimmen sich nach dem Recht
+des Aufnahmestaates. Solche bei einer Truppe oder einem zivilen Gefolge beschäftigten zivilen Arbeitnehmer gelten in keiner Beziehung als Mitglieder dieser Truppe
+oder dieses zivilen Gefolges.
 5. Stehen einer Truppe oder einem zivilen Gefolge an deren Stationierungsort keine
 ausreichenden eigenen ärztlichen oder zahnärztlichen Dienste zur Verfügung, so
 kann ihren Mitgliedern und deren Angehörigen ärztliche und zahnärztliche Behandlung einschliesslich Krankenhausaufenthalt zu den gleichen Bedingungen gewährt
 werden wie dem vergleichbaren Personal des Aufnahmestaates.
-6. Der Aufnahmestaat wird Anträge auf Gewährung von Reiseerleichterungen und
-tariflichen Vergünstigungen an Mitglieder einer Truppe oder eines zivilen Gefolges
-wohlwollend prüfen. Diese Erleichterungen und Vergünstigungen werden Gegenstand besonderer Vereinbarungen zwischen den beteiligten Regierungen sein.
 
 16
 
@@ -917,25 +936,33 @@ PfP-Truppenstatut
 
 0.510.1
 
+6. Der Aufnahmestaat wird Anträge auf Gewährung von Reiseerleichterungen und
+tariflichen Vergünstigungen an Mitglieder einer Truppe oder eines zivilen Gefolges
+wohlwollend prüfen. Diese Erleichterungen und Vergünstigungen werden Gegenstand besonderer Vereinbarungen zwischen den beteiligten Regierungen sein.
 7. Vorbehältlich allgemeiner oder besonderer finanzieller Vereinbarungen zwischen
 den Vertragsparteien werden für Warenlieferungen, Unterbringung und sonstige
 Leistungen, die auf Grund der Absätze 2, 3, 4 und erforderlichenfalls 5 und 6 erfolgt
 sind, die in Ortswährung zu entrichtenden Zahlungen von den Behörden der Truppe
 unverzüglich geleistet.
-8. Weder eine Truppe noch ein ziviles Gefolge noch ihre Mitglieder oder deren Angehörige geniessen auf Grund dieses Artikels Befreiung von Steuern oder sonstigen
-Abgaben, die nach dem Abgabenrecht des Aufnahmestaates in bezug auf den Erwerb von Gütern und Leistungen zu entrichten sind.
+8. Weder eine Truppe noch ein ziviles Gefolge noch ihre Mitglieder oder deren
+Angehörige geniessen auf Grund dieses Artikels Befreiung von Steuern oder sonstigen Abgaben, die nach dem Abgabenrecht des Aufnahmestaates in bezug auf den
+Erwerb von Gütern und Leistungen zu entrichten sind.
 Art. X
 1. Hängt in dem Aufnahmestaat die Verpflichtung zur Leistung einer Steuer vom
-Aufenthalt oder Wohnsitz ab, so gelten die Zeitabschnitte, in denen sich ein Mitglied einer Truppe oder eines zivilen Gefolges nur in dieser Eigenschaft im Hoheitsgebiet dieses Staates aufhält, im Sinne dieser Steuerpflicht nicht als Zeiten des Aufenthalts in diesem Gebiet oder als Änderung des Aufenthaltsortes oder Wohnsitzes.
-Die Mitglieder einer Truppe oder eines zivilen Gefolges sind in dem Aufnahmestaat
-von jeder Steuer auf Bezüge und Einkünfte befreit, die ihnen in ihrer Eigenschaft als
+Aufenthalt oder Wohnsitz ab, so gelten die Zeitabschnitte, in denen sich ein Mitglied
+einer Truppe oder eines zivilen Gefolges nur in dieser Eigenschaft im Hoheitsgebiet
+dieses Staates aufhält, im Sinne dieser Steuerpflicht nicht als Zeiten des Aufenthalts
+in diesem Gebiet oder als Änderung des Aufenthaltsortes oder Wohnsitzes. Die
+Mitglieder einer Truppe oder eines zivilen Gefolges sind in dem Aufnahmestaat von
+jeder Steuer auf Bezüge und Einkünfte befreit, die ihnen in ihrer Eigenschaft als
 derartige Mitglieder von dem Entsendestaat gezahlt werden, sowie von jeder Steuer
 auf die ihnen gehörenden beweglichen Sachen, die sich nur deshalb in dem Aufnahmestaat befinden, weil sich das Mitglied vorübergehend dort aufhält.
 2. Die Besteuerung von Mitgliedern einer Truppe oder eines zivilen Gefolges hinsichtlich gewinnbringender Tätigkeiten, die sie etwa im Aufnahmestaat ausüben, mit
 Ausnahme der Tätigkeit in ihrer Eigenschaft als Mitglieder der Truppe oder des
 zivilen Gefolges, wird durch diesen Artikel nicht ausgeschlossen; soweit es sich
 nicht um die in Absatz 1 genannten Bezüge, Einkünfte und beweglichen Sachen
-handelt, steht dieser Artikel der Erhebung von solchen Steuern nicht entgegen, denen die Mitglieder nach dem Recht des Aufnahmestaates auch dann unterliegen,
+handelt, steht dieser Artikel der Erhebung von solchen Steuern nicht entgegen,
+denen die Mitglieder nach dem Recht des Aufnahmestaates auch dann unterliegen,
 wenn sie so behandelt werden, als hätten sie ihren Aufenthalt oder Wohnsitz ausserhalb des Hoheitsgebietes dieses Staates.
 3. Dieser Artikel findet keine Anwendung auf die im Artikel XI Absatz 12 begrifflich bestimmten «Zölle».
 4. Im Sinne dieses Artikels umfasst der Ausdruck «Mitglied einer Truppe» nicht
@@ -943,16 +970,16 @@ Personen, die Staatsangehörige des Aufnahmestaates sind.
 Art. XI
 1. Vorbehältlich der durch dieses Abkommen ausdrücklich festgelegten Abweichungen unterstehen die Mitglieder einer Truppe oder eines zivilen Gefolges sowie
 deren Angehörige den Gesetzen und Bestimmungen, für deren Durchführung die
-Zollverwaltung des Aufnahmestaates zuständig ist. Die Zollbediensteten des Aufnahmestaates haben insbesondere das Recht, unter den allgemeinen, durch die Gesetze und Bestimmungen des Aufnahmestaates festgelegten Bedingungen die Mitglieder einer Truppe oder eines zivilen Gefolges und deren Angehörige, ihr Gepäck
-
-17
+Zollverwaltung des Aufnahmestaates zuständig ist. Die Zollbediensteten des Auf17
 
 0.510.1
 
 Status von Angehörigen der Armee
 
-und ihre Fahrzeuge zu durchsuchen und gemäss diesen Gesetzen und Bestimmungen
-Gegenstände zu beschlagnahmen.
+nahmestaates haben insbesondere das Recht, unter den allgemeinen, durch die
+Gesetze und Bestimmungen des Aufnahmestaates festgelegten Bedingungen die
+Mitglieder einer Truppe oder eines zivilen Gefolges und deren Angehörige, ihr
+Gepäck und ihre Fahrzeuge zu durchsuchen und gemäss diesen Gesetzen und Bestimmungen Gegenstände zu beschlagnahmen.
 2. a.
 
 Die vorübergehende Einfuhr und die Wiederausfuhr mit eigener Kraft fahrender Dienstfahrzeuge einer Truppe oder eines zivilen Gefolges sind gegen
@@ -973,14 +1000,16 @@ Einzelmarschbefehls sein. Aus diesem Marschbefehl muss die Zahl der beförderten
 Sendungen zu ersehen und es muss dann bestätigt sein, dass diese Sendungen nur
 amtliche Schriftstücke enthalten.
 4. Eine Truppe kann ihre Ausrüstung und angemessene Mengen von Verpflegung,
-Versorgungsgütern und sonstigen Waren zollfrei einführen, die zur ausschliesslichen Verwendung durch die Truppe und, falls der Aufnahmestaat dies genehmigt,
-auch zur Verwendung durch das zivile Gefolge und die Angehörigen bestimmt sind.
+Versorgungsgütern und sonstigen Waren zollfrei einführen, die zur ausschliesslichen
+Verwendung durch die Truppe und, falls der Aufnahmestaat dies genehmigt, auch
+zur Verwendung durch das zivile Gefolge und die Angehörigen bestimmt sind.
 Diese zollfreie Einfuhr ist davon abhängig, dass bei der Zollstelle des Einfuhrortes
 zusammen mit den vereinbarten Zollurkunden eine Bescheinigung hinterlegt wird,
 deren Form zwischen dem Aufnahmestaat und dem Entsendestaat vereinbart wird
 und die von einer durch den Entsendestaat hierzu ermächtigten Person unterzeichnet
-ist. Die Benennung der zur Unterzeichnung der Bescheinigungen ermächtigten Person sowie Proben ihrer Unterschrift und der zu verwendenden Stempel werden der
-Zollverwaltung des Aufnahmestaates übermittelt.
+ist. Die Benennung der zur Unterzeichnung der Bescheinigungen ermächtigten
+Person sowie Proben ihrer Unterschrift und der zu verwendenden Stempel werden
+der Zollverwaltung des Aufnahmestaates übermittelt.
 5. Ein Mitglied einer Truppe oder eines zivilen Gefolges kann, wenn es erstmalig
 zum Antritt seines Dienstes in dem Aufnahmestaat eintrifft oder wenn ein Angehöriger erstmalig eintrifft, um sich ihm anzuschliessen, seine persönliche Habe und
 seinen Hausrat für die Dauer seines dienstlichen Aufenthalts zollfrei einführen.
@@ -991,16 +1020,17 @@ zur Befreiung von Abgaben, die wegen der Verwendung privater Kraftfahrzeuge im
 Strassenverkehr erhoben werden.
 7. Einfuhren durch die Behörden einer Truppe, die für andere Zwecke als zur ausschliesslichen Verwendung durch diese Truppe und ihr ziviles Gefolge bestimmt
 sind, sowie Einfuhren durch Mitglieder einer Truppe oder eines zivilen Gefolges,
-mit Ausnahme der in den Absätzen 5 und 6 behandelten Einfuhren, geniessen auf
-Grund dieses Artikels keine Befreiung von Zöllen oder Einfuhrvorschriften.
-8. Waren, die auf Grund der Absätze 2 Buchstabe b, 4, 5 oder 6 zollfrei eingeführt
-worden sind, dürfen:
+
 18
 
 PfP-Truppenstatut
 
 0.510.1
 
+mit Ausnahme der in den Absätzen 5 und 6 behandelten Einfuhren, geniessen auf
+Grund dieses Artikels keine Befreiung von Zöllen oder Einfuhrvorschriften.
+8. Waren, die auf Grund der Absätze 2 Buchstabe b, 4, 5 oder 6 zollfrei eingeführt
+worden sind, dürfen:
 a.
 
 frei wiederausgeführt werden, wobei für die auf Grund von Absatz 4 eingeführten Waren der Zollstelle eine nach jenem Absatz ausgestellte Bescheinigung vorzulegen ist; die Zollbehörden können jedoch nachprüfen, ob die
@@ -1020,18 +1050,15 @@ Schmierstoffe für die im dienstlichen Gebrauch stehenden Land-, Luft- und Wasse
 12. Im Sinne der Absätze 1–10 sind unter «Zöllen» Zollabgaben und alle anderen
 Abgaben und Steuern zu verstehen, mit denen die Einfuhr oder die Ausfuhr belegt
 wird, mit Ausnahme von Gebühren und Abgaben, die nur eine Abgeltung für geleistete Dienste darstellen: schliesst der Ausdruck «Einfuhr» die Entnahme von Waren
-aus einem Zolllager oder aus ständiger Zollaufsicht ein, sofern die betreffenden Waren in dem Aufnahmestaat nicht geerntet, gewonnen, erzeugt oder hergestellt worden sind.
+aus einem Zolllager oder aus ständiger Zollaufsicht ein, sofern die betreffenden
+Waren in dem Aufnahmestaat nicht geerntet, gewonnen, erzeugt oder hergestellt
+worden sind.
 13. Dieser Artikel findet auf die betreffenden Waren nicht nur Anwendung, wenn
 sie in den Aufnahmestaat eingeführt oder aus ihm ausgeführt werden, sondern auch
 dann, wenn sie durch das Hoheitsgebiet einer Vertragspartei hindurch befördert
 werden; insoweit ist in diesem Artikel unter dem Ausdruck «Aufnahmestaat» auch
 jede Vertragspartei zu verstehen, durch deren Hoheitsgebiet die Waren befördert
 werden.
-Art. XII
-1. Die Zoll- oder Steuerbehörden des Aufnahmestaates können die Bewilligung aller in diesem Abkommen vorgesehenen Befreiungen oder Erleichterungen auf dem
-Gebiete des Zoll- oder Steuerwesens davon abhängig machen, dass die Bedingungen
-eingehalten werden, die sie zur Verhinderung von Missbräuchen gegebenenfalls für
-erforderlich halten.
 
 19
 
@@ -1039,13 +1066,20 @@ erforderlich halten.
 
 Status von Angehörigen der Armee
 
+Art. XII
+1. Die Zoll- oder Steuerbehörden des Aufnahmestaates können die Bewilligung
+aller in diesem Abkommen vorgesehenen Befreiungen oder Erleichterungen auf dem
+Gebiete des Zoll- oder Steuerwesens davon abhängig machen, dass die Bedingungen
+eingehalten werden, die sie zur Verhinderung von Missbräuchen gegebenenfalls für
+erforderlich halten.
 2. Die in Absatz 1 genannten Behörden können jede in diesem Abkommen vorgesehene Befreiung ablehnen, wenn es sich um die Einfuhr von Waren in den Aufnahmestaat handelt, die dort geerntet, gewonnen, erzeugt oder hergestellt und bei
 deren Ausfuhr aus dem Aufnahmestaat Steuern oder sonstige Abgaben nicht erhoben oder aber zurückerstattet worden sind, die ohne diese Ausfuhr hätten entrichtet
 werden müssen. Die Entnahme von Waren aus einem Zolllager gilt als Einfuhr,
 wenn die Einlagerung in das Zolllager als Ausfuhr behandelt wurde.
 Art. XIII
 1. Um Zuwiderhandlungen gegen zollrechtliche und steuerrechtliche Gesetze und
-Vorschriften zu bekämpfen, leisten die Behörden des Aufnahme- und des Entsendestaates bei der Vornahme von Ermittlungen und der Beschaffung von Beweismitteln einander Beistand.
+Vorschriften zu bekämpfen, leisten die Behörden des Aufnahme- und des Entsendestaates bei der Vornahme von Ermittlungen und der Beschaffung von Beweismitteln
+einander Beistand.
 2. Die Behörden einer Truppe gewähren alle in ihrer Macht liegende Unterstützung,
 damit Waren, die der Beschlagnahme durch oder für die Zoll- oder Steuerbehörden
 des Aufnahmestaates unterliegen, diesen Behörden übergeben werden.
@@ -1061,6 +1095,13 @@ unterstehen weiterhin den Devisenvorschriften des Entsendestaates und ausserdem
 den Vorschriften des Aufnahmestaates.
 2. Die für den Devisenverkehr zuständigen Behörden des Entsende- und des Aufnahmestaates können Sonderbestimmungen erlassen, die auf eine Truppe, ein ziviles
 Gefolge, ihre Mitglieder oder deren Angehörige Anwendung finden.
+
+20
+
+PfP-Truppenstatut
+
+0.510.1
+
 Art. XV
 1. Vorbehältlich der Bestimmungen des Absatzes 2 bleibt dieses Abkommen im
 Falle von Feindseligkeiten, auf die der Nordatlantikvertrag Anwendung findet, in
@@ -1069,16 +1110,10 @@ von Entschädigungsansprüchen finden jedoch auf Kriegsschäden keine Anwendung,
 und die beteiligten Vertragsparteien überprüfen unverzüglich die Bestimmungen
 dieses Abkommens, insbesondere der Artikel III und VII, wobei sie Änderungen
 vereinbaren können, die ihnen in bezug auf die Anwendung des Abkommens zwischen ihnen etwa wünschenswert erscheinen.
-
-20
-
-PfP-Truppenstatut
-
-0.510.1
-
 2. Unter Einhaltung einer Frist von 50 Tagen nach Benachrichtigung der anderen
 Vertragsparteien hat jede Vertragspartei im Falle derartiger Feindseligkeiten das
-Recht, die Anwendung jeder beliebigen Bestimmung dieses Abkommens soweit erforderlich auszusetzen. Wird dieses Recht ausgeübt, so treten die Vertragsparteien
+Recht, die Anwendung jeder beliebigen Bestimmung dieses Abkommens soweit
+erforderlich auszusetzen. Wird dieses Recht ausgeübt, so treten die Vertragsparteien
 unverzüglich in Beratungen untereinander ein, um sich über geeignete Bestimmungen als Ersatz für die ausser Anwendung gesetzten Bestimmungen zu einigen.
 Art. XVI
 Alle Streitigkeiten zwischen den Vertragsparteien in bezug auf die Auslegung oder
@@ -1096,48 +1131,44 @@ diese notifiziert jedem Unterzeichnerstaat den Zeitpunkt jeder Hinterlegung.
 Unterzeichnerstaat tritt es dreissig Tage nach Hinterlegung seiner Ratifikationsurkunden in Kraft.
 3. Nach dem Inkrafttreten dieses Abkommens kann ihm vorbehältlich der Zustimmung des Nordatlantikrates und unter den von diesem etwa festzusetzenden Bedingungen jeder Staat beitreten, der dem Nordatlantikvertrag beitritt. Der Beitritt wird
 durch die Hinterlegung einer Beitrittsurkunde bei der Regierung der Vereinigten
-Staaten von Amerika vollzogen; diese notifiziert jedem Unterzeichnerstaat und beitretenden Staat den Zeitpunkt der Hinterlegung. Dieses Abkommen tritt in bezug auf
-jeden Staat, in dessen Namen eine Beitrittsurkunde hinterlegt wird, dreissig Tage
+Staaten von Amerika vollzogen; diese notifiziert jedem Unterzeichnerstaat und
+beitretenden Staat den Zeitpunkt der Hinterlegung. Dieses Abkommen tritt in bezug
+auf jeden Staat, in dessen Namen eine Beitrittsurkunde hinterlegt wird, dreissig Tage
 nach dem Zeitpunkt der Hinterlegung dieser Urkunde in Kraft.
-Art. XIX
-1. Dieses Abkommen kann von jeder Vertragspartei nach Ablauf einer Frist von
-vier Jahren, von seinem Inkrafttreten an gerechnet, gekündigt werden.
-2. Die Kündigung des Abkommens durch eine Vertragspartei erfolgt durch eine
-schriftliche Notifizierung, die von dieser Vertragspartei an die Regierung der Vereinigten Staaten von Amerika zu achten ist; diese setzt alle anderen Vertragsparteien
-von jeder derartigen Notifizierung und dem Zeitpunkt ihres Eingangs in Kenntnis.
-
 21
 
 0.510.1
 
 Status von Angehörigen der Armee
 
+Art. XIX
+1. Dieses Abkommen kann von jeder Vertragspartei nach Ablauf einer Frist von
+vier Jahren, von seinem Inkrafttreten an gerechnet, gekündigt werden.
+2. Die Kündigung des Abkommens durch eine Vertragspartei erfolgt durch eine
+schriftliche Notifizierung, die von dieser Vertragspartei an die Regierung der Vereinigten Staaten von Amerika zu achten ist; diese setzt alle anderen Vertragsparteien
+von jeder derartigen Notifizierung und dem Zeitpunkt ihres Eingangs in Kenntnis.
 3. Die Kündigung wird ein Jahr nach Eingang der Notifizierung bei der Regierung
 der Vereinigten Staaten von Amerika wirksam. Nach Ablauf dieser Frist von einem
 Jahr tritt das Abkommen für die Vertragspartei, die es gekündigt hat, ausser Kraft,
 bleibt aber zwischen den anderen Vertragsparteien in Kraft.
 Art. XX
 1. Vorbehältlich der Absätze 2 und 3 findet dieses Abkommen nur auf das Mutterland einer Vertragspartei Anwendung.
-2. Ein Staat kann jedoch bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde oder später durch eine an die Regierung der Vereinigten Staaten von Amerika
-gerichtete Notifizierung erklären, dass sich dieses Abkommen auf alle oder einzelne
-Hoheitsgebiete erstrecken soll, für deren internationale Beziehungen er im Raum des
-Nordatlantikvertrags verantwortlich ist; wenn jedoch der Staat, der die Erklärung
-abgibt, dies für erforderlich hält, wird ein besonderes Abkommen zwischen diesem
-Staat und jedem beteiligten Entsendestaat geschlossen. Das vorliegende Abkommen
-findet sodann auf das Hoheitsgebiet oder die Hoheitsgebiete, die so benannt werden,
-dreissig Tage nach Eingang bei der Regierung der Vereinigten Staaten von Amerika
-beziehungsweise dreissig Tage nach Abschluss der etwaigen Abkommen oder aber
-mit seinem Inkrafttreten gemäss Artikel XVIII Anwendung, je nachdem, welcher
-Zeitpunkt später liegt.
+2. Ein Staat kann jedoch bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde oder später durch eine an die Regierung der Vereinigten Staaten von Amerika gerichtete Notifizierung erklären, dass sich dieses Abkommen auf alle oder
+einzelne Hoheitsgebiete erstrecken soll, für deren internationale Beziehungen er im
+Raum des Nordatlantikvertrags verantwortlich ist; wenn jedoch der Staat, der die
+Erklärung abgibt, dies für erforderlich hält, wird ein besonderes Abkommen zwischen diesem Staat und jedem beteiligten Entsendestaat geschlossen. Das vorliegende Abkommen findet sodann auf das Hoheitsgebiet oder die Hoheitsgebiete, die so
+benannt werden, dreissig Tage nach Eingang bei der Regierung der Vereinigten
+Staaten von Amerika beziehungsweise dreissig Tage nach Abschluss der etwaigen
+Abkommen oder aber mit seinem Inkrafttreten gemäss Artikel XVIII Anwendung, je
+nachdem, welcher Zeitpunkt später liegt.
 3. Ein Staat, der eine Erklärung nach Absatz 2 abgegeben und dadurch dieses Abkommen auf ein Hoheitsgebiet erstreckt hat, für dessen internationale Beziehungen
 er verantwortlich ist, kann das Abkommen gemäss Artikel XIX gesondert für dieses
 Gebiet kündigen.
 Zu Urkund dessen haben die unterzeichneten Bevollmächtigten dieses Abkommen
 unterschrieben.
 Geschehen zu London am neunzehnten Juni 1951 in englischer und französischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer einzigen Urschrift, die im Archiv der Regierung der Vereinigten Staaten von Amerika hinterlegt
-wird. Die Regierung der Vereinigten Staaten von Amerika übermittelt allen Unterzeichnerstaaten und beitretenden Staaten beglaubigte Abschriften.
-
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer einzigen
+Urschrift, die im Archiv der Regierung der Vereinigten Staaten von Amerika hinterlegt wird. Die Regierung der Vereinigten Staaten von Amerika übermittelt allen
+Unterzeichnerstaaten und beitretenden Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
-
 22
