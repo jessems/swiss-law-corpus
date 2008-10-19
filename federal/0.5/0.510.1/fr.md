@@ -4,8 +4,8 @@ sr: "0.510.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/428"
 title: "Convention du 19 juin 1995 entre les États parties au Traité de l'Atlantique Nord et les autres États participant au Partenariat pour la paix sur le statut de leurs Forces (SOFA du PPP) (avec annexe)"
 lang: "fr"
-version: "2003-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20030509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20030509-fr-pdf-a.pdf"
+version: "2008-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/428/20081020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-428-20081020-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclue à Bruxelles le 19 juin 1995
 Instrument de ratification déposé par la Suisse le 9 avril 2003
 Entrée en vigueur pour la Suisse le 9 mai 2003
 
-(Etat le 2 septembre 2003)
+(Etat le 20 octobre 2008)
 
 Les Etats parties au Traité de l’Atlantique Nord,
 signé à Washington le 4 avril 1949, et les Etats qui acceptent l’invitation à participer
@@ -38,7 +38,6 @@ territoire d’un autre Etat partie;
 rappelant la Convention entre les Etats parties au Traité de l’Atlantique Nord sur le
 statut de leurs forces2, signée à Londres le 19 juin 1951;
 sont convenus de ce qui suit:
-
 Art. I
 Sauf dispositions contraires de la présente Convention et de tout Protocole additionnel en ce qui concerne ses propres Parties tous les Etats parties à la présente Convention appliqueront les dispositions de la Convention entre les Parties au Traité de
 l’Atlantique Nord sur le statut de leurs forces, signée à Londres le 19 juin 1951, et
@@ -62,8 +61,9 @@ Art. II
 s’appliquera au territoire de tous les Etats parties à la présente Convention qui ne
 sont pas Parties à la SOFA de l’OTAN.
 2. Aux fins de la présente Convention, toute référence de la SOFA de l’OTAN à la
-région du Traité de l’Atlantique Nord est censée inclure également les territoires indiqués au par. 1 du présent article, et toute référence au Traité de l’Atlantique Nord
-est censée inclure le Partenariat pour la paix.
+région du Traité de l’Atlantique Nord est censée inclure également les territoires
+indiqués au par. 1 du présent article, et toute référence au Traité de l’Atlantique
+Nord est censée inclure le Partenariat pour la paix.
 Art. III
 Aux fins de l’application de la présente Convention à des Parties qui ne sont pas
 partie à la SOFA de l’OTAN, les dispositions de la SOFA de l’OTAN qui prévoient
@@ -76,16 +76,16 @@ au droit international.
 Art. V
 1. La présente Convention sera soumise à la signature de tout Etat qui est Partie
 contractante à la SOFA de l’OTAN ou qui accepte l’invitation à participer au Partenariat pour la paix et souscrit au document cadre du Partenariat pour la paix.
-2. La présente Convention fera l’objet d’une ratification, d’une acceptation ou
-d’une approbation. Les instruments de ratification, d’acceptation ou d’approbation
-seront déposés auprès du Gouvernement des Etats-Unis d’Amérique, qui informera
-tous les Etats signataires de ce dépôt.
+2. La présente Convention fera l’objet d’une ratification, d’une acceptation ou d’une
+approbation. Les instruments de ratification, d’acceptation ou d’approbation seront
+déposés auprès du Gouvernement des Etats-Unis d’Amérique, qui informera tous les
+Etats signataires de ce dépôt.
 3. Trente jours après que trois Etats signataires, dont l’un au moins sera Partie à la
-SOFA de l’OTAN et l’un au moins sera un Etat qui a accepté l’invitation à participer au Partenariat pour la paix et qui a souscrit au document cadre du Partenariat
-pour la paix, auront déposé leurs instruments de ratification, d’acceptation ou
-d’approbation, la présente Convention entrera en vigueur pour ses Etats. Elle entrera
-en vigueur pour chaque autre Etat signataire trente jours après la date du dépôt de
-son instrument de ratification, d’acceptation ou d’approbation.
+SOFA de l’OTAN et l’un au moins sera un Etat qui a accepté l’invitation à participer
+au Partenariat pour la paix et qui a souscrit au document cadre du Partenariat pour la
+paix, auront déposé leurs instruments de ratification, d’acceptation ou d’approbation,
+la présente Convention entrera en vigueur pour ses Etats. Elle entrera en vigueur
+pour chaque autre Etat signataire trente jours après la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
 Art. VI
 La présente Convention peut être dénoncée par toute Partie au moyen d’une notification écrite adressée au Gouvernement des Etats-Unis d’Amérique, qui informera
 tous les autres Etats signataires de cette notification. La dénonciation prendra effet
@@ -93,14 +93,14 @@ un an après réception de la notification par le Gouvernement des Etats-Unis
 d’Amérique. Après l’expiration de ce délai d’un an, la présente Convention cessera
 2
 
-SOFA du PPP - Conv.
+SOFA du PPP – Conv.
 
 0.510.1
 
 d’être en vigueur pour la Partie qui l’aura dénoncée, exception faite du règlement
 des différends nés avant la date à laquelle la dénonciation prendra effet, mais elle
 restera en vigueur pour les autres Parties.
-En foi de quoi les soussignés, dûment autorisés à cet effet par leurs Gouvernements
+En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs Gouvernements
 respectifs, ont signé la présente Convention
 Fait à Bruxelles le 19 juin 1995, en anglais et en français, les deux textes faisant
 également foi, en seul original qui sera déposé aux archives du Gouvernement des
@@ -114,7 +114,7 @@ Etats signataires.
 
 Statut des militaires
 
-Champ d’application de la convention le 5 mai 2003
+Champ d’application le 20 octobre 20083
 Etats parties
 
 Ratification
@@ -123,40 +123,39 @@ Albanie
 Allemagne*
 Autriche*
 Azerbaïdjan
-Belgique
+Belgique*
 Bulgarie
-Canada
-Croatie
+Canada*
+Croatie*
 Danemark*
 Espagne*
-Estonie
-Etats-Unis
+Estonie*
+Etats-Unis*
 Finlande*
-France
+France*
 Géorgie
-Grèce
+Grèce*
 Hongrie
 Italie
 Kazakhstan
-Lettonie
-Lituanie
+Lettonie*
+Lituanie*
 Luxembourg
 Macédoine
 Moldova
 Norvège*
 Ouzbékistan
 Pays-Bas*
-Pologne
-Portugal
+Pologne*
+Portugal*
 République tchèque
-Roumanie
+Roumanie*
 Royaume-Uni*
-Slovaquie
-Slovénie
+Russie*
+Slovaquie*
+Slovénie*
 Suède*
-Suisse**
-Turquie
-Ukraine
+Suisse*
 
 9 mai
 24 septembre
@@ -190,16 +189,13 @@ Ukraine
 27 mars
 5 juin
 22 juin
+28 août
 13 décembre
 18 janvier
 13 novembre
 9 avril
-20 avril
-26 avril
 
-*
-
-**
+3
 
 4
 
@@ -237,12 +233,11 @@ Entrée en vigueur
 1996
 1996
 1999
+2007
 1995
 1996
 1996
 2003
-2000
-2000
 
 8 juin
 24 octobre
@@ -276,12 +271,11 @@ Entrée en vigueur
 26 avril
 5 juillet
 22 juillet
+27 septembre
 13 janvier
 17 février
 13 décembre
 9 mai
-20 mai
-26 mai
 
 1996
 1998
@@ -315,21 +309,46 @@ Entrée en vigueur
 1996
 1996
 1999
+2007
 1996
 1996
 1996
 2003
-2000
-2000
 
-Les réserves et déclarations ne sont pas publiés au RO. Les textes en anglais pourront être
-obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-Réserves et déclaration, voir ci-après.
-
-SOFA du PPP - Conv.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.510.1
+
+SOFA du PPP – Conv.
+
+Etats parties
+
+Ratification
+
+Turquie*
+
+20 avril
+26 avril
+
+Ukraine
+*
+
+Entrée en vigueur
+
+2000
+2000
+
+20 mai
+26 mai
+
+2000
+2000
+
+Réserves et déclarations.
+Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiés au
+RO. Les textes en anglais pourront être obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclaration de la Suisse relatives à la SOFA de l’OTAN
 Réserve relative à l’art. VII, al. 5 et 6
@@ -358,10 +377,13 @@ La Suisse accorde l’entraide administrative ou judiciaire dans le domaine fisc
 Font l’objet d’une assistance administrative, la correcte application des conventions
 de double imposition et la prévention l’utilisation abusive de ces conventions.
 S’agissant de l’entraide judiciaire, la Suisse accorde l’assistance, sous condition de
-réciprocité, uniquement pour les cas d'escroquerie fiscale.
+réciprocité, uniquement pour les cas d’escroquerie fiscale.
 Déclaration relative à l’art. VII
-L’acceptation par la Suisse de la juridiction pénale et disciplinaire des autorités militaires étrangères d’un Etat d’origine, conformément à l’art. VII du Statut des forces
-de l’OTAN, n’est pas applicable aux débats, aux délibérations des juges et au prononcé du jugement par un tribunal pénal de l’Etat d’origine sur le territoire suisse.
+L’acceptation par la Suisse de la juridiction pénale et disciplinaire des autorités
+militaires étrangères d’un Etat d’origine, conformément à l’art. VII du Statut des
+forces de l’OTAN, n’est pas applicable aux débats, aux délibérations des juges et au
+prononcé du jugement par un tribunal pénal de l’Etat d’origine sur le territoire
+suisse.
 
 5
 
@@ -386,7 +408,6 @@ seront envoyées, pour autant que ces dernières ne sont pas prévues à la pré
 convention, continueront à faire l’objet d’accords particuliers entre les pays intéressés,
 désireux toutefois de déterminer le statut de la force armée de l’une des Parties lorsque cette force se trouve en service sur le territoire d’une autre Partie,
 sont convenus des dispositions suivantes:
-
 Art. I
 1. Dans la présente Convention, l’expression:
 
@@ -402,8 +423,8 @@ comme constituant une «force» ou en faisant Partie au regard des dispositions 
 b.
 
 «élément civil» signifie le personnel civil accompagnant la force d’une Partie contractante et employé par l’une des armées de cette Partie contractante,
-et qui n’est ni apatride, ni national d’un Etat non Partie au Traité de l’Atlantique Nord, non plus que national de l’Etat sur le territoire duquel la force
-est en service, ni une personne qui y a sa résidence habituelle;
+et qui n’est ni apatride, ni national d’un Etat non Partie au Traité de l’Atlantique Nord, non plus que national de l’Etat sur le territoire duquel la force est
+en service, ni une personne qui y a sa résidence habituelle;
 
 c.
 
@@ -414,7 +435,7 @@ d.
 
 «Etat d’origine» signifie la Partie contractante dont relève la force;
 
-SOFA du PPP - Conv.
+SOFA du PPP – Conv.
 
 0.510.1
 
@@ -426,13 +447,13 @@ trouve la force ou l’élément civil, soit en séjour, soit en transit;
 f.
 
 «autorités militaires de l’Etat d’origine» signifie les autorités de l’Etat d’origine qui, en vertu de la législation de cet Etat, sont chargées d’appliquer les
-lois militaires dudit Etat aux membres de ses forces ou de ses éléments civils;
+lois militaires dudit Etat aux membres de ses forces ou de ses éléments
+civils;
 
 g.
 
-«Conseil de l’Atlantique Nord» signifie le Conseil établi par l’art. 9 du
-Traité de l’Atlantique Nord, ou tout organe subordonné de celui-ci autorisé à
-agir en son nom.
+«Conseil de l’Atlantique Nord» signifie le Conseil établi par l’art. 9 du Traité de l’Atlantique Nord, ou tout organe subordonné de celui-ci autorisé à agir
+en son nom.
 
 2. La présente Convention est applicable aux autorités des subdivisions politiques
 des Parties contractantes, dans les limites des territoires auxquels, conformément
@@ -443,8 +464,8 @@ des biens appartenant, au sens de l’art. 8, à une Partie contractante.
 Art. II
 Les membres d’une force ou d’un élément civil, ainsi que les personnes à leur
 charge, sont tenus de respecter les lois en vigueur dans l’Etat de séjour et de
-s’abstenir sur le territoire de cet Etat de toute activité incompatible avec l’esprit de
-la présente Convention et en particulier de toute activité politique. Au surplus, les
+s’abstenir sur le territoire de cet Etat de toute activité incompatible avec l’esprit de la
+présente Convention et en particulier de toute activité politique. Au surplus, les
 autorités de l’Etat d’origine sont tenues de prendre les mesures nécessaires à cette
 fin.
 Art. III
@@ -466,15 +487,17 @@ ordre de mission collectif ou individuel dans la langue de l’Etat d’origine
 ainsi qu’en anglais et en français, délivré par le service compétent de l’Etat
 d’origine ou de l’Organisation du Traité de l’Atlantique Nord et attestant le
 statut de la personne ou de l’unité en tant que membre ou partie d’une force
-ainsi que l’ordre de déplacement. L’Etat de séjour peut exiger que l’ordre de
-déplacement soit contresigné par un de ses représentants à ce qualifié.
+
 7
 
 0.510.1
 
 Statut des militaires
 
-3. Le passeport dont les membres d’un élément civil et les personnes à charge seront porteurs devra faire état de ladite qualité.
+ainsi que l’ordre de déplacement. L’Etat de séjour peut exiger que l’ordre de
+déplacement soit contresigné par un de ses représentants à ce qualifié.
+3. Le passeport dont les membres d’un élément civil et les personnes à charge
+seront porteurs devra faire état de ladite qualité.
 4. Si un membre d’une force ou d’un élément civil cesse d’être au service de l’Etat
 d’origine et n’est pas rapatrié, les autorités de l’Etat d’origine en informent immédiatement les autorités de l’Etat de séjour en leur donnant toutes indications utiles.
 Les autorités de l’Etat d’origine informent, dans les mêmes conditions, les autorités
@@ -483,17 +506,15 @@ de l’Etat de séjour de toute absence illégale dépassant vingt et un jours.
 force ou d’un élément civil, ou a pris un arrêté d’expulsion contre un ex-membre
 d’une force ou d’un élément civil ou contre une personne à charge d’un membre ou
 d’un ex-membre, les autorités de l’Etat d’origine sont tenues de les recevoir sur leur
-territoire ou tout au moins de leur faire quitter le territoire de l’Etat de séjour. Ce paragraphe ne s’applique qu’aux personnes qui ne sont pas des nationaux de l’Etat de
-séjour et qui sont entrées dans ledit Etat en qualité de membres d’une force ou d’un
-élément civil ou en vue de le devenir ou de personnes à charge de ceux-ci.
+territoire ou tout au moins de leur faire quitter le territoire de l’Etat de séjour. Ce
+paragraphe ne s’applique qu’aux personnes qui ne sont pas des nationaux de l’Etat
+de séjour et qui sont entrées dans ledit Etat en qualité de membres d’une force ou
+d’un élément civil ou en vue de le devenir ou de personnes à charge de ceux-ci.
 Art. IV
 L’Etat de séjour peut:
 a.
 
-soit accepter comme valable, sans exiger ni examen ni droit ou taxe, le
-permis de conduire ou le permis de conduire militaire délivré par l’Etat
-d’origine ou par une de ses subdivisions à un membre d’une force ou d’un
-élément civil;
+soit accepter comme valable, sans exiger ni examen ni droit ou taxe, le permis de conduire ou le permis de conduire militaire délivré par l’Etat d’origine ou par une de ses subdivisions à un membre d’une force ou d’un élément civil;
 
 b.
 
@@ -504,36 +525,37 @@ ses subdivisions.
 
 Art. V
 1. Les membres d’une force portent normalement leur uniforme. Sous réserve de
-tout arrangement contraire entre les autorités de l’Etat d’origine et de l’Etat de séjour, la tenue civile sera portée dans les mêmes conditions que par les forces armées
-des Etats de séjour. Les unités de formations militaires régulièrement constituées
-d’une force doivent se présenter en uniforme aux frontières qu’elles franchissent.
+tout arrangement contraire entre les autorités de l’Etat d’origine et de l’Etat de
+séjour, la tenue civile sera portée dans les mêmes conditions que par les forces
+armées des Etats de séjour. Les unités de formations militaires régulièrement constituées d’une force doivent se présenter en uniforme aux frontières qu’elles franchissent.
 2. Les véhicules d’une force ou d’un élément civil immatriculés à l’armée portent,
 en plus de leur numéro d’immatriculation, une marque distincte de leur nationalité.
+
+8
+
+SOFA du PPP – Conv.
+
+0.510.1
+
 Art. VI
 Les membres d’une force peuvent détenir et porter leurs armes à condition d’y être
 autorisés par le règlement qui leur est applicable. Les autorités de l’Etat d’origine
 examineront avec bienveillance les demandes que l’Etat de séjour leur présentera en
 la matière.
-
-8
-
-SOFA du PPP - Conv.
-
-0.510.1
-
 Art. VII
 1. Sous réserve des dispositions du présent article:
 a.
 
-les autorités militaires de l’Etat d’origine ont le droit d’exercer sur le territoire de l’Etat de séjour les pouvoirs de juridiction pénale et disciplinaire
-que leur confère la législation de l’Etat d’origine sur toutes personnes sujettes à la loi militaire de cet Etat;
+les autorités militaires de l’Etat d’origine ont le droit d’exercer sur le territoire de l’Etat de séjour les pouvoirs de juridiction pénale et disciplinaire que
+leur confère la législation de l’Etat d’origine sur toutes personnes sujettes à
+la loi militaire de cet Etat;
 
 b.
 
 les autorités de l’Etat de séjour ont le droit d’exercer leur juridiction sur les
 membres d’une force ou d’un élément civil et les personnes à leur charge en
 ce qui concerne les infractions commises sur le territoire de l’Etat de séjour
-et punies par la législation de cet Etat ;
+et punies par la législation de cet Etat;
 
 2. a.
 
@@ -545,7 +567,8 @@ tombant pas sous le coup de la législation de l’Etat de séjour;
 b.
 
 les autorités de l’Etat de séjour ont le droit d’exercer une juridiction exclusive sur les membres d’une force ou d’un élément civil et sur les personnes à
-charge en ce qui concerne les infractions punies par les lois de l’Etat de séjour, notamment les infractions portant atteinte à la sûreté de cet Etat mais
+charge en ce qui concerne les infractions punies par les lois de l’Etat de
+séjour, notamment les infractions portant atteinte à la sûreté de cet Etat mais
 ne tombant pas sous le coup de la législation de l’Etat d’origine;
 
 c.
@@ -566,24 +589,24 @@ de cet Etat ou les infractions portant atteinte uniquement à la personne
 ou à la propriété d’un membre de la force, ou d’un élément civil de cet
 Etat ainsi que d’une personne à charge;
 ii. les infractions résultant de tout acte ou négligence accomplis dans
-l’exécution du service ;
+l’exécution du service;
 
-b.
-
-dans le cas de toute autre infraction, les autorités de l’Etat de séjour exercent
-par priorité leur juridiction ;
-
-c.
-
-si l’Etat qui a le droit d’exercer par priorité sa juridiction décide d’y renoncer, il le notifiera aussitôt que possible aux autorités de l’autre Etat. Les autorités de l’Etat qui a le droit d’exercer par priorité sa juridiction examinent
-avec bienveillance les demandes de renonciation à ce droit, présentées par
-les autorités de l’autre Etat, lorsque celles-ci estiment que des considérations
-particulièrement importantes le justifient.
 9
 
 0.510.1
 
 Statut des militaires
+
+b.
+
+dans le cas de toute autre infraction, les autorités de l’Etat de séjour exercent
+par priorité leur juridiction;
+
+c.
+
+si l’Etat qui a le droit d’exercer par priorité sa juridiction décide d’y renoncer, il le notifiera aussitôt que possible aux autorités de l’autre Etat. Les
+autorités de l’Etat qui a le droit d’exercer par priorité sa juridiction examinent avec bienveillance les demandes de renonciation à ce droit, présentées
+par les autorités de l’autre Etat, lorsque celles-ci estiment que des considérations particulièrement importantes le justifient.
 
 4. Les disposition du présent article ne comportent pour les autorités militaires de
 l’Etat d’origine aucun droit d’exercer une juridiction sur les nationaux de l’Etat de
@@ -634,16 +657,17 @@ l’Etat de séjour par lesdites autorités conformément aux dispositions du pr
 8. Lorsqu’un inculpé a été jugé conformément aux dispositions de cet article par les
 autorités d’une Partie contractante et a été acquitté ou, en cas de condamnation, s’il
 subit ou a subi sa peine ou a été gracié, il ne peut plus être jugé de nouveau sur le
-même territoire, du chef de la même infraction, par les autorités d’une autre Partie
-contractante. Toutefois, ce paragraphe ne s’oppose en rien à ce que les autorités militaires de l’Etat d’origine jugent un membre d’une force pour toute violation des règles de discipline résultant de l’acte ou de l’omission constitutive de l’infraction
-pour laquelle il a été jugé.
-
 10
 
-SOFA du PPP - Conv.
+SOFA du PPP – Conv.
 
 0.510.1
 
+même territoire, du chef de la même infraction, par les autorités d’une autre Partie
+contractante. Toutefois, ce paragraphe ne s’oppose en rien à ce que les autorités
+militaires de l’Etat d’origine jugent un membre d’une force pour toute violation des
+règles de discipline résultant de l’acte ou de l’omission constitutive de l’infraction
+pour laquelle il a été jugé.
 9. Quand un membre d’une force ou d’un élément civil ou une personne à charge
 est poursuivi devant les juridictions de l’Etat de séjour, il a droit:
 a.
@@ -652,8 +676,7 @@ a.
 
 b.
 
-à être tenu informé, avant les débats, de l’accusation ou des accusations
-portées contre lui;
+à être tenu informé, avant les débats, de l’accusation ou des accusations portées contre lui;
 
 c.
 
@@ -679,7 +702,8 @@ lorsque les règles de procédure le permettent, à la présence de ce représen
 
 10. a. Les unités ou formations militaires régulièrement constituées d’une force ont
 le droit de police sur tous les camps, établissements ou autres installations
-occupés par elle en vertu d’un accord avec l’Etat de séjour. La police militaire des unités ou formations peut prendre toutes les mesures utiles pour assurer le maintien de l’ordre et de la sécurité dans ces installations.
+occupés par elle en vertu d’un accord avec l’Etat de séjour. La police militaire des unités ou formations peut prendre toutes les mesures utiles pour
+assurer le maintien de l’ordre et de la sécurité dans ces installations.
 b.
 
 L’emploi de ladite police militaire hors de ces installations est subordonné à
@@ -700,17 +724,16 @@ si le dommage est causé par un membre des forces armées de l’autre Partie
 contractante, ou par un employé de celle-ci, dans l’exercice de ses fonctions
 dans le cadre du Traité de l’Atlantique Nord,
 
+11
+
+0.510.1
 ii.
+
+Statut des militaires
 
 ou s’il est causé par un véhicule, un navire ou un aéronef d’une Partie contractante et utilisé par ses forces armées, à condition, ou que le véhicule, le
 navire ou l’aéronef cause du dommage ait été utilisé pour des actions entreprises dans le cadre des opérations du Traité de l’Atlantique Nord, ou que le
 dommage ait été causé à des biens utilisés dans les mêmes conditions.
-
-11
-
-0.510.1
-
-Statut des militaires
 
 Les demandes d’indemnités pour sauvetage maritime formulées par une Partie contractante font l’objet de la même renonciation, sous réserve que le navire ou la cargaison sauvés soient la propriété d’une Partie contractante et soient utilisés par ses
 forces armées à l’occasion d’actions entreprises dans le cadre du Traité de l’Atlantique Nord.
@@ -727,7 +750,8 @@ b.
 L’arbitre prévu à l’al. a. ci-dessus sera choisi par accord entre les Parties
 contractantes intéressées parmi les nationaux de l’Etat de séjour exerçant ou
 ayant exercé une haute fonction judiciaire. Si les Parties contractantes intéressées n’ont pu, à l’expiration d’un délai de deux mois, se mettre d’accord
-sur la désignation de cet arbitre, l’une ou l’autre pourra demander au Président des Suppléants du Conseil de l’Atlantique Nord de choisir une personne répondant aux qualifications indiqués ci-dessus.
+sur la désignation de cet arbitre, l’une ou l’autre pourra demander au Président des Suppléants du Conseil de l’Atlantique Nord de choisir une personne
+répondant aux qualifications indiqués ci-dessus.
 
 c.
 
@@ -750,33 +774,34 @@ Toutefois, chaque Partie contractante renonce à demander une indemnité si
 le montant du dommage est inférieur aux montants suivants:
 Belgique: Fr. b. 70 000
 Canada: $ 1 460
-Danemark: Kr. 9 670
-France: Fr. fr. 4 900
+Danemark: Kr. 9670
+France: Fr. fr. 4900
 Islande: Kr. 22 800
 Italie: Li. 850 000
 Luxembourg: Fr.l. 70 000
-Pays-Bas: Fl. 5 320
+Pays-Bas: Fl. 5320
 Norvège: Kr. 10 000
-Portugal: Escu. 40 250
-Royaume-Uni: £ 500
-Etats-Unis: $ 1400.
 
 12
 
-SOFA du PPP - Conv.
-
-g.
+SOFA du PPP – Conv.
 
 0.510.1
+
+Portugal: Escu. 40 250
+Royaume-Uni: £ 500
+Etats-Unis: $ 1400.
+g.
 
 Toute autre Partie contractante dont les biens auraient été endommagés dans
 le même incident renoncera aussi à sa réclamation à concurrence des montants indiqués ci-dessus. Dans le cas de variation importante du cours des
 changes, les Parties contractantes procéderont à l’ajustement des chiffres cidessus.
 
-3. Les dispositions des par. 1 et 2 du présent article s’appliquent à tout navire affrété en coque nue par une Partie contractante, ou réquisitionné par elle avec un
-contrat d’affrètement en coque nue, ou de bonne prise (sauf en ce qui concerne la
-partie du risque de perte et de la responsabilité supportée par une autre personne que
-cette Partie contractante).
+3. Les dispositions des par. 1 et 2 du présent article s’appliquent à tout navire affrété
+en coque nue par une Partie contractante, ou réquisitionné par elle avec un contrat
+d’affrètement en coque nue, ou de bonne prise (sauf en ce qui concerne la partie du
+risque de perte et de la responsabilité supportée par une autre personne que cette
+Partie contractante).
 4. Chaque Partie contractante renonce à demander une indemnité à une autre Partie
 contractante dans le cas où un membre de ses forces armées a subi des blessures ou
 est mort dans l’exécution du service.
@@ -800,8 +825,8 @@ indemnités allouées dans sa propre monnaie;
 c.
 
 ce paiement, qu’il résulte du règlement direct de l’affaire ou d’une décision
-de la juridiction compétente de l’Etat de séjour, ou de la décision de la
-même juridiction déboutant le demandeur, lie définitivement les Parties contractantes;
+de la juridiction compétente de l’Etat de séjour, ou de la décision de la même
+juridiction déboutant le demandeur, lie définitivement les Parties contractantes;
 
 d.
 
@@ -814,9 +839,6 @@ e.
 
 la charge des indemnités versées pour la réparation des dommages visés aux
 alinéas précédents et au par. 2 du présent article sera répartie entre les Parties contractantes dans les conditions suivantes:
-i. quand un seul Etat d’origine est responsable, le montant de l’indemnité
-est reparti à concurrence de 25 % pour 1’Etat de séjour et 75 % pour
-1’Etat d’origine;
 
 13
 
@@ -824,9 +846,12 @@ est reparti à concurrence de 25 % pour 1’Etat de séjour et 75 % pour
 
 Statut des militaires
 
-ii.
+i.
 
-quand la responsabilité est encourue par plus d’un Etat, le montant de
+quand un seul Etat d’origine est responsable, le montant de l’indemnité
+est reparti à concurrence de 25 % pour 1’Etat de séjour et 75 % pour
+1’Etat d’origine;
+ii. quand la responsabilité est encourue par plus d’un Etat, le montant de
 l’indemnité est reparti entre eux par parts égales; toutefois, si l’Etat de
 séjour n’est pas un des Etats responsables, sa part sera la moitié de celle
 de chacun des Etats d’origine;
@@ -837,13 +862,13 @@ plusieurs de ces forces armées, le montant de l’indemnité sera reparti
 de séjour n’est pas un des Etats dont les forces armées ont causé le
 dommage, sa part sera la moitié de celle de chacun des Etats d’origine;
 iv. semestriellement, un état des sommes payées par l’Etat de séjour au
-cours du semestre précédent pour les affaires pour lesquelles une répartition en pourcentage a été admise, sera adressé aux Etats d’origine intéressés accompagné d’une demande de remboursement. Le remboursement sera fait dans les plus brefs délais, dans la monnaie de l’Etat de
+cours du semestre précédent pour les affaires pour lesquelles une répartition en pourcentage a été admise, sera adressé aux Etats d’origine
+intéressés accompagné d’une demande de remboursement. Le remboursement sera fait dans les plus brefs délais, dans la monnaie de l’Etat de
 séjour;
 f.
 
 dans le cas où, par suite de l’application des dispositions des al. b. et e. cidessus, une Partie contractante se verrait imposer une charge qui l’affecterait
-trop lourdement, elle peut demander au Conseil de l’Atlantique Nord de
-procéder à un règlement de l’affaire sur une base différente;
+trop lourdement, elle peut demander au Conseil de l’Atlantique Nord de procéder à un règlement de l’affaire sur une base différente;
 
 g.
 
@@ -854,9 +879,10 @@ service;
 
 h.
 
-excepté dans la mesure où l’al. e. du présent paragraphe s’applique aux demandes d’indemnité couvertes par le par. 2 du présent article, les dispositions du présent paragraphe ne s’appliquent pas dans le cas de navigation
+excepté dans la mesure où l’al. e. du présent paragraphe s’applique aux
+demandes d’indemnité couvertes par le par. 2 du présent article, les dispositions du présent paragraphe ne s’appliquent pas dans le cas de navigation
 d’exploitation d’un navire, de chargement ou de déchargement ou de transport d’une cargaison, sauf s’il y a eu mort ou blessure d’une personne et que
-le paragraphe 4 ne soit pas applicable.
+le par. 4 ne soit pas applicable.
 
 6. Les demandes d’indemnité contre les membres d’une force armée ou d’un élément civil fondés sur des actes dommageables ou des négligences qui n’ont pas été
 accomplis dans l’exécution du service sont réglées de la façon suivante:
@@ -873,17 +899,18 @@ l’affaire;
 
 b.
 
-ce rapport est envoyé aux autorités de l’Etat d’origine qui décident alors
-sans délai si elles procéderont à une indemnisation à titre gracieux, et dans
-ce cas, en fixent le montant;
+ce rapport est envoyé aux autorités de l’Etat d’origine qui décident alors sans
+délai si elles procéderont à une indemnisation à titre gracieux, et dans ce cas,
+en fixent le montant;
 
-SOFA du PPP - Conv.
+SOFA du PPP – Conv.
 
 0.510.1
 
 c.
 
-si une offre d’indemnité à titre gracieux est faite et acceptée à titre de dédommagement intégral par le demandeur, les autorités de l’Etat d’origine
+si une offre d’indemnité à titre gracieux est faite et acceptée à titre de
+dédommagement intégral par le demandeur, les autorités de l’Etat d’origine
 effectuent elles-mêmes ce paiement et font connaître aux autorités de l’Etat
 de séjour leur décision et le montant de la somme versée;
 
@@ -895,15 +922,15 @@ paiement entièrement satisfaisant n’ait pas été effectué.
 
 7. Les demandes d’indemnité fondées sur l’usage non autorisé de tout véhicule des
 forces armées d’un Etat d’origine seront traitées conformément aux dispositions du
-par. 6 du présent article, sauf dans le cas où la force elle-même ou l'élément civil est
+par. 6 du présent article, sauf dans le cas où la force elle-même ou l’élément civil est
 légalement responsable.
 8. S’il y a contestation sur le point de savoir si l’acte dommageable ou la négligence
 d’un membre d’une force ou d’un élément civil ont été accomplis dans l’exécution
 du service ou sur le point de savoir si l’utilisation d’un véhicule appartenant aux
 forces armées d’un Etat d’origine n’avait pas été autorisée, l’affaire est portée devant
 un arbitre désigné conformément au par. 2 b. du présent article, qui décide souverainement sur ce point.
-9. Sauf dans les conditions prévues au par. 5 g. du présent article, l’Etat d’origine
-ne peut, en ce qui concerne la juridiction civile des tribunaux de l’Etat de séjour, se
+9. Sauf dans les conditions prévues au par. 5 g. du présent article, l’Etat d’origine ne
+peut, en ce qui concerne la juridiction civile des tribunaux de l’Etat de séjour, se
 prévaloir de l’immunité de juridiction des tribunaux de l’Etat de séjour en faveur des
 membres d’une force ou d’un élément civil.
 10. Les autorités de l’Etat d’origine et de l’Etat de séjour se prêtent assistance pour
@@ -939,7 +966,8 @@ ou de cet élément civil.
 5. Si les services médicaux et dentaires attachés à une force ou à un élément civil
 sont insuffisants, leurs membres ainsi que les personnes à leur charge peuvent recevoir les soins médicaux et dentaires, y compris l’hospitalisation, dans les mêmes
 conditions que le personnel correspondant de l’Etat de séjour.
-6. L’Etat de séjour examinera avec bienveillance les demandes de facilités de circulation et de réductions de tarifs qu’il peut accorder aux membres d’une force armée ou d’un élément civil. Ces facilités et réductions feront l’objet de dispositions
+6. L’Etat de séjour examinera avec bienveillance les demandes de facilités de circulation et de réductions de tarifs qu’il peut accorder aux membres d’une force
+armée ou d’un élément civil. Ces facilités et réductions feront l’objet de dispositions
 particulières entre les gouvernements intéressés.
 7. Sous réserve de tout accord financier général ou particulier entre les Parties contractantes, les paiements en monnaie locale pour les marchandises, le logement et les
 services prévus aux par. 2, 3, 4 et si nécessaire 5 et 6 du présent article seront effectués sans délai par les autorités de la force.
@@ -948,29 +976,32 @@ peuvent se prévaloir du présent article pour revendiquer une exonération d’
 ou taxes applicables aux achats de biens et aux prestations de services en vertu de la
 réglementation fiscale de l’Etat de séjour.
 Art. X
-1. Si, dans l’Etat de séjour, l’établissement d’un impôt quelconque est fonction de
-la résidence ou du domicile du redevable, les périodes au cours desquelles un membre d’une force ou d’un élément civil sera présent dans le territoire de cet Etat, en
-raison uniquement de sa qualité de membre de cette force ou de cet élément civil, ne
-seront pas considérées, pour l’établissement audit impôt, comme périodes de résidence ou comme entraînant un changement de résidence ou de domicile. Les membres d’une force ou d’un élément civil seront exonérés dans l’Etat de séjour de tout
-impôt sur les traitements et émoluments qui leur sont payés en cette qualité par
-l’Etat d’origine ainsi que sur tous biens meubles corporels leur appartenant et dont
-l’existence dans l’Etat de séjour est due uniquement à leur présence temporaire dans
-cet Etat.
+1. Si, dans l’Etat de séjour, l’établissement d’un impôt quelconque est fonction de la
+résidence ou du domicile du redevable, les périodes au cours desquelles un membre
+d’une force ou d’un élément civil sera présent dans le territoire de cet Etat, en raison
+uniquement de sa qualité de membre de cette force ou de cet élément civil, ne seront
+pas considérées, pour l’établissement audit impôt, comme périodes de résidence ou
+comme entraînant un changement de résidence ou de domicile. Les membres d’une
+force ou d’un élément civil seront exonérés dans l’Etat de séjour de tout impôt sur
+les traitements et émoluments qui leur sont payés en cette qualité par l’Etat d’origine
+ainsi que sur tous biens meubles corporels leur appartenant et dont l’existence dans
+l’Etat de séjour est due uniquement à leur présence temporaire dans cet Etat.
 2. Le présent article n’exonérera en aucune façon le membre d’une force ou d’un
 élément civil des impôts afférents aux activités génératrices de profits, autres que
-celles qu’il exerce en cette qualité, auxquelles il pourrait se livrer dans l’Etat de séjour. Sauf en ce qui concerne le traitement, les émoluments, ainsi que les biens meu-
-
+celles qu’il exerce en cette qualité, auxquelles il pourrait se livrer dans l’Etat de
+séjour. Sauf en ce qui concerne le traitement, les émoluments, ainsi que les biens
+meubles corporels, visés au par. 1, les dispositions du présent article ne s’opposent
 16
 
-SOFA du PPP - Conv.
+SOFA du PPP – Conv.
 
 0.510.1
 
-bles corporels, visés au par. 1, les dispositions du présent article ne s’opposent en
-rien à la perception des impôts auxquels le dit membre est assujetti en vertu de la loi
-de l’Etat de séjour, même s’il est considéré comme ayant sa résidence ou son domicile hors du territoire de cet Etat.
+en rien à la perception des impôts auxquels le dit membre est assujetti en vertu de la
+loi de l’Etat de séjour, même s’il est considéré comme ayant sa résidence ou son
+domicile hors du territoire de cet Etat.
 3. Les dispositions du présent article ne sont pas applicables aux «droits» tels qu’ils
-sont définis au par. 12 de l'art. 11.
+sont définis au par. 12 de l’art. 11.
 4. Au regard des dispositions du présent article, l’expression «membre d’une force»
 ne s’applique pas à une personne ayant la nationalité de l’Etat de séjour.
 Art. XI
@@ -984,9 +1015,7 @@ ont également le droit de saisie conformément à cette législation et à cett
 2. a.
 
 L’importation temporaire et la réexportation des véhicules immatriculés à
-l’armée appartenant à une force ou à un élément civil circulant par leurs
-propres moyens sont autorisées en franchise de droits sur présentation d’un
-triptyque du modèle figurant en annexe à la présente convention.
+l’armée appartenant à une force ou à un élément civil circulant par leurs propres moyens sont autorisées en franchise de droits sur présentation d’un triptyque du modèle figurant en annexe à la présente convention.
 
 b.
 
@@ -996,19 +1025,24 @@ leur réexportation dans les conditions fixées au par. 8 du présent article.
 
 c.
 
-Les véhicules immatriculés à l’armée appartenant à une force ou à un élément civil bénéficient également de l’exemption des taxes qui pourraient être
-dues en raison de la circulation des véhicules sur les routes.
+Les véhicules immatriculés à l’armée appartenant à une force ou à un élément civil bénéficient également de l’exemption des taxes qui pourraient
+être dues en raison de la circulation des véhicules sur les routes.
 
 3. Les documents officiels sous pli scellé d’un sceau officiel ne sont pas soumis à la
 visite et au contrôle de la douane. Les courriers qui en effectuent le transport doivent
-être munis, quelle que soit leur qualité, d’un ordre de mission individuel délivre
-dans les conditions indiquées à l’art. 3, par. 2 b. Cet ordre de mission doit mentionner le nombre de plis et certifier que ceux-ci ne contiennent que des documents officiels.
+être munis, quelle que soit leur qualité, d’un ordre de mission individuel délivre dans
+les conditions indiquées à l’art. 3, par. 2 b. Cet ordre de mission doit mentionner le
+nombre de plis et certifier que ceux-ci ne contiennent que des documents officiels.
 4. Une force peut importer en franchise de droits son équipement et des quantités
 raisonnables d’approvisionnement, matériels et autres marchandises destinés à
-l’usage exclusif de cette force ou, dans les cas où cela est autorisé par l’Etat de séjour, à l’usage de l’élément civil et des personnes à charge. L’admission ainsi prévue
-en franchise est subordonnée au dépôt, au Bureau des douanes, à l’appui des documents de douane que l’on aura convenu de fournir, d’une attestation dont la forme
-aura été acceptée par l’Etat de séjour et par l’Etat d’origine, signée par une personne
-habilitée à cet effet par l’Etat d’origine. La désignation de la personne habilitée à si-
+l’usage exclusif de cette force ou, dans les cas où cela est autorisé par l’Etat de
+séjour, à l’usage de l’élément civil et des personnes à charge. L’admission ainsi
+prévue en franchise est subordonnée au dépôt, au Bureau des douanes, à l’appui des
+documents de douane que l’on aura convenu de fournir, d’une attestation dont la
+forme aura été acceptée par l’Etat de séjour et par l’Etat d’origine, signée par une
+personne habilitée à cet effet par l’Etat d’origine. La désignation de la personne
+habilitée à signer les attestations ainsi que les spécimens de sa signature et des
+cachets utilisés seront adressés aux administrations douanières de l’Etat de séjour.
 
 17
 
@@ -1016,7 +1050,6 @@ habilitée à cet effet par l’Etat d’origine. La désignation de la personne
 
 Statut des militaires
 
-gner les attestations ainsi que les spécimens de sa signature et des cachets utilisés seront adressés aux administrations douanières de l’Etat de séjour.
 5. Un membre d’une force ou d’un élément civil peut à l’occasion de sa première
 arrivée en vue de prendre son service dans l’Etat de séjour, ou à l’occasion de la
 première arrivée d’une personne à sa charge venue l’y rejoindre, importer ses effet et
@@ -1027,9 +1060,9 @@ destinés à leur usage personnel et à celui des personnes à leur charge. Cett
 l’usage des routes par les véhicules privés.
 7. Les importations faites par les autorités d’une force pour des fins autres que la
 satisfaction des besoins exclusifs de cette force ou de son élément civil, ainsi que les
-importations, autres que celles visées aux par. 5 et 6 du présent article, effectuées
-par les membres d’une force armée ou d’un élément civil, ne bénéficient, en application du présent article, d’aucune exemption de droits ni d’aucune dispense de
-formalités.
+importations, autres que celles visées aux par. 5 et 6 du présent article, effectuées par
+les membres d’une force armée ou d’un élément civil, ne bénéficient, en application
+du présent article, d’aucune exemption de droits ni d’aucune dispense de formalités.
 8. Les marchandises admises en franchise en application des dispositions des
 par. 2 b., 4, 5 ou 6 ci-dessus:
 a.
@@ -1052,30 +1085,33 @@ des formalités inhérentes au contrôle du commerce extérieur et des changes).
 9. Les exportations de marchandises achetées dans l’Etat de séjour sont soumises à
 la réglementation en vigueur sur le territoire dudit Etat.
 10. Des facilités particulières sont accordées par les autorités douanières pour le
-passage des frontières par des unités ou formations régulièrement encadrées, à condition que les autorités douanières intéressées aient reçu la notification appropriée
-en temps utile.
+passage des frontières par des unités ou formations régulièrement encadrées, à condition que les autorités douanières intéressées aient reçu la notification appropriée en
+temps utile.
 11. Des dispositions spéciales seront prises par l’Etat de séjour afin que les carburants et lubrifiants destinés à l’usage des véhicules immatriculés à l’armée, des aéronefs et bateaux militaires d’une force ou d’un élément civil soient livrés exempts de
 tous droits et taxes.
 12. Pour l’application des dix premiers paragraphes du présent article, le mot
-«droits» s’entend des droits de douane et de tous autres droits et taxes frappant, suivant le cas, l’importation ou l’exportation, à l’exception des droits et taxes qui cons18
+«droits» s’entend des droits de douane et de tous autres droits et taxes frappant, suivant le cas, l’importation ou l’exportation, à l’exception des droits et taxes qui constituent un remboursement de frais pour service rendu. Le mot «importation» inclut
+l’enlèvement des marchandises placées dans un entrepôt de douanes ou sous un
 
-SOFA du PPP - Conv.
+18
+
+SOFA du PPP – Conv.
 
 0.510.1
 
-tituent un remboursement de frais pour service rendu. Le mot «importation» inclut
-l’enlèvement des marchandises placées dans un entrepôt de douanes ou sous un régime analogue, à condition qu’il s’agisse de marchandises qui n’aient été ni récoltées, ni fabriquées, ni manufacturées dans l’Etat de séjour.
-13. Les dispositions du présent article s’appliquent non seulement aux marchandises importées dans l’Etat de séjour ou exportées de cet Etat, mais aussi aux marchandises en transit à travers le territoire d’une Partie contractante. En l’occurrence,
+régime analogue, à condition qu’il s’agisse de marchandises qui n’aient été ni récoltées, ni fabriquées, ni manufacturées dans l’Etat de séjour.
+13. Les dispositions du présent article s’appliquent non seulement aux marchandises
+importées dans l’Etat de séjour ou exportées de cet Etat, mais aussi aux marchandises en transit à travers le territoire d’une Partie contractante. En l’occurrence,
 l’expression «Etat de séjour» s’entend, dans le présent article, de toute Partie contractante à travers le territoire de laquelle les marchandises transitent.
 Art. XII
 1. Toute exemption ou facilité douanière ou fiscale accordée en vertu de la présente
 Convention est subordonnée a l’observation des dispositions que les autorités douanières ou fiscales de l’Etat de séjour peuvent estimer nécessaires pour prévenir des
 abus.
 2. Les mêmes autorités peuvent décider que ne bénéficieront pas des exemptions
-prévues par le présent accord les importations de produits récoltés, fabriqués ou manufacturés dans l’Etat de séjour et exportés au préalable en franchise ou moyennant
-restitution des droits et taxes qui étaient dus dans le cas où ces produits n’auraient
-pas été exportés. Cette disposition s’applique également à des marchandises enlevées d’un entrepôt de douane, si le dépôt dans cet entrepôt a été considéré comme
-une exportation.
+prévues par le présent accord les importations de produits récoltés, fabriqués ou
+manufacturés dans l’Etat de séjour et exportés au préalable en franchise ou moyennant restitution des droits et taxes qui étaient dus dans le cas où ces produits
+n’auraient pas été exportés. Cette disposition s’applique également à des marchandises enlevées d’un entrepôt de douane, si le dépôt dans cet entrepôt a été considéré
+comme une exportation.
 Art. XIII
 1. En vue de la répression des infractions aux lois et règlements douaniers et fiscaux, les autorités des Etats de séjour et d’origine se prêtent un mutuel concours
 pour procéder aux enquêtes et à la recherche des preuves.
@@ -1092,24 +1128,22 @@ autorités compétentes de cette force.
 Art. XIV
 1. Une force, un élément civil, leurs membres, ainsi que les personnes à leur charge,
 demeurent assujettis aux règles du contrôle des changes de l’Etat d’origine et doivent se conformer aux règlements de l’Etat de séjour.
-
+2. Les autorités chargées du contrôle des changes des Etats d’origine et de séjour
+peuvent mettre en vigueur des dispositions spéciales applicables à une force, à son
+élément civil ou à leurs membres ainsi qu’aux personnes à leur charge.
 19
 
 0.510.1
 
 Statut des militaires
 
-2. Les autorités chargées du contrôle des changes des Etats d’origine et de séjour
-peuvent mettre en vigueur des dispositions spéciales applicables à une force, à son
-élément civil ou à leurs membres ainsi qu’aux personnes à leur charge.
 Art. XV
 1. Sous réserve des dispositions du par. 2 ci-dessous, la présente Convention reste
 en vigueur en cas d’hostilités entraînant l’application des dispositions du Traité de
 l’Atlantique Nord. Toutefois, les dispositions relatives au règlement des dommages
-contenues dans les par. 2 et 5 de l'art. 8 ne s’appliquent pas aux dommages de guerre
-et les dispositions de la présente Convention, notamment celle des art. 3 et 7, font
-immédiatement l'objet d’un nouvel examen par les Parties contractantes intéressées.
-Celles-ci peuvent éventuellement convenir des modifications qui apparaîtraient désirables en ce qui concerne l’application de la Convention entre elles.
+contenues dans les par. 2 et 5 de l’art. 8 ne s’appliquent pas aux dommages de
+guerre et les dispositions de la présente Convention, notamment celle des art. 3 et 7,
+font immédiatement l’objet d’un nouvel examen par les Parties contractantes intéressées. Celles-ci peuvent éventuellement convenir des modifications qui apparaîtraient désirables en ce qui concerne l’application de la Convention entre elles.
 2. Dans le cas d’hostilités telles qu’elles sont définies ci-dessus, chaque Partie contractante a le droit, en le notifiant dans un délai de soixante jours aux autres Parties
 contractantes, de suspendre l’application de l’une quelconque des dispositions de la
 Convention pour autant que de besoin. Si ce droit est exercé, les Parties contractantes se consultent immédiatement en vue de se mettre d’accord sur les dispositions
@@ -1125,24 +1159,26 @@ Chaque Partie contractante peut à tout moment demander la révision de tout art
 de la présente Convention. La demande sera adressée au Conseil de l’Atlantique
 Nord.
 Art. XVIII
-1. La présente Convention sera ratifiée et les instruments de ratification seront déposés aussitôt que possible auprès du gouvernement des Etats-Unis d’Amérique qui
-notifiera la date de ces dépôts à chaque Etat signataire.
+1. La présente Convention sera ratifiée et les instruments de ratification seront
+déposés aussitôt que possible auprès du gouvernement des Etats-Unis d’Amérique
+qui notifiera la date de ces dépôts à chaque Etat signataire.
 2. La présente Convention entrera en vigueur trente jours après le dépôt par quatre
 Etats signataires de leurs instrument de ratification. Elle entrera en vigueur pour
 chacun des autres Etats signataires trente jours après le dépôt de son instrument de
 ratification.
 3. Après son entrée en vigueur, la présente Convention, sous réserve de l’approbation du Conseil de l’Atlantique Nord et aux conditions que ce dernier pourra fixer,
-sera ouverte à tout Etat adhérant au Traité de l’Atlantique Nord. L’accession de20
+sera ouverte à tout Etat adhérant au Traité de l’Atlantique Nord. L’accession deviendra effective par le dépôt d’un instrument d’accession auprès du gouvernement des
+Etats-Unis d’Amérique qui notifiera à chaque signataire et à l’Etat accédant la date
+de dépôt dont il s’agit. La présente Convention entrera en vigueur, au regard de tout
 
-SOFA du PPP - Conv.
+20
+
+SOFA du PPP – Conv.
 
 0.510.1
 
-viendra effective par le dépôt d’un instrument d’accession auprès du gouvernement
-des Etats-Unis d’Amérique qui notifiera à chaque signataire et à l’Etat accédant la
-date de dépôt dont il s’agit. La présente Convention entrera en vigueur, au regard de
-tout Etat au nom duquel un instrument d’accession sera déposé, trente jours après la
-date de dépôt de cet instrument.
+Etat au nom duquel un instrument d’accession sera déposé, trente jours après la date
+de dépôt de cet instrument.
 Art. XIX
 1. La présente Convention pourra être dénoncée par chaque Partie contractante
 après l’expiration d’un délai de quatre ans à dater de son entrée en vigueur.
@@ -1171,10 +1207,9 @@ concerne ce seul territoire.
 
 Statut des militaires
 
-En foi de quoi les plénipotentiaires ci-dessous désignés ont signé la présente Convention.
+En foi de quoi, les plénipotentiaires ci-dessous désignés ont signé la présente Convention.
 Fait à Londres le 19 juin 1951, en anglais et en français, les deux textes faisant également foi, en un simple exemplaire qui restera déposé dans les archives du gouvernement des Etats-Unis d’Amérique. Le gouvernement des Etats-Unis d’Amérique en
 transmettra des copies authentiques à tous les gouvernements signataires et adhérents.
-
 (Suivent les signatures)
 
 22
