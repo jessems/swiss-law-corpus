@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20080901-it-pdf-a.pdf"
+version: "2008-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20081021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20081021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 1° settembre 2008)
+del 2 ottobre 2000 (Stato 21 ottobre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -286,8 +286,8 @@ http://www.un.org/sc/committees/1267/consolist.shtml
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 25 apr. 2008 (RU 2008 1927 ). Vedi anche
-le mod. dell’8 mag. 2008 (RU 2008 2161), del 23 giu. 2008 (RU 2008 3181) e del 27 ago.
-2008, in vigore dal 1° set. 2008 (RU 2008 4091).
+le mod. dell’8 mag. 2008 (RU 2008 2161), del 23 giu. 2008 (RU 2008 3181), del 27 ago.
+2008 (RU 2008 4091) e del 14 ott. 2008, in vigore dal 21 ott. 2008 (RU 2008 4729).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo dell’all.
 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Task Force Sanzioni,
@@ -3919,14 +3919,15 @@ Daghestan q) Duisi, Georgia r) Tbilisi, Georgia s) Nazran, Ingushetia t) Burgeme
 Box 1055, Peshawar, Pakistan x) Azovskaya 6, km. 3, off. 401, Moscow, Russia
 113149 y) Ulitsa Oktyabr’skaya, dom. 89, Moscow, Russia 127521 z) P.O. Box
 1937, Khartoum, Sudan aa) P.O. Box 7600, Jeddah 21472, Saudi Arabia ab) P.O.
-Box 10845, Riyadh 11442, Saudi Arabia ac) Dushanbe, Tajikistan ad) United Kingdom ae) Afghanistan af) Bangladesh ag) Gaza Strip ah) Bosnia and Herzegovina
-ai) Yemen Listed on: 21 Nov. 2002 (amended on 24 Jan. 2003) Other information: Employer Identification Number (United States of America): 36-3823186.
+Box 10845, Riyadh 11442, Saudi Arabia ac) Dushanbe, Tajikistan ad) United
+Kingdom ae) Afghanistan af) Bangladesh ag) Gaza Strip ah) Bosnia and
+Herzegovina ai) Yemen Listed on: 21 Nov. 2002 (amended on 24 Jan. 2003) Other
+information: Employer Identification Number (United States of America): 363823186.
 QE.B.94.02. Name: BENEVOLENCE INTERNATIONAL FUND
 A.k.a.: Benevolent International Fund F.k.a.: na Address: a) (Last known address)
 2465 Cawthra Rd., Unit 203, Mississauga, Ontario, L5A 3P2 Canada b) (Last
 known address) P.O. Box 1508, Station B, Mississauga, Ontario, L4Y 4G2 Canada
 c) (Last known address) P.O. Box 40015, 75 King Street South, Waterloo, Ontario,
-
 83
 
 946.203
