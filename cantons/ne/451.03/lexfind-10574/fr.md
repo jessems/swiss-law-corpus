@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.03"
 title: "Règlement du fonds pour l'encouragement des activités culturelles et artistiques"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56157/fr"
+version: "2008-10-22"
+source: "https://www.lexfind.ch/tolv/56158/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10574"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du fonds pour l'encouragement
 des activités culturelles et artistiques
 
 Etat au
-24 mai 2006
+22 octobre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi portant suppression de divers fonds appartenant à l'Etat, du 22 mai
@@ -193,20 +193,18 @@ vigueur pour les commissions cantonales.
 
 CHAPITRE 5
 Soutien à la création littéraire et à l'édition
-Art. 12 L'Etat de Neuchâtel soutient la littérature neuchâteloise par:
+Art. 126) L'Etat de Neuchâtel soutient la littérature neuchâteloise par:
 Création littéraire
 
-a) l'octroi de subsides d'aide à la création littéraire, après consultation de
-l'Association des écrivains neuchâtelois et jurassiens, aux auteurs de
-langue française, d'origine neuchâteloise, domiciliés dans le canton ou en
-dehors de celui-ci, ou aux auteurs suisses ou étrangers, de langue
-française, habitant le canton depuis 5 ans au moins et y exerçant une
-activité;
+a) l'octroi de subsides d'aide à la création littéraire, après consultation de la
+sous-commission littéraire neuchâteloise, aux auteurs de langue française,
+d'origine neuchâteloise, domiciliés dans le canton ou en dehors de celui-ci,
+ou aux auteurs suisses ou étrangers, de langue française, habitant le
+canton depuis 5 ans au moins et y exerçant une activité;
 
 Editions
 
-b) l'octroi de subsides d'aide à l'édition, après consultation de l'Association des
-écrivains neuchâtelois et jurassiens, aux éditeurs suisses, publiant des
+b) l'octroi de subsides d'aide à l'édition, après consultation de la souscommission littéraire neuchâteloise, aux éditeurs suisses, publiant des
 ouvrages d'écrivains de langue française, d'origine neuchâteloise domiciliés
 dans le canton de Neuchâtel ou en dehors de celui-ci ou d'auteurs suisses
 ou étrangers de langue française, habitant le canton de Neuchâtel depuis 5
@@ -224,6 +222,9 @@ touristique
 Art. 13 Un soutien peut être apporté aux initiatives prises par les musées:
 – en vue de la création et de la diffusion de documents visant à la promotion
 touristique cantonale des musées;
+6)
+
+Teneur selon A du 22 octobre 2008 (FO 2008 N° 49)
 
 3
 
@@ -248,9 +249,9 @@ Abrogation
 
 Art. 15 Sont abrogés, à partir du 1er janvier 1996:
 – le règlement du fonds destiné à favoriser l'achat et le rapatriement de
-pièces de collection, du 28 octobre 19856);
+pièces de collection, du 28 octobre 19857);
 – le règlement du fonds pour l'encouragement des arts et des lettres, du 8
-janvier 19867).
+janvier 19868).
 
 Entrée en vigueur
 et publication
@@ -261,12 +262,12 @@ neuchâteloise.
 
 Exécution
 
-Art. 178) Le Département de l'éducation, de la culture et des sports est
+Art. 179) Le Département de l'éducation, de la culture et des sports est
 chargé de l'application du présent règlement.
 
-6)
 7)
 8)
+9)
 
 4
 
