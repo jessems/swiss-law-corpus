@@ -3,602 +3,365 @@ jurisdiction: "JU"
 number: "142.411"
 title: "Ordonnance concernant la détention en matière de droit des étrangers"
 lang: "fr"
-version: "1999-09-01"
-source: "https://www.lexfind.ch/tolv/45563/fr"
+version: "2008-10-22"
+source: "https://www.lexfind.ch/tolv/45570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8502"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-142.411
+Ordonnance concernant la détention en matière de droit des étrangers
 
-Ordonnance
-concernant la détention en matière de droit des
-étrangers
 du 24 août 1999
 
 Le Gouvernement de la République et Canton du Jura,
-vu l’article 15, alinéa 4, de la loi d’application des mesures de
-contrainte en matière de droit des étrangers du 20 mai 19981),
+
+vu l’article 15, alinéa 4, de la loi d’application des mesures de contrainte en matière de droit des étrangers du 20 mai 1998[^1],
+
 arrête :
 
-CHAPITRE PREMIER : Dispositions générales
-Objet
+# CHAPITRE PREMIER : Dispositions générales
 
-Article premier La présente ordonnance détermine le lieu et le régime
-de la détention applicable, à titre de mesure de contrainte en matière
-de droit des étrangers, pour la durée de la préparation de la décision
-sur le droit de séjour ou en vue du refoulement.
+###### Article premier Objet
 
-Droits et devoirs des
-détenus
-a) Droits
+La présente ordonnance détermine le lieu et le régime de la détention applicable à titre de mesure de contrainte en matière de droit des étrangers.[^2]
 
-Art. 2 1 Les détenus ont droit à un traitement correct et respectueux de
-leur personne.
-2
+###### Art. 2 Droits et devoirs des détenus a) Droits
 
-Leurs droits ne sont limités que dans la mesure imposée par le but de
-la détention, la bonne marche de l’établissement et les exigences de la
-vie en communauté.
-3
+<sup>1</sup> Les détenus ont droit à un traitement correct et respectueux de leur personne.
 
-b) Devoirs
-
-Les restrictions doivent être proportionnelles au but poursuivi.
-
-Art. 3 1 Les détenus doivent observer les dispositions de la présente
-ordonnance.
-2
-
-Ils doivent se conformer aux ordres généraux ou particuliers donnés
-par l'agent de police chargé de garder les détenus (ci-après : "le
-geôlier). Ils sont soumis au régime disciplinaire prévu par la présente
-ordonnance.
-3
-
-Ils sont responsables du dommage causé à l’Etat lorsqu’ils
-provoquent, intentionnellement ou par négligence grave, des dégâts ou
-des mesures entraînant des frais. Le montant de l’indemnité due peut
-être prélevé sur le compte personnel du détenu.
-
-1
-
-142.411
-
-c) Dérogations en
-faveur des mineurs
-
-Art. 4 Lors de l’application de la présente ordonnance, le geôlier tient
-compte du jeune âge du détenu. Il peut à cet effet, après avoir consulté
-la Section de l’état civil et des habitants, y déroger en faveur des
-détenus mineurs.
-CHAPITRE II : Lieu d’exécution de la détention
-
-Etablissement
-
-Art. 5 1 La détention est exécutée dans la prison auxiliaire de
-Saignelégier (ci-après : "établissement"). Lorsqu’un étranger y est
-placé, aucun détenu relevant du droit pénal ne doit s’y trouver.
-2
+<sup>2</sup> Leurs droits ne sont limités que dans la mesure imposée par le but de la détention, la bonne marche de l’établissement et les exigences de la vie en communauté.
 
-Si l’état de la procédure le permet ou si la durée de la détention a
-dépassé une semaine, la personne détenue est transférée dans un
-établissement hors Canton, prévu spécialement pour l’exécution de la
-détention en matière de droit des étrangers.
-CHAPITRE III : Régime de détention
-SECTION 1 : Accueil des détenus
-Communications
-
-Art. 6 La Section de l’état civil et des habitants ainsi que le juge
-administratif communiquent au geôlier de l’établissement leurs
-décisions concernant la détention et les éventuelles particularités du
-régime de détention applicables au détenu.
+<sup>3</sup> Les restrictions doivent être proportionnelles au but poursuivi.
 
-Formalités d’entrée
-
-Art. 7 1 Tout nouvel arrivant à l’établissement est inscrit dans le
-registre d’écrou, avec mention de son identité, du motif de son
-incarcération, de la date et de l’heure d’entrée.
-2
+###### Art. 3 b) Devoirs
 
-Si le nouvel arrivant est malade ou blessé ou s’il existe des doutes
-quant à son aptitude à supporter son incarcération, l’assistance d’un
-médecin est requise.
-3
+<sup>1</sup> Les détenus doivent observer les dispositions de la présente ordonnance.
 
-Information
+<sup>2</sup> Ils doivent se conformer aux ordres généraux ou particuliers donnés par l'agent de détention. Ils sont soumis au régime disciplinaire prévu par la présente ordonnance.[^2]
 
-Un entretien d’entrée a lieu avec le geôlier de l’établissement.
+<sup>3</sup> Ils sont responsables du dommage causé à l’Etat lorsqu’ils provoquent, intentionnellement ou par négligence grave, des dégâts ou des mesures entraînant des frais. Le montant de l’indemnité due peut être prélevé sur le compte personnel du détenu.
 
-Art. 8 1 Chaque détenu doit pouvoir consulter la présente ordonnance.
-Il en reçoit sur demande un exemplaire.
-2
+###### Art. 4 c) Dérogations en faveur des mineurs
 
-En outre, chaque détenu reçoit à son arrivée une feuille de
-renseignements, dans la mesure du possible dans sa langue
-maternelle ou dans une langue qu’il connaît, indiquant ses droits et
-devoirs les plus importants et le fonctionnement de l’établissement.
+Lors de l’application de la présente ordonnance, l'agent de détention[^3] tient compte du jeune âge du détenu. Il peut à cet effet, après avoir consulté le Service de la population[^4], y déroger en faveur des détenus mineurs.
 
-2
+# CHAPITRE II : Lieu d’exécution de la détention
 
-142.411
+###### Art. 5[^5] Etablissement
 
-3
+# CHAPITRE III : Régime de détention
 
-La feuille de renseignements contient notamment les indications
-suivantes :
-a) le droit du détenu à demander l’assistance d’un avocat d’office ou
-d’un représentant d’une œuvre d’entraide;
-b) le droit du détenu d’avertir la personne de son choix ainsi que son
-mandataire;
-c) le droit du détenu à faire appel à un aumônier de prison ou à un
-visiteur de détenus.
-Contrôle d’entrée et
-effets personnels
+## SECTION 1 : Accueil des détenus
 
-Art. 9 1 A son arrivée, chaque détenu fait l’objet d’un contrôle
-concernant ses effets et comprenant, en règle générale, une fouille;
-l’article 22, alinéas 2 et 3, est applicable.
-2
+###### Art. 6 Communications
 
-Le détenu dispose en principe de ses affaires personnelles. Le geôlier
-séquestre les objets dangereux et les substances interdites, les objets
-qui peuvent servir à une évasion et ceux qui sont de nature à perturber
-l’ordre intérieur.
-3
+Le Service de la population ainsi que le juge administratif communiquent à l'agent de détention de l’établissement leurs décisions concernant la détention et les éventuelles particularités du régime de détention applicables au détenu.
 
-Les médicaments en la possession du détenu lui sont retirés; ils sont
-administrés sur ordre médical.
-4
+###### Art. 7 Formalités d’entrée
 
-L’argent est déposé contre quittance. Le détenu peut en disposer. Sur
-demande, il est informé de la situation de son compte.
-Inventaire et
-restitution
+<sup>1</sup> Tout nouvel arrivant à l’établissement est inscrit dans le registre d’écrou, avec mention de son identité, du motif de son incarcération, de la date et de l’heure d’entrée.
 
-Art. 10 1 Les effets retirés sont mentionnés dans un inventaire.
-L’inventaire doit être signé par le détenu qui en reçoit un double
-contresigné.
-2
+<sup>2</sup> Si le nouvel arrivant est malade ou blessé ou s’il existe des doutes quant à son aptitude à supporter son incarcération, l’assistance d’un médecin est requise.
 
-Les effets retirés ou séquestrés sont rendus contre quittance lors de
-la mise en liberté.
-3
+<sup>3</sup> Un entretien d’entrée a lieu avec l'agent de détention de l’établissement.
 
-Le geôlier peut ordonner la confiscation des objets séquestrés ainsi
-que leur destruction. Le cas échéant, la Section de l’état civil et des
-habitants est avisée.
-SECTION 2 : Service intérieur et travail
-Cellule
+###### Art. 8 Information
 
-Art. 11 1 Les détenus peuvent être placés dans des cellules
-communes.
+<sup>1</sup> Chaque détenu doit pouvoir consulter la présente ordonnance. Il en reçoit sur demande un exemplaire.
 
-3
+<sup>2</sup> En outre, chaque détenu reçoit à son arrivée une feuille de renseignements, dans la mesure du possible dans sa langue maternelle ou dans une langue qu’il connaît, indiquant ses droits et devoirs les plus importants et le fonctionnement de l’établissement.
 
-142.411
+<sup>3</sup> La feuille de renseignements contient notamment les indications suivantes :
 
-2
+- a) le droit du détenu à demander l’assistance d’un avocat d’office ou d’un représentant d’une œuvre d’entraide;
+- b) le droit du détenu d’avertir la personne de son choix ainsi que son mandataire;
+- c) le droit du détenu à faire appel à un aumônier de prison ou à un visiteur de détenus.
 
-Chaque détenu est responsable de l’ordre et de la propreté dans sa
-cellule. Il est responsable des dégâts causés au mobilier et aux
-installations, conformément à l’article 3, alinéa 3, de la présente
-ordonnance.
-Habillement
+###### Art. 9 Contrôle d’entrée et effets personnels
 
-Art. 12 1 Les détenus portent leurs propres habits.
-2
+<sup>1</sup> A son arrivée, chaque détenu fait l’objet d’un contrôle concernant ses effets et comprenant, en règle générale, une fouille; l’article 22, alinéas 2 et 3, est applicable.
 
-Ceux qui ne possèdent pas de linge de corps en quantité suffisante
-en sont pourvus sur demande.
-Tranquillité
+<sup>2</sup> Le détenu dispose en principe de ses affaires personnelles. L'agent de détention séquestre les objets dangereux et les substances interdites, les objets qui peuvent servir à une évasion et ceux qui sont de nature à perturber l’ordre intérieur.
 
-Art. 13 Les détenus ne doivent pas perturber le repos et la tranquillité
-dans l’établissement.
+<sup>3</sup> Les médicaments en la possession du détenu lui sont retirés; ils sont administrés sur ordre médical.
 
-Occupation
-a) Principe
+<sup>4</sup> L’argent est déposé contre quittance. Le détenu peut en disposer. Sur demande, il est informé de la situation de son compte.
 
-Art. 14 1 Les détenus peuvent se procurer eux-mêmes un travail, dans
-les limites compatibles avec la bonne marche de l’établissement.
-2
+###### Art. 10 Inventaire et restitution
 
-A l’exception du service intérieur, les détenus ne peuvent être
-astreints au travail.
-b) Rémunération
+<sup>1</sup> Les effets retirés sont mentionnés dans un inventaire. L’inventaire doit être signé par le détenu qui en reçoit un double contresigné.
 
-Art. 15 Pour leurs travaux, les détenus ont droit à l’intégralité du
-salaire y relatif.
+<sup>2</sup> Les effets retirés ou séquestrés sont rendus contre quittance lors de la mise en liberté.
 
-Viatique
+<sup>3</sup> L'agent de détention peut ordonner la confiscation des objets séquestrés ainsi que leur destruction. Le cas échéant, le Service de la population est avisé.
 
-Art. 16 Pendant son séjour dans l’établissement, le détenu n’ayant pas
-de travail rémunéré reçoit en compte un montant journalier, en
-couverture de ses menus frais, calculé sur la base des normes
-d'assistance cantonales.
+## SECTION 2 : Service intérieur et travail
 
-Repas
+###### Art. 11 Cellule
 
-Art. 17 1 Les détenus reçoivent trois repas par jour.
-2
+<sup>1</sup> Les détenus peuvent être placés dans des cellules communes.
 
-Alimentation
-particulière
+<sup>2</sup> Chaque détenu est responsable de l’ordre et de la propreté dans sa cellule. Il est responsable des dégâts causés au mobilier et aux installations, conformément à l’article 3, alinéa 3, de la présente ordonnance.
 
-Ils ne peuvent pas se faire livrer des repas de l’extérieur.
+###### Art. 12 Habillement
 
-Art. 18
-Une nourriture particulière est servie, sur demande,
-notamment :
-a) aux détenus ayant besoin, sur ordonnance médicale, d’un régime
-alimentaire spécial;
-b) aux détenus qui, selon leurs convictions religieuses, observent
-certaines règles alimentaires.
+<sup>1</sup> Les détenus portent leurs propres habits.
 
-Achats privés
+<sup>2</sup> Ceux qui ne possèdent pas de linge de corps en quantité suffisante en sont pourvus sur demande.
 
-Art. 19 Les achats à l’extérieur sont réglés par le geôlier.
+###### Art. 13 Tranquillité
 
-Médicaments, alcool,
-stupéfiants
+Les détenus ne doivent pas perturber le repos et la tranquillité dans l’établissement.
 
-Art. 20 1 La consommation et la détention de médicaments non
-prescrits, de boissons alcooliques, de stupéfiants ainsi que d’autres
-substances ayant des effets analogues sont interdites.
-4
+###### Art. 14 Occupation a) Principe
 
-142.411
+<sup>1</sup> Les détenus peuvent se procurer eux-mêmes un travail, dans les limites compatibles avec la bonne marche de l’établissement.
 
-2
+<sup>2</sup> A l’exception du service intérieur, les détenus ne peuvent être astreints au travail.
 
-Les médicaments prescrits par le médecin sont administrés sous
-contrôle.
-3
+###### Art. 15 b) Rémunération
 
-Les dispositions du présent règlement concernant la séquestration et
-la confiscation demeurent réservées.
-Hygiène
+Pour leurs travaux, les détenus ont droit à l’intégralité du salaire y relatif.
 
-Art. 21 1 Chaque détenu est tenu de respecter les règles de l’hygiène
-et de faire chaque jour sa toilette.
-2
+###### Art. 16 Viatique
 
-Contrôles, fouilles
+Pendant son séjour dans l’établissement, le détenu n’ayant pas de travail rémunéré reçoit en compte un montant journalier, en couverture de ses menus frais, calculé sur la base des normes d'assistance cantonales.
 
-Il doit utiliser les douches mises à sa disposition.
+###### Art. 17 Repas
 
-Art. 22 1 Les détenus ainsi que leurs effets personnels et leurs cellules
-peuvent être fouillés.
-2
+<sup>1</sup> Les détenus reçoivent trois repas par jour.
 
-Les fouilles corporelles doivent être exécutées par une personne du
-même sexe, dans un local séparé.
-3
+<sup>2</sup> Ils ne peuvent pas se faire livrer des repas de l’extérieur.
 
-Le geôlier de l’établissement peut ordonner une analyse d’urine ou un
-test d’haleine en cas de soupçon de consommation de drogues ou
-d’alcool.
-Mesures spéciales
+###### Art. 18 Alimentation particulière
 
-Art. 23 1 Des mesures spéciales peuvent être prises par le geôlier à
-l’encontre de détenus qui présentent un risque élevé d’évasion ou que
-l’on soupçonne de vouloir commettre des lésions corporelles, se
-blesser intentionnellement ou endommager des objets.
-2
+Une nourriture particulière est servie, sur demande, notamment :
 
-Est notamment considéré comme mesure spéciale le retrait d’objets
-utilitaires et d’objets faisant partie des installations.
-3
+- a) aux détenus ayant besoin, sur ordonnance médicale, d’un régime alimentaire spécial;
+- b) aux détenus qui, selon leurs convictions religieuses, observent certaines règles alimentaires.
 
-Les mesures sont appliquées aussi longtemps qu’il est nécessaire.
+###### Art. 19 Achats privés
 
-SECTION 3 : Santé
-Promenade
+Les achats à l’extérieur sont réglés par l'agent de détention.
 
-Art. 24
-Les détenus effectuent en principe chaque jour une
-promenade en plein air d’une heure au moins.
+###### Art. 20 Médicaments, alcool, stupéfiants
 
-Service médical
-a) En général
+<sup>1</sup> La consommation et la détention de médicaments non prescrits, de boissons alcooliques, de stupéfiants ainsi que d’autres substances ayant des effets analogues sont interdites.
 
-Art. 25 1 Les détenus malades ou blessés ont droit à une assistance
-médicale.
-2
+<sup>2</sup> Les médicaments prescrits par le médecin sont administrés sous contrôle.
 
-Le médecin de l’établissement (ci-après : "le médecin") intervient à la
-demande du détenu; si les circonstances l’exigent, le médecin est
-appelé d’office.
+<sup>3</sup> Les dispositions du présent règlement concernant la séquestration et la confiscation demeurent réservées.
 
-5
+###### Art. 21 Hygiène
 
-142.411
+<sup>1</sup> Chaque détenu est tenu de respecter les règles de l’hygiène et de faire chaque jour sa toilette.
 
-3
+<sup>2</sup> Il doit utiliser les douches mises à sa disposition.
 
-Les détenus qui désirent une consultation médicale s’annoncent au
-personnel de service qui contacte le médecin. Dans les cas urgents, le
-médecin et la direction sont avisés immédiatement.
-b) Cas particuliers
+###### Art. 22 Contrôles, fouilles
 
-Art. 26 1 Le médecin peut faire appel à des spécialistes.
-2
+<sup>1</sup> Les détenus ainsi que leurs effets personnels et leurs cellules peuvent être fouillés.
 
-Les détenus qui doivent être hospitalisés en raison d’une affection
-physique ou psychique sont transférés, sur ordre du médecin et avec
-l’accord de la Section de l’état civil et des habitants, dans un
-établissement hospitalier. En cas d’urgence, le geôlier peut ordonner
-lui-même l’hospitalisation; la Section de l’état civil et des habitants en
-est informée.
-3
+<sup>2</sup> Les fouilles corporelles doivent être exécutées par une personne du même sexe, dans un local séparé.
 
-c) Frais
+<sup>3</sup> L'agent de détention de l’établissement peut ordonner une analyse d’urine ou un test d’haleine en cas de soupçon de consommation de drogues ou d’alcool.
 
-Des soins dentaires ne sont dispensés qu’en cas d’urgence.
+###### Art. 23 Mesures spéciales
 
-Art. 27 Les frais médicaux et pharmaceutiques sont supportés par
-l’Etat lorsque les moyens personnels du détenu ne permettent pas de
-les couvrir ou lorsqu'aucune assurance ni aucune institution ne les
-prend en charge.
-SECTION 4 : Assistance sociale et spirituelle
+<sup>1</sup> Des mesures spéciales peuvent être prises par l'agent de détention à l’encontre de détenus qui présentent un risque élevé d’évasion ou que l’on soupçonne de vouloir commettre des lésions corporelles, se blesser intentionnellement ou endommager des objets.
 
-Assistance sociale
+<sup>2</sup> Est notamment considéré comme mesure spéciale le retrait d’objets utilitaires et d’objets faisant partie des installations.
 
-Art. 28 1 La Section de l'état civil et des habitants assure et organise le
-service social des détenus.
-2
+<sup>3</sup> Les mesures sont appliquées aussi longtemps qu’il est nécessaire.
 
-L'organisme mandaté par lui a notamment pour tâches d’aider les
-détenus en ce qui concerne les problèmes relatifs à leur situation
-personnelle, matérielle et familiale ainsi que, le cas échéant, de régler
-les relations des détenus avec les autorités et avec les tiers.
-Assistance spirituelle
-a) Aumônier
+## SECTION 3 : Santé
 
-Art. 29
-prison.
+###### Art. 24 Promenade
 
-1
+Les détenus effectuent en principe chaque jour une promenade en plein air d’une heure au moins.
 
-Chaque détenu peut faire appel à l’aide d’un aumônier de
+###### Art. 25 Service médical a) En général
 
-2
+<sup>1</sup> Les détenus malades ou blessés ont droit à une assistance médicale.
 
-L’aumônier peut rendre visite aux détenus; il peut s’entretenir avec les
-détenus sans être surveillé.
-b) Autres personnes
+<sup>2</sup> Le médecin de l’établissement (ci-après : "le médecin") intervient à la demande du détenu; si les circonstances l’exigent, le médecin est appelé d’office.
 
-Art. 30 Les membres d’une confession pour laquelle aucun aumônier
-n’est désigné peuvent recevoir un représentant de leur religion ou un
-visiteur de détenus dans le cadre de la réglementation des visites.
+<sup>3</sup> Les détenus qui désirent une consultation médicale s’annoncent au personnel de service qui contacte le médecin. Dans les cas urgents, le médecin et la direction sont avisés immédiatement.
 
-6
+###### Art. 26 b) Cas particuliers
 
-142.411
+<sup>1</sup> Le médecin peut faire appel à des spécialistes.
 
-c) Restrictions
+<sup>2</sup> Les détenus qui doivent être hospitalisés en raison d’une affection physique ou psychique sont transférés, sur ordre du médecin et avec l’accord du Service de la population, dans un établissement hospitalier. En cas d’urgence, l'agent de détention peut ordonner lui-même l’hospitalisation; le Service de la population en est informé.
 
-Art. 31 Les visites des aumôniers et des personnes visées à
-l’article 30 peuvent être limitées ou suspendues pour des raisons de
-sécurité.
-SECTION 5 : Loisirs
+<sup>3</sup> Des soins dentaires ne sont dispensés qu’en cas d’urgence.
 
-Loisirs en commun
+###### Art. 27 c) Frais
 
-Art. 32 Durant la journée, les détenus peuvent passer la majeure
-partie de leur temps ensemble. Toutefois, ils peuvent être consignés en
-cellule si des raisons de sécurité le commandent.
+Les frais médicaux et pharmaceutiques sont supportés par l’Etat lorsque les moyens personnels du détenu ne permettent pas de les couvrir ou lorsqu'aucune assurance ni aucune institution ne les prend en charge.
 
-Lecture
+## SECTION 4 : Assistance sociale et spirituelle
 
-Art. 33 Les détenus peuvent, à leurs frais, commander des livres et
-s’abonner à des journaux ou à des revues.
+###### Art. 28 Assistance sociale
 
-Appareils
+<sup>1</sup> Le Service de la population assure et organise le service social des détenus.
 
-Art. 34 1 Les détenus peuvent utiliser dès le premier jour les appareils
-de télévision et de radio dans la mesure où l'établissement en dispose.
-La détention d’appareils personnels de télévision et de radio exige
-l’autorisation du geôlier.
-2
+<sup>2</sup> L'organisme mandaté par lui a notamment pour tâches d’aider les détenus en ce qui concerne les problèmes relatifs à leur situation personnelle, matérielle et familiale ainsi que, le cas échéant, de régler les relations des détenus avec les autorités et avec les tiers.
 
-La détention et l’utilisation d’autres appareils et instruments sont
-réglées de cas en cas par le geôlier.
-Restrictions
+###### Art. 29 Assistance spirituelle a) Aumônier
 
-Art. 35 Les loisirs peuvent être restreints ou supprimés pour des
-raisons d’ordre ou de sécurité.
-SECTION 6 : Relations avec l’extérieur
+<sup>1</sup> Chaque détenu peut faire appel à l’aide d’un aumônier de prison.
 
-Principes
+<sup>2</sup> L’aumônier peut rendre visite aux détenus; il peut s’entretenir avec les détenus sans être surveillé.
 
-Art. 36 1 Les détenus peuvent, dans les limites de la présente
-ordonnance, recevoir des visites et envoyer et recevoir des lettres ou
-des paquets; en cas de nécessité, ils peuvent utiliser le téléphone.
-2
+###### Art. 30 b) Autres personnes
 
-Le contenu des communications téléphoniques et des conversations
-qui ont lieu lors d’une visite n’est en principe pas contrôlé.
-Restrictions
+Les membres d’une confession pour laquelle aucun aumônier n’est désigné peuvent recevoir un représentant de leur religion ou un visiteur de détenus dans le cadre de la réglementation des visites.
 
-Art. 37 1 Les visites et les autres contacts avec l’extérieur peuvent être
-restreints ou supprimés pour des raisons d’ordre ou de sécurité. Si un
-colis n’est pas remis au détenu, l’expéditeur est informé que celui-là est
-à sa disposition.
-2
+###### Art. 31 c) Restrictions
 
-Pour des raisons de sécurité, le contenu des enveloppes et des
-paquets peut être contrôlé.
+Les visites des aumôniers et des personnes visées à l’article 30 peuvent être limitées ou suspendues pour des raisons de sécurité.
 
-7
+## SECTION 5 : Loisirs
 
-142.411
+###### Art. 32 Loisirs en commun
 
-Autorités et
-défenseurs
+Durant la journée, les détenus peuvent passer la majeure partie de leur temps ensemble. Toutefois, ils peuvent être consignés en cellule si des raisons de sécurité le commandent.
 
-Art. 38 La correspondance et les communications téléphoniques avec
-les autorités suisses et les défenseurs ne sont pas contrôlées.
+###### Art. 33 Lecture
 
-Visites
-a) Principes
+Les détenus peuvent, à leurs frais, commander des livres et s’abonner à des journaux ou à des revues.
 
-Art. 39 1 Les détenus peuvent recevoir des visites au moins une fois
-par semaine.
-2
+###### Art. 34 Appareils
 
-Les visites se déroulent selon un horaire spécialement convenu avec
-le geôlier.
-b) Modalités
+<sup>1</sup> Les détenus peuvent utiliser dès le premier jour les appareils de télévision et de radio dans la mesure où l'établissement en dispose. La détention d’appareils personnels de télévision et de radio exige l’autorisation de l'agent de détention.
 
-Art. 40 1 En règle générale, le nombre de visiteurs, par détenu, ne doit
-pas dépasser deux personnes.
-2
+<sup>2</sup> La détention et l’utilisation d’autres appareils et instruments sont réglées de cas en cas par l'agent de détention.
 
-Les visiteurs doivent se conformer aux instructions du geôlier; sur
-demande, ils doivent justifier de leur identité et indiquer le motif de leur
-visite.
-3
+###### Art. 35 Restrictions
 
-La remise d'objets lors des visites ne peut se faire qu'avec
-l'autorisation du geôlier.
-4
+Les loisirs peuvent être restreints ou supprimés pour des raisons d’ordre ou de sécurité.
 
-Pour des raisons de sécurité, la visite peut être soumise à la condition
-que le visiteur accepte de se laisser fouiller.
-Paquets
+## SECTION 6 : Relations avec l’extérieur
 
-Art. 41 Les objets contenus dans les paquets ne sont remis au détenu
-que dans la mesure où leur possession est autorisée.
+###### Art. 36 Principes
 
-Téléphone
+<sup>1</sup> Les détenus peuvent, dans les limites de la présente ordonnance, recevoir des visites et envoyer et recevoir des lettres ou des paquets; en cas de nécessité, ils peuvent utiliser le téléphone.
 
-Art. 42 1 En cas de nécessité, le détenu a accès au téléphone. Les
-modalités y relatives sont fixées par le geôlier.
-2
+<sup>2</sup> Le contenu des communications téléphoniques et des conversations qui ont lieu lors d’une visite n’est en principe pas contrôlé.
 
-Les frais liés à l'utilisation du téléphone à des fins personnelles sont à
-la charge du détenu.
-Argent
+###### Art. 37 Restrictions
 
-Art. 43 Les visiteurs peuvent remettre au geôlier de l'argent liquide
-pour les détenus. L'argent est remis contre quittance.
-SECTION 7 : Dispositions disciplinaires
+<sup>1</sup> Les visites et les autres contacts avec l’extérieur peuvent être restreints ou supprimés pour des raisons d’ordre ou de sécurité. Si un colis n’est pas remis au détenu, l’expéditeur est informé que celui-là est à sa disposition.
 
-Infractions
+<sup>2</sup> Pour des raisons de sécurité, le contenu des enveloppes et des paquets peut être contrôlé.
 
-Art. 44 1 Tout détenu qui contrevient aux dispositions de la présente
-ordonnance ou aux instructions du geôlier, qui n'observe pas les ordres
-du personnel ou qui entrave le bon fonctionnement de l'établissement
-est passible d'une sanction disciplinaire. La complicité et l'instigation
-sont également punissables.
+###### Art. 38 Autorités et défenseurs
 
-8
+La correspondance et les communications téléphoniques avec les autorités suisses et les défenseurs ne sont pas contrôlées.
 
-142.411
+###### Art. 39 Visites a) Principes
 
-2
+<sup>1</sup> Les détenus peuvent recevoir des visites au moins une fois par semaine.
 
-Peuvent notamment entraîner une sanction :
+<sup>2</sup> Les visites se déroulent selon un horaire spécialement convenu avec l'agent de détention.
 
-a) l'évasion et la tentative d'évasion;
-b) la consommation et la détention de drogues, d'alcool et d'autres
-substances ayant des effets analogues;
-c) l'acquisition et la détention d'armes ou d'objets dangereux;
-d) les contacts interdits avec des personnes extérieures à
-l'établissement ou avec d'autres détenus;
-e) tout acte qui constitue une infractions pénale.
-Sanctions
-disciplinaires
+###### Art. 40 b) Modalités
 
-Art. 45 1 Les sanctions disciplinaires sont :
-a) l'imposition de restrictions;
-b) les arrêts en cellule forte.
-2
+<sup>1</sup> En règle générale, le nombre de visiteurs, par détenu, ne doit pas dépasser deux personnes.
 
-Peuvent être infligées comme restrictions l'interdiction d'effectuer des
-achats, l'interdiction ou la diminution des relations avec l'extérieur, à
-l'exception de celles avec les autorités et les défenseurs, ainsi que la
-privation de travail, de loisirs, de tabac et de télévision. Les restrictions
-doivent être proportionnelles à la gravité de l'infraction.
-3
+<sup>2</sup> Les visiteurs doivent se conformer aux instructions de l'agent de détention; sur demande, ils doivent justifier de leur identité et indiquer le motif de leur visite.
 
-Aucune restriction ne peut être apportée à l'assistance médicale,
-sociale et spirituelle et à la correspondance.
+<sup>3</sup> La remise d'objets lors des visites ne peut se faire qu'avec l'autorisation de l'agent de détention.
 
-Compétence et
-procédure
+<sup>4</sup> Pour des raisons de sécurité, la visite peut être soumise à la condition que le visiteur accepte de se laisser fouiller.
 
-4
+###### Art. 41 Paquets
 
-Les sanctions disciplinaires peuvent être cumulées.
+Les objets contenus dans les paquets ne sont remis au détenu que dans la mesure où leur possession est autorisée.
 
-5
+###### Art. 42 Téléphone
 
-En général, la sanction disciplinaire est précédée d'un avertissement.
+<sup>1</sup> En cas de nécessité, le détenu a accès au téléphone. Les modalités y relatives sont fixées par l'agent de détention.
 
-6
+<sup>2</sup> Les frais liés à l'utilisation du téléphone à des fins personnelles sont à la charge du détenu.
 
-La responsabilité civile et pénale est réservée.
+###### Art. 43 Argent
 
-Art. 46 1 Les sanctions disciplinaires sont prononcées par la Section
-de l'état civil et des habitants.
-2
+Les visiteurs peuvent remettre à l'agent de détention de l'argent liquide pour les détenus. L'argent est remis contre quittance.
 
-Les sanctions disciplinaires sont prises après audition du détenu. Les
-arrêts en cellule forte sont notifiés par écrit; les restrictions prévues à
-l'article 45, alinéa 1, lettre a, sont communiquées oralement.
-SECTION 8 : Protection juridique
-Entretien avec le
-geôlier
+## SECTION 7 : Dispositions disciplinaires
 
-Art. 47 Le détenu a le droit de s'entretenir avec le geôlier. L'entretien
-sollicité, oralement ou par écrit, doit avoir lieu dans un bref délai.
+###### Art. 44 Infractions
 
-Plaintes
+<sup>1</sup> Tout détenu qui contrevient aux dispositions de la présente ordonnance ou aux instructions de l'agent de détention, qui n'observe pas les ordres du personnel ou qui entrave le bon fonctionnement de l'établissement est passible d'une sanction disciplinaire. La complicité et l'instigation sont également punissables.
 
-Art. 48 1 Le détenu a le droit de formuler des plaintes contre le geôlier.
-La plainte doit être déposée dans les dix jours qui suivent le
-comportement incriminé.
-9
+<sup>2</sup> Peuvent notamment entraîner une sanction :
 
-142.411
+- a) l'évasion et la tentative d'évasion;
+- b) la consommation et la détention de drogues, d'alcool et d'autres substances ayant des effets analogues;
+- c) l'acquisition et la détention d'armes ou d'objets dangereux;
+- d) les contacts interdits avec des personnes extérieures à l'établissement ou avec d'autres détenus;
+- e) tout acte qui constitue une infractions pénale.
 
-2
+###### Art. 45 Sanctions disciplinaires
 
-Les plaintes contre le geôlier sont déposées sous pli fermé au geôlier,
-à l'attention de la Section de l'état civil et des habitants.
-Recours
+<sup>1</sup> Les sanctions disciplinaires sont :
 
-Art. 49 1 Les décisions du geôlier et de la Section de l'état civil et des
-habitants peuvent faire l'objet d'un recours auprès de la Chambre
-administrative du Tribunal cantonal. La procédure d'opposition est
-exclue.
-2
+- a) l'imposition de restrictions;
+- b) les arrêts en cellule forte.
 
-Décisions de transfert
+<sup>2</sup> Peuvent être infligées comme restrictions l'interdiction d'effectuer des achats, l'interdiction ou la diminution des relations avec l'extérieur, à l'exception de celles avec les autorités et les défenseurs, ainsi que la privation de travail, de loisirs, de tabac et de télévision. Les restrictions doivent être proportionnelles à la gravité de l'infraction.
 
-Pour le surplus, le Code de procédure administrative2) est applicable.
+<sup>3</sup> Aucune restriction ne peut être apportée à l'assistance médicale, sociale et spirituelle et à la correspondance.
 
-Art. 50 Les transferts dans un autre établissement sont décidés par la
-Section de l'état civil et des habitants.
-CHAPITRE IV : Disposition finale
+<sup>4</sup> Les sanctions disciplinaires peuvent être cumulées.
 
-Entrée en vigueur
+<sup>5</sup> En général, la sanction disciplinaire est précédée d'un avertissement.
 
-Art. 51 La présente ordonnance entre en vigueur le 1er septembre
-1999.
+<sup>6</sup> La responsabilité civile et pénale est réservée.
+
+###### Art. 46 Compétence et procédure
+
+<sup>1</sup> Les sanctions disciplinaires sont prononcées par le Service de la population.
+
+<sup>2</sup> Les sanctions disciplinaires sont prises après audition du détenu. Les arrêts en cellule forte sont notifiés par écrit; les restrictions prévues à l'article 45, alinéa 1, lettre a, sont communiquées oralement.
+
+## SECTION 8 : Protection juridique
+
+###### Art. 47 Entretien avec l'agent de détention
+
+Le détenu a le droit de s'entretenir avec l'agent de détention. L'entretien sollicité, oralement ou par écrit, doit avoir lieu dans un bref délai.
+
+###### Art. 48 Plaintes
+
+<sup>1</sup> Le détenu a le droit de formuler des plaintes contre l'agent de détention. La plainte doit être déposée dans les dix jours qui suivent le comportement incriminé.
+
+<sup>2</sup> Les plaintes contre l'agent de détention sont déposées sous pli fermé à l'agent de détention, à l'attention du Service de la population.
+
+###### Art. 49 Recours
+
+<sup>1</sup> Les décisions de l'agent de détention et du Service de la population peuvent faire l'objet d'un recours auprès de la Chambre administrative du Tribunal cantonal. La procédure d'opposition est exclue.
+
+<sup>2</sup> Pour le surplus, le Code de procédure administrative[^6] est applicable.
+
+###### Art. 50 Décisions de transfert
+
+Les transferts dans un autre établissement sont décidés par le Service de la population.
+
+# CHAPITRE IV : Disposition finale
+
+###### Art. 51 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er septembre 1999.
+
 Delémont, le 24 août 1999
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-François Roth
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Jean-François Roth Le chancelier : Sigismond Jacquod
 
-1)
-2)
-
-RSJU 142.41
-RSJU 175.1
-
-10
+[^1]: RSJU 142.41
+[^2]: Nouvelle teneur selon le ch. l de l'ordonnance du 22 octobre 2008
+[^3]: Nouvelle dénomination selon le ch. Il de l'ordonnance du 22 octobre 2008. Il a été tenu compte de cette modification dans toute la présente ordonnance
+[^4]: Nouvelle dénomination selon le décret d'organisation du Gouvernement et de l'administration cantonale du 21 novembre 2007, en vigueur depuis le 1er août 2008. Il a été tenu compte de cette modification dans toute la présente ordonnance
+[^5]: Abrogé par le ch. l de l'ordonnance du 22 octobre 2008
+[^6]: RSJU 175.1
