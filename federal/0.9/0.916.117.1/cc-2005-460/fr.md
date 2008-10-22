@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accord international de 2001 sur le café du 28 septembre 2000 (avec annexe)"
 lang: "fr"
-version: "2007-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20070925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20070925-fr-pdf-a.pdf"
+version: "2008-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20081023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20081023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 14 mars 20021
 Instrument de ratification déposé par la Suisse le 30 avril 2002
 Entré en vigueur pour la Suisse le 17 mai 20052
 
-(Etat le 25 septembre 2007)
+(Etat le 23 octobre 2008)
 
 Les Gouvernements Parties au présent Accord,
 reconnaissant que le café revêt une importance exceptionnelle pour l’économie de
@@ -1429,7 +1429,7 @@ article ou résilié en vertu du par. 3) du présent article.
 (2) Le Conseil peut, par décision prise à la majorité des Membres détenant au moins
 une majorité répartie des deux tiers du total des voix, décider de proroger le présent
 Accord au-delà du 30 septembre 2007 pour une ou plusieurs périodes successives ne
-dépassant pas six années au total. Tout Membre qui n’est pas en mesure d’accepter
+dépassant pas six années au total8. Tout Membre qui n’est pas en mesure d’accepter
 une telle prorogation du présent Accord en informe par écrit le Conseil et le Secrétaire général de l’Organisation des Nations Unies avant le début de la période de
 prorogation et cesse d’être Partie à l’Accord dès le début de la période de prorogation.
 (3) Le Conseil peut, à tout moment, par décision prise à la majorité des Membres
@@ -1458,14 +1458,19 @@ remplies, il est considéré comme retiré.
 groupe Membre, n’a pas notifié ou fait notifier son acceptation d’un amendement
 dans le délai imparti par le Conseil à cet effet, cette Partie Contractante ou ce territoire cesse d’être Partie au présent Accord à compter de la date à laquelle
 l’amendement entre en vigueur.
-(3) Le Conseil notifie le Secrétaire général de l’Organisation des Nations Unies de
-tout amendement diffusé aux Parties Contractantes en vertu du présent article.
+8
+
+Cet accord a été prorogé pour la dernière fois jusqu'au 30 sept. 2009 (RO 2009 215).
+
 27
 
 0.916.117.1
-Art. 54
 
 Agriculture
+
+(3) Le Conseil notifie le Secrétaire général de l’Organisation des Nations Unies de
+tout amendement diffusé aux Parties Contractantes en vertu du présent article.
+Art. 54
 
 Dispositions supplémentaires et transitoires
 
@@ -1555,7 +1560,7 @@ Communauté européenne
 
 Accord international de 2001 sur le café
 
-Champ d’application le 25 septembre 20078
+Champ d’application le 23 octobre 20089
 Etats parties
 
 Ratification
@@ -1766,12 +1771,12 @@ Madagascar
 2006
 2005
 
-8
+9
 
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 31
 
@@ -1799,6 +1804,7 @@ Pologne
 Portugal
 République centrafricaine
 République dominicaine
+Roumanie
 Royaume-Uni
 Jersey
 Sainte-Hélène
@@ -1829,6 +1835,7 @@ Zimbabwe
 21 mai
 19 décembre
 5 mars
+24 mars
 2 juin
 2 juin
 2 juin
@@ -1853,63 +1860,63 @@ Pour le Royaume en Europe.
 Entrée en vigueur
 
 2003 A
+17 mai
 2002
+17 mai
 2002 A
+17 mai
 2002 A
+17 mai
 2002 A
+17 mai
 2001
+17 mai
 2006 A
-2002 A
-2004 A
-2007 A
-2002 A
-2006 A
-2003
-2002 A
-2004
-2003
-2003
-2003
-2001
-2006 A
-2001 A
-2002
-2002
-2001
-2003 A
-2004 A
-2002
-2003 A
-2004 A
-
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
 26 juillet
+2002 A
 17 mai
+2004 A
 17 mai
+2007 A
 25 mai
+2002 A
 17 mai
+2006 A
 15 septembre
+2003
 17 mai
+2002 A
 17 mai
+2004
 17 mai
+2008 A 24 mars
+2003
 17 mai
+2003
 17 mai
+2003
 17 mai
+2001
 17 mai
+2006 A
 1er juin
+2001 A
 17 mai
+2002
 17 mai
+2002
 17 mai
+2001
 17 mai
+2003 A
 17 mai
+2004 A
 17 mai
+2002
 17 mai
+2003 A
 17 mai
+2004 A
 17 mai
 
 2005
@@ -1927,6 +1934,7 @@ Entrée en vigueur
 2005
 2005
 2005
+2008
 2005
 2005
 2005

@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Internationales Kaffee-Übereinkommen von 2001 vom 28. September 2000 (mit Anhang)"
 lang: "de"
-version: "2007-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20070925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20070925-de-pdf-a.pdf"
+version: "2008-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20081023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20081023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. April 2002
 In Kraft getreten für die Schweiz am 17. Mai 20053
 
-(Stand am 25. September 2007)
+(Stand am 23. Oktober 2008)
 
 Die Vertragsregierungen dieses Übereinkommens,
 in Anerkennung der aussergewöhnlichen Bedeutung des Kaffees für die Wirtschaft
@@ -106,17 +106,17 @@ den Kaffeeverbrauch zu fördern, anzuregen und zu steigern;
 
 8.
 
-die Vorbereitung von Projekten zu Gunsten der Weltkaffeewirtschaft für
-deren anschliessende Vorlage bei Geber- oder Finanzorganisationen, je
-nachdem, wo dies zweckmässig erscheint, analysierend und beratend zu
-unterstützen;
+die Vorbereitung von Projekten zu Gunsten der Weltkaffeewirtschaft für deren
+anschliessende Vorlage bei Geber- oder Finanzorganisationen, je nachdem, wo
+dies zweckmässig erscheint, analysierend und beratend zu unterstützen;
 
 9.
 
 die Qualität zu fördern und
 
-10. Schulungs- und Informationsprogramme zu fördern, die den Transfer von
-für Kaffee relevanter Technologie an Mitglieder unterstützen sollen.
+10. Schulungs- und Informationsprogramme zu fördern, die den Transfer von für
+Kaffee relevanter Technologie an Mitglieder unterstützen sollen.
+
 4
 5
 6
@@ -163,8 +163,7 @@ Kaffees mit 0,8 zu multiplizieren;
 d) als Röstkaffee wird gerösteter Rohkaffee unabhängig vom Röstgrad einschliesslich des gemahlenen Kaffees bezeichnet;
 e) als entkoffeinierter Kaffee wird roher, gerösteter oder löslicher Kaffee
 bezeichnet, dem Koffein entzogen ist;
-f) als flüssiger Kaffee werden die wasserlöslichen festen Bestandteile
-bezeichnet, die aus Röstkaffee gewonnen und in flüssige Form gebracht
+f) als flüssiger Kaffee werden die wasserlöslichen festen Bestandteile bezeichnet, die aus Röstkaffee gewonnen und in flüssige Form gebracht
 sind, und
 g) als löslicher Kaffee werden die aus Röstkaffee gewonnenen getrockneten wasserlöslichen festen Bestandteile bezeichnet;
 
@@ -197,22 +196,17 @@ Genehmigungsurkunde oder eine Urkunde der vorläufigen Anwendung dieses Überein
 
 6.
 
-bedeutet Mitglied eine Vertragspartei, ein oder mehrere bezeichnete
-Hoheitsgebiete, für die eine getrennte Mitgliedschaft nach Artikel 5 erklärt
+bedeutet Mitglied eine Vertragspartei, ein oder mehrere bezeichnete Hoheitsgebiete, für die eine getrennte Mitgliedschaft nach Artikel 5 erklärt
 worden ist, oder aber zwei oder mehr Vertragsparteien und/oder bezeichnete
 Hoheitsgebiete, die sich nach Artikel 6 als Mitgliedergruppe an der Organisation beteiligen;
 
 7.
 
-bedeutet Ausfuhrmitglied oder Ausfuhrland ein Mitglied oder Land, das
-Nettoexporteur von Kaffee ist, das heisst ein Mitglied oder Land, dessen
-Ausfuhren die Einfuhren übersteigen;
+bedeutet Ausfuhrmitglied oder Ausfuhrland ein Mitglied oder Land, das Nettoexporteur von Kaffee ist, das heisst ein Mitglied oder Land, dessen Ausfuhren die Einfuhren übersteigen;
 
 8.
 
-bedeutet Einfuhrmitglied oder Einfuhrland ein Mitglied oder Land, das
-Nettoimporteur von Kaffee ist, das heisst ein Mitglied oder Land, dessen
-Einfuhren die Ausfuhren übersteigen;
+bedeutet Einfuhrmitglied oder Einfuhrland ein Mitglied oder Land, das Nettoimporteur von Kaffee ist, das heisst ein Mitglied oder Land, dessen Einfuhren die Ausfuhren übersteigen;
 
 9.
 
@@ -272,8 +266,7 @@ Getrennte Mitgliedschaft bezeichneter Hoheitsgebiete
 Jede Vertragspartei, die Nettoimporteur von Kaffee ist, kann jederzeit durch eine
 entsprechende Notifikation nach Artikel 48 Absatz 2 erklären, dass sie sich für ein
 von ihr bezeichnetes Hoheitsgebiet, für dessen internationale Beziehungen sie verantwortlich ist und das Nettoexporteur von Kaffee ist, getrennt an der Organisation
-beteiligt. In diesem Fall haben das Mutterland und seine nicht bezeichneten
-Hoheitsgebiete eine Einzelmitgliedschaft, während die bezeichneten Hoheitsgebiete
+beteiligt. In diesem Fall haben das Mutterland und seine nicht bezeichneten Hoheitsgebiete eine Einzelmitgliedschaft, während die bezeichneten Hoheitsgebiete
 entweder einzeln oder zusammen entsprechend der Notifikation getrennte Mitgliedschaft besitzen.
 
 5
@@ -304,8 +297,7 @@ sie müssen sodann dem Rat ausreichenden Nachweis darüber erbringen,
 i) dass die Gruppe über die zur Durchführung einer gemeinsamen Kaffeepolitik notwendige Organisation verfügt und dass sie in der Lage sind,
 zusammen mit den anderen Gruppenangehörigen ihren Verpflichtungen
 aus dem Übereinkommen nachzukommen, und
-ii) dass sie eine gemeinsame oder koordinierte Handels- und Wirtschaftspolitik in Bezug auf Kaffee und eine koordinierte Währungs- und
-Finanzpolitik verfolgen sowie über die notwendigen Organe zur Durchführung dieser Politik verfügen, sodass der Rat die Überzeugung
+ii) dass sie eine gemeinsame oder koordinierte Handels- und Wirtschaftspolitik in Bezug auf Kaffee und eine koordinierte Währungs- und Finanzpolitik verfolgen sowie über die notwendigen Organe zur Durchführung dieser Politik verfügen, sodass der Rat die Überzeugung
 gewinnt, dass die Mitgliedergruppe die sich aus dem Übereinkommen
 ergebenden Gruppenverpflichtungen erfüllen kann.
 
@@ -484,8 +476,7 @@ ausserordentliche Tagungen durch Beschluss einberufen. Ausserordentliche Tagunge
 oder ein oder mehrere Mitglieder, die mindestens 200 Stimmen innehaben, dies
 beantragen. Die Einberufung von Tagungen erfolgt mindestens 30 Tage im Voraus,
 abgesehen von dringenden Fällen, in denen die Einberufung von Tagungen mindestens 10 Tage im Voraus erfolgt.
-(2) Sofern der Rat nicht mit beiderseitiger Zweidrittelmehrheit etwas anderes
-beschliesst, finden die Tagungen am Sitz der Organisation statt. Wenn ein Mitglied
+(2) Sofern der Rat nicht mit beiderseitiger Zweidrittelmehrheit etwas anderes beschliesst, finden die Tagungen am Sitz der Organisation statt. Wenn ein Mitglied
 dem Rat anbietet, die Tagung in seinem Hoheitsgebiet abzuhalten, und der Rat
 zustimmt, trägt dieses Mitglied die zusätzlichen der Organisation entstehenden
 Kosten, soweit sie die Kosten übersteigen, die bei der Abhaltung der Tagung am Sitz
@@ -506,8 +497,7 @@ Plenarsitzung nicht beschlussfähig, so verschiebt der Vorsitzende die Eröffnun
 Tagung oder der Plenarsitzung um mindestens zwei Stunden. Ist der Rat zu dem neu
 angesetzten Zeitpunkt noch nicht beschlussfähig, so kann der Vorsitzende wiederum
 die Eröffnung der Tagung oder der Plenarsitzung um mindestens weitere zwei
-Stunden verschieben. Ist der Rat nach Ablauf dieser Zeit immer noch nicht
-beschlussfähig, so ist die für die Eröffnung oder Wiederaufnahme der Tagung oder
+Stunden verschieben. Ist der Rat nach Ablauf dieser Zeit immer noch nicht beschlussfähig, so ist die für die Eröffnung oder Wiederaufnahme der Tagung oder
 Plenarsitzung erforderliche Beschlussfähigkeit dann gegeben, wenn mehr als die
 Hälfte der Ausfuhrmitglieder und mehr als die Hälfte der Einfuhrmitglieder, auf die
 jeweils mindestens die Hälfte der Stimmen für jede Kategorie entfallen, anwesend
@@ -543,8 +533,7 @@ Art. 14
 
 Abstimmungsverfahren des Rates
 
-(1) Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen
-abzugeben, darf aber seine Stimmen nicht teilen. Mit den ihm nach Absatz 2 übertragenen Stimmen kann es jedoch anders abstimmen.
+(1) Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen abzugeben, darf aber seine Stimmen nicht teilen. Mit den ihm nach Absatz 2 übertragenen Stimmen kann es jedoch anders abstimmen.
 (2) Jedes Ausfuhrmitglied kann ein anderes Ausfuhrmitglied und jedes Einfuhrmitglied ein anderes Einfuhrmitglied ermächtigen, auf den Sitzungen des Rates seine
 Interessen zu vertreten und sein Stimmrecht auszuüben. Die in Artikel 13 Absatz 7
 vorgesehene Beschränkung findet in diesem Fall keine Anwendung.
@@ -562,8 +551,7 @@ a)
 Wird eine beiderseitige Zweidrittelmehrheit wegen der Ablehnung durch
 höchstens drei Ausfuhr- oder höchstens drei Einfuhrmitglieder nicht erzielt,
 so wird der Antrag auf Grund eines Ratsbeschlusses, für welchen die Mehrheit der anwesenden Mitglieder und die beiderseitige einfache Mehrheit der
-abgegebenen Stimmen erforderlich ist, binnen 48 Stunden erneut zur
-Abstimmung gestellt;
+abgegebenen Stimmen erforderlich ist, binnen 48 Stunden erneut zur Abstimmung gestellt;
 
 b)
 
@@ -632,9 +620,9 @@ werden der Vorsitzende und der stellvertretende Vorsitzende für jeweils ein Kaf
 es kann jedoch an einem anderen Ort zusammentreten, wenn der Rat dies mit beiderseitiger Zweidrittelmehrheit beschliesst. Für den Fall, dass der Rat ein Angebot
 eines Mitglieds annimmt, eine Sitzung des Exekutivdirektoriums auszurichten,
 findet auch Artikel 12 Absatz 2 betreffend Ratstagungen Anwendung.
-(5) Bei einer Sitzung des Exekutivdirektoriums ist die erforderliche Beschlussfähigkeit gegeben, wenn mehr als die Hälfte der in das Exekutivdirektorium gewählten Ausfuhrmitglieder und mehr als die Hälfte der in das Exekutivdirektorium
-gewählten Einfuhrmitglieder, auf die jeweils mindestens zwei Drittel der Stimmen
-für jede Kategorie entfallen, anwesend sind. Ist das Exekutivdirektorium bei Eröffnung einer Sitzung nicht beschlussfähig, so verschiebt der Vorsitzende des Exekutivdirektoriums die Eröffnung der Sitzung um mindestens zwei Stunden. Ist das Exe12
+(5) Bei einer Sitzung des Exekutivdirektoriums ist die erforderliche Beschlussfähigkeit gegeben, wenn mehr als die Hälfte der in das Exekutivdirektorium gewählten Ausfuhrmitglieder und mehr als die Hälfte der in das Exekutivdirektorium gewählten Einfuhrmitglieder, auf die jeweils mindestens zwei Drittel der Stimmen für
+jede Kategorie entfallen, anwesend sind. Ist das Exekutivdirektorium bei Eröffnung
+einer Sitzung nicht beschlussfähig, so verschiebt der Vorsitzende des Exekutivdirektoriums die Eröffnung der Sitzung um mindestens zwei Stunden. Ist das Exe12
 
 Internationales Kaffee-Übereinkommen von 2001
 
@@ -720,8 +708,7 @@ Empfehlung von Änderungen an die Mitglieder nach Artikel 53.
 (3) Der Rat kann jederzeit mit beiderseitiger einfacher Mehrheit eine Übertragung
 von Befugnissen an das Exekutivdirektorium rückgängig machen.
 (4) Das Exekutivdirektorium prüft den vom Exekutivdirektor vorgelegten Entwurf
-des Verwaltungshaushalts und legt ihn dem Rat mit seinen Empfehlungen zur
-Genehmigung vor, erstellt den Jahresarbeitsplan der Organisation, entscheidet über
+des Verwaltungshaushalts und legt ihn dem Rat mit seinen Empfehlungen zur Genehmigung vor, erstellt den Jahresarbeitsplan der Organisation, entscheidet über
 Verwaltungs- und Finanzfragen bezüglich der Tätigkeit der Organisation mit Ausnahme der nach Absatz 2 dem Rat vorbehaltenen Angelegenheiten und prüft Projekte und Programme in Kaffeeangelegenheiten, die dem Rat zur Zustimmung unterbreitet werden. Das Exekutivdirektorium erstattet dem Rat Bericht. Beschlüsse des
 Exekutivdirektoriums werden wirksam, sofern nicht innerhalb von fünf Arbeitstagen
 nach Berichterstattung durch das Exekutivdirektorium an den Rat oder innerhalb
@@ -805,8 +792,7 @@ Amtsträger können wieder gewählt werden. Der Vorsitzende und der stellvertret
 zur Teilnahme an Sitzungen des Rates als Beobachter eingeladen.
 (6) Das BDpS tritt in der Regel während der ordentlichen Tagungen des Rates am
 Sitz der Organisation zusammen. Folgt der Rat einer Einladung eines Mitglieds, eine
-Sitzung in seinem Hoheitsgebiet abzuhalten, so tritt auch das BDpS in diesem
-Hoheitsgebiet zusammen; in diesem Fall trägt das Gastgeberland oder die Gastgeberorganisation des privaten Sektors die zusätzlichen der Organisation entstehenden Kosten, soweit sie die Kosten übersteigen, die bei Abhaltung der Sitzung am
+Sitzung in seinem Hoheitsgebiet abzuhalten, so tritt auch das BDpS in diesem Hoheitsgebiet zusammen; in diesem Fall trägt das Gastgeberland oder die Gastgeberorganisation des privaten Sektors die zusätzlichen der Organisation entstehenden Kosten, soweit sie die Kosten übersteigen, die bei Abhaltung der Sitzung am
 Sitz der Organisation entstehen.
 (7) Vorbehaltlich der Zustimmung des Rates kann das BDpS ausserordentliche
 Sitzungen abhalten.
@@ -959,10 +945,9 @@ Ursprungszeugnisse
 erleichtern und die Kaffeemengen zu ermitteln, die von jedem Ausfuhrmitglied
 ausgeführt wurden, errichtet die Organisation ein System von Ursprungszeugnissen,
 das vom Rat genehmigten Vorschriften unterliegt.
-(2) Jede Kaffeeausfuhr eines Ausfuhrmitglieds muss von einem gültigen
-Ursprungszeugnis begleitet sein. Die Ursprungszeugnisse müssen nach Massgabe
-der vom Rat erlassenen Vorschriften von einer von dem Mitglied benannten und von
-der Organisation anerkannten Stelle ausgestellt sein.
+(2) Jede Kaffeeausfuhr eines Ausfuhrmitglieds muss von einem gültigen Ursprungszeugnis begleitet sein. Die Ursprungszeugnisse müssen nach Massgabe der
+vom Rat erlassenen Vorschriften von einer von dem Mitglied benannten und von der
+Organisation anerkannten Stelle ausgestellt sein.
 (3) Jedes Ausfuhrmitglied notifiziert der Organisation die staatliche oder nicht
 staatliche Stelle, welche die in Absatz 2 genannten Aufgaben wahrnimmt. Die
 Organisation erkennt eine nicht staatliche Stelle nach den vom Rat genehmigten
@@ -1029,8 +1014,7 @@ sonstige Verwaltungsregelungen und Handelspraktiken und
 
 c)
 
-innerstaatliche Handelsbedingungen sowie innerstaatliche und regionale
-Gesetzes- und Verwaltungsvorschriften, die den Verbrauch beeinträchtigen
+innerstaatliche Handelsbedingungen sowie innerstaatliche und regionale Gesetzes- und Verwaltungsvorschriften, die den Verbrauch beeinträchtigen
 können.
 
 Internationales Kaffee-Übereinkommen von 2001
@@ -1174,8 +1158,7 @@ iii) aus einem Vorsitzenden, der einvernehmlich von den nach den Unterabsätzen 
 Einigung gelangen, von dem Vorsitzenden des Rates bestellt wird.
 b)
 
-Der Beratungsgruppe können Personen aus Ländern angehören, deren
-Regierungen Vertragsparteien dieses Übereinkommens sind.
+Der Beratungsgruppe können Personen aus Ländern angehören, deren Regierungen Vertragsparteien dieses Übereinkommens sind.
 
 23
 
@@ -1225,13 +1208,14 @@ Ratifikation, Annahme oder Genehmigung
 (1) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
 durch die Unterzeichnerregierungen nach Massgabe ihrer verfassungsrechtlichen
 Verfahren.
-(2) Abgesehen von den in Artikel 45 vorgesehenen Fällen werden die Ratifikations-, Annahme- oder Genehmigungsurkunden bis zum 25. September 2001 beim
+
 24
 
 Internationales Kaffee-Übereinkommen von 2001
 
 0.916.117.1
 
+(2) Abgesehen von den in Artikel 45 vorgesehenen Fällen werden die Ratifikations-, Annahme- oder Genehmigungsurkunden bis zum 25. September 2001 beim
 Generalsekretär der Vereinten Nationen hinterlegt. Der Rat kann jedoch beschliessen, denjenigen Unterzeichnerregierungen, die ihre Urkunden bis zu diesem Tag
 nicht hinterlegen können, Fristverlängerungen zu gewähren. Derartige Beschlüsse
 werden dem Generalsekretär der Vereinten Nationen vom Rat übermittelt.
@@ -1254,23 +1238,21 @@ Vereinten Nationen eingegangene Notifikation einer Unterzeichnerregierung oder
 einer anderen Vertragspartei des Internationalen Kaffee-Übereinkommens von 1994
 in der Fassung der Verlängerung, worin diese zusagt, das Übereinkommen nach
 Massgabe ihrer Gesetze und sonstigen Vorschriften vorläufig anzuwenden und die
-Ratifikation, Annahme oder Genehmigung nach Massgabe ihrer verfassungsrechtlichen Verfahren so bald wie möglich zu erwirken, als der Ratifikations-,
-Annahme- oder Genehmigungsurkunde gleichwertig. Eine Regierung, die sich
-verpflichtet, das Übereinkommen bis zur Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde nach Massgabe ihrer Gesetze und sonstigen Vorschriften vorläufig anzuwenden, gilt bis zur Hinterlegung ihrer Ratifikations-,
-Annahme- oder Genehmigungsurkunde oder bis zum 30. Juni 2002, je nachdem,
-welcher Zeitpunkt früher liegt, als vorläufige Vertragspartei. Der Rat kann eine Verlängerung der Frist gewähren, innerhalb deren eine Regierung, die das Übereinkommen vorläufig anwendet, ihre Ratifikations-, Annahme- oder Genehmigungsurkunde hinterlegen kann.
+Ratifikation, Annahme oder Genehmigung nach Massgabe ihrer verfassungsrechtlichen Verfahren so bald wie möglich zu erwirken, als der Ratifikations-, Annahme- oder Genehmigungsurkunde gleichwertig. Eine Regierung, die sich verpflichtet, das Übereinkommen bis zur Hinterlegung einer Ratifikations-, Annahmeoder Genehmigungsurkunde nach Massgabe ihrer Gesetze und sonstigen Vorschriften vorläufig anzuwenden, gilt bis zur Hinterlegung ihrer Ratifikations-, Annahmeoder Genehmigungsurkunde oder bis zum 30. Juni 2002, je nachdem, welcher Zeitpunkt früher liegt, als vorläufige Vertragspartei. Der Rat kann eine Verlängerung der
+Frist gewähren, innerhalb deren eine Regierung, die das Übereinkommen vorläufig
+anwendet, ihre Ratifikations-, Annahme- oder Genehmigungsurkunde hinterlegen
+kann.
 (3) Ist dieses Übereinkommen am 1. Oktober 2001 nicht nach Absatz 1 oder 2
 endgültig oder vorläufig in Kraft getreten, so können die Regierungen, die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden hinterlegt oder Notifikationen mit der Zusage übermittelt haben, das Übereinkommen nach Massgabe ihrer
 Gesetze und sonstigen Vorschriften vorläufig anzuwenden und die Ratifikation,
-Annahme oder Genehmigung zu erwirken, im gegenseitigen Einvernehmen
-beschliessen, dass das Übereinkommen zwischen ihnen in Kraft tritt. Ist das Übereinkommen am 31. März 2002 vorläufig, aber nicht endgültig in Kraft getreten, so
-können die Regierungen, die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden hinterlegt oder die in Absatz 2 dieses Artikels genannten Notifikatio25
+Annahme oder Genehmigung zu erwirken, im gegenseitigen Einvernehmen beschliessen, dass das Übereinkommen zwischen ihnen in Kraft tritt. Ist das Übereinkommen am 31. März 2002 vorläufig, aber nicht endgültig in Kraft getreten, so
+25
 
 0.916.117.1
 
 Landwirtschaft
 
-nen übermittelt haben, gleichfalls im gegenseitigen Einvernehmen beschliessen, dass
+können die Regierungen, die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden hinterlegt oder die in Absatz 2 dieses Artikels genannten Notifikationen übermittelt haben, gleichfalls im gegenseitigen Einvernehmen beschliessen, dass
 das Übereinkommen zwischen ihnen vorläufig in Kraft bleibt oder endgültig in Kraft
 tritt.
 Art. 46
@@ -1297,9 +1279,7 @@ deren internationale Beziehungen sie verantwortlich ist; das Übereinkommen wird
 vom Zeitpunkt der Notifikation an auf die darin genannten Hoheitsgebiete erstreckt.
 (2) Jede Vertragspartei, die ihre Rechte aus Artikel 5 in Bezug auf ein Hoheitsgebiet, für dessen internationale Beziehungen sie verantwortlich ist, ausüben will oder
 die ein solches Hoheitsgebiet ermächtigen will, sich an einer nach Artikel 6 gebildeten Mitgliedergruppe zu beteiligen, kann dies durch eine an den Generalsekretär der
-Vereinten Nationen gerichtete entsprechende Notifikation im Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde oder ihrer
-Urkunde der vorläufigen Anwendung oder ihrer Beitrittsurkunde oder zu einem
-späteren Zeitpunkt tun.
+Vereinten Nationen gerichtete entsprechende Notifikation im Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde oder ihrer Urkunde der vorläufigen Anwendung oder ihrer Beitrittsurkunde oder zu einem späteren Zeitpunkt tun.
 (3) Jede Vertragspartei, die eine Erklärung nach Absatz 1 abgegeben hat, kann
 jederzeit danach durch eine an den Generalsekretär der Vereinten Nationen gerichtete Notifikation erklären, dass sich dieses Übereinkommen nicht mehr auf das in der
 Notifikation genannte Hoheitsgebiet erstrecken soll. Das Übereinkommen gilt vom
@@ -1308,15 +1288,15 @@ Zeitpunkt der Notifikation an nicht mehr für das betreffende Hoheitsgebiet.
 erstreckt, in der Folge unabhängig, so kann die Regierung des neuen Staates binnen
 90 Tagen nach Erlangung der Unabhängigkeit durch eine an den Generalsekretär der
 Vereinten Nationen gerichtete Notifikation erklären, dass sie die Rechte und Pflichten einer Vertragspartei des Übereinkommens übernimmt. Sie wird vom Zeitpunkt
-der Notifikation an Vertragspartei des Übereinkommens. Der Rat kann eine Verlängerung der Frist für eine solche Notifikation gewähren.
 
 26
 
 Internationales Kaffee-Übereinkommen von 2001
 
-Art. 49
-
 0.916.117.1
+
+der Notifikation an Vertragspartei des Übereinkommens. Der Rat kann eine Verlängerung der Frist für eine solche Notifikation gewähren.
+Art. 49
 
 Freiwilliger Rücktritt
 
@@ -1354,16 +1334,18 @@ Geltungsdauer und Ausserkraftsetzung
 ausser Kraft gesetzt wird.
 (2) Der Rat kann mit den Stimmen der Mehrheit der Mitglieder, die mindestens eine
 beiderseitige Zweidrittelmehrheit der Gesamtstimmen auf sich vereinen, beschliessen, dieses Übereinkommen über den 30. September 2007 hinaus für einen oder
-mehrere aufeinander folgende Zeiträume, die insgesamt sechs Jahre nicht überschreiten dürfen, zu verlängern. Jedes Mitglied, das einer derartigen Verlängerung
-dieses Übereinkommens nicht zustimmt, teilt dies dem Rat und dem Generalsekretär
-der Vereinten Nationen vor Beginn des Verlängerungszeitraums schriftlich mit und
-scheidet mit Beginn des Verlängerungszeitraums von der Teilnahme an dem Übereinkommen aus.
+mehrere aufeinander folgende Zeiträume, die insgesamt sechs Jahre nicht über-
+
 27
 
 0.916.117.1
 
 Landwirtschaft
 
+schreiten dürfen, zu verlängern.9 Jedes Mitglied, das einer derartigen Verlängerung
+dieses Übereinkommens nicht zustimmt, teilt dies dem Rat und dem Generalsekretär
+der Vereinten Nationen vor Beginn des Verlängerungszeitraums schriftlich mit und
+scheidet mit Beginn des Verlängerungszeitraums von der Teilnahme an dem Übereinkommen aus.
 (3) Der Rat kann jederzeit mit den Stimmen der Mehrheit der Mitglieder, die mindestens eine beiderseitige Zweidrittelmehrheit der Gesamtstimmen auf sich vereinen, die Ausserkraftsetzung dieses Übereinkommens beschliessen. Es wird zu einem
 vom Rat zu beschliessenden Zeitpunkt ausser Kraft gesetzt.
 (4) Ungeachtet der Ausserkraftsetzung dieses Übereinkommens bleibt der Rat so
@@ -1389,7 +1371,18 @@ Mitglied ist oder einer Mitgliedergruppe angehört, in dessen oder deren Namen b
 zu diesem Zeitpunkt eine entsprechende Notifikation nicht vorgenommen worden
 ist, scheidet mit dem Zeitpunkt des Inkrafttretens dieser Änderung von der Teilnahme an diesem Übereinkommen aus.
 (3) Der Rat notifiziert dem Generalsekretär der Vereinten Nationen alle Änderungen, die den Vertragsparteien nach diesem Artikel übermittelt wurden.
+
+9
+
+28
+
+Zuletzt verlängert bis 30. Sept. 2009 (AS 2009 215).
+
+Internationales Kaffee-Übereinkommen von 2001
+
 Art. 54
+
+0.916.117.1
 
 Ergänzungs- und Übergangsbestimmungen
 
@@ -1397,23 +1390,17 @@ In Bezug auf das Internationale Kaffee-Übereinkommen von 1994 in der Fassung
 der Verlängerung gilt Folgendes:
 a)
 
-28
-
 Alle nach dem Internationalen Kaffee-Übereinkommen von 1994 in der Fassung der Verlängerung von der Organisation oder von einem ihrer Organe
 selbst oder in ihrem Namen getroffenen Massnahmen, die am 30. September
 2001 in Kraft sind und bei denen nicht bestimmt ist, dass ihre Wirkung an
 diesem Tag endet, bleiben in Kraft, sofern sie nicht durch dieses Übereinkommen geändert werden, und
 
-Internationales Kaffee-Übereinkommen von 2001
-
 b)
+
+alle Beschlüsse, die der Rat während des Kaffeejahrs 2000/01 zwecks Anwendung im Kaffeejahr 2001/02 zu fassen hat, werden vom Rat im Kaffeejahr 2000/01 gefasst und vorläufig so angewendet, als wäre dieses Übereinkommen schon in Kraft getreten.
 
 Art. 55
 
-0.916.117.1
-
-alle Beschlüsse, die der Rat während des Kaffeejahrs 2000/01 zwecks
-Anwendung im Kaffeejahr 2001/02 zu fassen hat, werden vom Rat im Kaffeejahr 2000/01 gefasst und vorläufig so angewendet, als wäre dieses Übereinkommen schon in Kraft getreten.
 Verbindliche Wortlaute des Übereinkommens
 
 Der englische, spanische, französische und portugiesische Wortlaut dieses Übereinkommens ist gleichermassen verbindlich. Die Urschriften werden beim Generalsekretär der Vereinten Nationen hinterlegt.
@@ -1485,7 +1472,7 @@ Europäische Gemeinschaft
 
 Landwirtschaft
 
-Geltungsbereich am 25. September 20079
+Geltungsbereich am 23. Oktober 200810
 Vertragsstaaten
 
 Ratifikation
@@ -1681,12 +1668,12 @@ Nicaragua
 2005
 2005
 
-9
+10
 
 32
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.916.117.1
 
@@ -1710,6 +1697,7 @@ Philippinen
 Polen
 Portugal
 Ruanda
+Rumänien
 Sambia
 Schweden
 Schweiz
@@ -1748,6 +1736,8 @@ Zypern
 21. Mai
 2003
 13. September 2001
+24. März
+2008 B
 26. März
 2003 B
 19. November 2001 B
@@ -1803,6 +1793,8 @@ Zypern
 2005
 17. Mai
 2005
+24. März
+2008
 17. Mai
 2005
 17. Mai
