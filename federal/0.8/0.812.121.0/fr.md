@@ -4,8 +4,8 @@ sr: "0.812.121.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/802_803_802"
 title: "Convention unique sur les stupéfiants de 1961, conclue le 30 mars 1961"
 lang: "fr"
-version: "2004-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20040315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20040315-fr-pdf-a.pdf"
+version: "2008-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20081023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20081023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 5 décembre 19682
 Instrument de ratification déposé par la Suisse le 23 janvier 1970
 Entrée en vigueur pour la Suisse le 22 février 1970
 
-(Etat le 13 juillet 2004)
+(Etat le 23 octobre 2008)
 
 Préambule
 Les Parties,
@@ -1679,11 +1679,12 @@ Réserves transitoires
 
 1. Une Partie peut, au moment de la signature, de la ratification ou de l’adhésion, se
 réserver le droit d’autoriser temporairement dans l’un de ses territoires:
-a)
 
 39
 
 28
+
+a)
 
 L’usage de l’opium à des fins quasi médicales;
 
@@ -1872,7 +1873,7 @@ Les sels des stupéfiants inscrits au présent tableau, dans tous les cas où ce
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application de la convention le 15 mars 2004
+Champ d’application le 23 octobre 200840
 Etats parties
 
 Ratification
@@ -1884,8 +1885,9 @@ Afghanistan
 Afrique du Sud*
 Algérie*
 Allemagne
+Angola
 Antigua-et-Barbuda
-Arabie Saoudite
+Arabie Saoudite*
 Argentine*
 Australie
 Ile Christmas
@@ -1894,7 +1896,7 @@ Iles Ashmore et Cartier
 Iles Cocos
 Territoire antarctique
 australien
-Territoire de l'Ile de Heard
+Territoire de l’Ile de Heard
 et des Iles Mc Donald
 Autriche*
 Azerbaïdjan
@@ -1907,25 +1909,22 @@ Bénin
 Botswana
 Brésil
 Brunéi
-Bulgarie
+Bulgarie*
 Burkina Faso
+Cambodge
 Cameroun
 Canada
 Chili
-Chine (Taiwan)
 Chine*
 Hong Kong a
 Macao b
 Chypre
-Cité du Vatican
-Colombie
-Congo (Kinshasa)
-Corée (Sud)
 
 19 mars
 16 novembre
 7 avril
 3 décembre
+26 octobre
 5 avril
 21 avril
 10 octobre
@@ -1939,6 +1938,7 @@ Corée (Sud)
 1971 A
 1965 A
 1973
+2005 A
 1993 A
 1973 A
 1963
@@ -1952,6 +1952,7 @@ Corée (Sud)
 16 décembre
 7 mai
 2 janvier
+25 novembre
 5 mai
 21 mai
 13 décembre
@@ -1965,6 +1966,7 @@ Corée (Sud)
 1971
 1965
 1974
+2005
 1993
 1973
 1964
@@ -1996,18 +1998,14 @@ Corée (Sud)
 25 novembre
 25 octobre
 16 septembre
+7 juillet
 15 janvier
 11 octobre
 7 février
-12 mai
 23 août
 6 juin
 19 octobre
 30 janvier
-1er septembre
-3 mars
-19 novembre
-13 février
 
 1967 A
 1978 A
@@ -2023,18 +2021,14 @@ Corée (Sud)
 1987 A
 1968
 1969 A
+2005
 1962 A
 1961
 1968
-1969
 1985
 1997
 1999
 1969 A
-1970
-1975 A
-1973
-1962
 
 31 décembre
 3 mars
@@ -2050,18 +2044,14 @@ Corée (Sud)
 25 décembre
 24 novembre
 16 octobre
+6 août
 13 décembre
 13 décembre
 8 mars
-11 juin
 22 septembre
 1er juillet
 20 décembre
 1er mars
-1er octobre
-2 avril
-19 décembre
-13 décembre
 
 1967
 1978
@@ -2077,22 +2067,23 @@ Corée (Sud)
 1987
 1968
 1969
+2005
 1964
 1964
 1968
-1969
 1985
 1997
 1999
 1969
-1970
-1975
-1973
-1964
+
+40
 
 32
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.812.121.0
 
@@ -2107,8 +2098,14 @@ succession (S)
 
 Entrée en vigueur
 
+Cité du Vatican
+Colombie
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -2145,12 +2142,13 @@ Indonésie*
 Iran
 Iraq
 Irlande
-Islande
-Israël
-Italie
-Jamaïque
-Japon
 
+1er septembre
+3 mars
+3 mars
+19 novembre
+19 mars
+13 février
 7 mai
 10 juillet
 26 juillet
@@ -2166,6 +2164,12 @@ Japon
 25 mai
 
 1970
+1975 A
+2004
+1973
+2007 A
+1962
+1970
 1962 A
 1993 S
 1962 A
@@ -2179,6 +2183,12 @@ Japon
 1966
 1967 A
 
+1er octobre
+2 avril
+2 avril
+19 décembre
+18 avril
+13 décembre
 6 juin
 13 décembre
 8 octobre
@@ -2193,6 +2203,12 @@ Japon
 31 mars
 24 juin
 
+1970
+1975
+2004
+1973
+2007
+1964
 1970
 1964
 1991
@@ -2248,11 +2264,6 @@ Japon
 30 août
 29 août
 16 décembre
-18 décembre
-23 novembre
-14 avril
-29 avril
-13 juillet
 
 1969 A
 1968 A
@@ -2271,11 +2282,6 @@ Japon
 1972
 1962
 1980 A
-1974 A
-1962 A
-1975
-1964 A
-1964
 
 21 mars
 30 mars
@@ -2294,11 +2300,6 @@ Japon
 29 septembre
 13 décembre
 15 janvier
-17 janvier
-13 décembre
-14 mai
-13 décembre
-13 décembre
 
 1969
 1968
@@ -2317,12 +2318,6 @@ Japon
 1972
 1964
 1981
-1975
-1964
-1975
-1964
-1964
-
 33
 
 0.812.121.0
@@ -2336,6 +2331,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Islande
+Israël
+Italie
+Jamaïque
+Japon
 Jordanie
 Kazakhstan
 Kenya
@@ -2363,6 +2363,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar*
 Nicaragua
@@ -2374,12 +2375,12 @@ Iles Cook
 Nioué
 Tokelau
 Oman
-Ouganda
-Pakistan*
-Panama
-Papouasie-Nouvelle-Guinée*
-Paraguay
 
+18 décembre
+23 novembre
+14 avril
+29 avril
+13 juillet
 15 novembre
 29 avril
 13 novembre
@@ -2407,6 +2408,7 @@ Paraguay
 15 février
 14 août
 6 mai
+23 octobre
 8 juin
 29 juillet
 21 juin
@@ -2418,16 +2420,16 @@ Paraguay
 26 mars
 26 mars
 24 juillet
-15 avril
-9 juillet
-4 décembre
-28 octobre
-3 février
 
 34
 
 Entrée en vigueur
 
+1974 A
+1962 A
+1975
+1964 A
+1964
 1962
 1997 A
 1964 A
@@ -2455,6 +2457,7 @@ Entrée en vigueur
 1995 A
 1969 A
 1991 A
+2006 S
 1998 A
 1963
 1973
@@ -2466,12 +2469,12 @@ Entrée en vigueur
 1963 A
 1963 A
 1987 A
-1988 A
-1965
-1963
-1980 S
-1972
 
+17 janvier
+13 décembre
+14 mai
+13 décembre
+13 décembre
 13 décembre
 29 mai
 13 décembre
@@ -2499,6 +2502,7 @@ Entrée en vigueur
 17 mars
 13 septembre
 5 juin
+3 juin
 8 juillet
 13 décembre
 21 juillet
@@ -2510,12 +2514,12 @@ Entrée en vigueur
 13 décembre
 13 décembre
 23 août
-15 mai
-8 août
-13 décembre
-16 septembre
-4 mars
 
+1975
+1964
+1975
+1964
+1964
 1964
 1997
 1964
@@ -2543,6 +2547,7 @@ Entrée en vigueur
 1995
 1969
 1991
+2006
 1998
 1964
 1973
@@ -2554,11 +2559,6 @@ Entrée en vigueur
 1964
 1964
 1987
-1988
-1965
-1964
-1975
-1972
 
 0.812.121.0
 
@@ -2571,12 +2571,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Ouganda
+15 avril
+Pakistan*
+9 juillet
+Panama
+4 décembre
+Papouasie-Nouvelle-Guinée* 28 octobre
+Paraguay
+3 février
 Pays-Bas*
 16 juillet
 Antilles néerlandaises
 16 juillet
-Arubac
 24 décembre
+Arubac
 Pérou
 22 juillet
 Philippines
@@ -2609,7 +2618,6 @@ Iles Cayman
 26 janvier
 Iles Falkland
 26 janvier
-Iles Gilbert et Ellice (Tuvalu)26 janvier
 Iles Turques et Caïques
 26 janvier
 Iles Vierges britanniques
@@ -2626,6 +2634,8 @@ Saint-Kitts-et-Nevis
 9 mai
 Saint-Marin
 10 octobre
+Saint-Siège
+1er septembre
 Saint-Vincent-et-les Grenadines 3 décembre
 Sainte-Lucie
 5 juillet
@@ -2635,7 +2645,7 @@ Sao Tomé-et-Principe
 20 juin
 Sénégal
 24 janvier
-Serbie-et-Monténégro
+Serbie
 12 mars S
 Seychelles
 27 février
@@ -2647,19 +2657,14 @@ Somalie
 9 juin
 Soudan
 24 avril
-Sri Lanka*
-11 juillet
-Suède
-18 décembre
-Suisse*
-23 janvier
-Suriname
-29 mars
-Syrie
-22 août
 
 Entrée en vigueur
 
+1988 A
+1965
+1963
+1980 S
+1972
 1965
 1965 A
 1985
@@ -2681,13 +2686,13 @@ Entrée en vigueur
 1965 A
 1965 A
 1965 A
-1965 A
 1977 A
 1965 A
 1965 A
 1964
 1994 A
 2000 A
+1970
 2001 S
 1991 S
 1982 S
@@ -2699,12 +2704,12 @@ Entrée en vigueur
 1993 S
 1988 A
 1974 A
-1963 A
-1964
-1970
-1990 S
-1962 A
 
+15 mai
+8 août
+13 décembre
+16 septembre
+4 mars
 15 août
 15 août
 1er janvier
@@ -2726,13 +2731,13 @@ Entrée en vigueur
 26 janvier
 26 janvier
 26 janvier
-26 janvier
 24 juin
 26 janvier
 26 janvier
 13 décembre
 8 juin
 9 novembre
+1er octobre
 27 octobre
 22 février
 7 juillet
@@ -2744,12 +2749,12 @@ Entrée en vigueur
 1er janvier
 9 juillet
 24 mai
-13 décembre
-17 janvier
-22 février
-25 novembre
-13 décembre
 
+1988
+1965
+1964
+1975
+1972
 1965
 1965
 1986
@@ -2771,13 +2776,13 @@ Entrée en vigueur
 1965
 1965
 1965
-1965
 1977
 1965
 1965
 1964
 1994
 2000
+1970
 1979
 1979
 1978
@@ -2789,11 +2794,6 @@ Entrée en vigueur
 1993
 1988
 1974
-1964
-1965
-1970
-1975
-1964
 35
 
 0.812.121.0
@@ -2807,6 +2807,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sri Lanka*
+Suède
+Suisse*
+Suriname
+Syrie
+Taïwan (Taipei chinois)
 Tchad
 Thaïlande
 Togo
@@ -2816,10 +2822,17 @@ Tunisie
 Turkménistan
 Turquie
 Ukraine*
+Uruguay
 Venezuela
 Zambie
 Zimbabwe
 
+11 juillet
+18 décembre
+23 janvier
+29 mars
+22 août
+12 mai
 29 janvier
 31 octobre
 6 mai
@@ -2829,12 +2842,21 @@ Zimbabwe
 21 février
 23 mai
 15 avril
+31 octobre
 14 février
 12 août
 1er décembre
 
+*
+
 Entrée en vigueur
 
+1963 A
+1964
+1970
+1990 S
+1962 A
+1969
 1963
 1961
 1963 A
@@ -2844,10 +2866,17 @@ Entrée en vigueur
 1996 A
 1967 A
 1964
+1975 A
 1969
 1965 A
 1998 S
 
+13 décembre
+17 janvier
+22 février
+25 novembre
+13 décembre
+11 juin
 13 décembre
 13 décembre
 13 décembre
@@ -2857,10 +2886,17 @@ Entrée en vigueur
 22 mars
 22 juin
 13 décembre
+30 novembre
 16 mars
 11 septembre
 18 avril
 
+1964
+1965
+1970
+1975
+1964
+1969
 1964
 1964
 1964
@@ -2870,13 +2906,12 @@ Entrée en vigueur
 1996
 1967
 1964
+1975
 1969
 1965
 1980
 
-*
-
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
 Les textes en français et en anglais pourront être consultés à l’adresse du Site Internet des
 Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international public
@@ -2895,6 +2930,12 @@ c Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlan
 à l’autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
+36
+
+Stupéfiants – Conv.
+
+0.812.121.0
+
 Réserve et déclaration
 Suisse
 La Suisse maintient en vigueur l’art. 9 de la convention pour la répression du trafic
@@ -2902,6 +2943,12 @@ illicite des drogues nuisibles, signée à Genève le 26 juin 19367.
 
 7
 
-36
-
 RS 0.812.121.6
+
+37
+
+0.812.121.0
+
+38
+
+Substances thérapeutiques. Matériel médical et de laboratoire

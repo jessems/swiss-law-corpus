@@ -4,8 +4,8 @@ sr: "0.812.121.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/802_803_802"
 title: "Einheits-Übereinkommen von 1961 über die Betäubungsmittel, abgeschlossen am 30. März 1961"
 lang: "de"
-version: "2004-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20040315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20040315-de-pdf-a.pdf"
+version: "2008-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20081023/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20081023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Dezember 19683
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Januar 1970
 In Kraft getreten für die Schweiz am 22. Februar 1970
 
-(Stand am 13. Juli 2004)
+(Stand am 23. Oktober 2008)
 
 Präambel
 Die Vertragsparteien
@@ -1249,12 +1249,12 @@ Menge anzugeben.
 
 8) Ausfuhren in Form von Sendungen an eine Bank auf das Konto einer andern als
 der in der Ausfuhrbewilligung angegebenen Person oder an ein Postfach sind verboten.
-9) Ausfuhren in Form von Sendungen an ein Zollager sind verboten, es sei denn,
+9) Ausfuhren in Form von Sendungen an ein Zolllager sind verboten, es sei denn,
 dass die Regierung des Einfuhrstaates auf dem Einfuhrzeugnis, welches die eine
 Ausfuhrbewilligung beantragenden Personen oder Unternehmen vorzulegen haben,
 bescheinigt, dass sie die Einfuhr der Sendung genehmigt hat, damit diese in einem
-Zollager hinterlegt werden kann. In diesem Falle ist in der Ausfuhrbewilligung anzugeben, dass die Sendung zu diesem Zwecke ausgeführt wird. Für jede Entnahme
-aus dem Zollager ist eine Erlaubnis der Behörden, denen das Lager untersteht, vorzuweisen; falls die Sendung für das Ausland bestimmt ist, so wird sie einer neuen
+Zolllager hinterlegt werden kann. In diesem Falle ist in der Ausfuhrbewilligung anzugeben, dass die Sendung zu diesem Zwecke ausgeführt wird. Für jede Entnahme
+aus dem Zolllager ist eine Erlaubnis der Behörden, denen das Lager untersteht, vorzuweisen; falls die Sendung für das Ausland bestimmt ist, so wird sie einer neuen
 Ausfuhr im Sinne dieses Übereinkommens gleichgestellt.
 10) Sendungen von Betäubungsmitteln, welche in das Gebiet einer Vertragspartei
 gelangen oder dieses verlassen, ohne von einer Ausfuhrbewilligung begleitet zu sein,
@@ -1278,7 +1278,7 @@ Betäubungsmittel – Einheits-Übereinkommen
 
 b von Absatz 7 auch für das Verhältnis zwischen dem Durchfuhrstaat oder -gebiet
 und dem Staate oder Gebiete, aus dem die Sendung ursprünglich ausgeführt wurde.
-13) Eine auf der Durchfuhr oder in einem Zollager befindliche Betäubungsmittelsendung darf keiner Behandlung unterzogen werden, welche die Beschaffenheit der
+13) Eine auf der Durchfuhr oder in einem Zolllager befindliche Betäubungsmittelsendung darf keiner Behandlung unterzogen werden, welche die Beschaffenheit der
 Betäubungsmittel verändert. Die Verpackung darf ohne Bewilligung der zuständigen
 Behörden nicht verändert werden.
 14) Die Bestimmungen der Absätze 11–13 über die Durchfuhr von Betäubungsmitteln durch das Gebiet einer Vertragspartei sind nicht anwendbar, wenn die betreffende Sendung auf dem Luftwege befördert wird und das Luftfahrzeug im
@@ -1710,11 +1710,12 @@ Zeitlich begrenzte Vorbehalte
 1) Eine Vertragspartei kann sich bei der Unterzeichnung, der Ratifikation oder dem
 Beitritt das Recht vorbehalten, in einem ihrer Gebiete vorübergehend folgendes zu
 gestatten:
-a.
 
 40
 
 30
+
+a.
 
 die Verwendung von Opium zu quasimedizinischen Zwecken;
 
@@ -1810,7 +1811,6 @@ ii)
 
 die in Absatz 3 Buchstabe b bezeichneten Schätzungen innert drei Monaten nach dem hierfür vom Organ gemäss Artikel 12 Absatz 1 festgesetzten Zeitpunkt einzureichen;
 iii) die in Absatz 3 Buchstabe b bezeichneten Statistiken innert drei Monaten nach dem in Artikel 20 Absatz 2 vorgesehenen Zeitpunkt einzureichen;
-
 so notifiziert je nachdem das Organ oder der Generalsekretär der betreffenden Vertragspartei ihren Verzug und ersucht sie, die Auskünfte innert drei
 Monaten nach Eingang dieser Notifikation einzureichen.
 b.
@@ -1896,7 +1896,7 @@ Die Salze der in dieser Tabelle aufgeführten Betäubungsmittel in allen Fällen
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich des Übereinkommens am 15. März 2004
+Geltungsbereich am 23. Oktober 200842
 Vertragsstaaten
 
 Ratifikation
@@ -1909,6 +1909,8 @@ Afghanistan
 20. Juli
 Algerien*
 7. April
+Angola
+26. Oktober
 Antigua und Barbuda
 5. April
 Argentinien*
@@ -1960,8 +1962,8 @@ China*
 23. August
 Hongkonga
 6. Juni
-19. Oktober
 Macaub
+19. Oktober
 Costa Rica
 7. Mai
 Côte d’Ivoire
@@ -1974,21 +1976,16 @@ Dominica
 24. September
 Dominikanische Republik
 26. September
-Dschibuti
-22. Februar
-Ecuador
-14. Januar
-El Salvador
-26. Februar
-Eritrea
-30. Januar
+42
+
 34
 
-In-Kraft-Treten
+Inkrafttreten
 
 1963
 1966
 1965 B
+2005 B
 1993 B
 1963
 1999 B
@@ -1999,6 +1996,7 @@ In-Kraft-Treten
 13. Dezember
 19. August
 7. Mai
+25. November
 5. Mai
 13. Dezember
 10. Februar
@@ -2009,6 +2007,7 @@ In-Kraft-Treten
 1964
 1966
 1965
+2005
 1993
 1964
 1999
@@ -2052,10 +2051,6 @@ In-Kraft-Treten
 1973
 1993 B
 1972 B
-2001 B
-1964 B
-1998
-2002 B
 
 31. Dezember
 31. Dezember
@@ -2081,10 +2076,6 @@ In-Kraft-Treten
 2. Januar
 24. Oktober
 26. Oktober
-24. März
-13. Dezember
-28. März
-1. März
 
 1967
 1967
@@ -2110,10 +2101,9 @@ In-Kraft-Treten
 1974
 1993
 1972
-2001
-1964
-1998
-2002
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.812.121.0
 
@@ -2125,8 +2115,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dschibuti
+Ecuador
+El Salvador
+Eritrea
 Fidschi
 Finnland
 Frankreich*
@@ -2141,6 +2135,7 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl
 Honduras
 Indien*
 Indonesien*
@@ -2153,6 +2148,7 @@ Italien
 Jamaika
 Japan
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kasachstan
@@ -2160,30 +2156,40 @@ Kenia
 Kirgisistan
 Kolumbien
 Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
-Kuwait
-Laos
-Lesotho
-Lettland
-Libanon
-Liberia
-Libyen
-Liechtenstein*
 
+22. Februar
+14. Januar
+26. Februar
+30. Januar
 1. November
 6. Juli
 19. Februar
 
+2001 B
+1964 B
+1998
+2002 B
 1971 N
 1965
 1969 B
 
+24. März
+13. Dezember
+28. März
+1. März
 10. Oktober
 5. August
 21. März
 
+2001
+1964
+1998
+2002
 1970
 1965
 1969
@@ -2198,6 +2204,7 @@ Liechtenstein*
 27. Oktober
 15. Juli
 29. Januar
+1. September
 16. April
 13. Dezember
 3. September
@@ -2210,6 +2217,7 @@ Liechtenstein*
 29. April
 13. Juli
 15. November
+7. Juli
 15. Januar
 11. Oktober
 29. April
@@ -2217,17 +2225,11 @@ Liechtenstein*
 7. Oktober
 3. März
 3. März
+19. November
+19. März
 13. Februar
 26. Juli
 30. August
-16. April
-22. Juni
-4. November
-16. Juli
-23. April
-13. April
-27. September
-31. Oktober
 
 1969 B
 1968 B
@@ -2239,6 +2241,7 @@ Liechtenstein*
 1995 B
 2002 B
 1973
+1970
 1973 B
 1964
 1976
@@ -2251,6 +2254,7 @@ Liechtenstein*
 1964 B
 1964
 1962
+2005
 1962 B
 1961
 1997 B
@@ -2258,17 +2262,11 @@ Liechtenstein*
 1994 B
 1975 B
 2004
+1973
+2007 B
 1962
 1993 N
 1962 B
-1962 B
-1973 B
-1974 N
-1993 B
-1965
-1987
-1978 B
-1979
 
 21. März
 30. März
@@ -2280,6 +2278,7 @@ Liechtenstein*
 26. November
 14. August
 28. Februar
+1. Oktober
 16. Mai
 12. Januar
 3. Oktober
@@ -2292,6 +2291,7 @@ Liechtenstein*
 13. Dezember
 13. Dezember
 13. Dezember
+6. August
 13. Dezember
 13. Dezember
 29. Mai
@@ -2299,17 +2299,11 @@ Liechtenstein*
 6. November
 2. April
 2. April
+19. Dezember
+18. April
 13. Dezember
 8. Oktober
 13. Dezember
-13. Dezember
-22. Juli
-4. Oktober
-15. August
-23. Mai
-13. Mai
-27. Oktober
-30. November
 
 1969
 1968
@@ -2321,6 +2315,7 @@ Liechtenstein*
 1995
 2002
 1973
+1970
 1973
 1965
 1976
@@ -2333,6 +2328,7 @@ Liechtenstein*
 1964
 1964
 1964
+2005
 1964
 1964
 1997
@@ -2340,17 +2336,11 @@ Liechtenstein*
 1994
 1975
 2004
+1973
+2007
 1964
 1991
 1964
-1964
-1973
-1966
-1993
-1965
-1987
-1978
-1979
 35
 
 0.812.121.0
@@ -2363,6 +2353,23 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kuwait
+
+16. April
+
+1962 B
+
+13. Dezember
+
+1964
+
+Laos
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Liechtenstein*
 Litauen
 Luxemburg
 Madagaskar
@@ -2378,6 +2385,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar*
 Neuseeland
@@ -2397,17 +2405,14 @@ Pakistan*
 Panama
 Papua-Neuguinea*
 Paraguay
-Peru
-Philippinen
-Polen*
-Portugal
-Rumänien*
-Russland*
-Salomon-Inseln
-Sambia
-San Marino
-Sao Tome und Principe
 
+22. Juni
+4. November
+16. Juli
+23. April
+13. April
+27. September
+31. Oktober
 28. Februar
 27. Oktober
 20. Juni
@@ -2423,6 +2428,7 @@ Sao Tome und Principe
 15. Februar
 14. August
 6. Mai
+23. Oktober
 8. Juni
 29. Juli
 26. März
@@ -2442,21 +2448,14 @@ Sao Tome und Principe
 4. Dezember
 28. Oktober
 3. Februar
-22. Juli
-2. Oktober
-16. März
-30. Dezember
-14. Januar
-20. Februar
-17. März
-12. August
-10. Oktober
-20. Juni
 
-36
-
-In-Kraft-Treten
-
+1973 B
+1974 N
+1993 B
+1965
+1987
+1978 B
+1979
 1994 B
 1972
 1974
@@ -2472,6 +2471,7 @@ In-Kraft-Treten
 1995 B
 1969 B
 1991 B
+2006 N
 1998 B
 1963
 1963
@@ -2491,17 +2491,14 @@ In-Kraft-Treten
 1963
 1980 N
 1972
-1964
-1967
-1966
-1971
-1974 B
-1964
-1982 N
-1965 B
-2000 B
-1996 B
 
+22. Juli
+4. Oktober
+15. August
+23. Mai
+13. Mai
+27. Oktober
+30. November
 30. März
 26. November
 20. Juli
@@ -2517,6 +2514,7 @@ In-Kraft-Treten
 17. März
 13. September
 5. Juni
+3. Juni
 8. Juli
 13. Dezember
 13. Dezember
@@ -2536,17 +2534,14 @@ In-Kraft-Treten
 13. Dezember
 16. September
 4. März
-13. Dezember
-1. November
-15. April
-29. Januar
-13. Februar
-13. Dezember
-7. Juli
-11. September
-9. November
-20. Juli
 
+1973
+1966
+1993
+1965
+1987
+1978
+1979
 1994
 1972
 1974
@@ -2562,6 +2557,7 @@ In-Kraft-Treten
 1995
 1969
 1991
+2006
 1998
 1964
 1964
@@ -2581,16 +2577,10 @@ In-Kraft-Treten
 1964
 1975
 1972
-1964
-1967
-1966
-1972
-1974
-1964
-1978
-1965
-2000
-1996
+
+36
+
+Inkrafttreten
 
 0.812.121.0
 
@@ -2602,6 +2592,26 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Peru
+22. Juli
+Philippinen
+2. Oktober
+Polen*
+16. März
+Portugal
+30. Dezember
+Rumänien*
+14. Januar
+20. Februar
+Russland*
+Salomon-Inseln
+17. März
+Sambia
+12. August
+San Marino
+10. Oktober
+Sao Tome und Principe
+20. Juni
 Saudi-Arabien
 21. April
 Schweden
@@ -2610,7 +2620,7 @@ Schweiz*
 23. Januar
 Senegal
 24. Januar
-Serbien und Montenegro
+Serbien
 12. März
 Seychellen
 27. Februar
@@ -2661,32 +2671,27 @@ Uganda
 15. April
 Ukraine*
 15. April
-24. April
 Ungarn*
+24. April
+Uruguay
+31. Oktober
 Vatikanstadt
 1. September
 Venezuela
 14. Februar
-Vereinigte Staaten
-25. Mai
-Alle Gebiete, deren internationale Beziehungen
-von den Vereinigten
-Staaten wahrgenommen
-werden
-25. Mai
-Vereinigtes Königreich
-2. September
-Anguilla
-26. Januar
-Bermudas
-26. Januar
-Britische Jungferninseln
-26. Januar
-Britisch-Guayana
-26. Januar
 
-In-Kraft-Treten
+Inkrafttreten
 
+1964
+1967
+1966
+1971
+1974 B
+1964
+1982 N
+1965 B
+2000 B
+1996 B
 1973 B
 1964
 1970
@@ -2718,10 +2723,20 @@ In-Kraft-Treten
 1988 B
 1964
 1964
+1975 B
 1970
 1969
-1967 B
 
+13. Dezember
+1. November
+15. April
+29. Januar
+13. Februar
+13. Dezember
+7. Juli
+11. September
+9. November
+20. Juli
 21. Mai
 17. Januar
 22. Februar
@@ -2753,10 +2768,20 @@ In-Kraft-Treten
 15. Mai
 13. Dezember
 13. Dezember
+30. November
 1. Oktober
 16. März
-24. Juni
 
+1964
+1967
+1966
+1972
+1974
+1964
+1978
+1965
+2000
+1996
 1973
 1965
 1970
@@ -2788,30 +2813,9 @@ In-Kraft-Treten
 1988
 1964
 1964
+1975
 1970
 1969
-1967
-
-1967 B
-1964
-1965 B
-1965 B
-1965 B
-1965 B
-
-24. Juni
-13. Dezember
-26. Januar
-26. Januar
-26. Januar
-26. Januar
-
-1967
-1964
-1965
-1965
-1965
-1965
 37
 
 0.812.121.0
@@ -2824,6 +2828,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigte Staaten
+Alle Gebiete, deren internationale Beziehungen
+von den Vereinigten
+Staaten wahrgenommen
+werden
+Vereinigtes Königreich
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britisch-Guayana
 Britisch-Honduras
 Falklandinseln
 Gibraltar
@@ -2836,6 +2850,20 @@ St. Helena
 Turks- und Caicosinseln
 Zypern
 
+25. Mai
+
+1967 B
+
+24. Juni
+
+1967
+
+25. Mai
+2. September
+26. Januar
+26. Januar
+26. Januar
+26. Januar
 26. Januar
 26. Januar
 26. Januar
@@ -2848,16 +2876,12 @@ Zypern
 26. Januar
 30. Januar
 
-*
-
-a
-
-b
-
-c
-
-In-Kraft-Treten
-
+1967 B
+1964
+1965 B
+1965 B
+1965 B
+1965 B
 1965 B
 1965 B
 1965 B
@@ -2870,6 +2894,12 @@ In-Kraft-Treten
 1965 B
 1969 B
 
+24. Juni
+13. Dezember
+26. Januar
+26. Januar
+26. Januar
+26. Januar
 26. Januar
 26. Januar
 26. Januar
@@ -2882,6 +2912,12 @@ In-Kraft-Treten
 26. Januar
 1. März
 
+1967
+1964
+1965
+1965
+1965
+1965
 1965
 1965
 1965
@@ -2894,11 +2930,23 @@ In-Kraft-Treten
 1965
 1969
 
+*
+
+a
+
+b
+
+c
+
+38
+
+Inkrafttreten
+
 Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org eingesehen werden oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org eingesehen werden oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
 Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
 des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet
 Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
@@ -2914,14 +2962,22 @@ die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
 betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
 der Niederlande.
 
+Betäubungsmittel – Einheits-Übereinkommen
+
+0.812.121.0
+
 Vorbehalte und Erklärungen
 Schweiz
-Die Schweiz belässt Artikel 9 des am 26. Juni 19367 in Genf unterzeichneten
-Abkommens zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln
-weiterhin in Kraft.
+Die Schweiz belässt Artikel 9 des am 26. Juni 19367 in Genf unterzeichneten Abkommens zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln weiterhin in Kraft.
 
 7
 
-38
-
 SR 0.812.121.6
+
+39
+
+0.812.121.0
+
+40
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
