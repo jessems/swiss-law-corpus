@@ -4,8 +4,8 @@ sr: "0.812.121.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/802_803_802"
 title: "Convenzione unica sugli stupefacenti del 1961, conchiusa il 30 marzo 1961"
 lang: "it"
-version: "2004-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20040315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20040315-it-pdf-a.pdf"
+version: "2008-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20081023/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20081023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 5 dicembre 19683
 Ratificata dalla Svizzera con strumento depositato il 23 gennaio 1970
 Entrata in vigore per la Svizzera il 22 febbraio 1970
 
-(Stato 13 luglio 2004)
+(Stato 23 ottobre 2008)
 
 Preambolo
 Le Parti,
@@ -142,7 +142,7 @@ q)
 L’espressione «papavero da oppio» designa la pianta della specie Papaver
 somniferum, L.
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 0.812.121.0
 
@@ -253,7 +253,7 @@ Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 1.
 Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 1
 Vedi anche la modifica di questa disposizione al RS 0.812.121.01
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 0.812.121.0
 
@@ -353,7 +353,7 @@ saranno sottoposte all’esame previsto dall’articolo 7.
 
 6
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 Art. 4
 
@@ -481,7 +481,7 @@ Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 2
 Disposizioni inserite dal RS 0.812.121.01 Art. 2
 Vedi anche la modifica di questa disposizioni al RS 0.812.121.01 Art. 3
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 0.812.121.0
 
@@ -581,7 +581,7 @@ sulla questione14.
 
 Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 6
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 0.812.121.0
 
@@ -694,7 +694,7 @@ stupefacenti, delle preparazioni della Tabella III e di sostanze non considerate
 
 Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 8
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 0.812.121.0
 
@@ -829,7 +829,7 @@ delle quantità dichiarate come esportate e deduzione fatta di ogni eccedenza
 constatata ai termini del paragrafo 3 del presente articolo, l’Organo ne può
 fare notificazione agli Stati, i quali, a suo avviso, ne dovrebbero essere informati.
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 b)
 
@@ -883,21 +883,20 @@ Ogni coltivatore di papavero da oppio sarà tenuto a consegnare all’Organismo 
 raccolta e ne prenderà materialmente possesso il più presto possibile, ma, al
 più tardi, in un termine di quattro mesi a contare dalla fine della raccolta; e
 
-e)
-
-Solamente l’Organismo avrà il diritto, per ciò che concerne l’oppio, di importare, di esportare, di dedicarsi al commercio all’ingrosso e di conservare
-delle riserve, ad eccezione delle riserve detenute dai fabbricanti degli alcaloidi dell’oppio medicinale e delle preparazioni a base d’oppio. Le Parti non
-
 Vedi anche l’inserimento di questa disposizione al RS 0.812.121.01 Art. 11
 Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 12
 
 15
 
 0.812.121.0
+e)
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
+Solamente l’Organismo avrà il diritto, per ciò che concerne l’oppio, di importare, di esportare, di dedicarsi al commercio all’ingrosso e di conservare
+delle riserve, ad eccezione delle riserve detenute dai fabbricanti degli alcaloidi dell’oppio medicinale e delle preparazioni a base d’oppio. Le Parti non
 sono tenute ad estendere questa clausola all’oppio medicinale ed alle preparazioni a base d’oppio.
+
 3. Le funzioni amministrative, previste al paragrafo 2, saranno esercitate da un solo
 Organismo di Stato se la Costituzione della Parte interessata lo permette.
 Art. 24
@@ -940,15 +939,14 @@ questo oppio; ed il Consiglio potrà sia approvare la notificazione sia
 raccomandare alla Parte interessata di non produrre dell’oppio per
 l’esportazione.
 
-3. Nonostante le disposizioni dei capoversi a e b del paragrafo 2, una Parte che, durante i dieci anni che hanno immediatamente preceduto il primo gennaio 1961, ha
-esportato l’oppio da essa prodotto, potrà continuare ad esportare l’oppio che continua a produrre.
-
 16
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 0.812.121.0
 
+3. Nonostante le disposizioni dei capoversi a e b del paragrafo 2, una Parte che, durante i dieci anni che hanno immediatamente preceduto il primo gennaio 1961, ha
+esportato l’oppio da essa prodotto, potrà continuare ad esportare l’oppio che continua a produrre.
 4. a)
 
 Una Parte non importerà oppio da alcun Paese o territorio salvo che l’oppio
@@ -1002,16 +1000,18 @@ La coca e la foglia di coca
 
 1. La Parte che autorizza la coltivazione della coca applicherà a quest’ultima, così
 come alla foglia di coca, il regime di controllo previsto all’articolo 23 per il papavero da oppio; per ciò che concerne il capoverso d del paragrafo 2 di questo articolo,
+
+17
+
+0.812.121.0
+
+Sostanze terapeutiche - Materiale medico e di laboratorio
+
 l’obbligo imposto all’organismo menzionato si restringe a prendere materialmente
 possesso della raccolta, il più presto possibile, una volta che questa sia stata eseguita.
 2. Nella misura del possibile, le Parti faranno procedere alla estirpazione di tutte le
 piante di coca esistenti allo stato incolto. Esse distruggeranno le piante di coca coltivate illegalmente.
-17
-
-0.812.121.0
 Art. 27
-
-Sostanze terapeutiche - Materiale medico e di laboratorio
 
 Disposizioni supplementari relative alla foglia di coca
 
@@ -1052,16 +1052,17 @@ c)
 
 Esigeranno che i fabbricanti di stupefacenti, titolari di una licenza, si muniscano di permessi periodici precisanti le categorie e le quantità di stupefacenti che essi avranno il diritto di fabbricare. Tuttavia, un permesso periodico non sarà necessario per le preparazioni.
 
-3. Le Parti impediranno accumulazione, per quanto concerne il possesso di stupefacenti da parte dei fabbricanti, di quantità di stupefacenti e di paglia di papavero eccedenti quelle che sono necessarie al funzionamento normale dell’impresa, tenuto
-conto della situazione del mercato.
+3. Le Parti impediranno accumulazione, per quanto concerne il possesso di stupefacenti da parte dei fabbricanti, di quantità di stupefacenti e di paglia di papavero ec-
 
 18
 
-Stupefacenti – Convenzione Unica
-
-Art. 30
+Stupefacenti. Conv. Unica
 
 0.812.121.0
+
+cedenti quelle che sono necessarie al funzionamento normale dell’impresa, tenuto
+conto della situazione del mercato.
+Art. 30
 
 Commercio e distribuzione
 
@@ -1114,15 +1115,17 @@ gli annunci pubblicitari di qualsiasi natura siano, così come le notizie descri
 indichino la denominazione comune internazionale comunicata dall’Organizzazione
 mondiale della Sanità.
 4. Se una Parte ritiene che una tale misura è necessaria o desiderabile, esigerà che
-ogni imballaggio contenente uno stupefacente porti un doppio filo rosso notevolmente appariscente. Il pacco nel quale questo imballaggio è spedito non porterà questo doppio filo rosso.
-5. Le Parti esigeranno che l’etichetta, sotto la quale una droga è messa in vendita,
-indichi il nome dello stupefacente o degli stupefacenti che essa contiene così come il
+ogni imballaggio contenente uno stupefacente porti un doppio filo rosso notevol-
+
 19
 
 0.812.121.0
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
+mente appariscente. Il pacco nel quale questo imballaggio è spedito non porterà questo doppio filo rosso.
+5. Le Parti esigeranno che l’etichetta, sotto la quale una droga è messa in vendita,
+indichi il nome dello stupefacente o degli stupefacenti che essa contiene così come il
 loro peso o la loro percentuale. L’obbligo di fornire queste informazioni sull’etichetta non si applicherà necessariamente ad uno stupefacente dispensato ad un privato con ricetta da prepararsi in farmacia.
 6. Le disposizioni dei paragrafi 2 e 5 non si applicheranno necessariamente al
 commercio al minuto né alla distribuzione al minuto degli stupefacenti della Tabella
@@ -1174,15 +1177,15 @@ Il permesso di importazione potrà permettere di importare mediante diversi
 invii.
 
 5. Prima del rilascio di un permesso di esportazione, le Parti esigeranno un certificato d’importazione, rilasciato dalle autorità competenti del Paese o del territorio
-importatore ed accertante che l’importazione dello stupefacente o degli stupefacenti
-di cui si tratta è approvata e questo certificato sarà prodotto dalla persona o dall’impresa richiedente il permesso di esportazione. Le Parti si conformeranno, per quanto
-possibile, al modello di certificato d’importazione approvato dalla Commissione.
 20
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 0.812.121.0
 
+importatore ed accertante che l’importazione dello stupefacente o degli stupefacenti
+di cui si tratta è approvata e questo certificato sarà prodotto dalla persona o dall’impresa richiedente il permesso di esportazione. Le Parti si conformeranno, per quanto
+possibile, al modello di certificato d’importazione approvato dalla Commissione.
 6. Una copia del permesso di esportazione accompagnerà ogni invio, ed il Governo
 che rilascia il permesso di esportazione ne invierà una copia al Governo del Paese o
 del territorio importatore.
@@ -1219,16 +1222,15 @@ suddetta.
 il passaggio di un invio di stupefacenti è autorizzato, adotteranno tutte le misure necessarie per impedire la deviazione del suddetto invio verso una destinazione differente da quella indicata sulla copia del permesso di esportazione che accompagna
 l’invio, a meno che il Governo del Paese o del territorio attraverso il quale si effettua
 il suddetto invio non autorizzi questa deviazione. Il Governo di questo Paese o territorio esaminerà ogni richiesta di deviazione come se si trattasse di una esportazione
-dal Paese o dal territorio di transito verso il Paese o il territorio della nuova destinazione. Qualora venga autorizzata questa deviazione le disposizioni dei capoversi a e
-b del paragrafo 7 si applicheranno ugualmente tra il Paese o il territorio di transito ed
-il Paese od il territorio da dove è stato in precedenza esportato l’invio.
-
-21
+dal Paese o dal territorio di transito verso il Paese o il territorio della nuova destina21
 
 0.812.121.0
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
+zione. Qualora venga autorizzata questa deviazione le disposizioni dei capoversi a e
+b del paragrafo 7 si applicheranno ugualmente tra il Paese o il territorio di transito ed
+il Paese od il territorio da dove è stato in precedenza esportato l’invio.
 13. Nessun invio di stupefacenti in transito o in deposito in un magazzino doganale
 può essere sottoposto ad un trattamento tale da modificarne la natura. L’imballaggio
 non può essere cambiato senza l’autorizzazione delle autorità competenti.
@@ -1269,20 +1271,21 @@ Art. 34
 Misure di sorveglianza e di ispezione
 
 Le Parti esigeranno:
-a)
 
 22
+
+Stupefacenti. Conv. Unica
+
+0.812.121.0
+
+a)
 
 che tutte le persone alle quali sono state rilasciate delle licenze, in applicazione della presente Convenzione, o che ricoprono incarichi direttivi o di
 sorveglianza in una impresa di Stato, stabilita in conformità alla presente
 Convenzione, riuniscano le qualità necessarie per applicare effettivamente e
-
-Stupefacenti – Convenzione Unica
-
-0.812.121.0
-
 fedelmente le disposizioni di legge e i regolamenti emanati in esecuzione
 della presente Convenzione;
+
 b)
 
 che le Autorità amministrative, i fabbricanti, i commercianti, gli scienziati,
@@ -1330,9 +1333,6 @@ Disposizioni penali
 
 1. Riservate le proprie disposizioni costituzionali, ogni Parte adotterà le misure necessarie affinché la coltivazione e la produzione, la fabbricazione, l’estrazione, la
 preparazione, la detenzione, l’offerta, la messa in vendita, la distribuzione, l’acquisto, la vendita, la consegna, a qualunque titolo, la mediazione, l’invio, la spedizione in transito, il trasporto, l’importazione e l’esportazione di stupefacenti non
-conformi alle disposizioni della presente Convenzione, oppure ogni altro atto che,
-secondo l’opinione della suddetta Parte, sarà contrario alle disposizioni della presente Convenzione, costituiscano infrazioni punibili quando siano commesse inten-
-
 24
 
 25
@@ -1348,7 +1348,8 @@ Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 13
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
-zionalmente e affinché le infrazioni gravi siano passibili di una pena adeguata, specificatamente delle pene detentive o di altre pene privative della libertà.26
+conformi alle disposizioni della presente Convenzione, oppure ogni altro atto che,
+secondo l’opinione della suddetta Parte, sarà contrario alle disposizioni della presente Convenzione, costituiscano infrazioni punibili quando siano commesse intenzionalmente e affinché le infrazioni gravi siano passibili di una pena adeguata, specificatamente delle pene detentive o di altre pene privative della libertà.26
 2. Riservate le disposizioni costituzioni di ogni Parte, del rispettivo sistema giuridico e della legislazione nazionale,
 a)
 
@@ -1383,13 +1384,6 @@ reo o di rifiutare d’accordare l’estradizione se le Autorità competenti con
 penale di una Parte in materia giurisdizionale.
 4. Le disposizioni del presente articolo saranno limitate, quanto alla competenza,
 dalla legislazione penale di ciascuna Parte.
-Art. 37
-
-Sequestro e confisca
-
-Tutti gli stupefacenti, tutte le sostanze e ogni materiale utilizzato per commettere
-una qualsiasi delle infrazioni considerate all’articolo 36 o destinati a commettere una
-tale infrazione potranno essere sequestrati e confiscati.
 
 26
 27
@@ -1399,11 +1393,18 @@ tale infrazione potranno essere sequestrati e confiscati.
 Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 14
 Vedi anche la modifica di questa disposizione al RS 0.812.121.01 Art. 14
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
-Art. 3828
+Art. 37
 
 0.812.121.0
+
+Sequestro e confisca
+
+Tutti gli stupefacenti, tutte le sostanze e ogni materiale utilizzato per commettere
+una qualsiasi delle infrazioni considerate all’articolo 36 o destinati a commettere una
+tale infrazione potranno essere sequestrati e confiscati.
+Art. 3828
 
 Trattamento dei tossicomani
 
@@ -1439,15 +1440,6 @@ altro Stato che il Consiglio può invitare a diventare Parte.
 depositati presso il Segretariato generale.
 3. La presente Convenzione sarà aperta all’adesione degli Stati considerati al paragrafo 1 dopo il primo agosto 1961. Gli strumenti di adesione saranno depositati
 presso il Segretariato generale.
-Art. 41
-
-Entrata in vigore
-
-1. La presente Convenzione entrerà in vigore al compimento del trentesimo giorno
-che seguirà la data del deposito del quarantesimo strumento di ratifica o di adesione,
-in conformità all’articolo 40.
-2. Per ogni altro Stato che depositi uno strumento di ratifica o di adesione dopo la
-data del deposito del suddetto quarantesimo strumento, la presente Convenzione en-
 
 28
 29
@@ -1460,10 +1452,17 @@ RS 0.193.501
 25
 
 0.812.121.0
+Art. 41
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
-trerà in vigore al compimento del trentesimo giorno che seguirà il deposito da parte
+Entrata in vigore
+
+1. La presente Convenzione entrerà in vigore al compimento del trentesimo giorno
+che seguirà la data del deposito del quarantesimo strumento di ratifica o di adesione,
+in conformità all’articolo 40.
+2. Per ogni altro Stato che depositi uno strumento di ratifica o di adesione dopo la
+data del deposito del suddetto quarantesimo strumento, la presente Convenzione entrerà in vigore al compimento del trentesimo giorno che seguirà il deposito da parte
 di questo Stato del suo strumento di ratifica o di adesione.
 Art. 42
 
@@ -1496,8 +1495,6 @@ abrogheranno e sostituiranno, tra le Parti, le disposizioni dei trattati seguent
 
 31
 32
-33
-34
 
 26
 
@@ -1509,6 +1506,13 @@ b)
 
 Accordo concernente la fabbricazione, il commercio interno e l’uso dell’oppio preparato, firmato a Ginevra l’11 febbraio 192532;
 
+RS 0.812.121.2
+La Svizzera non partecipa a questo accordo.
+
+Stupefacenti. Conv. Unica
+
+0.812.121.0
+
 c)
 
 Convenzione internazionale dell’oppio, firmata a Ginevra il 19 febbraio
@@ -1518,15 +1522,6 @@ d)
 
 Convenzione per limitare la fabbricazione e regolare la distribuzione degli
 stupefacenti, firmata a Ginevra, il 13 luglio 193134;
-
-RS 0.812.121.2
-La Svizzera non partecipa a questo accordo.
-RS 0.812.121.4
-RS 0.812.121.5
-
-Stupefacenti – Convenzione Unica
-
-0.812.121.0
 
 e)
 
@@ -1571,19 +1566,17 @@ Disposizioni transitorie
 1. Le funzioni dell’Organo la cui istituzione è prevista all’articolo 9 saranno, a
 partire dalla data di entrata in vigore della presente Convenzione (art. 41, par. 1)
 esercitate provvisoriamente, secondo la loro natura, dal Comitato centrale permanente istituito in esecuzione delle disposizioni del capitolo VI della Convenzione menzionata al capoverso c dell’articolo 44, quale è stata emendata, e dall’Organo di
-controllo, istituito in esecuzione delle disposizioni del capitolo II della Convenzione
-menzionata al capoverso d dell’articolo 44, quale è stata emendata.
-2. Il Consiglio fisserà la data alla quale il nuovo Organo menzionato all’articolo 9
-entrerà in funzione. A questa data, il detto Organo assumerà le funzioni del Comitato
-centrale permanente e quelle dell’Organo di controllo menzionati al paragrafo 1, nei
-riguardi degli Stati che sono Parti dei trattati enumerati all’articolo 44 e che non
-sono Parti all presente Convenzione.
+
+33
+34
 35
 36
 37
 38
 39
 
+RS 0.812.121.4
+RS 0.812.121.5
 RS 0.812.121.21
 La Svizzera non partecipa a questo accordo
 RS 0.812.121.52
@@ -1593,9 +1586,17 @@ RS 0.812.121.6
 27
 
 0.812.121.0
-Art. 46
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
+
+controllo, istituito in esecuzione delle disposizioni del capitolo II della Convenzione
+menzionata al capoverso d dell’articolo 44, quale è stata emendata.
+2. Il Consiglio fisserà la data alla quale il nuovo Organo menzionato all’articolo 9
+entrerà in funzione. A questa data, il detto Organo assumerà le funzioni del Comitato
+centrale permanente e quelle dell’Organo di controllo menzionati al paragrafo 1, nei
+riguardi degli Stati che sono Parti dei trattati enumerati all’articolo 44 e che non
+sono Parti all presente Convenzione.
+Art. 46
 
 Denuncia
 
@@ -1628,7 +1629,18 @@ riguardo a questa proposta.
 la sua comunicazione, entrerà immediatamente in vigore. Se tuttavia è stato respinto
 da una Parte, il Consiglio potrà decidere, tenuto conto delle osservazioni delle Parti,
 se convenga convocare una Conferenza incaricata di studiare il suddetto emendamento.
+
+40
+
+28
+
+RS 0.120
+
+Stupefacenti. Conv. Unica
+
 Art. 48
+
+0.812.121.0
 
 Controversie
 
@@ -1637,18 +1649,7 @@ o l’applicazione della presente Convenzione, le suddette Parti si consulterann
 fine di regolare questa controversia mediante negoziato, inchiesta, mediazione, conciliazione, arbitrato, ricorsi a degli organismi regionali, per via giudiziaria o per altri
 mezzi pacifici di loro scelta.
 2. Ogni controversia di questo genere che non sarà composta mediante i mezzi previsti al paragrafo 1, sarà sottoposta alla Corte internazionale di Giustizia.
-
-40
-
-28
-
-RS 0.120
-
-Stupefacenti – Convenzione Unica
-
 Art. 49
-
-0.812.121.0
 
 Riserve transitorie
 
@@ -1706,8 +1707,12 @@ f)
 l’uso della canape per dei fini differenti da quelli medicinali e scientifici dovrà cessare il più presto possibile, ma in ogni caso in un termine di 25 anni a
 contare dall’entrata in vigore della presente Convenzione, come previsto al
 paragrafo 1 dell’articolo 41;
+29
 
+0.812.121.0
 g)
+
+Sostanze terapeutiche - Materiale medico e di laboratorio
 
 La produzione, la fabbricazione ed il commercio degli stupefacenti considerati al paragrafo 1 per degli usi menzionati al suddetto paragrafo dovranno
 essere ridotti e finalmente soppressi nel medesimo tempo che gli usi.
@@ -1718,11 +1723,6 @@ a)
 Includere nel rapporto annuale che invierà al Segretario generale, in conformità al capoverso a del paragrafo 1 dell’articolo 18, una esposizione dei progressi raggiunti nel corso dell’annata precedente, in vista di rendere effettiva
 l’abolizione dell’uso, della produzione, della fabbricazione e del commercio
 considerato al paragrafo 1; e
-29
-
-0.812.121.0
-
-Sostanze terapeutiche - Materiale medico e di laboratorio
 
 b)
 
@@ -1764,6 +1764,12 @@ dell’articolo 12; paragrafo 2 dell’articolo 13; paragrafi 1 e 2 dell’artic
 3. Ogni Stato che desideri diventare Parte alla Convenzione ma che vuole essere
 autorizzato ad avanzare delle riserve differenti da quelle che sono enumerate al paragrafo 2 del presente articolo ed all’articolo 49, può avvisare il Segretario generale
 di questa intenzione. A meno che, al compimento di dodici mesi dopo la data della
+30
+
+Stupefacenti. Conv. Unica
+
+0.812.121.0
+
 comunicazione della riserva in questione da parte del Segretario generale, un terzo
 degli Stati, che hanno ratificato la Convenzione o che vi hanno aderito prima della
 fine del suscritto periodo, non abbia avanzato delle obiezioni contro la riserva stessa,
@@ -1772,14 +1778,7 @@ avranno sollevato delle obiezioni contro questa riserva non avranno ad assumere,
 riguardi dello Stato che ha formulato tale riserva, un obbligo giuridico derivante
 dalla presente Convenzione, sulla quale porta la riserva.
 4. Lo Stato che avrà presentato delle riserve potrà ad ogni momento e mediante notifica scritta ritirare tutta od una parte delle sue riserve.
-
-30
-
-Stupefacenti – Convenzione Unica
-
 Art. 51
-
-0.812.121.0
 
 Notificazioni
 
@@ -1837,9 +1836,9 @@ possono esistere.
 
 0.812.121.0
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
-Campo d'applicazione della convenzione il 15 marzo 2004
+Campo d'applicazione il 23 ottobre 200842
 Stati partecipanti
 
 Ratifica
@@ -1851,12 +1850,14 @@ Afghanistan
 19 marzo
 Algeria*
 7 aprile
+Angola
+26 ottobre
 Antigua e Barbuda
 5 aprile
-Arabia Saudita
+Arabia Saudita*
 21 aprile
-Argentina*
 10 ottobre
+Argentina*
 Australia
 1° dicembre
 Isola Christmas
@@ -1867,11 +1868,11 @@ Isole Ashmore e Cartier
 1° dicembre
 Isole Cocos
 1° dicembre
-Territorio australiano
-dell’Antartico
+Territorio australiano dell'Antartico
 1° dicembre
-Territorio dell’Isola di Heard
-e delle Isole McDonald 1° dicembre
+Territorio dell'Isola di Heard e
+delle Isole McDonald
+1° dicembre
 Austria*
 1° febbraio
 Azerbaigian
@@ -1894,43 +1895,38 @@ Brasile
 18 giugno
 Brunei
 25 novembre
-Bulgaria
+Bulgaria*
 25 ottobre
 Burkina Faso
 16 settembre
+Cambogia
+7 luglio
 Camerun
 15 gennaio
 Canada
 11 ottobre
+Ceca, Repubblica*
+30 dicembre
 Ciad
 29 gennaio
 Cile
 7 febbraio
-Cina (Taiwan)
-12 maggio
-Cina*
-23 agosto
-Hong Konga
+Cina
+Hong Kong*
 6 giugno
-Macaob
+Macao*
 19 ottobre
 Cipro
 30 gennaio
 Città del Vaticano
 1° settembre
-Colombia
-3 marzo
-Congo (Brazzaville)
-3 marzo
-Corea (Sud)
-13 febbraio
-Costa d’Avorio
-10 luglio
+42
 
 Entrata in vigore
 
 1963
 1965 A
+2005 A
 1993 A
 1973 A
 1963
@@ -1942,6 +1938,7 @@ Entrata in vigore
 
 13 dicembre
 7 maggio
+25 novembre
 5 maggio
 21 maggio
 13 dicembre
@@ -1953,6 +1950,7 @@ Entrata in vigore
 
 1964
 1965
+2005
 1993
 1973
 1964
@@ -1982,20 +1980,12 @@ Entrata in vigore
 1987 A
 1968
 1969 A
+2005
 1962 A
 1961
+1993 S
 1963
 1968
-1969
-1985
-1997
-1999
-1969 A
-1970
-1975 A
-2004
-1962
-1962 A
 
 31 dicembre
 3 marzo
@@ -2011,20 +2001,12 @@ Entrata in vigore
 25 dicembre
 24 novembre
 16 ottobre
+6 agosto
 13 dicembre
 13 dicembre
+1° gennaio
 13 dicembre
 8 marzo
-11 giugno
-22 settembre
-1° luglio
-20 dicembre
-1° marzo
-1° ottobre
-2 aprile
-2 aprile
-13 dicembre
-13 dicembre
 
 1967
 1978
@@ -2040,20 +2022,31 @@ Entrata in vigore
 1987
 1968
 1969
+2005
 1964
 1964
+1993
 1964
 1968
-1969
-1985
+
+1997
+1999
+1969 A
+1970
+
+1° luglio
+20 dicembre
+1° marzo
+1° ottobre
+
 1997
 1999
 1969
 1970
-1975
-2004
-1964
-1964
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 33
 
 0.812.121.0
@@ -2067,13 +2060,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Colombia
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
-Egitto*
+Egitto
 El Salvador
 Eritrea
 Etiopia
@@ -2081,8 +2083,8 @@ Figi
 Filippine
 Finlandia
 Francia*
-Tutti i territori della
-Repubblica francese
+Tutti i territori della Repubblica
+francese
 Gabon
 Gambia
 Germania
@@ -2104,72 +2106,79 @@ Iran
 Iraq
 Irlanda
 Islanda
-Israele
-Italia
-Kasakistan
-Kenya
-Kirghizistan
-Kuwait
-Laos
 
+3 marzo
+1975 A
+3 marzo
+2004
+19 novembre 1973
+19 marzo
+2007 A
+13 febbraio
+1962
 7 maggio
-26 luglio
-30 agosto
-15 settembre
-24 settembre
-14 gennaio
-20 luglio
-26 febbraio
-30 gennaio
-29 aprile
-1° novembre
-2 ottobre
-6 luglio
-19 febbraio
-
 1970
-1993 S
+10 luglio
 1962 A
-1964
-1993 A
+26 luglio
+1993 S
+30 agosto
+1962 A
+15 settembre 1964
+24 settembre 1993 A
+26 settembre 1972 A
+14 gennaio
 1964 A
+20 luglio
 1966
+26 febbraio
 1998
+30 gennaio
 2002 A
+29 aprile
 1965 A
-1971 S
+1° novembre 1971 S
+2 ottobre
 1967
+6 luglio
 1965
+19 febbraio
 1969 A
 
+2 aprile
+1975
+2 aprile
+2004
+19 dicembre 1973
+18 aprile
+2007
+13 dicembre 1964
 6 giugno
+1970
+13 dicembre 1964
 8 ottobre
-13 dicembre
-13 dicembre
-24 ottobre
-13 dicembre
-19 agosto
-28 marzo
-1° marzo
-29 maggio
-10 ottobre
-1° novembre
-5 agosto
-21 marzo
-
-1970
 1991
-1964
-1964
+13 dicembre 1964
+13 dicembre 1964
+24 ottobre
 1993
-1964
+26 ottobre
+1972
+13 dicembre 1964
+19 agosto
 1966
+28 marzo
 1998
+1° marzo
 2002
+29 maggio
 1965
+10 ottobre
 1970
-1967
+1° novembre 1967
+5 agosto
 1965
+21 marzo
 1969
 
 19 febbraio
@@ -2194,43 +2203,6 @@ Laos
 29 agosto
 16 dicembre
 18 dicembre
-23 novembre
-14 aprile
-29 aprile
-13 novembre
-7 ottobre
-16 aprile
-22 giugno
-
-1969 A
-1968 A
-1996 A
-1973
-1964
-1964 A
-1964
-2001 A
-1962
-1972 A
-1967
-1968 A
-1995 A
-2002 A
-1973
-1973 A
-1964
-1976
-1972
-1962
-1980 A
-1974 A
-1962 A
-1975
-1997 A
-1964 A
-1994 A
-1962 A
-1973 A
 
 21 marzo
 30 marzo
@@ -2254,13 +2226,31 @@ Laos
 13 dicembre
 15 gennaio
 17 gennaio
-13 dicembre
-14 maggio
-29 maggio
-13 dicembre
-6 novembre
-13 dicembre
-22 luglio
+
+34
+
+1969 A
+1968 A
+1996 A
+1973
+1964
+1964 A
+1964
+2001 A
+1962
+1972 A
+1967
+1968 A
+1995 A
+2002 A
+1973
+1973 A
+1964
+1976
+1972
+1962
+1980 A
+1974 A
 
 1969
 1968
@@ -2284,21 +2274,10 @@ Laos
 1964
 1981
 1975
-1964
-1975
-1997
-1964
-1994
-1964
-1973
-
-34
-
-Entrata in vigore
 
 0.812.121.0
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 Stati partecipanti
 
@@ -2307,6 +2286,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Marshall
+Israele
+Italia
+Kazakstan
+Kenya
+Kirghizistan
+Kuwait
+Laos
 Lesotho
 Lettonia
 Libano
@@ -2321,13 +2308,13 @@ Malawi
 Malaysia
 Mali
 Marocco
-Marshall, Isole
 Maurizio
 Messico
 Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar*
 Nicaragua
@@ -2341,17 +2328,17 @@ Tokelau
 Oman
 Paesi Bassi*
 Antille olandesi
-Arubac
+Aruba
 Pakistan*
-Panama
-Papua-Nuova Guinea*
-Paraguay
-Perù
-Polonia*
-Portogallo
-Regno Unito
-Anguilla
 
+9 agosto
+23 novembre
+14 aprile
+29 aprile
+13 novembre
+7 ottobre
+16 aprile
+22 giugno
 4 novembre
 16 luglio
 23 aprile
@@ -2366,13 +2353,13 @@ Anguilla
 11 luglio
 15 dicembre
 4 dicembre
-9 agosto
 18 luglio
 18 aprile
 29 aprile
 15 febbraio
 14 agosto
 6 maggio
+23 ottobre
 8 giugno
 29 luglio
 21 giugno
@@ -2388,17 +2375,17 @@ Anguilla
 16 luglio
 24 dicembre
 9 luglio
-4 dicembre
-28 ottobre
-3 febbraio
-22 luglio
-16 marzo
-30 dicembre
-2 settembre
-26 gennaio
 
 Entrata in vigore
 
+1991 A
+1962 A
+1975
+1997 A
+1964 A
+1994 A
+1962 A
+1973 A
 1974 S
 1993 A
 1965
@@ -2413,13 +2400,13 @@ Entrata in vigore
 1967 A
 1964 A
 1961 A
-1991 A
 1969 S
 1967
 1991 A
 1995 A
 1969 A
 1991 A
+2006 S
 1998 A
 1963
 1973
@@ -2435,15 +2422,15 @@ Entrata in vigore
 1965 A
 1985
 1965
-1963
-1980 S
-1972
-1964
-1966
-1971
-1964
-1965 A
 
+8 settembre
+13 dicembre
+14 maggio
+29 maggio
+13 dicembre
+6 novembre
+13 dicembre
+22 luglio
 4 ottobre
 15 agosto
 23 maggio
@@ -2458,13 +2445,13 @@ Entrata in vigore
 10 agosto
 14 gennaio
 13 dicembre
-8 settembre
 12 marzo
 18 maggio
 29 maggio
 17 marzo
 13 settembre
 5 giugno
+3 giugno
 8 luglio
 13 dicembre
 21 luglio
@@ -2480,15 +2467,15 @@ Entrata in vigore
 15 agosto
 1° gennaio
 8 agosto
-13 dicembre
-16 settembre
-4 marzo
-13 dicembre
-15 aprile
-29 gennaio
-13 dicembre
-26 gennaio
 
+1991
+1964
+1975
+1997
+1964
+1994
+1964
+1973
 1966
 1993
 1965
@@ -2503,13 +2490,13 @@ Entrata in vigore
 1967
 1965
 1964
-1991
 1968
 1967
 1991
 1995
 1969
 1991
+2006
 1998
 1964
 1973
@@ -2525,14 +2512,6 @@ Entrata in vigore
 1965
 1986
 1965
-1964
-1975
-1972
-1964
-1966
-1972
-1964
-1965
 35
 
 0.812.121.0
@@ -2546,6 +2525,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Panama
+4 dicembre
+Papua Nuova Guinea*
+28 ottobre
+Paraguay
+3 febbraio
+Perù
+22 luglio
+Polonia*
+16 marzo
+Portogallo
+30 dicembre
+Regno Unito
+2 settembre
+Anguilla
+26 gennaio
 Bermuda
 26 gennaio
 Gibilterra
@@ -2562,46 +2557,43 @@ Isole del Canale
 24 giugno
 Isole Falkland
 26 gennaio
-Isole Gilbert e Ellice
-(Tuvalu)
-26 gennaio
 Isole Turche e Caicos
 26 gennaio
 Isole Vergini britanniche
 26 gennaio
 Montserrat
 26 gennaio
-Sant’Elena
+Sant'Elena
 26 gennaio
-Repubblica Ceca*
-30 dicembre
-Repubblica Dominicana
-26 settembre
 Romania*
 14 gennaio
-Russia*
 20 febbraio
+Russia*
 Saint Kitts e Nevis
 9 maggio
-Salomon, Isole
+Saint Lucia
+5 luglio
+Saint Vincent e Grenadine
+3 dicembre
+Salomone, Isole
 17 marzo
 San Marino
 10 ottobre
-San Vincenzo e Grenadine
-3 dicembre
-Sao Tomé e Principe
+São Tomé e Príncipe
 20 giugno
+Santa Sede
+9 settembre
+Seicelle
+27 febbraio
 Senegal
 24 gennaio
-Serbia e Montenegto
+Serbia
 12 marzo
-Seychelles
-27 febbraio
 Singapore
 15 marzo
 Siria
 22 agosto
-Slovacchia*
+Slovacchia
 28 maggio
 Somalia
 9 giugno
@@ -2611,29 +2603,25 @@ Sri Lanka*
 11 luglio
 Stati Uniti
 25 maggio
-Tutti i territori di cui gli Stati
-Uniti garantiscono le
-relazioni internazionali 25 maggio
-St. Lucia
-5 luglio
+Tutti i territori di cui gli Stati Uniti garantiscono le relazioni
+internazionali
+25 maggio
 Sudafrica*
 16 novembre
 Sudan
 24 aprile
-Suriname
-29 marzo
-Svezia
-18 dicembre
-Svizzera*
-23 gennaio
-Thailandia
-31 ottobre
-Togo
-6 maggio
 36
 
 Entrata in vigore
 
+1963
+1980 S
+1972
+1964
+1966
+1971
+1964
+1965 A
 1965 A
 1965 A
 1965 A
@@ -2642,42 +2630,22 @@ Entrata in vigore
 1965 A
 1977 A
 1965 A
-
-26 gennaio
-26 gennaio
-26 gennaio
-26 gennaio
-24 giugno
-26 gennaio
-24 giugno
-26 gennaio
-
-1965
-1965
-1965
-1965
-1977
-1965
-1977
-1965
-
 1965 A
 1965 A
 1965 A
 1965 A
-1965 A
-1993 S
-1972 A
 1974 A
 1964
 1994 A
+1991 S
+2001 S
 1982 S
 2000 A
-2001 S
 1996 A
+1970
+1992 A
 1964 A
 2001 S
-1992 A
 1973 A
 1962 A
 1993 S
@@ -2686,23 +2654,38 @@ Entrata in vigore
 1963 A
 1967 A
 
+13 dicembre
+16 settembre
+4 marzo
+13 dicembre
+15 aprile
+29 gennaio
+13 dicembre
 26 gennaio
 26 gennaio
 26 gennaio
 26 gennaio
 26 gennaio
-1° gennaio
-26 ottobre
+24 giugno
+26 gennaio
+24 giugno
+26 gennaio
+26 gennaio
+26 gennaio
+26 gennaio
+26 gennaio
 13 febbraio
 13 dicembre
 8 giugno
+22 febbraio
+27 ottobre
 7 luglio
 9 novembre
-27 ottobre
 20 luglio
+1° ottobre
+28 marzo
 13 dicembre
 27 aprile
-28 marzo
 14 aprile
 13 dicembre
 1° gennaio
@@ -2711,22 +2694,37 @@ Entrata in vigore
 13 dicembre
 24 giugno
 
-1965
-1965
-1965
-1965
-1965
-1993
+1964
+1975
 1972
+1964
+1966
+1972
+1964
+1965
+1965
+1965
+1965
+1965
+1977
+1965
+1977
+1965
+1965
+1965
+1965
+1965
 1974
 1964
 1994
+1979
+1979
 1978
 2000
-1979
 1996
-1964
+1970
 1992
+1964
 1992
 1973
 1964
@@ -2737,38 +2735,20 @@ Entrata in vigore
 1967
 
 1967 A
-1991 S
 1971 A
 1974 A
-1990 S
-1964
-1970
-1961
-1963 A
 
 24 giugno
-22 febbraio
 16 dicembre
 24 maggio
-25 novembre
-17 gennaio
-22 febbraio
-13 dicembre
-13 dicembre
 
 1967
-1979
 1971
 1974
-1975
-1965
-1970
-1964
-1964
 
 0.812.121.0
 
-Stupefacenti – Convenzione Unica
+Stupefacenti. Conv. Unica
 
 Stati partecipanti
 
@@ -2777,6 +2757,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Suriname
+Svezia
+Svizzera*
+Taiwan (Taipei cinese)
+Thailandia
+Togo
 Tonga
 Trinidad e Tobago
 Tunisia
@@ -2785,10 +2771,17 @@ Turkmenistan
 Ucraina*
 Uganda
 Ungheria*
+Uruguay
 Venezuela
 Zambia
 Zimbabwe
 
+29 marzo
+18 dicembre
+23 gennaio
+12 maggio
+31 ottobre
+6 maggio
 5 settembre
 22 giugno
 8 settembre
@@ -2797,6 +2790,7 @@ Zimbabwe
 15 aprile
 15 aprile
 24 aprile
+31 ottobre
 14 febbraio
 12 agosto
 1° dicembre
@@ -2807,10 +2801,14 @@ a
 
 b
 
-c
-
 Entrata in vigore
 
+1990 S
+1964
+1970
+1969
+1961
+1963 A
 1973 S
 1964 A
 1964
@@ -2819,10 +2817,17 @@ Entrata in vigore
 1964
 1988 A
 1964
+1975 A
 1969
 1965 A
 1998 S
 
+25 novembre
+17 gennaio
+22 febbraio
+11 giugno
+13 dicembre
+13 dicembre
 4 giugno
 13 dicembre
 13 dicembre
@@ -2831,10 +2836,17 @@ Entrata in vigore
 13 dicembre
 15 maggio
 13 dicembre
+30 novembre
 16 marzo
 11 settembre
 18 aprile
 
+1975
+1965
+1970
+1969
+1964
+1964
 1970
 1964
 1964
@@ -2843,6 +2855,7 @@ Entrata in vigore
 1964
 1988
 1964
+1975
 1969
 1965
 1980
@@ -2862,9 +2875,6 @@ Fino al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazion
 d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione
 amministrativa speciale (RAS) della Repubblica Popolare di Cina. In virtù della dichiarazione cinese del 19 ott. 1999, la Convenzione è applicabile anche alla RAS Macao dal
 20 dic. 1999.
-Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
 Riserva e dichiarazione
 Svizzera
