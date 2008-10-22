@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accordo internazionale del 2001 sul caffè del 28 settembre 2000 (con all.)"
 lang: "it"
-version: "2007-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20070925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20070925-it-pdf-a.pdf"
+version: "2008-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20081023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20081023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 14 marzo 20022
 Ratificato con strumenti depositati dalla Svizzera il 30 aprile 2002
 Entrato in vigore per la Svizzera il 17 maggio 20053
 
-(Stato 25 settembre 2007)
+(Stato 23 ottobre 2008)
 
 I Governi Parte al presente Accordo,
 riconoscendo l’eccezionale importanza del caffè per le economie di molti Paesi che
@@ -132,7 +132,7 @@ promuovere la qualità; e
 [RU 1984 107]
 RS 0.916.117.1
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -240,7 +240,7 @@ informazioni regolari e precise sulle riesportazioni, nella forma e nei modi det
 
 4
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -354,7 +354,7 @@ Consiglio di mantenere il gruppo ; il gruppo continua a sussistere, salvo nel ca
 cui il Consiglio respinga la domanda. In caso di scioglimento del gruppo membro,
 6
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -458,7 +458,7 @@ ogni altra documentazione che ritiene auspicabile.
 
 8
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 Art. 11
 
@@ -554,7 +554,7 @@ a)
 
 se la proposta non ottiene la maggioranza ripartita di due terzi dei voti a causa del voto negativo di uno, due o tre Membri esportatori o di uno, due o tre
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -659,7 +659,7 @@ meno di otto candidati al primo ballottaggio, saranno indetti ulteriori scrutini
 solo i Membri che non hanno votato per nessuno dei candidati eletti hanno diritto di
 12
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -772,7 +772,7 @@ sessione.
 
 14
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 Art. 22
 
@@ -875,7 +875,7 @@ Accordo, né sollevato da alcuno degli obblighi che quest’ultimo impone.
 
 16
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -976,7 +976,7 @@ approvato dall’Organizzazione.
 3) Ciascun Membro esportatore comunica all’Organizzazione il nome dell’organismo governativo o non governativo che ha designato per adempiere alle funzioni
 18
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -1077,7 +1077,7 @@ settore privato.
 presente articolo.
 20
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -1181,7 +1181,7 @@ oggetto di controversia.
 
 Salvo decisione contraria adottata all’unanimità dal Consiglio, la commissione consultiva si compone di:
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -1285,7 +1285,7 @@ concedere una proroga del termine entro il quale un governo che applica provviso
 o di approvazione.
 24
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
@@ -1380,12 +1380,12 @@ articolo, o risolto in forza del paragrafo 3) del presente articolo.
 
 26
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 0.916.117.1
 
 2) Il Consiglio ha facoltà, con una decisione adottata a maggioranza dei Membri che
-detengono almeno una maggioranza ripartita di due terzi del totale dei voti, di decidere di prorogare il presente Accordo oltre il 30 settembre 2007 per uno o più periodi successivi che non eccedano sei anni in totale. Il Membro che non accetta tale
+detengono almeno una maggioranza ripartita di due terzi del totale dei voti, di decidere di prorogare il presente Accordo oltre il 30 settembre 2007 per uno o più periodi successivi che non eccedano sei anni in totale9. Il Membro che non accetta tale
 proroga del presente Accordo, ne informa per iscritto il Consiglio ed il Segretario
 Generale dell’Organizzazione delle Nazioni Unite prima dell’inizio del periodo di
 proroga e cessa di essere Parte al presente Accordo a decorrere dall’inizio del
@@ -1422,6 +1422,9 @@ di essere Parte del presente Accordo a decorrere dalla data in cui l’emendamen
 entra in vigore.
 3) Il Consiglio notifica al Segretario generale dell’Organizzazione delle Nazioni
 Unite ogni emendamento divulgato alle Parti Contraenti in forza del presente articolo.
+9
+
+Prorogato l'ultima volta fino al 30 sett. 2009 (RU 2009 215).
 
 27
 
@@ -1464,7 +1467,7 @@ firma.
 
 0.916.117.1
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 Allegato 1
 
@@ -1517,7 +1520,7 @@ Spagna
 
 Agricoltura
 
-Campo d'applicazione il 25 settembre 20079
+Campo d'applicazione il 23 ottobre 200810
 Stati partecipanti
 
 Ratifica
@@ -1529,13 +1532,13 @@ Angola
 Austria
 Benin
 Bolivia
-Brasile
+Brasilea
 Bulgaria
 Burundi
 Camerun
 Cipro
 Colombia
-Comunità europea (CE/UE/CEE)
+Comunità europea (CE/UE/CEE)a
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
@@ -1551,7 +1554,7 @@ Francia
 Gabon
 Germania
 Giamaica
-Giappona
+Giappone
 Grecia
 Guatemala
 Guinea
@@ -1673,12 +1676,12 @@ Malawi
 17 maggio
 17 maggio
 
-9
+10
 
 30
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2005
 2005
@@ -1723,7 +1726,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.916.117.1
 
-Accordo internazionale del 2001 sul caffè
+Acc. internazionale del 2001 sul caffè
 
 Stati partecipanti
 
@@ -1744,6 +1747,7 @@ Regno Unito
 Jersey
 Sant'Elena
 Rep. Centrafricana
+Romania
 Ruanda
 Slovacchia
 Spagna
@@ -1773,6 +1777,7 @@ Zimbabwe
 2 giugno
 2 giugno
 19 dicembre
+24 marzo
 13 settembre
 1° giugno
 7 giugno
@@ -1806,6 +1811,7 @@ Entrata in vigore
 2003
 2003
 2002 A
+2008 A
 2001
 2006 A
 2002
@@ -1835,6 +1841,7 @@ Entrata in vigore
 17 maggio
 17 maggio
 17 maggio
+24 marzo
 17 maggio
 1° giugno
 17 maggio
@@ -1864,6 +1871,7 @@ Entrata in vigore
 2005
 2005
 2005
+2008
 2005
 2006
 2005
