@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (avec annexe)"
 lang: "fr"
-version: "2005-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20050113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20050113-fr-pdf-a.pdf"
+version: "2008-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20081024/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20081024-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,11 @@ Approuvée par l’Assemblée fédérale le 10 juin 19861
 Instrument de ratification déposé par la Suisse le 22 septembre 1987
 Entrée en vigueur pour la Suisse le 1er janvier 1988
 
-(Etat le 8 février 2005)
+(Etat le 1er janvier 2009)
 
 Préambule
-Les Parties contractantes à la présente Convention, élaborée sous les auspices du
-Conseil de coopération douanière,
+Les Parties contractantes à la présente Convention, élaborée sous les auspices
+du Conseil de coopération douanière,
 Désireuses de faciliter le commerce international,
 Désireuses de faciliter la collecte, le comparaison et l’analyse des statistiques, en
 particulier celles du commerce international,
@@ -34,15 +34,18 @@ une nouvelle désignation, un nouveau classement et un nouveau code lorsque, au
 cours des échanges internationaux, elles passent d’un système de classement à un
 autre, et de faciliter l’uniformisation des documents commerciaux ainsi que la
 transmission des données,
-Considérant que l’évolution des techniques et des structures du commerce international rend nécessaires des modifications importantes à la Convention sur la Nomenclature pour la classification des marchandises dans les tarifs douaniers faite à
-Bruxelles le 15 décembre 19502,
+Considérant que l’évolution des techniques et des structures du commerce international rend nécessaires des modifications importantes à la Convention sur la
+Nomenclature pour la classification des marchandises dans les tarifs douaniers faite
+à Bruxelles le 15 décembre 19502,
 Considérant également que le degré de détail requis à des fins tarifaires et statistiques par les gouvernements et les milieux commerciaux dépasse actuellement de
 loin celui qu’offre la Nomenclature annexée à la Convention précitée,
-Considérant qu’il importe de disposer, aux fins des négociations commerciales internationales, de données exactes et comparables,
+Considérant qu’il importe de disposer, aux fins des négociations commerciales
+internationales, de données exactes et comparables,
 Considérant que le Système harmonisé est destiné à être utilisé pour la tarification et
 les statistiques afférentes aux différents modes de transport des marchandises,
-Considérant que le Système harmonisé est destiné à être incorporé, dans toute la mesure possible, dans les systèmes commerciaux de désignation et de codification des
-marchandises,
+Considérant que le Système harmonisé est destiné à être incorporé, dans toute la
+mesure possible, dans les systèmes commerciaux de désignation et de codification
+des marchandises,
 
 RO 1987 2686; FF 1985 III 341
 1
@@ -58,9 +61,7 @@ RO 1960 311. Cette convention a été dénoncée par la Suisse avec effet le 31 
 Tarifs douaniers
 
 Considérant que le Système harmonisé est destiné à favoriser l’établissement d’une
-corrélation aussi étroite que possible entre les statistiques du commerce
-d’importation et d’exportation, d’une part, et les statistiques de production, d’autre
-part,
+corrélation aussi étroite que possible entre les statistiques du commerce d’importation et d’exportation, d’une part, et les statistiques de production, d’autre part,
 Considérant qu’une corrélation étroite doit être maintenue entre le Système harmonisé et la Classification Type pour le Commerce International (CTCI) des Nations
 Unies,
 Considérant qu’il convient de répondre aux besoins mentionnés ci-dessus par le truchement d’une nomenclature tarifaire et statistique combinée pouvant être utilisée
@@ -77,6 +78,8 @@ Art. 1
 Définitions
 
 Aux fins de la présente Convention on entend:
+
+3
 
 2
 
@@ -96,18 +99,13 @@ la Partie contractante pour la perception des droits de douane à l’importatio
 
 c)
 
-par nomenclatures statistiques: des nomenclatures de marchandises élaborées par la Partie contractante pour recueillir les données servant à
-l’établissement des statistiques du commerce d’importation et d’exportation,
+par nomenclatures statistiques: des nomenclatures de marchandises élaborées par la Partie contractante pour recueillir les données servant à l’établissement des statistiques du commerce d’importation et d’exportation,
 
 d)
 
-par nomenclature tarifaire et statistique combinée: une nomenclature combinée intégrant la nomenclature tarifaire et les nomenclatures statistiques et juridiquement prescrite par la Partie contractante aux fins de la déclaration des
-marchandises à l’importation,
-
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
-
-0.632.11
+par nomenclature tarifaire et statistique combinée: une nomenclature combinée intégrant la nomenclature tarifaire et les nomenclatures statistiques et
+juridiquement prescrite par la Partie contractante aux fins de la déclaration
+des marchandises à l’importation,
 
 e)
 
@@ -115,10 +113,16 @@ par Convention portant création du Conseil: la Convention portant création
 d’un Conseil de coopération douanière faite à Bruxelles le 15 décembre
 19503;
 
+RS 0.631.121.2
+
+Système harmonisé de désignation et de codification des marchandises –
+Conv. internationale
+
+0.632.11
+
 f)
 
-par Conseil: le Conseil de coopération douanière visé au paragraphe e)
-ci-dessus;
+par Conseil: le Conseil de coopération douanière visé au par. e) ci-dessus;
 
 g)
 
@@ -138,34 +142,35 @@ Art. 3
 
 Obligations des Parties contractantes
 
-1. Sous réserve des exceptions mentionnées à l’article 4:
-
-3
-
+1. Sous réserve des exceptions mentionnées à l’art. 4:
 a)
 
 Chaque Partie contractante s’engage, sauf application des dispositions de
-l’alinéa c) du présent paragraphe, à ce que, à partir de la date à laquelle la
-présente Convention entre en vigueur à son égard, ses nomenclatures tarifaire et statistiques soient conformes au Système harmonisé. Elle s’engage
-donc, pour l’établissement de ses nomenclatures tarifaire et statistiques:
-1°) à utiliser toutes les positions et sous-positions du Système harmonisé,
+l’al. c) du présent paragraphe, à ce que, à partir de la date à laquelle la présente Convention entre en vigueur à son égard, ses nomenclatures tarifaire et
+statistiques soient conformes au Système harmonisé. Elle s’engage donc,
+pour l’établissement de ses nomenclatures tarifaire et statistiques:
+1) à utiliser toutes les positions et sous-positions du Système harmonisé,
 sans adjonction ni modification, ainsi que les codes numériques y afférents;
-2°) à appliquer les règles générales pour l’interprétation du Système harmonisé ainsi que toutes les notes de sections, de chapitres et de
-sous-positions et à ne pas modifier la portée des sections, des chapitres,
-des positions ou des sous-positions du Système harmonisé;
-3°) à suivre l’ordre de numérotation du Système harmonisé,
+2) à appliquer les règles générales pour l’interprétation du Système harmonisé ainsi que toutes les notes de sections, de chapitres et de souspositions et à ne pas modifier la portée des sections, des chapitres, des
+positions ou des sous-positions du Système harmonisé;
+3) à suivre l’ordre de numérotation du Système harmonisé,
 
 b)
 
 Chaque Partie contractante met également à la disposition du public ses statistiques du commerce d’importation et d’exportation conformément au code
-à six chiffres du Système harmonisé ou, à l’initiative de cette Partie contractante, au-delà de ce niveau, dans la mesure où cette publication n’est pas exclue pour des raisons exceptionnelles telles que celles ayant trait au caractère
-confidentiel des informations d’ordre commercial ou à la sécurité nationale;
+à six chiffres du Système harmonisé ou, à l’initiative de cette Partie contractante, au-delà de ce niveau, dans la mesure où cette publication n’est pas
+exclue pour des raisons exceptionnelles telles que celles ayant trait au caractère confidentiel des informations d’ordre commercial ou à la sécurité nationale;
 
 c)
 
-Aucune disposition du présent article n’oblige les Parties contractantes à utiliser les sous-positions du Système harmonisé dans leur nomenclature tarifaire, à condition de se conformer dans leur nomenclature tarifaire et statistique combinée aux obligations visées en a) 1°), a) 2°) et a) 3°) ci-dessus.
+Aucune disposition du présent article n’oblige les Parties contractantes à utiliser les sous-positions du Système harmonisé dans leur nomenclature tarifaire, à condition de se conformer dans leur nomenclature tarifaire et statistique combinée aux obligations visées en a) 1), a) 2) et a) 3) ci-dessus.
 
-RS 0.631.121.2
+2. En se conformant aux engagements visés au par. 1 a) du présent article, chaque
+Parie contractante peut apporter les adaptations de texte qui seraient indispensables
+pour donner effet au Système harmonisé au regard de sa législation nationale.
+3. Aucune disposition du présent article n’interdit aux Parties contractantes de créer,
+à l’intérieur de leurs nomenclatures tarifaire ou statistiques, des subdivisions pour le
+classement des marchandises à un niveau au-delà de celui du Système harmonisé, à
 
 3
 
@@ -173,11 +178,6 @@ RS 0.631.121.2
 
 Tarifs douaniers
 
-2. En se conformant aux engagements visés au paragraphe 1 a) du présent article,
-chaque Parie contractante peut apporter les adaptations de texte qui seraient indispensables pour donner effet au Système harmonisé au regard de sa législation nationale.
-3. Aucune disposition du présent article n’interdit aux Parties contractantes de créer,
-à l’intérieur de leurs nomenclatures tarifaire ou statistiques, des subdivisions pour le
-classement des marchandises à un niveau au-delà de celui du Système harmonisé, à
 condition que ces subdivisions soient ajoutées et codées à un niveau au-delà de celui
 du code numérique à six chiffres qui figure dans l’annexe à la présente Convention.
 Art. 4
@@ -192,7 +192,7 @@ partielle du Système harmonisé conformément aux dispositions du présent arti
 s’engage à tout mettre en œuvre pour appliquer le Système harmonisé complet à six
 chiffres dans les cinq ans qui suivent la date à laquelle la présente Convention entre
 en vigueur à son égard ou dans tout autre délai qu’il pourrait juger nécessaire compte
-tenu des dispositions du paragraphe 1 du présent article.
+tenu des dispositions du par. 1 du présent article.
 3. Tout pays en développement Partie contractante qui opte pour une application
 partielle du Système harmonisé conformément aux dispositions du présent article
 applique soit toutes les sous-positions à deux tirets d’une sous-position à un tiret ou
@@ -209,17 +209,8 @@ harmonisé conformément aux dispositions du présent article peut notifier au S
 date à laquelle la présente Convention entre en vigueur à son égard.
 6. Tout pays en développement Partie contractante qui applique partiellement le
 Système harmonisé conformément aux dispositions du présent article est libéré des
-obligations découlant de l’article 3 en ce qui concerne les sous-positions qu’il
-n’applique pas.
-
-4
-
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
-
+obligations découlant de l’art. 3 en ce qui concerne les sous-positions qu’il n’applique pas.
 Art. 5
-
-0.632.11
 
 Assistance technique aux pays en développement
 
@@ -228,11 +219,19 @@ qui en font la demande une assistance technique selon des modalités convenues d
 commun accord, s’agissant notamment de la formation de personnel, de la transposition de leurs nomenclatures actuelles dans le Système harmonisé et de conseils sur
 les mesures à prendre pour tenir à jour leurs systèmes transposés, compte tenu des
 amendements apportés au Système harmonisé, ainsi que sur l’application des dispositions de la présente Convention.
+4
+
+Système harmonisé de désignation et de codification des marchandises –
+Conv. internationale
+
 Art. 6
+
+0.632.11
 
 Comité du système harmonisé
 
-1. Il est institué, conformément à la présente Convention, un Comité dénommé Comité du système harmonisé, composé des représentants de chaque Partie contractante.
+1. Il est institué, conformément à la présente Convention, un Comité dénommé
+Comité du système harmonisé, composé des représentants de chaque Partie contractante.
 2. Le Comité du système harmonisé se réunit en règle générale au moins deux fois
 par an.
 3. Ses réunions sont convoquées par le Secrétaire général et sauf décision contraire
@@ -242,7 +241,7 @@ une voix, néanmoins, aux fins de la présente Convention et sans préjudice de 
 Convention qui serait conclue à l’avenir, lorsqu’une Union douanière ou économique ainsi qu’un ou plusieurs de ses Etats membres sont Parties contractantes, ces
 Parties contractantes n’émettent ensemble qu’un seul vote. De même, lorsque tous
 les Etats membres d’une Union douanière ou économique qui peut devenir Partie
-contractante aux termes des dispositions de l’article 11 b) deviennent Parties contractantes, ils n’émettent ensemble qu’un seul vote.
+contractante aux termes des dispositions de l’art. 11 b) deviennent Parties contractantes, ils n’émettent ensemble qu’un seul vote.
 5. Le Comité du système harmonisé élit son Président ainsi qu’un ou plusieurs
 Vice-Présidents.
 6. Il établit son règlement intérieur par décision prise à la majorité des deux tiers des
@@ -250,23 +249,19 @@ voix attribuées à ses membres. Ce règlement est soumis à l’approbation du 
 7. Il invite, s’il le juge utile, des organisations intergouvernementales et d’autres
 organisations internationales à participer à ses travaux en qualité d’observateurs.
 8. Il crée, le cas échéant, des sous-comités ou des groupes de travail, compte tenu
-notamment des dispositions du paragraphe 1 a) de l’article 7, et détermine la composition, les droits relatifs au vote et le règlement intérieur de ces organes.
+notamment des dispositions du par. 1 a) de l’art. 7, et détermine la composition, les
+droits relatifs au vote et le règlement intérieur de ces organes.
 Art. 7
 
 Fonctions du Comité
 
-1. Le Comité du système harmonisé exerce, compte tenu des dispositions de
-l’article 8, les fonctions suivantes:
+1. Le Comité du système harmonisé exerce, compte tenu des dispositions de l’art. 8,
+les fonctions suivantes:
 a)
 
 il propose tout projet d’amendement à la présente Convention qu’il estime
 souhaitable compte tenu notamment des besoins des utilisateurs et de
 l’évolution des techniques ou des structures du commerce international;
-5
-
-0.632.11
-
-Tarifs douaniers
 
 b)
 
@@ -275,7 +270,8 @@ l’interprétation du Système harmonisé;
 
 c)
 
-il formule des recommandations afin d’assurer une interprétation et une application uniformes du Système harmonisé,
+il formule des recommandations afin d’assurer une interprétation et une
+application uniformes du Système harmonisé,
 
 d)
 
@@ -286,8 +282,13 @@ e)
 
 il fournit, d’office ou sur demande, des renseignements ou conseils sur toutes les questions relatives au classement des marchandises dans le Système
 harmonisé aux Parties contractantes, aux Etats membres du Conseil ainsi
-qu’aux organisations intergouvernementales et autres organisations internationales que le Comité estime appropriées;
+5
 
+0.632.11
+
+Tarifs douaniers
+
+qu’aux organisations intergouvernementales et autres organisations internationales que le Comité estime appropriées;
 f)
 
 il présente à chaque session du Conseil des rapports sur ses activités, y compris des propositions d’amendement, de notes explicatives, d’avis de classement et d’autres avis;
@@ -303,43 +304,47 @@ Art. 8
 Rôle du Conseil
 
 1. Le Conseil examine les propositions d’amendement à la présente Convention
-élaborées par le Comité du système harmonisé et les recommande aux Parties contractantes conformément à la procédure de l’article 16, à moins qu’un Etat membre
-du Conseil qui est Partie contractante à la présente Convention ne demande que tout
-ou partie des propositions en cause ne soit renvoyé devant le Comité pour un nouvel
+élaborées par le Comité du système harmonisé et les recommande aux Parties contractantes conformément à la procédure de l’art. 16, à moins qu’un Etat membre du
+Conseil qui est Partie contractante à la présente Convention ne demande que tout ou
+partie des propositions en cause ne soit renvoyé devant le Comité pour un nouvel
 examen.
 2. Les notes explicatives, les avis de classement, les autres avis se rapportant à
 l’interprétation du Système harmonisé et les recommandations visant à assurer une
 interprétation et une application uniformes du Système harmonisé qui ont été rédigés
-au cours d’une session du Comité du système harmonisé conformément aux dispositions du paragraphe 1 de l’article 7, sont réputés avoir été approuvés par le Conseil
-si, avant la fin du deuxième mois qui suit celui au cours duquel cette session a été
-close, aucune Partie contractante à la présente Convention n’a notifié au Secrétaire
-général qu’elle demande que la question soit soumise au Conseil.
+au cours d’une session du Comité du système harmonisé conformément aux dispositions du par. 1 de l’art. 7, sont réputés avoir été approuvés par le Conseil si, avant la
+fin du deuxième mois qui suit celui au cours duquel cette session a été close, aucune
+Partie contractante à la présente Convention n’a notifié au Secrétaire général qu’elle
+demande que la question soit soumise au Conseil.
 3. Lorsque le Conseil est saisi d’une question conformément aux dispositions du
-paragraphe 2 du présent article, il approuve lesdits notes explicatives, avis de classement, autres avis ou recommandations, à moins qu’un Etat membre du Conseil qui
-est Partie contractante à la présente Convention ne demande à les renvoyer en totalité ou en partie devant le Comité pour un nouvel examen.
+par. 2 du présent article, il approuve lesdits notes explicatives, avis de classement,
+autres avis ou recommandations, à moins qu’un Etat membre du Conseil qui est
+Partie contractante à la présente Convention ne demande à les renvoyer en totalité ou
+en partie devant le Comité pour un nouvel examen.
 Art. 9
 
 Taux des droits de douane
 
 Les Parties contractantes ne prennent, par la présente Convention, aucun engagement en ce qui concerne le taux des droits de douane.
-6
-
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
-
 Art. 10
-
-0.632.11
 
 Règlement des différends
 
 1. Tout différend entre des Parties contractantes en ce qui concerne l’interprétation
 ou l’application de la présente Convention est réglé, autant que possible, par voie de
 négociations directes entre lesdites Parties.
-2. Tout différend qui n’est pas ainsi réglé est porté par les Parties au différend devant le Comité du système harmonisé qui l’examine et fait des recommandations en
-vue de son règlement.
+2. Tout différend qui n’est pas ainsi réglé est porté par les Parties au différend
+devant le Comité du système harmonisé qui l’examine et fait des recommandations
+en vue de son règlement.
+
+6
+
+Système harmonisé de désignation et de codification des marchandises –
+Conv. internationale
+
+0.632.11
+
 3. Si le Comité du système harmonisé ne peut régler le différend, il le porte devant
-le Conseil qui fait des recommandations conformément à l’article III e) de la Convention portant création du Conseil.
+le Conseil qui fait des recommandations conformément à l’art. III e) de la Convention portant création du Conseil.
 4. Les Parties au différend peuvent convenir d’avance d’accepter les recommandations du Comité ou du Conseil.
 Art. 11
 
@@ -380,29 +385,37 @@ c)
 en y adhérant après que la Convention a cessé d’être ouverte à la signature.
 
 2. La présente Convention est ouverte jusqu’au 31 décembre 1986 au siège du Conseil, à Bruxelles, à la signature des Etats et des Unions douanières ou économiques
-visés à l’article 11. Après cette date, elle sera ouverte à leur adhésion.
+visés à l’art. 11. Après cette date, elle sera ouverte à leur adhésion.
 3. Les instruments de ratification ou d’adhésion sont déposés auprès du Secrétaire
 général.
-
-7
-
-0.632.11
 Art. 13
-
-Tarifs douaniers
 
 Entrée en vigueur
 
 1.4 La présente Convention entre en vigueur le 1er janvier qui suit immédiatement
 après trois mois au moins la date à laquelle un minimum de dix-sept Etats ou Unions
-douanières ou économiques visés à l’article 11 ci-dessus l’ont signée sans réserve de
+douanières ou économiques visés à l’art. 11 ci-dessus l’ont signée sans réserve de
 ratification ou ont déposé leurs instruments de ratification ou d’adhésion, mais pas
 avant le 1er janvier 1988.
 2. A l’égard de tout Etat ou Union douanière ou économique qui signe la présente
-Convention sans réserve de ratification, qui la ratifie ou y adhère après que le nombre minimal requis au paragraphe 1 du présent article a été atteint, la présente Convention entre en vigueur le 1er janvier qui suit dans un délai de douze mois au moins
-et de vingt-quatre mois au plus la date à laquelle, sans préciser une date plus rapprochée, cet Etat ou cette Union douanière ou économique a signé la Convention sans
-réserve de ratification ou déposé son instrument de ratification ou d’adhésion. Toutefois, la date d’entrée en vigueur découlant des dispositions du présent paragraphe
-ne peut pas être antérieure à celle prévue au paragraphe 1 du présent article.
+Convention sans réserve de ratification, qui la ratifie ou y adhère après que le nombre minimal requis au par. 1 du présent article a été atteint, la présente Convention
+4
+
+Nouvelle teneur selon l’art. 1er du Prot. d’amendement du 24 juin 1986, en vigueur pour
+la Suisse depuis le 1er janv. 1988 (RS 0.632.111).
+
+7
+
+0.632.11
+
+Tarifs douaniers
+
+entre en vigueur le 1er janvier qui suit dans un délai de douze mois au moins et de
+vingt-quatre mois au plus la date à laquelle, sans préciser une date plus rapprochée,
+cet Etat ou cette Union douanière ou économique a signé la Convention sans réserve
+de ratification ou déposé son instrument de ratification ou d’adhésion. Toutefois, la
+date d’entrée en vigueur découlant des dispositions du présent paragraphe ne peut
+pas être antérieure à celle prévue au par. 1 du présent article.
 Art. 14
 
 Application par les territoires dépendants
@@ -417,7 +430,7 @@ devenir applicable à ces territoires avant son entrée en vigueur à l’égard
 intéressé.
 2. La présente Convention cesse d’être applicable au territoire désigné à la date à
 laquelle les relations internationales de ce territoire ne sont plus placées sous la responsabilité de la Partie contractante ou à toute date antérieure notifiée au Secrétaire
-général dans les conditions prévues à l’article 15.
+général dans les conditions prévues à l’art. 15.
 Art. 15
 
 Dénonciation
@@ -425,20 +438,7 @@ Dénonciation
 La présente Convention est conclue pour une durée illimitée. Toutefois, toute Partie
 contractante peut la dénoncer et la dénonciation prend effet un an après la réception
 de l’instrument de dénonciation par le Secrétaire général, sauf si une date plus éloignée y est précisée.
-
-4
-
-8
-
-Nouvelle teneur selon l’art. 1er du Prot. d’amendement du 24 juin 1986, en vigueur pour
-la Suisse depuis le 1er janv. 1988 (RS 0.632.111).
-
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
-
 Art. 16
-
-0.632.11
 
 Procédure d’amendement
 
@@ -446,34 +446,41 @@ Procédure d’amendement
 présente Convention.
 2. Toute Partie contractante peut notifier au Secrétaire général qu’elle formule une
 objection à l’encontre d’un amendement recommandé et peut ultérieurement lever
-cette objection dans le délai précisé au paragraphe 3 du présent article.
+cette objection dans le délai précisé au par. 3 du présent article.
 3. Tout amendement recommandé est réputé accepté à l’expiration d’un délai de six
 mois à compter de la date à laquelle le Secrétaire général a notifié ledit amendement
 à condition qu’au terme de ce délai n’existe aucune objection.
 4. Les amendements acceptés entrent en vigueur pour toutes les Parties contractantes à l’une des dates ci-après:
 a)
 
+8
+
 dans le cas où l’amendement recommandé est notifié avant le 1er avril, le
 1er janvier de la deuxième année qui suit la date de cette notification, ou
 
+Système harmonisé de désignation et de codification des marchandises –
+Conv. internationale
+
 b)
+
+0.632.11
 
 dans le cas où l’amendement recommandé est notifié le 1er avril ou ultérieurement, le 1er janvier de la troisième année qui suit la date de cette notification.
 
-5. A la date visée au paragraphe 4 de présent article, les nomenclatures statistiques
-de chaque Partie contractante ainsi que sa nomenclature tarifaire ou, dans le cas prévu au paragraphe 1 c) de l’article 3 sa nomenclature tarifaire et statistique combinée,
-doivent être rendues conformes au Système harmonisé amendé.
+5. A la date visée au par. 4 de présent article, les nomenclatures statistiques de
+chaque Partie contractante ainsi que sa nomenclature tarifaire ou, dans le cas prévu
+au par. 1 c) de l’art. 3 sa nomenclature tarifaire et statistique combinée, doivent être
+rendues conformes au Système harmonisé amendé.
 6. Tout Etat ou Union douanière ou économique qui signe la présente Convention
 sans réserve de ratification, qui la ratifie ou qui y adhère est réputé avoir accepté les
 amendements qui, à la date à laquelle cet Etat ou cette Union est devenu Partie contractante, sont entrés en vigueur ou ont été acceptés conformément aux dispositions
-du paragraphe 3 du présent article.
+du par. 3 du présent article.
 Art. 17
 
 Droits des Parties contractantes à l’égard du Système harmonisé
 
-En ce qui concerne les questions relatives au Système harmonisé, le paragraphe 4 de
-l’article 6, l’article 8 et le paragraphe 2 de l’article 16 confèrent à chaque Partie
-contractante des droits:
+En ce qui concerne les questions relatives au Système harmonisé, le par. 4 de l’art. 6,
+l’art. 8 et le par. 2 de l’art. 16 confèrent à chaque Partie contractante des droits:
 a)
 
 à l’égard de toutes les parties du Système harmonisé qu’elle applique conformément aux dispositions de la présente Convention; ou
@@ -481,22 +488,16 @@ a)
 b)
 
 jusqu’à la date à laquelle la présente Convention entre en vigueur à son
-égard conformément aux dispositions de l’article 13, à l’égard de toutes les
-parties du Système harmonisé qu’elle est tenue d’appliquer à cette date
-conformément aux dispositions de la présente Convention; ou
+égard conformément aux dispositions de l’art. 13, à l’égard de toutes les parties du Système harmonisé qu’elle est tenue d’appliquer à cette date conformément aux dispositions de la présente Convention; ou
 
 c)
 
 à l’égard de toutes les parties du Système harmonisé à condition qu’elle se
 soit formellement engagée à appliquer le Système harmonisé complet à six
-chiffres dans le délai de trois ans visé au paragraphe 5 de l’article 4 et jusqu’à l’expiration de ce délai.
+chiffres dans le délai de trois ans visé au par. 5 de l’art. 4 et jusqu’à
+l’expiration de ce délai.
 
-9
-
-0.632.11
 Art. 18
-
-Tarifs douaniers
 
 Réserves
 
@@ -510,49 +511,57 @@ aux Etats membres du Conseil qui ne sont pas Parties contractantes à la présen
 Convention et au Secrétaire général de l’Organisation des Nations Unies:
 a)
 
-les notifications reçues conformément à l’article 4;
+les notifications reçues conformément à l’art. 4;
 
 b)
 
-les signatures, ratifications et adhésions visées à l’article 12;
+les signatures, ratifications et adhésions visées à l’art. 12;
 
 c)
 
 la date à laquelle la présente Convention entre en vigueur conformément à
-l’article 13;
+l’art. 13;
 
 d)
 
-les notifications reçues conformément à l’article 14;
+les notifications reçues conformément à l’art. 14;
 
 e)
 
-les dénonciations reçues conformément à l’article 15;
+les dénonciations reçues conformément à l’art. 15;
+9
+
+0.632.11
+
+Tarifs douaniers
 
 f)
 
 les amendements à la présente Convention recommandés conformément à
-l’article 16;
+l’art. 16;
 
 g)
 
 les objections formulées aux amendements recommandés conformément à
-l’article 16 ainsi que leur retrait éventuel;
+l’art. 16 ainsi que leur retrait éventuel;
 
 h)
 
-les amendements acceptés conformément à l’article 16, ainsi que la date de
-leur entrée en vigueur.
+les amendements acceptés conformément à l’art. 16, ainsi que la date de leur
+entrée en vigueur.
 
 Art. 20
 
 Enregistrement auprès des Nations Unies
 
-Conformément à l’Article 102 de la Charte des Nations Unies5, la présente Convention est enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire général du Conseil.
+Conformément à l’Art. 102 de la Charte des Nations Unies5, la présente Convention
+est enregistrée au Secrétariat des Nations Unies à la requête du Secrétaire général du
+Conseil.
 En foi de quoi, les soussignés à ce dûment autorisés ont signé la présente Convention.
 Fait à Bruxelles, le 14 juin 1983, en langues française et anglaise, les deux textes
-faisant également foi, en un seul exemplaire qui est déposé auprès du Secrétaire général du Conseil qui en transmet des copies certifiées conformes à tous les Etats et à
-toutes les Unions douanières ou économiques visés dans l’article 11.
+faisant également foi, en un seul exemplaire qui est déposé auprès du Secrétaire
+général du Conseil qui en transmet des copies certifiées conformes à tous les Etats et
+à toutes les Unions douanières ou économiques visés dans l’art. 11.
 (Suivent les signatures)
 
 5
@@ -570,17 +579,31 @@ Annexe
 
 Nomenclature du Système harmonisé6
 
-Champ d’application de la convention le 13 janvier 2005
+6
+
+La Nomenclature du Système harmonisé se trouve au RS 632.10 annexe (non publié).
+Des tirés à part peuvent être obtenus auprès de l’Administration fédérale des douanes
+3003 Berne.
+
+11
+
+0.632.11
+
+Tarifs douaniers
+
+Champ d’application le 1er janvier 20097
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Afrique du Sud
 Algérie
 Allemagne
+Andorre
 Arabie Saoudite
 Argentine
 Australie
@@ -590,6 +613,8 @@ Bahreïn
 Bangladesh
 Bélarus
 Belgique
+Bénin
+Bhoutan
 Bolivie
 Botswana
 Brésil
@@ -598,20 +623,26 @@ Burkina Faso
 Cambodge
 Cameroun
 Canada
+Cap-Vert
+Chili
 Chine
 Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Côte d'Ivoire
 Croatie
 Cuba
+Danemark
+Egypte
 
 25 novembre
 24 octobre
 22 septembre
+11 juillet
 10 mars
 11 janvier
 22 septembre
@@ -621,6 +652,8 @@ Cuba
 22 septembre
 21 octobre
 22 septembre
+24 juillet
+27 octobre
 27 avril
 13 février
 8 novembre
@@ -629,6 +662,8 @@ Cuba
 27 juin
 16 mai
 14 décembre
+19 mai
+17 février
 23 juin
 21 mars
 21 octobre
@@ -636,6 +671,7 @@ Cuba
 1987
 1991
 1987
+2006 A
 1988
 1994
 1987
@@ -645,6 +681,8 @@ Cuba
 1987 A
 1998 A
 1987
+2006 A
+2006 A
 2004 A
 1987
 1988
@@ -653,6 +691,8 @@ Cuba
 2002 A
 1988 A
 1987
+2008
+2005 A
 1992 A
 1994 A
 2002 A
@@ -660,6 +700,7 @@ Cuba
 1er janvier
 1er janvier
 1er janvier
+1er août
 1er janvier
 11 janvier
 1er janvier
@@ -675,7 +716,11 @@ Cuba
 1er janvier
 1er janvier
 1er janvier
+1er janvier
+1er janvier
 1er juillet
+1er janvier
+1er janvier
 1er janvier
 1er janvier
 21 mars
@@ -684,6 +729,7 @@ Cuba
 1988
 1992
 1988
+2006
 1990
 1994
 1988
@@ -693,6 +739,8 @@ Cuba
 1988
 2000
 1988
+2008
+2007
 2006
 1988
 1989
@@ -701,61 +749,76 @@ Cuba
 2003
 1989
 1988
+2010
+2007
 1993
 1994
 2002
 
 22 septembre
+27 mars
 10 novembre
 27 novembre
 25 janvier
 29 septembre
 3 novembre
+22 septembre
+27 mai
 
 1987
+2007 A
 1987
 1987
 1990 A
 1994 A
 1995 A
+1987
+1999 A
 
+1er janvier
 1er janvier
 1er janvier
 1er janvier
 1er janvier
 29 septembre
 1er janvier
+1er janvier
+1er janvier
 
 1988
+2009
 1988
 1988
 1991
 1994
 1997
+1988
+2000
 
-6
+7
+
+12
 
 Entrée en vigueur
 
-La Nomenclature du Système harmonisé se trouve au RS 632.10 annexe (non publié). Des
-tirés à part peuvent être obtenus auprès de l’Administration fédérale des douanes 3003
-Berne.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
-11
+Système harmonisé de désignation et de codification des marchandises –
+Conv. internationale
 
 0.632.11
-
-Tarifs douaniers
 
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
-Danemark
-Egypte
+Entrée en vigueur
+
 Emirats arabes unis
 Erythrée
 Espagne
@@ -764,12 +827,13 @@ Etats-Unis
 Ethiopie
 Fidji
 Finlande
-France*
+France
 Iles de Wallis-et-Futuna
 Nouvelle-Calédonie
 Polynésie française
 Saint-Pierre-et-Miquelon
 Gabon
+Ghana
 Grèce
 Guinée
 Haïti
@@ -785,6 +849,7 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
+Kirghizistan
 Koweït
 Lesotho
 Lettonie
@@ -796,11 +861,7 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
-Maldives
-Mali
 
-22 septembre
-27 mai
 27 juin
 17 janvier
 28 septembre
@@ -815,6 +876,7 @@ Mali
 20 avril
 20 avril
 7 juillet
+29 juin
 15 juillet
 23 septembre
 17 janvier
@@ -830,6 +892,7 @@ Mali
 10 juin
 26 mars
 29 juillet
+4 janvier
 27 novembre
 12 décembre
 4 janvier
@@ -841,60 +904,7 @@ Mali
 22 décembre
 15 décembre
 25 octobre
-7 juillet
-15 juin
 
-12
-
-Entrée en vigueur
-
-1987
-1999 A
-2002 A
-2003 A
-1987
-1993 A
-1988 A
-1995 A
-1997 A
-1987
-1987
-1989
-1988
-1988
-1988
-2000
-1988
-1997
-2000 A
-1990
-1986
-1993 A
-1995
-1987
-1987
-1987
-1989
-1987 A
-1985 Si
-2004 A
-1988 A
-2003 A
-1985 Si
-1996 A
-1996 A
-1993 A
-1994 A
-1988
-1995 A
-1987
-1987 A
-1988 A
-2000
-1994 A
-
-1er janvier
-1er janvier
 1er juillet
 17 janvier
 1er janvier
@@ -911,6 +921,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+1er janvier
 17 janvier
 1er janvier
 1er janvier
@@ -927,6 +938,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+1er janvier
 3 mai
 1er janvier
 1er janvier
@@ -935,11 +947,50 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er avril
-1er janvier
-1er janvier
 
+2002 A
+2003 A
+1987
+1993 A
+1988 A
+1995 A
+1997 A
+1987
+1987
+1989
+1988
+1988
 1988
 2000
+2007
+1988
+1997
+2000 A
+1990
+1986
+1993 A
+1995
+1987
+1987
+1987
+1989
+1987 A
+1985 Si
+2004 A
+1988 A
+2007 A
+2003 A
+1985 Si
+1996 A
+1996 A
+1993 A
+1994 A
+1988
+1995 A
+1987
+1987 A
+1988 A
+
 2002
 2003
 1988
@@ -954,6 +1005,7 @@ Entrée en vigueur
 1989
 1988
 2002
+2009
 1990
 1998
 2000
@@ -969,6 +1021,7 @@ Entrée en vigueur
 1988
 2006
 1989
+2009
 2005
 1988
 1998
@@ -980,242 +1033,6 @@ Entrée en vigueur
 1988
 1988
 1989
-2002
-1995
-
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Signature sans réserve
-de ratification (Si)
-
-Malte
-Maroc
-Maurice
-Mauritanie
-Mexique
-Moldova
-Mongolie
-Myanmar
-Namibie
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-République centrafricaine
-République tchèque
-Roumanie
-Royaume-Uni
-Guernesey
-Ile de Man
-Jersey
-Russie
-Rwanda
-Sénégal
-Serbie-et-Monténégro
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Swaziland
-Tchad
-Thaïlande
-Togo
-
-20 décembre
-27 février
-10 juin
-3 avril
-6 septembre
-10 juin
-30 septembre
-5 décembre
-5 mai
-16 mars
-15 mars
-27 août
-22 septembre
-11 juillet
-17 novembre
-22 septembre
-24 août
-22 septembre
-9 juillet
-28 juin
-12 septembre
-4 novembre
-11 juin
-16 novembre
-5 décembre
-22 septembre
-22 septembre
-22 septembre
-22 septembre
-18 juin
-27 juillet
-21 septembre
-9 janvier
-7 juin
-23 novembre
-10 décembre
-3 mai
-22 septembre
-22 septembre
-26 novembre
-5 septembre
-16 décembre
-12 février
-
-0.632.11
-
-Entrée en vigueur
-
-1989 A
-1992
-1985 Si
-2001 A
-1991 A
-2004 A
-1991 A
-1994 A
-2004 A
-1990 A
-1988
-1987
-1987 A
-1989 A
-1998 A
-1987
-1998 A
-1987
-1998 A
-2001
-1995 A
-1987
-1998 A
-1993 A
-1996 A
-1987
-1987
-1987
-1987
-1996
-1992 A
-1989 A
-2002 A
-1993 A
-1992 A
-1993 A
-1988
-1987
-1987
-1985 Si
-1990 A
-1991 A
-1990 A
-
-1er janvier
-1er juillet
-1er janvier
-1er janvier
-14 février
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er juillet
-15 mars
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er juillet
-1er janvier
-1er janvier
-1er janvier
-28 juin
-1er janvier
-1er janvier
-18 mai
-16 novembre
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er juillet
-7 juin
-23 novembre
-10 décembre
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-
-1990
-1992
-1988
-2003
-1992
-2006
-1993
-1995
-2006
-1991
-1988
-1988
-1988
-1991
-2000
-1988
-2000
-1988
-2000
-2001
-1996
-1988
-1998
-1993
-1997
-1988
-1988
-1988
-1988
-1997
-1993
-1991
-2002
-1993
-1992
-1993
-1989
-1988
-1988
-1988
-1992
-1993
-1991
 13
 
 0.632.11
@@ -1226,9 +1043,256 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Maldives
+Mali
+Malte
+Maroc
+Maurice
+Mauritanie
+Mexique
+Moldova
+Mongolie
+Monténégro
+Myanmar
+Namibie
+Népal
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Ouganda
+Ouzbékistan
+Pakistan
+Panama
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Guernesey
+Ile de Man
+Jersey
+Russie
+Rwanda
+Sénégal
+Serbie
+Singapour
+Slovaquie
+Slovénie
+
+7 juillet
+15 juin
+20 décembre
+27 février
+10 juin
+3 avril
+6 septembre
+10 juin
+30 septembre
+23 mars
+5 décembre
+5 mai
+25 août
+16 mars
+15 mars
+27 août
+22 septembre
+11 juillet
+17 novembre
+22 septembre
+24 août
+12 janvier
+22 septembre
+9 juillet
+28 juin
+12 septembre
+4 novembre
+28 septembre
+11 juin
+7 septembre
+16 novembre
+5 décembre
+22 septembre
+22 septembre
+22 septembre
+22 septembre
+18 juin
+27 juillet
+21 septembre
+9 janvier
+30 novembre
+7 juin
+23 novembre
+
+14
+
+Entrée en vigueur
+
+2000
+1994 A
+1989 A
+1992
+1985 Si
+2001 A
+1991 A
+2004 A
+1991 A
+2007 A
+1994 A
+2004 A
+2006 A
+1990 A
+1988
+1987
+1987 A
+1989 A
+1998 A
+1987
+1998 A
+2007 A
+1987
+1998 A
+2001
+1995 A
+1987
+2004 A
+1998 A
+2006 A
+1993 A
+1996 A
+1987
+1987
+1987
+1987
+1996
+1992 A
+1989 A
+2002 A
+2005 A
+1993 A
+1992 A
+
+1er janvier
+1er janvier
+1er janvier
+1er juillet
+1er janvier
+1er janvier
+14 février
+1er janvier
+1er janvier
+23 mars
+1er janvier
+1er janvier
+28 juillet
+1er juillet
+15 mars
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er juillet
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+28 juin
+1er janvier
+1er janvier
+1er janvier
+18 mai
+1er janvier
+16 novembre
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er juillet
+1er janvier
+7 juin
+23 novembre
+
+2002
+1995
+1990
+1992
+1988
+2003
+1992
+2006
+1993
+2007
+1995
+2006
+2006
+1991
+1988
+1988
+1988
+1991
+2000
+1988
+2000
+2009
+1988
+2000
+2001
+1996
+1988
+2006
+1998
+2008
+1993
+1997
+1988
+1988
+1988
+1988
+1997
+1993
+1991
+2002
+2006
+1993
+1992
+
+Système harmonisé de désignation et de codification des marchandises –
+Conv. internationale
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Signature sans
+réserve de ratification
+(Si)
+
+Soudan
+Sri Lanka
+Suède
+Suisse
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Togo
 Tunisie
 Turquie
 Ukraine
@@ -1238,6 +1302,17 @@ Yémen
 Zambie
 Zimbabwe
 
+10 décembre
+3 mai
+22 septembre
+22 septembre
+26 novembre
+12 novembre
+6 juillet
+24 janvier
+5 septembre
+16 décembre
+12 février
 28 octobre
 15 décembre
 26 août
@@ -1247,12 +1322,21 @@ Zimbabwe
 22 décembre
 5 novembre
 
-*
-
-14
+0.632.11
 
 Entrée en vigueur
 
+1993 A
+1988
+1987
+1987
+1985 Si
+2007 A
+2005 A
+2008 A
+1990 A
+1991 A
+1990 A
 1987
 1988 A
 2002 A
@@ -1262,6 +1346,17 @@ Entrée en vigueur
 1986 Si
 1986 Si
 
+10 décembre
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -1271,6 +1366,17 @@ Entrée en vigueur
 1er janvier
 1er janvier
 
+1993
+1989
+1988
+1988
+1988
+2009
+2007
+2008
+1992
+1993
+1991
 1989
 1989
 2004
@@ -1280,9 +1386,10 @@ Entrée en vigueur
 1988
 1988
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+15
+
+0.632.11
+
+16
+
+Tarifs douaniers

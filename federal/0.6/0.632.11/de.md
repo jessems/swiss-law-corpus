@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2005-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20050113/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20050113-de-pdf-a.pdf"
+version: "2008-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20081024/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20081024-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. Juni 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987
 In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 8. Februar 2005)
+(Stand am 1. Januar 2009)
 
 Präambel
 Die Vertragsparteien dieses unter den Auspizien des Rates für die Zusammenarbeit
@@ -44,7 +44,8 @@ in der Erwägung, dass das Harmonisierte System dazu bestimmt ist, für die Frac
 in der Erwägung, dass das Harmonisierte System dazu bestimmt ist, soweit wie
 möglich in die im Handel verwendeten Systeme zur Bezeichnung und Codierung der
 Waren aufgenommen zu werden,
-AS 1978 2686; BBl 1985 III 357
+
+AS 1987 2686; BBl 1985 III 357
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
@@ -214,7 +215,7 @@ sich förmlich verpflichtet, innerhalb von drei Jahren nach Inkrafttreten dieses
 anzuwenden.
 6. Jedes Entwicklungsland, das Vertragspartei ist und das in Übereinstimmung mit
 den Bestimmungen dieses Artikels das Harmonisierte System teilweise anwendet, ist
-in bezug auf die Unternummern, die es nicht anwendet, von den sich aus Artikel 3
+in Bezug auf die Unternummern, die es nicht anwendet, von den sich aus Artikel 3
 ergebenden Verpflichtungen befreit.
 Art. 5
 
@@ -238,8 +239,7 @@ System bezeichneter Ausschuss eingesetzt, der sich aus Vertretern jeder Vertrags
 4. Im Ausschuss für das Harmonisierte System verfügt jede Vertragspartei über eine
 Stimme; sofern jedoch eine Zoll- oder Wirtschaftsunion sowie einer oder mehrere
 ihrer Mitgliedstaaten Vertragsparteien sind, geben diese Vertragsparteien im Rahmen dieses Übereinkommens und ohne Präjudiz für jedes künftige Übereinkommen
-gemeinsam nur eine Stimme ab. Desgleichen, wenn alle Mitgliedstaaten einer Zolloder Wirtschaftsunion, die im Sinne der Bestimmungen des Artikels 11 Buchstabe
-b) Vertragspartei werden kann, Vertragsparteien werden, geben diese gemeinsam
+gemeinsam nur eine Stimme ab. Desgleichen, wenn alle Mitgliedstaaten einer Zolloder Wirtschaftsunion, die im Sinne der Bestimmungen des Artikels 11 Buchstabe b) Vertragspartei werden kann, Vertragsparteien werden, geben diese gemeinsam
 nur eine Stimme ab.
 5. Der Ausschuss für das Harmonisierte System wählt seinen Präsidenten sowie
 einen oder mehrere Vizepräsidenten.
@@ -298,7 +298,7 @@ und sonstige Stellungnahmen;
 
 g)
 
-er nimmt in bezug auf das Harmonisierte System alle anderen Befugnisse
+er nimmt in Bezug auf das Harmonisierte System alle anderen Befugnisse
 oder Aufgaben wahr, die der Rat oder die Vertragsparteien als notwendig erachten können.
 
 2. Administrative Beschlüsse des Ausschusses für das Harmonisierte System, die
@@ -334,12 +334,12 @@ Art. 9
 
 Zollansätze
 
-Die Vertragsparteien übernehmen durch dieses Übereinkommen keinerlei Verpflichtung in bezug auf die Zollansätze.
+Die Vertragsparteien übernehmen durch dieses Übereinkommen keinerlei Verpflichtung in Bezug auf die Zollansätze.
 Art. 10
 
 Beilegung von Streitigkeiten
 
-1. Jede Streitigkeit zwischen den Vertragsparteien in bezug auf die Auslegung oder
+1. Jede Streitigkeit zwischen den Vertragsparteien in Bezug auf die Auslegung oder
 Anwendung dieses Übereinkommens wird möglichst durch direkte Verhandlungen
 zwischen den betreffenden Parteien beigelegt.
 2. Jede Streitigkeit, die nicht auf diesem Weg beigelegt wird, ist durch die streitenden Parteien vor den Ausschuss für das Harmonisierte System zu bringen, der die
@@ -347,7 +347,7 @@ Streitigkeit prüft und Empfehlungen für seine Beilegung gibt.
 3. Wenn der Ausschuss für das Harmonisierte System die Streitigkeit nicht beilegen
 kann, bringt er sie vor den Rat, der Empfehlungen gemäss Artikel 111 Buchstabe e)
 des Abkommens über die Gründung des Rates abgibt.
-4. Die streitenden Parteien können im voraus vereinbaren, die Empfehlungen des
+4. Die streitenden Parteien können im Voraus vereinbaren, die Empfehlungen des
 Ausschusses oder des Rates zu akzeptieren.
 Art. 11
 
@@ -361,7 +361,7 @@ die Mitgliedstaaten des Rates;
 b)
 
 Zoll- oder Wirtschaftsunionen, denen die Kompetenz zum Abschluss von
-Verträgen in bezug auf gewisse oder auf alle durch dieses Übereinkommen
+Verträgen in Bezug auf gewisse oder auf alle durch dieses Übereinkommen
 geregelten Bereiche übertragen wurde; und
 
 c)
@@ -462,8 +462,9 @@ vorhanden ist.
 nachstehenden Daten in Kraft:
 a)
 
-falls die empfohlene Änderung vor dem 1. April notifiziert worden ist, am 1.
-Januar des zweiten auf das Datum dieser Notifikation folgenden Jahres, oder
+falls die empfohlene Änderung vor dem 1. April notifiziert worden ist, am
+1. Januar des zweiten auf das Datum dieser Notifikation folgenden Jahres,
+oder
 
 b)
 
@@ -487,23 +488,22 @@ Zolltarife
 
 Art. 17
 
-Rechte der Vertragsparteien in bezug auf das Harmonisierte System
+Rechte der Vertragsparteien in Bezug auf das Harmonisierte System
 
-In Angelegenheiten betreffend das Harmonisierte System verleihen Artikel 6 Absatz
-4, Artikel 8 und Artikel 16 Absatz 2 jeder Vertragspartei Rechte:
+In Angelegenheiten betreffend das Harmonisierte System verleihen Artikel 6 Absatz 4, Artikel 8 und Artikel 16 Absatz 2 jeder Vertragspartei Rechte:
 a)
 
-in bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den Bestimmungen dieses Übereinkommens anwendet; oder
+in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den Bestimmungen dieses Übereinkommens anwendet; oder
 
 b)
 
-in bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den Bestimmungen dieses Übereinkommens bis zum Datum anwenden muss, an
+in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den Bestimmungen dieses Übereinkommens bis zum Datum anwenden muss, an
 dem dieses Übereinkommen für sie gemäss den Bestimmungen des Artikels
 13 in Kraft tritt; oder
 
 c)
 
-in bezug auf alle Teile des Harmonisierten Systems unter der Bedingung,
+in Bezug auf alle Teile des Harmonisierten Systems unter der Bedingung,
 dass sie sich förmlich verpflichtet hat, das vollständige sechsstellige Harmonisierte System innerhalb der in Artikel 4 Absatz 5 genannten Frist von drei
 Jahren anzuwenden, und zwar bis zum Ablauf dieser Frist.
 
@@ -604,19 +604,19 @@ Eidgenössischen Zollverwaltung, 3003 Bern, bezogen werden.
 Harmonisiertes System zur Bezeichnung und Codierung der Waren –
 Internationales Übereinkommen
 
-Geltungsbereich des Übereinkommens am 13. Januar 2005
+Geltungsbereich am 1. Januar 20098
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Algerien
+Andorra
 Argentinien
 Aserbaidschan
 Äthiopien
@@ -625,82 +625,80 @@ Bahrain
 Bangladesch
 Belarus
 Belgien
+Benin
+Bhutan
 Bolivien
 Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
+Chile
 China
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
+Dominikanische Republik
 Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Fidschi
 Finnland
-Frankreich*
+Frankreich
 Französisch Polynesien
 Neukaledonien
 St. Pierre und Miquelon
 Wallis und Futuna
 Gabun
-Griechenland
-Guinea
-Haiti
-Indien
-Indonesien
-Iran
-Irland
-Island
+Ghana
 
 27. Mai
-24. Oktober
-11. Januar
-7. Juli
-1. März
-22. September
-14. Dezember
-22. September
-21. Oktober
-22. September
-27. April
-13. Februar
-8. November
-30. Oktober
-25. September
-23. Juni
-25. Januar
-22. September
-22. September
-17. Januar
-26. Mai
-
 1999 B
+24. Oktober
 1991
+11. Juli
+2006 B
+11. Januar
 1994
+7. Juli
 2000
+1. März
 1995 B
-1987
-2001 B
-1987 B
+22. September 1987
+14. Dezember 2001 B
+22. September 1987 B
+21. Oktober
 1998 B
-1987
+22. September 1987
+24. Juli
+2006 B
+27. Oktober
+2006 B
+27. April
 2004 B
+13. Februar
 1987
-1988
+8. November 1988
+30. Oktober
 1990 B
-1990
+25. September 1990
+17. Februar
+2005 B
+23. Juni
 1992 B
+25. Januar
 1990 B
-1987
-1987
+22. September 1987
+22. September 1987
+7. September 2006 B
+17. Januar
 2003 B
+26. Mai
 1993 B
 
 1. Januar
 1. Januar
+1. August
 11. Januar
 7. Juli
 1. März
@@ -718,11 +716,16 @@ Island
 1. Januar
 1. Januar
 1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
 17. Januar
 1. Januar
 
 2000
 1992
+2006
 1994
 2000
 1995
@@ -731,53 +734,38 @@ Island
 1988
 2000
 1988
+2008
+2007
 2006
 1988
 1989
 1992
 1992
+2007
 1993
 1991
 1988
 1988
+2008
 2003
 1995
 
-22. September
-23. Dezember
-22. September
-22. September
+22. September 1987
+23. Dezember 1997 B
+22. September 1987
+22. September 1987
 20. April
+1988
 20. April
+1988
 20. April
+1988
 24. Mai
-7. Juli
-15. Juli
-23. September
-17. Januar
-23. Juni
-5. Juli
-28. Februar
-22. Dezember
-28. Oktober
-
-1987
-1997 B
-1987
-1987
-1988
-1988
-1988
 1989
+7. Juli
 2000
-1988
-1997
-2000 B
-1986
-1993 B
-1995
-1987
-1987
+29. Juni
+2007
 
 1. Januar
 1. Januar
@@ -789,13 +777,6 @@ Island
 1. April
 1. Januar
 1. Januar
-1. Januar
-17. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
 
 1988
 1998
@@ -806,14 +787,12 @@ Island
 1988
 1989
 2002
-1990
-1998
-2000
-1988
-1995
-1997
-1988
-1988
+2009
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -826,9 +805,18 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Griechenland
+Guinea
+Haiti
+Indien
+Indonesien
+Iran
+Irland
+Island
 Israel
 Italien
 Japan
@@ -837,9 +825,13 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Kap Verde
 Kasachstan
+Katar
 Kenia
+Kirgisistan
 Kolumbien
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
@@ -860,193 +852,167 @@ Malta
 Marokko
 Mauretanien
 Mauritius
-Mazedonien
-Mexiko
-Moldau
-Mongolei
-Myanmar
-Namibia
-Neuseeland
-Niederlande
-Niger
-Nigeria
-Norwegen
 
+15. Juli
+1988
+23. September 1997
+17. Januar
+2000 B
+23. Juni
+1986
+5. Juli
+1993 B
+28. Februar
+1995
+22. Dezember 1987
+28. Oktober
+1987
 5. August
+1987
 31. Mai
+1989
 22. Juni
-30. September
+1987 B
+30. September 2002 B
 10. Juni
+1985 U
 27. Juni
+2002 B
 16. Mai
-14. Dezember
+1988 B
+14. Dezember 1987
+19. Mai
+2008
 26. März
+2004 B
+28. September 2004 B
 29. Juli
-21. Oktober
-10. November
-27. November
-29. September
-3. November
-27. November
-12. Dezember
+1988 B
 4. Januar
+2007 B
+21. Oktober
+2002 B
+27. März
+2007 B
+10. November 1987
+27. November 1987
+29. September 1994 B
+3. November 1995 B
+27. November 2003 B
+12. Dezember 1985 U
+4. Januar
+1996 B
 3. Mai
+1996 B
 17. Mai
+1993 B
 20. Juni
+1994 B
 11. Juli
-22. Dezember
+1988
+22. Dezember 1987
 25. Oktober
-15. Dezember
+1988 B
+15. Dezember 1987 B
 7. Juli
+2000
 15. Juni
-20. Dezember
+1994 B
+20. Dezember 1989 B
 27. Februar
+1992
 3. April
+2001 B
 10. Juni
-31. März
-6. September
-10. Juni
-30. September
-5. Dezember
-5. Mai
-22. September
-22. September
-16. März
-15. März
-27. August
+1985 U
+
+1. Januar
+1990
+1. Januar
+1998
+17. Januar
+2000
+1. Januar
+1988
+1. Januar
+1995
+1. Januar
+1997
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
+1991
+1. Januar
+1988
+1. Januar
+2003
+1. Januar
+1988
+1. Januar
+2003
+1. Juli
+1989
+1. Januar
+1988
+1. Januar
+2010
+1. Januar
+2006
+1. Januar
+2006
+1. Juli
+1989
+1. Januar
+2009
+21. Oktober
+2002
+1. Januar
+2009
+1. Januar
+1988
+1. Januar
+1988
+29. September 1994
+1. Januar
+1997
+1. Januar
+2005
+1. Januar
+1988
+1. Januar
+1998
+3. Mai
+1996
+1. Januar
+1995
+1. Januar
+1995
+11. Juli
+1988
+1. Januar
+1988
+1. April
+1989
+1. Januar
+1988
+1. Januar
+2002
+1. Januar
+1995
+1. Januar
+1990
+1. Juli
+1992
+1. Januar
+2003
+1. Januar
+1988
 
 14
-
-In-Kraft-Treten
-
-1987
-1989
-1987 B
-2002 B
-1985 U
-2002 B
-1988 B
-1987
-2004 B
-1988 B
-2002 B
-1987
-1987
-1994 B
-1995 B
-2003 B
-1985 U
-1996 B
-1996 B
-1993 B
-1994 B
-1988
-1987
-1988 B
-1987 B
-2000
-1994 B
-1989 B
-1992
-2001 B
-1985 U
-1995 B
-1991 B
-2004 B
-1991 B
-1994 B
-2004 B
-1987 B
-1987
-1990 B
-1988
-1987
-
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Juli
-1. Januar
-1. Januar
-1. Juli
-21. Oktober
-1. Januar
-1. Januar
-29. September
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-3. Mai
-1. Januar
-1. Januar
-11. Juli
-1. Januar
-1. April
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Juli
-1. Januar
-1. Januar
-31. März
-14. Februar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Juli
-15. März
-1. Januar
-
-1988
-1991
-1988
-2003
-1988
-2003
-1989
-1988
-2006
-1989
-2002
-1988
-1988
-1994
-1997
-2005
-1988
-1998
-1996
-1995
-1995
-1988
-1988
-1989
-1988
-2002
-1995
-1990
-1992
-2003
-1988
-1995
-1992
-2006
-1993
-1995
-2006
-1988
-1988
-1991
-1988
-1988
 
 0.632.11
 
@@ -1058,12 +1024,27 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Mazedonien
+Mexiko
+Moldau
+Mongolei
+Montenegro
+Myanmar
+Namibia
+Nepal
+Neuseeland
+Niederlande
+Niger
+Nigeria
+Norwegen
 Österreich
 Pakistan
 Panama
+Paraguay
 Peru
 Philippinen
 Polen
@@ -1078,6 +1059,7 @@ Schweiz
 Senegal
 Serbien und Montenegro
 Simbabwe
+Singapur
 Slowakei
 Slowenien
 Spanien
@@ -1085,6 +1067,170 @@ Sri Lanka
 Sudan
 Südafrika
 Swasiland
+Syrien
+Tadschikistan
+Tansania
+
+31. März
+1995 B
+6. September 1991 B
+10. Juni
+2004 B
+30. September 1991 B
+23. März
+2007 B
+5. Dezember 1994 B
+5. Mai
+2004 B
+25. August
+2006 B
+22. September 1987 B
+22. September 1987
+16. März
+1990 B
+15. März
+1988
+27. August
+1987
+22. September 1987
+22. September 1987
+24. August
+1998 B
+12. Januar
+2007 B
+9. Juli
+1998 B
+28. Juni
+2001
+12. September 1995 B
+4. November 1987
+27. Juli
+1992 B
+5. Dezember 1996 B
+18. Juni
+1996
+22. Dezember 1986 U
+10. März
+1988
+22. September 1987
+22. September 1987
+21. September 1989 B
+9. Januar
+2002 B
+5. November 1986 U
+30. November 2005 B
+7. Juni
+1993 B
+23. November 1992 B
+28. September 1987
+3. Mai
+1988
+10. Dezember 1993 B
+25. November 1987
+26. November 1985 U
+12. November 2007 B
+6. Juli
+2005 B
+24. Januar
+2008 B
+
+31. März
+1995
+14. Februar
+1992
+1. Januar
+2006
+1. Januar
+1993
+23. März
+2007
+1. Januar
+1995
+1. Januar
+2006
+28. Juli
+2006
+1. Januar
+1988
+1. Januar
+1988
+1. Juli
+1991
+15. März
+1988
+1. Januar
+1988
+1. Januar
+1988
+1. Juli
+1988
+1. Januar
+2000
+1. Januar
+2009
+1. Januar
+2000
+28. Juni
+2001
+1. Januar
+1996
+1. Januar
+1988
+1. Januar
+1993
+1. Januar
+1997
+1. Januar
+1997
+1. Januar
+1988
+1. Januar
+1990
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
+1991
+1. Juli
+2002
+1. Januar
+1988
+1. Januar
+2006
+7. Juni
+1993
+23. November 1992
+1. Januar
+1988
+1. Januar
+1989
+10. Dezember 1993
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
+2009
+1. Januar
+2007
+1. Januar
+2008
+15
+
+0.632.11
+
+Zolltarife
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
 Thailand
 Togo
 Tschad
@@ -1102,218 +1248,79 @@ Vereinigtes Königreich
 Guernsey
 Insel Man
 Jersey
-
-22. September
-22. September
-24. August
-9. Juli
-28. Juni
-12. September
-4. November
-27. Juli
-5. Dezember
-18. Juni
-22. Dezember
-10. März
-22. September
-22. September
-21. September
-9. Januar
-5. November
-7. Juni
-23. November
-28. September
-3. Mai
-10. Dezember
-25. November
-26. November
-16. Dezember
-12. Februar
-5. September
-16. November
-28. Oktober
-15. Dezember
-11. Juli
-26. August
-27. August
-17. November
-23. Oktober
-27. Juni
-31. Oktober
-22. September
-22. September
-22. September
-22. September
-
-In-Kraft-Treten
-
-1987
-1987
-1998 B
-1998 B
-2001
-1995 B
-1987
-1992 B
-1996 B
-1996
-1986 U
-1988
-1987
-1987
-1989 B
-2002 B
-1986 U
-1993 B
-1992 B
-1987
-1988
-1993 B
-1987
-1985 U
-1991 B
-1990 B
-1990 B
-1993 B
-1987
-1988 B
-1989 B
-2002 B
-1990
-1998 B
-1998 B
-2002 B
-1988 B
-1987
-1987
-1987
-1987
-
-1. Januar
-1. Juli
-1. Januar
-1. Januar
-28. Juni
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Juli
-1. Januar
-7. Juni
-23. November
-1. Januar
-1. Januar
-10. Dezember
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-16. November
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-2. November
-1. Juli
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-
-1988
-1988
-2000
-2000
-2001
-1996
-1988
-1993
-1997
-1997
-1988
-1990
-1988
-1988
-1991
-2002
-1988
-1993
-1992
-1988
-1989
-1993
-1988
-1988
-1993
-1991
-1992
-1993
-1989
-1989
-1991
-2004
-1991
-2000
-1998
-2002
-1989
-1988
-1988
-1988
-1988
-
-15
-
-0.632.11
-
-Zolltarife
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+16. Dezember 1991 B
+12. Februar
+1990 B
+5. September 1990 B
+16. November 1993 B
+28. Oktober
+1987
+15. Dezember 1988 B
+11. Juli
+1989 B
+26. August
+2002 B
+27. August
+1990
+17. November 1998 B
+23. Oktober
+1998 B
+27. Juni
+2002 B
+31. Oktober
+1988 B
+22. September 1987
+22. September 1987
+22. September 1987
+22. September 1987
 26. März
+1998 B
 11. Juni
+1998 B
 21. März
-
-*
-
-16
-
-In-Kraft-Treten
-
-1998 B
-1998 B
 1994 B
 
 1. Januar
-18. Mai
-21. März
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der
-französische Text kann bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
-
+1993
+1. Januar
+1991
+1. Januar
+1992
+16. November 1993
+1. Januar
+1989
+1. Januar
+1989
+1. Januar
+1991
+1. Januar
+2004
+1. Januar
+1991
+1. Januar
 2000
+2. November 1998
+1. Juli
+2002
+1. Januar
+1989
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
+2000
+18. Mai
 1998
+21. März
 1994
+
+16
