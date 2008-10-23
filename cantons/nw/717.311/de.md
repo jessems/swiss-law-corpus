@@ -1,17 +1,16 @@
 ---
 jurisdiction: "NW"
 number: "717.311"
-title: "Gebührentarif des Laboratoriums der Urkantone für die Kunden des Veterinäramtes der Urkantone"
+title: "Gebührentarif für die Kunden des Veterinäramtes der Urkantone"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/68672/de"
+version: "2008-10-24"
+source: "https://www.lexfind.ch/tolv/68673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13403"
 format: "pdf"
 ---
 
-717.311 Gebührentarif des Laboratoriums der Urkantone für die Kunden des
-Veterinäramtes der Urkantone
-vom 01. November 2007 1
+717.311 Gebührentarif für die Kunden des Veterinäramtes der Urkantone
+vom 24. Oktober 2008 1
 I.
 
 ALLGEMEINES
@@ -37,7 +36,7 @@ Veterinäramt etc.) und Extern (Inspektionen, Kontrollen, Probeentnahmen, Aussen
 
 –
 
-Gebühren ergeben sich aus den Aufwandpunkten multipliziert mit dem Kostenfaktor zuzüglich allfälligen
+Gebühren ergeben sich aus den Aufwandpunkten multipliziert mit dem Kostenfaktor zuzüglich allfälliger
 Laborkosten.
 
 2.
@@ -46,13 +45,13 @@ Kostenfaktor
 
 Gemäss Artikel 5 Konkordat 2 setzt die Aufsichtskommission den Kostenfaktor fest.
 Es gelten die folgenden Kostenfaktoren:
-Kostenfaktor "Administration"
+Kostenfaktor ‚Administration’
 
 KFAdmin
 
 = 1.5
 
-Kostenfaktor "Extern"
+Kostenfaktor ,Extern’
 
 KFExtern
 
@@ -63,13 +62,13 @@ Stundenlohn Admin
 
 = Fr. 90.–/Std.
 
-(= Fr. 1.5 x Aufwandpunkt)
+( = Fr. 1.5 x Aufwandpunkt)
 
 Stundenlohn Extern
 
 = Fr. 132.–/Std.
 
-(= Fr. 2.2 x Aufwandpunkt)
+( = Fr. 2.2 x Aufwandpunkt)
 
 3.
 
@@ -86,7 +85,7 @@ Volltarif
 
 Auto:
 
-Fr. –.70/km
+Fr. –.75/km
 
 –
 
@@ -98,7 +97,7 @@ Fr. 5.–
 
 Mittag-/bzw. Nachtessen
 
-Fr. 20.–
+Fr. 25.–
 
 –
 
@@ -127,26 +126,12 @@ Fr. –.30
 4.
 
 Zahlungsbedingungen
+1 Zahlungen sind 30 Tage nach Rechnungsstellung fällig.
+2 Die erste Mahnung erfolgt 60 Tage nach Rechnungsstellung.
 
-–
-
-Zahlungen sind 30 Tage nach Rechnungsstellung fällig.
-
-–
-
-Die erste Mahnung erfolgt 60 Tage nach Rechnungsstellung.
-
-–
-
-Die zweite Mahnung erfolgt 90 Tage nach Rechnungsstellung mit einer zusätzlichen Mahngebühr von Fr. 10.–.
-
-–
-
-Die dritte Mahnung erfolgt 120 Tage nach Rechnungsstellung mit einer zusätzlichen Mahngebühr von Fr. 20.–.
-
-–
-
-Skontoabzüge sind nicht gestattet und werden nachbelastet.
+3 Die zweite Mahnung erfolgt 90 Tage nach Rechnungsstellung mit einer zusätzlichen Mahngebühr von Fr. 10.–.
+4 Die dritte Mahnung erfolgt 120 Tage nach Rechnungsstellung mit einer zusätzlichen Mahngebühr von Fr. 20.–.
+5 Skontoabzüge sind nicht gestattet und werden nachbelastet.
 
 5.
 
@@ -235,7 +220,8 @@ Zeitaufwand nach 15 min, je Minute
 
 1 AP
 
-(KFAdmin) (mind. 40 AP)
+(KFAdmin)
+(mind. 40 AP)
 
 Standardbewilligung:
 –
@@ -277,8 +263,7 @@ Verwaltungsaufwand
 
 –
 
-Erlass von Verfügungen nach
-Zeitaufwand
+Erlass von Verfügungen nach Zeitaufwand
 
 X AP
 
@@ -286,9 +271,8 @@ X AP
 
 –
 
-Beweisabnahmen und
-Beweismassnahmen nach
-Zeitaufwand X AP
+Beweisabnahmen und Beweismassnahmen
+nach Zeitaufwand X AP
 
 X AP
 
@@ -302,13 +286,14 @@ Fr. 10.– bis 40.–
 
 –
 
-Telefonate inkl. Aktennotiz nach
-Zeitaufwand
+Telefonate inkl. Aktennotiz nach Zeitaufwand X AP
+
+(KFAdmin)
 
 –
 
-Ausfertigung von Original
-(Verfügungen) je angefangene Seite
+Ausfertigung von Original (Verfügungen) je
+angefangene Seite
 
 Fr. 15.–
 
@@ -325,10 +310,6 @@ Expertisen
 nach Aufwand
 
 4.
-
-X AP
-
-(KFAdmin)
 
 Fleischhygiene, Gebühren der Schlachtbetriebe für Schlachttier- und Fleischuntersuchungen der
 Fleischkontrolleure, Feststellung des Schlachtgewichts
@@ -463,10 +444,11 @@ Ziegen, Schweine)
 
 100.–
 
-5.12
 5.20
 
 Umsatzgebühren
+
+Fr.
 
 5.21
 
@@ -485,6 +467,8 @@ Für Fohlen bis ein Jahr, je Tier
 Für Rinder über 3 Monate, je Tier
 
 2.–
+
+5.12
 
 5.24
 
@@ -513,6 +497,29 @@ oder des SVV
 
 Amtstierärztliche Kontrolle (Blaue Kontrolle)
 
+6.10
+
+Grundgebühren
+
+Fr.
+
+6.11
+
+Nachkontrolle (Vollkontrolle) mit grösseren Mängeln
+
+335.–
+
+6.12
+
+Teilkontrolle mit grösseren Mängeln
+
+236.–
+
+Die Erstkontrolle ist kostenlos, wenn keine gravierenden Mängel festgestellt werden.
+7.
+
+Gebühren für Kontrolltierarzt
+
 7.10
 
 Grundgebühren
@@ -521,21 +528,14 @@ Fr.
 
 7.11
 
-Nachkontrolle (Vollkontrolle) mit grösseren Mängeln
+Applikation und Administration einer Impfung
 
-335.–
+4.–
 
-7.12
-
-Teilkontrolle mit grösseren Mängeln
-
-236.–
-
-Die Erstkontrolle ist kostenlos, wenn keine gravierenden Mängel festgestellt werden.
 Endnoten
 1
 
-A 2007, 1799
+A 2008, 2497
 
 2
 
