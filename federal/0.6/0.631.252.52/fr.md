@@ -4,8 +4,8 @@ sr: "0.631.252.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083"
 title: "Convention douanière du 18 mai 1956 relative à l'importation temporaire de véhicules routiers commerciaux (avec protocole de signature)"
 lang: "fr"
-version: "1960-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083/19601005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1039_1087_1083-19601005-fr-pdf-a.pdf"
+version: "2008-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083/20081024/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1039_1087_1083-20081024-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 10 mars 19601
 Instrument de ratification déposé par la Suisse le 7 juillet 1960
 Entrée en vigueur pour la Suisse le 5 octobre 1960
 
-(Etat le 10 août 2004)
+(Etat le 8
+
+octobre 2013)
 
 Les Parties contractantes,
 Désireuses de faciliter les transports routiers internationaux,
@@ -56,8 +58,8 @@ RO 1960 1085
 2
 RS 0.631.251.4
 3
-Nouvelle teneur selon la modification approuvée par le CF le 20 janv. 1993,
-en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
+Nouvelle teneur selon la mod. approuvée par le CF le 20 janv. 1993, en vigueur depuis
+le 30 oct. 1992 (RO 1993 1183).
 
 1
 
@@ -88,17 +90,18 @@ h.7 Par «association garante», une association agréée par les autorités dou
 i.8
 
 Par «organisation internationale», une organisation à laquelle sont affiliées
-des associations nationales qui sont habilitées à émettre et à garantir des titres d’importation temporaire;
+des associations nationales qui sont habilitées à émettre et à garantir des
+titres d’importation temporaire;
 
 j.9
 
 Par «Partie contractante», un pays ou une organisation d’intégration économique régionale, partie à la présente Convention;
 
 k.10 Par «organisation d’intégration économique régionale», une organisation
-instituée et composée par des pays visés au paragraphe 1 de l’article 33 de la
-présente Convention et ayant compétence pour adopter sa propre législation
-qui est obligatoire pour ses Etats membres dans les matières couvertes par la
-présente Convention et pour décider, selon ses procédures internes, d’adhérer à la présente Convention.
+instituée et composée par des pays visés au par. 1 de l’art. 33 de la présente
+Convention et ayant compétence pour adopter sa propre législation qui est
+obligatoire pour ses Etats membres dans les matières couvertes par la présente Convention et pour décider, selon ses procédures internes, d’adhérer à
+la présente Convention.
 
 4
 
@@ -112,7 +115,8 @@ présente Convention et pour décider, selon ses procédures internes, d’adhé
 2
 
 Nouveau terme selon la modification approuvée par le CF le 20 janv. 1993,
-en vigueur depuis le 30 oct. 1992 (RO 1993 1183). Il a été tenu compte de cette modification dans tout le présent texte.
+en vigueur depuis le 30 oct. 1992 (RO 1993 1183). Il a été tenu compte de cette
+modification dans tout le présent texte.
 Nouvelle teneur selon la modification approuvée par le CF le 20 janv. 1993,
 en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
 Introduit par la modification approuvée par le CF le 20 janv. 1993,
@@ -144,9 +148,9 @@ entreprises exerçant leur activité à partir de ce territoire.
 2 Les Parties contractantes pourront, dans les conditions fixées dans la présente Con-
 
 vention, prescrire que ces véhicules soient placés sous le couvert d’un titre d’importation temporaire garantissant le paiement des droits et taxes à l’importation ou
-d’une somme équivalente, sous réserve des dispositions spéciales du paragraphe 4
-de l’article 27, en cas de non-réexportation dans les délais impartis du véhicule
-couvert par le titre en question.11
+d’une somme équivalente, sous réserve des dispositions spéciales du par. 4 de
+l’art. 27, en cas de non-réexportation dans les délais impartis du véhicule couvert par
+le titre en question.11
 3 Les véhicules importés pour être loués après importation ne bénéficieront pas de la
 
 présente Convention.
@@ -224,7 +228,7 @@ toires, l’association qui délivre le titre en fera mention sur la couverture 
 d’entrée du carnet.
 3 Les titres d’importation temporaire valables exclusivement pour le territoire d’une
 
-seule Partie contractante pourront être conformes au modèle figurant à l’annexe
+seule Partie contractante pourront être conformes au modèle figurant à l’an-
 
 4
 
@@ -232,12 +236,13 @@ Importation temporaire des véhicules routiers commerciaux
 
 0.631.252.52
 
-2 . . .12 de la présente Convention. Il sera loisible aux Parties contractantes d’utiliser
-également d’autres documents, conformément à leur législation ou à leur réglementation.
+nexe 2 . . .12 de la présente Convention. Il sera loisible aux Parties contractantes
+d’utiliser également d’autres documents, conformément à leur législation ou à leur
+réglementation.
 4 La durée de validité des titres d’importation temporaire autres que ceux délivrés,
 
-conformément à l’article 7, par des associations autorisées sera fixée par chaque
-Partie contractante suivant sa législation ou sa réglementation.
+conformément à l’art. 7, par des associations autorisées sera fixée par chaque Partie
+contractante suivant sa législation ou sa réglementation.
 5 Chacune des Parties contractantes transmettra aux autres Parties contractantes, sur
 
 leur demande, les modèles de titres d’importation temporaire valables sur son territoire, autres que ceux figurant aux annexes à la présente Convention.
@@ -288,10 +293,10 @@ en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
 Régime général
 
 Art. 11
-Toutes modifications aux indications portées sur des16 titres d’importation temporaire par l’association émettrice seront dûment approuvées par cette association ou
-par l’association garante. Aucune modification ne sera permise après prise en charge
-des titres par les autorités douanières du pays d’importation sans l’assentiment de
-ces autorités.
+Toutes modifications aux indications portées sur des16 titres d’importation temporaire par l’association émettrice seront dûment approuvées par cette association ou par
+l’association garante. Aucune modification ne sera permise après prise en charge des
+titres par les autorités douanières du pays d’importation sans l’assentiment de ces
+autorités.
 
 Chapitre V
 Conditions de l’importation temporaire
@@ -340,10 +345,10 @@ Importation temporaire des véhicules routiers commerciaux
 véhicule une fois achevées les opérations de transport pour lesquelles il avait été
 temporairement importé.
 Art. 14
-1 Nonobstant l’obligation de réexportation prévue à l’article 13, la réexportation, en
-cas d’accident dûment établi, des véhicules gravement endommagés ne sera pas
-exigée, pourvu qu’ils soient, suivant ce que les autorités douanières exigent,
+1 Nonobstant l’obligation de réexportation prévue à l’art. 13, la réexportation, en cas
 
+d’accident dûment établi, des véhicules gravement endommagés ne sera pas exigée,
+pourvu qu’ils soient, suivant ce que les autorités douanières exigent,
 a.
 
 Soumis aux droits et taxes à l’importation dus en l’espèce; ou
@@ -404,7 +409,7 @@ Art. 17
 Lorsqu’il sera fait usage d’un titre d’importation temporaire comportant des volets
 détachables à chaque passage, chaque constatation d’entrée comportera prise en
 charge du titre par la douane et chaque constatation de sortie ultérieure entraînera
-décharge définitive de ce titre, sous réserve des dispositions de l’article 18.
+décharge définitive de ce titre, sous réserve des dispositions de l’art. 18.
 Art. 18
 Lorsque les autorités douanières d’un pays auront déchargé définitivement et sans
 réserve un titre d’importation temporaire, elles ne pourront plus réclamer à l’association garante le paiement des droits et taxes à l’importation à moins que le certificat de décharge n’ait été obtenu abusivement ou frauduleusement.
@@ -472,7 +477,7 @@ Art. 24
 
 rités douanières du pays d’importation accepteront (avant ou après péremption du
 titre), comme justification de la réexportation du véhicule ou des pièces détachées, la
-présentation d’un certificat conforme au modèle figurant à l’annexe 423 de la pré21
+présentation d’un certificat conforme au modèle figurant à l’annexe 423 de la présen21
 22
 23
 
@@ -489,7 +494,7 @@ en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
 
 Régime général
 
-sente Convention, délivré par une autorité officielle (consul, douane, police, maire
+te Convention, délivré par une autorité officielle (consul, douane, police, maire
 huissier, etc.), et attestant que le véhicule ou les pièces détachées précités ont été
 présentés à ladite autorité et se trouvent hors du pays d’importation. En lieu et place,
 elles accepteront toute autre justification valable établissant que le véhicule ou les
@@ -552,8 +557,7 @@ Importation temporaire des véhicules routiers commerciaux
 jugées satisfaisantes. Si le titre n’est pas périmé, son dépôt pourra être exigé par les
 autorités douanières.
 Art. 25
-Dans les cas visés à l’article 24, les autorités douanières se réservent le droit de
-percevoir une taxe de régularisation.
+Dans les cas visés à l’art. 24, les autorités douanières se réservent le droit de percevoir une taxe de régularisation.
 Art. 25bis 28
 Les autorités douanières compétentes renonceront à exiger le paiement des droits et
 taxes à l’importation lorsqu’il aura été justifié à leur satisfaction qu’un véhicule
@@ -665,8 +669,8 @@ Dispositions finales
 Art. 33
 1 Les pays membres de la Commission économique pour l’Europe et les pays admis
 
-à la Commission à titre consultatif conformément au paragraphe 8 du mandat de
-cette Commission peuvent devenir Parties contractantes à la présente Convention
+à la Commission à titre consultatif conformément au par. 8 du mandat de cette
+Commission peuvent devenir Parties contractantes à la présente Convention
 a.
 
 En la signant;
@@ -681,13 +685,14 @@ En y adhérant.
 
 2 Les pays susceptibles de participer à certains travaux de la Commission économi-
 
-que pour l’Europe en application du paragraphe 11 du mandat de cette Commission
-peuvent devenir Parties contractantes à la présente Convention en y adhérant après
-son entrée en vigueur.
+que pour l’Europe en application du par. 11 du mandat de cette Commission peuvent
+devenir Parties contractantes à la présente Convention en y adhérant après son entrée
+en vigueur.
 2bis Toute organisation d’intégration économique régionale pourra, conformément
-aux dispositions du paragraphe 1 du présent article, devenir Partie contractante à la
-présente Convention. Une telle organisation ayant adhéré à la présente Convention
-informera le Secrétaire général de l’Organisation des Nations Unies sur sa compé32
+aux dispositions du par. 1 du présent article, devenir Partie contractante à la présente
+Convention. Une telle organisation ayant adhéré à la présente Convention informera
+le Secrétaire général de l’Organisation des Nations Unies sur sa compétence ainsi
+32
 
 Introduit par la modification approuvée par le CF le 20 janv. 1993,
 en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
@@ -698,10 +703,11 @@ en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
 
 Régime général
 
-tence ainsi que sur tout changement ultérieur de cette compétence en relation avec
-les matières couvertes par la présente Convention. L’organisation et ses Etats membres pourront décider, sans dérogation des obligations découlant de la présente
-Convention, sur leurs responsabilités respectives pour l’accomplissement de leurs
-obligations en relation avec la présente Convention.33
+que sur tout changement ultérieur de cette compétence en relation avec les matières
+couvertes par la présente Convention. L’organisation et ses Etats membres pourront
+décider, sans dérogation des obligations découlant de la présente Convention, sur
+leurs responsabilités respectives pour l’accomplissement de leurs obligations en
+relation avec la présente Convention.33
 3 La Convention sera ouverte à la signature jusqu’au 31 août 1956 inclus. Après
 
 cette date, elle sera ouverte à l’adhésion.
@@ -711,8 +717,7 @@ Secrétaire général de l’Organisation des Nations Unies.
 Art. 34
 1 La présente Convention entrera en vigueur le quatre-vingt-dixième jour après que
 
-cinq des pays mentionnés au paragraphe 1 de l’article 33 l’auront signée sans réserve
-de ratification ou auront déposé leur instrument de ratification ou d’adhésion.
+cinq des pays mentionnés au par. 1 de l’art. 33 l’auront signée sans réserve de ratification ou auront déposé leur instrument de ratification ou d’adhésion.
 2 Pour chaque pays ou chaque organisation d’intégration économique régionale34 qui
 la ratifiera ou y adhérera après que cinq pays l’auront signée sans réserve de ratification ou auront déposé leur instrument de ratification ou d’adhésion, la présente
 Convention entrera en vigueur le quatre-vingt-dixième jour qui suivra le dépôt de
@@ -729,9 +734,10 @@ général en aura reçu notification.
 
 dénonciation prendra effet ne sera pas affectée par cette dénonciation et la garantie
 des associations restera effective. Les prolongations accordées dans les conditions
-prévues à l’article 21 de la présente Convention conserveront de même leur validité.
+prévues à l’art. 21 de la présente Convention conserveront de même leur validité.
 Art. 36
-La présente Convention cessera de produire ses effets si, après son entrée en vigueur, le nombre des Parties contractantes est inférieur à cinq pendant une période
+La présente Convention cessera de produire ses effets si, après son entrée en
+vigueur, le nombre des Parties contractantes est inférieur à cinq pendant une période
 quelconque de douze mois consécutifs.
 
 33
@@ -764,7 +770,7 @@ son entrée en vigueur.
 2 Tout pays qui aura fait, conformément au paragraphe précédent, une déclaration
 
 ayant pour effet de rendre la présente Convention applicable à un territoire qu’il
-représente sur le plan international pourra, conformément à l’article 35, dénoncer la
+représente sur le plan international pourra, conformément à l’art. 35, dénoncer la
 Convention en ce qui concerne ledit territoire.
 Art. 38
 1 Tout
@@ -786,13 +792,13 @@ précédent sera obligatoire pour les Parties contractantes en litige.
 Art. 39
 1 Chaque Partie contractante pourra, au moment où elle signera ou ratifiera la pré-
 
-sente Convention ou y adhérera, déclarer qu’elle ne se considère pas liée par l’article
-38 de la Convention. Les autres Parties contractantes ne seront pas liées par l’article
-38 envers toute Partie contractante qui aura formulé une telle réserve.
-2 Toute Partie contractante qui aura formulé une réserve conformément au paragra-
+sente Convention ou y adhérera, déclarer qu’elle ne se considère pas liée par l’art. 38
+de la Convention. Les autres Parties contractantes ne seront pas liées par l’art. 38
+envers toute Partie contractante qui aura formulé une telle réserve.
+2 Toute Partie contractante qui aura formulé une réserve conformément au par. 1
 
-phe 1 pourra à tout moment lever cette réserve par une notification adressée au
-Secrétaire général de l’Organisation des Nations Unies.
+pourra à tout moment lever cette réserve par une notification adressée au Secrétaire
+général de l’Organisation des Nations Unies.
 3 Aucune autre réserve à la présente Convention ne sera admise.
 
 Art. 40
@@ -806,8 +812,9 @@ Partie contractante pourra, par notification adressée au Secrétaire général 
 Régime général
 
 l’Organisation des Nations Unies, demander la convocation d’une conférence à
-l’effet de reviser la présente Convention. Le Secrétaire général notifiera cette demande à toutes les Parties contractantes et convoquera une conférence de révision si,
-dans un délai de quatre mois à dater de la notification adressée par lui, le tiers au
+l’effet de reviser la présente Convention. Le Secrétaire général notifiera cette
+demande à toutes les Parties contractantes et convoquera une conférence de révision
+si, dans un délai de quatre mois à dater de la notification adressée par lui, le tiers au
 moins des Parties contractantes lui signifient leur assentiment à cette demande.
 2 Si une conférence est convoquée conformément au paragraphe précédent, le Secré-
 
@@ -816,12 +823,13 @@ dans un délai de trois mois, les propositions qu’elles souhaiteraient voir ex
 par la conférence. Le Secrétaire général communiquera à toutes les Parties contractantes l’ordre du jour provisoire de la conférence, ainsi que le texte de ces propositions, trois mois au moins avant la date d’ouverture de la conférence.
 3 Le Secrétaire général invitera à toute conférence convoquée conformément au
 
-présent article tous les pays visés au paragraphe 1 de l’article 33, ainsi que les Parties contractantes visées aux paragraphes 2 et 2bis de l’article 33.36
+présent article tous les pays visés au par. 1 de l’art. 33, ainsi que les Parties contractantes visées aux par. 2 et 2bis de l’art. 33.36
 Art. 41
 1 Toute Partie contractante pourra proposer un ou plusieurs amendements à la pré-
 
 sente Convention. Le texte de tout projet d’amendement sera communiqué au Secrétaire général de l’Organisation des Nations Unies, qui le communiquera à toutes les
-Parties contractantes et le portera à la connaissance des autres pays visés au paragraphe 1 de l’article 33.
+Parties contractantes et le portera à la connaissance des autres pays visés au par. 1 de
+l’art. 33.
 2 Tout projet d’amendement qui aura été transmis conformément au paragraphe
 
 précédent sera réputé accepté si aucune Partie contractante ne formule d’objections
@@ -838,9 +846,9 @@ d’amendement. Si une objection a été formulée contre le projet d’amendeme
 l’amendement sera considéré comme n’ayant pas été accepté et sera sans aucun
 effet. En l’absence d’objection, l’amendement entrera en vigueur pour toutes les
 Parties contractantes trois mois après l’expiration du délai de six mois visé au paragraphe précédent.
-4 Indépendamment de la procédure d’amendement prévue aux paragraphes 1, 2 et 3
+4 Indépendamment de la procédure d’amendement prévue aux par. 1, 2 et 3 du
 
-du présent article, les annexes à la présente Convention peuvent être modifiées par
+présent article, les annexes à la présente Convention peuvent être modifiées par
 accord entre les administrations compétentes de toutes les Parties contractantes. Le
 
 36
@@ -860,45 +868,46 @@ Importation temporaire des véhicules routiers commerciaux
 Secrétaire général fixera la date d’entrée en vigueur des nouveaux textes résultant de
 telles modifications.
 Art. 42
-Outre les notifications prévues aux articles 40 et 41, le Secrétaire général de l’Organisation des Nations Unies notifiera aux pays visés au paragraphe 1 de l’article 33,
-ainsi qu’aux Parties contractantes visées aux paragraphes 2 et 2bis de l’article 33,38
+Outre les notifications prévues aux art. 40 et 41, le Secrétaire général de l’Organisation des Nations Unies notifiera aux pays visés au par. 1 de l’art. 33, ainsi qu’aux
+Parties contractantes visées aux par. 2 et 2bis de l’art. 33,38
 a.
 
-Les signatures, ratifications et adhésions en vertu de l’article 33;
+Les signatures, ratifications et adhésions en vertu de l’art. 33;
 
 a.bis 39 Toute information sur la compétence des organisations d’intégration économique régionale et sur tout changement ultérieur de cette compétence
-conformément au paragraphe 2bis de l’article 33;
+conformément au par. 2bis de l’art. 33;
 b.
 
-Les dates auxquelles la présente Convention entrera en vigueur conformément à l’article 34;
+Les dates auxquelles la présente Convention entrera en vigueur conformément à l’art. 34;
 
 c.
 
-Les dénonciations en vertu de l’article 35;
+Les dénonciations en vertu de l’art. 35;
 
 d.
 
-L’abrogation de la présente Convention conformément à l’article 36;
+L’abrogation de la présente Convention conformément à l’art. 36;
 
 e.
 
-Les notifications reçues conformément à l’article 37;
+Les notifications reçues conformément à l’art. 37;
 
 f.
 
-Les déclarations et notifications reçues conformément aux paragraphes 1 et
-2 de l’article 39;
+Les déclarations et notifications reçues conformément aux par. 1 et 2 de
+l’art. 39;
 
 g.
 
-L’entrée en vigueur de tout amendement conformément à l’article 41.
+L’entrée en vigueur de tout amendement conformément à l’art. 41.
 
 Art. 43
 Dès qu’un pays qui est Partie contractante à l’Accord relatif à l’application provisoire des Projets de Conventions internationales douanières sur le tourisme, sur les
 véhicules routiers commerciaux et sur le transport international des marchandises
 par la route, en date, à Genève, du 16 juin 1949, sera devenu Partie contractante à la
-présente Convention, il prendra les mesures prévues à l’article IV de cet Accord
-pour le dénoncer en ce qui concerne le Projet de Convention internationale douanière sur les véhicules routiers commerciaux.
+présente Convention, il prendra les mesures prévues à l’art. IV de cet Accord pour le
+dénoncer en ce qui concerne le Projet de Convention internationale douanière sur les
+véhicules routiers commerciaux.
 Art. 44
 Le Protocole de signature de la présente Convention aura les mêmes force, valeur et
 durée que la Convention elle-même dont il sera considéré comme faisant partie
@@ -922,7 +931,7 @@ Art. 45 40
 Après le 31 août 1956, l’original de la présente Convention sera déposé auprès du
 Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des
 copies certifiées conformes à chacun des pays et Parties contractantes visés aux
-paragraphes 1 à 2bis de l’article 33.
+par. 1 à 2bis de l’art. 33.
 En foi de quoi, les soussignés, à ce dûment autorisés, ont signé la présente Convention.
 Fait à Genève, le dix-huit mai mil neuf cent cinquante-six, en un seul exemplaire, en
 langues anglaise et française, les deux textes faisant également foi.
@@ -943,7 +952,7 @@ Annexe 1 41
 Carnet de passages en douane
 Toutes les mentions imprimées du carnet de passages en douanes sont rédigées en
 anglais et en français.
-Les dimensions sont de 21 × 29,7 cm.
+Les dimensions sont de 21  29,7 cm.
 L’association qui délivre le carnet doit faire figurer son nom sur chacun des volets et
 faire suivre ce nom des initiales de l’organisation internationale à laquelle elle est
 affiliée.
@@ -965,32 +974,124 @@ Annexe 2
 Triptyque
 Toutes les mentions imprimées du triptyque sont rédigées dans la langue nationale
 du pays d’importation; elles peuvent l’être, en outre, en une autre langue.
-Les dimensions sont de 13 × 29,5 cm.
+Les dimensions sont de 13  29,5 cm.
 
 20
 
+0.631.252.52
+
+Importation temporaire des véhicules routiers commerciaux
+
+1 Volet d’entrée
+
+Visas de passage
+
+3 Volet à conserver par le titulaire
+
+Ce volet doit être détaché et conservé par le bureau
+de douane d’entrée.
+
+Signatures et timbres à date des bureaux de douane
+de passage
+
+Ce volet doit être conservé par le titulaire après avoir été
+timbré et signé par les autorités douanières au moment (1°) de
+la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
+
+Triptyque no
 pour (pays de validité) ............................................................
 
+Sortie
+
+_______________________________________
+
+Triptyque no
+
 Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Immatriculé en .......................... sous le no ............................
+
+Entrée
+
+Sortie
 
 Châssis
 
+Entrée
+
+Sortie
+
 Moteur
-Sortie
-Sortie
-Sortie
-Sortie
 
-Entrée
-Entrée
-Entrée
 Entrée
 
 Sortie
 
-Sortie
+Immatriculé en .......................... sous le no ............................
 
 Entrée
+
+Sortie
+
+Châssis
+
+Entrée
+
+Sortie
+
+Moteur
+
+Entrée
+
+Sortie
+
+Valable jusqu’au ......................................................... inclus
+
+_______________________________________
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ........................................................... ) (en
+Résidence normale .......................................... ) lettres
+ou siège d’exploitation .................................... ) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
+
+)
+) Rayer
+) les mots
+) inutiles
+)
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -1003,83 +1104,23 @@ Couleur ..............................................................
 Garniture intérieure ...........................................
 Nombre de places ou charge utile .....................
 
-Sortie
-
-Sortie
-
-Entrée
-
-Immatriculé en .......................... sous le no ............................
-
-Sortie
-
-Entrée
-
-Sortie
-
-Sortie
-
-Entrée
-
-Entrée
-
-Sortie
-
-Entrée
-
-Entrée
-
-Sortie
-
-Entrée
-
-)
-) Rayer
-) les mots
-) inutiles
-)
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
+pour (pays de validité) ............................................................
+Valable jusqu’au ......................................................... inclus
 
 Garanti par ..............................................................................
 Délivré par ..............................................................................
 Titulaire ........................................................... ) (en
 Résidence normale .......................................... ) lettres
 ou siège d’exploitation .................................... ) majuscules)
-
-_______________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-_______________________________________
-
-Sortie
-
-Signatures et timbres à date des bureaux de douane
-de passage
-
-Ce volet doit être détaché et conservé par le bureau
-de douane d’entrée.
-
-Triptyque no
-
-Visas de passage
-
-1 Volet d’entrée
-
-Importation temporaire des véhicules routiers commerciaux
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
-
-Moteur
-
-Châssis
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -1088,55 +1129,11 @@ Numéro ..............................................................
 Nombre de cylindres .........................................
 Force en chevaux ..............................................
 
-Immatriculé en .......................... sous le no ............................
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale .......................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-________________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-________________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
 21
-
-Ce volet doit être conservé par le titulaire après avoir été
-timbré et signé par les autorités douanières au moment (1°) de
-la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
-
-3 Volet à conserver par le titulaire
 
 0.631.252.52
 
-Signature de l’agent de la douane:
-
-22
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ..........................................................................
-par le bureau de ......................................................................
-.................................................................................................
-Volet pris en charge sous le no ...............................................
-
-_______________________________________
+Régime général
 
 Pneumatiques de rechange .....................................................
 Appareil de radio (indiquer la marque) ..................................
@@ -1146,36 +1143,17 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule .................................................................
 
-0.631.252.52
+_______________________________________
 
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 2.
-
+Date d’entrée ..........................................................................
+par le bureau de ......................................................................
+.................................................................................................
+Volet pris en charge sous le no ...............................................
 Timbre
 du bureau
 de douane
 
-Date de réexportation définitive ...............................................
-par le bureau de ........................................................................
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-__________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ............................................................................
-par le bureau de ........................................................................
-...................................................................................................
-Volet pris en charge sous le no .................................................
-
-________________________________________
+Signature de l’agent de la douane:
 
 Carrosserie Type ou forme .....................................................
 Couleur ................................................................
@@ -1189,20 +1167,90 @@ Divers .........................................................................
 Poids net du véhicule, en kg .....................................................
 Valeur du véhicule ...................................................................
 
-Régime général
+________________________________________
 
-Signature du titulaire ..............................................................
+Date d’entrée ............................................................................
+par le bureau de ........................................................................
+...................................................................................................
+Volet pris en charge sous le no .................................................
+Timbre
+du bureau
+de douane
 
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+__________________________________________________
+Date de réexportation définitive ...............................................
+par le bureau de ........................................................................
+Timbre
+du bureau
+de douane
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+
+22
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 2.
+
+0.631.252.52
+
+Importation temporaire des véhicules routiers commerciaux
+
+Triptyque no
+
+2 Volet de sortie
+
+pour (pays de validité) ............................................................
+
+Ce volet doit être détaché et conservé par le bureau de
+douane de sortie pour être renvoyé au bureau de douane de
+première entrée.
+
+Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
+sur l’importation temporaire des véhicules à moteur dans le
+pays visité, sous la garantie de ..............................................
+(association garante), en vertu d’un engagement que cette
+association
+a
+pris
+envers
+........................................................... (autorités douanières).
+.................................................., le ................... 19...............
 Signature du Secrétaire
 de l’association garante ..........................................................
+Signature du titulaire ..............................................................
 
-.................................................., le ................... 19...............
+Triptyque no
+pour (pays de validité) ............................................................
+
+_______________________________________
+
+Valable jusqu’au ......................................................... inclus
+
+_______________________________________
+
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ........................................................... ) (en
+Résidence normale ........................................... ) lettres
+ou siège d’exploitation .................................... ) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
+
+Immatriculé en .......................... sous le no ............................
+Châssis
 
 Marque ...............................................................
 Numéro ..............................................................
@@ -1216,88 +1264,11 @@ Garniture intérieure ............................................
 Nombre de places ou charge utile .....................
 Moteur
 
-Châssis
-
-Immatriculé en .......................... sous le no ............................
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale ........................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-_______________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-_______________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
-Ce volet doit être détaché et conservé par le bureau de
-douane de sortie pour être renvoyé au bureau de douane de
-première entrée.
-
-pour (pays de validité) ............................................................
-
-Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
-sur l’importation temporaire des véhicules à moteur dans le
-pays visité, sous la garantie de ..............................................
-(association garante), en vertu d’un engagement que cette
-association
-a
-pris
-envers
-........................................................... (autorités douanières).
-
-2 Volet de sortie
-
-Triptyque no
-
-Importation temporaire des véhicules routiers commerciaux
-
 23
 
 0.631.252.52
 
-24
-
-0.631.252.52
-
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 3.
-
-Timbre
-du bureau
-de douane
-
-Date de réexportation définitive .............................................
-par le bureau de .......................................................................
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 3.
-_________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ...........................................................................
-par le bureau de .......................................................................
-..................................................................................................
-Volet pris en charge sous le no ...............................................
-
-________________________________________
+Régime général
 
 Pneumatiques de rechange ......................................................
 Appareil de radio (indiquer la marque) ..................................
@@ -1307,11 +1278,34 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule ..................................................................
 
-Régime général
+________________________________________
 
-Importation temporaire des véhicules routiers commerciaux
+Date d’entrée ...........................................................................
+par le bureau de .......................................................................
+..................................................................................................
+Volet pris en charge sous le no ...............................................
+Timbre
+du bureau
+de douane
 
-0.631.252.52
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 3.
+_________________________________________________
+Date de réexportation définitive .............................................
+par le bureau de .......................................................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 3.
+
+24
+
 Annexe 3 42
 
 Prolongation de la validité du carnet de passages en douane
@@ -1330,24 +1324,29 @@ cette demande se conforment à la procédure indiquée ci-après:
 a.
 
 Dès que le titulaire d’un carnet de passages en douane s’aperçoit qu’il est
-contraint de demander une prolongation du délai de validité de son document, il remet avec son carnet, à l’association garante, une demande de prolongation expliquant les circonstances qui l’ont obligé à formuler cette requête. A titre justificatif, il joint à la demande, selon le cas, un certificat
-médical, une attestation de l’atelier de réparation, ou toute autre pièce authentique établissant que la force majeure invoquée est réelle.
+contraint de demander une prolongation du délai de validité de son document, il remet avec son carnet, à l’association garante, une demande de prolongation expliquant les circonstances qui l’ont obligé à formuler cette
+requête. A titre justificatif, il joint à la demande, selon le cas, un certificat
+médical, une attestation de l’atelier de réparation, ou toute autre pièce
+authentique établissant que la force majeure invoquée est réelle.
 
 b.
 
 Si l’association garante estime que la demande de prolongation peut être
-présentée à la douane, elle imprime, au moyen d’un timbre humide, la formule visée au paragraphe 1 sur la couverture du carnet de passages en
-douane, à l’endroit spécialement réservé à cet effet.
+présentée à la douane, elle imprime, au moyen d’un timbre humide, la formule visée au par. 1 sur la couverture du carnet de passages en douane, à
+l’endroit spécialement réservé à cet effet.
 
 c.
 
 L’association garante indique, dans la partie gauche de la formule, jusqu’à
-quelle date (en lettres et en chiffres) la prolongation est sollicitée. Y sont apposés la signature du président de l’association ou de son délégué ainsi que
-le cachet officiel de l’association.
+quelle date (en lettres et en chiffres) la prolongation est sollicitée. Y sont
+apposés la signature du président de l’association ou de son délégué ainsi
+que le cachet officiel de l’association.
 
 d.
 
-La durée de prolongation ne doit pas excéder le délai raisonnablement nécessaire pour terminer le voyage, délai qui ne devrait normalement pas dépasser trois mois à compter de la date de péremption du carnet de passages
+La durée de prolongation ne doit pas excéder le délai raisonnablement
+nécessaire pour terminer le voyage, délai qui ne devrait normalement pas
+dépasser trois mois à compter de la date de péremption du carnet de passages
 en douane.
 
 e.
@@ -1364,6 +1363,11 @@ l’association garante, lui donne un numéro d’ordre ou d’enregistrement, f
 mention du lieu, de la date et de sa qualité. Il revêt ensuite la formule de sa
 signature ainsi que du cachet officiel de la douane.
 
+g.
+
+Le carnet de passages en douane est alors renvoyé à l’association garante qui
+le restitue à l’intéressé.
+
 Anciennement annexe 4.
 Nouvelle teneur selon la modification approuvée par le CF le 20 janv. 1993,
 en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
@@ -1371,12 +1375,9 @@ en vigueur depuis le 30 oct. 1992 (RO 1993 1183).
 25
 
 0.631.252.52
-g.
 
 Régime général
 
-Le carnet de passages en douane est alors renvoyé à l’association garante qui
-le restitue à l’intéressé.
 Pays ......................................................
 
 No ...........................................................
@@ -1424,14 +1425,14 @@ Importation temporaire des véhicules routiers commerciaux
 Annexe 4 44
 
 Modèle de certificat pour la régularisation
-des titres d'importation temporaire
+des titres d’importation temporaire
 non déchargés, détruits, perdus ou volés
 
 44
 
 Anciennement annexe 5. Nouvelle teneur selon la modification approuvée par le CF
 le 20 janv. 1993, en vigueur depuis le 30 oct. 1992 (RO 1993 1183). Le modèle publié au
-RO 1993 1183 n'est pas repris dans le présent recueil.
+RO 1993 1183 n’est pas repris dans le présent recueil.
 
 27
 
@@ -1467,7 +1468,7 @@ non-décharge des titres d’importation temporaire prévus par la Convention,
 b.
 
 Le transfert des devises lorsqu’il y a restitution de droits ou taxes d’entrée en
-conformité des dispositions de l’article 27 de la Convention; et
+conformité des dispositions de l’art. 27 de la Convention; et
 
 c.
 
@@ -1481,18 +1482,17 @@ langues anglaise et française, les deux textes faisant également foi.
 
 28
 
-0.631.252.52
-
 Importation temporaire des véhicules routiers commerciaux
 
-Champ d’application de la convention le 4 mai 2004
+0.631.252.52
+
+Champ d’application le 8 octobre 201345
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
-
-Entrée en vigueur
+Déclaration de
+succession (S)
 
 Afghanistan
 Algérie*
@@ -1507,7 +1507,6 @@ Cambodge
 Chine
 Hong Konga
 Chypre
-Communauté européenne
 Croatie
 Cuba
 Danemark
@@ -1517,24 +1516,22 @@ France
 Grèce
 Hongrie
 Irlande
+Italie
 Kirghizistan
 Lituanie
 Luxembourg
 Macédoine
+Moldova
+Monténégro
 Norvège
 Ouzbékistan
-Pays-Bas
+Pays-Basb
 Pologne
 Portugal
 Roumanie*
 Royaume-Uni
 Gibraltar
 Guernesey
-Ile de Man
-Jersey
-Serbie-et-Monténégro
-Sierra Leone
-Singapour
 
 19 décembre
 31 octobre
@@ -1582,7 +1579,6 @@ Singapour
 
 6 juin
 2 février
-1er février
 31 août
 16 septembre
 8 janvier
@@ -1592,10 +1588,13 @@ Singapour
 12 septembre
 23 juillet
 26 juillet
+29 mars
 2 avril
 3 janvier
 28 janvier
 20 décembre
+14 mai
+23 octobre
 11 juillet
 11 janvier
 27 juillet
@@ -1605,15 +1604,9 @@ Singapour
 30 juillet
 6 novembre
 30 juillet
-30 juillet
-30 juillet
-12 mars
-13 mars
-15 août
 
 1997
 1983 S
-1996 A
 1994 S
 1965 A
 1959 A
@@ -1623,10 +1616,13 @@ Singapour
 1961 A
 1957
 1967 A
+1962
 1998 A
 2003 A
 1964
 1999 S
+2013 A
+2006 S
 1966 A
 1999 A
 1960
@@ -1636,15 +1632,9 @@ Singapour
 1959
 1959
 1959
-1959
-1959
-2001 S
-1962 S
-1966 S
 
 1er juillet
 16 août
-1er mai
 8 octobre
 15 décembre
 8 avril
@@ -1654,10 +1644,13 @@ Singapour
 11 décembre
 8 avril
 24 octobre
+27 juin
 1er juillet
 3 avril
 27 avril
 17 novembre
+12 août
+3 juin
 9 octobre
 11 avril
 25 octobre
@@ -1667,15 +1660,9 @@ Singapour
 28 octobre
 4 février
 28 octobre
-28 octobre
-28 octobre
-27 avril
-27 avril
-9 août
 
 1997
 1960
-1996
 1991
 1965
 1959
@@ -1685,10 +1672,13 @@ Singapour
 1961
 1959
 1967
+1962
 1998
 2003
 1964
 1991
+2013
+2006
 1966
 1999
 1960
@@ -1698,11 +1688,15 @@ Singapour
 1959
 1960
 1959
-1959
-1959
-1992
-1961
-1965
+
+45
+
+Entrée en vigueur
+
+RO 1960 1087, 1975 472, 1983 519, 2004 3673, 2009 65, 2013 3529.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
 29
 
 0.631.252.52
@@ -1713,50 +1707,91 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Ile de Man
+Jersey
+Serbie
+Sierra Leone
+Singapour
 Slovénie
 Suède
 Suisse*
+Turquie
+Union européenne
 
+30 juillet
+30 juillet
+12 mars
+13 mars
+15 août
 3 novembre
 16 janvier
 7 juillet
+10 mai
+1er février
 
 *
 a
 
+b
+
 Entrée en vigueur
 
+1959
+1959
+2001 S
+1962 S
+1966 S
 1992 S
 1958
 1960
+2005 A
+1996 A
 
+28 octobre
+28 octobre
+27 avril
+27 avril
+9 août
 25 juin
 8 avril
 5 octobre
+8 août
+1er mai
 
+1959
+1959
+1992
+1961
+1965
 1991
 1959
 1960
+2005
+1996
 
 Réserves et déclarations, voir ci-après.
-Du 20 décembre 1960 au 30 juin 1997, la Convention était applicable à Hong Kong sur la
-base d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 20 déc. 1960 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Pour le Royaume en Europe.
 
 Réserves et déclarations
 Algérie
-L’Algérie ne se considère pas liée aux dispositions de l’article 38 de la convention.
+L’Algérie ne se considère pas liée aux dispositions de l’art. 38 de la convention.
 Roumanie
 La République socialiste de Roumanie ne se considère pas liée par les dispositions
-de l’article 38, paragraphes 2 et 3 de la convention, sa position étant qu’un différend
-touchant l’interprétation et l’application de la convention ne pourra être soumis à
-l’arbitrage qu’avec le consentement de toutes les parties en litige.
+de l’art. 38, par. 2 et 3 de la convention, sa position étant qu’un différend touchant
+l’interprétation et l’application de la convention ne pourra être soumis à l’arbitrage
+qu’avec le consentement de toutes les parties en litige.
 Suisse
-La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci sera liée à la Suisse par un traité d’union douanière45.
+La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci sera liée à la Suisse par un traité d’union douanière46.
 
-45
+46
 
 30
 

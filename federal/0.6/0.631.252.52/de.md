@@ -4,8 +4,8 @@ sr: "0.631.252.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083"
 title: "Zollabkommen vom 18. Mai 1956 über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge (mit Unterzeichnungsprotokoll)"
 lang: "de"
-version: "1960-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083/19601005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1039_1087_1083-19601005-de-pdf-a.pdf"
+version: "2008-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083/20081024/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1039_1087_1083-20081024-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. März 19602
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 1960
 In Kraft getreten für die Schweiz am 5. Oktober 1960
 
-(Stand am 10. August 2004)
+(Stand am 8. Oktober 2013)
 
 Die Vertragsparteien,
 in dem Wunsche, den internationalen Strassenverkehr zu erleichtern,
@@ -48,8 +48,7 @@ diesem eingeführt), mit ihren Ersatzteilen, ihrem normalen Zubehör und ihrer n
 
 AS 1960 1039; BBl 1960 I 705
 1
-Der französische Originaltext findet sich unter der gleichen Nummer
-in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1960 1037
 3
@@ -171,7 +170,7 @@ führten Fahrzeuges dienen sollen, werden frei von Eingangsabgaben und frei von
 11
 
 Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
-in Kraft getretenen And. (AS 1993 1183).
+in Kraft getretenen Änd. (AS 1993 1183).
 
 3
 
@@ -216,20 +215,16 @@ müssen dem Vordruck der Anlage 1 zu diesem Abkommen entsprechen.
 
 gültig ist, so muss der ausstellende Verband dies auf dem Umschlagblatt und auf den
 Eingangsabschnitten des Carnet vermerken.
-3 Ausweise für die vorübergehende Einfuhr, die nur für das Gebiet einer einzigen
-
-Vertragspartei gültig sind, können dem Vordruck der Anlage 212 zu diesem Ab12
 
 4
-
-Verweis gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
-in Kraft getretenen Änd. (AS 1993 1183).
 
 Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
 0.631.252.52
 
-kommen entsprechen. Die Vertragsparteien können aber auch andere Ausweise
+3 Ausweise für die vorübergehende Einfuhr, die nur für das Gebiet einer einzigen
+
+Vertragspartei gültig sind, können dem Vordruck der Anlage 212 zu diesem Abkommen entsprechen. Die Vertragsparteien können aber auch andere Ausweise
 entsprechend ihren Rechts- oder sonstigen Vorschriften verwenden.
 4 Die Gültigkeitsdauer der Ausweise für die vorübergehende Einfuhr, die nicht nach
 
@@ -265,16 +260,21 @@ Wert, deklariert werden; sie müssen beim Ausgang aus dem besuchten Land der
 Zollbehörde vorgeführt werden.
 5 Für Anhänger sind gesonderte Ausweise erforderlich.
 
-Art. 11
-Die Angaben des ausstellenden Verbandes in den Ausweisen für die vorübergehende
-Einfuhr dürfen nur mit Zustimmung des ausstellenden oder des haftenden Verbandes
-geändert werden. Nach Abfertigung durch die Zollbehörden des Einfuhrlandes
+12
+
+Verweis gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
+in Kraft getretenen Änd. (AS 1993 1183).
+
 5
 
 0.631.252.52
 
 Zollordnung im allgemeinen
 
+Art. 11
+Die Angaben des ausstellenden Verbandes in den Ausweisen für die vorübergehende
+Einfuhr dürfen nur mit Zustimmung des ausstellenden oder des haftenden Verbandes
+geändert werden. Nach Abfertigung durch die Zollbehörden des Einfuhrlandes
 dürfen Änderungen in den Ausweisen nur noch mit Zustimmung dieser Behörden
 vorgenommen werden.
 
@@ -308,17 +308,18 @@ gelegentlich geschieht.
 ist, darf im Einfuhrland an keine andere Person als den ursprünglichen Mieter neu
 vermietet und auch nicht untervermietet werden; die Zollbehörden der Vertragspartelen sind berechtigt zu verlangen, dass ein solches Fahrzeug wieder ausgeführt wird,
 wenn die Beförderung beendet ist, für die es vorübergehend eingeführt worden ist.
-Art. 14
-1 Ungeachtet der in Artikel 13 festgelegten Verpflichtung zur Wiederausfuhr ist im
 
-Falle eines gehörig nachgewiesenen Unfalles die Wiederausfuhr schwer beschädigter Fahrzeuge nicht erforderlich, wenn je nach Verlangen der Zollbehörden
 6
 
 Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
-a.
-
 0.631.252.52
+
+Art. 14
+1 Ungeachtet der in Artikel 13 festgelegten Verpflichtung zur Wiederausfuhr ist im
+
+Falle eines gehörig nachgewiesenen Unfalles die Wiederausfuhr schwer beschädigter Fahrzeuge nicht erforderlich, wenn je nach Verlangen der Zollbehörden
+a.
 
 die auf die Fahrzeuge entfallenden Eingangsabgaben entrichtet werden oder
 
@@ -358,9 +359,6 @@ gültig sind.
 Art. 16
 Werden Ausweise für die vorübergehende Einfuhr verwendet, die keine bei jedem
 Grenzübertritt abtrennbaren Abschnitte aufweisen, so haben die Bescheinigungen
-der Zollbeamten zwischen dem ersten Eingang und dem endgültigen Ausgang nur
-provisorischen Charakter. Ist die letzte Bescheinigung eine provisorische Ausgangsbescheinigung, so wird diese dennoch als Nachweis der Wiederausfuhr des vorüber-
-
 13
 14
 
@@ -375,7 +373,8 @@ in Kraft getretene Änd. (AS 1993 1183).
 
 Zollordnung im allgemeinen
 
-gehend eingeführten Fahrzeuges oder der vorübergehend eingeführten Ersatzteile
+der Zollbeamten zwischen dem ersten Eingang und dem endgültigen Ausgang nur
+provisorischen Charakter. Ist die letzte Bescheinigung eine provisorische Ausgangsbescheinigung, so wird diese dennoch als Nachweis der Wiederausfuhr des vorübergehend eingeführten Fahrzeuges oder der vorübergehend eingeführten Ersatzteile
 zugelassen.
 Art. 17
 Werden Ausweise für die vorübergehende Einfuhr verwendet, die für jeden Grenzübertritt einen abtrennbaren Abschnitt aufweisen, so stellt vorbehältlich der Bestimmungen des Artikels 18 jede Eingangsbescheinigung die Eingangsabfertigung
@@ -393,33 +392,30 @@ Kapitel VI
 Verlängerung der Gültigkeitsdauer und Erneuerung der Ausweise
 für die vorübergehende Einfuhr
 Art. 20 15
-Ist die Wiederausfuhr vorübergehend eingeführter Fahrzeuge innerhalb der festgesetzten Frist nicht nachgewiesen worden, so bleibt dieser Mangel unbeachtet, wenn
-die Fahrzeuge innerhalb von vierzehn Tagen nach Ablauf der für die vorübergehende Einfuhr eingeräumten Frist den Zollbehörden zur Wiederausfuhr vorgeführt
+Ist die Wiederausfuhr vorübergehend eingeführter Fahrzeuge innerhalb der festgesetzten Frist nicht nachgewiesen worden, so bleibt dieser Mangel unbeachtet,
+wenn die Fahrzeuge innerhalb von vierzehn Tagen nach Ablauf der für die vorübergehende Einfuhr eingeräumten Frist den Zollbehörden zur Wiederausfuhr vorgeführt
 werden und die Fristüberschreitung ausreichend begründet wird.
-Art. 21
-Jede Vertragspartei anerkennt Verlängerungen der Gültigkeitsdauer von Carnets de
-passages en douane, die von anderen Vertragsparteien nach dem in der Anlage 316
-zu diesem Abkommen festgelegten Verfahren gewährt worden sind, als gültig.
 
 15
-16
 
 8
 
 Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
-in Kraft getretenen Änd. (AS 1993 1183).
-Verweis gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
 in Kraft getretenen Änd. (AS 1993 1183).
 
 Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
 0.631.252.52
 
+Art. 21
+Jede Vertragspartei anerkennt Verlängerungen der Gültigkeitsdauer von Carnets de
+passages en douane, die von anderen Vertragsparteien nach dem in der Anlage 316
+zu diesem Abkommen festgelegten Verfahren gewährt worden sind, als gültig.
 Art. 22
-1 Anträge auf Verlängerung der Gültigkeitsdauer der Ausweise für die vorüberge-
+1 Anträge auf Verlängerung der Gültigkeitsdauer der Ausweise für die vorüber-
 
-hende Einfuhr sind vor Ablauf der Gültigkeitsdauer bei den zuständigen Zollbehörden zu stellen, wenn dies nicht infolge höherer Gewalt unmöglich ist. Ist der Ausweis für die vorübergehende Einfuhr von einem ermächtigten Verband ausgegeben
-worden, so ist der Antrag auf Verlängerung der Gültigkeitsdauer vom haftenden
+gehende Einfuhr sind vor Ablauf der Gültigkeitsdauer bei den zuständigen Zollbehörden zu stellen, wenn dies nicht infolge höherer Gewalt unmöglich ist. Ist der
+Ausweis für die vorübergehende Einfuhr von einem ermächtigten Verband ausgegeben worden, so ist der Antrag auf Verlängerung der Gültigkeitsdauer vom haftenden
 Verband zu stellen.
 2 Die Wiederausfuhrfrist für vorübergehend eingeführte Fahrzeuge oder Ersatzteile
 
@@ -446,15 +442,12 @@ worden, so anerkennen die Zollbehörden des Einfuhrlandes (vor oder nach Ablauf
 der Gültigkeitsdauer der Ausweise) als Nachweis der Wiederausfuhr des Fahrzeuges
 oder der Ersatzteile eine Bescheinigung nach dem Vordruck der Anlage 418 zu
 diesem Abkommen, die von einer amtlichen Stelle (Konsul, Zollstelle, Polizei,
-Bürgermeister, Gerichtsbeamter und dergleichen) ausgestellt und in der bescheinigt
-ist, dass das betreffende Fahrzeug oder die betreffenden Ersatzteile dieser Stelle
-vorgeführt worden sind und sich ausserhalb des Einfuhrlandes befinden. Stattdessen
-werden sie auch einen anderen gültigen schriftlichen Nachweis, dass sich das Fahrzeug oder die Ersatzteile ausserhalb des Einfuhrlandes befinden, annehmen. Wenn
-es sich um andere Zollpapiere als Carnets de passages en douane handelt, die noch
-nicht abgelaufen sind, so ist das Zollpapier gleichzeitig mit diesem schriftlichen
+16
 17
 18
 
+Verweis gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
+in Kraft getretenen Änd. (AS 1993 1183).
 Eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
 in Kraft getretene Änd. (AS 1993 1183).
 Verweis gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
@@ -466,17 +459,23 @@ in Kraft getretenen Änd. (AS 1993 1183).
 
 Zollordnung im allgemeinen
 
+Bürgermeister, Gerichtsbeamter und dergleichen) ausgestellt und in der bescheinigt
+ist, dass das betreffende Fahrzeug oder die betreffenden Ersatzteile dieser Stelle
+vorgeführt worden sind und sich ausserhalb des Einfuhrlandes befinden. Stattdessen
+werden sie auch einen anderen gültigen schriftlichen Nachweis, dass sich das Fahrzeug oder die Ersatzteile ausserhalb des Einfuhrlandes befinden, annehmen. Wenn
+es sich um andere Zollpapiere als Carnets de passages en douane handelt, die noch
+nicht abgelaufen sind, so ist das Zollpapier gleichzeitig mit diesem schriftlichen
 Nachweis vorzulegen. Bei Carnets werden die Zollbehörden die Bescheinigungen,
 die von den Zollbehörden der später besuchten Länder abgegeben worden sind, als
 Nachweis der Wiederausfuhr der Fahrzeuge oder Ersatzteile annehmen.19
 2 Bei Vernichtung, Verlust oder Diebstahl von Ausweisen für die vorübergehende
 
 Einfuhr, die nicht ordnungsgemäss erledigt worden sind, sich aber auf wieder ausgeführte Fahrzeuge oder Ersatzteile beziehen, anerkennen die Zollbehörden des Einfuhrlandes als Nachweis der Wiederausfuhr eine Bescheinigung nach dem Vordruck
-der Anlage 420 zu diesem Abkommen, die von einer amtlichen Stelle (Konsul,
-Zollstelle, Polizei, Bürgermeister, Gerichtsbeamter und dergleichen) ausgestellt und
-in der bescheinigt ist, dass das betreffende Fahrzeug oder die betreffenden Ersatzteile dieser Stelle vorgeführt worden sind und dass sie sich nach Ablauf der Gültigkeitsdauer der Ausweise ausserhalb des Einfuhrlandes befinden. Stattdessen werden
-sie auch einen anderen wohlbegründeten schriftlichen Nachweis, dass sich das
-Fahrzeug oder die Ersatzteile ausserhalb des Einfuhrlandes befinden, annehmen.21
+der Anlage 420 zu diesem Abkommen, die von einer amtlichen Stelle (Konsul, Zollstelle, Polizei, Bürgermeister, Gerichtsbeamter und dergleichen) ausgestellt und in
+der bescheinigt ist, dass das betreffende Fahrzeug oder die betreffenden Ersatzteile
+dieser Stelle vorgeführt worden sind und dass sie sich nach Ablauf der Gültigkeitsdauer der Ausweise ausserhalb des Einfuhrlandes befinden. Stattdessen werden sie
+auch einen anderen wohlbegründeten schriftlichen Nachweis, dass sich das Fahrzeug
+oder die Ersatzteile ausserhalb des Einfuhrlandes befinden, annehmen.21
 3 Ist ein Carnet de passages en douane über ein Fahrzeug oder Ersatzteile, die sich
 
 im Gebiet einer Vertragspartei befinden, vernichtet, verloren oder gestohlen worden,
@@ -496,11 +495,6 @@ Einfuhr bescheinigt noch eine Eingangsbescheinigung von den Zollbehörden eines
 später besuchten Landes auf dem Ausweis eingetragen worden, so kann der Ausweis
 trotzdem bereinigt werden, wenn der haftende Verband den Ausweis vorlegt und
 über den Diebstahl einen als ausreichend erachteten Nachweis erbringt. Ist der
-Ausweis für die vorübergehende Einfuhr noch nicht abgelaufen, so können die
-Zollbehörden seine Hinterlegung verlangen.
-Art. 25
-In den Fällen des Artikels 24 sind die Zollbehörden berechtigt, für die Bereinigung
-eine Gebühr zu erheben.
 19
 20
 21
@@ -521,6 +515,11 @@ Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
 0.631.252.52
 
+Ausweis für die vorübergehende Einfuhr noch nicht abgelaufen, so können die
+Zollbehörden seine Hinterlegung verlangen.
+Art. 25
+In den Fällen des Artikels 24 sind die Zollbehörden berechtigt, für die Bereinigung
+eine Gebühr zu erheben.
 Art. 25bis 23
 Die zuständigen Zollbehörden verzichten auf die Erhebung der Eingangsabgaben,
 wenn überzeugend nachgewiesen wird, dass ein Fahrzeug, das unter Verwendung
@@ -547,6 +546,24 @@ zu unterrichten.25
 2 Wird dieser Nachweis innerhalb der vorgesehenen Frist nicht erbracht, so hat der
 
 haftende Verband die zu entrichtenden Eingangsabgaben innerhalb eines Zeitraums
+
+23
+24
+25
+
+Eingefügt durch Vereinb. zwischen den zuständigen Verwaltungen der Vertragsstaaten,
+vom BR angenommen am 16. Febr. 1983, in Kraft seit 26. Mai 1983 (AS 1983 519).
+Zweiter und dritter Satz eingefügt durch die vom BR am 20. Jan. 1993 genehmigte
+und am 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1183).
+Zweiter und dritter Satz eingefügt durch die vom BR am 20. Jan. 1993 genehmigte
+und am 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1183).
+
+11
+
+0.631.252.52
+
+Zollordnung im allgemeinen
+
 von höchstens drei Monaten zu hinterlegen oder vorläufig zu entrichten.26 Die
 hinterlegten oder provisorisch entrichteten Abgaben werden nach Ablauf eines
 Jahres vom Tage der Hinterlage oder der provisorischen Entrichtung an endgültig
@@ -556,26 +573,6 @@ Beträge erwirken.
 3 In Ländern, deren Vorschriften die Barhinterlage oder provisorische Entrichtung
 
 der Eingangsabgaben nicht vorsehen, gelten die nach Absatz 2 entrichteten Beträge
-23
-24
-25
-26
-
-Eingefügt durch Vereinb. zwischen den zuständigen Verwaltungen der Vertragsstaaten,
-vom BR angenommen am 16. Febr. 1983, in Kraft seit 26. Mai 1983 (AS 1983 519).
-Zweiter und dritter Satz eingefügt durch die vom BR am 20. Jan. 1993 genehmigte
-und am 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1183).
-Zweiter und dritter Satz eingefügt durch die vom BR am 20. Jan. 1993 genehmigte
-und am 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1183).
-Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
-in Kraft getretenen Änd. (AS 1993 1183).
-
-11
-
-0.631.252.52
-
-Zollordnung im allgemeinen
-
 als endgültig vereinnahmt; die entrichteten Beträge können jedoch zurückbezahlt
 werden, wenn die in diesem Artikel festgelegten Bedingungen erfüllt sind.
 4 Wird ein Ausweis für die vorübergehende Einfuhr nicht erledigt, so darf der vom
@@ -600,18 +597,22 @@ Um das Zollverfahren zu beschleunigen, werden sich benachbarte Vertragspartelen
 bemühen, ihre Zollämter zusammenzulegen und deren Amtsstunden anzugleichen.
 Art. 31
 Jede Verletzung dieses Abkommens, jede Unterschiebung, falsche Deklaration oder
-Handlung, die bewirkt, dass eine Person oder ein Gegenstand einen ungerechtfertigten Vorteil aus der Einfuhrregelung dieses Abkommens erlangt, macht den Schuldigen nach den Rechtsvorschriften des Landes, in dem die Zuwiderhandlung begangen
-worden ist, strafbar.
-Art. 32
-Die Bestimmungen dieses Abkommens schliessen nicht aus, dass Vertragsparteien,
-die eine Zoll- oder Wirtschaftsunion bilden, besondere Vorschriften für Unternehmen erlassen, die von den zu dieser Union gehörenden Ländern aus ihre Geschäftstätigkeit ausüben.
+Handlung, die bewirkt, dass eine Person oder ein Gegenstand einen ungerechtfertigten Vorteil aus der Einfuhrregelung dieses Abkommens erlangt, macht den Schuldi26
 
 12
+
+Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
+in Kraft getretenen Änd. (AS 1993 1183).
 
 Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
 0.631.252.52
 
+gen nach den Rechtsvorschriften des Landes, in dem die Zuwiderhandlung begangen
+worden ist, strafbar.
+Art. 32
+Die Bestimmungen dieses Abkommens schliessen nicht aus, dass Vertragsparteien,
+die eine Zoll- oder Wirtschaftsunion bilden, besondere Vorschriften für Unternehmen erlassen, die von den zu dieser Union gehörenden Ländern aus ihre Geschäftstätigkeit ausüben.
 Art. 32bis 27
 Dieses Abkommen steht der Anwendung weitergehender Erleichterungen, die die
 Vertragsparteien entweder durch einseitige Vorschriften oder im Rahmen zwei- oder
@@ -651,21 +652,8 @@ Vertragspartei dieses Abkommens werden. Die diesem Abkommen beigetretene
 Organisation unterrichtet den Generalsekretär der Vereinten Nationen über ihre
 Zuständigkeit sowie über jede spätere Änderung dieser Zuständigkeit in Bezug auf
 die in diesem Abkommen geregelten Angelegenheiten. Die Organisation und ihre
-Mitgliedstaaten können unbeschadet der sich aus diesem Abkommen ergebenden
-Pflichten über ihre jeweiligen Aufgaben bei der Wahrnehmung der sich aus diesem
-Abkommen ergebenden Pflichten entscheiden.28
-3 Das Abkommen liegt bis einschliesslich 31. August 1956 zur Unterzeichnung auf.
-
-Nach diesem Tage steht es zum Beitritt offen.
-4 Die Ratifikation oder der Beitritt erfolgt durch Hinterlegung einer Urkunde beim
-
-Generalsekretär der Vereinten Nationen.
-
 27
-28
 
-Eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
-in Kraft getretene Änd. (AS 1993 1183).
 Eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
 in Kraft getretene Änd. (AS 1993 1183).
 
@@ -675,6 +663,15 @@ in Kraft getretene Änd. (AS 1993 1183).
 
 Zollordnung im allgemeinen
 
+Mitgliedstaaten können unbeschadet der sich aus diesem Abkommen ergebenden
+Pflichten über ihre jeweiligen Aufgaben bei der Wahrnehmung der sich aus diesem
+Abkommen ergebenden Pflichten entscheiden.28
+3 Das Abkommen liegt bis einschliesslich 31. August 1956 zur Unterzeichnung auf.
+
+Nach diesem Tage steht es zum Beitritt offen.
+4 Die Ratifikation oder der Beitritt erfolgt durch Hinterlegung einer Urkunde beim
+
+Generalsekretär der Vereinten Nationen.
 Art. 34
 1 Dieses Abkommen tritt am neunzigsten Tage in Kraft, nachdem fünf der in Arti-
 
@@ -705,6 +702,20 @@ Art. 37
 unterzeichnet oder bei Hinterlegung seiner Ratifikations- oder Beitrittsurkunde oder
 zu jedem späteren Zeitpunkt durch Notifizierung dem Generalsekretär der Vereinten
 Nationen erklären, dass dieses Abkommen für alle oder für einzelne der Gebiete gilt,
+28
+29
+
+14
+
+Eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
+in Kraft getretene Änd. (AS 1993 1183).
+Ausdruck eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt.
+1992 in Kraft getretene Änd. (AS 1993 1183).
+
+Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
+
+0.631.252.52
+
 deren internationale Beziehungen es wahrnimmt. Das Abkommen wird für das
 Gebiet oder die Gebiete, die in der Notifizierung genannt sind, am neunzigsten Tage
 nach Eingang der Notifizierung beim Generalsekretär oder, falls das Abkommen
@@ -713,20 +724,9 @@ dann noch nicht in Kraft getreten ist, mit seinem Inkrafttreten wirksam.
 
 Gebiet ausgedehnt hat, dessen internationale Beziehungen es wahrnimmt, kann das
 Abkommen auch für dieses Gebiet allein gemäss Artikel 35 kündigen.
-
-29
-
-14
-
-Ausdruck eingefügt durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt.
-1992 in Kraft getretene Änd. (AS 1993 1183).
-
-Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
-
-0.631.252.52
-
 Art. 38
 1 Jede Meinungsverschiedenheit zwischen zwei oder mehreren Vertragsparteien über
+
 die Auslegung oder Anwendung dieses Abkommens wird, soweit möglich, durch
 Verhandlungen zwischen den beteiligten Parteien beigelegt.
 2 Jede Meinungsverschiedenheit, die nicht durch Verhandlungen beigelegt werden
@@ -760,13 +760,6 @@ Notifizierung an den Generalsekretär der Vereinten Nationen die Einberufung ein
 Konferenz zur Revision des Abkommens verlangen. Der Generalsekretär teilt dieses
 Verlangen allen Vertragsparteien mit und beruft eine Revisionskonferenz ein, wenn
 binnen vier Monaten nach seiner Mitteilung mindestens ein Drittel der Vertragsparteien ihm die Zustimmung zu dem Verlangen notifiziert.
-2 Wird eine Konferenz nach Absatz 1 einberufen, so teilt der Generalsekretär dies
-
-allen Vertragsparteien mit und lädt sie ein, binnen drei Monaten die Vorschläge
-einzureichen, die nach ihrem Wunsch von der Konferenz behandelt werden sollen.
-Der Generalsekretär teilt allen Vertragsparteien die vorläufige Tagesordnung der
-Konferenz sowie den Wortlaut dieser Vorschläge spätestens drei Monate vor Beginn
-der Konferenz mit.
 
 15
 
@@ -774,6 +767,13 @@ der Konferenz mit.
 
 Zollordnung im allgemeinen
 
+2 Wird eine Konferenz nach Absatz 1 einberufen, so teilt der Generalsekretär dies
+
+allen Vertragsparteien mit und lädt sie ein, binnen drei Monaten die Vorschläge
+einzureichen, die nach ihrem Wunsch von der Konferenz behandelt werden sollen.
+Der Generalsekretär teilt allen Vertragsparteien die vorläufige Tagesordnung der
+Konferenz sowie den Wortlaut dieser Vorschläge spätestens drei Monate vor Beginn
+der Konferenz mit.
 3 Der Generalsekretär lädt zu jeder nach diesem Artikel einberufenen Konferenz alle
 
 in Artikel 33 Absatz 1 bezeichneten Länder sowie die in Artikel 33 Absätze 2 und
@@ -790,9 +790,8 @@ auch die anderen in Artikel 33 Absatz 1 bezeichneten Länder unterrichtet.
 
 keine Vertragspartei binnen sechs Monaten nach Übermittlung des Änderungsvorschlages durch den Generalsekretär Einwendungen erhebt. Die regionalen Organisationen zur wirtschaftlichen Integration, die Vertragsparteien dieses Abkommens
 sind, üben ihr Recht auf Erhebung von Einwendungen in Bezug auf die in ihre
-Zuständigkeit fallenden Angelegenheiten aus. In diesem Fall können die
-Mitgliedstaaten dieser Organisationen, die Vertragsparteien dieses Abkommens
-sind, dieses Recht nicht eigenständig ausüben.31
+Zuständigkeit fallenden Angelegenheiten aus. In diesem Fall können die Mitgliedstaaten dieser Organisationen, die Vertragsparteien dieses Abkommens sind, dieses
+Recht nicht eigenständig ausüben.31
 3 Der
 
 Generalsekretär notifiziert sobald wie möglich allen Vertragsparteien, ob
@@ -806,34 +805,35 @@ sechs Monaten für alle Vertragsparteien in Kraft.
 
 ren können die Anlagen zu diesem Abkommen durch Vereinbarung zwischen den
 zuständigen Verwaltungen aller Vertragsparteien geändert werden. Der Generalsekretär setzt den Tag des Inkrafttretens des neuen Wortlautes fest, der sich aus derartigen Änderungen ergibt.
+
+30
+31
+
+16
+
+Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
+in Kraft getretenen Änd. (AS 1993 1183).
+Zweiter und dritter Satz eingefügt durch die vom BR am 20. Jan. 1993 genehmigte
+und am 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1183).
+
+Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
+
+0.631.252.52
+
 Art. 42
 Ausser den in den Artikeln 40 und 41 vorgesehenen Mitteilungen notifiziert der
 Generalsekretär der Vereinten Nationen den in Artikel 33 Absatz 1 bezeichneten
 Ländern sowie den in Artikel 33 Absätze 2 und 2 bis bezeichneten Vertragsparteien,32
 a.
 
-30
-31
-32
-
-16
-
 die Unterzeichnungen, Ratifikationen und Beitritte nach Artikel 33;
 
-Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
-in Kraft getretenen Änd. (AS 1993 1183).
-Zweiter und dritter Satz eingefügt durch die vom BR am 20. Jan. 1993 genehmigte
-und am 30. Okt. 1992 in Kraft getretene Änd. (AS 1993 1183).
-Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
-in Kraft getretenen Änd. (AS 1993 1183).
+a.bis 33
 
-Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
-
-0.631.252.52
-
-a.bis 33 Mitteilungen über die Zuständigkeit der regionalen Organisationen zur
+Mitteilungen über die Zuständigkeit der regionalen Organisationen zur
 wirtschaftlichen Integration und spätere Änderungen der Zuständigkeit nach
 Artikel 33 Absatz 2bis;
+
 b.
 
 die Zeitpunkte, zu denen dieses Abkommen nach Artikel 34 in Kraft tritt;
@@ -868,18 +868,14 @@ Art. 44
 Das Unterzeichnungsprotokoll dieses Abkommens gilt als dessen integrierender
 Bestandteil und hat die gleiche Rechtswirksamkeit und Geltungsdauer wie das
 Abkommen selbst.
-Art. 45 34
-Nach dem 3 1. August 1956 wird die Urschrift dieses Abkommens beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 33 Absätze 1–2bis bezeichneten Ländern und Vertragsparteien beglaubigte Abschriften übersendet.
-Zu Urkund dessen haben die dazu gehörig Bevollmächtigten dieses Abkommen
-unterzeichnet.
 
+32
 33
-34
 
-Eingefügt. durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
-in Kraft getretene Änd. (AS 1993 1183).
 Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
 in Kraft getretenen Änd. (AS 1993 1183).
+Eingefügt. durch die vom BR am 20. Jan. 1993 genehmigte und am 30. Okt. 1992
+in Kraft getretene Änd. (AS 1993 1183).
 
 17
 
@@ -887,12 +883,21 @@ in Kraft getretenen Änd. (AS 1993 1183).
 
 Zollordnung im allgemeinen
 
+Art. 45 34
+Nach dem 3 1. August 1956 wird die Urschrift dieses Abkommens beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 33 Absätze 1–2bis bezeichneten Ländern und Vertragsparteien beglaubigte Abschriften übersendet.
+Zu Urkund dessen haben die dazu gehörig Bevollmächtigten dieses Abkommen
+unterzeichnet.
 Geschehen zu Genf, am achtzehnten Mai neunzehnhundertsechsundfünfzig, in einer
 einzigen Ausfertigung in englischer und französischer Sprache, wobei jeder Text in
 gleicher Weise authentisch ist.
 (Es folgen die Unterschriften)
 
+34
+
 18
+
+Fassung gemäss der vom BR am 20. Jan. 1993 genehmigten und am 30. Okt. 1992
+in Kraft getretenen Änd. (AS 1993 1183).
 
 Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
@@ -901,7 +906,7 @@ Anlage 1 35
 
 Carnet de passages en douane
 Alle vorgedruckten Angaben im Carnet sind in französischer Sprache abzufassen.
-Die Ausmasse sind 22 × 27 cm.
+Die Ausmasse sind 22  27 cm.
 Der ausstellende Verband hat auf jedem Abschnitt seinen Namen und anschliessend
 die Anfangsbuchstaben der internationalen Organisation zu vermerken, der er angehört.
 
@@ -922,34 +927,124 @@ Anlage 2
 Triptyk
 Alle im Triptyk vorgedruckten Angaben sind in der Sprache des Einfuhrlandes
 abzufassen; sie können ausserdem auch in einer anderen Sprache gedruckt werden.
-Die Ausmasse sind 13 × 29,5 cm.
+Die Ausmasse sind 13  29,5 cm.
 
 20
 
+Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
+
+0.631.252.52
+
+1 Volet d’entrée
+
+Visas de passage
+
+3 Volet à conserver par le titulaire
+
+Ce volet doit être détaché et conservé par le bureau
+de douane d’entrée.
+
+Signatures et timbres à date des bureaux de douane
+de passage
+
+Ce volet doit être conservé par le titulaire après avoir été
+timbré et signé par les autorités douanières au moment (1°) de
+la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
+
+Triptyque no
 pour (pays de validité) ............................................................
 
+Sortie
+
+_______________________________________
+
+Triptyque no
+
 Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Immatriculé en .......................... sous le no ............................
+
+Entrée
+
+Sortie
 
 Châssis
 
-21
+Entrée
+
+Sortie
 
 Moteur
-Sortie
-Sortie
-Sortie
-Sortie
 
-Entrée
-Entrée
-Entrée
 Entrée
 
 Sortie
 
-Sortie
+Immatriculé en .......................... sous le no ............................
 
 Entrée
+
+Sortie
+
+Châssis
+
+Entrée
+
+Sortie
+
+Moteur
+
+Entrée
+
+Sortie
+
+Valable jusqu’au ......................................................... inclus
+
+_______________________________________
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ........................................................... ) (en
+Résidence normale .......................................... ) lettres
+ou siège d’exploitation .................................... ) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
+
+)
+) Rayer
+) les mots
+) inutiles
+)
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -962,83 +1057,25 @@ Couleur ..............................................................
 Garniture intérieure ...........................................
 Nombre de places ou charge utile .....................
 
-Sortie
+21
 
-Sortie
-
-Entrée
-
-Immatriculé en .......................... sous le no ............................
-
-Sortie
-
-Entrée
-
-Sortie
-
-Sortie
-
-Entrée
-
-Entrée
-
-Sortie
-
-Entrée
-
-Entrée
-
-Sortie
-
-Entrée
-
-)
-) Rayer
-) les mots
-) inutiles
-)
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
+pour (pays de validité) ............................................................
+Valable jusqu’au ......................................................... inclus
 
 Garanti par ..............................................................................
 Délivré par ..............................................................................
 Titulaire ........................................................... ) (en
 Résidence normale .......................................... ) lettres
 ou siège d’exploitation .................................... ) majuscules)
-
-_______________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-_______________________________________
-
-Sortie
-
-Signatures et timbres à date des bureaux de douane
-de passage
-
-Ce volet doit être détaché et conservé par le bureau
-de douane d’entrée.
-
-Triptyque no
-
-Visas de passage
-
-1 Volet d’entrée
-
-Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
-
-Moteur
-
-Châssis
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -1047,53 +1084,7 @@ Numéro ..............................................................
 Nombre de cylindres .........................................
 Force en chevaux ..............................................
 
-Immatriculé en .......................... sous le no ............................
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale .......................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-________________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-________________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
-Ce volet doit être conservé par le titulaire après avoir été
-timbré et signé par les autorités douanières au moment (1°) de
-la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
-
-3 Volet à conserver par le titulaire
-
-0.631.252.52
-
-Signature de l’agent de la douane:
-
-22
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ..........................................................................
-par le bureau de ......................................................................
-.................................................................................................
-Volet pris en charge sous le no ...............................................
-
-_______________________________________
+Zollordnung im allgemeinen
 
 Pneumatiques de rechange .....................................................
 Appareil de radio (indiquer la marque) ..................................
@@ -1103,37 +1094,19 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule .................................................................
 
-Zollordnung im allgemeinen
+_______________________________________
 
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 2.
-
+Date d’entrée ..........................................................................
+par le bureau de ......................................................................
+.................................................................................................
+Volet pris en charge sous le no ...............................................
 Timbre
 du bureau
 de douane
 
-Date de réexportation définitive ...............................................
-par le bureau de ........................................................................
+Signature de l’agent de la douane:
 
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-__________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ............................................................................
-par le bureau de ........................................................................
-...................................................................................................
-Volet pris en charge sous le no .................................................
-
-________________________________________
-
+0.631.252.52
 Carrosserie Type ou forme .....................................................
 Couleur ................................................................
 Garniture intérieure .............................................
@@ -1146,22 +1119,90 @@ Divers .........................................................................
 Poids net du véhicule, en kg .....................................................
 Valeur du véhicule ...................................................................
 
+________________________________________
+
+Date d’entrée ............................................................................
+par le bureau de ........................................................................
+...................................................................................................
+Volet pris en charge sous le no .................................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+__________________________________________________
+Date de réexportation définitive ...............................................
+par le bureau de ........................................................................
+Timbre
+du bureau
+de douane
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+
+22
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 2.
+
+Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
+
 0.631.252.52
 
-23
+Triptyque no
 
-Signature du titulaire ..............................................................
+2 Volet de sortie
 
+pour (pays de validité) ............................................................
+
+Ce volet doit être détaché et conservé par le bureau de
+douane de sortie pour être renvoyé au bureau de douane de
+première entrée.
+
+Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
+sur l’importation temporaire des véhicules à moteur dans le
+pays visité, sous la garantie de ..............................................
+(association garante), en vertu d’un engagement que cette
+association
+a
+pris
+envers
+........................................................... (autorités douanières).
+.................................................., le ................... 19...............
 Signature du Secrétaire
 de l’association garante ..........................................................
+Signature du titulaire ..............................................................
 
-.................................................., le ................... 19...............
+Triptyque no
+pour (pays de validité) ............................................................
+
+_______________________________________
+
+Valable jusqu’au ......................................................... inclus
+
+_______________________________________
+
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ........................................................... ) (en
+Résidence normale ........................................... ) lettres
+ou siège d’exploitation .................................... ) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
+
+Immatriculé en .......................... sous le no ............................
+Châssis
 
 Marque ...............................................................
 Numéro ..............................................................
@@ -1175,87 +1216,11 @@ Garniture intérieure ............................................
 Nombre de places ou charge utile .....................
 Moteur
 
-Châssis
-
-Immatriculé en .......................... sous le no ............................
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale ........................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-_______________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-_______________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
-Ce volet doit être détaché et conservé par le bureau de
-douane de sortie pour être renvoyé au bureau de douane de
-première entrée.
-
-pour (pays de validité) ............................................................
-
-Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
-sur l’importation temporaire des véhicules à moteur dans le
-pays visité, sous la garantie de ..............................................
-(association garante), en vertu d’un engagement que cette
-association
-a
-pris
-envers
-........................................................... (autorités douanières).
-
-2 Volet de sortie
-
-Triptyque no
-
-Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
-
-0.631.252.52
-
-24
+23
 
 Zollordnung im allgemeinen
 
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 3.
-
-Timbre
-du bureau
-de douane
-
-Date de réexportation définitive .............................................
-par le bureau de .......................................................................
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 3.
-_________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ...........................................................................
-par le bureau de .......................................................................
-..................................................................................................
-Volet pris en charge sous le no ...............................................
-
-________________________________________
-
+0.631.252.52
 Pneumatiques de rechange ......................................................
 Appareil de radio (indiquer la marque) ..................................
 Divers ......................................................................................
@@ -1264,7 +1229,33 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule ..................................................................
 
-0.631.252.52
+________________________________________
+
+Date d’entrée ...........................................................................
+par le bureau de .......................................................................
+..................................................................................................
+Volet pris en charge sous le no ...............................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 3.
+_________________________________________________
+Date de réexportation définitive .............................................
+par le bureau de .......................................................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 3.
+
+24
 
 Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
@@ -1434,20 +1425,27 @@ einzigen Ausfertigung in englischer und französischer Sprache, wobei jeder Text
 gleicher Weise authentisch ist.
 (Es folgen die Unterschriften)
 
+Geltungsbereich am 12. August 201338
+
+38
+
 28
+
+AS 1960 1039, 1975 472, 1983 519, 2004 3673, 2009 65 und 2013 3529.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.631.252.52
 
 Vorübergehende Einfuhr gewerblicher Strassenfahrzeuge
 
-Geltungsbereich des Abkommens am 4. Mai 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Algerien*
@@ -1458,8 +1456,8 @@ Bulgarien
 China
 Hongkonga
 Dänemark
-Deutschland*
-Europäische Gemeinschaft
+Deutschland
+Europäische Union
 Finnland
 Frankreich
 Griechenland
@@ -1472,7 +1470,9 @@ Kuba
 Litauen
 Luxemburg
 Mazedonien
-Niederlande
+Moldau
+Montenegro
+Niederlandeb
 Norwegen
 Österreich
 Polen
@@ -1481,11 +1481,12 @@ Rumänien*
 Saudi-Arabien
 Schweden
 Schweiz*
-Serbien und Montenegro
+Serbien
 Sierra Leone
 Singapur
 Slowenien
 Spanien
+Türkei
 Ungarn
 Usbekistan
 Vereinigtes Königreich
@@ -1536,6 +1537,8 @@ Guernsey
 3. Januar
 28. Januar
 20. Dezember
+11. Mai
+23. Oktober
 27. Juli
 11. Juli
 13. November
@@ -1550,6 +1553,7 @@ Guernsey
 15. August
 3. November
 17. November
+10. Mai
 23. Juli
 11. Januar
 30. Juli
@@ -1572,6 +1576,8 @@ Guernsey
 2003 B
 1964
 1999 N
+2013 B
+2006 N
 1960
 1966 B
 1957
@@ -1586,6 +1592,7 @@ Guernsey
 1966 N
 1992 N
 1958 B
+2005 B
 1957
 1999 B
 1959
@@ -1608,6 +1615,8 @@ Guernsey
 3. April
 27. April
 17. November
+12. August
+3. Juni
 25. Oktober
 9. Oktober
 8. April
@@ -1622,6 +1631,7 @@ Guernsey
 9. August
 25. Juni
 8. April
+8. August
 8. April
 11. April
 28. Oktober
@@ -1644,6 +1654,8 @@ Guernsey
 2003
 1964
 1991
+2013
+2006
 1960
 1966
 1959
@@ -1658,6 +1670,7 @@ Guernsey
 1965
 1991
 1959
+2005
 1959
 1999
 1959
@@ -1686,7 +1699,9 @@ Zypern
 *
 a
 
-In-Kraft-Treten
+b
+
+Inkrafttreten
 
 1959
 1959
@@ -1703,9 +1718,8 @@ In-Kraft-Treten
 Vorbehalte und Erklärungen siehe hiernach.
 Vom 20. Dezember 1960 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit
-dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereikommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Algerien
@@ -1718,9 +1732,9 @@ Anwendung des Abkommens nur im Einverständnis aller am Streitfall beteiligten
 Parteien einem Schiedsspruch unterstellt werden können.
 Schweiz
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses
-durch einen Zollanschlussvertrag38 mit der Schweiz verbunden ist.
+durch einen Zollanschlussvertrag39 mit der Schweiz verbunden ist.
 
-38
+39
 
 30
 
