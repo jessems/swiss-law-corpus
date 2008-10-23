@@ -4,8 +4,8 @@ sr: "0.631.252.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083"
 title: "Convenzione doganale del 18 maggio 1956 concernente l'importazione temporanea di veicoli stradali commerciali (con Protocollo di firma)"
 lang: "it"
-version: "1960-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083/19601005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1039_1087_1083-19601005-it-pdf-a.pdf"
+version: "2008-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1039_1087_1083/20081024/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1039_1087_1083-20081024-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 10 marzo 19602
 Istrumento di ratificazione depositato dalla Svizzera il 7 luglio 1960
 Entrata in vigore per la Svizzera il 5 ottobre 1960
 
-(Stato 10 agosto 2004)
+(Stato 8 ottobre 2013)
 
 Le Parti contraenti,
 Desiderose di facilitare i trasporti stradali internazionali;
@@ -31,6 +31,7 @@ Desiderose d’applicare all’importazione temporanea di veicoli stradali comme
 delle disposizioni quanto più analoghe, e segnatamente di permettere per tali veicoli
 l’impiego dei documenti doganali previsti per i veicoli stradali privati,
 hanno convenuto le disposizioni seguenti:
+
 Capo I
 Definizioni
 Art. 1
@@ -55,7 +56,7 @@ RU 1960 1081
 3
 RS 0.631.251.4
 4
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore dal 30 ott. 1992
 (RU 1993 1183).
 
 1
@@ -115,8 +116,8 @@ presente Convenzione.
 
 2
 
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992 (RU
-1993 1183).
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
+(RU 1993 1183).
 Introdotta dalla mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
 (RU 1993 1183).
 Introdotta dalla mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
@@ -133,14 +134,15 @@ Importazione temporanea di veicoli stradali commerciali
 0.631.252.52
 
 Capo II
-Importazione temporanea in franchigia di diritti e tasse d’importazione e senza
-divieti nè restrizioni d’importazione
+Importazione temporanea in franchigia di diritti e tasse d’importazione
+e senza divieti nè restrizioni d’importazione
 Art. 2
 1 Ciascuna Parte contraente ammette temporaneamente in franchigia di diritti e tasse
 
-d’importazione, senza divieti nè restrizioni d’importazione, con l’onere della riesportazione e le altre condizioni previste nella presente Convenzione, i veicoli immatricolati sul territorio di una delle altre Parti contraenti, importati e adoperati per
-un impiego commerciale nel traffico stradale internazionale da imprese che operano
-muovendo da quel territorio.
+d’importazione, senza divieti nè restrizioni d’importazione, con l’onere della riesportazione e le altre condizioni previste nella presente Convenzione, i veicoli
+immatricolati sul territorio di una delle altre Parti contraenti, importati e adoperati
+per un impiego commerciale nel traffico stradale internazionale da imprese che
+operano muovendo da quel territorio.
 2 Alle condizioni previste dalla presente Convenzione, le Parti contraenti possono
 
 disporre che tali veicoli siano trattati con un documento d’importazione temporanea
@@ -162,15 +164,15 @@ Art. 4
 I combustibili e i carburanti contenuti nei serbatoi usuali dei veicoli importati temporaneamente sono ammessi in franchigia di diritti e tasse di importazione e senza
 divieti nè restrizioni d’importazione. Ogni Parte contraente può nondimeno determinare la quantità massima di combustibile e carburante, ammissibile sul suo territorio nel serbatoio d’un veicolo importato temporaneamente.
 Art. 5
-1 I pezzi di ricambio importati per la riparazione di un veicolo determinato, già im-
+1 I pezzi di ricambio importati per la riparazione di un veicolo determinato, già
 
-portato temporaneamente, sono ammessi temporaneamente in franchigia di diritti e
-tasse d’importazione e senza divieti nè restrizioni d’importazione. Le Parti contraenti possono esigere che tali pezzi siano trattati con un documento d’importazione
+importato temporaneamente, sono ammessi temporaneamente in franchigia di diritti
+e tasse d’importazione e senza divieti nè restrizioni d’importazione. Le Parti contraenti possono esigere che tali pezzi siano trattati con un documento d’importazione
 temporanea.
 11
 
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992 (RU
-1993 1183).
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
+(RU 1993 1183).
 
 3
 
@@ -181,10 +183,12 @@ Ordinamento generale
 2 I pezzi cambiati, che non venissero riesportati, sono soggetti ai diritti e alle tasse
 
 d’importazione, eccetto che non siano abbandonati al fisco, franchi da ogni spesa,
-oppure non siano distrutti sotto la vigilanza ufficiale, a spese degli interessati, secondo l’ordinamento del Paese del quale si tratta.
+oppure non siano distrutti sotto la vigilanza ufficiale, a spese degli interessati,
+secondo l’ordinamento del Paese del quale si tratta.
 Art. 6
 Sono ammessi in franchigia di diritti e tasse d’importazione, senza divieti nè restrizioni d’importazione, i moduli di documenti d’importazione temporanea e di circolazione internazionale, inviati alle associazioni autorizzate di concederli dalle associazioni straniere corrispondenti, dalle organizzazioni internazionali o dalle autorità
 doganali delle Parti contraenti.
+
 Capo III
 Concessione dei documenti d’importazione temporanea
 Art. 7
@@ -229,6 +233,7 @@ Importazione temporanea di veicoli stradali commerciali
 
 dei documenti d’importazione temporanea, validi sul suo territorio, diversi da quelli
 riprodotti negli allegati della presente Convenzione.
+
 Capo IV
 Indicazioni da menzionarsi nei documenti d’importazione temporanea
 Art. 9
@@ -256,6 +261,7 @@ Art. 11
 Ogni modificazione recata nel documento d’importazione temporanea dall’associazione emittente dev’essere approvata da questa o dall’associazione garante. Il
 documento che sia stato accettato dalle autorità doganali del Paese d’importazione
 non può essere modificato senza il consenso delle medesime.
+
 Capo V
 Condizioni per l’importazione temporanea
 Art. 12
@@ -276,10 +282,12 @@ Art. 13
 
 tato nello stato in cui era all’importazione, tenuto conto dell’usura ordinaria, e nel
 termine di validità del documento.
-2 La riesportazione dev’essere comprovata mediante un visto d’uscita, apposto re-
+2 La
 
-golarmente sul documento d’importazione temporanea dalle autorità doganali del
+riesportazione dev’essere comprovata mediante un visto d’uscita, apposto
+regolarmente sul documento d’importazione temporanea dalle autorità doganali del
 Paese nel quale il veicolo è stato importato temporaneamente.
+
 3 Ogni Parte contraente può negare o revocare il permesso d’importazione tempora-
 
 nea in franchigia di diritti e tasse d’importazione, e senza divieti nè restrizioni
@@ -295,6 +303,11 @@ temporaneamente, siano compiute.
 Art. 14
 Nonostante l’obbligo della riesportazione previsto nell’articolo 13, questa non sarà
 richiesta, se il veicolo abbia subito danno per un sinistro debitamente accertato, purchè, conformemente alle disposizioni date dalle autorità doganali:
+
+13
+
+6
+
 a.
 
 sia assoggettato ai diritti e tasse d’importazione pertinenti;
@@ -310,31 +323,30 @@ c.
 sia distrutto sotto vigilanza ufficiale, a spese dell’interessato, con condizione
 che i residui e i pezzi ricuperati vengano assoggettati ai diritti e tasse d’importazione pertinenti.
 
-2 L’obbligo di riesportazione nel termine di validità del documento d’importazione
-
-temporanea è sospeso durante lo spazio di tempo in cui un veicolo non possa essere
-13
-
-6
-
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992 (RU
-1993 1183).
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
+(RU 1993 1183).
 
 Importazione temporanea di veicoli stradali commerciali
 
 0.631.252.52
 
+2 L’obbligo di riesportazione nel termine di validità del documento d’importazione
+
+temporanea è sospeso durante lo spazio di tempo in cui un veicolo non possa essere
 riesportato perchè staggito, sempre che il sequestro non sia stato operato a domanda
 di privati.
-3 Le autorità doganali comunicheranno possibilmente all’associazione garante i se-
+3 Le
 
-questri operati da loro o a loro proposta, sui veicoli trattati con documento d’importazione temporanea e garantiti dalla detta associazione, come anche l’avviseranno
-delle misure che siano per prendere.
-4 Se il veicolo o l’oggetto menzionato nel documento viene smarrito o rubato in oc-
+autorità doganali comunicheranno possibilmente all’associazione garante i
+sequestri operati da loro o a loro proposta, sui veicoli trattati con documento
+d’importazione temporanea e garantiti dalla detta associazione, come anche
+l’avviseranno delle misure che siano per prendere.
 
-casione di un sequestro che non è stato ordinato su richiesta di un privato, al titolare
-del documento d’importazione temporanea che deve presentare alle autorità doganali
-la prova del sequestro non potranno venir richiesti diritti o tasse d’importazione.14
+4 Se il veicolo o l’oggetto menzionato nel documento viene smarrito o rubato in
+
+occasione di un sequestro che non è stato ordinato su richiesta di un privato, al
+titolare del documento d’importazione temporanea che deve presentare alle autorità
+doganali la prova del sequestro non potranno venir richiesti diritti o tasse d’importazione.14
 Art. 15
 Le persone cui spettano le agevolezze dell’importazione temporanea hanno, durante
 la validità del documento d’importazione temporanea, il diritto d’importare quante
@@ -351,7 +363,6 @@ Se il documento d’importazione temporanea contiene dei tagliandi per ogni pass
 Art. 18
 Quando il documento d’importazione temporanea sia stato scaricato definitivamente,
 e senza riserva, dalle autorità doganali, queste non possono più esigere, dall’associazione garante, il pagamento di diritti e tasse d’importazione, eccetto che il certificato di scarico non sia stato ottenuto per abuso oppure con frode.
-
 14
 
 Introdotto dalla mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
@@ -367,6 +378,7 @@ Art. 19
 I visti dei documenti d’importazione temporanea impiegati secondo le condizioni
 stabilite nella presente Convenzione non danno luogo al pagamento d’una rimunerazione per il servizio di dogana, quando siano apposti negli uffici doganali, nel tempo
 in cui questi siano aperti.
+
 Capo VI
 Proroga della validità e rinnuovo dei documenti d’importazione
 temporanea
@@ -414,6 +426,7 @@ Art. 23
 Ogni Parte contraente autorizza, con riserva delle misure di vigilanza che stimerà di
 stabilire, il rinnuovo dei documenti d’importazione temporanea concessi dalle associazioni autorizzate e attenenti a veicoli, o a pezzi di ricambio, importati temporaneamente nel suo territorio, sempre che sussistano le condizioni per l’importazione
 temporanea. La domanda di rinnuovo è presentata dall’associazione garante.
+
 Capo VII
 Sanazione di documenti d’importazione temporanea
 Art. 24
@@ -459,8 +472,10 @@ Ordinamento generale
 
 Parte contraente, le autorità doganali di questa, a domanda dell’associazione interessata, accettano un documento succedaneo, la cui validità cessa con quella del libretto
 al quale è sostituito. Questa accettazione annulla quella anteriore fondata sul libretto
-distrutto, smarrito o rubato. In caso di uso abusivo di un libretto annullato dalle autorità doganali e dall’associazione emittente, quest’ultima non può essere ritenuta
-responsabile per il pagamento dei diritti e tasse d’importazione21. Se per la riesportazione del veicolo o dei pezzi di ricambio sia stata concessa, in luogo d’un documento succedaneo, una licenza d’esportazione oppure un documento analogo, il visto d’uscita appostovi è accettato come prova della riesportazione.
+distrutto, smarrito o rubato. In caso di uso abusivo di un libretto annullato dalle
+autorità doganali e dall’associazione emittente, quest’ultima non può essere ritenuta
+responsabile per il pagamento dei diritti e tasse d’importazione21. Se per la riesportazione del veicolo o dei pezzi di ricambio sia stata concessa, in luogo d’un documento succedaneo, una licenza d’esportazione oppure un documento analogo, il
+visto d’uscita appostovi è accettato come prova della riesportazione.
 4 Ove accada che un veicolo venga rubato dopo la riesportazione e questa non sia
 
 regolarmente accertata nel documento, nè sul medesimo siano apposti dei visti
@@ -470,12 +485,15 @@ Art. 25
 Nei casi previsti nell’articolo 24, le autorità doganali si riservano il diritto di riscuotere una tassa di sanatoria.
 Art. 25bis 22
 Le autorità doganali competenti rinunceranno al pagamento di diritti e tasse d’entrata qualora sia stato loro sufficientemente provato che un veicolo importato con
-documento d’importazione temporanea non potrà più venir riesportato, essendo andato distrutto o irrimediabilmente perduto causa forza maggiore, segnatamente in
+documento d’importazione temporanea non potrà più venir riesportato, essendo
+andato distrutto o irrimediabilmente perduto causa forza maggiore, segnatamente in
 seguito a fatti bellici, a sommosse o a catastrofi naturali.
 Art. 26
-Le autorità doganali non hanno il diritto d’esigere dall’associazione garante il pagamento di diritti e tasse d’importazione per un veicolo, o pezzi di ricambio, importati temporaneamente, se il nondiscarico del documento d’importazione temporanea non le sia stato notificato nel termine di un anno a contare dalla scadenza del
-medesimo. Esse forniscono alle associazioni garanti informazioni in merito all’ammontare dei diritti e tasse d’importazione entro un anno a decorrere dalla notifica del
-nondiscarico. Se le informazioni non vengono fornite entro un anno la responsabilità
+Le autorità doganali non hanno il diritto d’esigere dall’associazione garante il pagamento di diritti e tasse d’importazione per un veicolo, o pezzi di ricambio, importati
+temporaneamente, se il nondiscarico del documento d’importazione temporanea non
+le sia stato notificato nel termine di un anno a contare dalla scadenza del medesimo.
+Esse forniscono alle associazioni garanti informazioni in merito all’ammontare dei
+diritti e tasse d’importazione entro un anno a decorrere dalla notifica del nondiscarico. Se le informazioni non vengono fornite entro un anno la responsabilità
 dell’associazione per dette somme decade.23
 
 21
@@ -516,14 +534,15 @@ disposizioni del capoverso 2 sono definitive; le somme riscosse possono nondimen
 essere restituite, qualora siano adempiute le condizioni previste nel presente articolo.
 4 Quando il documento d’importazione temporanea non sia stato scaricato, l’asso-
 
-ciazione garante non è tenuta a pagare una somma maggiore dell’ammontare dei diritti e tasse d’importazione applicabili ai veicoli e pezzi di ricambio non riesportati,
-accresciuto, se occorra, dell’interesse moratorio.
+ciazione garante non è tenuta a pagare una somma maggiore dell’ammontare dei
+diritti e tasse d’importazione applicabili ai veicoli e pezzi di ricambio non riesportati, accresciuto, se occorra, dell’interesse moratorio.
 Art. 28
 Le disposizioni della presente Convenzione non toccano il diritto delle Parti
 contraenti di perseguire, nel caso di frode, abuso o contravvenzione, i possessori di
 documenti d’importazione temporanea e coloro che si valgano dei medesimi, allo
 scopo di conseguire il pagamento di diritti e tasse d’importazione oppure d’infliggere le pene spettanti a tali persone. In questa parte, le associazioni garanti
 presteranno aiuto alle autorità doganali.
+
 Capo VIII
 Disposizioni varie
 Art. 29
@@ -535,8 +554,8 @@ intralciare il progredire dei trasporti commerciali internazionali su strada.
 
 Per. 2 e 3 introdotti dalla mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
 (RU 1993 1183).
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992 (RU
-1993 1183).
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
+(RU 1993 1183).
 
 11
 
@@ -561,6 +580,7 @@ le Parti contraenti accordano o vorranno accordare in futuro sia con disposizion
 unilaterali sia in virtù di accordi bilaterali o multilaterali, sempre che le agevolazioni
 accordate in tal modo non ostacolino l’applicazione della presente Convenzione.
 Alle Parti contraenti si raccomanda di rinuciare a richiedere documenti d’importazione temporanea e garanzie.
+
 Capo IX
 Disposizioni finali
 Art. 33
@@ -568,6 +588,11 @@ Art. 33
 
 ammessi a titolo consultivo conformemente al paragrafo 8 del mandato conferito alla
 medesima, possono divenire Parti contraenti della presente Convenzione:
+
+26
+
+12
+
 a.
 
 firmandola;
@@ -580,14 +605,6 @@ c.
 
 aderendovi.
 
-2 I Paesi autorizzati a partecipare a taluni lavori della Commissione economica per
-
-l’Europa conformemente al paragrafo Il del mandato conferito alla medesima, pos-
-
-26
-
-12
-
 Introdotto dalla mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
 (RU 1993 1183).
 
@@ -595,7 +612,9 @@ Importazione temporanea di veicoli stradali commerciali
 
 0.631.252.52
 
-sono divenire Parti contraenti della presente Convenzione, aderendovi dopo che sia
+2 I Paesi autorizzati a partecipare a taluni lavori della Commissione economica per
+
+l’Europa conformemente al paragrafo Il del mandato conferito alla medesima, possono divenire Parti contraenti della presente Convenzione, aderendovi dopo che sia
 entrata in vigore.
 2bis 27 Qualsiasi Organizzazione regionale d’integrazione economica può, conforme-
 
@@ -625,9 +644,9 @@ Art. 35
 1 Ogni Parte contraente può disdire la presente Convenzione, mediante notificazione
 
 indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
-2 La disdetta ha effetto quindici mesi dopo il giorno in cui sia stata notificata al Se-
+2 La disdetta ha effetto quindici mesi dopo il giorno in cui sia stata notificata al
 
-gretario generale.
+Segretario generale.
 3 La disdetta non menoma la validità dei documenti d’importazione temporanea
 
 emessi prima del giorno in cui abbia effetto, nè l’obbligo di garanzia delle associazioni. Del pari, essa non è operante rispetto alle proroghe accordate secondo l’articolo 21.
@@ -663,11 +682,13 @@ dell’articolo 35.
 Art. 38
 1 Ogni controversia, tra due o parecchie Parti contraenti, concernente l’interpreta-
 
-zione o l’applicazione della presente Convenzione sarà al possibile composta mediante negoziato tra le Parti in litigio.
+zione o l’applicazione della presente Convenzione sarà al possibile composta
+mediante negoziato tra le Parti in litigio.
 2 Ogni controversia che non sia stata accomodata mediante negoziato sarà sottoposta
 all’arbitrato, se una qualsiasi delle Parti contraenti in litigio ne faccia istanza, e sarà
 per conseguenza rimessa in uno o più arbitri eletti di comune accordo dalle medesime. Qualora queste non s’accordino sulla scelta dell’arbitro, o degli arbitri, nei tre
-mesi che seguono l’istanza d’arbitrato, una qualsiasi di loro potrà domandare al Segretario generale dell’Organizzazione delle Nazioni Unite di designare un arbitro
+mesi che seguono l’istanza d’arbitrato, una qualsiasi di loro potrà domandare al
+Segretario generale dell’Organizzazione delle Nazioni Unite di designare un arbitro
 unico, nel quale sarà rimessa la controversia.
 3 La sentenza dell’arbitro o degli arbitri designati secondo il capoverso 2 è obbliga-
 
@@ -777,9 +798,9 @@ l’entrata in vigore di ogni emendamento secondo l’articolo 41.
 
 Art. 43
 Non appena una Parte contraente dell’accordo concernente l’applicazione provvisoria dei disegni di Convenzioni internazionali doganali sul turismo, sui veicoli per i
-trasporti stradali commerciali e sul trasporto delle merci su strada, conchiuso a Ginevra il 16 giugno 1949, sarà divenuta Parte contraente della presente Convenzione,
-provvederà, secondo l’articolo IV di quell’accordo, a disdirlo in quanto concerne il
-disegno di Convenzione internazionale doganale per i trasporti stradali commerciali.
+trasporti stradali commerciali e sul trasporto delle merci su strada, conchiuso a
+Ginevra il 16 giugno 1949, sarà divenuta Parte contraente della presente Convenzione, provvederà, secondo l’articolo IV di quell’accordo, a disdirlo in quanto concerne
+il disegno di Convenzione internazionale doganale per i trasporti stradali commerciali.
 Art. 44
 Il protocollo di firma della presente Convenzione ha forza, valore e durata come la
 convenzione stessa, della quale è considerato parte integrante.
@@ -795,12 +816,12 @@ nell’articolo 33 capoversi 1–2bis.
 
 16
 
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 20 ott. 1992 (RU
-1993 1183).
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 20 ott. 1992
+(RU 1993 1183).
 Introdotta dalla mod. approvata dal CF il 20 gen. 1993, in vigore il 20 ott. 1992
 (RU 1993 1183).
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 20 ott. 1992 (RU
-1993 1183).
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 20 ott. 1992
+(RU 1993 1183).
 
 Importazione temporanea di veicoli stradali commerciali
 
@@ -820,16 +841,18 @@ Ordinamento generale
 Allegato 1 34
 
 Libretto di passaggi in dogana
-Tutte le menzioni stampate del libretto di passaggi in dogana sono compilate in inglese e in francese.
-Le dimensioni del libretto sono di 21 × 29,7 cm.
-L’associazione che emette il libretto deve porre, su ciascun foglio, il suo nome, seguito dalle iniziali dell’Organizzazione internazionale cui è affiliata.
+Tutte le menzioni stampate del libretto di passaggi in dogana sono compilate in
+inglese e in francese.
+Le dimensioni del libretto sono di 21  29,7 cm.
+L’associazione che emette il libretto deve porre, su ciascun foglio, il suo nome,
+seguito dalle iniziali dell’Organizzazione internazionale cui è affiliata.
 
 34
 
 18
 
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992 (RU
-1992 1183). I modelli, pubblicati nella RU 1992 1183, non sono riprodotti nella
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
+(RU 1992 1183). I modelli, pubblicati nella RU 1992 1183, non sono riprodotti nella
 presente Raccolta.
 
 Importazione temporanea di veicoli stradali commerciali
@@ -840,34 +863,124 @@ Allegato 2
 Trittico
 Tutte le menzioni stampate del trittico sono compilate nella lingua nazionale del
 Paese d’importazione; esse possono anche essere compilate in un’altra lingua.
-Le dimensioni del trittico sono di 13 × 29,5 cm.
+Le dimensioni del trittico sono di 13  29,5 cm.
 
 19
 
+0.631.252.52
+
+Ordinamento generale
+
+1 Volet d’entrée
+
+Visas de passage
+
+3 Volet à conserver par le titulaire
+
+Ce volet doit être détaché et conservé par le bureau
+de douane d’entrée.
+
+Signatures et timbres à date des bureaux de douane
+de passage
+
+Ce volet doit être conservé par le titulaire après avoir été
+timbré et signé par les autorités douanières au moment (1°) de
+la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
+
+Triptyque no
 pour (pays de validité) ............................................................
 
+Sortie
+
+_______________________________________
+
+Triptyque no
+
 Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+________________________________________
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Entrée
+
+Sortie
+
+Immatriculé en .......................... sous le no ............................
+
+Entrée
+
+Sortie
 
 Châssis
 
-20
+Entrée
+
+Sortie
 
 Moteur
-Sortie
-Sortie
-Sortie
-Sortie
 
-Entrée
-Entrée
-Entrée
 Entrée
 
 Sortie
 
-Sortie
+Immatriculé en .......................... sous le no ............................
 
 Entrée
+
+Sortie
+
+Châssis
+
+Entrée
+
+Sortie
+
+Moteur
+
+Entrée
+
+Sortie
+
+Valable jusqu’au ........................................................ inclus
+
+_______________________________________
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire .......................................................) (en
+Résidence normale .......................................) lettres
+ou siège d’exploitation .................................) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
+
+)
+) Rayer
+) les mots
+) inutiles
+)
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -880,83 +993,25 @@ Couleur ..............................................................
 Garniture intérieure ...........................................
 Nombre de places ou charge utile .....................
 
-Sortie
+20
 
-Sortie
+pour (pays de validité) ............................................................
+Valable jusqu’au ......................................................... inclus
 
-Entrée
-
-Immatriculé en .......................... sous le no ............................
-
-Sortie
-
-Entrée
-
-Sortie
-
-Sortie
-
-Entrée
-
-Entrée
-
-Sortie
-
-Entrée
-
-Entrée
-
-Sortie
-
-Entrée
-
-)
-) Rayer
-) les mots
-) inutiles
-)
-
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ........................................................... ) (en
+Résidence normale .......................................... ) lettres
+ou siège d’exploitation .................................... ) majuscules)
 Pour une automobile à combustion interne,
 électrique, à vapeur; une remorque;
 Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire .......................................................) (en
-Résidence normale .......................................) lettres
-ou siège d’exploitation .................................) majuscules)
-
-_______________________________________
-
-Valable jusqu’au ........................................................ inclus
-
-_______________________________________
-
-Sortie
-
-Signatures et timbres à date des bureaux de douane
-de passage
-
-Ce volet doit être détaché et conservé par le bureau
-de douane d’entrée.
-
-Triptyque no
-
-Visas de passage
-
-1 Volet d’entrée
-
-0.631.252.52
-
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
-
-Moteur
-
-Châssis
 
 Marque ..............................................................
 Numéro ..............................................................
@@ -965,51 +1020,9 @@ Numéro ..............................................................
 Nombre de cylindres .........................................
 Force en chevaux ..............................................
 
-Immatriculé en .......................... sous le no ............................
+0.631.252.52
 
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ........................................................... ) (en
-Résidence normale .......................................... ) lettres
-ou siège d’exploitation .................................... ) majuscules)
-
-________________________________________
-
-Valable jusqu’au ......................................................... inclus
-
-________________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
-Ce volet doit être conservé par le titulaire après avoir été
-timbré et signé par les autorités douanières au moment (1°) de
-la première entrée en ............... et (2°) de la réexportation définitive de ................. et doit être retourné à ................ (association qui à délivré le document au titulaire).
-
-3 Volet à conserver par le titulaire
-
-Ordinamento generale
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ..........................................................................
-par le bureau de ......................................................................
-.................................................................................................
-Volet pris en charge sous le no ...............................................
-
-_______________________________________
+Importazione temporanea di veicoli stradali commerciali
 
 Pneumatiques de rechange .....................................................
 Appareil de radio (indiquer la marque) ..................................
@@ -1019,36 +1032,17 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule .................................................................
 
-Importazione temporanea di veicoli stradali commerciali
+_______________________________________
 
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 2.
-
+Date d’entrée ..........................................................................
+par le bureau de ......................................................................
+.................................................................................................
+Volet pris en charge sous le no ...............................................
 Timbre
 du bureau
 de douane
 
-Date de réexportation définitive ...............................................
-par le bureau de ........................................................................
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 2.
-__________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ............................................................................
-par le bureau de ........................................................................
-...................................................................................................
-Volet pris en charge sous le no .................................................
-
-________________________________________
+Signature de l’agent de la douane:
 
 Carrosserie Type ou forme .....................................................
 Couleur ................................................................
@@ -1062,24 +1056,87 @@ Divers .........................................................................
 Poids net du véhicule, en kg .....................................................
 Valeur du véhicule ...................................................................
 
+________________________________________
+
+Date d’entrée ............................................................................
+par le bureau de ........................................................................
+...................................................................................................
+Volet pris en charge sous le no .................................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+__________________________________________________
+Date de réexportation définitive ...............................................
+par le bureau de ........................................................................
+Timbre
+du bureau
+de douane
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 2.
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 2.
+
 21
 
 0.631.252.52
 
-22
+Ordinamento generale
 
-Signature du titulaire ..............................................................
+Triptyque no
 
+2 Volet de sortie
+
+pour (pays de validité) ............................................................
+
+Ce volet doit être détaché et conservé par le bureau de
+douane de sortie pour être renvoyé au bureau de douane de
+première entrée.
+
+Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
+sur l’importation temporaire des véhicules à moteur dans le
+pays visité, sous la garantie de ..............................................
+(association garante), en vertu d’un engagement que cette
+association a pris envers
+...........................................................(autorités douanières).
+.................................................., le ................... 19...............
 Signature du Secrétaire
 de l’association garante ..........................................................
+Signature du titulaire ..............................................................
 
-.................................................., le ................... 19...............
+Triptyque no
+pour (pays de validité) ............................................................
+
+_______________________________________
+
+Valable jusqu’au .........................................................inclus
+
+_______________________________________
+
+Garanti par ..............................................................................
+Délivré par ..............................................................................
+Titulaire ......................................................) (en
+Résidence normale ......................................) lettres
+ou siège d’exploitation ................................) majuscules)
+Pour une automobile à combustion interne,
+électrique, à vapeur; une remorque;
+Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
 
 )
 ) Rayer
 ) les mots
 ) inutiles
 )
+
+Immatriculé en .......................... sous le no ............................
+Châssis
 
 Marque ...............................................................
 Numéro ..............................................................
@@ -1093,80 +1150,11 @@ Garniture intérieure ............................................
 Nombre de places ou charge utile .....................
 Moteur
 
-Châssis
-
-Immatriculé en .......................... sous le no ............................
-
-Pour une automobile à combustion interne,
-électrique, à vapeur; une remorque;
-Genre (voiture, autobus, camion, camionnette, tracteur, motocycle avec ou sans sidecar, cycle avec moteur auxiliaire)
-
-Garanti par ..............................................................................
-Délivré par ..............................................................................
-Titulaire ......................................................) (en
-Résidence normale ......................................) lettres
-ou siège d’exploitation ................................) majuscules)
-
-_______________________________________
-
-Valable jusqu’au .........................................................inclus
-
-_______________________________________
-
-pour (pays de validité) ............................................................
-
-Triptyque no
-
-Ce volet doit être détaché et conservé par le bureau de
-douane de sortie pour être renvoyé au bureau de douane de
-première entrée.
-
-pour (pays de validité) ............................................................
-
-Ce véhicule est admis à l’importation, à charge pour le titulaire de le réexporter au plus tard à la date mentionnée cidessus et de se conformer aux lois et règlements de douane
-sur l’importation temporaire des véhicules à moteur dans le
-pays visité, sous la garantie de ..............................................
-(association garante), en vertu d’un engagement que cette
-association a pris envers
-...........................................................(autorités douanières).
-
-2 Volet de sortie
-
-Triptyque no
+22
 
 0.631.252.52
-Ordinamento generale
 
 Importazione temporanea di veicoli stradali commerciali
-
-Signature de l’agent de la douane:
-
-Signature de l’agent de la douane:
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante du volet no 3.
-
-Timbre
-du bureau
-de douane
-
-Date de réexportation définitive .............................................
-par le bureau de .......................................................................
-
-Ne pas omettre de remplir de la même façon la partie
-correspondante des volets nos 1 et 3.
-_________________________________________________
-
-Timbre
-du bureau
-de douane
-
-Date d’entrée ...........................................................................
-par le bureau de .......................................................................
-..................................................................................................
-Volet pris en charge sous le no ...............................................
-
-________________________________________
 
 Pneumatiques de rechange ......................................................
 Appareil de radio (indiquer la marque) ..................................
@@ -1176,9 +1164,33 @@ Divers .........................................................................
 Poids net du véhicule, en kg ...................................................
 Valeur du véhicule ..................................................................
 
-23
+________________________________________
 
-0.631.252.52
+Date d’entrée ...........................................................................
+par le bureau de .......................................................................
+..................................................................................................
+Volet pris en charge sous le no ...............................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante des volets nos 1 et 3.
+_________________________________________________
+Date de réexportation définitive .............................................
+par le bureau de .......................................................................
+Timbre
+du bureau
+de douane
+
+Signature de l’agent de la douane:
+
+Ne pas omettre de remplir de la même façon la partie
+correspondante du volet no 3.
+
+23
 
 0.631.252.52
 
@@ -1190,7 +1202,8 @@ Proroga della validità del libretto di passaggi in dogana
 1 La formula di proroga della validità dev’essere conforme al modulo contenuto nel
 
 presente allegato.
-Essa è compilata in inglese o in francese. Le menzioni in essa contenute possono essere ripetute in un’altra lingua36.
+Essa è compilata in inglese o in francese. Le menzioni in essa contenute possono
+essere ripetute in un’altra lingua36.
 2 La persona che chiede la proroga e l’associazione garante che si occupa di questa
 domanda devono osservare la seguente procedura:
 
@@ -1210,7 +1223,8 @@ b.
 
 L’associazione garante, se giudica che la domanda può essere presentata alla
 dogana, stampa, mediante uno stampino umido, la formula menzionata nel
-capoverso 1, sulla copertina del libretto di passaggi in dogana, nel luogo riservato a tale scopo.
+capoverso 1, sulla copertina del libretto di passaggi in dogana, nel luogo
+riservato a tale scopo.
 
 c.
 
@@ -1221,11 +1235,14 @@ d.
 
 La durata della proroga non deve oltrepassare il termine ragionevolmente
 necessario a compire il viaggio, ossia, d’ordinario, uno spazio non maggiore
-di tre mesi a contare dal giorno della scadenza del libretto di passaggi in dogana.
+di tre mesi a contare dal giorno della scadenza del libretto di passaggi in
+dogana.
 
 e.
 
-Successivamente, l’associazione garante trasmette il libretto all’autorità doganale competente del suo Paese. Essa vi allega la domanda del titolare, corredata dei documenti giustificativi.
+Successivamente, l’associazione garante trasmette il libretto all’autorità
+doganale competente del suo Paese. Essa vi allega la domanda del titolare,
+corredata dei documenti giustificativi.
 
 f.
 
@@ -1237,18 +1254,19 @@ assegna un numero d’ordine o di registrazione, vi menziona il luogo, il
 giorno e la sua qualità. Indi, firma la formula e vi appone il bollo ufficiale
 della dogana.
 
-Originario allegato 4.
-Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992 (RU
-1993 1183).
-
-Importazione temporanea di veicoli stradali commerciali
-
 g.
-
-0.631.252.52
 
 Dopo di che, il libretto di passaggi in dogana è ritrasmesso all’associazione
 garante, che lo restituisce all’interessato.
+
+Originario all. 4.
+Nuovo testo giusta la mod. approvata dal CF il 20 gen. 1993, in vigore il 30 ott. 1992
+(RU 1993 1183).
+
+Importazione temporanea di veicoli stradali commerciali
+
+0.631.252.52
+
 Paese .....................................................
 
 N. ..........................................................
@@ -1294,16 +1312,17 @@ doganale
 Ordinamento generale
 
 Allegato 4 37
+
 Modulo di certificato per la sanazione dei documenti
-d'importazione temporanea non scaricati, distrutti,
+d’importazione temporanea non scaricati, distrutti,
 smarriti o rubati
 
 37
 
 26
 
-Originario allegato 5. Nuovo testo giusta la mod. approvata dal CF il 30 gen. 1993, in
-vigore il 30 ott. 1992 (RU 1993 1183). I modelli, pubblicati nella RU 1992 1183,
+Originario all. 5. Nuovo testo giusta la mod. approvata dal CF il 30 gen. 1993,
+in vigore il 30 ott. 1992 (RU 1993 1183). I modelli, pubblicati nella RU 1992 1183,
 non sono riprodotti nella presente Raccolta.
 
 Importazione temporanea di veicoli stradali commerciali
@@ -1355,7 +1374,7 @@ Fatto a Ginevra, il diciotto maggio millenovecentocinquantasei, in un solo esemp
 
 Ordinamento generale
 
-Campo di applicazione della convenzione il 4 maggio 2004
+Campo d’applicazione l’8 ottobre 201338
 Stati partecipanti
 
 Ratifica
@@ -1375,13 +1394,12 @@ Cambogia
 Cina
 Hong Konga
 Cipro
-Comunità europea
 Croazia
 Cuba
 Danimarca
 Finlandia
 Francia
-Germania*
+Germania
 Grecia
 Irlanda
 Italia
@@ -1389,8 +1407,10 @@ Kirghizistan
 Lituania
 Lussemburgo
 Macedonia
+Moldova
+Montenegro
 Norvegia
-Paesi Bassi
+Paesi Bassib
 Polonia
 Portogallo
 Regno Unito
@@ -1399,11 +1419,7 @@ Guernesey
 Isola di Man
 Jersey
 Romania*
-Serbia e Montenegro
-Sierra Leone
-Singapore
-Slovenia
-Spagna
+Serbia
 
 19 dicembre
 31 ottobre
@@ -1447,7 +1463,6 @@ Spagna
 
 6 giugno
 2 febbraio
-1° febbraio
 31 agosto
 16 settembre
 8 gennaio
@@ -1461,6 +1476,8 @@ Spagna
 3 gennaio
 28 gennaio
 20 dicembre
+14 maggio
+23 ottobre
 11 luglio
 27 luglio
 6 maggio
@@ -1472,14 +1489,9 @@ Spagna
 30 luglio
 7 gennaio
 12 marzo
-13 marzo
-15 agosto
-3 novembre
-17 novembre
 
 1997
 1983 S
-1996 A
 1994 S
 1965 A
 1959 A
@@ -1493,6 +1505,8 @@ Spagna
 2003 A
 1964
 1999 S
+2013 A
+2006 S
 1966 A
 1960
 1959
@@ -1504,14 +1518,9 @@ Spagna
 1959
 1966 A
 2001 S
-1962 S
-1966 S
-1992 S
-1958 A
 
 1° luglio
 16 agosto
-1° maggio
 8 ottobre
 15 dicembre
 8 aprile
@@ -1525,6 +1534,8 @@ Spagna
 3 aprile
 27 aprile
 17 novembre
+12 agosto
+3 giugno
 9 ottobre
 25 ottobre
 4 agosto
@@ -1536,14 +1547,9 @@ Spagna
 28 ottobre
 7 aprile
 27 aprile
-27 aprile
-9 agosto
-25 giugno
-8 aprile
 
 1997
 1960
-1996
 1991
 1965
 1959
@@ -1557,6 +1563,8 @@ Spagna
 2003
 1964
 1991
+2013
+2006
 1966
 1960
 1959
@@ -1568,14 +1576,18 @@ Spagna
 1959
 1966
 1992
-1961
-1965
-1991
-1959
+
+38
 
 28
 
 Entrata in vigore
+
+RU 1960 1083, 1975 472, 1983 519, 2004 3673, 2009 65 e 2013 3529.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+0.631.252.52
 
 Importazione temporanea di veicoli stradali commerciali
 
@@ -1586,46 +1598,75 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sierra Leone
+Singapore
+Slovenia
+Spagna
 Svezia
 Svizzera*
+Turchia
 Ungheria
+Unione Europea
 Uzbekistan
 
+13 marzo
+15 agosto
+3 novembre
+17 novembre
 16 gennaio
 7 luglio
+10 maggio
 23 luglio
+1° febbraio
 11 gennaio
 
-0.631.252.52
+*
+a
+
+b
 
 Entrata in vigore
 
+1962 S
+1966 S
+1992 S
+1958 A
 1958
 1960
+2005 A
 1957
+1996 A
 1999 A
 
+27 aprile
+9 agosto
+25 giugno
+8 aprile
 8 aprile
 5 ottobre
+8 agosto
 8 aprile
+1° maggio
 11 aprile
 
+1961
+1965
+1991
+1959
 1959
 1960
+2005
 1959
+1996
 1999
 
-*
-
-Riserve e dichiarazioni vedi qui appresso
-
-a
-
-Dal 20 dicembre 1960 al 30 giugno 1997, la Convenzione era applicabile a Hong Kong in
-base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997, Hong
-Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese del 6 giugno, la Convenzione è applicabile anche
-alla RAS Hong Kong dal 1° luglio 1997.Campo d’applicazione della convenzione il 1° luglio 1993
+Riserve e dichiarazioni, vedi qui appresso.
+Dal 20 dic. 1960 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu., la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997
+Al Regno in Europa.
 
 Riserve e dichiarazioni
 Algeria
@@ -1636,9 +1677,9 @@ dell’articolo 38, capoversi 2 e 3 della convenzione, ritenendo che una controv
 relativa all’interpretazione e all’applicazione della convenzione potrà essere sottoposta all’arbitrato solamente previo consenso di tutte le parti in litigio.
 Svizzera
 La convenzione s’applica parimenti al Principato del Liechtenstein fintantoché esso
-sarà vincolato alla Svizzera da un trattato d’unione doganale.38
+sarà vincolato alla Svizzera da un trattato d’unione doganale.39
 
-38
+39
 
 RS 0.632.112.514
 
