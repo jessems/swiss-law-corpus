@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2008-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20081021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20081021-fr-pdf-a.pdf"
+version: "2008-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20081025/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20081025-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 21 octobre 2008)
+du 2 octobre 2000 (Etat le 25 octobre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -292,8 +292,8 @@ http://www.un.org/french/sc/committees/1267/consolist.shtml
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 25 avril 2008 (RO 2008 1927). Voir
 aussi les modifications du 8 mai 2008 (RO 2008 2161), du 23 juin 2008 (RO 2008 3181),
-du 27 août 2008 (RO 2008 4091) et du 14 oct. 2008, en vigueur depuis le 21 oct. 2008
-(RO 2008 4729).
+du 27 août 2008 (RO 2008 4091), du 14 oct. 2008 (RO 2008 4729) et du 22 oct. 2008, en
+vigueur depuis le 25 oct. 2008 (RO 2008 4895).
 Une mise à jour de l’annexe 2 est publiée au RO tous les six mois. La version la plus récente du texte complet de l’annexe 2 ainsi que les modifications subséquentes peuvent
 être obtenues auprès du Secrétariat d’Etat à l’économie (SECO), Task Force Sanctions,
 Effingerstrasse 27, 3003 Berne. L’annexe 2 et ses modifications peuvent également être
@@ -3910,16 +3910,15 @@ Daghestan q) Duisi, Georgia r) Tbilisi, Georgia s) Nazran, Ingushetia t) Burgeme
 Box 1055, Peshawar, Pakistan x) Azovskaya 6, km. 3, off. 401, Moscow, Russia
 113149 y) Ulitsa Oktyabr’skaya, dom. 89, Moscow, Russia 127521 z) P.O. Box
 1937, Khartoum, Sudan aa) P.O. Box 7600, Jeddah 21472, Saudi Arabia ab) P.O.
-Box 10845, Riyadh 11442, Saudi Arabia ac) Dushanbe, Tajikistan ad) United
-Kingdom ae) Afghanistan af) Bangladesh ag) Gaza Strip ah) Bosnia and
-Herzegovina ai) Yemen Listed on: 21 Nov. 2002 (amended on 24 Jan. 2003) Other
-information: Employer Identification Number (United States of America): 363823186.
+Box 10845, Riyadh 11442, Saudi Arabia ac) Dushanbe, Tajikistan ad) United Kingdom ae) Afghanistan af) Bangladesh ag) Gaza Strip ah) Bosnia and Herzegovina
+ai) Yemen Listed on: 21 Nov. 2002 (amended on 24 Jan. 2003) Other information: Employer Identification Number (United States of America): 36-3823186.
 QE.B.94.02. Name: BENEVOLENCE INTERNATIONAL FUND
 A.k.a.: Benevolent International Fund F.k.a.: na Address: a) (Last known address)
 2465 Cawthra Rd., Unit 203, Mississauga, Ontario, L5A 3P2 Canada b) (Last
 known address) P.O. Box 1508, Station B, Mississauga, Ontario, L4Y 4G2 Canada
 c) (Last known address) P.O. Box 40015, 75 King Street South, Waterloo, Ontario,
-
+N2J 4V1 Canada d) (Last known address) 92 King Street, 201, Waterloo, Ontario,
+N2J 1P5 Canada Listed on: 21 Nov. 2002 Other information: na
 82
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -3927,8 +3926,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-N2J 4V1 Canada d) (Last known address) 92 King Street, 201, Waterloo, Ontario,
-N2J 1P5 Canada Listed on: 21 Nov. 2002 Other information: na
 QE.B.95.02. Name: BOSANSKA IDEALNA FUTURA
 A.k.a.: a) BIF-Bosnia b) Bosnian Ideal Future F.k.a.: na Address: a) Salke
 Lagumdzije 12, 71000 Sarajevo, Bosnia-Herzegovina b) Hadzije Mazica Put 16F,
@@ -3966,16 +3963,15 @@ Belgian addresses incorrect: these are the addresses of Putte et Bruxelles de
 l’association sans but lucratif since 1998.
 QE.H.8.01. Name: HARAKAT UL-MUJAHIDIN/HUM
 A.k.a.: a) Al-Faran b) Al-Hadid c) Al-Hadith d) Harakat Ul-Ansar e) HUA f) Harakat Ul- Mujahideen F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
-
+QE.H.57.01. Name: HEYATUL ULYA
+A.k.a.: na F.k.a.: na Address: Mogadishu, Somalia Listed on: 9 Nov. 2001 Other
+information: na
 83
 
 946.203
 
 Commerce extérieur
 
-QE.H.57.01. Name: HEYATUL ULYA
-A.k.a.: na F.k.a.: na Address: Mogadishu, Somalia Listed on: 9 Nov. 2001 Other
-information: na
 QE.I.127.06. Name: INTERNATIONAL ISLAMIC RELIEF ORGANIZATION,
 INDONESIA, BRANCH OFFICE
 A.k.a.: a) International Islamic Relief Agency b) International Relief Organization
@@ -4006,6 +4002,9 @@ A.k.a.: a) Jama’at al-Jihad b) Libyan Society c) Kazakh Jama’at d) Jamaat Mo
 Jihad Group of Uzbekistan i) al-Djihad al-Islami j) Zamaat Modzhakhedov Tsentralnoy Asii k) Islamic Jihad Union F.k.a.: na Address: na Listed on: 1 Jun. 2005
 (amended on 19 Apr. 2006, 20 Feb. 2008) Other information: na
 
+QE.I.10.01. Name: ISLAMIC MOVEMENT OF UZBEKISTAN
+A.k.a.: IMU F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
+
 84
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -4013,8 +4012,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-QE.I.10.01. Name: ISLAMIC MOVEMENT OF UZBEKISTAN
-A.k.a.: IMU F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
 QE.J.19.01. Name: JAISH-I-MOHAMMED
 A.k.a.: Army of Mohammed F.k.a.: na Address: Pakistan Listed on: 17 Oct. 2001
 Other information: na
@@ -4051,13 +4048,6 @@ QE.M.13.01. Name: MAMOUN DARKAZANLI IMPORT-EXPORT COMPANY
 A.k.a.: a) Darkazanli Company b) Darkazanli Export-Import Sonderposten F.k.a.:
 na Address: Uhlenhorsterweg 34 11 Hamburg, Germany Listed on: 6 Oct. 2001
 Other information: na
-
-85
-
-946.203
-
-Commerce extérieur
-
 QE.M.122.06.
 Name:
 MEADOWBROOK
@@ -4066,6 +4056,12 @@ LIMITED
 A.k.a.: na F.k.a.: na Address: 44 Upper Belgrave Road, Clifton, Bristol, BS8 2XN,
 United Kingdom Listed on: 7 Feb. 2006 Other information: Registration number:
 05059698
+85
+
+946.203
+
+Commerce extérieur
+
 QE.M.89.02. Name: MOROCCAN ISLAMIC COMBATANT GROUP
 A.k.a.: Groupe Islamique Combattant Marocain F.k.a.: na Address: na Listed on:
 10 Oct. 2002 Other information: na
@@ -4098,6 +4094,11 @@ QE.R.60.01. Name: RED SEA BARAKAT COMPANY LIMITED
 A.k.a.: na F.k.a.: na Address: a) Mogadishu, Somalia b) Dubai, United Arab
 Emirates Listed on: 9 Nov. 2001 Other information: na
 
+QE.R.70.02. Name: REVIVAL OF ISLAMIC HERITAGE SOCIETY (RIHS)
+A.k.a.: a) Jamiat Ihia Al-Turath Al-Islamiya b) Revival of Islamic Society Heritage
+on the African Continent c) Jamia Ihya ul Turath F.k.a.: na Address: a) Pakistan
+b) Afghanistan Listed on: 11 Jan. 2002 (amended on 25 Jul. 2006) Other informa-
+
 86
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -4105,10 +4106,7 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-QE.R.70.02. Name: REVIVAL OF ISLAMIC HERITAGE SOCIETY (RIHS)
-A.k.a.: a) Jamiat Ihia Al-Turath Al-Islamiya b) Revival of Islamic Society Heritage
-on the African Continent c) Jamia Ihya ul Turath F.k.a.: na Address: a) Pakistan
-b) Afghanistan Listed on: 11 Jan. 2002 (amended on 25 Jul. 2006) Other information: NOTE: Only the Pakistan and Afghanistan offices of this entity are hereby
+tion: NOTE: Only the Pakistan and Afghanistan offices of this entity are hereby
 designated
 QE.R.100.03. Name: RIYADUS-SALIKHIN RECONNAISSANCE AND
 SABOTAGE BATTALION OF CHECHEN MARTYRS (RSRSBCM)
@@ -4141,17 +4139,16 @@ QE.S.101.03. Name: SPECIAL PURPOSE ISLAMIC REGIMENT (SPIR)
 A.k.a.: a) The Islamic Special Purpose Regiment b) The al-Jihad-Fisi-Sabililah
 Special Islamic Regiment c) Islamic Regiment of Special Meaning F.k.a.: na
 Address: na Listed on: 4 Mar. 2003 (amended on 25 Jul. 2006) Other information: na
-
+QE.T.108.04. Name: TAIBAH INTERNATIONAL-BOSNIA OFFICES
+A.k.a.: a) Taibah International Aid Agency b) Taibah International Aid Association
+c) Al Taibah, Intl. d) Taibah International Aide Association F.k.a.: na Address:
+a) Avde Smajlovic 6, Sarajevo, BiH b) 26 Tabhanska Street, Visoko, BiH c) No.3
 87
 
 946.203
 
 Commerce extérieur
 
-QE.T.108.04. Name: TAIBAH INTERNATIONAL-BOSNIA OFFICES
-A.k.a.: a) Taibah International Aid Agency b) Taibah International Aid Association
-c) Al Taibah, Intl. d) Taibah International Aide Association F.k.a.: na Address:
-a) Avde Smajlovic 6, Sarajevo, BiH b) 26 Tabhanska Street, Visoko, BiH c) No.3
 Velika Cilna Ulica, Visoko, BiH d) No. 26 Tahbanksa Ulica, Sarajevo, BiH Listed
 on: 11 May 2004 Other information: na
 QE.T.14.01. Name: THE ORGANIZATION OF AL-QAIDA IN THE ISLAMIC
