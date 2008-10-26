@@ -4,8 +4,8 @@ sr: "0.740.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/40/442_430_444"
 title: "Convention du 20 avril 1921 sur la liberté du transit"
 lang: "fr"
-version: "2005-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/442_430_444/20050217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-40-442_430_444-20050217-fr-pdf-a.pdf"
+version: "2008-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/442_430_444/20081027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-40-442_430_444-20081027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19241
 Instrument de ratification déposé par la Suisse le 14 juillet 1924
 Entrée en vigueur pour la Suisse le 12 octobre 1924
 
-(Etat le 5 avril 2005)
+(Etat le 27 octobre 2008)
 
 L’Albanie, l’Autriche, la Belgique, la Bolivie, le Brésil, la Bulgarie, le Chili, la
 Chine, la Colombie, le Costa-Rica, Cuba, le Danemark, l’Empire britannique (avec
@@ -134,9 +134,9 @@ des Hautes Parties Contractantes.
 8
 9
 
-Voir note à l'art. 4.
-Voir note à l'art. 4.
-Voir note à l'art. 4.
+Voir note à l’art. 4.
+Voir note à l’art. 4.
+Voir note à l’art. 4.
 
 3
 
@@ -160,7 +160,7 @@ Voir la note à l’art. 4.
 Liberté du transit
 
 Champ d’application de la convention et du Statut
-le 17 février 2005
+le 27 octobre 200811
 Etats parties
 
 Ratification
@@ -200,52 +200,46 @@ Laos
 Lesotho
 Lettonie
 Liban
+Libéria
 Luxembourg
 Malte
 Maurice
 Népal
 Nigéria
 Norvège
-Nouvelle-Zélande
 
 8 octobre
-9 avril
-25 octobre
-15 novembre
-16 mai
-1er septembre
-11 juin
-12 avril
-19 mars
-
 1921
+9 avril
 1924 A
+25 octobre
 1988 S
-1923
+15 novembre 1923
+16 mai
 1927
-1993 S
+1er septembre 1993 S
+11 juin
 1922
+12 avril
 1971 S
+19 mars
 1928
 
 31 octobre
+1922
 7 juillet
-1er novembre
+1924
+1er novembre 1981
 13 février
+1924
 14 août
-6 mars
-31 octobre
-9 novembre
-17 juin
-
-1922
-1924
-1981
-1924
 1927
+6 mars
 1992
+31 octobre
 1922
-1953
+9 novembre 1953
+17 juin
 1928
 
 6 juin
@@ -268,41 +262,13 @@ Nouvelle-Zélande
 23 octobre
 29 septembre
 7 février
+16 septembre
 19 mars
 13 mai
 18 juillet
 22 août
 3 novembre
 4 septembre
-2 août
-
-1997
-1992 S
-1922
-1929
-1925
-1972 S
-1923
-1924
-1999 A
-1924
-1928 A
-1922
-1931
-1930 A
-1922
-1924
-1956 S
-1973 S
-1923
-1929 A
-1930
-1966 S
-1969 S
-1966 A
-1967 A
-1923
-1922
 
 1er juillet
 8 octobre
@@ -324,13 +290,43 @@ Nouvelle-Zélande
 4 octobre
 28 décembre
 8 mai
+15 décembre
 17 juin
 21 septembre
 12 mars
 20 novembre
 1er février
 3 décembre
-31 octobre
+
+11
+
+1997
+1992 S
+1922
+1929
+1925
+1972 S
+1923
+1924
+1999 A
+1924
+1928 A
+1922
+1931
+1930 A
+1922
+1924
+1956 S
+1973 S
+1923
+1929 A
+2005 A
+1930
+1966 S
+1969 S
+1966 A
+1967 A
+1923
 
 1997
 1991
@@ -352,126 +348,89 @@ Nouvelle-Zélande
 1966
 1923
 1929
+2005
 1930
 1964
 1968
 1966
 1968
 1923
-1922
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 5
 
 0.740.4
 
-Etats parties
-
 Réglementation générale et trafic combiné
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Pays-Bas
-17 avril
-Curaçao
-17 avril
-Indes néerlandaises
-17 avril
-Suriname
-17 avril
-Pologne
-8 octobre
-République tchèque
-9 février
-Roumanie
-5 septembre
-2 août
-Royaume-Uni*
-Brunéi
-22 août
-Etats malais fédérés et non
-fédérés
-22 août
-Palestine
-28 janvier
-Rwanda
-10 février
-Saint-Vincent-et-les Grenadines 5 septembre
-Serbie-et-Monténégro
-7 mai
-Slovaquie
-28 mai
-Slovénie
-6 juillet
-Suède
-19 janvier
-Suisse
-14 juillet
-Swaziland
-24 novembre
-Syrie
-7 février
-Thaïlande
-29 novembre
-Turquie
-27 juin
-Zimbabwe
-1er décembre
-*
-
-6
-
 Entrée en vigueur
 
-1924
-1924
-1924
-1924
-1924
-1996 S
-1923
-1922
-1923 A
+Nouvelle-Zélande
+Pays-Bas
+Pologne
+République tchèque
+Roumanie
+Royaume-Uni*
+Rwanda
+Saint-Vincent-et-les Grenadines
+Serbie
+Slovaquie
+Slovénie
+Suède
+Suisse
+Swaziland
+Syrie
+Thaïlande
+Turquie
+Zimbabwe
 
-16 juillet
-16 juillet
-16 juillet
+2 août
+1922
+17 avril
+1924
+8 octobre
+1924
+9 février
+1996 S
+5 septembre 1923
+2 août
+1922
+10 février
+1965 S
+5 septembre 2001 S
+7 mai
+1930
+28 mai
+1993 S
+6 juillet
+1992 S
+19 janvier
+1925
+14 juillet
+1924
+24 novembre 1969 A
+7 février
+1929 A
+29 novembre 1922 A
+27 juin
+1933
+1er décembre 1998 S
+
+31 octobre
 16 juillet
 6 janvier
 1er janvier
 4 décembre
 31 octobre
-20 novembre
-
-1924
-1924
-1924
-1924
-1925
-1993
-1923
-1922
-1923
-
-1923 A
-1924 A
-1965 S
-2001 S
-1930
-1993 S
-1992 S
-1925
-1924
-1969 A
-1929 A
-1922 A
-1933
-1998 S
-
-20 novembre
-27 avril
 1er juillet
 27 octobre
 5 août
@@ -485,8 +444,16 @@ Entrée en vigueur
 25 septembre
 18 avril
 
-1923
+*
+
+6
+
+1922
 1924
+1925
+1993
+1923
+1922
 1962
 1979
 1930
