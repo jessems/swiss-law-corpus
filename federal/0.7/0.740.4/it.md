@@ -4,8 +4,8 @@ sr: "0.740.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/40/442_430_444"
 title: "Convenzione del 20 aprile 1921 sulla libertà di transito"
 lang: "it"
-version: "2005-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/442_430_444/20050217/it/pdf-a/fedlex-data-admin-ch-eli-cc-40-442_430_444-20050217-it-pdf-a.pdf"
+version: "2008-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/442_430_444/20081027/it/pdf-a/fedlex-data-admin-ch-eli-cc-40-442_430_444-20081027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 giugno 19242
 Istrumento di ratificazione depositato dalla Svizzera il 14 luglio 1924
 Entrata in vigore per la Svizzera il 12 ottobre 1924
 
-(Stato 5 aprile 2005)
+(Stato 27 ottobre 2008)
 
 L’Albania, l’Austria, il Belgio, la Bolivia, il Brasile, la Bulgaria, il Cile, la Cina, la
 Colombia, la Costa Rica, Cuba, la Danimarca, l’Impero britannico (con la Nuova
@@ -105,7 +105,7 @@ Dopo lo scioglimento della Società delle nazioni, incaricato delle funzioni qui
 à il Segretariato generale della Società delle Nazioni Unite (FF 1946, II 1222, 1227 e seg.
 ediz. ted. 1181, 1187 e seg. ediz. franc.).
 
-Libertà del transito – Conv.
+Libertà del transito. Conv.
 
 0.740.4
 
@@ -165,10 +165,9 @@ Vedi la nota all’art. 4.
 
 0.740.4
 
-Libertà del transito – Conv.
+Libertà del transito. Conv.
 
-Campo d'applicazione della convenzione e dello Statuto12
-il 17 febbraio 2005
+Campo d'applicazione il 27 ottobre 200812
 Stati partecipanti
 
 Ratifica
@@ -183,6 +182,7 @@ Belgio
 Bosnia e Erzegovina
 Bulgaria
 Cambogia
+Ceca, Repubblica
 Cile
 Cina
 Hong Kong*
@@ -204,6 +204,7 @@ Laos
 Lesotho
 Lettonia
 Libano
+Liberia
 Lussemburgo
 Malta
 Maurizio
@@ -211,6 +212,8 @@ Nepal
 Nigeria
 Norvegia
 Nuova Zelanda
+Paesi Bassi
+Polonia
 
 8 ottobre
 25 ottobre
@@ -219,6 +222,7 @@ Nuova Zelanda
 1° settembre
 11 giugno
 12 aprile
+9 febbraio
 19 marzo
 
 1921
@@ -228,24 +232,23 @@ Nuova Zelanda
 1993 S
 1922
 1971 S
+1996 S
 1928
 
 31 ottobre
-1° novembre
+1922
+1° novembre 1981
 13 febbraio
-14 agosto
-6 marzo
-31 ottobre
-9 novembre
-17 giugno
-
-1922
-1981
 1924
+14 agosto
 1927
+6 marzo
 1992
+31 ottobre
 1922
-1953
+9 novembre 1953
+1° gennaio 1993
+17 giugno
 1928
 
 6 giugno
@@ -267,6 +270,7 @@ Nuova Zelanda
 23 ottobre
 29 settembre
 7 febbraio
+16 settembre
 19 marzo
 13 maggio
 18 luglio
@@ -274,6 +278,8 @@ Nuova Zelanda
 3 novembre
 4 settembre
 2 agosto
+17 aprile
+8 ottobre
 
 1997
 1992 S
@@ -294,6 +300,7 @@ Nuova Zelanda
 1973 S
 1923
 1929 A
+2005 A
 1930
 1966 S
 1969 S
@@ -301,6 +308,8 @@ Nuova Zelanda
 1967 A
 1923
 1922
+1924
+1924
 
 1° luglio
 8 ottobre
@@ -321,6 +330,7 @@ Nuova Zelanda
 4 ottobre
 28 dicembre
 8 maggio
+15 dicembre
 17 giugno
 21 settembre
 12 marzo
@@ -328,6 +338,12 @@ Nuova Zelanda
 1° febbraio
 3 dicembre
 31 ottobre
+16 luglio
+6 gennaio
+
+12
+
+Entrata in vigore
 
 1997
 1991
@@ -348,6 +364,7 @@ Nuova Zelanda
 1966
 1923
 1929
+2005
 1930
 1964
 1968
@@ -355,12 +372,11 @@ Nuova Zelanda
 1968
 1923
 1922
+1924
+1925
 
-12
-
-Entrata in vigore
-
-RS 0.740.41
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
@@ -375,21 +391,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Paesi Bassi
-Curaçao
-Indie olandesi
-Suriname
-Polonia
 Regno Unito*
-Brunei
-Palestina
-Stati malesi federati e non
-federati
-Repubblica Ceca
 Romania
 Ruanda
 Saint Vincent e Grenadine
-Serbia e Montenegro
+Serbia
 Siria
 Slovacchia
 Slovenia
@@ -402,44 +408,7 @@ Turchia
 Ungheria
 Zimbabwe
 
-17 aprile
-17 aprile
-17 aprile
-17 aprile
-8 ottobre
 2 agosto
-22 agosto
-28 gennaio
-
-1924
-1924
-1924
-1924
-1924
-1922
-1923 A
-1924 A
-
-16 luglio
-16 luglio
-16 luglio
-16 luglio
-6 gennaio
-31 ottobre
-20 novembre
-27 aprile
-
-1924
-1924
-1924
-1924
-1925
-1922
-1923
-1924
-
-22 agosto
-9 febbraio
 5 settembre
 10 febbraio
 5 settembre
@@ -456,12 +425,17 @@ Zimbabwe
 18 maggio
 1° dicembre
 
-1923 A
-1996 S
+*
+
+6
+
+Entrata in vigore
+
+1922
 1923
 1965 S
 2001 S
-1930
+1930 A
 1929 A
 1993 S
 1992 S
@@ -474,8 +448,7 @@ Zimbabwe
 1928 A
 1998 S
 
-20 novembre
-1° gennaio
+31 ottobre
 4 dicembre
 1° luglio
 27 ottobre
@@ -492,8 +465,7 @@ Zimbabwe
 16 agosto
 18 aprile
 
-1923
-1993
+1922
 1923
 1962
 1979
@@ -510,13 +482,7 @@ Zimbabwe
 1928
 1980
 
-*
-
-6
-
-Entrata in vigore
-
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.

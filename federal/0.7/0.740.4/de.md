@@ -4,8 +4,8 @@ sr: "0.740.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/40/442_430_444"
 title: "Übereinkommen vom 20. April 1921 über die Freiheit des Durchgangsverkehrs"
 lang: "de"
-version: "2005-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/442_430_444/20050217/de/pdf-a/fedlex-data-admin-ch-eli-cc-40-442_430_444-20050217-de-pdf-a.pdf"
+version: "2008-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/442_430_444/20081027/de/pdf-a/fedlex-data-admin-ch-eli-cc-40-442_430_444-20081027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19242
 Schweizerische Ratifikationsurkunde hinterlegt am 14. Juli 1924
 In Kraft getreten für die Schweiz am 12. Oktober 1924
 
-(Stand am 5. April 2005)
+(Stand am 27. Oktober 2008)
 
 Albanien, Österreich, Belgien, Bolivien, Brasilien, Bulgarien, Chile, China,
 Kolumbien, Costa Rica, Kuba, Dänemark, das Britische Reich (mit Neuseeland und
@@ -165,14 +165,12 @@ Siehe Fussn. zu Art. 4
 Freiheit des Durchgangsverkehrs – Übereink.
 
 Geltungsbereich des Übereinkommens und des Statuts am
-17. Februar 2005
+27. Oktober 200811
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
-
-In-Kraft-Treten
 
 Albanien
 Antigua und Barbuda
@@ -201,6 +199,7 @@ Laos
 Lesotho
 Lettland
 Libanon
+Liberia
 Luxemburg
 Malta
 Mauritius
@@ -208,13 +207,9 @@ Nepal
 Neuseeland
 Niederlande
 Curaçao
-Niederländisch-Indien
-Suriname
 Nigeria
 Norwegen
 Österreich
-Polen
-Ruanda
 
 8. Oktober
 25. Oktober
@@ -264,6 +259,7 @@ Ruanda
 23. Oktober
 29. September
 7. Februar
+16. September
 19. März
 13. Mai
 18. Juli
@@ -271,13 +267,9 @@ Ruanda
 2. August
 17. April
 17. April
-17. April
-17. April
 3. November
 4. September
 15. November
-8. Oktober
-10. Februar
 
 1997
 1922
@@ -299,6 +291,7 @@ Ruanda
 1973 N
 1923
 1929 B
+2005 B
 1930
 1966 N
 1969 N
@@ -306,13 +299,9 @@ Ruanda
 1922
 1924
 1924
-1924
-1924
 1967 B
 1923
 1923
-1924
-1965 N
 
 1. Juli
 11. Februar
@@ -334,6 +323,7 @@ Ruanda
 4. Oktober
 28. Dezember
 8. Mai
+15. Dezember
 17. Juni
 21. September
 12. März
@@ -341,13 +331,9 @@ Ruanda
 31. Oktober
 16. Juli
 16. Juli
-16. Juli
-16. Juli
 1. Februar
 3. Dezember
 13. Februar
-6. Januar
-1. Juli
 
 1997
 1923
@@ -369,6 +355,7 @@ Ruanda
 1966
 1923
 1929
+2005
 1930
 1964
 1968
@@ -376,13 +363,17 @@ Ruanda
 1922
 1924
 1924
-1924
-1924
 1968
 1923
 1924
-1925
-1962
+
+11
+
+Inkrafttreten
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 5
 
 0.740.4
@@ -395,14 +386,20 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Polen
+8. Oktober
+Ruanda
+10. Februar
 Rumänien
 5. September
 Schweden
 19. Januar
 Schweiz
 14. Juli
-Serbien und Montenegro
+Serbien
 7. Mai
+Simbabwe
+1. Dezember
 Slowakei
 28. Mai
 Slowenien
@@ -424,23 +421,16 @@ Ungarn
 18. Mai
 Vereinigtes Königreich*
 2. August
-Neufundland
-2. August
-Brunei, föderierte und nicht
-föderierte Malaiische
-Staaten
-22. August
-Palästina
-28. Januar
-Zimbabwe
-1. Dezember
 
-In-Kraft-Treten
+Inkrafttreten
 
+1924
+1965 N
 1923
 1925
 1924
 1930
+1998 N
 1993 N
 1992 N
 1929
@@ -452,12 +442,14 @@ In-Kraft-Treten
 1933
 1928 B
 1922
-1922
 
+6. Januar
+1. Juli
 4. Dezember
 19. April
 12. Oktober
 5. August
+18. April
 1. Januar
 25. Juni
 17. März
@@ -469,12 +461,14 @@ In-Kraft-Treten
 25. September
 16. August
 31. Oktober
-31. Oktober
 
+1925
+1962
 1923
 1925
 1924
 1930
+1980
 1993
 1991
 1930
@@ -486,19 +480,6 @@ In-Kraft-Treten
 1933
 1928
 1922
-1922
-
-1923 B
-1924 B
-1998 N
-
-20. November
-27. April
-18. April
-
-1923
-1924
-1980
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
