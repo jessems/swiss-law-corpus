@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/840"
 title: "Regolamento del Tribunale federale del 5 dicembre 2006 sulla comunicazione elettronica con le parti e le autorità inferiori (RCETF)"
 short: "RCETF"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20070101-it-pdf-a.pdf"
+version: "2008-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20081027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20081027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ le autorità inferiori
 173.110.29
 
 (RCETF)
-del 5 dicembre 2006 (Stato 27 dicembre 2006)
+del 5 dicembre 2006 (Stato 27 ottobre 2008)
 
 Il Tribunale federale svizzero,
 visti gli articoli 42 capoverso 4 e 60 capoverso 3 della legge del 17 giugno 20051
@@ -37,7 +37,7 @@ autorità inferiori, in particolare per quanto attiene alla trasmissione degli i
 
 quanto concerne la comunicazione da o verso domicili di notifica situati
 all’estero restano riservati i trattati internazionali.
-Art. 2
+Art. 22
 
 Definizioni
 
@@ -51,27 +51,33 @@ comunicazioni del Tribunale federale
 
 b.
 
-piattaforma di distribuzione:
+piattaforma di distribuzione
+riconosciuta:
 
-ufficio postale elettronico atto a fornire le
+ufficio postale elettronico, ai sensi dell’articolo 2 dell’ordinanza del 17 ottobre
+20073 concernente la comunicazione per
+via elettronica nell’ambito di un procedimento amministrativo, atto a fornire le
 seguenti prestazioni:
 – rilascio di ricevute che attestano il
 momento di una comunicazione;
 – messa a disposizione di caselle postali
 elettroniche;
-– tenuta di un registro degli utilizzatori
-della piattaforma di distribuzione;
 
 c.
 
-registro della piattaforma di
-distribuzione:
+casella postale elettronica:
 
-lista degli utilizzatori registrati sulla piattaforma di distribuzione;
+casella postale installata sulla piattaforma
+di distribuzione in cui sono depositate le
 
 RU 2006 5677
 1
 RS 173.110
+2
+Nuovo testo giusta il n.I dell'O del TF del 23 set. 2008, in vigore dal 27 ott. 2008
+(RU 2008 4691).
+3
+RS 172.021.2
 
 1
 
@@ -79,31 +85,24 @@ RS 173.110
 
 Autorità giudiziarie federali
 
-d.
-
-casella postale elettronica:
-
-casella postale installata sulla piattaforma di
-distribuzione in cui sono depositate le
 comunicazioni elettroniche pronte per il loro
 caricamento;
-
-e.
+d.
 
 firma elettronica riconosciuta: firma elettronica conforme alla legge del
-19 dicembre 20032 sulla firma elettronica
+19 dicembre 20034 sulla firma elettronica
 (FiEle).
 
-Art. 3
+Art. 35
 
-Iscrizione nel registro della piattaforma elettronica di distribuzione
+Iscrizione su una piattaforma elettronica di distribuzione
 
 1 Le parti che desiderano trasmettere i loro atti scritti per via elettronica al Tribunale
 
-federale devono iscriversi nel registro della piattaforma di distribuzione.
-2 L’iscrizione nel registro vale quale assenso alla notifica per via elettronica (art. 39
+federale devono iscriversi su una piattaforma di distribuzione riconosciuta.
+2 L’iscrizione su una piattaforma di distribuzione vale quale assenso alla notifica per
 
-cpv. 2 e 60 cpv. 3 LTF).
+via elettronica (art. 39 cpv. 2 e 60 cpv. 3 LTF).
 Art. 4
 
 Formato degli atti scritti
@@ -135,18 +134,7 @@ Il Tribunale federale esclude ogni responsabilità nel caso in cui la piattaform
 distribuzione non confermi la ricezione di un allegato entro il termine fissato.
 L’esclusione della responsabilità vale tanto per la connessione alla piattaforma di
 distribuzione quanto per la piattaforma stessa.
-
-2
-
-2
-
-RS 943.03
-
-Comunicazione elettronica con le parti e le autorità inferiori
-
 Art. 7
-
-173.110.29
 
 Notificazione degli atti giudiziari elettronici
 
@@ -154,6 +142,19 @@ Notificazione degli atti giudiziari elettronici
 
 distribuzione in attesa del suo ritiro. Il sistema può inviare per posta elettronica un
 invito a ritirare l’atto.
+4
+5
+
+2
+
+RS 943.03
+Nuovo testo giusta il n.I dell'O del 23 set. 2008, in vigore dal 27 ottobre 2008
+(RU 2008 4691).
+
+Comunicazione elettronica con le parti e le autorità inferiori
+
+173.110.29
+
 2 Il termine di giacenza di sette giorni inizia a decorrere dal deposito.
 3 Il caricamento dell’atto giudiziario da parte del destinatario determina il momento
 
@@ -165,7 +166,7 @@ Art. 8
 
 Modifica dell’annesso
 
-Il segretariato generale è abilitato ad adattare l’annesso al presente regolamento2
+Il segretariato generale è abilitato ad adattare l’annesso al presente regolamento6
 (indicazione degli indirizzi elettronici del Tribunale federale).
 Art. 9
 
@@ -173,7 +174,7 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° gennaio 2007.
 
-2
+6
 
 Questo annesso non è pubblicato nella RU.
 
