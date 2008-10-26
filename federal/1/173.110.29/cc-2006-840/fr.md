@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/840"
 title: "Règlement du Tribunal fédéral du 5 décembre 2006 sur la communication électronique avec les parties et les autorités précédentes (RCETF)"
 short: "RCETF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20070101-fr-pdf-a.pdf"
+version: "2008-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20081027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20081027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement du Tribunal fédéral
 sur la communication électronique avec les parties et
 les autorités précédentes
 (RCETF)
-du 5 décembre 2006 (Etat le 27 décembre 2006)
+du 5 décembre 2006 (Etat le 27 octobre 2008)
 
 Le Tribunal fédéral suisse,
 vu les art. 42, al. 4, et 60, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral
@@ -35,7 +35,7 @@ dossiers.
 3 Les traités internationaux demeurent réservés en ce qui concerne la communication
 
 électronique à partir ou vers des domiciles de notification situés à l’étranger.
-Art. 2
+Art. 22
 
 Définitions
 
@@ -48,28 +48,27 @@ arrêts, dispositifs, décisions et communications du Tribunal fédéral;
 
 b.
 
-plate-forme de distribution:
+plate-forme de distribution
+reconnue:
 
-guichet postal électronique pouvant fournir
-notamment les prestations suivantes:
+guichet postal électronique, au sens de
+l’art. 2 de l’ordonnance du 17 octobre
+2007 sur la communication électronique
+dans le cadre d’une procédure administrative3, pouvant fournir notamment les prestations suivantes:
 – fourniture des quittances attestant
 du moment d’une communication
 électronique;
 – mise à disposition de cases postales
 électroniques;
-– tenue d’un registre des utilisateurs
-de la plate-forme de distribution.
-
-c.
-
-registre de la plate-forme de
-distribution:
-
-liste des utilisateurs enregistrés sur la plateforme de distribution;
 
 RO 2006 5677
 1
 RS 173.110
+2
+Nouvelle teneur selon le ch. I de l’O du TF du 23 sept. 2008, en vigueur depuis le
+27 oct. 2008 (RO 2008 4691).
+3
+RS 172.021.2
 
 1
 
@@ -77,7 +76,7 @@ RS 173.110
 
 Autorités judiciaires fédérales
 
-d.
+c.
 
 case postale électronique:
 
@@ -86,25 +85,24 @@ de distribution dans laquelle sont déposés
 les messages électroniques en vue de leur
 téléchargement;
 
-e.
+d.
 
 signature électronique
 reconnue:
 
-signature électronique conforme à la loi
-fédérale du 19 décembre 2003 sur la
-signature électronique (SCSE)2.
+signature électronique conforme à la loi du
+19 décembre 2003 sur la signature électronique (SCSE)4.
 
-Art. 3
+Art. 35
 
-Inscription dans le registre de la plate-forme de distribution
+Inscription sur une plate-forme de distribution
 
 1 Les parties qui désirent transmettre leurs mémoires par voie électronique au Tribu-
 
-nal fédéral, doivent s’enregistrer dans le registre de la plate-forme de distribution.
-2 L’inscription dans le registre vaut acceptation de recevoir les notifications par voie
+nal fédéral, doivent s’enregistrer sur une plate-forme de distribution reconnue.
+2 L’inscription sur une plate-forme de distribution vaut acceptation de recevoir les
 
-électronique (art. 39, al. 2, et 60, al. 3, LTF).
+notifications par voie électronique (art. 39, al. 2, et 60, al. 3, LTF).
 Art. 4
 
 Format des mémoires
@@ -135,11 +133,14 @@ Exclusion de responsabilité
 Le Tribunal fédéral exclut toute responsabilité si la plate-forme de distribution ne
 confirme pas la réception du mémoire dans le délai fixé. L’exclusion de responsabilité vaut tant pour la connexion à la plate-forme de distribution que pour la plateforme elle-même.
 
-2
+4
+5
 
 2
 
 RS 943.03
+Nouvelle teneur selon le ch. I de l’O du TF du 23 sept. 2008, en vigueur depuis le
+27 oct. 2008 (RO 2008 4691).
 
 Communication électronique avec les parties et
 les autorités précédentes
@@ -165,16 +166,16 @@ Art. 8
 
 Modification de l’annexe
 
-Le secrétariat général est habilité à adapter l’annexe (mention des adresses électroniques du Tribunal fédéral)2.
+Le secrétariat général est habilité à adapter l’annexe (mention des adresses électroniques du Tribunal fédéral)6.
 Art. 9
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2007.
 
-2
+6
 
-L’annexe n'est pas publiée au RO.
+L’annexe n’est pas publiée au RO.
 
 3
 
