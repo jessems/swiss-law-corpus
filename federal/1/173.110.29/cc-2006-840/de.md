@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/840"
 title: "Reglement des Bundesgerichts vom 5. Dezember 2006 über den elektronischen Rechtsverkehr mit Parteien und Vorinstanzen (ReRBGer)"
 short: "ReRBGer"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20070101-de-pdf-a.pdf"
+version: "2008-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20081027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20081027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Parteien und Vorinstanzen
 173.110.29
 
 (ReRBGer)
-vom 5. Dezember 2006 (Stand am 27. Dezember 2006)
+vom 5. Dezember 2006 (Stand am 27. Oktober 2008)
 
 Das Schweizerische Bundesgericht,
 gestützt auf die Artikel 42 Absatz 4 und 60 Absatz 3 des Bundesgerichtsgesetzes vom
@@ -36,7 +36,7 @@ dessen Vorinstanzen, insbesondere für die Übermittlung der Gerichtsakten.
 3 Für den elektronischen Rechtsverkehr von ausländischen Zustellungsdomizilen oder
 
 an solche bleibt das Staatsvertragsrecht vorbehalten.
-Art. 2
+Art. 22
 
 Begriffe
 
@@ -50,27 +50,25 @@ Mitteilungen des Bundesgerichts;
 
 b.
 
-Zustellplattform:
+anerkannte Zustellplattform:
 
-elektronischer Postschalter, der namentlich
-die folgenden Dienstleistungen erbringen
-kann:
+elektronischer Postschalter im Sinne von
+Artikel 2 der Verordnung vom 17. Oktober
+20073 über die elektronische Übermittlung
+im Rahmen eines Verwaltungsverfahrens,
+der namentlich die folgenden Dienstleistungen erbringen kann:
 – Zustellen der Quittungen über den Zeitpunkt einer elektronischen Übermittlung;
 – Zurverfügungstellen von elektronischen
 Postfächern;
-– Führen eines Registers der Benutzer und
-Benutzerinnen der Zustellplattform;
-
-c.
-
-Register der Zustellplattform:
-
-Verzeichnis der auf der Zustellplattform
-registrierten Benutzer;
 
 AS 2006 5677
 1
 SR 173.110
+2
+Fassung gemäss Ziff. I der V des Bundesgerichts vom 23. Sep. 2008, in Kraft seit
+27. Okt. 2008 (AS 2008 4691).
+3
+SR 172.021.2
 
 1
 
@@ -78,31 +76,32 @@ SR 173.110
 
 Eidgenössische richterliche Behörden
 
+c.
+
+elektronisches Postfach:
+
+auf der Zustellplattform eingerichtetes
+Postfach, in welchem die elektronischen
+Meldungen zur Abholung bereitgestellt
+werden;
+
 d.
-
-Elektronisches Postfach:
-
-e.
 
 anerkannte elektronische
 Signatur:
 
-Art. 3
+ZertES4-konforme digitale Signatur.
 
-auf der Zustellplattform eingerichtetes
-Postfach, in welchem die elektronischen
-Meldungen zur Abholung bereit gestellt
-werden;
-ZertES2-konforme digitale Signatur.
+Art. 35
 
-Eintrag in das Register auf der Zustellplattform
+Eintrag auf einer Zustellplattform
 
 1 Die Parteien, die ihre Rechtsschriften dem Bundesgericht elektronisch zuzustellen
 
-wünschen, haben sich in das Register auf der Zustellplattform einzutragen.
-2 Der Eintrag in das Register gilt als Einverständnis, dass Zustellungen auf elektro-
+wünschen, haben sich auf einer anerkannten Zustellplattform einzutragen.
+2 Der Eintrag auf einer Zustellplattform gilt als Einverständnis, dass Zustellungen auf
 
-nischem Weg erfolgen können (Art. 39 Abs. 2 und 60 Abs. 3 BGG).
+elektronischem Weg erfolgen können (Art. 39 Abs. 2 und 60 Abs. 3 BGG).
 Art. 4
 
 Format der Rechtsschriften
@@ -133,12 +132,15 @@ Haftungsausschluss
 Das Bundesgericht schliesst jede Haftung aus, wenn die Zustellplattform den Empfang der Meldung nicht fristgerecht bestätigt. Der Haftungsausschluss gilt sowohl für
 die Verbindung zur Zustellplattform als auch für die Zustellplattform selber.
 
-2
+4
+5
 
 2
 
 BG vom 19. Dez. 2003 über Zertifizierungsdienste im Bereich der elektronischen
 Signatur (SR 943.03).
+Fassung gemäss Ziff. I der V des Bundesgerichts vom 23. Sep. 2008, in Kraft seit
+27. Okt. 2008 (AS 2008 4691).
 
 Elektronischer Rechtsverkehr mit Parteien und Vorinstanzen
 
@@ -164,14 +166,14 @@ Art. 8
 Änderung des Anhangs
 
 Das Generalsekretariat ist befugt, den Anhang (Bezeichnung der Zustelladressen des
-Bundesgerichts)3 anzupassen.
+Bundesgerichts)6 anzupassen.
 Art. 9
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
-3
+6
 
 Der Anhang ist in der AS nicht publiziert.
 
