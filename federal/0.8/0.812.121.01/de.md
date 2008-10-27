@@ -4,8 +4,8 @@ sr: "0.812.121.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941"
 title: "Protokoll vom 25. März 1972 zur Änderung des Einheits-Übereinkommens von 1961 über die Betäubungsmittel"
 lang: "de"
-version: "2004-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20040415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20040415-de-pdf-a.pdf"
+version: "2008-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20081028/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20081028-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. März 19952
 Schweizerische Beitrittsurkunde hinterlegt am 22. April 1996
 In Kraft getreten für die Schweiz am 22. Mai 1996
 
-(Stand am 13. Juli 2004)
+(Stand am 28. Oktober 2008)
 
 Präambel
 Die Vertragsparteien dieses Protokolls,
@@ -46,7 +46,8 @@ Buchstabe f und der Artikel 21bis, 23 und 24, für Kokablätter die Bestimmungen
 
 AS 1996 1941; BBl 1994 III 1273
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1996 1940
 3
@@ -59,9 +60,8 @@ SR 0.812.121.0
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 7. Der Opiummohn, der Kokastrauch, die Hanfkrautpflanze, das Mohnstroh
-und die Hanfblätter sind den entsprechenden, in den folgenden Artikeln vorgesehenen Kontrollmassnahmen unterstellt: Artikel 19 Absatz 1 Buchstabe
-e), Artikel 20 Absatz 1 Buchstabe g), Artikel 21bis und Artikel 22–24; 22, 26,
-und 27; 22 und 28; 25 und 28.»
+und die Hanfblätter sind den entsprechenden, in den folgenden Artikeln vorgesehenen Kontrollmassnahmen unterstellt: Artikel 19 Absatz 1 Buchstabe e), Artikel 20 Absatz 1 Buchstabe g), Artikel 21bis und Artikel 22–24; 22,
+26, und 27; 22 und 28; 25 und 28.»
 Art. 2
 
 Änderungen des Titels des Artikels 9 des Einheits-Übereinkommens
@@ -149,13 +149,11 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Hoheitsgebiet ohne irgendwelche Unterlassungen bei der Durchführung des
 Übereinkommens zu einem bedeutenden Zentrum des illegalen Anbaus, der
-illegalen Herstellung und Gewinnung, des unerlaubten Verkehrs oder der
-illegalen Verwendung von Betäubungsmitteln geworden ist oder offensichtlich eine schwere Gefahr läuft, es zu werden, hat das Organ das Recht, der
+illegalen Herstellung und Gewinnung, des unerlaubten Verkehrs oder der illegalen Verwendung von Betäubungsmitteln geworden ist oder offensichtlich eine schwere Gefahr läuft, es zu werden, hat das Organ das Recht, der
 betreffenden Regierung die Aufnahme von Beratungen vorzuschlagen. Unter
 Vorbehalt des dem Organ gemäss dem nachfolgenden Buchstaben d) zustehenden Rechts, die Vertragsparteien, den Rat oder die Kommission auf die
 Frage aufmerksam zu machen, behandelt es ein Ersuchen um Auskunft und
-eine aufgrund des vorliegenden Absatzes abgegebene Erklärung einer Regierung oder einen Vorschlag für Beratungen und die mit einer Regierung aufgenommenen Beratungen aufgrund der Bestimmungen des vorliegenden
-Absatzes als vertraulich.
+eine aufgrund des vorliegenden Absatzes abgegebene Erklärung einer Regierung oder einen Vorschlag für Beratungen und die mit einer Regierung aufgenommenen Beratungen aufgrund der Bestimmungen des vorliegenden Absatzes als vertraulich.
 
 4
 
@@ -168,9 +166,7 @@ der Bestimmungen dieses Übereinkommens erforderlichen Abhilfemassnahmen zu tref
 c)
 
 Das Organ kann, wie es dies für die Beurteilung einer unter Buchstabe a)
-erwähnten Angelegenheit als notwendig erachtet, der betreffenden Regierung vorschlagen, eine Untersuchung über die Angelegenheit auf ihrem
-Hoheitsgebiet in der von ihr für angemessen gehaltenen Art durchführen zu
-lassen. Entschliesst sich die betreffende Regierung, diese Untersuchung
+erwähnten Angelegenheit als notwendig erachtet, der betreffenden Regierung vorschlagen, eine Untersuchung über die Angelegenheit auf ihrem Hoheitsgebiet in der von ihr für angemessen gehaltenen Art durchführen zu lassen. Entschliesst sich die betreffende Regierung, diese Untersuchung
 durchzuführen, so kann sie das Organ ersuchen, die technischen Mittel und
 die Dienste einer oder mehreren Personen mit den erforderlichen Kenntnissen zur Verfügung zu stellen, um die Regierungsbeauftragten bei der beabsichtigten Untersuchung zu unterstützen. Die Person oder die Personen, die
 das Organ der Regierung zur Verfügung zu stellen beabsichtigt, bedürfen der
@@ -351,7 +347,7 @@ eingefügt:
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-«Artikel 21 bis Beschränkung der Opiumsgewinnung
+«Artikel 21bis Beschränkung der Opiumsgewinnung
 1. Die Opiumsgewinnung durch irgendeinen Staat oder ein Hoheitsgebiet
 soll so organisiert und kontrolliert werden, dass die in einem gegebenen Jahre erzeugte Menge soweit wie möglich die Schätzung der nach Artikel 19
 Absatz 1 Buchstabe f) zu gewinnende Menge Opium nicht überschreitet.
@@ -371,15 +367,17 @@ Opiumausfuhr eingegangenen Verpflichtungen Rechnung zu tragen ist. Dieser Entsch
 vorstehenden Absatz 2 getroffenen Entscheid über einen Abzug bekanntgegeben hat, tritt es mit dieser in Beratungen ein, um eine befriedigende Regelung der Lage herbeizuführen.
 4. Wenn die Lage nicht in zufriedenstellender Weise geregelt wird, kann das
 Organ gegebenenfalls die Bestimmungen des Artikels 14 anwenden.
-5. Bei der Fällung seines Entscheides über einen Abzug gemäss dem vorstehenden Absatz 2 hat das Organ nicht nur alle massgebenden Umstände, insbesondere jene, die das in Absatz 2 erwähnte Problem des unerlaubten Verkehrs verursachen, sondern auch jede neue von der Vertragspartei ergriffene
-geeignete Kontrollmassnahme zu berücksichtigen.»
+5. Bei der Fällung seines Entscheides über einen Abzug gemäss dem vorstehenden Absatz 2 hat das Organ nicht nur alle massgebenden Umstände,
+insbesondere jene, die das in Absatz 2 erwähnte Problem des unerlaubten
+Verkehrs verursachen, sondern auch jede neue von der Vertragspartei ergriffene geeignete Kontrollmassnahme zu berücksichtigen.»
 Art. 12
 
 Änderung des Artikels 22 des Einheits-Übereinkommens
 
 Artikel 22 des Einheits-Übereinkommens wird wie folgt geändert:
-«1. Liegen in einem Staate oder Gebiete einer Vertragspartei solche Verhältnisse vor, dass ihrer Ansicht nach ein Anbauverbot für den Opiummohn, den
-Kokastrauch oder die Hanfpflanze die geeignetste Massnahme ist, um die öffentliche Gesundheit zu schützen sowie um zu verhindern, dass Betäubungsmittel in den ungesetzlichen Verkehr gelangen, so verbietet die betreffende Vertragspartei den Anbau.
+«1. Liegen in einem Staate oder Gebiete einer Vertragspartei solche Verhältnisse vor, dass ihrer Ansicht nach ein Anbauverbot für den Opiummohn,
+den Kokastrauch oder die Hanfpflanze die geeignetste Massnahme ist, um
+die öffentliche Gesundheit zu schützen sowie um zu verhindern, dass Betäubungsmittel in den ungesetzlichen Verkehr gelangen, so verbietet die betreffende Vertragspartei den Anbau.
 2. Eine Vertragspartei, die den Anbau von Opiummohn oder der Hanfpflanze verbietet, soll die geeigneten Massnahmen ergreifen, um die unerlaubt
 8
 
@@ -403,8 +401,7 @@ werden; zu diesem Zwecke können sie mit Vorteil eine für diese Koordination zu
 b) einander bei der Bekämpfung des unerlaubten Verkehrs unterstützen;
 c) miteinander und mit den zuständigen internationalen Organisation, deren Mitglieder sie sind, eng zusammenarbeiten, um den Kampf gegen
 den unerlaubten Verkehr koordiniert zu führen;
-d) dafür sorgen, dass die internationale Zusammenarbeit zwischen den
-zuständigen Stellen sich rasch abspielt; und
+d) dafür sorgen, dass die internationale Zusammenarbeit zwischen den zuständigen Stellen sich rasch abspielt; und
 e) sich vergewissern, dass gerichtliche Schriftstücke, die zum Zwecke einer strafgerichtlichen Verfolgung zwischenstaatlich übermittelt werden,
 den von den Vertragsparteien bezeichneten Organen rasch zugeleitet
 werden; diese Bestimmungen berührt das Recht einer Vertragspartei
@@ -455,10 +452,9 @@ i)
 wird jede der in Absatz 1 aufgeführten Widerhandlungen, wenn sie in
 verschiedenen Staaten begangen wurden, als selbständige Widerhandlungen angesehen:
 ii) wird die vorsätzliche Teilnahme an einer dieser Widerhandlungen die
-Vereinigung oder Abmachung zu ihrer Begehung oder der Versuch ihrer Begehung sowie die vorsätzlich begangenen Vorbereitungshandlungen und Finanzoperationen im Zusammenhang mit den in diesem Artikel bezeichneten Widerhandlungen selbst als Widerhandlungen
-angesehen und mit Strafen im Sinne des Absatzes 1 bedroht;
-iii) werden im Ausland ausgesprochene Verurteilungen wegen solcher
-Widerhandlungen bei der Feststellung des Rückfalls miteinbezogen;
+Vereinigung oder Abmachung zu ihrer Begehung oder der Versuch ihrer Begehung sowie die vorsätzlich begangenen Vorbereitungshandlungen und Finanzoperationen im Zusammenhang mit den in diesem
+Artikel bezeichneten Widerhandlungen selbst als Widerhandlungen angesehen und mit Strafen im Sinne des Absatzes 1 bedroht;
+iii) werden im Ausland ausgesprochene Verurteilungen wegen solcher Widerhandlungen bei der Feststellung des Rückfalls miteinbezogen;
 iv) werden die oben erwähnten schweren Widerhandlungen, gleichgültig,
 ob sie von eigenen Staatsangehörigen oder Ausländern begangen wurden, von der Vertragspartei verfolgt, in deren Gebiet die Widerhandlung begangen wurde, oder von der Vertragspartei, in deren Gebiet der
 Täter sich aufhält, sofern dessen Auslieferung der Gesetzgebung der
@@ -471,13 +467,8 @@ b)
 i)
 
 Jede der in den Absätzen 1 und 2 a) ii) dieses Artikels aufgeführten
-Widerhandlungen ist von Rechts wegen in jedem zwischen den
-Vertragsparteien
-bestehenden
-Auslieferungsvertrag
-als
-Auslieferungsfall zu betrachten. Die Vertragsparteien verpflichten sich,
-diese Widerhandlungen als Auslieferungsfall in jeden zwischen ihnen
+Widerhandlungen ist von Rechts wegen in jedem zwischen den Vertragsparteien bestehenden Auslieferungsvertrag als Auslieferungsfall zu
+betrachten. Die Vertragsparteien verpflichten sich, diese Widerhand-
 
 Protokoll zur Änderung des Einheits-Übereinkommens
 über die Betäubungsmittel
@@ -585,8 +576,8 @@ jeder Vertragspartei dieses Übereinkommens, die nicht durch das vorliegende Pro
 1. Die Aufgaben des internationalen Betäubungsmittelkontrollorgans, welche die im
 vorliegenden Protokoll enthaltenen Abänderungen vorsehen, werden mit dem Inkrafttreten dieses Protokolls (Art. 18 Abs. 1) von dem aufgrund des nicht geänderten
 Einheits-Übereinkommens geschaffenen Organ wahrgenommen.
-2. Der Wirtschafts- und Sozialrat bestimmt den Zeitpunkt, zu dem das gemäss den in
-diesem Protokoll enthaltenen Änderungen konstituierte Organ seine Aufgaben
+2. Der Wirtschafts- und Sozialrat bestimmt den Zeitpunkt, zu dem das gemäss den
+in diesem Protokoll enthaltenen Änderungen konstituierte Organ seine Aufgaben
 übernimmt. Von diesem Zeitpunkt an erfüllt das so konstituierte Organ gegenüber
 den Vertragsparteien des nicht abgeänderten Einheits-Übereinkommens und der
 Vertragsparteien der in Artikel 44 dieses Übereinkommens bezeichneten Verträge,
@@ -636,7 +627,7 @@ Geschehen zu Genf, am fünfundzwanzigsten März tausendneunhundertzweiundsiebzig
 Protokoll zur Änderung des Einheits-Übereinkommens
 über die Betäubungsmittel
 
-Geltungsbereich des Protokolls am 15. März 2004
+Geltungsbereich des Protokolls am 28. Oktober 20085
 Vertragsstaaten
 
 Ratifikation
@@ -647,6 +638,8 @@ Nachfolgeerklärung (N)
 14. Januar
 Algerien*
 26. Februar
+Angola
+26. Oktober
 Antigua und Barbuda
 5. April
 Argentinien
@@ -678,7 +671,7 @@ Bulgarien
 Chile
 19. Dezember
 China
-Macaua
+Macau
 15. Dezember
 Costa Rica
 14. Februar
@@ -692,6 +685,8 @@ Dominica
 24. September
 Dominikanische Republik
 21. September
+Dschibuti
+22. Februar
 Ecuador
 25. Juli
 Eritrea
@@ -715,19 +710,13 @@ Haiti
 29. Januar
 Heiliger Stuhl
 7. Januar
-Honduras
-8. August
-Indien*
-14. Dezember
-Indonesien
-3. September
-Irak
-25. September
+5
 
-In-Kraft-Treten
+Inkrafttreten
 
 1974
 2003
+2005 B
 1993 B
 1973
 1994 B
@@ -746,6 +735,7 @@ In-Kraft-Treten
 
 8. August
 28. März
+25. November
 5. Mai
 8. August
 10. November
@@ -764,6 +754,7 @@ In-Kraft-Treten
 
 1975
 2003
+2005
 1993
 1975
 1994
@@ -787,6 +778,7 @@ In-Kraft-Treten
 1975
 1993 B
 1993 B
+2001 B
 1973
 2002 B
 1973 B
@@ -800,6 +792,7 @@ In-Kraft-Treten
 8. August
 24. Oktober
 21. Oktober
+24. März
 8. August
 1. März
 8. August
@@ -813,6 +806,7 @@ In-Kraft-Treten
 1975
 1993
 1993
+2001
 1975
 2002
 1975
@@ -825,10 +819,6 @@ In-Kraft-Treten
 1995 B
 1973
 1976
-1979 B
-1978 B
-1976
-1978 B
 
 4. Oktober
 11. August
@@ -836,10 +826,6 @@ In-Kraft-Treten
 26. November
 8. August
 6. Februar
-7. September
-13. Januar
-3. Oktober
-25. Oktober
 
 1975
 1985
@@ -847,10 +833,10 @@ In-Kraft-Treten
 1995
 1975
 1976
-1979
-1979
-1976
-1978
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 15
 
 0.812.121.01
@@ -863,6 +849,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Honduras
+Indien*
+Indonesien
+Irak
 Iran
 Irland
 Island
@@ -898,16 +888,16 @@ Mexiko*
 Moldau
 Monaco
 Mongolei
+Montenegro*
 Myanmar*
 Neuseeland
 Niue
 Tokelau
-Niederlande
-Arubab
-Niederländische Antillen
-Niger
-Norwegen
 
+8. August
+14. Dezember
+3. September
+25. September
 18. Dezember
 16. Dezember
 18. Dezember
@@ -943,20 +933,20 @@ Norwegen
 15. Februar
 30. Dezember
 6. Mai
+23. Oktober
 22. August
 7. Juni
 7. Juni
 7. Juni
-29. Mai
-29. Mai
-29. Mai
-28. Dezember
-12. November
 
 16
 
-In-Kraft-Treten
+Inkrafttreten
 
+1979 B
+1978 B
+1976
+1978 B
 2001
 1980 B
 1974 B
@@ -992,16 +982,16 @@ In-Kraft-Treten
 1995 B
 1975
 1991 B
+2006 N
 2003
 1990
 1990
 1990
-1987 B
-1987 B
-1987 B
-1973
-1973
 
+7. September
+13. Januar
+3. Oktober
+25. Oktober
 17. Januar
 15. Januar
 8. August
@@ -1037,16 +1027,16 @@ In-Kraft-Treten
 17. März
 29. Januar
 5. Juni
+3. Juni
 21. September
 7. Juli
 7. Juli
 7. Juli
-28. Juni
-28. Juni
-28. Juni
-8. August
-8. August
 
+1979
+1979
+1976
+1978
 2002
 1981
 1975
@@ -1082,15 +1072,11 @@ In-Kraft-Treten
 1995
 1976
 1991
+2006
 2003
 1990
 1990
 1990
-1987
-1987
-1987
-1975
-1975
 
 0.812.121.01
 
@@ -1103,6 +1089,18 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Nicaragua
+15. Februar
+Niederlande
+29. Mai
+Aruba
+29. Mai
+Niederländische Antillen
+29. Mai
+Niger
+28. Dezember
+Norwegen
+12. November
 Österreich
 1. Februar
 Pakistan
@@ -1138,7 +1136,7 @@ Schweiz
 22. April
 Senegal
 25. März
-Serbien und Montenegro*
+Serbien*
 12. März
 Seychellen
 27. Februar
@@ -1176,21 +1174,15 @@ Uganda
 15. April
 Ukraine
 27. September
-Ungarn
-12. November
-Uruguay
-31. Oktober
-Venezuela
-4. Dezember
-Vereinigte Staaten
-1. November
-Vereinigtes Königreich
-20. Juni
-Anguilla
-20. Juni
 
-In-Kraft-Treten
+Inkrafttreten
 
+2005
+1987 B
+1987 B
+1987 B
+1973
+1973
 1978 B
 1999
 1972
@@ -1228,13 +1220,13 @@ In-Kraft-Treten
 2001
 1988 B
 2001 B
-1987 B
-1975 B
-1985
-1972
-1978 B
-1978
 
+17. März
+28. Juni
+28. Juni
+28. Juni
+8. August
+8. August
 3. März
 1. August
 8. August
@@ -1272,13 +1264,13 @@ In-Kraft-Treten
 19. August
 15. Mai
 27. Oktober
-12. Dezember
-30. November
-3. Januar
-8. August
-20. Juli
-20. Juli
 
+2005
+1987
+1987
+1987
+1975
+1975
 1978
 1999
 1975
@@ -1316,12 +1308,6 @@ In-Kraft-Treten
 2001
 1988
 2001
-1987
-1975
-1986
-1975
-1978
-1978
 17
 
 0.812.121.01
@@ -1334,6 +1320,18 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Ungarn
+12. November
+Uruguay
+31. Oktober
+Venezuela
+4. Dezember
+Vereinigte Staaten
+1. November
+Vereinigtes Königreich
+20. Juni
+Anguilla
+20. Juni
 Bermudas
 20. Juni
 Britische Jungferninseln
@@ -1365,20 +1363,34 @@ Zypern
 *
 **
 
-a
-
-b
-
 18
 
-In-Kraft-Treten
+Inkrafttreten
 
+1987 B
+1975 B
+1985
+1972
+1978 B
 1978
 1978
+1978
 
+12. Dezember
+30. November
+3. Januar
+8. August
+20. Juli
+20. Juli
 20. Juli
 20. Juli
 
+1987
+1975
+1986
+1975
+1978
+1978
 1978
 1978
 
@@ -1423,12 +1435,3 @@ Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org eingesehen werden oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
-Bis zum 19. Dez. 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung
-Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere
-Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen
-Erklärung vom 19. Okt. 1999 ist das Übereinkommen seit dem 20. Dez. 1999 auch in der
-SAR Macau anwendbar.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
-betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
-der Niederlande.
