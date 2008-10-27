@@ -4,8 +4,8 @@ sr: "0.812.121.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941"
 title: "Protocollo di emendamenti del 25 marzo 1972 della Convenzione unica sugli stupefacenti del 1961"
 lang: "it"
-version: "2004-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20040415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20040415-it-pdf-a.pdf"
+version: "2008-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1941_1941_1941/20081028/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1941_1941_1941-20081028-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 21 marzo 19952
 Strumento d’adesione depositati dalla Svizzera il 22 aprile 1996
 Entrato in vigore per la Svizzera il 22 maggio 1996
 
-(Stato 13 luglio 2004)
+(Stato 28 ottobre 2008)
 
 Preambolo
 Le Parti al presente Protocollo,
@@ -39,8 +39,7 @@ L’articolo 2, paragrafi 4, 6 e 7 della convenzione unica sarà modificato come
 dei preparati che contengono gli stupefacenti di cui alla Tabella Il. Tuttavia i paragrafi 1b, e da 3 a 15 dell’articolo 31 e, relativamente al loro acquisto e vendita al
 dettaglio, il comma b dell’articolo 34, non saranno necessariamente applicati, e ai
 fini delle valutazioni (art. 19) e delle statistiche (art. 20), le informazioni richieste
-saranno limitate alle quantità dì stupefacenti utilizzate nella fabbricazione dei
-suddetti preparati.
+saranno limitate alle quantità dì stupefacenti utilizzate nella fabbricazione dei suddetti preparati.
 6. Oltre che alle misure di controllo applicabili a tutti gli stupefacenti di cui alla
 tabella 1, l’oppio è sottoposto alle disposizioni dell’articolo 19, paragrafo 1, comma
 f, e degli articoli 21bis, 23 e 24, la foglia di coca alle disposizioni degli articoli 26 e
@@ -79,8 +78,7 @@ di almeno cinque persone designate dall’Organizzazione mondiale della sanità,
 
 b)
 
-dieci membri scelti da una lista di persone designate dai membri
-dell’Organizzazione delle Nazioni Unite e dalle Parti che non ne sono membri.»
+dieci membri scelti da una lista di persone designate dai membri dell’Organizzazione delle Nazioni Unite e dalle Parti che non ne sono membri.»
 
 I nuovi paragrafi 4 e 5 seguenti saranno inseriti dopo il paragrafo 3 dell’articolo 9
 della convenzione unica:
@@ -98,9 +96,9 @@ della convenzione unica
 
 L’articolo 10, paragrafi 1 e 4 della convenzione unica sarà modificato come segue:
 «1. I membri dell’Organo sono eletti per cinque anni e sono rieleggibili.
-4. Il Consiglio può, su raccomandazione dell’Organo destituire un membro
-dell’Organo che non soddisfi più le condizioni richieste dal paragrafo 2
-dell’articolo 9. Tale raccomandazione deve essere formulata mediante il voto favorevole di nove membri dell’Organo.»
+4. Il Consiglio può, su raccomandazione dell’Organo destituire un membro dell’Organo che non soddisfi più le condizioni richieste dal paragrafo 2 dell’articolo 9.
+Tale raccomandazione deve essere formulata mediante il voto favorevole di nove
+membri dell’Organo.»
 Art. 4
 
 Emendamento all’articolo 11, paragrafo 3 della convenzione unica
@@ -110,7 +108,7 @@ L’articolo 11, paragrafo 3 della convenzione unica sarà modificato come segue
 
 2
 
-Protocollo di emendamenti della convenzione unica sugli stupefacenti
+Prot. di emendamenti della Conv. unica sugli stupefacenti
 
 Art. 5
 
@@ -135,14 +133,17 @@ in conformità con le disposizioni della presente convenzione o delle informazio
 su raccomandazione dell’Organo, da altre organizzazioni intergovernative o
 da organizzazioni internazionali non governative che hanno una competenza
 diretta in materia e che sono dotate di statuto consultivo presso il Consiglio
-economico e sociale in virtù della Carta delle Nazioni Unite4 oppure che godono di statuto analogo per accordo speciale con il Consiglio, l’Organo ha
+economico e sociale in virtù della Carta delle Nazioni Unite4 oppure che
+godono di statuto analogo per accordo speciale con il Consiglio, l’Organo ha
 ragioni obiettive di credere che gli scopi della presente convenzione siano
 seriamente compromessi dal fatto che una Parte o un Paese o un territorio
 non attuino le disposizioni della convenzione, l’Organo ha il diritto di proporre di entrare in consultazione con il Governo interessato oppure di chiedergli spiegazioni. Se, senza avere mancato all’attuazione delle disposizioni
 della presente convenzione, una Parte o un Paese o un territorio sono diventati un centro importante di coltura, produzione, fabbricazione, traffico o
-consumo illeciti di stupefacenti, oppure se esiste palesemente un grave rischio che lo diventino, l’Organo ha il diritto di proporre di entrare in consultazione con il governo interessato. Con riserva del diritto che possiede di
+consumo illeciti di stupefacenti, oppure se esiste palesemente un grave
+rischio che lo diventino, l’Organo ha il diritto di proporre di entrare in consultazione con il governo interessato. Con riserva del diritto che possiede di
 attirare l’attenzione delle Parti, del Consiglio e della Commissione sulla questione, così come previsto qui di seguito dal comma d, l’Organo darà carattere di riservatezza alle richieste di informazioni e alle spiegazioni fornite da
-un Governo oppure a una proposta di consultazioni e alle consultazioni avviate con un governo in virtù delle disposizioni del presente comma.
+un Governo oppure a una proposta di consultazioni e alle consultazioni
+avviate con un governo in virtù delle disposizioni del presente comma.
 
 4
 
@@ -155,7 +156,8 @@ di assicurare l’attuazione delle disposizioni della presente convenzione.
 
 c)
 
-L’Organo può, se lo considera necessario per chiarire una questione relativamente al comma a) di cui sopra, proporre al governo interessato di far intraprendere uno studio della stessa, sul proprio territorio, nel modo che
+L’Organo può, se lo considera necessario per chiarire una questione relativamente al comma a) di cui sopra, proporre al governo interessato di far
+intraprendere uno studio della stessa, sul proprio territorio, nel modo che
 quest’ultimo riterrà più opportuno. Qualora il Governo interessato decida di
 
 RS 0.120
@@ -195,10 +197,7 @@ Nuovo articolo 14bis
 
 Il nuovo articolo qui di seguito sarà inserito dopo l’articolo 14 della convenzione
 unica:
-«Articolo 14bis
-
-Assistenza tecnica e finanziaria
-
+«Articolo 14bis Assistenza tecnica e finanziaria
 Nei casi che riterrà più opportuni, l’Organo, d’accordo col governo interessato, può,
 o parallelamente o nel luogo e posto indicato nelle misure di cui ai paragrafi 1 e 2
 dell’articolo 14, raccomandare agli organi competenti delle Nazioni Unite e alle
@@ -208,7 +207,7 @@ indicate o citate agli articoli 2, 35, 38 e 38bis.»
 
 4
 
-Protocollo di emendamenti della convenzione unica sugli stupefacenti
+Prot. di emendamenti della Conv. unica sugli stupefacenti
 
 Art. 8
 
@@ -287,8 +286,7 @@ precedente al livello valutato conformemente alle disposizioni del comma c)
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
-del paragrafo 1, o la quantità specificata al comma f) del paragrafo 1 del
-presente articolo se essa è superiore alla prima.
+del paragrafo 1, o la quantità specificata al comma f) del paragrafo 1 del presente articolo se essa è superiore alla prima.
 c)
 
 Con riserva delle detrazioni di cui al paragrafo 3 dell’articolo 21, il totale
@@ -359,7 +357,7 @@ termine di un mese dalla fine del trimestre al quale esse si riferiscono.
 
 6
 
-Protocollo di emendamenti della convenzione unica sugli stupefacenti
+Prot. di emendamenti della Conv. unica sugli stupefacenti
 
 0.812.121.01
 
@@ -372,23 +370,20 @@ Nuovo articolo 21bis
 
 Il nuovo articolo qui di seguito sarà inserito dopo l’articolo 21 della convenzione
 unica:
-«Articolo 21bis
-
-Limitazione della produzione d’oppio
-
+«Articolo 21bis Limitazione della produzione d’oppio
 1. La produzione d’oppio da parte di qualunque Paese o territorio sarà organizzata e
 controllata in modo tale che, per quanto possibile, la quantità prodotta nel corso di
-un dato anno non sia superiore alla stima, stabilita ai sensi del paragrafo 1 f)
-dell’articolo 19, della quantità d’oppio che sarà prodotta.
+un dato anno non sia superiore alla stima, stabilita ai sensi del paragrafo 1 f) dell’articolo 19, della quantità d’oppio che sarà prodotta.
 2. Se l’Organo accerta, in base ad informazioni fornite in conformità con le disposizioni della presente convenzione, che una Parte che ha fornito una stima in conformità al paragrafo 1 f) dell’articolo 19 non ha limitato l’oppio prodotto all’interno
 delle proprie frontiere a fini leciti in virtù delle stime relative, e che una quantità
 importante di oppio prodotta, lecitamente o illecitamente, all’interno delle frontiere
 di tale Parte, è stata introdotta nel mercato illecito, l’Organo può, dopo aver esaminato le spiegazioni della Parte interessata, da presentare entro un mese dalla notifica
 del suddetto accertamento, decidere di detrarre in tutto o in parte questa quantità da
-quella che sarà prodotta e dal totale delle stime, come viene definito nel paragrafo
-2 b) dell’articolo 19 per il primo anno in cui tale detrazione sarà tecnicamente applicabìle, tenendo conto dell’epoca dell’anno e degli impegni contrattuali ai quali la
-Parte in causa avrà sottoscritto allo scopo di esportare oppio. Questa decisione dovrà
-entrare in vigore 90 giorni dopo che la Parte interessata ne avrà ricevuto notifica.
+quella che sarà prodotta e dal totale delle stime, come viene definito nel paragrafo 2 b) dell’articolo 19 per il primo anno in cui tale detrazione sarà tecnicamente
+applicabìle, tenendo conto dell’epoca dell’anno e degli impegni contrattuali ai quali
+la Parte in causa avrà sottoscritto allo scopo di esportare oppio. Questa decisione
+dovrà entrare in vigore 90 giorni dopo che la Parte interessata ne avrà ricevuto
+notifica.
 3. L’Organo, dopo aver notiticato alla Parte interessata la sua decisione relativa ad
 una detrazione presa in applicazione del paragrafo 2 di cui sopra, entrerà in consultazione con essa al fine di dare una soluzione soddisfacente alla situazione.
 4. Qualora la situazione non venga risolta in modo soddisfacente, l’Organo può
@@ -404,9 +399,7 @@ Emendamento all’articolo 22 della convenzione unica
 
 L’articolo 22 della convenzione unica sarà modificato come segue:
 «1. Quando la situazione nel Paese o un territorio di una Parte è tale che la proibizione della coltivazione del papavero da oppio, dell’albero della coca e della pianta
-di cannabis è, a suo avviso, la misura più adatta al fine di proteggere la salute pub-
-
-7
+di cannabis è, a suo avviso, la misura più adatta al fine di proteggere la salute pub7
 
 0.812.121.01
 
@@ -471,19 +464,22 @@ della convenzione unica
 L’articolo 36, paragrafo 1 e 2 della convenzione unica sarà modificato come segue:
 «1. a) Compatibilmente con le proprie norme costituzionali, ciascuna Parte adotterà le misure necessarie affinché la coltivazione e la produzione, la fabbricazione, l’estrazione, la preparazione, la detenzione, l’offerta, la messa in ven8
 
-Protocollo di emendamenti della convenzione unica sugli stupefacenti
+Prot. di emendamenti della Conv. unica sugli stupefacenti
 
 0.812.121.01
 
 dita, la distribuzione, l’acquisto, la vendita, la consegna per qualunque scopo, la mediazione, l’invio, la spedizione in transito, il trasporto, l’importazione e l’esportazione di stupefacenti non conformi alle disposizioni della
 presente convenzione o qualunque atto reputato dalla detta Parte e contrario
-alle disposizioni della presente convenzione, siano considerati infrazioni punibili qualora siano commesse intenzionalmente e sempreché le infrazioni
+alle disposizioni della presente convenzione, siano considerati infrazioni
+punibili qualora siano commesse intenzionalmente e sempreché le infrazioni
 gravi siano passibili di una pena adeguata, in particolare di pene che prevedono la reclusione o altre pene detentive.
 b)
 
 Nonostante le disposizioni di cui al comma precedente, quando persone utilizzanti in modo abusivo stupefacenti avranno commesso tali infrazioni, le
 Parti potranno, invece che condannarle o pronunciare una sanzione penale a
-loro danno, oppure quale complemento della condanna o della sanzione penale, sottoporre queste persone a misure di cura, correzione, postcura, riabilitazione e reinserimento sociale conformemente alle disposizioni del paragrafo 1 dell’articolo 38.
+loro danno, oppure quale complemento della condanna o della sanzione
+penale, sottoporre queste persone a misure di cura, correzione, postcura, riabilitazione e reinserimento sociale conformemente alle disposizioni del
+paragrafo 1 dell’articolo 38.
 
 2. Compatibilmente con le norme costituzionali di ciascuna Parte, del suo ordinamento giuridico e della sua legislazione interna:
 a) i)
@@ -506,7 +502,9 @@ il predetto delinquente non è stato già perseguito e giudicato.
 b) i)
 
 Ciascuna delle infrazioni elencate ai paragrafi 1 e 2, a) ii) del presente articolo rientra a pieno diritto come caso di estradizione in qualsiasi trattato di
-estradizione concluso fra le Parti. Le Parti s’impegnano a includere tali infrazioni come casi di estradizione in qualsiasi trattato di estradizione che deve essere fra le Parti stipulato.
+estradizione concluso fra le Parti. Le Parti s’impegnano a includere tali
+infrazioni come casi di estradizione in qualsiasi trattato di estradizione che
+deve essere fra le Parti stipulato.
 
 ii)
 
@@ -522,8 +520,9 @@ richiesta.
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
-iii) Le Parti che non subordinano l’estradizione all’esistenza di un trattato riconoscono le infrazioni di cui ai paragrafi 1 e 2 a), ii) del presente articolo come casi di estradizione fra le stesse Parti nelle condizioni previste dal diritto
-della Parte oggetto della richiesta.
+iii) Le Parti che non subordinano l’estradizione all’esistenza di un trattato riconoscono le infrazioni di cui ai paragrafi 1 e 2 a), ii) del presente articolo
+come casi di estradizione fra le stesse Parti nelle condizioni previste dal
+diritto della Parte oggetto della richiesta.
 iv) L’estradizione sarà accordata in base alla legislazione della Parte alla quale è
 stata indirizzata la domanda di estradizione e, senza pregiudizio delle disposizioni dei comma b), i), ii) e iii) del presente paragrafo, la predetta Parte
 avrà il diritto di rifiutare di concedere l’estradizione qualora le autorità competenti ritengano che l’infrazione non sia sufficientemente grave.»
@@ -533,10 +532,7 @@ Emendamento all’articolo 38 della convenzione unica
 ed al suo titolo
 
 L’articolo 38 della convenzione unica e il suo titolo saranno modificati come segue:
-«Articolo 38
-
-Misure contro l’abuso degli stupefacenti
-
+«Articolo 38 Misure contro l’abuso degli stupefacenti
 1. Le Parti prenderanno in particolare considerazione l’abuso degli stupefacenti e
 adotteranno tutte le misure possibili per prevenirlo e per assicurare la pronta diagnosi, cura, correzione, post-cura, riabilitazione e reinserimento sociale delle persone
 interessate; per tali fini esse coordineranno i loro sforzi.
@@ -554,10 +550,7 @@ Nuovo articolo 38bis
 
 Il nuovo articolo qui di seguito sarà inserito dopo l’articolo 38 della convenzione
 unica:
-«Articolo 38bis
-
-Accordi per l’istituzione di centri regionali
-
+«Articolo 38bis Accordi per l’istituzione di centri regionali
 Se una Parte lo ritiene auspicabile, nella lotta che essa stessa conduce contro il
 traffico illecito della droga e tenendo conto del proprio ordinamento costituzionale,
 giuridico e amministrativo, essa farà in modo, sollecitando, se lo desidera, i pareri
@@ -568,7 +561,7 @@ derivanti dall’uso e dal traffico illeciti degli stupefacenti.»
 
 10
 
-Protocollo di emendamenti della convenzione unica sugli stupefacenti
+Prot. di emendamenti della Conv. unica sugli stupefacenti
 
 Art. 17
 
@@ -624,16 +617,16 @@ viene costituito dalla convenzione unica non emendata.
 costituito in virtù degli emendamenti contenuti nel presente protocollo entrerà in
 funzione. A tale data, l’Organo così costituito assumerà, nei confronti delle Parti alla
 convenzione unica non emendata e delle Parti ai trattati di cui all’articolo 44 della
-predetta convenzione che non sono Parti al presente protocollo, le funzioni
-dell’Organo costituito in virtù della convenzione unica non emendata.
-3. Per quanto attiene ai membri nominati durante le prime elezioni successive
-all’aumento del numero dei membri dell’Organo, che passerà da 11 a 13, le funzioni
+predetta convenzione che non sono Parti al presente protocollo, le funzioni dell’Organo costituito in virtù della convenzione unica non emendata.
+
 11
 
 0.812.121.01
 
 Sostanze terapeutiche - Materiale medico e di laboratorio
 
+3. Per quanto attiene ai membri nominati durante le prime elezioni successive
+all’aumento del numero dei membri dell’Organo, che passerà da 11 a 13, le funzioni
 dei cinque membri cesseranno dopo tre anni e quelle degli altri sette membri cesseranno dopo cinque anni.
 4. I membri dell’Organo le cui funzioni cesseranno al termine del periodo iniziale di
 tre anni succitato saranno designati per sorteggio effettuato dal Segretario generale
@@ -663,9 +656,9 @@ Fatto a Ginevra, il venticinque marzo millenovecentosettantadue, in un unico ori
 
 0.812.121.01
 
-Protocollo di emendamenti della convenzione unica sugli stupefacenti
+Prot. di emendamenti della Conv. unica sugli stupefacenti
 
-Campo d'applicazione del protocollo il 15 marzo 2004
+Campo d'applicazione il 28 ottobre 20085
 Stati partecipanti
 
 Ratifica
@@ -673,9 +666,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Algeria*
+Angola
 Antigua e Barbuda
 Argentina
 Australia
@@ -692,32 +684,30 @@ Brunei
 Bulgaria
 Camerun
 Canada*
+Ceca, Repubblica
 Cile
 Cina
-Macaoa
+Macao
 Cipro
 Colombia
 Congo (Kinshasa)
 Corea (Sud)
-Costa d’Avorio
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba*
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 Eritrea
 Etiopia
 Figi
 Filippine
-Finlandia
-Francia*
-Dipartimenti e territori
-d’oltre mare
-Germania
 
 26 febbraio
+26 ottobre
 5 aprile
 16 novembre
 22 novembre
@@ -734,9 +724,11 @@ Germania
 18 luglio
 30 maggio
 5 agosto
+30 dicembre
 19 dicembre
 
 2003
+2005 A
 1993 A
 1973
 1972
@@ -753,9 +745,11 @@ Germania
 1996 A
 1974 A
 1976 A
+1993 S
 1975
 
 28 marzo
+25 novembre
 5 maggio
 8 agosto
 8 agosto
@@ -772,9 +766,11 @@ Germania
 17 agosto
 8 agosto
 4 settembre
+1° gennaio
 18 gennaio
 
 2003
+2005
 1993
 1975
 1975
@@ -791,6 +787,7 @@ Germania
 1996
 1975
 1976
+1993
 1976
 
 15 dicembre
@@ -798,20 +795,19 @@ Germania
 3 marzo
 15 luglio
 25 gennaio
-28 febbraio
 14 febbraio
+28 febbraio
 26 luglio
 14 dicembre
 18 aprile
 24 settembre
+21 settembre
 25 luglio
 14 gennaio
 30 gennaio
 11 ottobre
 21 novembre
 7 giugno
-12 gennaio
-4 settembre
 
 1999
 1973
@@ -824,14 +820,13 @@ Germania
 1989 A
 1975
 1993 A
+1993 A
 1973
 1974
 2002 A
 1994 A
 1973 A
 1974
-1973
-1975
 
 20 dicembre
 8 agosto
@@ -844,14 +839,13 @@ Germania
 13 gennaio
 8 agosto
 24 ottobre
+21 ottobre
 8 agosto
 8 agosto
 1° marzo
 10 novembre
 8 agosto
 8 agosto
-8 agosto
-4 ottobre
 
 1999
 1975
@@ -864,26 +858,21 @@ Germania
 1990
 1975
 1993
+1993
 1975
 1975
 2002
 1994
 1975
 1975
-1975
-1975
 
-4 settembre
-20 febbraio
+5
 
-1975
-1975
+Entrata in vigore
 
-4 ottobre
-8 agosto
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
-1975
-1975
 13
 
 0.812.121.01
@@ -897,8 +886,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Finlandia
+Francia*
+Dipartimenti e territori d'oltra
+mare
+Germania
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia*
 Guatemala
@@ -908,14 +903,14 @@ Honduras
 India*
 Indonesia
 Iran
-Iraq
+Iraq*
 Irlanda
 Islanda
-Israele**
+Israele* **
 Italia
-Kasakistan
+Kazakstan
 Kenya
-Kuwait
+Kuwait*
 Lesotho
 Lettonia
 Libano
@@ -933,17 +928,26 @@ Messico*
 Moldova
 Monaco
 Mongolia
+Montenegro*
 Myanmar*
-Niger
-Norvegia
-Nuova Zelanda
-Niue
-Tokelau
-Paesi Bassi
-Antille olandesi
 
+12 gennaio
+4 settembre
+
+1973
+1975
+
+8 agosto
+4 ottobre
+
+1975
+1975
+
+4 settembre
+20 febbraio
 6 ottobre
 27 settembre
+22 febbraio
 28 febbraio
 12 luglio
 9 dicembre
@@ -978,21 +982,14 @@ Antille olandesi
 15 febbraio
 30 dicembre
 6 maggio
+23 ottobre
 22 agosto
-28 dicembre
-12 novembre
-7 giugno
-7 giugno
-7 giugno
-29 maggio
-29 maggio
 
-14
-
-Entrata in vigore
-
+1975
+1975
 1989 A
 1973
+2001 A
 1973
 1985
 1975
@@ -1027,17 +1024,14 @@ Entrata in vigore
 1995 A
 1975
 1991 A
+2006 S
 2003
-1973
-1973
-1990
-1990
-1990
-1987 A
-1987 A
 
+4 ottobre
+8 agosto
 5 novembre
 8 agosto
+24 marzo
 8 agosto
 11 agosto
 8 gennaio
@@ -1072,17 +1066,14 @@ Entrata in vigore
 17 marzo
 29 gennaio
 5 giugno
+3 giugno
 21 settembre
-8 agosto
-8 agosto
-7 luglio
-7 luglio
-7 luglio
-28 giugno
-28 giugno
 
+1975
+1975
 1989
 1975
+2001
 1975
 1985
 1976
@@ -1117,16 +1108,16 @@ Entrata in vigore
 1995
 1976
 1991
+2006
 2003
-1975
-1975
-1990
-1990
-1990
-1987
-1987
 
-Protocollo di emendamenti della convenzione unica sugli stupefacenti
+14
+
+Entrata in vigore
+
+0.812.121.01
+
+Prot. di emendamenti della Conv. unica sugli stupefacenti
 
 Stati partecipanti
 
@@ -1135,13 +1126,29 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Arubab
+Nicaragua
+15 febbraio
+Niger
+28 dicembre
+Norvegia
+12 novembre
+Nuova Zelanda*
+7 giugno
+Niue
+7 giugno
+Tokelau
+7 giugno
+Paesi Bassi*
+29 maggio
+Antille olandesi
+29 maggio
+Aruba
 29 maggio
 Pakistan
 2 luglio
 Panama*
 19 ottobre
-Papua-Nuova Guinea
+Papua Nuova Guinea
 28 ottobre
 Paraguay
 20 giugno
@@ -1149,9 +1156,9 @@ Perù*
 12 settembre
 Polonia
 9 giugno
-Portogallo
+Portogallo*
 20 aprile
-Regno Unito
+Regno Unito*
 20 giugno
 Anguilla
 20 giugno
@@ -1159,15 +1166,14 @@ Bermuda
 20 giugno
 Gibilterra
 20 giugno
-Guernsey
+Guernesey
 20 giugno
 Isola di Man
 20 giugno
 Isole Caimane
 20 giugno
-Isole Falkland e dipendenze
-(Georgia del Sud e Isole
-Sandwich del Sud)
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)
 20 giugno
 Isole Turche e Caicos
 20 giugno
@@ -1177,53 +1183,43 @@ Jersey
 20 giugno
 Montserrat
 20 giugno
-Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 20 giugno
-Repubblica Ceca
-30 dicembre
-Repubblica Dominicana
-21 settembre
 Romania*
 14 gennaio
 Russia
 3 giugno
 Saint Kitts e Nevis
 9 maggio
+Saint Vincent e Grenadine
+3 dicembre
 San Marino
 10 ottobre
-San Vincenzo e Grenadine
-3 dicembre
 Santa Sede
 7 gennaio
+Seicelle
+27 febbraio
 Senegal
 25 marzo
-Serbia e Montenegro*
-12 marzo
-Seychelles
-27 febbraio
+Serbia*
+12 narzo
 Singapore
 9 luglio
 Siria
 1° febbraio
 Slovacchia
 28 maggio
-Spagna
-4 gennaio
-Sri Lanka
-29 giugno
-Stati Uniti
-1° novembre
-Sudafrica
-16 dicembre
-Sudan
-5 luglio
-
-0.812.121.01
 
 Entrata in vigore
 
+2005
+1973
+1973
+1990
+1990
+1990
+1987 A
+1987 A
 1987 A
 1999
 1972
@@ -1240,6 +1236,14 @@ Entrata in vigore
 1978
 1978
 
+17 marzo
+8 agosto
+8 agosto
+7 luglio
+7 luglio
+7 luglio
+28 giugno
+28 giugno
 28 giugno
 1° agosto
 8 agosto
@@ -1256,6 +1260,14 @@ Entrata in vigore
 20 luglio
 20 luglio
 
+2005
+1975
+1975
+1990
+1990
+1990
+1987
+1987
 1987
 1999
 1975
@@ -1291,67 +1303,46 @@ Entrata in vigore
 1978
 
 1978
-1993 S
-1993 A
 1974 A
 1996 A
 1994 A
-2000 A
 2001 S
+2000 A
 1976
-1974
-2001 A
 1992 A
+1974
+2001 S
 1975 A
 1974 A
 1993 S
-1977
-1981 A
-1972
-1975
-1994 A
 
 20 luglio
-1° gennaio
-21 ottobre
 8 agosto
 3 luglio
 8 giugno
-9 novembre
 27 ottobre
+9 novembre
 6 febbraio
+28 marzo
 8 agosto
 27 aprile
-28 marzo
 8 agosto
 8 agosto
 1° gennaio
-3 febbraio
-29 luglio
-8 agosto
-15 gennaio
-4 agosto
 
 1978
-1993
-1993
 1975
 1996
 1994
-2000
 1979
+2000
 1976
-1975
 1992
+1975
 1992
 1975
 1975
 1993
-1977
-1981
-1975
-1976
-1994
 15
 
 0.812.121.01
@@ -1365,6 +1356,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
 Suriname
 Svezia
 Svizzera
@@ -1381,40 +1379,44 @@ Uruguay
 Venezuela
 Zambia
 
-29 marzo
-5 dicembre
-22 aprile
-9 gennaio
-10 novembre
-5 settembre
-23 luglio
+4 gennaio
+1977
 29 giugno
-20 luglio
-27 settembre
-15 aprile
-12 novembre
-31 ottobre
-4 dicembre
-13 maggio
-
-Entrata in vigore
-
+1981 A
+1° novembre 1972
+16 dicembre 1975
+5 luglio
+1994 A
+29 marzo
 1990 A
-1972
+5 dicembre 1972
+22 aprile
 1996 A
+9 gennaio
 1975 A
-1976
-1973 A
+10 novembre 1976
+5 settembre 1973 A
+23 luglio
 1979 A
+29 giugno
 1976
+20 luglio
 2001
-2001 A
+27 settembre 2001 A
+15 aprile
 1988 A
-1987 A
+12 novembre 1987 A
+31 ottobre
 1975 A
-1985
+4 dicembre 1985
+13 maggio
 1998 A
 
+3 febbraio
+29 luglio
+8 agosto
+15 gennaio
+4 agosto
 28 aprile
 8 agosto
 22 maggio
@@ -1431,6 +1433,15 @@ Entrata in vigore
 3 gennaio
 12 giugno
 
+*
+
+16
+
+1977
+1981
+1975
+1976
+1994
 1990
 1975
 1996
@@ -1447,21 +1458,8 @@ Entrata in vigore
 1986
 1998
 
-*
-Riserve e dichiarazioni, vedi qui appresso
-** Obiezioni, vedi qui appresso
-*** Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francese e
-inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
-Unite: http://untreaty.un.org oppure ottenuti presso la Direzione del diritto internazionale
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a
-Fino al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare di Cina. In virtù della dichiarazione cinese del 19 ott. 1999, la Convenzione è applicabile anche alla RAS Macao dal
-20 dic. 1999.
-b
-Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno.
-
-16
