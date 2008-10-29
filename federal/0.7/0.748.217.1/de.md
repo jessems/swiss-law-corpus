@@ -4,8 +4,8 @@ sr: "0.748.217.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322"
 title: "Abkommen vom 19. Juni 1948 über die internationale Anerkennung von Rechten an Luftfahrzeugen"
 lang: "de"
-version: "2004-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20040908/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20040908-de-pdf-a.pdf"
+version: "2008-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20081030/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20081030-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Genf am 19. Juni 1948
 Von der Bundesversammlung genehmigt am 22. September 19592
 In Kraft getreten für die Schweiz am 1. Januar 1961
 
-(Stand am 5. April 2005)
+(Stand am 30. Oktober 2008)
 
 In der Erwägung, dass die Konferenz über die internationale Zivilluftfahrt im November und Dezember 1944 in Chicago die baldige Annahme eines Abkommens
 über die Übertragung von Rechten an Luftfahrzeugen empfohlen hat,
@@ -48,12 +48,12 @@ d.
 besitzlose Pfandrechte («mortgages»), Hypotheken und ähnliche Rechte an
 einem Luftfahrzeug, die vertraglich als Sicherheit für die Erfüllung einer
 Schuld begründet sind,
-
 unter der Voraussetzung, dass diese Rechte
 i. gültig entstanden sind nach dem Recht des Vertragsstaates, in dem das
 Luftfahrzeug zur Zeit ihrer Begründung (als staatszugehörig) eingetragen war, und
 ii. ordnungsgemäss eingetragen sind in einem öffentlichen Buch des Vertragsstaates, in welchem das Luftfahrzeug eingetragen ist.
 Die Ordnungsmässigkeit aufeinander folgender Eintragungen in verschiedenen Vertragsstaaten bestimmt sich nach dem Recht des Vertragsstaates, in
+
 AS 1960 1268; BBl 1959 I 433
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -387,11 +387,11 @@ hinterlegt werden; es liegt dort nach Artikel XVIII zur Zeichnung auf.
 
 8
 
-Internationale Anerkennung von Rechten an Luftfahrzeugen
-
 0.748.217.1
 
-Geltungsbereich am 8. September 2004
+Internationale Anerkennung von Rechten an Luftfahrzeugen
+
+Geltungsbereich am 30. Oktober 20083
 Vertragsstaaten
 
 Ratifikation
@@ -413,7 +413,7 @@ Brasilien
 Chile
 China*
 Macaua
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Ecuador
@@ -432,14 +432,11 @@ Irak
 Island
 Italien
 Kamerun
+Katar
 Kenia
 Kirgisistan
+Kolumbien
 Kongo (Brazzaville)
-Kroatien
-Kuba
-Kuwait*
-Laos
-Libanon
 
 10. September
 10. August
@@ -475,16 +472,15 @@ Libanon
 6. Februar
 6. Dezember
 23. Juli
+20. April
 15. Januar
 28. Februar
+8. September
 3. Mai
-5. Oktober
-20. Juni
-27. November
-4. Juni
-11. April
 
-In-Kraft-Treten
+3
+
+Inkrafttreten
 
 1969 B
 1964 B
@@ -496,7 +492,7 @@ In-Kraft-Treten
 1988 B
 1993
 1998 B
-1995 B
+1995 N
 1953
 1955
 2000 B
@@ -520,14 +516,11 @@ In-Kraft-Treten
 1967
 1960
 1969 B
+2007 B
 1997 B
 2000 B
+2006
 1982 B
-1993 B
-1961
-1979 B
-1956 B
-1969 B
 
 9. Dezember
 8. November
@@ -563,14 +556,11 @@ In-Kraft-Treten
 7. Mai
 6. März
 21. Oktober
+19. Juli
 15. April
 28. Mai
+7. Dezember
 1. August
-3. Januar
-18. September
-25. Februar
-2. September
-10. Juli
 
 1969
 1964
@@ -606,14 +596,15 @@ In-Kraft-Treten
 1967
 1961
 1969
+2007
 1997
 2000
+2006
 1982
-1994
-1961
-1980
-1956
-1969
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 9
 
 0.748.217.1
@@ -626,6 +617,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kroatien
+Kuba
+Kuwait*
+Laos
+Libanon
 Libyen
 Luxemburg
 Madagaskar
@@ -654,7 +650,7 @@ Rumänien
 Schweden*
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Simbabwe
 Slowenien
@@ -665,12 +661,12 @@ Tadschikistan
 Thailand
 Togo
 Tschad
-Tschechische Republik
-Tunesien
-Turkmenistan
-Ungarn
-Uruguay
 
+5. Oktober
+20. Juni
+27. November
+4. Juni
+11. April
 5. März
 16. Dezember
 9. Januar
@@ -710,16 +706,16 @@ Uruguay
 10. Oktober
 2. Juli
 14. Februar
-24. August
-4. Mai
-16. September
-21. Mai
-21. August
 
 10
 
-In-Kraft-Treten
+Inkrafttreten
 
+1993 B
+1961
+1979 B
+1956 B
+1969 B
 1973 B
 1975 B
 1979 B
@@ -759,12 +755,12 @@ In-Kraft-Treten
 1967 B
 1980 B
 1974 B
-1998 B
-1966 B
-1993 B
-1993 B
-1985 B
 
+3. Januar
+18. September
+25. Februar
+2. September
+10. Juli
 4. Juni
 15. März
 9. April
@@ -804,12 +800,12 @@ In-Kraft-Treten
 8. Januar
 30. September
 15. Mai
-22. November
-2. August
-15. Dezember
-19. August
-19. November
 
+1994
+1961
+1980
+1956
+1969
 1973
 1976
 1979
@@ -849,11 +845,8 @@ In-Kraft-Treten
 1968
 1980
 1974
-1998
-1966
-1993
-1993
-1985
+
+0.748.217.1
 
 Internationale Anerkennung von Rechten an Luftfahrzeugen
 
@@ -863,11 +856,21 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Tschechische Republik
+Tunesien
+Turkmenistan
+Ungarn
+Uruguay
 Usbekistan
 Vereinigte Staaten**
 Vietnam
 Zentralafrikanische Republik
 
+24. August
+4. Mai
+16. September
+21. Mai
+21. August
 8. Mai
 6. September
 18. Juni
@@ -878,20 +881,33 @@ Zentralafrikanische Republik
 
 a
 
-0.748.217.1
+Inkrafttreten
 
-In-Kraft-Treten
-
+1998 B
+1966 B
+1993 B
+1993 B
+1985 B
 1997 B
 1949
 1997 B
 1969 B
 
+22. November
+2. August
+15. Dezember
+19. August
+19. November
 6. August
 17. September
 16. September
 31. August
 
+1998
+1966
+1993
+1993
+1985
 1997
 1953
 1997
