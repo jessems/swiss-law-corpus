@@ -4,26 +4,26 @@ sr: "0.748.217.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322"
 title: "Convenzione del 19 giugno 1948 concernente il riconoscimento internazionale dei diritti sugli aeromobili"
 lang: "it"
-version: "2004-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20040908/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20040908-it-pdf-a.pdf"
+version: "2008-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20081030/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20081030-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.748.217.1
+
 Convenzione
 concernente il riconoscimento internazionale
 dei diritti sugli aeromobili
-
-0.748.217.1
-
 Conchiusa a Ginevra il 19 giugno 1948
 Approvata dall’Assemblea federale il 22 settembre 19592
 Entrata in vigore per la Svizzera il 1° gennaio 1961
 
-(Stato 5 aprile 2005)
+(Stato 30 ottobre 2008)
 
-Considerando che la Conferenza dell’Aviazione civile internazionale riunita a Chicago nei mesi di novembre e dicembre 1944, ha raccomandato di adottare al più presto una convenzione concernente il trasferimento di proprietà di aeromobili,
+Considerando che la Conferenza dell’Aviazione civile internazionale riunita a Chicago nei mesi di novembre e dicembre 1944, ha raccomandato di adottare al più
+presto una convenzione concernente il trasferimento di proprietà di aeromobili,
 considerando auspicabile, nell’interesse dell’espansione futura della aviazione civile
 internazionale, che siano internazionalmente riconosciuti i diritti sugli aeromobili,
 i sottoscritti, debitamente autorizzati, hanno convenuto, in nome dei loro Governi
@@ -46,16 +46,13 @@ il diritto di utilizzare un aeromobile in esecuzione di un contratto di locazion
 
 d.
 
-l’ipoteca, il pegno morto (mortgage) e ogni altro diritto simile su un aeromobile stipulato a garanzia del pagamento di un debito, a condizione che tali diritti siano,
+l’ipoteca, il pegno morto (mortgage) e ogni altro diritto simile su un aeromobile stipulato a garanzia del pagamento di un debito, a condizione che tali
+diritti siano,
 i. costituti conformemente alla legge dello Stato contraente nel quale è intavolato l’aeromobile al momento della costituzione, e
 ii. regolarmente iscritti nel registro pubblico dello Stato contraente nel
 quale è intavolato l’aeromobile.
 La regolarità delle iscrizioni successive nei diversi Stati contraenti è determinata secondo la legge dello Stato contraente nel quale l’aeromobile
 è intavolato al momento di ogni iscrizione.
-
-2 Nessuna disposizione della presente convenzione impedisce agli Stati contraenti di
-
-riconoscere, in applicazione della loro legge nazionale, la validità di altri diritti gravanti un aeromobile. Tuttavia gli Stati contraenti non devono ammettere né ricono-
 
 RU 1960 1322; FF 1959 177
 1
@@ -70,7 +67,12 @@ RU 1960 1321
 
 Aviazione
 
-scere nessun diritto che abbia la precedenza su quelli citati al paragrafo 1 del presente articolo.
+2 Nessuna disposizione della presente convenzione impedisce agli Stati contraenti di
+
+riconoscere, in applicazione della loro legge nazionale, la validità di altri diritti
+gravanti un aeromobile. Tuttavia gli Stati contraenti non devono ammettere né
+riconoscere nessun diritto che abbia la precedenza su quelli citati al paragrafo 1 del
+presente articolo.
 Art. II
 1 Tutte le iscrizioni concernenti un aeromobile sono fatte nello stesso registro.
 2 Salvo disposizione contraria della presente convenzione, gli effetti dell’iscrizione
@@ -106,27 +108,29 @@ b.
 
 alle spese straordinarie indispensabili alla conservazione dell’aeromobile,
 
-hanno la precedenza su ogni altro diritto o credito gravante l’aeromobile, alla condizione che siano privilegiati e godano di un diritto di esecuzione secondo la legge dello Stato contraente nel quale sono terminate le operazioni di salvataggio o di conservazione.
+hanno la precedenza su ogni altro diritto o credito gravante l’aeromobile, alla condizione che siano privilegiati e godano di un diritto di esecuzione secondo la legge
+dello Stato contraente nel quale sono terminate le operazioni di salvataggio o di conservazione.
 2 I crediti enumerati al paragrafo 1 del presente articolo prendono rango nell’ordine
 
 cronologico inverso degli avvenimenti che li hanno fatti nascere.
 3 Essi possono essere oggetto di una menzione nel registro entro tre mesi a contare
 
 dal momento in cui sono terminate le operazioni che li hanno provocati.
+
+2
+
+Riconoscimento internazionale dei diritti sugli aeromobili
+
+0.748.217.1
+
 4 Trascorso il previsto termine di tre mesi, gli Stati contraenti s’impegnano a non più
 
 riconoscere le sicurtà di cui si tratta a meno che, nel corso di detto trimestre:
 a.
 
-2
-
 il credito privilegiato non sia oggetto di una menzione nel registro conformemente al paragrafo 3,
 
-Riconoscimento internazionale dei diritti sugli aeromobili
-
 b.
-
-0.748.217.1
 
 l’importo del credito non sia determinato di comune accordo o sia stata iniziata un’azione giudiziaria concernente detto credito. In questo caso la legge
 del tribunale adito determina le cause d’interruzione o di sospensione del
@@ -136,11 +140,16 @@ termine.
 
 del paragrafo 2 dell’articolo I.
 Art. V
-La precedenza dei diritti menzionati al paragrafo 1, d, dell’articolo I si estende a tutte le somme garantite. Per quanto concerne gli interessi, la priorità è tuttavia, accordata soltanto a quelli scaduti nel corso dei tre anni che precedono l’apertura della
-procedura d’esecuzione e nel corso di quest’ultima.
+La precedenza dei diritti menzionati al paragrafo 1, d, dell’articolo I si estende a
+tutte le somme garantite. Per quanto concerne gli interessi, la priorità è tuttavia,
+accordata soltanto a quelli scaduti nel corso dei tre anni che precedono l’apertura
+della procedura d’esecuzione e nel corso di quest’ultima.
 Art. VI
-In caso di pignoramento o di vendita forzata di un aeromobile o di un diritto su un aeromobile, gli Stati contraenti non sono tenuti a riconoscere a pregiudizio sia del creditore pignoratizio o istante, sia dell’acquirente, la costituzione o il trasferimento di uno
-dei diritti enumerati al paragrafo 1 dell’articolo I da parte di colui contro il quale è intentata la procedura di vendita o di esecuzione, se lo stesso ne sia a conoscenza.
+In caso di pignoramento o di vendita forzata di un aeromobile o di un diritto su un
+aeromobile, gli Stati contraenti non sono tenuti a riconoscere a pregiudizio sia del
+creditore pignoratizio o istante, sia dell’acquirente, la costituzione o il trasferimento di
+uno dei diritti enumerati al paragrafo 1 dell’articolo I da parte di colui contro il quale è
+intentata la procedura di vendita o di esecuzione, se lo stesso ne sia a conoscenza.
 Art. VII
 1 Le procedure di vendita forzata di un aeromobile sono quelle previste dalla legge
 
@@ -164,6 +173,12 @@ conformemente al paragrafo 3 dell’articolo IV.
 previste dalla legge dello Stato contraente nel quale è eseguita la vendita. Ciononostante, ogni vendita eseguita contravvenendo alle regole definite in detto paragrafo
 può essere annullata se ne è fatta domanda, entro sei mesi a contare dalla vendita, da
 una persona alla quale l’inosservanza abbia recato pregiudizio.
+3
+
+0.748.217.1
+
+Aviazione
+
 4 Nessuna
 
 vendita forzata può essere eseguita se i diritti giustificati davanti
@@ -171,17 +186,11 @@ all’autorità competente e poziori, secondo questa convenzione, a quelli del c
 pignoratizio non possono essere soddisfatti mediante il prezzo di vendita o non sono
 presi a carico dall’acquirente.
 
-3
+5 Quando nel territorio dello Stato contraente nel quale è eseguita la vendita, un
 
-0.748.217.1
-
-Aviazione
-
-5 Quando nel territorio dello Stato contraente nel quale è eseguita la vendita, un ae-
-
-romobile gravato, in garanzia d’un credito, di uno dei diritti previsti nell’articolo I,
-ha causato un danno al suolo, la legge nazionale di questo Stato contraente può disporre, in caso di pignoramento di questo aeromobile o di qualsiasi altro aeromobile
-dello stesso proprietario gravato di diritti simili a profitto dello stesso creditore:
+aeromobile gravato, in garanzia d’un credito, di uno dei diritti previsti nell’articolo I,
+ha causato un danno al suolo, la legge nazionale di questo Stato contraente può
+disporre, in caso di pignoramento di questo aeromobile o di qualsiasi altro aeromobile dello stesso proprietario gravato di diritti simili a profitto dello stesso creditore:
 a.
 
 che le disposizioni del paragrafo 4 non hanno effetto nei riguardi delle vittime o dei loro successori nel diritto di creditori pignoratizi;
@@ -199,41 +208,40 @@ Stato qualsiasi.
 Mancando ogni altra limitazione prevista dalla legge dello Stato contraente nel quale
 è eseguita la vendita forzata di un aeromobile pignorato, il danno è giudicato sufficientemente assicurato a sensi del presente paragrafo se l’importo assicurato corrisponde al valore dell’aeromobile quand’era nuovo.
 6 Le spese legalmente esigibili secondo la legge dello Stato contraente nel quale è
-
 eseguita la vendita e sostenute, durante l’esecuzione, per la vendita nell’interesse
 comune dei creditori, sono rimborsate sul prezzo, prima di tutti gli altri crediti, anche
 di quelli privilegiati secondo l’articolo IV.
+
 Art. VIII
 La vendita forzata di un aeromobile conformemente alle disposizioni dell’articolo
 VII trasferisce la proprietà dell’aeromobile libero da tutti i diritti non riassunti dall’acquirente.
 Art. IX
 Tranne nel caso di vendita forzata eseguita conformemente alle disposizioni dell’articolo VII non può essere effettuato nessun trasferimento d’iscrizione o d’intavolazione
-di un aeromobile da un registro di uno Stato contraente a quello di un altro senza preventivo soddisfacimento dei diritti iscritti o senza il consenso dei loro titolari.
+di un aeromobile da un registro di uno Stato contraente a quello di un altro senza
+preventivo soddisfacimento dei diritti iscritti o senza il consenso dei loro titolari.
 Art. X
 1 Se, in virtù della legge dello Stato contraente nel quale è intavolato l’aeromobile,
 
 uno dei diritti previsti nell’articolo I, regolarmente iscritto su un aeromobile e costituito in garanzia di un credito si estende a pezzi di ricambio deposti in uno o parecchi luoghi determinati, questa estensione è riconosciuta da tutti gli Stati contraenti, a
-condizione che detti pezzi siano conservati in detti luoghi e che un appropriata pubblicità, effettuata sul luogo mediante affissi, avverta debitamente i terzi sulla natura e
-la estensione del diritto che grava detti pezzi e indichi il registro nel quale è iscritto
-come anche il nome e l’indirizzo del titolare.
 4
 
 Riconoscimento internazionale dei diritti sugli aeromobili
 
 0.748.217.1
 
-2 Un inventario che indichi la natura e il numero approssimativo di detti pezzi è alle-
+condizione che detti pezzi siano conservati in detti luoghi e che un appropriata
+pubblicità, effettuata sul luogo mediante affissi, avverta debitamente i terzi sulla
+natura e la estensione del diritto che grava detti pezzi e indichi il registro nel quale è
+iscritto come anche il nome e l’indirizzo del titolare.
+2 Un inventario che indichi la natura e il numero approssimativo di detti pezzi è
 
-gato al documento iscritto. Questi pezzi possono essere sostituiti da pezzi simili
+allegato al documento iscritto. Questi pezzi possono essere sostituiti da pezzi simili
 senza pregiudicare il diritto del creditore.
 3 Le disposizioni dell’articolo VII, 1 e 4, e dell’articolo VIII si applicano alla vendita
 
 forzata dei pezzi di ricambio. Tuttavia, se il credito del pignorante non è accompagnato da nessuna sicurtà reale, le disposizioni dell’articolo VII, paragrafo 4, sono
 considerate tali da permettere di aggiudicare all’asta due terzi del valore dei pezzi di
-ricambio determinato da periti designati dall’autorità incaricata della vendita. Inoltre,
-durante la ripartizione del ricavo, l’autorità incaricata della vendita può, a profitto
-del creditore pignoratizio, limitare l’importo pagabile ai creditori di rango superiore,
-ai due terzi del prodotto della vendita dopo deduzione delle spese previste nell’articolo VII, paragrafo 6.
+ricambio determinato da periti designati dall’autorità incaricata della vendita. Inoltre, durante la ripartizione del ricavo, l’autorità incaricata della vendita può, a profitto del creditore pignoratizio, limitare l’importo pagabile ai creditori di rango superiore, ai due terzi del prodotto della vendita dopo deduzione delle spese previste nell’articolo VII, paragrafo 6.
 4 Giusta il presente articolo, il termine «pezzo di ricambio» si applica alle parti che
 
 compongono l’aeromobile, motori, eliche, apparecchi radio, strumenti, attrezzature,
@@ -255,14 +263,12 @@ le disposizioni dell’articolo IV, salvo se il salvataggio o le operazioni cons
 
 Art. XII
 Le disposizioni della presente convenzione non pregiudicano il diritto degli Stati
-contraenti di procedere, nei riguardi di un aeromobile, alle misure d’esecuzione previste dalle loro leggi nazionali relative all’immigrazione, alle dogane o alla navigazione aerea.
+contraenti di procedere, nei riguardi di un aeromobile, alle misure d’esecuzione
+previste dalle loro leggi nazionali relative all’immigrazione, alle dogane o alla
+navigazione aerea.
 Art. XIII
 La presente convenzione non si applica agli aeromobili usati per servizi militari, di
 dogana o di polizia.
-Art. XIV
-Per l’applicazione della presente convenzione le autorità giudiziarie e amministrative
-competenti degli Stati contraenti possono, salvo disposizione contraria della loro
-legge nazionale, corrispondere direttamente tra loro.
 
 5
 
@@ -270,6 +276,9 @@ legge nazionale, corrispondere direttamente tra loro.
 
 Aviazione
 
+Art. XIV
+Per l’applicazione della presente convenzione le autorità giudiziarie e amministrative competenti degli Stati contraenti possono, salvo disposizione contraria della loro
+legge nazionale, corrispondere direttamente tra loro.
 Art. XV
 Gli Stati contraenti s’impegnano a prendere le misure necessarie ad assicurare l’esecuzione delle disposizioni della presente convenzione e a comunicarle senza indugio
 al Segretario generale dell’Organizzazione dell’aviazione civile internazionale.
@@ -277,18 +286,19 @@ Art XVI
 Ai sensi della presente convenzione, «l’aeromobile» comprende la cellula, il motore,
 le eliche, gli apparecchi radio e tutti gli altri pezzi destinati al servizio dell’aeromobile, sia che facciano corpo con esso sia che ne siano momentaneamente separati.
 Art. XVII
-Se un territorio, rappresentato da uno Stato contraente nelle sue relazioni estere, tiene un registro d’intavolazione separato, ogni riferimento della presenta convenzione
-alla legge dello Stato contraente si intende come riferimento alla legge di questo territorio.
+Se un territorio, rappresentato da uno Stato contraente nelle sue relazioni estere,
+tiene un registro d’intavolazione separato, ogni riferimento della presenta convenzione alla legge dello Stato contraente si intende come riferimento alla legge di
+questo territorio.
 Art. XVIII
-La presente convenzione resta aperta alla firma fino a quando entrerà in vigore conformemente alle disposizioni dell’articolo XX.
+La presente convenzione resta aperta alla firma fino a quando entrerà in vigore
+conformemente alle disposizioni dell’articolo XX.
 Art. XIX
 1 La presente convenzione sarà ratificata dagli Stati firmatari.
 2 Gli strumenti di ratificazione saranno depositati negli archivi della organizzazione
-
 dell’aviazione civile internazionale, la quale notificherà la data del deposito a ciascuno Stato firmatario o aderente.
+
 Art. XX
 1 Quando due Stati firmatari hanno deposto i loro strumenti di ratificazione della
-
 presente convenzione, la stessa entra in vigore tra questi due Stati il novantesimo
 giorno a contare dal deposito del secondo strumento. Essa entrerà in vigore, per ogni
 Stato che abbia depositato successivamente il proprio strumento di ratificazione, il
@@ -296,26 +306,29 @@ novantesimo giorno a contare dal deposito.
 2 L’organizzazione dell’aviazione civile internazionale notifica a tutti gli Stati firma-
 
 tari la data alla quale è entrata in vigore la presente Convenzione.
-3 Il Segretario generale dell’organizzazione dell’aviazione civile internazionale regi-
 
-strerà, presso le Nazioni Unite, la presente convezione, non appena essa sarà entrata
-in vigore.
-Art. XXI
-1 La presente convenzione, dopo la sua entrata in vigore, sarà aperta all’adesione
-
-degli Stati non firmatari.
 6
 
 Riconoscimento internazionale dei diritti sugli aeromobili
 
 0.748.217.1
 
+3 Il
+
+Segretario generale dell’organizzazione dell’aviazione civile internazionale
+registrerà, presso le Nazioni Unite, la presente convezione, non appena essa sarà
+entrata in vigore.
+Art. XXI
+
+1 La presente convenzione, dopo la sua entrata in vigore, sarà aperta all’adesione
+
+degli Stati non firmatari.
 2 L’adesione è effettuata mediante deposito negli archivi dell’organizzazione del-
 
-l’aviazione civile internazionale di uno strumento di adesione. L’organizzazione notifica la data di questo deposito a ciascuno degli Stati firmatari o aderenti.
-3 L’adesione ha effetto a contare dal novantesimo giorno dopo il deposito del pertinen-
+l’aviazione civile internazionale di uno strumento di adesione. L’organizzazione
+notifica la data di questo deposito a ciascuno degli Stati firmatari o aderenti.
+3 L’adesione ha effetto a contare dal novantesimo giorno dopo il deposito del pertinente strumento negli archivi dell’organizzazione della aviazione civile internazionale.
 
-te strumento negli archivi dell’organizzazione della aviazione civile internazionale.
 Art. XXII
 1 Ogni Stato contraente può recedere dalla presente convenzione notificandone la
 
@@ -334,19 +347,18 @@ o parecchi dei territori che esso rappresenta nelle relazioni esterne.
 ciascuno Stato firmatario o aderente.
 3 Eccezion fatta per i territori oggetto di una dichiarazione conforme al paragrafo 1
 
-del presente articolo, la presente convenzione si applica a tutti i territori che uno Stato contraente rappresenta nelle relazioni esterne.
-4 Ogni Stato può aderire alla presente convenzione separatamente a nome di tutti o di
+del presente articolo, la presente convenzione si applica a tutti i territori che uno
+Stato contraente rappresenta nelle relazioni esterne.
+4 Ogni Stato può aderire alla presente convenzione separatamente a nome di tutti o
 
-uno qualsiasi dei territori nei confronti dei quali ha fatto una dichiarazione conformemente al paragrafo 1 del presente articoli; in questo caso a detta adesione si applicano le disposizioni dei paragrafi 2 e 3 dell’articolo XXI.
+di uno qualsiasi dei territori nei confronti dei quali ha fatto una dichiarazione conformemente al paragrafo 1 del presente articoli; in questo caso a detta adesione si
+applicano le disposizioni dei paragrafi 2 e 3 dell’articolo XXI.
 5 Ogni Stato contraenti può recedere dalla presente convenzione, conformemente
 
 alle disposizioni dell’articolo XXII, separatamente per tutti o per uno qualsiasi dei
 territori che esso rappresenta nelle relazione esterne.
 In fede di che, i sottoscritti Plenipotenziari, debitamente autorizzati, hanno firmato la
 presente convenzione.
-Fatto a Ginevra il diciannove giugno dell’anno millenovecentoquarantotto, in francese, inglese e spagnuolo, ciascun testo facendo ugualmente fede.
-La presente convenzione sarà depositata negli archivi dell’organizzazione dell’aviazione civile internazionale dove, conformemente all’articolo XVIII, resterà aperta
-alla firma.
 
 7
 
@@ -354,14 +366,24 @@ alla firma.
 
 Aviazione
 
+Fatto a Ginevra il diciannove giugno dell’anno millenovecentoquarantotto, in francese, inglese e spagnuolo, ciascun testo facendo ugualmente fede.
+La presente convenzione sarà depositata negli archivi dell’organizzazione dell’aviazione civile internazionale dove, conformemente all’articolo XVIII, resterà aperta
+alla firma.
 (Seguono le firme)
 
-Campo d'applicazione l'8 settembre 2004
+8
+
+0.748.217.1
+
+Riconoscimento internazionale dei diritti sugli aeromobili
+
+Campo d'applicazione il 30 ottobre 20083
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
 Algeria
 Angola
@@ -374,14 +396,16 @@ Bolivia
 Bosnia e Erzegovina
 Brasile
 Camerun
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
 Macaoa
+Colombia
 Congo (Brazzaville)
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Ecuador
 Egitto
@@ -395,6 +419,11 @@ Gambia
 Germania
 Ghana
 Grecia
+Grenada
+Guatemala
+Guinea
+Haiti
+Iraq
 
 10 agosto
 24 febbraio
@@ -407,14 +436,16 @@ Grecia
 7 marzo
 3 luglio
 23 luglio
+24 agosto
 14 febbraio
 19 dicembre
 28 aprile
 9 dicembre
+8 settembre
 3 maggio
+23 agosto
 5 ottobre
 20 giugno
-23 agosto
 18 gennaio
 14 luglio
 10 settembre
@@ -428,8 +459,13 @@ Grecia
 7 luglio
 15 luglio
 23 febbraio
+28 agosto
+9 agosto
+13 agosto
+24 marzo
+12 gennaio
 
-8
+3
 
 Entrata in vigore
 
@@ -444,14 +480,16 @@ Entrata in vigore
 1995 A
 1953
 1969 A
+1998 A
 1974 A
 1955
 2000 A
 1999
+2006
 1982 A
+1965 A
 1993 A
 1961
-1965 A
 1963
 1958 A
 1969 A
@@ -465,6 +503,11 @@ Entrata in vigore
 1959 A
 1997 A
 1971
+1985 A
+1988 A
+1980 A
+1961 A
+1981 A
 
 8 novembre
 25 maggio
@@ -477,14 +520,16 @@ Entrata in vigore
 6 marzo
 1° ottobre
 21 ottobre
+22 novembre
 15 maggio
 18 marzo
 27 luglio
 20 dicembre
+7 dicembre
 1° agosto
+21 novembre
 3 gennaio
 18 settembre
-21 novembre
 18 aprile
 12 ottobre
 9 dicembre
@@ -498,6 +543,11 @@ Entrata in vigore
 5 ottobre
 13 ottobre
 24 maggio
+26 novembre
+7 novembre
+11 novembre
+22 giugno
+12 aprile
 
 1964
 1998
@@ -510,14 +560,16 @@ Entrata in vigore
 1992
 1953
 1969
+1998
 1974
 1956
 2000
 1999
+2006
 1982
+1965
 1994
 1961
-1965
 1963
 1958
 1969
@@ -531,20 +583,28 @@ Entrata in vigore
 1959
 1997
 1971
+1985
+1988
+1980
+1961
+1981
 
-Riconoscimento internazionale dei diritti sugli aeromobili
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+9
+
+0.748.217.1
+
+Aviazione
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
-Grenada
-Guatemala
-Guinea
-Haiti
-Iraq
 Islanda
 Italia
 Kenya
@@ -574,22 +634,22 @@ Pakistan
 Panama
 Paraguay
 Portogallo
+Qatar
 Rep. Centrafricana
-Repubblica Ceca
 Romania
 Ruanda
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Slovenia
 Sri Lanka
 Stati Uniti**
+Sudafrica
+Suriname
+Svezia*
+Svizzera
+Tagikistan
 
-28 agosto
-9 agosto
-13 agosto
-24 marzo
-12 gennaio
 6 febbraio
 6 dicembre
 15 gennaio
@@ -619,8 +679,8 @@ Stati Uniti**
 26 ottobre
 26 settembre
 12 dicembre
+20 aprile
 2 giugno
-24 agosto
 26 ottobre
 17 maggio
 16 gennaio
@@ -629,16 +689,16 @@ Stati Uniti**
 9 aprile
 24 gennaio
 6 settembre
+21 settembre
+27 marzo
+16 novembre
+3 ottobre
+20 marzo
 
-0.748.217.1
+10
 
 Entrata in vigore
 
-1985 A
-1988 A
-1980 A
-1961 A
-1981 A
 1967
 1960
 1997 A
@@ -668,8 +728,8 @@ Entrata in vigore
 1998 A
 1969 A
 1985
+2007 A
 1969 A
-1998 A
 1994 A
 1971 A
 1979 A
@@ -678,12 +738,12 @@ Entrata in vigore
 1997 A
 1994 A
 1949
+1998 A
+2003 A
+1955
+1960
+1996 A
 
-26 novembre
-7 novembre
-11 novembre
-22 giugno
-12 aprile
 7 maggio
 6 marzo
 15 aprile
@@ -713,8 +773,8 @@ Entrata in vigore
 24 gennaio
 25 dicembre
 12 marzo
+19 luglio
 31 agosto
-22 novembre
 24 gennaio
 15 agosto
 16 aprile
@@ -723,12 +783,12 @@ Entrata in vigore
 8 luglio
 24 aprile
 17 settembre
+20 dicembre
+25 giugno
+14 febbraio
+1° gennaio
+18 giugno
 
-1985
-1988
-1980
-1961
-1981
 1967
 1961
 1997
@@ -758,8 +818,8 @@ Entrata in vigore
 1999
 1969
 1986
+2007
 1969
-1998
 1995
 1971
 1979
@@ -768,23 +828,23 @@ Entrata in vigore
 1997
 1994
 1953
-9
+1998
+2003
+1956
+1961
+1996
 
 0.748.217.1
 
-Aviazione
+Riconoscimento internazionale dei diritti sugli aeromobili
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
-Sudafrica
-Suriname
-Svezia*
-Svizzera
-Tagikistan
 Thailandia
 Togo
 Tunisia
@@ -795,11 +855,6 @@ Uzbekistan
 Vietnam
 Zimbabwe
 
-21 settembre
-27 marzo
-16 novembre
-3 ottobre
-20 marzo
 10 ottobre
 2 luglio
 4 maggio
@@ -812,11 +867,6 @@ Zimbabwe
 
 Entrata in vigore
 
-1998 A
-2003 A
-1955
-1960
-1996 A
 1967 A
 1980 A
 1966 A
@@ -827,11 +877,6 @@ Entrata in vigore
 1997 A
 1987 A
 
-20 dicembre
-25 giugno
-14 febbraio
-1° gennaio
-18 giugno
 8 gennaio
 30 settembre
 2 agosto
@@ -842,11 +887,6 @@ Entrata in vigore
 16 settembre
 7 maggio
 
-1998
-2003
-1956
-1961
-1996
 1968
 1980
 1966
@@ -860,10 +900,18 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 ** Obiezioni.
 
-Le riserve le dichiarazioni e le obiezioni, non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi inglesi possono
+essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm, oppure ottenuti presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dal 12 mar. 1986 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
 amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
 cinese del 9 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
 
-10
+11
+
+0.748.217.1
+
+12
+
+Aviazione
