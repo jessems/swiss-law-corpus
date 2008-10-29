@@ -4,8 +4,8 @@ sr: "0.748.217.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322"
 title: "Convention du 19 juin 1948 relative à la reconnaissance internationale des droits sur aéronef"
 lang: "fr"
-version: "2004-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20040908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20040908-fr-pdf-a.pdf"
+version: "2008-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1268_1324_1322/20081030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1268_1324_1322-20081030-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Genève, le 19 juin 1948
 Approuvé par l’Assemblée fédérale le 22 septembre 19591
 Entrée en vigueur pour la Suisse le 1er janvier 1961
 
-(Etat le 5 avril 2005)
+(Etat le 30 octobre 2008)
 
 Considérant que la Conférence de l’Aviation Civile Internationale, réunie à Chicago
 aux mois de novembre et décembre 1944, a recommandé l’adoption à une date
@@ -377,7 +377,7 @@ l’aviation civile internationale où, conformément à l’Article XVIII, elle
 ouverte à la signature.
 (Suivent les signatures)
 
-Champ d’application le 8 septembre 2004
+Champ d’application le 30 octobre 20082
 Etats parties
 
 Ratification
@@ -401,16 +401,12 @@ Cameroun
 Chili
 Chine*
 Macaoa
+Colombie
 Congo (Brazzaville)
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 Cuba
 Danemark
-Egypte
-El Salvador
-Equateur
-Estonie
-Etats-Unis**
 
 21 septembre
 10 août
@@ -428,16 +424,14 @@ Etats-Unis**
 19 décembre
 28 avril
 9 décembre
+8 septembre
 3 mai
 23 août
 5 octobre
 20 juin
 18 janvier
-10 septembre
-14 août
-14 juillet
-31 décembre
-6 septembre
+
+2
 
 8
 
@@ -459,16 +453,12 @@ Entrée en vigueur
 1955
 2000 A
 1999
+2006
 1982 A
 1965 A
 1993 A
 1961
 1963
-1969 A
-1958 A
-1958 A
-1993 A
-1949
 
 20 décembre
 8 novembre
@@ -486,16 +476,12 @@ Entrée en vigueur
 18 mars
 27 juillet
 20 décembre
+7 décembre
 1er août
 21 novembre
 3 janvier
 18 septembre
 18 avril
-9 décembre
-12 novembre
-12 octobre
-31 mars
-17 septembre
 
 1998
 1964
@@ -513,16 +499,15 @@ Entrée en vigueur
 1956
 2000
 1999
+2006
 1982
 1965
 1994
 1961
 1963
-1969
-1958
-1958
-1994
-1953
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.748.217.1
 
@@ -535,6 +520,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Egypte
+El Salvador
+Equateur
+Estonie
+Etats-Unis**
 Ethiopie
 France
 Gabon
@@ -573,13 +563,12 @@ Ouzbékistan
 Pakistan
 Panama
 Paraguay
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Philippines
-Portugal
-République centrafricaine
 
+10 septembre
+14 août
+14 juillet
+31 décembre
+6 septembre
 7 juin
 27 février
 14 janvier
@@ -618,15 +607,14 @@ République centrafricaine
 19 juin
 26 octobre
 26 septembre
-1er septembre
-31 mars
-31 mars
-22 février
-12 décembre
-2 juin
 
 Entrée en vigueur
 
+1969 A
+1958 A
+1958 A
+1993 A
+1949
 1979 A
 1964
 1970 A
@@ -665,13 +653,12 @@ Entrée en vigueur
 1953
 1998 A
 1969 A
-1959
-1988 A
-1988 A
-1978 A
-1985
-1969 A
 
+9 décembre
+12 novembre
+12 octobre
+31 mars
+17 septembre
 5 septembre
 27 mai
 14 avril
@@ -710,13 +697,12 @@ Entrée en vigueur
 17 septembre
 24 janvier
 25 décembre
-30 novembre
-29 juin
-29 juin
-23 mai
-12 mars
-31 août
 
+1969
+1958
+1958
+1994
+1953
 1979
 1964
 1970
@@ -755,12 +741,7 @@ Entrée en vigueur
 1953
 1999
 1969
-1959
-1988
-1988
-1978
-1986
-1969
+
 9
 
 0.748.217.1
@@ -774,11 +755,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Philippines
+Portugal
+Qatar
+République centrafricaine
 République tchèque
 Roumanie
 Rwanda
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Slovénie
 Sri Lanka
@@ -795,57 +785,62 @@ Uruguay
 Vietnam
 Zimbabwe
 
+1er septembre 1959
+31 mars
+1988 A
+31 mars
+1988 A
+22 février
+1978 A
+12 décembre 1985
+20 avril
+2007 A
+2 juin
+1969 A
 24 août
-26 octobre
-17 mai
-20 décembre
-6 septembre
-16 janvier
-9 avril
-24 janvier
-16 novembre
-3 octobre
-27 mars
-20 mars
-14 février
-10 octobre
-2 juillet
-4 mai
-16 septembre
-21 août
-18 juin
-6 février
-
-*
-**
-
-a
-
-10
-
-Entrée en vigueur
-
 1998 A
+26 octobre
 1994 A
+17 mai
 1971 A
-1995 A
-2001 S
+20 décembre 1995 A
+6 septembre 2001 S
+16 janvier
 1979 A
+9 avril
 1997 A
+24 janvier
 1994 A
-1955
+16 novembre 1955
+3 octobre
 1960
+27 mars
 2003 A
+20 mars
 1996 A
+14 février
 1974 A
+10 octobre
 1967 A
+2 juillet
 1980 A
+4 mai
 1966 A
-1993 A
+16 septembre 1993 A
+21 août
 1985 A
+18 juin
 1997 A
+6 février
 1987 A
 
+30 novembre
+29 juin
+29 juin
+23 mai
+12 mars
+19 juillet
+31 août
 22 novembre
 24 janvier
 15 août
@@ -867,6 +862,20 @@ Entrée en vigueur
 16 septembre
 7 mai
 
+*
+**
+
+a
+
+10
+
+1959
+1988
+1988
+1978
+1986
+2007
+1969
 1998
 1995
 1971
@@ -895,8 +904,8 @@ pourront être consultés à l’adresse du site Internet de l’Organisation de
 internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou
 obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Du 12 mars 1986 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+Du 12 mars 1986 au 19 déc. 1999, la convention était applicable à Macao sur la base
+d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 9 déc. 1999, la conv. est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
+En vertu de la déclaration chinoise du 9 déc. 1999, la convention est également applicable
+à la RAS Macao à partir du 20 déc. 1999.
