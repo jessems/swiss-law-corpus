@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2007-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20070719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20070719-fr-pdf-a.pdf"
+version: "2008-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20081030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20081030-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 14 décembre 20011
 Instrument de ratification suisse déposé le 7 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 19 juillet 2007)
+(Etat le 1er janvier 2009)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires2, signée à Berne, le 9 mai 1980, ci-après appelée «COTIF
 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale
@@ -6613,7 +6613,7 @@ Convention, au tribunal arbitral.
 
 Chemin de fer
 
-Champ d’application le 19 juillet 200710
+Champ d’application le 1er janvier 200910
 Etats parties
 
 Ratification
@@ -6623,18 +6623,21 @@ Albanie*
 Algérie
 Allemagne*
 Autriche*
+Belgique*
 Bosnie et Herzégovine
-Bulgarie
+Bulgarie*
 Croatie
 Danemark*
 Espagne*
+Estonie*
 Finlande*
 France*
+Grèce*
 Hongrie*
 Iran
 Lettonie* a
 Liechtenstein
-Lituanie
+Lituanie*
 Luxembourg*
 Macédoine
 Monaco
@@ -6651,19 +6654,21 @@ Slovénie*
 Suisse
 Syrie
 Tunisie
-Turquie
 
 28 septembre
 4 février
 5 septembre
 22 janvier
+14 août
 16 mai
 29 novembre
 9 mars
 29 septembre
 18 juin
+20 août
 4 août
 29 mai
+2 juin
 15 avril
 15 juin
 2 avril
@@ -6685,11 +6690,6 @@ Turquie
 7 mai
 4 juillet
 31 août
-3 avril
-
-*
-
-a
 
 10
 
@@ -6701,13 +6701,16 @@ Entrée en vigueur
 2003
 2003
 2004
+2007
 2006
 2004
 2001
 2004
 2002
+2008 A
 2004
 2006
+2008
 2004
 2004 A
 2004 A
@@ -6729,20 +6732,21 @@ Entrée en vigueur
 2002
 2005
 2000
-2006
 
 1er juillet
 1er juillet
 1er juillet
 1er juillet
+14 août
 1er juillet
 1er juillet
 1er juillet
 1er juillet
 1er juillet
+1er janvier
 1er juillet
 1er juillet
-1er juillet
+2 juin
 1er juillet
 1er juillet
 1er juillet
@@ -6769,6 +6773,16 @@ Entrée en vigueur
 2006
 2006
 2006
+2007
+2006
+2006
+2006
+2006
+2006
+2009
+2006
+2006
+2008
 2006
 2006
 2006
@@ -6790,14 +6804,39 @@ Entrée en vigueur
 2006
 2006
 2006
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie
+Ukraine*
+
+3 avril
+26 octobre
+
+*
+
+a
+
+0.742.403.12
+
+Entrée en vigueur
+
 2006
+2007 A
+
+1er juillet
+1er novembre
+
 2006
-2006
-2006
-2006
-2006
-2006
-2006
+2007
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français, allemand
@@ -6807,5 +6846,10 @@ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Adhésion à la Convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+119
+
+0.742.403.12
+
+120
+
+Chemin de fer

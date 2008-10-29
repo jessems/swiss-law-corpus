@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2007-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20070719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20070719-it-pdf-a.pdf"
+version: "2008-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20081030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20081030-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 14 dicembre 20012
 Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 19 luglio 2007)
+(Stato 1° gennaio 2009)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari3, firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal
 26 maggio al 3 giugno 1999.
@@ -129,7 +129,7 @@ secondo la formulazione dell’Allegato al presente Protocollo.
 
 RS 0.111
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 4
 
@@ -246,7 +246,7 @@ traduzioni ufficiali del presente Protocollo in altre lingue, a condizione che u
 queste lingue sia una lingua ufficiale sul territorio di almeno due Stati membri. Tali
 4
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -309,7 +309,7 @@ altri mezzi di trasporto e che sono oggetto di un solo contratto,
 3. contratto relativo all’utilizzazione dell’infrastruttura nel traffico internazionale ferroviario,
 4. trasporto di merci pericolose nel traffico internazionale ferroviario;
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -447,7 +447,7 @@ le «Regole uniformi relative al contratto di utilizzazione dell’infrastruttur
 nel traffico internazionale ferroviario (CUI)» costituenti l’Appendice E della
 Convenzione;
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -557,7 +557,7 @@ né alle condanne a risarcire danni, oltre alle spese processuali, pronunciate c
 richiedente per via del rigetto della sua domanda.
 10
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -711,7 +711,7 @@ decide in merito ad altre questioni iscritte all’ordine del giorno.
 di un terzo degli Stati membri o del Comitato amministrativo, come pure nei casi di
 12
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -845,7 +845,7 @@ r)
 
 decide sulle richieste di sospensione della qualità di membro (art. 40).
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -975,7 +975,7 @@ b)
 
 raccomanda norme, metodi, procedure e prassi relative alla facilitazione ferroviaria.
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -1120,7 +1120,7 @@ nonché quelle necessarie ed utili ai fini dell’applicazione della Convenzione
 
 18
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -1232,7 +1232,7 @@ trascorsi, nonché l’importo dell’anticipo di tesoreria per i successivi due
 
 20
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -1341,7 +1341,7 @@ considerazione nelle situazioni finanziarie,
 casi in cui la presentazione concreta delle situazioni finanziarie si
 discosta dai principi contabili generalmente riconosciuti e costantemente applicati;
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -1442,7 +1442,7 @@ da quella delle parti, a meno che queste ultime non abbiano la stessa nazionalit
 
 24
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 31
 
@@ -1560,7 +1560,7 @@ Stati che non hanno reso una dichiarazione conformemente all’articolo 42 parag
 dell’entrata in vigore di tali modifiche, abbiano dichiarato di non approvarle e di
 26
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -1665,7 +1665,7 @@ avviso.
 
 RS 0.111
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -1772,7 +1772,7 @@ in proporzione al tasso medio di percentuale con cui hanno contribuito alle spes
 dell’Organizzazione in questi cinque anni.
 30
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 44
 
@@ -1857,7 +1857,7 @@ importo.
 § 2 Nessun esonero è accordato per quanto riguarda le imposte e le tasse che costituiscono una semplice remunerazione di servizi resi.
 32
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -1986,7 +1986,7 @@ in periodo di crisi internazionali, le stesse agevolazioni di rimpatrio per loro
 stessi e per i loro familiari conviventi di quelle generalmente accordate ai
 funzionari delle organizzazioni internazionali.
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 10
 
@@ -2089,7 +2089,7 @@ membri, nonché altri accordi per assicurare il buon funzionamento dell’Organi
 
 36
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -2193,7 +2193,7 @@ intermedia.
 
 38
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -2311,7 +2311,7 @@ Il viaggiatore deve attenersi agli adempimenti richiesti dalle dogane o da altre
 
 40
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 11
 
@@ -2423,7 +2423,7 @@ dei bagagli si effettua solo su presentazione di un titolo di trasporto valido a
 fino al luogo di destinazione dei bagagli. Per di più la registrazione avviene in conformità alle prescrizioni in vigore nel luogo di spedizione.
 42
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -2540,7 +2540,7 @@ quest’ultimo è stato emesso secondo le sue indicazioni.
 
 44
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 25
 
@@ -2652,7 +2652,7 @@ caso in cui il diritto nazionale preveda un limite massimo di ammontare inferior
 
 46
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 31
 
@@ -2760,7 +2760,7 @@ l’avaria derivino da rischi particolari inerenti a una o più delle seguenti c
 
 48
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 a)
 
@@ -2871,7 +2871,7 @@ ed il dazio di consumo già pagati.
 
 50
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 42
 
@@ -2984,7 +2984,7 @@ vigore nel giorno e nel luogo di pagamento dell’indennità.
 
 52
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3080,7 +3080,7 @@ contratto unico ed effettuato da trasportatori successivi, i reclami possono ugu
 
 54
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3188,7 +3188,7 @@ dei bagagli,
 2. fornisca inoltre la prova che il danno si è verificato tra la presa in carico
 da parte del trasportatore e la riconsegna;
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3309,7 +3309,7 @@ cui è investito.
 
 58
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3371,7 +3371,7 @@ Regole uniformi si applicano solo a condizione che:
 
 60
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3481,7 +3481,7 @@ competenza per la propria legislazione doganale.
 
 62
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3642,7 +3642,7 @@ carico.
 
 64
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 10
 
@@ -3745,7 +3745,7 @@ merce.
 
 66
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3854,7 +3854,7 @@ trasporto, finché non si sia provveduto alle verifiche da lui richieste per la 
 
 68
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -3984,7 +3984,7 @@ se interviene un impedimento alla riconsegna.
 
 70
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -4099,7 +4099,7 @@ g)
 trasporto che, in virtù delle disposizioni applicabili o di accordi fra lo speditore ed il trasportatore e indicate nella lettera di vettura, deve essere effettuato sotto scorta, se la perdita o l’avaria derivano da un rischio che la scorta
 aveva lo scopo di evitare.
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 24
 
@@ -4203,7 +4203,7 @@ pagamento dei crediti risultanti dal contratto di trasporto e previa restituzion
 dell’indennità ricevuta, detratte, se del caso, le spese eventualmente comprese in
 74
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -4309,7 +4309,7 @@ dal succitato accordo o quella prevista ai paragrafi da 1 a 5.
 
 76
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 34
 
@@ -4423,7 +4423,7 @@ alle responsabilità, a qualsiasi titolo svolta, può essere esercitata contro i
 
 78
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -4522,7 +4522,7 @@ il trasportatore che ha preso in carico la merce nel luogo di spedizione.
 
 80
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -4647,7 +4647,7 @@ dei termini.
 la prescrizione riprende a decorrere per la parte del reclamo che rimane controversa.
 82
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -4732,7 +4732,7 @@ I trasportatori sono liberi di convenire fra di loro disposizioni in deroga agli
 
 84
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -4816,7 +4816,7 @@ pericolose avrà stabilito, al momento dell’entrata in vigore del Protocollo d
 
 86
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -4933,7 +4933,7 @@ del veicolo avviene oltre un anno dopo il pagamento dell’indennità, l’impre
 trasporto ferroviario cui l’avente diritto ha affidato il veicolo per utilizzarlo come
 88
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -5026,7 +5026,7 @@ b)
 
 per le azioni fondate sull’articolo 7, dal giorno in cui il danno è accaduto.
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -5157,7 +5157,7 @@ e)
 
 personale da impiegare;
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 f)
 
@@ -5275,7 +5275,7 @@ che ha subito il danno,
 3. quando l’evento lesivo è dovuto al comportamento di terzi che il gestore, malgrado la diligenza richiesta secondo la particolarità della fattispecie, non poteva evitare ed alle cui conseguenze non era in grado di
 far fronte;
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 b)
 
@@ -5394,7 +5394,7 @@ agli articoli 11 e 12.
 
 96
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 14
 
@@ -5505,7 +5505,7 @@ dalle parti del contratto.
 
 98
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -5608,7 +5608,7 @@ sicurezza del traffico;
 
 100
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -5755,7 +5755,7 @@ norme tecniche e prescrizioni tecniche uniformi relative alle carrozze (Allegato
 
 102
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -5844,7 +5844,7 @@ del Regolamento per l’impiego reciproco dei carri in traffico internazionale
 
 Non pubblicata nella RU.
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 Allegato 1
@@ -5909,7 +5909,7 @@ saranno integrate negli Allegati in questione.
 
 106
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -6043,7 +6043,7 @@ secondo le leggi e le prescrizioni in vigore in ciascuno Stato parte.
 idonei la competenza di concedere l’ammissione tecnica, a condizione che ne esercitino la sorveglianza. Non è consentito il trasferimento della competenza di concedere l’ammissione tecnica ad un’impresa di trasporto ferroviario escludendo altre
 108
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -6162,7 +6162,7 @@ per i quali chiede l’ammissione all’esercizio corrispondono a questo tipo di
 Non pubblicato nella RU.
 RS 0.740.81
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -6289,7 +6289,7 @@ il ritiro delle ammissioni all’esercizio e le modifiche di un veicolo in derog
 di costruzione ammesso, devono essere comunicati all’Organizzazione.
 112
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 0.742.403.12
 
@@ -6405,7 +6405,7 @@ Stato parte in cui il gestore dell’infrastruttura ha la sede, comprese le rego
 ai conflitti di leggi.
 114
 
-Modifica della COTIF – Prot.
+Modifica della COTIF. Prot.
 
 Art. 19
 
@@ -6425,7 +6425,7 @@ al tribunale arbitrale.
 
 Ferrovie
 
-Campo d’applicazione il 19 luglio 200711
+Campo d'applicazione il 1° gennaio 200911
 Stati partecipanti
 
 Ratifica
@@ -6434,16 +6434,19 @@ Adesione (A)
 Albania*
 Algeria
 Austria*
+Belgio*
 Bosnia e Erzegovina
-Bulgaria
+Bulgaria*
 Ceca, Repubblica*
 Croazia
 Danimarca*
+Estonia*
 Finlandia*
 Francia*
 Germania*
+Grecia*
 Iran
-Lettoniaa *
+Lettonia* a
 Liechtenstein
 Lituania*
 Lussemburgo*
@@ -6463,19 +6466,21 @@ Spagna*
 Svizzera
 Tunisia
 Turchia
-Ungheria*
 
 28 settembre
 4 febbraio
 22 gennaio
+14 agosto
 16 maggio
 29 novembre
 22 dicembre
 9 marzo
 29 settembre
+20 agosto
 4 agosto
 29 maggio
 5 settembre
+2 giugno
 15 giugno
 2 aprile
 13 maggio
@@ -6497,11 +6502,6 @@ Ungheria*
 7 maggio
 31 agosto
 3 aprile
-15 aprile
-
-*
-
-a
 
 11
 
@@ -6512,14 +6512,17 @@ Entrata in vigore
 2000 A
 2003
 2004
+2007
 2006
 2004
 2003
 2001
 2004
+2008 A
 2004
 2006
 2003
+2008
 2004 A
 2004 A
 2003
@@ -6541,11 +6544,21 @@ Entrata in vigore
 2002
 2000
 2006
-2004
 
 1° luglio
 1° luglio
 1° luglio
+14 agosto
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° gennaio
+1° luglio
+1° luglio
+1° luglio
+2 giugno
 1° luglio
 1° luglio
 1° luglio
@@ -6567,56 +6580,88 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi tedeschi, francesi e inglesi
-si possono consultare sul sito Internet dell’Organizzazione intergovernativa per i trasporti
-internazionali ferroviari (OTIF): http://www.otif.org od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-Adesione alla Conv. entro il 3 giu. 1999 e l’entrata in vigore del Prot. 1999.
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2006
+2006
+2006
+2007
+2006
+2006
+2006
+2006
+2006
+2009
+2006
+2006
+2006
+2008
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+
+0.742.403.12
+
+Modifica della COTIF. Prot.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ucraina*
+Ungheria*
+
+26 ottobre
+15 aprile
+
+*
+
+a
+
+Entrata in vigore
+
+2007 A
+2004
+
+1° novembre
+1° luglio
+
+2007
+2006
+
+Riserve e dichiarazioni
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in tedescho, francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF):
+http://www.otif.org oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Adesione alla Conv. entro il 3 giu. 1999 e l'entrata in vigore del Prot. 1999.
+
+117
+
+0.742.403.12
+
+118
+
+Ferrovie
