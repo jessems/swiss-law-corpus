@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2007-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20070719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20070719-de-pdf-a.pdf"
+version: "2008-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20081030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20081030-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002
 Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 19. Juli 2007)
+(Stand am 1. Januar 2009)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte Generalversammlung der Zwischenstaatlichen Organisation für den internationalen
 Eisenbahnverkehr (OTIF) abgehalten.
@@ -550,18 +550,17 @@ Art. 12
 
 Vollstreckung von Urteilen. Arrest und Pfändung
 
-§ 1 Urteile, auch Versäumnisurteile, die auf Grund des Übereinkommens vom
-zuständigen Gericht gefällt worden und nach den für das urteilende Gericht massgebenden Gesetzen vollstreckbar geworden sind, werden in jedem der anderen
+§ 1 Urteile, auch Versäumnisurteile, die auf Grund des Übereinkommens vom zuständigen Gericht gefällt worden und nach den für das urteilende Gericht massgebenden Gesetzen vollstreckbar geworden sind, werden in jedem der anderen
 Mitgliedstaaten vollstreckbar, sobald die in dem Staat, in dem die Vollstreckung
 erfolgen soll, vorgeschriebenen Förmlichkeiten erfüllt sind. Eine sachliche Nachprüfung des Inhaltes ist nicht zulässig. Diese Bestimmungen gelten auch für gerichtliche Vergleiche.
 § 2 § 1 findet keine Anwendung auf nur vorläufig vollstreckbare Urteile und auf
 Urteile, die dem Kläger wegen seines Unterliegens im Rechtsstreit ausser den Kosten eine Entschädigung auferlegen.
 § 3 Stehen einem Beförderungsunternehmen aus einer Beförderung, auf welche die
-Einheitlichen Rechtsvorschriften CIV oder die Einheitlichen Rechtsvorschriften
-CIM anzuwenden sind, Forderungen gegen ein anderes Beförderungsunternehmen
-zu, das nicht demselben Mitgliedstaat angehört, so können diese Forderungen nur
-auf Grund einer Entscheidung der Gerichte des Mitgliedstaates mit Arrest belegt
-oder gepfändet werden, dem das Unternehmen angehört, das Gläubiger der zu pfändenden Forderung ist.
+Einheitlichen Rechtsvorschriften CIV oder die Einheitlichen Rechtsvorschriften CIM
+anzuwenden sind, Forderungen gegen ein anderes Beförderungsunternehmen zu, das
+nicht demselben Mitgliedstaat angehört, so können diese Forderungen nur auf Grund
+einer Entscheidung der Gerichte des Mitgliedstaates mit Arrest belegt oder gepfändet werden, dem das Unternehmen angehört, das Gläubiger der zu pfändenden
+Forderung ist.
 § 4 Forderungen auf Grund von Verträgen, auf welche die Einheitlichen Rechtsvorschriften CUV oder die Einheitlichen Rechtsvorschriften CUI anzuwenden sind,
 können nur auf Grund der Entscheidung der Gerichte des Mitgliedstaates mit Arrest
 belegt oder gepfändet werden, dem das Unternehmen angehört, das Gläubiger der zu
@@ -807,17 +806,16 @@ k)
 stimmt der Übernahme von Verwaltungsaufgaben durch die Organisation zu
 (Art. 4 § 3) und setzt die besonderen Beiträge fest, die der betreffende Mitgliedstaat zu entrichten hat;
 
-l)
-
-teilt den Mitgliedstaaten den Geschäftsbericht, den Rechnungsabschluss sowie seine Beschlüsse und Empfehlungen mit;
-
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
+
+l)
 
 0.742.403.12
 
+teilt den Mitgliedstaaten den Geschäftsbericht, den Rechnungsabschluss sowie seine Beschlüsse und Empfehlungen mit;
+
 m) verfasst einen Tätigkeitsbericht, macht Vorschläge für seine Neubestellung
-und teilt beides den Mitgliedstaaten im Hinblick auf die Generalversammlung, die seine Zusammensetzung zu bestimmen hat (Art. 14 § 2 Bst. b)),
-spätestens zwei Monate vor der Eröffnung der Tagung mit;
+und teilt beides den Mitgliedstaaten im Hinblick auf die Generalversammlung, die seine Zusammensetzung zu bestimmen hat (Art. 14 § 2 Bst. b), spätestens zwei Monate vor der Eröffnung der Tagung mit;
 n)
 
 überwacht die Geschäftsführung des Generalsekretärs;
@@ -869,19 +867,19 @@ d)
 unterzeichnet das in § 5 Buchstabe b) genannte Sitzabkommen.
 
 § 10 Der Ausschuss kann im Rahmen seiner eigenen Zuständigkeiten den Vorsitzenden beauftragen, bestimmte besondere Aufgaben auszuführen.
+
+15
+
+0.742.403.12
 Art. 16
+
+Eisenbahnen
 
 Übrige Ausschüsse
 
 § 1 Die in Artikel 13 § 1 Buchstaben c) bis f) und § 2 genannten Ausschüsse bestehen grundsätzlich aus allen Mitgliedstaaten. Befasst sich der Revisionsausschuss,
 der Fachausschuss RID oder der Fachausschuss für technische Fragen im Rahmen
 ihrer Zuständigkeiten mit Änderungen der Anhänge zum Übereinkommen und
-15
-
-0.742.403.12
-
-Eisenbahnen
-
 entscheidet darüber, sind jedoch diejenigen Mitgliedstaaten, die eine Erklärung zu
 den betreffenden Anhängen gemäss Artikel 42 § 1 erster Satz abgegeben haben,
 nicht Mitglieder des jeweiligen Ausschusses.
@@ -927,7 +925,6 @@ Hinsichtlich der Beschlüsse ist der französische Wortlaut massgebend. Die Nied
 § 9 Die Ausschüsse können zur Behandlung bestimmter Fragen Arbeitsgruppen
 einsetzen.
 § 10 Die Ausschüsse geben sich eine Geschäftsordnung.
-
 16
 
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
@@ -2790,10 +2787,9 @@ Ausführender Beförderer
 einem ausführenden Beförderer übertragen, gleichviel, ob er auf Grund des Beförderungsvertrages dazu berechtigt war oder nicht, so bleibt der Beförderer dennoch für
 die gesamte Beförderung verantwortlich.
 § 2 Alle für die Haftung des Beförderers massgeblichen Bestimmungen dieser
-Einheitlichen Rechtsvorschriften gelten auch für die Haftung des ausführenden
-Beförderers für die von ihm durchgeführte Beförderung. Artikel 48 und Artikel 52
-sind anzuwenden, wenn ein Anspruch gegen die Bediensteten und anderen Personen, deren sich der ausführende Beförderer bei der Durchführung der Beförderung
-bedient, geltend gemacht wird.
+Einheitlichen Rechtsvorschriften gelten auch für die Haftung des ausführenden Beförderers für die von ihm durchgeführte Beförderung. Artikel 48 und Artikel 52 sind
+anzuwenden, wenn ein Anspruch gegen die Bediensteten und anderen Personen,
+deren sich der ausführende Beförderer bei der Durchführung der Beförderung bedient, geltend gemacht wird.
 § 3 Eine besondere Vereinbarung, wonach der Beförderer Verpflichtungen übernimmt, die ihm nicht durch diese Einheitlichen Rechtsvorschriften auferlegt werden,
 oder auf Rechte verzichtet, die ihm durch diese Einheitlichen Rechtsvorschriften
 gewährt werden, berührt den ausführenden Beförderer nur, wenn er dem ausdrücklich schriftlich zugestimmt hat. Unabhängig davon, ob der ausführende Beförderer
@@ -3251,8 +3247,7 @@ Reklamation schriftlich zurückweist und die beigefügten Belege zurücksendet. 
 der Reklamation teilweise stattgegeben, so beginnt die Verjährung für den noch
 streitigen Teil der Reklamation wieder zu laufen. Wer sich auf die Einreichung einer
 Reklamation oder auf die Erteilung einer Antwort und die Rückgabe der Belege
-beruft, hat dies zu beweisen. Weitere Reklamationen, die denselben Anspruch
-betreffen, hemmen die Verjährung nicht.
+beruft, hat dies zu beweisen. Weitere Reklamationen, die denselben Anspruch betreffen, hemmen die Verjährung nicht.
 § 5 Verjährte Ansprüche können auch nicht im Wege der Widerklage oder der
 Einrede geltend gemacht werden.
 § 6 Im Übrigen gilt für die Hemmung und die Unterbrechung der Verjährung Landesrecht.
@@ -5855,8 +5850,8 @@ A. Spurweite
 B. Lichtraumprofil
 1. Eisenbahnen mit Normalspur auf dem europäischen Kontinent
 2. Eisenbahnen mit Normalspur in Grossbritannien
-3. ...
-C. ...
+3. …
+C. …
 Anlage 2
 
 Technische Normen und einheitliche technische Vorschriften
@@ -5867,7 +5862,7 @@ A. Stromversorgungssysteme
 3. Wechselstrom 25 kV/50 Hz
 4. Wechselstrom 15 kV/16 2/3 Hz
 B. Zugsicherungssysteme
-...
+…
 Anlage 3
 
 Technische Normen und einheitliche technische Vorschriften
@@ -5969,17 +5964,17 @@ i)
 «Eisenbahnfahrzeug» jedes Fahrzeug, das mit oder ohne eigenen Antrieb auf
 eigenen Rädern auf Eisenbahnschienen rollt;
 
-j)
-
-«sonstiges Eisenbahnmaterial» jedes Eisenbahnmaterial, das zur Verwendung im internationalen Verkehr bestimmt und kein Eisenbahnfahrzeug ist;
-
 110
 
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
 
-k)
-
 0.742.403.12
+
+j)
+
+«sonstiges Eisenbahnmaterial» jedes Eisenbahnmaterial, das zur Verwendung im internationalen Verkehr bestimmt und kein Eisenbahnfahrzeug ist;
+
+k)
 
 «Fachausschuss für technische Fragen» den in Artikel 13 § 1 Buchstabe f)
 des Übereinkommens vorgesehenen Ausschuss.
@@ -6036,15 +6031,15 @@ zuständig sind.
 § 2 Die in § 1 genannten Behörden können die Aufgabe der technischen Zulassung
 auf als geeignet anerkannte Einrichtungen übertragen, wobei sie deren Überwachung
 sicherzustellen haben. Eine Übertragung der Aufgabe der technischen Zulassung auf
-ein Eisenbahnverkehrsunternehmen unter Ausschluss anderer ist unzulässig. Ebenfalls ausgeschlossen ist eine Übertragung auf den Betreiber einer Infrastruktur, der
-direkt oder indirekt an der Herstellung von Eisenbahnmaterial beteiligt ist.
-
-111
+ein Eisenbahnverkehrsunternehmen unter Ausschluss anderer ist unzulässig. Eben111
 
 0.742.403.12
-Art. 6
 
 Eisenbahnen
+
+falls ausgeschlossen ist eine Übertragung auf den Betreiber einer Infrastruktur, der
+direkt oder indirekt an der Herstellung von Eisenbahnmaterial beteiligt ist.
+Art. 6
 
 Anerkennung der technischen Zulassung
 
@@ -6082,27 +6077,23 @@ b)
 die Interoperabilität
 
 weiterhin gewährleistet sind.
-§ 4 Beabsichtigt ein Vertragsstaat, ein Eisenbahnfahrzeug gemäss § 2 oder § 3
-zuzulassen, so hat er dies unverzüglich dem Generalsekretär der Organisation mitzuteilen. Dieser unterrichtet hierüber die anderen Vertragsstaaten. Innerhalb eines
-Monats nach Erhalt der Mitteilung des Generalsekretärs kann ein Vertragsstaat die
-Einberufung des Fachausschusses für technische Fragen verlangen, damit dieser
-prüft, ob die Voraussetzungen für die Anwendung des § 2 oder des § 3 vorliegen.
-Der Ausschuss entscheidet innerhalb von drei Monaten ab dem Zeitpunkt, zu dem
-der Generalsekretär das Verlangen nach Einberufung erhalten hat.
+§ 4 Beabsichtigt ein Vertragsstaat, ein Eisenbahnfahrzeug gemäss § 2 oder § 3 zuzulassen, so hat er dies unverzüglich dem Generalsekretär der Organisation mitzuteilen. Dieser unterrichtet hierüber die anderen Vertragsstaaten. Innerhalb eines Monats
+nach Erhalt der Mitteilung des Generalsekretärs kann ein Vertragsstaat die Einberufung des Fachausschusses für technische Fragen verlangen, damit dieser prüft, ob
+die Voraussetzungen für die Anwendung des § 2 oder des § 3 vorliegen. Der Ausschuss entscheidet innerhalb von drei Monaten ab dem Zeitpunkt, zu dem der Generalsekretär das Verlangen nach Einberufung erhalten hat.
+
+112
+
+Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
+
 Art. 8
+
+0.742.403.12
 
 Bauvorschriften für sonstiges Material
 
 § 1 Um zur Verwendung im internationalen Verkehr zugelassen zu werden, muss
 sonstiges Eisenbahnmaterial den Bauvorschriften der Anlagen der Einheitlichen
 Rechtsvorschriften APTU entsprechen.
-
-112
-
-Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
-
-0.742.403.12
-
 § 2 Artikel 7 §§ 2 bis 4 gilt sinngemäss.
 § 3 Die Verpflichtungen der Vertragsstaaten, die sich für sie aus dem Europäischen
 Übereinkommen über die internationalen Haupteisenbahnstrecken (AGC) vom
@@ -6144,12 +6135,7 @@ der Eigentümer des Fahrzeugs.
 Der Antrag kann bei jeder gemäss Artikel 5 zuständigen Behörde eines Vertragsstaates gestellt werden.
 § 3 Ein Antragsteller, der für einzelne Eisenbahnfahrzeuge eine Betriebserlaubnis
 im Verfahren der vereinfachten technischen Zulassung (Artikel 4 § 1 Bst. b)) beantragt, hat seinem Antrag das gemäss Artikel 11 § 2 ausgestellte Zertifikat über die
-Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahrzeuge, für die eine Betriebserlaubnis beantragt wird, dem zugelassenen Baumuster
-entsprechen.
-§ 4 Die technische Zulassung ist ohne Ansehen der Person des Antragstellers zu
-erteilen.
-
-8
+Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahr8
 9
 
 In der AS nicht veröffentlicht.
@@ -6161,6 +6147,10 @@ SR 0.740.81
 
 Eisenbahnen
 
+zeuge, für die eine Betriebserlaubnis beantragt wird, dem zugelassenen Baumuster
+entsprechen.
+§ 4 Die technische Zulassung ist ohne Ansehen der Person des Antragstellers zu
+erteilen.
 § 5 Die technische Zulassung wird grundsätzlich unbefristet erteilt; sie kann allgemein oder eingeschränkt erteilt werden.
 § 6 Eine Bauartzulassung kann entzogen werden, wenn auf Grund des Verkehrs von
 Eisenbahnfahrzeugen, die nach dem betreffenden Baumuster gebaut worden sind
@@ -6204,7 +6194,14 @@ wenn die zuständige Behörde es anordnet.
 Die Ausmusterung ist der Behörde anzuzeigen, die die Betriebserlaubnis erteilt hat.
 § 11 Im Übrigen richtet sich das Verfahren der technischen Zulassung nach dem
 Landesrecht des Vertragsstaates, in dem ein Antrag auf technische Zulassung gestellt wird.
+
+114
+
+Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
+
 Art. 11
+
+0.742.403.12
 
 Zertifikate
 
@@ -6213,13 +6210,8 @@ folgenden Bezeichnungen festgehalten: «Zertifikat über eine Bauartzulassung» 
 «Zertifikat über eine Betriebserlaubnis».
 § 2 Das Zertifikat über eine Bauartzulassung muss folgende Angaben enthalten:
 a)
-114
 
 den Hersteller des Fahrzeugmusters;
-
-Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
-
-0.742.403.12
 
 b)
 
@@ -6272,17 +6264,16 @@ unter der Verantwortung der Organisation eine Datenbank eingerichtet und geführ
 § 2 Die zuständigen Behörden oder gegebenenfalls die Einrichtungen, denen sie die
 Erteilung von Betriebserlaubnissen übertragen haben, übermitteln der Organisation
 hinsichtlich der Eisenbahnfahrzeuge, die zum internationalen Verkehr zugelassen
-sind, unverzüglich die für Zwecke dieser Einheitlichen Rechtsvorschriften erforderlichen Angaben. Der Fachausschuss für technische Fragen legt fest, welche Angaben
-erforderlich sind. Nur diese Angaben werden in der Datenbank gespeichert. Ausmusterungen, behördliche Stilllegungen, der Entzug von Betriebserlaubnissen oder
-Änderungen am Fahrzeug, die vom Baumuster abweichen, sind der Organisation in
-jedem Falle mitzuteilen.
-
 115
 
 0.742.403.12
 
 Eisenbahnen
 
+sind, unverzüglich die für Zwecke dieser Einheitlichen Rechtsvorschriften erforderlichen Angaben. Der Fachausschuss für technische Fragen legt fest, welche Angaben
+erforderlich sind. Nur diese Angaben werden in der Datenbank gespeichert. Ausmusterungen, behördliche Stilllegungen, der Entzug von Betriebserlaubnissen oder
+Änderungen am Fahrzeug, die vom Baumuster abweichen, sind der Organisation in
+jedem Falle mitzuteilen.
 § 3 Die in der Datenbank gespeicherten Angaben stellen lediglich einen widerlegbaren Beweis hinsichtlich der technischen Zulassung eines Eisenbahnfahrzeugs dar.
 § 4 Die gespeicherten Angaben stehen
 a)
@@ -6335,16 +6326,15 @@ Instandhaltung
 Eisenbahnfahrzeuge und sonstiges Eisenbahnmaterial müssen so in Stand gehalten
 werden, dass ihr Zustand die Betriebssicherheit und die Umweltverträglichkeit ihres
 Einsatzes oder ihrer Verwendung im internationalen Verkehr sowie die öffentliche
-Gesundheit in keiner Weise gefährdet. Zu diesem Zweck müssen Eisenbahnfahrzeuge den in den Anlagen der Einheitlichen Rechtsvorschriften APTU, in den besonderen Bedingungen einer Zulassung in Anwendung des Artikels 7 § 2 oder § 3
-oder in den Bau- und Ausrüstungsvorschriften der Anlage zum RID vorgeschriebener Untersuchungen und Instandhaltungsarbeiten unterzogen werden.
-
-116
+Gesundheit in keiner Weise gefährdet. Zu diesem Zweck müssen Eisenbahnfahr116
 
 Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
 
-Art. 16
-
 0.742.403.12
+
+zeuge den in den Anlagen der Einheitlichen Rechtsvorschriften APTU, in den besonderen Bedingungen einer Zulassung in Anwendung des Artikels 7 § 2 oder § 3
+oder in den Bau- und Ausrüstungsvorschriften der Anlage zum RID vorgeschriebener Untersuchungen und Instandhaltungsarbeiten unterzogen werden.
+Art. 16
 
 Unfälle und schwere Beschädigungen
 
@@ -6386,9 +6376,6 @@ Nichtbeachtung von Vorschriften
 
 § 1 Vorbehaltlich des § 2 und des Artikels 10 § 9 Bst. c) richten sich die Rechtsfolgen, die sich aus der Nichtbeachtung dieser Einheitlichen Rechtsvorschriften sowie
 der Vorschriften der Anlagen der Einheitlichen Rechtsvorschriften APTU ergeben,
-nach dem Landesrecht des Vertragsstaates, dessen zuständige Behörde die Betriebserlaubnis erteilt hat, einschliesslich der Kollisionsnormen.
-§ 2 Die zivil- und strafrechtlichen Folgen, die sich aus der Nichtbeachtung dieser
-Einheitlichen Rechtsvorschriften sowie der Vorschriften der Anlagen der Einheitlichen Rechtsvorschriften APTU ergeben, richten sich, was die Infrastruktur betrifft,
 
 117
 
@@ -6396,6 +6383,9 @@ Einheitlichen Rechtsvorschriften sowie der Vorschriften der Anlagen der Einheitl
 
 Eisenbahnen
 
+nach dem Landesrecht des Vertragsstaates, dessen zuständige Behörde die Betriebserlaubnis erteilt hat, einschliesslich der Kollisionsnormen.
+§ 2 Die zivil- und strafrechtlichen Folgen, die sich aus der Nichtbeachtung dieser
+Einheitlichen Rechtsvorschriften sowie der Vorschriften der Anlagen der Einheitlichen Rechtsvorschriften APTU ergeben, richten sich, was die Infrastruktur betrifft,
 nach dem Landesrecht des Vertragsstaates, in dem der Betreiber der Infrastruktur
 seinen Sitz hat, einschliesslich der Kollisionsnormen.
 Art. 19
@@ -6414,7 +6404,7 @@ Schiedsgericht unterbreitet werden.
 
 0.742.403.12
 
-Geltungsbereich am 19. Juli 200710
+Geltungsbereich am 1. Januar 200910
 Vertragsstaaten
 
 Ratifikation
@@ -6422,17 +6412,20 @@ Beitritt (B)
 
 Albanien*
 Algerien
+Belgien*
 Bosnien und Herzegowina
-Bulgarien
+Bulgarien*
 Dänemark*
 Deutschland*
+Estland*
 Finnland*
 Frankreich*
+Griechenland*
 Iran
 Kroatien
 Lettland* a
 Liechtenstein
-Litauen
+Litauen*
 Luxemburg*
 Mazedonien
 Monaco
@@ -6443,7 +6436,7 @@ Polen
 Portugal*
 Rumänien*
 Schweiz
-Serbien
+Serbiena
 Slowakei*
 Slowenien*
 Spanien*
@@ -6451,17 +6444,19 @@ Syrien
 Tschechische Republik*
 Tunesien
 Türkei
-Ungarn*
-Vereinigtes Königreich*
+Ukraine*
 
 28. September
 4. Februar
+14. August
 16. Mai
 29. November
 29. September
 5. September
+20. August
 4. August
 29. Mai
+2. Juni
 15. Juni
 9. März
 2. April
@@ -6485,12 +6480,7 @@ Vereinigtes Königreich*
 22. Dezember
 31. August
 3. April
-15. April
-29. Juni
-
-*
-
-a
+26. Oktober
 
 10
 
@@ -6498,12 +6488,15 @@ Inkrafttreten
 
 2000 B
 2003
+2007
 2006
 2004
 2004
 2003
+2008 B
 2004
 2006
+2008
 2004 B
 2001
 2004 B
@@ -6527,74 +6520,114 @@ Inkrafttreten
 2003
 2000
 2006
+2007 B
+
+1. Juli
+1. Juli
+14. August
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Januar
+1. Juli
+1. Juli
+2. Juni
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. November
+
+2006
+2006
+2007
+2006
+2006
+2006
+2006
+2009
+2006
+2006
+2008
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2007
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+119
+
+0.742.403.12
+
+Eisenbahnen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Ungarn*
+Vereinigtes Königreich*
+
+15. April
+29. Juni
+
+*
+
+a
+
+120
+
+Inkrafttreten
+
 2004
 2006
 
 1. Juli
 1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
 
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
 2006
 2006
 
@@ -6604,13 +6637,14 @@ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 30
 bezogen werden.
 Beitritt zum Übereink. zwischen 3. Juni 1999 und dem Inkrafttreten des Prot. 1999.
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-119
+Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
 
 0.742.403.12
 
-120
+121
+
+0.742.403.12
+
+122
 
 Eisenbahnen
