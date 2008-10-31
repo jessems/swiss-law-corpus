@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20080101-it-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20081101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 1° gennaio 2008)
+del 7 dicembre 1998 (Stato 1° novembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -1175,10 +1175,15 @@ di Bruxelles, i sedani da coste e gli spinaci (GU L 146
 Modificato l’ultima volta dal regolamento n. 634/2006
 (GU L 112 26.04.06 pag. 3)
 
+0704.9011/9049
+
+Regolamento (CE) n. 634/2006 della Commissione,
+del 25 aprile 2006, che stabilisce la norma di commercializzazione applicabile ai cavoli cappucci e verzotti e che modifica
+
 44
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 26 ott. 2006, in vigore dal 1° feb. 2007
-(RU 2007 127).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 7 ott. 2008, in vigore dal 1° nov. 2008
+(RU 2008 4789).
 
 15
 
@@ -1189,12 +1194,9 @@ Agricoltura
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
 
-0704.9011/9049
-
-Regolamento (CE) n. 634/2006 della Commissione,
-del 25 aprile 2006, che stabilisce la norma di commercializzazione applicabile ai cavoli cappucci e verzotti e che modifica
 il regolamento (CEE) n. 1591/87 (GU L 112 26.04.06 pag. 3)
-
+Modificato l’ultima volta dal regolamento n. 782/2007
+(GU L 174 04.07.07 pag. 7)
 0705.1111/1999 e
 0705.2910/2929
 
@@ -1247,8 +1249,8 @@ Modificato l’ultima volta dal regolamento n. 907/2004
 Regolamento (CE) n. 1466/2003 della Commissione,
 del 19 agosto 2003, che stabilisce la norma di commercializzazione applicabile ai carciofi e modifica il regolamento (CE)
 n. 963/98 (GU L 210 20.08.03 pag. 6).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+Modificato l’ultima volta dal regolamento n. 1212/2007
+(GU L 274 18.10.07 pag. 7)
 
 16
 
@@ -1279,7 +1281,7 @@ Modificato l’ultima volta dal regolamento n. 907/2004
 
 Regolamento (CE) n. 1863/2004 della Commissione,
 del 26 ottobre 2004, che stabilisce la norma di
-commercializ-zazione applicabile ai funghi di coltivazione
+commercializzazione applicabile ai funghi di coltivazione
 (GU L 325 28.10.04 pag. 23)
 
 0709.6011/6012
@@ -1316,6 +1318,10 @@ commercializzazione applicabile alle noci comuni con guscio
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
+0804.4000
+
+Regolamento (CE) n. 831/97 della Commissione,
+del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocadi (GU L 119 08.05.97 pag. 13).
 17
 
 916.121.10
@@ -1325,13 +1331,8 @@ Agricoltura
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
 
-0804.4000
-
-Regolamento (CE) n. 831/97 della Commissione,
-del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocadi (GU L 119 08.05.97 pag. 13).
 Modificato l’ultima volta dal regolamento n. 387/2005
 (GU L 62 09.03.05 pag. 5)
-
 0806.1011/1012
 
 Regolamento (CE) n. 2789/1999 della Commissione,
@@ -1358,8 +1359,8 @@ Modificato l’ultima volta dal regolamento n. 1016/2006
 
 Regolamento (CE) n. 85/2004 della Commissione,
 del 15 gennaio 2004, che stabilisce la norma di commercializzazione applicabile alle mele (GU L 13 20.01.04 pag. 3).
-Modificato l’ultima volta dal regolamento n. 1238/2005
-(GU L 200 30.07.05 pag. 22)
+Modificato l’ultima volta dal regolamento n. 460/2008
+(GU L 138 28.05.08 pag. 3)
 
 0808.2021/2039
 
@@ -1382,6 +1383,13 @@ del 6 febbraio 2004, che stabilisce la norma di commercializzazione applicabile 
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
+0809.3010/3020
+
+Regolamento (CE) n. 1861/2004 della Commissione,
+del 26 ottobre 2004, che stabilisce la norma di
+commercializzazione applicabile alle pesche e alle nettarine
+(GU L 325 28.10.04 pag. 10)
+
 18
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
@@ -1390,13 +1398,6 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
-
-0809.3010/3020
-
-Regolamento (CE) n. 1861/2004 della Commissione,
-del 26 ottobre 2004, che stabilisce la norma di
-commercializzazione applicabile alle pesche e alle nettarine
-(GU L 325 28.10.04 pag. 10)
 
 0809.4012/4094
 
@@ -1417,15 +1418,6 @@ Modificato l’ultima volta dal regolamento n. 907/2004
 
 Regolamento (CE) n. 1673/2004 della Commissione,
 del 24 settembre 2004, che stabilisce la norma di commercializzazione applicabile ai kiwi (GU L 300 25.09.04 pag. 5)
-
-Tutti i precedenti
-numeri
-
-Regolamento (CE) n. 48/2003 della Commissione,
-del 10 gennaio 2003, che stabilisce le regole applicabili ai
-miscugli di ortofrutticoli freschi di specie differenti contenuti
-in uno stesso imballaggio di vendita
-(GU L 7 11.01.03 pag. 65)
 
 19
 
