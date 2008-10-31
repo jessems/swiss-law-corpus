@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.200"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/84179/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/84181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17045"
 format: "pdf-layout"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Amtliche Veröffentlichungen
+###### § 1[^3] Amtliche Veröffentlichungen
 
-<sup>1</sup> Die amtlichen Veröffentlichungen erfolgen im Amtsblatt und nach Massgabe dieses Gesetzes in andern Publikationsorganen.
+<sup>1</sup> Die amtlichen Veröffentlichungen erfolgen im Amtsblatt und nach Massgabe dieses Gesetzes in andern Publikationsorganen. Die rechtsetzenden Erlasse werden auch in elektronischer Form verfügbar gemacht.
 
 <sup>2</sup> Bestandteile von rechtsetzenden Erlassen, die sich zur Veröffentlichung nicht eignen, werden durch öffentliche Auflage amtlich bekannt gemacht. Die öffentliche Auflage ist im Amtsblatt anzuzeigen.
 
@@ -59,35 +59,29 @@ Die amtlichen Veröffentlichungen werden, soweit sie nicht durch die Rechtsordnu
 
 <sup>3</sup> Im nichtamtlichen Teil können private Anzeigen veröffentlicht werden, die keine Werbezwecke verfolgen und für die Öffentlichkeit oder einen grösseren Personenkreis von Interesse sind. Der Regierungsrat kann in Weisungen näher bestimmen, welche Anzeigen in den nichtamtlichen Teil des Amtsblattes aufgenommen werden.
 
-## 2. Gesetzsammlung des Kantons Schwyz
+## 2. Gesetzsammlung des Kantons Schwyz[^4]
 
-## A. Fortlaufende Gesetzsammlung
+###### § 6[^5] Systematische Gesetzsammlung
 
-###### § 6 Inhalt
+<sup>1</sup> Die systematische Gesetzsammlung (SRSZ) ist eine mindestens jährlich nachgeführte und nach Sachgebieten geordnete Sammlung der geltenden Erlasse.
 
-<sup>1</sup> In der fortlaufenden Gesetzsammlung werden in der Reihenfolge der Beschlussfassung veröffentlicht:
+<sup>2</sup> In die systematische Gesetzsammlung werden aufgenommen:
 
 - a) die Kantonsverfassung;
 - b) die Gesetze;
 - c) die rechtsetzenden Erlasse des Kantonsrates und die Konkordate;
-- d) die rechtsetzenden Erlasse des Regierungsrates, des Erziehungsrates, der kantonalen Gerichte sowie der Konkordatsorgane, die zur Rechtsetzung befugt sind, unter Vorbehalt von Abs. 2.
+- d) die rechtsetzenden Erlasse des Regierungsrates, des Erziehungsrates, der kantonalen Gerichte sowie der Konkordatsorgane, die zur Rechtsetzung befugt sind, unter Vorbehalt von Abs. 3.
 
-<sup>2</sup> Nicht in die Gesetzsammlung aufgenommen werden rechtsetzende Erlasse der in Abs. 1 Buchstabe d genannten Behörden, die
+<sup>3</sup> Nicht in die Gesetzsammlung aufgenommen werden rechtsetzende Erlasse der in Abs. 2 Bst. d genannten Behörden, die
 
 - a) lediglich einen eng begrenzten, bestimmbaren Adressatenkreis betreffen, oder
 - b) deren Gültigkeitsdauer auf höchstens zwei Jahre befristet ist.
 
-###### § 7 Erscheinungsweise
+###### § 7[^6] Rechtswirkung
 
-Die fortlaufende Gesetzessammlung wird in periodischen Abständen in Heften herausgegeben, die zu Bänden zusammengefasst werden.
+Für rechtsetzende Erlasse ist die Veröffentlichung im Amtsblatt rechtswirksam und massgebend.
 
-## B. Systematische Gesetzsammlung
-
-###### § 8 Inhalt und Erscheinungsweise
-
-<sup>1</sup> Die systematische Gesetzsammlung ist eine nachgeführte und nach Sachgebieten geordnete Sammlung der in der fortlaufenden Gesetzsammlung zu veröffentlichenden, geltenden Erlasse.
-
-<sup>2</sup> Sie wird jährlich nachgeführt.
+###### § 8[^7]
 
 # III. Gebühren
 
@@ -103,7 +97,7 @@ Die fortlaufende Gesetzessammlung wird in periodischen Abständen in Heften hera
 
 ###### § 10 Abänderung und Aufhebung bisherigen Rechts
 
-<sup>1</sup> § 92 des Gesetzes vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^3] wird wie folgt geändert:
+<sup>1</sup> § 92 des Gesetzes vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^8] wird wie folgt geändert:
 
 <sup>1</sup> Die Gemeindeordnungen und Reglemente können auf der Gemeindekanzlei eingesehen und bezogen werden.
 
@@ -111,8 +105,8 @@ Die fortlaufende Gesetzessammlung wird in periodischen Abständen in Heften hera
 
 <sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) die Verordnung vom 23. Dezember 1933 über das Amtsblatt des Kantons Schwyz;[^4]
-- b) der Kantonsratsbeschluss vom 27. Januar 1971 über die Rechtskrafterklärung der neuen Gesetzsammlung.[^5]
+- a) die Verordnung vom 23. Dezember 1933 über das Amtsblatt des Kantons Schwyz;[^9]
+- b) der Kantonsratsbeschluss vom 27. Januar 1971 über die Rechtskrafterklärung der neuen Gesetzsammlung.[^10]
 
 ###### § 11 Veröffentlichung, Inkrafttreten
 
@@ -120,11 +114,16 @@ Die fortlaufende Gesetzessammlung wird in periodischen Abständen in Heften hera
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
 
-[^1]: GS 17-681.
+[^1]: GS 17-681 mit Änderung vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153c).
 [^2]: Angenommen in der Volksabstimmung vom 18. Oktober 1987 mit 16 631 Ja gegen 9272 Nein (AbI 1987 1016).
-[^3]: SRSZ 152.100.
-[^4]: GS 11-203.
-[^5]: GS 16-2.
-[^6]: In Kraft getreten am 1. Januar 1988 (GS 17-683).
+[^3]: Abs. 1 in der Fassung vom 23. Mai 2007.
+[^4]: Abschnittstitel A und B aufgehoben am 23. Mai 2007.
+[^5]: Fassung vom 23. Mai 2007.
+[^6]: Fassung vom 23. Mai 2007.
+[^7]: Aufgehoben am 23. Mai 2007.
+[^8]: SRSZ 152.100.
+[^9]: GS 11-203.
+[^10]: GS 16-2.
+[^11]: In Kraft getreten am 1. Januar 1988 (GS 17-683); Änderung vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245).
