@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "726.01"
 title: "LOI sur les marchés publics"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/118537/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/118541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21509"
 format: "pdf"
 ---
@@ -209,7 +209,7 @@ PROTECTION JURIDIQUE
 Art. 10
 Droit et délai de recours 1, 3
 1
-Le recours, motivé, contre les décisions suivantes doit être déposé auprès de la Cour de droit administratif et public Adans
+Le recours, motivé, contre les décisions suivantes doit être déposé auprès de la Cour de droit administratif et public dans
 les dix jours dès la notification de la décision ou sa publication :
 a. l'appel d'offres ;
 b. la décision concernant le choix des participants à la procédure sélective ;
@@ -477,6 +477,7 @@ ev le 01.01.2008
 (RA/FAO 21.08.2007)
 
 bloc le 12.06.2007
+Actes liés
 Art.
 10
 
@@ -513,6 +514,37 @@ En vigueur le
 Etat
 Modification
 
+historique article
+
+726.01-05
+
+modif. en
+
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Actes liés
+Art.
+10
+10
+11
+
+Alinéa(s)
+1
+3
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Modification
+Introduction
+Abrogation
+
+historique article
+historique article
 historique article
 
 726.01
