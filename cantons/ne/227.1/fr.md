@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "227.1"
 title: "Loi d'introduction des titres vingt-troisième à trente-quatrième de la loi fédérale complétant le code civil suisse (Livre cinquième: Droit des obligations)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60369/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/60370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11423"
 format: "pdf"
 ---
@@ -20,6 +20,10 @@ trente-quatrième de la loi fédérale complétant
 le code civil suisse
 (Livre cinquième: Droit des obligations) (LICO23-34)
 
+Etat au
+er
+1 novembre 2008
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 122 de la Constitution fédérale, du 18 décembre 19981);
 vu la loi fédérale complétant le code civil suisse (Livre cinquième: Droit des
@@ -27,15 +31,18 @@ obligations), du 30 mars 19112);
 sur la proposition du Conseil d'Etat, du 11 janvier 2006,
 décrète:
 
+CHAPITRE PREMIER3)
+Compétence des tribunaux
 Compétence du
-Article premier Le Tribunal de district statue, en la procédure écrite (art. 295
-Tribunal de district: à 340 du code de procédure civile (CPCN), du 30 septembre 19913)
-), dans les
+Article premier4) Le Tribunal de district statue, en la procédure écrite
+Tribunal de district:
+(art. 295 à 340 du code de procédure civile (CPCN), du 30 septembre 19915)),
 1. Procédure
-cas suivants prévus dans la loi fédérale complétant le code civil suisse (Livre
+dans les cas suivants prévus dans la loi fédérale complétant le code civil
 écrite
 
-cinquième: Droit des obligations) (ci-après: le code des obligations):
+suisse (Livre cinquième: Droit des obligations) (ci-après: le code des
+obligations):
 1. Société simple, société en nom collectif et société en commandite
 a) dissolution pour justes motifs d'une société simple, d'une société en nom
 collectif ou d'une société en commandite (art. 545, 574, 579, al. 2, 619);
@@ -50,21 +57,24 @@ société en nom collectif (art. 585, al. 3) ou en commandite (art. 619, al.
 1);
 e) désignation d'expert en matière de contrôle de l'exactitude du compte de
 profits et pertes et du bilan d'une société en commandite (art. 600, al. 3).
-2. Société anonyme
-a) dissolution de la société lorsque le nombre de ses actionnaires tombe
-au-dessous du minimum légal et dans le cas où la société ne possède
-plus les organes prescrits (art. 625, al. 2);
+
 FO 2006 No 26
 1)
 RS 101
 2)
 RS 220
 3)
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
+4)
+Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
+5)
 RSN 251.1
 
 1
 
 227.1
+2. Société anonyme
+a) abrogé
 b) dissolution de la société en cas de violation de dispositions légales ou
 statutaires lors de la fondation de la société (art. 643, al. 3);
 c) détermination de la valeur réelle d'une action nominative non cotée en
@@ -79,32 +89,32 @@ mesures relatives au contrôle spécial (art. 697c, al. 2, et 697d, al. 2);
 g) consultation des comptes annuels, des comptes de groupe et des
 rapports des réviseurs (art. 697h, al. 2);
 h) convocation de l'assemblée générale (art. 699, al. 4);
-i) révocation du réviseur qui ne remplit pas les conditions requises
-(art. 727e, al. 3) ou du réviseur nommé par le juge (art. 727f, al. 4);
-j) désignation d'un liquidateur (art. 740, al. 3 et 4, et 741, al. 2) ou
-révocation d'un liquidateur (art. 741, al. 2);
+i) abrogé
+j) désignation d'un liquidateur (art. 740, al. 4, et 741, al. 2) ou révocation
+d'un liquidateur (art. 741, al. 2);
 3. Société en commandite par actions
 a) retrait aux administrateurs du pouvoir d'administrer et de représenter la
 société (art. 767);
 b) tous les cas prévus au chiffre 2 (art. 764, al. 2).
 4. Société à responsabilité limitée
-a) dissolution de la société lorsqu'elle ne possède plus les organes
-nécessaires à son fonctionnement (art. 775, al. 2);
-b) dissolution de la société suite à la faillite d'un associé, à la demande de
-l'administration de la faillite ou d'un créancier ayant fait saisir la part d'un
-associé (art. 793);
-c) action d'un associé contre une décision de l'assemblée des associés (art.
-808, al. 6);
-d) convocation de l'assemblée des associés (art. 809, al. 3);
-e) exercice du droit de contrôle des associés (art. 819, al. 2);
-f) dissolution pour justes motifs à la demande d'un associé (art. 820, ch. 4);
-g) demande de sortie d'un associé, de dissolution de la société (art. 822, al.
-2), ou d'exclusion d'un associé (art. 822, al. 3);
-h) désignation et révocation d'un liquidateur (art. 823).
+a) dissolution de la société lorsque les intérêts de créanciers ou d'associés
+sont gravement menacés ou compromis par le fait que des conditions
+légales ou statutaires n'ont pas été remplies lors de la fondation (art.
+779, al. 3 et 4);
+b) détermination de la valeur réelle des parts sociales (art. 789);
+c) renseignements sur les affaires de la société et consultation des livres et
+dossiers de la société (art. 802, al. 4);
+d) convocation de l'assemblée des associés (art. 805, al. 5, ch. 2);
+e) contestation des décisions de l'assemblée des associés (art. 808c);
+f) dissolution pour justes motifs à la demande d'un associé (art. 821, al. 3);
+g) sortie d'un associé pour de justes motifs (art. 822, al. 1);
+h) exclusion d’un associé pour de justes motifs (art. 823, al. 1);
+i) désignation et révocation d'un liquidateur (art. 826, al. 2).
 5. Société coopérative
 a) dissolution de la société lorsque le nombre de ses associés tombe audessous du minimum légal ou lorsque la société ne possède pas les
 organes nécessaires à son fonctionnement (art. 831);
 b) exclusion d'un associé (art. 846, al. 3);
+
 2
 
 227.1
@@ -117,6 +127,9 @@ g) désignation et révocation d'un liquidateur (art. 913, al.1);
 h) recours de l'administration commune dans une fédération de sociétés
 coopératives contre les décisions prises isolément par les sociétés
 fédérées (art. 924, al. 2).
+5a.Tous les sujets de droit
+a) réinscription d’un sujet de droit radié du registre du commerce (art. 164,
+al. 1, let. a, b et c, ORC).
 6. Des emprunts par obligation
 a) révocation des pouvoirs d'un représentant (art. 1162, al. 3);
 b) mesures en cas d'extinction des pouvoirs du représentant de la
@@ -125,38 +138,57 @@ c) convocation de l'assemblée des créanciers (art. 1165, al. 3).
 2. Procédure
 sommaire
 
-Art. 2 Le Tribunal de district statue, en la procédure sommaire (art. 376 à 383
-CPCN), en cas de retrait provisoire, pour un associé dans la société en nom
-collectif ou dans la société à responsabilité limitée ou pour un associé
-indéfiniment responsable dans la société en commandite, du droit de gérer et
-de représenter la société (art. 565, al. 2, 603, 814, al. 2).
+Art. 26) Le Tribunal de district statue en la procédure en sommaire (art. 376 à
+383 CPCN), dans les cas suivants:
+a) en cas de retrait provisoire, pour un associé dans la société en nom collectif
+ou pour un associé indéfiniment responsable dans la société en
+commandite, du droit de gérer et de représenter la société (art. 565, al. 2, et
+603);
+b) en cas de carences dans l’organisation d’une société anonyme (art. 731b),
+d’une société à responsabilité limitée (art. 819) ou d’une société coopérative
+(art. 831, al. 2, et 908);
+c) en cas de carences dans l’organisation d’une société (art. 941a, al. 1, et art.
+154, al. 3, ORC) ou d’une association (art. 941a, al. 3, et art. 154, al. 3,
+ORC);
+d) en cas de mesures provisionnelles lors du départ d’un associé (art. 824);
+e) en cas d’opposition à une inscription au registre du commerce (art. 162, al.
+4, ORC);
+f) en cas d’intérêt manifesté au maintien de l’inscription (art. 938a, al. 2, et art.
+155, al. 4, ORC).
 
 3. Avis de
 surendettement
 
-Art. 3 1Le Tribunal de district reçoit et se prononce sur l'avis en cas de
-surendettement (société anonyme: art. 716a, al. 1, ch. 7, 725, al. 2, 729b, al. 2,
-743, al. 2; société en commandite par actions: art. 764, al. 2, 770, al. 2; société
-à responsabilité limitée: art. 817; société coopérative: art. 903, al. 2).
+Art. 37) 1Le Tribunal de district reçoit et se prononce sur l'avis en cas de
+surendettement (société anonyme: art. 716a, al. 1, ch. 7, 725, al. 2, 728c, al. 3,
+729c, 743, al. 2; société en commandite par actions: art. 764, al. 2, 770, al. 2;
+société à responsabilité limitée: art. 810, al. 2, ch. 7, 820; société coopérative:
+art. 903, al. 2).
 2
 
 En tant que besoin, la procédure sommaire est applicable (art. 376 à 383
 CPCN).
+6)
+7)
+
+Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
+Teneur selon L du 3 septembre 2008 (FO 2008 N° 43)
+
+3
+
+227.1
 3
 
 Les procédures en relation avec la faillite de sociétés sont régies par la loi
 d'exécution de la loi fédérale sur la poursuite pour dettes et la faillite (LELP),
-du 12 novembre 19964).
+du 12 novembre 19968).
 4. Désignation de
 l'organe de
 révision
-
-Art. 4 Le Tribunal de district désigne un organe de révision pour la société
-anonyme, à la requête du préposé au registre du commerce (art. 727f, al. 2).
-
 5. Annulation des
 papiers-valeurs
 
+Art. 49)
 Art. 5 Le Tribunal de district statue sur l'annulation des papiers-valeurs (art.
 971, 977, 981 à 987, 1072 à 1080, 1098, 1143, ch. 19, 1147, 1151, 1152; art.
 9, dispositions finales et transitoires des titres vingt-quatrième à trentetroisième). En tant que besoin, la procédure orale est applicable (art. 341 à
@@ -169,28 +201,42 @@ Le Tribunal de district prend toutes mesures et décisions en dehors de
 la procédure contentieuse ordinaire qui ne seraient pas mentionnées dans la
 présente loi.
 
-4)
-
-RSN 261.1
-
-3
-
-227.1
 Autres
 contestations
 
 Art. 7 Les autres contestations appelant l'application des titres vingt-troisième
 à trente-quatrième du code des obligations sont soumises aux règles de la
 compétence ordinaire, telles qu'elles sont fixées par la loi d'organisation
-judiciaire neuchâteloise (OJN), du 27 juin 19795), et le code de procédure
+judiciaire neuchâteloise (OJN), du 27 juin 197910), et le code de procédure
 civile, du 30 septembre 1991.
 
+CHAPITRE 211)
+Registre du commerce
+Organisation
+
+Art. 7a12) 1Le canton de Neuchâtel possède un registre du commerce pour
+l’ensemble du canton (art. 927, al. 1).
+2
+
+Le registre du commerce est tenu par le préposé à l’office du registre du
+commerce (art. 927, al. 3).
+3
+
+Le siège du registre du commerce est au lieu désigné par le Conseil d’Etat.
+
+4
+
+L’autorité de surveillance est le département désigné par le Conseil d’Etat
+(art. 927, al. 3).
+
+CHAPITRE 313)
+Dispositions finales
 Abrogation et
 modification du
 droit en vigueur
 
 Art. 8 1La loi concernant l'entrée en vigueur du code des obligations révisé,
-du 18 mai 19376), est abrogée.
+du 18 mai 193714), est abrogée.
 2
 
 Les modifications du droit en vigueur figurent en annexe.
@@ -200,7 +246,25 @@ transitoire
 
 Art. 9 Les procédures en cours lors de l'entrée en vigueur de la présente loi
 sont continuées selon l'ancien droit par les autorités saisies.
+8)
 
+RSN 261.1
+Abrogé par L du 3 septembre 2008 (FO 2008 N° 43)
+10)
+RSN 161.1
+11)
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
+12)
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
+13)
+Introduit par L du 3 septembre 2008 (FO 2008 N° 43)
+14)
+RLN I 675
+9)
+
+4
+
+227.1
 Référendum
 facultatif
 
@@ -225,24 +289,20 @@ ANNEXE
 Article 8
 Modification du droit en vigueur
 Le droit en vigueur est modifié comme suit:
-1. Code de procédure civile, du 30 septembre 19917)
-Art. 295, al. 2, lettre c (nouvelle)8)
+1. Code de procédure civile, du 30 septembre 199115)
+Art. 295, al. 2, lettre c (nouvelle)16)
 2. Loi d'exécution de la loi fédérale sur la poursuite pour dettes et la
-faillite (LELP), du 12 novembre 19969)
-Art. 10, al. 5 (nouveau)10)
+faillite (LELP), du 12 novembre 199617)
+Art. 10, al. 5 (nouveau)18)
 
-5)
+15)
 
-RSN 161.1
-RLN I 675
-7)
 RSN 251.1
-8)
 Texte inséré dans ledit C
-9)
+17)
 RSN 261.1
-10)
+18)
 Texte inséré dans ladite L
-6)
+16)
 
-4
+5
