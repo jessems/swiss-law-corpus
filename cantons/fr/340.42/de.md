@@ -1,113 +1,188 @@
 ---
 jurisdiction: "FR"
 number: "340.42"
-title: "Reglement betreffend das Amt für Bewährungshilfe"
+title: "Verordnung über das Amt für Bewährungshilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28813/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/28816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6100"
 format: "pdf"
 ---
 
 340.42
-Reglement
-vom 10. Dezember 1973
+Verordnung
+vom 6. Oktober 2008
 
-betreffend das Amt für Bewährungshilfe
+über das Amt für Bewährungshilfe
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 38, 41 bis 45, 47 und 379 des Strafgesetzbuches
-vom 21. Dezember 1937;
-gestützt auf die Artikel 31 und 32 des Militärstrafgesetzes vom 13. Juni
-1927;
-gestützt auf den Artikel 35 des Einführungsgesetzes vom 7. Februar 1940
-zum Strafgesetzbuch;
-gestützt auf das Gesetz vom 13. Mai 1942 betreffend die administrative
-Einweisung von Personen, die die öffentliche Gesundheit und Sicherheit
-gefährden;
-gestützt auf das Gesetz vom 17. Juli 1951 über die Armenfürsorge;
-auf Antrag der Direktion der Justiz, der Gemeinden und Pfarreien,
+gestützt auf die Artikel 93–95 und 376 des Schweizerischen
+Strafgesetzbuches (StGB);
+gestützt auf Artikel 2 des Einführungsgesetzes vom 6. Oktober 2006 zum
+Strafgesetzbuch (EGStGB);
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-1 In Ausführung der Bestimmungen des Strafgesetzbuches, insbesondere
-der Artikel 93, 95 und 376, wird ein Amt für Bewährungshilfe geschaffen.
-2 Es besteht mindestens aus einem Dienstchef und einem Adjunkten.
-3 Es untersteht der Sicherheits- und Justizdirektion und übt seine
-Befugnisse unter Vorbehalt jener des Untersuchungsrichters und des
-Oberamtmannes aus.
-4…
+
+Gegenstand
+
+Diese Verordnung regelt die Aufgaben des Amtes für Bewährungshilfe (das
+Amt) in Anwendung des Bundesrechts und des kantonalen Rechts.
 Art. 2
-1 Bezüglich der im Kanton Freiburg Verurteilten hat das Amt für
-Bewährungshilfe namentlich folgende Aufgaben:
-a) …
+
+Allgemeine Aufgaben
+
 1
 
-Amt für Bewährungshilfe – R
+Das Amt erfüllt alle im Bundesrecht und im kantonalen Recht
+vorgesehenen Aufgaben im Bereich der Bewährungshilfe. Es nimmt
+insbesondere folgende Aufgaben wahr:
+a) Es gewährleistet die Bewährungshilfe und die Befolgung der von den
+Gerichtsbehörden und vom Amt für Straf- und Massnahmenvollzug und
+Gefängnisse erteilten Weisungen (vgl. Art. 44 und 94 StGB).
+b) Es stellt im Sinne der durchgehenden Betreuung (Art. 3) die
+psychosoziale und erzieherische Betreuung der in Untersuchungshaft,
+im Freiheitsentzug oder unter gerichtlicher Anordnung stehenden
+Personen sicher.
+c) Es gewährleistet den Sozialdienst in den Gefängnissen des Kantons und
+arbeitet mit dem Sozialdienst der Anstalten von Bellechasse zusammen.
+
+1
+
+Amt für Bewährungshilfe – V
 
 340.42
 
-b) jene, die der Schutzaufsicht obligatorisch unterstellt sind, moralisch
-und materiell zu unterstützen und ihnen hauptsächlich Unterkunft und
-Arbeit zu beschaffen, nachdem es, nötigenfalls, ihre Entlassung
-vorbereitet hat;
-c) den endgültig Entlassenen mit ihrem Einverständnis die gleiche
-Unterstützung zu gewähren;
-d) den Vollzug von Strafen in der Form der gemeinnützigen Arbeit
-gemäss der Spezialgesetzgebung zu organisieren und zu
-beaufsichtigen.
-2 Es arbeitet mit den Ämtern für Bewährungshilfe der anderen Kantone
-zusammen.
-3 Das Amt für Bewährungshilfe arbeitet mit anderen kantonalen Ämtern
-zusammen wie dem Kantonalen Sozialamt, dem Jugendamt, dem Amt für
-den Arbeitsmarkt und dem Psychosozialen Dienst.
-4 Der Dienstchef und sein Adjunkt sind ermächtigt, Vormundschaften von
-Verurteilten zu übernehmen.
+d) Es erstattet den Gerichten und dem Amt für Straf- und
+Massnahmenvollzug und Gefängnisse in den im Bundesrecht
+vorgesehenen Fällen Bericht (Sozialbericht) (vgl. Art. 93 Abs. 3 und 95
+StGB).
+e) Es unterstützt so weit wie möglich die Angehörigen der gefangenen
+Personen.
+2 Das Amt organisiert und beaufsichtigt den Vollzug der Strafe in Form der
+gemeinnützigen Arbeit gemäss der Spezialgesetzgebung.
+3 Es erteilt den Gefangenenbesuchern gemäss der Spezialgesetzgebung eine
+Bewilligung und betreut sie.
+4 Für die Erfüllung seiner Aufgaben arbeitet das Amt mit weiteren Organen
+und Fachleuten zusammen, hauptsächlich mit den Gerichtsbehörden, dem
+Amt für Straf- und Massnahmenvollzug und Gefängnisse, den
+Vollzugseinrichtungen und den Ämtern für Bewährungshilfe anderer
+Kantone.
 Art. 3
-…
-Art. 4
-1 Unter Vorbehalt der Befugnisse des Psychosozialen Dienstes besorgt das
-Amt für Bewährungshilfe den Sozialdienst in den Gefängnissen.
-2 Es nimmt so bald als möglich Kontakt mit den Verurteilten auf.
-3 Während des Strafvollzugs steht das Amt für Bewährungshilfe in
-Verbindung mit dem Verurteilten und seinen Angehörigen.
-Art. 5
-1 Die Strafvollzugsbehörde setzt das Amt für Bewährungshilfe über die
-Inhaftierungsfälle in Kenntnis, wenn dieser Freiheitsentzug die
-Berufstätigkeit wesentlich beeinträchtigen könnte.
-2 Sobald ein Urteil, das eine Schutzaufsicht anordnet, vollstreckbar wird,
-stellt die Gerichtsschreiberei dem Amt für Bewährungshilfe davon ein
-Doppel zu. Auf Ersuchen stellt die Gerichtsschreiberei dem Amt für
-Bewährungshilfe die Gerichtsakten für einige Tage zur Verfügung.
 
+Durchgehende Betreuung
+
+1 Mit der durchgehenden Betreuung soll eine längerfristige Kohärenz und
+
+Kontinuität in der psychosozialen Begleitung der betroffenen Person in
+allen Phasen des Strafverfahrens sichergestellt werden. Sie besteht in einer
+individuellen Begleitung und in der Abklärung der möglichen
+Arbeitsrichtungen und Einsatzziele, die unter Berücksichtigung der
+spezifischen Probleme der Person festzulegen sind.
+2 Während der Untersuchungshaft erfolgt die Betreuung in Absprache mit
+der
+verfahrensleitenden
+Behörde,
+während
+des
+Strafund
+Massnahmenvollzugs in Zusammenarbeit mit dem Amt für Straf- und
+Massnahmenvollzug und Gefängnisse sowie der Vollzugseinrichtung.
+3 Das Amt regelt die finanziellen Angelegenheiten der Personen in
+Untersuchungshaft sowie der im Regime des Arbeitsexternats und des
+Arbeits- und Wohnexternats stehenden Personen.
+4 Es wirkt mit an der Ausarbeitung des Vollzugsplans für den Straf- und
+Massnahmenvollzug.
+Art. 4
+
+Materielle Unterstützung
+
+1 Die materielle Unterstützung der gefangenen Personen und der Personen,
+
+für die eine Bewährungshilfe angeordnet wurde, ist in der Gesetzgebung
+über die Sozialhilfe geregelt (vgl. Art. 96 StGB).
+2 Bei Bedarf erbringt das Amt jedoch für gefangene Personen und
+Personen, für die eine Bewährungshilfe angeordnet wurde, eine punktuelle
+materielle Unterstützung, sei dies in Form von Geldleistungen (sofortige
 2
 
-Amt für Bewährungshilfe – R
+340.42
+
+Amt für Bewährungshilfe – V
+
+Finanzhilfe)
+oder
+in
+Form
+von
+Zurverfügungstellung eines Möbellagers).
+Art. 5
+
+Naturalleistungen
+
+(z.B.
+
+Informationen
+
+1 Das Amt informiert das zuständige Friedensgericht, wenn sich auf Grund
+
+der Situation der gefangenen oder entlassenen Person die Anordnung einer
+Aufsichtsmassnahme im Sinne von Artikel 371 des Schweizerischen
+Zivilgesetzbuches aufdrängt.
+2 Das Amt wirkt in seinem Tätigkeitsbereich bei der allgemeinen
+Information der Öffentlichkeit, der Fachstellen, der Ausbildungsstätten und
+der anderen betroffenen Organisationen mit.
+3 Es beteiligt sich an den Überlegungen über die Strafvollzugspolitik und
+wirkt an deren Entwicklung mit.
+Art. 6
+Datenmitteilung
+Wurde für eine gefangene Person Bewährungshilfe angeordnet oder
+wurden ihr Weisungen erteilt, so übermitteln die Gerichtsbehörden dem
+Amt eine Kopie der Urteile (schriftliches Dispositiv, rechtskräftige,
+ausgefertigte Urteile, rechtskräftige Strafbefehle) sowie der in den
+Strafakten enthaltenen psychiatrischen Gutachten.
+2 Die Gerichtsschreiberei übergibt dem Amt auf Anfrage die vollständigen
+Strafakten oder Auszüge aus diesen Akten.
+3 Das Amt für Straf- und Massnahmenvollzug und Gefängnisse informiert
+das Amt für Bewährungshilfe unverzüglich über die bevorstehende
+Entlassung der gefangenen Personen, für die eine Bewährungshilfe
+vorgesehen ist.
+1
+
+Art. 7
+
+Zutritt zu den Strafeinrichtungen
+
+1 Die Mitarbeiterinnen und Mitarbeiter des Amtes haben freien Zutritt zu
+
+den Anstalten von Bellechasse und den Gefängnissen, um sich unter
+Ausschluss von Dritten mit den verurteilten Personen zu unterhalten.
+2 Diese Unterredungen finden gemäss den für die Haft- oder
+Vollzugsanstalt geltenden Bestimmungen statt.
+Art. 8
+Änderung bisherigen Rechts
+Die Verordnung vom 12. März 2002 über die Zuständigkeitsbereiche der
+Direktionen des Staatsrats und der Staatskanzlei (ZDirV) (SGF 122.0.12)
+wird wie folgt geändert:
+…
+
+3
+
+Amt für Bewährungshilfe – V
+
+Art. 9
 
 340.42
 
-Art. 6
-Unter Vorbehalt von Sonderfällen haben der Amtsvorsteher und sein
-Adjunkt freien Zutritt zu den Anstalten von Bellechasse und zu den
-Gefängnissen, um sich unter Ausschluss von Dritten mit den Verurteilten
-zu unterhalten.
-Art. 7
-1 Sofern es die Untersuchungsbehörde für nötig erachtet, setzt sie das Amt
-für Bewährungshilfe über die Fälle von Untersuchungshaft in Kenntnis.
-2 Das Amt für Bewährungshilfe übt seine Befugnisse mit Ermächtigung
-dieser Behörde aus.
-Art. 8
-Die diesem Reglement widersprechenden oder gleichgearteten
-Bestimmungen sind aufgehoben, insbesondere:
-a) die Verordnung vom 28. November 1941 betreffend die Schutzaufsicht
-Strafentlassener;
-b) der Beschluss vom 24. Januar 1967 betreffend Änderung der
-Bezeichnung der «Schutzaufsicht für Strafentlassene»;
-c) der Beschluss vom 20. Januar 1953 betreffend die Grundsätze für die
-Zusammenarbeit der kantonalen Schutzaufsichtsorganisationen.
-Art. 9
-Dieses Reglement tritt am 1. Januar 1974 in Kraft. Es ist im Amtsblatt zu
-veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im
-Sonderdruck herauszugeben.
+Aufhebung bisherigen Rechts
 
-3
+Das Reglement vom 10. Dezember 1973 betreffend das Amt für
+Bewährungshilfe (SGF 340.42) wird aufgehoben.
+Art. 10
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. November 2008 in Kraft.
+
+4
