@@ -1,408 +1,513 @@
 ---
 jurisdiction: "VD"
 number: "172.65"
-title: "LOI sur les fichiers informatiques et la protection des données personnelles"
+title: "LOI sur la protection des données personnelles"
 lang: "fr"
-version: "1991-07-01"
-source: "https://www.lexfind.ch/tolv/121219/fr"
+version: "2008-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bb9591d4-4d52-410f-9573-e4847fa78b6c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21923"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 25.05.1981, entrée en vigueur le 01.01.1982 - Etat au 01.04.2004 (en vigueur)
-
 LOI
-sur les fichiers informatiques et la protection des données personnelles
-(LIPD)
 
-172.65
+sur la protection des données personnelles
 
-du 25 mai 1981
+(LPrD)
+
+du 11 septembre 2007
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu le projet de loi présenté par le Conseil d'EtatA
+vu l'article 15 de la Constitution cantonale du 14 avril 2003
+
+vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-
-Dispositions générales
-
-Art. 1
-But de la loi
-1
-La présente loi a pour but de protéger contre tout emploi abusif les données personnelles qui sont enregistrées,
-mémorisées, traitées et transmises par des moyens informatiques. L'article 2, alinéa 2, est réservé.
-2
-
-Les données personnelles comprennent toute information concernant une personne physique ou morale identifiée ou
-identifiable.
-Art. 2
-Champ d'application1
-1
-La présente loi s'applique aux fichiers informatiques que l'Etat, les communes, les établissements et corporations de droit
-public exploitent directement ou par l'intermédiaire de tiers.
-2
-
-Sont également assujettis les fichiers manuels exploités en liaison avec une installation de traitement automatisé de
-données.
-3
-
-La présente loi ne s'applique ni aux fichiers de police judiciaire, ni à ceux des établissements bancaires de droit public.
-
-Art. 3
-Enregistrement et utilisation des données
-1
-Seules peuvent être enregistrées, mémorisées ou traitées les données nécessaires à l'accomplissement des tâches de
-l'exploitant du fichier. Les données ne doivent être utilisées qu'à cette fin.
-2
-
-Il est interdit d'enregistrer des données représentant un jugement de valeur sur l'intéressé ou donnant une définition
-globale de son profil ou de sa personnalité. Demeure réservé l'enregistrement de qualifications prévues par une disposition
-légale.
-Art. 4
-Exactitude des données
-1
-Les données doivent être exactes et mises à jour, si nécessaire.
-2
-
-Les données inexactes doivent être rectifiées, celles qui sont périmées ou inadéquates effacées.
-
-Art. 5
-Transmission des données
-1
-L'exploitant d'un fichier ne transmet des données à un tiers (oralement, par listage, accès direct à son fichier, copie de tout
-ou partie du fichier, connexion entre son fichier et celui d'un tiers, etc.) que si une disposition légale le prévoit ou s'il en
-prend formellement la décision conformément à l'alinéa 4. Le secret professionnel ou de fonction est réservé.
-2
-
-Seules peuvent être transmises à un tiers les données nécessaires à l'accomplissement de ses tâches. Elles ne doivent être
-utilisées qu'à cette fin.
-3
-
-Lorsque des données sont transmises à des fins statistiques, toutes précautions doivent ¿tre prises pour que les personnes
-concernées ne puissent être identifiées.
-4
-
-L'exploitant tient un registre des tiers légalement autorisés à obtenir la transmission de données et de ceux qui sont au
-bénéfice d'une décision formelle, indiquant pour chacun d'eux les modalités et motifs de la transmission, la nature et
-l'ampleur des données transmises, les modalités de l'accès au fichier, ainsi que les dispositions qui doivent permettre
-d'identifier les personnes auxquelles les données sont fournies, même en cas de connexion automatique.
-Art. 6
-Sécurité des données
-1
-Les données doivent être protégées contre tout danger de destruction, d'erreurs et fautes techniques, de falsification,
-modification, vol et copie, d'accès et d'utilisation illicites, de violation du secret professionnel ou de fonction ou d'atteinte à
-la sphère privée des intéressés.
-2
-
-L'exploitant d'un fichier doit notamment prendre les mesures nécessaires pour que seuls aient accès aux données les
-membres de son personnel qui y sont autorisés. Des mots de passe personnels et différenciés selon la nature des données,
-ainsi que des procédures spéciales, doivent être prévus lorsque l'accès a lieu par un terminal.
-
-172.65
-
-L. informatique et protection des données
-
-Art. 7
-Droit d'accès
-1
-Sous réserve des exceptions légales, tout intéressé a le droit
-a. de s'informer de l'existence d'un fichier soumis à la présente loi, du nom et de l'adresse exacte de l'exploitant
-responsable, de la nature et du but du fichier, de son contenu et de ses rubriques, des modalités d'accès au fichier, des
-tiers figurant au registre des transmissions, ainsi que des conditions de ces transmissions;
-b. de connaître les données le concernant, les raisonnements utilisés dans les traitements automatisés dont les résultats lui
-sont opposés, ainsi que les tiers à qui sont transmis ces données et raisonnements.
-2
-
-L'intéressé ne peut obtenir les données médicales le concernant que par l'intermédiaire d'un médecin consulté par lui et
-autorisé à pratiquer dans un canton suisse.
-3
-
-Les renseignements mentionnés aux alinéas 1 et 2 doivent être communiqués par écrit, en texte clair.
-
-Art. 8
-Droit de rectification et d'opposition
-1
-Tout intéressé a le droit
-a. de faire corriger, compléter ou effacer les données le concernant, s'il rend vraisemblable que les prescriptions des
-articles 3 et 4 ne sont pas respectées;
-b. de s'opposer à la transmission de données le concernant, s'il fait valoir un intérêt prépondérant ou s'il rend vraisemblable
-que cette transmission est illégale ou a un but purement commercial.
-2
-
-La rectification de données médicales peut également être demandée par le médecin mentionné à l'article 7, alinéa 2.
-
-Art. 9
-Recours2
-1
-Tout intéressé peut recourir contre le refus de l'exploitant d'un fichier de lui communiquer les renseignements mentionnés
-à l'article 7, d'admettre l'opposition ou de procéder à la rectification prévue à l'article 8.
-2
-
-L'article 17 est réservé.
-
-Art. 10
-Fardeau de la preuve
-1
-C'est à l'exploitant du fichier d'établir les exceptions légales qui le dispensent de donner tout ou partie des renseignements
-prévus à l'article 7 et de prouver que les données, raisonnements et transmissions concernant le recourant sont conformes
-aux articles 3 à 5.
-Art. 11 2
+# Chapitre I But, champ d'application et définitions
 
-Chapitre II
+###### Art. 1 But
 
-…
+<sup>1</sup> La présente loi vise à protéger les personnes contre l'utilisation abusive des données personnelles les concernant.
 
-Dispositions propres à l'administration cantonale
+###### Art. 2 Terminologie
 
-Art. 12
-Notion d'exploitant d'un fichier
-1
-Les services de l'Etat, les établissements et corporations de droit public sans personnalité juridique sont propriétaires des
-données contenues dans leurs fichiers. Ils sont considérés comme exploitant un fichier, au sens de la présente loi.
-2
+<sup>1</sup> La désignation des fonctions s'applique indifféremment aux femmes et aux hommes.
 
-Toutefois, le Conseil d'Etat a seul la compétence d'autoriser
-a. la communication orale ou par listage de données à des tiers extérieurs à l'administration cantonale, en l'absence de
-disposition légale expresse;
-b. la création d'accès directs à des fichiers existants, la remise de copies de tout ou partie d'un fichier, la connexion entre
-fichiers ou tout autre moyen de transmission analogue, au bénéfice de tiers appartenant ou non à l'administration
-cantonale.
-3
+###### Art. 3 Champ d'application[^1]
 
-Il peut soumettre la transmission de données à des tiers extérieurs à l'administration cantonale à des conditions
-particulières, notamment au versement d'une indemnité ou à l'interdiction de commercialiser les données.
-Art. 13
-Droit d'accès, de rectification et d'opposition
-1
-Les droits d'accès, de rectification et d'opposition prévus aux articles 7 et 8 doivent être exercés personnellement (sous
-réserve des articles 7, alinéa 2, et 8, alinéa 2) et par écrit, auprès du service exploitant le fichier en cause.
-2
+<sup>1</sup> La présente loi s'applique à tout traitement de données des personnes physiques ou morales.
 
-Demeure réservé le droit de consulter son dossier selon les règles légales et jurisprudentielles ordinaires.
+<sup>2</sup> Sont soumis à la présente loi les entités suivantes :
 
-Art. 14
-Emolument
-1
-La procédure est gratuite. Toutefois, un émolument de 50 à 150 francs peut être mis à la charge de l'intéressé qui abuse de
-ses droits ou dont la demande exige des recherches compliquées.
-Art. 15
-Application de la loi
-1
-Le Conseil d'Etat veille à l'application de la présente loi au sein de l'administration cantonale et il édicte les directives
-nécessairesA.
+- a. le Grand Conseil ;
+- b. le Conseil d'Etat et son administration ;
+- c. l'Ordre judiciaire et son administration ;
+- d. les communes, ainsi que les ententes, associations, fédérations, fractions et agglomérations de communes ;
+- e. les personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques, dans l'exécution desdites tâches.
 
-Informatique et protection des données
+<sup>3</sup> La présente loi ne s'applique pas :
 
-Chapitre III
+- a. aux délibérations du Grand Conseil et des conseils généraux et communaux ;
+- b. aux procédures civiles, pénales ou administratives.
 
-172.65
+###### Art. 4 Définitions
 
-Dispositions propres aux communes, établissements et corporations de droit public
+<sup>1</sup> On entend par :
 
-Art. 16
-Application de la loi
-1
-Les communes, les établissements et corporations de droit public jouissant de la personnalité juridique, qui exploitent un
-fichier, veillent à l'application de la présente loi.
-2
+- 1. Donnée personnelle, toute information qui se rapporte à une personne identifiée ou identifiable ;
+- 2. Donnée sensible, toute donnée personnelle se rapportant :
+  - aux opinions ou activités religieuses, philosophiques, politiques ou syndicales, ainsi qu'à une origine ethnique ;
+  - à la sphère intime de la personne, en particulier à son état psychique, mental ou physique ;
+  - aux mesures et aides individuelles découlant des législations sociales ;
+  - aux poursuites ou sanctions pénales et administratives.
+- 3. Profil de la personnalité, assemblage de données qui permet d'apprécier les caractéristiques essentielles de la personnalité d'une personne physique ;
+- 4. Personne concernée, toute personne physique ou morale au sujet de laquelle les données sont traitées ;
+- 5. Traitement de données personnelles, toute opération ou ensemble d'opérations effectuées ou non à l'aide de procédés automatisés et appliquées à des données personnelles, notamment la collecte, l'enregistrement, l'organisation, la conservation, l'adaptation ou la modification, l'extraction, la consultation, l'utilisation, la communication, la diffusion ou toute autre forme de mise à disposition, le rapprochement ou l'interconnexion, ainsi que le verrouillage, l'effacement ou la destruction ;
+- 6. Communication, fait de rendre des données accessibles, notamment de les transmettre, les publier, autoriser leur consultation ou fournir des renseignements ;
+- 7. Fichier, tout ensemble structuré de données personnelles accessibles selon des critères déterminés, que cet ensemble soit centralisé, décentralisé ou réparti de manière fonctionnelle ou géographique ;
+- 8. Responsable du traitement, personne physique ou morale, l'autorité publique, le service ou tout autre organisme qui, seul ou conjointement avec d'autres, détermine le contenu, ainsi que les finalités du fichier ;
+- 9. Sous-traitant, personne physique ou morale, autorité publique ou tout autre organisme qui traite des données personnelles pour le compte du responsable du traitement ;
+- 10. Procédure d'appel, mode de communication automatisé des données par lequel les destinataires décident eux-mêmes de la communication des données, moyennant une autorisation du responsable du traitement ;
+- 11. Destinataire, personne physique ou morale, de droit privé ou de droit public, qui reçoit communication de données, qu'il s'agisse ou non d'un tiers. Les autorités qui sont susceptibles de recevoir communication de données dans le cadre d'une mission d'enquête particulière ne sont toutefois pas considérées comme des destinataires ;
+- 12. Entités, entités décrites à l'article 3, alinéa 2 de la présente loi ;
+- 13. Loi au sens formel, lois au sens formel adoptées par le Grand Conseil ou, sur le plan communal, règlements adoptés par les conseils généraux et communaux ;
+- 14. Vidéosurveillance dissuasive, vidéosurveillance à laquelle on recourt pour éviter la perpétration d'infractions sur un certain lieu.
 
-Ils doivent édicter les règlements et directives nécessairesA, dans les limites de leur autonomie.
+# Chapitre II Dispositions générales
 
-3
+## Section I Principes
 
-Ils communiquent la liste des exploitants de fichiers ainsi que les règlements et directives au Département des finances
-(Secrétariat général) (art. 20, al. 3).
-Art. 17
-Recours ou plainte2
-1
-Les communes, les établissements et corporations de droit public jouissant de la personnalité juridique peuvent prévoir
-une procédure de recours ou de plainte devant une autorité désignée par eux.
-2
+###### Art. 5 Légalité
 
-Le recours prévu à l'article 9 s'exerce alors contre la décision de cette autorité.
+<sup>1</sup> Les données personnelles ne peuvent être traitées que si :
 
-Chapitre IV
-2
+- a. une base légale l'autorise ou
+- b. leur traitement sert à l'accomplissement d'une tâche publique.
 
-…
+<sup>2</sup> Les données sensibles ne peuvent être traitées que si :
 
-Art. 19 2
+- a. une loi au sens formel le prévoit expressément,
+- b. l'accomplissement d'une tâche clairement définie dans une loi au sens formel l'exige absolument, ou
+- c. la personne concernée y a consenti ou a rendu ses données accessibles à tout un chacun.
 
-…
+###### Art. 6 Finalité
 
-Art. 18
+<sup>1</sup> Les données ne doivent être traitées que dans le but indiqué lors de leur collecte, tel qu'il ressort de la loi ou de l'accomplissement de la tâche publique concernée.
 
-Autorités
+###### Art. 7 Proportionnalité
 
-Art. 20
-Secrétariat2
-1
-Le Département des finances (Secrétariat général) renseigne les exploitants de fichiers et les administrés sur leurs droits et
-leurs obligations.
-2
+<sup>1</sup> Le traitement des données personnelles doit être conforme au principe de la proportionnalité.
 
-Il tient à disposition des intéressés un registre des exploitants de fichiers.
+###### Art. 8 Transparence
 
-Chapitre V
+<sup>1</sup> La collecte des données personnelles doit être reconnaissable pour la personne concernée.
 
-Disposition finale
+###### Art. 9 Exactitude
 
-Art. 21
-1
+<sup>1</sup> Les entités soumises à la présente loi s'assurent que les données personnelles traitées sont exactes.
 
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.01.1982.
+###### Art. 10 Sécurité
 
-Retour
+<sup>1</sup> Le responsable du traitement prend les mesures appropriées pour garantir la sécurité des fichiers et des données personnelles, soit notamment contre leur perte, leur destruction, ainsi que tout traitement illicite.
 
-Table des matières > Aucun résultat
+###### Art. 11 Conservation
 
-Aucun résultat
+<sup>1</sup> Les données personnelles doivent être détruites ou rendues anonymes dès qu'elles ne sont plus nécessaires à la réalisation de la tâche pour laquelle elles ont été collectées.
 
-Tableau des modifications (LIPD)
+<sup>2</sup> Demeurent réservées les dispositions légales spécifiques à la conservation des données, en particulier à leur archivage, ou effectuées à des fins historiques, statistiques ou scientifiques.
 
-172.65
+###### Art. 12 Consentement
 
-en vigueur
-Etat au 01.04.2004
+<sup>1</sup> Lorsque le traitement de données personnelles requiert le consentement de la personne concernée, cette dernière ne consent valablement que si elle exprime sa volonté librement et après avoir été dûment informée. Lorsqu'il s'agit de données sensibles et de profil de la personnalité, son consentement doit être au surplus explicite.
 
-lien vers actes liés
+## Section II Traitement des données personnelles
 
-Loi sur les fichiers informatiques et la protection des données
-personnelles (LIPD)
-lien vers acte en vigueur
+###### Art. 13 Devoir d'informer
 
-du 25.05.1981
+<sup>1</sup> Le responsable du traitement informe la personne concernée de toute collecte des données personnelles la concernant.
 
-(RA/FAO 1981 130)
+<sup>2</sup> Les informations fournies à la personne concernée sont les suivantes :
 
-(RA/FAO 1981 130)
+l'identité du responsable du traitement ;
 
-Entrée en vigueur le 01.01.1982
+la finalité du traitement pour lequel les données sont collectées ;
 
-EMPL :
+au cas où la communication des données est envisagée, les catégories des destinataires des données ;
 
-1er débat :
+le droit d'accéder aux données ;
 
-2ème débat :
+la possibilité de refuser de fournir les données requises et les conséquences d'un tel refus.
 
-19.05.1981 am 533
+<sup>3</sup> Si les données ne sont pas collectées auprès de la personne concernée, le responsable du traitement doit fournir par écrit à cette dernière les informations énumérées à l'alinéa précédent, au plus tard lors de l'enregistrement des données, à moins que cela ne s'avère impossible, ne nécessite des efforts disproportionnés ou que l'enregistrement ou la communication ne soient expressément prévus par la loi.
 
-19.05.1981 am 566
+###### Art. 14 Restriction du devoir d'information
 
-25.05.1981 pm 591
+<sup>1</sup> Le responsable du traitement peut différer, restreindre, voire refuser l'information, dans la mesure où :
 
-172.65-01
+la loi le prévoit expressément ;
 
-(RA/FAO 1983 52)
+un intérêt public ou privé prépondérant l'exige ;
 
-modif. en bloc le 23.02.1983
+l'information ou la communication du renseignement risque de compromettre une instruction pénale ou une autre procédure d'instruction, ou
 
-ev le 26.04.1983
+l'information requise ne peut objectivement être fournie.
 
-(RA/FAO 1983 52)
+<sup>2</sup> Dès que le motif justifiant la restriction du devoir d'information disparaît, le responsable du traitement doit fournir l'information, à moins que cela ne soit impossible ou ne nécessite des efforts disproportionnés.
 
-EMPL :
+###### Art. 15 Communication
 
-1er débat :
+<sup>1</sup> Les données personnelles peuvent être communiquées par les entités soumises à la présente loi lorsque :
 
-2ème débat :
+une disposition légale au sens de l'article 5 le prévoit ;
 
-21.02.1983 pm 1669
+le requérant établit qu'il en a besoin pour accomplir ses tâches légales ;
 
-21.02.1983 pm 1679
+le requérant privé justifie d'un intérêt prépondérant à la communication primant celui de la personne concernée à ce que les données ne soient pas communiquées ;
 
-23.02.1983 am 1810
+la personne concernée a expressément donné son consentement ou les circonstances permettent de présumer ledit consentement ;
 
-Art.
-2
+la personne concernée a rendu les données personnelles accessibles à tout un chacun et ne s'est pas formellement opposée à leur communication ; ou
 
-Alinéa(s)
-3
+le requérant rend vraisemblable que la personne concernée ne refuse son accord que dans le but de l'empêcher de se prévaloir de prétentions juridiques ou de faire valoir d'autres intérêts légitimes ; dans ce cas, la personne concernée est invitée, dans la mesure du possible, à se prononcer, préalablement à la communication des données.
 
-172.65-02
+<sup>2</sup> L'alinéa 1 est également applicable aux informations transmises sur demande en vertu de la loi sur l'information.
 
-En vigueur le
+<sup>3</sup> Les autorités peuvent communiquer spontanément des données personnelles dans le cadre de l'information au public, en vertu de la loi sur l'information[^2] , à condition que la communication réponde à un intérêt public ou privé prévalant sur celui de la personne concernée.
 
-modif. en bloc le 18.12.1989
+###### Art. 16 Procédure d'appel[^3]
 
-Etat
-Modification
+<sup>1</sup> Les données peuvent être rendues accessibles au moyen d'une procédure d'appel entre les entités soumises à la loi. Les données sensibles ou les profils de la personnalité ne peuvent être rendus accessibles au moyen d'une procédure d'appel que si une loi au sens formel ou un règlement le prévoit.
 
-(RA/FAO 1989 616)
+<sup>2</sup> Les données ne peuvent être rendues accessibles à des personnes privées au moyen d'une procédure d'appel que si une loi au sens formel ou un règlement le prévoit. Les données sensibles ou les profils de la personnalité ne peuvent être rendus accessibles que si une loi au sens formel le prévoit expressément.
 
-historique article
+###### Art. 17 Communication transfrontière de données
 
-ev le 01.07.1991
+<sup>1</sup> La communication vers un pays tiers de données personnelles faisant l'objet d'un traitement, ou destinées à faire l'objet d'un traitement, ne peut avoir lieu que si le pays tiers en question assure un niveau de protection adéquat.
 
-(RA/FAO 1991 162)
+<sup>2</sup> L'alinéa précédent n'est pas applicable :
 
-EMPL :
+si la personne concernée a donné son consentement, qui doit dans tous les cas être explicite ;
 
-1er débat :
+si la communication de données est nécessaire à l'exécution d'un contrat entre la personne concernée et le responsable du traitement ou à l'exécution de mesures pré-contractuelles prises à la demande de la personne concernée ;
 
-2ème débat :
+si la communication est nécessaire à la conclusion ou à l'exécution d'un contrat conclu ou à conclure, dans l'intérêt de la personne concernée, entre le responsable du traitement et un tiers ;
 
-21.11.1989 am 546, 581
+si la communication est, en l'espèce, indispensable soit à la sauvegarde d'un intérêt public, soit à la constatation, l'exercice ou la défense d'un droit en justice ;
 
-22.11.1989 am 797, 798, 815, 816
+si la communication est, en l'espèce nécessaire pour protéger la vie ou l'intégrité corporelle de la personne concernée ;
 
-12.12.1989 pm 1953, 18.12.1989 pm 2042
+si la communication intervient d'un registre public qui, en vertu de dispositions légales ou réglementaires, est destiné à l'information du public ou de toute personne justifiant d'un intérêt légitime, dans la mesure où les conditions légales pour la consultation sont remplies dans le cas particulier ;
 
-Art.
-9
-11
-17
-18
-19
-20
+si des garanties suffisantes, notamment contractuelles, permettent d'assurer un niveau de protection adéquat à l'étranger.
 
-En vigueur le
+###### Art. 18 Traitement des données par un tiers
 
-Alinéa(s)
+<sup>1</sup> Le traitement de données peut être confié à un tiers aux conditions cumulatives suivantes :
 
-2
+le traitement par un tiers est prévu par la loi ou par un contrat ;
 
-Etat
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
+le responsable du traitement est légitimé à traiter lui-même les données concernées ;
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+aucune obligation légale ou contractuelle de garder le secret ne l'interdit.
 
-172.65
+<sup>2</sup> Le tiers est responsable de la sécurité des données qu'il traite.
 
-Tableau des commentaires (LIPD)
+# Chapitre III Fichiers
 
-lien vers acte en vigueur
+###### Art. 19 Registre des fichiers
 
-Loi sur les fichiers informatiques et la protection des données
-personnelles (LIPD)
-du 25.05.1981
-Préambule
-Comm. A :
+<sup>1</sup> Le Préposé cantonal à la protection des données et à l'information (ci-après : le Préposé) tient un registre des fichiers, qui est public et accessible en ligne.
 
-Art. 15
+<sup>2</sup> Le Conseil d'Etat édicte les règles applicables à la tenue du registre[^4] .
 
-lien vers article
+###### Art. 20 Annonce
 
-Comm. A :
+<sup>1</sup> Les entités soumises à la présente loi sont tenues d'informer sans délai le Préposé lors de tout projet visant à constituer un nouveau fichier contenant des données personnelles.
 
-Art. 16
+<sup>2</sup> Le Conseil d'Etat fixe les renseignements à fournir lors de l'annonce de fichier.
 
-lien vers article
+###### Art. 21 Mise en service
 
-Comm. A :
+<sup>1</sup> Les fichiers peuvent être opérationnels dès que le Préposé a été informé de leur constitution.
 
-en vigueur
+# Chapitre IV Vidéosurveillance
+
+###### Art. 22 Conditions[^5]
+
+<sup>1</sup> Un système de vidéosurveillance dissuasive peut être installé sur le domaine public ou le patrimoine administratif cantonal ou communal, moyennant le respect des principes et prescriptions de la présente loi.
+
+<sup>2</sup> Seule une loi au sens formel peut autoriser l'installation d'un système de vidéosurveillance.
+
+<sup>3</sup> Les images enregistrées par le système de vidéosurveillance ne peuvent être utilisées qu'aux fins fixées dans la loi qui l'institue.
+
+<sup>4</sup> L'installation du système de vidéosurveillance doit constituer le moyen le plus adéquat pour atteindre le but poursuivi. Toutes les mesures doivent être prises pour limiter les atteintes aux personnes concernées.
+
+<sup>5</sup> La durée de conservation des données ne peut excéder 96 heures, sauf si la donnée est nécessaire à des fins de preuves, ceci conformément à la finalité poursuivie par le système de vidéosurveillance.
+
+<sup>6</sup> L'installation de vidéosurveillance doit être préalablement autorisée par le Préposé.
+
+<sup>7</sup> Le Conseil d'Etat précise les conditions précitées.
+
+###### Art. 23 Indications
+
+<sup>1</sup> Le responsable du traitement doit indiquer de manière visible l'existence du système de vidéosurveillance aux abords directs de ce dernier.
+
+<sup>2</sup> Cette information inclut les coordonnées du responsable du traitement et mentionne le droit d'accès aux images concernées.
+
+# Chapitre V Statistiques, planification et recherche
+
+###### Art. 24
+
+<sup>1</sup> Les entités soumises à la présente loi sont en droit de traiter des données personnelles et de les communiquer à des fins de recherche, de la planification ou de la statistique, aux conditions suivantes :
+
+elles sont rendues anonymes dès que le but de leur traitement le permet ;
+
+le destinataire ne communique les données à des tiers qu'avec le consentement de l'entité qui les lui a transmises ;
+
+les résultats du traitement sont publiés sous une forme ne permettant pas d'identifier les personnes concernées.
+
+<sup>2</sup> Les articles 5, 6, 15 de la présente loi ne sont pas applicables.
+
+<sup>3</sup> La loi sur la statistique cantonale[^6] est pour le surplus applicable.
+
+# Chapitre VI Droits de la personnes concernée
+
+###### Art. 25 Consultation des fichiers[^7]
+
+<sup>1</sup> Toute personne a, en tout temps, libre accès aux données la concernant.
+
+<sup>2</sup> Elle peut également requérir du responsable du traitement la confirmation qu'aucune donnée la concernant n'a été collectée.
+
+<sup>3</sup> La personne qui fait valoir son droit doit justifier de son identité.
+
+<sup>4</sup> Nul ne peut renoncer par avance au droit d'accès.
+
+###### Art. 26 Modalités
+
+<sup>1</sup> La demande portant sur la communication de données personnelles n'est soumise à aucune exigence de forme. Elle doit toutefois contenir les indications suffisantes pour permettre d'identifier la donnée concernée.
+
+<sup>2</sup> La communication de données a lieu sur place ou se fait par écrit, sauf disposition contraire.
+
+<sup>3</sup> Avec l'accord du requérant, la communication peut également se faire par oral.
+
+<sup>4</sup> La communication des données est, en règle générale, gratuite.
+
+<sup>5</sup> Le responsable du traitement qui répond à la demande peut percevoir un émolument :
+
+- a. lorsque la communication requiert un travail important ;
+- b. en cas de demandes répétitives ;
+- c. lorsqu'une copie est demandée.
+
+<sup>6</sup> Le Conseil d'Etat fixe le tarif des émoluments.
+
+###### Art. 27 Restrictions
+
+<sup>1</sup> Le responsable du traitement peut restreindre la consultation, voire refuser celle-ci, si :
+
+la loi le prévoit expressément ;
+
+un intérêt public ou privé prépondérant l'exige ;
+
+elle est impossible ou nécessite des efforts disproportionnés.
+
+<sup>2</sup> Le droit d'accès aux données médicales est régi par la loi sur la santé publique[^8] .
+
+<sup>3</sup> Dès que le motif justifiant la restriction du devoir d'accès disparaît, le responsable du traitement doit fournir l'information.
+
+###### Art. 28 Droit d'opposition
+
+<sup>1</sup> Toute personne a le droit de s'opposer à ce que les données personnelles la concernant soient communiquées, si elle rend vraisemblable un intérêt digne de protection.
+
+<sup>2</sup> Le responsable du traitement rejette ou lève l'opposition :
+
+si la communication est expressément prévue par une disposition légale ;
+
+si la communication est indispensable à l'accomplissement des tâches publiques du destinataire des données et prime les intérêts de la personne concernée.
+
+###### Art. 29 Autres droits
+
+<sup>1</sup> Les personnes qui ont un intérêt digne de protection peuvent exiger du responsable du traitement qu'il :
+
+s'abstienne de procéder à un traitement illicite de données
+
+supprime les effets d'un traitement illicite de données ;
+
+constate le caractère illicite d'un traitement de données ;
+
+répare les conséquences d'un traitement illicite de données.
+
+<sup>2</sup> Le cas échéant, elles peuvent demander au responsable du traitement de :
+
+rectifier, détruire les données ou les rendre anonymes ;
+
+publier ou communiquer à des tiers la décision ou la rectification.
+
+<sup>3</sup> Si ni l'exactitude, ni l'inexactitude d'une donnée ne peut être établie, le responsable du traitement ajoute à la donnée la mention de son caractère litigieux.
+
+# Chapitre VII Procédure
+
+###### Art. 30 Décision du responsable du traitement
+
+<sup>1</sup> Pour toute demande fondée sur la présente loi, notamment sur les articles 25 à 29, le responsable du traitement rend une décision comprenant les motifs l'ayant conduit à ne pas y donner suite.
+
+<sup>2</sup> Le responsable du traitement adresse une copie de sa décision au Préposé.
+
+###### Art. 31 Recours[^9] – a) En général
+
+<sup>1</sup> L'intéressé peut recourir au Préposé, ou directement au Tribunal administratif, dans un délai de vingt jours dès la notification de la décision. Passé ce délai, la décision devient définitive.
+
+###### Art. 32 b) Recours au Préposé et conciliation[^10]
+
+<sup>1</sup> Dès qu'il est saisi du recours, le Préposé le notifie au responsable du traitement.
+
+<sup>2</sup> Le Préposé tente la conciliation afin d'amener les parties à un accord. Il dispose à cet effet des moyens décrits à l'article 38 de la présente loi.
+
+<sup>3</sup> Si la conciliation aboutit, l'affaire est classée.
+
+<sup>4</sup> En cas d'échec de la conciliation, le Préposé rend une décision qu'il notifie au responsable du traitement et à l'intéressé.
+
+<sup>5</sup> L'intéressé peut recourir au Tribunal administratif dans un délai de 20 jours dès la notification.
+
+###### Art. 33 Gratuité[^11]
+
+<sup>1</sup> La procédure est gratuite.
+
+<sup>2</sup> Un émolument peut être perçu en cas de demande abusive.
+
+<sup>3</sup> Le Conseil d'Etat fixe le tarif des émoluments.
+
+# Chapitre VIII Préposé cantonal à la protection des données et à l'information
+
+###### Art. 34 Désignation
+
+<sup>1</sup> Le Préposé est désigné par le Conseil d'Etat, pour une période de 6 ans.
+
+<sup>2</sup> Son mandat est renouvelable.
+
+###### Art. 35 Statut et rattachement[^12]
+
+<sup>1</sup> Le Préposé exerce son activité de manière indépendante.
+
+<sup>2</sup> Il est rattaché administrativement à la Chancellerie.
+
+<sup>3</sup> Le Préposé est tenu au secret de fonction.
+
+###### Art. 36 Tâches[^13] – 1. Surveillance
+
+<sup>1</sup> Le Préposé surveille l'application des prescriptions relatives à la protection des données.
+
+<sup>2</sup> A cette fin, il dispose des moyens prévus à l'article 38 de la présente loi.
+
+<sup>3</sup> S'il estime que les prescriptions sur la protection des données ont été violées, le Préposé transmet une recommandation à l'entité concernée, en vue de modifier ou cesser le traitement concerné.
+
+<sup>4</sup> Si la recommandation du Préposé n'est pas suivie, ce dernier peut porter l'affaire devant le département ou l'entité concernée, pour décision.
+
+<sup>5</sup> Le Préposé peut recourir contre la décision rendue conformément à l'alinéa précédent, ainsi que contre la décision rendue par l'autorité compétente (article 30). La loi sur la juridiction et la procédure administratives est applicable.
+
+###### Art. 37 2. Autres tâches[^14]
+
+<sup>1</sup> Outre la surveillance mentionnée ci-dessus, le Préposé :
+
+promeut la protection des données dans le canton ;
+
+informe les responsables de traitement sur les exigences posées en matière de protection des données ;
+
+renseigne les personnes concernées sur les droits découlant de la présente loi ;
+
+est consulté lors de l'élaboration de loi, règlement, directive ou autre norme impliquant le traitement de données personnelles ;
+
+intervient, sur demande des responsables de traitement ou des personnes concernées, afin de résoudre des questions soumises à la présente loi, le recours prévu aux articles 30 à 33 de la présente loi étant réservé ;
+
+est informé des projets relatifs à l'installation de systèmes de vidéosurveillance et donne son accord à la mise en fonction, conformément à l'article 22 de la présente loi ;
+
+tient à jour le Registre des fichiers institué à l'article 19 de la présente loi ;
+
+collabore avec les autres autorités compétentes en matière de protection des données des autres cantons, de la Confédération ou de l'étranger.
+
+<sup>2</sup> En outre, le Préposé connaît des recours prévus à l'article 31 de la présente loi.
+
+###### Art. 38 Moyens
+
+<sup>1</sup> Dans le cadre de ses tâches, le Préposé peut :
+
+accéder aux données faisant l'objet d'un traitement et recueillir toutes les informations nécessaires à l'accomplissement de ses tâches ;
+
+rendre un préavis préalablement à la mise en œuvre d'un fichier ;
+
+demander au responsable du traitement de restreindre ou cesser immédiatement, de manière temporaire ou définitive, le traitement de données personnelles, si des intérêts dignes de protection de la personne concernée le requièrent.
+
+###### Art. 39 Obligation de renseigner
+
+<sup>1</sup> Le responsable du traitement est tenu d'assister le Préposé dans l'accomplissement de ses tâches. A cet effet, il lui fournit les informations ou pièces nécessaires et le laisse accéder à ses locaux.
+
+<sup>2</sup> Le secret de fonction ne peut être opposé au Préposé.
+
+<sup>3</sup> Les tiers sont également tenus de fournir les renseignements requis par le Préposé.
+
+###### Art. 40 Rapport[^15]
+
+<sup>1</sup> Le Préposé établit chaque année un rapport d'activité.
+
+<sup>2</sup> Ce rapport est public.
+
+<sup>3</sup> Le Préposé peut établir, en tout temps, un rapport spécial, d'office ou sur demande du Grand Conseil ou du Conseil d'Etat.
+
+# Chapitre IX Dispositions pénales[^16]
+
+###### Art. 41 Violation du devoir de discrétion[^17]
+
+<sup>1</sup> Toute personne ayant révélé intentionnellement, d'une manière illicite, des données personnelles ou sensibles qui ont été portées à sa connaissance dans l'exercice de sa fonction, sera punie d'une amende.
+
+<sup>2</sup> Est passible de la même peine la personne ayant révélé intentionnellement, d'une manière illicite, des données personnelles ou sensibles portées à sa connaissance dans le cadre des activités qu'elle exerce pour le compte de personnes soumises à l'obligation de garder le secret.
+
+<sup>3</sup> L'obligation de discrétion persiste au-delà de la fin des rapports de travail.
+
+<sup>4</sup> Le droit pénal fédéral est réservé.
+
+# Chapitre X Dispositions transitoires et finales
+
+###### Art. 42 Adaptation à la loi[^18]
+
+<sup>1</sup> Tout traitement des données doit se conformer à la présente loi, notamment en matière de légalité, dans les cinq ans suivant son entrée en vigueur.
+
+<sup>2</sup> Tout système de vidéosurveillance existant doit se conformer aux articles 22 et 23 de la présente loi dans un délai de trois ans suivant son entrée en vigueur.
+
+###### Art. 43 Registre des fichiers[^19]
+
+<sup>1</sup> Dans l'année qui suit l'entrée en vigueur de la présente loi, les responsables du traitement annoncent les fichiers au Préposé.
+
+<sup>2</sup> Le Registre du fichier est établi dans les deux ans suivant l'entrée en vigueur de la présente loi.
+
+###### Art. 44
+
+<sup>1</sup> La loi du 25 mai 1981 sur les fichiers informatiques et la protection des données personnelles est abrogée.
+
+###### Art. 45
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+
+[^1]: Historique: Modif. 4 du 05.06.2018 (Introduction Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018) / Modif. 5 du 24.05.2022 (Introduction Al. 2, f-g; entrée en vigueur au 01.01.2023) / Modif. 6 du 02.05.2023 (Modification Al. 3, c; entrée en vigueur au 01.09.2023)
+[^2]: Loi du 24.09.2002 sur l'information (BLV 170.21)
+[^3]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Modification Al. 1; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^4]: Règlement du 29.10.2008 d'application de la loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65.1)
+[^5]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Modification Al. 1; entrée en vigueur au 01.10.2018; Introduction Al. 1bis; entrée en vigueur au 01.10.2018; Abrogation Al. 2,3,5,6; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^6]: Loi du 15.09.1999 sur la statistique cantonale (BLV 431.01)
+[^7]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Modification Al. t; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^8]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^9]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
+[^10]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 5; entrée en vigueur au 01.01.2008) / Modif. 2 du 06.05.2008 (Modification Al. 5; entrée en vigueur au 01.01.2009) / Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 5; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^11]: Historique: Modif. 3 du 28.10.2008 (Introduction Art. 31, Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 3; entrée en vigueur au 01.01.2009)
+[^12]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 2; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^13]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 4,5; entrée en vigueur au 01.10.2018; Introduction Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^14]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Modification Al. 1 f; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^15]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Modification Al. 2; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^16]: Historique: Modif. 4 du 05.06.2018 (Modification ; entrée en vigueur au 01.10.2018)
+[^17]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^18]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Modification Al. t,1; entrée en vigueur au 01.10.2018; Abrogation Al. 2; entrée en vigueur au 01.10.2018; Introduction Al. 3,4; entrée en vigueur au 01.10.2018)
+[^19]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018; Abrogation Art. 43; entrée en vigueur au 01.10.2018)
+[^20]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
+[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^22]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^23]: Correspond à l'article 2 de la loi modifiante du 05.06.2018
