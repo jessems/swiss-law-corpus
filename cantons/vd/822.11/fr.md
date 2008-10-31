@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11"
 title: "LOI sur l'emploi"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/107108/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/107113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20296"
 format: "pdf"
 ---
@@ -712,7 +712,7 @@ Procédure en cas de licenciements
 Art. 42
 Annonce des licenciements et des fermetures d'entreprises
 1
-Les employeurs annoncent au Service les licenciements et les fermetures d'entreprise, conformément à la LSE Aet ¿ son
+Les employeurs annoncent au Service les licenciements et les fermetures d'entreprise, conformément à la LSE Aet son
 ordonnance d'exécution B.
 2
 
@@ -951,11 +951,14 @@ du repos des conducteurs professionnels de véhicules automobiles (OTR1 Aet OTR2
 
 La loi vaudoise sur la circulation routière (LVCR) Cet son règlement d'application (RLVCR) Dsont réservés.
 
-SECTION X 6
+... 6
 
-…
+SECTION X
+Art. 60 6
 
 SECTION XI
+
+…
 
 OBLIGATION DES PARTIES SIGNATAIRES DE CONVENTIONS COLLECTIVES DE TRAVAIL
 
@@ -997,6 +1000,8 @@ Pour le surplus, le Service est l'autorité compétente afin d'appliquer la proc
 
 Le Service veille aussi à effectuer des contrôles visant au respect des conditions des contrats-types de travail.
 
+Protection des travailleurs
+
 TITRE IV
 
 MAIN-D'OEUVRE ÉTRANGÈRE
@@ -1005,21 +1010,17 @@ Chapitre I
 
 Exécution de la LEtr et de l'OLCP 6
 
+822.11
+
 Art. 64
 Compétences du Service en matière de LEtr 6
 1
 Le Service est l'autorité du marché du travail au sens de la LEtr A. A ce titre, il est notamment compétent pour :
 a.
-
-préaviser ou décider, après examen des demandes déposées par les entreprises ou les travailleurs étrangers,
-
-Protection des travailleurs
-
 b.
 c.
 
-822.11
-
+préaviser ou décider, après examen des demandes déposées par les entreprises ou les travailleurs étrangers,
 de l'octroi d'une autorisation d'exercer une activité lucrative salariée ou indépendante, ainsi que des
 changements d'emploi ou de canton ;
 contrôler la conformité des conditions d'emploi prévues dans les contrats de travail présentés à l'appui des
@@ -1152,7 +1153,7 @@ Art. 78 6
 Art. 79
 Emoluments 6
 1
-Les émoluments prévus par la LTN A et son ordonnance d'application B, y compris les honoraires d'experts extérieurs, sont
+Les émoluments prévus par la LTN Aet son ordonnance d'application B, y compris les honoraires d'experts extérieurs, sont
 mis à la charge des personnes physiques ou morales contrevenantes par voie de décision.
 2
 
@@ -1230,13 +1231,13 @@ La loi vaudoise sur la juridiction et la procédure administratives (LJPA) Aest 
 Art. 85
 Recours externes 3, 6
 1
-Les décisions rendues en application de la LSE A, de la LTr B, de la LTrD C, de la LTN D, de la LEtr E et des dispositions
+Les décisions rendues en application de la LSE A, de la LTr B, de la LTrD C, de la LTN D, de la LEtr Eet des dispositions
 fédérales applicables en matière de mesures d'accompagnement (art. 67), ainsi que les décisions rendues sur recours par le
 Service en application du titre II, chapitre 3, de la présente loi, peuvent faire l'objet d'un recours auprès de la Cour de droit
 administratif et public du canton dans les 30 jours dès notification.
 2
 
-La loi vaudoise sur la juridiction et la procédure administratives (LJPA) G est applicable pour le surplus. Sont en outre
+La loi vaudoise sur la juridiction et la procédure administratives (LJPA) F est applicable pour le surplus. Sont en outre
 réservées les législations spéciales applicables au domaine considéré, lorsqu'elles contiennent des dispositions spécifiques
 de procédure de recours devant l'autorité judiciaire.
 
@@ -1507,6 +1508,44 @@ T5bis
 85
 86
 
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Introduction
+Modification
+Modification
+Abrogation
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Modification
+
 2f
 1
 2b
@@ -1531,43 +1570,9 @@ t,2
 3
 1
 
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Introduction
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
+822.11-07
+
+modif. en
 
 historique article
 historique article
@@ -1601,6 +1606,42 @@ historique article
 historique article
 historique article
 historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Actes liés
+Art.
+82
+83
+84
+85
+85
+
+Alinéa(s)
+1-2
+1
+2
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+
 historique article
 historique article
 historique article
@@ -1766,21 +1807,6 @@ d’insolvabilité (RS 837.0)
 Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 Comm. C : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
-Art. 25
-
-lien vers article
-
-Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
-d’insolvabilité (RS 837.0)
-Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
-Comm. C : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 27
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
 Art. 27
 
 lien vers article
@@ -1793,42 +1819,11 @@ lien vers article
 
 Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
-Art. 29
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 33
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 33
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
 Art. 34
 
 lien vers article
 
 Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 34
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 36
-
-lien vers article
-
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
-Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 36
 
@@ -1881,7 +1876,7 @@ Art. 49
 lien vers article
 
 Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
-Comm. B : Ordonnance du 10.05.2000 relative à la loi sur le travail (RS 822.111)
+Comm. B : Ordonnance 4 du 18.08.1993 relative à la loi sur le travail (RS 822.114)
 
 Art. 50
 
@@ -1978,14 +1973,6 @@ Comm. A : Ordonnance du 22.05.2002 sur l’introduction progressive de la libre 
 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses
 Etats membres, ainsi qu’entre les Etats membres de l’Association européenne de libreéchange (RS 142.203)
 
-Art. 65
-
-lien vers article
-
-Comm. A : Ordonnance du 22.05.2002 sur l’introduction progressive de la libre circulation des personnes
-entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses
-Etats membres, ainsi qu’entre les Etats membres de l’Association européenne de libreéchange (RS 142.203)
-
 Art. 67
 
 lien vers article
@@ -2053,6 +2040,8 @@ lien vers article
 
 Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité (RS 837.0)
+Comm. B : Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
+travailleurs détachés en Suisse et sur les mesures d’accompagnement (RS 823.20)
 Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 84
@@ -2065,16 +2054,13 @@ Art. 85
 
 lien vers article
 
-Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
 Comm. A : Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
-Comm. B : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
 Comm. B : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
 Comm. C : Loi fédérale du 20.03.1981 sur le travail à domicile (RS 822.31)
-Comm. D : Loi fédérale du 26.03.1931 sur le séjour et l’établissement des étrangers (RS 142.20)
 Comm. D : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
 noir (RS 822.41)
 Comm. E : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
-Comm. G : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 172.36)
+Comm. F : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 172.36)
 
 Art. 86
 
