@@ -1,289 +1,271 @@
 ---
 jurisdiction: "ZH"
 number: "415.441"
-title: "Organisationsreglement der Veterinärmedizinischen Fakultät der Universität Zürich"
+title: "Organisationsreglement der Vetsuisse-Fakultät der Universität Zürich"
 lang: "de"
-version: "1999-10-27"
-source: "https://www.lexfind.ch/tolv/121337/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/121338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21940"
 format: "pdf"
 ---
 
-Veterinärmedizinische Fakultät, Organisationsreglement
+Organisationsreglement der Vetsuisse-Fakultät, Universität Zürich
 
 415.441
 
 Organisationsreglement
-der Veterinärmedizinischen Fakultät
-der Universität Zürich
-(vom 24. Juni 1999)1
-1. Teil: Fakultätsorgane und weitere fakultäre Gremien
-1. Abschnitt: Fakultätsversammlung
-§ 1. Die Fakultätsversammlung setzt sich zusammen aus der ZusammenGesamtheit der ordentlichen und ausserordentlichen Professorinnen setzung
-und Professoren sowie der Assistenzprofessorinnen und -professoren.
-Dazu kommen je zwei Delegierte jedes Standes.
-Die Dekanatssekretärin oder der Dekanatssekretär sowie der
-Leiter oder die Leiterin der Verwaltung des Tierspitals nehmen mit
-beratender Stimme teil.
-§ 2. Der Fakultätsversammlung obliegt die Antragstellung zu- Zuständigkeiten
-handen der Universitätsleitung in folgenden Bereichen:
-1. Schaffung, Umwandlung, Aufhebung und Umbenennung von
-Lehrstühlen, Instituten und anderen Organisationseinheiten,
-2. Berufung, Beförderung und Entlassung von Professorinnen und
-Professoren,
-3. Vereinbarungen über fakultätsübergreifende Zusammenschlüsse,
-4. Entwicklungs- und Finanzplanung der Fakultät,
-5. Zusammensetzung der Berufungskommissionen.
-Sie stellt Antrag zuhanden der Erweiterten Universitätsleitung auf:
-1. Erlass und Änderung der Prüfungs- und Promotionsordnungen
-unter Berücksichtigung eidgenössischer Regelungen,
-2. Erteilung und Entzug der venia legendi,
-3. Verleihung des Titels einer Professorin oder eines Professors an
-Privatdozentinnen und -dozenten,
-4. Verleihung von anderen akademischen Titeln,
-5. Bewilligung zur Weiterführung des Titels einer Professorin oder
-eines Professors bei vorzeitigem Rücktritt,
-6. Genehmigung des Organisationsreglements der Fakultät.
+der Vetsuisse-Fakultät der Universität Zürich
+(vom 28. November 2007)1
+Die Standortfakultätsversammlung der Vetsuisse-Fakultät der Universität Zürich beschliesst:
 
-1.10.00 - 30
+Präambel
+Die Veterinärmedizinische Fakultät der Universität Zürich ist,
+gestützt auf die Vereinbarung über die Vetsuisse-Fakultät der Universitäten Bern und Zürich vom 16. November / 6. Dezember 20052, seit
+dem 1. September 2006 Teil der Vetsuisse-Fakultät der Universitäten
+Bern und Zürich. Die bisherige Veterinärmedizinische Fakultät der
+Universität Zürich zeichnet seit diesem Datum mit Vetsuisse-Fakultät
+der Universität Zürich. Sie übernimmt die Rechte und Pflichten der
+bisherigen Veterinärmedizinischen Fakultät der Universität Zürich.
+Wo nicht das übergeordnete Recht der Vetsuisse-Fakultät der Universitäten Bern und Zürich anwendbar ist, gilt dieses Organisationsreglement der Vetsuisse-Fakultät der Universität Zürich, welche nachfolgend, im Sinne des Fakultätsreglements der Vetsuisse-Fakultät der
+Universitäten Bern und Zürich, als Standortfakultät bezeichnet wird.
+
+1. Teil: Standortfakultätsorgane und weitere standortfakultäre Gremien
+A. Standortfakultätsversammlung
+§ 1. 1 Die Standortfakultätsversammlung setzt sich zusammen aus Zusammender Gesamtheit der ordentlichen und ausserordentlichen Professorin- setzung
+nen und Professoren sowie der Assistenzprofessorinnen und -professoren. Dazu kommen je zwei Delegierte jedes Standes.
+2 Die Leiterin oder der Leiter der Geschäftsstelle sowie die Assistentin oder der Assistent der Standortdekanin oder des Standortdekans nehmen mit beratender Stimme teil.
+
+1. 1. 09 - 63
 
 1
 
-415.441
+415.441 Organisationsreglement der Vetsuisse-Fakultät, Universität Zürich
+Zuständigkeiten
 
-Veterinärmedizinische Fakultät, Organisationsreglement
+§ 2. 1 Der Standortfakultätsversammlung obliegt die Antragstellung zuhanden der Universitätsleitung in folgenden Bereichen:
+a. Schaffung, Umwandlung, Aufhebung und Umbenennung von Lehrstühlen, Instituten und anderen Organisationseinheiten der Standortfakultät, sofern nicht die Berufung, Beförderung und Entlassung von Professorinnen und Professoren betroffen ist,
+b. Entwicklungs- und Finanzplanung der Standortfakultät.
+2 Sie stellt Antrag zuhanden der Erweiterten Universitätsleitung
+auf Genehmigung des Organisationsreglements der Standortfakultät.
+3 Sie ist abschliessend zuständig für die
+a. Wahl der Standortdekanin oder des Standortdekans, der Prodekaninnen und Prodekane sowie der Leiterin oder des Leiters der
+Geschäftsstelle,
+b. Genehmigung der Verteilung der Aufgabenbereiche an die einzelnen Mitglieder des Standortfakultätsvorstandes,
+c. Bewilligung von Gastprofessuren,
+d. Schaffung ständiger und nichtständiger Standortfakultätskommissionen und Genehmigung ihrer Pflichtenhefte,
+e. Wahl der Vertreterinnen und Vertreter der Standortfakultät in die
+Vetsuisse-Fakultätsversammlung. Für die Wahl gelten die diesbezüglichen Bestimmungen des Fakultätsreglements der Vetsuisse-Fakultät, Universitäten Bern und Zürich. In Ergänzung gilt, dass eine
+angemessene Vertretung der Bereiche Präklinik, Paraklinik und
+Klinik zu beachten ist. Ausserdem sind die Mitglieder des Standortfakultätsvorstandes von Amtes wegen in der Vetsuisse-Fakultätsversammlung vertreten,
+f. Wahl der Mitglieder der Standortfakultätskommissionen und ihrer
+Präsidentinnen oder Präsidenten,
+g. Wahl der Delegierten der Standortfakultät in gesamtuniversitäre
+und ausseruniversitäre Gremien,
+h. Genehmigung von Reglementen betreffend die Standortfakultät
+unter Vorbehalt gesamtfakultärer, universitärer oder eidgenössischer Regelungen.
 
-Sie ist abschliessend zuständig für die
-1. Wahl der Dekanin oder des Dekans, der Prodekaninnen und
-Prodekane,
-2. Genehmigung der Verteilung der Aufgabenbereiche an die einzelnen Mitglieder des Fakultätsvorstandes,
-3. Verleihung des Doktortitels und anderer akademischer Grade
-nach Massgabe der Prüfungs- und Promotionsordnungen,
-4. Ausstellung besonderer Prüfungsausweise, insbesondere für Nachdiplomstudien,
-5. Bewilligung von Gastprofessuren,
-6. Schaffung ständiger und nichtständiger Fakultätskommissionen
-und Genehmigung ihrer Pflichtenhefte,
-7. Wahl der Mitglieder der Fakultätskommissionen und ihrer Präsidentinnen oder Präsidenten mit Ausnahme der Berufungskommissionen,
-8. Wahl der Delegierten der Fakultät in gesamtuniversitäre und ausseruniversitäre Gremien,
-9. Genehmigung von Studienplänen oder Wegleitungen,
-10. Regelung der universitären Weiterbildung und den Erlass von
-Studienordnungen,
-11. Genehmigung der Lehrziele,
-12. Genehmigung von Richtlinien und Reglementen unter Vorbehalt
-universitärer oder eidgenössischer Regelungen.
+B. Leitung der Standortfakultät
+Standortdekanin oder
+Standortdekan
 
-2. Abschnitt: Leitung der Fakultät
-Dekanin
-oder Dekan
-
-§ 3. Die Dekanin oder der Dekan leitet die Fakultät und vertritt
-sie gegen aussen.
-Ihr oder ihm obliegt die Antragstellung zuhanden der Universitätsleitung in Bezug auf das Fakultätsbudget, konsolidiert aus den Budgets
-der Institute und weiteren Organisationseinheiten.
-Sie oder er ist insbesondere zuständig für die
-1. Vorbereitung, Einberufung und Leitung von Sitzungen der Fakultätsversammlung,
-2. Aufsicht über die Institute,
-3. Stellungnahme zu den Institutsordnungen vor Antragstellung an
-die Universitätsleitung,
-4. Zuweisung von Ressourcen an die Institute und weiteren Organisationseinheiten,
+§ 3. 1 Die Standortdekanin oder der Standortdekan leitet die
+Standortfakultät und vertritt sie gegen aussen.
 
 2
 
-Veterinärmedizinische Fakultät, Organisationsreglement
+Organisationsreglement der Vetsuisse-Fakultät, Universität Zürich
 
 415.441
 
-5. jährliche Berichterstattung,
-6. Aufsicht über das Lehrangebot zur Erreichung der Lehrziele und
-Vorbereitung des Vorlesungsverzeichnisses für den fakultären
-Bereich,
-7. Erteilung von Lehraufträgen,
-8. Nachwuchsförderung,
-9. Förderung der Gleichstellung der Geschlechter,
-10. Verwaltung der finanziellen Mittel der Fakultät,
-11. Gewährleistung der Beratung der Studierenden in Fragen der
+2 Ihr oder ihm obliegt die Antragstellung zuhanden der Universitätsleitung in Bezug auf das Standortfakultätsbudget, konsolidiert
+aus den Budgets der Standortinstitute und weiteren Standortorganisationseinheiten.
+3 Sie oder er ist insbesondere zuständig für die
+a. Vorbereitung, Einberufung und Leitung von Sitzungen der Standortfakultätsversammlung,
+b. Aufsicht über die Standortinstitute,
+c. Stellungnahme zu den Standortinstitutsordnungen vor Antragstellung an die Universitätsleitung,
+d. Zuweisung von Ressourcen an die Standortinstitute und an weitere
+Standortorganisationseinheiten,
+e. jährliche Berichterstattung,
+f. Aufsicht über das Lehrangebot und Vorbereitung des Vorlesungsverzeichnisses für den standortfakultären Bereich,
+g. Erteilung von Lehraufträgen,
+h. Nachwuchsförderung,
+i. Förderung der Gleichstellung der Geschlechter,
+k. Verwaltung der finanziellen Mittel der Standortfakultät,
+l. Gewährleistung der Beratung der Studierenden in Fragen der
 Studiengestaltung.
-Die Dekanin oder der Dekan nimmt die ihr oder ihm durch andere
-universitäre Erlasse übertragenen Kompetenzen wahr und ist für alle
-Angelegenheiten der Fakultät zuständig, die keinem anderen Organ
-übertragen sind.
-§ 4. Die Dekanin oder der Dekan sowie die Prodekaninnen und Fakultätsvorstand
-Prodekane bilden den Fakultätsvorstand.
-Die Prodekaninnen und Prodekane unterstützen die Dekanin oder
-den Dekan. Die Dekanin oder der Dekan kann sich durch die Prodekaninnen und Prodekane vertreten lassen.
-§ 5. Die Dekanin oder der Dekan wird durch die Fakultätsver- Wahl, Amtssammlung auf eine Amtsdauer von zwei Jahren gewählt. Eine ein- dauer und
-Amtsantritt
-malige Wiederwahl bildet die Regel.
-des FakultätsDie Prodekaninnen und Prodekane werden auf Antrag der Deka- vorstandes
-nin oder des Dekans durch die Fakultätsversammlung auf eine Amtszeit von zwei Jahren gewählt. Wiederwahl ist zulässig.
-Die Dekanin oder der Dekan tritt das Amt jeweils am 1. März an.
-Die Prodekaninnen und Prodekane treten das Amt nach ihrer Wahl in
-der ersten Fakultätssitzung des Sommersemesters an.
-§ 6. Spätestens zwei Semester vor Ablauf der Amtszeit gibt die Ablösung der
-Dekanin oder der Dekan bekannt, ob sie oder er sich für eine Wieder- Dekanin oder
-des Dekans
-wahl zur Verfügung stellt.
-Stellt sich die Dekanin oder der Dekan für die Wiederwahl nicht
-mehr zur Verfügung, ist jedes stimmberechtigte Mitglied der Fakultät
-berechtigt, Kandidatinnen und Kandidaten vorzuschlagen.
-§ 7. Bei vorzeitigem Rücktritt oder dauernder Verhinderung an Ersatzwahl
-der Amtsausübung der Dekanin oder des Dekans hat eine Ersatzwahl der Dekanin
-oder des Dekans
-zu erfolgen.
-vor Ablauf
-der Amtszeit
+4 Die Standortdekanin oder der Standortdekan nimmt die ihr oder
+ihm durch andere gesamtfakultäre oder universitäre Erlasse übertragenen Kompetenzen wahr und ist für alle Angelegenheiten der
+Standortfakultät zuständig, die keinem anderen Organ übertragen sind.
 
-1.10.00 - 30
+§ 4. 1 Die Standortdekanin oder der Standortdekan sowie die StandortProdekaninnen und Prodekane bilden den Standortfakultätsvorstand. fakultätsDie Leiterin oder der Leiter der Geschäftsstelle nimmt mit beratender vorstand
+Stimme an den Sitzungen teil.
+2 Die Prodekaninnen und Prodekane unterstützen die Standortdekanin oder den Standortdekan. Die Standortdekanin oder der
+Standortdekan kann sich durch die Prodekaninnen und Prodekane bei
+Standortfakultätsgeschäften vertreten lassen.
+§ 5. 1 Die Standortdekanin oder der Standortdekan wird durch Wahl, Amtsdie Standortfakultätsversammlung für eine Amtsdauer von zwei Jah- dauer und
+Amtsantritt
+ren gewählt. Wiederwahl ist möglich.
+des Standort2 Die Prodekaninnen und Prodekane werden auf Antrag der fakultätsStandortdekanin oder des Standortdekans durch die Standortfakul- vorstandes
+tätsversammlung für eine Amtszeit von zwei Jahren gewählt. Wiederwahl ist möglich.
+1. 1. 09 - 63
 
 3
 
-415.441
+415.441 Organisationsreglement der Vetsuisse-Fakultät, Universität Zürich
+3 Die Standortdekanin oder der Standortdekan tritt das Amt jeweils
+am 1. August an. Die Prodekaninnen und Prodekane treten das Amt
+nach ihrer Wahl in der ersten Standortfakultätssitzung des Herbstsemesters an.
 
-Veterinärmedizinische Fakultät, Organisationsreglement
+Ablösung
+der Standortdekanin oder
+des Standortdekans
 
-Die Ersatzwahl kann unterbleiben, sofern innert sechs Monaten
-ordentliche Neuwahlen durchzuführen sind. In diesem Fall führt die
-Stellvertreterin oder der Stellvertreter der Dekanin oder des Dekans
-die Geschäfte weiter.
+§ 6. 1 Spätestens zwei Semester vor Ablauf der Amtszeit gibt die
+Standortdekanin oder der Standortdekan bekannt, ob sie oder er sich
+für eine Wiederwahl zur Verfügung stellt.
+2 Stellt sich die Standortdekanin oder der Standortdekan für die
+Wiederwahl nicht mehr zur Verfügung, ist jedes stimmberechtigte Mitglied der Standortfakultät berechtigt, Kandidatinnen und Kandidaten
+vorzuschlagen.
+
+Ersatzwahl
+der Standortdekanin oder
+des Standortdekans
+vor Ablauf
+der Amtszeit
+
+§ 7. 1 Bei vorzeitigem Rücktritt oder dauernder Verhinderung an
+der Amtsausübung der Standortdekanin oder des Standortdekans hat
+eine Ersatzwahl zu erfolgen.
+2 Die Ersatzwahl kann unterbleiben, sofern innert sechs Monaten
+ordentliche Neuwahlen durchzuführen sind. In diesem Fall führt eine
+Prodekanin oder ein Prodekan als Stellvertreterin oder Stellvertreter
+der Standortdekanin oder des Standortdekans die Geschäfte weiter.
+
 Freistellung
 
-§ 8. Während ihrer Amtsdauer werden die Dekanin oder der
-Dekan und die Prodekaninnen und Prodekane in angemessenem
-Rahmen von Verpflichtungen in Forschung, Lehre und Dienstleistungen freigestellt.
-Die Universitätsleitung entscheidet über den Umfang der Freistellung.
+§ 8. 1 Während ihrer Amtsdauer werden die Standortdekanin
+oder der Standortdekan und die Prodekaninnen und Prodekane in
+angemessenem Rahmen von Verpflichtungen in Forschung, Lehre und
+Dienstleistungen freigestellt.
+2 Die Universitätsleitung entscheidet über den Umfang der Freistellung.
 
-Dekanat
+Standortdekanat und
+Geschäftsstelle
 
-§ 9. Der Fakultätsvorstand, das Dekanatssekretariat sowie allfällige Stabsstellen bilden das Dekanat.
-Die Dekanin oder der Dekan leitet das Dekanat.
+§ 9. 1 Der Standortfakultätsvorstand, die Assistentin oder der
+Assistent der Standortdekanin oder des Standortdekans und die Leiterin oder der Leiter der Geschäftsstelle bilden das Standortdekanat.
+2 Die Standortdekanin oder der Standortdekan leitet das Standortdekanat. Die Geschäftsstellenleiterin oder der Geschäftsstellenleiter
+leitet die Geschäftsstelle und unterstützt das Standortdekanat in allen
+betrieblichen und administrativen Belangen.
 
-3. Abschnitt: Kommissionen
+C. Kommissionen
 Ständige und
 nichtständige
-Kommissionen
+Standortfakultätskommissionen
 
-§ 10. Für wichtige Aufgaben werden ständige Kommissionen eingesetzt.
-Zur Erfüllung befristeter besonderer Aufträge können nichtständige Kommissionen eingesetzt werden.
-
-Berufungskommissionen
-
-§ 11. Die Berufungskommissionen sind nichtständige Kommissionen.
-Sie setzen sich aus mindestens sechs Mitgliedern zusammen. Jeder
-Stand entsendet je eine Delegierte oder einen Delegierten.
-In der Regel gehört mindestens ein Mitglied nicht der Universität
-Zürich an.
-
-2. Teil: Verfahrensvorschriften
-1. Abschnitt: Sitzungen
-Ordentliche
-Sitzungen
-
-§ 12. Die Fakultätsversammlung tritt mindestens dreimal im
-Semester zusammen.
-
-Ausserordentliche Sitzungen
-
-§ 13. Eine ausserordentliche Sitzung der Fakultätsversammlung
-findet auf Verlangen der Dekanin oder des Dekans oder auf Begehren
-von mindestens einem Drittel der stimmberechtigten Mitglieder der
-Fakultätsversammlung statt.
+§ 10. 1 Für wichtige Aufgaben können ständige Standortfakultätskommissionen eingesetzt werden.
+2 Zur Erfüllung befristeter besonderer Aufgaben können nichtständige Standortfakultätskommissionen eingesetzt werden.
 
 4
 
-Veterinärmedizinische Fakultät, Organisationsreglement
+Organisationsreglement der Vetsuisse-Fakultät, Universität Zürich
 
 415.441
 
-§ 14. Einladungen und Tagesordnung für die Fakultätsversamm- Einberufung
-lung sind in der Regel sechs Tage vor dem Sitzungsdatum zu versenden.
-§ 15. Die Teilnahme an der Fakultätsversammlung ist für die Anwesenheitspflicht
-Mitglieder Amtspflicht.
-§ 16. Anträge auf Behandlung eines Traktandums in der Fakul- Traktanden
-tätsversammlung sind der Dekanin oder dem Dekan bis spätestens
-vierzehn Tage vor Sitzungsbeginn schriftlich einzureichen.
-Nicht traktandierte Geschäfte können bei Beginn einer Sitzung in
-die Traktandenliste aufgenommen werden, wenn mindestens drei
+2. Teil: Verfahrensvorschriften
+A. Sitzungen
+§ 11. Die Standortfakultätsversammlung tritt mindestens dreimal Ordentliche
+Sitzungen
+im Semester zusammen.
+§ 12. Eine ausserordentliche Sitzung der Standortfakultätsver- Ausserordentsammlung findet auf Verlangen der Standortdekanin oder des Stand- liche Sitzungen
+ortdekans oder auf Begehren von mindestens einem Drittel der stimmberechtigten Mitglieder der Standortfakultätsversammlung statt.
+§ 13. Einladungen und Tagesordnung für die Standortfakultäts- Einberufung
+versammlung sind in der Regel sechs Tage vor dem Sitzungsdatum zu
+versenden.
+§ 14. Die Teilnahme an der Standortfakultätsversammlung ist für Anwesenheitspflicht
+die Mitglieder Amtspflicht.
+§ 15. 1 Anträge auf Behandlung eines Traktandums in der Stand- Traktanden
+ortfakultätsversammlung sind der Standortdekanin oder dem Standortdekan bis spätestens vierzehn Tage vor Sitzungsbeginn schriftlich
+einzureichen.
+2 Nicht traktandierte Geschäfte können bei Beginn einer Sitzung
+in die Traktandenliste aufgenommen werden, wenn mindestens drei
 Viertel der stimmberechtigten Mitglieder anwesend sind und sich
 mindestens drei Viertel der Anwesenden für die Traktandierung aussprechen.
-§ 17. Über die Sitzungen der Fakultätsversammlung wird ein Protokoll
-Protokoll geführt. Es ist an der nächsten Sitzung zur Genehmigung
+§ 16. Über die Sitzungen der Standortfakultätsversammlung wird Protokoll
+ein Protokoll geführt. Es ist an der nächsten Sitzung zur Genehmigung
 vorzulegen.
 
-2. Abschnitt: Abstimmungen und Wahlen
-§ 18. Die Fakultätsversammlung und die Kommissionen sind Anwesenheitsbeschlussfähig, wenn mindestens die Hälfte der stimmberechtigten quorum
-Mitglieder anwesend ist.
-Mit Ausnahme von Wahlgeschäften können ordnungsgemäss angekündigte Geschäfte von einer geringeren Zahl von Mitgliedern behandelt werden, wenn sie von mindestens drei Viertel der anwesenden
-Stimmberechtigten als dringlich anerkannt werden.
-§ 19. Die Fakultätsversammlung und die Kommissionen be- Abstimmungen
-schliessen mit einfacher Mehrheit der abgegebenen Stimmen.
-Bei Beratungen und Beschlussfassung über Prüfungsleistungen
-unter Einschluss der Promotionen und Habilitationen wirken neben
-den Professorinnen und Professoren die Delegierten der Studierenden, der Assistierenden und der Privatdozentinnen und -dozenten nur
-dann mit, wenn sie die entsprechende Prüfung abgelegt haben.
-Die oder der Vorsitzende stimmt mit; bei Stimmengleichheit hat sie
-oder er den Stichentscheid.
-Abstimmungen erfolgen durch Handerheben, wenn nicht ein
-Drittel der anwesenden Mitglieder eine geheime Abstimmung verlangt.
+B. Abstimmungen und Wahlen
+§ 17. 1 Die Standortfakultätsversammlung und die Standortfakul- Anwesenheitstätskommissionen sind beschlussfähig, wenn mindestens die Hälfte der quorum
+stimmberechtigten Mitglieder anwesend ist.
+2 Mit Ausnahme von Wahlgeschäften können ordnungsgemäss
+angekündigte Geschäfte von einer geringeren Zahl von Mitgliedern
+behandelt werden, wenn sie von mindestens drei Viertel der anwesenden Stimmberechtigten als dringlich anerkannt werden.
 
-1.10.00 - 30
+1. 1. 09 - 63
 
 5
 
-415.441
+415.441 Organisationsreglement der Vetsuisse-Fakultät, Universität Zürich
+Abstimmungen
 
-Veterinärmedizinische Fakultät, Organisationsreglement
+§ 18. 1 Die Standortfakultätsversammlung und die Standortfakultätskommissionen beschliessen mit einfacher Mehrheit der abgegebenen Stimmen.
+2 Die Standortdekanin oder der Standortdekan stimmt als Vorsitzende oder Vorsitzender mit; bei Stimmengleichheit hat sie oder er
+den Stichentscheid.
+3 Abstimmungen erfolgen durch Handerheben, wenn nicht ein
+Drittel der anwesenden Mitglieder eine geheime Abstimmung verlangt.
 
-Abstimmungen über die Vorschläge von Berufungs- und Beförderungskommissionen sind geheim.
 Wahlen
 
-§ 20. Eine Wahl bedarf des absoluten Mehrs der abgegebenen
+§ 19. 1 Eine Wahl bedarf des absoluten Mehrs der abgegebenen
 Stimmen.
-Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
+2 Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
 genügt im dritten Wahlgang das relative Mehr der abgegebenen Stimmen.
-Wahlen erfolgen durch Handerheben, wenn nicht ein Drittel der
+3 Wahlen erfolgen durch Handerheben, wenn nicht ein Drittel der
 anwesenden Mitglieder eine geheime Wahl verlangt.
-Die Wahl der Dekanin oder des Dekans und der Prodekaninnen
-und Prodekane ist geheim.
+4 Die Wahl der Standortdekanin oder des Standortdekans und der
+Prodekaninnen und Prodekane ist geheim.
 
-3. Abschnitt: Schweigepflicht, Informationsrecht und Archivierung
+C. Schweigepflicht, Informationsrecht und Archivierung
 Schweigepflicht
 
-§ 21. Die Sitzungen der Fakultätsgremien sowie die Unterlagen
-dazu sind vertraulich.
-Geschäfte über personelle Angelegenheiten unterstehen der vollumfänglichen Schweigepflicht für sämtliche Fakultätsmitglieder.
-Die Mitwirkenden wahren das Amtsgeheimnis. Sie geben insbesondere nicht bekannt, wie andere Teilnehmerinnen und Teilnehmer gestimmt oder Stellung bezogen haben. Sie sind an ihre Schweigepflicht auch nach dem Ausscheiden aus dem Amt gebunden.
+§ 20. 1 Die Sitzungen der Standortfakultätsgremien sowie die
+Unterlagen dazu sind vertraulich.
+2 Geschäfte über personelle Angelegenheiten unterstehen der
+vollumfänglichen Schweigepflicht für sämtliche Standortfakultätsmitglieder.
+3 Die Mitwirkenden wahren das Amtsgeheimnis. Sie geben insbesondere nicht bekannt, wie andere Teilnehmerinnen und Teilnehmer gestimmt oder Stellung bezogen haben. Sie sind an ihre Schweigepflicht auch nach dem Ausscheiden aus dem Amt gebunden.
 
 Informationsrecht
 
-§ 22. Die Delegierten der Stände haben das Recht, die Angehörigen ihres jeweiligen Standes mündlich oder schriftlich über die in
-den Fakultätsgremien zu beratenden Traktanden, gefällten und protokollierten Beschlüsse und deren Begründung zu orientieren. Dabei
-dürfen sie die Stimmenverhältnisse, die wesentlichen Anträge und die
-während der Sitzung vertretenen hauptsächlichen Ansichten, aber
-keine Namen von Votantinnen und Votanten nennen.
-Vorbehalten bleiben Traktanden und Beschlüsse der Fakultätsgremien über Beschränkungen der Information mit Rücksicht auf
-Persönlichkeitsrechte der Betroffenen.
-
-Archivierung
-
-§ 23. Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über Dozierende und Studierende sowie wichtige Korrespondenz während zehn Jahren auf. Anschliessend übergibt
-es die Akten dem Universitätsarchiv.
-
+§ 21. 1 Die Delegierten der Stände haben das Recht, die Angehörigen ihres jeweiligen Standes mündlich oder schriftlich über die in
+den Standortfakultätsgremien zu beratenden Traktanden, gefällten
+und protokollierten Beschlüsse und deren Begründung zu orientieren.
+Dabei dürfen sie die Stimmenverhältnisse, die wesentlichen Anträge
+und die während der Sitzung vertretenen hauptsächlichen Ansichten,
+aber keine Namen von Votantinnen und Votanten nennen.
+2 Vorbehalten bleiben Traktanden und Beschlüsse der Standortfakultätsgremien über Beschränkungen der Information mit Rücksicht auf Persönlichkeitsrechte der Betroffenen.
 6
 
-Veterinärmedizinische Fakultät, Organisationsreglement
+Organisationsreglement der Vetsuisse-Fakultät, Universität Zürich
 
 415.441
 
-3. Teil: Schlussbestimmung
-§ 24. Dieses Reglement tritt am Tag nach der Genehmigung Inkrafttreten
-durch die Erweiterte Universitätsleitung in Kraft2.
+§ 22. Das Dekanat bewahrt die Sitzungsakten der Standortfakul- Archivierung
+tätsgremien, die Dossiers über Dozierende und Studierende sowie
+wichtige Korrespondenz während zehn Jahren auf. Anschliessend
+übergibt es die Akten dem Universitätsarchiv.
+
+3. Teil: Schlussbestimmungen
+§ 23. Das Organisationsreglement der Veterinärmedizinischen Aufhebung bisherigen Rechts
+Fakultät der Universität Zürich vom 24. Juni 1999 wird aufgehoben.
+§ 24. Dieses Reglement tritt am 1. November 2008 in Kraft.
+
+Inkrafttreten
 
 1
-2
 
-OS 56, 268.
-In Kraft seit 27. Oktober 1999.
-
-1.10.00 - 30
+OS 63, 546. Von der Erweiterten Universitätsleitung genehmigt am 9. September 2008.
+2 LS 415.442.
+1. 1. 09 - 63
 
 7
