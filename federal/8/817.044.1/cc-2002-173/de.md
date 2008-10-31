@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS)"
 short: "VSS"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20080401-de-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20081101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.044.1
 
 (Spielzeugverordnung, VSS)
-vom 27. März 2002 (Stand am 1. April 2008)
+vom 27. März 2002 (Stand am 1. November 2008)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 31 Absatz 5 und 43 Absatz 3 der Lebensmittel- und
@@ -147,9 +147,11 @@ Art. 7
 
 Baumusterprüfung und Baumusterprüfungsbescheinigung
 
-1 Auf Grund einer Baumusterprüfung bescheinigt eine Konformitätsbewertungsstel-
+1 Auf
 
-le, dass ein Spielzeugmuster den wesentlichen Sicherheitsanforderungen nach Anhang 2 entspricht.
+Grund einer Baumusterprüfung bescheinigt eine Konformitätsbewertungsstelle, dass ein Spielzeugmuster den wesentlichen Sicherheitsanforderungen nach
+Anhang 2 entspricht.
+
 2 Die Herstellerin oder der Hersteller stellt bei einer Konformitätsbewertungsstelle
 
 den Antrag auf eine Baumusterprüfung. Der Antrag umfasst:
@@ -253,14 +255,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2002 in Kraft.
 
-Übergangsbestimmung der Änderungen vom 15. November 200611
-Spielzeug nach Anhang 2 Ziffer II Ziffer 3 Buchstaben h und i darf noch bis zum
-16. Januar 2007 nach bisherigem Recht hergestellt und eingeführt sowie bis zum
-31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
 8
 9
 10
-11
 
 4
 
@@ -268,13 +265,33 @@ SR 946.51
 Eingefügt durch Ziff. I der V des EDI vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 6585).
 [AS 1995 3427]
-AS 2006 5157
-
-817.044.1
 
 Spielzeugverordnung
 
-Anhang 112
+817.044.1
+
+Übergangsbestimmung der Änderungen vom 15. November 200611
+Spielzeug nach Anhang 2 Ziffer II Ziffer 3 Buchstaben h und i darf noch bis zum
+16. Januar 2007 nach bisherigem Recht hergestellt und eingeführt sowie bis zum
+31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
+
+Übergangsbestimmung zur Änderung vom 7. Oktober 200812
+Magnetspielzeug darf noch bis zum 1. Dezember 2008 nach bisherigem Recht an
+Konsumentinnen und Konsumenten abgegeben werden.
+
+11
+12
+
+AS 2006 5157
+AS 2008 4647
+
+5
+
+817.044.1
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 113
 (Art. 1)
 
 Erzeugnisse, die nicht als Spielzeug im Sinne
@@ -316,7 +333,7 @@ Puzzlespiele mit mehr als 500 Teilen, ohne Vorlage, für Spezialisten;
 
 Druckluftwaffen;
 
-10. Feuerwerkskörper einschliesslich Amorces13;
+10. Feuerwerkskörper einschliesslich Amorces14;
 11. Schleudern und Steinschleudern;
 12. Pfeilspiele, bei denen Pfeile mit Metallspitzen verwendet werden;
 13. Elektroöfen, Bügeleisen und andere funktionelle Erzeugnisse, die mit einer
@@ -332,20 +349,20 @@ und die mit einer Nennspannung von mehr als 24 V betrieben werden;
 20. getreue Nachahmungen echter Schusswaffen;
 21. Modeschmuck für Kinder.
 
-12
 13
+14
+
+6
 
 Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 23. Nov. 2005, in Kraft seit
 1. Jan. 2006 (AS 2005 6585).
 Mit Ausnahme von Zündplättchen, die speziell für Spielzeug bestimmt sind.
 
-5
-
 817.044.1
 
-Lebensmittel und Gebrauchsgegenstände
+Spielzeugverordnung
 
-Anhang 214
+Anhang 215
 (Art. 3 und 7 Abs. 1, 4 und 6)
 
 Wesentliche Sicherheitsanforderungen für Spielzeuge
@@ -382,9 +399,7 @@ Besondere Anforderungen
 1. Physikalische Anforderungen
 a.
 
-14
-
-6
+15
 
 Spielzeug, dessen Teile und Befestigungen müssen die erforderliche mechanische Stärke und gegebenenfalls die erforderliche Festigkeit besitzen, damit
 sie beim Gebrauch keine Verletzungen durch Brechen oder Verbiegen verursachen können.
@@ -395,9 +410,11 @@ von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes
 (AS 2005 3389), II Abs. 2 der V des EDI vom 23. Nov. 2005, (AS 2005 6585) und I der
 V des BAG vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5157).
 
-Spielzeugverordnung
+7
 
 817.044.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
@@ -455,12 +472,14 @@ Die brennbaren Stoffe nach Buchstabe a dürfen keine Brandgefahr für andere im 
 
 b.
 
+8
+
 Spielzeug, das gefährliche Stoffe oder Zubereitungen wie Materialien für
-chemische Experimente, Modellbau, Modellieren, Emaillieren sowie fotografische und ähnliche Arbeiten enthält, darf keine Stoffe oder Zubereitun7
+chemische Experimente, Modellbau, Modellieren, Emaillieren sowie fotografische und ähnliche Arbeiten enthält, darf keine Stoffe oder Zubereitun-
+
+Spielzeugverordnung
 
 817.044.1
-
-Lebensmittel und Gebrauchsgegenstände
 
 gen enthalten, die sich entflammen, wenn die nicht entflammbaren Bestandteile sich verflüchtigt haben.
 c.
@@ -479,9 +498,6 @@ oder
 ein entflammbares oder explosives Dampf-Luft-Gemisch bilden können.
 
 3. Chemische Anforderungen
-
-8
-
 a.
 
 Spielzeug ist so zu gestalten und herzustellen, dass es gesundheitlich unbedenklich ist und keine Körperschäden verursacht, wenn es verschluckt oder
@@ -493,20 +509,21 @@ b.
 Im Umgang mit Spielzeug dürfen täglich höchstens folgende Mengen der
 nachstehend aufgeführten Stoffe biologisch verfügbar sein:
 – 0,2
-μg Antimon;
 – 0,1
-μg Arsen;
 – 25,0
-μg Barium;
 – 0,6
-μg Cadmium;
 – 0,3
-μg Chrom;
 – 0,7
-μg Blei;
 – 0,5
-μg Quecksilber;
 – 5,0
+
+μg Antimon;
+μg Arsen;
+μg Barium;
+μg Cadmium;
+μg Chrom;
+μg Blei;
+μg Quecksilber;
 μg Selen.
 
 c.
@@ -521,36 +538,37 @@ Spielzeug oder Teile von Spielzeug dürfen nicht mehr als 5 mg/kg frei verfügba
 
 e.
 
-...
+…
 
-Spielzeugverordnung
+9
 
 817.044.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 f.
 
 Spielzeug darf keine gefährlichen Stoffe oder Zubereitungen im Sinne von
-Artikel 2 Absatz 2 der Richtlinie 67/548/EWG vom 27. Juni 196715 und von
-Artikel 3 der Richtlinie 1999/45/EG vom 31. Mai 199916 in Mengen enthalten, die für Kinder bei Gebrauch des Spielzeugs gesundheitlich nicht unbedenklich sind. Das BAG kann die Verwendung von grösseren Mengen solcher Stoffe oder Zubereitungen gestatten, wenn dies für das Funktionieren
+Artikel 2 Absatz 2 der Richtlinie 67/548/EWG vom 27. Juni 196716 und von
+Artikel 3 der Richtlinie 1999/45/EG vom 31. Mai 199917 in Mengen enthalten, die für Kinder bei Gebrauch des Spielzeugs gesundheitlich nicht unbedenklich sind. Das BAG kann die Verwendung von grösseren Mengen solcher Stoffe oder Zubereitungen gestatten, wenn dies für das Funktionieren
 eines Spielzeugs unentbehrlich ist. Es befristet die Bewilligungen und veröffentlicht sie im Schweizerischen Handelsamtsblatt.
 
 g.
 
-Die Vorschriften der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 200517 bleiben vorbehalten.
+Die Vorschriften der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai
+200518 bleiben vorbehalten.
 
-h.18 Spielzeug darf nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP19), Dibutylphthalat (DBP20) und Benzylbutylphthalat (BBP21);
-i.22 Spielzeug, das von Kindern in den Mund genommen werden kann, darf nicht
+h.19 Spielzeug darf nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP20), Dibutylphthalat (DBP21) und Benzylbutylphthalat (BBP22);
+i.23 Spielzeug, das von Kindern in den Mund genommen werden kann, darf nicht
 mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester
-enthalten: Di-isononylphthalat (DINP23), Di-isodecylphthalat (DIDP24) und
-Di-n-octylphthalat (DNOP25).
+enthalten: Di-isononylphthalat (DINP24), Di-isodecylphthalat (DIDP25) und
+Di-n-octylphthalat (DNOP26).
 4. Elektrische und thermische Anforderungen
-
-15
 
 16
 
 17
+
 18
 19
 20
@@ -559,6 +577,9 @@ Di-n-octylphthalat (DNOP25).
 23
 24
 25
+26
+
+10
 
 a.
 
@@ -574,9 +595,9 @@ und andere Leiter, durch die Elektrizität in die Spielzeugteile fliessen kann.
 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung
 gefährlicher Stoffe; ABl. Nr. L 196 vom 16. Aug. 1967, S. 1, zuletzt geändert durch die
-Richtlinie 2001/59/EG vom 6. Aug. 2001 (ABl. L 225 vom 21. August 2001, S. 1). Der
-Text dieser Vorschrift kann beim Bundesamt für Gesundheit, 3003 Bern, eingesehen oder
-beim BBL, Verkauf Bundespublikationen, 3003 Bern, bzw. beim Schweizerischen
+Richtlinie 2001/59/EG vom 6. Aug. 2001 (ABl. L 225 vom 21. August 2001, S. 1).
+Der Text dieser Vorschrift kann beim Bundesamt für Gesundheit, 3003 Bern, eingesehen
+oder beim BBL, Verkauf Bundespublikationen, 3003 Bern, bzw. beim Schweizerischen
 Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur,
 bezogen werden.
 Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
@@ -597,11 +618,9 @@ CAS-Nrn. 28553-12-0 und 68515-48-0; Einecs-Nrn. 249-079-5 und 271-090-9
 CAS-Nrn. 26761-40-0 und 68515-49-1; Einecs-Nrn. 247-977-1 und 271-091-4
 CAS-Nr. 117-84-0; Einecs-Nr. 204.214-7
 
-9
+Spielzeugverordnung
 
 817.044.1
-
-Lebensmittel und Gebrauchsgegenstände
 
 c.
 
@@ -609,7 +628,7 @@ Elektrisches Spielzeug ist so herzustellen, dass beim Berühren der unmittelbar 
 
 d.
 
-Im Übrigen gelten die Bestimmungen der Verordnung vom 9. April 199726
+Im Übrigen gelten die Bestimmungen der Verordnung vom 9. April 199727
 über elektrische Niederspannungserzeugnisse.
 
 5. Hygiene
@@ -618,20 +637,21 @@ Ansteckungsgefahren vermieden werden können.
 6. Radioaktivität
 Spielzeug darf keine radioaktiven Nuklide oder Stoffe in einer Form oder in Anteilen enthalten, welche die Gesundheit eines Kindes beeinträchtigen können. Im
 Übrigen gelten die Bestimmungen der Strahlenschutzverordnung vom 22. Juni
-199427.
+199428.
 
-26
 27
-
-10
+28
 
 SR 734.26
 SR 814.501
 
-Spielzeugverordnung
+11
 
 817.044.1
-Anhang 328
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 329
 (Art. 3)
 
 Etikettierung
@@ -676,7 +696,9 @@ Piktogramme ersetzt werden.
 
 2. Spielzeug, das nicht für Kinder unter 36 Monaten bestimmt ist
 
-28
+29
+
+12
 
 a.
 
@@ -691,15 +713,15 @@ der diese Einschränkung begründet, zu ergänzen. Ein solcher Hinweis kann
 auch aus der Gebrauchsanweisung hervorgehen.
 
 Bereinigt gemäss Ziff. II 4 der V des EDI vom 28. Juni 2005 über die Aufhebung und
-Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes (AS 2005 3389) und Ziff. II Abs. 2 der V des EDI vom 23. Nov. 2005, in Kraft
-seit 1. Jan. 2006 (AS 2005 6585).
+Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes (AS 2005 3389), Ziff. II Abs. 2 der V des EDI vom 23. Nov. 2005
+(AS 2005 6585) und Ziff. I der V des BAG vom 7. Okt. 2008, in Kraft seit 1. Nov. 2008
+(AS 2008 4647).
 
-11
+Spielzeugverordnung
 
-817.044.1
 c.
 
-Lebensmittel und Gebrauchsgegenstände
+817.044.1
 
 Buchstabe a gilt nicht für Spielzeug, das auf Grund seiner Funktionen, Abmessungen, Merkmale und Eigenschaften oder aus anderen Gründen offensichtlich nicht für Kinder unter 36 Monaten bestimmt ist.
 
@@ -744,8 +766,6 @@ aufbewahrt werden darf.
 5. Spielzeug, das gefährliche Stoffe oder Zubereitungen enthält
 a.
 
-12
-
 Die Gebrauchsanweisung für Spielzeug, das gefährliche Stoffe oder Zubereitungen enthält und für chemisches Spielzeug (Kästen für chemische Versuche und für Kunststoff-Vergussarbeiten, Miniaturwerkstätten für Keramik-, Email- und fotografische Arbeiten usw.) hat folgende Angaben zu
 enthalten:
 – einen Hinweis auf den gefährlichen Charakter dieser Stoffe;
@@ -755,15 +775,16 @@ Gefahren;
 – Erste-Hilfe-Massnahmen für schwere Unfälle;
 – einen Hinweis, wonach solches Spielzeug ausser Reichweite von
 Kleinkindern aufzubewahren ist.
-
-Spielzeugverordnung
+13
 
 817.044.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
 Auf der Verpackung von chemischem Spielzeug ist zusätzlich zu den nach
-Buchstabe a erforderlichen Angaben folgender Vermerk anzubringen: «Achtung! Nur für Kinder über ... Jahren. Benutzung unter Aufsicht von Erwachsenen». Das Alter ist von der Herstellerin oder vom Hersteller festzusetzen.
+Buchstabe a erforderlichen Angaben folgender Vermerk anzubringen: «Achtung! Nur für Kinder über … Jahren. Benutzung unter Aufsicht von Erwachsenen». Das Alter ist von der Herstellerin oder vom Hersteller festzusetzen.
 
 c.
 
@@ -783,17 +804,47 @@ sind Angaben zur erforderlichen Schutzausrüstung (Schutzhelm, Handschuhe, Knies
 7. Wasserspielzeug
 Wasserspielzeug nach Anhang 2 Ziffer II 1 Buchstabe e ist mit folgender Aufschrift
 zu versehen: «Achtung! Nur im flachen Wasser unter Aufsicht verwenden».
+8. Magnetspielzeug30
+1 Magnetspielzeug ist Spielzeug, das einen oder mehrere Magnete oder einen oder
 
-13
+mehrere magnetische Bestandteile enthält oder aus diesen besteht.
+2 Magnetspielzeug oder Packungen von Magnetspielzeug, das Magnete oder magne-
+
+tische Bestandteile enthält, die für Kinder zugänglich sind (Abs. 5) und aufgrund
+ihrer Form und Grösse verschluckbar sind (Abs. 6), müssen bei der Abgabe an die
+Konsumentinnen und Konsumenten einen Warnhinweis mit folgendem Wortlaut
+aufweisen:
+«Warnung! Dieses Spielzeug enthält Magnete oder magnetische Bestandteile. Magnete, die im menschlichen Körper einander oder einen metallischen Gegenstand
+anziehen, können schwere oder tödliche Verletzungen verursachen. Ziehen Sie sofort
+einen Arzt zu Rate, wenn Magnete verschluckt oder eingeatmet wurden.»
+3 Vom Wortlaut nach Absatz 2 abweichende Warnungen sind zulässig, wenn sie
+
+gleichwertig, leicht verständlich und eindeutig gleichen Inhalts sind.
+4 Der Warnhinweis muss deutlich sichtbar und leicht lesbar sein. Er ist auffällig auf
+
+der Verpackung anzubringen oder am Magnetspielzeug zu befestigen, sodass er an
+der Verkaufsstelle für die Konsumentinnen und Konsumenten sichtbar ist.
+5 Für Kinder zugänglich sind Magnete und magnetische Bestandteile, wenn sie lose
+
+oder unter normalen oder vernünftigerweise vorhersehbaren Bedingungen bei Verwendung durch Kinder vom Spielzeug ablösbar sind, selbst wenn sie ursprünglich
+im Spielzeug eingekapselt, versenkt oder eingefasst sind.
+6 Aufgrund ihrer Form und Grösse verschluckbar sind Magnete und magnetische
+
+Bestandteile, wenn sie vollständig in den Zylinder für kleine Teile gemäss der europäischen Norm EN 71, Teil 1 (s. Anhang 4) passen.
+30
+
+14
+
+Siehe auch die UeB Änd. 7.10.2008 hiervor.
 
 817.044.1
 
-Lebensmittel und Gebrauchsgegenstände
+Spielzeugverordnung
 
-Anhang 429
+Anhang 431
 (Art. 4 und 8a Abs. 2)
 
-Technische Normen für die Sicherheit von Spielzeug30
+Technische Normen für die Sicherheit von Spielzeug32
 Nummer
 
 Titel
@@ -801,35 +852,22 @@ Titel
 Fundstelle
 EG-Amtsblatt
 
-EN 71-1:2005
-Sicherheit von Spielzeug – Teil 1: Mechanische 2007/C 232/11
-mit Änderungen A3:2006 und physikalische Eigenschaften
-und A4:2007 und Korrigen- a), b), c)
-dum AC:2006
-a) In der Norm EN 71-1:2005 werden ausschliess- 2007/C 127/02
-lich die Risiken behandelt, die von (in der Norm
-als «kugelförmige, ovale oder ellipsoide
-Gegenstände» definierten) Kleinbällen ausgehen, die zum Werfen, Schlagen, Treten,
-Fallenlassen oder Aufspringen vorgesehen oder
-bestimmt sind. Für Spielzeug mit Kleinbällen,
-die nicht in der Norm berücksichtigt sind, muss
-eine Baumusterprüfungsbescheinigung ausgestellt werden, bevor es in Verkehr gebracht
-wird.
-b) Tassen-, schalen- oder halbeiförmige zum
-2007/L 85/07
-Trinken vorgesehene Spielzeuge mit annähernd
-kreisrunden, ovalen oder elliptischen Öffnungen, wie Tassen von Spielzeug-Teeservices,
-können die Gesundheit von Kindern gefährden.
-Da diese Spielzeuge nicht unter die Norm fallen, muss für sie eine Baumusterprüfungsbescheinigung vorliegen.
-c) Für Geschossspielzeug mit Saugnäpfen trägt
-2007/L 96/18
-die im Abschnitt 4.17.1 (b) genannte
-Anforderung, nach der die Zugprüfung gemäss
-Abschnitt 8.4.2.3. durchgeführt wird, der von
-diesem Spielzeug ausgehenden Erstickungsgefahr nicht Rechnung.
-EN 71-2:2006
-Sicherheit von Spielzeug – Teil 2: Entflamm2006/C 258/07
-mit Berichtigung AC:2006 barkeit
+EN 71-1:2005+A6:2008
+
+Sicherheit von Spielzeug – Teil 1: Mechanische 2008/C 237/13
+und physikalische Eigenschaften
+a
+)
+a
+) Für Geschossspielzeug mit Saugnäpfen trägt die 2008/C 237/13
+im Abschnitt 7.17.1 (b) genannte Anforderung,
+nach der die Zugprüfung gemäss Abschnitt
+8.4.2.3. durchgeführt wird, der von diesem
+Spielzeug ausgehenden Erstickungsgefahr nicht
+Rechnung.
+EN 71-2:2006+A1:2007
+Sicherheit von Spielzeug – Teil 2: Entflamm2008/C 237/13
+barkeit
 EN 71-3:1994
 Sicherheit von Spielzeug – Teil 3: Migration
 2006/C 258/07
@@ -841,63 +879,43 @@ Sicherheit von Spielzeug – Teil 4: Experimentier- 2007/C 232/11
 mit Änderung A1:1998,
 kästen für chemische und ähnliche Versuche
 A2:2003 und A3:2007
-29
-30
-
-14
-
-Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 23. Nov. 2005 (AS 2005 6585).
-Fassung gemäss Ziff. I der V des BAG vom 7. März 2008 (AS 2008 1183).
-Die Texte dieser Normen, elektrotechnische ausgenommen, können bezogen werden beim
-Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29,
-8400 Winterthur; Telefon: 052 224 54 54, Fax: 052 224 54 74; www.snv.ch. Bezugsquelle für elektrotechnische Normen: Schweizerischer Elektrotechnischer Verein (SEV),
-Normen- und Drucksachenverkauf, Luppmenstrasse 1, 8320 Fehraltdorf;
-Telefon: 044 956 11 65/66, Telefax: 044 956 11 68; www.electrosuisse.ch.
-
-817.044.1
-
-Spielzeugverordnung
-
-Nummer
-
-Titel
-
-Fundstelle
-EG-Amtsblatt
-
 EN 71-5:1993
-
 Sicherheit von Spielzeug – Teil 5: Chemisches
-Spielzeug (Sets), ausgenommen Experimentierkästen
+2005/C 188/02
+Spielzeug (Sets), ausgenommen Experimentiermit Änderung A1:2006
+kästen
+2006/C 258/07
+EN 71-6:1994
 Sicherheit von Spielzeug – Teil 6: Graphisches
+2005/C 188/02
 Symbol zur Kennzeichnung mit einem
 altersgruppenbezogenen Warnhinweis
-Sicherheit von Spielzeug – Teil 7:
-Fingermalfarben – Anforderungen und
-Prüfverfahren
+EN 71-7:2002
+Sicherheit von Spielzeug – Teil 7: Fingermal2005/C 188/02
+farben – Anforderungen und Prüfverfahren
+EN 71-8:2003
 Sicherheit von Spielzeug – Teil 8: Schaukeln,
-Rutschen und ähnliches Aktivitätsspielzeug
+2006/C 258/07
+mit Änderungen A1:2006, Rutschen und ähnliches Aktivitätsspielzeug
+und A2:2005
 für den häuslichen Gebrauch (Innen- und
 Aussenbereich)
-Elektrische Spielzeuge -Sicherheit)
-(IEC 62115 + A1:2004 [modifiziert])
-
-2005/C 188/02
-
-mit Änderung A1:2006
-EN 71-6:1994
-EN 71-7:2002
-EN 71-8:2003
-mit Änderung A1:2006,
-Änderung A2:2005
-EN 62115:2005
-
-2006/C 258/07
-2005/C 188/02
-2005/C 188/02
-2006/C 258/07
 (pendent)
+EN 62115:2005
+Elektrische Spielzeuge -Sicherheit)
 2006/C 56/03
+(IEC 62115 mit Änderung A1:2004 [modifiziert])
+
+31
+32
+
+Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 23. Nov. 2005 (AS 2005 6585).
+Fassung gemäss Ziff. II der V des BAG vom 7. Okt. 2008 (AS 2008 4647 4941).
+Die Texte dieser Normen (ausser elektrotechnische) können bezogen werden beim
+Schweiz. Informationszentrum für technische Regeln (switec), Bürglistr. 29,
+8400 Winterthur; Telefon: 052 224 54 54; www.snv.ch. Bezugsquelle für elektrotechnische Normen: Schweizerischer Elektrotechnischer Verein (SEV), Normen- und
+Drucksachenverkauf, Luppmenstr. 1, 8320 Fehraltdorf; Telefon: 01 956 11 65/66;
+www.electrosuisse.ch.
 
 15
 
