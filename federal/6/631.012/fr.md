@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20081001-fr-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20081101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er octobre 2008)
+du 4 avril 2007 (Etat le 1er novembre 2008)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -782,8 +782,9 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 (RO 2007 4645), du 31 oct. 2007 (RO 2007 5257), du DFF du 17 déc. 2007
 (RO 2008 3), de la DGD du 27 fév. 2008 (RO 2008 687), de la DGD du 29 mai 2008
 (RO 2008 2625), du DFF du 30 juin 2008 (RO 2008 3157), de la DGD du 30 juin 2008,
-(RO 2008 3219), du 28 juillet 2008 (RO 2008 3677), du 29 août 2008 (RO 2008 4147) et
-du 30 sept. 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 4693).
+(RO 2008 3219), du 28 juillet 2008 (RO 2008 3677), du 29 août 2008 (RO 2008 4147),
+du 30 sept. 2008 (RO 2008 4693) et du 29 oct. 2008, en vigueur depuis le 1er nov. 2008
+(RO 2008 5161).
 RS 632.10 annexe
 
 11
@@ -1180,7 +1181,7 @@ exempt
 2.—
 1.85
 —.50
-1.50
+4.50
 
 —.60
 
@@ -1190,7 +1191,7 @@ exempt
 
 6.00
 
-6.—
+8.—
 
 631.012
 
@@ -1262,7 +1263,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-6.—
+6.50
 
 20.—
 20.—
@@ -1519,7 +1520,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-12.—
+15.—
 
 10.—
 10.—
@@ -1654,7 +1655,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-exempt
+—.70
 
 1.85
 
