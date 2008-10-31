@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "320.110"
 title: "Verordnung über die Strafrechtspflege"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67440/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/67441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13145"
 format: "pdf"
 ---
@@ -172,8 +172,8 @@ Strafprozessordnung
 Die Weitergabe von Personendaten an ein Drittsystem im Abrufverfahren
 unterliegt folgenden Voraussetzungen:
 a. das Drittsystem gewährleistet den Datenschutz;
-b. das Drittsystem wurde vom Regierungsrat in die Liste der zulässigen
-Systeme aufgenommen;
+b. die Weitergabe an das Drittsystem wurde von der beauftragten Person
+für Datenschutz vorher geprüft;14
 c. die Einwilligung des Opfers zur Erfassung seiner Personalien liegt vor;
 d. es dürfen nur Straftaten, die sowohl von erheblicher als auch überregionaler Bedeutung sind, erfasst werden;
 e. die Weitergabe der Daten ist zu protokollieren.
@@ -187,7 +187,7 @@ A. Parteien
 Parteien im Strafverfahren sind:
 a. der Angeschuldigte oder Angeklagte;
 b. das Verhöramt in der Untersuchung und die Staatsanwaltschaft im
-gerichtlichen Verfahren;14
+gerichtlichen Verfahren;15
 c. der Geschädigte als Kläger, sei es, dass er
 1. die Bestrafung des Täters ausdrücklich verlangt (Strafkläger),
 2. privatrechtliche Ansprüche aus der strafbaren Handlung geltend
@@ -200,7 +200,7 @@ gesetzlichen Vertreter ausgeübt werden.
 3
 Bei Vernachlässigung von Unterstützungspflichten (Art. 217 StGB) können
 neben dem Verletzten die Sozialhilfe- und Vormundschaftsbehörden
-Strafantrag stellen und die Rechte des Klägers ausüben.15
+Strafantrag stellen und die Rechte des Klägers ausüben.16
 
 Art. 10
 
@@ -218,7 +218,7 @@ a. im Untersuchungsverfahren
 1
 
 Das Verhöramt bestellt dem Angeschuldigten auf Verlangen einen
-amtlichen Verteidiger:16
+amtlichen Verteidiger:17
 a. in wichtigen Fällen, wenn die Sach- oder Rechtslage erhebliche
 Schwierigkeiten bietet;
 b. in jedem Falle, wenn die Untersuchungshaft nach Ablauf von 14 Tagen
@@ -233,10 +233,10 @@ genügt, wird ihm von Amtes wegen ein Verteidiger bestellt.
 3
 
 Das Verhöramt hat den Angeschuldigten auf die Möglichkeit hinzuweisen,
-ein Gesuch um amtliche Verteidigung zu stellen.17
+ein Gesuch um amtliche Verteidigung zu stellen.18
 4
 
-...18
+...19
 
 Strafprozessordnung
 
@@ -253,14 +253,14 @@ selbstgewählten oder amtlichen Verteidiger hat, für das gerichtliche
 Verfahren einen amtlichen Verteidiger bestellen, wenn die Ausfällung einer
 Freiheitsstrafe beantragt wird oder wenn sich der Angeklagte zur Zeit der
 Gerichtsverhandlung in Untersuchungs- oder Sicherheitshaft oder im
-Strafvollzug befindet.19
+Strafvollzug befindet.20
 2
 
 Der Gerichtspräsident muss dem Angeklagten, der nicht bereits verteidigt
 ist, einen amtlichen Verteidiger bestellen, wenn der Staatsanwalt die
 Ausfällung einer Freiheitsstrafe von mindestens 12 Monaten, Einweisung in
 eine Anstalt oder Verwahrung beantragt.
-Art. 1320
+Art. 1321
 
 c. Wahl und Entschädigung
 
@@ -294,7 +294,7 @@ Protokoll die Bestrafung des Täters ausdrücklich verlangt.
 2
 Wird auf eine Strafklage oder das Begehren um Zulassung als Strafkläger
 nicht eingetreten, hat dies das Verhöramt dem Betroffenen mit einer kurzen
-Begründung mitzuteilen.21
+Begründung mitzuteilen.22
 
 Art. 15
 
@@ -319,13 +319,13 @@ die Beweismittel anzugeben und, soweit möglich, einzureichen.
 
 Der Geschädigte ist im Überweisungsbeschluss nochmals auf die
 Möglichkeit der adhäsionsweisen Anhebung einer Zivilklage und deren
-Befristung hinzuweisen.22
+Befristung hinzuweisen.23
 3
 
-Es kann vom Kläger ein Kostenvorschuss verlangt werden.23
+Es kann vom Kläger ein Kostenvorschuss verlangt werden.24
 
 Strafprozessordnung
-Art. 1724
+Art. 1725
 
 320.11
 
@@ -356,8 +356,8 @@ die Bestimmungen der Zivilprozessordnung.
 
 Die Geltendmachung noch nicht beurteilter zivilrechtlicher Forderungen auf
 dem Zivilweg bleibt dem Geschädigten in jedem Falle vorbehalten.
-Art. 17a25
-Art. 1826
+Art. 17a26
+Art. 1827
 
 d. Weiterzug
 
@@ -391,12 +391,12 @@ machen.
 
 Zeigt sich in einem Strafverfahren gegen Erwachsene, dass Kinder oder
 Jugendliche geschädigt oder gefährdet sind, ist hievon der zuständigen
-Vormundschaftsbehörde Mitteilung zu machen.27
+Vormundschaftsbehörde Mitteilung zu machen.28
 3
 Privatpersonen dürfen Aufschlüsse nur erteilt werden, soweit diese im
 Interesse eines Schutz- oder Hilfebedürftigen liegen.
 
-Art. 2028
+Art. 2029
 
 2. An die Öffentlichkeit
 
@@ -435,12 +435,12 @@ dem Zweck der Strafrechtspflege zuwiderläuft.
 2
 
 Der Entscheid über die genannten Voraussetzungen liegt beim Verhöramt
-oder beim Präsidium des urteilenden Gerichtes.29
+oder beim Präsidium des urteilenden Gerichtes.30
 5. Abschnitt:
 
 Art. 22
 
-Folgen des Ausbleibens und Zustellungsbevollmächtigung30
+Folgen des Ausbleibens und Zustellungsbevollmächtigung31
 
 A. Entschuldigtes Ausbleiben
 
@@ -456,10 +456,10 @@ Bleibt ein Vorgeladener unentschuldigt aus, kann er nach Art. 25 des
 Gerichtsorganisationsgesetzes bestraft werden. Überdies kann ihn die
 Behörde polizeilich vorführen lassen und ihm die durch sein Ausbleiben
 verursachten Kosten auferlegen. Vorbehalten sind die Fälle, in denen die
-Verordnung die Folgen unentschuldigten Ausbleibens besonders regelt.31
+Verordnung die Folgen unentschuldigten Ausbleibens besonders regelt.32
 2
 
-...32
+...33
 
 Art. 24
 
@@ -487,7 +487,7 @@ Gründe am rechtzeitigen Erscheinen hinderten.
 
 Die Behörde, welche die Säumnisfolgen aussprach, entscheidet über das
 Gesuch nach ihrem Ermessen.
-Art. 24a33
+Art. 24a34
 
 D. Zustellungsbevollmächtigung
 
@@ -504,8 +504,8 @@ Strafprozessordnung
 
 320.11
 
-6. Abschnitt: Amtssprache34
-Art. 2535
+6. Abschnitt: Amtssprache35
+Art. 2536
 1
 
 A. Amtssprache und Übersetzung
@@ -519,7 +519,7 @@ mächtig sind, so ist ein Dolmetscher beizuziehen. In einfachen oder
 dringenden Fällen kann davon abgesehen werden, wenn der
 Verhandlungsleiter oder der Protokollführer die fremde Sprache genügend
 beherrscht.
-Art. 25a36
+Art. 25a37
 
 B. Bestellung des Dolmetschers
 
@@ -544,11 +544,11 @@ A. Anzeige
 
 1
 Jedermann ist berechtigt, strafbare Handlungen bei der Polizei oder beim
-Verhöramt anzuzeigen.37
+Verhöramt anzuzeigen.38
 2
 
 Der Strafantrag im Sinne des Strafgesetzbuches kann sowohl bei der
-Polizei als auch beim Verhöramt gestellt werden.38
+Polizei als auch beim Verhöramt gestellt werden.39
 3
 
 Behördemitglieder und Beamte sind verpflichtet, Verbrechen und
@@ -566,13 +566,13 @@ Verlangt der Anzeiger, dass sein Name geheimgehalten wird, so sind
 zunächst nur solche Erhebungen zulässig, welche weder die Ehre noch
 andere Rechte der beschuldigten Person beeinträchtigen. Die
 Strafbestimmungen über die falsche Anschuldigung oder die Irreführung der
-Rechtspflege bleiben vorbehalten.39
+Rechtspflege bleiben vorbehalten.40
 6
 
 Dem Anzeiger ist auf Verlangen Auskunft über die Anhandnahme der
 Sache zu erteilen; weitere Rechte stehen ihm in den Strafverfahren nicht zu,
-wenn er nicht als Straf- oder Zivilkläger daran teilnimmt.40
-Art. 26a41
+wenn er nicht als Straf- oder Zivilkläger daran teilnimmt.41
+Art. 26a42
 
 B. Polizeiliches Ermittlungsverfahren
 1. Aufgaben der Polizei
@@ -594,12 +594,12 @@ Strafprozessordnung
 
 anderen leichten Straffällen ermittelt die Polizei selbstständig, erstattet aber
 dem Verhöramt so rasch als möglich schriftlichen Bericht. Bei häuslicher
-Gewalt gilt Art. 85c dieser Verordnung. Das Verhöramt kann die Untersuchung jederzeit an sich ziehen.42
+Gewalt gilt Art. 85c dieser Verordnung. Das Verhöramt kann die Untersuchung jederzeit an sich ziehen.43
 3
 
 In den übrigen Strafsachen informiert die Polizei das Verhöramt
 unverzüglich und handelt nach seinen Weisungen.
-Art. 26b43
+Art. 26b44
 
 2. Polizeiliche Befragungen
 
@@ -625,7 +625,7 @@ b. Akteneinsicht wird nur auf Verfügung des Verhöramtes gewährt.
 
 Die Polizei hat die Geschädigten auf ihre Parteirechte aufmerksam zu
 machen.
-Art. 26c44
+Art. 26c45
 
 3. Polizeiliche Observation
 
@@ -639,14 +639,14 @@ sowie die entsprechenden Daten speichern.
 Ist es zur Abklärung des Sachverhaltes unerlässlich, so können auch
 unbeteiligte Dritte beobachtet werden.
 
-Art. 26d45
+Art. 26d46
 
 4. Rapporterstattung
 
 Über ihre Erhebungen und Massnahmen erstattet die Polizei dem Verhöramt
 so rasch als möglich einen schriftlichen Bericht, wenn Anhaltspunkte für eine
 Straftat vorliegen.
-Art. 2746
+Art. 2747
 
 C. Aufgabe des Verhöramtes, Eröffnung der Untersuchung
 
@@ -678,7 +678,7 @@ Art. 28
 
 320.11
 
-D. Nichteintreten47
+D. Nichteintreten48
 
 1
 
@@ -693,11 +693,11 @@ Der Nichteintretensbeschluss schliesst nicht aus, dass später wegen der
 gleichen Sache ein Strafverfahren eröffnet wird.
 3
 Gegen den Nichteintretensbeschluss kann innert 20 Tagen Beschwerde
-bei der Obergerichtskommission erhoben werden.48
+bei der Obergerichtskommission erhoben werden.49
 
 2. Abschnitt: Das Beweisverfahren
 1. Unterabschnitt: Allgemeines
-Art. 2949
+Art. 2950
 
 A. Zweck des Beweisverfahrens
 
@@ -750,7 +750,7 @@ Wortlaut
 Bei wichtigen Einvernahmen kann das Verhöramt oder das Gericht die
 Aussagen zusätzlich mit Tonband-, Video- oder ähnlichen Geräten
 aufzeichnen; gegebenenfalls ist dies vor der Einvernahme allen
-Anwesenden bekanntzugeben.50
+Anwesenden bekanntzugeben.51
 
 Art. 32
 
@@ -766,7 +766,7 @@ Ergänzungen oder Berichtigungen verlangen.
 Das Verhöramt, allfällige weitere Amtspersonen und die Einvernommenen
 haben das Protokoll zu unterzeichnen. Weigert sich ein Einvernommener,
 das Protokoll zu unterzeichnen, ist die Weigerung und ihre Begründung
-anzumerken.51
+anzumerken.52
 
 Strafprozessordnung
 
@@ -786,8 +786,8 @@ Einvernahmen Akteneinsicht zu gewähren, soweit es der Untersuchungszweck nicht 
 Dem Angeschuldigten, nicht aber dem Verteidiger, darf das Verhöramt die
 Einsicht in ein ärztliches Gutachten vorenthalten, wenn zu befürchten ist,
 dass ihm die Kenntnis des Gutachtens zu erheblichem Nachteil gereichen
-würde.52
-Art. 3453
+würde.53
+Art. 3454
 
 B. Anwesenheit bei Beweisaufnahmen
 
@@ -810,7 +810,7 @@ C. Ergänzungsanträge
 1
 
 Bei Anwesenheit einer Partei bei den Einvernahmen kann diese am
-Schluss Ergänzungsfragen stellen.54
+Schluss Ergänzungsfragen stellen.55
 2
 
 Die Parteien haben im Verlaufe der Untersuchung jederzeit das Recht,
@@ -839,17 +839,17 @@ Zur Klärung von Widersprüchen kann der Angeschuldigte mit dem Kläger
 oder mit Zeugen konfrontiert werden.
 3
 
-Wird der Angeschuldigte gestützt auf das Opferhilfegesetz55 von der
+Wird der Angeschuldigte gestützt auf das Opferhilfegesetz56 von der
 Teilnahme an der Einvernahme des Opfers ausgeschlossen, so ist ihm
 entweder Gelegenheit zu geben, ihr durch Übertragung in einen andern
 Raum zu folgen oder es ist ihm das Befragungsprotokoll zuzustellen. Er
 muss dem Opfer in der Folge Ergänzungsfragen stellen können. Der
 Verteidiger kann an der Einvernahme teilnehmen und die Rechte des
-Angeschuldigten wahrnehmen.56
-Art. 3857
+Angeschuldigten wahrnehmen.57
+Art. 3858
 
 Strafprozessordnung
-Art. 3958
+Art. 3959
 
 320.11
 
@@ -887,13 +887,13 @@ geben.
 2
 Bestreitet der Angeschuldigte die ihm zur Last gelegte Handlung, hält ihm
 das Verhöramt die belastenden Tatsachen vor und fordert ihn auf, die zu
-seiner Entlastung dienenden Tatsachen und Beweismittel anzugeben.59
+seiner Entlastung dienenden Tatsachen und Beweismittel anzugeben.60
 3
 
 Gesteht der Angeschuldigte die ihm zur Last gelegte Handlung, prüft das
 Verhöramt die Glaubhaftigkeit und Vollständigkeit des Geständnisses und
 befragt den Angeschuldigten über die näheren Umstände und die
-Beweggründe seines Handelns.60
+Beweggründe seines Handelns.61
 Art. 41
 
 c. Grundsätze
@@ -902,7 +902,7 @@ c. Grundsätze
 
 Das Verhöramt verhört den Angeschuldigten eingehend über die ihm zur
 Last gelegte Handlung. Bei Übertretungen kann an die Stelle des Verhörs
-das polizeiliche Einvernahmeprotokoll treten.61
+das polizeiliche Einvernahmeprotokoll treten.62
 2
 
 Fragen, in denen eine nicht feststehende Tatsache als bereits erwiesen
@@ -923,11 +923,11 @@ Nach Feststellung der Personalien des Zeugen sowie seiner Beziehungen
 zum Angeschuldigten klärt das Verhöramt den Zeugen über die
 Zeugnispflicht oder über ein allfälliges Zeugnisverweigerungsrecht auf. Die
 Aufklärung über das Zeugnisverweigerungsrecht nach Art. 48 Abs. 3 kann
-auch unmittelbar vor der entsprechenden Fragestellung erfolgen.62
+auch unmittelbar vor der entsprechenden Fragestellung erfolgen.63
 2
 
 Das Verhöramt ermahnt den Zeugen zur Wahrheit und legt ihm die Folgen
-falschen Zeugnisses dar.63
+falschen Zeugnisses dar.64
 3
 
 Bei der Einvernahme über die Sache selbst ist der Zeuge zur Angabe der
@@ -943,7 +943,7 @@ Strafprozessordnung
 
 Das Verhöramt achtet darauf, dass der Zeuge genau unterscheidet
 zwischen dem, was er selber wahrgenommen, und dem, was er von
-anderen erfahren hat.64
+anderen erfahren hat.65
 Art. 43
 
 b. Erhebung über die persönlichen Verhältnisse
@@ -964,23 +964,23 @@ Bestimmungen über die Einvernahme des Angeschuldigten.
 
 Zur Einvernahme von Kindern als Geschädigte oder Auskunftspersonen ist
 ein Inhaber der elterlichen Sorge oder eine andere erwachsene
-Vertrauensperson beizuziehen.65
+Vertrauensperson beizuziehen.66
 3
 Sind Kinder und Jugendliche an Unzuchtdelikten Erwachsener beteiligt,
 sollen sie ohne zwingende Gründe nicht mehr als einmal und nicht vor
 erwachsenen Angeschuldigten oder Zeugen einvernommen werden.
 4
 
-Die Auskunftsperson ist zum Erscheinen verpflichtet.66
+Die Auskunftsperson ist zum Erscheinen verpflichtet.67
 
 5
 
 Sie kann die Aussage ohne Angabe eines Grundes verweigern. Die
 Auskunftsperson ist über das Recht zur Aussageverweigerung zu belehren.
-Sie wird zu wahrheitsgemässer Aussage ermahnt.67
+Sie wird zu wahrheitsgemässer Aussage ermahnt.68
 6
 
-Der Auskunftsperson kann eine Entschädigung ausgerichtet werden.68
+Der Auskunftsperson kann eine Entschädigung ausgerichtet werden.69
 
 Art. 45
 
@@ -988,7 +988,7 @@ b. Erhebung über die persönlichen Verhältnisse
 
 Für die Prüfung der Glaubwürdigkeit von Auskunftspersonen gilt sinngemäss
 die Bestimmung von Art. 43.
-Art. 4669
+Art. 4670
 
 4. Einvernahme des Zivilklägers
 
@@ -1035,13 +1035,13 @@ a. die Verwandten des Angeschuldigten in gerader Linie und ihre
 Ehegatten;
 b. die Geschwister, der Schwager und die Schwägerin, der Ehegatte, auch
 wenn er geschieden ist, der eingetragene Partner oder faktische
-Lebenspartner und der Verlobte des Angeschuldigten;70
+Lebenspartner und der Verlobte des Angeschuldigten;71
 c. die Adoptiveltern und Adoptivkinder, die Pflegeeltern und Pflegekinder
 des Angeschuldigten;
 d. Geistliche, Rechtsanwälte und Notare sowie ihre Hilfspersonen über
 Tatsachen, die ihnen mit Rücksicht auf ihren Beruf anvertraut worden
 sind, wenn nicht die Person, die ihnen das Geheimnis anvertraut hat, sie
-von der Pflicht zur Geheimhaltung entbindet.71
+von der Pflicht zur Geheimhaltung entbindet.72
 2
 
 Ärzte, Apotheker und Hebammen sowie ihre Hilfspersonen sind in
@@ -1057,7 +1057,7 @@ Beziehungen stehende Person der Gefahr strafrechtlicher Verfolgung wegen
 eines Verbrechens oder Vergehens oder der ernstlichen Gefahr eines
 schweren Nachteils, insbesondere für Ehre oder Vermögen, aussetzen
 würde.
-Art. 4972
+Art. 4973
 
 3. Folgen unberechtigter Zeugnisverweigerung
 
@@ -1077,7 +1077,7 @@ B. Auskunftspersonen
 
 Das Verhöramt hat den Kläger und andere Personen, die befangen
 erscheinen oder deren Urteilskraft herabgesetzt ist, statt unter Zeugenpflicht
-als Auskunftspersonen anzuhören.73
+als Auskunftspersonen anzuhören.74
 2
 
 Wer auf Grund bestimmter Anhaltspunkte als Täter oder Teilnehmer einer
@@ -1092,13 +1092,13 @@ Art. 51
 
 C. Augenschein
 
-...74
+...75
 
 2
 
 Sooft die Umstände die Prüfung oder Feststellung eines Sachverhaltes
 durch sinnliche Wahrnehmung an Ort und Stelle notwendig machen, ordnet
-das Verhöramt einen Augenschein an.75
+das Verhöramt einen Augenschein an.76
 3
 Der Augenschein soll sofort nach der Tat oder, wenn dies nicht möglich ist,
 unter tunlichster Wiederherstellung der Verhältnisse zur Zeit der Tat
@@ -1109,7 +1109,7 @@ stattfinden.
 
 5
 Für die Beweisführung ordnet das Verhöramt nötigenfalls die Erstellung der
-erforderlichen Fotografien, Pläne und Zeichnungen durch die Polizei an.76
+erforderlichen Fotografien, Pläne und Zeichnungen durch die Polizei an.77
 
 Strafprozessordnung
 
@@ -1123,7 +1123,7 @@ D. Sachverständige
 1
 Sind zur Feststellung oder zur tatsächlichen Würdigung eines
 Sachverhaltes besondere Fachkenntnisse erforderlich, ernennt das
-Verhöramt einen oder mehrere Sachverständige.77
+Verhöramt einen oder mehrere Sachverständige.78
 2
 
 Jedermann, der auf Grund seiner besonderen Kenntnisse als
@@ -1131,7 +1131,7 @@ Sachverständiger in Frage kommt, hat einen Auftrag anzunehmen und
 pflichtgemäss zu erfüllen. Der Sachverständige kann nötigenfalls gleich
 einem ungehorsamen Zeugen zur Erfüllung des Auftrages angehalten
 werden.
-Art. 5378
+Art. 5379
 
 2. Instruktion
 a. Inhalt
@@ -1161,7 +1161,7 @@ Art. 55
 3. Erstattung des Gutachtens
 
 Der Sachverständige erstattet in der Regel ein schriftliches Gutachten.
-Art. 5679
+Art. 5680
 
 4. Ergänzung des Gutachtens oder Anordnung eines
 Obergutachtens
@@ -1171,7 +1171,7 @@ Tatsachen, die sich durch die Untersuchung als unrichtig herausgestellt
 haben, so kann das Verhöramt von sich aus oder auf Antrag der Parteien
 oder des Richters Ergänzungs- oder Erläuterungsfragen stellen oder ein
 Obergutachten anordnen.
-Art. 5780
+Art. 5781
 
 E. Weitere Beweismittel
 
@@ -1196,11 +1196,11 @@ Strafprozessordnung
 Art. 58
 
 A. Vorladung und Vorführung
-1. Vorladung durch das Verhöramt 81
+1. Vorladung durch das Verhöramt 82
 
 1
 Jedermann ist verpflichtet, einer Vorladung des Verhöramtes Folge zu
-leisten.82
+leisten.83
 2
 
 Die Vorladung erfolgt in der Regel schriftlich und ist von der vorladenden
@@ -1219,7 +1219,7 @@ Die Vorladungen werden durch eingeschriebenen Brief zugestellt.
 Ausnahmsweise können sie durch einen Weibel oder die Polizei zugestellt
 werden. Wenn der Adressat nicht erreichbar ist, wird das Schriftstück einer
 mündigen Person seines Haushaltes mit der Verpflichtung zur Abgabe
-ausgehändigt.83
+ausgehändigt.84
 5
 
 Wer einer Vorladung ohne genügende Entschuldigung keine Folge leistet,
@@ -1228,8 +1228,8 @@ hat die durch sein Ausbleiben verursachten Kosten zu tragen.
 
 Ist der Aufenthalt einer Person, die für das Strafverfahren benötigt wird,
 unbekannt, so kann sie zur Ermittlung ihres Aufenthaltes polizeilich
-ausgeschrieben werden.84
-Art. 58a85
+ausgeschrieben werden.85
+Art. 58a86
 
 2. Polizeiliche Vorladung
 
@@ -1249,11 +1249,11 @@ so ist das Verhöramt zu informieren, welches eine Vorladung oder
 Vorführung anordnen kann.
 Art. 59
 
-3. Vorführung86
+3. Vorführung87
 
 1
 
-Das Verhöramt kann die Vorführung anordnen:87
+Das Verhöramt kann die Vorführung anordnen:88
 a. wenn der Vorgeladene auch einer zweiten Vorladung, in welcher ihm
 diese Massnahme angedroht wurde, ohne genügende Begründung nicht
 Folge geleistet hat;
@@ -1263,7 +1263,7 @@ Vorladung nicht sofort freiwillig Folge geleistet wird.
 
 Der Vorführungsbefehl erfolgt in der Regel schriftlich. Er wird wie ein
 Haftbefehl vollstreckt.
-Art. 6088
+Art. 6089
 
 B. Verhaftung
 1. Zuständige Behörden
@@ -1301,14 +1301,14 @@ werde.
 Aus sicherheitspolizeilichen Gründen kann ein Haftbefehl erlassen werden,
 wenn die Freiheit des Angeschuldigten mit Gefahr für andere verbunden ist,
 insbesondere, wenn eine Fortsetzung der strafbaren Tätigkeit zu befürchten
-ist, sowie zur Sicherung des Strafvollzuges nach der Beurteilung.89
+ist, sowie zur Sicherung des Strafvollzuges nach der Beurteilung.90
 3
 
 Im Protokoll sind die Tatsachen anzugeben, auf die sich der Haftbefehl
 stützt.
 Art. 62
 
-3. Haftbefehl 90
+3. Haftbefehl 91
 
 1
 
@@ -1316,9 +1316,9 @@ Der Haftbefehl erfolgt schriftlich unter Angabe des Verhaftungsgrundes.
 Dem Verhafteten wird eine Ausfertigung des Haftbefehls übergeben.
 2
 
-...91
+...92
 
-Art. 6392
+Art. 6393
 
 4. Ausschreibung
 
@@ -1332,7 +1332,7 @@ Bei schweren Verbrechen kann das Verhöramt für Angaben, die zur
 Ergreifung des Täters führen, eine Belohnung aussetzen.
 Art. 64
 
-5. Vollzug der Verhaftung93
+5. Vollzug der Verhaftung94
 
 1
 
@@ -1345,9 +1345,9 @@ oder wovon während der Haft Missbrauch zu befürchten ist, abzunehmen,
 zu verzeichnen und in amtliche Gewahrsam zu legen.
 3
 
-...94
+...95
 
-Art. 64a95
+Art. 64a96
 
 6. Anhörung durch das Verhöramt
 
@@ -1369,7 +1369,7 @@ zustehenden Rechte zu belehren (richterliche Haftüberprüfung, Haftentlassungsg
 Verteidiger wünsche.
 
 Strafprozessordnung
-Art. 64b96
+Art. 64b97
 
 320.11
 
@@ -1394,7 +1394,7 @@ angeordnet hat, zum persönlichen Erscheinen verpflichten. Die Verhandlung
 ist nicht öffentlich. Der Entscheid des Kantonsgerichtspräsidiums ist
 endgültig.
 
-Art. 64c97
+Art. 64c98
 
 b. Haftentlassungsgesuch
 
@@ -1417,7 +1417,7 @@ Im Fall der Bestätigung der Untersuchungshaft kann das
 Kantonsgerichtspräsidium einen Termin für eine neue Überprüfung festlegen
 oder bestimmen, wann die verhaftete Person frühestens ein neues
 Haftentlassungsgesuch stellen kann.
-Art. 6598
+Art. 6599
 
 8. Rechte des Verhafteten
 a. Benachrichtigung der Angehörigen und des Arbeitgebers
@@ -1427,32 +1427,32 @@ allenfalls auch dessen Arbeitgeber, von der Verhaftung umgehend
 benachrichtigt werden, sofern es nicht berechtigte Interessen des
 Verhafteten oder der Untersuchungszweck verbieten. Geraten Personen, für
 die der Verhaftete zu sorgen hat, in eine bedrängte Lage, ist die zuständige
-Sozialhilfebehörde zu benachrichtigen.99
+Sozialhilfebehörde zu benachrichtigen.100
 Art. 66
 1
 
-b. Verteidigung100
+b. Verteidigung101
 
-...101
+...102
 
 2
 
 Der Verhaftete darf sich unbeaufsichtigt mit seinem Verteidiger
 besprechen. Das Verhöramt kann dies durch Kontrollmassnahmen
-beschränken, wenn es der Untersuchungszweck erfordert.102
+beschränken, wenn es der Untersuchungszweck erfordert.103
 3
 
 Der Verhaftete darf in der Ausübung des Beschwerderechtes nicht
 behindert werden.
 Art. 67
 
-c. Verkehr mit Untersuchungsgefangenen103
+c. Verkehr mit Untersuchungsgefangenen104
 
 1
 Der mündliche Verkehr mit einem Untersuchungsgefangenen ist nur mit
 Bewilligung des Verhöramtes gestattet. Die Besuche finden in Gegenwart
 einer vom Verhöramt bezeichneten Amtsperson statt, wenn nicht das
-Verhöramt freien Verkehr gestattet.104
+Verhöramt freien Verkehr gestattet.105
 
 Strafprozessordnung
 
@@ -1460,7 +1460,7 @@ Strafprozessordnung
 
 2
 
-Das Verhöramt überwacht den schriftlichen Verkehr des Untersuchungsgefangenen.105
+Das Verhöramt überwacht den schriftlichen Verkehr des Untersuchungsgefangenen.106
 3
 
 Besuche der Geistlichen zu Zwecken
@@ -1475,7 +1475,7 @@ sind
 
 ohne
 
-d. Behandlung der Untersuchungsgefangenen106
+d. Behandlung der Untersuchungsgefangenen107
 
 1
 
@@ -1486,8 +1486,8 @@ verpflegen.
 2
 
 Untersuchungen gegen Verhaftete sind mit besonderer Beschleunigung
-durchzuführen.107
-Art. 69108
+durchzuführen.108
+Art. 69109
 
 e. Vorzeitiger Strafantritt, Hospitalisierung
 
@@ -1506,29 +1506,29 @@ Verhafteten nach Anhören eines Arztes in ein Spital oder in eine
 psychiatrische Klinik einweisen.
 Art. 70
 
-f. Dauer, Freilassung gegen Sicherheitsleistung109
+f. Dauer, Freilassung gegen Sicherheitsleistung110
 
 1
 
 Wenn kein Haftgrund mehr besteht, hat das Verhöramt oder das
-zuständige Gerichtspräsidium die Freilassung zu verfügen.110
+zuständige Gerichtspräsidium die Freilassung zu verfügen.111
 2
 Das Verhöramt oder das zuständige Gerichtspräsidium kann den
 Angeschuldigten, der wegen Fluchtgefahr verhaftet worden ist oder zu
 verhaften wäre, gegen Sicherheitsleistung in Freiheit lassen. Sie können
 eine Wegweisung und ein Betretungsverbot im Sinne von Art. 85c ff. dieser
-Verordnung verfügen.111
+Verordnung verfügen.112
 3
 
 Die Dauer der Untersuchungshaft soll die mutmassliche Freiheitsstrafe
 nicht übersteigen.
 4
 
-...112
+...113
 
 Art. 71
 
-g. Verfall der Sicherheitsleistung113
+g. Verfall der Sicherheitsleistung114
 
 1
 
@@ -1540,12 +1540,12 @@ Der sichergestellte Betrag wird bei Verfall zunächst zur Bezahlung der
 Verfahrenskosten, der Geldstrafen sowie der Bussen und schliesslich auf
 Verlangen des Zivilklägers zur Deckung der zugesprochenen oder zur
 Sicherstellung der geltendgemachten Zivilforderung verwendet. Der
-Überschuss fällt in die Staatskasse.114
+Überschuss fällt in die Staatskasse.115
 3
 
 Über den Verfall der Sicherheit entscheidet die Instanz, welche die
 Strafsache selber beurteilt.
-Art. 72115
+Art. 72116
 
 h. Freigabe der Sicherheit
 
@@ -1563,7 +1563,7 @@ Strafsache selber beurteilt hat.
 Art. 73
 
 9. Festnahme ohne Haftbefehl
-a. Vorläufige polizeiliche Festnahme116
+a. Vorläufige polizeiliche Festnahme117
 
 1
 
@@ -1584,10 +1584,10 @@ hinreichende Sicherheit für eine allenfalls zu erwartende Busse leistet.
 3
 
 Die Polizei teilt ihre Massnahme unverzüglich dem Verhöramt mit und holt
-dessen weitere Instruktionen ein.117
+dessen weitere Instruktionen ein.118
 Art. 74
 
-b. Allgemeines Anhalten118
+b. Allgemeines Anhalten119
 
 1
 
@@ -1598,7 +1598,7 @@ Eintreffen der Polizei festzuhalten oder ihn dieser zuzuführen.
 
 Der Staat haftet für den Schaden, den Privatpersonen durch diese Mithilfe
 erleiden.
-Art. 74a119
+Art. 74a120
 
 c. Personenkontrolle
 
@@ -1614,7 +1614,7 @@ verbringen. Nach Abklärung der Personalien und allfälliger Verdachtsgründe
 ist die angehaltene Person entweder zu entlassen oder festzunehmen, wenn
 die Voraussetzungen hiezu erfüllt sind.
 
-Art. 74b120
+Art. 74b121
 
 10. Freies Geleit
 
@@ -1636,7 +1636,7 @@ Bedingungen nicht erfüllt werden. Auf diese Rechtsfolge sind angeschuldigte
 oder verurteilte Personen bei Erteilung des freien Geleits aufmerksam zu
 machen.
 
-Art. 75121
+Art. 75122
 
 C. Mildere Massnahmen
 
@@ -1657,14 +1657,14 @@ vollzogen werden kann, trifft das Verhöramt die geeigneten Sicherungsmassnahmen
 Art. 76
 
 D. Beschlagnahme
-1. Zur Sicherung von Beweisen und der Einziehung122
+1. Zur Sicherung von Beweisen und der Einziehung123
 
 1
 
 Gegenstände und Vermögenswerte, die als Beweismittel von Bedeutung
 sein können, deren Einziehung oder Verfall an den Staat in Frage kommt
 oder die sich jemand durch strafbare Handlung angeeignet hat, sind zu
-beschlagnahmen.123
+beschlagnahmen.124
 2
 
 Der Inhaber einer solchen Sache ist verpflichtet, sie auf Verlangen den
@@ -1677,8 +1677,8 @@ werden.
 
 Die Beschlagnahme von Gegenständen, welche unter das Amts- oder
 Berufsgeheimnis einer nach Art. 48 Abs. 1 Bst. d und Abs. 2 zur
-Zeugnisverweigerung berechtigten Person fallen, ist unzulässig.124
-Art. 76a125
+Zeugnisverweigerung berechtigten Person fallen, ist unzulässig.125
+Art. 76a126
 
 2. Zur Sicherstellung von Kosten, Geldstrafe oder Busse
 
@@ -1691,7 +1691,7 @@ Vermögenswerte beschlagnahmt werden.
 Auf die finanziellen Verhältnisse des Angeschuldigten ist Rücksicht zu
 nehmen.
 
-Art. 77126
+Art. 77127
 
 3. Vorläufige Beschlagnahme
 
@@ -1706,7 +1706,7 @@ entweder die Beschlagnahme oder die Freigabe der Gegenstände verfügt.
 
 Art. 78
 
-4. Durchführung127
+4. Durchführung128
 
 Über die beschlagnahmten oder vorläufig in Verwahrung genommenen
 Gegenstände ist ein genaues Verzeichnis anzulegen. Der bisherige Inhaber
@@ -1714,7 +1714,7 @@ erhält eine Abschrift. Er hat die Vollständigkeit und Richtigkeit des
 Verzeichnisses unterschriftlich zu bestätigen.
 Art. 79
 
-5. Rückgabe von Gegenständen128
+5. Rückgabe von Gegenständen129
 
 1
 
@@ -1729,10 +1729,10 @@ Erheben mehrere Personen Anspruch auf einen zurückzugebenden
 Gegenstand, trifft das Verhöramt die gutscheinende Verfügung und setzt
 den abgewiesenen Ansprechern eine Frist zur zivilrechtlichen Klage an.
 Benützen sie diese nicht, wird der Gegenstand dem durch die Verfügung
-des Verhöramtes bezeichneten Ansprecher ausgehändigt.129
+des Verhöramtes bezeichneten Ansprecher ausgehändigt.130
 
 Strafprozessordnung
-Art. 80130
+Art. 80131
 
 320.11
 
@@ -1762,7 +1762,7 @@ Wenn erhebliche Gefahr im Verzug ist und das Verhöramt nicht rechtzeitig
 erreicht werden kann, darf die Polizei ohne Anordnung des Verhöramtes
 eine Durchsuchung vornehmen. Sie hat dem Verhöramt über deren
 Vornahme und das Ergebnis unverzüglich Bericht zu erstatten.
-Art. 80a131
+Art. 80a132
 
 2. Erkennungsdienstliche Behandlung
 
@@ -1786,7 +1786,7 @@ Die Polizei kann von sich aus Personen erkennungsdienstlich behandeln:
 a. wenn eine Identitätsfeststellung nicht auf andere Weise möglich ist;
 b. die zu einer unbedingten Freiheitsstrafe oder zu einer Massnahme nach
 Art. 59 bis 61 und Art. 64 StGB verurteilt worden sind;
-c. gegen die eine Einreisesperre besteht.132
+c. gegen die eine Einreisesperre besteht.133
 4
 
 Widersetzt sich die betroffene Person der erkennungsdienstlichen
@@ -1819,7 +1819,7 @@ Art. 81
 320.11
 
 3. Hausdurchsuchung
-a. Voraussetzungen133
+a. Voraussetzungen134
 
 Ist es wahrscheinlich, dass sich der Beschuldigte oder Verdächtige in einer
 Wohnung oder andern Räumen verborgen hält oder sich darin
@@ -1837,13 +1837,13 @@ sein.
 2
 
 Wird die Hausdurchsuchung nicht vom Verhöramt geleitet, bedarf der
-Beauftragte eines schriftlichen Befehls.134
+Beauftragte eines schriftlichen Befehls.135
 3
 
 Wenn erhebliche Gefahr im Verzug ist und das Verhöramt nicht rechtzeitig
 erreicht werden kann, darf die Polizei ohne vorgängige Anordnung des
 Verhöramtes eine Hausdurchsuchung vornehmen. Sie hat dem Verhöramt
-über deren Vornahme und das Ergebnis ohne Verzug Bericht zu erstatten.135
+über deren Vornahme und das Ergebnis ohne Verzug Bericht zu erstatten.136
 4
 
 Während der Vornahme der Hausdurchsuchung dürfen die im Haus
@@ -1855,13 +1855,13 @@ ein Protokoll aufzunehmen, das vom Protokollführer zu unterzeichnen ist.
 Art. 83
 
 4. Durchsuchung von Akten
-a. Voraussetzungen136
+a. Voraussetzungen137
 
 1
 
 Das Verhöramt verfügt die Durchsuchung von Akten, wenn begründete
 Vermutung besteht, dass sich darunter Stücke befinden, die der
-Beschlagnahme unterliegen.137
+Beschlagnahme unterliegen.138
 2
 Schriftstücke von Personen, denen zur Wahrung eines Berufsgeheimnisses ein Zeugnisverweigerungsrecht zusteht, dürfen ohne deren Einwilligung
 weder durchsucht noch beschlagnahmt werden.
@@ -1880,12 +1880,12 @@ Gelegenheit zu geben, der Untersuchung beizuwohnen.
 
 Erhebt der Inhaber der beschlagnahmten Akten Beschwerde, so sind sie
 zu versiegeln und zu verwahren, bis entschieden wird, ob sie durchsucht
-werden dürfen oder zurückgegeben werden müssen.138
+werden dürfen oder zurückgegeben werden müssen.139
 3
 
 Zur Durchsuchung kann eine fachkundige Vertrauensperson zugezogen
-werden.139
-Art. 85140
+werden.140
+Art. 85141
 
 F. Überwachung des Post- und Fernmeldeverkehrs,
 Überwachungsgeräte
@@ -1915,11 +1915,11 @@ Strafprozessordnung
 
 320.11
 
-Post- und Fernmeldeverkehrs (BÜPF)141. Für den Einsatz von technischen
+Post- und Fernmeldeverkehrs (BÜPF)142. Für den Einsatz von technischen
 Überwachungsgeräten gilt das BÜPF sinngemäss.
-Art. 85a142
-Art. 85b143
-Art. 85c144
+Art. 85a143
+Art. 85b144
+Art. 85c145
 
 G. Wegweisung und Betretungsverbot bei häuslicher Gewalt
 1. Aufgaben der Polizei
@@ -1941,7 +1941,7 @@ Die Polizei nimmt der weggewiesenen Person die Schlüssel zur Wohnung
 ab. Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände
 des persönlichen Bedarfs mitzunehmen. Sie gibt der Polizei eine
 Zustelladresse an.
-Art. 85d145
+Art. 85d146
 
 2. Aufgaben des Verhöramtes
 
@@ -1970,7 +1970,7 @@ insbesondere über die Möglichkeit zur Anrufung des Kantonsgerichtspräsidiums 
 Erscheinen vormundschaftliche Massnahmen angezeigt, so meldet das
 Verhöramt die Wegweisung unverzüglich der zuständigen Vormundschaftsbehörde oder bei Dringlichkeit der Vormundschaftsbehörde des
 Aufenthaltsorts der betroffenen Person.
-Art. 85e146
+Art. 85e147
 
 3. Verlängerung der Wegweisung
 
@@ -1986,18 +1986,18 @@ Das Kantonsgerichtspräsidium informiert das Verhöramt unverzüglich über
 den Eingang des Gesuchs und teilt den Betroffenen die Verlängerung mit.
 
 Strafprozessordnung
-Art. 86147
+Art. 86148
 
 320.11
 
-H. Andere Zwangsmassnahmen148
+H. Andere Zwangsmassnahmen149
 1. Zuständige Behörde
 
 Zur Anordnung der in den Artikeln 87 bis 90 genannten Zwangsmassnahmen sind die Behörden zuständig, die einen Haftbefehl erlassen können.
 Art. 87
 
 2. Körperliche Untersuchung, Eingriffe und
-psychiatrische Begutachtung149
+psychiatrische Begutachtung150
 
 1
 Der Angeschuldigte kann, soweit es zur Feststellung des Sachverhaltes,
@@ -2005,13 +2005,13 @@ zur Überführung oder zur Überprüfung der Zurechnungs-, Vernehmungsund Verhan
 a. körperlich untersucht werden, namentlich zur Entdeckung von Tatspuren;
 b. körperlichen Eingriffen, namentlich der Entnahme von Blut oder
 Mageninhalt, unterzogen werden;
-c. psychiatrisch begutachtet werden.150
+c. psychiatrisch begutachtet werden.151
 2
 
 Nicht angeschuldigte Personen dürfen nur dann zur Duldung einer
 ärztlichen Untersuchung gezwungen werden, wenn der Beweis eines
 Verbrechens oder Vergehens auf andere Weise nicht erbracht werden kann.
-Art. 88151
+Art. 88152
 
 3. Durchführung
 
@@ -2044,14 +2044,14 @@ werden.
 
 Art. 89
 
-4. Leichenschau, Sektion, Exhumierung152
+4. Leichenschau, Sektion, Exhumierung153
 
 1
 
 Liegen bei Todesfällen oder Leichenfunden Anzeichen für ein strafbares
 Verhalten vor oder ist die Todesursache oder die Identität der Leiche
 unbekannt, so führt das Verhöramt einen Augenschein durch und lässt den
-Leichnam durch einen Arzt untersuchen.153
+Leichnam durch einen Arzt untersuchen.154
 2
 
 Wenn der Untersuchungszweck es erfordert, kann der Leichnam oder ein
@@ -2069,7 +2069,7 @@ Art. 90
 
 320.11
 
-5. Schriftprobe154
+5. Schriftprobe155
 
 1
 
@@ -2083,7 +2083,7 @@ Photokopie und Bescheinigung des Empfanges abzugeben.
 
 4. Abschnitt: Schluss der Untersuchung: Einstellung, Strafbefehl
 oder Überweisung an das Gericht
-Art. 91155
+Art. 91156
 
 A. Abschlussverfahren
 1. Akteneröffnung
@@ -2108,13 +2108,13 @@ der Parteien
 Das Verhöramt teilt den Parteien mit der Akteneröffnung mit, ob es der
 Staatsanwaltschaft die Überweisung an das Gericht beantragen wird oder
 ob bei Beteiligung eines Klägers die Einstellung des Verfahrens beabsichtigt
-ist.156
+ist.157
 2
 Die Parteien sind gehalten, ihre Einwendungen gegen die in Aussicht
 gestellte Erledigung innert der angesetzten Frist geltend zu machen und
 allfällige Anträge auf Beweisergänzung zu stellen.
 
-Art. 93157
+Art. 93158
 
 3. Erledigung
 
@@ -2124,7 +2124,7 @@ eine Einstellungsverfügung, einen Strafbefehl oder beantragt die
 Art. 94
 
 B. Einstellungsverfügung
-1. Voraussetzungen158
+1. Voraussetzungen159
 
 1
 
@@ -2135,12 +2135,12 @@ einem andern Grund freisprechen würde.
 
 Wird Einstellung der Untersuchung ohne Kostenfolge verfügt und war der
 Angeschuldigte in Untersuchungshaft, ist die Verfügung des Verhöramtes
-auf Begehren des Angeschuldigten öffentlich bekannt zu machen.159
+auf Begehren des Angeschuldigten öffentlich bekannt zu machen.160
 Art. 95
 
 2. Inhalt
 
-Die Einstellungsverfügung enthält:160
+Die Einstellungsverfügung enthält:161
 a. den Angeschuldigten;
 b. einen allfälligen Zivil- und Strafkläger;
 c. die dem Angeschuldigten zur Last gelegten Handlungen;
@@ -2152,9 +2152,9 @@ Strafprozessordnung
 
 e. die Gründe der Ablehnung von Parteianträgen auf Ergänzung der
 Untersuchung;
-f. die Aufhebung allfälliger Zwangsmassnahmen;161
-g. den Entscheid über Kosten und Entschädigung.162
-Art. 95a163
+f. die Aufhebung allfälliger Zwangsmassnahmen;162
+g. den Entscheid über Kosten und Entschädigung.163
+Art. 95a164
 
 3. Genehmigung
 
@@ -2163,11 +2163,11 @@ Genehmigung überwiesen. Die Staatsanwaltschaft kann die Akten an das
 Verhöramt zurückweisen und weitere Untersuchungshandlungen anordnen.
 Art. 96
 
-4. Mitteilung164
+4. Mitteilung165
 
 Die Einstellungsverfügung ist dem Angeschuldigten sowie dem Zivil- und
-Strafkläger mitzuteilen.165
-Art. 97166
+Strafkläger mitzuteilen.166
+Art. 97167
 1
 
 5. Wiedereröffnung der Untersuchung
@@ -2179,7 +2179,7 @@ Einer Einstellungsverfügung kommt keine materielle Rechtskraft zu.
 Staatsanwaltschaft, Verhöramt und Gerichtspräsidien können auf ihre
 Einstellungsverfügungen zurückkommen, insbesondere bei Vorliegen neuer
 Beweismittel oder Tatsachen.
-Art. 97a167
+Art. 97a168
 
 6. Vorläufige Einstellung
 
@@ -2198,7 +2198,7 @@ können.
 Vor der Einstellung sind alle Beweise, deren Verlust zu befürchten ist, zu
 erheben.
 
-Art. 98168
+Art. 98169
 
 C. Strafbefehle
 1. Voraussetzung
@@ -2207,7 +2207,7 @@ Erscheint aufgrund der Anzeige und allfälliger vorläufiger Ermittlungen der
 Polizei ein Tatbestand als erfüllt und ist dem Verzeigten Vorhalt gemacht
 worden, kann das Verhöramt im Rahmen seiner Kompetenz einen
 Strafbefehl erlassen.
-Art. 99169
+Art. 99170
 1
 
 2. Inhalt
@@ -2232,13 +2232,13 @@ die Folgen der Unterlassung sowie das Recht auf Akteneinsicht enthalten.
 3
 
 Strafbefehle, mit denen eine vollziehbare Freiheitsstrafe ausgesprochen
-wird, sind in Bezug auf die Strafform näher zu begründen.170
+wird, sind in Bezug auf die Strafform näher zu begründen.171
 Art. 100
 
 3. Zustellung
 
 Der Strafbefehl wird dem Angeschuldigten und nach Rechtskraftbeschreitung einem Zivil- oder Strafkläger zugestellt.
-Art. 101171
+Art. 101172
 
 4. Einsprache
 
@@ -2254,7 +2254,7 @@ Mit der fristgemässen Einsprache verliert der Strafbefehl jede Wirkung.
 
 Die Nachfrist gemäss Art. 45 Abs. 4 des Gerichtsorganisationsgesetzes
 beträgt zehn Tage.
-Art. 102172
+Art. 102173
 
 D. Überweisungsantrag an die Staatsanwaltschaft
 1. Voraussetzungen
@@ -2265,8 +2265,8 @@ a. wenn ein Angeschuldigter einer Straftat hinreichend verdächtigt erscheint
 und keine rechtskräftige Ahndung durch einen Strafbefehl zustande
 gekommen ist;
 b. wenn die Voraussetzungen für Einstellung eines Untersuchungsverfahrens an und für sich gegeben wären, jedoch die Massnahmen
-gemäss Art. 59 StGB angezeigt erscheinen.173
-Art. 103174
+gemäss Art. 59 StGB angezeigt erscheinen.174
+Art. 103175
 
 2. Inhalt
 
@@ -2279,21 +2279,21 @@ der Untersuchung.
 2
 Mit dem Überweisungsantrag ist der Entscheid über Eintritt, Fortdauer oder
 Aufhebung der Beschlagnahme für die Zeit bis zur Anklageerhebung oder
-Einstellung zu verbinden.175
+Einstellung zu verbinden.176
 3
 
 Der Verhörrichter, welcher die Strafuntersuchung führt, legt die Akten
 nötigenfalls einem anderen Verhörrichter vor, welcher über Eintritt,
 Fortdauer oder Aufhebung der Haft für die Zeit bis zur Anklageerhebung
 oder Einstellung befindet. Der Entscheid über die Haft ist Bestandteil des
-Überweisungsantrags.176
-Art. 104177
+Überweisungsantrags.177
+Art. 104178
 
 3. Mitteilung an die Parteien
 
 Vom Überweisungsantrag ist dem Angeschuldigten, seinem Verteidiger und
 dem Kläger Mitteilung zu machen.
-Art. 105178
+Art. 105179
 1
 
 4. Entscheid der Staatsanwaltschaft
@@ -2311,14 +2311,14 @@ Strafprozessordnung
 
 Die Staatsanwaltschaft kann vor ihrem Entscheid eine Ergänzung der
 Untersuchung beantragen.
-Art. 105a179 5. Anklageschrift
+Art. 105a180 5. Anklageschrift
 Die Anklageschrift enthält die Personalien des Angeschuldigten, den
 Sachverhalt mit einer Darstellung des Untersuchungsergebnisses sowie die
 tatsächliche und rechtliche Würdigung, die Nennung der vom Geschädigten
 gestellten Zivilansprüche, die Anträge zu den Strafen, Massnahmen oder
 andern Punkten der gerichtlichen Entscheidung.
-5. Abschnitt: Verfahren bei Ehrverletzungen180
-Art. 105b181 Ausschliesslichkeit der Strafklage
+5. Abschnitt: Verfahren bei Ehrverletzungen181
+Art. 105b182 Ausschliesslichkeit der Strafklage
 1
 Das Verfahren bei Ehrverletzungen geschieht ausschliesslich auf dem
 Wege der Strafklage nach den Vorschriften dieses Abschnitts.
@@ -2326,26 +2326,26 @@ Wege der Strafklage nach den Vorschriften dieses Abschnitts.
 Soweit diesem Abschnitt keine besonderen Regelungen zu entnehmen
 sind, gelten die übrigen Vorschriften dieser Verordnung sinngemäss.
 
-Art. 105c182 Anrufung des Friedensrichteramtes
+Art. 105c183 Anrufung des Friedensrichteramtes
 Bei Ehrverletzungen ist vor Einreichung der Klage der Strafantrag im Sinne
 von Art. 30 ff. StGB mit dem Gesuch um Durchführung des
 Vermittlungsversuches beim Friedensrichteramt am Ort der Begehung
-einzureichen.183
-Art. 105d184 Unbekannte Täterschaft
+einzureichen.184
+Art. 105d185 Unbekannte Täterschaft
 1
 
 Ist der Täter der Ehrverletzung oder die nach Art. 28 StGB presserechtlich
 verantwortliche Person unbekannt, so kann der Verletzte beim Verhöramt
-die Einleitung einer Untersuchung zur Ermittlung des Täters beantragen.185
+die Einleitung einer Untersuchung zur Ermittlung des Täters beantragen.186
 2
 
 Ist der Täter ermittelt, so ist das Verfahren gemäss Art. 105c dieser
 Verordnung einzuleiten.
-Art. 105e186 Vermittlungsversuch
+Art. 105e187 Vermittlungsversuch
 Das Friedensrichteramt führt einen Vermittlungsversuch durch. Das
 Verfahren richtet sich sinngemäss nach den Bestimmungen der
 Zivilprozessordnung.
-Art. 105f187 Klage
+Art. 105f188 Klage
 1
 
 Kommt vor dem Friedensrichteramt keine Einigung zustande, so kann
@@ -2355,14 +2355,14 @@ Klage beim Verhöramt eingereicht werden.
 Wird mit der Klage der Weisungsschein nicht aufgelegt, so fordert das
 Verhöramt den Strafkläger auf, dies innert angemessener Frist nachzuholen,
 mit der Androhung, dass sonst die Klage als nicht eingereicht gelte.
-Art. 105g188 Vergleich
+Art. 105g189 Vergleich
 Das Verhöramt versucht, die Sache durch Vergleich zu erledigen.
 
 Strafprozessordnung
 
 320.11
 
-Art. 105h189 Kostenvorschuss und Kosten
+Art. 105h190 Kostenvorschuss und Kosten
 1
 
 Das Verhöramt fordert den Strafkläger auf, innert bestimmter Frist einen
@@ -2374,7 +2374,7 @@ besondere Gründe eine andere Kostenverlegung rechtfertigen.
 
 III. Titel: Urteilsverfahren
 1. Abschnitt: Vorbereitung der Gerichtsverhandlung
-Art. 106190
+Art. 106191
 
 A. Aufgaben des Gerichtspräsidiums, Aktenzirkulation
 
@@ -2403,7 +2403,7 @@ B. Beweisanordnungen
 1
 
 Soweit es zur Erforschung der Wahrheit notwendig ist, weist das Präsidium
-die Akten zur Ergänzung an das Verhöramt zurück.191
+die Akten zur Ergänzung an das Verhöramt zurück.192
 2
 Im Untersuchungsverfahren abgelehnte Beweisanträge können vor Gericht
 wiederholt werden.
@@ -2414,7 +2414,7 @@ verschuldeter Verspätung dem Antragsteller die durch die Verschiebung
 entstehenden Kosten auferlegen. Bei grobem Verschulden kann es ihn
 zudem mit einer Busse bis zu 200 Franken bestrafen.
 
-Art. 107a192 C. Zweiteilung des Verfahrens (Schuldinterlokut)
+Art. 107a193 C. Zweiteilung des Verfahrens (Schuldinterlokut)
 1
 
 Das Präsidium oder das Gericht kann anordnen, dass über die Feststellung
@@ -2428,7 +2428,7 @@ Der Vorentscheid über die Schuldfrage wird nach deren Beratung eröffnet.
 Er kann erst nach Erlass des ganzen Urteils durch Rechtsmittel
 weitergezogen werden.
 
-Art. 108193
+Art. 108194
 
 Art. 109
 
@@ -2471,7 +2471,7 @@ werden, insbesondere wenn er sich durch einen Anwalt vertreten lässt.
 Lautet die Anklage nur auf Übertretung, ist das Erscheinen vor Gericht
 freigestellt.
 
-Art. 112194
+Art. 112195
 
 4. Der Staatsanwaltschaft
 
@@ -2484,7 +2484,7 @@ Art. 113
 Dem Zivil- oder Strafkläger ist der Gerichtstermin bekanntzugeben. Das
 Erscheinen ist ihm freigestellt. Er ist berechtigt, bis zu Beginn der
 Verhandlung schriftliche Anträge einzureichen.
-Art. 114195
+Art. 114196
 
 E. Einstellungsverfügung
 
@@ -2520,7 +2520,7 @@ Strafprozessordnung
 
 320.11
 
-Art. 116a196 B. Beweiserhebungen
+Art. 116a197 B. Beweiserhebungen
 1. Befragung des Angeklagten
 1
 Der Angeklagte ist zur Person und zur Anklage zu befragen sowie zu den
@@ -2531,7 +2531,7 @@ werden.
 
 Mehrere Angeklagte können getrennt befragt werden.
 
-Art. 116b197 2. Weiteres Beweisverfahren
+Art. 116b198 2. Weiteres Beweisverfahren
 1
 
 Bestehen begründete Zweifel an der Gesetzmässigkeit, Vollständigkeit
@@ -2547,7 +2547,7 @@ Verhöramt zurückweisen, wenn weitere Abklärungen oder Beweisermittlungen gebo
 nicht durchführbar sind.
 Art. 117
 
-3. Einvernahmen198
+3. Einvernahmen199
 
 1
 
@@ -2557,14 +2557,14 @@ werden sie durch den Präsidenten einvernommen.
 
 Richter und Parteien können durch den Präsidenten ergänzende Fragen
 stellen lassen.
-Art. 118199
+Art. 118200
 
 4. Protokoll
 
 Die Aussagen einvernommener Personen sind zu protokollieren.
 Art. 119
 
-5. Augenschein200
+5. Augenschein201
 
 Ein Augenschein kann entweder vom Gesamtgericht oder von einer
 Delegation vorgenommen werden, die mindestens aus zwei Richtern
@@ -2636,7 +2636,7 @@ Beruht der Beweis auf Indizien, hat der Richter zu prüfen, ob sie zur vollen
 kein Widerspruch mit andern ermittelten Umständen ergibt und die
 Übereinstimmung so stark ist, dass die Tat logischerweise nur durch den
 Angeschuldigten begangen worden sein kann.
-Art. 124201
+Art. 124202
 
 B. Rechtliche Beurteilung
 
@@ -2650,7 +2650,7 @@ Beurteilung, welche der Anklageschrift zugrunde liegt, nicht gebunden.
 Eine Verurteilung des Angeklagten aufgrund anderer Strafbestimmungen
 als der in der Anklageschrift angerufenen darf jedoch nur erfolgen, wenn der
 Angeklagte vorher darauf hingewiesen worden ist und die Gelegenheit
-erhalten hat, sich dazu zu äussern.202
+erhalten hat, sich dazu zu äussern.203
 Art. 125
 
 C. Beratung
@@ -2695,7 +2695,7 @@ E. Urteilsspruch
 
 Der Urteilsspruch lautet in der Hauptsache auf Freispruch oder
 Verurteilung und enthält auch den Entscheid über die Nebenpunkte sowie
-einen Hinweis auf die ordentlichen Rechtsmittel.203
+einen Hinweis auf die ordentlichen Rechtsmittel.204
 2
 Er wird entweder unmittelbar nach abgeschlossener Verhandlung mündlich
 eröffnet oder den Parteien ohne Verzug schriftlich mitgeteilt.
@@ -2718,33 +2718,33 @@ b. die Bezeichnung des Angeklagten und des Verteidigers sowie des
 Klägers und seines Vertreters;
 c. die kurze Darstellung des Sachverhaltes;
 d. die Anträge der Parteien;
-e. die Begründung mit tatsächlichen und rechtlichen Erwägungen;204
+e. die Begründung mit tatsächlichen und rechtlichen Erwägungen;205
 f. die angewandten Gesetzesbestimmungen;
 g. den Schuldspruch oder den Freispruch, die Strafe und Massnahmen,
-den Kostenspruch sowie den Entscheid über eine allfällige Zivilforderung;205
+den Kostenspruch sowie den Entscheid über eine allfällige Zivilforderung;206
 h. die eigenhändigen Unterschriften des Gerichtspräsidenten und des
 Gerichtsschreibers nebst dem Amtsstempel.
 2
 Die schriftliche Begründung kann bei erstinstanzlichen Urteilen entfallen,
 wenn keine der Parteien eine solche innert 20 Tagen seit Zustellung des
-Urteilsspruches ausdrücklich verlangt.206
+Urteilsspruches ausdrücklich verlangt.207
 3
 
 Die Umstände, die den bedingten Strafvollzug rechtfertigen oder
-ausschliessen, sind in jedem Fall kurz zu begründen.207
+ausschliessen, sind in jedem Fall kurz zu begründen.208
 4
 
 Urteile, mit denen eine Freiheitsstrafe von mehr als zwei Jahren oder eine
 Massnahme nach Art. 59 bis 61 und Art. 64 StGB ausgesprochen wird, sind
 in jedem Fall zu begründen. Urteile, mit denen eine kürzere Freiheitsstrafe
-ausgesprochen wird, sind in Bezug auf die Strafform näher zu begründen.208
+ausgesprochen wird, sind in Bezug auf die Strafform näher zu begründen.209
 5
 Den Parteien ist mit der Zustellung des erstinstanzlichen Urteilsspruchs
 mitzuteilen, dass das Urteil rechtskräftig wird, wenn nicht innert 20 Tagen
 eine Urteilsbegründung verlangt wird; ausgenommen sind Fälle, in welchen
-das Urteil zwingend zu begründen ist.209
+das Urteil zwingend zu begründen ist.210
 
-Art. 129210
+Art. 129211
 4. Abschnitt: Haftentlassung nach Urteilsspruch
 Art. 130
 
@@ -2805,12 +2805,12 @@ A. Zulässigkeit
 Soweit nicht ein anderes Rechtsmittel gegeben ist, sind Beschwerden
 zulässig:
 a. gegen die Organe der polizeilichen Ermittlung sowie des Verhöramtes
-wegen ungebührlicher Behandlung;211
+wegen ungebührlicher Behandlung;212
 b. gegen die Organe der polizeilichen Ermittlung, das Verhöramt, die
 Staatsanwaltschaft, den amtlichen Verteidiger, die Gerichtspräsidien und
-das Kantonsgericht wegen Ermessensüberschreitung, Rechtsverweigerung, Rechtsverzögerung oder willkürlicher Handlungen;212
+das Kantonsgericht wegen Ermessensüberschreitung, Rechtsverweigerung, Rechtsverzögerung oder willkürlicher Handlungen;213
 c. gegen Einstellungsverfügungen und gegen Entscheide über Kostentragung und Entschädigungsbegehren, die im Zusammenhang mit
-Einstellungsverfügungen und Freisprüchen gefällt werden;213
+Einstellungsverfügungen und Freisprüchen gefällt werden;214
 d. gegen nachträgliche richterliche Verfügungen.
 Art. 135
 1
@@ -2819,7 +2819,7 @@ B. Legitimation
 
 Das Beschwerderecht steht dem Angeschuldigten, dem Straf- oder
 Zivilkläger sowie jedem unmittelbar Betroffenen zu. Gegen Entscheide der
-Gerichtspräsidien steht es auch der Staatsanwaltschaft zu.214
+Gerichtspräsidien steht es auch der Staatsanwaltschaft zu.215
 
 Strafprozessordnung
 
@@ -2838,7 +2838,7 @@ C. Form und Frist
 
 Beschwerden sind innert 20 Tagen seit Kenntnisgabe der Verfügung mit
 schriftlicher Begründung bei der Obergerichtskommission einzureichen.
-Wegen Säumnis kann jederzeit Beschwerde erhoben werden.215
+Wegen Säumnis kann jederzeit Beschwerde erhoben werden.216
 2
 
 Gegen ein Zwangsmittel ist die Beschwerde so lange zulässig, als die
@@ -2912,7 +2912,7 @@ Art. 140
 A. Legitimation und Zulässigkeit
 
 Gegen Strafurteile des Kantonsgerichts oder des Kantonsgerichtspräsidiums
-kann appelliert werden:216
+kann appelliert werden:217
 a. durch den Staatsanwalt und den Angeklagten in jedem Fall;
 b. durch den geschädigten Kläger, sofern sich die Appellation nicht nur auf
 das Strafmass bezieht.
@@ -2923,12 +2923,12 @@ B. Form und Frist
 1
 Die Appellationserklärung ist dem Kantonsgericht innert 20 Tagen seit der
 Zustellung der schriftlichen Urteilsbegründung unter Angabe der
-angefochtenen Punkte schriftlich einzureichen.217
+angefochtenen Punkte schriftlich einzureichen.218
 2
 
 Im Zweifel über den Umfang der Appellation wird angenommen, sie richte
 sich gegen das ganze Urteil, soweit es für den Appellanten ungünstig ist.
-Art. 142218
+Art. 142219
 
 C. Anschlussappellation
 
@@ -2961,7 +2961,7 @@ F. Verfahren
 Soweit dieser Abschnitt keine besonderen Vorschriften enthält, gelten im
 Appellationsverfahren sinngemäss die Bestimmungen des Titels über das
 Urteilsverfahren vor erster Instanz.
-Art. 145a219 2. Form des Appellationsverfahrens
+Art. 145a220 2. Form des Appellationsverfahrens
 1
 Das Obergericht entscheidet über die Appellation in der Regel aufgrund
 einer mündlichen Parteiverhandlung.
@@ -2978,13 +2978,13 @@ Strafprozessordnung
 
 320.11
 
-Art. 145b220 3. Aufgaben des Obergerichtspräsidiums
+Art. 145b221 3. Aufgaben des Obergerichtspräsidiums
 Das Obergerichtspräsidium trifft im weiteren alle zur Durchführung des
 Appellationsverfahrens erforderlichen Anordnungen. Es entscheidet von
 Amtes wegen oder auf Antrag, ob das mündliche oder das schriftliche
 Verfahren stattfinden soll, sowie über die Notwendigkeit eines ergänzenden
 Beweisverfahrens.
-Art. 145c221 4. Schriftliches Verfahren
+Art. 145c222 4. Schriftliches Verfahren
 1
 
 Im schriftlichen Verfahren setzt das Obergerichtspräsidium dem
@@ -2998,14 +2998,14 @@ Säumnisfalle Verzicht auf Gegenbemerkungen angenommen werde.
 
 Art. 146
 
-5. Neue Beweisanträge222
+5. Neue Beweisanträge223
 
 Verlangen die Parteien, dass die Beweisführung von der oberen Instanz
 vervollständigt werde, haben sie ihre Beweisanträge rechtzeitig vor der
 Verhandlung schriftlich und begründet einzureichen. Die Appellationsinstanz
 entscheidet über die Zulassung von Beweisergänzungen nach richterlichem
 Ermessen.
-Art. 147223
+Art. 147224
 
 6. Rückweisungsbeschluss
 
@@ -3021,13 +3021,13 @@ entscheidet das Obergericht mit dem Rückweisungsbeschluss.
 
 Art. 148
 
-7. Parteivorträge224
+7. Parteivorträge225
 
 Vor der Appellationsinstanz hat der Appellant das erste Wort. Jede Partei
 hat das Recht auf einen zweiten Vortrag.
 Art. 149
 
-8. Mitbeurteilung neuer Straftaten225
+8. Mitbeurteilung neuer Straftaten226
 
 Bezieht sich die Appellation auf die Schuldfrage oder das Strafmass und
 werden während der Hängigkeit neue strafbare Handlungen bekannt,
@@ -3068,7 +3068,7 @@ A. Zulässigkeit
 Die Kassationsbeschwerde an die Obergerichtskommission ist zulässig:
 a. gegen Urteile und Beschlüsse der untern Instanzen, soweit nicht die
 Appellation gegeben ist;
-b. ...226
+b. ...227
 2
 
 Die Kassationsbeschwerde kann damit begründet werden:
@@ -3099,7 +3099,7 @@ Abs. 2 massgebenden Eröffnung des Urteilsspruches oder seit der
 Entdeckung des Mangels bei der Kassationsinstanz angemeldet werden.
 Innert 20 Tagen nach Zustellung des motivierten Urteils muss die
 Begründung der Kassationsbeschwerde in dreifacher Ausfertigung beim
-Obergericht eingereicht werden.227
+Obergericht eingereicht werden.228
 2
 
 In der Beschwerdeschrift ist darzulegen, welche Rechtssätze verletzt
@@ -3233,7 +3233,7 @@ Untersuchung an das Verhöramt zurück. Dieses hat eine Untersuchung über
 die Tatsachen zu eröffnen, die eine Abänderung des früheren Urteils
 rechtfertigen könnten. Die Untersuchung wird mit der Überweisung an das
 Gericht, welches das angefochtene Urteil als letzte Instanz gefällt hat,
-abgeschlossen.228
+abgeschlossen.229
 2
 
 Ist das Urteil noch nicht vollzogen, macht die Obergerichtskommission der
@@ -3331,7 +3331,7 @@ Die Kosten der Zuführung eines Untersuchungsgefangenen in die
 Strafanstalt oder in eine Heil- und Pflegeanstalt sowie eines Angeklagten,
 der sich im vorzeitigen Strafvollzug befindet, werden zu den
 Untersuchungskosten geschlagen.
-Art. 172229
+Art. 172230
 
 B. Kostentragung
 1. Durch den Angeschuldigten
@@ -3349,7 +3349,7 @@ Durchführung erschwert hat.
 
 Ein fremdsprachiger Angeschuldigter darf nicht mit Kosten des für ihn
 beigezogenen Übersetzers belastet werden.
-Art. 173230
+Art. 173231
 
 2. Durch den Kläger
 
@@ -3360,19 +3360,19 @@ wenn besondere Umstände es rechtfertigen, insbesondere soweit der
 Strafkläger berechtigten Anlass zur Klage hatte oder wenn der
 Angeschuldigte das Verfahren durch leichtfertiges, unkorrektes oder
 verwerfliches Verhalten veranlasst oder erschwert hat.
-Art. 173a231 3. Durch den Anzeiger
+Art. 173a232 3. Durch den Anzeiger
 Dem Anzeiger können die Kosten ganz oder teilweise überbunden werden,
 wenn er das Verfahren erheblich erschwert oder durch rechtlich
 vorwerfbares oder unkorrektes Verhalten veranlasst hat.
 Art. 174
 
-4. Durch den Staat 232
+4. Durch den Staat 233
 
 Soweit die Kosten nicht dem Angeschuldigten oder dem Kläger überbunden
 werden, sind sie vom Staat zu tragen.
 
 Strafprozessordnung
-Art. 175233
+Art. 175234
 
 320.11
 
@@ -3383,7 +3383,7 @@ sei denn, dass zwischen den Parteien auch die Kostentragung
 vergleichsweise geregelt worden ist.
 Art. 176
 
-6. Im Rechtsmittelverfahren234
+6. Im Rechtsmittelverfahren235
 
 Die Kosten des Rechtsmittelverfahrens können dem, der das Rechtsmittel
 eingelegt hat, überbunden werden:
@@ -3393,7 +3393,7 @@ schuldhaft erst im Rechtsmittelverfahren geschaffen hat;
 c. wenn er das Rechtsmittel zurückgezogen hat.
 Art. 177
 
-7. In besonderen Verhältnissen235
+7. In besonderen Verhältnissen236
 
 1
 
@@ -3419,23 +3419,23 @@ C. Kostenvorschuss
 Der Straf- oder Zivilkläger kann vom Verhöramt oder vom Gericht bei
 Klageeinreichung oder bei der Stellung von Beweisanträgen unter
 Fristansetzung zu einem Kostenvorschuss und zur Sicherheitsleistung für
-eine allfällige Parteientschädigung verpflichtet werden.236
+eine allfällige Parteientschädigung verpflichtet werden.237
 2
 Ausnahmsweise kann auch der Angeschuldigte für von ihm beantragte
-Beweise zur Leistung eines Kostenvorschusses verhalten werden.237
+Beweise zur Leistung eines Kostenvorschusses verhalten werden.238
 3
 Bei Nichtbefolgung der Verfügung wird auf die Klage nicht eingetreten oder
 auf die Durchführung der betreffenden Beweismassnahme verzichtet.
 
 2. Abschnitt: Entschädigung
-Art. 179238
+Art. 179239
 
 A. An den Angeschuldigten
 1. Durch den Kläger
 
 Wird der Kläger nach Art. 173 kostenpflichtig erklärt, so kann er zur
 Bezahlung einer angemessenen Parteientschädigung an den Angeschuldigten verpflichtet werden.
-Art. 179a239 2. Durch den Staat
+Art. 179a240 2. Durch den Staat
 a. Bei Freispruch oder Einstellung
 1
 
@@ -3452,7 +3452,7 @@ Art. 180
 
 320.11
 
-b. Bei ungerechtfertigter Haft 240
+b. Bei ungerechtfertigter Haft 241
 
 1
 
@@ -3467,7 +3467,7 @@ oder die Einstellung beschlossen hat.
 Entschädigungsbegehren sind innert eines Jahres nach rechtskräftiger
 Beendigung des gegen den Ansprecher gerichteten Strafverfahrens mit
 schriftlicher Begründung einzureichen.
-Art. 181241
+Art. 181242
 
 B. Rückerstattungspflicht
 
@@ -3479,11 +3479,11 @@ dem Staat rückerstattungspflichtig.
 
 Über die Rückerstattungspflicht entscheidet die Instanz, die den Freispruch
 oder die Einstellung beschlossen hat.
-Art. 181a242 C. An den Kläger
+Art. 181a243 C. An den Kläger
 Wird der Angeschuldigte nach Art. 172 kostenpflichtig erklärt, so kann er zur
 Bezahlung einer angemessenen Entschädigung an den Kläger verpflichtet
 werden.
-Art. 181b243 D. Im Rechtsmittelverfahren
+Art. 181b244 D. Im Rechtsmittelverfahren
 1
 
 Auf Begehren kann der privaten Partei, die mit ihren Anträgen im
@@ -3495,7 +3495,7 @@ werden.
 Die Art. 179a und Art. 181 sind sinngemäss anwendbar.
 
 VII. Titel: Vollzug
-Art. 182244
+Art. 182245
 
 Art. 183
 
@@ -3505,23 +3505,23 @@ Mitteilung der Strafbefehle und Strafurteile
 
 Alle in Rechtskraft erwachsenen Strafbefehle und Strafurteile, die in das
 Strafregister einzutragen sind oder die eine Bussen- oder Kostenpflicht
-enthalten, sind dem Verhöramt mitzuteilen.245
+enthalten, sind dem Verhöramt mitzuteilen.246
 2
 
 Der Vollzugsbehörde sind rechtskräftige Strafbefehle und Strafurteile
 zuzustellen, sofern eine Freiheitsstrafe oder freiheitsentziehende
 Massnahme zu vollziehen ist.
-Art. 184 bis Art. 192246
-Art. 193247
-Art. 194 bis Art. 196248
-Art. 197249
+Art. 184 bis Art. 192247
+Art. 193248
+Art. 194 bis Art. 196249
+Art. 197250
 
 Strafprozessordnung
 
 320.11
 
 VIII. Titel: Nachträgliche richterliche Verfügungen
-Art. 198250
+Art. 198251
 
 A. Zuständigkeit
 
@@ -3536,7 +3536,7 @@ Strafbefehl zur Anwendung kommen.
 
 Die Rückversetzung des bedingt Entlassenen ordnet das für die
 Beurteilung der neuen Tat zuständige Gericht an. Ist das Verhöramt
-zuständig, so ordnet dieses die Rückversetzung an.251
+zuständig, so ordnet dieses die Rückversetzung an.252
 Art. 199
 
 B. Einleitung des Verfahrens
@@ -3573,11 +3573,11 @@ Verurteilten auferlegt.
 
 Ausgenommen sind die Vorkehrungen im Zusammenhang mit der
 Entfernung des Eintrags im Strafregister gemäss Art. 372 StGB und der
-Erlass der Kosten durch das Gericht im Falle der Rehabilitation.252
-Art. 202a253 F. Verwendungen zugunsten des Geschädigten
+Erlass der Kosten durch das Gericht im Falle der Rehabilitation.253
+Art. 202a254 F. Verwendungen zugunsten des Geschädigten
 Die Bestimmungen über nachträgliche richterliche Verfügungen gelten auch
 für das Verfahren gemäss Art. 73 Abs. 3 des Schweizerischen
-Strafgesetzbuches.254
+Strafgesetzbuches.255
 IX. Titel: Begnadigung
 Art. 203
 
@@ -3601,15 +3601,18 @@ Strafprozessordnung
 2
 
 Das Gesuch hemmt den Vollzug nur, wenn dies das Sicherheits- und
-Gesundheitsdepartement anordnet. Vorbehalten bleibt die Beschwerde an
-den Regierungsrat.255
+Justizdepartement256 anordnet. Vorbehalten bleibt die Beschwerde an den
+Regierungsrat.
 Art. 205
 
 C. Verfahren und Entscheid
 
 1
 
-Der Regierungsrat lässt in allen Fällen vom SicherheitsGesundheitsdepartement die nötigen Erhebungen anstellen.256
+Der Regierungsrat lässt in allen Fällen vom
+Justizdepartement257 die nötigen Erhebungen anstellen.
+
+Sicherheits-
 
 und
 
@@ -3636,7 +3639,7 @@ A. Anwendbares Recht
 Die Bestimmungen des ersten Teiles dieser Verordnung gelangen im
 Jugendstrafverfahren sinngemäss nur Anwendung, soweit dieser Teil nicht
 abweichende Vorschriften enthält.
-Art. 207257
+Art. 207258
 
 B. Geltungsbereich
 
@@ -3653,7 +3656,7 @@ Begehung der strafbaren Handlung.
 2
 Sind strafbare Handlungen vor und nach Zurücklegen des 18. Altersjahres
 begangen worden, ist für Zuständigkeit und Verfahren das Alter zur Zeit der
-Begehung der letzten strafbaren Handlung massgebend.258
+Begehung der letzten strafbaren Handlung massgebend.259
 
 Art. 209
 
@@ -3672,7 +3675,7 @@ Verhandlung über Verfehlungen Jugendlicher sowie die Beurteilung durch
 Behörden und Gerichte, ebenso der Vollzug der Massnahmen und Strafen
 haben vor allem nach erzieherischen Grundsätzen unter Wahrung der
 Diskretion zu erfolgen.
-Art. 210259
+Art. 210260
 
 2. Getrenntes Verfahren
 
@@ -3687,7 +3690,7 @@ getrennt durchzuführen. Lässt sich die Trennung des Verfahrens in der
 Untersuchung aus Gründen einer raschen und zuverlässigen Ermittlung des
 Tatbestandes nicht durchführen, haben Jugendanwaltschaft und Verhöramt
 die Einvernahme gemeinsam durchzuführen.
-Art. 211260
+Art. 211261
 
 3. Ausschluss der Öffentlichkeit
 
@@ -3722,7 +3725,7 @@ Sorgfalt abzuklären.
 2
 
 Untersuchung und Gerichtsverfahren gegen
-besonderer Beschleunigung durchzuführen.261
+besonderer Beschleunigung durchzuführen.262
 
 Jugendliche
 
@@ -3740,7 +3743,7 @@ E. Besondere Räumlichkeiten
 
 Einvernahmen und Verhandlungen mit Jugendlichen haben nach
 Möglichkeit in andern Räumlichkeiten als den von der Strafjustiz
-ordentlicherweise benützten Lokalen stattzufinden.262
+ordentlicherweise benützten Lokalen stattzufinden.263
 Art. 214
 
 F. Einvernahme
@@ -3755,7 +3758,7 @@ abträglich ist.
 Das Zeugnisverweigerungsrecht gemäss Art. 48 Abs. 1 Bst. a bis c besteht
 nicht, soweit die persönlichen Verhältnisse von Jugendlichen abzuklären
 sind, vorbehalten bleibt Art. 44. Der Jugendanwalt soll den gesetzlichen
-Vertreter anhören.263
+Vertreter anhören.264
 Art. 215
 
 G. Protokoll
@@ -3787,7 +3790,7 @@ und den Ergebnissen einer Begutachtung oder Beobachtung ist nach
 Ermessen der Untersuchungsbehörde dem gesetzlichen Vertreter des
 Jugendlichen und gegebenenfalls der zuständigen Vormundschafts- und
 Sozialhilfebehörde Kenntnis zu geben. In diesem Falle haben sie Anspruch
-darauf, von der Untersuchungsbehörde angehört zu werden.264
+darauf, von der Untersuchungsbehörde angehört zu werden.265
 2
 
 Den Eltern ist jedoch vom Strafverfahren erst nach Abschluss der
@@ -3815,19 +3818,19 @@ I. Vorsorgliche Massnahmen
 Jugendliche können, wenn es ihre Interessen erfordern, schon während
 der Dauer eines Ermittlungsverfahrens aus der bisherigen Umgebung
 entfernt und in eine vertrauenswürdige Familie oder ein Erziehungsheim
-untergebracht werden.265
+untergebracht werden.266
 2
 Zur Anordnung dieser Massnahmen ist auf Antrag der Jugendanwaltschaft
-das Jugendgericht zuständig.266
+das Jugendgericht zuständig.267
 3
 Der gesetzliche Vertreter ist anzuhören und die Vormundschaftsbehörde zu
 orientieren.
 
-II. Titel: Verfahren gegen Jugendliche267
+II. Titel: Verfahren gegen Jugendliche268
 1. Abschnitt: Verfahren gegen Kinder
-Art. 220 bis 222268
-2. Abschnitt: Verfahren gegen Jugendliche269
-Art. 223270
+Art. 220 bis 222269
+2. Abschnitt: Verfahren gegen Jugendliche270
+Art. 223271
 1
 
 A. Untersuchung
@@ -3850,7 +3853,7 @@ Regierungsrat regelt den Vollzug der Untersuchungshaft in Ausführungsbestimmung
 Verhaftete sollen während des Tages beschäftigt werden.
 
 Strafprozessordnung
-Art. 224271
+Art. 224272
 
 320.11
 
@@ -3859,7 +3862,7 @@ Art. 224271
 Die Jugendanwaltschaft kann Lehrpersonen, Ärzte und andere geeignete
 Personen mit Erhebungen über das Verhalten, die Erziehung und die
 Lebensverhältnisse des Jugendlichen betrauen.
-Art. 225272
+Art. 225273
 
 3. Akteneinsicht
 
@@ -3880,7 +3883,7 @@ werden.
 
 Die Akten werden während zehn Jahren aufbewahrt.
 
-Art. 226273
+Art. 226274
 
 B. Recht auf Verteidigung
 
@@ -3896,7 +3899,7 @@ b. der Jugendliche oder sein gesetzlicher Vertreter zur Verteidigung
 offensichtlich nicht im Stande sind;
 c. der Jugendliche für mehr als 24 Stunden in Untersuchungshaft
 genommen oder eine vorsorgliche Unterbringung angeordnet wird.
-Art. 227274
+Art. 227275
 
 C. Einstellung des Verfahrens und Mediation
 
@@ -3907,7 +3910,7 @@ Einstellung des Verfahrens.
 2
 
 Der Regierungsrat regelt das Mediationsverfahren im Sinne von Art. 8
-Abs. 3 des Jugendstrafgesetzes275 in Ausführungsbestimmungen.
+Abs. 3 des Jugendstrafgesetzes276 in Ausführungsbestimmungen.
 Art. 228
 1
 
@@ -3932,7 +3935,7 @@ Der Entscheid wird gemäss Gesetz über die Gerichtsorganisation durch den
 Jugendanwalt oder das Jugendgericht gefällt.
 
 Strafprozessordnung
-Art. 230276
+Art. 230277
 
 320.11
 
@@ -3950,7 +3953,7 @@ Art. 231
 Der Entscheid ist schriftlich abzufassen und dem Fehlbaren sowie dem
 gesetzlichen Vertreter unter Hinweis auf die Rechtsmittelfristen mitzuteilen.
 Er ist mit einer schriftlichen Begründung zu versehen:
-a. bei Ausfällung eines Freiheitsentzuges von mindestens 10 Tagen;277
+a. bei Ausfällung eines Freiheitsentzuges von mindestens 10 Tagen;278
 b. bei Anordnung von Massnahmen;
 c. auf Verlangen, insbesondere nach Einreichung der Appellation.
 2
@@ -3965,11 +3968,11 @@ III. Titel: Rechtsmittel
 Art. 232
 1
 
-...278
+...279
 
 2
 
-...279
+...280
 
 A. Appellation
 1. Zulässigkeit
@@ -3977,9 +3980,9 @@ A. Appellation
 3
 Gegen Straf- und Massnahmeentscheide des Jugendgerichtes kann die
 Jugendanwaltschaft, die urteilsfähige betroffene Person oder ein
-gesetzlicher Vertreter beim Obergericht appellieren.280
+gesetzlicher Vertreter beim Obergericht appellieren.281
 
-Art. 233281
+Art. 233282
 
 2. Form und Frist
 
@@ -3994,16 +3997,16 @@ Für Beschwerden, Revision und Kassation gelten die Bestimmungen des
 Gerichtsorganisationsgesetzes sowie sinngemäss die Vorschriften des
 fünften Titels des ersten Teiles dieser Verordnung.
 IV. Titel: Vollzug und Kosten
-Art. 235282
+Art. 235283
 
 Vollzug
 
 Für den Vollzug ist die Verordnung über den Straf- und Massnahmenvollzug
 sowie die Schutzaufsicht (Strafvollzugsverordnung) massgebend.
-Art. 236 bis Art. 239283
+Art. 236 bis Art. 239284
 
 Strafprozessordnung
-Art. 240284
+Art. 240285
 
 320.11
 
@@ -4012,7 +4015,7 @@ Kosten
 Die urteilende Behörde hat zu entscheiden, ob die Kosten des Verfahrens
 ganz oder teilweise vom Fehlbaren oder von den in Art. 276 ff. ZGB
 bezeichneten Personen zu übernehmen sind.
-Art. 241 und Art. 242285
+Art. 241 und Art. 242286
 
 DRITTER TEIL: SCHLUSSBESTIMMUNGEN
 Art. 243
@@ -4025,9 +4028,9 @@ Die Verordnung unterliegt dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.286
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.287
 
-Art. 244287
+Art. 244288
 
 B. Übergangsrecht
 
@@ -4067,7 +4070,6 @@ Wirkung.
 24
 25
 26
-27
 
 LB XIII, 185; geändert durch Nachtrag vom 23. September 1982, in Kraft seit
 1. Oktober 1982 (LB XVIII, 132), die Strafvollzugsverordnung vom 19. Oktober 1989, in
@@ -4083,9 +4085,10 @@ vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1270), Nachtrag 3
 des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB)
 vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249), das Gesetz über
 die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420), und das
-Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit
-1. Januar 2008 (ABl 2007, 1755)
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420), das Einführungsgesetz
+zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008
+(ABl 2007, 1755), und das Gesetz über den Datenschutz (Datenschutzgesetz) vom
+25. Januar 2008, in Kraft seit 1. November 2008 (ABl 2008, 146)
 GDB 101
 GDB 134.1
 SR 311.0
@@ -4098,6 +4101,7 @@ Geändert durch Nachtrag 3 vom 14. Oktober 2005
 Geändert durch Nachtrag vom 23. September 1982
 Fassung gemäss Nachtrag vom 23. September 1982
 Eingefügt durch Nachtrag 3 vom 14. Oktober 2005
+Geändert durch Anhang zum Datenschutzgesetz (Ziff. 4.)
 Geändert durch Nachtrag vom 19. Dezember 1996
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
 Geändert durch Nachtrag vom 19. Dezember 1996
@@ -4110,299 +4114,301 @@ Eingefügt durch Nachtrag vom 19. Dezember 1996
 Fassung gemäss Nachtrag vom 19. Dezember 1996
 Fassung gemäss Nachtrag vom 19. Dezember 1996
 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-Fassung gemäss Nachtrag vom 19. Dezember 1996
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. c.)
 
 Strafprozessordnung
 
-28
+27
 
 320.11
 
 Fassung gemäss Nachtrag vom 19. Dezember 1996
-Geändert durch Nachtrag vom 19. Dezember 1996
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. c.)
+29 Fassung gemäss Nachtrag vom 19. Dezember 1996
 30 Geändert durch Nachtrag vom 19. Dezember 1996
 31 Geändert durch Nachtrag vom 19. Dezember 1996
-32 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-33 Eingefügt durch Nachtrag vom 19. Dezember 1996
-34 Geändert durch Nachtrag vom 19. Dezember 1996
-35 Fassung gemäss Nachtrag vom 19. Dezember 1996
-36 Eingefügt durch Nachtrag vom 19. Dezember 1996
-37 Geändert durch Nachtrag vom 19. Dezember 1996
+32 Geändert durch Nachtrag vom 19. Dezember 1996
+33 Aufgehoben durch Nachtrag vom 19. Dezember 1996
+34 Eingefügt durch Nachtrag vom 19. Dezember 1996
+35 Geändert durch Nachtrag vom 19. Dezember 1996
+36 Fassung gemäss Nachtrag vom 19. Dezember 1996
+37 Eingefügt durch Nachtrag vom 19. Dezember 1996
 38 Geändert durch Nachtrag vom 19. Dezember 1996
-39 Eingefügt durch Nachtrag vom 19. Dezember 1996
+39 Geändert durch Nachtrag vom 19. Dezember 1996
 40 Eingefügt durch Nachtrag vom 19. Dezember 1996
 41 Eingefügt durch Nachtrag vom 19. Dezember 1996
-42 Geändert durch Nachtrag 2 vom 14. Oktober 2005
-43 Eingefügt durch Nachtrag vom 19. Dezember 1996
+42 Eingefügt durch Nachtrag vom 19. Dezember 1996
+43 Geändert durch Nachtrag 2 vom 14. Oktober 2005
 44 Eingefügt durch Nachtrag vom 19. Dezember 1996
 45 Eingefügt durch Nachtrag vom 19. Dezember 1996
-46 Fassung gemäss Nachtrag vom 19. Dezember 1996
-47 Geändert durch Nachtrag vom 19. Dezember 1996
-48 Geändert durch Nachtrag vom 28. November 2002
-49 Fassung gemäss Nachtrag vom 19. Dezember 1996
-50 Eingefügt durch Nachtrag vom 19. Dezember 1996
-51 Geändert durch Nachtrag vom 19. Dezember 1996
+46 Eingefügt durch Nachtrag vom 19. Dezember 1996
+47 Fassung gemäss Nachtrag vom 19. Dezember 1996
+48 Geändert durch Nachtrag vom 19. Dezember 1996
+49 Geändert durch Nachtrag vom 28. November 2002
+50 Fassung gemäss Nachtrag vom 19. Dezember 1996
+51 Eingefügt durch Nachtrag vom 19. Dezember 1996
 52 Geändert durch Nachtrag vom 19. Dezember 1996
-53 Fassung gemäss Nachtrag vom 19. Dezember 1996
-54 Geändert durch Nachtrag vom 19. Dezember 1996
-55 SR 312.5
-56 Eingefügt durch VV zum Opferhilfegesetz vom 28. Januar 1993 (LB XXII, 193)
-57 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-58 Fassung gemäss Nachtrag vom 19. Dezember 1996
-59 Geändert durch Nachtrag vom 19. Dezember 1996
+53 Geändert durch Nachtrag vom 19. Dezember 1996
+54 Fassung gemäss Nachtrag vom 19. Dezember 1996
+55 Geändert durch Nachtrag vom 19. Dezember 1996
+56 SR 312.5
+57 Eingefügt durch VV zum Opferhilfegesetz vom 28. Januar 1993 (LB XXII, 193)
+58 Aufgehoben durch Nachtrag vom 19. Dezember 1996
+59 Fassung gemäss Nachtrag vom 19. Dezember 1996
 60 Geändert durch Nachtrag vom 19. Dezember 1996
 61 Geändert durch Nachtrag vom 19. Dezember 1996
 62 Geändert durch Nachtrag vom 19. Dezember 1996
 63 Geändert durch Nachtrag vom 19. Dezember 1996
 64 Geändert durch Nachtrag vom 19. Dezember 1996
-65 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. d.)
-66 Eingefügt durch Nachtrag vom 19. Dezember 1996
+65 Geändert durch Nachtrag vom 19. Dezember 1996
+66 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. d.)
 67 Eingefügt durch Nachtrag vom 19. Dezember 1996
 68 Eingefügt durch Nachtrag vom 19. Dezember 1996
-69 Fassung gemäss Nachtrag vom 19. Dezember 1996
-70 Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+69 Eingefügt durch Nachtrag vom 19. Dezember 1996
+70 Fassung gemäss Nachtrag vom 19. Dezember 1996
+71 Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
 Ziff. II. 7.)
-71 Geändert durch Nachtrag vom 23. September 1982
-72 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. e.)
-73 Geändert durch Nachtrag vom 19. Dezember 1996
-74 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-75 Geändert durch Nachtrag vom 19. Dezember 1996
+72 Geändert durch Nachtrag vom 23. September 1982
+73 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. e.)
+74 Geändert durch Nachtrag vom 19. Dezember 1996
+75 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 76 Geändert durch Nachtrag vom 19. Dezember 1996
 77 Geändert durch Nachtrag vom 19. Dezember 1996
-78 Fassung gemäss Nachtrag vom 19. Dezember 1996
+78 Geändert durch Nachtrag vom 19. Dezember 1996
 79 Fassung gemäss Nachtrag vom 19. Dezember 1996
 80 Fassung gemäss Nachtrag vom 19. Dezember 1996
-81 Geändert durch Nachtrag vom 19. Dezember 1996
+81 Fassung gemäss Nachtrag vom 19. Dezember 1996
 82 Geändert durch Nachtrag vom 19. Dezember 1996
 83 Geändert durch Nachtrag vom 19. Dezember 1996
-84 Eingefügt durch Nachtrag vom 19. Dezember 1996
+84 Geändert durch Nachtrag vom 19. Dezember 1996
 85 Eingefügt durch Nachtrag vom 19. Dezember 1996
-86 Geändert durch Nachtrag vom 19. Dezember 1996
+86 Eingefügt durch Nachtrag vom 19. Dezember 1996
 87 Geändert durch Nachtrag vom 19. Dezember 1996
-88 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. f.)
-89 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
-90 Geändert durch Nachtrag vom 19. Dezember 1996
-91 Aufgehoben durch Nachtrag vom 28. November 2002
-92 Fassung gemäss Nachtrag vom 19. Dezember 1996
-93 Geändert durch Nachtrag vom 19. Dezember 1996
-94 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-95 Eingefügt durch Nachtrag vom 19. Dezember 1996
+88 Geändert durch Nachtrag vom 19. Dezember 1996
+89 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. f.)
+90 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
+91 Geändert durch Nachtrag vom 19. Dezember 1996
+92 Aufgehoben durch Nachtrag vom 28. November 2002
+93 Fassung gemäss Nachtrag vom 19. Dezember 1996
+94 Geändert durch Nachtrag vom 19. Dezember 1996
+95 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 96 Eingefügt durch Nachtrag vom 19. Dezember 1996
 97 Eingefügt durch Nachtrag vom 19. Dezember 1996
-98 Fassung gemäss Nachtrag vom 19. Dezember 1996
-99 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
-100 Geändert durch Nachtrag vom 19. Dezember 1996
-101 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-29
+98 Eingefügt durch Nachtrag vom 19. Dezember 1996
+99 Fassung gemäss Nachtrag vom 19. Dezember 1996
+100 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
+28
 
 Strafprozessordnung
 
-102
+101
 
 320.11
 
 Geändert durch Nachtrag vom 19. Dezember 1996
-Geändert durch Nachtrag vom 19. Dezember 1996
+Aufgehoben durch Nachtrag vom 19. Dezember 1996
+103 Geändert durch Nachtrag vom 19. Dezember 1996
 104 Geändert durch Nachtrag vom 19. Dezember 1996
 105 Geändert durch Nachtrag vom 19. Dezember 1996
 106 Geändert durch Nachtrag vom 19. Dezember 1996
 107 Geändert durch Nachtrag vom 19. Dezember 1996
-108 Fassung gemäss Nachtrag vom 19. Dezember 1996
-109 Geändert durch Nachtrag vom 19. Dezember 1996
+108 Geändert durch Nachtrag vom 19. Dezember 1996
+109 Fassung gemäss Nachtrag vom 19. Dezember 1996
 110 Geändert durch Nachtrag vom 19. Dezember 1996
-111 Geändert durch Nachtrag 2 vom 14. Oktober 2005
-112 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-113 Geändert durch Nachtrag vom 19. Dezember 1996
-114 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. g.)
-115 Fassung gemäss Nachtrag vom 19. Dezember 1996
-116 Geändert durch Nachtrag vom 19. Dezember 1996
+111 Geändert durch Nachtrag vom 19. Dezember 1996
+112 Geändert durch Nachtrag 2 vom 14. Oktober 2005
+113 Aufgehoben durch Nachtrag vom 19. Dezember 1996
+114 Geändert durch Nachtrag vom 19. Dezember 1996
+115 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. g.)
+116 Fassung gemäss Nachtrag vom 19. Dezember 1996
 117 Geändert durch Nachtrag vom 19. Dezember 1996
 118 Geändert durch Nachtrag vom 19. Dezember 1996
-119 Eingefügt durch Nachtrag vom 19. Dezember 1996
+119 Geändert durch Nachtrag vom 19. Dezember 1996
 120 Eingefügt durch Nachtrag vom 19. Dezember 1996
-121 Fassung gemäss Nachtrag vom 19. Dezember 1996
-122 Geändert durch Nachtrag vom 19. Dezember 1996
+121 Eingefügt durch Nachtrag vom 19. Dezember 1996
+122 Fassung gemäss Nachtrag vom 19. Dezember 1996
 123 Geändert durch Nachtrag vom 19. Dezember 1996
-124 Eingefügt durch Nachtrag vom 19. Dezember 1996
-125 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. h.)
-126 Fassung gemäss Nachtrag vom 19. Dezember 1996
-127 Geändert durch Nachtrag vom 19. Dezember 1996
+124 Geändert durch Nachtrag vom 19. Dezember 1996
+125 Eingefügt durch Nachtrag vom 19. Dezember 1996
+126 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. h.)
+127 Fassung gemäss Nachtrag vom 19. Dezember 1996
 128 Geändert durch Nachtrag vom 19. Dezember 1996
 129 Geändert durch Nachtrag vom 19. Dezember 1996
-130 Fassung gemäss Nachtrag vom 19. Dezember 1996
-131 Eingefügt durch Nachtrag vom 19. Dezember 1996
-132 Fassung von Abs. 3 gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. i.)
-133 Geändert durch Nachtrag vom 19. Dezember 1996
+130 Geändert durch Nachtrag vom 19. Dezember 1996
+131 Fassung gemäss Nachtrag vom 19. Dezember 1996
+132 Eingefügt durch Nachtrag vom 19. Dezember 1996
+133 Fassung von Abs. 3 gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. i.)
 134 Geändert durch Nachtrag vom 19. Dezember 1996
 135 Geändert durch Nachtrag vom 19. Dezember 1996
 136 Geändert durch Nachtrag vom 19. Dezember 1996
 137 Geändert durch Nachtrag vom 19. Dezember 1996
-138 Eingefügt durch Nachtrag vom 19. Dezember 1996
+138 Geändert durch Nachtrag vom 19. Dezember 1996
 139 Eingefügt durch Nachtrag vom 19. Dezember 1996
-140 Fassung gemäss Nachtrag 1 vom 14. Oktober 2005
-141 SR 780.1
-142 Aufgehoben durch Nachtrag 1 vom 14. Oktober 2005
+140 Eingefügt durch Nachtrag vom 19. Dezember 1996
+141 Fassung gemäss Nachtrag 1 vom 14. Oktober 2005
+142 SR 780.1
 143 Aufgehoben durch Nachtrag 1 vom 14. Oktober 2005
-144 Eingefügt durch Nachtrag 2 vom 14. Oktober 2005
+144 Aufgehoben durch Nachtrag 1 vom 14. Oktober 2005
 145 Eingefügt durch Nachtrag 2 vom 14. Oktober 2005
 146 Eingefügt durch Nachtrag 2 vom 14. Oktober 2005
-147 Fassung gemäss Nachtrag vom 23. September 1982
-148 Geändert durch Nachtrag 2 vom 14. Oktober 2005
-149 Geändert durch Nachtrag vom 19. Dezember 1996
-150 Abs. 1 geändert durch Nachtrag vom 19. Dezember 1996
-151 Fassung gemäss Nachtrag vom 19. Dezember 1996
-152 Geändert durch Nachtrag vom 23. September 1982
-153 Geändert durch Nachtrag vom 19. Dezember 1996
-154 Geändert durch Nachtrag vom 23. September 1982
-155 Fassung gemäss Nachtrag vom 19. Dezember 1996
-156 Geändert durch Nachtrag vom 19. Dezember 1996
-157 Fassung gemäss Nachtrag vom 19. Dezember 1996
-158 Geändert durch Nachtrag vom 19. Dezember 1996
+147 Eingefügt durch Nachtrag 2 vom 14. Oktober 2005
+148 Fassung gemäss Nachtrag vom 23. September 1982
+149 Geändert durch Nachtrag 2 vom 14. Oktober 2005
+150 Geändert durch Nachtrag vom 19. Dezember 1996
+151 Abs. 1 geändert durch Nachtrag vom 19. Dezember 1996
+152 Fassung gemäss Nachtrag vom 19. Dezember 1996
+153 Geändert durch Nachtrag vom 23. September 1982
+154 Geändert durch Nachtrag vom 19. Dezember 1996
+155 Geändert durch Nachtrag vom 23. September 1982
+156 Fassung gemäss Nachtrag vom 19. Dezember 1996
+157 Geändert durch Nachtrag vom 19. Dezember 1996
+158 Fassung gemäss Nachtrag vom 19. Dezember 1996
 159 Geändert durch Nachtrag vom 19. Dezember 1996
 160 Geändert durch Nachtrag vom 19. Dezember 1996
 161 Geändert durch Nachtrag vom 19. Dezember 1996
-162 Eingefügt durch Nachtrag vom 19. Dezember 1996
+162 Geändert durch Nachtrag vom 19. Dezember 1996
 163 Eingefügt durch Nachtrag vom 19. Dezember 1996
-164 Geändert durch Nachtrag vom 19. Dezember 1996
-165 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
-166 Fassung gemäss Nachtrag vom 19. Dezember 1996
-167 Eingefügt durch Nachtrag vom 19. Dezember 1996
-168 Fassung gemäss Nachtrag vom 19. Dezember 1996
+164 Eingefügt durch Nachtrag vom 19. Dezember 1996
+165 Geändert durch Nachtrag vom 19. Dezember 1996
+166 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
+167 Fassung gemäss Nachtrag vom 19. Dezember 1996
+168 Eingefügt durch Nachtrag vom 19. Dezember 1996
 169 Fassung gemäss Nachtrag vom 19. Dezember 1996
-170 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. k.)
-171 Fassung gemäss Nachtrag vom 19. Dezember 1996
+170 Fassung gemäss Nachtrag vom 19. Dezember 1996
+171 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. k.)
 172 Fassung gemäss Nachtrag vom 19. Dezember 1996
-173 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. l.)
-174 Fassung gemäss Nachtrag vom 19. Dezember 1996
-175 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. m.)
-176 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. m.)
-103
+173 Fassung gemäss Nachtrag vom 19. Dezember 1996
+174 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. l.)
+175 Fassung gemäss Nachtrag vom 19. Dezember 1996
+102
 
 Strafprozessordnung
 
-177
+176
 
-Fassung gemäss Nachtrag vom 19. Dezember 1996
-Fassung gemäss Nachtrag vom 19. Dezember 1996
-179 Eingefügt durch Nachtrag vom 19. Dezember 1996
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. m.)
+Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. m.)
+178 Fassung gemäss Nachtrag vom 19. Dezember 1996
+179 Fassung gemäss Nachtrag vom 19. Dezember 1996
 180 Eingefügt durch Nachtrag vom 19. Dezember 1996
 181 Eingefügt durch Nachtrag vom 19. Dezember 1996
 182 Eingefügt durch Nachtrag vom 19. Dezember 1996
-183 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. n.)
-184 Eingefügt durch Nachtrag vom 19. Dezember 1996
-185 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. o.)
-186 Eingefügt durch Nachtrag vom 19. Dezember 1996
+183 Eingefügt durch Nachtrag vom 19. Dezember 1996
+184 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. n.)
+185 Eingefügt durch Nachtrag vom 19. Dezember 1996
+186 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. o.)
 187 Eingefügt durch Nachtrag vom 19. Dezember 1996
 188 Eingefügt durch Nachtrag vom 19. Dezember 1996
 189 Eingefügt durch Nachtrag vom 19. Dezember 1996
-190 Fassung gemäss Nachtrag vom 19. Dezember 1996
-191 Geändert durch Nachtrag vom 19. Dezember 1996
-192 Eingefügt durch Nachtrag vom 19. Dezember 1996
-193 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-194 Fassung gemäss Nachtrag vom 19. Dezember 1996
+190 Eingefügt durch Nachtrag vom 19. Dezember 1996
+191 Fassung gemäss Nachtrag vom 19. Dezember 1996
+192 Geändert durch Nachtrag vom 19. Dezember 1996
+193 Eingefügt durch Nachtrag vom 19. Dezember 1996
+194 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 195 Fassung gemäss Nachtrag vom 19. Dezember 1996
-196 Eingefügt durch Nachtrag vom 19. Dezember 1996
+196 Fassung gemäss Nachtrag vom 19. Dezember 1996
 197 Eingefügt durch Nachtrag vom 19. Dezember 1996
-198 Geändert durch Nachtrag vom 19. Dezember 1996
-199 Fassung gemäss Nachtrag vom 19. Dezember 1996
-200 Geändert durch Nachtrag vom 19. Dezember 1996
-201 Fassung gemäss Nachtrag vom 19. Dezember 1996
-202 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
-203 Geändert durch Nachtrag vom 19. Dezember 1996
+198 Eingefügt durch Nachtrag vom 19. Dezember 1996
+199 Geändert durch Nachtrag vom 19. Dezember 1996
+200 Fassung gemäss Nachtrag vom 19. Dezember 1996
+201 Geändert durch Nachtrag vom 19. Dezember 1996
+202 Fassung gemäss Nachtrag vom 19. Dezember 1996
+203 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
 204 Geändert durch Nachtrag vom 19. Dezember 1996
-205 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. p.)
-206 Eingefügt durch Nachtrag vom 19. Dezember 1996
+205 Geändert durch Nachtrag vom 19. Dezember 1996
+206 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. p.)
 207 Eingefügt durch Nachtrag vom 19. Dezember 1996
-208 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. p.)
-209 Eingefügt durch Nachtrag vom 19. Dezember 1996
-210 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-211 Geändert durch Nachtrag vom 19. Dezember 1996
+208 Eingefügt durch Nachtrag vom 19. Dezember 1996
+209 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. p.)
+210 Eingefügt durch Nachtrag vom 19. Dezember 1996
+211 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 212 Geändert durch Nachtrag vom 19. Dezember 1996
 213 Geändert durch Nachtrag vom 19. Dezember 1996
 214 Geändert durch Nachtrag vom 19. Dezember 1996
 215 Geändert durch Nachtrag vom 19. Dezember 1996
 216 Geändert durch Nachtrag vom 19. Dezember 1996
 217 Geändert durch Nachtrag vom 19. Dezember 1996
-218 Fassung gemäss Nachtrag vom 19. Dezember 1996
-219 Eingefügt durch Nachtrag vom 19. Dezember 1996
+218 Geändert durch Nachtrag vom 19. Dezember 1996
+219 Fassung gemäss Nachtrag vom 19. Dezember 1996
 220 Eingefügt durch Nachtrag vom 19. Dezember 1996
 221 Eingefügt durch Nachtrag vom 19. Dezember 1996
-222 Geändert durch Nachtrag vom 19. Dezember 1996
-223 Fassung gemäss Nachtrag vom 19. Dezember 1996
-224 Geändert durch Nachtrag vom 19. Dezember 1996
+222 Eingefügt durch Nachtrag vom 19. Dezember 1996
+223 Geändert durch Nachtrag vom 19. Dezember 1996
+224 Fassung gemäss Nachtrag vom 19. Dezember 1996
 225 Geändert durch Nachtrag vom 19. Dezember 1996
-226 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-227 Geändert durch Nachtrag vom 19. Dezember 1996
+226 Geändert durch Nachtrag vom 19. Dezember 1996
+227 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 228 Geändert durch Nachtrag vom 19. Dezember 1996
-229 Fassung gemäss Nachtrag vom 19. Dezember 1996
+229 Geändert durch Nachtrag vom 19. Dezember 1996
 230 Fassung gemäss Nachtrag vom 19. Dezember 1996
-231 Eingefügt durch Nachtrag vom 19. Dezember 1996
-232 Geändert durch Nachtrag vom 19. Dezember 1996
-233 Fassung gemäss Nachtrag vom 19. Dezember 1996
-234 Geändert durch Nachtrag vom 19. Dezember 1996
+231 Fassung gemäss Nachtrag vom 19. Dezember 1996
+232 Eingefügt durch Nachtrag vom 19. Dezember 1996
+233 Geändert durch Nachtrag vom 19. Dezember 1996
+234 Fassung gemäss Nachtrag vom 19. Dezember 1996
 235 Geändert durch Nachtrag vom 19. Dezember 1996
 236 Geändert durch Nachtrag vom 19. Dezember 1996
 237 Geändert durch Nachtrag vom 19. Dezember 1996
-238 Fassung gemäss Nachtrag vom 19. Dezember 1996
-239 Eingefügt durch Nachtrag vom 19. Dezember 1996
-240 Geändert durch Nachtrag vom 19. Dezember 1996
-241 Fassung gemäss Nachtrag vom 19. Dezember 1996
-242 Eingefügt durch Nachtrag vom 19. Dezember 1996
+238 Geändert durch Nachtrag vom 19. Dezember 1996
+239 Fassung gemäss Nachtrag vom 19. Dezember 1996
+240 Eingefügt durch Nachtrag vom 19. Dezember 1996
+241 Geändert durch Nachtrag vom 19. Dezember 1996
+242 Fassung gemäss Nachtrag vom 19. Dezember 1996
 243 Eingefügt durch Nachtrag vom 19. Dezember 1996
-244 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
-245 Geändert durch Nachtrag vom 19. Dezember 1996
-246 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
-247 Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. q.)
-248 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-249 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
-250 Fassung gemäss Nachtrag vom 19. Dezember 1996
-251 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. r.)
-178
+244 Eingefügt durch Nachtrag vom 19. Dezember 1996
+245 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
+246 Geändert durch Nachtrag vom 19. Dezember 1996
+247 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
+248 Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. q.)
+249 Aufgehoben durch Nachtrag vom 19. Dezember 1996
+250 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
+177
 
 320.11
 
 Strafprozessordnung
 
-252
+251
 
 320.11
 
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. s.)
-Eingefügt durch die Vollziehungsverordnung zum Opferhilfegesetz vom 28. Januar
+Fassung gemäss Nachtrag vom 19. Dezember 1996
+Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. r.)
+253 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. s.)
+254 Eingefügt durch die Vollziehungsverordnung zum Opferhilfegesetz vom 28. Januar
 1993
-254 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. t.)
-255 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
-256 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
-257 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. u.)
-258 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. v.)
-259 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. w.)
-260 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. x.)
-261 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. y.)
-262 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. z.)
-263 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. aa.)
-264 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
-265 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. cc.)
-266 Geändert durch Nachtrag vom 19. Dezember 1996
-267 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. dd.)
-268 Aufgehoben durch Nachtrag vom 28. November 2002
-269 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ee.)
-270 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ff.)
-271 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. gg.)
-272 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. hh.)
-273 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ii.)
-274 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. kk.)
-275 SR 311.1
-276 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ll.)
-277 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. mm.)
-278 Aufgehoben durch Nachtrag vom 28. November 2002
-279 Aufgehoben durch Nachtrag vom 19. Dezember 1996
-280 Fassung gemäss Nachtrag vom 19. Dezember 1996
+255 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. t.)
+256 Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
+257 Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
+258 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. u.)
+259 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. v.)
+260 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. w.)
+261 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. x.)
+262 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. y.)
+263 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. z.)
+264 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. aa.)
+265 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 14.)
+266 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. cc.)
+267 Geändert durch Nachtrag vom 19. Dezember 1996
+268 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. dd.)
+269 Aufgehoben durch Nachtrag vom 28. November 2002
+270 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ee.)
+271 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ff.)
+272 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. gg.)
+273 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. hh.)
+274 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ii.)
+275 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. kk.)
+276 SR 311.1
+277 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. ll.)
+278 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 5. mm.)
+279 Aufgehoben durch Nachtrag vom 28. November 2002
+280 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 281 Fassung gemäss Nachtrag vom 19. Dezember 1996
-282 Fassung gemäss Strafvollzugsverordnung vom 19. Oktober 1989
-283 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
-284 Fassung gemäss Strafvollzugsverordnung vom 19. Oktober 1989
-285 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
-286 Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
-287 Fassung gemäss Nachtrag vom 19. Dezember 1996
-253
+282 Fassung gemäss Nachtrag vom 19. Dezember 1996
+283 Fassung gemäss Strafvollzugsverordnung vom 19. Oktober 1989
+284 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
+285 Fassung gemäss Strafvollzugsverordnung vom 19. Oktober 1989
+286 Aufgehoben durch Strafvollzugsverordnung vom 19. Oktober 1989
+287 Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
+288 Fassung gemäss Nachtrag vom 19. Dezember 1996
+252
