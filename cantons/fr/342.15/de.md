@@ -1,106 +1,112 @@
 ---
 jurisdiction: "FR"
 number: "342.15"
-title: "Empfehlung über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte"
+title: "Reglement über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22093/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/22097/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5042"
 format: "pdf"
 ---
 
 342.15
-Empfehlung
-vom 27. Oktober 2006
+Reglement
+vom 25. September 2008
 
 über die Gewährung von Ausgangsbewilligungen für
 erwachsene und junge erwachsene Verurteilte
 
-Die Westschweizer Konferenz der in Straf- und
-Massnahmenvollzugsfragen zuständigen kantonalen Behörden
-gestützt auf die Artikel 84 Abs. 6, 75a und 90 Abs. 4 des Schweizerischen
-Strafgesetzbuches mit den Änderungen vom 13. Dezember 2002 (StGB);
-gestützt auf die Verordnung vom 29. September 2006 zum Strafgesetzbuch
+Die lateinische Konferenz der in Strafund Massnahmenvollzugsfragen zuständigen Behörden
+gestützt auf die Artikel 74 und 75, 75a, 84 Abs. 6, 90 Abs. 4 und 4bis und
+372 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember
+1937 (StGB);
+gestützt auf die Verordnung vom 19. September 2006 zum Strafgesetzbuch
 und zum Militärstrafgesetz (V-StGB-MStG);
-gestützt auf Artikel 4 des Konkordats vom 22. Oktober 1984 über den
-Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen
-in den westschweizerischen Kantonen und im Kanton Tessin;
-gestützt auf den Beschluss der Westschweizer Konferenz der in Straf- und
-Massnahmenvollzugsfragen zuständigen kantonalen Behörden vom
-21. September 2006;
+gestützt auf Artikel 4 Bst. b des Konkordats vom 10. April 2006 über den
+Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen
+Erwachsenen in den Kantonen der lateinischen Schweiz (Konkordat über
+den strafrechtlichen Freiheitsentzug an Erwachsenen);
 in Erwägung:
-Das neue Sanktionenrecht tritt am 1. Januar 2007 in Kraft; es werden neue
-Normen und Grundsätze eingeführt, andere werden gestrichen (z.B.
-Verzicht auf das Kriterium Verurteilung als Ersttäter/Rückfalltäter – vgl.
-Art. 37 Ziff. 1 Abs. 2 und Ziff. 2 aStGB). Im Bereich der Kontakte der
-gefangenen Personen mit der Aussenwelt setzt das StGB klare Grundsätze
-und betont, dass die in der Praxis und durch die Konkordatsbestimmungen
-eingeführten Ausgangsbewilligungen (Urlaub, unbegleitete oder begleitete
-Ausgänge) den gefangenen Personen erteilt werden, um ihnen
-Beziehungen zur Aussenwelt zu ermöglichen, ihre Freilassung
-vorzubereiten und ferner, wenn wichtige Gründe vorliegen (Regelung
-wichtiger persönlicher und rechtlicher Angelegenheiten, die keine
-Aufschiebung zulassen und die Anwesenheit des Betroffenen erfordern).
-Dennoch ist die Gewährung von Ausgang verknüpft mit den Bedingungen,
-dass das Verhalten der gefangenen Person während des Strafvollzugs dem
-Ausgang nicht entgegensteht, dass nicht zu erwarten ist, dass die
-gefangene Person flieht oder weitere Straftaten begeht. Es ist Sache der
+Das neue Sanktionenrecht, das am 1. Januar 2007 in Kraft trat, wurde
+bereits 2006 und 2007 revidiert (insbesondere die Artikel 75a und 90 Abs.
+4bis StGB). Des Weitern haben die eidgenössischen Räte zusätzliche
+Änderungen im Zusammenhang mit der lebenslänglichen Verwahrung von
+extrem gefährlichen Straftätern beschlossen (AS 2008, S. 2961 ff.). Diese
+Änderungen sind am 1. August 2008 in Kraft getreten und haben einen
+direkten Einfluss auf die Regeln über die Ausgangsbewilligungen. Während
+des Strafvollzugs, der der Verwahrung bzw. lebenslänglichen Verwahrung
+vorangeht, kann ein extrem gefährlicher Straftäter in der Tat nicht in den
+Genuss
+einer
+Ausgangsbewilligung
+oder
+einer
+anderen
+Vollzugserleichterung kommen (Art. 84 Abs. 6bis und 90 Abs. 4ter StGB).
+Im Bereich der Kontakte der gefangenen Personen mit der Aussenwelt setzt
+das StGB klare Grundsätze und betont, dass die in der Praxis und durch die
+Konkordatsbestimmungen eingeführten Ausgangsbewilligungen (Urlaub,
+unbegleitete oder begleitete Ausgänge) den gefangenen Personen erteilt
+werden, um ihnen Beziehungen zur Aussenwelt zu ermöglichen, ihre
+Freilassung vorzubereiten und ferner, wenn besondere Gründe vorliegen
+(z.B.: Regelung wichtiger persönlicher oder rechtlicher Angelegenheiten
 1
 
-Verurteilte, Ausgangsbewilligungen – Empfehlung
+Verurteilte, Ausgangsbewilligungen – R
 
 342.15
 
-zuständigen Behörde, Bedingungen festzusetzen, die von der gefangenen
+oder Ausübung eines politischen Mandats, die keine Aufschiebung zulassen
+und die Anwesenheit des Betroffenen erfordern).
+Dennoch ist die Gewährung von Ausgang verknüpft mit den Bedingungen,
+dass das Verhalten der gefangenen Person während des Strafvollzugs dem
+Ausgang nicht entgegensteht, dass nicht zu erwarten ist, dass die gefangene
+Person flieht oder weitere Straftaten begeht, dass sie die öffentliche
+Sicherheit nicht gefährdet (Art. 75 StGB) und dass sie nicht speziellen
+Sicherheitsmassnahmen unterworfen ist (Art. 75a StGB). Es ist Sache der
+zuständigen Behörden, Bedingungen festzusetzen, die von der gefangenen
 Person eingehalten werden müssen (in gewissen Fällen können zusätzlich
-technische Massnahmen getroffen werden).
+technische Massnahmen getroffen werden, z.B. elektronische
+Überwachung; vgl. Art. 237 der Schweizerischen Strafprozessordnung, die
+am 5. Oktober 2007 verabschiedet wurde und bald in Kraft treten wird, aber
+auch kantonale Ausführungsbestimmungen wie die Gesetzgebung des
+Kantons Neuenburg).
 Die von den Kantonen bezeichneten zuständigen Behörden haben demnach
 zu prüfen, ob die gefangene Person, die eine Ausgangsbewilligung
-beantragt, die Bedingungen dafür erfüllt. Gemäss heutiger Praxis sind bei
-dieser Beurteilung verschiedene Elemente zu berücksichtigen (z.B. Art der
-Straftat, Dauer der Strafen und Massnahmen, psychischer Zustand,
-Benehmen und Haltung, Dauer des Aufenthaltes, ernsthafte Bindungen zu
-unserem Land, Gemeingefährlichkeit).
+beantragt, die Bedingungen dafür erfüllt. Gemäss einer bewährten Praxis
+werden bei dieser Beurteilung verschiedene Elemente berücksichtigt (z.B.
+Art der Straftat, Dauer der Strafen und Massnahmen, Fluchtgefahr,
+psychischer Zustand, Benehmen und Haltung, Dauer des Aufenthaltes,
+ernsthafte Bindungen zu unserem Land, mögliche Gemeingefährlichkeit).
 In gewissen Fällen haben die von den Kantonen bestimmten zuständigen
-Behörden die Stellungnahme der Kommission nach Artikel 75a und 90
-Abs. 4bis StGB einzuholen. Diese gibt ihre Beurteilung ab in den Fällen
+Behörden zudem die Stellungnahme der Kommission nach Artikel 75a und
+90 Abs. 4bis StGB einzuholen. Diese gibt ihre Beurteilung ab in den Fällen
 nach Artikel 62d Abs. 2 StGB, bei Vollzugsöffnungen (z.B.
 Ausgangsbewilligungen) und für die Beurteilung der Gemeingefährlichkeit
 der gefangenen Person (die gefangene Person hat ein Verbrechen nach
 Artikel 64 Abs. 1 StGB begangen, die Vollzugsbehörde kann sich
 hinsichtlich der Gemeingefährlichkeit der gefangenen Person nicht klar
 festlegen).
-Diese
-bundesrechtlichen
-Bestimmungen
-machen
-eine
-neue
-Konkordatsregelung und somit die Aufhebung des Reglements R-5/1 vom
-27. Oktober 2003 über die Gewährung von Ausgangsbewilligungen für
-erstmalige und rückfällige erwachsene Häftlinge erforderlich.
-Das geltende Konkordat wird durch jenes vom 10. April 2006 ersetzt
-(Konkordat über den strafrechtlichen Freiheitsentzug an Erwachsenen); die
-kantonalen Parlamente werden über den Beitritt entscheiden. In Anbetracht
-dieser Situation ist es angebracht, dieses Reglement vorübergehend durch
-Empfehlungen zu ersetzen. Ab dem Inkrafttreten des Konkordats vom 10.
-April 2006 wird die Konferenz so weit als nötig ein neues Reglement
-aufgrund der Praxis und der gemachten Erfahrungen erlassen.
-Auf Antrag der Konkordatskommission und der Westschweizer
-Kommission der Schutzaufsichtsämter vom 29. September 2006,
+Dieses Reglement trägt der Praxis und den gemachten Erfahrungen sowie
+den neuen gesetzlichen Bestimmungen Rechnung.
+Auf Antrag der Konkordatskommission und der
+Kommission der Schutzaufsichtsämter vom 20. Juni 2008,
 
-empfiehlt:
+Westschweizer
+
+beschliesst:
 Art. 1
 Grundsätze
-1 Ausgangsbewilligungen gelten:
-a) für den Urlaub, der eines der Mittel darstellt, um dem Inhaftierten die
-Pflege von Beziehungen zur Aussenwelt und die Vorbereitung seiner
+1 Als Ausgangsbewilligungen gelten:
+
 2
 
-Verurteilte, Ausgangsbewilligungen – Empfehlung
+Verurteilte, Ausgangsbewilligungen – R
 
 342.15
 
+a) für den Urlaub, der eines der Mittel darstellt, um dem Inhaftierten die
+Pflege von Beziehungen zur Aussenwelt und die Vorbereitung seiner
 Entlassung zu ermöglichen. Der Grundsatz der Gewährung von Urlaub
 muss im Vollzugsplan für Strafen und Massnahmen vorgesehen
 werden;
@@ -113,45 +119,90 @@ werden; die Anstaltsdirektionen sind befugt, begleitete Ausgänge aus
 medizinischen Gründen zu bewilligen.
 2 Die Ausgangsbewilligung darf weder die Wirkungen der Verurteilung bei
 der Vorbeugung verhindern noch die öffentliche Sicherheit beeinträchtigen
-oder die Allgemeinheit gefährden, insbesondere in Fällen der Verwahrung.
+oder die Allgemeinheit gefährden; dies gilt insbesondere bei einer
+Verwahrung.
 Art. 2
+
 Geltungsbereich
-Diese Empfehlung gilt für Personen, die ihre freiheitsentziehenden
-Strafen oder Massnahmen im offenen oder geschlossenen Vollzug
-verbüssen.
-2
-Sie gilt sinngemäss für die Halbgefangenschaft, die kurzen
-Freiheitsstrafen, das Arbeitsexternat sowie den Vollzug von Massnahmen
-und den Vollzug der Strafe vor der Verwahrung.
+
+1 Dieses Reglement gilt für Personen, die ihre freiheitsentziehenden Strafen
+
+oder Massnahmen im offenen oder geschlossenen Vollzug verbüssen.
+Die Bestimmungen dieses Reglements gelten sinngemäss für die
+Halbgefangenschaft, die kurzen Freiheitsstrafen, das Arbeitsexternat sowie
+den Vollzug von Massnahmen und den Vollzug der Strafe vor der
+Verwahrung.
 3 Für gefangene Personen im vorzeitigen Straf- oder Massnahmenvollzug
 kann nur ein begleiteter oder unbegleiteter Ausgang bewilligt werden. Die
 Gerichtsbehörde muss ihre Zustimmung erteilen.
-4 Für die anderen Vollzugsregime (verstärkte Sicherheit, lebenslängliche
-Verwahrung für als gemeingefährlich eingestufte Verurteilte) wird die
-Konferenz besondere Bestimmungen erlassen. Die Artikel 75a und 90 Abs.
-4bis StGB bleiben vorbehalten.
-1
+4 Für den Vollzug im Hochsicherheitsbereich und für den Vollzug der
+lebenslänglichen Verwahrung der extrem gefährlichen Straftäter wird die
+Konferenz wenn nötig besondere Bestimmungen erlassen.
+5 Die Artikel 75a und 90 Abs. 4bis StGB bleiben vorbehalten.
+2
 
 Art. 3
 
-Bedingungen für die Erlangung einer Ausgangsbewilligung
+Zuständige Behörden
 
-1 Um eine Ausgangsbewilligung, einen Urlaub oder einen unbegleiteten
+1
 
-Ausgang erlangen zu können, muss die gefangene Person:
-a) eine Ausgangsbewilligung formell beantragen, was frühestens nach
-einem Aufenthalt von 2 Monaten in der gleichen Anstalt und
-frühestens nach Verbüssen von mindestens einem Drittel der Strafe
-möglich ist;
-b) Beweismittel beibringen, um aufzuzeigen, dass die Erteilung der
-Ausgangsbewilligung mit dem Schutzbedürfnis der Öffentlichkeit
-vereinbar ist;
+Unter Vorbehalt von Absatz 2 entscheiden die vom Urteilskanton
+bezeichneten zuständigen Behörden (vgl. ebenfalls Art. 75a und 90 Abs.
+4bis StGB) über das Ausgangsgesuch.
+2 Die Anstaltsleitung entscheidet:
+
 3
 
-Verurteilte, Ausgangsbewilligungen – Empfehlung
+Verurteilte, Ausgangsbewilligungen – R
 
 342.15
 
+a) über einen unbegleiteten oder begleiteten Ausgang, wenn der erste
+Urlaub erfolgreich verlaufen ist und die zuständige Behörde dies
+genehmigt hat;
+b) über ein Urlaubsgesuch einer gefangenen Person, die ihre Strafe in
+Form des Arbeitsexternats verbüsst;
+c) die Bestimmungen der Artikel 75a und 90 Abs. 4bis StGB bleiben
+vorbehalten.
+3 Bei der Festsetzung der Bedingungen für die Erteilung einer
+Ausgangsbewilligung tragen die zuständigen Behörden insbesondere den
+Interessen des Opfers und den Umständen der begangenen Straftat
+Rechnung.
+Art. 4
+
+Stellungnahme
+
+1 Die Anstaltsleitung nimmt vorgängig zu jedem Ausgangsgesuch Stellung,
+
+das in die Zuständigkeit der Behörden des Urteilskantons fällt.
+Auch die Stellungnahmen der Ämter für Bewährungshilfe können
+eingeholt werden.
+3 Will sich die gefangene Person zu ihrer Familie oder zu Drittpersonen
+begeben, so können die zuständigen Behörden vorgängig deren
+Zustimmung einholen.
+2
+
+Art. 5
+
+Bedingungen für die Erlangung einer Ausgangsbewilligung
+
+1
+
+Um eine Bewilligung für einen Ausgang, einen Urlaub oder einen
+unbegleiteten Ausgang zu bekommen, muss die gefangene Person:
+a) eine Ausgangsbewilligung formell beantragen, was frühestens nach
+einem Aufenthalt von 2 Monaten in der gleichen Anstalt und frühestens
+nach Verbüssen von mindestens einem Drittel der Strafe möglich ist;
+b) mit
+Beweismitteln
+aufzeigen,
+dass
+die
+Erteilung
+der
+Ausgangsbewilligung mit dem Schutzbedürfnis der Öffentlichkeit
+vereinbar ist;
 c) nachweisen, dass sie sich aktiv um die im Vollzugsplan für die Strafen
 und
 Massnahmen
@@ -170,13 +221,25 @@ Ausgangsbewilligungsgesuch im Plan vorgesehen ist;
 d) durch ihr Verhalten während der Inhaftierung beweisen, dass sie das
 geforderte Vertrauen in ihre Person verdient;
 e) über eine genügende aus Arbeitsleistung erworbene Geldsumme oder
-ihrem Konto gutgeschriebene Vergütung verfügt.
-2 Die ausserordentlichen Gründe für die Bewilligung eines unbegleiteten
+ihrem Konto gutgeschriebene Vergütung verfügen.
+
+4
+
+Verurteilte, Ausgangsbewilligungen – R
+
+342.15
+
+2 Die Ausgangsgesuche müssen mindestens einen Monat vor dem geplanten
+
+Termin eingereicht werden.
+3 Die ausserordentlichen Gründe für die Bewilligung eines unbegleiteten
+
 Ausgangs bleiben vorbehalten.
-3 Für die Erlangung einer Ausgangsbewilligung oder einer Bewilligung für
+4 Für die Erlangung einer Ausgangsbewilligung oder einer Bewilligung für
+
 begleiteten Ausgang setzt die zuständige Behörde die Bedingungen von
 Fall zu Fall fest.
-4 Im Weiteren können die vom Kanton bezeichneten zuständigen Behörden
+5 Im Weiteren können die vom Kanton bezeichneten zuständigen Behörden
 je nach den Umständen folgende Sicherheiten verlangen:
 a) den Beweis, dass die Ausweispapiere der gefangenen Person bei einer
 Schweizer Behörde hinterlegt sind;
@@ -184,32 +247,39 @@ b) weitere Garantien, die einen reibungslosen Verlauf des Ausgangs
 gewährleisten;
 c) zusätzliche technische Sicherheitsmassnahmen, mit denen die
 gefangene Person einverstanden sein muss.
-Art. 4
+Art. 6
+
 Häufigkeit und Dauer der Ausgangsbewilligung
-1 Die gefangene Person kann höchstens alle 2 Monate einen Urlaub
+
+1
+
+Die gefangene Person kann höchstens alle 2 Monate einen Urlaub
 erhalten.
 2 Aus besonderen Gründen kann die zuständige Behörde durch Aufteilung
 der Urlaubsgewährung von diesem Zeitplan abweichen.
 3 Die Urlaubsdauer wird nach folgender Skala festgesetzt:
-– 1. und 2. Urlaub, höchstens 24 Stunden
-– 3. und 4. Urlaub, höchstens 36 Stunden
-– 5. und 6. Urlaub, höchstens 48 Stunden
+– 1. und 2. Urlaub, höchstens 24 Stunden;
+– 3. und 4. Urlaub, höchstens 36 Stunden;
+– 5. und 6. Urlaub, höchstens 48 Stunden;
 – ab dem 7. Urlaub, höchstens 54 Stunden.
-4 Die gefangenen Personen, deren Ausgänge gemäss Vollzugsplan
-reibungslos verlaufen sind und die nicht in den Genuss des
-Arbeitsexternats gelangen können, haben die Möglichkeit, wöchentlich
-Ausgang nach folgender Skala zu erhalten:
-– 1. Monat: 52 Stunden
-4
 
-Verurteilte, Ausgangsbewilligungen – Empfehlung
+5
+
+Verurteilte, Ausgangsbewilligungen – R
 
 342.15
 
-– 2. Monat: 72 Stunden
-– 3. Monat: 86 Stunden
-– 4. Monat: 124 Stunden
-– 5. Monat: 172 Stunden.
+4
+
+Die gefangenen Personen, deren Ausgänge gemäss Vollzugsplan
+reibungslos verlaufen sind und die nicht in den Genuss des Arbeitsexternats
+gelangen können, haben die Möglichkeit, wöchentlich Ausgang nach
+folgender Skala zu erhalten:
+– 1. Monat: 52 Stunden;
+– 2. Monat: 72 Stunden;
+– 3. Monat: 86 Stunden;
+– 4. Monat: 124 Stunden;
+– ab dem 5. Monat: 172 Stunden.
 Die
 zuständigen
 Behörden
@@ -223,53 +293,59 @@ Ausgangsbewilligungen an die Anstaltsdirektion delegieren.
 überschreiten.
 6 Die Dauer eines begleiteten Ausgangs beträgt in der Regel 4 Stunden. Sie
 darf 8 Stunden, inklusive Reisezeit, nicht überschreiten.
-Art. 5
-Zuständige Behörden
-1 Unter Vorbehalt von Absatz 2 entscheiden die vom Urteilskanton
-bezeichneten zuständigen Behörden (vgl. ebenfalls Art. 75a und 90 Abs.
-4bis StGB) über das Ausgangsgesuch.
-2 Die Anstaltsdirektion entscheidet:
-a) über einen unbegleiteten oder begleiteten Ausgang, wenn der erste
-Urlaub erfolgreich verlaufen ist und die zuständige Behörde dies
-genehmigt hat;
-b) über ein Urlaubsgesuch, das von einer gefangenen Person, die ihre
-Strafe in Form des Arbeitsexternats verbüsst, eingereicht wurde.
-Die Bestimmungen der Artikel 75a und 90 Abs. 4bis StGB bleiben
-vorbehalten.
-3 Bei der Festsetzung der Bedingungen für die Erteilung einer
-Ausgangsbewilligung tragen die zuständigen Behörden insbesondere den
-Interessen des Opfers und den Umständen der begangenen Straftat
-Rechnung.
-Art. 6
-Stellungnahme
-1 Zu jedem von den zuständigen Behörden des Urteilskantons
-entschiedenen Ausgangsgesuch gibt die Anstaltsdirektion vorgängig ihre
-Stellungnahme ab.
-2 Es kann auch die Stellungnahme der Ämter für Bewährungshilfe
-eingeholt werden.
+Art. 7
 
-5
+Sonderurlaub zur Weihnachtszeit
 
-Verurteilte, Ausgangsbewilligungen – Empfehlung
+1 Ein Urlaub kann gewährt werden, wenn die Umstände dies zulassen und
+
+wenn zudem die folgenden Bedingungen erfüllt sind:
+a) es wurde bereits ein Urlaub bewilligt und erfolgreich absolviert;
+b) für die Nacht des 31. Dezember kann kein Urlaub gewährt werden;
+c) die
+übrigen
+Bedingungen
+für
+die
+Gewährung
+von
+Ausgangsbewilligungen bleiben vorbehalten.
+2 Der Urlaub unterliegt folgenden Modalitäten:
+a) Ist ein Urlaub zwischen dem 1. Dezember und dem 31. Januar
+vorgesehen, so kann dieser Urlaub vor- oder zurückverschoben werden,
+damit er auf die Periode der Weihnachtstage fällt.
+b) Es können höchstens 12 zusätzliche Stunden gewährt werden.
+c) Während des Monats Dezember kann kein zweiter Urlaub gewährt
+werden.
+d) Der nächstfolgende Urlaub kann frühestens ab dem 25. Februar gewährt
+werden.
+Art. 8
+Ausgangsschein
+Jede ausgangsberechtigte Person muss im Besitz eines Passierscheins
+(Ausgangsschein) sein, der folgende Angaben umfassen muss:
+
+1
+
+6
+
+Verurteilte, Ausgangsbewilligungen – R
 
 342.15
 
-3 Will sich die gefangene Person zu ihrer Familie oder zu Drittpersonen
+a)
+b)
+c)
+d)
 
-begeben, so können die zuständigen Behörden vorgängig deren
-Zustimmung einholen.
-
-Art. 7
-Ausgangsschein
-1 Jede ausgangsberechtigte Person muss im Besitz eines Passierscheins
-(Ausgangsschein) sein, der folgende Angaben umfassen muss:
-a) das Austritts- und das Rückkehrdatum;
-b) die Zeit des Ausgangsbeginns und der Rückkehr;
-c) den Ort oder die Ortschaften, wohin sich die gefangene Person begibt;
-d) den Geldbetrag, der der gefangenen Person ausgehändigt wurde;
+das Austritts- und das Rückkehrdatum;
+die Zeit des Ausgangsbeginns und der Rückkehr;
+den Ort oder die Ortschaften, wohin sich die gefangene Person begibt;
+den Geldbetrag, der der gefangenen Person ausgehändigt wurde (nur für
+Personen, die sich im Normalvollzug befinden);
 e) die Verpflichtung, sich anständig zu benehmen;
 f) das Verbot, das Gebiet der Schweiz zu verlassen.
-2 Eine Kopie des Ausgangsscheins wird vorgängig versandt an:
+2 Bei Gefangenen im Normalvollzug wird eine Kopie des Ausgangsscheins
+vorgängig versandt an:
 a) die Behörden, die den Entscheid getroffen haben;
 b) die Polizei des Kantons des Anstaltsstandorts, des Urteilskantons und
 des oder der Kantone, wohin sich die gefangene Person begibt;
@@ -277,46 +353,49 @@ c) gegebenenfalls den Vormund oder die Vormündin;
 d) das Amt für Bewährungshilfe oder den Sozialfürsorgedienst der
 Anstalt;
 e) gegebenenfalls die Familie oder die Drittpersonen, zu denen sich die
-gefangene Person begibt (Art. 6 Abs. 3 weiter oben).
-Art. 8
-Gefangene Person in der Phase des Arbeitsexternats
-Die gefangene Person, die sich in der Phase des Arbeitsexternats befindet,
-kann Urlaub nach der Skala in Artikel 4 Abs. 4 weiter oben erhalten.
+gefangene Person begibt (Art. 4 Abs. 3 dieses Reglements).
 Art. 9
+
+Gefangene Person im Arbeitsexternat
+
+Die gefangene Person, die sich in der Phase des Arbeitsexternats befindet,
+kann Urlaub nach der Skala in Artikel 6 Abs. 4 dieses Reglements erhalten.
+Art. 10
+
 Gefangene Person im Strafuntersuchungsverfahren
+
 Für gefangene Personen, gegen die eine Strafuntersuchung läuft, können
 die zuständigen Behörden eine Ausgangsbewilligung nur mit der
 vorgängigen Zustimmung der zuständigen Gerichtsbehörde gewähren.
-Art. 10
+Art. 11
 Widerruf der gewährten Ausgangsbewilligung
-Erfüllt die gefangene Person, der eine Ausgangsbewilligung gewährt
-wurde, deren Bedingungen nicht mehr und können die zuständigen
-Behörden noch keinen Entscheid treffen, so kann die Anstaltsdirektion den
-Ausgang aus schwer wiegenden Gründen oder als vorsorgliche Massnahme
-6
+Erfüllt die gefangene Person die in der Ausgangsbewilligung genannten
+Bedingungen nicht mehr und können die zuständigen Behörden noch
+keinen Entscheid treffen, so kann die Anstaltsdirektion den Ausgang aus
+schwerwiegenden Gründen oder als vorsorgliche Massnahme vorläufig
+sperren. Sie informiert unverzüglich die zuständigen Behörden, die innert
+10 Tagen entscheiden.
+Art. 12
 
-Verurteilte, Ausgangsbewilligungen – Empfehlung
+Schlussbestimmungen
+
+1 Die Empfehlung Nr. 6 vom 27. Oktober 2006 über die Gewährung von
+
+Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte
+wird aufgehoben.
+7
+
+Verurteilte, Ausgangsbewilligungen – R
 
 342.15
 
-vorläufig sperren. Sie informiert unverzüglich die zuständigen Behörden
-darüber.
-Art. 11
-Schlussbestimmungen
-1 Folgende Erlasse werden aufgehoben:
-– der Beschluss E-9/1 vom 24. April 1989 über die Gewährung des
-ersten Urlaubs für erstmalige und rückfällige erwachsene Häftlinge in
-den Konkordatsanstalten;
-– das Reglement R-5/1 vom 27. Oktober 2003 über die Gewährung von
-Ausgangsbewilligungen für erstmalige und rückfällige erwachsene
-Häftlinge.
-2 Nach Inkrafttreten des Konkordates der lateinischen Schweiz vom
-10. April 2006 über den Freiheitsentzug an Erwachsenen wird die
-Konferenz ein neues Reglement erlassen.
-3 Die Konferenz lädt die Regierungen der lateinischen Schweiz ein, ihre
+2 Die Konferenz lädt die Regierungen der lateinischen Schweiz ein, ihre
+
 kantonalen Regelungen über die Ausgangsbewilligungen anzupassen.
-4 Diese Empfehlung tritt am 1. Januar 2007 in Kraft.
+3 Dieses Reglement tritt am 1. November 2008 in Kraft.
+4
 
-Genehmigung durch Verordnung vom 19.12.2006
+Es wird auf der Internetseite der Konferenz sowie in jedem Kanton
+gemäss dem jeweiligen Verfahren veröffentlicht.
 
-7
+8
