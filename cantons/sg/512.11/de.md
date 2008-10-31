@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "512.11"
 title: "Verordnung zur eidgenössischen Entsendegesetzgebung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/75423/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/75426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15020"
 format: "pdf"
 ---
@@ -55,30 +55,29 @@ Art. 5.
 2
 Es wirkt bei der Arbeitsmarktbeobachtung mit.
 Weitere Behörden
-Art. 6.
+Art. 6.5
 1 Das Amt für Wirtschaft ist die zuständige kantonale Behörde nach Art. 7
-Abs. 1 Bst. d des eidgenössischen Entsendegesetzes vom 8. Oktober 19995.
-2
-Das Volkswirtschaftsdepartement entscheidet Streitigkeiten über Auskunft
-und Einsichtnahme in Dokumente6.
+Abs. 1 Bst. d des eidgenössischen Entsendegesetzes vom 8. Oktober 19996.
+2 Es verfügt bei Streitigkeiten über Auskunft und Einsichtnahme in
+Dokumente7.
 Mitteilung von Strafurteilen
 Art. 7.
-1
-Behörden der Strafrechtspflege machen dem Amt für Wirtschaft Mitteilung
-von Strafurteilen im Bereich der eidgenössischen Entsendegesetzgebung 7.
+1 Behörden der Strafrechtspflege machen dem Amt für Wirtschaft Mitteilung
+von Strafurteilen im Bereich der eidgenössischen Entsendegesetzgebung 8.
 Entschädigung
 Art. 8.
-1 Die Entschädigung der Mitglieder der tripartiten Kommission richtet sich
+1
+Die Entschädigung der Mitglieder der tripartiten Kommission richtet sich
 nach der Verordnung über die Vergütungen an Kommissionen und Experten
-der staatlichen Verwaltung vom 10. Februar 19708.
+der staatlichen Verwaltung vom 10. Februar 19709.
 
 Schlussbestimmungen
 a) Änderung bisherigen Rechts
 Art. 9.
 Anhang A der Verordnung über Vergütungen an Kommissionen und Experten
-der staatlichen Verwaltung vom 10. Februar 19709 wird wie folgt geändert:
+der staatlichen Verwaltung vom 10. Februar 197010 wird wie folgt geändert:
 
-Nr. 170 (neu). Mitglieder der tripartiten Kommission 10
+Nr. 170 (neu). Mitglieder der tripartiten Kommission 11
 b) Übergangsbestimmung
 Art. 10.
 1
@@ -86,26 +85,24 @@ Die erste Amtsdauer der tripartiten Kommission beginnt am 1. Januar 2004.
 c) Vollzugsbeginn
 Art. 11.
 1 Dieser Erlass wird ab 1. Januar 2004 angewendet.
-Der Präsident der Regierung:
-lic. iur. Hans Ulrich Stöckling
-Der Staatssekretär:
-lic. iur. Martin Gehrer
 
-1 Im Amtsblatt veröffentlicht am 5. Januar 2004, ABl 2004, 16; in Vollzug
-ab 1. Januar 2004.
+1 nGS 39-21. Im Amtsblatt veröffentlicht am 5. Januar 2004, ABl 2004, 16;
+in Vollzug ab 1. Januar2004. Geändert durch Nachtrag vom 7. Oktober 2008,
+nGS 43-153.
 2 SR 823.20 und 823.201.
 3 BG vom 30. März 1911 betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuches (Fünfter Teil: Obligationenrecht), SR 220.
 4 Art. 360b des BG vom 30. März 1911 betreffend die Ergänzung des
 Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht), SR
 220.
-5 SR 823.20.
-6 Art. 360b Abs. 5 des BG vom 30. März 1911 betreffend die Ergänzung des
+5 Fassung gemäss Nachtrag.
+6 SR 823.20.
+7 Art. 360b des BG vom 30. März 1911 betreffend die Ergänzung des
 Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht), SR
 220.
-7 Art. 74 StP, sGS 962.1.
-8 sGS 145.1.
+8 Art. 74 StP, sGS 962.1.
 9 sGS 145.1.
-10 Art. 360 b des BG vom 30. März 1911 betreffend die Ergänzung des
+10 sGS 145.1.
+11 Art. 360 b des BG vom 30. März 1911 betreffend die Ergänzung des
 Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht), SR
 220.
