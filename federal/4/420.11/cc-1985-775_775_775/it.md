@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordinanza del 10 giugno 1985 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20080401-it-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20081101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ della legge sulla ricerca
 420.11
 
 (Ordinanza sulla ricerca)
-del 10 giugno 1985 (Stato 1° aprile 2008)
+del 10 giugno 1985 (Stato 1° novembre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 della legge sulla ricerca (LR) del 7 ottobre 19831 (legge),
@@ -157,8 +157,8 @@ programmi nazionali di ricerca.
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1861).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di
-detta modificazione è stato tenuto conto in tutto il presente testo.
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
 
 Ordinanza sulla ricerca
 
@@ -541,9 +541,99 @@ Il DFI elabora le direttive che disciplinano dettagliatamente il bando di concor
 selezione, la realizzazione e il controllo di poli di ricerca nazionali. Il Consiglio
 federale approva tali direttive22.
 
+Sezione 2ter:23Contributi per i costi indiretti di ricerca (overhead)
+(art. 7 cpv. 3 e art. 8 cpv. 5 LR)
+
+Art. 8i
+
+Scopo e diritto ai contributi
+
+1 I contributi per i costi indiretti di ricerca (overhead) sono destinati a compensare in
+
+parte i costi cagionati alle istituzioni dai progetti di ricerca sostenuti dal Fondo
+nazionale svizzero nell’ambito delle sue attività di promovimento della ricerca.
+2 Il Fondo nazionale svizzero può concedere contributi per i costi indiretti di ricerca:
+
+a.
+
+agli organi incaricati della ricerca universitaria;
+
+b.
+
+ai centri di ricerca sostenuti dalla Confederazione secondo l’articolo 16 capoverso 3 lettera c della legge;
+
+c.
+
+ad altre istituzioni di ricerca senza scopo di lucro sostenute dalla Confederazione o dai Cantoni.
+
+Art. 8j
+
+Criteri di calcolo, assegnazione e versamento
+
+1 Il Fondo nazionale svizzero calcola i contributi sulla base dei contributi per i pro-
+
+getti di ricerca che ha approvato l’anno precedente ed entro i limiti:
+a.
+
+dei crediti approvati; e
+
+b.
+
+del tasso di contribuzione massimo stabilito dal Parlamento nel decreto di
+finanziamento corrispondente.
+
+2 Approva i contributi mediante decisione.
+3 I contributi sono versati in due rate uguali alla fine del primo e del terzo trimestre
+
+dell’anno civile.
+Art. 8k
+
+Regolamento
+
+1 Il Fondo nazionale svizzero emana un regolamento sui contributi per i costi indi-
+
+retti di ricerca in cui disciplina in particolare i seguenti aspetti:
+a.
+
+gli strumenti di promovimento che possono dare diritto ai contributi;
+
+b.
+
+il rimborso dei contributi in casi motivati quali l’abbandono di un progetto.
+
+2 Il regolamento deve essere approvato dal Consiglio federale.
+
+22
+23
+
+8
+
+Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria di
+Stato (RU 2004 4263).
+Introdotta dal n. I dell'O del 26 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4617).
+
+Ordinanza sulla ricerca
+
+Art. 8l
+
+420.11
+
+Rapporto e controllo
+
+1 Per ogni periodo di sussidio, il Fondo nazionale svizzero presenta al DFI un rapporto
+
+sull’assegnazione dei contributi per i costi indiretti di ricerca. In particolare, illustra la
+ripartizione di tali contributi tra istituzioni, strumenti di promovimento e campi di
+ricerca.
+2 Nel
+
+quadro del controllo dell’adempimento del contratto di prestazioni di cui
+all’articolo 31a della legge, il DFI verifica se è stato rispettato il tasso di contribuzione massimo stabilito nel decreto di finanziamento (art. 8j cpv. 1 lett. b) e approva
+il rapporto.
+
 Sezione 3:
 Contributi diretti e altri provvedimenti dell’amministrazione federale
-(art. 6 cpv. 3 e 4 nonché art. 15 e 16 LR)23
+(art. 6 cpv. 3 e 4 nonché art. 15 e 16 LR)24
 
 Art. 9
 
@@ -583,10 +673,7 @@ dipartimento competente secondo la natura dei pertinenti compiti, in caso di dub
 al DFI.
 2 Ogni domanda dev’essere motivata. Di regola contiene:
 
-22
-23
-
-8
+24
 
 a.
 
@@ -597,19 +684,18 @@ b.
 una descrizione delle attività presenti e future, nonché dei motivi per cui
 dev’essere fornito un contributo federale;
 
-c.
-
-una ricapitolazione delle spese necessarie all’adempimento dei compiti, della
-situazione finanziaria e delle prestazioni federali auspicate.
-
-Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria di
-Stato (RU 2004 4263).
 Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
 (RU 2004 4263).
 
-Ordinanza sulla ricerca
+9
 
 420.11
+c.
+
+Scienza e ricerca
+
+una ricapitolazione delle spese necessarie all’adempimento dei compiti, della
+situazione finanziaria e delle prestazioni federali auspicate.
 
 3 L’ammontare dei contributi e i provvedimenti a favore dei servizi scientifici ausi-
 
@@ -620,13 +706,13 @@ interessate.
 Dipartimento competente decide, in virtù dell’articolo 16 capoverso 7 della
 legge, in merito al raggruppamento amministrativo e all’organizzazione razionale dei
 centri di ricerca secondo l’articolo 16 capoverso 1 della legge. Disciplina autonomamente l’attuazione e la procedura di cui all’articolo 16 capoverso 2 della legge ed
-elabora direttive sottoposte all’approvazione del Consiglio federale.24
+elabora direttive sottoposte all’approvazione del Consiglio federale.25
 
 5 Il
 
 Dipartimento competente decide, in virtù dell’articolo 16 capoverso 7 della
 legge, sull’assegnazione di contributi alle istituzioni di ricerca e ai servizi scientifici
-ausiliari.25
+ausiliari.26
 
 6 Il DFI può, nel quadro dei crediti stanziati, accordare contributi a istituzioni che
 
@@ -637,7 +723,7 @@ il sostegno avviene sotto forma di contributi fissi, unici o periodici;
 
 b.
 
-il DFI conclude con i beneficiari una convenzione sulle prestazioni.26
+il DFI conclude con i beneficiari una convenzione sulle prestazioni.27
 
 7 Il DFI e il DFE possono, nei limiti dei crediti autorizzati, accordare a istituzioni
 
@@ -645,10 +731,11 @@ scientifiche, segnatamente alle università cantonali e alle scuole universitari
 sapere e del trasferimento di tecnologia e di sapere; possono sostenere questi sforzi
 con altri provvedimenti. In merito sono applicabili i principi seguenti:
 
-24
 25
 26
 27
+
+10
 
 a.
 
@@ -670,37 +757,36 @@ d.
 il dipartimento competente conclude un contratto di prestazioni con le istituzioni beneficiarie. Il DFI può delegare questa competenza alla Segreteria di
 Stato; il DFE all’Ufficio federale della formazione professionale e della tecnologia (art. 31a LR);
 
-e.
-
-i servizi federali coordinano le loro misure di sostegno; garantiscono segnatamente che i contratti di prestazioni siano sufficientemente concertati per
-quanto concerne l’ammontare dei contribuiti, l’attribuzione dei compiti e le
-procedure di controllo. Nell’ambito dell’esame delle domande possono consultare a questo scopo esperti designati di comune accordo.27
-
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 Introdotto dal n. I dell’O del 28 giu. 2000 (RU 2000 1861). Nuovo testo giusta il n. I
 dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
 
-9
+Ordinanza sulla ricerca
+
+e.
 
 420.11
-Art. 10a28
 
-Scienza e ricerca
+i servizi federali coordinano le loro misure di sostegno; garantiscono segnatamente che i contratti di prestazioni siano sufficientemente concertati per
+quanto concerne l’ammontare dei contribuiti, l’attribuzione dei compiti e le
+procedure di controllo. Nell’ambito dell’esame delle domande possono consultare a questo scopo esperti designati di comune accordo.28
+
+Art. 10a29
 
 Dichiarazioni comuni d’intenti nell’ambito della COST
 
 Il DFI è autorizzato a decidere in merito alla conclusione di Dichiarazioni comuni
 d’intenti nell’ambito della Cooperazione Europea nel settore della ricerca scientifica
 e tecnica (COST). Può delegare questa competenza alla Segreteria di Stato.
-Art. 10b29
+Art. 10b30
 
 Rappresentanza nel Comitato della COST
 
-La Segreteria di Stato e l’Ufficio dell’integrazione DFAE/DFE30, in nome del Segretariato di Stato dell’economia (Seco)31, rappresentano la Svizzera nel Comitato di
-alti funzionari della COST.
-Art. 10c32
+La Segreteria di Stato e l’Ufficio dell’integrazione DFAE/DFE31, in nome della
+Segreteria di Stato dell’economia (SECO)32, rappresentano la Svizzera nel Comitato
+di alti funzionari della COST.
+Art. 10c33
 
 Accordo d’esecuzione per i programmi di cooperazione nell’ambito
 dell’Agenzia internazionale dell’energia (AIE) e dell’Agenzia
@@ -710,21 +796,17 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 nell’ambito dell’Agenzia internazionale dell’energia (AIE) e dell’Agenzia per
 l’energia nucleare (NEA) dell’Organizzazione per la cooperazione e lo sviluppo
 economico (OCSE). Può delegare tale competenza all’Ufficio federale dell’energia.
-Art. 10d33
+Art. 10d34
 
 Accordi di esecuzione nell’ambito della Comunità europea
 dell’energia nucleare (EURATOM)
 
 1 Il DFI è autorizzato a decidere il rinnovo di accordi di esecuzione nell’ambito
 
-dell’Accordo di cooperazione del 14 settembre 197834 tra la Confederazione Svizzera e la Comunità europea dell’energia nucleare nel campo della fusione termonucleare controllata e della fisica dei plasmi.
+dell’Accordo di cooperazione del 14 settembre 197835 tra la Confederazione Svizzera e la Comunità europea dell’energia nucleare nel campo della fusione termonucleare controllata e della fisica dei plasmi.
 2 La Segreteria di Stato è competente per le proroghe nell’ambito degli accordi di
 
 esecuzione in vigore.
-3 Il DFI e la Segreteria di Stato consultano in ogni caso l’Ufficio dell’integrazione
-
-DFAE/DFE, l’Ufficio federale dell’energia e l’Amministrazione federale delle
-finanze.
 
 28
 29
@@ -733,23 +815,29 @@ finanze.
 32
 33
 34
+35
 
-10
-
+Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
 Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
 Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuova denominazione giusta l’art. 21 n. 3 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
 RS 0.424.11
 
-Ordinanza sulla ricerca
-
-Art. 10e35
+11
 
 420.11
+
+Scienza e ricerca
+
+3 Il DFI e la Segreteria di Stato consultano in ogni caso l’Ufficio dell’integrazione
+
+DFAE/DFE, l’Ufficio federale dell’energia e l’Amministrazione federale delle
+finanze.
+Art. 10e36
 
 Rinnovo di delegazioni svizzere nell’ambito di cooperazioni
 internazionali
@@ -780,7 +868,7 @@ la Comunità europea dell’energia nucleare (EURATOM).
 che rientrano nella competenza della Commissione delle Comunità europee e
 l’Ufficio federale dell’energia per i progetti legati a EURATOM.
 
-Sezione 3bis:36 Contributi per la cooperazione scientifica bilaterale
+Sezione 3bis:37 Contributi per la cooperazione scientifica bilaterale
 (art. 16 cpv. 3 lett. d LR)
 
 Art. 10f
@@ -802,24 +890,26 @@ il conferimento di titoli universitari congiunti, il finanziamento di borse per 
 l’interesse per la politica scientifica nazionale e l’eccellenza scientifica del progetto,
 a condizione che i promotori dei progetti o le istituzioni di promovimento della
 ricerca mettano a disposizione mezzi appropriati.
-
-35
 36
+37
+
+12
 
 Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
 (RU 2004 4263).
 Introdotta dal n. I dell’O del 27 feb. 2008, in vigore dal 1° apr. 2008
 (RU 2008 683).
 
-11
+Ordinanza sulla ricerca
+
+Art. 10g
 
 420.11
 
-Scienza e ricerca
-
-Art. 10g
 Leading house
+
 1 Per ciascun Paese prioritario la Segreteria di Stato designa, dopo aver consultato
+
 l’Ufficio federale della formazione professionale e della tecnologia (UFFT), la
 Conferenza dei rettori delle università svizzere (CRUS) e la Conferenza svizzera dei
 rettori delle scuole universitarie professionali (CSSUP), una scuola universitaria
@@ -859,7 +949,8 @@ un rappresentante dell’UFFT;
 
 c.
 
-un rappresentante degli organi che in virtù del loro settore di competenza sono responsabili della valutazione (art. 10k cpv. 2);
+un rappresentante degli organi che in virtù del loro settore di competenza
+sono responsabili della valutazione (art. 10k cpv. 2);
 
 d.
 
@@ -877,8 +968,6 @@ Gruppi di lavoro bilaterali
 lavoro composti di rappresentanti della Svizzera e del Paese partner.
 2 La parte svizzera dei gruppi di lavoro si compone di:
 
-12
-
 a.
 
 un rappresentante della Segreteria di Stato, il quale copresiede il gruppo di
@@ -888,6 +977,12 @@ b.
 
 un rappresentante dell’UFFT;
 
+13
+
+420.11
+
+Scienza e ricerca
+
 c.
 
 un rappresentante del Dipartimento federale degli affari esteri (DFAE);
@@ -895,10 +990,6 @@ un rappresentante del Dipartimento federale degli affari esteri (DFAE);
 d.
 
 un rappresentante della leading house.
-
-Ordinanza sulla ricerca
-
-420.11
 
 3 Possono essere invitati a partecipare alle sedute i rappresentanti di altre istituzioni.
 
@@ -945,6 +1036,12 @@ durata, le modalità e gli importi di finanziamento, la partecipazione di terzi 
 modalità di rendiconto.
 4 La Segreteria di Stato comunica le decisioni ai responsabili dei progetti.
 
+14
+
+Ordinanza sulla ricerca
+
+420.11
+
 Sezione 4: Politica di ricerca, pianificazione
 (art. 20 a 27 LR)
 
@@ -954,18 +1051,7 @@ Finalità della politica svizzera di ricerca
 
 1 Il DFI fissa il termine entro il quale il Consiglio svizzero della scienza e della
 
-tecnologia deve presentare le sue proposte concernenti le finalità della politica svizzera di ricerca.37
-37
-
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-
-13
-
-420.11
-
-Scienza e ricerca
-
+tecnologia deve presentare le sue proposte concernenti le finalità della politica svizzera di ricerca.38
 2 Svolge le consultazioni secondo l’articolo 22 capoverso 2 della legge.
 
 Art. 12
@@ -996,11 +1082,11 @@ le ripercussioni a livello del personale e a livello finanziario.
 
 2 La Segreteria di Stato fissa il termine entro il quale le istituzioni di promovimento
 
-della ricerca devono presentare i loro programmi pluriennali.38
+della ricerca devono presentare i loro programmi pluriennali.39
 3 I Politecnici federali e gli istituti annessi coordinano i loro programmi pluriennali
 
-con la pianificazione secondo la legge federale dell’8 ottobre 199939 sull’aiuto alle
-università.40
+con la pianificazione secondo la legge federale dell’8 ottobre 199940 sull’aiuto alle
+università.41
 Art. 13
 
 Verificazione dei programmi pluriennali
@@ -1009,6 +1095,25 @@ Verificazione dei programmi pluriennali
 
 annua secondo l’articolo 27 della legge, la validità del suo programma pluriennale.
 2 Comunica al DFI i motivi per i quali sono necessarie modificazioni.
+
+38
+39
+40
+41
+
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+RS 414.20
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+
+15
+
+420.11
+
+Scienza e ricerca
 
 Art. 14
 
@@ -1019,28 +1124,12 @@ essere utilizzati i fondi; gli importi sono espressi in franchi e in percentuale
 dell’onere complessivo; a titolo di comparazione, devono essere menzionate le cifre
 corrispondenti dei due anni precedenti. La ripartizione prevista dev’essere motivata.
 
-38
-39
-40
-
-14
-
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-RS 414.20
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-
-Ordinanza sulla ricerca
-
-420.11
-
 Sezione 5: Disposizioni comuni per gli organi della ricerca
-(art. 28a, 31 e 31a LR)41
+(art. 28a, 31 e 31a LR)42
 
 Art. 15
 
-Rapporti42
+Rapporti43
 
 1 Le istituzioni di promovimento della ricerca e la Conferenza universitaria svizzera
 
@@ -1049,7 +1138,7 @@ attività.
 2 Le istituzioni di promovimento della ricerca includono nei loro programmi plurien-
 
 nali un rapporto su attività finanziate con risorse federali durante i quattro anni precedenti.
-Art. 15a43
+Art. 15a44
 
 Proprietà intellettuale
 
@@ -1058,10 +1147,12 @@ Proprietà intellettuale
 tive al promovimento della valorizzazione dei risultati della ricerca, tali condizioni
 comprendono in particolare i seguenti punti:
 
-41
 42
 43
 44
+45
+
+16
 
 a.
 
@@ -1083,13 +1174,7 @@ d.
 
 se l’istituzione per la quale il ricercatore lavora sfrutta i diritti di proprietà
 intellettuale sui risultati della ricerca, versa al ricercatore un equo compenso
-secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni44;
-
-e.
-
-se l’istituzione per la quale il ricercatore lavora non sfrutta i diritti di proprietà intellettuale sui risultati della ricerca entro sei mesi dall’annuncio da
-parte del ricercatore, quest’ultimo può chiedere il ritrasferimento dei diritti di
-proprietà intellettuale;
+secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni45;
 
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1861).
@@ -1097,12 +1182,17 @@ Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 RS 220
 
-15
+Ordinanza sulla ricerca
 
 420.11
-f.
 
-Scienza e ricerca
+e.
+
+se l’istituzione per la quale il ricercatore lavora non sfrutta i diritti di proprietà intellettuale sui risultati della ricerca entro sei mesi dall’annuncio da
+parte del ricercatore, quest’ultimo può chiedere il ritrasferimento dei diritti di
+proprietà intellettuale;
+
+f.
 
 se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi si
 ottengono risultati rilevanti in materia di diritti di proprietà intellettuale,
@@ -1119,4 +1209,25 @@ Sezione 6: Entrata in vigore
 Art. 16
 La presente ordinanza entra in vigore il 1° luglio 1985.
 
-16
+Disposizioni transitorie della modifica del 26 settembre 200846
+Per l’anno 2009 vige quanto segue:
+
+46
+
+a.
+
+i contributi per i costi indiretti di ricerca sono accordati sulla base dei contributi per i progetti di ricerca approvati nel 2009;
+
+b.
+
+i contributi sono versati in un’unica rata entro la fine dell’anno.
+
+RU 2008 4617
+
+17
+
+420.11
+
+18
+
+Scienza e ricerca

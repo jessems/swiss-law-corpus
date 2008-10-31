@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Verordnung vom 10. Juni 1985 zum Forschungs- und Innovationsförderungsgesetz (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20080401-de-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20081101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Forschungsgesetz
 420.11
 
 (Forschungsverordnung)
-vom 10. Juni 1985 (Stand am 1. April 2008)
+vom 10. Juni 1985 (Stand am 1. November 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 des Forschungsgesetzes vom 7. Oktober 19831 (FG)
@@ -85,7 +85,7 @@ Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 
 420.11
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
 Art. 3
@@ -223,7 +223,7 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
 
 420.11
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
 2 Das Staatssekretariat trifft in Kenntnis der Konsultationsergebnisse nach Absatz 1
@@ -232,8 +232,8 @@ diese dem EDI.10 Es kann sich dabei auf die Stellungnahme des Schweizerischen
 Wissenschafts- und Technologierates abstützen.
 3 Das EDI beantragt dem Bundesrat periodisch die Durchführung von ein bis drei
 
-Nationalen Forschungsprogrammen.11 Dabei berücksichtigt es den pro Beitragsperiode im Durchschnitt auf maximal zwölf Prozent der ordentlichen Bundesmittel des
-Schweizerischen Nationalfonds limitierten Gesamtaufwand für Nationale Forschungsprogramme.
+Nationalen Forschungsprogrammen.11 Dabei berücksichtigt es den pro Beitragsperiode im Durchschnitt auf maximal zwölf Prozent der ordentlichen Bundesmittel
+des Schweizerischen Nationalfonds limitierten Gesamtaufwand für Nationale Forschungsprogramme.
 Art. 7
 
 Durchführung der Programme
@@ -362,7 +362,7 @@ Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 
 c.
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
 die verbesserte Abstimmung von Fördermassnahmen hinsichtlich der Grundlagenforschung, des Wissens- und Technologietransfers sowie der Ausbildung des wissenschaftlichen Nachwuchses durch eine entsprechend orientierte und kohärente Förderungsstrategie.
@@ -505,7 +505,7 @@ zur Errichtung bestimmten Nationalen Forschungsschwerpunkte.
 
 420.11
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
 2 Er berücksichtigt bei der Regelung der Rechte und Pflichten der am Nationalen
@@ -567,9 +567,96 @@ Forschungsverordnung
 
 420.11
 
+2. Abschnittter:24 Beiträge für indirekte Forschungskosten (Overhead)
+(Art. 7 Abs. 3 und Art. 8 Abs. 5 FG)
+
+Art. 8i
+
+Zweck und Beitragsberechtigung
+
+1 Beiträge für indirekte Forschungskosten (Overhead) dienen der teilweisen Abgel-
+
+tung der Kosten, die den Institutionen durch Forschungsvorhaben entstehen, welche
+der Schweizerische Nationalfonds im Rahmen seiner Forschungsförderung unterstützt.
+2 Der Schweizerische Nationalfonds kann Overheadbeiträge an folgende Institutio-
+
+nen entrichten:
+a.
+
+Organe der Hochschulforschung;
+
+b.
+
+vom Bund nach Artikel 16 Absatz 3 Buchstabe c des Gesetzes unterstützte
+Forschungsstätten;
+
+c.
+
+weitere vom Bund oder von den Kantonen unterstützte, nicht gewinnorientierte Forschungsinstitutionen.
+
+Art. 8j
+
+Bemessung, Ausrichtung und Auszahlung
+
+1 Der Schweizerische Nationalfonds bemisst die Overheadbeiträge aufgrund der von
+
+ihm jeweils im Vorjahr bewilligten Projektbeiträge, im Rahmen:
+a.
+
+der bewilligten Kredite; und
+
+b.
+
+des maximalen Beitragssatzes, den das Parlament im massgeblichen Finanzierungsbeschluss jeweils festlegt.
+
+2 Er bewilligt die Beiträge mittels Verfügungen.
+3 Die Auszahlung der Beiträge erfolgt je zur Hälfte jeweils am Ende des ersten und
+
+des dritten Quartals des Kalenderjahres.
+Art. 8k
+
+Reglement
+
+1 Der Schweizerische Nationalfonds erlässt ein Reglement über die Overheadbei-
+
+träge, in welchem er namentlich Folgendes regelt:
+a.
+
+die Förderinstrumente, die ein Anrecht auf Overheadbeiträge geben können;
+
+b.
+
+die Rückzahlung von Overheadbeiträgen in begründeten Fällen wie beispielsweise bei Nichtdurchführung eines Projektes.
+
+2 Das Reglement bedarf der Genehmigung durch den Bundesrat.
+
+24
+
+Eingefügt durch Ziff.I der V vom 26. Sept. 2008, in Kraft seit 1. Nov. 2008
+(AS 2008 4617).
+
+9
+
+420.11
+
+Art. 8l
+
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
+
+Berichterstattung und Kontrolle
+
+1 Der Schweizerische Nationalfonds erstattet dem EDI pro Beitragsperiode Bericht
+
+über die Overheadbeitragszusprachen. Er legt dabei namentlich die Beitragsverteilung nach Institutionen, nach Förderinstrumenten und nach Fachbereichen dar.
+2 Das EDI prüft im Rahmen der Kontrolle zur Leistungsvereinbarung nach Arti-
+
+kel 31a des Gesetzes, ob der im massgeblichen Finanzierungsbeschluss festgelegte
+maximale Beitragssatz (Art. 8j Abs. 1 Bst. b) eingehalten ist, und genehmigt gegebenenfalls den Bericht.
+
 3. Abschnitt:
 Direkte Beiträge und andere Massnahmen der Bundesverwaltung
-(Art. 6 Abs. 3 und 4 sowie Art. 15 und 16 FG)24
+(Art. 6 Abs. 3 und 4 sowie Art. 15 und 16 FG)25
 
 Art. 9
 
@@ -607,17 +694,28 @@ Beiträge und andere Massnahmen
 Aufgaben zuständigen Departement, in Zweifelsfällen dem EDI einzureichen.
 2 Jedes Gesuch ist zu begründen. Es enthält in der Regel:
 
+25
+
+10
+
 a.
 
 Angaben über Aufgaben und Organisation des Gesuchsstellers;
 
 b.
 
-eine Darstellung der gegenwärtigen und geplanten Tätigkeiten und der Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
+eine Darstellung der gegenwärtigen und geplanten Tätigkeiten und der
+Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
 
 c.
 
 eine Übersicht über die zur Erfüllung der Aufgaben benötigten Aufwendungen, die finanzielle Situation und die vom Bund erwarteten Leistungen.
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+
+Forschungsverordnung
+
+420.11
 
 3 Die Höhe der Beiträge und die Massnahmen zugunsten der wissenschaftlichen
 
@@ -627,27 +725,11 @@ stehen sowohl zu den Eigenleistungen als auch zur Kostenbeteiligung anderer inte
 
 Gesetzes, über die administrative Zusammenfassung sowie über die zweckmässige
 Organisation von Forschungsstätten nach Artikel 16 Absatz 1 des Gesetzes. Es regelt
-die Umsetzung und das Verfahren nach Artikel 16 Absatz 2 des Gesetzes selbstständig und erarbeitet dazu Richtlinien, die vom Bundesrat genehmigt werden.25
-
-24
-25
-
-Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
-(AS 2004 4263).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-
-9
-
-420.11
-
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
-
+die Umsetzung und das Verfahren nach Artikel 16 Absatz 2 des Gesetzes selbstständig und erarbeitet dazu Richtlinien, die vom Bundesrat genehmigt werden.26
 5 Das zuständige Departement entscheidet, gestützt auf Artikel 16 Absatz 7 des
 
 Gesetzes, über Beitragszusprachen an Forschungsinstitutionen und wissenschaftliche
-Hilfsdienste.26
+Hilfsdienste.27
 6 Das EDI kann Institutionen, die den Dialog zwischen Wissenschaft und Gesell-
 
 schaft fördern, im Rahmen der bewilligten Kredite Beiträge gewähren. Dabei sind
@@ -658,7 +740,7 @@ Die Unterstützung erfolgt in Form von festen Beiträgen. Diese können einmalig
 
 b.
 
-Das EDI schliesst mit den Begünstigten eine Leistungsvereinbarung ab.27
+Das EDI schliesst mit den Begünstigten eine Leistungsvereinbarung ab.28
 
 7 Das EDI und das EVD können wissenschaftlichen Institutionen, namentlich den
 
@@ -670,8 +752,6 @@ weiteren Massnahmen unterstützen. Dabei sind folgende Grundsätze zu beachten:
 26
 27
 28
-
-10
 
 a.
 
@@ -696,34 +776,35 @@ Leistungsvereinbarung ab. Das EDI kann diese Kompetenz an das Staatssekretariat 
 e.
 
 Die Bundesstellen koordinieren ihre Fördermassnahmen; sie stellen namentlich sicher, dass die Leistungsvereinbarungen hinsichtlich Höhe der Beiträge,
-Aufgabenzuweisung und Kontrollverfahren ausreichend aufeinander abgestimmt sind. Im Rahmen der Gesuchsprüfung können sie zu diesem Zweck
-gemeinsam beauftragte Fachleute beiziehen.28
-
+Aufgabenzuweisung und Kontrollverfahren ausreichend aufeinander abgeEingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
 Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1861). Fassung gemäss Ziff. I
 der V vom 15. Sept. 2004, in Kraft seit 1. März 2004 (AS 2004 4263).
 Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
-(AS 2004 4263).
 
-Forschungsverordnung
-
-Art. 10a29
+11
 
 420.11
+
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
+
+stimmt sind. Im Rahmen der Gesuchsprüfung können sie zu diesem Zweck
+gemeinsam beauftragte Fachleute beiziehen.29
+Art. 10a30
 
 Gemeinsame Absichtserklärungen auf dem Gebiete von COST
 
 Das EDI ist befugt, den Abschluss von gemeinsamen Absichtserklärungen im Rahmen der Europäischen Zusammenarbeit auf dem Gebiet der wissenschaftlichen und
 technischen Forschung (COST) zu beschliessen. Es kann diese Kompetenz dem
 Staatssekretariat übertragen.
-Art. 10b30
+Art. 10b31
 
 Vertretung im Ausschuss der COST
 
-Das Staatssekretariat und das Integrationsbüro EDA/EVD im Namen des Staatssekretariats für Wirtschaft (seco)31 vertreten die Schweiz im Ausschuss Hoher Beamter
-der COST.
-Art. 10c32
+Das Staatssekretariat und das Integrationsbüro EDA/EVD im Namen des Staatssekretariats für Wirtschaft (SECO)32 vertreten die Schweiz im Ausschuss Hoher Beamter der COST.
+Art. 10c33
 
 Vollzugsübereinkommen für die Zusammenarbeitsprogramme
 im Rahmen der Internationalen Energie-Agentur (IEA) und
@@ -732,31 +813,31 @@ der Nuklearenergie-Agentur (NEA)
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation ist befugt, den Abschluss von Vollzugsübereinkommen sowie die Beteiligung an
 deren zugeordneten neuen Projekten zur Zusammenarbeit in der Energieforschung
 im Rahmen der Internationalen Energie-Agentur (IEA) und der NuklearenergieAgentur (NEA) der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) zu beschliessen. Es kann diese Kompetenz dem Bundesamt für Energie übertragen.
-Art. 10d33
+Art. 10d34
 
 Vollzugsübereinkommen im Rahmen der Europäischen
 Atomgemeinschaft (EURATOM)
 
 1 Das EDI ist befugt, die Erneuerung von Vollzugsübereinkommen im Rahmen des
 
-Abkommens vom 14. September 197834 über die Zusammenarbeit zwischen der
+Abkommens vom 14. September 197835 über die Zusammenarbeit zwischen der
 Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft auf
 dem Gebiet der kontrollierten Kernfusion und der Plasmaphysik zu beschliessen.
 2 Für Verlängerungen im Rahmen geltender Vollzugsübereinkommen ist das Staats-
 
 sekretariat zuständig.
-3 Das EDI und das Staatssekretariat konsultieren in jedem Fall das Integrationsbüro
-
-EDA/EVD, das Bundesamt für Energie und die Eidgenössische Finanzverwaltung
-(EFD).
-
 29
 30
 31
 32
 33
 34
+35
 
+12
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
 Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
 Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
 Ausdruck gemäss Art. 21 Ziff. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
@@ -767,14 +848,15 @@ Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
 (AS 2004 4263).
 SR 0.424.11
 
-11
+Forschungsverordnung
 
 420.11
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
+3 Das EDI und das Staatssekretariat konsultieren in jedem Fall das Integrationsbüro
 
-Art. 10e35
+EDA/EVD, das Bundesamt für Energie und die Eidgenössische Finanzverwaltung
+(EFD).
+Art. 10e36
 
 Erneuerung von Schweizer Delegationen im Rahmen internationaler
 Kooperationen
@@ -805,7 +887,7 @@ bei der Europäischen Atomgemeinschaft (EURATOM).
 schaften konsultiert es das Integrationsbüro EDA/EVD und bei an EURATOM
 gebundenen Vorhaben das Bundesamt für Energie.
 
-3. Abschnittbis:36
+3. Abschnittbis:37
 Beiträge zur bilateralen wissenschaftlichen Zusammenarbeit
 (Art. 16 Abs. 3 Bst. d FG)
 
@@ -826,27 +908,28 @@ von Laboratorien, die Verleihung von gemeinsamen Hochschulabschlüssen, die
 Finanzierung von Stipendien für den Austausch von Studierenden und Forschenden
 sowie durch punktuelle Projekte.
 3 Projekte werden unterstützt, wenn die Partnerländer die Reziprozität gewährleisten.
-4 Wenn das wissenschaftspolitische Interesse für die Schweiz und die wissenschaftli-
 
-che Exzellenz eines Projekts dies rechtfertigen, kann das Staatssekretariat vom
-Grundsatz der Reziprozität absehen, sofern die Träger der Projekte oder Institutionen
-der Forschungsförderung angemessene Mittel zur Verfügung stellen.
-
-35
 36
-
-12
+37
 
 Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
 (AS 2004 4263).
 Eingefügt durch Ziff. I der V vom 27. Febr. 2008 , in Kraft seit 1. April 2008
 (AS 2008 683).
 
-Forschungsverordnung
-
-Art. 10g
+13
 
 420.11
+
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
+
+4 Wenn das wissenschaftspolitische Interesse für die Schweiz und die wissenschaft-
+
+liche Exzellenz eines Projekts dies rechtfertigen, kann das Staatssekretariat vom
+Grundsatz der Reziprozität absehen, sofern die Träger der Projekte oder Institutionen
+der Forschungsförderung angemessene Mittel zur Verfügung stellen.
+Art. 10g
 
 Leading House
 
@@ -869,7 +952,10 @@ Schwerpunktländern während der vierjährigen Beitragsperiode zugesprochen werd
 kann.
 2 Das Staatssekretariat schliesst mit jedem Leading House einen Leistungsvertrag ab,
 
-der die Ziele der bilateralen wissenschaftlichen Zusammenarbeit aufgrund des genehmigten Zusammenarbeitsplans, die vom Leading House zu erbringenden Leistungen und die Vorgaben zur Berichterstattung (Reporting und Controlling) festlegt.
+der die Ziele der bilateralen wissenschaftlichen Zusammenarbeit aufgrund des
+genehmigten Zusammenarbeitsplans, die vom Leading House zu erbringenden
+Leistungen und die Vorgaben zur Berichterstattung (Reporting und Controlling)
+festlegt.
 Art. 10i
 
 Nationaler Steuerungsausschuss
@@ -900,7 +986,14 @@ des Leading House.
 3 Vertreterinnen und Vertreter weiterer Institutionen können mit beratender Stimme
 
 zu den Sitzungen eingeladen werden.
+
+14
+
+Forschungsverordnung
+
 Art. 10j
+
+420.11
 
 Gemischte Arbeitsgruppen
 
@@ -911,14 +1004,6 @@ Länder zusammengesetzte Arbeitsgruppe ein.
 2 Die Schweizer Vertretung in der Arbeitsgruppe setzt sich zusammen aus je einer
 
 Vertreterin oder einem Vertreter:
-
-13
-
-420.11
-
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
-
 a.
 
 des Staatssekretariats; diese Person hat das Co-Präsidium inne;
@@ -984,20 +1069,22 @@ bilateralen Arbeitsgruppen weitergeleitet, die die Projekte aufgrund der Grunds�
 in den bilateralen Abkommen, der Prioritäten der bilateralen wissenschaftlichen
 Zusammenarbeit und der von beiden Seiten zur Verfügung gestellten Mittel prüfen.
 
+15
+
+420.11
+
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
+
 3
 
 Die von den bilateralen Arbeitsgruppen ausgewählten Projekte werden in einem
-Leistungsvertrag zwischen dem Staatssekretariat und dem Leading House festgehalten. Der Leistungsvertrag vermerkt für jedes Projekt den Inhalt, die Dauer, die Finanzierungsmodalitäten und Beträge, die Beteiligung Dritter und das Reporting.
+Leistungsvertrag zwischen dem Staatssekretariat und dem Leading House festgehalten. Der Leistungsvertrag vermerkt für jedes Projekt den Inhalt, die Dauer, die
+Finanzierungsmodalitäten und Beträge, die Beteiligung Dritter und das Reporting.
 
 4
 
 Das Staatssekretariat teilt den Projektverantwortlichen die Entscheide mit.
-
-14
-
-Forschungsverordnung
-
-420.11
 
 4. Abschnitt: Forschungspolitische Planung
 (Art. 20–27 FG)
@@ -1009,7 +1096,7 @@ Ziele für eine schweizerische Forschungspolitik
 1 Das EDI setzt dem Schweizerischen Wissenschafts- und Technologierat eine Frist,
 
 in der er seine Vorschläge zu den Zielen für eine schweizerische Forschungspolitik
-einzureichen hat.37
+einzureichen hat.38
 2 Es führt die Konsultation nach Artikel 22 Absatz 2 des Gesetzes durch.
 
 Art. 12
@@ -1038,25 +1125,17 @@ welche personellen und finanziellen Auswirkungen zu erwarten sind.
 
 2 Das Staatssekretariat setzt den Institutionen der Forschungsförderung eine Frist, in
 
-der sie ihre Mehrjahresprogramme einzureichen haben.38
+der sie ihre Mehrjahresprogramme einzureichen haben.39
 3 Die Eidgenössischen Technischen Hochschulen und ihre Annexanstalten koordi-
 
-nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199939.40
-Art. 13
+nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199940.41
 
-Überprüfung der Mehrjahresprogramme
-
-1 Bei der Erstellung der Jahresplanung nach Artikel 27 des Gesetzes überprüft jedes
-
-Forschungsorgan sein Mehrjahresprogramm auf dessen Gültigkeit.
-2 Es teilt dem EDI allenfalls mit, aus welchen Gründen Änderungen erforderlich
-
-sind.
-
-37
 38
 39
 40
+41
+
+16
 
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
@@ -1066,37 +1145,45 @@ SR 414.20
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 
-15
+Forschungsverordnung
+
+Art. 13
 
 420.11
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
+Überprüfung der Mehrjahresprogramme
 
+1 Bei der Erstellung der Jahresplanung nach Artikel 27 des Gesetzes überprüft jedes
+
+Forschungsorgan sein Mehrjahresprogramm auf dessen Gültigkeit.
+2 Es teilt dem EDI allenfalls mit, aus welchen Gründen Änderungen erforderlich
+
+sind.
 Art. 14
 
 Verteilungsplan der Institutionen der Forschungsförderung
 
 Der Verteilungsplan zeigt, wie die Mittel im kommenden Jahr verwendet werden
 sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum
-Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die geplante Verteilung ist zu begründen.
+Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die
+geplante Verteilung ist zu begründen.
 
 5. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
-(Art. 28a, 31 und 31a FG)41
+(Art. 28a, 31 und 31a FG)42
 
 Art. 15
 
-Berichterstattung42
+Berichterstattung43
 
 1 Die Institutionen der Forschungsförderung und die Schweizerische Universitäts-
 
 konferenz berichten dem EDI summarisch zuhanden den Geschäftsbericht über ihre
-Tätigkeit.43
+Tätigkeit.44
 2 Über
 
 die in den vier vorangegangenen Jahren mit Bundesmitteln finanzierten
 Tätigkeiten berichten die Institutionen der Forschungsförderung in den Mehrjahresprogrammen.
-Art. 15a44
+Art. 15a45
 
 Geistiges Eigentum
 
@@ -1105,12 +1192,10 @@ Geistiges Eigentum
 rung der Verwertung von Forschungsergebnissen, so umfassen diese Bedingungen
 insbesondere folgende Punkte:
 
-41
 42
 43
 44
-
-16
+45
 
 a.
 
@@ -1122,28 +1207,31 @@ Der oder die Forschende, welcher oder welche in Ausübung seiner oder ihrer
 mit Bundesmitteln finanzierten Tätigkeit immaterialgüterrechtlich relevante
 Forschungsresultate erzeugt, hat die arbeitgebende Institution zu informieren;
 
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+
+17
+
+420.11
+
+Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
+
 c.
 
 Der oder die Forschende und seine oder ihre arbeitgebende Institution verpflichten sich, die Verwertung von Immaterialgüterrechten an Forschungsresultaten nicht durch vorzeitige Veröffentlichungen oder in anderer Weise
 zu beeinträchtigen;
 
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-
-Forschungsverordnung
-
-420.11
-
 d.
 
 Verwertet die arbeitgebende Institution Immaterialgüterrechte an Forschungsresultaten, so leistet sie dem oder der Forschenden eine angemessene
-Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts45;
+Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts46;
 
 e.
 
@@ -1165,15 +1253,21 @@ geknüpften Verpflichtungen nicht nach, kann der Bund die ausgerichteten Subvent
 Art. 16
 Diese Verordnung tritt am 1. Juli 1985 in Kraft.
 
-45
+Übergangsbestimmungen zur Änderung vom 26. September 200847
+Für das Jahr 2009 gilt Folgendes:
 
-SR 220
-
-17
-
-420.11
+46
+47
 
 18
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
+a.
+
+Die Overheadbeiträge werden aufgrund von im Jahre 2009 bewilligten Projektbeiträgen ausgerichtet;
+
+b.
+
+Die Auszahlung der Beiträge erfolgt einmalig spätestens Ende Jahr.
+
+SR 220
+AS 2008 4617
