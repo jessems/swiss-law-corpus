@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.4215"
 title: "REGLEMENT über die Mitarbeiterinnen- und Mitarbeitergespräche"
 lang: "de"
-version: "2001-05-01"
-source: "https://www.lexfind.ch/tolv/87746/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/87747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17793"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 2.4215
 REGLEMENT
 über die Mitarbeiterinnen- und Mitarbeitergespräche
-(vom 13. März 20011; Stand am 1. Januar 2007)
+(vom 13. März 2001 1 ; Stand am 1. November 2008)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 40 Absatz 5 der Personalverordnung2,
+gestützt auf Artikel 40 Absatz 5 der Personalverordnung 2 ,
 beschliesst:
 Artikel 1
 
@@ -25,8 +25,7 @@ Die Mitarbeiterinnen- und Mitarbeitergespräche (MAG) bezwecken:
 a) die Angestellten zu motivieren und zu fördern, indem die Leistung und
 das Verhalten beurteilt, die Stärken aufgezeigt sowie Lob und Anerkennung für gute Leistungen ausgesprochen werden. Im Gespräch sollen
 weitere Verbesserungsmöglichkeiten aufgezeigt, Leistungsstandards
-und Leistungsziele vereinbart sowie Laufbahnvorstellungen erörtert
-werden;
+und Leistungsziele vereinbart sowie Laufbahnvorstellungen erörtert werden;
 b) die Entwicklung der Organisation zu begünstigen, indem der Einsatz der
 Angestellten optimiert und Leistungshindernisse in der Arbeitsorganisation, in den Arbeitsmitteln oder in anderen Bereichen aufgezeigt werden.
 Im Gespräch werden allfällige neue Aufgaben zugeteilt und die Stellenbeschreibung entsprechend angepasst. Das MAG soll die Grundlage
@@ -41,16 +40,21 @@ Artikel 2
 
 Geltungsbereich
 
-Dieses Reglement gilt für die Angestellten, die der Personalverordnung3 unterstellt sind, mit Ausnahme der vom Volk gewählten Personen.
+1 Dieses
 
+Reglement gilt für die Angestellten, die der Personalverordnung
+unterstellt sind, mit Ausnahme der vom Volk gewählten Personen.
+2 Der Regierungsrat kann für besondere Angestelltenkategorien, namentlich
+für Lehrpersonen, von den Bestimmungen dieses Reglements abweichen. 3
 ___________
 1
-2
-3
 
-AB vom 23. März 2001.
+AB vom 23. März 2001
 RB 2.4211
-RB 2.4211
+3
+Eingefügt durch RRB vom 21. Oktober 2008, in Kraft gesetzt auf den 1. November 2008
+(AB vom 31. Oktober 2008).
+2
 
 1
 
@@ -77,8 +81,7 @@ Unterlagen und Vorbereitung
 
 1 Das Amt für Personal stellt den Direktionen die erforderlichen Unterlagen,
 
-namentlich den Beurteilungs- und Vorbereitungsbogen sowie das Ergebnisblatt zur Verfügung. In Absprache mit dem Amt für Personal können die
-Direktionen den Beurteilungs- und Vorbereitungsbogen anpassen.
+namentlich den Beurteilungs- und Vorbereitungsbogen sowie das Ergebnisblatt zur Verfügung. In Absprache mit dem Amt für Personal können die Direktionen den Beurteilungs- und Vorbereitungsbogen anpassen.
 2 Die Angestellten benutzen zur Vorbereitung des MAG den gleichen Beurteilungs- und Vorbereitungsbogen wie die Vorgesetzten.
 3 Die Vorbereitung der Leistungs- und Verhaltensbeurteilung stützt sich auf
 die in der Stellenbeschreibung festgelegten und im vorausgegangenen
@@ -90,7 +93,6 @@ Leitfaden für die MAG
 1 Das Amt für Personal erlässt einen Leitfaden, der die Standardkriterien
 
 zum Arbeits- und Führungsverhalten sowie das Beurteilungsschema enthält.
-
 2 In Absprache mit dem Amt können die Direktionen die Kriterien und das
 
 Beurteilungsschema nach Bedarf ändern oder ergänzen.
@@ -143,14 +145,10 @@ Artikel 10
 
 Lohnwirksamkeit der Leistungs- und Verhaltensbeurteilung
 
-Ein Stufenanstieg nach Artikel 40 Absatz 3 der Personalverordnung4 setzt
+Ein Stufenanstieg nach Artikel 40 Absatz 3 der Personalverordnung setzt
 eine Qualifikation «Anforderungen und Zielvorgaben deutlich und in allen
 wichtigen Bereichen übertroffen» (Art. 7 Abs. 3 Bst. a) oder «Anforderungen
 und Zielvorgaben erfüllt» (Art. 7 Abs. 3 Bst. b) voraus.
-___________
-4
-
-RB 2.4211
 
 3
 
@@ -166,6 +164,7 @@ Artikel 12
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Mai 2001 in Kraft.
+
 Im Namen des Regierungsrates
 Der Landammann: Martin Furrer
 Der Kanzleidirektor: Dr. Peter Huber
