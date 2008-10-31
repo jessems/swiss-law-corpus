@@ -1,0 +1,66 @@
+---
+jurisdiction: "GE"
+number: "F 3 10.01"
+title: "Règlement d'exécution de la loi sur les manifestations sur le domaine public"
+lang: "fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/179312/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31797"
+format: "pdf"
+---
+
+Règlement d'exécution de la loi sur les
+manifestations sur le domaine public
+(RMDPu)
+
+F 3 10.01
+
+Tableau historique
+du 15 octobre 2008
+(Entrée en vigueur : 1 er novembre 2008)
+
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu les articles 4 et 11 de la loi sur les manifestations sur le domaine public, du 26 juin 2008 (ci-après : la loi),
+arrête :
+Art. 1 Autorité compétente
+Le département des institutions (ci-après : département) est chargé de l'application du présent règlement.
+Art. 2 Procédure d'autorisation
+1 Les demandes d'autorisation au sens de l'article 4 de la loi doivent être présentées au département au moins 30 jours à l'avance. En cas d'événement exceptionnel, ce délai peut être
+réduit à 48 heures.
+2 Les demandes d'autorisation indiquent :
+a) le thème de la manifestation;
+b) la date, l'heure et la durée de la manifestation;
+c) le déroulement prévu de la manifestation, notamment le lieu ou l'itinéraire souhaité en cas de défilé ou de cortège;
+d) le nombre approximatif de personnes attendues;
+e) les coordonnées complètes (nom, prénom, adresse, numéro de téléphone et, le cas échéant, numéro de télécopie ou adresse électronique du ou des organisateurs).
+Art. 3 Collaboration
+1 Sur demande du département, le ou les organisateurs sont tenus de fournir tous les renseignements complémentaires utiles à la fixation des modalités, charges et conditions de la
+manifestation (art. 5, al. 1, de la loi).
+2 Dans la mesure du possible, le département fixe les modalités, charges et conditions de la manifestation d'entente avec le ou les organisateurs, en tenant compte des intérêts privés
+et publics en présence (art. 5, al. 2, de la loi).
+Art. 4 Masques et déguisements
+1 La compétence attribuée au Conseil d'Etat par l'article 6, alinéa 1, lettre a, de la loi est déléguée au département.
+2 Les demandes d'autorisation doivent être présentées au département conformément aux dispositions de l'article 2 du présent règlement.
+Art. 5 Distribution d'écrits et récolte de signatures
+La distribution ou la vente d'écrits ou d'autres supports d'expression de la liberté d'opinion, ainsi que la récolte de signatures à l'appui d'une initiative populaire, d'une demande de
+référendum ou d'une pétition, ne sont pas soumises à autorisation lorsqu'elles sont effectuées par une ou des personnes isolées en dehors d'installations fixes.
+Art. 6 Emolument
+Le département peut percevoir un émolument de 20 F à 500 F (art. 4, al. 4, de la loi).
+Art. 7 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er novembre 2008.
+
+RSG
+
+Intitulé
+
+F 3 10.01
+
+R d’exécution de la loi sur les manifestations sur le domaine public
+
+Modification : néant
+
+Date d'adoption
+15.10.2008
+
+Entrée en vigueur
+01.11.2008
