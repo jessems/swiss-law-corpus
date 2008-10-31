@@ -4,414 +4,282 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/52"
 title: "Règlement interne du 17 décembre 2003 du Conseil des Écoles polytechniques fédérales (Règlement du Conseil des EPF)"
 lang: "fr"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20050501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20050501-fr-pdf-a.pdf"
-format: "pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20081101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-52-20081101-fr-xml-6.xml"
+format: "akn"
 ---
 
-Règlement interne
-du Conseil des Ecoles polytechniques fédérales
-
 414.110.2
+
+Règlement interne<br>du Conseil des Écoles polytechniques fédérales
 
 (Règlement du Conseil des EPF)
-du 17 décembre 2003 (Etat le 19 avril 2005)
+
+du 17 décembre 2003 (État le 1<sup>er</sup> novembre 2008)
 
 Le Conseil des EPF,
-vu l’art. 25, al. 1, let. h, de la loi du 4 octobre 1991 sur les EPF1,
+
+vu l’art. 25, al. 1, let. h, de la loi du 4 octobre 1991 sur les EPF[^1],
+
 arrête:
 
-Section 1
+# Section 1 Séances du Conseil des EPF
 
-Séances du Conseil des EPF
+###### Art. 1 Planification des séances
 
-Art. 1
+<sup>1</sup> Le Conseil des EPF se réunit en séance ordinaire selon un calendrier annuel préétabli.
 
-Planification des séances
+<sup>2</sup> En cas d’urgence, le président peut convoquer une séance extraordinaire, de sa propre initiative ou sur proposition d’un membre du Conseil des EPF.
 
-1 Le Conseil des EPF se réunit en séance ordinaire selon un calendrier annuel pré-
+###### Art. 2 Préparation des séances
 
-établi.
-2 En cas d’urgence, le président peut convoquer une séance extraordinaire, de sa
+<sup>1</sup>
 
-propre initiative ou sur proposition d’un membre du Conseil des EPF.
-Art. 2
+Les participants reçoivent en règle générale quatorze jours avant la séance:
 
-Préparation des séances
+- a. une invitation précisant le lieu et l’heure de la séance;
+- b. l’ordre du jour;
+- c. les documents nécessaires.
 
-1 Les participants reçoivent en règle générale quatorze jours avant la séance:
+<sup>2</sup> Le président établit l’ordre du jour.[^2] L’ordre du jour comprend les affaires parvenues au stade de la décision et les propositions préalablement soumises.
 
-a.
+<sup>3</sup>
 
-une invitation précisant le lieu et l’heure de la séance;
+Reçoivent les documents mentionnés à l’al. 1, en plus des membres du Conseil des EPF:
 
-b.
+- a. les directeurs des établissements de recherche
+- b. les présidents des assemblées d’école, qui ne reçoivent toutefois pas les documents relatifs aux élections de professeurs.[^3]
 
-l’ordre du jour;
+<sup>4</sup> Le secrétaire d’État à l’éducation et à la recherche reçoit l’ordre du jour.[^4]
 
-c.
+<sup>5</sup> Le président peut remettre certains documents de séance uniquement aux membres du Conseil des EPF.[^5]
 
-les documents nécessaires.
+<sup>6</sup> Les documents de séance sont confidentiels.[^6]
 
-2 Le président établit l’ordre du jour.2 L’ordre du jour comprend les affaires par-
-
-venues au stade de la décision et les propositions préalablement soumises.
-3 Reçoivent l’ordre du jour, en plus des participants à la séance:
-
-a.
-
-les directeurs des établissements de recherche;
-
-b.
-
-les présidents des assemblées d’école.
-
-RO 2004 633
-1
-RS 414.110
-2
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
-depuis le 1er mai 2005 (RO 2005 1753).
-
-1
-
-414.110.2
-Art. 33
-
-Haute école
-
-Participants aux séances
+###### Art. 3[^7] Participants aux séances
 
 Participent aux séances du Conseil des EPF, en plus des membres:
-a.
 
-la personne qui tient le procès-verbal;
+- a. le directeur administratif;
+- b. la personne qui tient le procès-verbal;
+- c. le responsable de la communication;
+- d. en fonction du besoin: d’autres collaborateurs de l’état-major du Conseil des EPF ou des experts externes.
 
-b.
+###### Art. 4 Droit de proposition et de vote
 
-le responsable de la communication;
+<sup>1</sup> Les membres du Conseil des EPF ont le droit de proposition et de vote. Le droit de vote est personnel; il n’est pas transférable.
 
-c.
+<sup>2</sup> Les autres participants aux séances ont voix consultative.
 
-en fonction du besoin: d’autres collaborateurs de l’état-major du Conseil des
-EPF ou des experts externes.
+<sup>3</sup> Les directeurs des établissements de recherche qui ne sont pas représentés au sein du Conseil des EPF ainsi que les présidents des assemblées d’école ont le droit de proposer des affaires qui relèvent de leur domaine.
 
-Art. 4
+###### Art. 4a[^8] Collégialité
 
-Droit de proposition et de vote
+Le Conseil des EPF agit et prend ses décisions de manière collégiale.
 
-1 Les membres du Conseil des EPF ont le droit de proposition et de vote. Le droit de
+###### Art. 4b[^9] Secret des délibérations
 
-vote est personnel; il n’est pas transférable.
-2 Les autres participants aux séances ont voix consultative.
-3 Les directeurs des établissements de recherche qui ne sont pas représentés au sein
+<sup>1</sup> Les délibérations du Conseil des EPF sont secrètes.
 
-du Conseil des EPF ainsi que les présidents des assemblées d’école ont le droit de
-proposer des affaires qui relèvent de leur domaine.
-Art. 5
+<sup>2</sup> Les membres du Conseil des EPF, les collaborateurs de l’état-major, de même que les autres participants pour autant qu’on le leur ait expressément signifié sont tenus au secret des délibérations.
 
-Quorum
+###### Art. 5 Quorum
 
-Le Conseil des EPF délibère valablement lorsque la moitié au moins des votants sont
-présents.
-Art. 6
+Le Conseil des EPF délibère valablement lorsque la moitié au moins des votants sont présents.
 
-Approbation et modification de l’ordre du jour
+###### Art. 6 Approbation et modification de l’ordre du jour
 
-1 L’ordre du jour est approuvé au début de la séance à la majorité simple des votants.
-2 Les modifications quant à la succession des points figurant à l’ordre du jour ainsi
+<sup>1</sup> L’ordre du jour est approuvé au début de la séance à la majorité simple des votants.
 
-que la suppression de points peuvent être décidées en tout temps à la majorité simple
-des votants.
-3 La mise à l’ordre du jour d’un nouveau point peut être décidée en tout temps à la
+<sup>2</sup> Les modifications quant à la succession des points figurant à l’ordre du jour ainsi que la suppression de points peuvent être décidées en tout temps à la majorité simple des votants.
 
-majorité des deux tiers des membres du Conseil des EPF présents.
-Art. 7
+<sup>3</sup> La mise à l’ordre du jour d’un nouveau point peut être décidée en tout temps à la majorité des deux tiers des membres du Conseil des EPF présents.
 
-Prise de décision
+###### Art. 7 Prise de décision
 
-1 Les affaires stratégiques sont en général agendées une première fois pour être dis-
+<sup>1</sup> Les affaires stratégiques sont en général agendées une première fois pour être discutées. Les décisions sont prises lors d’une des séances suivantes.
 
-cutées. Les décisions sont prises lors d’une des séances suivantes.
-2 Pour chaque affaire parvenue au stade de la décision, les décisions sont prises sur
+<sup>2</sup> Pour chaque affaire parvenue au stade de la décision, les décisions sont prises sur la base d’une proposition motivée par écrit et d’un projet écrit de dispositif de décision. Le dispositif de décision contient également des informations sur l’exécution.
 
-la base d’une proposition motivée par écrit et d’un projet écrit de dispositif de décision. Le dispositif de décision contient également des informations sur l’exécution.
-3 Le Conseil des EPF prend ses décisions à la majorité simple des voix exprimées.
+<sup>3</sup> Le Conseil des EPF prend ses décisions à la majorité simple des voix exprimées. En cas de parité, la voix du président est déterminante.
 
-En cas de parité, la voix du président est déterminante.
+###### Art. 8 Récusation
 
-3
+<sup>1</sup> Les membres du Conseil des EPF se récusent s’il se peut qu’ils soient prévenus, notamment en raison d’un rapport de travail, d’une subordination directe ou s’il s’agit d’une affaire de surveillance.
 
-2
+<sup>2</sup> Le Conseil des EPF se prononce sur la récusation d’un membre en l’absence de ce dernier.
 
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
-depuis le 1er mai 2005 (RO 2005 1753).
+###### Art. 9 Procès verbaux
 
-Règlement du Conseil des EPF
+<sup>1</sup> Chaque séance fait l’objet d’un procès-verbal. Celui-ci comprend le résumé des interventions ainsi que le libellé des propositions et des décisions.
 
-Art. 8
+<sup>2</sup>
 
-414.110.2
+Le procès-verbal est transmis:
 
-Récusation
+- a. aux membres du Conseil des EPF;
+- b. aux directeurs des instituts de recherche;
+- c. aux présidents des assemblées d’école.
 
-1 Les membres du Conseil des EPF se récusent s’il se peut qu’ils soient prévenus,
+<sup>3</sup> Il est confidentiel et ne peut être communiqué à des tiers. Le président du Conseil des EPF remet aux états-majors des directions des EPF et des établissements de recherche un extrait du procès-verbal comprenant les décisions du Conseil des EPF (procès-verbal des décisions), destiné à un usage interne.[^10]
 
-notamment en raison d’un rapport de travail, d’une subordination directe ou s’il
-s’agit d’une affaire de surveillance.
-2 Le Conseil des EPF se prononce sur la récusation d’un membre en l’absence de ce
+<sup>4</sup> Un procès-verbal séparé peut être rédigé pour les membres du Conseil des EPF dans des cas particuliers, notamment afin de garantir la protection des données et de la personnalité.[^11]
 
-dernier.
-Art. 9
+# Section 2 Décisions prises par voie de circulation
 
-Procès verbaux
+###### Art. 10
 
-1 Chaque séance fait l’objet d’un procès-verbal. Celui-ci comprend le résumé des
+<sup>1</sup> En cas d’urgence, le président peut demander une décision par voie de circulation.[^12]
 
-interventions ainsi que le libellé des propositions et des décisions.
-2 Le procès-verbal est transmis:
+<sup>2</sup> Les décisions par voie de circulation doivent être prises à la majorité des membres du Conseil des EPF. En cas de parité, la voix du président est déterminante.
 
-a.
+<sup>3</sup> Les décisions prises par voie de circulation sont validées lors de la séance suivante.
 
-aux membres du Conseil des EPF;
+# Section 3 Décisions présidentielles
 
-b.
+###### Art. 11
 
-aux directeurs des instituts de recherche;
+<sup>1</sup>
 
-c.
+Sont rendues sous la forme d’une décision présidentielle les décisions que le président prend:
 
-aux présidents des assemblées d’école.
+- a. en vertu d’une compétence qui lui est expressément conférée par le droit en vigueur;
+- b. en l’absence d’une délégation de compétence en faveur d’un autre organe.
 
-3 Il est confidentiel.
-4 Un procès-verbal séparé peut, exceptionnellement, être rédigé pour les membres du
-Conseil des EPF, afin de garantir la protection des données et de la personnalité.
+<sup>2</sup> Le président informe le Conseil des EPF immédiatement par écrit ou lors de la séance suivante des décisions présidentielles importantes,
 
-Section 2
+# Section 4 Information et communication du Conseil des EPF
 
-Décisions prises par voie de circulation
+###### Art. 12[^13]
 
-Art. 10
-1 En cas d’urgence, le président peut, exceptionnellement, demander une décision
+<sup>1</sup> Le Conseil des EPF est tenu de pratiquer une communication véridique, objective et transparente au profit de la société.
 
-par voie de circulation. Font exception les affaires relatives à la législation, à la
-jurisprudence et à la planification.
-2 Les décisions par voie de circulation doivent être prises à la majorité des membres
+<sup>2</sup> La communication vise à expliquer les décisions du Conseil des EPF et à consolider la position et la réputation du domaine des EPF.
 
-du Conseil des EPF. En cas de parité, la voix du président est déterminante.
-3 Les décisions prises par voie de circulation sont validées lors de la séance suivante.
+<sup>3</sup> La communication globale du domaine des EPF et celle du Conseil des EPF sont du ressort du président du Conseil des EPF. Ce dernier ou des membres du Conseil des EPF désignés par ses soins communiquent sur des questions stratégiques en se référant aux propositions et aux décisions du Conseil des EPF.
 
-Section 3
+<sup>4</sup> Le Conseil des EPF décide des informations à communiquer lors de l’examen de chaque affaire.
 
-Décisions présidentielles
+<sup>5</sup> Les mesures relevant de la communication tiennent compte de la protection de la personnalité et de la protection des données.
 
-Art. 11
-1 Sont rendues sous la forme d’une décision présidentielle les décisions que le pré-
+# Section 5 Interfaces avec les institutions
 
-sident prend:
-a.
+###### Art. 13[^14] Séances de domaine
 
-en vertu d’une compétence qui lui est expressément conférée par le droit en
-vigueur;
+<sup>1</sup>
 
-b.
+Le président du Conseil des EPF se réunit généralement 2 à 4 fois par an en séance de domaine avec:
 
-en l’absence d’une délégation de compétence en faveur d’un autre organe.
+- a. les présidents des EPF;
+- b. les directeurs des établissements de recherche.
 
-3
+<sup>2</sup>
 
-414.110.2
+Participent aux séances sans droit de vote:
 
-Haute école
+- a. le directeur administratif;
+- b. la personne qui tient le procès-verbal;
+- c. en fonction du besoin: d’autres collaborateurs des états-majors du Conseil des EPF, des EPF et des établissements de recherche, ainsi que des experts externes.
 
-2 Le président informe le Conseil des EPF immédiatement par écrit ou lors de la
+<sup>3</sup> La séance de domaine sert à la collaboration, à l’échange d’informations et à la coordination au sein du domaine des EPF.
 
-séance suivante des décisions présidentielles importantes,
+<sup>4</sup> Elle est dirigée par le président du Conseil des EPF.
 
-Section 4
+<sup>5</sup> Elle fait l’objet d’un procès-verbal succinct.
 
-Information et communication du Conseil des EPF
+<sup>6</sup> La date des séances de domaine est fixée avec le programme des séances du Conseil des EPF.
 
-Art. 12
-1 Font partie des décisions du Conseil des EPF:
+###### Art. 13a[^15] Conférence des directeurs
 
-a.
+<sup>1</sup> Les directeurs des établissements de recherche composent une conférence.
 
-l’information aux médias;
+<sup>2</sup> La conférence des directeurs se constitue elle-même.
 
-b.
+<sup>3</sup> Elle sert à la collaboration, à l’échange d’informations et à la coordination entre les établissements de recherche, ainsi qu’à la discussion préalable et à la mise en œuvre des affaires du Conseil des EPF.
 
-la communication.
+###### Art. 14[^16] Préparation et mise en œuvre des décisions
 
-2 Dans toutes les mesures relevant de l’information et de la communication, il est
+<sup>1</sup> Les institutions et l’état-major du Conseil des EPF délèguent des membres au sein d’un groupe de travail chargé de coordonner la préparation et la mise en œuvre des décisions du Conseil des EPF.
 
-tenu compte de la protection de la personnalité et des données.
+<sup>2</sup> Le président du Conseil des EPF règle le mode de travail du groupe et surveille ses travaux.
 
-Section 5
+<sup>3</sup> Au sein de leurs institutions respectives et de l’état-major du Conseil des EPF, les membres du groupe ont la responsabilité de fournir et d’échanger, dans les délais requis, des informations correctes sur les plans formel et matériel.
 
-Interfaces avec les institutions
+# Section 6 Tâches et compétences
 
-Art. 13
+###### Art. 15 Président
 
-Séances de domaine
+<sup>1</sup>
 
-1 Le président du Conseil des EPF se réunit généralement une fois par trimestre en
+Le président assure que le Conseil des Écoles polytechniques fédérales peut exercer sa fonction stratégique. Il:
 
-séance de domaine avec:
-a.
+- a. est responsable de l’exécution de la politique et des décisions du Conseil des EPF, à moins que ce dernier n’en décide autrement;
+- b. mène régulièrement des entretiens bilatéraux avec les présidents des EPF et les directeurs des établissements de recherche sur l’évolution stratégique de leurs institutions;
+- c. représente le domaine des EPF et le Conseil des EPF à l’extérieur;
+- d. exerce la surveillance financière sur le domaine des EPF;
+- e. est responsable de la préparation et de l’exécution des décisions relatives à l’allocation des ressources aux institutions du domaine des EPF;
+- f. règle sous la forme d’une décision présidentielle ou d’une lettre les recours adressés à l’autorité de surveillance, pour autant qu’aucun examen ne s’impose au sein du Conseil des EPF;
+- g. est responsable de l’exécution de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^17] pour les collaborateurs du Conseil des EPF, conformément à l’art. 2 de ladite ordonnance;
+- h. statue sur les affaires du Conseil des EPF qui ne relèvent pas de la compétence d’un autre organe en vertu d’une loi ou d’ordonnances.[^18]
 
-les présidents des EPF;
+<sup>2</sup> Il informe le Conseil des EPF des décisions importantes au plus tard lors de la séance suivante.
 
-b.
-
-les directeurs des établissements de recherche;
-
-c.
-
-...4
-
-2 La séance de domaine sert à l’échange d’informations et à la coordination.
-3 Elle est dirigée par le président du Conseil des EPF.
-4 Les participants peuvent se faire accompagner.
-5 La séance fait l’objet d’un procès-verbal succinct.
-6 La date des séances de domaine est fixée avec le programme des séances du
-Conseil des EPF.
-
-Art. 145
-
-Préparation et mise en œuvre des décisions
-
-1 Les institutions et l’état-major du Conseil des EPF délèguent des membres au sein
-
-d’un groupe de travail chargé de coordonner la préparation et la mise en œuvre des
-décisions du Conseil des EPF.
-2 Le président du Conseil des EPF règle le mode de travail du groupe et surveille ses
-
-travaux.
-4
-5
-
-4
-
-Abrogée par le ch. I de l'O du Conseil des EPF du 23 mars 2005, avec effet au
-1er mai 2005 (RO 2005 1753).
-Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 23 mars 2005, en vigueur
-depuis le 1er mai 2005 (RO 2005 1753).
-
-Règlement du Conseil des EPF
-
-414.110.2
-
-3 Au sein de leurs institutions respectives et de l’état-major du Conseil des EPF, les
-
-membres du groupe ont la responsabilité de fournir et d’échanger, dans les délais
-requis, des informations correctes sur les plans formel et matériel.
-
-Section 6
-
-Tâches et compétences
-
-Art. 15
-
-Président
-
-1 Le président assure que le Conseil des Ecoles polytechniques fédérales peut exer-
-
-cer sa fonction stratégique. Il:
-a.
-
-est responsable de l’exécution de la politique et des décisions du Conseil des
-EPF, pour autant que celles-ci ne relèvent pas directement des directions des
-EPF ou des établissements de recherche;
-
-b.
-
-mène régulièrement des entretiens bilatéraux avec les présidents des EPF et
-les directeurs des établissements de recherche sur l’évolution stratégique de
-leurs établissements;
-
-c.
-
-représente le domaine des EPF et le Conseil des EPF à l’extérieur;
-
-d.
-
-exerce la surveillance financière sur le domaine des EPF;
-
-e.
-
-est responsable de l’allocation des ressources aux institutions du domaine
-des EPF;
-
-f.
-
-est responsable de l’exécution de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF6 pour les collaborateurs du Conseil des EPF,
-conformément à l’art. 2 de ladite ordonnance;
-
-g.
-
-statue sur toutes les affaires du Conseil des EPF qui ne relèvent pas de la
-compétence d’un autre organe en vertu d’une loi ou d’ordonnances;
-
-2 Il informe le Conseil des EPF des décisions importantes au plus tard lors de la
-
-séance suivante.
-Art. 16
-
-Vice-président
+###### Art. 16 Vice-président
 
 Le vice-président:
-a.
 
-représente le président du Conseil des EPF;
+- a. représente le président du Conseil des EPF;
+- b. soutient le président dans l’accomplissement de ses tâches;
+- c. exécute les tâches qui lui sont déléguées.
 
-b.
+###### Art. 17[^19] Dialogue avec les directions des EPF et des établissements de recherche
 
-soutient le président dans l’accomplissement de ses tâches;
+<sup>1</sup> Les membres du Conseil des EPF s’entretiennent chaque année avec les directions des EPF et des établissements de recherche afin de dresser un état des lieux (dialogue).
 
-c.
+<sup>2</sup>
 
-exécute les tâches qui lui sont déléguées.
+Dans le cadre du controlling stratégique, le dialogue sert notamment à:
 
-Art. 177
+- a. permettre aux EPF et aux établissements de recherche de rendre compte de l’état de réalisation des objectifs définis dans le contrat d’objectifs;
+- b. assurer un échange ouvert d’informations et de réflexions sur des problèmes actuels ou des stratégies de développement.
 
-6
-7
+<sup>3</sup> Tous les membres du Conseil des EPF peuvent participer au dialogue.
 
-RS 172.220.113
-Abrogé par le ch. I de l'O du Conseil des EPF du 23 mars 2005, avec effet au
-1er mai 2005 (RO 2005 1753).
+<sup>4</sup> Le président du Conseil des EPF organise le dialogue et désigne les collaborateurs de l’état-major qui y prendront part.
 
-5
+# Section 7 Comités du Conseil des EPF
 
-414.110.2
+###### Art. 18
 
-Section 7
-
-Haute école
-
-Comités du Conseil des EPF
-
-Art. 18
 Le Conseil des EPF désigne des comités pour des tâches particulières.
 
-Section 8
+# Section 8 Dispositions finales
 
-Dispositions finales
+###### Art. 19 Abrogation du droit en vigueur
 
-Art. 19
+Le règlement interne du 25 janvier 2001 du Conseil des EPF[^20] est abrogé.
 
-Abrogation du droit en vigueur
+###### Art. 20 Entrée en vigueur
 
-Le règlement interne du 25 janvier 2001 du Conseil des EPF8 est abrogé.
-Art. 20
+Le présent règlement entre en vigueur le 1<sup>er</sup> février 2004.
 
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er février 2004.
-
-8
-
-6
-
-[RO 2001 1073, 2002 205 4000]
+[^1]: RS 414.110
+[^2]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur depuis le 1er mai 2005 (RO 2005 1753).
+[^3]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^4]: Introduit par le ch. I de l’O du Conseil des EPF du du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^5]: Introduit par le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^6]: Introduit par le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^7]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^8]: Introduit par le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^9]: Introduit par le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^10]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^11]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^12]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^13]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^14]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^15]: Introduit par le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^16]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 mars 2005, en vigueur depuis le 1er mai 2005 (RO 2005 1753).
+[^17]: RS 172.220.113
+[^18]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^19]: Abrogé par le ch. I de l’O du Conseil des EPF du 23 mars 2005 (RO 2005 1753). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 sept. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4613).
+[^20]: [RO 2001 1073,2002 2054000]

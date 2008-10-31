@@ -4,395 +4,282 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/52"
 title: "Regolamento interno del 17 dicembre 2003 del Consiglio dei politecnici federali (Regolamento interno del Consiglio dei PF)"
 lang: "it"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-52-20050501-it-pdf-a.pdf"
-format: "pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/52/20081101/it/xml/fedlex-data-admin-ch-eli-cc-2004-52-20081101-it-xml-6.xml"
+format: "akn"
 ---
 
-Regolamento interno
-del Consiglio dei politecnici federali
-
 414.110.2
+
+Regolamento interno<br>del Consiglio dei politecnici federali
 
 (Regolamento interno del Consiglio dei PF)
-del 17 dicembre 2003 (Stato 19 aprile 2005)
+
+del 17 dicembre 2003 (Stato 1° novembre 2008)
 
 Il Consiglio dei PF,
-visto l’articolo 25 capoverso 1 lettera h della legge del 4 ottobre 19911 sui PF,
+
+visto l’articolo 25 capoverso 1 lettera h della legge del 4 ottobre 1991[^1] sui PF,
+
 ordina:
 
-Sezione 1: Sedute del Consiglio dei PF
-Art. 1
+# Sezione 1: Sedute del Consiglio dei PF
 
-Pianificazione delle sedute
+###### Art. 1 Pianificazione delle sedute
 
-1 Il Consiglio dei PF si riunisce in seduta ordinaria secondo un calendario annuale
+<sup>1</sup> Il Consiglio dei PF si riunisce in seduta ordinaria secondo un calendario annuale prestabilito.
 
-prestabilito.
-2 Se affari urgenti lo richiedono, il presidente può indire una seduta straordinaria di
+<sup>2</sup> Se affari urgenti lo richiedono, il presidente può indire una seduta straordinaria di sua iniziativa oppure su proposta di un membro.
 
-sua iniziativa oppure su proposta di un membro.
-Art. 2
+###### Art. 2 Preparazione delle sedute
 
-Preparazione delle sedute
+<sup>1</sup>
 
-1 I partecipanti ricevono di norma quattordici giorni prima della seduta:
+I partecipanti ricevono di norma quattordici giorni prima della seduta:
 
-a.
+- a. la convocazione indicante l’ora e il luogo della seduta;
+- b. l’ordine del giorno;
+- c. i documenti necessari per la seduta.
 
-la convocazione indicante l’ora e il luogo della seduta;
+<sup>2</sup> Il presidente prepara l’ordine del giorno.[^2] Nell’ordine del giorno sono indicati gli affari pronti per essere sottoposti a discussione e delibera al momento della seduta e le proposte presentate precedentemente.
 
-b.
+<sup>3</sup>
 
-l’ordine del giorno;
+Oltre ai membri del Consiglio dei PF, ricevono i documenti menzionati al capoverso 1:
 
-c.
+- a. i direttori degli istituti di ricerca;
+- b. i presidenti delle assemblee universitarie; questi ultimi non ricevono tuttavia gli atti concernenti le elezioni dei professori.[^3]
 
-i documenti necessari per la seduta.
+<sup>4</sup> Il segretario di Stato per l’educazione e la ricerca riceve l’ordine del giorno.[^4]
 
-2 Il presidente prepara l’ordine del giorno.2 Nell’ordine del giorno sono indicati gli
+<sup>5</sup> Il presidente può trasmettere documenti delle sedute unicamente ai membri del Consiglio dei PF.[^5]
 
-affari pronti per essere sottoposti a discussione e delibera al momento della seduta e
-le proposte presentate precedentemente.
-3 Oltre ai membri del Consiglio dei PF, ricevono l’ordine del giorno:
+<sup>6</sup> I documenti delle sedute sono segreti.[^6]
 
-a.
-
-i direttori degli istituti di ricerca;
-
-b.
-
-i presidenti delle assemblee universitarie.
-
-RU 2004 633
-1
-RS 414.110
-2
-Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 23 mar. 2005, in vigore dal
-1° mag. 2005 (RU 2005 1753).
-
-1
-
-414.110.2
-Art. 33
-
-Scuola universitaria
-
-Partecipanti alle sedute
+###### Art. 3[^7] Partecipanti alle sedute
 
 Oltre ai membri del Consiglio dei PF, prendono parte alle sedute:
-a.
 
-il verbalista;
+- a. il direttore amministrativo;
+- b. il verbalista;
+- c. il responsabile della comunicazione;
+- d. all’occorrenza: altri collaboratori dello stato maggiore del Consiglio dei PF o esperti esterni.
 
-b.
+###### Art. 4 Diritto di proposta e di voto
 
-il responsabile della comunicazione;
+<sup>1</sup> I membri del Consiglio dei PF hanno diritto di proposta e di voto. Il diritto di voto è personale e non delegabile.
 
-c.
+<sup>2</sup> Gli altri partecipanti alle sedute hanno voto consultivo.
 
-all’occorrenza: altri collaboratori dello stato maggiore del Consiglio dei PF o
-esperti esterni.
+<sup>3</sup> I direttori degli istituti di ricerca non rappresentati in seno al Consiglio del PF e i presidenti delle assemblee universitarie hanno il diritto di presentare proposte per affari riguardanti il loro settore.
 
-Art. 4
+###### Art. 4a[^8] Principio di collegialità
 
-Diritto di proposta e di voto
+Il Consiglio dei PF agisce e decide in modo collegiale.
 
-1 I membri del Consiglio dei PF hanno diritto di proposta e di voto. Il diritto di voto
+###### Art. 4b[^9] Segreto delle deliberazioni
 
-è personale e non delegabile.
-2 Gli altri partecipanti alle sedute hanno voto consultivo.
-3 I direttori degli istituti di ricerca non rappresentati in seno al Consiglio del PF e i
+<sup>1</sup> Le sedute del Consiglio dei PF sottostanno al segreto delle deliberazioni.
 
-presidenti delle assemblee universitarie hanno il diritto di presentare proposte per
-affari riguardanti il loro settore.
-Art. 5
+<sup>2</sup> Oltre ai membri del Consiglio dei PF, sono tenuti a osservare il segreto delle deliberazioni i collaboratori dello stato maggiore e gli altri partecipanti alle sedute, nella misura in cui sono stati espressamente invitati a farlo.
 
-Quorum
+###### Art. 5 Quorum
 
 Il Consiglio dei PF può deliberare se è presente alla seduta almeno la metà dei membri aventi diritto di voto.
-Art. 6
 
-Approvazione e modifica dell’ordine del giorno
+###### Art. 6 Approvazione e modifica dell’ordine del giorno
 
-1 L’ordine del giorno è approvato all’inizio della seduta a maggioranza semplice dei
+<sup>1</sup> L’ordine del giorno è approvato all’inizio della seduta a maggioranza semplice dei votanti.
 
-votanti.
-2 Le modifiche dell’ordine del giorno oppure lo stralcio di punti da trattare sono
+<sup>2</sup> Le modifiche dell’ordine del giorno oppure lo stralcio di punti da trattare sono possibili in ogni momento se approvati dalla maggioranza semplice dei votanti.
 
-possibili in ogni momento se approvati dalla maggioranza semplice dei votanti.
-3 L’inserimento
+<sup>3</sup> L’inserimento di un nuovo punto nell’ordine del giorno è possibile in ogni momento se approvato da due terzi dei membri presenti alla seduta.
 
-di un nuovo punto nell’ordine del giorno è possibile in ogni
-momento se approvato da due terzi dei membri presenti alla seduta.
-Art. 7
+###### Art. 7 Delibera
 
-Delibera
+<sup>1</sup> Gli affari di carattere strategico sono di norma inseriti una prima volta nell’ordine del giorno per essere discussi. La decisione è presa in una seduta successiva.
 
-1 Gli affari di carattere strategico sono di norma inseriti una prima volta nell’ordine
+<sup>2</sup> Le decisioni in merito a tutti gli affari pronti per essere sottoposti a delibera sono prese in base a una proposta motivata per scritto e a un progetto scritto di dispositivo di decisione. Nel dispositivo di decisione sono anche fornite indicazioni sull’esecuzione.
 
-del giorno per essere discussi. La decisione è presa in una seduta successiva.
-2 Le decisioni in merito a tutti gli affari pronti per essere sottoposti a delibera sono
+<sup>3</sup> Il Consiglio dei PF decide a maggioranza semplice dei voti espressi. In caso di parità è decisivo il voto del presidente.
 
-prese in base a una proposta motivata per scritto e a un progetto scritto di dispositivo di
-decisione. Nel dispositivo di decisione sono anche fornite indicazioni sull’esecuzione.
-3 Il Consiglio dei PF decide a maggioranza semplice dei voti espressi. In caso di
+###### Art. 8 Ricusazione
 
-parità è decisivo il voto del presidente.
+<sup>1</sup> Il membro che potrebbe essere prevenuto in un affare si ricusa, segnatamente quando sussiste un rapporto di lavoro, una subordinazione diretta oppure una procedura di vigilanza.
 
-3
+<sup>2</sup> Il Consiglio dei PF decide in merito alla ricusazione in assenza della persona in questione.
 
-2
+###### Art. 9 Verbale
 
-Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 23 mar. 2005, in vigore dal
-1° mag. 2005 (RU 2005 1753).
+<sup>1</sup> Di ogni seduta è tenuto un verbale. In esso è riassunto l’esito delle votazioni e sono riportate testualmente le proposte e le decisioni.
 
-Regolamento interno del Consiglio dei PF
+<sup>2</sup>
 
-Art. 8
+Ricevono il verbale:
 
-414.110.2
+- a. i membri del Consiglio dei PF;
+- b. i direttori degli istituti di ricerca;
+- c. i presidenti delle assemblee universitarie.
 
-Ricusazione
+<sup>3</sup> Il verbale è confidenziale; non può essere consegnato a terzi. Il presidente del Consiglio dei PF trasmette agli stati maggiori delle direzioni dei PF e degli istituti di ricerca un estratto del verbale con le decisioni del Consiglio dei PF (verbale delle decisioni) per uso interno.[^10]
 
-1 Il membro che potrebbe essere prevenuto in un affare si ricusa, segnatamente quando
+<sup>4</sup> In casi speciali, in particolare per motivi di protezione della personalità e dei dati, può essere redatto un verbale separato per i membri del Consiglio dei PF.[^11]
 
-sussiste un rapporto di lavoro, una subordinazione diretta oppure una procedura di
-vigilanza.
-2 Il Consiglio dei PF decide in merito alla ricusazione in assenza della persona in
+# Sezione 2: Decisione per circolazione degli atti
 
-questione.
-Art. 9
+###### Art. 10
 
-Verbale
+<sup>1</sup> In casi urgenti il presidente può ordinare che una decisione sia presa mediante circolazione degli atti.[^12]
 
-1 Di ogni seduta è tenuto un verbale. In esso è riassunto l’esito delle votazioni e sono
+<sup>2</sup> Per essere valide, le decisioni mediante circolazione degli atti devono essere approvate dalla maggioranza dei membri del Consiglio dei PF. In caso di parità è decisivo il voto del presidente.
 
-riportate testualmente le proposte e le decisioni.
-2 Ricevono il verbale:
+<sup>3</sup> Le decisioni prese per circolazione degli atti sono formalizzate nella successiva seduta del Consiglio dei PF.
 
-a.
+# Sezione 3: Decisioni presidenziali
 
-i membri del Consiglio dei PF;
+###### Art. 11
 
-b.
+<sup>1</sup>
 
-i direttori degli istituti di ricerca;
+Sono emesse sotto forma di decisioni presidenziali le decisioni prese dal presidente:
 
-c.
+- a. in base a una competenza conferitagli espressamente dal diritto vigente;
+- b. in assenza di una norma che deleghi la competenza a un altro organo.
 
-i presidenti delle assemblee universitarie.
+<sup>2</sup> Il presidente informa immediatamente per scritto il Consiglio dei PF sulle decisioni presidenziali importanti o vi provvede nella seduta successiva.
 
-3 Il verbale è confidenziale.
-4 Per motivi di protezione della personalità e dei dati può essere eccezionalmente
+# Sezione 4: Informazione e comunicazione del Consiglio dei PF
 
-redatto un verbale separato per i membri del Consiglio dei PF.
+###### Art. 12[^13]
 
-Sezione 2: Decisione per circolazione degli atti
-Art. 10
-1 In casi urgenti il presidente può eccezionalmente ordinare che una decisione sia
+<sup>1</sup> Il Consiglio dei PF è tenuto a comunicare in modo veritiero, oggettivo e trasparente nell’interesse della collettività.
 
-presa mediante circolazione degli atti. Da tale procedura sono esclusi gli affari
-inerenti alla legislazione, alla giurisdizione e alla pianificazione.
-2 Per
+<sup>2</sup> L’attività di comunicazione è finalizzata a spiegare le decisioni del Consiglio dei PF e a consolidare la posizione e la reputazione del settore dei PF.
 
-essere valide, le decisioni mediante circolazione degli atti devono essere
-approvate dalla maggioranza dei membri del Consiglio dei PF. In caso di parità è
-decisivo il voto del presidente.
+<sup>3</sup> L’intera comunicazione del settore dei PF e del Consiglio dei PF rientra nella responsabilità del presidente del Consiglio dei PF. Il presidente o il membro da lui designato del Consiglio dei PF informa su questioni strategiche, in linea con i mandati e le decisioni del Consiglio dei PF.
 
-3 Le decisioni prese per circolazione degli atti sono formalizzate nella successiva
+<sup>4</sup> Nell’ambito dell’esame dei singoli affari, il Consiglio dei PF decide in merito alle informazioni da comunicare.
 
-seduta del Consiglio dei PF.
+<sup>5</sup> Tutte le attività di comunicazione devono avvenire nel rispetto della protezione della personalità e dei dati.
 
-Sezione 3: Decisioni presidenziali
-Art. 11
-1 Sono emesse sotto forma di decisioni presidenziali le decisioni prese dal presidente:
+# Sezione 5: Interfacce con le istituzioni
 
-a.
+###### Art. 13[^14] Riunioni settoriali
 
-in base a una competenza conferitagli espressamente dal diritto vigente;
+<sup>1</sup>
 
-b.
+Il presidente del Consiglio dei PF indice di norma da due a quattro volte all’anno una riunione settoriale con:
 
-in assenza di una norma che deleghi la competenza a un altro organo.
+- a. i presidenti dei PF;
+- b. i direttori degli istituti di ricerca.
 
-3
+<sup>2</sup>
 
-414.110.2
+Alle riunioni prendono parte senza diritto di voto:
 
-Scuola universitaria
+- a. il direttore amministrativo;
+- b. il verbalista;
+- c. all’occorrenza: altri collaboratori dei PF, degli istituti di ricerca, dello stato maggiore del Consiglio dei PF ed esperti esterni.
 
-2 Il presidente informa immediatamente per scritto il Consiglio dei PF sulle decisioni
+<sup>3</sup> Le riunioni settoriali servono alla collaborazione, allo scambio di informazioni e al coordinamento in seno al settore dei PF.
 
-presidenziali importanti o vi provvede nella seduta successiva.
+<sup>4</sup> Le riunioni settoriali sono dirette dal presidente del Consiglio dei PF.
 
-Sezione 4: Informazione e comunicazione del Consiglio dei PF
-Art. 12
-1 Sono parte integrante di ogni decisione del Consiglio dei PF:
+<sup>5</sup> È tenuto un verbale sintetico delle riunioni.
 
-a.
+<sup>6</sup> Le date delle riunioni settoriali sono fissate tenendo conto del piano delle sedute del Consiglio dei PF.
 
-l’informazione ai media;
+###### Art. 13a[^15] Conferenza dei direttori
 
-b.
+<sup>1</sup> I direttori degli istituti di ricerca istituiscono una conferenza.
 
-la comunicazione interna e esterna.
+<sup>2</sup> La conferenza si costituisce da sé.
 
-2 Tutte le misure di informazione e di comunicazione devono avvenire nel rispetto
+<sup>3</sup> La conferenza serve alla collaborazione, allo scambio di informazioni e al coordinamento tra gli istituti di ricerca nonché alla discussione preliminare e allo svolgimento degli affari del Consiglio dei PF.
 
-della protezione della personalità e dei dati.
+###### Art. 14[^16] Preparazione e attuazione delle decisioni
 
-Sezione 5: Interfacce con le istituzioni
-Art. 13
+<sup>1</sup> Gli istituti e lo stato maggiore del Consiglio dei PF nominano dei delegati incaricati di coordinare la preparazione e l’attuazione delle decisioni del Consiglio dei PF nel quadro di un gruppo di lavoro.
 
-Riunioni settoriali
+<sup>2</sup> Il presidente del Consiglio dei PF disciplina le modalità di lavoro del gruppo di lavoro e ne sorveglia l’operato.
 
-1 Il presidente del Consiglio dei PF indice di norma trimestralmente una riunione
+<sup>3</sup> I membri del gruppo di lavoro sono responsabili in seno ai rispettivi istituti e allo stato maggiore del Consiglio dei PF della fornitura tempestiva di informazioni corrette sul piano materiale e formale e dello scambio d’informazioni.
 
-settoriale con:
-a.
+# Sezione 6: Compiti e competenze
 
-i presidenti dei PF;
+###### Art. 15 Presidente
 
-b.
+<sup>1</sup>
 
-i direttori degli istituti di ricerca;
+Il presidente assicura che il Consiglio dei PF possa esercitare la sua funzione strategica. Egli:
 
-c.
+- a. è responsabile dell’attuazione della politica e delle decisioni del Consiglio dei PF, a meno che quest’ultimo non disponga diversamente;
+- b. invita periodicamente i presidenti dei PF e i direttori degli istituti di ricerca a colloqui personali per discutere dello sviluppo strategico dei rispettivi istituti;
+- c. rappresenta il settore dei PF e il Consiglio dei PF nei confronti di terzi;
+- d. esercita la vigilanza finanziaria sul settore dei PF;
+- e. è responsabile della preparazione e dell’esecuzione delle decisioni in merito all’assegnazione dei fondi agli istituti del settore dei PF;
+- f. evade con una decisione presidenziale o una lettera i ricorsi indirizzati all’autorità di vigilanza, a meno che si imponga una trattazione da parte del Consiglio dei PF;
+- g. è responsabile dell’esecuzione dell’ordinanza del 15 marzo 2001[^17] sul personale del settore dei PF nei confronti dei collaboratori del Consiglio dei PF, conformemente all’articolo 2 della medesima;
+- h. decide in merito a tutti gli affari del Consiglio dei PF che, in base alla legge e alle ordinanze, non sono di competenza di un altro organo.[^18]
 
-...4
+<sup>2</sup> Il presidente informa il Consiglio dei PF sulle decisioni importanti al più tardi nella seduta successiva.
 
-2 Le riunioni settoriali servono allo scambio di informazioni e al coordinamento.
-3 Esse sono dirette dal presidente del Consiglio dei PF.
-4 I partecipanti alle riunioni possono farsi accompagnare.
-5 È tenuto un verbale sintetico delle riunioni.
-6 Le date delle riunioni settoriali sono fissate unitamente al piano delle sedute del
-Consiglio dei PF.
-
-Art. 145
-
-Preparazione e attuazione delle decisioni
-
-1 Gli istituti e lo stato maggiore del Consiglio dei PF nominano dei delegati incari-
-
-cati di coordinare la preparazione e l’attuazione delle decisioni del Consiglio dei PF
-nel quadro di un gruppo di lavoro.
-2 Il presidente del Consiglio dei PF disciplina le modalità di lavoro del gruppo di
-
-lavoro e ne sorveglia l’operato.
-4
-5
-
-4
-
-Abrogata dal n. I dell'O del Consiglio dei PF del 23 mar. 2005, con effetto dal
-1° mag. 2005 (RU 2005 1753).
-Nuovo testo giusta il n. I dell'O del Consiglio dei PF del 23 mar. 2005, in vigore dal
-1° mag. 2005 (RU 2005 1753).
-
-Regolamento interno del Consiglio dei PF
-
-414.110.2
-
-3 I membri del gruppo di lavoro sono responsabili in seno ai rispettivi istituti e allo
-
-stato maggiore del Consiglio dei PF della fornitura tempestiva di informazioni
-corrette sul piano materiale e formale e dello scambio d’informazioni.
-
-Sezione 6: Compiti e competenze
-Art. 15
-
-Presidente
-
-1 Il presidente assicura che il Consiglio dei PF possa esercitare la sua funzione stra-
-
-tegica. Egli:
-a.
-
-è responsabile dell’attuazione della politica e delle decisioni del Consiglio
-dei PF, sempre che tale compito non sia conferito direttamente alle direzioni
-dei PF e degli istituti di ricerca;
-
-b.
-
-invita periodicamente i presidenti dei PF e i direttori degli istituti di ricerca a
-colloqui personali per discutere dello sviluppo strategico dei rispettivi istituti;
-
-c.
-
-rappresenta il settore dei PF e il Consiglio dei PF nei confronti di terzi;
-
-d.
-
-esercita la vigilanza finanziaria sul settore dei PF;
-
-e.
-
-è responsabile dell’assegnazione dei fondi agli istituti del settore dei PF;
-
-f.
-
-è responsabile dell’esecuzione dell’ordinanza del 15 marzo 20016 sul personale del settore dei PF nei confronti dei collaboratori del Consiglio dei PF,
-conformemente all’articolo 2 della medesima;
-
-g.
-
-decide in merito a tutti gli affari del Consiglio dei PF che in base alla legge e
-alle ordinanze non sono di competenza di un altro organo.
-
-2 Il presidente informa il Consiglio dei PF sulle decisioni importanti al più tardi nella
-
-seduta successiva.
-Art. 16
-
-Vicepresidente
+###### Art. 16 Vicepresidente
 
 Il vicepresidente:
-a.
 
-rappresenta il presidente del Consiglio dei PF;
+- a. rappresenta il presidente del Consiglio dei PF;
+- b. assiste il presidente nell’adempimento dei suoi compiti;
+- c. sbriga gli affari che gli sono assegnati.
 
-b.
+###### Art. 17[^19] Dialogo con le direzioni dei PF e degli istituti di ricerca
 
-assiste il presidente nell’adempimento dei suoi compiti;
+<sup>1</sup> Ogni anno i membri del Consiglio dei PF discutono con le direzioni dei PF e degli istituti di ricerca lo stato della situazione (dialogo).
 
-c.
+<sup>2</sup>
 
-sbriga gli affari che gli sono assegnati.
+Nel quadro del controllo strategico, il dialogo serve in particolare a:
 
-Art. 177
+- a. permettere ai PF e agli istituti di ricerca di riferire sullo stato di raggiungimento degli obiettivi stabiliti nell’accordo sugli obiettivi;
+- b. garantire uno scambio aperto di informazioni e di opinioni su temi e problemi d’attualità e sulle strategie di sviluppo.
 
-6
-7
+<sup>3</sup> La partecipazione al dialogo è aperta a tutti i membri del Consiglio dei PF.
 
-RS 172.220.113
-Abrogato dal n. I dell'O del Consiglio dei PF del 23 mar. 2005, con effetto dal
-1° mag. 2005 (RU 2005 1753).
+<sup>4</sup> Il presidente del Consiglio dei PF organizza il dialogo e designa i membri dello stato maggiore che vi partecipano.
 
-5
+# Sezione 7: Comitati del Consiglio dei PF
 
-414.110.2
+###### Art. 18
 
-Scuola universitaria
-
-Sezione 7: Comitati del Consiglio dei PF
-Art. 18
 Per compiti specifici il Consiglio dei PF istituisce comitati.
 
-Sezione 8: Disposizioni finali
-Art. 19
+# Sezione 8: Disposizioni finali
 
-Diritto previgente: abrogazione
+###### Art. 19 Diritto previgente: abrogazione
 
-Il regolamento interno del Consiglio dei PF del 25 gennaio 20018 è abrogato.
-Art. 20
+Il regolamento interno del Consiglio dei PF del 25 gennaio 2001[^20] è abrogato.
 
-Entrata in vigore
+###### Art. 20 Entrata in vigore
 
 Il presente regolamento interno entra in vigore il 1° febbraio 2004.
 
-8
-
-6
-
-[RU 2001 1073, 2002 205 4000]
+[^1]: RS 414.110
+[^2]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal 1° mag. 2005 (RU 2005 1753).
+[^3]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^4]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^5]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^6]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^7]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^8]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^9]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^10]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^11]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^12]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^13]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^14]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^15]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^16]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 mar. 2005, in vigore dal 1° mag. 2005 (RU 2005 1753).
+[^17]: RS 172.220.113
+[^18]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^19]: Abrogato dal n. I dell’O del Consiglio dei PF del 23 mar. 2005 (RU 2005 1753). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4613).
+[^20]: [RU 2001 1073,2002 205 4000]
