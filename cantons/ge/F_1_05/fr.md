@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2007-05-31"
-source: "https://www.lexfind.ch/tolv/171171/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/171172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -196,11 +196,7 @@ d) sont inconscientes, en état de détresse ou décédées, si la fouille est n
 Art. 21(28) Personne dangereuse pour elle-même ou pour autrui ou perturbant l’ordre public
 Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, elle peut être placée dans les locaux de la police sur ordre d’un officier, pour la durée la plus brève
 possible. Lorsqu’elle présente un danger, pour elle-même ou pour autrui, elle est examinée sans délai par un médecin.
-Art. 22(28) Identification lors de manifestations
-1 La police peut photographier ou filmer les participants à une manifestation se déroulant dans la légalité s’il ressort des circonstances concrètes que certaines de ces personnes
-envisagent de commettre un crime ou un délit dont la gravité ou la particularité justifient cette mesure.
-2 Le matériel photographique ou les films ainsi recueillis seront détruits à l’expiration d’une période de 3 mois après la manifestation si celle-ci n’a donné lieu à aucun désordre, ni à
-aucune plainte.
+Art. 22(47)
 
 Chapitre V(28) Rétention policière
 Art. 23(28) Registre des violons
@@ -269,10 +265,10 @@ candidats et en tenant compte des besoins du service.
 d'expérience dans cette fonction et qui satisfont aux critères de promotion.(46)
 7 Les collaborateurs de la police genevoise sont évalués sur leurs prestations, leurs compétences et leur comportement au plus tard deux ans après le changement de grade et dans
 l'année qui précède l'obtention d'un nouveau grade.
-
 8 La hiérarchie soumet les propositions de promotion au département.
 Art. 28(28) Limite d’âge
 1 La limite d'âge pour les fonctionnaires de police est fixée comme suit :
+
 a) 57 ans révolus pour les policiers n'ayant pas atteint :
 1° le grade de lieutenant à la gendarmerie,
 2° le grade de chef de section à la police judiciaire;
@@ -348,11 +344,11 @@ se faire assister d'un représentant de son association professionnelle.(44)
 2 Sauf les cas de crime ou de délit, la réduction du traitement pour une durée déterminée, la dégradation et la révocation ne peuvent être prononcées sans qu'une enquête
 administrative, dont l'intéressé est immédiatement informé, ait été ordonnée par le chef du département et sans qu'il ait été entendu par ce magistrat. (44) Les résultats de l'enquête et la
 sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire valoir ses observations éventuelles.(39)
-
 3 Si la révocation est envisagée, le fonctionnaire de police a le droit de demander à être entendu par une délégation de 3 membres du Conseil d’Etat.
 4 Dans les cas visés aux alinéas 2 et 3, l’intéressé est informé dès l’ouverture de l’enquête qu’il peut se faire assister d’un représentant de son association professionnelle ou d’un
 avocat.
 5 Le prononcé d'une peine disciplinaire autre que le blâme et les services hors tour fait l'objet d'un arrêté motivé notifié à l'intéressé, lequel indique les voies et délais de recours. (44)
+
 6 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est
 suspendue, le cas échéant, pendant la durée de l'enquête administrative.(44)
 Art. 38(41) Commissariat à la déontologie
@@ -434,6 +430,7 @@ Chapitre VII(28) Traitements et autres prestations
 Art. 44(39) Traitements
 1 Les fonctionnaires de police sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du personnel de l'Etat et des établissements hospitaliers,
 du 21 décembre 1973, sous réserve de conditions particulières fixées par le Conseil d'Etat.
+
 2 En raison de leur expérience et de leur ancienneté, les sous-brigadiers atteignant leur 18 e année de service ont un traitement équivalent à celui des brigadiers.
 3 En raison de leur expérience et de leur ancienneté, les inspecteurs principaux atteignant leur 18 e année de service ont un traitement équivalent à celui des chefs de groupe.
 4 En raison de leur expérience et de leur ancienneté, les caporaux de la police de la sécurité internationale atteignant leur 18 e année de service ont un traitement équivalent à celui des
@@ -508,6 +505,60 @@ Entrée en vigueur
 
 01.01.1958
 
+a. ad 31/b-e : (autre date d’entrée en vigueur)
+1. n.t. : 31-32
+2. n.t. : 21
+Création du RSG
+3. n.t. : 6/b, 6/d, 6/f
+4. n. : 31A-31C;
+n.t. : 6/d, 6/f, 8/2, 20/1, 31, 32
+5. n. : 25A; n.t. : 6, 19/1, 31/a-b, 31C/1
+6. n. : 30A; n.t. : 9, 20/1, 26/1, 26/4, 28/1
+7. n.t. : 21
+8. n. : (d. : 31B-31C >> 31C-31D) 31B;
+n.t. : 31
+9. n.t. : 31, 31B/2
+10. d.t. : 40 devenu sans objet
+11. n.t. : 6/1d, 19/1, 20/1a, 20/1d, 31/a, 31C/1
+12. n.t. : 31, 31B/2
+13. n.t. : 4, 6/1d, 6/1f, 7/1, 18/4, 31B/3; a. : 9
+14. n.t. : 31A
+15. n. : 24/2
+16. n. : 30B;
+n.t. : 31, 31B;
+n.t. : 6/1d, 20/1b, 31A, 31C/2 phr. 2, 34/1b;
+a. : 32
+17. n.t. : 30B, 31/a
+18. n. : 15/2, chap. IIIA (17A-17E), 26A;
+n.t. : intitulé de la loi, 6-7, 8/2, 14, 16/1, 18/3-4, 19/1, 20/1, 22, 26, 27-28, 31/b-c, 31D;
+a. : 10, 31B/2
+19. n.t. : 6/1c, 19/1b, 31/b, 31C/2, 49
+20. n. : 6/1g;
+n.t. : 6/1d, 8/2, 19/1, 26/1 phr. 1, 31/c, 31C/2
+21. n. : 17F
+22. n.t. : 6/1c 3°, 30B, 31, 31B, 31D/2
+23. n. : (d. : 6/1g >> 6/1h) 6/1g, 31/e
+24. n. : 22A;
+n.t. : 3/1e, 3/3, 6/1, 14, 16/1, 20/2-3, 22/2, 24/2, 26/1 phr. 1, 30, 34-35
+25. n.t. : 28/2c
+26. n.t. : dénomination du département (1)
+27. n. : (d. : 6/1k-l >> 6/1m-n) 6/1k-l;
+n.t. : 6/1d 5°, 19/1, 31/e
+28. n. : (d. : 11-12 >> 9-10) 9-10;
+n.t. : 21, 23-25, 38, chap. V;
+Renumérotation des articles et chapitres :
+(d. : 13-17E >> 11-20),
+(d. : 17F >> 22),
+(d. : 18-22A >> 26-31),
+(d. : 23-25A >> 32-35),
+(d. : 26-26A >> 36-37),
+(d. : 27-30B >> 39-44),
+(d. : 31-31D >> 45-49),
+(d. : 33-39 >> 50-56),
+(d. : 41-52 >> 57-68),
+(d. : chap. IIIA >> chap. IV),
+(d. : chap. IV-VII >> chap. VI-IX)
+
 26.10.1957
 15.03.1958
 15.11.1958
@@ -550,94 +601,13 @@ Entrée en vigueur
 10.08.1974
 01.07.1975
 
-Modifications et commentaires :
-a. ad 31/b-e : (autre date d’entrée en vigueur)
-1. n.t. : 31-32
-2. n.t. : 21
-Création du RSG
-3. n.t. : 6/b, 6/d, 6/f
-4. n. : 31A-31C;
-n.t. : 6/d, 6/f, 8/2, 20/1, 31, 32
-5. n. : 25A; n.t. : 6, 19/1, 31/a-b, 31C/1
-6. n. : 30A; n.t. : 9, 20/1, 26/1, 26/4, 28/1
-7. n.t. : 21
-8. n. : (d. : 31B-31C
-31C-31D) 31B;
-n.t. : 31
-9. n.t. : 31, 31B/2
-10. d.t. : 40 devenu sans objet
-11. n.t. : 6/1d, 19/1, 20/1a, 20/1d, 31/a, 31C/1
-12. n.t. : 31, 31B/2
-13. n.t. : 4, 6/1d, 6/1f, 7/1, 18/4, 31B/3; a. : 9
-14. n.t. : 31A
-15. n. : 24/2
-16. n. : 30B;
-n.t. : 31, 31B;
-n.t. : 6/1d, 20/1b, 31A, 31C/2 phr. 2, 34/1b;
-a. : 32
-17. n.t. : 30B, 31/a
-18. n. : 15/2, chap. IIIA (17A-17E), 26A;
-n.t. : intitulé de la loi, 6-7, 8/2, 14, 16/1, 18/3-4, 19/1, 20/1, 22, 26, 27-28, 31/b-c, 31D;
-a. : 10, 31B/2
-19. n.t. : 6/1c, 19/1b, 31/b, 31C/2, 49
-20. n. : 6/1g;
-n.t. : 6/1d, 8/2, 19/1, 26/1 phr. 1, 31/c, 31C/2
-21. n. : 17F
-22. n.t. : 6/1c 3°, 30B, 31, 31B, 31D/2
-23. n. : (d. : 6/1g
-6/1h) 6/1g, 31/e
-24. n. : 22A;
-n.t. : 3/1e, 3/3, 6/1, 14, 16/1, 20/2-3, 22/2, 24/2, 26/1 phr. 1, 30, 34-35
-25. n.t. : 28/2c
-26. n.t. : dénomination du département (1)
-27. n. : (d. : 6/1k-l
-n.t. : 6/1d 5°, 19/1, 31/e
-
-6/1m-n) 6/1k-l;
-
-28. n. : (d. : 11-12
-9-10) 9-10;
-n.t. : 21, 23-25, 38, chap. V;
-Renumérotation des articles et chapitres :
-(d. : 13-17E
-11-20),
-(d. : 17F
-22),
-(d. : 18-22A
-(d. : 23-25A
-
-26-31),
-32-35),
-
-(d. : 26-26A
-(d. : 27-30B
-
-36-37),
-39-44),
-
-(d. : 31-31D
-(d. : 33-39
-
-45-49),
-50-56),
-
-(d. : 41-52
-57-68),
-(d. : chap. IIIA
-chap. IV),
-(d. : chap. IV-VII
-chap. VI-IX)
 29. n.t. : 6/1d-e, 27/1, 33/2, 36/1, 45/c-d, 49/3, 54
 30. n.t. : 17/3, 20/3
 31. n. : 25A
 32. n. : 4A; n.t. : 4 (note), 4/1, 4/3
-33. n. : (d. : 6/1m-n
+33. n. : (d. : 6/1m-n >> 6/1o-p) 6/1m-n;
 n.t. : 36/1, 45/a, 45/e
-
-6/1o-p) 6/1m-n;
-
-34. n. : (d. : 40/6-7
-40/7-8) 40/6
+34. n. : (d. : 40/6-7 >> 40/7-8) 40/6
 35. n.t. : 4; a. : 4A
 36. n. : 30A; n.t. : 30/1
 37. n. : 5A; a. : 4/10
@@ -649,11 +619,13 @@ a. : 26/4, 46
 41. n.t. : 38
 42. n.t. : rectification selon 7C/1, B 2 05 (1)
 43. n. : 4/9 phr. 3; n.t. : 4/5bis, 33/5 phr. 2
-44. n. : (d. : 26/2-3
-26/3-4) 26/2, 26B, 26C, 35A, 37/6, 40A, 42/3, 43/2, 54/2;
+44. n. : (d. : 26/2-3 >> 26/3-4) 26/2, 26B, 26C, 35A, 37/6, 40A, 42/3, 43/2, 54/2;
 n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 45. a. : chap. IX, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68
 46. n.t. : 27/6
+47. a. : 22
+
+Modifications et commentaires :
 
 09.08.1975
 23.06.1977
@@ -671,13 +643,11 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 16.12.1988
 24.02.1989
 21.06.1990
+17.09.1993
 
 11.02.1989
 01.01.1989
 18.08.1990
-
-17.09.1993
-
 01.01.1994
 
 25.03.1994
@@ -705,15 +675,13 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 06.02.1999
 
 11.06.1999
-
-01.01.2000
-
 17.03.2000
 14.04.2000
 17.05.2001
 05.10.2001
 27.08.2004
 
+01.01.2000
 13.05.2000
 10.06.2000
 14.07.2001
@@ -734,6 +702,8 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 
 24.01.2008
 25.04.2008
+26.06.2008
 
 01.07.2008
 24.06.2008
+01.11.2008
