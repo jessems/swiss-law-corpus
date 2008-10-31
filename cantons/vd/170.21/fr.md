@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "170.21"
 title: "LOI sur l'information"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110973/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/110987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20678"
 format: "pdf"
 ---
 
-Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.01.2008 (en vigueur)
+Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.11.2008 (en vigueur)
 
 LOI
 sur l'information
@@ -40,18 +40,24 @@ des autorités, s'agissant notamment :
 a. de l'information transmise d'office par les autorités;
 b. de l'information transmise sur demande.
 Art. 2
-Champ d'application
+Champ d'application 2
 1
-La présente loi s'applique aux autorités suivantes:
-a. au Grand Conseil;
-b. au Conseil d'Etat et à son administration, à l'exclusion de ses fonctions juridictionnelles;
-c. à l'Ordre judiciaire et à son administration, à l'exclusion de ses fonctions juridictionnelles;
-d. aux autorités communales et à leurs administrations, à l'exclusion de leurs fonctions juridictionnelles.
+La présente loi s'applique aux autorités suivantes :
+a.
+b.
+c.
+d.
+e.
+
+au Grand Conseil ;
+au Conseil d'Etat et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
+à l'Ordre judiciaire et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
+aux autorités communales et à leurs administration, à l'exclusion de leurs fonctions juridictionnelles ;
+aux personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques.
+
 2
 
-Le Conseil d'Etat désigne les personnes morales et autres organismes de droit privé ou public assujettis à la présente loi.
-Ces derniers ne sont assujettis que lorsque et dans la mesure où ils agissent dans l'accomplissement de tâches de droit
-public. Le Conseil d'Etat précise l'étendue et les modalités de cet assujettissement.
+…
 
 Chapitre II
 
@@ -162,6 +168,7 @@ L'autorité qui répond à la demande peut percevoir un émolument :
 a. lorsque la réponse à la demande nécessite un travail important ;
 b. en cas de demandes répétitives ;
 c. lorsqu'une copie est demandée.
+
 3
 
 Les autorités informent préalablement la personne requérante qu'elles pourront lui demander un émolument.
@@ -207,21 +214,26 @@ effet.
 2
 
 Les mesures à prendre à cette fin sont du ressort :
+a.
+b.
+c.
+d.
 
-a. du Bureau du Grand Conseil pour le pouvoir législatif cantonal ;
-b. du Conseil d'Etat pour le pouvoir exécutif cantonal, l'administration cantonale et les personnes morales et autres
-organismes de droit privé ou public prévus à l'article 2, alinéa 2 de la présente loi ;
-c. du Tribunal cantonal pour l'ordre judiciaire et son administration, sous réserve de la lettre d ci-dessous ;
-d. du Tribunal administratif pour ce qui le concerne et pour son administration ;
+du Bureau du Grand Conseil pour le pouvoir législatif cantonal ;
+du Conseil d'Etat pour le pouvoir exécutif cantonal, l'administration cantonale et les personnes morales et
+autres organismes de droit privé ou public prévus à l'article 2, alinéa 2 de la présente loi ;
+du Tribunal cantonal pour l'ordre judiciaire et son administration, sous réserve de la lettre d ci-dessous ;
+du Tribunal administratif pour ce qui le concerne et pour son administration ;
 
 170.21
 
 Information du public
 
 e. des autorités communales pour ce qui les concerne et pour leurs administrations.
-3
 Les requêtes envoyées à une autorité qui n'est pas concernée sont transmises d'office et sans délai par celle-ci à l'autorité
 compétente.
+3
+
 4
 
 Lorsque des documents officiels sont transmis aux archives cantonales, la compétence de statuer sur une demande de
@@ -238,28 +250,36 @@ Autres lois applicables
 Les dispositions d'autres lois qui restreignent ou excluent la transmission d'informations ou l'accès à des documents
 officiels sont réservées, y compris les dispositions protégeant le droit d'auteur.
 Art. 16
-Intérêts prépondérants
+Intérêts prépondérants 2
 1
 Les autorités peuvent à titre exceptionnel décider de ne pas publier ou transmettre des informations, de le faire
-partiellement ou de différer cette publication ou transmission si des intérêts publics ou privés prépondérants s'y opposent.
+partiellement ou différer cette publication ou transmission si des intérêts publics ou privés prépondérants s'y opposent.
 2
 
 Des intérêts publics prépondérants sont en cause lorsque :
-a. la diffusion d'informations, de documents, de propositions, d'actes et de projets d'actes est susceptible de perturber
-sensiblement le processus de décision ou le fonctionnement des autorités;
+a. la diffusion d'informations, de documents, de propositions, d'actes et de projets d'actes est susceptible de
+perturber sensiblement le processus de décision ou le fonctionnement des autorités;
 b. une information serait susceptible de compromettre la sécurité ou l'ordre publics;
 c. le travail occasionné serait manifestement disproportionné;
 d. les relations avec d'autres entités publiques seraient perturbées dans une mesure sensible.
+
 3
 
 Sont réputés intérêts privés prépondérants :
-a. la protection contre une atteinte notable à la sphère privée, sous réserve du consentement de la personne concernée;
+a. la protection contre une atteinte notable à la sphère privée, sous réserve du consentement de la personne
+concernée;
 b. la protection de la personnalité dans des procédures en cours devant les autorités;
 c. le secret commercial, le secret professionnel ou tout autre secret protégé par la loi.
+
 4
 
-Une personne déterminée sur laquelle un renseignement est communiqué en est informée.
+Une personne déterminée sur laquelle un renseignement est communiqué de manière non anonymisée doit en être
+informée préalablement.
+5
 
+Elle dispose d'un délai de dix jours dès notification de l'information pour s'opposer à la communication au sens de
+l'article 31 de la loi sur la protection des données Aou pour faire valoir les droits prévus aux articles 32 et suivants de cette
+même loi.
 Art. 17
 Refus partiel
 1
@@ -321,27 +341,47 @@ SECTION I
 DEMANDES PORTANT SUR L'ACTIVITÉ DE L'ADMINISTRATION CANTONALE
 
 Art. 20
-Déterminations rendues par les entités administratives
+Déterminations rendues par les entités administratives 2
 1
-Pour toute demande du public portant sur des renseignements, la consultation de dossier ou sur une activité de
-l'administration cantonale, l'entité administrative compétente doit indiquer par écrit les motifs l'ayant conduite à ne pas
-donner son autorisation, à la donner partiellement ou à différer sa transmission.
-Art. 21
-Médiation et recours 1
-1
-L'entité transmet sa détermination à l'intéressé qui peut saisir une commission restreinte ou recourir directement à la Cour
-de droit administratif et public dans un délai de vingt jours dès la notification de la détermination. Passé ce délai, la
-détermination devient définitive.
+Pour toute demande du public portant sur des renseignements, la consultation de dossier ou sur une activité des autorités
+énumérées à l’article 2 de la présente loi, l’entité administrative compétente doit indiquer par écrit les motifs l’ayant
+conduite à ne pas donner son autorisation, à la donner partiellement ou à différer sa transmission.
 2
 
-Si une procédure de médiation est ouverte, mais qu'elle n'aboutit pas à un accord qui satisfait les deux parties, la
-commission restreinte prend position sur l'affaire et donne ses recommandations écrites à l'entité et à l'intéressé. Ce dernier
-dispose alors d'un délai de vingt jours dès sa notification des recommandations de la commission pour recourir à la Cour de
-droit administratif et public.
+L'entité compétente adresse une copie de sa décision au Préposé à la protection des données et à l’information (ci-après, le
+Préposé).
+Art. 21
+Recours et conciliation 1, 2
+1
+L'intéressé peut recourir au Préposé, ou directement au Tribunal administratif, dans un délai de vingt jours dès la
+notification de la décision. Passé ce délai, la décision devient définitive.
+2
+
+Dès qu'il est saisi du recours, le Préposé le notifie au responsable du traitement.
+
 3
 
-Cette procédure est également applicable aux personnes morales et autres organismes privés de droit public prévus à
-l'article 2, alinéa 2 de la présente loi.
+Le Préposé tente la conciliation afin d'amener les parties à un accord. Il dispose à cet effet des moyens décrits à
+l'article 38 de la loi sur la protection des données A.
+4
+
+Si la conciliation aboutit, l'affaire est classée.
+
+5
+
+En cas d'échec de la conciliation, le Préposé rend une décision qu'il notifie à l'entité compétente et à l'intéressé.
+
+Art. 21a
+Gratuité 2
+1
+La procédure est gratuite.
+2
+
+Un émolument peut être perçu en cas de demande abusive.
+
+3
+
+Le Conseil d'Etat fixe le tarif des émoluments.
 
 SECTION II
 
@@ -380,11 +420,33 @@ Elles rendent une décision susceptible de recours à la Cour de droit administr
 de sa notification.
 Art. 27
 Procédure 1
-1
-La procédure de recours devant la Cour de droit administratif et public est rapide, simple et gratuite.
 2
-
 Les frais de la cause peuvent être mis cependant à la charge du plaideur téméraire.
+
+Chapitre VIbis
+
+Préposé à la protection des données et à l'information 2
+
+Art. 27a
+Surveillance 2
+1
+Le Préposé est chargé :
+a.
+b.
+
+de la procédure de recours prévue à l'article 21 de la présente loi ;
+d'informer, d'office ou à la demande de particuliers ou d'entités, des modalités d'accès à des documents
+officiels.
+
+170.21
+
+Information du public
+
+Art. 27b
+Moyens 2
+2
+Le Préposé dispose, dans le cadre de la procédure de recours prévue à l'article 21, d'un droit d'accès aux documents
+officiels, même si ceux-ci sont tenus secrets.
 
 Chapitre VII
 
@@ -394,7 +456,7 @@ Art. 28
 Arrêté sur la médiation
 1
 Jusqu'à l'entrée en vigueur d'une loi cantonale sur la médiation administrative, l'arrêté du 21 octobre 1998 concernant la
-mise en activité à titre expérimental du bureau cantonal de médiation administrative A est applicable par analogie à la
+mise en activité à titre expérimental du bureau cantonal de médiation administrative Aest applicable par analogie à la
 commission restreinte prévue à l'article 21 de la présente loi.
 Art. 29
 Réglementation détaillée
@@ -406,61 +468,49 @@ Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-
-Information du public
-
 Entrée en vigueur : 01.09.2003
 
-170.21
-
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (LInfo)
+Tableau des modifications ( LInfo )
 
 170.21
 
 en vigueur
-Etat au 01.01.2008
-
-lien vers actes liés
+Etat au 01.11.2008
 
 Loi sur l'information (LInfo)
-lien vers acte en vigueur
-
 du 24.09.2002
 
 (RA/FAO 2002 411)
 
-(RA/FAO 2002 411)
-
-Entrée en vigueur le 01.09.2003
+ev le 01.09.2003
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 03.09.2002 pm 2634
 
-03.09.2002 pm 2634, 17.09.2002 pm 3033
+1er débat :
+03.09.2002 pm 2634,
+17.09.2002 pm 3033
 
+2ème débat :
 24.09.2002 am 3409
 
+3ème débat :
 24.09.2002 am 3416
 
 170.21-01
 
-modif. en bloc le 12.06.2007
+modif. en
 
-lien vers version 1
+(RA/FAO 29.06.2007)
 
+ev le 01.01.2008
+
+(RA/FAO 2002 411)
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
+Actes liés
 Art.
 21
 26
@@ -475,36 +525,27 @@ Alinéa(s)
 
 En vigueur le
 
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-ev le 01.01.2008
+modif. en
 
 Etat
 Modification
 Modification
 Modification
 
-(RA/FAO 21.08.2007)
-lien vers texte FAO
-
-historique article
-historique article
-historique article
-
 (RA/FAO 28.09.2007)
 
-modif. en bloc le 11.09.2007
+historique article
+historique article
+historique article
 
-(RA/FAO )
+ev le 01.11.2008
 
-lien vers version 2
+(RA/FAO 31.10.2008)
 
-Délai référendaire : 07.11.2007. L'entrée en vigueur est liée à la loi du 11 septembre 2007 sur la protection des données
-personnelles (RSV 172.65) qui n'a pas encore été ﬁxée.Tant que la date d'entrée en vigueur n'est pas connue, la version future est
-la version actuelle.
-
+bloc le 11.09.2007
+Actes liés
 Art.
+C6bis
 2
 2
 16
@@ -518,42 +559,24 @@ Art.
 27b
 
 Alinéa(s)
+
+En vigueur le
+
 1
 2
-1, 4
+1,4
 5
 1
 2
 1-3
-4, 5
+4,5
 
 170.21-03
 
-En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-
-modif. en bloc le 06.05.2008
-
-lien vers version 3
-
-Art.
-24
-
-Alinéa(s)
-
-En vigueur le
+modif. en
 
 Etat
+Introduction
 Modification
 Abrogation
 Modification
@@ -567,11 +590,8 @@ Introduction
 Introduction
 
 (RA/FAO 20.05.2008)
-lien vers texte FAO
 
-Etat
-Modification
-
+historique article
 historique article
 historique article
 historique article
@@ -587,8 +607,76 @@ historique article
 ev le 01.01.2009
 
 (RA/FAO 12.09.2008)
-lien vers texte FAO
 
+bloc le 06.05.2008
+Actes liés
+Art.
+24
+
+Alinéa(s)
+
+170.21-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+historique article
+
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Actes liés
+Art.
+14
+14
+21
+21a
+26
+27
+27
+27
+
+Alinéa(s)
+2c
+2d
+1
+3
+2
+1
+2
+3
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Introduction
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 historique article
 
 170.21
@@ -601,8 +689,14 @@ lien vers acte en vigueur
 
 Loi sur l'information (LInfo)
 du 24.09.2002
+Art. 16 lien vers article
+Comm. A : Loi du 11.09.2007 sur la protection des données personnelles (RSV 172.65)
+
 Art. 18 lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
+
+Art. 21 lien vers article
+Comm. A : Loi du 11.09.2007 sur la protection des données personnelles (RSV 172.65)
 
 Art. 25 lien vers article
 Comm. A : Loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
