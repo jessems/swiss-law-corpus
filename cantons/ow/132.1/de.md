@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.1"
 title: "Gesetz über den Kantonsrat"
 lang: "de"
-version: "2006-06-30"
-source: "https://www.lexfind.ch/tolv/69468/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/69470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13595"
 format: "pdf"
 ---
@@ -264,7 +264,8 @@ Einberufung
 1
 
 Die Ratspräsidentin oder der Ratspräsident beruft die Sitzungen in den
-Fällen von Art. 68 der Kantonsverfassung5 oder auf Beschluss der Ratsleitung ein.
+Fällen von Art. 68 der Kantonsverfassung5 oder auf Beschluss der
+Ratsleitung ein.
 2
 
 Die ordentlichen Sitzungsdaten werden von der Ratsleitung für das
@@ -521,7 +522,8 @@ b. Rechtspflegekommission
 Die Rechtspflegekommission, unter Vorbehalt besonderer gesetzlicher
 Regelungen:
 a. übt die Oberaufsicht über die Rechtspflege (Gerichtsbehörden,
-Strafuntersuchungsbehörden, Betreibungs- und Konkursamt), eingeschlossen Voranschlag und Rechnung, aus;
+Strafuntersuchungsbehörden, Betreibungs- und Konkursamt) und den
+Datenschutz, eingeschlossen Voranschlag und Rechnung, aus;6
 b. bereitet die Wahlen im Bereich der Rechtspflege (ohne Betreibungs- und
 Konkursamt) vor;
 c. berät die Erlasse der Gerichtsorganisation und der Rechtspflege vor;
@@ -646,8 +648,8 @@ Ermittlung
 2
 
 Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten
-sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren6. Anwendbar ist ebenfalls Art. 292 des Schweizerischen
-Strafgesetzbuchs7. Die Untersuchungskommission kann insbesondere:
+sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren7. Anwendbar ist ebenfalls Art. 292 des Schweizerischen
+Strafgesetzbuchs8. Die Untersuchungskommission kann insbesondere:
 a. Zeuginnen oder Zeugen einvernehmen und von ihnen Akten edieren;
 b. Auskunftspersonen befragen;
 c. von Amtsstellen, Behördenmitgliedern, Personen aus der Staatsverwaltung und Privatpersonen mündliche oder schriftliche Auskünfte
@@ -903,7 +905,7 @@ Staatskanzlei
 1
 
 Die Staatskanzlei ist allgemeine Stabsstelle des Kantonsrats und in
-Angelegenheiten des Kantonsrats diesem unmittelbar verantwortlich8.
+Angelegenheiten des Kantonsrats diesem unmittelbar verantwortlich9.
 2
 
 Die Landschreiberin oder der Landschreiber koordiniert den
@@ -975,9 +977,8 @@ Sekretariate ständiger Kommissionen
 Die Finanzkontrolle führt das Sekretariat der Geschäfts- und Rechnungsprüfungskommission.
 2
 
-Das Sicherheits- und Justizdepartement9 stellt das Sekretariat der
+Das Sicherheits- und Justizdepartement10 stellt das Sekretariat der
 Rechtspflegekommission.
-
 3
 
 Das Volkswirtschaftsdepartement stellt das Sekretariat der Kommission für
@@ -1200,7 +1201,7 @@ Art. 66
 
 Änderung bisherigen Rechts
 
-Das Staatsverwaltungsgesetz vom 8. Juni 199710 wird wie folgt geändert:
+Das Staatsverwaltungsgesetz vom 8. Juni 199711 wird wie folgt geändert:
 a. Art. 6 Abs. 2 und 3
 Aufgehoben
 b. Art. 7 Abs. 1
@@ -1214,16 +1215,17 @@ Art. 67
 
 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung für den Kantonsrat vom 12. März 197111 wird
+Die Geschäftsordnung für den Kantonsrat vom 12. März 197112 wird
 aufgehoben.
 Art. 68
 
 Inkrafttreten und Referendum
 
-Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft.12
+Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft.13
 Es unterliegt dem fakultativen Referendum.
 
 1
+
 2
 3
 4
@@ -1235,12 +1237,16 @@ Es unterliegt dem fakultativen Referendum.
 10
 11
 12
+13
 
-ABl 2005, 516
+ABl 2005, 516 und 710; geändert durch das Gesetz über den Datenschutz
+(Datenschutzgesetz) vom 25. Januar 2008, in Kraft seit 1. November 2008 (ABl 2008,
+146)
 GDB 101
 GDB 134.1
 GDB 130.4
 GDB 101
+Geändert durch Anhang zum Datenschutzgesetz (Ziff. 2.)
 GDB 134.14
 SR 311.0
 Art. 7 Abs. 1 des Staatsverwaltungsgesetzes, GDB 130.1
