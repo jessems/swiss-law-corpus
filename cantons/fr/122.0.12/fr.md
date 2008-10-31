@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/18740/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/18742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ i) la police du feu et la défense contre l’incendie ;
 j) l’assurance des bâtiments ;
 k) les relations avec le Pouvoir judiciaire et le Ministère public ;
 l) l’application et l’exécution des sanctions pénales ;
-lbis) le patronage ;
+lbis) la probation ;
 m) le barreau et le notariat ;
 
 2
