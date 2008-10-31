@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/124513/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/124527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -5848,16 +5848,19 @@ Examen d'aptitude physique
 
 gratuit
 
-1.7
+1.7 [Teneur du 20. 8. 2008]
 
 Examen pour les moniteurs et
-monitrices de conduite selon les
-articles 49 et suivants de l'OAC
+monitrices de conduite selon
+l'article 31, alinéa 3 OMCo [RS
 
-selon tarif de la Commission
-d'examens de moniteurs et
-monitrices de conduite de la
-Suisse du nord-ouest
+selon tarif de la commission
+d’examen de moniteurs de
+conduite pour la Suisse du NordOuest
+
+741.522]
+
+80.– à 400.–
 
 1.8
 
@@ -5887,8 +5890,6 @@ expertise partielle)
 a
 
 véhicules agricoles
-
-80.– à 400.–
 
 60.– à 300.–
 
@@ -6107,21 +6108,24 @@ présentation à un examen
 
 Absence sans excuse
 
-1.13.2
+1.13.2 [Teneur du 20. 8. 2008]
 
-Réception de l'excuse après
+Réception de l’excuse après le
 tarif selon l'émolument applicable
-16h00 l'avant-dernier jour
-à l'examen concerné
-ouvrable de l'office avant la date
-de l'examen
+délai expressément notifié sur la à l'examen concerné
+convocation
 
-1.13.3
+1.13.3 [Teneur du 20. 8. 2008]
 
-Réception de l'avis annonçant
-une mise hors circulation d'un
-véhicule après 16h00 l'avantdernier jour ouvrable de l'office
-avant le contrôle
+Réception de l’avis annonçant
+une mise hors circulation d’un
+véhicule après le délai
+expressément notifié sur la
+convocation
+
+2.
+
+Surveillance
 
 20.– à 100.–
 
@@ -6130,10 +6134,6 @@ tarif selon l'émolument applicable
 
 tarif selon l'émolument applicable
 au contrôle concerné
-
-2.
-
-Surveillance
 
 2.1
 
@@ -6445,15 +6445,9 @@ cyclomoteurs
 
 5.– à 25.–
 
-3.2.13
+3.2.13 [Abrogé le 20. 8. 2008]
 
-Traitement d'une demande en
-vue d'obtenir une
-reconnaissance comme service
-de montage de tachygraphes,
-d'enregistreurs de fin de
-parcours ou de dispositifs de
-limitation de vitesse
+...
 
 3.2.14
 
@@ -6476,6 +6470,15 @@ des cartes de tachygraphe, en
 collaboration avec l’Office fédéral
 des routes (part cantonale)
 
+3.2.17 [Introduit le 20. 8. 2008]
+
+Autorisation d’utiliser
+100.– à 500.–
+provisoirement un véhicule muni
+de plaques de contrôle
+extracantonales dans le canton
+de Berne
+
 3.3
 
 Autorisations spéciales
@@ -6486,9 +6489,6 @@ Manifestations de sport cycliste,
 motorisé, pédestre ou nautique,
 et autorisations pour le sport
 nautique
-
-3.3.2
-
 a
 
 manifestations de sport
@@ -6524,9 +6524,11 @@ f
 autorisations pour le sport
 nautique
 
-Véhicules et transports spéciaux
+g
 
-150.– à 750.–
+correspondance, visites ou
+entretiens coûteux
+(surtaxe) [Introduite le 20.
 
 70.– à 350.–
 
@@ -6539,6 +6541,23 @@ Véhicules et transports spéciaux
 150.– à 750.–
 
 150.– à 750.–
+
+100.– à 500.–
+
+8. 2008]
+
+h
+
+traitement rapide de
+demandes déposées trop
+tard (surtaxe) [Introduite le
+20. 8. 2008]
+
+3.3.2
+
+Véhicules et transports spéciaux
+
+40.– à 100.–
 
 a
 
@@ -6584,10 +6603,10 @@ tonne
 bb exception relative à la
 largeur et à la hauteur, par
 tranche de 25 centimètres
+
 cc exception relative à la
 longueur, par tranche de 5
 mètres
-
 dd porte-à-faux avant et/ou
 arrière
 ee par parcours ou course
@@ -6794,14 +6813,9 @@ véhicule/numéro est inchangée)
 
 ...
 
-3.4.6
+3.4.6 [Abrogé le 20. 8. 2008]
 
-Autorisation pour la cession,
-durant 30 jours, de plaques
-professionnelles à un ou une
-cliente potentiels
-
-50.– à 250.–
+...
 
 3.4.7 [Introduit le 25. 10. 2006]
 
@@ -6809,15 +6823,9 @@ Traitement express des
 commandes de plaques de
 contrôle (surtaxe)
 
-10.– à 50.–
+3.5 [Abrogé le 20. 8. 2008]
 
-3.5
-
-Demande faite par écrit adressée 100.– à 400.–
-aux moniteurs et monitrices de
-conduite d'une attestation faisant
-état d'un perfectionnement
-suffisant
+...
 
 3.6
 
@@ -6843,12 +6851,14 @@ données personnelles dans les
 autorisations ou permis déjà
 existants ou dans les banques de
 données électroniques
+
+10.– à 50.–
+
 (à l'exception de l'échange
 simultané d'un ancien permis de
 conduire contre un permis de
 conduire au format carte de
 crédit) [Teneur du 17. 5. 2006]
-
 4.
 
 Mesures administratives
@@ -6922,7 +6932,6 @@ véhicules à moteur
 100.– à 400.–
 
 b émolument par suite d'absence 100.– à 400.–
-
 4.1.6
 
 Traitement d'une demande de
@@ -6948,22 +6957,25 @@ Mesures prononcées à l'encontre
 de moniteurs et monitrices de
 conduite
 
-4.2.1
+4.2.1 [Teneur du 20. 8. 2008]
 
-Avertissement selon l'article 61,
-alinéa 3 OAC
+Avertissements selon l’article 26, 100.– à 500.–
+alinéa 1 OMCo
 
-4.2.2
+4.2.2 [Teneur du 20. 8. 2008]
 
-Retrait du permis de moniteur ou 200.– à 1000.–
-monitrice de conduite
+Retrait de l’autorisation
+d’enseigner la conduite
 
-4.2.3
+200.– à 1000.–
 
-Prescription d'un examen de
-contrôle ou d'un nouvel examen
-de moniteur ou monitrice de
-conduite
+4.2.3 [Teneur du 20. 8. 2008]
+
+Prescription d’un examen de
+contrôle aux moniteurs ou
+monitrices de conduite
+
+150.– à 750.–
 
 4.3
 
@@ -7011,14 +7023,6 @@ pas été retiré malgré l'invitation à
 le faire ou de procéder à des
 éclaircissements particuliers
 
-100.– à 500.–
-
-150.– à 750.–
-
-100.– à 500.–
-
-50.– à 250.–
-
 4.4.3
 
 Autres mesures prises ou
@@ -7044,6 +7048,10 @@ un permis à court terme
 5.
 
 Divers
+
+100.– à 500.–
+
+50.– à 250.–
 
 5.1
 
@@ -7132,6 +7140,8 @@ pour bateaux et inspections de
 bateaux suivant le lieu,
 inspections des lieux, etc.)
 
+5.7
+
 avoyage aller-retour pour se
 rendre chez un client ou une
 cliente
@@ -7145,8 +7155,6 @@ clientes
 25.– à 125.– par client ou cliente
 et en fonction de la distance
 parcourue
-
-5.7
 
 Autres [Teneur du 25. 10. 2006]
 20.– à 100.–
@@ -7242,8 +7250,6 @@ selon le temps requis
 
 Travail pour des tiers, sur mandat selon le temps requis
 
-selon le temps requis
-
 1.7
 
 Service d’ordre dépassant le
@@ -7272,6 +7278,8 @@ Moyens d’engagement
 2.1.1
 
 Moyens généraux
+
+selon le temps requis
 
 frais effectifs
 
@@ -7669,18 +7677,18 @@ l’émolument ne respecterait
 manifestement pas le principe de
 proportionnalité
 
-30
-
-40
-
-20
-
 6.1.2
 
 l’acte administratif s’applique à
 une organisation permanente ou
 provisoire d’utilité publique ou de
 bienfaisance
+
+30
+
+40
+
+20
 
 6.1.3
 
@@ -7899,24 +7907,23 @@ Prêts individuels à des
 particuliers (non membres du
 corps enseignant)
 
-200
-
-20
-
 2
 
 1.2.4 [Introduit le 7. 11. 2007]
 
 Rappels
 
+10 à 50
+
+200
+
+20
+
 2.
 
 Office de l’enseignement
 préscolaire et obligatoire, du
 conseil et de l’orientation
-
-10 à 50
-
 [Teneur du 30. 6. 2004]
 
 2.1
@@ -10838,3 +10845,5 @@ ROB 08–57 (II.); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 20
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
 CHA); en vigueur dès le 1. 8. 2008
+20.8.2008 O
+ROB 08–94; en vigueur dès le 1. 11. 2008
