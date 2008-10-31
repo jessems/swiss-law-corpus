@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20081001-it-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20081101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’utilizzazione di biocidi
 813.12
 
 (Ordinanza sui biocidi, OBioc)
-del 18 maggio 2005 (Stato 1° ottobre 2008)
+del 18 maggio 2005 (Stato 1° novembre 2008)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -209,8 +209,8 @@ l’articolo 30.
 
 RS 814.912
 RS 814.911
-Nuovo testo giusta il n. 3 all'all. 5 dell'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 3 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 
 3
 
@@ -659,7 +659,7 @@ Introdotto dal n. 3 all’all. 5 dell’O del 10 set. 2008 sull’emissione deli
 nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 RS 814.911
 RS 814.911
-Nuovo testo giusta il n. 3 dell’all. 5 all'O del 10 set. 2008 sull’emissione deliberata
+Nuovo testo giusta il n. 3 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 
 9
@@ -694,7 +694,7 @@ dell’OEDA27.
 5 Se si tratta di un biocida costituito da o contenente microrganismi patogeni che non
 
 sono geneticamente modificati, per la pubblicazione, la visione dei documenti non
-confidenziali e la procedura si applicano gli articoli 42 e 43 OEDA28.29
+confidenziali e la procedura si applicano gli articoli 42 e 43 OEDA.28
 Art. 17
 
 Valutazione
@@ -723,11 +723,9 @@ valutazioni.
 
 27
 28
-29
 
 10
 
-RS 814.911
 RS 814.911
 Nuovo testo giusta il n. 3 dell’all. 5 dell’O del 10 set. 2008 sull’emissione deliberta
 nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
@@ -754,7 +752,7 @@ a.
 
 l’omologazione OE:
 
-b.30
+b.29
 
 6 mesi
 
@@ -762,7 +760,7 @@ la registrazione:
 
 60 giorni
 
-c.31 l’omologazione ON:
+c.30 l’omologazione ON:
 
 60 giorni
 
@@ -784,10 +782,10 @@ membro dell’UE o dell’AELS:
 
 4 mesi
 
-g.32 il riconoscimento di una registrazione di uno Stato
+g.31 il riconoscimento di una registrazione di uno Stato
 membro dell’UE o dell’AELS:
 60 giorni
-h.33 l’omologazione o la registrazione di un biocida
+h.32 l’omologazione o la registrazione di un biocida
 nell’ambito di una formulazione quadro:
 60 giorni
 i.
@@ -801,7 +799,7 @@ geneticamente modificati:
 2 Se l’organo di notifica chiede di completare i documenti, i termini sono sospesi
 
 fino alla presentazione dei complementi.
-3 Per il rimanente, si applica l’ordinanza del 17 novembre 199934 concernente termi-
+3 Per il rimanente, si applica l’ordinanza del 17 novembre 199933 concernente termi-
 
 ni ordinatori per l’esame delle domande nelle procedure di prima istanza del diritto
 dell’economia.
@@ -813,11 +811,11 @@ Decisione
 
 registrazione o al riconoscimento.
 
+29
 30
 31
 32
 33
-34
 
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
@@ -837,7 +835,7 @@ Prodotti chimici
 
 2 La decisione contiene i seguenti dati:
 
-a.35 il nome e il domicilio o la sede sociale oppure la succursale del richiedente;
+a.34 il nome e il domicilio o la sede sociale oppure la succursale del richiedente;
 b.
 
 il nome commerciale con il quale il biocida può essere immesso sul mercato;
@@ -892,7 +890,7 @@ Il titolare di una omologazione, una registrazione o un riconoscimento (titolare
 comunica all’organo di notifica, di propria iniziativa e senza indugio, tutte le nuove
 informazioni relative al biocida che potrebbero influire sulla validità dell’omologazione, della registrazione o del riconoscimento, in particolare:
 
-35
+34
 
 12
 
@@ -1171,7 +1169,7 @@ l’impiego di dati e l’indennità
 1 Per la domanda cautelativa intesa a evitare esperimenti su vertebrati, per l’impiego
 
 di dati scaturiti da tali esperimenti e per l’indennità si applicano per analogia gli
-articoli 22 capoverso 1, 23 e 24 OPChim36; là dove nell’OPChim si parla di notifica
+articoli 22 capoverso 1, 23 e 24 OPChim35; là dove nell’OPChim si parla di notifica
 di sostanze, nella presente ordinanza si intende l’omologazione o la registrazione di
 biocidi.
 2 In caso di domanda cautelativa, il richiedente deve fornire la prova che intende
@@ -1222,9 +1220,9 @@ animali e sull’ambiente.
 
 2 Chi, per motivi di ricerca e sviluppo scientifici ai sensi dell’articolo 2 capoverso 2
 
-lettera h OPChim37, immette sul mercato biocidi o principi attivi secondo il capoverso 1 deve, su richiesta, mettere a disposizione dell’organo di notifica le annotazioni.
+lettera h OPChim36, immette sul mercato biocidi o principi attivi secondo il capoverso 1 deve, su richiesta, mettere a disposizione dell’organo di notifica le annotazioni.
+35
 36
-37
 
 16
 
@@ -1273,7 +1271,7 @@ la limitazione del campo d’impiego.
 5 Se i biocidi o i principi attivi da esaminare sono costituiti da o contengono micror-
 
 ganismi patogeni o geneticamente modificati, la procedura di autorizzazione è retta
-dall’OEDA38.
+dall’OEDA37.
 
 Capitolo 4: Segreto di fabbricazione e d’affari
 Art. 33
@@ -1286,14 +1284,14 @@ cazione e d’affari e che pertanto devono essere trattati come dati confidenzia
 motivare questa designazione in modo esaustivo.
 2 I dati relativi ai biocidi e ai principi attivi sono trattati dalle autorità esecutive a
 
-titolo confidenziale secondo l’articolo 85 capoversi 1–4 OPChim39.
+titolo confidenziale secondo l’articolo 85 capoversi 1–4 OPChim38.
 3 I dati relativi al riconoscimento di una omologazione o una registrazione che uno
 
 Stato membro dell’UE o dell’AELS ha classificato come confidenziali sono trattati
 come tali.
 
+37
 38
-39
 
 RS 814.911
 RS 813.11
@@ -1337,7 +1335,7 @@ la percentuale di principi attivi contenuta nel biocida;
 
 f.
 
-la denominazione di altre sostanze che devono essere classificate come pericolose ai sensi degli articoli 3–6 OPChim40 e che contribuiscono alla classificazione del biocida;
+la denominazione di altre sostanze che devono essere classificate come pericolose ai sensi degli articoli 3–6 OPChim39 e che contribuiscono alla classificazione del biocida;
 
 g.
 
@@ -1370,7 +1368,7 @@ biocida nonché i rischi di incendio o di altra natura;
 
 m. le procedure da seguire e le misure da adottare in caso di perdita o fuga;
 
-40
+39
 
 18
 
@@ -1403,7 +1401,7 @@ Classificazione
 1 Per
 
 la classificazione dei biocidi si applicano per analogia gli articoli 8–14
-OPChim41; là dove nell’OPChim si parla di fabbricante, nella presente ordinanza si
+OPChim40; là dove nell’OPChim si parla di fabbricante, nella presente ordinanza si
 intende il richiedente dell’omologazione, della registrazione o del riconoscimento.
 2 Per la classificazione dei principi attivi destinati ai biocidi si applicano gli articoli 8
 
@@ -1414,13 +1412,13 @@ Imballaggio
 
 1 Per l’imballaggio dei biocidi e dei principi attivi destinati ai biocidi si applicano
 
-per analogia gli articoli 35–37 OPChim42; là dove nell’OPChim si parla di sostanze
+per analogia gli articoli 35–37 OPChim41; là dove nell’OPChim si parla di sostanze
 e preparati pericolosi, nella presente ordinanza si intendono tutti i biocidi e i principi
-attivi destinati ai biocidi.43
+attivi destinati ai biocidi.42
 2 I biocidi che possono essere confusi con le derrate alimentari ai sensi della legge
 
-del 9 ottobre 199244 sulle derrate alimentari o con gli alimenti per animali ai sensi
-dell’articolo 2 capoverso 1 dell’ordinanza del 26 maggio 199945 sugli alimenti per
+del 9 ottobre 199243 sulle derrate alimentari o con gli alimenti per animali ai sensi
+dell’articolo 2 capoverso 1 dell’ordinanza del 26 maggio 199944 sugli alimenti per
 animali devono essere imballati in modo tale che la probabilità di confusione sia
 ridotta al minimo.
 Art. 37
@@ -1440,16 +1438,16 @@ al tipo di composizione o all’utilizzabilità del biocida.
 2 Per
 
 l’etichettatura dei biocidi si applicano per analogia gli articoli 39–49
-OPChim46; là dove nell’OPChim si parla di fabbricante, nella presente ordinanza si
+OPChim45; là dove nell’OPChim si parla di fabbricante, nella presente ordinanza si
 intende il titolare.
 3 Oltre ai dati di cui agli articoli 39 e 40 OPChim, occorre indicare:
 
+40
 41
 42
 43
 44
 45
-46
 
 RS 813.11
 RS 813.11
@@ -1527,7 +1525,7 @@ delle aree trattate
 
 4 Per quanto pertinente, occorre inoltre indicare:
 
-47
+46
 
 20
 
@@ -1543,7 +1541,7 @@ scopo di proteggere gli organismi non bersaglio e di evitare una contaminazione 
 c.
 
 per i biocidi costituiti da o contenenti microrganismi patogeni o geneticamente modificati: le esigenze in materia di etichettatura ai sensi della direttiva 2000/54/CE del Parlamento europeo e del Consiglio del 18 settembre
-200047 relativa alla protezione dei lavoratori contro i rischi derivanti da
+200046 relativa alla protezione dei lavoratori contro i rischi derivanti da
 un’esposizione ad agenti biologici durante il lavoro.
 
 GU L 262 del 17 ott. 2000, pag. 21.
@@ -1582,33 +1580,33 @@ b.
 3 Per i biocidi contenenti tracce accidentali di microrganismi geneticamente modifi-
 
 cati autorizzati e la cui percentuale è inferiore allo 0,1 per cento di massa, in taluni
-casi l’organo di notifica può concedere deroghe all’obbligo di dichiarazione.48
-Art. 4049
+casi l’organo di notifica può concedere deroghe all’obbligo di dichiarazione.47
+Art. 4048
 
 Scheda di dati di sicurezza
 
 Per i biocidi e i principi attivi destinati ai biocidi occorre redigere e consegnare
 subito o successivamente le schede di dati di sicurezza applicando per analogia gli
-articoli 7 e 51–55 OPChim50; là dove nell’OPChim si parla di fabbricante, nella
+articoli 7 e 51–55 OPChim49; là dove nell’OPChim si parla di fabbricante, nella
 presente ordinanza si intende il richiedente.
-Art. 40a51
+Art. 40a50
 
 Conservazione di documenti, campioni e schede di dati di sicurezza
 
 1 I documenti concernenti la valutazione e la classificazione di principi attivi e
 
-biocidi, come pure i campioni e le prove, devono essere conservati secondo l’articolo 58 capoverso 2 OPChim52.
+biocidi, come pure i campioni e le prove, devono essere conservati secondo l’articolo 58 capoverso 2 OPChim51.
 2 Le schede di dati di sicurezza devono essere conservate secondo l’articolo 56
 
 OPChim.
 
+47
 48
 49
 50
 51
-52
 
-Nuovo testo giusta il n. 3 all'all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
+Nuovo testo giusta il n. 3 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
@@ -1643,17 +1641,17 @@ Art. 42
 
 Custodia
 
-Per la custodia di biocidi si applicano gli articoli 72 e 77 OPChim53.
+Per la custodia di biocidi si applicano gli articoli 72 e 77 OPChim52.
 Art. 43
 
 Fornitura
 
-1 I biocidi tossici ai sensi dell’articolo 5 lettera b OPChim54 non possono essere
+1 I biocidi tossici ai sensi dell’articolo 5 lettera b OPChim53 non possono essere
 
 distribuiti al pubblico in generale.
-2 Per la fornitura di biocidi si applicano inoltre gli articoli 73, 74 e 78–81 OPChim55
+2 Per la fornitura di biocidi si applicano inoltre gli articoli 73, 74 e 78–81 OPChim e
+l’allegato 1.10 ORRPChim54.55
 
-e l’allegato 1.10 ORRPChim56.57
 Art. 44
 
 Obbligo di ripresa e di riconsegna
@@ -1664,25 +1662,23 @@ più impiegati che egli ha fornito e ad eliminarli in modo adeguato; i biocidi d
 2 L’obbligo
 
 di riconsegna dei biocidi è retto dall’allegato 2.4 numero 5
-ORRPChim58.
+ORRPChim56.
 Art. 45
 
 Furto, perdita, erronea immissione sul mercato
 
 In caso di furto, perdita o erronea immissione sul mercato di biocidi tossici, molto
-tossici, corrosivi o esplosivi, si applica l’articolo 82 OPChim59.
+tossici, corrosivi o esplosivi, si applica l’articolo 82 OPChim57.
 
+52
 53
 54
 55
 56
 57
-58
-59
 
 22
 
-RS 813.11
 RS 813.11
 RS 813.11
 RS 814.81
@@ -1701,24 +1697,24 @@ Impiego
 
 Per scopi professionali o commerciali, possono essere impiegati soltanto i biocidi
 omologati, registrati o riconosciuti e che sono etichettati secondo la presente ordinanza; fanno eccezione la ricerca e lo sviluppo.
-Art. 4760
+Art. 4758
 
 Restrizioni di impiego
 
-Per i biocidi costituiti da o contenenti microrganismi patogeni, si applicano le restrizioni di impiego di cui all’articolo 13 OEDA61; per i prodotti per la protezione del
+Per i biocidi costituiti da o contenenti microrganismi patogeni, si applicano le restrizioni di impiego di cui all’articolo 13 OEDA59; per i prodotti per la protezione del
 legno si applicano inoltre per analogia le restrizioni di impiego di cui all’allegato 2.4
-numero 1 ORRPChim62.
+numero 1 ORRPChim60.
 Art. 48
 
 Autorizzazione d’impiego
 
 L’impiego di determinati biocidi necessita di un’autorizzazione; quest’ultima è
-disciplinata negli articoli 4–6 ORRPChim63.
+disciplinata negli articoli 4–6 ORRPChim61.
 Art. 49
 
 Autorizzazione speciale
 
-Chi impiega biocidi secondo l’articolo 7 capoverso 1 lettera a numeri 2–4 e capoverso 2 ORRPChim64 necessita di un’autorizzazione speciale secondo gli articoli 7–13
+Chi impiega biocidi secondo l’articolo 7 capoverso 1 lettera a numeri 2–4 e capoverso 2 ORRPChim62 necessita di un’autorizzazione speciale secondo gli articoli 7–13
 ORRPChim.
 Art. 50
 
@@ -1745,13 +1741,13 @@ b.
 
 professionali e commerciali.
 
+58
+59
 60
 61
 62
-63
-64
 
-Nuovo testo giusta il n. 3 all’all. 5 dell'O del 10 set. 2008 sull’emissione deliberata
+Nuovo testo giusta il n. 3 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 RS 814.911
 RS 814.81
@@ -1770,7 +1766,7 @@ Art. 51
 
 Organo di notifica e comitato di direzione
 
-Per l’organo di notifica e il comitato di direzione si applica l’articolo 89 OPChim65.
+Per l’organo di notifica e il comitato di direzione si applica l’articolo 89 OPChim63.
 Art. 52
 
 Servizi di valutazione
@@ -1835,10 +1831,10 @@ Art. 54
 
 Centro d’informazione tossicologica
 
-Per il centro d’informazione tossicologica si applica l’articolo 91 OPChim66.
+Per il centro d’informazione tossicologica si applica l’articolo 91 OPChim64.
 
-65
-66
+63
+64
 
 24
 
@@ -1853,7 +1849,7 @@ Art. 55
 
 Commissioni di esperti
 
-Per le commissioni di esperti si applicano gli articoli 92 e 93 OPChim67.
+Per le commissioni di esperti si applicano gli articoli 92 e 93 OPChim65.
 Art. 56
 
 Controllo di importazioni ed esportazioni
@@ -1870,7 +1866,7 @@ Emolumenti
 
 L’obbligo di pagare emolumenti e il calcolo degli stessi per atti amministrativi delle
 autorità esecutive federali ai sensi della presente ordinanza sono retti dall’ordinanza
-del 18 maggio 200568 sugli emolumenti per l’esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali.
+del 18 maggio 200566 sugli emolumenti per l’esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali.
 
 Sezione 2: Cantoni
 Art. 58
@@ -1919,8 +1915,8 @@ notifica.
 4 Per il rimanente, le autorità esecutive cantonali dispongono delle competenze di
 
 cui all’articolo 42 LPChim.
-67
-68
+65
+66
 
 RS 813.11
 RS 813.153.1
@@ -1963,7 +1959,7 @@ alla verifica della completezza delle domande secondo l’articolo 16 capoverso 
 Sezione 4: Trasmissione di dati
 Art. 61
 Per la trasmissione di dati relativi a biocidi si applicano per analogia gli articoli 86–
-88 OPChim69.
+88 OPChim67.
 
 Capitolo 8: Disposizioni finali
 Art. 62
@@ -1980,9 +1976,9 @@ b.
 
 distribuiti ai consumatori finali fino al 31 luglio 2007;
 
-c.70 impiegati a titolo professionale o commerciale fino al 31 luglio 2010.
-69
-70
+c.68 impiegati a titolo professionale o commerciale fino al 31 luglio 2010.
+67
+68
 
 26
 
@@ -2004,7 +2000,7 @@ immesso sul mercato fino al 31 luglio 2008;
 
 b.
 
-fornito ai consumatori finali fino al 31 luglio 2009.71
+fornito ai consumatori finali fino al 31 luglio 2009.69
 
 3 Per le domande di omologazione OnE e OE può essere chiesta una proroga del
 termine di cui al capoverso 2. Il richiedente deve, entro il 31 luglio 2006 esporre e
@@ -2029,7 +2025,7 @@ su richiesta dell’organo di notifica modelli di imballaggio, progetti di etich
 3, il biocida può rimanere sul mercato fino alla decisione dell’organo di notifica
 circa l’omologazione OnE o OE; le disposizioni del capitolo 5 devono tuttavia essere
 rispettate al più tardi entro il 1° agosto 2007.
-5 All’utilizzazione di biocidi etichettati conformemente al diritto anteriore si applicano le attribuzioni secondo l’articolo 106 capoverso 2 OPChim72.73
+5 All’utilizzazione di biocidi etichettati conformemente al diritto anteriore si applicano le attribuzioni secondo l’articolo 106 capoverso 2 OPChim70.71
 
 Art. 63
 
@@ -2037,9 +2033,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
+69
+70
 71
-72
-73
 
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
@@ -2048,60 +2044,57 @@ Introdotto dal n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2
 
 27
 
-28
-
-74
-75
-
-Scadenza
-dell’iscrizione
-
-28 febbraio 2019
-
-Data di iscrizione
-
-1o marzo 2009
-
-Disposizioni specifiche75
-
-L’omologazione è soggetta alle seguenti
-condizioni:
-1. i prodotti omologati per uso industriale e/o professionale devono essere utilizzati indossando gli opportuni
-dispositivi di protezione individuale,
-2. in considerazione dei rischi rilevati a
-carico della matrice suolo, occorre
-prendere le opportune misure per
-ridurre i rischi al fine di tutelare tale
-matrice,
-3. le etichette e/o le schede di dati di
-sicurezza relative ai prodotti omologati per uso industriale devono specificare che, dopo il trattamento, il
-legno deve essere conservato su
-
-Tipo di
-prodotto
-
-8
-
-Allegato 174
+Allegato 172
 (art. 9 cpv. 1 lett. a)
 
 813.12
 
-Nuovo testo giusta il n. I dell’O dell’UFAS del 6 giu. 2008, in vigore dal 1° lug. 2008 (RU 2008 2631).
+28
+
+72
+73
+
+Scadenza
+dell’iscrizione
+
+1° febbraio 2010 31 gennaio 2020
+
+Data di iscrizione
+
+8
+
+Nell’effettuare la valutazione della domanda di omologazione di un prodotto, secondo gli articoli 11 e 17
+OBioc, i servizi di valutazione (SV) valutano le situazioni di utilizzo o di esposizione e i gruppi di persone
+che potrebbero essere esposti al prodotto e di cui non si
+è tenuto sufficientemente conto nella valutazione dei
+rischi a livello comunitario. Nel rilasciare
+l’omologazione del prodotto i SV valutano i rischi.
+Successivamente, l’Organo di notifica (ON) per i
+prodotti chimici garantisce che siano prese opportune
+misure o che siano imposte condizioni specifiche per
+attenuare i rischi rilevati. L’omologazione del prodotto
+
+Tipo
+Disposizioni specifiche73
+di
+prodotto
+
+Nuovo testo giusta il n. I dell’O dell’UFSP del 21 ott. 2008, in vigore dal 1° nov. 2008 (RU 2008 4759).
 Per l’attuazione dei principi comuni enunciati nell’allegato VI della direttiva 98/8/CE del Parlamento europeo e del Consiglio, del 16 feb. 1998, relativa
 all’immissione sul mercato di biocidi, il contenuto e le conclusioni delle relazioni di valutazione sono disponibili sul sito della Commissione delle Comunità
-europee all’indirizzo http://ec.europa.eu/comm/environment/biocides/index.htm.
+europee all’indirizzo: http://ec.europa.eu/comm/environment/biocides/index.htm.
 
-N-(Diclorofluorometil-tio)> 96 % p/p
-N′,N′-dimetil-Nfenilsulfamide
-Numero CE: 214-118-7
-Numero CAS: 1085-98-9
+(E)-1-(2-cloro-1,3950 g/kg
+tiazol-5-ilmetil)-3-metil2-nitro-guanidina
+Numero CE: 433-460-1
+Numero CAS:
+210880-92-5
 
-diclofluanide
+Clotianidin
 
-Purezza minima del
-principio attivo nel
-biocida immesso
+Purezza minima
+del principio attivo
+nel biocida immesso
 sul mercato
 
 Denominazione IUPAC
@@ -2109,11 +2102,89 @@ Numeri di identificazione
 
 Nome comune
 
+2 I principi attivi esaminati dalla Comunità europea (CE) e iscritti nel presente elenco compaiono nell’ordine seguente: simbolo, numerazione in
+ordine crescente e lettera in ordine alfabetico.
+
+1 Nella colonna «Data di iscrizione» è indicata la data alla quale l’iscrizione del principio attivo entra in vigore.
+
+Spiegazioni
+
 Elenco I: Principi attivi destinati ai biocidi con indicazione dei requisiti
 
 Prodotti chimici
 
-3-[3-(4′-bromo[1,1′bi-fenil]4-il)-1,2,3,4-tetra-idro1-naftil]-4-idrossi-2H-1benzotiopiran-2-one
+29
+
+N-(Diclorofluoro> 96 % p/p
+metiltio)-N’,N’-dimetilNfenilsulfamide
+Numero CE: 214-118-7
+Numero CAS: 1085-98-9
+
+Diclofluanide
+
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Nome comune
+
+Ordinanza sui biocidi
+
+1° marzo 2009
+
+Data di iscrizione
+
+28 febbraio 2019
+
+Scadenza
+dell’iscrizione
+
+8
+
+L’omologazione è subordinata alle seguenti condizioni:
+1. i prodotti omologati per uso industriale e/o professionale devono essere utilizzati indossando gli
+opportuni dispositivi di protezione individuale;
+2. in considerazione dei rischi rilevati a carico della
+matrice suolo, occorre prendere le opportune misure
+per ridurre i rischi al fine di tutelare tale matrice;
+3. le etichette e/o le schede di dati di sicurezza relative
+ai prodotti omologati per uso industriale devono
+specificare che, dopo il trattamento, il legno deve
+essere conservato su sostegni rigidi impermeabili al
+fine di evitare lo scolo diretto di residui sul suolo e
+
+può essere concessa solo se nella domanda si dimostra
+che è possibile ridurre i rischi a livelli accettabili.
+L’omologazione è subordinata alle seguenti condizioni:
+1. in considerazione dei rischi rilevati per il suolo, le
+acque di superficie e le acque sotterranee, i prodotti
+possono essere omologati per il trattamento di legno
+destinato a essere utilizzato all’esterno solo se sono
+forniti dati che dimostrino la conformità del prodotto alle disposizioni di cui agli articoli 11 e 17
+OBioc, se del caso mediante l’applicazione di
+idonee misure di riduzione del rischio;
+2. le etichette e/o le schede di dati di sicurezza relative
+ai prodotti omologati per uso industriale devono
+specificare che, subito dopo il trattamento, il legno
+deve essere conservato su sostegni rigidi impermeabili al fine di evitare lo scolo diretto di residui sul
+suolo e per consentire la raccolta degli scoli al fine
+del loro riutilizzo o smaltimento.
+
+Tipo
+Disposizioni specifiche73
+di
+prodotto
+
+813.12
+
+30
+
+3-[3-(4’-bromo[1,1’bi- 976 g/kg
+fenil]-4-il)-1,2,3,4-tetraidro-1-naftil]-4-idrossi2H-1-benzotiopiran-2-one
 Numero CE:
 non applicabile (n.a.)
 Numero CAS:
@@ -2121,79 +2192,19 @@ Numero CAS:
 
 Difetialone
 
-29
+960 g/kg
 
-Denominazione IUPAC
-Numeri di identificazione
+3-(3-bifenil-4il-1,2,3,4tetraidro-1-naftyl)-4idrossicumarina
+Numero CE: 259-978-4
+Numero CAS:
+56073-07-5
 
-Nome comune
+Difenacum
 
-Ordinanza sui biocidi
-
-976 g/kg
-
-Purezza minima del
-principio attivo nel
-biocida immesso
+Purezza minima
+del principio attivo
+nel biocida immesso
 sul mercato
-
-Scadenza
-dell’iscrizione
-
-31 ottobre 2014
-
-Data di iscrizione
-
-1o novembre 2009
-14
-
-Tipo di
-prodotto
-
-L’omologazione è soggetta alle seguenti
-condizioni:
-1. la concentrazione nominale del
-principio attivo nei prodotti non deve
-eccedere lo 0,0025 % p/p e sonoomologate solo esche pre-preparate,
-2. i prodotti devono contenere un
-repellente e, se del caso, un colorante,
-3. i prodotti non devono essere utilizzati
-come polvere tracciante,
-4. l’esposizione primaria e secondaria
-per l’uomo, gli animali non bersaglio
-e l’ambiente devono essere ridotte al
-minimo studiando e adottando tutte
-le misure di riduzione del rischio
-idonee e disponibili. Tali misure
-comprendono tra l’altro la destinazione ad uso esclusivamente professionale del prodotto, la definizione
-della dimensione massima per
-l’imballaggio e l’obbligo di utilizzare
-scatole di esche sigillate e sicure.
-
-sostegni rigidi impermeabili al fine di
-evitare lo scolo diretto di residui sul
-suolo e per consentire la raccolta
-degli eventuali scoli al fine del loro
-riutilizzo o smaltimento.
-
-Disposizioni specifiche
-
-813.12
-
-difluoruro di solforile
-Numero CE: 220-281-5
-Numero CAS: 2699-79-8
-
-(E)-1-(2-cloro-1,3-tiazolilmetil)-3-metil-2-nitroguanidina
-Numero CE: 433-460Numero CAS:
-210880-92-5
-
-Fluoruro di
-solforile
-
-Clotianidin
-
-30
 
 Denominazione IUPAC
 Numeri di identificazione
@@ -2202,116 +2213,60 @@ Nome comune
 
 Prodotti chimici
 
-950 g/kg
+1° novembre
+2009
 
-> 994 g/kg
+1° aprile 2010
 
-Purezza minima del
-principio attivo nel
-biocida immesso
-sul mercato
+Data di iscrizione
+
+31 ottobre
+2014
+
+31 marzo 2015
 
 Scadenza
 dell’iscrizione
 
-31 dicembre 2018
+14
 
-31 gennaio 2020
+14
 
-Data di iscrizione
+L’omologazione è subordinata alle seguenti condizioni:
+1. la concentrazione nominale del principio attivo nei
+prodotti non deve eccedere lo 0,0025 % p/p e sono
+omologate solo esche pre-preparate;
+2. i prodotti devono contenere un repellente e, se del
+caso, un colorante;
+3. i prodotti non devono essere utilizzati come polvere
+tracciante;
+4. l’esposizione primaria e secondaria per l’uomo, gli
+animali non bersaglio e l’ambiente devono essere
 
-1o gennaio 2009
+L’omologazione è subordinata alle seguenti condizioni:
+1. la concentrazione nominale del principio attivo nei
+prodotti non deve eccedere 75 mg/kg e sono omologati solo prodotti pronti all’uso;
+2. i prodotti devono contenere un agente repulsivo e, se
+del caso, un colorante;
+3. i prodotti non devono essere utilizzati come polvere
+tracciante;
+4. l’esposizione primaria e secondaria per l’uomo, gli
+animali non bersaglio e l’ambiente devono essere
+ridotte al minimo studiando e adottando tutte le
+misure di riduzione del rischio idonee e disponibili.
+Tali misure comprendono tra l’altro la destinazione
+ad uso esclusivamente professionale, stabilendo un
+limite massimo per le dimensioni dell’imballaggio e
+introducendo l’obbligo di utilizzare scatole per
+esche a chiusura protetta e resistenti alle manomissioni.
 
-1o febbraio 2010
+per consentire la raccolta degli scoli al fine del loro
+riutilizzo o smaltimento.
 
-8
-
-8
-
-Tipo di
+Tipo
+Disposizioni specifiche73
+di
 prodotto
-
-Nell’effettuare la valutazione della
-domanda di omologazione di un prodotto, ai sensi degli articoli 11 e 17
-OBioc, i servizi di valutazione (SV)
-valutano le situazioni di utilizzo o di
-esposizione e/o i gruppi di persone che
-non sono stati analizzati in modo
-rappresentativo nella valutazione dei
-rischi a livello comunitario e che
-potrebbero essere esposti al prodotto.
-Nel rilasciare l’omologazione del
-prodotto i SV valutano i rischi. Successivamente, l’ON per i prodotti chimici
-
-L’omologazione è subordinata alle
-seguenti condizioni:
-1. il prodotto può essere venduto
-esclusivamente a professionisti appositamente formati e utilizzato esclusivamente da essi,
-2. sono previste misure idonee per
-ridurre i rischi per gli operatori e le
-persone presenti nelle vicinanze,
-3. sono monitorate le concentrazioni di
-fluoruro di solforile negli strati superiori della troposfera,
-4. i titolari dell’omologazione devono
-trasmettere le relazioni sul monitoraggio di cui al punto 3. all’Organo
-di notifica (ON) per i prodotti chimici ogni cinque anni, a decorrere dal
-1° gennaio 2009.
-
-Disposizioni specifiche
-
-813.12
-
-31
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Ordinanza sui biocidi
-
-Purezza minima del
-principio attivo nel
-biocida immesso
-sul mercato
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di
-prodotto
-
-garantisce che siano prese opportune
-misure o che siano imposte condizioni
-specifiche per attenuare i rischi rilevati.
-L’omologazione del prodotto può essere
-concessa solo se nella domanda si
-dimostra che è possibile ridurre i rischi
-a livelli accettabili.
-L’omologazione è soggetta alle seguenti
-condizioni:
-in considerazione dei rischi rilevati per
-il suolo, le acque di superficie e le acque
-sotterranee, i prodotti possono essere
-omologati per il trattamento di legno
-destinato ad essere utilizzato all’esterno
-solo se sono forniti dati che dimostrino
-la conformità del prodotto alle disposizioni di cui agli articoli 11 e 17 OBioc,
-se necessario mediante l’applicazione di
-idonee misure di riduzione del rischio.
-In particolare, le etichette e/o le schede
-di dati di sicurezza relative ai prodotti
-omologati per uso industriale devono
-specificare che, subito dopo il trattamento, il legno deve essere conservato
-su sostegni rigidi impermeabili al fine di
-evitare lo scolo diretto di residui sul
-suolo e per consentire la raccolta degli
-eventuali scoli al fine del loro riutilizzo
-o smaltimento.
-
-Disposizioni specifiche
 
 813.12
 
@@ -2322,7 +2277,92 @@ Numero CAS:
 
 Etofenprox
 
+31
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Nome comune
+
+Ordinanza sui biocidi
+
+970 g/kg
+
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
+
+Scadenza
+dell’iscrizione
+
+1° febbraio 2010 31 gennaio 2020
+
+Data di iscrizione
+
+8
+
+Nell’effettuare la valutazione della domanda di omologazione di un prodotto secondo gli articoli 11 e 17
+OBioc, i SV valutano le situazioni di utilizzo o di esposizione, nonché i gruppi di persone che potrebbero
+essere esposti al prodotto e di cu i non si è tenuto
+sufficientemente conto nella valutazione dei rischi a
+livello comunitario. Nel rilasciare l’omologazione del
+prodotto i SV valutano i rischi. Successivamente, l’ON
+per i prodotti chimici garantisce che siano prese opportune misure o che siano imposte condizioni specifiche
+per attenuare i rischi rilevati. L’omologazione del
+prodotto può essere concessa solo se nella domanda si
+dimostra che è possibile ridurre i rischi a livelli accettabili.
+L’omologazione è subordinata alle seguenti condizioni:
+1. in considerazione del rischio rilevato per gli utilizzatori, i prodotti possono essere utilizzati tutto l’anno
+solo se sono forniti dati relativi all’assorbimento
+cutaneo che dimostrino l’assenza di rischi inaccettabili derivanti dall’esposizione cronica.
+2. i prodotti destinati all’uso industriale devono essere
+utilizzati con gli opportuni dispositivi di protezione
+individuali.
+
+ridotte al minimo studiando e adottando tutte le
+misure di riduzione del rischio idonee e disponibili.
+Tali misure comprendono tra l’altro la destinazione
+ad uso esclusivamente professionale del prodotto, la
+definizione della dimensione massima per
+l’imballaggio e l’obbligo di utilizzare scatole di
+esche sigillate e sicure.
+
+Tipo
+Disposizioni specifiche73
+di
+prodotto
+
+813.12
+
 32
+
+1-ossido di ciclo977 g/kg
+esilidrossidiazene,
+sale di potassio
+(questa voce comprende
+anche le forme idrate del
+K-HDO)
+Numero CE:
+non disponibile
+Numero CAS:
+66603-10-9
+
+K-HDO
+
+980 g/kg
+
+3-iodio-2-propinilbutilcarbammato
+Numero CE: 259-627-5
+Numero CAS:
+55406-53-6
+
+IPBC
+
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
 
 Denominazione IUPAC
 Numeri di identificazione
@@ -2331,182 +2371,410 @@ Nome comune
 
 Prodotti chimici
 
-Scadenza
-dell’iscrizione
+1° luglio 2010
 
-31 gennaio 2020
+1° luglio 2010
 
 Data di iscrizione
 
-1o febbraio 2010
+30 giugno 2020
 
-Purezza minima del
-principio attivo nel
-biocida immesso
-sul mercato
+30 giugno 2020
 
-970 g/kg
+Scadenza
+dell’iscrizione
+
 8
 
-Tipo di
+8
+
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, i SV
+valutano l’uso o gli scenari di esposizione nonché le
+popolazioni che possono essere esposte al prodotto, nel
+caso in cui non siano esaminati in maniera sufficiente
+nell’ambito della valutazione dei rischi effettuata a
+livello comunitario.
+L’omologazione è subordinata alle seguenti condizioni:
+1. in considerazione dei possibili rischi per l’ambiente
+e i lavoratori, i prodotti non devono essere utilizzati
+in sistemi diversi da quelli industriali, interamente
+
+L’omologazione è subordinata alle seguenti condizioni:
+1. in considerazione dei rischi di utilizzo rilevati, i
+prodotti omologati per uso industriale e/o professionale devono essere utilizzati con gli opportuni
+dispositivi di protezione individuale, a meno che la
+domanda di omologazione non dimostri che è possibile ridurre a un livello accettabile, con altri mezzi, i
+rischi per gli utilizzatori industriali/professionali;
+2. visti i rischi evidenziati per il suolo e l’ambiente
+acquatico, è necessario adottare misure adeguate di
+riduzione del rischio per la tutela di queste matrici.
+In particolare, le etichette e/o le schede di dati di
+sicurezza dei prodotti ai quali è stata rilasciata
+un’omologazione per uso industriale devono indicare che, subito dopo il trattamento, il legno trattato
+deve essere conservato in un luogo riparato o su
+sostegni rigidi e impermeabili al fine di evitare
+emissioni dirette nel suolo e nelle acque e far sì che
+le emissioni siano raccolte a fini di riutilizzo o
+smaltimento.
+
+Tipo
+Disposizioni specifiche73
+di
 prodotto
-
-Nell’effettuare la valutazione della
-domanda di omologazione di un prodotto, ai sensi degli articoli 11 e 17
-OBioc, i SV valutano le situazioni di
-utilizzo e/o di esposizione e/o i gruppi
-di persone che non sono stati analizzati
-in modo rappresentativo nella valutazione dei rischi a livello comunitario e
-che potrebbero essere esposti al prodotto. Nel rilasciare l’omologazione
-del prodotto, i SV valutano i rischi.
-Successivamente, l’ON per i prodotti
-chimici garantisce che siano prese
-opportune misure o che siano imposte
-condizioni specifiche per attenuare i
-rischi rilevati. L’omologazione del
-prodotto può essere concessa solo se
-nella domanda si dimostra che è possibile ridurre i rischi a livelli accettabili.
-L’omologazione è soggetta alle seguenti
-condizioni:
-in considerazione del rischio rilevato per
-i lavoratori, i prodotti possono essere
-utilizzati tutto l’anno solo se sono forniti
-dati relativi all’assorbimento cutaneo
-che dimostrino l’assenza di rischi
-inaccettabili derivanti dall’esposizione
-cronica.
-
-Disposizioni specifiche
 
 813.12
 
 33
 
-Nome comune
+Biossido di carbonio
+990 ml/l
+Numero CE: 204-696-9
+Numero CAS: 124-38-9
+
+Biossido
+di carbonio
+
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
 
 Denominazione IUPAC
 Numeri di identificazione
 
+Nome comune
+
 Ordinanza sui biocidi
 
-Purezza minima del
-principio attivo nel
-biocida immesso
-sul mercato
+1° novembre
+2009
 
 Data di iscrizione
 
-Scadenza
-dell’iscrizione
-
-Tipo di
-prodotto
-
-Inoltre, i prodotti destinati ad uso
-industriale devono essere utilizzati con
-idonei dispositivi di protezione
-personali.
-
-Disposizioni specifiche
-
-813.12
-
-34
-
-990 ml/l
-
-Purezza minima del
-principio attivo nel
-biocida immesso
-sul mercato
-
-1° novembre 2009
-
-Data di iscrizione
-
-31 ottobre 2019
+31 ottobre
+2019
 
 Scadenza
 dell’iscrizione
 
 14
 
-Tipo di
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, i SV
+valutano le situazioni di utilizzo o di esposizione
+nonché i gruppi di persone che possono essere esposti
+al prodotto, nel caso in cui questi non siano stati
+esaminati in maniera esauriente nell’ambito della
+valutazione dei rischi effettuata a livello comunitario.
+Nel rilasciare le omologazioni dei prodotti i SV valutano i rischi e successivamente assicurano che siano
+prese opportune misure o che siano imposte condizioni
+specifiche per ridurre i rischi rilevati.
+Le omologazioni dei prodotti possono essere concesse
+solo se nelle domande si dimostra che è possibile
+ridurre i rischi a livelli accettabili.
+
+automatizzati e chiusi, a meno che la domanda di
+omologazione non dimostri che sia possibile ridurre
+i rischi a un livello accettabile, secondo gli
+articoli 11 e 17 OBioc;
+2. in considerazione dei rischi d’utilizzo rilevati, i
+prodotti devono essere utilizzati con gli opportuni
+dispositivi di protezione individuale, a meno che la
+domanda di omologazione non dimostri che è possibile ridurre ad un livello accettabile, con altri mezzi,
+i rischi per gli utilizzatori;
+3. considerato il rischio rilevato per i bambini in tenera
+età, i prodotti non devono essere utilizzati per il trattamento di legno che possa entrare direttamente in
+contatto con i bambini in tenera età.
+
+Tipo
+Disposizioni specifiche73
+di
 prodotto
 
-Da utilizzare solo in bombolette di
-gas pronte per l’uso associate ad una
-trappola.
+813.12
 
-Disposizioni specifiche77
+1-[[2-(2,4-diclorofenil)-4propil-1,3-diossolan-2il]metil]1H-1,2,4-triazolo
+Numero CE: 262-104-4
+Numero CAS:
+60207-90-1
 
-Allegato 276
+Propiconazolo
+
+34
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Nome comune
+
+Prodotti chimici
+
+930 g/kg
+
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
+
+1° aprile 2010
+
+Data di iscrizione
+
+31 marzo 2020
+
+Scadenza
+dell’iscrizione
+
+8
+
+L’omologazione è subordinata alle seguenti condizioni:
+1. in considerazione dei rischi di utilizzo rilevati, i
+prodotti omologati per uso industriale e/o professionale devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
+che nella domanda di omologazione del prodotto si
+possa dimostrare che i rischi per gli utilizzatori industriali e/o professionali possono essere ridotti a un
+livello accettabile con altri mezzi;
+2. visti i rischi evidenziati per il suolo e l’ambiente
+acquatico, è necessario adottare misure adeguate di
+riduzione del rischio per la tutela di queste matrici.
+In particolare, le etichette e/o le schede di dati di
+sicurezza dei prodotti ai quali è stata rilasciata
+un’omologazione per uso industriale devono indicare che subito dopo il trattamento il legno deve essere
+stoccato in un luogo riparato o su un ripiano rigido e
+impermeabile per evitare emissioni dirette nel suolo
+e nelle acque e far sì che le eventuali emissioni siano raccolte a fini di riutilizzo o smaltimento;
+3. non devono inoltre essere rilasciate omologazioni di
+prodotti per il trattamento in situ di legno in ambienti esterni e a legno destinato ad essere esposto ad
+agenti atmosferici, a meno che non siano stati presentati dati sufficienti a dimostrare la conformità
+agli articoli 11 e 17 OBioc, se del caso con
+l’adozione di opportune misure di riduzione dei
+rischi.
+
+Tipo
+Disposizioni specifiche73
+di
+prodotto
+
+813.12
+
+35
+
+Thiamethoxam
+Numero CE: 428-650-4
+Numero CAS:
+153719-23-4
+
+Thiamethoxam
+
+980 g/kg
+
+difluoruro di solforile
+> 994 g/kg
+Numero CE: 220-281-5
+Numero CAS: 2699-79-8
+
+Fluoruro
+di solforile
+
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Nome comune
+
+Ordinanza sui biocidi
+
+Scadenza
+dell’iscrizione
+
+1° luglio 2010
+
+30 giugno 2020
+
+8
+
+L’omologazione è subordinata alle seguenti condizioni:
+1. in considerazione dei rischi di utilizzo rilevati, i
+prodotti autorizzati per uso industriale e/o professionale devono essere utilizzati con gli opportuni
+dispositivi di protezione individuale, a meno che la
+domanda di omologazione non dimostri che è possibile ridurre ad un livello accettabile, con altri mezzi,
+i rischi per gli utilizzatori industriali/professionali;
+2. visti i rischi evidenziati per il suolo e l’ambiente
+acquatico, è necessario adottare misure adeguate per
+la tutela di queste matrici. In particolare, le etichette
+e/o le schede di dati di sicurezza dei prodotti per i
+quali è stata rilasciata un’omologazione per uso
+industriale devono indicare che, subito dopo il trattamento, il legno trattato deve essere stoccato in un
+luogo riparato o su un ripiano duro e impermeabile
+per evitare emissioni dirette nel suolo o nelle acque
+e far sì che le eventuali emissioni siano raccolte a
+fini di riutilizzo o smaltimento;
+
+L’omologazione è subordinata alle seguenti condizioni:
+1. il prodotto può essere venduto esclusivamente a
+professionisti appositamente formati e utilizzato
+esclusivamente da essi;
+2. sono previste misure idonee per ridurre i rischi per
+gli operatori e le persone presenti nelle vicinanze;
+3. sono monitorate le concentrazioni di fluoruro di
+solforile negli strati superiori della troposfera;
+4. i titolari dell’omologazione devono trasmettere le
+relazioni sul monitoraggio di cui al punto 3 all’ON
+per i prodotti chimici ogni cinque anni, a decorrere
+dal 1° gennaio 2009.
+
+Tipo
+Disposizioni specifiche73
+di
+prodotto
+
+1° gennaio 2009 31 dicembre 2018 8
+
+Data di iscrizione
+
+813.12
+
+36
+
+Nome comune
+
+Prodotti chimici
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+3. non devono inoltre essere rilasciate omologazioni di
+prodotti per il trattamento in situ del legno in
+ambienti esterni e di legno destinato a essere esposto
+a intemperie, a meno che non si presentino dati sufficienti a dimostrare la conformità agli articoli 11
+e 17 OBioc, se del caso con l’adozione di opportune
+misure di riduzione dei rischi.
+
+Tipo
+Disposizioni specifiche73
+di
+prodotto
+
+813.12
+
+Allegato 274
 (art. 9 cpv. 1 lett. b)
 
 813.12
 
-Nuovo testo giusta il n. I dell’O dell’UFAS del 6 giu. 2008, in vigore dal 1° lug. 2008 (RU 2008 2631).
+37
+
+74
+75
+
+1° novembre
+2009
+
+Data di iscrizione
+
+31 ottobre
+2019
+
+Scadenza
+dell’iscrizione
+
+14
+
+Da utilizzare solo in bombolette di gas pronte per l’uso
+associate a una trappola.
+
+Tipo
+Disposizioni specifiche75
+di
+prodotto
+
+Nuovo testo giusta il n. I dell’O dell’UFSP del 21 ott. 2008, in vigore dal 1° nov. 2008 (RU 2008 4759).
 Per l’attuazione dei principi comuni enunciati nell’allegato VI della direttiva 98/8/CE del Parlamento europeo e del Consiglio, del 16 feb. 1998, relativa
-all’immissione sul mercato dei biocidi, il contenuto e le conclusioni delle relazioni di valutazione sono disponibili sul sito della Commissione delle Comunità
-europee all’indirizzo http://ec.europa.eu/comm/environment/biocides/index.htm.
+all’immissione sul mercato di biocidi, il contenuto e le conclusioni delle relazioni di valutazione sono disponibili sul sito della Commissione delle Comunità
+europee all’indirizzo: http://ec.europa.eu/comm/environment/biocides/index.htm.
 
 Biossido di carbonio
+990 ml/l
 Numero CE: 204-696-9
 Numero CAS: 124-38-9
 
-Biossido di
-carbonio
+Biossido
+di carbonio
 
-76
-77
+Purezza minima
+del principio attivo
+nel biocida immesso
+sul mercato
 
 Denominazione IUPAC
-numeri di identificazione
+Numeri di identificazione
 
 Nome comune
 
+crescente racchiusa in segni grafici, seguita, in ordine alfabetico, dal nome comune del principio attivo (prima colonna).
+
+2 I principi attivi esaminati dalla Comunità europea (CE) e iscritti nel presente elenco compaiono nell’ordine seguente: numerazione in ordine
+
+1 Nella colonna «Data di iscrizione» è indicata la data alla quale l’iscrizione del principio attivo entra in vigore.
+
+Spiegazioni
+
 Elenco IA: Principi attivi destinati ai biocidi a basso rischio con indicazione dei requisiti
 
-Prodotti chimici
+Ordinanza sui biocidi
 
 813.12
 
-Ordinanza sui biocidi
+Prodotti chimici
 
 Allegato 3
 (art. 6, 9 cpv. 1 lett. c)
 
 Elenco IB:
 Sostanze di base con indicazione dei requisiti
-Questo elenco corrisponde all’allegato IB della direttiva 98/8/CE78.
+Questo elenco corrisponde all’allegato IB della direttiva 98/8/CE76.
 
-78
+76
+
+38
 
 GU L 123 del 24 apr. 1998, pag. 1. I testi degli atti normativi dell’UE menzionati nella
 presente O sono ottenibili dietro fattura presso l’Organo di notifica per i prodotti chimici,
 3003 Berna, possono essere visionati gratuitamente oppure consultati all’indirizzo
 Internet www.cheminfo.ch.
 
-35
+813.12
+
+Ordinanza sui biocidi
+
+Allegato 477
+
+77
+
+Abrogato dal n. II cpv. 1 dell’O del 28 feb. 2007, con effetto dal 1° apr. 2007
+(RU 2007 851).
+
+39
 
 813.12
 
 Prodotti chimici
 
-Allegato 479
-
-79
-
-36
-
-Abrogato dal n. II cpv. 1 dell’O del 28 feb. 2007, con effetto dal 1° apr. 2007
-(RU 2007 851).
-
-813.12
-
-Ordinanza sui biocidi
-
-Allegato 580
+Allegato 578
 (art. 14 cpv. 3 lett. a)
 
 Domanda di omologazione OE o OnE
@@ -2530,7 +2798,7 @@ Requisiti per i documenti
 Disposizioni generali
 
 1 I documenti sono presentati all’organo di notifica sotto forma di documenti tecnici.
-2 I requisiti degli allegati alla direttiva 98/8/CE81 devono essere soddisfatti secondo
+2 I requisiti degli allegati alla direttiva 98/8/CE79 devono essere soddisfatti secondo
 
 lo stato attuale della scienza e della tecnica.
 
@@ -2543,11 +2811,11 @@ Requisiti dal profilo quantitativo e qualitativo
 secondo i seguenti allegati della direttiva 98/8/CE:
 a.
 
-in merito al prodotto: l’allegato IVB82 o IIB e, se necessario, secondo le pertinenti parti dell’allegato IIIB;
+in merito al prodotto: l’allegato IVB80 o IIB e, se necessario, secondo le pertinenti parti dell’allegato IIIB;
 
 b.
 
-in merito ai principi attivi: l’allegato IVA83 o IIA e, se necessario, secondo
+in merito ai principi attivi: l’allegato IVA81 o IIA e, se necessario, secondo
 le pertinenti parti dell’allegato IIIA.
 
 2 Là dove, per la classificazione e l’etichettatura, gli allegati IIA e IIB della direttiva
@@ -2558,11 +2826,13 @@ le pertinenti parti dell’allegato IIIA.
 
 richiedente i seguenti documenti:
 
+78
+79
+
 80
 81
 
-82
-83
+40
 
 Aggiornato dal n. II cpv. 2 dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
@@ -2575,11 +2845,9 @@ Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della dire
 Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della direttiva
 98/8/CE (GU L 142 del 30.5.2006, pag. 6).
 
-37
+Ordinanza sui biocidi
 
 813.12
-
-Prodotti chimici
 
 a.
 
@@ -2606,7 +2874,7 @@ Metodi di identificazione e determinazione prescritti
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
 
 descritti nell’allegato V della direttiva 67/548/CEE del Consiglio del 27 giugno
-196784 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
+196782 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
 amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle
 sostanze pericolose (direttiva 67/548/CEE).
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utilizzare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
@@ -2615,14 +2883,14 @@ sostanze pericolose (direttiva 67/548/CEE).
 a.
 
 in conformità con la direttiva 86/609/CEE del Consiglio del 24 novembre
-198685 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
+198683 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
 animali impiegati a fini sperimentali o ad altri fini scientifici (direttiva
 86/609/CEE); e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio secondo
-l’articolo 29 capoversi 4 e 5 OPChim86.
+l’articolo 29 capoversi 4 e 5 OPChim84.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -2636,12 +2904,10 @@ Altri metodi di identificazione e determinazione
 
 risultati in merito a identificazione e determinazione mediante metodi diversi da
 quelli previsti nell’allegato V della direttiva 67/548/CEE, occorre decidere, caso per
+82
+
+83
 84
-
-85
-86
-
-38
 
 GU L 196 del 16 ago. 1967, pag. 1, modificata l’ultima volta dalla direttiva 2004/73/CE
 (GU L 152 del 30 apr. 2004, pag. 1, rettificata in GU L 216 del 16 giu. 2004, pag. 3 e in
@@ -2652,9 +2918,11 @@ oppure consultati gratuitamente all’indirizzo Internet www.cheminfo.ch.
 GU L 358 del 18 dic. 1986, pag. 1.
 RS 813.11
 
-Ordinanza sui biocidi
+41
 
 813.12
+
+Prodotti chimici
 
 caso, se tali dati siano sufficienti per gli scopi della presente ordinanza o se sia
 necessario eseguire nuove identificazioni e determinazioni secondo l’allegato V
@@ -2686,13 +2954,13 @@ Per un biocida con un principio attivo non iscritto nell’elenco I o IA o nell�
 dei principi attivi notificati, il richiedente può allegare la valutazione e la raccomandazione di un’autorità competente di uno Stato membro dell’UE o dell’AELS
 secondo l’articolo 11 paragrafo 2 della direttiva 98/8/CE.
 
-39
+42
 
 813.12
 
-Prodotti chimici
+Ordinanza sui biocidi
 
-Allegato 687
+Allegato 685
 (art. 14 cpv. 3 lett. b)
 
 Domanda di registrazione
@@ -2716,7 +2984,7 @@ Requisiti per i documenti
 Disposizioni generali
 
 1 I documenti sono presentati all’organo di notifica sotto forma di documenti tecnici.
-2 I requisiti degli allegati alla direttiva 98/8/CE88 devono essere soddisfatti secondo
+2 I requisiti degli allegati alla direttiva 98/8/CE86 devono essere soddisfatti secondo
 
 lo stato attuale della scienza e della tecnica.
 
@@ -2728,10 +2996,8 @@ Requisiti dal profilo quantitativo e qualitativo
 
 a.
 
-87
-88
-
-40
+85
+86
 
 in merito al prodotto:
 1. il nome e l’indirizzo del richiedente,
@@ -2753,9 +3019,11 @@ presente O sono ottenibili dietro fattura presso l’Organo di notifica per i pr
 3003 Berna, possono essere visionati gratuitamente oppure consultati all’indirizzo
 Internet www.cheminfo.ch.
 
-Ordinanza sui biocidi
+43
 
 813.12
+
+Prodotti chimici
 
 9.
 
@@ -2766,7 +3034,7 @@ articoli 35–38,
 b.
 
 in merito ai principi attivi: i documenti tecnici devono recare le informazioni
-e i risultati degli esperimenti di cui all’allegato IVA89 o IIA e, se del caso,
+e i risultati degli esperimenti di cui all’allegato IVA87 o IIA e, se del caso,
 secondo le parti pertinenti dell’allegato IIIA della direttiva 98/8/CE. Là
 dove, per la classificazione e l’etichettatura, nell’allegato IIA della direttiva si rinvia ad altre normative del diritto europeo, si applicano gli articoli 35 e 38.
 
@@ -2798,13 +3066,15 @@ Metodi di identificazione e determinazione prescritti
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
 
 descritti nell’allegato V della direttiva 67/548/CEE del Consiglio del 27 giugno
-196790 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
+196788 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
 amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle
 sostanze pericolose (direttiva 67/548/CEE).
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utilizzare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
 
-89
-90
+87
+88
+
+44
 
 Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della direttiva
 98/8/CE (GU L 142 del 30.5.2006, pag. 6).
@@ -2815,24 +3085,22 @@ I testi degli atti legislativi dell’UE menzionati nella presente O sono otteni
 presso l’Organo di notifica per i prodotti chimici, 3003 Berna, possono essere visionati
 gratuitamente oppure consultati nel sito Internet www.cheminfo.ch.
 
-41
+Ordinanza sui biocidi
 
 813.12
-
-Prodotti chimici
 
 3 Nei casi pertinenti, le identificazioni e le determinazioni vanno eseguite:
 
 a.
 
 in conformità con la direttiva 86/609/CEE del Consiglio del 24 novembre
-198691 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
+198689 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
 animali impiegati a fini sperimentali o ad altri fini scientifici; e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio secondo
-l’articolo 34 capoversi 4 e 5 OPChim92.
+l’articolo 34 capoversi 4 e 5 OPChim90.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -2858,10 +3126,8 @@ Lettera di accesso e rinvio
 Se l’organo di notifica è già in possesso dei documenti completi secondo i numeri 1
 e 2, il richiedente può:
 
-91
-92
-
-42
+89
+90
 
 a.
 
@@ -2874,9 +3140,12 @@ se il termine per la protezione dei dati di cui all’articolo 28 è scaduto: ri
 GU L 358 del 18 dic. 1986, pag. 1.
 RS 813.11
 
-Ordinanza sui biocidi
+45
 
 813.12
+
+Prodotti chimici
+
 Allegato 7
 (art. 14 cpv. 3 lett. c)
 
@@ -2912,22 +3181,22 @@ inoltre, per il riconoscimento di una registrazione:
 10. i metodi di analisi.
 
 2 Per i principi attivi contenuti nel biocida, l’organo di notifica può esigere dal
-richiedente i documenti secondo gli allegati IIA e IIIA della direttiva 98/8/CE93.
+richiedente i documenti secondo gli allegati IIA e IIIA della direttiva 98/8/CE91.
 
-93
+91
+
+46
 
 GU L 123 del 24 apr. 1998, pag. 1. I testi degli atti normativi dell’UE menzionati nella
 presente O sono ottenibili dietro fattura presso l’Organo di notifica per i prodotti chimici,
 3003 Berna, possono essere visionati gratuitamente oppure consultati
 all’indirizzo Internet www.cheminfo.ch.
 
-43
-
 813.12
 
-Prodotti chimici
+Ordinanza sui biocidi
 
-Allegato 894
+Allegato 892
 (art. 14 cpv. 3 lett. d)
 
 Domanda di omologazione ON
@@ -2998,9 +3267,7 @@ Documenti relativi a determinati principi attivi
 
 nere:
 
-94
-
-44
+92
 
 a.
 
@@ -3013,14 +3280,16 @@ i documenti completi, qualora l’organo di notifica non ne sia ancora in posses
 Aggiornato dal n. II cpv. 2 dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
 
-Ordinanza sui biocidi
+47
 
 813.12
 
+Prodotti chimici
+
 2 Nel caso di cui al capoverso 1 lettera b, i documenti devono essere presentati
 
-rispettando le esigenze dell’allegato IVA95 o IIA e, se del caso, delle pertinenti parti
-dell’allegato IIIA della direttiva 98/8/CE96.
+rispettando le esigenze dell’allegato IVA93 o IIA e, se del caso, delle pertinenti parti
+dell’allegato IIIA della direttiva 98/8/CE94.
 
 3
 
@@ -3035,7 +3304,7 @@ che comprovano i dati di cui al numero 1;
 
 b.
 
-i dati secondo l’allegato II del regolamento (CE) n. 1896/2000 della Commissione del 7 settembre 200097 concernente la prima fase del programma di
+i dati secondo l’allegato II del regolamento (CE) n. 1896/2000 della Commissione del 7 settembre 200095 concernente la prima fase del programma di
 cui all’articolo 16 paragrafo 2 della direttiva 98/8/CE;
 
 c.
@@ -3059,16 +3328,18 @@ Metodi di identificazione e determinazione prescritti
 1 Le identificazioni e le determinazioni devono essere eseguite, in linea di principio,
 
 secondo i metodi descritti nell’allegato V della direttiva 67/548/CEE del Consiglio
-del 27 giugno 196798 concernente il ravvicinamento delle disposizioni legislative,
+del 27 giugno 196796 concernente il ravvicinamento delle disposizioni legislative,
 regolamentari ed amministrative relative alla classificazione, all’imballaggio e
 all’etichettatura delle sostanze pericolose (direttiva 67/548/CEE).
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utilizzare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
 
+93
+94
+
 95
 96
 
-97
-98
+48
 
 Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della direttiva
 98/8/CE (GU L 142 del 30.5.2006, pag. 6).
@@ -3081,24 +3352,22 @@ GU L 196 del 16 ago. 1967, pag. 1; modificata l’ultima volta dalla direttiva 2
 (GU L 152 del 30 apr. 2004, pag. 1, rettificata in GU L 216 del 16 giu. 2004, pag. 3 e in
 GU L 236 del 7 lug. 2004, p. 18).
 
-45
+Ordinanza sui biocidi
 
 813.12
-
-Prodotti chimici
 
 3 Nei casi pertinenti, le identificazioni e le determinazioni vanno eseguite:
 
 a.
 
 in conformità con la direttiva 86/609/CEE del Consiglio del 24 novembre
-198699 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
+198697 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
 animali impiegati a fini sperimentali o ad altri fini scientifici; e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio di cui
-all’articolo 34 capoversi 4 e 5 OPChim100.
+all’articolo 34 capoversi 4 e 5 OPChim98.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -3117,24 +3386,27 @@ necessario eseguire nuove identificazioni e determinazioni secondo l’allegato 
 della direttiva 67/548/CEE.
 2 Gli esperimenti su vertebrati devono essere limitati al minimo.
 
-99
-100
-
-46
+97
+98
 
 GU L 358 del 18 dic. 1986, pag. 1.
 RS 813.11
 
+49
+
 813.12
 
-Ordinanza sui biocidi
+Prodotti chimici
 
-Allegato 9101
+Allegato 999
 (art. 14 cpv. 3 lett. e)
 
 Domanda di omologazione OC
 Per la domanda di omologazione OC (conferma) occorre presentare all’organo di
 notifica, entro il 31 luglio 2006, i seguenti dati e documenti:
+
+99
+
 a.
 
 il nome e l’indirizzo del richiedente;
@@ -3162,8 +3434,8 @@ f.
 
 per un principio attivo iscritto nell’elenco I o IA: una lettera di accesso o i
 documenti completi; se l’organo di notifica non è ancora in possesso di tali
-documenti, questi ultimi devono essere presentati conformemente alle esigenze dell’allegato IVA102 o dell’allegato IIA e, se del caso, delle pertinenti
-parti dell’allegato IIIA della direttiva 98/8/CE103; là dove, per la classificazione e l’etichettatura, l’allegato IIA o IVA della direttiva 98/8/CE fa riferimento ad altre normative del diritto europeo, si applicano gli articoli 35 e 38;
+documenti, questi ultimi devono essere presentati conformemente alle esigenze dell’allegato IVA100 o dell’allegato IIA e, se del caso, delle pertinenti
+parti dell’allegato IIIA della direttiva 98/8/CE101; là dove, per la classificazione e l’etichettatura, l’allegato IIA o IVA della direttiva 98/8/CE fa riferimento ad altre normative del diritto europeo, si applicano gli articoli 35 e 38;
 
 g.
 
@@ -3184,22 +3456,20 @@ j.
 
 una scheda di dati di sicurezza secondo l’articolo 40, se del caso.
 
-101
-
 Aggiornato dal n. II cpv. 2 dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
-102 Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della direttiva
+100 Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della direttiva
 98/8/CE (GU L 142 del 30.5.2006, pag. 6).
-103 GU L 123 del 24 apr. 1998, pag. 1. I testi degli atti normativi dell’UE menzionati nella
+101 GU L 123 del 24 apr. 1998, pag. 1. I testi degli atti normativi dell’UE menzionati nella
 presente O sono ottenibili dietro fattura presso l’Organo di notifica per i prodotti chimici,
 3003 Berna, possono essere visionati gratuitamente oppure consultati all’indirizzo
 Internet www.cheminfo.ch.
 
-47
+50
 
 813.12
 
-Prodotti chimici
+Ordinanza sui biocidi
 
 Allegato 10
 (art. 4 cpv. 1 e 50 cpv. 3 nonché all. 6–9)
@@ -3247,11 +3517,11 @@ Disinfettanti per l’acqua potabile
 Prodotti usati per la disinfezione dell’acqua potabile (per il consumo umano o
 animale).
 
-48
+51
 
 813.12
 
-Ordinanza sui biocidi
+Prodotti chimici
 
 Gruppo 2: Preservanti
 Tipo di prodotto 6:
@@ -3306,13 +3576,13 @@ viscide su materiali, attrezzature e strutture usati in procedimenti industriali
 esempio su carta e pasta di carta nonché su strati sabbiosi porosi nell’estrazione del
 petrolio.
 
-49
+52
 
 813.12
 
-Tipo di prodotto 13:
+Ordinanza sui biocidi
 
-Prodotti chimici
+Tipo di prodotto 13:
 
 Preservanti per fluidi nella lavorazione di metalli
 
@@ -3369,13 +3639,13 @@ Prodotti usati per controllare la formazione e la fissazione di organismi incros
 (microrganismi e forme più elevate di specie vegetali o animali) su imbarcazioni,
 attrezzature per l’acquicoltura o altre strutture usate nell’acqua.
 
-50
+53
 
 813.12
 
-Ordinanza sui biocidi
-
 Tipo di prodotto 22:
+
+Prodotti chimici
 
 Fluidi usati nell’imbalsamazione e nella tassidermia
 
@@ -3387,10 +3657,4 @@ Prodotti per il controllo di altri vertebrati
 
 Prodotti usati per il controllo di animali nocivi.
 
-51
-
-813.12
-
-52
-
-Prodotti chimici
+54
