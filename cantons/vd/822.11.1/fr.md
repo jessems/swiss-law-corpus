@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2008-02-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6f47fe51-42e7-46a3-b4d7-ddf7aa500b1b/html"
+version: "2008-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cd2d9837-68f0-4c4e-9739-de9e6e6db96d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "portal-html"
 ---
@@ -62,13 +62,43 @@ arrête
 
 <sup>1</sup> Les membres de la Commission, de même que les tiers mandatés et/ou les personnes invitées aux séances, sont soumis au secret de fonction.
 
+## Chapitre III Base de données informatique[^2]
+
+###### Art. 5a Constitution de la base de données (Art. 7a LEmp)[^3]
+
+<sup>1</sup> Le système d'information géré par le SDE consiste en une base de données d'entreprises et en un gestionnaire d'activités, en particulier dans les domaines suivants :
+
+- a. protection des travailleurs ;
+- b. mesures d'accompagnement à la libre circulation des personnes ;
+- c. lutte contre le travail au noir ;
+- d. procédure en cas de licenciements collectifs.
+
+###### Art. 5b Contenu de la base de données (Art. 7a LEmp)[^4]
+
+<sup>1</sup> Le système contient les informations suivantes :
+
+- a. les données concernant l'identification de l'entreprise, notamment son numéro, son nom, sa raison sociale ou son enseigne, son adresse, sa forme juridique, son activité économique, sa taille ;
+- b. pour chaque domaine cité à l'article 5a du présent règlement, toutes les informations concernant les activités suivantes :
+  - contrôles,
+  - autorisations,
+  - gestion des infractions,
+  - gestion du contentieux,
+  - gestion de la procédure en cas de licenciements collectifs ;
+- c. les facturations, documents et relevés statistiques relatifs aux entreprises et activités mentionnées sous lettres a et b.
+
+###### Art. 5c Utilisation de la base de données (Art. 7a LEmp)[^5]
+
+<sup>1</sup> Les données collectées et traitées ne peuvent être utilisées à aucunes autres fins que celles découlant directement de l'exécution des tâches relevant des domaines cités à l'article 5a du présent règlement, lettres a à d.
+
+<sup>2</sup> Les personnes qui sont chargées de l'exécution de ces tâches ou qui y participent, de quelque manière que ce soit, sont formellement tenues de garder le secret à l'égard des tiers sur les faits qu'elles apprennent dans l'exercice de leur fonction.
+
 # Titre II Emploi et aide aux chômeurs
 
 ## Chapitre I Service public de l'emploi et chômage
 
 ### Section I ORP
 
-###### Art. 6 Organisation des ORP (Art. 14 LEmp)[^2]
+###### Art. 6 Organisation des ORP (Art. 14 LEmp)[^6]
 
 <sup>1</sup> Le canton compte dix offices régionaux de placement (ci-après : ORP) :
 
@@ -89,7 +119,7 @@ arrête
 
 ###### Art. 7 Tâches et compétences (Art. 17 LEmp)
 
-<sup>1</sup> Une commission tripartite ORP est instituée. Elle exerce les tâches et les compétences prévues par l'article 85d de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (ci-après : LACI)[^3] .
+<sup>1</sup> Une commission tripartite ORP est instituée. Elle exerce les tâches et les compétences prévues par l'article 85d de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (ci-après : LACI)[^7] .
 
 <sup>2</sup> Elle peut s'exprimer à titre consultatif sur des cas particuliers qui lui sont signalés par ses représentants.
 
@@ -117,17 +147,17 @@ arrête
 
 <sup>2</sup> Les décisions sont prises à la majorité des délégations (associations patronales, syndicales et autorités cantonales et communales). Chaque délégation dispose d'une voix.
 
-<sup>3</sup> Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI[^3] sont prises à l'unanimité des délégations.
+<sup>3</sup> Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI[^7] sont prises à l'unanimité des délégations.
 
-## Chapitre II Revenu d'insertion (ci-après : RI) - Mesures cantonales d'insertion professionnelle[^4]
+## Chapitre II Revenu d'insertion (ci-après : RI) - Insertion professionnelle[^8]
 
 ### Section I Compétences et collaboration
 
 ###### Art. 11 Attribution du SDE (Art. 21 LEmp)
 
-<sup>1</sup> Sont considérés comme aptes au placement les demandeurs d'emploi qui remplissent les conditions visées à l'article 15 LACI[^3] .
+<sup>1</sup> Sont considérés comme aptes au placement les demandeurs d'emploi qui remplissent les conditions visées à l'article 15 LACI[^7] .
 
-<sup>2</sup> La loi sur l'action sociale vaudoise (LASV)[^5] détermine les conditions auxquelles le revenu d'insertion (ci-après : RI) peut être octroyé.
+<sup>2</sup> La loi sur l'action sociale vaudoise (LASV)[^9] détermine les conditions auxquelles le revenu d'insertion (ci-après : RI) peut être octroyé.
 
 ###### Art. 12 Collaboration SPAS-SDE (Art. 22 LEmp)
 
@@ -139,15 +169,37 @@ arrête
 
 <sup>2</sup> Le Comité de direction est composé de représentants des deux services. Les chefs du SPAS et du SDE décident de la composition et définissent les modalités de fonctionnement et de décision du Comité de direction.
 
+### Section Ibis Devoirs des bénéficiaires RI suivis par l'ORP et sanctions
+
+###### Art. 12a Emploi convenable (Art. 23a LEmp)[^10]
+
+<sup>1</sup> La notion de travail convenable figurant à l'article 16 LACI[^11] est applicable aux bénéficiaires du RI, à l'exception de l'alinéa 2, lettre i.
+
+###### Art. 12b Manquements et réduction des prestations (Art. 23b LEmp)[^12]
+
+<sup>1</sup> Les prestations financières du RI sont réduites sans procédure d'avertissement préalable en cas de :
+
+- a. rendez-vous non respecté (y compris à la séance d'information) ;
+- b. absence ou insuffisance de recherches de travail ;
+- c. refus, abandon ou renvoi d'une mesure d'insertion professionnelle ;
+- d. refus d'un emploi convenable ;
+- e. violation de l'obligation de renseigner.
+
+<sup>2</sup> Le refus d'observer d'autres instructions entraîne une diminution des prestations financières après un avertissement.
+
+<sup>3</sup> Le montant et la durée de la réduction, fixés en fonction du type, de la gravité et de la répétition du manquement, sont de 15% ou de 25% du forfait, pour une durée de 2 à 12 mois. La réduction du forfait ne touche pas la part affectée aux enfants à charge.
+
+<sup>4</sup> La décision de réduction des prestations est appliquée sans délai. L'exécution de la réduction est caduque si elle n'a pas pu débuter dans les 24 mois suivant la date de la décision.
+
 ### Section II Mesures cantonales d'insertion professionnelle
 
 ###### Art. 13 Ayants droit (Art. 25, al. 1, lettre d) et al. 3 LEmp)
 
 <sup>1</sup> Chaque membre d'un couple bénéficiaire du RI peut bénéficier de mesures cantonales d'insertion professionnelle.
 
-<sup>2</sup> Les personnes ayant cessé d'exercer une activité indépendante qui ne remplissent pas les conditions d'octroi du RI et qui n'ont le droit ni aux indemnités de l'assurance-chômage, ni aux prestations selon l'article 59d LACI[^3] , peuvent bénéficier des mesures cantonales d'insertion professionnelle.
+<sup>2</sup> Les personnes ayant cessé d'exercer une activité indépendante qui ne remplissent pas les conditions d'octroi du RI et qui n'ont le droit ni aux indemnités de l'assurance-chômage, ni aux prestations selon l'article 59d LACI[^7] , peuvent bénéficier des mesures cantonales d'insertion professionnelle.
 
-###### Art. 14 Mesures cantonales d'insertion professionnelle (Art. 26 LEmp)[^6]
+###### Art. 14 Mesures cantonales d'insertion professionnelle (Art. 26 LEmp)[^13]
 
 <sup>1</sup> L'ORP octroie les mesures cantonales d'insertion professionnelle visées aux articles 26 et suivants de la loi sur l'emploi (ci-après : la loi)[^1] après avoir déterminé un projet professionnel et la stratégie de réinsertion y relative.
 
@@ -163,15 +215,15 @@ arrête
 
 <sup>3</sup> L'employeur verse le salaire mensuel au stagiaire et transmet une copie du décompte au SDE. Celui-ci rembourse à l'employeur 80% du salaire brut, mais Frs. 2'800.- au maximum.
 
-###### Art. 16 Allocations cantonales d'initiation au travail (Art. 28 LEmp)[^7]
+###### Art. 16 Allocations cantonales d'initiation au travail (Art. 28 LEmp)[^14]
 
 <sup>1</sup> Les allocations cantonales d'initiation au travail sont allouées pour la période de formation prévue. A cet effet, l'employeur soumet un plan de formation à l'ORP. L'employeur s'engage à former le bénéficiaire.
 
-<sup>2</sup> L'octroi des allocations est soumis à la conclusion d'un contrat de travail de durée indéterminée ou de 12 mois au minimum. Le contrat de travail doit prévoir des conditions d'emploi et de salaire conformes aux usages professionnels et locaux. Le temps d'essai est fixé à 1 mois. Après la fin de la période d'essai et pendant la période pour laquelle une allocation cantonale d'initiation au travail est versée, le contrat de travail ne peut être résilié que pour de justes motifs conformément à l'article 337 du Code des obligations du 20 mars 1911 (ci-après : CO)[^8] .
+<sup>2</sup> L'octroi des allocations est soumis à la conclusion d'un contrat de travail de durée indéterminée ou de 12 mois au minimum. Le contrat de travail doit prévoir des conditions d'emploi et de salaire conformes aux usages professionnels et locaux. Le temps d'essai est fixé à 1 mois. Après la fin de la période d'essai et pendant la période pour laquelle une allocation cantonale d'initiation au travail est versée, le contrat de travail ne peut être résilié que pour de justes motifs conformément à l'article 337 du Code des obligations du 20 mars 1911 (ci-après : CO)[^15] .
 
 <sup>3</sup> La demande d'allocation cantonale d'initiation au travail est accompagnée des pièces nécessaires, notamment le contrat de travail et le plan de formation.
 
-###### Art. 17 Montant des allocations (Art. 29 LEmp)[^9]
+###### Art. 17 Montant des allocations (Art. 29 LEmp)[^16]
 
 <sup>1</sup> Les allocations cantonales d'initiation au travail sont versées mensuellement au bénéficiaire par l'intermédiaire de l'employeur. Elles représentent 80% du salaire normal auquel le travailleur peut prétendre au terme de sa mise au courant.
 
@@ -179,7 +231,7 @@ arrête
 
 <sup>1</sup> Le SDE fixe les critères qualitatifs et financiers auxquels doivent répondre les prestations cantonales de formation.
 
-###### Art. 19 Soutien à la prise d'activité indépendante (Art. 31 LEmp)[^10]
+###### Art. 19 Soutien à la prise d'activité indépendante (Art. 31 LEmp)[^17]
 
 <sup>1</sup> Le soutien à la prise d'activité indépendante (ci-après : SPAI) est accordé aux demandeurs d'emploi qui souhaitent créer une entreprise économiquement viable qui leur permet d'accéder à une autonomie financière.
 
@@ -189,15 +241,11 @@ arrête
 
 <sup>4</sup> …
 
-###### Art. 20 …[^11]
+###### Art. 20 …[^18]
 
-###### Art. 21 Allocations cantonales à l'engagement (Art. 33 LEmp)[^12]
+###### Art. 21 …[^19]
 
-<sup>1</sup> Le contrat de travail, auquel le bénéficiaire d'une allocation cantonale à l'engagement est partie, doit prévoir des conditions d'emploi et de salaire conformes aux usages professionnels et locaux.
-
-<sup>2</sup> La subvention versée à l'employeur correspond à 18% du salaire brut lors de la première année d'engagement, à 12% la deuxième année et 6% la dernière année.
-
-###### Art. 22 Emplois d'insertion (Art. 34 LEmp)[^13]
+###### Art. 22 Emplois d'insertion (Art. 34 LEmp)[^20]
 
 <sup>1</sup> Seules des institutions reconnues par le SDE peuvent mettre en place des emplois d'insertion.
 
@@ -205,7 +253,7 @@ arrête
 
 <sup>3</sup> L'institution est l'employeur du bénéficiaire.
 
-###### Art. 23 Taux d'occupation des emplois d'insertion (Art. 34, al. 2, lettre d) LEmp)[^14]
+###### Art. 23 Taux d'occupation des emplois d'insertion (Art. 34, al. 2, lettre d) LEmp)[^21]
 
 <sup>1</sup> L'emploi d'insertion peut consister en un emploi à temps partiel pour :
 
@@ -213,17 +261,17 @@ arrête
 - b. les demandeurs d'emploi de plus de 50 ans;
 - c. les demandeurs d'emploi au bénéfice d'une rente partielle de l'assurance-invalidité fédérale.
 
-###### Art. 24 Formation (Art. 34, al. 2, lettre e) LEmp)[^15]
+###### Art. 24 Formation (Art. 34, al. 2, lettre e) LEmp)[^22]
 
 <sup>1</sup> L'emploi d'insertion peut inclure de la formation jusqu'à 40% du temps de travail. Celle-ci doit servir directement à l'insertion du bénéficiaire. Elle doit être en adéquation avec son projet professionnel et le poste occupé.
 
-###### Art. 25 Salaire et durée des emplois d'insertion (Art. 34, al. 3 et 35 LEmp)[^16]
+###### Art. 25 Salaire et durée des emplois d'insertion (Art. 34, al. 3 et 35 LEmp)[^23]
 
 <sup>1</sup> L'employeur fixe le salaire de l'emploi d'insertion selon un barème défini par le SDE.
 
 <sup>2</sup> Le contrat de travail est conclu pour une durée déterminée de 3 mois maximum et, pour les bénéficiaires âgés de plus de 50 ans, de 12 mois maximum. Il prévoit des conditions d'emploi conformes aux usages professionnels et locaux.
 
-###### Art. 26 Ayants droit (Art. 35 LEmp)[^17]
+###### Art. 26 Ayants droit (Art. 35 LEmp)[^24]
 
 <sup>1</sup> Le bénéficiaire reste disponible au placement pendant la durée de l'emploi d'insertion.
 
@@ -255,7 +303,7 @@ arrête
 
 <sup>2</sup> Dans le cadre de l'exécution de ces tâches, la commune est tenue d'utiliser des outils de travail compatibles avec ceux du canton et de fixer des émoluments selon les mêmes critères que le canton.
 
-<sup>3</sup> La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-après : LTr)[^18] , de la loi fédérale sur l'assurance-accidents[^19] et de la loi fédérale sur la sécurité d'installations et d'appareils techniques[^20] dans les structures de l'administration publique cantonale se trouvant sur son territoire.
+<sup>3</sup> La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-après : LTr)[^25] , de la loi fédérale sur l'assurance-accidents[^26] et de la loi fédérale sur la sécurité d'installations et d'appareils techniques[^27] dans les structures de l'administration publique cantonale se trouvant sur son territoire.
 
 ###### Art. 30 Approbation des plans (Art. 49 LEmp)
 
@@ -265,7 +313,7 @@ arrête
 
 ###### Art. 31 Extension des conventions collectives de travail (Art. 62 LEmp)
 
-<sup>1</sup> Le SDE désigne l'organe spécial de contrôle au sens de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail (ci-après : LECCT)[^21] , après audition des parties, mais au plus tard dans les 30 jours suivant le dépôt de la demande.
+<sup>1</sup> Le SDE désigne l'organe spécial de contrôle au sens de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail (ci-après : LECCT)[^28] , après audition des parties, mais au plus tard dans les 30 jours suivant le dépôt de la demande.
 
 <sup>2</sup> Le SDE fixe l'étendue et l'objet du contrôle. Celui-ci intervient en principe dans les 30 jours qui suivent la désignation de l'organe spécial de contrôle.
 
@@ -273,19 +321,19 @@ arrête
 
 ## Chapitre I Mesures d'accompagnement - Commission tripartite cantonale
 
-###### Art. 32 Rattachement et rôle (Art. 68 LEmp)[^22]
+###### Art. 32 Rattachement et rôle (Art. 68 LEmp)[^29]
 
 <sup>1</sup> La Commission tripartite cantonale prévue dans le cadre des mesures d'accompagnement à la libre circulation des personnes est rattachée administrativement au SDE. Elle effectue notamment les activités suivantes :
 
 - a. elle évalue et contrôle les données relatives aux salaires et à la durée du travail ;
 - b. elle participe à la constatation des salaires usuels dans la branche, la profession ou la localité ;
-- c. elle procède à la publication régulière, notamment dans la Feuille des avis officiels, des informations pertinentes relatives aux salaires usuels dans la branche et pour certaines catégories de salariés ;
-- d. elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b, alinéa 3 CO[^8] et de l'article 1a LECCT[^21] ;
+- c. elle favorise la mise à disposition d'outils permettant d'obtenir des informations sur les salaires en usage dans le canton, tel un calculateur des salaires en lignes ;
+- d. elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b, alinéa 3 CO[^15] et de l'article 1a LECCT[^28] ;
 - e. elle examine les cas individuels et recherche un accord avec l'employeur concerné, conformément à l'article 360b, alinéa 3 CO ;
 - f. elle élabore des propositions aux autorités cantonales, respectivement fédérales, quant à l'adoption d'un contrat-type de travail ou l'extension d'une convention collective de travail ainsi que quant à la modification ou l'abrogation de tels actes ;
-- g. elle contrôle le respect des salaires minimaux fixés par contrats-types de travail, conformément à l'article 7, alinéa 1, lettre b) de la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail et de salaires applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (loi sur les travailleurs détachés : ci-après : Ldét)[^23] ;
+- g. elle contrôle le respect des salaires minimaux fixés par contrats-types de travail, conformément à l'article 7, alinéa 1, lettre b) de la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail et de salaires applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (loi sur les travailleurs détachés : ci-après : Ldét)[^30] ;
 - h. elle annonce les infractions au SDE, conformément à l'article 9, alinéa 1 Ldét ;
-- i. elle examine les possibilités d'abus et d'infractions, au sens de l'ordonnance fédérale sur les travailleurs détachés en Suisse ;
+- i. elle examine les possibilités d'abus ou d'infractions, tels les faux indépendants, les séjours inférieurs à 3 mois, etc ;
 - j. elle établit un rapport annuel d'activité à l'intention du Conseil d'Etat et de la direction du travail du Secrétariat d'Etat à l'économie (seco).
 
 <sup>2</sup> Dans le cadre de l'exécution de ses tâches, la commission collabore avec les autorités fédérales, cantonales, communales et avec les autres organes de contrôle.
@@ -354,7 +402,7 @@ arrête
 
 ###### Art. 42 Secret de fonction (Art. 68 LEmp)
 
-<sup>1</sup> Le secret de fonction des membres de la commission est régi par l'article 360c CO[^8] .
+<sup>1</sup> Le secret de fonction des membres de la commission est régi par l'article 360c CO[^15] .
 
 <sup>2</sup> Les membres du secrétariat, de même que les tiers mandatés par la commission, sont soumis au secret de fonction dans la même mesure.
 
@@ -366,13 +414,13 @@ arrête
 
 <sup>2</sup> Le montant et les modalités du droit à l'indemnité sont fixés par le DEC, sur préavis de la commission tripartite.
 
-# Titre V Travail illicite[^24]
+# Titre V Lutte contre le travail au noir[^31]
 
-###### Art. 44 Recouvrement des frais de contrôle (Art. 79 LEmp)[^25]
+###### Art. 44 Emoluments (Art. 79 LEmp)[^32]
 
-<sup>1</sup> Le recouvrement des frais de contrôle est exigé en cas d'infraction aux dispositions du droit des étrangers, des assurances sociales et de l'imposition à la source, ainsi qu'en cas de récidive à tout type de travail illicite.
+<sup>1</sup> …
 
-<sup>2</sup> Le montant des frais occasionnés est calculé en fonction du temps consacré au contrôle et à son suivi, au tarif de Frs. 75.- par heure.
+<sup>2</sup> Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à l'article 6 LTN s'acquittent d'un émolument d'un montant de CHF 100.- par heure.
 
 # Titre VI Dispositions finales
 
@@ -391,31 +439,37 @@ arrête
 <sup>1</sup> Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006.
 
 [^1]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[^2]: Historique: Modif. 1 du 29.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^3]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
-[^4]: Historique: Modif. 4 du 01.10.2008 (Modification ; entrée en vigueur au 01.11.2008)
-[^5]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^6]: Historique: Modif. 5 du 11.01.2012 (Modification Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
-[^7]: Historique: Modif. 5 du 11.01.2012 (Modification Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
-[^8]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^9]: Historique: Modif. 3 du 06.02.2008 (Modification Al. 1; entrée en vigueur au 01.02.2008)
-[^10]: Historique: Modif. 2 du 14.02.2007 (Abrogation Al. 4; entrée en vigueur au 01.01.2007)
-[^11]: Historique: Modif. 2 du 14.02.2007 (Abrogation Art. 20; entrée en vigueur au 01.01.2007)
-[^12]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 5a; entrée en vigueur au 01.11.2008; Introduction Art. 5b; entrée en vigueur au 01.11.2008; Introduction Art. 5c; entrée en vigueur au 01.11.2008; Introduction Art. 12a; entrée en vigueur au 01.11.2008; Introduction Art. 12b; entrée en vigueur au 01.11.2008; Abrogation Art. 21; entrée en vigueur au 01.11.2008)
-[^13]: Historique: Modif. 5 du 11.01.2012 (Modification Al. t,1,2; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
-[^14]: Historique: Modif. 5 du 11.01.2012 (Abrogation Art. 23; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
-[^15]: Historique: Modif. 5 du 11.01.2012 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
-[^16]: Historique: Modif. 5 du 11.01.2012 (Abrogation Art. 25; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
-[^17]: Historique: Modif. 5 du 11.01.2012 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Introduction Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
-[^18]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[^19]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[^20]: Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)
-[^21]: Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention collective de travail (RS 221.215.311)
-[^22]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 5a; entrée en vigueur au 01.11.2008; Introduction Art. 5b; entrée en vigueur au 01.11.2008; Introduction Art. 5c; entrée en vigueur au 01.11.2008; Introduction Art. 12a; entrée en vigueur au 01.11.2008; Introduction Art. 12b; entrée en vigueur au 01.11.2008; Modification Al. 1 c,i; entrée en vigueur au 01.11.2008)
-[^23]: Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (RS 823.20)
-[^24]: Historique: Modif. 4 du 01.10.2008 (Modification ; entrée en vigueur au 01.11.2008)
-[^25]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 5a; entrée en vigueur au 01.11.2008; Introduction Art. 5b; entrée en vigueur au 01.11.2008; Introduction Art. 5c; entrée en vigueur au 01.11.2008; Introduction Art. 12a; entrée en vigueur au 01.11.2008; Introduction Art. 12b; entrée en vigueur au 01.11.2008; Modification Al. t,2; entrée en vigueur au 01.11.2008; Abrogation Al. 1; entrée en vigueur au 01.11.2008) / Modif. 9 du 02.11.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017)
-[^26]: Voir l'organigramme de l'Etat de Vaud
-[^27]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^28]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
-[^29]: Code des obligations du 30 mars 1911, RS 220
+[^2]: Historique: Modif. 4 du 01.10.2008 (Introduction ; entrée en vigueur au 01.11.2008)
+[^3]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 5a; entrée en vigueur au 01.11.2008) / Modif. 6 du 22.02.2012 (Modification Art. 5a; entrée en vigueur au 01.04.2012; Introduction Art. 10a; entrée en vigueur au 01.04.2012; Introduction Art. 10b; entrée en vigueur au 01.04.2012; Introduction Art. 10c; entrée en vigueur au 01.04.2012; Introduction Art. 10d; entrée en vigueur au 01.04.2012; Introduction Art. 10e; entrée en vigueur au 01.04.2012; Introduction Art. 10f; entrée en vigueur au 01.04.2012; Introduction Art. 10g; entrée en vigueur au 01.04.2012; Introduction Art. 10h; entrée en vigueur au 01.04.2012; Introduction Art. 10i; entrée en vigueur au 01.04.2012; Introduction Art. 10j; entrée en vigueur au 01.04.2012; Introduction Art. 10k; entrée en vigueur au 01.04.2012; Introduction Art. 10l; entrée en vigueur au 01.04.2012; Introduction Art. 10m; entrée en vigueur au 01.04.2012)
+[^4]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 5b; entrée en vigueur au 01.11.2008) / Modif. 6 du 22.02.2012 (Modification Art. 5b; entrée en vigueur au 01.04.2012; Introduction Art. 10a; entrée en vigueur au 01.04.2012; Introduction Art. 10b; entrée en vigueur au 01.04.2012; Introduction Art. 10c; entrée en vigueur au 01.04.2012; Introduction Art. 10d; entrée en vigueur au 01.04.2012; Introduction Art. 10e; entrée en vigueur au 01.04.2012; Introduction Art. 10f; entrée en vigueur au 01.04.2012; Introduction Art. 10g; entrée en vigueur au 01.04.2012; Introduction Art. 10h; entrée en vigueur au 01.04.2012; Introduction Art. 10i; entrée en vigueur au 01.04.2012; Introduction Art. 10j; entrée en vigueur au 01.04.2012; Introduction Art. 10k; entrée en vigueur au 01.04.2012; Introduction Art. 10l; entrée en vigueur au 01.04.2012; Introduction Art. 10m; entrée en vigueur au 01.04.2012)
+[^5]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 5c; entrée en vigueur au 01.11.2008) / Modif. 6 du 22.02.2012 (Modification Art. 5c; entrée en vigueur au 01.04.2012; Introduction Art. 10a; entrée en vigueur au 01.04.2012; Introduction Art. 10b; entrée en vigueur au 01.04.2012; Introduction Art. 10c; entrée en vigueur au 01.04.2012; Introduction Art. 10d; entrée en vigueur au 01.04.2012; Introduction Art. 10e; entrée en vigueur au 01.04.2012; Introduction Art. 10f; entrée en vigueur au 01.04.2012; Introduction Art. 10g; entrée en vigueur au 01.04.2012; Introduction Art. 10h; entrée en vigueur au 01.04.2012; Introduction Art. 10i; entrée en vigueur au 01.04.2012; Introduction Art. 10j; entrée en vigueur au 01.04.2012; Introduction Art. 10k; entrée en vigueur au 01.04.2012; Introduction Art. 10l; entrée en vigueur au 01.04.2012; Introduction Art. 10m; entrée en vigueur au 01.04.2012)
+[^6]: Historique: Modif. 1 du 29.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^7]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
+[^8]: Historique: Modif. 4 du 01.10.2008 (Modification ; entrée en vigueur au 01.11.2008)
+[^9]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^10]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 12a; entrée en vigueur au 01.11.2008)
+[^11]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
+[^12]: Historique: Modif. 4 du 01.10.2008 (Introduction Art. 12b; entrée en vigueur au 01.11.2008)
+[^13]: Historique: Modif. 5 du 11.01.2012 (Modification Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
+[^14]: Historique: Modif. 5 du 11.01.2012 (Modification Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
+[^15]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^16]: Historique: Modif. 3 du 06.02.2008 (Modification Al. 1; entrée en vigueur au 01.02.2008)
+[^17]: Historique: Modif. 2 du 14.02.2007 (Abrogation Al. 4; entrée en vigueur au 01.01.2007)
+[^18]: Historique: Modif. 2 du 14.02.2007 (Abrogation Art. 20; entrée en vigueur au 01.01.2007)
+[^19]: Historique: Modif. 4 du 01.10.2008 (Abrogation Art. 21; entrée en vigueur au 01.11.2008)
+[^20]: Historique: Modif. 5 du 11.01.2012 (Modification Al. t,1,2; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
+[^21]: Historique: Modif. 5 du 11.01.2012 (Abrogation Art. 23; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
+[^22]: Historique: Modif. 5 du 11.01.2012 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
+[^23]: Historique: Modif. 5 du 11.01.2012 (Abrogation Art. 25; entrée en vigueur au 01.01.2012; Introduction Art. 26, Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
+[^24]: Historique: Modif. 5 du 11.01.2012 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Introduction Al. 2; entrée en vigueur au 01.01.2012; Introduction Art. 28a; entrée en vigueur au 01.01.2012; Introduction Art. 28b; entrée en vigueur au 01.01.2012)
+[^25]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[^26]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[^27]: Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)
+[^28]: Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention collective de travail (RS 221.215.311)
+[^29]: Historique: Modif. 4 du 01.10.2008 (Modification Al. 1 c,i; entrée en vigueur au 01.11.2008)
+[^30]: Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (RS 823.20)
+[^31]: Historique: Modif. 4 du 01.10.2008 (Modification ; entrée en vigueur au 01.11.2008)
+[^32]: Historique: Modif. 4 du 01.10.2008 (Modification Al. t,2; entrée en vigueur au 01.11.2008; Abrogation Al. 1; entrée en vigueur au 01.11.2008) / Modif. 9 du 02.11.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^33]: Voir l'organigramme de l'Etat de Vaud
+[^34]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
+[^35]: Code des obligations du 30 mars 1911, RS 220
