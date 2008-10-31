@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919"
 title: "Verordnung des UVEK vom 23. November 1973 über die Betriebsregeln im gewerbsmässigen Luftverkehr (VBR I)"
 short: "VBR I"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20081001-de-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20081101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ gewerbsmässigen Luftverkehr
 748.127.1
 
 (VBR I)1
-vom 23. November 1973 (Stand am 1. Oktober 2008)
+vom 23. November 1973 (Stand am 1. November 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK)2
@@ -44,9 +44,12 @@ AS 1973 1919
 1
 Bereinigt gemäss Ziff. I der V des UVEK vom 10. Nov. 1975 (AS 1975 2196),
 8. Juli 1985 (AS 1985 1545), 26. Juni 1986 (AS 1986 1252), 23. Juni 1992
-(AS 1992 1366), Art. 8 der V des UVEK vom 8. Sept. 1997 über den Betrieb von Flugzeugen im gewerbs-mässigen Lufttransport (AS 1997 2268), Anhang 2 Ziff. 1 der V 2
-vom 19. März 2004 über Luftfahrzeug-Unterhaltsbetriebe (SR 748.127.4), Ziff. I der V
-des UVEK vom 20. Juli 2007 (AS 2007 3653) und Art. 24 der Flug- und Dienstzeitverordnung des UVEK vom 26. Sept. 2008, in Kraft seit 1. Okt. 2008 (SR 748.127.8).
+(AS 1992 1366), Art. 8 der V des UVEK vom 8. Sept. 1997 über den Betrieb von Flugzeugen im gewerbsmässigen Lufttransport [AS 1997 2268], Anhang 2 Ziff. 1 der V 2 vom
+19. März 2004 über Luftfahrzeug-Unterhaltsbetriebe (SR 748.127.4), Ziff. I der V des
+UVEK vom 20. Juli 2007 (AS 2007 3653), Art. 24 der Flug- und Dienstzeitverordnung
+des UVEK vom 26. Sept. 2008 (SR 748.127.8) und Art. 16 der V des UVEK vom
+14. Okt. 2008 über den Betrieb von Helikoptern zur gewerbsmässigen Beförderung von
+Personen oder Gütern, in Kraft seit 1. Nov. 2008 (SR 748.127.9).
 2
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
@@ -113,7 +116,8 @@ Personen, die entweder unmittelbar an der betrieblichen Vorbereitung
 eines Fluges oder an der Abfertigung eines Luftfahrzeugs beteiligt oder
 vom Flugbetriebsunternehmer bestimmt sind, während der Flugzeit Aufgaben in einem Luftfahrzeug zu erfüllen.
 Flugbetriebsunternehmer:
-Träger einer Konzession oder Bewilligung für die gewerbsmässige Beförderung von Personen und Sachen.
+Träger einer Konzession oder Bewilligung für die gewerbsmässige
+Beförderung von Personen und Sachen.
 Flugdienstzeit:
 Gesamtzeit zwischen dem Dienstantritt eines Besatzungsmitgliedes nach
 einer Ruhezeit und dem Zeitpunkt, an dem das Besatzungsmitglied den
@@ -123,10 +127,12 @@ Flugplan (ATC-PLN):
 Bestimmte, den Verkehrsdienststellen der Flugsicherung übermittelte
 Angaben über einen beabsichtigten Flug oder Teil eines Fluges.
 Flugplatzwettermindestbedingungen (Aerodrome operating minima):
-Grenzwerte, wie Sicht oder Pistensichtweite, Entscheidungshöhe, Bewölkungsverhältnisse, die zur Bestimmung der Benutzbarkeit eines
+Grenzwerte, wie Sicht oder Pistensichtweite, Entscheidungshöhe,
+Bewölkungsverhältnisse, die zur Bestimmung der Benutzbarkeit eines
 Flugplatzes für Abflug oder Landung festgelegt sind.
 Flugschreiber:
-Flugdatenschreiber, Gesprächsaufzeichner sowie andere Aufzeichnungsgeräte, die in Luftfahrzeugen zur Ergänzung der Untersuchung von Unfällen und Vorfällen eingebaut sind.
+Flugdatenschreiber, Gesprächsaufzeichner sowie andere Aufzeichnungsgeräte, die in Luftfahrzeugen zur Ergänzung der Untersuchung von
+Unfällen und Vorfällen eingebaut sind.
 
 3
 
@@ -223,11 +229,12 @@ Diese Verordnung regelt den Betrieb von Luftfahrzeugen, die:
 
 2.1.1.1
 
-2.1.2
+2.1.1.2
 
 5
 
 6
+7
 
 6
 
@@ -256,29 +263,35 @@ b.
 die Flug- und Dienstzeitenverordnung vom 26. September
 20086.
 
+Sie gilt nicht für den Betrieb von Helikoptern, soweit die Verordnung
+des UVEK vom 14. Oktober 20087 über den Betrieb von Helikoptern zur
+gewerbsmässigen Beförderung von Personen oder Gütern (VJAROPS 3) anwendbar ist.
+
+SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu
+diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden.
+Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+SR 748.127.8
+SR 748.127.9
+
+Betriebsregeln I
+
+748.127.1
+
+2.1.2
+
 Für Luftfahrzeuge, die nicht im schweizerischen Luftfahrzeugregister
 eingetragen sind, aber von einem Flugbetriebsunternehmen mit Sitz in
 der Schweiz eingesetzt werden, das eine Bewilligung für die gewerbsmässige Beförderung von Personen oder Gütern haben muss, kann das
 BAZL, unter Vorbehalt des Gegenrechts, so lange auf die Anwendbarkeit der jeweils geltenden Betriebsregeln verzichten, als die Luftfahrzeuge in Übereinstimmung mit den Betriebsregeln des Eintragungsstaates betrieben werden und diese mit den von der Schweiz anerkannten
 internationalen Normen und Empfehlungen übereinstimmen.
 
-SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu
-diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden.
-Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
-SR 748.127.8
-
-Betriebsregeln I
-
 2.1.3
 
-...
+…
 
 2.2
 
 Ausnahmen
-
-748.127.1
-
 Das BAZL kann in begründeten Fällen, namentlich um Härtefälle abzuwenden oder der technischen Entwicklung Rechnung zu tragen, Ausnahmen von einzelnen Bestimmungen dieser Verordnung bewilligen. Es
 kann Ausnahmen befristen und mit Auflagen oder Bedingungen versehen. Die Ausnahmen sind im Betriebsreglement festzulegen.
 
@@ -290,8 +303,8 @@ Betriebsreglement des Flugbetriebsunternehmens
 
 3.1.1
 
-Der Flugbetriebsunternehmer hat im Betriebsreglement in Übereinstimmung mit dieser Verordnung insbesondere die Organisation des Flugbetriebsunternehmens, den Flugbetrieb, den Luftfahrzeugunterhalt und das
-Training des Flugbetriebspersonals zu regeln und die Besatzungsmitglieder, die Flugdienstberater sowie die verwendeten Luftfahrzeuge aufzuführen. Er bezeichnet hiefür geeignete, verantwortliche Stellen.
+Der Flugbetriebsunternehmer hat im Betriebsreglement in Übereinstimmung mit dieser Verordnung insbesondere die Organisation des Flugbetriebsunternehmens, den Flugbetrieb, den Luftfahrzeugunterhalt und
+das Training des Flugbetriebspersonals zu regeln und die Besatzungsmitglieder, die Flugdienstberater sowie die verwendeten Luftfahrzeuge aufzuführen. Er bezeichnet hiefür geeignete, verantwortliche Stellen.
 
 3.1.2
 
@@ -305,7 +318,9 @@ Handbücher ist auch die englische Sprache zugelassen.
 
 3.1.4
 
-Die wesentlichen Vorschriften und Weisungen müssen für das Flugbetriebspersonal, das die Sprache der Handbücher nicht ausreichend beherrscht, in einer ihm einwandfrei verständlichen Sprache abgefasst sein.
+Die wesentlichen Vorschriften und Weisungen müssen für das Flugbetriebspersonal, das die Sprache der Handbücher nicht ausreichend
+beherrscht, in einer ihm einwandfrei verständlichen Sprache abgefasst
+sein.
 
 3.1.5
 
@@ -314,7 +329,14 @@ vorzulegen.
 
 3.1.6
 
-Das BAZL kann Änderungen des Betriebsreglementes jederzeit anordnen, wenn es solche aus Gründen der Betriebssicherheit als notwendig erachtet.
+Das BAZL kann Änderungen des Betriebsreglementes jederzeit anordnen, wenn es solche aus Gründen der Betriebssicherheit als notwendig
+erachtet.
+
+7
+
+748.127.1
+
+Luftfahrt
 
 3.1.7
 
@@ -335,13 +357,7 @@ die Verantwortung für die Flugbetriebsleitung.
 Die Art und der Umfang der Aufsicht über den Flugbetrieb sind im
 Betriebsreglement zu regeln.
 
-7
-
-748.127.1
-
 3.3
-
-Luftfahrt
 
 Anwendbarkeit ausländischer Vorschriften
 Der Flugbetriebsunternehmer hat sein Personal davon zu unterrichten,
@@ -370,36 +386,33 @@ wird, hat der Kommandant einen schriftlichen Bericht zu erstatten.
 Der Flugbetriebsunternehmer hat dem BAZL unverzüglich ein Doppel
 dieses Berichtes zuzustellen.
 
+8
+
+Betriebsregeln I
+
 3.6
+
+748.127.1
 
 Beförderung bedingt zugelassener Güter
 Bedingt zugelassene Güter, die nicht für den Betrieb des Luftfahrzeuges
 oder für die Sicherheit von Personen an Bord nötig sind, dürfen nur in
 Übereinstimmung mit den Vorschriften des Lufttransportreglementes
-vom 3. Oktober 19527 befördert werden.
+vom 3. Oktober 19528 befördert werden.
 
 3.7
 
 Angaben über die Such- und Rettungsdienste
 Der Flugbetriebsunternehmer hat dafür zu sorgen, dass dem Kommandanten alle unentbehrlichen Angaben über die Such- und Rettungsdienste in den überflogenen Gebieten an Bord zur Verfügung stehen.
 
-7
-
-8
-
-[AS 1952 1060, 1963 679, 1994 3028 Ziff. II 2, 1997 2779 Ziff. II 54.
-AS 2005 4243 Anhang Ziff. I] Siehe heute: die V vom 17. Aug. 2005 über den Lufttransport (SR 748.411).
-
-Betriebsregeln I
-
 4
 4.1
-4.1.1
-
-748.127.1
 
 Flugbetrieb
 Sicherheit des Flugbetriebes
+
+4.1.1
+
 Verfügbarkeit der Flugplatz- und Flugsicherungseinrichtungen
 Der Flugbetriebsunternehmer ist dafür verantwortlich, dass kein Flug
 begonnen wird, bevor auf Grund der verfügbaren Unterlagen angenommen werden kann, dass die auf dem vorgesehenen Flug für den sicheren
@@ -425,6 +438,17 @@ dem BAZL unverzüglich zu melden.
 4.1.2.3
 
 Störungen und Mängel, die während des Flugbetriebes an Flugplatzoder Flugsicherungseinrichtungen festgestellt werden, sind der zuständigen Behörde unverzüglich zu melden.
+
+8
+
+[AS 1952 1060, 1963 679, 1994 3028 Ziff. II 2, 1997 2779 Ziff. II 54.
+AS 2005 4243 Anhang Ziff. I] Siehe heute: die V vom 17. Aug. 2005 über den Lufttransport (SR 748.411).
+
+9
+
+748.127.1
+
+Luftfahrt
 
 4.2
 
@@ -457,12 +481,6 @@ Abflug, während des Fluges, bei der Landung, nach der Landung und in
 Notfällen anzuwenden haben. Durch die Prüflisten ist sicherzustellen,
 dass die im FOM und im Luftfahrzeug-Flughandbuch (AFM) enthaltenen Betriebsverfahren eingehalten werden.
 
-9
-
-748.127.1
-
-Luftfahrt
-
 4.3.2
 
 Der Flugbetriebsunternehmer hat für jedes Grossflugzeuge eine Prüfliste
@@ -482,6 +500,9 @@ Mindestflughöhen dürfen nicht tiefer angesetzt werden, als die betreffenden St
 
 Bei der Bestimmung der Mindestflughöhen sind insbesondere zu
 berücksichtigen:
+
+10
+
 a.
 
 Genauigkeit, mit welcher der Standort des Luftfahrzeuges
@@ -499,6 +520,10 @@ d.
 
 Möglichkeit, ungünstige Wetterbedingungen anzutreffen, wie
 heftige Turbulenz, Abwinde und rasch wechselnde Windrichtungen;
+
+748.127.1
+
+Betriebsregeln I
 
 e.
 
@@ -531,13 +556,7 @@ Bei der Bestimmung der Wettermindestbedingungen sind insbesondere
 zu berücksichtigen:
 a.
 
-10
-
 Flugeigenschaften und Leistungen des verwendeten Luftfahrzeuges;
-
-748.127.1
-
-Betriebsregeln I
 
 b.
 
@@ -580,6 +599,12 @@ Der Flugbetriebsunternehmer hat eine Treibstoffkontrolle zu führen, mit
 der die Einhaltung der in Ziffer 4.11.5 enthaltenen Vorschriften für jeden
 einzelnen Flug nachgewiesen werden kann.
 
+11
+
+748.127.1
+
+Luftfahrt
+
 4.6.2
 
 Das BAZL kann Art und Weise dieser Kontrolle vorschreiben.
@@ -589,35 +614,22 @@ Das BAZL kann Art und Weise dieser Kontrolle vorschreiben.
 Die Kontrollaufzeichnungen sind während drei Monaten aufzubewahren.
 
 4.7
-4.7.1
 
 Arbeitszeitorganisation
+
+4.7.1
+
 Anwendbares Recht und Ausnahmen
 
 4.7.1.1
 
 Die Arbeitszeitorganisation richtet sich nach der Richtlinie 2000/79/EG
-des Rates vom 27. November 20008 über die Durchführung der von der
+des Rates vom 27. November 20009 über die Durchführung der von der
 Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen
 Transportarbeiter-Föderation (EFT), der European Cockpit Association
 (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen
 Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal
-der Zivilluftfahrt (Richtlinie 2000/79/EG). Dabei gilt die jeweils aktuellste für die Schweiz anwendbare Fassung der Richtlinie.9
-
-8
-9
-
-ABl. L 302 vom 1.12.2000, S. 57; die Richtlinie kann beim Bundesamt für Zivilluftfahrt,
-3003 Bern, bezogen werden (www.aviation.admin.ch).
-Die jeweils aktuellste für die Schweiz anwendbare Richtlinie ist im Anhang zum
-Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
-Gemeinschaft über den Luftverkehr (SR 0.748.127.192.68) genannt.
-
-11
-
-748.127.1
-
-Luftfahrt
+der Zivilluftfahrt (Richtlinie 2000/79/EG). Dabei gilt die jeweils aktuellste für die Schweiz anwendbare Fassung der Richtlinie.10
 
 4.7.1.2
 
@@ -662,6 +674,21 @@ Der Flugbetriebsunternehmer hat die Flugdienst-, Block- und Ruhezeiten
 (Besatzungszeiten) im Rahmen der nachstehenden Bestimmungen im
 Flugbetriebshandbuch zu regeln.
 
+9
+10
+
+12
+
+ABl. L 302 vom 1.12.2000, S. 57; die Richtlinie kann beim Bundesamt für Zivilluftfahrt,
+3003 Bern, bezogen werden (www.aviation.admin.ch).
+Die jeweils aktuellste für die Schweiz anwendbare Richtlinie ist im Anhang zum
+Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über den Luftverkehr (SR 0.748.127.192.68) genannt.
+
+748.127.1
+
+Betriebsregeln I
+
 4.7.3.2
 
 Die Besatzungszeiten sind für jedes Besatzungsmitglied so festzusetzen,
@@ -692,12 +719,6 @@ der Leistungsfähigkeit der Besatzungsmitglieder über die Weiterführung
 des Fluges. Werden dabei die Vorschriften über die Besatzungszeiten
 verletzt, so hat der Flugbetriebsunternehmer dem BAZL unverzüglich
 schriftlich zu berichten.
-
-12
-
-748.127.1
-
-Betriebsregeln I
 
 4.7.3.7
 
@@ -745,6 +766,16 @@ bis 7
 12
 11
 
+2 Piloten oder
+2 Piloten und
+1 Bordtechniker
+
+13
+
+748.127.1
+
+Luftfahrt
+
 Erweiterte
 Flugbesatzung
 
@@ -764,10 +795,6 @@ bis 4
 20
 18
 
-2 Piloten oder
-2 Piloten und
-1 Bordtechniker
-
 4.7.4.2
 
 Beim Einsatz von Hubschraubern mit einem Piloten ist dessen Flugdienstzeit während eines Tages auf höchstens 12 Stunden begrenzt.
@@ -786,12 +813,6 @@ Flug anzurechnen.
 4.7.4.5
 
 Zusätzliche Belastungen, wie Nachteinsätze, Zeitverschiebungen, ungewohnte klimatische Verhältnisse, sind durch Verkürzung der Flugdienstzeiten oder Verlängerung der Ruhezeiten angemessen zu berücksichtigen.
-
-13
-
-748.127.1
-
-Luftfahrt
 
 4.7.4.6
 
@@ -833,15 +854,13 @@ Zwischen zwei Flugdienstzeiten muss jedes Besatzungsmitglied über
 eine Ruhezeit verfügen, die der Flugdienstzeit unmittelbar vorauszugehen hat. Die Ruhezeit berechnet sich nach der längeren der beiden Flugdienstzeiten und beträgt unter Vorbehalt der Ziffern 4.7.3.2 und 4.7.4.5
 wenigstens:
 
-4.7.5.2
-
-4.7.5.3
-
-10
-
 14
 
-SR 220
+748.127.1
+
+Betriebsregeln I
+
+4.7.5.2
 
 Dauer der Flugdienstzeit
 in Stunden
@@ -858,7 +877,7 @@ wenigstens 10
 wenigstens 12
 
 Zudem verfügt jedes Besatzungsmitglied, über den in Artikel 329a des
-Obligationenrechts10 geregelten Mindestanspruch auf Ferien hinaus,
+Obligationenrechts11 geregelten Mindestanspruch auf Ferien hinaus,
 über mindestens:
 a.
 
@@ -870,11 +889,9 @@ b.
 
 96 arbeitszeit- und pikettdienstfreie Ortstage pro Kalenderjahr.
 
+4.7.5.3
+
 Die Ruhezeit nach Ziffer 4.7.5.1 kann in die arbeits- und pikettdienstfreien Ortstage nach Ziffer 4.7.5.2 eingeschlossen werden.
-
-748.127.1
-
-Betriebsregeln I
 
 4.7.5.4
 
@@ -923,7 +940,17 @@ in drei aufeinanderfolgenden Kalendermonaten
 in einem Kalenderjahr
 900 Stunden
 
+11
+
+SR 220
+
+15
+
+748.127.1
+
 4.7.6.2
+
+Luftfahrt
 
 Beim Einsatz von Hubschraubern mit einem Pilot ist dessen Blockzeit
 auf höchstens 7 Stunden pro Tag begrenzt; ausnahmsweise darf die
@@ -950,12 +977,6 @@ Die Aufzeichnungen sind während zwei Jahren aufzubewahren.
 
 Das BAZL ist auf Verlangen über Arbeits- und Besatzungszeiten sowie
 spezifische Arbeitsrhythmen für Besatzungsmitglieder zu informieren.
-
-15
-
-748.127.1
-
-Luftfahrt
 
 4.8
 
@@ -1010,6 +1031,12 @@ müssen während des Abfluges, bei Turbulenz, in Notfällen und während
 der Landung von einer erwachsenen Person auf dem Schosse vor der
 Anschnallgurte festgehalten werden.
 
+16
+
+Betriebsregeln I
+
+748.127.1
+
 4.10
 
 Beladungsvorschriften
@@ -1036,14 +1063,7 @@ Höchstzulässige Anzahl Personen
 
 Der Flugbetriebsunternehmer darf in einem Luftfahrzeug höchstens die
 nach AFM zulässige Anzahl Personen befördern. Hievon ausgenommen
-sind Kinder unter zwei Jahren, sofern sie in Übereinstimmung mit Ziffer
-4.9.2 befördert werden.
-
-16
-
-748.127.1
-
-Betriebsregeln I
+sind Kinder unter zwei Jahren, sofern sie in Übereinstimmung mit Ziffer 4.9.2 befördert werden.
 
 4.10.2.2
 
@@ -1092,6 +1112,12 @@ dass er in die Berechnung Einsicht genommen hat.
 
 Die Berechnungen sind während dreier Monate aufzubewahren.
 
+17
+
+748.127.1
+
+Luftfahrt
+
 4.11
 
 Flugvorbereitung
@@ -1121,14 +1147,6 @@ d.
 die Gewichte und die Schwerpunktlagen des Luftfahrzeuges
 innerhalb der im AFM festgelegten Grenzen liegen (Load sheet);
 
-17
-
-748.127.1
-
-4.11.1.2
-
-Luftfahrt
-
 e.
 
 die Ladung so verteilt und befestigt ist, dass die Flugsicherheit
@@ -1141,6 +1159,8 @@ die Flugleistungs- und Betriebsgrenzen nach Abschnitt 5 während des vorgesehene
 g.
 
 der Betriebsflugplan nach Ziffer 4.11.2 erstellt ist und die Bedingungen nach den Ziffern 4.11.3–4.11.6 erfüllt sind.
+
+4.11.1.2
 
 Die Flugvorbereitungsunterlagen sind vom Flugbetriebsunternehmer
 wenigstens drei Monate aufzubewahren.
@@ -1184,12 +1204,15 @@ Ausweichflugplätze
 Im Flugplan und im Betriebsflugplan ist für jeden Flug mindestens ein
 Ausweichflugplatz anzugeben.
 
+18
+
+748.127.1
+
+Betriebsregeln I
+
 4.11.3.2
 
 Auf die Angabe von Ausweichflugplätzen kann verzichtet werden, wenn
-
-18
-
 a.
 
 nach der Flugdauer, den herrschenden Wetterverhältnissen und
@@ -1203,10 +1226,6 @@ b.
 
 der Zielflugplatz so abseits liegt, dass die Bestimmung eines
 geeigneten Ausweichflugplatzes nicht möglich ist.
-
-748.127.1
-
-Betriebsregeln I
 
 4.11.4
 
@@ -1245,10 +1264,6 @@ gewährleistet.
 Luftfahrzeuge mit Propellertriebwerken
 In Luftfahrzeugen, die mit Propellertriebwerken ausgerüstet sind, ist ein
 Treib- und Schmierstoffvorrat mitzuführen, der ausreicht, um:
-a.
-
-wenn nach Ziffer 4.11.3.2 Buchstabe a kein Ausweichflugplatz
-vorgesehen werden muss, bis zum Zielflugplatz und anschliessend noch während 45 Minuten zu fliegen;
 
 19
 
@@ -1257,6 +1272,11 @@ vorgesehen werden muss, bis zum Zielflugplatz und anschliessend noch während 45
 4.11.5.3
 
 Luftfahrt
+
+a.
+
+wenn nach Ziffer 4.11.3.2 Buchstabe a kein Ausweichflugplatz
+vorgesehen werden muss, bis zum Zielflugplatz und anschliessend noch während 45 Minuten zu fliegen;
 
 b.
 
@@ -1301,16 +1321,16 @@ Schmierstoffvorrat für die letztgenannte Möglichkeit darf jedoch
 nicht kleiner sein als erforderlich ist, um zum Zielflugplatz und
 anschliessend noch während zwei Stunden bei normalem Reiseflugverbrauch zu fliegen;
 
-c.
-
-wenn nach Ziffer 4.11.3.2 Buchstabe b kein Ausweichflugplatz
-vorgesehen werden kann, bis zum Zielflugplatz und anschliessend noch während zwei Stunden bei normalem Reiseflugverbrauch zu fliegen.
-
 748.127.1
 
 Betriebsregeln I
 
+c.
+
 4.11.5.4
+
+wenn nach Ziffer 4.11.3.2 Buchstabe b kein Ausweichflugplatz
+vorgesehen werden kann, bis zum Zielflugplatz und anschliessend noch während zwei Stunden bei normalem Reiseflugverbrauch zu fliegen.
 
 Treib- und Schmierstoffzusatzvorrat
 Bei der Berechnung des Treib- und Schmierstoffzusatzvorrates sind in
@@ -1459,7 +1479,7 @@ weniger als 376 mb (Druckhöhe 25 000 ft) beträgt, müssen an ihrem
 Arbeitsplatz über eine sofort anziehbare Sauerstoffmaske verfügen, die
 bei Bedarf unverzüglich Sauerstoff abgibt. Wenn sich nur ein Pilot am
 Steuer befindet, muss dieser in Flughöhen, in denen der atmosphärische
-Druck weniger als 23911 mb (Druckhöhe 35 000 ft) beträgt, die Sauerstoffmaske benützen.
+Druck weniger als 23912 mb (Druckhöhe 35 000 ft) beträgt, die Sauerstoffmaske benützen.
 
 4.12.6
 
@@ -1493,7 +1513,7 @@ Fluggäste dürfen unter Vorbehalt der Ziffern 4.9.1 und 4.10.2.1 im Führerraum
 
 Keiner Zutrittserlaubnis bedürfen:
 
-11
+12
 
 a.
 
@@ -1583,17 +1603,9 @@ Gesundheitsschutz und Sicherheit der Besatzungsmitglieder
 
 4.15.1
 
-Der Schutz der Gesundheit und der Sicherheit der Flugbesatzungsmitglieder richtet sich nach der Richtlinie 2000/79/EG12.
+Der Schutz der Gesundheit und der Sicherheit der Flugbesatzungsmitglieder richtet sich nach der Richtlinie 2000/79/EG13.
 
-4.15.2
-
-Der Flugbetriebsunternehmer hat alle erforderlichen Massnahmen zu
-treffen, die nötig sind, um einen der Art der Tätigkeit entsprechenden
-Schutz der Gesundheit und der Sicherheit der Besatzungsmitglieder zu
-gewährleisten. Zu diesem Zweck stellt der Flugbetriebsunternehmer den
-Besatzungsmitgliedern jederzeit angemessene Schutz- und Präventionsvorkehrungen oder -einrichtungen zur Verfügung.
-
-12
+13
 
 24
 
@@ -1603,6 +1615,14 @@ ABl. L 302 vom 1.12.2000, S. 57; die Richtlinie kann beim Bundesamt für Zivillu
 748.127.1
 
 Betriebsregeln I
+
+4.15.2
+
+Der Flugbetriebsunternehmer hat alle erforderlichen Massnahmen zu
+treffen, die nötig sind, um einen der Art der Tätigkeit entsprechenden
+Schutz der Gesundheit und der Sicherheit der Besatzungsmitglieder zu
+gewährleisten. Zu diesem Zweck stellt der Flugbetriebsunternehmer den
+Besatzungsmitgliedern jederzeit angemessene Schutz- und Präventionsvorkehrungen oder -einrichtungen zur Verfügung.
 
 4.15.3
 
@@ -1628,7 +1648,7 @@ Arbeit im Flugbetriebsunternehmen.
 Die übrigen Untersuchungen erfolgen:
 a.
 
-für Flugbesatzungsmitglieder: nach den im JAR-FCL-3-Reglement13 vorgeschriebenen Abständen;
+für Flugbesatzungsmitglieder: nach den im JAR-FCL-3-Reglement14 vorgeschriebenen Abständen;
 
 b.
 
@@ -1655,7 +1675,7 @@ Ein Flug darf nur durchgeführt werden, wenn sichergestellt ist, dass die
 im AFM und den dazugehörigen Unterlagen enthaltenen Flugleistungsund Betriebsgrenzen und die in den Luftfahrt-Handbüchern (AIP) veröffentlichten Verfahren unter den gegebenen Flugbedingungen eingehalten
 werden können.
 
-13
+14
 
 Joint Aviation Requirements, Flight Crew Licensing Medical. JAR-FCL-3 kann auf der
 Homepage der Joint Aviation Authorities
@@ -1757,7 +1777,9 @@ wenigstens einer leicht zugänglichen, für die erste Hilfe zweckmässigen und d
 
 c.
 
-wenigstens einem tragbaren, leicht zugänglichen und den Verhältnissen angepassten Feuerlöscher im Führerraum und in jedem von diesem getrennten Fluggastabteil; die Feuerlöscher dürfen bei ihrer Verwendung die Luft im Luftfahrzeug nicht in
+wenigstens einem tragbaren, leicht zugänglichen und den Verhältnissen angepassten Feuerlöscher im Führerraum und in
+jedem von diesem getrennten Fluggastabteil; die Feuerlöscher
+dürfen bei ihrer Verwendung die Luft im Luftfahrzeug nicht in
 gefährlicher Weise verunreinigen;
 
 d.
@@ -1792,7 +1814,7 @@ Luftfahrt
 
 Bordpapiere
 Zusätzlich zu den in Artikel 22 der Verordnung vom 18. September
-199514 über die Lufttüchtigkeit von Luftfahrzeugen (VLL) vorgeschriebenen Bordpapieren sind folgende Unterlagen an Bord mitzuführen:
+199515 über die Lufttüchtigkeit von Luftfahrzeugen (VLL) vorgeschriebenen Bordpapieren sind folgende Unterlagen an Bord mitzuführen:
 
 6.2.3
 
@@ -1859,7 +1881,7 @@ Notrutschen und ähnliche Vorrichtungen
 Luftfahrzeuge, bei denen sich die Schwelle der Ausgänge mehr als 2 m
 über Boden befinden, müssen mit Notrutschen oder gleichwertigen Vorrichtungen ausgerüstet sein.
 
-14
+15
 
 28
 
@@ -2013,6 +2035,10 @@ b.
 
 einem künstlichen Horizont;
 
+748.127.1
+
+Betriebsregeln I
+
 c.
 
 einem Kurskreisel oder gleichwertigen Instrument;
@@ -2020,10 +2046,6 @@ einem Kurskreisel oder gleichwertigen Instrument;
 d.
 
 einem Instrument, das anzeigt, ob die Kreiselgeräte ordnungsgemäss angetrieben werden;
-
-748.127.1
-
-Betriebsregeln I
 
 e.
 
@@ -2091,6 +2113,14 @@ c.
 zwei Landescheinwerfern oder einem Landescheinwerfer mit
 zwei voneinander unabhängigen Glühdrähten;
 
+31
+
+748.127.1
+
+6.9
+
+Luftfahrt
+
 d.
 
 einer regulierbaren Beleuchtungsanlage für alle Instrumente und
@@ -2106,22 +2136,14 @@ f.
 einer elektrischen, bordnetzunabhängigen
 Arbeitsplatz jedes Besatzungsmitgliedes;
 
-Handlampe
-
-am
-
-31
-
-748.127.1
-
-Luftfahrt
-
 g.
-
-6.9
 
 mit einem oder mehreren Zusammenstosswarnlichtern (Anticollision lights) entsprechend den anerkannten internationalen
 Normen und Empfehlungen.
+
+Handlampe
+
+am
 
 Wetterradar
 Für IFR-Flüge, auf denen Personen befördert werden, müssen Grossflugzeuge sowie Kleinflugzeuge mit Druckkabine mit einem Wetterradar
@@ -2142,6 +2164,11 @@ Flugzeuge mit Strahltriebwerken müssen mit einem Machmeter ausgerüstet sein.
 
 Ein Luftfahrzeug muss mit Übermittlungsanlagen ausgerüstet sein, die
 gestatten,
+
+7.1.2
+
+32
+
 a.
 
 eine gegenseitige Funkverbindung mit der Anflug- und Platzverkehrsleitstelle auf der vorgeschriebenen Frequenz aufrechtzuerhalten;
@@ -2160,20 +2187,16 @@ d.
 
 auf der Notfrequenz 121,5 MHz Funkverbindung aufzunehmen.
 
-7.1.2
-
 Bei Ausfall eines Teiles der Übermittlungsanlagen müssen die Bedingungen nach Ziffer 7.1.1 Buchstaben a–c eingehalten werden können.
+
+Betriebsregeln I
+
+748.127.1
 
 7.1.3
 
 Ausgenommen von den Anforderungen nach den Ziffern 7.1.1 und 7.1.2
 sind Luftfahrzeuge, die ausschliesslich für VFR-Flüge am Tage zugelassen sind.
-
-32
-
-Betriebsregeln I
-
-748.127.1
 
 7.2
 
@@ -2235,28 +2258,28 @@ Allgemeine Bestimmungen
 
 Der Flugbetriebsunternehmer ist verpflichtet, ein Unternehmen zu
 betreiben zur Führung der Aufrechterhaltung der Lufttüchtigkeit
-(CAMO) gemäss Anhang 1 Abschnitt A Unterabschnitt G der Verordnung (EG) Nr. 2042/2003 der Kommission vom 20. November 200315
+(CAMO) gemäss Anhang 1 Abschnitt A Unterabschnitt G der Verordnung (EG) Nr. 2042/2003 der Kommission vom 20. November 200316
 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und
 luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die
 Erteilung von Genehmigungen für Organisationen und Personen, die
 diese Tätigkeiten ausführen (Verordnung (EG) Nr. 2042/2003). Dabei
 gilt die jeweils aktuellste für die Schweiz anwendbare Fassung der
-EG-Verordnung.16
+EG-Verordnung.17
 
 8.1.2
 
 Im Übrigen gelten für den Unterhalt der Luftfahrzeuge und der Luftfahrzeugteile:
 a.
 
-die Verordnung vom 18. September 199517 über die Lufttüchtigkeit von Luftfahrzeugen (VLL);
+die Verordnung vom 18. September 199518 über die Lufttüchtigkeit von Luftfahrzeugen (VLL);
 
 b.
 
-die Verordnung 2 vom 19. März 200418 über LuftfahrzeugUnterhaltsbetriebe (V 2 LUb);
+die Verordnung 2 vom 19. März 200419 über LuftfahrzeugUnterhaltsbetriebe (V 2 LUb);
 
 c.
 
-die Verordnung vom 25. August 200019 über das LuftfahrzeugUnterhaltspersonal.
+die Verordnung vom 25. August 200020 über das LuftfahrzeugUnterhaltspersonal.
 
 8.2
 
@@ -2269,15 +2292,15 @@ Der Flugbetriebsunternehmer hat ein CAME zu führen.
 
 8.2.2
 
-Das CAME hat den Anforderungen nach Anhang I Abschnitt A Unterabschnitt G der Verordnung (EG) Nr. 2042/200320 zu entsprechen.
+Das CAME hat den Anforderungen nach Anhang I Abschnitt A Unterabschnitt G der Verordnung (EG) Nr. 2042/200321 zu entsprechen.
 
-15
 16
-
 17
+
 18
 19
 20
+21
 
 34
 
@@ -2349,7 +2372,7 @@ Verantwortlichkeiten an Bord
 
 9.2.2.1
 
-Für jeden Flug ist ein Pilot als Kommandant zu bezeichnen, der in Übereinstimmung mit der Verordnung vom 22. Januar 196021 über die Rechte und Pflichten des Kommandanten eines Luftfahrzeugs während der
+Für jeden Flug ist ein Pilot als Kommandant zu bezeichnen, der in Übereinstimmung mit der Verordnung vom 22. Januar 196022 über die Rechte und Pflichten des Kommandanten eines Luftfahrzeugs während der
 Flugzeit verantwortlich ist.
 
 9.2.2.2
@@ -2361,7 +2384,7 @@ befugten Piloten übertragen.
 
 Bei einer erweiterten Flugbesatzung ist der Kommandant für die Zuteilung der Arbeitsplätze zuständig.
 
-21
+22
 
 SR 748.225.1
 
@@ -2457,13 +2480,13 @@ g.
 
 drillmässiges Üben der Notverfahren;
 
-h.
-
-drillmässiges Üben der Rettungsverfahren;
-
 748.127.1
 
 Betriebsregeln I
+
+h.
+
+drillmässiges Üben der Rettungsverfahren;
 
 i.
 
@@ -2737,21 +2760,21 @@ dem Flugbetriebsunternehmer übertragen, Kontrollflüge dürfen nur
 durch Prüfpiloten abgenommen werden, die das BAZL auf Antrag des
 Flugsbetriebsunternehmers anerkannt hat.
 
-9.7.6
-
-Der Flugbetriebsunternehmer hat die Prüfungsergebnisse dem BAZL
-mitzuteilen. Die Prüfungsunterlagen sind während der Dauer des Anstellungsverhältnisses und nach dessen Auflösung noch fünf Jahre aufzubewahren oder dem BAZL zu übergeben.
-
 40
 
 748.127.1
 
 Betriebsregeln I
 
+9.7.6
+
+Der Flugbetriebsunternehmer hat die Prüfungsergebnisse dem BAZL
+mitzuteilen. Die Prüfungsunterlagen sind während der Dauer des Anstellungsverhältnisses und nach dessen Auflösung noch fünf Jahre aufzubewahren oder dem BAZL zu übergeben.
+
 9.7.7
 
 Im übrigen gelten die Bestimmungen des Reglementes vom 25. März
-197522 über die Ausweise für Flugpersonal.
+197523 über die Ausweise für Flugpersonal.
 
 9.8
 
@@ -2781,7 +2804,7 @@ Der Flugbetriebsunternehmer kann bestimmte Aufgaben der Flugbesatzung einem Flug
 Pflichten des Flugdienstberaters
 Die Pflichten des Flugdienstberaters sind im FOM zu regeln und umfassen insbesondere:
 
-22
+23
 
 a.
 
@@ -2800,15 +2823,6 @@ d.
 
 Verfolgung des Flugverlaufes auf Grund der Standortmeldungen;
 
-e.
-
-Beratung des Kommandanten für die sichere Weiterführung des
-Fluges;
-
-f.
-
-in Notfällen Einleitung der im FOM festgelegten Verfahren.
-
 SR 748.222.1
 
 41
@@ -2819,6 +2833,15 @@ SR 748.222.1
 11.1
 
 Luftfahrt
+
+e.
+
+Beratung des Kommandanten für die sichere Weiterführung des
+Fluges;
+
+f.
+
+in Notfällen Einleitung der im FOM festgelegten Verfahren.
 
 Handbücher und Verzeichnisse
 Flugbetriebshandbuch (FOM)
@@ -2897,15 +2920,15 @@ q.
 
 die Vorschriften über die Beladung der Luftfahrzeuge;
 
+748.127.1
+
+Betriebsregeln I
+
 r.
 
 die Sicherheitsvorschriften für die Betankung der Luftfahrzeuge
 während des Ein- und Aussteigens von Fluggästen sowie mit
 Fluggästen an Bord;
-
-748.127.1
-
-Betriebsregeln I
 
 s.
 
@@ -2927,7 +2950,7 @@ Der Flugbetriebsunternehmer hat ein CAME zu führen.
 
 11.2.2
 
-Das CAME hat den Anforderungen nach Anhang I Abschnitt A Unterabschnitt G der Verordnung (EG) Nr. 2042/200323 zu entsprechen.
+Das CAME hat den Anforderungen nach Anhang I Abschnitt A Unterabschnitt G der Verordnung (EG) Nr. 2042/200324 zu entsprechen.
 
 11.3
 
@@ -2952,6 +2975,16 @@ Allgemeines
 
 Das BAZL kann für jedes Luftfahrzeugmuster Anzahl und Aufgabenverteilung der Kabinenbesatzungsmitglieder festlegen.
 
+24
+
+ABl. L 315 vom 28.11.2003, S.1; die Verordnung kann beim Bundesamt für Zivilluftfahrt, 3003 Bern, bezogen werden (www.aviation.admin.ch).
+
+43
+
+748.127.1
+
+Luftfahrt
+
 12.1.2
 
 Stellen die Betriebsbedingungen besondere Anforderungen an die Kabinenbesatzung, so muss diese den Umständen entsprechend erweitert
@@ -2961,16 +2994,6 @@ werden. Die Erweiterung ist im FOM zu regeln.
 
 Der Flugbetriebsunternehmer hat im FOM die Mindestanforderungen an
 die Mitglieder der Kabinenbesatzung festzulegen.
-
-23
-
-ABl. L 315 vom 28.11.2003, S.1; die Verordnung kann beim Bundesamt für Zivilluftfahrt, 3003 Bern, bezogen werden (www.aviation.admin.ch).
-
-43
-
-748.127.1
-
-Luftfahrt
 
 12.1.4
 
@@ -3035,6 +3058,10 @@ b.
 drillmässige Handhabung der Not- und Rettungseinrichtungen an
 Bord;
 
+748.127.1
+
+Betriebsregeln I
+
 c.
 
 Verwendung des Sanitätsmaterials;
@@ -3047,10 +3074,6 @@ e.
 
 Betreuung der Fluggäste in Luftfahrzeugen ohne Druckkabine in
 Höhen von 10 000 ft und mehr;
-
-748.127.1
-
-Betriebsregeln I
 
 f.
 
@@ -3114,6 +3137,12 @@ Betrieb und das Betriebsreglement den Bestimmungen dieser Verordnung anzupassen 
 Bis zur Genehmigung des angepassten Betriebsreglementes bleibt das
 bestehende anwendbar.
 
+45
+
+748.127.1
+
+Luftfahrt
+
 13.2
 
 Schlussbestimmung zur Änderung vom 20. Juli 2007
@@ -3122,12 +3151,6 @@ Schlussbestimmung zur Änderung vom 20. Juli 2007
 
 Die Flugbetriebsunternehmer haben bis zum 31. Dezember 2007 ihren
 Betrieb der Änderung vom 1. August 2007 dieser Verordnung anzupassen.
-
-45
-
-748.127.1
-
-Luftfahrt
 
 13.2.2
 
@@ -3139,19 +3162,19 @@ Sie haben die angepassten Betriebsreglemente dem BAZL bis zum
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1974 in Kraft.
 
-Schlussbestimmung der Änderung vom 10. November 197524
+Schlussbestimmung der Änderung vom 10. November 197525
 Das BAZL setzt jedem Flugbetriebsunternehmer eine Frist, in der er den
 Betrieb und das Betriebsreglement dieser Änderung der Verordnung
 anzupassen hat. Bis zur Genehmigung des angepassten Betriebsreglementes bleibt das bestehende anwendbar.
 
-Schlussbestimmung der Änderung vom 23. Juni 199225
+Schlussbestimmung der Änderung vom 23. Juni 199226
 Die Betriebsreglemente müssen spätestens bis zum 31. Dezember 1992
 der Änderung angepasst und dem BAZL zur Genehmigung vorgelegt
 werden. Bis zur Genehmigung des angepassten Betriebsreglementes
 bleibt das bisherige anwendbar.
 
-24
 25
+26
 
 46
 
