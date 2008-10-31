@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114223/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/114226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
@@ -769,8 +769,8 @@ Art. 74
 Recours
 1
 Les décisions des autorités chargées de l'application de la présente loi sont notifiées par écrit aux personnes concernées.
-Elles sont motivées et indiquent les voies de droit, en particulier l'autorité de recours et le délai de recours, qui est fixé à 30
-jours dès la notification.
+Elles sont motivées et indiquent les voies de droit, en particulier l'autorité de recours et le délai de recours, qui est fixé
+à 30 jours dès la notification.
 2
 
 Le SPAS est l'autorité de recours de première instance contre les décisions prises en matière de RI par les CSR, les CSI,
@@ -1049,6 +1049,33 @@ En vigueur le
 Etat
 Modification
 
+historique article
+
+850.051-05
+
+modif. en
+
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Actes liés
+Art.
+74
+74
+
+Alinéa(s)
+1
+2
+
+En vigueur le
+Inconnue
+Inconnue
+
+Etat
+Abrogation
+Modification
+
+historique article
 historique article
 
 Tableau des commentaires (LASV)
