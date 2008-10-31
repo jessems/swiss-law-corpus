@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20080101-de-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20081101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 1. Januar 2008)
+vom 7. Dezember 1998 (Stand am 1. November 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3 und
@@ -1178,9 +1178,8 @@ Zuletzt geändert durch die Verordnung Nr. 634/2006
 
 43
 
-Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2005 (AS 2005 5203). Bereinigt
-gemäss Anhang 4 Ziff. II 14 der V vom 28. Juni 2006 (AS 2006 2995) und Ziff. I des
-BLW vom 26. Okt. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 127).
+Fassung gemäss Ziff. I der V des BLW vom 7. Okt. 2008, in Kraft seit 1. Nov. 2008
+(AS 2008 4789).
 
 17
 
@@ -1199,6 +1198,8 @@ Verordnung (EG) Nr. 634/2006 der Kommission
 vom 25. April 2006 zur Festlegung der Vermarktungsnorm
 für Kopfkohl und zur Änderung der Verordnung (EWG)
 Nr. 1591/87 (Abl. L 112 26.04.06 S. 3)
+Zuletzt geändert durch die Verordnung Nr. 782/2007
+(ABl. L 174 04.07.07 S. 7)
 
 0705.1111/1999 und
 0705.2910/2929
@@ -1250,15 +1251,6 @@ für Bohnen/Fisolen (ABl. L 129 11.05.01 S. 4).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-0709.1010/1019
-
-Verordnung (EG) Nr. 1466/2003 der Kommission
-vom 19. August 2003 zur Festlegung der Vermarktungsnorm
-für Artischocken und zur Änderung der Verordnung (EG)
-Nr. 963/98 (ABl. L 210 20.08.03 S. 6).
-Zuletzt geändert durch die Verordnung Nr. 907/2004
-(ABl. L 163 30.04.04 S. 50)
-
 18
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
@@ -1269,6 +1261,15 @@ Marktordnung
 Tarifnummer
 
 EG-Normen im Bereich frisches Gemüse und frisches Obst
+
+0709.1010/1019
+
+Verordnung (EG) Nr. 1466/2003 der Kommission
+vom 19. August 2003 zur Festlegung der Vermarktungsnorm
+für Artischocken und zur Änderung der Verordnung (EG)
+Nr. 963/98 (ABl. L 210 20.08.03 S. 6).
+Zuletzt geändert durch die Verordnung Nr. 1212/2007
+(ABl. L 274 18.10.07 S. 7)
 
 0709.2010/2090
 
@@ -1325,14 +1326,6 @@ für Walnüsse in der Schale (ABl. L 26 27.01.01 S. 24).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-0804.4000
-
-Verordnung (EG) Nr. 831/97 der Kommission
-vom 7. Mai 1997 zur Festsetzung der Vermarktungsnormen
-für Avocados (ABl. L 119 08.05.97 S. 13).
-Zuletzt geändert durch die Verordnung Nr. 387/2005
-(ABl. L 62 09.03.05 S. 5)
-
 19
 
 916.121.10
@@ -1343,6 +1336,14 @@ Marktordnung
 Tarifnummer
 
 EG-Normen im Bereich frisches Gemüse und frisches Obst
+
+0804.4000
+
+Verordnung (EG) Nr. 831/97 der Kommission
+vom 7. Mai 1997 zur Festsetzung der Vermarktungsnormen
+für Avocados (ABl. L 119 08.05.97 S. 13).
+Zuletzt geändert durch die Verordnung Nr. 387/2005
+(ABl. L 62 09.03.05 S. 5)
 
 0806.1011/1012
 
@@ -1372,8 +1373,8 @@ Zuletzt geändert durch die Verordnung Nr. 1016/2006
 Verordnung (EG) Nr. 85/2004 der Kommission vom
 15. Januar 2004 zur Festlegung der Vermarktungsnorm
 für Äpfel (ABl. L 13 20.01.04 S. 3).
-Zuletzt geändert durch die Verordnung Nr. 1238/2005
-(ABl. L 200 30.07.05 S. 22)
+Zuletzt geändert durch die Verordnung Nr. 460/2008
+(ABl. L 138 28.05.08 S. 3)
 
 0808.2021/2039
 
@@ -1399,6 +1400,17 @@ für Kirschen (ABl. L 36 07.02.04 S. 6).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
+20
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
+
+Marktordnung
+Tarifnummer
+
+EG-Normen im Bereich frisches Gemüse und frisches Obst
+
 0809.3010/3020
 
 Verordnung (EG) Nr. 1861/2004 der Kommission vom
@@ -1412,17 +1424,6 @@ Verordnung (EG) Nr. 1168/1999 der Kommission vom
 für Pflaumen (ABl. L 141 04.06.99 S. 5).
 Zuletzt geändert durch die Verordnung Nr. 379/2005
 (ABl. L 59 05.03.05 S. 16)
-
-20
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-916.121.10
-
-Marktordnung
-Tarifnummer
-
-EG-Normen im Bereich frisches Gemüse und frisches Obst
 
 0810.1010/1019
 
@@ -1438,13 +1439,6 @@ Zuletzt geändert durch die Verordnung Nr. 907/2004
 Verordnung (EG) Nr. 1673/2004 der Kommission vom
 24. September 2004 zur Festlegung der Vermarktungsnorm
 für Kiwis (ABl. L 300 25.09.04 S. 5)
-
-Alle oben erwähnten
-Nummern
-
-Verordnung (EG) Nr. 48/2003 der Kommission vom
-10. Januar 2003 mit Regeln für Mischungen von frischem
-Obst und Gemüse unterschiedlicher Arten in einer Verkaufsverpackung (ABl. L 7 11.01.03 S. 65)
 
 21
 

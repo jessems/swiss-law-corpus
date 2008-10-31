@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20080101-fr-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20081101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 1er janvier 2008)
+du 7 décembre 1998 (Etat le 1er novembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, 177, 180, al. 3, 181, al. 3, et 185, al. 3, de la loi
@@ -273,12 +273,12 @@ d’expédition prévue.
 
 RS 916.121.100
 RS 631.01
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6265).
 Introduit par le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
 depuis le 1er mai 2007 (RS 631.01).
 RS 631.01
-Abrogé par le ch. I de l'O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6265).
+Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6265).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 936).
 
@@ -415,7 +415,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 936).
 Abrogé par le ch. I de l’O du 23 juin 2004, avec effet au 1er nov. 2004 (RO 2004 3443).
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6265).
 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004
 (RO 2004 3443).
@@ -446,6 +446,7 @@ Art. 16
 Attribution des parts des contingents tarifaires nos 20 et 21
 
 1 L’office répartit les contingents tarifaires nos 20 et 21 selon la procédure de la mise
+
 aux enchères.
 2 Il
 
@@ -1206,8 +1207,8 @@ Modifié en dernier lieu par le règlement no 634/2006
 
 16
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 26 oct. 2006, en vigueur depuis le
-1er fév. 2007 (RO 2007 127).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 7 oct. 2008, en vigueur depuis le
+1er nov. 2008 (RO 2008 4789).
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
@@ -1224,6 +1225,8 @@ Règlement (CE) no 634/2006 de la Commission du
 25 avril 2006 fixant la norme de commercialisation applicable
 aux choux pommés et modifiant le règlement (CEE)
 no 1591/87 (JO L 112 26.04.06 p. 3)
+Modifié en dernier lieu par le règlement no 782/2007
+(JO L 174 04.07.07 p. 7)
 
 0705.1111/1999 et
 0705.2910/2929
@@ -1275,15 +1278,6 @@ les haricots (JO L 129 11.05.01 p. 4).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
-0709.1010/1019
-
-Règlement (CE) no 1466/2003 de la Commission du
-19 août 2003 fixant la norme de commercialisation
-applicable aux artichauts et modifiant le règlement (CE)
-no 963/98 (JO L 210 20.08.03 p. 6).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
-
 17
 
 916.121.10
@@ -1294,6 +1288,15 @@ Organisation de marché
 No du tarif
 
 Normes communautaires concernant les légumes frais et les fruits frais
+
+0709.1010/1019
+
+Règlement (CE) no 1466/2003 de la Commission du
+19 août 2003 fixant la norme de commercialisation
+applicable aux artichauts et modifiant le règlement (CE)
+no 963/98 (JO L 210 20.08.03 p. 6).
+Modifié en dernier lieu par le règlement no 1212/2007
+(JO L 274 18.10.07 p. 7)
 
 0709.2010/2090
 
@@ -1344,6 +1347,17 @@ applicable aux noisettes en coques (JO L 187 16.07.02 p. 14).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
+18
+
+Importation et exportation de légumes, de fruits et de plantes horticoles
+
+916.121.10
+
+Organisation de marché
+No du tarif
+
+Normes communautaires concernant les légumes frais et les fruits frais
+
 0802.3190
 
 Règlement (CE) no 175/2001 de la Commission du
@@ -1360,17 +1374,6 @@ fixant des normes de commercialisation applicables aux
 avocats (JO L 119 08.05.97 p. 13).
 Modifié en dernier lieu par le règlement no 387/2005
 (JO L 62 09.03.05 p. 5)
-
-18
-
-Importation et exportation de légumes, de fruits et de plantes horticoles
-
-916.121.10
-
-Organisation de marché
-No du tarif
-
-Normes communautaires concernant les légumes frais et les fruits frais
 
 0806.1011/1012
 
@@ -1400,8 +1403,8 @@ Modifié en dernier lieu par le règlement no 1016/2006
 Règlement (CE) no 85/2004 de la Commission du
 15 janvier 2004 fixant la norme de commercialisation
 applicable aux pommes (JO L 13 20.01.04 p. 3).
-Modifié en dernier lieu par le règlement no 1238/2005
-(JO L 200 30.07.05 p. 22)
+Modifié en dernier lieu par le règlement no 460/2008
+(JO L 138 28.05.08 p. 3)
 
 0808.2021/2039
 
@@ -1419,6 +1422,17 @@ aux abricots (JO L 103 28.04.00 p. 22).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
+19
+
+916.121.10
+
+Agriculture
+
+Organisation de marché
+No du tarif
+
+Normes communautaires concernant les légumes frais et les fruits frais
+
 0809.2010/2019
 
 Règlement (CE) no 214/2004 de la Commission du
@@ -1433,17 +1447,6 @@ Règlement (CE) no 1861/2004 de la Commission du
 26 octobre 2004 fixant la norme de commercialisation
 applicable aux pêches et aux nectarines
 (JO L 325 28.10.04 p. 10)
-
-19
-
-916.121.10
-
-Agriculture
-
-Organisation de marché
-No du tarif
-
-Normes communautaires concernant les légumes frais et les fruits frais
 
 0809.4012/4094
 
@@ -1467,12 +1470,6 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CE) no 1673/2004 de la Commission du
 24 septembre 2004 fixant la norme de commercialisation
 applicable aux kiwis (JO L 300 25.09.04 p. 5)
-
-Tous les précédents Règlement (CE) no 48/2003 de la Commission du
-numéros
-10 janvier 2003 fixant les règles applicables aux mélanges de
-fruits et légumes frais de différentes espèces dans un même
-emballage de vente (JO L 7 11.01.03 p. 65)
 
 20
 
