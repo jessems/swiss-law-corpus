@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104714/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/104721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -657,7 +657,8 @@ schlammförmige Sonderabfälle
 
 Abwasserreinigungsanlagen für
 eine Kapazität von mehr als 20
-000 Einwohnergleichwerten
+000 Einwohnerwerten [Fassung
+vom 27. 8. 2008]
 
 5
 
@@ -674,18 +675,13 @@ als 15 Scheiben
 
 Sport, Tourismus und Freizeit
 
+Baubewilligungsbehörde
+
 60.2
 
 Pistenanlagen für
 motorsportliche
 Veranstaltungen
-
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
-
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
 
 60.3
 
@@ -772,16 +768,10 @@ Lagerkapazität von mehr als
 Sprengstoff- und
 Munitionsfabriken
 
-70.9
+Baubewilligungsverfahren
+(Baugesetz, BSG 721.0)
 
-Schlächtereien und
-fleischverarbeitende Betriebe
-mit einer Produktionskapazität
-von mehr als 5000 t im Jahr
-
-70.10
-
-Zementfabriken
+Baubewilligungsbehörde
 
 Baubewilligungsverfahren
 (Baugesetz, BSG 721.0)
@@ -797,6 +787,17 @@ Anlagegenehmigungsverfahren
 (Gesetz über die Arbeit,
 Betriebe und Anlagen, BSG
 832.01)
+
+70.9
+
+Schlächtereien und
+fleischverarbeitende Betriebe
+mit einer Produktionskapazität
+von mehr als 5000 t im Jahr
+
+70.10
+
+Zementfabriken
 
 70.11
 
@@ -877,8 +878,6 @@ vom 4. 7.
 vom 4. 7.
 2001]
 
-80.3
-
 Generelle
 Volkswirtschaftsdirektion
 Waldzusammenlegungsprojekte Ein- oder zweistufiges
@@ -896,6 +895,9 @@ Genehmigung des
 Unternehmens
 2. Stufe:
 Genehmigung des Bauprojekts
+
+80.3
+
 Kies- und Sandgruben,
 Steinbrüche und andere nicht
 der Energiegewinnung
@@ -914,6 +916,14 @@ Baubewilligungsbehörde
 Anlagen für die Haltung
 landwirtschaftlicher Nutztiere
 mit mehr als
+
+Baubewilligungsverfahren
+(Baugesetz, BSG 721.0)
+
+Baubewilligungsbehörde
+
+Baubewilligungsbehörde
+
 –
 
 125 Plätzen für
@@ -950,13 +960,6 @@ Mastpoulets oder
 
 1500 Plätzen für
 Masttruten
-
-Baubewilligungsverfahren
-(Baugesetz, BSG 721.0)
-
-Baubewilligungsbehörde
-
-Baubewilligungsbehörde
 
 80.5
 
@@ -1018,15 +1021,15 @@ am 4. 7.
 2001]
 
 Anhang II
+
+Baubewilligungsbehörde
+
 16.5.1990 V
 1990/274, in Kraft am 1. 9. 1990
 Änderungen
 24.3.1993 V
 GS 1993/254, in Kraft am 1. 1. 1993
 19.5.1993 V
-
-Baubewilligungsbehörde
-
 über die Arbeit, Betriebe und Anlagen, GS 1993/363 (Art. 7), in Kraft am 1. 7. 1993
 22.2.1995 V
 über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
@@ -1046,3 +1049,5 @@ BAG 04–26, in Kraft am 1. 7. 2004
 26.10.2005 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
 Kraft am 1. 1. 2006
+27.8.2008 V
+Kantonale Gewässerschutzverordnung, BAG 08–95 (II.), in Kraft am 1. 11. 2008
