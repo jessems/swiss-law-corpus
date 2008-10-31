@@ -1,108 +1,157 @@
 ---
 jurisdiction: "FR"
 number: "340.42"
-title: "Reglement betreffend das Amt für Bewährungshilfe"
+title: "Verordnung über das Amt für Bewährungshilfe"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28813/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/28816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6100"
 format: "pdf"
 ---
 
 340.42
-Règlement
-du 10 décembre 1973
+Ordonnance
+du 6 octobre 2008
 
 concernant le Service de probation
 
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 38, 41 à 45, 47 et 379 du code pénal du 21 décembre 1937 ;
-Vu les articles 31 et 32 du code pénal militaire du 13 juin 1927 ;
-Vu l’article 35 de la loi du 7 février 1940 d’application du code pénal ;
-Vu la loi du 13 mai 1942 sur l’internement administratif d’individus
-compromettant la santé ou la sécurité publiques ;
-Vu la loi du 17 juillet 1951 sur l’assistance ;
-Sur la proposition de la Direction de la justice, des communes et des
-paroisses,
+Vu les articles 93 à 95 et 376 du code pénal suisse (CP) ;
+Vu l’article 2 de la loi du 6 octobre 2006 d’application du code pénal
+(LACP) ;
+Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-1 Le Service de probation est institué en application des dispositions du
-code pénal, en particulier des articles 93, 95 et 376.
-2 Il est composé, au minimum, d’un chef et d’un adjoint.
-3 Il est subordonné à la Direction de la sécurité et de la justice et exerce ses
-attributions sous réserve des pouvoirs du juge d’instruction et du préfet.
-4…
+Objet
+La présente ordonnance précise les tâches confiées au Service de probation
+(ci-après : le Service) en application du droit fédéral et du droit cantonal.
 Art. 2
-1 Le Service de probation a notamment pour mission, pour les condamnés
-dans le canton de Fribourg :
-a) …
-b) de donner à ceux qui y sont obligatoirement soumis une assistance
-morale et matérielle et de leur procurer principalement gîte et travail
-après avoir au besoin préparé leur libération ;
+Tâches générales
+1 Le Service exerce, en matière de probation, toutes les tâches prévues par
+le droit fédéral et le droit cantonal. En particulier :
+a) il garantit l’application de l’assistance de probation et des règles de
+conduite (cf. art. 44 et 94 CP) ordonnées par les autorités judiciaires et
+le Service de l’application des sanctions pénales et des prisons ;
+b) il assure le suivi psychosocial et éducatif des personnes en détention
+avant jugement, détenues ou sous mandat de justice selon le principe de
+l’assistance continue (art. 3) ;
+c) il assure le service social des prisons du canton et collabore avec le
+service social des Etablissements de Bellechasse ;
+d) il fait rapport aux juges et au Service de l’application des sanctions
+pénales et des prisons dans les cas prévus par le droit fédéral (rapport
+social) (cf. art. 93 al. 3 et 95 CP) ;
+e) il apporte, dans la mesure du possible, un soutien aux proches des
+personnes détenues.
+2 Il organise et supervise l’exécution des peines de travail d’intérêt général,
+conformément à la législation spéciale.
 1
 
-Service de probation – R
+Service de probation – O
 
 340.42
 
-c) d’assurer, en accord avec eux, la même assistance à ceux qui sont
-libérés définitivement ;
-d) d’organiser et de superviser l’exécution des peines sous forme de
-travail d’intérêt général, conformément à la législation spéciale.
-2 Il collabore avec les services de probation des autres cantons.
-3 Le Service de probation collabore avec d’autres services cantonaux, tels
-que le Service de l’action sociale, le Service de l’enfance et de la jeunesse,
-le Service public de l’emploi et le Service psycho-social.
-4 Le chef de service et son adjoint sont autorisés à accepter la tutelle des
-condamnés.
-Art. 3
-…
-Art. 4
-1 Sous réserve des attributions du Service psycho-social, le Service de
-probation est chargé du service social des prisons.
-2 Il prend contact aussi vite que possible avec les condamnés.
-3 Pendant la durée de l’exécution de la peine, le Service de probation est en
-rapport avec le condamné et ses proches.
-Art. 5
-1 L’autorité d’exécution des peines avise le Service de probation des cas
+3 Il autorise et encadre les visiteurs des personnes détenues, conformément
 
-d’incarcération lorsque celle-ci peut faire notablement obstacle à l’activité
-professionnelle.
-2 Dès qu’un jugement ordonnant un patronage est devenu exécutoire, un
-double en est envoyé par le greffe du tribunal au Service de probation. Sur
-requête, le greffe confie à celui-ci, pour quelques jours, le dossier
-judiciaire.
-Art. 6
-Sous réserve de cas particuliers, le chef de service et son adjoint ont libre
-accès aux Etablissements de Bellechasse et aux prisons pour s’entretenir en
-l’absence de tiers avec les condamnés.
-Art. 7
-1 En cas de détention préventive, l’autorité d’instruction avise le Service de
-probation si elle l’estime opportun.
+à la législation spéciale.
+Pour l’exécution de ses tâches, il collabore avec d’autres organes et
+spécialistes, essentiellement avec les autorités judiciaires, le Service de
+l’application des sanctions pénales et des prisons, les établissements
+d’exécution ainsi qu’avec les autorités de probation des autres cantons.
+4
+
+Art. 3
+
+Assistance continue
+
+1 L’assistance continue a pour but d’assurer une cohérence et une continuité
+
+à long terme dans le suivi psychosocial de la personne lors de toutes les
+phases de la procédure pénale. Elle consiste à fournir un accompagnement
+personnalisé et à dégager des axes de travail et des objectifs d’intervention,
+lesquels doivent être fixés en tenant compte des problèmes spécifiques de la
+personne.
+2 L’assistance continue se déroule, pendant la détention avant jugement, en
+accord avec l’autorité qui dirige la procédure et, pendant l’exécution des
+peines et mesures, en collaboration avec le Service de l’application des
+sanctions pénales et des prisons et l’établissement d’exécution.
+3 Le Service assure la gestion financière des personnes en régime de
+détention avant jugement, de travail externe et de travail et de logement
+externes.
+4 Il participe à l’élaboration du plan d’exécution de la sanction.
+Art. 4
+
+Assistance matérielle
+
+1 L’assistance matérielle des personnes en détention ou sous assistance de
+
+probation est régie par la législation sur l’aide sociale (cf. art. 96 CP).
+2 Toutefois, au besoin, le Service fournit aux personnes en détention ou
+
+sous assistance de probation une aide matérielle ponctuelle, en espèces
+(aide financière immédiate) ou en nature (p. ex. mise à leur disposition d’un
+garde-meuble).
+Art. 5
+
+Informations
+
+1 Le Service informe la justice de paix compétente lorsque la situation de la
+
+personne détenue ou libérée exige qu’une mesure de surveillance soit prise
+en application de l’article 371 du code civil suisse.
+2 Le Service collabore, dans son domaine d’activité, à l’information
+générale du public, des instances spécialisées, des lieux de formation et
+d’autres organisations concernées.
+3 Il participe à la réflexion sur la politique pénitentiaire et contribue au
+développement de celle-ci.
 2
 
-Service de probation – R
+Service de probation – O
+
+Art. 6
 
 340.42
 
-2 Le Service de probation exerce ses attributions moyennant l’autorisation
+Communication de données
 
-de cette autorité.
+1 Lorsque les personnes détenues sont soumises à l’assistance de probation
 
+ou à des règles de conduite, les autorités judiciaires communiquent au
+Service une copie des jugements (dispositifs écrits, jugements rédigés
+entrés en force, ordonnances pénales entrées en force) ainsi que des
+expertises psychiatriques contenues dans le dossier judiciaire.
+2 Le greffe du tribunal met à la disposition du Service, sur demande, tout ou
+partie du dossier judiciaire.
+3 Le Service de l’application des sanctions pénales et des prisons informe
+sans tarder le Service de probation de la libération prochaine des personnes
+détenues pour lesquelles un mandat de probation est prévu.
+Art. 7
+
+Accès aux établissements de détention
+
+1
+
+Les collaborateurs et collaboratrices du Service ont libre accès aux
+Etablissements de Bellechasse et aux prisons pour s’entretenir, en l’absence
+de tiers, avec les personnes condamnées.
+2 Ces entretiens ont lieu conformément aux dispositions applicables à
+l’établissement de détention.
 Art. 8
-Sont abrogées les dispositions contraires au présent règlement ou faisant
-double emploi avec lui, notamment :
-a) le règlement du 28 novembre 1941 concernant le patronage des détenus
-libérés ;
-b) l’arrêté du 24 janvier 1967 modifiant la dénomination du patronage des
-détenus libérés ;
-c) l’arrêté du 20 janvier 1953 concernant les principes pour la
-collaboration des organisations de patronage des détenus libérés entre
-elles.
+Modification
+L’ordonnance du 12 mars 2002 fixant les attributions des Directions du
+Conseil d’Etat et de la Chancellerie d’Etat (OADir) (RSF 122.0.12) est
+modifiée comme il suit :
+…
 Art. 9
-Le présent règlement entre en vigueur le 1er janvier 1974. Il sera publié
-dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en
-livrets.
+
+Abrogation
+
+Le règlement du 10 décembre 1973 concernant le Service de probation
+(RSF 340.42) est abrogé.
+Art. 10
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er novembre 2008.
 
 3
