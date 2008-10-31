@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/100151/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/100183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.02.2008 (en vigueur)
+Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.11.2008 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -61,8 +61,8 @@ Secrétariat (Art. 6 LEmp)
 Le secrétariat de la Commission est assuré par le SDE. Il effectue notamment les tâches suivantes :
 – organiser les séances;
 – réceptionner les propositions de sujets à discuter et préparer un ordre du jour;
-– adresser une convocation, contenant l'ordre du jour, aux membres de la Commission, au minimum deux semaines à
-l'avance;
+– adresser une convocation, contenant l'ordre du jour, aux membres de la Commission, au minimum deux
+semaines à l'avance;
 – tenir les procès-verbaux des séances.
 Art. 4
 Assistance et participation de tiers (Art. 6 LEmp)
@@ -79,9 +79,59 @@ Secret de fonction (Art. 6 LEmp)
 Les membres de la Commission, de même que les tiers mandatés et/ou les personnes invitées aux séances, sont soumis au
 secret de fonction.
 
+Chapitre III
+
+Base de données informatique 4
+
+Art. 5a
+Constitution de la base de données (Art. 7a LEmp) 4
+1
+Le système d'information géré par le SDE consiste en une base de données d'entreprises et en un gestionnaire d'activités,
+en particulier dans les domaines suivants :
+a.
+b.
+c.
+d.
+
+protection des travailleurs ;
+mesures d'accompagnement à la libre circulation des personnes ;
+lutte contre le travail au noir ;
+procédure en cas de licenciements collectifs.
+
 822.11.1
 
 R.d'applic. Lemp
+
+Art. 5b
+Contenu de la base de données (Art. 7a LEmp) 4
+1
+Le système contient les informations suivantes :
+a.
+b.
+
+c.
+
+les données concernant l'identification de l'entreprise, notamment son numéro, son nom, sa raison sociale
+ou son enseigne, son adresse, sa forme juridique, son activité économique, sa taille ;
+pour chaque domaine cité à l'article 5a du présent règlement, toutes les informations concernant les
+activités suivantes :
+– contrôles,
+– autorisations,
+– gestion des infractions,
+– gestion du contentieux,
+– gestion de la procédure en cas de licenciements collectifs ;
+les facturations, documents et relevés statistiques relatifs aux entreprises et activités mentionnées sous
+lettres a et b.
+
+Art. 5c
+Utilisation de la base de données (Art. 7a LEmp) 4
+1
+Les données collectées et traitées ne peuvent être utilisées à aucunes autres fins que celles découlant directement de
+l'exécution des tâches relevant des domaines cités à l'article 5a du présent règlement, lettres a à d.
+2
+
+Les personnes qui sont chargées de l'exécution de ces tâches ou qui y participent, de quelque manière que ce soit, sont
+formellement tenues de garder le secret à l'égard des tiers sur les faits qu'elles apprennent dans l'exercice de leur fonction.
 
 TITRE II
 
@@ -150,7 +200,11 @@ Organisation (Art. 17 LEmp)
 1
 La commission se réunit au minimum une fois par an. Elle peut se réunir plus souvent ou en urgence à la demande de
 quatre de ses membres ou de son président.
+
+Protection des travailleurs
 2
+
+822.11.1
 
 Le chef de chaque ORP, ou son remplaçant, assiste aux séances de la commission.
 
@@ -173,7 +227,7 @@ Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI 
 
 Chapitre II
 
-Revenu d'insertion (ci-après : RI) - Mesures cantonales d'insertion professionnelle
+Revenu d'insertion (ci-après : RI) - Insertion professionnelle 4
 
 SECTION I
 
@@ -188,24 +242,49 @@ LACI A.
 
 La loi sur l'action sociale vaudoise (LASV) Bdétermine les conditions auxquelles le revenu d'insertion (ci-après : RI) peut
 être octroyé.
-
-Protection des travailleurs
-
-822.11.1
-
 Art. 12
 Collaboration SPAS-SDE (Art. 22 LEmp)
 1
 Le Service de prévoyance et d'aide sociales (ci-après : SPAS) et le SDE instituent un Comité de direction compétent, en
 particulier, pour :
-a. définir les modalités de collaboration, en particulier les échanges de données, entre le SPAS et le SDE, et entre les ORP
-et les autorités d'application et édicter les directives y relatives;
+a. définir les modalités de collaboration, en particulier les échanges de données, entre le SPAS et le SDE, et entre
+les ORP et les autorités d'application et édicter les directives y relatives;
 b. assurer la coordination des mesures d'insertion sociale et professionnelle;
 c. soutenir et coordonner la formation commune aux assistants sociaux et aux conseillers en personnel.
 2
 
 Le Comité de direction est composé de représentants des deux services. Les chefs du SPAS et du SDE décident de la
 composition et définissent les modalités de fonctionnement et de décision du Comité de direction.
+
+SECTION IBIS
+
+DEVOIRS DES BÉNÉFICIAIRES RI SUIVIS PAR L'ORP ET SANCTIONS 4
+
+Art. 12a
+Emploi convenable (Art. 23a LEmp) 4
+1
+La notion de travail convenable figurant à l'article 16 LACI Aest applicable aux bénéficiaires du RI, à l'exception de
+l'alinéa 2, lettre i.
+Art. 12b
+Manquements et réduction des prestations (Art. 23b LEmp) 4
+1
+Les prestations financières du RI sont réduites sans procédure d'avertissement préalable en cas de :
+a. rendez-vous non respecté (y compris à la séance d'information) ;
+b. absence ou insuffisance de recherches de travail ;
+c. refus, abandon ou renvoi d'une mesure d'insertion professionnelle ;
+d. refus d'un emploi convenable ;
+e. violation de l'obligation de renseigner.
+2
+Le refus d'observer d'autres instructions entraîne une diminution des prestations financières après un avertissement.
+3
+
+Le montant et la durée de la réduction, fixés en fonction du type, de la gravité et de la répétition du manquement, sont
+de 15% ou de 25% du forfait, pour une durée de 2 à 12 mois. La réduction du forfait ne touche pas la part affectée aux
+enfants à charge.
+4
+
+La décision de réduction des prestations est appliquée sans délai. L'exécution de la réduction est caduque si elle n'a pas pu
+débuter dans les 24 mois suivant la date de la décision.
 
 SECTION II
 
@@ -220,6 +299,11 @@ Chaque membre d'un couple bénéficiaire du RI peut bénéficier de mesures cant
 Les personnes ayant cessé d'exercer une activité indépendante qui ne remplissent pas les conditions d'octroi du RI et qui
 n'ont le droit ni aux indemnités de l'assurance-chômage, ni aux prestations selon l'article 59d LACI A, peuvent bénéficier
 des mesures cantonales d'insertion professionnelle.
+
+822.11.1
+
+R.d'applic. Lemp
+
 Art. 14
 Mesures cantonales d'insertion professionnelle (Art. 26 LEmp)
 1
@@ -276,35 +360,22 @@ Soutien à la prise d'activité indépendante (Art. 31 LEmp) 2
 Le soutien à la prise d'activité indépendante (ci-après : SPAI) est accordé aux demandeurs d'emploi qui souhaitent créer
 une entreprise économiquement viable qui leur permet d'accéder à une autonomie financière.
 2
-3
 
 Le SPAI est accordé pour une durée déterminée en fonction des circonstances, mais pour 6 mois au maximum.
+
+3
 
 Pendant cette période, le demandeur d'emploi est dispensé de l'obligation d'effectuer des recherches d'emploi et d'être
 disponible au placement. Cette dispense est soumise à la condition qu'il effectue toutes les démarches en vue de la
 réalisation de son projet professionnel conformément aux exigences de l'ORP.
-
-822.11.1
-
-R.d'applic. Lemp
-
 4
 
 …
 
-Art. 20 2
+Art. 21 4
 
 …
 
-Art. 21
-Allocations cantonales à l'engagement (Art. 33 LEmp)
-1
-Le contrat de travail, auquel le bénéficiaire d'une allocation cantonale à l'engagement est partie, doit prévoir des
-conditions d'emploi et de salaire conformes aux usages professionnels et locaux.
-2
-
-La subvention versée à l'employeur correspond à 18% du salaire brut lors de la première année d'engagement, à 12% la
-deuxième année et 6% la dernière année.
 Art. 22
 Emplois d'insertion (Art. 34 LEmp)
 1
@@ -329,6 +400,11 @@ Formation (Art. 34, al. 2, lettre e) LEmp)
 1
 L'emploi d'insertion peut inclure de la formation jusqu'à 40% du temps de travail. Celle-ci doit servir directement à
 l'insertion du bénéficiaire. Elle doit être en adéquation avec son projet professionnel et le poste occupé.
+
+Protection des travailleurs
+
+822.11.1
+
 Art. 25
 Salaire et durée des emplois d'insertion (Art. 34, al. 3 et 35 LEmp)
 1
@@ -389,11 +465,6 @@ commune.
 
 Dans le cadre de l'exécution de ces tâches, la commune est tenue d'utiliser des outils de travail compatibles avec ceux du
 canton et de fixer des émoluments selon les mêmes critères que le canton.
-
-Protection des travailleurs
-
-822.11.1
-
 3
 
 La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-après : LTr) B, de la loi
@@ -423,6 +494,10 @@ le dépôt de la demande.
 Le SDE fixe l'étendue et l'objet du contrôle. Celui-ci intervient en principe dans les 30 jours qui suivent la désignation de
 l'organe spécial de contrôle.
 
+822.11.1
+
+R.d'applic. Lemp
+
 TITRE IV
 
 MAIN-D'OEUVRE ÉTRANGÈRE
@@ -432,31 +507,35 @@ Chapitre I
 Mesures d'accompagnement - Commission tripartite cantonale
 
 Art. 32
-Rattachement et rôle (Art. 68 LEmp)
+Rattachement et rôle (Art. 68 LEmp) 4
 1
 La Commission tripartite cantonale prévue dans le cadre des mesures d'accompagnement à la libre circulation des
 personnes est rattachée administrativement au SDE. Elle effectue notamment les activités suivantes :
-a. elle évalue et contrôle les données relatives aux salaires et à la durée du travail;
-b. elle participe à la constatation des salaires usuels dans la branche, la profession ou la localité;
-c. elle procède à la publication régulière, notamment dans la Feuille des avis officiels, des informations pertinentes
-relatives aux salaires usuels dans la branche et pour certaines catégories de salariés;
-d. elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b, alinéa 3 CO Aet
-de l'article 1a LECCT B;
-e. elle examine les cas individuels et recherche un accord avec l'employeur concerné, conformément à l'article 360b,
-alinéa 3 CO;
-f. elle élabore des propositions aux autorités cantonales, respectivement fédérales, quant à l'adoption d'un contrat-type de
-travail ou l'extension d'une convention collective de travail ainsi que quant à la modification ou l'abrogation de tels
-actes;
-g. elle contrôle le respect des salaires minimaux fixés par contrats-types de travail, conformément à l'article 7, alinéa 1,
-lettre b) de la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail et de salaires applicables aux
-travailleurs détachés en Suisse et sur les mesures d'accompagnement (loi sur les travailleurs détachés : ci-après : Ldét) C;
-h. elle annonce les infractions au SDE, conformément à l'article 9, alinéa 1 Ldét;
-i. elle examine les possibilités d'abus et d'infractions, au sens de l'ordonnance fédérale sur les travailleurs détachés en
-Suisse D;
-j. elle établit un rapport annuel d'activité à l'intention du Conseil d'Etat et de la direction du travail du Secrétariat d'Etat à
-l'économie (seco).
-2
+a.
+b.
+c.
 
+elle évalue et contrôle les données relatives aux salaires et à la durée du travail ;
+elle participe à la constatation des salaires usuels dans la branche, la profession ou la localité ;
+elle favorise la mise à disposition d'outils permettant d'obtenir des informations sur les salaires en usage dans le
+canton, tel un calculateur des salaires en lignes ;
+d. elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b,
+alinéa 3 CO Aet de l'article 1a LECCT B;
+e. elle examine les cas individuels et recherche un accord avec l'employeur concerné, conformément à
+l'article 360b, alinéa 3 CO ;
+f. elle élabore des propositions aux autorités cantonales, respectivement fédérales, quant à l'adoption d'un
+contrat-type de travail ou l'extension d'une convention collective de travail ainsi que quant à la modification ou
+l'abrogation de tels actes ;
+g. elle contrôle le respect des salaires minimaux fixés par contrats-types de travail, conformément à l'article 7,
+alinéa 1, lettre b) de la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail et de salaires
+applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (loi sur les travailleurs
+détachés : ci-après : Ldét) C;
+h. elle annonce les infractions au SDE, conformément à l'article 9, alinéa 1 Ldét ;
+i. elle examine les possibilités d'abus ou d'infractions, tels les faux indépendants, les séjours inférieurs à 3 mois,
+etc ;
+j. elle établit un rapport annuel d'activité à l'intention du Conseil d'Etat et de la direction du travail du Secrétariat
+d'Etat à l'économie (seco).
+2
 Dans le cadre de l'exécution de ses tâches, la commission collabore avec les autorités fédérales, cantonales, communales
 et avec les autres organes de contrôle.
 3
@@ -485,11 +564,7 @@ Durée de fonction (Art. 68 LEmp)
 1
 Les membres de la commission et les suppléants sont en principe désignés pour une période correspondant à une
 législature.
-
-822.11.1
 2
-
-R.d'applic. Lemp
 
 Ils peuvent être proposés et désignés successivement pour plusieurs périodes.
 
@@ -518,6 +593,10 @@ Les décisions font l'objet d'un procès-verbal.
 2
 
 La commission peut occasionnellement inviter d'autres personnes à participer aux séances en fonction de l'ordre du jour.
+
+Protection des travailleurs
+
+822.11.1
 
 Art. 38
 Quorum et décisions (Art. 68 LEmp)
@@ -580,23 +659,19 @@ habituelle de la CCT.
 Le montant et les modalités du droit à l'indemnité sont fixés par le DEC, sur préavis de la commission tripartite.
 
 TITRE V
-
-TRAVAIL ILLICITE
-
 Art. 44
-Recouvrement des frais de contrôle (Art. 79 LEmp)
 1
-Le recouvrement des frais de contrôle est exigé en cas d'infraction aux dispositions du droit des étrangers, des assurances
-sociales et de l'imposition à la source, ainsi qu'en cas de récidive à tout type de travail illicite.
+…
+
+LUTTE CONTRE LE TRAVAIL AU NOIR 4
+Emoluments (Art. 79 LEmp) 4
+
 2
 
-Le montant des frais occasionnés est calculé en fonction du temps consacré au contrôle et à son suivi, au tarif de Frs. 75.par heure.
-
-Protection des travailleurs
+Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
+l'article 6 LTN As'acquittent d'un émolument d'un montant de CHF 100.- par heure.
 
 TITRE VI
-
-822.11.1
 
 DISPOSITIONS FINALES
 
@@ -605,10 +680,10 @@ Dispositions abrogées
 1
 Sont abrogés :
 a. le règlement d'application de la loi du 25 septembre 1996 sur l'emploi et l'aide aux chômeurs (RLEACh);
-b. le règlement fixant le nombre, les tâches, les compétences et l'organisation des commissions tripartites assistant les
-offices régionaux de placement (ORP) (RORP);
-c. le règlement d'application dans le Canton de Vaud des mesures d'accompagnement à la libre circulation des personnes
-(RVLDét);
+b. le règlement fixant le nombre, les tâches, les compétences et l'organisation des commissions tripartites assistant
+les offices régionaux de placement (ORP) (RORP);
+c. le règlement d'application dans le Canton de Vaud des mesures d'accompagnement à la libre circulation des
+personnes (RVLDét);
 d. le règlement sur la prévention des accidents et des maladies professionnelles (RPAMP);
 e. l'arrêté appliquant dans le Canton de Vaud la loi fédérale du 28 septembre 1956 permettant d'étendre le champ
 d'application de la convention collective de travail (AVLECCT).
@@ -617,37 +692,27 @@ Entrée en vigueur
 1
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006.
 
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (RLEmp)
+Tableau des modifications ( RLEmp )
 
 822.11.1
 
 en vigueur
-Etat au 01.02.2008
+Etat au 01.11.2008
 
-lien vers actes liés
+Règlement d'application de la loi du 5 juillet 2005 sur
+l'emploi (RLEmp)
 
-Règlement d'application de la loi du 5 juillet 2005 sur l'emploi (RLEmp)
-lien vers acte en vigueur
+822.11.1-01
 
 du 07.12.2005
 
 (RA/FAO 23.12.2005)
 
+ev le 01.01.2006
+
 (RA/FAO 23.12.2005)
 
-Entrée en vigueur le 01.01.2006
-
-lien vers version 0
-
-822.11.1-01
-
-modif. en bloc le 29.11.2006
+modif. en
 
 (RA/FAO 12.12.2006)
 
@@ -655,8 +720,7 @@ ev le 01.01.2007
 
 (RA/FAO 12.12.2006)
 
-lien vers version 1
-
+bloc le 29.11.2006
 Art.
 6
 
@@ -667,10 +731,21 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en bloc le 14.02.2007
+modif. en
 
-lien vers version 2
+Etat
+Modification
 
+(RA/FAO 23.02.2007)
+
+historique
+
+ev le 01.01.2007
+
+(RA/FAO 23.02.2007)
+
+bloc le 14.02.2007
+Actes liés
 Art.
 19
 20
@@ -682,48 +757,100 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en bloc le 06.02.2007
+modif. en
 
-lien vers version 3
+Etat
+Abrogation
+Abrogation
 
+(RA/FAO 15.02.2008)
+
+historique
+historique
+
+ev le 01.02.2008
+
+(RA/FAO 15.02.2008)
+
+bloc le 06.02.2008
+Actes liés
 Art.
 17
 
 Alinéa(s)
 1
 
+822.11.1-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 31.10.2008)
+
+historique
+
+ev le 01.11.2008
+
+(RA/FAO 31.10.2008)
+
+bloc le 01.10.2008
+Actes liés
+Art.
+Alinéa(s)
+T1, C3
+T2, C2
+T2bis, C2bis,
+S1bis
+T5
+5a
+5b
+5c
+12a
+12b
+21
+1 c,i
+32
+t,2
+44
+1
+44
+
 En vigueur le
 
 Etat
+Introduction
 Modification
+Introduction
 
-(RA/FAO 23.02.2007)
-lien vers texte FAO
+historique
+historique
+historique
 
-Etat
-Abrogation
-Abrogation
-
-(RA/FAO 15.02.2008)
-lien vers texte FAO
-
-Etat
 Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Abrogation
+Modification
+Modification
+Abrogation
 
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 23.02.2007)
-
-historique article
-historique article
-
-ev le 01.02.2008
-
-(RA/FAO 15.02.2008)
-
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 822.11.1
 
@@ -760,6 +887,28 @@ Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l
 d'insolvabilité (RS 837.0)
 Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
+Art. 11
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+
+Art. 12a
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+
+Art. 13
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
+
 Art. 13
 
 lien vers article
@@ -772,6 +921,18 @@ Art. 14
 lien vers article
 
 Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+
+Art. 14
+
+lien vers article
+
+Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+
+Art. 16
+
+lien vers article
+
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 16
 
@@ -804,7 +965,6 @@ Comm. B : Loi fédérale du 28.09.1956 permettant d'étendre le champ d'applicat
 collective de travail (RS 221.215.311)
 Comm. C : Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
 travailleurs détachés en Suisse et sur les mesures d'accompagnement (RS 823.20)
-Comm. D : Ordonnance du 21.05.2003 sur les travailleurs détachés en Suisse (RS 823.201)
 
 Art. 42
 
@@ -817,3 +977,10 @@ Art. 43
 lien vers article
 
 Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+
+Art. 44
+
+lien vers article
+
+Comm. A : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.41)
