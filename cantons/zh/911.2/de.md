@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "911.2"
 title: "Verordnung über den Vollzug des bäuerlichen Bodenrechts"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/123872/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/123876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22277"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ k.4 beantragt vereinfachte Zusammenlegungen bei Hofauflösungen
 § 2. Aufsichtsbehörde im Sinne von Art. 83 BGBB ist die Baudirektion5.
 § 3. 1 In Bewilligungsverfahren teilt der Gesuchsteller dem Amt
 für Landschaft und Natur4 die Anschriften von Pächtern, Kaufs-, Vorkaufs- und Zuweisungsberechtigten mit.
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 1
 
@@ -62,6 +62,11 @@ haben.
 § 6. Die Belastungsgrenze ist im Grundbuch anzumerken. Bei
 landwirtschaftlichen Gewerben wird sie nach Massgabe der ganzen
 Betriebsfläche berechnet.
+§ 6 a.6 Der Erwerbspreis für landwirtschaftliche Gewerbe oder
+Grundstücke gilt als übersetzt, wenn er die Preise für vergleichbare
+landwirtschaftliche Gewerbe oder Grundstücke in der betreffenden
+Gegend im Mittel der letzten fünf Jahre um mehr als 15% übersteigt
+(Art. 66 Abs. 2 BGBB).
 § 7. 1 Diese Verordnung tritt nach der Genehmigung des Bundes3
 am 1. Januar 1994 in Kraft.
 2 Auf denselben Zeitpunkt werden aufgehoben:
@@ -78,6 +83,8 @@ SR 211.412.11.
 1998.
 5 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+6 Eingefügt durch RRB vom 10. September 2008 (OS 63, 529; ABl 2008, 1529).
+In Kraft seit 1. November 2008.
 2
 
 2
