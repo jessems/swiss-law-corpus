@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.110"
 title: "Verordnung über die Kantonspolizei"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/82882/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/82884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf-layout"
 ---
@@ -21,7 +21,7 @@ beschliesst:
 
 # I. Allgemeines
 
-###### § 1 und Aufgaben Auftrag
+###### § 1 Auftrag und Aufgaben
 
 <sup>1</sup> Die Kantonspolizei sorgt für die Aufrechterhaltung von Sicherheit und Ordnung. Sie trägt durch Information, Beratung und andere geeignete Massnahmen zur Verhütung von Straftaten und Unfällen bei.
 
@@ -42,7 +42,7 @@ Soweit nicht schützenswerte übergeordnete Interessen oder gesetzliche Bestimmu
 
 ###### § 4[^3] Polizeiliche Daten
 
-<sup>1</sup> Die Kantonspolizei bearbeitet die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben erforderlichen Daten. Sie ist berechtigt, Personendaten bei Dritten zu erheben; sie braucht keine Angaben über den Zweck und die Empfänger der Daten zu machen.
+<sup>1</sup> Die Kantonspolizei bearbeitet die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben erforderlichen Daten. Sie ist berechtigt, Personendaten bei Dritten zu erheben; sie braucht keine Angaben über den Zweck und die Empfänger der Daten zu machen und die betroffene Person nicht zu informieren.
 
 <sup>2</sup> Der Regierungsrat kann andern Polizeiorganen den direkten fallweisen Zugriff auf Datensammlungen der Kantonspolizei bewilligen. Er regelt in der Bewilligung namentlich den Verwendungszweck und die Zugriffsberechtigung. Der elektronische Datenaustausch ist zu protokollieren.
 
@@ -55,7 +55,7 @@ Soweit nicht schützenswerte übergeordnete Interessen oder gesetzliche Bestimmu
 - c) Bild- und Tonaufzeichnungen von Überwachungsgeräten, welche nicht zum Zwecke eines Strafverfahrens verwendet werden, spätestens nach 100 Tagen;
 - d) Aufzeichnungen der Gespräche mit der Einsatzzentrale der Kantonspolizei nach 30 Tagen, wenn sie nicht zur Beweisführung oder zu Fahndungszwecken sichergestellt worden sind.
 
-<sup>5</sup> Im Übrigen gelten die Bestimmungen der kantonalen Datenschutzverordnung,[^4] soweit das Bundesrecht oder Spezialerlasse nichts anderes bestimmen.
+<sup>5</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz, soweit das Bundesrecht oder Spezialerlasse nichts anderes bestimmen.
 
 # II. Grundsätze des polizeilichen Handelns
 
@@ -91,7 +91,7 @@ Polizeiliches Handeln ist zu dokumentieren.
 
 <sup>4</sup> Die angehaltene Person muss so bald als möglich über den Grund der Mitnahme auf die Polizeidienststelle informiert werden.
 
-###### § 9a[^5] Technische Überwachung ausserhalb des Privatbereichs
+###### § 9a[^4] Technische Überwachung ausserhalb des Privatbereichs
 
 <sup>1</sup> Die Kantonspolizei kann zum Zweck der Prävention und Beweissicherung ausserhalb des geschützten Geheim- bzw. Privatbereichs örtlich begrenzt mit Überwachungsgeräten Übermittlungen und Aufzeichnungen in Bild und Ton machen, wenn:
 
@@ -100,11 +100,11 @@ Polizeiliches Handeln ist zu dokumentieren.
 
 <sup>2</sup> Eine missbräuchliche Verwendung von Aufzeichnungen, die Personenidentifikationen zulassen, ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
 
-###### § 9b[^6] Überwachung des Fernmeldeverkehrs ausserhalb von Strafverfahren
+###### § 9b[^5] Überwachung des Fernmeldeverkehrs ausserhalb von Strafverfahren
 
 <sup>1</sup> Die Kantonspolizei kann zum Zweck der Auffindung einer vermissten Person eine auf Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs anordnen.
 
-<sup>2</sup> Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF).[^7]
+<sup>2</sup> Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF).[^6]
 
 ###### § 10 Befragung
 
@@ -132,7 +132,7 @@ Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht b
 
 Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen Sorge oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, dem Elternteil, welcher die elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
 
-###### § 14[^8] Erkennungsdienstliche Massnahmen
+###### § 14[^7] Erkennungsdienstliche Massnahmen
 
 <sup>1</sup> Erkennungsdienstliche Massnahmen sind insbesondere:
 
@@ -179,7 +179,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>2</sup> Die Durchsuchung von Sachen wird soweit möglich in Anwesenheit jener Person durchgeführt, welche die Sachherrschaft ausübt. Ist sie abwesend, so muss ein Vertreter beigezogen werden. Ist Gefahr im Verzug, kann die Kantonspolizei die Durchsuchung unverzüglich, auch ohne Anwesenheit Dritter, vornehmen.
 
-###### § 17[^9] Polizeigewahrsam
+###### § 17[^8] Polizeigewahrsam
 
 <sup>1</sup> Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
 
@@ -204,7 +204,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>2</sup> Bei Transporten ist die Fesselung aus Sicherheitsgründen erlaubt.
 
-###### § 19[^10] Wegweisung und Fernhaltung
+###### § 19[^9] Wegweisung und Fernhaltung
 
 Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie:
 
@@ -213,17 +213,17 @@ Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fer
 - c) die Sicherheit und Ordnung gefährden oder stören, oder ein begründeter Verdacht auf eine solche Absicht besteht;
 - d) die Polizei an der Durchsetzung vollstreckbarer Anordnungen hindern, stören oder sich einmischen.
 
-###### § 19a[^11] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+###### § 19a[^10] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-<sup>1</sup> Die Kantonspolizei kann das Rayonverbot, die Meldeauflage oder den Polizeigewahrsam nach Art. 24b, Art. 24d und Art. 24e des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^12] anordnen. Sie kann die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
+<sup>1</sup> Die Kantonspolizei kann das Rayonverbot, die Meldeauflage oder den Polizeigewahrsam nach Art. 24b, Art. 24d und Art. 24e des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^11] anordnen. Sie kann die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
 
-<sup>2</sup> Das Verfahren richtet sich grundsätzlich nach der Verordnung über die Verwaltungsrechtspflege.[^13] Einer Beschwerde kommt unter den Voraussetzungen von Art. 24g BWIS aufschiebende Wirkung zu.
+<sup>2</sup> Das Verfahren richtet sich grundsätzlich nach der Verordnung über die Verwaltungsrechtspflege.[^12] Einer Beschwerde kommt unter den Voraussetzungen von Art. 24g BWIS aufschiebende Wirkung zu.
 
 <sup>3</sup> Die betroffene Person kann innert zehn Tagen seit Anordnung des Polizeigewahrsams beim Verwaltungsgericht die Überprüfung der Rechtmässigkeit des Freiheitsentzuges verlangen.
 
 <sup>4</sup> Die Kantonspolizei meldet dem zuständigen Bundesamt die Anordnungen und Entscheide nach Art. 24h Abs. 3 BWIS.
 
-###### § 19b[^14] Massnahmen bei häuslicher Gewalt
+###### § 19b[^13] Massnahmen bei häuslicher Gewalt
 
 <sup>1</sup> Übt eine Person in einer bestehenden familiären oder partnerschaftlichen Beziehung oder innerhalb eines Jahres seit deren Auflösung häusliche Gewalt durch Anwendung oder Androhung von Gewalt oder durch mehrmaliges Belästigen, Auflauern oder Nachstellen aus, ordnet die Kantonspolizei umgehend die zum Schutz der gewaltbetroffenen Person notwendigen Massnahmen an.
 
@@ -325,7 +325,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 ###### § 31 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^15] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^14] aufgehoben.
 
 ###### § 32 Referendum; Inkrafttreten
 
@@ -333,21 +333,20 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Poliz
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^16]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^15]
 
-[^1]: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h) und vom 28. Juni 2007 (GS 21-131).
+[^1]: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e) und vom 28. Juni 2007 (GS 21-131).
 [^2]: SRSZ 100.000.
-[^3]: Abs. 4 Bst. c neu eingefügt am 28. Juni 2007; bisheriger Bst. c wird zu Bst. d.
-[^4]: SRSZ 140.410.
+[^3]: Abs. 1 und 5 in der Fassung vom 23. Mai 2007; Abs. 4 Bst. c neu eingefügt am 28. Juni 2007, bisheriger Bst. c wird zu Bst. d.
+[^4]: Neu eingefügt am 28. Juni 2007.
 [^5]: Neu eingefügt am 28. Juni 2007.
-[^6]: Neu eingefügt am 28. Juni 2007.
-[^7]: SR 780.1.
-[^8]: Abs. 2 Bst. b und c sowie Abs. 3 in der Fassung vom und Abs. 4 und 5 aufgehoben am 28. Juni 2007.
-[^9]: Abs. 3 in der Fassung vom 16. Oktober 2002.
-[^10]: Bst. c und d (neu) in der Fassung vom 28. Juni 2007.
-[^11]: Neu eingefügt am 28. Juni 2007.
-[^12]: SR 120.
-[^13]: SRSZ 234.110.
-[^14]: Neu eingefügt am 28. Juni 2007.
-[^15]: GS 14-720.
-[^16]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569).
+[^6]: SR 780.1.
+[^7]: Abs. 2 Bst. b und c sowie Abs. 3 in der Fassung vom und Abs. 4 und 5 aufgehoben am 28. Juni 2007.
+[^8]: Abs. 3 in der Fassung vom 16. Oktober 2002.
+[^9]: Bst. c und d (neu) in der Fassung vom 28. Juni 2007.
+[^10]: Neu eingefügt am 28. Juni 2007.
+[^11]: SR 120.
+[^12]: SRSZ 234.110.
+[^13]: Neu eingefügt am 28. Juni 2007.
+[^14]: GS 14-720.
+[^15]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245) und vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569).
