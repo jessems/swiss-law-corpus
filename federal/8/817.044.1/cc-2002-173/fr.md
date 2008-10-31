@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20080401-fr-pdf-a.pdf"
+version: "2008-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20081101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.044.1
 
 (Ordonnance sur les jouets, OSJo)
-du 27 mars 2002 (Etat le 1er avril 2008)
+du 27 mars 2002 (Etat le 1er novembre 2008)
 
 Le Département fédéral de l’intérieur,
 vu les art. 31, al. 5, et 43, al. 3, de l’ordonnance du 23 novembre 2005 sur les
@@ -83,15 +83,16 @@ Déclaration de conformité
 
 conformité attestant que le jouet satisfait aux exigences essentielles de sécurité et, le
 cas échéant, qu’il a été examiné conformément à la procédure visée à l’art. 7.
-2 Lorsque le jouet tombe sous le coup de plusieurs réglementations exigeant une dé-
+2 Lorsque le jouet tombe sous le coup de plusieurs réglementations exigeant une
 
-claration de conformité, le fabricant peut présenter une déclaration énumérant les
+déclaration de conformité, le fabricant peut présenter une déclaration énumérant les
 réglementations prises en considération.
 3 A des fins de contrôle, le fabricant tient à disposition les informations suivantes:
 
 a.
 
-une description des moyens par lesquels il assure la conformité de la production par rapport aux normes visées à l’art. 4 (p. ex. protocoles d’examen, fiches techniques), ou une attestation de type établie par un organisme
+une description des moyens par lesquels il assure la conformité de la production par rapport aux normes visées à l’art. 4 (p. ex. protocoles d’examen,
+fiches techniques), ou une attestation de type établie par un organisme
 d’évaluation de la conformité;
 
 b.
@@ -102,9 +103,9 @@ c.
 
 une description détaillée du modèle et de sa fabrication.
 
-4 La déclaration de conformité doit être rédigée dans une langue officielle ou en an-
+4 La déclaration de conformité doit être rédigée dans une langue officielle ou en
 
-glais, et comprendre les indications suivantes:
+anglais, et comprendre les indications suivantes:
 a.
 
 une description du jouet;
@@ -156,9 +157,9 @@ d’évaluation de la conformité atteste que le modèle de jouet est conforme a
 
 Jouets
 
-2 L’examen de type doit être demandé par le fabricant à l’organisme agréé. La de-
+2 L’examen de type doit être demandé par le fabricant à l’organisme agréé. La
 
-mande doit comporter:
+demande doit comporter:
 a.
 
 une description du jouet;
@@ -179,16 +180,15 @@ plets.
 4 Il vérifie que le modèle de jouet ne risque pas de compromettre la sécurité ni la
 
 santé, conformément à l’art. 2. Il effectue les examens et essais appropriés pour vérifier en particulier que le modèle répond aux exigences essentielles de sécurité visées
-à l’annexe 2. Il se réfère autant que possible aux normes harmonisées visées à l’art.
-4.
+à l’annexe 2. Il se réfère autant que possible aux normes harmonisées visées à
+l’art. 4.
 5 Il peut demander des exemplaires supplémentaires du modèle.
 6 Si le modèle répond aux exigences essentielles visées à l’annexe 2, l’organisme
 agréé établit une attestation de type et la notifie au demandeur. L’attestation comporte les conclusions de l’examen, les conditions dont elle est éventuellement assortie et le descriptif ainsi que les plans du jouet examiné.
-7 L’organisme agréé qui refuse de délivrer une attestation de type en informe le de-
+7 L’organisme agréé qui refuse de délivrer une attestation de type en informe le
 
-mandeur en indiquant les motifs de son refus. Il informe également l’Office fédéral
-de la santé publique (OFSP) et les organes d’exécution compétents de ce refus et de
-ses motifs.6
+demandeur en indiquant les motifs de son refus. Il informe également l’Office fédéral de la santé publique (OFSP) et les organes d’exécution compétents de ce refus et
+de ses motifs.6
 Art. 8
 
 Organismes d’évaluation de la conformité
@@ -269,9 +269,14 @@ Les jouets visés à l’annexe 2, ch. II, ch. 3, let. h et i, peuvent encore ê
 importés selon l’ancien droit jusqu’au 16 janvier 2007 et remis aux consommateurs
 jusqu’au 31 mars 2008.
 
+Disposition transitoire de la modification du 7 octobre 200812
+Les jouets magnétiques peuvent être remis au consommateur selon l’ancien droit
+jusqu’au 1er décembre 2008.
+
 9
 10
 11
+12
 
 4
 
@@ -279,12 +284,13 @@ Introduit par le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le 1er
 (RO 2005 6585).
 [RO 1995 3427]
 RO 2006 5157
+RO 2008 4647
 
 817.044.1
 
 Jouets
 
-Annexe 112
+Annexe 113
 (art. 1)
 
 Produits qui ne sont pas considérés comme jouets au sens
@@ -326,7 +332,7 @@ puzzles de plus de 500 pièces, sans modèle, destinés aux spécialistes;
 
 armes à air comprimé;
 
-10. feux d’artifice, y compris les amorces à percussion13;
+10. feux d’artifice, y compris les amorces à percussion14;
 11. frondes et lance-pierres;
 12. jeux de fléchettes à pointe métallique;
 13. fours électriques, fers à repasser ou autres produits fonctionnels alimentés
@@ -342,8 +348,8 @@ par une tension nominale supérieure à 24 volts;
 20. répliques factices d’armes à feu;
 21. bijoux de fantaisie pour enfants.
 
-12
 13
+14
 
 Mise à jour selon le ch. II al. 1 de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 6585).
@@ -355,7 +361,7 @@ A l’exception des amorces à percussion conçues spécialement pour des jouets
 
 Denrées alimentaires et de divers objets usuels
 
-Annexe 214
+Annexe 215
 (art. 3 et 7, al. 1, 4 et 6)
 
 Exigences essentielles de sécurité auxquelles doivent satisfaire
@@ -371,7 +377,8 @@ qui sont liés à la conception, à la construction et à l’assemblage du joue
 
 b.
 
-qui sont inhérents à l’utilisation du jouet et que l’on ne peut éviter sans modifier les caractéristiques essentielles de celui-ci.
+qui sont inhérents à l’utilisation du jouet et que l’on ne peut éviter sans
+modifier les caractéristiques essentielles de celui-ci.
 
 2. Le degré du risque lié à l’utilisation d’un jouet doit être en relation avec la capacité des utilisateurs et, le cas échéant, de leurs surveillants, à faire face audit risque.
 C’est particulièrement le cas pour les jouets qui, en vertu de leurs fonctions, dimensions et caractéristiques, sont destinés aux enfants de moins de 36 mois.
@@ -387,7 +394,7 @@ Exigences particulières
 
 1. Propriétés physiques
 
-14
+15
 
 6
 
@@ -537,7 +544,7 @@ de benzène libre.
 
 e.
 
-...
+…
 
 Jouets
 
@@ -545,29 +552,28 @@ Jouets
 
 f.
 
-Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196715
-et de l’art. 3 de la directive 1999/45/CE du 31 mai 199916 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
+Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196716
+et de l’art. 3 de la directive 1999/45/CE du 31 mai 199917 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
 grandes quantités de ces substances ou de ces préparations lorsqu’elles sont
 indispensables au fonctionnement du jouet. Il limite les autorisations dans le
 temps et les publie dans la Feuille officielle suisse du commerce.
 
 g.
 
-Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques17 sont réservées.
+Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques18 sont réservées.
 
-h.18 les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des
-esters phtaliques (plastifiants) suivants: di-(2-éthylhexyl)phtalate (DEHP19),
-dibutylphtalate (DBP20) et butylbenzylphtalate (BBP21).
-i.22 les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir
+h.19 les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des
+esters phtaliques (plastifiants) suivants: di-(2-éthylhexyl)phtalate (DEHP20),
+dibutylphtalate (DBP21) et butylbenzylphtalate (BBP22).
+i.23 les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir
 plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants)
-suivants: di-isononylphtalate (DINP23), di-isodecylphtalate (DIDP24) et di-noctylphtalate (DNOP25).
+suivants: di-isononylphtalate (DINP24), di-isodecylphtalate (DIDP25) et di-noctylphtalate (DNOP26).
 4. Propriétés électriques et thermiques
-
-15
 
 16
 
 17
+
 18
 19
 20
@@ -576,6 +582,7 @@ suivants: di-isononylphtalate (DINP23), di-isodecylphtalate (DIDP24) et di-nocty
 23
 24
 25
+26
 
 a.
 
@@ -598,8 +605,9 @@ p. 1). Cette directive peut être consultée à l’Office fédéral de la sant�
 3003 Berne, ou auprès du Centre suisse d’information pour les règles techniques (switec),
 Bürglistrasse 29, 8400 Winterthour.
 Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le
-rapprochement des dispositions législatives, réglementaires et administratives des États
-membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses; J.O. L 200 du 30 juillet 1999, p. 1, modifiée par la Directive 2001/60/CE
+rapprochement des dispositions législatives, réglementaires et administratives des Etats
+membres relatives à la classification, à l’emballage et à l’étiquetage des préparations
+dangereuses; J.O. L 200 du 30 juillet 1999, p. 1, modifiée par la Directive 2001/60/CE
 du 7 août 2001 (J.O. L 226 du 22 août 2001, p. 5). Cette directive peut être consultée à
 l’Office fédéral de la santé publique, 3003 Berne, ou commandée auprès de l’OFCL,
 Vente des publications fédérales, 3003 Berne, ou auprès du Centre suisse d’information
@@ -627,18 +635,18 @@ directement accessibles ne causent pas de brûlures lors d’un contact.
 
 d.
 
-Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension26 sont applicables.
+Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension27 sont applicables.
 
 5. Hygiène
 Les jouets doivent être conçus et fabriqués de façon à ce que les risques d’infection,
 de maladie et de contamination puissent être évités.
 6. Radioactivité
 Les jouets ne doivent contenir ni éléments ni substances radioactives sous des formes ou dans des proportions susceptibles de nuire à la santé des enfants. Pour le
-reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection27 sont
+reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection28 sont
 applicables.
 
-26
 27
+28
 
 10
 
@@ -649,7 +657,7 @@ RS 814.501
 
 Jouets
 
-Annexe 328
+Annexe 329
 (art. 3)
 
 Etiquetage
@@ -664,7 +672,9 @@ l’entreprise qui fabrique, importe, conditionne ou remet des jouets.
 
 b.
 
-Pour les jouets de petite taille et pour les jouets composés d’éléments de petite taille, ces indications peuvent être apposées sur une étiquette ou une notice. Il y a lieu de signaler que l’étiquette ou la notice devrait être conservée.
+Pour les jouets de petite taille et pour les jouets composés d’éléments de
+petite taille, ces indications peuvent être apposées sur une étiquette ou une
+notice. Il y a lieu de signaler que l’étiquette ou la notice devrait être conservée.
 
 II.
 
@@ -690,7 +700,7 @@ langues officielles. Ils peuvent être remplacés par des pictogrammes internati
 
 2. Jouets non destinés aux enfants de moins de 36 mois
 
-28
+29
 
 a.
 
@@ -707,8 +717,9 @@ dans le mode d’emploi.
 
 Mise à jour selon le ch. II 4 de l’O du DFI du 28 juin 2005 sur l’abrogation et la
 modification d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits
-chimiques (RO 2005 3389) et le ch. II al. 2 de l’O du DFI du 23 nov. 2005, en vigueur
-depuis le 1er janv. 2006 (RO 2005 6585).
+chimiques (RO 2005 3389), le ch. II al. 2 de l’O du DFI du 23 nov. 2005
+(RO 2005 6585) et le ch. I de l’O de l’OFSP du 7 oct. 2008, en vigueur depuis le
+1er nov. 2008 (RO 2008 4647).
 
 11
 
@@ -717,7 +728,8 @@ c.
 
 Denrées alimentaires et de divers objets usuels
 
-La let. a ne s’applique pas aux jouets qui, en raison de leurs fonctions, dimensions, caractéristiques, propriétés ou autres éléments, ne sont manifestement pas destinés aux enfants de moins de 36 mois.
+La let. a ne s’applique pas aux jouets qui, en raison de leurs fonctions,
+dimensions, caractéristiques, propriétés ou autres éléments, ne sont manifestement pas destinés aux enfants de moins de 36 mois.
 
 3. Jouets montés sur portique
 Le mode d’emploi de jouets tels que toboggans, balançoires suspendues, anneaux,
@@ -779,7 +791,7 @@ Jouets
 
 b.
 
-Les jouets chimiques doivent être munis sur l’emballage, en sus des indications visées à la let. a, de la mention suivante: «Attention! Convient uniquement aux enfants de plus de ... ans. A utiliser sous la surveillance d’un
+Les jouets chimiques doivent être munis sur l’emballage, en sus des indications visées à la let. a, de la mention suivante: «Attention! Convient uniquement aux enfants de plus de … ans. A utiliser sous la surveillance d’un
 adulte». L’âge est fixé par le fabricant.
 
 c.
@@ -801,6 +813,33 @@ coudières, etc.).
 
 7. Jouets nautiques
 Les jouets nautiques visés à l’annexe 2, ch. II 1, let. e, doivent porter la mention suivante: «Attention! A n’utiliser qu’en eau peu profonde et sous surveillance».
+8.30 Jouets magnétiques
+1 Un jouet magnétique est un jouet contenant un ou plusieurs aimants ou composants
+
+magnétiques ou consistant en un ou en plusieurs aimants ou composants magnétiques.
+2 Lors de la remise au consommateur, les jouets magnétiques ou les emballages de
+jouets magnétiques contenant des aimants ou des composants magnétiques accessibles aux enfants (al. 5) et susceptibles d’être ingérés en raison de leur forme et de
+leur taille (al. 6) doivent porter un avertissement libellé comme suit:
+
+«Attention! Ce jouet contient des aimants ou des composants magnétiques. Des
+aimants collés les uns aux autres ou à un objet métallique à l’intérieur du corps
+humain peuvent entraîner des lésions graves ou mortelles. En cas d’ingestion ou
+d’inhalation d’aimants, demandez immédiatement une assistance médicale.»
+3 Les avertissements dont le libellé diffère de l’al. 2 sont admis, pour autant que le
+libellé soit équivalent, aisément compréhensible et fasse passer le même message.
+4 L’avertissement doit être clairement visible et lisible. Il doit être placé en évidence
+
+sur l’emballage ou fixé au jouet magnétique, de manière à ce qu’il soit visible pour
+le consommateur lors de l’achat.
+5 Sont réputés accessibles aux enfants les aimants et les composants magnétiques qui
+
+se détachent ou qui sont susceptibles de se détacher du jouet dans des conditions
+d’utilisation par les enfants normales ou raisonnablement prévisibles, même s’ils
+sont initialement contenus, encapsulés, encastrés ou bagués dans le jouet.
+
+30
+
+Voir aussi les disp. trans. mod. 7.10.2008, ci-devant.
 
 13
 
@@ -808,90 +847,44 @@ Les jouets nautiques visés à l’annexe 2, ch. II 1, let. e, doivent porter la
 
 Denrées alimentaires et de divers objets usuels
 
-Annexe 429
-(art. 4 et 8a, al. 2)
+6 Sont réputés susceptibles d’être ingérés en raison de leur forme et de leur taille les
 
-Normes techniques s’appliquant à la sécurité des jouets30
-Numéro
-
-Titre
-
-Réf. JOCE
-
-2007/C 232/11
-EN 71-1:2005
-Sécurité des jouets – Partie 1: Propriétés
-avec amendements A3:2006 mécaniques et physiques
-a
-b
-c
-), ), )
-et A4:2007;
-avec rectificatif AC:2006
-a) La norme EN 71-1 :2005 ne s’applique qu'aux 2007/C 127/02
-risques causés par les «petites balles» (une
-«petite balle» étant définie dans la norme
-comme un «objet sphérique, ovoïde ou ellipsoïdal») destinées à être jetées, tapées, frappées,
-roulées, lancées ou conçues pour rebondir. Les
-jouets contenant des petites balles qui ne sont
-pas couverts par la norme doivent avoir obtenu
-un certificat d’examen de type avant d’être mis
-sur le marché.
-b) Les jouets en forme de tasses, de bols ou semi- 2007/L 85/07
-ovoïdes ayant une ouverture quasi-circulaire,
-ovale ou elliptique et qui sont destinés à recevoir des boissons, notamment les services à thé,
-peuvent présenter un risque pour la santé des
-enfants. Ces jouets n’étant pas couverts par la
-norme, les produits concernés doivent obtenir
-un certificat d’examen de type.
-c) Dans le cas des jouets projectiles dont le bout 2007/L 96/18
-est muni d'une ventouse, l’exigence énoncée au
-point 4.17 (b), selon laquelle le test de tension
-est effectué conformément au point 8.4.2.3., ne
-couvre pas le risque d’asphyxie présenté par ces
-jouets.
-EN 71-2:2006
-Sécurité des jouets – Partie 2: Inflammabilité
-2006/C 258/07
-avec rectificatif AC:2006
-EN 71-3:1994
-Sécurité des jouets – Partie 3: Migration
-2006/C 258/07
-avec rectificatif AC:2002, de certains éléments
-amendement A1:2000
-et rectificatif AC:2000
-
-29
-30
+aimants et les composants magnétiques qui pénètrent entièrement dans le cylindre
+des petites pièces défini dans la norme européenne EN 71, Partie 1 (cf. annexe 4).
 
 14
-
-Introduite par le ch. II al. 3 de l’O du DFI du 23 nov. 2005 (RO 2005 6585). Nouvelle
-teneur selon le ch. I de l’O de l’OFSP du 7 mars 2008 (RO 2008 1183).
-Les normes référencées dans ce tableau sont disponibles auprès du Centre suisse
-d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour
-(tél.: 052 224 54 54, fax: 052 224 54 74, Internet: www.snv.ch), sauf les normes électrotechniques, qui sont disponibles auprès de l’Association suisse des électriciens
-(ASE), Diffusion des normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf
-(tél.: 01 956 11 65/66, fax: 01 956 11 68, Internet: www.electrosuisse.ch).
 
 817.044.1
 
 Jouets
 
+Annexe 431
+(art. 4 et 8a, al. 2)
+
+Normes techniques s’appliquant à la sécurité des jouets32
 Numéro
 
 Titre
 
 Réf. JOCE
+S
 
-EN 71-4:1990
-avec amendements
-A1:1998,
-A2:2003 et A3:2007
-EN 71-5:1993
-avec
-amendement A1:2006
-EN 71-6:1994
+EN 71-1:2005+A6:
+
+Sécurité des jouets – Partie 1: Propriétés
+mécaniques et physiques
+a)
+a) Dans le cas des jouets projectiles dont le bout
+est muni d’une ventouse, l’exigence énoncée
+au point 7.17.1 (b), selon laquelle le test
+de tension est effectué conformément
+au point 8.4.2.3., ne couvre pas le risque
+d’asphyxie présenté par ces jouets.
+Sécurité des jouets – Partie 2: Inflammabilité
+Sécurité des jouets – Partie 3: Migration
+de certains éléments
+
+2008/C 237/13
 
 Sécurité des jouets – Partie 4: Coffrets
 d’expériences chimiques et d’activités connexes
@@ -911,22 +904,53 @@ familial en extérieur et en intérieur
 
 2005/C 188/02
 
+EN 71-2:2006+A1:2007
+EN 71-3:1994
+avec rectificatif AC:2002,
+amendement A1:2000
+et rectificatif AC:2000
+EN 71-4:1990
+avec amendements
+A1:1998, A2:2003 et
+A3:2007
+EN 71-5:1993
+avec
+amendement A1:2006
+EN 71-6:1994
 EN 71-7:2002
 EN 71-8:2003
 avec
-amendement A1:2006,
-amendement A2:2005
+amendements A1:2006,et
+A2:2005
 EN 62115:2005
 
-Jouets électriques – Sécurité
-(IEC 62115 + A1:2004 [modifié])
+31
+
+32
+
+2008/C 237/13
+
+2008/C 237/13
+2006/C 258/07
 
 2006/C 258/07
 2005/C 188/02
 2005/C 188/02
 2006/C 258/07
+
 (en suspens)
+Jouets électriques – Sécurité
 2006/C 56/03
+(IEC 62115 avec amendement A1:2004 [modifié])
+
+Introduite par le ch. II al. 3 de l’O du DFI du 23 nov. 2005 (RO 2005 6585). Nouvelle
+teneur selon le ch. II de l’O de l’OFSP du 7 oct. 2008, en vigueur depuis le 1er nov. 2008
+(RO 2008 4647 4941).
+Les normes référencées dans ce tableau sont disponibles auprès du Centre suisse
+d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour
+(tél.: 052 224 54 54, fax: 052 224 54 74, Internet: www.snv.ch), sauf les normes électrotechniques, qui sont disponibles auprès de l’Association suisse des électriciens
+(ASE), Diffusion des normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf
+(tél.: 01 956 11 65/66, fax: 01 956 11 68, Internet: www.electrosuisse.ch).
 
 15
 
