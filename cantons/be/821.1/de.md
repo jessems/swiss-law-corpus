@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "821.1"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/104614/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/104624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20060"
 format: "pdf"
 ---
@@ -14,13 +14,14 @@ format: "pdf"
 
 Kantonale Gewässerschutzverordnung (KGV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 45 des Bundesgesetzes vom 24. Januar 1991 über den Schutz der Gewässer [SR
-814.20 ](GSchG), Artikel 33 des kantonalen Gewässerschutzgesetzes vom 11. November 1996 [BSG
-821.0 ](KGSchG), Artikel 35 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 [SR
-814.01,] der Gewässerschutzverordnung des Bundesrates vom 28. Oktober 1998 [SR 814.201] (GSchV),
-Artikel 8 des Wassernutzungsgesetzes vom 23. November 1997 [BSG 752.41] (WNG) und Artikel 73
-Absatz 3 des Gemeindegesetzes vom 16. März 1998 [BSG 170.11] (GG),
-beschliesst:
+gestützt auf Artikel 45 des Bundesgesetzes vom 24. Januar 1991 über den Schutz der Gewässer (GSchG
+[SR 814.20]), Artikel 33 des kantonalen Gewässerschutzgesetzes vom 11. November 1996 (KGSchG
+[BSG 821.0]), Artikel 35 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz
+(Umweltschutzgesetz, USG [SR 814.01]), die Gewässerschutzverordnung des Bundesrates vom 28.
+Oktober 1998 (GSchV [SR 814.201]), Artikel 8 des Wassernutzungsgesetzes vom 23. November 1997
+(WNG [BSG 752.41]) und Artikel 73 Absatz 3 des Gemeindegesetzes vom 16. März 1998 (GG [BSG
+170.11]),
+beschliesst: [Ingress Fassung vom 27. 8. 2008]
 A. Allgemeine Bestimmungen
 I. Kantonale Fachstellen
 Art. 1
@@ -35,12 +36,13 @@ b Aufgaben
 2 Es überwacht die Gewässer, kontrolliert die öffentlichen und privaten Abwasserreinigungsanlagen und
 
 überprüft den Vollzug der angeordneten Massnahmen.
-3 Es vollzieht die Gewässerschutzvorschriften in Industrie- und Gewerbebetrieben und kontrolliert neu
+3 Es vollzieht die Gewässerschutzvorschriften in Industrie- und Gewerbebetrieben soweit nicht
 
-erstellte Tankanlagen, soweit nicht kommunale Fachstellen gemäss Artikel 5 Absatz 2 diese Aufgaben
-wahrnehmen.
-4 Es vollzieht die Vorschriften über die Einleitung von Abwasser (Art. 42 GSchG [SR 814.20]).
+kommunale Fachstellen gemäss Artikel 5 Absatz 2 diese Aufgaben wahrnehmen. [Fassung vom 27. 8.
+2008]
+4 Es vollzieht die Vorschriften über die Lageranlagen mit Wasser gefährdenden Flüssigkeiten (Art. 22
 
+GSchG [SR 814.20]) und über die Einleitung von Abwasser (Art. 42 GSchG). [Fassung vom 27. 8. 2008]
 Art. 3
 WWA [Fassung vom 26. 10. 2005]
 1 Das Wasserwirtschaftsamt (WWA) [Fassung vom 26. 10. 2005] vollzieht die Vorschriften über die
@@ -65,7 +67,6 @@ Entleerung von Stauräumen (Art. 40 GSchG).
 
 43 Absatz 6 GSchG.
 II. Gemeinden
-
 Art. 5
 Fachstellen
 1 Die Gemeinden bezeichnen die Fachstellen für
@@ -78,9 +79,9 @@ b
 
 das Kanalisationswesen und die öffentliche Abwasserreinigungsanlage.
 
-2 Sie können zudem Fachstellen für die Tankanlagen sowie für die Industrie- und Gewerbebetriebe
+2 Sie können zudem eine Fachstelle für die Industrie- und Gewerbebetriebe bezeichnen. [Fassung vom 27.
 
-bezeichnen.
+8. 2008]
 3 Sie melden dem GSA ihre Fachstellen und ihre weiteren für den Gewässerschutz zuständigen Organe.
 
 Art. 6
@@ -149,7 +150,6 @@ von Absatz 2 nach den Vorschriften der Baugesetzgebung über die kommunalen Rich
 
 geführt werden. Diese entscheidet endgültig.
 II. Erstellung und Betrieb von Abwasseranlagen
-
 Art. 9
 Erstellung von Anlagen:
 a Im öffentlichen Sanierungsgebiet
@@ -183,26 +183,16 @@ c
 
 Für Kapazitätsreserven können sie eine angemessene Verzinsung berücksichtigen.
 
-Art. 11
-c Im Kanalisationsbereich
-1 Die Gemeindereglemente können vorsehen, dass Hausanschlüsse, Abwasservorbehandlungsanlagen,
+Art. 11 [Fassung vom 27. 8. 2008]
+c Durch Fachpersonen
+Hausanschlüsse, Abwasservorbehandlungsanlagen, Kanalisationen, Versickerungsanlagen und
+Nebenanlagen dürfen nur durch Fachpersonen erstellt werden.
+Art. 12 [Fassung vom 27. 8. 2008]
+Unterhalt und Betrieb der privaten Anlagen
+1 Unterhalt und Betrieb der privaten Abwasseranlagen obliegen deren Eigentümerinnen und Eigentümern.
+2 Die Gemeinden können den Unterhalt und Betrieb privater Abwasserreinigungsanlagen auf Kosten der
 
-Kanalisationen, Versickerungsanlagen und Nebenanlagen nur durch qualifizierte Fachleute erstellt werden
-dürfen.
-2 Fehlt der Ausweis über die notwendigen Fachkenntnisse und die Berufserfahrung, so nehmen die
-
-Gemeinden auf Kosten der Privaten nebst der üblichen Kontrolle alle weiteren Prüfungsmassnahmen vor,
-die notwendig sind, um die Einhaltung der massgeblichen Vorschriften und Richtlinien überprüfen zu
-können.
-3 Sie können für das Ausführen von Arbeiten zur Erstellung von privaten Abwasseranlagen nach Absatz 1
-
-die Bewilligungspflicht einführen.
-Art. 12
-Unterhalt der privaten Anlagen
-1 Der Unterhalt der privaten Abwasseranlagen obliegt deren Eigentümerinnen und Eigentümern.
-2 Die Gemeinden können den Unterhalt und die Wartung privater Abwasserreinigungsanlagen auf Kosten
-
-der Pflichtigen selber durchführen.
+Pflichtigen selber durchführen.
 Art. 13
 Abwasserreinigungsanlagen:
 a Erstellung
@@ -211,7 +201,7 @@ a Erstellung
 insbesondere die folgenden Bedingungen fest:
 a
 
-die Anforderungen an das gereinigte Abwasser und die Abbau- leistungen;
+die Anforderungen an das gereinigte Abwasser und die Abbauleistungen;
 
 b
 
@@ -240,6 +230,7 @@ die Einleitstelle und den Vorfluter für das gereinigte Abwasser.
 2 Projekte von Abwasserreinigungsanlagen werden bewilligt, wenn sie die Bedingungen nach Absatz 1
 
 erfüllen.
+
 3 Das GSA erteilt die Einleitungsbewilligung, wenn die Anlage die bundesrechtlichen Anforderungen
 
 erfüllt.
@@ -277,14 +268,22 @@ Art. 16
 Grundsätze
 1 Die Abwässer von Wasch-, Lager- und Aussenarbeitsplätzen sind in der Regel in die Misch- oder
 
-Schmutzabwasserkanalisation abzuleiten. Das GSA entscheidet über eine allfällige Vorbehandlung dieser
-Abwässer.
-2 Gewerbliche und industrielle Abwässer sind nach den Anordnungen des GSA zu behandeln und
+Schmutzabwasserkanalisation abzuleiten. [Fassung vom 27. 8. 2008]
+2 Die Abwässer von gebäudenahen Flächen bei Industrie- und Gewerbebauten sind in die Misch- oder
 
-abzuleiten.
-3 Das Waschen von Motorfahrzeugen aller Art mit Wasch-, Spül- oder Reinigungsmitteln an Orten, die
+Schmutzabwasserkanalisation abzuleiten, wenn die Gefahr besteht, dass sie verschmutzt sind. [Fassung
+vom 27. 8. 2008]
+3 Das GSA entscheidet über eine allfällige Vorbehandlung der Abwässer nach Absatz 1 und 2. [Fassung
 
-über keine Abwasserableitung in die Abwasserreinigungsanlage verfügen, ist verboten.
+vom 27. 8. 2008]
+4 Gewerbliche und industrielle Abwässer sind nach den Anordnungen des GSA zu behandeln und
+
+abzuleiten. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3.]
+5 Das Waschen von Motorfahrzeugen aller Art mit Wasch-, Spül- oder Reinigungsmitteln an Orten, die
+
+über keine Abwasserableitung in die Abwasserreinigungsanlage verfügen, ist verboten. [Die Absätze 4 und
+5 entsprechen den bisherigen Absätzen 2 und 3.]
+
 Art. 17
 Versickerung
 1 Folgende Abwasserarten sind versickern zu lassen:
@@ -426,32 +425,54 @@ bestimmt.
 4 Das GSA verlangt die Wiederauffüllung mit gleichwertigem Material, wenn ohne oder in Missachtung
 
 einer Bewilligung Material abgebaut worden ist.
-VI. Tankkataster, Revision, Schadendienst Öl-, Chemie- und Gaswehr
+VI. Lageranlagen und Schadendienst GSA [Titel Fassung vom 27. 8. 2008]
 Art. 22
 Tankkataster
-1 Das GSA führt den Tankkataster über die bewilligten und die gemeldeten Anlagen und Einrichtungen.
+1 Das GSA führt den Tankkataster über die melde- und bewilligungspflichtigen Lageranlagen und
+
+Einrichtungen. [Fassung vom 27. 8. 2008]
 2 Die Gemeinden teilen ihm die erforderlichen Angaben mit.
 
-Art. 23
-Revision
-1 Das GSA veranlasst und überwacht die Revision der Lageranlagen.
-2 Die Revisionsfirmen melden wesentliche Mängel dem GSA, das die Ausserbetriebnahme oder die
+Art. 23 [Fassung vom 27. 8. 2008]
+Kontrollpflicht
+1 Das GSA erinnert die Inhaberinnen und Inhaber von bewilligungspflichtigen Lageranlagen und
 
-Herstellung des vorschriftskonformen Zustandes der Anlage verfügt.
-3 Das GSA erstellt ein Verzeichnis der geringeren Mängel, deren Behebung die Revisionsfirmen bei der
+Leckanzeigesystemen schriftlich an die Kontrollpflicht nach Artikel 32a GSchV.
+2 Die Fachperson schickt den Kontrollrapport von Lageranlagen und Leckanzeigesystemen dem GSA
 
-Eigentümerin oder beim Eigentümer ohne besondere Weisungen der Behörden zu veranlassen haben.
-Art. 24
-Schadendienst Öl-, Chemie- und Gaswehr
-1 Das GSA betreibt rund um die Uhr eine Alarmorganisation, die durch die kantonale Einsatzstelle
+spätestens 30 Tage nach der Kontrolle zu.
+3 Sie meldet wesentliche Mängel von Lageranlagen und Leckanzeigesystemen dem GSA. Das GSA kann
 
-sichergestellt wird. Es ist dafür verantwortlich, dass die nach einem Ereignis mit Wasser gefährdenden
-Stoffen notwendigen Sanierungsmassnahmen getroffen werden.
-2 Es regelt die Einzelheiten des Alarm- und Einsatzwesens in Zusammenarbeit mit den anderen Partnern
+die Herstellung des vorschriftskonformen Zustandes oder die Ausserbetriebnahme der Anlage verfügen.
+4 Die Inhaberinnen und Inhaber bewahren die Kontrollrapporte für Lageranlagen und
 
-der Notfallorganisation.
-3 ... [Aufgehoben am 20. 9. 2000]
+Leckanzeigesysteme zehn Jahre auf.
+Art. 23a [Eingefügt am 27. 8. 2008]
+Ausführung durch Fachpersonen
+Kontroll- und Unterhaltsarbeiten an Lageranlagen und Leckanzeigesystemen dürfen nur durch Personen
+ausgeführt werden, die über eine von der Branche anerkannte Ausbildung verfügen.
+Art. 23b [Eingefügt am 27. 8. 2008]
+Befüllen der Anlage
+1 Lageranlagen dürfen höchstens bis zum Füllstand befüllt werden, der sich aus dem Nutzvolumen ergibt.
+2 Die mit dem Befüllen der Anlage betraute Person muss vor dem Füllen ermitteln, wie viel Flüssigkeit sie
 
+höchstens einfüllen darf. Sie muss den Füllvorgang persönlich überwachen und spätestens beim
+höchstzulässigen Füllstand manuell abbrechen.
+3 Bei Anlagen, die mit einem Fühler einer Abfüllsicherung ausgerüstet sind, muss der Fühler vor dem
+
+Füllen an das Steuergerät des Tankfahrzeugs angeschlossen werden. Wenn das Steuergerät eine Störung
+anzeigt, darf nicht befüllt werden.
+4 Transportbehälter mit einem Nutzvolumen von über 450 Litern, die als Lageranlagen verwendet werden,
+
+dürfen am Lagerort nicht befüllt werden.
+
+5 Kleintanks dürfen nur mit der Zapfpistole befüllt werden.
+
+Art. 24 [Fassung vom 27. 8. 2008]
+Schadendienst GSA
+Das GSA betreibt rund um die Uhr einen Bereitschaftsdienst zum Schutz der Gewässer. Es ist dafür
+verantwortlich, dass die nach einem Ereignis mit Wasser gefährdenden Stoffen notwendigen
+Sanierungsmassnahmen getroffen werden.
 VII. Gewässerschutzbewilligung, Grundsätze und Verfahren
 Art. 25
 Bewilligungspflicht
@@ -465,7 +486,6 @@ Baurechts, insbesondere des Baubewilligungsdekretes [BSG 725.1].
 3 Das Verfahren bei Vorhaben, die keine Baubewilligung benötigen, richtet sich nach dem Gesetz über die
 
 Verwaltungsrechtspflege [BSG 155.21].
-
 4 Für den Inhalt des Gewässerschutzgesuches gilt Artikel 28.
 
 Art. 26
@@ -479,7 +499,9 @@ Gebäuden und Gebäudeteilen, bei denen verschmutztes Abwasser anfällt,
 b
 
 Anlagen und Einrichtungen für das Lagern, den Umschlag, das Befördern, das Aufbereiten, den
-Gebrauch, das Verwerten und die Rückstandbeseitigung von Wasser gefährdenden Stoffen,
+Gebrauch, das Verwerten und die Rückstandbeseitigung von Wasser gefährdenden Stoffen in
+den besonders gefährdeten Bereichen (Art. 32 Abs. 2 GSchV [SR 814.201]), [Fassung vom 27. 8.
+2008]
 
 c
 
@@ -493,7 +515,8 @@ Verfahren nach Artikel 22 des Wasserversorgungsgesetzes vom 11. November 1996 [B
 
 e
 
-Jauche- und Güllengruben, Mistplätzen, Silos,
+Güllengruben, Mistplätzen, Silos und auf Dauer verlegten Gülleleitungen, [Fassung vom 27. 8.
+2008]
 
 f
 
@@ -538,8 +561,8 @@ das Einleiten von industriellen und gewerblichen Abwässern in die Kanalisation,
 
 d
 
-das Freilegen des Grundwassers für Grundwasserabsenkungen sowie das Ab- und Umleiten von
-Gewässern,
+das Freilegen des Grundwassers, Grundwasserabsenkungen sowie das Ab- und Umleiten von
+Gewässern, [Fassung vom 27. 8. 2008]
 
 e
 
@@ -551,8 +574,8 @@ Sondierbohrungen,
 
 g
 
-Bauten unterhalb des höchsten Grundwasserspiegels sowie Arbeiten im Spezialtiefbau im
-Grundwasserbereich.
+Bauten unterhalb des mittleren [Fassung vom 27. 8. 2008] Grundwasserspiegels sowie Arbeiten
+im Spezialtiefbau im Grundwasserbereich.
 
 3 Eine Gewässerschutzbewilligung brauchen, sofern in Grundwasserschutzzonen oder -arealen geplant,
 
@@ -620,6 +643,7 @@ Wiederherstellung des rechtmässigen Zustandes abhängig gemacht werden.
 Wahrung oder Wiederherstellung des rechtmässigen Zustandes beansprucht werden musste.
 C. Finanzierung der Abwasserentsorgung
 Art. 31
+
 Abwasserreglement
 1 Die Gemeinden erlassen ein Reglement über Organisation und Finanzierung der Abwasserentsorgung.
 2 Das kommunale Abwasserreglement sieht die Erhebung von einmaligen und wiederkehrenden
@@ -656,10 +680,9 @@ Spezialbauwerke, wie beispielsweise Regenbecken und Pumpstationen.
 vorzunehmenden Einlagen in die Spezialfinanzierung.
 4 Die Einlagen in die Spezialfinanzierung gemäss Absatz 2 betragen höchstens 200 Franken pro
 
-biochemischen Einwohnergleichwert und Jahr. Gemeinden, deren Wiederbeschaffungswert eine höhere
-
-Einlage in die Spezialfinanzierung bedingt, können beim GSA ein Gesuch um finanzielle Beiträge an die
-Erneuerung von Abwasseranlagen und -einrichtungen stellen.
+Einwohnerwert [Fassung vom 27. 8. 2008] und Jahr. Gemeinden, deren Wiederbeschaffungswert eine
+höhere Einlage in die Spezialfinanzierung bedingt, können beim GSA ein Gesuch um finanzielle Beiträge
+an die Erneuerung von Abwasseranlagen und -einrichtungen stellen.
 5 Erreicht der Bestand der Spezialfinanzierung 25 Prozent des Wiederbeschaffungswertes, kann auf
 
 Einlagen in die Spezialfinanzierung teilweise oder ganz verzichtet werden. [Fassung vom 13. 10. 2004]
@@ -757,6 +780,7 @@ des Wasserverbrauchs grösserer Betriebe im Kanalisationsbereich geschätzt.
 3 War die Restverschmutzung infolge von Umbauten oder Sanierungen vorübergehend erhöht, wird auf
 
 die Messwerte der entsprechenden Periode des Vorjahres abgestellt, wenn
+
 a
 
 der Nachweis erbracht wird, dass der Umbau oder die Sanierung im Sinne des
@@ -790,7 +814,6 @@ Franken pro Beschäftigten beträgt, können auf Gesuch hin bis zu 90 Prozent de
 2 Das Gesuch wird vom GSA behandelt.
 
 II. Fondsbeiträge [Eingefügt am 22. 8. 2001]
-
 Art. 36e [Eingefügt am 22. 8. 2001]
 Fondsbeitrag
 a Gesuch
@@ -837,9 +860,10 @@ c Werterhaltungskosten und Einwohnerwerte
 1 Die Werterhaltungskosten entsprechen den Einlagen in die Spezialfinanzierung Werterhaltung (Art. 32
 
 Abs. 2).
-2 Die Einwohnerwerte entsprechen der biochemischen Belastung der Abwasserreinigungsanlagen,
+2 Die Einwohnerwerte entsprechen der mittleren Belastung der Abwasserreinigungsanlagen, gemessen
 
-gemessen am biochemischen (BSB5) oder chemischen Sauerstoffbedarf (CSB). Die Aufteilung der
+am mittleren chemischen Sauerstoffbedarf (CSB). [Fassung vom 27. 8. 2008] Die Aufteilung der
+
 Einwohnerwerte auf die Gemeinden erfolgt gemäss Kostenverteiler (Art. 15).
 3 Bei Abwasserreinigungsanlagen, die nicht über die nötigen Daten verfügen, werden die Einwohnerwerte
 
@@ -867,7 +891,6 @@ Inbetriebnahme des Werkes eingereicht wird.
 E. Gewässerschutzkarte [Kapitel E bis G entsprechen den bisherigen Kapiteln D bis F]
 Art. 37
 Gewässerschutzkarte
-
 1 Die Gewässerschutzkarte enthält auf Landeskartenblättern 1: 25 000 die Gewässerschutz- und
 
 Zuströmbereiche, die Grundwasserschutzzonen und -areale, die in der eidgenössischen
@@ -900,6 +923,7 @@ durchführen lassen, stellen dem WWA [Fassung vom 26. 10. 2005] eine Kopie ihres
 zur Verfügung.
 F. Vollzug [Kapitel E bis G entsprechen den bisherigen Kapiteln D bis F]
 Art. 40
+
 Unmittelbarer Zwang
 Zur Behebung einer Gewässerverunreinigung oder zur Abwehr einer unmittelbar drohenden Gefahr für
 das Gewässer verfügt die Behörde unverzüglich die erforderlichen Massnahmen wie Ausserbetriebnahme
@@ -972,6 +996,7 @@ Dezember 2001 saniert werden.
 4 Das GSA kann Ausnahmen bewilligen. Ausnahmen können insbesondere für Betriebe gewährt werden,
 
 deren Existenz nicht gesichert ist. Die Gesuchstellenden haben für die Gewährung von Ausnahmen von
+
 Absätzen 1 und 2 eine schriftliche Beurteilung durch die landwirtschaftliche Betriebsberatung
 beizubringen.
 Art. 45
@@ -993,11 +1018,9 @@ Art. 47
 Inkrafttreten
 Diese Verordnung tritt am 1. Juni 1999 in Kraft.
 Bern, 24. März 1999
-
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-
 Anhang
 24. 3. 1999 V
 BAG 99–31, in Kraft am 1. 6. 1999
@@ -1015,3 +1038,5 @@ BAG 04–75, in Kraft am 1. 1. 2005
 Kraft am 1. 1. 2006
 24.5.2006 V
 BAG 06–70, in Kraft am 1. 8. 2006
+27.8.2008 V
+BAG 08–95, in Kraft am 1. 11. 2008

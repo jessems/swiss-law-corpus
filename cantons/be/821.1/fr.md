@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "821.1"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/104614/fr"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/104624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20060"
 format: "pdf"
 ---
@@ -15,12 +15,14 @@ format: "pdf"
 Ordonnance cantonale
 sur la protection des eaux (OPE)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 45 de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) [RS 814.20], l'article
-33 de la loi cantonale du 11 novembre 1996 sur la protection des eaux (LCPE) [RSB 821.0], l'article 35 de
-la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE) [RS 814.01], l'ordonnance
-fédérale du 28 octobre 1998 sur la protection des eaux (OEaux) [RS 814.201], l'article 8 de la loi cantonale
-du 23 novembre 1997 sur l'utilisation des eaux (LUE) [RSB 752.41] et l'article 73, 3e alinéa de la loi du 16
-mars 1998 sur les communes (LCo) [RSB 170.11],
+vu l’article 45 de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) [RS 814.20], l’article
+33 de la loi cantonale du 11 novembre 1996 sur la protection des eaux (LCPE) [RSB 821.0], l’article 35 de
+la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (loi sur la protection de
+l’environnement, LPE) [RS 814.01], l’ordonnance fédérale du 28 octobre 1998 sur la protection des eaux
+(OEaux) [RS 814.201], l’article 8 de la loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) [RSB
+752.41] et l’article 73, alinéa 3 de la loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11], [Teneur du
+27. 8. 2008]
+
 arrête:
 A. Dispositions générales
 I. Services spécialisés cantonaux
@@ -38,11 +40,15 @@ cantonal.
 2 Il exerce la surveillance des eaux, contrôle les installations publiques et privées d'épuration des eaux
 
 usées et veille à l'exécution des mesures prescrites.
-3 Il applique les prescriptions relatives à la protection des eaux dans l'industrie et dans l'artisanat et
+3 Il applique les prescriptions relatives à la protection des eaux dans l'industrie et dans l'artisanat [Teneur
 
-contrôle les nouvelles citernes, pour autant que ces tâches ne soient pas prises en charge par des
-services spécialisés communaux au sens de l'article 5, 2e alinéa.
-4 Il applique les dispositions régissant le déversement d'eau (art. 42 LEaux [RS 814.20]).
+du 27. 8. 2008], pour autant que ces tâches ne soient pas prises en charge par des services spécialisés
+
+communaux au sens de l'article 5, 2e alinéa.
+4 Il applique les dispositions régissant les installations d’entreposage contenant des liquides de nature à
+
+polluer les eaux (art. 22 LEaux [RS 814.20]) ainsi que le déversement d’eau (art. 42 LEaux). [Teneur du 27.
+8. 2008]
 
 Art. 3
 OEH [Teneur du 26. 10. 2005]
@@ -62,10 +68,10 @@ Autres services spécialisés
 1 L'Office des ponts et chaussées statue sur les projets de couverture ou de mise sous terre de cours
 
 d'eau (art. 38 LEaux [RS 814.20]).
+
 2 L'Inspection de la pêche statue sur les projets de curage et de vidange des bassins de retenue (art. 40
 
 LEaux).
-
 3 L'Office de l'agriculture et de la nature [Teneur du 22. 10. 2003] statue sur les projets au sens de l'article
 
 43, 6e alinéa LEaux.
@@ -82,9 +88,9 @@ b
 
 le réseau d'assainissement et la station publique d'épuration des eaux usées.
 
-2 Elles peuvent de plus désigner des services spécialisés compétents pour les citernes ainsi que pour les
+2 Elles peuvent de plus désigner un service spécialisé compétent pour les entreprises industrielles et
 
-entreprises industrielles et artisanales.
+artisanales. [Teneur du 27. 8. 2008]
 3 Elles annoncent leurs services spécialisés à l'OPED, de même que leurs autres organes compétents en
 
 matière de protection des eaux.
@@ -148,10 +154,10 @@ cantonal, qui accomplissent des tâches publiques dans le domaine de la protecti
 B. Protection qualitative des eaux
 I. Plan général d'évacuation des eaux, procédure
 Art. 8
+
 1 La procédure de promulgation du plan général d'évacuation des eaux (PGEE) est régie par les
 
 prescriptions de la législation sur les constructions relatives aux plans directeurs des communes, sous
-
 réserve du 2e alinéa.
 2 Le PGEE requiert l'approbation de l'OPED. Les modifications mineures ne nécessitent pas cette
 
@@ -192,23 +198,14 @@ c
 
 ils peuvent porter en compte un intérêt approprié en cas de réserve de capacités.
 
-Art. 11
-c dans le domaine des canalisations
-1 Le règlement communal peut prévoir que les branchements d'immeubles, les installations de
-
-prétraitement des eaux usées, les canalisations, les installations auxiliaires et les installations d'infiltration
-ne soient établies que par des professionnels qualifiés.
-2 Si les connaissances techniques et l'expérience professionnelle requises ne sont pas attestées, la
-
-commune se charge, aux frais du ou de la propriétaire et en plus du contrôle usuel, de toutes les mesures
-de contrôle indispensables pour vérifier le respect des prescriptions et directives applicables.
-3 Elle peut prévoir une procédure d'autorisation pour les entreprises réalisant les travaux d'établissement
-
-d'équipements privés au sens du 1er alinéa.
-Art. 12
-Entretien des installations privées
-1 L'entretien des installations privées incombe à leurs propriétaires.
-2 La commune peut se charger elle-même de l'entretien et de la surveillance de stations d'épuration des
+Art. 11 [Teneur du 27. 8. 2008]
+c par des professionnels [Teneur du 27. 8. 2008]
+Les branchements d’immeubles, les installations de prétraitement des eaux usées, les canalisations, les
+installations d’infiltration et les installations auxiliaires ne peuvent être établies que par des professionnels.
+Art. 12 [Teneur du 27. 8. 2008]
+Entretien et exploitation des installations privées [Teneur du 27. 8. 2008]
+1 L’entretien et l’exploitation des installations privées incombent à leurs propriétaires.
+2 La commune peut se charger elle-même de l’entretien et de l’exploitation de stations d'épuration des
 
 eaux privées aux frais des assujettis.
 Art. 13
@@ -281,19 +278,25 @@ de temps sec déterminera la répartition de 30 pour cent au moins des coûts.
 4 Un règlement fixe les détails.
 
 III. Evacuation des eaux des biens-fonds
-Art. 16
+Art. 16 [Teneur du 27. 8. 2008]
 Principes
 1 Les eaux usées provenant de places de manutention situées à l'extérieur ou de places de lavage ou de
 
-stockage sont en règle générale déversées dans les conduites d'eaux mélangées ou résiduaires. Il
-appartient à l'OPED de statuer sur un éventuel prétraitement de ces eaux usées.
-2 Les eaux usées industrielles et artisanales doivent être prétraitées et évacuées conformément aux
+stockage sont en règle générale déversées dans les conduites d'eaux mélangées ou résiduaires.
+2 Si les eaux usées provenant de surfaces situées près de bâtiments d’entreprises industrielles ou
 
-directives de l'OPED.
-3 Il est interdit de laver tout véhicule automobile au moyen de produits de lavage, de rinçage ou de
+artisanales sont potentiellement polluées, elles sont déversées dans les conduites d'eaux mélangées ou
+résiduaires.
+3 Il appartient à l’OPED de statuer sur un éventuel prétraitement des eaux usées au sens des alinéas 1 et
+
+2.
+4 Les eaux usées industrielles et artisanales doivent être prétraitées et évacuées conformément aux
+
+directives de l'OPED. [Anciens alinéas 2 et 3]
+5 Il est interdit de laver tout véhicule automobile au moyen de produits de lavage, de rinçage ou de
 
 nettoyage en des lieux qui ne sont pas raccordés à une station d'épuration par une canalisation des eaux
-usées.
+usées. [Anciens alinéas 2 et 3]
 Art. 17
 Infiltration
 1 Il convient d'assurer l'infiltration des types d'eaux usées suivants:
@@ -462,36 +465,58 @@ de dix ans au moins.
 4 L'OPED exige le remblayage d'une fouille avec des matériaux de même qualité lorsque l'extraction a été
 
 entreprise sans autorisation ou en violation d'une telle autorisation.
-VI. Cadastre et révision des citernes; lutte contre les accidents dus aux hydrocarbures, aux
-produits chimiques et aux gaz
+VI. Installations d'entreposage et lutte contre les accidents OPED [Teneur du 27. 8. 2008]
 Art. 22
 Cadastre des citernes
-1 L'OPED tient le cadastre des citernes qui recense les installations et les équipements au bénéfice d'une
+1 L'OPED tient le cadastre des citernes qui recense les installations d’entreposage soumises à
 
-autorisation ou dûment annoncés.
+autorisation ou à l'obligation d'annoncer [Teneur du 27. 8. 2008] .
 2 Les communes lui fournissent les données requises.
 
-Art. 23
-Révision
-1 L'OPED ordonne et supervise la révision des installations d'entreposage.
-2 Les entreprises de révision annoncent les défauts importants à l'OPED qui ordonne la mise hors service
+Art. 23 [Teneur du 27. 8. 2008]
+Devoir de contrôle [Teneur du 27. 8. 2008]
+1 L’OPED envoie un rappel écrit concernant le devoir de contrôle prévu à l’article 32a OEaux [RS 814.201]
 
-de l'installation en cause ou sa remise en conformité.
-3 L'OPED dresse une liste des défauts mineurs dont les entreprises de révision exigent des propriétaires
+aux détenteurs et détentrices d’installations d’entreposage et de systèmes de détection des fuites soumis
+à autorisation.
+2 Le professionnel ou la professionnelle envoie le rapport de contrôle sur ces installations d’entreposage
 
-qu'ils les éliminent sans que les autorités aient à édicter d'instructions particulières.
-Art. 24
-Lutte contre les accidents dus aux hydrocarbures, aux produits chimiques et aux gaz
-1 L'OPED se dote d'un service d'alerte qui est assuré 24 heures sur 24 par le centre d'intervention
+et ces systèmes de détection des fuites à l’OPED au plus tard dans les 30 jours suivant le contrôle.
+3 Il ou elle annonce à l’OPED les défauts importants de ces installations et systèmes. L’OPED peut
 
-cantonal. Celui-ci est chargé de prescrire les mesures de réhabilitation nécessaires après un accident qui
-implique des substances pouvant altérer les eaux.
+ordonner la remise en conformité de l’installation ou du système ou la mise hors service de l’installation
+par voie de décision.
+4 Les détenteurs et détentrices conservent les rapports de contrôle relatifs à ces installations et systèmes
 
-2 L'OPED règle les détails du système d'alerte et d'intervention en collaboration avec les autres
+pendant dix ans.
+Art. 23a [Introduit le 27. 8. 2008]
 
-partenaires du dispositif en cas d'urgence.
-3 ... [Abrogé le 20. 9. 2000]
+Exécution par des professionnels
+Seules les personnes disposant d’une formation reconnue par les professionnels de la branche sont
+autorisées à exécuter les travaux de contrôle et d’entretien des installations d’entreposage et des
+systèmes de détection des fuites.
+Art. 23b [Introduit le 27. 8. 2008]
+Remplissage des installations
+1 Les installations d’entreposage peuvent être remplies jusqu'au niveau correspondant à leur volume utile.
+2 La personne chargée de remplir l’installation doit, avant de procéder au remplissage, déterminer la
 
+quantité de liquide qu’elle peut verser au maximum. Elle doit surveiller personnellement l’opération de
+remplissage et l’interrompre manuellement au plus tard lorsque le liquide atteint le niveau de remplissage
+maximum admissible.
+3 Si l’installation est munie d’une sonde de limiteur de remplissage, la sonde doit être reliée à l’organe de
+
+commande du véhicule-citerne avant le remplissage. Le remplissage est interdit si l’organe de commande
+signale un dérangement.
+4 Les réservoirs de transport dont le volume utile dépasse 450 litres et qui sont utilisés comme
+
+installations d’entreposage ne peuvent pas être remplis sur le lieu d’entreposage.
+5 Les petites citernes ne peuvent être remplies qu’au pistolet de remplissage.
+
+Art. 24 [Teneur du 27. 8. 2008]
+Lutte contre les accidents OPED [Teneur du 27. 8. 2008]
+L’OPED se dote d’un service de permanence pour la protection des eaux, assuré 24 heures sur 24. Il est
+chargé de prescrire les mesures de réhabilitation nécessaires après un accident qui implique des
+substances de nature à polluer les eaux.
 VII. Autorisation en matière de protection des eaux, principes et procédure
 Art. 25
 Autorisation obligatoire
@@ -520,8 +545,9 @@ les bâtiments et les parties de bâtiments avec production d'eaux usées;
 b
 
 les installations et les équipements servant à l'entreposage, au transvasement, au transport, au
-conditionnement, à l'utilisation et à la valorisation de substances pouvant altérer les eaux, ainsi
-qu'à l'élimination des résidus;
+conditionnement, à l'utilisation et à la valorisation de substances de nature à polluer les eaux,
+ainsi qu’à l’élimination des résidus de telles substances dans les secteurs particulièrement
+menacés (art. 32, al. 2 OEaux) [Teneur du 27. 8. 2008] ;
 
 c
 
@@ -535,7 +561,8 @@ l'article 22 de la loi du 11 novembre 1996 sur l'alimentation en eau [RSB 752.32
 
 e
 
-les fosses à purin, les fumières, les silos;
+les fosses à purin, les fumières, les silos et les canalisations à purin permanentes; [Teneur du 27.
+8. 2008]
 
 f
 
@@ -580,8 +607,8 @@ le déversement d'eaux usées industrielles et artisanales dans la canalisation;
 
 d
 
-la mise à découvert de la nappe phréatique aux fins de rabattement, ainsi que la dérivation et la
-déviation de cours d'eau;
+la mise à découvert ou le rabattement de la nappe phréatique [Teneur du 27. 8. 2008] , ainsi que la
+dérivation et la déviation de cours d'eau;
 
 e
 
@@ -594,8 +621,8 @@ les forages;
 
 g
 
-les constructions situées en dessous du niveau maximum de la nappe phréatique ainsi que les
-ouvrages spéciaux du génie civil sis dans une zone d'eaux souterraines.
+les constructions situées en dessous du niveau moyen [Teneur du 27. 8. 2008] de la nappe
+phréatique ainsi que les ouvrages spéciaux du génie civil sis dans une zone d'eaux souterraines.
 
 3 Nécessitent également une autorisation pour autant que le projet établi affecte une zone ou un périmètre
 
@@ -606,7 +633,8 @@ les fouilles, les déplacements de terrain et les travaux du même genre,
 
 b
 
-les travaux pour lesquels il est fait usage de matières ou de liquides pouvant altérer les eaux,
+les travaux pour lesquels il est fait usage de matières ou de liquides de nature à polluer les eaux
+[Teneur du 27. 8. 2008] ,
 
 c
 
@@ -669,7 +697,6 @@ utilisées pour préserver ou rétablir l'état conforme à la loi.
 C. Financement de l'assainissement
 Art. 31
 Règlement d'assainissement
-
 1 Les communes édictent un règlement sur l'organisation et le financement de l'assainissement.
 2 Le règlement communal prévoit la perception de taxes uniques et de taxes périodiques destinées à
 
@@ -706,14 +733,15 @@ exemple.
 au financement spécial.
 4 Les attributions au financement spécial telles qu'elles sont prévues au 2e alinéa ne dépassent pas 200
 
-francs par équivalent-habitant biochimique et par an. Les communes où le maintien de la valeur des
-équipements exige des attributions supérieures à ce montant peuvent adresser à l'OPED une demande de
-contribution financière au renouvellement des installations et ouvrages d'assainissement.
+francs par équivalent-habitant [Teneur du 27. 8. 2008] et par an. Les communes où le maintien de la valeur
+des équipements exige des attributions supérieures à ce montant peuvent adresser à l'OPED une
+demande de contribution financière au renouvellement des installations et ouvrages d'assainissement.
 5 Si le montant du financement spécial atteint 25 pour cent de la valeur de remplacement, il peut être
 
 renoncé partiellement ou totalement à des attributions au financement spécial. [Teneur du 13. 10. 2004]
 Art. 33
 Taxes de raccordement
+
 1 Pour couvrir les coûts d'investissement afférents à l'établissement et à l'adaptation des installations, une
 
 taxe de raccordement est perçue sur chaque raccordement.
@@ -742,7 +770,6 @@ de raccordement ou par des contributions.
 2 La taxe de base est perçue par logement ou par entreprise (industrie, artisanat, prestations de services)
 
 ou selon l'une des bases de calcul prévues à l'article 33, 2e alinéa.
-
 3 La taxe de consommation d'eau se fonde sur le volume d'eaux usées, qui est assimilé à la
 
 consommation d'eau. L'article 35 est réservé.
@@ -783,6 +810,7 @@ du volume des eaux usées produites et baser la taxe de consommation sur la cons
 
 usées par le coefficient de pollution pondéré.
 Art. 36
+
 Exigibilité
 1 La taxe de raccordement est exigible au moment du raccordement. Un acompte peut être perçu après le
 
@@ -806,7 +834,6 @@ convenir avec les exploitants de ces installations que ceux-ci versent directeme
 Art. 36b [Introduit le 22. 8. 2001]
 b Détermination de la charge polluante résiduelle et de la quantité d'eaux usées
 1 Les redevables déterminent la charge polluante résiduelle et la quantité d'eaux usées épurées.
-
 2 Si la charge polluante résiduelle ou la quantité d'eaux usées ne peuvent pas être déterminées, elles sont
 
 calculées d'après les valeurs mesurées l'année précédente pendant la même période ou évaluées sur la
@@ -850,6 +877,7 @@ de 90 pour cent au maximum des frais excédant ce montant.
 2 La demande est traitée par l'OPED.
 
 II. Subventions du Fonds [Introduit le 22. 8. 2001]
+
 Art. 36e [Introduit le 22. 8. 2001]
 Subventions du fonds
 a Demande
@@ -896,10 +924,10 @@ c Coûts de maintien de la valeur et équivalents-habitants
 1 Les coûts de maintien de la valeur correspondent aux apports au financement spécial pour le maintien
 
 de la valeur (art. 32, al. 2).
-2 Les équivalents-habitants correspondent à la charge biochimique des stations d'épuration mesurée sur
+2 Les équivalents-habitants correspondent à la charge moyenne des stations d'épuration mesurée sur la
 
-la base de la demande biochimique en oxygène (DBO5) ou de la demande chimique en oxygène (DCO).
-La ventilation des équivalents-habitants par commune se fait selon la clé de répartition des coûts (art. 15).
+base de la demande chimique en oxygène (DCO). La ventilation des équivalents-habitants par commune
+se fait selon la clé de répartition des coûts (art. 15). [Teneur du 27. 8. 2008]
 3 Pour les stations d'épuration ne disposant pas des données nécessaires, les équivalents-habitants sont
 
 évalués sur la base du nombre d'habitants et de la consommation d'eau des grandes entreprises sises
@@ -927,6 +955,7 @@ suivent la mise en service de l'ouvrage.
 E. Carte de protection des eaux [Les chapitres E à G correspondent aux anciens chapitres D à F]
 Art. 37
 Carte de protection des eaux
+
 1 La carte de protection des eaux comporte, sur les feuilles de la carte topographique au 1:25 000e ,
 
 l'indication des secteurs de protection des eaux et des aires d'alimentation, ainsi que des zones et
@@ -953,7 +982,6 @@ conformément au 1er alinéa seront reprises dans les autorisations en matière 
 Art. 39
 Inventaire
 1 L'OEH [Teneur du 26. 10. 2005] conserve et classe les études géologiques existantes.
-
 2 Toute personne intéressée peut les consulter.
 3 Les services cantonaux et les communes qui font réaliser une étude géologique ou hydrogéologique
 
@@ -1022,7 +1050,6 @@ a Agriculture
 1 La construction des installations d'entreposage des engrais de ferme liquides prévue à l'article 19 doit
 
 être achevée au plus tard le 31 octobre 2007.
-
 2 Les exploitations qui bénéficient de contributions aux termes de l'ordonnance fédérale sur les paiements
 
 directs versés dans l'agriculture [RS 910.13], ainsi que les exploitations agricoles dont les capacités
@@ -1054,6 +1081,7 @@ de compétences en matière de procédure d'autorisations de protection des eaux
 Art. 47
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juin 1999.
+
 Berne, 24 mars 1999
 Au nom du Conseil-exécutif,
 le président: Annoni
@@ -1073,10 +1101,11 @@ ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégiq
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
 13.10.2004 OC
-
 ROB 04–75; en vigueur dès le 1. 1. 2005
 26.10.2005 O
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 24.5.2006 O
 ROB 06–70; en vigueur dès le 1. 8. 2006
+27.8.2008 O
+ROB 08–95; en vigueur dès le 1. 11. 2008
