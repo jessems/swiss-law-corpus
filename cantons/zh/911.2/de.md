@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "911.2"
 title: "Verordnung über den Vollzug des bäuerlichen Bodenrechts"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/911.2-054.html"
+version: "2008-11-01"
+source: "https://zh.odat.ch/cc/911.2-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22277"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -61,9 +61,13 @@ Gegen Verfügungen des Amtes für Landschaft und Natur[^4] kann innert 30 Tagen 
 
 Die Belastungsgrenze ist im Grundbuch anzumerken. Bei landwirtschaftlichen Gewerben wird sie nach Massgabe der ganzen Betriebsfläche berechnet.
 
+###### § 6a[^5]
+
+Der Erwerbspreis für landwirtschaftliche Gewerbe oder Grundstücke gilt als übersetzt, wenn er die Preise für vergleichbare landwirtschaftliche Gewerbe oder Grundstücke in der betreffenden Gegend im Mittel der letzten fünf Jahre um mehr als 15% übersteigt (Art. 66 Abs. 2 BGBB).
+
 ###### § 7
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung des Bundes[^5] am 1. Januar 1994 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung des Bundes[^6] am 1. Januar 1994 in Kraft.
 
 <sup>2</sup> Auf denselben Zeitpunkt werden aufgehoben:
 
@@ -74,4 +78,5 @@ Die Belastungsgrenze ist im Grundbuch anzumerken. Bei landwirtschaftlichen Gewer
 [^2]: SR 211.412.11.
 [^3]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
 [^4]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 645). In Kraft seit 1. August 1998.
-[^5]: Genehmigt am 12. Januar 1994.
+[^5]: Eingefügt durch RRB vom 10. September 2008 (OS 63, 529; ABl 2008, 1529). In Kraft seit 1. November 2008.
+[^6]: Genehmigt am 12. Januar 1994.
