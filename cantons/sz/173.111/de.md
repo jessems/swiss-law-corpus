@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "173.111"
 title: "Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84342/de"
+version: "2008-11-01"
+source: "https://www.lexfind.ch/tolv/84344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17075"
 format: "pdf-layout"
 ---
@@ -113,7 +113,13 @@ Für die Beglaubigung einer Unterschrift oder eines Handzeichens beträgt die Ge
 
 <sup>3</sup> Im Bereich der Strassenverwaltung kann für Dienstleistungen und Auskünfte (wie Beratungen, Augenscheine und Stellungnahmen), die im Aufwand über eine Kurzberatung hinausgehen (mehr als eine Stunde Aufwand), nach dem Stundenansatz gemäss § 3 Abs. 2 bzw. gemäss Gebührentarif (Tiefbauamt, Dienstleistungen Strassenverwaltung) eine Gebühr erhoben werden.
 
-###### § 13[^11] Entschädigungen an Zeugen und Auskunftspersonen
+###### § 12a[^11] Gesuche nach dem Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz
+
+<sup>1</sup> Die Bearbeitung von Gesuchen, welche die eigenen Personendaten betreffen, ist gebührenfrei.
+
+<sup>2</sup> Die Bearbeitung von andern Gesuchen nach dem Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz ist gebührenfrei, wenn die nach §§ 10 und 12 berechnete Gebühr den Betrag von Fr. 40.-- nicht erreicht.
+
+###### § 13[^12] Entschädigungen an Zeugen und Auskunftspersonen
 
 <sup>1</sup> Zeugen, die einen Verdienstausfall nachweisen oder glaubhaft machen, erhalten eine Entschädigung von Fr. 40.- bis Fr. 200.- pro Stunde. Für andere Zeugen beträgt das Zeugengeld je nach Zeitaufwand Fr. 20.- bis Fr. 300.-.
 
@@ -125,23 +131,23 @@ Für die Beglaubigung einer Unterschrift oder eines Handzeichens beträgt die Ge
 
 Die Entschädigung des Sachverständigen und des Übersetzers wird von der Behörde, welche die Begutachtung veranlasst oder den Übersetzer beigezogen hat, nach Ermessen festgesetzt. § 8 ist sinngemäss anwendbar.
 
-###### § 15[^12] Reise-, Verpflegungs- und Nachtquartierentschädigungen
+###### § 15[^13] Reise-, Verpflegungs- und Nachtquartierentschädigungen
 
 Für Einzelbehörden, Zeugen, Auskunftspersonen, Sachverständige und Übersetzer darf eine Reise-, Verpflegungs- und Nachtquartierentschädigung gemäss den Bestimmungen über die Personal- und Besoldungsverordnung belastet werden.
 
 # III. Gebühren für die Verwaltungsrechtspflege und die allgemeine Staats- und Gemeindeverwaltung
 
-###### § 16[^13] Gemeindekanzlei
+###### § 16[^14] Gemeindekanzlei
 
 Nr. Fr.
 
 | 1 Abfassung und Beurkundung einer öffentlichen letztwilligen Verfügung | 60.- bis 600.- |
 |---|---|
 
-###### § 16a[^14] Einwohnerkontrolle
+###### § 16a[^15] Einwohnerkontrolle
 
-| 1a | Ausstellung eines Niederlassungsausweises | 10.- |
-|---|---|---|
+| 1a Ausstellung eines Niederlassungsausweises | 10.- |
+|---|---|
 
 1b Ausstellung oder Erneuerung eines Aufenthaltsausweises 30.- 1c Entgegennahme der Meldung einer Geschäftseröffnung 10.- 1d Erteilung von Auskünften an Private (unter Berücksichtigung der Datenschutzbestimmungen) Adressen 5.-
 
@@ -153,13 +159,13 @@ Nr. Fr.
 
 In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Kosten von Publikationen usw.) nicht inbegriffen.
 
-###### § 17[^15] Gemeindepräsidium
+###### § 17[^16] Gemeindepräsidium
 
 | 2 Amtliche Verfügungen | 30.- bis 500.- |
 |---|---|
 | 3 Amtliche Leitung von öffentlichen Versteigerungen, von Gründungsversammlungen und ähnlichen Veranstaltungen | 110.- bis 600.- |
 
-###### § 18[^16] Vormundschaftsbehörde
+###### § 18[^17] Vormundschaftsbehörde
 
 | 4 Protokollführung bei der Eröffnung einer letztwilligen Verfügung | 30.- bis 100.- |
 |---|---|
@@ -172,55 +178,50 @@ In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Koste
 |---|---|
 | 9 Hinterlegung und Änderung der Registrierung einer letztwilligen Verfügung | 40.- |
 | 10 Erbbescheinigungen | 60.- bis 700.- |
+| 11 Eröffnung einer letztwilligen Verfügung | 40.- bis 300.- |
+| 12 Genehmigung von Rechtsgeschäften | 40.- bis 300.- |
+| 13 Erstmalige Entgegennahme des Mündelvermögens zur Aufbewahrung und Vormerkung: bei Vermögen bis Fr. 10 000.- | 30.- |
+| bei Vermögen über Fr. 10 000.- Die gleiche Gebühr wird erhoben beim endgültigen Rückzug des Vermögens. | 50.- |
+| 14 Einvernahmen: für jede halbe Stunde | 25.- |
 
-11 Eröffnung einer letztwilligen Verfügung 40.- bis 300.-
-
-| 12 | Genehmigung von Rechtsgeschäften | 40.- | bis | 300.- |
-|---|---|---|---|---|
-
-13 Erstmalige Entgegennahme des Mündelvermögens zur Aufbewahrung und Vormerkung: bei Vermögen bis Fr. 10 000.- 30.- bei Vermögen über Fr. 10 000.- 50.- Die gleiche Gebühr wird erhoben beim endgültigen Rückzug des Vermögens.
-
-| 14 | Einvernahmen: für jede halbe Stunde | 25.- |
-|---|---|---|
-
-###### § 19[^17] Gemeinderat
+###### § 19[^18] Gemeinderat
 
 15 Konzessionen für die Beanspruchung von Gemeindegut: Die einmalige und jährliche Gebühr richtet sich nach der Bedeutung der Anlage.
 
-| 16 | Erlass von Verfügungen | 60.- | bis 20 000.- |
-|---|---|---|---|
-| 17 | Behandlung anderer Geschäfte | 60.- | bis 4 000.- |
+| 16 Erlass von Verfügungen | 60.- | bis 20 000.- |
+|---|---|---|
+| 17 Behandlung anderer Geschäfte | 60.- | bis 4 000.- |
 
-###### § 20[^18] Betreibungsamt
+###### § 20[^19] Betreibungsamt
 
 18 Für die Aufnahme und Ausfertigung von Wechselprotesten sind die Ansätze der Pfändung im Betreibungsverfahren sinngemäss anzuwenden.
 
-###### § 21[^19] Bezirksbehörden
+###### § 21[^20] Bezirksbehörden
 
 19 Die Gebührenansätze der Gemeinden sind sinngemäss für die Amtshandlungen der Bezirksbehörden anzuwenden.
 
-###### § 22[^20] Steuerkommission
+###### § 22[^21] Steuerkommission
 
 | 20 Behandlung und Entscheid im Einspracheverfahren | 50.- | bis 2 000.- |
 |---|---|---|
 
-###### § 23[^21] Departemente des Regierungsrates und kantonale Amtsstellen
+###### § 23[^22] Departemente des Regierungsrates und kantonale Amtsstellen
 
-| 21 | Erlass von Verfügungen | 50.- bis 20 000.- |
-|---|---|---|
-| 22 | Behandlung anderer Geschäfte | 50.- bis 10 000.- |
+| 21 Erlass von Verfügungen | 50.- bis 20 000.- |
+|---|---|
+| 22 Behandlung anderer Geschäfte | 50.- bis 10 000.- |
 
-###### § 24[^22] Regierungsrat
+###### § 24[^23] Regierungsrat
 
 23 Konzessionen für die Beanspruchung von Staatsgut: Die einmalige und jährliche Gebühr ist nach der Bedeutung der Anlage festzulegen.
 
-| 24 | Erlass von Verfügungen | 50.- | bis 20 000.- |
-|---|---|---|---|
-| 25 | Behandlung anderer Geschäfte | 50.- | bis 10 000.- |
+| 24 Erlass von Verfügungen | 50.- | bis 20 000.- |
+|---|---|---|
+| 25 Behandlung anderer Geschäfte | 50.- | bis 10 000.- |
 
 26 Für die Verwaltungsrechtssprechung gelten die Ansätze des Verwaltungsgerichtes.
 
-###### § 25[^23] Verwaltungsgericht
+###### § 25[^24] Verwaltungsgericht
 
 | 27 Behandlung und Entscheid einer Vor- oder Zwischenfrage, wenn sie nicht mit der Hauptsache entschieden wird | 60.- bis 700.- |
 |---|---|
@@ -233,20 +234,15 @@ In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Koste
 
 # IV. Gebühren für die Strafrechtspflege
 
-###### § 26[^24] Verfahren bei Verbrechen und Vergehen
+###### § 26[^25] Verfahren bei Verbrechen und Vergehen
 
-A. Untersuchung
+A. Untersuchung Nr. Fr.
 
-Nr. Fr.
+| 1 | Amtshandlungen der gerichtlichen Polizei (Hausdurchsuchungen, Beschlagnahmen, Tatbestandesaufnahmen, Gutachtenberichte, Pläne, Leumundsberichte, Ausführung von Vorführungs- und Haftbefehlen, Teilnahme an oder Durchführung von Einvernahmen, Ermittlungen, Aktenauswertung usw.) je angebrochene halbe Stunde | 40.- |
+|---|---|---|
 
-| 1 | Amtshandlungen der gerichtlichen Polizei |
-|---|---|
-
-(Hausdurchsuchungen, Beschlagnahmen, Tatbestandesaufnahmen, Gutachtenberichte, Pläne, Leumundsberichte, Ausführung von Vorführungs- und Haftbefehlen, Teilnahme an oder Durchführung von Einvernahmen, Ermittlungen, Aktenauswertung usw.)
-
-| je angebrochene halbe Stunde | 40.- |
-|---|---|
 | 2 Erlass von Verfügungen im Untersuchungsverfahren | 30.- bis 600.- |
+|---|---|
 | 3 Durchführung der Strafuntersuchung (Beweisabnahmen, Aktenstudium usw.) | 60.- bis 100 000.- |
 
 B. Einstellung / Strafbefehl / Anklage
@@ -268,64 +264,67 @@ C. Einzelrichter / Gericht
 | 13 Erläuterung eines Entscheides | 100.- bis 900.- |
 | 14 Behandlung einer Haftbeschwerde durch Gerichtspräsident | 60.- bis 900.- |
 
-###### § 27[^25] Verfahren bei Übertretungen
+###### § 27[^26] Verfahren bei Übertretungen
 
-| 15 Erlass einer Strafverfügung | 20.- bis 300.- |
-|---|---|
-| 16 Einstellungsverfügung | 30.- bis 300.- |
-| 17 Einsprache und Anklage an Einzelrichter | 60.- bis 1 500.- |
+| 15 Erlass einer Strafverfügung | 20.- bis | 300.- |
+|---|---|---|
+| 16 Einstellungsverfügung | 30.- bis | 300.- |
 
-18 Im Übrigen gelten die Gebührenansätze nach § 26.
+17 Einsprache und Anklage an Einzelrichter 60.- bis 1 500.- 18 Im Übrigen gelten die Gebührenansätze nach § 26.
 
-###### § 28[^26] Verfahren gegen Kinder und Jugendliche
+###### § 28[^27] Verfahren gegen Kinder und Jugendliche
 
 19 In Verfahren gegen Jugendliche können die Gebühren zur Hälfte erlassen werden.
 
-###### § 29[^27] Begnadigung
+###### § 29[^28] Begnadigung
 
 | 21 Behandlung und Beurteilung eines Begnadigungsgesuches | 100.- bis 1 000.- |
 |---|---|
 
-###### § 30[^28] Besondere Bestimmungen
+###### § 30[^29] Besondere Bestimmungen
 
 Für die Tätigkeit der gerichtlichen Polizei setzt der Regierungsrat die Gebührenvergütung der Bezirke an den Kanton fest. Der Regierungsrat regelt das Abrechnungsverfahren.
 
 # V. Gebühren für die Zivilrechtspflege
 
-###### § 31[^29] Vermittler
+###### § 31[^30] Vermittler
 
 Nr. Fr.
 
 | 1 Vermittlungsvorstand | 100.- | bis | 500.- |
 |---|---|---|---|
-| Damit sind Gebühren und Auslagen des Sühneverfahrens pauschal abgegolten. Vorbehalten bleibt § 76 ZPO. Für die Tätigkeit als Einzelrichter gelten die Ansätze von § 33. |  |  |  |
 
-###### § 32[^30] Gerichtskanzleien
+Damit sind Gebühren und Auslagen des Sühneverfahrens pauschal abgegolten. Vorbehalten bleibt § 76 ZPO. Für die Tätigkeit als Einzelrichter gelten die Ansätze von § 33.
+
+###### § 32[^31] Gerichtskanzleien
 
 | 2 Anlage des Aktenheftes, Protokoll- und Buchführung | 40.- bis 400.- |
 |---|---|
 | 3 Redaktion eines Entscheides | 100.- bis 6 000.- |
 
-###### § 33[^31] Einzelrichter und Bezirksgericht
+###### § 33[^32] Einzelrichter und Bezirksgericht
 
 | 4 Behandlung durch den Einzelrichter und Entscheid des Einzelrichters | 100.- bis 50 000.- |
 |---|---|
 | 5 Prüfung und Unterzeichnung von Gülten und Schuldbriefen: bis zum Wert von Fr. 100 000.- von Fr. 100 001.- bis Fr. 2 000 000.-, pro | 10.- |
 | Fr. 10 000.- | 1.- |
-| über Fr. 2 000 000.- 6 Behandlung durch das Bezirksgericht und | 200.- |
-| Entscheid des Bezirksgerichtes | 100.- bis 100 000.- |
+| über Fr. 2 000 000.- | 200.- |
+| 6 Behandlung durch das Bezirksgericht und Entscheid des Bezirksgerichtes | 100.- bis 100 000.- |
 
-###### § 34[^32] Kantonsgericht
+###### § 34[^33] Kantonsgericht
 
-| 7 | Behandlung und Entscheid einer Berufung Behandlung und Entscheid eines Rekurses, einer Nichtigkeitsbeschwerde, einer Beschwerde oder einer Revision | 500.- bis 100 000.- 200.- bis 20 000.- |
+| 7 Behandlung und Entscheid einer Berufung | 500.- bis 100 000.- |
+|---|---|
+| Behandlung und Entscheid eines Rekurses, einer Nichtigkeitsbeschwerde, einer Beschwerde oder einer Revision | 200.- bis 20 000.- |
+| 8 Verfügungen des Präsidenten | 100.- bis 10 000.- |
+
+Ist das Kantonsgericht erste Instanz, so gelten die Ansätze des Bezirksgerichtes.
+
+###### § 35[^34] Gemeinsame Bestimmungen für Einzelrichter, Bezirksgericht und Kantonsgericht
+
+| 9 Erläuterung eines Entscheides | 100.- | bis 900.- |
 |---|---|---|
-| 8 | Verfügungen des Präsidenten Ist das Kantonsgericht erste Instanz, so gelten die Ansätze des Bezirksgerichtes. | 100.- bis 10 000.- |
-
-###### § 35[^33] Gemeinsame Bestimmungen für Einzelrichter, Bezirksgericht und Kantonsgericht
-
-| 9 | Erläuterung eines Entscheides | 100.- | bis 900.- |
-|---|---|---|---|
-| 10 | Beweismassnahmen ausserhalb eines Verfahrens des betreffenden Gerichtes | 60.- | bis 1 500.- |
+| 10 Beweismassnahmen ausserhalb eines Verfahrens des betreffenden Gerichtes | 60.- | bis 1 500.- |
 
 11 Wird ein Verfahren abgeschrieben, so kann die Gebühr unter den Mindestansatz herabgesetzt werden.
 
@@ -333,13 +332,13 @@ Nr. Fr.
 
 # VI. Schlussbestimmung
 
-###### § 36[^34]
+###### § 36[^35]
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^35]
+<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^36]
 
-[^1]: GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS 17-518), vom 18. Dezember 1990 (GS 18-75), vom 1. Dezember 1992 (GS 18-288), vom 29. November 1994 (GS 18-517), vom 17. Dezember 1996 (GS 19-172), vom 14. Dezember 1999 (GS 19-478), vom 10. Dezember 2002 (GS 20-347), vom 2. Dezember 2003 (GS 20-468), vom 7. Dezember 2004 (GSl 20-621) und vom 19. Dezember 2006 (GS 21-107).
+[^1]: GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS 17-518), vom 18. Dezember 1990 (GS 18-75), vom 1. Dezember 1992 (GS 18-288), vom 29. November 1994 (GS 18-517), vom 17. Dezember 1996 (GS 19-172), vom 14. Dezember 1999 (GS 19-478), vom 10. Dezember 2002 (GS 20-347), vom 2. Dezember 2003 (GS 20-468), vom 7. Dezember 2004 (GS 20-621), vom 19. Dezember 2006 (GS 21-107) und vom 28. Oktober 2008 (V zum Öffentlichkeits- und Datenschutzgesetz, GS 22-36a).
 [^2]: In der Fassung gemäss § 240 ZPO (GS 16-563).
 [^3]: Abs. 2 neu eingefügt am 18. Dezember 1990. In Kraft getreten am 1. Januar 1991.
 [^4]: Abs. 1 in der Fassung vom 18. Dezember 1990 und Abs. 2 in der Fassung vom 1. Dezember 1992.
@@ -349,28 +348,29 @@ Nr. Fr.
 [^8]: Überschrift in der Fassung vom 29. November 1994, Abs. 1 in der Fassung vom 7. Dezember 2004 und Abs. 2 in der Fassung vom 1. Dezember 1992.
 [^9]: Fassung vom 7. Dezember 2004.
 [^10]: Fassung vom 7. Dezember 2004.
-[^11]: Überschrift und Abs. 3 (neu) in der Fassung vom 18. Dezember 1990; Abs. 1 in der Fassung vom 2. Dezember 2003.
-[^12]: Fassung vom 1. Dezember 1992.
-[^13]: Nr. 1 in der Fassung vom 1. Dezember 1992 und Nr. 2 aufgehoben am 17. Dezember 1996.
-[^14]: Neu eingefügt am 2. Dezember 2003.
-[^15]: Die bisherigen Nrn. 3 und 4 wurden in der Fassung vom 17. Dezember 1996 zu Nrn. 2 und 3.
-[^16]: Nr. 5 in der Fassung vom 14. Dezember 1999, Nrn. 6 bis 14 in der Fassung vom 1. Dezember 1992 und Nr. 4 neu eingefügt am 17. Dezember 1996.
-[^17]: Nr. 17 in der Fassung vom 1. Dezember 1992 und Nr. 16 in der Fassung vom 17. Dezember 1996.
-[^18]: Die bisherige Nr. 17 wird neu Nr. 18 (Änderung vom 18. Dezember 1990).
-[^19]: Die bisherige Nr. 18 wird neu Nr. 19 (Änderung vom 18. Dezember 1990).
-[^20]: Fassung vom 7. Dezember 2004.
-[^21]: In der Fassung vom 1. Dezember 1992.
-[^22]: Nrn. 24 und 25 in der Fassung vom 1. Dezember 1992.
-[^23]: Nrn. 27, 28, 30 und 31 in der Fassung vom 1. Dezember 1992 und Nr. 29 in der Fassung vom 19. Dezember 2006.
-[^24]: Nrn. 2, 8, 9, 11 und 14 in der Fassung vom 1. Dezember 1992, Nrn. 5, 7 und 13 in der Fassung vom 17. Dezember 1996, Nrn. 1, 3, 4, 6 und 10 in der Fassung vom 7. Dezember 2004 und Nr. 12 in der Fassung vom 19. Dezember 2006.
-[^25]: Nr. 18 in der Fassung vom 18. Dezember 1990 und Nrn. 15-17 in der Fassung vom 1. Dezember 1992.
-[^26]: Die bisherigen Nrn. 18 und 19 werden neu zu Nrn. 19 und 20 (Änderung vom 8. Dezember 1990). Nr. 20 aufgehoben am 14. Dezember 1999.
-[^27]: In der Fassung vom 18. Dezember 1990.
-[^28]: In der Fassung vom 11. Dezember 1984.
-[^29]: In der Fassung vom 14. Dezember 1999.
-[^30]: Nr. 2 in der Fassung vom 1. Dezember 1992 und Nr. 3 in der Fassung vom 19. Dezember 2006.
-[^31]: Nr. 5 in der Fassung vom 18. Dezember 1990; Nrn. 4 und 6 in der Fassung vom 7. Dezember 2004.
-[^32]: Nrn. 7 und 8 in der Fassung vom 7. Dezember 2004.
-[^33]: Nrn. 11 und 12 in der Fassung vom 18. Dezember 1990, Nr. 10 in der Fassung vom 1. Dezember 1992 und Nr. 9 in der Fassung vom 17. Dezember 1996.
-[^34]: In der Fassung vom 11. Dezember 1994.
-[^35]: Änderungen vom 10. Dezember 2002 sind am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1984), vom 7. Dezember 2004 am 1. Januar 2005 (Abl 2004 2100) und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2312) in Kraft getreten.
+[^11]: Neu eingefügt am 28. Oktober 2008.
+[^12]: Überschrift und Abs. 3 (neu) in der Fassung vom 18. Dezember 1990; Abs. 1 in der Fassung vom 2. Dezember 2003.
+[^13]: Fassung vom 1. Dezember 1992.
+[^14]: Nr. 1 in der Fassung vom 1. Dezember 1992 und Nr. 2 aufgehoben am 17. Dezember 1996.
+[^15]: Neu eingefügt am 2. Dezember 2003.
+[^16]: Die bisherigen Nrn. 3 und 4 wurden in der Fassung vom 17. Dezember 1996 zu Nrn. 2 und 3.
+[^17]: Nr. 5 in der Fassung vom 14. Dezember 1999, Nrn. 6 bis 14 in der Fassung vom 1. Dezember 1992 und Nr. 4 neu eingefügt am 17. Dezember 1996.
+[^18]: Nr. 17 in der Fassung vom 1. Dezember 1992 und Nr. 16 in der Fassung vom 17. Dezember 1996.
+[^19]: Die bisherige Nr. 17 wird neu Nr. 18 (Änderung vom 18. Dezember 1990).
+[^20]: Die bisherige Nr. 18 wird neu Nr. 19 (Änderung vom 18. Dezember 1990).
+[^21]: Fassung vom 7. Dezember 2004.
+[^22]: In der Fassung vom 1. Dezember 1992.
+[^23]: Nrn. 24 und 25 in der Fassung vom 1. Dezember 1992.
+[^24]: Nrn. 27, 28, 30 und 31 in der Fassung vom 1. Dezember 1992 und Nr. 29 in der Fassung vom 19. Dezember 2006.
+[^25]: Nrn. 2, 8, 9, 11 und 14 in der Fassung vom 1. Dezember 1992, Nrn. 5, 7 und 13 in der Fassung vom 17. Dezember 1996, Nrn. 1, 3, 4, 6 und 10 in der Fassung vom 7. Dezember 2004 und Nr. 12 in der Fassung vom 19. Dezember 2006.
+[^26]: Nr. 18 in der Fassung vom 18. Dezember 1990 und Nrn. 15-17 in der Fassung vom 1. Dezember 1992.
+[^27]: Die bisherigen Nrn. 18 und 19 werden neu zu Nrn. 19 und 20 (Änderung vom 8. Dezember 1990). Nr. 20 aufgehoben am 14. Dezember 1999.
+[^28]: In der Fassung vom 18. Dezember 1990.
+[^29]: In der Fassung vom 11. Dezember 1984.
+[^30]: In der Fassung vom 14. Dezember 1999.
+[^31]: Nr. 2 in der Fassung vom 1. Dezember 1992 und Nr. 3 in der Fassung vom 19. Dezember 2006.
+[^32]: Nr. 5 in der Fassung vom 18. Dezember 1990; Nrn. 4 und 6 in der Fassung vom 7. Dezember 2004.
+[^33]: Nrn. 7 und 8 in der Fassung vom 7. Dezember 2004.
+[^34]: Nrn. 11 und 12 in der Fassung vom 18. Dezember 1990, Nr. 10 in der Fassung vom 1. Dezember 1992 und Nr. 9 in der Fassung vom 17. Dezember 1996.
+[^35]: In der Fassung vom 11. Dezember 1994.
+[^36]: Änderungen vom 10. Dezember 2002 sind am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1984), vom 7. Dezember 2004 am 1. Januar 2005 (Abl 2004 2100), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2312) und vom 28. Oktober 2008 am 1. November 2008 (Abl 2008 2248) in Kraft getreten.
