@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/11788/de"
+version: "2008-11-02"
+source: "https://www.lexfind.ch/tolv/11789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ V vom 13. 4. 1922.
 2)
 
 1
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
@@ -165,7 +165,7 @@ seit 1. 1. 2000); Ziff. 4, 5 und 6 in der Fassung des RRB vom 17. 10. 1995 (wirk
 11)
 
 3
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
@@ -313,7 +313,7 @@ aufgehoben durch § 10 der V über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam
 § 38 Abschn. II Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben werden.
 
 5
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
@@ -423,7 +423,7 @@ Titel in der Fassung der V vom 22. 12. 1980.
 17)
 
 7
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
@@ -511,7 +511,7 @@ Sonderrechtsänderung: Fr. 100.–.
 Aufhebung des Stockwerkeigentums: Fr. 200.–.
 
 9
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
@@ -584,7 +584,7 @@ Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betre
 § 51a aufgehoben durch RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
 
 11
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
@@ -637,23 +637,27 @@ Abgabe von einzelnen Koordinaten pro Anzahl=k . . . √––
 k × Fr. 26.–
 Abgabe von georeferenzierten Gebäudeadressen . . . √k × Fr. 10.–
 Die Grundgebühr pro Auftrag beträgt Fr. 83.–.
-3. Aus- und Weitergabe von Plänen und Geodaten im Rasterformat
-Die Gebühr für die Abgabe von Plan- und Rasterdatenauszügen sowie
-Auswertungen der amtlichen Vermessung, des Leitungskatasters sowie
-weiterer Geodaten richtet sich nach unten stehenden Tarifen.
+
 23)
 
 12
 
-Abschn. E sowie § 52 Ziff. 7 in der Fassung des RRB vom 7. 1. 2003 (wirksam
-seit 19. 1. 2003); Ziff. 1–6 in der Fassung des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1. 2006, publiziert am 13. 5. 2006);
-Ziff. 10 samt Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
-2006).
+§ 52 Ziff. 1, 2, 3 Einleitungsgesetz sowie lit. a und b, 4, 5 und 6 in der Fassung
+des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1.
+2006, publiziert am 13. 5. 2006); Ziff. 3 Titel und lit. c in der Fassung des RRB
+vom 28. 10. 2008 (wirksam seit 2. 11. 2008); Abschnittstitel E sowie Ziff. 7 in der
+Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003); Ziff. 10 samt Titel in
+der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 
 Einführungsgesetz zum ZGB: V
 
 211.110
 
+3. Aus- und Weitergabe von Plänen und Geodaten im Rasterformat
+und Abgeltung von Reproduktions- und Urheberrechten23)
+Die Gebühr für die Abgabe von Plan- und Rasterdatenauszügen sowie
+Auswertungen der amtlichen Vermessung, des Leitungskatasters sowie
+weiterer Geodaten richtet sich nach unten stehenden Tarifen.
 Für Dauerbenutzer wird eine jährliche Benutzungsgebühr erhoben,
 welche durch Vertrag zu regeln ist. Für Schulen aller Stufen kann die
 Gebühr herabgesetzt werden. Für den Bezug über das Internet kann
@@ -682,25 +686,39 @@ für Stadt- und Ortspläne in den Massstäben
 Fr. 7.–
 für Orthofotos und historische Planwerke (grossmassstäblich) sowie Pläne der amtlichen Vermessung 1:2 000, 1:500 . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Fr. 331.–
-c) Gebühren für Reproduktion und Veröffentlichung zu gewerblichen Zwecken und Abgeltung der kantonalen Urheberrechte gestützt auf die Verordnung des Bundesrates über die Reproduktion von Daten der Amtlichen Vermessung vom 9. September
-1998 und die Verordnung des EJPD über die Reproduktion von
-Daten der amtlichen Vermessung vom 9. September 1998 werden für Reproduktion von Auszügen und Auswertungen zu gewerblichen Zwecken sowie Veröffentlichungen, die auf der
-Grundlage der amtlichen Vermessung erstellt werden, Gebühren erhoben.
-Für direkte Reproduktionen, Vergrösserungen, Verkleinerungen oder Nachahmungen des Offiziellen Stadtplanes «Basel und
-Umgebung», der Stadt- und Ortspläne TAB und daraus abgeleiteter Produkte sowie von Orthofotos aus Luftbildern, werden
-zur Gebührenbemessung die Bundesverordnungen angewendet.
-Es wird dabei von der gesamten benützten Fläche (inkl. Ausland
-und Kanton Basel-Landschaft) ausgegangen. Für die Abgeltung
-der kantonalen Urheberrechte und für die bewilligte Auflage
-wird ein Zuschlag von höchstens 100% der auf Grund des Bundestarifes ermittelten Gebühr erhoben.
+c) Abgeltung von Reproduktions- und Urheberrechten
+Für die gewerbliche Nutzung und Veröffentlichung von Rasterdatenauszügen des Orthofotos, des offiziellen Stadtplans, der
+Stadt- und Ortspläne des Trinationalen Eurodistricts Basel
+(TEB) und daraus abgeleiteten Produkten werden für die Abgeltung der Urheberrechte Gebühren erhoben. Die Gebühr beträgt
+pro Auftrag mindestens CHF 60. Für Eigengebrauch nach
+Art. 19 des Urheberrechtsgesetzes wird keine Urheberrechtsgebühr erhoben.
+Die Urheberrechtsgebühr (G) für gewerbliche Nutzung errechnet sich nach der Formel:
+G = 1/M × F × I × A
+M: Massstabszahl
+F: Fläche in km2
+I: Faktor für Informationsdichte
+A: Auflagenhöhe
 
 13
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+Der Faktor für die Informationsdichte (I) beträgt:
+für Orthofoto . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7
+für den Offiziellen Stadtplan . . . . . . . . . . . . . . . . . .
+39
+für die Stadt- und Ortspläne (TEB) . . . . . . . . . . . .
+19
+für eine Web-Veröffentlichung . . . . . . . . . . . . . . . .
+7
+Bei verminderter Informationsdichte oder verminderter Intensität der Nutzung kann die Gebühr bis maximal 60% reduziert
+werden.
+Anerkannte gemeinnützige Organisationen müssen keine Urheberrechtsgebühr entrichten, wenn der Rechnungsbetrag weniger
+als CHF 100 beträgt.
 4. Aus- und Weitergabe von Geodaten im Vektorformat
 Die Gebühr für die Abgabe von Auszügen und Auswertungen der amtlichen Vermessung, dem Leitungskataster sowie weiterer Geodaten im
 Vektorformat richtet sich nach den beanspruchten Flächenausschnitten und Informationsebenen.
@@ -778,7 +796,7 @@ Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes
 infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
 
 15
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
@@ -876,7 +894,7 @@ der Eidgenössischen Vermessungsdirektion) genehmigten Ansätze. Die jeweils gel
 auf und kann dort eingesehen werden.
 
 17
-1. 1. 2007 75
+1. 10. 2008 80
 
 211.110
 
