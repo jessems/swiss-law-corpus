@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Accordo internazionale 1994 del 26 gennaio 1994 sui legni tropicali (con All.)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20070101-it-pdf-a.pdf"
+version: "2008-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20081103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20081103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 14 marzo 19962
 Ratificato dalla Svizzera con strumento depositato il 10 giugno 1996
 Entrato in vigore per la Svizzera a titolo provvisorio il 1° gennaio 1997
 
-(Stato 27 dicembre 2006)
+(Stato 3 novembre 2008)
 
 Preambolo
 Le Parti contraenti,
@@ -111,7 +111,7 @@ aiutare i membri a realizzare una strategia volta a garantire che, entro il
 2000, le esportazioni di legno e di prodotti derivati dai legni tropicali
 provengano da fonti gestite in maniera sostenibile;
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -226,7 +226,7 @@ presenti e votanti e almeno la metà più uno dei suffragi espressi dai membri
 consumatori presenti e votanti, conteggiati separatamente;
 4
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -329,7 +329,7 @@ vicepresidente oppure di ambedue con voto speciale del Consiglio.
 
 6
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -442,7 +442,7 @@ le decisioni e raccomandazioni del Consiglio sono adottate con voto a maggioranz
 
 8
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -544,7 +544,7 @@ dalla legge nazionale, per gli emolumenti corrisposti dall’Organizzazione al p
 
 10
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -665,7 +665,7 @@ progetti», esso riesamina la situazione e prende le decisioni del caso.
 
 12
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -769,7 +769,7 @@ nella sessione successiva. Si procede quindi alla pubblicazione del prospetto ri
 
 14
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -910,7 +910,7 @@ f)
 favorire la cooperazione tecnica a favore dei Paesi membri in via di sviluppo
 per migliorarne i servizi statistici pertinenti.
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -1052,7 +1052,7 @@ esaminare l’incidenza del programma di lavoro annuale dell’Organizzazione
 sul bilancio e le eventuali misure da prendere per garantire le risorse necessarie alla sua esecuzione, nonché rivolgere le pertinenti raccomandazioni al
 Consiglio;
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -1175,7 +1175,7 @@ del Consiglio in materia sono definitive e vincolanti.
 
 20
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 Art. 32
 
@@ -1292,7 +1292,7 @@ governi di Paesi consumatori, detentori di almeno il 70 per cento del totale dei
 
 [RU 1991 1827]
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -1394,7 +1394,7 @@ c)
 
 dell’esclusione dal presente accordo a norma dell’articolo 44.
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 0.921.11
 
@@ -1441,10 +1441,10 @@ del presente accordo.
 10
 
 Il presente Acc. é stato prorogato fino al 31 dic. 2003 dalla Dec. 4 del Consiglio del
-30 mag. 2000 (RU 2003 1452), fino al 31 dic. 2004 dalla Dec. 9 del Consiglio del 4 nov.
-2003 (RU 2004 3297) e fino all’entrata in vigore a titolo definitivo o provvisorio del Acc.
-internazionale del 2006 sui legni tropicali dalla Dec. 3 del Consiglio dell'11 nov. 2006
-(RU 2006 5993).
+30 mag. 2000 (RU 2003 1452), fino al 31 dic. 2004 dalla Dec. 9 del Consiglio del
+4 nov. 2003 (RU 2004 3297) e fino all’entrata in vigore a titolo definitivo o provvisorio
+del Acc. internazionale del 2006 sui legni tropicali dalla Dec. 3 del Consiglio
+dell’11 nov. 2006 (RU 2006 5993).
 
 25
 
@@ -1477,7 +1477,7 @@ tutti egualmente fede.
 
 0.921.11
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
 Allegato A
 
@@ -1635,25 +1635,28 @@ Totale 1000
 
 0.921.11
 
-Legni tropicali - Acc.
+Legni tropicali. Acc.
 
-Campo d’applicazione dell’accordo il 17 marzo 200412
-Durante una riunione convocata il 13 settembre 1996 a Ginevra dalla Segreteria
-generale dell’Organizzazione delle Nazioni Unite, l’organizzazione intergovernativa
-e i Governi seguenti hanno deciso di mettere in vigore l’accordo a titolo provvisorio
-e integralmente, a contare dal 1° gennaio 1997:
+Campo d’applicazione il 3 novembre 200812
+Durante una riunione convocata il 13 settembre 1996 a Ginevra dal Segretario generale dell’Organizzazione delle Nazioni Unite, l’organizzazione intergovernativa e i
+Governi qui appresso, che hanno firmato definitivamente il presente Accordo oppure
+lo hanno ratificato, accettato o approvato conformemente all’articolo 38 paragrafo 2
+oppure hanno notificato al depositario conformemente all’articolo 40 che applicheranno il presente Accordo a titolo temporaneo, hanno deciso di mettere in vigore
+l’Accordo tra di loro a titolo provvisorio e integralmente:
 Australia
-Austria14
+Austria
 Belgio
-Brasile15
+Bolivia
+Brasile
 Cambogia
 Camerun
 Canada
-Centrafricana, Repubblica17
+Centrafricana, Repubblica
 Cina
 Colombia
-Congo
-Congo, Repubblica democratica21
+Comunità europea*
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea del Sud
 Costa d’Avorio
 Danimarca
@@ -1665,67 +1668,62 @@ Finlandia
 Francia
 Gabon
 Germania
-Ghana
-Giappone
-Grecia23
 
 12
 13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
 
-Guatemala13
+Ghana
+Giappone
+Grecia
+Guatemala
+Guyana
 Honduras
 India
 Indonesia
-Irlanda16
+Irlanda
+Italia*
+Liberia
 Lussemburgo
 Malaysia
-Messico18
+Messico
 Myanmar
-Nepal19
-Nigeria20
+Nepal
+Nigeria
 Norvegia
-Nuova Zelanda
-Paesi Bassi
+Nuova Zeland
+Paesi Bassi13
 Panama
-Papuasia-Nuova Guinea
+Papua Nuova Guinea
 Perù
-Regno Unito
-Spagna
-Stati Uniti
-Svezia
-Svizzera
-Thailandia
-Vanuatu22
-CE
+Polonia
+Portogallo
 
-Il campo d’applicazione dettagliato sarà pubblicato al momento dell’entrata in vigore a
-titolo definitivo dell’accordo.
-Entrato in vigore, a titolo provvisorio, il 3 mag. 2001
-Entrato in vigore, a titolo provvisorio, il 16 mag. 1997.
-Entrato in vigore, a titolo provvisorio, il 28 nov. 1997.
-Entrato in vigore, a titolo provvisorio, il 18 ago. 2000.
-Entrato in vigore, a titolo provvisorio, il 23 mag. 1997.
-Entrato in vigore, a titolo provvisorio, il 11 mar. 2004.
-Entrato in vigore, a titolo provvisorio, il 23 mag. 1997.
-Entrato in vigore, a titolo provvisorio, il 28 feb. 2002.
-Entrato in vigore, a titolo provvisorio, il 27 mar. 1997.
-Entrato in vigore, a titolo provvisorio, il 19 mag. 2000.
-Entrato in vigore, a titolo provvisorio, il 13 ott. 1997.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+Per il Regno in Europa.
 
 29
 
 0.921.11
+Regno Unito
+Spagna
+Stati Uniti
+Suriname
+Svezia
+Svizzera
+*
 
 30
 
 Foreste
+
+Thailandia
+Togo
+Trinidad e Tobago
+Vanuatu
+Venezuela
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.

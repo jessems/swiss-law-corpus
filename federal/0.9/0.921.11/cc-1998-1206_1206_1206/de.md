@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Internationales Tropenholz-Übereinkommen von 1994 vom 26. Januar 1994 (mit Anlagen)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20070101-de-pdf-a.pdf"
+version: "2008-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20081103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20081103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. März 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Juni 1996
 Vorläufig in Kraft getreten für die Schweiz am 1. Januar 1997
 
-(Stand am 27. Dezember 2006)
+(Stand am 3. November 2008)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens –
@@ -221,17 +221,15 @@ bedeutet «besondere Abstimmung» eine Abstimmung, die mindestens zwei
 Drittel der von den anwesenden und abstimmenden Erzeugermitgliedern abgegebenen und mindestens 60 v. H. der von den anwesenden und abstimmenden Verbrauchermitgliedern abgegebenen und getrennt gezählten Stimmen erfordert, unter der Voraussetzung, dass diese Stimmen von mindestens
 der Hälfte der anwesenden und abstimmenden Erzeugermitglieder und mindestens der Hälfte der anwesenden und abstimmenden Verbrauchermitglieder abgegeben werden;
 
-9.
-
-bedeutet «Abstimmung mit einfacher beiderseitiger Mehrheit» eine Abstimmung, die mehr als die Hälfte der von den anwesenden und abstimmenden
-Erzeugermitgliedern abgegebenen und mehr als die Hälfte der von den
-
 0.921.11
 
 Tropenholz
 
-anwesenden und abstimmenden Verbrauchermitgliedern abgegebenen und
-getrennt gezählten Stimmen erfordert;
+9.
+
+bedeutet «Abstimmung mit einfacher beiderseitiger Mehrheit» eine Abstimmung, die mehr als die Hälfte der von den anwesenden und abstimmenden
+Erzeugermitgliedern abgegebenen und mehr als die Hälfte der von den anwesenden und abstimmenden Verbrauchermitgliedern abgegebenen und getrennt gezählten Stimmen erfordert;
+
 10. bedeutet «Rechnungsjahr» den Zeitabschnitt vom 1. Januar bis und mit
 31. Dezember;
 11. bedeutet «frei verwendbare Währungen» die Deutsche Mark, den französischen Franc, den japanischen Yen, das Pfund Sterling, den Dollar der Vereinigten Staaten und jede andere Währung, die nach periodischer Feststellung
@@ -271,10 +269,7 @@ Art. 5
 Mitgliedschaft zwischenstaatlicher Organisationen
 
 (1) Jede Bezugnahme in diesem Übereinkommen auf «Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Gemeinschaft und jede andere zwischenstaatliche Organisation, die in Bezug auf das Aushandeln, den Abschluss und die
-Anwendung internationaler Übereinkünfte, insbesondere von Rohstoffübereinkommen, Verantwortung hat. Entsprechend gilt jede Bezugnahme in diesem Übereinkommen auf die Unterzeichnung, Ratifikation, Annahme oder Genehmigung oder
-auf die Notifikation der vorläufigen Anwendung oder auf den Beitritt hinsichtlich
-einer solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf die
-6
+Anwendung internationaler Übereinkünfte, insbesondere von Rohstoffübereinkommen, Verantwortung hat. Entsprechend gilt jede Bezugnahme in diesem Überein6
 
 [AS 1991 1827]
 
@@ -284,6 +279,9 @@ einer solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf d
 
 Forstwesen
 
+kommen auf die Unterzeichnung, Ratifikation, Annahme oder Genehmigung oder
+auf die Notifikation der vorläufigen Anwendung oder auf den Beitritt hinsichtlich
+einer solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf die
 Unterzeichnung, Ratifikation, Annahme oder Genehmigung oder die Notifikation
 der vorläufigen Anwendung oder auf den Beitritt durch die zwischenstaatliche
 Organisation.
@@ -323,9 +321,6 @@ Art. 8
 Vorsitzender und stellvertretender Vorsitzender des Rates
 
 (1) Der Rat wählt für jedes Kalenderjahr einen Vorsitzenden und einen stellvertretenden Vorsitzenden, die nicht von der Organisation besoldet werden.
-(2) Der Vorsitzende wird aus der Mitte der Vertreter der Erzeugermitglieder und der
-stellvertretende Vorsitzende aus der Mitte der Vertreter der Verbrauchermitglieder
-gewählt oder umgekehrt. Diese Ämter wechseln in jedem Jahr zwischen beiden
 
 6
 
@@ -333,6 +328,9 @@ gewählt oder umgekehrt. Diese Ämter wechseln in jedem Jahr zwischen beiden
 
 Tropenholz
 
+(2) Der Vorsitzende wird aus der Mitte der Vertreter der Erzeugermitglieder und der
+stellvertretende Vorsitzende aus der Mitte der Vertreter der Verbrauchermitglieder
+gewählt oder umgekehrt. Diese Ämter wechseln in jedem Jahr zwischen beiden
 Mitgliederkategorien; jedoch hindert dies nicht, dass einer oder beide unter aussergewöhnlichen Umständen durch besondere Abstimmung des Rates wiedergewählt
 werden.
 (3) Bei vorübergehender Abwesenheit des Vorsitzenden tritt der stellvertretende
@@ -378,17 +376,18 @@ a)
 Asien-Pazifik und Lateinamerika verteilt. Die den einzelnen Regionen zuerkannten Stimmen werden gleichmässig auf die Erzeugermitglieder der
 betreffenden Region verteilt;
 
+7
+
+0.921.11
+
+Forstwesen
+
 b)
 
 300 Stimmen werden auf die Erzeugermitglieder im Verhältnis ihrer Anteile
 an den gesamten Tropenholzvorkommen aller Erzeugermitglieder verteilt;
 
-7
-
-0.921.11
 c)
-
-Forstwesen
 
 300 Stimmen werden auf die Erzeugermitglieder im Verhältnis des Durchschnittswerts ihrer Tropenholz-Nettoausfuhren während des letzten Dreijahresabschnitts, für den endgültige Zahlen vorliegen, verteilt.
 
@@ -774,13 +773,13 @@ g)
 
 die Notwendigkeit, Doppelarbeit zu vermeiden.
 
-(3) Der Rat erstellt für die Vorlage, die Beurteilung und die Festlegung der Rangfolge von Vorprojekten und Projekten, für die eine Finanzierung durch die Organisation beantragt wird, sowie für ihre Umsetzung, Überwachung und Bewertung
 15
 
 0.921.11
 
 Forstwesen
 
+(3) Der Rat erstellt für die Vorlage, die Beurteilung und die Festlegung der Rangfolge von Vorprojekten und Projekten, für die eine Finanzierung durch die Organisation beantragt wird, sowie für ihre Umsetzung, Überwachung und Bewertung
 einen Zeitplan und ein Verfahren. Der Rat entscheidet über die Genehmigung der
 Finanzierung oder Förderung von Vorprojekten und Projekten nach Artikel 20 oder
 Artikel 21.
@@ -838,18 +837,18 @@ er überprüft laufend den internationalen Holzmarkt, seinen aktuellen Stand
 und seine kurzfristigen Aussichten anhand der unter Buchstabe b) bezeichneten Angaben und anderer einschlägiger Informationen einschliesslich
 Informationen über nicht dokumentierten Handel;
 
+Tropenholz
+
+0.921.11
+
 d)
 
 er unterbreitet dem Rat Empfehlungen über die Notwendigkeit, geeignete
 Studien über Tropenholz, einschliesslich Preise, Marktelastizität, Möglichkeit der Marktsubstitution, Vermarktung neuer Erzeugnisse und langfristige
 Aussichten des internationalen Tropenholzmarkts, durchführen zu lassen,
-
-Tropenholz
-
-0.921.11
-
 sowie über die Art dieser Studien; er überwacht und überprüft die vom Rat
 in Auftrag gegebenen Studien;
+
 e)
 
 er nimmt alle anderen Aufgaben im Zusammenhang mit den wirtschaftlichen, technischen und statistischen Aspekten von Holz wahr, die ihm vom
@@ -900,6 +899,13 @@ insbesondere unter der Schirmherrschaft der Ernährungs- und Landwirtschaftsorga
 (UNEP), der Weltbank, des Entwicklungsprogramms der Vereinten Nationen (UNDP), regionaler Entwicklungsbanken und anderer zuständiger Organisationen, durchgeführten entsprechenden Tätigkeiten.
 
 (3) Der Ausschuss für Holzindustrie hat folgende Aufgaben:
+
+17
+
+0.921.11
+
+Forstwesen
+
 a)
 
 Er unterstützt die Zusammenarbeit zwischen den Mitgliedländern als Partner
@@ -907,16 +913,11 @@ bei der Entwicklung der Verarbeitungsmassnahmen in den Erzeugermitgliedländern,
 i) Produktentwicklung durch Technologietransfer;
 ii) Erschliessung des Arbeitskräftepotentials und Ausbildung;
 iii) Normung der Tropenholznomenklatur;
-17
-
-0.921.11
-
-Forstwesen
-
 iv) Harmonisierung der Bezeichnungen für verarbeitete Erzeugnisse;
 v) Förderung von Investitionen und Gemeinschaftsunternehmungen und
 vi) Vermarktung einschliesslich der Verkaufsförderung weniger bekannter
 und weniger verwendeter Holzarten;
+
 b)
 
 er fördert den Informationsaustausch, um die durch eine verstärkte Weiterverarbeitung bedingten Strukturänderungen im Interesse aller Mitgliedländer, insbesondere der in der Entwicklung befindlichen Mitgliedländer, zu erleichtern;
@@ -933,6 +934,9 @@ er ermutigt zum Ausbau der technischen Hilfe für die Verarbeitung von Tropenhol
 (4) Zur ausgewogenen Unterstützung der Strategieentwicklung und der Projektarbeit der Organisation haben der Ausschuss für Wirtschafts- und Marktinformation,
 der Ausschuss für Wiederaufforstung und Waldbewirtschaftung und der Ausschuss
 für Holzindustrie jeweils folgende Aufgaben:
+
+18
+
 a)
 
 Sie sind verantwortlich für die Gewährleistung der wirksamen Beurteilung,
@@ -970,18 +974,16 @@ h)
 sie nehmen alle anderen Aufgaben im Zusammenhang mit den Zielen dieses
 Übereinkommens wahr, die ihnen vom Rat übertragen werden.
 
+0.921.11
+
+Tropenholz
+
 (5) Forschung und Entwicklung ist eine gemeinsame Aufgabe der in den Absätzen 1, 2 und 3 bezeichneten Ausschüsse.
 (6) Der Finanz- und Verwaltungsausschuss hat folgende Aufgaben:
 a)
 
-18
-
 Er prüft und unterbreitet dem Rat Empfehlungen betreffend die Genehmigung der Vorschläge der Organisation für den Verwaltungshaushalt und die
 Geschäftstätigkeit der Organisation;
-
-0.921.11
-
-Tropenholz
 
 b)
 
@@ -1028,15 +1030,14 @@ holzerzeugender Wälder verfügbar sind. Soweit dies für die Durchführung dies
 Übereinkommens erforderlich ist, wird die Organisation in Zusammenarbeit mit diesen Organisationen statistische Angaben über Produktion, Angebot, Handel, Vorräte,
 Verbrauch und Marktpreise von Holz, den Umfang der Holzressourcen und die
 Bewirtschaftung holzerzeugender Wälder sammeln, ordnen und gegebenenfalls veröffentlichen.
-(2) Die Mitglieder legen die vom Rat angeforderten Statistiken und Angaben über
-Holz, den Handel mit Holz und Massnahmen zur Umsetzung einer nachhaltigen Bewirtschaftung holzerzeugender Wälder sowie sonstige zweckdienliche Informationen in dem grösstmöglichen Umfang, der mit ihren innerstaatlichen Rechtsvorschriften nicht unvereinbar ist, innerhalb einer angemessenen Zeit vor. Der Rat
-
 19
 
 0.921.11
 
 Forstwesen
 
+(2) Die Mitglieder legen die vom Rat angeforderten Statistiken und Angaben über
+Holz, den Handel mit Holz und Massnahmen zur Umsetzung einer nachhaltigen Bewirtschaftung holzerzeugender Wälder sowie sonstige zweckdienliche Informationen in dem grösstmöglichen Umfang, der mit ihren innerstaatlichen Rechtsvorschriften nicht unvereinbar ist, innerhalb einer angemessenen Zeit vor. Der Rat
 entscheidet über die Art der nach diesem Absatz vorzulegenden Informationen und
 über die Form, in der sie zu unterbreiten sind.
 (3) Der Rat veranlasst die Durchführung aller zweckdienlichen Untersuchungen
@@ -1080,6 +1081,9 @@ Verfügung stehen.
 
 (4) Der Rat unterstützt den Meinungsaustausch unter den Mitgliedsländern in Bezug
 auf
+
+20
+
 a)
 
 den Stand der nachhaltigen Bewirtschaftung holzerzeugender Wälder und
@@ -1090,18 +1094,16 @@ b)
 die Mittelbereitstellung und den Mittelbedarf im Zusammenhang mit den
 Zielen, Kriterien und Richtlinien der Organisation.
 
+0.921.11
+
+Tropenholz
+
 (5) Auf Ersuchen bemüht sich der Rat, die technische Kapazität der Mitgliedländer,
 insbesondere der in der Entwicklung befindlichen Mitgliedländer, auszubauen, um
 die für eine angemessene Weitergabe von Informationen erforderlichen Daten zu erhalten, einschliesslich der Bereitstellung von Mitteln für die Ausbildung und von
 Einrichtungen für die Mitglieder.
 (6) Die Ergebnisse der Überprüfung werden in die Berichte über die Beratungen des
 Rates aufgenommen.
-
-20
-
-0.921.11
-
-Tropenholz
 
 Kapitel X
 Verschiedene Bestimmungen
@@ -1139,17 +1141,17 @@ sowie Sondermassnahmen
 Rahmen dieses Übereinkommens getroffenen Massnahmen beeinträchtigt werden,
 können beim Rat angemessene differenzierte Massnahmen und Abhilfemassnahmen
 beantragen. Der Rat berät, ob er solche angemessenen Massnahmen im Einklang mit
+21
+
+0.921.11
+
+Forstwesen
+
 Abschnitt III Absätze 3 und 4 der Entschliessung 93 (IV) der Konferenz der Vereinten Nationen für Handel und Entwicklung treffen soll.
 (2) Die Mitglieder in der Kategorie der am wenigsten entwickelten Länder entsprechend der Begriffsbestimmung der Vereinten Nationen können beim Rat Sondermassnahmen nach Abschnitt III Absatz 4 der Entschliessung 93 (IV) und nach den
 Absätzen 56 und 57 der Pariser Erklärung und des Aktionsprogramms für die am
 wenigsten entwickelten Länder für die neunziger Jahre beantragen.
-
-21
-
-0.921.11
 Art. 35
-
-Forstwesen
 
 Überprüfung
 
@@ -1179,6 +1181,11 @@ Inkrafttreten am Sitz der Vereinten Nationen für die zur Konferenz der Vereinte
 Nationen für die Aushandlung eines Folgeübereinkommens des Internationalen Tropenholz-Übereinkommens von 19839 eingeladenen Regierungen zur Unterzeichnung
 auf.
 (2) Jede in Absatz 1 genannte Regierung kann
+
+9
+
+22
+
 a)
 
 bei der Unterzeichnung dieses Übereinkommens erklären, dass sie durch die
@@ -1190,6 +1197,12 @@ b)
 nach der Unterzeichnung dieses Übereinkommens durch Hinterlegung einer
 entsprechenden Urkunde beim Verwalter ratifizieren, annehmen oder genehmigen.
 
+[AS 1991 1827]
+
+0.921.11
+
+Tropenholz
+
 Art. 39
 
 Beitritt
@@ -1198,17 +1211,6 @@ Beitritt
 festgelegten Bedingungen, darunter eine Frist für die Hinterlegung der Beitrittsurkunden, zum Beitritt offen. Der Rat kann jedoch Regierungen, die innerhalb der in
 den Beitrittsbedingungen festgesetzten Frist nicht beitreten können, Fristverlängerungen gewähren.
 (2) Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Verwahrer.
-
-9
-
-22
-
-[AS 1991 1827]
-
-0.921.11
-
-Tropenholz
-
 Art. 40
 
 Notifikation der vorläufigen Anwendung
@@ -1235,6 +1237,13 @@ dass sie dieses Übereinkommen vorläufig anwenden werden.
 zum 1. September 1995 nicht erfüllt, so lädt der Generalsekretär der Vereinten Nationen die Regierungen, die dieses Übereinkommen nach Artikel 38 Absatz 2 endgültig unterzeichnet oder ratifiziert, angenommen oder genehmigt oder dem Verwahrer notifiziert haben, dass sie dieses Übereinkommen vorläufig anwenden werden, ein, zum frühestmöglichen Zeitpunkt zusammenzutreten, um zu beschliessen,
 ob dieses Übereinkommen zwischen ihnen ganz oder teilweise vorläufig oder endgültig in Kraft gesetzt werden soll. Die Regierungen, die beschliessen, dieses Übereinkommen untereinander vorläufig in Kraft zu setzen, können von Zeit zu Zeit
 zusammentreten, um die Lage zu überprüfen und zu entscheiden, ob dieses Übereinkommen zwischen ihnen endgültig in Kraft treten soll.
+
+23
+
+0.921.11
+
+Forstwesen
+
 (4) Für jede Regierung, die dem Verwahrer nicht nach Artikel 40 notifiziert hat,
 dass sie dieses Übereinkommen vorläufig anwenden wird, und die ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde nach Inkrafttreten dieses
 Übereinkommens hinterlegt, tritt es am Tag dieser Hinterlegung in Kraft.
@@ -1245,12 +1254,6 @@ Art. 42
 Änderungen
 
 (1) Der Rat kann durch besondere Abstimmung den Mitgliedern eine Änderung dieses Übereinkommens empfehlen.
-23
-
-0.921.11
-
-Forstwesen
-
 (2) Der Rat setzt den Tag fest, bis zu dem die Mitglieder dem Verwahrer notifizieren müssen, dass sie die Änderung annehmen.
 (3) Eine Änderung tritt 90 Tage nach dem Zeitpunkt in Kraft, zu dem die Annahmenotifikationen von Mitgliedern, die mindestens zwei Drittel der Erzeugermitglieder
 umfassen und auf die mindestens 75 v. H. der Stimmen der Erzeugermitglieder entfallen, sowie von Mitgliedern, die mindestens zwei Drittel der Verbrauchermitglieder umfassen und auf die mindestens 75 v. H. der Stimmen der Verbrauchermitglieder entfallen, beim Verwahrer eingegangen sind.
@@ -1274,6 +1277,12 @@ in Kenntnis.
 (2) Der Rücktritt wird 90 Tage nach Eingang der Anzeige beim Verwalter wirksam.
 (3) Von einem Mitglied nach diesem Übereinkommen eingegangene finanzielle
 Verpflichtungen gegenüber der Organisation enden nicht mit seinem Rücktritt.
+24
+
+0.921.11
+
+Tropenholz
+
 Art. 44
 
 Ausschluss
@@ -1281,13 +1290,6 @@ Ausschluss
 Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Übereinkommen verletzt hat, und stellt er ferner fest, dass durch diese Verletzung die
 Durchführung dieses Übereinkommens erheblich beeinträchtigt wird, so kann er dieses Mitglied durch besondere Abstimmung von diesem Übereinkommen ausschliessen. Der Rat notifiziert dies umgehend dem Verwahrer. Sechs Monate nach dem
 Beschluss des Rates scheidet dieses Mitglied als Vertragspartei dieses Übereinkommens aus.
-
-24
-
-0.921.11
-
-Tropenholz
-
 Art. 45
 
 Kontenabrechnung mit zurücktretenden oder ausgeschlossenen
@@ -1325,20 +1327,14 @@ zu setzen.
 (2) Der Rat kann durch besondere Abstimmung beschliessen, dieses Übereinkommen zweimal um jeweils drei Jahre zu verlängern.10
 (3) Ist vor Ablauf des in Absatz 1 genannten Vierjahresabschnitts bzw. vor Ablauf
 einer Verlängerungszeit nach Absatz 2 ein neues Übereinkommen zur Ablösung dieses Übereinkommens ausgehandelt worden, aber noch nicht endgültig oder vorläufig
-in Kraft getreten, so kann der Rat durch besondere Abstimmung dieses Übereinkommen bis zum endgültigen oder vorläufigen Inkrafttreten des neuen Übereinkommens verlängern.
-(4) Wird ein neues Übereinkommen ausgehandelt und tritt es während einer Verlängerungszeit für dieses Übereinkommen nach Absatz 2 oder Absatz 3 in Kraft, so tritt
-dieses verlängerte Übereinkommen mit Inkrafttreten des neuen Übereinkommens
-ausser Kraft.
-(5) Der Rat kann jederzeit durch besondere Abstimmung beschliessen, dieses Übereinkommen mit Wirkung von einem von ihm bestimmten Zeitpunkt ausser Kraft zu
-setzen.
+in Kraft getreten, so kann der Rat durch besondere Abstimmung dieses Überein-
 
 10
 
 Verlängert vom Internationalen Tropenholzrat bis 31. Dez. 2003 mit Beschluss vom
-30. Mai 2000 (AS 2003 2452), bis 31. Dez. 2006 mit Beschluss vom 4. Nov. 2003 (AS
-2004 3297) und bis zum definitiven oder provisorischen Inkrafttreten des Internationalen
-Tropenholz-Übereinkommens 2006 mit Beschluss 3 (XLI) vom 11. Nov. 2006 (AS 2006
-5993).
+30. Mai 2000 (AS 2003 2452), bis 31. Dez. 2006 mit Beschluss vom 4. Nov. 2003
+(AS 2004 3297) und bis zum definitiven oder provisorischen Inkrafttreten des Internationalen Tropenholz-Übereinkommens 2006 mit Beschluss 3 (XLI) vom 11. Nov. 2006
+(AS 2006 5993).
 
 25
 
@@ -1346,6 +1342,12 @@ Tropenholz-Übereinkommens 2006 mit Beschluss 3 (XLI) vom 11. Nov. 2006 (AS 2006
 
 Forstwesen
 
+kommen bis zum endgültigen oder vorläufigen Inkrafttreten des neuen Übereinkommens verlängern.
+(4) Wird ein neues Übereinkommen ausgehandelt und tritt es während einer Verlängerungszeit für dieses Übereinkommen nach Absatz 2 oder Absatz 3 in Kraft, so tritt
+dieses verlängerte Übereinkommen mit Inkrafttreten des neuen Übereinkommens
+ausser Kraft.
+(5) Der Rat kann jederzeit durch besondere Abstimmung beschliessen, dieses Übereinkommen mit Wirkung von einem von ihm bestimmten Zeitpunkt ausser Kraft zu
+setzen.
 (6) Ungeachtet des Ausserkrafttretens dieses Übereinkommens bleibt der Rat höchstens 18 Monate weiterbestehen, um die Auflösung der Organisation, einschliesslich
 der Kontenabrechnung, durchzuführen; vorbehaltlich der einschlägigen Beschlüsse,
 die durch besondere Abstimmung zu fassen sind, hat er während dieser Zeit alle
@@ -1541,94 +1543,91 @@ Insgesamt
 
 Tropenholz
 
-Geltungsbereich des Übereinkommens am 17. März 200412
+Geltungsbereich am 3. November 200812
 Anlässlich einer vom Generalsekretär der Organisation der Vereinten Nationen auf
-den 13. September 1996 nach Genf einberufenen Sitzung haben die folgende zwischenstaatliche Organisation und die folgenden Regierungen entschieden, das Übereinkommen mit Wirkung ab 1. Januar 1997 untereinander ganz und vorläufig in
-Kraft zu setzen:
+den 13. September 1996 nach Genf einberufenen Sitzung haben die folgende zwischenstaatliche Organisation und die folgenden Regierungen, die dieses Übereinkommen nach Artikel 38 Absatz 2 endgültig unterzeichnet oder ratifiziert, angenommen oder genehmigt oder dem Verwahrer nach Artikel 40 notifiziert haben, dass
+sie dieses Übereinkommen vorläufig anwenden werden, entschieden, das Übereinkommen untereinander ganz und vorläufig in Kraft zu setzen:
 Ägypten
 Australien
 Belgien
-Brasilien14
+Bolivien
+Brasilien
 China
 Côte d’Ivoire
-Dänemark
 Deutschland
-Ekuador
+Dänemark
+Ecuador
+Europäische Gemeinschaft*
 Fidschi
 Finnland
 Frankreich
 Gabun
 Ghana
-Griechenland19
-Guatemala20
+Griechenland
+Guatemala
+Guyana
 Honduras
 Indien
 Indonesien
-Irland21
+Irland
+Italien*
 Japan
 Kambodscha
 Kamerun
 Kanada
 Kolumbien
-Kongo
 
 12
 13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
 
-Korea (Süd)
-Demokratische Republik Kongo13
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
+Liberia
 Luxemburg
 Malaysia
-Mexiko15
+Mexiko
 Myanmar
-Nepal16
+Nepal
 Neuseeland
-Niederlande
-Nigeria17
+Niederlande13
+Nigeria
 Norwegen
-Österreich18
+Österreich
 Panama
 Papua-Neuguinea
 Peru
 Philippinen
-Vereinigtes Königreich
-Vereinigte Staaten von Amerika
+Polen
+Portugal
 Schweden
 Schweiz
 Spanien
+Suriname
 Thailand
-Vanuatu22
-Zentralafrikanische Republik23
-Europäische Gemeinschaft
+Togo
+Trinidad und Tobago
+Vanuatu
+Venezuela
 
-Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses
-Übereink. veröffentlicht werden.
-Provisorisch in Kraft getreten am 27. März 1997.
-Provisorisch in Kraft getreten am 28. Nov. 1997.
-Provisorisch in Kraft getreten am 11. März 2004.
-Provisorisch in Kraft getreten am 23. Mai 1997.
-Provisorisch in Kraft getreten am 28. Febr. 2002.
-Provisorisch in Kraft getreten am 16. Mai 1997.
-Provisorisch in Kraft getreten am 13. Okt. 1997.
-Provisorisch in Kraft getreten am 3. Mai 2001.
-Provisorisch in Kraft getreten am 18. Aug. 2000.
-Provisorisch in Kraft getreten am 19. Mai 2000.
-Provisorisch in Kraft getreten am 23. Mai 1997.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+Für das Königreich in Europa.
 
 29
 
 0.921.11
+Vereinigte Staaten
+Vereinigtes Königreich
+*
 
 30
 
 Forstwesen
+
+Zentralafrikanische Republik
+
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.

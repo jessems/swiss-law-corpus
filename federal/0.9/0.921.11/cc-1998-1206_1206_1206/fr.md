@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Accord international de 1994 sur les bois tropicaux, du 26 janvier 1994 (avec annexes)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20070101-fr-pdf-a.pdf"
+version: "2008-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20081103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20081103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 14 mars 19961
 Instrument de ratification déposé par la Suisse le 10 juin 1996
 Entré en vigueur à titre provisoire pour la Suisse le 1er janvier 1997
 
-(Etat le 27 décembre 2006)
+(Etat le 3 novembre 2008)
 
 Préambule
 Les Parties au présent Accord,
@@ -1384,8 +1384,8 @@ vigueur du nouvel accord.
 
 Le présent accord a été prorogé jusqu’au 31 déc. 2003 par la D 4 du Conseil du
 30 mai 2000 (RO 2003 1452), jusqu’au 31 déc. 2006 par la D 9 du Conseil du
-4 nov. 2003 (RO 2004 3297) et jusqu'à l'entrée en vigueur définitive ou provisoire de
-l'Ac. international de 2006 sur les bois tropicaux par la D 3 du Conseil du 11 nov. 2006
+4 nov. 2003 (RO 2004 3297) et jusqu’à l’entrée en vigueur définitive ou provisoire de
+l’Ac. international de 2006 sur les bois tropicaux par la D 3 du Conseil du 11 nov. 2006
 (RO 2006 5993).
 
 25
@@ -1596,23 +1596,27 @@ Total
 
 Bois tropicaux
 
-Champ d’application de l’accord le 17 mars 200411
-Lors d’une réunion convoquée le 13 septembre 1996 à Genève par le Secrétaire général de l’Organisation des Nations Unies, l’organisation intergouvernementale et
-les Gouvernements suivants ont décidé de mettre l’accord en vigueur à titre provisoire entre eux et en totalité, à compter du 1er janvier 1997:
+Champ d’application le 3 novembre 200811
+Lors d’une réunion convoquée le 13 septembre 1996 à Genève par le Secrétaire
+général de l’Organisation des Nations Unies, l’organisation intergouvernementale et
+les Gouvernements, qui ont signé définitivement l’Accord ou l’ont ratifié, accepté ou
+approuvé conformément au par. 2 de l’art. 38 ou ont notifié au dépositaire conformément à l’art. 40 qu’ils appliqueront le présent Accord à titre provisoire, ont décidé
+de mettre l’accord en vigueur à titre provisoire entre eux et en totalité:
 Allemagne
 Australie
-Autriche14
+Autriche
 Belgique
-Brésil15
+Bolivie
+Brésil
 Cambodge
 Cameroun
 Canada
-République centrafricaine17
 Chine
 Colombie
-Congo
-République démocratique du Congo20
-Corée (Sud)
+Communauté européenne*
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée du Sud
 Côte d’Ivoire
 Danemark
 Egypte
@@ -1627,62 +1631,59 @@ Ghana
 
 11
 12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
 
-Grèce12
-Guatemala13
+Grèce
+Guatemala
+Guyana
 Honduras
 Inde
-Malaisie
 Indonésie
-Irlande16
+Irlande
+Italie*
 Japon
+Libéria
 Luxembourg
-Mexique18
+Malaisie
+Mexique
 Myanmar
-Népal19
-Nigéria21
+Nigeria
 Norvège
 Nouvelle-Zélande
+Népal
 Panama
 Papouasie-Nouvelle-Guinée
-Pays-Bas
-Pérou
+Pays-Bas12
 Philippines
+Pologne
+Portugal
+Pérou
 Royaume-Uni
-Suède
-Suisse
-Thaïlande
-Vanuatu22
-Communauté européenne
 
-Le champ d’application détaillé sera publié au moment de l’entrée en vigueur à titre
-définitif de l’accord.
-Entré en vigueur à titre provisoire à compter du 13 oct. 1997.
-Entré en vigueur à titre provisoire à compter du 3 mai 2001.
-Entré en vigueur à titre provisoire à compter du 16 mai 1997.
-Entré en vigueur à titre provisoire à compter du 28 nov. 1997.
-Entré en vigueur à titre provisoire à compter du 18 août 2000.
-Entré en vigueur à titre provisoire à compter du 23 mai 1997.
-Entré en vigueur à titre provisoire à compter du 11 mars 2004.
-Entré en vigueur à titre provisoire à compter du 23 mai 1997.
-Entré en vigueur à titre provisoire à compter du 27 mars 1997.
-Entré en vigueur à titre provisoire à compter du 28 fév. 2002.
-Entré en vigueur à titre provisoire à compter du 19 mai 2000.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+Pour le Royaume en Europe.
 
 29
 
 0.921.11
+République Centrafricaine
+Suisse
+Suriname
+Suède
+Thaïlande
+*
 
 30
 
 Forêts
+
+Togo
+Trinité-et-Tobago
+Vanuatu
+Venezuela
+
+Réserves et déclarations
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
