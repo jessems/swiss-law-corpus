@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2008-09-02"
-source: "https://www.lexfind.ch/tolv/174655/fr"
+version: "2008-11-04"
+source: "https://www.lexfind.ch/tolv/174656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -522,8 +522,8 @@ Art. 78(65) Clôture de la liste des intervenants
 2 Cette décision peut être contestée par un vote sans débat à la majorité des deux tiers.
 Art. 78A(65) Renvoi en commission ou ajournement
 1 Au cours de la délibération, la proposition de renvoi en commission ou d’ajournement d'un objet peut être formulée.
-2 Dès qu'une telle proposition est formulée, la discussion porte alors uniquement sur celle-là. Un seul député par groupe peut s'exprimer – excepté le groupe du député ayant formulé la
-proposition –, ainsi que les rapporteurs et le représentant du Conseil d'Etat. La durée de chacune des interventions ne doit pas dépasser trois minutes.
+2 Dès qu’une telle proposition est formulée, la discussion porte alors uniquement sur celle-là. Seuls les rapporteurs et le représentant du Conseil d'Etat peuvent s’exprimer. La durée de
+chacune des interventions ne doit pas dépasser trois minutes.(79)
 3 Le renvoi en commission ou l’ajournement est ensuite mis aux voix par un vote à la majorité simple.
 4 En cas de refus du renvoi en commission ou de l’ajournement, le débat se poursuit selon l’ordre des orateurs inscrits auparavant.
 Art. 79(65) Motions d’ordre
@@ -670,7 +670,7 @@ L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'a
 Art. 96 Publication dans la Feuille d’avis officielle
 Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle le lundi qui précède la séance du Grand Conseil.
 Art. 97(47) Maîtrise du Grand Conseil
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de la première séance de la journée.
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (78)
 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de
 traiter en urgence un objet qui n’y figure pas.
 3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non
@@ -1559,25 +1559,26 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 Art. 227 (34) Compétences
 1 La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du droit pénal ou administratif, situés dans le canton.
 2 Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives
-de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d’un jugement pénal rendu par les tribunaux genevois.
+de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d'un jugement pénal rendu par les tribunaux genevois. (77)
 3 La commission visite les établissements où sont placés des adolescents par une autorité pénale genevoise.
-4 La commission entend les personnes privées de liberté qui en font la demande. L’audition a lieu en présence de deux commissaires au moins. Elle se déroule à huis clos et hors
-procès-verbal.
+4 La commission entend les personnes privées de liberté qui en font la demande. Elle peut proposer à d’autres détenus d’être entendus. L’audition a lieu en présence de deux
+commissaires au moins. Elle se déroule à huis clos et hors procès-verbal.(77)
 5 La commission n’est pas compétente pour examiner les demandes ou griefs relatifs à des procédures pénales ou administratives, que ce soit au sujet de l’instruction de celles-ci ou
 au sujet des décisions ou jugements rendus.
 6 Les commissaires sont tenus au secret sur toutes les informations relatives à des procédures pénales et aux dispositifs de sécurité des établissements dont ils ont connaissance.
 Art. 228 (34) Visite d’établissements
-1 La commission ou une délégation de celle-ci, composée de 3 membres au moins de partis différents, procède, 2 fois par année au moins, à la visite de la prison. La commission visite
-si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de condamnations prononcées par les juridictions genevoises. Elle
-procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son gré à la visite d’autres établissements.
-2 La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le
+1 La commission ou une délégation de celle-ci, composée de trois membres au moins, si possible de partis différents, procède, deux fois par année au moins, à la visite des prisons
+situées sur le territoire du canton de Genève. La commission visite, si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de
+condamnations prononcées par les juridictions genevoises. Elle procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son
+gré à la visite d'autres établissements.(77)
 
+2 La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le
 président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 3 Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement
 l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
 Art. 228A(34) Visites inopinées
 1 En plus des visites annoncées, prévues par l’article 228, la commission peut procéder à des visites inopinées des lieux de privation de liberté situés dans le canton.
-2 Pour chaque visite le président de la commission réunit une délégation composée au minimum de 3 députés titulaires de la commission, de partis différents.
+2 Pour chaque visite le président de la commission réunit une délégation composée de trois membres au moins, si possible de partis différents. (77)
 Etablissements
 
 3 La délégation peut se rendre en tout temps dans les établissements suivants, après avoir avisé :
@@ -1594,17 +1595,17 @@ Rétention à l’aéroport
 
 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une
 procédure d’asile.
-Violons des postes de police
+Postes et autres locaux de police
 
-7 La délégation peut se rendre en tout temps dans les postes de police et y visiter les violons. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence
-sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes mises aux violons.
+7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier
+de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(77)
 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la
 direction du service de l’application des peines et mesures.
 9 Le procès-verbal est tenu par un membre de la délégation.
 Art. 228B(34) Experts
 1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil.
 2 Les experts sont tenus au secret de fonction.
-3 Les experts font partie d’une liste agréée par le Conseil d’Etat.
+3 Les experts font partie d'une liste établie par la commission et agréée par le Conseil d'Etat. (77)
 Art. 229 Demandes écrites
 1 Les personnes privées de liberté dans les établissements du canton ou placées hors du canton par une autorité genevoise sont avisées du fait qu’elles peuvent s’adresser en tout
 temps à la commission.(34)
@@ -1658,9 +1659,9 @@ Art. 230D(35) Composition et attributions
 2 Du seul point de vue des Droits de l’Homme, elle est chargée, en permanence :
 a) d’examiner le contenu de la législation genevoise;
 b) de s’exprimer sur l’activité des administrations tant cantonales que communales;
+
 c) de s’exprimer sur l’activité des établissements de droit public et des institutions subventionnées par l’Etat;
 d) de veiller au respect des Droits de l’Homme;
-
 e) d’examiner les moyens permettant de promouvoir les Droits de l’Homme dans le canton.
 3 Dans son domaine de compétence, la commission est habilitée à rédiger, à l’intention du Grand Conseil, des projets de motions et de résolutions.
 4 Elle examine en outre les objets que le Grand Conseil décide de lui renvoyer, en rapport avec les Droits de l’Homme, à Genève, en Suisse ou à l’étranger.
@@ -1737,125 +1738,109 @@ L portant règlement du Grand Conseil de la République et canton de Genève
 13.09.1985 21.06.1986
 
 Modifications :
-
-1. n. : (d. : 205/9
-205/10) 205/9
+1. n. : (d. : 205/9 >> 205/10) 205/9
+18.02.1988 16.04.1988
 2. n. : 11/3; n.t. : 11 (note)
+24.02.1989 22.04.1989
 3. n.t. : 227/2
+16.03.1989 20.05.1989
 4. n.t. : section 13 du chap. II du titre IV, 221
+12.05.1989 08.07.1989
 5. n. : section 18 du chap. II du titre IV, 230A
+06.10.1989 02.12.1989
 6. n.t. : section 1 du chap. II du titre IV, 198/1-2
+01.12.1989 27.01.1990
 7. n.t. : 214
+26.01.1990 24.03.1990
 8. n.t.: section 14 du chap. II du titre IV, 222
+01.03.1990 28.04.1990
 9. n. : section 3A-3B du chap. II du titre IV, 200A-200B
+21.06.1990 18.08.1990
 10. n.t. : section 14 du chap. II du titre IV, 222/1
+20.06.1991 17.08.1991
 11. n.t.: 107/3, 108/1
+20.06.1991 17.08.1991
 12. n.t.: 200B/2
+16.02.1992 10.03.1992
 13. n. : section 19 du chap. II du titre IV, 230B
+13.03.1992 09.05.1992
 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1
+13.03.1992 21.07.1992
 15. n. : 224A;
+05.06.1992 04.11.1993
 n.t. : section 16 du chap. II du titre IV, 224
 16. n.t. : 207/1
+12.11.1992 16.01.1993
 17. n.: 119A-119B, 122A-122B, 123A, 180/1g;
+01.04.1993 22.05.1993
 n.t.: 119, 120, 121, 122, 123, 216/2
 18. n.: 179/4
-
-18.02.1988 16.04.1988
-24.02.1989 22.04.1989
-16.03.1989 20.05.1989
-12.05.1989 08.07.1989
-06.10.1989 02.12.1989
-01.12.1989 27.01.1990
-26.01.1990 24.03.1990
-01.03.1990 28.04.1990
-21.06.1990 18.08.1990
-20.06.1991 17.08.1991
-20.06.1991 17.08.1991
-16.02.1992 10.03.1992
-13.03.1992 09.05.1992
-13.03.1992 21.07.1992
-05.06.1992 04.11.1993
-12.11.1992 16.01.1993
-01.04.1993 22.05.1993
 25.06.1993 04.11.1993
-
+19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5;
 03.12.1993 29.01.1994
-19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4
-109/2-5) 109/1,
-chap. X A du titre III, 162A-162D, 216/5;
-n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2,
-(a. : 205/3, d. : 205/4-10
-205/3-9) 205/4,
-225/1, section 18 du chap. II du titre IV, 230A/1;
+n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149,
-203/6 (d. : 203/7-8
-203/6-7),
-205/3 (d. : 205/4-10
-205/3-9), section 8 du chap. II du titre IV, 213-215
+203/6 (d. : 203/7-8 >> 203/6-7),
+205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213-215
 20. a.: 173/2i
+18.11.1994 01.01.1995
 21. n.t. : 198
+08.12.1994 04.02.1995
 22. n. : 29A
+30.03.1995 01.01.1997
 23. n.t.: 13
+08.06.1995 29.07.1995
 24. n.t. : 8/2
+15.09.1995 09.11.1995
 25. a. : 186/2a
+23.05.1996 20.07.1996
 26. n. : chap. XI A du titre I (45A-45B), 173A;
+02.05.1997 06.11.1997
 n.t. : 29/1, chap. IX du titre I, 40-41
 27. n.t. : 223/2
+23.04.1998 27.06.1998
 28. n. : 190/3-4, section 20 du chap. II du titre IV, 230C;
+14.05.1998 11.07.1998
 n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A;
-a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4
-222/3), 230B/3
+a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 >> 222/3), 230B/3
 29. n.t. : 29A/2b, 29A/5
+05.11.1998 31.12.1998
 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3
+05.11.1998 31.12.1998
 31. n. : section 4A du chap. II du titre IV (201A-201C);
+26.03.1999 22.05.1999
 n.t. : 201
 32. n. : 162E; n.t. : 162A-162D
+25.06.1999 21.08.1999
 33. n. : 177A-177F; n.t. : 177
+25.06.1999 21.08.1999
 34. n. : 228A-228B, 230/3;
+21.09.2000 18.11.2000
 n.t. : 203/7, 225/1-2, 227-228, 229/1, 229/3
 35. n. : section 21 du chap. II du titre IV, 230D
+21.09.2000 18.11.2000
 36. n. : section 4B du chap. II du titre IV, 201D, 201E
+26.10.2000 23.12.2000
 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 230E-230J
+26.10.2000 23.12.2000
 38. n.t. : 58
-39. n.t. : 14/3b-c, 21, 26/1b, 40/1, 114/2, 156/1
-40. n.t. : 84-86
-41. n.t. : 200A/2
-42. n. : 230A/3
-43. n. : 147A; n.t. : 143 phr. 1, 147 (note)
-44. n. : 95/1a ch. 14; n.t. : 201D/2c
-45. n. : 201A/7-11
-
-18.11.1994 01.01.1995
-08.12.1994 04.02.1995
-30.03.1995 01.01.1997
-08.06.1995 29.07.1995
-15.09.1995 09.11.1995
-23.05.1996 20.07.1996
-02.05.1997 06.11.1997
-23.04.1998 27.06.1998
-14.05.1998 11.07.1998
-
-05.11.1998 31.12.1998
-05.11.1998 31.12.1998
-26.03.1999 22.05.1999
-25.06.1999 21.08.1999
-25.06.1999 21.08.1999
-21.09.2000 18.11.2000
-21.09.2000 18.11.2000
-26.10.2000 23.12.2000
-26.10.2000 23.12.2000
 23.03.2001 19.05.2001
+39. n.t. : 14/3b-c, 21, 26/1b, 40/1, 114/2, 156/1
 06.04.2001 02.06.2001
+40. n.t. : 84-86
 06.04.2001 24.01.2002
+41. n.t. : 200A/2
 11.05.2001 01.09.2001
+42. n. : 230A/3
 14.06.2001 11.08.2001
+43. n. : 147A; n.t. : 143 phr. 1, 147 (note)
 28.06.2001 15.11.2001
+44. n. : 95/1a ch. 14; n.t. : 201D/2c
 21.09.2001 17.11.2001
+45. n. : 201A/7-11
 04.10.2001 01.12.2001
+46. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6;
 05.10.2001 01.03.2002
-
-46. n. : (d. : 2/p-q
-2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6;
 n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1
 47. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 162D/2, 186/2c;
 29.11.2001 26.01.2002
@@ -1872,49 +1857,43 @@ a. : 76, 131
 28.02.2003 26.04.2003
 52. n.t. : 143 phr. 1, 147 (note); a. : 147A
 02.05.2003 20.09.2003
+53. a. : 201/2b ( d. : 201/2c-d >> 201/2b-c), 201A/5c ( d. : 201A/5d >> 201A/5c)
 01.10.2003 01.01.2004
-53. a. : 201/2b ( d. : 201/2c-d
-201/2b-c), 201A/5c (d. : 201A/5d
-201A/5c)
 54. n. : 126 (note), 126/2-4; a. : 130
+23.10.2003 15.01.2004
 55. n.t. : 162A-162B, 162D-162E; a. : 162C
+24.10.2003 30.12.2003
 56. n. : 189A
-57. n. : 95/3, (d. : 97/3
+24.10.2003 30.12.2003
+57. n. : 95/3, (d. : 97/3 >> 97/4) 97/3
+03.12.2004 05.02.2005
 58. n. : 2/s, 21/1f, 201/2d, 201A/5d;
+10.06.2005 26.01.2006
 n.t. : 2/m, 201A/7
 59. n. : 216A; n.t. : 135/1
-
-97/4) 97/3
-
-60. n. : 171/4, (d. : 172/2-4
+23.06.2005 30.08.2005
+60. n. : 171/4, (d. : 172/2-4 >> 172/3-5) 172/2;
+02.09.2005 01.12.2005
 n.t. : 171/3, 172/1
 61. n.t. : 203/4, 203/6-7
-62. n.t. : 200A/2
-63. n.t. : 21/1e
-64. n.t. : section 7 du chap. II du titre IV, 212
-
-23.10.2003 15.01.2004
-24.10.2003 30.12.2003
-24.10.2003 30.12.2003
-03.12.2004 05.02.2005
-10.06.2005 26.01.2006
-
-172/3-5) 172/2;
-
-23.06.2005 30.08.2005
-02.09.2005 01.12.2005
 16.09.2005 22.11.2005
+62. n.t. : 200A/2
 07.04.2006 01.09.2006
+63. n.t. : 21/1e
 19.05.2006 23.11.2006
+64. n.t. : section 7 du chap. II du titre IV, 212
 22.09.2006 28.11.2006
-
 65. n. : 72A, 72B, 72C, 72D, 72E;
+12.10.2006 12.12.2006
 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174;
 a. : 68, 73, 74, 77
 66. n.t. : 206/1
 67. n.t. : 200B/2b
-68. n. : (d. : 119B
-120A) 120A;
+
+17.11.2006 27.01.2007
+22.03.2007 19.06.2007
+
+68. n. : (d. : 119B >> 120A) 120A;
 n.t. : 119;
 a. : 119A, 119B
 69. n. : 230A/2c, 230A/4, 230A/5;
@@ -1926,17 +1905,13 @@ n.t. : 230A/3
 74. n.t. : 9/1, 14/2, 21/1c, 32/1g, 40/1 phr. 1, 40/2 phr. 1, 40/2 phr. 2, chap. X du titre I, 41 (note), 41/1, 41/2 phr. 2, 41/3e, 47/4, 100/1, 110 phr. 2, 189/1, 189A/1, 192/4, 205/3
 phr. 2, 205/4, 216A/1, 216A/5, 218/4 phr. 2, 219/4, 225/3
 75. n.t. : 29/1d, chap. VII du titre I, 37/1, 39/1, 176/1
-76. n. : 186A, (d. : 189A/4g
-(d. : 194/2-3
+76. n. : 186A, (d. : 189A/4g >> 189A/4i) 189A/4g, 189A/4h, 189A/4j,
+(d. : 194/2-3 >> 194/4-5) 194/2, 194/3, 234;
 n.t. : 189A/4d, 194/1
+77. n.t. : 227/2, 227/4, 228/1, 228A/2, 228A/7, 228B/3
+78. n.t. : 97/1
+79. n.t. : 78A/2
 
-189A/4i) 189A/4g, 189A/4h, 189A/4j,
-194/4-5) 194/2, 194/3, 234;
-
-12.10.2006 12.12.2006
-
-17.11.2006 27.01.2007
-22.03.2007 19.06.2007
 14.06.2007 28.08.2007
 
 12.10.2007 11.12.2007
@@ -1947,3 +1922,7 @@ n.t. : 189A/4d, 194/1
 26.06.2008 02.09.2008
 26.06.2008 02.09.2008
 27.06.2008 02.09.2008
+
+28.08.2008 04.11.2008
+28.08.2008 04.11.2008
+28.08.2008 04.11.2008
