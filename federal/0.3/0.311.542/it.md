@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2008-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20080129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20080129-it-pdf-a.pdf"
+version: "2008-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20081104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20081104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 29 gennaio 2008)
+(Stato 4 novembre 2008)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -128,7 +128,7 @@ d)
 «bambino» indica qualsiasi persona al di sotto di 18 anni.
 
 Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini – Prot. add.
+in particolare di donne e bambini. Prot. add.
 
 Art. 4
 
@@ -251,7 +251,7 @@ all’epoca dell’ingresso nel territorio dello Stato Parte d’accoglienza.
 4
 
 Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini – Prot. add.
+in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
@@ -356,7 +356,7 @@ in considerazione il rafforzamento della cooperazione tra gli organismi di contr
 6
 
 Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini – Prot. add.
+in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
@@ -465,7 +465,7 @@ adesione, salvo che non entrerà in vigore prima dell’entrata in vigore della 
 8
 
 Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini – Prot. add.
+in particolare di donne e bambini. Prot. add.
 
 0.311.542
 
@@ -529,9 +529,9 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 0.311.542
 
 Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini – Prot. add.
+in particolare di donne e bambini. Prot. add.
 
-Campo di applicazione il 29 gennaio 20086
+Campo di applicazione il 4 novembre 20086
 Stati partecipanti
 
 Ratifica
@@ -547,6 +547,7 @@ Armenia
 Australia*
 Austria
 Azerbaigian*
+Bahamas*
 Bahrein*
 Belarus
 Belgio*
@@ -570,11 +571,11 @@ Congo (Kinshasa)
 Costa Rica
 Croazia
 Danimarcaa
+Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador*
 Estonia
-Filippine
 
 21 agosto
 9 marzo
@@ -584,6 +585,7 @@ Filippine
 14 settembre
 15 settembre
 30 ottobre
+26 settembre
 7 giugno
 25 giugno
 11 agosto
@@ -607,11 +609,11 @@ Filippine
 9 settembre
 24 gennaio
 30 settembre
+5 febbraio
 17 settembre
 5 marzo
 18 marzo
 12 maggio
-28 maggio
 
 6
 
@@ -625,6 +627,7 @@ Entrata in vigore
 2005
 2005
 2003
+2008
 2004 A
 2003
 2004
@@ -648,11 +651,11 @@ Entrata in vigore
 2003
 2003
 2003
+2008
 2002
 2004
 2004
 2004
-2002
 
 25 dicembre
 8 aprile
@@ -662,6 +665,7 @@ Entrata in vigore
 14 ottobre
 15 ottobre
 25 dicembre
+26 ottobre
 7 luglio
 25 dicembre
 10 settembre
@@ -685,11 +689,11 @@ Entrata in vigore
 25 dicembre
 25 dicembre
 25 dicembre
+6 marzo
 25 dicembre
 4 aprile
 17 aprile
 11 giugno
-25 dicembre
 
 2003
 2004
@@ -699,6 +703,7 @@ Entrata in vigore
 2005
 2005
 2003
+2008
 2004
 2003
 2004
@@ -722,14 +727,14 @@ Entrata in vigore
 2003
 2003
 2003
+2008
 2003
 2004
 2004
 2004
-2003
 
-Una versione aggiornata del campo di applicazione è pubblicata sul sito Internet del
-DFAE: http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -744,6 +749,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Filippine
 Finlandia
 Francia
 Gambia
@@ -757,7 +763,10 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
+Honduras
+Israele
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -768,6 +777,7 @@ Lettonia
 Libano
 Liberia
 Libia
+Liechtenstein
 Lituania*
 Macedonia
 Madagascar
@@ -779,13 +789,10 @@ Maurizio
 Messico
 Moldova*
 Monaco
+Mongolia
 Montenegro
-Mozambico
-Myanmar*
-Namibia
-Nicaragua
-Niger
 
+28 maggio
 7 settembre
 29 ottobre
 5 maggio
@@ -799,7 +806,10 @@ Niger
 7 febbraio
 10 settembre
 14 settembre
+1° aprile
+23 luglio
 2 agosto
+31 luglio
 5 gennaio
 2 ottobre
 15 settembre
@@ -810,6 +820,7 @@ Niger
 5 ottobre
 22 settembre
 24 settembre
+20 febbraio
 23 giugno
 12 gennaio
 15 settembre
@@ -821,17 +832,14 @@ Niger
 4 marzo
 16 settembre
 5 giugno
+27 giugno
 23 ottobre
-20 settembre
-30 marzo
-16 agosto
-12 ottobre
-30 settembre
 
 12
 
 Entrata in vigore
 
+2002
 2006
 2002
 2003
@@ -845,7 +853,10 @@ Entrata in vigore
 2003
 2007
 2004 A
+2008 A
+2008
 2006
+2008 A
 2005 A
 2003
 2005 A
@@ -856,6 +867,7 @@ Entrata in vigore
 2005
 2004 A
 2004
+2008
 2003
 2005
 2005
@@ -867,13 +879,10 @@ Entrata in vigore
 2003
 2005
 2001
+2008 A
 2006 S
-2006
-2004 A
-2002
-2004 A
-2004
 
+25 dicembre
 7 ottobre
 25 dicembre
 25 dicembre
@@ -887,7 +896,10 @@ Entrata in vigore
 25 dicembre
 10 ottobre
 14 ottobre
+1° maggio
+22 agosto
 1° settembre
+30 agosto
 4 febbraio
 25 dicembre
 15 ottobre
@@ -898,6 +910,7 @@ Entrata in vigore
 4 novembre
 22 ottobre
 24 ottobre
+21 marzo
 25 dicembre
 11 febbraio
 15 ottobre
@@ -909,13 +922,10 @@ Entrata in vigore
 25 dicembre
 16 ottobre
 25 dicembre
+27 luglio
 3 giugno
-20 ottobre
-29 aprile
-25 dicembre
-11 novembre
-30 ottobre
 
+2003
 2006
 2003
 2003
@@ -929,7 +939,10 @@ Entrata in vigore
 2003
 2007
 2004
+2008
+2008
 2006
+2008
 2005
 2003
 2005
@@ -940,6 +953,7 @@ Entrata in vigore
 2005
 2004
 2004
+2008
 2003
 2005
 2005
@@ -951,17 +965,13 @@ Entrata in vigore
 2003
 2005
 2003
+2008
 2006
-2006
-2004
-2003
-2004
-2004
 
 0.311.542
 
 Criminalità organizzata transnazionale. Tratta di persone,
-in particolare di donne e bambini – Prot. add.
+in particolare di donne e bambini. Prot. add.
 
 Stati partecipanti
 
@@ -970,6 +980,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mozambico
+Myanmar*
+Namibia
+Nicaragua
+Niger
 Nigeria
 Norvegia
 Nuova Zelandab
@@ -1007,8 +1022,12 @@ Turchia
 Turkmenistan
 Ucraina
 Ungheria
-Uruguay
 
+20 settembre
+30 marzo
+16 agosto
+12 ottobre
+30 settembre
 28 giugno
 23 settembre
 19 luglio
@@ -1046,10 +1065,14 @@ Uruguay
 28 marzo
 21 maggio
 22 dicembre
-4 marzo
 
 Entrata in vigore
 
+2006
+2004 A
+2002
+2004 A
+2004
 2001
 2003
 2002
@@ -1087,8 +1110,12 @@ Entrata in vigore
 2005 A
 2004
 2006
-2005
 
+20 ottobre
+29 aprile
+25 dicembre
+11 novembre
+30 ottobre
 25 dicembre
 25 dicembre
 25 dicembre
@@ -1126,8 +1153,12 @@ Entrata in vigore
 27 aprile
 20 giugno
 21 gennaio
-3 aprile
 
+2006
+2004
+2003
+2004
+2004
 2003
 2003
 2003
@@ -1165,7 +1196,6 @@ Entrata in vigore
 2005
 2004
 2007
-2005
 
 13
 
@@ -1180,9 +1210,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uruguay
+Uzbekistan*
 Venezuela
 Zambia
 
+4 marzo
+12 agosto
 13 maggio
 24 aprile
 
@@ -1196,19 +1230,25 @@ c
 
 Entrata in vigore
 
+2005
+2008
 2002
 2005 A
 
+3 aprile
+11 settembre
 25 dicembre
 24 maggio
 
+2005
+2008
 2003
 2005
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+Riserve e dichiarazioni
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
 Il Prot. non vale per la Groenlandia né per le Isole Faeröer.
 Il Prot. non vale per il Tokelau.
