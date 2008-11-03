@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2008-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20080129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20080129-de-pdf-a.pdf"
+version: "2008-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20081104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20081104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 29. Januar 2008)
+(Stand am 4. November 2008)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -49,7 +49,7 @@ die grenzüberschreitende organisierte Kriminalität3 durch eine internationale 
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
-Art.1 Abs.1 Bst. b des BB vom 23. Juni 2006 (AS 2006 5859)
+Art. 1 Abs. 1 Bst. b des BB vom 23. Juni 2006 (AS 2006 5859)
 3
 SR 0.311.54
 
@@ -118,8 +118,7 @@ und Bestrafung des Menschenhandels - Zusatzprotokoll
 
 b)
 
-ist die Einwilligung eines Opfers des Menschenhandels in die unter Buchstabe a) genannte beabsichtigte Ausbeutung unerheblich, wenn eines der
-unter Buchstabe a) genannten Mittel angewendet wurde;
+ist die Einwilligung eines Opfers des Menschenhandels in die unter Buchstabe a) genannte beabsichtigte Ausbeutung unerheblich, wenn eines der unter Buchstabe a) genannten Mittel angewendet wurde;
 
 c)
 
@@ -155,8 +154,7 @@ Absatz 1 umschriebenen Straftat; und
 
 c)
 
-die Organisation der Begehung einer in Übereinstimmung mit Absatz 1
-umschriebenen Straftat oder die Anleitung anderer zu ihrer Begehung.
+die Organisation der Begehung einer in Übereinstimmung mit Absatz 1 umschriebenen Straftat oder die Anleitung anderer zu ihrer Begehung.
 
 II. Schutz der Opfer des Menschenhandels
 Art. 6
@@ -219,10 +217,9 @@ Art. 7
 Rechtsstellung der Opfer des Menschenhandels in den
 Aufnahmestaaten
 
-(1) Zusätzlich zu den Massnahmen nach Artikel 6 erwägt jeder Vertragsstaat,
-gesetzgeberische oder andere geeignete Massnahmen zu treffen, die es den Opfern
-des Menschenhandels gestatten, in geeigneten Fällen vorübergehend oder auf Dauer
-in seinem Hoheitsgebiet zu bleiben.
+(1) Zusätzlich zu den Massnahmen nach Artikel 6 erwägt jeder Vertragsstaat, gesetzgeberische oder andere geeignete Massnahmen zu treffen, die es den Opfern des
+Menschenhandels gestatten, in geeigneten Fällen vorübergehend oder auf Dauer in
+seinem Hoheitsgebiet zu bleiben.
 (2) Bei der Anwendung des Absatzes 1 berücksichtigt jeder Vertragsstaat in angemessener Weise humanitäre und persönliche Faktoren.
 Art. 8
 
@@ -242,8 +239,7 @@ und Bestrafung des Menschenhandels - Zusatzprotokoll
 (2) Führt ein Vertragsstaat ein Opfer des Menschenhandels in einen Vertragsstaat
 zurück, dessen Staatsangehörige die betreffende Person ist oder in dem sie zum
 Zeitpunkt ihrer Einreise in das Hoheitsgebiet des aufnehmenden Vertragsstaats ein
-Recht auf ständigen Aufenthalt besass, so erfolgt die Rückführung unter gebührender Berücksichtigung der Sicherheit dieser Person und des Standes jeglichen
-Gerichtsverfahrens im Zusammenhang damit, dass die Person ein Opfer des Menschenhandels ist; die Rückführung erfolgt vorzugsweise freiwillig.
+Recht auf ständigen Aufenthalt besass, so erfolgt die Rückführung unter gebührender Berücksichtigung der Sicherheit dieser Person und des Standes jeglichen Gerichtsverfahrens im Zusammenhang damit, dass die Person ein Opfer des Menschenhandels ist; die Rückführung erfolgt vorzugsweise freiwillig.
 (3) Auf Ersuchen eines aufnehmenden Vertragsstaats prüft ein ersuchter Vertragsstaat ohne ungebührliche oder unangemessene Verzögerung, ob eine Person, die ein
 Opfer des Menschenhandels ist, seine Staatsangehörige ist oder zum Zeitpunkt ihrer
 Einreise in das Hoheitsgebiet des aufnehmenden Vertragsstaats ein Recht auf ständigen Aufenthalt in seinem Hoheitsgebiet besass.
@@ -314,13 +310,13 @@ Opfer, der benutzten Wege und der Verbindungen zwischen Einzelpersonen
 und Gruppen, die einen solchen Handel betreiben, und welche Massnahmen
 zu ihrer Aufdeckung getroffen werden können.
 
-(2) Die Vertragsstaaten gewährleisten oder verstärken die Ausbildung für die
-Bediensteten der Strafverfolgungs-, Einwanderungs- und sonstigen zuständigen
-Behörden auf dem Gebiet der Verhütung des Menschenhandels. Diese Ausbildung
-soll sich auf die Methoden zur Verhütung des Menschenhandels, zur Strafverfolgung
-der Menschenhändler und zum Schutz der Rechte der Opfer konzentrieren, namentlich den Schutz der Opfer vor den Menschenhändlern. Die Ausbildung soll ausserdem die erforderliche Einbeziehung menschenrechtlicher sowie kinder- und
-geschlechterspezifischer Fragen berücksichtigen und die Zusammenarbeit mit nichtstaatlichen Organisationen, anderen in Betracht kommenden Organisationen und
-sonstigen Teilen der Zivilgesellschaft fördern.
+(2) Die Vertragsstaaten gewährleisten oder verstärken die Ausbildung für die Bediensteten der Strafverfolgungs-, Einwanderungs- und sonstigen zuständigen Behörden auf dem Gebiet der Verhütung des Menschenhandels. Diese Ausbildung soll
+sich auf die Methoden zur Verhütung des Menschenhandels, zur Strafverfolgung der
+Menschenhändler und zum Schutz der Rechte der Opfer konzentrieren, namentlich
+den Schutz der Opfer vor den Menschenhändlern. Die Ausbildung soll ausserdem
+die erforderliche Einbeziehung menschenrechtlicher sowie kinder- und geschlechterspezifischer Fragen berücksichtigen und die Zusammenarbeit mit nichtstaatlichen
+Organisationen, anderen in Betracht kommenden Organisationen und sonstigen
+Teilen der Zivilgesellschaft fördern.
 (3) Ein Vertragsstaat, der Informationen erhält, kommt jedem Ersuchen des die
 Informationen übermittelnden Vertragsstaats nach, das ihren Gebrauch Einschränkungen unterwirft.
 
@@ -399,8 +395,7 @@ Art. 15
 
 Beilegung von Streitigkeiten
 
-(1) Die Vertragsstaaten bemühen sich, Streitigkeiten über die Auslegung oder
-Anwendung dieses Protokolls durch Verhandlungen beizulegen.
+(1) Die Vertragsstaaten bemühen sich, Streitigkeiten über die Auslegung oder Anwendung dieses Protokolls durch Verhandlungen beizulegen.
 (2) Jede Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung
 oder Anwendung dieses Protokolls, die nicht innerhalb einer angemessenen Frist
 durch Verhandlungen beigelegt werden kann, wird auf Verlangen eines dieser Vertragsstaaten einem Schiedsverfahren unterworfen. Können sich die Vertragsstaaten
@@ -427,8 +422,7 @@ und Bestrafung des Menschenhandels - Zusatzprotokoll
 0.311.542
 
 (4) Ein Vertragsstaat, der einen Vorbehalt nach Absatz 3 angebracht hat, kann diesen
-Vorbehalt jederzeit durch eine an den Generalsekretär der Vereinten Nationen
-gerichtete Notifikation zurückziehen.
+Vorbehalt jederzeit durch eine an den Generalsekretär der Vereinten Nationen gerichtete Notifikation zurückziehen.
 Art. 16
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
@@ -453,8 +447,7 @@ Inkrafttreten
 (1) Dieses Protokoll tritt am neunzigsten Tag nach Hinterlegung der vierzigsten
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft, jedoch
 nicht vor Inkrafttreten des Übereinkommens. Für die Zwecke dieses Absatzes zählt
-eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte
-Urkunde nicht als zusätzliche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
+eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
 
 6
 
@@ -533,7 +526,7 @@ Für Österreich: Das Original
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 29. Januar 20088
+Geltungsbereich am 4. November 20088
 Vertragsstaaten
 
 Ratifikation
@@ -551,6 +544,7 @@ Argentinien
 Armenien
 Aserbaidschan*
 Australien*
+Bahamas*
 Bahrain*
 Belarus
 Belgien*
@@ -566,6 +560,7 @@ Chile
 Costa Rica
 Dänemarka
 Deutschland
+Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador*
@@ -580,8 +575,6 @@ Grenada
 Guatemala
 Guinea
 Guinea-Bissau
-Guyana
-Italien
 
 5. März
 2004
@@ -597,6 +590,7 @@ Italien
 30. Oktober
 2003
 14. September 2005
+26. September 2008
 7. Juni
 2004 B
 25. Juni
@@ -622,6 +616,8 @@ Italien
 30. September 2003
 14. Juni
 2006
+5. Februar
+2008
 20. April
 2005 B
 17. September 2002
@@ -641,6 +637,8 @@ Italien
 25. Dezember 2003
 14. Oktober
 2005
+26. Oktober
+2008
 7. Juli
 2004
 25. Dezember 2003
@@ -660,6 +658,8 @@ Italien
 25. Dezember 2003
 14. Juli
 2006
+6. März
+2008
 20. Mai
 2005
 25. Dezember 2003
@@ -681,9 +681,6 @@ Italien
 2004 B
 9. November 2004 B
 10. September 2007
-14. September 2004 B
-2. August
-2006
 
 6. Oktober
 2006
@@ -700,9 +697,6 @@ Italien
 9. Dezember 2004
 10. Oktober
 2007
-14. Oktober
-2004
-1. September 2006
 
 8
 
@@ -725,11 +719,16 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Guyana
+Honduras
+Israel
+Italien
 Jamaika
 Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Kenia
 Kirgisistan
 Kiribati
@@ -743,6 +742,7 @@ Lettland
 Libanon
 Liberia
 Libyen
+Liechtenstein
 Litauen*
 Madagaskar
 Malawi*
@@ -754,21 +754,21 @@ Mazedonien
 Mexiko
 Moldau*
 Monaco
+Mongolei
 Montenegro
 Mosambik
 Myanmar*
 Namibia
 Neuseelandb
 Nicaragua
-Niederlandec
-Aruba
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Panama
 
+14. September 2004 B
+1. April
+2008 B
+23. Juli
+2008
+2. August
+2006
 29. September 2003
 2. Juli
 2007
@@ -778,6 +778,8 @@ Panama
 2002
 15. Juli
 2004
+31. Juli
+2008 B
 5. Januar
 2005 B
 2. Oktober
@@ -799,6 +801,8 @@ Panama
 2005
 22. September 2004 B
 24. September 2004
+20. Februar
+2008
 23. Juni
 2003
 15. September 2005
@@ -817,6 +821,8 @@ Panama
 16. September 2005
 5. Juni
 2001
+27. Juni
+2008 B
 23. Oktober
 2006 N
 20. September 2006
@@ -828,20 +834,14 @@ Panama
 2002
 12. Oktober
 2004 B
-27. Juli
-2005
-18. Januar
-2007
-30. September 2004
-28. Juni
-2001
-23. September 2003
-13. Mai
-2005 B
-15. September 2005
-18. August
-2004
 
+14. Oktober
+2004
+1. Mai
+2008
+22. August
+2008
+1. September 2006
 25. Dezember 2003
 1. August
 2007
@@ -850,6 +850,8 @@ Panama
 25. Dezember 2003
 14. August
 2004
+30. August
+2008
 4. Februar
 2005
 25. Dezember 2003
@@ -869,6 +871,8 @@ Panama
 2004
 24. Oktober
 2004
+21. März
+2008
 25. Dezember 2003
 15. Oktober
 2005
@@ -885,6 +889,8 @@ Panama
 16. Oktober
 2005
 25. Dezember 2003
+27. Juli
+2008
 3. Juni
 2006
 20. Oktober
@@ -894,19 +900,7 @@ Panama
 25. Dezember 2003
 25. Dezember 2003
 11. November 2004
-26. August
-2005
-18. Januar
-2007
-30. Oktober
-2004
-25. Dezember 2003
-25. Dezember 2003
-12. Juni
-2005
-15. Oktober
-2005
-17. September 2004
+
 13
 
 0.311.542
@@ -922,6 +916,14 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Niederlandec
+Aruba
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Panama
 Paraguay
 Peru
 Philippinen
@@ -953,12 +955,24 @@ Turkmenistan
 Ukraine
 Ungarn
 Uruguay
+Usbekistan*
 Venezuela
 Vereinigte Staaten*
 Vereinigtes Königreich
-Zentralafrikanische Republik
-Zypern
 
+27. Juli
+2005
+18. Januar
+2007
+30. September 2004
+28. Juni
+2001
+23. September 2003
+13. Mai
+2005 B
+15. September 2005
+18. August
+2004
 22. September 2004
 23. Januar
 2002
@@ -1013,16 +1027,27 @@ Zypern
 22. Dezember 2006
 4. März
 2005
+12. August
+2008
 13. Mai
 2002
 3. November 2005
 9. Februar
 2006
-6. Oktober
-2006 B
-6. August
-2003
 
+26. August
+2005
+18. Januar
+2007
+30. Oktober
+2004
+25. Dezember 2003
+25. Dezember 2003
+12. Juni
+2005
+15. Oktober
+2005
+17. September 2004
 22. Oktober
 2004
 25. Dezember 2003
@@ -1071,12 +1096,29 @@ Zypern
 2007
 3. April
 2005
+11. September 2008
 25. Dezember 2003
 3. Dezember 2005
 11. März
 2006
-5. November 2006
-25. Dezember 2003
+
+14
+
+Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
+und Bestrafung des Menschenhandels - Zusatzprotokoll
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Zentralafrikanische Republik
+Zypern
+
+6. Oktober
+6. August
 
 *
 
@@ -1084,11 +1126,29 @@ a
 b
 c
 
-14
+0.311.542
 
-Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht
-veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der
-Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Inkrafttreten
+
+2006 B
+2003
+
+5. November 2006
+25. Dezember 2003
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden mit Ausnahme derjenigen der Schweiz in der AS
+nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll gilt nicht für die Färöer und für Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
+
+15
+
+0.311.542
+
+16
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
