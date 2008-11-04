@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/3235/de"
+version: "2008-11-05"
+source: "https://www.lexfind.ch/tolv/3237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 411.012
 
 Landesschulkommissionsbeschluss zum Schulgesetz
-vom 18. Mai 2005 1
+vom 18. Mai 20051
 
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG)
@@ -51,13 +51,13 @@ Art. 3
 1
 
 Die Inhaber der elterlichen Sorge oder die Kindergärtnerin, nach Orientierung der
-Inhaber * der elterlichen Sorge, melden die für den Besuch der Einführungsklasse
+Inhaber* der elterlichen Sorge, melden die für den Besuch der Einführungsklasse
 vorgesehenen Kinder spätestens bis Ende März beim Schulrat an.
 2
 
 Die Lehrkraft der ersten Primarklasse hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen Sorge, beim Schulrat ein Kind bis Ende November zur Einteilung in die Einführungsklasse anzumelden.
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
-28. November 2007, 16. Januar 2008, 16. April 2008 und 18. Juni 2008.
+28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008 und 5. November 2008.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Verfahren zur
@@ -403,7 +403,7 @@ an die Landesschulkommission zu richten.
 Fortbildung der Lehrkräfte
 
 I. Allgemeine Bestimmungen
-Art. 27 1
+Art. 271
 1
 
 Die berufliche Fortbildung vermittelt den Lehrkräften neue, für ihre Schulführung
@@ -434,7 +434,7 @@ Koordination
 2
 
 Die institutionelle Lehrerfortbildung der Innerrhoder Lehrkräfte geschieht in Zusammenarbeit mit dem Kanton St.Gallen.
-Art. 29 2
+Art. 292
 1
 
 Die Lehrkräfte sind verpflichtet, innerhalb von drei Jahren an zwölf Tagen Fortbildungsveranstaltungen zu besuchen. Teilzeitlehrkräfte, die ein Pensum von weniger
@@ -460,7 +460,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 Auf Gesuch hin kann die Landesschulkommission Lehrkräfte aus triftigen Gründen
 von der Fortbildungspflicht befreien.
-Art. 30 1
+Art. 301
 Anrechenbarkeit
 
 1
@@ -536,7 +536,7 @@ c) Übernachtung mit maximal Fr. 30.-- pro Nacht.
 Kursentschädigung und Spesenansätze
 
 II. Intensivfortbildung
-Art. 34 1
+Art. 341
 1
 
 Durch eine befristete, besoldete Freistellung von Lehrkräften mit längerer Unterrichtserfahrung wird die Möglichkeit für die intensive, auf die Bedürfnisse der Lehrkräfte und der Schule ausgerichtete Fortbildung gegeben.
@@ -818,7 +818,7 @@ elterlichen Sorge
 Bei Unklarheiten und bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Lehrkraft rechtzeitig die Inhaber der elterlichen Sorge schriftlich
 und das Kind zusätzlich mündlich über die Bewertungen und deren Hintergründe
 und bespricht mit ihnen die möglichen Folgerungen.
-Art. 48 1
+Art. 481
 
 Klassenrepetition
 
@@ -870,7 +870,7 @@ mit unterschriftlicher Bestätigung oder per eingeschriebenen Brief, über die G
 Meldung an die
 Inhaber der elterlichen Sorge
 
-Art. 51 1
+Art. 511
 In Absprache mit dem Schulamt und den Inhabern der elterlichen Sorge kann die
 Lehrkraft für Schüler in einzelnen Fächern Lernziele festlegen oder vom Unterricht
 in einem Fach dispensieren. Ein entsprechender Vermerk ist im Zeugnis einzutragen.
@@ -1007,7 +1007,7 @@ elf Wochen. Nach bedingter Beförderung entscheidet die Lehrkraft aufgrund der e
 4
 
 Der Entscheid ist den Inhabern der elterlichen Sorge am Ende der Probezeit schriftlich, mit Begründung und mit entsprechender Rechtsmittelbelehrung mitzuteiein.
-Art. 59 1
+Art. 591
 In Absprache mit dem Schulamt und den Inhabern der elterlichen Sorge kann die
 Lehrkraft für Schüler in einzelnen Fächern Lernziele festlegen oder vom Unterricht
 in einem Fach dispensieren. Ein entsprechender Vermerk ist im Zeugnis einzutragen.
@@ -1078,7 +1078,7 @@ Die Prüfungs- und Erfahrungselemente sind in ihrer Bedeutung gleichgestellt.
 
 ln einer Dokumentation halten die Lehrkräfte die Ergebnisse der Elemente von lit. a
 und b dieses Artikels fest.
-Art. 64 1
+Art. 641
 Prüfungselement
 
 1
@@ -1130,7 +1130,7 @@ gesamthaft 60 - 70 % in die anforderungsreicheren Abteilungen, davon 50 - 55 % d
 3
 
 Werden die Grenzwerte unter- oder überschritten, schlägt das Schulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
-Art. 67 1
+Art. 671
 1
 
 Die Lehrkräfte der abgebenden Schulen:
@@ -1245,9 +1245,8 @@ wenn sie keine gleichartige Schule besuchten. Dabei ist eine Probezeit anzusetze
 Von diesem Übertrittsverfahren sind in der Regel Primar- und Realschüler aus dem
 Kanton Appenzell I.Rh. ausgeschlossen.
 II. Übertrittsregelung zur Aufnahme in die integrierte Sekundarschule von
-Oberegg 1
+Oberegg1
 Art. 69a
-
 Die Bestimmungen dieses Abschnittes gelten für die Sekundarschule Oberegg, solange die Schulgemeinde Oberegg eine integrierte Sekundarschule führt.
 
 Geltungsbereich
@@ -1266,7 +1265,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 22
 
-Art. 69c 1
+Art. 69c1
 Zuteilungen in
 die Stammklassen
 
@@ -1281,7 +1280,7 @@ b) ausgeglichene Verteilung von Mädchen und Knaben.
 Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorschlag unter Berücksichtigung der Vorschläge der Primarlehrkräfte, sowie der folgenden zusätzlichen Kriterien:
 a) Belegung von Wahlfächern;
 b) Machbarkeit des Stundenplanes.
-Art. 69d 2
+Art. 69d2
 Zuteilungen in
 die Leistungsniveaus
 
@@ -1293,7 +1292,7 @@ b) das voraussichtliche Leistungsvermögen auf der Sekundarschulstufe (in Franz�
 c) den Lernwillen und das Durchhaltevermögen;
 d) das Lerntempo und
 e) die geistige Beweglichkeit.
-Art. 69e 3
+Art. 69e3
 
 Entscheid
 
@@ -1330,14 +1329,14 @@ Als Umstufungstermine gelten:
 Mitte November
 Ende des ersten Schulsemesters
 Ende des Schuljahres.
-Schulversuche 1
+Schulversuche1
 
-Art. 70 2
+Art. 702
 Die Beschlüsse der Landesschulkommission betreffend die Bewilligung von Schulversuchen werden als Anhänge zu diesem Beschluss veröffentlicht.
 
 Bewilligung
 
-Organisatorisches 3
+Organisatorisches3
 
 I. Allgemeines
 Art. 71
@@ -1473,13 +1472,14 @@ Lehrpläne.
 Folgende Drucksachen werden den Schulgemeinden verrechnet, wie:
 – Unterrichtshefte,
 – Schulzahnpflegehefte.
-Art. 79
+Art. 791
 Die Lehrmittel sind mit Ausnahme von Einweglehrmitteln drei bis vier Jahre lang zu
 verwenden.
 Sorgfaltspflicht:
 a) Die Schüler sind verpflichtet, zu den ihnen übergebenen Lehrmitteln Sorge zu
 tragen.
-b) Die Lehrmittel sind mit Schutzhüllen zu versehen. Es ist den Schülern untersagt, in den Büchern irgendwelche Zeichnungen oder Notizen anzubringen.
+b) Es ist den Schülern untersagt, in den Büchern irgendwelche Zeichnungen oder
+Notizen anzubringen.
 c) Mutwillig beschmutzte oder beschädigte sowie verloren gegangene Lehrmittel,
 die vor Ablauf der Gebrauchsdauer ausgewechselt werden müssen, sind durch
 die Schüler oder deren gesetzliche Vertreter auf eigene Kosten zu ersetzen.
@@ -1492,7 +1492,7 @@ Das Schulamt stellt den Schulgemeinden Rechnung über die ausgeführten Lieferun
 
 Verrechnung
 
-Art. 80a 1
+Art. 80a2
 Bei Bedarf kann die Landesschulkommission zu einzelnen Fächern, Lehrmitteln oder Hilfsmitteln besondere Weisungen erteilen, die nicht in der Gesetzessammlung
 zu publizieren sind.
 
@@ -1505,8 +1505,8 @@ Berufswahlprozesses einzusetzen. Einerseits gibt sie dem vor dem Berufswahlentsc
 Erleben seine Vorstellungen von einem bestimmten Beruf bzw. einer bestimmten
 Lehrstelle zu überprüfen, andererseits gibt sie dem Lehrbetrieb Gelegenheit, den
 Jugendlichen, seine Arbeitsweise und sein Verhalten kennen zu lernen.
-
-1 Eingefügt durch LdsKB vom 30. August 2006.
+1 Abgeändert (lit. b) durch LdsKB vom 5. November 2008.
+2 Eingefügt durch LdsKB vom 30. August 2006.
 
 Ziel der Schnupperlehre
 
@@ -1588,7 +1588,7 @@ Gemäss Art. 1a Abs. 1 der Verordnung über die Unfallversicherung vom 20. Dezem
 
 Versicherungsschutz
 
-Urlaubsregelungen 1
+Urlaubsregelungen1
 
 I. Ferienplan/Urlaubstage
 Art. 88
@@ -1596,7 +1596,7 @@ Der Ferienplan wird auf der Grundlage von Art. 43 SchG jeweils zwei Jahre im Vor
 
 Ferienplan
 
-Art. 89 2
+Art. 892
 1
 
 Der Schulrat erhält das Recht, einen Tag resp. zwei Halbtage pro Schuljahr für
@@ -1698,7 +1698,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 411.012
 
-Finanzen 1
+Finanzen1
 
 I. Härtefallbeiträge
 Art. 94
@@ -1786,7 +1786,7 @@ Ein Freizeitkurs dauert mindestens vier Einzellektionen zu 90 Minuten.
 3
 
 Mehrere Lektionen werden zu einem halben Kurstag von mindestens zwei Lektionen à 90 Minuten oder zu einem Kurstag von mindestens vier Lektionen à 90 Minuten zusammengefasst.
-Art. 102 1
+Art. 1021
 Kursleiterentschädigung
 
 1
@@ -1816,7 +1816,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 5
 
 An Materialkosten werden keine Beiträge ausgerichtet.
-Art. 103 1
+Art. 1031
 
 1
 
@@ -1863,7 +1863,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 32
 
-Anhang I 1
+Anhang I1
 
 Schulische Betreuung mit nicht pädagogisch ausgebildeten Personen
 
@@ -1944,7 +1944,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 34
 
-Anhang II 1
+Anhang II1
 
 Integrative Schulungsform Oberegg
 Art. 1
