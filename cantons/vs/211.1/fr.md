@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/96198/fr"
+version: "2008-11-07"
+source: "https://www.lexfind.ch/tolv/96204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -241,8 +241,7 @@ municipal ou en conformité des principes régissant le groupement de communes.
 4
 Chaque membre de la chambre pupillaire minorisé lors d'une décision peut
 exiger que son opposition soit portée comme telle au procès-verbal.
-Art. 174
-Autorité tutélaire de surveillance: a) Chambre de tutelle
+Art. 174,8 Autorité tutélaire de surveillance: a) Chambre de tutelle
 1
 Sous réserve des compétences attribuées au tribunal de district, l'autorité
 tutélaire de surveillance est la chambre de tutelle. Il y a une autorité de surveillance par district.
@@ -250,8 +249,7 @@ tutélaire de surveillance est la chambre de tutelle. Il y a une autorité de su
 La chambre de tutelle est composée de trois membres et de deux suppléants.
 3
 Le préfet fait de droit partie de la chambre de tutelle et la préside. Les deux
-autres membres et leurs suppléants sont désignés par le conseil de district pour
-une période de quatre ans.
+autres membres et leurs suppléants sont désignés par la conférence des présidents de commune du district pour une période de quatre ans.
 4
 La chambre de tutelle, dont aucun des membres présents n'est juriste, est
 assistée d'un greffier-juriste non membre désigné par la chambre elle-même.
@@ -634,7 +632,7 @@ du juge de district.
 Art. 50
 Audience d'interdiction
 1
-Lorsque l'enquête est complète, le président convoque les parties à une
+Lorsque l'enquête est complète, le président convoque el s parties à une
 séance de la chambre pupillaire en les informant que les pièces du dossier
 peuvent être consultées.
 2
@@ -1053,7 +1051,7 @@ b) en procédure accélérée, s'agissant des contestations prévues aux chiffre
 c) selon les règles ordinaires fixant la procédure applicable, s'agissant des
 contestations prévues aux chiffres 1, 2, 14, 16, 17, 19, 27 et 34.
 3
-Les jugements peuvent être attaqués par un appel ou un pourvoi en nullité
+Les juge ments peuvent être attaqués par un appel ou un pourvoi en nullité
 conformément aux articles 22 et 23 du code de procédure civile.
 Art. 79
 2. Tribunal cantonal
@@ -1603,7 +1601,7 @@ officiel du canton du Valais.
 Le juge de district peut donner à la sommation une plus grande publicité.
 Art. 109 Clôture et délai pour prendre parti
 1
-Le notaire qui a dressé l'inventaire constate la clôture du délai des productions et transmet son rapport au juge à bref délai.
+Le notaire qui a dressé l'inventaire constate la clôture du délai des productions et t ransmet son rapport au juge à bref délai.
 2
 Le juge de district somme alors chaque héritier de prendre parti dans le délai
 d'un mois, en lui rappelant qu'un silence équivaut à l'acceptation de la succession sous bénéfice d'inventaire.
@@ -1796,7 +1794,7 @@ connu.
 Les frais d'évacuation, de garde et de décision sont mis à la charge de l'usurpateur.
 
 Titre 2: Droit cantonal complémentaire et organique
-Chapitre 1 : Dispositions de droit cantonal complémentaire
+Chapitre 1 : Dispositions de droit cantonal compléme ntaire
 a) Dispositions générales
 Art. 124 Partie générale
 1
@@ -2343,7 +2341,7 @@ Les routes communales, les régions impropres à la culture telles que rochers,
 leur source, rentrent dans le domaine public des communes.
 4
 Font de même partie du domaine public communal les eaux souterraines d'un
-débit moyen sup érieur à 300 litres/minute, sous réserve des exploitations privées exis tantes avant l'entrée en vigueur de la présente loi et des prélèvements
+débit moyen supérieur à 300 litres/minute, sous réserve des exploitations privées exis tantes avant l'entrée en vigueur de la présente loi et des prélèvements
 faits par le propriétaire de la surface jusqu'à concurrence de 50 litres/minute
 au plus.
 5
@@ -2638,7 +2636,7 @@ Le procès-verbal est signé par le vendeur et l'acquéreur. Les dispositions de
 la loi sur le notariat ne sont pas applicables.
 3
 En matière immobilière, le procès-verbal contient toutes les indications nécessaires au dépôt de la réquisition au registre foncier. Avant le début des
-enchères, les conditions de celles-ci, l'ext rait du registre foncier ou l'extrait de
+enchères, les conditions de celles-ci, l'extrait du registre foncier ou l'extrait de
 cadastre, avec sa déclaration de charges, sont lus publiquement; mention en
 est faite au procès-verbal.
 4
@@ -3047,14 +3045,17 @@ modification du 6 mars 2003: n.: art. 17a; n.t.: art.
 RO/VS, 2003, 13
 5
 modification du 11 octobre 2006: n.t.: art. 5, 78
-BO No 43/2006
+RO/VS, 2006, 63
 6
 modification du 9 novembre 2006: n.: art. 123bis
-BO No 48/2006
+RO/VS, 2007, 64
 7
 modification du 14 septembre 2006: art. 59, 60, 78,
 89, 112, 194
-BO No 38/2006
+RO/VS, 2007, 9
+8
+modification du 9 octobre 2008: n.t.: art. 17
+BO No 45/2008
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -3068,3 +3069,4 @@ vigueur
 1.1.2007
 1.7.2007
 1.1.2008
+7.11.2008
