@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/96198/de"
+version: "2008-11-07"
+source: "https://www.lexfind.ch/tolv/96204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -240,16 +240,17 @@ Wenn das Vormundschaftsamt in einem besonderen Fall nicht bestellt werden kann, 
 Jedes Mitglied des Vormundschaftsamtes, das bei einem Entscheid in der
 Minderheit ist, kann verlangen, dass sein Einspruch als solcher im Protokoll
 aufgenommen wird.
-Art. 174
+Art. 174,8
 
 Vormundschaftliche Aufsichtsbehörde
 a) Vormundschaftskammer
+1
 Vorbehältlich der Zuständigkeit des Bezirksgerichts ist die vormundschaftliche Aufsichtsbehörde die Vormundschaftskammer. Es besteht eine Aufsichtsbehörde pro Bezirk.
 2
 Die Vormundschaftskammer setzt sich aus drei Mitgliedern und zwei Stellvertretern zusammen.
 3
 Der Regierungsstatthalter ist von Rechts wegen Mitglied der Vormundschaftskammer und führt den Vorsitz. Die zwei anderen Mitglieder und ihre
-Stellvertreter werden vom Bezirksrat für eine Periode von vier Jahren ernannt.
+Stellvertreter werden von der Konferenz der Gemeindepräsidenten des Bezirks für eine Periode von vier Jahren ernannt.
 4
 Wenn keines der anwesenden Mitglieder der Vormundschaftskammer Jurist
 ist, wird sie durch einen Juristen als Schreiber verbeiständet, welcher nicht
@@ -258,8 +259,6 @@ M itglied ist und durch die Kammer selber ernannt wird.
 Jedes Mitglied der Vormundschaftskammer, das bei einem Entscheid in der
 Minderheit ist, kann verlangen, dass sein Einspruch als solcher im Protokoll
 aufgenommen wird.
-1
-
 Art. 17a4 b) Bezirksgericht
 Das Bezirksgericht ist vormundschaftliche Aufsichtsbehörde bei Entscheiden
 des Vormundschaftsamtes zur Anordnung oder Verweigerung der Entmündigung, einer Beirat- oder Beistandschaft (Art. 45ff.), oder von Kindesschutzmassnahmen (Art. 55ff.) oder wenn es Gesuche um Abänderung eines Scheidungsurteils (Art. 134 und 315b ZGB) beurteilt.
@@ -1082,7 +1081,7 @@ Artikel 961, Absatz 3 ZGB erfolgt in Form der vorsorglichen Massnahmen.
 2
 Dasselbe gilt für die Vormerkung einer Verfügungsbeschränkung im Sinne
 von Artikel 960, Absatz 1, Ziffer 1 ZGB, wenn streitige oder vollziehbare
-Ansp rüche ohne die Intervention des Richters ernsthaft gefährdet wären.
+Ansprüche ohne die Intervention des Richters ernsthaft gefährdet wären.
 3
 Wenn die Vormerkung angeordnet wird, bevor die für den dadurch gesicherten streitigen oder behaupteten Anspruch zuständige Instanz mit der Sache
 befasst ist, setzt der Richter eine den Umständen angemessene Verwirkungsfrist zur Einleitung des Prozesses in der Sache selber an.
@@ -2949,7 +2948,7 @@ Art. 211 Öffentliche Aufbewahrung und Aufforderung zur Eingabe
 1
 Der definitiven Einführung des Grundbuches geht ein Verfahren zur Aufbewahrung von Dokumenten voraus.
 2
-Diese öffentliche Aufbewahrung wird begl eitet von einer Aufforderung, mit
+Diese öffentliche Aufbewahrung wird begleitet von einer Aufforderung, mit
 welcher alle Personen eingeladen werden, innert einer Frist von 30 Tagen seit
 der letzten Publikation im Amtsblatt, die behaupteten dinglichen oder persönlichen vorgemerkten Rechte an den betroffenen Grundstücken geltend zu ma-
 
@@ -2988,7 +2987,7 @@ Art. 38 Abs. 2 (neuer Wortlaut):
 Die in diesem Artikel vorgeschriebenen Anmeldungen und Gesuche haben in
 der von den Gesetzen vorgeschriebenen Frist und beim Fehlen einer besonderen Vorschrift binnen 60 Tagen zu erfolgen.
 Art. 42 (neuer Wortlaut):
-Die Beglaubigung wird durch das Einführungsgesetz zum Schweizerischen
+Die Beglaubigung wird durch das Einführungs gesetz zum Schweizerischen
 Zivilgesetzbuch geregelt.
 2. Das Stempelgesetz vom 14. November 1953 wird durch einen neuen Artikel 16bis ersetzt, welcher folgenden Wortlaut hat:
 Art. 16bis neu
@@ -3052,51 +3051,42 @@ So angenommen in zweiter Lesung in der Sitzung des Grossen Rates, in Sitten, am 
 Der Präsident des Grossen Rates : Daniel Perruchoud
 Die Sekretäre: Hans-Peter Constantin, Grégoire Dayer
 Titel und Änderungen
+
+Publikation
+
+In Kraft
+
 EG zum Schweizerischen Zivilgesetzbuch
+GS/VS 1998, 28
+1.1.1999
 1
 Änderung vom 22. September 1999: a.: Art. 8 Ziff.
 2, 136; n.: Art. 96a, 96b, 96c; n.W.: Art. 10 Abs. 1
 Ziff. 5 und 10bis und Abs. 3, 13 Abs. 3, 22 Abs. 2, 55
 Abs. 4, 78 Abs. 1 Ziff. 2, 89 Abs. 2 Ziff 2, 4 und 5,
 121 Abs. 1
+GS/VS 1999, 47 1.1.2000
 2
 G über den Natur- und Heimatschutz vom 13. November 1998: a.: Art. 167 bis 169; n.W.: Art. 215
+GS/VS 2000, 3 1.10.2000
 3
 Änderung vom 12. September 2002: Art. 181
+GS/VS 2003, 1 1.3.2003
 4
-Änderung vom 6. März 2003: n.: Art . 17a; n.W.:
+Änderung vom 6. März 2003: n.: Art. 17a; n.W.:
 Art. 12, 17, 57, 115 bis 118
+GS/VS 2003, 13 1.9.2003
 5
 Änderung vom 11. Oktober 2006: n.W.: Art. 5, 78
+GS/VS 2006, 66 1.1.2007
 6
 Änderung vom 9. November 2006: n.: Art. 123bis
+GS/VS 2007, 64 1.7.2007
 7
 Änderung vom 14. September 2006: n.W.: Art. 59,
 60, 78, 89, 112, 194
+GS/VS 2007, 9 1.1.2008
+8
+Änderung vom 9. Oktober 2008: n.W.: Art. 17
+Abl. Nr. 45/2008 7.11.2008
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
-
-Publikation
-
-In Kraft
-
-GS/VS 1998, 28
-
-1.1.1999
-
-GS/VS 1999, 47
-
-1.1.2000
-
-GS/VS 2000, 3 1.10.2000
-GS/VS 2003, 1 1.3.2003
-GS/VS 2003, 13
-Abl. Nr. 43/2006
-Abl. Nr. 48/2006
-
-1.9.2003
-1.1.2007
-1.7.2007
-
-Abl. Nr. 38/2006
-
-1.1.2008
