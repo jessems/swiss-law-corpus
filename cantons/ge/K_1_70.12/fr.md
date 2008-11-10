@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/171633/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/171634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -20,37 +20,35 @@ Tableau historique
 du 27 juin 2007
 (Entrée en vigueur : 5 juillet 2007)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (LChim), du 15 décembre 2000 (ci-après : loi sur les produits chimiques);
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur la protection contre les substances et les préparations dangereuses, du 15 décembre 2000 (ci-après : loi sur les produits chimiques);
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
-vu l'ordonnance sur la réduction des risques liés aux produits chimiques, du 18 mai 2005 (ci-après : l'ordonnance),
+vu l'ordonnance sur la réduction des risques liés aux produits chimiques, du 18 mai 2005 (ci-après : ordonnance),
 arrête :
 
 Chapitre I Autorités et procédures
 Art. 1 Autorités
 1 Sous réserve des alinéas suivants, le pharmacien cantonal est l'autorité compétente pour appliquer l'ordonnance.
-2 Le service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures est l'autorité compétente pour l'exécution des différentes annexes de l'ordonnance en
-relation avec les bâtiments.
-3 Le service de géologie, sols et déchets est l'autorité compétente pour le contrôle des installations de compostage ainsi que prévu au chapitre 2.3 de l'annexe 2.6 de l'ordonnance. (1)
+2 Le service de toxicologie de l’environnement bâti (2) est l'autorité compétente pour l'exécution des différentes annexes de l'ordonnance en relation avec les bâtiments.
+3 Le service de géologie, sols et déchets est l’autorité compétente pour le contrôle des installations de compostage ainsi que prévu au chapitre 2.3 de l’annexe 2.6 de l’ordonnance. (1)
 Art. 2 Autorisations
-1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance, une fois qu'il a obtenu le préavis favorable du domaine de l'agriculture ou du domaine de la nature
-et du paysage selon le domaine d'application.
+1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance, une fois qu'il a obtenu le préavis favorable de la direction générale de l’agriculture (2) ou de la
+direction générale de la nature et du paysage(2) selon le domaine d'application.
 2 Le pharmacien cantonal délivre les autorisations relatives à l'utilisation de fluides frigorigènes dans les installations stationnaires, ainsi que prévu au chapitre 3.3 de l'annexe 2.10 de
 l'ordonnance. Cette délivrance se déroule selon une procédure fixée avec les autres autorités concernées, soit :
-a) la police des constructions, pour les installations ayant un impact constructif;
-b) le service cantonal de l'énergie, pour les installations de climatisation.
-3 Le domaine de la nature et du paysage délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance.
+a) l’office des autorisations de construire (2), pour les installations ayant un impact constructif;
+b) le service de l'énergie(2), pour les installations de climatisation.
+3 La direction générale de la nature et du paysage (2) délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance.
 Art. 3 Prélèvements d'échantillons
 1 A titre d'expertise, les autorités visées à l'article 1 peuvent prélever des échantillons.
-2 Les analyses requises sont confiées au service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures, qui est consulté au préalable sur le choix des
-campagnes d'analyses.
+2 Les analyses requises sont confiées au service de toxicologie de l’environnement bâti (2), qui est consulté au préalable sur le choix des campagnes d'analyses.
 3 Ce service facture directement les frais d'analyses non conformes à la personne auprès de laquelle l'échantillon a été prélevé.
 Art. 4 Collaboration et échange de données
 1 Les autorités visées à l'article 1 peuvent requérir de toute autre autorité cantonale les informations, préavis ou expertises qui leur sont nécessaires pour exécuter leurs tâches.
 2 Les autorités citées aux articles 1 et 2 veillent à échanger les données nécessaires à l'accomplissement de leurs tâches, en respect de l'article 21 de l'ordonnance.
 Art. 5 Conseil technique pour l'emploi d'engrais et de produits phytosanitaires
-En application de l'ordonnance fédérale sur la vulgarisation agricole, du 26 novembre 2003, le conseil technique, au sens de l'article 20 de l'ordonnance, est assuré par le domaine de
-l'agriculture, lequel peut déléguer certaines tâches à des tiers.
+En application de l'ordonnance fédérale sur la vulgarisation agricole, du 26 novembre 2003, le conseil technique, au sens de l'article 20 de l'ordonnance, est assuré par la direction
+générale de l’agriculture(2), laquelle peut déléguer certaines tâches à des tiers.
 Art. 6 Emoluments
 Les autorités visées à l'article 1 peuvent percevoir des émoluments pour les inspections et contrôles qu'elles effectuent, en cas de non-respect réitéré des dispositions légales, ainsi que
 pour la délivrance des autorisations citées à l'article 2. Ces émoluments figurent dans les règlements propres à chaque autorité.
@@ -84,8 +82,11 @@ Entrée en vigueur
 05.07.2007
 
 16.01.2008
+11.11.2008
 
 01.01.2008
+11.11.2008
 
-Modification :
+Modifications :
 1. n.t. : 1/3
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1, 2/2a, 2/2b, 2/3, 3/2, 5)
