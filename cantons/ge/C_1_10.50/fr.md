@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2008-07-03"
-source: "https://www.lexfind.ch/tolv/171457/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/171458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ professionnelle qui s’accomplissent au sein d’une entreprise ou d’une inst
 Formation continue
 
 3 Il organise des cours, stages et séminaires de formation continue, ou il en facilite l’organisation, notamment en collaboration avec les associations professionnelles concernées et
-l’office d’orientation et de formation professionnelle.(16)
+l’office pour l’orientation, la formation professionnelle et continue(20).(16)
 4 Le centre peut dispenser des formations postdiplômes, notamment de spécialisation, sanctionnées par un certificat ou un diplôme. Dans ce cas, l’article 50 du présent règlement
 s’applique par analogie aux conditions générales du contrat de formation qui comprend notamment les conditions d’admission, d’évaluation et d’obtention du diplôme.
 Art. 2 (16) Structure du centre
@@ -183,8 +183,8 @@ d) au contrôle des études;
 e) à l’application des règles de déontologie et des principes d’éthique professionnelle. (7)
 Art. 11(12) Commissions consultatives
 1 Les commissions consultatives des écoles sont composées de 7 à 15 membres selon les particularités de chaque école. Pour les écoles de métiers au sens de la loi fédérale, un
-représentant de l’office d’orientation et de formation professionnelle en fait obligatoirement partie. Pour les écoles de métiers, une commission d’apprentissage est composée
-conformément à l’article 143 de la loi cantonale sur la formation professionnelle. (16)
+représentant de l’office pour l’orientation, la formation professionnelle et continue (20) en fait obligatoirement partie. Pour les écoles de métiers, une commission d’apprentissage est
+composée conformément à l’article 143 de la loi cantonale sur la formation professionnelle. (16)
 2 La ou le responsable scientifique en fait partie.
 3 Les commissions peuvent comprendre 1 à 2 membres représentant le corps enseignant et 1 à 3 membres représentant les étudiantes et étudiants. Toutefois, le nombre des membres
 extérieurs à l’école doit être supérieur à la moitié du nombre total des membres.
@@ -638,6 +638,10 @@ R du centre de formation professionnelle santé-social
 01.04.2008
 03.07.2008
 
+11.11.2008
+
+11.11.2008
+
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
 2. n.t. : 49
@@ -663,10 +667,10 @@ a. : 11/1 (sous-note), 14, 52/d
 15. n.t. : 1/3, 52/a, 53, 56/1, 61
 16. n. : 10°-11°cons.;
 n.t. : intitulé du règlement, 1°, 3°, 6°, 8°, 9°cons., 1/1-3, 2, 3, 5/2, 7/1, 11/1, titre II, 25/1, 26/3, 26/5e, 27/1, 35/1, 37/1-2, 49/1, titre III, chap. I, 51-56, chap. II, 57-59;
-a. : 18/2 (d. : 18/3-5
-18/2-4), 20/3, 26/5g, 49/3
+a. : 18/2 (d. : 18/3-5 >> 18/2-4), 20/3, 26/5g, 49/3
 17. n.t. : 9° cons., 62/3
 18. n.t. : 8°cons.
 19. n. : 17A;
 n.t. : 15;
 a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
+20. n.t. : rectification selon 7C/1, B 2 05 (1/3, 11/1)
