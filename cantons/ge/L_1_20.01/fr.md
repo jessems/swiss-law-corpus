@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/173840/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/173841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -129,7 +129,7 @@ b) l'incinération de déchets agricoles, tels que les ceps de vignes ou de plan
 déchets secs naturels, pour autant qu'il s'agisse d'une quantité de moins de 3 m3 . Dans la mesure du possible, le bois naturel non contaminé est valorisé sous forme de bois de
 chauffage.
 3 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
-moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air(19) et qu'une situation
 météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
 toute incinération en plein air de déchets est prononcée par arrêté du département.
 
@@ -283,17 +283,17 @@ Art. 40 Requête en autorisation d’exploiter
 La requête en autorisation d’exploiter mentionnée à l’article 20 de la loi doit être communiquée, en 5 exemplaires, sur formule officielle et doit contenir les documents suivants,
 également en 5 exemplaires :
 a) le plan de situation de l’installation;
-b) l’extrait du plan du registre foncier authentifié par son numéro d’enregistrement dans le journal de la direction cantonale de la mensuration officielle ou certifié conforme par un
-ingénieur géomètre officiel. Dans ce plan doivent être précisés notamment l’aire de l’installation, les limites de propriété, l’aménagement des accès, le sens de circulation prévu,
-les emplacements de stationnement, les raccordements à la voie publique, les raccords aux canalisations d’évacuation des eaux, les bâtiments et les constructions existantes;
+b) l’extrait du plan du registre foncier authentifié par son numéro d’enregistrement dans le journal du service de la mensuration officielle (19) ou certifié conforme par un ingénieur
+géomètre officiel. Dans ce plan doivent être précisés notamment l’aire de l’installation, les limites de propriété, l’aménagement des accès, le sens de circulation prévu, les
+emplacements de stationnement, les raccordements à la voie publique, les raccords aux canalisations d’évacuation des eaux, les bâtiments et les constructions existantes;
 c) la justification du projet, en particulier les besoins en capacité d’élimination et sa conformité au plan cantonal de gestion des déchets;
 d) la description technique sur le fonctionnement de l’installation, y compris :
-1° les types et les quantités des déchets collectés ou traités, leur composition, leur provenance et leur destination;
-2° la quantité et la composition des substances utilisées dans le traitement;
-3° les procédés utilisés pour la collecte ou le traitement;
-4° le bilan énergétique et les bilans de matières;
-5° les mesures prévues contre la pollution sonore, de l’air, de l’eau et du sol;
-6° la destination et l’élimination des sous-produits.
+1° les types et les quantités des déchets collectés ou traités, leur composition, leur provenance et leur destination,
+2° la quantité et la composition des substances utilisées dans le traitement,
+3° les procédés utilisés pour la collecte ou le traitement,
+4° le bilan énergétique et les bilans de matières,
+5° les mesures prévues contre la pollution sonore, de l’air, de l’eau et du sol,
+6° la destination et l’élimination des sous-produits;
 e) une étude d’impact sur l’environnement si l’installation traite plus de 1 000 tonnes de déchets par année;
 f) la garantie financière pour l’assainissement du site;
 g) une assurance responsabilité civile couvrant les risques liés à l’exploitation;
@@ -836,15 +836,15 @@ RSG
 
 Intitulé
 
+L 1 20.01
+
+R d’application de la loi sur la gestion des déchets
+
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-L 1 20.01
-
-R d’application de la loi sur la gestion des déchets
 
 28.07.1999
 
@@ -901,8 +901,10 @@ R d’application de la loi sur la gestion des déchets
 31.05.2007
 
 17.12.2007
+11.11.2008
 
 01.01.2008
+11.11.2008
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -910,32 +912,22 @@ b. PCT: terphényles polychlorés
 c. La taxe de traitement peut être modifiée en fonction de la teneur en halogène et du pouvoir calorifique (PCI)
 1. n.t. : annexe
 2. n.t. : 38/2
-3. n. : 20/3, (d. : 22/2
-22/6) 22/2-5, 28/2-3, (d. : 51/3-4
+3. n. : 20/3, (d. : 22/2 >> 22/6) 22/2-5, 28/2-3, ( d. : 51/3-4 >> 51/5-6) 51/3-4, 54/4, 54A-54B;
 n.t. : 20 (note), 28 (note), 50, 52 phr. 2, 53, annexe
 4. n.t. : annexe lettre d
 5. n.t. : 54/1
-6. n. : 15/2-4, (d. : 31/4
-31/5) 31/4,
-(d. : 35/3-4
-35/4-5) 35/3;
+6. n. : 15/2-4, (d. : 31/4 >> 31/5) 31/4,
+(d. : 35/3-4 >> 35/4-5) 35/3;
 n.t. : 2/1, 23, 29/2, 46/2, annexe
 7. n.t. : 33/1 phr. 1, 48
 8. n. : 43A;
 n.t. : 2°cons., 1, 44, chap. I du titre VI,
 50 (note), 50/1, 51 (note), 51/1, 51/5, 53, 54, 55, annexe;
-a. : chap. II du titre VI ( d. : chap. III du titre VI
-
-51/5-6) 51/3-4, 54/4, 54A-54B;
-
-chap. II du titre VI), 54A-54B, 56
-
-9. n. : (d. : 51/5-6
-51/6-7) 51/5;
+a. : chap. II du titre VI ( d. : chap. III du titre VI >> chap. II du titre VI), 54A-54B, 56
+9. n. : (d. : 51/5-6 >> 51/6-7) 51/5;
 n.t. : annexe lettre b codes 100-107
 10. n. : 23A; n.t. : 30/1, 43/3, annexe
-11. n. : (d. : 16/3
-16/4) 16/3;
+11. n. : (d. : 16/3 >> 16/4) 16/3;
 n.t. : 16 (note), 16/2, 21/4
 12. n. : 27A, 38/1d
 13. n. : annexe lettre a légende et code 50;
@@ -944,20 +936,12 @@ n.t. : annexe lettre a légende avant codes 40 et 41, codes 3211 et 3211b
 15. a. : 51/4
 16. n. : 23A/3, 29/4;
 n.t. : 55/1b, 55/1d;
-a. : 55/1e (d. : 55/1f
+a. : 55/1e (d. : 55/1f >> 55/1e)
 17. n. : 15A, 15B, 50/4, titre VII, 56,
-
-55/1e)
-
-(d. : 61
-63) 61, (d. : 62
-64) 62, annexe lettre b code 200;
+(d. : 61 >> 63) 61, ( d. : 62 >> 64) 62, annexe lettre b code 200;
 n.t. : 6/2, 15/1a, 15/1b, 15/1c, 15/1d, 31/3, 32, chap. VI du titre III, 35/1, 35/2, 35/3, 35/4, 39/2, 40/j, 46, titre VI, 50/1, 51/2, 53/1, 55, 58, 59, 60, titre VIII;
-a. : 6/3 (d. : 6/4
-6/3), 23, 23A, 24/3
-(d. : 24/4
-24/3), 27/3, 29, 37/4, chap. I du titre VI, 51/7 ( d. : 51/5-6
-avant code 1850d et code 1850d, annexe lettre d
+a. : 6/3 (d. : 6/4 >> 6/3), 23, 23A, 24/3
+(d. : 24/4 >> 24/3), 27/3, 29, 37/4, chap. I du titre VI, 51/7 ( d. : 51/5-6 >> 51/4-5), chap. II du titre VI, titre VII, annexe lettre b légende avant code 1850d et code
+1850d, annexe lettre d
 18. n. : 2/3; n.t. : 50/1, 52, 53/2, annexe
-
-51/4-5), chap. II du titre VI, titre VII, annexe lettre b légende
+19. n.t. : rectification selon 7C/1, B 2 05 (15B/3, 40/b)
