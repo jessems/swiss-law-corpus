@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur l’encouragement aux études"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/171096/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/171097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -147,7 +147,7 @@ b) que, sans être allocataire, le revenu déterminant du groupe familial du ré
 de base prévue à l’article 18, alinéa 1.
 Modalité de remboursement
 
-5 Le service des allocations d’études effectue le remboursement des taxes sur présentation des pièces justificatives.
+5 Le service des allocations d’études et d’apprentissage (18) effectue le remboursement des taxes sur présentation des pièces justificatives.
 Art. 12 Limites
 1 Pour les enseignements de formation continue au sens de l’article 5 de la loi sur l’université, du 26 mai 1973, ainsi que pour les formations et perfectionnements professionnels
 énumérés dans le règlement, seul l’étudiant qui jouit du statut d’allocataire bénéficie de la gratuité des études.
@@ -158,7 +158,7 @@ Art. 13 Perfectionnement linguistique
 1 L’étudiant a droit au remboursement des taxes jusqu’à concurrence d’un montant global de 3 220 F (3) pour la période complète de formation, pour autant :
 a) qu’il ait le statut d’allocataire;
 b) que, s’il n’est pas allocataire, le revenu déterminant du groupe familial de son répondant ne dépasse pas le double de la limite fixée pour l’octroi d’une allocation complète.
-2 Le service des allocations d’études effectue le remboursement des taxes sur présentation des pièces justificatives.
+2 Le service des allocations d’études et d’apprentissage (18) effectue le remboursement des taxes sur présentation des pièces justificatives.
 
 3e partie Allocations et prêts
 Titre I Conditions d’octroi des allocations et des prêts
@@ -405,19 +405,19 @@ b) qu’il poursuive normalement sa formation dans les conditions fixées par le
 Allocation sur demande
 
 3 L’étudiant qui a droit à une allocation sans que la procédure d’office lui soit applicable présente une demande accompagnée des pièces justificatives au service des allocations
-d’études.
+d’études et d’apprentissage(18).
 
 Chapitre II Examen par la commission des allocations spéciales
 Art. 39 Examen des demandes
 La commission des allocations spéciales examine les demandes en vue de l’octroi d’une allocation ou d’un prêt en se fondant sur les documents qui lui sont communiqués par le
-demandeur, par le service des allocations d’études et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que l’état de santé, la
-langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se satisfaire de
-déclarations faites sous serment et sur l’honneur.
+demandeur, par le service des allocations d’études et d’apprentissage(18) et, le cas échéant, par d’autres services officiels. Dans son appréciation, elle tient compte d’éléments tels que
+l’état de santé, la langue maternelle, la situation de famille ou d’autres circonstances particulières. Dans des cas exceptionnels, elle peut entendre le demandeur et, suivant le cas, se
+satisfaire de déclarations faites sous serment et sur l’honneur.
 
 4e partie Organes d’exécution
-Titre I Service des allocations d’études
+Titre I Service des allocations d’études et d’apprentissage(18)
 Art. 40 Compétences
-1 Le service des allocations d’études est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1.
+1 Le service des allocations d’études et d’apprentissage (18) est chargé de l’application de la loi, conformément au règlement, sous réserve de l’article 41, alinéa 1.
 2 En outre, il convoque la commission des allocations spéciales et participe, avec voix consultative, aux séances de la commission.
 
 Titre II Commission des allocations spéciales
@@ -476,23 +476,24 @@ Tout droit à la réclamation d’une allocation ou d’un remboursement de taxe
 est réclamée.
 Art. 48 Changement de situation
 L’allocataire ainsi que le bénéficiaire d’une exonération ou d’un remboursement de taxes, ou leurs représentants légaux :
-a) doivent déclarer au service des allocations d’études tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont accordées;
-b) doivent déclarer au service des allocations d’études tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
+a) doivent déclarer au service des allocations d’études et d’apprentissage (18) tout fait nouveau de nature à entraîner la suppression ou la réduction des prestations qui leur sont
+accordées;
+b) doivent déclarer au service des allocations d’études et d’apprentissage (18) tout fait nouveau de nature à entraîner l’augmentation des prestations qui leur sont accordées.
 Art. 49 Aide indûment reçue
 1 Celui qui a bénéficié d’une allocation, d’une exonération ou d’un remboursement de taxes auquel il n’avait pas droit peut être obligé, par décision de la commission des allocations
 spéciales, de les restituer totalement ou partiellement.
 2 La commission détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a
 reçu l’aide financière.
-3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études a eu connaissance des faits qui justifient la restitution.
-Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
+3 L’obligation de restituer s’éteint à l’expiration d’un délai d’une année à compter du jour où le service des allocations d’études et d’apprentissage (18) a eu connaissance des faits qui
+justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’octroi de l’aide.
 Art. 50 Sanctions pénales
 1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins
 d'encourir une peine plus sévère en vertu du code pénal suisse.(15)
 2 Le département de l'instruction publique prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
 3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
 Art. 51 Secret fiscal
-Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études sont tenus au secret de fonction. Ils prêtent le serment prévu
-pour le personnel de l’administration des contributions publiques.
+Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (18) sont tenus au secret de fonction. Ils
+prêtent le serment prévu pour le personnel de l’administration des contributions publiques.
 
 Titre II Dispositions finales et transitoires
 Art. 52 Règlement
@@ -538,11 +539,6 @@ Entrée en vigueur
 26.04.1996
 —
 19.03.1998
-
-01.01.1996
-31.08.1997
-16.05.1998
-
 11.06.1999
 22.09.2000
 21.09.2001
@@ -552,6 +548,9 @@ Entrée en vigueur
 20.02.2007
 24.01.2008
 
+01.01.1996
+31.08.1997
+16.05.1998
 01.01.2000
 01.01.2001
 01.01.2002
@@ -560,6 +559,10 @@ Entrée en vigueur
 27.01.2007
 20.02.2007
 01.07.2008
+
+11.11.2008
+
+11.11.2008
 
 Modifications :
 1. n.t. : 54-55
@@ -571,8 +574,7 @@ Modifications :
 n.t. : chap. IV du titre II de la troisième partie, 36
 7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note)
 8. a. : 46/2
-9. n. : (d. : 6/1b-e
-6/1c-f) 6/1b
+9. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b
 10. a. : titre III de la quatrième partie, 44
 11. n.t. : 21/2, 23/2, 24/1-2, 29/1
 12. n.t. : 36A/3b; a. : 36A/3c
@@ -580,9 +582,7 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 14. n.t. : 4/1b, 6/1b
 15. n.: 50/3; n.t. : 50/1-2
 16. n.t. : rectification selon 7C/1, B 2 05 (19/3b)
-17. n. : (d. : 16/2b-d
-
-16/2c-e) 16/2b;
-
+17. n. : (d. : 16/2b-d >> 16/2c-e) 16/2b;
 n.t. : 15/c, 16/2c, 17/a, 18/3, 19/3d, chap. IV du titre I de la 3 e partie, 23, 24, 25/1, 29/1, 34/1c, 34/1d;
 a. : 24 (sous-note)
+18. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51)
