@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.08"
 title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2007-11-13"
-source: "https://www.lexfind.ch/tolv/173647/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/173648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 30 avril 2003
 (Entrée en vigueur : 8 mai 2003)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu l'ordonnance sur la sécurité des ascenseurs, du 23 juin 1999 (ci-après : ordonnance);
 vu l'ordonnance sur la sécurité d'installations et d'appareils techniques, du 12 juin 1995;
 vu l'article 1 de la loi sur les constructions et les installations diverses, du 14 avril 1988,
@@ -44,26 +44,26 @@ Sous réserve du présent règlement, les dispositions de la loi sur les constru
 sont applicables.
 Art. 4 Requête en autorisation d'installer
 Aucun équipement au sens de l'article 2 du présent règlement ne peut être installé ou transformé, sans une autorisation du département des constructions et des technologies de
-l'information(1) (ci-après : département).
+l’information(1) (ci-après : département).
 Art. 5 Pièces à fournir
-Les demandes d'autorisation d'installer doivent être adressées au département, accompagnées des pièces suivantes :
+Les demandes d’autorisation d'installer doivent être adressées au département, accompagnées des pièces suivantes :
 a) un formulaire d'autorisation d'installer;
 b) un plan désignant, au cas où plusieurs installations seraient projetées dans un immeuble, la position de celle(s) faisant l'objet de la requête par rapport à l'entrée du bâtiment,
 avec indication du numéro de commande.
 Art. 6 Autorisation d'installer
-1 Le département statue dans le délai de 30 jours à dater du jour de l'enregistrement de la demande. Tout refus est motivé. Aucun travail, sauf le gros œuvre, ne doit être commencé
-avant que l'autorisation d'installer ait été délivrée.
+1 Le département statue dans le délai de 30 jours à dater du jour de l’enregistrement de la demande. Tout refus est motivé. Aucun travail, sauf le gros œuvre, ne doit être commencé
+avant que l’autorisation d'installer ait été délivrée.
 Conditions d'autorisation
 
 2 L'autorisation est délivrée sauf si le projet nuit à la valeur historique d'un ascenseur au sens de l'article 12 de l'ordonnance ou si l'installation projetée n'est pas adaptée aux
 caractéristiques du bâtiment, notamment pour une utilisation par les sapeurs-pompiers ou par les personnes à mobilité réduite.
 Autorisation périmée
 
-3 L'autorisation d'installer est périmée si, dans le délai de deux ans, les travaux d'installation n'ont pas commencé; sur demande motivée, présentée un mois avant son échéance, le
-département peut en prolonger la validité d'une année.
+3 L’autorisation d'installer est périmée si, dans le délai de deux ans, les travaux d’installation n’ont pas commencé; sur demande motivée, présentée un mois avant son échéance, le
+département peut en prolonger la validité d’une année.
 Art. 7 (2) Mise en service
 A la mise sur le marché de l'installation ou lors de la modification de son contenu, une copie de la déclaration attestant la conformité aux exigences essentielles de sécurité et de santé
-doit être fournie à la sécurité civile.
+doit être fournie à l’office de la sécurité civile(4).
 
 Chapitre II Mesures de sécurité
 Art. 8 Précautions contre l'incendie
@@ -134,21 +134,21 @@ Art. 17 Dérangements
 En cas de dérangement, doivent être prises toutes mesures utiles à la protection des occupants de la cabine et des intervenants, le cas échéant par le déclenchement de l'interrupteur
 principal.
 Art. 18 Contrôle du département
-1 Le département peut faire procéder en tout temps à des contrôles et à des essais des installations. Il prescrit les mesures jugées nécessaires pour l'entretien et le bon fonctionnement
+1 Le département peut faire procéder en tout temps à des contrôles et à des essais des installations. Il prescrit les mesures jugées nécessaires pour l’entretien et le bon fonctionnement
 des appareils ainsi que pour la sécurité des personnes.
 Mise hors service
 
-2 Le département peut mettre hors service toutes installations dangereuses, aussi longtemps que les transformations ou réparations nécessaires n'ont pas été exécutées.
+2 Le département peut mettre hors service toutes installations dangereuses, aussi longtemps que les transformations ou réparations nécessaires n’ont pas été exécutées.
 Renseignements
 
-3 Les intéressés, propriétaires, mandataires et locataires sont tenus de laisser procéder aux contrôles et essais spécifiés à l'alinéa 1. Ils doivent accorder toutes facilités aux
-fonctionnaires chargés de l'application du présent règlement pour l'exercice de leur mandat et leur fournir les renseignements dont ils peuvent avoir besoin.
+3 Les intéressés, propriétaires, mandataires et locataires sont tenus de laisser procéder aux contrôles et essais spécifiés à l’alinéa 1. Ils doivent accorder toutes facilités aux
+fonctionnaires chargés de l’application du présent règlement pour l’exercice de leur mandat et leur fournir les renseignements dont ils peuvent avoir besoin.
 Art. 19 Accident
-1 En cas d'accident, le propriétaire et son mandataire sont tenus d'avertir immédiatement le département et la police.
+1 En cas d’accident, le propriétaire et son mandataire sont tenus d’avertir immédiatement le département et la police.
 Enquête
 
-2 Jusqu'au moment de l'enquête du département, le propriétaire et son mandataire doivent empêcher l'utilisation de l'installation. Ils doivent prendre toutes dispositions utiles pour que
-les divers éléments de l'installation restent dans l'état et la position où ils étaient au moment de l'accident, sauf si un déplacement est nécessaire pour pouvoir secourir une victime.
+2 Jusqu’au moment de l’enquête du département, le propriétaire et son mandataire doivent empêcher l’utilisation de l’installation. Ils doivent prendre toutes dispositions utiles pour que
+les divers éléments de l'installation restent dans l’état et la position où ils étaient au moment de l’accident, sauf si un déplacement est nécessaire pour pouvoir secourir une victime.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 20 Clause abrogatoire
@@ -177,12 +177,15 @@ Entrée en vigueur
 28.02.2006
 13.12.2006
 13.11.2007
+11.11.2008
 
 28.02.2006
 01.01.2007
 13.11.2007
+11.11.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 7
 3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 2 (note), 2/2a, 9/1, 14, 15/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (7)
