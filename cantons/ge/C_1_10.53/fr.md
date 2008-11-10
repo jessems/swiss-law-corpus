@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.53"
 title: "Règlement du centre d’enseignement professionnel technique et artisanal"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/172230/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/172231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31124"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Cours facultatifs
 Cours pratiques de formation
 
 3 Il dispense des cours pratiques de formation au sens de l’article 51 du règlement d’application de la loi sur l’orientation, la formation professionnelle, du 1 er juillet 1987. Les cours
-sont organisés sous la responsabilité des associations professionnelles en collaboration avec l’office d’orientation ou de formation professionnelle (ci-après : l’office).
+sont organisés sous la responsabilité des associations professionnelles en collaboration avec l’office pour l’orientation, la formation professionnelle et continue(5) (ci-après : l’office).
 Formations et perfectionnements pour adultes
 
 4 Le centre assure notamment la préparation aux examens de fin d'apprentissage pour adultes en emploi et met en œuvre des formations professionnelles supérieures, à plein temps
@@ -365,14 +365,17 @@ Entrée en vigueur
 18.05.2005
 19.09.2007
 17.03.2008
+11.11.2008
 
 26.06.2003
 26.05.2005
 27.08.2007
 01.04.2008
+11.11.2008
 
 Modifications :
-1. n.t. : 7° cons., 1/1, 3/4, 13/2-4
+1. n.t. : 7°cons., 1/1, 3/4, 13/2-4
 2. n.t. : 8/a
 3. n. : 43; n.t. : chap. XIV
 4. n.t. : 1°cons., 2°cons., 6°cons.
+5. n.t. : rectification selon 7C/1, B 2 05 (3/3)
