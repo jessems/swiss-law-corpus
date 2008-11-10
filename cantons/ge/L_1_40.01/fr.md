@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40.01"
 title: "Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2008-07-31"
-source: "https://www.lexfind.ch/tolv/171617/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/171619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31052"
 format: "pdf"
 ---
@@ -107,8 +107,8 @@ plan d’aménagement, ce dernier seul est valable.
 Art. 23 Chemins privés et droits de passage
 1 L’immatriculation au registre foncier d’une parcelle distincte ayant le caractère d’un chemin ou d’une desserte, ainsi que l’inscription de droits de passage, doivent être autorisées par
 le département des constructions et des technologies de l'information. (16)
-2 Cette requête en autorisation doit être accompagnée d’une note explicative et d’une copie du plan cadastral exécutée soit par la direction cantonale de la mensuration officielle soit par
-un géomètre officiel. La demande doit être présentée en double exemplaire.
+2 Cette requête en autorisation doit être accompagnée d’une note explicative et d’une copie du plan cadastral exécutée soit par le service de la mensuration officielle (19) soit par un
+géomètre officiel. La demande doit être présentée en double exemplaire.
 Art. 24 Préavis de la commune
 Les communes intéressées ont un délai de 15 jours pour donner leur préavis au département.
 Art. 25(7)
@@ -179,6 +179,7 @@ Si le parcellement comporte plus de 2 parcelles,
 par parcelle supplémentaire
 
 10 F
+
 5F
 
 6. Visa des plans de servitude
@@ -251,11 +252,13 @@ ou localités
 30.05.2006
 13.12.2006
 23.07.2008
+11.11.2008
 
 23.11.1995
 30.05.2006
 21.12.2006
 31.07.2008
+11.11.2008
 
 Modifications :
 1. n.t. : 28
@@ -263,10 +266,8 @@ Modifications :
 3. n.t. : 28
 4. n. : sections (1-5);
 a. : 29;
-n.t. : intitulé du règlement, 3/1a, 19 phr. 1, ( d. : 28/1-5
-28-32),
-(d. : 30
-33)
+n.t. : intitulé du règlement, 3/1a, 19 phr. 1, ( d. : 28/1-5 >> 28-32),
+(d. : 30 >> 33)
 Création du RSG
 5. a. : 28-32
 6. n.t. : 19 phr. 1
@@ -283,3 +284,4 @@ Création du RSG
 16. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 5, 9, 10, 13, 14, 17, 18, 20, 21, 23, 33)
 17. n.t. : annexe ch. 9
 18. n. : 13A
+19. n.t. : rectification selon 7C/1, B 2 05 (23/2)
