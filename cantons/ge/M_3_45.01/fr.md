@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/169720/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/169721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -209,7 +209,7 @@ sous conditions.
 Art. 23 Accès libres
 1 Les chiens peuvent être laissés en liberté, sous la maîtrise de leur détenteur, dans tous les lieux du domaine public non visés aux articles 21 et 22 du présent règlement.
 2 Sont habilités à désigner de nouveaux espaces de liberté, lesquels sont soumis au préavis de la commission :
-a) la direction de la nature et paysage pour les forêts;
+a) la direction générale de la nature et du paysage (2) pour les forêts;
 b) les agriculteurs pour les zones agricoles et après approbation de la direction générale de l'agriculture;
 c) les communes et l'Etat par l'intermédiaire de leur exécutif pour les parcs leur appartenant.
 3 Après consultation de l'exécutif des communes concernées, ces espaces font l'objet d'un arrêté du département et sont représentés sur un plan mis à disposition du public auprès du
@@ -244,7 +244,10 @@ h) Mâtin napolitain;
 i) Pitbull;
 j) Presa canario;
 k) Rottweiler;
-l) Tosa.
+l) Tosa;
+m) Dogue de Bordeaux;(1)
+n) Bullmastiff;(1)
+o) Thaï Ridgeback Dog. (1)
 3 Cette liste peut être modifiée par le service, après consultation de la commission, en fonction de l'évolution de la classification cynologique et des relevés statistiques des morsures.
 Art. 28 Muselière
 Le port de la muselière est obligatoire :
@@ -269,6 +272,7 @@ ont accès à la banque de données nationale créée en application de la légi
 Chapitre IX Dispositions finales et transitoires
 Art. 32 Clause abrogatoire
 Le règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 6 décembre 2004, est abrogé.
+
 Art. 33 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2008.
 
@@ -280,10 +284,20 @@ M 3 45.01
 
 R d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens
 
-Modification : néant
-
 Date d'adoption
-17.12.2007
 
 Entrée en vigueur
+
+17.12.2007
+
 01.01.2008
+
+15.09.2008
+11.11.2008
+
+01.10.2008
+11.11.2008
+
+Modifications :
+1. n. : 27/2m, 27/2n, 27/2o
+2. n.t. : rectification selon 7C/1, B 2 05 (23/2a)
