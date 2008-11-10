@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10.01"
 title: "Règlement d’application de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/170286/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/170287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30928"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ arrête :
 
 Chapitre I Réglementation cantonale(7)
 Art. 1 (7) Organe de révision
-L'inspection cantonale des finances est chargée de la révision de l'office cantonal des personnes âgées (ci-après : l'office).
+L'inspection cantonale des finances est chargée de la révision du service des prestations complémentaires (8) (ci-après : service (8)).
 [Art. 2, 3] (7)
 Art. 4 (7) Séjour dans un home ou dans un établissement médico-social
 1 La taxe journalière maximale à prendre en considération en raison du séjour dans un établissement médico-social ou dans un établissement pour personnes handicapées correspond
@@ -44,16 +44,16 @@ règlement spécifique.
 Chapitre II(4) Procédure de demande, de versement et de restitution des prestations indues et demande de
 remise
 Art. 6 Information
-1 L’office pratique une politique d’information à l’égard des ayants droit potentiels.
+1 Le service (8) pratique une politique d’information à l’égard des ayants droit potentiels.
 2 Périodiquement et lors de modifications légales, il informe les bénéficiaires de leurs droits et de leurs devoirs, notamment en ce qui concerne l’incidence sur la prestation allouée des
 modifications légales et de tout fait nouveau.
 Art. 7 Demande
-1 La demande de prestations doit être faite au moyen d’une formule officielle à disposition à l’office.
+1 La demande de prestations doit être faite au moyen d’une formule officielle à disposition au service (8).
 2 La demande déposée au titre de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968, tient lieu
 de demande pour les prestations complémentaires fédérales.
 3 L'ayant droit, son représentant légal, son conjoint ou son partenaire enregistré, ses parents ou grands-parents, ses enfants ou petits-enfants, ses frères et soeurs, ainsi que le tiers ou
 l'autorité qui s'occupe des affaires de l'ayant droit, sont compétents pour faire la demande. Ils doivent la signer.(5)
-4 L’intéressé qui déclare à l’office un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
+4 L’intéressé qui déclare au service (8) un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
 demande, s’il s’agit :
 a) d’un bénéficiaire de la loi sur les prestations complémentaires cantonales;
 b) d’une personne qui, au cours de l’année civile, a déposé une demande qui a fait l’objet d’un refus.
@@ -62,8 +62,8 @@ dans les trois mois qui suivent.(4)
 Art. 8 Vérification et contrôle
 1 La demande de prestations peut être suivie d’une enquête. Au besoin, les renseignements sont demandés au représentant légal, à la famille, aux organismes et aux personnes
 susceptibles de les fournir.
-2 L’office peut en tout temps vérifier l’exactitude des renseignements concernant l’intéressé ou les personnes tenues à son égard à une obligation d’entretien en vertu du droit de la
-famille.
+2 Le service (8) peut en tout temps vérifier l’exactitude des renseignements concernant l’intéressé ou les personnes tenues à son égard à une obligation d’entretien en vertu du droit de
+la famille.
 Art. 9 (4)
 Art. 10 Notification de la décision
 Les décisions sont notifiées à l’intéressé ou à son représentant légal; sur demande elles peuvent l’être au tiers ou à l’autorité, ainsi qu’au home ou à l’établissement médico-social où
@@ -71,11 +71,11 @@ séjourne l’intéressé.
 Art. 11(1) Versement
 En principe, la prestation est versée sur un compte postal ou sur un compte en banque.
 Art. 12(4) Restitution des prestations indues
-1 L'office doit demander la restitution des prestations indûment touchées au bénéficiaire, à ses héritiers ou aux autres personnes mentionnées à l'article 2 de l'ordonnance fédérale sur
-la partie générale du droit des assurances sociales, du 11 septembre 2002.
+1 Le service (8) doit demander la restitution des prestations indûment touchées au bénéficiaire, à ses héritiers ou aux autres personnes mentionnées à l'article 2 de l'ordonnance
+fédérale sur la partie générale du droit des assurances sociales, du 11 septembre 2002.
 2 Il fixe l'étendue de l'obligation de restituer par décision.
-3 Dans sa décision en restitution, l'office indique la possibilité d'une demande de remise.
-4 Lorsqu'il est manifeste que les conditions d'une remise sont réunies, l'office décide, dans sa décision, de renoncer à la restitution.
+3 Dans sa décision en restitution, le service (8) indique la possibilité d'une demande de remise.
+4 Lorsqu'il est manifeste que les conditions d'une remise sont réunies, le service (8) décide, dans sa décision, de renoncer à la restitution.
 Art. 12A(4) Remise
 1 La restitution entière ou partielle des prestations allouées indûment, mais reçues de bonne foi, ne peut être exigée si l'intéressé se trouve dans une situation difficile.
 2 La demande de remise doit être présentée par écrit. Elle doit être motivée, accompagnée des pièces utiles et déposée au plus tard 30 jours à compter de l'entrée en force de la
@@ -90,18 +90,18 @@ dispositions des lois spéciales ne peuvent invoquer le fait qu'elles seraient m
 Chapitre III(4) Voies de droit et assistance juridique gratuite
 
 Art. 13(4) Procédure d'opposition
-1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel à l'office.
-2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, l'office consigne l'opposition dans un procès-verbal signé par l'opposant ou
-son représentant légal.
-3 Si l'opposition ne satisfait pas aux exigences de l'article 8, alinéa 2 de la loi, ou si elle n'est pas signée, l'office impartit un délai convenable pour réparer le vice, avec l'avertissement
-que, à défaut, l'opposition ne sera pas recevable.
+1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel au service (8).
+2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, le service (8) consigne l'opposition dans un procès-verbal signé par
+l'opposant ou son représentant légal.
+3 Si l'opposition ne satisfait pas aux exigences de l'article 8, alinéa 2 de la loi, ou si elle n'est pas signée, le service (8) impartit un délai convenable pour réparer le vice, avec
+l'avertissement que, à défaut, l'opposition ne sera pas recevable.
 Art. 14(4) Effet suspensif
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre
 2002.
-2 L'office peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
+2 Le service (8) peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
 Art. 15(4) Décision sur opposition
-1 L'office n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
-2 Si l'office envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
+1 Le service (8) n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
+2 Si le service (8) envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
 Art. 16(4) Assistance juridique gratuite
 1 L'assistance juridique gratuite mentionnée à l'article 12, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
 et les PC.
@@ -159,11 +159,15 @@ survivants et à l’assurance-invalidité
 01.01.2007
 01.01.2008
 
+11.11.2008
+
+11.11.2008
+
 Modifications :
 1. n.t. : 2, 3/1, 4/2, 11
 2. n. : 2°cons.; n.t. : 1°cons., 2, 4/2
 3. n.t. : 2, 4/2
-4. n. : 12A-B, (d. : chap. III
+4. n. : 12A-B, (d. : chap. III >> chap. IV) chap. III, ( d. : 13-14 >> 17-18) 13-16;
 n.t. : chap. II, 7/5, 12;
 a. : 1, 9
 5. n.t. : 7/3
@@ -171,7 +175,4 @@ a. : 1, 9
 7. n. : 1, 19;
 n.t. : 1°cons., chap. I, 4, 5;
 a. : 2, 3
-
-chap. IV) chap. III, (d. : 13-14
-
-17-18) 13-16;
+8. n.t. : rectification selon 7C/1, B 2 05 (1, 6/1, 7/1, 7/4, 8/2, 12/1, 12/3, 12/4, 13/1, 13/2, 13/3, 14/2, 15/1, 15/2)
