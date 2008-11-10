@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/71462/de"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/71463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -120,7 +120,7 @@ Kultur
 
 o)
 
-Jugendhilfe
+Jugend und Familien, soweit nicht andere Departemente zu-ständig sind 26)
 
 p)
 
@@ -267,7 +267,7 @@ d)
 e)
 
 Schaffhauser Kantonalbank
-Kaufmännisches Direktorium
+… 27)
 Bauernkreditkasse
 Aufsichtsstelle über den Datenschutz
 Wirtschaftsförderungsstelle
@@ -347,7 +347,6 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung
 aufzunehmen.
-
 Fussnoten:
 Amtsblatt 1986, S. 435
 1) SHR 101.000.
@@ -398,3 +397,7 @@ Januar 2006 (Amtsblatt 2005, S. 1785).
 Oktober 2008 (Amtsblatt 2008, S. 1249).
 25) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am 1.
 Oktober 2008 (Amtsblatt 2008, S. 1249).
+26) Fassung gemäss RRB vom 23. September 2008, in Kraft getreten am 1.
+Januar 2009 (Amtsblatt 2008, S. 1354).
+27) Aufgehoben durch RRB vom 11. November 2008, in Kraft getreten am 11.
+November 2008 (Amtsblatt 2008, S. 1662).
