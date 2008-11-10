@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2008-04-10"
-source: "https://www.lexfind.ch/tolv/174491/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/174493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -93,8 +93,8 @@ présentés au département des constructions et des technologies de l'informati
 pour les entreprises non industrielles ainsi que pour les entreprises soumises uniquement à la loi fédérale sur l'assurance-accidents, du 20 mars 1981 (ci‑après : loi sur l'assuranceaccidents).
 2 Conformément à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département des constructions et des
 technologies de l'information(2) ne prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d'approbation de l'office.
-3 L'office examine les plans et, s'il s'agit d'entreprises industrielles ou assimilées, au sens de l'article 1, alinéa 2, OLT4, requiert les préavis nécessaires, conformément à l'article 7,
 
+3 L'office examine les plans et, s'il s'agit d'entreprises industrielles ou assimilées, au sens de l'article 1, alinéa 2, OLT4, requiert les préavis nécessaires, conformément à l'article 7,
 alinéa 1, de la loi fédérale dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail).
 4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
 5 Lorsqu'une entreprise n'est pas soumise à la loi sur le travail, mais uniquement à la loi sur l'assurance-accidents, ou lorsque la demande porte sur des locaux non attribués, l'office
@@ -110,7 +110,8 @@ l'exception de son article 20.
 Art. 14 Prévention incendie
 1 Afin de garantir la protection des travailleurs, les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect :
 a) des dispositions y relatives de l'ordonnance 4 relative à la loi sur le travail ainsi que des articles 36 et 40 OPA, s'agissant des entreprises industrielles ou assimilées, au sens
-de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique de la sécurité civile dépendant du département des constructions et des technologies de l'information;(4)
+de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique de l’office de la sécurité civile (9) dépendant du département des constructions et des technologies de
+l'information;(4)
 b) des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l’assurance-accidents uniquement (mesures de protection des
 travailleurs contre un danger d'explosion ou d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
 2 Les compétences du département des constructions et des technologies de l'information (2) ainsi que celles du département des institutions (2) sont réservées pour le surplus.
@@ -179,8 +180,8 @@ d) la Société Suisse de l'Industrie du Gaz et des Eaux (SSIGE);
 e) l'Association suisse pour la technique du soudage (ASS);
 f) l'Association suisse d'inspection technique (ASIT);
 g) l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
-[Art. 23, 24, 25] (8)
 
+[Art. 23, 24, 25] (8)
 Art. 26 Règlements d'entreprise
 1 Sont réputées industrielles, au sens de l'article 15 de la loi, les entreprises soumises à la procédure d'assujettissement selon les articles 5 LTr et 1 OLT4.
 2 Les entreprises non industrielles peuvent établir un règlement d'entreprise, conformément aux articles 37 à 39 LTr, ainsi que 67 et 68 OLT1.
@@ -265,10 +266,10 @@ e) faire procéder, par sondage, aux prises d'échantillons afin de tester les m
 Chapitre IIIA(8) Main-d'œuvre étrangère
 Art. 35A(8) Décisions rendues par l'office
 L'office rend les décisions qui relèvent de sa compétence en application :
+
 a) de la loi fédérale sur les étrangers, du 16 décembre 2005, de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007, et de
 leurs textes cantonaux d'application;
 b) de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté
-
 européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002, et de son texte cantonal d'application.
 
 Chapitre IV Relations du travail
@@ -349,10 +350,10 @@ Art. 47 Requête d'extension facilitée
 L'extension prévue par l'article 29 de la loi doit être demandée par le conseil de surveillance, agissant avec l'accord des parties signataires. Elle est adressée au Conseil d'Etat, avec
 copie à l'office.
 Art. 48 Organe de contrôle spécial
+
 1 Les employeurs et les travailleurs auxquels la convention est étendue peuvent demander en tout temps à la chambre des relations collectives de travail de désigner, en lieu et place
 de l'organe de contrôle institué par la convention, un organe de contrôle indépendant des parties. Cet organe peut également être désigné à la demande des parties à la convention,
 lorsqu'un employeur ou un travailleur auquel la convention est étendue refuse de se soumettre à un contrôle de l'organe paritaire.
-
 2 La loi concernant la chambre des relations collectives de travail, du 29 avril 1999, et son règlement d'application, du 7 juillet 1999, précisent la procédure applicable à la nomination
 de l'organe spécial.
 3 Les frais de contrôle sont supportés par l'employeur ou le travailleur qui a demandé un contrôle spécial. Toutefois, lorsque des circonstances particulières le justifient, la chambre des
@@ -436,10 +437,10 @@ d) servir de base à des travaux statistiques.
 Art. 59 Contenu
 Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
 a) numéro d'identification;
+
 b) nom, raison sociale ou enseigne;
 c) adresse topographique;
 d) case postale;
-
 e) nature juridique;
 f) activité économique;
 g) taille de l'entreprise ou de l'établissement;
@@ -722,12 +723,12 @@ Art. 69B(8) Lutte contre le travail au noir
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
 2 Un tarif horaire de 150 F est appliqué.
+
 Art. 70(8) Protection de l'environnement des entreprises
 1 Pour les prestations qu'il effectue en application des articles 30 et suivants, l'office applique les tarifs prévus à l'article 67.
 2 Il applique également, par analogie, le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
-
-l'environnement, du 21 août 2001, le règlement sur les émoluments du service cantonal de protection de l'air, du 23 mai 2007, et le règlement sur les émoluments du service cantonal
-de toxicologie industrielle et de protection contre les pollutions intérieures, du 23 mai 2007.
+l'environnement, du 21 août 2001, le règlement sur les émoluments du service de protection de l'air(9), du 23 mai 2007, et le règlement sur les émoluments du service de toxicologie de
+l’environnement bâti(9), du 23 mai 2007.
 Art. 71 Répertoire des entreprises du canton de Genève
 1 La fourniture de listes d'adresses ou d'étiquettes par l'office est soumise à des émoluments.
 2 Les tarifs sont les suivants :
@@ -788,17 +789,17 @@ RSG
 
 Intitulé
 
-Date d'adoption
-
 J 1 05.01
 
 R d’application de la loi sur l'inspection et les relations du travail
 
+Date d'adoption
+
+Entrée en vigueur
+
 23.02.2005
 
 03.03.2005
-
-Entrée en vigueur
 
 15.02.2006
 30.05.2006
@@ -818,6 +819,10 @@ Entrée en vigueur
 01.01.2008
 10.04.2008
 
+11.11.2008
+
+11.11.2008
+
 Modifications :
 1. n.t. : 38/1a, 39
 2. n.t. : rectification selon 7C/1, B 2 05 (6, 12, 14, 32, 33, 52, 62)
@@ -826,7 +831,7 @@ Modifications :
 5. a. : 52/c
 6. n.t. : 66/3
 7. n.t. : 40/1, 69
-8. n. : 30/f, 31/h, chap. IIIA, 35A, ( d. : 42/4
-42/5) 42/4, chap. IVA, 56A, 56B, 56C, 66A, 66B, 66C, 69A, 69B, 78/g;
+8. n. : 30/f, 31/h, chap. IIIA, 35A, ( d. : 42/4 >> 42/5) 42/4, chap. IVA, 56A, 56B, 56C, 66A, 66B, 66C, 69A, 69B, 78/g;
 n.t. : cons., 1/a, 34 (note), 34/2, 34/3, 54, 59/o, 59/p, 61/1, 62, 66, 70, 71/2a, 72;
 a. : 23, 24, 25, 67/4
+9. n.t. : rectification selon 7C/1, B 2 05 (14/1a, 70/2)
