@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/178383/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/178384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ décrète ce qui suit :
 
 Chapitre I But et champ d’application
 Art. 1 But et champ d’application
-1 La présente loi régit l’application dans le canton de Genève de la loi fédérale sur l’assurance-maladie, du 18 mars 1994 (ci-après : « LAMal »).
+1 La présente loi régit l’application dans le canton de Genève de la loi fédérale sur l’assurance-maladie, du 18 mars 1994 (ci-après : LAMal).
 2 Sont soumis à la présente loi :
 a) toute personne tenue de s'assurer selon la loi fédérale ou en vertu d'un accord international; (8)
 b) les assureurs pratiquant l’assurance-maladie sociale dans le canton et leurs associations;
@@ -152,7 +152,7 @@ couverture totale ou partielle des primes de l’assurance-maladie.
 Art. 20 Ayants droit
 1 Sous réserve des exceptions prévues par l’article 27, les subsides sont destinés :
 a) aux assurés de condition économique modeste;
-b) aux assurés bénéficiaires des prestations complémentaires à l’AVS/AI accordées par l’office cantonal des personnes âgées (ci-après : OCPA). (11)
+b) aux assurés bénéficiaires des prestations complémentaires à l’AVS/AI accordées par le service des prestations complémentaires (17) (ci-après : service (17)).(11)
 2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur
 situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montants considérés comme importants.(7)
 3 Les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus sont également présumés n’étant pas de condition économique modeste, à moins
@@ -168,8 +168,8 @@ Art. 22 Montant des subsides
 3 L’état civil de l’assuré ne peut être un critère d’attribution.
 4 Trois paliers progressifs sont constitués.
 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins.
-6 Les bénéficiaires des prestations de l’OCPA ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la
-prime moyenne cantonale fixée par le Département fédéral de l’intérieur.(11)
+6 Les bénéficiaires des prestations du service (17) ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant
+à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.(11)
 7 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
 départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
 
@@ -185,10 +185,9 @@ de l'assureur. Ce document doit être conservé par le bénéficiaire.
 accompagnée des pièces justificatives, au service de l’assurance-maladie.(10)
 6 Il en va de même pour les taxés d'office et les assurés qui font l'objet d'une remise d'impôts.
 7 Des subsides ne peuvent être octroyés que pour les demandes parvenues au service de l'assurance-maladie avant la fin de l'année civile en cours. (10)
-Art. 23A(11) Bénéficiaires des prestations de l’Office cantonal des
-personnes âgées
-1 L’OCPA communique régulièrement au service de l’assurance-maladie le nom des bénéficiaires de prestations complémentaires à l’AVS/AI, la date d’ouverture du droit aux subsides,
-et cas échéant, la date de fin du droit aux subsides.
+Art. 23A(11) Bénéficiaires des prestations du service (17)
+1 Le service (17) communique régulièrement au service de l’assurance-maladie le nom des bénéficiaires de prestations complémentaires à l’AVS/AI, la date d’ouverture du droit aux
+subsides et, cas échéant, la date de fin du droit aux subsides.
 2 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire des prestations complémentaires à l’AVS/AI, il peut exceptionnellement couvrir la prime effective facturée par
 l’assureur jusqu’au prochain terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le
 Département fédéral de l’intérieur.
@@ -196,7 +195,7 @@ Département fédéral de l’intérieur.
 l’assureur.
 4 Le service de l’assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d’un subside à déduire sur le montant de
 leurs primes.
-5 En cas de remboursement de l’arriéré de primes par l’Etat, conformément à l’article 10, alinéas 4 et 5 de la présente loi, l’assureur, dont l’assuré est bénéficiaire des prestations
+5 En cas de remboursement de l’arriéré de primes par l’Etat, conformément à l’article 10, alinéas 4 et 5, de la présente loi, l’assureur, dont l’assuré est bénéficiaire des prestations
 complémentaires à l’AVS/AI et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l’intérieur et la prime
 effectivement versée, ne peut pas prétendre au remboursement de cette différence.
 Art. 24(8) Assuré imposé à la source domicilié en Suisse
@@ -248,14 +247,14 @@ son nouvel assureur pour bénéficier du subside.
 Art. 33(14) Subsides indûment touchés
 1 Les subsides indûment touchés doivent être restitués en appliquant par analogie l'article 25 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre
 2000.
-2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations de l'office cantonal des personnes âgées, cet office peut en demander la restitution au nom et
-pour le compte du service de l'assurance-maladie.
+2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations du service (17), ce service peut en demander la restitution au nom et pour le compte du service de
+l'assurance-maladie.
 Art. 34(7) Incitation
 Les assurés, en particulier ceux recevant des subsides, sont incités à choisir les assureurs proposant dans le canton les primes les plus modiques.
 
 Chapitre VII Voies de droit
-
 Section 1(9) Opposition, recours, révision et reconsidération
+
 Art. 35(5) Opposition
 1 Les décisions prises par les organes d'exécution de la LAMal et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès
 de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure.
@@ -285,7 +284,7 @@ a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
 c) du 18 décembre au 1 er janvier inclusivement.
 Art. 38(9) Assistance juridique gratuite
-1 Lorsque les circonstances l'exigent dans le cadre de l'application des articles 4 à 11 de la présente loi, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la
+1 Lorsque les circonstances l'exigent dans le cadre de l'application des article 4 à 11 de la présente loi, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la
 procédure devant le service de l'assurance-maladie.
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
 3 En cas de recours au sens de l'article 36 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation
@@ -338,8 +337,8 @@ Art. 45 Procédure
 membres du tribunal et l’établissement des faits.
 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
-
 Art. 46 Frais
+
 1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments
 d’écriture), ainsi qu’une indemnité globale s’élevant de 30 à 300 F.
 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter.
@@ -395,20 +394,6 @@ Entrée en vigueur
 
 01.01.1998
 
-1. n. : 23A; n.t. : 29/1; a. : 29/2-3
-2. n.t. : 21/4, 27/a
-3. n.t. : 23/6
-4. n.t. : 39/1
-5. n.t. : 35-36, 40/1a, 45/1;
-a. : section 2 du chap. VII, 37-38
-6. n.t. : 7
-7. n. : 20/2, 29/2, 51/2-3;
-n.t. : 10/3-4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
-a. : 21/2 (d. : 21/3
-21/2), 21/4, 26, 30
-8. n. : 24A;
-n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
-
 25.09.1998
 22.09.2000
 04.10.2001
@@ -431,21 +416,9 @@ n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
 
 15.04.2004
 
-9. n. : 4/4, ( d. : 10/3-6
-10/4-7) 10/3,
-(d. : 35/2
-35/4) 35/2-3, 36/2, 36A, section 2 du chap. VII, 37-38;
-n.t. : 4/2, section 1 du chap. VII, 51/2
-
 24.06.2004
 
 01.10.2004
-
-10. n. : 20/3, 23/7, (d. : 28/1-3
-28/1-3, 51/4;
-n.t. : 21/1, 23/2, 23/5
-11. n.t. : 20/1, 22/6, 23A
-12. n.t. : 47/4
 
 17.12.2004
 
@@ -454,26 +427,42 @@ n.t. : 21/1, 23/2, 23/5
 19.05.2005
 07.04.2006
 19.05.2005
+12.10.2006
+25.05.2007
+24.01.2008
+11.11.2008
 
 01.07.2006
 01.09.2006
 01.01.2007
-
-12.10.2006
-25.05.2007
-24.01.2008
-
 01.01.2007
 01.01.2008
 01.07.2008
+11.11.2008
 
 Modifications :
-
-13. n. : (d. : 21/2
+1. n. : 23A; n.t. : 29/1; a. : 29/2-3
+2. n.t. : 21/4, 27/a
+3. n.t. : 23/6
+4. n.t. : 39/1
+5. n.t. : 35-36, 40/1a, 45/1;
+a. : section 2 du chap. VII, 37-38
+6. n.t. : 7
+7. n. : 20/2, 29/2, 51/2-3;
+n.t. : 10/3-4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
+a. : 21/2 (d. : 21/3 >> 21/2), 21/4, 26, 30
+8. n. : 24A;
+n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
+9. n. : 4/4, ( d. : 10/3-6 >> 10/4-7) 10/3,
+(d. : 35/2 >> 35/4) 35/2-3, 36/2, 36A, section 2 du chap. VII, 37-38;
+n.t. : 4/2, section 1 du chap. VII, 51/2
+10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6),
+28/1-3, 51/4;
+n.t. : 21/1, 23/2, 23/5
+11. n.t. : 20/1, 22/6, 23A
+12. n.t. : 47/4
+13. n. : (d. : 21/2 >> 21/3) 21/2
 14. n.t. : 23/2, 33; a. : 28
 15. n.t. : 9/1, 19
 16. n.t. : 21/3, 27/a
-
-28/4-6),
-
-21/3) 21/2
+17. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
