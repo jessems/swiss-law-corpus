@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "I 1 36"
-title: "Loi en faveur du développement de l'économie et de l'emploi"
+title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2006-11-14"
-source: "https://www.lexfind.ch/tolv/173254/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/173255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
 
-Loi en faveur du développement de l'économie et
-de l'emploi
+Loi en faveur du développement de l’économie et
+de l’emploi
 (LDévEco)
 
 I 1 36
@@ -24,124 +24,124 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 Buts
-1 La présente loi a pour but de favoriser le développement de l'activité économique du canton, afin de préserver et de créer des emplois.
-2 A cet effet, l'Etat s'efforce de mettre en place des conditions-cadres attractives, notamment en matière d'infrastructures, propices à la diversification et à la densification du tissu
+1 La présente loi a pour but de favoriser le développement de l’activité économique du canton, afin de préserver et de créer des emplois.
+2 A cet effet, l’Etat s’efforce de mettre en place des conditions-cadres attractives, notamment en matière d’infrastructures, propices à la diversification et à la densification du tissu
 économique du canton.
-3 L'Etat peut, dans les limites de la loi, encourager par diverses aides la réalisation de projets d'entreprises privées générateurs de richesses économiques, sociales et
-environnementales qui ont un effet bénéfique sur l'emploi; il favorise particulièrement dans ce cadre les efforts de reconversion, de diversification et d'innovation en matière
+3 L’Etat peut, dans les limites de la loi, encourager par diverses aides la réalisation de projets d’entreprises privées générateurs de richesses économiques, sociales et
+environnementales qui ont un effet bénéfique sur l’emploi; il favorise particulièrement dans ce cadre les efforts de reconversion, de diversification et d’innovation en matière
 économique, technologique, sociale ou environnementale.
-4 L'Etat mène une politique active de promotion économique, tant à l'intérieur qu'à l'extérieur du canton.
-5 Il veille, par des moyens appropriés distincts à soutenir le développement et l'implantation d'organisations internationales, publiques et privées, dans le canton.
-6 L'Etat encourage le dialogue entre partenaires sociaux.
+4 L’Etat mène une politique active de promotion économique, tant à l’intérieur qu’à l’extérieur du canton.
+5 Il veille, par des moyens appropriés distincts à soutenir le développement et l’implantation d’organisations internationales, publiques et privées, dans le canton.
+6 L’Etat encourage le dialogue entre partenaires sociaux.
 Art. 2 Principes
-1 Dans son action, l'Etat respecte les principes du développement durable, à savoir un développement qui répond aux besoins du présent sans compromettre la capacité des
+1 Dans son action, l’Etat respecte les principes du développement durable, à savoir un développement qui répond aux besoins du présent sans compromettre la capacité des
 générations futures à satisfaire leurs propres besoins.
 2 Il veille à ne pas créer de distorsions de concurrence.
-3 Il ne peut octroyer des aides qu'aux entreprises qui respectent les conditions de travail et de rémunération usuelles dans le canton et dans la branche concernée.
+3 Il ne peut octroyer des aides qu’aux entreprises qui respectent les conditions de travail et de rémunération usuelles dans le canton et dans la branche concernée.
 Art. 3 Réserve
 La présente loi ne confère aucun droit automatique à une aide financière, à un allégement fiscal ou à une autre mesure.
 Art. 4 Collaboration
-1 Le Conseil d'Etat coordonne ses activités sur le territoire genevois avec les institutions publiques fédérales, cantonales et communales et collabore avec les institutions privées et
+1 Le Conseil d’Etat coordonne ses activités sur le territoire genevois avec les institutions publiques fédérales, cantonales et communales et collabore avec les institutions privées et
 régionales qui poursuivent les mêmes buts.
-2 Il s'assure de la cohérence des mesures cantonales avec les lois fédérales et prend les dispositions nécessaires pour permettre au canton de bénéficier des mesures fédérales
+2 Il s’assure de la cohérence des mesures cantonales avec les lois fédérales et prend les dispositions nécessaires pour permettre au canton de bénéficier des mesures fédérales
 entrant dans le cadre défini par la présente loi.
-3 Le Conseil d'Etat a pour mission de coordonner les mesures instituées par la présente loi.
-4 Il appartient au Conseil d'Etat :
-a) d'appliquer et de coordonner les mesures instituées par la présente loi;
-b) de veiller à la collaboration des services de l'administration concernés par les mesures de promotion économique;
-c) de favoriser l'accès aux technologies existantes, ainsi qu'aux moyens de formation;
-d) d'apporter son appui dans la recherche de terrains et d'immeubles.
-5 Le Conseil d'Etat rencontre les partenaires sociaux au minimum deux fois par année pour faire le point sur sa politique économique.
+3 Le Conseil d’Etat a pour mission de coordonner les mesures instituées par la présente loi.
+4 Il appartient au Conseil d’Etat :
+a) d’appliquer et de coordonner les mesures instituées par la présente loi;
+b) de veiller à la collaboration des services de l’administration concernés par les mesures de promotion économique;
+c) de favoriser l’accès aux technologies existantes, ainsi qu’aux moyens de formation;
+d) d’apporter son appui dans la recherche de terrains et d’immeubles.
+5 Le Conseil d’Etat rencontre les partenaires sociaux au minimum deux fois par année pour faire le point sur sa politique économique.
 
 Chapitre II Organisation administrative
-Art. 5 (3) Office de la promotion économique
+Art. 5 (3) Service de la promotion économique (5)
 Missions générales
 
-1 L'office de la promotion économique (ci-après : l'office), rattaché au département de l'économie et de la santé, (4) met en œuvre les orientations arrêtées par le Conseil d'Etat en vertu
-de l'article 4 de la présente loi et veille à la cohérence des conditions-cadre appliquées aux entreprises.
-2 L'office promeut l'économie genevoise à l'intérieur et à l'extérieur du canton et développe la diversité de son tissu économique en tenant compte des impératifs liés au développement
-durable, notamment en :
+1 Le service de la promotion économique (5) (ci-après : service (5)), rattaché au département de l’économie et de la santé (4), met en œuvre les orientations arrêtées par le Conseil d'Etat
+en vertu de l’article 4 de la présente loi et veille à la cohérence des conditions-cadre appliquées aux entreprises.
+2 Le service (5) promeut l’économie genevoise à l’intérieur et à l’extérieur du canton et développe la diversité de son tissu économique en tenant compte des impératifs liés au
+développement durable, notamment en :
 a) favorisant la création de nouvelles entreprises dans le canton;
 b) facilitant le développement des entreprises qui y sont installées;
-c) incitant les entreprises extérieures à s'y implanter;
+c) incitant les entreprises extérieures à s’y implanter;
 d) prévoyant des coordinations avec les cantons proches et intéressés aux mêmes objectifs.
 Missions particulières
 
-3 L'office a notamment pour missions :
-a) d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
-b) de développer des actions de promotion de la place économique genevoise, notamment à l'étranger;
+3 Le service (5) a notamment pour missions :
+a) d’assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
+b) de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
 c) d'informer les entreprises sur les aides existantes, de procéder à une première analyse de leur dossier, et de les diriger vers les organismes d'aide compétents;
-d) d'animer une antenne-relais entre les entreprises, l'administration et les divers organismes publics ou privés d'aide aux entreprises;
-e) d'examiner les demandes de permis de travail en faveur des ressortissants extra-communautaires et de les soutenir auprès de la commission tripartite, dans la mesure où ces
-derniers favorisent la création d'emplois.
+d) d’animer une antenne-relais entre les entreprises, l’administration et les divers organismes publics ou privés d’aide aux entreprises;
+e) d’examiner les demandes de permis de travail en faveur des ressortissants extra-communautaires et de les soutenir auprès de la commission tripartite, dans la mesure où ces
+derniers favorisent la création d’emplois.
 Art. 6 Conseil stratégique de la promotion économique
 Missions
 
 1 Un conseil stratégique de la promotion économique (ci-après : conseil) est institué; il a pour tâches :
 a) de conseiller le gouvernement en matière de stratégie économique prospective et préventive;
-b) d'évaluer les mesures figurant dans la présente loi et de suggérer toute amélioration utile;
-c) de formuler ses préavis sur les questions et rapports que le Conseil d'Etat lui soumet en matière de développement économique;
-d) de saisir ce dernier des propositions qu'il élabore de sa propre initiative dans ce même domaine.
+b) d’évaluer les mesures figurant dans la présente loi et de suggérer toute amélioration utile;
+c) de formuler ses préavis sur les questions et rapports que le Conseil d’Etat lui soumet en matière de développement économique;
+d) de saisir ce dernier des propositions qu’il élabore de sa propre initiative dans ce même domaine.
 Composition
 
-2 Le conseil se compose de 15 membres désignés par le Conseil d'Etat en fonction de leurs compétences pour une durée de 4 ans. Il compte :
-a) 4 représentants des partenaires sociaux dont un de l'Union des associations patronales genevoises (UAPG), un de la Chambre de commerce et d'industrie de Genève et deux
-de la Communauté genevoise d'action syndicale (CGAS);
-b) 4 représentants issus de l'université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
+2 Le conseil se compose de 15 membres désignés par le Conseil d’Etat en fonction de leurs compétences pour une durée de 4 ans. Il compte :
+a) 4 représentants des partenaires sociaux dont un de l’Union des associations patronales genevoises (UAPG), un de la Chambre de commerce et d’industrie de Genève et deux
+de la Communauté genevoise d’action syndicale (CGAS);
+b) 4 représentants issus de l’université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
-3 Le Conseil d'Etat veille à une représentation équitable des deux sexes.
-4 Le directeur de l'office et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d'autres
-personnes en fonction des objets qu'il aborde.
+3 Le Conseil d’Etat veille à une représentation équitable des deux sexes.
+4 Le directeur du service (5) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres
+personnes en fonction des objets qu’il aborde.
 Périodicité
 
-5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d'Etat chargé du département de l'économie et de la santé (4) ou du suppléant
-qu'il désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d'un ordre du jour qu'ils proposent.
+5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de l’économie et de la santé (4) ou du suppléant
+qu’il désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.
 Art. 7 Information
-1 Chaque année, le Conseil d'Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
-a) l'évolution globale de l'économie du canton;
-b) les résultats de la promotion économique en général et en particulier sur l'emploi;
+1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
+a) l’évolution globale de l’économie du canton;
+b) les résultats de la promotion économique en général et en particulier sur l’emploi;
 c) la mise en œuvre des mesures prévues par la présente loi.
-2 Ce rapport contient en annexe les rapports d'activité de chaque organisme d'aide aux entreprises subventionné par l'Etat.
-3 Une fois par législature, le Conseil d'Etat confie à l'Université une évaluation générale de la politique de promotion économique. Le mandat de cette évaluation est élaboré en
+2 Ce rapport contient en annexe les rapports d’activité de chaque organisme d’aide aux entreprises subventionné par l’Etat.
+3 Une fois par législature, le Conseil d’Etat confie à l’Université une évaluation générale de la politique de promotion économique. Le mandat de cette évaluation est élaboré en
 concertation avec le conseil.
 
-4 Le Conseil d'Etat prend les mesures propices à assurer les bases statistiques nécessaires à l'évaluation de la promotion économique.
+4 Le Conseil d’Etat prend les mesures propices à assurer les bases statistiques nécessaires à l’évaluation de la promotion économique.
 
 Chapitre III(3) Aides aux entreprises
-Art. 8 (3) Missions de l'office
-1 L'office répertorie les aides auxquelles les entreprises créant ou maintenant des emplois dans le canton peuvent faire appel, que ces aides soient de nature publique ou
-privée, financière ou non.
-2 L'office effectue une première analyse des dossiers d'entreprise et des projets qui lui sont soumis puis les adresse aux organismes d'aide compétents.
-3 L'office favorise le suivi des dossiers pour lesquels il est intervenu auprès des organismes compétents et s'assure d'une bonne coordination des aides.
+Art. 8 (3) Missions du service(5)
+1 Le service(5) répertorie les aides auxquelles les entreprises créant ou maintenant des emplois dans le canton peuvent faire appel, que ces aides soient de nature publique
+ou privée, financière ou non.
+2 Le service (5) effectue une première analyse des dossiers d'entreprise et des projets qui lui sont soumis puis les adresse aux organismes d'aide compétents.
+3 Le service (5) favorise le suivi des dossiers pour lesquels il est intervenu auprès des organismes compétents et s'assure d'une bonne coordination des aides.
 [Art. 9, 10](3)
 
 Chapitre IV Autres mesures
 Art. 11 Allégements fiscaux
 Principe
 
-1 Dans les limites de la législation fiscale, le Conseil d'Etat peut accorder des allégements fiscaux aux entreprises répondant aux critères définis dans la présente loi.
+1 Dans les limites de la législation fiscale, le Conseil d’Etat peut accorder des allégements fiscaux aux entreprises répondant aux critères définis dans la présente loi.
 Art. 12 Terrains et immeubles à usage commercial et industriel
-1 L'Etat veille à l'existence d'une offre suffisante de terrains et immeubles à usage commercial et industriel, correspondant aux besoins prépondérants des entreprises.
+1 L’Etat veille à l’existence d’une offre suffisante de terrains et immeubles à usage commercial et industriel, correspondant aux besoins prépondérants des entreprises.
 2 En particulier, il préserve pour le secteur industriel des terrains à prix avantageux.
 3 A cette fin, il recourt aux mesures existantes découlant de la législation cantonale sur les terrains et zones industriels et les coordonne avec celles prévues par la présente loi.
 Art. 13 Transfert technologique
-1 L'Etat encourage le transfert technologique entre les hautes écoles et l'économie privée, dans la perspective de favoriser l'éclosion et l'exploitation commerciale de nouveaux produits
+1 L’Etat encourage le transfert technologique entre les hautes écoles et l’économie privée, dans la perspective de favoriser l’éclosion et l’exploitation commerciale de nouveaux produits
 et services.
 2 A cette fin, il développe lui-même, ou il soutient, des instruments propres à atteindre cet objectif.
 Art. 14 Formation
-1 En collaboration avec les milieux économiques concernés et les partenaires sociaux, l'Etat évalue en continu les besoins prioritaires en formation et en qualifications professionnelles
+1 En collaboration avec les milieux économiques concernés et les partenaires sociaux, l’Etat évalue en continu les besoins prioritaires en formation et en qualifications professionnelles
 exprimés par les entreprises.
-2 Il s'efforce de mettre en œuvre les filières de formation répondant à ces besoins.
-3 Il veille particulièrement à la formation des chômeurs par le biais des mesures instituées par la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du
+2 Il s’efforce de mettre en œuvre les filières de formation répondant à ces besoins.
+3 Il veille particulièrement à la formation des chômeurs par le biais des mesures instituées par la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du
 25 juin 1982.
 Art. 15 Aides fédérales
-L'Etat sollicite les aides fédérales en matière de promotion économique, de recherche et de développement et les coordonne avec les mesures prévues par la présente loi.
+L’Etat sollicite les aides fédérales en matière de promotion économique, de recherche et de développement et les coordonne avec les mesures prévues par la présente loi.
 
 Chapitre V Dispositions finales et transitoires
-Art. 16 Dispositions d'application
-Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
+Art. 16 Dispositions d’application
+Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la présente loi.
 Art. 17 Entrée en vigueur
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 RSG
 
@@ -163,14 +163,18 @@ Entrée en vigueur
 02.12.2004
 01.12.2005
 14.11.2006
+11.11.2008
 
 08.05.2003
 01.03.2005
 11.03.2006
 14.11.2006
+11.11.2008
 
 Modifications :
 1. n.t. : 9
 2. n. : 5/2e
 3. n.t. : 5, chap. III, 8; a. : 9, 10
 4. n.t. : rectification selon 7C/1, B 2 05 (5, 6)
+5. n.t. : rectification selon 7C/1, B 2 05
+(5 (note), 5/1, 5/2, 5/3, 6/4, 8 (note), 8/1, 8/2, 8/3)
