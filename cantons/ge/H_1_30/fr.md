@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/174630/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/174632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
@@ -580,8 +580,8 @@ délai au titulaire de l’autorisation d’exploiter pour rétablir les conditi
 6 Lorsqu’il a prononcé le retrait d’une carte professionnelle et d’une autorisation d’exploiter, le département ne peut entrer en matière sur une nouvelle demande pendant un délai de
 deux ans à compter du jour où la décision est entrée en force.
 Art. 48 Commission de discipline
-1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et du service des automobiles et de la navigation, est appelée à donner
-son préavis sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département.
+1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et de l’office cantonal des automobiles et de la navigation (5), est appelée
+à donner son préavis sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département.
 2 Le Conseil d’Etat fixe les conditions de représentation des milieux professionnels et nomme les membres de la commission.
 
 Chapitre V Dispositions finales et transitoires
@@ -600,8 +600,8 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la loi.
 Section 2 Dispositions transitoires
 Art. 53 Chauffeurs de taxis employés ou indépendants
 1 Les chauffeurs de taxis titulaires de la carte professionnelle de chauffeur employé ou de chauffeur indépendant sans employé au sens de l’article 4 ou de l’article 5 de la loi sur les
-services de taxis du 26 mars 1999 (ci-après : « la loi du 26 mars 1999 ») qui, lors de l’entrée en vigueur de la loi, exercent de manière effective leur profession, se voient délivrer la
-carte professionnelle de chauffeur de taxi en vertu de l’article 6.
+services de taxis, du 26 mars 1999 (ci-après : la loi du 26 mars 1999), qui, lors de l’entrée en vigueur de la loi, exercent de manière effective leur profession, se voient délivrer la carte
+professionnelle de chauffeur de taxi en vertu de l’article 6.
 2 La mention prévue à l’article 6, alinéa 3, est apposée sur la carte professionnelle après que le département a contrôlé si le chauffeur est autorisé à travailler en Suisse comme
 employé ou indépendant.
 3 Les chauffeurs de taxis qui, lors de l’entrée en vigueur de la loi, exercent de manière effective leur profession en qualité d’indépendants, sont autorisés à poursuivre leur activité durant
@@ -639,7 +639,7 @@ Le titulaire de plusieurs autorisations d’exploiter dispose d’un délai de t
 pour se mettre en conformité de l’article 9, alinéa 2. A défaut d’indication, le département révoque la ou les autorisations les plus récentes.
 
 Art. 58 Permis de service public
-1 Les permis de stationnement délivrés au sens des articles 8 et suivants de la loi du 16 mars 1999 sont d’office considérés comme des permis de service public au sens de la loi. Ils
+1 Les permis de stationnement délivrés au sens des articles 8 et suivants de la loi du 26 mars 1999 sont d’office considérés comme des permis de service public au sens de la loi. Ils
 sont renouvelés, pour autant que les titulaires remplissent les conditions de leur maintien, en même temps que les autorisations d’exploiter en vertu des articles 53 ou 54.
 2 Durant la première année après l’entrée en vigueur de la loi, les personnes suivantes ont droit à bénéficier d’un permis de service public, pour autant qu’elles exercent de manière
 effective leur profession et ne sont pas déjà au bénéfice d’un tel permis, sans qu’il ne soit tenu compte de la limite prévue à l’article 20 :
@@ -702,10 +702,12 @@ Entrée en vigueur
 30.05.2006
 17.11.2006
 24.01.2008
+11.11.2008
 
 30.05.2006
 27.01.2007
 01.07.2008
+11.11.2008
 
 Modifications :
 1. n.t. : 23/6, 46/2 phr. 2, 47/5;
@@ -713,3 +715,4 @@ a. : 22/8 (ATF du 26.01.2006)
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : 61/2
 4. n.t. : 24/1
+5. n.t. : rectification selon 7C/1, B 2 05 (48/1)
