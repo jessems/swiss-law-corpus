@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2008-06-10"
-source: "https://www.lexfind.ch/tolv/170667/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/170669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -29,12 +29,12 @@ arrête :
 Chapitre I Autorités compétentes
 Art. 1 (11) Département
 1 Le département des constructions et des technologies de l’information (ci‑après : département) est chargé de l'application du présent règlement.
-2 Il dispose du concours de la sécurité civile et d'une commission consultative.
+2 Il dispose du concours de l’office de la sécurité civile (14) et d'une commission consultative.
 3 Il peut déléguer certains travaux à d'autres départements.
 Art. 2 Commission consultative
 1 Sont membres de la commission consultative :
-a) le directeur de la sécurité civile;
-b) le directeur du service cantonal de protection de l’air;
+a) le directeur de l’office de la sécurité civile (14);
+b) le directeur du service de protection de l’air (14);
 c) le chef du service de l’énergie de la Ville de Genève;
 d) le président de l’Association des maîtres ramoneurs du canton de Genève;
 e) le président de la commission technique de l’Association des maîtres ramoneurs du canton de Genève;
@@ -43,11 +43,11 @@ g) un membre de la commission technique de l’Association professionnelle des g
 h) le président du rassemblement en faveur d’une politique sociale du logement;
 i) un représentant d’associations de techniciens en chauffage et en climatisation; (12)
 j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation. (13)
-2 La présidence de la commission est assurée de droit par le directeur de la sécurité civile. (11)
+2 La présidence de la commission est assurée de droit par le directeur de l’office de la sécurité civile (14).(11)
 3 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une fois par année.
 4 La commission rend ses préavis à la majorité des membres présents. Le président départage en cas d’égalité des voix.
 5 Elle peut demander des avis extérieurs.
-6 Le secrétariat est tenu par la sécurité civile. (11)
+6 Le secrétariat est tenu par l’office de la sécurité civile (14).(11)
 
 Chapitre II Concession et arrondissements
 Art. 3 (6) Requête
@@ -186,19 +186,12 @@ Les installations professionnelles de production de chaleur sont destinées à l
 Art. 22(12) Fréquence
 1 La fréquence minimale pour ces installations est la suivante :
 Fréquences
-annuelles
-minimales
-de ramonage
-a)
-
-Fumoir de charcuterie
-
-b)
-
-Four de boulangerie
+annuelles minimales de ramonage
+a) Fumoir de charcuterie
 
 2
 
+b) Four de boulangerie
 1° à combustible solide
 
 2
@@ -207,17 +200,13 @@ Four de boulangerie
 
 2
 
-3° à combustible gazeux tous les 2 ans
-c)
+3° à combustible gazeux
+c) Four de pizzeria
 
-Four de pizzeria
-
-d)
-
-Fourneau potager d’hôtel
-
+tous les 2 ans
 4
 
+d) Fourneau potager d’hôtel
 1° à combustible solide
 
 2
@@ -226,16 +215,15 @@ Fourneau potager d’hôtel
 
 2
 
-3° à combustible gazeux tous les 2 ans
-e)
+3° à combustible gazeux
 
-Potager de cuisine
+tous les 2 ans
+
+e) Potager de cuisine
 
 2
 
-f)
-
-Four de peinture
+f) Four de peinture
 
 1
 
@@ -339,12 +327,12 @@ Art. 55(3) Remise en état de l’installation
 maître ramoneur ordonne la remise en état de l’installation qui est effectuée par une entreprise spécialisée, reconnue par le département et dont les employés ont subi avec succès un
 cours de formation agréé par celui-ci; il fixe un délai raisonnable pour l’exécution des travaux.(12)
 2 Un nouveau contrôle ayant valeur de « déclaration des émissions » est ensuite effectué par l’entreprise spécialisée ou par le maître ramoneur. (8)
-3 Le résultat de ce contrôle est inscrit sur un formulaire ad hoc et remis à la sécurité civile pour quittance. (11)
+3 Le résultat de ce contrôle est inscrit sur un formulaire ad hoc et remis à l’office de la sécurité civile (14) pour quittance.(11)
 4 Si l’installation ne peut être remise en état, un délai d’assainissement est alors fixé par le département conformément aux articles 8 et 10 de l’ordonnance fédérale sur la protection de
 l’air.(6)
 Art. 56(5) Contrôle des appareils
 1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l’office fédéral de métrologie et d’accréditation. (12)
-2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée à la sécurité civile avant le 30 septembre de chaque année. (11)
+2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée à l’office de la sécurité civile (14) avant le 30 septembre de chaque année. (11)
 3 Les frais sont à la charge des maîtres ramoneurs et entreprises spécialisées.
 Art. 57(5)
 
@@ -401,11 +389,9 @@ par conduit supplémentaire
 28 F
 
 3° Cheminée collective
-
-29,40 F
-
 supplément par étage
 
+29,40 F
 2,10 F
 
 Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
@@ -676,7 +662,7 @@ Art. 58A(7) Tarifs
 Le département peut adapter les tarifs en fonction de l’indice genevois des prix à la consommation, dès que celui-ci a subi une variation de 5 points, dès le 1 er janvier de l’année
 suivante.
 
-Chapitre VII Dispositions finales
+Chapitre VII Dispositions finales et transitoires
 Art. 59 Clause abrogatoire
 Le règlement concernant le service du ramonage, du 8 décembre 1975, est abrogé.
 Art. 60 Entrée en vigueur
@@ -733,15 +719,16 @@ Entrée en vigueur
 06.07.2006
 
 02.06.2008
+11.11.2008
 
 10.06.2008
+11.11.2008
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
 2. n. : 58A; n.t. : 58/4°, 58/d 20°
 3. Restructuration en sous-sections et sections du chap. V;
-n. : 2°-3°cons., 2/1j, 22/1f, 30A-30E, 33/4, ( d. : 51/5
-51/6) 51/5;
+n. : 2°-3°cons., 2/1j, 22/1f, 30A-30E, 33/4, ( d. : 51/5 >> 51/6) 51/5;
 n.t. : 1°cons., 2/1b, 17/2, 18/a-c, 19/2, 20/a-c, 22/1a-e, 23/2, 28/2a-d, 30, 31-32, 48, 50, 51/3-4, 54-56;
 a. : 42
 4. n.t. : dénomination du département (1/1)
@@ -759,3 +746,4 @@ a. : 30E, 32-54
 12. n.t. : 1°-3°cons., 2/1, 8, 17, 18, paragraphe 3 de la section 2 du chap. IV, 21, 22, 23/2, 28, 30C, 30D, 31, 55/1, 56/1, 58,
 a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
 13. n. : 2/1j
+14. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/1b, 2/2, 2/6, 55/3, 56/2)
