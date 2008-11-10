@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "K 4 25.02"
-title: "Règlement d'exécution de la loi fédérale sur les produits chimiques"
+title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2006-08-03"
-source: "https://www.lexfind.ch/tolv/172027/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/172028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
 
-Règlement d'exécution de la loi fédérale sur les
+Règlement d’exécution de la loi fédérale sur les
 produits chimiques
 (RaLChim)
 
@@ -19,7 +19,7 @@ Tableau historique
 du 26 juillet 2006
 (Entrée en vigueur : 3 août 2006)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (loi sur les produits chimiques), du 15 décembre 2000 (ci-après : loi);
 vu l'ordonnance sur la protection contre les substances et les préparations dangereuses (ci-après : ordonnance sur les produits chimiques), du 18 mai 2005;
 vu l'ordonnance concernant la mise sur le marché et l'utilisation des produits biocides (ci-après : ordonnance sur les produits biocides), du 18 mai 2005;
@@ -30,10 +30,10 @@ Chapitre I Autorités d'exécution et procédure
 Art. 1 Autorités compétentes
 1 Le département de l'économie et de la santé, soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi et des ordonnances dans le canton de Genève.
 Les alinéas 2, 3 et 4 du présent article sont réservés.
-2 Le domaine de l'agriculture du département du territoire est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et
-horticulture productrice. En cas d'infraction à ces dispositions, il dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures prévues par la loi.
-3 Le service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures du département du territoire est l'autorité compétente pour l'application de l'article 87,
-alinéa 5, de l'ordonnance sur les produits chimiques.
+2 La direction générale de l’agriculture (1) du département du territoire est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits phytosanitaires en
+agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures prévues par la loi.
+3 Le service de toxicologie de l’environnement bâti (1) du département du territoire est l'autorité compétente pour l'application de l'article 87, alinéa 5, de l'ordonnance sur les produits
+chimiques.
 4 L'office cantonal de l'inspection et des relations du travail du département de la solidarité et de l'emploi est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité
 et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assurance-accidents, du 20
 mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la loi.
@@ -45,16 +45,16 @@ Art. 3 Contrôle ultérieur
 3 L'émolument est de 250 F par heure et par inspecteur.
 Art. 4 Prélèvement d'échantillon
 1 A titre d'expertise, les autorités peuvent prélever des échantillons ainsi que prévu à l'article 42 de la loi.
-2 Elles peuvent les faire analyser, notamment par le service de protection de la consommation ou le service cantonal de toxicologie industrielle et de protection contre les pollutions
-intérieures. Ces services sont consultés au préalable sur le choix des campagnes d'analyses.
+2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou le service de toxicologie de l’environnement bâti (1). Ces services sont
+consultés au préalable sur le choix des campagnes d'analyses.
 3 Les services précités facturent les analyses non conformes directement à la personne auprès de laquelle l'échantillon a été prélevé.
 Art. 5 Décisions et voie de recours
 Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi peuvent faire l'objet d'un recours auprès du Tribunal administratif. Le recours est régi par les
-articles 56 A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 6 Tribunal de police
 Le Tribunal de police connaît des infractions prévues par la loi.
 
-Chapitre II Dispositions finales
+Chapitre II Dispositions finales et transitoires
 Art. 7 Clause abrogatoire
 Le règlement d'exécution de la loi fédérale sur le commerce des toxiques et de son ordonnance d'exécution, du 21 février 1973, est abrogé.
 Art. 8 Entrée en vigueur
@@ -68,10 +68,17 @@ K 4 25.02
 
 R d’exécution de la loi fédérale sur les produits chimiques
 
-Modification : néant
-
 Date d'adoption
-26.07.2006
 
 Entrée en vigueur
+
+26.07.2006
+
 03.08.2006
+
+11.11.2008
+
+11.11.2008
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
