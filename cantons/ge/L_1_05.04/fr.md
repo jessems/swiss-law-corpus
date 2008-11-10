@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "L 1 05.04"
-title: "Règlement sur l'occupation des eaux publiques"
+title: "Règlement sur l’occupation des eaux publiques --> L 2 10.01"
 lang: "fr"
-version: "2007-04-26"
-source: "https://www.lexfind.ch/tolv/177376/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/177377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31595"
 format: "pdf"
 ---
 
-Règlement sur l'occupation
+Règlement sur l’occupation
 des eaux publiques(6)
 (ROEP)
 
@@ -19,7 +19,7 @@ Tableau historique
 du 15 décembre 1986
 (Entrée en vigueur : 1 er janvier 1987)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu les articles 1, 13, 24 et 26 de la loi sur le domaine public, du 24 juin 1961;
 vu les articles 3 et 5 de la loi sur les eaux, du 5 juillet 1961, (6)
 arrête :
@@ -28,22 +28,22 @@ Chapitre 1 Autorisations « à bien plaire » dans les eaux publiques(6)
 Art. 1 Conditions
 1 Toutes les installations sur les eaux publiques ne sont autorisées qu'« à bien plaire ». Les autorisations sont personnelles et intransmissibles; elles ne sont délivrées que contre
 paiement d'une redevance annuelle établie conformément au tarif adopté par le Conseil d'Etat. (6)
-2 Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la voirie et les cours d'eau.
+2 Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la voirie et les cours d’eau.
 Art. 2 Requête
 1 Les demandes d'autorisation doivent être adressées, en deux exemplaires, au département du territoire (ci-après : département). (6)
 2 Elles doivent être accompagnées des plans nécessaires.
 3 Est réservée la procédure en autorisation de construire prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988. (6)
 Art. 3 Compétence
 1 Les autorisations sont accordées :
-a) par le Conseil d'Etat pour toutes les installations présentant un caractère de fixité et de durée, telles que ports, digues, môles, jetées, enrochements ou débarcadères;
+a) par le Conseil d’Etat pour toutes les installations présentant un caractère de fixité et de durée, telles que ports, digues, môles, jetées, enrochements ou débarcadères;
 b) par le département pour tous les autres ouvrages de moindre importance.
 2 Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas, elle est facultative. Le département sollicite, en cas de besoin, le
 préavis des divers intéressés, soit, cas échéant, celui des autres départements, de la commune du lieu de situation, des entreprises assurant un service public, des professionnels de la
 navigation et des Services industriels de Genève. (6)
 Art. 4 (4) Cadastre
-Les ouvrages prévus à l'article 3, alinéa 1, lettre a, sont cadastrés par les soins d'un spécialiste en mensuration au sens de l'article 3 du règlement sur la direction cantonale de la
-mensuration officielle, du 9 juin 1997, aux frais du requérant, dès l'achèvement des travaux. Une copie du tableau de cadastration est remise au département, afin de permettre le calcul
-de la redevance.
+Les ouvrages prévus à l’article 3, alinéa 1, lettre a, sont cadastrés par les soins d’un spécialiste en mensuration au sens de l’article 3 du règlement sur le service de la mensuration
+officielle(7), du 9 juin 1997, aux frais du requérant, dès l’achèvement des travaux. Une copie du tableau de cadastration est remise au département, afin de permettre le calcul de la
+redevance.
 Art. 5 (2) Redevances
 1 Les installations faites sur les eaux publiques sont soumises au paiement des redevances suivantes : (6)
 Redevance annuelle
@@ -55,7 +55,7 @@ b) digues, brise-lames, jetées, éperons, escaliers, par mètre linéaire de d�
 
 16 F
 
-c) enrochements le long du bord par mètre linéaire de développement, à l'exclusion de ceux qui sont destinés à protéger les terrains contre l'érosion
+c) enrochements le long du bord par mètre linéaire de développement, à l’exclusion de ceux qui sont destinés à protéger les terrains contre l’érosion
 
 8F
 
@@ -128,7 +128,7 @@ c) slips, glissières, palissades, pieux, grilles séparatives
 
 200 F
 
-d) autres permissions, selon l'importance
+d) autres permissions, selon l’importance
 
 Art. 16 Clause abrogatoire
 Le règlement sur les autorisations « à bien plaire » sur le lac, du 23 juillet 1986, est abrogé.
@@ -169,6 +169,10 @@ Entrée en vigueur
 28.02.2006
 26.04.2007
 
+11.11.2008
+
+11.11.2008
+
 Modifications :
 1. n. : 5/2
 2. n.t. : 1/1, 5, 7/2, 7/4-5, 8-9, 14 (note), 15;
@@ -179,3 +183,4 @@ a. : 6, 7/6-7, 10-13, 18
 6. n. : 5/3, 5/4;
 n.t. : intitulé du règlement, 1°-2° cons., chap. I, 1/1, 2/1, 2/3, 3/2, 5/1 phr. 1;
 a. : 7, 8, 9, 14
+7. n.t. : rectification selon 7C/1, B 2 05 (7)
