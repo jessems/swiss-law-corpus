@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 25.03"
 title: "Règlement relatif au fonds cantonal des épizooties"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/171141/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/171142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31012"
 format: "pdf"
 ---
@@ -19,17 +19,17 @@ Tableau historique
 du 19 décembre 1990
 (Entrée en vigueur : 5 janvier 1991)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 Art. 1 Autorité compétente
-Le département des finances (1) est chargé de l'encaissement de la taxe sur les chiens de 4 F par animal et par an au profit du fonds cantonal des épizooties.
+Le département des finances (1) est chargé de l’encaissement de la taxe sur les chiens de 4 F par animal et par an au profit du fonds cantonal des épizooties.
 Art. 2 Composition
 1 La commission de contrôle du fonds des épizooties est composée de :
 a) un représentant des éleveurs de bovins;
 b) un représentant des éleveurs de chevaux;
 c) un représentant des éleveurs de menu bétail;
-d) un représentant d'AgriGenève; (2)
-e) le chef du service de l'agriculture du département du territoire; (3)
+d) un représentant d’AgriGenève; (2)
+e) le chef de la direction générale de l’agriculture (4) du département du territoire (3);
 f) le vétérinaire cantonal, à titre consultatif.
 2 La commission se réunit une fois par an.
 Art. 3 Clause abrogatoire
@@ -54,12 +54,15 @@ Entrée en vigueur
 22.12.1993
 06.12.200447
 28.02.200651
+11.11.200863
 
 01.01.1994
 01.01.2005
 28.02.2006
+11.11.2008
 
 Modifications :
 1. n.t. : dénomination du département (1, 2/1e)
 2. n.t. : 2/1d
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1e)
