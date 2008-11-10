@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2008-01-24"
-source: "https://www.lexfind.ch/tolv/173069/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/173070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Tableau historique
 du 19 juin 2002
 (Entrée en vigueur :1er août 2002)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement du 7 octobre 1983 (LPE, ci-après : loi fédérale);
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur la protection de l'environnement du 7 octobre 1983 (LPE, ci-après : la loi fédérale);
 vu l'ordonnance fédérale sur la protection de l'air du 16 décembre 1985 (OPair, ci-après : l'ordonnance);
 vu l'ordonnance fédérale sur la taxe d'incitation sur les composés organiques volatils du 12 novembre 1997 (ci-après : OCOV);
 vu l'article 19 de la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997,
@@ -57,12 +57,12 @@ d) elles portent atteinte à la fertilité du sol, à la végétation, ou à la 
 Chapitre II Emissions
 Section 1 Véhicules et infrastructures destinées aux transports
 Art. 4 Limitation préventive des émissions dues aux véhicules
-Le service des automobiles et de la navigation, ainsi que la gendarmerie veillent à ce que les mesures fixées par la législation sur la circulation routière et sur la navigation, en matière
-de limitation des émissions des véhicules soient respectées et correctement appliquées.
+L’office cantonal des automobiles et de la navigation (5), ainsi que la gendarmerie veillent à ce que les mesures fixées par la législation sur la circulation routière et sur la navigation, en
+matière de limitation des émissions des véhicules soient respectées et correctement appliquées.
 Art. 5 Limitation préventive des émissions dues aux infrastructures destinées aux transports
-1 Pour les infrastructures destinées aux transports, le service cantonal de protection de l'air ordonne que soient prises toutes les mesures de limitation des émissions dues au trafic que
-la technique et l'exploitation permettent et qui sont économiquement supportables.
-2 Les détenteurs de ces infrastructures exécutent ces assainissements en collaboration avec l'office cantonal des transports et de la circulation.
+1 Pour les infrastructures destinées aux transports, le service de protection de l'air (5) ordonne que soient prises toutes les mesures de limitation des émissions dues au trafic que la
+technique et l'exploitation permettent et qui sont économiquement supportables.
+2 Les détenteurs de ces infrastructures exécutent ces assainissements en collaboration avec la direction générale de la mobilité (5).
 
 Section 2 Installations stationnaires
 Art. 6 Limitation préventive des émissions (autorisation)
@@ -79,10 +79,10 @@ c) toute autre caractéristique du rejet, nécessaire pour évaluer les émissio
 Art. 8 Mesures et contrôle des émissions
 1 L'autorité compétente s'assure que la limitation des émissions fixée par l'ordonnance soit respectée. Elle procède elle-même à des mesures ou à des contrôles des émissions ou les
 fait exécuter par des tiers agréés.
-2 La première mesure ou le premier contrôle devra être effectué si possible dans les trois mois, au plus tard toutefois dans les douze mois qui suivent la mise en service de l'installation
+2 La première mesure ou le premier contrôle devra être effectué si possible dans les 3 mois, au plus tard toutefois dans les 12 mois qui suivent la mise en service de l'installation
 nouvelle ou assainie.
-3 En règle générale, pour les installations de combustion, la mesure ou le contrôle est renouvelé au moins tous les deux ans, pour les autres installations tous les trois ans. Les
-dispositions divergentes des annexes 2 et 3 de l'ordonnance sont réservées.
+3 En règle générale, pour les installations de combustion, la mesure ou le contrôle est renouvelé au moins tous les 2 ans, pour les autres installations tous les 3 ans. Les dispositions
+divergentes des annexes 2 et 3 de l'ordonnance sont réservées.
 4 Pour les installations dont les émissions peuvent être importantes, l'autorité compétente ordonne que ces émissions, ou un autre paramètre d'exploitation permettant de contrôler les
 émissions, soient mesurées et enregistrées en permanence.
 5 L'exécution des mesures se fait en conformité avec l'article 14 de l'ordonnance (exécution des mesures). En particulier, le détenteur de l'installation soumise au contrôle aménage et
@@ -100,25 +100,25 @@ Installations nouvelles
 
 1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage à l'inspection cantonale du feu et de la sécurité.
 2 Lorsque l'installation est d'une puissance calorifique inférieure à 350 kW, l'inspection cantonale du feu et de la sécurité procède au contrôle de la limitation préventive des émissions.
-3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, l'inspection cantonale du feu et de la sécurité transmet le dossier au service cantonal de protection
-de l'air qui délivre l'autorisation, procède au contrôle de la limitation préventive des émissions et le cas échéant ordonne l'assainissement.
+3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, l'inspection cantonale du feu et de la sécurité transmet le dossier au service de protection de
+l'air(5) qui délivre l'autorisation, procède au contrôle de la limitation préventive des émissions et le cas échéant ordonne l'assainissement.
 Installations existantes
 
 4 Le contrôle de la limitation préventive des émissions et l'assainissement des installations stationnaires existantes destinées au chauffage des locaux d'une puissance calorifique :
 a) inférieure à 900 kW est du ressort de l'inspection cantonale du feu et de la sécurité;
-b) supérieure à 900 kW est du ressort du service cantonal de protection de l'air.
+b) supérieure à 900 kW est du ressort du service de protection de l'air (5).
 Art. 11 Combustibles pour chauffage
-La notification d'utilisation du combustible pour chauffage de type B se fait auprès du service cantonal de protection de l'air, qui est l'autorité compétente au sens de l'article 23 de
+La notification d'utilisation du combustible pour chauffage de type B se fait auprès du service de protection de l'air (5), qui est l'autorité compétente au sens de l'article 23 de
 l'ordonnance.
 Art. 12 Installations stationnaires des entreprises
 1 Les installations stationnaires des entreprises, y compris les installations de combustion pour la production de chaleur industrielle au sens de l'annexe 3, chiffre 1, alinéa 1, lettres b, c
 et d de l'ordonnance, relèvent de la compétence de l'office cantonal de l'inspection et des relations du travail qui autorise les nouvelles installations.
 2 Il statue également sur les mesures et le contrôle de la limitation préventive des émissions, ainsi que sur l'octroi d'autorisation d'aménager ou sur l'assainissement d'installations
 stationnaires des entreprises.
-3 En cas d'émissions importantes, il requiert un préavis du service cantonal de protection de l'air.
+3 En cas d'émissions importantes, il requiert un préavis du service de protection de l'air (5).
 Art. 13 Emissions des chantiers
 La limitation préventive des émissions et/ou l'assainissement des chantiers au sens du chiffre 88 de l'annexe 2 de l'ordonnance, notamment l'application des directives fédérales qui
-l'accompagnent, sont du ressort du service cantonal de protection de l'air, sur préavis de l'inspection cantonale des chantiers.
+l'accompagnent, sont du ressort du service de protection de l'air (5), sur préavis de l'inspection cantonale des chantiers.
 
 Section 4 Composés organiques volatils
 Art. 14 Bilan de composés organiques volatils
@@ -127,15 +127,15 @@ organiques volatils.
 2 A ce titre, il est chargé :
 a) de vérifier l'exonération de la taxe pour les quantités négligeables ainsi que pour les mesures prises pour réduire les émissions (art. 9 OCOV).
 b) de vérifier les bilans de composés organiques volatiles pour les détenteurs désirant bénéficier d'une exonération de la taxe en vertu de l'article 35a, alinéa 3, lettre c, ou alinéa
-4 de la loi fédérale ou d'une autorisation liée à une procédure d'engagement formel selon l'article 21 de l'ordonnance fédérale sur la taxe d'incitation sur les composés
-organiques volatils (art. 10 OCOV).
+4 de la loi fédérale ou d'une autorisation liée à une procédure d'engagement formel selon l'article 21 de l'ordonnance fédérale sur la taxe d'incitation sur les composés organiques
+volatils (art. 10 OCOV).
 c) de statuer sur l'établissement des bilans de composés organiques volatils (art. 10, al. 5, OCOV).
 d) de statuer sur les procédures d'engagement formel (art. 21 OCOV).
-3 En cas d'émissions importantes, il requiert un préavis du SCPA.
+3 En cas d'émissions importantes, il requiert un préavis du service de protection de l'air (5).
 
 Chapitre III Immissions
 Art. 15 Détermination et appréciation des immissions
-1 Le service cantonal de protection de l'air surveille l'état et l'évolution de la pollution de l'air sur le territoire cantonal; il détermine notamment l'intensité des immissions. (4)
+1 Le service de protection de l'air (5) surveille l'état et l'évolution de la pollution de l'air sur le territoire cantonal; il détermine notamment l'intensité des immissions. (4)
 2 Pour cela, il effectue les relevés, les mesures et les calculs de dispersion nécessaires et apprécie si les immissions mesurées sont excessives en regard des valeurs limites fixées par
 l'ordonnance (art. 2, al. 5 OPair, annexe 7) et au sens de l'article 3, alinéa 7, du présent règlement.
 Art. 16 Prévisions sur les immissions pour les installations stationnaires et les infrastructures destinées aux transports
@@ -144,53 +144,52 @@ compétente peut demander au détenteur des prévisions sur les immissions.
 2 Les prévisions indiqueront quelles immissions pourraient se produire, dans quels territoires, dans quelle proportion et à quelle fréquence.
 3 Les prévisions indiqueront la nature et l'intensité des émissions ainsi que les conditions de dispersion et les méthodes de calcul.
 Art. 17 Surveillance de certaines installations
-L'autorité compétente peut, sur préavis du service cantonal de protection de l'air, exiger du détenteur de l'installation dont les émissions sont importantes qu'il surveille à l'aide de
-mesures les immissions dans le territoire touché.
+L'autorité compétente peut, sur préavis du service de protection de l'air (5), exiger du détenteur de l'installation dont les émissions sont importantes qu'il surveille à l'aide de mesures les
+immissions dans le territoire touché.
 Art. 18 Mesures contre les immissions excessives dues au trafic
-S'il est établi ou à prévoir que des véhicules ou des infrastructures destinées au transports provoquent des immissions excessives, le service cantonal de protection de l'air élabore un
-plan de mesures au sens des articles 31 et suivants de l'ordonnance.
+S'il est établi ou à prévoir que des véhicules ou des infrastructures destinées au transports provoquent des immissions excessives, le service de protection de l'air (5) élabore un plan de
+mesures au sens des articles 31 et suivants de l'ordonnance.
 Art. 18A(3) Mesure d'interdiction temporaire des feux en plein air
 1 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
-moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
-météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
-tous feux en plein air est prononcée par arrêté du département en charge de la protection de l'environnement.
-2 Le service cantonal de la protection de l'air est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à d'autres services.
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air(5) et qu'une situation météorologique
+stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de tous feux en plein
+air est prononcée par arrêté du département en charge de la protection de l'environnement.
+2 Le service de protection de l'air (5) est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à d'autres services.
 Art. 18B(3) Mesure d'interdiction d'utiliser des machines de chantier non équipées de filtre à particules
 1 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 150 microgrammes par mètre cube en
-moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
-météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire
-d'utiliser des machines de chantier non équipées de filtre à particules sur l'ensemble des chantiers du canton est prononcée par arrêté du département en charge de la protection de
-l'environnement.
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air(5) et qu'une situation météorologique
+stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire d'utiliser des
+machines de chantier non équipées de filtre à particules sur l'ensemble des chantiers du canton est prononcée par arrêté du département en charge de la protection de l'environnement.
 2 Sont concernées les machines de chantier dont la puissance est supérieure ou égale à 37 kW.
-3 Le service cantonal de la protection de l'air est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à d'autres services.
+3 Le service de protection de l'air (5) est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à d'autres services.
 
 Chapitre IV Plan de mesures
 Art. 19 Elaboration du plan de mesures de la protection de l'air
-1 Le service cantonal de protection de l'air est chargé de l'élaboration du plan de mesures au sens de l'article 44a de la loi fédérale et des articles 31 et suivants de l'ordonnance.
+1 Le service de protection de l'air (5) est chargé de l'élaboration du plan de mesures au sens de l'article 44a de la loi fédérale et des articles 31 et suivants de l'ordonnance.
 2 Il sollicite les préavis nécessaires des départements et services de l'administration cantonale, ainsi que des communes et des établissements de droit public, chargés par la suite de
 préparer et d'exécuter les mesures prévues par le plan dans les délais prescrits par l'article 33 de l'ordonnance.
-3 Le Conseil d'Etat arrête le plan de mesures proposé. Une fois approuvé, celui-ci est mis en consultation auprès de la Chancellerie d'Etat et fait l'objet d'une diffusion sur le site
-Internet de l'Etat.
+3 Le Conseil d'Etat arrête le plan de mesures proposé. Une fois approuvé, celui-ci est mis en consultation auprès de la chancellerie d'Etat et fait l'objet d'une diffusion sur le site Internet
+de l'Etat.
 Art. 20 Commission de suivi
 Une commission est chargée du suivi du plan de mesures. Elle est composée comme suit :
-a) un représentant du service cantonal de protection de l'air;
-b) un représentant de l'office cantonal de la mobilité; (1)
-c) un représentant du secteur de protection de l'environnement des entreprises de l'office cantonal de l'inspection et des relations du travail;
-d) un représentant de l'inspection cantonale du feu et de la sécurité;
-e) un représentant du service cantonal de l'énergie;
-f) un représentant du département en charge de l'aménagement du territoire;
-g) un représentant de la Ville de Genève;
-h) un représentant de l'association des communes genevoises.
+a) 1 représentant du service de protection de l'air (5);
+b) 1 représentant de la direction générale de la mobilité (5);
+c) 1 représentant du secteur de protection de l'environnement des entreprises de l'office cantonal de l'inspection et des relations du travail;
+d) 1 représentant de l'inspection cantonale du feu et de la sécurité;
+e) 1 représentant du service de l'énergie (5);
+f) 1 représentant du département en charge de l'aménagement du territoire;
+g) 1 représentant de la Ville de Genève;
+h) 1 représentant de l'association des communes genevoises.
+
 Art. 21 Suivi du plan de mesures
 1 Par suivi du plan de mesures, on entend la surveillance de la mise en oeuvre et de l'exécution des plans de mesures par les autorités cantonales et communales compétentes, ainsi
-
 que la coordination des mesures du canton avec celles de la Confédération, des cantons voisins et des régions frontalières.
-2 Le service cantonal de protection de l'air est en charge de la coordination du suivi du plan de mesures. Il assure la présidence de la commission de suivi.
+2 Le service de protection de l'air (5) est en charge de la coordination du suivi du plan de mesures. Il assure la présidence de la commission de suivi.
 3 Les départements et services de l'administration cantonale ainsi que les établissements de droit public chargés de l'exécution (art. 32, al. 1, lettre g, OPair) fournissent annuellement
-au service cantonal de protection de l'air les bilans de la mise en oeuvre des mesures dont ils ont la charge.
-4 Le service cantonal de protection de l'air prépare à l'intention du Conseil d'Etat :
-a) chaque année, un bilan de la mise en oeuvre du plan de mesures;
-b) tous les quatre ans, une version actualisée du plan de mesures.
+au service de protection de l'air(5) les bilans de la mise en œuvre des mesures dont ils ont la charge.
+4 Le service de protection de l'air (5) prépare à l'intention du Conseil d'Etat :
+a) chaque année, un bilan de la mise en œuvre du plan de mesures;
+b) tous les 4 ans, une version actualisée du plan de mesures.
 Art. 22(2) Plan de communication
 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux mesures prévues par le plan de mesures, à leur exécution, ainsi qu'aux
 bilans de leur mise en oeuvre.
@@ -241,13 +240,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 K 1 70.08
 
 R sur la protection de l'air
-
-Date d'adoption
-
-Entrée en vigueur
 
 19.06.2002
 
@@ -257,14 +254,18 @@ Entrée en vigueur
 22.08.2006
 13.12.2006
 16.01.2008
+11.11.2008
 
 30.05.2006
 01.09.2006
 21.12.2006
 24.01.2008
+11.11.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/b)
 2. n.t. : 22
 3. n. : 18A, 18B
 4. n.t. : 15/1
+5. n.t. : rectification selon 7C/1, B 2 05 (4, 5/1, 5/2, 10/3, 10/4b, 11, 12/3, 13, 14/3, 15/1, 17, 18, 18A/1, 18A/2, 18B/1, 18B/3, 19/1, 20/a, 20/b, 20e, 21/2, 21/3,
+21/4)
