@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 15.01"
 title: "Règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/170021/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/170022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30902"
 format: "pdf"
 ---
@@ -76,8 +76,8 @@ Art. 6 (4) Définition des frais de maladie et d’invalidité
 2 Sont en outre reconnus :
 a) les frais de lunettes médicales, une fois par année, à concurrence de 150 F pour la monture et du coût effectif pour des verres simples et adéquats, sous déduction de la
 participation de la caisse-maladie;
-b) les frais de pédicure sur prescription médicale, une fois par mois au maximum, au tarif convenu entre l'office cantonal des personnes âgées (ci-après l'office) et l'association
-cantonale genevoise des pédicures-podologues.
+b) les frais de pédicure sur prescription médicale, une fois par mois au maximum, au tarif convenu entre le service des prestations complémentaires (9) (ci-après : service (9)) et
+l'association cantonale genevoise des pédicures-podologues.
 Art. 7 Lieu du traitement
 En règle générale, seuls sont admis les frais résultant d’achats effectués en Suisse et les frais de traitement administrés à Genève. Toutefois, des dérogations sont possibles :
 a) si les frais surviennent au lieu où l’intéressé est placé;
@@ -90,15 +90,15 @@ Chapitre IIIA(4) Autres avantages sociaux
 Art. 7A (4) Participation financière et modalités pour la remise des abonnements annuels UNIRESO des TPG
 1 La participation financière forfaitaire des bénéficiaires au coût de l'abonnement annuel UNIRESO des Transports publics genevois (ci-après : TPG), valable sur le territoire du canton,
 est de 60 F par année et par abonnement.
-2 L'office communique aux TPG, par voie électronique, la liste des personnes pouvant bénéficier de la remise d'un abonnement.
+2 Le service (9) communique aux TPG, par voie électronique, la liste des personnes pouvant bénéficier de la remise d'un abonnement.
 3 Les TPG sont chargés de la remise des abonnements aux ayants droit, sur présentation du justificatif du paiement de la participation financière.
-4 Les TPG communiquent à l'office, par voie électronique, la liste des personnes ayant effectivement bénéficié de la remise d'un abonnement et le type d'abonnement délivré.
+4 Les TPG communiquent au service (9), par voie électronique, la liste des personnes ayant effectivement bénéficié de la remise d'un abonnement et le type d'abonnement délivré.
 
 Chapitre IV Procédure de demande, de versement et de restitution des prestations indues et demande de
 
 remise (3)
 Art. 8 Information
-1 L’office pratique une politique d’information à l’égard des ayants droit potentiels.
+1 Le service (9) pratique une politique d’information à l’égard des ayants droit potentiels.
 2 Périodiquement et lors de modifications légales, il informe les bénéficiaires de leurs droits et de leurs devoirs, notamment en ce qui concerne l’incidence sur la prestation allouée des
 modifications légales et de tout fait nouveau.
 Art. 9 Demande
@@ -106,19 +106,19 @@ Art. 9 Demande
 demande pour les prestations complémentaires cantonales.
 2 L'ayant droit, son représentant légal, son conjoint ou son partenaire enregistré, ses parents ou grands-parents, ses enfants ou petits-enfants, ses frères et sœurs, ainsi que le tiers ou
 l'autorité au sens de l'article 22 de la loi, sont compétents pour faire la demande. Ils doivent la signer.(5)
-3 L’intéressé qui déclare à l’office un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
+3 L’intéressé qui déclare au service (9) un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
 demande, s’il s’agit :
 a) d’un bénéficiaire de la loi sur les prestations complémentaires fédérales;
 b) d’une personne qui, au cours de l’année civile, a déposé une demande qui a fait l’objet d’un refus.
 4 Lorsque la remise de la formule officielle a été précédée d'une demande écrite, c'est la date de cette dernière qui est déterminante, pour autant que la formule officielle soit déposée
-dans les trois mois qui suivent.(3)
+dans les 3 mois qui suivent. (3)
 Art. 10 Vérification et contrôle
 1 La demande de prestations peut être suivie d’une enquête. Au besoin, les renseignements sont demandés au représentant légal, à la famille, aux organismes et aux personnes
 susceptibles de les fournir.
-2 L’office peut en tout temps vérifier l’exactitude des renseignements concernant l’intéressé ou les personnes tenues à son égard à une obligation d’entretien en vertu du droit de la
-famille.
+2 Le service (9) peut en tout temps vérifier l’exactitude des renseignements concernant l’intéressé ou les personnes tenues à son égard à une obligation d’entretien en vertu du droit de
+la famille.
 Art. 11 Rejet de la demande
-L’office peut rejeter la demande lorsque les renseignements exigés par les dispositions légales et réglementaires ne sont pas fournis.
+Le service (9) peut rejeter la demande lorsque les renseignements exigés par les dispositions légales et réglementaires ne sont pas fournis.
 Art. 12 Notification de la décision
 1 La décision de prestations mensuelles comporte tous les éléments de revenu et de fortune influençant le calcul de la prestation, ainsi que toutes les charges retenues pour le calcul.
 2 La décision de supplément de prestations pour frais de maladie mentionne les frais présentés et le montant qui est remboursé.
@@ -127,11 +127,11 @@ qu’à l’établissement où séjourne l’intéressé et qui s’occupe en pe
 Art. 13(1) Versement
 En principe, la prestation est versée sur un compte postal ou sur un compte en banque.
 Art. 14(3) Restitution des prestations indues
-1 L'office doit demander la restitution des prestations indûment touchées au bénéficiaire, à ses héritiers ou aux autres personnes mentionnées à l'article 2 de l'ordonnance fédérale sur
-la partie générale du droit des assurances sociales, du 11 septembre 2002, appliqué par analogie.
+1 Le service (9) doit demander la restitution des prestations indûment touchées au bénéficiaire, à ses héritiers ou aux autres personnes mentionnées à l'article 2 de l'ordonnance
+fédérale sur la partie générale du droit des assurances sociales, du 11 septembre 2002, appliqué par analogie.
 2 Il fixe l'étendue de l'obligation de restituer par décision.
-3 Dans sa décision en restitution, l'office indique la possibilité d'une demande de remise.
-4 Lorsqu'il est manifeste que les conditions d'une remise sont réunies, l'office décide, dans sa décision, de renoncer à la restitution.
+3 Dans sa décision en restitution, le service (9) indique la possibilité d'une demande de remise.
+4 Lorsqu'il est manifeste que les conditions d'une remise sont réunies, le service (9) décide, dans sa décision, de renoncer à la restitution.
 Art. 15(3) Remise
 1 La restitution entière ou partielle des prestations allouées indûment, mais reçues de bonne foi, ne peut être exigée si l'intéressé se trouve dans une situation difficile.
 2 La demande de remise doit être présentée par écrit. Elle doit être motivée, accompagnée des pièces utiles et déposée au plus tard 30 jours à compter de l'entrée en force de la
@@ -146,18 +146,18 @@ LPGA) ou des dispositions des lois spéciales ne peuvent invoquer le fait qu'ell
 
 Chapitre V(3) Voies de droit et assistance juridique gratuite
 Art. 17(3) Procédure d'opposition
-1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel à l'office.
-2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, l'office consigne l'opposition dans un procès-verbal signé par l'opposant ou
-son représentant légal.
-3 Si l'opposition ne satisfait pas aux exigences de l'article 42, alinéa 2, de la loi, ou si elle n'est pas signée, l'office impartit un délai convenable pour réparer le vice, avec l'avertissement
-qu'à défaut, l'opposition ne sera pas recevable.
+1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel au service (9).
+2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, le service (9) consigne l'opposition dans un procès-verbal signé par
+l'opposant ou son représentant légal.
+3 Si l'opposition ne satisfait pas aux exigences de l'article 42, alinéa 2, de la loi, ou si elle n'est pas signée, le service (9) impartit un délai convenable pour réparer le vice, avec
+l'avertissement qu'à défaut, l'opposition ne sera pas recevable.
 Art. 18(3) Effet suspensif
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11 de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre 2002,
 appliqué par analogie.
-2 L'office peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
+2 Le service (9) peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
 Art. 19(3) Décision sur opposition
-1 L'office n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
-2 Si l'office envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
+1 Le service (9) n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
+2 Si le service (9) envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
 Art. 20(3) Assistance juridique gratuite
 1 L'assistance juridique gratuite mentionnée à l'article 43C, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
 et les PC, appliquées par analogie.
@@ -209,23 +209,24 @@ survivants et à l’assurance-invalidité
 29.11.2006
 20.02.2007
 20.02.2008
+11.11.2008
 
 01.01.2005
 01.01.2007
 01.01.2007
 20.02.2007
 01.01.2008
+11.11.2008
 
 Modifications :
 1. n.t. : 3/1, 4/1, 13
 2. n.t. : 1°-2°cons., 3/1; a. : 3°cons.
-3. n. : (d. : 15-17
-21-23) 15-20, (d. : chap. V
+3. n. : (d. : 15-17 >> 21-23) 15-20,
+(d. : chap. V >> chap. VI) chap. V;
 n.t. : 9/4, 14, chap. IV
 4. n. : chap. IIIA, 7A, 21/2; n.t. : 3/1, 6
 5. n.t. : 3/1a, 3/1b, 3/1f, 3/1g, 3/1h, 3/2, 9/2
 6. n.t. : 2°cons., 3/1, 3/3
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 8. n.t. : 1°cons., 3/3; a. : 4
-
-chap. VI) chap. V;
+9. n.t. : rectification selon 7C/1, B 2 05 (6/2b, 7A/2, 7A/4, 8/1, 9/3, 11, 14/1, 14/3, 14/4, 17/1, 17/2, 17/3, 18/2, 19/1, 19/2)
