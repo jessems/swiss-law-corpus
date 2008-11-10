@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2008-02-15"
-source: "https://www.lexfind.ch/tolv/174971/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/174972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ b) l'organisation générale et la surveillance des établissements accueillant 
 c) les conditions de délivrance des autorisations d'exploitation;
 d) les conditions d'octroi des subventions d'investissements et de fonctionnement;
 e) les moyens par lesquels l'Etat informe sur la politique du handicap, son développement et les possibilités du réseau institutionnel;
-f) la composition et les compétences de la commission d'indication. (6)
+f) la composition et les compétences de la commission d'indication; (6)
 g) les principes de fonctionnement des établissements publics pour l’intégration (ci-après : EPI). (4)
 
 Chapitre II Intégration
@@ -65,7 +65,7 @@ cas où ces mesures sont bénéfiques pour elles.
 2 Les dispositions de la loi sur l'instruction publique, du 6 novembre 1940 sont réservées.
 
 Chapitre IV Etablissements accueillant des personnes handicapées adultes(4)
-Section I Généralités
+Section 1 Généralités
 Art. 9 (6) Principe
 1 Conformément à la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides, du 6 octobre 2006, (ci-après : loi fédérale), l'Etat garantit que les
 personnes invalides, domiciliées sur son territoire, ont à leur disposition des établissements répondant adéquatement à leurs besoins.
@@ -86,7 +86,7 @@ a) situés sur le territoire du canton;
 b) ayant la qualité de personne morale ou dépendant d’une personne morale. (6)
 2 Les dispositions spéciales en matière d’intégration des mineurs handicapés sont réservées.
 
-Section II Autorisation d'exploitation et reconnaissance (6)
+Section 2 Autorisation d'exploitation et reconnaissance (6)
 Art. 11 Principe
 1 Tout établissement soumis à la présente loi doit être l'objet d'une autorisation d'exploitation.
 2 L'autorisation d'exploitation a valeur de reconnaissance au sens de la loi fédérale. (6)
@@ -135,7 +135,7 @@ interne des établissements, dans le domaine financier et de la qualité des pre
 2 Il se renseigne sur la marche des établissements, l’état des personnes qu’ils accueillent et l’accompagnement dont elles bénéficient.
 3 Il statue sur les réclamations écrites qui lui sont adressées.
 
-Section III Financement et principes de subventionnement
+Section 3 Financement et principes de subventionnement
 Art. 18(4) Financement
 Le financement des établissements se fonde sur différentes sources, selon l’ordre de priorité suivant :
 a) les prix facturés aux personnes accueillies et agréés par le département;
@@ -161,7 +161,7 @@ commission d'indication, validée préalablement par le département; (6)
 d) exercer tous leurs droits en vue d'obtenir les subventions prévues par d'autres législations; (6)
 e) soumettre annuellement au département leurs budgets, leurs comptes et leurs tableaux d'effectifs du personnel;
 f) tenir leur comptabilité et leurs statistiques conformément aux directives du département;
-g)(6)
+g) (6)
 h) appliquer les prix agréés par le département;
 i) assurer aux personnes handicapées, occupées dans les ateliers de production, un statut et une rémunération conformes aux normes fixées par le département;
 j) fournir au département tous les renseignements nécessaires à l'application de la loi;
@@ -170,7 +170,7 @@ l) affecter à l'encadrement et à l'accompagnement des personnes accueillies un
 aux conventions collectives ou aux usages;
 m) assurer au personnel les possibilités de formation continue, de perfectionnement et de recyclage adéquats.
 
-Section IV Subventions d'investissement
+Section 4 Subventions d'investissement
 Art. 22 Conditions
 Afin d'encourager toute forme d'investissement en faveur des personnes handicapées, l'Etat peut accorder une subvention d'investissement pour autant que l'établissement :
 a) réponde aux conditions relatives à l'autorisation d'exploitation fixées par l'article 13;
@@ -180,11 +180,11 @@ d) présente un projet architectural, répondant aux capacités et besoins des p
 
 Art. 23(6) Modalités d'octroi
 1 Sur la base d'un programme d'investissement, le Conseil d'Etat peut proposer au Grand Conseil d'accorder des subventions d'investissement selon les modalités suivantes :
-une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses servant au remplacement ou au
+a) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses servant au remplacement ou au
 renouvellement d'un objet déjà existant sans en modifier la fonctionnalité et la nature;
-une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses qui ont pour but l'acquisition ou la
+b) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses qui ont pour but l'acquisition ou la
 construction d'actifs nouveaux;
-une loi d'investissement est nécessaire pour chaque projet qui n'est pas visé par les lettres a ou b.
+c) une loi d'investissement est nécessaire pour chaque projet qui n'est pas visé par les lettres a ou b.
 2 Le montant versé à titre de subventions pour les dépenses mentionnées aux lettres a et b ci-dessus ne peut pas dépasser 60 000 F par demande de subvention.
 3 Le montant des enveloppes pluriannuelles visées à l'alinéa 1 est fixé de façon globale pour l'ensemble des établissements soumis à la présente loi.
 Art. 24 Déductions et restitutions
@@ -200,7 +200,7 @@ dont le montant ne doit toutefois pas excéder 80% de la valeur de l'immeuble à
 Art. 25 Procédure
 Le Conseil d'Etat fixe la procédure en matière de subvention d'investissement.
 
-Section V Subventions d’exploitation(4)
+Section 5 Subventions d’exploitation (4)
 Art. 26 Conditions
 L'Etat peut accorder une subvention de fonctionnement pour le financement des frais d'exploitation des établissements pour autant que ceux-ci :
 a) répondent aux conditions relatives à l'autorisation d'exploitation fixées par l'article 13 de la présente loi;
@@ -395,12 +395,12 @@ Art. 49(6) Compétences de la commission d'indication
 a) les demandes d'admission, présentées par les personnes handicapées, leur représentant légal ou les établissements :
 1° dans les établissements définis aux articles 9A et 10,
 2° dans les établissements situés hors du canton;
-b) les demandes d'évaluation du besoin de soins et de tâches d'assistance à domicile pour les bénéficiaires de prestations de l'office cantonal des personnes âgées (ci-après :
-OCPA), au sens de la législation dans le domaine des prestations complémentaires à l'AVS et à l'AI.
+b) les demandes d'évaluation du besoin de soins et de tâches d'assistance à domicile pour les bénéficiaires de prestations du service des prestations complémentaires (7), au
+sens de la législation dans le domaine des prestations complémentaires à l'AVS et à l'AI.
 2 La commission d'indication évalue les demandes et :
 a) notifie sa décision d'indication, après validation par le département, s'il s'agit d'une demande au sens de l'alinéa 1, lettre a, ci-dessus;
-b) établit un rapport d'évaluation des besoins d'encadrement à l'intention de l'OCPA, qui émet une décision en application de la législation dans le domaine des prestations
-complémentaires à l'AVS et à l'AI, s'il s'agit d'une demande au sens de l'alinéa 1, lettre b, ci-dessus.
+b) établit un rapport d'évaluation des besoins d'encadrement à l'intention du service des prestations complémentaires (7), qui émet une décision en application de la législation
+dans le domaine des prestations complémentaires à l'AVS et à l'AI, s'il s'agit d'une demande au sens de l'alinéa 1, lettre b, ci-dessus.
 Art. 49A(6) Fonctionnement de la commission d'indication
 1 La commission d'indication exerce en toute indépendance les compétences que la présente loi lui confère.
 2 Le Conseil d'Etat définit la procédure de fonctionnement de la commission d'indication en fonction du type de prestations fourni par les établissements.
@@ -485,37 +485,49 @@ RSG
 
 Intitulé
 
+K 1 36
+
+L sur l'intégration des personnes handicapées
+
 Date
 d'adoption
 
 Entrée en
 vigueur
 
-K 1 36
+16.05.2003
 
-L sur l'intégration des personnes handicapées
+01.01.2004
 
-16.05.2003 01.01.2004
+17.12.2004
+28.02.2006
+17.11.2006
+04.05.2007
+
+01.01.2005
+28.02.2006
+27.01.2007
+01.01.2008
+
+21.09.2007
+13.12.2007
+
+01.01.2008
+15.02.2008
+
+11.11.2008
+
+11.11.2008
 
 Modifications :
 1. n.t. : 39/1
 2. n.t. : rectification selon 7C/1, B 2 05 (7, 30)
 3. a. : 35, 36
-4. n. : 3/g, ( d. : 13/d-i
-13/e-j) 13/d, 20/2, (d. : chap. V-VIII
-chap. VI-IX) chap. V, (d. : 28-40
-32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47/3, 59, 60;
-n.t. : 3/f, chap. IV, 9, 10, 12, 13/e, 16/2, 17, 18, 20/1a, 21/c, section V du chap. IV, 27, , 47/1c, 48, 49
+4. n. : 3/g, ( d. : 13/d-i >> 13/e-j) 13/d, 20/2, ( d. : chap. V-VIII >> chap. VI-IX) chap. V, ( d. : 28-40 >> 46-58) 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42,
+43, 44, 45, 47/3, 59, 60;
+n.t. : 3/f, chap. IV, 9, 10, 12, 13/e, 16/2, 17, 18, 20/1a, 21/c, section 5 du chap. IV, 27, , 47/1c, 48, 49
 5. n. : 13/2
 6. n. : 9A, 11/2, 13/1k, 13/1l, 13/1m, 13/1n, 13/1o, 13/1p, 13/1q, 22/d, 48A, 49A, 59A, 59B;
-n.t. : 3/f, 9, section II du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1, 55 (note);
-a. : 10/1b (d. : 10/1c
-10/1b), 21/g
-
-17.12.2004 01.01.2005
-28.02.2006 28.02.2006
-17.11.2006 27.01.2007
-46-58) 28, 29, 30, 31, 04.05.2007 01.01.2008
-
-21.09.2007 01.01.2008
-13.12.2007 15.02.2008
+n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1, 55 (note);
+a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
+7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b)
