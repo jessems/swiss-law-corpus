@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 05"
 title: "Loi sur l’office de la jeunesse"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/173240/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/173241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Art. 1 Objet
 L’office de la jeunesse a pour but de favoriser l’éducation des enfants et des adolescents. Il coordonne et encourage les efforts de la famille et des institutions publiques et privées. Il
 assure, par ses services, la protection de la santé physique et morale de la jeunesse.
 Art. 1A (3) Direction
-La direction de l’office de la jeunesse est confiée à un directeur dont les fonctions consistent principalement :
+La direction générale de l’office de la jeunesse (14) est confiée à un directeur dont les fonctions consistent principalement :
 a) à étudier les problèmes intéressant l’ensemble de l’office ou plusieurs de ses services;
 b) à coordonner et à encourager l’activité des divers services;
 c) à établir et à développer les liaisons souhaitables entre le secteur public et les institutions privées.
@@ -37,7 +37,7 @@ b) service médico-pédagogique;
 c) service social de la jeunesse;
 d) service de protection de la jeunesse;
 e) service du tuteur général et d’entraide de la jeunesse;
-f) service des loisirs de la jeunesse;
+f) service des loisirs (14);
 g) service d’études, de documentation et d’information.(2)
 2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la
 jeunesse.(12)
@@ -91,8 +91,8 @@ vestiaire.
 Art. 12 Service de protection de la jeunesse
 1 Le service de protection de la jeunesse assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s’il y a lieu, intervient pour assurer leur sauvegarde. Il assume la
 surveillance des mineurs placés hors du domicile de leurs parents.
-2 (13)
 
+2 (13)
 3 Le directeur du service ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s’oppose à son enlèvement. Il peut ordonner le retrait de la garde et la
 suspension d’un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection de la jeunesse reste
 compétent pour toute autre mesure à prendre en ce domaine jusqu’à la décision du Tribunal tutélaire. (10)
@@ -111,8 +111,8 @@ nommés par le Tribunal de la jeunesse pour assister ce dernier dans l’applica
 7 En cas de péril pour un enfant sur lequel le Tuteur général exerce un mandat, ce dernier ou son suppléant ordonne le déplacement immédiat du mineur ou s’oppose à son
 enlèvement. Il peut ordonner le retrait de la garde et la suspension d’un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des mesures
 prises. Le Tuteur général reste compétent pour toute mesure à prendre en ce domaine jusqu’à la décision du Tribunal tutélaire. (10)
-Art. 13A(8) Service des loisirs de la jeunesse
-1 Le service des loisirs de la jeunesse participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs.
+Art. 13A(8) Service des loisirs(14)
+1 Le service des loisirs (14) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs.
 2 En outre, il est chargé :
 a) de l’organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d’enseignement concernés;
 b) de l’aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des
@@ -173,6 +173,7 @@ Entrée en vigueur
 17.11.2006
 15.06.2007
 24.01.2008
+11.11.2008
 
 14.08.1959
 22.01.1965
@@ -187,6 +188,7 @@ Entrée en vigueur
 27.01.2007
 01.01.2008
 01.07.2008
+11.11.2008
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -202,3 +204,4 @@ Modifications :
 11. n.t. : 17
 12. n.t. : 2/2, 8/2
 13. a. : 12/2
+14. n.t. : rectification selon 7C/1, B 2 05 (1A, 2/1f, 13A (note), 13A/1)
