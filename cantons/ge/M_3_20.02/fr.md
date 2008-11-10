@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/170243/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/170244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -139,7 +139,7 @@ Art. 31 Mention dans le permis de circulation
 1 L’utilisation de véhicules automobiles et de remorques pour des transports réguliers d’animaux vivants à onglons, au sens de l’article 74, alinéa 2, de l’ordonnance fédérale sur les
 règles de la circulation routière, du 13 novembre 1962, doit faire l’objet d’une mention dans le permis de circulation attestant que ces véhicules sont reconnus propres à de tels
 transports.
-2 La mention est faite par le service des automobiles et de la navigation sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (23)
+2 La mention est faite par l’office cantonal des automobiles et de la navigation (24) sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (23)
 3 Le service contrôle périodiquement l'étanchéité des véhicules destinés à transporter des animaux à onglons en cas d'épizooties. (23)
 4 La mention dans le permis de circulation n’est pas nécessaire pour le transport occasionnel, par leurs détenteurs, d’animaux élevés ou introduits dans leurs exploitations comme bétail
 de rente ou d’engraissement.
@@ -452,9 +452,7 @@ R d’application de la loi fédérale sur les épizooties
 a. approuvé par le Conseil fédéral
 le 08.07.1969
 Modifications :
-
-1. n. : (d. : 1/3
-1/4) 1/3
+1. n. : (d. : 1/3 >> 1/4) 1/3
 2. n.t. : 108
 3. n. : section 11 du chap. IX (107A-107B)
 4. n. : 6A, 46A-46B, 48A, 59A-59B;
@@ -484,14 +482,14 @@ a. : 4/b, section 2 du chap. II, 5-13, 107G/3, 107H
 20. n.t. : intitulé du règlement, 1° cons., 17-20, 21A, 22
 21. n.t. : rectification selon 7C/1, B 2 05 (1, 27, 32, 104)
 22. n.t. : rectification selon 7C/1, B 2 05 (107E)
-23. n. : (d. : 25/2-3
-25/4-5) 25/2-3, 110/2;
+23. n. : (d. : 25/2-3 >> 25/4-5) 25/2-3, 110/2;
 n.t. : 1°cons., 2°cons., 3°cons., 4°cons., 1, 2, 3, 4/c, 4/e, 4/f, 4/l, 14, 17, 18, 19, 20/4, 21, 22, 23, 28, 30, 31/2, 31/3, 33, 34, 35, 36/2, 37, 38, 39, 41, 42, 43, 44/2, section 9 du
 chap. IV, 46, 46A/1, 46B, 47, 48, 49, section 10 du chap. IV, 50, 51, 52, 53, 54, 57, 58, 61, 62, 63, 66/1, 71/2, 77, 78, 82/2, chap. IX, 96, 97/2, 109/1;
 a. : 4/g, 16, 24, section 12 du chap. IV (56), section 14 du chap. IV (59, 59A, 59B, 60), section 15 du chap. IV (60A, 60B), 71/3, 71/4, 71/5, section 1 du chap. IX (85, 86, 87,
 88, 89, 90, 91), section 2 du chap. IX (92, 93, 94, 95), section 3 du chap. IX, 98A, section 4 du chap. IX (99), section 5 du chap. IX (100), section 6 du chap. IX (101, 102),
 section 7 du chap. IX (103, 104), section 8 du chap. IX (105), section 9 du chap. IX (106), section 10 du chap. IX (107), section 11 du chap. IX (107A, 107B), section 12 du
 chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107J, 107K, 107L)
+24. n.t. : rectification selon 7C/1, B 2 05 (31/2)
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -519,3 +517,5 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 28.02.2006 28.02.2006
 30.05.2006 30.05.2006
 10.12.2007 01.01.2008
+
+11.11.2008 11.11.2008
