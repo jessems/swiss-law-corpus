@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "E 1 46.06"
-title: "Règlement fixant le tarif des émoluments de la direction cantonale de la mensuration officielle"
+title: "Règlement fixant le tarif des émoluments du service de la mensuration officielle"
 lang: "fr"
-version: "2006-12-21"
-source: "https://www.lexfind.ch/tolv/177126/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/177127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31573"
 format: "pdf"
 ---
 
-Règlement fixant le tarif des émoluments de la
-direction cantonale de la mensuration officielle
+Règlement fixant le tarif des émoluments du
+service de la mensuration officielle (1)
 (REmMO)
 
 E 1 46.06
@@ -19,17 +19,17 @@ Tableau historique
 du 13 décembre 2006
 (Entrée en vigueur : 21 décembre 2006)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
-vu les articles 94, alinéa 2 et 154 de la loi d'application du code civil et du code des obligations, du 7 mai 1981,
+Le CONSEIL D’ETAT de la République et canton de Genève
+vu les articles 94, alinéa 2 et 154 de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Perception
-1 Les opérations de la direction cantonale de la mensuration officielle font l'objet d'un émolument perçu pour le compte de l'Etat par le directeur-géomètre cantonal.
-2 L'émolument ne comprend ni les frais, ni les débours qui sont facturés séparément; il peut être exigé avant l'exécution, notamment lorsque le requérant est notoirement en cessation
+1 Les opérations du service de la mensuration officielle (1) font l’objet d’un émolument perçu pour le compte de l’Etat par le directeur-géomètre cantonal.
+2 L’émolument ne comprend ni les frais, ni les débours qui sont facturés séparément; il peut être exigé avant l’exécution, notamment lorsque le requérant est notoirement en cessation
 de paiement.
-3 La reproduction à des fins commerciales et pour des publications de tout genre est soumise à une autorisation spéciale de la direction cantonale de la mensuration officielle.
-4 Les dispositions du présentrèglement s'appliquent par analogie aux opérations qui n'y sont pas expressément prévues.
+3 La reproduction à des fins commerciales et pour des publications de tout genre est soumise à une autorisation spéciale du service de la mensuration officielle (1).
+4 Les dispositions du présentrèglement s’appliquent par analogie aux opérations qui n’y sont pas expressément prévues.
 
 Chapitre II Emoluments
 Art. 2 Dossiers de mutation
@@ -39,7 +39,7 @@ a) par dossier de mutation juridique (immeubles, DDP, PPE) :
 500 F
 
 b) par dossier de mutation technique :
-1° Création et modification d'objet immatriculé :
+1° Création et modification d’objet immatriculé :
 - premier objet
 
 350 F
@@ -77,10 +77,7 @@ b) par registre des servitudes (RS), dossier papier
 
 Art. 4 Cadastre technique du sous-sol
 Il est perçu pour le dépôt des dossiers :
-a) par dossier numérique
-
-180 F
-
+a) par dossier numérique 180 F
 b) par dossier papier
 
 315 F
@@ -95,7 +92,7 @@ b) par adresse supplémentaire, plaque comprise
 
 50 F
 
-Art. 6 Extrait officiel : plans du registre foncier et plans d'ensemble
+Art. 6 Extrait officiel : plans du registre foncier et plans d’ensemble
 1 re copie copie suppl.
 a) format A4/A3
 
@@ -118,7 +115,7 @@ c) format B1
 Il est perçu pour les extraits de plans sur papier ou supports transparents, avec titre et mention « reproduction réservée » :
 Art. 7 Autres extraits
 Il est perçu pour les documents ci-dessous :
-a) état descriptif certifié conforme d'un immeuble du domaine public
+a) état descriptif certifié conforme d’un immeuble du domaine public
 
 10 F
 
@@ -127,16 +124,17 @@ b) attestation de propriété
 10 F
 
 Art. 8 Consultation
-Il est perçu pour les demandes particulières nécessitant le concours d'un employé ou pour toute recherche spécifique effectuée pour un requérant privé, au temps consacré, par 90 F
+Il est perçu pour les demandes particulières nécessitant le concours d’un employé ou pour toute recherche spécifique effectuée pour un requérant privé, au temps consacré, par 90 F
 heure
 Art. 9 Opérations diverses
-Le prix de vente du matériel de repérage, des plans de villes, livres, cartes et autres documents disponibles auprès de la direction cantonale de la mensuration officielle, fait l'objet
-d'une directive séparée de ce service.
+Le prix de vente du matériel de repérage, des plans de villes, livres, cartes et autres documents disponibles auprès du service de la mensuration officielle (1) fait l’objet d’une directive
+séparée de ce service.
 Art. 10 Exonération
-1 Aucun émolument n'est perçu :
-a) lorsque les frais de l'opération sont à la charge de l'Etat de Genève;
-b) lorsque les frais de l'opération, reconnue d'intérêt public par le Conseil d'Etat, sont à la charge d'une commune du canton de Genève.
-2 La justification de l'exonération doit figurer dans l'acte déposé au registre foncier ou y être annexée.
+1 Aucun émolument n’est perçu :
+a) lorsque les frais de l’opération sont à la charge de l’Etat de Genève;
+b) lorsque les frais de l’opération, reconnue d’intérêt public par le Conseil d’Etat, sont à la charge d’une commune du canton de Genève.
+
+2 La justification de l’exonération doit figurer dans l’acte déposé au registre foncier ou y être annexée.
 Art. 11 Emolument complémentaire
 Il est perçu un émolument complémentaire, par catégorie d'employé et par heure, lorsqu'un dossier de mutation doit faire l'objet d'un travail supplémentaire de vérification, compte tenu
 d'un possible non respect des directives et/ou des règles de l'art, et que cette non conformité est avérée.
@@ -148,18 +146,13 @@ b) catégorie II
 
 90 F
 
-c) catégorie III
-
-100 F
-
-d) catégorie IV
-
-120 F
+c) catégorie III 100 F
+d) catégorie IV 120 F
 
 Chapitre III Dispositions finales et transitoires
 Art. 12 Département compétent
-La direction cantonale de la mensuration officielle est chargée de l'application du présent règlement. Toute contestation relative à son application est tranchée définitivement par le chef
-du département du territoire.
+Le service de la mensuration officielle (1) est chargé de l’application du présent règlement. Toute contestation relative à son application est tranchée définitivement par le chef du
+département du territoire.
 Art. 13 Clause abrogatoire
 Le règlement fixant le tarif des émoluments de la direction cantonale de la mensuration, du 9 juin 1997, est abrogé.
 Art. 14 Entrée en vigueur
@@ -171,12 +164,19 @@ Intitulé
 
 E 1 46.06
 
-R fixant le tarif des émoluments de la direction cantonale de la mensuration officielle
-
-Modification : néant
+R fixant le tarif des émoluments du service de la mensuration officielle
 
 Date d'adoption
-13.12.2006
 
 Entrée en vigueur
+
+13.12.2006
+
 21.12.2006
+
+11.11.2008
+
+11.11.2008
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1/1, 1/3, 9, 12)
