@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/177812/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/177813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ Tableau historique
 du 17 novembre 2004
 (Entrée en vigueur : 25 novembre 2004)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP - RS 531);
-vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays - RS
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP – RS 531);
+vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays – RS
 531.11),
 arrête :
 
@@ -36,9 +36,9 @@ Art. 2 Organisation
 département de l'économie et de la santé.(1)
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
 sont engagés dans les processus de réglementation et de rationnement, en particulier :
-a) le service des automobiles et de la navigation;
+a) l’office cantonal des automobiles et de la navigation (3);
 b) le service du commerce;(2)
-c) le service cantonal de l'énergie;
+c) le service de l'énergie (3);
 d) les offices communaux d'approvisionnement économique du pays.
 4 En cas de besoin, le délégué cantonal requiert le concours d'autres services de l'administration cantonale.
 Art. 3 Compétences
@@ -88,10 +88,13 @@ Entrée en vigueur
 
 30.05.2006
 17.10.2007
+11.11.2008
 
 30.05.2006
 01.12.2007
+11.11.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 2/3b
+3. n.t. : rectification selon 7C/1, B 2 05 (2/3a, 2/3c)
