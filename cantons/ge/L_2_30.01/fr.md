@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2008-07-31"
-source: "https://www.lexfind.ch/tolv/178022/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/178023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -20,16 +20,16 @@ du 31 août 1988
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu l’article 160C de la constitution de la République et canton de Genève, du 24 mai 1847;
-vu la loi sur l’énergie, du 18 septembre 1986 (ci-après : loi),
+vu la loi sur l’énergie, du 18 septembre 1986 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
-1 Sauf disposition contraire du présent règlement, le département du territoire (11) (ci-après : le département) est l’autorité compétente chargée de l’application de la loi.
-2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service cantonal de l’énergie (ci‑après : le service) peut exercer les
-attributions du département pour celui‑ci.
+1 Sauf disposition contraire du présent règlement, le département du territoire (11) (ci-après : département) est l’autorité compétente chargée de l’application de la loi.
+2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service de l’énergie (13) (ci-après : service) peut exercer les attributions du
+département pour celui-ci.
 Art. 2 Collaboration
-1 Conformément à sa mission, la commission consultative sur les questions énergétiques (ci-après : commission), instituée par le règlement du Conseil d’Etat, du 26 avril 1989,
+1 Conformément à sa mission, la commission consultative sur les questions énergétiques (ci-après : la commission), instituée par le règlement du Conseil d’Etat, du 26 avril 1989,
 collabore avec l’autorité compétente chargée de l’application de la loi et du présent règlement.(7)
 Milieux intéressés
 
@@ -522,14 +522,15 @@ Entrée en vigueur
 
 28.02.2006
 23.07.2008
+11.11.2008
 
 28.02.2006
 31.07.2008
+11.11.2008
 
 Modifications :
 1. n. : 13A-13C; n.t. : 13
-2. n. : (d. : 16/1a-c
-16/1b-d) 16/1a, 16A, 20/2;
+2. n. : (d. : 16/1a-c >> 16/1b-d) 16/1a, 16A, 20/2;
 n.t. : 16/2, 19/1, 21
 3. n. : 14A, chap. V (27-28), chap. VI, 29;
 n.t. : 10/1, 10/3, 14, 23/3
@@ -544,3 +545,4 @@ n.t. : 1, 10/3 phr. 2, 11 phr. 1, 12/1, sections 1-3 du chap. IV, 13, 13A-13C, 1
 a. : 8
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. n. : 13A/1d, 13A/1e; n.t. : 13A/1 phr. 1
+13. n.t. : rectification selon 7C/1, B 2 05 (1/2)
