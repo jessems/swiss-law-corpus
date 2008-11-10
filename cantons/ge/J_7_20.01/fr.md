@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d’application de la loi relative aux établissements médico-sociaux accueillant des personnes âgées"
 lang: "fr"
-version: "2008-07-03"
-source: "https://www.lexfind.ch/tolv/177559/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/177560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -28,11 +28,11 @@ Chapitre I Champ d’application et exécution
 Art. 1 But
 Le présent règlement a pour but de définir :
 a) les instances administratives chargées d’appliquer les lois et les règlements relatifs aux établissements;
-b) les conditions de délivrance des autorisations d’exploitation des établissements médico-sociaux accueillant des personnes âgées (ci‑après : les établissements);
+b) les conditions de délivrance des autorisations d’exploitation des établissements médico-sociaux accueillant des personnes âgées (ci‑après : établissements);
 c) les conditions d’octroi des subventions de fonctionnement et d’investissement accordées aux établissement;
 d) les conditions relatives au projet institutionnel et à l’aménagement des locaux des établissements. (1)
 Art. 2 (10) Département compétent
-Le département de la solidarité et de l'emploi (ci-après : le département), soit pour lui la direction générale de l'action sociale, est chargé de l'exécution de la loi. Il requiert tout préavis
+Le département de la solidarité et de l'emploi (ci-après : département), soit pour lui la direction générale de l'action sociale, est chargé de l'exécution de la loi. Il requiert tout préavis
 émanant d'autres départements, directions ou services concernés.
 
 Chapitre II Autorisation d’exploitation
@@ -106,22 +106,22 @@ injonctions au directeur de l'établissement et le cas échéant au médecin ré
 
 Chapitre III Subventions d’exploitation
 Art. 10 Procédure
-1 Les établissements qui désirent être mis au bénéfice d’une subvention d’exploitation doivent adresser une demande écrite à l’office cantonal des personnes âgées.
+1 Les établissements qui désirent être mis au bénéfice d’une subvention d’exploitation doivent adresser une demande écrite au service des prestations complémentaires (11).
 2 La demande écrite doit être accompagnée des pièces justifiant le respect des conditions prévues à l’article 20 de la loi.
 3 Le dépôt de la demande doit avoir lieu au plus tard le 30 avril de chaque année pour l’année suivante.
 Art. 11 Examen et décision
 1 Sur la base du budget et des comptes présentés par l’établissement et pour autant que toutes les autres conditions posées par les lois et règlements en vigueur soient remplies, le
-département peut, sur proposition de l’office cantonal des personnes âgées, inscrire au projet de budget de l’Etat une subvention d’exploitation dont il détermine le montant.
+département peut, sur proposition du service des prestations complémentaires (11), inscrire au projet de budget de l’Etat une subvention d’exploitation dont il détermine le montant.
 2 Cas échéant, la subvention d’exploitation est calculée sur la base :
-a) des prix de pension facturés aux pensionnaires et agréés par l’office cantonal des personnes âgées;
+a) des prix de pension facturés aux pensionnaires et agréés par le service des prestations complémentaires (11);
 b) de la participation des assureurs-maladie;
 c) des autres critères prévus par les lois et les règlements en vigueur.
 3 Inscrite au projet de budget de l'Etat, la subvention d'exploitation est soumise pour approbation par le Conseil d'Etat au Grand Conseil. (6)
 Art. 12(6) Versement
 1 Lorsque le Grand Conseil a approuvé le montant de la subvention, le versement de la subvention s’effectue en 12 mensualités.
 2 Les mensualités sont calculées notamment en fonction du nombre de places d'accueil et du taux budgeté d'occupation, tels que ces éléments ressortent des budgets présentés par
-l'établissement et agréés par l'office cantonal des personnes âgées.
-3 L'office cantonal des personnes âgées fixe les directives permettant le calcul et le versement de la subvention.
+l'établissement et agréés par le service des prestations complémentaires(11).
+3 Le service des prestations complémentaires (11) fixe les directives permettant le calcul et le versement de la subvention.
 Art. 13 Comptabilité et statistiques – obligations des établissements
 1 Chaque établissement au bénéfice d’une autorisation d’exploitation doit, au sens de la loi, tenir une comptabilité et des statistiques complètes et distinctes.
 2 Sur proposition de la direction générale de l'action sociale, le département fixe annuellement les directives comptables et statistiques prévues à l'article 20, alinéa 1, lettre i, de la loi,
@@ -134,8 +134,8 @@ b) que toutes les autres conditions posées par les lois et règlements en vigue
 2 Seuls les fonds propres investis pour l’achat du terrain, la construction ou la rénovation de l’établissement sont retenus.
 3 Plus la part des fonds propres investis est petite, plus le taux de rendement peut être élevé. Il ne doit toutefois pas dépasser de plus de 1% la moyenne des taux mentionnés à l’alinéa
 1.
-4 Les établissements peuvent demander à l’office cantonal des personnes âgées, pour un nouvel exercice annuel, la révision du taux de rendement si les conditions initiales sont
-modifiées.
+4 Les établissements peuvent demander au service des prestations complémentaires (11), pour un nouvel exercice annuel, la révision du taux de rendement si les conditions initiales
+sont modifiées.
 
 Chapitre IV Subventions d’investissement
 Art. 15 Procédure
@@ -176,8 +176,8 @@ Art. 19(1) Aménagement des locaux
 réalisés et équipés de façon à assurer de bonnes conditions d’hygiène, de sécurité et de salubrité. Les locaux garantissent également un cadre de vie et de travail agréable,
 respectueux des droits et libertés de chacun.
 2 La conception architecturale de l’établissement doit répondre aux exigences propres à l’état physique et psychique des résidents. Elle cherche à pallier les déficiences motrices,
-sensorielles et cognitives de ceux-ci.
 
+sensorielles et cognitives de ceux-ci.
 3 Chaque établissement se conforme aux dispositions légales et réglementaires en matière de construction, de sécurité, de salubrité, d’hygiène et de gestion des déchets.
 Art. 20(1) Directives d’exécution
 1 En collaboration avec le département des constructions et des technologies de l’information, (7) le département élabore des directives d’exécution relatives à l’aménagement des
@@ -194,7 +194,7 @@ h) les espaces administratifs;
 i) les espaces techniques;
 j) les circulations.
 
-Chapitre VI(1) Dispositions transitoires et finales
+Chapitre VI(1) Dispositions finales et transitoires
 Art. 21(1) Evaluation des effets de la loi
 L’instance extérieure chargée de l’évaluation des effets de la loi est désignée par le département, qui en assume les coûts.
 Art. 22(1) Entrée en vigueur
@@ -239,6 +239,7 @@ Entrée en vigueur
 30.05.2006
 22.08.200601.09.2006
 25.06.2008
+11.11.2008
 
 01.03.2002
 01.01.2003
@@ -249,9 +250,7 @@ Entrée en vigueur
 30.05.2006
 
 Modifications :
-
-1. n. : 1/d, ( d. : chap. V
-chap. VI) chap.V, (d. : 20-21
+1. n. : 1/d, ( d. : chap. V >> chap. VI) chap.V, ( d. : 20-21 >> 21-22) 20, 23;
 n.t. : 3/2f, 18-19
 2. n. : 8A-8C
 3. n.t. : 3/2k 2°, 5/2, 9
@@ -262,7 +261,7 @@ n.t. : 3/2f, 18-19
 8. n.t. : rectification selon 7C/1, B 2 05 (2, 16)
 9. n.t. : 8A/2, 8B/1
 10. n.t. : 2, 3/1, 4/1, 5/2, 6, 7, 8, 8A/3, 9, 13/2, 15/1, 16/1
-
-21-22) 20, 23;
+11. n.t. : rectification selon 7C/1, B 2 05 (10/1, 11/1, 11/2a, 12/2, 12/3, 14/4)
 
 03.07.2008
+11.11.2008
