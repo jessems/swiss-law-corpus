@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 10.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2008-05-08"
-source: "https://www.lexfind.ch/tolv/169556/fr"
+version: "2008-11-11"
+source: "https://www.lexfind.ch/tolv/169557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30866"
 format: "pdf"
 ---
@@ -24,32 +24,32 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 Département du territoire(5)
-Le département du territoire,(5) soit pour lui le service de l’agriculture (ci‑après : le service), est désigné en qualité d’autorité cantonale de surveillance, pour l’application de la législation
-sur le droit foncier rural.
+Le département du territoire (5), soit pour lui la direction générale de l’agriculture (7) (ci-après : direction générale (7)), est désigné en qualité d’autorité cantonale de surveillance, pour
+l’application de la législation sur le droit foncier rural.
 Art. 2 Commission foncière agricole
-1 La commission foncière agricole (ci-après : la commission) est composée de :
+1 La commission foncière agricole (ci-après : commission) est composée de :
 Composition
 
-a) trois représentants d’AgriGenève; (4)
-b) un représentant de la chambre des notaires;
-c) un représentant de la chambre genevoise immobilière;
-d) un représentant du Groupement des propriétaires de biens immobiliers ruraux; (3)
-e) un représentant du barreau genevois.
+a) 3 représentants d’AgriGenève;(4)
+b) 1 représentant de la chambre des notaires;
+c) 1 représentant de la chambre genevoise immobilière;
+d) 1 représentant du Groupement des propriétaires de biens immobiliers ruraux; (3)
+e) 1 représentant du barreau genevois.
 2 La commission désigne, au sein de ses membres, son président, son secrétaire-juriste et son secrétaire; en cas d'empêchement du président, elle désigne un président ad hoc parmi
 ses membres. (6)
 3 Elle prend ses décisions à la majorité des membres présents; en cas d’égalité, la voix du président est prépondérante.
-4 Elle tient un procès-verbal de ses séances, dont un exemplaire est transmis au service.
+4 Elle tient un procès-verbal de ses séances, dont un exemplaire est transmis à la direction générale (7).
 
 Chapitre II Procédure
 Section 1 Partage matériel des entreprises agricoles et morcellement des immeubles agricoles
 Art. 3 Compétences du géomètre
 1 Le géomètre requiert l’autorisation de procéder à une mutation cadastrale, pour les immeubles situés en zone agricole, ainsi que pour ceux qui font l’objet d’une mention au sens de
 l’article 86, alinéa 1, lettre a, de la loi fédérale sur le droit foncier rural, du 4 octobre 1991 (ci-après : loi fédérale).
-2 Les tableaux de mutation sont déposés auprès du service. Les dossiers relevant de la compétence de la commission sont transmis à cette dernière.
+2 Les tableaux de mutation sont déposés auprès de la direction générale (7). Les dossiers relevant de la compétence de la commission sont transmis à cette dernière.
 3 Le géomètre indique la zone dans laquelle l’immeuble concerné est situé.
-4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de la division de l'aménagement du territoire. (5)
+4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de la direction générale de l'aménagement du territoire (7).
 Art. 4 Décision de la commission
-La commission adresse sa décision au géomètre et en transmet une copie au service.
+La commission adresse sa décision au géomètre et en transmet une copie à la direction générale (7).
 
 Section 2 Acquisition des entreprises et immeubles agricoles
 Art. 5 Compétences du notaire
@@ -57,7 +57,7 @@ Art. 5 Compétences du notaire
 alinéa 1, lettre a, de la loi fédérale.
 2 Il transmet le dossier au secrétariat de la commission.
 3 Il atteste que l’immeuble concerné est situé en zone agricole.
-4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de la division de l'aménagement du territoire. (5)
+4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de la direction générale de l'aménagement du territoire (7).
 5 Si le notaire peut attester, au vu des pièces déposées à son étude, que l’acquéreur est au bénéfice des exceptions précisées à l’article 62 de la loi fédérale, il dépose son acte au
 registre foncier sans requérir d’autorisation.
 Art. 6 Contenu du dossier
@@ -72,7 +72,7 @@ e) le motif de l’opération;
 f) le projet d’acte.
 3 A cet effet, la commission peut établir un formulaire servant à récolter les informations nécessaires.
 Art. 7 Décision de la commission
-La commission adresse sa décision aux parties intéressées et en transmet une copie au service.
+La commission adresse sa décision aux parties intéressées et en transmet une copie à la direction générale (7).
 
 Section 3 Mesures destinées à prévenir le surendettement
 Art. 8 Estimation à la valeur de rendement
@@ -82,7 +82,7 @@ a) un extrait du plan cadastral;
 b) le feuillet du registre foncier;
 c) l’état de contenance.
 Art. 9 Décision de la commission
-1 La commission adresse sa décision et le rapport d’expertise au requérant et en transmet une copie au service.
+1 La commission adresse sa décision et le rapport d’expertise au requérant et en transmet une copie à la direction générale (7).
 2 Si l’estimation à la valeur de rendement est sollicitée en vue d’une taxation fiscale, le rapport d’expertise est transmis à l’administration fiscale cantonale.
 
 Section 4 Constatation de l’assujettissement
@@ -90,10 +90,10 @@ Art. 10 Demande du propriétaire
 1 Un propriétaire d’un immeuble ou d’une entreprise agricole peut déposer une requête auprès de la commission, afin que celle-ci constate que son immeuble ou son entreprise est
 soumis ou n’est pas soumis à la loi fédérale.
 2 La commission rend une décision et requiert, le cas échéant, l’une des mentions prévues à l’article 86 de la loi fédérale.
-3 La décision est adressée au requérant et une copie est transmise au service.
+3 La décision est adressée au requérant et une copie est transmise à la direction générale (7).
 Art. 10A(2) Immeubles situés en zone de développement
-1 Le notaire peut constater qu’une transaction portant sur un immeuble situé en zone de développement, dont la zone ordinaire est agricole, n’est pas assujettie à la loi :
 
+1 Le notaire peut constater qu’une transaction portant sur un immeuble situé en zone de développement, dont la zone ordinaire est agricole, n’est pas assujettie à la loi :
 a) si l’immeuble est bâti;
 b) s’il est au bénéfice d’une autorisation de construire entrée en force;
 c) s’il est inclus dans un plan localisé de quartier ou d’autres plans d’affectation approuvés par le Conseil d’Etat et entrés en force.
@@ -105,7 +105,7 @@ Section 5 Inscription de l’acte
 Art. 11 Exécutabilité de la décision
 Le notaire doit apporter au registre foncier la preuve que la décision délivrée par la commission est exécutoire.
 
-Chapitre III Dispositions finales
+Chapitre III Dispositions finales et transitoires
 Art. 12 Frais et émoluments
 1 La commission fixe un émolument de 200 F au minimum à 10 000 F au maximum.
 2 L’émolument est fixé en tenant compte de l’importance de l’affaire traitée et du temps consacré à son examen.
@@ -140,6 +140,7 @@ Entrée en vigueur
 30.05.200652
 53
 30.04.200861
+11.11.200863
 
 24.03.1994
 17.10.1995
@@ -154,5 +155,7 @@ Modifications :
 4. n.t. : 2/1a
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 5)
 6. n.t. : 2/2
+7. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4, 3/2, 3/4, 4, 5/4, 7, 9/1, 10/3)
 
 08.05.2008
+11.11.2008
