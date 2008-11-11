@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département de la gestion du territoire"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/55552/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/55553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d'organisation du Département de la gestion du territoire
 
 Etat au
-er
-1 septembre 2008
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -53,10 +52,9 @@ c) le service de la protection de l’environnement;
 d) le service de l’énergie;
 e) le service de l’aménagement du territoire;
 f) le service de la géomatique et du registre foncier;
-g) le service des forêts;
-h) le service de la faune;
-i) le service des bâtiments;
-j) le service des automobiles et de la navigation.
+g) le service de la faune, des forêts et de la nature;
+h) le service des bâtiments;
+i) le service des automobiles et de la navigation.
 2
 
 Les chefs des services se réunissent régulièrement sous la présidence du
@@ -81,7 +79,8 @@ RSN 152.100
 2)
 RSN 152.100.0
 3)
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16) et A du 12 novembre 2008 (FO 2008
+N° 52)
 
 1
 
@@ -307,46 +306,67 @@ Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 m) assumer le secrétariat de la commission cantonale pour la sanction
 d’acquisitions immobilières par des personnes à l’étranger (COMACQ) et de
 la commission pour la mise en vente d’appartements loués (CVAL).
-Service des forêts
+Service de la
+faune, des forêts
+et de la nature
 
-Art.13
+Art.136)
 
 1
 
-Le service des forêts a pour champ d’activité:
+Le service de la faune, des forêts et de la nature comprend:
 
-a) l’examen des questions liées à la forêt et à l’utilisation du bois indigène;
-b) la protection de la forêt;
-c) le traitement sylvicultural;
-d) l’aménagement et la gestion des forêts publiques;
-e) la formation, la vulgarisation et l’information forestières;
-f) l’appui aux propriétaires publics et privés ainsi que l’économie forestière;
-g) la gestion des forêts de l’Etat;
-h) les tâches de protection de la nature.
+a) les sections faune, forêts et nature;
+b) la direction, réunissant de manière collégiale les chefs des trois sections;
+c) l'administration.
 2
 
-Sont subordonnés au service des forêts, les arrondissements forestiers.
+Le service est chargé:
 
-3
-
-Est rattaché au service des forêts, l’office de la conservation de la nature, qui
-est l’organe cantonal d’exécution institué par la loi sur la protection de la
-nature, du 22 juin 19946), et qui a notamment pour champ d’activité:
-a) l’examen des questions liées à la protection de la nature;
-b) la surveillance et la gestion des milieux naturels d’importance nationale et
-régionale;
-c) la liaison avec les autorités communales pour les objets d’importance
-locale;
-d) la liaison avec les organisations privées intéressées à la protection de la
+a) d'appliquer, de manière coordonnée, les législations sur la faune, les forêts
+et la protection de la nature et leurs dispositions d'exécution;
+b) de surveiller l'application de ces législations sur le territoire cantonal;
+c) d'assurer la pérennité des espaces naturels aquatiques et terrestres,
+notamment des forêts, dans leur étendue, leur diversité et leur répartition;
+d) d'assurer la conservation de la faune, de la flore, en particulier des espèces
+rares et menacées, ainsi que de leurs biotopes;
+e) de créer un réseau pour la biodiversité;
+f) de gérer dans une perspective à long terme les ressources naturelles
+renouvelables fauniques, forestières, floristiques et paysagères, qu'il
+s'agisse de biens à valeur économique ou de prestations d'utilité publique;
+g) de gérer les forêts publiques et autres biens immobiliers servant aux
+intérêts de la faune, des forêts et de la nature, ainsi que l'utilisation des
+grèves des lacs et des cours d'eau faisant partie du domaine de l'Etat;
+h) de susciter la collaboration des propriétaires fonciers et des exploitants
+concernés par l'application des législations sur la faune, les forêts et la
 nature;
-e) la formation et l’information;
-f) la gestion des conventions d’occupation du domaine de l’Etat sur les rives
-des lacs et des cours d’eau.
+i) d'organiser la formation des acteurs impliqués dans le champ d'activité du
+service;
+j) d'assurer la liaison avec les organisations privées intéressées à la faune,
+aux forêts et à la nature;
+k) de collaborer avec les instances fédérales, cantonales et communales
+agissant sur le territoire en particulier dans les domaines de l'agriculture, de
+l'environnement et de l'aménagement du territoire;
+l) d'informer la population et les autorités sur les questions liées à la faune,
+aux forêts et à la nature;
+m) d'assurer les autres tâches prévues par les législations concernées,
+notamment la prévention des dommages causés par la faune et
+l'indemnisation y relative, la protection contre les dangers naturels
+géologiques, la promotion de l'utilisation du bois indigène et de la filière
+forêts-bois, la gestion des catastrophes forestières et l'établissement de
+recensements et de statistiques.
 Service de la
 faune
 
 Art. 14 Le service de la faune a pour champ d’activité:
 a) la gestion de la faune aquatique et terrestre;
+6)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+5
+
+152.100.03
 b) l’organisation de la pêche et de la chasse;
 c) l’exploitation des piscicultures de l’Etat;
 d) des tâches particulières dans le domaine de la protection de la nature et de
@@ -355,7 +375,6 @@ e) la surveillance des réserves naturelles;
 f) la gestion des zones protégées au niveau fédéral: districts francs et
 réserves d’oiseaux et de migrateurs d’importance internationale et
 nationale.
-
 Service des
 bâtiments
 
@@ -369,13 +388,6 @@ a) la construction, l’entretien et la réparation des bâtiments appartenant �
 l’Etat;
 b) l’organisation et l’aménagement des locaux destinés à l’administration
 cantonale ainsi que l’achat et l’entretien du mobilier;
-6)
-
-RSN 461.10
-
-5
-
-152.100.03
 c) la direction des services et du personnel de conciergerie.
 2
 
