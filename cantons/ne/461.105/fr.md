@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.105"
 title: "Arrêté concernant la protection de la flore"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59283/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/59284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11220"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant la protection de la flore
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la protection de la faune et de la flore, du 24 février
@@ -155,10 +155,11 @@ l'article 2 ou de plus de dix exemplaires d'une des plantes mentionnées à
 l'article premier est réputée avoir contrevenu aux dispositions du présent
 arrêté, à moins qu'elle puisse établir qu'il s'agit de plantes cultivées ou
 importées sur le territoire neuchâtelois.
-Art. 42) 1Les agents des polices cantonale et communales, le personnel
-forestier, les fonctionnaires du service de la faune, les gardes-chasse
-auxiliaires, les gardes-pêche auxiliaires et les gardes des réserves naturelles
-de faune ou de flore sont chargés de veiller à l'application du présent arrêté.
+Art. 42) 1Les agents de la police neuchâteloise, les chefs des sections du
+service de la faune, des forêts et de la nature, les gardes-faune permanents et
+auxiliaires, les collaborateurs scientifiques du service de la faune, des forêts et
+de la nature, ainsi que les ingénieurs forestiers d'arrondissement et les
+forestiers de cantonnement sont chargés de l’application du présent arrêté.
 2
 
 Ils sont tenus de prendre toutes mesures utiles pour établir les faits
@@ -179,7 +180,7 @@ dispositions du présent arrêté.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 
 461.105
 Art. 53) 1Le département peut charger certains membres de sociétés ayant
