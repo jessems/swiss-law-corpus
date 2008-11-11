@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.106"
 title: "Arrêté concernant la protection des haies, des bosquets, des murs de pierres sèches et des dolines"
 lang: "fr"
-version: "2006-04-19"
-source: "https://www.lexfind.ch/tolv/58301/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/58303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11026"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ avril
 Arrêté
 concernant la protection des haies, des bosquets,
 des murs de pierres sèches et des dolines
+
+Etat au
+12 novembre 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature et du paysage (LPN), du 1er
@@ -143,29 +146,29 @@ cumulatives suivantes:
 – profondeur inférieure à 1 m.
 Dérogations
 
+2
+
 Art. 8 Des dérogations aux mesures de protection peuvent être accordées
 par le Département de la gestion du territoire (ci-après: le département), en
 application des dispositions figurant à cet effet dans la LCPN.
 
+461.106
 Procédure et
 coordination
 
-Art. 9 1Tout projet d'intervention sur un objet protégé est soumis
-préalablement à l'office de la conservation de la nature (ci-après: OCCN), qui
-
-2
-
-461.106
-vérifie si les travaux envisagés sont visés par la protection et, le cas échéant,
-informe le requérant qu'il doit déposer une demande de dérogation.
+Art. 98) 1Tout projet d'intervention sur un objet protégé est soumis
+préalablement à la section nature du service de la faune, des forêts et de la
+nature (ci-après: la section nature) qui vérifie si les travaux envisagés sont
+visés par la protection et, le cas échéant, informe le requérant qu'il doit
+déposer une demande de dérogation.
 2
 
 Les demandes de dérogation doivent satisfaire aux exigences du RELCPN et
-sont adressées à l'OCCN.
+sont adressées à la section nature.
 3
 
-En tant qu'organe de coordination, ledit office est notamment chargé de:
-
+En tant qu'organe de coordination, la section nature est notamment chargée
+de:
 a) renseigner les requérants sur la procédure à suivre;
 b) informer les communes;
 c) le cas échéant, mettre les dossiers en circulation dans les services
@@ -192,7 +195,7 @@ construire, demeure réservée.
 Abrogation
 
 Art. 12 Le présent arrêté abroge l'arrêté du 21 août 1996 concernant la
-protection des haies et des bosquets8).
+protection des haies et des bosquets9).
 
 Exécution, entrée
 en vigueur et
@@ -206,7 +209,9 @@ L'arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
 8)
+9)
 
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 FO 1996 N° 63
 
 3
