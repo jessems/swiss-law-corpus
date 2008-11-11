@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101.3"
 title: "Arrêté concernant l’octroi d’une autorisation temporaire de chasser pour les invités"
 lang: "fr"
-version: "2006-10-02"
-source: "https://www.lexfind.ch/tolv/63043/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/63044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11990"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ septembre
 Arrêté
 concernant l’octroi d’une autorisation temporaire
 de chasser pour les invités
+
+Etat au
+12 novembre 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 4, alinéa 3, de la loi fédérale sur la chasse et la protection des
@@ -49,8 +52,8 @@ prise par une autorité judiciaire ou administrative, suisse ou étrangère.
 Autorité
 compétente
 
-Art. 2 1Le service de la faune (ci-après: le service) est compétent pour
-délivrer les autorisations.
+Art. 23) 1Le service de la faune, des forêts et de la nature, par sa section
+faune (ci-après: le service), est compétent pour délivrer les autorisations.
 2
 
 Par saison de chasse, il peut:
@@ -64,6 +67,8 @@ FO 2006 No 68
 RS 922.0
 2)
 RSN 922.10
+3)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
@@ -137,9 +142,6 @@ Entrée en vigueur
 et publication
 
 Art. 9
-
-2
-
 2
 
 1
@@ -148,3 +150,5 @@ Le présent arrêté entre en vigueur le 2 octobre 2006.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+2
