@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2008-09-24"
-source: "https://www.lexfind.ch/tolv/61956/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/61958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les indemnités versées
 aux titulaires de fonctions publiques
 
 Etat au
-24 septembre 2008
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -230,7 +230,7 @@ conséquence d'un déplacement pour justes motifs au sens de l'article 48,
 alinéa 4, de la loi sur le statut de la fonction publique, du 28 juin 1995.
 
 CHAPITRE 2
-Service des forêts
+Service de la faune, des forêts et de la nature9)
 Utilisation de
 véhicules privés
 a) régulière
@@ -243,12 +243,14 @@ de cantonnement appelé-e-s à se déplacer fréquemment dans le terrain avec
 7)
 8)
 
+9)
+
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 Introduit par A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au
-er
-1 janvier 2005
+1er janvier 2005
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 3
 
@@ -282,7 +284,7 @@ Service des ponts et chaussées
 Indemnités
 spéciales
 
-Art. 199) Sous réserve de l'approbation de la cheffe ou du chef de service, le
+Art. 1910) Sous réserve de l'approbation de la cheffe ou du chef de service, le
 chef ou la cheffe du garage de l'Etat et les voyers-chefs ou voyères-cheffes
 peuvent accorder une indemnité supplémentaire de 20 francs par jour au ou à
 la responsable d'une équipe ainsi qu'aux personnes affectées à des travaux
@@ -296,11 +298,11 @@ Personnel enseignant des institutions pour enfants et adolescente-s
 Allocation
 mensuelle
 
-Art. 2010)
+Art. 2011)
 
 Limitation
 
-Art. 2111)
+Art. 2112)
 
 CHAPITRE 5
 Service pénitentiaire
@@ -309,14 +311,14 @@ Uniforme
 Art. 22 Le personnel en uniforme des établissements de détention a droit à
 une indemnité de 80 francs par an pour l'entretien de son uniforme.
 
-9)
+10)
 
 Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au
 er
 1 janvier 2005
-10)
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 11)
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+12)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 
 4
@@ -336,14 +338,14 @@ Renvoi
 
 Art. 24 Les indemnités spéciales versées aux membres de la police
 cantonale sont fixées par le règlement d'exécution de la loi sur la police
-cantonale, du 19 avril 198912).
+cantonale, du 19 avril 198913).
 
-CHAPITRE 7BIS13)
+CHAPITRE 7BIS14)
 Office et musée d’archéologie
 Indemnité de
 départ
 
-Art. 24a14) En cas de licenciement inhérent à une suppression de poste, les
+Art. 24a15) En cas de licenciement inhérent à une suppression de poste, les
 membres du personnel de l’office et musée d’archéologie engagés sous
 contrat de droit privé sont mis au bénéfice d’une indemnité de départ égale à
 un mois de traitement par tranche de cinq années de service ininterrompu.
@@ -354,7 +356,7 @@ Abrogation du droit Art. 25
 antérieur
 
 Le règlement transitoire concernant les indemnités versées aux
-titulaires de fonctions publiques, du 18 décembre 199615), est abrogé.
+titulaires de fonctions publiques, du 18 décembre 199616), est abrogé.
 
 Entrée en vigueur
 
@@ -369,14 +371,14 @@ Le présent règlement entre en vigueur le 1er janvier 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
+13)
 
 RSN 561.10
 Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
-14)
-Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
 15)
+Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+16)
 FO 1996 N° 97
-13)
+14)
 
 5
