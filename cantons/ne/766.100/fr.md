@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "766.100"
 title: "Arrêté désignant les départements chargés de l'application de la loi d'introduction de la législation fédérale en matière de navigation intérieure"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62880/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/62882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11945"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de la loi d'introduction de la législation fédérale
 en matière de navigation intérieure
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la législation fédérale en matière de navigation
@@ -44,7 +44,7 @@ d'installations portuaires, d'installations de transbordement ou de
 débarcadères, au sens de l'article 3, alinéa 1, lettre b, de la loi.
 2
 
-L’office de la conservation de la nature est l’organe d’exécution du
+Le service de la faune, des forêts et de la nature est l’organe d’exécution du
 département pour l'usage particulier des grèves des lacs et des cours d'eau
 faisant partie du domaine public de l'Etat.
 Art. 3
@@ -64,6 +64,6 @@ RSN 766.10
 2)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
