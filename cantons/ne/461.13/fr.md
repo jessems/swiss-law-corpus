@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.13"
 title: "Règlement d'exécution de l'ordonnance fédérale sur la qualité écologique (OQE)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54629/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/54631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10271"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de l'ordonnance fédérale sur la qualité écologique (OQE)
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981);
@@ -45,11 +45,10 @@ de l'OQE pour tout ce qui a trait aux modalités de versement des contributions
 Sauf disposition contraire du présent règlement, le Département de la gestion
 du territoire est chargé de toutes les autres tâches d'exécution de l'OQE.
 Service de
-l’économie
-agricole
+l’agriculture
 
-Art. 28) 1Le service de l’économie agricole (ci-après: SEA) est l'organe
-d'exécution du Département de l'économie.
+Art. 28) 1Le service de l’agriculture (ci-après: SAGR) est l'organe d'exécution
+du Département de l'économie.
 2
 
 Par l’intermédiaire de son office des paiements directs (ci-après: OPDI), il a
@@ -59,7 +58,6 @@ l'organe officiel de la Chambre neuchâteloise d'agriculture et de viticulture e
 dans la Feuille officielle les délais et modalités de dépôt des demandes des
 contributions et des rapports concernant les réseaux;
 b) verser les contributions;
-
 FO 2004 No 93
 1)
 RS 910.1
@@ -76,7 +74,8 @@ RSN 461.10
 7)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008
+N° 52)
 
 1
 
@@ -84,12 +83,13 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 c) tenir, par commune et pour chaque exploitation, un registre des surfaces
 bénéficiant de contributions;
 d) requérir des aides financières auprès de l'Office fédéral de l'agriculture.
-Office de la
-conservation de la
-nature
+Service de la
+faune, des forêts
+et de la nature
 
-Art. 3 1L'office de la conservation de la nature (ci-après: OCCN) est l'organe
-d'exécution du Département de la gestion du territoire.
+Art. 39) 1Le service de la faune, des forêts et de la nature, par l'intermédiaire
+de sa section nature (ci-après: la section nature) est l'organe d'exécution du
+Département de la gestion du territoire.
 2
 
 Il exerce toutes les tâches qui ne sont pas expressément réservées à d'autres
@@ -110,9 +110,8 @@ la promotion de la
 qualité écologique
 a) rôle
 
-Art. 4 1Une commission pour la promotion de la qualité écologique (ci-après:
-la commission) participe à titre consultatif à la mise en œuvre de l'OQE et
-contribue à assurer la coordination.
+Art. 410) 1Une commission pour la promotion de la qualité écologique (ciaprès: la commission) participe à titre consultatif à la mise en œuvre de l'OQE
+et contribue à assurer la coordination.
 2
 
 La commission est notamment consultée dans les cas suivants:
@@ -122,7 +121,7 @@ des SCE (ci-après: critères qualité) et de mise en réseau (ci-après: critè
 réseau);
 b) lors de l'examen des projets de mise en réseau;
 c) lors de l'organisation du contrôle de la qualité biologique et des réseaux;
-d) lors de la nomination d'experts par l'OCCN.
+d) lors de la nomination d'experts par la section nature.
 3
 
 Les membres de la commission peuvent assister aux visions locales
@@ -130,40 +129,45 @@ effectuées lors des expertises.
 b) composition et
 nomination
 
-Art. 59)
+Art. 511)
 
 1
 
 La commission comprend les membres suivants:
 
-a) le chef de l'OCCN, qui la préside;
+a) le chef de la section nature, qui la préside;
 b) le chef de l’OPDI;
 c) trois représentants des milieux agricoles;
 d) trois représentants d'une ou plusieurs associations de protection de la
 nature;
-e) un membre des services des forêts, de la faune et de la protection de
-l'environnement.
+e) un autre membre du service de la faune, des forêts et de la nature, ou un
+membre du service de la protection de l'environnement.
 2
 
-A l'exception du chef de l'OCCN et du chef de l'OPDI, qui en font partie
-d'office, les membres de la commission sont nommés pour une durée de
-quatre ans par le Conseil d'Etat, sur proposition des chefs des Départements
-de la gestion du territoire et de l'économie.
-
+A l'exception du chef de la section nature et du chef de l'OPDI, qui en font
+partie d'office, les membres de la commission sont nommés pour une durée de
 9)
 
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+11)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008
+N° 52)
+10)
+
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
 461.13
+quatre ans par le Conseil d'Etat, sur proposition des chefs des Départements
+de la gestion du territoire et de l'économie.
 3
 
 La commission peut en outre s'adjoindre la collaboration de spécialistes
 qualifiés, avec voix consultative.
 c) fonctionnement
 
-Art. 6 1L'OCCN assure le secrétariat de la commission, qui s'organise ellemême pour le surplus.
+Art. 612) 1La section nature assure le secrétariat de la commission, qui
+s'organise elle-même pour le surplus.
 2
 
 Les membres de la commission sont tenus de garder le secret au sujet des
@@ -175,21 +179,23 @@ en réseau
 Fixation des
 critères
 
-Art. 7 1L'OCCN, en collaboration avec l'OPDI, élabore des propositions de
-critères qualité et de critères réseau, puis les soumet à la commission.
+Art. 713) 1La section nature, en collaboration avec l'OPDI, élabore des
+propositions de critères qualité et de critères réseau, puis les soumet à la
+commission.
 2
 
 Les critères sont ensuite adoptés par le Conseil d'Etat, ainsi que le barème
 des contributions à la qualité écologique.
 Publication
 
-Art. 8 1Après leur approbation par l'Office fédéral de l'agriculture, les critères
-qualité, les critères réseau et le barème des contributions sont publiés
+Art. 814) 1Après leur approbation par l'Office fédéral de l'agriculture, les
+critères qualité, les critères réseau et le barème des contributions sont publiés
 séparément. En tant qu'annexes 1 et 2 au présent règlement, ils en font partie
 intégrante.
 2
 
-Ils peuvent être consultés en tout temps auprès de l'OCCN et de l'OPDI.
+Ils peuvent être consultés en tout temps auprès de la section nature et de
+l'OPDI.
 
 CHAPITRE 3
 Qualité biologique: octroi des contributions et contrôles
@@ -210,28 +216,35 @@ par le Conseil d'Etat.
 
 Décision d'octroi
 
-Art. 11 1Le SEA détermine sur la base des critères qualité si les surfaces
+Art. 1115) 1Le SAGR détermine sur la base des critères qualité si les surfaces
 proposées peuvent être approuvées pour une durée d'utilisation de six ans et
 si le requérant a droit à la contribution requise. Le cas échéant, il fixe le
 montant de celle-ci.
-2
 
-Cette décision est rendue selon la procédure fixée par le règlement général
-d'exécution de la loi sur la promotion de l'agriculture, du 17 décembre 199710),
-pour les décisions relatives aux contributions prévues par le droit fédéral.
+12)
 
-10)
-
-RSN 910.10
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+14)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+15)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+13)
 
 3
 
 461.13
+2
+
+Cette décision est rendue selon la procédure fixée par le règlement général
+d'exécution de la loi sur la promotion de l'agriculture, du 17 décembre 199716),
+pour les décisions relatives aux contributions prévues par le droit fédéral.
+
 Section 2: Contrôles
 Expertise de
 contrôle
 
-Art. 12 1Le SEA veille à ce que des expertises soient effectuées
+Art. 1217) 1Le SAGR veille à ce que des expertises soient effectuées
 régulièrement pour contrôler la qualité biologique des SCE bénéficiant de
 subventions.
 2
@@ -241,9 +254,9 @@ d'utilisation obligatoire de six ans.
 Réduction et refus
 des contributions
 
-Art. 13 S'il s'avère, à l'occasion de l'expertise de contrôle ou à tout autre
+Art. 1318) S'il s'avère, à l'occasion de l'expertise de contrôle ou à tout autre
 stade de la durée d'utilisation, que les contributions doivent être réduites ou
-refusées pour l'un ou plusieurs des motifs mentionnés par l'OQE, le SEA
+refusées pour l'un ou plusieurs des motifs mentionnés par l'OQE, le SAGR
 réexamine sa décision.
 
 Renouvellement
@@ -261,31 +274,47 @@ réseau
 a) présentation du
 projet
 
-b) tâches de
-l'OCCN
+Art. 1519) 1Le projet de réseau est présenté à la section nature, selon les
+modalités définies dans l'annexe 1.
 
-Art. 15 1Le projet de réseau est présenté à l'OCCN, selon les modalités
-définies dans l'annexe 1.
+b) tâches de la
+section nature
+
+Art. 1620) 1Conformément aux modalités fixées dans l'annexe 1, la section
+nature est chargé de:
+
 2
 
 Les partenaires qui participent à l'élaboration du réseau désignent un porteur
 de projet, qui les représente tout au long de la procédure d'approbation et de la
 mise en œuvre du réseau.
-Art. 16 1Conformément aux modalités fixées dans l'annexe 1, l'OCCN est
-chargé de:
+
 a) préaviser à l'intention du porteur de projet le périmètre et les objectifs
 provisoires du réseau proposés par celui-ci;
 b) consulter si nécessaire d'autres services de l'Etat pendant la procédure
 d'approbation;
 c) transmettre le projet définitif au Département de la gestion du territoire, avec
 son préavis.
-
 c) approbation
 
 Art. 17 Lorsqu'il correspond aux critères définis par le Conseil d'Etat, le projet
 de réseau est approuvé par le Département de la gestion du territoire, pour
 une durée d'utilisation de six ans.
+16)
 
+RSN 910.10
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+18)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+19)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+20)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+17)
+
+4
+
+461.13
 Versement des
 contributions
 a) demande
@@ -297,20 +326,18 @@ dûment remplies et signées.
 
 b) rapport annuel
 
-Art. 19 Dans les délais fixés à cet effet par l'OPDI, le porteur de projet remet
-chaque année à l'OCCN un rapport contenant la liste, la localisation et le type
-des surfaces qui ont fait l'objet d'une demande de contribution.
+Art. 1921) Dans les délais fixés à cet effet par l'OPDI, le porteur de projet
+remet chaque année à la section nature un rapport contenant la liste, la
+localisation et le type des surfaces qui ont fait l'objet d'une demande de
+contribution.
 
-4
-
-461.13
 c) décision
 
-Art. 20 Sur la base du rapport annuel contrôlé par l'OCCN, le SEA détermine
-si les requérants ont droit à la contribution requise et, le cas échéant, en fixe le
-montant, selon la procédure fixée par le règlement général d'exécution de la loi
-sur la promotion de l'agriculture pour les décisions relatives aux contributions
-prévues par le droit fédéral.
+Art. 2022) Sur la base du rapport annuel contrôlé par la section nature, le
+SAGR détermine si les requérants ont droit à la contribution requise et, le cas
+échéant, en fixe le montant, selon la procédure fixée par le règlement général
+d'exécution de la loi sur la promotion de l'agriculture pour les décisions
+relatives aux contributions prévues par le droit fédéral.
 
 Section 2: Contrôles
 Pendant la durée
@@ -318,50 +345,68 @@ d'utilisation
 obligatoire
 a) rapport
 
-Art. 21 Au plus tard trois ans après l'entrée en force de la décision
-d'approbation, le porteur de projet remet à l'OCCN un rapport intermédiaire
-décrivant le fonctionnement du réseau.
+Art. 2123) Au plus tard trois ans après l'entrée en force de la décision
+d'approbation, le porteur de projet remet à la section nature un rapport
+intermédiaire décrivant le fonctionnement du réseau.
 
 b) expertise
 
-Art. 22 S'il l'estime nécessaire au vu du rapport, l'OCCN peut charger un
-expert de contrôler le fonctionnement du réseau.
+Art. 2224) S'il l'estime nécessaire au vu du rapport, la section nature peut
+charger un expert de contrôler le fonctionnement du réseau.
 
 c) décision
 
-Art. 23 1S'il s'avère, à l'occasion du contrôle ou à tout autre stade de la durée
-d'utilisation, que les contributions doivent être réduites ou refusées pour l'un ou
-plusieurs des motifs mentionnés par l'OQE, le SEA réexamine sa décision.
+Art. 2325) 1S'il s'avère, à l'occasion du contrôle ou à tout autre stade de la
+durée d'utilisation, que les contributions doivent être réduites ou refusées pour
+l'un ou plusieurs des motifs mentionnés par l'OQE, le SAGR réexamine sa
+décision.
 2
 
-Le cas échéant, l'OCCN lui transmet le rapport intermédiaire, voire les
-résultats d'expertise, avec son préavis.
+Le cas échéant, la section nature lui transmet le rapport intermédiaire, voire
+les résultats d'expertise, avec son préavis.
 A l'issue de la
 durée d'utilisation
 obligatoire
 a) rapport
 
-Art. 24 1Au plus tard six mois avant la fin de la sixième année d'utilisation, le
-porteur de projet remet à l'OCCN un rapport final sur le fonctionnement du
-réseau.
+Art. 2426) 1Au plus tard six mois avant la fin de la sixième année d'utilisation,
+le porteur de projet remet à la section nature un rapport final sur le
+fonctionnement du réseau.
 2
 
 Le cas échéant, le rapport précise que les partenaires du réseau entendent
 conserver ce dernier pour une nouvelle période de six ans et propose
 d'éventuelles adaptations du projet.
-b) conservation du Art. 25
+b) conservation du Art. 2527)
 réseau
 
 1
 
-Si les partenaires demandent à conserver le réseau, le Département
-de la gestion du territoire statue sur leur requête.
-
+Si les partenaires demandent à conserver le réseau, le
+Département de la gestion du territoire statue sur leur requête.
 2
 
-Au préalable, l'OCCN peut charger un expert de contrôler le fonctionnement
-du réseau.
+Au préalable, la section nature peut charger un expert de contrôler le
+fonctionnement du réseau.
+21)
 
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+23)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+24)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+25)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+26)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+27)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+22)
+
+5
+
+461.13
 CHAPITRE 5
 Règles communes pour les expertises relatives à la qualité
 biologique et aux réseaux écologiques
@@ -373,20 +418,17 @@ contre-expertise.
 
 Experts
 
-Art. 27 1Les expertises et les contre-expertises sont effectuées par des
-professionnels qualifiés, désignés par l'OCCN.
+Art. 2728) 1Les expertises et les contre-expertises sont effectuées par des
+professionnels qualifiés, désignés par la section nature.
 2
 
-L'OCCN peut désigner en tant qu'experts les membres d'organisations
-présentant toutes garanties de compétence et d'indépendance.
+La section nature peut désigner en tant qu'experts les membres
+d'organisations présentant toutes garanties de compétence et d'indépendance.
 Déroulement des
 expertises
 
 Art. 28 1Les expertises et les contre-expertises ont lieu en présence de
 l'exploitant ou de son représentant.
-5
-
-461.13
 2
 
 Le requérant est tenu de fournir les renseignements et les pièces justificatives
@@ -426,8 +468,8 @@ leur coût total.
 b) réseaux
 écologiques
 
-Art. 32 1L'Etat peut également subventionner sous forme d'aide financière les
-coûts d'élaboration et de mise en place de réseaux servant de référence ou
+Art. 3229) 1L'Etat peut également subventionner sous forme d'aide financière
+les coûts d'élaboration et de mise en place de réseaux servant de référence ou
 comprenant des secteurs particulièrement sensibles du point de vue de la
 protection de la nature et du paysage.
 2
@@ -436,8 +478,18 @@ La subvention pourra couvrir la totalité du coût des opérations précitées.
 
 3
 
-La demande de subvention, accompagnée d'un devis, doit être adressée à
-l'OCCN.
+La demande de subvention, accompagnée d'un devis, doit être adressée à la
+section nature.
+
+28)
+29)
+
+6
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+461.13
 c) octroi des
 subventions
 
@@ -460,18 +512,15 @@ CHAPITRE 7
 Voies de droit
 Réclamation
 
-6
+Art. 3530) Les décisions du SAGR peuvent faire l’objet d’une réclamation
+auprès dudit service, conformément au règlement général d’exécution de la loi
+sur la promotion de l’agriculture.
 
-Art. 35 Les décisions du SEA peuvent faire l’objet d’une réclamation auprès
-dudit service, conformément au règlement général d’exécution de la loi sur la
-promotion de l’agriculture.
-
-461.13
 Recours
 
 Art. 36 Les décisions du Département de la gestion du territoire peuvent faire
 l’objet d’un recours auprès du Tribunal administratif, conformément à la loi sur
-la procédure et la juridiction administratives (LPJA), du 27 juin 197911).
+la procédure et la juridiction administratives (LPJA), du 27 juin 197931).
 
 Renvoi aux règles
 ordinaires
@@ -479,7 +528,7 @@ ordinaires
 Art. 37 Sous réserve des dispositions particulières du présent règlement, la
 procédure et les voies de droit sont régies par la LPJA et la loi sur
 l’organisation du Conseil d’Etat et de l’administration cantonale, du 22 mars
-198312).
+198332).
 
 CHAPITRE 8
 Disposition finale
@@ -496,10 +545,12 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-11)
-12)
+30)
 
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 RSN 152.130
+32)
 RSN 152.100
+31)
 
 7
