@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.101.2"
 title: "Arrêté concernant les crédits d'investissement octroyés par la Confédération en application de la loi fédérale sur les forêts"
 lang: "fr"
-version: "2000-04-26"
-source: "https://www.lexfind.ch/tolv/55652/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/55654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10486"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 concernant les crédits d'investissement
 octroyés par la Confédération en application
 de la loi fédérale sur les forêts
+
+Etat au
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 40 et 41 de la loi fédérale sur les forêts, du 4 octobre 19911);
@@ -48,15 +51,14 @@ Il n'existe cependant aucun droit direct à l'octroi de crédits d'investissemen
 Art. 3 Le Département de la gestion du territoire décide de l'octroi des crédits
 selon les principes énoncés aux articles 60 à 64 de l'ordonnance fédérale sur
 les forêts, du 30 novembre 19923). Il peut exiger des garanties.
-Art. 4 1Le service des forêts examine les requêtes et les transmet au
-Département de la gestion du territoire avec son préavis.
+Art. 44) 1Le service de la faune, des forêts et de la nature examine les
+requêtes et les transmet au Département de la gestion du territoire avec son
+préavis.
 2
 
 Il assure le suivi des crédits de la Confédération conformément aux directives
 de la Direction fédérale des forêts et prépare les contrats avec les bénéficiaires
 en fixant les garanties à fournir.
-Art. 5 Au cas où les crédits fédéraux ne permettent pas de satisfaire toutes
-les demandes, la préférence est donnée aux investissements qui produisent
 
 FO 2000 No 33
 1)
@@ -65,10 +67,14 @@ RS 921.0
 RS 921.01
 3)
 RS 921.01
+4)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
 921.101.2
+Art. 5 Au cas où les crédits fédéraux ne permettent pas de satisfaire toutes
+les demandes, la préférence est donnée aux investissements qui produisent
 une amélioration importante et durable dans les structures forestières d'une
 région.
 Art. 6 Le Département de la gestion du territoire est chargé de l'exécution du
