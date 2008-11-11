@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "705.10"
 title: "Règlement d'exécution de la loi sur l'extraction de matériaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58518/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/58519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11064"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur l'extraction de matériaux (RELEM)
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'extraction de matériaux (LEM), du 31 janvier 19911);
@@ -38,8 +38,8 @@ d'exécution du département.
 
 Il collabore avec les autres services concernés de l'administration cantonale,
 en particulier le service de la protection de l'environnement, le service de
-l'inspection et de la santé au travail, le service de l'économie agricole et le
-service des forêts.
+l'inspection et de la santé au travail, le service de l'agriculture et le service de
+la faune, des forêts et de la nature.
 Plans d'extraction
 cantonaux
 a) mise à
@@ -81,7 +81,7 @@ RLN XVI 19
 1)
 RSN 705.0
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
