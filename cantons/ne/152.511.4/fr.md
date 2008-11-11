@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/54132/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/54133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif aux obligations attachées à certaines fonctions
 de l'administration cantonale
 
 Etat au
-er
-1 juillet 2004
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -242,7 +241,7 @@ pénibles
 
 Uniforme
 
-Autorites cantonales
+AUTORITES CANTONALES
 Chancellerie
 Chancelier
 Secrétaire général
@@ -284,8 +283,8 @@ Pharmacien cantonal
 
 4
 
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1er janvier 2003 et A du 28
-juin 2004 (FO 2004 N° 50)
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1er janvier 2003, A du 28 juin
+2004 (FO 2004 N° 50) et A du 12 novembre 2008 (FO 2008 N° 52)
 
 152.511.4
 Exigence
@@ -507,7 +506,8 @@ cadastrales
 Géomètre cantonal
 Géomètre cantonal adjoint
 
-Service des forêts
+Service de la faune, des
+forêts et de la nature
 Ingénieur forestier cantonal
 Ingénieur forestier
 Conservateur de la nature
@@ -518,6 +518,8 @@ Forestiers de cantonnement
 Chef d'équipe
 Forestier-bûcheron
 Bûcheron
+Inspecteur cantonal de la faune
+Garde-faune
 
 7
 
@@ -542,10 +544,8 @@ travail
 Certificat
 médical
 
-Service de la pêche et de la
-chasse
-Inspecteur et chef du service
-Garde-faune
+Professions
+pénibles
 
 DEPARTEMENT DE L'ECONOMIE PUBLIQUE
 Secrétariat général
@@ -588,7 +588,8 @@ Directeur
 Office de l'assuranceinvalidité
 Directeur
 
-Département de l'instruction publique et des affaires culturelles
+DEPARTEMENT DE L'INSTRUCTION PUBLIQUE ET DES AFFAIRES
+CULTURELLES
 Secrétariat général
 Secrétaire général
 
@@ -599,9 +600,6 @@ Inspecteur à l'inspection des
 écoles
 
 8
-
-Professions
-pénibles
 
 Uniforme
 
