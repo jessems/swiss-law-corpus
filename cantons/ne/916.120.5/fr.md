@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.5"
 title: "Arrêté sur l'organisation et le fonctionnement d'une commission d'experts en matière de cadastre viticole"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53125/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/53127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9992"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'organisation et le fonctionnement d'une
 commission d'experts en matière de cadastre viticole
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
@@ -93,12 +93,12 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 916.120.5
 2. Décisions
 
-Art. 5 1Les décisions de la commission ne peuvent se fonder que sur des
+Art. 53) 1Les décisions de la commission ne peuvent se fonder que sur des
 critères techniques, à l'exclusion de toute considération économique.
 2
 
-Les préavis du service de l'aménagement du territoire et de l'office de la
-conservation de la nature sont requis d'office.
+Les préavis du service de l'aménagement du territoire et du service de la
+faune, des forêts et de la nature sont requis d'office.
 3
 
 Les délibérations sont dirigées par le président.
@@ -117,7 +117,7 @@ Le président ne vote pas, mais il départage en cas d'égalité.
 
 Recours
 
-Art. 63) 1Les décisions prises par la commission en vertu du présent
+Art. 64) 1Les décisions prises par la commission en vertu du présent
 règlement peuvent faire l'objet d'un recours auprès du Département de
 l'économie, puis du Tribunal administratif. La loi sur la procédure et la
 juridiction administratives est applicable.
@@ -127,7 +127,7 @@ Le département saisi du recours peut faire procéder à une expertise par des
 experts choisis à l'extérieur du canton.
 Application
 
-Art. 74) Le Département de l'économie est chargé du présent arrêté.
+Art. 75) Le Département de l'économie est chargé du présent arrêté.
 
 Entrée en vigueur
 et publication
@@ -145,8 +145,10 @@ neuchâteloise.
 
 3)
 4)
+5)
 
 2
 
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
