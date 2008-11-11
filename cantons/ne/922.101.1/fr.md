@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101.1"
 title: "Règlement de chasse"
 lang: "fr"
-version: "1998-04-01"
-source: "https://www.lexfind.ch/tolv/59382/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/59383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11239"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ novembre
 1996
 
 Règlement
-de chasse
+de chasse (RCh)
 
-Etat en
-avril 1998
+Etat au
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la faune sauvage, du 7 février 19951), et son règlement
@@ -40,13 +40,8 @@ Autorité
 compétente et
 voies de droit
 
-Art. 2
-pour:
-
-1
-
-Le service de la faune (ci-après: le service) est l'autorité compétente
-
+Art. 23) 1Le service de la faune, des forêts et de la nature, par sa section
+faune (ci-après: le service), est l’autorité compétente pour:
 a) délivrer le permis;
 b) accorder l'autorisation et la renouveler;
 c) retirer le permis;
@@ -78,12 +73,13 @@ fédération), selon les directives du service.
 
 La fédération peut exiger des candidats le paiement d'une contribution aux
 frais de la formation qu'ils reçoivent.
-
 FO 1996 No 91
 1)
 RSN 922.10
 2)
 RSN 922.101
+3)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
@@ -208,7 +204,7 @@ annuelle de
 chasse
 a) demande
 
-Art. 123) 1La demande d'autorisation est adressée au service, jusqu'au 1er
+Art. 124) 1La demande d'autorisation est adressée au service, jusqu'au 1er
 mai, sur formule officielle dûment remplie et signée.
 2
 
@@ -265,7 +261,7 @@ fédéral, les réserves naturelles du canton et les autres lieux mentionnés à
 l'article 43 de la loi sur la faune sauvage ou dans l'arrêté annuel, tout acte
 visant la chasse tel que la recherche, le rabattage, la levée, la poursuite ou le
 tir du gibier ou des animaux protégés, avec ou sans chiens.
-3)
+4)
 
 Teneur selon A du 22 avril 1998 (FO 1998 N° 32)
 
@@ -293,7 +289,7 @@ par son détenteur ou la personne à laquelle il a été confié.
 3
 
 Les dispositions particulières de l'arrêté fixant le statut des réserves naturelles
-neuchâteloises de la faune et de la flore, du 21 décembre 19764), sont en outre
+neuchâteloises de la faune et de la flore, du 21 décembre 19765), sont en outre
 réservées.
 c) dispositions
 particulières
@@ -355,7 +351,7 @@ canton doit correspondre au standard suisse de la race.
 
 La chasse au gibier à plume et au gibier d'eau ne peut être pratiquée avec
 d'autres chiens que des chiens d'arrêt ou de rapport.
-4)
+5)
 
 4
 
