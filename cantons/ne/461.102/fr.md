@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.102"
 title: "Arrêté concernant la protection des escargots"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53957/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/53958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10147"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant la protection des escargots
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la protection de la faune et de la flore, du 24 février
@@ -112,9 +112,10 @@ Il est doublé pour les personnes qui n'ont pas leur domicile civil dans le
 canton au moment où la demande de permis est présentée.
 e) retrait
 
-Art. 54) 1Le permis est immédiatement retiré par le service de la faune
-lorsqu'un fait excluant son octroi se produit ou parvient après coup à la
-connaissance des services chargés de l'application du présent arrêté.
+Art. 54) 1Le permis est immédiatement retiré par le service de la faune, des
+forêts et de la nature (ci-après: le service), lorsqu’un fait excluant son octroi se
+produit ou parvient après-coup à la connaissance des personnes chargées de
+son exécution, au sens de l’article 10, alinéa 1, du présent arrêté.
 2
 
 Il peut être retiré aux personnes qui sont l'objet d'une poursuite pénale pour
@@ -163,31 +164,28 @@ Art. 95) Dans un but scientifique ou pour les besoins de l'enseignement, le
 Département de la gestion du territoire peut déroger aux dispositions du
 présent arrêté.
 
-3. Exécution
-
-Art. 106) 1Les agents des polices cantonale et communales, les
-fonctionnaires du service de la faune, les gardes-chasse auxiliaires, les
-gardes-pêche auxiliaires, les gardes des réserves naturelles de faune ou de
 3)
 4)
 5)
-6)
 
 2
 
 Teneur selon A du 7 mars 1983 (RLN IX 222) et A du 15 mars 1985 (RLN XI 15)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 461.102
-flore et le personnel forestier sont chargés de veiller à l'application du présent
-arrêté.
+3. Exécution
+
+Art. 106) 1Les agents de la police neuchâteloise, les chefs des sections du
+service, les gardes-faune permanents et auxiliaires, les collaborateurs
+scientifiques du service, ainsi que les ingénieurs forestiers d'arrondissement et
+les forestiers de cantonnement sont chargés de l’application du présent arrêté.
 2
 
 Ils sont tenus de prendre toutes mesures utiles pour établir les faits
 constitutifs d'un délit, identifier les délinquants et les dénoncer par la voie de
-service au département de Police et au ministère public.
+service au Département de la gestion du territoire et au ministère public.
 3
 
 Ils ont notamment le droit en tout temps et à toute heure:
@@ -201,9 +199,9 @@ infraction aux dispositions du présent arrêté.
 4
 
 Le matériel et les véhicules séquestrés en vertu du présent article, lettre c, ne
-sont restitués qu'après le versement des sûretés fixées par le département de
-Police en garantie de l'exécution du futur jugement, à défaut après l'exécution
-de la peine prononcée par le juge.
+sont restitués qu'après le versement des sûretés fixées par le Département de
+la gestion du territoire en garantie de l'exécution du futur jugement, à défaut
+après l'exécution de la peine prononcée par le juge.
 4. Dispositions
 pénales
 
@@ -215,9 +213,11 @@ l'application du présent arrêté, qui entre immédiatement en vigueur, sera
 publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+6)
 7)
 8)
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 RSN 453.10
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
