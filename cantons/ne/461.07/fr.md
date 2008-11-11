@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.07"
 title: "Arrêté concernant l'utilisation en forêt de produits de traitement des plantes et d'engrais et l'octroi du permis \"forêt\""
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61855/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/61856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11689"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ février
 1993
 
 Arrêté
-concernant l'utilisation en forêt de produits de
-traitement des plantes et d'engrais et l'octroi
-du permis "forêt"
+concernant l'utilisation en forêt de produits de traitement
+des plantes et d'engrais et l'octroi du permis "forêt"
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19831);
@@ -37,11 +36,11 @@ décide:
 
 Compétences
 
-Article premier Les services responsables de l'application en forêt de
+Article premier6) Les services responsables de l'application en forêt de
 l'ordonnance sur les substances dangereuses pour l'environnement, du 9 juin
 1986, sont les suivants:
 – le service cantonal de la protection de l'environnement (SCPE);
-– le service cantonal des forêts (SCF).
+– le service de la faune, des forêts et de la nature (SFFN).
 
 Principe
 d'utilisation
@@ -50,9 +49,10 @@ Le SCPE
 
 – délivre les permis "forêt";
 – délimite les zones de protection des eaux souterraines;
-– fournit au SCF toutes indications utiles au sujet de ces zones.
+– fournit au SFFN toutes indications utiles au sujet de ces
+zones.
 
-Le SCF
+Le SFFN
 
 – veille à l'application des articles 4a, 4b et 4c de l'ordonnance
 sur la protection des forêts;
@@ -76,6 +76,8 @@ RS 921.01
 RS 814.013.52
 5)
 RLN XIII 214; abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+6)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
@@ -85,63 +87,78 @@ pâturages boisés.
 Traitement des
 bois
 
-Art. 3 Sous réserve des restrictions légales, l'autorisation de traitement des
-bois abattus est accordée par l'inspecteur forestier d'arrondissement
-compétent sur la base d'une demande d'autorisation présentée par le garde
-forestier, chef de cantonnement, pour les forêts publiques, et par le propriétaire
-ou son représentant pour les forêts privées.
+Art. 37) Sous réserve des restrictions légales, l'autorisation de traitement des
+bois abattus est accordée par l'ingénieur forestier d'arrondissement compétent
+sur la base d'une demande d'autorisation présentée par le garde forestier, chef
+de cantonnement, pour les forêts publiques, et par le propriétaire ou son
+représentant pour les forêts privées.
 
 Cicatrisants,
 phéromones et
 substances
 répulsives
 
-Art. 4 Sous réserve des restrictions légales, l'utilisation en forêt de
+Art. 48) Sous réserve des restrictions légales, l'utilisation en forêt de
 cicatrisants, de phéromones et de substances répulsives contre le gibier fait
-l'objet d'une autorisation globale délivrée par l'inspecteur forestier
+l'objet d'une autorisation globale délivrée par l'ingénieur forestier
 d'arrondissement compétent.
 
 Décision
 
-Art. 5 L'inspecteur d'arrondissement fonde sa décision sur les indications
+Art. 59) L'ingénieur d'arrondissement fonde sa décision sur les indications
 relatives à la protection des eaux fournies par le service cantonal de la
 protection de l'environnement, puis au fur et à mesure de leur disponibilité, sur
 les documents officiels concernant la protection des eaux. Il fonde également
-sa décision sur les directives du service cantonal des forêts.
+sa décision sur les directives du service de la faune, des forêts et de la nature.
 
 Autres substances
 
-Art. 6 L'utilisation en forêt ou en pépinière d'engrais ou de produits pour le
+Art. 610) L'utilisation en forêt ou en pépinière d'engrais ou de produits pour le
 traitement des plantes autres que ceux servant au traitement des bois abattus
 et autres que les cicatrisants, phéromones et substances répulsives contre le
 gibier est interdite. Elle peut toutefois, dans les cas fixés dans l'ordonnance sur
 les forêts, faire l'objet d'une autorisation exceptionnelle délivrée par le service
-cantonal des forêts. L'utilisation des rodenticides est soumise à une
-autorisation délivrée par le service cantonal de la protection de
+de la faune, des forêts et de la nature. L'utilisation des rodenticides est
+soumise à une autorisation délivrée par le service cantonal de la protection de
 l'environnement.
 
 Collège d'experts
 
 Art. 7 Le collège des experts à l'examen en vue de l'obtention du permis
 "forêt" est désigné au début de chaque période administrative par le
-département de l'Agriculture.
+département de l'Agriculture11).
 
 Cours
 
-Art. 8 D'entente avec le service de la protection de l'environnement, le
-service cantonal des forêts désigne un groupe de travail chargé des cours de
-préparation à l'examen.
+Art. 812) D'entente avec le service de la protection de l'environnement, le
+service de la faune, des forêts et de la nature désigne un groupe de travail
+chargé des cours de préparation à l'examen.
 
 Dispositions
 finales
 
 Art. 9 Il est perçu un émolument de 100 francs pour le cours, l'examen et le
 permis.
-Art. 10 1Les départements des Travaux publics et de l'Agriculture sont
+Art. 10 1(Les départements des Travaux publics et de l'Agriculture)13) sont
 chargés de l'application du présent arrêté qui entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+7)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+9)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+10)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+11)
+Actuellement le Département de la gestion du territoire
+12)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+13)
+Actuellement le Département de la gestion du territoire
+8)
 
 2
