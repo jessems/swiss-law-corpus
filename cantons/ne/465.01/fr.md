@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "465.01"
 title: "Règlement d'application de la loi sur la protection des animaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59952/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/59954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11352"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'application
 de la loi sur la protection des animaux
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des animaux, du 9 mars 19781) (LPA);
@@ -202,9 +202,9 @@ chasse
 
 Art. 126) Les exercices ou manifestations au cours desquels les chiens de
 chasse sont testés ou entraînés au terrier doivent être annoncés au service de
-la faune par les organisateurs, 10 jours à l'avance. Le chef de ce service peut
-les interdire si les conditions ne sont pas satisfaisantes au point de vue de la
-protection des animaux.
+la faune, des forêts et de la nature par les organisateurs, 20 jours à l’avance.
+Le chef de ce service peut les interdire si les conditions ne sont pas
+satisfaisantes au point de vue de la protection des animaux.
 
 Registre de
 contrôle
@@ -250,7 +250,7 @@ surveillance des expériences sur animaux vivants.
 6)
 7)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 13 novembre 1991 (RLN XVI 64) et A du 24 mai 2006 (FO 2006 N° 39)
 
 3
