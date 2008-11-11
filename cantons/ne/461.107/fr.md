@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.107"
 title: "Arrêté sur les opérations mécaniques lourdes dans les milieux naturels"
 lang: "fr"
-version: "2005-04-13"
-source: "https://www.lexfind.ch/tolv/61641/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/61643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11649"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ avril
 Arrêté
 sur les opérations mécaniques lourdes
 dans les milieux naturels
+
+Etat au
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature (LPN), du 1er juillet 19661);
@@ -98,12 +101,13 @@ construire et d'autorisation exceptionnelle de défrichement, demeure réservée
 Procédure et
 coordination
 
-Art. 6 1Les demandes d'autorisation et de dérogation doivent être motivées et
-adressées à l'office de la conservation de la nature, qui est désigné comme
-organe de coordination.
+Art. 66) 1Les demandes d'autorisation et de dérogation doivent être motivées
+et adressées à la section nature du service de la faune, des forêts et de la
+nature (ci-après: la section nature), qui est désignée comme organe de
+coordination.
 2
 
-Ledit office est notamment chargé de:
+La section nature est notamment chargée de:
 
 a) renseigner les requérants sur la procédure à suivre;
 b) informer les communes;
@@ -127,4 +131,8 @@ immédiatement en vigueur.
 L'arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
+6)
+
 2
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52
