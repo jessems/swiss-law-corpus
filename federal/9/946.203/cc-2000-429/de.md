@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2008-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20081025/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20081025-de-pdf-a.pdf"
+version: "2008-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20081112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20081112-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 25. Oktober 2008)
+vom 2. Oktober 2000 (Stand am 12. November 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -27,7 +27,7 @@ Verbot der Lieferung von Rüstungsgütern und verwandtem Material
 1 Die Lieferung, der Verkauf und die Vermittlung von Rüstungsgütern jeder Art,
 
 einschliesslich Waffen und Munition, Militärfahrzeuge und -ausrüstung, paramilitärische Ausrüstung sowie Zubehör und Ersatzteile dafür, an die in Anhang 2 erwähnten natürlichen und juristischen Personen, Gruppen und Organisationen ist verboten.5
-2 ...6
+2 …6
 3 Die Gewährung, der Verkauf und die Vermittlung von technischer Beratung, Hilfe
 
 oder Ausbildung im Zusammenhang mit militärischen Tätigkeiten an die in Anhang 2 erwähnten natürlichen und juristischen Personen, Gruppen und Organisationen sind verboten.7
@@ -291,10 +291,11 @@ Die originalsprachliche Schreibung gewisser Namen ist unter folgender Internetad
 
 Fassung gemäss Ziff. I der V des EVD vom 25. April 2008 (AS 2008 1927). Siehe auch
 die Änd. vom 8. Mai 2008 (AS 2008 2161), vom 23. Juni 2008 (AS 2008 3181), vom 27.
-Aug. 2008 (AS 2008 4091), vom 14. Okt. 2008 (AS 2008 4729) und vom 22. Okt. 2008,
-in Kraft seit 25. Okt. 2008 (AS 2008 4895). Der aktualisierte Anhang 2 wird alle sechs
-Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Task Force Sanktionen, Effingerstrasse 27, 3003 Bern erhältlich. Anhang
-2 und seine Änderungen sind auch unter folgender Internetadresse abrufbar:
+Aug. 2008 (AS 2008 4091), vom 14. Okt. 2008 (AS 2008 4729), vom 22. Okt. 2008
+(AS 2008 4895), vom 5. Nov. 2008 (AS 2008 5199) und vom 6. Nov. 2008, in Kraft seit
+12. Nov. 2008 (AS 2008 5203). Der aktualisierte Anhang 2 wird alle sechs Monate in der
+AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO),
+Task Force Sanktionen, Effingerstrasse 27, 3003 Bern erhältlich. Anhang 2 und seine Änderungen sind auch unter folgender Internetadresse abrufbar:
 http://www.seco.admin.ch/themen/00513/00620/00622/00623/index.html?lang=de
 Verbindlich ist die gedruckte Fassung.
 
