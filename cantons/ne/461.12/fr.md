@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.12"
 title: "Arrêté fixant le statut des réserves naturelles neuchâteloises de la faune et de la flore"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59665/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/59667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11294"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ décembre
 1976
 
 Arrêté
-fixant le statut des réserves naturelles
-neuchâteloises de la faune et de la flore
+fixant le statut des réserves naturelles neuchâteloises
+de la faune et de la flore
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la chasse et la protection des oiseaux, du 10 juin 19251);
@@ -119,14 +119,14 @@ d'Etat.
 
 Les réserves naturelles sont placées sous la surveillance du Conseil
 
-Teneur selon A du 28 juin 1993 (FO 1993 No 50), R du 21 décembre 1994 (FO 1994 No 100)
-et A du 24 mai 2006 (FO 2006 N°39)
+Teneur selon R du 21 décembre 1994 (FO 1994 No 100), A du 24 mai 2006 (FO 2006 N°39)
+et A du 12 novembre 2008 (FO 2008 No 52)
 
 461.12
 2
 
-Elles sont gérées par l'office de la conservation de la nature en collaboration
-avec le service des forêts et le service de la faune.
+Elles sont gérées par le service de la faune, des forêts et de la nature.
+
 Art. 9
 
 1
@@ -184,6 +184,7 @@ prenant les précautions nécessaires pour éviter de déranger la faune:
 a) la marche, le ski, la nage et le cyclisme10);
 b) l'équitation, sauf dans la réserve du Bois des Lattes et dans celle du Parc
 sauvage de la Vieille Thielle;
+
 7)
 
 Introduit par R du 6 juillet 1979 (RLN VII 400)
