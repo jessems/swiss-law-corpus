@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "727.1"
 title: "Arrêté concernant les concessions sur les grèves des lacs et cours d'eau faisant partie du domaine de l'Etat"
 lang: "fr"
-version: "2002-11-13"
-source: "https://www.lexfind.ch/tolv/60967/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/60968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11537"
 format: "pdf"
 ---
@@ -15,9 +15,11 @@ novembre
 2002
 
 Arrêté
-concernant les concessions
-sur les grèves des lacs et cours d'eau
-faisant partie du domaine de l'Etat
+concernant les concessions sur les grèves des lacs
+et cours d'eau faisant partie du domaine de l'Etat
+
+Etat au
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les eaux, du 24 mars 19531);
@@ -28,20 +30,26 @@ arrête:
 
 Principe
 
-Article premier 1Le Département de la gestion du territoire (ci-après: le
+Article premier3) 1Le Département de la gestion du territoire (ci-après: le
 département) peut concéder à des particuliers ou à des corporations de droit
 public, aux conditions prévues par le présent arrêté, le droit d'occuper une ou
 plusieurs parcelles sur les grèves des lacs et cours d'eau faisant partie du
 domaine de l'Etat.
 2
 
+Le service de la faune, des forêts et de la nature (ci-après: le service) est
+habilité à renouveler les concessions existantes, pour autant que les conditions
+d'occupation du domaine public ne subissent aucune modification par rapport à
+l'acte de concession initial.
+3
+
 Les conditions d'installation et d'exploitation des ports, de débarcadères et
 des bains publics restent fixées par le Conseil d'Etat et sont soustraites à
 l'application du présent arrêté.
 Objet
 
-Art. 2 Les lieux sur lesquels porte la concession font l'objet d'un relevé par
-les soins de l'office de la conservation de la nature (ci-après: l'office).
+Art. 24) Les lieux sur lesquels porte la concession font l'objet d'un relevé par
+les soins du service.
 
 Contenu
 
@@ -63,26 +71,29 @@ modification
 Art. 5 1Tout acte portant octroi ou transfert d'une concession donne lieu à la
 perception d'une taxe unique égale au montant de la redevance annuelle
 perçue en application des articles 6 et 7.
-2
-
-En cas de modification d'un acte de concession, sans transfert, la taxe est
-fixée entre 60 et 150 francs.
-
 FO 2002 No 87
 1)
 RSN 731.101
 2)
 RSN 727.0
+3)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+4)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
 727.1
+2
+
+En cas de modification d'un acte de concession, sans transfert, la taxe est
+fixée entre 60 et 150 francs.
 Redevance
 annuelle:
 a) En général
 
-Art. 6 1La redevance annuelle à payer par le concessionnaire est fixée comme
-suit:
+Art. 6 1La redevance annuelle à payer par le concessionnaire est fixée
+comme suit:
 a) Fr.
 
 4,20 le mètre carré de surface aménagée, cultivée ou clôturée;
@@ -98,8 +109,8 @@ construction massive;
 
 d) Fr.
 
-8,40 le mètre carré pour un ponton ou un ouvrage de même
-genre, de construction en bois ou en métal, non massive;
+8,40 le mètre carré pour un ponton ou un ouvrage de même genre,
+de construction en bois ou en métal, non massive;
 
 e) Fr.
 
@@ -114,8 +125,8 @@ d'égout, de gaz, d'électricité ou autre;
 g) Fr.
 
 1.— le mètre carré de l'ensemble de la surface occupée par une
-exploitation de pêcheur professionnel (barque, port,
-étendage, etc.);
+exploitation de pêcheur professionnel (barque, port, étendage,
+etc.);
 
 h) Fr.
 
@@ -171,21 +182,21 @@ Les fractions de mètre carré ou linéaire comptent pour une unité.
 
 d) Exonération
 
+2
+
 Art. 9 L'installation d'une simple planche mobile en bois, destinée à faciliter
 l'accès à un bateau, n'est pas considérée comme constitution d'une jetée, d'un
 môle, d'une digue ou d'un ponton, au sens du présent arrêté.
 
+727.1
 e) Emprise illicite
 
-Art. 10 Toute emprise constituée sans droit sur le domaine de l'Etat, en
+Art. 105) Toute emprise constituée sans droit sur le domaine de l'Etat, en
 dehors de la surface concédée, donne lieu à la perception d'une redevance
 supplémentaire de 10 francs par mètre carré et par année, sans préjudice du
-droit, pour l'office, d'exiger la suppression de l'emprise illicite ou, pour le
+droit, pour le service, d'exiger la suppression de l'emprise illicite ou, pour le
 département, de mettre fin à la concession.
 
-2
-
-727.1
 Participation au
 gain
 
@@ -195,8 +206,8 @@ fixée de cas en cas.
 
 Interdictions
 
-Art. 12 1Le concessionnaire ne peut, sans l'autorisation de l'office, procéder à
-une modification quelconque des lieux.
+Art. 126) 1Le concessionnaire ne peut, sans l'autorisation du service, procéder
+à une modification quelconque des lieux.
 2
 
 Il ne doit en aucun cas entraver la circulation du public sur les grèves.
@@ -204,7 +215,7 @@ Il ne doit en aucun cas entraver la circulation du public sur les grèves.
 Remise en état
 des lieux
 
-Art. 13 A la fin de la concession et sauf accord contraire de l'office, les lieux
+Art. 137) A la fin de la concession et sauf accord contraire du service, les lieux
 doivent être rétablis dans leur état primitif, aux frais du concessionnaire.
 
 Disposition
@@ -220,16 +231,16 @@ La taxe prévue à l'article 5 ne sera pas perçue à cette occasion.
 
 Exécution
 
-Art. 15 1Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté.
+Art. 158) 1Le Département de la gestion du territoire est chargé de
+l'application du présent arrêté.
 2
 
-L'office est l'organe d'exécution du département.
+Le service est l'organe d'exécution du département.
 
 Abrogation
 
 Art. 16 L'arrêté concernant les concessions sur les grèves des lacs et cours
-d'eau faisant partie du domaine de l'Etat, du 22 décembre 19933), est abrogé.
+d'eau faisant partie du domaine de l'Etat, du 22 décembre 19939), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -245,8 +256,16 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+5)
+6)
+7)
+8)
+9)
 
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 FO 1993 N° 101
 
 3
