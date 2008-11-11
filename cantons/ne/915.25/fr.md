@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "915.25"
 title: "Règlement organique de l'Ecole cantonale des métiers de la terre et de la nature"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54982/fr"
+version: "2008-11-12"
+source: "https://www.lexfind.ch/tolv/54983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10342"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ organique de l'Ecole cantonale
 des métiers de la terre et de la nature
 
 Etat au
-24 mai 2006
+12 novembre 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -66,7 +66,7 @@ RS 412.10
 2)
 RS 910.1
 3)
-RSN 414.10
+Actuellement L du 22 février 2005 (RSN 414.10)
 4)
 RS 412.191.1
 
@@ -187,7 +187,7 @@ le directeur général du CPLN;
 le chef du service de la formation professionnelle;
 le chef du service de l'économie agricole;
 le chef du service de la viticulture;
-un représentant du service cantonal des forêts;
+un représentant du service de la faune, des forêts et de la nature;
 un représentant du corps enseignant;
 un représentant des élèves.
 
@@ -230,7 +230,7 @@ soumise à l'approbation du département.
 5)
 6)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
