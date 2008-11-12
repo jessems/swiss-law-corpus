@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Regolamento sanitario internazionale (2005) del 23 maggio 2005 (con allegati)"
 lang: "it"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20070715-it-pdf-a.pdf"
+version: "2008-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20081113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20081113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -371,7 +371,8 @@ Parte;
 di più di uno Stato, o un viaggio tra punti di ingresso nel territorio o nei territori di uno stesso Stato se il mezzo di trasporto ha contatti con il territorio di
 qualsiasi altro Stato durante il viaggio, ma solo relativamente a tali contatti,
 (b) nel caso di un viaggiatore, un viaggio che implichi l’ingresso nel territorio
-di uno Stato diverso dal territorio dello Stato in cui il viaggiatore inizia il viaggio.
+di uno Stato diverso dal territorio dello Stato in cui il viaggiatore inizia il
+viaggio.
 2. Se non diversamente specificato o determinato dal contesto, i riferimenti al
 presente Regolamento includono i relativi allegati.
 Art. 2
@@ -2467,6 +2468,8 @@ all’OMS in base all’articolo 6 del Regolamento sanitario internazionale.
 
 Allegato 3
 
+0.818.103
+
 53
 
 Cucina di bordo
@@ -2536,6 +2539,8 @@ ispezione
 
 Commenti relativi alle
 condizioni riscontrate
+
+0.818.103
 
 Le misure di controllo indicate sono state adottate alla data
 sottoindicata.
@@ -2616,6 +2621,10 @@ Reg. sanitario internazionale (2005)
 Commenti relativi alle
 condizioni riscontrate
 
+0.818.103
+
+0.818.103
+
 Lotta contro le malattie
 
 Allegato 4
@@ -2661,6 +2670,7 @@ persona responsabile del mezzo di trasporto, o ai rispettivi rappresentanti.
 
 Reg. sanitario internazionale (2005)
 
+0.818.103
 Allegato 5
 
 Misure specifiche per malattie a trasmissione vettoriale
@@ -2700,6 +2710,8 @@ malattia a trasmissione vettoriale; o
 potrebbero ancora trasmettere la malattia.
 57
 
+0.818.103
+
 Lotta contro le malattie
 
 7. Uno Stato Parte non dovrebbe proibire l’atterraggio di un aeromobile o l’attracco
@@ -2716,6 +2728,7 @@ vettori di suddetta malattia sono presenti nel suo territorio.
 
 Reg. sanitario internazionale (2005)
 
+0.818.103
 Allegato 6
 
 Vaccinazione, profilassi e certificati relativi
@@ -2749,6 +2762,8 @@ modulo illustrato nel presente allegato se:
 
 59
 
+0.818.103
+
 Lotta contro le malattie
 
 (a) contiene sostanzialmente le stesse informazioni mediche richieste da tale
@@ -2756,6 +2771,12 @@ modulo; e
 (b) contiene una dichiarazione in inglese o francese e, se necessario, in un’altra
 lingua in aggiunta all’inglese o al francese, riportante la natura e la data del
 vaccino o della profilassi in conformità al presente paragrafo.
+
+60
+
+0.818.103
+
+Reg. sanitario internazionale (2005)
 
 Modello di certificato internazionale di vaccinazione o di profilassi
 Il presente per certificare che [nome] …………………………………………, data
@@ -2800,11 +2821,9 @@ La validità del presente certificato deve protrarsi fino alla data indicata per
 inglese o in francese. Il certificato può essere completato anche in un’altra lingua
 sullo stesso documento in aggiunta all’inglese o al francese.
 
-60
-
-Reg. sanitario internazionale (2005)
-
 61
+
+0.818.103
 
 Lotta contro le malattie
 
@@ -2847,6 +2866,8 @@ tale punto di ingresso deve essere in possesso di un certificato valido di vacci
 
 Reg. sanitario internazionale (2005)
 
+0.818.103
+
 (h) Uno Stato Parte nel cui territorio siano presenti vettori della febbre gialla
 può richiedere che un viaggiatore di ritorno da un’area in cui l’Organizzazione abbia determinato un rischio di trasmissione di febbre gialla incapace
 di produrre un certificato di vaccinazione contro la febbre gialla valido sia
@@ -2864,6 +2885,8 @@ essere loro richiesto di comunicare all’autorità competente eventuali stati
 febbrili o altri sintomi e di essere posti sotto osservazione.
 
 63
+
+0.818.103
 
 Lotta contro le malattie
 
@@ -2918,6 +2941,8 @@ Numero dei passeggeri a bordo ………………….............................
 
 Reg. sanitario internazionale (2005)
 
+0.818.103
+
 Quesiti di carattere sanitario
 1) Sono morte persone a bordo durante il viaggio per motivi diversi dal verificarsi
 di un incidente? Sì …………………… No …………………… Se sì, spiegare
@@ -2956,6 +2981,8 @@ come ragione per sospettare l’esistenza di una malattia di natura infettiva:
 (iv) convulsioni ricorrenti.
 
 65
+
+0.818.103
 
 Lotta contro le malattie
 
@@ -3011,6 +3038,8 @@ al paziente
 
 Commenti
 
+0.818.103
+
 Indicare: (1) se la persona è guarita, è ancora ammalata o è morta; e (2) se la persona è ancora a bordo, è stata evacuata (incluso il nome del porto o aeroporto), o è stata sepolta in mare.
 
 Classe e
@@ -3020,49 +3049,43 @@ Allegato al modello di dichiarazione marittima di sanità
 
 Reg. sanitario internazionale (2005)
 
+0.818.103
+
 Lotta contro le malattie
 
-Allegato 98
+Allegato 9
 
 Il presente documento è parte della Dichiarazione generale di
-aeromobile, promulgata dall’Organizzazione dell’aviazione civile
-internazionale
-Parte sanitaria della Dichiarazione generale di aeromobile9
+aeromobile, promulgata dall’Organizzazione internazionale
+dell’aviazione civile∗
+Parte sanitaria della Dichiarazione generale di aeromobile
 Dichiarazione di sanità
-Nominativo e numero di posto o funzione delle persone a bordo che soffrono di
-malattie non imputabili al mal d’aria o a incidenti, o che potrebbero essere affette da
-una malattia trasmissibile (la presenza di febbre [temperatura di 38 °C/100 °F o più
-elevata] associata ad uno o più segni o sintomi – come: evidente stato di malessere,
-tosse persistente, difficoltà respiratorie, diarrea persistente, vomito persistente,
-eruzioni cutanee, ecchimosi o sanguinamenti in assenza di traumi pregressi e stato
-confusionale di recente manifestazione – aumenta le possibilità che la persona sia
-affetta da una malattia trasmissibile), nonché dei casi di malattia sbarcati durante un
-precedente scalo
-…………………………………………………………………………………………
-…………………………………………………………………………………………
-Dettagli relativi ad ogni disinfestazione o trattamento sanitario (luogo, data, ora,
-metodo) effettuati durante il volo. Se durante il volo non è stata eseguita alcuna
-disinfestazione, fornire i dettagli relativi alla disinfestazione più recente
-…………………………………………………………………………………………
-…………………………………………………………………………………………
-Firma, se del caso con orario e data: ………………………………………
+Persone a bordo con malattie diverse dal mal d’aria o da conseguenze di incidenti
+(incluse le persone con sintomi o segni di malattie come eruzione cutanea, febbre,
+brividi, diarrea) nonché i casi di malattia sbarcati durante il viaggio ………………
+…………………………………………………………………....................................
+Qualsiasi altra patologia a bordo che potrebbe causare la diffusione di una malattia ……………………………………………………………………………..………
+Dettagli relativi a ogni disinfestazione o trattamento sanitario (luogo, data, ora,
+metodo) durante il volo. Se durante il volo non è stata eseguita nessuna disinfestazione, fornire i dettagli relativi alla disinfestazione più recente. ……………………
+……………………………………………………………………............................…
+Firma, se richiesta:
 
-Membro dell’equipaggio responsabile
+Membro dell’equipaggio
 
-8
-9
+∗
 
 68
 
-Nuovo testo giusta l'emendamento del 3 apr. 2008, in vigore dal 15 lug. 2007
-(RU 2009 1013).
-Il documento può essere consultato in versione integrale (solo in lingua francese)
-all’indirizzo dell’Organizzazione dell’aviazione civile internazionale, Direzione della navigazione aerea (ANB), Sezione della medicina aeronautica (MED):
-http://www.icao.int/icao/fr/med/guidelines_f.htm.
+Un gruppo di lavoro informale si è incontrato durante la seconda sessione del gruppo di
+lavoro intergovernativo e ha raccomandato modifiche al presente documento che l’OMS
+trasmetterà all’Organizzazione internazionale dell’aviazione civile affinché vengano prese
+in debita considerazione.
+
+0.818.103
 
 Reg. sanitario internazionale (2005)
 
-Campo d'applicazione il 13 novembre 200810
+Campo d'applicazione il 13 novembre 20088
 Stati partecipanti
 
 Afghanistan
@@ -3106,7 +3129,7 @@ Cipro
 Colombia
 Comore
 Congo (Kinshasa)
-10
+8
 
 Ratifica
 
@@ -3201,7 +3224,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 
 69
 
-Lotta contro le malattie
+0.818.103
 
 Stati partecipanti
 
@@ -3251,6 +3274,8 @@ Irlanda
 Islanda
 Isole Cook
 70
+
+Lotta contro le malattie
 
 Ratifica
 
@@ -3347,6 +3372,8 @@ Entrata in vigore
 2007
 2007
 2007
+
+0.818.103
 
 Reg. sanitario internazionale (2005)
 
@@ -3495,7 +3522,7 @@ Entrata in vigore
 2007
 71
 
-Lotta contro le malattie
+0.818.103
 
 Stati partecipanti
 
@@ -3545,6 +3572,8 @@ Timor-Leste
 Togo
 Tonga*
 72
+
+Lotta contro le malattie
 
 Ratifica
 
@@ -3642,6 +3671,8 @@ Entrata in vigore
 2007
 2007
 
+0.818.103
+
 Reg. sanitario internazionale (2005)
 
 Stati partecipanti
@@ -3713,6 +3744,8 @@ Dichiarazioni della Presidenza nel nome degli Stati membri dell’Unione europea
 
 73
 
-Lotta contro le malattie
+0.818.103
 
 74
+
+Lotta contro le malattie
