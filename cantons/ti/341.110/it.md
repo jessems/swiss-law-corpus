@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "341.110"
 title: "Regolamento sull’esecuzione delle pene e delle misure per gli adulti"
 lang: "it"
-version: "2007-03-09"
-source: "https://www.lexfind.ch/tolv/101576/it"
+version: "2008-11-14"
+source: "https://www.lexfind.ch/tolv/101590/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19782"
 format: "pdf"
 ---
+
+4.2.1.1.1: R sull'esecuzione delle pene e delle misure per gli adulti - 6 marzo 2007
 
 4.2.1.1.1
 Regolamento
@@ -237,14 +239,15 @@ condannato, di regola durante il fine settimana.
 Semiprigionia
 1
 Art. 17
-Per le pene privative di libertà ed i residui di pena derivanti dal computo del carcere preventivo
-soﬀerto ﬁno al massimo di un anno, la Sezione può concedere l’esecuzione in forma di semiprigionia se le
-seguenti condizioni sono adempiute:
+Per le pene privative di libertà ﬁno a un anno e i residui di pena, inferiori a sei mesi, derivanti dal
+computo del carcere preventivo soﬀerto, la Sezione può concedere l’esecuzione in forma di semiprigionia
+se le seguenti condizioni sono adempiute:
 a) non vi è da attendersi che la persona detenuta si dia alla fuga o commetta nuovi reati;
 b) la persona detenuta deve essere di principio in possesso di un’autorizzazione di soggiorno in Svizzera;
 c)
 la persona detenuta ha un’attività lucrativa regolare con un tasso d’occupazione minimo del 50%,
 oppure essa segue una formazione riconosciuta. Il lavoro domestico, gli stages e i programmi
+[1]
 d’inserimento sociale e professionale sono assimilati ad un’attività lucrativa regolare.
 2
 La persona al beneﬁcio della semiprigionia, che percepisce uno stipendio, deve pagare una partecipazione
@@ -303,8 +306,10 @@ aperto o in un reparto aperto di uno stabilimento chiuso.
 3
 Nel regime di lavoro esterno, la persona detenuta trascorre il suo tempo libero e le notti nello stabilimento.
 4
-Se la persona detenuta supera la fase di lavoro esterno con successo, può in seguito alloggiare fuori dallo
 
+4
+
+Se la persona detenuta supera la fase di lavoro esterno con successo, può in seguito alloggiare fuori dallo
 stabilimento.
 5
 Essa riceve una rimunerazione adeguata al lavoro e alla qualità delle prestazioni fornite, in principio
@@ -378,11 +383,9 @@ La Direzione medica, su richiesta della Sezione o in base a termini prestabiliti
 rapporto all’indirizzo della Sezione, in merito all’andamento della terapia, la valutazione della recidiva ed il
 raggiungimento degli obiettivi terapeutici e la necessità di continuare la terapia stessa. Inoltre, deve
 segnalare eventi straordinari e il mancato rispetto degli accordi da parte del condannato.
+
 Internamento
 1
-
-1
-
 Art. 26
 L’internamento secondo l’art. 64 CP è eseguito presso la Clinica Psichiatrica Cantonale o
 presso il Penitenziario «La Stampa».
@@ -455,8 +458,8 @@ Informazione al detenuto
 Art. 31
 La persona incarcerata deve essere informata sui suoi diritti, sulle leggi, le norme e le regole
 che reggono la privazione di libertà e la vita quotidiana nello stabilimento. Essa è accolta dal personale di
-sorveglianza che le fornisce le prime informazioni utili e riceve una copia del regolamento dello stabilimento,
 
+sorveglianza che le fornisce le prime informazioni utili e riceve una copia del regolamento dello stabilimento,
 possibilmente in una lingua a lei nota.
 2
 Entro 7 giorni dall’incarcerazione, ha luogo un colloquio con un operatore sociale del servizio competente
@@ -527,14 +530,14 @@ Ogni membro del personale dello stabilimento qualunque sia la sua funzione e att
 assolvere, a favore dei carcerati, un preciso compito di assistenza morale e materiale, e ciò conformemente
 alle finalità del trattamento, collaborando in tal senso con gli specialisti incaricati.
 Sanitaria
-1
 Art. 37
+
+1
+
 Ogni carcerato deve essere visitato dal medico incaricato al più tardi entro 7 giorni
+
 dall’incarcerazione e nel corso dell’ultima settimana prima della scarcerazione.
 2
-
-2
-
 Il carcerato ha diritto all’assistenza medica. I medici possono sottoporlo a visite di controllo e, d’intesa con
 la Direzione, prendere le misure che si impongono.
 Religiosa
@@ -779,11 +782,13 @@ il regolamento sul patronato nel Cantone Ticino del 20 novembre 1991.
 Entrata in vigore
 Art. 64
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.1)
+[2]
+entra immediatamente in vigore.
 
 Pubblicato nel BU 2007, 83.
 
-Note:
-1)
+[1]
+[2]
 
+Cpv. modificato dal R 11.11.2008; in vigore dal 14.11.2008 - BU 2008, 656.
 Entrata in vigore: 9 marzo 2007 - BU 2007, 83.
