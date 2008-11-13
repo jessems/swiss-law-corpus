@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "832.110"
 title: "Regolamento di applicazione dell’Ordinanza tecnica sui rifiuti"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/119331/it"
+version: "2008-11-14"
+source: "https://www.lexfind.ch/tolv/119347/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21628"
 format: "pdf"
 ---
+
+9.2.1.1.2: R di applicazione dell'Ordinanza tecnica sui rifiuti (ROTR) - 17 maggio 2005
 
 9.2.1.1.2
 Regolamento
@@ -18,9 +20,9 @@ DELLA REPUBBLICA E CANTONE TICINO
 Richiamati:
 la legge federale sulla protezione dell’ambiente del 7 ottobre 1983 (LPAmb);
 l’ordinanza tecnica sui rifiuti del 10 dicembre 1990 (OTR);
-la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del
-24 marzo 2004, in particolare l’art. 4, ed il relativo regolamento d’applicazione (RLaLPAmb) del 17
-maggio 2005;
+la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24
+marzo 2004, in particolare l’art. 4, ed il relativo regolamento d’applicazione (RLaLPAmb) del 17 maggio
+2005;
 la legge concernente l’istituzione dell’azienda cantonale dei rifiuti (LACR) del 24 marzo 2004,
 d e c r e t a :
 Titolo I
@@ -71,11 +73,11 @@ ordinare l’adozione delle misure necessarie per ristabilire il corretto funzio
 trattamento (art. 29, 42 cpv. 2 a 4 e 45 cpv. 2 e 3 OTR).
 e) autorizza l’incenerimento di rifiuti speciali negli impianti di incenerimento per rifiuti urbani (art. 40 OTR).
 Ufficio della gestione dei rifiuti
-1
 Art. 4
 L’Ufficio della gestione dei rifiuti (in seguito UGR):
 a)
 esamina la conformità con le norme della LPAmb e dell’OTR degli impianti di smaltimento e dei
+procedimenti in materia di prevenzione e smaltimento dei riﬁuti, con facoltà di richiedere agli esercenti
 
 b)
 c)
@@ -86,7 +88,6 @@ f)
 g)
 h)
 
-procedimenti in materia di prevenzione e smaltimento dei riﬁuti, con facoltà di richiedere agli esercenti
 la presentazione di rapporti o perizie atti ad attestarla (art. 46 cpv. 1 LPAmb);
 assicura, in collaborazione con l’Azienda per quanto di sua competenza, la formazione tecnica del
 personale addetto agli impianti di trattamento dei rifiuti urbani (art. 5 OTR);
@@ -114,28 +115,31 @@ I Municipi ordinano la rimozione immediata, a spese dei responsabili, dei deposi
 materiali non autorizzati, il loro trattamento in impianti idonei e il ripristino del terreno.
 Raccolta separata dei rifiuti urbani
 e dei rifiuti speciali
+[1]
 1
 Art. 6
 I Comuni sono tenuti ad organizzare la raccolta separata dei seguenti rifiuti (art. 6 e 8 OTR):
+ingombranti combustibili non riciclabili;
 carta e cartone;
 vetro;
 ferro minuto, latta ed alluminio;
-ingombranti ferrosi e scarti di legname;
-riﬁuti speciali come pile e batterie, oli esausti minerali e vegetali, vernici, colle, solventi, lampadine al
-neon e altri prodotti chimici.
+ingombranti metallici;
+rifiuti speciali come pile e batterie, vernici, colle, solventi e altri prodotti chimici;
+rifiuti soggetti a controllo come oli esausti (minerali e vegetali) e rifiuti di legno.
 2
 I Comuni possono organizzare la raccolta separata dei seguenti rifiuti:
 tessili e scarpe;
-apparecchi elettrici ed elettronici;
-bottiglie per bevande in PET.
-3
-Il Dipartimento può prescrivere l’obbligo della raccolta separata anche per altri tipi di rifiuti urbani.
-4
-Il Dipartimento può prescrivere l’obbligo di consegna all’Azienda di rifiuti raccolti separatamente.
-5
-I Comuni possono imporre agli utenti l’uso di contenitori adatti. In particolare, in caso di manifestazioni con
-forte aﬄuenza di pubblico, essi possono prescrivere l’adozione di idonee misure che consentano di evitare
-o ridurre la produzione di rifiuti, oppure di promuovere la raccolta separata.
+bottiglie per bevande in PET;
+rifiuti speciali come tubi fluorescenti;
+rifiuti soggetti a controllo come apparecchi elettrici ed elettronici e pneumatici fuori uso.
+Obbligo di consegna all’Azienda cantonale
+dei rifiuti
+[2]
+Art. 6a
+Riservate le disposizioni del diritto federale, tutti i riﬁuti urbani non riciclabili, quelli ad essi
+assimilabili, nonché quelli artigianali e industriali comparabili per genere ai riﬁuti urbani, siano essi detenuti
+da enti pubblici o da privati, devono essere consegnati all’Azienda cantonale dei riﬁuti, secondo le modalità
+definite da quest’ultima.
 Scarti vegetali
 Art. 7
 I Comuni sono tenuti ad organizzare la raccolta separata ed il compostaggio degli scarti vegetali
@@ -153,11 +157,11 @@ Art. 9
 L’autorizzazione di sistemazione di discariche per materiali inerti può essere rilasciata
 unicamente se la discarica ha un volume utile minimo di 100'000 mc. Nei comparti periferici del Cantone
 può essere rilasciata l’autorizzazione di gestione unicamente se la discarica ha un volume utile minimo di
+
 10'000 mc (art. 31 OTR).
 2
 Il PGR può ﬁssare il comprensorio di raccolta (o bacino d’utenza) delle discariche per materiali inerti (art.
 18 OTR).
-
 c) tariffe di deposito
 1
 Art. 10
@@ -166,13 +170,29 @@ gestione conformemente all’art. 15 cpv. 2 lett. h LaLPAmb.
 2
 Il Dipartimento è autorizzato a procedere a controlli come pure a verifiche della contabilità di gestione.
 d) tassa di pianificazione
+[3]
 1
 Art. 11
-Il Dipartimento può ﬁssare nell’ambito dell’autorizzazione di gestione una tassa destinata a
-finanziare la pianificazione e lo studio dei necessari interventi (art. 15 cpv. 2 lett. f LaLPAmb).
+La tassa destinata a ﬁnanziare la pianiﬁcazione e lo studio dei necessari interventi (art. 15
+cpv. 2 lett. f LaLPAmb) per le discariche per materiali inerti previste nel Piano di gestione dei riﬁuti è decisa
+dalla SPAAS e corrisponde a fr. 1.-- il mc di materiale sciolto depositato definitivamente.
 2
-La tassa alimenta un apposito fondo, gestito dal Dipartimento in collaborazione con le associazioni
-professionali del settore.
+Per il computo di tale tassa, fanno stato le dichiarazioni ai sensi dell’art. 5 dell’Ordinanza sulla tassa per il
+risanamento dei siti contaminati del 5 aprile 2000 (OTaRsi) e le relative disposizioni di applicazione.
+e) indennizzi ai Comuni
+[4] 1
+Art. 11a
+I Comuni sede e quelli che subiscono disagi causati dall’attività di una discarica ricevono
+complessivamente un indennizzo annuale ai sensi dell’art. 15 cpv. 3 LaLPAmb proporzionale alla tassa di
+pianificazione incassata in base all’art. 11.
+2
+Il Dipartimento decide, di regola contestualmente al rilascio dell’autorizzazione di gestione, la proporzione
+tra l’indennizzo e la tassa di pianiﬁcazione, nonché, qualora vi siano più Comuni toccati da una singola
+discarica, la chiave di riparto tra i medesimi. In ogni caso, l’indennizzo complessivo non può superare il 50%
+della tassa di pianificazione.
+3
+La decisione di versamento dell’indennizzo annuale è emanata dalla SPAAS sulla base della tassa di
+pianificazione effettivamente incassata per ogni singola discarica.
 Titolo IV
 Disposizioni finali e transitorie
 Contravvenzioni
@@ -180,19 +200,48 @@ Art. 12
 In deroga all’art. 3 cpv. 3 RLaLPAmb, le contravvenzioni all’art. 7 sono punite dal Municipio con
 la multa ﬁno al massimo di fr. 20'000.--. La procedura è regolata dagli art. 147 segg. della legge organica
 comunale.
+Norme transitorie
+[5]
+1
+Art. 12a
+L’obbligo di consegna all’Azienda di cui all’art. 6a entra in vigore il 1° gennaio 2010.
+2
+La tassa di pianiﬁcazione di cui all’art. 11 è prelevata a partire dal 1° gennaio 2010. Qualora, prima di tale
+data e in relazione a discariche già in esercizio, venissero emanate delle nuove autorizzazioni di gestione
+(art. 9) oppure delle decisioni sulla tariﬀa di deposito (art. 10), la tassa è applicabile a decorrere dalla
+crescita in giudicato delle medesime.
+3
+Gli indennizzi ai Comuni previsti dall’art. 11a sono computabili a partire dal momento in cui è prelevabile la
+tassa di pianificazione.
 Entrata in vigore
 Art. 13
-Ottenuta l’approvazione federale 1), il presente regolamento è pubblicato nel Bollettino uﬃciale
-delle leggi e degli atti esecutivi ed entra in vigore2)contemporaneamente alla Legge cantonale di
+
+Ottenuta l’approvazione federale
+
+[6]
+
+, il presente regolamento è pubblicato nel Bollettino uﬃciale
+[7]
+delle leggi e degli atti esecutivi ed entra in vigore
+contemporaneamente alla Legge cantonale di
 applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
 
 Pubblicato nel BU 2005, 341 e 413.
 
-Note:
-1)
+[1]
+[2]
 
+Art. modificato dal R 11.11.2008; in vigore dal 14.11.2008 - RU 2008, 657.
+Art. introdotto dal R 11.11.2008; in vigore dal 14.11.2008 - RU 2008, 657.
+
+[3]
+[4]
+[5]
+[6]
+[7]
+
+Art. modificato dal R 11.11.2008; in vigore dal 14.11.2008 - RU 2008, 657.
+Art. introdotto dal R 11.11.2008; in vigore dal 14.11.2008 - BU 2008, 657.
+Art. introdotto dal R 11.11.2008; in vigore dal 14.11.2008 - BU 2008, 657.
 Approvazione federale 28.9.2005 - BU 2005, 344.
-
-2)
-
 Entrata in vigore: 1.1.2006 - BU 2005, 341.
