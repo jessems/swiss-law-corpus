@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "730.100"
 title: "Legge sulle commesse pubbliche"
 lang: "it"
-version: "2005-02-04"
-source: "https://www.lexfind.ch/tolv/120398/it"
+version: "2008-11-14"
+source: "https://www.lexfind.ch/tolv/120409/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21793"
 format: "pdf"
 ---
+
+7.1.4.1: L sulle commesse pubbliche (LCPubb) - 20 febbraio 2001
 
 7.1.4.1
 Legge
@@ -35,15 +37,18 @@ garantisce la parità di trattamento tra tutti gli oﬀerenti nonché un’aggiu
 qualità;
 d) promuove l’impiego parsimonioso delle risorse finanziarie pubbliche.
 Committenti
+[1]
 1
-Art. 21)
+Art. 2
 Alla presente legge sottostanno:
-Il Cantone, i Comuni e gli altri enti preposti a compiti cantonali o comunali retti dal diritto cantonale o
+il Cantone, i Comuni e gli altri enti preposti a compiti cantonali o comunali retti dal diritto cantonale o
 intercantonale, che non hanno carattere commerciale o industriale;
 le società di diritto privato di cui il Cantone e/o i Comuni detengono la maggioranza della proprietà e
 che svolgono un compito pubblico;
-altri committenti per opere sussidiate, quando il sussidio cantonale supera il 50% della spesa
-sussidiabile o 1’000’000.-- di franchi.
+altri committenti per opere sussidiate, quando sussidi - ai sensi dell’art. 3 della Legge sui sussidi
+cantonali del 22 giugno 1994 - da parte di enti pubblici superano il 50% della spesa sussidiabile o
+[2]
+1'000’000.-- di franchi.
 2
 Non sottostanno:
 la Banca dello Stato.
@@ -53,9 +58,9 @@ l’Autorità federale lo richiedono.
 4
 Il Consiglio di Stato può decidere di applicare la presente legge o singole disposizioni ad altre commesse
 pubbliche.
+[3]
 1
-
-Art. 2a2)
+Art. 2a
 La presente legge è applicabile pure ad imprese private dotate di diritti esclusivi o particolari,
 nei settori dell’approvvigionamento idrico ed energetico, dei trasporti e delle telecomunicazioni.
 2
@@ -78,17 +83,15 @@ c) sono lesi dei diritti di protezione in materia di proprietà intellettuale.
 2
 La presente legge non é applicabile per l’aggiudicazione di commesse sottoposte al concordato
 intercantonale sugli appalti pubblici.
+
 Definizioni
-Art. 4
-
 1
-
+Art. 4
 Si deﬁnisce commessa edile, un contratto a titolo oneroso tra committente e oﬀerente in merito
-
 all’esecuzione di opere di edilizia o genio civile.
 2
 Si deﬁnisce commessa di fornitura, un contratto a titolo oneroso tra committente e oﬀerente in merito
-all’acquisto di beni mobili, segnatamente mediante compravendita, leasing, locazione, aﬃtto o nolo-vendita.
+all’acquisto di beni mobili, segnatamente mediante compravendita, leasing, locazione, affitto o nolo-vendita.
 3
 Si deﬁnisce commessa di servizio, un contratto oneroso tra committente e oﬀerente riguardante la fornitura
 di una prestazione che non può essere annoverata tra le commesse edili o le forniture.
@@ -162,9 +165,13 @@ Art. 10
 Nella procedura ad invito il committente decide quali oﬀerenti vuole invitare direttamente, senza
 pubblicazione del bando di gara, a presentare un’offerta entro un termine adeguato.
 2
+
+2
+
 Gli offerenti devono essere rispettosi dei principi procedurali dell’art. 5 cpv. 1 della presente legge.
-3
 Il numero di offerenti da invitare non può essere inferiore a tre.
+
+3
 
 Campo di applicazione
 1
@@ -174,7 +181,8 @@ a) Quando la spesa prevista non supera i seguenti importi per singola commessa:
 fr. 200’000.-- per commesse edili di impresario costruttore e di pavimentazioni stradali;
 fr. 50’000.-- per commesse edili di altro genere e artigianali;
 fr. 100’000.-- per commesse di fornitura;
-fr. 250’000.-- per prestazioni di servizio; 3)
+[4]
+fr. 250’000.-- per prestazioni di servizio;
 b)
 quando in una procedura libera o selettiva non vengono presentate oﬀerte accettabili o nessun
 offerente adempie ai criteri di idoneità;
@@ -195,10 +203,10 @@ Art. 13
 È possibile procedere all’incarico diretto quando per singola commessa è data una delle
 condizioni seguenti:
 a) quando la spesa prevista non supera i seguenti importi:
-fr. 50'000.-per commesse edili di impresario e di pavimentazione stradale;
-fr. 30'000.-per commesse edili di altro genere e artigianali;
-fr. 50'000.-per commesse di fornitura;
-fr. 150'000.-per prestazioni di servizio;
+fr. 50'000.-- per commesse edili di impresario e di pavimentazione stradale;
+fr. 30'000.-- per commesse edili di altro genere e artigianali;
+fr. 50'000.-- per commesse di fornitura;
+fr. 150'000.-- per prestazioni di servizio;
 b)
 sulla base delle peculiarità tecniche o artistiche della commessa o per motivi della protezione della
 proprietà intellettuale un solo offerente entra in linea di conto e non vi è un’adeguata alternativa;
@@ -237,16 +245,12 @@ d) il modulo d’offerta.
 Premi e penalità
 Art. 16
 Nei documenti di gara e nel contratto il committente può prevedere premi o penalità.
+
 Pubblicazioni
-Art. 17
-2
-
 1
-
+Art. 17
 Le pubblicazioni avvengono nel Foglio ufficiale cantonale.
-
 2
-
 Per casi particolari può essere prevista la pubblicazione anche nel Foglio uﬃciale svizzero di commercio
 e/o negli organi di pubblicazione previsti dagli accordi internazionali.
 Termini
@@ -315,13 +319,14 @@ Il committente esclude dalla procedura gli offerenti che:
 a) non adempiono ai criteri di idoneità;
 b) hanno dato al committente indicazioni false;
 c) non rispettano i principi sanciti all’art. 5 lett. c) e d) della legge;
-d)
-hanno comportamenti tali da impedire un’eﬀettiva e libera concorrenza o da ostacolarla in modo
-rilevante;
-e) sono oggetto di una procedura di concordato o di fallimento;
 
+d)
+e)
 f)
 
+hanno comportamenti tali da impedire un’eﬀettiva e libera concorrenza o da ostacolarla in modo
+rilevante;
+sono oggetto di una procedura di concordato o di fallimento;
 le ditte che abbiano i medesimi titolari o siano controllate dalle stesse persone e che non adempiono ai
 principi dell’art. 5.
 CAPITOLO V
@@ -395,11 +400,11 @@ base delle offerte ricevute.
 2
 Esso può indire una nuova gara, rinunciare totalmente o parzialmente alle prestazioni, escluso ogni
 obbligo di risarcimento.
+
 Conclusione del contratto
 1
 Art. 35
 Il contratto con l’oﬀerente può essere concluso dopo l’aggiudicazione, scaduto il termine di
-
 ricorso, a meno che l’istanza di ricorso abbia concesso l’effetto sospensivo.
 2
 Se al ricorso non è stato accordato eﬀetto sospensivo, il committente comunica tempestivamente
@@ -407,8 +412,8 @@ all’istanza di ricorso la conclusione del contratto.
 CAPITOLO VII
 Rimedi giuridici
 Ricorso
-1
-Art. 364)
+[5] 1
+Art. 36
 Contro le decisioni dei committenti è dato ricorso diretto al Tribunale cantonale amministrativo
 nel termine di 10 giorni.
 2
@@ -471,21 +476,21 @@ Operata l’aggiudicazione, viene stipulato un contratto scritto.
 Fanno parte del contratto gli atti, i piani e i progetti che sono stati alla base del bando di gara.
 Divieto di cessione
 1
+
+1
+
 Art. 44
 L’assuntore deve assicurare in proprio la commessa aggiudicata.
 2
 Il committente ha il diritto di rescindere il contratto in caso di cessione totale o parziale non autorizzata a
 terzi e di chiedere il risarcimento dei danni.
 3
-
-3
-
 Solo in casi eccezionali e per motivi gravi, con il preventivo consenso scritto del committente, il contratto
 può essere ceduto, in tutto o in parte, a terzi, oppure è consentito associarsi con altre ditte, sempre che
 queste adempiano tutti i requisiti prescritti dalla presente legge.
 Archiviazione
-1
-Art. 44a5)
+[6] 1
+Art. 44a
 Gli atti d’aggiudicazione sono da conservare per tre anni dopo la conclusione legale della
 procedura.
 2
@@ -530,31 +535,25 @@ Entrata in vigore
 Art. 48
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino delle leggi e degli atti esecutivi del Cantone Ticino.
-Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 6)
+[7]
+Il Consiglio di Stato ne fissa la data dell’entrata in vigore.
 
 Pubblicata nel BU 2001, 91.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
 Art. modificato dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
-
-2)
-
+Cpv. modificato dalla L 23.9.2008; in vigore dal 14.11.2008 - BU 2008, 648.
 Art. introdotto dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
-
-3)
-
 Lett. modificata dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
 
-4)
+[5]
+[6]
+[7]
 
 Art. modificato dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24, 72 e 101.
-
-5)
-
 Art. introdotto dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
-
-6)
-
 Entrata in vigore: 1° maggio 2001 - BU 2001, 99.
