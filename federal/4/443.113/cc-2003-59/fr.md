@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Ordonnance du DFI du 20 décembre 2002 sur l'encouragement du cinéma (OECin)"
 short: "OECin"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20060701-fr-pdf-a.pdf"
+version: "2008-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20081115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20081115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement du cinéma
 443.113
 
 (OECin)
-du 20 décembre 2002 (Etat le 4 juillet 2006)
+du 20 décembre 2002 (Etat le 15 novembre 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 8, 11, al. 1, et 12, al. 3, de la loi fédérale du 14 décembre 2001
@@ -65,9 +65,9 @@ RO 2003 305
 1
 RS 443.1
 2
-Introduite par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 3
-Abrogée par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 1
 
@@ -174,20 +174,64 @@ des divers domaines et instruments d’encouragement.
 3 En règle générale, les aides financières sélectives s’élèvent au maximum à 50 %
 
 des dépenses imputables.
-Art. 8
+Art. 85
 
-Coproductions5
+Coproductions
 
 1 Les coproductions doivent présenter un nombre de collaborateurs artistiques et
 
 techniques – postproduction comprise – suisses proportionnel à la part suisse de leur
 financement. On entend par part suisse de leur financement la part du producteur
-suisse.6
-2 La part minimum pour qu’un film soit reconnu comme suisse ou comme copro-
+suisse.
+2 La part minimum pour qu’un film soit reconnu comme coproduction ressort des
 
-duction ressort des accords internationaux de coproduction. Faute d’un tel accord, la
-part suisse sera d’au moins 50 %.
-3 ... 7
+accords internationaux de coproduction.
+Art. 8a6
+
+Films suisses
+
+1 Pour les films suisses, le nombre de collaborateurs artistiques et techniques de
+
+nationalité suisse ou domiciliés en Suisse et la part des industries techniques suisses
+visées à l’art. 2, al. 2, let. c, LCin doivent atteindre 50 % au minimum.
+2 Dans des cas dûment motivés, l’office peut autoriser des exceptions, en particulier
+
+pour les films documentaires qui, en raison de leur thème, doivent être réalisés pour
+l’essentiel à l’étranger ou lorsqu’aucune personne ou industrie qualifiée n’a pu être
+trouvée en Suisse.
+3 Les critères applicables lors de la détermination de la participation suisse sont les
+
+suivants:
+
+4
+5
+6
+
+a.
+
+s’agissant des collaborateurs artistiques et techniques: l’attribution des
+postes à responsabilités;
+
+b.
+
+s’agissant des industries techniques: l’attribution des travaux essentiels de
+production et de postproduction.
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l'O du DFI du 28 oct. 2008, en vigueur depuis le
+15 nov. 2008 (RO 2008 5071).
+Introduit par le ch. I de l'O du DFI du 28 oct. 2008, en vigueur depuis le
+15 nov. 2008 (RO 2008 5071).
+
+3
+
+443.113
+
+Langues. Arts. Culture
+
+4 Les auteurs visés à l’art. 2, al. 2, let. a, LCin, et les producteurs visés à l’art. 2,
+
+al. 2, let. b, LCin, ne sont pas pris en compte lors de la détérmination de la participation suisse.
 
 Chapitre 2
 
@@ -206,27 +250,10 @@ Encouragement du développement de projets
 
 vaux préparatoires préalables au stade de la réalisation peut être attribué au titre de
 l’encouragement du développement de projets.
-
-4
-5
-6
-7
-
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Abrogé par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-
-3
-
-443.113
-
-Langues. Arts. Culture
-
 2 Le développement de projets pour les longs métrages de fiction n’est encouragé
 
 que pour autant que l’office, par une déclaration d’intention, ait manifesté sa volonté
-de verser une contribution à la réalisation du projet concerné (art. 26).8
+de verser une contribution à la réalisation du projet concerné (art. 26).7
 Art. 11
 
 Encouragement de la réalisation de films
@@ -241,15 +268,31 @@ l’encouragement de la réalisation de films.
 
 1bis Une contribution aux coûts salariaux des collaborateurs techniques et artistiques
 peut être allouée pour autant que son montant corresponde aux accords passés entre
-les associations ou soit de règle dans la branche.9
+les associations ou soit de règle dans la branche.8
 1ter Lors de la réalisation de longs métrages, une place de formation au moins est
 
 réservée à un stagiaire, et deux places quand l’aide financière est supérieure à
-500 000 francs.10
+500 000 francs.9
 2 Si l’écriture du scénario et le développement du projet ont déjà bénéficié d’un sou-
 
 tien conformément aux art. 9 et 10, il convient de déduire des coûts les montants
 obtenus.
+
+7
+8
+9
+
+4
+
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2643).
+
+Encouragement du cinéma
+
+443.113
+
 3 Le tournage d’un film pour lequel une demande d’aide financière a été déposée ne
 
 doit pas débuter avant que la décision relative à cette demande n’ait été prise. Le
@@ -264,34 +307,14 @@ afin de capter des événements uniques et exceptionnels, et qui sont une partie
 b.
 
 afin de recueillir les témoignages de protagonistes essentiels, qu’il ne serait
-plus possible d’obtenir ultérieurement.11
+plus possible d’obtenir ultérieurement.10
 
 5 Dans les cas selon l’al. 4, la demande de contribution à la réalisation sera déposée
 
 dans les six mois à compter du commencement des travaux de tournage anticipés; il
 doit être fait clairement mention du début anticipé du tournage dans le dossier de
-demande. Pour les travaux principaux de tournage, l’al. 3 s’applique par analogie.12
-
-8
-9
-10
-11
-12
-
-4
-
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-
-Encouragement du cinéma
-
+demande. Pour les travaux principaux de tournage, l’al. 3 s’applique par analogie.11
 Art. 12
-
-443.113
 
 Encouragement de films de cinéma
 
@@ -310,7 +333,7 @@ que le film pourra être réalisé en toute indépendance aux points de vue arti
 
 b.
 
-... 13
+... 12
 
 c.
 
@@ -329,6 +352,19 @@ une maison de production indépendante et une chaîne de télévision.
 
 dans le cadre de l’encouragement du cinéma, comme des courts métrages.
 3 Les chaînes de télévision coproductrices doivent garantir:
+10
+11
+12
+
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+5
+
+443.113
+
+Langues. Arts. Culture
 
 a.
 
@@ -344,27 +380,14 @@ c.
 que les droits et les participations restant entre les mains du requérant permettent une exploitation active du film, à côté de l’utilisation de ce dernier
 par les chaînes de télévision coproductrices.
 
-Art. 1414
+Art. 1413
 
 Encouragement des films de la relève
 
 Les deux premiers longs métrages tournés par un réalisateur sont considérés comme
 des films de la relève.
-
-13
-14
-
-Abrogée par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-
-5
-
-443.113
-
-Langues. Arts. Culture
-
-Art. 1515
-Art. 1616
+Art. 1514
+Art. 1615
 
 Encouragement de la distribution et de la diffusion de films
 
@@ -401,7 +424,22 @@ Langue
 
 en français ou en italien. Les demandes formulées en romanche doivent être présentées suffisamment tôt pour qu’elles puissent être traduites pour la séance d’expertise
 appelée à en délibérer.
-2 ... 17
+
+13
+14
+15
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+Encouragement du cinéma
+
+443.113
+
+2 ... 16
 
 Art. 19
 
@@ -415,22 +453,7 @@ projet pour lequel une aide est sollicitée.
 
 complète et les pièces jointes sont parvenues à l’office ou ont été confiées, pour être
 transmises à l’office, à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse.
-
-15
-16
-17
-
-6
-
-Abrogé par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Abrogé par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-
-Encouragement du cinéma
-
 Art. 20
-
-443.113
 
 Vérification de la complétude et des conditions
 
@@ -447,7 +470,7 @@ b.
 
 si le requérant satisfait aux conditions formelles requises;
 
-c.18 si le requérant a satisfait aux obligations découlant de procédures antérieures
+c.17 si le requérant a satisfait aux obligations découlant de procédures antérieures
 au sens des art. 33 à 35.
 3 L’office peut exiger des informations ou des justificatifs supplémentaires.
 4 Si l’office constate des insuffisances majeures ou le non-respect des conditions au
@@ -459,13 +482,18 @@ Section 2
 
 Expertise
 
-Art. 2119
+Art. 2118
 
 Commission d’experts et mandats d’expertise
 
 1 Une commission d’experts permanente examine les demandes. Elle est subdivisée
 
 de la manière suivante:
+
+16
+17
+18
+
 a.
 
 le sous-comité «fiction» pour les demandes d’aide sélective à l’écriture de
@@ -478,7 +506,16 @@ b.
 le sous-comité «documentaire» pour les demandes d’aide sélective au développement de projets et à la réalisation d’un long métrage documentaire de
 cinéma ou de télévision;
 
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+7
+
+443.113
 c.
+
+Langues. Arts. Culture
 
 le sous-comité «exploitation et diversité» pour le suivi spécialisé des mesures d’encouragement de l’exploitation dans et hors des salles de cinéma selon l’art. 16 ainsi que des mesures d’encouragement selon l’art. 4 LCin.
 
@@ -488,20 +525,7 @@ mandes d’aide sélective au développement de projets ou à la réalisation so
 3 Dans les autres domaines, l’office procède lui-même à l’examen matériel des de-
 
 mandes. Au cas où les connaissances techniques lui font défaut, il mandate une personne compétente qui procèdera à l’expertise de la demande.
-
-18
-19
-
-Introduite par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-
-7
-
-443.113
-
-Langues. Arts. Culture
-
-Art. 2220
+Art. 2219
 Art. 23
 
 Procédure de travail
@@ -519,7 +543,7 @@ Après entente avec l’office, elles peuvent demander en outre des expertises �
 
 recommandation à l’office. Outre l’acceptation ou le rejet d’un projet, les commissions peuvent proposer son renvoi pour qu’il soit remanié. Les commissions peuvent
 octroyer des aides financières pour ce remaniement.
-5 Un procès-verbal est élaboré lors de chaque séance.21
+5 Un procès-verbal est élaboré lors de chaque séance.20
 6 Les membres des commissions sont tenus d’observer le secret sur les délibérations.
 
 Art. 24
@@ -534,17 +558,24 @@ mission s’abstient de participer à l’ensemble de la séance.
 aux délibérations portant sur le projet concerné.
 3 Sont considérés comme ayant un intérêt personnel ou une opinion préconçue au
 
-sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)22 les experts:
+sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)21 les experts:
+a.
 
+19
 20
 21
-22
 
 8
 
-a.
-
 qui sont directement et personnellement concernés par une décision à prendre,
+
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+RS 172.021
+
+Encouragement du cinéma
+
+443.113
 
 b.
 
@@ -555,12 +586,6 @@ c.
 qui exercent, ont exercé ou vont exercer une fonction artistique, technique
 ou organisationnelle dans un projet.
 
-Abrogé par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-RS 172.021
-
-Encouragement du cinéma
-
 Section 3
 
 Décision
@@ -569,11 +594,9 @@ Art. 25
 
 Décision sur la base de l’expertise
 
-443.113
-
 1 En règle générale, l’office suit la proposition de la commission ou de la personne
 
-mandatée comme expert. Il est tenu de motiver une décision divergente.23
+mandatée comme expert. Il est tenu de motiver une décision divergente.22
 2 Lorsque la situation de fait relative à une demande approuvée se modifie ultérieu-
 
 rement, l’office décide en règle générale sans consulter à nouveau la commission.
@@ -587,7 +610,7 @@ octroi de l’aide, l’office fait une déclaration d’intention, à durée de
 spécifiant ces conditions.
 2 L’office communique au même moment au requérant la proposition de la commis-
 
-sion. ... 24
+sion. ... 23
 3 L’office détermine définitivement le montant de la contribution d’encouragement
 
 lorsque le requérant fournit la preuve que les conditions sont remplies.
@@ -606,8 +629,22 @@ Art. 27
 Approbation de la demande
 
 L’approbation est notifiée au moyen d’une décision formelle. Si l’approbation de la
-demande n’est subordonnée à aucune condition ou charge, il est renoncé à la motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA25.
+demande n’est subordonnée à aucune condition ou charge, il est renoncé à la motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA24.
+
+22
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Phrase abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+RS 172.021
+
+9
+
+443.113
 Art. 28
+
+Langues. Arts. Culture
 
 Rejet ou approbation partielle de la demande
 
@@ -617,27 +654,11 @@ peut, dans un délai de trente jours à compter de la réception de la communica
 exiger la notification d’une décision motivée pouvant faire l’objet d’un recours.
 2 L’office communique au requérant avec le rejet ou l’approbation partielle, la pro-
 
-position et la motivation de la commission ou de la personne mandatée comme expert.26
-23
-24
-25
-26
-
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Phrase abrogée par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-RS 172.021
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-
-9
-
-443.113
-
-Langues. Arts. Culture
-
+position et la motivation de la commission ou de la personne mandatée comme expert.25
 3 Lorsqu’une demande a été rejetée, le projet peut être soumis une seconde fois s’il a
 
 subi un remaniement essentiel portant sur les points critiqués. La seconde demande
-se fait dans les 12 mois à compter de la communication.27
+se fait dans les 12 mois à compter de la communication.26
 
 Section 4
 
@@ -674,25 +695,29 @@ Echelonnement des paiements
 fonction de l’avancement du projet.
 2 10 % de l’aide attribuée ou 50 000 francs au maximum sont retenus afin de garantir
 
-l’obligation de présenter des comptes.28
+l’obligation de présenter des comptes.27
 3 La décision fixe les tranches et les conditions à remplir pour leur paiement.
 
+25
+26
+27
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+Encouragement du cinéma
+
 Art. 32
+
+443.113
 
 Prêts
 
 Lorsque l’aide financière est octroyée sous la forme d’un prêt, les conditions attachées à ce prêt, en particulier celles relatives au remboursement, sont spécifiées dans
 la décision.
-
-27
-28
-
-10
-
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-
-Encouragement du cinéma
 
 Section 2
 
@@ -701,8 +726,6 @@ Obligations et contrôle
 Art. 33
 
 Information
-
-443.113
 
 1 Le bénéficiaire d’une aide financière doit informer sans délai l’office de tout chan-
 
@@ -715,15 +738,14 @@ tion du projet ou de la manifestation soutenue, ou encore à la fin de l’exerc
 être révoquée, et le remboursement total ou partiel de l’aide financière exigé.
 Art. 34
 
-Mention de l’encouragement et exemplaire de l’œuvre29
+Mention de l’encouragement et exemplaire de l’œuvre28
 
 1 Les bénéficiaires de l’aide financière doivent mentionner de façon bien visible
-
 l’aide financière octroyée par l’office. L’office règle les détails.
 2 Conjointement avec la remise du décompte selon l’art. 35, les bénéficiaires d’une
 
 aide financière mettent à la disposition de l’office un exemplaire du film soutenu,
-sur DVD ou vidéo.30
+sur DVD ou vidéo.29
 Art. 35
 
 Présentation des comptes
@@ -737,7 +759,7 @@ l’exercice.
 exiger que le décompte soit entièrement révisé. Si ces irrégularités se confirment, les
 coûts de la révision sont mis à la charge du bénéficiaire.
 2bis Quand l’aide financière est supérieure à 100 000 francs, un décompte vérifié par
-une société fiduciaire indépendante doit être présenté.31
+une société fiduciaire indépendante doit être présenté.30
 3 Lorsque, malgré un avertissement, le décompte n’a pas été présenté ou qu’il est
 
 incomplet, la décision peut être révoquée, et le remboursement total ou partiel de
@@ -745,14 +767,13 @@ cette dernière exigé.
 4 L’obligation de présenter un décompte ne s’applique pas aux prix et autres distinc-
 
 tions.
-
+28
 29
 30
-31
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 11
 
@@ -794,7 +815,7 @@ en tant qu’unité de programme.
 2 L’unité de programme au sens de l’al. 1, let. b à d, ne peut bénéficier de l’encou-
 
 ragement que si elle est distribuée et projetée sans modification dans la région linguistique concernée.
-Art. 36a32
+Art. 36a31
 
 Inscription de films
 
@@ -814,7 +835,7 @@ Personnes pouvant bénéficier de l’encouragement
 
 1 Les demandes pour l’encouragement lié au succès peuvent être déposées par:
 
-32
+31
 
 12
 
@@ -838,7 +859,7 @@ e.
 
 l’entreprise de projection enregistrée.
 
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 Encouragement du cinéma
 
@@ -846,17 +867,17 @@ Encouragement du cinéma
 
 2 Les entreprises de projection des collectivités publiques, les festivals, les open airs
 
-et les entreprises publiques ayant une forme juridique de droit privé ne peuvent bénéficier de l’encouragement.33
+et les entreprises publiques ayant une forme juridique de droit privé ne peuvent bénéficier de l’encouragement.32
 
-... 34
+... 33
 Art. 38
 
-Inscription des personnes pouvant bénéficier de l’encouragement35
+Inscription des personnes pouvant bénéficier de l’encouragement34
 
 1 Les personnes pouvant bénéficier de l’encouragement au sens de l’art. 37, al. 1,
 
-sont tenues de s’inscrire auprès de l’office avant la fin de l’année civile durant laquelle le film a été lancé. Les inscriptions tardives ne sont pas recevables.36
-2 ... 37
+sont tenues de s’inscrire auprès de l’office avant la fin de l’année civile durant laquelle le film a été lancé. Les inscriptions tardives ne sont pas recevables.35
+2 ... 36
 3 Pour chaque personne pouvant bénéficier de contributions d’encouragement ins-
 
 crite, l’office ouvre un compte.
@@ -867,7 +888,7 @@ l’octroi des bonifications.
 
 verser sur les comptes individuels.
 
-Section 238
+Section 237
 Entrées de référence et calcul du montant des aides financières
 Art. 39
 
@@ -879,7 +900,7 @@ sur la base du nombre de toutes les entrées encaissées par l’exploitant de s
 un film donné.
 2 Sont réputées entrées de référence les entrées payantes brutes par salle retenues
 
-dans le décompte hebdomadaire distributeur-exploitant.39 Si la somme comptabilisée
+dans le décompte hebdomadaire distributeur-exploitant.38 Si la somme comptabilisée
 par entrée est inférieure à 8 francs, le nombre des entrées de référence s’obtient en
 divisant par huit le montant, en francs, de la recette enregistrée pour ces entrées.
 3 Lorsque l’exploitant de salles convient avec le distributeur d’une rémunération for-
@@ -887,21 +908,21 @@ divisant par huit le montant, en francs, de la recette enregistrée pour ces ent
 faitaire pour les droits de projection, le nombre des entrées de référence s’obtient en
 divisant le montant du forfait par cinq.
 
+32
 33
 34
 35
 36
 37
 38
-39
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Abrogé par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Abrogé par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Anciennement section 3.
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 13
 
@@ -940,7 +961,7 @@ Nombre minimal d’entrées de référence
 1 Lorsque, dans le temps de programmation prévu à l’art. 39, al. 5, un film n’atteint
 
 pas un minimum de 10 000 entrées de référence, 5000 pour un documentaire, aucun
-montant n’est crédité.40
+montant n’est crédité.39
 2 Il n’y a pas de nombre minimal d’entrées à atteindre:
 
 a.
@@ -955,7 +976,7 @@ pour les bonifications aux entreprises de projection.
 
 suisse délégué participe à un concours officiel d’un important festival étranger, lui
 seront accordées 5000 entrées de référence lors de sa sortie en salle. L’office publie
-la liste des festivals et des sections éligibles.41
+la liste des festivals et des sections éligibles.40
 Art. 42
 
 Calcul du montant des aides financières
@@ -965,8 +986,8 @@ Calcul du montant des aides financières
 pondérées par les coefficients suivants:
 a.
 
+39
 40
-41
 
 14
 
@@ -974,8 +995,8 @@ a.
 ou d’une coproduction avec la Suisse dans laquelle le producteur délégué est
 suisse ou domicilié en Suisse;
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 Encouragement du cinéma
 
@@ -988,15 +1009,15 @@ b.
 c.
 
 0,50, lorsque la réalisation est étrangère et qu’il s’agit d’une coproduction
-majoritairement étrangère.42
+majoritairement étrangère.41
 
 2 Lorsqu’il s’agit d’un film documentaire ou d’un programme documentaire d’une
 
 durée de 60 minutes au moins, les coefficients fixés à l’al. 1, let. a et b, sont multipliés par 1,5.
-3 ... 43
+3 ... 42
 4 Le coefficient majoré visé à l’al. 2 n’est valable que jusqu’à 15 000 entrées de réfé-
 
-rence par région linguistique.44
+rence par région linguistique.43
 5 Pour les courts métrages au sens de l’art. 36, al. 2, let. b, le montant de base s’élève
 
 à un dixième des entrées de référence pour le film principal.
@@ -1010,7 +1031,7 @@ l’unité de programme considérée.
 
 Section 3
 
-Répartition des aides financières45
+Répartition des aides financières44
 
 Art. 43
 
@@ -1031,7 +1052,7 @@ c.
 
 pour la production, 3 francs;
 
-d.46
+d.45
 
 pour la distribution, 2 francs;
 
@@ -1043,18 +1064,18 @@ pour l’exploitation en salle, 3 fr. 50.
 
 l’aide est réparti sur la base de la clé de répartition convenue entre eux.
 
+41
 42
 43
 44
 45
-46
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Abrogé par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Anciennement section 4. Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Anciennement section 4. Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006
 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 15
 
@@ -1067,19 +1088,19 @@ Langues. Arts. Culture
 montants de l’aide disponibles, les bonifications sont réduites en proportion.
 4 Les montants inférieurs à 500 francs par année et par bénéficiaire ne sont pas cré-
 
-dités.47
+dités.46
 Art. 44
 
 Montants maximaux
 
-Le montant maximal des bonifications est fixé à 7500 francs par film et par entreprise de projection et par région cinématographique.48 Les entreprises de projection
+Le montant maximal des bonifications est fixé à 7500 francs par film et par entreprise de projection et par région cinématographique.47 Les entreprises de projection
 liées économiquement sont traitées comme une seule entreprise.
 
 Section 4
 
-Utilisation des bonifications49
+Utilisation des bonifications48
 
-Art. 4550
+Art. 4549
 
 Utilisation
 
@@ -1095,39 +1116,39 @@ fixée.
 4 Le réalisateur et le scénariste peuvent affecter leurs bonifications à la couverture
 
 du risque financier d’un projet uniquement si leurs honoraires sont garantis.
-Art. 45a51
+Art. 45a50
 
 Bonifications au scénario
 
 Les bonifications peuvent être affectées à l’écriture d’un nouveau scénario. La part
 des bonifications sur les honoraires doit être mentionnée séparément dans les
 contrats.
-Art. 45b52
+Art. 45b51
 
 Bonifications à la réalisation
 
 Les bonifications peuvent être affectées à un futur projet de réalisation. La part des
 bonifications sur les honoraires doit être mentionnée séparément dans les contrats.
 
+46
 47
 48
 49
 50
 51
-52
 
 16
 
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 Encouragement du cinéma
 
-Art. 45c53
+Art. 45c52
 
 443.113
 
@@ -1141,7 +1162,7 @@ ou à la production de films suisses ou de coproductions.
 être réinvesties dans des coproductions minoritaires.
 3 Les bonifications peuvent être affectées aux coûts de postproduction.
 
-Art. 45d54
+Art. 45d53
 
 Distribution et promotion
 
@@ -1156,7 +1177,7 @@ autre forme d’encouragement. Le distributeur doit déposer une demande fondée
 n’est pas autorisé à affecter à la distribution de films européens plus de 25 % de sa
 bonification annuelle.
 
-Art. 45e55
+Art. 45e54
 
 Exploitation dans les salles
 
@@ -1170,13 +1191,13 @@ même catégorie, qui pourra retirer le montant et devra l’utiliser conformém
 dispositions de la présente ordonnance. Le contrat de cession doit être présenté à
 l’office.
 
+52
 53
 54
-55
 
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 17
 
@@ -1186,15 +1207,15 @@ Langues. Arts. Culture
 
 Section 5
 
-Retrait des bonifications et délai d’expiration56
+Retrait des bonifications et délai d’expiration55
 
 Art. 47
 
-Retrait57
+Retrait56
 
 1 Lorsqu’un bénéficiaire veut retirer une bonification, il doit adresser une demande à
 
-l’office. Les dispositions des chap. 3 et 4 sont applicables.58
+l’office. Les dispositions des chap. 3 et 4 sont applicables.57
 2 Les bonifications ne peuvent être ni cédées ni mises en gage avant que la requête
 
 demandant leur libération ait été approuvée.
@@ -1205,8 +1226,8 @@ demandant leur libération ait été approuvée.
 
 fications existantes peuvent être retenues jusqu’au moment où le bénéficiaire se sera
 acquitté de ses obligations. Les bonifications peuvent être versées par tranches afin
-d’assurer le respect des conditions liées au projet.59
-Art. 47a60
+d’assurer le respect des conditions liées au projet.58
+Art. 47a59
 
 Délai d’expiration
 
@@ -1218,22 +1239,22 @@ est applicable.
 
 Chapitre 6
 Encouragement sélectif et encouragement lié au succès des
-distributeurs et exploitants de films d’art et d’essai61
+distributeurs et exploitants de films d’art et d’essai60
 Section 1
-Distribution62
+Distribution61
 Art. 48
 
 Distributeurs de films d’art et d’essai
 
 Peuvent bénéficier de l’encouragement les distributeurs enregistrés:
 
+55
 56
 57
 58
 59
 60
 61
-62
 
 18
 
@@ -1247,13 +1268,13 @@ b.
 qui ont un programme de distribution dans lequel ces films représentent
 l’essentiel des films distribués en premières projections.
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 Encouragement du cinéma
 
@@ -1268,13 +1289,13 @@ a.
 
 qui sont annoncés à l’office au plus tard le jour du lancement en salle;
 
-b.63
+b.62
 
 dont les coûts de production sont inférieurs à 10 millions de francs, et
 
-c.64 dont la distribution n’est pas déjà soutenue par des mesures du programme
+c.63 dont la distribution n’est pas déjà soutenue par des mesures du programme
 MEDIA (sélectif ou automatique).
-Art. 49a65
+Art. 49a64
 
 Inscription
 
@@ -1288,7 +1309,7 @@ Calcul du montant de la contribution d’encouragement
 d’entrée des films concernés. Les recettes encaissées sont déclarées trimestriellement avec indication des salles et des dates de projection. Les entrées sont comptées
 jusqu’à la fin de la deuxième année suivant le lancement du film.
 2 Pour bénéficier d’une contribution d’encouragement, un film doit totaliser au
-moins 2000 entrées et peut en faire valoir un maximum de 30 000.66
+moins 2000 entrées et peut en faire valoir un maximum de 30 000.65
 3 Chaque entrée bénéficie d’une contribution d’au moins 80 centimes, dans le cadre
 
 des ressources disponibles.
@@ -1304,23 +1325,23 @@ Versement et utilisation
 2 Les contributions s’élèvent au plus à la moitié des dépenses attestées encourues par
 
 le distributeur.
-3 Elles doivent être utilisées pour l’ensemble des activités de promotion.67
+3 Elles doivent être utilisées pour l’ensemble des activités de promotion.66
 4 Le distributeur est tenu de présenter ses comptes annuels, le décompte intégral des
 
 entrées encaissées et un rapport sur l’utilisation des contributions d’encouragement
 reçues.
 
+62
 63
 64
 65
 66
-67
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
 19
 
@@ -1328,7 +1349,7 @@ Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
 
 Langues. Arts. Culture
 
-Section 268
+Section 267
 
 Encouragement des salles
 
@@ -1394,24 +1415,24 @@ Abrogation du droit en vigueur
 
 1 Le règlement du Département fédéral de l’intérieur du 13 décembre 1996 concer-
 
-nant l’encouragement sélectif du cinéma69 est abrogé.
+nant l’encouragement sélectif du cinéma68 est abrogé.
 2 Le règlement du Département fédéral de l’intérieur du 13 décembre 1996 sur la
 
-mise en œuvre de l’aide au cinéma liée au succès70 est abrogé sous réserve de
+mise en œuvre de l’aide au cinéma liée au succès69 est abrogé sous réserve de
 l’art. 54 de la présente ordonnance.
+67
 68
 69
-70
 
 20
 
-Introduite par le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 [RO 1997 1598]
 [RO 1997 1598, 1999 1628, 2002 2766]
 
 Encouragement du cinéma
 
-Art. 5471
+Art. 5470
 
 443.113
 
@@ -1423,7 +1444,7 @@ Dispositions transitoires de la modification du 22 juin 2006
 jusqu’au 30 juin 2006.
 2 Les demandes déposées dans le cadre des art. 48 à 51 durant l’année 2006 sont
 
-soumises au seuil d’entrées minimum selon l'art. 50, al. 2, des dispositions en vigueur jusqu’au 30 juin 2006; les films européens dont la sortie est ultérieure au
+soumises au seuil d’entrées minimum selon l’art. 50, al. 2, des dispositions en vigueur jusqu’au 30 juin 2006; les films européens dont la sortie est ultérieure au
 1er janvier 2006 sont soumis aux nouvelles dispositions (art. 48 à 51 de la présente
 ordonnance);
 3 Les demandes déposées dans le cadre de l’aide au démarrage concernant des films,
@@ -1444,15 +1465,15 @@ Art. 55
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2003.
-2 L’annexe est valable jusqu’au 31 décembre 2010.72
-3 La durée de validité de l’annexe est prolongée jusqu’au 30 juin 2006.73
+2 L’annexe est valable jusqu’au 31 décembre 2010.71
+3 La durée de validité de l’annexe est prolongée jusqu’au 30 juin 2006.72
 
+70
 71
 72
-73
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 8 déc. 2005 (RO 2005 5725).
 
 21
@@ -1461,14 +1482,14 @@ Introduit par le ch. I de l’O du DFI du 8 déc. 2005 (RO 2005 5725).
 
 Langues. Arts. Culture
 
-Annexe74
+Annexe73
 (art. 2)
 
 Régimes d’encouragement du cinéma pour
 les années 2006 à 2010
 1
 
-74
+73
 
 22
 
@@ -1504,7 +1525,7 @@ e.
 L’office s’efforce de coordonner sa politique avec celles des autres instances
 publiques de soutien au cinéma.
 
-Nouvelle teneur selon le ch. II de l'O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. II de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Le ch. 6.2, let. c, de la présente annexe entre en vigueur le 1er janv. 2007
 (ch. III al. 2 de ladite modification).
 
@@ -1935,11 +1956,11 @@ Objectifs
 
 Les objectifs de l’encouragement sont les suivants:
 
-75
+74
 
 1.
 
-désigner selon l’ordonnance du DFI du 30 septembre 2004 sur le Prix du cinéma suisse75 les meilleurs films et cinéastes suisses de l’année écoulée et
+désigner selon l’ordonnance du DFI du 30 septembre 2004 sur le Prix du cinéma suisse74 les meilleurs films et cinéastes suisses de l’année écoulée et
 les récompenser; pour les films d’animation, le prix est en principe attribué
 tous les deux ans;
 
@@ -2241,12 +2262,12 @@ Dans le cadre de la conclusion de conventions de prestations avec les institutio
 cinématographique;
 3. la qualité des films de diplôme.
 
-c.76 Les aides financières en faveur des stagiaires sont allouées dans le cadre de
+c.75 Les aides financières en faveur des stagiaires sont allouées dans le cadre de
 l’encouragement de la réalisation. Les stages doivent contribuer de façon
 cohérente à la formation ou à la formation continue du stagiaire.
 d.
 
-76
+75
 
 34
 
