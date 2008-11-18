@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20081101-it-pdf-a.pdf"
+version: "2008-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20081119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20081119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° novembre 2008)
+del 7 dicembre 1998 (Stato 19 novembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1020,7 +1020,7 @@ del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2
 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O del 14 nov. 2007
 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), dai n. I delle O
 del DFE del 22 set. 2008 (RU 2008 4491), del 19 set. 2008 (RU 2008 4519), dal n. I
-dell'O dell’UFAG del 23 ott. 2008, in vigore dal 1° nov. 2008 (RU 2008 4891).
+dell’O dell’UFAG del 23 ott. 2008, in vigore dal 1° nov. 2008 (RU 2008 4891).
 
 16
 
@@ -5752,40 +5752,9 @@ Animali della specie equina
 
 3322
 
-2. Disciplinamento del mercato: animali da allevamento
-e da reddito, sperma di bovini
-Numero del
-contingente
-doganale
-[1]
-
-Prodotto
-
-Voce/i di tariffa
-
-[1]
-
-[1]
-
-02
-
-Animali della specie bovina
-
-0102. 1010
-9091
-
 68
 
 46
-
-[1]
-
-Contingente
-doganale
-(pezzo)
-[1]
-
-1200
 
 Aggiornato giusta l’art. 8 dell’O dell’UFAG del 30 mar. 1999 concernente
 l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628),
@@ -5810,12 +5779,15 @@ dell’O dell’8 nov. 2006 (RU 2006 4845), dal n. II cpv. 1 dell’O del 16 mag
 del 23 ago. 2007 (RU 2007 4131), dal n. I dell’O del DFE del 17 ott. 2007 (RU 2007
 4971), dal n. III 2 dell’O dell’UFAG del 27 giu. 2007 (RU 2007 3417), dal n. III cpv. 1
 dell’O del 14 nov. 2007 (RU 2007 6225), dal n. I dell’O del 14 mar. 2008, in vigore dal
-1° mag. 2008 (RU 2008 1797) e dal n. I dell’O del DFE del 7 mag. 2008 (RU 2008 2059).
+1° mag. 2008 (RU 2008 1797), dai n. I delle O del DFE dei 7 mag. 2008 (RU 2008 2059)
+e 14 nov. 2008, in vigore dal 20 nov. 2008 (RU 2008 5267).
 
 916.01
 
 Importazione di prodotti agricoli
 
+2. Disciplinamento del mercato: animali da allevamento
+e da reddito, sperma di bovini
 Numero del
 contingente
 doganale
@@ -5833,6 +5805,12 @@ doganale
 [1]
 
 [1]
+
+02
+
+Animali della specie bovina
+
+0102. 1010
 
 03
 
@@ -5869,6 +5847,8 @@ Sperma di toro
 800 000
 
 [1]
+
+1200
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
@@ -5923,12 +5903,6 @@ specie bovina
 2091
 3011
 3091
-0206. 1011
-1021
-1091
-2110
-2210
-2910
 
 05.1
 
@@ -5973,8 +5947,6 @@ doganale
 Carne koscher di animali della specie
 ovina
 
-20
-
 05.5
 
 Carne halal di animali della specie
@@ -5989,6 +5961,14 @@ Ovina
 
 Altre carni
 
+48
+
+0206. 1011
+1021
+1091
+2110
+2210
+2910
 0204. 1010
 2110
 2210
@@ -6036,13 +6016,8 @@ Altre carni
 2011
 2091
 3011
-3091
-0202. 1011
-1091
-2011
-2091
 
-48
+20
 
 350
 
@@ -6074,6 +6049,11 @@ doganale
 
 [1]
 
+3091
+0202. 1011
+1091
+2011
+2091
 3011
 3091
 0204. 1010
@@ -6132,10 +6112,6 @@ delle voci seguenti:
 3091
 0202. 1011
 1091
-2011
-2091
-3011
-3091
 
 2000
 [a]
@@ -6177,20 +6153,32 @@ doganale
 [c] quantità minima
 di cui il rimanente:
 
-–
-
 05.72
 
 di cui carne ovina delle voci seguenti:
-
-4500
-[d]
 
 05.73
 
 [d] quantità minima
 di cui carne equina delle voci seguenti:
 
+06
+06.1
+
+06.2
+
+06.3
+
+06.4
+
+69
+
+50
+
+2011
+2091
+3011
+3091
 0201. 2091
 3091
 0202. 2091
@@ -6205,23 +6193,14 @@ di cui carne equina delle voci seguenti:
 4110
 4210
 4310
+
+4500
+[d]
+
 0205. 0010
 
 4000
 [e]
-
-06
-06.1
-
-06.2
-
-06.3
-
-06.4
-
-69
-
-50
 
 [e] quantità minima
 Animali per la macellazione, carne
@@ -6253,10 +6232,8 @@ di pollame, incluse conserve di carne
 0207. 1110
 di pollame
 1210
-1311
-1321
-1481
-1491
+
+–
 
 54 500
 583
@@ -6296,6 +6273,10 @@ doganale
 
 [1]
 
+1311
+1321
+1481
+1491
 2410
 2510
 2611
@@ -6491,6 +6472,8 @@ ex
 9099
 1010
 1020
+1090
+2010
 
 200
 [5]
@@ -6526,8 +6509,6 @@ doganale
 (tonnellate)
 [1]
 
-1090
-2010
 2090
 3010
 3090
@@ -6686,18 +6667,24 @@ Patate, comprese patate da semina e prodotti
 a base di patate, di cui:
 Patate, comprese patate da semina
 0701.
+0701.
+Aumento temporaneo del contingente
+doganale per il 200870
+Aumento temporaneo del contingente
+0701.
+doganale per il 200871
+0701.
+Aumento temporaneo del contingente
+doganale per il 200872
+Prodotti a base di patate
+0710.
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
-Aumento temporaneo del contingente doga- 0701.
-nale per il 200870
-Aumento temporaneo del contingente doga- 0701.
-nale per il 200871
-Prodotti a base di patate
-0710.
 0712.
 1105.
 2001.
@@ -6707,13 +6694,17 @@ Prodotti a base di patate
 
 1010
 9010
-9010
 
 18 250
+6 000
 
 9010
 
 8 000
+
+1010
+
+1 000
 
 1010
 9021
@@ -6735,8 +6726,6 @@ Prodotti a base di patate
 9951
 
 4 000
-
-6 000
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
@@ -6763,6 +6752,11 @@ Ortaggi o legumi
 
 70
 71
+72
+
+valido dal 5 feb. 2008
+valido dal 7 mag. 2008
+valido dal 19 nov. 2008
 
 Contingente
 doganale
@@ -6774,14 +6768,9 @@ doganale
 0020
 0021
 0030
-0031
-0090
 
 166.076
 [2]
-
-valido dal 5 feb. 2008
-valido dal 7 mag. 2008
 
 55
 
@@ -6816,6 +6805,8 @@ doganale
 (tonnellate)
 [1]
 
+0031
+0090
 0091
 1011
 1013
@@ -6869,8 +6860,6 @@ doganale
 1191
 1198
 1910
-1911
-1920
 
 916.01
 
@@ -6894,13 +6883,13 @@ di tariffa
 
 0707.
 
-0708.
-
 Contingente
 doganale
 (tonnellate)
 [1]
 
+1911
+1920
 1921
 1930
 1931
@@ -6954,8 +6943,6 @@ doganale
 0040
 0041
 0050
-1010
-1011
 
 57
 
@@ -6969,21 +6956,24 @@ doganale
 Agricoltura
 
 Prodotto
+[1]
 
 Voce/i
 di tariffa
-
-[1]
-
-[1]
-
-0709.
 
 Contingente
 doganale
 (tonnellate)
 [1]
 
+[1]
+
+0708.
+
+0709.
+
+1010
+1011
 1020
 1021
 2010
@@ -7447,7 +7437,7 @@ Caseina
 
 Importazione di prodotti agricoli
 
-Allegato 4a72
+Allegato 4a73
 (art. 22a e 22 b–22g)
 
 Prodotti che soggiacciono a prescrizioni specifiche
@@ -7506,7 +7496,7 @@ Voce di tariffa
 
 9110
 
-72
+73
 
 Designazione della merce
 
@@ -9375,7 +9365,7 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 
 Importazione di prodotti agricoli
 
-Allegato 4b73
+Allegato 4b74
 (art. 22e)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9407,7 +9397,7 @@ contingente
 
 1° gennaio – 30 giugno 2008
 
-73
+74
 
 Introdotto dal n. III cpv. 3 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6225).
@@ -9418,7 +9408,7 @@ Introdotto dal n. III cpv. 3 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2
 
 Agricoltura
 
-Allegato 574
+Allegato 575
 (art. 26)
 
 Eccezioni all’obbligo del permesso generale d’importazione per
@@ -9452,7 +9442,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o con aggiunta di anidride carbonica
 Vino naturale bianco e rosso
 
-74
+75
 
 84
 
@@ -9487,7 +9477,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Importazione di prodotti agricoli
 
-Allegato 675
+Allegato 676
 (art. 26)
 
 Importazioni di merci nel traffico viaggiatori non computate
@@ -9523,7 +9513,7 @@ sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età superiore ai
 17 anni
 
-75
+76
 
 complessivamente 3,5 kg
 comples- 1,0 kg
@@ -9549,7 +9539,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
 Agricoltura
 
-Allegato 776
+Allegato 777
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -9567,7 +9557,7 @@ f.
 g.
 h.
 
-76
+77
 
 86
 
@@ -9604,7 +9594,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Importazione di prodotti agricoli
 
-Allegato 877
+Allegato 878
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -9618,7 +9608,7 @@ Voce di tariffa
 
 ex 0105. 9400
 
-77
+78
 
 Designazione delle merci
 
